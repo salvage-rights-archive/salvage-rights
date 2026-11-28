@@ -42,6 +42,37 @@ function SoonGame({ game }: { game: GameManifest }) {
   );
 }
 
+/**
+ * A family with no game to open yet: its picture, name and blurb, marked coming soon. It is not a link. The picture drops
+ * out, with its credit, if it cannot load.
+ */
+export function ComingFamilyTile({ family }: { family: FamilyManifest }) {
+  const [failed, setFailed] = useState(false);
+  const artwork = failed ? undefined : family.artwork;
+  return (
+    <li className="sr-coming" data-testid="family-coming">
+      {artwork && (
+        <img
+          className="sr-coming__art"
+          src={artwork.src}
+          alt={artwork.alt}
+          width={384}
+          height={447}
+          onError={() => {
+            setFailed(true);
+          }}
+        />
+      )}
+      <div className="sr-coming__text">
+        <h3 className="sr-coming__name">{family.name}</h3>
+        <p className="sr-coming__mark">Coming soon</p>
+        <p className="sr-coming__blurb">{family.blurb}</p>
+        {artwork && <p className="sr-coming__credit">Artwork: {artwork.credit}</p>}
+      </div>
+    </li>
+  );
+}
+
 export function FamilyTile({
   family,
   games,
