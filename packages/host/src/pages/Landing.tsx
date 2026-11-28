@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import type { FamilyManifest } from "@salvage-rights/shared";
-import { listedGames, shownFamilies, tileLayout } from "@salvage-rights/shared";
+import { comingFamilies, listedGames, shownFamilies, tileLayout } from "@salvage-rights/shared";
+import { ComingFamilyTile } from "../components/FamilyTile";
 import { TileGrid } from "../components/TileGrid";
 import { useSettings } from "../settings-context";
 
@@ -20,6 +21,7 @@ export function Landing({ families }: { families: FamilyManifest[] }) {
   const { settings, loaded } = useSettings();
   const layout = tileLayout(families, settings);
   const shown = shownFamilies(families, settings);
+  const coming = comingFamilies(families, settings);
   const only = shown.length === 1 ? shown[0] : undefined;
   let gamesHeading = "Games";
   if (layout === "grid") gamesHeading = "Choose your games";
@@ -67,6 +69,13 @@ export function Landing({ families }: { families: FamilyManifest[] }) {
           )}
           {(layout === "single" || layout === "grid") && (
             <TileGrid families={shown} settings={settings} layout={layout} />
+          )}
+          {coming.length > 0 && (
+            <ul className="sr-coming-list">
+              {coming.map((family) => (
+                <ComingFamilyTile key={family.id} family={family} />
+              ))}
+            </ul>
           )}
         </section>
       )}
