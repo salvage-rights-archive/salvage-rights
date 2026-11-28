@@ -158,6 +158,16 @@ test.describe("free edition", () => {
     await expect(tile).toHaveCount(1);
     await expect(tile).toHaveAttribute("data-size", "single");
     await expect(page.getByText("The first game is on its way. There is nothing to open yet.")).toHaveCount(0);
+    // The family with no game yet sits under it, marked coming soon, with its crest, and is not a link.
+    const coming = page.getByTestId("family-coming");
+    await expect(coming).toHaveCount(1);
+    await expect(coming.getByRole("heading", { name: "Ten Thousand Fleets" })).toBeVisible();
+    await expect(coming.getByText("Coming soon")).toBeVisible();
+    await expectPage(coming.getByRole("img")).toBeVisible();
+    await expect(coming.getByRole("link")).toHaveCount(0);
+    await page.setViewportSize({ width: 320, height: 700 });
+    const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+    expect(widths.scroll).toBe(widths.client);
     await page.getByRole("main").getByRole("link").first().click();
     const heading = page.getByRole("heading", { level: 1 });
     await expect(heading).toBeVisible();
