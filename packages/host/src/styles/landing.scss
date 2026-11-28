@@ -92,6 +92,64 @@
   }
 }
 
+// Families with no game to open yet, under the tiles: not links, so a dashed border and no fill, like a coming-soon game.
+.sr-coming-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(20rem, 100%), 1fr));
+  gap: var(--sr-space-3);
+  margin: var(--sr-space-3) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sr-coming {
+  display: flex;
+  align-items: center;
+  gap: var(--sr-space-3);
+  min-width: 0;
+  padding: var(--sr-space-3);
+  border: var(--sr-border) dashed var(--sr-line-strong);
+
+  &__art {
+    flex: none;
+    width: 6rem;
+    height: auto;
+  }
+
+  &__text {
+    min-width: 0;
+  }
+
+  &__name {
+    margin: 0;
+    font-size: 1.5rem;
+  }
+
+  &__mark {
+    margin: var(--sr-space-1) 0;
+    font-family: var(--sr-font-tag);
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--sr-patina);
+  }
+
+  &__blurb {
+    margin: 0;
+    color: var(--sr-ink-muted);
+  }
+
+  &__credit {
+    margin: var(--sr-space-2) 0 0;
+    color: var(--sr-ink-muted);
+    font-size: .85rem;
+  }
+
+  @media (max-width: 359px) {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
 .sr-tile {
   --tile-accent: var(--sr-accent-bg);
   position: relative;

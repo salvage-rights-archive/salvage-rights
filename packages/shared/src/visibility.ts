@@ -20,6 +20,13 @@ export function openableFamilies(families: FamilyManifest[]): FamilyManifest[] {
   return families.filter((family) => family.games.some((game) => game.ready));
 }
 
+/** Families that are not hidden and have no ready game yet, in input order: the landing page marks them coming soon. */
+export function comingFamilies(families: FamilyManifest[], settings: Settings): FamilyManifest[] {
+  return families.filter(
+    (family) => !settings.hiddenFamilies.includes(family.id) && !family.games.some((game) => game.ready),
+  );
+}
+
 export function tileLayout(families: FamilyManifest[], settings: Settings): TileLayout {
   if (openableFamilies(families).length === 0) return "none-ready";
   const shown = shownFamilies(families, settings).length;

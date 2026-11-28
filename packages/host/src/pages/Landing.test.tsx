@@ -39,6 +39,19 @@ describe("landing page", () => {
     expect(screen.queryAllByTestId("family-tile")).toHaveLength(0);
   });
 
+  it("marks a family with no ready game coming soon under the tiles, with its picture and credit, and not as a link", async () => {
+    const waiting = fixtureFamily("waiting", { games: [fixtureGame("main", "Main", { ready: false })], artwork: FIXTURE_ARTWORK });
+    await renderLanding([fixtureFamily("alpha"), waiting]);
+    const coming = await screen.findByTestId("family-coming");
+    expect(within(coming).getByRole("heading", { name: "Family waiting" })).toBeTruthy();
+    expect(within(coming).getByText("Coming soon")).toBeTruthy();
+    expect(within(coming).getByRole("img", { name: "A fixture picture" })).toBeTruthy();
+    expect(within(coming).getByText(/Fixture Artist/)).toBeTruthy();
+    expect(within(coming).queryByRole("link")).toBeNull();
+    // The family that can be opened keeps the large layout: a coming-soon family is not one of the tiles.
+    expect(screen.getByTestId("family-tile").getAttribute("data-size")).toBe("single");
+  });
+
   it("lists a tile per shown family with its name, blurb and one link per ready game", async () => {
     const alpha = fixtureFamily("alpha", {
       games: [fixtureGame("one", "Alpha One"), fixtureGame("two", "Alpha Two"), fixtureGame("late", "Alpha Late", { ready: false })],
