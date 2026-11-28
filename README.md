@@ -63,7 +63,7 @@ An edition is a list of families built into one site (`editions/edition.<id>.jso
 
 | Edition | Contains | Used for |
 | --- | --- | --- |
-| `free` | The BattleTech and Ten Thousand Fleets families; Ten Thousand Fleets is not ready yet, so the landing page shows the BattleTech tile | The public site |
+| `free` | The BattleTech and Ten Thousand Fleets families; Ten Thousand Fleets is not ready yet, so the landing page shows the BattleTech tile and, under it, Ten Thousand Fleets marked coming soon | The public site |
 | `ten-thousand-fleets` | The Ten Thousand Fleets family only (Apache-2.0 only) | A site that carries no GPL code |
 | `dev` | Those two families and the example family, which has two ready games | Development and the browser tests |
 

@@ -1,10 +1,18 @@
 import type { FamilyManifest } from "@salvage-rights/shared";
+import crest from "../content/crest.webp";
 
 const manifest: FamilyManifest = {
   id: "ten-thousand-fleets",
   name: "Ten Thousand Fleets",
   blurb: "Fleet battles across the kilometers.",
   accent: "patina",
+  // David Niemitz's crest, not ours. Terms: ../content/NOTICE.md.
+  artwork: {
+    src: crest,
+    alt: "A shield crest: a blue spiral around a gold disc, inside a gold border.",
+    credit: "Ten Thousand Fleets, David Niemitz. Used with permission.",
+    permission: "Supplied by David Niemitz for this app. All rights reserved.",
+  },
   games: [
     {
       id: "ten-thousand-fleets",
