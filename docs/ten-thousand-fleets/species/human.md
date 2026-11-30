@@ -19,7 +19,7 @@ cockpit layout that the others have to work around (ch. 126).
 | Reach | 23 systems, 27 settled worlds, roughly seventy billion sapients of all species (ch. 18) |
 | Government | Hereditary emperor, an imperial senate with member-species senators, and duchies with their own guards (ch. 64, 74) |
 | Faiths | Church of the Progenitors; Christ the Universal Redeemer (ch. 132). Both appear alongside Torean and Alu'kan faiths in the fleet memorial |
-| Soldier's slang | First-year cadets are "mole rats" (ch. 29, 117) |
+| Soldier's slang | First-year cadets are "mole rats", a jab at their shaved heads before the neural-lace implants (ch. 17, 29); the only literal mole rat in the serial is a tourist-shop toy (ch. 46) |
 | Pilot technology | Neural lace and a shackled artificial intelligence; the Imperium does not otherwise encourage cybernetics (ch. 17) |
 
 ## 2. Body

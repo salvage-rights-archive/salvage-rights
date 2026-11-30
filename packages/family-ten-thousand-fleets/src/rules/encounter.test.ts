@@ -21,11 +21,11 @@ const shooter = createCharacter({
 
 describe("building an encounter", () => {
   it("expands a spawn into numbered creatures", () => {
-    const state = startEncounter([{ lifeId: "mole-rat", count: 2 }]);
+    const state = startEncounter([{ lifeId: "coral-fish", count: 2 }]);
     expect(state.enemies).toHaveLength(2);
     expect(state.enemies.map((enemy) => enemy.name)).toEqual([
-      "Mole rat 1",
-      "Mole rat 2",
+      "Coral fish 1",
+      "Coral fish 2",
     ]);
     expect(state.round).toBe(1);
     expect(state.over).toBe(false);
@@ -38,19 +38,19 @@ describe("building an encounter", () => {
   });
 
   it("sets the target numbers from the sheet's figures", () => {
-    const rat = startEncounter([{ lifeId: "mole-rat", count: 1 }]).enemies[0];
+    const cat = startEncounter([{ lifeId: "tree-cat", count: 1 }]).enemies[0];
     const deathRoot = startEncounter([{ lifeId: "death-root", count: 1 }])
       .enemies[0];
-    expect(rat).toBeDefined();
+    expect(cat).toBeDefined();
     expect(deathRoot).toBeDefined();
-    if (rat === undefined || deathRoot === undefined) return;
-    // mole rat Defence 12, less Agility 3 and Shooting 1.
-    expect(targetForEnemy(shooter, rat)).toBe(8);
+    if (cat === undefined || deathRoot === undefined) return;
+    // tree cat Defence 13, less Agility 3 and Shooting 1.
+    expect(targetForEnemy(shooter, cat)).toBe(9);
     // death root Defence 9, less the same training.
     expect(targetForEnemy(shooter, deathRoot)).toBe(5);
     // the character's Defence, less the creature's speed.
-    expect(targetForCharacter(shooter, rat)).toBe(
-      11 - Math.floor(rat.initiative / 3),
+    expect(targetForCharacter(shooter, cat)).toBe(
+      11 - Math.floor(cat.initiative / 3),
     );
   });
 });
@@ -70,9 +70,9 @@ describe("an exchange", () => {
   });
 
   it("ends in victory when the last creature drops", () => {
-    const state = startEncounter([{ lifeId: "mole-rat", count: 1 }]);
+    const state = startEncounter([{ lifeId: "coral-fish", count: 1 }]);
     const enemy = state.enemies[0];
-    if (enemy === undefined) throw new Error("no mole rat");
+    if (enemy === undefined) throw new Error("no coral fish");
     const result = exchange(shooter, state, enemy.key, {}, () => 0.99);
     expect(result.state.over).toBe(true);
     expect(result.state.victory).toBe(true);
@@ -95,21 +95,21 @@ describe("an exchange", () => {
 
   it("does nothing once the encounter is over", () => {
     const state = {
-      ...startEncounter([{ lifeId: "mole-rat", count: 1 }]),
+      ...startEncounter([{ lifeId: "coral-fish", count: 1 }]),
       over: true,
       victory: true,
     };
     const enemy = state.enemies[0];
-    if (enemy === undefined) throw new Error("no mole rat");
+    if (enemy === undefined) throw new Error("no coral fish");
     const result = exchange(shooter, state, enemy.key, {}, () => 0.99);
     expect(result.damage).toBe(0);
     expect(result.state).toBe(state);
   });
 
   it("refuses to act on a creature that is already down", () => {
-    const state = startEncounter([{ lifeId: "mole-rat", count: 2 }]);
+    const state = startEncounter([{ lifeId: "coral-fish", count: 2 }]);
     const first = state.enemies[0];
-    if (first === undefined) throw new Error("no mole rats");
+    if (first === undefined) throw new Error("no coral fish");
     const downed = {
       ...state,
       enemies: state.enemies.map((enemy, index) =>
@@ -129,8 +129,8 @@ describe("an exchange", () => {
 
 describe("nerve in an encounter", () => {
   it("records the opening reaction and follows its stance", () => {
-    const state = startEncounter([{ lifeId: "mole-rat", count: 1 }]);
-    // A natural 12 less the mole rat's -3 is 9: they withdraw.
+    const state = startEncounter([{ lifeId: "coral-fish", count: 1 }]);
+    // A natural 12 less the coral fish's -3 is 9: they withdraw.
     const rolled = rollEncounterReaction(state, () => 0.99);
     expect(rolled.reaction?.die).toBe(12);
     expect(rolled.reaction?.total).toBe(9);
@@ -139,11 +139,11 @@ describe("nerve in an encounter", () => {
   });
 
   it("breaks the survivor when the first of its group drops", () => {
-    const state = startEncounter([{ lifeId: "mole-rat", count: 2 }]);
+    const state = startEncounter([{ lifeId: "coral-fish", count: 2 }]);
     const first = state.enemies[0];
-    if (first === undefined) throw new Error("no mole rats");
-    // A natural 12 kills the first rat; the survivor's morale die is 2 and 6, less its -3.
-    const values = [0.99, 0.99, 0, 0.99];
+    if (first === undefined) throw new Error("no coral fish");
+    // A natural 12 kills the first fish; the survivor rolls snake eyes, less its -2, against 10.
+    const values = [0.99, 0.99, 0, 0];
     const rng = () => values.shift() ?? 0.99;
     const result = exchange(shooter, state, first.key, {}, rng);
     const survivor = result.state.enemies[1];
