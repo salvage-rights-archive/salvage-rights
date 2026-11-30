@@ -23,10 +23,10 @@ Not built:
 - Any UI, route, builder page, record sheet, or print layout.
 - The family manifest is still `ready: false` with no game routes.
 - Hex movement, initiative, terrain, scenario objectives, live ammo/battery tracking, and boarding procedures.
-- Deployment or a published build.
-- 10KF in the public `free` build. Because `free` includes GPL BattleTech, the proprietary 10KF family was
-  removed from that edition; the public Pages site now deploys BattleTech only. 10KF builds in its own
-  `ten-thousand-fleets` edition and in `dev`.
+- A playable 10KF screen. The public `free` build now carries the family as a coming-soon tile, with its
+  crest and proprietary license line; the tile is not a link because the family has no game routes yet.
+- A 10KF record sheet, builder or table interface. The standalone `ten-thousand-fleets` edition builds,
+  but it is not the edition currently deployed.
 
 ## 2. The rules in brief
 
@@ -137,8 +137,9 @@ notice, and do not add an open-source licence to that package.
 - Push as the `salvagerightsarchiveteam` account.
 - This handoff and the licensing changes are committed and pushed with the session's final commit.
 - The base ruleset commit is `71db4a1` ("Build the Ten Thousand Fleets core ruleset").
-- Pages deploys `dist/free` from `main` through `.github/workflows/pages.yml`; that build is BattleTech only.
-  10KF is built with `npm run build:tkf` and needs a separate host/domain if it is published.
+- Pages deploys `dist/free` from `main` through `.github/workflows/pages.yml`. That build carries BattleTech
+  and the 10KF coming-soon tile. `npm run build:tkf` builds the standalone proprietary 10KF edition for
+  later hosting; no separate 10KF host is configured yet.
 
 ## 7. Next cloud session
 

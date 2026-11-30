@@ -63,8 +63,8 @@ An edition is a list of families built into one site (`editions/edition.<id>.jso
 
 | Edition | Contains | Used for |
 | --- | --- | --- |
-| `free` | The BattleTech family | The public site (GPL) |
-| `ten-thousand-fleets` | The Ten Thousand Fleets family only (proprietary; no GPL code) | A separate site that carries no GPL code |
+| `free` | The BattleTech family and the Ten Thousand Fleets coming-soon tile | The public site (BattleTech GPL; 10KF proprietary) |
+| `ten-thousand-fleets` | The Ten Thousand Fleets family only (proprietary; no GPL code) | A standalone proprietary build for 10KF work |
 | `dev` | The BattleTech and Ten Thousand Fleets families and the example family | Development and the browser tests; not published |
 
 Build one with `npm run build:free`, `npm run build:tkf` or `npm run build:dev`.
@@ -90,7 +90,7 @@ The repository wrapper is Apache-2.0, copyright © 2026 **Chris Fells** and the 
 | `packages/family-battletech` | GPL-3.0-or-later |
 | Third-party material | Its own license, recorded in [`THIRD_PARTY.md`](THIRD_PARTY.md) |
 
-A build that includes `packages/family-battletech` is distributed as a whole under the GNU General Public License, version 3 or later. The public `free` edition therefore does not include the proprietary Ten Thousand Fleets family; 10KF has its own edition.
+A build that includes `packages/family-battletech` carries the GNU General Public License, version 3 or later, for that family. The public `free` edition also carries the proprietary Ten Thousand Fleets tile under its own notice; the free build does not relicense 10KF, which also has a standalone edition.
 
 ## Credits
 

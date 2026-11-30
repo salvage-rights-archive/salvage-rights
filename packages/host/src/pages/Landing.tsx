@@ -23,6 +23,15 @@ export function Landing({ families }: { families: FamilyManifest[] }) {
   const shown = shownFamilies(families, settings);
   const coming = comingFamilies(families, settings);
   const only = shown.length === 1 ? shown[0] : undefined;
+  // The landing page serves editions that may mix an open game with a proprietary one. Say what is actually here.
+  const proprietary = families.some((family) => family.credits.license.startsWith("UNLICENSED"));
+  const open = families.some((family) => !family.credits.license.startsWith("UNLICENSED"));
+  const licenseNote =
+    proprietary && open
+      ? "Open and proprietary games, each keeping its own license."
+      : proprietary
+        ? "Proprietary, all rights reserved."
+        : "Free and open source.";
   let gamesHeading = "Games";
   if (layout === "grid") gamesHeading = "Choose your games";
   if (layout === "single") gamesHeading = only && listedGames(only, settings).length === 1 ? "Your game" : "Your games";
@@ -37,7 +46,7 @@ export function Landing({ families }: { families: FamilyManifest[] }) {
           give you the tools to build with them and play them, on whatever you have in your hand.
         </p>
         <p className="sr-landing__note">
-          Free and open source. Your data stays on your device. These tools are built with AI assistance.
+          {licenseNote} Your data stays on your device. These tools are built with AI assistance.
         </p>
       </section>
 
