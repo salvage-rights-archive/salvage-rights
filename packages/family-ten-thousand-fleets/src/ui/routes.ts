@@ -9,11 +9,35 @@ export const tkfHref = (path: string): string => `${TKF_BASE}/${path}`;
 export const rpgHref = (path: string): string => `${RPG_BASE}/${path}`;
 
 export const builderHref = (unitId?: string): string =>
-  unitId === undefined ? tkfHref("builder") : `${tkfHref("builder")}?unit=${encodeURIComponent(unitId)}`;
+  unitId === undefined
+    ? tkfHref("builder")
+    : `${tkfHref("builder")}?unit=${encodeURIComponent(unitId)}`;
 
-export const sheetHref = (unitId: string): string => `${tkfHref("sheet")}?unit=${encodeURIComponent(unitId)}`;
+export const sheetHref = (unitId: string): string =>
+  `${tkfHref("sheet")}?unit=${encodeURIComponent(unitId)}`;
 
 export const playHref = (unitId?: string): string =>
-  unitId === undefined ? tkfHref("play") : `${tkfHref("play")}?unit=${encodeURIComponent(unitId)}`;
+  unitId === undefined
+    ? tkfHref("play")
+    : `${tkfHref("play")}?unit=${encodeURIComponent(unitId)}`;
 
 export const printHref = (): string => tkfHref("print");
+
+// The roleplaying game's own pages.
+export const rpgCreateHref = (): string => rpgHref("create");
+
+export const rpgCharactersHref = (): string => rpgHref("characters");
+
+export const rpgSheetHref = (characterId: string): string =>
+  `${rpgHref("sheet")}?id=${encodeURIComponent(characterId)}`;
+
+export const rpgCampaignHref = (characterId?: string): string =>
+  characterId === undefined
+    ? rpgHref("campaign")
+    : `${rpgHref("campaign")}?id=${encodeURIComponent(characterId)}`;
+
+export const rpgBestiaryHref = (): string => rpgHref("bestiary");
+
+export const rpgCodexHref = (): string => rpgHref("codex");
+
+export const rpgRulesHref = (): string => rpgHref("rules");

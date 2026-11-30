@@ -11,7 +11,7 @@ ruleset and its tests are the authority.
 ## Why this shape
 
 The source material is fiction-first. David designed 'Mechs and weapons to read well on the page, not
-to fit an existing game, and the story already contains a miniatures game — *Tacticalis* — that
+to fit an existing game, and the story already contains a miniatures game — _Tacticalis_ — that
 cadets play with painted figures, force lists, and named rules such as Deep Strike (ch. 103 and 107).
 That gives us a strong frame: build **Tacticalis as the tabletop game of Ten Thousand Fleets**, with
 two play scales that share one core engine:
@@ -25,7 +25,7 @@ infantry, ground vehicles, air vehicles, warships, and other spacecraft.
 ## The four decisions we need from David
 
 1. **Permission and credit.** May we publish a derivative tabletop game and app under the Ten
-   Thousand Fleets name, and how should he be credited? The working title is *Tacticalis*; that name
+   Thousand Fleets name, and how should he be credited? The working title is _Tacticalis_; that name
    is his to keep or change.
 2. **Canon numbers.** We can derive a playable AP/AV and range model from his notes, but we need his
    sign-off on the weapon and armor tables before they become "official."
@@ -38,19 +38,23 @@ infantry, ground vehicles, air vehicles, warships, and other spacecraft.
 
 ## Reading order
 
-| File | What it decides |
-| --- | --- |
-| [`01-game-design.md`](01-game-design.md) | Core dice engine, ground and space play, damage, force organisation, scenarios |
-| [`02-unit-construction.md`](02-unit-construction.md) | Mass-based construction for 'Mechs, infantry, vehicles, air, and spacecraft; validation; points |
-| [`03-delivery-plan.md`](03-delivery-plan.md) | Phases, app integration, data model, playtest plan, risks, and the full question list for David |
-| [`04-terrain-and-maps.md`](04-terrain-and-maps.md) | Map tiles: terrain, cover, scale, and star lighting |
-| [`05-pilots-and-crew.md`](05-pilots-and-crew.md) | Pilot records: races, psychics, cybernetics, optional RPG |
-| [`species/`](species/) | One reference note per people — human, Torean, Alu'kan, LeShaii: body, language, society, faith, craft, and table hooks. Provenance and licence in [`species/README.md`](species/README.md) |
-| [`06-threats.md`](06-threats.md) | Enemies: the Na'xir swarm and hive ships, death root, the entity, the Singularity, the Black Raptor Fleet, and their proposed rules |
-| [`07-equipment.md`](07-equipment.md) | Equipment found in the story: personnel, mech, ship, body work and drugs, with what is statted and what is not |
-| [`08-rpg.md`](08-rpg.md) | The roleplaying game: human baseline, racial modifiers, derived figures, skills, backgrounds, and what is not built yet |
-| [`09-manufacturers.md`](09-manufacturers.md) | The houses: Broadleaf Arms, Centauran Optics, IMT, Thermic Labs, Kotetsu Sonics, Astra Labs, RSiNC, and the Singularity megacorps |
-| [`HANDOFF.md`](HANDOFF.md) | Session handoff: state, file map, verification, licensing, and the next cloud-session steps |
+| File                                                       | What it decides                                                                                                                                                                             |
+| ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`01-game-design.md`](01-game-design.md)                   | Core dice engine, ground and space play, damage, force organisation, scenarios                                                                                                              |
+| [`02-unit-construction.md`](02-unit-construction.md)       | Mass-based construction for 'Mechs, infantry, vehicles, air, and spacecraft; validation; points                                                                                             |
+| [`03-delivery-plan.md`](03-delivery-plan.md)               | Phases, app integration, data model, playtest plan, risks, and the full question list for David                                                                                             |
+| [`04-terrain-and-maps.md`](04-terrain-and-maps.md)         | Map tiles: terrain, cover, scale, and star lighting                                                                                                                                         |
+| [`05-pilots-and-crew.md`](05-pilots-and-crew.md)           | Pilot records: races, psychics, cybernetics, optional RPG                                                                                                                                   |
+| [`species/`](species/)                                     | One reference note per people — human, Torean, Alu'kan, LeShaii: body, language, society, faith, craft, and table hooks. Provenance and licence in [`species/README.md`](species/README.md) |
+| [`06-threats.md`](06-threats.md)                           | Enemies: the Na'xir swarm and hive ships, death root, the entity, the Singularity, the Black Raptor Fleet, and their proposed rules                                                         |
+| [`07-equipment.md`](07-equipment.md)                       | Equipment found in the story: personnel, mech, ship, body work and drugs, with what is statted and what is not                                                                              |
+| [`08-rpg.md`](08-rpg.md)                                   | The roleplaying game: human baseline, racial modifiers, derived figures, skills, backgrounds, campaign, combat, bestiary and codex, and what is not built yet                               |
+| [`09-manufacturers.md`](09-manufacturers.md)               | The houses: Broadleaf Arms, Centauran Optics, IMT, Thermic Labs, Kotetsu Sonics, Astra Labs, RSiNC, and the Singularity megacorps                                                           |
+| [`10-commentary.md`](10-commentary.md)                     | Reader commentary and David's rulings across 6,414 Royal Road comments, and what they imply for scenarios, technology and the cast                                                          |
+| [`11-setting-reference.md`](11-setting-reference.md)       | Worlds, polities, houses, honours, fleets and AI: the pick-list for scenario tables and RPG backgrounds, with chapter citations                                                             |
+| [`12-units-and-formations.md`](12-units-and-formations.md) | The order of battle: the ch. 103 squad/platoon/wing chart, fleets, named 'Mech squads, imperial and house guards, and named ships                                                           |
+| [`13-flora-and-fauna.md`](13-flora-and-fauna.md)           | The bestiary's eleven lifeforms with their chapters and our numbers, the four d6 encounter tables, and how the entries were built                                                           |
+| [`HANDOFF.md`](HANDOFF.md)                                 | Session handoff: state, file map, verification, licensing, and the next cloud-session steps                                                                                                 |
 
 ## What is canon, what is proposal
 

@@ -4,20 +4,100 @@ import "./ui/styles.scss";
 
 // The game's own pages, under /ten-thousand-fleets/tacticalis/<path>. The first route is what the family tile opens.
 const tacticalisRoutes: FamilyRoute[] = [
-  { path: "home", label: "Ten Thousand Fleets: Tacticalis", section: "workshop", load: () => import("./ui/HomePage") },
-  { path: "rules", label: "Rules reference", section: "workshop", load: () => import("./ui/RulesPage") },
-  { path: "builder", label: "Unit builder", section: "workshop", load: () => import("./ui/BuilderPage") },
-  { path: "force", label: "Force roster", section: "workshop", load: () => import("./ui/ForcePage") },
-  { path: "sheet", label: "Record sheet", section: "workshop", load: () => import("./ui/SheetPage") },
-  { path: "play", label: "Table tracker", section: "play", load: () => import("./ui/PlayPage") },
-  { path: "print", label: "Print the force", section: "play", load: () => import("./ui/PrintPage") },
+  {
+    path: "home",
+    label: "Ten Thousand Fleets: Tacticalis",
+    section: "workshop",
+    load: () => import("./ui/HomePage"),
+  },
+  {
+    path: "rules",
+    label: "Rules reference",
+    section: "workshop",
+    load: () => import("./ui/RulesPage"),
+  },
+  {
+    path: "builder",
+    label: "Unit builder",
+    section: "workshop",
+    load: () => import("./ui/BuilderPage"),
+  },
+  {
+    path: "force",
+    label: "Force roster",
+    section: "workshop",
+    load: () => import("./ui/ForcePage"),
+  },
+  {
+    path: "sheet",
+    label: "Record sheet",
+    section: "workshop",
+    load: () => import("./ui/SheetPage"),
+  },
+  {
+    path: "play",
+    label: "Table tracker",
+    section: "play",
+    load: () => import("./ui/PlayPage"),
+  },
+  {
+    path: "print",
+    label: "Print the force",
+    section: "play",
+    load: () => import("./ui/PrintPage"),
+  },
 ];
 
 // The roleplaying game, under /ten-thousand-fleets/rpg/<path>. It is a second game in this family, not a new family.
 const rpgRoutes: FamilyRoute[] = [
-  { path: "home", label: "Ten Thousand Fleets: Roleplay", section: "workshop", load: () => import("./ui/RpgHomePage") },
-  { path: "create", label: "Create a character", section: "workshop", load: () => import("./ui/RpgCreatePage") },
-  { path: "rules", label: "Roleplay rules", section: "workshop", load: () => import("./ui/RpgRulesPage") },
+  {
+    path: "home",
+    label: "Ten Thousand Fleets: Roleplay",
+    section: "workshop",
+    load: () => import("./ui/RpgHomePage"),
+  },
+  {
+    path: "create",
+    label: "Create a character",
+    section: "workshop",
+    load: () => import("./ui/RpgCreatePage"),
+  },
+  {
+    path: "characters",
+    label: "Characters",
+    section: "workshop",
+    load: () => import("./ui/RpgCharactersPage"),
+  },
+  {
+    path: "sheet",
+    label: "Character sheet",
+    section: "workshop",
+    load: () => import("./ui/RpgSheetPage"),
+  },
+  {
+    path: "campaign",
+    label: "Campaign",
+    section: "play",
+    load: () => import("./ui/RpgCampaignPage"),
+  },
+  {
+    path: "bestiary",
+    label: "Bestiary",
+    section: "workshop",
+    load: () => import("./ui/RpgBestiaryPage"),
+  },
+  {
+    path: "codex",
+    label: "Codex",
+    section: "workshop",
+    load: () => import("./ui/RpgCodexPage"),
+  },
+  {
+    path: "rules",
+    label: "Roleplay rules",
+    section: "workshop",
+    load: () => import("./ui/RpgRulesPage"),
+  },
 ];
 
 const manifest: FamilyManifest = {
@@ -32,7 +112,8 @@ const manifest: FamilyManifest = {
     alt: "A lone 'Mech stands on a jungle cliff above a misty city and a tower, while spacecraft fight in the sky.",
     credit:
       "AI-generated placeholder art (DeviantArt DreamUp), made by the Salvage Rights team. To be replaced with David Niemitz's artwork.",
-    permission: "Placeholder art made for this app by the Salvage Rights team. All rights reserved.",
+    permission:
+      "Placeholder art made for this app by the Salvage Rights team. All rights reserved.",
   },
   games: [
     {
@@ -63,7 +144,8 @@ const manifest: FamilyManifest = {
   credits: {
     owner:
       "Ten Thousand Fleets created by David Niemitz. Tabletop rules, code, and documentation © 2026 Salvage Rights Archive Team, led by Chris Fells. All rights reserved.",
-    license: "UNLICENSED — proprietary, all rights reserved (see LICENSE). Not open source.",
+    license:
+      "UNLICENSED — proprietary, all rights reserved (see LICENSE). Not open source.",
     notes: [
       "No copying, modification, distribution, sublicensing, or commercial use without prior written permission.",
       "David Niemitz may license, commercialise, or later open the game in writing.",
@@ -81,3 +163,9 @@ export * from "./data/terrain";
 export * from "./data/formations";
 export * from "./data/counters";
 export * from "./data/rpg";
+export * from "./data/campaign";
+export * from "./data/bestiary";
+export * from "./data/lore";
+export * from "./rules/advancement";
+export * from "./rules/campaign";
+export * from "./rules/encounter";

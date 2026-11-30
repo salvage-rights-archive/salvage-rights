@@ -36,7 +36,8 @@ export function SheetView({
       <header className="tkf-sheet__head">
         <h2>{design.name}</h2>
         <p className="tkf-hint">
-          {design.class} · {design.quality} · {design.mass} t · Requisition {String(requisitionValue(design))}
+          {design.class} · {design.quality} · {design.mass} t · Requisition{" "}
+          {String(requisitionValue(design))}
           {design.zeroG === true ? " · zero-G frame" : ""}
         </p>
       </header>
@@ -66,12 +67,24 @@ export function SheetView({
                   <tr key={mounted.weaponId}>
                     <th scope="row">{weapon?.name ?? mounted.weaponId}</th>
                     <td>{String(mounted.count)}</td>
-                    <td>{weapon === undefined ? "—" : String(weapon.rating)}</td>
-                    <td>{weapon === undefined ? "—" : String(weapon.damage)}</td>
+                    <td>
+                      {weapon === undefined ? "—" : String(weapon.rating)}
+                    </td>
+                    <td>
+                      {weapon === undefined ? "—" : String(weapon.damage)}
+                    </td>
                     <td>{bandName(mounted.weaponId, "ground")}</td>
                     <td>{bandName(mounted.weaponId, "space")}</td>
-                    <td>{weapon?.battery === undefined ? "—" : String(weapon.battery)}</td>
-                    <td>{counters.ammo[mounted.weaponId] === undefined ? "—" : String(counters.ammo[mounted.weaponId])}</td>
+                    <td>
+                      {weapon?.battery === undefined
+                        ? "—"
+                        : String(weapon.battery)}
+                    </td>
+                    <td>
+                      {counters.ammo[mounted.weaponId] === undefined
+                        ? "—"
+                        : String(counters.ammo[mounted.weaponId])}
+                    </td>
                   </tr>
                 );
               })}
@@ -80,7 +93,11 @@ export function SheetView({
         )}
       </section>
 
-      <PaperDoll design={design} defence={play?.defence} title={`${design.name} — armour`} />
+      <PaperDoll
+        design={design}
+        defence={play?.defence}
+        title={`${design.name} — armour`}
+      />
 
       <section aria-labelledby={`${design.id}-counters`}>
         <h3 id={`${design.id}-counters`}>Counters</h3>
@@ -97,20 +114,31 @@ export function SheetView({
           ))}
           <div>
             <dt>Fuel</dt>
-            <dd>{design.fuelTons === undefined ? "—" : `${String(design.fuelTons)} t`}</dd>
+            <dd>
+              {design.fuelTons === undefined
+                ? "—"
+                : `${String(design.fuelTons)} t`}
+            </dd>
           </div>
           <div>
             <dt>Transport</dt>
-            <dd>{design.transport === undefined ? "—" : String(design.transport)}</dd>
+            <dd>
+              {design.transport === undefined ? "—" : String(design.transport)}
+            </dd>
           </div>
         </dl>
-        <p className="tkf-hint">Mark these off in pencil at the table: a bank per energy shot's battery cost, a shot per round fired.</p>
+        <p className="tkf-hint">
+          Mark these off in pencil at the table: a bank per energy shot's
+          battery cost, a shot per round fired.
+        </p>
       </section>
 
       <section aria-labelledby={`${design.id}-pilot`}>
         <h3 id={`${design.id}-pilot`}>Pilot</h3>
         {pilot === undefined ? (
-          <p className="tkf-hint">No pilot assigned. The default pilot is Gunnery 4, Piloting 4.</p>
+          <p className="tkf-hint">
+            No pilot assigned. The default pilot is Gunnery 4, Piloting 4.
+          </p>
         ) : (
           <ul className="tkf-list">
             {pilotSummary(pilot).map((line) => (
@@ -118,7 +146,11 @@ export function SheetView({
             ))}
           </ul>
         )}
-        {wrongSeat && <p className="tkf-problem">This pilot's race does not fly this class.</p>}
+        {wrongSeat && (
+          <p className="tkf-problem">
+            This pilot's race does not fly this class.
+          </p>
+        )}
       </section>
 
       {findings.length > 0 && (
@@ -126,7 +158,9 @@ export function SheetView({
           <h3 id={`${design.id}-findings`}>Findings</h3>
           <ul className="tkf-findings">
             {findings.map((finding) => (
-              <li key={`${finding.code}-${finding.message}`}>{finding.message}</li>
+              <li key={`${finding.code}-${finding.message}`}>
+                {finding.message}
+              </li>
             ))}
           </ul>
         </section>

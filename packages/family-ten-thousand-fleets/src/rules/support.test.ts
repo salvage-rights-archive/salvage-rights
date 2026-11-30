@@ -23,11 +23,22 @@ const scripted = (values: readonly number[]): Rng => {
 describe("support weapons", () => {
   it("lists the mortars and guns as indirect, and only the guns as artillery", () => {
     const indirect = indirectWeapons().map((weapon) => weapon.id);
-    for (const id of ["mortar-60mm", "mortar-81mm", "mortar-120mm", "field-gun-127mm", "howitzer-155mm", "rocket-artillery"]) {
+    for (const id of [
+      "mortar-60mm",
+      "mortar-81mm",
+      "mortar-120mm",
+      "field-gun-127mm",
+      "howitzer-155mm",
+      "rocket-artillery",
+    ]) {
       expect(indirect).toContain(id);
     }
     expect(artilleryWeapons().map((weapon) => weapon.id)).toEqual(
-      expect.arrayContaining(["field-gun-127mm", "howitzer-155mm", "rocket-artillery"]),
+      expect.arrayContaining([
+        "field-gun-127mm",
+        "howitzer-155mm",
+        "rocket-artillery",
+      ]),
     );
     expect(isArtillery(weaponById("mortar-81mm")!)).toBe(false);
     expect(isIndirect(weaponById("infantry-rifle")!)).toBe(false);
@@ -67,7 +78,10 @@ describe("indirect target numbers", () => {
 
 describe("barrages", () => {
   it("hits every unit in the hex on a success", () => {
-    const result = resolveBarrage("howitzer-155mm", { unitsInArea: 3, rng: scripted([0.99, 0.99]) });
+    const result = resolveBarrage("howitzer-155mm", {
+      unitsInArea: 3,
+      rng: scripted([0.99, 0.99]),
+    });
     expect(result?.onTarget).toBe(true);
     expect(result?.unitsHit).toBe(3);
     expect(result?.damagePerUnit).toBe(5);
@@ -77,7 +91,10 @@ describe("barrages", () => {
 
   it("scatters and hits nothing on a miss", () => {
     // 2 on 2D6 always fails, then 0.4 and 0.8 give 3 hexes east.
-    const result = resolveBarrage("mortar-81mm", { unitsInArea: 2, rng: scripted([0, 0, 0.4, 0.8]) });
+    const result = resolveBarrage("mortar-81mm", {
+      unitsInArea: 2,
+      rng: scripted([0, 0, 0.4, 0.8]),
+    });
     expect(result?.onTarget).toBe(false);
     expect(result?.unitsHit).toBe(0);
     expect(result?.scatter).toEqual({ hexes: 3, direction: 5 });

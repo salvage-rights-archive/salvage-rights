@@ -1,8 +1,18 @@
 import { describe, expect, it } from "vitest";
 import { bandFor, inRange, rangeModifier } from "./ranges";
 import { check } from "./dice";
-import { criticalFor, resolveAttack, withDefence, type AttackResult } from "./combat";
-import { buildUnit, massOf, requisitionValue, validateUnit } from "./construction";
+import {
+  criticalFor,
+  resolveAttack,
+  withDefence,
+  type AttackResult,
+} from "./combat";
+import {
+  buildUnit,
+  massOf,
+  requisitionValue,
+  validateUnit,
+} from "./construction";
 import { SAMPLE_UNITS, sampleUnitById } from "./data";
 import type { Environment, Facing, UnitDesign } from "./types";
 import { weaponById } from "./catalog";
@@ -15,15 +25,35 @@ const unit = (id: string): UnitDesign => {
   return found;
 };
 
-const attack = (target: UnitDesign, weaponId: string, distanceKm: number, environment: Environment, gunnery = 4, facing: Facing = "front"): AttackResult => {
-  const result = resolveAttack({ weaponId, attackerGunnery: gunnery, distanceKm, environment, target, facing, rng: fixed(0.5) });
+const attack = (
+  target: UnitDesign,
+  weaponId: string,
+  distanceKm: number,
+  environment: Environment,
+  gunnery = 4,
+  facing: Facing = "front",
+): AttackResult => {
+  const result = resolveAttack({
+    weaponId,
+    attackerGunnery: gunnery,
+    distanceKm,
+    environment,
+    target,
+    facing,
+    rng: fixed(0.5),
+  });
   if (!result) throw new Error(`Missing weapon ${weaponId}`);
   return result;
 };
 
 describe("range bands", () => {
   it("measures ground fire in kilometres and puts the long guns in strategic fire", () => {
-    expect(["knife", "close", "short", "medium", "long", "extreme", "strategic"].map((_, index) => bandFor([0.05, 0.3, 1, 3, 9, 36, 370][index] ?? 0, "ground"))).toEqual([
+    expect(
+      ["knife", "close", "short", "medium", "long", "extreme", "strategic"].map(
+        (_, index) =>
+          bandFor([0.05, 0.3, 1, 3, 9, 36, 370][index] ?? 0, "ground"),
+      ),
+    ).toEqual([
       "knife",
       "close",
       "short",
@@ -36,15 +66,27 @@ describe("range bands", () => {
   });
 
   it("measures space fire in thousands of kilometres up to a light-second", () => {
-    expect([100, 1000, 8000, 100000, 300000, 400000].map((km) => bandFor(km, "space"))).toEqual(["knife", "close", "short", "medium", "long", "extreme"]);
+    expect(
+      [100, 1000, 8000, 100000, 300000, 400000].map((km) =>
+        bandFor(km, "space"),
+      ),
+    ).toEqual(["knife", "close", "short", "medium", "long", "extreme"]);
   });
 
   it("checks a weapon's own effective range, not just the band", () => {
     const laser = weaponById("light-laser");
     const railgun = weaponById("railgun");
     if (!laser || !railgun) throw new Error("Missing catalogue weapon");
-    expect([inRange(laser, 9, "ground"), inRange(laser, 9.1, "ground"), inRange(laser, 15, "space"), inRange(laser, 15.1, "space")]).toEqual([true, false, true, false]);
-    expect([inRange(railgun, 370, "ground"), inRange(railgun, 371, "ground")]).toEqual([true, false]);
+    expect([
+      inRange(laser, 9, "ground"),
+      inRange(laser, 9.1, "ground"),
+      inRange(laser, 15, "space"),
+      inRange(laser, 15.1, "space"),
+    ]).toEqual([true, false, true, false]);
+    expect([
+      inRange(railgun, 370, "ground"),
+      inRange(railgun, 371, "ground"),
+    ]).toEqual([true, false]);
   });
 });
 
@@ -82,7 +124,13 @@ describe("weapon rating against defensive rating", () => {
   });
 
   it("a naval laser at a light-second matches a carrier's front rating and destroys it", () => {
-    const result = attack(unit("iss-carrier"), "naval-laser", 300000, "space", 10);
+    const result = attack(
+      unit("iss-carrier"),
+      "naval-laser",
+      300000,
+      "space",
+      10,
+    );
     expect(result.band).toBe("long");
     expect(result.penetrated).toBe(true);
     expect(result.destroyed).toBe(true);
@@ -96,7 +144,11 @@ describe("weapon rating against defensive rating", () => {
   });
 
   it("maps criticals from 2D6", () => {
-    expect([criticalFor(fixed(0)), criticalFor(fixed(0.42)), criticalFor(fixed(0.999))]).toEqual(["weapon", "sensors", "catastrophic"]);
+    expect([
+      criticalFor(fixed(0)),
+      criticalFor(fixed(0.42)),
+      criticalFor(fixed(0.999)),
+    ]).toEqual(["weapon", "sensors", "catastrophic"]);
   });
 });
 
@@ -124,8 +176,13 @@ describe("construction", () => {
   });
 
   it("reports an unknown weapon while keeping the record readable", () => {
-    const bad: UnitDesign = { ...unit("t3-tyro"), weapons: [{ weaponId: "not-a-weapon", count: 1 }] };
-    expect(validateUnit(bad).map((finding) => finding.code)).toContain("weapon");
+    const bad: UnitDesign = {
+      ...unit("t3-tyro"),
+      weapons: [{ weaponId: "not-a-weapon", count: 1 }],
+    };
+    expect(validateUnit(bad).map((finding) => finding.code)).toContain(
+      "weapon",
+    );
   });
 
   it("prices a unit by mass, weapons, and armour, and a veteran costs more than a regular", () => {

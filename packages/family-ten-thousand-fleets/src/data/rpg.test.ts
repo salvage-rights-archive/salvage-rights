@@ -29,17 +29,28 @@ describe("human baseline", () => {
 
   it("gives a human 12 wounds, composure 10, initiative 6, move 6 and defence 11", () => {
     const derived = derivedStats(blankCharacter("c1"));
-    expect(derived).toEqual({ wounds: 12, composure: 10, initiative: 6, move: 6, defence: 11, load: 30 });
+    expect(derived).toEqual({
+      wounds: 12,
+      composure: 10,
+      initiative: 6,
+      move: 6,
+      defence: 11,
+      load: 30,
+    });
   });
 
   it("gives humans one more skill point than the specialists", () => {
-    expect(startingSkillPoints("human")).toBeGreaterThan(startingSkillPoints("torean"));
+    expect(startingSkillPoints("human")).toBeGreaterThan(
+      startingSkillPoints("torean"),
+    );
   });
 });
 
 describe("race modifiers", () => {
   it("covers every people the setting names", () => {
-    expect(Object.keys(RACE_MODIFIERS).sort()).toEqual(PILOT_RACES.map((race) => race.id).sort());
+    expect(Object.keys(RACE_MODIFIERS).sort()).toEqual(
+      PILOT_RACES.map((race) => race.id).sort(),
+    );
   });
 
   it("makes Toreans quick and light, Alu'kan strong and slow, LeShaii aware", () => {
@@ -62,23 +73,37 @@ describe("race modifiers", () => {
       const base = characteristicBase(id);
       for (const { id: characteristic } of CHARACTERISTICS) {
         expect(base[characteristic]).toBeGreaterThanOrEqual(1);
-        expect(base[characteristic]).toBeLessThanOrEqual(MAX_START_CHARACTERISTIC);
+        expect(base[characteristic]).toBeLessThanOrEqual(
+          MAX_START_CHARACTERISTIC,
+        );
       }
     }
   });
 
   it("gives a LeShaii a psi figure and everyone else none", () => {
     // Presence 4 + Resolve 3.
-    const leshii = createCharacter({ name: "A", raceId: "leshii", backgroundId: "cadet" });
+    const leshii = createCharacter({
+      name: "A",
+      raceId: "leshii",
+      backgroundId: "cadet",
+    });
     expect(derivedStats(leshii).psi).toBe(7);
-    const alukan = createCharacter({ name: "B", raceId: "alukan", backgroundId: "cadet" });
+    const alukan = createCharacter({
+      name: "B",
+      raceId: "alukan",
+      backgroundId: "cadet",
+    });
     expect(derivedStats(alukan).psi).toBeUndefined();
   });
 });
 
 describe("creation", () => {
   it("counts points above the racial base, not the base itself", () => {
-    const human = createCharacter({ name: "A", raceId: "human", backgroundId: "cadet" });
+    const human = createCharacter({
+      name: "A",
+      raceId: "human",
+      backgroundId: "cadet",
+    });
     expect(characteristicPointsSpent(human)).toBe(0);
     const bought = createCharacter({
       name: "A",
@@ -87,11 +112,25 @@ describe("creation", () => {
       characteristics: { agility: 6 },
     });
     expect(characteristicPointsSpent(bought)).toBe(1);
-    expect(characteristicPointsSpent(createCharacter({ name: "B", raceId: "human", backgroundId: "cadet", characteristics: { fitness: 5 } }))).toBe(2);
+    expect(
+      characteristicPointsSpent(
+        createCharacter({
+          name: "B",
+          raceId: "human",
+          backgroundId: "cadet",
+          characteristics: { fitness: 5 },
+        }),
+      ),
+    ).toBe(2);
   });
 
   it("adds the background's skill level without charging a point for it", () => {
-    const character = createCharacter({ name: "A", raceId: "human", backgroundId: "marine", skills: { shooting: 1 } });
+    const character = createCharacter({
+      name: "A",
+      raceId: "human",
+      backgroundId: "marine",
+      skills: { shooting: 1 },
+    });
     expect(skillRating(character, "shooting")).toBe(2);
     expect(skillPointsSpent(character)).toBe(1);
   });
@@ -122,22 +161,42 @@ describe("creation", () => {
   });
 
   it("keeps every background pointing at a real skill", () => {
-    for (const background of BACKGROUNDS) expect(skillRating(blankCharacter("c1"), background.skillId)).toBeGreaterThanOrEqual(0);
+    for (const background of BACKGROUNDS)
+      expect(
+        skillRating(blankCharacter("c1"), background.skillId),
+      ).toBeGreaterThanOrEqual(0);
   });
 });
 
 describe("checks", () => {
   it("rolls 2D6 + characteristic + skill against 8 + difficulty", () => {
-    const character = createCharacter({ name: "A", raceId: "human", backgroundId: "cadet", skills: { athletics: 1 } });
+    const character = createCharacter({
+      name: "A",
+      raceId: "human",
+      backgroundId: "cadet",
+      skills: { athletics: 1 },
+    });
     // 8 + 0 − Fitness 3 − Athletics 1 = 4.
     expect(skillTargetNumber(character, "athletics")).toBe(4);
     expect(skillTargetNumber(character, "athletics", 4)).toBe(8);
     // Clamped, never easier than 2.
-    expect(skillTargetNumber({ ...character, characteristics: { ...character.characteristics, fitness: 6 } }, "athletics")).toBe(2);
+    expect(
+      skillTargetNumber(
+        {
+          ...character,
+          characteristics: { ...character.characteristics, fitness: 6 },
+        },
+        "athletics",
+      ),
+    ).toBe(2);
   });
 
   it("uses the shared 2D6 check, so a natural 12 always succeeds", () => {
-    const character = createCharacter({ name: "A", raceId: "human", backgroundId: "cadet" });
+    const character = createCharacter({
+      name: "A",
+      raceId: "human",
+      backgroundId: "cadet",
+    });
     const result = rollSkill(character, "tech", 6, () => 0.99);
     expect(result.success).toBe(true);
     expect(result.die).toBe(12);
@@ -146,8 +205,10 @@ describe("checks", () => {
 
 describe("record", () => {
   it("prints the people, background, characteristics and derived figures", () => {
-    const lines = characterSummary(createCharacter({ name: "Vee", raceId: "torean", backgroundId: "cadet" }));
-    expect(lines[0]).toBe("Vee — torean");
+    const lines = characterSummary(
+      createCharacter({ name: "Vee", raceId: "torean", backgroundId: "cadet" }),
+    );
+    expect(lines[0]).toBe("Vee — Torean");
     expect(lines[1]).toBe("Background: Academy cadet");
     expect(lines.join(" ")).toContain("Agility 5");
     expect(lines.join(" ")).toContain("Wounds 10");

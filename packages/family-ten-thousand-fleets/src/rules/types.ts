@@ -1,10 +1,12 @@
 // The shapes every Ten Thousand Fleets rule shares. A unit is plain data: its defensive rating by facing, the
 // weapons mounted on it, and the mass budget it was built from. Nothing here knows about React or the host app.
 export type Environment = "ground" | "space";
-export type RangeBand = "knife" | "close" | "short" | "medium" | "long" | "extreme" | "strategic";
+export type RangeBand =
+  "knife" | "close" | "short" | "medium" | "long" | "extreme" | "strategic";
 export type Facing = "front" | "side" | "rear";
 /** A warship's arcs. A table game may use the simplified front/side/rear instead; see `arcsFor`. */
-export type SpaceArc = "fore" | "aft" | "port" | "starboard" | "dorsal" | "ventral";
+export type SpaceArc =
+  "fore" | "aft" | "port" | "starboard" | "dorsal" | "ventral";
 export type Arc = Facing | SpaceArc;
 export type UnitClass = "mech" | "infantry" | "vehicle" | "air" | "spacecraft";
 export type Quality = "green" | "regular" | "veteran" | "elite";

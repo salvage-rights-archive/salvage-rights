@@ -9,7 +9,10 @@ import { useLibrary } from "./useLibrary";
 export default function PrintPage() {
   const { units, force, problem } = useLibrary();
   const inForce = force?.unitIds ?? [];
-  const chosen = inForce.length > 0 ? units.filter((unit) => inForce.includes(unit.id)) : units;
+  const chosen =
+    inForce.length > 0
+      ? units.filter((unit) => inForce.includes(unit.id))
+      : units;
   const formations = formationsOf(chosen.map((unit) => unit.design));
 
   return (
@@ -17,7 +20,13 @@ export default function PrintPage() {
       <h1>Print the force</h1>
       {problem !== "" && <p className="tkf-problem">{problem}</p>}
       <div className="tkf-actions tkf-noprint">
-        <button type="button" className="tkf-button" onClick={() => { window.print(); }}>
+        <button
+          type="button"
+          className="tkf-button"
+          onClick={() => {
+            window.print();
+          }}
+        >
           Print
         </button>
         <Link className="tkf-button tkf-button--quiet" to={tkfHref("force")}>
@@ -27,24 +36,30 @@ export default function PrintPage() {
 
       {chosen.length === 0 ? (
         <p>
-          No units to print. <Link to={tkfHref("builder")}>Build one first.</Link>
+          No units to print.{" "}
+          <Link to={tkfHref("builder")}>Build one first.</Link>
         </p>
       ) : (
         <>
           <section className="tkf-section" aria-labelledby="tkf-roster">
             <h2 id="tkf-roster">Roster</h2>
             <p className="tkf-hint">
-              {force?.name ?? "My force"} · Requisition {String(forceRequisition(chosen.map((unit) => unit.design)))} ·{" "}
+              {force?.name ?? "My force"} · Requisition{" "}
+              {String(forceRequisition(chosen.map((unit) => unit.design)))} ·{" "}
               {String(chosen.length)} units
             </p>
             <ul className="tkf-list tkf-list--print">
               {formations.map((formation) => (
                 <li key={formation.id} className="tkf-list__row">
                   <span>
-                    <strong>{formation.name}</strong> {!formation.complete && <span className="tkf-badge">Under strength</span>}
+                    <strong>{formation.name}</strong>{" "}
+                    {!formation.complete && (
+                      <span className="tkf-badge">Under strength</span>
+                    )}
                   </span>
                   <span className="tkf-hint">
-                    {formation.units.map((unit) => unit.name).join(", ")} · {String(formation.requisition)}
+                    {formation.units.map((unit) => unit.name).join(", ")} ·{" "}
+                    {String(formation.requisition)}
                   </span>
                 </li>
               ))}

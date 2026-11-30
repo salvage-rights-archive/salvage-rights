@@ -7,16 +7,25 @@ import { WEAPONS } from "./catalog";
 import type { Defence, Weapon } from "./types";
 
 /** Hits that only stress the armour before a weapon of this rating can get through. Zero means it opens at once. */
-export const hitsToOpen = (weaponRating: number, defensiveRating: number): number =>
-  Math.max(0, defensiveRating - weaponRating);
+export const hitsToOpen = (
+  weaponRating: number,
+  defensiveRating: number,
+): number => Math.max(0, defensiveRating - weaponRating);
 
 /** Penetrating hits needed to take the integrity track down. */
 export const hitsToDestroy = (integrity: number, damage: number): number =>
-  damage <= 0 ? Number.POSITIVE_INFINITY : Math.ceil(Math.max(0, integrity) / damage);
+  damage <= 0
+    ? Number.POSITIVE_INFINITY
+    : Math.ceil(Math.max(0, integrity) / damage);
 
 /** Every hit needed to destroy one facing, assuming the same weapon and no criticals. */
-export const hitsToKill = (weaponRating: number, defence: Defence, damage: number): number =>
-  hitsToOpen(weaponRating, defence.rating) + hitsToDestroy(defence.integrity, damage);
+export const hitsToKill = (
+  weaponRating: number,
+  defence: Defence,
+  damage: number,
+): number =>
+  hitsToOpen(weaponRating, defence.rating) +
+  hitsToDestroy(defence.integrity, damage);
 
 export interface StressRow {
   readonly weapon: string;
@@ -37,4 +46,6 @@ export const stressRow = (weapon: Weapon, defence: Defence): StressRow => ({
 
 /** The whole catalogue against one facing, strongest first. */
 export const stressTable = (defence: Defence): StressRow[] =>
-  WEAPONS.map((weapon) => stressRow(weapon, defence)).sort((a, b) => b.rating - a.rating);
+  WEAPONS.map((weapon) => stressRow(weapon, defence)).sort(
+    (a, b) => b.rating - a.rating,
+  );

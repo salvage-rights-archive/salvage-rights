@@ -3,18 +3,30 @@
 import type { Arc, Defence, Facing, SpaceArc, UnitDesign } from "./types";
 
 export const GROUND_ARCS: readonly Facing[] = ["front", "side", "rear"];
-export const SPACE_ARCS: readonly SpaceArc[] = ["fore", "aft", "port", "starboard", "dorsal", "ventral"];
+export const SPACE_ARCS: readonly SpaceArc[] = [
+  "fore",
+  "aft",
+  "port",
+  "starboard",
+  "dorsal",
+  "ventral",
+];
 export const ALL_ARCS: readonly Arc[] = [...GROUND_ARCS, ...SPACE_ARCS];
 
 /** The arcs a record prints and plays with: its own list, or the simplified three. */
-export const arcsFor = (design: Pick<UnitDesign, "arcs">): readonly Arc[] => design.arcs ?? GROUND_ARCS;
+export const arcsFor = (design: Pick<UnitDesign, "arcs">): readonly Arc[] =>
+  design.arcs ?? GROUND_ARCS;
 
 /** The defence on one arc, or undefined when the record does not carry that arc. */
-export const defenceOf = (design: UnitDesign, arc: Arc): Defence | undefined => design.defence[arc];
+export const defenceOf = (design: UnitDesign, arc: Arc): Defence | undefined =>
+  design.defence[arc];
 
 /** Every rating on the record, summed: the armour bill and the requisition price both use this. */
 export const totalRating = (design: Pick<UnitDesign, "defence">): number =>
-  Object.values(design.defence).reduce((sum, defence) => sum + (defence?.rating ?? 0), 0);
+  Object.values(design.defence).reduce(
+    (sum, defence) => sum + (defence?.rating ?? 0),
+    0,
+  );
 
 const LABELS: Readonly<Record<Arc, string>> = {
   front: "Front",
@@ -30,4 +42,5 @@ const LABELS: Readonly<Record<Arc, string>> = {
 
 export const arcLabel = (arc: Arc): string => LABELS[arc];
 
-export const arcIsSpace = (arc: Arc): boolean => (SPACE_ARCS as readonly string[]).includes(arc);
+export const arcIsSpace = (arc: Arc): boolean =>
+  (SPACE_ARCS as readonly string[]).includes(arc);

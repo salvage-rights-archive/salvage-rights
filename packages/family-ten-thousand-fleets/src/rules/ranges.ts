@@ -30,19 +30,28 @@ export const SPACE_BANDS: readonly BandRow[] = [
   { band: "strategic", maxKm: Number.POSITIVE_INFINITY, modifier: 8 },
 ];
 
-export const bandFor = (distanceKm: number, environment: Environment): RangeBand => {
+export const bandFor = (
+  distanceKm: number,
+  environment: Environment,
+): RangeBand => {
   const rows = environment === "ground" ? GROUND_BANDS : SPACE_BANDS;
   const row = rows.find((candidate) => distanceKm <= candidate.maxKm);
   return row?.band ?? "strategic";
 };
 
 export const rangeModifier = (band: RangeBand): number => {
-  const row = [...GROUND_BANDS, ...SPACE_BANDS].find((candidate) => candidate.band === band);
+  const row = [...GROUND_BANDS, ...SPACE_BANDS].find(
+    (candidate) => candidate.band === band,
+  );
   return row?.modifier ?? 0;
 };
 
 /** A weapon can fire only inside its own effective range and only in an environment it lists. */
-export const inRange = (weapon: Weapon, distanceKm: number, environment: Environment): boolean => {
+export const inRange = (
+  weapon: Weapon,
+  distanceKm: number,
+  environment: Environment,
+): boolean => {
   const max = weapon.rangeKm[environment];
   return max !== undefined && distanceKm >= 0 && distanceKm <= max;
 };

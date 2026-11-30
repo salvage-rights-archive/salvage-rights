@@ -24,7 +24,12 @@ const tyro = (id: string, name: string): UnitDesign => {
 function OpenBeta() {
   const navigate = useNavigate();
   return (
-    <button type="button" onClick={() => { navigate("/?unit=beta"); }}>
+    <button
+      type="button"
+      onClick={() => {
+        navigate("/?unit=beta");
+      }}
+    >
       Open beta
     </button>
   );
@@ -48,20 +53,28 @@ describe("record sheet pilots", () => {
     await user.type(alphaName, "Arc Sandhurst");
     await waitFor(async () => {
       const units = await storage.listUnits();
-      expect(units.find((unit) => unit.id === "alpha")?.pilot?.name).toBe("Arc Sandhurst");
+      expect(units.find((unit) => unit.id === "alpha")?.pilot?.name).toBe(
+        "Arc Sandhurst",
+      );
     });
 
     await user.click(screen.getByRole("button", { name: "Open beta" }));
 
-    const betaName = (await screen.findByLabelText("Pilot name")) as HTMLInputElement;
+    const betaName = (await screen.findByLabelText(
+      "Pilot name",
+    )) as HTMLInputElement;
     expect(betaName.value).toBe("");
     expect((await storage.getUnit("beta"))?.pilot).toBeUndefined();
 
     await user.type(betaName, "Pika");
     await waitFor(async () => {
       const units = await storage.listUnits();
-      expect(units.find((unit) => unit.id === "alpha")?.pilot?.name).toBe("Arc Sandhurst");
-      expect(units.find((unit) => unit.id === "beta")?.pilot?.name).toBe("Pika");
+      expect(units.find((unit) => unit.id === "alpha")?.pilot?.name).toBe(
+        "Arc Sandhurst",
+      );
+      expect(units.find((unit) => unit.id === "beta")?.pilot?.name).toBe(
+        "Pika",
+      );
     });
   });
 });

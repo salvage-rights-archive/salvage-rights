@@ -2,8 +2,18 @@ import { describe, expect, it } from "vitest";
 import { buildUnit } from "../rules/construction";
 import { sampleUnitById, SAMPLE_UNITS } from "../rules/data";
 import type { UnitDesign } from "../rules/types";
-import { initialCounters, playUnitFor, spendAmmo, spendBattery } from "./counters";
-import { formationsOf, FORMATION_SIZE, formationName, forceRequisition } from "./formations";
+import {
+  initialCounters,
+  playUnitFor,
+  spendAmmo,
+  spendBattery,
+} from "./counters";
+import {
+  formationsOf,
+  FORMATION_SIZE,
+  formationName,
+  forceRequisition,
+} from "./formations";
 import {
   blankPilot,
   canPilot,
@@ -15,7 +25,13 @@ import {
   PSYCHIC_POWERS,
   traitsFor,
 } from "./pilots";
-import { DEFAULT_STAR, STAR_CLASSES, TERRAIN, terrainFor, tileLight } from "./terrain";
+import {
+  DEFAULT_STAR,
+  STAR_CLASSES,
+  TERRAIN,
+  terrainFor,
+  tileLight,
+} from "./terrain";
 
 const tyro = (): UnitDesign => {
   const found = sampleUnitById("t3-tyro");
@@ -26,21 +42,39 @@ const tyro = (): UnitDesign => {
 describe("pilots", () => {
   it("starts every pilot with base skills, whether or not the RPG is in play", () => {
     const pilot = blankPilot("p1");
-    expect(pilot.skills).toEqual({ gunnery: DEFAULT_SKILL, piloting: DEFAULT_SKILL });
+    expect(pilot.skills).toEqual({
+      gunnery: DEFAULT_SKILL,
+      piloting: DEFAULT_SKILL,
+    });
     expect(pilotSummary(pilot)[1]).toBe("Gunnery 4, Piloting 4");
   });
 
   it("keeps a race to the classes it flies", () => {
     const pilot = blankPilot("p1");
-    expect(canPilot({ ...pilot, raceId: "alukan" }, { class: "air" })).toBe(false);
-    expect(canPilot({ ...pilot, raceId: "alukan" }, { class: "mech" })).toBe(true);
-    expect(canPilot({ ...pilot, raceId: "torean" }, { class: "spacecraft" })).toBe(true);
-    expect(canPilot({ ...pilot, raceId: "torean" }, { class: "infantry" })).toBe(false);
-    expect(canPilot({ ...pilot, raceId: "leshii" }, { class: "spacecraft" })).toBe(false);
+    expect(canPilot({ ...pilot, raceId: "alukan" }, { class: "air" })).toBe(
+      false,
+    );
+    expect(canPilot({ ...pilot, raceId: "alukan" }, { class: "mech" })).toBe(
+      true,
+    );
+    expect(
+      canPilot({ ...pilot, raceId: "torean" }, { class: "spacecraft" }),
+    ).toBe(true);
+    expect(
+      canPilot({ ...pilot, raceId: "torean" }, { class: "infantry" }),
+    ).toBe(false);
+    expect(
+      canPilot({ ...pilot, raceId: "leshii" }, { class: "spacecraft" }),
+    ).toBe(false);
   });
 
   it("names the four peoples of the academy rather than placeholders", () => {
-    expect(PILOT_RACES.map((race) => race.name)).toEqual(["Human", "Torean", "Alu'kan", "LeShaii"]);
+    expect(PILOT_RACES.map((race) => race.name)).toEqual([
+      "Human",
+      "Torean",
+      "Alu'kan",
+      "LeShaii",
+    ]);
     expect(PILOT_RACES.every((race) => !race.provisional)).toBe(true);
   });
 
@@ -55,7 +89,9 @@ describe("pilots", () => {
         ids.add(trait.id);
       }
     }
-    expect(traitsFor("torean").map((trait) => trait.name)).toContain("Light Frame");
+    expect(traitsFor("torean").map((trait) => trait.name)).toContain(
+      "Light Frame",
+    );
   });
 
   it("prints a race trait on the sheet", () => {
@@ -77,20 +113,29 @@ describe("pilots", () => {
   });
 
   it("makes psychics and cybernetics exclusive", () => {
-    const both = normalisePilot({ ...blankPilot("p1"), psychic: "foresight", cybernetics: ["targeting-eye"] });
+    const both = normalisePilot({
+      ...blankPilot("p1"),
+      psychic: "foresight",
+      cybernetics: ["targeting-eye"],
+    });
     expect(both.psychic).toBe("foresight");
     expect(both.cybernetics).toBeUndefined();
   });
 
   it("counts an implant on top of the base skill, not instead of it", () => {
-    const pilot = normalisePilot({ ...blankPilot("p1"), cybernetics: ["targeting-eye"] });
+    const pilot = normalisePilot({
+      ...blankPilot("p1"),
+      cybernetics: ["targeting-eye"],
+    });
     expect(pilot.skills.gunnery).toBe(4);
     expect(effectiveSkills(pilot).gunnery).toBe(5);
   });
 
   it("keeps one power per psychic and names it on the sheet", () => {
     expect(PSYCHIC_POWERS).toHaveLength(3);
-    const lines = pilotSummary(normalisePilot({ ...blankPilot("p1"), psychic: "mindlink" }));
+    const lines = pilotSummary(
+      normalisePilot({ ...blankPilot("p1"), psychic: "mindlink" }),
+    );
     expect(lines.join(" ")).toContain("one power per game");
   });
 });
@@ -147,7 +192,14 @@ describe("counters", () => {
       mass: 100000,
       thrust: 2,
       armourTypeId: "warship",
-      armour: { fore: 16, aft: 8, port: 10, starboard: 10, dorsal: 6, ventral: 6 },
+      armour: {
+        fore: 16,
+        aft: 8,
+        port: 10,
+        starboard: 10,
+        dorsal: 6,
+        ventral: 6,
+      },
       arcs: ["fore", "aft", "port", "starboard", "dorsal", "ventral"],
       weapons: [],
       crew: 800,

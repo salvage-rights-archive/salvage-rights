@@ -1,6 +1,6 @@
 # Ten Thousand Fleets — manufacturers and makers
 
-Status: **reference, 2026-11-30**. Every company named in the captured chapters up to 139, plus the entries in
+Status: **reference, 2026-11-30**. Every company named in the captured chapters up to 140, plus the entries in
 David's mech workbook, what each one builds, and where it shows up in this package. Internal reference: see
 [`species/README.md`](species/README.md) for handling and licensing. Nothing here may be copied to the public
 site beyond the factory names already used in the catalogue.
@@ -27,10 +27,10 @@ houses, and why the catalogue treats makers as flavour rather than as a construc
 | **Centauran Optics** | L-27 light lasers (two on a Tyro, four fire-linked on a Janissary); mech-scale laser rifles; the Kestrel's arm-mounted heavy laser | Workbook; ch. 129 | `light-laser` (proxy), `co-4-laser-rifle` |
 | **IMT** | Plasma accelerator; plasma blade; plasma shield generator; railgun; the Riptide's scaled-up plasma cannon | Workbook; ch. 36, 55, 73, 84, 113 | `plasma-accelerator`, `plasma-blade`, `railgun` |
 | **Thermic Labs** | Mech-grade flamethrower with a 750-litre tank; snub-nosed war pattern; a standalone infantry version demonstrated by DeVault | Workbook; ch. 55, 60, 95, 100, 101 | `flamethrower` |
-| **Kotetsu Sonics** | Ultrasonic claws, sold as an aftermarket swap for the last finger joint (four on a Riptide) | Workbook; ch. 28, 117 | `ultrasonic-claws` |
-| **Astra Labs** | Fourth-generation metallic-hydrogen vectoring thrusters; lighter and denser fuel than a drop pack | Workbook; ch. 108, 127 | `thrust` (construction), drop-pack fluff |
+| **Kotetsu Sonics** | Ultrasonic claws, sold as an aftermarket swap for the last finger joint (four on a Riptide); junior executives work the imperial court | Workbook; ch. 28, 117, 140 | `ultrasonic-claws` |
+| **Astra Labs** | Fourth-generation metallic-hydrogen vectoring thrusters; lighter and denser fuel than a drop pack; a facility and a test pilot on Luna | Workbook; ch. 108, 127, 140 | `thrust` (construction), drop-pack fluff |
 | **RSiNC** | Ceramic plate armour, light through heavy, with an ablative coat on fourth-generation suits; the Lady Ren's white and gold plates | Workbook; ch. 61, 84, 85 | armour type `rsinc` |
-| **Autenrieth-Fujita Corporation** | YF-4 Megaera prototype; DF-4 Erinyes; control ships and remote mech programmes; AI (Egeria) | Workbook; ch. 42, 59, 136 | threats `pirate-queen-megaera`, `singularity-erinyes`, `singularity-control-ship` |
+| **Autenrieth-Fujita Corporation** | YF-4 Megaera prototype; DF-4 Erinyes; control ships and remote mech programmes; AI (Egeria); issues its own invitations at court | Workbook; ch. 42, 59, 136, 140 | threats `pirate-queen-megaera`, `singularity-erinyes`, `singularity-control-ship` |
 | **Livingston-Baylies Manufacturing** | Mech parts and bulk production; merged into Autenrieth-Fujita; the older line the Erinyes replaces | ch. 23, 64, 136 | fluff |
 | **Rydin Heavy Industries (RHI)** | Asteroid-belt mining rights; moving into large-scale mech production; long-time rival of the Autenrieths | ch. 59 | fluff |
 

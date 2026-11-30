@@ -1,5 +1,11 @@
 import "fake-indexeddb/auto";
-import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router";
 import { IDBFactory } from "fake-indexeddb";
@@ -22,14 +28,20 @@ describe("unit builder", () => {
       </MemoryRouter>,
     );
 
-    expect(await screen.findByRole("heading", { name: "Build a unit" })).toBeTruthy();
-    const save = screen.getByRole("button", { name: "Save unit" }) as HTMLButtonElement;
+    expect(
+      await screen.findByRole("heading", { name: "Build a unit" }),
+    ).toBeTruthy();
+    const save = screen.getByRole("button", {
+      name: "Save unit",
+    }) as HTMLButtonElement;
     await waitFor(() => {
       expect(save.disabled).toBe(false);
     });
 
     await user.type(screen.getByLabelText("Name"), "Test Walker");
-    fireEvent.change(screen.getByLabelText("Mass budget (t)"), { target: { value: "1" } });
+    fireEvent.change(screen.getByLabelText("Mass budget (t)"), {
+      target: { value: "1" },
+    });
 
     expect(await screen.findByText(/The parts use/)).toBeTruthy();
     expect(save.disabled).toBe(false);
