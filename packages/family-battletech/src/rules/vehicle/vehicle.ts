@@ -13,6 +13,8 @@ import type { MechRecord, Mount, OfficialMark, TechBase } from "../mech";
 import { engineTons } from "../mech";
 import { own, tidy } from "../walk";
 
+export { SMALL_BIN, ammoIdOf } from "../vehicle-shared";
+
 export type { MotiveId, MotiveRow };
 
 /** One weapon, ammunition bin or other item on the vehicle. `location` is one of `mountLocations`; one the vehicle lacks is kept. */
@@ -284,9 +286,6 @@ export function armorTonsFor(type: string, points: number): number | null {
 
 // ---- Equipment ------------------------------------------------------------------------------------------------------------------
 
-/** Words that make a machine gun or nail and rivet gun bin a half ton at least (p. 107). */
-export const SMALL_BIN = /(^|-)(machine-gun|nail-rivet|nail|rivet)(-|$)/;
-
 export interface ItemFacts {
   row: EquipmentRow | undefined;
   /** Weight in tons; null where we cannot weigh the item (not in our table, or a weight that depends on more than we know here). */
@@ -333,9 +332,6 @@ export function itemFacts(mount: VehicleMount, record: VehicleRecord, catalog: C
   const weapon = row.kind === "weapon";
   return { row, tons, slots, heat: by?.heat ?? row.heat ?? 0, energy: row.heavyEnergy === true || (weapon && groupOf(row).id === "energy"), ammo, weapon };
 }
-
-/** The rows of a weapon's ammunition in the catalog: `ammo-` and the weapon's id. */
-export const ammoIdOf = (weaponId: string): string => `ammo-${weaponId}`;
 
 /** Heat of every energy weapon fired together: the number of heat sinks the unit needs (p. 104). */
 export function energyHeat(record: VehicleRecord, catalog: Catalog): number {
