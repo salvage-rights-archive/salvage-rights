@@ -37,9 +37,10 @@ Niemitz authorises an open release in writing.
 
 A build must not mix licenses in a way that removes a component's protections.
 
-- The public `free` edition is GPL because it includes the GPL BattleTech family. It does **not** include
-  the proprietary Ten Thousand Fleets family.
-- The `ten-thousand-fleets` edition is the proprietary 10KF build and contains no GPL family.
+- The public `free` edition carries the GPL BattleTech family and the proprietary Ten Thousand Fleets
+  family. Each family keeps its own license; the free build does not relicense 10KF. 10KF appears there
+  as its coming-soon tile until its interface ships.
+- The `ten-thousand-fleets` edition is the standalone proprietary 10KF build and contains no GPL family.
 - The `dev` edition includes both for local development only; it is not published.
 
 If a new component is added, put its license in its own `package.json` and `LICENSE`, and add it to the

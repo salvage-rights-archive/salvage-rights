@@ -49,8 +49,11 @@ function SoonGame({ game }: { game: GameManifest }) {
 export function ComingFamilyTile({ family }: { family: FamilyManifest }) {
   const [failed, setFailed] = useState(false);
   const artwork = failed ? undefined : family.artwork;
+  const license = family.credits.license.startsWith("UNLICENSED")
+    ? "Proprietary — all rights reserved"
+    : family.credits.license;
   return (
-    <li className="sr-coming" data-testid="family-coming">
+    <li className="sr-coming" data-testid="family-coming" data-accent={family.accent}>
       {artwork && (
         <img
           className="sr-coming__art"
@@ -67,6 +70,7 @@ export function ComingFamilyTile({ family }: { family: FamilyManifest }) {
         <h3 className="sr-coming__name">{family.name}</h3>
         <p className="sr-coming__mark">Coming soon</p>
         <p className="sr-coming__blurb">{family.blurb}</p>
+        <p className="sr-coming__license">{license}</p>
         {artwork && <p className="sr-coming__credit">Artwork: {artwork.credit}</p>}
       </div>
     </li>

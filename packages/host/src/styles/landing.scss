@@ -92,28 +92,49 @@
   }
 }
 
-// Families with no game to open yet, under the tiles: not links, so a dashed border and no fill, like a coming-soon game.
+// Families with no game to open yet, under the tiles: the same clipped surface as a game tile, with the family's
+// accent line, so the coming game belongs on the page instead of reading as an afterthought.
 .sr-coming-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(20rem, 100%), 1fr));
+  grid-template-columns: 1fr;
   gap: var(--sr-space-3);
-  margin: var(--sr-space-3) 0 0;
+  margin: var(--sr-space-4) 0 0;
   padding: 0;
   list-style: none;
 }
 
 .sr-coming {
-  display: flex;
+  --coming-accent: var(--sr-line-strong);
+  position: relative;
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
   align-items: center;
-  gap: var(--sr-space-3);
+  gap: var(--sr-space-4);
   min-width: 0;
-  padding: var(--sr-space-3);
-  border: var(--sr-border) dashed var(--sr-line-strong);
+  padding: var(--sr-space-4);
+  border: var(--sr-border) solid var(--sr-line-strong);
+  border-top: 4px solid var(--coming-accent);
+  background: var(--sr-surface);
+  color: var(--sr-ink);
+  clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%);
+
+  &[data-accent="patina"] {
+    --coming-accent: var(--sr-patina);
+  }
+
+  &[data-accent="hazard"] {
+    --coming-accent: var(--sr-hazard);
+  }
+
+  &[data-accent="info"] {
+    --coming-accent: var(--sr-info);
+  }
 
   &__art {
-    flex: none;
-    width: 6rem;
+    justify-self: center;
+    width: 7.5rem;
     height: auto;
+    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .45));
   }
 
   &__text {
@@ -122,12 +143,20 @@
 
   &__name {
     margin: 0;
-    font-size: 1.5rem;
+    font-family: var(--sr-font-stencil);
+    font-size: clamp(1.35rem, 4vw, 1.75rem);
+    line-height: 1.05;
+    text-wrap: balance;
   }
 
   &__mark {
-    margin: var(--sr-space-1) 0;
+    display: inline-block;
+    margin: var(--sr-space-2) 0;
+    padding: .1rem .45rem;
+    border: var(--sr-border) solid var(--sr-line-strong);
+    border-radius: var(--sr-radius-tag);
     font-family: var(--sr-font-tag);
+    font-size: .72rem;
     letter-spacing: .12em;
     text-transform: uppercase;
     color: var(--sr-patina);
@@ -138,15 +167,25 @@
     color: var(--sr-ink-muted);
   }
 
-  &__credit {
+  &__license {
     margin: var(--sr-space-2) 0 0;
-    color: var(--sr-ink-muted);
+    color: var(--sr-patina);
     font-size: .85rem;
   }
 
+  &__credit {
+    margin: var(--sr-space-1) 0 0;
+    color: var(--sr-ink-muted);
+    font-size: .8rem;
+  }
+
   @media (max-width: 359px) {
-    flex-direction: column;
-    align-items: flex-start;
+    grid-template-columns: 1fr;
+    gap: var(--sr-space-3);
+
+    &__art {
+      width: 6rem;
+    }
   }
 }
 
