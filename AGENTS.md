@@ -14,7 +14,8 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 - The 10KF rules engine is built and tested in `packages/family-ten-thousand-fleets/src/rules/`: 14 rules tests, combat, ranges, construction, Requisition points, and eight worked units.
 - There is **no 10KF UI yet**: no routes, builder, record sheet, print layout, force roster, or table tracker. The family manifest is still `ready: false`.
 - The public site is https://salvage-rights-archive.github.io/salvage-rights/. It serves the `free` edition with the BattleTech tools and the 10KF coming-soon tile.
-- Work commit before this handoff: `b817a64` on `main`.
+- The 10KF tile uses AI-generated placeholder key art until David supplies final artwork; the card credits it as placeholder.
+- Latest work commits: `b817a64` (tile blurbs) and `39d04c3` (placeholder key art) on `main`.
 - `npm run check` passes: typecheck, lint, 2,037 tests, edition gates, and both builds.
 - `.github/workflows/pages.yml` deploys `dist/free` from `main`; the latest Pages run completed successfully.
 
