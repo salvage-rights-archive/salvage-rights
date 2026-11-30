@@ -28,8 +28,11 @@ export interface SavedForce {
   readonly unitIds: readonly string[];
 }
 
+export type PlayPhase = "command" | "movement" | "attack" | "end";
+
 export interface PlayState {
   readonly turn: number;
+  readonly phase: PlayPhase;
   readonly terrainId: TerrainId;
   readonly starClass: StarClassId;
   readonly units: Readonly<Record<string, PlayUnit>>;
@@ -37,6 +40,7 @@ export interface PlayState {
 
 export const DEFAULT_PLAY: PlayState = {
   turn: 1,
+  phase: "command",
   terrainId: "countryside",
   starClass: "m",
   units: {},
@@ -197,7 +201,12 @@ export const playFor = (
 ): PlayState => {
   const kept = existing ?? DEFAULT_PLAY;
   const tracks: Record<string, PlayUnit> = {};
-  for (const unit of units)
-    tracks[unit.id] = kept.units[unit.id] ?? playUnitFor(unit.design);
-  return { ...kept, units: tracks };
+  for (const unit of units) {
+    const fresh = playUnitFor(unit.design);
+    const old = kept.units[unit.id];
+    // Records saved before unit nerve existed have no `morale`; a unit starts steady rather than undefined.
+    tracks[unit.id] =
+      old === undefined ? fresh : { ...fresh, ...old, morale: old.morale ?? "steady" };
+  }
+  return { ...kept, phase: kept.phase ?? "command", units: tracks };
 };

@@ -28,6 +28,9 @@ const HABITAT_LABELS: Readonly<Record<Habitat, string>> = {
 
 const KINDS: readonly LifeKind[] = ["flora", "fauna", "xeno"];
 
+const signed = (value: number): string =>
+  value > 0 ? `+${String(value)}` : String(value);
+
 // Grouped once at load: the page used to filter the whole list again on every render.
 const FORMS_BY_KIND: Readonly<Record<LifeKind, readonly Lifeform[]>> = {
   flora: LIFEFORMS.filter((form) => form.kind === "flora"),
@@ -53,8 +56,11 @@ export default function RpgBestiaryPage() {
           <strong>Wounds</strong> is what one creature or colony can take;{" "}
           <strong>Defence</strong> is what an attack must beat;{" "}
           <strong>Attack</strong> is what it does to a character, and the damage
-          is Wounds. A swarm uses one track for the whole swarm, and small arms
-          do it one Wound whatever the margin — bring fire.
+          is Wounds. <strong>Reaction</strong> modifies the 2D6 that says how it
+          opens, and <strong>morale</strong> modifies the check its survivors
+          make at the first casualty. A swarm uses one track for the whole
+          swarm, and small arms do it one Wound whatever the margin — bring
+          fire.
         </p>
         <p className="tkf-hint">
           Entries marked provisional carry our numbers; the behaviour and the
@@ -115,7 +121,8 @@ export default function RpgBestiaryPage() {
                 </ul>
                 <p className="tkf-hint">
                   Chapters {form.chapters.join(", ")}. Initiative{" "}
-                  {String(form.initiative)}.
+                  {String(form.initiative)}. Reaction {signed(form.reaction)},
+                  morale {signed(form.morale)}.
                   {form.attack === undefined
                     ? " It has no attack."
                     : ` ${form.attack.name}, ${form.attack.reach}.`}

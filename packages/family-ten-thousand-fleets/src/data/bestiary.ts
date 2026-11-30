@@ -37,6 +37,10 @@ export interface Lifeform {
   readonly wounds: number;
   readonly defence: number;
   readonly initiative: number;
+  /** Added to the 2D6 reaction roll when a party meets it. */
+  readonly reaction: number;
+  /** Added to its 2D6 morale check when the group takes its first casualty. */
+  readonly morale: number;
   readonly attack?: LifeAttack;
   readonly traits: readonly LifeTrait[];
   /** How many a table meets, as dice. */
@@ -62,6 +66,8 @@ export const LIFEFORMS: readonly Lifeform[] = [
     habitat: "jungle",
     size: "huge",
     threat: "high",
+    reaction: -4,
+    morale: 4,
     wounds: 24,
     defence: 9,
     initiative: 2,
@@ -101,6 +107,8 @@ export const LIFEFORMS: readonly Lifeform[] = [
     habitat: "jungle",
     size: "huge",
     threat: "extreme",
+    reaction: 3,
+    morale: 2,
     wounds: 30,
     defence: 12,
     initiative: 6,
@@ -140,6 +148,8 @@ export const LIFEFORMS: readonly Lifeform[] = [
     habitat: "estuary",
     size: "tiny",
     threat: "moderate",
+    reaction: 2,
+    morale: 3,
     wounds: 8,
     defence: 13,
     initiative: 9,
@@ -179,6 +189,8 @@ export const LIFEFORMS: readonly Lifeform[] = [
     habitat: "highlands",
     size: "large",
     threat: "low",
+    reaction: -2,
+    morale: -1,
     wounds: 18,
     defence: 10,
     initiative: 3,
@@ -213,6 +225,8 @@ export const LIFEFORMS: readonly Lifeform[] = [
     habitat: "estuary",
     size: "huge",
     threat: "extreme",
+    reaction: 2,
+    morale: 2,
     wounds: 40,
     defence: 13,
     initiative: 5,
@@ -252,6 +266,8 @@ export const LIFEFORMS: readonly Lifeform[] = [
     habitat: "station",
     size: "tiny",
     threat: "none",
+    reaction: -3,
+    morale: -3,
     wounds: 2,
     defence: 12,
     initiative: 7,
@@ -280,6 +296,8 @@ export const LIFEFORMS: readonly Lifeform[] = [
     habitat: "highlands",
     size: "small",
     threat: "none",
+    reaction: -4,
+    morale: 4,
     wounds: 1,
     defence: 8,
     initiative: 1,
@@ -308,6 +326,8 @@ export const LIFEFORMS: readonly Lifeform[] = [
     habitat: "station",
     size: "tiny",
     threat: "high",
+    reaction: 0,
+    morale: 3,
     wounds: 1,
     defence: 15,
     initiative: 1,
@@ -337,6 +357,8 @@ export const LIFEFORMS: readonly Lifeform[] = [
     habitat: "station",
     size: "tiny",
     threat: "none",
+    reaction: -3,
+    morale: -2,
     wounds: 1,
     defence: 12,
     initiative: 8,
@@ -360,6 +382,8 @@ export const LIFEFORMS: readonly Lifeform[] = [
     habitat: "jungle",
     size: "medium",
     threat: "low",
+    reaction: -3,
+    morale: 3,
     wounds: 6,
     defence: 8,
     initiative: 1,

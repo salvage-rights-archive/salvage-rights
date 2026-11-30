@@ -26,6 +26,7 @@ import {
   skillCost,
 } from "../rules/advancement";
 import { COVERS } from "../rules/personal";
+import { MORALE_BASE, moraleTarget } from "../rules/morale";
 
 const signed = (value: number): string =>
   value > 0 ? `+${String(value)}` : value === 0 ? "—" : String(value);
@@ -497,6 +498,35 @@ export default function RpgRulesPage() {
           track, and small arms do it a single Wound whatever the margin — fire
           is the answer. The bestiary carries the stat lines and a d6 table for
           jungle, estuary, highlands and station.
+        </p>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="rpg-nerve">
+        <h2 id="rpg-nerve">Reaction and morale</h2>
+        <p>
+          Before the first exchange, roll 2D6 + the creature&apos;s reaction
+          modifier. A result of 3 or less is hostile: it attacks. On 4–5 it
+          closes without striking; on 6–8 it watches; on 9–10 it withdraws; on
+          11 or more it ignores the party. A watching, withdrawing or ignoring
+          creature does not strike back until the player shoots, which settles
+          the question. A withdrawing group can be let go, and the scene takes
+          its success outcome without a fight.
+        </p>
+        <p>
+          The first time one of a group drops, every survivor makes a morale
+          check: 2D6 + its morale modifier against {String(MORALE_BASE)}, raised
+          by 2 when half the group is already down. A failure by 1 or 2 leaves
+          it shaken — it takes one less on its attacks — and a failure by 3 or
+          more breaks it, and it runs. The encounter is won when nothing is left
+          standing or willing to fight. The modifiers are printed on each
+          bestiary entry, so a predator and a herd animal answer the same roll
+          differently.
+        </p>
+        <p className="tkf-hint">
+          Proposal. The capture gives behaviour, not numbers: the reaction and
+          morale modifiers are ours, set so a spiked terror stands and a mole
+          rat does not. Pressure {String(moraleTarget(1))} is a bad turn;{" "}
+          {String(moraleTarget(2))} is half the group down.
         </p>
       </section>
 

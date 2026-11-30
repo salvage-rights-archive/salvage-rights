@@ -24,6 +24,12 @@ Built:
   store for units, force and play state, and a printed record sheet whose equipment sits above a paper doll.
 - A pilot record with base skills, the four academy peoples (Human, Torean, Alu'kan, LeShaii), psychics and
   cybernetics kept exclusive, and an optional RPG layer; terrain and star-class data for map tiles.
+- Reaction and morale in both games (`rules/morale.ts`): the opening reaction table, the quality morale check,
+  shaken/broken states, creature modifiers, and a Play page phase stepper, dice tray, first contact and
+  per-unit nerve. The RPG encounter rolls reaction, breaks on the first casualty and can let a withdrawing
+  group go.
+- The videogame plan (`15-videogame-plan.md`): a separate simulation app with a first-person cockpit and an
+  optional over-the-shoulder camera, sharing a headless rules core with this app.
 
 Not built:
 
@@ -31,6 +37,7 @@ Not built:
 - Map tiles or a tile builder; the terrain data and the plan exist, the art does not.
 - RPG advancement, saved character rosters, and multi-crew rosters.
 - Final artwork, and the setting's real race names and psychic powers (waiting on David).
+- The Tacticalis simulation itself. `15-videogame-plan.md` is the plan; no game code exists yet.
 
 ### Public site today
 

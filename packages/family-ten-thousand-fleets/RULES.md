@@ -93,6 +93,29 @@ Mortars and guns fire at a hex rather than a facing. The procedure is in `src/ru
 6. **Battery budget.** A scenario gives each side a number of off-table barrages, called at the start of a turn and
    landing at its end. That is the whole counter-battery rule for now.
 
+## 3b. Reaction and morale
+
+Both rolls are 2D6. The code is `src/rules/morale.ts`; the play tracker and the RPG encounter use it.
+
+**Reaction.** Before the first shot, 2D6 + modifiers: quality (green −1, regular 0, veteran +1, elite +2),
+−2 if outnumbered, −1 if already hurt, +2 for a parley.
+
+| Total | The other side |
+| --- | --- |
+| 2–3 | Hostile: they mean to fight |
+| 4–5 | Closes, but does not strike this turn |
+| 6–8 | Watches |
+| 9–10 | Withdraws |
+| 11–12 | Ignores |
+
+A watching, withdrawing or ignoring force is provoked by the first shot. A withdrawing group can be let go; the
+RPG settles the scene on its success outcome when it is.
+
+**Morale.** 2D6 + quality against 8 + pressure: suppression uses the weapon's damage, a first casualty 0, half
+the group down +2, a bad turn +1. A success steadies a shaken unit; a failure by 1–2 shakes it (one less on
+attacks, may not advance); a failure by 3 or more breaks it, and it quits the field for the rest of the game.
+The Na'xir and the Singularity's remote frames never check, and neither does a rooted colony.
+
 ## 4. Construction
 
 A unit is a mass budget in tonnes. The parts may use less; they may never use more.

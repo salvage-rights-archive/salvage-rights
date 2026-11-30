@@ -13,6 +13,19 @@ import {
   isArtillery,
 } from "../rules/support";
 import { hitsToOpen } from "../rules/calibration";
+import {
+  MORALE_EFFECT,
+  MORALE_LABEL,
+  QUALITY_MORALE,
+  REACTION_DETAIL,
+  REACTION_LABEL,
+  moraleTarget,
+  type MoraleState,
+} from "../rules/morale";
+import type { Quality } from "../rules/types";
+
+const signed = (value: number): string =>
+  value > 0 ? `+${String(value)}` : String(value);
 
 const STRESS_WEAPONS = [
   "light-laser",
@@ -416,6 +429,97 @@ export default function RulesPage() {
           whether or not it penetrated. Artillery is called at the start of a
           turn and lands at the end of it; a scenario sets the battery budget.
         </p>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-reaction">
+        <h2 id="tkf-reaction">Reaction</h2>
+        <p>
+          Before the first shot, roll 2D6 and add the situation&apos;s modifier.
+          The result says how the other side opens; it does not take the choice
+          away from the table. Green troops are −1, veterans +1, elites +2;
+          being outnumbered is −2, already hurt is −1, and talking instead of
+          shooting is +2.
+        </p>
+        <table className="tkf-table">
+          <caption>First contact (2D6 + situation modifier)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Total</th>
+              <th scope="col">Reaction</th>
+              <th scope="col">What it does</th>
+            </tr>
+          </thead>
+          <tbody>
+            {(
+              [
+                ["2–3", "hostile"],
+                ["4–5", "closes"],
+                ["6–8", "watches"],
+                ["9–10", "withdraws"],
+                ["11–12", "ignores"],
+              ] as const
+            ).map(([range, band]) => (
+              <tr key={band}>
+                <th scope="row">{range}</th>
+                <td>{REACTION_LABEL[band]}</td>
+                <td>{REACTION_DETAIL[band]}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-morale">
+        <h2 id="tkf-morale">Morale</h2>
+        <p>
+          A unit checks morale when it is suppressed, takes its first casualty,
+          or is asked to do something its quality cannot carry. Roll 2D6 +
+          quality against {String(moraleTarget(0))} + pressure; a suppression
+          weapon&apos;s pressure is its damage. A success steadies a shaken
+          unit, a failure by 1 or 2 shakes it, and a failure by 3 or more breaks
+          it. A broken unit quits the field and does not rally this game. The
+          Na&apos;xir and the Singularity&apos;s remote frames never check.
+        </p>
+        <table className="tkf-table">
+          <caption>Quality modifier</caption>
+          <thead>
+            <tr>
+              <th scope="col">Quality</th>
+              <th scope="col">Modifier</th>
+            </tr>
+          </thead>
+          <tbody>
+            {(
+              ["green", "regular", "veteran", "elite"] as readonly Quality[]
+            ).map((quality) => (
+              <tr key={quality}>
+                <th scope="row">
+                  {quality.charAt(0).toUpperCase() + quality.slice(1)}
+                </th>
+                <td>{signed(QUALITY_MORALE[quality])}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <table className="tkf-table">
+          <caption>Nerve states</caption>
+          <thead>
+            <tr>
+              <th scope="col">State</th>
+              <th scope="col">Effect</th>
+            </tr>
+          </thead>
+          <tbody>
+            {(
+              ["steady", "shaken", "broken"] as readonly MoraleState[]
+            ).map((state) => (
+              <tr key={state}>
+                <th scope="row">{MORALE_LABEL[state]}</th>
+                <td>{MORALE_EFFECT[state]}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </section>
     </div>
   );

@@ -54,6 +54,8 @@ infantry, ground vehicles, air vehicles, warships, and other spacecraft.
 | [`11-setting-reference.md`](11-setting-reference.md)       | Worlds, polities, houses, honours, fleets and AI: the pick-list for scenario tables and RPG backgrounds, with chapter citations                                                             |
 | [`12-units-and-formations.md`](12-units-and-formations.md) | The order of battle: the ch. 103 squad/platoon/wing chart, fleets, named 'Mech squads, imperial and house guards, and named ships                                                           |
 | [`13-flora-and-fauna.md`](13-flora-and-fauna.md)           | The bestiary's eleven lifeforms with their chapters and our numbers, the four d6 encounter tables, and how the entries were built                                                           |
+| [`14-reaction-and-morale.md`](14-reaction-and-morale.md)   | The shared reaction table, the morale check and its states, creature modifiers, and where both show in the app                                                                              |
+| [`15-videogame-plan.md`](15-videogame-plan.md)             | The separate Tacticalis simulation: first-person cockpit and optional over-shoulder camera, engine gate, milestones, content, and the link back to the tabletop app                        |
 | [`HANDOFF.md`](HANDOFF.md)                                 | Session handoff: state, file map, verification, licensing, and the next cloud-session steps                                                                                                 |
 
 ## What is canon, what is proposal

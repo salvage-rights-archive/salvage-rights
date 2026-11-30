@@ -20,6 +20,7 @@ import {
   type SceneOutcome,
 } from "../data/campaign";
 import { defaultRng, type CheckResult, type Rng } from "./dice";
+import { isHoldingBack } from "./morale";
 import {
   exchange,
   nextRound,
@@ -369,6 +370,44 @@ export const fightRound = (
     settled: true,
     text: `${round} ${outcome.text}`,
     state: { ...settled, wounds, composure },
+  };
+};
+
+export type LetGoResult = FightRound | { readonly ok: false; readonly reason: string };
+
+/**
+ * A reaction of withdraws or ignores is the other side declining the fight. The table can let them go and take the
+ * scene's success outcome without throwing a die; a hostile party has to be fought or avoided another way.
+ */
+export const letThemGo = (
+  character: Character,
+  state: CampaignState,
+  at: string = new Date().toISOString(),
+): LetGoResult => {
+  const scene = currentScene(state);
+  const fight = state.encounter;
+  if (
+    scene === undefined ||
+    scene.kind !== "fight" ||
+    scene.fight === undefined
+  ) {
+    return { ok: false, reason: "This scene is not a fight." };
+  }
+  if (fight === undefined)
+    return { ok: false, reason: "Start the fight first." };
+  if (
+    fight.reaction === undefined ||
+    !isHoldingBack(fight.reaction.band)
+  ) {
+    return { ok: false, reason: "They are not withdrawing." };
+  }
+  const outcome = scene.fight.success;
+  const settled = settle(character, state, scene, outcome, true, undefined, at);
+  return {
+    ok: true,
+    settled: true,
+    text: `You let them go. ${outcome.text}`,
+    state: settled,
   };
 };
 
