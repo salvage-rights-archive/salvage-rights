@@ -158,3 +158,13 @@ Not yet in code (table procedures, not rules maths): initiative, hex movement an
 objectives, ammunition and battery tracking during play, and boarding. The fields for transport,
 fuel, batteries, and speed/thrust exist on the record so those procedures can be added without
 changing the data shape.
+
+## Licence and credits
+
+Ten Thousand Fleets is created by **David Niemitz**; the setting, names, designs, artwork, and story are his. The
+original tabletop rules in this file are by the **Salvage Rights Archive Team**, led by **Chris Fells**.
+
+Copyright © 2026 David Niemitz (setting and related material).
+Copyright © 2026 Salvage Rights Archive Team (this rules text). All rights reserved. This is not an open-source
+licence. No copying, modification, distribution, sublicensing, or commercial use without prior written permission.
+David Niemitz may commercialise the game or later release it under an open licence in writing.
