@@ -24,12 +24,15 @@ export const isArtillery = (weapon: Weapon): boolean =>
 export const isSuppression = (weapon: Weapon): boolean =>
   weapon.traits?.includes("suppression") ?? false;
 
-export const indirectWeapons = (): readonly Weapon[] =>
-  WEAPONS.filter(isIndirect);
-export const artilleryWeapons = (): readonly Weapon[] =>
-  WEAPONS.filter(isArtillery);
-export const suppressionWeapons = (): readonly Weapon[] =>
-  WEAPONS.filter(isSuppression);
+// The catalogue does not change while the page is open, so each list is filtered once at load; the pages ask for
+// these on every render.
+const INDIRECT_WEAPONS: readonly Weapon[] = WEAPONS.filter(isIndirect);
+const ARTILLERY_WEAPONS: readonly Weapon[] = WEAPONS.filter(isArtillery);
+const SUPPRESSION_WEAPONS: readonly Weapon[] = WEAPONS.filter(isSuppression);
+
+export const indirectWeapons = (): readonly Weapon[] => INDIRECT_WEAPONS;
+export const artilleryWeapons = (): readonly Weapon[] => ARTILLERY_WEAPONS;
+export const suppressionWeapons = (): readonly Weapon[] => SUPPRESSION_WEAPONS;
 
 /**
  * Target number for an indirect shot: 8 + the range band's modifier + 2 for firing blind, less one per spotter and

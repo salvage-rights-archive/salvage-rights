@@ -415,7 +415,16 @@ export const ARMOUR_TYPES: readonly ArmourType[] = [
   { id: "warship", name: "Warship Armour", massPerRating: 500, maxRating: 30 },
 ];
 
+// The catalogue is fixed, and the builder asks for a weapon by id inside loops over every mount, so the ids are
+// indexed once at load rather than scanned per lookup.
+const WEAPONS_BY_ID: ReadonlyMap<string, Weapon> = new Map(
+  WEAPONS.map((weapon) => [weapon.id, weapon]),
+);
+const ARMOUR_BY_ID: ReadonlyMap<string, ArmourType> = new Map(
+  ARMOUR_TYPES.map((armour) => [armour.id, armour]),
+);
+
 export const weaponById = (id: string): Weapon | undefined =>
-  WEAPONS.find((weapon) => weapon.id === id);
+  WEAPONS_BY_ID.get(id);
 export const armourTypeById = (id: string): ArmourType | undefined =>
-  ARMOUR_TYPES.find((armour) => armour.id === id);
+  ARMOUR_BY_ID.get(id);
