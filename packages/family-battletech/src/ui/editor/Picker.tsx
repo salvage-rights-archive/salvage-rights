@@ -85,7 +85,7 @@ export default function Picker({
     if (gothic) parts.push(...gothicNotes(row));
     if (row.prototypeYear !== undefined && ruleset.dated) parts.push(datesText(row.prototypeYear, row.availability[0]?.from).toLowerCase() + (equipmentPhase(row, record, catalog) === "prototype" ? ", a prototype in this unit's time" : ""));
     if (row.yearsInferred && ruleset.dated) parts.push("year not printed in the book");
-    if (!equipmentAvailable(row, record, catalog)) parts.push("not available to this unit");
+    if (!equipmentAvailable(row, record, catalog, everything)) parts.push("not available to this unit");
     return parts.join(", ");
   };
 

@@ -11,7 +11,6 @@ import { newAsUnit } from "./as-unit";
 import type { AsUnit } from "./as-unit";
 import type { AcesCard, AcesRecord, Column, CommandCard, Condition, Filter, Key, OvRow, SpecialOrderCard, SupportCard, TokenUse } from "./aces-card";
 
-export const ACES_SAMPLES_CITE = { cite: "Aces pp. 8, 10, 12, 20-21, 38", checked: "page" } as const;
 
 /** The commander on the sample command deck. */
 export const SAMPLE_COMMANDER = "Sample Captain";

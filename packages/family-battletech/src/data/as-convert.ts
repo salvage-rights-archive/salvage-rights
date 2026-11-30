@@ -735,7 +735,6 @@ export const FIRE_CONTROL: Record<string, { index: number; fits: "lrm-srm-mml" |
 
 /** Actuator Enhancement Systems: weapons in the arm that has one are multiplied (errata v1.6, p. 101). */
 export const AES_ARM_IDS = ["aes-arm-is", "aes-arm-clan"];
-export const TARGETING_COMPUTER_IDS = ["targeting-computer-is", "targeting-computer-clan"];
 
 export const WEAPON_RULES = {
   /** Ballistic and missile weapons with fewer shots per weapon than this are multiplied by `multiplier` (errata v1.6 rewrites the test as

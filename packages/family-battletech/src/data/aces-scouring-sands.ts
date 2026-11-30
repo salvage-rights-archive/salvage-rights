@@ -918,4 +918,3 @@ export const SS_AVAILABILITY: { name: string; type: "BM" | "CV"; pv: number }[] 
   { name: "Cardinal Transport", type: "CV", pv: 28 },
   { name: "Kite Reconnaissance Vehicle", type: "CV", pv: 30 },
 ];
-export const SS_AVAILABILITY_CITE = { cite: acesSsCite(20), checked: "page" } as const;

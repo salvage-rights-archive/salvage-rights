@@ -119,24 +119,6 @@ const BOOK = "BattleTech: Aces rulebook (Catalyst Game Labs)";
 const p = (pages: string): string => `${BOOK}, p. ${pages}`;
 
 /** Where the card structure is read: anatomy p. 7, command and special order cards p. 8, icons and keywords p. 9. */
-export const ACES_VOCAB_CITES = {
-  anatomy: { cite: p("7"), checked: "page" },
-  command: { cite: p("8"), checked: "page" },
-  icons: { cite: p("9"), checked: "page" },
-  behaviour: { cite: p("11"), checked: "page" },
-  target: { cite: p("12-13"), checked: "page" },
-  movement: { cite: p("14"), checked: "page" },
-  specialOrders: { cite: p("16-17"), checked: "page" },
-  combat: { cite: p("18-19"), checked: "page" },
-  combatExceptions: { cite: p("20"), checked: "page" },
-  strategy: { cite: p("21"), checked: "page" },
-  /** The tables below that are not tokens: value lists (p. 9), phases and letters (pp. 8, 10), zone keywords (p. 12). */
-  values: { cite: p("9"), checked: "page" },
-  phases: { cite: p("8, 10"), checked: "page" },
-  zoneKeywords: { cite: p("12"), checked: "page" },
-  letters: { cite: p("8, 10"), checked: "page" },
-  specialOrderKinds: { cite: p("8, 16-17, 20"), checked: "page" },
-} as const;
 
 /** The value lists the parameters draw from, each with our label. */
 export const ACES_VALUES = {
@@ -380,7 +362,6 @@ export const ACES_TOKENS: readonly VocabToken[] = [
 ];
 
 /** Movement modes (p. 9; Ground by default, p. 14) and the order phases a command card names (p. 8, back cover). */
-export const ACES_MODES_CITE = { cite: p("9, 14"), checked: "page" } as const;
 export const ACES_PHASES = [
   { id: "initiative", label: "Initiative" },
   { id: "movement", label: "Movement" },

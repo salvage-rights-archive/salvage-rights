@@ -29,7 +29,6 @@ import {
   MOVE_EQUIPMENT,
   STRUCTURE_RULES,
   STRUCTURE_TABLE,
-  TARGETING_COMPUTER_IDS,
   TMM_ROWS,
   TYPE_OF_MECH,
   WEAPONS_IGNORED,
@@ -39,6 +38,7 @@ import {
   WEAPON_ROW_OF,
   WEAPON_RULES,
 } from "../data/as-convert";
+import { TARGETING_COMPUTER_IDS } from "../data/bv";
 import type { AsWeaponRow, AscCite, DamageValue } from "../data/as-convert";
 import { newAsUnit } from "./as-unit";
 import type { AsCard, AsDamage, AsMove, AsUnit } from "./as-unit";

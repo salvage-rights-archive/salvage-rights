@@ -256,7 +256,6 @@ export const AS_HIT_LIMITS = { autoHit: 2, autoMiss: 12, cite: asceCite("42, 46"
 export const AS_PHYSICAL_DAMAGE_CITE = asceCite(46);
 
 /** Multiple Attack Rolls (optional): one 2D6 roll per point of damage (ASCE pp. 174-175, agreeing with Quick-Start p. 21). */
-export const AS_MULTI_ROLL_CITE = `${asceCite("174-175")}; ${qsCite(21)}`;
 
 // ==== AS-3: the printed card (ASCE blank cards pp. 213-215, which the publisher marks for personal copying; fields p. 27) ========
 

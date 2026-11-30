@@ -258,7 +258,6 @@ export function aeroWeaponFigures(catalog: Catalog, id: string, editionId: strin
 // launcher has a line for each mode (the catalog row holds the LRM mode, the SRM mode is here, range Short); the To-Hit Modifier column is a number for every weapon.
 // Keys are catalog ids without the tech base, the figures the same for the Inner Sphere and the Clan table.
 // ---------------------------------------------------------------------------------------------------------------------------------
-export const AERO_TW_CITE = "Total Warfare, pp. 303-304";
 
 /** The Aero Attack Value of a launcher linked to Artemis IV (the number after the slash), by catalog stem. */
 export const AERO_ARTEMIS_AV: Record<string, number> = {

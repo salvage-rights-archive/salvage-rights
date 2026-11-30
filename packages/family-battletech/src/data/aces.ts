@@ -47,7 +47,6 @@ export const EXISTING_FORCE_BANDS: ExistingForceBand[] = [
   { upTo: 12000, pvPercent: -30 },
   { upTo: null, pvPercent: -40 },
 ];
-export const EXISTING_FORCE_CITE = { book: ACES_BOOK, page: 29, checked: "page" } as const;
 
 /** Campaign setup figures. */
 export const CAMPAIGN_FIGURES = {
@@ -109,7 +108,6 @@ export const PILOT_COLUMNS: PilotColumnTable[] = [
   { id: "edge", base: 1, steps: [[2, 60], [3, 120], [4, 200], [5, 300], [6, 420], [7, 560], [8, 720], [9, 900], [10, 1100]] },
   { id: "abilities", base: 0, steps: [[1, 60], [2, 180], [3, 360], [4, 600], [5, 900]] },
 ];
-export const PILOT_CITE = { book: ACES_BOOK, page: 27, checked: "page" } as const;
 
 /** Prices in SP (p. 36): buy at PV x 40, sell for half that. A regular Skill 4 PV is always used. */
 export const PRICES = { buyPerPv: 40, sellPerPv: 20, cite: acesCite(36), checked: "page" } as const;

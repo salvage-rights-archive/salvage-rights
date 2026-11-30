@@ -54,7 +54,6 @@ export const MOTIVES: MotiveRow[] = [
 export const MOTIVE_CITE: BookPage = { book: TM, page: 96 };
 export const SUSPENSION_CITE: BookPage = { book: TM, page: 100 };
 export const COST_FORMULA_CITE: BookPage = { book: TM, page: 285 };
-export const BV_MODIFIER_CITE: BookPage = { book: TM, page: 316 };
 
 export const motiveOf = (id: string): MotiveRow | undefined => MOTIVES.find((row) => row.id === id);
 

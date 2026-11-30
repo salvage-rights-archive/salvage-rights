@@ -3,7 +3,6 @@
 // the requirements are in rules/as-force.ts; the short notes on the bonuses are in data/as-glosses.ts. Nothing here runs, and nothing here
 // is the book's wording: a requirement is a structure, and its sentence is written from the structure when it is shown.
 
-export const AS_FORMATION_CITE = { book: "Alpha Strike: Commander's Edition", checked: "page", errata: "v7.02" } as const;
 
 /** Page of the Standard Force Organization Schemes Table. */
 export const AS_ORGANISATION_PAGE = 113;
