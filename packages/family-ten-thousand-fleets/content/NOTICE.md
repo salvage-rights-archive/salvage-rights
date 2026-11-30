@@ -19,3 +19,15 @@ such decision must be in writing; until then this all-rights-reserved notice gov
   Salvage Rights Archive Team. It is not David Niemitz's artwork and is replaced when he supplies final art.
   Copyright © 2026 Salvage Rights Archive Team. All rights reserved.
   Prompt used, as supplied: "Wide sci-fi banner illustration, lone sleek black and crimson combat mech standing on a misty jungle cliff overlooking an orbital space elevator and thousands of distant imperial starships in a starry nebula, dramatic rim lighting, epic space opera concept art, high contrast, rich atmospheric depth, digital painting"
+
+- `tacticalis-icon.webp` and `roleplay-icon.webp`: the square pictures beside the Tacticalis and Roleplay entries on
+  the landing page tile. Placeholder art generated with an AI image tool (DeviantArt DreamUp) by the Salvage Rights
+  Archive Team on 2026-11-30, then cropped and resized to 128 pixels. Not David Niemitz's artwork; they are replaced
+  when he supplies final art. Copyright © 2026 Salvage Rights Archive Team. All rights reserved.
+  Prompt (Tacticalis): "Square sci-fi icon, close crop of the head and shoulder of a sleek black and crimson humanoid
+  war machine standing on a misty jungle cliff, glowing cyan cockpit visor, distant orbital space elevator and tiny
+  starships in a starry sky behind, dramatic rim lighting, high-contrast cinematic space-opera concept art, digital
+  painting, dark background, no text, no logo"
+  Prompt (Roleplay): "Square sci-fi icon, close portrait of a rugged starship crew member in a worn flight jacket with
+  a patched shoulder, short hair and a data slate, warm cockpit light on the face, misty orbital station and starship
+  hull blurred behind, cinematic space-opera concept art, digital painting, rich contrast, no text, no logo"

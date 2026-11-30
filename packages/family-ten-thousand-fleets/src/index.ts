@@ -1,5 +1,7 @@
 import type { FamilyManifest, FamilyRoute } from "@salvage-rights/shared";
 import keyArt from "../content/key-art.webp";
+import roleplayIcon from "../content/roleplay-icon.webp";
+import tacticalisIcon from "../content/tacticalis-icon.webp";
 import "./ui/styles.scss";
 
 // The game's own pages, under /ten-thousand-fleets/tacticalis/<path>. The first route is what the family tile opens.
@@ -121,6 +123,7 @@ const manifest: FamilyManifest = {
       shortName: "Tacticalis",
       fullName: "Ten Thousand Fleets: Tacticalis",
       ready: true,
+      icon: tacticalisIcon,
       routes: tacticalisRoutes,
     },
     {
@@ -128,6 +131,7 @@ const manifest: FamilyManifest = {
       shortName: "Roleplay",
       fullName: "Ten Thousand Fleets: Roleplay",
       ready: true,
+      icon: roleplayIcon,
       routes: rpgRoutes,
     },
   ],

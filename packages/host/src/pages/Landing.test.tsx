@@ -116,6 +116,22 @@ describe("landing page", () => {
     expect(within(tile).queryByText("Alpha Bare")).toBeNull();
   });
 
+  it("leads every tile with its banner when two families are shown", async () => {
+    await renderLanding([
+      fixtureFamily("alpha", { artwork: FIXTURE_ARTWORK }),
+      fixtureFamily("beta", { artwork: FIXTURE_ARTWORK }),
+    ]);
+    const tiles = await screen.findAllByTestId("family-tile");
+    expect(tiles).toHaveLength(2);
+    for (const tile of tiles) {
+      expect(tile.getAttribute("data-size")).toBe("grid");
+      const withinTile = within(tile as HTMLElement);
+      expect(withinTile.getByRole("img", { name: "A fixture picture" })).toBeTruthy();
+      expect(withinTile.getByText(/Fixture Artist/)).toBeTruthy();
+      expect(withinTile.getByRole("heading", { name: /^Family / })).toBeTruthy();
+    }
+  });
+
   it("drops the artwork and its credit when the picture fails to load", async () => {
     await renderLanding([fixtureFamily("alpha", { artwork: FIXTURE_ARTWORK })]);
     const tile = await screen.findByTestId("family-tile");
