@@ -59,6 +59,8 @@ describe("arcs", () => {
       environment: "space",
       target: ship,
       facing: "dorsal",
+      // A fixed high roll: the test is about the arc, not the 1-in-36 natural 2.
+      rng: () => 0.99,
     });
     expect(result?.penetrated).toBe(true);
   });

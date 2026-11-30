@@ -3,6 +3,7 @@
 // not get through still stresses the armour, lowering that facing's rating by one. This is the core of
 // the game: armour is a threshold, not a pool of points.
 import { weaponById } from "./catalog";
+import { isClusterWeapon, rollCluster, type ClusterResult } from "./cluster";
 import {
   check,
   clampTargetNumber,
@@ -50,6 +51,8 @@ export interface AttackResult {
   readonly defenceAfter: Defence;
   readonly destroyed: boolean;
   readonly critical?: CriticalEffect;
+  /** Present on a penetrating hit from a missile salvo or another multi-warhead weapon. */
+  readonly cluster?: ClusterResult;
 }
 
 const noRoll = (targetNumber: number): ReturnType<typeof check> => ({
@@ -153,11 +156,14 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
     };
   }
 
-  const integrity = Math.max(0, defenceBefore.integrity - weapon.damage);
+  const rng = input.rng ?? defaultRng;
+  // A missile salvo rolls its cluster chart after the hit; everything else lands as one strike.
+  const cluster = isClusterWeapon(weapon) ? rollCluster(weapon, rng) : undefined;
+  const damage = cluster?.damage ?? weapon.damage;
+  const integrity = Math.max(0, defenceBefore.integrity - damage);
   let destroyed = integrity === 0;
   let critical: CriticalEffect | undefined;
-  const rng = input.rng ?? defaultRng;
-  if (!destroyed && (weapon.damage >= 2 || roll.margin >= 5)) {
+  if (!destroyed && (damage >= 2 || roll.margin >= 5)) {
     critical = criticalFor(rng);
     if (critical === "catastrophic") destroyed = true;
   }
@@ -169,7 +175,7 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
     roll,
     hit: true,
     penetrated: true,
-    damage: weapon.damage,
+    damage,
     defenceBefore,
     defenceAfter: {
       rating: defenceBefore.rating,
@@ -177,6 +183,7 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
     },
     destroyed,
     critical,
+    ...(cluster === undefined ? {} : { cluster }),
   };
 };
 

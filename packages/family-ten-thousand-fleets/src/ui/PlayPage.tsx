@@ -19,7 +19,12 @@ import {
 } from "../data/terrain";
 import type { StarClassId, TerrainId } from "../data/terrain";
 import { arcsFor, arcLabel } from "../rules/arcs";
-import { weaponById } from "../rules/catalog";
+import { WEAPONS, weaponById } from "../rules/catalog";
+import {
+  isClusterWeapon,
+  rollCluster,
+  type ClusterResult,
+} from "../rules/cluster";
 import { check, type CheckResult } from "../rules/dice";
 import {
   MORALE_EFFECT,
@@ -37,6 +42,8 @@ import { useLibrary } from "./useLibrary";
 
 const step = (value: number, delta: number): number =>
   Math.max(0, value + delta);
+
+const CLUSTER_WEAPONS = WEAPONS.filter(isClusterWeapon);
 
 const PHASES: readonly { id: PlayPhase; name: string; hint: string }[] = [
   {
@@ -84,6 +91,12 @@ export default function PlayPage() {
   const [reactionModifier, setReactionModifier] = useState(0);
   const [reaction, setReaction] = useState<ReactionResult>();
   const [roll, setRoll] = useState<TableRoll>();
+  const [clusterWeaponId, setClusterWeaponId] = useState(
+    CLUSTER_WEAPONS[0]?.id ?? "",
+  );
+  const [cluster, setCluster] = useState<
+    (ClusterResult & { readonly name: string }) | undefined
+  >();
 
   const forceIds = force?.unitIds;
   const shown = useMemo(() => {
@@ -190,6 +203,14 @@ export default function PlayPage() {
   const rollFirstContact = () => {
     const result = rollReactionWith(reactionModifier);
     setReaction(result);
+  };
+
+  const rollMissiles = () => {
+    const weapon = CLUSTER_WEAPONS.find(
+      (entry) => entry.id === clusterWeaponId,
+    );
+    if (weapon === undefined) return;
+    setCluster({ ...rollCluster(weapon), name: weapon.name });
   };
 
   return (
@@ -429,6 +450,40 @@ export default function PlayPage() {
             }}
           />
         </label>
+        <h3>Missile clusters</h3>
+        <p className="tkf-hint">
+          After a penetrating missile hit, roll 2D6: the chart says how many of
+          the salvo&apos;s clusters land. The listed damage is split across
+          them, rounded up, and a hit does at least one point.
+        </p>
+        <div className="tkf-rollgrid">
+          <label className="tkf-field">
+            <span>Salvo</span>
+            <select
+              value={clusterWeaponId}
+              onChange={(event) => {
+                setClusterWeaponId(event.target.value);
+              }}
+            >
+              {CLUSTER_WEAPONS.map((weapon) => (
+                <option key={weapon.id} value={weapon.id}>
+                  {weapon.name}
+                </option>
+              ))}
+            </select>
+          </label>
+          <button type="button" className="tkf-button" onClick={rollMissiles}>
+            Roll clusters
+          </button>
+        </div>
+        {cluster !== undefined && (
+          <p className="tkf-ok" role="status">
+            <strong>{cluster.name}</strong>: {String(cluster.die)} —{" "}
+            {String(cluster.hits)} of {String(cluster.clusters)} clusters land.{" "}
+            Full salvo {String(cluster.fullDamage)}, this hit{" "}
+            <strong>{String(cluster.damage)}</strong>.
+          </p>
+        )}
         {roll !== undefined && (
           <p
             className={roll.success === false ? "tkf-problem" : "tkf-ok"}
