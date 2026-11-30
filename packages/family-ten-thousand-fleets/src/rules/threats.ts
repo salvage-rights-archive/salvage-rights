@@ -436,8 +436,12 @@ export const THREATS: readonly Threat[] = [
   },
 ];
 
+const THREATS_BY_ID: ReadonlyMap<string, Threat> = new Map(
+  THREATS.map((threat) => [threat.id, threat]),
+);
+
 export const threatById = (id: string): Threat | undefined =>
-  THREATS.find((threat) => threat.id === id);
+  THREATS_BY_ID.get(id);
 
 /**
  * A threat as an attackable record. Threats with no unit class or no facings — the entity, the faction, the
