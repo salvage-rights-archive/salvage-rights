@@ -5,16 +5,6 @@
 // Constants stay here with their cites until data/aces.ts exists (ACES-11 creates it). Book: the Aces rulebook ("Aces", printed
 // page = index), checked against the page images 2026-11-25 (checked: "page").
 
-export const ACES_CITE = {
-  deckSize: { cite: "Aces pp. 10, 38", checked: "page" },
-  tokens: { cite: "Aces p. 8", checked: "page" },
-  withdrawal: { cite: "Aces pp. 8, 16", checked: "page" },
-  tieBreak: { cite: "Aces p. 11", checked: "page" },
-  frontLoaded: { cite: "Aces p. 6", checked: "page" },
-  flip: { cite: "Aces p. 14", checked: "page" },
-  cycle: { cite: "Aces p. 19", checked: "page" },
-  split: { cite: "Aces p. 38", checked: "page" },
-} as const;
 
 /** Cards in one unit's deck (pp. 10, 38). */
 export const DECK_SIZE = 6;
