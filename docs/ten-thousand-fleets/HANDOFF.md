@@ -38,6 +38,8 @@ Not built:
   coming soon). Each keeps its own license; the free build does not relicense 10KF.
 - The BattleTech card is labelled **unofficial** and names the games its tools cover. The 10KF card describes
   the combined-arms, long-range, WR/DR game and carries a proprietary license line.
+- The 10KF card uses AI-generated placeholder key art until David supplies final artwork; the card credits it
+  as placeholder. The old crest is kept in the package for later use.
 - The 10KF card is not a link until the family has game routes.
 
 ## 2. The rules in brief
@@ -110,7 +112,7 @@ node scripts/vitest.mjs run packages/family-ten-thousand-fleets/src/rules
 npm run check:editions
 ```
 
-Last run in this session (work commit `b817a64`):
+Last run in this session (re-run after the key-art change, commit `39d04c3`):
 
 - `npm run typecheck` — exit 0.
 - `npm run lint` — exit 0.
@@ -121,7 +123,8 @@ Last run in this session (work commit `b817a64`):
 - `npm run check` — exit 0: typecheck, lint, 2,037 tests across 164 files, the edition gates, and both builds.
 
 Not run in this session: the Playwright suite. The public build was checked in the browser, including the
-landing page, both family cards, and the 10KF coming-soon tile. Pages run `46349897851` completed successfully.
+landing page, both family cards, and the 10KF coming-soon tile with the placeholder key art. The Pages run for
+the public-site changes completed successfully.
 
 ## 5. Licensing and credits
 
@@ -149,8 +152,8 @@ notice, and do not add an open-source licence to that package.
 - Remote: `https://salvagerightsarchiveteam@github.com/salvage-rights-archive/salvage-rights.git`.
 - Push as the `salvagerightsarchiveteam` account.
 - Work commits: `71db4a1` (rules engine), `2a31163` (wrapper/component licensing and handoff), `15500df`
-  (10KF tile restored and styled), `b817a64` (tile blurbs).
-- This handoff update is committed on top of `b817a64`.
+  (10KF tile restored and styled), `b817a64` (tile blurbs), `39d04c3` (placeholder key art).
+- This handoff update was committed in `7b7498a`; the placeholder key art followed in `39d04c3`.
 - Pages deploys `dist/free` from `main` through `.github/workflows/pages.yml`. That build carries BattleTech
   and the 10KF coming-soon tile. Live site: https://salvage-rights-archive.github.io/salvage-rights/.
 - `npm run build:tkf` builds the standalone proprietary 10KF edition for later hosting; no separate 10KF
