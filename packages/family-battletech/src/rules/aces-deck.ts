@@ -2,7 +2,7 @@
 // gives the same decks. Nothing here throws on odd input. Cards are the player's own records (ACES-1); this file needs only the
 // five fields of DeckCard, so it does not wait for them.
 //
-// Constants stay here with their cites until data/aces.ts exists (ACES-11 creates it). Book: the Aces rulebook ("Aces", printed
+// The deck constants stay here with their cites. Book: the Aces rulebook ("Aces", printed
 // page = index), checked against the page images 2026-11-25 (checked: "page").
 
 
