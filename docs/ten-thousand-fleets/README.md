@@ -1,8 +1,9 @@
 # Ten Thousand Fleets — tabletop game plan set
 
-Status: **proposal for David Niemitz's review**. No game code has been written. This folder is the
-buy-in package: what we propose to build, how the rules would work, how units are constructed, and
-what we need decided before implementation starts.
+Status: **ruleset built, 2026-11-30**. The implemented rules are in
+`packages/family-ten-thousand-fleets/RULES.md` and `src/rules/`: weapon rating against defensive
+rating, and kilometre range bands. This folder keeps the design record and the earlier buy-in
+questions; where the two differ, the built ruleset and its tests are the authority.
 
 ## Why this shape
 

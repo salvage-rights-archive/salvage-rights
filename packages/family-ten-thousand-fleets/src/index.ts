@@ -35,3 +35,5 @@ const manifest: FamilyManifest = {
 };
 
 export default manifest;
+
+export * from "./rules";
