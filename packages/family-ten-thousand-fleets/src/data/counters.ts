@@ -19,7 +19,9 @@ export const ammoBinsFor = (design: UnitDesign): Record<string, number> => {
   for (const mounted of design.weapons) {
     const weapon = weaponById(mounted.weaponId);
     const perTon = weapon?.ammoPerTon ?? 0;
-    if (perTon > 0) bins[mounted.weaponId] = (bins[mounted.weaponId] ?? 0) + perTon * mounted.count;
+    if (perTon > 0)
+      bins[mounted.weaponId] =
+        (bins[mounted.weaponId] ?? 0) + perTon * mounted.count;
   }
   return bins;
 };
@@ -29,17 +31,27 @@ export const initialCounters = (design: UnitDesign): UnitCounters => ({
   ammo: ammoBinsFor(design),
 });
 
-export const batteryCost = (weaponId: string): number => weaponById(weaponId)?.battery ?? 0;
+export const batteryCost = (weaponId: string): number =>
+  weaponById(weaponId)?.battery ?? 0;
 
-export const spendBattery = (counters: UnitCounters, weaponId: string): UnitCounters => ({
+export const spendBattery = (
+  counters: UnitCounters,
+  weaponId: string,
+): UnitCounters => ({
   ...counters,
   battery: Math.max(0, counters.battery - batteryCost(weaponId)),
 });
 
-export const spendAmmo = (counters: UnitCounters, weaponId: string): UnitCounters => {
+export const spendAmmo = (
+  counters: UnitCounters,
+  weaponId: string,
+): UnitCounters => {
   const left = counters.ammo[weaponId];
   if (left === undefined) return counters;
-  return { ...counters, ammo: { ...counters.ammo, [weaponId]: Math.max(0, left - 1) } };
+  return {
+    ...counters,
+    ammo: { ...counters.ammo, [weaponId]: Math.max(0, left - 1) },
+  };
 };
 
 /** The defence track a sheet starts with, one entry per arc the design carries. */
@@ -63,7 +75,11 @@ export const playUnitFor = (design: UnitDesign): PlayUnit => ({
   counters: initialCounters(design),
 });
 
-export const withArcDefence = (unit: PlayUnit, arc: Arc, defence: Defence): PlayUnit => ({
+export const withArcDefence = (
+  unit: PlayUnit,
+  arc: Arc,
+  defence: Defence,
+): PlayUnit => ({
   ...unit,
   defence: { ...unit.defence, [arc]: defence },
 });

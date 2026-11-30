@@ -20,7 +20,10 @@ export function useLibrary(): Library {
   const opened = useRef<TkfStorage | undefined>(undefined);
 
   const read = useCallback(async (target: TkfStorage) => {
-    const [nextUnits, nextForce] = await Promise.all([target.listUnits(), target.getForce()]);
+    const [nextUnits, nextForce] = await Promise.all([
+      target.listUnits(),
+      target.getForce(),
+    ]);
     setUnits(nextUnits);
     setForce(nextForce);
     setProblem("");
@@ -35,15 +38,20 @@ export function useLibrary(): Library {
         opened.current = target;
         setStorage(target);
         try {
-          const [nextUnits, nextForce] = await Promise.all([target.listUnits(), target.getForce()]);
+          const [nextUnits, nextForce] = await Promise.all([
+            target.listUnits(),
+            target.getForce(),
+          ]);
           if (cancelled) return;
           setUnits(nextUnits);
           setForce(nextForce);
         } catch {
-          if (!cancelled) setProblem("This browser did not let us read your saved records.");
+          if (!cancelled)
+            setProblem("This browser did not let us read your saved records.");
         }
       } catch {
-        if (!cancelled) setProblem("This browser did not let us open your saved records.");
+        if (!cancelled)
+          setProblem("This browser did not let us open your saved records.");
       }
     })();
     return () => {

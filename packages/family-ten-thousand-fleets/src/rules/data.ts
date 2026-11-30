@@ -119,4 +119,5 @@ export const SAMPLE_UNITS: readonly UnitDesign[] = [
   }),
 ];
 
-export const sampleUnitById = (id: string): UnitDesign | undefined => SAMPLE_UNITS.find((unit) => unit.id === id);
+export const sampleUnitById = (id: string): UnitDesign | undefined =>
+  SAMPLE_UNITS.find((unit) => unit.id === id);

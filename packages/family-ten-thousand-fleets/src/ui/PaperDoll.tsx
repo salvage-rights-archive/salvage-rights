@@ -71,7 +71,13 @@ function Spacecraft() {
   );
 }
 
-const SHAPES = { mech: Mech, infantry: Infantry, vehicle: Vehicle, air: Air, spacecraft: Spacecraft } as const;
+const SHAPES = {
+  mech: Mech,
+  infantry: Infantry,
+  vehicle: Vehicle,
+  air: Air,
+  spacecraft: Spacecraft,
+} as const;
 
 export function PaperDoll({
   design,
@@ -85,21 +91,33 @@ export function PaperDoll({
 }) {
   const Shape = SHAPES[design.class];
   const arcs = arcsFor(design);
-  const track = (arc: Arc): Defence | undefined => defence?.[arc] ?? design.defence[arc];
+  const track = (arc: Arc): Defence | undefined =>
+    defence?.[arc] ?? design.defence[arc];
   return (
     <figure className="tkf-doll">
-      <svg className="tkf-doll__art" viewBox="0 0 320 200" role="img" aria-label={`${design.class} silhouette of ${design.name}`}>
+      <svg
+        className="tkf-doll__art"
+        viewBox="0 0 320 200"
+        role="img"
+        aria-label={`${design.class} silhouette of ${design.name}`}
+      >
         <Shape />
       </svg>
-      <figcaption className="tkf-doll__caption">{title ?? `${design.name} — ${design.class}`}</figcaption>
+      <figcaption className="tkf-doll__caption">
+        {title ?? `${design.name} — ${design.class}`}
+      </figcaption>
       <ul className="tkf-doll__arcs" aria-label="Armour by facing">
         {arcs.map((arc) => {
           const value = track(arc);
           return (
             <li key={arc} className="tkf-arc">
               <span className="tkf-arc__name">{arcLabel(arc)}</span>
-              <span className="tkf-arc__value">{value ? `DR ${String(value.rating)}` : "—"}</span>
-              <span className="tkf-arc__value">{value ? `INT ${String(value.integrity)}` : "no track"}</span>
+              <span className="tkf-arc__value">
+                {value ? `DR ${String(value.rating)}` : "—"}
+              </span>
+              <span className="tkf-arc__value">
+                {value ? `INT ${String(value.integrity)}` : "no track"}
+              </span>
             </li>
           );
         })}

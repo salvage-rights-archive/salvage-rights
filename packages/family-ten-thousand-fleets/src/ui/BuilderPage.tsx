@@ -4,7 +4,12 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { ARMOUR_TYPES, WEAPONS } from "../rules/catalog";
-import { buildUnit, massOf, requisitionValue, validateUnit } from "../rules/construction";
+import {
+  buildUnit,
+  massOf,
+  requisitionValue,
+  validateUnit,
+} from "../rules/construction";
 import { GROUND_ARCS, SPACE_ARCS } from "../rules/arcs";
 import type { Arc, Quality, UnitClass, UnitDesign } from "../rules/types";
 import { PaperDoll } from "./PaperDoll";
@@ -46,7 +51,11 @@ const QUALITY_OPTIONS: readonly { value: Quality; label: string }[] = [
   { value: "elite", label: "Elite" },
 ];
 
-const DEFAULT_ARMOUR: Partial<Record<Arc, number>> = { front: 5, side: 4, rear: 3 };
+const DEFAULT_ARMOUR: Partial<Record<Arc, number>> = {
+  front: 5,
+  side: 4,
+  rear: 3,
+};
 
 function freshDraft(unitClass: UnitClass = "mech"): Draft {
   return {
@@ -55,7 +64,16 @@ function freshDraft(unitClass: UnitClass = "mech"): Draft {
     class: unitClass,
     mass: unitClass === "infantry" ? 6 : unitClass === "spacecraft" ? 100 : 35,
     quality: "regular",
-    speedKph: unitClass === "mech" ? 15 : unitClass === "vehicle" ? 70 : unitClass === "air" ? 300 : unitClass === "infantry" ? 1 : 0,
+    speedKph:
+      unitClass === "mech"
+        ? 15
+        : unitClass === "vehicle"
+          ? 70
+          : unitClass === "air"
+            ? 300
+            : unitClass === "infantry"
+              ? 1
+              : 0,
     thrust: unitClass === "spacecraft" ? 4 : 0,
     zeroG: false,
     fullArcs: false,
@@ -90,7 +108,10 @@ function draftFrom(design: UnitDesign): Draft {
     batteries: design.batteries ?? 0,
     fuelTons: design.fuelTons ?? 0,
     armour,
-    weapons: design.weapons.map((mounted) => ({ weaponId: mounted.weaponId, count: mounted.count })),
+    weapons: design.weapons.map((mounted) => ({
+      weaponId: mounted.weaponId,
+      count: mounted.count,
+    })),
   };
 }
 
@@ -114,7 +135,8 @@ export default function BuilderPage() {
   }, [wanted, storage]);
 
   const arcs = useMemo<readonly Arc[]>(
-    () => (draft.class === "spacecraft" && draft.fullArcs ? SPACE_ARCS : GROUND_ARCS),
+    () =>
+      draft.class === "spacecraft" && draft.fullArcs ? SPACE_ARCS : GROUND_ARCS,
     [draft.class, draft.fullArcs],
   );
 
@@ -127,7 +149,9 @@ export default function BuilderPage() {
       class: draft.class,
       mass: draft.mass,
       quality: draft.quality,
-      ...(draft.class === "spacecraft" ? { thrust: draft.thrust } : { speedKph: draft.speedKph }),
+      ...(draft.class === "spacecraft"
+        ? { thrust: draft.thrust }
+        : { speedKph: draft.speedKph }),
       zeroG: draft.zeroG,
       armourTypeId: draft.armourTypeId,
       armour,
@@ -146,8 +170,13 @@ export default function BuilderPage() {
   const setCount = useCallback((weaponId: string, count: number) => {
     setDraft((current) => {
       const safe = Math.max(0, Math.min(99, Math.round(count)));
-      const rest = current.weapons.filter((entry) => entry.weaponId !== weaponId);
-      return { ...current, weapons: safe === 0 ? rest : [...rest, { weaponId, count: safe }] };
+      const rest = current.weapons.filter(
+        (entry) => entry.weaponId !== weaponId,
+      );
+      return {
+        ...current,
+        weapons: safe === 0 ? rest : [...rest, { weaponId, count: safe }],
+      };
     });
   }, []);
 
@@ -159,7 +188,9 @@ export default function BuilderPage() {
       await reload();
       setStatus(`Saved ${design.name}.`);
     } catch {
-      setSaveProblem("This browser did not let us save. The design is still on this page.");
+      setSaveProblem(
+        "This browser did not let us save. The design is still on this page.",
+      );
     }
   };
 
@@ -167,8 +198,8 @@ export default function BuilderPage() {
     <div className="sr-page tkf">
       <h1>Build a unit</h1>
       <p className="tkf-lead">
-        A mass budget, spent on chassis, armour, weapons and support. Findings show live; a design with findings can
-        still be saved and printed.
+        A mass budget, spent on chassis, armour, weapons and support. Findings
+        show live; a design with findings can still be saved and printed.
       </p>
       {problem !== "" && <p className="tkf-problem">{problem}</p>}
 
@@ -185,7 +216,9 @@ export default function BuilderPage() {
         </button>
         {storage !== undefined && (
           <span className="tkf-hint">
-            {storage.persistent ? "Saved on this device." : "This browser will not save: records last until the tab closes."}
+            {storage.persistent
+              ? "Saved on this device."
+              : "This browser will not save: records last until the tab closes."}
           </span>
         )}
       </div>
@@ -193,34 +226,120 @@ export default function BuilderPage() {
       <section className="tkf-section" aria-labelledby="tkf-identity">
         <h2 id="tkf-identity">Identity and budget</h2>
         <div className="tkf-grid">
-          <TextField label="Name" value={draft.name} onChange={(name) => { setDraft({ ...draft, name }); }} />
-          <SelectField label="Class" value={draft.class} options={CLASS_OPTIONS} onChange={(unitClass) => { setDraft({ ...draft, class: unitClass }); }} />
-          <SelectField label="Quality" value={draft.quality} options={QUALITY_OPTIONS} onChange={(quality) => { setDraft({ ...draft, quality }); }} />
-          <NumberField label="Mass budget (t)" value={draft.mass} min={1} onChange={(mass) => { setDraft({ ...draft, mass }); }} />
+          <TextField
+            label="Name"
+            value={draft.name}
+            onChange={(name) => {
+              setDraft({ ...draft, name });
+            }}
+          />
+          <SelectField
+            label="Class"
+            value={draft.class}
+            options={CLASS_OPTIONS}
+            onChange={(unitClass) => {
+              setDraft({ ...draft, class: unitClass });
+            }}
+          />
+          <SelectField
+            label="Quality"
+            value={draft.quality}
+            options={QUALITY_OPTIONS}
+            onChange={(quality) => {
+              setDraft({ ...draft, quality });
+            }}
+          />
+          <NumberField
+            label="Mass budget (t)"
+            value={draft.mass}
+            min={1}
+            onChange={(mass) => {
+              setDraft({ ...draft, mass });
+            }}
+          />
           <SelectField
             label="Armour"
             value={draft.armourTypeId}
-            options={ARMOUR_TYPES.map((armour) => ({ value: armour.id, label: `${armour.name} (${String(armour.massPerRating)} t/DR)` }))}
-            onChange={(armourTypeId) => { setDraft({ ...draft, armourTypeId }); }}
+            options={ARMOUR_TYPES.map((armour) => ({
+              value: armour.id,
+              label: `${armour.name} (${String(armour.massPerRating)} t/DR)`,
+            }))}
+            onChange={(armourTypeId) => {
+              setDraft({ ...draft, armourTypeId });
+            }}
           />
           {draft.class === "spacecraft" ? (
-            <NumberField label="Thrust" value={draft.thrust} min={0} onChange={(thrust) => { setDraft({ ...draft, thrust }); }} />
+            <NumberField
+              label="Thrust"
+              value={draft.thrust}
+              min={0}
+              onChange={(thrust) => {
+                setDraft({ ...draft, thrust });
+              }}
+            />
           ) : draft.class === "infantry" ? null : (
-            <NumberField label="Speed (km/h)" value={draft.speedKph} min={0} onChange={(speedKph) => { setDraft({ ...draft, speedKph }); }} />
+            <NumberField
+              label="Speed (km/h)"
+              value={draft.speedKph}
+              min={0}
+              onChange={(speedKph) => {
+                setDraft({ ...draft, speedKph });
+              }}
+            />
           )}
-          <NumberField label="Crew" value={draft.crew} min={1} onChange={(crew) => { setDraft({ ...draft, crew }); }} />
-          <NumberField label="Battery banks" value={draft.batteries} min={0} onChange={(batteries) => { setDraft({ ...draft, batteries }); }} />
-          <NumberField label="Fuel (t)" value={draft.fuelTons} min={0} onChange={(fuelTons) => { setDraft({ ...draft, fuelTons }); }} />
-          <NumberField label="Transport" value={draft.transport} min={0} onChange={(transport) => { setDraft({ ...draft, transport }); }} />
+          <NumberField
+            label="Crew"
+            value={draft.crew}
+            min={1}
+            onChange={(crew) => {
+              setDraft({ ...draft, crew });
+            }}
+          />
+          <NumberField
+            label="Battery banks"
+            value={draft.batteries}
+            min={0}
+            onChange={(batteries) => {
+              setDraft({ ...draft, batteries });
+            }}
+          />
+          <NumberField
+            label="Fuel (t)"
+            value={draft.fuelTons}
+            min={0}
+            onChange={(fuelTons) => {
+              setDraft({ ...draft, fuelTons });
+            }}
+          />
+          <NumberField
+            label="Transport"
+            value={draft.transport}
+            min={0}
+            onChange={(transport) => {
+              setDraft({ ...draft, transport });
+            }}
+          />
           {draft.class === "mech" && (
             <label className="tkf-check">
-              <input type="checkbox" checked={draft.zeroG} onChange={(event) => { setDraft({ ...draft, zeroG: event.target.checked }); }} />
+              <input
+                type="checkbox"
+                checked={draft.zeroG}
+                onChange={(event) => {
+                  setDraft({ ...draft, zeroG: event.target.checked });
+                }}
+              />
               Zero-G frame
             </label>
           )}
           {draft.class === "spacecraft" && (
             <label className="tkf-check">
-              <input type="checkbox" checked={draft.fullArcs} onChange={(event) => { setDraft({ ...draft, fullArcs: event.target.checked }); }} />
+              <input
+                type="checkbox"
+                checked={draft.fullArcs}
+                onChange={(event) => {
+                  setDraft({ ...draft, fullArcs: event.target.checked });
+                }}
+              />
               Six arcs (fore, aft, port, starboard, dorsal, ventral)
             </label>
           )}
@@ -236,7 +355,12 @@ export default function BuilderPage() {
               label={arc}
               value={draft.armour[arc] ?? 0}
               min={0}
-              onChange={(rating) => { setDraft({ ...draft, armour: { ...draft.armour, [arc]: rating } }); }}
+              onChange={(rating) => {
+                setDraft({
+                  ...draft,
+                  armour: { ...draft.armour, [arc]: rating },
+                });
+              }}
             />
           ))}
         </div>
@@ -246,23 +370,53 @@ export default function BuilderPage() {
         <h2 id="tkf-equipment">Equipment</h2>
         <ul className="tkf-equipment">
           {WEAPONS.map((weapon) => {
-            const count = draft.weapons.find((entry) => entry.weaponId === weapon.id)?.count ?? 0;
+            const count =
+              draft.weapons.find((entry) => entry.weaponId === weapon.id)
+                ?.count ?? 0;
             return (
-              <li key={weapon.id} className={count > 0 ? "tkf-equipment__row tkf-equipment__row--on" : "tkf-equipment__row"}>
+              <li
+                key={weapon.id}
+                className={
+                  count > 0
+                    ? "tkf-equipment__row tkf-equipment__row--on"
+                    : "tkf-equipment__row"
+                }
+              >
                 <span className="tkf-equipment__name">
                   <strong>{weapon.name}</strong>
                   <span className="tkf-hint">
-                    WR {String(weapon.rating)} · DMG {String(weapon.damage)} · {String(weapon.mass)} t
-                    {weapon.battery === undefined ? "" : ` · battery ${String(weapon.battery)}`}
-                    {weapon.ammoPerTon === undefined ? "" : ` · ${String(weapon.ammoPerTon)} shots/t`}
+                    WR {String(weapon.rating)} · DMG {String(weapon.damage)} ·{" "}
+                    {String(weapon.mass)} t
+                    {weapon.battery === undefined
+                      ? ""
+                      : ` · battery ${String(weapon.battery)}`}
+                    {weapon.ammoPerTon === undefined
+                      ? ""
+                      : ` · ${String(weapon.ammoPerTon)} shots/t`}
                   </span>
                 </span>
                 <span className="tkf-stepper">
-                  <button type="button" className="tkf-button tkf-button--quiet" aria-label={`Remove one ${weapon.name}`} onClick={() => { setCount(weapon.id, count - 1); }}>
+                  <button
+                    type="button"
+                    className="tkf-button tkf-button--quiet"
+                    aria-label={`Remove one ${weapon.name}`}
+                    onClick={() => {
+                      setCount(weapon.id, count - 1);
+                    }}
+                  >
                     −
                   </button>
-                  <output aria-label={`${weapon.name} count`}>{String(count)}</output>
-                  <button type="button" className="tkf-button tkf-button--quiet" aria-label={`Add one ${weapon.name}`} onClick={() => { setCount(weapon.id, count + 1); }}>
+                  <output aria-label={`${weapon.name} count`}>
+                    {String(count)}
+                  </output>
+                  <button
+                    type="button"
+                    className="tkf-button tkf-button--quiet"
+                    aria-label={`Add one ${weapon.name}`}
+                    onClick={() => {
+                      setCount(weapon.id, count + 1);
+                    }}
+                  >
                     +
                   </button>
                 </span>
@@ -282,7 +436,9 @@ export default function BuilderPage() {
         <dl className="tkf-facts">
           <div>
             <dt>Mass used</dt>
-            <dd>{used.toFixed(1)} t of {design.mass.toFixed(1)} t</dd>
+            <dd>
+              {used.toFixed(1)} t of {design.mass.toFixed(1)} t
+            </dd>
           </div>
           <div>
             <dt>Requisition</dt>
@@ -294,15 +450,27 @@ export default function BuilderPage() {
         ) : (
           <ul className="tkf-findings">
             {findings.map((finding) => (
-              <li key={`${finding.code}-${finding.message}`}>{finding.message}</li>
+              <li key={`${finding.code}-${finding.message}`}>
+                {finding.message}
+              </li>
             ))}
           </ul>
         )}
         <div className="tkf-actions tkf-noprint">
-          <button type="button" className="tkf-button" onClick={() => { void save(); }} disabled={storage === undefined}>
+          <button
+            type="button"
+            className="tkf-button"
+            onClick={() => {
+              void save();
+            }}
+            disabled={storage === undefined}
+          >
             Save unit
           </button>
-          <Link className="tkf-button tkf-button--quiet" to={sheetHref(design.id)}>
+          <Link
+            className="tkf-button tkf-button--quiet"
+            to={sheetHref(design.id)}
+          >
             Record sheet
           </Link>
           <Link className="tkf-button tkf-button--quiet" to={tkfHref("force")}>
@@ -312,7 +480,8 @@ export default function BuilderPage() {
         <div role="status">{status}</div>
         {saveProblem !== "" && <p className="tkf-problem">{saveProblem}</p>}
         <p className="tkf-hint">
-          Editing a saved unit keeps its id, so the sheet and the force follow the change. To make a copy, open{" "}
+          Editing a saved unit keeps its id, so the sheet and the force follow
+          the change. To make a copy, open{" "}
           <Link to={builderHref()}>a new unit</Link> and build again.
         </p>
       </section>

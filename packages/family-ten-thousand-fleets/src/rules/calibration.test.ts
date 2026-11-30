@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { hitsToDestroy, hitsToKill, hitsToOpen, stressTable } from "./calibration";
+import {
+  hitsToDestroy,
+  hitsToKill,
+  hitsToOpen,
+  stressTable,
+} from "./calibration";
 import { weaponById } from "./catalog";
 import { sampleUnitById } from "./data";
 
@@ -35,6 +40,11 @@ describe("armour stress calibration", () => {
     if (!front) throw new Error("Tyro has no front");
     const table = stressTable(front);
     expect(table[0]?.rating).toBe(20);
-    expect(table.every((row, index) => index === 0 || (table[index - 1]?.rating ?? 0) >= row.rating)).toBe(true);
+    expect(
+      table.every(
+        (row, index) =>
+          index === 0 || (table[index - 1]?.rating ?? 0) >= row.rating,
+      ),
+    ).toBe(true);
   });
 });

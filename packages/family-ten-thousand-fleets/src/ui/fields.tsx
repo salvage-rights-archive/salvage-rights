@@ -16,12 +16,16 @@ function Wrapper({
   hint,
   className,
   children,
-}: BaseProps & { children: (id: string, hintId: string | undefined) => ReactNode }) {
+}: BaseProps & {
+  children: (id: string, hintId: string | undefined) => ReactNode;
+}) {
   const auto = useId();
   const fieldId = id ?? auto;
   const hintId = hint === undefined ? undefined : `${fieldId}-hint`;
   return (
-    <div className={`tkf-field${className === undefined ? "" : ` ${className}`}`}>
+    <div
+      className={`tkf-field${className === undefined ? "" : ` ${className}`}`}
+    >
       <label htmlFor={fieldId}>{label}</label>
       {children(fieldId, hintId)}
       {hint !== undefined && (
@@ -123,7 +127,9 @@ export function SelectField<T extends string>({
           value={value}
           aria-describedby={hintId}
           onChange={(event) => {
-            const next = options.find((option) => option.value === event.target.value);
+            const next = options.find(
+              (option) => option.value === event.target.value,
+            );
             if (next) onChange(next.value);
           }}
         >

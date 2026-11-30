@@ -3,11 +3,25 @@
 // not get through still stresses the armour, lowering that facing's rating by one. This is the core of
 // the game: armour is a threshold, not a pool of points.
 import { weaponById } from "./catalog";
-import { check, clampTargetNumber, defaultRng, roll2D6, type Rng } from "./dice";
+import {
+  check,
+  clampTargetNumber,
+  defaultRng,
+  roll2D6,
+  type Rng,
+} from "./dice";
 import { bandFor, inRange, rangeModifier } from "./ranges";
-import type { Arc, Defence, Environment, RangeBand, UnitDesign, Weapon } from "./types";
+import type {
+  Arc,
+  Defence,
+  Environment,
+  RangeBand,
+  UnitDesign,
+  Weapon,
+} from "./types";
 
-export type CriticalEffect = "weapon" | "mobility" | "sensors" | "power" | "crew" | "catastrophic";
+export type CriticalEffect =
+  "weapon" | "mobility" | "sensors" | "power" | "crew" | "catastrophic";
 
 export interface AttackInput {
   readonly weaponId: string;
@@ -38,7 +52,14 @@ export interface AttackResult {
   readonly critical?: CriticalEffect;
 }
 
-const noRoll = (targetNumber: number): ReturnType<typeof check> => ({ die: 0, modifier: 0, total: 0, targetNumber, success: false, margin: 0 });
+const noRoll = (targetNumber: number): ReturnType<typeof check> => ({
+  die: 0,
+  modifier: 0,
+  total: 0,
+  targetNumber,
+  success: false,
+  margin: 0,
+});
 
 /** The critical table for a penetrating hit. */
 export const criticalFor = (rng: Rng = defaultRng): CriticalEffect => {
@@ -51,7 +72,12 @@ export const criticalFor = (rng: Rng = defaultRng): CriticalEffect => {
   return "catastrophic";
 };
 
-export const attackTargetNumber = (band: RangeBand, gunnery: number, targetMovement = 0, cover = 0): number =>
+export const attackTargetNumber = (
+  band: RangeBand,
+  gunnery: number,
+  targetMovement = 0,
+  cover = 0,
+): number =>
   clampTargetNumber(8 + rangeModifier(band) + targetMovement + cover - gunnery);
 
 /**
@@ -66,21 +92,65 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
   // A record only carries the arcs it prints; an attack on an arc it does not have is not a shot we can resolve.
   const defenceBefore = input.target.defence[input.facing];
   if (!defenceBefore) return undefined;
-  const targetNumber = attackTargetNumber(band, input.attackerGunnery, input.targetMovement, input.cover);
+  const targetNumber = attackTargetNumber(
+    band,
+    input.attackerGunnery,
+    input.targetMovement,
+    input.cover,
+  );
 
   if (!inRange(weapon, input.distanceKm, input.environment)) {
-    return { weapon, inRange: false, band, targetNumber, roll: noRoll(targetNumber), hit: false, penetrated: false, damage: 0, defenceBefore, defenceAfter: defenceBefore, destroyed: false };
+    return {
+      weapon,
+      inRange: false,
+      band,
+      targetNumber,
+      roll: noRoll(targetNumber),
+      hit: false,
+      penetrated: false,
+      damage: 0,
+      defenceBefore,
+      defenceAfter: defenceBefore,
+      destroyed: false,
+    };
   }
 
   const roll = check(targetNumber, 0, input.rng ?? defaultRng);
   if (!roll.success) {
-    return { weapon, inRange: true, band, targetNumber, roll, hit: false, penetrated: false, damage: 0, defenceBefore, defenceAfter: defenceBefore, destroyed: false };
+    return {
+      weapon,
+      inRange: true,
+      band,
+      targetNumber,
+      roll,
+      hit: false,
+      penetrated: false,
+      damage: 0,
+      defenceBefore,
+      defenceAfter: defenceBefore,
+      destroyed: false,
+    };
   }
 
   // A weapon whose rating reaches the facing's rating gets through; otherwise the hit only stresses the armour.
   if (weapon.rating < defenceBefore.rating) {
-    const defenceAfter: Defence = { rating: Math.max(0, defenceBefore.rating - 1), integrity: defenceBefore.integrity };
-    return { weapon, inRange: true, band, targetNumber, roll, hit: true, penetrated: false, damage: 0, defenceBefore, defenceAfter, destroyed: false };
+    const defenceAfter: Defence = {
+      rating: Math.max(0, defenceBefore.rating - 1),
+      integrity: defenceBefore.integrity,
+    };
+    return {
+      weapon,
+      inRange: true,
+      band,
+      targetNumber,
+      roll,
+      hit: true,
+      penetrated: false,
+      damage: 0,
+      defenceBefore,
+      defenceAfter,
+      destroyed: false,
+    };
   }
 
   const integrity = Math.max(0, defenceBefore.integrity - weapon.damage);
@@ -101,14 +171,21 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
     penetrated: true,
     damage: weapon.damage,
     defenceBefore,
-    defenceAfter: { rating: defenceBefore.rating, integrity: destroyed ? 0 : integrity },
+    defenceAfter: {
+      rating: defenceBefore.rating,
+      integrity: destroyed ? 0 : integrity,
+    },
     destroyed,
     critical,
   };
 };
 
 /** Replace one arc's defence after an attack, leaving the rest of the record untouched. */
-export const withDefence = (unit: UnitDesign, facing: Arc, defence: Defence): UnitDesign => ({
+export const withDefence = (
+  unit: UnitDesign,
+  facing: Arc,
+  defence: Defence,
+): UnitDesign => ({
   ...unit,
   defence: { ...unit.defence, [facing]: defence },
 });

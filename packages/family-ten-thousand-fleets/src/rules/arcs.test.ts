@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { arcsFor, defenceOf, GROUND_ARCS, SPACE_ARCS, totalRating } from "./arcs";
+import {
+  arcsFor,
+  defenceOf,
+  GROUND_ARCS,
+  SPACE_ARCS,
+  totalRating,
+} from "./arcs";
 import { resolveAttack } from "./combat";
 import { buildUnit } from "./construction";
 import { SAMPLE_UNITS } from "./data";
@@ -34,12 +40,26 @@ describe("arcs", () => {
 
   it("refuses a shot at an arc the record does not carry", () => {
     expect(
-      resolveAttack({ weaponId: "naval-laser", attackerGunnery: 4, distanceKm: 1000, environment: "space", target: ship, facing: "front" }),
+      resolveAttack({
+        weaponId: "naval-laser",
+        attackerGunnery: 4,
+        distanceKm: 1000,
+        environment: "space",
+        target: ship,
+        facing: "front",
+      }),
     ).toBeUndefined();
   });
 
   it("resolves a shot at a full space arc", () => {
-    const result = resolveAttack({ weaponId: "naval-laser", attackerGunnery: 10, distanceKm: 1000, environment: "space", target: ship, facing: "dorsal" });
+    const result = resolveAttack({
+      weaponId: "naval-laser",
+      attackerGunnery: 10,
+      distanceKm: 1000,
+      environment: "space",
+      target: ship,
+      facing: "dorsal",
+    });
     expect(result?.penetrated).toBe(true);
   });
 });

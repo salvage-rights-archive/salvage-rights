@@ -4,7 +4,15 @@
 // legs at all, so it spends the saved mass on thrusters and fuel instead.
 import { arcsFor, totalRating } from "./arcs";
 import { armourTypeById, weaponById } from "./catalog";
-import type { Arc, ArmourType, Defence, Quality, UnitClass, UnitDesign, Weapon } from "./types";
+import type {
+  Arc,
+  ArmourType,
+  Defence,
+  Quality,
+  UnitClass,
+  UnitDesign,
+  Weapon,
+} from "./types";
 
 export interface UnitInput {
   readonly id: string;
@@ -19,7 +27,10 @@ export interface UnitInput {
   /** Only the arcs given are built: three for the table game, six for a full space record. */
   readonly armour: Readonly<Partial<Record<Arc, number>>>;
   readonly arcs?: readonly Arc[];
-  readonly weapons: readonly { readonly weaponId: string; readonly count: number }[];
+  readonly weapons: readonly {
+    readonly weaponId: string;
+    readonly count: number;
+  }[];
   readonly batteries?: number;
   readonly fuelTons?: number;
   readonly transport?: number;
@@ -27,32 +38,59 @@ export interface UnitInput {
 }
 
 export interface Finding {
-  readonly code: "mass" | "armour" | "weapon" | "crew" | "mobility" | "transport" | "battery";
+  readonly code:
+    | "mass"
+    | "armour"
+    | "weapon"
+    | "crew"
+    | "mobility"
+    | "transport"
+    | "battery";
   readonly message: string;
 }
 
-const QUALITY_FACTOR: Readonly<Record<Quality, number>> = { green: 0.8, regular: 1, veteran: 1.2, elite: 1.5 };
+const QUALITY_FACTOR: Readonly<Record<Quality, number>> = {
+  green: 0.8,
+  regular: 1,
+  veteran: 1.2,
+  elite: 1.5,
+};
 
-const chassisFraction = (unitClass: UnitClass, speedKph = 0, zeroG = false): number => {
-  if (unitClass === "mech") return zeroG ? 0.34 : Math.min(0.85, Math.max(0.5, 0.45 + speedKph / 100));
-  if (unitClass === "vehicle") return Math.min(0.75, Math.max(0.4, 0.35 + speedKph / 200));
-  if (unitClass === "air") return Math.min(0.6, Math.max(0.3, 0.3 + speedKph / 500));
+const chassisFraction = (
+  unitClass: UnitClass,
+  speedKph = 0,
+  zeroG = false,
+): number => {
+  if (unitClass === "mech")
+    return zeroG ? 0.34 : Math.min(0.85, Math.max(0.5, 0.45 + speedKph / 100));
+  if (unitClass === "vehicle")
+    return Math.min(0.75, Math.max(0.4, 0.35 + speedKph / 200));
+  if (unitClass === "air")
+    return Math.min(0.6, Math.max(0.3, 0.3 + speedKph / 500));
   if (unitClass === "spacecraft") return 0.35;
   return 0.1;
 };
 
 const weaponOf = (id: string): Weapon | undefined => weaponById(id);
 
-export const weaponMass = (weapons: readonly { readonly weaponId: string; readonly count: number }[]): number =>
+export const weaponMass = (
+  weapons: readonly { readonly weaponId: string; readonly count: number }[],
+): number =>
   weapons.reduce((sum, mounted) => {
     const weapon = weaponOf(mounted.weaponId);
     return sum + (weapon ? weapon.mass * mounted.count : 0);
   }, 0);
 
-const batteryMass = (design: Pick<UnitDesign, "class" | "mass" | "batteries">): number =>
-  design.class === "mech" ? (design.batteries ?? Math.round(design.mass / 10)) : 0;
+const batteryMass = (
+  design: Pick<UnitDesign, "class" | "mass" | "batteries">,
+): number =>
+  design.class === "mech"
+    ? (design.batteries ?? Math.round(design.mass / 10))
+    : 0;
 
-const armourMass = (design: Pick<UnitDesign, "defence" | "armourTypeId">): number => {
+const armourMass = (
+  design: Pick<UnitDesign, "defence" | "armourTypeId">,
+): number => {
   const armour = armourTypeById(design.armourTypeId);
   return armour ? totalRating(design) * armour.massPerRating : 0;
 };
@@ -101,35 +139,89 @@ export const buildUnit = (input: UnitInput): UnitDesign => {
 export const validateUnit = (design: UnitDesign): Finding[] => {
   const findings: Finding[] = [];
   const armour = armourTypeById(design.armourTypeId);
-  if (!armour) findings.push({ code: "armour", message: `Unknown armour type "${design.armourTypeId}".` });
+  if (!armour)
+    findings.push({
+      code: "armour",
+      message: `Unknown armour type "${design.armourTypeId}".`,
+    });
   const arcs = arcsFor(design);
-  if (arcs.length === 0) findings.push({ code: "armour", message: "A unit needs at least one facing." });
+  if (arcs.length === 0)
+    findings.push({
+      code: "armour",
+      message: "A unit needs at least one facing.",
+    });
   for (const facing of arcs) {
     const value = design.defence[facing];
-    if (!value) findings.push({ code: "armour", message: `The ${facing} facing has no rating.` });
-    else if (value.rating < 0) findings.push({ code: "armour", message: `The ${facing} rating is below zero.` });
+    if (!value)
+      findings.push({
+        code: "armour",
+        message: `The ${facing} facing has no rating.`,
+      });
+    else if (value.rating < 0)
+      findings.push({
+        code: "armour",
+        message: `The ${facing} rating is below zero.`,
+      });
     else if (armour && value.rating > armour.maxRating) {
-      findings.push({ code: "armour", message: `The ${facing} rating is above ${String(armour.maxRating)} for ${armour.name}.` });
+      findings.push({
+        code: "armour",
+        message: `The ${facing} rating is above ${String(armour.maxRating)} for ${armour.name}.`,
+      });
     }
   }
   for (const mounted of design.weapons) {
-    if (!weaponOf(mounted.weaponId)) findings.push({ code: "weapon", message: `Unknown weapon "${mounted.weaponId}".` });
-    if (mounted.count < 1) findings.push({ code: "weapon", message: `"${mounted.weaponId}" is mounted ${String(mounted.count)} times; it needs at least one.` });
+    if (!weaponOf(mounted.weaponId))
+      findings.push({
+        code: "weapon",
+        message: `Unknown weapon "${mounted.weaponId}".`,
+      });
+    if (mounted.count < 1)
+      findings.push({
+        code: "weapon",
+        message: `"${mounted.weaponId}" is mounted ${String(mounted.count)} times; it needs at least one.`,
+      });
   }
-  if (massOf(design) > design.mass + 0.1) findings.push({ code: "mass", message: `The parts use ${massOf(design).toFixed(1)} t of a ${design.mass.toFixed(1)} t budget.` });
-  if (design.crew < 1) findings.push({ code: "crew", message: "A unit needs at least one crew member." });
-  if (design.class !== "infantry" && design.class !== "spacecraft" && !design.zeroG && (design.speedKph ?? 0) <= 0) findings.push({ code: "mobility", message: "A ground or air unit needs a speed." });
-  if (design.class === "spacecraft" && (design.thrust ?? 0) <= 0) findings.push({ code: "mobility", message: "A spacecraft needs thrust." });
-  if ((design.transport ?? 0) < 0) findings.push({ code: "transport", message: "Transport capacity cannot be negative." });
-  if ((design.batteries ?? 0) < 0) findings.push({ code: "battery", message: "Battery count cannot be negative." });
+  if (massOf(design) > design.mass + 0.1)
+    findings.push({
+      code: "mass",
+      message: `The parts use ${massOf(design).toFixed(1)} t of a ${design.mass.toFixed(1)} t budget.`,
+    });
+  if (design.crew < 1)
+    findings.push({
+      code: "crew",
+      message: "A unit needs at least one crew member.",
+    });
+  if (
+    design.class !== "infantry" &&
+    design.class !== "spacecraft" &&
+    !design.zeroG &&
+    (design.speedKph ?? 0) <= 0
+  )
+    findings.push({
+      code: "mobility",
+      message: "A ground or air unit needs a speed.",
+    });
+  if (design.class === "spacecraft" && (design.thrust ?? 0) <= 0)
+    findings.push({ code: "mobility", message: "A spacecraft needs thrust." });
+  if ((design.transport ?? 0) < 0)
+    findings.push({
+      code: "transport",
+      message: "Transport capacity cannot be negative.",
+    });
+  if ((design.batteries ?? 0) < 0)
+    findings.push({
+      code: "battery",
+      message: "Battery count cannot be negative.",
+    });
   return findings;
 };
 
 /** Requisition is the table's budget number. Spacecraft use a fleet scale instead of the ground formula. */
 export const requisitionValue = (design: UnitDesign): number => {
   const ratings = totalRating(design);
-  const base = design.class === "spacecraft"
-    ? design.mass * 0.02 + weaponMass(design.weapons) * 0.5 + ratings * 5
-    : design.mass * 0.5 + weaponMass(design.weapons) * 8 + ratings * 2;
+  const base =
+    design.class === "spacecraft"
+      ? design.mass * 0.02 + weaponMass(design.weapons) * 0.5 + ratings * 5
+      : design.mass * 0.5 + weaponMass(design.weapons) * 8 + ratings * 2;
   return Math.round(base * QUALITY_FACTOR[design.quality]);
 };

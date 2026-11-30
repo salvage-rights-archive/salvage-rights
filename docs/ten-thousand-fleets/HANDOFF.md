@@ -189,3 +189,28 @@ notice, and do not add an open-source licence to that package.
 - A reply to David Niemitz's 23 November email is saved in Gmail drafts on `ngcfells@gmail.com`; it has not
   been sent. It asks what licence he wants for his setting/IP, the AP/AV data, and the mech files, and explains
   the wrapper/component structure. Review it before sending.
+
+## 10. Evidence capture, 30 November 2026
+
+Three sources were captured and turned into reference docs. All of it is private material: nothing in this
+section may go to the public site.
+
+- **Royal Road comments**, all 140 chapters: 6,414 comments, 65 of them David's replies, every author resolved.
+  The readable capture is `10KF/story/comments/ten-thousand-fleets-royal-road-comments-ch001-140-captured-2026-11-30.md`;
+  the scraper output, one JSON per chapter plus the id-to-name maps, sits beside it.
+- **Chapter 140**, "Before the Throne": `10KF/story/ten-thousand-fleets-royal-road-ch140-captured-2026-11-30.md`,
+  body text only, 17,816 characters. `10KF/INDEX.md` lists all three captures.
+- **Docs:** `10-commentary.md` (David's rulings and what the comments imply), `11-setting-reference.md`
+  (worlds, polities, houses, honours, ships, AI) and `12-units-and-formations.md` (order of battle, including the
+  ch. 103 squad/platoon/wing structure).
+
+**Reddit** is captured too: six posts by David (r/Mecha, r/HFY, r/scifi, r/royalroad twice, r/NovelPedia)
+with their threads, at `10KF/reddit/ten-thousand-fleets-reddit-captured-2026-11-30.md`. The r/HFY blurb names
+the **Pirate Queen of Nepenthe**, states that four alien species have joined the Imperium, and gives the
+genetic-modification / cyberware / AI-pairing / salvage progression the RPG already models.
+
+Still open: **Discord**. The integration lists Guild Mage (659 members) but has no channel or message
+endpoints, and the browser is signed out; only the "Mech Designs" thread (2026-11-28) is on file. David
+points readers to Discord for science feedback (ch. 129), so the rest of the server is the richest remaining
+source, and it needs either a browser sign-in or a Discord app with message-read scope. **Facebook** has
+nothing: the connected account manages only a pet page. Nothing from these sessions is committed yet.

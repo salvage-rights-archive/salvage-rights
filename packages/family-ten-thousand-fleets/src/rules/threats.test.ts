@@ -1,7 +1,15 @@
 import { describe, expect, it } from "vitest";
 import { resolveAttack } from "./combat";
 import { weaponById } from "./catalog";
-import { asUnitDesign, hiveGrowth, HIVE_GENERATION_DAYS, THREATS, threatById, threatSummary, WARRIORS_PER_CHAMBER } from "./threats";
+import {
+  asUnitDesign,
+  hiveGrowth,
+  HIVE_GENERATION_DAYS,
+  THREATS,
+  threatById,
+  threatSummary,
+  WARRIORS_PER_CHAMBER,
+} from "./threats";
 import type { Rng } from "./dice";
 
 const scripted = (values: readonly number[]): Rng => {
@@ -37,7 +45,10 @@ describe("threat catalogue", () => {
   it("only mounts weapons the catalogue can resolve", () => {
     for (const threat of THREATS) {
       for (const mounted of threat.weapons ?? []) {
-        expect(weaponById(mounted.weaponId), `${threat.id} -> ${mounted.weaponId}`).toBeDefined();
+        expect(
+          weaponById(mounted.weaponId),
+          `${threat.id} -> ${mounted.weaponId}`,
+        ).toBeDefined();
       }
     }
   });
@@ -55,7 +66,9 @@ describe("threat catalogue", () => {
   it("sizes the hive ship like the setting does", () => {
     const hive = threatById("naxir-hive-ship");
     expect(hive?.massTons).toBe(300000);
-    expect(hive?.weapons?.some((mounted) => mounted.weaponId === "spinal-cannon")).toBe(true);
+    expect(
+      hive?.weapons?.some((mounted) => mounted.weaponId === "spinal-cannon"),
+    ).toBe(true);
   });
 });
 
@@ -122,9 +135,13 @@ describe("hive growth", () => {
   it("adds a generation per chamber every 43 days", () => {
     const hive = threatById("naxir-hive-ship");
     if (!hive) throw new Error("Missing hive ship");
-    expect(hiveGrowth(hive, HIVE_GENERATION_DAYS, 1)).toBe(WARRIORS_PER_CHAMBER);
+    expect(hiveGrowth(hive, HIVE_GENERATION_DAYS, 1)).toBe(
+      WARRIORS_PER_CHAMBER,
+    );
     expect(hiveGrowth(hive, HIVE_GENERATION_DAYS - 1, 1)).toBe(0);
-    expect(hiveGrowth(hive, HIVE_GENERATION_DAYS * 2, 2)).toBe(WARRIORS_PER_CHAMBER * 4);
+    expect(hiveGrowth(hive, HIVE_GENERATION_DAYS * 2, 2)).toBe(
+      WARRIORS_PER_CHAMBER * 4,
+    );
   });
 
   it("only grows a threat with an incubation chamber", () => {
