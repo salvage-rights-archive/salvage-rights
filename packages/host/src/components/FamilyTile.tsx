@@ -59,8 +59,8 @@ export function ComingFamilyTile({ family }: { family: FamilyManifest }) {
           className="sr-coming__art"
           src={artwork.src}
           alt={artwork.alt}
-          width={384}
-          height={447}
+          width={1152}
+          height={896}
           onError={() => {
             setFailed(true);
           }}

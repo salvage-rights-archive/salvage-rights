@@ -158,7 +158,7 @@ test.describe("free edition", () => {
     await expect(tile).toHaveCount(1);
     await expect(tile).toHaveAttribute("data-size", "single");
     await expect(page.getByText("The first game is on its way. There is nothing to open yet.")).toHaveCount(0);
-    // The family with no game yet sits under it, marked coming soon, with its crest, and is not a link.
+    // The family with no game yet sits under it, marked coming soon, with its key art, and is not a link.
     const coming = page.getByTestId("family-coming");
     await expect(coming).toHaveCount(1);
     await expect(coming.getByRole("heading", { name: "Ten Thousand Fleets" })).toBeVisible();
