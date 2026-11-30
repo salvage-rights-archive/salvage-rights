@@ -7,6 +7,7 @@ import {
   forceRequisition,
   FORMATION_SIZE,
 } from "../data/formations";
+import type { Side } from "../rules/types";
 import { builderHref, playHref, printHref, sheetHref, tkfHref } from "./routes";
 import { useLibrary } from "./useLibrary";
 
@@ -15,16 +16,32 @@ export default function ForcePage() {
   // The saved force is the starting point; once the player edits, their copy wins. No effect is needed to hydrate it.
   const [nameEdit, setNameEdit] = useState<string>();
   const [pickedEdit, setPickedEdit] = useState<readonly string[]>();
+  const [budgetEdit, setBudgetEdit] = useState<number>();
+  const [sidesEdit, setSidesEdit] = useState<Readonly<Record<string, Side>>>();
   const [status, setStatus] = useState("");
   const [saveProblem, setSaveProblem] = useState("");
 
   const name = nameEdit ?? force?.name ?? "My force";
   const picked = pickedEdit ?? force?.unitIds ?? [];
+  const budget = budgetEdit ?? force?.budget ?? 0;
+  const sides = sidesEdit ?? force?.sides ?? {};
+  const sideFor = (id: string): Side =>
+    sides[id] ?? (picked.indexOf(id) % 2 === 0 ? "blue" : "red");
+  const setSide = (id: string, side: Side) => {
+    setSidesEdit({ ...sides, [id]: side });
+  };
 
   const chosen = units.filter((unit) => picked.includes(unit.id));
   const designs = chosen.map((unit) => unit.design);
   const formations = formationsOf(designs);
   const total = forceRequisition(designs);
+  const blue = forceRequisition(
+    chosen.filter((unit) => sideFor(unit.id) === "blue").map((unit) => unit.design),
+  );
+  const red = forceRequisition(
+    chosen.filter((unit) => sideFor(unit.id) === "red").map((unit) => unit.design),
+  );
+  const overBudget = budget > 0 && total > budget;
 
   const toggle = (id: string) => {
     setPickedEdit(
@@ -42,6 +59,10 @@ export default function ForcePage() {
         id: "current",
         name: name.trim() === "" ? "My force" : name.trim(),
         unitIds: picked,
+        budget,
+        sides: Object.fromEntries(
+          picked.map((id) => [id, sideFor(id)]),
+        ) as Record<string, Side>,
       });
       await reload();
       setStatus("Force saved.");
@@ -89,6 +110,18 @@ export default function ForcePage() {
                         </span>
                       </span>
                     </label>
+                    {on && (
+                      <select
+                        aria-label={`${unit.design.name} side`}
+                        value={sideFor(unit.id)}
+                        onChange={(event) => {
+                          setSide(unit.id, event.target.value as Side);
+                        }}
+                      >
+                        <option value="blue">Blue</option>
+                        <option value="red">Red</option>
+                      </select>
+                    )}
                     <Link
                       className="tkf-button tkf-button--quiet tkf-noprint"
                       to={sheetHref(unit.id)}
@@ -113,9 +146,29 @@ export default function ForcePage() {
                   }}
                 />
               </label>
+              <label className="tkf-field">
+                <span>Budget (0 = open)</span>
+                <input
+                  type="number"
+                  min={0}
+                  value={budget}
+                  onChange={(event) => {
+                    setBudgetEdit(Math.max(0, Number(event.target.value)));
+                  }}
+                />
+              </label>
               <div className="tkf-field">
                 <span>Requisition</span>
-                <output className="tkf-total">{String(total)}</output>
+                <output className={overBudget ? "tkf-total tkf-problem" : "tkf-total"}>
+                  {String(total)}
+                  {budget > 0 ? ` / ${String(budget)}` : ""}
+                </output>
+              </div>
+              <div className="tkf-field">
+                <span>Blue / Red</span>
+                <output className="tkf-total">
+                  {String(blue)} / {String(red)}
+                </output>
               </div>
               <div className="tkf-field">
                 <span>Units</span>
@@ -126,6 +179,12 @@ export default function ForcePage() {
               </div>
             </div>
 
+            {overBudget && (
+              <p className="tkf-problem">
+                This force is over its {String(budget)} Requisition budget. It can
+                still be saved, but the table should agree the overage before play.
+              </p>
+            )}
             {formations.length === 0 ? (
               <p>Choose units above to fill the roster.</p>
             ) : (

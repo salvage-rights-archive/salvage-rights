@@ -68,14 +68,14 @@ and rear ratings are lower, and the attacker chooses the facing it strikes.
 
 ### Critical table (2D6)
 
-| Roll | Effect |
-| --- | --- |
-| 2–3 | Weapon destroyed |
-| 4–5 | Mobility hit |
-| 6–7 | Sensors |
-| 8 | Power |
-| 9–10 | Crew |
-| 11–12 | Catastrophic: the facing is destroyed |
+| Roll | Effect | What it does |
+| --- | --- | --- |
+| 2–3 | Weapon destroyed | One working mount is disabled for the rest of the game |
+| 4–5 | Mobility hit | The unit loses 1 MP for the rest of the game |
+| 6–7 | Sensors | The unit loses 1 Gunnery for the rest of the game |
+| 8 | Power | One battery bank is knocked out |
+| 9–10 | Crew | The crew is hurt: +1 pressure on every morale check |
+| 11–12 | Catastrophic | The facing is destroyed, and the unit with it |
 
 ## 3a. Indirect fire, barrages and suppression
 
@@ -163,6 +163,31 @@ Rocket artillery and other barrages deliver their listed damage to every unit in
 for direct fire. The code is `src/rules/cluster.ts` and `src/rules/hit-charts.ts`, so the rules page and the
 resolver read the same tables.
 
+## 3d. Battle sequence, initiative and movement
+
+The Play page runs one battle at a time. A scenario supplies the map, deployment zones, objectives and turn limit;
+four starters are built in (`Academy Duel`, `Convoy Raid`, `Hold the Line`, `Fleet Action`).
+
+1. **Initiative.** Each side rolls 2D6 and adds its best unit's quality (green −1, regular 0, veteran +1, elite
+   +2). The higher total acts first; a tie keeps the side that already had it. The first side finishes its
+   activations, then passes the initiative to the other side.
+2. **Activation.** A unit may move and fire before it is marked done. A side can activate its units in any order.
+   Every unit's MP and activation reset when the turn ends.
+3. **Movement.** A ground unit has `MP = max(1, ceil(speedKph / 18))`; a spacecraft spends thrust. Entering a hex
+   costs that terrain's MP: clear 1, rough or woods 2, mountain 3. A unit pays only for the hex it enters. Deep water
+   is impassable to ground units; air and spacecraft ignore it.
+4. **Map scale.** One hex is the scenario's stated distance: 1 km in the ground starters, 100 km in `Fleet Action`.
+   Range is measured centre to centre and converted to kilometres before the band is read.
+5. **Attack.** Choose the target and facing, pay ammunition or battery, and resolve the shot. The Play page applies
+   the DR/integrity result, critical, suppression check and cluster damage. A unit that reaches zero integrity or a
+   catastrophic critical is destroyed.
+6. **End.** Check the objectives and the turn limit. A scenario ends when its objectives are met, one side is
+   destroyed or broken, or the turn limit is reached; the table calls the winner from the objective cards.
+
+Weapon traits now change the shot: anti-personnel adds 1 WR against infantry, suppression forces a morale check even
+on a stress hit, ion hits drain a battery, and area weapons are marked for every unit in the hex. Anti-air and
+anti-missile remain scenario/table calls until a dedicated interception step is added.
+
 ## 4. Construction
 
 A unit is a mass budget in tonnes. The parts may use less; they may never use more.
@@ -243,12 +268,16 @@ Space uses the same check and the same WR/DR comparison. What changes:
 - `arcsFor`, `defenceOf`, `totalRating` — the three simplified facings or a warship's six arcs.
 - `hitsToOpen`, `hitsToDestroy`, `hitsToKill`, `stressTable` — armour-stress calibration for tuning.
 - `layMinefield`, `triggerMinefield`, `mineWeapons` — laid hex markers, automatic triggers and one-mine consumption.
+- `hexDistance`, `reachableHexes`, `baseMp` — the battle map's distance and movement search.
+- `initiativeFor` — side initiative with quality and tie handling.
+- `applyCritical` — persistent weapon, mobility, sensor, power and crew damage.
+- `SCENARIOS` — four starter maps, objectives and sample forces.
 
-The app layer adds the table procedures around the maths: a builder, a force roster formed in fours, a
-record sheet with batteries and ammunition marked off, a play tracker for armour by arc, minefields, terrain cover
-and star lighting. Not yet in code: initiative, hex movement, scenario objectives, and boarding. The fields
-for transport, fuel, batteries, and speed/thrust exist on the record so those procedures can be added
-without changing the data shape.
+The app layer adds the table procedures around the maths: a builder, a force roster formed in fours with a Blue/Red
+split, a record sheet with batteries and ammunition marked off, a scenario board with initiative, MP movement,
+facing, an attack console, persistent criticals, minefields, objectives and a battle log. Backups are plain JSON
+and include the Tacticalis library and RPG runs. Not yet in code: boarding, three-dimensional space movement, and
+online multiplayer.
 
 ## 8. Pilots
 

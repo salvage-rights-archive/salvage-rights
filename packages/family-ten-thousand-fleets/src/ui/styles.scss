@@ -460,6 +460,139 @@
   }
 }
 
+.tkf-scenario-card {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border: 1px solid var(--tkf-line);
+  background: var(--tkf-panel);
+
+  h3 {
+    margin-top: 0;
+  }
+}
+
+.tkf-board-wrap {
+  overflow-x: auto;
+  margin: 0.75rem 0;
+  border: 1px solid var(--tkf-line);
+  background: #0b1110;
+}
+
+.tkf-board {
+  display: block;
+  width: 100%;
+  min-width: 34rem;
+  height: auto;
+}
+
+.tkf-hex {
+  cursor: pointer;
+  transition: stroke 120ms ease;
+
+  &:focus-visible {
+    outline: none;
+    stroke: var(--tkf-accent);
+    stroke-width: 4;
+  }
+
+  &--reachable {
+    stroke: var(--tkf-accent);
+    stroke-width: 3;
+  }
+}
+
+.tkf-token {
+  cursor: pointer;
+
+  circle {
+    fill: #4f8fca;
+    stroke: #d9efff;
+    stroke-width: 2;
+  }
+
+  text {
+    fill: #071016;
+  }
+
+  &--red circle {
+    fill: #c96858;
+    stroke: #ffe5df;
+  }
+
+  &--selected circle {
+    stroke: var(--tkf-accent);
+    stroke-width: 5;
+  }
+
+  &--destroyed {
+    opacity: 0.35;
+  }
+
+  &:focus-visible {
+    outline: none;
+
+    circle {
+      stroke: var(--tkf-accent);
+      stroke-width: 5;
+    }
+  }
+}
+
+.tkf-side {
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--tkf-line);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+
+  &--blue {
+    border-color: #4f8fca;
+    color: #8cc8f5;
+  }
+
+  &--red {
+    border-color: #c96858;
+    color: #ef9b8e;
+  }
+}
+
+.tkf-track--active {
+  border-color: var(--tkf-accent);
+  box-shadow: 0 0 0 1px var(--tkf-accent) inset;
+}
+
+.tkf-track--destroyed {
+  opacity: 0.55;
+}
+
+.tkf-list select {
+  padding: 0.2rem 0.35rem;
+  border: 1px solid var(--tkf-line);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+
+.tkf-log {
+  margin: 0;
+  padding-left: 1.4rem;
+
+  li {
+    padding: 0.3rem 0;
+    border-bottom: 1px solid var(--tkf-line);
+  }
+
+  &__entry--good {
+    border-left: 2px solid var(--tkf-accent);
+    padding-left: 0.5rem;
+  }
+
+  &__entry--bad {
+    border-left: 2px solid #d96b6b;
+    padding-left: 0.5rem;
+  }
+}
+
 .tkf-tracker {
   display: grid;
   gap: 1rem;

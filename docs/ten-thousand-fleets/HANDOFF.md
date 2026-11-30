@@ -20,8 +20,9 @@ Built:
   VTOLs/air, small craft, and warships.
 - Validation, Requisition points, a starting weapon/armour catalogue, and worked units for every class.
 - A player-facing rules reference and updated design documents.
-- The Tacticalis app skeleton: `home`, `rules`, `builder`, `force`, `sheet`, `play` and `print` pages, a device
-  store for units, force and play state, and a printed record sheet whose equipment sits above a paper doll.
+- The Tacticalis app: `home`, `rules`, `builder`, `force`, `sheet`, `play` and `print` pages, a device store with
+  JSON export/import, a printed record sheet, and a Play page with four scenarios, initiative, a hex battle board,
+  MP movement, an attack console, critical effects, objectives and a battle log.
 - A pilot record with base skills, the four academy peoples (Human, Torean, Alu'kan, LeShaii), psychics and
   cybernetics kept exclusive, and an optional RPG layer; terrain and star-class data for map tiles.
 - Reaction and morale in both games (`rules/morale.ts`): the opening reaction table, the quality morale check,
@@ -33,11 +34,14 @@ Built:
 - To-hit and cluster charts (`rules/hit-charts.ts`, `rules/cluster.ts`): the 2D6 target number for every band
   and Gunnery, and a real cluster chart for six missile systems. The resolver rolls clusters after a
   penetrating missile hit; the rules page, Play page, builder and sheet print the same generated numbers.
+- The battle loop: `rules/hex.ts`, `rules/movement.ts`, `rules/initiative.ts`, `rules/critical.ts` and
+  `data/scenarios.ts` give four starter maps, side initiative, MP movement, persistent criticals and objectives.
+- Device backup/import (`ui/backup.ts`), unit deletion, force Blue/Red sides and a Requisition budget.
 
 Not built:
 
-- Hex movement, initiative, scenario objectives and boarding procedures.
-- Map tiles or a tile builder; the terrain data and the plan exist, the art does not.
+- Boarding, line-of-sight/arc automation, and three-dimensional space movement.
+- A printed tile set or map art; the digital board is flat and uses terrain colours.
 - RPG advancement, saved character rosters, and multi-crew rosters.
 - Final artwork, and the setting's real race names and psychic powers (waiting on David).
 - The Tacticalis simulation itself. `15-videogame-plan.md` is the plan; no game code exists yet.
@@ -178,8 +182,9 @@ notice, and do not add an open-source licence to that package.
    carries BattleTech and the openable Tacticalis pages; 10KF must stay under its own proprietary notice in
    that build, never relicensed by the free build.
 5. Next work, in order:
-   - Decide the map scale (100 m or 1 km hex) and draw the first tile set from `04-terrain-and-maps.md`.
-   - Add initiative, movement/terrain costs, scenario objectives, then boarding.
+   - Playtest the four starter scenarios; tune Requisition, DR stress and turn limits.
+   - Add boarding, line-of-sight/arc automation and three-dimensional space movement.
+   - Draw the printed tile set from `04-terrain-and-maps.md`.
    - Confirm the class lists, powers and cybernetics when David replies; the four people names are already canon.
    - Keep every number in the `src/data/` tables so a fix is a data edit, not a rework.
 6. Then run the full `npm test`, `npm run check`, and a browser pass.

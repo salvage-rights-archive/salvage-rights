@@ -1,6 +1,7 @@
 // The shapes every Ten Thousand Fleets rule shares. A unit is plain data: its defensive rating by facing, the
 // weapons mounted on it, and the mass budget it was built from. Nothing here knows about React or the host app.
 export type Environment = "ground" | "space";
+export type Side = "blue" | "red";
 export type RangeBand =
   "knife" | "close" | "short" | "medium" | "long" | "extreme" | "strategic";
 export type Facing = "front" | "side" | "rear";

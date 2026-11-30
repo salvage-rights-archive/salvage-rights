@@ -1,19 +1,68 @@
 // The game's home: the key art, the two scales, what is saved, and the way into each page. The app is a workshop and
 // play aid, not a virtual tabletop: it builds records, prints them, and keeps the counters a table would mark off.
+import { useState } from "react";
 import { Link } from "react-router";
 import keyArt from "../../content/key-art.webp";
 import { forceRequisition } from "../data/formations";
+import {
+  createBackup,
+  downloadBackup,
+  parseBackup,
+  restoreBackup,
+} from "./backup";
 import { builderHref, playHref, printHref, tkfHref } from "./routes";
 import { useLibrary } from "./useLibrary";
 import { PaperDoll } from "./PaperDoll";
 
 export default function HomePage() {
-  const { units, force, problem } = useLibrary();
+  const { units, force, storage, problem, reload } = useLibrary();
+  const [archiveStatus, setArchiveStatus] = useState("");
+  const [archiveProblem, setArchiveProblem] = useState("");
   const inForce = force?.unitIds ?? [];
   const forceUnits = units
     .filter((unit) => inForce.includes(unit.id))
     .map((unit) => unit.design);
   const example = units[0]?.design;
+
+  const exportBackup = async () => {
+    if (!storage) return;
+    setArchiveProblem("");
+    try {
+      downloadBackup(await createBackup(storage));
+      setArchiveStatus("Backup downloaded.");
+    } catch {
+      setArchiveProblem("This browser did not let us build the backup.");
+    }
+  };
+
+  const importBackup = async (file: File): Promise<void> => {
+    if (!storage) return;
+    setArchiveProblem("");
+    try {
+      const backup = parseBackup(await file.text());
+      if (backup === undefined) {
+        setArchiveProblem("That file is not a Ten Thousand Fleets backup.");
+        return;
+      }
+      await restoreBackup(storage, backup);
+      await reload();
+      setArchiveStatus("Backup restored. Every record is on this device again.");
+    } catch {
+      setArchiveProblem("This browser did not let us restore that backup.");
+    }
+  };
+
+  const deleteUnit = async (id: string, name: string): Promise<void> => {
+    if (!storage) return;
+    if (!window.confirm(`Delete “${name}” from this device?`)) return;
+    try {
+      await storage.removeUnit(id);
+      await reload();
+      setArchiveStatus(`Deleted ${name}.`);
+    } catch {
+      setArchiveProblem("This browser did not let us delete that unit.");
+    }
+  };
 
   return (
     <div className="sr-page tkf">
@@ -46,6 +95,9 @@ export default function HomePage() {
           </p>
           <Link className="tkf-button" to={builderHref()}>
             Build a unit
+          </Link>{" "}
+          <Link className="tkf-button tkf-button--quiet" to={playHref()}>
+            Start a battle
           </Link>
         </section>
         <section className="tkf-card" aria-labelledby="tkf-space">
@@ -72,8 +124,8 @@ export default function HomePage() {
             fours, and its Requisition total.
           </li>
           <li>
-            <Link to={playHref()}>Play</Link> — turn tracker, armour, batteries
-            and ammunition.
+            <Link to={playHref()}>Play</Link> — a starter scenario, initiative,
+            movement, attacks, armour and the battle log.
           </li>
           <li>
             <Link to={printHref()}>Print</Link> — the force's record sheets,
@@ -108,9 +160,62 @@ export default function HomePage() {
                   {unit.design.name}
                 </Link>
                 <span className="tkf-hint">{unit.design.class}</span>
+                <button
+                  type="button"
+                  className="tkf-button tkf-button--quiet"
+                  onClick={() => {
+                    void deleteUnit(unit.id, unit.design.name);
+                  }}
+                >
+                  Delete
+                </button>
               </li>
             ))}
           </ul>
+        )}
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-archive">
+        <h2 id="tkf-archive">Backup</h2>
+        <p className="tkf-hint">
+          The browser keeps this family on one device. Download a JSON backup
+          before clearing site data, or restore one from another machine. It
+          carries units, the force, the current battle, characters and campaign
+          runs.
+        </p>
+        <div className="tkf-actions">
+          <button
+            type="button"
+            className="tkf-button"
+            onClick={() => {
+              void exportBackup();
+            }}
+            disabled={storage === undefined}
+          >
+            Download backup
+          </button>
+          <label className="tkf-button tkf-button--quiet">
+            Restore backup
+            <input
+              type="file"
+              accept=".json,application/json"
+              hidden
+              onChange={(event) => {
+                const file = event.currentTarget.files?.[0];
+                if (file === undefined) return;
+                void importBackup(file);
+                event.currentTarget.value = "";
+              }}
+            />
+          </label>
+        </div>
+        {archiveStatus !== "" && (
+          <p className="tkf-ok" role="status">
+            {archiveStatus}
+          </p>
+        )}
+        {archiveProblem !== "" && (
+          <p className="tkf-problem">{archiveProblem}</p>
         )}
       </section>
 
