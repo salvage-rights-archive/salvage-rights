@@ -1,10 +1,13 @@
 # Ten Thousand Fleets — handoff
 
-Date: 2026-11-30. Branch: `main`. Repo: `salvage-rights-archive/salvage-rights`.
+Date: 2026-11-30 (updated after the public-site deploy and blurb pass). Branch: `main`.
+Repo: `salvage-rights-archive/salvage-rights`.
 
-This is the pickup point for the next session, including a cloud session. The game rules are built and tested;
-the app UI is not built. The package is proprietary and must stay that way until David Niemitz says otherwise in
-writing.
+This is the pickup point for the next session, including a cloud session. A short entry point lives at the repo
+root in `AGENTS.md`; this file is the detailed handoff.
+
+The game rules are built and tested; the app UI is not built. The package is proprietary and must stay that way
+until David Niemitz says otherwise in writing.
 
 ## 1. Where the work stands
 
@@ -23,10 +26,19 @@ Not built:
 - Any UI, route, builder page, record sheet, or print layout.
 - The family manifest is still `ready: false` with no game routes.
 - Hex movement, initiative, terrain, scenario objectives, live ammo/battery tracking, and boarding procedures.
-- A playable 10KF screen. The public `free` build now carries the family as a coming-soon tile, with its
+- A playable 10KF screen. The public `free` build carries the family as a coming-soon tile, with its
   crest and proprietary license line; the tile is not a link because the family has no game routes yet.
 - A 10KF record sheet, builder or table interface. The standalone `ten-thousand-fleets` edition builds,
   but it is not the edition currently deployed.
+
+### Public site today
+
+- https://salvage-rights-archive.github.io/salvage-rights/ serves `dist/free` from `main`.
+- The page carries two family cards: **BattleTech** (GPL) and **Ten Thousand Fleets** (proprietary,
+  coming soon). Each keeps its own license; the free build does not relicense 10KF.
+- The BattleTech card is labelled **unofficial** and names the games its tools cover. The 10KF card describes
+  the combined-arms, long-range, WR/DR game and carries a proprietary license line.
+- The 10KF card is not a link until the family has game routes.
 
 ## 2. The rules in brief
 
@@ -67,6 +79,7 @@ Ground/air points: `mass × 0.5 + weapon mass × 8 + total DR × 2`, times quali
 
 | Path | What it is |
 | --- | --- |
+| `AGENTS.md` | Short entry point for a new/cloud session |
 | `packages/family-ten-thousand-fleets/RULES.md` | Player-facing rules reference |
 | `src/rules/types.ts` | Unit, weapon, armour, and defence types |
 | `src/rules/catalog.ts` | 14 weapons and 5 armour types |
@@ -97,18 +110,18 @@ node scripts/vitest.mjs run packages/family-ten-thousand-fleets/src/rules
 npm run check:editions
 ```
 
-Last run in this session:
+Last run in this session (work commit `b817a64`):
 
 - `npm run typecheck` — exit 0.
 - `npm run lint` — exit 0.
 - focused Vitest suite — 26 tests passed (the 14 rules tests plus the edition-pin and family-package tests).
-- `npm run build:free` — exit 0; the public GPL build contains BattleTech only.
+- `npm run build:free` — exit 0; the public build contains BattleTech and the 10KF coming-soon tile.
 - `npm run build:tkf` — exit 0; the proprietary 10KF build is clean.
 - `npm run check:editions` — exit 0 for `free`, `ten-thousand-fleets`, and `dev`.
 - `npm run check` — exit 0: typecheck, lint, 2,037 tests across 164 files, the edition gates, and both builds.
 
-Not run in this session: browser/Playwright tests or a deploy. The UI does not exist yet, so there is nothing to
-click through.
+Not run in this session: the Playwright suite. The public build was checked in the browser, including the
+landing page, both family cards, and the 10KF coming-soon tile. Pages run `46349897851` completed successfully.
 
 ## 5. Licensing and credits
 
@@ -135,22 +148,27 @@ notice, and do not add an open-source licence to that package.
 
 - Remote: `https://salvagerightsarchiveteam@github.com/salvage-rights-archive/salvage-rights.git`.
 - Push as the `salvagerightsarchiveteam` account.
-- This handoff and the licensing changes are committed and pushed with the session's final commit.
-- The base ruleset commit is `71db4a1` ("Build the Ten Thousand Fleets core ruleset").
+- Work commits: `71db4a1` (rules engine), `2a31163` (wrapper/component licensing and handoff), `15500df`
+  (10KF tile restored and styled), `b817a64` (tile blurbs).
+- This handoff update is committed on top of `b817a64`.
 - Pages deploys `dist/free` from `main` through `.github/workflows/pages.yml`. That build carries BattleTech
-  and the 10KF coming-soon tile. `npm run build:tkf` builds the standalone proprietary 10KF edition for
-  later hosting; no separate 10KF host is configured yet.
+  and the 10KF coming-soon tile. Live site: https://salvage-rights-archive.github.io/salvage-rights/.
+- `npm run build:tkf` builds the standalone proprietary 10KF edition for later hosting; no separate 10KF
+  host is configured yet.
 
 ## 7. Next cloud session
 
-1. Clone the repo and confirm `main` contains `docs/ten-thousand-fleets/HANDOFF.md`, `packages/family-ten-thousand-fleets/RULES.md`, and
-   `src/rules/`.
+1. Read `AGENTS.md` first, then this file, `packages/family-ten-thousand-fleets/RULES.md`, and the design docs.
 2. Run `npm ci`, then the verification commands in section 4.
 3. Read `RULES.md` and the design docs before changing numbers; the rules tests encode the current intent.
-4. Confirm the split: `npm run build:tkf` builds the proprietary site; `npm run build:free` must not contain 10KF.
+4. Confirm the split: `npm run build:tkf` builds the standalone proprietary site. `npm run build:free`
+   carries BattleTech and the 10KF coming-soon tile; 10KF must stay under its own proprietary notice in that
+   build, never relicensed by the free build.
 5. Build the app layer next:
-   - Add game routes to the family manifest (`home`, `rules`, `builder`, `force`, `play`, `print`).
-   - Build the unit builder on `buildUnit` and `validateUnit`; show findings live but allow saving an illegal record.
+   - Add game routes to the family manifest (`home`, `rules`, `builder`, `force`, `play`, `print`) and flip
+     `ready`.
+   - Build the unit builder on `buildUnit` and `validateUnit`; show findings live but allow saving an illegal
+     record.
    - Add the record sheet and print layout.
    - Add force roster totals from `requisitionValue`.
    - Add a turn tracker for integrity, DR, battery, and ammo.
@@ -164,3 +182,11 @@ notice, and do not add an open-source licence to that package.
 - Do not change the credits without a written instruction from David Niemitz and the Salvage Rights Archive Team.
 - The DR-stress rule (a non-penetrating hit lowers DR by 1) is a deliberate design choice, not an accident. If
   playtest shows armour stripping too fast, tune the rate rather than removing the WR/DR gate.
+- The public build is an aggregate of separately licensed families. Do not describe the whole site as
+  "open source", and do not imply official affiliation with BattleTech or its owners.
+
+## 9. Open follow-up
+
+- A reply to David Niemitz's 23 November email is saved in Gmail drafts on `ngcfells@gmail.com`; it has not
+  been sent. It asks what licence he wants for his setting/IP, the AP/AV data, and the mech files, and explains
+  the wrapper/component structure. Review it before sending.
