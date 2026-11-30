@@ -91,7 +91,7 @@ export function FamilyTile({
 }) {
   const nameId = useId();
   const [artworkFailed, setArtworkFailed] = useState(false);
-  const artwork = size === "single" && !artworkFailed ? family.artwork : undefined;
+  const artwork = artworkFailed ? undefined : family.artwork;
 
   const text = (
     <div className="sr-tile__text">

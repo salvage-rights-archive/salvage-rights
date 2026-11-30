@@ -360,6 +360,41 @@
     }
   }
 
+  // Two families side by side: each leads with its banner, and the name, the blurb and the game entries sit
+  // beneath it. Both families stay art-first instead of reading as text-only cards.
+  &[data-size="grid"] {
+    flex-direction: column;
+
+    .sr-tile__panel {
+      min-height: 0;
+    }
+
+    .sr-tile__text {
+      flex: none;
+    }
+
+    .sr-tile__art {
+      flex: none;
+      border-bottom: var(--sr-border) solid var(--sr-line-strong);
+
+      img {
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+        max-height: 14rem;
+      }
+    }
+
+    // A caption under the banner, not a band across it: the picture stays clean at tile width.
+    .sr-tile__credit {
+      position: static;
+      padding: var(--sr-space-1) var(--sr-space-2);
+      background: var(--sr-surface);
+      color: var(--sr-ink-muted);
+      font-size: .72rem;
+    }
+  }
+
   &__art {
     // After the text in the document, so the link's name starts with the family name; first on screen.
     order: -1;
