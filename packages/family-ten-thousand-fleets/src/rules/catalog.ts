@@ -3,11 +3,12 @@
 // autocannon, 9 km for a light laser, 370 km for a railgun, 8,000 km for a long-range missile, and a
 // light-second (300,000 km) for capital guns. The story's own gear has ids here too — see
 // docs/ten-thousand-fleets/07-equipment.md for the chapter each was found in.
-import type { ArmourType, Weapon } from "./types";
+import type { ArmourType, UnitClass, Weapon } from "./types";
 
 export const WEAPONS: readonly Weapon[] = [
   {
     id: "light-autocannon",
+    domain: "ground",
     name: "Light Autocannon",
     rating: 3,
     damage: 1,
@@ -18,6 +19,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "rotary-autocannon",
+    domain: "ground",
     name: "30mm Rotary Autocannon",
     rating: 4,
     damage: 1,
@@ -28,6 +30,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "flechette-rifle",
+    domain: "infantry",
     name: "Flechette Rifle",
     rating: 3,
     damage: 1,
@@ -38,6 +41,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "light-laser",
+    domain: "ground",
     name: "Light Laser",
     rating: 4,
     damage: 1,
@@ -48,6 +52,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "medium-laser",
+    domain: "ground",
     name: "Medium Laser",
     rating: 5,
     damage: 2,
@@ -58,6 +63,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "flamethrower",
+    domain: "ground",
     name: "Flamethrower",
     rating: 5,
     damage: 2,
@@ -68,6 +74,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "heavy-laser",
+    domain: "ground",
     name: "Heavy Laser",
     rating: 7,
     damage: 3,
@@ -78,6 +85,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "organic-lens-laser",
+    domain: "ground",
     name: "Organic-Lens Laser",
     rating: 6,
     damage: 2,
@@ -88,6 +96,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "plasma-accelerator",
+    domain: "ground",
     name: "Plasma Accelerator",
     rating: 8,
     damage: 3,
@@ -98,6 +107,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "plasma-blade",
+    domain: "ground",
     name: "Plasma Blade",
     rating: 9,
     damage: 4,
@@ -108,6 +118,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "ultrasonic-claws",
+    domain: "ground",
     name: "Ultrasonic Claws",
     rating: 7,
     damage: 3,
@@ -118,6 +129,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "railgun",
+    domain: "ground",
     name: "Railgun",
     rating: 12,
     damage: 4,
@@ -128,6 +140,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "short-range-missiles",
+    domain: "ground",
     name: "Short-Range Missiles",
     rating: 6,
     damage: 2,
@@ -138,6 +151,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "long-range-missiles",
+    domain: "ground",
     name: "Long-Range Missiles",
     rating: 9,
     damage: 3,
@@ -148,6 +162,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "anti-missile",
+    domain: "ground",
     name: "Anti-Missile Turret",
     rating: 2,
     damage: 1,
@@ -158,6 +173,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "infantry-rifle",
+    domain: "infantry",
     name: "Infantry Rifle",
     rating: 2,
     damage: 1,
@@ -167,6 +183,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "psi-rifle",
+    domain: "infantry",
     name: "Psionic Rifle",
     rating: 3,
     damage: 1,
@@ -177,6 +194,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "naval-laser",
+    domain: "naval",
     name: "Naval Laser",
     rating: 16,
     damage: 8,
@@ -187,6 +205,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "spinal-cannon",
+    domain: "naval",
     name: "Spinal Cannon",
     rating: 20,
     damage: 12,
@@ -196,6 +215,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "capital-missile",
+    domain: "naval",
     name: "Capital Missile",
     rating: 15,
     damage: 6,
@@ -206,6 +226,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "point-defense",
+    domain: "naval",
     name: "Point Defence",
     rating: 8,
     damage: 2,
@@ -219,6 +240,7 @@ export const WEAPONS: readonly Weapon[] = [
   // extrapolated from current real-world equipment at the rifle's scale. See docs/…/07-equipment.md §7.
   {
     id: "squad-automatic",
+    domain: "infantry",
     name: "Squad Automatic Weapon",
     rating: 2,
     damage: 1,
@@ -229,6 +251,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "heavy-machine-gun",
+    domain: "infantry",
     name: "Heavy Machine Gun",
     rating: 3,
     damage: 1,
@@ -239,6 +262,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "marksman-rifle",
+    domain: "infantry",
     name: "Marksman Rifle",
     rating: 2,
     damage: 1,
@@ -249,6 +273,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "combat-shotgun",
+    domain: "infantry",
     name: "Combat Shotgun",
     rating: 1,
     damage: 1,
@@ -259,6 +284,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "flechette-pistol",
+    domain: "infantry",
     name: "Flechette Pistol",
     rating: 1,
     damage: 1,
@@ -269,6 +295,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "man-portable-missile",
+    domain: "infantry",
     name: "Man-Portable Missile",
     rating: 6,
     damage: 2,
@@ -284,6 +311,7 @@ export const WEAPONS: readonly Weapon[] = [
   // fire an off-table barrage. See `support.ts` for the barrage procedure.
   {
     id: "mortar-60mm",
+    domain: "infantry",
     name: "60mm Mortar",
     rating: 3,
     damage: 1,
@@ -295,6 +323,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "mortar-81mm",
+    domain: "infantry",
     name: "81mm Mortar",
     rating: 4,
     damage: 2,
@@ -306,6 +335,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "mortar-120mm",
+    domain: "infantry",
     name: "120mm Mortar",
     rating: 6,
     damage: 3,
@@ -317,6 +347,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "field-gun-127mm",
+    domain: "ground",
     name: "127mm Artillery Gun",
     rating: 8,
     damage: 4,
@@ -328,6 +359,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "howitzer-155mm",
+    domain: "ground",
     name: "155mm Howitzer",
     rating: 10,
     damage: 5,
@@ -339,6 +371,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "rocket-artillery",
+    domain: "ground",
     name: "Rocket Artillery",
     rating: 11,
     damage: 4,
@@ -352,6 +385,7 @@ export const WEAPONS: readonly Weapon[] = [
   // Mech gear the story and workbook name but the catalogue lacked.
   {
     id: "co-4-laser-rifle",
+    domain: "ground",
     name: "CO-4 Laser Rifle",
     rating: 5,
     damage: 2,
@@ -362,6 +396,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "war-club",
+    domain: "ground",
     name: "War Club",
     rating: 6,
     damage: 2,
@@ -370,6 +405,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "crow-foot-rockets",
+    domain: "ground",
     name: "Crow's Foot Rockets",
     rating: 4,
     damage: 1,
@@ -380,6 +416,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "heavy-ion-rifle",
+    domain: "ground",
     name: "Heavy Ion Rifle",
     rating: 9,
     damage: 3,
@@ -390,6 +427,7 @@ export const WEAPONS: readonly Weapon[] = [
   },
   {
     id: "bladestorm-missile",
+    domain: "ground",
     name: "Bladestorm Missile",
     rating: 14,
     damage: 6,
@@ -401,19 +439,116 @@ export const WEAPONS: readonly Weapon[] = [
 ];
 
 export const ARMOUR_TYPES: readonly ArmourType[] = [
-  { id: "light", name: "Light Armour", massPerRating: 0.15, maxRating: 12 },
-  { id: "medium", name: "Medium Armour", massPerRating: 0.2, maxRating: 16 },
-  { id: "heavy", name: "Heavy Armour", massPerRating: 0.25, maxRating: 20 },
+  { id: "light", domain: "ground", name: "Light Armour", massPerRating: 0.15, maxRating: 12 },
+  { id: "medium", domain: "ground", name: "Medium Armour", massPerRating: 0.2, maxRating: 16 },
+  { id: "heavy", domain: "ground", name: "Heavy Armour", massPerRating: 0.25, maxRating: 20 },
   // RSiNC ceramic plate: the Lady Ren's white and gold armour, with a graphene artificial-muscle layer beneath.
-  { id: "rsinc", name: "RSiNC Ceramic", massPerRating: 0.22, maxRating: 15 },
+  { id: "rsinc", domain: "ground", name: "RSiNC Ceramic", massPerRating: 0.22, maxRating: 15 },
   {
     id: "ablative",
+    domain: "ground",
     name: "Ablative Armour",
     massPerRating: 0.25,
     maxRating: 18,
   },
-  { id: "warship", name: "Warship Armour", massPerRating: 500, maxRating: 30 },
+  { id: "warship", domain: "naval", name: "Warship Armour", massPerRating: 500, maxRating: 30 },
 ];
+
+// Each class mounts its own gear. The split is a column on the one table, not a second copy of it: the
+// shortlists below are filtered once at load, and the builder reads whichever one matches the unit's class.
+const GROUND_WEAPONS: readonly Weapon[] = WEAPONS.filter(
+  (weapon) => weapon.domain === "ground",
+);
+const INFANTRY_WEAPONS: readonly Weapon[] = WEAPONS.filter(
+  (weapon) => weapon.domain === "infantry",
+);
+const NAVAL_WEAPONS: readonly Weapon[] = WEAPONS.filter(
+  (weapon) => weapon.domain === "naval",
+);
+/** A spacecraft fires the naval guns and the ground weapons with a space range; a war club reaches nothing there. */
+const SPACE_WEAPONS: readonly Weapon[] = WEAPONS.filter(
+  (weapon) => weapon.domain !== "infantry" && weapon.rangeKm.space !== undefined,
+);
+const SPACE_GROUND_WEAPONS: readonly Weapon[] = SPACE_WEAPONS.filter(
+  (weapon) => weapon.domain === "ground",
+);
+
+export interface WeaponSection {
+  readonly label: string;
+  readonly weapons: readonly Weapon[];
+}
+
+const GROUND_SECTIONS: readonly WeaponSection[] = [
+  { label: "Ground weapons", weapons: GROUND_WEAPONS },
+];
+const INFANTRY_SECTIONS: readonly WeaponSection[] = [
+  { label: "Infantry weapons", weapons: INFANTRY_WEAPONS },
+];
+const SPACE_SECTIONS: readonly WeaponSection[] = [
+  { label: "Space-capable ground weapons", weapons: SPACE_GROUND_WEAPONS },
+  { label: "Naval weapons", weapons: NAVAL_WEAPONS },
+];
+
+/** The equipment list for a class, in the sections the builder prints. */
+export const weaponSectionsFor = (
+  unitClass: UnitClass,
+): readonly WeaponSection[] => {
+  if (unitClass === "spacecraft") return SPACE_SECTIONS;
+  if (unitClass === "infantry") return INFANTRY_SECTIONS;
+  return GROUND_SECTIONS;
+};
+
+const GROUND_WEAPON_IDS: ReadonlySet<string> = new Set(
+  GROUND_WEAPONS.map((weapon) => weapon.id),
+);
+const INFANTRY_WEAPON_IDS: ReadonlySet<string> = new Set(
+  INFANTRY_WEAPONS.map((weapon) => weapon.id),
+);
+const SPACE_WEAPON_IDS: ReadonlySet<string> = new Set(
+  SPACE_WEAPONS.map((weapon) => weapon.id),
+);
+
+export const canCarryWeapon = (
+  unitClass: UnitClass,
+  weaponId: string,
+): boolean =>
+  (unitClass === "spacecraft"
+    ? SPACE_WEAPON_IDS
+    : unitClass === "infantry"
+      ? INFANTRY_WEAPON_IDS
+      : GROUND_WEAPON_IDS
+  ).has(weaponId);
+
+const GROUND_ARMOUR: readonly ArmourType[] = ARMOUR_TYPES.filter(
+  (armour) => armour.domain === "ground",
+);
+const NAVAL_ARMOUR: readonly ArmourType[] = ARMOUR_TYPES.filter(
+  (armour) => armour.domain === "naval",
+);
+
+export interface ArmourSection {
+  readonly label: string;
+  readonly armour: readonly ArmourType[];
+}
+
+const GROUND_ARMOUR_SECTIONS: readonly ArmourSection[] = [
+  { label: "Ground armour", armour: GROUND_ARMOUR },
+];
+const SPACE_ARMOUR_SECTIONS: readonly ArmourSection[] = [
+  { label: "Ground and small-craft armour", armour: GROUND_ARMOUR },
+  { label: "Naval armour", armour: NAVAL_ARMOUR },
+];
+
+/** Ground plate fits every class; a spacecraft may also take warship armour. */
+export const armourSectionsFor = (
+  unitClass: UnitClass,
+): readonly ArmourSection[] =>
+  unitClass === "spacecraft" ? SPACE_ARMOUR_SECTIONS : GROUND_ARMOUR_SECTIONS;
+
+export const armourTypesFor = (
+  unitClass: UnitClass,
+): readonly ArmourType[] =>
+  unitClass === "spacecraft" ? ARMOUR_TYPES : GROUND_ARMOUR;
 
 // The catalogue is fixed, and the builder asks for a weapon by id inside loops over every mount, so the ids are
 // indexed once at load rather than scanned per lookup.
