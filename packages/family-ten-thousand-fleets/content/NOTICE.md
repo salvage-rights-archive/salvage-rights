@@ -18,4 +18,4 @@ such decision must be in writing; until then this all-rights-reserved notice gov
 - `key-art.webp`: placeholder key art for the landing page tile, generated with DeviantArt DreamUp by the
   Salvage Rights Archive Team. It is not David Niemitz's artwork and is replaced when he supplies final art.
   Copyright © 2026 Salvage Rights Archive Team. All rights reserved.
-  Prompt used, as supplied: "Wide sci-fi banner illustration, lone sleek black and crimson combat mech standing on a misty jungle cliff overlooking an orbital space elevator and thousands of distant imperial starships in a starry nebula, dramatic rim lighting, epic space opera concept art, high contrast, rich atmospheric depth, digital pai"
+  Prompt used, as supplied: "Wide sci-fi banner illustration, lone sleek black and crimson combat mech standing on a misty jungle cliff overlooking an orbital space elevator and thousands of distant imperial starships in a starry nebula, dramatic rim lighting, epic space opera concept art, high contrast, rich atmospheric depth, digital painting"
