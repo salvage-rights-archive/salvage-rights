@@ -53,27 +53,33 @@ export default function Picker({
     search.current?.focus();
   }, []);
 
-  const groups = useMemo<Group[]>(() => {
+  // One pass over the catalog: each named item's availability is settled here, and the list carries that
+  // answer so the detail line does not ask again for every row it draws.
+  const { groups, availability } = useMemo<{ groups: Group[]; availability: Map<string, boolean> }>(() => {
     const needle = query.trim().toLowerCase();
     const named = (row: EquipmentRow) => needle === "" || [row.name, ...row.aliases].some((name) => name.toLowerCase().includes(needle));
     const byGroup = new Map<string, Group>();
+    const availability = new Map<string, boolean>();
     for (const base of catalog.all()) {
       const row = catalog.rowFor(base.id, record.editionId) ?? base;
       if (podOnly && !podMountable(row)) continue;
-      if (!named(row) || !(equipmentAvailable(row, record, catalog, everything) || row.id === current)) continue;
+      if (!named(row)) continue;
+      const isAvailable = equipmentAvailable(row, record, catalog, everything);
+      if (!isAvailable && row.id !== current) continue;
+      availability.set(row.id, isAvailable);
       const key = groupOf(row);
       const group = byGroup.get(key.id) ?? { ...key, rows: [] };
       group.rows.push(row);
       byGroup.set(key.id, group);
     }
     for (const group of byGroup.values()) group.rows.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }) || a.techBase.localeCompare(b.techBase));
-    return [...byGroup.values()].sort((a, b) => groupRank(a.id) - groupRank(b.id));
+    return { groups: [...byGroup.values()].sort((a, b) => groupRank(a.id) - groupRank(b.id)), availability };
   }, [catalog, record, everything, query, current, podOnly]);
 
   const total = groups.reduce((sum, group) => sum + group.rows.length, 0);
   const isOpen = (group: Group, index: number) => toggled[group.id] ?? (query.trim() !== "" || index < OPEN_AT_FIRST);
 
-  const factsLine = (row: EquipmentRow) => {
+  const factsLine = (row: EquipmentRow, isAvailable: boolean) => {
     const trial: Mount = { id: "trial", equipmentId: row.id, name: row.name, techBase: row.techBase, location: null, slot: null };
     const facts = catalog.factsOf(trial, record);
     // A heat sink's weight is counted with the chassis heat sinks, so it is not listed as 0 tons.
@@ -85,7 +91,7 @@ export default function Picker({
     if (gothic) parts.push(...gothicNotes(row));
     if (row.prototypeYear !== undefined && ruleset.dated) parts.push(datesText(row.prototypeYear, row.availability[0]?.from).toLowerCase() + (equipmentPhase(row, record, catalog) === "prototype" ? ", a prototype in this unit's time" : ""));
     if (row.yearsInferred && ruleset.dated) parts.push("year not printed in the book");
-    if (!equipmentAvailable(row, record, catalog, everything)) parts.push("not available to this unit");
+    if (!isAvailable) parts.push("not available to this unit");
     return parts.join(", ");
   };
 
@@ -164,7 +170,7 @@ export default function Picker({
                             }}
                           >
                             <strong>{marked(row.name, equipmentOutside(row, record, catalog))}</strong>
-                            <span className="bt-picker__detail">{factsLine(row)}</span>
+                            <span className="bt-picker__detail">{factsLine(row, availability.get(row.id) ?? false)}</span>
                           </button>
                         </li>
                       ))}
