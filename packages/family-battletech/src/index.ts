@@ -76,7 +76,8 @@ const aeroRoutes: FamilyRoute[] = [
 const manifest: FamilyManifest = {
   id: "battletech",
   name: "BattleTech",
-  blurb: "Armored walkers on hex maps.",
+  blurb:
+    "Unofficial tools for the BattleTech tabletop games. Build Classic and Alpha Strike units, print record sheets, and run AeroTech, Gothic and Aces at the table.",
   accent: "rust",
   // Terms and source: ./artwork/NOTICE.md.
   artwork: FAMILY_ART,
