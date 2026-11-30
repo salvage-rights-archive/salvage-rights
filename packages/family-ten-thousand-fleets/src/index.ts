@@ -1,11 +1,30 @@
-import type { FamilyManifest } from "@salvage-rights/shared";
+import type { FamilyManifest, FamilyRoute } from "@salvage-rights/shared";
 import keyArt from "../content/key-art.webp";
+import "./ui/styles.scss";
+
+// The game's own pages, under /ten-thousand-fleets/tacticalis/<path>. The first route is what the family tile opens.
+const tacticalisRoutes: FamilyRoute[] = [
+  { path: "home", label: "Ten Thousand Fleets: Tacticalis", section: "workshop", load: () => import("./ui/HomePage") },
+  { path: "rules", label: "Rules reference", section: "workshop", load: () => import("./ui/RulesPage") },
+  { path: "builder", label: "Unit builder", section: "workshop", load: () => import("./ui/BuilderPage") },
+  { path: "force", label: "Force roster", section: "workshop", load: () => import("./ui/ForcePage") },
+  { path: "sheet", label: "Record sheet", section: "workshop", load: () => import("./ui/SheetPage") },
+  { path: "play", label: "Table tracker", section: "play", load: () => import("./ui/PlayPage") },
+  { path: "print", label: "Print the force", section: "play", load: () => import("./ui/PrintPage") },
+];
+
+// The roleplaying game, under /ten-thousand-fleets/rpg/<path>. It is a second game in this family, not a new family.
+const rpgRoutes: FamilyRoute[] = [
+  { path: "home", label: "Ten Thousand Fleets: Roleplay", section: "workshop", load: () => import("./ui/RpgHomePage") },
+  { path: "create", label: "Create a character", section: "workshop", load: () => import("./ui/RpgCreatePage") },
+  { path: "rules", label: "Roleplay rules", section: "workshop", load: () => import("./ui/RpgRulesPage") },
+];
 
 const manifest: FamilyManifest = {
   id: "ten-thousand-fleets",
   name: "Ten Thousand Fleets",
   blurb:
-    "David Niemitz's combined-arms tabletop game: 'Mechs, vehicles, infantry, aircraft and warships, from knife range to a light-second. Weapon ratings against defensive ratings, battery banks and armour that wears down under fire.",
+    "David Niemitz's combined-arms tabletop game: 'Mechs, vehicles, infantry, aircraft and warships, from knife range to a light-second. Weapon ratings against defensive ratings, battery banks and armour that wears down under fire. The same family holds a roleplaying layer for the people who crew them.",
   accent: "patina",
   // Placeholder key art made for this app; not David Niemitz's final artwork. Terms: ../content/NOTICE.md.
   artwork: {
@@ -17,16 +36,29 @@ const manifest: FamilyManifest = {
   },
   games: [
     {
-      id: "ten-thousand-fleets",
-      shortName: "Ten Thousand Fleets",
-      fullName: "Ten Thousand Fleets",
-      ready: false,
-      routes: [],
+      id: "tacticalis",
+      shortName: "Tacticalis",
+      fullName: "Ten Thousand Fleets: Tacticalis",
+      ready: true,
+      routes: tacticalisRoutes,
+    },
+    {
+      id: "rpg",
+      shortName: "Roleplay",
+      fullName: "Ten Thousand Fleets: Roleplay",
+      ready: true,
+      routes: rpgRoutes,
     },
   ],
-  unitTypes: [],
-  eras: [],
-  measures: ["kilometers"],
+  unitTypes: [
+    { id: "mech", name: "'Mech", ready: true },
+    { id: "vehicle", name: "Ground vehicle", ready: true },
+    { id: "infantry", name: "Infantry", ready: true },
+    { id: "air", name: "VTOL / air", ready: true },
+    { id: "spacecraft", name: "Spacecraft", ready: true },
+  ],
+  eras: [{ id: "singularity-war", name: "The Singularity War" }],
+  measures: ["hexes", "kilometers"],
   routes: [],
   credits: {
     owner:
@@ -35,6 +67,8 @@ const manifest: FamilyManifest = {
     notes: [
       "No copying, modification, distribution, sublicensing, or commercial use without prior written permission.",
       "David Niemitz may license, commercialise, or later open the game in writing.",
+      "The four pilot peoples (Human, Torean, Alu'kan, LeShaii) and the Na'xir come from the serial; the class lists, racial traits, threat profiles, psychic powers and cybernetics are provisional until David supplies the setting's rules.",
+      "The roleplaying characteristics, human baseline, racial modifiers and skill list are ours and provisional.",
     ],
   },
 };
@@ -42,3 +76,8 @@ const manifest: FamilyManifest = {
 export default manifest;
 
 export * from "./rules";
+export * from "./data/pilots";
+export * from "./data/terrain";
+export * from "./data/formations";
+export * from "./data/counters";
+export * from "./data/rpg";

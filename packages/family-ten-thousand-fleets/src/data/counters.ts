@@ -1,0 +1,69 @@
+// Ammunition and battery charge are tabletop counters marked off on the record sheet, not hidden game state. A battery
+// counter is one bank; an energy weapon spends its `battery` cost per shot. An ammunition counter is the shots in one
+// tonne of that weapon's feed, times the mounts. Both are pure data so the sheet, the tracker, and any later digital
+// game read the same numbers.
+import { weaponById } from "../rules/catalog";
+import { arcsFor } from "../rules/arcs";
+import type { Arc, Defence, UnitDesign } from "../rules/types";
+
+export interface UnitCounters {
+  /** Battery banks left. Energy weapons spend `weapon.battery` per shot. */
+  readonly battery: number;
+  /** Shots left, by weapon id. Weapons with no ammunition are absent. */
+  readonly ammo: Readonly<Record<string, number>>;
+}
+
+/** Shots in the feed for each ammunition weapon: one tonne per mount, times the mounts. */
+export const ammoBinsFor = (design: UnitDesign): Record<string, number> => {
+  const bins: Record<string, number> = {};
+  for (const mounted of design.weapons) {
+    const weapon = weaponById(mounted.weaponId);
+    const perTon = weapon?.ammoPerTon ?? 0;
+    if (perTon > 0) bins[mounted.weaponId] = (bins[mounted.weaponId] ?? 0) + perTon * mounted.count;
+  }
+  return bins;
+};
+
+export const initialCounters = (design: UnitDesign): UnitCounters => ({
+  battery: Math.max(0, design.batteries ?? 0),
+  ammo: ammoBinsFor(design),
+});
+
+export const batteryCost = (weaponId: string): number => weaponById(weaponId)?.battery ?? 0;
+
+export const spendBattery = (counters: UnitCounters, weaponId: string): UnitCounters => ({
+  ...counters,
+  battery: Math.max(0, counters.battery - batteryCost(weaponId)),
+});
+
+export const spendAmmo = (counters: UnitCounters, weaponId: string): UnitCounters => {
+  const left = counters.ammo[weaponId];
+  if (left === undefined) return counters;
+  return { ...counters, ammo: { ...counters.ammo, [weaponId]: Math.max(0, left - 1) } };
+};
+
+/** The defence track a sheet starts with, one entry per arc the design carries. */
+export const initialDefence = (design: UnitDesign): Record<string, Defence> => {
+  const defence: Record<string, Defence> = {};
+  for (const arc of arcsFor(design)) {
+    const found = design.defence[arc];
+    if (found) defence[arc] = found;
+  }
+  return defence;
+};
+
+/** A fresh play record: full armour, full battery, full ammunition, and the design's own arcs. */
+export interface PlayUnit {
+  readonly defence: Readonly<Record<string, Defence>>;
+  readonly counters: UnitCounters;
+}
+
+export const playUnitFor = (design: UnitDesign): PlayUnit => ({
+  defence: initialDefence(design),
+  counters: initialCounters(design),
+});
+
+export const withArcDefence = (unit: PlayUnit, arc: Arc, defence: Defence): PlayUnit => ({
+  ...unit,
+  defence: { ...unit.defence, [arc]: defence },
+});

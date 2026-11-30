@@ -1,0 +1,59 @@
+# Ten Thousand Fleets — manufacturers and makers
+
+Status: **reference, 2026-11-30**. Every company named in the captured chapters up to 139, plus the entries in
+David's mech workbook, what each one builds, and where it shows up in this package. Internal reference: see
+[`species/README.md`](species/README.md) for handling and licensing. Nothing here may be copied to the public
+site beyond the factory names already used in the catalogue.
+
+## 1. What counts as a manufacturer
+
+The story uses three layers, and they should not be mixed:
+
+| Layer | Example | What it does |
+| --- | --- | --- |
+| Component house | Centauran Optics, Thermic Labs, IMT | Builds one family of parts sold across mech lines |
+| Mech house | Broadleaf Arms | Builds whole chassis, and the guns to go with them |
+| Megacorp | Autenrieth-Fujita, Livingston-Baylies, Rydin Heavy Industries | Owns the mech houses, the shipyards and a security division; in the Singularity, acts as a polity |
+
+The Imperium's procurement is atomised: each world and each great house keeps its own arms production and local
+shipyards rather than one national arsenal (ch. 59). That is why a single mech can carry parts from five different
+houses, and why the catalogue treats makers as flavour rather than as a construction rule.
+
+## 2. The houses
+
+| Maker | What it builds | Evidence | In this package |
+| --- | --- | --- | --- |
+| **Broadleaf Arms** | T-3 Tyro (exclusive, academy only); 30 mm seven-barrel rotary autocannon; 127 mm artillery guns; runs the Broadleaf IZ factory complex outside San Teodoro | Workbook (Tyro, 127 mm); ch. 73, 76, 99, 113, 118 | `rotary-autocannon`, `field-gun-127mm` |
+| **Centauran Optics** | L-27 light lasers (two on a Tyro, four fire-linked on a Janissary); mech-scale laser rifles; the Kestrel's arm-mounted heavy laser | Workbook; ch. 129 | `light-laser` (proxy), `co-4-laser-rifle` |
+| **IMT** | Plasma accelerator; plasma blade; plasma shield generator; railgun; the Riptide's scaled-up plasma cannon | Workbook; ch. 36, 55, 73, 84, 113 | `plasma-accelerator`, `plasma-blade`, `railgun` |
+| **Thermic Labs** | Mech-grade flamethrower with a 750-litre tank; snub-nosed war pattern; a standalone infantry version demonstrated by DeVault | Workbook; ch. 55, 60, 95, 100, 101 | `flamethrower` |
+| **Kotetsu Sonics** | Ultrasonic claws, sold as an aftermarket swap for the last finger joint (four on a Riptide) | Workbook; ch. 28, 117 | `ultrasonic-claws` |
+| **Astra Labs** | Fourth-generation metallic-hydrogen vectoring thrusters; lighter and denser fuel than a drop pack | Workbook; ch. 108, 127 | `thrust` (construction), drop-pack fluff |
+| **RSiNC** | Ceramic plate armour, light through heavy, with an ablative coat on fourth-generation suits; the Lady Ren's white and gold plates | Workbook; ch. 61, 84, 85 | armour type `rsinc` |
+| **Autenrieth-Fujita Corporation** | YF-4 Megaera prototype; DF-4 Erinyes; control ships and remote mech programmes; AI (Egeria) | Workbook; ch. 42, 59, 136 | threats `pirate-queen-megaera`, `singularity-erinyes`, `singularity-control-ship` |
+| **Livingston-Baylies Manufacturing** | Mech parts and bulk production; merged into Autenrieth-Fujita; the older line the Erinyes replaces | ch. 23, 64, 136 | fluff |
+| **Rydin Heavy Industries (RHI)** | Asteroid-belt mining rights; moving into large-scale mech production; long-time rival of the Autenrieths | ch. 59 | fluff |
+
+Two locations matter as much as the names: **San Teodoro** on Vidako, where Broadleaf's IZ sits, and **Toree**,
+whose houses build the drives the Imperium still cannot match (ch. 93, 123).
+
+## 3. What the naming tells us
+
+- **Suffixes mean something.** `-Labs` houses sell components; `Arms` sells weapons and chassis; `Optics` sells
+  sensors and lasers; `Heavy Industries` mines and fabricates at scale; `Manufacturing` assembles other people's
+  parts. A mech built in the Singularity is a stack of contracts, which is why its armour and guns come from
+  different houses.
+- **The Singularity's houses are the state.** Autenrieth-Fujita fields security divisions and control ships, not
+  just products (ch. 59, 64). That is the faction's whole doctrine, and the reason its threat profile is corporate
+  rather than military.
+- **Broadleaf is the academy's supplier.** The Tyro is built only for the Imperial Mech Academy on Vidako, which
+  makes Broadleaf the one maker a cadet campaign interacts with directly (workbook; ch. 76, 99).
+
+## 4. Gaps and open questions for David
+
+1. Are the house names his, or one-off flavour? May the catalogue keep using them as maker labels?
+2. Which house builds the Janissary, Kestrel, Outrider and Culverin? The workbook names their *parts*, not their
+   assembly lines.
+3. Does the Imperium have a central procurement office, or is every ducal guard its own buyer (ch. 59 implies the
+   latter)?
+4. Are Autenrieth-Fujita, Livingston-Baylies and Rydin the only Singularity megacorps, or the only three named?

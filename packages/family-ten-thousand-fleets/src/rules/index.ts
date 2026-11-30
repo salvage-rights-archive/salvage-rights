@@ -5,3 +5,5 @@ export * from "./dice";
 export * from "./combat";
 export * from "./construction";
 export * from "./data";
+export * from "./threats";
+export * from "./support";

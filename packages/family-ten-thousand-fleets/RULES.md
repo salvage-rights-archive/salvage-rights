@@ -77,6 +77,22 @@ and rear ratings are lower, and the attacker chooses the facing it strikes.
 | 9–10 | Crew |
 | 11–12 | Catastrophic: the facing is destroyed |
 
+## 3a. Indirect fire, barrages and suppression
+
+Mortars and guns fire at a hex rather than a facing. The procedure is in `src/rules/support.ts`.
+
+1. **Indirect.** The target number is 8 + the range band's modifier + 2 for firing blind, less 1 per spotter and 1
+   per ranging shot, each capped at 2. A blind shot at medium range is 10; a spotted, ranged-in shot is 6.
+2. **Minimum range.** Every indirect weapon has one. Inside it the weapon cannot fire, spotter or not.
+3. **Barrage.** One 2D6 check per firing unit. On a success every unit in the hex takes the weapon's damage, applied
+   to its own facing. On a failure the barrage scatters 1D6 hexes on a 1D6 compass sector and hits nothing.
+4. **Area and suppression.** An area weapon hits every stand in the hex. A suppression weapon forces a morale check
+   at 8 + its damage, whether or not the hit penetrated.
+5. **Ion and mines.** An ion hit drains one battery charge from the target. A mine weapon may be laid as a hex marker
+   instead of fired.
+6. **Battery budget.** A scenario gives each side a number of off-table barrages, called at the start of a turn and
+   landing at its end. That is the whole counter-battery rule for now.
+
 ## 4. Construction
 
 A unit is a mass budget in tonnes. The parts may use less; they may never use more.
@@ -152,12 +168,80 @@ Space uses the same check and the same WR/DR comparison. What changes:
 - `check`, `roll2D6` — deterministic 2D6 with an injectable RNG.
 - `buildUnit`, `massOf`, `validateUnit`, `requisitionValue` — construction, findings, points.
 - `SAMPLE_UNITS` — one worked unit per class, all passing validation.
+- `THREATS`, `asUnitDesign`, `hiveGrowth` — the enemy catalogue and its helpers.
 - `WEAPONS`, `ARMOUR_TYPES` — the starting catalogue.
+- `arcsFor`, `defenceOf`, `totalRating` — the three simplified facings or a warship's six arcs.
+- `hitsToOpen`, `hitsToDestroy`, `hitsToKill`, `stressTable` — armour-stress calibration for tuning.
 
-Not yet in code (table procedures, not rules maths): initiative, hex movement and terrain, scenario
-objectives, ammunition and battery tracking during play, and boarding. The fields for transport,
-fuel, batteries, and speed/thrust exist on the record so those procedures can be added without
-changing the data shape.
+The app layer adds the table procedures around the maths: a builder, a force roster formed in fours, a
+record sheet with batteries and ammunition marked off, a play tracker for armour by arc, terrain cover and
+star lighting. Not yet in code: initiative, hex movement, scenario objectives, and boarding. The fields
+for transport, fuel, batteries, and speed/thrust exist on the record so those procedures can be added
+without changing the data shape.
+
+## 8. Pilots
+
+Every pilot has base Gunnery and Piloting (1-6; default 4). A pilot flies only the classes its people fly. The
+four peoples named at the academy in the serial are Human, Torean, Alu'kan and LeShaii; the class lists are the
+table's reading of their roles, and the LeShaii fly psionic-interface mechs only.
+
+**Racial traits (proposal).** Each people carries one or two traits, printed on the record sheet. They are ours and
+await playtest; the class lists stay the authority on what a pilot may fly.
+
+| People | Trait | Effect |
+| --- | --- | --- |
+| Human | Improviser | Once per game, ignore one point of cover or target-movement modifier on an attack. |
+| Human | Cross-trained | Flies every class, and may crew a captured unit of another people without a re-qualification check. |
+| Torean | Light Frame | +1 hex of movement when jumping, flying, or changing altitude. |
+| Torean | Water-shy | -1 Piloting in deep water or flooded terrain; may not enter deep water unless the scenario allows it. |
+| Alu'kan | Amphibious | No movement or Piloting penalty in water, and can stay submerged for a whole scenario. |
+| Alu'kan | Bulk | Cannot use a cockpit or vehicle built for a human without a refit; +1 on melee and grapple checks. |
+| LeShaii | Mindlink | May share a sensor lock with one allied unit without a comms check, if the two have fought together. |
+| LeShaii | Psionic Interface | Cannot take cybernetics or use neural lace; flies psionic-interface mechs only. |
+
+A psychic has one power per game and cannot take cybernetics; a cybernetic adds to a base skill. **The Navigator is
+the exception** (proposal): a rare human Guild psychic who bridges a fleet jump is a bridge officer, not a mech
+pilot. A Navigator keeps one power, takes no implants, and cannot take a unit's seat. The optional role-playing layer
+adds named skills and edges without replacing the base figures.
+
+**Telepathy at the table (proposal).** A LeShaii may link with a unit it has fought beside: no comms check, same
+map, and the link ends if either side is shaken. Reading an unwilling mind needs permission or a scenario rule, and
+the senate is still writing the law that would govern it. A telepathic attack is a morale attack, not damage.
+
+See `docs/ten-thousand-fleets/05-pilots-and-crew.md` and the species notes in `docs/ten-thousand-fleets/species/`.
+
+## 9. Terrain and light
+
+Terrain adds its cover to the attacker's target number and sets what a hex costs to enter; deep water is a
+boundary, not a lane. Space terrain does the same for a fleet action. Maps carry a star class, and the
+default is a red dwarf: most suns are not yellow. See `docs/ten-thousand-fleets/04-terrain-and-maps.md`.
+
+## 10. Threats
+
+Four kinds of enemy, in `src/rules/threats.ts`, all proposal. A threat that can be attacked carries facings like a
+unit, and `asUnitDesign` turns it into a target for `resolveAttack`; a threat that cannot be shot is a scenario
+piece instead.
+
+| Threat | Kind | Profile | Rule that matters |
+| --- | --- | --- | --- |
+| Na'xir warrior | Swarm | Infantry, DR 3/2/1 | No morale; chitin counts one DR higher against ballistic fire |
+| Na'xir flier | Swarm | Air, DR 2/1/1 | Deploys from a pod even if the pod is destroyed |
+| Na'xir heavy | Swarm | 'Mech, 30 t, DR 10/8/6 | Ignores the first critical; stinger at WR 12 |
+| Na'xir hive ship | Swarm | Spacecraft, 300,000 t, DR 18/14/10 | Spinal mount; 5,000 warriors per chamber every 43 days |
+| Death root colony | Xenoflora | Immobile, DR 8/8/8 | Half damage from any single hit; one hex of tendrils |
+| The entity | Psychic | No facings | Attacks morale; needs a psycher to find |
+| Black Raptor Fleet | Faction | Fleet scale | Enters from any edge; never resupplies |
+| Singularity F-1 Myrmidon | Faction | 'Mech, 60 t, DR 11/9/7 | Remote pilot; loses 1 WR when its control ship dies |
+| Singularity DF-4 Erinyes | Faction | 'Mech, 55 t, DR 14/12/10 | Ion rifle, Bladestorm MIRV; ablative coat |
+| Singularity control ship | Faction | Spacecraft, 5,000 t, DR 12/10/8 | Fields up to four remote mechs |
+| Singularity security division | Faction | Infantry, DR 4/3/2 | Corporate legion; one stand may carry a missile |
+| Pirate raider | Faction | Spacecraft, 15,000 t, DR 9/7/5 | Converted destroyer; carries one mech; takes prizes |
+| Pirate boarding crew | Faction | Infantry, DR 3/2/1 | Scavenged kit; no resupply; press-ganged morale |
+| YF-4 Megaera | Faction | 'Mech, 50 t, DR 13/11/8 | Prototype; +2 hexes; re-rolls one Piloting check |
+
+`hiveGrowth(threat, days, chambers)` returns the warriors a hive has added; a threat without an incubation chamber
+returns zero. The scenario frames — hive assault, Snarl extraction, the fourth mind, ringworld defence, the empty
+fleet — are in `docs/ten-thousand-fleets/06-threats.md`.
 
 ## Licence and credits
 

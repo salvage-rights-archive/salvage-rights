@@ -1,0 +1,241 @@
+# Ten Thousand Fleets — threats and enemies
+
+Status: reference plus proposal, 2026-11-30. What the serial says about the setting's enemies, and the first
+table rules for them. The data profiles are in
+`packages/family-ten-thousand-fleets/src/rules/threats.ts`; this note explains them and records what is still
+guesswork. Internal reference: see [`species/README.md`](species/README.md) for handling and licensing.
+
+The story gives four kinds of opposition, and they want different rules:
+
+| Kind | Example | What makes it different |
+| --- | --- | --- |
+| Swarm | Na'xir | Numbers, spawning, no morale, a hive that must be destroyed rather than fought |
+| Xenoflora | Death root | Immobile, distributed, a terrain feature that fights back |
+| Psychic | The entity under Mount Tlāloqueh | Cannot be shot; attacks minds and machines indirectly |
+| Faction | Black Raptor Fleet, the Singularity, pirates | A force with ships, doctrine and politics, not a monster |
+
+## 1. The Na'xir swarm
+
+The story's main war, and the best-documented enemy.
+
+### Ships
+
+| Fact | Detail | Chapter |
+| --- | --- | --- |
+| Hive ship mass | About half again a fleet carrier, roughly 300,000 t | 139 |
+| Main gun | A spinal cannon powered by glowing veins and focused through organic lenses; one shot went through a destroyer's port armour and out the other side | 139 |
+| Landing | The ship lands and becomes the hive; its spinal cannon still points at orbit | 139 |
+| Drop pods | Detachable nodules full of warriors; the aerial breed launches first, and survivors fly out of a wrecked pod | 139 |
+| Scale of attack | Ten hive ships were sent to Hav'eth; dozens warped into LeShaii space | 139 |
+| Growth | Thousands of warriors march out within forty-eight hours; each incubation chamber adds 5,000 warriors every 43 standard days | 139 |
+| Terraforming | Workers alter a world's atmosphere once the hive is down | 139 |
+| Weakness | The swarm has no immune response to diseases of worlds it has never visited | 139 |
+
+### Ground breeds
+
+| Breed | Description | Chapter |
+| --- | --- | --- |
+| Warrior | 2.5 m, around 200 kg, overlapping near-black chitin plates, rifle with a bladed bayonet | 55 |
+| Flier | Buzzing wings, yellow laser rifle, used as a scout and a first wave | 55, 56 |
+| Heavy | Twelve metres tall, thirty tonnes, eight legs, scorpion tail and stinger, war harness with breathing gear and two laser cannon | 55 |
+| Hive | A landed ship with a spinal cannon, incubation chambers and workers | 139 |
+
+The swarm's chitin is described as top-of-the-line armour, its infantry as more manoeuvrable than imperial marines
+with senses as good as the best infantry sensors, and its forelegs as able to tear a man in half (ch. 93). That is
+the design brief for the profile: tough, fast, and dangerous in contact, with no morale to break.
+
+## 2. The Snarl and the death root
+
+The Snarl is a region of jungle the academy uses for field exercises, and it is dangerous because of what grows
+there: a colony of **death root**, a vine network that grabs vehicles and mechs and drags them down (ch. 78, 128).
+
+- **Distributed, not individual.** The colony has a single mind of sorts, described as only debatably sapient
+  (ch. 130). Killing a tendril does nothing; the colony has to be fought as a whole.
+- **It can be frightened.** A wave of psychic fear makes the colony recoil (ch. 102, 128). That is the one lever
+  the story gives a table.
+- **A terrain feature.** It does not move or pursue. It waits where it is, which makes it an ambush marker and an
+  objective guard rather than a unit with a movement phase.
+
+## 3. The entity under Mount Tlāloqueh
+
+The story's horror, and the one enemy that cannot be fought with guns.
+
+- It is **old** — the mind C'rise touches feels like a teacher, steady and experienced, not a beast (ch. 130).
+- It has **gravity technology** far beyond the Imperium's, enough to hold a mech off the ground and drop it
+  (ch. 130).
+- It **survived an orbital bombardment** (ch. 132).
+- It was reaching for a mind it did not understand and **killed by accident**; the bacteria that poisoned the cadets
+  was its attempt to make the next contact survivable (ch. 130).
+- It is **invisible to sensors** until a psycher finds it; the story's whole detection plot is a fourth mind with no
+  body to shoot (ch. 116, 121).
+
+For the table this is not a unit. It is a scenario: a mind in a place, with a psychic attack, a gravity effect, and
+a win condition that is not "destroy the target".
+
+## 4. The Singularity and the pirates
+
+### 4.1 The Singularity
+
+An AI-heavy corporate polity across the border, independent for about sixty years, with no war against the Imperium
+in that time (ch. 136, 139). It is not a nation with a army so much as a set of megacorporations that each keep a
+security division, proprietary arms production and local shipyards (ch. 59). The three named houses are
+Autenrieth-Fujita, Livingston-Baylies Manufacturing and Rydin Heavy Industries; see
+[`09-manufacturers.md`](09-manufacturers.md).
+
+What the story establishes:
+
+- **Remote-piloted mechs and control ships.** The F-1 Myrmidon, sixty tonnes, broke the Imperium's line at Wolf 1069
+  with a pilot sitting in a mobile base behind the front (workbook; ch. 23, 31, 62). Admiral Nakagami turned the war
+  by destroying the control ships and their pilots, not the mechs (ch. 23, 36).
+- **Fourth-generation hardware.** The DF-4 Erinyes is the first fourth-generation mech mass-produced in either
+  polity: Bladestorm MIRV warheads at 150 kt, an LB heavy ion rifle, RSiNC ablative armour (workbook; ch. 42, 59,
+  136). Autenrieth-Fujita also builds the YF-4 Megaera prototype (ch. 19).
+- **AI and lace are ordinary.** Integrated AIs and neural lace are far more common than in the Imperium, which is
+  where most of the Imperium's lace data comes from (ch. 65). Crews are smaller and machines decide more.
+- **It will not spend itself for the Imperium.** It recognises the Na'xir threat and intends to defend its own
+  systems rather than support the Imperium's front (ch. 64). It also cannot manufacture gates (ch. 64).
+
+What they would field, as a first proposal:
+
+| Formation | Core | Role | Profile |
+| --- | --- | --- | --- |
+| Control ship and lance | 1 control ship, up to 4 Myrmidons | Line assault; the Myrmidons are expendable, the ship is not | `singularity-control-ship`, `singularity-myrmidon` |
+| Erinyes lance | 4 Erinyes | Zero-G assault and first strike; the expensive answer | `singularity-erinyes` |
+| Security division | Corporate infantry with mixed kit | Garrison, objective defence, executive protection | `singularity-security-division` |
+| Corporate flotilla | Converted merchant hulls, missile-heavy | Convoy raiding and denial, not fleet battle | scenario force |
+
+Doctrine, as proposal: spend machines before people; open with remote mechs, commit Erinyes where the contract is;
+fight missile- and EW-heavy at range; refuse attrition; treat a control ship's loss as a withdrawal, not a defeat.
+
+### 4.2 The pirates
+
+A standing nuisance the fleet suppresses between wars (ch. 139), and a good small scenario. The story's example is
+Annie Royce, the Pirate Queen of Nepenthe, and the *Black Queen's Revenge*: a 180-metre, 15,000-tonne destroyer once
+named the *SS Astraeus*, with two shuttle bays cut into one mech bay (ch. 19). Autenrieth-Fujita gives her a matte
+black YF-4 Megaera prototype built around her own combat recordings (ch. 19).
+
+What they would field:
+
+| Formation | Core | Role | Profile |
+| --- | --- | --- | --- |
+| Raider | Converted destroyer, one mech | Prize-taking and intimidation | `pirate-raider` |
+| Boarding crew | 8 pressed or volunteer crew, mixed weapons | Take a disabled hull | `pirate-boarding-crew` |
+| Queen's mech | YF-4 Megaera | The one thing nobody wants to meet in a boarding action | `pirate-queen-megaera` |
+
+Doctrine, as proposal: avoid warships, take prizes, board disabled hulls, use the mech as the threat, run when the
+odds turn. No yard, no resupply, no replacement: every loss is permanent, which is the balancing rule.
+
+## 5. The Black Raptor Fleet
+
+The fourth Torean ark-fleet refused to join the Imperium, kept its warp drives when the others gave theirs up, and
+has not been seen for a hundred and forty-five years (ch. 45, 97). Fleet intelligence would pay for its location
+(ch. 45).
+
+This is the most useful enemy in the setting because it is blank: Torean, technologically ahead in drives, with no
+known port, no supply line, and no stated goal. A campaign can decide what it wants without contradicting canon.
+
+## 6. Rules: threat profiles
+
+A threat profile carries the same numbers a unit record does, so the existing attack resolver works against it
+without a second combat system. `asUnitDesign` turns a profile into a target; `resolveAttack` then rolls against
+its facings exactly as it would against a player's mech.
+
+| Profile | Class | Mass | DR front/side/rear | Weapons | Traits |
+| --- | --- | --- | --- | --- | --- |
+| Na'xir warrior stand | Infantry | 0.3 t | 3 / 2 / 1 | Infantry rifle, bayonet | Chitin, no morale |
+| Na'xir flier | Air | 0.5 t | 2 / 1 / 1 | Light laser | Aerial breed |
+| Na'xir heavy | Mech (beast) | 30 t | 10 / 8 / 6 | 2 organic-lens lasers | Carapace, stinger |
+| Na'xir hive ship | Spacecraft | 300,000 t | 18 / 14 / 10 | Spinal cannon, 4 organic-lens lasers | Spinal mount, incubator, drop pods |
+| Death root colony | — (terrain) | — | 8 / 8 / 8 | Tendrils (one hex) | Distributed, immobile |
+| The entity | — (scenario) | — | — | Psychic attack | Mind attack, gravity, survivor |
+| Black Raptor Fleet | — (faction) | — | — | Fleet-scale | Warp drives, no known port |
+| Singularity F-1 Myrmidon | Mech (remote) | 60 t | 11 / 9 / 7 | 2 rotary autocannon, SRMs | Remote pilot, first generation |
+| Singularity DF-4 Erinyes | Mech | 55 t | 14 / 12 / 10 | Heavy ion rifle, Bladestorm, 2 rotary autocannon | AI-assisted, ablative coat |
+| Singularity control ship | Spacecraft | 5,000 t | 12 / 10 / 8 | 2 point defence, SRMs | Drone mother, exposed command |
+| Singularity security division | Infantry | 0.5 t | 4 / 3 / 2 | 2 flechette rifles, man-portable missile | Corporate legion, mixed kit |
+| Pirate raider | Spacecraft | 15,000 t | 9 / 7 / 5 | 4 light autocannon, 2 SRM | Converted hull, boarding action |
+| Pirate boarding crew | Infantry | 0.3 t | 3 / 2 / 1 | 2 flechette pistols, shotgun | Scavengers, press-ganged |
+| YF-4 Megaera | Mech | 50 t | 13 / 11 / 8 | 2 SRM, rotary autocannon | Prototype, vectoring nozzles |
+
+All of these are **proposal**. Canon gives the masses (300,000 t hive ship, 30 t heavy, 60 t Myrmidon, 15,000 t
+raider, 2.5 m and 200 kg warrior) and the shapes; every rating is ours, chosen so a light autocannon cannot open a
+heavy and a railgun can.
+
+### Swarm rules (proposal)
+
+1. **No morale.** A swarm unit never takes a morale check and never withdraws. It is removed only by destruction.
+2. **Numbers.** Up to three warrior stands may occupy one hex, and they all fire as one attack at the highest
+   Gunnery in the stack. A flamer or area weapon hits every stand in the hex.
+3. **Chitin.** A warrior's DR counts as one higher against ballistic weapons, and a heavy's counts as one higher
+   against everything except capital weapons. Energy weapons are the answer, which is why the Imperium fields
+   flamers and lasers against them (ch. 113).
+4. **Spawning.** A hive with at least one intact incubation chamber adds 5,000 warriors every 43 standard days
+   (ch. 139). At a scenario's timescale this is a clock, not a unit count: the table decides how many turns a day
+   is worth.
+5. **The hive is the objective.** Destroying warriors does not win; the hive ship's core has to be opened, or the
+   incubation chambers destroyed.
+
+### Xenoflora rules (proposal)
+
+1. **It does not move.** No movement phase, no facing changes. Place it and leave it.
+2. **Distributed.** It takes half damage, rounded up, from any single hit, and ignores criticals and crew hits.
+   Only area weapons and fire do full damage.
+3. **Tendrils.** At one hex, a tendril attack is an opposed Piloting check; failure means the unit is held and
+   cannot move until it breaks free with another check or is cut out.
+4. **Fear.** A psychic fear effect forces it to release and recoil for one turn (ch. 102). That is its one
+   vulnerability and the reason a LeShaii is worth bringing to a jungle fight.
+
+### Psychic threat rules (proposal)
+
+1. **It has no facings and cannot be shot.** A scenario gives it a location and a trigger, not an armour record.
+2. **Its attack is a morale attack.** Roll 2D6 + the threat's power against the pilot's Piloting; failure shakes the
+   crew, and a second failure forces a withdrawal or a shutdown.
+3. **Detection needs a psycher.** Without one, the threat is placed by the scenario and stays hidden until it
+   attacks. A LeShaii can find it at range with a check (ch. 116).
+4. **Gravity is a terrain effect.** The entity can lift or drop one mech a turn; treat that as a Piloting check at
+   the scenario's difficulty, not as damage.
+
+### Faction rules (proposal)
+
+1. **Factions use the normal construction rules** and a normal force roster. What makes them a threat is scenario
+   design: objectives, reinforcements, and rules of engagement.
+2. **The Black Raptor Fleet** may enter from any map edge once per scenario, representing a warp drive nobody else
+   has. It has no resupply: its units cannot reload or recharge beyond their opening load.
+3. **The Singularity fights through a network.** A remote mech has no crew, ignores crew criticals and morale, and
+   keeps full weapon ratings only while its control ship lives. Destroying the ship — or taking the exposed-command
+   critical — drops every remote mech by 1 WR. A corporation's security division will not withdraw while its contract
+   holds, but it is paid, not sworn: it breaks at the first unpaid month, not the first casualty.
+4. **Pirates fight for prizes.** A raider may grapple a disabled hull and take it instead of destroying it. Pirates
+   never resupply, so every shot they fire is gone; a pirate force that cannot win in the first three turns should be
+   withdrawn by the scenario, not ground down.
+
+## 7. Scenario frames
+
+Five ready-made uses of the above, each tied to a chapter:
+
+| Frame | Forces | Objective | Rule in play |
+| --- | --- | --- | --- |
+| **Hive assault** (ch. 139) | Imperial combined arms vs hive and spawning warriors | Destroy the incubation chambers before the clock runs out | Swarm spawning, hive as objective |
+| **Extraction from the Snarl** (ch. 78) | A mech lance and a recovery vehicle vs death root | Get the civilians and vehicles out of the growth | Tendrils, distributed, fear |
+| **The fourth mind** (ch. 116, 130) | A mech lance plus one LeShaii vs an unseen entity | Find it, survive it, and hold the site until relief | Psychic detection and morale attacks |
+| **Ringworld defence** (ch. 89, 95) | Alu'kan defenders and allies vs a raid | Hold the reef line and the terrace approaches | Alu'kan amphibious trait, water terrain |
+| **The empty fleet** (ch. 45) | Any force vs a Black Raptor probe | Identify the fleet and escape with the record | Warp entry, no resupply |
+
+Two more that come from the notes rather than the threats: a **Navigator escort** (a rare human psychic who cannot
+pilot, and must be kept alive) and a **receive-only intercept** (a Torean transmission nobody else can speak, which
+must be recorded and carried back).
+
+## 8. Open questions for David
+
+1. What does a Na'xir hive ship's spinal cannon actually roll against — is it a capital weapon in our sense, or
+   something the armour rules should treat differently?
+2. How many warriors are in a "generation", and is 5,000 per chamber per 43 days the right reading?
+3. Is the death root a plant, a fungus, or something else, and does fire actually hurt it?
+4. What is the entity under the mountain — a survivor of a dead civilisation, a weapon, or a species?
+5. Does the Singularity fight with mechs, ships, or something else entirely?
+6. What does the Black Raptor Fleet want, and would David allow us to invent it for a campaign?
+
+## 9. Chapter index
+
+Na'xir: 18, 55, 56, 93, 95, 99, 107, 112, 117, 139. Death root and the Snarl: 78, 102, 128, 130. The entity: 116,
+121, 129, 130, 132. Singularity and pirates: 19, 22, 42, 65, 139. Black Raptor: 45, 97.

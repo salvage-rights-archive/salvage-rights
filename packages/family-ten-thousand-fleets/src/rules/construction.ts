@@ -2,8 +2,9 @@
 // weapons, batteries, fuel, and support; validation refuses a design that spends more than its budget.
 // A mech's chassis fraction rises with walking speed, a vehicle's with road speed, and a space frame has no
 // legs at all, so it spends the saved mass on thrusters and fuel instead.
+import { arcsFor, totalRating } from "./arcs";
 import { armourTypeById, weaponById } from "./catalog";
-import type { ArmourType, Facing, Quality, UnitClass, UnitDesign, Weapon } from "./types";
+import type { Arc, ArmourType, Defence, Quality, UnitClass, UnitDesign, Weapon } from "./types";
 
 export interface UnitInput {
   readonly id: string;
@@ -15,7 +16,9 @@ export interface UnitInput {
   readonly thrust?: number;
   readonly zeroG?: boolean;
   readonly armourTypeId: string;
-  readonly armour: Readonly<Record<Facing, number>>;
+  /** Only the arcs given are built: three for the table game, six for a full space record. */
+  readonly armour: Readonly<Partial<Record<Arc, number>>>;
+  readonly arcs?: readonly Arc[];
   readonly weapons: readonly { readonly weaponId: string; readonly count: number }[];
   readonly batteries?: number;
   readonly fuelTons?: number;
@@ -51,8 +54,7 @@ const batteryMass = (design: Pick<UnitDesign, "class" | "mass" | "batteries">): 
 
 const armourMass = (design: Pick<UnitDesign, "defence" | "armourTypeId">): number => {
   const armour = armourTypeById(design.armourTypeId);
-  const rating = design.defence.front.rating + design.defence.side.rating + design.defence.rear.rating;
-  return armour ? rating * armour.massPerRating : 0;
+  return armour ? totalRating(design) * armour.massPerRating : 0;
 };
 
 export const massOf = (design: UnitDesign): number =>
@@ -63,7 +65,7 @@ export const massOf = (design: UnitDesign): number =>
   (design.fuelTons ?? 0) +
   design.mass * 0.05;
 
-const defenceFor = (rating: number, armour: ArmourType): { rating: number; integrity: number } => {
+const defenceFor = (rating: number, armour: ArmourType): Defence => {
   const safe = Math.max(0, Math.min(armour.maxRating, Math.floor(rating)));
   return { rating: safe, integrity: Math.max(1, Math.ceil(safe / 2)) };
 };
@@ -71,6 +73,11 @@ const defenceFor = (rating: number, armour: ArmourType): { rating: number; integ
 export const buildUnit = (input: UnitInput): UnitDesign => {
   const armour = armourTypeById(input.armourTypeId);
   if (!armour) throw new Error(`Unknown armour type: ${input.armourTypeId}`);
+  const defence: Partial<Record<Arc, Defence>> = {};
+  for (const [arc, rating] of Object.entries(input.armour)) {
+    if (rating === undefined) continue;
+    defence[arc as Arc] = defenceFor(rating, armour);
+  }
   return {
     id: input.id,
     name: input.name,
@@ -81,11 +88,8 @@ export const buildUnit = (input: UnitInput): UnitDesign => {
     thrust: input.thrust,
     zeroG: input.zeroG,
     armourTypeId: input.armourTypeId,
-    defence: {
-      front: defenceFor(input.armour.front, armour),
-      side: defenceFor(input.armour.side, armour),
-      rear: defenceFor(input.armour.rear, armour),
-    },
+    defence,
+    ...(input.arcs === undefined ? {} : { arcs: input.arcs }),
     weapons: input.weapons,
     batteries: input.batteries,
     fuelTons: input.fuelTons,
@@ -98,10 +102,15 @@ export const validateUnit = (design: UnitDesign): Finding[] => {
   const findings: Finding[] = [];
   const armour = armourTypeById(design.armourTypeId);
   if (!armour) findings.push({ code: "armour", message: `Unknown armour type "${design.armourTypeId}".` });
-  for (const facing of ["front", "side", "rear"] as const) {
+  const arcs = arcsFor(design);
+  if (arcs.length === 0) findings.push({ code: "armour", message: "A unit needs at least one facing." });
+  for (const facing of arcs) {
     const value = design.defence[facing];
-    if (value.rating < 0) findings.push({ code: "armour", message: `The ${facing} rating is below zero.` });
-    if (armour && value.rating > armour.maxRating) findings.push({ code: "armour", message: `The ${facing} rating is above ${String(armour.maxRating)} for ${armour.name}.` });
+    if (!value) findings.push({ code: "armour", message: `The ${facing} facing has no rating.` });
+    else if (value.rating < 0) findings.push({ code: "armour", message: `The ${facing} rating is below zero.` });
+    else if (armour && value.rating > armour.maxRating) {
+      findings.push({ code: "armour", message: `The ${facing} rating is above ${String(armour.maxRating)} for ${armour.name}.` });
+    }
   }
   for (const mounted of design.weapons) {
     if (!weaponOf(mounted.weaponId)) findings.push({ code: "weapon", message: `Unknown weapon "${mounted.weaponId}".` });
@@ -118,7 +127,7 @@ export const validateUnit = (design: UnitDesign): Finding[] => {
 
 /** Requisition is the table's budget number. Spacecraft use a fleet scale instead of the ground formula. */
 export const requisitionValue = (design: UnitDesign): number => {
-  const ratings = design.defence.front.rating + design.defence.side.rating + design.defence.rear.rating;
+  const ratings = totalRating(design);
   const base = design.class === "spacecraft"
     ? design.mass * 0.02 + weaponMass(design.weapons) * 0.5 + ratings * 5
     : design.mass * 0.5 + weaponMass(design.weapons) * 8 + ratings * 2;
