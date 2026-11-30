@@ -14,6 +14,8 @@ import type { Catalog, EquipmentRow } from "../catalog";
 import type { MechRecord, Mount, OfficialMark, TechBase } from "../mech";
 import { own, roundHalfUp, tidy } from "../walk";
 
+export { SMALL_BIN, ammoIdOf } from "../vehicle-shared";
+
 export type { SvMotiveId, SvSize, TechRating };
 
 /** One weapon, ammunition bin or other item on the unit. `location` is one of `mountLocations`; one the unit lacks is kept. */
@@ -430,8 +432,6 @@ export function armorSlots(record: Pick<SupportVehicleRecord, "armor">): number 
 
 // ---- Equipment (Step 5) ------------------------------------------------------------------------------------------------------------
 
-/** Words that make a machine gun or nail and rivet gun bin a half ton at least (p. 137). */
-export const SMALL_BIN = /(^|-)(machine-gun|nail-rivet|nail|rivet)(-|$)/;
 export const AMMO_MIN_TONS = 1;
 export const AMMO_SMALL_MIN_TONS = 0.5;
 
@@ -502,7 +502,6 @@ export function itemFacts(mount: SvMount, record: SupportVehicleRecord, catalog:
   const weapon = row.kind === "weapon" || infantry;
   return { row, tons, slots, qty, heat: by?.heat ?? row.heat ?? 0, energy: row.heavyEnergy === true || (row.kind === "weapon" && groupOf(row).id === "energy"), ammo, weapon, infantry };
 }
-export const ammoIdOf = (weaponId: string): string => `ammo-${weaponId}`;
 
 /** Items that need no gunner: point defense and the like (p. 133: only items that need a Gunnery roll and reach beyond 1 hex). */
 const NO_GUNNER = /^(ams-|laser-anti-missile|a-pods|b-pods|m-pod|chaff|sprayer|searchlight|vehicular-mine|vehicular-grenade|taser|remote-sensor)/;

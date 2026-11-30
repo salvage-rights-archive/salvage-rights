@@ -118,8 +118,6 @@ export interface VocabToken {
 const BOOK = "BattleTech: Aces rulebook (Catalyst Game Labs)";
 const p = (pages: string): string => `${BOOK}, p. ${pages}`;
 
-/** Where the card structure is read: anatomy p. 7, command and special order cards p. 8, icons and keywords p. 9. */
-
 /** The value lists the parameters draw from, each with our label. */
 export const ACES_VALUES = {
   colour: [
@@ -361,7 +359,7 @@ export const ACES_TOKENS: readonly VocabToken[] = [
   t("spend-never", "keep support cards", "support", ["support"], ["command"], "auto", "20-21"),
 ];
 
-/** Movement modes (p. 9; Ground by default, p. 14) and the order phases a command card names (p. 8, back cover). */
+/** The order phases a command card names (p. 8, back cover). */
 export const ACES_PHASES = [
   { id: "initiative", label: "Initiative" },
   { id: "movement", label: "Movement" },

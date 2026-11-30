@@ -368,7 +368,6 @@ export const PROTO_BV: Sourced & { armorFactor: number; structureFactor: number;
   defensiveBonus: 0.1,
   jumpTargetBonus: 1,
 };
-/** Where the BV tables print the launcher figures above (the Clan Weapons and Equipment BV Table). */
 
 // ---------------------------------------------------------------------------------------------------------------
 // Part options. A record names its option by id (absent or "standard" is the TechManual part); an id this version does not know is kept and reported.
