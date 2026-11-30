@@ -52,5 +52,6 @@ die into 1-6 and returns `undefined` for a ground with no table.
 ## Still to come
 
 - Chapter 140 (the capture stops at 139) may name more life; the bestiary is a data edit when it does.
-- Reaction and morale are not modelled: every creature fights to the last Wound. A reaction roll would suit
-  the herd animals first.
+- Reaction and morale are modelled as of 2026-11-30: each entry carries a reaction and a morale modifier, and
+  the encounter rolls both. `14-reaction-and-morale.md` records the table and why the herd animals got their
+  reaction roll first. The modifiers are ours and still want a playtest pass.

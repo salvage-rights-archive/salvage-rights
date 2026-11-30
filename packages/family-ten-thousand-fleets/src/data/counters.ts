@@ -4,6 +4,7 @@
 // game read the same numbers.
 import { weaponById } from "../rules/catalog";
 import { arcsFor } from "../rules/arcs";
+import type { MoraleState } from "../rules/morale";
 import type { Arc, Defence, UnitDesign } from "../rules/types";
 
 export interface UnitCounters {
@@ -68,12 +69,19 @@ export const initialDefence = (design: UnitDesign): Record<string, Defence> => {
 export interface PlayUnit {
   readonly defence: Readonly<Record<string, Defence>>;
   readonly counters: UnitCounters;
+  readonly morale: MoraleState;
 }
 
 export const playUnitFor = (design: UnitDesign): PlayUnit => ({
   defence: initialDefence(design),
   counters: initialCounters(design),
+  morale: "steady",
 });
+
+export const withMorale = (
+  unit: PlayUnit,
+  morale: MoraleState,
+): PlayUnit => ({ ...unit, morale });
 
 export const withArcDefence = (
   unit: PlayUnit,

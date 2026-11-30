@@ -1,9 +1,15 @@
-// The table tracker. It holds only what a table would mark in pencil: the turn, the armour left on each arc, the
-// battery banks and the ammunition. It does not move units or roll dice; the players do that and write the result here.
+// The table tracker. It holds what a table would mark in pencil: the turn and phase, the armour left on each arc,
+// the battery banks, the ammunition and each unit's nerve. It also keeps the two rolls a table makes in the open —
+// first contact and a morale check — so nobody has to hunt for the right page mid-turn. The dice for an attack stay
+// on the table; this is a record, not a referee.
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router";
-import { playUnitFor, withArcDefence } from "../data/counters";
-import type { PlayUnit } from "../data/counters";
+import {
+  playUnitFor,
+  withArcDefence,
+  withMorale,
+  type PlayUnit,
+} from "../data/counters";
 import {
   STAR_CLASSES,
   TERRAIN,
@@ -14,17 +20,70 @@ import {
 import type { StarClassId, TerrainId } from "../data/terrain";
 import { arcsFor, arcLabel } from "../rules/arcs";
 import { weaponById } from "../rules/catalog";
-import { playFor, type PlayState } from "./storage";
+import { check, type CheckResult } from "../rules/dice";
+import {
+  MORALE_EFFECT,
+  MORALE_LABEL,
+  moraleCheck,
+  nextMorale,
+  rollReactionWith,
+  type MoraleState,
+  type ReactionResult,
+} from "../rules/morale";
+import type { UnitDesign } from "../rules/types";
+import { playFor, type PlayPhase, type PlayState } from "./storage";
 import { sheetHref, tkfHref } from "./routes";
 import { useLibrary } from "./useLibrary";
 
 const step = (value: number, delta: number): number =>
   Math.max(0, value + delta);
 
+const PHASES: readonly { id: PlayPhase; name: string; hint: string }[] = [
+  {
+    id: "command",
+    name: "Command",
+    hint: "Call artillery, issue orders and settle any reaction before anything moves.",
+  },
+  {
+    id: "movement",
+    name: "Movement",
+    hint: "Spend MP, declare facing changes, and mark any terrain that costs extra.",
+  },
+  {
+    id: "attack",
+    name: "Attack",
+    hint: "Resolve each weapon against the arc it bears on; roll on the table.",
+  },
+  {
+    id: "end",
+    name: "End",
+    hint: "Mark heat, battery and ammunition, then hand the turn over.",
+  },
+];
+
+interface TableRoll {
+  readonly label: string;
+  readonly die: number;
+  readonly modifier: number;
+  readonly total: number;
+  readonly target?: number;
+  readonly success?: boolean;
+  readonly text: string;
+}
+
+const signed = (value: number): string =>
+  value >= 0 ? `+${String(value)}` : `−${String(Math.abs(value))}`;
+
 export default function PlayPage() {
   const { units, force, storage, problem } = useLibrary();
   const [play, setPlay] = useState<PlayState>();
   const [status, setStatus] = useState("");
+  const [modifier, setModifier] = useState(0);
+  const [target, setTarget] = useState(8);
+  const [pressure, setPressure] = useState(0);
+  const [reactionModifier, setReactionModifier] = useState(0);
+  const [reaction, setReaction] = useState<ReactionResult>();
+  const [roll, setRoll] = useState<TableRoll>();
 
   const forceIds = force?.unitIds;
   const shown = useMemo(() => {
@@ -81,15 +140,67 @@ export default function PlayPage() {
     change({ ...play, units: { ...play.units, [id]: track } });
   };
 
+  const phase = PHASES.find((entry) => entry.id === play.phase) ?? PHASES[0]!;
   const terrain = terrainById(play.terrainId);
   const star = starClassById(play.starClass);
+
+  const advancePhase = () => {
+    const index = PHASES.findIndex((entry) => entry.id === play.phase);
+    if (index === PHASES.length - 1) {
+      change({ ...play, turn: play.turn + 1, phase: "command" });
+      return;
+    }
+    change({ ...play, phase: PHASES[index + 1]!.id });
+  };
+
+  const rollDice = () => {
+    const result = check(target, modifier);
+    setRoll({
+      label: "2D6",
+      die: result.die,
+      modifier: result.modifier,
+      total: result.total,
+      target: result.targetNumber,
+      success: result.success,
+      text: result.success
+        ? `Success by ${String(result.margin)}.`
+        : `Failure by ${String(Math.abs(result.margin))}.`,
+    });
+  };
+
+  const checkMoraleOf = (
+    id: string,
+    design: UnitDesign,
+    track: PlayUnit,
+  ) => {
+    const result: CheckResult = moraleCheck(design.quality, pressure);
+    const next = nextMorale(track.morale, result);
+    setTrack(id, withMorale(track, next));
+    setRoll({
+      label: `${design.name} morale`,
+      die: result.die,
+      modifier: result.modifier,
+      total: result.total,
+      target: result.targetNumber,
+      success: result.success,
+      text: `${MORALE_LABEL[next]} — ${MORALE_EFFECT[next]}`,
+    });
+  };
+
+  const rollFirstContact = () => {
+    const result = rollReactionWith(reactionModifier);
+    setReaction(result);
+  };
 
   return (
     <div className="sr-page tkf">
       <h1>Play</h1>
       <p className="tkf-lead">
-        The turn tracker marks off what the table marks off: armour by arc,
-        battery banks and ammunition. The dice stay on the table.
+        The table tracker marks off what the table marks off: the turn and its
+        phases, armour by arc, battery banks, ammunition and each unit&apos;s
+        nerve. The attack dice stay on the table; the two rolls that set the
+        scene — first contact and a morale check — are here so nobody has to
+        hunt for the right page mid-turn.
       </p>
       {problem !== "" && <p className="tkf-problem">{problem}</p>}
 
@@ -120,6 +231,35 @@ export default function PlayPage() {
             +
           </button>
         </div>
+        <div className="tkf-phases" role="group" aria-label="Phase">
+          {PHASES.map((entry) => (
+            <button
+              key={entry.id}
+              type="button"
+              className={
+                entry.id === play.phase
+                  ? "tkf-button"
+                  : "tkf-button tkf-button--quiet"
+              }
+              aria-pressed={entry.id === play.phase}
+              onClick={() => {
+                change({ ...play, phase: entry.id });
+              }}
+            >
+              {entry.name}
+            </button>
+          ))}
+        </div>
+        <p className="tkf-hint">
+          {phase.hint}{" "}
+          <button
+            type="button"
+            className="tkf-button tkf-button--quiet tkf-button--inline"
+            onClick={advancePhase}
+          >
+            Next phase →
+          </button>
+        </p>
         <div className="tkf-grid">
           <label className="tkf-field">
             <span>Terrain</span>
@@ -184,6 +324,8 @@ export default function PlayPage() {
             onClick={() => {
               change(playFor(shown));
               setStatus("Counters reset.");
+              setReaction(undefined);
+              setRoll(undefined);
             }}
           >
             Reset the game
@@ -195,6 +337,116 @@ export default function PlayPage() {
           </span>
         </div>
         <div role="status">{status}</div>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-rolls">
+        <h2 id="tkf-rolls">Table rolls</h2>
+        <p className="tkf-hint">
+          A check is 2D6 + training against a target number. A natural 2 always
+          fails and a natural 12 always succeeds; the margin is how far past the
+          target the roll went.
+        </p>
+        <div className="tkf-rollgrid">
+          <label className="tkf-field">
+            <span>Modifier</span>
+            <input
+              type="number"
+              min={-5}
+              max={5}
+              value={modifier}
+              onChange={(event) => {
+                setModifier(Number(event.target.value));
+              }}
+            />
+          </label>
+          <label className="tkf-field">
+            <span>Target</span>
+            <input
+              type="number"
+              min={2}
+              max={12}
+              value={target}
+              onChange={(event) => {
+                setTarget(Number(event.target.value));
+              }}
+            />
+          </label>
+          <button type="button" className="tkf-button" onClick={rollDice}>
+            Roll 2D6
+          </button>
+        </div>
+
+        <h3>First contact</h3>
+        <p className="tkf-hint">
+          Roll before the first shot. Quality, numbers, wounds and a parley all
+          move the modifier: green −1, veteran +1, elite +2, outnumbered −2,
+          already hurt −1, talking +2.
+        </p>
+        <div className="tkf-rollgrid">
+          <label className="tkf-field">
+            <span>Reaction modifier</span>
+            <input
+              type="number"
+              min={-5}
+              max={5}
+              value={reactionModifier}
+              onChange={(event) => {
+                setReactionModifier(Number(event.target.value));
+              }}
+            />
+          </label>
+          <button
+            type="button"
+            className="tkf-button"
+            onClick={rollFirstContact}
+          >
+            Roll reaction
+          </button>
+        </div>
+        {reaction !== undefined && (
+          <p className="tkf-ok" role="status">
+            {String(reaction.die)} {signed(reaction.modifier)} ={" "}
+            {String(reaction.total)} — {reaction.text}
+          </p>
+        )}
+
+        <h3>Morale</h3>
+        <p className="tkf-hint">
+          A morale check is 2D6 + quality against 8 + pressure. A success
+          steadies a shaken unit; a failure by 1 or 2 shakes it; a failure by 3
+          or more breaks it. A suppression weapon&apos;s check uses its damage
+          as the pressure.
+        </p>
+        <label className="tkf-field tkf-field--narrow">
+          <span>Pressure</span>
+          <input
+            type="number"
+            min={0}
+            max={4}
+            value={pressure}
+            onChange={(event) => {
+              setPressure(Math.max(0, Number(event.target.value)));
+            }}
+          />
+        </label>
+        {roll !== undefined && (
+          <p
+            className={roll.success === false ? "tkf-problem" : "tkf-ok"}
+            role="status"
+          >
+            <strong>{roll.label}</strong>: rolled {String(roll.die)}{" "}
+            {signed(roll.modifier)} = {String(roll.total)}
+            {roll.target === undefined
+              ? ""
+              : ` against ${String(roll.target)}`}
+            {roll.success === undefined
+              ? ""
+              : roll.success
+                ? " — success."
+                : " — failure."}{" "}
+            {roll.text}
+          </p>
+        )}
       </section>
 
       <section className="tkf-section" aria-labelledby="tkf-units">
@@ -300,6 +552,42 @@ export default function PlayPage() {
                     );
                   })}
                 </ul>
+                <div className="tkf-nerve">
+                  <span
+                    className={`tkf-nerve__badge tkf-nerve__badge--${track.morale}`}
+                  >
+                    {MORALE_LABEL[track.morale]}
+                  </span>
+                  <select
+                    aria-label={`${saved.design.name} nerve`}
+                    value={track.morale}
+                    onChange={(event) => {
+                      setTrack(
+                        saved.id,
+                        withMorale(
+                          track,
+                          event.target.value as MoraleState,
+                        ),
+                      );
+                    }}
+                  >
+                    {(["steady", "shaken", "broken"] as const).map((state) => (
+                      <option key={state} value={state}>
+                        {MORALE_LABEL[state]}
+                      </option>
+                    ))}
+                  </select>
+                  <button
+                    type="button"
+                    className="tkf-button tkf-button--quiet"
+                    onClick={() => {
+                      checkMoraleOf(saved.id, saved.design, track);
+                    }}
+                  >
+                    Check
+                  </button>
+                </div>
+                <p className="tkf-hint">{MORALE_EFFECT[track.morale]}</p>
                 <div className="tkf-track__counters">
                   <p>
                     <strong>Battery</strong> {String(track.counters.battery)}{" "}

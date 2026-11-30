@@ -156,6 +156,14 @@ character who wins the initiative does not get to act twice for it.
 Swarm creatures use one Wound track for the whole swarm and take a single Wound from small arms whatever the
 margin, so fire is the answer to the flies.
 
+Nerve is part of the fight. `rollEncounterReaction` rolls 2D6 + the creature's reaction before the first
+exchange and records how the group opens; a watching, withdrawing or ignoring group does not strike back until
+the player shoots, and a withdrawing one can be let go, settling the scene on its success outcome. The first
+time one of a group drops, the survivors check 2D6 + their morale against 8 (10 when half the group is down):
+a failure by 1–2 leaves the creature shaken and one less dangerous, a failure by 3 or more breaks it and it
+is marked fled. The encounter is won when nothing is left standing or willing to fight. The modifiers are
+printed on each bestiary entry, and `14-reaction-and-morale.md` records the table.
+
 Experience is banked at the end of a mission into the character's unspent XP, which is where the sheet's
 advancement table spends it. Wounds and Composure carry across missions inside an arc and reset on a
 rest; the run's experience stays.

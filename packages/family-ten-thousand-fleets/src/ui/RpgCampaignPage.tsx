@@ -24,6 +24,7 @@ import {
   campaignXp,
   currentScene,
   fightRound,
+  letThemGo,
   restCampaign,
   resolveScene,
   selectMission,
@@ -31,6 +32,8 @@ import {
   type CampaignState,
 } from "../rules/campaign";
 import type { CheckResult } from "../rules/dice";
+import { isHoldingBack, REACTION_LABEL } from "../rules/morale";
+import { rollEncounterReaction } from "../rules/encounter";
 import { rpgCharactersHref, rpgCreateHref, rpgSheetHref } from "./routes";
 import { useCharacters } from "./useCharacters";
 
@@ -384,12 +387,57 @@ export default function RpgCampaignPage() {
                       Round {String(campaign.encounter.round)} —{" "}
                       {String(
                         campaign.encounter.enemies.filter(
-                          (enemy) => enemy.wounds > 0,
+                          (enemy) => enemy.wounds > 0 && !enemy.fled,
                         ).length,
                       )}{" "}
                       still standing. You act first, then everything still
                       standing answers.
                     </p>
+                    {campaign.encounter.reaction === undefined ? (
+                      <div className="tkf-actions tkf-noprint">
+                        <button
+                          type="button"
+                          className="tkf-button tkf-button--quiet"
+                          onClick={() => {
+                            persist({
+                              ...campaign,
+                              encounter: rollEncounterReaction(
+                                campaign.encounter!,
+                              ),
+                            });
+                          }}
+                        >
+                          Roll reaction
+                        </button>
+                        <span className="tkf-hint">
+                          How they open, before the first shot.
+                        </span>
+                      </div>
+                    ) : (
+                      <p className="tkf-hint">
+                        Reaction {String(campaign.encounter.reaction.total)} —{" "}
+                        {REACTION_LABEL[campaign.encounter.reaction.band]}.{" "}
+                        {campaign.encounter.reaction.text}{" "}
+                        {isHoldingBack(campaign.encounter.reaction.band) && (
+                          <button
+                            type="button"
+                            className="tkf-button tkf-button--quiet tkf-noprint"
+                            onClick={() => {
+                              const gone = letThemGo(character, campaign);
+                              if (!gone.ok) {
+                                setStatus(gone.reason);
+                                return;
+                              }
+                              setStatus("");
+                              setFightText(gone.text);
+                              persist(gone.state);
+                            }}
+                          >
+                            Let them go
+                          </button>
+                        )}
+                      </p>
+                    )}
                     <ul className="tkf-list">
                       {campaign.encounter.enemies.map((enemy) => (
                         <li key={enemy.key} className="tkf-list__row">
@@ -398,12 +446,14 @@ export default function RpgCampaignPage() {
                             <span className="tkf-hint">
                               {String(enemy.wounds)} / {String(enemy.maxWounds)}{" "}
                               Wounds · Defence {String(enemy.defence)}
+                              {enemy.fled ? " · fled" : ""}
+                              {enemy.shaken ? " · shaken" : ""}
                             </span>
                           </span>
                           <button
                             type="button"
                             className="tkf-button tkf-noprint"
-                            disabled={enemy.wounds <= 0}
+                            disabled={enemy.wounds <= 0 || enemy.fled}
                             onClick={() => {
                               const round = fightRound(
                                 character,
@@ -420,7 +470,11 @@ export default function RpgCampaignPage() {
                               persist(round.state);
                             }}
                           >
-                            {enemy.wounds <= 0 ? "Down" : "Attack"}
+                            {enemy.wounds <= 0
+                              ? "Down"
+                              : enemy.fled
+                                ? "Fled"
+                                : "Attack"}
                           </button>
                         </li>
                       ))}

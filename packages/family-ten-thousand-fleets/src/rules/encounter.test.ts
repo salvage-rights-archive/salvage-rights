@@ -6,6 +6,7 @@ import {
   exchange,
   livingEnemies,
   nextRound,
+  rollEncounterReaction,
   startEncounter,
   targetForCharacter,
   targetForEnemy,
@@ -123,6 +124,34 @@ describe("an exchange", () => {
     const state = startEncounter([{ lifeId: "spiked-terror", count: 1 }]);
     expect(nextRound(state).round).toBe(2);
     expect(nextRound({ ...state, over: true }).round).toBe(1);
+  });
+});
+
+describe("nerve in an encounter", () => {
+  it("records the opening reaction and follows its stance", () => {
+    const state = startEncounter([{ lifeId: "mole-rat", count: 1 }]);
+    // A natural 12 less the mole rat's -3 is 9: they withdraw.
+    const rolled = rollEncounterReaction(state, () => 0.99);
+    expect(rolled.reaction?.die).toBe(12);
+    expect(rolled.reaction?.total).toBe(9);
+    expect(rolled.stance).toBe("withdraws");
+    expect(rolled.log.at(-1)?.event).toBe("reaction");
+  });
+
+  it("breaks the survivor when the first of its group drops", () => {
+    const state = startEncounter([{ lifeId: "mole-rat", count: 2 }]);
+    const first = state.enemies[0];
+    if (first === undefined) throw new Error("no mole rats");
+    // A natural 12 kills the first rat; the survivor's morale die is 2 and 6, less its -3.
+    const values = [0.99, 0.99, 0, 0.99];
+    const rng = () => values.shift() ?? 0.99;
+    const result = exchange(shooter, state, first.key, {}, rng);
+    const survivor = result.state.enemies[1];
+    expect(survivor?.fled).toBe(true);
+    expect(result.state.over).toBe(true);
+    expect(result.state.victory).toBe(true);
+    expect(encounterSummary(result.state).enemiesFled).toBe(1);
+    expect(livingEnemies(result.state)).toHaveLength(0);
   });
 });
 
