@@ -1,31 +1,54 @@
-// The table tracker. It holds what a table would mark in pencil: the turn and phase, the armour left on each arc,
-// the battery banks, the ammunition and each unit's nerve. It also keeps the two rolls a table makes in the open —
-// first contact and a morale check — so nobody has to hunt for the right page mid-turn. The dice for an attack stay
-// on the table; this is a record, not a referee.
-import { useEffect, useMemo, useState } from "react";
+// The table tracker turned into a playable battle aid. A scenario supplies a map, deployment, objectives and a
+// turn limit. The page keeps initiative, MP, facing, armour, criticals, ammunition, morale and a log; the attack
+// console rolls the same resolver the rules tests cover. It is still a table aid: the player chooses the target and
+// facing, and the app records what happened.
+import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import {
   playUnitFor,
+  spendAmmo,
+  spendBattery,
   withArcDefence,
+  withCounters,
   withMorale,
   type PlayUnit,
 } from "../data/counters";
+import { effectiveSkills } from "../data/pilots";
+import {
+  SCENARIOS,
+  scenarioById,
+  scenarioDeployment,
+  scenarioTerrain,
+  type Scenario,
+} from "../data/scenarios";
+import { sampleUnitById } from "../rules/data";
 import {
   STAR_CLASSES,
   TERRAIN,
-  starClassById,
   terrainById,
   tileLight,
 } from "../data/terrain";
 import type { StarClassId, TerrainId } from "../data/terrain";
 import { arcsFor, arcLabel } from "../rules/arcs";
+import { resolveAttack, type AttackResult } from "../rules/combat";
 import { WEAPONS, weaponById } from "../rules/catalog";
 import {
   isClusterWeapon,
   rollCluster,
   type ClusterResult,
 } from "../rules/cluster";
-import { check, type CheckResult } from "../rules/dice";
+import {
+  applyCritical,
+  disabledCount,
+  gunneryPenalty,
+  moralePenalty,
+  mpPenalty,
+  statusLines,
+} from "../rules/critical";
+import { defaultRng, check, type CheckResult } from "../rules/dice";
+import { hexDistance, hexKey, hexLabel, type Hex } from "../rules/hex";
+import { initiativeFor } from "../rules/initiative";
+import { baseMp, reachableHexes, type MoveGrid } from "../rules/movement";
 import {
   MORALE_EFFECT,
   MORALE_LABEL,
@@ -36,7 +59,8 @@ import {
   type ReactionResult,
 } from "../rules/morale";
 import { layMinefield, mineWeapons, triggerMinefield } from "../rules/mines";
-import type { Arc, UnitDesign } from "../rules/types";
+import type { Arc, Side, UnitDesign } from "../rules/types";
+import { HexBoard, type BoardUnit } from "./HexBoard";
 import { playFor, type PlayPhase, type PlayState } from "./storage";
 import { sheetHref, tkfHref } from "./routes";
 import { useLibrary } from "./useLibrary";
@@ -51,22 +75,22 @@ const PHASES: readonly { id: PlayPhase; name: string; hint: string }[] = [
   {
     id: "command",
     name: "Command",
-    hint: "Call artillery, issue orders and settle any reaction before anything moves.",
+    hint: "Roll initiative, call support and settle any reaction before anything moves.",
   },
   {
     id: "movement",
     name: "Movement",
-    hint: "Spend MP, declare facing changes, and mark any terrain that costs extra.",
+    hint: "Activate a unit, spend MP, and declare any facing change. Terrain pays on entry.",
   },
   {
     id: "attack",
     name: "Attack",
-    hint: "Resolve each weapon against the arc it bears on; roll on the table.",
+    hint: "Resolve each weapon against the facing it bears on. The console below does the maths.",
   },
   {
     id: "end",
     name: "End",
-    hint: "Mark heat, battery and ammunition, then hand the turn over.",
+    hint: "Mark heat, battery and ammunition, check objectives, then hand the turn over.",
   },
 ];
 
@@ -83,8 +107,27 @@ interface TableRoll {
 const signed = (value: number): string =>
   value >= 0 ? `+${String(value)}` : `−${String(Math.abs(value))}`;
 
+const sideLabel = (side: Side): string => (side === "blue" ? "Blue" : "Red");
+
+const addLog = (
+  play: PlayState,
+  text: string,
+  tone: "good" | "bad" | "note" = "note",
+): PlayState => ({
+  ...play,
+  log: [
+    {
+      id: crypto.randomUUID(),
+      turn: play.turn,
+      text,
+      tone,
+    },
+    ...(play.log ?? []),
+  ].slice(0, 80),
+});
+
 export default function PlayPage() {
-  const { units, force, storage, problem } = useLibrary();
+  const { units, force, storage, problem, reload } = useLibrary();
   const [play, setPlay] = useState<PlayState>();
   const [status, setStatus] = useState("");
   const [modifier, setModifier] = useState(0);
@@ -109,25 +152,47 @@ export default function PlayPage() {
   const [mineTargetId, setMineTargetId] = useState("");
   const [mineFacing, setMineFacing] = useState<Arc>("front");
   const [mineStatus, setMineStatus] = useState("");
+  const [scenarioPick, setScenarioPick] = useState(
+    SCENARIOS[0]?.id ?? "",
+  );
+  const [weaponId, setWeaponId] = useState("");
+  const [targetId, setTargetId] = useState("");
+  const [facingEdit, setFacingEdit] = useState<Arc>();
+  const [distanceEdit, setDistanceEdit] = useState<number>();
+  const [coverEdit, setCoverEdit] = useState<number>();
+  const [movementEdit, setMovementEdit] = useState<number>();
+  const [attackResult, setAttackResult] = useState<AttackResult>();
+  const [attackText, setAttackText] = useState("");
+  const [startProblem, setStartProblem] = useState("");
 
   const forceIds = force?.unitIds;
-  const shown = useMemo(() => {
-    const ids = forceIds ?? [];
-    return ids.length > 0
-      ? units.filter((unit) => ids.includes(unit.id))
-      : [...units];
-  }, [units, forceIds]);
+  const shown =
+    play?.scenarioId !== undefined
+      ? units.filter((unit) => play.units[unit.id] !== undefined)
+      : (forceIds ?? []).length > 0
+        ? units.filter((unit) => forceIds?.includes(unit.id))
+        : [...units];
 
   useEffect(() => {
     if (!storage) return;
     let cancelled = false;
-    const ids = forceIds ?? [];
-    const list =
-      ids.length > 0
-        ? units.filter((unit) => ids.includes(unit.id))
-        : [...units];
     void storage.getPlay().then((existing) => {
-      if (!cancelled) setPlay(playFor(list, existing));
+      if (cancelled) return;
+      const ids = forceIds ?? [];
+      const base =
+        ids.length > 0
+          ? units.filter((unit) => ids.includes(unit.id))
+          : [...units];
+      const list = [...base];
+      // A scenario can save its own starter units. They stay in the play record even when the current force
+      // points somewhere else.
+      if (existing?.scenarioId !== undefined) {
+        for (const id of Object.keys(existing.units)) {
+          const found = units.find((unit) => unit.id === id);
+          if (found && !list.some((unit) => unit.id === id)) list.push(found);
+        }
+      }
+      setPlay(playFor(list, existing));
     });
     return () => {
       cancelled = true;
@@ -143,45 +208,204 @@ export default function PlayPage() {
     );
   }
 
-  if (shown.length === 0) {
-    return (
-      <div className="sr-page tkf">
-        <h1>Play</h1>
-        {problem !== "" && <p className="tkf-problem">{problem}</p>}
-        <p>
-          No units saved yet.{" "}
-          <Link to={tkfHref("builder")}>Build one first.</Link>
-        </p>
-      </div>
-    );
-  }
-
   const change = (next: PlayState) => {
     setPlay(next);
     void storage.savePlay(next);
   };
 
-  const setTrack = (id: string, track: PlayUnit) => {
-    change({ ...play, units: { ...play.units, [id]: track } });
+  const clearAttack = () => {
+    setAttackResult(undefined);
+    setAttackText("");
   };
 
-  const phase = PHASES.find((entry) => entry.id === play.phase) ?? PHASES[0]!;
+  const setTrack = (id: string, track: PlayUnit, log?: string) => {
+    const next = {
+      ...play,
+      units: { ...play.units, [id]: track },
+    };
+    change(log === undefined ? next : addLog(next, log));
+  };
+
+  const scenario = scenarioById(play.scenarioId);
   const terrain = terrainById(play.terrainId);
-  const star = starClassById(play.starClass);
+  const environment = scenario?.environment ?? terrain?.environment ?? "ground";
+  const sides = play.sides ?? {};
+  const sideOf = (id: string): Side => sides[id] ?? "blue";
+  const activeSide = play.initiative?.active ?? "blue";
+  const active =
+    shown.find((unit) => unit.id === play.activeUnitId) ??
+    shown.find((unit) => sideOf(unit.id) === activeSide) ??
+    shown[0];
+  const activeTrack =
+    active === undefined
+      ? undefined
+      : play.units[active.id] ?? playUnitFor(active.design);
+  const activeSideForUnit =
+    active === undefined ? undefined : sideOf(active.id);
+  const activeArcs = active === undefined ? [] : arcsFor(active.design);
+  const activeFacing =
+    activeTrack?.facing !== undefined && activeArcs.includes(activeTrack.facing)
+      ? activeTrack.facing
+      : (activeArcs[0] ?? "front");
+  const activeMp =
+    active === undefined || activeTrack === undefined
+      ? 0
+      : Math.max(
+          0,
+          baseMp(active.design) -
+            mpPenalty(activeTrack) -
+            (activeTrack.mpSpent ?? 0),
+        );
+
+  const grid: MoveGrid | undefined =
+    scenario === undefined
+      ? undefined
+      : {
+          contains: (hex: Hex) =>
+            scenario.map.some(
+              (tile) => tile.col === hex.col && tile.row === hex.row,
+            ),
+          costAt: (hex: Hex) => {
+            const tile = scenario.map.find(
+              (entry) => entry.col === hex.col && entry.row === hex.row,
+            );
+            return terrainById(tile?.terrainId ?? "countryside")?.moveCost ?? 1;
+          },
+          passable: (hex: Hex) => {
+            const tile = scenario.map.find(
+              (entry) => entry.col === hex.col && entry.row === hex.row,
+            );
+            if (tile === undefined) return false;
+            if (active === undefined) return true;
+            if (active.design.class === "air" || active.design.class === "spacecraft")
+              return true;
+            return tile.terrainId !== "deep-water";
+          },
+        };
+
+  const reachable =
+    activeTrack?.position !== undefined &&
+    grid !== undefined &&
+    play.phase === "movement"
+      ? new Map(
+          reachableHexes(activeTrack.position, activeMp, grid).map((entry) => [
+            hexKey(entry.hex),
+            entry.cost,
+          ]),
+        )
+      : new Map<string, number>();
+
+  const enemies =
+    activeSideForUnit === undefined
+      ? []
+      : shown.filter(
+          (unit) =>
+            sideOf(unit.id) !== activeSideForUnit &&
+            !(play.units[unit.id] ?? playUnitFor(unit.design)).criticals.destroyed,
+        );
+  const attackTarget =
+    enemies.find((unit) => unit.id === targetId) ?? enemies[0];
+  const attackTargetTrack =
+    attackTarget === undefined
+      ? undefined
+      : play.units[attackTarget.id] ?? playUnitFor(attackTarget.design);
+  const targetArcs =
+    attackTarget === undefined ? [] : arcsFor(attackTarget.design);
+  const targetFacing =
+    facingEdit !== undefined && targetArcs.includes(facingEdit)
+      ? facingEdit
+      : (targetArcs[0] ?? "front");
+
+  const autoDistance =
+    scenario !== undefined &&
+    activeTrack?.position !== undefined &&
+    attackTargetTrack?.position !== undefined
+      ? hexDistance(activeTrack.position, attackTargetTrack.position) *
+        scenario.hexKm
+      : undefined;
+  const distanceKm = distanceEdit ?? autoDistance ?? 0;
+  const weaponMounts =
+    active === undefined
+      ? []
+      : active.design.weapons.filter((mounted) => {
+          const weapon = weaponById(mounted.weaponId);
+          const ammo =
+            activeTrack === undefined
+              ? undefined
+              : activeTrack.counters.ammo[mounted.weaponId];
+          return (
+            weapon !== undefined &&
+            !weapon.traits?.includes("mine") &&
+            weapon.rangeKm[environment] !== undefined &&
+            (weapon.ammoPerTon === undefined || (ammo ?? 0) > 0) &&
+            activeTrack !== undefined &&
+            disabledCount(activeTrack, mounted.weaponId) < mounted.count
+          );
+        });
+  const weaponMount =
+    weaponMounts.find((mounted) => mounted.weaponId === weaponId) ??
+    weaponMounts.find((mounted) => {
+      const reach = weaponById(mounted.weaponId)?.rangeKm[environment];
+      return reach !== undefined && reach >= distanceKm;
+    }) ??
+    weaponMounts[0];
+  const weapon =
+    weaponMount === undefined ? undefined : weaponById(weaponMount.weaponId);
+  const autoCover =
+    scenario !== undefined && attackTargetTrack?.position !== undefined
+      ? (terrainById(
+          scenarioTerrain(scenario, attackTargetTrack.position) ?? "countryside",
+        )?.cover ?? 0)
+      : 0;
+  const cover = coverEdit ?? autoCover;
+  const autoMovement = attackTargetTrack?.moved === true ? 1 : 0;
+  const targetMovement = movementEdit ?? autoMovement;
+  const baseGunnery =
+    active?.pilot === undefined ? 4 : effectiveSkills(active.pilot).gunnery;
+  const gunnery =
+    activeTrack === undefined
+      ? baseGunnery
+      : Math.max(
+          1,
+          baseGunnery -
+            gunneryPenalty(activeTrack) -
+            (activeTrack.morale === "shaken" ? 1 : 0),
+        );
+
   const minefields = play.minefields ?? [];
   const activeMinefield =
     minefields.find((field) => field.id === mineFieldId) ?? minefields[0];
   const mineTarget =
     shown.find((unit) => unit.id === mineTargetId) ?? shown[0];
   const mineArcs = mineTarget ? arcsFor(mineTarget.design) : [];
-  const activeFacing = mineArcs.includes(mineFacing)
+  const activeMineFacing = mineArcs.includes(mineFacing)
     ? mineFacing
     : (mineArcs[0] ?? "front");
 
   const advancePhase = () => {
     const index = PHASES.findIndex((entry) => entry.id === play.phase);
     if (index === PHASES.length - 1) {
-      change({ ...play, turn: play.turn + 1, phase: "command" });
+      const resetTracks = Object.fromEntries(
+        Object.entries(play.units).map(([id, track]) => [
+          id,
+          {
+            ...track,
+            mpSpent: 0,
+            activated: false,
+            moved: false,
+            fired: false,
+          },
+        ]),
+      ) as Record<string, PlayUnit>;
+      change({
+        ...play,
+        turn: play.turn + 1,
+        phase: "command",
+        initiative: undefined,
+        activeUnitId: "",
+        units: resetTracks,
+      });
+      setStatus(`Turn ${String(play.turn + 1)}. Roll initiative.`);
       return;
     }
     change({ ...play, phase: PHASES[index + 1]!.id });
@@ -207,7 +431,10 @@ export default function PlayPage() {
     design: UnitDesign,
     track: PlayUnit,
   ) => {
-    const result: CheckResult = moraleCheck(design.quality, pressure);
+    const result: CheckResult = moraleCheck(
+      design.quality,
+      pressure + moralePenalty(track),
+    );
     const next = nextMorale(track.morale, result);
     setTrack(id, withMorale(track, next));
     setRoll({
@@ -222,23 +449,340 @@ export default function PlayPage() {
   };
 
   const rollFirstContact = () => {
-    const result = rollReactionWith(reactionModifier);
-    setReaction(result);
+    setReaction(rollReactionWith(reactionModifier));
   };
 
   const rollMissiles = () => {
-    const weapon = CLUSTER_WEAPONS.find(
+    const found = CLUSTER_WEAPONS.find(
       (entry) => entry.id === clusterWeaponId,
     );
-    if (weapon === undefined) return;
-    setCluster({ ...rollCluster(weapon), name: weapon.name });
+    if (found === undefined) return;
+    setCluster({ ...rollCluster(found), name: found.name });
+  };
+
+  const rollInitiative = () => {
+    const blue = shown.find((unit) => sideOf(unit.id) === "blue");
+    const red = shown.find((unit) => sideOf(unit.id) === "red");
+    const result = initiativeFor(
+      {
+        blue: { quality: blue?.design.quality ?? "regular" },
+        red: { quality: red?.design.quality ?? "regular" },
+        current: play.initiative?.active,
+      },
+      defaultRng,
+    );
+    const first = shown.find((unit) => sideOf(unit.id) === result.active);
+    change(
+      addLog(
+        {
+          ...play,
+          initiative: result,
+          activeUnitId: first?.id ?? "",
+        },
+        `Initiative: Blue ${String(result.blue)} (${String(result.dieBlue)}), Red ${String(result.red)} (${String(result.dieRed)}). ${sideLabel(result.active)} acts first.`,
+        "note",
+      ),
+    );
+    setStatus(`${sideLabel(result.active)} has the initiative.`);
+  };
+
+  const startScenario = async (chosen: Scenario, useCurrent: boolean) => {
+    setStartProblem("");
+    setStatus("");
+    try {
+      let list = await storage.listUnits();
+      if (!useCurrent) {
+        for (const id of [...chosen.blue, ...chosen.red]) {
+          if (!list.some((unit) => unit.id === id)) {
+            const design = sampleUnitById(id);
+            if (design) await storage.saveUnit(design);
+          }
+        }
+        list = await storage.listUnits();
+      }
+      const ids = [...chosen.blue, ...chosen.red];
+      const currentIds = forceIds ?? [];
+      const candidates = useCurrent
+        ? list.filter((unit) =>
+            currentIds.length === 0 ? true : currentIds.includes(unit.id),
+          )
+        : list.filter((unit) => ids.includes(unit.id));
+      if (candidates.length < 2) {
+        setStartProblem(
+          "This scenario needs at least two units. Build one, or use the starter battle.",
+        );
+        return;
+      }
+      const forcedSides = force?.sides ?? {};
+      const forcedBlue = candidates
+        .filter((unit) => forcedSides[unit.id] === "blue")
+        .map((unit) => unit.id);
+      const forcedRed = candidates
+        .filter((unit) => forcedSides[unit.id] === "red")
+        .map((unit) => unit.id);
+      const useSavedSides = forcedBlue.length > 0 && forcedRed.length > 0;
+      const blueIds = useCurrent
+        ? useSavedSides
+          ? forcedBlue
+          : candidates
+              .slice(0, Math.max(1, Math.ceil(candidates.length / 2)))
+              .map((unit) => unit.id)
+        : chosen.blue;
+      const redIds = useCurrent
+        ? useSavedSides
+          ? forcedRed
+          : candidates
+              .slice(Math.max(1, Math.ceil(candidates.length / 2)))
+              .map((unit) => unit.id)
+        : chosen.red;
+      const tracks: Record<string, PlayUnit> = {};
+      const nextSides: Record<string, Side> = {};
+      for (const [side, selectedIds] of [
+        ["blue", blueIds],
+        ["red", redIds],
+      ] as const) {
+        const positions = scenarioDeployment(chosen, side, selectedIds.length);
+        selectedIds.forEach((id, index) => {
+          const saved = list.find((unit) => unit.id === id);
+          if (saved === undefined) return;
+          const fresh = playUnitFor(saved.design);
+          tracks[id] = {
+            ...fresh,
+            position: positions[index],
+            facing: "front",
+            activated: false,
+          };
+          nextSides[id] = side;
+        });
+      }
+      const next: PlayState = {
+        ...play,
+        scenarioId: chosen.id,
+        sides: nextSides,
+        units: tracks,
+        turn: 1,
+        phase: "command",
+        initiative: undefined,
+        activeUnitId: "",
+        objectivesDone: {},
+        minefields: [],
+        log: [
+          {
+            id: crypto.randomUUID(),
+            turn: 1,
+            text: `${chosen.name} begins. ${chosen.deployment}`,
+            tone: "note",
+          },
+        ],
+      };
+      change(next);
+      await reload();
+      setStatus(`${chosen.name} is set up. Roll initiative.`);
+    } catch {
+      setStartProblem("This browser did not let us save the starter units.");
+    }
+  };
+
+  const moveActive = (hex: Hex) => {
+    if (
+      active === undefined ||
+      activeTrack === undefined ||
+      activeTrack.position === undefined ||
+      play.phase !== "movement"
+    ) {
+      return;
+    }
+    if (play.initiative !== undefined && sideOf(active.id) !== activeSide) {
+      setStatus(`It is ${sideLabel(activeSide)}'s initiative.`);
+      return;
+    }
+    const cost = reachable.get(hexKey(hex));
+    if (cost === undefined) {
+      setStatus("That hex is not reachable with the MP left.");
+      return;
+    }
+    if (
+      shown.some(
+        (unit) =>
+          unit.id !== active.id &&
+          play.units[unit.id]?.position !== undefined &&
+          hexKey(play.units[unit.id]!.position!) === hexKey(hex),
+      )
+    ) {
+      setStatus("Another unit is already in that hex.");
+      return;
+    }
+    const nextTrack: PlayUnit = {
+      ...activeTrack,
+      position: hex,
+      mpSpent: (activeTrack.mpSpent ?? 0) + cost,
+      moved: true,
+      activated: true,
+    };
+    change(
+      addLog(
+        {
+          ...play,
+          units: { ...play.units, [active.id]: nextTrack },
+        },
+        `${active.design.name} moves to ${hexLabel(hex)} (${String(cost)} MP).`,
+        "note",
+      ),
+    );
+    setStatus(`${active.design.name} is at ${hexLabel(hex)}.`);
+  };
+
+  const passInitiative = () => {
+    if (play.initiative === undefined) {
+      setStatus("Roll initiative first.");
+      return;
+    }
+    const nextSide: Side = activeSide === "blue" ? "red" : "blue";
+    const first = shown.find((unit) => sideOf(unit.id) === nextSide);
+    change({
+      ...play,
+      activeUnitId: first?.id ?? "",
+      initiative: { ...play.initiative, active: nextSide },
+    });
+    setStatus(`${sideLabel(nextSide)} now has the initiative.`);
+  };
+
+  const selectUnit = (id: string) => {
+    change({ ...play, activeUnitId: id });
+    setWeaponId("");
+    setTargetId("");
+    setFacingEdit(undefined);
+    setDistanceEdit(undefined);
+    setCoverEdit(undefined);
+    setMovementEdit(undefined);
+    setAttackResult(undefined);
+    setAttackText("");
+  };
+
+  const endActivation = () => {
+    if (active === undefined || activeTrack === undefined) return;
+    const next = {
+      ...play,
+      activeUnitId: "",
+      units: {
+        ...play.units,
+        [active.id]: { ...activeTrack, activated: true },
+      },
+    };
+    change(
+      addLog(
+        next,
+        `${active.design.name} ends its activation.`,
+        "note",
+      ),
+    );
+  };
+
+  const resolveAttackNow = () => {
+    if (
+      active === undefined ||
+      activeTrack === undefined ||
+      attackTarget === undefined ||
+      attackTargetTrack === undefined ||
+      weapon === undefined
+    ) {
+      setAttackText("Choose an attacker, a target and a weapon first.");
+      return;
+    }
+    if (play.initiative !== undefined && sideOf(active.id) !== activeSide) {
+      setAttackText(`It is ${sideLabel(activeSide)}'s initiative.`);
+      return;
+    }
+    const result = resolveAttack({
+      weaponId: weapon.id,
+      attackerGunnery: gunnery,
+      distanceKm,
+      environment,
+      target: attackTarget.design,
+      facing: targetFacing,
+      targetMovement,
+      cover,
+    });
+    if (result === undefined) {
+      setAttackText("That shot cannot be resolved: the arc or weapon is missing.");
+      return;
+    }
+    let nextTarget = withArcDefence(
+      attackTargetTrack,
+      targetFacing,
+      result.defenceAfter,
+    );
+    if (result.hit && result.ionDrain !== undefined) {
+      nextTarget = withCounters(nextTarget, {
+        ...nextTarget.counters,
+        battery: Math.max(0, nextTarget.counters.battery - result.ionDrain),
+      });
+    }
+    if (result.critical !== undefined) {
+      nextTarget = applyCritical(
+        nextTarget,
+        attackTarget.design,
+        result.critical,
+        weapon.id,
+      );
+    }
+    if (result.destroyed) {
+      nextTarget = {
+        ...nextTarget,
+        morale: "broken",
+        criticals: { ...nextTarget.criticals, destroyed: true },
+      };
+    }
+    if (result.hit && result.suppression !== undefined) {
+      const suppressionCheck = moraleCheck(
+        attackTarget.design.quality,
+        result.suppression + moralePenalty(nextTarget),
+      );
+      nextTarget = withMorale(
+        nextTarget,
+        nextMorale(nextTarget.morale, suppressionCheck),
+      );
+    }
+    const attackerCounters = spendAmmo(
+      spendBattery(activeTrack.counters, weapon.id),
+      weapon.id,
+    );
+    const nextUnits = {
+      ...play.units,
+      [active.id]: {
+        ...activeTrack,
+        counters: attackerCounters,
+        fired: true,
+        activated: true,
+      },
+      [attackTarget.id]: nextTarget,
+    };
+    const outcome = !result.inRange
+      ? "out of range"
+      : !result.hit
+        ? `missed (${String(result.roll.total)} against ${String(result.targetNumber)})`
+        : !result.penetrated
+          ? `hit and stripped one DR (${String(result.roll.total)} against ${String(result.targetNumber)})`
+          : result.destroyed
+            ? `destroyed the ${arcLabel(targetFacing)} facing`
+            : `penetrated for ${String(result.damage)}${result.critical === undefined ? "" : ` and a ${result.critical} critical`}${result.cluster === undefined ? "" : ` (${String(result.cluster.hits)} cluster${result.cluster.hits === 1 ? "" : "s"})`}`;
+    const text = `${active.design.name} fires ${weapon.name} at ${attackTarget.design.name} (${arcLabel(targetFacing)}, ${String(distanceKm)} km): ${outcome}.${result.area === true ? " Area weapon: every unit in the target hex takes the same result." : ""}`;
+    setAttackResult(result);
+    setAttackText(text);
+    change(
+      addLog(
+        { ...play, units: nextUnits },
+        text,
+        result.penetrated ? "good" : result.hit ? "note" : "bad",
+      ),
+    );
   };
 
   const layMine = () => {
     const field = layMinefield({
       weaponId: mineWeaponId,
       side: mineSide,
-      environment: terrain?.environment ?? "ground",
+      environment,
       hex: mineHex,
       strength: mineStrength,
     });
@@ -250,9 +794,9 @@ export default function PlayPage() {
     }
     change({ ...play, minefields: [...minefields, field] });
     setMineFieldId(field.id);
-    const weapon = weaponById(field.weaponId);
+    const found = weaponById(field.weaponId);
     setMineStatus(
-      `${field.side} lays ${String(field.strength)} ${weapon?.name ?? field.weaponId}${field.strength === 1 ? "" : "s"} at ${field.hex}.`,
+      `${field.side} lays ${String(field.strength)} ${found?.name ?? field.weaponId}${field.strength === 1 ? "" : "s"} at ${field.hex}.`,
     );
   };
 
@@ -283,7 +827,7 @@ export default function PlayPage() {
     const result = triggerMinefield({
       minefield: activeMinefield,
       target: mineTarget.design,
-      facing: activeFacing,
+      facing: activeMineFacing,
     });
     if (result === undefined) {
       setMineStatus("That field is spent, or the unit has no defence on that facing.");
@@ -291,56 +835,176 @@ export default function PlayPage() {
     }
     const track =
       play.units[mineTarget.id] ?? playUnitFor(mineTarget.design);
+    const nextTrack = withArcDefence(
+      track,
+      activeMineFacing,
+      result.defenceAfter,
+    );
     change({
       ...play,
       minefields: minefields.map((field) =>
         field.id === result.minefield.id ? result.minefield : field,
       ),
-      units: {
-        ...play.units,
-        [mineTarget.id]: withArcDefence(
-          track,
-          activeFacing,
-          result.defenceAfter,
-        ),
-      },
+      units: { ...play.units, [mineTarget.id]: nextTrack },
     });
     setMineFieldId(result.minefield.id);
-    const weapon = result.weapon.name;
     const left = result.minefield.armed
       ? `${String(result.minefield.strength)} mines left.`
       : "The field is spent.";
     if (!result.penetrated) {
       setMineStatus(
-        `${weapon} at ${result.minefield.hex} strips one DR from ${mineTarget.design.name} (${arcLabel(activeFacing)}). ${left}`,
-      );
-      return;
-    }
-    if (result.destroyed) {
-      setMineStatus(
-        `${weapon} at ${result.minefield.hex} destroys ${mineTarget.design.name} (${arcLabel(activeFacing)}). ${left}`,
+        `${result.weapon.name} at ${result.minefield.hex} strips one DR from ${mineTarget.design.name} (${arcLabel(activeMineFacing)}). ${left}`,
       );
       return;
     }
     setMineStatus(
-      `${weapon} at ${result.minefield.hex} penetrates ${mineTarget.design.name} (${arcLabel(activeFacing)}) for ${String(result.damage)} integrity${result.critical === undefined ? "" : ` and a ${result.critical} critical`}. ${left}`,
+      `${result.weapon.name} at ${result.minefield.hex} hits ${mineTarget.design.name} for ${String(result.damage)}${result.destroyed ? " and destroys it" : ""}. ${left}`,
     );
+  };
+
+  const toggleObjective = (id: string) => {
+    change({
+      ...play,
+      objectivesDone: {
+        ...play.objectivesDone,
+        [id]: !(play.objectivesDone?.[id] ?? false),
+      },
+    });
+  };
+
+  const resetGame = () => {
+    if (scenario !== undefined) {
+      void startScenario(scenario, true);
+      return;
+    }
+    change(playFor(shown));
+    setStatus("Counters reset. No scenario is loaded.");
+    setReaction(undefined);
+    setRoll(undefined);
   };
 
   return (
     <div className="sr-page tkf">
       <h1>Play</h1>
       <p className="tkf-lead">
-        The table tracker marks off what the table marks off: the turn and its
-        phases, armour by arc, battery banks, ammunition and each unit&apos;s
-        nerve. The attack dice stay on the table; the two rolls that set the
-        scene — first contact and a morale check — are here so nobody has to
-        hunt for the right page mid-turn.
+        A scenario, two sides, initiative, movement on a hex map, and an attack
+        console that marks the armour, ammunition, criticals and nerve. The
+        table still decides the target and the facing; the app keeps the turn.
       </p>
       {problem !== "" && <p className="tkf-problem">{problem}</p>}
+      {startProblem !== "" && <p className="tkf-problem">{startProblem}</p>}
+
+      <section className="tkf-section" aria-labelledby="tkf-scenario">
+        <h2 id="tkf-scenario">Scenario</h2>
+        <div className="tkf-grid">
+          <label className="tkf-field">
+            <span>Starter</span>
+            <select
+              value={scenarioPick}
+              onChange={(event) => {
+                setScenarioPick(event.target.value);
+              }}
+            >
+              {SCENARIOS.map((entry) => (
+                <option key={entry.id} value={entry.id}>
+                  {entry.name} · {entry.budget} Requisition
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
+        <p className="tkf-hint">
+          “Load starter battle” saves and deploys the sample units. “Use current
+          force” splits the saved force into Blue and Red.
+        </p>
+        <div className="tkf-actions">
+          <button
+            type="button"
+            className="tkf-button"
+            onClick={() => {
+              const chosen = scenarioById(scenarioPick);
+              if (chosen) void startScenario(chosen, false);
+            }}
+          >
+            Load starter battle
+          </button>
+          <button
+            type="button"
+            className="tkf-button tkf-button--quiet"
+            onClick={() => {
+              const chosen = scenarioById(scenarioPick);
+              if (chosen) void startScenario(chosen, true);
+            }}
+          >
+            Use current force
+          </button>
+          <button
+            type="button"
+            className="tkf-button tkf-button--quiet"
+            onClick={resetGame}
+          >
+            Reset counters
+          </button>
+          <Link className="tkf-button tkf-button--quiet" to={tkfHref("force")}>
+            Force
+          </Link>
+        </div>
+        {scenario !== undefined ? (
+          <div className="tkf-scenario-card">
+            <h3>{scenario.name}</h3>
+            <p>{scenario.blurb}</p>
+            <dl className="tkf-facts">
+              <div>
+                <dt>Map</dt>
+                <dd>
+                  {scenario.mapColumns} × {scenario.mapRows} hexes ·{" "}
+                  {scenario.hexKm} km
+                </dd>
+              </div>
+              <div>
+                <dt>Turn limit</dt>
+                <dd>{scenario.turnLimit}</dd>
+              </div>
+              <div>
+                <dt>Budget</dt>
+                <dd>{scenario.budget} Requisition</dd>
+              </div>
+              <div>
+                <dt>Deployment</dt>
+                <dd>{scenario.deployment}</dd>
+              </div>
+            </dl>
+            <h4>Objectives</h4>
+            <ul className="tkf-list">
+              {scenario.objectives.map((objective) => (
+                <li key={objective.id}>
+                  <label className="tkf-check">
+                    <input
+                      type="checkbox"
+                      checked={play.objectivesDone?.[objective.id] ?? false}
+                      onChange={() => {
+                        toggleObjective(objective.id);
+                      }}
+                    />
+                    <span>{objective.text}</span>
+                  </label>
+                </li>
+              ))}
+            </ul>
+            {play.turn > scenario.turnLimit && (
+              <p className="tkf-problem">Time is up. Check the objectives and call the winner.</p>
+            )}
+          </div>
+        ) : (
+          <p className="tkf-hint">
+            No scenario is loaded. Choose one above, or keep using the free table
+            with your saved units.
+          </p>
+        )}
+      </section>
 
       <section className="tkf-section" aria-labelledby="tkf-turn">
-        <h2 id="tkf-turn">Turn</h2>
+        <h2 id="tkf-turn">Turn and initiative</h2>
         <div className="tkf-turn">
           <button
             type="button"
@@ -365,6 +1029,28 @@ export default function PlayPage() {
           >
             +
           </button>
+          {scenario !== undefined && (
+            <span className="tkf-hint">
+              of {scenario.turnLimit} turns
+            </span>
+          )}
+        </div>
+        <div className="tkf-actions">
+          <button type="button" className="tkf-button" onClick={rollInitiative}>
+            Roll initiative
+          </button>
+          <button
+            type="button"
+            className="tkf-button tkf-button--quiet"
+            onClick={passInitiative}
+          >
+            Pass initiative
+          </button>
+          <span className="tkf-hint">
+            {play.initiative === undefined
+              ? "No initiative yet: roll 2D6 + the best quality on each side."
+              : `Blue ${String(play.initiative.blue)} · Red ${String(play.initiative.red)} · ${sideLabel(activeSide)} acts first`}
+          </span>
         </div>
         <div className="tkf-phases" role="group" aria-label="Phase">
           {PHASES.map((entry) => (
@@ -386,7 +1072,7 @@ export default function PlayPage() {
           ))}
         </div>
         <p className="tkf-hint">
-          {phase.hint}{" "}
+          {PHASES.find((entry) => entry.id === play.phase)?.hint}{" "}
           <button
             type="button"
             className="tkf-button tkf-button--quiet tkf-button--inline"
@@ -407,16 +1093,16 @@ export default function PlayPage() {
                 if (next) change({ ...play, terrainId: next.id as TerrainId });
               }}
             >
-              {(["ground", "space"] as const).map((environment) => (
+              {(["ground", "space"] as const).map((entry) => (
                 <optgroup
-                  key={environment}
-                  label={environment === "ground" ? "Ground" : "Space"}
+                  key={entry}
+                  label={entry === "ground" ? "Ground" : "Space"}
                 >
                   {TERRAIN.filter(
-                    (entry) => entry.environment === environment,
-                  ).map((entry) => (
-                    <option key={entry.id} value={entry.id}>
-                      {entry.name}
+                    (candidate) => candidate.environment === entry,
+                  ).map((candidate) => (
+                    <option key={candidate.id} value={candidate.id}>
+                      {candidate.name}
                     </option>
                   ))}
                 </optgroup>
@@ -431,8 +1117,7 @@ export default function PlayPage() {
                 const next = STAR_CLASSES.find(
                   (entry) => entry.id === event.target.value,
                 );
-                if (next)
-                  change({ ...play, starClass: next.id as StarClassId });
+                if (next) change({ ...play, starClass: next.id as StarClassId });
               }}
             >
               {STAR_CLASSES.map((entry) => (
@@ -443,372 +1128,345 @@ export default function PlayPage() {
             </select>
           </label>
         </div>
-        {terrain && (
+        {terrain !== undefined && (
           <p className="tkf-hint">
-            {terrain.name}: cover +{String(terrain.cover)},{" "}
-            {String(terrain.moveCost)} MP per hex
-            {terrain.blocksLineOfSight ? ", blocks line of sight" : ""}.{" "}
+            {terrain.name}: cover +{String(terrain.cover)}, {String(terrain.moveCost)}{" "}
+            MP per hex{terrain.blocksLineOfSight ? ", blocks line of sight" : ""}.{" "}
             {tileLight(play.starClass, "day")}
           </p>
         )}
-        {star && <p className="tkf-hint">{star.light}</p>}
-        <div className="tkf-actions">
-          <button
-            type="button"
-            className="tkf-button tkf-button--quiet"
-            onClick={() => {
-              change(playFor(shown));
-              setStatus("Counters reset.");
-              setReaction(undefined);
-              setRoll(undefined);
-            }}
-          >
-            Reset the game
-          </button>
-          <span className="tkf-hint">
-            {force
-              ? `Force: ${force.name}`
-              : "No force saved; every unit is shown."}
-          </span>
-        </div>
         <div role="status">{status}</div>
       </section>
 
-      <section className="tkf-section" aria-labelledby="tkf-rolls">
-        <h2 id="tkf-rolls">Table rolls</h2>
-        <p className="tkf-hint">
-          A check is 2D6 + training against a target number. A natural 2 always
-          fails and a natural 12 always succeeds; the margin is how far past the
-          target the roll went.
-        </p>
-        <div className="tkf-rollgrid">
-          <label className="tkf-field">
-            <span>Modifier</span>
-            <input
-              type="number"
-              min={-5}
-              max={5}
-              value={modifier}
-              onChange={(event) => {
-                setModifier(Number(event.target.value));
-              }}
-            />
-          </label>
-          <label className="tkf-field">
-            <span>Target</span>
-            <input
-              type="number"
-              min={2}
-              max={12}
-              value={target}
-              onChange={(event) => {
-                setTarget(Number(event.target.value));
-              }}
-            />
-          </label>
-          <button type="button" className="tkf-button" onClick={rollDice}>
-            Roll 2D6
-          </button>
-        </div>
-
-        <h3>First contact</h3>
-        <p className="tkf-hint">
-          Roll before the first shot. Quality, numbers, wounds and a parley all
-          move the modifier: green −1, veteran +1, elite +2, outnumbered −2,
-          already hurt −1, talking +2.
-        </p>
-        <div className="tkf-rollgrid">
-          <label className="tkf-field">
-            <span>Reaction modifier</span>
-            <input
-              type="number"
-              min={-5}
-              max={5}
-              value={reactionModifier}
-              onChange={(event) => {
-                setReactionModifier(Number(event.target.value));
-              }}
-            />
-          </label>
-          <button
-            type="button"
-            className="tkf-button"
-            onClick={rollFirstContact}
-          >
-            Roll reaction
-          </button>
-        </div>
-        {reaction !== undefined && (
-          <p className="tkf-ok" role="status">
-            {String(reaction.die)} {signed(reaction.modifier)} ={" "}
-            {String(reaction.total)} — {reaction.text}
-          </p>
-        )}
-
-        <h3>Morale</h3>
-        <p className="tkf-hint">
-          A morale check is 2D6 + quality against 8 + pressure. A success
-          steadies a shaken unit; a failure by 1 or 2 shakes it; a failure by 3
-          or more breaks it. A suppression weapon&apos;s check uses its damage
-          as the pressure.
-        </p>
-        <label className="tkf-field tkf-field--narrow">
-          <span>Pressure</span>
-          <input
-            type="number"
-            min={0}
-            max={4}
-            value={pressure}
-            onChange={(event) => {
-              setPressure(Math.max(0, Number(event.target.value)));
-            }}
+      {scenario !== undefined && (
+        <section className="tkf-section" aria-labelledby="tkf-board">
+          <h2 id="tkf-board">Battle map</h2>
+          <HexBoard
+            scenario={scenario}
+            units={shown.map(
+              (unit): BoardUnit => ({
+                id: unit.id,
+                name: unit.design.name,
+                side: sideOf(unit.id),
+                position: play.units[unit.id]?.position,
+                selected: unit.id === active?.id,
+                track: play.units[unit.id] ?? playUnitFor(unit.design),
+              }),
+            )}
+            reachable={reachable}
+            onHex={moveActive}
+            onSelect={selectUnit}
           />
-        </label>
-        <h3>Missile clusters</h3>
-        <p className="tkf-hint">
-          After a penetrating missile hit, roll 2D6: the chart says how many of
-          the salvo&apos;s clusters land. The listed damage is split across
-          them, rounded up, and a hit does at least one point.
-        </p>
-        <div className="tkf-rollgrid">
-          <label className="tkf-field">
-            <span>Salvo</span>
-            <select
-              value={clusterWeaponId}
-              onChange={(event) => {
-                setClusterWeaponId(event.target.value);
-              }}
-            >
-              {CLUSTER_WEAPONS.map((weapon) => (
-                <option key={weapon.id} value={weapon.id}>
-                  {weapon.name}
-                </option>
-              ))}
-            </select>
-          </label>
-          <button type="button" className="tkf-button" onClick={rollMissiles}>
-            Roll clusters
-          </button>
-        </div>
-        {cluster !== undefined && (
-          <p className="tkf-ok" role="status">
-            <strong>{cluster.name}</strong>: {String(cluster.die)} —{" "}
-            {String(cluster.hits)} of {String(cluster.clusters)} clusters land.{" "}
-            Full salvo {String(cluster.fullDamage)}, this hit{" "}
-            <strong>{String(cluster.damage)}</strong>.
-          </p>
-        )}
-        {roll !== undefined && (
-          <p
-            className={roll.success === false ? "tkf-problem" : "tkf-ok"}
-            role="status"
-          >
-            <strong>{roll.label}</strong>: rolled {String(roll.die)}{" "}
-            {signed(roll.modifier)} = {String(roll.total)}
-            {roll.target === undefined
-              ? ""
-              : ` against ${String(roll.target)}`}
-            {roll.success === undefined
-              ? ""
-              : roll.success
-                ? " — success."
-                : " — failure."}{" "}
-            {roll.text}
-          </p>
-        )}
-      </section>
-
-      <section className="tkf-section" aria-labelledby="tkf-mines">
-        <h2 id="tkf-mines">Minefields</h2>
-        <p className="tkf-hint">
-          A mine is laid, not fired. Mark its hex; when a unit enters, one mine
-          goes off without an attack roll. Compare its WR with the facing&apos;s
-          DR exactly as a hit: lower WR strips one DR, equal or higher does the
-          damage. Resolve each unit in the hex separately, then reveal the
-          field. Ground mines serve infantry; space mines serve naval units.
-        </p>
-        <div className="tkf-grid">
-          <label className="tkf-field">
-            <span>Mine</span>
-            <select
-              value={mineWeaponId}
-              onChange={(event) => {
-                setMineWeaponId(event.target.value);
-              }}
-            >
-              {MINE_WEAPONS.map((weapon) => (
-                <option key={weapon.id} value={weapon.id}>
-                  {weapon.name} (
-                  {weapon.domain === "naval" ? "space" : "ground"})
-                </option>
-              ))}
-            </select>
-          </label>
-          <label className="tkf-field tkf-field--narrow">
-            <span>Side</span>
-            <input
-              type="text"
-              value={mineSide}
-              onChange={(event) => {
-                setMineSide(event.target.value);
-              }}
-            />
-          </label>
-          <label className="tkf-field tkf-field--narrow">
-            <span>Hex</span>
-            <input
-              type="text"
-              value={mineHex}
-              onChange={(event) => {
-                setMineHex(event.target.value);
-              }}
-            />
-          </label>
-          <label className="tkf-field tkf-field--narrow">
-            <span>Mines</span>
-            <input
-              type="number"
-              min={1}
-              max={50}
-              value={mineStrength}
-              onChange={(event) => {
-                setMineStrength(Math.max(1, Number(event.target.value)));
-              }}
-            />
-          </label>
-        </div>
-        <div className="tkf-actions">
-          <button type="button" className="tkf-button" onClick={layMine}>
-            Lay minefield
-          </button>
-          <span className="tkf-hint">
-            Current terrain: {terrain?.name ?? "unknown"}. The mine must match
-            it.
-          </span>
-        </div>
-        {minefields.length > 0 ? (
-          <ul className="tkf-list">
-            {minefields.map((field) => {
-              const weapon = weaponById(field.weaponId);
-              return (
-                <li key={field.id}>
-                  <label>
-                    <input
-                      type="radio"
-                      name="tkf-active-minefield"
-                      checked={activeMinefield?.id === field.id}
-                      onChange={() => {
-                        setMineFieldId(field.id);
+          {shown.length > 0 && (
+            <div className="tkf-actions">
+              <span className="tkf-hint">
+                {active === undefined
+                  ? "Select a unit on the map or in the roster."
+                  : `${active.design.name}: ${String(activeMp)} MP left, at ${activeTrack?.position === undefined ? "undeployed" : hexLabel(activeTrack.position)}.`}
+              </span>
+              {active !== undefined && activeTrack !== undefined && (
+                <>
+                  <label className="tkf-field tkf-field--narrow">
+                    <span>Facing</span>
+                    <select
+                      value={activeFacing}
+                      onChange={(event) => {
+                        setTrack(active.id, {
+                          ...activeTrack,
+                          facing: event.target.value as Arc,
+                        });
                       }}
-                    />{" "}
-                    <strong>{field.side}</strong> {field.hex} —{" "}
-                    {weapon?.name ?? field.weaponId} ×
-                    {String(field.strength)} (
-                    {field.environment === "space" ? "space" : "ground"},{" "}
-                    {field.revealed ? "revealed" : "hidden"}
-                    {field.armed ? "" : ", spent"})
-                  </label>{" "}
+                    >
+                      {activeArcs.map((arc) => (
+                        <option key={arc} value={arc}>
+                          {arcLabel(arc)}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
                   <button
                     type="button"
                     className="tkf-button tkf-button--quiet"
-                    disabled={field.revealed}
-                    onClick={() => {
-                      revealMine(field.id);
-                    }}
+                    onClick={endActivation}
                   >
-                    Reveal
-                  </button>{" "}
-                  <button
-                    type="button"
-                    className="tkf-button tkf-button--quiet"
-                    onClick={() => {
-                      removeMine(field.id);
-                    }}
-                  >
-                    Remove
+                    End activation
                   </button>
-                </li>
-              );
-            })}
-          </ul>
+                </>
+              )}
+            </div>
+          )}
+        </section>
+      )}
+
+      <section className="tkf-section" aria-labelledby="tkf-attack">
+        <h2 id="tkf-attack">Attack</h2>
+        {active === undefined ? (
+          <p className="tkf-hint">Select an attacker first.</p>
         ) : (
-          <p className="tkf-hint">No minefields are on the table.</p>
-        )}
-        {activeMinefield !== undefined && (
           <>
+            <p className="tkf-hint">
+              Attacker: <strong>{active.design.name}</strong> · Gunnery{" "}
+              {String(gunnery)} · {String(activeMp)} MP left. Range is automatic
+              when both units are on the map.
+            </p>
             <div className="tkf-grid">
               <label className="tkf-field">
-                <span>Trigger against</span>
+                <span>Weapon</span>
                 <select
-                  value={mineTarget?.id ?? ""}
+                  value={weaponMount?.weaponId ?? ""}
                   onChange={(event) => {
-                    setMineTargetId(event.target.value);
+                    setWeaponId(event.target.value);
+                    clearAttack();
                   }}
                 >
-                  {shown.map((unit) => (
-                    <option key={unit.id} value={unit.id}>
-                      {unit.design.name}
-                    </option>
-                  ))}
+                  {weaponMounts.length === 0 ? (
+                    <option value="">No direct-fire weapon</option>
+                  ) : (
+                    weaponMounts.map((mounted) => {
+                      const found = weaponById(mounted.weaponId);
+                      return (
+                        <option key={mounted.weaponId} value={mounted.weaponId}>
+                          {found?.name ?? mounted.weaponId} ×{mounted.count}
+                        </option>
+                      );
+                    })
+                  )}
+                </select>
+              </label>
+              <label className="tkf-field">
+                <span>Target</span>
+                <select
+                  value={attackTarget?.id ?? ""}
+                  onChange={(event) => {
+                    setTargetId(event.target.value);
+                    setFacingEdit(undefined);
+                    clearAttack();
+                  }}
+                >
+                  {enemies.length === 0 ? (
+                    <option value="">No enemy in the fight</option>
+                  ) : (
+                    enemies.map((unit) => (
+                      <option key={unit.id} value={unit.id}>
+                        {unit.design.name}
+                      </option>
+                    ))
+                  )}
                 </select>
               </label>
               <label className="tkf-field">
                 <span>Facing</span>
                 <select
-                  value={activeFacing}
+                  value={targetFacing}
                   onChange={(event) => {
-                    setMineFacing(event.target.value as Arc);
+                    setFacingEdit(event.target.value as Arc);
+                    clearAttack();
                   }}
                 >
-                  {mineArcs.map((arc) => (
+                  {targetArcs.map((arc) => (
                     <option key={arc} value={arc}>
                       {arcLabel(arc)}
                     </option>
                   ))}
                 </select>
               </label>
+              <label className="tkf-field tkf-field--narrow">
+                <span>Distance km</span>
+                <input
+                  type="number"
+                  min={0}
+                  step={0.1}
+                  value={distanceKm}
+                  onChange={(event) => {
+                    setDistanceEdit(Math.max(0, Number(event.target.value)));
+                    clearAttack();
+                  }}
+                />
+              </label>
+              <label className="tkf-field tkf-field--narrow">
+                <span>Cover</span>
+                <input
+                  type="number"
+                  min={0}
+                  max={6}
+                  value={cover}
+                  onChange={(event) => {
+                    setCoverEdit(Math.max(0, Number(event.target.value)));
+                    clearAttack();
+                  }}
+                />
+              </label>
+              <label className="tkf-field tkf-field--narrow">
+                <span>Target move (MP)</span>
+                <input
+                  type="number"
+                  min={0}
+                  max={6}
+                  value={targetMovement}
+                  onChange={(event) => {
+                    setMovementEdit(Math.max(0, Number(event.target.value)));
+                    clearAttack();
+                  }}
+                />
+              </label>
             </div>
             <div className="tkf-actions">
               <button
                 type="button"
                 className="tkf-button"
-                onClick={triggerMine}
+                onClick={resolveAttackNow}
+                disabled={weapon === undefined || attackTarget === undefined}
               >
-                Trigger one mine
+                Resolve attack
               </button>
-              <span className="tkf-hint">
-                {activeMinefield.side} at {activeMinefield.hex}:{" "}
-                {String(activeMinefield.strength)} mines left. One is consumed
-                per triggering unit.
-              </span>
+              {autoDistance !== undefined && (
+                <button
+                  type="button"
+                  className="tkf-button tkf-button--quiet"
+                  onClick={() => {
+                    setDistanceEdit(undefined);
+                    clearAttack();
+                  }}
+                >
+                  Use map range
+                </button>
+              )}
+              {activeTrack !== undefined && activeTrack.morale === "shaken" && (
+                <span className="tkf-hint">Shaken: −1 Gunnery.</span>
+              )}
             </div>
+            {attackText !== "" && (
+              <p
+                className={attackResult?.penetrated === true ? "tkf-ok" : "tkf-hint"}
+                role="status"
+              >
+                {attackText}
+              </p>
+            )}
+            {attackResult !== undefined && (
+              <p className="tkf-hint">
+                Target number {String(attackResult.targetNumber)} · rolled{" "}
+                {String(attackResult.roll.total)} ·{" "}
+                {attackResult.inRange ? attackResult.band : "out of range"} ·{" "}
+                {attackResult.cluster === undefined
+                  ? ""
+                  : `${String(attackResult.cluster.hits)} clusters, `}
+                {String(attackResult.damage)} damage.
+              </p>
+            )}
           </>
-        )}
-        {mineStatus !== "" && (
-          <p className="tkf-ok" role="status">
-            {mineStatus}
-          </p>
         )}
       </section>
 
       <section className="tkf-section" aria-labelledby="tkf-units">
         <h2 id="tkf-units">Units</h2>
+        {shown.length === 0 && (
+          <p className="tkf-hint">
+            No saved units yet. Load a starter battle above, or{" "}
+            <Link to={tkfHref("builder")}>build one first</Link>.
+          </p>
+        )}
         <div className="tkf-tracker">
           {shown.map((saved) => {
             const track = play.units[saved.id] ?? playUnitFor(saved.design);
             const arcs = arcsFor(saved.design);
+            const side = sideOf(saved.id);
+            const mpLeft = Math.max(
+              0,
+              baseMp(saved.design) - mpPenalty(track) - (track.mpSpent ?? 0),
+            );
             return (
               <section
                 key={saved.id}
-                className="tkf-track"
+                className={`tkf-track${saved.id === active?.id ? " tkf-track--active" : ""}${track.criticals.destroyed ? " tkf-track--destroyed" : ""}`}
                 aria-label={saved.design.name}
               >
                 <header className="tkf-track__head">
                   <h3>
                     <Link to={sheetHref(saved.id)}>{saved.design.name}</Link>
                   </h3>
-                  <span className="tkf-hint">{saved.design.class}</span>
+                  <span className={`tkf-side tkf-side--${side}`}>
+                    {sideLabel(side)}
+                  </span>
                 </header>
+                <p className="tkf-hint">
+                  {saved.design.class} · {track.position === undefined ? "undeployed" : hexLabel(track.position)} ·{" "}
+                  {String(mpLeft)} MP · {track.activated === true ? "done" : "ready"}
+                </p>
+                <div className="tkf-actions">
+                  <button
+                    type="button"
+                    className="tkf-button tkf-button--quiet"
+                    onClick={() => {
+                      selectUnit(saved.id);
+                    }}
+                  >
+                    Select
+                  </button>
+                  {track.position === undefined && scenario !== undefined && (
+                    <button
+                      type="button"
+                      className="tkf-button tkf-button--quiet"
+                      onClick={() => {
+                        const positions = scenarioDeployment(
+                          scenario,
+                          side,
+                          1,
+                        );
+                        if (positions[0]) {
+                          setTrack(saved.id, {
+                            ...track,
+                            position: positions[0],
+                          });
+                        }
+                      }}
+                    >
+                      Deploy
+                    </button>
+                  )}
+                </div>
+                <div className="tkf-nerve">
+                  <span
+                    className={`tkf-nerve__badge tkf-nerve__badge--${track.morale}`}
+                  >
+                    {MORALE_LABEL[track.morale]}
+                  </span>
+                  <select
+                    aria-label={`${saved.design.name} nerve`}
+                    value={track.morale}
+                    onChange={(event) => {
+                      setTrack(
+                        saved.id,
+                        withMorale(
+                          track,
+                          event.target.value as MoraleState,
+                        ),
+                      );
+                    }}
+                  >
+                    {(["steady", "shaken", "broken"] as const).map((state) => (
+                      <option key={state} value={state}>
+                        {MORALE_LABEL[state]}
+                      </option>
+                    ))}
+                  </select>
+                  <button
+                    type="button"
+                    className="tkf-button tkf-button--quiet"
+                    onClick={() => {
+                      checkMoraleOf(saved.id, saved.design, track);
+                    }}
+                  >
+                    Check
+                  </button>
+                </div>
+                {statusLines(track).length > 0 && (
+                  <ul className="tkf-findings">
+                    {statusLines(track).map((line, index) => (
+                      <li key={`${line}-${String(index)}`}>{line}</li>
+                    ))}
+                  </ul>
+                )}
                 <ul className="tkf-track__arcs">
                   {arcs.map((arc) => {
                     const defence = track.defence[arc] ??
@@ -894,42 +1552,6 @@ export default function PlayPage() {
                     );
                   })}
                 </ul>
-                <div className="tkf-nerve">
-                  <span
-                    className={`tkf-nerve__badge tkf-nerve__badge--${track.morale}`}
-                  >
-                    {MORALE_LABEL[track.morale]}
-                  </span>
-                  <select
-                    aria-label={`${saved.design.name} nerve`}
-                    value={track.morale}
-                    onChange={(event) => {
-                      setTrack(
-                        saved.id,
-                        withMorale(
-                          track,
-                          event.target.value as MoraleState,
-                        ),
-                      );
-                    }}
-                  >
-                    {(["steady", "shaken", "broken"] as const).map((state) => (
-                      <option key={state} value={state}>
-                        {MORALE_LABEL[state]}
-                      </option>
-                    ))}
-                  </select>
-                  <button
-                    type="button"
-                    className="tkf-button tkf-button--quiet"
-                    onClick={() => {
-                      checkMoraleOf(saved.id, saved.design, track);
-                    }}
-                  >
-                    Check
-                  </button>
-                </div>
-                <p className="tkf-hint">{MORALE_EFFECT[track.morale]}</p>
                 <div className="tkf-track__counters">
                   <p>
                     <strong>Battery</strong> {String(track.counters.battery)}{" "}
@@ -952,16 +1574,21 @@ export default function PlayPage() {
                     </button>
                   </p>
                   {Object.entries(track.counters.ammo).map(
-                    ([weaponId, shots]) => (
-                      <p key={weaponId}>
+                    ([ammoId, shots]) => (
+                      <p key={ammoId}>
                         <strong>
-                          {weaponById(weaponId)?.name ?? weaponId}
+                          {weaponById(ammoId)?.name ?? ammoId}
                         </strong>{" "}
                         {String(shots)} shots{" "}
+                        {disabledCount(track, ammoId) > 0 && (
+                          <span className="tkf-badge">
+                            {String(disabledCount(track, ammoId))} disabled
+                          </span>
+                        )}
                         <button
                           type="button"
                           className="tkf-button tkf-button--quiet"
-                          aria-label={`${saved.design.name} fire one ${weaponById(weaponId)?.name ?? weaponId}`}
+                          aria-label={`${saved.design.name} fire one ${weaponById(ammoId)?.name ?? ammoId}`}
                           onClick={() => {
                             setTrack(saved.id, {
                               ...track,
@@ -969,7 +1596,7 @@ export default function PlayPage() {
                                 ...track.counters,
                                 ammo: {
                                   ...track.counters.ammo,
-                                  [weaponId]: step(shots, -1),
+                                  [ammoId]: step(shots, -1),
                                 },
                               },
                             });
@@ -985,6 +1612,314 @@ export default function PlayPage() {
             );
           })}
         </div>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-mines">
+        <h2 id="tkf-mines">Minefields</h2>
+        <p className="tkf-hint">
+          A mine is laid, not fired. Mark its hex; entering triggers one mine
+          without an attack roll. Compare its WR with the facing&apos;s DR:
+          lower strips one DR, equal or higher does the damage. One mine is
+          consumed and the field is revealed. Ground mines serve infantry; space
+          mines serve naval units.
+        </p>
+        <div className="tkf-grid">
+          <label className="tkf-field">
+            <span>Mine</span>
+            <select
+              value={mineWeaponId}
+              onChange={(event) => {
+                setMineWeaponId(event.target.value);
+              }}
+            >
+              {MINE_WEAPONS.map((entry) => (
+                <option key={entry.id} value={entry.id}>
+                  {entry.name} ({entry.domain === "naval" ? "space" : "ground"})
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className="tkf-field tkf-field--narrow">
+            <span>Side</span>
+            <input
+              type="text"
+              value={mineSide}
+              onChange={(event) => {
+                setMineSide(event.target.value);
+              }}
+            />
+          </label>
+          <label className="tkf-field tkf-field--narrow">
+            <span>Hex</span>
+            <input
+              type="text"
+              value={mineHex}
+              onChange={(event) => {
+                setMineHex(event.target.value);
+              }}
+            />
+          </label>
+          <label className="tkf-field tkf-field--narrow">
+            <span>Mines</span>
+            <input
+              type="number"
+              min={1}
+              max={50}
+              value={mineStrength}
+              onChange={(event) => {
+                setMineStrength(Math.max(1, Number(event.target.value)));
+              }}
+            />
+          </label>
+        </div>
+        <div className="tkf-actions">
+          <button type="button" className="tkf-button" onClick={layMine}>
+            Lay minefield
+          </button>
+          <span className="tkf-hint">Current terrain: {terrain?.name ?? "unknown"}.</span>
+        </div>
+        {minefields.length > 0 ? (
+          <ul className="tkf-list">
+            {minefields.map((field) => {
+              const found = weaponById(field.weaponId);
+              return (
+                <li key={field.id}>
+                  <label>
+                    <input
+                      type="radio"
+                      name="tkf-active-minefield"
+                      checked={activeMinefield?.id === field.id}
+                      onChange={() => {
+                        setMineFieldId(field.id);
+                      }}
+                    />{" "}
+                    <strong>{field.side}</strong> {field.hex} —{" "}
+                    {found?.name ?? field.weaponId} ×{String(field.strength)} (
+                    {field.environment === "space" ? "space" : "ground"},{" "}
+                    {field.revealed ? "revealed" : "hidden"}
+                    {field.armed ? "" : ", spent"})
+                  </label>{" "}
+                  <button
+                    type="button"
+                    className="tkf-button tkf-button--quiet"
+                    disabled={field.revealed}
+                    onClick={() => {
+                      revealMine(field.id);
+                    }}
+                  >
+                    Reveal
+                  </button>{" "}
+                  <button
+                    type="button"
+                    className="tkf-button tkf-button--quiet"
+                    onClick={() => {
+                      removeMine(field.id);
+                    }}
+                  >
+                    Remove
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        ) : (
+          <p className="tkf-hint">No minefields are on the table.</p>
+        )}
+        {activeMinefield !== undefined && mineTarget !== undefined && (
+          <>
+            <div className="tkf-grid">
+              <label className="tkf-field">
+                <span>Trigger against</span>
+                <select
+                  value={mineTarget.id}
+                  onChange={(event) => {
+                    setMineTargetId(event.target.value);
+                  }}
+                >
+                  {shown.map((unit) => (
+                    <option key={unit.id} value={unit.id}>
+                      {unit.design.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label className="tkf-field">
+                <span>Facing</span>
+                <select
+                  value={activeMineFacing}
+                  onChange={(event) => {
+                    setMineFacing(event.target.value as Arc);
+                  }}
+                >
+                  {mineArcs.map((arc) => (
+                    <option key={arc} value={arc}>
+                      {arcLabel(arc)}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            </div>
+            <div className="tkf-actions">
+              <button type="button" className="tkf-button" onClick={triggerMine}>
+                Trigger one mine
+              </button>
+              <span className="tkf-hint">
+                {activeMinefield.side} at {activeMinefield.hex}:{" "}
+                {String(activeMinefield.strength)} mines left.
+              </span>
+            </div>
+          </>
+        )}
+        {mineStatus !== "" && (
+          <p className="tkf-ok" role="status">
+            {mineStatus}
+          </p>
+        )}
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-rolls">
+        <h2 id="tkf-rolls">Table rolls</h2>
+        <div className="tkf-grid">
+          <label className="tkf-field tkf-field--narrow">
+            <span>Modifier</span>
+            <input
+              type="number"
+              min={-5}
+              max={5}
+              value={modifier}
+              onChange={(event) => {
+                setModifier(Number(event.target.value));
+              }}
+            />
+          </label>
+          <label className="tkf-field tkf-field--narrow">
+            <span>Target</span>
+            <input
+              type="number"
+              min={2}
+              max={12}
+              value={target}
+              onChange={(event) => {
+                setTarget(Number(event.target.value));
+              }}
+            />
+          </label>
+          <div className="tkf-field">
+            <span>&nbsp;</span>
+            <button type="button" className="tkf-button" onClick={rollDice}>
+              Roll 2D6
+            </button>
+          </div>
+        </div>
+        <div className="tkf-grid">
+          <label className="tkf-field tkf-field--narrow">
+            <span>Reaction modifier</span>
+            <input
+              type="number"
+              min={-5}
+              max={5}
+              value={reactionModifier}
+              onChange={(event) => {
+                setReactionModifier(Number(event.target.value));
+              }}
+            />
+          </label>
+          <div className="tkf-field">
+            <span>&nbsp;</span>
+            <button
+              type="button"
+              className="tkf-button tkf-button--quiet"
+              onClick={rollFirstContact}
+            >
+              Roll reaction
+            </button>
+          </div>
+          <label className="tkf-field tkf-field--narrow">
+            <span>Morale pressure</span>
+            <input
+              type="number"
+              min={0}
+              max={6}
+              value={pressure}
+              onChange={(event) => {
+                setPressure(Math.max(0, Number(event.target.value)));
+              }}
+            />
+          </label>
+        </div>
+        {reaction !== undefined && (
+          <p className="tkf-ok" role="status">
+            {String(reaction.die)} {signed(reaction.modifier)} ={" "}
+            {String(reaction.total)} — {reaction.text}
+          </p>
+        )}
+        {roll !== undefined && (
+          <p
+            className={roll.success === false ? "tkf-problem" : "tkf-ok"}
+            role="status"
+          >
+            <strong>{roll.label}</strong>: rolled {String(roll.die)}{" "}
+            {signed(roll.modifier)} = {String(roll.total)}
+            {roll.target === undefined ? "" : ` against ${String(roll.target)}`}
+            {roll.success === undefined
+              ? ""
+              : roll.success
+                ? " — success."
+                : " — failure."}{" "}
+            {roll.text}
+          </p>
+        )}
+        <h3>Missile clusters</h3>
+        <div className="tkf-rollgrid">
+          <label className="tkf-field">
+            <span>Salvo</span>
+            <select
+              value={clusterWeaponId}
+              onChange={(event) => {
+                setClusterWeaponId(event.target.value);
+              }}
+            >
+              {CLUSTER_WEAPONS.map((entry) => (
+                <option key={entry.id} value={entry.id}>
+                  {entry.name}
+                </option>
+              ))}
+            </select>
+          </label>
+          <button type="button" className="tkf-button" onClick={rollMissiles}>
+            Roll clusters
+          </button>
+        </div>
+        {cluster !== undefined && (
+          <p className="tkf-ok" role="status">
+            <strong>{cluster.name}</strong>: {String(cluster.die)} —{" "}
+            {String(cluster.hits)} of {String(cluster.clusters)} clusters land.{" "}
+            Full salvo {String(cluster.fullDamage)}, this hit{" "}
+            <strong>{String(cluster.damage)}</strong>.
+          </p>
+        )}
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-log">
+        <h2 id="tkf-log">Battle log</h2>
+        {(play.log ?? []).length === 0 ? (
+          <p className="tkf-hint">No shots or moves logged yet.</p>
+        ) : (
+          <ol className="tkf-log">
+            {(play.log ?? []).map((entry) => (
+              <li
+                key={entry.id}
+                className={
+                  entry.tone === undefined
+                    ? undefined
+                    : `tkf-log__entry tkf-log__entry--${entry.tone}`
+                }
+              >
+                <span className="tkf-hint">Turn {entry.turn}</span> {entry.text}
+              </li>
+            ))}
+          </ol>
+        )}
       </section>
     </div>
   );

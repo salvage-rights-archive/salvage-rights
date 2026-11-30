@@ -6,10 +6,11 @@ import type { Store } from "@salvage-rights/shared";
 import type { Pilot } from "../data/pilots";
 import type { Character } from "../data/rpg";
 import type { CampaignState } from "../rules/campaign";
+import type { InitiativeState } from "../rules/initiative";
 import type { Minefield } from "../rules/mines";
-import { playUnitFor, type PlayUnit } from "../data/counters";
+import { NO_CRITICALS, playUnitFor, type PlayUnit } from "../data/counters";
 import type { StarClassId, TerrainId } from "../data/terrain";
-import type { UnitDesign } from "../rules/types";
+import type { Side, UnitDesign } from "../rules/types";
 
 export const STORAGE_READ_FAILED =
   "This browser did not let us read your saved records.";
@@ -27,6 +28,15 @@ export interface SavedForce {
   readonly id: string;
   readonly name: string;
   readonly unitIds: readonly string[];
+  readonly budget?: number;
+  readonly sides?: Readonly<Record<string, Side>>;
+}
+
+export interface BattleLogEntry {
+  readonly id: string;
+  readonly turn: number;
+  readonly text: string;
+  readonly tone?: "good" | "bad" | "note";
 }
 
 export type PlayPhase = "command" | "movement" | "attack" | "end";
@@ -37,6 +47,13 @@ export interface PlayState {
   readonly terrainId: TerrainId;
   readonly starClass: StarClassId;
   readonly units: Readonly<Record<string, PlayUnit>>;
+  /** The scenario map and its rules; absent for a free-form table record. */
+  readonly scenarioId?: string;
+  readonly sides?: Readonly<Record<string, Side>>;
+  readonly initiative?: InitiativeState;
+  readonly activeUnitId?: string;
+  readonly objectivesDone?: Readonly<Record<string, boolean>>;
+  readonly log?: readonly BattleLogEntry[];
   /** Minefields laid on the table; absent in records saved before mines existed. */
   readonly minefields?: readonly Minefield[];
 }
@@ -47,6 +64,9 @@ export const DEFAULT_PLAY: PlayState = {
   terrainId: "countryside",
   starClass: "m",
   units: {},
+  sides: {},
+  objectivesDone: {},
+  log: [],
   minefields: [],
 };
 
@@ -71,6 +91,7 @@ export interface TkfStorage {
   saveCharacter(character: Character): Promise<void>;
   removeCharacter(id: string): Promise<void>;
   getCampaign(characterId: string): Promise<CampaignState | undefined>;
+  listCampaigns(): Promise<CampaignState[]>;
   saveCampaign(state: CampaignState): Promise<void>;
   removeCampaign(characterId: string): Promise<void>;
 }
@@ -191,6 +212,24 @@ export async function openTkfStorage(): Promise<TkfStorage> {
         return undefined;
       }
     },
+    async listCampaigns() {
+      const keys = (await store.keys()).filter((key) =>
+        key.startsWith(CAMPAIGN_PREFIX),
+      );
+      const campaigns = await Promise.all(
+        keys.map(async (key) => {
+          try {
+            const value = await store.get<unknown>(key);
+            return isCampaignState(value) ? value : undefined;
+          } catch {
+            return undefined;
+          }
+        }),
+      );
+      return campaigns.filter(
+        (campaign): campaign is CampaignState => campaign !== undefined,
+      );
+    },
     saveCampaign: (state) =>
       store.set(`${CAMPAIGN_PREFIX}${state.characterId}`, state),
     removeCampaign: (characterId) =>
@@ -208,13 +247,34 @@ export const playFor = (
   for (const unit of units) {
     const fresh = playUnitFor(unit.design);
     const old = kept.units[unit.id];
-    // Records saved before unit nerve existed have no `morale`; a unit starts steady rather than undefined.
+    // Old records predate nerve, criticals and the battle map; fill every missing field without discarding what
+    // the table has already marked off.
     tracks[unit.id] =
-      old === undefined ? fresh : { ...fresh, ...old, morale: old.morale ?? "steady" };
+      old === undefined
+        ? fresh
+        : {
+            ...fresh,
+            ...old,
+            defence: { ...fresh.defence, ...old.defence },
+            counters: {
+              ...fresh.counters,
+              ...old.counters,
+              ammo: { ...fresh.counters.ammo, ...old.counters.ammo },
+            },
+            morale: old.morale ?? "steady",
+            criticals: old.criticals ?? NO_CRITICALS,
+            mpSpent: old.mpSpent ?? 0,
+            activated: old.activated ?? false,
+            moved: old.moved ?? false,
+            fired: old.fired ?? false,
+          };
   }
   return {
     ...kept,
     phase: kept.phase ?? "command",
+    sides: kept.sides ?? {},
+    objectivesDone: kept.objectivesDone ?? {},
+    log: kept.log ?? [],
     minefields: kept.minefields ?? [],
     units: tracks,
   };

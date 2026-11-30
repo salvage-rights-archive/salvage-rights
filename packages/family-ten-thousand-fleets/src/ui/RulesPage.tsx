@@ -5,6 +5,7 @@ import { GROUND_BANDS, SPACE_BANDS } from "../rules/ranges";
 import { arcLabel, GROUND_ARCS, SPACE_ARCS } from "../rules/arcs";
 import { terrainFor } from "../data/terrain";
 import { FORMATION_SIZE } from "../data/formations";
+import { SCENARIOS } from "../data/scenarios";
 import { PILOT_RACES, PSYCHIC_POWERS } from "../data/pilots";
 import { THREATS } from "../rules/threats";
 import {
@@ -12,6 +13,7 @@ import {
   indirectWeapons,
   isArtillery,
 } from "../rules/support";
+import { CRITICAL_EFFECT } from "../rules/critical";
 import { hitsToOpen } from "../rules/calibration";
 import {
   CLUSTER_COLUMNS,
@@ -105,6 +107,62 @@ export default function RulesPage() {
         </p>
       </section>
 
+      <section className="tkf-section" aria-labelledby="tkf-battle">
+        <h2 id="tkf-battle">Battle sequence</h2>
+        <ol className="tkf-list">
+          <li>
+            <strong>Scenario.</strong> Choose a map, deployment zones, objectives
+            and a turn limit. The four starters below are ready to play.
+          </li>
+          <li>
+            <strong>Initiative.</strong> Each side rolls 2D6 and adds its best
+            quality (green −1, regular 0, veteran +1, elite +2). The higher total
+            acts first; a tie keeps the side that already had it. Pass the
+            initiative when that side has finished its activations.
+          </li>
+          <li>
+            <strong>Movement.</strong> A ground unit gets one MP per 18 km/h,
+            rounded up, with a floor of one; a spacecraft spends thrust. Entering
+            a hex costs the terrain&apos;s MP. A unit may move and fire before it is
+            marked done, and every unit resets at the start of a new turn.
+          </li>
+          <li>
+            <strong>Attack.</strong> Choose a target and facing, pay ammunition or
+            battery, roll the check, then compare WR with DR. The console applies
+            the damage, critical, suppression check and cluster result.
+          </li>
+          <li>
+            <strong>End.</strong> Mark the counters, check the objectives, and
+            hand the turn over. The scenario&apos;s turn limit is the clock.
+          </li>
+        </ol>
+        <table className="tkf-table">
+          <caption>Starter scenarios</caption>
+          <thead>
+            <tr>
+              <th scope="col">Scenario</th>
+              <th scope="col">Map</th>
+              <th scope="col">Turns</th>
+              <th scope="col">Budget</th>
+              <th scope="col">Teaches</th>
+            </tr>
+          </thead>
+          <tbody>
+            {SCENARIOS.map((scenario) => (
+              <tr key={scenario.id}>
+                <th scope="row">{scenario.name}</th>
+                <td>
+                  {scenario.mapColumns}×{scenario.mapRows} · {scenario.hexKm} km
+                </td>
+                <td>{scenario.turnLimit}</td>
+                <td>{scenario.budget}</td>
+                <td>{scenario.blurb}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+
       <section className="tkf-section" aria-labelledby="tkf-to-hit">
         <h2 id="tkf-to-hit">To-hit chart</h2>
         <p>
@@ -181,11 +239,11 @@ export default function RulesPage() {
           <tbody>
             <tr>
               <th scope="row">2–3</th>
-              <td>Weapon</td>
+              <td>Weapon destroyed</td>
             </tr>
             <tr>
               <th scope="row">4–5</th>
-              <td>Mobility</td>
+              <td>Mobility hit</td>
             </tr>
             <tr>
               <th scope="row">6–7</th>
@@ -205,6 +263,16 @@ export default function RulesPage() {
             </tr>
           </tbody>
         </table>
+        <ul className="tkf-list">
+          {Object.entries(CRITICAL_EFFECT).map(([effect, text]) => (
+            <li key={effect}>
+              <strong>
+                {effect.charAt(0).toUpperCase() + effect.slice(1)}
+              </strong>{" "}
+              — {text}
+            </li>
+          ))}
+        </ul>
         <table className="tkf-table">
           <caption>Hits to open a facing (DR − WR)</caption>
           <thead>

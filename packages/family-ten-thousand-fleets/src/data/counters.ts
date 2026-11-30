@@ -4,6 +4,8 @@
 // game read the same numbers.
 import { weaponById } from "../rules/catalog";
 import { arcsFor } from "../rules/arcs";
+import type { CriticalEffect } from "../rules/combat";
+import type { Hex } from "../rules/hex";
 import type { MoraleState } from "../rules/morale";
 import type { Arc, Defence, UnitDesign } from "../rules/types";
 
@@ -65,17 +67,44 @@ export const initialDefence = (design: UnitDesign): Record<string, Defence> => {
   return defence;
 };
 
+/** The lasting consequences of penetrating hits. A critical stays on the record until the game ends. */
+export interface CriticalState {
+  readonly effects: readonly CriticalEffect[];
+  /** Mounts disabled by weapon criticals, by weapon id. */
+  readonly disabledWeapons: Readonly<Record<string, number>>;
+  readonly destroyed: boolean;
+}
+
+export const NO_CRITICALS: CriticalState = {
+  effects: [],
+  disabledWeapons: {},
+  destroyed: false,
+};
+
 /** A fresh play record: full armour, full battery, full ammunition, and the design's own arcs. */
 export interface PlayUnit {
   readonly defence: Readonly<Record<string, Defence>>;
   readonly counters: UnitCounters;
   readonly morale: MoraleState;
+  readonly criticals: CriticalState;
+  /** Where the unit stands on a scenario map. A table without a map leaves it absent. */
+  readonly position?: Hex;
+  readonly facing?: Arc;
+  readonly mpSpent?: number;
+  readonly activated?: boolean;
+  readonly moved?: boolean;
+  readonly fired?: boolean;
 }
 
 export const playUnitFor = (design: UnitDesign): PlayUnit => ({
   defence: initialDefence(design),
   counters: initialCounters(design),
   morale: "steady",
+  criticals: NO_CRITICALS,
+  mpSpent: 0,
+  activated: false,
+  moved: false,
+  fired: false,
 });
 
 export const withMorale = (
@@ -90,4 +119,24 @@ export const withArcDefence = (
 ): PlayUnit => ({
   ...unit,
   defence: { ...unit.defence, [arc]: defence },
+});
+
+export const withCounters = (
+  unit: PlayUnit,
+  counters: UnitCounters,
+): PlayUnit => ({ ...unit, counters });
+
+export const withCriticalState = (
+  unit: PlayUnit,
+  criticals: CriticalState,
+): PlayUnit => ({ ...unit, criticals });
+
+export const withPosition = (unit: PlayUnit, position: Hex): PlayUnit => ({
+  ...unit,
+  position,
+});
+
+export const withFacing = (unit: PlayUnit, facing: Arc): PlayUnit => ({
+  ...unit,
+  facing,
 });

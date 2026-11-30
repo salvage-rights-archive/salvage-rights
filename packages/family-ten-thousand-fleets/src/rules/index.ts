@@ -8,4 +8,8 @@ export * from "./data";
 export * from "./threats";
 export * from "./support";
 export * from "./mines";
+export * from "./hex";
+export * from "./movement";
+export * from "./initiative";
+export * from "./critical";
 export * from "./personal";

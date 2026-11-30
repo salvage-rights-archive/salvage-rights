@@ -15,8 +15,12 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
   construction, Requisition points, eight worked units, six-arc space records, and the armour-stress calibration.
 - The Tacticalis app layer is a working skeleton: `home`, `rules`, `builder`, `force`, `sheet`, `play` and `print`
   under `/ten-thousand-fleets/tacticalis/`. The game is `ready: true`, so the family tile opens its home page.
-- The builder shows findings live and saves an illegal design; the force forms units in fours (squads and flights);
-  the record sheet puts equipment above the paper doll and prints; the tracker marks armour, battery and ammunition.
+- The builder shows findings live and saves an illegal design; the force forms units in fours (squads and flights)
+  with a Blue/Red split and an optional Requisition budget; the record sheet puts equipment above the paper doll and
+  prints.
+- The Play page is a working battle aid: four starter scenarios, initiative, a hex board with terrain costs, an MP and
+  facing tracker, an attack console (range, cover, clusters, traits), persistent critical effects, objectives, mines
+  and a battle log. The device store has export/import, and the family home has backup and delete.
 - Pilots are records with base Gunnery/Piloting, the four academy peoples (Human, Torean, Alu'kan, LeShaii),
   mutually exclusive psychics and cybernetics, and an optional RPG layer that sits on top. The names are canon;
   the class lists, powers and cybernetics are the table's reading until David confirms them.
@@ -28,8 +32,8 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 - Terrain data for nine ground and six space types, plus star classes that default to a red dwarf (most suns are not
   yellow). The plan is `docs/ten-thousand-fleets/04-terrain-and-maps.md`.
 - The placeholder key art now sits on the Tacticalis home page; the old crest is kept in the package.
-- Latest work: the Tacticalis skeleton, the Roleplay subtile, support weapons, faction threats and the
-  manufacturers reference are committed on `main`.
+- Latest work: the Tacticalis battle loop, starter scenarios, initiative/movement, critical states, weapon traits,
+  force sides, backup/import and the mines feature are committed on `main`.
 - `npm run check` passes: typecheck, lint, the whole test suite, edition gates, and both builds.
 
 ## License guardrails
@@ -46,8 +50,9 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 
 ## Next task
 
-1. Decide the map scale (100 m or 1 km hex) and draw the first tile set from `04-terrain-and-maps.md`.
-2. Fill the table procedures still missing: initiative, movement/terrain costs, scenario objectives, boarding.
+1. Playtest the four starter scenarios and tune Requisition, DR stress and the turn limits from actual games.
+2. Add boarding, three-dimensional space movement and a proper line-of-sight/arc step; the current board leaves
+   facing to the table, as the printed rules do.
 3. Grow the pilot layer when David answers: real race names and class lists, the setting's psychic powers, and
    whether the RPG integration is wanted in full.
 4. Keep the data tables the single source of numbers; every rule fix should be one edited table, not a rework.

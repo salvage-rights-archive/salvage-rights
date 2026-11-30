@@ -47,6 +47,14 @@ export interface AttackResult {
   readonly hit: boolean;
   readonly penetrated: boolean;
   readonly damage: number;
+  /** The weapon's rating after situational traits such as anti-personnel or anti-air. */
+  readonly effectiveRating?: number;
+  /** A suppression hit forces a morale check at 8 + this value, even if it did not penetrate. */
+  readonly suppression?: number;
+  /** Battery charge the target loses on a hit from an ion weapon. */
+  readonly ionDrain?: number;
+  /** An area weapon hits every stand or unit in the target hex. */
+  readonly area?: boolean;
   readonly defenceBefore: Defence;
   readonly defenceAfter: Defence;
   readonly destroyed: boolean;
@@ -101,6 +109,14 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
     input.targetMovement,
     input.cover,
   );
+  const traits = weapon.traits ?? [];
+  const effectiveRating =
+    weapon.rating +
+    (traits.includes("anti-personnel") && input.target.class === "infantry" ? 1 : 0) +
+    (traits.includes("anti-air") && input.target.class === "air" ? 1 : 0);
+  const suppression = traits.includes("suppression") ? weapon.damage : undefined;
+  const ionDrain = traits.includes("ion") ? 1 : undefined;
+  const area = traits.includes("area") || undefined;
 
   if (!inRange(weapon, input.distanceKm, input.environment)) {
     return {
@@ -112,6 +128,10 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
       hit: false,
       penetrated: false,
       damage: 0,
+      effectiveRating,
+      ...(suppression === undefined ? {} : { suppression }),
+      ...(ionDrain === undefined ? {} : { ionDrain }),
+      ...(area === undefined ? {} : { area }),
       defenceBefore,
       defenceAfter: defenceBefore,
       destroyed: false,
@@ -129,6 +149,10 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
       hit: false,
       penetrated: false,
       damage: 0,
+      effectiveRating,
+      ...(suppression === undefined ? {} : { suppression }),
+      ...(ionDrain === undefined ? {} : { ionDrain }),
+      ...(area === undefined ? {} : { area }),
       defenceBefore,
       defenceAfter: defenceBefore,
       destroyed: false,
@@ -136,7 +160,7 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
   }
 
   // A weapon whose rating reaches the facing's rating gets through; otherwise the hit only stresses the armour.
-  if (weapon.rating < defenceBefore.rating) {
+  if (effectiveRating < defenceBefore.rating) {
     const defenceAfter: Defence = {
       rating: Math.max(0, defenceBefore.rating - 1),
       integrity: defenceBefore.integrity,
@@ -150,6 +174,10 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
       hit: true,
       penetrated: false,
       damage: 0,
+      effectiveRating,
+      ...(suppression === undefined ? {} : { suppression }),
+      ...(ionDrain === undefined ? {} : { ionDrain }),
+      ...(area === undefined ? {} : { area }),
       defenceBefore,
       defenceAfter,
       destroyed: false,
@@ -176,6 +204,10 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
     hit: true,
     penetrated: true,
     damage,
+    effectiveRating,
+    ...(suppression === undefined ? {} : { suppression }),
+    ...(ionDrain === undefined ? {} : { ionDrain }),
+    ...(area === undefined ? {} : { area }),
     defenceBefore,
     defenceAfter: {
       rating: defenceBefore.rating,
