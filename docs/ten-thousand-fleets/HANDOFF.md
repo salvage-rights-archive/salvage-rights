@@ -30,6 +30,9 @@ Built:
   group go.
 - The videogame plan (`15-videogame-plan.md`): a separate simulation app with a first-person cockpit and an
   optional over-the-shoulder camera, sharing a headless rules core with this app.
+- To-hit and cluster charts (`rules/hit-charts.ts`, `rules/cluster.ts`): the 2D6 target number for every band
+  and Gunnery, and a real cluster chart for six missile systems. The resolver rolls clusters after a
+  penetrating missile hit; the rules page, Play page, builder and sheet print the same generated numbers.
 
 Not built:
 

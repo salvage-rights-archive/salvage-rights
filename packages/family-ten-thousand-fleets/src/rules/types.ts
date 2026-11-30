@@ -45,7 +45,10 @@ export interface Weapon {
   readonly domain: GearDomain;
   readonly name: string;
   readonly rating: number;
+  /** Damage from a full salvo. A cluster weapon splits it across the groups that land. */
   readonly damage: number;
+  /** Missile salvo split into this many cluster groups; a penetrating hit rolls the cluster chart. */
+  readonly cluster?: number;
   readonly mass: number;
   /** Effective range in kilometres, by environment. A weapon with no entry cannot fire there. */
   readonly rangeKm: Partial<Record<Environment, number>>;

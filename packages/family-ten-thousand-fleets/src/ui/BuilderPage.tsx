@@ -426,8 +426,11 @@ export default function BuilderPage() {
                     <span className="tkf-equipment__name">
                       <strong>{weapon.name}</strong>
                       <span className="tkf-hint">
-                        WR {String(weapon.rating)} · DMG {String(weapon.damage)} ·{" "}
-                        {String(weapon.mass)} t
+                        WR {String(weapon.rating)} · DMG {String(weapon.damage)}
+                        {weapon.cluster === undefined
+                          ? ""
+                          : ` · ${String(weapon.cluster)} clusters`}{" "}
+                        · {String(weapon.mass)} t
                         {weapon.battery === undefined
                           ? ""
                           : ` · battery ${String(weapon.battery)}`}

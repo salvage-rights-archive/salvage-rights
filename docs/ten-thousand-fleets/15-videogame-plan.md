@@ -97,6 +97,8 @@ options. First-person 'Mech games are a motion-sickness risk and the settings ar
 | Tabletop rule | In the game |
 | --- | --- |
 | Weapon rating vs facing DR | A hit that does not reach the facing's DR stresses it by one; a penetrating hit takes integrity and can crit |
+| To-hit chart | The same band × Gunnery target numbers drive the reticle's hit chance and the shot resolution |
+| Cluster hits | A missile hit rolls the cluster chart; the warheads that land are separate impacts and separate damage |
 | Range bands in km | Sensor range and weapon range in metres on the map; band modifier applied at the actual distance |
 | Heat and battery | Heat builds per weapon and movement; battery banks drain per shot; both on the MFD |
 | Ammunition | Bins from `data/counters.ts`; one tonne per mount |
@@ -105,6 +107,15 @@ options. First-person 'Mech games are a motion-sickness risk and the settings ar
 | Morale | An enemy unit that breaks withdraws or surrenders; the player's lance can break too |
 | Terrain | Cover, movement cost, line of sight, star lighting at night |
 | Construction | The same mass budget and validation; imported units keep their tonnage and points |
+
+### Missiles in the simulation
+
+A missile lock shows the salvo's full damage, not a guaranteed number. On a hit the game rolls the same
+cluster chart as the table: some warheads land, some miss, and the HUD reports "4 of 6 clusters" before the
+damage number. The flight is rendered as visible sub-munitions so the player can see why a salvo underperformed;
+the impacts are grouped by cluster, with the first cluster's sparks and the last cluster's smoke. Third person
+shows the pattern around the target; first person shows the cockpit's cluster readout and the damage report.
+The videogame must not roll its own separate damage: it calls the shared `rollCluster` and `toHitNumber`.
 
 Real-time or phased is a design choice for the prototype, not a rule change. A phased mode (command,
 movement, attack, end) is closer to the tabletop and easier to make legible; a real-time mode with pause is

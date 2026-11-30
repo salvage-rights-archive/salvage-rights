@@ -165,6 +165,19 @@ first thing that can crack a heavy from the front — and that is why it is off-
 6. **Battery budget.** A scenario gives each side a number of off-table barrages, called at the start of a turn and
    landing at the end of it. That is the whole counter-battery rule for now.
 
+### 7.4 To-hit and cluster charts
+
+`src/rules/hit-charts.ts` prints the 2D6 target number for every band and Gunnery from 1 to 6; the numbers come from
+`8 + band + movement + cover − Gunnery`, clamped to 2–12. `src/rules/cluster.ts` holds the missile chart, and the
+weapons that use it carry `cluster`: short-range missiles 2, long-range 3, man-portable 2, capital 3, Bladestorm 3,
+rocket artillery 4.
+
+A penetrating missile hit rolls 2D6: 2–3 lands a third of the clusters (at least one), 4–5 half, 6–8 two-thirds,
+9–10 five-sixths, 11–12 all. The listed damage is the full salvo, split across the clusters that land and rounded
+up; a hit always does at least one point. Stress hits do not roll clusters, and a critical is rolled once per attack
+from the cluster damage. Barrages keep their full listed damage against every unit in the hex. The rules page and
+RULES.md §3c print the same generated tables.
+
 ## 8. Inventory to catalogue: what this pass wired in
 
 | Item | Before | Now |

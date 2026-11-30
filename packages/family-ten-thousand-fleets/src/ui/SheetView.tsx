@@ -54,6 +54,7 @@ export function SheetView({
                 <th scope="col">No.</th>
                 <th scope="col">WR</th>
                 <th scope="col">DMG</th>
+                <th scope="col">Clusters</th>
                 <th scope="col">Ground band</th>
                 <th scope="col">Space band</th>
                 <th scope="col">Battery</th>
@@ -72,6 +73,11 @@ export function SheetView({
                     </td>
                     <td>
                       {weapon === undefined ? "—" : String(weapon.damage)}
+                    </td>
+                    <td>
+                      {weapon?.cluster === undefined
+                        ? "—"
+                        : String(weapon.cluster)}
                     </td>
                     <td>{bandName(mounted.weaponId, "ground")}</td>
                     <td>{bandName(mounted.weaponId, "space")}</td>

@@ -116,6 +116,49 @@ the group down +2, a bad turn +1. A success steadies a shaken unit; a failure by
 attacks, may not advance); a failure by 3 or more breaks it, and it quits the field for the rest of the game.
 The Na'xir and the Singularity's remote frames never check, and neither does a rooted colony.
 
+## 3c. To-hit and cluster charts
+
+The to-hit chart is the target number for 2D6, from 8 + band + movement + cover − Gunnery, clamped to 2–12.
+Ground and space use the same modifiers; only the distances differ (see §2).
+
+| Band | Mod | Gunnery 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| knife | +0 | 7 | 6 | 5 | 4 | 3 | 2 |
+| close | +1 | 8 | 7 | 6 | 5 | 4 | 3 |
+| short | +2 | 9 | 8 | 7 | 6 | 5 | 4 |
+| medium | +3 | 10 | 9 | 8 | 7 | 6 | 5 |
+| long | +4 | 11 | 10 | 9 | 8 | 7 | 6 |
+| extreme | +6 | 12 | 12 | 11 | 10 | 9 | 8 |
+| strategic | +8 | 12 | 12 | 12 | 12 | 11 | 10 |
+
+Movement and cover are added before the clamp. A natural 2 fails and a natural 12 hits whatever the number.
+
+**Cluster hits.** A missile salvo is several warheads. After a penetrating hit, roll 2D6 and read how many
+cluster groups land; the weapon's listed damage is the full salvo, split across them, rounded up, and a hit
+does at least one point. A hit that only stresses the armour does not roll clusters. One critical is rolled
+per attack, from the damage the clusters did.
+
+| 2D6 | 2 clusters | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- |
+| 2–3 | 1 | 1 | 2 | 2 | 2 |
+| 4–5 | 1 | 2 | 2 | 3 | 3 |
+| 6–8 | 2 | 2 | 3 | 4 | 4 |
+| 9–10 | 2 | 3 | 4 | 5 | 5 |
+| 11–12 | 2 | 3 | 4 | 5 | 6 |
+
+| Weapon | Full salvo | Clusters | One cluster |
+| --- | --- | --- | --- |
+| Short-Range Missiles | 2 | 2 | 1 |
+| Long-Range Missiles | 3 | 3 | 1 |
+| Man-Portable Missile | 2 | 2 | 1 |
+| Capital Missile | 6 | 3 | 2 |
+| Bladestorm Missile | 6 | 3 | 2 |
+| Rocket Artillery | 4 | 4 | 1 |
+
+Rocket artillery and other barrages deliver their listed damage to every unit in the hex; the cluster chart is
+for direct fire. The code is `src/rules/cluster.ts` and `src/rules/hit-charts.ts`, so the rules page and the
+resolver read the same tables.
+
 ## 4. Construction
 
 A unit is a mass budget in tonnes. The parts may use less; they may never use more.

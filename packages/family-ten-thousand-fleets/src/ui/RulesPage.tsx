@@ -14,6 +14,16 @@ import {
 } from "../rules/support";
 import { hitsToOpen } from "../rules/calibration";
 import {
+  CLUSTER_COLUMNS,
+  CLUSTER_TABLE,
+  isClusterWeapon,
+} from "../rules/cluster";
+import {
+  GUNNERY_LEVELS,
+  HIT_MODIFIERS,
+  TO_HIT_TABLE,
+} from "../rules/hit-charts";
+import {
   MORALE_EFFECT,
   MORALE_LABEL,
   QUALITY_MORALE,
@@ -26,6 +36,8 @@ import type { Quality } from "../rules/types";
 
 const signed = (value: number): string =>
   value > 0 ? `+${String(value)}` : String(value);
+
+const CLUSTER_WEAPONS = WEAPONS.filter(isClusterWeapon);
 
 const STRESS_WEAPONS = [
   "light-laser",
@@ -91,6 +103,50 @@ export default function RulesPage() {
           kept between 2 and 12. A natural 2 always fails; a natural 12 always
           hits. Gunnery runs 1 (green) to 6 (elite); the default pilot is 4.
         </p>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-to-hit">
+        <h2 id="tkf-to-hit">To-hit chart</h2>
+        <p>
+          Read the number 2D6 must reach for the band and the pilot&apos;s
+          Gunnery. Movement and cover are added to the band&apos;s modifier
+          before the number is clamped between 2 and 12; the range table below
+          says how far each band reaches on the ground and in space.
+        </p>
+        <div className="tkf-tablewrap">
+          <table className="tkf-table">
+            <caption>Target number to hit (2D6)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Band</th>
+                <th scope="col">Modifier</th>
+                {GUNNERY_LEVELS.map((gunnery) => (
+                  <th scope="col" key={gunnery}>
+                    Gunnery {String(gunnery)}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {TO_HIT_TABLE.map((row) => (
+                <tr key={row.band}>
+                  <th scope="row">{row.band}</th>
+                  <td>+{String(row.modifier)}</td>
+                  {row.targets.map((target, index) => (
+                    <td key={GUNNERY_LEVELS[index]}>{String(target)}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <ul className="tkf-list">
+          {HIT_MODIFIERS.map((modifier) => (
+            <li key={modifier.id}>
+              <strong>{modifier.name}</strong> — {modifier.value}
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="tkf-section" aria-labelledby="tkf-range">
@@ -185,6 +241,72 @@ export default function RulesPage() {
           A stripping hit lowers the facing by one. Equal or higher ratings open
           it at once, so this table is the playtest dial: raise DR to slow the
           fight down, lower it to speed it up.
+        </p>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-cluster">
+        <h2 id="tkf-cluster">Cluster hits</h2>
+        <p>
+          A missile salvo is several warheads, not one lump. After a
+          penetrating hit, roll 2D6 on the cluster chart: the result says how
+          many of the salvo&apos;s cluster groups land. Damage is the
+          weapon&apos;s listed full-salvo damage split across the groups that
+          land, rounded up, and a hit always does at least one point. A hit that
+          only stresses the armour does not roll clusters.
+        </p>
+        <div className="tkf-tablewrap">
+          <table className="tkf-table">
+            <caption>Clusters that land (2D6)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Roll</th>
+                {CLUSTER_COLUMNS.map((size) => (
+                  <th scope="col" key={size}>
+                    {String(size)} clusters
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {CLUSTER_TABLE.map((row) => (
+                <tr key={row.roll}>
+                  <th scope="row">{row.roll}</th>
+                  {row.hits.map((hits, index) => (
+                    <td key={CLUSTER_COLUMNS[index]}>{String(hits)}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <table className="tkf-table">
+          <caption>Cluster weapons</caption>
+          <thead>
+            <tr>
+              <th scope="col">Weapon</th>
+              <th scope="col">Full-salvo damage</th>
+              <th scope="col">Clusters</th>
+              <th scope="col">One cluster</th>
+            </tr>
+          </thead>
+          <tbody>
+            {CLUSTER_WEAPONS.map((weapon) => (
+              <tr key={weapon.id}>
+                <th scope="row">{weapon.name}</th>
+                <td>{String(weapon.damage)}</td>
+                <td>{String(weapon.cluster)}</td>
+                <td>
+                  {String(Math.max(1, Math.ceil(weapon.damage / weapon.cluster)))}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p className="tkf-hint">
+          Rocket artillery and other barrages deliver their listed damage to
+          every unit in the hex; the cluster chart is for direct fire, where a
+          salvo can be seen to land or miss. A critical is rolled once per
+          attack, from the damage the clusters actually did.
         </p>
       </section>
 
