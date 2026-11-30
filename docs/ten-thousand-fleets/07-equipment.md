@@ -160,8 +160,10 @@ first thing that can crack a heavy from the front — and that is why it is off-
    failure it scatters 1D6 hexes on a 1D6 compass sector and hits nothing.
 4. **Area and suppression.** An area weapon hits every stand in the hex. A suppression weapon forces a morale check
    at 8 + its damage, whether or not the hit penetrated.
-5. **Ion and mines.** An ion hit drains one battery charge from the target; a mine weapon may be laid as a hex marker
-   instead of fired.
+5. **Ion and mines.** An ion hit drains one battery charge from the target. A mine weapon is laid as a hex marker
+   with a strength instead of fired. Entering the hex triggers one mine automatically, with no attack roll: compare
+   its WR with the facing's DR, strip one DR if lower, or apply damage and roll a critical if equal or higher. One
+   mine is consumed and the field is revealed. Resolve each unit in an area hex separately.
 6. **Battery budget.** A scenario gives each side a number of off-table barrages, called at the start of a turn and
    landing at the end of it. That is the whole counter-battery rule for now.
 
@@ -178,13 +180,30 @@ up; a hit always does at least one point. Stress hits do not roll clusters, and 
 from the cluster damage. Barrages keep their full listed damage against every unit in the hex. The rules page and
 RULES.md §3c print the same generated tables.
 
+### 7.5 Mines
+
+The story names Crow's Foot rockets in chapters 83–84: a mech missile that breaks into dozens of mines. That remains
+`crow-foot-rockets`, the mech-scale ground mine delivered by missile. Two further mines close the domain gap between
+infantry and naval play. Both are **proposal**, and the layout procedure is in `src/rules/mines.ts`.
+
+| Id | Name | Domain / terrain | WR | Damage | Mass | Per tonne | Traits | Why |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `ground-mine` | Ground Mine | infantry / ground | 4 | 2 | 0.02 t | 50 | `mine`, `area`, `anti-personnel` | A 20 kg anti-personnel mine; strips a mech's DR, kills stands |
+| `space-mine` | Space Mine | naval / space | 15 | 6 | 2 t | 5 | `mine`, `area`, `capital` | A capital mine that can open a warship's fore arc |
+| `crow-foot-rockets` | Crow's Foot Rockets | mech / ground | 4 | 1 | 0.5 t | 10 | `missile`, `mine` | The story's missile-delivered scatter mine |
+
+Ground mines serve infantry and ground maps; space mines serve naval units and space maps. Crow's Foot rockets stay the
+mech/vehicle option. A minefield is a hex marker with a strength; one mine is consumed per triggering unit, and a field
+at zero is spent. The separate low-gravity wall mines in chapter 84 are a story set-piece and remain unstatted.
+
 ## 8. Inventory to catalogue: what this pass wired in
 
 | Item | Before | Now |
 | --- | --- | --- |
 | CO-4 laser rifle (12 km, ch. 129) | fluff | `co-4-laser-rifle` |
 | War club (ch. 128) | fluff | `war-club` |
-| Crow's Foot rockets (ch. 84) | mentioned | `crow-foot-rockets` |
+| Crow's Foot rockets (ch. 83–84) | mentioned | `crow-foot-rockets` |
+| Ground and space mines (this pass) | trait only, no rule | `ground-mine`, `space-mine`, plus `layMinefield` / `triggerMinefield` |
 | Bladestorm MIRV, Heavy Ion Rifle, DF-4 Erinyes | workbook only | `bladestorm-missile`, `heavy-ion-rifle`, threat `singularity-erinyes` |
 | RSiNC ceramic plate (ch. 61, 85) | fluff | armour type `rsinc` |
 | 127 mm Broadleaf artillery (workbook) | gap | `field-gun-127mm` |

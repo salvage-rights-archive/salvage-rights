@@ -237,6 +237,18 @@ export const WEAPONS: readonly Weapon[] = [
     rangeKm: { space: 1000 },
     traits: ["anti-missile", "ballistic"],
   },
+  {
+    id: "space-mine",
+    domain: "naval",
+    name: "Space Mine",
+    rating: 15,
+    damage: 6,
+    mass: 2,
+    // Laid as a hex marker in space; it never fires as a direct weapon.
+    rangeKm: {},
+    ammoPerTon: 5,
+    traits: ["mine", "area", "capital"],
+  },
 
   // Infantry support weapons. The story shows assault rifles, portable rocket launchers, an infantry-sized laser
   // and a flechette pistol (ch. 55, 24083, 29572); the machine gun, marksman rifle, shotgun and mortars are
@@ -308,6 +320,18 @@ export const WEAPONS: readonly Weapon[] = [
     minRangeKm: 0.1,
     ammoPerTon: 8,
     traits: ["missile"],
+  },
+  {
+    id: "ground-mine",
+    domain: "infantry",
+    name: "Ground Mine",
+    rating: 4,
+    damage: 2,
+    mass: 0.02,
+    // A mine is laid, not fired: the empty range table keeps it out of direct-fire selection.
+    rangeKm: {},
+    ammoPerTon: 50,
+    traits: ["mine", "area", "anti-personnel"],
   },
 
   // Mortars and artillery. The 127 mm is the Culverin's Broadleaf gun (workbook); the 60/81/120 mm and 155 mm are

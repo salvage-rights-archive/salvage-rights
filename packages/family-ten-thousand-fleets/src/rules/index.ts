@@ -7,4 +7,5 @@ export * from "./construction";
 export * from "./data";
 export * from "./threats";
 export * from "./support";
+export * from "./mines";
 export * from "./personal";

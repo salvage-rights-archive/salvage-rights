@@ -88,8 +88,12 @@ Mortars and guns fire at a hex rather than a facing. The procedure is in `src/ru
    to its own facing. On a failure the barrage scatters 1D6 hexes on a 1D6 compass sector and hits nothing.
 4. **Area and suppression.** An area weapon hits every stand in the hex. A suppression weapon forces a morale check
    at 8 + its damage, whether or not the hit penetrated.
-5. **Ion and mines.** An ion hit drains one battery charge from the target. A mine weapon may be laid as a hex marker
-   instead of fired.
+5. **Ion and mines.** An ion hit drains one battery charge from the target. A mine weapon is never fired: it is laid
+   as a hex marker with a strength. When a unit enters the hex, one mine triggers automatically, with no attack roll.
+   Compare its WR with the facing's current DR exactly as in §3: lower strips one DR; equal or higher does the mine's
+   damage and rolls a critical if the damage is 2 or more. One mine is consumed and the field is revealed. Resolve
+   each stand or unit in an area-mine hex separately. Ground mines (`ground-mine`, and Crow's Foot rockets) are laid
+   on ground maps; space mines (`space-mine`) on space maps. A field at zero strength is spent.
 6. **Battery budget.** A scenario gives each side a number of off-table barrages, called at the start of a turn and
    landing at its end. That is the whole counter-battery rule for now.
 
@@ -238,10 +242,11 @@ Space uses the same check and the same WR/DR comparison. What changes:
 - `WEAPONS`, `ARMOUR_TYPES` — the starting catalogue.
 - `arcsFor`, `defenceOf`, `totalRating` — the three simplified facings or a warship's six arcs.
 - `hitsToOpen`, `hitsToDestroy`, `hitsToKill`, `stressTable` — armour-stress calibration for tuning.
+- `layMinefield`, `triggerMinefield`, `mineWeapons` — laid hex markers, automatic triggers and one-mine consumption.
 
 The app layer adds the table procedures around the maths: a builder, a force roster formed in fours, a
-record sheet with batteries and ammunition marked off, a play tracker for armour by arc, terrain cover and
-star lighting. Not yet in code: initiative, hex movement, scenario objectives, and boarding. The fields
+record sheet with batteries and ammunition marked off, a play tracker for armour by arc, minefields, terrain cover
+and star lighting. Not yet in code: initiative, hex movement, scenario objectives, and boarding. The fields
 for transport, fuel, batteries, and speed/thrust exist on the record so those procedures can be added
 without changing the data shape.
 

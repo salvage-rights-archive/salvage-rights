@@ -35,7 +35,8 @@ import {
   type MoraleState,
   type ReactionResult,
 } from "../rules/morale";
-import type { UnitDesign } from "../rules/types";
+import { layMinefield, mineWeapons, triggerMinefield } from "../rules/mines";
+import type { Arc, UnitDesign } from "../rules/types";
 import { playFor, type PlayPhase, type PlayState } from "./storage";
 import { sheetHref, tkfHref } from "./routes";
 import { useLibrary } from "./useLibrary";
@@ -44,6 +45,7 @@ const step = (value: number, delta: number): number =>
   Math.max(0, value + delta);
 
 const CLUSTER_WEAPONS = WEAPONS.filter(isClusterWeapon);
+const MINE_WEAPONS = mineWeapons();
 
 const PHASES: readonly { id: PlayPhase; name: string; hint: string }[] = [
   {
@@ -97,6 +99,16 @@ export default function PlayPage() {
   const [cluster, setCluster] = useState<
     (ClusterResult & { readonly name: string }) | undefined
   >();
+  const [mineWeaponId, setMineWeaponId] = useState(
+    MINE_WEAPONS[0]?.id ?? "",
+  );
+  const [mineSide, setMineSide] = useState("Blue");
+  const [mineHex, setMineHex] = useState("D4");
+  const [mineStrength, setMineStrength] = useState(6);
+  const [mineFieldId, setMineFieldId] = useState("");
+  const [mineTargetId, setMineTargetId] = useState("");
+  const [mineFacing, setMineFacing] = useState<Arc>("front");
+  const [mineStatus, setMineStatus] = useState("");
 
   const forceIds = force?.unitIds;
   const shown = useMemo(() => {
@@ -156,6 +168,15 @@ export default function PlayPage() {
   const phase = PHASES.find((entry) => entry.id === play.phase) ?? PHASES[0]!;
   const terrain = terrainById(play.terrainId);
   const star = starClassById(play.starClass);
+  const minefields = play.minefields ?? [];
+  const activeMinefield =
+    minefields.find((field) => field.id === mineFieldId) ?? minefields[0];
+  const mineTarget =
+    shown.find((unit) => unit.id === mineTargetId) ?? shown[0];
+  const mineArcs = mineTarget ? arcsFor(mineTarget.design) : [];
+  const activeFacing = mineArcs.includes(mineFacing)
+    ? mineFacing
+    : (mineArcs[0] ?? "front");
 
   const advancePhase = () => {
     const index = PHASES.findIndex((entry) => entry.id === play.phase);
@@ -211,6 +232,99 @@ export default function PlayPage() {
     );
     if (weapon === undefined) return;
     setCluster({ ...rollCluster(weapon), name: weapon.name });
+  };
+
+  const layMine = () => {
+    const field = layMinefield({
+      weaponId: mineWeaponId,
+      side: mineSide,
+      environment: terrain?.environment ?? "ground",
+      hex: mineHex,
+      strength: mineStrength,
+    });
+    if (field === undefined) {
+      setMineStatus(
+        "That mine is not a mine, belongs to the other environment, or the side, hex or strength is empty.",
+      );
+      return;
+    }
+    change({ ...play, minefields: [...minefields, field] });
+    setMineFieldId(field.id);
+    const weapon = weaponById(field.weaponId);
+    setMineStatus(
+      `${field.side} lays ${String(field.strength)} ${weapon?.name ?? field.weaponId}${field.strength === 1 ? "" : "s"} at ${field.hex}.`,
+    );
+  };
+
+  const revealMine = (id: string) => {
+    change({
+      ...play,
+      minefields: minefields.map((field) =>
+        field.id === id ? { ...field, revealed: true } : field,
+      ),
+    });
+    setMineFieldId(id);
+  };
+
+  const removeMine = (id: string) => {
+    change({
+      ...play,
+      minefields: minefields.filter((field) => field.id !== id),
+    });
+    if (activeMinefield?.id === id) setMineFieldId("");
+    setMineStatus("Minefield removed from the table.");
+  };
+
+  const triggerMine = () => {
+    if (activeMinefield === undefined || mineTarget === undefined) {
+      setMineStatus("Lay a field and choose a unit first.");
+      return;
+    }
+    const result = triggerMinefield({
+      minefield: activeMinefield,
+      target: mineTarget.design,
+      facing: activeFacing,
+    });
+    if (result === undefined) {
+      setMineStatus("That field is spent, or the unit has no defence on that facing.");
+      return;
+    }
+    const track =
+      play.units[mineTarget.id] ?? playUnitFor(mineTarget.design);
+    change({
+      ...play,
+      minefields: minefields.map((field) =>
+        field.id === result.minefield.id ? result.minefield : field,
+      ),
+      units: {
+        ...play.units,
+        [mineTarget.id]: withArcDefence(
+          track,
+          activeFacing,
+          result.defenceAfter,
+        ),
+      },
+    });
+    setMineFieldId(result.minefield.id);
+    const weapon = result.weapon.name;
+    const left = result.minefield.armed
+      ? `${String(result.minefield.strength)} mines left.`
+      : "The field is spent.";
+    if (!result.penetrated) {
+      setMineStatus(
+        `${weapon} at ${result.minefield.hex} strips one DR from ${mineTarget.design.name} (${arcLabel(activeFacing)}). ${left}`,
+      );
+      return;
+    }
+    if (result.destroyed) {
+      setMineStatus(
+        `${weapon} at ${result.minefield.hex} destroys ${mineTarget.design.name} (${arcLabel(activeFacing)}). ${left}`,
+      );
+      return;
+    }
+    setMineStatus(
+      `${weapon} at ${result.minefield.hex} penetrates ${mineTarget.design.name} (${arcLabel(activeFacing)}) for ${String(result.damage)} integrity${result.critical === undefined ? "" : ` and a ${result.critical} critical`}. ${left}`,
+    );
   };
 
   return (
@@ -500,6 +614,179 @@ export default function PlayPage() {
                 ? " — success."
                 : " — failure."}{" "}
             {roll.text}
+          </p>
+        )}
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-mines">
+        <h2 id="tkf-mines">Minefields</h2>
+        <p className="tkf-hint">
+          A mine is laid, not fired. Mark its hex; when a unit enters, one mine
+          goes off without an attack roll. Compare its WR with the facing&apos;s
+          DR exactly as a hit: lower WR strips one DR, equal or higher does the
+          damage. Resolve each unit in the hex separately, then reveal the
+          field. Ground mines serve infantry; space mines serve naval units.
+        </p>
+        <div className="tkf-grid">
+          <label className="tkf-field">
+            <span>Mine</span>
+            <select
+              value={mineWeaponId}
+              onChange={(event) => {
+                setMineWeaponId(event.target.value);
+              }}
+            >
+              {MINE_WEAPONS.map((weapon) => (
+                <option key={weapon.id} value={weapon.id}>
+                  {weapon.name} (
+                  {weapon.domain === "naval" ? "space" : "ground"})
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className="tkf-field tkf-field--narrow">
+            <span>Side</span>
+            <input
+              type="text"
+              value={mineSide}
+              onChange={(event) => {
+                setMineSide(event.target.value);
+              }}
+            />
+          </label>
+          <label className="tkf-field tkf-field--narrow">
+            <span>Hex</span>
+            <input
+              type="text"
+              value={mineHex}
+              onChange={(event) => {
+                setMineHex(event.target.value);
+              }}
+            />
+          </label>
+          <label className="tkf-field tkf-field--narrow">
+            <span>Mines</span>
+            <input
+              type="number"
+              min={1}
+              max={50}
+              value={mineStrength}
+              onChange={(event) => {
+                setMineStrength(Math.max(1, Number(event.target.value)));
+              }}
+            />
+          </label>
+        </div>
+        <div className="tkf-actions">
+          <button type="button" className="tkf-button" onClick={layMine}>
+            Lay minefield
+          </button>
+          <span className="tkf-hint">
+            Current terrain: {terrain?.name ?? "unknown"}. The mine must match
+            it.
+          </span>
+        </div>
+        {minefields.length > 0 ? (
+          <ul className="tkf-list">
+            {minefields.map((field) => {
+              const weapon = weaponById(field.weaponId);
+              return (
+                <li key={field.id}>
+                  <label>
+                    <input
+                      type="radio"
+                      name="tkf-active-minefield"
+                      checked={activeMinefield?.id === field.id}
+                      onChange={() => {
+                        setMineFieldId(field.id);
+                      }}
+                    />{" "}
+                    <strong>{field.side}</strong> {field.hex} —{" "}
+                    {weapon?.name ?? field.weaponId} ×
+                    {String(field.strength)} (
+                    {field.environment === "space" ? "space" : "ground"},{" "}
+                    {field.revealed ? "revealed" : "hidden"}
+                    {field.armed ? "" : ", spent"})
+                  </label>{" "}
+                  <button
+                    type="button"
+                    className="tkf-button tkf-button--quiet"
+                    disabled={field.revealed}
+                    onClick={() => {
+                      revealMine(field.id);
+                    }}
+                  >
+                    Reveal
+                  </button>{" "}
+                  <button
+                    type="button"
+                    className="tkf-button tkf-button--quiet"
+                    onClick={() => {
+                      removeMine(field.id);
+                    }}
+                  >
+                    Remove
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        ) : (
+          <p className="tkf-hint">No minefields are on the table.</p>
+        )}
+        {activeMinefield !== undefined && (
+          <>
+            <div className="tkf-grid">
+              <label className="tkf-field">
+                <span>Trigger against</span>
+                <select
+                  value={mineTarget?.id ?? ""}
+                  onChange={(event) => {
+                    setMineTargetId(event.target.value);
+                  }}
+                >
+                  {shown.map((unit) => (
+                    <option key={unit.id} value={unit.id}>
+                      {unit.design.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label className="tkf-field">
+                <span>Facing</span>
+                <select
+                  value={activeFacing}
+                  onChange={(event) => {
+                    setMineFacing(event.target.value as Arc);
+                  }}
+                >
+                  {mineArcs.map((arc) => (
+                    <option key={arc} value={arc}>
+                      {arcLabel(arc)}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            </div>
+            <div className="tkf-actions">
+              <button
+                type="button"
+                className="tkf-button"
+                onClick={triggerMine}
+              >
+                Trigger one mine
+              </button>
+              <span className="tkf-hint">
+                {activeMinefield.side} at {activeMinefield.hex}:{" "}
+                {String(activeMinefield.strength)} mines left. One is consumed
+                per triggering unit.
+              </span>
+            </div>
+          </>
+        )}
+        {mineStatus !== "" && (
+          <p className="tkf-ok" role="status">
+            {mineStatus}
           </p>
         )}
       </section>
