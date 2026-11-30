@@ -181,7 +181,7 @@ Stars Without Number one-line block, a Lancer role label. No rules text is copie
 
 ## 9. The codex
 
-`data/lore.ts` holds twenty-one entries in eight categories — polities, worlds, houses, honours,
+`data/lore.ts` holds thirty-three entries in eight categories — polities, worlds, houses, honours,
 institutions, customs and organisation, technology, ships — each with a summary, a note on how it plays at
 the table, its chapters, and a `canonical` flag for the entries that are the setting's own writing rather
 than our reading. It is the pick-list the arcs and the bestiary both draw on, and `/rpg/codex` prints it.

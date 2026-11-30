@@ -113,10 +113,10 @@ export const LORE: readonly LoreEntry[] = [
     title: "Shamballa",
     category: "world",
     summary:
-      "Named as a coming competition: a venue the story has promised and not yet shown.",
+      "The Singularity's seat: asteroid 2679 WLX, with its own compound and docking bays. The corporate polity governs from here.",
     inPlay:
-      "A natural next arc: a tournament, a truce, and every rival in one place.",
-    chapters: [19, 140],
+      "A raid or a parley: the one place in the setting where the Singularity's own ground can be walked.",
+    chapters: [19, 42, 59],
     canonical: true,
   },
   {
@@ -235,6 +235,132 @@ export const LORE: readonly LoreEntry[] = [
     inPlay:
       "Scenario scale: patrol 2–4, response platoon 12–16, academy action 150+.",
     chapters: [103],
+    canonical: true,
+  },
+  {
+    id: "singularity",
+    title: "The Singularity",
+    category: "polity",
+    summary:
+      "The corporate power across the border: three megacorporations governing from Shamballa, an asteroid they call the heart of their power. Its control-ship programme is Egeria.",
+    inPlay:
+      "The clean enemy: a corporate fleet with better machines and no senate to answer to.",
+    chapters: [19, 42, 59],
+    canonical: true,
+  },
+  {
+    id: "naxir-swarm",
+    title: "The Na'xir Swarm",
+    category: "polity",
+    summary:
+      "The invading hive fleets. Four systems were assaulted in the first wave, Tau Ceti among them, and every LeShaii world that had just joined the Imperium. Their hive ships are compared to Torean ark-ships in scale and purpose.",
+    inPlay:
+      "The military clock behind the election: refugees, convoy duty, and a front that moves while the Senate argues.",
+    chapters: [18, 54, 139],
+    canonical: true,
+  },
+  {
+    id: "member-peoples",
+    title: "The four member peoples",
+    category: "polity",
+    summary:
+      "Four peoples joined the Imperium: Human, Torean, Alu'kan and LeShaii. Each is described with a technological specialty and its own fleet contribution.",
+    inPlay:
+      "The pilot peoples in character creation; a mixed squad is the setting's normal, not an exception.",
+    chapters: [12, 45, 135],
+    canonical: true,
+  },
+  {
+    id: "terra",
+    title: "Terra and Auctoritas Station",
+    category: "world",
+    summary:
+      "The imperial core: Auctoritas Station above Terra holds the throne room, the palace net, the Great Window and the Xiao estate, with the naval yard and the court beside them.",
+    inPlay:
+      "Where a campaign ends up when it has the emperor's attention: a court scene, a hearing, or the defence of the yard.",
+    chapters: [18, 25, 64, 135, 140],
+    canonical: true,
+  },
+  {
+    id: "zurah",
+    title: "Zurah",
+    category: "world",
+    summary:
+      "Arc's home system and an outworld. Zurah V is his family's world and the silk trade, with Silk City and its spaceport; Zurah IV carries the floating cities, Sargasso City and Avataran Shahar among them.",
+    inPlay:
+      "Silk money, home leave and a world that floats: ground for a story that needs a break from Vidako's jungle.",
+    chapters: [1, 5, 10, 35, 87, 135],
+    canonical: true,
+  },
+  {
+    id: "mikaboshi",
+    title: "Mikaboshi",
+    category: "world",
+    summary:
+      "An outworld of the Ashitomi-Solaris cadet branch: Nightside City, its kimono houses, and the Kotetsu Sonics works.",
+    chapters: [3, 28, 90, 114, 136],
+    canonical: true,
+  },
+  {
+    id: "tau-ceti",
+    title: "Tau Ceti",
+    category: "world",
+    summary:
+      "An imperial world the Na'xir attacked, held by House Van Itter. Its defence is one of the war's named battles, and its heir, Carel, is at court.",
+    inPlay:
+      "A home world to defend or a ruin to recover: the war's cost on a map.",
+    chapters: [50, 54, 57, 140],
+    canonical: true,
+  },
+  {
+    id: "sabran-solaris",
+    title: "House Sabran-Solaris",
+    category: "house",
+    summary:
+      "The imperial house: Emperor Altair Janus Solaris, Empress Cordelia Anne Sabran-Solaris, Cassie (Cascada Vega Sabran-Solaris) and Prince Orion. The court is at Auctoritas, and the succession is the story's political clock.",
+    chapters: [135, 138, 140],
+    canonical: true,
+  },
+  {
+    id: "xiao",
+    title: "House Xiao",
+    category: "house",
+    summary:
+      "Cressida Xingxi Xiao-Solaris, Princess Imperial and rival for the throne, and the Xiao estate on Auctoritas. The house is the election's other pole.",
+    inPlay:
+      "A patron or an antagonist with a claim of her own; a character who serves the Xiaos is in the succession story.",
+    chapters: [13, 136],
+    canonical: true,
+  },
+  {
+    id: "montalban",
+    title: "House Montalban",
+    category: "house",
+    summary:
+      "Vidako's great house and the academy's host. The duchess is Nicé in ch. 140 and Nicté in ch. 33; Santiago Xavier is her son. The record keeps both spellings.",
+    chapters: [22, 33, 38, 135, 140],
+    canonical: true,
+  },
+  {
+    id: "black-raptor-fleet",
+    title: "The Black Raptor Fleet",
+    category: "institution",
+    summary:
+      "The fourth Torean ark-fleet: it refused the Imperium, kept its warp drives, and has not been seen for a hundred and forty-five years. Fleet intelligence would pay for its location.",
+    inPlay:
+      "A mystery fleet with no address: patron, ambush, or the campaign's long objective.",
+    chapters: [18, 45, 97],
+    canonical: true,
+  },
+  {
+    id: "imperial-election",
+    title: "The imperial election",
+    category: "custom",
+    summary:
+      "The Senate elects the emperor, and the throne stands empty by design between elections. Senators can be flipped and a war budget starved while the vote is counted.",
+    inPlay:
+      "The campaign's political clock: court a candidate, swing a senator, or keep the fleet out of it.",
+    chapters: [57, 64, 86, 136],
     canonical: true,
   },
 ];

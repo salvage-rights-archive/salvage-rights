@@ -26,6 +26,9 @@ describe("the codex", () => {
     expect(loreById("fjellner")?.summary).toContain("Kirske");
     expect(loreById("vidako")?.summary).toContain("Snarl");
     expect(loreById("black-queens-revenge")?.summary).toContain("15,000");
+    expect(loreById("shamballa")?.summary).toContain("Singularity");
+    expect(loreById("naxir-swarm")?.summary).toContain("Four systems");
+    expect(loreById("sabran-solaris")?.summary).toContain("Altair Janus Solaris");
   });
 
   it("filters by category without dropping the rest", () => {
