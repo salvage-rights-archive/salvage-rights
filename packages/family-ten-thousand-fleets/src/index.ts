@@ -1,5 +1,5 @@
 import type { FamilyManifest } from "@salvage-rights/shared";
-import crest from "../content/crest.webp";
+import keyArt from "../content/key-art.webp";
 
 const manifest: FamilyManifest = {
   id: "ten-thousand-fleets",
@@ -7,12 +7,13 @@ const manifest: FamilyManifest = {
   blurb:
     "David Niemitz's combined-arms tabletop game: 'Mechs, vehicles, infantry, aircraft and warships, from knife range to a light-second. Weapon ratings against defensive ratings, battery banks and armour that wears down under fire.",
   accent: "patina",
-  // David Niemitz's crest, not ours. Terms: ../content/NOTICE.md.
+  // Placeholder key art made for this app; not David Niemitz's final artwork. Terms: ../content/NOTICE.md.
   artwork: {
-    src: crest,
-    alt: "A shield crest: a blue spiral around a gold disc, inside a gold border.",
-    credit: "Ten Thousand Fleets, David Niemitz. Used with permission.",
-    permission: "Supplied by David Niemitz for this app. All rights reserved.",
+    src: keyArt,
+    alt: "A lone 'Mech stands on a jungle cliff above a misty city and a tower, while spacecraft fight in the sky.",
+    credit:
+      "AI-generated placeholder art, made by the Salvage Rights team. To be replaced with David Niemitz's artwork.",
+    permission: "Placeholder art made for this app by the Salvage Rights team. All rights reserved.",
   },
   games: [
     {

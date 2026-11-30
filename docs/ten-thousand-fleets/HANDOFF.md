@@ -27,7 +27,7 @@ Not built:
 - The family manifest is still `ready: false` with no game routes.
 - Hex movement, initiative, terrain, scenario objectives, live ammo/battery tracking, and boarding procedures.
 - A playable 10KF screen. The public `free` build carries the family as a coming-soon tile, with its
-  crest and proprietary license line; the tile is not a link because the family has no game routes yet.
+  key art and proprietary license line; the tile is not a link because the family has no game routes yet.
 - A 10KF record sheet, builder or table interface. The standalone `ten-thousand-fleets` edition builds,
   but it is not the edition currently deployed.
 
