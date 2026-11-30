@@ -12,7 +12,7 @@ const manifest: FamilyManifest = {
     src: keyArt,
     alt: "A lone 'Mech stands on a jungle cliff above a misty city and a tower, while spacecraft fight in the sky.",
     credit:
-      "AI-generated placeholder art, made by the Salvage Rights team. To be replaced with David Niemitz's artwork.",
+      "AI-generated placeholder art (DeviantArt DreamUp), made by the Salvage Rights team. To be replaced with David Niemitz's artwork.",
     permission: "Placeholder art made for this app by the Salvage Rights team. All rights reserved.",
   },
   games: [
