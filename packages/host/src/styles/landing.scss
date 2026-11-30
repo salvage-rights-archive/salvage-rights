@@ -106,12 +106,11 @@
 .sr-coming {
   --coming-accent: var(--sr-line-strong);
   position: relative;
-  display: grid;
-  grid-template-columns: 7.5rem minmax(0, 1fr);
-  align-items: center;
-  gap: var(--sr-space-4);
+  display: flex;
+  flex-direction: column;
   min-width: 0;
-  padding: var(--sr-space-4);
+  padding: 0;
+  overflow: hidden;
   border: var(--sr-border) solid var(--sr-line-strong);
   border-top: 4px solid var(--coming-accent);
   background: var(--sr-surface);
@@ -130,15 +129,22 @@
     --coming-accent: var(--sr-info);
   }
 
+  // Landscape key art across the top, not a square crest, so the scene stays readable.
   &__art {
-    justify-self: center;
-    width: 7.5rem;
+    display: block;
+    width: 100%;
     height: auto;
-    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .45));
+    max-height: 24rem;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: center 42%;
+    border-bottom: var(--sr-border) solid var(--sr-line-strong);
+    background: var(--sr-surface-sunk);
   }
 
   &__text {
     min-width: 0;
+    padding: var(--sr-space-4);
   }
 
   &__name {
@@ -179,12 +185,9 @@
     font-size: .8rem;
   }
 
-  @media (max-width: 359px) {
-    grid-template-columns: 1fr;
-    gap: var(--sr-space-3);
-
-    &__art {
-      width: 6rem;
+  @media (max-width: 480px) {
+    &__text {
+      padding: var(--sr-space-3);
     }
   }
 }
