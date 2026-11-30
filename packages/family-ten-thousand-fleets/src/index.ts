@@ -28,9 +28,12 @@ const manifest: FamilyManifest = {
   routes: [],
   credits: {
     owner:
-      "Ten Thousand Fleets is the work of David Niemitz. Setting, art and data are used with his permission. All rights reserved.",
-    license: "Apache-2.0 (code)",
-    notes: [],
+      "Ten Thousand Fleets created by David Niemitz. Tabletop rules, code, and documentation © 2026 Salvage Rights Archive Team, led by Chris Fells. All rights reserved.",
+    license: "UNLICENSED — proprietary, all rights reserved (see LICENSE). Not open source.",
+    notes: [
+      "No copying, modification, distribution, sublicensing, or commercial use without prior written permission.",
+      "David Niemitz may license, commercialise, or later open the game in writing.",
+    ],
   },
 };
 

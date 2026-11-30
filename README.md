@@ -63,9 +63,9 @@ An edition is a list of families built into one site (`editions/edition.<id>.jso
 
 | Edition | Contains | Used for |
 | --- | --- | --- |
-| `free` | The BattleTech and Ten Thousand Fleets families; Ten Thousand Fleets is not ready yet, so the landing page shows the BattleTech tile and, under it, Ten Thousand Fleets marked coming soon | The public site |
-| `ten-thousand-fleets` | The Ten Thousand Fleets family only (Apache-2.0 only) | A site that carries no GPL code |
-| `dev` | Those two families and the example family, which has two ready games | Development and the browser tests |
+| `free` | The BattleTech family | The public site (GPL) |
+| `ten-thousand-fleets` | The Ten Thousand Fleets family only (proprietary; no GPL code) | A separate site that carries no GPL code |
+| `dev` | The BattleTech and Ten Thousand Fleets families and the example family | Development and the browser tests; not published |
 
 Build one with `npm run build:free`, `npm run build:tkf` or `npm run build:dev`.
 
@@ -79,15 +79,22 @@ will arrange a private way to send them.
 
 ## Packages and licenses
 
+The repository wrapper is Apache-2.0, copyright © 2026 **Chris Fells** and the **Salvage Rights Archive Team**. Each package keeps its own license; the wrapper does not relicense any component. See [`LICENSING.md`](LICENSING.md) for the component map and the third-party rules.
+
 | Package | License |
 | --- | --- |
 | `packages/shared` | Apache-2.0 |
 | `packages/host` | Apache-2.0 |
-| `packages/family-ten-thousand-fleets` | Apache-2.0 (its `content/` folder is all rights reserved and is not under the Apache license) |
+| `packages/family-ten-thousand-fleets` | Proprietary — all rights reserved (see its `LICENSE`; not Apache-2.0) |
 | `packages/family-example` | Apache-2.0 |
 | `packages/family-battletech` | GPL-3.0-or-later |
+| Third-party material | Its own license, recorded in [`THIRD_PARTY.md`](THIRD_PARTY.md) |
 
-A build that includes `packages/family-battletech` is distributed as a whole under the GNU General Public License, version 3 or later.
+A build that includes `packages/family-battletech` is distributed as a whole under the GNU General Public License, version 3 or later. The public `free` edition therefore does not include the proprietary Ten Thousand Fleets family; 10KF has its own edition.
+
+## Credits
+
+The repository wrapper is © 2026 **Chris Fells** and the **Salvage Rights Archive Team**, under Apache-2.0. Ten Thousand Fleets is created by **David Niemitz**; the setting, names, 'Mech and unit designs, artwork, and story are his. The tabletop rules, code, and documentation are by the **Salvage Rights Archive Team**, led by **Chris Fells**. All rights reserved; see `packages/family-ten-thousand-fleets/LICENSE`.
 
 These tools are built with AI assistance.
 

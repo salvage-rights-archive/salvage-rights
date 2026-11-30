@@ -2,8 +2,11 @@
 
 Status: **ruleset built, 2026-11-30**. The implemented rules are in
 `packages/family-ten-thousand-fleets/RULES.md` and `src/rules/`: weapon rating against defensive
-rating, and kilometre range bands. This folder keeps the design record and the earlier buy-in
-questions; where the two differ, the built ruleset and its tests are the authority.
+rating, and kilometre range bands. The repository wrapper is Apache-2.0 © Chris Fells and the Salvage
+Rights Archive Team; this package and folder are proprietary and all rights reserved. David Niemitz owns
+the setting, and Chris Fells leads the team that authored the rules and code.
+This folder keeps the design record and the earlier buy-in questions; where the two differ, the built
+ruleset and its tests are the authority.
 
 ## Why this shape
 
@@ -40,6 +43,7 @@ infantry, ground vehicles, air vehicles, warships, and other spacecraft.
 | [`01-game-design.md`](01-game-design.md) | Core dice engine, ground and space play, damage, force organisation, scenarios |
 | [`02-unit-construction.md`](02-unit-construction.md) | Mass-based construction for 'Mechs, infantry, vehicles, air, and spacecraft; validation; points |
 | [`03-delivery-plan.md`](03-delivery-plan.md) | Phases, app integration, data model, playtest plan, risks, and the full question list for David |
+| [`HANDOFF.md`](HANDOFF.md) | Session handoff: state, file map, verification, licensing, and the next cloud-session steps |
 
 ## What is canon, what is proposal
 
@@ -48,6 +52,6 @@ from the archive: the 'Mech workbook, David's design notes, the story, and the r
 No prose, art, or table from the archive is reproduced here or will ship in the app. The rules are
 written in our own words and figures; the setting and its names remain David's.
 
-`packages/family-ten-thousand-fleets/content/NOTICE.md` already records that the 10KF content is all
-rights reserved and not Apache-2.0. That notice stays in force for everything in this folder until
-David agrees otherwise in writing.
+`packages/family-ten-thousand-fleets/LICENSE` and `content/NOTICE.md` record that the package is
+proprietary and all rights reserved, not Apache-2.0; the root `LICENSE` covers only the wrapper. That notice stays in force for everything in this
+folder until David Niemitz agrees otherwise in writing.

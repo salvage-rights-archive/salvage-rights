@@ -18,19 +18,31 @@ The app is a **workshop and play aid**, not a virtual tabletop. It does not move
 dice, or host multiplayer games in release one. That keeps the first release honest and small; a
 hex map can be a later game in the same family if the table wants it.
 
-## 2. Licensing and canon gate
+## 2. Licensing, credits, and canon gate
 
-- The setting, names, 'Mech designs, and art are David Niemitz's. The family's
-  `content/NOTICE.md` already says all rights reserved and not Apache-2.0; it stays.
-- Our rules text, construction maths, record-sheet layout, and code are ours, released under the
-  family's existing code licence (Apache-2.0) only for the code. Rules text needs a separate
-  decision: CC BY-NC-SA 4.0 is the suggested default for a free fan game, with David credited.
+- The repository wrapper is Apache-2.0, copyright © 2026 Chris Fells and the Salvage Rights Archive
+  Team. That license covers the wrapper only; every package and content collection keeps its own
+  license (see `LICENSING.md`).
+- The setting, names, 'Mech and unit designs, artwork, story, and related world-building are **David
+  Niemitz's**.
+- The original tabletop rules, code, documentation, and game data are the **Salvage Rights Archive
+  Team's**, led by **Chris Fells**.
+- The package is **proprietary and all rights reserved**. It is not open source, and Apache-2.0 does
+  not apply. See `packages/family-ten-thousand-fleets/LICENSE` and `content/NOTICE.md`.
+- No part may be copied, modified, distributed, sublicensed, sold, or used commercially without prior
+  written permission from the rights holders.
+- David Niemitz may decide to commercialise the game, and may later decide to open it up. Any open
+  release must be in writing and must name the work and the licence. Until then the proprietary
+  notice governs.
+- Third-party CC or GPL material keeps its own license and is recorded in `THIRD_PARTY.md`; it is
+  never relicensed by the wrapper or the game.
 - Nothing from `salvage-rights-archive` is copied into the app or the public repo. The 15 'Mech
   records are re-expressed as game data in our own schema; descriptive prose is rewritten, not
   pasted.
-- Credit line to use everywhere: "Ten Thousand Fleets created by David Niemitz. Tacticalis is a
-  derivative tabletop game made with his permission." Final wording is question 1 below.
-- Until permission is in writing, the app keeps `ready: false` and no 10KF game data ships.
+- Credit line to use everywhere: "Ten Thousand Fleets created by David Niemitz. Tacticalis tabletop
+  rules and implementation © 2026 Salvage Rights Archive Team, led by Chris Fells. All rights
+  reserved."
+- The app keeps `ready: false` until the UI is built; the proprietary notice is already in force.
 
 ## 3. Where it lives in the app
 
@@ -236,21 +248,20 @@ for every commit.
 
 ## 9. Questions for David
 
-**Permission and credit**
+**Licensing (settled for now)**
 
-1. May we build and publish a derivative tabletop game and app under the Ten Thousand Fleets name?
-2. What credit line do you want, and may we use the name *Tacticalis* (the in-fiction game)?
-3. Which licence do you want for the rules text — CC BY-NC-SA 4.0, all rights reserved with a free
-   play licence, or something else?
+The package is proprietary: David Niemitz owns the setting, and the Salvage Rights Archive Team (lead:
+Chris Fells) authored the original rules and code. It stays closed until David decides otherwise in
+writing. A future open licence is David's decision; no answer is needed now.
 
 **Canon**
 
 4. Are the workbook's masses, heights, speeds, and battery counts fixed, or illustrative?
-5. Do you have AP/AV tables, weapon ranges, or armour ratings that we should use instead of deriving
-   them? If not, will you review our derived tables?
+5. Do you have weapon ratings, ranges, or defensive ratings that we should use instead of our own? If
+   not, will you review the values in `catalog.ts`?
 6. Is "Heat" a damage type, a heat build-up, or just a label for thermal weapons? Should heat affect
    detection and stealth?
-7. Is armour ablation really 0.1 AV per non-penetrating hit, or should it scale with weapon damage?
+7. Should a non-penetrating hit strip 1 defensive rating, or a smaller amount?
 8. What are the canon names and roles of the infantry, ground vehicles, VTOLs, small craft, and
    warship classes? We have Pronghorns, Sakers, marine squads, carrier groups, destroyers, and the
    300,000-tonne hive ship; we do not have their stats.

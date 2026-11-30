@@ -1,0 +1,11 @@
+Salvage Rights
+
+Copyright © 2026 Chris Fells and the Salvage Rights Archive Team.
+
+This NOTICE covers the Apache-2.0 repository wrapper only: the top-level build,
+configuration, and repository plumbing that is not part of a package or another
+documented component. It does not cover, and does not relicense, any package,
+game, ruleset, content collection, or third-party work.
+
+Each component keeps its own license. See LICENSING.md for the component map and
+for the rules on third-party material.
