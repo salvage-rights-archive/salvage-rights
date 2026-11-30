@@ -1,8 +1,9 @@
 # Ten Thousand Fleets tabletop — unit construction plan
 
-Status: proposal, 2026-11-30. Companion to [`01-game-design.md`](01-game-design.md). Every unit in the
-game is built from the same mass budget, whether it walks, rolls, flies, or burns for the outer
-system.
+Status: design plan, 2026-11-30; the built construction code is in
+`packages/family-ten-thousand-fleets/src/rules/construction.ts`, with a player-facing summary in
+`RULES.md`. The implemented model uses defensive rating rather than AV. Every unit is built from the
+same mass budget, whether it walks, rolls, flies, or burns for the outer system.
 
 ## Why mass-based
 

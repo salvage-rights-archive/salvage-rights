@@ -1,0 +1,115 @@
+// The attack sequence. Roll 2D6 + Gunnery against 8 + range band + movement + cover. A hit then compares
+// the weapon's rating with the facing's defensive rating: equal or higher gets through. A hit that does
+// not get through still stresses the armour, lowering that facing's rating by one. This is the core of
+// the game: armour is a threshold, not a pool of points.
+import { weaponById } from "./catalog";
+import { check, clampTargetNumber, defaultRng, roll2D6, type Rng } from "./dice";
+import { bandFor, inRange, rangeModifier } from "./ranges";
+import type { Defence, Environment, Facing, RangeBand, UnitDesign, Weapon } from "./types";
+
+export type CriticalEffect = "weapon" | "mobility" | "sensors" | "power" | "crew" | "catastrophic";
+
+export interface AttackInput {
+  readonly weaponId: string;
+  readonly attackerGunnery: number;
+  readonly distanceKm: number;
+  readonly environment: Environment;
+  readonly target: UnitDesign;
+  readonly facing: Facing;
+  /** The target's movement modifier, already worked out by the table. */
+  readonly targetMovement?: number;
+  /** Terrain and smoke modifier, already worked out by the table. */
+  readonly cover?: number;
+  readonly rng?: Rng;
+}
+
+export interface AttackResult {
+  readonly weapon: Weapon | undefined;
+  readonly inRange: boolean;
+  readonly band: RangeBand;
+  readonly targetNumber: number;
+  readonly roll: ReturnType<typeof check>;
+  readonly hit: boolean;
+  readonly penetrated: boolean;
+  readonly damage: number;
+  readonly defenceBefore: Defence;
+  readonly defenceAfter: Defence;
+  readonly destroyed: boolean;
+  readonly critical?: CriticalEffect;
+}
+
+const noRoll = (targetNumber: number): ReturnType<typeof check> => ({ die: 0, modifier: 0, total: 0, targetNumber, success: false, margin: 0 });
+
+/** The critical table for a penetrating hit. */
+export const criticalFor = (rng: Rng = defaultRng): CriticalEffect => {
+  const roll = roll2D6(rng);
+  if (roll <= 3) return "weapon";
+  if (roll <= 5) return "mobility";
+  if (roll <= 7) return "sensors";
+  if (roll === 8) return "power";
+  if (roll <= 10) return "crew";
+  return "catastrophic";
+};
+
+export const attackTargetNumber = (band: RangeBand, gunnery: number, targetMovement = 0, cover = 0): number =>
+  clampTargetNumber(8 + rangeModifier(band) + targetMovement + cover - gunnery);
+
+/**
+ * Resolve one weapon against one facing. Missing weapon ids return undefined; an out-of-range shot
+ * returns a result with `inRange: false` so the caller can report it without treating it as a miss.
+ */
+export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
+  const weapon = weaponById(input.weaponId);
+  if (!weapon) return undefined;
+  const band = bandFor(input.distanceKm, input.environment);
+  const defenceBefore = input.target.defence[input.facing];
+  const targetNumber = attackTargetNumber(band, input.attackerGunnery, input.targetMovement, input.cover);
+
+  if (!inRange(weapon, input.distanceKm, input.environment)) {
+    return { weapon, inRange: false, band, targetNumber, roll: noRoll(targetNumber), hit: false, penetrated: false, damage: 0, defenceBefore, defenceAfter: defenceBefore, destroyed: false };
+  }
+
+  const roll = check(targetNumber, 0, input.rng ?? defaultRng);
+  if (!roll.success) {
+    return { weapon, inRange: true, band, targetNumber, roll, hit: false, penetrated: false, damage: 0, defenceBefore, defenceAfter: defenceBefore, destroyed: false };
+  }
+
+  // A weapon whose rating reaches the facing's rating gets through; otherwise the hit only stresses the armour.
+  if (weapon.rating < defenceBefore.rating) {
+    const defenceAfter: Defence = { rating: Math.max(0, defenceBefore.rating - 1), integrity: defenceBefore.integrity };
+    return { weapon, inRange: true, band, targetNumber, roll, hit: true, penetrated: false, damage: 0, defenceBefore, defenceAfter, destroyed: false };
+  }
+
+  const integrity = Math.max(0, defenceBefore.integrity - weapon.damage);
+  let destroyed = integrity === 0;
+  let critical: CriticalEffect | undefined;
+  const rng = input.rng ?? defaultRng;
+  if (!destroyed && (weapon.damage >= 2 || roll.margin >= 5)) {
+    critical = criticalFor(rng);
+    if (critical === "catastrophic") destroyed = true;
+  }
+  return {
+    weapon,
+    inRange: true,
+    band,
+    targetNumber,
+    roll,
+    hit: true,
+    penetrated: true,
+    damage: weapon.damage,
+    defenceBefore,
+    defenceAfter: { rating: defenceBefore.rating, integrity: destroyed ? 0 : integrity },
+    destroyed,
+    critical,
+  };
+};
+
+/** Replace one facing's defence after an attack, leaving the rest of the record untouched. */
+export const withDefence = (unit: UnitDesign, facing: Facing, defence: Defence): UnitDesign => ({
+  ...unit,
+  defence: {
+    front: facing === "front" ? defence : unit.defence.front,
+    side: facing === "side" ? defence : unit.defence.side,
+    rear: facing === "rear" ? defence : unit.defence.rear,
+  },
+});

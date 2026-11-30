@@ -1,7 +1,9 @@
 # Ten Thousand Fleets tabletop — game design plan
 
-Status: proposal, 2026-11-30. Companion to [`02-unit-construction.md`](02-unit-construction.md) and
-[`03-delivery-plan.md`](03-delivery-plan.md).
+Status: design plan, 2026-11-30. The built ruleset in `packages/family-ten-thousand-fleets/RULES.md`
+supersedes this draft's AP/AV terminology with weapon rating against defensive rating; the table
+procedures here remain the design reference. Companion to
+[`02-unit-construction.md`](02-unit-construction.md) and [`03-delivery-plan.md`](03-delivery-plan.md).
 
 ## Intent
 
