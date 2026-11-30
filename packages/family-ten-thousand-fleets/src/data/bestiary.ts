@@ -1,14 +1,21 @@
 // The life of the worlds the serial visits. Everything named here comes from the captured chapters: the death root
-// of the Snarl, the spiked terror and the zombie flies that follow it, the leatherbacks and Old Crook Tooth, the mole
-// rats in the mech bays, the pale lichen, and the shadow-life that bubbles skin. Where a creature is only described
-// in passing, the stat line is ours and marked provisional; where the capture gives behaviour, the entry says what
+// of the Snarl, the spiked terror and the zombie flies that follow it, the leatherbacks and Old Crook Tooth, the
+// Vidakan tree cat, the pale lichen, and the shadow-life that bubbles skin. The city entries are people, not fauna:
+// Calle Infierno's gangers and the cadets who settle grudges with fists. Where a creature is only described in
+// passing, the stat line is ours and marked provisional; where the capture gives behaviour, the entry says what
 // the capture says and cites the chapter.
 // Stat lines follow the shape a table already reads on this family's sheets — Wounds, Defence, an attack and its
 // damage — so a character fight needs no second vocabulary.
 import type { SkillId } from "./rpg";
 
-export type LifeKind = "flora" | "fauna" | "xeno";
-export type Habitat = "jungle" | "estuary" | "highlands" | "station" | "void";
+export type LifeKind = "flora" | "fauna" | "xeno" | "people";
+export type Habitat =
+  | "jungle"
+  | "estuary"
+  | "highlands"
+  | "station"
+  | "city"
+  | "void";
 export type LifeSize = "tiny" | "small" | "medium" | "large" | "huge";
 export type ThreatLevel = "none" | "low" | "moderate" | "high" | "extreme";
 
@@ -179,7 +186,7 @@ export const LIFEFORMS: readonly Lifeform[] = [
     encounter: "2d6 swarms",
     chapters: [101, 102],
     notes:
-      "Clouds of them rise off a carcass and hang over the estuaries; the cool heights are free of them. The cadets' mole-rat auxiliaries could handle one or two — a flamethrower was the answer to a cloud.",
+      "Clouds of them rise off a carcass and hang over the estuaries; the cool heights are free of them. A flamethrower, not a rifle, was the answer to a cloud.",
     provisional: false,
   },
   {
@@ -260,33 +267,49 @@ export const LIFEFORMS: readonly Lifeform[] = [
     provisional: false,
   },
   {
-    id: "mole-rat",
-    name: "Mole rat",
+    id: "tree-cat",
+    name: "Vidakan tree cat",
     kind: "fauna",
-    habitat: "station",
-    size: "tiny",
-    threat: "none",
-    reaction: -3,
-    morale: -3,
-    wounds: 2,
-    defence: 12,
-    initiative: 7,
+    habitat: "jungle",
+    size: "large",
+    threat: "high",
+    reaction: 2,
+    morale: 2,
+    wounds: 22,
+    defence: 13,
+    initiative: 8,
+    attack: {
+      name: "Claws and jaws",
+      skill: "melee",
+      damage: 4,
+      reach: "Adjacent — drops from the boughs",
+    },
     traits: [
       trait(
-        "burrower",
-        "Burrower",
-        "Gets into mech bays and machines; a nuisance, not a fight.",
+        "ambusher",
+        "Ambusher",
+        "Attacks from above; its first attack in an encounter is made with a +2 bonus.",
       ),
       trait(
-        "camp-follower",
-        "Camp follower",
-        "Where mole rats are, the pilots call the youngest students the same name.",
+        "semi-arboreal",
+        "Semi-arboreal",
+        "Strictly nocturnal and at home in the canopy; it drops onto a target rather than charging it.",
+      ),
+      trait(
+        "primate-hands",
+        "Primate hands",
+        "Elongated, clawed fingers and a primitive thumb: it can grip a branch, a mech hatch or a person.",
+      ),
+      trait(
+        "fly-proof-fur",
+        "Fly-proof fur",
+        "The thick fur keeps a zombie fly's ovipositor off its skin; stung, it gnaws death-root leaves to kill the eggs.",
       ),
     ],
-    encounter: "2d6",
-    chapters: [101, 104],
+    encounter: "1",
+    chapters: [7, 11, 12, 13, 36, 71, 78],
     notes:
-      "Small burrowing animals that get into 'Mechs. The intake calls its youngest members mole rats, and the name stuck.",
+      "Amber-eyed, thick-furred and not truly a cat: a nocturnal, semi-arboreal ambush predator with clawed primate hands, the males up to four hundred kilograms. It drops out of the canopy, takes leatherbacks, and eats death-root leaves when a zombie fly has stung it.",
     provisional: false,
   },
   {
@@ -411,6 +434,98 @@ export const LIFEFORMS: readonly Lifeform[] = [
       "The thin vines that crawl up the dark trunks of the Snarl; the capture notes that they cause a reaction in many people.",
     provisional: false,
   },
+  {
+    id: "calle-infierno-ganger",
+    name: "Calle Infierno ganger",
+    kind: "people",
+    habitat: "city",
+    size: "medium",
+    threat: "moderate",
+    reaction: 0,
+    morale: 0,
+    wounds: 8,
+    defence: 10,
+    initiative: 6,
+    attack: {
+      name: "Knife or fists",
+      skill: "melee",
+      damage: 2,
+      reach: "Adjacent",
+    },
+    traits: [
+      trait(
+        "gang-colors",
+        "Gang colors",
+        "Reds, oranges and yellows, flame patterns and a cracked road crossed by burning tire tracks.",
+      ),
+      trait(
+        "never-alone",
+        "Never alone",
+        "Works in threes or larger crews; a lone ganger is a lookout, not an encounter.",
+      ),
+      trait(
+        "pylons-crew",
+        "Out of The Pylons",
+        "Street muscle, drug crews and traffickers, not soldiers: they hold a street, not a line.",
+      ),
+      trait(
+        "grudge",
+        "Grudge",
+        "A cadet who fights them makes enemies in The Pylons, and the gang remembers faces.",
+      ),
+    ],
+    encounter: "3",
+    chapters: [25, 26, 40, 71, 99],
+    notes:
+      "The gang out of The Pylons, in reds, oranges and yellows with flame and burning-road marks. They beat a tech cadet in a San Teodoro street, run drug crews into the Snarl, and traffic the workers who process their product. The serial names them Calle Infierno.",
+    provisional: false,
+  },
+  {
+    id: "cadet",
+    name: "Rival cadet",
+    kind: "people",
+    habitat: "city",
+    size: "medium",
+    threat: "low",
+    reaction: 0,
+    morale: 0,
+    wounds: 6,
+    defence: 10,
+    initiative: 7,
+    attack: {
+      name: "Fists or training blade",
+      skill: "melee",
+      damage: 1,
+      reach: "Adjacent",
+    },
+    traits: [
+      trait(
+        "mole-rat",
+        "Mole rat",
+        "First-year cadets are 'mole rats': heads shaved for the neural lace, not an animal in the mech bay.",
+      ),
+      trait(
+        "not-to-the-death",
+        "Not to the death",
+        "A cadet fight ends at a yield, first blood or an instructor's word; the loser is humiliated, not killed.",
+      ),
+      trait(
+        "rank",
+        "Rank",
+        "An upperclassman can turn a collision into pushups, or a challenge into a formal duel.",
+      ),
+      trait(
+        "chosen-ground",
+        "Chosen ground",
+        "A formal challenge is fought in simulators or on ground the challenged party chooses, with seconds.",
+      ),
+    ],
+    encounter: "2d6",
+    chapters: [4, 8, 10, 23, 29, 41],
+    notes:
+      "Academy cadets settle rank, grudges and duels with fists or training blades. First-years are called mole rats after their heads are shaved for the neural lace; the word is slang for a clean-shaven cadet, not a creature. A cadet fight stops at a yield or an instructor's word.",
+    provisional: false,
+  },
 ];
 
 const LIFE_BY_ID: ReadonlyMap<string, Lifeform> = new Map(
@@ -474,21 +589,21 @@ export const ENCOUNTER_TABLES: readonly EncounterTable[] = [
       },
       {
         roll: 4,
+        lifeId: "tree-cat",
+        count: "1",
+        note: "Something large is moving in the boughs overhead.",
+      },
+      {
+        roll: 5,
         lifeId: "leatherback",
         count: "3d6",
         note: "A herd crossing the trail, and something behind them.",
       },
       {
-        roll: 5,
+        roll: 6,
         lifeId: "spiked-terror",
         count: "1",
         note: "The canopy goes quiet, then the roaring starts.",
-      },
-      {
-        roll: 6,
-        lifeId: "spiked-terror",
-        count: "1, already feeding",
-        note: "It has a kill; the flies are already up.",
       },
     ],
   },
@@ -560,9 +675,9 @@ export const ENCOUNTER_TABLES: readonly EncounterTable[] = [
       },
       {
         roll: 4,
-        lifeId: "mole-rat",
-        count: "2d6",
-        note: "A colony in the rocks, bold around food.",
+        lifeId: "tree-cat",
+        count: "1",
+        note: "A tree cat at the treeline, watching the herd.",
       },
       {
         roll: 5,
@@ -585,27 +700,27 @@ export const ENCOUNTER_TABLES: readonly EncounterTable[] = [
     entries: [
       {
         roll: 1,
-        lifeId: "mole-rat",
-        count: "2d6",
-        note: "In the mech bay again.",
-      },
-      {
-        roll: 2,
-        lifeId: "mole-rat",
-        count: "1d6",
-        note: "Chewing a cable loom.",
-      },
-      {
-        roll: 3,
         lifeId: "coral-fish",
         count: "a tankful",
         note: "The commander's fish, and a broken fitting.",
       },
       {
-        roll: 4,
+        roll: 2,
+        lifeId: "coral-fish",
+        count: "a shoal",
+        note: "A specimen tank, and a cracked lid.",
+      },
+      {
+        roll: 3,
         lifeId: "shadow-life",
         count: "hazard",
         note: "A failed seal on a sample crate.",
+      },
+      {
+        roll: 4,
+        lifeId: "coral-fish",
+        count: "a tankful",
+        note: "The lab tank, and a filter that has stopped running.",
       },
       {
         roll: 5,
@@ -615,9 +730,52 @@ export const ENCOUNTER_TABLES: readonly EncounterTable[] = [
       },
       {
         roll: 6,
-        lifeId: "mole-rat",
+        lifeId: "shadow-life",
+        count: "hazard",
+        note: "A dropped sample, and the air scrubber offline.",
+      },
+    ],
+  },
+  {
+    id: "city",
+    name: "San Teodoro and Academy Hill",
+    habitat: "city",
+    entries: [
+      {
+        roll: 1,
+        lifeId: "calle-infierno-ganger",
+        count: "3",
+        note: "Red, orange and yellow outside a shuttered shop, and a cadet already on the ground.",
+      },
+      {
+        roll: 2,
+        lifeId: "cadet",
+        count: "2d6",
+        note: "A first-year and an upperclassman, and a circle forming.",
+      },
+      {
+        roll: 3,
+        lifeId: "calle-infierno-ganger",
+        count: "2",
+        note: "Two lookouts working the corner, and one has seen you.",
+      },
+      {
+        roll: 4,
+        lifeId: "cadet",
+        count: "1d6",
+        note: "A challenge on the training ground, seconds already named.",
+      },
+      {
+        roll: 5,
+        lifeId: "calle-infierno-ganger",
+        count: "1d6+1",
+        note: "Calle Infierno muscle, and a bag of red spike.",
+      },
+      {
+        roll: 6,
+        lifeId: "calle-infierno-ganger",
         count: "3d6",
-        note: "A nest behind the coolant lines, and a chewed seal.",
+        note: "A Pylons crew, and they have seen you.",
       },
     ],
   },

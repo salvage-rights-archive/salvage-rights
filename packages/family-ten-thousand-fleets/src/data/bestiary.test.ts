@@ -38,6 +38,27 @@ describe("the bestiary", () => {
     expect(lifeformById("old-crook-tooth")?.notes).toContain("fishing boats");
   });
 
+  it("keeps mole rats as slang and gives the tree cat and city threats their own entries", () => {
+    expect(lifeformById("mole-rat")).toBeUndefined();
+
+    const treeCat = lifeformById("tree-cat");
+    expect(treeCat?.habitat).toBe("jungle");
+    expect(treeCat?.traits.map((trait) => trait.id)).toContain("ambusher");
+    expect(treeCat?.chapters).toContain(11);
+
+    const gang = lifeformById("calle-infierno-ganger");
+    expect(gang?.habitat).toBe("city");
+    expect(gang?.notes).toContain("Calle Infierno");
+    expect(gang?.notes).toContain("Pylons");
+
+    const cadet = lifeformById("cadet");
+    expect(cadet?.habitat).toBe("city");
+    expect(cadet?.notes).toContain("mole rats");
+
+    expect(rollEncounter("city", 1)?.lifeId).toBe("calle-infierno-ganger");
+    expect(rollEncounter("city", 4)?.lifeId).toBe("cadet");
+  });
+
   it("gives each ground a full d6 table that only names creatures of that ground", () => {
     for (const table of ENCOUNTER_TABLES) {
       expect(table.entries.map((entry) => entry.roll)).toEqual([

@@ -170,19 +170,24 @@ rest; the run's experience stays.
 
 ## 8. Life on Vidako: the bestiary
 
-`data/bestiary.ts` holds eleven lifeforms under the chapters that name them: the death root and the Snarl
+`data/bestiary.ts` holds twelve entries under the chapters that name them: the death root and the Snarl
 vines of the jungle (ch. 101, 112), the spiked terror the science team's last transmission was about
-(ch. 112), the zombie flies and the leatherback herds and Old Crook Tooth of the estuary and the highlands
-(ch. 104), the mole rats and coral fish of the stations, the pale lichen of the high rock, and the
-shadow-life of Luyten's Star. Each carries a habitat, a size and threat band, a note in the serial's terms,
+(ch. 112), the Vidakan tree cat of the canopy (ch. 7, 11), the zombie flies and the leatherback herds and
+Old Crook Tooth of the estuary and the highlands (ch. 104), the coral fish of the stations, the pale lichen
+of the high rock, the shadow-life of Luyten's Star, and the city's people: Calle Infierno's gangers
+(ch. 25, 26) and rival cadets (ch. 8, 41). Each carries a habitat, a size and threat band, a note in the serial's terms,
 a stat line (Wounds, Defence, initiative, an optional attack with damage and reach), traits that explain how
 it behaves, and the chapters it comes from. Only statements the capture makes are marked settled; every
 number is ours and the entry says so.
 
 `ENCOUNTER_TABLES` gives each ground a d6 table in the manner of Traveller's animal tables: jungle,
-estuary, highlands, station. A ground's table may reach into its neighbours — the flies follow a kill up
+estuary, highlands, station and city. A ground's table may reach into its neighbours — the flies follow a kill up
 the slopes — but most of it is that ground's own life. `rollEncounter` clamps a stray die and refuses a
 ground with no table.
+
+The city table holds people rather than fauna: Calle Infierno gangers and cadets settling a grudge. "Mole rat"
+is not a creature in this bestiary; it is the academy's slang for a first-year cadet whose head has been shaved
+for the neural lace (ch. 17, 29), and the only literal mole rat in the serial is a novelty toy (ch. 46).
 
 The shape of the entries follows the games the family already leans on: a Traveller terrain table, a
 Stars Without Number one-line block, a Lancer role label. No rules text is copied.

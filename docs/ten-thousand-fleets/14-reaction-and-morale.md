@@ -68,17 +68,21 @@ Added to the reaction roll and to the first-casualty morale check respectively.
 | --------------- | -------- | ------ | --- |
 | Death root      | −4       | +4     | Rooted colony; no reaction to give, nothing to break |
 | Spiked terror   | +3       | +2     | Apex predator; stands while it can |
+| Vidakan tree cat | +2      | +2     | Ambush predator; drops from the canopy and stands |
 | Zombie flies    | +2       | +3     | A swarm with one appetite |
 | Leatherback     | −2       | −1     | Herd animal; spooks and goes |
 | Old Crook Tooth | +2       | +2     | Named estuary predator; does not give ground |
-| Mole rat        | −3       | −3     | Small, skittish, gone at the first noise |
 | Pale lichen     | −4       | +4     | Not an actor |
 | Shadow-life     | 0        | +3     | Alien hazard; no fear to break |
 | Coral fish      | −3       | −2     | Shoal fish; flees |
 | Snarl vine      | −3       | +3     | Plant; no reaction, nothing to break |
+| Calle Infierno ganger | 0  | 0      | Street crew; holds while the numbers are with it |
+| Rival cadet     | 0        | 0      | Fights for rank, not for a kill |
 
 The numbers are ours; the behaviour is the capture's. `13-flora-and-fauna.md` and each bestiary entry carry
-the chapter citations.
+the chapter citations. There is no mole-rat entry: "mole rat" is the academy's slang for a first-year cadet
+whose head is shaved for the neural lace (ch. 17, 29), and the only literal one in the serial is a novelty toy
+(ch. 46). The city modifiers cover Calle Infierno gangers and cadet fights, not fauna.
 
 ## Where it shows
 

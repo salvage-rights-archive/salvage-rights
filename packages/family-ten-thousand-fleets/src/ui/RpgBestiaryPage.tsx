@@ -16,6 +16,7 @@ const KIND_LABELS: Readonly<Record<LifeKind, string>> = {
   flora: "Flora",
   fauna: "Fauna",
   xeno: "Xeno and hazard",
+  people: "People",
 };
 
 const HABITAT_LABELS: Readonly<Record<Habitat, string>> = {
@@ -23,10 +24,11 @@ const HABITAT_LABELS: Readonly<Record<Habitat, string>> = {
   estuary: "Estuary",
   highlands: "Highlands",
   station: "Station",
+  city: "City",
   void: "Void",
 };
 
-const KINDS: readonly LifeKind[] = ["flora", "fauna", "xeno"];
+const KINDS: readonly LifeKind[] = ["flora", "fauna", "xeno", "people"];
 
 const signed = (value: number): string =>
   value > 0 ? `+${String(value)}` : String(value);
@@ -36,6 +38,7 @@ const FORMS_BY_KIND: Readonly<Record<LifeKind, readonly Lifeform[]>> = {
   flora: LIFEFORMS.filter((form) => form.kind === "flora"),
   fauna: LIFEFORMS.filter((form) => form.kind === "fauna"),
   xeno: LIFEFORMS.filter((form) => form.kind === "xeno"),
+  people: LIFEFORMS.filter((form) => form.kind === "people"),
 };
 
 export default function RpgBestiaryPage() {
@@ -43,11 +46,13 @@ export default function RpgBestiaryPage() {
     <div className="sr-page tkf">
       <h1>Bestiary</h1>
       <p className="tkf-lead">
-        The life of Vidako and the stations: the death root of the Snarl, the
-        spiked terror and the flies that follow it, the herds and the named
-        beast of the estuary, and the small things that get into a mech bay.
-        Stat lines use the same Wounds and Defence a character sheet prints, so
-        a fight in the campaign needs no second vocabulary.
+        The life of Vidako, the stations, and the streets of San Teodoro: the
+        death root of the Snarl, the tree cat in the canopy, the spiked terror
+        and the flies that follow it, the herds and the named beast of the
+        estuary, and the people a character meets in the city — Calle
+        Infierno&apos;s gangers and rival cadets. Stat lines use the same Wounds
+        and Defence a character sheet prints, so a fight in the campaign needs
+        no second vocabulary.
       </p>
 
       <section className="tkf-section" aria-labelledby="rpg-bestiary-stat">
