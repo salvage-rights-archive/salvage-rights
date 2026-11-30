@@ -4,7 +4,8 @@ import crest from "../content/crest.webp";
 const manifest: FamilyManifest = {
   id: "ten-thousand-fleets",
   name: "Ten Thousand Fleets",
-  blurb: "Fleet battles across the kilometers.",
+  blurb:
+    "David Niemitz's combined-arms tabletop game: 'Mechs, vehicles, infantry, aircraft and warships, from knife range to a light-second. Weapon ratings against defensive ratings, battery banks and armour that wears down under fire.",
   accent: "patina",
   // David Niemitz's crest, not ours. Terms: ../content/NOTICE.md.
   artwork: {
