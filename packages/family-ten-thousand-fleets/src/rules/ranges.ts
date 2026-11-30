@@ -4,13 +4,13 @@
 // 300,000 km (one light-second) long, and 3,000,000 km extreme.
 import type { Environment, RangeBand, Weapon } from "./types";
 
-interface BandRow {
+export interface BandRow {
   readonly band: RangeBand;
   readonly maxKm: number;
   readonly modifier: number;
 }
 
-const GROUND_BANDS: readonly BandRow[] = [
+export const GROUND_BANDS: readonly BandRow[] = [
   { band: "knife", maxKm: 0.1, modifier: 0 },
   { band: "close", maxKm: 0.5, modifier: 1 },
   { band: "short", maxKm: 1.5, modifier: 2 },
@@ -20,7 +20,7 @@ const GROUND_BANDS: readonly BandRow[] = [
   { band: "strategic", maxKm: Number.POSITIVE_INFINITY, modifier: 8 },
 ];
 
-const SPACE_BANDS: readonly BandRow[] = [
+export const SPACE_BANDS: readonly BandRow[] = [
   { band: "knife", maxKm: 100, modifier: 0 },
   { band: "close", maxKm: 1000, modifier: 1 },
   { band: "short", maxKm: 10000, modifier: 2 },

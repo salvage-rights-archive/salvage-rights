@@ -1,0 +1,107 @@
+// The game's home: the key art, the two scales, what is saved, and the way into each page. The app is a workshop and
+// play aid, not a virtual tabletop: it builds records, prints them, and keeps the counters a table would mark off.
+import { Link } from "react-router";
+import keyArt from "../../content/key-art.webp";
+import { forceRequisition } from "../data/formations";
+import { builderHref, playHref, printHref, tkfHref } from "./routes";
+import { useLibrary } from "./useLibrary";
+import { PaperDoll } from "./PaperDoll";
+
+export default function HomePage() {
+  const { units, force, problem } = useLibrary();
+  const inForce = force?.unitIds ?? [];
+  const forceUnits = units.filter((unit) => inForce.includes(unit.id)).map((unit) => unit.design);
+  const example = units[0]?.design;
+
+  return (
+    <div className="sr-page tkf">
+      <h1>Ten Thousand Fleets: Tacticalis</h1>
+      <figure className="tkf-banner">
+        <img
+          src={keyArt}
+          alt="A lone 'Mech stands on a jungle cliff above a misty city and a tower, while spacecraft fight in the sky."
+          width={1152}
+          height={896}
+        />
+        <figcaption className="tkf-hint">
+          Placeholder art (DeviantArt DreamUp), made by the Salvage Rights team; to be replaced with David Niemitz's
+          artwork.
+        </figcaption>
+      </figure>
+      <p className="tkf-lead">
+        The tabletop game of Ten Thousand Fleets. Build a unit from a mass budget, print its record sheet, then run it at
+        the table with the counters marked off in pencil.
+      </p>
+      {problem !== "" && <p className="tkf-problem">{problem}</p>}
+
+      <div className="tkf-modes">
+        <section className="tkf-card" aria-labelledby="tkf-ground">
+          <h2 id="tkf-ground">Ground</h2>
+          <p>'Mechs, vehicles, infantry and VTOLs on a hex map, from knife range out to 40 km and beyond.</p>
+          <Link className="tkf-button" to={builderHref()}>
+            Build a unit
+          </Link>
+        </section>
+        <section className="tkf-card" aria-labelledby="tkf-space">
+          <h2 id="tkf-space">Space</h2>
+          <p>Zero-G 'Mechs, small craft and warships, from a 100 km knife fight to a light-second.</p>
+          <Link className="tkf-button" to={builderHref()}>
+            Build a spacecraft
+          </Link>
+        </section>
+      </div>
+
+      <section className="tkf-section" aria-labelledby="tkf-open">
+        <h2 id="tkf-open">Open</h2>
+        <ul className="tkf-links">
+          <li>
+            <Link to={tkfHref("rules")}>Rules reference</Link> — the check, range bands, damage and construction.
+          </li>
+          <li>
+            <Link to={tkfHref("force")}>Force</Link> — the roster, formed in fours, and its Requisition total.
+          </li>
+          <li>
+            <Link to={playHref()}>Play</Link> — turn tracker, armour, batteries and ammunition.
+          </li>
+          <li>
+            <Link to={printHref()}>Print</Link> — the force's record sheets, ready for the table.
+          </li>
+        </ul>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-library">
+        <h2 id="tkf-library">Your records</h2>
+        {units.length === 0 ? (
+          <p>No units saved yet. Build one, and it appears here, on the roster, and on its record sheet.</p>
+        ) : (
+          <p>
+            {units.length === 1 ? "One unit saved." : `${String(units.length)} units saved.`}{" "}
+            {forceUnits.length > 0 &&
+              `The force has ${String(forceUnits.length)} and costs ${String(forceRequisition(forceUnits))} Requisition.`}
+          </p>
+        )}
+        {units.length > 0 && (
+          <ul className="tkf-list">
+            {units.map((unit) => (
+              <li key={unit.id} className="tkf-list__row">
+                <Link to={`${tkfHref("sheet")}?unit=${encodeURIComponent(unit.id)}`}>{unit.design.name}</Link>
+                <span className="tkf-hint">{unit.design.class}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+
+      {example && (
+        <section className="tkf-section" aria-labelledby="tkf-doll-title">
+          <h2 id="tkf-doll-title">Paper doll</h2>
+          <p className="tkf-hint">
+            The sheet draws a generic silhouette for the class until a unit's own artwork arrives; the armour track sits
+            underneath it.
+          </p>
+          <PaperDoll design={example} />
+        </section>
+      )}
+    </div>
+  );
+}

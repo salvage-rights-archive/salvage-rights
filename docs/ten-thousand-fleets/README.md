@@ -43,6 +43,13 @@ infantry, ground vehicles, air vehicles, warships, and other spacecraft.
 | [`01-game-design.md`](01-game-design.md) | Core dice engine, ground and space play, damage, force organisation, scenarios |
 | [`02-unit-construction.md`](02-unit-construction.md) | Mass-based construction for 'Mechs, infantry, vehicles, air, and spacecraft; validation; points |
 | [`03-delivery-plan.md`](03-delivery-plan.md) | Phases, app integration, data model, playtest plan, risks, and the full question list for David |
+| [`04-terrain-and-maps.md`](04-terrain-and-maps.md) | Map tiles: terrain, cover, scale, and star lighting |
+| [`05-pilots-and-crew.md`](05-pilots-and-crew.md) | Pilot records: races, psychics, cybernetics, optional RPG |
+| [`species/`](species/) | One reference note per people — human, Torean, Alu'kan, LeShaii: body, language, society, faith, craft, and table hooks. Provenance and licence in [`species/README.md`](species/README.md) |
+| [`06-threats.md`](06-threats.md) | Enemies: the Na'xir swarm and hive ships, death root, the entity, the Singularity, the Black Raptor Fleet, and their proposed rules |
+| [`07-equipment.md`](07-equipment.md) | Equipment found in the story: personnel, mech, ship, body work and drugs, with what is statted and what is not |
+| [`08-rpg.md`](08-rpg.md) | The roleplaying game: human baseline, racial modifiers, derived figures, skills, backgrounds, and what is not built yet |
+| [`09-manufacturers.md`](09-manufacturers.md) | The houses: Broadleaf Arms, Centauran Optics, IMT, Thermic Labs, Kotetsu Sonics, Astra Labs, RSiNC, and the Singularity megacorps |
 | [`HANDOFF.md`](HANDOFF.md) | Session handoff: state, file map, verification, licensing, and the next cloud-session steps |
 
 ## What is canon, what is proposal

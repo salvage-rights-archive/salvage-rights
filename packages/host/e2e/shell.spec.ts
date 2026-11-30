@@ -2,17 +2,17 @@ import { readFile } from "node:fs/promises";
 import { DEV, FREE, expect, expectPage, tabTo, test } from "./fixtures";
 
 test.describe("dev edition", () => {
-  test("the landing page shows two tiles and the first link of the one with several games opens that game's page", async ({ page }) => {
+  test("the landing page shows three tiles and the first link of the one with several games opens that game's page", async ({ page }) => {
     await page.goto(`${DEV}/`);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Battlefield recovery and salvage for mecha tabletop games.");
     await expect(page.getByRole("heading", { name: "Choose your games" })).toBeVisible();
     const tiles = page.getByTestId("family-tile");
-    await expect(tiles).toHaveCount(2);
+    await expect(tiles).toHaveCount(3);
     for (const tile of await tiles.all()) await expect(tile).toHaveAttribute("data-size", "grid");
-    // A tile with several games is a box holding one link per game; a tile with one game is itself the link. Both families have
-    // several ready games now (BattleTech has Classic and Alpha Strike).
+    // A tile with several games is a box holding one link per game; a tile with one game is itself the link. BattleTech,
+    // the Example Yard and Ten Thousand Fleets (Tacticalis and Roleplay) all have several ready games now.
     const several = page.locator("div[data-testid='family-tile']");
-    await expect(several).toHaveCount(2);
+    await expect(several).toHaveCount(3);
     for (const tile of await several.all()) expect(await tile.getByRole("link").count()).toBeGreaterThan(1);
     await several.first().getByRole("link").first().click();
     await expect(page).toHaveURL(/\/salvage-rights\/[a-z0-9-]+\/[a-z0-9-]+\/[a-z0-9-/]+$/);
@@ -47,8 +47,12 @@ test.describe("dev edition", () => {
     await page.goto(`${DEV}/settings`);
     // The "Show ..." checkboxes are the families' own, one each.
     const families = page.getByRole("checkbox", { name: /^Show / });
-    await expect(families).toHaveCount(2);
+    await expect(families).toHaveCount(3);
     await families.first().uncheck();
+    await page.getByRole("link", { name: "Games", exact: true }).click();
+    await expect(page.getByTestId("family-tile")).toHaveCount(2);
+    await page.getByRole("link", { name: "Settings" }).click();
+    await families.nth(1).uncheck();
     await page.getByRole("link", { name: "Games", exact: true }).click();
     await expect(page.getByTestId("family-tile")).toHaveCount(1);
     await expect(page.getByTestId("family-tile")).toHaveAttribute("data-size", "single");
@@ -107,8 +111,8 @@ test.describe("dev edition", () => {
 
   test("Tab reaches every link in order and each shows a focus outline", async ({ page, browserName }) => {
     await page.goto(`${DEV}/`);
-    await expect(page.getByTestId("family-tile")).toHaveCount(2);
-    // Every link in the page's own content, in document order: a tile that is one link, then the links inside the other.
+    await expect(page.getByTestId("family-tile")).toHaveCount(3);
+    // Every link in the page's own content, in document order: tiles that are one link, then the links inside the boxes.
     const contentLinks = page.getByRole("main").getByRole("link");
     const expected = ["Skip to content", "Salvage Rights, back to Games", "Games", "About", "Settings"].map((name) => ({
       name,
@@ -152,25 +156,24 @@ test.describe("dev edition", () => {
 });
 
 test.describe("free edition", () => {
-  test("the landing page shows one tile, large, and its link opens the game's first page", async ({ page }) => {
+  test("both families are openable, and the Ten Thousand Fleets tile opens Tacticalis", async ({ page }) => {
     await page.goto(`${FREE}/`);
-    const tile = page.getByTestId("family-tile");
-    await expect(tile).toHaveCount(1);
-    await expect(tile).toHaveAttribute("data-size", "single");
+    // Both families have a ready game now, so the page shows two tiles and no coming-soon card.
+    await expect(page.getByTestId("family-tile")).toHaveCount(2);
+    await expect(page.getByTestId("family-coming")).toHaveCount(0);
     await expect(page.getByText("The first game is on its way. There is nothing to open yet.")).toHaveCount(0);
-    // The family with no game yet sits under it, marked coming soon, with its key art, and is not a link.
-    const coming = page.getByTestId("family-coming");
-    await expect(coming).toHaveCount(1);
-    await expect(coming.getByRole("heading", { name: "Ten Thousand Fleets" })).toBeVisible();
-    await expect(coming.getByText("Coming soon")).toBeVisible();
-    await expectPage(coming.getByRole("img")).toBeVisible();
-    await expect(coming.getByRole("link")).toHaveCount(0);
+    // Ten Thousand Fleets now holds two games, so its tile is a box and Tacticalis is the link inside it.
+    const tile = page.locator('[data-testid="family-tile"]').filter({ hasText: "Ten Thousand Fleets" });
+    await expect(tile).toBeVisible();
+    const tacticalis = tile.getByRole("link", { name: "Tacticalis, Ten Thousand Fleets" });
+    await expect(tacticalis).toHaveAttribute("href", /\/ten-thousand-fleets\/tacticalis\/home$/);
     await page.setViewportSize({ width: 320, height: 700 });
     const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
     expect(widths.scroll).toBe(widths.client);
-    await page.getByRole("main").getByRole("link").first().click();
-    const heading = page.getByRole("heading", { level: 1 });
-    await expect(heading).toBeVisible();
-    await expect(heading).not.toHaveText("Nothing here");
+    await tacticalis.click();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ten Thousand Fleets: Tacticalis");
+    // The placeholder key art now lives on the game's own page, with its credit.
+    await expectPage(page.getByRole("img", { name: /jungle cliff/ }));
+    await expect(page.getByText(/DreamUp/)).toBeVisible();
   });
 });

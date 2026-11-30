@@ -3,9 +3,34 @@
 export type Environment = "ground" | "space";
 export type RangeBand = "knife" | "close" | "short" | "medium" | "long" | "extreme" | "strategic";
 export type Facing = "front" | "side" | "rear";
+/** A warship's arcs. A table game may use the simplified front/side/rear instead; see `arcsFor`. */
+export type SpaceArc = "fore" | "aft" | "port" | "starboard" | "dorsal" | "ventral";
+export type Arc = Facing | SpaceArc;
 export type UnitClass = "mech" | "infantry" | "vehicle" | "air" | "spacecraft";
 export type Quality = "green" | "regular" | "veteran" | "elite";
-export type WeaponTrait = "energy" | "ballistic" | "missile" | "anti-missile" | "anti-air" | "capital";
+export type WeaponTrait =
+  | "energy"
+  | "ballistic"
+  | "missile"
+  | "anti-missile"
+  | "anti-air"
+  | "capital"
+  | "psionic"
+  | "stun"
+  /** Can fire without line of sight when a spotter sees the target; minimum range applies. */
+  | "indirect"
+  /** May fire as an off-table barrage; see `support.ts`. */
+  | "artillery"
+  /** A hit forces a morale check even when it does not penetrate. */
+  | "suppression"
+  /** Damages every stand in the target hex, not just one. */
+  | "area"
+  /** May be laid as a hex marker instead of fired at a unit. */
+  | "mine"
+  /** A penetrating hit drains one battery charge from the target. */
+  | "ion"
+  /** +1 WR against infantry. */
+  | "anti-personnel";
 
 /** A weapon's rating is what it rolls against a target's defensive rating. Damage is what gets through. */
 export interface Weapon {
@@ -16,6 +41,8 @@ export interface Weapon {
   readonly mass: number;
   /** Effective range in kilometres, by environment. A weapon with no entry cannot fire there. */
   readonly rangeKm: Partial<Record<Environment, number>>;
+  /** Closest useful range in kilometres. Indirect weapons cannot hit inside it. */
+  readonly minRangeKm?: number;
   /** Battery charge spent per shot; absent for ballistic and missile weapons. */
   readonly battery?: number;
   readonly ammoPerTon?: number;
@@ -52,7 +79,10 @@ export interface UnitDesign {
   /** A space frame: no legs, so the chassis is lighter and fuel replaces walking. */
   readonly zeroG?: boolean;
   readonly armourTypeId: string;
-  readonly defence: Readonly<Record<Facing, Defence>>;
+  /** Only the arcs this record carries: front/side/rear, or a warship's six. */
+  readonly defence: Readonly<Partial<Record<Arc, Defence>>>;
+  /** The arcs to print and play with. Absent means the simplified front/side/rear. */
+  readonly arcs?: readonly Arc[];
   readonly weapons: readonly MountedWeapon[];
   readonly batteries?: number;
   readonly fuelTons?: number;

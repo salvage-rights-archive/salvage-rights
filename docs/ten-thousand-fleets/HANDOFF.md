@@ -6,7 +6,7 @@ Repo: `salvage-rights-archive/salvage-rights`.
 This is the pickup point for the next session, including a cloud session. A short entry point lives at the repo
 root in `AGENTS.md`; this file is the detailed handoff.
 
-The game rules are built and tested; the app UI is not built. The package is proprietary and must stay that way
+The game rules and the Tacticalis and Roleplay pages are built and tested. The package is proprietary and must stay that way
 until David Niemitz says otherwise in writing.
 
 ## 1. Where the work stands
@@ -20,27 +20,27 @@ Built:
   VTOLs/air, small craft, and warships.
 - Validation, Requisition points, a starting weapon/armour catalogue, and worked units for every class.
 - A player-facing rules reference and updated design documents.
+- The Tacticalis app skeleton: `home`, `rules`, `builder`, `force`, `sheet`, `play` and `print` pages, a device
+  store for units, force and play state, and a printed record sheet whose equipment sits above a paper doll.
+- A pilot record with base skills, the four academy peoples (Human, Torean, Alu'kan, LeShaii), psychics and
+  cybernetics kept exclusive, and an optional RPG layer; terrain and star-class data for map tiles.
 
 Not built:
 
-- Any UI, route, builder page, record sheet, or print layout.
-- The family manifest is still `ready: false` with no game routes.
-- Hex movement, initiative, terrain, scenario objectives, live ammo/battery tracking, and boarding procedures.
-- A playable 10KF screen. The public `free` build carries the family as a coming-soon tile, with its
-  key art and proprietary license line; the tile is not a link because the family has no game routes yet.
-- A 10KF record sheet, builder or table interface. The standalone `ten-thousand-fleets` edition builds,
-  but it is not the edition currently deployed.
+- Hex movement, initiative, scenario objectives and boarding procedures.
+- Map tiles or a tile builder; the terrain data and the plan exist, the art does not.
+- RPG advancement, saved character rosters, and multi-crew rosters.
+- Final artwork, and the setting's real race names and psychic powers (waiting on David).
 
 ### Public site today
 
 - https://salvage-rights-archive.github.io/salvage-rights/ serves `dist/free` from `main`.
-- The page carries two family cards: **BattleTech** (GPL) and **Ten Thousand Fleets** (proprietary,
-  coming soon). Each keeps its own license; the free build does not relicense 10KF.
+- The page carries two family cards: **BattleTech** (GPL) and **Ten Thousand Fleets** (proprietary). Each keeps
+  its own license; the free build does not relicense 10KF.
 - The BattleTech card is labelled **unofficial** and names the games its tools cover. The 10KF card describes
   the combined-arms, long-range, WR/DR game and carries a proprietary license line.
-- The 10KF card uses AI-generated placeholder key art until David supplies final artwork; the card credits it
-  as placeholder. The old crest is kept in the package for later use.
-- The 10KF card is not a link until the family has game routes.
+- The 10KF card is a box with two games now: **Tacticalis** and **Roleplay**. The AI-generated placeholder key art
+  sits on the Tacticalis home page, where the credit stays visible. The old crest is kept for later use.
 
 ## 2. The rules in brief
 
@@ -165,18 +165,14 @@ notice, and do not add an open-source licence to that package.
 2. Run `npm ci`, then the verification commands in section 4.
 3. Read `RULES.md` and the design docs before changing numbers; the rules tests encode the current intent.
 4. Confirm the split: `npm run build:tkf` builds the standalone proprietary site. `npm run build:free`
-   carries BattleTech and the 10KF coming-soon tile; 10KF must stay under its own proprietary notice in that
-   build, never relicensed by the free build.
-5. Build the app layer next:
-   - Add game routes to the family manifest (`home`, `rules`, `builder`, `force`, `play`, `print`) and flip
-     `ready`.
-   - Build the unit builder on `buildUnit` and `validateUnit`; show findings live but allow saving an illegal
-     record.
-   - Add the record sheet and print layout.
-   - Add force roster totals from `requisitionValue`.
-   - Add a turn tracker for integrity, DR, battery, and ammo.
-6. Add the table procedures still missing: movement/terrain, initiative, scenarios, boarding.
-7. Then run the full `npm test`, `npm run check`, and a browser pass.
+   carries BattleTech and the openable Tacticalis pages; 10KF must stay under its own proprietary notice in
+   that build, never relicensed by the free build.
+5. Next work, in order:
+   - Decide the map scale (100 m or 1 km hex) and draw the first tile set from `04-terrain-and-maps.md`.
+   - Add initiative, movement/terrain costs, scenario objectives, then boarding.
+   - Confirm the class lists, powers and cybernetics when David replies; the four people names are already canon.
+   - Keep every number in the `src/data/` tables so a fix is a data edit, not a rework.
+6. Then run the full `npm test`, `npm run check`, and a browser pass.
 
 ## 8. Cautions
 

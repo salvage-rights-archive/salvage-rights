@@ -1,0 +1,340 @@
+// The rules reference. Every table is rendered from the same constants the engine uses, so a corrected number shows
+// here and in play together, with no second copy to drift.
+import { ARMOUR_TYPES, WEAPONS } from "../rules/catalog";
+import { GROUND_BANDS, SPACE_BANDS } from "../rules/ranges";
+import { arcLabel, GROUND_ARCS, SPACE_ARCS } from "../rules/arcs";
+import { terrainFor } from "../data/terrain";
+import { FORMATION_SIZE } from "../data/formations";
+import { PILOT_RACES, PSYCHIC_POWERS } from "../data/pilots";
+import { THREATS } from "../rules/threats";
+import { indirectTargetNumber, indirectWeapons, isArtillery } from "../rules/support";
+import { hitsToOpen } from "../rules/calibration";
+
+const STRESS_WEAPONS = ["light-laser", "medium-laser", "heavy-laser", "railgun", "naval-laser"];
+const STRESS_DRS = [4, 6, 9, 12, 16];
+
+const bandText = (maxKm: number): string =>
+  maxKm === Number.POSITIVE_INFINITY ? "beyond" : maxKm >= 1000 ? `${String(maxKm / 1000)} thousand km` : `${String(maxKm)} km`;
+
+function BandTable({ title, rows }: { readonly title: string; readonly rows: typeof GROUND_BANDS }) {
+  return (
+    <table className="tkf-table">
+      <caption>{title}</caption>
+      <thead>
+        <tr>
+          <th scope="col">Band</th>
+          <th scope="col">Up to</th>
+          <th scope="col">Target modifier</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((row) => (
+          <tr key={row.band}>
+            <th scope="row">{row.band}</th>
+            <td>{bandText(row.maxKm)}</td>
+            <td>+{String(row.modifier)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
+
+export default function RulesPage() {
+  return (
+    <div className="sr-page tkf">
+      <h1>Tacticalis rules reference</h1>
+      <p className="tkf-lead">
+        Every attack, Piloting action and opposed test uses 2D6. This page is the table's copy of the numbers the app
+        uses; the full rules are in the game's rulebook.
+      </p>
+
+      <section className="tkf-section" aria-labelledby="tkf-check">
+        <h2 id="tkf-check">The check</h2>
+        <p>
+          Roll 2D6 against <strong>8 + range band + target movement + cover − Gunnery</strong>, kept between 2 and 12.
+          A natural 2 always fails; a natural 12 always hits. Gunnery runs 1 (green) to 6 (elite); the default pilot is 4.
+        </p>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-range">
+        <h2 id="tkf-range">Range</h2>
+        <div className="tkf-tables">
+          <BandTable title="Ground bands" rows={GROUND_BANDS} />
+          <BandTable title="Space bands" rows={SPACE_BANDS} />
+        </div>
+        <p className="tkf-hint">A weapon must also be inside its own effective range, not merely inside the band.</p>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-damage">
+        <h2 id="tkf-damage">Damage</h2>
+        <p>
+          Each facing has a defensive rating (DR) and an integrity track. A weapon whose rating (WR) reaches the DR gets
+          through and takes integrity; a lower WR strips one DR from that facing instead. A penetrating hit with damage 2
+          or more, or a margin of 5 or more, rolls a critical.
+        </p>
+        <table className="tkf-table">
+          <caption>Critical table (2D6)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Roll</th>
+              <th scope="col">Effect</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">2–3</th><td>Weapon</td></tr>
+            <tr><th scope="row">4–5</th><td>Mobility</td></tr>
+            <tr><th scope="row">6–7</th><td>Sensors</td></tr>
+            <tr><th scope="row">8</th><td>Power</td></tr>
+            <tr><th scope="row">9–10</th><td>Crew</td></tr>
+            <tr><th scope="row">11–12</th><td>Catastrophic</td></tr>
+          </tbody>
+        </table>
+        <table className="tkf-table">
+          <caption>Hits to open a facing (DR − WR)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Weapon</th>
+              {STRESS_DRS.map((dr) => (
+                <th scope="col" key={dr}>
+                  DR {String(dr)}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {STRESS_WEAPONS.map((id) => {
+              const weapon = WEAPONS.find((entry) => entry.id === id);
+              if (!weapon) return null;
+              return (
+                <tr key={id}>
+                  <th scope="row">{weapon.name}</th>
+                  {STRESS_DRS.map((dr) => {
+                    const hits = hitsToOpen(weapon.rating, dr);
+                    return <td key={dr}>{hits === 0 ? "opens at once" : String(hits)}</td>;
+                  })}
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+        <p className="tkf-hint">
+          A stripping hit lowers the facing by one. Equal or higher ratings open it at once, so this table is the
+          playtest dial: raise DR to slow the fight down, lower it to speed it up.
+        </p>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-arcs">
+        <h2 id="tkf-arcs">Facings and arcs</h2>
+        <p>
+          The table game uses three facings for every unit: {GROUND_ARCS.map(arcLabel).join(", ")}. A warship may use its
+          six space arcs instead: {SPACE_ARCS.map(arcLabel).join(", ")}. A record carries only the arcs its sheet prints.
+        </p>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-weapons">
+        <h2 id="tkf-weapons">Weapons</h2>
+        <table className="tkf-table">
+          <caption>Starting catalogue</caption>
+          <thead>
+            <tr>
+              <th scope="col">Weapon</th>
+              <th scope="col">WR</th>
+              <th scope="col">Damage</th>
+              <th scope="col">Mass (t)</th>
+              <th scope="col">Ground / space range</th>
+              <th scope="col">Battery</th>
+              <th scope="col">Ammo per tonne</th>
+            </tr>
+          </thead>
+          <tbody>
+            {WEAPONS.map((weapon) => (
+              <tr key={weapon.id}>
+                <th scope="row">{weapon.name}</th>
+                <td>{String(weapon.rating)}</td>
+                <td>{String(weapon.damage)}</td>
+                <td>{String(weapon.mass)}</td>
+                <td>{weapon.rangeKm.ground === undefined ? "—" : bandText(weapon.rangeKm.ground)} / {weapon.rangeKm.space === undefined ? "—" : bandText(weapon.rangeKm.space)}</td>
+                <td>{weapon.battery ?? "—"}</td>
+                <td>{weapon.ammoPerTon ?? "—"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-armour">
+        <h2 id="tkf-armour">Armour</h2>
+        <table className="tkf-table">
+          <caption>Armour types</caption>
+          <thead>
+            <tr>
+              <th scope="col">Type</th>
+              <th scope="col">Tonnes per DR</th>
+              <th scope="col">Maximum DR per facing</th>
+            </tr>
+          </thead>
+          <tbody>
+            {ARMOUR_TYPES.map((armour) => (
+              <tr key={armour.id}>
+                <th scope="row">{armour.name}</th>
+                <td>{String(armour.massPerRating)}</td>
+                <td>{String(armour.maxRating)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-build">
+        <h2 id="tkf-build">Construction</h2>
+        <p>
+          Every class spends a mass budget in tonnes on a chassis, armour, weapons, batteries, fuel and 5% support. The
+          parts may use less than the budget, never more. Requisition is the table's price: mass and weapons and armour
+          for ground units, a fleet scale for spacecraft, times the crew's quality.
+        </p>
+        <p>
+          Infantry are organised in squads of {String(FORMATION_SIZE)}; aircraft and spacecraft in flights of{" "}
+          {String(FORMATION_SIZE)}. A formation under strength is legal and is marked incomplete.
+        </p>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-terrain">
+        <h2 id="tkf-terrain">Terrain</h2>
+        <p>
+          Terrain adds its cover to the attacker's target number and sets what one hex costs to enter. Space terrain does
+          the same for a fleet action.
+        </p>
+        <div className="tkf-tables">
+          {(["ground", "space"] as const).map((environment) => (
+            <table className="tkf-table" key={environment}>
+              <caption>{environment === "ground" ? "Ground terrain" : "Space terrain"}</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Terrain</th>
+                  <th scope="col">Cover</th>
+                  <th scope="col">MP per hex</th>
+                  <th scope="col">Blocks sight</th>
+                </tr>
+              </thead>
+              <tbody>
+                {terrainFor(environment).map((terrain) => (
+                  <tr key={terrain.id}>
+                    <th scope="row">{terrain.name}</th>
+                    <td>+{String(terrain.cover)}</td>
+                    <td>{String(terrain.moveCost)}</td>
+                    <td>{terrain.blocksLineOfSight ? "Yes" : "No"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          ))}
+        </div>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-pilots">
+        <h2 id="tkf-pilots">Pilots and psychics</h2>
+        <p>
+          Every pilot has base Gunnery and Piloting, whatever else is in play. A pilot flies only the classes its race
+          flies. A psychic has one power per game and cannot take cybernetics; a cybernetic adds to a base skill. The
+          role-playing layer is optional and adds skills and edges on top of the base record.
+        </p>
+        <table className="tkf-table">
+          <caption>Racial traits (proposal)</caption>
+          <thead>
+            <tr>
+              <th scope="col">People</th>
+              <th scope="col">Trait</th>
+              <th scope="col">Effect</th>
+            </tr>
+          </thead>
+          <tbody>
+            {PILOT_RACES.flatMap((race) =>
+              race.traits.map((trait) => (
+                <tr key={trait.id}>
+                  <th scope="row">{race.name}</th>
+                  <td>{trait.name}</td>
+                  <td>{trait.effect}</td>
+                </tr>
+              )),
+            )}
+          </tbody>
+        </table>
+        <p className="tkf-hint">A Navigator is the exception: a Guild bridge officer who keeps one power, takes no implants, and cannot pilot a unit.</p>
+        <ul className="tkf-list">
+          {PSYCHIC_POWERS.map((power) => (
+            <li key={power.id}>
+              <strong>{power.name}</strong> — {power.effect}
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-threats">
+        <h2 id="tkf-threats">Threats</h2>
+        <p>
+          Four kinds of enemy, all proposal. A threat that can be attacked carries facings and is resolved with the
+          same attack rules; a threat with no body is a scenario piece.
+        </p>
+        <table className="tkf-table">
+          <caption>Threat catalogue</caption>
+          <thead>
+            <tr>
+              <th scope="col">Threat</th>
+              <th scope="col">Kind</th>
+              <th scope="col">What it does</th>
+            </tr>
+          </thead>
+          <tbody>
+            {THREATS.map((threat) => (
+              <tr key={threat.id}>
+                <th scope="row">{threat.name}</th>
+                <td>{threat.kind}</td>
+                <td>{threat.traits.map((trait) => trait.name).join(", ")}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-support">
+        <h2 id="tkf-support">Support weapons and artillery</h2>
+        <p>
+          Mortars and guns fire at a hex, not a facing. An indirect shot is {String(indirectTargetNumber(0))} against a
+          blind medium target, reduced to {String(indirectTargetNumber(0, 2, 2))} by two spotters and two ranging shots.
+          Inside a weapon&apos;s minimum range it cannot fire at all; a miss scatters 1D6 hexes and hits nothing.
+        </p>
+        <table className="tkf-table">
+          <caption>Indirect and support weapons (proposal)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Weapon</th>
+              <th scope="col">WR</th>
+              <th scope="col">Damage</th>
+              <th scope="col">Range</th>
+              <th scope="col">Minimum</th>
+              <th scope="col">Role</th>
+            </tr>
+          </thead>
+          <tbody>
+            {indirectWeapons().map((weapon) => (
+              <tr key={weapon.id}>
+                <th scope="row">{weapon.name}</th>
+                <td>{String(weapon.rating)}</td>
+                <td>{String(weapon.damage)}</td>
+                <td>{String(weapon.rangeKm.ground ?? 0)} km</td>
+                <td>{weapon.minRangeKm === undefined ? "—" : `${String(weapon.minRangeKm)} km`}</td>
+                <td>{isArtillery(weapon) ? "Off-table barrage" : "Indirect fire"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p className="tkf-hint">
+          Suppression: a hit from a squad automatic weapon or heavy machine gun forces a morale check at 8 + its damage
+          (9 for a heavy machine gun), whether or not it penetrated. Artillery is called at the start of a turn and
+          lands at the end of it; a scenario sets the battery budget.
+        </p>
+      </section>
+    </div>
+  );
+}

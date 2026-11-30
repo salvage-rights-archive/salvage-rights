@@ -1,0 +1,476 @@
+// Tacticalis pages. Everything is scoped to .tkf so the family does not restyle the host, and every colour falls back
+// to a readable value when a host token is absent. Print hides the frame and keeps a sheet to a page.
+
+.tkf {
+  --tkf-line: var(--sr-line, #3c4a46);
+  --tkf-panel: var(--sr-panel, rgba(255, 255, 255, 0.04));
+  --tkf-ink: var(--sr-ink, #e9e7df);
+  --tkf-muted: var(--sr-muted, #a9b3ae);
+  --tkf-accent: var(--sr-accent, #7fb7a4);
+  --tkf-warn: var(--sr-warn, #d9a05b);
+  max-width: 60rem;
+}
+
+.tkf-lead {
+  font-size: 1.05rem;
+  color: var(--tkf-muted);
+}
+
+.tkf-section {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--tkf-line);
+}
+
+.tkf-modes {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  margin-top: 1.5rem;
+}
+
+.tkf-card {
+  padding: 1rem;
+  border: 1px solid var(--tkf-line);
+  background: var(--tkf-panel);
+
+  h2 {
+    margin-top: 0;
+  }
+}
+
+.tkf-links,
+.tkf-list,
+.tkf-findings,
+.tkf-track__arcs {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.tkf-list {
+  list-style: none;
+  padding-left: 0;
+
+  &__row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 0.35rem 0;
+    border-bottom: 1px solid var(--tkf-line);
+  }
+}
+
+.tkf-hint {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--tkf-muted);
+}
+
+.tkf-problem {
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid var(--tkf-warn);
+  color: var(--tkf-warn);
+}
+
+.tkf-ok {
+  color: var(--tkf-accent);
+}
+
+.tkf-badge {
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--tkf-warn);
+  color: var(--tkf-warn);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.tkf-grid {
+  display: grid;
+  gap: 0.75rem 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+
+  &--arcs {
+    grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+  }
+}
+
+.tkf-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+
+  label,
+  > span {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--tkf-muted);
+  }
+
+  input,
+  select {
+    padding: 0.4rem 0.5rem;
+    border: 1px solid var(--tkf-line);
+    background: transparent;
+    color: inherit;
+    font: inherit;
+  }
+}
+
+.tkf-check {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.tkf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.tkf-button {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--tkf-accent);
+  background: var(--tkf-accent);
+  color: #101614;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+
+  &--quiet {
+    background: transparent;
+    color: var(--tkf-ink);
+    border-color: var(--tkf-line);
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.tkf-stepper {
+  display: inline-flex;
+  gap: 0.25rem;
+  align-items: center;
+
+  output {
+    min-width: 2ch;
+    text-align: center;
+  }
+
+  .tkf-button {
+    padding: 0.1rem 0.45rem;
+  }
+}
+
+.tkf-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5rem 0 1rem;
+  font-size: 0.9rem;
+
+  caption {
+    text-align: left;
+    font-weight: 700;
+    padding-bottom: 0.35rem;
+  }
+
+  th,
+  td {
+    padding: 0.3rem 0.45rem;
+    border-bottom: 1px solid var(--tkf-line);
+    text-align: left;
+    vertical-align: top;
+  }
+
+  thead th {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--tkf-muted);
+  }
+}
+
+.tkf-tables {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+}
+
+.tkf-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin: 0.5rem 0 1rem;
+
+  div {
+    min-width: 8rem;
+  }
+
+  dt {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--tkf-muted);
+  }
+
+  dd {
+    margin: 0;
+    font-weight: 700;
+  }
+}
+
+.tkf-total {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.tkf-equipment {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  &__row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.35rem 0;
+    border-bottom: 1px solid var(--tkf-line);
+
+    &--on {
+      background: var(--tkf-panel);
+    }
+  }
+
+  &__name {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+// The paper doll: silhouette above, armour track below.
+.tkf-doll {
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--tkf-line);
+  background: var(--tkf-panel);
+
+  &__art {
+    display: block;
+    width: 100%;
+    max-width: 24rem;
+    height: auto;
+    margin: 0 auto;
+    fill: var(--tkf-ink);
+    opacity: 0.9;
+  }
+
+  &__caption {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    text-align: center;
+    color: var(--tkf-muted);
+  }
+
+  &__arcs {
+    display: grid;
+    gap: 0.35rem;
+    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+    list-style: none;
+    margin: 0.75rem 0 0;
+    padding: 0;
+  }
+}
+
+.tkf-arc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.5rem;
+  align-items: baseline;
+  padding: 0.3rem 0.5rem;
+  border: 1px solid var(--tkf-line);
+
+  &__name {
+    font-weight: 700;
+  }
+
+  &__value {
+    font-size: 0.85rem;
+    color: var(--tkf-muted);
+  }
+
+  &--live {
+    align-items: center;
+  }
+}
+
+.tkf-sheet {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 2px solid var(--tkf-line);
+
+  &__head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    align-items: baseline;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--tkf-line);
+    padding-bottom: 0.5rem;
+
+    h2 {
+      margin: 0;
+    }
+  }
+
+  h3 {
+    margin-bottom: 0.35rem;
+  }
+}
+
+.tkf-formations {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+}
+
+.tkf-formation {
+  padding: 0.75rem;
+  border: 1px solid var(--tkf-line);
+
+  h3 {
+    margin-top: 0;
+  }
+}
+
+.tkf-turn {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+
+  &__number {
+    font-size: 1.8rem;
+    font-weight: 700;
+    min-width: 2ch;
+    text-align: center;
+  }
+}
+
+.tkf-tracker {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+}
+
+.tkf-track {
+  padding: 0.75rem;
+  border: 1px solid var(--tkf-line);
+
+  &__head {
+    display: flex;
+    gap: 0.5rem;
+    align-items: baseline;
+    justify-content: space-between;
+
+    h3 {
+      margin: 0;
+    }
+  }
+
+  &__counters p {
+    margin: 0.35rem 0;
+  }
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .sr-skip,
+  .sr-pwa,
+  .tkf-noprint,
+  .sr-frame > header,
+  .sr-frame > footer {
+    display: none !important;
+  }
+
+  .sr-content,
+  .tkf {
+    max-width: none;
+    padding: 0;
+  }
+
+  .tkf {
+    --tkf-line: #666;
+    --tkf-panel: #fff;
+    --tkf-ink: #000;
+    --tkf-muted: #333;
+  }
+
+  .tkf-sheet,
+  .tkf-formation,
+  .tkf-track {
+    border-color: #666;
+    break-inside: avoid;
+  }
+
+  .tkf-doll {
+    background: #fff;
+
+    &__art {
+      fill: #000;
+      opacity: 1;
+    }
+  }
+
+  .tkf-print__sheet {
+    page-break-after: always;
+
+    &:last-child {
+      page-break-after: auto;
+    }
+  }
+
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+}
+
+.tkf-banner {
+  margin: 1rem 0 0;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--tkf-line);
+  }
+
+  figcaption {
+    margin-top: 0.35rem;
+  }
+}
+
+@media print {
+  .tkf-banner {
+    display: none;
+  }
+}

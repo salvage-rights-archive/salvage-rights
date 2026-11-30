@@ -5,7 +5,7 @@
 import { weaponById } from "./catalog";
 import { check, clampTargetNumber, defaultRng, roll2D6, type Rng } from "./dice";
 import { bandFor, inRange, rangeModifier } from "./ranges";
-import type { Defence, Environment, Facing, RangeBand, UnitDesign, Weapon } from "./types";
+import type { Arc, Defence, Environment, RangeBand, UnitDesign, Weapon } from "./types";
 
 export type CriticalEffect = "weapon" | "mobility" | "sensors" | "power" | "crew" | "catastrophic";
 
@@ -15,7 +15,7 @@ export interface AttackInput {
   readonly distanceKm: number;
   readonly environment: Environment;
   readonly target: UnitDesign;
-  readonly facing: Facing;
+  readonly facing: Arc;
   /** The target's movement modifier, already worked out by the table. */
   readonly targetMovement?: number;
   /** Terrain and smoke modifier, already worked out by the table. */
@@ -55,14 +55,17 @@ export const attackTargetNumber = (band: RangeBand, gunnery: number, targetMovem
   clampTargetNumber(8 + rangeModifier(band) + targetMovement + cover - gunnery);
 
 /**
- * Resolve one weapon against one facing. Missing weapon ids return undefined; an out-of-range shot
- * returns a result with `inRange: false` so the caller can report it without treating it as a miss.
+ * Resolve one weapon against one arc. A missing weapon, or an arc the record does not carry, returns
+ * undefined; an out-of-range shot returns a result with `inRange: false` so the caller can report it
+ * without treating it as a miss.
  */
 export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
   const weapon = weaponById(input.weaponId);
   if (!weapon) return undefined;
   const band = bandFor(input.distanceKm, input.environment);
+  // A record only carries the arcs it prints; an attack on an arc it does not have is not a shot we can resolve.
   const defenceBefore = input.target.defence[input.facing];
+  if (!defenceBefore) return undefined;
   const targetNumber = attackTargetNumber(band, input.attackerGunnery, input.targetMovement, input.cover);
 
   if (!inRange(weapon, input.distanceKm, input.environment)) {
@@ -104,12 +107,8 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
   };
 };
 
-/** Replace one facing's defence after an attack, leaving the rest of the record untouched. */
-export const withDefence = (unit: UnitDesign, facing: Facing, defence: Defence): UnitDesign => ({
+/** Replace one arc's defence after an attack, leaving the rest of the record untouched. */
+export const withDefence = (unit: UnitDesign, facing: Arc, defence: Defence): UnitDesign => ({
   ...unit,
-  defence: {
-    front: facing === "front" ? defence : unit.defence.front,
-    side: facing === "side" ? defence : unit.defence.side,
-    rear: facing === "rear" ? defence : unit.defence.rear,
-  },
+  defence: { ...unit.defence, [facing]: defence },
 });

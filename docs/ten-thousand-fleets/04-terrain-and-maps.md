@@ -1,0 +1,147 @@
+# Ten Thousand Fleets — terrain and map tiles
+
+Status: proposal, 2026-11-30. Companion to [`RULES.md`](../../packages/family-ten-thousand-fleets/RULES.md) and
+[`01-game-design.md`](01-game-design.md). The data tables behind this plan are in
+`packages/family-ten-thousand-fleets/src/data/terrain.ts`; the plan covers what has to be *decided and drawn*
+before the table has maps to play on.
+
+## 1. What a tile has to answer
+
+A player needs three things from a map: where a unit can stand, what is between it and the enemy, and what the
+light is doing. Every tile therefore carries the same record, whether it is printed or drawn on a screen:
+
+| Field | Why it is on the tile |
+| --- | --- |
+| Terrain type | Sets cover, movement cost and whether line of sight is blocked |
+| Star class | Sets the colour and quality of the light, and therefore how far a unit can see and be seen |
+| Time of day | Day, dusk or night; night costs a band of visibility without sensors |
+| Elevation or depth | A ridge, a rooftop, a seabed: what can see over or under what |
+| Water state | Shallow (crossable), deep (impassable to most ground units), or dry |
+| Special feature | A bridge, a fuel dump, a landing pad: an objective hook, not a rule |
+
+The first three are already modelled in code. Elevation, water state and special features are tile metadata for the
+map layer; they do not change a unit's record.
+
+## 2. The ground set
+
+Nine terrain types, which is enough for a first box and keeps a table's reference card to one side.
+
+| Terrain | Cover | MP per hex | Blocks sight | What it is for |
+| --- | --- | --- | --- | --- |
+| Countryside | +0 | 1 | No | The fast lane; almost nothing to hide behind |
+| Rural | +1 | 1 | No | Fields, hedges, outbuildings; light cover with open lanes |
+| Urban | +2 | 1 | Yes | Streets and blocks; hard cover, short sight lines, rubble as rough ground |
+| Industrial | +2 | 2 | Yes | Tanks, gantries, pipework; cover for infantry, rough for vehicles |
+| Hilly | +1 | 2 | Yes | Crest lines; hull-down positions and sight over low ground |
+| Woody | +2 | 2 | Yes | Trees break sight at range and slow everything; infantry's ground |
+| Mountainous | +2 | 3 | Yes | Passes and ridges; slowest ground, best cover |
+| Shallow water | +0 | 2 | No | Crossable by 'Mechs and vehicles; infantry exposed and slow |
+| Deep water | +0 | 4 | No | Impassable to most ground units; a map edge or a bridge decides the battle |
+
+Two notes for the artists and the tile builder:
+
+- **Cover is a target-number modifier, not a save.** A tile's cover adds to the attacker's number; a unit does not
+  "stand in cover" as a separate state.
+- **Deep water is a boundary, not a slow lane.** Treat it as impassable unless a scenario says otherwise (bridges,
+  fords, amphibious units). The 4 MP figure exists so a hover or amphibious unit has a price, not so a 'Mech can wade.
+
+## 3. The space set
+
+| Terrain | Cover | MP per hex | Blocks sight | What it is for |
+| --- | --- | --- | --- | --- |
+| Open space | +0 | 1 | No | Range and thrust decide everything |
+| Debris field | +1 | 1 | No | Light cover against sensors and missiles; Piloting check at high thrust |
+| Asteroid field | +2 | 2 | Yes | Hard cover and collision risk; the ambush ground |
+| Nebula | +2 | 1 | Yes | Blocks sensors beyond Short; no lock, no long-range fire without a scout |
+| Planetary ring | +1 | 2 | Yes | Cover from above and below, none along the ring |
+| Gravity well | +0 | 2 | No | Thrust spent holding orbit; a failed Piloting check drops a unit a band |
+
+Space needs one more decision before tiles are drawn: whether a fleet action is played on a **plane** (a hex mat,
+ring and gravity well as terrain) or in **three dimensions** (dorsal and ventral arcs imply a volume). The record
+model supports six arcs, but a flat mat can only show four of them honestly. Proposal for release one: flat mat with
+the six arcs treated as four sides plus "above" and "below" markers. A true 3D map is a later digital feature.
+
+## 4. Light: most suns are not yellow
+
+This matters more for the digital map, but a printed tile should say what light it is under, because visibility and
+colour are part of the setting. The distribution below is the ordinary main-sequence one, and it is deliberately not
+"yellow by default".
+
+| Class | Colour | Rough share | Light on the table |
+| --- | --- | --- | --- |
+| M | Red dwarf | ~76% | Dim red-orange, long shadows, muted colour, poor visibility at range |
+| K | Orange dwarf | ~12% | Warm orange; the usual habitable light |
+| G | Yellow dwarf | ~8% | The familiar yellow-white; uncommon, not the default |
+| F | White | ~3% | Bright white, hard shadows, glare |
+| A | Blue-white | ~0.6% | Cold and very bright |
+| B | Blue | ~0.13% | Harsh blue, rare |
+| O | Blue giant | ~0.003% | Blinding at close range |
+
+Consequences for the plan:
+
+- **Default tile light is M.** A box of tiles that is mostly yellow is wrong for this setting; the ordinary map is
+  lit by a red or orange star.
+- **The digital map tints from the star.** A renderer takes the star's colour, not a fixed daylight white, and shifts
+  the terrain palette toward it. A red-dwarf jungle is not the same green as a G-star jungle.
+- **Print carries the light in words, not ink.** A caption strip on each tile ("M — red dwarf, day") is enough;
+  tinting whole print runs by star class multiplies the SKUs for little gain. If tinted tiles are wanted later, do it
+  as an optional overlay pack, not the base set.
+- **Dusk and night are tile states, not new art.** Dusk raises the defender's cover by one; night costs a band of
+  visibility without sensors or illumination.
+
+The sun's colour is also a cheap way to make two maps of the same terrain feel like different worlds, which is the
+point of a setting with ten thousand fleets.
+
+## 5. Scale: the open question the tiles depend on
+
+The range bands run from 100 m to 40 km on the ground and from 100 km to a light-second in space. No single hex size
+serves both ends of that.
+
+Proposal: **two table scales**, with the same tiles used at either.
+
+- **Tactical scale — 1 hex = 100 m.** Knife and close bands are playable; short range is 15 hexes. Good for duels,
+  boarding actions and city fights.
+- **Engagement scale — 1 hex = 1 km.** Short to extreme bands are playable; 40 km is 40 hexes. Good for combined
+  arms and artillery.
+
+A tile is therefore **scale-free art plus scale-specific rules text**. The printed tile carries no range numbers; the
+reference card says what a hex is worth in the scenario. That keeps one box usable for both.
+
+## 6. Map sizes and tile mix
+
+First box, proposal:
+
+- **Two 17×22-hex maps** (roughly A1 at 5 cm hexes), printed double-sided: one rural/urban side, one hilly/woody side.
+  Two maps side by side give a 34×22 field, enough for a lance-scale engagement at tactical scale.
+- **A space mat** 22×17 hexes, with ring, debris and gravity-well overlays rather than separate printed sheets.
+- **Overlay pack**: bridges, fords, buildings, fuel dumps, landing pads, and objective markers. Overlays are cheaper
+  than more base maps and let a scenario change without new art.
+
+A workable tile mix for a generic ground map, by count: 35% countryside/rural, 20% urban/industrial, 20%
+hilly/woody, 10% mountainous, 10% water, 5% special. A water-heavy or city-heavy scenario is an overlay or a second
+map, not a different base box.
+
+For the digital map, the same mix becomes a weighted random fill with a guaranteed passable route between
+deployment zones. A map that cannot be crossed is not a map.
+
+## 7. What the digital map needs from the data
+
+The tile record is already the contract. A renderer needs, per hex: terrain id, elevation, water state, and the
+scenario's star class and time of day. From those it can derive cover, movement cost, line of sight and the light
+palette. No art asset is required for a first pass: flat colours per terrain, a hex grid, and a star-tinted light
+gradient are enough to play on.
+
+What is deliberately **not** in release one: a map editor, fog of war, destructible terrain, and 3D space. Those are
+digital-game features, and the delivery plan keeps release one a workshop and play aid.
+
+## 8. Open questions for David
+
+1. Which worlds and star classes do the starter scenarios use? A name and a star class per world is enough to draw
+   the first maps.
+2. Are the biomes above the ones the setting actually has, or are there others (crystal deserts, ocean worlds,
+   orbital habitats) that should replace some of them?
+3. Does the setting play fleet actions on a plane or in a volume? That decides whether the space mat is a hex mat or
+   a layered board.
+4. Should a printed tile name its world, or stay generic so one box serves every world?
+
+Until these are answered, the tables in `src/data/terrain.ts` are the authority and the printed tiles stay generic.
