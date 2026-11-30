@@ -10,6 +10,10 @@ export type SpaceArc =
 export type Arc = Facing | SpaceArc;
 export type UnitClass = "mech" | "infantry" | "vehicle" | "air" | "spacecraft";
 export type Quality = "green" | "regular" | "veteran" | "elite";
+/** Which battlefield a piece of gear belongs to. A class is offered only the gear of its own domain. */
+export type GearDomain = "ground" | "infantry" | "naval";
+/** Ground plate fits every class; warship plate fits only a spacecraft. */
+export type ArmourDomain = "ground" | "naval";
 export type WeaponTrait =
   | "energy"
   | "ballistic"
@@ -37,6 +41,8 @@ export type WeaponTrait =
 /** A weapon's rating is what it rolls against a target's defensive rating. Damage is what gets through. */
 export interface Weapon {
   readonly id: string;
+  /** ground: mechs, vehicles, aircraft. infantry: small arms and support weapons. naval: ship guns. */
+  readonly domain: GearDomain;
   readonly name: string;
   readonly rating: number;
   readonly damage: number;
@@ -53,6 +59,7 @@ export interface Weapon {
 
 export interface ArmourType {
   readonly id: string;
+  readonly domain: ArmourDomain;
   readonly name: string;
   /** Tonnes per point of defensive rating. */
   readonly massPerRating: number;

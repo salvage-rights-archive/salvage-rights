@@ -3,7 +3,12 @@
 // often wants to see the numbers before it fixes them.
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router";
-import { ARMOUR_TYPES, WEAPONS } from "../rules/catalog";
+import {
+  armourSectionsFor,
+  armourTypesFor,
+  canCarryWeapon,
+  weaponSectionsFor,
+} from "../rules/catalog";
 import {
   buildUnit,
   massOf,
@@ -36,12 +41,23 @@ interface Draft {
   weapons: { weaponId: string; count: number }[];
 }
 
-const CLASS_OPTIONS: readonly { value: UnitClass; label: string }[] = [
-  { value: "mech", label: "'Mech" },
-  { value: "vehicle", label: "Ground vehicle" },
-  { value: "infantry", label: "Infantry" },
-  { value: "air", label: "VTOL / air" },
-  { value: "spacecraft", label: "Spacecraft" },
+const CLASS_GROUPS: readonly {
+  readonly label: string;
+  readonly options: readonly { readonly value: UnitClass; readonly label: string }[];
+}[] = [
+  {
+    label: "Ground units",
+    options: [
+      { value: "mech", label: "'Mech" },
+      { value: "vehicle", label: "Ground vehicle" },
+      { value: "infantry", label: "Infantry" },
+      { value: "air", label: "VTOL / air" },
+    ],
+  },
+  {
+    label: "Naval units",
+    options: [{ value: "spacecraft", label: "Spacecraft" }],
+  },
 ];
 
 const QUALITY_OPTIONS: readonly { value: Quality; label: string }[] = [
@@ -92,6 +108,7 @@ function draftFrom(design: UnitDesign): Draft {
   for (const [arc, value] of Object.entries(design.defence)) {
     if (value) armour[arc as Arc] = value.rating;
   }
+  const armours = armourTypesFor(design.class);
   return {
     id: design.id,
     name: design.name,
@@ -102,16 +119,22 @@ function draftFrom(design: UnitDesign): Draft {
     thrust: design.thrust ?? 0,
     zeroG: design.zeroG ?? false,
     fullArcs: (design.arcs ?? []).length === SPACE_ARCS.length,
-    armourTypeId: design.armourTypeId,
+    armourTypeId: armours.some((entry) => entry.id === design.armourTypeId)
+      ? design.armourTypeId
+      : (armours[0]?.id ?? design.armourTypeId),
     crew: design.crew,
     transport: design.transport ?? 0,
     batteries: design.batteries ?? 0,
     fuelTons: design.fuelTons ?? 0,
     armour,
-    weapons: design.weapons.map((mounted) => ({
-      weaponId: mounted.weaponId,
-      count: mounted.count,
-    })),
+    // A record saved before gear was split by class may mount something its class no longer carries; drop it
+    // rather than print a hidden line that still spends mass.
+    weapons: design.weapons
+      .filter((mounted) => canCarryWeapon(design.class, mounted.weaponId))
+      .map((mounted) => ({
+        weaponId: mounted.weaponId,
+        count: mounted.count,
+      })),
   };
 }
 
@@ -166,6 +189,20 @@ export default function BuilderPage() {
 
   const findings = validateUnit(design);
   const used = massOf(design);
+
+  const changeClass = (unitClass: UnitClass) => {
+    const armours = armourTypesFor(unitClass);
+    setDraft({
+      ...draft,
+      class: unitClass,
+      weapons: draft.weapons.filter((entry) =>
+        canCarryWeapon(unitClass, entry.weaponId),
+      ),
+      armourTypeId: armours.some((armour) => armour.id === draft.armourTypeId)
+        ? draft.armourTypeId
+        : (armours[0]?.id ?? draft.armourTypeId),
+    });
+  };
 
   const setCount = useCallback((weaponId: string, count: number) => {
     setDraft((current) => {
@@ -236,10 +273,8 @@ export default function BuilderPage() {
           <SelectField
             label="Class"
             value={draft.class}
-            options={CLASS_OPTIONS}
-            onChange={(unitClass) => {
-              setDraft({ ...draft, class: unitClass });
-            }}
+            groups={CLASS_GROUPS}
+            onChange={changeClass}
           />
           <SelectField
             label="Quality"
@@ -260,9 +295,12 @@ export default function BuilderPage() {
           <SelectField
             label="Armour"
             value={draft.armourTypeId}
-            options={ARMOUR_TYPES.map((armour) => ({
-              value: armour.id,
-              label: `${armour.name} (${String(armour.massPerRating)} t/DR)`,
+            groups={armourSectionsFor(draft.class).map((section) => ({
+              label: section.label,
+              options: section.armour.map((armour) => ({
+                value: armour.id,
+                label: `${armour.name} (${String(armour.massPerRating)} t/DR)`,
+              })),
             }))}
             onChange={(armourTypeId) => {
               setDraft({ ...draft, armourTypeId });
@@ -368,62 +406,67 @@ export default function BuilderPage() {
 
       <section className="tkf-section" aria-labelledby="tkf-equipment">
         <h2 id="tkf-equipment">Equipment</h2>
-        <ul className="tkf-equipment">
-          {WEAPONS.map((weapon) => {
-            const count =
-              draft.weapons.find((entry) => entry.weaponId === weapon.id)
-                ?.count ?? 0;
-            return (
-              <li
-                key={weapon.id}
-                className={
-                  count > 0
-                    ? "tkf-equipment__row tkf-equipment__row--on"
-                    : "tkf-equipment__row"
-                }
-              >
-                <span className="tkf-equipment__name">
-                  <strong>{weapon.name}</strong>
-                  <span className="tkf-hint">
-                    WR {String(weapon.rating)} · DMG {String(weapon.damage)} ·{" "}
-                    {String(weapon.mass)} t
-                    {weapon.battery === undefined
-                      ? ""
-                      : ` · battery ${String(weapon.battery)}`}
-                    {weapon.ammoPerTon === undefined
-                      ? ""
-                      : ` · ${String(weapon.ammoPerTon)} shots/t`}
-                  </span>
-                </span>
-                <span className="tkf-stepper">
-                  <button
-                    type="button"
-                    className="tkf-button tkf-button--quiet"
-                    aria-label={`Remove one ${weapon.name}`}
-                    onClick={() => {
-                      setCount(weapon.id, count - 1);
-                    }}
+        {weaponSectionsFor(draft.class).map((section) => (
+          <div className="tkf-equipment-group" key={section.label}>
+            <h3>{section.label}</h3>
+            <ul className="tkf-equipment">
+              {section.weapons.map((weapon) => {
+                const count =
+                  draft.weapons.find((entry) => entry.weaponId === weapon.id)
+                    ?.count ?? 0;
+                return (
+                  <li
+                    key={weapon.id}
+                    className={
+                      count > 0
+                        ? "tkf-equipment__row tkf-equipment__row--on"
+                        : "tkf-equipment__row"
+                    }
                   >
-                    −
-                  </button>
-                  <output aria-label={`${weapon.name} count`}>
-                    {String(count)}
-                  </output>
-                  <button
-                    type="button"
-                    className="tkf-button tkf-button--quiet"
-                    aria-label={`Add one ${weapon.name}`}
-                    onClick={() => {
-                      setCount(weapon.id, count + 1);
-                    }}
-                  >
-                    +
-                  </button>
-                </span>
-              </li>
-            );
-          })}
-        </ul>
+                    <span className="tkf-equipment__name">
+                      <strong>{weapon.name}</strong>
+                      <span className="tkf-hint">
+                        WR {String(weapon.rating)} · DMG {String(weapon.damage)} ·{" "}
+                        {String(weapon.mass)} t
+                        {weapon.battery === undefined
+                          ? ""
+                          : ` · battery ${String(weapon.battery)}`}
+                        {weapon.ammoPerTon === undefined
+                          ? ""
+                          : ` · ${String(weapon.ammoPerTon)} shots/t`}
+                      </span>
+                    </span>
+                    <span className="tkf-stepper">
+                      <button
+                        type="button"
+                        className="tkf-button tkf-button--quiet"
+                        aria-label={`Remove one ${weapon.name}`}
+                        onClick={() => {
+                          setCount(weapon.id, count - 1);
+                        }}
+                      >
+                        −
+                      </button>
+                      <output aria-label={`${weapon.name} count`}>
+                        {String(count)}
+                      </output>
+                      <button
+                        type="button"
+                        className="tkf-button tkf-button--quiet"
+                        aria-label={`Add one ${weapon.name}`}
+                        onClick={() => {
+                          setCount(weapon.id, count + 1);
+                        }}
+                      >
+                        +
+                      </button>
+                    </span>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        ))}
       </section>
 
       <section className="tkf-section" aria-labelledby="tkf-doll">

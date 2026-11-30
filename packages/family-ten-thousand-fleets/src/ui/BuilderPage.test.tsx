@@ -55,4 +55,44 @@ describe("unit builder", () => {
     expect(units[0]?.design.name).toBe("Test Walker");
     expect(units[0]?.design.mass).toBe(1);
   });
+
+  it("offers a class only its own gear, in its own section", async () => {
+    render(
+      <MemoryRouter>
+        <BuilderPage />
+      </MemoryRouter>,
+    );
+
+    await screen.findByRole("heading", { name: "Build a unit" });
+    const classField = screen.getByLabelText("Class");
+
+    expect(
+      screen.getByRole("heading", { name: "Ground weapons" }),
+    ).toBeTruthy();
+    expect(screen.getByText("Light Autocannon")).toBeTruthy();
+    expect(screen.queryByText("Naval Laser")).toBeNull();
+    expect(screen.queryByText("Infantry Rifle")).toBeNull();
+    expect(screen.queryByText(/Warship Armour/)).toBeNull();
+    expect(
+      classField.querySelector('optgroup[label="Naval units"]'),
+    ).toBeTruthy();
+
+    fireEvent.change(classField, { target: { value: "infantry" } });
+    expect(
+      screen.getByRole("heading", { name: "Infantry weapons" }),
+    ).toBeTruthy();
+    expect(screen.getByText("Infantry Rifle")).toBeTruthy();
+    expect(screen.queryByText("Light Autocannon")).toBeNull();
+
+    fireEvent.change(screen.getByLabelText("Class"), {
+      target: { value: "spacecraft" },
+    });
+    expect(
+      screen.getByRole("heading", { name: "Naval weapons" }),
+    ).toBeTruthy();
+    expect(screen.getByText("Naval Laser")).toBeTruthy();
+    expect(screen.getByText("Light Laser")).toBeTruthy();
+    expect(screen.queryByText("Infantry Rifle")).toBeNull();
+    expect(screen.getByText(/Warship Armour/)).toBeTruthy();
+  });
 });

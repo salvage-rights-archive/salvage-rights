@@ -106,19 +106,38 @@ export function NumberField({
   );
 }
 
+interface SelectOption<T extends string> {
+  readonly value: T;
+  readonly label: string;
+}
+
 export function SelectField<T extends string>({
   label,
   value,
   options,
+  groups,
   onChange,
   id,
   hint,
   className,
 }: BaseProps & {
   readonly value: T;
-  readonly options: readonly { readonly value: T; readonly label: string }[];
+  readonly options?: readonly SelectOption<T>[];
+  readonly groups?: readonly {
+    readonly label: string;
+    readonly options: readonly SelectOption<T>[];
+  }[];
   readonly onChange: (value: T) => void;
 }) {
+  const flat: readonly SelectOption<T>[] =
+    groups === undefined
+      ? (options ?? [])
+      : groups.flatMap((group) => group.options);
+  const option = (entry: SelectOption<T>) => (
+    <option key={entry.value} value={entry.value}>
+      {entry.label}
+    </option>
+  );
   return (
     <Wrapper label={label} id={id} hint={hint} className={className}>
       {(fieldId, hintId) => (
@@ -127,17 +146,19 @@ export function SelectField<T extends string>({
           value={value}
           aria-describedby={hintId}
           onChange={(event) => {
-            const next = options.find(
-              (option) => option.value === event.target.value,
+            const next = flat.find(
+              (entry) => entry.value === event.target.value,
             );
             if (next) onChange(next.value);
           }}
         >
-          {options.map((option) => (
-            <option key={option.value} value={option.value}>
-              {option.label}
-            </option>
-          ))}
+          {groups === undefined
+            ? flat.map(option)
+            : groups.map((group) => (
+                <optgroup key={group.label} label={group.label}>
+                  {group.options.map(option)}
+                </optgroup>
+              ))}
         </select>
       )}
     </Wrapper>
