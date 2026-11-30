@@ -1,0 +1,52 @@
+# Ten Thousand Fleets — tabletop game plan set
+
+Status: **proposal for David Niemitz's review**. No game code has been written. This folder is the
+buy-in package: what we propose to build, how the rules would work, how units are constructed, and
+what we need decided before implementation starts.
+
+## Why this shape
+
+The source material is fiction-first. David designed 'Mechs and weapons to read well on the page, not
+to fit an existing game, and the story already contains a miniatures game — *Tacticalis* — that
+cadets play with painted figures, force lists, and named rules such as Deep Strike (ch. 103 and 107).
+That gives us a strong frame: build **Tacticalis as the tabletop game of Ten Thousand Fleets**, with
+two play scales that share one core engine:
+
+- **Ground**: 'Mechs, infantry, vehicles, VTOLs, and air support on a hex map.
+- **Space**: zero-G 'Mechs, small craft, and warships, from dogfights to fleet actions.
+
+One construction system covers every unit class the request names: 'Mechs (ground and zero-G),
+infantry, ground vehicles, air vehicles, warships, and other spacecraft.
+
+## The four decisions we need from David
+
+1. **Permission and credit.** May we publish a derivative tabletop game and app under the Ten
+   Thousand Fleets name, and how should he be credited? The working title is *Tacticalis*; that name
+   is his to keep or change.
+2. **Canon numbers.** We can derive a playable AP/AV and range model from his notes, but we need his
+   sign-off on the weapon and armor tables before they become "official."
+3. **Missing classes.** The workbook covers 15 'Mech variants. Infantry, ground vehicles, VTOLs,
+   small craft, and warships have story evidence but no stat tables. Does he want to supply those,
+   review our drafts, or leave them to us?
+4. **Scope of the first release.** A skirmish box (a lance per side) is the fastest path to a
+   playable game. A combined-arms or fleet box is more faithful to the fiction but roughly doubles
+   the first release.
+
+## Reading order
+
+| File | What it decides |
+| --- | --- |
+| [`01-game-design.md`](01-game-design.md) | Core dice engine, ground and space play, damage, force organisation, scenarios |
+| [`02-unit-construction.md`](02-unit-construction.md) | Mass-based construction for 'Mechs, infantry, vehicles, air, and spacecraft; validation; points |
+| [`03-delivery-plan.md`](03-delivery-plan.md) | Phases, app integration, data model, playtest plan, risks, and the full question list for David |
+
+## What is canon, what is proposal
+
+Every number marked **proposal** is ours and awaits playtest. Statements about the setting are drawn
+from the archive: the 'Mech workbook, David's design notes, the story, and the reader design thread.
+No prose, art, or table from the archive is reproduced here or will ship in the app. The rules are
+written in our own words and figures; the setting and its names remain David's.
+
+`packages/family-ten-thousand-fleets/content/NOTICE.md` already records that the 10KF content is all
+rights reserved and not Apache-2.0. That notice stays in force for everything in this folder until
+David agrees otherwise in writing.
