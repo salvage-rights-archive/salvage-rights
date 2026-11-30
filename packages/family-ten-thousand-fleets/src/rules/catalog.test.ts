@@ -18,8 +18,10 @@ describe("gear by unit class", () => {
   it("gives a ground unit ground weapons and no naval or infantry gear", () => {
     const weapons = weaponIds("mech");
     expect(weapons).toContain("light-autocannon");
+    expect(weapons).toContain("crow-foot-rockets");
     expect(weapons).not.toContain("naval-laser");
     expect(weapons).not.toContain("infantry-rifle");
+    expect(weapons).not.toContain("ground-mine");
     expect(armourIds("mech")).not.toContain("warship");
   });
 
@@ -27,6 +29,7 @@ describe("gear by unit class", () => {
     const weapons = weaponIds("infantry");
     expect(weapons).toContain("infantry-rifle");
     expect(weapons).toContain("man-portable-missile");
+    expect(weapons).toContain("ground-mine");
     expect(weapons).not.toContain("light-autocannon");
     expect(weapons).not.toContain("naval-laser");
   });
@@ -34,6 +37,7 @@ describe("gear by unit class", () => {
   it("gives a spacecraft naval guns and the space-capable ground weapons", () => {
     const weapons = weaponIds("spacecraft");
     expect(weapons).toContain("naval-laser");
+    expect(weapons).toContain("space-mine");
     expect(weapons).toContain("light-laser");
     expect(weapons).not.toContain("infantry-rifle");
     expect(weapons).not.toContain("war-club");

@@ -6,6 +6,7 @@ import type { Store } from "@salvage-rights/shared";
 import type { Pilot } from "../data/pilots";
 import type { Character } from "../data/rpg";
 import type { CampaignState } from "../rules/campaign";
+import type { Minefield } from "../rules/mines";
 import { playUnitFor, type PlayUnit } from "../data/counters";
 import type { StarClassId, TerrainId } from "../data/terrain";
 import type { UnitDesign } from "../rules/types";
@@ -36,6 +37,8 @@ export interface PlayState {
   readonly terrainId: TerrainId;
   readonly starClass: StarClassId;
   readonly units: Readonly<Record<string, PlayUnit>>;
+  /** Minefields laid on the table; absent in records saved before mines existed. */
+  readonly minefields?: readonly Minefield[];
 }
 
 export const DEFAULT_PLAY: PlayState = {
@@ -44,6 +47,7 @@ export const DEFAULT_PLAY: PlayState = {
   terrainId: "countryside",
   starClass: "m",
   units: {},
+  minefields: [],
 };
 
 export interface SavedCharacter {
@@ -208,5 +212,10 @@ export const playFor = (
     tracks[unit.id] =
       old === undefined ? fresh : { ...fresh, ...old, morale: old.morale ?? "steady" };
   }
-  return { ...kept, phase: kept.phase ?? "command", units: tracks };
+  return {
+    ...kept,
+    phase: kept.phase ?? "command",
+    minefields: kept.minefields ?? [],
+    units: tracks,
+  };
 };
