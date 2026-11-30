@@ -37,12 +37,6 @@ export const AS_INTRODUCTORY_CODES = [
   "RCN", "REAR", "SNARC", "SRM", "STL", "TAG", "TSM",
 ];
 
-export const ASCE_SPECIALS_CITE = {
-  book: "Alpha Strike: Commander's Edition",
-  appendixPage: 205,
-  errata: "v7.02",
-  checked: "page",
-} as const;
 
 const MECH = ["BM", "IM"];
 const INFANTRY = ["CI", "BA"];

@@ -2,7 +2,6 @@
 // them: the name the book gives, the point cost, the unit types the book limits it to, and the page. Names, figures and page numbers only,
 // each read against the page image; the book's descriptions are not here. The costs are the tables of pp. 94-95. Nothing here runs.
 
-export const AS_ABILITY_CITE = { book: "Alpha Strike: Commander's Edition", spaPages: [92, 101], scaPages: [102, 109], stepPages: [112, 112], checked: "page" } as const;
 
 /**
  * The unit kinds an SPA may be given to, as type codes (p. 28) or one of: `vtol` (a vehicle with the v movement mode), `airborne` (the

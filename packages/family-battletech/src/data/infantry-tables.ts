@@ -67,7 +67,6 @@ export const FORMATIONS: Formation[] = [
   { id: "marian", label: "Marian Hegemony", sizes: { foot: [10, 10], motorized: [10, 10], jump: [10, 5], hover: [5, 4], wheeled: [5, 4], tracked: [5, 4] } },
   { id: "taurian", label: "Taurian Concordat or Calderon Protectorate", sizes: { foot: [10, 3], motorized: [10, 3], jump: [10, 3], hover: [5, 4], wheeled: [5, 4], tracked: [5, 4] } },
 ];
-export const FORMATIONS_CITE: Cited = { cite: { book: TM, page: 147 }, checked: "page" };
 
 /** Conventional Infantry Range Modifiers Table (TM p. 149): by Base Range 0 to 7, the to-hit modifier at 0, 1, 2 ... hexes; the table ends at 3 x the Base Range. */
 export const RANGE_MODIFIERS: number[][] = [
@@ -80,7 +79,6 @@ export const RANGE_MODIFIERS: number[][] = [
   [-1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 2, 2, 2, 4, 4, 4, 5, 5, 5],
   [-1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 6, 6, 6, 6],
 ];
-export const RANGE_CITE: Cited = { cite: { book: TM, page: 149 }, checked: "page" };
 
 /** Rules for the weapons (TM pp. 148-153 with errata v8.0). */
 export const WEAPON_RULES = {
@@ -250,7 +248,6 @@ export const CREATURE_SIZES: Record<CreatureSize, { troops: number; creatures: n
   "Very Large": { troops: 2, creatures: 7, attackerToHit: -1, supportPerCreature: 2, antiMech: "one kind barred (the table says Swarm, the text Leg)", buildingMp: 1 },
   Monstrous: { troops: 4, creatures: 2, attackerToHit: -2, supportPerCreature: 3, antiMech: "none", buildingMp: 2 },
 };
-export const CREATURE_SIZE_CITE: Cited = { cite: { book: TO, page: 106 }, checked: "page" };
 export interface Beast extends Cited {
   id: string;
   name: string;
