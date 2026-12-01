@@ -4,6 +4,17 @@ export const TKF_BASE = "/ten-thousand-fleets/tacticalis";
 // The roleplaying game is a second game in the same family, so it gets its own base beside Tacticalis.
 export const RPG_BASE = "/ten-thousand-fleets/rpg";
 
+// The atlas is the third: the universe map, its system charts and the body charts under them.
+export const ATLAS_BASE = "/ten-thousand-fleets/atlas";
+
+export const atlasHref = (path: string): string => `${ATLAS_BASE}/${path}`;
+
+export const atlasSystemHref = (systemId: string): string =>
+  `${atlasHref("system")}?id=${encodeURIComponent(systemId)}`;
+
+export const atlasBodyHref = (systemId: string, bodyId: string): string =>
+  `${atlasHref("body")}?system=${encodeURIComponent(systemId)}&body=${encodeURIComponent(bodyId)}`;
+
 export const tkfHref = (path: string): string => `${TKF_BASE}/${path}`;
 
 export const rpgHref = (path: string): string => `${RPG_BASE}/${path}`;

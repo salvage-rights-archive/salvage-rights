@@ -253,4 +253,9 @@ nothing: the connected account manages only a pet page. Nothing from these sessi
   `resolveAttack` with a burst count. `src/contact/contract.ts` is the contact/result schema pair and
   `src/ui/contactResult.ts` applies a result to the play record. The spike chunk is 929 kB (247 kB gzip); desktop
   Chromium measured 57 fps in a 390 px tab, and a real phone frame rate is still open.
+- Atlas (P6 groundwork) is the third subtile at `/ten-thousand-fleets/atlas/`: sixteen systems and their bodies as
+  `src/data/galaxy.ts`, a pannable zoomable SVG galaxy map with an infodex, a chart per system and an equirectangular
+  chart per body with its sites at real lat/long. `src/ui/gmap.ts` holds the zoom/pan/orbit maths; `strategic`
+  (supply 0–6, yard, note) on each body and `kind` on each lane are the contract the naval layer will read. Design:
+  `17-atlas.md`.
 - Still open: boarding (now the first-person layer's job) and online multiplayer.

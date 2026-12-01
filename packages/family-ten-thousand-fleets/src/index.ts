@@ -110,6 +110,29 @@ const rpgRoutes: FamilyRoute[] = [
   },
 ];
 
+// The atlas: a universe map from data, its system charts and body charts. It is the subtile the naval layer will read
+// its strategic map from, so the routes stay flat and every page is deep-linkable by query string.
+const atlasRoutes: FamilyRoute[] = [
+  {
+    path: "home",
+    label: "Ten Thousand Fleets: Atlas",
+    section: "workshop",
+    load: () => import("./ui/AtlasHomePage"),
+  },
+  {
+    path: "system",
+    label: "System chart",
+    section: "workshop",
+    load: () => import("./ui/AtlasSystemPage"),
+  },
+  {
+    path: "body",
+    label: "Body chart",
+    section: "workshop",
+    load: () => import("./ui/AtlasBodyPage"),
+  },
+];
+
 const manifest: FamilyManifest = {
   id: "ten-thousand-fleets",
   name: "Ten Thousand Fleets",
@@ -142,6 +165,13 @@ const manifest: FamilyManifest = {
       icon: roleplayIcon,
       routes: rpgRoutes,
     },
+    {
+      id: "atlas",
+      shortName: "Atlas",
+      fullName: "Ten Thousand Fleets: Atlas",
+      ready: true,
+      routes: atlasRoutes,
+    },
   ],
   unitTypes: [
     { id: "mech", name: "'Mech", ready: true },
@@ -172,6 +202,7 @@ export default manifest;
 export * from "./rules";
 export * from "./data/pilots";
 export * from "./data/terrain";
+export * from "./data/galaxy";
 export * from "./data/formations";
 export * from "./data/counters";
 export * from "./data/rpg";
