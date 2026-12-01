@@ -1461,3 +1461,231 @@
   font-family: ui-monospace, monospace;
   font-size: 0.78rem;
 }
+
+// P4: the cockpit. A canopy drawn in SVG over the same dark plate the atlas uses, with the MFDs beside it and the
+// readouts in a grid underneath, so the instruments stay legible on a phone in landscape.
+.tkf-cockpit__frame {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  padding: 0.5rem;
+  border: 1px solid var(--tkf-line);
+  background: #070c12;
+}
+
+@media (max-width: 760px) {
+  .tkf-cockpit__frame {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tkf-cockpit__canopy {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tkf-cockpit__sky {
+  fill: #0b1a24;
+}
+
+.tkf-cockpit__ground {
+  fill: #0a1410;
+}
+
+.tkf-cockpit__horizon {
+  fill: none;
+  stroke: #2f5a52;
+  stroke-width: 0.4;
+}
+
+.tkf-cockpit__strut {
+  fill: #0a0f0e;
+}
+
+.tkf-cockpit__target rect,
+.tkf-cockpit__target path {
+  fill: none;
+  stroke: var(--tkf-accent);
+  stroke-width: 0.55;
+}
+
+.tkf-cockpit__tape path {
+  fill: none;
+  stroke: var(--tkf-ink);
+  stroke-width: 0.5;
+}
+
+.tkf-cockpit__mfd h2 {
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tkf-cockpit__arcs {
+  display: block;
+  width: 100%;
+  max-width: 14rem;
+  height: auto;
+  margin: 0 auto;
+}
+
+.tkf-cockpit__arc {
+  fill: #10201b;
+  stroke: #2c4a44;
+  stroke-width: 1;
+}
+
+.tkf-cockpit__arc--thin {
+  fill: #2a1a14;
+}
+
+.tkf-cockpit__arc--medium {
+  fill: #16241f;
+}
+
+.tkf-cockpit__arc--heavy {
+  fill: #1a2c26;
+}
+
+.tkf-cockpit__arc--facing {
+  stroke: var(--tkf-accent);
+  stroke-width: 2.5;
+}
+
+.tkf-cockpit__arc-value {
+  fill: var(--tkf-ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tkf-cockpit__arc-integrity {
+  fill: var(--tkf-muted);
+  font-size: 9px;
+}
+
+.tkf-cockpit__arc-label {
+  fill: var(--tkf-muted);
+  font-size: 8px;
+}
+
+.tkf-cockpit__hull {
+  fill: #24403a;
+}
+
+.tkf-cockpit__cells {
+  margin: 0.25rem 0;
+  font-size: 1.2rem;
+  letter-spacing: 0.15em;
+}
+
+.tkf-cockpit__cell {
+  color: var(--tkf-accent);
+}
+
+.tkf-cockpit__cell--spent {
+  color: var(--tkf-muted);
+}
+
+.tkf-cockpit__readouts {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+.tkf-cockpit__list {
+  margin: 0.25rem 0;
+  padding-left: 1rem;
+}
+
+.tkf-cockpit__dead strong {
+  color: #e6bd7e;
+}
+
+.tkf-cockpit__twist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.tkf-cockpit__twist-value {
+  min-width: 8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.tkf-cockpit__seat {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: end;
+  margin-top: 1rem;
+}
+
+// P5: the corridor. The hull is the plate, the compartments are drawn over it, and a vented compartment reads as a
+// hazard without relying on colour alone (the log says "venting" in words).
+.tkf-board__hull {
+  fill: #05090c;
+}
+
+.tkf-board__compartment {
+  fill: #0d1a1f;
+  stroke: #1f333a;
+  stroke-width: 0.3;
+}
+
+.tkf-board__compartment--vented {
+  fill: #2a1410;
+  stroke: #a4553d;
+  stroke-dasharray: 0.8 0.6;
+}
+
+.tkf-board__label {
+  fill: var(--tkf-muted);
+  font-size: 1.4px;
+}
+
+.tkf-board__bulkhead {
+  stroke: #4a6b63;
+  stroke-width: 0.5;
+}
+
+// P6: the convoy strip. The road is drawn to scale in metres, so the aim point and the range readouts agree.
+.tkf-convoy__road {
+  fill: #121a18;
+}
+
+.tkf-convoy__line {
+  stroke: #3c4a46;
+  stroke-width: 0.4;
+  stroke-dasharray: 2 2;
+}
+
+.tkf-convoy__finish {
+  stroke: var(--tkf-accent);
+  stroke-width: 0.6;
+}
+
+.tkf-convoy__vehicle rect {
+  fill: var(--tkf-accent);
+}
+
+.tkf-convoy__vehicle--out rect {
+  fill: #5a4038;
+}
+
+.tkf-convoy__raider circle {
+  fill: none;
+  stroke: #d98c6a;
+  stroke-width: 0.5;
+}
+
+.tkf-convoy__raider--out circle {
+  stroke: #5a4038;
+}
+
+.tkf-convoy__alt {
+  fill: var(--tkf-muted);
+  font-size: 2.2px;
+}
