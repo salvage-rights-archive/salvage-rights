@@ -136,13 +136,21 @@
 
 .tkf-button {
   display: inline-block;
-  padding: 0.4rem 0.8rem;
+  padding: 0.4rem 0.9rem;
   border: 1px solid var(--tkf-accent);
   background: var(--tkf-accent);
   color: #101614;
   font: inherit;
+  font-weight: 600;
   text-decoration: none;
   cursor: pointer;
+  // A tap target has to be a tap target: 36 px minimum, and a focus ring that does not rely on colour alone.
+  min-height: 2.25rem;
+
+  &:focus-visible {
+    outline: 2px solid var(--tkf-ink);
+    outline-offset: 2px;
+  }
 
   &--quiet {
     background: transparent;
@@ -1164,11 +1172,16 @@
   margin: 1rem 0;
   border: 1px solid var(--tkf-line);
   background: #070c12;
+  // A chart this wide cannot shrink to a phone without its body labels going under about six pixels, so it scrolls
+  // sideways instead. Scrolling a labelled diagram is readable; shrinking it is not.
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .tkf-system__chart {
   display: block;
   width: 100%;
+  min-width: 44rem;
   height: auto;
 }
 
