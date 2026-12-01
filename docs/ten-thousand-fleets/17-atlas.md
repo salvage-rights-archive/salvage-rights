@@ -89,6 +89,11 @@ system inside one pixel. Rings mark 10, 30, 100, 300 and 1,000 ly.
 A top-down plate cannot show height, so the system card and the system chart state how far the star sits above or below
 the galactic plane: LHS 1140 is 48.9 ly out but almost under the south pole, which is why it draws near the centre.
 
+The 8,187 plotted stars go down as three stroked paths — one per brightness band, each a run of zero-length segments
+with a round cap — rather than 8,000 SVG circles. The whole plate is three path nodes and 1,981 DOM nodes, so panning
+and zooming stay cheap. `vector-effect: non-scaling-stroke` keeps the dots visible when the plate is drawn at a third
+of its size on a phone.
+
 ## 4. Interaction
 
 - **Galaxy map.** Drag to pan, wheel to zoom about the cursor, buttons for zoom in/out and recentre. Zoom is clamped
@@ -109,7 +114,11 @@ without nested routes.
 ## 5. The sky, and where it comes from
 
 - **HYG v4.1** (Hipparcos + Yale Bright Star + Gliese), CC BY-SA 4.0: every star inside 55 ly down to magnitude 11.5,
-  plus anything inside 20 ly however faint, primaries only. 613 of the 632 table entries are HYG.
+  plus anything inside 20 ly however faint, primaries only. 613 of the 632 named-table entries are HYG.
+- **The far sky**, 55 to 1,200 ly: 7,555 more HYG primaries, banded by brightness so the density reads evenly on a
+  logarithmic plate — magnitude 9 out to 100 ly, 7.5 to 200, 6.5 to 400, 5.9 to 700 and 5.5 to 1,200. HYG holds
+  85,646 primaries in that volume, which no map can draw; these bands keep the bright stars that would actually be
+  visible at each range and are kept as flat `[ra, dec, ly, magnitude]` quads in `src/data/deepfield.ts`.
 - **NASA Exoplanet Archive**, `pscomppars` table (Gaia parallaxes, ICRS J2000): the nineteen faint host stars HYG does
   not reach — Kepler-1649/186/296/62/442/1229/1652, K2-3, K2-72, TOI-700, TOI-715, LP 890-9, Wolf 1069, Gliese 12,
   Gliese 667 C, GJ 1061, LHS 1140, TRAPPIST-1, Teegarden's Star.

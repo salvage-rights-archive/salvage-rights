@@ -20,6 +20,7 @@ import {
   type GalaxySystem,
   type Polity,
 } from "../data/galaxy";
+import { DEEP_FIELD } from "../data/deepfield";
 import { REAL_STARS, starById, type RealStar } from "../data/stars";
 import { MAP_PLATE, MAP_RINGS, galacticPosition, mapPoint, radialPixels } from "../rules/astro";
 import { IDENTITY_VIEW, panBy, toDrawn, zoomAt, type View } from "./gmap";
@@ -58,6 +59,30 @@ const FIELD = REAL_STARS.filter((star) => !USED_STARS.has(star.id)).map((star) =
   star,
   ...mapPoint(star),
 }));
+
+/** The far sky past 55 ly, as [ra, dec, ly, magnitude] quads. */
+const DEEP_COUNT = Math.floor(DEEP_FIELD.length / 4);
+
+// 7,500 dots is far too many DOM nodes, so they are pre-projected into three stroked paths, one per brightness band.
+// A zero-length horizontal line with a round cap is the cheapest dot SVG has, and it scales with the plate transform.
+const DEEP_PATHS = ((): Readonly<Record<"bright" | "mid" | "faint", string>> => {
+  const buckets: Record<"bright" | "mid" | "faint", string[]> = { bright: [], mid: [], faint: [] };
+  for (let index = 0; index < DEEP_FIELD.length; index += 4) {
+    const ra = DEEP_FIELD[index];
+    const dec = DEEP_FIELD[index + 1];
+    const distanceLy = DEEP_FIELD[index + 2];
+    const magnitude = DEEP_FIELD[index + 3];
+    if (ra === undefined || dec === undefined || distanceLy === undefined || magnitude === undefined) break;
+    const point = mapPoint({ ra, dec, distanceLy });
+    const band = magnitude <= 4 ? "bright" : magnitude <= 6 ? "mid" : "faint";
+    buckets[band].push(`M${point.x.toFixed(1)} ${point.y.toFixed(1)}h.01`);
+  }
+  return {
+    bright: buckets.bright.join(""),
+    mid: buckets.mid.join(""),
+    faint: buckets.faint.join(""),
+  };
+})();
 
 const starColour = (spectral: string): string => {
   const letter = (spectral.startsWith("d") ? spectral.slice(1) : spectral).charAt(0).toUpperCase();
@@ -274,6 +299,14 @@ export default function AtlasHomePage(): ReactNode {
               );
             })}
 
+            {(["faint", "mid", "bright"] as const).map((band) => (
+              <path
+                key={band}
+                className={`tkf-field-star tkf-field-star--${band}`}
+                d={DEEP_PATHS[band]}
+              />
+            ))}
+
             {FIELD.map((entry) => (
               <g key={entry.star.id} className="tkf-field-star">
                 <circle
@@ -352,8 +385,8 @@ export default function AtlasHomePage(): ReactNode {
           </button>
           <span className="tkf-hint">
             {Math.round(view.k * 100)}% ·             {String(PLOTTED.length)} systems among{" "}
-            {String(REAL_STARS.length)} catalogued stars · 11 ly to 1,194 ly · log
-            radial scale
+            {String(REAL_STARS.length + DEEP_COUNT)} catalogued stars · 11 ly to 1,194 ly
+            · log radial scale
           </span>
         </div>
       </div>
