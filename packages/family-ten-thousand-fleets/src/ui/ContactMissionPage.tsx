@@ -10,7 +10,6 @@ import {
   NO_INTENT,
   OBJECTIVE,
   OBJECTIVE_RADIUS_M,
-  STAND_TROOPERS,
   YARD_M,
   advance,
   createMission,
@@ -22,8 +21,10 @@ import {
 } from "../contact/mission";
 import { COVER_WALLS } from "../contact/mission";
 import type { ContactResult } from "../contact/contract";
+import { missionForContact } from "./contactIssue";
 import { contactSummary } from "./contactResult";
 import { tkfHref } from "./routes";
+import { useLibrary } from "./useLibrary";
 
 const TICK_S = 0.1;
 const TICK_MS = TICK_S * 1000;
@@ -34,12 +35,41 @@ const sideLabel = (side: Side | "none" | "draw"): string =>
   side === "blue" ? "Blue" : side === "red" ? "Red" : side === "draw" ? "Nobody" : "Nobody";
 
 export default function ContactMissionPage(): ReactNode {
+  const { storage } = useLibrary();
   const [seed, setSeed] = useState<number>(randomSeed);
   const [state, setState] = useState<MissionState>(() => createMission(seed));
   const [held, setHeld] = useState<PlayerIntent>(NO_INTENT);
   const [copied, setCopied] = useState(false);
+  /** The battle's own contact, when Tacticalis issued one: its seed, its hex and its two stands. */
+  const [issued, setIssued] = useState<ReturnType<typeof missionForContact>>();
   const intentRef = useRef<PlayerIntent>(held);
   const rngRef = useRef(seededRng(seed));
+  const applied = useRef<string>("");
+
+  // A contact issued from a battle takes over the yard: same seed, same hex, same troopers and rounds. Without one the
+  // page is the P2 demo it has always been.
+  useEffect(() => {
+    if (storage === undefined) return;
+    let cancelled = false;
+    void storage.getPlay().then((record) => {
+      if (cancelled) return;
+      const pending = record?.contact;
+      if (pending === undefined) return;
+      const key = `${pending.battleId}:${String(pending.seed)}`;
+      if (applied.current === key) return;
+      applied.current = key;
+      const next = missionForContact(pending);
+      rngRef.current = seededRng(next.seed);
+      setIssued(next);
+      setSeed(next.seed);
+      setState(createMission(next.seed, next.setup));
+      setHeld(NO_INTENT);
+      setCopied(false);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [storage]);
 
   useEffect(() => {
     intentRef.current = held;
@@ -59,13 +89,14 @@ export default function ContactMissionPage(): ReactNode {
   }, [state.over, seed]);
 
   const restart = useCallback(() => {
-    const next = randomSeed();
+    // A real contact has one seed, and restarting it replays that seed rather than issuing a new fight.
+    const next = issued?.seed ?? randomSeed();
     rngRef.current = seededRng(next);
     setSeed(next);
-    setState(createMission(next));
+    setState(createMission(next, issued?.setup ?? {}));
     setHeld(NO_INTENT);
     setCopied(false);
-  }, []);
+  }, [issued]);
 
   // Keyboard: arrows or WASD to move, Space or Enter to fire, R to start again.
   useEffect(() => {
@@ -115,9 +146,13 @@ export default function ContactMissionPage(): ReactNode {
   const result: ContactResult | undefined = useMemo(
     () =>
       state.over
-        ? resultOf(state, { battleId: `contact-${String(seed)}`, hex: "D4", scenarioId: "contact-yard" })
+        ? resultOf(state, {
+            battleId: issued?.battleId ?? `contact-${String(seed)}`,
+            hex: issued?.hex ?? "D4",
+            scenarioId: "contact-yard",
+          })
         : undefined,
-    [state, seed],
+    [state, seed, issued],
   );
 
   const reported = useMemo(() => (result === undefined ? undefined : contactSummary(result)), [result]);
@@ -139,6 +174,14 @@ export default function ContactMissionPage(): ReactNode {
   return (
     <div className="sr-page tkf">
       <h1>Contact: the yard</h1>
+      {issued !== undefined && (
+        <p className="tkf-contact__issued" role="status">
+          Playing the contact issued at <strong>{issued.hex}</strong> — battle {issued.battleId}, seed{" "}
+          {String(issued.seed)}, {" "}
+          {String(state.blue.startTroopers)} against {String(state.red.startTroopers)}. Copy the result back into that
+          battle when it ends; its seed is what the table checks.
+        </p>
+      )}
       <p className="tkf-lead">
         A four-trooper fireteam against a red fireteam, over a marker in a 400-metre yard. Every burst
         is the table&apos;s own attack: armour, arcs and penetration are unchanged. Hold the marker for{" "}
@@ -189,13 +232,13 @@ export default function ContactMissionPage(): ReactNode {
             <g className="tkf-contact__stand tkf-contact__stand--blue" aria-hidden="true">
               <circle cx={state.blue.x} cy={state.blue.z} r={9} />
               <text x={state.blue.x + 13} y={state.blue.z + 4}>
-                Blue · {state.blue.troopers}/{STAND_TROOPERS}
+                Blue · {state.blue.troopers}/{state.blue.startTroopers}
               </text>
             </g>
             <g className="tkf-contact__stand tkf-contact__stand--red" aria-hidden="true">
               <circle cx={state.red.x} cy={state.red.z} r={9} />
               <text x={state.red.x + 13} y={state.red.z + 4}>
-                Red · {state.red.troopers}/{STAND_TROOPERS}
+                Red · {state.red.troopers}/{state.red.startTroopers}
               </text>
             </g>
           </svg>
@@ -275,11 +318,11 @@ export default function ContactMissionPage(): ReactNode {
           <dl className="tkf-facts">
             <div>
               <dt>Troopers lost</dt>
-              <dd>{String(STAND_TROOPERS - state.blue.troopers)}</dd>
+              <dd>{String(Math.max(0, state.blue.startTroopers - state.blue.troopers))}</dd>
             </div>
             <div>
               <dt>Rounds spent</dt>
-              <dd>{String(180 - state.blue.rounds)}</dd>
+              <dd>{String(Math.max(0, state.blue.startRounds - state.blue.rounds))}</dd>
             </div>
             <div>
               <dt>Time</dt>

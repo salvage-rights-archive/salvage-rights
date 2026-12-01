@@ -76,6 +76,9 @@ import {
 } from "../rules/morale";
 import { layMinefield, mineWeapons, triggerMinefield } from "../rules/mines";
 import type { Arc, Side, UnitDesign } from "../rules/types";
+import { contactMatches, parseContactResult } from "../contact/contract";
+import { contactForBattle } from "./contactIssue";
+import { applyContactResult, contactSummary } from "./contactResult";
 import { HexBoard, type BoardUnit } from "./HexBoard";
 import { playFor, type PlayPhase, type PlayState } from "./storage";
 import { sheetHref, tkfHref } from "./routes";
@@ -181,6 +184,10 @@ export default function PlayPage() {
   const [attackText, setAttackText] = useState("");
   const [startProblem, setStartProblem] = useState("");
   const [ignoreSight, setIgnoreSight] = useState(false);
+  const [contactText, setContactText] = useState("");
+  const [contactStatus, setContactStatus] = useState("");
+  const [contactRefused, setContactRefused] = useState(false);
+  const [contactCopied, setContactCopied] = useState(false);
 
   const forceIds = force?.unitIds;
   const shown =
@@ -228,6 +235,79 @@ export default function PlayPage() {
   const change = (next: PlayState) => {
     setPlay(next);
     void storage.savePlay(next);
+  };
+
+  // The hand-off, table side. A contact is issued from the record as it stands; a result only applies to the contact
+  // it answers, which is what the battle id and the seed check.
+  const contact = play.contact;
+  const contactHex =
+    play.activeUnitId === undefined
+      ? "D4"
+      : (() => {
+          const track = play.units[play.activeUnitId];
+          return track?.position === undefined ? "D4" : hexLabel(track.position);
+        })();
+
+  const issueContact = () => {
+    const issued = contactForBattle(play, {
+      battleId: `battle-${crypto.randomUUID()}`,
+      hex: contactHex,
+      seed: Math.floor(Math.random() * 1_000_000_000),
+      designs: (unitId) => units.find((unit) => unit.id === unitId)?.design,
+    });
+    if (issued === undefined) {
+      setContactRefused(true);
+      setContactStatus(
+        "There is nothing to hand off: no unit in this record has a sheet saved here.",
+      );
+      return;
+    }
+    change({ ...play, contact: issued });
+    setContactCopied(false);
+    setContactRefused(false);
+    setContactStatus(
+      `Contact issued at ${contactHex}: ${String(issued.blue.length)} blue and ${String(issued.red.length)} red stands, seed ${String(issued.seed)}.`,
+    );
+  };
+
+  const copyContact = async () => {
+    if (contact === undefined) return;
+    try {
+      await navigator.clipboard.writeText(JSON.stringify(contact, null, 2));
+      setContactCopied(true);
+    } catch {
+      setContactCopied(false);
+    }
+  };
+
+  const applyContact = () => {
+    if (contact === undefined) {
+      setContactRefused(true);
+      setContactStatus(
+        "Issue a contact before pasting a result: the seed is what ties the two together.",
+      );
+      return;
+    }
+    const result = parseContactResult(contactText);
+    if (result === undefined) {
+      setContactRefused(true);
+      setContactStatus("That text is not a contact result. Copy the whole object from the contact page.");
+      return;
+    }
+    if (!contactMatches(contact, result)) {
+      setContactRefused(true);
+      setContactStatus(
+        "That result answers a different contact: its battle or seed does not match the one issued here.",
+      );
+      return;
+    }
+    const next = applyContactResult(play, result);
+    change({ ...next, contact: undefined });
+    setContactText("");
+    setContactRefused(false);
+    setContactStatus(
+      `${contactSummary(result)} The arcs, the ammunition and the objectives are marked; the log has the after-action.`,
+    );
   };
 
   const clearAttack = () => {
@@ -2046,6 +2126,80 @@ export default function PlayPage() {
             <strong>{String(cluster.damage)}</strong>.
           </p>
         )}
+      </section>
+
+      <section className="tkf-section" aria-labelledby="tkf-contact">
+        <h2 id="tkf-contact">First-person contact</h2>
+        <p className="tkf-hint">
+          Hand a hex to the infantry layer, play it, then paste the result back. A result only applies to the contact
+          issued here — the battle and the seed must both match — and it marks the arcs, the ammunition and the
+          objectives the fight reported.
+        </p>
+        {contact === undefined ? (
+          <p className="tkf-hint">No contact is out.</p>
+        ) : (
+          <div className="tkf-contact__issued">
+            <p>
+              <strong>{contact.contact.hex}</strong> · seed {String(contact.seed)} · turn{" "}
+              {String(contact.turn)} · {String(contact.blue.length)} blue and{" "}
+              {String(contact.red.length)} red stands · battle {contact.battleId}
+            </p>
+            <textarea
+              className="tkf-contact__json"
+              aria-label="Contact JSON"
+              readOnly
+              rows={3}
+              value={JSON.stringify(contact)}
+            />
+          </div>
+        )}
+        <div className="tkf-contact__actions">
+          <button type="button" className="tkf-button" onClick={issueContact}>
+            {contact === undefined ? "Issue a contact here" : "Issue a new contact here"}
+          </button>
+          {contact !== undefined && (
+            <button
+              type="button"
+              className="tkf-button tkf-button--quiet"
+              onClick={() => {
+                void copyContact();
+              }}
+            >
+              Copy contact JSON
+            </button>
+          )}
+          {contact !== undefined && (
+            <Link className="tkf-button tkf-button--quiet" to={tkfHref("contact")}>
+              Play the contact
+            </Link>
+          )}
+        </div>
+        {contactCopied && (
+          <p className="tkf-ok" role="status">
+            Contact JSON copied.
+          </p>
+        )}
+        <label className="tkf-field">
+          <span>Contact result JSON</span>
+          <textarea
+            value={contactText}
+            onChange={(event) => {
+              setContactText(event.target.value);
+            }}
+            rows={4}
+            aria-describedby="tkf-contact-status"
+          />
+        </label>
+        <button type="button" className="tkf-button" onClick={applyContact}>
+          Apply the result
+        </button>
+        <p
+          id="tkf-contact-status"
+          role="status"
+          className={contactRefused ? "tkf-bad" : "tkf-ok"}
+        >
+          {contactStatus}
+        </p>
       </section>
 
       <section className="tkf-section" aria-labelledby="tkf-log">

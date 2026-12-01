@@ -8,6 +8,7 @@ import type { Character } from "../data/rpg";
 import type { CampaignState } from "../rules/campaign";
 import type { InitiativeState } from "../rules/initiative";
 import type { Minefield } from "../rules/mines";
+import type { Contact } from "../contact/contract";
 import { NO_CRITICALS, playUnitFor, type PlayUnit } from "../data/counters";
 import type { StarClassId, TerrainId } from "../data/terrain";
 import type { Side, UnitDesign } from "../rules/types";
@@ -54,6 +55,8 @@ export interface PlayState {
   readonly activeUnitId?: string;
   readonly objectivesDone?: Readonly<Record<string, boolean>>;
   readonly log?: readonly BattleLogEntry[];
+  /** The contact issued from this battle and not yet answered; the hand-off's proof of which fight it belongs to. */
+  readonly contact?: Contact;
   /** Minefields laid on the table; absent in records saved before mines existed. */
   readonly minefields?: readonly Minefield[];
 }

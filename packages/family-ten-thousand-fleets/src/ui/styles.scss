@@ -1437,3 +1437,27 @@
     grid-template-columns: 1fr;
   }
 }
+
+// The P3 hand-off: the issued-contact panel beside the battle log, and the banner the contact page shows when it is
+// playing a real battle's contact rather than the demo yard.
+.tkf-contact__issued {
+  margin: 0.75rem 0;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--tkf-accent);
+  background: rgba(127, 183, 164, 0.08);
+  font-size: 0.92rem;
+}
+
+.tkf-contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+
+.tkf-contact__json {
+  width: 100%;
+  min-height: 4rem;
+  font-family: ui-monospace, monospace;
+  font-size: 0.78rem;
+}

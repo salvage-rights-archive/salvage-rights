@@ -63,6 +63,13 @@ export interface StandState {
   readonly headingDeg: number;
   readonly troopers: number;
   readonly rounds: number;
+  /** What the stand arrived with, so the hand-off can report the loss rather than re-derive it from a constant. */
+  readonly startTroopers: number;
+  readonly startRounds: number;
+  /** The armour the contact was issued with; a hit is reported against this, not against the pristine design. */
+  readonly baseDefence: GroundDefence;
+  /** The battle's own weapon for this stand, so ammunition spent is charged to a weapon the table knows. */
+  readonly weaponId: string;
   /** Seconds until this stand may fire again. */
   readonly cooldown: number;
 }
@@ -133,33 +140,61 @@ const defenceOfDesign = (design: UnitDesign): GroundDefence => ({
   rear: design.defence.rear ?? BLANK_DEFENCE,
 });
 
-export const createMission = (seed: number): MissionState => {
-  const design = standDesign();
-  const defence = defenceOfDesign(design);
-  const blue: StandState = {
-    side: "blue",
-    name: "Marine Squad",
-    design,
-    defence,
-    x: OBJECTIVE.x - 90,
-    z: OBJECTIVE.z + 130,
-    headingDeg: -60,
-    troopers: STAND_TROOPERS,
-    rounds: ROUNDS_PER_STAND,
-    cooldown: 0,
+/** One stand as a battle hands it over: who it is, how many troopers, how much ammunition, and what it carries. */
+export interface StandSetup {
+  readonly unitId: string;
+  readonly name: string;
+  readonly troopers: number;
+  readonly rounds: number;
+  readonly weaponId?: string;
+  readonly defence?: GroundDefence;
+}
+
+export interface MissionSetup {
+  readonly blue?: StandSetup;
+  readonly red?: StandSetup;
+}
+
+const setupDesign = (setup: StandSetup | undefined): UnitDesign => {
+  const base = standDesign();
+  if (setup === undefined) return base;
+  const known = sampleUnitById(setup.unitId);
+  // A saved design the table has but the sample data does not still has to keep its own id: the result is keyed by it.
+  return known === undefined ? { ...base, id: setup.unitId } : known;
+};
+
+export const createMission = (seed: number, setup: MissionSetup = {}): MissionState => {
+  const stand = (
+    side: "blue" | "red",
+    given: StandSetup | undefined,
+    fallbackName: string,
+    x: number,
+    z: number,
+    headingDeg: number,
+  ): StandState => {
+    const design = setupDesign(given);
+    const defence = given?.defence ?? defenceOfDesign(design);
+    const troopers = Math.max(0, given?.troopers ?? STAND_TROOPERS);
+    const rounds = Math.max(0, given?.rounds ?? ROUNDS_PER_STAND);
+    return {
+      side,
+      name: given?.name ?? fallbackName,
+      design,
+      defence,
+      baseDefence: defence,
+      x,
+      z,
+      headingDeg,
+      troopers,
+      rounds,
+      startTroopers: troopers,
+      startRounds: rounds,
+      weaponId: given?.weaponId ?? RIFLE_ID,
+      cooldown: 0,
+    };
   };
-  const red: StandState = {
-    side: "red",
-    name: "Red Fireteam",
-    design,
-    defence,
-    x: OBJECTIVE.x + 80,
-    z: OBJECTIVE.z - 120,
-    headingDeg: 120,
-    troopers: STAND_TROOPERS,
-    rounds: ROUNDS_PER_STAND,
-    cooldown: 0,
-  };
+  const blue = stand("blue", setup.blue, "Marine Squad", OBJECTIVE.x - 90, OBJECTIVE.z + 130, -60);
+  const red = stand("red", setup.red, "Red Fireteam", OBJECTIVE.x + 80, OBJECTIVE.z - 120, 120);
   return {
     seed,
     seconds: 0,
@@ -259,7 +294,7 @@ export const fireAt = (
   const facing = presentedArc(to.headingDeg, to, from);
   const target: UnitDesign = { ...to.design, defence: { ...to.design.defence, ...to.defence } };
   const burst = fireBurst({
-    weaponId: RIFLE_ID,
+    weaponId: from.weaponId,
     attackerGunnery: shooter === "blue" ? GUNNERY : RED_GUNNERY,
     distanceKm: rangeKm,
     environment: "ground",
@@ -435,23 +470,26 @@ export interface ResultMeta {
 
 /** The hand-off object: the same schema Tacticalis accepts, built from the state, never from a second damage model. */
 export const resultOf = (state: MissionState, meta: ResultMeta): ContactResult => {
-  const lost = STAND_TROOPERS - state.blue.troopers;
-  const damage = (["front", "side", "rear"] as const).flatMap((arc) => {
-    const before = state.blue.design.defence[arc];
-    const after = state.blue.defence[arc];
-    if (before === undefined || after === undefined) return [];
-    if (after.rating === before.rating && after.integrity === before.integrity) return [];
-    return [
-      {
-        unitId: state.blue.design.id,
-        arc,
-        rating: after.rating,
-        integrity: after.integrity,
-        criticals: [],
-        destroyed: state.blue.troopers <= 0,
-      },
-    ];
-  });
+  const stands = [state.blue, state.red];
+  // Every stand reports against what it was issued with: both sides' losses and armour are the battle's business.
+  const damage = stands.flatMap((stand) =>
+    (["front", "side", "rear"] as const).flatMap((arc) => {
+      const before = stand.baseDefence[arc];
+      const after = stand.defence[arc];
+      if (before === undefined || after === undefined) return [];
+      if (after.rating === before.rating && after.integrity === before.integrity) return [];
+      return [
+        {
+          unitId: stand.design.id,
+          arc,
+          rating: after.rating,
+          integrity: after.integrity,
+          criticals: [],
+          destroyed: stand.troopers <= 0,
+        },
+      ];
+    }),
+  );
 
   return {
     version: CONTACT_VERSION,
@@ -461,21 +499,18 @@ export const resultOf = (state: MissionState, meta: ResultMeta): ContactResult =
     hex: meta.hex,
     seed: state.seed,
     durationSeconds: Math.round(state.seconds),
-    casualties: [
-      {
-        unitId: state.blue.design.id,
-        troopersLost: lost,
-        troopersLeft: state.blue.troopers,
-      },
-    ],
+    casualties: stands.map((stand) => ({
+      unitId: stand.design.id,
+      troopersLost: Math.max(0, stand.startTroopers - stand.troopers),
+      troopersLeft: stand.troopers,
+    })),
     damage,
-    ammo: [
-      {
-        unitId: state.blue.design.id,
-        weaponId: RIFLE_ID,
-        rounds: ROUNDS_PER_STAND - state.blue.rounds,
-      },
-    ],
+    ammo: stands.flatMap((stand) => {
+      const spent = stand.startRounds - stand.rounds;
+      return spent > 0
+        ? [{ unitId: stand.design.id, weaponId: stand.weaponId, rounds: spent }]
+        : [];
+    }),
     objectives: [{ id: "hold", held: state.heldBy === "blue" }],
     winner: state.winner === "red" ? "red" : "blue",
     notes: state.log.slice(0, 6),
