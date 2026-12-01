@@ -872,6 +872,136 @@
   }
 }
 
+// Contact: the P2 yard. A dark ground plate, a marker ring, and two stands that must read without colour alone (both
+// carry a text label), so the map still works for a colour-blind reader.
+.tkf-contact {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 22rem);
+  align-items: start;
+
+  @media (max-width: 720px) {
+    grid-template-columns: 1fr;
+  }
+
+  &__board {
+    border: 1px solid var(--tkf-line);
+    border-radius: 0.5rem;
+    overflow: hidden;
+    background: #060a10;
+  }
+
+  &__yard {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  &__ground {
+    fill: #0a1018;
+  }
+
+  &__grid {
+    stroke: #16202c;
+    stroke-width: 1;
+  }
+
+  &__wall {
+    stroke: #8b93a0;
+    stroke-width: 6;
+    stroke-linecap: round;
+  }
+
+  &__objective {
+    fill: none;
+    stroke: #d9c37a;
+    stroke-width: 2;
+    stroke-dasharray: 6 6;
+
+    &--blue {
+      stroke: #6fb1ff;
+      stroke-dasharray: none;
+    }
+
+    &--red {
+      stroke: #ff8080;
+      stroke-dasharray: none;
+    }
+  }
+
+  &__label {
+    fill: #d9c37a;
+    font-size: 12px;
+  }
+
+  &__stand {
+    text {
+      font-size: 13px;
+      fill: #f1efe6;
+    }
+
+    &--blue circle {
+      fill: #6fb1ff;
+    }
+
+    &--red circle {
+      fill: #ff8080;
+    }
+  }
+
+  &__side {
+    display: grid;
+    gap: 0.6rem;
+    align-content: start;
+  }
+
+  &__log {
+    min-height: 2.6em;
+    margin: 0;
+    padding: 0.5rem 0.6rem;
+    border: 1px solid var(--tkf-line);
+    border-radius: 0.4rem;
+    font-size: 0.9rem;
+  }
+
+  // The pad is five buttons in a plus, reachable with a thumb at the bottom of a phone screen.
+  &__pad {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.35rem;
+
+    button {
+      min-height: 3rem;
+      font-size: 1.1rem;
+    }
+
+    button[aria-label="Move north"] {
+      grid-column: 2;
+    }
+
+    button[aria-label="Move west"] {
+      grid-column: 1;
+      grid-row: 2;
+    }
+
+    button[aria-label="Fire a burst"] {
+      grid-column: 2;
+      grid-row: 2;
+      font-size: 0.9rem;
+    }
+
+    button[aria-label="Move east"] {
+      grid-column: 3;
+      grid-row: 2;
+    }
+
+    button[aria-label="Move south"] {
+      grid-column: 2;
+      grid-row: 3;
+    }
+  }
+}
+
 // The same dashed aperture, at label size, for systems that carry a gate.
 .tkf-atlas__label-gate {
   display: inline-block;
