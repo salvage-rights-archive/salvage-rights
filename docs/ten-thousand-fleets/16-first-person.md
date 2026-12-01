@@ -1,0 +1,427 @@
+# Contact: the first-person layer
+
+Status: **decided design, 2026-12-01.** This supersedes the engine and scope recommendation in
+`15-videogame-plan.md`; that document's rules mapping still applies, and its engine gate is answered here. Nothing in
+this document is built yet. The plan does not change the tabletop game: Tacticalis still plays exactly as it does
+today, and every number below is either an existing table or a new table the tactical app can read.
+
+The working title is **Contact**, the word the rules use for the moment two sides come to grips inside the knife
+band. It is the layer underneath the hex game: the part of a firefight a 1 km hex cannot show.
+
+## 1. What the game is, and why in this order
+
+**Infantry first, cockpit second, the hand-off as the headline.**
+
+The ground range bands bottom out at **knife: 100 m**. That is the floor of the tabletop game and the ceiling of a
+firefight. Everything below it — a corridor, a station yard, the inside of a dropship — is currently one 2D6 roll and
+a note on the log. Contact is that missing resolution.
+
+Three consequences decide the whole design:
+
+1. **The tactical game hands off to it.** When two stands come within a hex of each other, Tacticalis can suspend the
+   abstracted knife-band fight and resolve it as a Contact mission. The result writes back into the counters: who is
+   alive, which arc lost armour, what was fired, whether the objective held.
+2. **Infantry is the cheap proof.** A rifle squad needs a corridor, three walls and a door. It is the fastest way to
+   show the loop, and it is the layer that boarding — a known gap in Tacticalis — will reuse unchanged.
+3. **The cockpit is the product.** Once the loop is proven, the same contact layer seats the player inside a 'Mech,
+   where the arc diagram, criticals, battery banks and heat readouts are already written.
+
+`15-videogame-plan.md` proposed a standalone Unreal or Godot product. This document reverses that for one reason: the
+hand-off is the design's centre, and a separate engine makes the hand-off a file-format project between two codebases.
+Contact is built in the app that already owns the rules, with **Three.js + React Three Fiber** inside the existing
+Vite/React/TypeScript build. That is a deliberate ceiling — a convincing greybox, not a graphics showcase — and it
+keeps the rules package in one place.
+
+## 2. The hand-off contract
+
+The hand-off is the headline feature, so it is specified before any renderer work.
+
+### 2.1 The loop
+
+1. In Tacticalis, a unit ends its movement **within one hex (the scenario's `hexKm`) of an enemy stand**, or a player
+   declares an assault or boarding action.
+2. The app raises a **contact**: a JSON object describing only what the table already knows. It offers three
+   outcomes — *resolve on the table* (today's behaviour), *resolve in Contact*, *defer*.
+3. Contact runs the fight at 1:1 scale in the contact zone (default **0.4 × 0.4 km**, centred on the contact hex).
+4. Contact returns a **contact result**: casualties, per-arc damage, criticals, ammunition spent, objectives held, and
+   a winner. It never invents damage: every number it returns is one the tactical app's own functions produce.
+5. The app applies the result to the `PlayState` exactly as if the shots had been rolled at the table, appends the
+   after-action to the battle log, and resumes the turn.
+
+### 2.2 Outbound contact
+
+```json
+{
+  "version": 1,
+  "kind": "contact",
+  "battleId": "8d1c…",
+  "scenarioId": "hold-the-line",
+  "turn": 3,
+  "hexKm": 1,
+  "contact": {
+    "hex": "D4",
+    "radiusKm": 0.4,
+    "environment": "ground",
+    "terrainId": "urban",
+    "starClass": "m",
+    "timeOfDay": "dusk"
+  },
+  "blue": [
+    {
+      "unitId": "marine-squad",
+      "design": { "…the saved UnitDesign verbatim…": true },
+      "defence": { "front": { "rating": 2, "integrity": 1 } },
+      "counters": { "battery": 0, "ammo": { "infantry-rifle": 400 } },
+      "morale": "steady",
+      "heading": 0,
+      "troopers": 4
+    }
+  ],
+  "red": [ "…the same shape…" ],
+  "objectives": [{ "id": "hold", "text": "Keep at least one blue unit in the central urban block." }],
+  "seed": 918273
+}
+```
+
+Rules for the outbound object:
+
+- **The design is verbatim.** Contact never re-derives a unit; it receives the same `UnitDesign` the sheet prints.
+- **The seed is fixed by the tactical app**, so a contact can be replayed and a dispute settled by re-running it.
+- **A stand carries its troopers.** An infantry design is a stand; Contact divides it into troopers for the fight and
+  reports back the survivors.
+- **No account, no server.** The object is a file the app writes and Contact imports, and the reverse. `ui/backup.ts`
+  already proves the pattern: a versioned JSON record, a validator that refuses an unknown version, a download.
+
+### 2.3 Inbound result
+
+```json
+{
+  "version": 1,
+  "kind": "contact-result",
+  "battleId": "8d1c…",
+  "hex": "D4",
+  "seed": 918273,
+  "durationSeconds": 214,
+  "casualties": [{ "unitId": "marine-squad", "troopersLost": 2, "troopersLeft": 2 }],
+  "damage": [
+    {
+      "unitId": "t3-tyro",
+      "arc": "front",
+      "rating": 4,
+      "integrity": 1,
+      "criticals": ["sensors"],
+      "destroyed": false
+    }
+  ],
+  "ammo": [{ "unitId": "marine-squad", "weaponId": "infantry-rifle", "rounds": 84 }],
+  "objectives": [{ "id": "hold", "held": true }],
+  "winner": "blue",
+  "notes": ["The relay was destroyed in the third exchange."]
+}
+```
+
+Rules for the inbound object:
+
+- **Contact never sends a bare damage number.** It sends the arc, the new rating and the new integrity, which is what
+  the tracker's own steppers write.
+- **Criticals use the table's list**, so `applyCritical` on the tactical side produces the same effects it always
+  does: the disabled mount, the −1 MP, the dead sensors.
+- **A destroyed stand is reported as destroyed**, not as negative integrity.
+- **The app refuses a result whose `battleId` or `seed` does not match** the contact it issued. That is the whole
+  integrity check, and it is enough for a table aid.
+
+### 2.4 What the hand-off is not
+
+- It is not a second combat system. Contact calls `resolveAttack`, `rollCluster`, `applyCritical`, `moraleCheck` and
+  `presentArc` from `packages/family-ten-thousand-fleets/src/rules`.
+- It is not mandatory. The table can always resolve the contact with dice; the button says so.
+- It does not require a network. The static archive stays static.
+
+## 3. Damage conversion, with the real numbers
+
+The core decision: **the damage model is not converted.** Weapon rating against defensive rating, damage, integrity,
+criticals and armour stress stay exactly as `rules/combat.ts` defines them. What changes is the clock and the way a hit
+is decided. Everything below is an addition, not a replacement.
+
+### 3.1 The numbers the tables already give
+
+| Quantity | Table value | Source |
+| --- | --- | --- |
+| Weapon rating (WR) | 1–20; rifle 2, light laser 4, medium laser 5, man-portable missile 6, railgun 12, naval laser 16 | `rules/catalog.ts` |
+| Damage | 1–12; rifle 1, medium laser 2, heavy laser 3, railgun 4, naval laser 8 | `rules/catalog.ts` |
+| Defence rating (DR) | per arc, 0–20 for ground plate, up to 30 for warship plate | `rules/catalog.ts`, `data.ts` |
+| Integrity | `ceil(DR / 2)`, minimum 1 | `rules/construction.ts` (`defenceFor`) |
+| Range bands | knife 0.1 km, close 0.5, short 1.5, medium 4, long 10, extreme 40 | `rules/ranges.ts` |
+| Band modifier | 0, 1, 2, 3, 4, 6, 8 | `rules/ranges.ts` |
+| To-hit | `8 + band + movement + cover − Gunnery`, clamped 2–12 on 2D6 | `rules/combat.ts` |
+| Criticals | 2D6: ≤3 weapon, ≤5 mobility, ≤7 sensors, 8 power, ≤10 crew, 11–12 catastrophic | `rules/combat.ts` |
+| Requisition | `mass × 0.5 + weaponMass × 8 + totalDR × 2`, × quality (0.8/1.0/1.2/1.5) | `rules/construction.ts` |
+
+### 3.2 What "one attack" means in real time
+
+At the table, one weapon makes **one attack roll per turn** whatever its rate of fire: the turn abstracts the burst.
+Contact keeps that: **one trigger pull is one tabletop attack.** A burst is a turn's worth of fire.
+
+| Weapon (example) | FPS burst | Damage per penetrating burst | Ammunition per burst |
+| --- | --- | --- | --- |
+| Infantry rifle | 3 rounds | 1 | 3 |
+| Flechette rifle | 3 rounds | 1 | 3 |
+| Squad automatic | 6 rounds | 1 | 6 |
+| Heavy machine gun | 8 rounds | 1 | 8 |
+| Man-portable missile | 1 missile | 2 (`cluster` 2) | 1 |
+| Light autocannon | 3 rounds | 1 | 3 |
+| Light laser | 1 beam | 1 | 0 (1 battery bank) |
+| Medium laser | 1 beam | 2 | 0 (1 bank) |
+| Heavy laser | 1 beam | 3 | 0 (4 banks) |
+| Railgun | 1 slug | 4 | 1 |
+
+The consequences follow the sheet rather than a new design:
+
+- A T-3 Tyro's front is DR 5, integrity 3 (`ceil(5/2)`). A **medium laser** (WR 5 ≥ DR 5) penetrating burst takes 1
+  integrity; three penetrating bursts open the front.
+- A **rifle** (WR 2 < DR 5) cannot penetrate; each hit strips 1 DR, so four bursts of rifle fire take the Tyro's front
+  from 5 to 1 and let the squad's **man-portable missile** (WR 6) through. That is the tabletop's armour-stress rule
+  doing the work of an anti-armour mechanic, unchanged.
+- Battery banks are the endurance track, not a new heat bar: a Tyro's 4 banks are four light-laser bursts. A cockpit
+  may *show* reactor heat, but heat never becomes a second resource.
+- Ammunition is the bin on the record, spent at the burst's round count: a rifle's 400 rounds are 133 bursts.
+
+### 3.3 Penetration in millimetres, for the fiction (and for the art)
+
+A presentation conversion only, never a rule: **1 point of WR or DR = 12 mm of rolled homogeneous equivalent**.
+
+| Item | Rating | Equivalent |
+| --- | --- | --- |
+| Infantry rifle | WR 2 | 24 mm |
+| Heavy machine gun | WR 3 | 36 mm |
+| Body plate, light | +1 Defence | 12 mm class (stops fragments and flechettes) |
+| Light 'Mech front (T-3 Tyro) | DR 5 | 60 mm |
+| Medium laser | WR 5 | 60 mm |
+| Medium 'Mech front (A-3 Culverin) | DR 9 | 108 mm |
+| Heavy laser | WR 7 | 84 mm |
+| Railgun | WR 12 | 144 mm |
+| Naval laser (warship plate) | WR 16 | 192 mm against a 30-rating, 360 mm belt |
+
+The equality is the point: a medium laser at 60 mm penetrates a Tyro's 60 mm front and not a Culverin's 108 mm, which
+is exactly what `WR ≥ DR` says. Art, sound and hit effects should read from this table, never from a separate one.
+
+### 3.4 Hit resolution: the player aims, the dice decide for everyone else
+
+The 2D6 roll is not thrown away; it is **moved off the player's hands**.
+
+**Player.** A burst hits if the shot's dispersion cone covers the aim point. The cone replaces the roll:
+
+```
+dispersion_mrad = base_mrad × (1 + rangeModifier(band)) × (1 + recoil_steps × 0.5)
+```
+
+with `base_mrad` per weapon (rifle 1.1, flechette 1.3, SAW 1.6, HMG 1.4, autocannon 1.0, laser 0.6). At knife range
+(modifier 0) a rifle is 1.1 mrad — 0.11 m at 100 m; at long range (modifier 4) it is 5.5 mrad — 0.55 m at 100 m, and
+5.5 m at 1 km. The band table therefore *is* the weapon's practical range, without a second range table.
+
+**Bots and every non-player shot.** The table dice are rolled as written:
+`check(8 + band + movement + cover − gunnery)`. Quality sets how well a bot uses its weapon:
+
+| Quality | Dispersion multiplier | Reaction delay | Nerve |
+| --- | --- | --- | --- |
+| Green | ×2.0 | 0.9 s | morale check at −1 |
+| Regular | ×1.5 | 0.6 s | as written |
+| Veteran | ×1.2 | 0.4 s | as written |
+| Elite | ×1.0 | 0.25 s | morale check at +1 |
+
+**Cinematic mode** rolls the dice for the player too, using the same `check`, for players who want the table's odds
+rather than their aim. Both modes produce the same result object, so the hand-off cannot tell them apart.
+
+### 3.5 The player's body
+
+A person is not a tank, so the player does not use DR and integrity. The RPG layer already answers this
+(`rules/personal.ts`): Defence from `derivedStats`, cover as +2 or +4, and `woundsFromMargin` (margin ≥5 → 4 wounds,
+≥3 → 3, otherwise 2).
+
+| Armour | Weight | Effect |
+| --- | --- | --- |
+| None | 0 kg | no bonus |
+| Light plate | 8 kg | +1 Defence |
+| Medium plate (RSiNC) | 16 kg | +2 Defence |
+| Heavy plate | 24 kg | +3 Defence, −1 MP |
+
+A vest never makes a rifle bounce; it shifts the wound band, which is what `personalAttack` already does with cover.
+
+### 3.6 Casualties in a stand
+
+An infantry design is a **stand** of four troopers. Contact tracks the four bodies and returns a count:
+
+- A penetrating vehicle-scale hit on the stand's hex removes `damage` troopers (area weapons remove the full damage,
+  which is why a flamethrower (damage 2) clearing a room is worth its 3 t).
+- A stand reduced to one trooper fights at **Shaken** morale and cannot spot for indirect fire.
+- A stand at zero troopers is destroyed; the tactical app marks it destroyed and broken.
+- Casualties are reported, never invented: the tactical app applies the troopers it is told about.
+
+## 4. Loadout budget rules
+
+The table's construction system is a mass budget in tonnes, which is right for a 'Mech and wrong for a person: a
+marine stand's armour alone is 0.75 t. So the FPS gets **two budgets**, and they do different jobs.
+
+### 4.1 The kit budget (kilograms)
+
+A trooper carries kit by weight, and weight is a tactical choice.
+
+| Role | Carry allowance | Movement |
+| --- | --- | --- |
+| Line | 30 kg | full MP |
+| Assault | 40 kg | full MP |
+| Heavy weapons | 50 kg | full MP |
+| Any role over allowance | — | −1 MP per 5 kg over, and +1 to enemy to-hit |
+
+Each 5 kg over the allowance costs one MP and makes the trooper easier to hit. That is the whole overweight rule; the
+console shows both numbers before the mission.
+
+Field weights (new table, `src/contact/kit.ts` when the spike lands):
+
+| Item | kg | Notes |
+| --- | --- | --- |
+| Infantry rifle | 4.0 | 30-round magazine, 0.4 kg |
+| Flechette rifle | 4.2 | 30-round magazine, 0.4 kg |
+| Marksman rifle | 6.8 | 10-round magazine, 0.6 kg |
+| Combat shotgun | 3.9 | 8-shell tube, 0.3 kg |
+| Squad automatic | 7.4 | 60-round drum, 0.9 kg |
+| Heavy machine gun | 12.5 | tripod 6.0 kg; 100-round belt, 2.1 kg |
+| Man-portable missile | 8.5 | 1.4 kg a round; 2 rounds standard |
+| Psionic rifle | 5.6 | battery cell 0.8 kg |
+| Plate: light / medium / heavy | 8 / 16 / 24 | +1 / +2 / +3 Defence |
+| Fragmentation grenade | 0.4 | area 1, throws 30 m |
+| Ground mine | 2.6 | lays one mine, table rules |
+| Demolition charge | 1.8 | opens a wall; a scenario may require one |
+| Medkit | 1.5 | one stabilisation |
+
+### 4.2 The Requisition price
+
+Kit is priced from the same factors `requisitionValue` uses, so the table's economy and the shooter's agree:
+
+```
+kitPrice = round((catalogueMass_t × 800 + armourDefenceBonus × 40 + gadgetCount × 25) × qualityFactor)
+```
+
+`qualityFactor` is the table's own: green 0.8, regular 1.0, veteran 1.2, elite 1.5.
+
+Worked kits:
+
+| Kit | Contents | kg | Price (regular) |
+| --- | --- | --- | --- |
+| Line marine | Rifle, 6 magazines, light plate, 2 grenades, medkit | 17.3 | 120 |
+| Breacher | Shotgun, 6 tubes, light plate, 2 charges, 2 grenades | 22.9 | 98 |
+| Gunner | SAW, 4 drums, medium plate | 27.4 | 96 |
+| Anti-armour | Rifle, 4 magazines, missile launcher, 2 rounds, light plate | 28.3 | 144 |
+| Marksman | Marksman rifle, 6 magazines, light plate, medkit | 19.3 | 52 |
+| Heavy | HMG, tripod, 2 belts, medium plate, 2 grenades | 43.9 | 112 |
+
+A four-person fireteam therefore costs 350–550 Requisition, which sits inside the existing scenario budgets
+(250–1,200). A mission's budget is the scenario's `budget`; a campaign carries unspent Requisition forward.
+
+### 4.3 What the budget refuses
+
+- More than one primary weapon over 6 kg without a sling (a sling is 0.5 kg and counts).
+- More ammunition than the weapon's own bin: the table's `ammoPerTon` is the ceiling, not a suggestion.
+- Armour above the stand's rating: a trooper cannot wear heavy plate and carry a heavy machine gun's tripod on a
+  30 kg line allowance.
+- Anything the scenario forbids: a stealth mission may ban the HMG, and the console says so rather than silently
+  allowing it.
+
+## 5. Phased build order
+
+| Phase | Scope | Exit criteria | Effort |
+| --- | --- | --- | --- |
+| **P0 Tactical gaps** | Line of sight, presented arcs, cover from the line, altitude bands — **done in this change** (`rules/los.ts`, `rules/space3d.ts`, board and console wiring) | A blocked shot is refused with the blocking hex named; the arc is proposed from geometry; a space unit's range includes its altitude | 2 days |
+| **P1 Spike (in this app)** | One greybox yard, one box 'Mech, one weapon, pointer-lock movement, HUD reading a real `PlayUnit` | 60 fps at 1080p; a burst strips DR 5 → 4 on the sample Tyro; chunk under 1.5 MB; teardown is one route and three dependencies | 1 week |
+| **P2 Infantry slice** | 0.4 km contact zone, four troopers, kits from §4, one enemy fireteam, one objective, casualties and ammo reported | A 3-minute contact is winnable and losable; the report validates against the inbound schema | 6–8 weeks |
+| **P3 Hand-off** | Contact/result JSON, export and import in Tacticalis, contact prompts, after-action in the log | A real Tacticalis battle hands off and resumes with the counters changed and the log written | 2–3 weeks |
+| **P4 Cockpit** | First-person 'Mech, arc diagram on the MFD, battery banks, criticals as dead panels, torso twist | A full lance skirmish resolves with the table's arc numbers on screen | 8–12 weeks |
+| **P5 Boarding** | Zero-G corridor fight, hull breaches, the same stand rules | Boarding replaces the missing tabletop procedure without a new rule | 6 weeks |
+| **P6 Vehicles and air** | Pronghorn and Saker as drivable and flyable units | A convoy-raid contact is playable from the driver's seat | 6 weeks |
+| **P7 Multiplayer** | Server-authoritative co-op, rules core on the server | Two clients, one contact, identical results to a replay | later |
+
+P3 is deliberately before the cockpit: the hand-off is the headline, and it must be proven before the expensive
+content exists.
+
+## 6. The spike, in the existing app
+
+The spike answers one question: **can the rules package drive a first-person view inside this build without hurting
+the app?** It is a test bed, not a game, and it is expected to be deleted or replaced.
+
+### 6.1 What it adds
+
+- **Route:** `spike` under the Tacticalis base, in `src/index.ts`'s `tacticalisRoutes`, label
+  `"Contact (spike)"`, loaded with a dynamic import so Three.js lands in its own chunk.
+- **Files:** `src/ui/ContactSpikePage.tsx` (scene, input, HUD), `src/contact/aim.ts` (pure dispersion and burst
+  maths), `src/contact/aim.test.ts`.
+- **Dependencies:** `three`, `@react-three/fiber`, `@react-three/drei` as devDependencies of the family package's
+  workspace. Nothing else.
+- **Assets:** none. The yard is boxes and a grid; the 'Mech is a stack of boxes sized from the T-3 Tyro's 35 t and
+  ~9 m height.
+
+### 6.2 What it proves
+
+- `sampleUnitById("t3-tyro")` and `playUnitFor` are imported into the renderer and the HUD reads the live `PlayUnit`,
+  so a burst calls the same `resolveAttack` the table console calls.
+- Pointer lock, WASD, 1.7 m eye height, one hitscan weapon with the burst table from §3.2.
+- The arc under the crosshair comes from `presentArc`, so shooting a Tyro in the back shows `rear` and the rear
+  integrity.
+- Frame time on the development machine at 1080p, and the size of the lazy chunk.
+
+### 6.3 Acceptance
+
+| Check | Pass |
+| --- | --- |
+| Frame rate | 60 fps at 1920×1080 on the development machine, greybox |
+| Rules fidelity | A light-laser burst on the Tyro's front reports DR 5 → 4, integrity unchanged; a medium laser reports integrity 3 → 2 |
+| Bundle | The spike chunk is under 1.5 MB uncompressed; the family home's first load is unchanged |
+| Input | Mouse look, WASD, Escape releases the pointer, no stuck keys on blur |
+| Teardown | Removing the route and three dependencies leaves `npm run check` green |
+
+### 6.4 What would fail the gate
+
+- Under 40 fps in the greybox, or the chunk above 3 MB, means the web stack is not the shipping target and the decision
+  returns to `15-videogame-plan.md`'s engine table.
+- If importing the rules package into a renderer needs a shim, the rules are not as pure as they look and that is a
+  refactor to do before P2, not during it.
+
+## 7. Content
+
+- **Maps:** one contact zone per terrain type the table already has (`data/terrain.ts`), built from the same cover and
+  movement numbers. The first three: station yard (industrial), city block (urban), dropship corridor (boarding).
+- **Characters:** the four peoples and the RPG sheet, so a trooper is a `Character` and advancement between contacts
+  is the existing advancement table.
+- **Weapons:** the infantry catalogue as it stands; no new guns until the slice plays.
+- **Art:** greybox until the loop is proven. No 10KF reference captures, no BattleTech assets, nothing GPL. The
+  archive's placeholder key art may be used as a loading image; new art needs the licence recorded in `NOTICE.md`.
+
+## 8. Saves, multiplayer, comfort
+
+- **Saves:** the existing device store. A contact is written as a `ContactResult` in the play record, so a battle can
+  be closed mid-contact and resumed.
+- **Multiplayer:** not in P1–P6. When it comes, the rules core runs on the server and clients send input, not results.
+  That is the only way the hand-off stays trustworthy.
+- **Comfort:** FOV 70–95°, head bob off by default, camera shake toggle, motion blur off by default, crosshair options.
+  These are first-person requirements, not polish, and they are built in P2.
+
+## 9. Risks
+
+1. **Rules drift.** The failure mode is a second damage implementation inside the renderer. The guard is that Contact
+   imports the rules and returns arcs and integrity, never damage; a replay test compares Contact's result with a
+   table-rolled fight from the same seed.
+2. **The hand-off becoming theatre.** If Contact's result is cosmetic, players will skip it. The result must change the
+   Tacticalis counters, the morale and the objectives, and the log must read like the table wrote it.
+3. **Scope.** The cockpit is the attractive phase and the least proven. P3 comes first for a reason.
+4. **Web performance.** Answered by the spike, not by argument.
+5. **Licensing.** The package is proprietary (`UNLICENSED`). Contact is part of it, in the `ten-thousand-fleets`
+   edition only, never the GPL `free` build. No GPL dependency may enter that build; Three.js is MIT and must be
+   recorded in `THIRD_PARTY.md` when it is added.
+6. **Motion sickness.** Comfort settings at P2, not at beta.
+
+## 10. The first three tasks after this document
+
+1. Run the spike (§6) and record the frame time, the chunk size and the rules fidelity result.
+2. Write `src/contact/aim.ts` and its tests, so dispersion and burst counts are pure functions before any renderer
+   touches them.
+3. Sketch the contact/result schemas as TypeScript types in `src/contact/contract.ts` with a validator and a test,
+   reusing the `backup.ts` pattern, so the headline feature has a tested contract before it has a screen.

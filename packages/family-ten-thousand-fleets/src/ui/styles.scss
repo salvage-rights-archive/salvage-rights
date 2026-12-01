@@ -528,6 +528,10 @@
     opacity: 0.35;
   }
 
+  &__altitude {
+    fill: #f6f0d8;
+  }
+
   &:focus-visible {
     outline: none;
 
@@ -536,6 +540,10 @@
       stroke-width: 5;
     }
   }
+}
+
+.tkf-sight {
+  pointer-events: none;
 }
 
 .tkf-side {

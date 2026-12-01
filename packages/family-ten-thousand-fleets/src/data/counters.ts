@@ -90,6 +90,10 @@ export interface PlayUnit {
   /** Where the unit stands on a scenario map. A table without a map leaves it absent. */
   readonly position?: Hex;
   readonly facing?: Arc;
+  /** Which of the six hex directions the unit faces, 0 east round to 5 south-east. The board derives the arc from it. */
+  readonly heading?: number;
+  /** Altitude band in space play, 0 to 6; absent or zero on the ground. */
+  readonly altitude?: number;
   readonly mpSpent?: number;
   readonly activated?: boolean;
   readonly moved?: boolean;

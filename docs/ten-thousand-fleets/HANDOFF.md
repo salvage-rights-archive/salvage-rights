@@ -229,3 +229,19 @@ endpoints, and the browser is signed out; only the "Mech Designs" thread (2026-1
 points readers to Discord for science feedback (ch. 129), so the rest of the server is the richest remaining
 source, and it needs either a browser sign-in or a Discord app with message-read scope. **Facebook** has
 nothing: the connected account manages only a pet page. Nothing from these sessions is committed yet.
+
+## 11. First-person layer and the sight/arc pass, 1 December 2026
+
+- `src/rules/los.ts`: the hex supercover sight line, the blocking hex named, cover from the hexes crossed (capped at
+  6), the heading a move leaves a unit on, and the presented arc. A ground record uses front/side/rear; a space
+  record uses fore/aft/port/starboard, with dorsal or ventral when the attacker is two or more bands above or below.
+- `src/rules/space3d.ts`: altitude bands 0–6, one band half a hex of height, one thrust per band changed, and
+  three-dimensional space range.
+- Play page: the arc is proposed from the map, a blocked shot is refused unless the table overrules it, cover comes
+  from the sight line, spacecraft carry an altitude band, and the board draws the sight line (red when blocked), each
+  unit's heading and its band badge.
+- Tests: `los.test.ts`, `space3d.test.ts`.
+- `docs/ten-thousand-fleets/16-first-person.md` decides the video game: infantry first, cockpit next, and the
+  Tacticalis hand-off as the headline. It carries the damage conversion numbers, the kit budget, the phased build
+  order and the spike plan for the existing app. It supersedes `15-videogame-plan.md`'s engine and scope gate only.
+- Still open: boarding (now the first-person layer's job) and online multiplayer.

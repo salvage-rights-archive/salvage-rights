@@ -9,7 +9,7 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 3. `LICENSING.md` — wrapper/component licensing map.
 4. `THIRD_PARTY.md` — register for third-party creative content.
 
-## Current state (2026-11-30)
+## Current state (2026-12-01)
 
 - The 10KF rules engine is built and tested in `packages/family-ten-thousand-fleets/src/rules/`: combat, ranges,
   construction, Requisition points, eight worked units, six-arc space records, and the armour-stress calibration.
@@ -21,6 +21,10 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 - The Play page is a working battle aid: four starter scenarios, initiative, a hex board with terrain costs, an MP and
   facing tracker, an attack console (range, cover, clusters, traits), persistent critical effects, objectives, mines
   and a battle log. The device store has export/import, and the family home has backup and delete.
+- Line of sight, presented arcs and altitude bands are automated. `src/rules/los.ts` draws the hex supercover,
+  proposes the presented arc and adds cover for the hexes crossed, and the console refuses a blocked shot unless the
+  table overrules it; `src/rules/space3d.ts` gives space units altitude bands 0–6 with three-dimensional range. The
+  board draws the sight line, each unit's heading and its band.
 - Pilots are records with base Gunnery/Piloting, the four academy peoples (Human, Torean, Alu'kan, LeShaii),
   mutually exclusive psychics and cybernetics, and an optional RPG layer that sits on top. The names are canon;
   the class lists, powers and cybernetics are the table's reading until David confirms them.
@@ -51,8 +55,9 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 ## Next task
 
 1. Playtest the four starter scenarios and tune Requisition, DR stress and the turn limits from actual games.
-2. Add boarding, three-dimensional space movement and a proper line-of-sight/arc step; the current board leaves
-   facing to the table, as the printed rules do.
+2. Boarding and online multiplayer are the two table procedures still missing. Sight lines, arcs and
+   three-dimensional space movement are in code; boarding belongs to the first-person layer, designed in
+   `docs/ten-thousand-fleets/16-first-person.md`.
 3. Grow the pilot layer when David answers: real race names and class lists, the setting's psychic powers, and
    whether the RPG integration is wanted in full.
 4. Keep the data tables the single source of numbers; every rule fix should be one edited table, not a rework.

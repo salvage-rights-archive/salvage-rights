@@ -1,6 +1,7 @@
 # Tacticalis: the videogame plan
 
-Status: **proposal, 2026-11-30.** This is a separate effort with its own app. Nothing here is built, and
+Status: **proposal, 2026-11-30.** Superseded in part by `16-first-person.md` (2026-12-01), which takes the engine
+and scope decision; the rules mapping, camera notes and content list below still stand. This is a separate effort with its own app. Nothing here is built, and
 nothing here changes the tabletop app. The tabletop tracker remains the way to play Tacticalis now: the
 videogame is a later product that links back to this one rather than replacing it.
 

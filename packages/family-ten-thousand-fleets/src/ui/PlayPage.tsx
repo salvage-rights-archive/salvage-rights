@@ -47,7 +47,23 @@ import {
 } from "../rules/critical";
 import { defaultRng, check, type CheckResult } from "../rules/dice";
 import { hexDistance, hexKey, hexLabel, type Hex } from "../rules/hex";
+import {
+  HEADING_LABELS,
+  headingFromStep,
+  headingLabel,
+  lineOfSight,
+  proposedArc,
+  sightCover,
+  type SightMap,
+} from "../rules/los";
 import { initiativeFor } from "../rules/initiative";
+import {
+  ALTITUDE_MAX,
+  altitudeLabel,
+  clampAltitude,
+  climbCost,
+  spaceDistanceKm,
+} from "../rules/space3d";
 import { baseMp, reachableHexes, type MoveGrid } from "../rules/movement";
 import {
   MORALE_EFFECT,
@@ -164,6 +180,7 @@ export default function PlayPage() {
   const [attackResult, setAttackResult] = useState<AttackResult>();
   const [attackText, setAttackText] = useState("");
   const [startProblem, setStartProblem] = useState("");
+  const [ignoreSight, setIgnoreSight] = useState(false);
 
   const forceIds = force?.unitIds;
   const shown =
@@ -231,6 +248,19 @@ export default function PlayPage() {
   const environment = scenario?.environment ?? terrain?.environment ?? "ground";
   const sides = play.sides ?? {};
   const sideOf = (id: string): Side => sides[id] ?? "blue";
+  const sightMap: SightMap | undefined =
+    scenario === undefined
+      ? undefined
+      : {
+          blocks: (hex) =>
+            terrainById(scenarioTerrain(scenario, hex) ?? "countryside")
+              ?.blocksLineOfSight ?? false,
+          cover: (hex) =>
+            terrainById(scenarioTerrain(scenario, hex) ?? "countryside")
+              ?.cover ?? 0,
+        };
+  const headingOf = (id: string, side: Side): number =>
+    play.units[id]?.heading ?? (side === "blue" ? 0 : 3);
   const activeSide = play.initiative?.active ?? "blue";
   const active =
     shown.find((unit) => unit.id === play.activeUnitId) ??
@@ -311,19 +341,43 @@ export default function PlayPage() {
       : play.units[attackTarget.id] ?? playUnitFor(attackTarget.design);
   const targetArcs =
     attackTarget === undefined ? [] : arcsFor(attackTarget.design);
+
+  const attackerHex = activeTrack?.position;
+  const targetHex = attackTargetTrack?.position;
+  const altitudeOf = (track: PlayUnit | undefined): number =>
+    track?.altitude ?? 0;
+  const autoDistance =
+    scenario !== undefined && attackerHex !== undefined && targetHex !== undefined
+      ? environment === "space"
+        ? spaceDistanceKm(
+            attackerHex,
+            targetHex,
+            scenario.hexKm,
+            altitudeOf(activeTrack),
+            altitudeOf(attackTargetTrack),
+          )
+        : hexDistance(attackerHex, targetHex) * scenario.hexKm
+      : undefined;
+  const distanceKm = distanceEdit ?? autoDistance ?? 0;
+  const sight =
+    sightMap === undefined || attackerHex === undefined || targetHex === undefined
+      ? undefined
+      : lineOfSight(attackerHex, targetHex, sightMap);
   const targetFacing =
     facingEdit !== undefined && targetArcs.includes(facingEdit)
       ? facingEdit
-      : (targetArcs[0] ?? "front");
-
-  const autoDistance =
-    scenario !== undefined &&
-    activeTrack?.position !== undefined &&
-    attackTargetTrack?.position !== undefined
-      ? hexDistance(activeTrack.position, attackTargetTrack.position) *
-        scenario.hexKm
-      : undefined;
-  const distanceKm = distanceEdit ?? autoDistance ?? 0;
+      : attackTarget !== undefined && targetHex !== undefined && attackerHex !== undefined
+        ? proposedArc(
+            headingOf(attackTarget.id, sideOf(attackTarget.id)),
+            targetHex,
+            attackerHex,
+            targetArcs,
+            {
+              space: environment === "space",
+              altitudeDelta: altitudeOf(activeTrack) - altitudeOf(attackTargetTrack),
+            },
+          )
+        : (targetArcs[0] ?? "front");
   const weaponMounts =
     active === undefined
       ? []
@@ -352,11 +406,13 @@ export default function PlayPage() {
   const weapon =
     weaponMount === undefined ? undefined : weaponById(weaponMount.weaponId);
   const autoCover =
-    scenario !== undefined && attackTargetTrack?.position !== undefined
-      ? (terrainById(
-          scenarioTerrain(scenario, attackTargetTrack.position) ?? "countryside",
-        )?.cover ?? 0)
-      : 0;
+    sight !== undefined
+      ? sightCover(sight)
+      : scenario !== undefined && attackTargetTrack?.position !== undefined
+        ? (terrainById(
+            scenarioTerrain(scenario, attackTargetTrack.position) ?? "countryside",
+          )?.cover ?? 0)
+        : 0;
   const cover = coverEdit ?? autoCover;
   const autoMovement = attackTargetTrack?.moved === true ? 1 : 0;
   const targetMovement = movementEdit ?? autoMovement;
@@ -615,6 +671,11 @@ export default function PlayPage() {
     const nextTrack: PlayUnit = {
       ...activeTrack,
       position: hex,
+      heading: headingFromStep(
+        activeTrack.position,
+        hex,
+        headingOf(active.id, sideOf(active.id)),
+      ),
       mpSpent: (activeTrack.mpSpent ?? 0) + cost,
       moved: true,
       activated: true,
@@ -657,6 +718,7 @@ export default function PlayPage() {
     setMovementEdit(undefined);
     setAttackResult(undefined);
     setAttackText("");
+    setIgnoreSight(false);
   };
 
   const endActivation = () => {
@@ -691,6 +753,12 @@ export default function PlayPage() {
     }
     if (play.initiative !== undefined && sideOf(active.id) !== activeSide) {
       setAttackText(`It is ${sideLabel(activeSide)}'s initiative.`);
+      return;
+    }
+    if (sight !== undefined && !sight.clear && !ignoreSight) {
+      setAttackText(
+        `No line of sight: ${sight.blockedBy === undefined ? "a hex" : hexLabel(sight.blockedBy)} blocks the shot. Change position, or overrule it with the table's own call.`,
+      );
       return;
     }
     const result = resolveAttack({
@@ -1154,6 +1222,13 @@ export default function PlayPage() {
               }),
             )}
             reachable={reachable}
+            sight={
+              sight === undefined ||
+              attackerHex === undefined ||
+              targetHex === undefined
+                ? undefined
+                : { from: attackerHex, to: targetHex, clear: sight.clear }
+            }
             onHex={moveActive}
             onSelect={selectUnit}
           />
@@ -1331,10 +1406,29 @@ export default function PlayPage() {
                   Use map range
                 </button>
               )}
+              {sight !== undefined && (
+                <label className="tkf-check">
+                  <input
+                    type="checkbox"
+                    checked={ignoreSight}
+                    onChange={(event) => {
+                      setIgnoreSight(event.target.checked);
+                    }}
+                  />
+                  <span>Ignore line of sight (table call)</span>
+                </label>
+              )}
               {activeTrack !== undefined && activeTrack.morale === "shaken" && (
                 <span className="tkf-hint">Shaken: −1 Gunnery.</span>
               )}
             </div>
+            {sight !== undefined && !sight.clear && (
+              <p className="tkf-problem">
+                Line of sight blocked by{" "}
+                {sight.blockedBy === undefined ? "a hex" : hexLabel(sight.blockedBy)}.
+                {autoCover > 0 ? ` The line still gives +${String(autoCover)} cover.` : ""}
+              </p>
+            )}
             {attackText !== "" && (
               <p
                 className={attackResult?.penetrated === true ? "tkf-ok" : "tkf-hint"}
@@ -1403,6 +1497,57 @@ export default function PlayPage() {
                   >
                     Select
                   </button>
+                  {track.position !== undefined && (
+                    <label className="tkf-field tkf-field--narrow">
+                      <span>Heading</span>
+                      <select
+                        aria-label={`${saved.design.name} heading`}
+                        value={track.heading ?? (side === "blue" ? 0 : 3)}
+                        onChange={(event) => {
+                          const next = Number(event.target.value);
+                          setTrack(
+                            saved.id,
+                            { ...track, heading: next },
+                            `${saved.design.name} faces ${headingLabel(next)}.`,
+                          );
+                        }}
+                      >
+                        {HEADING_LABELS.map((label, index) => (
+                          <option key={label} value={index}>
+                            {label}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  )}
+                  {saved.design.class === "spacecraft" && (
+                    <label className="tkf-field tkf-field--narrow">
+                      <span>Altitude</span>
+                      <select
+                        aria-label={`${saved.design.name} altitude`}
+                        value={track.altitude ?? 0}
+                        onChange={(event) => {
+                          const next = clampAltitude(Number(event.target.value));
+                          const spent = climbCost(track.altitude ?? 0, next);
+                          setTrack(
+                            saved.id,
+                            {
+                              ...track,
+                              altitude: next,
+                              mpSpent: (track.mpSpent ?? 0) + spent,
+                            },
+                            `${saved.design.name} climbs to ${altitudeLabel(next)} (${String(spent)} MP).`,
+                          );
+                        }}
+                      >
+                        {Array.from({ length: ALTITUDE_MAX + 1 }, (_, band) => (
+                          <option key={band} value={band}>
+                            {altitudeLabel(band)}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  )}
                   {track.position === undefined && scenario !== undefined && (
                     <button
                       type="button"
