@@ -56,12 +56,18 @@ export default function CockpitPage(): ReactNode {
 
   const tracks = play?.units ?? {};
   const seated = Object.keys(tracks).filter((id) => designOf(id) !== undefined);
+  // The lance is every friendly unit in the record: the cockpit seats one of them at a time, which is what lets a
+  // whole lance's fire be resolved from the pilot's view rather than from four separate pages.
+  const lance = seated.filter((id) => (play?.sides?.[id] ?? "blue") === "blue");
+  const seats = lance.length > 0 ? lance : seated;
   const seat =
-    attackerId !== "" && seated.includes(attackerId) ? attackerId : (seated[0] ?? "");
+    attackerId !== "" && seats.includes(attackerId) ? attackerId : (seats[0] ?? "");
   const seatDesign = seat === "" ? undefined : designOf(seat);
   const seatTrack = seat === "" ? undefined : tracks[seat];
 
-  const rivals = seated.filter((id) => id !== seat);
+  // Target the other side first: a cockpit that offers a lancemate as the default target is a bug in a seat harness.
+  const enemies = seated.filter((id) => id !== seat && (play?.sides?.[id] ?? "blue") !== "blue");
+  const rivals = enemies.length > 0 ? enemies : seated.filter((id) => id !== seat);
   const mark = targetId !== "" && rivals.includes(targetId) ? targetId : (rivals[0] ?? "");
   const markDesign = mark === "" ? undefined : designOf(mark);
   const markTrack = mark === "" ? undefined : tracks[mark];
@@ -475,6 +481,48 @@ export default function CockpitPage(): ReactNode {
         </section>
       </div>
 
+      <section className="tkf-section" aria-labelledby="tkf-lance">
+        <h2 id="tkf-lance">Lance</h2>
+        <p className="tkf-hint">
+          {lance.length === 0
+            ? "No friendly unit in this record."
+            : `${String(lance.length)} in the lance. Take a seat to read its instruments and resolve its fire; every seat answers to the same record.`}
+        </p>
+        <ul className="tkf-cockpit__lance">
+          {lance.map((id) => {
+            const design = designOf(id);
+            const track = tracks[id];
+            if (design === undefined || track === undefined) return null;
+            const arcs = (design.arcs ?? ["front", "side", "rear"])
+              .map((arc) => `${arcLabel(arc)} ${String(track.defence[arc]?.rating ?? 0)}/${String(track.defence[arc]?.integrity ?? 0)}`)
+              .join(" · ");
+            const knockedOut = track.criticals.destroyed;
+            return (
+              <li key={id} className={knockedOut ? "tkf-cockpit__seat-row tkf-cockpit__seat-row--out" : "tkf-cockpit__seat-row"}>
+                <strong>{design.name}</strong> <span className="tkf-hint">{arcs}</span>
+                {" "}
+                <span className="tkf-hint">
+                  {knockedOut ? "destroyed" : track.criticals.effects.length === 0 ? "no damage" : track.criticals.effects.join(", ")}
+                </span>{" "}
+                <button
+                  type="button"
+                  className="tkf-button tkf-button--quiet"
+                  aria-label={`Take the seat of ${design.name}`}
+                  disabled={id === seat}
+                  onClick={() => {
+                    setAttackerId(id);
+                    setTargetId("");
+                    setReport("");
+                  }}
+                >
+                  {id === seat ? "Seated" : "Take the seat"}
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+
       <div className="tkf-cockpit__seat">
         <label className="tkf-field">
           <span>Seat</span>
@@ -486,7 +534,7 @@ export default function CockpitPage(): ReactNode {
               setReport("");
             }}
           >
-            {seated.map((id) => (
+            {seats.map((id) => (
               <option key={id} value={id}>
                 {designOf(id)?.name ?? id}
               </option>

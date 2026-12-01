@@ -1689,3 +1689,25 @@
   fill: var(--tkf-muted);
   font-size: 2.2px;
 }
+
+// P4's lance roster: every friendly unit in the record, so a whole lance's fire can be resolved from one seat.
+.tkf-cockpit__lance {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tkf-cockpit__seat-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: baseline;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--tkf-line);
+}
+
+.tkf-cockpit__seat-row--out {
+  border-style: dashed;
+}

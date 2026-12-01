@@ -20,9 +20,10 @@ const battle: PlayState = {
   scenarioId: "academy-duel",
   units: {
     "t3-tyro": { ...playUnitFor(tyro), position: { col: 1, row: 3 }, heading: 1 },
+    pronghorn: { ...playUnitFor(sampleUnitById("pronghorn")!), position: { col: 0, row: 3 }, heading: 1 },
     "a3-culverin": { ...playUnitFor(culverin), position: { col: 4, row: 1 }, heading: 4 },
   },
-  sides: { "t3-tyro": "blue", "a3-culverin": "red" },
+  sides: { "t3-tyro": "blue", pronghorn: "blue", "a3-culverin": "red" },
   objectivesDone: {},
   log: [],
   minefields: [],
@@ -67,6 +68,22 @@ describe("the cockpit", () => {
 
     await user.click(screen.getByRole("button", { name: "Centre" }));
     expect(await screen.findByText(/0° · presents/)).toBeTruthy();
+  });
+
+  it("lists the lance and lets the pilot take another seat in it", async () => {
+    const user = userEvent.setup();
+    render(
+      <MemoryRouter>
+        <CockpitPage />
+      </MemoryRouter>,
+    );
+
+    await screen.findByRole("heading", { name: "Cockpit: T-3 Tyro" });
+    expect(screen.getByRole("heading", { name: "Lance" })).toBeTruthy();
+    expect(screen.getByText(/2 in the lance/)).toBeTruthy();
+
+    await user.click(screen.getByRole("button", { name: "Take the seat of Pronghorn APC" }));
+    expect(await screen.findByRole("heading", { name: "Cockpit: Pronghorn APC" })).toBeTruthy();
   });
 
   it("fires the mount and spends its ammunition in the record", async () => {
