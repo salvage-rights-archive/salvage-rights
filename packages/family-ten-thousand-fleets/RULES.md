@@ -166,7 +166,7 @@ resolver read the same tables.
 ## 3d. Battle sequence, initiative and movement
 
 The Play page runs one battle at a time. A scenario supplies the map, deployment zones, objectives and turn limit;
-four starters are built in (`Academy Duel`, `Convoy Raid`, `Hold the Line`, `Fleet Action`).
+five starters are built in (`Academy Duel`, `Convoy Raid`, `Hold the Line`, `Hive Breach`, `Fleet Action`); `Hive Breach` seeds its Na'xir stands from the threat catalogue.
 
 1. **Initiative.** Each side rolls 2D6 and adds its best unit's quality (green −1, regular 0, veteran +1, elite
    +2). The higher total acts first; a tie keeps the side that already had it. The first side finishes its

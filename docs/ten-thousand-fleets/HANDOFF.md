@@ -244,4 +244,8 @@ nothing: the connected account manages only a pet page. Nothing from these sessi
 - `docs/ten-thousand-fleets/16-first-person.md` decides the video game: infantry first, cockpit next, and the
   Tacticalis hand-off as the headline. It carries the damage conversion numbers, the kit budget, the phased build
   order and the spike plan for the existing app. It supersedes `15-videogame-plan.md`'s engine and scope gate only.
+- `Hive Breach` is the fifth starter; its Na'xir warrior, flier and heavy come from `rules/threats.ts` through the
+  scenario `designs` field, so a threat reaches the table without being in the unit library.
+- The Play page's board and controls now fit a 390 px phone screen, and `16-first-person.md` makes phones the primary
+  device for the shooter.
 - Still open: boarding (now the first-person layer's job) and online multiplayer.

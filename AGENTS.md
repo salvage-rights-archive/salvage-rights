@@ -18,9 +18,11 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 - The builder shows findings live and saves an illegal design; the force forms units in fours (squads and flights)
   with a Blue/Red split and an optional Requisition budget; the record sheet puts equipment above the paper doll and
   prints.
-- The Play page is a working battle aid: four starter scenarios, initiative, a hex board with terrain costs, an MP and
+- The Play page is a working battle aid: five starter scenarios, initiative, a hex board with terrain costs, an MP and
   facing tracker, an attack console (range, cover, clusters, traits), persistent critical effects, objectives, mines
   and a battle log. The device store has export/import, and the family home has backup and delete.
+- The fifth starter, `Hive Breach`, seeds the Na'xir warrior, flier and heavy from `rules/threats.ts` through the
+  scenario's `designs` field, so a threat can reach the table without being in the unit library.
 - Line of sight, presented arcs and altitude bands are automated. `src/rules/los.ts` draws the hex supercover,
   proposes the presented arc and adds cover for the hexes crossed, and the console refuses a blocked shot unless the
   table overrules it; `src/rules/space3d.ts` gives space units altitude bands 0–6 with three-dimensional range. The
