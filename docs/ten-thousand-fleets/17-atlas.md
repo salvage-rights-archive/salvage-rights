@@ -100,6 +100,11 @@ of its size on a phone.
   0.6×–6×, panning to half the plate. Every system is a focusable `role="button"` whose accessible name carries the
   star, polity and body count; Enter or Space opens it. Labels are HTML in screen space, culled greedily so no two
   overlap, because SVG text at plate scale would be four pixels tall on a phone.
+- **Uncharted stars.** Any dot that is not a system is a catalogued star, and clicking one opens a card with its
+  catalogue designation (HIP, then HD, then Gliese, then its HYG row), position, distance, magnitude, spectral type,
+  constellation, galactic `l`/`b` and height over the plane — and nothing else. No system, no worlds, no polity is
+  invented for it; the card says so in as many words. The dots are paths, not elements, so the click is resolved
+  against a 24-unit grid of their plate positions (`ui/fieldIndex.ts`) rather than by hit-testing SVG nodes.
 - **Infodex.** Filter by polity and one card per system: host star, distance, spectral type, height above the plane,
   body count, gate, blurb, chapter, and a link to each body.
 - **System chart.** The star at the centre with its catalogue facts, each body on its own orbit at a radius from its
@@ -159,8 +164,10 @@ reads these numbers yet; they are a contract, not a rule.
   lanes that name real systems with no duplicates, supply in 0–6, lookup by system and by body alone, orbit ordering.
 - `ui/gmap.test.ts` — zoom anchor stays under the cursor, clamping, pan clamping, screen↔plate round-trip, orbit points
   inside the maximum radius, latitude/longitude corners.
-- `ui/atlas.test.tsx` — twenty-six system buttons, a click navigating to that system's chart, the zoom readout, the
-  polity filter, a system chart opening a body, and both "not charted" paths.
+- `ui/fieldIndex.test.ts` — the grid finds the star under a click, prefers the nearer of two, respects its reach and
+  searches across cell boundaries.
+- `ui/atlas.test.tsx` — twenty-six system buttons, the gate marks, a click navigating to that system's chart, the zoom
+  readout, the polity filter, a system chart opening a body, and both "not charted" paths.
 
 ## 8. What is not done
 

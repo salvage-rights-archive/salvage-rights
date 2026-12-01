@@ -888,6 +888,36 @@
   padding: 0 0.75rem 0.6rem;
 }
 
+// The ring around the star an uncharted click picked, and the card that answers it.
+.tkf-field-pick {
+  fill: none;
+  stroke: #f2d16b;
+  stroke-width: 1.4;
+  vector-effect: non-scaling-stroke;
+}
+
+.tkf-atlas__pick {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0 0.75rem 0.75rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--tkf-line);
+  border-radius: 0.4rem;
+  background: rgb(255 255 255 / 3%);
+
+  &-head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
 .tkf-atlas__plate {
   display: block;
   width: 100%;

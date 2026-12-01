@@ -229,7 +229,26 @@ for (const line of rows) {
   if (Number(cell(fields, "comp")) > 1) continue;
   const band = BANDS.find((entry) => distanceLy <= entry.toLy);
   if (band === undefined || magnitude > band.maxMagnitude) continue;
-  deep.push({ ra, dec: Number(cell(fields, "dec")), distanceLy, magnitude });
+  // A far star is one dot until it is clicked; then it needs a name to give. Hipparcos first, then Henry Draper, then
+  // Gliese, then the catalogue row itself, so every dot can answer for itself without inventing anything.
+  const hip = cell(fields, "hip");
+  const hd = cell(fields, "hd");
+  const gliese = cell(fields, "gl").replace(/^Gl\s*/, "");
+  const designation =
+    hip !== ""
+      ? `HIP ${hip}`
+      : hd !== ""
+        ? `HD ${hd}`
+        : gliese !== ""
+          ? `Gliese ${gliese}`
+          : `HYG ${cell(fields, "id")}`;
+  deep.push({
+    ra,
+    dec: Number(cell(fields, "dec")),
+    distanceLy,
+    magnitude,
+    label: `${designation}|${cell(fields, "spect")}|${cell(fields, "con")}`,
+  });
 }
 deep.sort((a, b) => a.distanceLy - b.distanceLy);
 
@@ -249,6 +268,15 @@ for (let index = 0; index < deep.length; index += 6) {
         `${star.ra.toFixed(2)}, ${star.dec.toFixed(2)}, ${star.distanceLy.toFixed(1)}, ${star.magnitude.toFixed(2)}`,
     );
   const last = index + 6 >= deep.length;
+  field.push(`  ${chunk.join(", ")}${last ? "" : ","}`);
+}
+field.push("];");
+field.push("");
+field.push("/** One `designation|spectral type|constellation` string per star, in the same order as the quads. */");
+field.push("export const DEEP_LABELS: readonly string[] = [");
+for (let index = 0; index < deep.length; index += 4) {
+  const chunk = deep.slice(index, index + 4).map((star) => JSON.stringify(star.label));
+  const last = index + 4 >= deep.length;
   field.push(`  ${chunk.join(", ")}${last ? "" : ","}`);
 }
 field.push("];");
