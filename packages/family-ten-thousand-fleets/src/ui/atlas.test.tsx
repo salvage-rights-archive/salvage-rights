@@ -34,10 +34,11 @@ describe("the galaxy map", () => {
     ).toBeTruthy();
     // One node per system on the plate, each a focusable button with a name of its own.
     const nodes = screen.getAllByTestId("atlas-system");
-    expect(nodes).toHaveLength(16);
+    expect(nodes).toHaveLength(26);
+    // Every node is a named button, not a painted dot.
     expect(
       nodes.filter((node) => (node.getAttribute("aria-label") ?? "").includes("bodies")),
-    ).toHaveLength(16);
+    ).toHaveLength(nodes.length);
 
     fireEvent.click(screen.getByRole("button", { name: /^Vidako,/ }));
     expect(screen.getByTestId("where").textContent).toMatch(/\/atlas\/system\?id=vidako$/);
@@ -88,9 +89,9 @@ describe("a system chart", () => {
 
 describe("a body chart", () => {
   it("shows the body's figures and the sites charted on it", () => {
-    at("/atlas/body?system=vidako&body=vidako", <AtlasBodyPage />);
+    at("/atlas/body?system=vidako&body=vidako-iv", <AtlasBodyPage />);
 
-    expect(screen.getByRole("heading", { name: "Vidako" })).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "Vidako IV" })).toBeTruthy();
     // Once on the chart and once in the site list.
     expect(screen.getAllByText("San Teodoro").length).toBeGreaterThan(0);
     expect(screen.getAllByText("Imperial Mech Academy").length).toBeGreaterThan(0);

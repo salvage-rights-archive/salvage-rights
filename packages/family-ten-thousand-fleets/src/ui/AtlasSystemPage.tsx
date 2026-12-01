@@ -8,7 +8,15 @@ import {
   bodiesOf,
   systemById,
 } from "../data/galaxy";
+import { starById } from "../data/stars";
 import { STAR_CLASSES } from "../data/terrain";
+import {
+  formatDeclination,
+  formatRightAscension,
+  galacticCoordinates,
+  galacticPosition,
+  starClassOf,
+} from "../rules/astro";
 import { orbitPoint } from "./gmap";
 import { atlasBodyHref, atlasHref } from "./routes";
 
@@ -38,7 +46,10 @@ export default function AtlasSystemPage(): ReactNode {
   }
 
   const bodies = bodiesOf(system);
-  const star = STAR_CLASSES.find((entry) => entry.id === system.starClass);
+  const real = starById(system.starId);
+  const starClass = real === undefined ? undefined : STAR_CLASSES.find((entry) => entry.id === starClassOf(real.spectral));
+  const galactic = real === undefined ? undefined : galacticCoordinates(real);
+  const position = real === undefined ? undefined : galacticPosition(real);
 
   return (
     <div className="sr-page tkf">
@@ -55,8 +66,14 @@ export default function AtlasSystemPage(): ReactNode {
         </div>
         <div>
           <dt>Star</dt>
-          <dd>{star?.name ?? system.starClass}</dd>
+          <dd>{real?.name ?? "uncharted"}</dd>
         </div>
+        {real !== undefined && (
+          <div>
+            <dt>Distance</dt>
+            <dd>{String(real.distanceLy)} ly</dd>
+          </div>
+        )}
         <div>
           <dt>Gate</dt>
           <dd>{system.gate ? "Yes" : "No"}</dd>
@@ -86,10 +103,10 @@ export default function AtlasSystemPage(): ReactNode {
             cx={CENTRE.x}
             cy={CENTRE.y}
             r={22}
-            fill={star?.colour ?? "#f2d16b"}
+            fill={starClass?.colour ?? "#f2d16b"}
           />
           <text x={CENTRE.x} y={CENTRE.y + 40} textAnchor="middle" className="tkf-system__star-label">
-            {star?.name ?? system.starClass}
+            {real?.name ?? "the star"}
           </text>
           {bodies.map((body, index) => {
             const point = orbitPoint(index, bodies.length, CENTRE, 150);
@@ -135,6 +152,48 @@ export default function AtlasSystemPage(): ReactNode {
           })}
         </svg>
       </div>
+
+      {real !== undefined && galactic !== undefined && position !== undefined && (
+        <section className="tkf-section" aria-labelledby="atlas-star">
+          <h2 id="atlas-star">The star</h2>
+          <p>
+            {real.name} — {real.designation}. A {real.spectral} star in{" "}
+            {real.constellation === "" ? "the sky" : real.constellation}, {String(real.distanceLy)} light years from
+            Sol.
+          </p>
+          <dl className="tkf-facts">
+            <div>
+              <dt>Right ascension</dt>
+              <dd>{formatRightAscension(real.ra)}</dd>
+            </div>
+            <div>
+              <dt>Declination</dt>
+              <dd>{formatDeclination(real.dec)}</dd>
+            </div>
+            <div>
+              <dt>Galactic l / b</dt>
+              <dd>
+                {galactic.l.toFixed(1)}° / {galactic.b.toFixed(1)}°
+              </dd>
+            </div>
+            <div>
+              <dt>Height over the plane</dt>
+              <dd>
+                {position.z >= 0 ? "+" : "−"}
+                {Math.abs(position.z).toFixed(1)} ly
+              </dd>
+            </div>
+            <div>
+              <dt>Apparent magnitude</dt>
+              <dd>{String(real.magnitude)}</dd>
+            </div>
+          </dl>
+          <p className="tkf-hint">
+            The position is the catalogue's; which world orbits which star is
+            our reading of the setting, not something the serial states.
+          </p>
+        </section>
+      )}
 
       <section className="tkf-section" aria-labelledby="atlas-bodies">
         <h2 id="atlas-bodies">Bodies</h2>

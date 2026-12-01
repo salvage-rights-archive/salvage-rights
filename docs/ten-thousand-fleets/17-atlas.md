@@ -1,27 +1,28 @@
 # Atlas — the universe map
 
-Status: **built, 2026-12-01**. The third subtile under Ten Thousand Fleets, after Tacticalis and Roleplay. It is a
-data-driven SVG map of the charted universe, a chart per system, a chart per body, and the infodex that sits beside
-them. Everything on it is either a name the serial states or is marked **proposal**.
+Status: **built and re-based on the real sky, 2026-12-01**. The third subtile under Ten Thousand Fleets, after
+Tacticalis and Roleplay. It is a data-driven SVG map of the charted universe, a chart per system, a chart per body, and
+the infodex that sits beside them. Every system is anchored to the real star David's canon post names for it, and the
+map draws that star's catalogue position.
 
 - Routes: `/ten-thousand-fleets/atlas/home`, `…/system?id=<system>`, `…/body?system=<system>&body=<body>`.
-- Data: `packages/family-ten-thousand-fleets/src/data/galaxy.ts`.
-- Pages: `src/ui/AtlasHomePage.tsx`, `AtlasSystemPage.tsx`, `AtlasBodyPage.tsx`; map maths in `src/ui/gmap.ts`.
+- Data: `packages/family-ten-thousand-fleets/src/data/galaxy.ts` (fiction) and `src/data/stars.ts` (the sky).
+- Pages: `src/ui/AtlasHomePage.tsx`, `AtlasSystemPage.tsx`, `AtlasBodyPage.tsx`; screen↔plate maths in `src/ui/gmap.ts`,
+  astronomy in `src/rules/astro.ts`.
+- Catalogue build: `scripts/build-starfield.mjs`.
 
 ## 1. Why a subtile and not a page
 
-The map is the naval layer's board. Tacticalis fights on a hex map of one engagement; the atlas is the map one scale
-up — where fleets come from, what a system can supply, and which lane they have to cross to get there. Making it its
-own subtile means the naval game can be built on top of it without moving the map, and the Tacticalis and Roleplay
-tiles are untouched.
+The map is the naval layer's board. Tacticalis fights on a hex map of one engagement; the atlas is the map one scale up —
+where fleets come from, what a system can supply, and which lane they have to cross to get there. Making it its own
+subtile means the naval game can be built on top of it without moving the map.
 
 ## 2. The data
 
 ```ts
 GalaxySystem {
-  id, name, x, y,                 // chart coordinates on a 1000 × 640 plate — a diagram, not a projection
+  id, name, starId,               // starId points into data/stars.ts; the map uses that star's real position
   polity,                         // imperium | singularity | naxir | pirate | contested
-  starClass,                      // the same star table the ground maps use (terrain.ts)
   gate, blurb, chapter?,
   bodies: CelestialBody[]
 }
@@ -36,70 +37,130 @@ CelestialBody {
 }
 ```
 
-Sixteen systems, twenty-two bodies, eighteen lanes. The names come from `11-setting-reference.md` §1–§3 — Terra,
-Vidako, Zurah, Mikaboshi, Karelia, Teegarden's Star, Proxima Centauri, Proxima Virginis, Morena, Tau Ceti, Ha'veth,
-Shaii'veth, Bian, Shamballa, Ranarsalr and Senja's Kuiper Belt — and the sites from §3 (Auctoritas Station, Fleet
-Station Chel, San Teodoro, Silk City, Sargasso City, Nightside City, the Shamballa compound). Three entries are
-marked `proposal`: Luna's sensor net, Wai's Anchorage at Ha'veth, and the Sabran seat on Teegarden b.
+Twenty-six systems, forty-one bodies, twenty-eight lanes, plus three ringworlds that have no host star and therefore no
+place on the plate. The fictional layer comes from the setting reference and David's system post; the positions and
+distances are real.
 
-Nothing is invented to fill a page. A body the story does not populate has an empty site list, and its chart says so
-in as many words.
+### The canon list, as charted
 
-## 3. Interaction
+| System | Host | Distance | Worlds named | Note |
+| --- | --- | --- | --- | --- |
+| Terra | Sol | 0 ly | Earth, Mars, Luna, Europa | imperial core |
+| Proxima Centauri | Proxima Centauri | 4.25 ly | Proxima Centauri II | Cardona dukes |
+| Proxima Virginis | Ross 128 | 11.0 ly | Ross I | New Albion capital, Emonstones |
+| Tau Ceti | Tau Ceti | 11.9 ly | Tau Ceti IV | Van Itter |
+| Karelia | GJ 1061 (Beaivi) | 12.0 ly | Karelia II, III | Fjellner |
+| Luyten's Star | Luyten's Star | 12.35 ly | Luyten I, II | |
+| Teegarden's Star | Teegarden's Star | 12.5 ly | Teegarden I, II | Xiao |
+| Morena | GJ 1002 | 15.8 ly | Morena I, II | |
+| Shaii'veth | *unknown* (charted at Gliese 581) | 20.3 ly | Shaii'veth Prime | Na'xir home |
+| Hadiqa | Gliese 667 C | 23.6 ly | Hadiqa II | triple star |
+| Wolf 1069 | Wolf 1069 | 31.2 ly | Wolf I | capital Amarok City |
+| Bian | Gliese 12 | 39.7 ly | Bian B | Void Skimmer's battle |
+| Mikaboshi | TRAPPIST-1 | 40.7 ly | TRAPPIST-1 IV, V, VI | Ashitomi-Solaris |
+| Ha'veth | LHS 1140 | 48.9 ly | LHS 1140 b | ocean world, LeShaii |
+| Alu | TOI-700 | 101.5 ly | Alu III, IV | Alu'kan |
+| Dusk | LP 890-9 | 105.8 ly | Dusk II | |
+| TOI-715 | TOI-715 | 138.3 ly | TOI-715 I | Yoruba dukes; system unnamed |
+| Aristan | K2-3 | 143.7 ly | Aristan III | Kazak |
+| K2-72 | K2-72 | 216.7 ly | K2-72 IV | system unnamed |
+| Carmine | Kepler-1649 | 300.7 ly | Carmine II | the Singularity's seat; Shamballa |
+| Vidako | Kepler-296 | 544.7 ly | Vidako IV, V | binary; academy |
+| Hyperborea | Kepler-186 | 579.2 ly | Hyperborea V | |
+| Ranarsalr | Kepler-1652 | 821.9 ly | Ranarsalr I | RHI |
+| Gaia | Kepler-1229 | 865.9 ly | Gaia I | |
+| Zurah | Kepler-62 | 981.3 ly | Zurah IV, V | silk trade |
+| Senja | Kepler-442 | 1,193.6 ly | Senja I | Indonesian; the far edge |
+
+Three entries are marked `proposal`: Luna's sensor net, Wai's Anchorage at Ha'veth, and the Sabran seat on Teegarden b.
+Nothing is invented to fill a page: a body the story does not populate has an empty site list, and its chart says so.
+
+## 3. The projection
+
+Stars are converted from J2000 equatorial coordinates to galactic Cartesian, with `x` toward the galactic centre, `y`
+toward `l = 90°` and `z` toward the north galactic pole. The plate plots `x`/`y` with the SVG y flipped, so bearings are
+true: Barnard's Star lands at `l ≈ 31°`, Proxima at `l ≈ 313.9°`, which is where the catalogues put them.
+
+Distance is **logarithmic**, because the chart runs from Ross 128 at 11 light years to Senja at 1,194. `mapPoint` keeps
+the bearing from the in-plane vector and sets the radius to `104 · ln(1 + d/10)` pixels: 11 ly sits 79 px from Sol,
+40 ly 151 px, 300 ly 358 px, 1,194 ly 498 px — inside the 520 px half-plate. A linear plate would have put every near
+system inside one pixel. Rings mark 10, 30, 100, 300 and 1,000 ly.
+
+A top-down plate cannot show height, so the system card and the system chart state how far the star sits above or below
+the galactic plane: LHS 1140 is 48.9 ly out but almost under the south pole, which is why it draws near the centre.
+
+## 4. Interaction
 
 - **Galaxy map.** Drag to pan, wheel to zoom about the cursor, buttons for zoom in/out and recentre. Zoom is clamped
-  0.6×–6×. Panning is clamped to half the plate, so the map cannot be lost. Every system is a focusable
-  `role="button"` with its polity and body count in the accessible name, so the map is usable without a mouse; Enter
-  or Space opens it.
-- **Infodex.** A filter by polity and one card per system: star class, body count, gate, blurb, chapter, and a link to
-  each body.
-- **System chart.** The star at the centre, each body on its own orbit at a radius derived from its `orbit` figure,
-  each body a focusable button that opens its chart. Below it, the body list with radius, gravity, day, atmosphere,
+  0.6×–6×, panning to half the plate. Every system is a focusable `role="button"` whose accessible name carries the
+  star, polity and body count; Enter or Space opens it. Labels are HTML in screen space, culled greedily so no two
+  overlap, because SVG text at plate scale would be four pixels tall on a phone.
+- **Infodex.** Filter by polity and one card per system: host star, distance, spectral type, height above the plane,
+  body count, gate, blurb, chapter, and a link to each body.
+- **System chart.** The star at the centre with its catalogue facts, each body on its own orbit at a radius from its
+  `orbit` figure, each body a focusable button. Below it, the body list with radius, gravity, day, atmosphere,
   population and strategic value.
 - **Body chart.** An equirectangular plate — longitude across, latitude up — with a graticule and a pin per site at the
-  latitude and longitude in the data. Below it, the site list with kind, position and chapter.
+  latitude and longitude in the data, and the site list below.
 
-Deep links are query strings, not path segments, so a system or a body can be linked from anywhere (a campaign note, the
-RPG, a future fleet roster) without the host gaining nested routes.
+Deep links are query strings, not path segments, so a system or a body can be linked from a campaign note or the RPG
+without nested routes.
 
-## 4. The naval hook
+## 5. The sky, and where it comes from
 
-`strategic` is the seam. Each body that a fleet could use carries a supply figure 0–6, whether a hull can be repaired
-there, and a one-line reason:
+- **HYG v4.1** (Hipparcos + Yale Bright Star + Gliese), CC BY-SA 4.0: every star inside 55 ly down to magnitude 11.5,
+  plus anything inside 20 ly however faint, primaries only. 613 of the 632 table entries are HYG.
+- **NASA Exoplanet Archive**, `pscomppars` table (Gaia parallaxes, ICRS J2000): the nineteen faint host stars HYG does
+  not reach — Kepler-1649/186/296/62/442/1229/1652, K2-3, K2-72, TOI-700, TOI-715, LP 890-9, Wolf 1069, Gliese 12,
+  Gliese 667 C, GJ 1061, LHS 1140, TRAPPIST-1, Teegarden's Star.
+- Only factual fields — position, distance, magnitude, spectral type, constellation — are kept, in a 632-entry table
+  generated by `scripts/build-starfield.mjs`. The database itself is not shipped. Provenance and licence are recorded
+  in `THIRD_PARTY.md`.
+
+Which real star a fictional world orbits is our reading of David's list, stated in the table above and in the UI. Where
+his distance and the archive disagree, the archive wins and the difference is noted (Kepler-296: David's list says
+720 ly, Gaia's parallax gives 545 ly).
+
+## 6. The naval hook
+
+`strategic` is the seam. Each body a fleet could use carries a supply figure 0–6, whether a hull can be repaired there,
+and a one-line reason:
 
 | Body | Supply | Yard | Why |
 | --- | --- | --- | --- |
 | Terra | 6 | yes | Imperial core; full repair |
-| Vidako | 4 | yes | Academy world; escorts only |
-| Morena | 5 | yes | Fortified core world |
+| Morena I | 5 | yes | Fortified core world |
+| Vidako IV | 4 | yes | Academy world; escorts only |
+| Carmine II | 4 | yes | Corporate yard; drones, not Imperial hulls |
 | Tau Ceti IV | 2 | no | Contested: supply falls while the hive is in the system |
-| Ha'veth Giant | 4 | no | Fuel skimming, no repair |
+| Ha'veth | 4 | no | Ocean world: food and water, no yard |
 | Wai's Anchorage (proposal) | 2 | yes | Patches a carrier, slowly |
-| Shamballa | 4 | yes | Corporate yard; drones, not Imperial hulls |
-| Ranarsalr / Senja | 1 | no | Pirate anchorages; fuel at a price |
+| Ranarsalr / Senja | 1 | no | Frontier anchorages; fuel at a price |
 
-(Lanes carry a kind as well — `gate`, `trade`, `military` — which is the graph the naval layer will path along.)
+Lanes carry a kind as well — `gate`, `trade`, `military` — which is the graph a naval layer will path along. Nothing
+reads these numbers yet; they are a contract, not a rule.
 
-The naval game has not been written yet, so nothing reads these numbers. They are a contract, not a rule: a campaign
-turn can spend supply and Requisition, and a hull out of supply is how a fleet gets stranded. The lane graph plus the
-supply figures is enough for a first strategic layer — move a squadron along lanes, spend supply at each stop, roll
-for a Na'xir interception in contested systems.
+## 7. Tests
 
-## 5. Tests
+- `data/stars.test.ts` — the table is generated and sorted, Sol first, every star inside the plate at the logarithmic
+  radius, the manual hosts present, RA in degrees not hours (Barnard's Star at `l ≈ 31°`).
+- `rules/astro.test.ts` — galactic coordinates against the catalogue, bearings preserved under the log projection,
+  1,194 ly inside the plate, 11 ly still tens of pixels out, spectral-class reading.
+- `data/galaxy.test.ts` — unique ids, every system on a catalogued star, every body with a blurb and an orbit in range,
+  lanes that name real systems with no duplicates, supply in 0–6, lookup by system and by body alone, orbit ordering.
+- `ui/gmap.test.ts` — zoom anchor stays under the cursor, clamping, pan clamping, screen↔plate round-trip, orbit points
+  inside the maximum radius, latitude/longitude corners.
+- `ui/atlas.test.tsx` — twenty-six system buttons, a click navigating to that system's chart, the zoom readout, the
+  polity filter, a system chart opening a body, and both "not charted" paths.
 
-- `data/galaxy.test.ts` — unique ids, systems inside the plate, every body with a blurb and an orbit in range, lanes
-  that name real systems with no duplicates, supply in 0–6, lookup by system and by body alone, orbit ordering.
-- `ui/gmap.test.ts` — the zoom anchor stays under the cursor, clamping at both ends (and returning the same object
-  once it cannot move), pan clamping, screen↔plate conversion round-trip, orbit points inside the maximum radius,
-  latitude/longitude projection at the corners.
-- `ui/atlas.test.tsx` — sixteen system buttons, a click navigating to that system's chart, the zoom control changing
-  the readout, the polity filter narrowing the infodex, a system chart opening a body, and both "not charted" paths.
+## 8. What is not done
 
-## 6. What is not done
-
-- **The naval game itself.** No squadrons, no movement, no interception. The data and the map are ready for it.
-- **Real phone hardware.** The plate is 22 rem tall below 640 px and every system is a 16 px target inside a pannable
-  SVG; it has not been measured on a handset.
-- **An actual star map.** Positions are diagrammatic. A real projection would need distances the story never gives.
-- **Search across the infodex.** The filter is by polity only; a name search is the obvious next step once the body
-  count grows.
+- **The ringworlds are not on the map.** Stellar Abyss, Indigo Nebula and Nova Expanse are named without a host star, so
+  they sit in the infodex as entries rather than as plotted megastructures.
+- **Two systems have no name.** K2-72 and TOI-715 are charted under their star designation until David names them.
+- **Shaii'veth's star is unknown.** It is charted at Gliese 581 because the earlier draft did; the system card marks it
+  as our reading. Every other system is on the star the canon post names.
+- **The naval game itself.** No squadrons, no movement, no interception.
+- **Real phone hardware.** Verified at 390 px in a desktop browser, not on a handset.
+- **Search across the infodex.** The filter is by polity only.
+- **Height on the plate.** The map is a top-down projection; `z` is reported in text, never drawn.

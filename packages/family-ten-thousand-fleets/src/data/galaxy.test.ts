@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
+import { starById } from "./stars";
 import {
   ALL_BODIES,
-  GALAXY_PLATE,
   GALAXY_SYSTEMS,
   INFODEX,
   LANES,
@@ -19,12 +19,15 @@ describe("the atlas data", () => {
     expect(new Set(bodyIds).size).toBe(bodyIds.length);
   });
 
-  it("plots every system inside the plate", () => {
+  it("puts every system on a real star inside the catalogue", () => {
     for (const system of GALAXY_SYSTEMS) {
-      expect(system.x).toBeGreaterThan(0);
-      expect(system.x).toBeLessThan(GALAXY_PLATE.width);
-      expect(system.y).toBeGreaterThan(0);
-      expect(system.y).toBeLessThan(GALAXY_PLATE.height);
+      const star = starById(system.starId);
+      expect(star, `${system.name} orbits an uncharted star`).toBeDefined();
+      if (star === undefined) continue;
+      // The chart now runs from 11 ly to 1,194 ly; the logarithmic plate holds all of it.
+      expect(star.distanceLy).toBeGreaterThanOrEqual(0);
+      expect(Number.isFinite(star.ra)).toBe(true);
+      expect(Number.isFinite(star.dec)).toBe(true);
     }
   });
 
@@ -69,7 +72,7 @@ describe("the atlas data", () => {
     expect(systemById("nowhere")).toBeUndefined();
     expect(systemById(undefined)).toBeUndefined();
 
-    expect(bodyByKey("vidako", "vidako")?.body.name).toBe("Vidako");
+    expect(bodyByKey("vidako", "vidako-iv")?.body.name).toBe("Vidako IV");
     // A deep link that knows only the body id still resolves it, and says which system it is in.
     expect(bodyByKey(undefined, "pinnacle")?.system.id).toBe("vidako");
     expect(bodyByKey("vidako", "terra")).toBeUndefined();
