@@ -148,13 +148,14 @@ export default function AtlasHomePage(): ReactNode {
       const y = (entry.y * view.k + view.y) * perUnit;
       if (x < -80 || y < -20 || x > size.w + 40 || y > size.h + 20) return [];
       const name = entry.system.name;
-      const width = name.length * 6.1 + 12;
+      // A gate-bearing label carries a small dashed ring before the name, so the marker is legible at phone scale.
+      const width = name.length * 6.1 + (entry.system.gate ? 25 : 12);
       const overlaps = placed.some(
         (other) => Math.abs(other.x - (x + 10)) < (other.width + width) / 2 && Math.abs(other.y - y) < 15,
       );
       if (overlaps) return [];
       placed.push({ x: x + 10, y, width });
-      return [{ id: entry.system.id, name, x, y }];
+      return [{ id: entry.system.id, name, gate: entry.system.gate, x, y }];
     });
   }, [size, view]);
 
@@ -348,7 +349,9 @@ export default function AtlasHomePage(): ReactNode {
                 <circle className="tkf-star__halo" cx={entry.x} cy={entry.y} r={entry.system.gate ? 16 : 12} />
                 <circle className="tkf-star__core" cx={entry.x} cy={entry.y} r={entry.system.gate ? 7 : 5} />
                 {entry.system.gate && (
-                  <circle className="tkf-star__gate" cx={entry.x} cy={entry.y} r={11} />
+                  // A dashed ring, not a solid halo: this is the jump-gate symbol, and it has to read as a gate rather
+                  // than as the glow every system already has.
+                  <circle className="tkf-star__gate" cx={entry.x} cy={entry.y} r={14} />
                 )}
                 <title>
                   {`${entry.star.name} · ${String(entry.star.distanceLy)} ly`}
@@ -368,6 +371,7 @@ export default function AtlasHomePage(): ReactNode {
               key={label.id}
               style={{ left: `${String(label.x)}px`, top: `${String(label.y)}px` }}
             >
+              {label.gate && <i className="tkf-atlas__label-gate" />}
               {label.name}
             </span>
           ))}
@@ -389,6 +393,11 @@ export default function AtlasHomePage(): ReactNode {
             · log radial scale
           </span>
         </div>
+
+        <p className="tkf-atlas__legend tkf-hint">
+          <i className="tkf-atlas__label-gate" aria-hidden="true" /> dashed ring: a
+          system with a known jump gate
+        </p>
       </div>
 
       <section className="tkf-section" aria-labelledby="atlas-dex">

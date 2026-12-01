@@ -6,6 +6,7 @@ import {
 } from "@testing-library/react";
 import { MemoryRouter, useLocation } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
+import { GALAXY_SYSTEMS } from "../data/galaxy";
 import AtlasBodyPage from "./AtlasBodyPage";
 import AtlasHomePage from "./AtlasHomePage";
 import AtlasSystemPage from "./AtlasSystemPage";
@@ -42,6 +43,15 @@ describe("the galaxy map", () => {
 
     fireEvent.click(screen.getByRole("button", { name: /^Vidako,/ }));
     expect(screen.getByTestId("where").textContent).toMatch(/\/atlas\/system\?id=vidako$/);
+  });
+
+  it("marks the systems with a known jump gate and says what the mark means", () => {
+    const { container } = at("/atlas/home", <AtlasHomePage />);
+
+    const gates = GALAXY_SYSTEMS.filter((system) => system.gate).length;
+    expect(gates).toBeGreaterThan(0);
+    expect(container.querySelectorAll(".tkf-star__gate")).toHaveLength(gates);
+    expect(screen.getByText(/dashed ring: a system with a known jump gate/)).toBeTruthy();
   });
 
   it("zooms from the buttons and shows the new scale", () => {
