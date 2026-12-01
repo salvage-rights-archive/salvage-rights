@@ -42,7 +42,8 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
   a polity-filtered infodex and a ringworld list, a chart per system and an equirectangular chart per body with its
   sites at latitude and longitude. Systems and bodies are focusable buttons, not painted shapes. Positions are J2000
   galactic projections with a logarithmic radial scale, because the chart runs from 11 ly to 1,194 ly; heights are
-  reported in text. Each body carries a `strategic` block (supply 0–6, yard, note) and each lane a kind — the contract
+  reported in text. The sky behind them is 7,555 HYG stars out to 1,200 ly, drawn as three stroked paths rather than
+  thousands of circles. Each body carries a `strategic` block (supply 0–6, yard, note) and each lane a kind — the contract
   the naval layer will read. Design: `docs/ten-thousand-fleets/17-atlas.md`; sky provenance in `THIRD_PARTY.md`.
 - The catalogue now covers infantry support, mortars and artillery (indirect fire, barrages, suppression in
   `src/rules/support.ts`), and the Singularity and pirates have threat profiles built from the story and workbook.

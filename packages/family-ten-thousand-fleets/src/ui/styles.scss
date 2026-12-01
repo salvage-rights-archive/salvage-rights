@@ -1206,6 +1206,32 @@
 .tkf-field-star {
   pointer-events: none;
   opacity: 0.85;
+
+  // The far sky is a stroked path of zero-length segments: round caps make the dots, and one path carries thousands.
+  &--faint,
+  &--mid,
+  &--bright {
+    fill: none;
+    stroke: #c7d2e4;
+    stroke-linecap: round;
+    // Keep the dots the same weight at every zoom and at phone scale, where the plate is drawn at a third size.
+    vector-effect: non-scaling-stroke;
+  }
+
+  &--faint {
+    stroke-width: 0.9;
+    opacity: 0.5;
+  }
+
+  &--mid {
+    stroke-width: 1.3;
+    opacity: 0.7;
+  }
+
+  &--bright {
+    stroke-width: 1.9;
+    opacity: 0.95;
+  }
 }
 
 @media (max-width: 640px) {
