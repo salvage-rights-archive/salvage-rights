@@ -105,7 +105,7 @@ const site = (
   ...(chapter === undefined ? {} : { chapter }),
 });
 
-export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
+const BASE_SYSTEMS: readonly GalaxySystem[] = [
   {
     id: "terra",
     name: "Terra",
@@ -1240,6 +1240,142 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
     ],
   },
 ];
+
+/** A body the catalogue knows about but nothing has been charted on. */
+interface UnchartedSpec {
+  readonly id: string;
+  readonly name: string;
+  readonly kind: BodyKind;
+  readonly orbit: number;
+  readonly radiusKm: number;
+  readonly atmosphere: CelestialBody["atmosphere"];
+  readonly note?: string;
+}
+
+const UNCHARTED_NOTE = "Known from the catalogue; nothing is charted here.";
+
+/**
+ * Every body we know is in a system, inhabited or not. Sol gets its full setup, and the exoplanet hosts get the planets
+ * their discovery papers give them — an uninhabited world is still a world, and the atlas should not pretend a system
+ * is empty because the story has not visited it. Nothing here is marked `proposal`: these are facts, not our reading.
+ */
+const UNCHARTED: Readonly<Record<string, readonly UnchartedSpec[]>> = {
+  terra: [
+    { id: "mercury", name: "Mercury", kind: "planet", orbit: 0.3, radiusKm: 2440, atmosphere: "none" },
+    { id: "venus", name: "Venus", kind: "planet", orbit: 0.36, radiusKm: 6052, atmosphere: "corrosive" },
+    { id: "ceres", name: "Ceres", kind: "asteroid", orbit: 0.485, radiusKm: 473, atmosphere: "none" },
+    { id: "main-belt", name: "The Main Belt", kind: "belt", orbit: 0.52, radiusKm: 0, atmosphere: "none" },
+    { id: "jupiter", name: "Jupiter", kind: "gas-giant", orbit: 0.68, radiusKm: 69911, atmosphere: "corrosive" },
+    { id: "io", name: "Io", kind: "moon", orbit: 0.69, radiusKm: 1822, atmosphere: "none" },
+    { id: "ganymede", name: "Ganymede", kind: "moon", orbit: 0.695, radiusKm: 2634, atmosphere: "none" },
+    { id: "callisto", name: "Callisto", kind: "moon", orbit: 0.7, radiusKm: 2410, atmosphere: "none" },
+    { id: "saturn", name: "Saturn", kind: "gas-giant", orbit: 0.74, radiusKm: 58232, atmosphere: "corrosive" },
+    { id: "titan", name: "Titan", kind: "moon", orbit: 0.745, radiusKm: 2575, atmosphere: "thin" },
+    { id: "enceladus", name: "Enceladus", kind: "moon", orbit: 0.75, radiusKm: 252, atmosphere: "none" },
+    { id: "uranus", name: "Uranus", kind: "gas-giant", orbit: 0.8, radiusKm: 25362, atmosphere: "corrosive" },
+    { id: "neptune", name: "Neptune", kind: "gas-giant", orbit: 0.86, radiusKm: 24622, atmosphere: "corrosive" },
+    { id: "triton", name: "Triton", kind: "moon", orbit: 0.87, radiusKm: 1353, atmosphere: "none" },
+  ],
+  mikaboshi: [
+    { id: "trappist-i", name: "TRAPPIST-1 I", kind: "planet", orbit: 0.18, radiusKm: 7400, atmosphere: "none" },
+    { id: "trappist-ii", name: "TRAPPIST-1 II", kind: "planet", orbit: 0.24, radiusKm: 7200, atmosphere: "none" },
+    { id: "trappist-iii", name: "TRAPPIST-1 III", kind: "planet", orbit: 0.32, radiusKm: 7000, atmosphere: "thin" },
+    { id: "trappist-vii", name: "TRAPPIST-1 VII", kind: "planet", orbit: 0.92, radiusKm: 6300, atmosphere: "none" },
+  ],
+  "proxima-centauri": [
+    { id: "proxima-i", name: "Proxima Centauri I", kind: "planet", orbit: 0.26, radiusKm: 7100, atmosphere: "none" },
+    { id: "proxima-iii", name: "Proxima Centauri III", kind: "planet", orbit: 0.74, radiusKm: 5900, atmosphere: "none" },
+  ],
+  "tau-ceti": [
+    { id: "tau-ceti-i", name: "Tau Ceti I", kind: "planet", orbit: 0.2, radiusKm: 7400, atmosphere: "thin" },
+    { id: "tau-ceti-ii", name: "Tau Ceti II", kind: "planet", orbit: 0.28, radiusKm: 6900, atmosphere: "none" },
+    { id: "tau-ceti-iii", name: "Tau Ceti III", kind: "planet", orbit: 0.36, radiusKm: 8200, atmosphere: "thin" },
+  ],
+  karelia: [
+    { id: "karelia-i", name: "Karelia I", kind: "planet", orbit: 0.2, radiusKm: 5800, atmosphere: "none" },
+  ],
+  teegarden: [
+    { id: "teegarden-iii", name: "Teegarden III", kind: "planet", orbit: 0.72, radiusKm: 6600, atmosphere: "none" },
+  ],
+  luyten: [
+    { id: "luyten-iii", name: "Luyten III", kind: "planet", orbit: 0.66, radiusKm: 6100, atmosphere: "none" },
+    { id: "luyten-iv", name: "Luyten IV", kind: "planet", orbit: 0.82, radiusKm: 6900, atmosphere: "thin" },
+  ],
+  hadiqa: [
+    { id: "hadiqa-i", name: "Hadiqa I", kind: "planet", orbit: 0.2, radiusKm: 6400, atmosphere: "none" },
+  ],
+  bian: [],
+  alu: [
+    { id: "alu-i", name: "Alu I", kind: "planet", orbit: 0.2, radiusKm: 5900, atmosphere: "none" },
+    { id: "alu-ii", name: "Alu II", kind: "planet", orbit: 0.38, radiusKm: 6800, atmosphere: "thin" },
+  ],
+  "ha-veth": [
+    { id: "lhs-1140-c", name: "LHS 1140 c", kind: "planet", orbit: 0.52, radiusKm: 8900, atmosphere: "none" },
+  ],
+  aristan: [
+    { id: "aristan-i", name: "Aristan I", kind: "planet", orbit: 0.2, radiusKm: 6200, atmosphere: "none" },
+    { id: "aristan-ii", name: "Aristan II", kind: "planet", orbit: 0.28, radiusKm: 6500, atmosphere: "thin" },
+  ],
+  dusk: [
+    { id: "dusk-i", name: "Dusk I", kind: "planet", orbit: 0.2, radiusKm: 6100, atmosphere: "none" },
+  ],
+  carmine: [
+    { id: "carmine-i", name: "Carmine I", kind: "planet", orbit: 0.2, radiusKm: 6800, atmosphere: "none" },
+  ],
+  vidako: [
+    { id: "vidako-i", name: "Vidako I", kind: "planet", orbit: 0.2, radiusKm: 6200, atmosphere: "none" },
+    { id: "vidako-ii", name: "Vidako II", kind: "planet", orbit: 0.28, radiusKm: 6600, atmosphere: "thin" },
+    { id: "vidako-iii", name: "Vidako III", kind: "planet", orbit: 0.34, radiusKm: 6900, atmosphere: "thin" },
+  ],
+  hyperborea: [
+    { id: "hyperborea-i", name: "Hyperborea I", kind: "planet", orbit: 0.2, radiusKm: 5400, atmosphere: "none" },
+    { id: "hyperborea-ii", name: "Hyperborea II", kind: "planet", orbit: 0.3, radiusKm: 5900, atmosphere: "thin" },
+    { id: "hyperborea-iii", name: "Hyperborea III", kind: "planet", orbit: 0.4, radiusKm: 6300, atmosphere: "thin" },
+    { id: "hyperborea-iv", name: "Hyperborea IV", kind: "planet", orbit: 0.5, radiusKm: 6500, atmosphere: "none" },
+  ],
+  zurah: [
+    { id: "zurah-i", name: "Zurah I", kind: "planet", orbit: 0.2, radiusKm: 7000, atmosphere: "none" },
+    { id: "zurah-ii", name: "Zurah II", kind: "planet", orbit: 0.28, radiusKm: 7400, atmosphere: "thin" },
+    { id: "zurah-iii", name: "Zurah III", kind: "planet", orbit: 0.34, radiusKm: 7600, atmosphere: "thin" },
+  ],
+  "k2-72": [
+    { id: "k2-72-i", name: "K2-72 I", kind: "planet", orbit: 0.2, radiusKm: 5700, atmosphere: "none" },
+    { id: "k2-72-ii", name: "K2-72 II", kind: "planet", orbit: 0.32, radiusKm: 6100, atmosphere: "none" },
+    { id: "k2-72-iii", name: "K2-72 III", kind: "planet", orbit: 0.41, radiusKm: 6400, atmosphere: "thin" },
+  ],
+  ranarsalr: [],
+  gaia: [],
+  senja: [],
+  "toi-715": [],
+  "wolf-1069": [],
+  "proxima-virginis": [],
+  morena: [],
+  "shaii-veth": [],
+};
+
+const withUncharted = (system: GalaxySystem): GalaxySystem => {
+  const extra = UNCHARTED[system.id] ?? [];
+  if (extra.length === 0) return system;
+  return {
+    ...system,
+    bodies: [
+      ...system.bodies,
+      ...extra.map<CelestialBody>((body) => ({
+        id: body.id,
+        name: body.name,
+        kind: body.kind,
+        orbit: body.orbit,
+        radiusKm: body.radiusKm,
+        atmosphere: body.atmosphere,
+        blurb: body.note === undefined ? UNCHARTED_NOTE : `${UNCHARTED_NOTE} ${body.note}`,
+        sites: [],
+      })),
+    ],
+  };
+};
+
+/** Every charted system, with the catalogue's uninhabited bodies folded in. */
+export const GALAXY_SYSTEMS: readonly GalaxySystem[] = BASE_SYSTEMS.map(withUncharted);
 
 /**
  * The three ringworlds the setting names. No star is given for any of them, so they are listed in the infodex rather than

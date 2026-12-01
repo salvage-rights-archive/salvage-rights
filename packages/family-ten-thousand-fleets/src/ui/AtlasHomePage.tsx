@@ -133,6 +133,9 @@ export default function AtlasHomePage(): ReactNode {
   const svgRef = useRef<SVGSVGElement | null>(null);
   const wrapRef = useRef<HTMLDivElement | null>(null);
   const drag = useRef<{ x: number; y: number; captured: boolean } | null>(null);
+  /** Every finger on the plate, so a second one can start a pinch instead of a pan. */
+  const pointers = useRef(new Map<number, { x: number; y: number }>());
+  const pinch = useRef<{ distance: number; view: View; point: { x: number; y: number } } | null>(null);
   const [view, setView] = useState<View>(IDENTITY_VIEW);
   const [filter, setFilter] = useState<Polity | "all">("all");
   const [hovered, setHovered] = useState<string>();
@@ -229,12 +232,50 @@ export default function AtlasHomePage(): ReactNode {
     };
   }, []);
 
+  /** The plate point under a screen point at a given view, which is where a pinch has to anchor. */
+  const platePointAt = (client: { x: number; y: number }, viewish: View): { x: number; y: number } | undefined => {
+    const svg = svgRef.current;
+    if (svg === null) return undefined;
+    const drawn = toDrawn(client, svg.getBoundingClientRect(), PLATE);
+    return { x: (drawn.x - viewish.x) / viewish.k, y: (drawn.y - viewish.y) / viewish.k };
+  };
+
   const startDrag = (event: ReactPointerEvent<SVGSVGElement>) => {
     if (event.pointerType === "mouse" && event.button !== 0) return;
+    pointers.current.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    // A second finger turns the gesture into a pinch: no pan, no click, and the first finger stops dragging.
+    if (pointers.current.size >= 2) {
+      const [a, b] = [...pointers.current.values()];
+      if (a !== undefined && b !== undefined) {
+        const midpoint = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+        const point = platePointAt(midpoint, view);
+        if (point !== undefined) {
+          pinch.current = { distance: Math.hypot(a.x - b.x, a.y - b.y), view, point };
+        }
+      }
+      drag.current = null;
+      return;
+    }
     drag.current = { x: event.clientX, y: event.clientY, captured: false };
   };
 
   const dragTo = (event: ReactPointerEvent<SVGSVGElement>) => {
+    if (pointers.current.has(event.pointerId)) {
+      pointers.current.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    }
+    // Two fingers scale about the point between them, using the view the pinch started from, so the map does not
+    // creep as the fingers travel.
+    const pinchNow = pinch.current;
+    if (pointers.current.size >= 2 && pinchNow !== null) {
+      const [a, b] = [...pointers.current.values()];
+      if (a !== undefined && b !== undefined) {
+        const distance = Math.hypot(a.x - b.x, a.y - b.y);
+        if (pinchNow.distance > 0 && distance > 0) {
+          setView(zoomAt(pinchNow.view, pinchNow.point, distance / pinchNow.distance));
+        }
+      }
+      return;
+    }
     const from = drag.current;
     const svg = svgRef.current;
     if (from === null || svg === null) return;
@@ -255,6 +296,12 @@ export default function AtlasHomePage(): ReactNode {
   // A pointer that never became a drag is a click: resolve it against the deep field and show the star's catalogue
   // entry. Nothing is charted out there, so the card offers the data and no invented worlds.
   const endDrag = (event: ReactPointerEvent<SVGSVGElement>) => {
+    pointers.current.delete(event.pointerId);
+    if (pointers.current.size < 2) pinch.current = null;
+    if (event.type === "pointercancel") {
+      drag.current = null;
+      return;
+    }
     const from = drag.current;
     drag.current = null;
     if (from === null || from.captured) return;

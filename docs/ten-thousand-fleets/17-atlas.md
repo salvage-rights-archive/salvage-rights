@@ -73,6 +73,11 @@ distances are real.
 | Senja | Kepler-442 | 1,196 ly | Senja I | Indonesian; the far edge |
 
 Three entries are marked `proposal`: Luna's sensor net, Wai's Anchorage at Ha'veth, and the Sabran seat on Teegarden b.
+Every body the catalogue knows is present, inhabited or not: Sol carries all eight planets, the main belt, Ceres and
+the major moons; the exoplanet hosts carry the planets their discovery papers give them (TRAPPIST-1's seven,
+Kepler-186's five, Kepler-62's five, Kepler-296's five, and so on). An uninhabited world gets an empty site list and a
+line saying nothing is charted there — it is never dropped from the chart because nobody lives on it.
+
 Nothing is invented to fill a page: a body the story does not populate has an empty site list, and its chart says so.
 
 ## 3. The projection
@@ -96,8 +101,8 @@ of its size on a phone.
 
 ## 4. Interaction
 
-- **Galaxy map.** Drag to pan, wheel to zoom about the cursor, buttons for zoom in/out and recentre. Zoom is clamped
-  0.6×–6×, panning to half the plate. Every system is a focusable `role="button"` whose accessible name carries the
+- **Galaxy map.** Drag to pan, wheel to zoom about the cursor, **two-finger pinch to zoom** (anchored between the
+  fingers, 0.6×–6×), buttons for zoom in/out and recentre, panning clamped to half the plate. Every system is a focusable `role="button"` whose accessible name carries the
   star, polity and body count; Enter or Space opens it. Labels are HTML in screen space, culled greedily so no two
   overlap, because SVG text at plate scale would be four pixels tall on a phone.
 - **Uncharted stars.** Any dot that is not a system is a catalogued star, and clicking one opens a card with its
@@ -108,7 +113,8 @@ of its size on a phone.
 - **Infodex.** Filter by polity and one card per system: host star, distance, spectral type, height above the plane,
   body count, gate, blurb, chapter, and a link to each body.
 - **System chart.** The star at the centre with its catalogue facts, each body on its own orbit at a radius from its
-  `orbit` figure, each body a focusable button. Below it, the body list with radius, gravity, day, atmosphere,
+  `orbit` figure, each body a focusable button. The chart scrolls sideways on a phone rather than shrinking to labels
+  under nine pixels. Below it, the body list with radius, gravity, day, atmosphere,
   population and strategic value.
 - **Body chart.** An equirectangular plate — longitude across, latitude up — with a graticule and a pin per site at the
   latitude and longitude in the data, and the site list below.
