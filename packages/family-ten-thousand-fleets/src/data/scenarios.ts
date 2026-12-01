@@ -2,7 +2,8 @@
 // zones, objectives, and a small sample force that makes the first click playable. The maps are compact
 // odd-r grids; one character is one terrain type.
 import type { Hex } from "../rules/hex";
-import type { Environment, Side } from "../rules/types";
+import { asUnitDesign, threatById } from "../rules/threats";
+import type { Environment, Side, UnitDesign } from "../rules/types";
 import { terrainById, type TerrainId } from "./terrain";
 
 export interface ScenarioHex extends Hex {
@@ -31,6 +32,11 @@ export interface Scenario {
   /** Sample units that make the scenario playable without a saved force. */
   readonly blue: readonly string[];
   readonly red: readonly string[];
+  /**
+   * Designs the scenario seeds itself, for enemies the builder cannot make: the Na'xir and the other threats.
+   * A starter checks this list before the sample units, so a scenario can field a threat without the library.
+   */
+  readonly designs?: readonly UnitDesign[];
 }
 
 const TERRAIN_CHARS: Readonly<Record<string, TerrainId>> = {
@@ -95,6 +101,16 @@ const LINE_ROWS = strip([
   "uurrrrruu",
 ]);
 
+const HIVE_ROWS = strip([
+  "rrrwwwccrrr",
+  "rrwwccccwrr",
+  "rwwccciiiwr",
+  "rwwcciiiihr",
+  "rwwccciiiwr",
+  "rrwwccccwrr",
+  "rrrwwwccrrr",
+]);
+
 const FLEET_ROWS = strip([
   "ooooooooo",
   "obboooooo",
@@ -104,6 +120,22 @@ const FLEET_ROWS = strip([
   "ooobboooo",
   "ooooooooo",
 ]);
+
+// The hive scenario's enemy stands come from the threat catalogue, not the builder: a Na'xir warrior is a threat,
+// not a design a player may save. `asUnitDesign` gives each one the facings and weapons the resolver needs.
+const threatDesign = (id: string): UnitDesign | undefined => {
+  const threat = threatById(id);
+  return threat === undefined ? undefined : asUnitDesign(threat);
+};
+
+const HIVE_DESIGNS: readonly UnitDesign[] = [
+  "naxir-warrior",
+  "naxir-flier",
+  "naxir-heavy",
+].flatMap((id) => {
+  const design = threatDesign(id);
+  return design === undefined ? [] : [design];
+});
 
 const deploymentHexes = (
   columns: number,
@@ -178,6 +210,35 @@ export const SCENARIOS: readonly Scenario[] = [
     map: parseMap(LINE_ROWS),
     blue: ["marine-squad", "pronghorn"],
     red: ["t3-tyro"],
+  },
+  {
+    id: "hive-breach",
+    name: "Hive Breach",
+    blurb:
+      "A Na'xir hive ship has landed in the station yard. A marine squad and a Pronghorn have to burn the incubation chambers before the next generation hatches.",
+    environment: "ground",
+    hexKm: 1,
+    turnLimit: 8,
+    budget: 450,
+    objectives: [
+      {
+        id: "chambers",
+        text: "Hold the hive mound, the eastern industrial block, at the end of turn 8.",
+      },
+      { id: "heavy", text: "Destroy the Na'xir Heavy guarding the brood." },
+      {
+        id: "line",
+        text: "Keep at least one blue stand alive through turn 8.",
+      },
+    ],
+    deployment:
+      "Blue deploys in the western two columns; the hive holds the eastern industrial block. The Na'xir never check morale.",
+    mapColumns: 11,
+    mapRows: 7,
+    map: parseMap(HIVE_ROWS),
+    blue: ["marine-squad", "pronghorn"],
+    red: ["threat-naxir-warrior", "threat-naxir-flier", "threat-naxir-heavy"],
+    designs: HIVE_DESIGNS,
   },
   {
     id: "fleet-action",

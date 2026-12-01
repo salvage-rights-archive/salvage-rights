@@ -19,9 +19,30 @@ describe("starter scenarios", () => {
       expect(scenario.blue.length).toBeGreaterThan(0);
       expect(scenario.red.length).toBeGreaterThan(0);
       for (const id of [...scenario.blue, ...scenario.red]) {
-        expect(sampleUnitById(id), `${scenario.id} needs ${id}`).toBeDefined();
+        const design =
+          scenario.designs?.find((entry) => entry.id === id) ??
+          sampleUnitById(id);
+        expect(design, `${scenario.id} needs ${id}`).toBeDefined();
       }
     }
+  });
+
+  it("seeds the hive scenario with the Na'xir instead of saved units", () => {
+    const scenario = scenarioById("hive-breach")!;
+    expect(scenario.environment).toBe("ground");
+    expect(scenario.red).toContain("threat-naxir-heavy");
+    const heavy = scenario.designs?.find(
+      (entry) => entry.id === "threat-naxir-heavy",
+    );
+    expect(heavy?.class).toBe("mech");
+    expect(heavy?.defence.front).toMatchObject({ rating: 10, integrity: 5 });
+    expect(heavy?.weapons[0]?.weaponId).toBe("organic-lens-laser");
+    const warrior = scenario.designs?.find(
+      (entry) => entry.id === "threat-naxir-warrior",
+    );
+    // Chitin: the warrior's front is DR 3, so a rifle (WR 2) strips it and a flechette rifle (WR 3) gets through.
+    expect(warrior?.defence.front?.rating).toBe(3);
+    expect(warrior?.speedKph).toBeUndefined();
   });
 
   it("finds terrain and deploys each side without duplicates", () => {

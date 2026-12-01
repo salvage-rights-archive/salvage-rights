@@ -332,8 +332,8 @@ A four-person fireteam therefore costs 350–550 Requisition, which sits inside 
 | Phase | Scope | Exit criteria | Effort |
 | --- | --- | --- | --- |
 | **P0 Tactical gaps** | Line of sight, presented arcs, cover from the line, altitude bands — **done in this change** (`rules/los.ts`, `rules/space3d.ts`, board and console wiring) | A blocked shot is refused with the blocking hex named; the arc is proposed from geometry; a space unit's range includes its altitude | 2 days |
-| **P1 Spike (in this app)** | One greybox yard, one box 'Mech, one weapon, pointer-lock movement, HUD reading a real `PlayUnit` | 60 fps at 1080p; a burst strips DR 5 → 4 on the sample Tyro; chunk under 1.5 MB; teardown is one route and three dependencies | 1 week |
-| **P2 Infantry slice** | 0.4 km contact zone, four troopers, kits from §4, one enemy fireteam, one objective, casualties and ammo reported | A 3-minute contact is winnable and losable; the report validates against the inbound schema | 6–8 weeks |
+| **P1 Spike (in this app)** | One greybox yard, one box 'Mech, one weapon, pointer-lock and touch controls, HUD reading a real `PlayUnit` | 60 fps at 1080p on desktop and 30 fps at 720p on a mid-range phone; a burst strips DR 5 → 4 on the sample Tyro; chunk under 1.5 MB; teardown is one route and three dependencies | 1 week |
+| **P2 Infantry slice** | 0.4 km contact zone, four troopers, kits from §4, one enemy fireteam, one objective, casualties and ammo reported; Hive Breach (§8) is the second mission | A 4-minute contact is winnable and losable on a phone with touch only; the report validates against the inbound schema | 6–8 weeks |
 | **P3 Hand-off** | Contact/result JSON, export and import in Tacticalis, contact prompts, after-action in the log | A real Tacticalis battle hands off and resumes with the counters changed and the log written | 2–3 weeks |
 | **P4 Cockpit** | First-person 'Mech, arc diagram on the MFD, battery banks, criticals as dead panels, torso twist | A full lance skirmish resolves with the table's arc numbers on screen | 8–12 weeks |
 | **P5 Boarding** | Zero-G corridor fight, hull breaches, the same stand rules | Boarding replaces the missing tabletop procedure without a new rule | 6 weeks |
@@ -364,6 +364,8 @@ the app?** It is a test bed, not a game, and it is expected to be deleted or rep
 - `sampleUnitById("t3-tyro")` and `playUnitFor` are imported into the renderer and the HUD reads the live `PlayUnit`,
   so a burst calls the same `resolveAttack` the table console calls.
 - Pointer lock, WASD, 1.7 m eye height, one hitscan weapon with the burst table from §3.2.
+- A touch layer on the same scene — left stick, right drag, fire button and the §7.2 aim assist — so the phone gate is
+  tested in the spike rather than discovered in P2.
 - The arc under the crosshair comes from `presentArc`, so shooting a Tyro in the back shows `rear` and the rear
   integrity.
 - Frame time on the development machine at 1080p, and the size of the lazy chunk.
@@ -376,6 +378,9 @@ the app?** It is a test bed, not a game, and it is expected to be deleted or rep
 | Rules fidelity | A light-laser burst on the Tyro's front reports DR 5 → 4, integrity unchanged; a medium laser reports integrity 3 → 2 |
 | Bundle | The spike chunk is under 1.5 MB uncompressed; the family home's first load is unchanged |
 | Input | Mouse look, WASD, Escape releases the pointer, no stuck keys on blur |
+| Phone frame rate | 30 fps at 720p render scale on the reference mid-range Android; no thermal collapse in 15 minutes |
+| Phone input | Touch only: move, look, fire, reload, crouch and interact reachable with two thumbs; landscape lock, and a rotate prompt in portrait |
+| Phone layout | No HUD text below 14 px at 720p; safe areas respected; pause on blur and on a phone call |
 | Teardown | Removing the route and three dependencies leaves `npm run check` green |
 
 ### 6.4 What would fail the gate
@@ -385,7 +390,133 @@ the app?** It is a test bed, not a game, and it is expected to be deleted or rep
 - If importing the rules package into a renderer needs a shim, the rules are not as pure as they look and that is a
   refactor to do before P2, not during it.
 
-## 7. Content
+## 7. Phones first, not ported
+
+The shooter ships to phones as the primary device, not as a cut-down port. The tactical game is already a web app with
+a mobile viewport, so the phone target costs a control layer and a render budget, not a second codebase. Everything
+below is a spike or P2 requirement, not a later polish pass.
+
+### 7.1 Devices and budgets
+
+| Item | Target |
+| --- | --- |
+| Reference phone | 2023 mid-range Android: 4 GB RAM, Adreno 642L class, 6.1 in |
+| Reference iPhone | iPhone 12 or newer |
+| Frame rate | 30 fps locked at 720p render scale on the reference phone; 60 fps at 1080p on desktop; 120 Hz capped where the display supports it |
+| Draw calls | 120 or fewer |
+| Triangles | 200,000 or fewer |
+| Memory | 150 MB or less |
+| Download | 25 MB first install at most; the contact chunk 1.5 MB at most |
+| Thermal | A 15-minute contact without a frame collapse; warn and pause at 45 °C battery temperature |
+
+### 7.2 Touch controls
+
+| Control | Placement | Behaviour |
+| --- | --- | --- |
+| Move | Left thumb, anchored stick | Analog, 0.15 deadzone, 60 px radius, appears where the thumb lands |
+| Look | Right half, drag | 0.22° per pixel; drag and fire are separate so aiming does not shoot |
+| Fire | Right thumb button | One tap is one burst; hold-to-fire is a setting, off by default |
+| Reload, crouch, interact, swap | Four 48 px buttons inside the thumb arcs | Interact holds for the 8 s chamber burn with a ring timer |
+| Aim | Tap and hold the fire button | 0.55× look speed while held |
+
+Aim assist is a setting with three states. It never applies in the last 10% of the cone toward a target, and never to
+a target behind cover.
+
+| Range | Standard magnetism | Light |
+| --- | --- | --- |
+| 50 m or less | 2.5° cone | 1.2° |
+| 50–200 m | 1.5° | 0.8° |
+| Over 200 m | none | none |
+
+Gyro aim is an option at 1.2° per unit, off by default. Landscape only; portrait shows a rotate prompt rather than a
+broken layout.
+
+### 7.3 Interface
+
+- Safe areas from `env(safe-area-inset-*)` on every fixed element.
+- Text no smaller than 14 px at 720p, with a HUD scale slider from 80% to 140%.
+- The arc and DR readout collapses to a four-icon strip on phones — front, side, rear, integrity — and tapping it opens
+  the full sheet.
+- The battle log and the after-action report are full-screen sheets, not side panels.
+- Pause on `visibilitychange`, `touchcancel` and a phone call. The contact state saves on every pause, because a phone
+  will take the app away mid-fight.
+
+### 7.4 Install, offline and the unsupported case
+
+- A PWA manifest with `display: "fullscreen"`, `orientation: "landscape"` and a maskable icon.
+- The existing service worker caches the contact chunk; a version check offers "new build — reload" rather than
+  swapping the build silently mid-mission.
+- Screen Wake Lock during a contact, released on pause, with a plain message when the browser refuses it.
+- WebGL 2 is required. A device without it gets a supported-devices card, not a black screen.
+
+### 7.5 What the phone changes in the design
+
+- **Nothing in the numbers.** Burst counts, dispersion, WR/DR and the hand-off schema are identical on every device. A
+  phone is not a rules variant.
+- **Enemy count.** The spawn budget is a device setting: 3–5 hostiles alive on phone, 6–10 on desktop. The rules do not
+  know the difference.
+- **Mission length.** 4–6 minutes per contact on phone, because that is a phone session; the scenario's turn limit still
+  maps to the objective, not to the clock.
+
+## 8. Hive Breach: the Na'xir contact
+
+The hive aliens are already in the rules: `rules/threats.ts` carries the Na'xir warrior stand, the flier, the heavy and
+the hive ship, with the chitin, no-morale, drop-pod and incubator traits. Hive Breach is the contact that uses them, and
+it is also the fifth Tacticalis starter scenario, seeded from the threat catalogue, so the same fight can be played on
+the table today.
+
+### 8.1 The enemy, in numbers
+
+| Threat | Class | DR front/side/rear | Weapons | What it does in a contact |
+| --- | --- | --- | --- | --- |
+| Na'xir Warrior Stand | Infantry | 3 / 2 / 1 | 3 × infantry rifle | Chitin adds 1 DR against ballistic; never checks morale; 2.5 m, 200 kg, bayonet |
+| Na'xir Flier | Air | 2 / 1 / 1 | Light laser | Enters from a pod, dives, leaves; the first wave of any landing |
+| Na'xir Heavy | 'Mech | 10 / 8 / 6 | 2 × organic-lens laser | Ignores its first critical; stinger at WR 12, damage 5, in the knife band |
+| Na'xir Hive Ship | Spacecraft | 18 / 14 / 10 | Spinal cannon, 4 × organic-lens laser | Lands, becomes the hive, keeps the spinal cannon aimed up |
+
+### 8.2 Why chitin teaches the rules without a tutorial
+
+A warrior's front is DR 3. In the §3.3 presentation numbers that is 36 mm.
+
+| Weapon | WR | Against DR 3 |
+| --- | --- | --- |
+| Combat shotgun | 1 | strips DR; never penetrates |
+| Infantry rifle | 2 | strips DR; three bursts open the plate |
+| Flechette rifle | 3 | penetrates on the first hit |
+| Man-portable missile | 6 | penetrates, and the cluster roll decides how much |
+
+That is the table's armour-stress rule teaching the player: the flechette rifle in the kit table is the answer to
+chitin, and the shotgun is not. No tutorial text is needed; the hit marker says it.
+
+### 8.3 The mission
+
+- **Ground:** 0.4 km of station yard under a landed hive ship. Three incubation chambers, two approach lanes, one ramp
+  up to the hull.
+- **Blue:** four marines with kits from §4; a Pronghorn on the higher difficulty setting.
+- **Red:** three warrior stands, one flier wave, one heavy. The heavy is the brood guardian and arrives at 2:00.
+- **Objective:** burn all three chambers, or kill the heavy and hold the ramp. A chamber takes an 8 s interact with a
+  demolition charge (1.8 kg, §4).
+- **Timer:** 6 minutes. One warrior stand hatches from an intact chamber every 90 s, capped at three alive. That is a
+  contact pacing rule, not `hiveGrowth`: the catalogue's 5,000 warriors per 43 days per chamber is the campaign clock,
+  and using it here would put a division on a 400 m map.
+- **Nerve:** the Na'xir never check morale, so the marine's Composure is the only nerve track that matters. They come
+  until they are destroyed.
+- **Failure:** all marines down, or the timer ends with a chamber intact.
+
+### 8.4 On a phone
+
+- Three hostiles alive at once, never more, and never two fliers.
+- A two-second telegraph before a flier dives: a rising wing tone and an arrow at the screen edge.
+- The chamber burn ring is the only 8-second hold in the game, and any input cancels it.
+- The heavy's stinger has a half-second wind-up and a distinct low tone, so a phone speaker carries the warning.
+
+### 8.5 What it returns to Tacticalis
+
+The result maps onto the `hive-breach` starter: the chamber objective, the heavy's destruction and the marine stand's
+surviving troopers. Nothing about the Na'xir is invented twice — the contact reads the threat catalogue, and the
+tactical scenario seeds the same designs.
+
+## 9. Content
 
 - **Maps:** one contact zone per terrain type the table already has (`data/terrain.ts`), built from the same cover and
   movement numbers. The first three: station yard (industrial), city block (urban), dropship corridor (boarding).
@@ -395,7 +526,7 @@ the app?** It is a test bed, not a game, and it is expected to be deleted or rep
 - **Art:** greybox until the loop is proven. No 10KF reference captures, no BattleTech assets, nothing GPL. The
   archive's placeholder key art may be used as a loading image; new art needs the licence recorded in `NOTICE.md`.
 
-## 8. Saves, multiplayer, comfort
+## 10. Saves, multiplayer, comfort
 
 - **Saves:** the existing device store. A contact is written as a `ContactResult` in the play record, so a battle can
   be closed mid-contact and resumed.
@@ -404,7 +535,7 @@ the app?** It is a test bed, not a game, and it is expected to be deleted or rep
 - **Comfort:** FOV 70–95°, head bob off by default, camera shake toggle, motion blur off by default, crosshair options.
   These are first-person requirements, not polish, and they are built in P2.
 
-## 9. Risks
+## 11. Risks
 
 1. **Rules drift.** The failure mode is a second damage implementation inside the renderer. The guard is that Contact
    imports the rules and returns arcs and integrity, never damage; a replay test compares Contact's result with a
@@ -418,7 +549,7 @@ the app?** It is a test bed, not a game, and it is expected to be deleted or rep
    recorded in `THIRD_PARTY.md` when it is added.
 6. **Motion sickness.** Comfort settings at P2, not at beta.
 
-## 10. The first three tasks after this document
+## 12. The first three tasks after this document
 
 1. Run the spike (§6) and record the frame time, the chunk size and the rules fidelity result.
 2. Write `src/contact/aim.ts` and its tests, so dispersion and burst counts are pure functions before any renderer

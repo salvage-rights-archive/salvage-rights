@@ -85,6 +85,32 @@ describe("battle tracker", () => {
     expect(screen.getByText(/Line of sight blocked by/)).toBeTruthy();
   });
 
+  it("loads the hive starter with the Na'xir seeded on the red side", async () => {
+    const user = userEvent.setup();
+    render(
+      <MemoryRouter>
+        <PlayPage />
+      </MemoryRouter>,
+    );
+
+    await screen.findByRole("heading", { name: "Scenario" });
+    fireEvent.change(screen.getByLabelText("Starter"), {
+      target: { value: "hive-breach" },
+    });
+    await user.click(
+      await screen.findByRole("button", { name: "Load starter battle" }),
+    );
+
+    expect(await screen.findByText(/Hive Breach is set up/)).toBeTruthy();
+    const play = await (await openTkfStorage()).getPlay();
+    expect(play?.scenarioId).toBe("hive-breach");
+    expect(play?.sides).toMatchObject({
+      "marine-squad": "blue",
+      "threat-naxir-heavy": "red",
+    });
+    expect(Object.keys(play?.units ?? {})).toHaveLength(5);
+  });
+
   it("loads the space starter with spacecraft on both sides", async () => {
     const user = userEvent.setup();
     render(

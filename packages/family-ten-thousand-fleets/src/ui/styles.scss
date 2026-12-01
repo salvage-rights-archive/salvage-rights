@@ -546,6 +546,32 @@
   pointer-events: none;
 }
 
+// Phones: the board has to fit the screen rather than scroll inside it, and every control needs to be under a
+// thumb. The starters are played on a phone as often as at a desk.
+@media (max-width: 640px) {
+  .tkf-board {
+    min-width: 0;
+  }
+
+  .tkf-board-wrap {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tkf-button,
+  .tkf-field input,
+  .tkf-field select {
+    min-height: 44px;
+  }
+
+  .tkf-field--narrow {
+    max-width: none;
+  }
+
+  .tkf-turn__number {
+    font-size: 1.75rem;
+  }
+}
+
 .tkf-side {
   padding: 0.05rem 0.4rem;
   border: 1px solid var(--tkf-line);

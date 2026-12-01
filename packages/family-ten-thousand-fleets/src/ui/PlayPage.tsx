@@ -550,7 +550,10 @@ export default function PlayPage() {
       if (!useCurrent) {
         for (const id of [...chosen.blue, ...chosen.red]) {
           if (!list.some((unit) => unit.id === id)) {
-            const design = sampleUnitById(id);
+            // A scenario may seed its own enemies, which is how a threat such as the Na'xir reaches the table.
+            const design =
+              chosen.designs?.find((entry) => entry.id === id) ??
+              sampleUnitById(id);
             if (design) await storage.saveUnit(design);
           }
         }
