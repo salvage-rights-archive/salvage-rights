@@ -872,6 +872,22 @@
   }
 }
 
+// The same dashed aperture, at label size, for systems that carry a gate.
+.tkf-atlas__label-gate {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 4px;
+  border: 1px dashed currentColor;
+  border-radius: 50%;
+  vertical-align: 1px;
+}
+
+.tkf-atlas__legend {
+  margin: 0;
+  padding: 0 0.75rem 0.6rem;
+}
+
 .tkf-atlas__plate {
   display: block;
   width: 100%;
@@ -962,11 +978,15 @@
     opacity: 0.16;
   }
 
+  // The jump-gate symbol: a dashed aperture ring, deliberately unlike the soft halo every system carries. The stroke
+  // and dashes stay at screen size, so the ring is still readable when the plate is drawn at a third of its size.
   &__gate {
     fill: none;
     stroke: var(--star);
-    stroke-width: 1;
-    opacity: 0.55;
+    stroke-width: 1.6;
+    stroke-dasharray: 3 3;
+    opacity: 0.9;
+    vector-effect: non-scaling-stroke;
   }
 
 
