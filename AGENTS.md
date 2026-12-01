@@ -23,6 +23,11 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
   and a battle log. The device store has export/import, and the family home has backup and delete.
 - The fifth starter, `Hive Breach`, seeds the Na'xir warrior, flier and heavy from `rules/threats.ts` through the
   scenario's `designs` field, so a threat can reach the table without being in the unit library.
+- The Contact spike is live at `tacticalis/spike`, lazy-loaded so the renderer is its own 929 kB chunk: a greybox yard
+  with mouse and touch controls, a box 'Mech built from the T-3 Tyro, and shots that go through `fireBurst`, which is
+  `resolveAttack` with a burst count. `src/contact/aim.ts` holds the bursts, dispersion and touch assist,
+  `src/contact/contract.ts` the contact/result schemas, and `src/ui/contactResult.ts` applies a result to the play
+  record. The design is `docs/ten-thousand-fleets/16-first-person.md`.
 - Line of sight, presented arcs and altitude bands are automated. `src/rules/los.ts` draws the hex supercover,
   proposes the presented arc and adds cover for the hexes crossed, and the console refuses a blocked shot unless the
   table overrules it; `src/rules/space3d.ts` gives space units altitude bands 0–6 with three-dimensional range. The

@@ -248,4 +248,9 @@ nothing: the connected account manages only a pet page. Nothing from these sessi
   scenario `designs` field, so a threat reaches the table without being in the unit library.
 - The Play page's board and controls now fit a 390 px phone screen, and `16-first-person.md` makes phones the primary
   device for the shooter.
+- Contact spike (P1) at `tacticalis/spike`, lazy-loaded: `src/ui/ContactSpikePage.tsx` renders one greybox yard with
+  `three` and `@react-three/fiber`, and every shot runs `fireBurst` from `src/contact/aim.ts`, which is
+  `resolveAttack` with a burst count. `src/contact/contract.ts` is the contact/result schema pair and
+  `src/ui/contactResult.ts` applies a result to the play record. The spike chunk is 929 kB (247 kB gzip); desktop
+  Chromium measured 57 fps in a 390 px tab, and a real phone frame rate is still open.
 - Still open: boarding (now the first-person layer's job) and online multiplayer.

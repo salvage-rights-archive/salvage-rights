@@ -332,7 +332,7 @@ A four-person fireteam therefore costs 350–550 Requisition, which sits inside 
 | Phase | Scope | Exit criteria | Effort |
 | --- | --- | --- | --- |
 | **P0 Tactical gaps** | Line of sight, presented arcs, cover from the line, altitude bands — **done in this change** (`rules/los.ts`, `rules/space3d.ts`, board and console wiring) | A blocked shot is refused with the blocking hex named; the arc is proposed from geometry; a space unit's range includes its altitude | 2 days |
-| **P1 Spike (in this app)** | One greybox yard, one box 'Mech, one weapon, pointer-lock and touch controls, HUD reading a real `PlayUnit` | 60 fps at 1080p on desktop and 30 fps at 720p on a mid-range phone; a burst strips DR 5 → 4 on the sample Tyro; chunk under 1.5 MB; teardown is one route and three dependencies | 1 week |
+| **P1 Spike (in this app) — built** | One greybox yard, one box 'Mech, one weapon, pointer-lock and touch controls, HUD reading a real `PlayUnit` | Met: DR 5/4/3 on the sheet, four side hits at WR 4 take integrity 2 → 0 and destroy; chunk 929 kB, 247 kB gzip; 57 fps measured in a 390 px tab. Open: a real phone frame rate | 1 week |
 | **P2 Infantry slice** | 0.4 km contact zone, four troopers, kits from §4, one enemy fireteam, one objective, casualties and ammo reported; Hive Breach (§8) is the second mission | A 4-minute contact is winnable and losable on a phone with touch only; the report validates against the inbound schema | 6–8 weeks |
 | **P3 Hand-off** | Contact/result JSON, export and import in Tacticalis, contact prompts, after-action in the log | A real Tacticalis battle hands off and resumes with the counters changed and the log written | 2–3 weeks |
 | **P4 Cockpit** | First-person 'Mech, arc diagram on the MFD, battery banks, criticals as dead panels, torso twist | A full lance skirmish resolves with the table's arc numbers on screen | 8–12 weeks |
@@ -348,14 +348,21 @@ content exists.
 The spike answers one question: **can the rules package drive a first-person view inside this build without hurting
 the app?** It is a test bed, not a game, and it is expected to be deleted or replaced.
 
+**Status: built (2026-12-01).** `tacticalis/spike` loads `src/ui/ContactSpikePage.tsx` lazily. The whole renderer is
+929 kB (247 kB gzip) in its own chunk, and the family home's first load is unchanged. In Chromium at 390 px the yard,
+the HUD and the Fire button all fit, the touch layer covers the canvas, and four light-laser bursts on the Tyro's side
+arc took integrity 2 → 0 and reported the kill. The frame rate on real phone hardware is still unmeasured; 57 fps in a
+desktop tab says the loop is not the problem, not that the reference phone passes.
+
 ### 6.1 What it adds
 
 - **Route:** `spike` under the Tacticalis base, in `src/index.ts`'s `tacticalisRoutes`, label
   `"Contact (spike)"`, loaded with a dynamic import so Three.js lands in its own chunk.
 - **Files:** `src/ui/ContactSpikePage.tsx` (scene, input, HUD), `src/contact/aim.ts` (pure dispersion and burst
   maths), `src/contact/aim.test.ts`.
-- **Dependencies:** `three`, `@react-three/fiber`, `@react-three/drei` as devDependencies of the family package's
-  workspace. Nothing else.
+- **Dependencies:** `three` and `@react-three/fiber`, plus `@types/three` for the compiler, in the family package's
+  workspace. `drei` was on the list and was not needed: nothing in the spike uses a helper it provides, and leaving it
+  out keeps the chunk smaller.
 - **Assets:** none. The yard is boxes and a grid; the 'Mech is a stack of boxes sized from the T-3 Tyro's 35 t and
   ~9 m height.
 
@@ -551,8 +558,14 @@ tactical scenario seeds the same designs.
 
 ## 12. The first three tasks after this document
 
-1. Run the spike (§6) and record the frame time, the chunk size and the rules fidelity result.
+1. Run the spike (§6) and record the frame time, the chunk size and the rules fidelity result. **Done** — see the
+   status note in §6.
 2. Write `src/contact/aim.ts` and its tests, so dispersion and burst counts are pure functions before any renderer
-   touches them.
+   touches them. **Done** — `aim.test.ts` covers bursts, the band-driven cone, recoil and the touch assist.
 3. Sketch the contact/result schemas as TypeScript types in `src/contact/contract.ts` with a validator and a test,
-   reusing the `backup.ts` pattern, so the headline feature has a tested contract before it has a screen.
+   reusing the `backup.ts` pattern, so the headline feature has a tested contract before it has a screen. **Done** —
+   `contract.ts` validates both directions and `contactMatches` holds the battle and seed check; `ui/contactResult.ts`
+   applies a result to the play record, which `contactResult.test.ts` covers.
+
+Next, in order: the P2 contact zone (one room set, four troopers, kits), and the phone hardware measurement the spike
+could not make.

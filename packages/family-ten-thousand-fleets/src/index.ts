@@ -48,6 +48,14 @@ const tacticalisRoutes: FamilyRoute[] = [
     section: "play",
     load: () => import("./ui/PrintPage"),
   },
+  {
+    // The P1 spike for the first-person layer. It is a proof of the stack, not a game: see
+    // docs/ten-thousand-fleets/16-first-person.md, and delete this route if the spike gate fails.
+    path: "spike",
+    label: "Contact (spike)",
+    section: "play",
+    load: () => import("./ui/ContactSpikePage"),
+  },
 ];
 
 // The roleplaying game, under /ten-thousand-fleets/rpg/<path>. It is a second game in this family, not a new family.
