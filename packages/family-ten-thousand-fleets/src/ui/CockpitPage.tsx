@@ -2,7 +2,7 @@
 // banks, the ammunition left in each mount, and the criticals as dead panels that say what has failed. The torso
 // twist is shown for what it is: it changes the arc you present to the enemy, not what you may fire, because the
 // table has no torso-twist modifier and inventing one here would make the cockpit disagree with the sheet.
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { lazy, Suspense, useEffect, useMemo, useState, type ReactNode } from "react";
 import { Link } from "react-router";
 import { cockpitFor, targetFacing, TWIST_LIMIT_DEG, TWIST_STEP_DEG, twistBy } from "../contact/cockpit";
 import { effectiveSkills } from "../data/pilots";
@@ -22,6 +22,18 @@ import { tkfHref } from "./routes";
 import { useLibrary } from "./useLibrary";
 import type { PlayState } from "./storage";
 
+// three.js only loads where there is a GL context, so the page keeps its SVG canopy in tests and on machines without one.
+const Canopy = lazy(() => import("./CockpitCanopy"));
+
+const hasWebgl = (): boolean => {
+  try {
+    const canvas = document.createElement("canvas");
+    return canvas.getContext("webgl2") !== null || canvas.getContext("webgl") !== null;
+  } catch {
+    return false;
+  }
+};
+
 const twistTape = (twist: number): string =>
   `${twist > 0 ? "+" : ""}${String(twist)}°`;
 
@@ -36,6 +48,7 @@ export default function CockpitPage(): ReactNode {
   const [twist, setTwist] = useState(0);
   const [weaponId, setWeaponId] = useState("");
   const [report, setReport] = useState("");
+  const [webgl] = useState(hasWebgl);
 
   useEffect(() => {
     if (storage === undefined) return;
@@ -251,6 +264,13 @@ export default function CockpitPage(): ReactNode {
       </p>
 
       <div className="tkf-cockpit__frame">
+        {webgl ? (
+          <div className="tkf-cockpit__viewport">
+            <Suspense fallback={<p className="tkf-hint">Loading the canopy…</p>}>
+              <Canopy twist={twist} bearing={bearing} />
+            </Suspense>
+          </div>
+        ) : (
         <svg
           className="tkf-cockpit__canopy"
           viewBox="0 0 100 56"
@@ -278,6 +298,7 @@ export default function CockpitPage(): ReactNode {
             />
           </g>
         </svg>
+        )}
 
         <div className="tkf-cockpit__mfd">
           <section aria-labelledby="tkf-mfd-arcs">

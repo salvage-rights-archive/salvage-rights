@@ -18,6 +18,7 @@ import { scenarioById } from "../data/scenarios";
 import type { StarClassId, TerrainId } from "../data/terrain";
 import type { PlayUnit } from "../data/counters";
 import type { Defence, Side, UnitDesign } from "../rules/types";
+import { hexDistance, hexLabel } from "../rules/hex";
 import type { PlayState } from "./storage";
 
 const GROUND_ARCS = ["front", "side", "rear"] as const;
@@ -141,3 +142,29 @@ export const roundsOf = (stand: ContactStand): number =>
   firstAmmo(stand.counters.ammo)?.[1] ?? ROUNDS_PER_STAND;
 
 export const GROUND_ARC_LIST = GROUND_ARCS;
+
+/**
+ * The contact prompt: an enemy a hex away from the active unit is the case Tacticalis has no procedure for, so the
+ * console offers the hand-off. Pure, and it names the hex so the prompt can be checked against the map.
+ */
+export interface ContactPrompt {
+  readonly attackerId: string;
+  readonly enemyId: string;
+  readonly hex: string;
+}
+
+export const contactPrompt = (play: PlayState): ContactPrompt | undefined => {
+  const attackerId = play.activeUnitId;
+  if (attackerId === undefined) return undefined;
+  const mine = play.units[attackerId]?.position;
+  if (mine === undefined) return undefined;
+  const mineSide = play.sides?.[attackerId] ?? "blue";
+  for (const [unitId, track] of Object.entries(play.units)) {
+    if (unitId === attackerId || track.position === undefined) continue;
+    if ((play.sides?.[unitId] ?? "blue") === mineSide) continue;
+    if (hexDistance(track.position, mine) <= 1) {
+      return { attackerId, enemyId: unitId, hex: hexLabel(track.position) };
+    }
+  }
+  return undefined;
+};

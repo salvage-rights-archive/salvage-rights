@@ -67,12 +67,13 @@ export default function ConvoyPage(): ReactNode {
   useEffect(() => {
     const onDown = (event: KeyboardEvent) => {
       const key = event.key.toLowerCase();
-      if (key === "w" || event.key === "ArrowUp") setIntent((current) => ({ ...current, throttle: 1 }));
-      else if (key === "s" || event.key === "ArrowDown") setIntent((current) => ({ ...current, throttle: 0 }));
+      if (key === "w") setIntent((current) => ({ ...current, throttle: 1 }));
+      else if (key === "s") setIntent((current) => ({ ...current, throttle: 0 }));
       else if (key === "a" || event.key === "ArrowLeft") setIntent((current) => ({ ...current, steer: -1 }));
       else if (key === "d" || event.key === "ArrowRight") setIntent((current) => ({ ...current, steer: 1 }));
+      else if (event.key === "ArrowUp" || key === "r") setIntent((current) => ({ ...current, climb: 1 }));
+      else if (event.key === "ArrowDown" || key === "f") setIntent((current) => ({ ...current, climb: -1 }));
       else if (key === " ") setIntent((current) => ({ ...current, fire: true }));
-      else if (key === "r") restart();
       else return;
       event.preventDefault();
     };
@@ -80,6 +81,8 @@ export default function ConvoyPage(): ReactNode {
       const key = event.key.toLowerCase();
       if (key === "a" || key === "ArrowLeft") setIntent((current) => ({ ...current, steer: 0 }));
       else if (key === "d" || event.key === "ArrowRight") setIntent((current) => ({ ...current, steer: 0 }));
+      else if (event.key === "ArrowUp" || key === "r") setIntent((current) => ({ ...current, climb: 0 }));
+      else if (event.key === "ArrowDown" || key === "f") setIntent((current) => ({ ...current, climb: 0 }));
       else if (key === " ") setIntent((current) => ({ ...current, fire: false }));
     };
     window.addEventListener("keydown", onDown);
@@ -96,7 +99,8 @@ export default function ConvoyPage(): ReactNode {
   );
   const reported = useMemo(() => (result === undefined ? undefined : contactSummary(result)), [result]);
 
-  const lead = state.convoy.find((entry) => entry.id === state.seat);
+  const lead = state.convoy.find((entry) => entry.kind === "vehicle");
+  const seated = state.convoy.find((entry) => entry.id === state.seat);
   const remaining = Math.max(0, Math.round(RAID_SECONDS - state.seconds));
   const progress = lead === undefined ? 0 : Math.round((lead.x / ROAD_M) * 100);
 
@@ -171,7 +175,11 @@ export default function ConvoyPage(): ReactNode {
             </div>
             <div>
               <dt>Speed</dt>
-              <dd>{lead === undefined ? "—" : `${(lead.speed * 3.6).toFixed(0)} km/h`}</dd>
+              <dd>{seated === undefined ? "—" : `${(seated.speed * 3.6).toFixed(0)} km/h`}</dd>
+            </div>
+            <div>
+              <dt>Seat</dt>
+              <dd>{seated === undefined ? "—" : `${seated.name} · ${altitudeText(seated)}`}</dd>
             </div>
             <div>
               <dt>Lead hull</dt>
@@ -234,11 +242,28 @@ export default function ConvoyPage(): ReactNode {
           </div>
 
           <div className="tkf-contact__actions">
+            {state.convoy
+              .filter((entry) => !entry.destroyed)
+              .map((entry) => (
+                <button
+                  key={entry.id}
+                  type="button"
+                  className="tkf-button tkf-button--quiet"
+                  aria-label={`Take the seat of ${entry.name}${entry.kind === "air" ? " escort" : " lead"}`}
+                  disabled={entry.id === state.seat}
+                  onClick={() => {
+                    setIntent((current) => ({ ...current, seat: entry.id }));
+                  }}
+                >
+                  {entry.id === state.seat ? "Seated" : `Take ${entry.kind === "air" ? "the Saker" : "an APC"}`}
+                </button>
+              ))}
             <button type="button" className="tkf-button" onClick={restart}>
               New raid
             </button>
             <span className="tkf-hint">
-              Altitude bands 0–{MAX_ALTITUDE}; the Sakers hold fire outside 1.2 km.
+              Altitude bands 0–{MAX_ALTITUDE}: R climbs, F descends, and only a flown seat answers. The Sakers hold
+              fire outside 1.2 km.
             </span>
           </div>
         </div>

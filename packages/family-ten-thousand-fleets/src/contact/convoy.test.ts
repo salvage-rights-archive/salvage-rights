@@ -19,9 +19,12 @@ describe("the convoy", () => {
   it("starts three Pronghorns on the road and two Sakers on the ridge", () => {
     const state = createConvoy(5);
 
-    expect(state.convoy).toHaveLength(3);
+    expect(state.convoy).toHaveLength(4);
     expect(state.raiders).toHaveLength(2);
     expect(state.convoy[0]?.design.id).toBe("pronghorn");
+    // Three APCs on the road and a Saker escort that the player can fly.
+    expect(state.convoy.filter((entry) => entry.kind === "vehicle")).toHaveLength(3);
+    expect(state.convoy.filter((entry) => entry.kind === "air")).toHaveLength(1);
     expect(state.raiders.every((raider) => raider.kind === "air")).toBe(true);
     expect(state.raiders[0]?.altitudeM).toBe(2 * ALTITUDE_M);
     expect(altitudeText(state.raiders[0]!)).toContain("band");
@@ -101,6 +104,45 @@ describe("the raid", () => {
 
     expect(isContactResult(result)).toBe(true);
     expect(result.objectives[0]?.id).toBe("convoy");
-    expect(result.casualties.length).toBe(5);
+    expect(result.casualties.length).toBe(6);
+  });
+});
+
+describe("flying the Saker", () => {
+  it("seats the escort and climbs it a band", () => {
+    const state = createConvoy(8);
+    const escort = state.convoy.find((entry) => entry.kind === "air");
+    expect(escort).toBeDefined();
+
+    let flown: ConvoyState = state;
+    for (let tick = 0; tick < 20; tick += 1) {
+      flown = advanceConvoy(
+        flown,
+        { ...NO_INTENT, seat: escort!.id, throttle: 1, climb: 1 },
+        0.1,
+        convoyRng(8),
+      );
+    }
+    const seated = flown.convoy.find((entry) => entry.id === escort!.id);
+
+    expect(flown.seat).toBe(escort!.id);
+    expect(seated?.altitude).toBeGreaterThan(escort!.altitude);
+    expect(seated?.altitudeM).toBeGreaterThan(escort!.altitudeM);
+    expect(seated?.x).toBeGreaterThan(escort!.x);
+  });
+
+  it("keeps the convoy's win about the lead APC, not the flown seat", () => {
+    const state = createConvoy(8);
+    const escort = state.convoy.find((entry) => entry.kind === "air")!;
+    const lead = state.convoy.find((entry) => entry.kind === "vehicle")!;
+    const flown: ConvoyState = {
+      ...state,
+      seat: escort.id,
+      convoy: state.convoy.map((entry) =>
+        entry.id === lead.id ? { ...entry, x: ROAD_M + 5 } : entry,
+      ),
+    };
+
+    expect(advanceConvoy(flown, NO_INTENT, 0.1, convoyRng(8)).winner).toBe("blue");
   });
 });
