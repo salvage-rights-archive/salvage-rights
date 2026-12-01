@@ -20,9 +20,19 @@ import {
   type GalaxySystem,
   type Polity,
 } from "../data/galaxy";
-import { DEEP_FIELD } from "../data/deepfield";
+import { DEEP_FIELD, DEEP_LABELS } from "../data/deepfield";
 import { REAL_STARS, starById, type RealStar } from "../data/stars";
-import { MAP_PLATE, MAP_RINGS, galacticPosition, mapPoint, radialPixels } from "../rules/astro";
+import {
+  MAP_PLATE,
+  MAP_RINGS,
+  formatDeclination,
+  formatRightAscension,
+  galacticCoordinates,
+  galacticPosition,
+  mapPoint,
+  radialPixels,
+} from "../rules/astro";
+import { buildFieldIndex, nearestFieldStar } from "./fieldIndex";
 import { IDENTITY_VIEW, panBy, toDrawn, zoomAt, type View } from "./gmap";
 import { atlasHref, atlasSystemHref } from "./routes";
 
@@ -65,8 +75,12 @@ const DEEP_COUNT = Math.floor(DEEP_FIELD.length / 4);
 
 // 7,500 dots is far too many DOM nodes, so they are pre-projected into three stroked paths, one per brightness band.
 // A zero-length horizontal line with a round cap is the cheapest dot SVG has, and it scales with the plate transform.
-const DEEP_PATHS = ((): Readonly<Record<"bright" | "mid" | "faint", string>> => {
+const DEEP_PLOT = ((): {
+  readonly paths: Readonly<Record<"bright" | "mid" | "faint", string>>;
+  readonly points: readonly { readonly x: number; readonly y: number }[];
+} => {
   const buckets: Record<"bright" | "mid" | "faint", string[]> = { bright: [], mid: [], faint: [] };
+  const points: { x: number; y: number }[] = [];
   for (let index = 0; index < DEEP_FIELD.length; index += 4) {
     const ra = DEEP_FIELD[index];
     const dec = DEEP_FIELD[index + 1];
@@ -76,13 +90,16 @@ const DEEP_PATHS = ((): Readonly<Record<"bright" | "mid" | "faint", string>> => 
     const point = mapPoint({ ra, dec, distanceLy });
     const band = magnitude <= 4 ? "bright" : magnitude <= 6 ? "mid" : "faint";
     buckets[band].push(`M${point.x.toFixed(1)} ${point.y.toFixed(1)}h.01`);
+    points.push({ x: point.x, y: point.y });
   }
   return {
-    bright: buckets.bright.join(""),
-    mid: buckets.mid.join(""),
-    faint: buckets.faint.join(""),
+    paths: { bright: buckets.bright.join(""), mid: buckets.mid.join(""), faint: buckets.faint.join("") },
+    points,
   };
 })();
+
+// Built once: the deep field has no DOM nodes, so a click is resolved against this grid instead.
+const DEEP_INDEX = buildFieldIndex(DEEP_PLOT.points);
 
 const starColour = (spectral: string): string => {
   const letter = (spectral.startsWith("d") ? spectral.slice(1) : spectral).charAt(0).toUpperCase();
@@ -115,6 +132,7 @@ export default function AtlasHomePage(): ReactNode {
   const [view, setView] = useState<View>(IDENTITY_VIEW);
   const [filter, setFilter] = useState<Polity | "all">("all");
   const [hovered, setHovered] = useState<string>();
+  const [picked, setPicked] = useState<number>();
   const [size, setSize] = useState({ w: 0, h: 0 });
 
   // System names are drawn as HTML over the plate rather than as SVG text: at 100% the whole 1040-unit plate is only
@@ -158,6 +176,29 @@ export default function AtlasHomePage(): ReactNode {
       return [{ id: entry.system.id, name, gate: entry.system.gate, x, y }];
     });
   }, [size, view]);
+
+  // The card a click on an uncharted star opens: catalogue facts only.
+  const pickedStar = useMemo(() => {
+    if (picked === undefined) return undefined;
+    const ra = DEEP_FIELD[picked * 4];
+    const dec = DEEP_FIELD[picked * 4 + 1];
+    const distanceLy = DEEP_FIELD[picked * 4 + 2];
+    const magnitude = DEEP_FIELD[picked * 4 + 3];
+    const point = DEEP_PLOT.points[picked];
+    if (
+      ra === undefined ||
+      dec === undefined ||
+      distanceLy === undefined ||
+      magnitude === undefined ||
+      point === undefined
+    ) {
+      return undefined;
+    }
+    const [designation = "", spectral = "", constellation = ""] = (DEEP_LABELS[picked] ?? "").split("|");
+    const { l, b } = galacticCoordinates({ ra, dec, distanceLy });
+    const height = galacticPosition({ ra, dec, distanceLy }).z;
+    return { point, ra, dec, distanceLy, magnitude, designation, spectral, constellation, l, b, height };
+  }, [picked]);
 
   const zoomBy = useCallback((factor: number) => {
     setView((current) =>
@@ -207,8 +248,20 @@ export default function AtlasHomePage(): ReactNode {
     drag.current = { x: event.clientX, y: event.clientY, captured: true };
   };
 
-  const endDrag = () => {
+  // A pointer that never became a drag is a click: resolve it against the deep field and show the star's catalogue
+  // entry. Nothing is charted out there, so the card offers the data and no invented worlds.
+  const endDrag = (event: ReactPointerEvent<SVGSVGElement>) => {
+    const from = drag.current;
     drag.current = null;
+    if (from === null || from.captured) return;
+    const rect = event.currentTarget.getBoundingClientRect();
+    const scale = rect.width / PLATE.width;
+    // A layout-less environment (tests, a hidden tab) has no scale to measure in, so there is nothing to pick.
+    if (!(scale > 0)) return;
+    const drawn = toDrawn({ x: event.clientX, y: event.clientY }, rect, PLATE);
+    const point = { x: (drawn.x - view.x) / view.k, y: (drawn.y - view.y) / view.k };
+    // An 8 px reach on screen, converted into plate units for the current zoom and element size.
+    setPicked(nearestFieldStar(DEEP_INDEX, point, 8 / (scale * view.k)));
   };
 
   const shown = INFODEX.filter(
@@ -304,9 +357,18 @@ export default function AtlasHomePage(): ReactNode {
               <path
                 key={band}
                 className={`tkf-field-star tkf-field-star--${band}`}
-                d={DEEP_PATHS[band]}
+                d={DEEP_PLOT.paths[band]}
               />
             ))}
+
+            {pickedStar !== undefined && (
+              <circle
+                className="tkf-field-pick"
+                cx={pickedStar.point.x}
+                cy={pickedStar.point.y}
+                r={9}
+              />
+            )}
 
             {FIELD.map((entry) => (
               <g key={entry.star.id} className="tkf-field-star">
@@ -396,8 +458,70 @@ export default function AtlasHomePage(): ReactNode {
 
         <p className="tkf-atlas__legend tkf-hint">
           <i className="tkf-atlas__label-gate" aria-hidden="true" /> dashed ring: a
-          system with a known jump gate
+          system with a known jump gate · every other dot is a catalogued star, and
+          clicking one names it
         </p>
+
+        {pickedStar !== undefined && (
+          <section className="tkf-atlas__pick" aria-live="polite">
+            <div className="tkf-atlas__pick-head">
+              <strong>
+                {pickedStar.designation === "" ? "Unnamed star" : pickedStar.designation}
+              </strong>
+              <span className="tkf-hint">
+                {pickedStar.distanceLy.toFixed(1)} ly from Sol
+              </span>
+              <button
+                type="button"
+                className="tkf-button tkf-button--quiet"
+                onClick={() => {
+                  setPicked(undefined);
+                }}
+              >
+                Clear
+              </button>
+            </div>
+            <p className="tkf-hint">
+              Uncharted sky: the catalogue entry and nothing more. No system, no
+              worlds, no claims — a blank on the map to fill later or leave alone.
+            </p>
+            <dl className="tkf-facts">
+              <div>
+                <dt>Right ascension</dt>
+                <dd>{formatRightAscension(pickedStar.ra)}</dd>
+              </div>
+              <div>
+                <dt>Declination</dt>
+                <dd>{formatDeclination(pickedStar.dec)}</dd>
+              </div>
+              <div>
+                <dt>Galactic l / b</dt>
+                <dd>
+                  {pickedStar.l.toFixed(1)}° / {pickedStar.b.toFixed(1)}°
+                </dd>
+              </div>
+              <div>
+                <dt>Height over the plane</dt>
+                <dd>
+                  {pickedStar.height >= 0 ? "+" : "−"}
+                  {Math.abs(pickedStar.height).toFixed(1)} ly
+                </dd>
+              </div>
+              <div>
+                <dt>Apparent magnitude</dt>
+                <dd>{pickedStar.magnitude.toFixed(2)}</dd>
+              </div>
+              <div>
+                <dt>Spectral type</dt>
+                <dd>{pickedStar.spectral === "" ? "unclassified" : pickedStar.spectral}</dd>
+              </div>
+              <div>
+                <dt>Constellation</dt>
+                <dd>{pickedStar.constellation === "" ? "—" : pickedStar.constellation}</dd>
+              </div>
+            </dl>
+          </section>
+        )}
       </div>
 
       <section className="tkf-section" aria-labelledby="atlas-dex">
