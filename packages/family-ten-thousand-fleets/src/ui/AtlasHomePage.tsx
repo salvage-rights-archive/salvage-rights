@@ -17,6 +17,7 @@ import {
   LANES,
   POLITY_LABEL,
   RINGWORLDS,
+  distanceOf,
   type GalaxySystem,
   type Polity,
 } from "../data/galaxy";
@@ -49,6 +50,8 @@ const POLITIES: readonly Polity[] = [
 interface Plotted {
   readonly system: GalaxySystem;
   readonly star: RealStar;
+  /** The canon distance when the post gives one, else the catalogue's. */
+  readonly distanceLy: number;
   readonly x: number;
   readonly y: number;
   /** Distance from Sol in pixels on the logarithmic scale. */
@@ -60,8 +63,9 @@ const USED_STARS = new Set(GALAXY_SYSTEMS.map((system) => system.starId));
 const PLOTTED: readonly Plotted[] = GALAXY_SYSTEMS.flatMap((system) => {
   const star = starById(system.starId);
   if (star === undefined) return [];
-  const point = mapPoint(star);
-  return [{ system, star, x: point.x, y: point.y, radius: point.radius }];
+  const distanceLy = distanceOf(system.id, star.distanceLy);
+  const point = mapPoint({ ra: star.ra, dec: star.dec, distanceLy });
+  return [{ system, star, distanceLy, x: point.x, y: point.y, radius: point.radius }];
 });
 
 // Every other catalogued star, so the map is a star map and not a few dozen dots in the dark.
@@ -275,7 +279,7 @@ export default function AtlasHomePage(): ReactNode {
         The charted universe on a real star map: every system sits on the
         catalogue position of the star it orbits, projected top-down onto the
         galactic plane. Bearings are true and distance is logarithmic, so Ross
-        128 at 11 light years and Senja at 1,194 both fit; the rings mark 10,
+        128 at 11 light years and Senja at 1,196 both fit; the rings mark 10,
         30, 100, 300 and 1,000 light years. A star's height above the plane is
         in its card. Drag to move, scroll or use the buttons to zoom, and click
         a system to open its chart.
@@ -416,7 +420,7 @@ export default function AtlasHomePage(): ReactNode {
                   <circle className="tkf-star__gate" cx={entry.x} cy={entry.y} r={14} />
                 )}
                 <title>
-                  {`${entry.star.name} · ${String(entry.star.distanceLy)} ly`}
+                  {`${entry.star.name} · ${String(entry.distanceLy)} ly`}
                 </title>
               </g>
             ))}
@@ -451,7 +455,7 @@ export default function AtlasHomePage(): ReactNode {
           </button>
           <span className="tkf-hint">
             {Math.round(view.k * 100)}% ·             {String(PLOTTED.length)} systems among{" "}
-            {String(REAL_STARS.length + DEEP_COUNT)} catalogued stars · 11 ly to 1,194 ly
+            {String(REAL_STARS.length + DEEP_COUNT)} catalogued stars · 11 ly to 1,196 ly
             · log radial scale
           </span>
         </div>
@@ -562,7 +566,7 @@ export default function AtlasHomePage(): ReactNode {
                 <p className="tkf-hint">
                   {star === undefined
                     ? "star uncharted"
-                    : `${star.name} · ${String(star.distanceLy)} ly · ${star.spectral}`}{" "}
+                    : `${star.name} · ${String(distanceOf(system.id, star.distanceLy))} ly · ${star.spectral}`}{" "}
                   {Math.abs(height) < 1
                     ? "· on the plane"
                     : `· ${Math.abs(height).toFixed(1)} ly ${height > 0 ? "above" : "below"} the plane`}{" "}

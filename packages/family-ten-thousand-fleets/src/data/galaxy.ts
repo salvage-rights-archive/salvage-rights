@@ -940,11 +940,11 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
     id: "senja",
     name: "Senja",
     starId: "kepler-442",
-    polity: "pirate",
+    polity: "imperium",
     gate: false,
     chapter: "87, 135",
     blurb:
-      "The pirate ground Marlowe cleared before the story opens: a Kuiper belt of icy rocks and cold hides.",
+      "The pirate ground Marlowe cleared before the story opens, 1,196 ly out: Senja I is Indonesian-settled now, and the cold beyond it still hides things.",
     bodies: [
       {
         id: "senja-i",
@@ -957,7 +957,7 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
         atmosphere: "breathable",
         population: 60000000,
         blurb:
-          "Senja itself: a frontier world 1,194 ly out, Indonesian-settled, and the far edge of the chart.",
+          "Senja itself: a frontier world 1,196 ly out, Indonesian-settled, and the far edge of the chart.",
         sites: [
           site(
             "marlowe-camp",
@@ -1067,7 +1067,7 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
     polity: "imperium",
     gate: false,
     blurb:
-      "101 light years out: two worlds around a red dwarf, held by the Alu'kan.",
+      "101.4 light years out: two worlds around a red dwarf, held by the Alu'kan.",
     bodies: [
       {
         id: "alu-iii",
@@ -1175,7 +1175,7 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
     starId: "kepler-1229",
     polity: "imperium",
     gate: false,
-    blurb: "866 light years out: one world around a red dwarf, and the furthest name the list puts on a red star.",
+    blurb: "875 light years out: one world around a red dwarf, and the furthest name the list puts on a red star.",
     bodies: [
       {
         id: "gaia-i",
@@ -1223,7 +1223,7 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
     polity: "imperium",
     gate: false,
     blurb:
-      "216.9 ly out: a red dwarf with a fourth world, named in David's system list. The system's own name has not been given yet, so the chart carries the star's designation.",
+      "217 ly out: a red dwarf with a fourth world, named in David's system list. The system's own name has not been given yet, so the chart carries the star's designation.",
     bodies: [
       {
         id: "k2-72-iv",
@@ -1299,6 +1299,42 @@ export const LANES: readonly Lane[] = [
   { from: "luyten", to: "proxima-centauri", kind: "trade" },
   { from: "k2-72", to: "tau-ceti", kind: "military" },
 ];
+
+/**
+ * The canon distances, in light years, from David's system post. Where the Imperium's figure and the catalogue
+ * parallax disagree, canon wins: the plate, the infodex and the system chart all use these numbers. Systems with no
+ * figure in the post (Terra, Shaii'veth) fall back to the star's measured distance.
+ */
+export const CANON_DISTANCE_LY: Readonly<Record<string, number>> = {
+  "proxima-centauri": 4.25,
+  "proxima-virginis": 11,
+  "tau-ceti": 11.9,
+  karelia: 12,
+  luyten: 12.35,
+  teegarden: 12.5,
+  morena: 15.8,
+  hadiqa: 23,
+  "wolf-1069": 31.2,
+  bian: 39.7,
+  mikaboshi: 40.66,
+  "ha-veth": 49,
+  alu: 101.4,
+  dusk: 105,
+  "toi-715": 140,
+  aristan: 143,
+  "k2-72": 217,
+  carmine: 303,
+  hyperborea: 579,
+  vidako: 720,
+  ranarsalr: 822,
+  gaia: 875,
+  zurah: 982,
+  senja: 1196,
+};
+
+/** The distance the atlas uses: the canon figure when the post gives one, the catalogue's otherwise. */
+export const distanceOf = (systemId: string, catalogueLy: number): number =>
+  CANON_DISTANCE_LY[systemId] ?? catalogueLy;
 
 const SYSTEMS_BY_ID: ReadonlyMap<string, GalaxySystem> = new Map(
   GALAXY_SYSTEMS.map((system) => [system.id, system]),

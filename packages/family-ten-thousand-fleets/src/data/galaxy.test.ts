@@ -2,14 +2,41 @@ import { describe, expect, it } from "vitest";
 import { starById } from "./stars";
 import {
   ALL_BODIES,
+  CANON_DISTANCE_LY,
   GALAXY_SYSTEMS,
   INFODEX,
   LANES,
   POLITY_LABEL,
   bodyByKey,
   bodiesOf,
+  distanceOf,
   systemById,
 } from "./galaxy";
+import { MAP_PLATE, radialPixels } from "../rules/astro";
+
+describe("the canon distances", () => {
+  it("lets the post win over the catalogue's parallax", () => {
+    // Kepler-296's Gaia parallax gives 545 ly; the post says 720, and the post is canon.
+    expect(distanceOf("vidako", 544.68)).toBe(720);
+    expect(distanceOf("senja", 1193.55)).toBe(1196);
+    // Systems the post gives no figure for keep the measured distance.
+    expect(distanceOf("terra", 0)).toBe(0);
+    expect(distanceOf("shaii-veth", 20.27)).toBe(20.27);
+  });
+
+  it("names only real systems and keeps every one of them on the plate", () => {
+    for (const id of Object.keys(CANON_DISTANCE_LY)) {
+      expect(systemById(id), id).toBeDefined();
+    }
+    for (const system of GALAXY_SYSTEMS) {
+      const star = starById(system.starId);
+      if (star === undefined) continue;
+      const ly = distanceOf(system.id, star.distanceLy);
+      expect(ly, system.id).toBeGreaterThanOrEqual(0);
+      expect(radialPixels(ly), system.id).toBeLessThanOrEqual(MAP_PLATE.size / 2);
+    }
+  });
+});
 
 describe("the atlas data", () => {
   it("gives every system and body a unique id", () => {
