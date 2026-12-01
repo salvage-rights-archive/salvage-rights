@@ -6,7 +6,9 @@
   "main": "src/index.ts",
   "license": "UNLICENSED",
   "dependencies": {
-    "@salvage-rights/shared": "*"
+    "@react-three/fiber": "^9.8.2",
+    "@salvage-rights/shared": "*",
+    "three": "^0.187.0"
   },
   "salvageRights": {
     "familyId": "ten-thousand-fleets",

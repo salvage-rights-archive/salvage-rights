@@ -546,6 +546,106 @@
   pointer-events: none;
 }
 
+// The Contact spike: a canvas with a HUD layer over it. The overlay is pointer-transparent except for the blocks and
+// the buttons, so a drag on the yard reaches the touch handler underneath.
+.tkf-contact {
+  position: relative;
+  margin: 1rem 0;
+  border: 1px solid var(--tkf-line);
+  background: #0b1110;
+  aspect-ratio: 16 / 9;
+  min-height: 22rem;
+  touch-action: none;
+  overflow: hidden;
+
+  &__stage {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  &__touch {
+    position: absolute;
+    inset: 0;
+    touch-action: none;
+  }
+
+  &__reticle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 18px;
+    height: 18px;
+    margin: -9px 0 0 -9px;
+    border: 2px solid rgba(232, 241, 234, 0.85);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  &__hud {
+    position: absolute;
+    inset: 0 0 auto 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-between;
+    padding: 0.75rem;
+    pointer-events: none;
+    color: #e8f1ea;
+  }
+
+  &__block {
+    background: rgba(8, 16, 14, 0.74);
+    border: 1px solid rgba(160, 200, 180, 0.25);
+    padding: 0.5rem 0.75rem;
+    max-width: 22rem;
+    pointer-events: auto;
+
+    h2 {
+      margin: 0 0 0.25rem;
+      font-size: 1rem;
+    }
+
+    p {
+      margin: 0.15rem 0;
+      font-size: 0.85rem;
+    }
+  }
+
+  &__arcs {
+    list-style: none;
+    margin: 0.25rem 0 0;
+    padding: 0;
+    font-size: 0.85rem;
+  }
+
+  &__foot {
+    position: absolute;
+    inset: auto 0 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem;
+    background: linear-gradient(to top, rgba(8, 16, 14, 0.92), rgba(8, 16, 14, 0));
+    color: #e8f1ea;
+    font-size: 0.9rem;
+
+    p {
+      margin: 0;
+      max-width: 34rem;
+    }
+  }
+
+  &__buttons {
+    display: flex;
+    gap: 0.5rem;
+  }
+}
+
 // Phones: the board has to fit the screen rather than scroll inside it, and every control needs to be under a
 // thumb. The starters are played on a phone as often as at a desk.
 @media (max-width: 640px) {
@@ -569,6 +669,15 @@
 
   .tkf-turn__number {
     font-size: 1.75rem;
+  }
+
+  .tkf-contact {
+    aspect-ratio: 3 / 4;
+    min-height: 26rem;
+
+    &__block {
+      max-width: none;
+    }
   }
 }
 
