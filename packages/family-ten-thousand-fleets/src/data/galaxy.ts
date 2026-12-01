@@ -5,7 +5,8 @@
 //
 // The `strategic` block is the hook for the naval layer: a supply figure, whether a yard can repair a hull, and the
 // lane's kind. Nothing in the tactical game reads it yet, so it can be tuned without touching a rule.
-import type { StarClassId } from "./terrain";
+// Systems sit on real stars: `starId` points into the catalogue in ./stars, and the map projects that star's J2000
+// position into the galactic plane. Which real star a fictional world orbits is our reading, not the serial's.
 
 export type Polity = "imperium" | "singularity" | "naxir" | "pirate" | "contested";
 
@@ -71,10 +72,9 @@ export interface CelestialBody {
 export interface GalaxySystem {
   readonly id: string;
   readonly name: string;
-  readonly x: number;
-  readonly y: number;
+  /** The real star the system orbits; see `data/stars.ts`. */
+  readonly starId: string;
   readonly polity: Polity;
-  readonly starClass: StarClassId;
   readonly gate: boolean;
   readonly blurb: string;
   readonly chapter?: string;
@@ -86,9 +86,6 @@ export interface Lane {
   readonly to: string;
   readonly kind: "gate" | "trade" | "military";
 }
-
-/** The plate the map is drawn on. The viewBox is this rectangle; zoom and pan move inside it. */
-export const GALAXY_PLATE = { width: 1000, height: 640 } as const;
 
 const site = (
   id: string,
@@ -112,18 +109,16 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
   {
     id: "terra",
     name: "Terra",
-    x: 500,
-    y: 320,
+    starId: "sol",
     polity: "imperium",
-    starClass: "g",
     gate: true,
     chapter: "18, 25, 64, 140",
     blurb:
       "The imperial core and the seat of the Imperium Stellarum. Auctoritas Station hangs above it, the Senate sits under it, and the naval yard is the largest the story names.",
     bodies: [
       {
-        id: "terra",
-        name: "Terra",
+        id: "earth",
+        name: "Earth",
         kind: "planet",
         orbit: 0.42,
         radiusKm: 6371,
@@ -177,23 +172,50 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
         sites: [],
         proposal: true,
       },
+      {
+        id: "mars",
+        name: "Mars",
+        kind: "planet",
+        orbit: 0.56,
+        radiusKm: 3389,
+        gravityG: 0.38,
+        dayHours: 25,
+        atmosphere: "thin",
+        population: 40000000,
+        blurb:
+          "The old colony, terraformed in patches and still the Imperium's proving ground for hulls and habs.",
+        sites: [],
+        strategic: { supply: 4, yard: true, note: "Inner-system yard and depots." },
+      },
+      {
+        id: "europa",
+        name: "Europa",
+        kind: "moon",
+        orbit: 0.62,
+        radiusKm: 1561,
+        gravityG: 0.13,
+        dayHours: 85,
+        atmosphere: "none",
+        blurb:
+          "Jupiter's ice moon and a deep-range research station under kilometres of ice; the chart flattens the Jupiter orbit into the system.",
+        sites: [],
+        proposal: true,
+      },
     ],
   },
   {
     id: "vidako",
     name: "Vidako",
-    x: 545,
-    y: 398,
+    starId: "kepler-296",
     polity: "imperium",
-    starClass: "k",
     gate: true,
     chapter: "2, 4, 7, 53, 95, 135",
     blurb:
       "The academy world and the book's main stage. Two substantial cities, an orbital elevator, a fleet station, and enough cadets to field almost a hundred and fifty 'Mechs.",
     bodies: [
       {
-        id: "vidako",
-        name: "Vidako",
+        id: "vidako-iv",
+        name: "Vidako IV",
         kind: "planet",
         orbit: 0.4,
         radiusKm: 7100,
@@ -270,10 +292,8 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
   {
     id: "zurah",
     name: "Zurah",
-    x: 383,
-    y: 322,
+    starId: "kepler-62",
     polity: "imperium",
-    starClass: "k",
     gate: false,
     chapter: "1, 5, 10, 35, 87, 135",
     blurb:
@@ -352,18 +372,16 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
   {
     id: "mikaboshi",
     name: "Mikaboshi",
-    x: 612,
-    y: 344,
+    starId: "trappist-1",
     polity: "imperium",
-    starClass: "f",
     gate: false,
     chapter: "3, 28, 90, 114, 136",
     blurb:
       "Outworld of the Ashitomi-Solaris cadet branch: Nightside City, the kimono houses, and Kotetsu Sonics.",
     bodies: [
       {
-        id: "mikaboshi",
-        name: "Mikaboshi",
+        id: "trappist-1d",
+        name: "TRAPPIST-1 IV",
         kind: "planet",
         orbit: 0.38,
         radiusKm: 6900,
@@ -372,7 +390,7 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
         atmosphere: "breathable",
         population: 1500000000,
         blurb:
-          "A tidally locked world where the capital sits on the night side and the day side is a workshop.",
+          "Mikaboshi itself: tidally locked, the capital on the night side and the day side a workshop. Charted as TRAPPIST-1 IV.",
         sites: [
           site(
             "nightside",
@@ -395,23 +413,48 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
         ],
         strategic: { supply: 3, yard: true, note: "Kotetsu refit lines: sensors and electronics." },
       },
+      {
+        id: "trappist-1e",
+        name: "TRAPPIST-1 V",
+        kind: "planet",
+        orbit: 0.54,
+        radiusKm: 6400,
+        gravityG: 0.92,
+        dayHours: 17,
+        atmosphere: "breathable",
+        population: 200000000,
+        blurb:
+          "The cadet branch's second holding: cold, damp, and settled around its narrow band of daylight.",
+        sites: [],
+      },
+      {
+        id: "trappist-1f",
+        name: "TRAPPIST-1 VI",
+        kind: "planet",
+        orbit: 0.68,
+        radiusKm: 6100,
+        gravityG: 0.86,
+        dayHours: 21,
+        atmosphere: "thin",
+        blurb:
+          "The outer of the three settled TRAPPIST worlds; a mining and relay station rather than a home.",
+        sites: [],
+      },
     ],
   },
   {
     id: "karelia",
     name: "Karelia",
-    x: 604,
-    y: 208,
+    starId: "gj-1061",
     polity: "imperium",
-    starClass: "m",
     gate: false,
     chapter: "106, 133, 134, 136",
     blurb:
       "The Fjellner duchy: snowbound, poor, and on the Na'xir front by proxy — its duchess's brother is at the front.",
     bodies: [
       {
-        id: "karelia",
-        name: "Karelia",
+        id: "karelia-ii",
+        name: "Karelia II",
         kind: "planet",
         orbit: 0.3,
         radiusKm: 5900,
@@ -438,18 +481,16 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
   {
     id: "teegarden",
     name: "Teegarden's Star",
-    x: 431,
-    y: 384,
+    starId: "teegarden",
     polity: "imperium",
-    starClass: "m",
     gate: false,
     chapter: "50, 87, 133, 135, 140",
     blurb:
       "The Sabran duchy. Célestin is heir, and La Cité des Étoiles is named alongside it — city or school is still unresolved.",
     bodies: [
       {
-        id: "teegarden-b",
-        name: "Teegarden b",
+        id: "teegarden-i",
+        name: "Teegarden I",
         kind: "planet",
         orbit: 0.34,
         radiusKm: 6300,
@@ -481,23 +522,35 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
         ],
         strategic: { supply: 3, yard: false, note: "Old money, old yards: repairs escorts only." },
       },
+      {
+        id: "teegarden-ii",
+        name: "Teegarden II",
+        kind: "planet",
+        orbit: 0.62,
+        radiusKm: 5900,
+        gravityG: 0.82,
+        dayHours: 46,
+        atmosphere: "thin",
+        population: 12000000,
+        blurb:
+          "The duchy's second world: cold, thin-aired, and held by the Sabran guard rather than a fleet.",
+        sites: [],
+      },
     ],
   },
   {
     id: "proxima-centauri",
     name: "Proxima Centauri",
-    x: 331,
-    y: 268,
+    starId: "hyg-70666",
     polity: "imperium",
-    starClass: "m",
     gate: true,
     chapter: "4, 30, 38, 64, 136",
     blurb:
       "The Cardona duchy. Raul is heir, and Senator Amélie Lipień sits for the system — once Radecki's protégée, now his rival.",
     bodies: [
       {
-        id: "proxima-b",
-        name: "Proxima b",
+        id: "proxima-ii",
+        name: "Proxima Centauri II",
         kind: "planet",
         orbit: 0.28,
         radiusKm: 7100,
@@ -534,10 +587,8 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
   {
     id: "proxima-virginis",
     name: "Proxima Virginis",
-    x: 441,
-    y: 246,
+    starId: "hyg-57375",
     polity: "imperium",
-    starClass: "g",
     gate: false,
     chapter: "22, 86, 114, 133, 138",
     blurb:
@@ -572,18 +623,16 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
   {
     id: "morena",
     name: "Morena",
-    x: 558,
-    y: 272,
+    starId: "hyg-117960",
     polity: "imperium",
-    starClass: "f",
     gate: false,
     chapter: "3, 7, 54, 92",
     blurb:
       "Core world and one of the hardest targets after Terra, which is why the Na'xir have not tried it.",
     bodies: [
       {
-        id: "morena",
-        name: "Morena",
+        id: "morena-i",
+        name: "Morena I",
         kind: "planet",
         orbit: 0.58,
         radiusKm: 7800,
@@ -605,19 +654,30 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
         ],
         strategic: { supply: 5, yard: true, note: "Fortified: capital repair and heavy supply." },
       },
+      {
+        id: "morena-ii",
+        name: "Morena II",
+        kind: "planet",
+        orbit: 0.72,
+        radiusKm: 5600,
+        gravityG: 0.79,
+        dayHours: 58,
+        atmosphere: "thin",
+        blurb:
+          "The second world, a dry fortress moon of a planet that exists only to hold the approaches.",
+        sites: [],
+      },
     ],
   },
   {
     id: "tau-ceti",
     name: "Tau Ceti",
-    x: 702,
-    y: 432,
+    starId: "hyg-8087",
     polity: "contested",
-    starClass: "g",
     gate: true,
     chapter: "50, 54, 57, 91, 140",
     blurb:
-      "Imperial world attacked by the Na'xir. Van Itter holds it; Carel Van Itter is heir and tries to provoke Arc at court.",
+      "Imperial world attacked by the Na'xir. Van Itter holds it; Carel Van Itter is heir and tries to provoke Arc at court, and Tess Van Itter flies for the house.",
     bodies: [
       {
         id: "tau-ceti-iv",
@@ -669,28 +729,27 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
   {
     id: "ha-veth",
     name: "Ha'veth",
-    x: 762,
-    y: 302,
+    starId: "lhs-1140",
     polity: "contested",
-    starClass: "m",
     gate: false,
     chapter: "45, 54, 57, 65",
     blurb:
       "A front-line system: Admiral Wai's carrier group went here, and the name is used as a battle rather than a place.",
     bodies: [
       {
-        id: "ha-veth-giant",
-        name: "Ha'veth Giant",
-        kind: "gas-giant",
-        orbit: 0.6,
-        radiusKm: 48000,
-        gravityG: 2.4,
-        dayHours: 14,
-        atmosphere: "corrosive",
+        id: "lhs-1140-b",
+        name: "LHS 1140 b",
+        kind: "planet",
+        orbit: 0.3,
+        radiusKm: 9200,
+        gravityG: 1.4,
+        dayHours: 25,
+        atmosphere: "breathable",
+        population: 300000000,
         blurb:
-          "A gas giant with a ring system; fleets refuel from its upper atmosphere and hide in the rings.",
+          "Ha'veth itself: a temperate ocean world around a red dwarf, the LeShaii's foothold in this reach and the reason the Na'xir came.",
         sites: [],
-        strategic: { supply: 4, yard: false, note: "Fuel skimming; no repair, but a fleet can refill." },
+        strategic: { supply: 4, yard: false, note: "Ocean world: food and water, no yard, and a long way from relief." },
       },
       {
         id: "ha-veth-station",
@@ -711,10 +770,8 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
   {
     id: "shaii-veth",
     name: "Shaii'veth",
-    x: 846,
-    y: 226,
+    starId: "hyg-74766",
     polity: "naxir",
-    starClass: "m",
     gate: true,
     chapter: "54, 139",
     blurb:
@@ -762,24 +819,25 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
   {
     id: "bian",
     name: "Bian",
-    x: 722,
-    y: 520,
+    starId: "gliese-12",
     polity: "imperium",
-    starClass: "a",
     gate: false,
     chapter: "14, 18, 45, 58",
     blurb:
       "A battle rather than a settled world: Void Skimmer lost his flagship and most of a carrier group here.",
     bodies: [
       {
-        id: "bian-field",
-        name: "The Bian Wreckfield",
-        kind: "belt",
-        orbit: 0.66,
-        radiusKm: 0,
-        atmosphere: "none",
+        id: "bian-b",
+        name: "Bian B",
+        kind: "planet",
+        orbit: 0.3,
+        radiusKm: 6900,
+        gravityG: 0.93,
+        dayHours: 32,
+        atmosphere: "breathable",
+        population: 90000000,
         blurb:
-          "The wreck belt left by the battle: hull sections, a lost flagship, and salvage nobody has finished claiming.",
+          "Bian itself: the world the battle is named for, 39.7 ly out around Gliese 12, and still holding the salvage claims.",
         sites: [
           site(
             "flagship-wreck",
@@ -796,28 +854,27 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
     ],
   },
   {
-    id: "shamballa",
-    name: "Shamballa",
-    x: 252,
-    y: 428,
+    id: "carmine",
+    name: "Carmine",
+    starId: "kepler-1649",
     polity: "singularity",
-    starClass: "m",
     gate: true,
     chapter: "19, 42, 59",
     blurb:
-      "Asteroid 2679 WLX, the Singularity's seat: the megacorps' compound, its own docking bays, and the phrase 'the very heart of our power'.",
+      "The Singularity's seat, 303 ly from Sol around Kepler-1649: the megacorps' compound on Carmine II, the docks on its moonlet, and the phrase 'the very heart of our power'.",
     bodies: [
       {
-        id: "shamballa-rock",
-        name: "2679 WLX",
-        kind: "asteroid",
+        id: "carmine-ii",
+        name: "Carmine II",
+        kind: "planet",
         orbit: 0.3,
-        radiusKm: 46,
-        gravityG: 0.01,
-        atmosphere: "none",
+        radiusKm: 7400,
+        gravityG: 1.0,
+        dayHours: 26,
+        atmosphere: "breathable",
         population: 260000,
         blurb:
-          "A mined-out asteroid turned corporate fortress: the compound, the docks, and the control-ship programme.",
+          "The world the Singularity chose: 303 ly from Sol, its capital a corporate compound, its moonlet 2679 WLX turned into docks.",
         sites: [
           site(
             "shamballa-compound",
@@ -845,24 +902,25 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
   {
     id: "ranarsalr",
     name: "Ranarsalr",
-    x: 186,
-    y: 352,
+    starId: "kepler-1652",
     polity: "pirate",
-    starClass: "k",
     gate: false,
     chapter: "59",
     blurb:
       "An asteroid belt and Rydin's base, its veins running dry — which is why the crew is for hire.",
     bodies: [
       {
-        id: "ranarsalr-belt",
-        name: "Ranarsalr Belt",
-        kind: "belt",
-        orbit: 0.54,
-        radiusKm: 0,
-        atmosphere: "none",
+        id: "ranarsalr-i",
+        name: "Ranarsalr I",
+        kind: "planet",
+        orbit: 0.3,
+        radiusKm: 6200,
+        gravityG: 0.85,
+        dayHours: 24,
+        atmosphere: "thin",
+        population: 4000000,
         blurb:
-          "A worked-out belt with a hidden base in it; the Trjegul runs from here.",
+          "Ranarsalr I: 822 ly out and held by RHI, which is to say held loosely and for a price.",
         sites: [
           site(
             "rydin-base",
@@ -880,25 +938,26 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
   },
   {
     id: "senja",
-    name: "Senja's Kuiper Belt",
-    x: 142,
-    y: 512,
+    name: "Senja",
+    starId: "kepler-442",
     polity: "pirate",
-    starClass: "m",
     gate: false,
     chapter: "87, 135",
     blurb:
       "The pirate ground Marlowe cleared before the story opens: a Kuiper belt of icy rocks and cold hides.",
     bodies: [
       {
-        id: "senja-belt",
-        name: "Senja's Belt",
-        kind: "belt",
-        orbit: 0.8,
-        radiusKm: 0,
-        atmosphere: "none",
+        id: "senja-i",
+        name: "Senja I",
+        kind: "planet",
+        orbit: 0.3,
+        radiusKm: 6400,
+        gravityG: 0.9,
+        dayHours: 28,
+        atmosphere: "breathable",
+        population: 60000000,
         blurb:
-          "Icy bodies and a dozen unlit anchorages. The band that broke here still runs the outer rocks.",
+          "Senja itself: a frontier world 1,194 ly out, Indonesian-settled, and the far edge of the chart.",
         sites: [
           site(
             "marlowe-camp",
@@ -914,6 +973,300 @@ export const GALAXY_SYSTEMS: readonly GalaxySystem[] = [
       },
     ],
   },
+  {
+    id: "luyten",
+    name: "Luyten's Star",
+    starId: "hyg-36107",
+    polity: "imperium",
+    gate: false,
+    blurb:
+      "A red dwarf 12.35 ly out with two settled worlds, Luyten I and II. Named in David's system list; the story has not yet taken the reader there.",
+    bodies: [
+      {
+        id: "luyten-i",
+        name: "Luyten I",
+        kind: "planet",
+        orbit: 0.34,
+        radiusKm: 6100,
+        gravityG: 0.88,
+        dayHours: 30,
+        atmosphere: "breathable",
+        population: 450000000,
+        blurb: "The inner world and the settled one: a red-dwarf planet with a narrow temperate band.",
+        sites: [],
+        strategic: { supply: 3, yard: false, note: "Settled world; stores but no yard." },
+      },
+      {
+        id: "luyten-ii",
+        name: "Luyten II",
+        kind: "planet",
+        orbit: 0.6,
+        radiusKm: 5400,
+        gravityG: 0.71,
+        dayHours: 44,
+        atmosphere: "thin",
+        blurb: "The outer world: cold, thin-aired, and little more than a claim on the chart.",
+        sites: [],
+      },
+    ],
+  },
+  {
+    id: "hadiqa",
+    name: "Hadiqa",
+    starId: "gliese-667",
+    polity: "imperium",
+    gate: false,
+    blurb:
+      "23 light years out, in the triple system of Gliese 667: Hadiqa II circles the M dwarf while its two companions burn as a distant double star.",
+    bodies: [
+      {
+        id: "hadiqa-ii",
+        name: "Hadiqa II",
+        kind: "planet",
+        orbit: 0.3,
+        radiusKm: 7100,
+        gravityG: 0.97,
+        dayHours: 30,
+        atmosphere: "breathable",
+        population: 320000000,
+        blurb: "The named world of a triple system; its sky carries two suns besides its own.",
+        sites: [],
+      },
+    ],
+  },
+  {
+    id: "wolf-1069",
+    name: "Wolf 1069",
+    starId: "wolf-1069",
+    polity: "imperium",
+    gate: false,
+    blurb:
+      "31 light years out, a red dwarf with one charted world. Amarok City is its capital and the only name the list gives it.",
+    bodies: [
+      {
+        id: "wolf-i",
+        name: "Wolf I",
+        kind: "planet",
+        orbit: 0.3,
+        radiusKm: 6800,
+        gravityG: 0.9,
+        dayHours: 34,
+        atmosphere: "breathable",
+        population: 140000000,
+        blurb: "The single charted world, capital Amarok City.",
+        sites: [
+          site("amarok-city", "Amarok City", "capital", 34, 12, "The system capital, and the only settlement the list names."),
+        ],
+      },
+    ],
+  },
+  {
+    id: "alu",
+    name: "Alu",
+    starId: "toi-700",
+    polity: "imperium",
+    gate: false,
+    blurb:
+      "101 light years out: two worlds around a red dwarf, held by the Alu'kan.",
+    bodies: [
+      {
+        id: "alu-iii",
+        name: "Alu III",
+        kind: "planet",
+        orbit: 0.3,
+        radiusKm: 7000,
+        gravityG: 0.95,
+        dayHours: 27,
+        atmosphere: "breathable",
+        population: 80000000,
+        blurb: "The nearer of the two charted worlds.",
+        sites: [],
+      },
+      {
+        id: "alu-iv",
+        name: "Alu IV",
+        kind: "planet",
+        orbit: 0.5,
+        radiusKm: 6600,
+        gravityG: 0.88,
+        dayHours: 31,
+        atmosphere: "thin",
+        population: 12000000,
+        blurb: "The outer of the two charted worlds, thinner air and thinner claims.",
+        sites: [],
+      },
+    ],
+  },
+  {
+    id: "dusk",
+    name: "Dusk",
+    starId: "lp-890-9",
+    polity: "imperium",
+    gate: false,
+    blurb:
+      "105 light years out around a faint red dwarf, named for the light rather than the hour.",
+    bodies: [
+      {
+        id: "dusk-ii",
+        name: "Dusk II",
+        kind: "planet",
+        orbit: 0.3,
+        radiusKm: 6900,
+        gravityG: 0.91,
+        dayHours: 40,
+        atmosphere: "breathable",
+        population: 46000000,
+        blurb: "The single charted world of the system.",
+        sites: [],
+      },
+    ],
+  },
+  {
+    id: "toi-715",
+    name: "TOI-715",
+    starId: "toi-715",
+    polity: "imperium",
+    gate: false,
+    blurb:
+      "140 light years out, a red dwarf with one charted world, held by Yoruba dukes. The system's own name has not been given, so the chart carries the star's designation.",
+    bodies: [
+      {
+        id: "toi-715-i",
+        name: "TOI-715 I",
+        kind: "planet",
+        orbit: 0.3,
+        radiusKm: 7300,
+        gravityG: 1.0,
+        dayHours: 29,
+        atmosphere: "breathable",
+        population: 90000000,
+        blurb: "The named world, under Yoruba dukes.",
+        sites: [],
+      },
+    ],
+  },
+  {
+    id: "aristan",
+    name: "Aristan",
+    starId: "k2-3",
+    polity: "imperium",
+    gate: false,
+    blurb:
+      "143 light years out around K2-3: one world, Aristan III, held by the Kazak.",
+    bodies: [
+      {
+        id: "aristan-iii",
+        name: "Aristan III",
+        kind: "planet",
+        orbit: 0.3,
+        radiusKm: 7100,
+        gravityG: 0.99,
+        dayHours: 25,
+        atmosphere: "breathable",
+        population: 70000000,
+        blurb: "The named world of a red-dwarf system, Kazak-held.",
+        sites: [],
+      },
+    ],
+  },
+  {
+    id: "gaia",
+    name: "Gaia",
+    starId: "kepler-1229",
+    polity: "imperium",
+    gate: false,
+    blurb: "866 light years out: one world around a red dwarf, and the furthest name the list puts on a red star.",
+    bodies: [
+      {
+        id: "gaia-i",
+        name: "Gaia I",
+        kind: "planet",
+        orbit: 0.3,
+        radiusKm: 6800,
+        gravityG: 0.9,
+        dayHours: 33,
+        atmosphere: "thin",
+        population: 9000000,
+        blurb: "The single charted world, at the far end of the gate chain.",
+        sites: [],
+      },
+    ],
+  },
+  {
+    id: "hyperborea",
+    name: "Hyperborea",
+    starId: "kepler-186",
+    polity: "imperium",
+    gate: false,
+    blurb:
+      "579 light years out, a red dwarf with five worlds, the fifth of which carries the name.",
+    bodies: [
+      {
+        id: "hyperborea-v",
+        name: "Hyperborea V",
+        kind: "planet",
+        orbit: 0.6,
+        radiusKm: 6400,
+        gravityG: 0.84,
+        dayHours: 38,
+        atmosphere: "thin",
+        population: 30000000,
+        blurb: "The outermost of the five worlds, and the one that bears the system's name.",
+        sites: [],
+      },
+    ],
+  },
+  {
+    id: "k2-72",
+    name: "K2-72",
+    starId: "k2-72",
+    polity: "imperium",
+    gate: false,
+    blurb:
+      "216.9 ly out: a red dwarf with a fourth world, named in David's system list. The system's own name has not been given yet, so the chart carries the star's designation.",
+    bodies: [
+      {
+        id: "k2-72-iv",
+        name: "K2-72 IV",
+        kind: "planet",
+        orbit: 0.5,
+        radiusKm: 7000,
+        gravityG: 0.9,
+        dayHours: 30,
+        atmosphere: "breathable",
+        blurb: "The named world; nothing else about it has been stated.",
+        sites: [],
+      },
+    ],
+  },
+];
+
+/**
+ * The three ringworlds the setting names. No star is given for any of them, so they are listed in the infodex rather than
+ * placed on the map: a megastructure needs a real host before it can be plotted honestly.
+ */
+export interface Ringworld {
+  readonly id: string;
+  readonly name: string;
+  readonly blurb: string;
+}
+
+export const RINGWORLDS: readonly Ringworld[] = [
+  {
+    id: "stellar-abyss",
+    name: "Stellar Abyss",
+    blurb: "A ringworld with artificial reefs at the Golden Banks, its inner face an ocean the size of a sky.",
+  },
+  {
+    id: "indigo-nebula",
+    name: "Indigo Nebula",
+    blurb: "A ringworld named for the light it sits in; no star, orbit or polity has been stated.",
+  },
+  {
+    id: "nova-expanse",
+    name: "Nova Expanse",
+    blurb: "A ringworld of the same class; no star, orbit or polity has been stated.",
+  },
 ];
 
 export const LANES: readonly Lane[] = [
@@ -926,15 +1279,25 @@ export const LANES: readonly Lane[] = [
   { from: "vidako", to: "zurah", kind: "trade" },
   { from: "vidako", to: "mikaboshi", kind: "trade" },
   { from: "zurah", to: "teegarden", kind: "trade" },
-  { from: "proxima-centauri", to: "shamballa", kind: "military" },
+  { from: "proxima-centauri", to: "carmine", kind: "military" },
   { from: "teegarden", to: "proxima-virginis", kind: "trade" },
   { from: "morena", to: "karelia", kind: "military" },
   { from: "karelia", to: "ha-veth", kind: "military" },
   { from: "tau-ceti", to: "ha-veth", kind: "military" },
   { from: "ha-veth", to: "shaii-veth", kind: "military" },
   { from: "tau-ceti", to: "bian", kind: "trade" },
-  { from: "shamballa", to: "ranarsalr", kind: "gate" },
+  { from: "carmine", to: "ranarsalr", kind: "gate" },
   { from: "ranarsalr", to: "senja", kind: "trade" },
+  { from: "ranarsalr", to: "hyperborea", kind: "trade" },
+  { from: "carmine", to: "gaia", kind: "gate" },
+  { from: "senja", to: "gaia", kind: "trade" },
+  { from: "vidako", to: "hyperborea", kind: "trade" },
+  { from: "terra", to: "wolf-1069", kind: "trade" },
+  { from: "terra", to: "hadiqa", kind: "trade" },
+  { from: "karelia", to: "teegarden", kind: "trade" },
+  { from: "proxima-virginis", to: "bian", kind: "trade" },
+  { from: "luyten", to: "proxima-centauri", kind: "trade" },
+  { from: "k2-72", to: "tau-ceti", kind: "military" },
 ];
 
 const SYSTEMS_BY_ID: ReadonlyMap<string, GalaxySystem> = new Map(

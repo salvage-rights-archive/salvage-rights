@@ -847,16 +847,36 @@
 // The Atlas: an SVG plate the reader pans and zooms, a system chart and a body chart. Everything is drawn with
 // strokes and text nodes, so it stays crisp at any zoom and prints without images.
 .tkf-atlas {
+  position: relative;
   margin: 1rem 0 1.5rem;
   border: 1px solid var(--tkf-line);
   background: #070c12;
+}
+
+// Names float above the plate in screen space, so they stay legible however far the map is zoomed out.
+.tkf-atlas__labels {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+
+  span {
+    position: absolute;
+    transform: translate(9px, -50%);
+    white-space: nowrap;
+    font-size: 0.72rem;
+    color: #f1efe6;
+    text-shadow:
+      0 0 3px #060a10,
+      0 0 6px #060a10;
+  }
 }
 
 .tkf-atlas__plate {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1000 / 640;
+  aspect-ratio: 1 / 1;
   touch-action: none;
   cursor: grab;
   user-select: none;
@@ -919,6 +939,20 @@
     --star: #94a79f;
   }
 
+  // A system past the rim: hollow, with a short tick toward where it really is.
+  &--edge {
+    .tkf-star__core {
+      fill: #060a10;
+      stroke: var(--star);
+      stroke-width: 2;
+      stroke-dasharray: 3 2;
+    }
+
+    .tkf-star__halo {
+      opacity: 0.06;
+    }
+  }
+
   &__core {
     fill: var(--star);
   }
@@ -935,18 +969,6 @@
     opacity: 0.55;
   }
 
-  text {
-    fill: var(--tkf-ink);
-    font-size: 13px;
-    paint-order: stroke;
-    stroke: #070c12;
-    stroke-width: 3;
-  }
-
-  &--hover text,
-  &:focus-visible text {
-    fill: #ffffff;
-  }
 
   &:focus-visible {
     outline: none;
@@ -1145,11 +1167,51 @@
   }
 }
 
+// The real-sky furniture: distance rings, the galactic axes, the scale bar and the background stars.
+.tkf-atlas__ring {
+  fill: none;
+  stroke: #1c2f3a;
+  stroke-width: 1;
+}
+
+.tkf-atlas__ring-label {
+  fill: #5d7b87;
+  font-size: 18px;
+}
+
+.tkf-atlas__axis {
+  stroke: #16242c;
+  stroke-width: 1;
+  stroke-dasharray: 2 8;
+}
+
+.tkf-atlas__axis-label {
+  fill: #6f8a95;
+  font-size: 18px;
+  letter-spacing: 0.02em;
+}
+
+.tkf-atlas__scale {
+  line {
+    stroke: #8fb0a1;
+    stroke-width: 2;
+  }
+
+  text {
+    fill: #8fb0a1;
+    font-size: 18px;
+  }
+}
+
+.tkf-field-star {
+  pointer-events: none;
+  opacity: 0.85;
+}
+
 @media (max-width: 640px) {
-  // A thumb on a phone needs the plate big enough to hit a system; the aspect ratio would make it a letterbox.
+  // A thumb on a phone needs the plate big enough to hit a system; the square plate fits the width already.
   .tkf-atlas__plate {
-    aspect-ratio: auto;
-    height: 22rem;
+    aspect-ratio: 1 / 1;
   }
 
   .tkf-dex {
