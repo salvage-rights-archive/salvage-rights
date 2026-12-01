@@ -10,7 +10,9 @@ import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router";
 import { IDBFactory } from "fake-indexeddb";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { advance, createMission, resultOf, seededRng } from "../contact/mission";
 import PlayPage from "./PlayPage";
+import { missionForContact } from "./contactIssue";
 import { openTkfStorage } from "./storage";
 
 beforeEach(() => {
@@ -134,5 +136,58 @@ describe("battle tracker", () => {
       "assault-shuttle": "blue",
       "fs3-kestrel": "red",
     });
+  });
+});
+
+describe("the first-person hand-off", () => {
+  it("issues a contact, refuses another fight's result, and applies its own", async () => {
+    const user = userEvent.setup();
+    render(
+      <MemoryRouter>
+        <PlayPage />
+      </MemoryRouter>,
+    );
+
+    await screen.findByRole("heading", { name: "Play" });
+    await user.click(
+      await screen.findByRole("button", { name: "Load starter battle" }),
+    );
+    await screen.findByText(/Academy Duel is set up/);
+
+    await user.click(screen.getByRole("button", { name: "Issue a contact here" }));
+    const storage = await openTkfStorage();
+    const issued = (await storage.getPlay())?.contact;
+    expect(issued).toBeDefined();
+
+    // Play the contact the way the yard page would: walk at the marker and fire, so the result carries spent rounds.
+    const received = missionForContact(issued!);
+    let yard = createMission(received.seed, received.setup);
+    const rng = seededRng(received.seed);
+    const weaponId = Object.keys(issued!.blue[0]!.counters.ammo)[0]!;
+    const roundsBefore = issued!.blue[0]!.counters.ammo[weaponId]!;
+    for (let tick = 0; tick < 400; tick += 1) {
+      yard = advance(yard, { moveX: 0, moveZ: -1, fire: true }, 0.1, rng);
+    }
+    const answer = resultOf(yard, {
+      battleId: issued!.battleId,
+      hex: issued!.contact.hex,
+    });
+    expect(answer.ammo.length).toBeGreaterThan(0);
+    const area = screen.getByLabelText("Contact result JSON");
+
+    fireEvent.change(area, {
+      target: { value: JSON.stringify({ ...answer, seed: answer.seed + 1 }) },
+    });
+    await user.click(screen.getByRole("button", { name: "Apply the result" }));
+    expect(await screen.findByText(/answers a different contact/)).toBeTruthy();
+    expect((await storage.getPlay())?.contact).toBeDefined();
+
+    fireEvent.change(area, { target: { value: JSON.stringify(answer) } });
+    await user.click(screen.getByRole("button", { name: "Apply the result" }));
+    expect(await screen.findByText(/the log has the after-action/)).toBeTruthy();
+    const after = await storage.getPlay();
+    expect(after?.contact).toBeUndefined();
+    expect(after?.units["t3-tyro"]?.counters.ammo[weaponId]).toBeLessThan(roundsBefore);
+    expect(after?.log?.[0]?.text).toMatch(/resolved in the first-person layer/);
   });
 });

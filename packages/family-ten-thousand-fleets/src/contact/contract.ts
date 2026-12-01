@@ -170,11 +170,12 @@ export const parseContactResult = (text: string): ContactResult | undefined => {
   }
 };
 
-/** A result belongs to the contact it answers only when both the battle and the seed match. */
+/** A result belongs to the contact it answers only when the battle, the hex and the seed all match. */
 export const contactMatches = (
   contact: Contact,
   result: ContactResult,
 ): boolean =>
   contact.battleId === result.battleId &&
+  contact.contact.hex === result.hex &&
   contact.seed === result.seed &&
   contact.version === result.version;
