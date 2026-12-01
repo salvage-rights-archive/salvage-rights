@@ -37,6 +37,11 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
   the class lists, powers and cybernetics are the table's reading until David confirms them.
 - **Roleplay** is a second game in the same family, under `/ten-thousand-fleets/rpg/`: a human baseline of 3 in six
   characteristics, racial modifiers, a character creator and a rules page. It is a subtile, not a second family.
+- **Atlas** is the third subtile, under `/ten-thousand-fleets/atlas/`: sixteen systems from the setting reference in
+  `src/data/galaxy.ts`, a pan/zoom SVG galaxy map with a polity-filtered infodex, a chart per system and an
+  equirectangular chart per body with its sites at latitude and longitude. Systems and bodies are focusable buttons,
+  not painted shapes. Each body carries a `strategic` block (supply 0–6, yard, note) and each lane a kind — the
+  contract the naval layer will read. Design: `docs/ten-thousand-fleets/17-atlas.md`.
 - The catalogue now covers infantry support, mortars and artillery (indirect fire, barrages, suppression in
   `src/rules/support.ts`), and the Singularity and pirates have threat profiles built from the story and workbook.
   `docs/ten-thousand-fleets/09-manufacturers.md` lists the houses and what each builds.

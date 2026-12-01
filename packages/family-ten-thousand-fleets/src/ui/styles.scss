@@ -843,3 +843,316 @@
     display: none;
   }
 }
+
+// The Atlas: an SVG plate the reader pans and zooms, a system chart and a body chart. Everything is drawn with
+// strokes and text nodes, so it stays crisp at any zoom and prints without images.
+.tkf-atlas {
+  margin: 1rem 0 1.5rem;
+  border: 1px solid var(--tkf-line);
+  background: #070c12;
+}
+
+.tkf-atlas__plate {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1000 / 640;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+
+  &:active {
+    cursor: grabbing;
+  }
+}
+
+.tkf-atlas__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  border-top: 1px solid var(--tkf-line);
+}
+
+.tkf-lane {
+  stroke: #2b4652;
+  stroke-width: 1.2;
+
+  &--trade {
+    stroke-dasharray: 6 5;
+  }
+
+  &--gate {
+    stroke: #5f8a7c;
+    stroke-width: 1.8;
+    stroke-dasharray: 1 5;
+  }
+
+  &--military {
+    stroke: #9a5148;
+    stroke-dasharray: 10 4 2 4;
+  }
+}
+
+.tkf-star {
+  --star: #9fb6c4;
+  cursor: pointer;
+
+  &--imperium {
+    --star: #8fc0e8;
+  }
+
+  &--contested {
+    --star: #e0a45c;
+  }
+
+  &--naxir {
+    --star: #cf6a58;
+  }
+
+  &--singularity {
+    --star: #cbb271;
+  }
+
+  &--pirate {
+    --star: #94a79f;
+  }
+
+  &__core {
+    fill: var(--star);
+  }
+
+  &__halo {
+    fill: var(--star);
+    opacity: 0.16;
+  }
+
+  &__gate {
+    fill: none;
+    stroke: var(--star);
+    stroke-width: 1;
+    opacity: 0.55;
+  }
+
+  text {
+    fill: var(--tkf-ink);
+    font-size: 13px;
+    paint-order: stroke;
+    stroke: #070c12;
+    stroke-width: 3;
+  }
+
+  &--hover text,
+  &:focus-visible text {
+    fill: #ffffff;
+  }
+
+  &:focus-visible {
+    outline: none;
+
+    .tkf-star__core {
+      stroke: #ffffff;
+      stroke-width: 2.5;
+    }
+  }
+}
+
+.tkf-system {
+  margin: 1rem 0;
+  border: 1px solid var(--tkf-line);
+  background: #070c12;
+}
+
+.tkf-system__chart {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tkf-system__star-label {
+  fill: var(--tkf-muted);
+  font-size: 12px;
+}
+
+.tkf-system__orbit {
+  fill: none;
+  stroke: #24404a;
+  stroke-width: 1;
+}
+
+.tkf-system__body {
+  cursor: pointer;
+
+  circle {
+    fill: #9fb6c4;
+    stroke: #0a141b;
+    stroke-width: 2;
+  }
+
+  text {
+    fill: var(--tkf-ink);
+    font-size: 12px;
+    paint-order: stroke;
+    stroke: #070c12;
+    stroke-width: 3;
+  }
+
+  &:hover circle {
+    fill: var(--tkf-accent);
+  }
+
+  &:focus-visible {
+    outline: none;
+
+    circle {
+      stroke: #ffffff;
+      stroke-width: 3;
+    }
+  }
+}
+
+.tkf-globe {
+  margin: 1rem 0;
+  border: 1px solid var(--tkf-line);
+  background: #0a141b;
+}
+
+.tkf-globe__chart {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tkf-globe__grid {
+  fill: none;
+  stroke: #1d3540;
+  stroke-width: 1;
+}
+
+.tkf-globe__axis {
+  fill: #6f8a95;
+  font-size: 11px;
+}
+
+.tkf-globe__site {
+  circle {
+    fill: var(--tkf-accent);
+    stroke: #0a141b;
+    stroke-width: 2;
+  }
+
+  text {
+    fill: var(--tkf-ink);
+    font-size: 12px;
+    paint-order: stroke;
+    stroke: #0a141b;
+    stroke-width: 3;
+  }
+}
+
+.tkf-globe__empty {
+  fill: var(--tkf-muted);
+  font-size: 13px;
+}
+
+.tkf-dex {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tkf-dex__entry {
+  padding: 0.75rem;
+  border: 1px solid var(--tkf-line);
+  background: var(--tkf-panel);
+
+  p {
+    margin: 0.35rem 0;
+  }
+}
+
+.tkf-dex__head {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.tkf-dex__bodies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.85rem;
+}
+
+.tkf-polity {
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--tkf-line);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+
+  &--imperium {
+    border-color: #4f8fca;
+    color: #8cc8f5;
+  }
+
+  &--contested {
+    border-color: #b8863f;
+    color: #e6bd7e;
+  }
+
+  &--naxir {
+    border-color: #b1584b;
+    color: #ef9b8e;
+  }
+
+  &--singularity {
+    border-color: #9c8b4d;
+    color: #ddcb8d;
+  }
+
+  &--pirate {
+    border-color: #5b6f68;
+    color: #b3c4bd;
+  }
+}
+
+.tkf-facts {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+
+  dt {
+    color: var(--tkf-muted);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  dd {
+    margin: 0.15rem 0 0;
+  }
+}
+
+@media (max-width: 640px) {
+  // A thumb on a phone needs the plate big enough to hit a system; the aspect ratio would make it a letterbox.
+  .tkf-atlas__plate {
+    aspect-ratio: auto;
+    height: 22rem;
+  }
+
+  .tkf-dex {
+    grid-template-columns: 1fr;
+  }
+}
