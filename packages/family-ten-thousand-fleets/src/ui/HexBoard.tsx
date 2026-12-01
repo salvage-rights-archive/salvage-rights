@@ -1,5 +1,6 @@
-// A small SVG battle board. The rules decide what is reachable; this component only draws the map, the units
-// and the highlight. Every hex is keyboard-focusable, so the board can be moved on without a mouse.
+// A small SVG battle board. The rules decide what is reachable and what can be seen; this component only draws the
+// map, the units, the highlight, the sight line and each unit's heading. Every hex is keyboard-focusable, so the
+// board can be moved on without a mouse.
 import type { ReactNode } from "react";
 import type { Scenario } from "../data/scenarios";
 import { scenarioTerrain } from "../data/scenarios";
@@ -11,6 +12,7 @@ import {
   hexToPixel,
   type Hex,
 } from "../rules/hex";
+import { headingAngle, headingLabel } from "../rules/los";
 import type { PlayUnit } from "../data/counters";
 
 export interface BoardUnit {
@@ -20,6 +22,13 @@ export interface BoardUnit {
   readonly position?: Hex;
   readonly track: PlayUnit;
   readonly selected: boolean;
+}
+
+/** The sight line the attack console is using, so the table can see what the app is calling. */
+export interface BoardSight {
+  readonly from: Hex;
+  readonly to: Hex;
+  readonly clear: boolean;
 }
 
 const TERRAIN_FILL: Readonly<Record<TerrainId, string>> = {
@@ -72,17 +81,21 @@ export function HexBoard({
   scenario,
   units,
   reachable,
+  sight,
   onHex,
   onSelect,
 }: {
   readonly scenario: Scenario;
   readonly units: readonly BoardUnit[];
   readonly reachable: ReadonlyMap<string, number>;
+  readonly sight?: BoardSight;
   readonly onHex: (hex: Hex) => void;
   readonly onSelect: (id: string) => void;
 }): ReactNode {
   const width = SIZE * Math.sqrt(3) * (scenario.mapColumns + 0.5);
   const height = SIZE * 1.5 * scenario.mapRows + SIZE;
+  const sightFrom = sight === undefined ? undefined : hexToPixel(sight.from, SIZE);
+  const sightTo = sight === undefined ? undefined : hexToPixel(sight.to, SIZE);
   return (
     <div className="tkf-board-wrap">
       <svg
@@ -135,17 +148,38 @@ export function HexBoard({
             </g>
           );
         })}
+        {sightFrom !== undefined && sightTo !== undefined && sight !== undefined && (
+          <line
+            className={
+              sight.clear ? "tkf-sight tkf-sight--clear" : "tkf-sight tkf-sight--blocked"
+            }
+            x1={sightFrom.x}
+            y1={sightFrom.y}
+            x2={sightTo.x}
+            y2={sightTo.y}
+            stroke={sight.clear ? "#9fd6e4" : "#e0736a"}
+            strokeWidth={2}
+            strokeDasharray={sight.clear ? "7 5" : "3 4"}
+            opacity={0.85}
+            pointerEvents="none"
+            aria-hidden="true"
+          />
+        )}
         {units.map((unit) => {
           if (unit.position === undefined) return null;
           const centre = hexToPixel(unit.position, SIZE);
           const destroyed = unit.track.criticals.destroyed;
+          const heading = unit.track.heading;
+          const angle =
+            heading === undefined ? undefined : (headingAngle(heading) * Math.PI) / 180;
+          const altitude = unit.track.altitude ?? 0;
           return (
             <g
               key={unit.id}
               className={`tkf-token tkf-token--${unit.side}${unit.selected ? " tkf-token--selected" : ""}${destroyed ? " tkf-token--destroyed" : ""}`}
               role="button"
               tabIndex={0}
-              aria-label={`${unit.name}, ${unit.side}${destroyed ? ", destroyed" : ""}`}
+              aria-label={`${unit.name}, ${unit.side}${destroyed ? ", destroyed" : ""}${heading === undefined ? "" : `, facing ${headingLabel(heading)}`}${altitude > 0 ? `, altitude band ${String(altitude)}` : ""}`}
               onClick={(event) => {
                 event.stopPropagation();
                 onSelect(unit.id);
@@ -168,13 +202,41 @@ export function HexBoard({
               >
                 {initials(unit.name)}
               </text>
+              {angle !== undefined && (
+                <line
+                  x1={centre.x}
+                  y1={centre.y}
+                  x2={centre.x + Math.cos(angle) * SIZE * 0.6}
+                  y2={centre.y + Math.sin(angle) * SIZE * 0.6}
+                  stroke="#f6f0d8"
+                  strokeWidth={2}
+                  strokeLinecap="round"
+                  opacity={0.85}
+                  pointerEvents="none"
+                />
+              )}
+              {altitude > 0 && (
+                <text
+                  className="tkf-token__altitude"
+                  x={centre.x + SIZE * 0.46}
+                  y={centre.y - SIZE * 0.34}
+                  textAnchor="middle"
+                  fontSize={SIZE * 0.28}
+                  fontWeight={700}
+                  pointerEvents="none"
+                >
+                  B{String(altitude)}
+                </text>
+              )}
             </g>
           );
         })}
       </svg>
       <p className="tkf-hint">
         {scenario.mapColumns} × {scenario.mapRows} hexes · 1 hex ={" "}
-        {scenario.hexKm} km. Click a unit, then a highlighted hex to move it.
+        {scenario.hexKm} km. Click a unit, then a highlighted hex to move it. The
+        white tick is the unit&apos;s heading; the dashed line is the current
+        sight line, red where something blocks it.
       </p>
     </div>
   );

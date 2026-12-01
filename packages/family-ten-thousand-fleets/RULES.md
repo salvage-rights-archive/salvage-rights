@@ -188,6 +188,24 @@ Weapon traits now change the shot: anti-personnel adds 1 WR against infantry, su
 on a stress hit, ion hits drain a battery, and area weapons are marked for every unit in the hex. Anti-air and
 anti-missile remain scenario/table calls until a dedicated interception step is added.
 
+## 3e. Sight lines, arcs and altitude
+
+The printed game leaves the arc and the sight line to the table. The Play page now proposes both, and the table may
+always overrule it.
+
+- **Sight.** The line is the hex supercover between the two centres, so it cannot slip between two blocking hexes.
+  The ends never block themselves: a unit in woods can see out. A blocked shot is refused with the blocking hex
+  named, unless the table ticks "Ignore line of sight".
+- **Cover from the line.** The target's own hex cover, plus one if the line crosses any covered hex, to a maximum
+  of 6. One point, not one per hex: a long shot through seven woods should still be possible.
+- **Presented arc.** Each unit carries a heading, one of six hex directions, set by the direction of its last move.
+  An attack within 45 degrees of the nose strikes the front (fore in space), within 135 degrees the side (starboard
+  when the attacker is on the right, port on the left), and anything behind that the rear (aft). In space, an
+  attacker two or more altitude bands above or below strikes dorsal or ventral instead.
+- **Altitude.** Space units carry a band from 0 to 6, one band being half a hex of height, and climbing or diving
+  costs one thrust per band. Range in space is `sqrt((hexes x hexKm)^2 + (bands x hexKm / 2)^2)`, so a dive shortens
+  the range and changes the arc.
+
 ## 4. Construction
 
 A unit is a mass budget in tonnes. The parts may use less; they may never use more.
@@ -269,6 +287,8 @@ Space uses the same check and the same WR/DR comparison. What changes:
 - `hitsToOpen`, `hitsToDestroy`, `hitsToKill`, `stressTable` — armour-stress calibration for tuning.
 - `layMinefield`, `triggerMinefield`, `mineWeapons` — laid hex markers, automatic triggers and one-mine consumption.
 - `hexDistance`, `reachableHexes`, `baseMp` — the battle map's distance and movement search.
+- `lineOfSight`, `hexLine`, `presentArc`, `sightCover` — the sight line, the presented arc and cover from the line.
+- `spaceDistanceKm`, `climbCost`, `altitudeLabel` — altitude bands and three-dimensional range.
 - `initiativeFor` — side initiative with quality and tie handling.
 - `applyCritical` — persistent weapon, mobility, sensor, power and crew damage.
 - `SCENARIOS` — four starter maps, objectives and sample forces.
@@ -276,8 +296,8 @@ Space uses the same check and the same WR/DR comparison. What changes:
 The app layer adds the table procedures around the maths: a builder, a force roster formed in fours with a Blue/Red
 split, a record sheet with batteries and ammunition marked off, a scenario board with initiative, MP movement,
 facing, an attack console, persistent criticals, minefields, objectives and a battle log. Backups are plain JSON
-and include the Tacticalis library and RPG runs. Not yet in code: boarding, three-dimensional space movement, and
-online multiplayer.
+and include the Tacticalis library and RPG runs. Not yet in code: boarding and online multiplayer. The first-person contact layer, including boarding and the
+tactical hand-off, is designed in `docs/ten-thousand-fleets/16-first-person.md`.
 
 ## 8. Pilots
 

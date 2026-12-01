@@ -61,6 +61,30 @@ describe("battle tracker", () => {
     });
   });
 
+  it("refuses a shot whose line of sight is blocked, and names the hex", async () => {
+    const user = userEvent.setup();
+    render(
+      <MemoryRouter>
+        <PlayPage />
+      </MemoryRouter>,
+    );
+
+    await screen.findByRole("heading", { name: "Scenario" });
+    fireEvent.change(screen.getByLabelText("Starter"), {
+      target: { value: "convoy-raid" },
+    });
+    await user.click(
+      await screen.findByRole("button", { name: "Load starter battle" }),
+    );
+    expect(await screen.findByText(/Convoy Raid is set up/)).toBeTruthy();
+
+    await user.click(screen.getByRole("button", { name: "Resolve attack" }));
+    expect(
+      (await screen.findAllByText(/No line of sight/)).length,
+    ).toBeGreaterThan(0);
+    expect(screen.getByText(/Line of sight blocked by/)).toBeTruthy();
+  });
+
   it("loads the space starter with spacecraft on both sides", async () => {
     const user = userEvent.setup();
     render(

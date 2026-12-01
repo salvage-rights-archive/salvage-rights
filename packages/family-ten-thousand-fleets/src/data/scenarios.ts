@@ -67,11 +67,11 @@ const strip = (rows: readonly string[]): readonly string[] => rows;
 
 const ACADEMY_ROWS = strip([
   "ccrrhrrcc",
-  "crrrwrrrc",
+  "crrrrrrrc",
   "crruwwurc",
   "crruuuurc",
   "crruwwurc",
-  "crrrwrrrc",
+  "crrrrrrrc",
   "ccrrhrrcc",
 ]);
 

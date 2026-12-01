@@ -9,6 +9,8 @@ export * from "./threats";
 export * from "./support";
 export * from "./mines";
 export * from "./hex";
+export * from "./los";
+export * from "./space3d";
 export * from "./movement";
 export * from "./initiative";
 export * from "./critical";
