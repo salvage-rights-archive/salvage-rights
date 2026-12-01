@@ -6,10 +6,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import {
   playUnitFor,
-  spendAmmo,
-  spendBattery,
   withArcDefence,
-  withCounters,
   withMorale,
   type PlayUnit,
 } from "../data/counters";
@@ -38,7 +35,6 @@ import {
   type ClusterResult,
 } from "../rules/cluster";
 import {
-  applyCritical,
   disabledCount,
   gunneryPenalty,
   moralePenalty,
@@ -80,6 +76,7 @@ import { contactMatches, parseContactResult } from "../contact/contract";
 import { contactForBattle } from "./contactIssue";
 import { applyContactResult, contactSummary } from "./contactResult";
 import { HexBoard, type BoardUnit } from "./HexBoard";
+import { applyShot } from "./shot";
 import { playFor, type PlayPhase, type PlayState } from "./storage";
 import { sheetHref, tkfHref } from "./routes";
 import { useLibrary } from "./useLibrary";
@@ -858,75 +855,20 @@ export default function PlayPage() {
       setAttackText("That shot cannot be resolved: the arc or weapon is missing.");
       return;
     }
-    let nextTarget = withArcDefence(
-      attackTargetTrack,
-      targetFacing,
-      result.defenceAfter,
-    );
-    if (result.hit && result.ionDrain !== undefined) {
-      nextTarget = withCounters(nextTarget, {
-        ...nextTarget.counters,
-        battery: Math.max(0, nextTarget.counters.battery - result.ionDrain),
-      });
-    }
-    if (result.critical !== undefined) {
-      nextTarget = applyCritical(
-        nextTarget,
-        attackTarget.design,
-        result.critical,
-        weapon.id,
-      );
-    }
-    if (result.destroyed) {
-      nextTarget = {
-        ...nextTarget,
-        morale: "broken",
-        criticals: { ...nextTarget.criticals, destroyed: true },
-      };
-    }
-    if (result.hit && result.suppression !== undefined) {
-      const suppressionCheck = moraleCheck(
-        attackTarget.design.quality,
-        result.suppression + moralePenalty(nextTarget),
-      );
-      nextTarget = withMorale(
-        nextTarget,
-        nextMorale(nextTarget.morale, suppressionCheck),
-      );
-    }
-    const attackerCounters = spendAmmo(
-      spendBattery(activeTrack.counters, weapon.id),
-      weapon.id,
-    );
-    const nextUnits = {
-      ...play.units,
-      [active.id]: {
-        ...activeTrack,
-        counters: attackerCounters,
-        fired: true,
-        activated: true,
-      },
-      [attackTarget.id]: nextTarget,
-    };
-    const outcome = !result.inRange
-      ? "out of range"
-      : !result.hit
-        ? `missed (${String(result.roll.total)} against ${String(result.targetNumber)})`
-        : !result.penetrated
-          ? `hit and stripped one DR (${String(result.roll.total)} against ${String(result.targetNumber)})`
-          : result.destroyed
-            ? `destroyed the ${arcLabel(targetFacing)} facing`
-            : `penetrated for ${String(result.damage)}${result.critical === undefined ? "" : ` and a ${result.critical} critical`}${result.cluster === undefined ? "" : ` (${String(result.cluster.hits)} cluster${result.cluster.hits === 1 ? "" : "s"})`}`;
-    const text = `${active.design.name} fires ${weapon.name} at ${attackTarget.design.name} (${arcLabel(targetFacing)}, ${String(distanceKm)} km): ${outcome}.${result.area === true ? " Area weapon: every unit in the target hex takes the same result." : ""}`;
+    const shot = applyShot({
+      play,
+      attackerId: active.id,
+      attackerDesign: active.design,
+      targetId: attackTarget.id,
+      targetDesign: attackTarget.design,
+      weapon,
+      facing: targetFacing,
+      distanceKm,
+      result,
+    });
     setAttackResult(result);
-    setAttackText(text);
-    change(
-      addLog(
-        { ...play, units: nextUnits },
-        text,
-        result.penetrated ? "good" : result.hit ? "note" : "bad",
-      ),
-    );
+    setAttackText(shot.text);
+    change(shot.play);
   };
 
   const layMine = () => {

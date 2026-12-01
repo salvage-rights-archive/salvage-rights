@@ -181,6 +181,17 @@ export const bearingFromHeading = (
  * ventral when the attacker is two or more altitude bands above or below. The sign of the bearing decides
  * starboard (positive, the target's right) from port (negative).
  */
+/**
+ * The ground arc a bearing falls in: 45° either side of the nose is the front, out to 135° the side, the rest the rear.
+ * One function so the map, the cockpit and the console cannot drift apart on where an arc begins.
+ */
+export const groundArcFor = (delta: number): Arc => {
+  const gap = Math.abs(delta);
+  if (gap <= 45) return "front";
+  if (gap <= 135) return "side";
+  return "rear";
+};
+
 export const presentArc = (
   heading: number,
   target: Hex,
@@ -197,9 +208,10 @@ export const presentArc = (
   const altitude = options.altitudeDelta ?? 0;
   if (space && Math.abs(altitude) >= 2)
     return altitude > 0 ? "dorsal" : "ventral";
-  if (gap <= 45) return space ? "fore" : "front";
-  if (gap <= 135) return space ? (delta > 0 ? "starboard" : "port") : "side";
-  return space ? "aft" : "rear";
+  if (!space) return groundArcFor(delta);
+  if (gap <= 45) return "fore";
+  if (gap <= 135) return delta > 0 ? "starboard" : "port";
+  return "aft";
 };
 
 /**

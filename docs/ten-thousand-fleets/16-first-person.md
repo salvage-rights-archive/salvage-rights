@@ -318,6 +318,16 @@ Worked kits:
 A four-person fireteam therefore costs 350–550 Requisition, which sits inside the existing scenario budgets
 (250–1,200). A mission's budget is the scenario's `budget`; a campaign carries unspent Requisition forward.
 
+**Built, 2026-12-01, the cockpit, the corridor and the convoy (P4–P6):** `contact/cockpit.ts` reads a seated unit's
+every instrument off the record — arc ratings and integrity, battery cells, live and knocked-out mounts, criticals as
+dead panels — and computes the arc the hull presents at any torso twist between ±60°, using the same 45°/135° bands
+as `rules/los`. `ui/CockpitPage.tsx` shows that on a canopy MFD and fires through `ui/shot.ts` (the attack application
+the battle console now shares, extracted so the two cannot disagree). `contact/boarding.ts` applies the same stand
+rules in a 60 m corridor with zero gravity, closed bulkheads and vents that stop fire and kill a trooper every four
+seconds; `contact/convoy.ts` drives three Pronghorns down a two-kilometre road against Sakers whose altitude is added
+to the range. Both emit the §2.3 hand-off object, so a boarding action or a raid is a contact the table can take back.
+What is *not* built: a 3D canopy or corridor (both are drawn as SVG), player-flown aircraft, and contact prompts.
+
 **Built, 2026-12-01, the hand-off (P3):** `ui/contactIssue.ts` turns a live battle into a contact — every unit on its
 side, the scenario's own scale and environment, the hex the active unit stands on — and turns a received contact back
 into the yard's two stands, troopers, rounds and weapon included. The Play page issues a contact, shows its JSON and
@@ -358,9 +368,9 @@ fireteam prices at **440** Requisition: line 128, gunner 102, breacher 154, anti
 | **P1 Spike (in this app) — built** | One greybox yard, one box 'Mech, one weapon, pointer-lock and touch controls, HUD reading a real `PlayUnit` | Met: DR 5/4/3 on the sheet, four side hits at WR 4 take integrity 2 → 0 and destroy; chunk 929 kB, 247 kB gzip; 57 fps measured in a 390 px tab. Open: a real phone frame rate | 1 week |
 | **P2 Infantry slice** — **playable yard built** | 0.4 km contact zone, four troopers a side, two cover walls, one marker, casualties and ammo reported. Played top-down at `…/tacticalis/contact`; the 3D greybox is not wired to it yet | Met in part: winnable and losable with touch or keyboard, and the report validates against the inbound schema (`contact/mission.test.ts`, `ui/ContactMissionPage.test.tsx`). Open: the four troopers are one stand rather than four bodies; Hive Breach is not the second mission yet; no 3D view of the same state | 6–8 weeks |
 | **P3 Hand-off** — **built except prompts** | Contact/result JSON, export and import in Tacticalis, the yard consuming an issued contact, after-action in the log | Met: a battle issues a contact, the yard plays its seed and stands, and pasting the result marks the arcs, ammunition and objectives and writes the log (`ui/contactIssue.test.ts`, `ui/PlayPage.test.tsx`). Open: contact prompts, so the table still chooses when a hex is contested | 2–3 weeks |
-| **P4 Cockpit** | First-person 'Mech, arc diagram on the MFD, battery banks, criticals as dead panels, torso twist | A full lance skirmish resolves with the table's arc numbers on screen | 8–12 weeks |
-| **P5 Boarding** | Zero-G corridor fight, hull breaches, the same stand rules | Boarding replaces the missing tabletop procedure without a new rule | 6 weeks |
-| **P6 Vehicles and air** | Pronghorn and Saker as drivable and flyable units | A convoy-raid contact is playable from the driver's seat | 6 weeks |
+| **P4 Cockpit** — **instruments built** | 'Mech HUD: arc diagram on the MFD, battery banks, criticals as dead panels, torso twist, fire control through the table's attack | Met in part: seating a unit from the record and firing resolves with the on-screen arc, twist and range (`contact/cockpit.test.ts`, `ui/CockpitPage.test.tsx`). Open: the canopy is drawn SVG, not a 3D interior; a lance skirmish still needs the map for movement | 8–12 weeks |
+| **P5 Boarding** — **built** | Zero-G corridor, three compartments, two bulkheads, hull breaches, the same stand rules | Met: a boarding action is playable and emits the same hand-off object (`contact/boarding.test.ts`, `ui/BoardingPage.test.tsx`); no new rule was added — bulkheads block lines and vacuum is a casualty source | 6 weeks |
+| **P6 Vehicles and air** — **built, drive only** | A convoy raid from the lead Pronghorn's seat, Sakers fighting from altitude bands where height is range | Met: the raid is playable from the driver's seat and hands back a result (`contact/convoy.test.ts`, `ui/ConvoyPage.test.tsx`). Open: the Saker is flown by the AI, not by the player, and the convoy follows its own spacing rather than being ordered | 6 weeks |
 | **P7 Multiplayer** | Server-authoritative co-op, rules core on the server | Two clients, one contact, identical results to a replay | later |
 
 P3 is deliberately before the cockpit: the hand-off is the headline, and it must be proven before the expensive

@@ -63,6 +63,27 @@ const tacticalisRoutes: FamilyRoute[] = [
     section: "play",
     load: () => import("./ui/ContactMissionPage"),
   },
+  {
+    // P4: the cockpit. Armour, batteries, ammunition and criticals read from the battle record, with torso twist.
+    path: "cockpit",
+    label: "Cockpit",
+    section: "play",
+    load: () => import("./ui/CockpitPage"),
+  },
+  {
+    // P5: boarding. A zero-G corridor with bulkheads and hull breaches, on the same stand rules.
+    path: "boarding",
+    label: "Boarding",
+    section: "play",
+    load: () => import("./ui/BoardingPage"),
+  },
+  {
+    // P6: vehicles and air. A convoy raid driven from the lead Pronghorn, with Sakers fighting from altitude bands.
+    path: "convoy",
+    label: "Convoy raid",
+    section: "play",
+    load: () => import("./ui/ConvoyPage"),
+  },
 ];
 
 // The roleplaying game, under /ten-thousand-fleets/rpg/<path>. It is a second game in this family, not a new family.
