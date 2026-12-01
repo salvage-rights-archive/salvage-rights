@@ -56,6 +56,9 @@ infantry, ground vehicles, air vehicles, warships, and other spacecraft.
 | [`13-flora-and-fauna.md`](13-flora-and-fauna.md)           | The bestiary's twelve entries with their chapters and our numbers, the five d6 encounter tables, the city's people, and how the entries were built                                          |
 | [`14-reaction-and-morale.md`](14-reaction-and-morale.md)   | The shared reaction table, the morale check and its states, creature modifiers, and where both show in the app                                                                              |
 | [`15-videogame-plan.md`](15-videogame-plan.md)             | The separate Tacticalis simulation: first-person cockpit and optional over-shoulder camera, engine gate, milestones, content, and the link back to the tabletop app                        |
+| [`16-first-person.md`](16-first-person.md)                 | The first-person layer: infantry, cockpit, boarding, corridor and convoy, the damage conversion, the kit budget and the phased build order                                                |
+| [`17-atlas.md`](17-atlas.md)                               | The atlas: the systems on the real stars David names, the galaxy map, the per-system and per-body charts, and the `strategic` contract the naval layer will read                            |
+| [`18-fleet-combat.md`](18-fleet-combat.md)                 | The fleet layer: the capital rules in code, the section board, the point-defence judgement, and what is deliberately absent                                                                |
 | [`HANDOFF.md`](HANDOFF.md)                                 | Session handoff: state, file map, verification, licensing, and the next cloud-session steps                                                                                                 |
 
 ## What is canon, what is proposal

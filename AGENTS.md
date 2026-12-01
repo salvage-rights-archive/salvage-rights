@@ -51,8 +51,14 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 - Terrain data for nine ground and six space types, plus star classes that default to a red dwarf (most suns are not
   yellow). The plan is `docs/ten-thousand-fleets/04-terrain-and-maps.md`.
 - The placeholder key art now sits on the Tacticalis home page; the old crest is kept in the package.
-- Latest work: the Tacticalis battle loop, starter scenarios, initiative/movement, critical states, weapon traits,
-  force sides, backup/import and the mines feature are committed on `main`.
+- The fleet layer is built: `src/rules/fleet.ts` (four thrust points a tonne, a section per arc with an AV and a
+  three-breach limit, the capital critical table, the two loss conditions, the sensor lock, point defence once per
+  salvo) and `src/contact/fleet.ts` (the carrier *Galba* and destroyer *Verina* against a Torean ark at 150,000 km,
+  with the ark answering every order). Play it at `…/tacticalis/fleet`; design in
+  `docs/ten-thousand-fleets/18-fleet-combat.md`.
+- Latest work: the fleet layer above is committed and published (1 December 2026). Everything before it — the
+  battle loop, starter scenarios, initiative/movement, criticals, weapon traits, force sides, backup/import,
+  mines, the cockpit, boarding, corridor and convoy layers, and the atlas — is on `main` too.
 - `npm run check` passes: typecheck, lint, the whole test suite, edition gates, and both builds.
 
 ## License guardrails
@@ -70,9 +76,10 @@ This repository is the Salvage Rights tabletop-tools app. The active work is **T
 ## Next task
 
 1. Playtest the four starter scenarios and tune Requisition, DR stress and the turn limits from actual games.
-2. Boarding and online multiplayer are the two table procedures still missing. Sight lines, arcs and
-   three-dimensional space movement are in code; boarding belongs to the first-person layer, designed in
-   `docs/ten-thousand-fleets/16-first-person.md`.
+2. Online multiplayer is the procedure still deliberately missing. Sight lines, arcs, three-dimensional space
+   movement, boarding and the fleet layer are in code; the first-person layers are designed in
+   `docs/ten-thousand-fleets/16-first-person.md`, the fleet in `18-fleet-combat.md`. The fleet layer's next step is
+   vectors — a heading and a closing rate, so a shot can strike a side section and the ark can use its broadside.
 3. Grow the pilot layer when David answers: real race names and class lists, the setting's psychic powers, and
    whether the RPG integration is wanted in full.
 4. Keep the data tables the single source of numbers; every rule fix should be one edited table, not a rework.
