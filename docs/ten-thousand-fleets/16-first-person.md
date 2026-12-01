@@ -318,6 +318,12 @@ Worked kits:
 A four-person fireteam therefore costs 350–550 Requisition, which sits inside the existing scenario budgets
 (250–1,200). A mission's budget is the scenario's `budget`; a campaign carries unspent Requisition forward.
 
+**Built, 2026-12-01:** `src/contact/kit.ts` (with `kit.test.ts`) carries the item and reload tables, the kilogram
+allowance, the overweight rule, the price formula and the refusals, plus the standard four-person fireteam. Three
+arithmetic slips in the tables above were corrected there rather than copied: the breacher kit sums to **18.1 kg**
+(not 22.9), the line kit to **16.7 kg** (not 17.3), and the gunner's SAW needs the sling §4.3 requires. The built
+fireteam prices at **440** Requisition: line 128, gunner 102, breacher 154, anti-armour 56.
+
 ### 4.3 What the budget refuses
 
 - More than one primary weapon over 6 kg without a sling (a sling is 0.5 kg and counts).
