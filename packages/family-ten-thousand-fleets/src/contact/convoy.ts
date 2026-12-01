@@ -71,10 +71,14 @@ export interface ConvoyIntent {
   readonly throttle: number;
   /** −1 to the left lane edge, 1 to the right. */
   readonly steer: number;
+  /** −1 to descend a band, 1 to climb; only a flown seat answers to it. */
+  readonly climb: number;
   readonly fire: boolean;
+  /** Take a different seat in the convoy; the Saker escort is flyable, not just the lead APC. */
+  readonly seat?: string;
 }
 
-export const NO_INTENT: ConvoyIntent = { throttle: 0, steer: 0, fire: false };
+export const NO_INTENT: ConvoyIntent = { throttle: 0, steer: 0, climb: 0, fire: false };
 
 const clamp = (value: number, low: number, high: number): number =>
   Math.max(low, Math.min(high, value));
@@ -130,6 +134,9 @@ export const createConvoy = (seed: number): ConvoyState => {
     vehicle(vtol, "red", "air", ROAD_M - 320, -4, 2, SAKER_MPS),
     vehicle(vtol, "red", "air", ROAD_M - 420, 5, 1, SAKER_MPS),
   ];
+  // A Saker escort flies with the convoy, so the air half of P6 is flyable by the player as well as by the AI.
+  const escort = vehicle(vtol, "blue", "air", 0, 0, 2, SAKER_MPS);
+  convoy.push(escort);
   return {
     seed,
     seconds: 0,
@@ -245,6 +252,20 @@ const driveConvoy = (state: ConvoyState, intent: ConvoyIntent, dt: number): read
   state.convoy.map((entry) => {
     if (entry.destroyed) return entry;
     const seated = entry.id === state.seat;
+    if (seated && entry.kind === "air") {
+      // A flown Saker is the same aircraft the AI flies: altitude bands, and the speed the table gives it.
+      const altitude = clamp(entry.altitude + clamp(intent.climb, -1, 1) * 1.5 * dt, 0, MAX_ALTITUDE);
+      const speed = SAKER_MPS * clamp(intent.throttle, 0, 1);
+      return {
+        ...entry,
+        x: clamp(entry.x + speed * dt, 0, ROAD_M + 200),
+        z: clamp(intent.steer, -1, 1) * (LANE_M - 1.2),
+        altitude,
+        altitudeM: altitude * ALTITUDE_M,
+        speed,
+        cooldown: Math.max(0, entry.cooldown - dt),
+      };
+    }
     const speed = seated ? PRONGHORN_MPS * clamp(intent.throttle, 0, 1) : entry.speed * 0.85;
     const z = seated ? clamp(intent.steer, -1, 1) * (LANE_M - 1.2) : entry.z;
     return {
@@ -286,17 +307,24 @@ export const advanceConvoy = (
   if (state.over) return state;
 
   const seconds = state.seconds + dt;
+  const wanted = intent.seat;
+  const switching =
+    wanted !== undefined && state.convoy.some((entry) => entry.id === wanted && !entry.destroyed)
+      ? { seat: wanted }
+      : {};
   let next: ConvoyState = {
     ...state,
+    ...switching,
     seconds,
-    convoy: driveConvoy(state, intent, dt),
+    convoy: driveConvoy({ ...state, ...switching }, intent, dt),
     raiders: moveRaiders(state, dt),
   };
 
   const seat = next.convoy.find((entry) => entry.id === next.seat);
   // Getting through is decided the moment the lead crosses the line: a Saker does not get a parting shot at a convoy
   // that is already past it.
-  if (seat !== undefined && !seat.destroyed && seat.x >= ROAD_M) {
+  const arrived = next.convoy.find((entry) => entry.kind === "vehicle" && !entry.destroyed);
+  if (arrived !== undefined && arrived.x >= ROAD_M) {
     return {
       ...next,
       over: true,
@@ -319,7 +347,8 @@ export const advanceConvoy = (
     next = shotAt(next, raider, prey, RAIDER_GUNNERY, rng, RAIDER_FIRE_INTERVAL_S).state;
   }
 
-  const lead = next.convoy.find((entry) => entry.id === next.seat);
+  // The convoy gets through when the lead APC does, whoever is flying the escort at the time.
+  const lead = next.convoy.find((entry) => entry.kind === "vehicle");
   const raidersLeft = next.raiders.filter((entry) => !entry.destroyed).length;
   const winner: Winner | undefined =
     lead === undefined || lead.destroyed

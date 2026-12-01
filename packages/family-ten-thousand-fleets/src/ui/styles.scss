@@ -1711,3 +1711,20 @@
 .tkf-cockpit__seat-row--out {
   border-style: dashed;
 }
+
+// P3's contact prompt: the table's missing procedure, offered where the adjacency actually happens.
+.tkf-contact__prompt {
+  margin: 0.5rem 0 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid var(--tkf-accent);
+  background: rgba(127, 183, 164, 0.08);
+}
+
+// P4's 3D canopy viewport. It keeps the same 16:9 frame the SVG fallback uses, so the MFDs beside it do not jump.
+.tkf-cockpit__viewport {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  min-height: 16rem;
+  background: #070c12;
+  border: 1px solid #14201c;
+}

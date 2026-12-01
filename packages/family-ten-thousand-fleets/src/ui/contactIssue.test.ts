@@ -4,7 +4,12 @@ import { advance, createMission, NO_INTENT, resultOf, seededRng } from "../conta
 import { playUnitFor } from "../data/counters";
 import { sampleUnitById } from "../rules/data";
 import type { PlayState } from "./storage";
-import { CONTACT_RADIUS_KM, contactForBattle, missionForContact } from "./contactIssue";
+import {
+  CONTACT_RADIUS_KM,
+  contactForBattle,
+  contactPrompt,
+  missionForContact,
+} from "./contactIssue";
 
 const marine = sampleUnitById("marine-squad")!;
 const tyro = sampleUnitById("t3-tyro")!;
@@ -146,5 +151,42 @@ describe("playing a received contact", () => {
     });
 
     expect(contactMatches(contact, result)).toBe(false);
+  });
+});
+
+describe("the contact prompt", () => {
+  const adjacent: PlayState = {
+    ...play,
+    activeUnitId: "marine-squad",
+    units: {
+      ...play.units,
+      "marine-squad": { ...play.units["marine-squad"]!, position: { col: 3, row: 2 } },
+      "t3-tyro": { ...play.units["t3-tyro"]!, position: { col: 4, row: 2 } },
+    },
+  };
+
+  it("fires when an enemy is a hex away, and names the hex", () => {
+    expect(contactPrompt(adjacent)).toEqual({
+      attackerId: "marine-squad",
+      enemyId: "t3-tyro",
+      hex: "E3",
+    });
+  });
+
+  it("stays quiet at two hexes, or for a lancemate", () => {
+    const far: PlayState = {
+      ...adjacent,
+      units: {
+        ...adjacent.units,
+        "t3-tyro": { ...adjacent.units["t3-tyro"]!, position: { col: 6, row: 2 } },
+      },
+    };
+    expect(contactPrompt(far)).toBeUndefined();
+    const friend: PlayState = {
+      ...adjacent,
+      sides: { ...adjacent.sides, "t3-tyro": "blue" },
+    };
+    expect(contactPrompt(friend)).toBeUndefined();
+    expect(contactPrompt({ ...adjacent, activeUnitId: undefined })).toBeUndefined();
   });
 });

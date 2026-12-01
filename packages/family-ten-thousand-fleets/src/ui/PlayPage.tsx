@@ -73,7 +73,7 @@ import {
 import { layMinefield, mineWeapons, triggerMinefield } from "../rules/mines";
 import type { Arc, Side, UnitDesign } from "../rules/types";
 import { contactMatches, parseContactResult } from "../contact/contract";
-import { contactForBattle } from "./contactIssue";
+import { contactForBattle, contactPrompt } from "./contactIssue";
 import { applyContactResult, contactSummary } from "./contactResult";
 import { HexBoard, type BoardUnit } from "./HexBoard";
 import { applyShot } from "./shot";
@@ -237,6 +237,10 @@ export default function PlayPage() {
   // The hand-off, table side. A contact is issued from the record as it stands; a result only applies to the contact
   // it answers, which is what the battle id and the seed check.
   const contact = play.contact;
+  // A contact prompt: an enemy a hex away from the active unit is exactly the case the table has no procedure for, so
+  // the console offers the hand-off rather than waiting for the player to remember the panel three screens down.
+  const prompt = contactPrompt(play);
+  const promptEnemy = units.find((unit) => unit.id === prompt?.enemyId);
   const contactHex =
     play.activeUnitId === undefined
       ? "D4"
@@ -2072,6 +2076,16 @@ export default function PlayPage() {
 
       <section className="tkf-section" aria-labelledby="tkf-contact">
         <h2 id="tkf-contact">First-person contact</h2>
+        {prompt !== undefined && contact === undefined && (
+          <p className="tkf-contact__prompt" role="status">
+            <strong>Contact.</strong> {promptEnemy?.design.name ?? "A hostile"} is in {prompt.hex}, a hex from the
+            active unit. The table has no
+            procedure for this one — hand it to the infantry layer and paste the answer back.{" "}
+            <button type="button" className="tkf-button--inline" onClick={issueContact}>
+              Resolve it in Contact
+            </button>
+          </p>
+        )}
         <p className="tkf-hint">
           Hand a hex to the infantry layer, play it, then paste the result back. A result only applies to the contact
           issued here — the battle and the seed must both match — and it marks the arcs, the ammunition and the
