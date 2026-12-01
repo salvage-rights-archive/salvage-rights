@@ -84,6 +84,13 @@ const tacticalisRoutes: FamilyRoute[] = [
     section: "play",
     load: () => import("./ui/ConvoyPage"),
   },
+  {
+    // The fleet layer: sections, breaches, capital criticals, locks and point defence from 01-game-design.md.
+    path: "fleet",
+    label: "Fleet action",
+    section: "play",
+    load: () => import("./ui/FleetPage"),
+  },
 ];
 
 // The roleplaying game, under /ten-thousand-fleets/rpg/<path>. It is a second game in this family, not a new family.

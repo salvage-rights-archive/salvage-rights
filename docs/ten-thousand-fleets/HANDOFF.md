@@ -1,6 +1,6 @@
 # Ten Thousand Fleets — handoff
 
-Date: 2026-11-30 (updated after the public-site deploy and blurb pass). Branch: `main`.
+Date: 2026-12-01 (updated after the fleet layer). Branch: `main`.
 Repo: `salvage-rights-archive/salvage-rights`.
 
 This is the pickup point for the next session, including a cloud session. A short entry point lives at the repo
@@ -37,14 +37,21 @@ Built:
 - The battle loop: `rules/hex.ts`, `rules/movement.ts`, `rules/initiative.ts`, `rules/critical.ts` and
   `data/scenarios.ts` give four starter maps, side initiative, MP movement, persistent criticals and objectives.
 - Device backup/import (`ui/backup.ts`), unit deletion, force Blue/Red sides and a Requisition budget.
+- The fleet layer: `rules/fleet.ts` (four thrust points a tonne, a section per arc with an AV and a breach
+  count, three breaches to take a section, the capital critical table, the two loss conditions, the sensor lock,
+  point defence once per salvo) and `contact/fleet.ts` (the carrier *Galba* and destroyer *Verina* against a
+  Torean ark at 150,000 km, with the ark answering every order). Played at `…/tacticalis/fleet`; design in
+  `18-fleet-combat.md`.
 
 Not built:
 
-- Boarding, line-of-sight/arc automation, and three-dimensional space movement.
+- Online multiplayer, which is deliberately postponed.
+- Vector movement and a battle map for capital ships: the fleet layer holds a range, not a position or heading.
 - A printed tile set or map art; the digital board is flat and uses terrain colours.
 - RPG advancement, saved character rosters, and multi-crew rosters.
 - Final artwork, and the setting's real race names and psychic powers (waiting on David).
-- The Tacticalis simulation itself. `15-videogame-plan.md` is the plan; no game code exists yet.
+- The campaign that strings the first-person layers together: the cockpit, boarding, corridor and convoy each
+  have a page (`16-first-person.md`), but nothing carries a lance from one to the next.
 
 ### Public site today
 
@@ -103,7 +110,10 @@ Ground/air points: `mass × 0.5 + weapon mass × 8 + total DR × 2`, times quali
 | `src/rules/dice.ts` | 2D6 helpers with injectable RNG |
 | `src/rules/combat.ts` | `resolveAttack`, WR/DR, criticals, `withDefence` |
 | `src/rules/construction.ts` | `buildUnit`, `massOf`, `validateUnit`, `requisitionValue` |
-| `src/rules/data.ts` | Eight sample units, all validating |
+| `src/rules/data.ts` | The sample units, all validating |
+| `src/rules/fleet.ts` | Capital rules: thrust per tonne, sections, breaches, criticals, loss, lock, point defence, squadrons |
+| `src/contact/fleet.ts` | The fleet action: lock, naval laser, capital salvo, ark return fire, thrust burn |
+| `src/ui/FleetPage.tsx` | The fleet board at `…/tacticalis/fleet` |
 | `src/rules/rules.test.ts` | 14 tests covering ranges, checks, combat, construction, points |
 | `docs/ten-thousand-fleets/` | Design record: game design, construction, delivery plan |
 | `docs/ten-thousand-fleets/HANDOFF.md` | This file |
@@ -111,8 +121,9 @@ Ground/air points: `mass × 0.5 + weapon mass × 8 + total DR × 2`, times quali
 | `NOTICE` | Wrapper attribution (Chris Fells and the team only) |
 | `THIRD_PARTY.md` | Register for third-party creative content and its licenses |
 
-Sample units: T-3 Tyro, A-3 Culverin, FS-3 Kestrel (zero-G), Pronghorn APC, Saker VTOL, Marine Squad, Assault
-Shuttle, ISS Carrier.
+Sample units: T-3 Tyro, A-3 Culverin, FS-3 Kestrel (zero-G), Pronghorn APC, Saker VTOL, Marine Squad,
+Assault Shuttle, ISS Carrier. The fleet layer adds the `iss-destroyer` and `torean-ark` records and 40 t of
+fuel on the carrier.
 
 ## 4. Verification
 
@@ -126,19 +137,16 @@ node scripts/vitest.mjs run packages/family-ten-thousand-fleets/src/rules
 npm run check:editions
 ```
 
-Last run in this session (re-run after the key-art change, commit `39d04c3`):
+Last run in this session (1 December 2026, after the fleet layer):
 
-- `npm run typecheck` — exit 0.
-- `npm run lint` — exit 0.
-- focused Vitest suite — 26 tests passed (the 14 rules tests plus the edition-pin and family-package tests).
-- `npm run build:free` — exit 0; the public build contains BattleTech and the 10KF coming-soon tile.
-- `npm run build:tkf` — exit 0; the proprietary 10KF build is clean.
-- `npm run check:editions` — exit 0 for `free`, `ten-thousand-fleets`, and `dev`.
-- `npm run check` — exit 0: typecheck, lint, 2,037 tests across 164 files, the edition gates, and both builds.
+- `npm run check` — exit 0: typecheck, lint, 2,389 tests across 219 files, the three edition gates, and both builds.
+- `node scripts/vitest.mjs run` — 219 files, 2,389 tests passed.
+- ESLint clean on `rules/fleet.ts`, `contact/fleet.ts` and `ui/FleetPage.tsx`.
+- Browser pass on the fleet board at `…/tacticalis/fleet`: locks, misses, point-defence intercepts and ark return
+  fire in the log, and two sections taken to three breaches.
 
-Not run in this session: the Playwright suite. The public build was checked in the browser, including the
-landing page, both family cards, and the 10KF coming-soon tile with the placeholder key art. The Pages run for
-the public-site changes completed successfully.
+Not run in this session: the Playwright suite, and `check:editions` on its own (it runs inside `npm run check`).
+The Pages build was published with this commit, so the fleet route is live.
 
 ## 5. Licensing and credits
 
@@ -183,7 +191,9 @@ notice, and do not add an open-source licence to that package.
    that build, never relicensed by the free build.
 5. Next work, in order:
    - Playtest the four starter scenarios; tune Requisition, DR stress and turn limits.
-   - Add boarding, line-of-sight/arc automation and three-dimensional space movement.
+   - Give the fleet layer vectors: a heading and a closing rate, so a shot can strike a side section and the ark
+     can spend its whole broadside instead of one laser.
+   - Playtest the fleet board and tune the destroyer's armour, the ark's breach count and the thrust a turn costs.
    - Draw the printed tile set from `04-terrain-and-maps.md`.
    - Confirm the class lists, powers and cybernetics when David replies; the four people names are already canon.
    - Keep every number in the `src/data/` tables so a fix is a data edit, not a rework.
@@ -253,9 +263,56 @@ nothing: the connected account manages only a pet page. Nothing from these sessi
   `resolveAttack` with a burst count. `src/contact/contract.ts` is the contact/result schema pair and
   `src/ui/contactResult.ts` applies a result to the play record. The spike chunk is 929 kB (247 kB gzip); desktop
   Chromium measured 57 fps in a 390 px tab, and a real phone frame rate is still open.
-- Atlas (P6 groundwork) is the third subtile at `/ten-thousand-fleets/atlas/`: sixteen systems and their bodies as
+- Atlas (P6 groundwork) is the third subtile at `/ten-thousand-fleets/atlas/`: twenty-six systems and their bodies as
   `src/data/galaxy.ts`, a pannable zoomable SVG galaxy map with an infodex, a chart per system and an equirectangular
   chart per body with its sites at real lat/long. `src/ui/gmap.ts` holds the zoom/pan/orbit maths; `strategic`
   (supply 0–6, yard, note) on each body and `kind` on each lane are the contract the naval layer will read. Design:
   `17-atlas.md`.
-- Still open: boarding (now the first-person layer's job) and online multiplayer.
+- Still open: online multiplayer, and the campaign that chains the first-person layers together.
+
+## 12. The fleet layer, 1 December 2026
+
+The first-person slice (section 11) had its turn; this pass built the other half of the family — capital ships — and
+it is committed and published, so it is on `main` and on the live site.
+
+- `src/rules/fleet.ts` — the capital rules, pure and injectable. `THRUST_PER_TONNE` (four points a tonne) with
+  `thrustOf` and `burnThrust`; `warshipFor`, which turns a unit design into a hull of sections, one per arc the
+  record carries (six for a destroyer or the ark, the simplified three for a record built that way);
+  `BREACHES_PER_SECTION` and `capitalHit`, which is the table's own attack plus an AV, a breach pip and, on a
+  penetrating hit, a capital critical; `CAPITAL_CRITICALS` and `capitalCriticalFor`; `shipLost` (reactor or bridge
+  destroyed, or the fore section plus two others gone); `sensorLock` (2D6 against 8 + ECM − Piloting);
+  `interceptSalvo`; `squadronFor` (a flagship and its escorts, in line or screen).
+- `src/contact/fleet.ts` — the action. `createFleetAction` puts the carrier *Galba* and the destroyer *Verina*
+  against a Torean ark at `FLEET_KM` = 150,000 km, one light second, which is the naval laser's reach. The orders are
+  `lockOn`, `fireLaser`, `launchSalvo` (point defence, then a second lock at impact, then the capital damage),
+  `returnFire` and `burn`. Every blue order is answered by one ark shot, so the board can be lost as well as won.
+- `src/ui/FleetPage.tsx` — the board, at `…/tacticalis/fleet`, labelled "Fleet action". Each hull shows its
+  sections, AV, breach pips, thrust left and point defence; the log is the signals list and the verdict closes it.
+- `src/rules/data.ts` — `iss-destroyer` (20,000 t, six arcs, a naval laser and two point-defence mounts),
+  `torean-ark` (300,000 t), and 40 t of fuel on `iss-carrier` so its tank is a real number.
+- `docs/ten-thousand-fleets/18-fleet-combat.md` — the rule-to-code table, the one judgement this layer makes, the
+  board, and what is deliberately absent.
+
+**The judgement, stated plainly.** The design document says point defence uses "the same AP/AV maths" against the
+missile's AV. As this game has one mechanic, that is a 2D6 check at 8 + the missile's rating − the turrets' rating,
+clamped to 2–12, where the turrets' rating is their weapon rating plus one per extra mount. It is a reading, not a
+quotation; `interceptSalvo` is the single place to change it.
+
+**Bugs worth remembering.**
+
+- `resolveAttack` returns `undefined` when the target record has no arc of the name it is asked for, and this code
+  reads `undefined` as "no shot". The ark's fire was silently always a miss until `facingFor` chose `fore` for a
+  six-arc hull and `front` for a three-arc one.
+- A hull must never be given a section its record has no armour for. Sections are derived from the record, not
+  invented; that is also why the destroyer's armour had to be fitted to 20,000 t rather than guessed.
+
+**What the layer does not do** (also in `18-fleet-combat.md`).
+
+- No vectors, map, position or heading. The range is fixed at 150,000 km with both sides closing, so every shot
+  strikes the fore section; the document's "vectors, lock, point defence" scenario is two thirds taught.
+- The ark answers with one laser, not its four lasers and six capital racks. Its salvos are never launched at the
+  player, and damage control, repairs and engineering are absent.
+- A squadron records line or screen for display only. Nothing says what a screen changes, and the layer invents no
+  bonuses for the fiction's formations.
+- A carrier cannot yet launch 'Mechs or marines into the boarding layer, and no scenario hands a space battle to a
+  ground one.

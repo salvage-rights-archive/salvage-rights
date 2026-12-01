@@ -1728,3 +1728,83 @@
   background: #070c12;
   border: 1px solid #14201c;
 }
+
+// The fleet layer's section board: two columns of hulls on a desktop, one on a phone, with the breach pips as the
+// thing the eye lands on. Nothing here is a map — at one light second the board is the battle.
+.tkf-fleet__boards {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  margin: 1rem 0;
+}
+
+.tkf-fleet__hull {
+  border: 1px solid #14201c;
+  background: #0a1114;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.tkf-fleet__hull--lost {
+  opacity: 0.55;
+}
+
+.tkf-fleet__hull-head h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.05rem;
+}
+
+.tkf-fleet__sections {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: 0.25rem 1rem;
+  padding: 0;
+  margin: 0.5rem 0;
+}
+
+.tkf-fleet__section {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-variant-numeric: tabular-nums;
+  border-bottom: 1px dotted #1d2b26;
+}
+
+.tkf-fleet__arc {
+  color: #9fb4ab;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+.tkf-fleet__pips {
+  color: #9fd2b4;
+  letter-spacing: 0.18em;
+}
+
+.tkf-fleet__av {
+  color: #d8e4de;
+}
+
+.tkf-fleet__order-row {
+  border-top: 1px solid #14201c;
+  padding: 0.5rem 0;
+}
+
+.tkf-fleet__order-row p {
+  margin: 0 0 0.4rem;
+}
+
+.tkf-fleet__log ol {
+  max-height: 14rem;
+  overflow-y: auto;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.tkf-fleet__verdict {
+  border: 1px solid #2c4a3d;
+  background: #0d1a15;
+  padding: 0.6rem 1rem;
+}
