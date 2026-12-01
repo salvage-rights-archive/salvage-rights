@@ -318,6 +318,14 @@ Worked kits:
 A four-person fireteam therefore costs 350–550 Requisition, which sits inside the existing scenario budgets
 (250–1,200). A mission's budget is the scenario's `budget`; a campaign carries unspent Requisition forward.
 
+**Built, 2026-12-01, the yard:** `src/contact/mission.ts` is the P2 engine — a pure, seeded mission over a 400 m
+square with two four-trooper stands, two cover walls and a hold objective. Every shot is `fireBurst` (that is,
+`resolveAttack`), a penetrator removes the damage in troopers, a non-penetrator is armour stress written back to the
+arc, and the clock, the marker and the casualties decide the winner. `ui/ContactMissionPage.tsx` plays it top-down
+with buttons, WASD and touch. The result it emits is the hand-off object from §2.3, unchanged, and the page copies
+it as JSON. What is *not* built: the 3D greybox still runs its own P1 scene rather than reading this state, and the
+copy is not yet pasted back into a live battle (P3).
+
 **Built, 2026-12-01:** `src/contact/kit.ts` (with `kit.test.ts`) carries the item and reload tables, the kilogram
 allowance, the overweight rule, the price formula and the refusals, plus the standard four-person fireteam. Three
 arithmetic slips in the tables above were corrected there rather than copied: the breacher kit sums to **18.1 kg**
@@ -339,7 +347,7 @@ fireteam prices at **440** Requisition: line 128, gunner 102, breacher 154, anti
 | --- | --- | --- | --- |
 | **P0 Tactical gaps** | Line of sight, presented arcs, cover from the line, altitude bands — **done in this change** (`rules/los.ts`, `rules/space3d.ts`, board and console wiring) | A blocked shot is refused with the blocking hex named; the arc is proposed from geometry; a space unit's range includes its altitude | 2 days |
 | **P1 Spike (in this app) — built** | One greybox yard, one box 'Mech, one weapon, pointer-lock and touch controls, HUD reading a real `PlayUnit` | Met: DR 5/4/3 on the sheet, four side hits at WR 4 take integrity 2 → 0 and destroy; chunk 929 kB, 247 kB gzip; 57 fps measured in a 390 px tab. Open: a real phone frame rate | 1 week |
-| **P2 Infantry slice** | 0.4 km contact zone, four troopers, kits from §4, one enemy fireteam, one objective, casualties and ammo reported; Hive Breach (§8) is the second mission | A 4-minute contact is winnable and losable on a phone with touch only; the report validates against the inbound schema | 6–8 weeks |
+| **P2 Infantry slice** — **playable yard built** | 0.4 km contact zone, four troopers a side, two cover walls, one marker, casualties and ammo reported. Played top-down at `…/tacticalis/contact`; the 3D greybox is not wired to it yet | Met in part: winnable and losable with touch or keyboard, and the report validates against the inbound schema (`contact/mission.test.ts`, `ui/ContactMissionPage.test.tsx`). Open: the four troopers are one stand rather than four bodies; Hive Breach is not the second mission yet; no 3D view of the same state | 6–8 weeks |
 | **P3 Hand-off** | Contact/result JSON, export and import in Tacticalis, contact prompts, after-action in the log | A real Tacticalis battle hands off and resumes with the counters changed and the log written | 2–3 weeks |
 | **P4 Cockpit** | First-person 'Mech, arc diagram on the MFD, battery banks, criticals as dead panels, torso twist | A full lance skirmish resolves with the table's arc numbers on screen | 8–12 weeks |
 | **P5 Boarding** | Zero-G corridor fight, hull breaches, the same stand rules | Boarding replaces the missing tabletop procedure without a new rule | 6 weeks |

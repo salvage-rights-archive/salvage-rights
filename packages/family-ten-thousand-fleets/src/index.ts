@@ -56,6 +56,13 @@ const tacticalisRoutes: FamilyRoute[] = [
     section: "play",
     load: () => import("./ui/ContactSpikePage"),
   },
+  {
+    // The P2 infantry slice: one yard, two fireteams, one marker. See docs/ten-thousand-fleets/16-first-person.md.
+    path: "contact",
+    label: "Contact (yard)",
+    section: "play",
+    load: () => import("./ui/ContactMissionPage"),
+  },
 ];
 
 // The roleplaying game, under /ten-thousand-fleets/rpg/<path>. It is a second game in this family, not a new family.
