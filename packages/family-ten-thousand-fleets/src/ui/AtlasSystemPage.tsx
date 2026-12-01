@@ -6,6 +6,7 @@ import {
   BODY_KIND_LABEL,
   POLITY_LABEL,
   bodiesOf,
+  distanceOf,
   systemById,
 } from "../data/galaxy";
 import { starById } from "../data/stars";
@@ -48,8 +49,21 @@ export default function AtlasSystemPage(): ReactNode {
   const bodies = bodiesOf(system);
   const real = starById(system.starId);
   const starClass = real === undefined ? undefined : STAR_CLASSES.find((entry) => entry.id === starClassOf(real.spectral));
-  const galactic = real === undefined ? undefined : galacticCoordinates(real);
-  const position = real === undefined ? undefined : galacticPosition(real);
+  // Canon distances win over the catalogue's parallax, so the chart and every figure on it follow the post.
+  const distanceLy = real === undefined ? undefined : distanceOf(system.id, real.distanceLy);
+  const fix =
+    real === undefined || distanceLy === undefined
+      ? undefined
+      : { ra: real.ra, dec: real.dec, distanceLy };
+  const galactic = fix === undefined ? undefined : galacticCoordinates(fix);
+  const position = fix === undefined ? undefined : galacticPosition(fix);
+  const distanceLabel = distanceLy === undefined ? "" : String(Number(distanceLy.toFixed(2)));
+  const parallaxNote =
+    distanceLy === undefined || real === undefined || real.distanceLy === 0
+      ? ""
+      : Math.abs(distanceLy - real.distanceLy) / real.distanceLy > 0.02
+        ? ` The canon figure overrides the catalogue's parallax of ${String(Number(real.distanceLy.toFixed(2)))} ly.`
+        : "";
 
   return (
     <div className="sr-page tkf">
@@ -158,8 +172,8 @@ export default function AtlasSystemPage(): ReactNode {
           <h2 id="atlas-star">The star</h2>
           <p>
             {real.name} — {real.designation}. A {real.spectral} star in{" "}
-            {real.constellation === "" ? "the sky" : real.constellation}, {String(real.distanceLy)} light years from
-            Sol.
+            {real.constellation === "" ? "the sky" : real.constellation}, {distanceLabel} light years from Sol.
+            {parallaxNote}
           </p>
           <dl className="tkf-facts">
             <div>

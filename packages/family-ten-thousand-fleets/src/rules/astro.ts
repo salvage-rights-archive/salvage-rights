@@ -89,7 +89,7 @@ export const MAP_PLATE = {
 export const MAP_LOG_ORIGIN_LY = 10;
 
 /**
- * The radial scale is logarithmic, because the charted systems run from Ross 128 at 11 ly to Senja at 1,194 ly. A
+ * The radial scale is logarithmic, because the charted systems run from Ross 128 at 11 ly to Senja at 1,196 ly. A
  * linear plate would put every near system in one pixel. Bearings stay true; only distance is compressed.
  */
 export const radialPixels = (lightYears: number): number =>
