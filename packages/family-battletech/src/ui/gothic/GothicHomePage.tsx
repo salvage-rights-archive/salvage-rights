@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
 import { Link, useNavigate } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE } from "../../data/chassis";
-import { bookName, bvLabel, GOTHIC_EDITIONS } from "../../data/editions";
+import { bookName, bvHint, bvLabel, GOTHIC_EDITIONS } from "../../data/editions";
 import { GOTHIC_BOX_SPECS, gothicBoxMechs } from "../../data/gothic-units";
 import { GOTHIC, GOTHIC_BASE, baseOf } from "../../data/rulesets";
 import { configurationChoices, setEra, setYear } from "../../rules/availability";
@@ -216,6 +216,8 @@ export default function GothicHomePage() {
   };
 
   const rows = entries.filter((entry) => entry.record !== undefined || entry.unreadable !== undefined);
+  /** The saved list prints the bare label only on a readable row; the box list below carries the spelled-out line when it does not. */
+  const savedBv = rows.some((entry) => entry.record !== undefined);
   const exportable = entries.filter((entry) => entry.record !== undefined);
 
   return (
@@ -240,6 +242,7 @@ export default function GothicHomePage() {
         <h2 id="bt-saved" ref={headingRef} tabIndex={-1}>
           Your Gothic 'Mechs
         </h2>
+        {savedBv && <p className="bt-hint">{bvHint(rows.map((entry) => entry.record?.editionId))}</p>}
         {storage && rows.length === 0 ? (
           <p ref={emptyRef} tabIndex={-1}>
             No Gothic 'Mechs saved yet.
@@ -346,6 +349,7 @@ export default function GothicHomePage() {
       <section className="bt-section" aria-labelledby="bt-box">
         <h2 id="bt-box">Start from a box 'Mech</h2>
         <p className="bt-hint">Each one is saved as a copy of your own, and opens in the editor.</p>
+        {!savedBv && <p className="bt-hint">{bvHint(["gothic"])}</p>}
         {BOX_GROUPS.map((group) => (
           <div key={group.chassis} role="group" aria-label={group.chassis}>
             <h3>{group.chassis}</h3>

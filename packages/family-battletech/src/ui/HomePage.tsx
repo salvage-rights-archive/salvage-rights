@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE, MECH_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { MechType } from "../data/chassis";
 import { baseOf, CLASSIC } from "../data/rulesets";
-import { ALL_EDITIONS, DEFAULT_EDITION, bookName, offeredEditions, bvLabel, editionName } from "../data/editions";
+import { ALL_EDITIONS, DEFAULT_EDITION, bookName, offeredEditions, bvHint, bvLabel, editionName } from "../data/editions";
 import { configurationAvailable, configurationChoices, eraOutside, erasForTechBase, erasOfYear, setEra, setYear, typeAvailable } from "../rules/availability";
 import type { When } from "../rules/availability";
 import { eraChoice, eraFull, eraList, useEraRoom } from "./eraChoice";
@@ -592,6 +592,7 @@ export default function HomePage() {
         <h2 id="bt-saved" ref={headingRef} tabIndex={-1}>
           Your 'Mechs
         </h2>
+        {entries.length > 0 && <p className="bt-hint">{bvHint(entries.map((entry) => entry.record?.editionId ?? entry.chassis?.editionId))}</p>}
         {storage && entries.length === 0 ? (
           <div className="bt-empty">
             {/* Decorative: the line below says what the empty bay means. Terms: ../artwork/NOTICE.md. */}

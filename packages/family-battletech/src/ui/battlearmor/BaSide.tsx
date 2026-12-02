@@ -8,7 +8,7 @@ import type { Catalog } from "../../rules/catalog";
 import { Disclosure, Rows, cbills } from "../editor/CalculatorPanel";
 import { OfficialMark, OfficialMarkPanel } from "../editor/Marks";
 import type { BaOnEdit } from "./edit";
-import { bvLabel } from "../../data/editions";
+import { bvLabel, bvSpelled } from "../../data/editions";
 
 const GROUPS: { level: BaFinding["level"]; title: string }[] = [
   { level: "error", title: "Errors" },
@@ -59,7 +59,7 @@ export function BaCalc({ record, catalog }: { record: BaRecord; catalog: Catalog
   const cost = useMemo(() => unitCost(record, catalog), [record, catalog]);
   return (
     <section className="bt-panel bt-calc" aria-labelledby="ba-calc">
-      <h2 id="ba-calc">{`${bvLabel(record.editionId)} (Battle Value ${bvLabel(record.editionId).slice(2)}) and cost`}</h2>
+      <h2 id="ba-calc">{`${bvSpelled(record.editionId)} and cost`}</h2>
       <p>
         <strong>{`${bvLabel(record.editionId)} ${number(bv.total)}`}</strong>
         {` for the ${String(record.troopers)} suits, ${number(bv.perSuit)} each.`}

@@ -22,7 +22,7 @@ import { OfficialMark, OfficialMarkPanel } from "../editor/Marks";
 import ProtoDiagram from "./ProtoDiagram";
 import { locationDomId, mountDomId, mountFor, pickerLabel, setChassis } from "./edit";
 import type { ProtoOnEdit } from "./edit";
-import { bvLabel } from "../../data/editions";
+import { bvLabel, bvSpelled } from "../../data/editions";
 
 const num = (n: number): string => String(tidy(n));
 const money = (n: number): string => `${n.toLocaleString("en-US")} C-bills`;
@@ -309,7 +309,7 @@ export function RatingPanel({ record, catalog }: { record: ProtoRecord; catalog:
   const weight = useMemo(() => tally(record, catalog), [record, catalog]);
   return (
     <section className="bt-panel bt-calc" aria-labelledby="pm-rating">
-      <h2 id="pm-rating">{`Weight, ${bvLabel(record.editionId)} (Battle Value ${bvLabel(record.editionId).slice(2)}) and cost`}</h2>
+      <h2 id="pm-rating">{`Weight, ${bvSpelled(record.editionId)} and cost`}</h2>
       <p>
         <strong data-testid="pm-bv">{`${bvLabel(record.editionId)} ${String(bv.total)}`}</strong>
         {" for a Gunnery 4 pilot. "}
