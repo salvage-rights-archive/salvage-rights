@@ -27,7 +27,7 @@ export const MASTER_RULES_REVISED_LIST: readonly (readonly [id: string, page: nu
   ...page(122, [
     "srm-2-is", "ammo-srm-2-is", "srm-4-is", "ammo-srm-4-is", "srm-6-is", "ammo-srm-6-is", "streak-srm-2-is", "ammo-streak-srm-2-is",
     "streak-srm-4-is", "ammo-streak-srm-4-is", "streak-srm-6-is", "ammo-streak-srm-6-is", "arrow-iv-is", "ammo-arrow-iv-is",
-    "ammo-arrow-iv-cluster-is", "sniper-artillery-is", "ammo-sniper-artillery-is", "thumper-artillery-is", "ammo-thumper-artillery-is", "a-pods-is",
+    "sniper-artillery-is", "ammo-sniper-artillery-is", "thumper-artillery-is", "ammo-thumper-artillery-is", "a-pods-is",
     "artemis-iv-is", "beagle-active-probe-is", "case-is", "c3-computer-master-is", "c3-computer-slave-is", "guardian-ecm-suite-is", "hatchet-is",
     "improved-c3-computer-is", "double-heat-sink-is", "heat-sink-is", "masc-is", "sword-is", "tag-is", "targeting-computer-is", "tsm-is",
     "er-large-laser-clan", "er-medium-laser-clan", "er-small-laser-clan", "er-micro-laser-clan", "heavy-large-laser-clan", "heavy-medium-laser-clan",
@@ -45,7 +45,7 @@ export const MASTER_RULES_REVISED_LIST: readonly (readonly [id: string, page: nu
     "ammo-he-atm-clan", "lrm-5-clan", "ammo-lrm-5-clan", "lrm-10-clan", "ammo-lrm-10-clan", "lrm-15-clan", "ammo-lrm-15-clan", "lrm-20-clan",
     "ammo-lrm-20-clan", "narc-missile-beacon-clan", "ammo-narc-missile-beacon-clan", "srm-2-clan", "ammo-srm-2-clan", "srm-4-clan", "ammo-srm-4-clan",
     "srm-6-clan", "ammo-srm-6-clan", "streak-srm-2-clan", "ammo-streak-srm-2-clan", "streak-srm-4-clan", "ammo-streak-srm-4-clan",
-    "streak-srm-6-clan", "ammo-streak-srm-6-clan", "arrow-iv-clan", "ammo-arrow-iv-clan", "ammo-arrow-iv-cluster-clan", "sniper-artillery-clan",
+    "streak-srm-6-clan", "ammo-streak-srm-6-clan", "arrow-iv-clan", "ammo-arrow-iv-clan", "sniper-artillery-clan",
     "ammo-sniper-artillery-clan", "thumper-artillery-clan", "ammo-thumper-artillery-clan", "active-probe-clan", "light-active-probe-clan",
     "a-pods-clan", "artemis-iv-clan", "case-clan", "double-heat-sink-clan", "heat-sink-clan", "ecm-suite-clan", "masc-clan", "tag-clan",
     "light-tag-clan", "targeting-computer-clan",
