@@ -26,7 +26,7 @@ const noSidewaysScroll = async (page: Page, where: string) => {
 /** Picks the edition on the Classic home and builds a 50-ton BattleMech under it. */
 async function buildUnderTheEdition(page: Page, name: string) {
   await page.goto(HOME);
-  await page.getByLabel("Edition").selectOption("master-rules-revised");
+  await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Tonnage").selectOption("50");
@@ -36,8 +36,8 @@ async function buildUnderTheEdition(page: Page, name: string) {
 
 test("pick Master Rules, Revised, see a form without a rules level, year or era, and build a 50-ton 'Mech with BV1 and the book's cost cite", async ({ page }) => {
   await page.goto(HOME);
-  await expect(page.getByLabel("Edition").locator("option")).toHaveText(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules, Revised"]);
-  await page.getByLabel("Edition").selectOption("master-rules-revised");
+  await expect(page.getByLabel("Edition", { exact: true }).locator("option")).toHaveText(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules, Revised"]);
+  await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   await expect(page.getByText(/^Play: BattleTech Master Rules, Revised Edition/)).toBeVisible();
   await expect(form.getByLabel("Type", { exact: true }).locator("option")).toHaveText(["BattleMech", "OmniMech"]);
@@ -47,7 +47,7 @@ test("pick Master Rules, Revised, see a form without a rules level, year or era,
   for (const label of ["Rules level", "Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
   // The pick is kept after a reload.
   await page.reload();
-  await expect(page.getByLabel("Edition")).toHaveValue("master-rules-revised");
+  await expect(page.getByLabel("Edition", { exact: true })).toHaveValue("master-rules-revised");
 
   await buildUnderTheEdition(page, "Hammer");
   await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
@@ -111,7 +111,54 @@ test("the edition's home, editor and sheet have no axe violations in either them
   }
   // The form with the edition picked, the page the player starts from.
   await page.goto(`${DEV}${home}`);
-  await expect(page.getByLabel("Edition")).toHaveValue("master-rules-revised");
+  await expect(page.getByLabel("Edition", { exact: true })).toHaveValue("master-rules-revised");
   await expect(page.getByRole("form", { name: "Build a new one" }).getByLabel("Tonnage")).toBeVisible();
   await noSidewaysScroll(page, "the new-unit form at 320 px");
+});
+
+test("copy a unit to Total Warfare and back, from the editor and from the saved list, with the dialog labelled, scanned and closing on Escape", async ({ page }) => {
+  test.setTimeout(120_000);
+  await buildUnderTheEdition(page, "Relay");
+  await page.getByRole("button", { name: "Add equipment" }).click();
+  const picker = page.getByRole("dialog");
+  await picker.getByLabel("Search by name").fill("medium laser");
+  await picker.getByRole("button", { name: /^Medium Laser/ }).first().click();
+  await expect(picker).toHaveCount(0);
+  const copyButton = page.getByRole("button", { name: "Copy to another edition" });
+  // Unsaved changes: the copy waits for Save.
+  await expect(copyButton).toBeDisabled();
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+
+  // The dialog: labelled, focus on the edition list, Escape closes it and focus returns to the button.
+  await copyButton.click();
+  const dialog = page.getByRole("dialog", { name: /^Copy Relay to another edition$/ });
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByLabel("Copy to")).toBeFocused();
+  await expect(dialog.getByLabel("Copy to").locator("option")).toHaveText(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual"]);
+  await expect(dialog).toContainText("has everything this unit uses");
+  const results = await new AxeBuilder({ page }).analyze();
+  expect(results.violations, "the copy dialog").toEqual([]);
+  await page.keyboard.press("Escape");
+  await expect(dialog).toHaveCount(0);
+  await expect(copyButton).toBeFocused();
+
+  // To Total Warfare: the copy opens under it, with the level and fields that edition asks.
+  await copyButton.click();
+  await dialog.getByLabel("Copy to").selectOption("total-warfare");
+  await dialog.getByRole("button", { name: "Make the copy" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Relay (copy)");
+  await expect(page.getByText("Built under: Total Warfare / TechManual")).toBeVisible();
+  await expect(page.getByLabel("Rules level")).toBeVisible();
+
+  // And back, from the saved list.
+  await page.goto(HOME);
+  const row = page.getByRole("listitem").filter({ hasText: "Relay (copy)" });
+  await row.getByRole("button", { name: "Copy to another edition: Relay (copy)" }).click();
+  const back = page.getByRole("dialog", { name: /^Copy Relay \(copy\) to another edition$/ });
+  await back.getByLabel("Copy to").selectOption("master-rules-revised");
+  await back.getByRole("button", { name: "Make the copy" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Relay (copy) (copy)");
+  await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
+  for (const label of ["Rules level", "Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
 });

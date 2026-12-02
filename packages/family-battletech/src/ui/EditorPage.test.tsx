@@ -563,3 +563,49 @@ describe("The 'Mech editor under Master Rules, Revised", () => {
     for (const label of ["Rules level", "Year", "Era"]) expect(within(card).getByLabelText(label), label).toBeTruthy();
   });
 });
+
+describe("The 'Mech editor: copy to another edition", () => {
+  const tw = (): MechRecord => bipedRecord({ id: "tw-copy", editionId: "total-warfare", year: 3025, rulesLevel: "introductory", mounts: [mount("m", "light-ppc-is", "RA", 0)] });
+
+  it("copies the saved unit to the chosen edition, says what it lacks first, and opens the copy in its own editor", async () => {
+    const user = userEvent.setup();
+    const storage = await openFamilyStorage();
+    await storage.save(tw());
+    await open("tw-copy");
+    const button = await screen.findByRole("button", { name: "Copy to another edition" });
+    await user.click(button);
+    const dialog = await screen.findByRole("dialog", { name: /^Copy .* to another edition$/ });
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    expect(within(within(dialog).getByRole("list", { name: "What Master Rules, Revised does not have" })).getByText("Light PPC")).toBeTruthy();
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    await waitFor(async () => {
+      expect(await storage.list()).toHaveLength(2);
+    });
+    const copy = (await storage.list()).flatMap((e) => (e.record ? [e.record] : [])).find((r) => r.id !== "tw-copy");
+    expect(copy).toMatchObject({ editionId: "master-rules-revised", rulesLevel: "standard", year: null });
+    expect(await screen.findByText("Built under: Master Rules, Revised")).toBeTruthy();
+    expect((await stored("tw-copy"))?.editionId).toBe("total-warfare");
+  });
+
+  it("waits for Save while there are unsaved changes, and Escape closes the dialog and returns focus to the button", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).save(tw());
+    await open("tw-copy");
+    const button = await screen.findByRole<HTMLButtonElement>("button", { name: "Copy to another edition" });
+    await user.click(button);
+    await screen.findByRole("dialog");
+    await user.keyboard("{Escape}");
+    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(document.activeElement).toBe(button);
+    await user.clear(await field("Model"));
+    await user.type(await field("Model"), "TW-9");
+    expect(button.disabled).toBe(true);
+  });
+
+  it("is not offered for a Gothic unit", async () => {
+    await (await openFamilyStorage()).save(bipedRecord({ id: "g-1", editionId: "gothic", year: 3015, rulesLevel: "standard", mounts: [] }));
+    await open("g-1");
+    await screen.findByRole("heading", { level: 1 });
+    expect(screen.queryByRole("button", { name: "Copy to another edition" })).toBeNull();
+  });
+});
