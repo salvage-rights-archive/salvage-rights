@@ -201,6 +201,16 @@ export const TORSO_COCKPIT_BV: Sourced & { cockpit: string; armorFactor: number;
   finalFactor: 0.95,
 };
 
+/** A BattleMech Interface Cockpit multiplies the Final BV by 1.30, and a 'Mech with one and no gyro is counted as having a standard gyro (IO:AE printed p.187, Machina Domini
+ * Interface). The equipment table's line for the cockpit (p.190) prints a step off each skill instead; the rules text is followed, as for the superheavy gyro. */
+export const INTERFACE_COCKPIT_BV: Sourced & { cockpits: string[]; finalFactor: number; gyrolessCountsAs: string } = {
+  cite: { book: IO, page: 187 },
+  checked: "page",
+  cockpits: ["interface", "interface-clan"],
+  finalFactor: 1.3,
+  gyrolessCountsAs: "standard",
+};
+
 /** Target Movement Modifier by hexes moved (Attack Modifiers Table, Total Warfare p. 117): [most hexes in the band, modifier]. Jumping adds 1. */
 export const TARGET_MODIFIER: Sourced & { bands: [number, number][]; jumpBonus: number } = {
   cite: { book: TW, page: 117 },
