@@ -8,7 +8,7 @@ import { HANDLER } from "../../data/gothic";
 import { GOTHIC_BASE } from "../../data/rulesets";
 import { checkForce, duplicateForce, initiativeModifiers, newForce, newForceMech, newForceUnit, unitStats } from "../../rules/abomination";
 import type { AbominationUnit, ForceMech, ForceUnit, GothicForce } from "../../rules/abomination";
-import { battleValue } from "../../rules/bv";
+import { battleValueOf } from "../../rules/battle-value";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { withLevel } from "../../rules/levels";
@@ -465,7 +465,7 @@ function ForceBuilder({ initial, roster, storage, catalog }: { initial: GothicFo
   };
 
   const bv = useMemo(
-    () => force.mechs.reduce((sum, m) => { const record = recordOf(m.recordId); return record ? sum + battleValue(record, catalog, { gunnery: m.gunnery, piloting: m.piloting }).total : sum; }, 0),
+    () => force.mechs.reduce((sum, m) => { const record = recordOf(m.recordId); return record ? sum + battleValueOf(record, catalog, { gunnery: m.gunnery, piloting: m.piloting }).total : sum; }, 0),
     [force.mechs, recordOf, catalog],
   );
   // A 'Mech carrying an item with no printed Battle Value (the Light Blazer) has an inferred figure; the editor says so and so do we.

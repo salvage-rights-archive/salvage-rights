@@ -1,6 +1,7 @@
 import { cleanup, render } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import { gothicBoxMechs } from "../../data/gothic-units";
+import { battleValueOf } from "../../rules/battle-value";
 import { battleValue } from "../../rules/bv";
 import { loadCatalog } from "../../rules/catalog";
 import { makeClean, mordelBiped, mordelQuad, mordelWith, tripodRecord } from "../../rules/fixtures";
@@ -244,6 +245,30 @@ describe("Printed sheet conventions", () => {
   });
 });
 
+
+describe("The Battle Value on the sheet under Master Rules, Revised", () => {
+  it("carries the BV1 figure and label for a 'Mech, and BV2's under the current edition", async () => {
+    const catalog = await loadCatalog();
+    const record = await recordOf(mordelBiped());
+    delete record.source;
+    const old = { ...record, editionId: "master-rules-revised" };
+    const facts = sheetFacts(old, catalog);
+    const figure = (bv: { complete: boolean; total: number }) => `${bv.complete ? "" : "at least "}${bv.total.toLocaleString("en-US")}`;
+    expect(facts.bvLabel).toBe("BV1");
+    expect(facts.battleValue).toBe(figure(battleValueOf(old, catalog)));
+    expect(battleValueOf(old, catalog).total).not.toBe(battleValue(old, catalog).total);
+    const current = sheetFacts(record, catalog);
+    expect(current.bvLabel).toBe("BV2");
+    expect(current.battleValue).toBe(figure(battleValue(record, catalog)));
+  });
+  it("prints no Battle Value for an OmniMech base, as under the current rules", async () => {
+    const catalog = await loadCatalog();
+    const record = await recordOf(mordelBiped());
+    delete record.source;
+    const base = { ...record, editionId: "master-rules-revised", omni: { chassisId: "o", configurationId: "a", code: "Base", isBase: true as const, baseHeatSinks: 10, baseMountIds: [] } };
+    expect(sheetFacts(base, catalog).battleValue).toBe("—");
+  });
+});
 
 describe("The Gothic record sheet", () => {
   const box = async (model: string) => {

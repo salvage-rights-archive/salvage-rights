@@ -6,7 +6,7 @@ import type { KeyboardEvent } from "react";
 import { bvLabel, bvSpelled } from "../../data/editions";
 import { locationName } from "../../rules/mech";
 import type { LocationCode, MechRecord } from "../../rules/mech";
-import { battleValue } from "../../rules/bv";
+import { battleValueOf } from "../../rules/battle-value";
 import { unitCost } from "../../rules/cost";
 import type { Catalog } from "../../rules/catalog";
 import {
@@ -320,7 +320,7 @@ export function CompareView({ chassis, catalog }: { chassis: OmniChassis; catalo
       chassis.configurations.flatMap((c) => {
         const record = resolveConfiguration(chassis, c.id);
         if (!record) return [];
-        const bv = battleValue(record, catalog);
+        const bv = battleValueOf(record, catalog);
         const cost = unitCost(record, catalog);
         const { items } = equipmentItems(record, catalog);
         const heat = record.mounts.reduce((sum, m) => {
