@@ -2905,3 +2905,38 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** What the panel decides, and whether the finding against Khan is insubordination, desertion in the face of the enemy, or both. What happens to Vijay's career — the record now carries a first-year's opinion of his command. Whether Arc's testimony is held against him by Iyer, which later chapters answer. And whether Khan's grief defence succeeds on any count.
 
 **Not added.** The Patreon and Discord blocks, the quirky-family promotion, the author's note on West Point procedure and the UCMJ, and the cast list's jokes ("Not coming out of this whole thing smelling like roses", "You can't handle the truth!") are apparatus and commentary.
+
+## Chapter 64 — Tarquin Radecki
+
+**Stated.** January 23, 2848, Auctoritas Station, Terra. Altair's POV — the first chapter in the serial told from the emperor's own head.
+
+**The committee.** A dozen senators of the **Imperial Senate Committee for Intelligence and Security** sit in the emperor's office, behind a desk of solid California redwood whose grain has been shaped into a waterfall. **Monica Yarborough** answers the questions; **Wik Void Skimmer** presides over the intelligence; and the chair is **U'ilani**, matriarch of Alu, a hundred and four years old, twenty-seven times a grandmother, and the only person in the room who pats the empress's hand. Tarquin Radecki, senior senator of Proxima Centauri, wants every world bordering Singularity space reinforced, on the theory that mechs built to fight the Na'xir could be turned on the Imperium, and sneers that sixty-two years of peace does not make the Singularity an ally. Altair, who has never forgotten that the Singularity's ancestors were imperial citizens, keeps his temper and promises to pass the concern to the admiralty, which is not the committee's business.
+
+**What intelligence has.** The back channel died with **Marten Rensburg** — "our voice of reason on their board" — and with it the prospect of Autenrieth-Fujita and Livingston-Baylies selling the Imperium solid-state batteries and munitions. In its place, good news of a kind: a new high-level asset inside the Singularity reports that **Livingston-Baylies is turning out mech parts, "just not for us. Some new production model."** The Singularity sees the Na'xir threat and means to defend its own systems rather than supply imperial ones.
+
+**The empress arrives.** A guard whispers that she is on her way and "rather upset about the latest news from Vidako"; U'ilani clears the room without being asked, and stays only long enough to invite Cordelia to visit at the weekend. Cordelia keeps Radecki behind. She swears in **French** — "C'est de la foutaise" — which is how Altair knows she is genuinely angry rather than performing, and plays him two recordings.
+
+**The recordings.** The first is Cassie at a **New Toledo** spaceport, hair cropped close and no wig, in cadet uniform, holding hands with a boy the emperor has never met, while the press shout about duels and games; asked whether she cares about either man, she turns and kisses Arc for the cameras. The second is dated **11 January**: **Rebecca Cuevas** interviews Fletcher Radecki at a bar, and he says he is waiting for "his second to give me the final location", that "the only one who can do that right now is my opponent", and that the fight will be **on Chel** — a concession, because first-year cadets have not started zero-g training. Asked whether two years' less experience makes the duel a complicated suicide, he does not argue.
+
+**The price.** Radecki denies approving any of it, defends his son's account — that Arc called Fletcher "a fucking bastard" and lunged at him, and had to be pulled off by other cadets, including the princess — and then, when Altair asks what it would take, drops the pretence entirely: a public apology, Cassie's public repudiation of Arc, and **Senator Lipień** in the next vacancy on the appropriations committee. He is courteous about it. His son has the experience, the better machine and the ground, he says; the boy will likely kill Arc, the recording will be circulated across the Imperium, and the embarrassment will hobble any hope Cassie has of the throne. "You will find that, while I make a very bitter enemy, Your Imperial Highness, I can be just as effective an ally."
+
+
+**Matched already.** The Senate as an institution, its power over budgets and confirmations, and Radecki's son offering a block of votes for an admiral's confirmation (`11-`, ch. 38); Senator Lipień as Proxima's junior senator and Radecki's one-time protégée (`11-`); U'ilani as matriarch and senator, a hundred and four and twenty-seven times a grandmother (`species/alukan.md`); Monica Yarborough and Void Skimmer (`22-cast.md`); Auctoritas Station and Terra (`11-` §2); the duel's law and its second-backed procedure (`11-`, chs. 34, 41, 43); Fletcher Radecki's character and his media instinct (`22-cast.md`, ch. 38); the empress's gene-modification and her habit of treating Cassie's affairs as a security matter (`22-cast.md`, ch. 50); Chel as Vidako's moon and the academy's training ground (`11-` §2, `04-`).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The intelligence committee** | A dozen senators, chaired by the matriarch of Alu, oversight not policy | `11-` §1 |
+| **Senator Tarquin Radecki** | Senior senator of Proxima, Fletcher's father, and his price | `22-cast.md` |
+| **Rensburg's death and the back channel** | "Our voice of reason on their board", and the arms sales that died with him | `09-` |
+| **Livingston-Baylies' new line** | Mech parts for "some new production model", not for the Imperium | `09-` |
+| **Four children** | "All four of their children" — two more than the serial names | `11-` §4 |
+| **The ground is Chel** | Conceded because first-years have not begun zero-g training | `11-` §4, `12-` §6 |
+| **Rebecca Cuevas** | The reporter who interviews Fletcher and presses Cassie at the spaceport | `11-` §4 |
+| **The kiss** | Cassie answers the "playing games" question in front of the cameras | `11-` §4 |
+| **Cordelia's French** | Swearing in French is the tell that the performance is over | `22-cast.md` |
+
+**Open.** Whether Altair pays any part of Radecki's price; what the new Singularity asset is and who runs it; whether Livingston-Baylies' "new production model" reaches the Imperium's enemies; and who the other two imperial children are.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, and the author's note, which confirms the duel is volume two's climax and that a reaction chapter follows before the book ends.
