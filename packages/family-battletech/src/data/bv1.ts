@@ -102,8 +102,8 @@ export const C3 = {
   ids: ["c3-computer-master-is", "c3-computer-slave-is", "improved-c3-computer-is"],
   artillery: ["arrow-iv", "long-tom-artillery", "sniper-artillery", "thumper-artillery"],
 };
-/** Artemis IV: the BV of the launcher it is on goes up by this share, its ammunition does not (note B, pp. 157-158). It serves a standard LRM or SRM launcher (p. 131). */
-export const ARTEMIS = { page: 157, factor: 1.2, ids: ["artemis-iv-is", "artemis-iv-clan"], launchers: /^(lrm|srm)-\d+-(is|clan)$/ };
+/** Artemis IV: the BV of the launcher it is on goes up by this share, its ammunition does not (note B, pp. 157-158). It serves a standard LRM or SRM launcher, a single-shot one included (p. 131). */
+export const ARTEMIS = { page: 157, factor: 1.2, ids: ["artemis-iv-is", "artemis-iv-clan"], launchers: /^(lrm|srm)-\d+(-os)?-(is|clan)$/ };
 /** Arrow IV with homing missiles and a TAG (or, for the Inner Sphere, a C3 master) in play together: 200 points on the final BV (note A, pp. 157-158). */
 export const TAG_ARROW = {
   page: 157,
@@ -220,10 +220,16 @@ for (const [key, entry] of BY_KEY) {
   const stem = (m?.[1] ?? key).replace(/-x-ac$/, "-x");
   AMMO.set(`ammo-${stem}${m?.[2] ?? ""}`, { ammoBv: entry.ammoBv, pages: entry.pages });
 }
+/** Ammunition that is another round for a weapon whose table figure it shares: Arrow IV has two basic missile types, standard and homing (pp. 131-132), and the tables print one ammunition figure. */
+const AMMO_OF_THE_SAME_WEAPON: Record<string, string> = { "ammo-arrow-iv-homing": "ammo-arrow-iv" };
+/** Artemis-capable missile ammunition is an ordinary missile for every game purpose but price (p. 131), and note B (pp. 157-158) keeps only the ammunition out of the Artemis IV x1.2: it is worth
+ * what the ammunition of the launcher it feeds is, which only the record knows (rules/bv1.ts). */
+export const ARTEMIS_AMMO = { stem: "ammo-artemis-capable", page: 131 };
 /** The ammunition entry of a catalog ammunition row, or undefined when the tables print no figure for it. */
 export function bv1AmmoEntry(id: string): Bv1AmmoEntry | undefined {
   const base = /-(is|clan)$/.exec(id)?.[0] ?? "";
-  const stem = stemOf(id).replace(/-(half|cluster)$/, "");
+  const named = stemOf(id).replace(/-(half|cluster)$/, "");
+  const stem = AMMO_OF_THE_SAME_WEAPON[named] ?? named;
   return AMMO.get(`${stem}${base}`) ?? AMMO.get(stem);
 }
 
