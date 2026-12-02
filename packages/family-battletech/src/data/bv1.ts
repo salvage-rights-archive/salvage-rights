@@ -1,0 +1,245 @@
+// Battle Value 1: the figures of BattleTech Master Rules, Revised Edition (FanPro 35000), printed pp. 152-159, read against the page
+// images (audit, reader C, section 2; the Target Movement Modifiers on p. 33). This is a different system from the current Battle Value
+// (data/bv.ts, TechManual's), and its tables stand alone: no figure here is read from that file, whether or not the two happen to agree.
+// An item the tables print no figure for is simply absent, and the calculation (rules/bv1.ts) says so. Nothing here quotes the book.
+//
+// Weapon and equipment rows are [key, item BV, ammunition BV a ton, single-shot BV]. A key is a catalog id without its tech base ending
+// (`-is`, `-clan`) where the Inner Sphere and Clan tables print the same figures, and the full id where they differ.
+
+export const BV1_BOOK = "BattleTech Master Rules, Revised Edition";
+/** The pages of the system: the method pp. 152-154, the tables pp. 156-158, the skill multipliers p. 158, the worked example p. 159. */
+export const BV1_PAGES = { first: 152, last: 159, method: 152, factors: 153, tables: 156, skill: 158, example: 159 };
+
+// ---------------------------------------------------------------------------------------------------------------------------------
+// Step 1: Defensive Battle Rating (pp. 152-153)
+// ---------------------------------------------------------------------------------------------------------------------------------
+export const DEFENSIVE = {
+  page: 152,
+  /** Each armor point counts this many. */
+  armorFactor: 2,
+  /** Each internal structure point counts this many, by engine type (p. 152). An engine type not here has no printed rate. */
+  structureFactor: { standard: 1.5, xl: 0.75, light: 1.125, "xl-clan": 1.125 } as Record<string, number>,
+  /** Points off for each ton of explosive ammunition (p. 153), and the tons a Gauss rifle counts as. */
+  explosivePerTon: 20,
+  gaussTons: 1,
+  /** Points off for each heat point the heat sinks cannot dissipate (p. 153). */
+  heatPoint: 5,
+  /** The running total never falls below this (p. 152). */
+  floor: 1,
+};
+/** Defensive Movement Factor by Target Movement Modifier +0 to +5 (p. 153). */
+export const DEFENSIVE_MOVEMENT_FACTOR = { page: 153, factors: [1.0, 1.1, 1.2, 1.3, 1.4, 1.5] };
+
+/** Target Movement Modifier of a unit by the hexes it moves, the Attack Modifiers Table of the combat chapter (p. 33): up to 2 hexes +0, 3-4 +1, 5-6 +2, 7-9 +3, 10 or more +4,
+ * and +1 more for a unit that jumped. `upTo` is the most hexes a band covers. */
+export const TARGET_MOVEMENT = {
+  page: 33,
+  bands: [
+    { upTo: 2, modifier: 0 },
+    { upTo: 4, modifier: 1 },
+    { upTo: 6, modifier: 2 },
+    { upTo: 9, modifier: 3 },
+    { upTo: Infinity, modifier: 4 },
+  ],
+  jumpBonus: 1,
+};
+
+/** The heat movement makes (pp. 20-21): walking 1, running 2, jumping 1 a hex and at least 3. */
+export const MOVEMENT_HEAT = { page: 21, walking: 1, running: 2, jumpPerHex: 1, jumpMinimum: 3 };
+
+/** Ammunition that is not explosive for the Defensive Battle Rating: Gauss rifle ammunition does not explode (p. 137), the rifle itself counts as a ton instead (p. 153). */
+export const INERT_AMMO = { page: 137, stems: ["ammo-gauss-rifle", "ammo-heavy-gauss-rifle", "ammo-light-gauss-rifle"] };
+export const GAUSS = { page: 153, stems: ["gauss-rifle", "heavy-gauss-rifle", "light-gauss-rifle"] };
+/** CASE: the rows that protect a location's explosive ammunition (p. 153). */
+export const CASE_STEMS = ["case"];
+
+/** Heat each weapon counts for the maximum potential heat (p. 153): Ultra doubled, Streak halved. A Rotary autocannon is counted for its six-shot burst (p. 132), our reading of the
+ * "most heat-intensive manner possible" of p. 153: the page names Ultra and Streak alone. Patterns on the catalog id. */
+export const HEAT_MULTIPLIER = {
+  page: 153,
+  ultra: { pattern: /^ultra-ac-/, factor: 2 },
+  streak: { pattern: /^streak-srm-/, factor: 0.5 },
+  rotary: { pattern: /^rotary-ac-/, factor: 6, page: 132 },
+};
+/** Stealth armor (p. 154): 10 more maximum potential heat in the heat efficiency step, and 0.2 more on the Speed Factor. */
+export const STEALTH = { page: 154, heat: 10, speedFactor: 0.2 };
+
+// ---------------------------------------------------------------------------------------------------------------------------------
+// Step 2: Offensive Battle Rating (pp. 153-154)
+// ---------------------------------------------------------------------------------------------------------------------------------
+/** Speed Factor by Running MP + Jumping MP (+1 with MASC or triple-strength myomer), 0 to 25 (p. 153). Beyond the table: ((total - 5) / 10 + 1) to the power 1.2, two decimals. */
+export const SPEED_FACTOR = {
+  page: 153,
+  table: [0.44, 0.54, 0.65, 0.77, 0.88, 1.0, 1.12, 1.24, 1.37, 1.5, 1.63, 1.76, 1.89, 2.02, 2.16, 2.3, 2.44, 2.58, 2.72, 2.86, 3.0, 3.15, 3.29, 3.44, 3.59, 3.74],
+  offset: 5,
+  divisor: 10,
+  exponent: 1.2,
+  decimals: 2,
+};
+/** An enhancement (MASC, triple-strength myomer) adds this much to the speed total (p. 153), and MASC doubles Walking MP for running (p. 145). */
+export const ENHANCED_MOVEMENT = { speedBonus: 1, mascRunFactor: 2, tsmWalkBonus: 1, tsmPage: 148, mascPage: 145 };
+
+/** What a rear-mounted weapon counts (p. 153): half. */
+export const REAR_FACTOR = 0.5;
+/** A targeting computer is worth this share of the BV of the weapons it links, rear ones halved, no ammunition (pp. 153, 158, notes D and E). */
+export const TARGETING_COMPUTER = {
+  page: 158,
+  share: 0.2,
+  ids: ["targeting-computer-is", "targeting-computer-clan"],
+  /** The weapons it links: lasers, PPCs, Gauss rifles and autocannon (p. 148); nothing else is helped by it. */
+  linked: [
+    /^(er-|heavy-)?(large|medium|small|micro)(-pulse)?-laser-(is|clan)$/,
+    /^(er-)?ppc-(is|clan)$/,
+    /^(light-|heavy-)?gauss-rifle-(is|clan)$/,
+    /^(ac-\d+|ultra-ac-\d+|rotary-ac-\d+|lb-\d+-x-ac)-(is|clan)$/,
+  ],
+};
+/** C3 master, slave and improved C3 (note D, p. 157): in a complete network, 35 percent of the BV of the unit's weapons (no ammunition, defensive equipment or artillery, rear ones halved) is
+ * added to the final BV. A record is worked as if its network were complete: the book makes the value depend on the fighting group, which a record does not know. */
+export const C3 = {
+  page: 157,
+  share: 0.35,
+  ids: ["c3-computer-master-is", "c3-computer-slave-is", "improved-c3-computer-is"],
+  artillery: ["arrow-iv", "long-tom-artillery", "sniper-artillery", "thumper-artillery"],
+};
+/** Artemis IV: the BV of the launcher it is on goes up by this share, its ammunition does not (note B, pp. 157-158). It serves a standard LRM or SRM launcher (p. 131). */
+export const ARTEMIS = { page: 157, factor: 1.2, ids: ["artemis-iv-is", "artemis-iv-clan"], launchers: /^(lrm|srm)-\d+-(is|clan)$/ };
+/** Arrow IV with homing missiles and a TAG (or, for the Inner Sphere, a C3 master) in play together: 200 points on the final BV (note A, pp. 157-158). */
+export const TAG_ARROW = {
+  page: 157,
+  points: 200,
+  tagIds: ["tag-is", "tag-clan", "light-tag-clan", "c3-computer-master-is"],
+  arrowStem: "arrow-iv",
+  homingAmmoStem: "ammo-arrow-iv-homing",
+};
+/** Items the tables give no BV of their own, though the defensive rules use them (note C, p. 157-158). */
+export const NO_BV_OF_THEIR_OWN = { page: 157, stems: ["case", "masc", "tsm"] };
+/** Equipment the book counts as defensive (p. 152): anti-missile systems with their ammunition, anti-personnel pods and ECM suites. Everything else is offensive. */
+export const DEFENSIVE_STEMS = ["ams", "a-pods", "guardian-ecm-suite", "ecm-suite"];
+/** The anti-missile system's ammunition, which is defensive with it. */
+export const DEFENSIVE_AMMO_STEMS = ["ammo-ams"];
+/** The physical weapons (the Other Equipment tables, pp. 157-158): damage times a factor. A hatchet does a club's damage, 1 for every 5 tons (p. 40); a sword's is 1 for every 10 tons,
+ * rounded up, and 1 more (p. 147). */
+export const PHYSICAL = {
+  page: 157,
+  rows: {
+    hatchet: { factor: 1.5, tonsPerPoint: 5, bonus: 0, damagePage: 40 },
+    sword: { factor: 1.725, tonsPerPoint: 10, bonus: 1, damagePage: 147 },
+  } as Record<string, { factor: number; tonsPerPoint: number; bonus: number; damagePage: number }>,
+};
+/** Artillery weapons, which the C3 share leaves out and which carry the two Arrow IV rules. */
+export const ARTILLERY_STEMS = C3.artillery;
+
+// ---------------------------------------------------------------------------------------------------------------------------------
+// Weapons and equipment (pp. 156-158)
+// ---------------------------------------------------------------------------------------------------------------------------------
+export type Bv1Row = readonly [key: string, bv: number, ammoBv?: number, oneShotBv?: number];
+export interface Bv1Group {
+  /** The printed pages of the table the rows are on. */
+  pages: readonly number[];
+  rows: readonly Bv1Row[];
+}
+
+export const BV1_ROWS: readonly Bv1Group[] = [
+  // Inner Sphere Weapons and Equipment BV, pp. 156-157: the rows whose figures differ from the Clan table's, or that the Clan table has no row for.
+  {
+    pages: [156, 157],
+    rows: [
+      ["er-large-laser-is", 163], ["er-medium-laser-is", 62], ["er-small-laser-is", 17], ["large-laser-is", 124], ["medium-laser-is", 46], ["small-laser-is", 9],
+      ["ppc-is", 176], ["er-ppc-is", 229], ["large-pulse-laser-is", 119], ["medium-pulse-laser-is", 48], ["small-pulse-laser-is", 12],
+      ["ac-2-is", 37, 5], ["ac-5-is", 70, 9], ["ac-10-is", 124, 15], ["ac-20-is", 178, 20],
+      ["heavy-gauss-rifle-is", 346, 43], ["gauss-rifle-is", 321, 37], ["light-gauss-rifle-is", 159, 20],
+      ["lb-2-x-ac-is", 42, 5], ["lb-5-x-ac-is", 83, 10], ["lb-20-x-ac-is", 237, 27],
+      ["rotary-ac-2-is", 118, 15], ["rotary-ac-5-is", 247, 31],
+      ["ultra-ac-2-is", 56, 7], ["ultra-ac-5-is", 113, 14], ["ultra-ac-10-is", 253, 29], ["ultra-ac-20-is", 282, 32],
+      ["lrm-5-is", 45, 6, 9], ["lrm-10-is", 90, 11, 18], ["lrm-15-is", 136, 17, 27], ["lrm-20-is", 181, 23, 36],
+      ["mrm-10-is", 56, 7, 11], ["mrm-20-is", 112, 14, 22], ["mrm-30-is", 168, 21, 34], ["mrm-40-is", 224, 28, 45],
+      ["rocket-launcher-10-is", 18], ["rocket-launcher-15-is", 23], ["rocket-launcher-20-is", 24],
+      ["streak-srm-2-is", 30, 4, 6], ["streak-srm-4-is", 59, 7, 12], ["streak-srm-6-is", 89, 11, 18],
+      ["ams-is", 32, 11], ["beagle-active-probe-is", 10], ["guardian-ecm-suite-is", 61], ["improved-narc-launcher-is", 75, 0, 15],
+    ],
+  },
+  // Clan Weapons and Equipment BV, pp. 157-158: likewise.
+  {
+    pages: [157, 158],
+    rows: [
+      ["er-large-laser-clan", 249], ["er-medium-laser-clan", 108], ["er-small-laser-clan", 31], ["er-micro-laser-clan", 7],
+      ["heavy-large-laser-clan", 243], ["heavy-medium-laser-clan", 76], ["heavy-small-laser-clan", 15], ["er-ppc-clan", 412],
+      ["large-pulse-laser-clan", 265], ["medium-pulse-laser-clan", 111], ["small-pulse-laser-clan", 24], ["micro-pulse-laser-clan", 12],
+      ["gauss-rifle-clan", 321, 33], ["heavy-machine-gun-clan", 6, 1], ["light-machine-gun-clan", 5, 1],
+      ["lb-2-x-ac-clan", 47, 6], ["lb-5-x-ac-clan", 93, 12], ["lb-20-x-ac-clan", 237, 33],
+      ["ultra-ac-2-clan", 62, 8], ["ultra-ac-5-clan", 123, 15], ["ultra-ac-10-clan", 211, 26], ["ultra-ac-20-clan", 337, 35],
+      ["atm-3-clan", 53, 14], ["atm-6-clan", 105, 26], ["atm-9-clan", 147, 36], ["atm-12-clan", 212, 52],
+      ["lrm-5-clan", 55, 7, 11], ["lrm-10-clan", 109, 14, 22], ["lrm-15-clan", 164, 21, 33], ["lrm-20-clan", 220, 27, 44],
+      ["streak-srm-2-clan", 40, 5, 8], ["streak-srm-4-clan", 79, 10, 16], ["streak-srm-6-clan", 119, 15, 24],
+      ["active-probe-clan", 12], ["light-active-probe-clan", 7], ["ams-clan", 63, 21], ["ecm-suite-clan", 61],
+    ],
+  },
+  // Rows both tables print with the same figures: keyed by the id without its tech base ending. Each is on the Inner Sphere page and the Clan page.
+  {
+    pages: [156, 157, 158],
+    rows: [
+      ["flamer", 6], ["vehicle-flamer", 5, 1], ["machine-gun", 5, 1], ["lb-10-x-ac", 148, 19],
+      ["srm-2", 21, 3, 4], ["srm-4", 39, 5, 8], ["srm-6", 59, 7, 12],
+      ["arrow-iv", 171, 11], ["long-tom-artillery", 171, 11], ["sniper-artillery", 86, 5], ["thumper-artillery", 40, 3],
+      ["a-pods", 1], ["narc-missile-beacon", 30, 0, 6],
+    ],
+  },
+];
+
+/** A catalog row's table entry. */
+export interface Bv1Entry {
+  bv: number;
+  ammoBv?: number;
+  oneShotBv?: number;
+  pages: readonly number[];
+}
+
+const stemOf = (id: string) => id.replace(/-(is|clan)$/, "");
+const BY_KEY = new Map<string, Bv1Entry>();
+for (const group of BV1_ROWS) for (const [key, bv, ammoBv, oneShotBv] of group.rows) BY_KEY.set(key, { bv, ammoBv, oneShotBv, pages: group.pages });
+
+/** The table entry of a weapon or equipment row: its full id, else the id without its tech base ending; a single-shot row ("lrm-5-os-is") is its launcher's entry. */
+export function bv1Entry(id: string): Bv1Entry | undefined {
+  return BY_KEY.get(id) ?? BY_KEY.get(stemOf(id));
+}
+/** The launcher a single-shot row is the one-shot form of ("lrm-5-os-is" is "lrm-5-is"), or undefined for any other row. */
+export const launcherOfOneShot = (id: string): string | undefined => (/-os-(is|clan)$/.test(id) ? id.replace("-os-", "-") : undefined);
+
+/** The ammunition BV a ton of an ammunition row is worth, by the weapon whose ammunition it is: the weapon's table entry gives the figure. A row's id is `ammo-` and its weapon's
+ * id (an LB-X weapon is "lb-2-x-ac", its ammunition "ammo-lb-2-x"), with `-half` for a half-ton bin and `-cluster` for the LB-X cluster round. The table prints one ammunition figure for an
+ * LB-X weapon, so its cluster round is worked at that figure (our reading of pp. 156-157). */
+export interface Bv1AmmoEntry {
+  ammoBv: number;
+  pages: readonly number[];
+}
+const AMMO = new Map<string, Bv1AmmoEntry>();
+for (const [key, entry] of BY_KEY) {
+  if (entry.ammoBv === undefined) continue;
+  const m = /^(.*?)(-is|-clan)?$/.exec(key);
+  const stem = (m?.[1] ?? key).replace(/-x-ac$/, "-x");
+  AMMO.set(`ammo-${stem}${m?.[2] ?? ""}`, { ammoBv: entry.ammoBv, pages: entry.pages });
+}
+/** The ammunition entry of a catalog ammunition row, or undefined when the tables print no figure for it. */
+export function bv1AmmoEntry(id: string): Bv1AmmoEntry | undefined {
+  const base = /-(is|clan)$/.exec(id)?.[0] ?? "";
+  const stem = stemOf(id).replace(/-(half|cluster)$/, "");
+  return AMMO.get(`${stem}${base}`) ?? AMMO.get(stem);
+}
+
+// ---------------------------------------------------------------------------------------------------------------------------------
+// BV Skill Multipliers (p. 158): Gunnery 0 to 7 by Piloting 0 to 7
+// ---------------------------------------------------------------------------------------------------------------------------------
+export const SKILL_MULTIPLIER: { page: number; rows: readonly (readonly number[])[] } = {
+  page: 158,
+  rows: [
+    [2.05, 2.0, 1.95, 1.9, 1.85, 1.8, 1.75, 1.7],
+    [1.85, 1.8, 1.75, 1.7, 1.65, 1.6, 1.55, 1.5],
+    [1.65, 1.6, 1.55, 1.5, 1.45, 1.4, 1.35, 1.3],
+    [1.45, 1.4, 1.35, 1.3, 1.25, 1.2, 1.15, 1.1],
+    [1.25, 1.2, 1.15, 1.1, 1.05, 1.0, 0.95, 0.9],
+    [1.15, 1.1, 1.05, 1.0, 0.95, 0.9, 0.85, 0.8],
+    [1.05, 1.0, 0.95, 0.9, 0.85, 0.8, 0.75, 0.7],
+    [0.95, 0.9, 0.85, 0.8, 0.75, 0.7, 0.65, 0.6],
+  ],
+};
