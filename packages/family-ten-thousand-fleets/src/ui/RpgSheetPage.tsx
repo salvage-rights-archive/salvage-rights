@@ -175,7 +175,7 @@ export default function RpgSheetPage() {
         aria-labelledby="rpg-sheet-characteristics"
       >
         <h2 id="rpg-sheet-characteristics">Characteristics</h2>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Characteristics</caption>
           <thead>
             <tr>
@@ -193,7 +193,7 @@ export default function RpgSheetPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="rpg-sheet-skills">
@@ -203,7 +203,7 @@ export default function RpgSheetPage() {
           target column is what the die must reach at each difficulty, before
           any edge or implant bonus.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Skills and target numbers</caption>
           <thead>
             <tr>
@@ -245,7 +245,7 @@ export default function RpgSheetPage() {
               );
             })}
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="rpg-sheet-talents">
@@ -301,7 +301,7 @@ export default function RpgSheetPage() {
             the arc.
           </p>
         ) : (
-          <table className="tkf-table">
+          <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
             <caption>Ready to buy</caption>
             <thead>
               <tr>
@@ -331,11 +331,11 @@ export default function RpgSheetPage() {
                 </tr>
               ))}
             </tbody>
-          </table>
+          </table></div>
         )}
         <details className="tkf-noprint">
           <summary>Every improvement ({String(options.length)})</summary>
-          <table className="tkf-table">
+          <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
             <caption>What experience buys</caption>
             <thead>
               <tr>
@@ -355,7 +355,7 @@ export default function RpgSheetPage() {
                 </tr>
               ))}
             </tbody>
-          </table>
+          </table></div>
         </details>
         <div role="status">{status}</div>
         {saveProblem !== "" && <p className="tkf-problem">{saveProblem}</p>}

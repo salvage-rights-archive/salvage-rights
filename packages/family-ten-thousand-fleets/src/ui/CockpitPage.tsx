@@ -528,7 +528,7 @@ export default function CockpitPage(): ReactNode {
                 <button
                   type="button"
                   className="tkf-button tkf-button--quiet"
-                  aria-label={`Take the seat of ${design.name}`}
+                  aria-label={id === seat ? `Seated in ${design.name}` : `Take the seat of ${design.name}`}
                   disabled={id === seat}
                   onClick={() => {
                     setAttackerId(id);

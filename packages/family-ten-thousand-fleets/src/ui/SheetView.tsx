@@ -42,12 +42,12 @@ export function SheetView({
         </p>
       </header>
 
-      <section aria-labelledby={`${design.id}-equipment`}>
+      <section aria-label={`${design.name}: equipment`}>
         <h3 id={`${design.id}-equipment`}>Equipment</h3>
         {design.weapons.length === 0 ? (
           <p className="tkf-hint">No weapons mounted.</p>
         ) : (
-          <table className="tkf-table tkf-table--sheet">
+          <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table tkf-table--sheet">
             <thead>
               <tr>
                 <th scope="col">Weapon</th>
@@ -95,7 +95,7 @@ export function SheetView({
                 );
               })}
             </tbody>
-          </table>
+          </table></div>
         )}
       </section>
 
@@ -105,7 +105,7 @@ export function SheetView({
         title={`${design.name} — armour`}
       />
 
-      <section aria-labelledby={`${design.id}-counters`}>
+      <section aria-label={`${design.name}: counters`}>
         <h3 id={`${design.id}-counters`}>Counters</h3>
         <dl className="tkf-facts">
           <div>
@@ -139,7 +139,7 @@ export function SheetView({
         </p>
       </section>
 
-      <section aria-labelledby={`${design.id}-pilot`}>
+      <section aria-label={`${design.name}: pilot`}>
         <h3 id={`${design.id}-pilot`}>Pilot</h3>
         {pilot === undefined ? (
           <p className="tkf-hint">
@@ -160,7 +160,7 @@ export function SheetView({
       </section>
 
       {findings.length > 0 && (
-        <section aria-labelledby={`${design.id}-findings`}>
+        <section aria-label={`${design.name}: findings`}>
           <h3 id={`${design.id}-findings`}>Findings</h3>
           <ul className="tkf-findings">
             {findings.map((finding) => (

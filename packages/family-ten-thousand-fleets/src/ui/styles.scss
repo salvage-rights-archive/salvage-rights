@@ -2,12 +2,18 @@
 // to a readable value when a host token is absent. Print hides the frame and keeps a sheet to a page.
 
 .tkf {
-  --tkf-line: var(--sr-line, #3c4a46);
-  --tkf-panel: var(--sr-panel, rgba(255, 255, 255, 0.04));
-  --tkf-ink: var(--sr-ink, #e9e7df);
-  --tkf-muted: var(--sr-muted, #a9b3ae);
-  --tkf-accent: var(--sr-accent, #7fb7a4);
-  --tkf-warn: var(--sr-warn, #d9a05b);
+  // The host's own token names, so both themes reach these pages. The fallbacks are the dark theme's values.
+  --tkf-line: var(--sr-line, #4b514c);
+  --tkf-panel: var(--sr-surface, #262a28);
+  --tkf-ink: var(--sr-ink, #ece5d3);
+  --tkf-muted: var(--sr-ink-muted, #b9b19d);
+  --tkf-accent: var(--sr-accent, #e9a56b);
+  --tkf-accent-bg: var(--sr-accent-bg, #cf6a33);
+  --tkf-on-accent: var(--sr-on-accent, #14100c);
+  --tkf-warn: var(--sr-hazard, #e2b33c);
+  --tkf-danger: var(--sr-danger, #ff9d92);
+  --tkf-ok: var(--sr-ok, #7ed67e);
+  --tkf-info: var(--sr-info, #8ab4ff);
   max-width: 60rem;
 }
 
@@ -25,7 +31,7 @@
 .tkf-modes {
   display: grid;
   gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(20rem, 100%), 1fr));
   margin-top: 1.5rem;
 }
 
@@ -90,10 +96,10 @@
 .tkf-grid {
   display: grid;
   gap: 0.75rem 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));
 
   &--arcs {
-    grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(7rem, 100%), 1fr));
   }
 }
 
@@ -137,15 +143,17 @@
 .tkf-button {
   display: inline-block;
   padding: 0.4rem 0.9rem;
-  border: 1px solid var(--tkf-accent);
-  background: var(--tkf-accent);
-  color: #101614;
+  border: 1px solid var(--tkf-accent-bg);
+  background: var(--tkf-accent-bg);
+  color: var(--tkf-on-accent);
   font: inherit;
   font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  // A tap target has to be a tap target: 36 px minimum, and a focus ring that does not rely on colour alone.
-  min-height: 2.25rem;
+  // A tap target has to be a tap target: 44 px in both directions, and a focus ring that does not rely on colour alone.
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  box-sizing: border-box;
 
   &:focus-visible {
     outline: 2px solid var(--tkf-ink);
@@ -235,7 +243,7 @@
 .tkf-tables {
   display: grid;
   gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
 }
 
 .tkf-facts {
@@ -300,12 +308,60 @@
 
   &__art {
     display: block;
-    width: 100%;
-    max-width: 24rem;
+    flex: 1 1 14rem;
+    max-width: 22rem;
     height: auto;
-    margin: 0 auto;
     fill: var(--tkf-ink);
-    opacity: 0.9;
+  }
+
+  // The outline beside the compass of arcs; one under the other on a phone.
+  &__pictures {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__rose {
+    display: block;
+    flex: 0 1 13rem;
+    max-width: 13rem;
+    height: auto;
+    overflow: visible;
+  }
+
+  // Seams are cut out of the outline in the panel's own colour; glass and sensors take the accent.
+  &__cut {
+    fill: none;
+    stroke: var(--tkf-panel);
+    stroke-width: 2;
+    stroke-linecap: round;
+  }
+
+  circle.tkf-doll__cut {
+    fill: var(--tkf-panel);
+    stroke: none;
+  }
+
+  &__glass {
+    fill: var(--tkf-accent);
+  }
+
+  &__weapon {
+    stroke: var(--tkf-panel);
+    stroke-width: 1.5;
+  }
+
+  &__rotor {
+    fill: none;
+    stroke: var(--tkf-muted);
+    stroke-width: 1.5;
+    stroke-dasharray: 5 4;
+  }
+
+  &__fin {
+    opacity: 0.6;
   }
 
   &__caption {
@@ -318,7 +374,7 @@
   &__arcs {
     display: grid;
     gap: 0.35rem;
-    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(8rem, 100%), 1fr));
     list-style: none;
     margin: 0.75rem 0 0;
     padding: 0;
@@ -389,7 +445,7 @@
 .tkf-formations {
   display: grid;
   gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
 }
 
 .tkf-formation {
@@ -436,7 +492,7 @@
   display: grid;
   gap: 0.75rem 1rem;
   align-items: end;
-  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
   margin: 0.5rem 0 1rem;
 }
 
@@ -477,8 +533,8 @@
     }
 
     &--broken {
-      border-color: #d96b6b;
-      color: #d96b6b;
+      border-color: var(--tkf-danger);
+      color: var(--tkf-danger);
     }
   }
 }
@@ -510,7 +566,9 @@
 
 .tkf-hex {
   cursor: pointer;
-  transition: stroke 120ms ease;
+  @media (prefers-reduced-motion: no-preference) {
+    transition: stroke 120ms ease;
+  }
 
   &:focus-visible {
     outline: none;
@@ -524,42 +582,60 @@
   }
 }
 
+// A counter on the map. Blue is a rounded square and Red is a diamond, so the two sides differ in shape as well as
+// in colour; the picture inside is the unit's class, and the initials under it tell two of a kind apart.
 .tkf-token {
   cursor: pointer;
 
-  circle {
+  .tkf-token__chit {
     fill: #4f8fca;
     stroke: #d9efff;
     stroke-width: 2;
+  }
+
+  .tkf-token__glyph {
+    fill: #071016;
   }
 
   text {
     fill: #071016;
   }
 
-  &--red circle {
+  &--red .tkf-token__chit {
     fill: #c96858;
     stroke: #ffe5df;
   }
 
-  &--selected circle {
-    stroke: var(--tkf-accent);
+  &--selected .tkf-token__chit {
+    stroke: #ffd35c;
     stroke-width: 5;
   }
 
-  &--destroyed {
-    opacity: 0.35;
+  .tkf-token__wreck {
+    stroke: #f6f0d8;
+    stroke-width: 3;
+    stroke-linecap: round;
+  }
+
+  &--destroyed .tkf-token__chit,
+  &--destroyed .tkf-token__glyph,
+  &--destroyed text {
+    opacity: 0.4;
   }
 
   &__altitude {
     fill: #f6f0d8;
   }
 
-  &:focus-visible {
+  .tkf-token__reach {
+    fill: transparent;
+  }
+
+  .tkf-token__hit:focus-visible {
     outline: none;
 
-    circle {
-      stroke: var(--tkf-accent);
+    .tkf-token__chit {
+      stroke: #ffffff;
       stroke-width: 5;
     }
   }
@@ -712,13 +788,13 @@
   letter-spacing: 0.04em;
 
   &--blue {
-    border-color: #4f8fca;
-    color: #8cc8f5;
+    border-color: var(--tkf-info);
+    color: var(--tkf-info);
   }
 
   &--red {
-    border-color: #c96858;
-    color: #ef9b8e;
+    border-color: var(--tkf-danger);
+    color: var(--tkf-danger);
   }
 }
 
@@ -762,7 +838,7 @@
 .tkf-tracker {
   display: grid;
   gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
 }
 
 .tkf-track {
@@ -828,7 +904,18 @@
 
     &__art {
       fill: #000;
-      opacity: 1;
+    }
+
+    &__cut {
+      stroke: #fff;
+    }
+
+    circle.tkf-doll__cut {
+      fill: #fff;
+    }
+
+    &__glass {
+      fill: #888;
     }
   }
 
@@ -1289,7 +1376,7 @@
 .tkf-dex {
   display: grid;
   gap: 0.75rem;
-  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
   margin: 1rem 0 0;
   padding: 0;
   list-style: none;
@@ -1330,35 +1417,35 @@
   letter-spacing: 0.04em;
 
   &--imperium {
-    border-color: #4f8fca;
-    color: #8cc8f5;
+    border-color: var(--tkf-info);
+    color: var(--tkf-info);
   }
 
   &--contested {
-    border-color: #b8863f;
-    color: #e6bd7e;
+    border-color: var(--tkf-warn);
+    color: var(--tkf-warn);
   }
 
   &--naxir {
-    border-color: #b1584b;
-    color: #ef9b8e;
+    border-color: var(--tkf-danger);
+    color: var(--tkf-danger);
   }
 
   &--singularity {
-    border-color: #9c8b4d;
-    color: #ddcb8d;
+    border-color: var(--tkf-accent);
+    color: var(--tkf-accent);
   }
 
   &--pirate {
-    border-color: #5b6f68;
-    color: #b3c4bd;
+    border-color: var(--tkf-muted);
+    color: var(--tkf-muted);
   }
 }
 
 .tkf-facts {
   display: grid;
   gap: 0.75rem;
-  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
   margin: 1rem 0;
   padding: 0;
   list-style: none;
@@ -1490,7 +1577,7 @@
 
 @media (max-width: 760px) {
   .tkf-cockpit__frame {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -1606,7 +1693,7 @@
 .tkf-cockpit__readouts {
   display: grid;
   gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
 }
 
 .tkf-cockpit__list {
@@ -1615,7 +1702,7 @@
 }
 
 .tkf-cockpit__dead strong {
-  color: #e6bd7e;
+  color: var(--tkf-warn);
 }
 
 .tkf-cockpit__twist {
@@ -1739,7 +1826,7 @@
 .tkf-cockpit__viewport {
   position: relative;
   aspect-ratio: 16 / 9;
-  min-height: 16rem;
+  min-height: min(16rem, 50vw);
   background: #070c12;
   border: 1px solid #14201c;
 }
@@ -1749,7 +1836,7 @@
 .tkf-fleet__boards {
   display: grid;
   gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
   margin: 1rem 0;
 }
 
@@ -1772,7 +1859,7 @@
 .tkf-fleet__sections {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(9rem, 100%), 1fr));
   gap: 0.25rem 1rem;
   padding: 0;
   margin: 0.5rem 0;
@@ -1822,4 +1909,193 @@
   border: 1px solid #2c4a3d;
   background: #0d1a15;
   padding: 0.6rem 1rem;
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Dark stages. A map, a canopy or a hull board keeps its dark ground in both themes, so everything inside it takes
+// the dark theme's inks whatever the page around it uses. Without this the light theme put dark text on a dark panel.
+// ---------------------------------------------------------------------------------------------------------------
+.tkf-board-wrap,
+.tkf-contact,
+.tkf-atlas,
+.tkf-system,
+.tkf-globe,
+.tkf-cockpit__frame,
+.tkf-cockpit__viewport,
+.tkf-fleet__hull,
+.tkf-fleet__verdict {
+  --sr-ink: #ece5d3;
+  --sr-ink-muted: #b9b19d;
+  --sr-line: #4b514c;
+  --sr-accent: #e9a56b;
+  --sr-accent-bg: #cf6a33;
+  --sr-on-accent: #14100c;
+  --sr-hazard: #e2b33c;
+  --sr-danger: #ff9d92;
+  --sr-ok: #7ed67e;
+  --sr-info: #8ab4ff;
+  --tkf-ink: #ece5d3;
+  --tkf-muted: #b9b19d;
+  --tkf-line: #4b514c;
+  --tkf-accent: #e9a56b;
+  --tkf-accent-bg: #cf6a33;
+  --tkf-on-accent: #14100c;
+  --tkf-warn: #e2b33c;
+  --tkf-danger: #ff9d92;
+  --tkf-ok: #7ed67e;
+  --tkf-info: #8ab4ff;
+  color: var(--tkf-ink);
+
+  h2,
+  h3,
+  h4,
+  dt,
+  dd,
+  p,
+  label,
+  strong {
+    color: inherit;
+  }
+
+  dt,
+  .tkf-hint {
+    color: var(--tkf-muted);
+  }
+}
+
+// Controls are 44 px in both directions: a tick box is judged by the label that carries it, a disclosure by its bar.
+.tkf-check,
+.tkf label:has(> input[type="checkbox"]),
+.tkf label:has(> input[type="radio"]) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+}
+
+.tkf summary {
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.tkf select,
+.tkf input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+.tkf textarea {
+  min-height: 2.75rem;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.tkf-tablewrap:focus-visible {
+  outline: 2px solid var(--tkf-ink);
+  outline-offset: 2px;
+}
+
+// Nothing scrolls the page sideways at 320 px: long words break, and wide blocks scroll inside themselves.
+.tkf {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.tkf-card,
+.tkf-contact,
+.tkf-contact > * {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+}
+
+// The compass of arcs on the paper doll. A wedge is outlined, never filled solid, so the figures stay readable in
+// both themes and in print; a worn arc is hatched by a dashed edge and a dead one is struck through.
+.tkf-rose__arc {
+  path {
+    fill: var(--tkf-panel);
+    stroke: var(--tkf-ink);
+    stroke-width: 1.5;
+  }
+
+  &--worn path {
+    stroke: var(--tkf-warn);
+    stroke-width: 2.5;
+    stroke-dasharray: 6 3;
+  }
+
+  &--gone path {
+    stroke: var(--tkf-danger);
+    stroke-width: 2.5;
+  }
+
+  &--none path {
+    stroke: var(--tkf-line);
+    stroke-dasharray: 2 4;
+  }
+
+  .tkf-rose__strike {
+    fill: none;
+    stroke: var(--tkf-danger);
+    stroke-width: 3;
+    stroke-dasharray: none;
+  }
+}
+
+.tkf-rose__av,
+.tkf-rose__int,
+.tkf-rose__ahead {
+  fill: var(--tkf-ink);
+  text-anchor: middle;
+  font-weight: 700;
+}
+
+.tkf-rose__av {
+  font-size: 20px;
+}
+
+.tkf-rose__int {
+  font-size: 10px;
+  font-weight: 400;
+  fill: var(--tkf-muted);
+}
+
+.tkf-rose__ahead {
+  font-size: 9px;
+  font-weight: 400;
+  fill: var(--tkf-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.tkf-rose__nose {
+  fill: var(--tkf-ink);
+}
+
+.tkf-arc--worn {
+  border-color: var(--tkf-warn);
+}
+
+.tkf-arc--gone {
+  border-color: var(--tkf-danger);
+}
+
+.tkf-arc__wear {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+}
+
+@media print {
+  .tkf-rose__arc path {
+    fill: #fff;
+    stroke: #000;
+  }
+
+  .tkf-rose__av,
+  .tkf-rose__int,
+  .tkf-rose__ahead,
+  .tkf-rose__nose {
+    fill: #000;
+  }
 }
