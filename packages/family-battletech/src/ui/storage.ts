@@ -2,7 +2,7 @@
 // of key. Nothing here logs, and a stored 'Mech that cannot be read is reported, never thrown or dropped.
 import { openStore } from "@salvage-rights/shared";
 import type { Store } from "@salvage-rights/shared";
-import { DEFAULT_EDITION, EDITIONS, currentEditionId } from "../data/editions";
+import { DEFAULT_EDITION, currentEditionId, offeredEditions } from "../data/editions";
 import { rulesetOf } from "../data/rulesets";
 import type { GameId } from "../data/rulesets";
 import type { MechRecord } from "../rules/mech";
@@ -401,7 +401,7 @@ function wrap(store: Store): FamilyStorage {
     getEdition: async () => {
       const stored = await store.get<unknown>(EDITION);
       const id = isString(stored) ? currentEditionId(stored) : undefined;
-      return id !== undefined && EDITIONS.some((e) => e.id === id) ? id : DEFAULT_EDITION;
+      return id !== undefined && offeredEditions().some((e) => e.id === id) ? id : DEFAULT_EDITION;
     },
     setEdition: (id) => store.set(EDITION, id),
     list: async () => {
