@@ -71,8 +71,8 @@ export interface WeaponLine {
   unmodifiedBv: number;
   modifiedBv: number;
   heat: number;
-  /** How it entered the Weapon Battle Rating: "full", "half" (past Heat Efficiency) or "no heat". */
-  counted: "full" | "half" | "no heat";
+  /** How it entered the Weapon Battle Rating: "full", "half" (past Heat Efficiency), "no heat", or (Battle Value 1 only) "rear half": a rear-firing weapon counted at half. */
+  counted: "full" | "half" | "no heat" | "rear half";
   notes: string[];
 }
 export interface BvResult {
@@ -94,6 +94,10 @@ export interface BvResult {
     targetModifier: number;
     factor: number;
     rating: number;
+    /** Battle Value 1 only: the 'Mech's tonnage, which that system adds to the Defensive Battle Rating (there `gyro` is 0). Absent under Battle Value 2. */
+    tonnage?: number;
+    /** Battle Value 1 only: the points taken off for heat the heat sinks cannot dissipate, (maximum potential heat - capacity) x 5, already out of `subtotal`. */
+    heatSubtraction?: number;
   };
   offensive: {
     weapons: WeaponLine[];
@@ -109,11 +113,21 @@ export interface BvResult {
     speedMP: number;
     speedFactor: number;
     rating: number;
+    /** Battle Value 1 only: the targeting computer's BV, a share of its linked weapons' (already in `weaponRating`'s base). */
+    targetingComputer?: number;
+    /** Battle Value 1 only: the Base Weapon Battle Rating, before the heat adjustment; there `weaponRating` is the Modified Weapon Battle Rating that the Speed Factor multiplies. */
+    baseWeaponRating?: number;
+    /** Battle Value 1 only: the heat adjustment's X and Y and their sum, present when maximum potential heat exceeds the heat sink capacity. */
+    heatAdjusted?: { x: number; y: number; rating: number };
   };
   modifiers: { smallCockpit: boolean; torsoCockpit: boolean; tsm: boolean; industrialTsm: boolean; noFireControl: boolean };
   unvalued: Unvalued[];
-  /** Items counted as 0 because the books say equipment in none of their BV tables counts as 0 (TO:AUE p. 192). */
+  /** Items counted as 0 because the books say equipment in none of their BV tables counts as 0 (TO:AUE p. 192); under Battle Value 1, the items the tables mark as having no BV of their own. */
   zeroByRule: Unvalued[];
+  /** Battle Value 1 only: what was added to the final BV beyond the two ratings (the C3 network share, the Arrow IV and TAG points). */
+  additions?: { label: string; points: number }[];
+  /** Battle Value 1 only: the book and pages the figure is worked from, for the calculator's cite line. Absent under Battle Value 2, whose cite line the panel keeps. */
+  cite?: { book: string; firstPage: number; lastPage: number };
 }
 
 // ---------------------------------------------------------------------------------------------------------------
