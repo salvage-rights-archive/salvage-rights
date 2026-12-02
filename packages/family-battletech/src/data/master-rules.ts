@@ -16,16 +16,17 @@ export interface EditionRules {
   starLeagueLending: false;
   /** Armor points come from tons by rounding to the nearest point (p. 119), not down. */
   armorRounding: "nearest";
-  /** A 'Mech's weight "may not fall short" of its tonnage (p. 115): unused tonnage is an error. */
-  underweight: "error";
+  /** A 'Mech's weight "may not fall short" of its tonnage: unused tonnage is an error (the page that says so). */
+  underweight: { level: "error"; page: number };
   /** The least ammunition a weapon that uses some must carry: a ton, half a ton for a machine gun (p. 120). */
   minimumAmmo: { tons: number; machineGunTons: number; page: number };
   /** Artemis IV links launchers by class, and a head Artemis may serve a center torso launcher (p. 131). */
   artemis: { perClass: true; headServesCenterTorso: true; page: number };
-  /** A hatchet or sword needs the hand actuator only (pp. 138, 147). */
+  /** A hatchet or sword needs the hand actuator only, and the page each is on (pp. 138, 147). */
   bladeNeeds: "hand";
-  /** Equipment a unit may carry only one of, by catalog id stem (ECM p. 136, TAG p. 147, targeting computer p. 148). */
-  onePerUnit: { stems: string[]; page: number }[];
+  bladePages: Record<string, number>;
+  /** Equipment a unit may carry only one of, by catalog id stem (ECM p. 136, TAG p. 147, targeting computer p. 148); `what` is how a finding names them. */
+  onePerUnit: { what: string; stems: string[]; page: number }[];
   /** Check ids that do not apply: what they check is not in the book. */
   checksOff: string[];
 }
@@ -37,14 +38,16 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
   levels: false,
   starLeagueLending: false,
   armorRounding: "nearest",
-  underweight: "error",
+  underweight: { level: "error", page: 115 },
   minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 120 },
   artemis: { perClass: true, headServesCenterTorso: true, page: 131 },
   bladeNeeds: "hand",
+  bladePages: { hatchet: 138, sword: 147 },
   onePerUnit: [
-    { stems: ["guardian-ecm-suite", "ecm-suite"], page: 136 },
-    { stems: ["tag", "light-tag"], page: 147 },
-    { stems: ["targeting-computer"], page: 148 },
+    { what: "ECM suite", stems: ["guardian-ecm-suite", "ecm-suite"], page: 136 },
+    // The audit gives p. 147 one TAG a unit and the Light TAG no limit of its own, so only the TAG is counted.
+    { what: "TAG", stems: ["tag"], page: 147 },
+    { what: "targeting computer", stems: ["targeting-computer"], page: 148 },
   ],
   checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee"],
 };
