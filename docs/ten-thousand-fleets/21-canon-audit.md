@@ -1351,3 +1351,74 @@ January 15, 2848, Shamballa — the first chapter of the sweep with no Imperium 
 4. Whether the Imperium ever learns of the army being built at the core of Shamballa.
 
 **Not added.** The Patreon and Discord blocks, *The Menace Above* promotion, the author's note on Ogden consolidating power, and the cast list's jokes are apparatus and commentary.
+
+## 36. Chapter 60 (Fencing), checked
+
+January 21, 2848, Academy Hill. A hinge chapter: the senior class leaves, the first years are finally pushed into cockpits as a cohort, fleet command issues its answer to the Na'xir, and the academy's commandant turns out to run a blade club in gym clothes.
+
+**What it establishes.**
+
+- **The *Honorius*'s run, and what she is** (`12-` §5). The doc had asked whether she was a training ship or a deployment; ch. 60 answers — "a decommissioned cruiser which had been given to the academy for precisely this purpose" — and gives the manifest and itinerary: forty-five fourth-year cadets, "just over a hundred and twenty" technical cadets, six professors, nine FS-3 Kestrels, a model of each line 'Mech, one AS-3 Leviathan; Pinnacle, Chel, the L2 gate, the fifth planet, home by 22 May.
+- **How the academy numbers its cohorts** (`12-` §6). Fourth years leaving in 2848 are "the class of '48", third years "the class of '49" — graduation year, which matches the four-year arithmetic already in the file for Arc's class of 2851 and settles what "class of '47" meant in chs. 56–57.
+- **The patrol economy** (`12-` §6). The jungle patrols that keep spiked terrors off the city were the senior cadets' work; when they leave it falls to the class of '49, who fill their squads with second years. That is the reason "the mole rats as a group" get cockpits, which is a cleaner explanation of the academy's sudden pace than any instructor's preference.
+- **Qualification pace** (`12-` §6). Libby runs a run every day but the weekend, six first years are qualified by late January — Arc, Cal Madine, John Rixey, the rest of the military-brat crew and Milla Cieszyński — and Arc, already blooded, goes to the bottom of the rotation so the new pilots get trigger time.
+- **The "E" variants** (`07-`). Fleet's standardised anti-Na'xir loadout: lasers, flamethrowers, plasma accelerators, bunker busters for tunnel work and ground-penetrating radar, with the Janissary trading its CrCoNi war club for two plasma blades. The reasoning DeVault gives — ballistics do not penetrate carapace, and the swarm does not use missiles the imperial way — is the same conclusion the class reached in ch. 56, which is the point of the exercise.
+- **The handheld flamethrower** (`07-`). Thermic Labs' arm-mount rebuilt as a carried snub-nose because Outriders and Tyros lack the right hardpoint: a stopgap with a manufacturer's name on it.
+- **Fencing club** (`12-` §6, `22-cast.md`). Run by **Commandant Marlowe**; a discipline "only goes back a few decades" because 'Mech-scale plasma blades are that new; cut, block, drill; a third of the room on weighted wooden clubs. It is also where the chapter plants the question of what Marlowe pilots.
+- **Fortin's squad and Pika** (`22-cast.md`). She requested Arc on the strength of ch. 39's patrol, and takes Pika onto her roster on Arc's word rather than his record.
+- **Sloane's house** (`22-cast.md`). Iceni confirms the Emonstone cadet branch, which explains a great deal of ch. 22's classroom manner.
+
+**Matched already, and left alone.** Hangar 417 and the Janissary inside it (chs. 14, 21); the CO-4 (`02-`, `07-`); the *Honorius* in chs. 43–44; the spiked terrors (`13-`); Milla as top shot and Sloane as an Emonstone (`22-cast.md`).
+
+**Judgement calls.**
+
+1. **Cohort numbering is stated once and then used consistently.** "Class of '48" for the departing fourth years and "class of '49" for the third years fixes the convention as graduation year, which retroactively explains "the class of '47" in Kievit's line. Recorded in `12-` §6 rather than left implicit.
+2. **The E variants are loadout presets, not new machines.** Nothing in the chapter gives new masses, ranges or part counts; the docs file them as standardised configurations and leave the chassis statistics alone.
+3. **"Six first years" is a snapshot, not a quota.** The chapter says six were qualified when the fourth years left and that new qualifiers join on passing, so the docs say exactly that.
+4. **Marlowe's machine stays unknown.** Iyer's hint and the author's note's mention of ch. 80 are recorded as a tease and an answer-to-come, not as a chassis.
+5. **The club is not a sport.** The chapter is explicit that this is a weapons discipline built for 'Mech-scale blades, decades old, so the docs describe drilling and do not import historical fencing terminology beyond the words Marlowe uses.
+6. **Pika's place on the roster is conditional.** Fortin says "tell him to make sure he passes his qualification test"; the row keeps the condition.
+
+**Open.**
+
+1. What waits in hangar 417 (ch. 61).
+2. What the commandant flies (ch. 80).
+3. Whether Pika qualifies in time.
+4. Whether the E variants work as advertised once flown.
+5. **A commentary row to check later.** `10-` lists **Lady Ren** as "Marlowe's machine and the yardstick for a heavy duel" at ch. 112, while the ch. 60 author's note calls the Lady Ren art "what Cassie's custom mech looks like". One of the two is wrong and the chapter text will settle it when chs. 61 and 112 are swept; nothing is changed on the strength of an author's note alone.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note on the Lady Ren art and Marlowe's mech, and the cast list's jokes are apparatus and commentary.
+
+## 37. Chapter 61 (Lady Ren), checked
+
+January 21, 2848, hangar 417. The reveal the last chapter set up, and the first time the sweep has been given a 'Mech in this much detail from the inside.
+
+**What it establishes.**
+
+- **Lady Ren's specification, as observed** (`12-` §6). A custom Janissary at the class figures — 22 metres, about 55 tonnes, hulking shoulders, thin waist, wide feet — in spotless white RSiNC with metallic gold on the torso's side plates, key lower-leg pieces and the front plate, and a stylised blue eye-slit at the head. The livery is the empress's contribution, per Arc's guess; the machine is Orion's idea, sold as the condition of Cassie's coming at all.
+- **What she carries** (`12-` §6). Two extra missile pods on the shoulder hardpoints where a Janissary's four light lasers go; thrust-vectoring nozzles on the lower legs and rear torso; no anti-missile turret but an assembly on the right arm where the flamethrower normally sits; a plasma blade mag-locked to each thigh; a standard laser rifle on the rack.
+- **The cockpit** (`12-` §6). Chest armour irises open onto a **full zero-g escape pod** behind radiation shielding, which is why there is no ejection seat and the chair is fixed — and why it is emphatically not built for two.
+- **Enrolment and power-up** (`12-` §6). "Add user: Arcturus Sandhurst. Access level: pilot", by thumbprint and a right-eye scan; ten solid-state batteries from warehouse A-01, six fitted and four kept in the hangar, slotted through rear torso ports on the gantries; the thruster tanks never filled, so the fuel lines need flushing.
+- **Jastrow's ownership ruling** (`22-cast.md`). The machine is the princess's property, not the academy's — she may let it be banged up — but it is "a lot of mech", and the chief takes the lead rather than let the cadets learn on it unsupervised.
+- **The name** (`12-` §6). Sun Shangxiang, the second-century warlord's daughter with a hundred sword-armed women for a bodyguard: a name chosen by a princess who has thought about what marriage is for, which is the chapter's quiet joke.
+
+**Matched already, and left alone.** Hangar 417 and the packing plastic (chs. 14, 21); the six batteries a Janissary carries (`12-` §6); Orion's role in the arrangement (`22-cast.md`); the Right of Espousal (`11-` §4); the E variants (ch. 60).
+
+**Judgement calls.**
+
+1. **The light lasers are a split, not a correction.** Ch. 21's inventory — Jastrow reading the build sheet — and the `f3-janissary-sabran` record both give four L-27s; ch. 61, with Arc standing under the machine, has missile pods on those hardpoints and no lasers at all. The later, closer look is not automatically the better evidence, and the stat block is used by tests, so both readings are recorded in `12-` §6 and nothing is changed in code on the strength of one description.
+2. **The right-arm assembly is left unnamed.** Ch. 61 says only that it sits where a Janissary mounts its flamethrower and is "meant to compensate" for the missing turret. It is probably the sealed plasma shield generator of Jastrow's inventory, but the page does not say so, and the row does not either.
+3. **Ten batteries fetched is not ten carried.** "Six for today, and four to keep here in the hangar" — the docs record the errand and keep the six-battery figure for the machine, which ch. 61 confirms rather than changes.
+4. **The "two additional missile pods" stay uncounted.** The text is ambiguous about whether the machine ends up with two pods or four; the row describes what is on the hardpoints and does not assert a total.
+5. **22 metres and 55 tonnes are the class figures, not new ones.** Nothing here restats the Janissary; the custom build's differences are in equipment and cockpit.
+6. **Sun Shangxiang is real-world history in a character's mouth.** Cassie reads Three Kingdoms material and names a 'Mech after it; nothing in the chapter says the Imperium remembers her, and the docs treat the reference as Cassie's erudition rather than as setting history.
+7. **The cockpit-for-two is a beat, not a rule.** No crew mechanism is derived from it: the seat is fitted for one, and the chapter says so.
+
+**Open.**
+
+1. Whether Lady Ren has light lasers or not — the split above.
+2. Whether the right-arm assembly is ever named on the page.
+3. What the machine handles like, which the test flight answers next.
+4. Whether Cassie ever pilots her own 'Mech.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note, and the cast list's jokes are apparatus and commentary.
