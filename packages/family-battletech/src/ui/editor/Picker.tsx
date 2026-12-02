@@ -8,7 +8,7 @@ import type { Catalog, EquipmentRow, GroupKey } from "../../rules/catalog";
 import { DEFAULT_LEVEL, equipmentLevel, levelRow } from "../../rules/levels";
 import type { MechRecord, Mount } from "../../rules/mech";
 import { datesText } from "../../rules/time";
-import { rulesetOf } from "../../data/rulesets";
+import { asksLevels, rulesetOf } from "../../data/rulesets";
 import { dialogKeyDown } from "./dialog";
 import { gothicNotes } from "./gothicNotes";
 
@@ -86,7 +86,7 @@ export default function Picker({
     const size = facts ? (row.kind === "heat-sink" ? `weight counted with the chassis heat sinks, ${plural(facts.slots, "slot")}` : `${plural(facts.tons, "ton")}, ${plural(facts.slots, "slot")}`) : "weight and slots not known for this 'Mech";
     const parts = gothic ? [size] : [TECH_BASE_NAMES[row.techBase], size];
     const level = equipmentLevel(row);
-    if (level !== "introductory" && level !== DEFAULT_LEVEL) parts.push(`${levelRow(level, ruleset).label} level`);
+    if (asksLevels(ruleset) && level !== "introductory" && level !== DEFAULT_LEVEL) parts.push(`${levelRow(level, ruleset).label} level`);
     // Both dates where the books print both; "prototype" says the unit's time falls between them, so the item needs Experimental rules.
     if (gothic) parts.push(...gothicNotes(row));
     if (row.prototypeYear !== undefined && ruleset.dated) parts.push(datesText(row.prototypeYear, row.availability[0]?.from).toLowerCase() + (equipmentPhase(row, record, catalog) === "prototype" ? ", a prototype in this unit's time" : ""));
@@ -128,7 +128,9 @@ export default function Picker({
               Show everything
             </label>
             <span className="bt-hint">
-              {everything ? "Showing every item, whatever its tech base or era. Items above the unit's rules level stay hidden." : "Showing what this unit's rules level, tech base and era or year allow."}
+              {!asksLevels(ruleset)
+                ? everything ? "Showing every item the book lists, whatever its tech base." : "Showing what this unit's tech base allows."
+                : everything ? "Showing every item, whatever its tech base or era. Items above the unit's rules level stay hidden." : "Showing what this unit's rules level, tech base and era or year allow."}
             </span>
           </div>
         )}
@@ -136,7 +138,7 @@ export default function Picker({
           <p>No equipment matches.</p>
         ) : (
           <>
-            <p role="status">{`${plural(total, "item")} in ${plural(groups.length, "group")}, at ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label} level or below`}</p>
+            <p role="status">{`${plural(total, "item")} in ${plural(groups.length, "group")}${asksLevels(ruleset) ? `, at ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label} level or below` : ""}`}</p>
             {groups.map((group, index) => {
               const open = isOpen(group, index);
               const headingId = `${panelId}-${group.id}-h`;

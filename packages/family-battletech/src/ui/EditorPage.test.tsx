@@ -512,3 +512,54 @@ describe("The size and link of a mount", () => {
     await waitFor(() => { expect(bare()).toBeNull(); });
   });
 });
+
+describe("The 'Mech editor under Master Rules, Revised", () => {
+  const under = (patch: Partial<MechRecord> = {}): MechRecord => bipedRecord({ id: "mr-1", editionId: "master-rules-revised", year: null, rulesLevel: "standard", mounts: [], ...patch });
+  const openUnder = async (record: MechRecord) => {
+    await (await openFamilyStorage()).save(record);
+    await open(record.id);
+    const card = (await screen.findByRole("heading", { level: 2, name: "Identity" })).closest("section");
+    if (!card) throw new Error("no identity card");
+    return card;
+  };
+  const texts = (select: HTMLElement) => [...(select as HTMLSelectElement).options].map((o) => o.text);
+
+  it("shows no rules level, year or era, and offers the BattleMech and OmniMech, Inner Sphere and Clan, and no Mixed", async () => {
+    const card = await openUnder(under());
+    for (const label of ["Rules level", "Year", "Era"]) expect(within(card).queryByLabelText(label), label).toBeNull();
+    expect([...card.querySelectorAll("label")].map((l) => l.textContent).slice(0, 4)).toEqual(["Name", "Model", "Type", "Configuration"]);
+    expect(texts(within(card).getByLabelText("Type"))).toEqual(["BattleMech", "OmniMech"]);
+    expect(texts(within(card).getByLabelText("Tech base"))).toEqual(["Inner Sphere", "Clan"]);
+    expect(texts(within(card).getByLabelText("Configuration"))).toEqual(["Biped", "Quad"]);
+    expect(screen.queryByLabelText(/FrankenMech/)).toBeNull();
+    expect(screen.queryByText("Patchwork armor")).toBeNull();
+  });
+
+  it("hides the FrankenMech and patchwork options even for a unit that came with a higher level", async () => {
+    const card = await openUnder(under({ rulesLevel: "experimental", year: 3100 }));
+    expect(within(card).queryByLabelText("Rules level")).toBeNull();
+    expect(within(card).queryByLabelText("Year")).toBeNull();
+    expect(screen.queryByLabelText(/FrankenMech/)).toBeNull();
+    expect(screen.queryByText("Patchwork armor")).toBeNull();
+  });
+
+  it("lists the book's equipment in the picker without a rules level anywhere, and names the level under Total Warfare", async () => {
+    const user = userEvent.setup();
+    await openUnder(under());
+    await user.click(await screen.findByRole("button", { name: "Add equipment" }));
+    const dialog = await screen.findByRole("dialog");
+    const status = within(dialog).getByRole("status").textContent ?? "";
+    expect(status).toMatch(/^\d+ items? in \d+ groups?$/);
+    expect(dialog.textContent).not.toMatch(/ level\b/);
+    cleanup();
+    await openUnder(bipedRecord({ id: "tw-2", editionId: "total-warfare", year: 3070, rulesLevel: "standard" }));
+    await user.click(await screen.findByRole("button", { name: "Add equipment" }));
+    expect(within(await screen.findByRole("dialog")).getByRole("status").textContent).toMatch(/at Standard level or below$/);
+  });
+
+  it("keeps a unit saved under Total Warfare showing and editing as it was, whatever edition the home page has picked", async () => {
+    const card = await openUnder(bipedRecord({ id: "tw-1", editionId: "total-warfare", year: 3070, rulesLevel: "standard" }));
+    expect(screen.getByText("Built under: Total Warfare / TechManual")).toBeTruthy();
+    for (const label of ["Rules level", "Year", "Era"]) expect(within(card).getByLabelText(label), label).toBeTruthy();
+  });
+});

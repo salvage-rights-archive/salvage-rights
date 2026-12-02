@@ -103,6 +103,7 @@ export const GOTHIC: Ruleset = {
 export const MASTER_RULES_REVISED: Ruleset = {
   ...CLASSIC,
   edition: "master-rules-revised",
+  eras: [], // the book names no eras, so a unit has no era and no year, and screens do not ask for either
   subEras: undefined,
   techBases: ["inner-sphere", "clan"],
   unitTypes: ["mech", "omnimech"],
@@ -157,6 +158,16 @@ export const lendsStarLeague = (ruleset: Ruleset): boolean => ruleset.rules?.sta
 
 /** Whether a record's rules level asks anything of what the game lists: not where the edition's book marks no levels. */
 export const asksLevels = (ruleset: Ruleset): boolean => ruleset.rules?.levels !== false;
+
+/** Whether the ruleset names any eras, so that a unit has a year and an era to pick: Classic and Gothic do, the older Classic editions do not. */
+export const namesEras = (ruleset: Ruleset): boolean => ruleset.eras.length > 0;
+
+/** Whether the new-unit form offers a unit type (the 'Mech types and the other families: vehicle, support-vehicle, aero, protomech, battlearmor, infantry)
+ * under an edition: always, unless the edition keeps a list of its own, and then only a unit type it lists as ready. */
+export function familyOffered(editionId: string | undefined, unitType: string): boolean {
+  if (rulesetOf(editionId).parts === undefined) return true;
+  return ALL_EDITIONS.find((edition) => edition.id === editionId)?.unitTypes.some((u) => u.id === unitType && u.ready) === true;
+}
 
 /** Whether the ruleset's edition has the chassis part, body type or construction option: always, unless the edition keeps a list of its own. */
 export const partListed = (kind: string, key: string, ruleset: Ruleset): boolean => ruleset.parts === undefined || ruleset.parts.has(`${kind}:${key}`);

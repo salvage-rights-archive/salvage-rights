@@ -64,10 +64,12 @@ describe("family storage", () => {
 });
 
 describe("a stored edition that is not offered", () => {
-  it("reads an edition that exists but is not offered yet as Total Warfare, and an offered one as itself", async () => {
+  it("reads an edition that exists but is not offered as Total Warfare, and an offered one (the older Master Rules, Revised among them) as itself", async () => {
     const storage = await openFamilyStorage();
-    await (await openStore("battletech")).set("edition", "master-rules-revised");
+    await (await openStore("battletech")).set("edition", "gothic");
     expect(await storage.getEdition()).toBe("total-warfare");
+    await (await openStore("battletech")).set("edition", "master-rules-revised");
+    expect(await storage.getEdition()).toBe("master-rules-revised");
     await (await openStore("battletech")).set("edition", "bcr-tm");
     expect(await storage.getEdition()).toBe("bcr-tm");
   });

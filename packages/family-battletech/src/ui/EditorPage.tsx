@@ -2,7 +2,7 @@
 // (for Undo and Redo), derives everything else from the current record, and hands each panel what it shows and an
 // `onEdit(change)` callback. Every edit goes through `editRecord`.
 import { editionName } from "../data/editions";
-import { baseOf, gameBase, gameOfPath, listsOpen, RULESETS, rulesetOf } from "../data/rulesets";
+import { baseOf, gameBase, gameOfPath, listsOpen, namesEras, RULESETS, rulesetOf } from "../data/rulesets";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, CSSProperties, ReactNode } from "react";
 import { Link, useBlocker, useLocation, useNavigate, useSearchParams } from "react-router";
@@ -1031,6 +1031,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
                 </label>
               )}
               <LevelSelect record={record} ruleset={ruleset} onChange={(level) => { edit((d) => void (d.rulesLevel = level)); }} />
+              {namesEras(ruleset) && (
               <div className="bt-grid__wide bt-yearera">
               <NumberField
                 id="field-year"
@@ -1063,6 +1064,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
               />
               )}
               </div>
+              )}
               <SelectField
                 id="field-configuration"
                 label="Configuration"

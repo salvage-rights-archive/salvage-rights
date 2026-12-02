@@ -5,7 +5,7 @@
 import { RULES_LEVELS } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
 import { bookName } from "../../data/editions";
-import { CLASSIC } from "../../data/rulesets";
+import { asksLevels, CLASSIC } from "../../data/rulesets";
 import type { Ruleset } from "../../data/rulesets";
 import { DEFAULT_LEVEL, levelRow } from "../../rules/levels";
 
@@ -27,6 +27,7 @@ export default function LevelSelect({
   ruleset?: Ruleset;
 }) {
   const level = levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset);
+  if (!asksLevels(ruleset)) return null; // an edition whose book marks no levels has nothing to choose here (hide, do not mark)
   const noteId = `${id}-note`;
   const own = ruleset.game !== "classic" && SHEET_LEVELS.includes(level.id);
   // The current level stays listed even when the game does not offer it, so the selector never blanks.
