@@ -107,7 +107,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
     ["Heat sinks", String(sinks)],
     ["Crew", String(crewOf(record))],
     ["Weight used", `${String(tally.total)} of ${String(record.tons)} tons`],
-    [bvLabel(record.editionId), bv.total.toLocaleString("en-US")],
+    [bvLabel(record.editionId, "vehicle"), bv.total.toLocaleString("en-US")],
     ["Cost", `${cost.total.toLocaleString("en-US")} C-bills`],
   ];
   const rows = inventoryRows(record, catalog);

@@ -10,8 +10,9 @@ export interface Edition {
   name: string;
   books: { role: "play" | "construction"; title: string; printing: string; errata?: string }[];
   unitTypes: { id: string; name: string; ready: boolean }[];
-  /** Set once the edition's own Battle Value system is built: what its figure is called. Absent: the figure is the TechManual's, "BV2". */
-  battleValue?: "BV1";
+  /** Set once the edition's own Battle Value system is built: the ids of the unit types whose figure it works out, which is called "BV1". Any other unit type under the edition,
+   * and every unit type under an edition without it, shows the TechManual's figure, "BV2". */
+  battleValue?: readonly string[];
 }
 
 // The 'Mech types (BattleMech, IndustrialMech, OmniMech) come from MECH_TYPES in data/chassis.ts, which also holds their rules; the
@@ -69,7 +70,7 @@ export const LEGACY_EDITIONS: Edition[] = [
     game: "classic",
     name: "Master Rules, Revised",
     books: (["play", "construction"] as const).map((role) => ({ role, title: MASTER_RULES_REVISED_BOOK, printing: "FanPro 35000", errata: "1 October 2004" })),
-    battleValue: "BV1",
+    battleValue: ["mech", "omnimech"],
     unitTypes: UNIT_TYPES.filter((u) => ["mech", "omnimech", "vehicle", "protomech", "infantry"].includes(u.id)).map((u) => ({ ...u, ready: false })),
   },
 ];
@@ -94,21 +95,25 @@ export function editionName(id: string): string {
   return ALL_EDITIONS.find((e) => e.id === currentEditionId(id))?.name ?? id;
 }
 
-/** What a record's Battle Value is called: "BV1" under an older edition whose own system is built (`Edition.battleValue`), "BV2" (the
- * TechManual system) under any other edition, including an id the tool does not know. */
-export function bvLabel(editionId: string | undefined): "BV1" | "BV2" {
-  return ALL_EDITIONS.find((e) => e.id === editionId)?.battleValue ?? "BV2";
+/** What a unit's Battle Value is called: "BV1" for a unit type the edition's own system is built for (`Edition.battleValue`), "BV2" (the TechManual system) for every
+ * other unit type and under any other edition, including an id the tool does not know. A caller that names no unit type gets "BV1" only when every unit type the
+ * edition lists is built. */
+export function bvLabel(editionId: string | undefined, unitType?: string): "BV1" | "BV2" {
+  const edition = ALL_EDITIONS.find((e) => e.id === editionId);
+  const built = edition?.battleValue;
+  if (!edition || !built) return "BV2";
+  return (unitType === undefined ? edition.unitTypes.every((u) => built.includes(u.id)) : built.includes(unitType)) ? "BV1" : "BV2";
 }
 
 /** The label spelled out, for the first use on a page: `BV2 (Battle Value 2)`. */
-export function bvSpelled(editionId: string | undefined): string {
-  const label = bvLabel(editionId);
+export function bvSpelled(editionId: string | undefined, unitType?: string): string {
+  const label = bvLabel(editionId, unitType);
   return `${label} (Battle Value ${label.slice(2)})`;
 }
 
-/** One hint line for a list of saved units that show the bare label: each label the units use, said once in plain words. */
-export function bvHint(editionIds: readonly (string | undefined)[]): string {
-  const labels = [...new Set(editionIds.map(bvLabel))].sort();
+/** One hint line for a list of saved units of one type that show the bare label: each label the units use, said once in plain words. */
+export function bvHint(editionIds: readonly (string | undefined)[], unitType?: string): string {
+  const labels = [...new Set(editionIds.map((id) => bvLabel(id, unitType)))].sort();
   return labels.map((label) => `${label} is Battle Value ${label.slice(2)}, ${label === "BV2" ? "the TechManual system" : "the system of this edition's own book"}.`).join(" ");
 }
 
