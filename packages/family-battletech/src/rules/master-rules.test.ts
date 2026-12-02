@@ -1,11 +1,15 @@
 // What the Master Rules, Revised edition lists: its equipment (data/equipment/master-rules.ts) against the one catalog.
 import { beforeAll, describe, expect, it } from "vitest";
 import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, MYOMER, PARTS_IN_EDITION, SHEET, STRUCTURE_TYPES } from "../data/chassis";
+import { PROTO_COCKPITS, PROTO_CONFIGS } from "../data/protomech";
 import { MASTER_RULES_REVISED_LIST } from "../data/equipment/master-rules";
 import { CLASSIC, MASTER_RULES_REVISED, partListed, rowListed } from "../data/rulesets";
 import { configurationChoices, partChoices } from "./availability";
 import type { PartKind } from "./availability";
 import { bipedRecord } from "./fixtures";
+import { patchworkOffered } from "./levels";
+import { armorChoices, cockpitChoices, configChoices, jumpChoices, tonnageChoices, wingOffered } from "./protomech/options";
+import { newProtoRecord } from "./protomech/record";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 
@@ -57,7 +61,7 @@ describe("the Master Rules, Revised chassis parts", () => {
     expect(partListed("gyro", "xl", CLASSIC)).toBe(true);
   });
   it("names only parts, body types and options the tables have, so a renamed key fails here", () => {
-    const tables: Record<string, object> = { engine: ENGINE_TYPES.types, gyro: GYROS.types, cockpit: COCKPITS.types, structure: STRUCTURE_TYPES.types, armor: ARMOR.types, heatSink: HEAT_SINKS.types, myomer: MYOMER.types, configuration: SHEET.configurations };
+    const tables: Record<string, object> = { engine: ENGINE_TYPES.types, gyro: GYROS.types, cockpit: COCKPITS.types, structure: STRUCTURE_TYPES.types, armor: ARMOR.types, heatSink: HEAT_SINKS.types, myomer: MYOMER.types, configuration: SHEET.configurations, protomech: { ...PROTO_COCKPITS, ...PROTO_CONFIGS } };
     const unknown = Object.values(PARTS_IN_EDITION).flatMap((list) => list.map(([part]) => part)).filter((part) => {
       const [kind = "", key = ""] = part.split(":");
       return !(kind in tables) || !Object.hasOwn(tables[kind] ?? {}, key);
@@ -82,5 +86,24 @@ describe("the Master Rules, Revised chassis parts", () => {
     expect(keys("structure", "clan")).toContain("endo-steel-clan");
     expect(keys("armor", "clan")).toContain("ferro-fibrous-clan");
     expect(keys("heatSink", "clan")).toContain("double-clan");
+  });
+});
+
+describe("options the Master Rules, Revised book does not have", () => {
+  it("does not offer patchwork armor, which the current editions offer at Advanced from 3075", () => {
+    const at = (editionId: string) => patchworkOffered(bipedRecord({ editionId, year: 3080, rulesLevel: "experimental" }));
+    expect(at("total-warfare")).toBe(true);
+    expect(at(EDITION)).toBe(false);
+  });
+  it("offers a ProtoMech only the standard cockpit, armor, jump jets and biped body, no wing, and no more than 9 tons", () => {
+    const proto = (editionId: string) => ({ ...newProtoRecord({ editionId }), tons: 9, year: 3140, rulesLevel: "experimental" as const });
+    const ids = (choices: { id: string }[]) => choices.map((c) => c.id);
+    const old = proto(EDITION);
+    expect([ids(cockpitChoices(old)), ids(armorChoices(old)), ids(jumpChoices(old)), ids(configChoices(old))]).toEqual([["standard"], ["standard"], ["standard"], ["biped"]]);
+    expect(wingOffered(old)).toBe(false);
+    expect(Math.max(...tonnageChoices(old))).toBe(9);
+    const now = proto("total-warfare");
+    expect(ids(configChoices(now)).length).toBeGreaterThan(1);
+    expect(Math.max(...tonnageChoices(now))).toBeGreaterThan(9);
   });
 });
