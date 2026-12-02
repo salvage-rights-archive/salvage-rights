@@ -163,7 +163,8 @@ export const JUMP_JET_COST: Sourced & { rows: Record<string, { perJetSquared: nu
   cite: { book: TM, page: 278 },
   checked: "page",
   // UMUs cost as jump jets do, 200 x tonnage x (number of UMUs)^2 (TO:AUE p.223, footnote to the Construction Data table).
-  rows: { standard: { perJetSquared: 200 }, improved: { perJetSquared: 500 }, umu: { perJetSquared: 200 } },
+  // A prototype improved jump jet is built as a standard jump jet (IO:AE p.97) and no cost table prints a price of its own, so it takes the standard jet's.
+  rows: { standard: { perJetSquared: 200 }, improved: { perJetSquared: 500 }, "prototype improved": { perJetSquared: 200 }, umu: { perJetSquared: 200 } },
 };
 /** MASC: 1,000 x engine rating x MASC tons (printed p.278; errata v8.0 corrects the printed "Engine Tonnage" to "Engine Rating"). */
 export const MASC_COST: Sourced & { perRatingTon: number } = { cite: { book: TM, page: 278 }, checked: "page", perRatingTon: 1_000 };
