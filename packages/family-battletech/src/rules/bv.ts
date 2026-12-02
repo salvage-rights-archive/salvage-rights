@@ -27,6 +27,7 @@ import {
   LAUNCHER_MUNITIONS,
   MACHINE_GUN_ARRAY_IDS,
   PHYSICAL_BV,
+  RADICAL_HEAT_SINK,
   SKILL_MULTIPLIER,
   SPECIAL_MUNITIONS,
   SUPERHEAVY_ENGINE_BV_MODIFIER,
@@ -456,7 +457,8 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   // An IndustrialMech with an internal combustion engine makes no heat by moving (v4.1, Determine Movement Heat Value).
   const industrialNoHeat = INDUSTRIAL_BV.noMovementHeatEngines.includes(chassis.engine.type);
   const movementHeat = industrialNoHeat ? 0 : (noMovementHeat ? 0 : Math.max(BV_METHOD.runningHeat, jumpHeat, airMechHeat)) + (stealth ? BV_METHOD.stealthHeat : 0) + signature.longRangeIds.reduce((sum, id) => sum + (has([id]) ? (own(signature.heat, id) ?? 0) : 0), 0);
-  const heatEfficiency = (isLam ? BV_METHOD.lamHeatEfficiency : BV_METHOD.baseHeatEfficiency) + capacity - movementHeat;
+  const radical = has([RADICAL_HEAT_SINK.id]) ? totalHeatSinks(chassis.heatSinks) * RADICAL_HEAT_SINK.perSink : 0;
+  const heatEfficiency = (isLam ? BV_METHOD.lamHeatEfficiency : BV_METHOD.baseHeatEfficiency) + capacity + radical - movementHeat;
 
   // Each weapon's unmodified BV, heat and place.
   interface W {

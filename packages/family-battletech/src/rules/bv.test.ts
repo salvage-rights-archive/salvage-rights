@@ -148,6 +148,13 @@ describe("the method's rules", () => {
     expect(battleValue(biped([m("ammo-ac-5-is", "LT"), m("prototype-case-is", "LT")]), catalog).defensive.explosiveAmmo).toBe(8);
   });
 
+  it("a Radical Heat Sink System adds the heat sink count x 0.4 to Heat Efficiency (IO:AE p. 190)", () => {
+    const plain = battleValue(biped([]), catalog);
+    const radical = battleValue(biped([m("radical-heat-sink-is", "LT")]), catalog);
+    expect(radical.offensive.heatEfficiency - plain.offensive.heatEfficiency).toBeCloseTo(bipedRecord().chassis.heatSinks.count * 0.4, 5);
+    expect(radical.unvalued).toEqual([]);
+  });
+
   it("Gauss weapons, and the items the books treat as one, cost one point a slot, but the Gauss ammunition is not explosive", () => {
     expect(battleValue(biped([m("gauss-rifle-is", "RT"), m("ammo-gauss-rifle-is", "RT")]), catalog).defensive.explosiveAmmo).toBe(7);
     expect(battleValue(biped([m("risc-emergency-coolant-system-is", "RT")]), catalog).defensive.explosiveAmmo).toBe(1);
