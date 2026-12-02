@@ -2940,3 +2940,40 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** Whether Altair pays any part of Radecki's price; what the new Singularity asset is and who runs it; whether Livingston-Baylies' "new production model" reaches the Imperium's enemies; and who the other two imperial children are.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, and the author's note, which confirms the duel is volume two's climax and that a reaction chapter follows before the book ends.
+
+## Chapter 65 — Hangar 356
+
+**Stated.** January 30, 2848, Academy Hill. Arc's POV.
+
+**The headache and the AI.** Arc comes out of an hour and a half of sorting data relayed by the *Honorius* — worse than Professor LeMay's space physics lectures, which had already made him think twice about the zero-g track — and admits to himself that he wants a Kestrel for its manoeuvrability, not just because the track requires one. Iceni tells him he is doing better than most of the class and that it is in her interest that her host "be honest with himself", and that "Lyra would be very angry with me if I allowed you to wallow" — Lyra wanting what Cassie will want, "when she gets around to thinking about it". Asked whether anyone has studied two people who both carry integrated AIs in a long-term relationship, Iceni says the studies exist but "most of them don't come out of the academy": neural lace is far more common in the Singularity, and imperial pilots are usually serving, which "tends to be rather hard on relationships". Arc thinks immediately of **Esteban and Marcus**.
+
+**Lunch.** Leatherback steaks ground into burger patties and grilled behind the chow line; Arc has a fried egg put on his and finds it compares "pretty well" with vat-grown beef. Pika proposes fish burgers, to general horror — "Blasphemy", says John Rixey — and Cal Madine makes a joke, which nobody can quite believe. Cal's group now sits with Arc's often enough that it is no longer strange.
+
+**The list.** Cassie has been beating a different cadet every day for the week Arc spent testifying: today it is McCarthy, "the kid who fell in the latrine". Libby keeps running his ranked pilots through the qualification test and down to the quarry regardless; C'rise, who can feel his mind at the end of every session, reports the annoyance rising and the discipline holding. The argument about whether a princess should be in a cockpit at all runs through it: Orion does not fight, Cressida does not fight, Bhaskar's father Caelum "came pretty close to winning the election" and might run again but would not be the favourite, and Sloane — a cadet-branch Emonstone nobody would ask questions about — says plainly that if Cassie is killed "a lot of people care".
+
+**The kiss.** Arc and Madine trade commanders who should not have fought — Lü Bu at the north gate of Chang'an against Harold Godwinson at Hastings and Richard III at Bosworth — until Cassie takes Arc by the chin and kisses him thoroughly in front of the dining hall. Vee suggests Sloane try the same on Cal next time; Sloane turns bright red and carries her tray away without a word.
+
+**The news.** Natalie Ramírez, Bill Tremblay and Dan Moore run them down on the path. Lady Ren's fuel line is fixed and a testing field is cleared for Saturday morning; the real news is Bill's: on his weekly maintenance round of the storage hangars he found **Kestrel unit 88** — Radecki's machine, a number Vee knows from footage — still in **Hangar 356** weeks after every other Kestrel went up the elevator to Chel with the *Honorius*. The AIs confirm Radecki is recorded as stationed on Chel. So what is he flying?
+
+**The assumption.** Cassie thinks a senator with decades of seniority, committee seats and money could get a machine upgraded, though not built from scratch; Natalie agrees a stock chassis with swapped components is "a couple weeks" of work with a decent tech crew. Pika says they are assuming, and that a faulty machine or a borrowed one would explain it. Arc refuses the best case: "I need to assume the absolute worst, and plan for it." The tech crew will be on Chel with Radecki, so the only man who could say is **Chief Jastrow** — who is already stretching to help them — and Arc means to give him plausible deniability, taking C'rise for "a walk down to the hangars" after the simulators.
+
+
+**Matched already.** Tycho Hall and the first-year dormitories (`12-` §6); the quarry and Libby's daily qualification runs (`12-` §6); Jastrow's approval over any 'Mech a cadet powers (`12-` §6); Hangar 417 and Hangar 311 (`12-` §6); Pinnacle Station and its space elevator (`11-` §2); the *Honorius* (`12-` §5); Bhaskar, Caelum and Cressida's places in the succession (`22-cast.md`, `11-` §1); leatherbacks as Vidako's herd game (`13-`); the plasma shield generator on Arc's right arm (`07-`, `09-`); *Lady Ren*'s refit (`02-`, `10-`); the duel's procedure and seconds (`11-` §4, chs. 41, 43).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Hangar 356** | A storage hangar, weekly rounds, merits for the extra duty | `12-` §6 |
+| **Kestrel unit 88** | Radecki's machine still on the ground when he is on Chel | `12-` §6, `11-` §4 |
+| **The upgraded-machine theory** | A stock chassis with swapped components in a couple of weeks | `11-` §4 |
+| **Professor LeMay** | Space physics, and the reason Arc nearly avoided the zero-g track | `22-cast.md` |
+| **Tycho Hall's dining hall** | Foyer, chow line and leatherback burgers | `12-` §6, `13-` |
+| **The clearance chain** | Sim profile through Jastrow and up to Townshend | `12-` §6 |
+| **Cassie's week of duels** | A different cadet beaten every day, and Libby's discipline | `12-` §6 |
+| **Esteban and Marcus** | The named pair who both carry AIs | `19-` §7 |
+| ***Lady Ren*'s fuel line** | A factory-secured line failing under pressure on the first thruster test | `07-` |
+
+**Open.** What Radecki is actually flying on Chel, and whether it is a stock Kestrel with upgrades or something else. What Jastrow will say, and what Arc's walk to the hangars with C'rise is for. Whether Libby's discipline cracks. And whether Sloane's blush means what everyone at the table thinks it means.
+
+**Not added.** The Patreon and Discord blocks, the featured-novel promotion, the author's note ("Twist! Fletcher Radecki has been making his own plans"), and the cast list's jokes ("A joke! He made a joke!", "All food should be seafood") are apparatus and commentary.

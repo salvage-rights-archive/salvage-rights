@@ -1525,3 +1525,36 @@ January 23, 2848, Auctoritas Station. The first chapter from inside the emperor'
 5. Whether the duel on Chel goes ahead as announced.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, and the author's note, which confirms the duel as volume two's climax and a reaction chapter to come.
+
+## 41. Chapter 65 (Hangar 356), checked
+
+January 30, 2848. A quiet academy chapter that turns the duel's preparation into intelligence work: the same week Arc spends in a courtroom, his friends are counting cadets and his enemies are, apparently, rebuilding a 'Mech.
+
+**What it establishes.**
+
+- **Hangar 356** (`12-` §6). Storage hangars for machines held but not mothballed still need their systems checked, so someone walks the rounds once a week, in groups, and earns merits for it. It is the sort of duty that exists in every real garrison and had not been in the docs yet.
+- **Kestrel unit 88** (`12-` §6, `11-` §4). Radecki's own machine is still in storage weeks after every other Kestrel went up the elevator with the *Honorius*, while the academy records have him on Chel. The consequences are left where the chapter leaves them — unknown — but the docs now carry the discrepancy as a live question about the duel.
+- **The upgraded-machine theory** (`11-` §4). Cassie's reasoning is worth keeping because it is institutional, not personal: a senator with decades in the seat, money and committee places can have a stock chassis reworked over a break; a first-term senator from an out-world cannot. Natalie's estimate — "a couple weeks" — is the technical half.
+- **The clearance chain** (`12-` §6). A simulation profile for two cadets had to be cleared by Jastrow and then by the superintendent, because of the assembly on Arc's arm — a reminder that the academy's secrecy is administrative before it is dramatic.
+- **Professor LeMay** (`22-cast.md`). Space physics, and the man whose lectures are the low bar by which Arc measures a bad afternoon.
+- **Esteban and Marcus** (`19-` §7). Arc's example of two people who both carry integrated AIs in a long-term relationship, and Iceni's remark that Lyra "wants what Cassie will want, when she gets around to thinking about it" — the closest the serial comes to describing an AI's stake in its host's love life.
+
+**Matched already, and left alone.** Tycho Hall (`12-` §6); Libby's qualification runs and the quarry (`12-` §6); the Jastrow rule (`12-` §6); Pinnacle and its elevator (`11-` §2); the succession politics around Caelum, Bhaskar and Cressida (`22-cast.md`, `11-` §1); leatherbacks (`13-`); the right-arm assembly (`07-`).
+
+**Judgement calls.**
+
+1. **"Esteban and Marcus" is recorded as a pair with almost nothing attached.** The serial names them once, as the people Arc thinks of when he asks about two AI-carrying partners. The docs say that and no more; whether Esteban is the Montalban of the Jahalin contract is not assumed.
+2. **The Kestrel discrepancy is not resolved.** Two readings — a different machine, or an upgraded one — are both live, and Pika's caution is recorded beside Arc's assumption rather than being overwritten by it.
+3. **The merits are noted, not costed.** Hangar rounds earn merits; no new merit value is invented for them.
+4. **The kiss is placed with the dinner-table comedy, not the relationship timeline.** It happens in a dining hall to stop an argument about ancient battles, and that is how the log records it.
+5. **Sloane's blush is left as a blush.** Two characters read it as interest; the docs do not declare a relationship.
+6. **"Lü Bu at the north gate of Chang'an" is kept as canon quotation.** Arc's history is his own; the docs do not correct his examples or expand them.
+
+**Open.**
+
+1. What Radecki flies on Chel.
+2. What Jastrow tells Arc, and on what terms.
+3. Whether Libby's patience or his orders give out first.
+4. Whether Cassie's daily beatings actually move the qualification list.
+
+**Not added.** The Patreon and Discord blocks, the featured-novel promotion, the author's note, and the cast list's jokes.
