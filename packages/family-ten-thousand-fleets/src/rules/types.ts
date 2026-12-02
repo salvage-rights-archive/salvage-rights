@@ -1,5 +1,7 @@
 // The shapes every Ten Thousand Fleets rule shares. A unit is plain data: its defensive rating by facing, the
 // weapons mounted on it, and the mass budget it was built from. Nothing here knows about React or the host app.
+import type { ExtensionId } from "./extensions";
+
 export type Environment = "ground" | "space";
 export type Side = "blue" | "red";
 export type RangeBand =
@@ -36,16 +38,16 @@ export type WeaponTrait =
   | "mine"
   /** A penetrating hit drains one battery charge from the target. */
   | "ion"
-  /** +1 WR against infantry. */
+  /** +1 AP against infantry. */
   | "anti-personnel";
 
-/** A weapon's rating is what it rolls against a target's defensive rating. Damage is what gets through. */
+/** The weapon's Armor Penetration (AP). Damage is what gets through when AP reaches the target's AV. */
 export interface Weapon {
   readonly id: string;
   /** ground: mechs, vehicles, aircraft. infantry: small arms and support weapons. naval: ship guns. */
   readonly domain: GearDomain;
   readonly name: string;
-  readonly rating: number;
+  readonly ap: number;
   /** Damage from a full salvo. A cluster weapon splits it across the groups that land. */
   readonly damage: number;
   /** Missile salvo split into this many cluster groups; a penetrating hit rolls the cluster chart. */
@@ -59,25 +61,59 @@ export interface Weapon {
   readonly battery?: number;
   readonly ammoPerTon?: number;
   readonly traits?: readonly WeaponTrait[];
+  /** The optional module this belongs to; absent means core. See `extensions.ts`. */
+  readonly extension?: ExtensionId;
+}
+
+export interface Equipment {
+  readonly id: string;
+  readonly name: string;
+  readonly mass: number;
+  /** What it does at the table, in one line. */
+  readonly effect: string;
+  /** The optional module this belongs to; absent means core. See `extensions.ts`. */
+  readonly extension?: ExtensionId;
 }
 
 export interface ArmourType {
   readonly id: string;
   readonly domain: ArmourDomain;
   readonly name: string;
-  /** Tonnes per point of defensive rating. */
-  readonly massPerRating: number;
-  readonly maxRating: number;
+  /** Tonnes per point of Armor Value. */
+  readonly massPerAv: number;
+  readonly maxAv: number;
+  /** The optional module this belongs to; absent means core. See `extensions.ts`. */
+  readonly extension?: ExtensionId;
 }
 
 export interface Defence {
-  readonly rating: number;
+  readonly av: number;
   readonly integrity: number;
+}
+
+/** Where a mount sits on the frame. Absent means centre: turret, torso or internal bay. */
+export type MountSide = "left" | "right" | "centre";
+
+/** A non-weapon system bolted to the frame, such as the IMT plasma shield generator. */
+export interface MountedEquipment {
+  readonly equipmentId: string;
+  /** One by default. */
+  readonly count?: number;
+  /** Arm or bay it is fitted to; see `loadBalance` in `construction.ts`. */
+  readonly side?: MountSide;
 }
 
 export interface MountedWeapon {
   readonly weaponId: string;
   readonly count: number;
+  /**
+   * `fixed` is part of the chassis — cast into the frame or built into the limbs — and cannot be re-selected.
+   * `pod` is open tonnage the pilot and the maintenance crew load for the mission. Absent means pod, because most
+   * of a 'Mech's armament is chosen rather than built in.
+   */
+  readonly mount?: "fixed" | "pod";
+  /** Arm or bay it is fitted to; see `loadBalance` in `construction.ts`. Absent means centre. */
+  readonly side?: MountSide;
 }
 
 export interface UnitDesign {
@@ -97,8 +133,12 @@ export interface UnitDesign {
   /** The arcs to print and play with. Absent means the simplified front/side/rear. */
   readonly arcs?: readonly Arc[];
   readonly weapons: readonly MountedWeapon[];
+  /** Fitted systems that are not guns: shields, designators, sensor packages. Mass counts against the budget. */
+  readonly equipment?: readonly MountedEquipment[];
   readonly batteries?: number;
   readonly fuelTons?: number;
   readonly transport?: number;
   readonly crew: number;
+  /** The optional module this belongs to; absent means core. See `extensions.ts`. */
+  readonly extension?: ExtensionId;
 }

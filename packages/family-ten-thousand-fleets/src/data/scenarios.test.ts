@@ -35,13 +35,13 @@ describe("starter scenarios", () => {
       (entry) => entry.id === "threat-naxir-heavy",
     );
     expect(heavy?.class).toBe("mech");
-    expect(heavy?.defence.front).toMatchObject({ rating: 10, integrity: 5 });
+    expect(heavy?.defence.front).toMatchObject({ av: 10, integrity: 5 });
     expect(heavy?.weapons[0]?.weaponId).toBe("organic-lens-laser");
     const warrior = scenario.designs?.find(
       (entry) => entry.id === "threat-naxir-warrior",
     );
-    // Chitin: the warrior's front is DR 3, so a rifle (WR 2) strips it and a flechette rifle (WR 3) gets through.
-    expect(warrior?.defence.front?.rating).toBe(3);
+    // Chitin: the warrior's front is AV 3, so a rifle (AP 2) only wears it while a flechette rifle (AP 3) gets through.
+    expect(warrior?.defence.front?.av).toBe(3);
     expect(warrior?.speedKph).toBeUndefined();
   });
 

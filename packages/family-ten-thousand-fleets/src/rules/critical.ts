@@ -3,6 +3,7 @@
 // and cumulative; a unit can survive one and be crippled by the third.
 import type { PlayUnit } from "../data/counters";
 import type { CriticalEffect } from "./combat";
+import { autoEjectionFor } from "./ejection";
 import type { UnitDesign } from "./types";
 
 export const CRITICAL_EFFECT: Readonly<Record<CriticalEffect, string>> = {
@@ -85,11 +86,15 @@ export const applyCritical = (
       },
     };
   }
+  // A critical that reaches the cockpit fires the seat on its own: the automated eject system will not leave a pilot in a
+  // machine it can no longer protect. Every other result leaves the pilot where they are.
+  const ejection = autoEjectionFor({ morale: unit.morale, critical: effect });
   return {
     ...unit,
     criticals: {
       ...unit.criticals,
       effects: [...unit.criticals.effects, effect],
+      ...(ejection === undefined ? {} : { pilotEjected: ejection }),
     },
   };
 };

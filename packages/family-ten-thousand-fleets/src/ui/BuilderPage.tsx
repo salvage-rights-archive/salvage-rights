@@ -7,12 +7,16 @@ import {
   armourSectionsFor,
   armourTypesFor,
   canCarryWeapon,
+  equipmentById,
   weaponSectionsFor,
 } from "../rules/catalog";
 import {
   buildUnit,
+  loadBalance,
   massOf,
+  podSpaceTons,
   requisitionValue,
+  spareCapacity,
   validateUnit,
 } from "../rules/construction";
 import { GROUND_ARCS, SPACE_ARCS } from "../rules/arcs";
@@ -106,7 +110,7 @@ function freshDraft(unitClass: UnitClass = "mech"): Draft {
 function draftFrom(design: UnitDesign): Draft {
   const armour: Partial<Record<Arc, number>> = {};
   for (const [arc, value] of Object.entries(design.defence)) {
-    if (value) armour[arc as Arc] = value.rating;
+    if (value) armour[arc as Arc] = value.av;
   }
   const armours = armourTypesFor(design.class);
   return {
@@ -189,6 +193,8 @@ export default function BuilderPage() {
 
   const findings = validateUnit(design);
   const used = massOf(design);
+  const spare = spareCapacity(design);
+  const balance = loadBalance(design);
 
   const changeClass = (unitClass: UnitClass) => {
     const armours = armourTypesFor(unitClass);
@@ -299,7 +305,7 @@ export default function BuilderPage() {
               label: section.label,
               options: section.armour.map((armour) => ({
                 value: armour.id,
-                label: `${armour.name} (${String(armour.massPerRating)} t/DR)`,
+                label: `${armour.name} (${String(armour.massPerAv)} t/AV)`,
               })),
             }))}
             onChange={(armourTypeId) => {
@@ -426,7 +432,7 @@ export default function BuilderPage() {
                     <span className="tkf-equipment__name">
                       <strong>{weapon.name}</strong>
                       <span className="tkf-hint">
-                        WR {String(weapon.rating)} · DMG {String(weapon.damage)}
+                        AP {String(weapon.ap)} · DMG {String(weapon.damage)}
                         {weapon.cluster === undefined
                           ? ""
                           : ` · ${String(weapon.cluster)} clusters`}{" "}
@@ -486,6 +492,43 @@ export default function BuilderPage() {
               {used.toFixed(1)} t of {design.mass.toFixed(1)} t
             </dd>
           </div>
+          <div>
+            <dt>Pod space</dt>
+            <dd>{podSpaceTons(design).toFixed(1)} t open to reload</dd>
+          </div>
+          <div>
+            <dt>Spare tonnage</dt>
+            <dd>
+              {spare.tons > 0
+                ? `${spare.tons.toFixed(1)} t spare: +${String(spare.batteryCharges)} battery charge${spare.batteryCharges === 1 ? "" : "s"}, +${String(spare.speedBonusKph)} km/h, +${String(spare.handlingBonus)} Piloting`
+                : "None — the budget is fully spent, so there is no lightness bonus"}
+              {spare.advisory === undefined ? null : (
+                <span className="tkf-hint"> {spare.advisory}</span>
+              )}
+            </dd>
+          </div>
+          <div>
+            <dt>Balance</dt>
+            <dd>
+              {balance.centre > 0 && balance.left === 0 && balance.right === 0
+                ? "All mounts central; nothing to balance"
+                : `left ${balance.left.toFixed(1)} t · right ${balance.right.toFixed(1)} t${balance.balanced ? " · balanced" : ` · lopsided, ${balance.heavySide} heavy`}`}
+            </dd>
+          </div>
+          {(design.equipment ?? []).length > 0 ? (
+            <div>
+              <dt>Equipment</dt>
+              <dd>
+                {(design.equipment ?? [])
+                  .map((fitted) => {
+                    const item = equipmentById(fitted.equipmentId);
+                    const count = fitted.count ?? 1;
+                    return `${item?.name ?? fitted.equipmentId}${count > 1 ? ` ×${String(count)}` : ""}`;
+                  })
+                  .join(", ")}
+              </dd>
+            </div>
+          ) : null}
           <div>
             <dt>Requisition</dt>
             <dd>{String(requisitionValue(design))}</dd>

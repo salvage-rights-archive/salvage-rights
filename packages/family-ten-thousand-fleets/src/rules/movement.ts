@@ -2,13 +2,17 @@
 // floor of one so a slow infantry stand can still move. A spacecraft spends thrust instead. Terrain costs are
 // paid on entering a hex; the start hex is free. The search is Dijkstra, not a straight-line allowance, so a
 // unit cannot cut a corner through a mountain it could not enter.
+import { effectiveSpeedKph } from "./construction";
+import type { Ruleset } from "./extensions";
 import { hexKey, neighbours, type Hex } from "./hex";
 import type { UnitDesign } from "./types";
 
-export const baseMp = (design: UnitDesign): number => {
+// Spare tonnage makes a machine quicker, so the movement budget uses its effective top speed, not the sheet figure.
+// A design with no spare mass is unchanged.
+export const baseMp = (design: UnitDesign, ruleset?: Ruleset): number => {
   if (design.class === "spacecraft") return Math.max(1, Math.floor(design.thrust ?? 1));
   if (design.class === "infantry") return 1;
-  return Math.max(1, Math.ceil((design.speedKph ?? 0) / 18));
+  return Math.max(1, Math.ceil(effectiveSpeedKph(design, ruleset) / 18));
 };
 
 export interface MoveGrid {

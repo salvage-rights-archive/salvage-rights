@@ -14,7 +14,7 @@ until David Niemitz says otherwise in writing.
 Built:
 
 - A pure TypeScript rules engine for the Ten Thousand Fleets tabletop game.
-- Rating-based combat: **weapon rating (WR)** against **defensive rating (DR)**.
+- Rating-based combat: **weapon rating (AP)** against **defensive rating (AV)**.
 - Long-range bands in kilometres, for ground and space.
 - Mass-based construction for every requested class: 'Mechs (ground and zero-G), infantry, ground vehicles,
   VTOLs/air, small craft, and warships.
@@ -37,6 +37,11 @@ Built:
 - The battle loop: `rules/hex.ts`, `rules/movement.ts`, `rules/initiative.ts`, `rules/critical.ts` and
   `data/scenarios.ts` give four starter maps, side initiative, MP movement, persistent criticals and objectives.
 - Device backup/import (`ui/backup.ts`), unit deletion, force Blue/Red sides and a Requisition budget.
+- The optional-module registry (`rules/extensions.ts`): every mechanic the canon sweep adds is a named module with a
+  switch, all on by default. `Ruleset` records a table's choices; `isEnabled` / `withExtension` / `activeExtensions`
+  read and write it, and `weaponsFor` / `equipmentFor` / `armourTypesAvailable` / `sampleUnitsFor` hide what is off.
+  Personal gear, genemods and intoxicants live in `data/kit.ts`; the R-2 Skiritai, F-2 Tagma and ISS Courier are unit
+  records behind `legacy-chassis` / `civilian-hulls`. Documented in `07-equipment.md` §12.
 - The fleet layer: `rules/fleet.ts` (four thrust points a tonne, a section per arc with an AV and a breach
   count, three breaches to take a section, the capital critical table, the two loss conditions, the sensor lock,
   point defence once per salvo) and `contact/fleet.ts` (the carrier *Galba* and destroyer *Verina* against a
@@ -59,7 +64,7 @@ Not built:
 - The page carries two family cards: **BattleTech** (GPL) and **Ten Thousand Fleets** (proprietary). Each keeps
   its own license; the free build does not relicense 10KF.
 - The BattleTech card is labelled **unofficial** and names the games its tools cover. The 10KF card describes
-  the combined-arms, long-range, WR/DR game and carries a proprietary license line.
+  the combined-arms, long-range, AP/AV game and carries a proprietary license line.
 - The 10KF card is a box with two games now: **Tacticalis** and **Roleplay**. The AI-generated placeholder key art
   sits on the Tacticalis home page, where the credit stays visible. The old crest is kept for later use.
 
@@ -72,10 +77,10 @@ natural 12 hits.
 
 ### Damage
 
-Each facing has a DR and an integrity track. Each weapon has a WR and damage.
+Each facing has a AV and an integrity track. Each weapon has a AP and damage.
 
-- `WR ≥ DR`: the damage gets through and reduces integrity. At zero integrity the facing/unit is destroyed.
-- `WR < DR`: no damage gets through, but the hit strips 1 DR from that facing. Sustained fire opens armour.
+- `AP ≥ AV`: the damage gets through and reduces integrity. At zero integrity the facing/unit is destroyed.
+- `AP < AV`: no damage gets through, but the hit strips 1 AV from that facing. Sustained fire opens armour.
 - A penetrating hit with damage ≥ 2 or margin ≥ 5 rolls a critical (weapon, mobility, sensors, power, crew, or
   catastrophic).
 
@@ -90,13 +95,13 @@ zero-G 'Mechs can fight in the knife band; capital guns carry space ranges only.
 
 ### Construction and points
 
-Mass budget in tonnes; parts may use less, never more. Chassis fraction by class and speed; armour mass per DR
+Mass budget in tonnes; parts may use less, never more. Chassis fraction by class and speed; armour mass per AV
 point; weapons by catalogue mass; batteries at roughly one bank per ten tonnes; fuel by the tonne; 5% support.
 Validation reports over-budget mass, unknown weapons/armour, over-max ratings, missing crew, missing speed or
 thrust, and negative transport/batteries.
 
-Ground/air points: `mass × 0.5 + weapon mass × 8 + total DR × 2`, times quality (green 0.8, regular 1.0, veteran
-1.2, elite 1.5). Spacecraft use a fleet scale: `mass × 0.02 + weapon mass × 0.5 + total DR × 5`.
+Ground/air points: `mass × 0.5 + weapon mass × 8 + total AV × 2`, times quality (green 0.8, regular 1.0, veteran
+1.2, elite 1.5). Spacecraft use a fleet scale: `mass × 0.02 + weapon mass × 0.5 + total AV × 5`.
 
 ## 3. File map
 
@@ -108,7 +113,7 @@ Ground/air points: `mass × 0.5 + weapon mass × 8 + total DR × 2`, times quali
 | `src/rules/catalog.ts` | 14 weapons and 5 armour types |
 | `src/rules/ranges.ts` | Ground/space band tables and range checks |
 | `src/rules/dice.ts` | 2D6 helpers with injectable RNG |
-| `src/rules/combat.ts` | `resolveAttack`, WR/DR, criticals, `withDefence` |
+| `src/rules/combat.ts` | `resolveAttack`, AP/AV, criticals, `withDefence` |
 | `src/rules/construction.ts` | `buildUnit`, `massOf`, `validateUnit`, `requisitionValue` |
 | `src/rules/data.ts` | The sample units, all validating |
 | `src/rules/fleet.ts` | Capital rules: thrust per tonne, sections, breaches, criticals, loss, lock, point defence, squadrons |
@@ -121,7 +126,7 @@ Ground/air points: `mass × 0.5 + weapon mass × 8 + total DR × 2`, times quali
 | `NOTICE` | Wrapper attribution (Chris Fells and the team only) |
 | `THIRD_PARTY.md` | Register for third-party creative content and its licenses |
 
-Sample units: T-3 Tyro, A-3 Culverin, FS-3 Kestrel (zero-G), Pronghorn APC, Saker VTOL, Marine Squad,
+Sample units: T-3 Tyro, A-3 Culverin, FS-3 Kestrel (zero-G), Pronghorn IMV, Saker VTOL, Marine Squad,
 Assault Shuttle, ISS Carrier. The fleet layer adds the `iss-destroyer` and `torean-ark` records and 40 t of
 fuel on the carrier.
 
@@ -190,7 +195,7 @@ notice, and do not add an open-source licence to that package.
    carries BattleTech and the openable Tacticalis pages; 10KF must stay under its own proprietary notice in
    that build, never relicensed by the free build.
 5. Next work, in order:
-   - Playtest the four starter scenarios; tune Requisition, DR stress and turn limits.
+   - Playtest the four starter scenarios; tune Requisition, AV stress and turn limits.
    - Give the fleet layer vectors: a heading and a closing rate, so a shot can strike a side section and the ark
      can spend its whole broadside instead of one laser.
    - Playtest the fleet board and tune the destroyer's armour, the ark's breach count and the thrust a turn costs.
@@ -204,8 +209,8 @@ notice, and do not add an open-source licence to that package.
 - Do not use the Apache-2.0 licence for the 10KF package; the wrapper is Apache, the package is not.
 - Do not copy prose or tables from the 10KF archive into the app. The rules and data are our own expression.
 - Do not change the credits without a written instruction from David Niemitz and the Salvage Rights Archive Team.
-- The DR-stress rule (a non-penetrating hit lowers DR by 1) is a deliberate design choice, not an accident. If
-  playtest shows armour stripping too fast, tune the rate rather than removing the WR/DR gate.
+- The AV-stress rule (a non-penetrating hit lowers AV by 1) is a deliberate design choice, not an accident. If
+  playtest shows armour stripping too fast, tune the rate rather than removing the AP/AV gate.
 - The public build is an aggregate of separately licensed families. Do not describe the whole site as
   "open source", and do not imply official affiliation with BattleTech or its owners.
 
@@ -215,16 +220,22 @@ notice, and do not add an open-source licence to that package.
   been sent. It asks what licence he wants for his setting/IP, the AP/AV data, and the mech files, and explains
   the wrapper/component structure. Review it before sending.
 
-## 10. Evidence capture, 30 November 2026
+## 10. Evidence capture, 30 November – 1 December 2026
 
 Three sources were captured and turned into reference docs. All of it is private material: nothing in this
 section may go to the public site.
 
-- **Royal Road comments**, all 140 chapters: 6,414 comments, 65 of them David's replies, every author resolved.
-  The readable capture is `10KF/story/comments/ten-thousand-fleets-royal-road-comments-ch001-140-captured-2026-11-30.md`;
-  the scraper output, one JSON per chapter plus the id-to-name maps, sits beside it.
+- **Royal Road comments**, all 141 chapters: 6,428 comments, 65 of them David's replies, every author resolved.
+  The current readable capture is
+  `10KF/story/comments/ten-thousand-fleets-royal-road-comments-ch001-141-captured-2026-12-01.md` (the 1–140 file is
+  kept beside it); the scraper output, one JSON per chapter plus the id-to-name maps, sits beside it. The 1–140
+  section was regenerated from the JSONs in this pass and matched the earlier file byte for byte, so the generator is
+  the same shape the archive already had.
 - **Chapter 140**, "Before the Throne": `10KF/story/ten-thousand-fleets-royal-road-ch140-captured-2026-11-30.md`,
-  body text only, 17,816 characters. `10KF/INDEX.md` lists all three captures.
+  body text only, 17,816 characters.
+- **Chapter 141**, "Invitations" (2026-12-01): `10KF/story/ten-thousand-fleets-royal-road-ch141-captured-2026-12-01.md`
+  and `10KF/story/chapter-141.json`, body text only, 18,085 characters, plus 14 reader comments on file
+  (`story/comments/ch-141.json`) and in the combined Markdown. `10KF/INDEX.md` lists every capture.
 - **Docs:** `10-commentary.md` (David's rulings and what the comments imply), `11-setting-reference.md`
   (worlds, polities, houses, honours, ships, AI) and `12-units-and-formations.md` (order of battle, including the
   ch. 103 squad/platoon/wing structure).
@@ -288,7 +299,7 @@ it is committed and published, so it is on `main` and on the live site.
   `returnFire` and `burn`. Every blue order is answered by one ark shot, so the board can be lost as well as won.
 - `src/ui/FleetPage.tsx` — the board, at `…/tacticalis/fleet`, labelled "Fleet action". Each hull shows its
   sections, AV, breach pips, thrust left and point defence; the log is the signals list and the verdict closes it.
-- `src/rules/data.ts` — `iss-destroyer` (20,000 t, six arcs, a naval laser and two point-defence mounts),
+- `src/rules/data.ts` — `iss-destroyer` (15,000 t, the canon destroyer mass from ch. 19; six arcs, a naval laser and two point-defence mounts),
   `torean-ark` (300,000 t), and 40 t of fuel on `iss-carrier` so its tank is a real number.
 - `docs/ten-thousand-fleets/18-fleet-combat.md` — the rule-to-code table, the one judgement this layer makes, the
   board, and what is deliberately absent.
@@ -304,7 +315,7 @@ quotation; `interceptSalvo` is the single place to change it.
   reads `undefined` as "no shot". The ark's fire was silently always a miss until `facingFor` chose `fore` for a
   six-arc hull and `front` for a three-arc one.
 - A hull must never be given a section its record has no armour for. Sections are derived from the record, not
-  invented; that is also why the destroyer's armour had to be fitted to 20,000 t rather than guessed.
+  invented; that is also why the destroyer's armour had to be fitted to 15,000 t rather than guessed.
 
 **What the layer does not do** (also in `18-fleet-combat.md`).
 

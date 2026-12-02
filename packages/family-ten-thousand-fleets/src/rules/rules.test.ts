@@ -4,6 +4,7 @@ import { check } from "./dice";
 import {
   criticalFor,
   resolveAttack,
+  wearArmour,
   withDefence,
   type AttackResult,
 } from "./combat";
@@ -97,24 +98,31 @@ describe("2D6 checks", () => {
   });
 });
 
-describe("weapon rating against defensive rating", () => {
+describe("AP against AV", () => {
   const tyro = unit("t3-tyro");
 
-  it("a light laser does not get through a Tyro's front armour; it lowers the rating by one", () => {
+  it("a light laser does not get through a Tyro's front armour; it takes 0.1 AV off", () => {
     const result = attack(tyro, "light-laser", 3, "ground");
     expect(result.hit).toBe(true);
     expect(result.penetrated).toBe(false);
     expect(result.damage).toBe(0);
-    expect(result.defenceAfter.rating).toBe(4);
+    expect(result.defenceAfter.av).toBeCloseTo(4.9, 5);
   });
 
-  it("the next shot at the stressed facing gets through and takes integrity", () => {
-    const first = attack(tyro, "light-laser", 3, "ground");
-    const damaged = withDefence(tyro, "front", first.defenceAfter);
-    const second = attack(damaged, "light-laser", 3, "ground");
-    expect(second.penetrated).toBe(true);
-    expect(second.damage).toBe(1);
-    expect(second.defenceAfter.integrity).toBe(2);
+  it("ten hits wear a full point of AV and still do not get through", () => {
+    let facing = tyro;
+    for (let shot = 0; shot < 10; shot++) {
+      const hit = attack(facing, "light-laser", 3, "ground");
+      expect(hit.penetrated).toBe(false);
+      facing = withDefence(facing, "front", hit.defenceAfter);
+    }
+    expect(facing.defence.front?.av).toBeCloseTo(4, 5);
+  });
+
+  it("wear cannot take a facing below zero", () => {
+    expect(wearArmour(0)).toBe(0);
+    expect(wearArmour(0.05)).toBe(0);
+    expect(wearArmour(1)).toBeCloseTo(0.9, 5);
   });
 
   it("a railgun's rating beats light armour and destroys the location", () => {

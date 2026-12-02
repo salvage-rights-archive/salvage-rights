@@ -187,7 +187,7 @@ export default function ConvoyPage(): ReactNode {
                 {lead === undefined
                   ? "—"
                   : (["front", "side", "rear"] as const)
-                      .map((arc) => `${lead.defence[arc]?.rating ?? 0}/${lead.defence[arc]?.integrity ?? 0}`)
+                      .map((arc) => `${lead.defence[arc]?.av ?? 0}/${lead.defence[arc]?.integrity ?? 0}`)
                       .join(" · ")}
               </dd>
             </div>

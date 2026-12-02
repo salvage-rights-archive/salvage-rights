@@ -77,7 +77,7 @@ export const pointDefenceRating = (design: UnitDesign): number => {
   const mount = design.weapons.find((mounted) => mounted.weaponId === "point-defense");
   const weapon = weaponById("point-defense");
   if (mount === undefined || weapon === undefined) return 0;
-  return weapon.rating + mount.count;
+  return weapon.ap + mount.count;
 };
 
 /** A hull's ECM is its sensor rating; the sample records carry none, so a lock meets the base target. */

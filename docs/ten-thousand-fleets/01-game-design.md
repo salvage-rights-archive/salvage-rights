@@ -76,7 +76,8 @@ standard table of 4×6 map sheets (each roughly 20×30 hexes) covers a battalion
 uses one or two sheets.
 
 **Movement.** A 'Mech has a Walk MP and a Run MP, derived from its real speeds: `MP = round(km/h ÷
-18)`. A 14.8 km/h walk becomes 1 MP; a 28.6 km/h run becomes 2 MP. Vehicles and VTOLs use the same
+18)`. A 14.8 km/h walk becomes 1 MP; a 28.6 km/h run becomes 2 MP — both are the Tyro's own
+speeds on the qualification course (ch. 37). Vehicles and VTOLs use the same
 formula on their own movement mode. Facing matters for vehicles; 'Mechs may turn one hex face per MP
 spent. Terrain costs are standard: clear 1, rough 2, woods 2, water 2 (depth permitting), buildings
 2–4, elevation +1 per level.
@@ -211,9 +212,11 @@ orbit to a ground battle as a scenario transition: it lands at the start of the 
 thruster fuel spent and any drop damage applied.
 
 **Fleet organisation.** A carrier group is one carrier, two to four escorts (destroyers or frigates),
-and a wing of 12 zero-G 'Mechs or fighters. The story's hive ship is roughly 300,000 tonnes, about
-half again a fleet carrier; a destroyer is 20,000 tonnes; an assault shuttle is 100 tonnes. Those
-ratios set the points budget and the number of sections, not a fixed ship list.
+and a wing of 12 zero-G 'Mechs or fighters. The story's hive ship is "about three-hundred thousand
+tons" and "about fifty percent more than our current carriers" (ch. 139), which makes a fleet carrier
+**200,000 tonnes**; a destroyer is 15,000 tonnes (the *Black Queen's Revenge*, ch. 19) and a frigate
+8,000 (the *Olybrius*, ch. 135); an assault shuttle is 100 tonnes (ours). Those ratios set the points
+budget and the number of sections, not a fixed ship list.
 
 ## 4. Force organisation and scenarios
 

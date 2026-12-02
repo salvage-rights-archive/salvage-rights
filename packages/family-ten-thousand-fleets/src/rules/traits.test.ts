@@ -9,7 +9,7 @@ const scripted = (values: readonly number[]): Rng => {
 };
 
 describe("weapon traits", () => {
-  it("adds one WR against infantry for an anti-personnel weapon", () => {
+  it("adds one AP against infantry for an anti-personnel weapon", () => {
     const result = resolveAttack({
       weaponId: "combat-shotgun",
       attackerGunnery: 4,
@@ -19,7 +19,7 @@ describe("weapon traits", () => {
       facing: "front",
       rng: scripted([0.9, 0.9]),
     });
-    expect(result?.effectiveRating).toBe(2);
+    expect(result?.effectiveAp).toBe(2);
     expect(result?.penetrated).toBe(true);
   });
 

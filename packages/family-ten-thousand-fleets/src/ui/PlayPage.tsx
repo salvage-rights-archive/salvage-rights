@@ -70,10 +70,20 @@ import {
   type MoraleState,
   type ReactionResult,
 } from "../rules/morale";
+import {
+  autoEjectionFor,
+  canAct,
+  ejectPilot,
+  ejectionFor,
+  ejectionLine,
+  isAbandoned,
+  EJECTION_NOTE,
+} from "../rules/ejection";
 import { layMinefield, mineWeapons, triggerMinefield } from "../rules/mines";
 import type { Arc, Side, UnitDesign } from "../rules/types";
 import { contactMatches, parseContactResult } from "../contact/contract";
 import { contactForBattle, contactPrompt } from "./contactIssue";
+import { scenarioDebrief } from "../rules/debrief";
 import { applyContactResult, contactSummary } from "./contactResult";
 import { HexBoard, type BoardUnit } from "./HexBoard";
 import { applyShot } from "./shot";
@@ -359,7 +369,7 @@ export default function PlayPage() {
       ? activeTrack.facing
       : (activeArcs[0] ?? "front");
   const activeMp =
-    active === undefined || activeTrack === undefined
+    active === undefined || activeTrack === undefined || !canAct(activeTrack)
       ? 0
       : Math.max(
           0,
@@ -573,7 +583,10 @@ export default function PlayPage() {
       pressure + moralePenalty(track),
     );
     const next = nextMorale(track.morale, result);
-    setTrack(id, withMorale(track, next));
+    // A pilot whose nerve breaks is taken out of the machine by the automated eject system rather than left in it.
+    const seat = autoEjectionFor({ morale: next });
+    const updated = withMorale(track, next);
+    setTrack(id, seat === undefined ? updated : ejectPilot(updated, seat));
     setRoll({
       label: `${design.name} morale`,
       die: result.die,
@@ -581,7 +594,10 @@ export default function PlayPage() {
       total: result.total,
       target: result.targetNumber,
       success: result.success,
-      text: `${MORALE_LABEL[next]} — ${MORALE_EFFECT[next]}`,
+      text:
+        seat === undefined
+          ? `${MORALE_LABEL[next]} — ${MORALE_EFFECT[next]}`
+          : `${MORALE_LABEL[next]} — ${EJECTION_NOTE[seat]}`,
     });
   };
 
@@ -950,7 +966,7 @@ export default function PlayPage() {
       : "The field is spent.";
     if (!result.penetrated) {
       setMineStatus(
-        `${result.weapon.name} at ${result.minefield.hex} strips one DR from ${mineTarget.design.name} (${arcLabel(activeMineFacing)}). ${left}`,
+        `${result.weapon.name} at ${result.minefield.hex} wears 0.1 AV off ${mineTarget.design.name} (${arcLabel(activeMineFacing)}). ${left}`,
       );
       return;
     }
@@ -1088,6 +1104,17 @@ export default function PlayPage() {
                 </li>
               ))}
             </ul>
+            <p className="tkf-hint">
+              {
+                scenarioDebrief({
+                  objectives: scenario.objectives,
+                  done: play.objectivesDone,
+                  turn: play.turn,
+                  turnLimit: scenario.turnLimit,
+                  units: play.units,
+                }).line
+              }
+            </p>
             {play.turn > scenario.turnLimit && (
               <p className="tkf-problem">Time is up. Check the objectives and call the winner.</p>
             )}
@@ -1266,7 +1293,11 @@ export default function PlayPage() {
               <span className="tkf-hint">
                 {active === undefined
                   ? "Select a unit on the map or in the roster."
-                  : `${active.design.name}: ${String(activeMp)} MP left, at ${activeTrack?.position === undefined ? "undeployed" : hexLabel(activeTrack.position)}.`}
+                  : activeTrack !== undefined && isAbandoned(activeTrack)
+                    ? `${active.design.name}: abandoned — no pilot, no movement, no fire.`
+                    : activeTrack !== undefined && activeTrack.criticals.destroyed
+                      ? `${active.design.name}: hull destroyed.`
+                      : `${active.design.name}: ${String(activeMp)} MP left, at ${activeTrack?.position === undefined ? "undeployed" : hexLabel(activeTrack.position)}.`}
               </span>
               {active !== undefined && activeTrack !== undefined && (
                 <>
@@ -1419,7 +1450,12 @@ export default function PlayPage() {
                 type="button"
                 className="tkf-button"
                 onClick={resolveAttackNow}
-                disabled={weapon === undefined || attackTarget === undefined}
+                disabled={
+                  weapon === undefined ||
+                  attackTarget === undefined ||
+                  activeTrack === undefined ||
+                  !canAct(activeTrack)
+                }
               >
                 Resolve attack
               </button>
@@ -1633,6 +1669,22 @@ export default function PlayPage() {
                   >
                     Check
                   </button>
+                  <button
+                    type="button"
+                    className="tkf-button tkf-button--quiet"
+                    disabled={
+                      !ejectionFor(saved.design.class, track.criticals).available
+                    }
+                    title={ejectionLine(
+                      ejectionFor(saved.design.class, track.criticals),
+                      track,
+                    )}
+                    onClick={() => {
+                      setTrack(saved.id, ejectPilot(track, "manual"));
+                    }}
+                  >
+                    Eject
+                  </button>
                 </div>
                 {statusLines(track).length > 0 && (
                   <ul className="tkf-findings">
@@ -1644,24 +1696,24 @@ export default function PlayPage() {
                 <ul className="tkf-track__arcs">
                   {arcs.map((arc) => {
                     const defence = track.defence[arc] ??
-                      saved.design.defence[arc] ?? { rating: 0, integrity: 0 };
+                      saved.design.defence[arc] ?? { av: 0, integrity: 0 };
                     return (
                       <li key={arc} className="tkf-arc tkf-arc--live">
                         <span className="tkf-arc__name">{arcLabel(arc)}</span>
                         <span className="tkf-arc__value">
-                          DR {String(defence.rating)}
+                          AV {String(defence.av)}
                         </span>
                         <span className="tkf-stepper">
                           <button
                             type="button"
                             className="tkf-button tkf-button--quiet"
-                            aria-label={`${saved.design.name} ${arc} DR down`}
+                            aria-label={`${saved.design.name} ${arc} AV down`}
                             onClick={() => {
                               setTrack(
                                 saved.id,
                                 withArcDefence(track, arc, {
                                   ...defence,
-                                  rating: step(defence.rating, -1),
+                                  av: step(defence.av, -1),
                                 }),
                               );
                             }}
@@ -1671,13 +1723,13 @@ export default function PlayPage() {
                           <button
                             type="button"
                             className="tkf-button tkf-button--quiet"
-                            aria-label={`${saved.design.name} ${arc} DR up`}
+                            aria-label={`${saved.design.name} ${arc} AV up`}
                             onClick={() => {
                               setTrack(
                                 saved.id,
                                 withArcDefence(track, arc, {
                                   ...defence,
-                                  rating: step(defence.rating, 1),
+                                  av: step(defence.av, 1),
                                 }),
                               );
                             }}
@@ -1792,8 +1844,8 @@ export default function PlayPage() {
         <h2 id="tkf-mines">Minefields</h2>
         <p className="tkf-hint">
           A mine is laid, not fired. Mark its hex; entering triggers one mine
-          without an attack roll. Compare its WR with the facing&apos;s DR:
-          lower strips one DR, equal or higher does the damage. One mine is
+          without an attack roll. Compare its AP with the facing&apos;s AV:
+          lower wears 0.1 AV, equal or higher does the damage. One mine is
           consumed and the field is revealed. Ground mines serve infantry; space
           mines serve naval units.
         </p>

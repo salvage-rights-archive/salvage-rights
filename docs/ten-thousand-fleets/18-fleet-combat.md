@@ -32,9 +32,29 @@ one answering shot from the ark — its own lock, then its naval laser at the fi
 board teaches what a hit costs to take as well as what it costs to give. The log is the signals list, and the action
 ends when a side has lost its hulls.
 
-Three sample records were added or adjusted for it: `iss-destroyer` (20,000 t, six arcs, a naval laser and two point
+Three sample records were added or adjusted for it: `iss-destroyer` (15,000 t, six arcs, a naval laser and two point
 defence mounts), `torean-ark` (300,000 t, the hive-ship ratio the design document gives), and 40 t of fuel on the
 carrier so its tank is a real number.
+
+## Gates, and why naval battles happen there
+
+Professor DeVault's ch. 45 lecture is the cleanest statement of the setting's naval logic, and it belongs in front of a
+table:
+
+- **Every engagement in space is voluntary.** Space is vast enough that one fleet can always avoid another. In the hours
+  an attacker needs to burn in from the gate, a defending squadron can leave.
+- **Ceding ground is a strategy, not a defeat.** "It is not incumbent upon us to defend a planet, strategically, unless
+  there is more to be gained by such a defense than by ceding the territory."
+- **Gates are the exception.** Because faster-than-light travel is constrained to fixed points in each system, a defender
+  willing to risk damage to the gate can hold it — and the system — against any incomer. That is the only reliable way to
+  bring a naval force to battle without its consent, which is why blockades and gate assaults are the set-piece fight.
+- **Three ways around it.** DeVault counts "no less than three potential enemies" who could warp in and then hold our own
+  choke points: the **Black Raptor Fleet**, which kept its warp drives; the **Na'xir**, with no indication they use gates
+  at all; and the **Singularity**, which cannot build gates and may have gone back to warp research.
+
+For a scenario: a gate fight is the default; anything else needs a reason to stand — a world that must be held, a convoy
+that cannot run, or an enemy with warp. The same logic makes a defence of Vidako's orbital elevator or a carrier group's
+arrival a decision rather than a formality.
 
 ## What is not built
 

@@ -83,7 +83,7 @@ export const NO_INTENT: ConvoyIntent = { throttle: 0, steer: 0, climb: 0, fire: 
 const clamp = (value: number, low: number, high: number): number =>
   Math.max(low, Math.min(high, value));
 
-const BLANK: Defence = { rating: 1, integrity: 1 };
+const BLANK: Defence = { av: 1, integrity: 1 };
 
 const defenceOf = (design: UnitDesign): GroundDefence => ({
   front: design.defence.front ?? BLANK,
@@ -397,12 +397,12 @@ export const convoyResultOf = (
         const before = entry.baseDefence[arc];
         const after = entry.defence[arc];
         if (before === undefined || after === undefined) return [];
-        if (after.rating === before.rating && after.integrity === before.integrity) return [];
+        if (after.av === before.av && after.integrity === before.integrity) return [];
         return [
           {
             unitId: entry.design.id,
             arc: arc as Arc,
-            rating: after.rating,
+            av: after.av,
             integrity: after.integrity,
             criticals: [],
             destroyed: entry.destroyed,

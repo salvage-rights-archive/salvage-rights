@@ -147,10 +147,10 @@ is decided. Everything below is an addition, not a replacement.
 
 | Quantity | Table value | Source |
 | --- | --- | --- |
-| Weapon rating (WR) | 1–20; rifle 2, light laser 4, medium laser 5, man-portable missile 6, railgun 12, naval laser 16 | `rules/catalog.ts` |
+| Weapon rating (AP) | 1–20; rifle 2, light laser 4, medium laser 5, man-portable missile 6, railgun 12, naval laser 16 | `rules/catalog.ts` |
 | Damage | 1–12; rifle 1, medium laser 2, heavy laser 3, railgun 4, naval laser 8 | `rules/catalog.ts` |
-| Defence rating (DR) | per arc, 0–20 for ground plate, up to 30 for warship plate | `rules/catalog.ts`, `data.ts` |
-| Integrity | `ceil(DR / 2)`, minimum 1 | `rules/construction.ts` (`defenceFor`) |
+| Defence rating (AV) | per arc, 0–20 for ground plate, up to 30 for warship plate | `rules/catalog.ts`, `data.ts` |
+| Integrity | `ceil(AV / 2)`, minimum 1 | `rules/construction.ts` (`defenceFor`) |
 | Range bands | knife 0.1 km, close 0.5, short 1.5, medium 4, long 10, extreme 40 | `rules/ranges.ts` |
 | Band modifier | 0, 1, 2, 3, 4, 6, 8 | `rules/ranges.ts` |
 | To-hit | `8 + band + movement + cover − Gunnery`, clamped 2–12 on 2D6 | `rules/combat.ts` |
@@ -177,10 +177,10 @@ Contact keeps that: **one trigger pull is one tabletop attack.** A burst is a tu
 
 The consequences follow the sheet rather than a new design:
 
-- A T-3 Tyro's front is DR 5, integrity 3 (`ceil(5/2)`). A **medium laser** (WR 5 ≥ DR 5) penetrating burst takes 1
+- A T-3 Tyro's front is AV 5, integrity 3 (`ceil(5/2)`). A **medium laser** (AP 5 ≥ AV 5) penetrating burst takes 1
   integrity; three penetrating bursts open the front.
-- A **rifle** (WR 2 < DR 5) cannot penetrate; each hit strips 1 DR, so four bursts of rifle fire take the Tyro's front
-  from 5 to 1 and let the squad's **man-portable missile** (WR 6) through. That is the tabletop's armour-stress rule
+- A **rifle** (AP 2 < AV 5) cannot penetrate; each hit wears 0.1 AV, so forty bursts of rifle fire wear the Tyro's front
+  from 5 to 1 and let the squad's **man-portable missile** (AP 6) through. That is the tabletop's armour-stress rule
   doing the work of an anti-armour mechanic, unchanged.
 - Battery banks are the endurance track, not a new heat bar: a Tyro's 4 banks are four light-laser bursts. A cockpit
   may *show* reactor heat, but heat never becomes a second resource.
@@ -188,22 +188,22 @@ The consequences follow the sheet rather than a new design:
 
 ### 3.3 Penetration in millimetres, for the fiction (and for the art)
 
-A presentation conversion only, never a rule: **1 point of WR or DR = 12 mm of rolled homogeneous equivalent**.
+A presentation conversion only, never a rule: **1 point of AP or AV = 12 mm of rolled homogeneous equivalent**.
 
 | Item | Rating | Equivalent |
 | --- | --- | --- |
-| Infantry rifle | WR 2 | 24 mm |
-| Heavy machine gun | WR 3 | 36 mm |
+| Infantry rifle | AP 2 | 24 mm |
+| Heavy machine gun | AP 3 | 36 mm |
 | Body plate, light | +1 Defence | 12 mm class (stops fragments and flechettes) |
-| Light 'Mech front (T-3 Tyro) | DR 5 | 60 mm |
-| Medium laser | WR 5 | 60 mm |
-| Medium 'Mech front (A-3 Culverin) | DR 9 | 108 mm |
-| Heavy laser | WR 7 | 84 mm |
-| Railgun | WR 12 | 144 mm |
-| Naval laser (warship plate) | WR 16 | 192 mm against a 30-rating, 360 mm belt |
+| Light 'Mech front (T-3 Tyro) | AV 5 | 60 mm |
+| Medium laser | AP 5 | 60 mm |
+| Medium 'Mech front (A-3 Culverin) | AV 9 | 108 mm |
+| Heavy laser | AP 7 | 84 mm |
+| Railgun | AP 12 | 144 mm |
+| Naval laser (warship plate) | AP 16 | 192 mm against a 30-rating, 360 mm belt |
 
 The equality is the point: a medium laser at 60 mm penetrates a Tyro's 60 mm front and not a Culverin's 108 mm, which
-is exactly what `WR ≥ DR` says. Art, sound and hit effects should read from this table, never from a separate one.
+is exactly what `AP ≥ AV` says. Art, sound and hit effects should read from this table, never from a separate one.
 
 ### 3.4 Hit resolution: the player aims, the dice decide for everyone else
 
@@ -234,7 +234,7 @@ rather than their aim. Both modes produce the same result object, so the hand-of
 
 ### 3.5 The player's body
 
-A person is not a tank, so the player does not use DR and integrity. The RPG layer already answers this
+A person is not a tank, so the player does not use AV and integrity. The RPG layer already answers this
 (`rules/personal.ts`): Defence from `derivedStats`, cover as +2 or +4, and `woundsFromMargin` (margin ≥5 → 4 wounds,
 ≥3 → 3, otherwise 2).
 
@@ -369,7 +369,7 @@ fireteam prices at **440** Requisition: line 128, gunner 102, breacher 154, anti
 | Phase | Scope | Exit criteria | Effort |
 | --- | --- | --- | --- |
 | **P0 Tactical gaps** | Line of sight, presented arcs, cover from the line, altitude bands — **done in this change** (`rules/los.ts`, `rules/space3d.ts`, board and console wiring) | A blocked shot is refused with the blocking hex named; the arc is proposed from geometry; a space unit's range includes its altitude | 2 days |
-| **P1 Spike (in this app) — built** | One greybox yard, one box 'Mech, one weapon, pointer-lock and touch controls, HUD reading a real `PlayUnit` | Met: DR 5/4/3 on the sheet, four side hits at WR 4 take integrity 2 → 0 and destroy; chunk 929 kB, 247 kB gzip; 57 fps measured in a 390 px tab. Open: a real phone frame rate | 1 week |
+| **P1 Spike (in this app) — built** | One greybox yard, one box 'Mech, one weapon, pointer-lock and touch controls, HUD reading a real `PlayUnit` | Met: AV 5/4/3 on the sheet, four side hits at AP 4 take integrity 2 → 0 and destroy; chunk 929 kB, 247 kB gzip; 57 fps measured in a 390 px tab. Open: a real phone frame rate | 1 week |
 | **P2 Infantry slice** — **playable yard built** | 0.4 km contact zone, four troopers a side, two cover walls, one marker, casualties and ammo reported. Played top-down at `…/tacticalis/contact`; the 3D greybox is not wired to it yet | Met in part: winnable and losable with touch or keyboard, and the report validates against the inbound schema (`contact/mission.test.ts`, `ui/ContactMissionPage.test.tsx`). Open: the four troopers are one stand rather than four bodies; Hive Breach is not the second mission yet; no 3D view of the same state | 6–8 weeks |
 | **P3 Hand-off** — **built** | Contact/result JSON, export and import in Tacticalis, contact prompts, the yard consuming an issued contact, after-action in the log | Met: a battle issues a contact, the yard plays its seed and stands, pasting the result marks the arcs, ammunition and objectives and writes the log, and an enemy a hex from the active unit raises the prompt that offers the hand-off (`ui/contactIssue.test.ts`, `ui/PlayPage.test.tsx`) | 2–3 weeks |
 | **P4 Cockpit** — **built** | First-person 'Mech, arc diagram on the MFD, battery banks, criticals as dead panels, torso twist, lance roster, fire control through the table's attack | Met: a 3D canopy (three.js, lazy-loaded, with an SVG fallback where there is no WebGL) turns with the torso; every friendly unit is listed with its own armour and damage, any seat can be taken, and its fire resolves with the on-screen arc, twist and range (`contact/cockpit.test.ts`, `ui/CockpitPage.test.tsx`). Open: movement is still the map's, and the canopy is a greybox rather than a modelled interior | 8–12 weeks |
@@ -419,7 +419,7 @@ desktop tab says the loop is not the problem, not that the reference phone passe
 | Check | Pass |
 | --- | --- |
 | Frame rate | 60 fps at 1920×1080 on the development machine, greybox |
-| Rules fidelity | A light-laser burst on the Tyro's front reports DR 5 → 4, integrity unchanged; a medium laser reports integrity 3 → 2 |
+| Rules fidelity | A light-laser burst on the Tyro's front reports AV 5 → 4, integrity unchanged; a medium laser reports integrity 3 → 2 |
 | Bundle | The spike chunk is under 1.5 MB uncompressed; the family home's first load is unchanged |
 | Input | Mouse look, WASD, Escape releases the pointer, no stuck keys on blur |
 | Phone frame rate | 30 fps at 720p render scale on the reference mid-range Android; no thermal collapse in 15 minutes |
@@ -479,7 +479,7 @@ broken layout.
 
 - Safe areas from `env(safe-area-inset-*)` on every fixed element.
 - Text no smaller than 14 px at 720p, with a HUD scale slider from 80% to 140%.
-- The arc and DR readout collapses to a four-icon strip on phones — front, side, rear, integrity — and tapping it opens
+- The arc and AV readout collapses to a four-icon strip on phones — front, side, rear, integrity — and tapping it opens
   the full sheet.
 - The battle log and the after-action report are full-screen sheets, not side panels.
 - Pause on `visibilitychange`, `touchcancel` and a phone call. The contact state saves on every pause, because a phone
@@ -495,7 +495,7 @@ broken layout.
 
 ### 7.5 What the phone changes in the design
 
-- **Nothing in the numbers.** Burst counts, dispersion, WR/DR and the hand-off schema are identical on every device. A
+- **Nothing in the numbers.** Burst counts, dispersion, AP/AV and the hand-off schema are identical on every device. A
   phone is not a rules variant.
 - **Enemy count.** The spawn budget is a device setting: 3–5 hostiles alive on phone, 6–10 on desktop. The rules do not
   know the difference.
@@ -511,21 +511,21 @@ the table today.
 
 ### 8.1 The enemy, in numbers
 
-| Threat | Class | DR front/side/rear | Weapons | What it does in a contact |
+| Threat | Class | AV front/side/rear | Weapons | What it does in a contact |
 | --- | --- | --- | --- | --- |
-| Na'xir Warrior Stand | Infantry | 3 / 2 / 1 | 3 × infantry rifle | Chitin adds 1 DR against ballistic; never checks morale; 2.5 m, 200 kg, bayonet |
+| Na'xir Warrior Stand | Infantry | 3 / 2 / 1 | 3 × infantry rifle | Chitin adds 1 AV against ballistic; never checks morale; 2.5 m, 200 kg, bayonet |
 | Na'xir Flier | Air | 2 / 1 / 1 | Light laser | Enters from a pod, dives, leaves; the first wave of any landing |
-| Na'xir Heavy | 'Mech | 10 / 8 / 6 | 2 × organic-lens laser | Ignores its first critical; stinger at WR 12, damage 5, in the knife band |
+| Na'xir Heavy | 'Mech | 10 / 8 / 6 | 2 × organic-lens laser | Ignores its first critical; stinger at AP 12, damage 5, in the knife band |
 | Na'xir Hive Ship | Spacecraft | 18 / 14 / 10 | Spinal cannon, 4 × organic-lens laser | Lands, becomes the hive, keeps the spinal cannon aimed up |
 
 ### 8.2 Why chitin teaches the rules without a tutorial
 
-A warrior's front is DR 3. In the §3.3 presentation numbers that is 36 mm.
+A warrior's front is AV 3. In the §3.3 presentation numbers that is 36 mm.
 
-| Weapon | WR | Against DR 3 |
+| Weapon | AP | Against AV 3 |
 | --- | --- | --- |
-| Combat shotgun | 1 | strips DR; never penetrates |
-| Infantry rifle | 2 | strips DR; three bursts open the plate |
+| Combat shotgun | 1 | wears AV by 0.1 a burst; never penetrates |
+| Infantry rifle | 2 | wears AV by 0.1 a burst; ten bursts take a point |
 | Flechette rifle | 3 | penetrates on the first hit |
 | Man-portable missile | 6 | penetrates, and the cluster roll decides how much |
 

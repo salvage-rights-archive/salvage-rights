@@ -38,7 +38,7 @@ const result: ContactResult = {
     {
       unitId: "t3-tyro",
       arc: "front",
-      rating: 4,
+      av: 4,
       integrity: 1,
       criticals: ["sensors"],
       destroyed: false,
@@ -55,7 +55,7 @@ describe("applying a contact result", () => {
     const next = applyContactResult(play, result);
 
     expect(next.units["t3-tyro"]?.defence.front).toMatchObject({
-      rating: 4,
+      av: 4,
       integrity: 1,
     });
     expect(next.units["t3-tyro"]?.criticals.effects).toContain("sensors");

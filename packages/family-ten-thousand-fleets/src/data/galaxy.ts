@@ -219,7 +219,8 @@ const BASE_SYSTEMS: readonly GalaxySystem[] = [
         kind: "planet",
         orbit: 0.4,
         radiusKm: 7100,
-        gravityG: 1.02,
+        // Canon: "Vidako's slightly higher than standard gravity - 1.03 times that of earth" (ch. 2).
+        gravityG: 1.03,
         dayHours: 27,
         atmosphere: "breathable",
         population: 2400000000,
@@ -236,6 +237,15 @@ const BASE_SYSTEMS: readonly GalaxySystem[] = [
             "2, 47, 135",
           ),
           site(
+            "our-lady-of-mercy",
+            "Our Lady of Mercy Hospital",
+            "city",
+            9,
+            -28,
+            "Downtown hospital with the spinal surgeons the academy infirmary does not keep; where a cadet mauled in the jungle is taken (ch. 17).",
+            "17",
+          ),
+          site(
             "new-toledo",
             "New Toledo",
             "city",
@@ -250,7 +260,7 @@ const BASE_SYSTEMS: readonly GalaxySystem[] = [
             "academy",
             8,
             60,
-            "Tycho Hall, the Lake, the cadet barracks — where Arc and Phoebe train.",
+            "Tycho Hall, the Lake, the cadet barracks — where Arc and Phoebe train — and Nakagami Hall, whose half-sphere holo-tank is where war games and strategic analysis are run (ch. 22).",
             "2, 3, 7, 22, 28",
           ),
           site(

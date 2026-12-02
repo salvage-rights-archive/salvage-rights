@@ -98,7 +98,7 @@ export const NO_INTENT: BoardingIntent = { thrustX: 0, thrustZ: 0, fire: false, 
 const clamp = (value: number, low: number, high: number): number =>
   Math.max(low, Math.min(high, value));
 
-const BLANK: Defence = { rating: 1, integrity: 1 };
+const BLANK: Defence = { av: 1, integrity: 1 };
 
 const defenceOfDesign = (design: UnitDesign): GroundDefence => ({
   front: design.defence.front ?? BLANK,
@@ -382,12 +382,12 @@ export const boardingResultOf = (state: BoardingState, meta: BoardingResultMeta)
         const before = boarder.baseDefence[arc];
         const after = boarder.defence[arc];
         if (before === undefined || after === undefined) return [];
-        if (after.rating === before.rating && after.integrity === before.integrity) return [];
+        if (after.av === before.av && after.integrity === before.integrity) return [];
         return [
           {
             unitId: boarder.design.id,
             arc: arc as Arc,
-            rating: after.rating,
+            av: after.av,
             integrity: after.integrity,
             criticals: [],
             destroyed: boarder.troopers <= 0,

@@ -30,7 +30,7 @@ export const applyContactResult = (
       ...track,
       defence: {
         ...track.defence,
-        [hit.arc]: { rating: hit.rating, integrity: hit.integrity },
+        [hit.arc]: { av: hit.av, integrity: hit.integrity },
       },
       criticals: {
         ...track.criticals,

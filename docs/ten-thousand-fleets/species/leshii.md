@@ -40,19 +40,25 @@ warfare, and refugee politics comes through them.
 - **Clothing.** Traditional robes appear at the refugee camp, mixed with donated human clothes (ch. 88). In private
   a LeShaii will build a nest of pillows and blankets on the floor rather than use a bed (ch. 131).
 
+**The trait, at the table.** `psycher` (proposal): reads minds without a check — the referee tells the player when a
+hidden unit is within six hexes and roughly how many minds it has — and in a crowd, a mindstorm or under psychic
+attack the pilot must pass a Piloting check at −1 or lose 1 Gunnery until clear. That is the canon shape of the
+sense: free, always on, and a liability when it cannot be shut off (ch. 27).
+
 ## 3. Telepathy
 
 The core of the species, and the part with the most rules attached.
 
 - **Reading.** A LeShaii picks up surface thoughts and emotions without trying; deeper memories and fears take
   effort. C'rise describes her everyday baseline as the thoughts she cannot help catching, not a deliberate
-  search (ch. 110).
+  search (ch. 110). It costs her: in a crowded dining hall the class's minds are "very loud" and she can hardly
+  avoid hearing them even when she tries, which is why she eats alone (ch. 27).
 - **Range and familiarity.** It is easier to reach a mind she already knows and has linked with before (ch. 126).
   She can search a mountainside for a mind, but the search takes her attention away from everything else (ch. 100).
 - **Permission.** The LeShaii agreed not to pry without permission as a condition of joining the Imperium (ch. 7).
   Imperial law on telepathic use is still being written and debated in the senate during the story (ch. 66).
 - **Shielding.** Telepathy can be defended against, and C'rise teaches it. Cassie spends months learning to
-  discipline her mind (ch. 47, 88). This is the in-setting answer to "why doesn't the psycher just read everyone".
+  discipline her mind (chs. 30, 47, 88). This is the in-setting answer to "why doesn't the psycher just read everyone".
 - **Communications.** A linked pair or group can talk without radios, which makes a LeShaii an EMP-proof comm
   network (ch. 99, 101). Familiarity is the limit: a network of strangers is much weaker than a network of friends.
 - **Concealment.** A LeShaii can flood a mind with distraction — Cassie calls it being squirted with "psycher-ink",

@@ -54,7 +54,7 @@ export interface Contact {
 export interface ContactDamage {
   readonly unitId: string;
   readonly arc: string;
-  readonly rating: number;
+  readonly av: number;
   readonly integrity: number;
   readonly criticals: readonly CriticalEffect[];
   readonly destroyed: boolean;
@@ -143,7 +143,7 @@ export const isContactResult = (value: unknown): value is ContactResult => {
     return (
       isString(hit.unitId) &&
       isString(hit.arc) &&
-      isNumber(hit.rating) &&
+      isNumber(hit.av) &&
       isNumber(hit.integrity) &&
       typeof hit.destroyed === "boolean" &&
       Array.isArray(hit.criticals) &&

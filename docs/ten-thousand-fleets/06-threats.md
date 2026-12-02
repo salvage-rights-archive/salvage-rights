@@ -18,6 +18,11 @@ The story gives four kinds of opposition, and they want different rules:
 
 The story's main war, and the best-documented enemy.
 
+**Opening of the war.** The swarm hit **LHS 1140**, which the LeShaii call **Hav'eth**, in mid-September 2847. The Fifth
+Imperial Fleet sent a carrier group under **Admiral Wai** to take the planet back, and by the end of October elements of
+the Second Fleet were moving to reinforce him — the Imperium, in the Singularity's reading, "bogged down in an operation
+which they expected to be quick and clean" (ch. 42).
+
 ### Ships
 
 | Fact | Detail | Chapter |
@@ -111,8 +116,11 @@ fight missile- and EW-heavy at range; refuse attrition; treat a control ship's l
 
 A standing nuisance the fleet suppresses between wars (ch. 139), and a good small scenario. The story's example is
 Annie Royce, the Pirate Queen of Nepenthe, and the *Black Queen's Revenge*: a 180-metre, 15,000-tonne destroyer once
-named the *SS Astraeus*, with two shuttle bays cut into one mech bay (ch. 19). Autenrieth-Fujita gives her a matte
-black YF-4 Megaera prototype built around her own combat recordings (ch. 19).
+named the *SS Astraeus*, with two shuttle bays cut into one mech bay (ch. 19). Before the Megaera her machine was an
+**FS-2 Black Harrier**, a **second-generation** imperial model replaced by the Kestrel (chs. 19, 28), salvaged from somewhere and kept flying
+on stolen parts — it is what Beecher Red Crest cut apart over the *Adversity*, and it is written off as beyond
+economical repair when Autenrieth-Fujita gives her a matte black YF-4 Megaera prototype built around her own combat
+recordings (chs. 5, 19).
 
 What they would field:
 
@@ -120,7 +128,7 @@ What they would field:
 | --- | --- | --- | --- |
 | Raider | Converted destroyer, one mech | Prize-taking and intimidation | `pirate-raider` |
 | Boarding crew | 8 pressed or volunteer crew, mixed weapons | Take a disabled hull | `pirate-boarding-crew` |
-| Queen's mech | YF-4 Megaera | The one thing nobody wants to meet in a boarding action | `pirate-queen-megaera` |
+| Queen's mech | YF-4 Megaera | The one thing nobody wants to meet in a boarding action | `pirate-queen-megaera` threat; `yf4-megaera` as a player unit |
 
 Doctrine, as proposal: avoid warships, take prizes, board disabled hulls, use the mech as the threat, run when the
 odds turn. No yard, no resupply, no replacement: every loss is permanent, which is the balancing rule.
@@ -132,7 +140,11 @@ has not been seen for a hundred and forty-five years (ch. 45, 97). Fleet intelli
 (ch. 45).
 
 This is the most useful enemy in the setting because it is blank: Torean, technologically ahead in drives, with no
-known port, no supply line, and no stated goal. A campaign can decide what it wants without contradicting canon.
+known port, no supply line, and no stated goal. DeVault calls them "the Harriers of Toree" in the same breath (ch. 45),
+so the Harriers are probably the same fleet under a second name; the uncertainty noted in `12-` §4 stands.
+
+They matter strategically, not just as colour: a warp drive is the one way to reach a system without going through its
+gate, so a warp-capable enemy can appear behind a defending fleet and hold its own choke points. A campaign can decide what it wants without contradicting canon.
 
 ## 6. Rules: threat profiles
 
@@ -140,7 +152,7 @@ A threat profile carries the same numbers a unit record does, so the existing at
 without a second combat system. `asUnitDesign` turns a profile into a target; `resolveAttack` then rolls against
 its facings exactly as it would against a player's mech.
 
-| Profile | Class | Mass | DR front/side/rear | Weapons | Traits |
+| Profile | Class | Mass | AV front/side/rear | Weapons | Traits |
 | --- | --- | --- | --- | --- | --- |
 | Na'xir warrior stand | Infantry | 0.3 t | 3 / 2 / 1 | Infantry rifle, bayonet | Chitin, no morale |
 | Na'xir flier | Air | 0.5 t | 2 / 1 / 1 | Light laser | Aerial breed |
@@ -166,7 +178,7 @@ heavy and a railgun can.
 1. **No morale.** A swarm unit never takes a morale check and never withdraws. It is removed only by destruction.
 2. **Numbers.** Up to three warrior stands may occupy one hex, and they all fire as one attack at the highest
    Gunnery in the stack. A flamer or area weapon hits every stand in the hex.
-3. **Chitin.** A warrior's DR counts as one higher against ballistic weapons, and a heavy's counts as one higher
+3. **Chitin.** A warrior's AV counts as one higher against ballistic weapons, and a heavy's counts as one higher
    against everything except capital weapons. Energy weapons are the answer, which is why the Imperium fields
    flamers and lasers against them (ch. 113).
 4. **Spawning.** A hive with at least one intact incubation chamber adds 5,000 warriors every 43 standard days
@@ -202,8 +214,11 @@ heavy and a railgun can.
 2. **The Black Raptor Fleet** may enter from any map edge once per scenario, representing a warp drive nobody else
    has. It has no resupply: its units cannot reload or recharge beyond their opening load.
 3. **The Singularity fights through a network.** A remote mech has no crew, ignores crew criticals and morale, and
-   keeps full weapon ratings only while its control ship lives. Destroying the ship — or taking the exposed-command
-   critical — drops every remote mech by 1 WR. A corporation's security division will not withdraw while its contract
+   keeps full weapon ratings only while its control ship lives. This is the *only* way a 'Mech fights with nobody
+   aboard: the pilot is in the control ship, not absent. Every other machine with no pilot in it — one whose crew
+   has ejected — is inert, and cannot move or fire. Canon: Singularity control ships and the pilots aboard them
+   (chs. 23, 36, 135); ch. 23 has the war turn only once Nakagami starts killing those pilots. Destroying the ship — or taking the exposed-command
+   critical — drops every remote mech by 1 AP. A corporation's security division will not withdraw while its contract
    holds, but it is paid, not sworn: it breaks at the first unpaid month, not the first casualty.
 4. **Pirates fight for prizes.** A raider may grapple a disabled hull and take it instead of destroying it. Pirates
    never resupply, so every shot they fire is gone; a pirate force that cannot win in the first three turns should be

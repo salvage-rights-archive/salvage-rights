@@ -40,9 +40,9 @@ const defence = (
   side: number,
   rear: number,
 ): Readonly<Partial<Record<Facing, Defence>>> => ({
-  front: { rating: front, integrity: Math.ceil(front / 2) },
-  side: { rating: side, integrity: Math.ceil(side / 2) },
-  rear: { rating: rear, integrity: Math.ceil(rear / 2) },
+  front: { av: front, integrity: Math.ceil(front / 2) },
+  side: { av: side, integrity: Math.ceil(side / 2) },
+  rear: { av: rear, integrity: Math.ceil(rear / 2) },
 });
 
 const trait = (id: string, name: string, effect: string): ThreatTrait => ({
@@ -70,7 +70,7 @@ export const THREATS: readonly Threat[] = [
       trait(
         "chitin",
         "Chitin",
-        "DR counts as one higher against ballistic weapons.",
+        "AV counts as one higher against ballistic weapons.",
       ),
       trait(
         "no-morale",
@@ -123,7 +123,7 @@ export const THREATS: readonly Threat[] = [
       trait(
         "stinger",
         "Stinger",
-        "Melee attack at WR 12, damage 5, in the knife band.",
+        "Melee attack at AP 12, damage 5, in the knife band.",
       ),
     ],
     chapters: [55, 107],
@@ -316,7 +316,7 @@ export const THREATS: readonly Threat[] = [
       trait(
         "exposed-command",
         "Exposed Command",
-        "A critical hit may be taken as a control-link hit instead: every remote mech loses 1 WR until the link is restored.",
+        "A critical hit may be taken as a control-link hit instead: every remote mech loses 1 AP until the link is restored.",
       ),
     ],
     chapters: [23, 36],

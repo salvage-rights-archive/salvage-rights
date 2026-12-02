@@ -79,7 +79,7 @@ export const warshipFor = (design: UnitDesign, id = design.id): Warship => ({
   design,
   sections: arcsFor(design).map((arc) => ({
     arc,
-    av: design.defence[arc]?.rating ?? 0,
+    av: design.defence[arc]?.av ?? 0,
     breaches: 0,
     destroyed: false,
   })),

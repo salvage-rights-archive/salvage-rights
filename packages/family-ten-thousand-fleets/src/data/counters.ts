@@ -68,11 +68,16 @@ export const initialDefence = (design: UnitDesign): Record<string, Defence> => {
 };
 
 /** The lasting consequences of penetrating hits. A critical stays on the record until the game ends. */
+/** Why the pilot left the machine: their own nerve, a hit on the cockpit, or their hand on the handle. */
+export type EjectionTrigger = "morale" | "cockpit" | "manual";
+
 export interface CriticalState {
   readonly effects: readonly CriticalEffect[];
   /** Mounts disabled by weapon criticals, by weapon id. */
   readonly disabledWeapons: Readonly<Record<string, number>>;
   readonly destroyed: boolean;
+  /** Set once the pilot is out of the machine. The hull remains on the table, inert. */
+  readonly pilotEjected?: EjectionTrigger;
 }
 
 export const NO_CRITICALS: CriticalState = {

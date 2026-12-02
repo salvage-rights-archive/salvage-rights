@@ -67,7 +67,10 @@ That single line explains most of their design: colouring, pod structure, swimmi
   that this is a family decision with public consequences (ch. 21).
 - **Matriarchy.** The Council of Matriarchs governs a ringworld. Mothers arrange matings — Admiral Wai is summoned
   home to be mated and refuses — and a young Alu'kan woman is expected to stay with the pod and have children while
-  the men go to war (ch. 21, 27, 89).
+  the men go to war (ch. 21, 27, 89). Pika states the norm plainly: "My mother will choose a fine woman for me… If
+  anyone knows what I need, it is her" (ch. 46). While young men wait to be mated, Pika says, "we experiment sexually
+  with each other" — the author's note calls Alu'kan males "somewhat bisexual" by custom, and the ringworlds are built
+  on an orca-like model of pod life (ch. 46).
 - **That expectation is contested.** Nane splices in hair, joins fleet, and says outright that some traditions
   deserve to be thrown out; Rain, raised among humans, is the other end of the same argument (ch. 89, 46). This is
   the story's clearest generational conflict inside a species.
@@ -79,6 +82,12 @@ That single line explains most of their design: colouring, pod structure, swimmi
   and an Alu'kan bassist anchors a mixed-species band (ch. 91). Mea the singer is a revered figure whose songs are
   said to have been heard "from beyond the stars" (ch. 46).
 
+**The Migration of Hunters.** An Alu'kan man who has grown too old to stay with his pod, and too quarrelsome to keep
+peace in it, is put on a list by the **Council of Matriarchs** and sent out for a term of imperial service — the
+fleet, in practice — "to get it out of his system". Pika's mother expects that a term of service will make him ready
+to settle down and make a good mate (ch. 5). The Council of Matriarchs is the body that keeps the list, which makes
+it the nearest thing the species has to a government as far as the academy is concerned.
+
 ## 5. The ringworlds
 
 The Alu'kan contribution to the setting's scale, and the part most worth stealing for a map:
@@ -86,7 +95,8 @@ The Alu'kan contribution to the setting's scale, and the part most worth stealin
 - **Three of them**, built around stars that should never have supported life (ch. 18).
 - **How they are built.** Alu'kan engineers haul trillions of tons of dense rock into orbit over decades and smash
   it together; the alternative is to crack a planet open and make a ring from it. Most humans have not warmed to
-  the method (ch. 93). Chel was made this way and runs at one and a half gravities (ch. 93).
+  the method (ch. 93). Vidako's moon **Chel** was made this way — "the planet didn't have a moon until we got here"
+  (ch. 43) — and runs at just under a sixth of a g (ch. 48).
 - **Stellar Abyss**, Pika's ringworld: a yellow sun, a sea holding as much water as three million habitable worlds,
   rim mountain chains sixteen hundred kilometres above sea level, archipelagos and continents that appear to rise
   into the sky at the horizon, and a tended reef a hundred metres out that protects the city of White Sands from

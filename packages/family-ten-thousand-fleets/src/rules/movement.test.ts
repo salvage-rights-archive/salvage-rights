@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { sampleUnitById } from "./data";
+import { DEFAULT_RULESET, withExtension } from "./extensions";
 import { baseMp, reachableHexes, type MoveGrid } from "./movement";
 
 const grid = (cost = 1): MoveGrid => ({
@@ -12,7 +13,10 @@ const grid = (cost = 1): MoveGrid => ({
 describe("movement", () => {
   it("turns speed into MP and spacecraft into thrust", () => {
     expect(baseMp(sampleUnitById("t3-tyro")!)).toBe(1);
-    expect(baseMp(sampleUnitById("pronghorn")!)).toBe(4);
+    // The Pronghorn is 72 km/h on the sheet and carries spare tonnage, so the spare-tonnage module lifts it to 5 MP;
+    // with the module off it is the printed 4. That difference is the rule doing its job, not drift.
+    expect(baseMp(sampleUnitById("pronghorn")!)).toBe(5);
+    expect(baseMp(sampleUnitById("pronghorn")!, withExtension(DEFAULT_RULESET, "spare-tonnage", false))).toBe(4);
     expect(baseMp(sampleUnitById("saker")!)).toBe(17);
     expect(baseMp(sampleUnitById("iss-carrier")!)).toBe(2);
     expect(baseMp(sampleUnitById("marine-squad")!)).toBe(1);

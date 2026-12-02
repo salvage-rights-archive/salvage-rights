@@ -7,6 +7,12 @@
 import type { PlayUnit } from "../data/counters";
 import { CRITICAL_EFFECT, disabledCount, gunneryPenalty, moralePenalty, mpPenalty } from "../rules/critical";
 import { weaponById } from "../rules/catalog";
+import {
+  ejectionFor,
+  ejectionLine,
+  isAbandoned,
+  type EjectionState,
+} from "../rules/ejection";
 import { hexToPixel, hexDistance, type Hex } from "../rules/hex";
 import {
   HEADING_ANGLES,
@@ -100,7 +106,7 @@ export interface CockpitPanel {
 export interface CockpitArc {
   readonly arc: Arc;
   readonly defence: Defence | undefined;
-  /** The pristine rating, so the panel can say how much armour has been stripped. */
+  /** The pristine AV, so the panel can say how much armour has been worn away. */
   readonly original: Defence | undefined;
 }
 
@@ -113,6 +119,8 @@ export interface Cockpit {
   readonly batteries: CockpitBattery;
   readonly weapons: readonly CockpitWeapon[];
   readonly panels: readonly CockpitPanel[];
+  /** The seat: where the pilot sits, whether it can fire, and whether they are already out. */
+  readonly ejection: EjectionState;
   /** Criticals as the sheet words them, plus the penalties they impose. */
   readonly status: readonly string[];
   readonly gunnery: number;
@@ -149,6 +157,7 @@ export const cockpitFor = (
   });
 
   const effects = unit.criticals.effects;
+  const ejection = ejectionFor(design.class, unit.criticals);
   const panels: readonly CockpitPanel[] = [
     ...arcs.map<CockpitPanel>((arc) => {
       const defence = unit.defence[arc];
@@ -160,7 +169,7 @@ export const cockpitFor = (
         detail:
           defence === undefined
             ? "no arc on the record"
-            : `${String(defence.rating)}/${String(defence.integrity)}${dead ? " — integrity gone" : ""}`,
+            : `${String(defence.av)}/${String(defence.integrity)}${dead ? " — integrity gone" : ""}`,
       };
     }),
     ...weapons.map<CockpitPanel>((weapon) => ({
@@ -186,6 +195,12 @@ export const cockpitFor = (
       dead: unit.counters.battery <= 0,
       detail: `${String(unit.counters.battery)} charge`,
     },
+    {
+      id: "centre-torso",
+      label: "Centre torso — cockpit (pilot)",
+      dead: !ejection.available,
+      detail: ejectionLine(ejection, unit),
+    },
   ];
 
   const totalBatteries = design.batteries ?? 0;
@@ -207,12 +222,14 @@ export const cockpitFor = (
     },
     weapons,
     panels,
+    ejection,
     status: [
       ...effects.map((effect) => `${CRITICAL_EFFECT[effect]} (${effect})`),
       ...(gunneryPenalty(unit) > 0 ? [`Gunnery −${String(gunneryPenalty(unit))}`] : []),
       ...(mpPenalty(unit) > 0 ? [`Movement −${String(mpPenalty(unit))} MP`] : []),
       ...(moralePenalty(unit) > 0 ? [`Morale −${String(moralePenalty(unit))}`] : []),
       ...(unit.criticals.destroyed ? ["Hull destroyed"] : []),
+      ...(isAbandoned(unit) ? ["Pilot out — the machine cannot move or fire"] : []),
     ],
     gunnery: Math.max(1, (options.gunnery ?? 4) - gunneryPenalty(unit)),
     mp: mpPenalty(unit),

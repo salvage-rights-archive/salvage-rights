@@ -152,7 +152,7 @@ and a one-line reason:
 | --- | --- | --- | --- |
 | Terra | 6 | yes | Imperial core; full repair |
 | Morena I | 5 | yes | Fortified core world |
-| Vidako IV | 4 | yes | Academy world; escorts only |
+| Vidako IV | 4 | yes | Academy world; escorts only. Classified a **death world** — a classification the local dukes dispute for the sake of tourism and investment (ch. 11) |
 | Carmine II | 4 | yes | Corporate yard; drones, not Imperial hulls |
 | Tau Ceti IV | 2 | no | Contested: supply falls while the hive is in the system |
 | Ha'veth | 4 | no | Ocean world: food and water, no yard |

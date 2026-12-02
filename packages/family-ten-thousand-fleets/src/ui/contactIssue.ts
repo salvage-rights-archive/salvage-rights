@@ -26,7 +26,7 @@ const GROUND_ARCS = ["front", "side", "rear"] as const;
 /** Half the yard, in kilometres: the radius a contact covers on the battle map. */
 export const CONTACT_RADIUS_KM = YARD_M / 1000 / 2;
 
-const BLANK: Defence = { rating: 1, integrity: 1 };
+const BLANK: Defence = { av: 1, integrity: 1 };
 
 export interface IssueOptions {
   readonly battleId: string;

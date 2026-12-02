@@ -1,8 +1,10 @@
 // Minefields. A mine weapon is not fired at a unit: it is laid as a hex marker and waits. When a unit enters the
-// hex, one mine goes off. There is no attack roll — the mine is already underfoot — so the weapon's rating is
-// compared with the facing's defensive rating exactly as a hit would be. A field that loses its last mine is spent.
+// hex, one mine goes off. There is no attack roll — the mine is already underfoot — so the weapon's AP is
+// compared with the facing's AV exactly as a hit would be, and a mine that fails to penetrate wears the plate by
+// the same 0.1 AV as any other hit. A field that loses its last mine is spent.
 import { weaponById, WEAPONS } from "./catalog";
-import { criticalFor, type CriticalEffect } from "./combat";
+import { criticalFor, wearArmour, type CriticalEffect } from "./combat";
+import { locationForCritical, type MechLocation } from "./locations";
 import type { Rng } from "./dice";
 import type {
   Arc,
@@ -53,6 +55,8 @@ export interface MineTriggerResult {
   readonly damage: number;
   readonly destroyed: boolean;
   readonly critical?: CriticalEffect;
+  /** Where that critical landed: a crew hit is the centre torso, a sensor hit the head. */
+  readonly criticalLocation?: MechLocation;
 }
 
 export const isMine = (weapon: Weapon): boolean =>
@@ -103,8 +107,8 @@ export const layMinefield = (
 };
 
 /**
- * Resolve one mine against one unit in its hex. A mine does not roll to hit: it compares its WR with the facing's
- * DR. A lower WR strips one DR; an equal or higher WR does the mine's damage and may roll a critical. The field
+ * Resolve one mine against one unit in its hex. A mine does not roll to hit: it compares its AP with the facing's
+ * AV. A lower AP wears the AV by 0.1; an equal or higher AP does the mine's damage and may roll a critical. The field
  * loses one mine and is revealed. Resolve every unit in an area-mine hex separately.
  */
 export const triggerMinefield = (
@@ -130,13 +134,13 @@ export const triggerMinefield = (
     revealed: true,
   };
 
-  if (weapon.rating < defenceBefore.rating) {
+  if (weapon.ap < defenceBefore.av) {
     return {
       minefield: after,
       weapon,
       defenceBefore,
       defenceAfter: {
-        rating: Math.max(0, defenceBefore.rating - 1),
+        av: wearArmour(defenceBefore.av),
         integrity: defenceBefore.integrity,
       },
       penetrated: false,
@@ -148,8 +152,10 @@ export const triggerMinefield = (
   const integrity = Math.max(0, defenceBefore.integrity - weapon.damage);
   let destroyed = integrity === 0;
   let critical: CriticalEffect | undefined;
+  let criticalLocation: MechLocation | undefined;
   if (!destroyed && weapon.damage >= 2) {
     critical = criticalFor(input.rng);
+    criticalLocation = locationForCritical(critical);
     if (critical === "catastrophic") destroyed = true;
   }
   return {
@@ -157,12 +163,13 @@ export const triggerMinefield = (
     weapon,
     defenceBefore,
     defenceAfter: {
-      rating: defenceBefore.rating,
+      av: defenceBefore.av,
       integrity: destroyed ? 0 : integrity,
     },
     penetrated: true,
     damage: weapon.damage,
     destroyed,
     ...(critical === undefined ? {} : { critical }),
+    ...(criticalLocation === undefined ? {} : { criticalLocation }),
   };
 };

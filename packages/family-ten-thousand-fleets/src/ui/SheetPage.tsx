@@ -6,10 +6,14 @@ import { useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import {
   CYBERNETICS,
+  FITNESS_BASELINE,
   PILOT_RACES,
   PSYCHIC_POWERS,
+  SPACE_TRACK_MIN_G,
   blankPilot,
   effectiveSkills,
+  gToleranceFor,
+  meetsSpaceTrack,
   normalisePilot,
 } from "../data/pilots";
 import type {
@@ -162,6 +166,16 @@ function SheetEditor({
             onChange={(piloting) => {
               updatePilot({ ...pilot, skills: { ...pilot.skills, piloting } });
             }}
+          />
+          <NumberField
+            label="Fitness"
+            value={pilot.fitness ?? FITNESS_BASELINE}
+            min={1}
+            max={9}
+            onChange={(fitness) => {
+              updatePilot({ ...pilot, fitness });
+            }}
+            hint={`Body stat. G-force tolerance ${gToleranceFor(pilot.fitness ?? FITNESS_BASELINE).toFixed(1)} g — ${meetsSpaceTrack(pilot.fitness ?? FITNESS_BASELINE) ? "cleared for the space track" : `under the ${String(SPACE_TRACK_MIN_G)} g gate`}`}
           />
           <SelectField
             label="Psychic"

@@ -1,3 +1,4 @@
+export * from "./extensions";
 export * from "./types";
 export * from "./catalog";
 export * from "./ranges";

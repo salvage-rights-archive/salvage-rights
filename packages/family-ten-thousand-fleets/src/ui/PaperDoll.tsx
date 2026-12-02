@@ -102,6 +102,16 @@ export function PaperDoll({
         aria-label={`${design.class} silhouette of ${design.name}`}
       >
         <Shape />
+        {design.class === "mech" && (
+          <rect
+            className="tkf-doll__cockpit"
+            x="140"
+            y="86"
+            width="40"
+            height="36"
+            rx="5"
+          />
+        )}
       </svg>
       <figcaption className="tkf-doll__caption">
         {title ?? `${design.name} — ${design.class}`}
@@ -113,7 +123,7 @@ export function PaperDoll({
             <li key={arc} className="tkf-arc">
               <span className="tkf-arc__name">{arcLabel(arc)}</span>
               <span className="tkf-arc__value">
-                {value ? `DR ${String(value.rating)}` : "—"}
+                {value ? `AV ${String(value.av)}` : "—"}
               </span>
               <span className="tkf-arc__value">
                 {value ? `INT ${String(value.integrity)}` : "no track"}
@@ -122,6 +132,11 @@ export function PaperDoll({
           );
         })}
       </ul>
+      {design.class === "mech" && (
+        <p className="tkf-doll__systems">
+          Centre torso: cockpit (pilot) · Head: sensors
+        </p>
+      )}
     </figure>
   );
 }

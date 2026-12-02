@@ -12,6 +12,9 @@ import {
   type Rng,
 } from "../rules/dice";
 import {
+  gToleranceFor,
+  meetsSpaceTrack,
+  SPACE_TRACK_MIN_G,
   raceById,
   traitsFor,
   type PilotRaceId,
@@ -460,7 +463,11 @@ export const implantById = (id: ImplantId): Implant | undefined =>
 export const canTakeImplant = (raceId: PilotRaceId): boolean =>
   raceId !== "leshii";
 
-/** Only the LeShaii are psychers, and a Navigator is a scenario role, not a character option here. */
+/**
+ * Every LeShaii is a psycher, and that is the only playable psychic origin here. Human psychers exist — the emperor
+ * speaks of not researching them (ch. 18) — but the setting treats them as rare and unstudied, and a Navigator is a
+ * scenario role, so neither is a character option at this table.
+ */
 export const canTakePower = (raceId: PilotRaceId): boolean =>
   raceId === "leshii";
 
@@ -865,6 +872,7 @@ export const characterSummary = (character: Character): string[] => {
     CHARACTERISTICS.map(
       ({ id, name }) => `${name} ${String(character.characteristics[id])}`,
     ).join(", "),
+    `G-force tolerance ${gToleranceFor(character.characteristics.fitness).toFixed(1)} g${meetsSpaceTrack(character.characteristics.fitness) ? " — cleared for the space track" : ` — under the ${String(SPACE_TRACK_MIN_G)} g space-track gate`} (Fitness)`,
     `Wounds ${String(derived.wounds)}, Composure ${String(derived.composure)}, Initiative ${String(derived.initiative)}, Move ${String(derived.move)}, Defence ${String(derived.defence)}`,
   ];
   // One rating per skill, not two: the filter and the label used to compute each one separately.
