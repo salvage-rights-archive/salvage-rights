@@ -1,5 +1,6 @@
 // What the Master Rules, Revised edition lists: its equipment (data/equipment/master-rules.ts) against the one catalog.
 import { beforeAll, describe, expect, it } from "vitest";
+import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, MYOMER, PARTS_IN_EDITION, SHEET, STRUCTURE_TYPES } from "../data/chassis";
 import { MASTER_RULES_REVISED_LIST } from "../data/equipment/master-rules";
 import { CLASSIC, MASTER_RULES_REVISED, partListed, rowListed } from "../data/rulesets";
 import { configurationChoices, partChoices } from "./availability";
@@ -26,6 +27,9 @@ describe("the Master Rules, Revised equipment list", () => {
     expect(rowListed("ammo-ac-10-is", MASTER_RULES_REVISED)).toBe(true);
     expect(rowListed("jump-jet-clan", MASTER_RULES_REVISED)).toBe(true);
     expect(rowListed("light-ppc-is", MASTER_RULES_REVISED)).toBe(false);
+    // The book's Arrow IV fires its standard round (and a homing one); the cluster round is a later book's.
+    expect(rowListed("ammo-arrow-iv-is", MASTER_RULES_REVISED)).toBe(true);
+    expect(MASTER_RULES_REVISED_LIST.map(([id]) => id).filter((id) => id.includes("cluster") && !id.startsWith("ammo-lb-"))).toEqual([]);
     expect(rowListed("medium-laser-is", CLASSIC)).toBe(true);
     expect(rowListed("light-ppc-is", CLASSIC)).toBe(true);
   });
@@ -36,7 +40,7 @@ describe("the Master Rules, Revised equipment list", () => {
     expect(catalog.offered("total-warfare", { techBase: "inner-sphere", year: null, level: "experimental" }).map((r) => r.id)).toContain("light-ppc-is");
   });
   it("reads the artillery damage the book prints, and the current editions keep theirs", () => {
-    expect(["thumper-artillery-is", "sniper-artillery-is", "thumper-artillery-clan", "sniper-artillery-clan"].map((id) => catalog.rowFor(id, EDITION)?.damage)).toEqual(["5A", "10A", "5A", "10A"]);
+    expect(["thumper-artillery-is", "sniper-artillery-is", "thumper-artillery-clan", "sniper-artillery-clan"].map((id) => catalog.rowFor(id, EDITION)?.damage)).toEqual(["5/2", "10/5", "5/2", "10/5"]);
     expect(catalog.rowFor("thumper-artillery-is", "total-warfare")?.damage).toBe("15A");
   });
 });
@@ -51,6 +55,14 @@ describe("the Master Rules, Revised chassis parts", () => {
     expect(partListed("configuration", "quad", MASTER_RULES_REVISED)).toBe(true);
     expect(partListed("configuration", "tripod", MASTER_RULES_REVISED)).toBe(false);
     expect(partListed("gyro", "xl", CLASSIC)).toBe(true);
+  });
+  it("names only parts, body types and options the tables have, so a renamed key fails here", () => {
+    const tables: Record<string, object> = { engine: ENGINE_TYPES.types, gyro: GYROS.types, cockpit: COCKPITS.types, structure: STRUCTURE_TYPES.types, armor: ARMOR.types, heatSink: HEAT_SINKS.types, myomer: MYOMER.types, configuration: SHEET.configurations };
+    const unknown = Object.values(PARTS_IN_EDITION).flatMap((list) => list.map(([part]) => part)).filter((part) => {
+      const [kind = "", key = ""] = part.split(":");
+      return !(kind in tables) || !Object.hasOwn(tables[kind] ?? {}, key);
+    });
+    expect(unknown).toEqual([]);
   });
   it("offers an Inner Sphere 'Mech only the book's parts, even at the highest level", () => {
     expect(keys("engine", "inner-sphere")).toEqual(["light", "standard", "xl"]);
