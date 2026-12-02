@@ -198,7 +198,7 @@ lost when the reactor or bridge is destroyed, or when the fore section and two o
   they cannot track 'Mechs or fighters at close range without a dedicated mount.
 - **Railguns and mass drivers** reach Long and hit hard, but need a firing solution and a stable
   vector.
-- **Missile racks** carry conventional, MIRV, or nuclear warheads: capital racks reach Medium,
+- **Missile racks** carry conventional, MIRV, or nuclear warheads: capital racks reach Medium, Ch. 66 gives the short-range MIRV's behaviour: one launch splits into three independently targeted warheads, so eight missiles become twenty-four, and four volleys put "nearly a hundred missiles" into the air from above.
   while 'Mech racks reach Short. Both are vulnerable to point defence and interceptors.
 - **Point defence** (anti-missile turrets) fires in the Knife band, once per incoming salvo, and
   uses the same AP/AV maths against the missile's AV.

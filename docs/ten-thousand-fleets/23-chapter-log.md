@@ -2977,3 +2977,40 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** What Radecki is actually flying on Chel, and whether it is a stock Kestrel with upgrades or something else. What Jastrow will say, and what Arc's walk to the hangars with C'rise is for. Whether Libby's discipline cracks. And whether Sloane's blush means what everyone at the table thinks it means.
 
 **Not added.** The Patreon and Discord blocks, the featured-novel promotion, the author's note ("Twist! Fletcher Radecki has been making his own plans"), and the cast list's jokes ("A joke! He made a joke!", "All food should be seafood") are apparatus and commentary.
+
+## Chapter 66 — Espionage
+
+**Stated.** January 30, 2848, Academy Hill. Arc's POV, continuing the same day as ch. 65.
+
+**The plan and the doubt.** Arc waits on the sim-hall catwalk while Cassie corners **Ryan McCarthy** about the latrine story, and turns over the ethics of what he is about to do. **Jessica** could probably pull the records, but Arc suspects **Commandant Marlowe** already knows exactly which files Jessica has opened and is looking the other way; that is a favour with a limit, and he will not spend it on this. **C'rise** is the alternative, and the only people who can get in trouble are the two of them — Jastrow would be "ethically and legally blameless". Iceni tells him the law first: legislation on **LeShaii telepathic abilities** is still being written and debated in the senate, delayed by the Na'xir attack, and nothing he plans is currently illegal. "There's a difference between what's legal and what's moral," Arc says. What troubles him is not the reading of a mind but the using of a lonely young woman who arrived on Vidako barely speaking imperial standard.
+
+**The sim.** Christina has sent, through her AI **Sync**, a terrain program for the next patrol: the southern peninsula, where jungle gives way to brackish estuaries, sea-cliffs and isolated beaches, with the open equatorial ocean beyond. It is Outrider country, and Arc spends the session longing for thrusters — a Tyro without them feels "like trying to swim in a full set of clothes".
+
+**McCarthy's instincts.** Cassie reports on her latest subject: he charges, he panics, he dropped his rifle, and on the fourth run he had **sonic claws** fitted and still forgot to use them. Against a spiked terror, Arc says, that gets him killed.
+
+**Libby.** The instructor stops Cassie on the way out: "Are you trying to prove something, cadet?" Her answer is that she means to beat every other cadet in her year "so that you can't pretend you've got a reason for keeping me out of a cockpit". Libby warns her that sounds "awfully close to insubordination"; Arc interjects that she was only answering the question, and gets told it is none of his concern. They leave, and he does not call them back.
+
+**The hangar.** South of the dorms the campus turns into fenced hangar bays, testing fields, landing pads and munitions warehouses — "more like an industrial complex than a college". **Chief Jastrow** is supervising a gantry over **Tyro unit 45**, Pika's machine for tomorrow's qualifier, while a stick-thin tech loads the right-shoulder autocannon with belts of twenty-millimetre. Cassie and Vee climb the rope ladder to leave Pika a good-luck note, which leaves Arc alone with the chief and C'rise.
+
+**The question.** Jastrow refuses the framing before it is made: fitting information on an opponent "wouldn't be impartial". Arc does not push, only asks whether a chief who must check in every 'Mech arriving at the academy would know. "I do," Jastrow says, glances at C'rise, and then says that if such a mech existed — "which I can't comment on, one way or the other" — he would have had to go over it with a fine-toothed comb before sending it up the elevator. "Hypothetically speaking."
+
+**What C'rise caught.** In the war room, with Iceni taking notes on the speakers, she sorts what she picked up. Jastrow's earlier thought was to tell Arc the Kestrel was damaged, and he put it aside because the records would not support a lie. And the machine is real: a **modified Kestrel**, not a new build — "**a Kestrel K, or Karabela**". Mostly a Kestrel A set up for dog-fighting, **lasers instead of autocannons**, some kind of **MIRV** missile she could not translate, and the ablative entry tiles replaced with **RSiNC ceramic plate**.
+
+**What it means.** Cassie reads the armour trade at once: no atmospheric entry is needed on an airless moon, heat is not a problem, and the swap buys resistance to autocannons and railguns without losing anything against lasers or plasma. Arc reads the missiles: **MIRV** splits into three independently targeted warheads, so eight missiles become twenty-four, and four volleys put nearly a hundred into the air from above before Radecki snipes with the heavy lasers. Vee points out they knew missiles would be the problem. Arc's answer is that they have to "get really clever" — and that *Lady Ren* can carry something in her other hand, since the plasma blades are chassis-mounted anyway. Natalie is sent for.
+
+
+**Matched already.** Shaii'eth C'rise of Bian, psycher, and her refusal to take neural lace (`22-cast.md`, `species/leshii.md` §3); the senate's unfinished law on telepathy (`species/leshii.md` §3, ch. 66); Jessica Morrow and her drones over the rooftops (`22-cast.md`); Jastrow's authority over every 'Mech in his hangars (`22-cast.md`, `12-` §6); Sync as Fortin's AI (`19-` §6); the south-peninsula terrain and the estuaries (`04-`); the chaff and flares on a Kestrel against a Tyro (`07-`); ultrasonic claws as aftermarket Kotetsu work (`07-`, `09-`); the workbook's Kestrel K stat line (`12-` roster); Arc's Outrider training and *Lady Ren*'s blades (`12-`, `02-`).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The Karabela** | A modified Kestrel A: lasers for autocannons, MIRV racks, RSiNC plate for ablative tiles | `07-` §2 |
+| **The MIRV mechanic** | Three independently targeted warheads per missile; four volleys is nearly a hundred | `01-` |
+| **No anti-missile turret** | *Lady Ren* is "practically over-tuned already" | `07-` §2 |
+| **Claws and habit** | A cadet with sonic claws who forgets to fire them | `07-` §2 |
+| **Jessica's limit** | Marlowe almost certainly knows what she reads, and looks away | `22-cast.md` |
+
+**Open.** What the Karabela actually carries, since the prose and the workbook disagree on its missile load. What Natalie and Arc fit to *Lady Ren*'s free hand. Whether Jastrow worked out that C'rise was reading him — he looked at her twice. And whether Libby's warning becomes a charge.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note (which confirms the Karabela is already in the 'Mech files), and the cast list's jokes are apparatus and commentary.
