@@ -167,6 +167,16 @@ describe("the book's price list", () => {
     expect(ammoPriceOf(row("ammo-flare-lrm-is"), EDITION)?.price).toEqual({ times: 1 });
     expect(ammoBinCost(row("ammo-swarm-is"), EDITION)).toBeUndefined();
   });
+  it("prices a single-shot launcher at half the launcher's price, as the list's Single-Shot Launchers row says (p. 151), citing the price page", () => {
+    const HALF: [id: string, price: number][] = [
+      ["srm-6-os-is", 40_000], ["srm-2-os-clan", 5_000], ["lrm-20-os-is", 125_000], ["lrm-5-os-clan", 15_000], ["mrm-10-os-is", 25_000], ["narc-missile-beacon-os-is", 50_000], ["narc-missile-beacon-os-clan", 50_000],
+    ];
+    for (const [id, price] of HALF) expect([id, priceOf(row(id), EDITION)]).toEqual([id, { price, cite: { book: BOOK, page: 151 }, checked: "page" }]);
+    expect(priceOf(row("lrm-10-ios-is"), EDITION)).toBeUndefined();
+    const cost = unitCost(handMech(EDITION, { mounts: [named("SRM 6 (OS)", mount("o", "srm-6-os-is", "RT", null))] }), catalog);
+    expect(cost.unpriced).toEqual([]);
+    expect(cost.lines.find((l) => l.label === "SRM 6 (OS)")?.cost).toBe(40_000);
+  });
   it("gives no price under the edition to a row its book does not list, though a current book prints one", () => {
     const ppc = row("light-ppc-is", "total-warfare");
     expect(priceOf(ppc)?.price).toBeGreaterThan(0);
@@ -240,7 +250,9 @@ describe("the book's price list", () => {
         else if (JSON.stringify(found) !== JSON.stringify(typeof printed === "number" ? { perTon: printed } : printed)) wrong.push(`${id}: ${JSON.stringify(found)}`);
       } else if (!BY_FORMULA.includes(stemOf(id))) {
         const found = priceOf(r, EDITION)?.price;
-        const printed = BOOK_PRICE[stemOf(id)];
+        // A single-shot launcher is "Half normal" (the Single-Shot Launchers row): half its launcher's printed price.
+        const launcher = r.oneShot ? BOOK_PRICE[stemOf(r.oneShot.of)] : undefined;
+        const printed = r.oneShot ? (typeof launcher === "number" ? launcher / 2 : undefined) : BOOK_PRICE[stemOf(id)];
         if (printed === undefined) wrong.push(`${id} not in the test's page list`);
         else if (JSON.stringify(found) !== JSON.stringify(printed)) wrong.push(`${id}: ${JSON.stringify(found)}`);
       }
