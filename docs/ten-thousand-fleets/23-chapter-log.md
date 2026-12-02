@@ -2870,3 +2870,38 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** Whether the drop pack should be restatted at 3 t rather than 1 t — canon gives the fuelled mass and the record does not, so the equipment pass has a number to settle. Whether Va'ai passes her qualification. Whether Cassie's campaign of beating the year actually moves Libby. And what Arc says at the court martial, which ch. 63 opens.
 
 **Not added.** The Patreon and Discord blocks, the otome-fiction promotion, the author's note on reading *Spare* while planning Cassie's career, and the cast list's jokes ("Dealing with complicated feelings", "Basically in heaven") are apparatus and commentary.
+
+## Chapter 63 — The Court Martial
+
+**Stated.** January 22, 2848, Montalban Hall, Academy Hill. Arc's POV.
+
+**The briefing.** Arc, **Vijay Iyer** and **Christina Fortin** wait in a conference room in dress whites; **Lieutenant Courtenay**, a prosecution judge advocate, explains what is coming. Khan has elected to be tried by a **panel**: eight higher-ranking officers, two judge advocates besides the presiding officer, witnesses seated where they are put and called in turn. They will not be judged, he says plainly, and need not salute, speak to or even look at the panel. Then the question Arc should not have asked: why are the AIs not testifying? "Your AIs are all very young—none of them even three years old. We prefer not to put artificial intelligences on the stand, so to speak, until they've had a bit more time to adjust to human interaction… Essentially, we think of them as children, though legally of course they aren't." Iceni's response, privately, is that her recollection would be far more precise than his.
+
+**The room.** Polished wood, the pulsar-flag behind the presiding **commander**, and a room that looks less like a courtroom than a lecture hall. Eight officers behind a divider: Arc recognises **Commandant Marlowe** and **Rear Admiral Townshend**, and notes one **Alu'kan** and one **Torean** among the other six. Khan sits slumped at a polished table beside his defence, in whites, and does not look up once. Arc works out within a minute that the court martial has been running for days and that his squad is not the day's first business.
+
+**Fortin.** Sworn, cap off, red hair. She gives the squad, the date, the distress signal on 1 November, Iyer's order to drive the cornibus males off the civilians, and Khan's answer — "Fuck this. I'm not getting killed for a bunch of drug running scum bags" — which the presiding officer invites her to give verbatim rather than paraphrase. He left; he did not even cover them from a distance. The defence then takes her where it wants her: yes, she knew about the incident in the spring of 2847 in which **Özacar** died; yes, they were friends; yes, Khan withdrew and his grades slipped; and yes, she had told Iyer she did not trust Khan to have their backs. Asked whether she would have brought him, she says "No", and Vijay winces. "I'm sorry," she whispers on the way back.
+
+**Arc.** Sworn by the commander himself. He gives his version of Khan's words ("The fuck I will"), confirms that Khan left them to fight three against two, describes killing one cornibus "barely" — the blade into its neck only after Fortin's shot distracted it — and the loss of his **right arm**. Asked whether Khan would carry blame for a death, he says "Absolutely". The defence then goes to work: Arc had never met Khan before the patrol; Khan did not want to be there, had to be kept after to dig a latrine and to wake for his watch; and yes, Arc had raised it with Iyer. Worse, he is asked whether Iyer made mistakes, and says yes: "He didn't push when Khan became insubordinate… That was showing weakness, instead of discipline. He accepted that a subordinate under his command would not be following his initial orders. A commander can't do that." He leaves the stand unable to look at Iyer.
+
+**The damage.** Arc's reading of the outcome is clear-eyed: Khan will be found guilty of insubordination and will not be allowed to stay, whatever the panel makes of his grief — and Vijay's fitness to command has now been questioned on the record, which can end a young officer's career before it starts.
+
+
+**Matched already.** Khan's refusal and its aftermath (`22-cast.md`, chs. 39–40); Özacar's death in the spring of 2847 (`22-cast.md`); courts martial as the academy's serious-incident route (`12-` §6, chs. 40, 43); Townshend as superintendent and Marlowe as commandant (`22-cast.md`); the pulsar as the Imperium's emblem (`11-` §5); the cornibus engagement and Arc's lost arm (chs. 39–40); the Tacticalis tournament that won Arc his place (`11-` §5).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The courtroom** | Montalban Hall, polished wood, the pulsar-flag behind the presiding officer | `12-` §6 |
+| **The panel** | Eight officers in two rows, including Marlowe and Townshend, with one Alu'kan and one Torean | `12-` §6 |
+| **Witness procedure** | Seated where directed, sworn, prosecution then defence, and not themselves on trial | `12-` §6 |
+| **Why AIs do not testify** | Under three years old, "children, though legally of course they aren't" | `19-` §7 |
+| **Courtenay's briefing** | The prosecution judge advocate who prepares the three witnesses | `22-cast.md` |
+| **Calvet's examinations** | Both witnesses, and the warning neither side can avoid | `22-cast.md` |
+| **Fortin's warning** | She had told Iyer she did not trust Khan "to have our backs" | `22-cast.md` |
+| **Iyer on the record** | "Showing weakness, instead of discipline… A commander can't do that" | `22-cast.md` |
+| **Özacar, named earlier than thought** | The dead friend is named in this chapter, not first in ch. 67 | `22-cast.md` |
+
+**Open.** What the panel decides, and whether the finding against Khan is insubordination, desertion in the face of the enemy, or both. What happens to Vijay's career — the record now carries a first-year's opinion of his command. Whether Arc's testimony is held against him by Iyer, which later chapters answer. And whether Khan's grief defence succeeds on any count.
+
+**Not added.** The Patreon and Discord blocks, the quirky-family promotion, the author's note on West Point procedure and the UCMJ, and the cast list's jokes ("Not coming out of this whole thing smelling like roses", "You can't handle the truth!") are apparatus and commentary.
