@@ -46,10 +46,10 @@ describe("the Master Rules, Revised edition", () => {
     expect(bookName("BattleTech Master Rules, Revised Edition")).toBe("BattleTech Master Rules, Revised Edition (FanPro)");
     expect(latestDate("BattleTech Master Rules, Revised Edition")).toBe("2004-10-01");
   });
-  it("is not offered while none of its unit types is ready, and the current editions still are", () => {
+  it("is offered once a unit type is ready, which is the BattleMech and the OmniMech and nothing else, after the current editions", () => {
     expect(EDITIONS.map((e) => e.id)).toEqual(["total-warfare", "bcr-tm"]);
-    expect(offeredEditions().map((e) => e.id)).toEqual(["total-warfare", "bcr-tm"]);
-    expect(LEGACY_EDITIONS.map((e) => [e.id, e.unitTypes.some((u) => u.ready)])).toEqual([["master-rules-revised", false]]);
+    expect(offeredEditions().map((e) => e.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised"]);
+    expect(LEGACY_EDITIONS.map((e) => [e.id, e.unitTypes.filter((u) => u.ready).map((u) => u.id)])).toEqual([["master-rules-revised", ["mech", "omnimech"]]]);
   });
   it("reads its own ruleset: Inner Sphere and Clan, no Mixed technology, no dates, and Classic stays as it was", () => {
     const ruleset = rulesetOf("master-rules-revised");

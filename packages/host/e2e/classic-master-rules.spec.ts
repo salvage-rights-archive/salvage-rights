@@ -1,0 +1,115 @@
+import AxeBuilder from "@axe-core/playwright";
+import type { Page } from "@playwright/test";
+import { CLASSIC, DEV, expect, expectPage, test } from "./fixtures";
+
+const HOME = `${DEV}${CLASSIC}/home`;
+
+async function chooseTheme(page: Page, theme: "Light" | "Dark") {
+  await page.goto(`${DEV}/settings`);
+  await page.getByRole("radio", { name: theme }).check();
+  await expect(page.locator("body")).toHaveClass(theme.toLowerCase());
+}
+
+/** The theme must have come back from storage, or the audit would run against the wrong one (read with evaluate: see accessibility.spec.ts). */
+async function scan(page: Page, theme: string, where: string) {
+  await expectPage.poll(() => page.evaluate(() => document.body.className.split(" ").filter((c) => c !== "bt-gothic").join(" ")), { message: `${theme} theme kept on ${where}` }).toBe(theme.toLowerCase());
+  await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
+  const results = await new AxeBuilder({ page }).analyze();
+  expect(results.violations, `${theme} theme, ${where}`).toEqual([]);
+}
+
+const noSidewaysScroll = async (page: Page, where: string) => {
+  const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+  expect(widths.scroll, `scroll width on ${where}`).toBe(widths.client);
+};
+
+/** Picks the edition on the Classic home and builds a 50-ton BattleMech under it. */
+async function buildUnderTheEdition(page: Page, name: string) {
+  await page.goto(HOME);
+  await page.getByLabel("Edition").selectOption("master-rules-revised");
+  const form = page.getByRole("form", { name: "Build a new one" });
+  await form.getByLabel("Name").fill(name);
+  await form.getByLabel("Tonnage").selectOption("50");
+  await form.getByRole("button", { name: "Start building" }).click();
+  await expectPage(page.getByRole("heading", { level: 1 })).toHaveText(name);
+}
+
+test("pick Master Rules, Revised, see a form without a rules level, year or era, and build a 50-ton 'Mech with BV1 and the book's cost cite", async ({ page }) => {
+  await page.goto(HOME);
+  await expect(page.getByLabel("Edition").locator("option")).toHaveText(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules, Revised"]);
+  await page.getByLabel("Edition").selectOption("master-rules-revised");
+  const form = page.getByRole("form", { name: "Build a new one" });
+  await expect(page.getByText(/^Play: BattleTech Master Rules, Revised Edition/)).toBeVisible();
+  await expect(form.getByLabel("Type", { exact: true }).locator("option")).toHaveText(["BattleMech", "OmniMech"]);
+  await expect(form.getByLabel("Tech base").locator("option")).toHaveText(["Inner Sphere", "Clan"]);
+  await expect(form.getByLabel("Tonnage").locator("option").first()).toHaveText("20 tons");
+  await expect(form.getByLabel("Tonnage").locator("option").last()).toHaveText("100 tons");
+  for (const label of ["Rules level", "Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
+  // The pick is kept after a reload.
+  await page.reload();
+  await expect(page.getByLabel("Edition")).toHaveValue("master-rules-revised");
+
+  await buildUnderTheEdition(page, "Hammer");
+  await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
+  for (const label of ["Rules level", "Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
+  await expect(page.getByLabel("Tech base").locator("option")).toHaveText(["Inner Sphere", "Clan"]);
+  await expect(page.getByLabel("Type", { exact: true }).locator("option")).toHaveText(["BattleMech", "OmniMech"]);
+  await expect(page.getByLabel(/FrankenMech/)).toHaveCount(0);
+
+  const calc = page.getByRole("region", { name: "BV1 (Battle Value 1) and cost" });
+  await expect(calc).toBeVisible();
+  await page.getByRole("button", { name: "Add equipment" }).click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog.getByRole("status")).not.toContainText("level");
+  await dialog.getByLabel("Search by name").fill("medium laser");
+  await dialog.getByRole("button", { name: /^Medium Laser/ }).first().click();
+  const tray = page.locator(".bt-tray");
+  await expect(tray.getByRole("button", { name: "Actions for Medium Laser" })).toBeVisible();
+  await expect(calc.getByRole("button", { name: "Show BV1 breakdown" })).toBeVisible();
+  await expect(calc.getByTestId("bv-total")).toHaveText(/^\d/);
+  await expect(calc).toContainText("Cost: BattleTech Master Rules, Revised Edition (FanPro), pp. 149-151");
+  await expect(calc.getByTestId("cost-total")).toContainText("C-bills");
+
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  await page.getByRole("link", { name: "Record sheet" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hammer record sheet");
+  const sheet = page.getByRole("img", { name: "Hammer record sheet" });
+  await expect(sheet.locator("text", { hasText: "Rules edition: Master Rules, Revised" })).toBeVisible();
+});
+
+test("the edition's home, editor and sheet have no axe violations in either theme and do not scroll sideways at 320 px", async ({ page }) => {
+  test.setTimeout(120_000);
+  await buildUnderTheEdition(page, "Anvil");
+  const editor = new URL(page.url());
+  const editorPath = `${editor.pathname.replace(/^\/salvage-rights/, "")}${editor.search}`;
+  await page.getByRole("link", { name: "Record sheet" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Anvil record sheet");
+  const sheet = new URL(page.url());
+  const sheetPath = `${sheet.pathname.replace(/^\/salvage-rights/, "")}${sheet.search}`;
+  const home = `${CLASSIC}/home`;
+
+  for (const theme of ["Light", "Dark"] as const) {
+    await chooseTheme(page, theme);
+    for (const path of [home, editorPath, sheetPath]) {
+      await page.goto(`${DEV}${path}`);
+      await scan(page, theme, path);
+    }
+    await page.goto(`${DEV}${editorPath}`);
+    await page.getByRole("button", { name: "Add equipment" }).click();
+    await expect(page.getByRole("dialog")).toBeVisible();
+    await scan(page, theme, "the equipment picker");
+  }
+
+  await page.setViewportSize({ width: 320, height: 700 });
+  for (const path of [home, editorPath, sheetPath]) {
+    await page.goto(`${DEV}${path}`);
+    await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await noSidewaysScroll(page, path);
+  }
+  // The form with the edition picked, the page the player starts from.
+  await page.goto(`${DEV}${home}`);
+  await expect(page.getByLabel("Edition")).toHaveValue("master-rules-revised");
+  await expect(page.getByRole("form", { name: "Build a new one" }).getByLabel("Tonnage")).toBeVisible();
+  await noSidewaysScroll(page, "the new-unit form at 320 px");
+});
