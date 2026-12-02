@@ -267,6 +267,21 @@ describe("Classic BattleTech home", () => {
     expect(screen.getAllByText("BV2 is Battle Value 2, the TechManual system.")).toHaveLength(1);
   });
 
+  it("says \"at least\" in a configuration's list line whose Battle Value leaves an item out, and not in one that is whole", async () => {
+    const user = userEvent.setup();
+    const odd = { id: "odd", equipmentId: "no-such-item", name: "Frobnicator", techBase: "clan" as const, location: "CT" as const, slot: null };
+    const chassis = gladiator();
+    await (await openFamilyStorage()).saveOmni({ ...chassis, configurations: chassis.configurations.map((c) => (c.id === "a" ? { ...c, mounts: [...c.mounts, odd] } : c)) });
+    renderHome();
+    await user.click(await screen.findByRole("button", { name: "Configurations of Gladiator" }));
+    const list = await screen.findByRole("list", { name: "Configurations of Gladiator" });
+    const lineOf = (title: string) => within(list).getByText(title).closest("li")?.textContent ?? "";
+    await waitFor(() => {
+      expect(lineOf("Gladiator Prime")).toMatch(/BV2 [\d,]+, [\d,.]+ C-bills/);
+    });
+    expect(lineOf("Gladiator A")).toMatch(/BV2 at least [\d,]+, [\d,.]+ C-bills/);
+  });
+
   it("lists a saved OmniMech once, opens its configurations with their figures, and builds one from the form", async () => {
     const user = userEvent.setup();
     await (await openFamilyStorage()).saveOmni(gladiator());

@@ -4,6 +4,7 @@
 // `complete` says so. Where the book's text is ambiguous the reading taken is noted at the line as "our reading of p. N".
 import {
   ARTEMIS,
+  ARTEMIS_AMMO,
   BV1_BOOK,
   BV1_PAGES,
   C3,
@@ -117,7 +118,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   for (const item of items) {
     const { row, mount } = item;
     if (row.kind !== "weapon") continue;
-    if (row.heat === undefined) unvalued.push({ mountId: mount.id, name: mount.name, why: "its heat is not printed, so the heat steps cannot be worked out" });
+    const noHeat = "its heat is not printed, so the heat steps cannot be worked out";
     const heat = (row.heat ?? 0) * heatMultiplier(row.id);
     // An anti-missile system's heat is not counted: the book calls it defensive equipment (p. 152) and counts the heat of the weapons a 'Mech fires (p. 153). Our reading
     // before was that it fires too; the Battle Value printed for the Grim Reaper GRM-R-PR29 in Maximum Tech, Revised (p. 99) is reached only without its 1 heat.
@@ -126,10 +127,12 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     const launcher = launcherOfOneShot(row.id);
     const entry = bv1Entry(launcher ?? row.id);
     const figure = launcher ? entry?.oneShotBv : entry?.bv;
+    // One line for a weapon, with every reason that applies.
     if (figure === undefined) {
-      unvalued.push({ mountId: mount.id, name: mount.name, why: WHY_NONE });
+      unvalued.push({ mountId: mount.id, name: mount.name, why: row.heat === undefined ? `${WHY_NONE}, and ${noHeat}` : WHY_NONE });
       continue;
     }
+    if (row.heat === undefined) unvalued.push({ mountId: mount.id, name: mount.name, why: noHeat });
     weapons.push({ item, table: figure, bv: figure, heat, rear: mount.rear === true, notes: [] });
   }
 
@@ -166,13 +169,13 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
 
   // Defensive equipment: anti-missile systems with their ammunition, anti-personnel pods and ECM suites (p. 152). No cap is printed on the ammunition (our reading of p. 152).
   let defensiveEquipment = 0;
-  for (const { row, tons } of items) {
+  for (const { mount, row, tons } of items) {
     if (row.kind === "ammunition") {
       if (DEFENSIVE_AMMO_STEMS.includes(stemOf(row.id).replace(/-half$/, ""))) defensiveEquipment += (bv1AmmoEntry(row.id)?.ammoBv ?? 0) * binTons(tons);
     } else if (isDefensive(row.id)) {
       const entry = bv1Entry(row.id);
       if (entry) defensiveEquipment += entry.bv;
-      else unvalued.push({ mountId: undefined, name: row.name, why: WHY_NONE });
+      else unvalued.push({ mountId: mount.id, name: mount.name, why: WHY_NONE });
     }
   }
 
@@ -217,16 +220,34 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   const linked = weapons.filter((w) => TARGETING_COMPUTER.linked.some((pattern) => pattern.test(w.item.row.id)));
   const targetingComputer = has(TARGETING_COMPUTER.ids) ? linked.reduce((sum, w) => sum + effective(w), 0) * TARGETING_COMPUTER.share : 0;
 
+  // Artemis-capable ammunition is worth the per-ton figure of the launcher it feeds (p. 131, note B): the standard launchers of its families on the record. When they differ, or
+  // there is none, which launcher the bin feeds is not known, and it stays unvalued.
+  const artemisAmmoBv = (feeds: readonly string[]): number | string => {
+    const figures = new Set<number>();
+    for (const w of weapons) {
+      const family = /^([a-z]+)-\d+-(is|clan)$/.exec(w.item.row.id)?.[1];
+      const figure = family !== undefined && feeds.includes(family) ? bv1Entry(w.item.row.id)?.ammoBv : undefined;
+      if (figure !== undefined) figures.add(figure);
+    }
+    if (figures.size === 0) return `no launcher on this 'Mech for it to feed that the tables of ${BV1_BOOK} give an ammunition figure for (p. ${String(ARTEMIS_AMMO.page)})`;
+    if (figures.size > 1) return `the launchers it could feed have different ammunition figures a ton (${[...figures].sort((a, b) => a - b).join(", ")}), so which one the bin feeds is not on the record (p. ${String(ARTEMIS_AMMO.page)})`;
+    return [...figures][0] ?? 0;
+  };
   let ammunition = 0;
   for (const { mount, row, tons } of items) {
     if (row.kind !== "ammunition" || DEFENSIVE_AMMO_STEMS.includes(stemOf(row.id).replace(/-half$/, ""))) continue;
     const entry = bv1AmmoEntry(row.id);
     if (entry) ammunition += entry.ammoBv * binTons(tons);
-    else unvalued.push({ mountId: mount.id, name: mount.name, why: WHY_NONE });
+    else if (stemOf(row.id).replace(/-half$/, "") === ARTEMIS_AMMO.stem) {
+      const figure = artemisAmmoBv(row.feeds ?? []);
+      if (typeof figure === "number") ammunition += figure * binTons(tons);
+      else unvalued.push({ mountId: mount.id, name: mount.name, why: figure });
+    } else unvalued.push({ mountId: mount.id, name: mount.name, why: WHY_NONE });
   }
 
   // Other offensive equipment: the probes and the physical weapons (a hatchet or sword counts damage times its factor). Items the tables mark as having no BV of their own are noted.
   let equipment = 0;
+  const perMechSaid = new Set<string>();
   for (const { mount, row } of items) {
     if (row.kind === "weapon" && !isPhysical(row.id)) continue; // a weapon is counted by arc above
     if (row.kind === "ammunition" || row.kind === "heat-sink" || row.kind === "jump-jet" || isDefensive(row.id)) continue;
@@ -234,7 +255,14 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     const physical = own(PHYSICAL.rows, stem);
     if (physical) equipment += (Math.ceil(record.tons / physical.tonsPerPoint - 1e-9) + physical.bonus) * physical.factor;
     else if (ARTEMIS.ids.includes(row.id) || C3.ids.includes(row.id) || TARGETING_COMPUTER.ids.includes(row.id)) continue; // valued above and below
-    else if (NO_BV_OF_THEIR_OWN.stems.includes(stem)) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own: it is counted in the defensive and speed figures (p. ${String(NO_BV_OF_THEIR_OWN.page)})` });
+    else if (NO_BV_OF_THEIR_OWN.stems.includes(stem)) {
+      // A myomer is mounted once for each of its slots (rules/walk.ts): the line is said once for the item.
+      if (row.perMech !== undefined) {
+        if (perMechSaid.has(row.id)) continue;
+        perMechSaid.add(row.id);
+      }
+      zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own: it is counted in the defensive and speed figures (p. ${String(NO_BV_OF_THEIR_OWN.page)})` });
+    }
     else if (TAG_ARROW.tagIds.includes(row.id)) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own; with Arrow IV and homing missiles it adds ${String(TAG_ARROW.points)} to the final BV (p. ${String(TAG_ARROW.page)})` });
     else {
       const entry = bv1Entry(row.id);
@@ -261,7 +289,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   // depend on the fighting group having a complete network; a record is worked as if it did (our reading of note D).
   if (has(C3.ids)) {
     const share = weapons.filter((w) => !C3.artillery.includes(stemOf(w.item.row.id))).reduce((sum, w) => sum + effective(w), 0) * C3.share;
-    additions.push({ label: `C3 network: ${String(C3.share * 100)} percent of the weapons' BV (p. ${String(C3.page)})`, points: tidy(share) });
+    additions.push({ label: `C3 network: ${String(C3.share * 100)} percent of the weapons' BV, when the force has a complete network (note D, p. ${String(C3.page)})`, points: tidy(share) });
   }
   // Arrow IV with homing missiles and a TAG (or an Inner Sphere C3 master) together: 200 points. The book counts the unit's fighting group too; only what is on this record is known.
   const arrow = weapons.some((w) => stemOf(w.item.row.id) === TAG_ARROW.arrowStem);
@@ -296,6 +324,8 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
       equipment: tidy(equipment),
       tonnage: 0,
       weaponRating: tidy(modified),
+      heatSinkCapacity: sinks,
+      stealthHeat: stealth ? STEALTH.heat : 0,
       heatEfficiency: sinks - movementHeat,
       movementHeat,
       totalWeaponHeat: tidy(weaponHeat),
