@@ -282,12 +282,17 @@ describe("the method's rules", () => {
 
 describe("what the book does not print", () => {
   it("is reported and left out, never thrown over or guessed; equipment in no table counts 0, a special munition does not", () => {
-    const mounts = [m("medium-laser-is", "RA"), m("vehicular-mine-dispenser-is", "LT"), { ...m("x", null), equipmentId: null, name: "Frobnicator" }, m("ammo-inferno-is", "LT"), m("lift-hoist-is", "LA")];
+    const mounts = [m("medium-laser-is", "RA"), m("blue-shield-is", "LT"), { ...m("x", null), equipmentId: null, name: "Frobnicator" }, m("ammo-inferno-is", "LT"), m("lift-hoist-is", "LA")];
     const bv = battleValue(biped(mounts, { chassis: { ...bipedRecord().chassis, gyro: "mystery", heatSinks: { type: "plasma", count: 10 } } }), catalog);
     expect(bv.complete).toBe(false);
-    expect(bv.unvalued.map((u) => u.name).sort()).toEqual(["Frobnicator", "ammo-inferno-is", "gyro type \"mystery\"", "heat sink type \"plasma\"", "vehicular-mine-dispenser-is"]);
+    expect(bv.unvalued.map((u) => u.name).sort()).toEqual(["Frobnicator", "ammo-inferno-is", "blue-shield-is", "gyro type \"mystery\"", "heat sink type \"plasma\""]);
     expect(bv.zeroByRule.map((u) => u.name)).toEqual(["lift-hoist-is"]);
     expect(bv.offensive.weapons).toHaveLength(1);
+  });
+
+  it("a mine dispenser is worth a 10-point minefield of the standard mine (TO:AUE pp. 195, 197)", () => {
+    const bv = battleValue(biped([m("vehicular-mine-dispenser-is", "LT")]), catalog);
+    expect([bv.offensive.equipment, bv.unvalued]).toEqual([8, []]);
   });
 });
 

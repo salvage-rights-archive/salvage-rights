@@ -300,8 +300,6 @@ export const UNFIXED: Record<string, string> = {
   "jump-pack-is": "it adds Jumping MP from the pack weight and the unit weight, not computed here (TO:AUE p.192)",
   "jump-pack-clan": "it adds Jumping MP from the pack weight and the unit weight, not computed here (TO:AUE p.192)",
   "protomech-quad-melee-weapon-system-clan": "its BV is its damage (2 per 5 tons of a quadruped ProtoMech) times 1.25 (IO:AE p. 190); the ProtoMech editor works it out for a quad, and no other unit carries it",
-  "vehicular-mine-dispenser-is": "its BV is that of a 10-point minefield of the mine it carries, which the row does not fix (TO:AUE p. 195)",
-  "vehicular-mine-dispenser-clan": "its BV is that of a 10-point minefield of the mine it carries, which the row does not fix (TO:AUE p. 195)",
 };
 /** Special munitions: one catalog row per munition and launcher family (the `-is`/`-clan` stem here), not per launcher size.
  * Their BV is the base ammunition BV of the launcher that fires them, with the Alternative Munitions Table's modifier for some
