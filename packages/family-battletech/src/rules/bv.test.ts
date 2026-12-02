@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { BATTLE_ARMOR_BV, CASE_ROWS, DEAD_FIRE_AMMO_BV, DEFENSIVE_MUNITIONS, EQUIPMENT_BV, FACTORED_MUNITIONS, LAM_BV, LAUNCHER_MUNITIONS, SPECIAL_MUNITIONS, UNFIXED, UNLISTED_IS_ZERO, WEAPON_BV } from "../data/bv";
+import { BATTLE_ARMOR_BV, CASE_ROWS, DEAD_FIRE_AMMO_BV, DEFENSIVE_MUNITIONS, EQUIPMENT_BV, FACTORED_MUNITIONS, FLUID_MUNITIONS, LAM_BV, LAUNCHER_MUNITIONS, SPECIAL_MUNITIONS, UNFIXED, UNLISTED_IS_ZERO, WEAPON_BV } from "../data/bv";
 import { AMMUNITION } from "../data/equipment/ammunition";
 import { GOTHIC_EQUIPMENT } from "../data/equipment/gothic";
 import { OTHER } from "../data/equipment/other";
@@ -346,7 +346,7 @@ describe("Tactical Operations equipment", () => {
     // Alternative munitions added from TO:AUE p. 229 (mortar, remote sensor dispenser and Copperhead rounds): their Battle Value is the Battle Value work's to settle.
     const newMunitions = (r: EquipmentRow) => /^ammo-(mortar|copperhead|remote-sensor-dispenser)-/.test(r.id);
     // The mine and grenade choices are never mounted (their BV is the dispenser's or launcher's); Retro-Streak, the improved ATM and the fuel-air shells are valued by rule (data/bv.ts).
-    const byRule = (r: EquipmentRow) => r.choiceFor !== undefined || stemOf(r.id) in FACTORED_MUNITIONS.rows || stemOf(r.id) in DEFENSIVE_MUNITIONS.rows;
+    const byRule = (r: EquipmentRow) => r.choiceFor !== undefined || stemOf(r.id) in FACTORED_MUNITIONS.rows || FLUID_MUNITIONS.stems.includes(stemOf(r.id)) || stemOf(r.id) in DEFENSIVE_MUNITIONS.rows;
     const leftOpen = (r: EquipmentRow) => byRule(r) || r.id in UNFIXED || SPECIAL_MUNITIONS.stems.includes(stemOf(r.id)) || LAUNCHER_MUNITIONS.stems.includes(stemOf(r.id)) || stemOf(r.id) in DEAD_FIRE_AMMO_BV.family || newMunitions(r);
     // Abomination-only rows (Gothic) have no Battle Value: Abominations carry none.
     const abominationOnly = (r: EquipmentRow) => r.units?.length === 1 && r.units[0] === "abomination";
@@ -436,6 +436,9 @@ describe("items an IndustrialMech check against mordel.net turned up", () => {
   it("counts a fluid gun ammunition as inert (it carries water unless told otherwise) but an extended fuel tank slots as explosive", () => {
     const water = battleValue(biped([m("fluid-gun-is", "RA"), m("ammo-fluid-gun-is", "RT")]), catalog);
     expect(water.defensive.explosiveAmmo).toBe(0);
+    // A named fluid is worth the gun's own ammunition and, unless it is Water, is explosive (TO:AUE pp. 173-175, 227).
+    const fuel = battleValue(biped([m("fluid-gun-is", "RA"), m("ammo-flamer-inferno-fuel-is", "RT"), m("ammo-flamer-water-is", "RT")]), catalog);
+    expect([fuel.defensive.explosiveAmmo, fuel.offensive.ammunition, fuel.unvalued]).toEqual([15, 2, []]);
     const tank = battleValue(biped([m("extended-fuel-tank-is", "CT")]), catalog);
     expect(tank.defensive.explosiveAmmo).toBeGreaterThan(0);
     expect(tank.defensive.explosiveAmmo % 15).toBe(0);
