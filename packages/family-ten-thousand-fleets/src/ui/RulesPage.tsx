@@ -65,7 +65,7 @@ function BandTable({
   readonly rows: typeof GROUND_BANDS;
 }) {
   return (
-    <table className="tkf-table">
+    <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
       <caption>{title}</caption>
       <thead>
         <tr>
@@ -83,7 +83,7 @@ function BandTable({
           </tr>
         ))}
       </tbody>
-    </table>
+    </table></div>
   );
 }
 
@@ -136,7 +136,7 @@ export default function RulesPage() {
             hand the turn over. The scenario&apos;s turn limit is the clock.
           </li>
         </ol>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Starter scenarios</caption>
           <thead>
             <tr>
@@ -160,7 +160,7 @@ export default function RulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="tkf-to-hit">
@@ -171,8 +171,8 @@ export default function RulesPage() {
           before the number is clamped between 2 and 12; the range table below
           says how far each band reaches on the ground and in space.
         </p>
-        <div className="tkf-tablewrap">
-          <table className="tkf-table">
+        <div>
+          <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
             <caption>Target number to hit (2D6)</caption>
             <thead>
               <tr>
@@ -196,7 +196,7 @@ export default function RulesPage() {
                 </tr>
               ))}
             </tbody>
-          </table>
+          </table></div>
         </div>
         <ul className="tkf-list">
           {HIT_MODIFIERS.map((modifier) => (
@@ -228,7 +228,7 @@ export default function RulesPage() {
           penetrating hit with damage 2 or more, or a margin of 5 or more, rolls
           a critical.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Critical table (2D6)</caption>
           <thead>
             <tr>
@@ -262,7 +262,7 @@ export default function RulesPage() {
               <td>Catastrophic</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
         <ul className="tkf-list">
           {Object.entries(CRITICAL_EFFECT).map(([effect, text]) => (
             <li key={effect}>
@@ -273,7 +273,7 @@ export default function RulesPage() {
             </li>
           ))}
         </ul>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Hits to open a facing (AV − AP)</caption>
           <thead>
             <tr>
@@ -304,7 +304,7 @@ export default function RulesPage() {
               );
             })}
           </tbody>
-        </table>
+        </table></div>
         <p className="tkf-hint">
           A stripping hit lowers the facing by one. Equal or higher ratings open
           it at once, so this table is the playtest dial: raise AV to slow the
@@ -322,8 +322,8 @@ export default function RulesPage() {
           land, rounded up, and a hit always does at least one point. A hit that
           only stresses the armour does not roll clusters.
         </p>
-        <div className="tkf-tablewrap">
-          <table className="tkf-table">
+        <div>
+          <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
             <caption>Clusters that land (2D6)</caption>
             <thead>
               <tr>
@@ -345,9 +345,9 @@ export default function RulesPage() {
                 </tr>
               ))}
             </tbody>
-          </table>
+          </table></div>
         </div>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Cluster weapons</caption>
           <thead>
             <tr>
@@ -369,7 +369,7 @@ export default function RulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
         <p className="tkf-hint">
           Rocket artillery and other barrages deliver their listed damage to
           every unit in the hex; the cluster chart is for direct fire, where a
@@ -390,7 +390,7 @@ export default function RulesPage() {
 
       <section className="tkf-section" aria-labelledby="tkf-weapons">
         <h2 id="tkf-weapons">Weapons</h2>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Starting catalogue</caption>
           <thead>
             <tr>
@@ -424,12 +424,12 @@ export default function RulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="tkf-armour">
         <h2 id="tkf-armour">Armour</h2>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Armour types</caption>
           <thead>
             <tr>
@@ -447,7 +447,7 @@ export default function RulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="tkf-build">
@@ -475,7 +475,7 @@ export default function RulesPage() {
         </p>
         <div className="tkf-tables">
           {(["ground", "space"] as const).map((environment) => (
-            <table className="tkf-table" key={environment}>
+            <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table" key={environment}>
               <caption>
                 {environment === "ground" ? "Ground terrain" : "Space terrain"}
               </caption>
@@ -497,7 +497,7 @@ export default function RulesPage() {
                   </tr>
                 ))}
               </tbody>
-            </table>
+            </table></div>
           ))}
         </div>
       </section>
@@ -511,7 +511,7 @@ export default function RulesPage() {
           skill. The role-playing layer is optional and adds skills and edges on
           top of the base record.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Racial traits (proposal)</caption>
           <thead>
             <tr>
@@ -531,7 +531,7 @@ export default function RulesPage() {
               )),
             )}
           </tbody>
-        </table>
+        </table></div>
         <p className="tkf-hint">
           A Navigator is the exception: a Guild bridge officer who keeps one
           power, takes no implants, and cannot pilot a unit.
@@ -552,7 +552,7 @@ export default function RulesPage() {
           carries facings and is resolved with the same attack rules; a threat
           with no body is a scenario piece.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Threat catalogue</caption>
           <thead>
             <tr>
@@ -570,7 +570,7 @@ export default function RulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="tkf-support">
@@ -582,7 +582,7 @@ export default function RulesPage() {
           two ranging shots. Inside a weapon&apos;s minimum range it cannot fire
           at all; a miss scatters 1D6 hexes and hits nothing.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Indirect and support weapons (proposal)</caption>
           <thead>
             <tr>
@@ -612,7 +612,7 @@ export default function RulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
         <p className="tkf-hint">
           Suppression: a hit from a squad automatic weapon or heavy machine gun
           forces a morale check at 8 + its damage (9 for a heavy machine gun),
@@ -630,7 +630,7 @@ export default function RulesPage() {
           being outnumbered is −2, already hurt is −1, and talking instead of
           shooting is +2.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>First contact (2D6 + situation modifier)</caption>
           <thead>
             <tr>
@@ -656,7 +656,7 @@ export default function RulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="tkf-morale">
@@ -670,7 +670,7 @@ export default function RulesPage() {
           it. A broken unit quits the field and does not rally this game. The
           Na&apos;xir and the Singularity&apos;s remote frames never check.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Quality modifier</caption>
           <thead>
             <tr>
@@ -690,8 +690,8 @@ export default function RulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
-        <table className="tkf-table">
+        </table></div>
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Nerve states</caption>
           <thead>
             <tr>
@@ -709,7 +709,7 @@ export default function RulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       </section>
     </div>
   );

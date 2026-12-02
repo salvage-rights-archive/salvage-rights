@@ -446,7 +446,7 @@ test("a QuadVee, a superheavy 'Mech and a Primitive BattleMech: editor and sheet
     if (spec.config) await form.getByLabel("Configuration").selectOption({ label: spec.config });
     await form.getByLabel("Tonnage").selectOption(spec.tons);
     await form.getByRole("button", { name: "Start building" }).click();
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText(spec.name);
+    await expectPage(page.getByRole("heading", { level: 1 })).toHaveText(spec.name);
     const editor = new URL(page.url());
     paths.push(`${editor.pathname.replace(/^\/salvage-rights/, "")}${editor.search}`);
   }

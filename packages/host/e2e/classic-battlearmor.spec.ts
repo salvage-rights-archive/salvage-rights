@@ -13,7 +13,7 @@ async function chooseTheme(page: Page, theme: "Light" | "Dark") {
 /** Builds a Light Inner Sphere suit with 6 armor points and a small laser from the Classic home, saves it, and returns the editor and sheet paths. */
 async function buildSuit(page: Page, name: string): Promise<{ editor: string; sheet: string }> {
   await page.goto(`${DEV}${HOME}`);
-  await expect(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
+  await expectPage(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Year").fill("3070");

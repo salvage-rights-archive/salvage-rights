@@ -249,7 +249,7 @@ export default function ConvoyPage(): ReactNode {
                   key={entry.id}
                   type="button"
                   className="tkf-button tkf-button--quiet"
-                  aria-label={`Take the seat of ${entry.name}${entry.kind === "air" ? " escort" : " lead"}`}
+                  aria-label={entry.id === state.seat ? `Seated in ${entry.name}` : `Take ${entry.kind === "air" ? "the Saker" : "an APC"}: ${entry.name}`}
                   disabled={entry.id === state.seat}
                   onClick={() => {
                     setIntent((current) => ({ ...current, seat: entry.id }));

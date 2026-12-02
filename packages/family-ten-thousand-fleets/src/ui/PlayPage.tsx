@@ -1272,6 +1272,7 @@ export default function PlayPage() {
                 id: unit.id,
                 name: unit.design.name,
                 side: sideOf(unit.id),
+                unitClass: unit.design.class,
                 position: play.units[unit.id]?.position,
                 selected: unit.id === active?.id,
                 track: play.units[unit.id] ?? playUnitFor(unit.design),
@@ -1785,7 +1786,7 @@ export default function PlayPage() {
                     <button
                       type="button"
                       className="tkf-button tkf-button--quiet"
-                      aria-label={`${saved.design.name} spend one battery bank`}
+                      aria-label={`−1 battery bank, ${saved.design.name}`}
                       onClick={() => {
                         setTrack(saved.id, {
                           ...track,
@@ -1814,7 +1815,7 @@ export default function PlayPage() {
                         <button
                           type="button"
                           className="tkf-button tkf-button--quiet"
-                          aria-label={`${saved.design.name} fire one ${weaponById(ammoId)?.name ?? ammoId}`}
+                          aria-label={`−1 ${weaponById(ammoId)?.name ?? ammoId} shot, ${saved.design.name}`}
                           onClick={() => {
                             setTrack(saved.id, {
                               ...track,

@@ -1,11 +1,13 @@
 // A small SVG battle board. The rules decide what is reachable and what can be seen; this component only draws the
-// map, the units, the highlight, the sight line and each unit's heading. Every hex is keyboard-focusable, so the
-// board can be moved on without a mouse.
-import type { ReactNode } from "react";
+// map, the units, the highlight, the sight line and each unit's heading. The map is one tab stop: the arrow keys
+// walk from hex to hex and Enter or Space picks the hex, so the board can be moved on without a mouse and without
+// tabbing through every hex on it.
+import { useRef, useState } from "react";
+import type { KeyboardEvent, ReactNode } from "react";
 import type { Scenario } from "../data/scenarios";
 import { scenarioTerrain } from "../data/scenarios";
 import type { TerrainId } from "../data/terrain";
-import type { Side } from "../rules/types";
+import type { Side, UnitClass } from "../rules/types";
 import {
   hexCornersAt,
   hexLabel,
@@ -19,6 +21,8 @@ export interface BoardUnit {
   readonly id: string;
   readonly name: string;
   readonly side: Side;
+  /** The class picture on the counter; a counter without one shows its initials alone. */
+  readonly unitClass?: UnitClass;
   readonly position?: Hex;
   readonly track: PlayUnit;
   readonly selected: boolean;
@@ -69,6 +73,25 @@ const TERRAIN_INK: Readonly<Record<TerrainId, string>> = {
 
 const SIZE = 34;
 
+/** Screen pixels per map unit at the board's smallest size: a hex is 59 units across, so it stays 44 px or more. */
+const MIN_SCALE = 0.76;
+
+const STEP: Readonly<Record<string, readonly [number, number]>> = {
+  ArrowLeft: [-1, 0],
+  ArrowRight: [1, 0],
+  ArrowUp: [0, -1],
+  ArrowDown: [0, 1],
+};
+
+/** The class pictures, seen from above and drawn in a box 20 units across around the counter's centre. */
+const GLYPHS: Readonly<Record<UnitClass, string>> = {
+  mech: "M-3 -9 h6 v3 h5 v9 h-3 v-5 h-1 v11 h-3 v-6 h-2 v6 h-3 v-11 h-1 v5 h-3 v-9 h5 z",
+  vehicle: "M-8 -5 h13 l3 3 v4 l-3 3 h-13 z M-2 -9 h2 v5 h-2 z",
+  infantry: "M-6 3 a2.6 2.6 0 1 0 0.1 0 z M0 -6 a2.6 2.6 0 1 0 0.1 0 z M6 3 a2.6 2.6 0 1 0 0.1 0 z",
+  air: "M0 -9 l2 6 l8 4 v2 l-8 -1 l-1 5 l3 2 v1 h-8 v-1 l3 -2 l-1 -5 l-8 1 v-2 l8 -4 z",
+  spacecraft: "M0 -10 l4 7 v8 l4 4 h-16 l4 -4 v-8 z",
+};
+
 const initials = (name: string): string =>
   name
     .split(/\s+/)
@@ -96,13 +119,31 @@ export function HexBoard({
   const height = SIZE * 1.5 * scenario.mapRows + SIZE;
   const sightFrom = sight === undefined ? undefined : hexToPixel(sight.from, SIZE);
   const sightTo = sight === undefined ? undefined : hexToPixel(sight.to, SIZE);
+  const board = useRef<SVGSVGElement>(null);
+  const first = scenario.map[0];
+  const [cursor, setCursor] = useState(
+    first === undefined ? "" : `${String(first.col)},${String(first.row)}`,
+  );
+  const known = new Set(scenario.map.map((tile) => `${String(tile.col)},${String(tile.row)}`));
+  const current = known.has(cursor) ? cursor : first === undefined ? "" : `${String(first.col)},${String(first.row)}`;
+  const walk = (event: KeyboardEvent<SVGElement>, tile: Hex): void => {
+    const step = STEP[event.key];
+    if (step === undefined) return;
+    const next = `${String(tile.col + step[0])},${String(tile.row + step[1])}`;
+    if (!known.has(next)) return;
+    event.preventDefault();
+    setCursor(next);
+    board.current?.querySelector<SVGElement>(`[data-hex="${next}"]`)?.focus();
+  };
   return (
     <div className="tkf-board-wrap">
       <svg
+        ref={board}
         className="tkf-board"
         viewBox={`0 0 ${String(width)} ${String(height)}`}
+        style={{ minWidth: `${String(Math.round(width * MIN_SCALE))}px` }}
         role="group"
-        aria-label={`${scenario.name} battle map`}
+        aria-label={`${scenario.name} battle map. Arrow keys move between hexes.`}
       >
         {scenario.map.map((tile) => {
           const key = `${String(tile.col)},${String(tile.row)}`;
@@ -122,8 +163,12 @@ export function HexBoard({
                 stroke="#0b1110"
                 strokeWidth={1}
                 role="button"
-                tabIndex={0}
-                aria-label={`Hex ${hexLabel(tile)}, ${terrain.replace("-", " ")}`}
+                tabIndex={key === current ? 0 : -1}
+                data-hex={key}
+                aria-label={`Hex ${hexLabel(tile)}, ${terrain.replace("-", " ")}${reachable.has(key) ? ", in reach" : ""}`}
+                onFocus={() => {
+                  setCursor(key);
+                }}
                 onClick={() => {
                   onHex(tile);
                 }}
@@ -131,7 +176,9 @@ export function HexBoard({
                   if (event.key === "Enter" || event.key === " ") {
                     event.preventDefault();
                     onHex(tile);
+                    return;
                   }
+                  walk(event, tile);
                 }}
               />
               <text
@@ -177,6 +224,9 @@ export function HexBoard({
             <g
               key={unit.id}
               className={`tkf-token tkf-token--${unit.side}${unit.selected ? " tkf-token--selected" : ""}${destroyed ? " tkf-token--destroyed" : ""}`}
+            >
+            <g
+              className="tkf-token__hit"
               role="button"
               tabIndex={0}
               aria-label={`${unit.name}, ${unit.side}${destroyed ? ", destroyed" : ""}${heading === undefined ? "" : `, facing ${headingLabel(heading)}`}${altitude > 0 ? `, altitude band ${String(altitude)}` : ""}`}
@@ -191,14 +241,40 @@ export function HexBoard({
                 }
               }}
             >
-              <circle cx={centre.x} cy={centre.y} r={SIZE * 0.42} />
+              <circle className="tkf-token__reach" cx={centre.x} cy={centre.y} r={SIZE * 0.86} />
+              <rect
+                className="tkf-token__chit"
+                x={centre.x - SIZE * 0.4}
+                y={centre.y - SIZE * 0.4}
+                width={SIZE * 0.8}
+                height={SIZE * 0.8}
+                rx={SIZE * 0.12}
+                transform={unit.side === "red" ? `rotate(45 ${String(centre.x)} ${String(centre.y)})` : undefined}
+              />
+              {unit.unitClass !== undefined && (
+                <path
+                  className="tkf-token__glyph"
+                  d={GLYPHS[unit.unitClass]}
+                  transform={`translate(${String(centre.x)} ${String(centre.y - SIZE * 0.08)}) scale(${String(SIZE / 34)})`}
+                  pointerEvents="none"
+                />
+              )}
+              {destroyed && (
+                <path
+                  className="tkf-token__wreck"
+                  d={`M${String(centre.x - SIZE * 0.3)} ${String(centre.y - SIZE * 0.3)} l${String(SIZE * 0.6)} ${String(SIZE * 0.6)} m0 ${String(-SIZE * 0.6)} l${String(-SIZE * 0.6)} ${String(SIZE * 0.6)}`}
+                  pointerEvents="none"
+                />
+              )}
+            </g>
               <text
                 x={centre.x}
-                y={centre.y + SIZE * 0.12}
+                y={unit.unitClass === undefined ? centre.y + SIZE * 0.12 : centre.y + SIZE * 0.36}
                 textAnchor="middle"
-                fontSize={SIZE * 0.34}
+                fontSize={unit.unitClass === undefined ? SIZE * 0.34 : SIZE * 0.2}
                 fontWeight={700}
                 pointerEvents="none"
+                aria-hidden="true"
               >
                 {initials(unit.name)}
               </text>
@@ -234,7 +310,8 @@ export function HexBoard({
       </svg>
       <p className="tkf-hint">
         {scenario.mapColumns} × {scenario.mapRows} hexes · 1 hex ={" "}
-        {scenario.hexKm} km. Click a unit, then a highlighted hex to move it. The
+        {scenario.hexKm} km. Click a unit, then a highlighted hex to move it; on a keyboard, Tab to
+        the map, walk it with the arrow keys and press Enter. The
         white tick is the unit&apos;s heading; the dashed line is the current
         sight line, red where something blocks it.
       </p>

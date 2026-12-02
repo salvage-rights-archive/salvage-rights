@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { sampleUnitById } from "../rules/data";
 import type { TkfStorage } from "./storage";
 import {
+  BACKUP_MAX_BYTES,
   BACKUP_VERSION,
   createBackup,
   parseBackup,
@@ -62,5 +63,22 @@ describe("device backup", () => {
     await restoreBackup(storage, backup);
     const written = (storage as TkfStorage & { __written: string[] }).__written;
     expect(written).toContain("t3-tyro");
+  });
+});
+
+describe("a backup file we did not write", () => {
+  const empty = { version: 1, exportedAt: "2026-12-01T00:00:00.000Z", units: [], characters: [], campaigns: [] };
+
+  it("is refused when it is larger than a backup can be", () => {
+    expect(parseBackup(JSON.stringify(empty))).toBeDefined();
+    expect(parseBackup(JSON.stringify({ ...empty, padding: "x".repeat(BACKUP_MAX_BYTES) }))).toBeUndefined();
+  });
+
+  it("is refused when a unit, the force or the battle is not the shape the pages read", () => {
+    const bad = (extra: object): unknown => parseBackup(JSON.stringify({ ...empty, ...extra }));
+    expect(bad({ units: [{ id: "u", design: { name: "No class" } }] })).toBeUndefined();
+    expect(bad({ force: { id: "f", name: "Force", unitIds: [1, 2] } })).toBeUndefined();
+    expect(bad({ play: { turn: 1, phase: "command", terrainId: "urban", units: { u: "not a unit" } } })).toBeUndefined();
+    expect(bad({ force: { id: "f", name: "Force", unitIds: ["u"] } })).toBeDefined();
   });
 });
