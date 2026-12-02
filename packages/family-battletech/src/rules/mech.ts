@@ -408,6 +408,7 @@ const tidy = (x: number) => Math.round(x * 1000) / 1000;
 function armorTonsFor(record: Pick<MechRecord, "editionId">, points: number, multiplier: number): number {
   const perTon = ARMOR.basePointsPerTon * multiplier;
   if (rulesetOf(record.editionId).rules?.armorRounding !== "nearest") return ceilHalf(points / perTon);
+  if (points <= 0) return 0; // no points weigh nothing, and never minus zero
   let t = ceilHalf((points - 0.5) / perTon);
   while (Math.round(t * perTon + 1e-9) < points) t += 0.5;
   while (t > 0 && Math.round((t - 0.5) * perTon + 1e-9) >= points) t -= 0.5;

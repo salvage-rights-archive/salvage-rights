@@ -20,6 +20,9 @@ export interface EditionRules {
   underweight: { level: "error"; page: number };
   /** The least ammunition a weapon that uses some must carry: a ton, half a ton for a machine gun (p. 120). */
   minimumAmmo: { tons: number; machineGunTons: number; page: number };
+  /** Special munitions that name no launcher family (`feeds` does that for the missile rounds): the weapons each may stand in for, by catalog id stem, and the page. The check counts
+   * a weapon's own standard bins first, then shares these out, a ton to one kind of weapon at most. */
+  munitionFills: { ammo: string[]; fills: string[]; page: number }[];
   /** Artemis IV links launchers by class, and a head Artemis may serve a center torso launcher (p. 131). */
   artemis: { perClass: true; headServesCenterTorso: true; page: number };
   /** A hatchet or sword needs the hand actuator only, and the page each is on (pp. 138, 147). */
@@ -40,14 +43,23 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
   armorRounding: "nearest",
   underweight: { level: "error", page: 115 },
   minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 120 },
+  munitionFills: [
+    // The autocannon rounds are for the standard autocannons alone, not the Ultra, LB-X or Rotary (p. 133).
+    { ammo: ["ammo-armor-piercing", "ammo-flechette", "ammo-precision", "ammo-incendiary-ac"], fills: ["ac-2", "ac-5", "ac-10", "ac-20"], page: 133 },
+    // The Narc explosive pod is for the Narc beacon, the other pods for the iNarc launcher (p. 146).
+    { ammo: ["ammo-narc-explosive"], fills: ["narc-missile-beacon"], page: 146 },
+    { ammo: ["ammo-improved-narc-ecm", "ammo-improved-narc-explosive", "ammo-improved-narc-haywire", "ammo-improved-narc-nemesis"], fills: ["improved-narc-launcher"], page: 146 },
+    // The Arrow IV's special rounds (pp. 76-77); its homing round is counted as its own ammunition.
+    { ammo: ["ammo-thunder-fascam-artillery", "ammo-inferno-iv", "ammo-thunder-vibrabomb-iv"], fills: ["arrow-iv"], page: 77 },
+  ],
   artemis: { perClass: true, headServesCenterTorso: true, page: 131 },
   bladeNeeds: "hand",
   bladePages: { hatchet: 138, sword: 147 },
   onePerUnit: [
     { what: "ECM suite", stems: ["guardian-ecm-suite", "ecm-suite"], page: 136 },
-    // The audit gives p. 147 one TAG a unit and the Light TAG no limit of its own, so only the TAG is counted.
+    // The audit gives p. 147 one TAG a unit and says nothing of the Light TAG. Counting only the TAG is our reading of p. 147 (it reports fewer false errors), not the audit's.
     { what: "TAG", stems: ["tag"], page: 147 },
     { what: "targeting computer", stems: ["targeting-computer"], page: 148 },
   ],
-  checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee"],
+  checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech"],
 };
