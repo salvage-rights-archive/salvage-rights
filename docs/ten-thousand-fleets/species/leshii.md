@@ -53,12 +53,21 @@ The core of the species, and the part with the most rules attached.
   effort. C'rise describes her everyday baseline as the thoughts she cannot help catching, not a deliberate
   search (ch. 110). It costs her: in a crowded dining hall the class's minds are "very loud" and she can hardly
   avoid hearing them even when she tries, which is why she eats alone (ch. 27).
+- **Sleep.** A sleeping mind is the loud one. C'rise says that every subconscious anxiety or fantasy a person has
+  suppressed during the day bubbles to the surface at night, that whatever command of their thoughts they have
+  awake they have "even less" once asleep, and that receiving it is like sitting beside someone playing a tablet at
+  full volume — or, with three roommates, like having one on each side and one behind until the noise becomes "a
+  confused mess". One mind in the room is easier than three (ch. 47).
 - **Range and familiarity.** It is easier to reach a mind she already knows and has linked with before (ch. 126).
   She can search a mountainside for a mind, but the search takes her attention away from everything else (ch. 100).
 - **Permission.** The LeShaii agreed not to pry without permission as a condition of joining the Imperium (ch. 7).
   Imperial law on telepathic use is still being written and debated in the senate during the story (ch. 66).
 - **Shielding.** Telepathy can be defended against, and C'rise teaches it. Cassie spends months learning to
   discipline her mind (chs. 30, 47, 88). This is the in-setting answer to "why doesn't the psycher just read everyone".
+  The lessons begin in ch. 47, and C'rise teaches the whole dormitory rather than one cadet: awake first, because
+  that is easier, starting from **emptying the mind**, with the sleeping mind to follow. The argument that carries it
+  is Jessica's, and it is a security one — the Imperium is only beginning to understand how LeShaii telepathy works,
+  and anyone with access to classified information will eventually need the same training (ch. 47).
 - **Communications.** A linked pair or group can talk without radios, which makes a LeShaii an EMP-proof comm
   network (ch. 99, 101). Familiarity is the limit: a network of strangers is much weaker than a network of friends.
 - **Concealment.** A LeShaii can flood a mind with distraction — Cassie calls it being squirted with "psycher-ink",

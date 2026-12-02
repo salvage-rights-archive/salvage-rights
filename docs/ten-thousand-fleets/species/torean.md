@@ -40,7 +40,9 @@ Bird-descended, not mammalian, and the story is precise about what that changes:
 - **Build and movement.** Slender, light, fast; Vee barely seems to touch the ground when she runs (ch. 9). Toreans
   are credited with superhuman reflexes and spatial awareness, which is why they are feared as pilots (ch. 73, 89).
 - **Feathers regrow.** Neural lace surgery means working around the crest; the follicles have to be protected, and
-  feathers come back faster than human hair (ch. 17). Plucking is a real anxiety (ch. 17, 20).
+  feathers come back faster than human hair (ch. 17). Plucking is a real anxiety (ch. 17, 20). Ch. 54 is the regrowth on the page: Vee's new crest comes in as **pin feathers** — every one "a sort
+  of thin, stiff, waxy tube with just a bit of color buried beneath the surface", "almost like quills" — and they
+  "itch so bad, I can't stand it", which is why she is short with everyone at dinner.
 - **Water.** Toreans swim badly and hate it. Wet feathers are miserable, and a people raised on ark-ships would not
   spend drinking water thrashing in it (ch. 15, 131).
 - **Blushing.** They can blush, visibly (ch. 47).
@@ -115,7 +117,7 @@ Named characters and what they demonstrate:
 | Character | Shows |
 | --- | --- |
 | Vee Nightjar | Cadet life, mimicry, swimming failure, crest as emotion, ark-fleet upbringing (ch. 5–139) |
-| Kitree / Kievit Red Crest | Ace pilot, tournament winner, hostility to outsiders, later expelled for the duel (ch. 30, 107) |
+| Kitree (ch. 30) / Kievit (ch. 54) Red Crest | Ace pilot and tournament winner, hostile to outsiders, later expelled for the duel (chs. 30, 107). The serial gives the given name two ways — **Kitree** when she greets Cassie as "a mole rat" at the club, **Kievit** when DeVault names the tournament winner from the year before Arc, **Kieva** in the ch. 56 author's note — and at ch. 56 she calls Arc "mole-rat" too — and nothing on the page settles whether that is one cadet or two; `22-cast.md` keeps a separate row under each spelling |
 | Beecher Red Crest | Celebrated ace; his mech is recognised across the academy (ch. 4, 97) |
 | Zee Void Skimmer | Professor of astronautics, then Director of Imperial Intelligence (ch. 30, 135) |
 | Tero Goddard | Lieutenant, married to a human; the counter-example to the Torean dislike of water (ch. 118, 131) |

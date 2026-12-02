@@ -21,6 +21,11 @@ what `ui/PlayPage.tsx` actually does. Where we differ, it says whether that is a
   time without an instructor's permission, and may extend that privilege to underclassmen — no regulation forbids it
   (ch. 36: Vijay Iyer does exactly this for Arc). Open pods are scarce, so what people get are early mornings and late
   evenings, in **two-hour blocks**.
+- **The holo-tank.** Applied Tactics and Simulations is a different room and a different kind of simulation: a
+  half-sphere taking up nearly a third of the war studies building, with a balcony a third of the way up the dome,
+  four rows of seats and a bank of control panels. Skuld builds the scenarios from the fleet's engagement records
+  since unification and from classified blueprints, plays some out as a class and hands others to cadets
+  individually, and matches cadets against each other (ch. 54).
 
 ## 2. What a session looks like
 
@@ -51,6 +56,8 @@ trench — canopy degrades radar and the ravine takes her out of it — and she 
 the centre torso. Cassie asked for a blade for each of them, and Iyer approved it. The lesson the chapter draws is not
 tactical: Arc can read what she is doing and still cannot move the machine fast enough to answer it, which is the gap
 between years of practice and none.
+
+**A cadet-run match** (ch. 57). No instructor: two upperclassman-free pods, a third cadet at the flat-screen fixed between them setting the terrain — "I'll set you up for the lunar surface" — and counting the match down, and the opponent's voice coming over the comm between pods to ask whether he is ready. The simulator asks "Preferred loadout?" once the pilot is in the seat, and the answer is expected to be close to the real machine. Arc keeps to a **Tyro** on purpose, with Natalie's thruster modification and anti-missile turrets in place of the autocannons, until the *Honorius* has left orbit — because the hall is a public room and he does not want Radecki learning that Cassie has offered him a Kestrel.
 
 ## 3. What a simulation can do
 
@@ -83,7 +90,7 @@ between years of practice and none.
 
 ## 5. Tacticalis is canon, and it is the game we are building
 
-Ch. 54, Professor DeVault's lecture: tactical simulations "are widely considered to have been invented almost
+Ch. 54, the first session of DeVault's **Applied Tactics and Simulations** practicum in the war studies holo-tank: tactical simulations "are widely considered to have been invented almost
 eleven-hundred years ago, in the long defunct nation-state of Prussia… Some of the earliest iterations used grids of
 squares, and later hexagons or rulers. There might be a referee, for double blind rules, or dice to simulate random
 chance. Many of you may even be familiar with **Tacticalis, the wargame sponsored by the emperor himself**. We have
@@ -91,6 +98,15 @@ two tournament winners with us here this morning."
 
 So the tabletop game in the setting is hex-based, diced, refereed, and played for score. That is what `PlayPage`
 implements.
+
+**And DeVault then rejects it.** "This, however, is not Tacticalis. That is a game. A very useful game, as both a
+propaganda piece and a manner of identifying talented minds, but a game nevertheless." The practicum will not
+"abstract the capabilities of our troops and our war machines into easily-digestible bites", and cadets will not
+"memorize a list of terrain modifiers and penalties, or manipulate the morale systems" — the line that makes Arc
+wince, because it is the game he won. Canon therefore holds both positions at once: the emperor's game is how talent
+is found and the public is sold the war, and it is not how officers are trained. Our `PlayPage` is Tacticalis, by
+design, which is the thing DeVault is arguing against in the fiction. Worth knowing before anyone calls the tabletop
+"the academy simulator": they are different instruments with different jobs.
 
 ## 6. How our play compares
 

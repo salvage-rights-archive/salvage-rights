@@ -44,6 +44,18 @@ Two notes for the artists and the tile builder:
   "stand in cover" as a separate state.
 - **Deep water is a boundary, not a slow lane.** Treat it as impassable unless a scenario says otherwise (bridges,
   fords, amphibious units). The 4 MP figure exists so a hover or amphibious unit has a price, not so a 'Mech can wade.
+- **Gravity is a scenario setting, not a tile.** Chel fights at just under a sixth of a g, and ch. 48 shows what that
+  does to the ground game: a Tyro that pushes off to *run* instead rises **ten metres** and hangs there, comes down
+  slowly enough to be shot at, and tumbles "like a skipping stone" when a near miss throws it. Three modifiers follow
+  from a low-gravity surface rather than a new tile: a jump carries a unit up instead of forward, a fall takes long
+  enough for everyone to shoot at it, and **missile range increases while direct-fire range does not** — Cassie opens
+  the ch. 48 match at thirty-six kilometres for exactly that reason. Ch. 48 also fixes the limit of the fix: a Tyro has
+  no thrusters and no chaff, so once it is off the ground it cannot steer or decoy.
+- **Ch. 55 supplies the ambush ground the nine types cannot build.** A road cut through rising foothills: sheared rock
+  faces "perhaps ten meters" high on both sides with wooded tops, and a road "only twenty four meters across". The
+  heights give infantry cover and a firing line; the cut is a killing zone with a hard ceiling that stops flyers
+  scattering. That is what a **defile** tile would be for, and it is recorded here as the argument for adding one in a
+  later set rather than as a tenth type slipped into this one.
 
 ## 3. The space set
 
@@ -55,6 +67,10 @@ Two notes for the artists and the tile builder:
 | Nebula | +2 | 1 | Yes | Blocks sensors beyond Short; no lock, no long-range fire without a scout |
 | Planetary ring | +1 | 2 | Yes | Cover from above and below, none along the ring |
 | Gravity well | +0 | 2 | No | Thrust spent holding orbit; a failed Piloting check drops a unit a band |
+
+Ch. 53 supplies a real example the table should be able to build: the *Vitellius* fights a Na'xir fleet "on the
+outskirts of the Tau Ceti system, in the star's extensive debris disk" — a debris field at fleet scale, with the
+cover and the sensor noise the row already describes (`12-` §5).
 
 Space needs one more decision before tiles are drawn: whether a fleet action is played on a **plane** (a hex mat,
 ring and gravity well as terrain) or in **three dimensions** (dorsal and ventral arcs imply a volume). The record
@@ -88,6 +104,13 @@ Consequences for the plan:
   as an optional overlay pack, not the base set.
 - **Dusk and night are tile states, not new art.** Dusk raises the defender's cover by one; night costs a band of
   visibility without sensors or illumination.
+
+**Ch. 55 is the worked example of M-class light.** Ha'veth — LHS 1140 to the Imperium until the LeShaii joined —
+orbits a red dwarf, and Arc's map of it reads as "distinctly unnatural": "every leaf, every bit of flora evolved to
+drink in sunlight, was pitch black", blue and green "practically non-existent", and the sea fades "from a dark brown in
+the deeps to a sort of light orange just offshore". That is the palette rule for a red-dwarf tile — black
+vegetation, warm water, no green at all unless a scenario says otherwise — and it is why the renderer keys off the
+star class rather than a fixed daylight white.
 
 The sun's colour is also a cheap way to make two maps of the same terrain feel like different worlds, which is the
 point of a setting with ten thousand fleets.
