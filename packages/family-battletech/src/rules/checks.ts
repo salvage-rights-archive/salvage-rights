@@ -47,6 +47,8 @@ export interface Finding {
   message: string;
   where?: { location?: LocationCode; mountId?: string; field?: string };
   cite?: { book: string; page: number };
+  /** Which rule of its check the finding rests on, where an edition's book has the rules on different pages (`EditionRules.checkPages`). Read by `runChecks` and not passed on. */
+  rule?: string;
 }
 export interface CheckInput {
   record: MechRecord;
@@ -137,7 +139,7 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
     out.push(
       finding("weight", "error", `${/^[AEIOU]/i.test(type.label) ? "An" : "A"} ${type.label} weighs ${limits.min} to ${limits.max} tons in steps of ${limits.step}${more}; ${num(record.tons)} is not allowed.`, {
         where,
-        cite: rules ? constructionCite(rules) : record.tons > limits.max && type.superheavy === true ? SUPERHEAVY.cite : limits.cite,
+        cite: rules ? { book: rules.book, page: rules.checkPages["weight"] ?? rules.constructionPage } : record.tons > limits.max && type.superheavy === true ? SUPERHEAVY.cite : limits.cite,
       }),
     );
   }
@@ -213,6 +215,7 @@ function slotsCheck({ record, layout }: CheckInput): Finding[] {
       finding("slots", "error", `${type} takes ${p.needed} critical slots; the record places ${p.present}.`, {
         where: { field: structure ? "chassis.structure" : "chassis.armorType" },
         cite: structure ? STRUCTURE_TYPES.cite : ARMOR.cite,
+        rule: structure ? "slots-structure" : "slots-armor",
       }),
     );
   }
@@ -462,7 +465,7 @@ function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
     const rule = hostRule(row);
     const where = { location: mount.location ?? undefined, mountId: mount.id };
     if (mount.rear && !mountCanFireRear(mount)) {
-      out.push(finding("placement", "error", `${mount.name} is set to fire to the rear, but an arm weapon takes the firing arc of its arm; only torso, leg and head mounts may fire rearward.`, { where, cite: tm(57) }));
+      out.push(finding("placement", "error", `${mount.name} is set to fire to the rear, but an arm weapon takes the firing arc of its arm; only torso, leg and head mounts may fire rearward.`, { where, cite: tm(57), rule: "placement-rear" }));
     }
     if (mount.linkedTo !== undefined) {
       const host = record.mounts.find((m) => m.id === mount.linkedTo);
@@ -1715,7 +1718,20 @@ export function runChecks(record: MechRecord, catalog: Catalog): Finding[] {
       out.push(finding(check.id, "note", `The ${check.id} check could not be completed for this record.`));
     }
   }
+  const cited = out.map((f) => bookCite(f, rulesetOf(record.editionId).rules));
   // Unlimited: the check still says everything, but nothing it finds blocks the sheet.
-  if (record.rulesLevel === "unlimited") return out.map((f) => (f.level === "error" ? { ...f, level: "warning" as const } : f));
-  return out;
+  if (record.rulesLevel === "unlimited") return cited.map((f) => (f.level === "error" ? { ...f, level: "warning" as const } : f));
+  return cited;
+}
+
+/** A finding as `runChecks` hands it on: without its `rule` key, and, under an edition with a book of its own, cited to that book. A cite that names another book is replaced
+ * by the book's page for the rule where `checkPages` has one, and left off where it has none (the book has the rule on no page: no cite beats a wrong one). A cite that
+ * already names the book stays. */
+function bookCite(finding: Finding, edition: EditionRules | undefined): Finding {
+  const { rule, cite, ...bare } = finding;
+  if (cite === undefined) return bare;
+  if (!edition || cite.book === edition.book) return { ...bare, cite };
+  const key = rule ?? finding.check;
+  const page = Object.hasOwn(edition.checkPages, key) ? edition.checkPages[key] : undefined;
+  return page === undefined ? bare : { ...bare, cite: { book: edition.book, page } };
 }

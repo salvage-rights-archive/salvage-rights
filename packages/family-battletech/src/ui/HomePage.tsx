@@ -215,12 +215,14 @@ export default function HomePage() {
   const reload = (s: FamilyStorage) => attempt(STORAGE_READ_FAILED, async () => void setEntries(classicOnly(await s.list())));
 
   const current = ALL_EDITIONS.find((e) => e.id === edition);
-  const bookLine = (["play", "construction"] as const)
-    .flatMap((role) => {
-      const book = current?.books.find((b) => b.role === role);
-      return book ? [`${role === "play" ? "Play" : "Construction"}: ${bookName(book.title)}, ${book.printing}${book.errata ? `, errata ${book.errata}` : ""}.`] : [];
-    })
-    .join(" ");
+  // One book that serves both roles (Master Rules, Revised) is named once, as the book for play and construction.
+  const bookText = (book: { title: string; printing: string; errata?: string }) => `${bookName(book.title)}, ${book.printing}${book.errata ? `, errata ${book.errata}` : ""}.`;
+  const playBook = current?.books.find((b) => b.role === "play");
+  const buildBook = current?.books.find((b) => b.role === "construction");
+  const bookLine =
+    playBook && buildBook && bookText(playBook) === bookText(buildBook)
+      ? `Play and construction: ${bookText(playBook)}`
+      : [playBook && `Play: ${bookText(playBook)}`, buildBook && `Construction: ${bookText(buildBook)}`].filter(Boolean).join(" ");
 
   const chooseEdition = async (id: string) => {
     chosenEdition.current = id;

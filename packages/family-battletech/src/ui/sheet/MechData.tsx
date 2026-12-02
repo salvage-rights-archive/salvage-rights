@@ -112,6 +112,8 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
       <tspan {...squeeze(value, size, max)}>{value}</tspan>
     </text>
   );
+  // An edition that marks no rules level has no line for it, and what is below moves up into its place.
+  const up = facts.level === undefined && !facts.frankenmech ? 26 : 0;
   const ammo = facts.ammo ? wrap(`Ammo: ${facts.ammo}`, 22, 590) : [];
   const ammoTop = y + rect.h - 84 - ammo.length * 26;
   return (
@@ -138,14 +140,14 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
           FrankenMech: donor parts
         </text>
       )}
-      <line x1={x + 12} x2={x + rect.w - 12} y1={y + 292} y2={y + 292} stroke={INK} strokeWidth={2} />
-      <text x={x + 24} y={y + 322} fontSize={26} fontWeight={700} fill={INK}>
+      <line x1={x + 12} x2={x + rect.w - 12} y1={y + 292 - up} y2={y + 292 - up} stroke={INK} strokeWidth={2} />
+      <text x={x + 24} y={y + 322 - up} fontSize={26} fontWeight={700} fill={INK}>
         Weapons &amp; Equipment Inventory
       </text>
-      <text x={x + rect.w - 24} y={y + 322} fontSize={MIN_SIZE} textAnchor="end" fill={INK}>
+      <text x={x + rect.w - 24} y={y + 322 - up} fontSize={MIN_SIZE} textAnchor="end" fill={INK}>
         (hexes)
       </text>
-      <Inventory x={x} top={y + 372} bottom={ammoTop - 22} lines={facts.inventory} />
+      <Inventory x={x} top={y + 372 - up} bottom={ammoTop - 22} lines={facts.inventory} />
       {ammo.map((line, index) => (
         <text key={index} x={x + 24} y={ammoTop + index * 26} fontSize={22} fill={INK}>
           {line}

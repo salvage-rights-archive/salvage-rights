@@ -96,6 +96,19 @@ describe("the sheet drawn under the edition", () => {
     cleanup();
     expect(lines(under("total-warfare", ["ac-10-is"], { year: 3070 }))).toContain("Rules level: Standard");
   });
+  it("closes the gap where the rules level line would be: the rule and the inventory move up 26 units, and a current-edition sheet is as it was", () => {
+    const below = (r: MechRecord) => {
+      const { container } = render(<RecordSheet record={r} catalog={catalog} />);
+      const y = (start: string) => Number([...container.querySelectorAll("svg.bt-sheet text")].find((t) => t.textContent.replace(/\s+/g, " ").trim().startsWith(start))?.getAttribute("y"));
+      const edition = y("Rules edition:");
+      const rule = [...container.querySelectorAll("svg.bt-sheet line")].map((l) => Number(l.getAttribute("y1"))).find((v) => v > edition && v < edition + 60);
+      const result = { rule: (rule ?? NaN) - edition, heading: y("Weapons & Equipment Inventory") - edition };
+      cleanup();
+      return result;
+    };
+    expect(below(record)).toEqual({ rule: 12, heading: 42 });
+    expect(below(under("total-warfare", ["ac-10-is"], { year: 3070 }))).toEqual({ rule: 38, heading: 68 });
+  });
   it("prints the mapsheets in the inventory where the range bands are, and the autocannon round's shots in the ammunition", () => {
     const { container } = render(<RecordSheet record={record} catalog={catalog} />);
     const rows = [...container.querySelectorAll("svg.bt-sheet [data-line]")].map((g) => [...g.querySelectorAll("text")].map((t) => t.textContent));

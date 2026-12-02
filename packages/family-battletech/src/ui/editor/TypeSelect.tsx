@@ -9,11 +9,12 @@
 import { MECH_TYPES } from "../../data/chassis";
 import type { MechType } from "../../data/chassis";
 import { bookName } from "../../data/editions";
+import { rulesetOf } from "../../data/rulesets";
 import { typeChoices } from "../../rules/availability";
 import { mechTypeOf } from "../../rules/mech";
 import type { MechRecord } from "../../rules/mech";
 
-type Subject = Pick<MechRecord, "techBase" | "year" | "era" | "rulesLevel" | "unitType">;
+type Subject = Pick<MechRecord, "techBase" | "year" | "era" | "rulesLevel" | "unitType"> & { editionId?: string };
 
 export interface AeroTypeChoices {
   /** The units of one family on offer: an id, its label and a line saying what it is and where its rules are. */
@@ -46,6 +47,10 @@ export default function TypeSelect({
   const choices = typeChoices(record);
   const current = mechTypeOf(record);
   const noteId = `${id}-note`;
+  // An older edition cites its own book for where a type's rules start; the current ones cite the page the type row names.
+  const edition = rulesetOf(record.editionId).rules;
+  const typePage = edition?.typePages[current.id];
+  const cite = edition && typePage !== undefined ? { book: edition.book, page: typePage } : current.cite;
   const waiting = choices.flatMap((choice) => (choice.disabled === undefined ? [] : [`${MECH_TYPES.find((t) => t.id === choice.id)?.label ?? choice.id} is not offered yet: ${choice.disabled}`]));
   const picked = families.flatMap((family) => {
     const option = family.choices.chosen === undefined ? undefined : family.choices.options.find((each) => each.id === family.choices.chosen);
@@ -85,7 +90,7 @@ export default function TypeSelect({
         )}
       </select>
       <span id={noteId} className="bt-hint bt-level__note">
-        {picked ? picked.option.note : `${current.description} ${bookName(current.cite.book)}, p. ${String(current.cite.page)}.`}
+        {picked ? picked.option.note : `${current.description} ${bookName(cite.book)}, p. ${String(cite.page)}.`}
         {!picked && waiting.length > 0 && ` ${waiting.join(" ")}`}
       </span>
     </div>

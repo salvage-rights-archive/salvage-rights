@@ -8,7 +8,7 @@ import type { Catalog, EquipmentRow, GroupKey } from "../../rules/catalog";
 import { DEFAULT_LEVEL, equipmentLevel, levelRow } from "../../rules/levels";
 import type { MechRecord, Mount } from "../../rules/mech";
 import { datesText } from "../../rules/time";
-import { asksLevels, rulesetOf } from "../../data/rulesets";
+import { asksLevels, rulesetOf, showEverythingOffered } from "../../data/rulesets";
 import { dialogKeyDown } from "./dialog";
 import { gothicNotes } from "./gothicNotes";
 
@@ -42,6 +42,7 @@ export default function Picker({
   const ruleset = rulesetOf(record.editionId);
   const gothic = ruleset.game === "gothic";
   const [query, setQuery] = useState("");
+  const showEverything = showEverythingOffered(ruleset);
   const [everything, setEverything] = useState(false);
   const [toggled, setToggled] = useState<Record<string, boolean>>({});
   const dialog = useRef<HTMLDivElement>(null);
@@ -64,7 +65,7 @@ export default function Picker({
       const row = catalog.rowFor(base.id, record.editionId) ?? base;
       if (podOnly && !podMountable(row)) continue;
       if (!named(row)) continue;
-      const isAvailable = equipmentAvailable(row, record, catalog, everything);
+      const isAvailable = equipmentAvailable(row, record, catalog, everything && showEverythingOffered(ruleset));
       if (!isAvailable && row.id !== current) continue;
       availability.set(row.id, isAvailable);
       const key = groupOf(row);
@@ -74,7 +75,7 @@ export default function Picker({
     }
     for (const group of byGroup.values()) group.rows.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }) || a.techBase.localeCompare(b.techBase));
     return { groups: [...byGroup.values()].sort((a, b) => groupRank(a.id) - groupRank(b.id)), availability };
-  }, [catalog, record, everything, query, current, podOnly]);
+  }, [catalog, record, ruleset, everything, query, current, podOnly]);
 
   const total = groups.reduce((sum, group) => sum + group.rows.length, 0);
   const isOpen = (group: Group, index: number) => toggled[group.id] ?? (query.trim() !== "" || index < OPEN_AT_FIRST);
@@ -114,8 +115,8 @@ export default function Picker({
             }}
           />
         </div>
-        {/* Gothic has no tech bases or dates to lift, so there is nothing for "Show everything" to show (its list opens at Unlimited). */}
-        {!gothic && (
+        {/* Gothic has no tech bases or dates to lift (its list opens at Unlimited), and Master Rules, Revised keeps each base to its own equipment: nothing for "Show everything" to show. */}
+        {showEverything && (
           <div className="bt-field">
             <label>
               <input
@@ -128,9 +129,7 @@ export default function Picker({
               Show everything
             </label>
             <span className="bt-hint">
-              {!asksLevels(ruleset)
-                ? everything ? "Showing every item the book lists, whatever its tech base." : "Showing what this unit's tech base allows."
-                : everything ? "Showing every item, whatever its tech base or era. Items above the unit's rules level stay hidden." : "Showing what this unit's rules level, tech base and era or year allow."}
+              {everything ? "Showing every item, whatever its tech base or era. Items above the unit's rules level stay hidden." : "Showing what this unit's rules level, tech base and era or year allow."}
             </span>
           </div>
         )}

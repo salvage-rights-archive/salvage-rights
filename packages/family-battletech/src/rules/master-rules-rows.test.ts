@@ -89,8 +89,11 @@ describe("the items only the book prints", () => {
           expect(catalog.offered(editionId, { techBase: row.techBase, year: null, level }).map((r: EquipmentRow) => r.id)).not.toContain(id);
         }
       }
-      expect([id, equipmentAvailable(row, under(EDITION, row.techBase), catalog)]).toEqual([id, true]);
-      expect(catalog.offered(EDITION, { techBase: row.techBase, year: null }).map((r: EquipmentRow) => r.id)).toContain(id);
+      // The Long Tom (and its ammunition) is for vehicles: no 'Mech can hold 30 slots, so the 'Mech picker does not list it.
+      const vehiclesOnly = /long-tom/.test(id);
+      expect([id, equipmentAvailable(row, under(EDITION, row.techBase), catalog)]).toEqual([id, !vehiclesOnly]);
+      expect([id, catalog.offered(EDITION, { techBase: row.techBase, year: null }).map((r: EquipmentRow) => r.id).includes(id)]).toEqual([id, !vehiclesOnly]);
+      if (vehiclesOnly) expect([id, row.units, catalog.offered(EDITION, { techBase: row.techBase, year: null, unit: "vehicle" }).map((r: EquipmentRow) => r.id).includes(id)]).toEqual([id, ["vehicle"], true]);
       const other = row.techBase === "clan" ? "inner-sphere" : "clan";
       expect([id, equipmentAvailable(row, under(EDITION, other), catalog)]).toEqual([id, false]);
     }
@@ -103,6 +106,12 @@ describe("the items only the book prints", () => {
     expect(found[0]?.message).toContain("Master Rules, Revised");
     expect(found[0]?.where).toEqual({ mountId: "t" });
     expect(errors({ ...record, editionId: EDITION })).toEqual([]);
+  });
+  it("are an error on a 'Mech under the edition, citing the page that prints the row", () => {
+    const record = under(EDITION, "inner-sphere", { mounts: [mount("t", "long-tom-artillery-is", "RT", null)] });
+    const found = runChecks(record, catalog).filter((f) => f.check === "unit-type" && f.level === "error");
+    expect(found.map((f) => f.message)).toEqual(["t is not equipment a BattleMech may mount."]);
+    expect(found[0]?.cite).toEqual({ book: BOOK, page: 122 });
   });
   it("never match a name from an import under a current edition", () => {
     expect(catalog.match("Long Tom Artillery", "inner-sphere")).toBeUndefined();

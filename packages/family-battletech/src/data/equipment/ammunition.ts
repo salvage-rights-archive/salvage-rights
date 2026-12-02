@@ -667,8 +667,8 @@ export const AMMUNITION: EquipmentGroup[] = [
   {
     defaults: { kind: "ammunition", cite: { book: "BattleTech Master Rules, Revised Edition", page: 133 }, checked: "page", onlyEditions: ["master-rules-revised"], tons: 1, slots: 1, yearsInferred: true },
     items: [
-      { id: "ammo-long-tom-artillery-is", name: "Long Tom Artillery Ammo", techBase: "inner-sphere", shotsPerTon: 5, availability: [{ from: 1950 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 122 } },
-      { id: "ammo-long-tom-artillery-clan", name: "Long Tom Artillery Ammo", techBase: "clan", shotsPerTon: 5, availability: [{ from: 1950 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 123 } },
+      { id: "ammo-long-tom-artillery-is", name: "Long Tom Artillery Ammo", units: ["vehicle"], techBase: "inner-sphere", shotsPerTon: 5, availability: [{ from: 1950 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 122 } },
+      { id: "ammo-long-tom-artillery-clan", name: "Long Tom Artillery Ammo", units: ["vehicle"], techBase: "clan", shotsPerTon: 5, availability: [{ from: 1950 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 123 } },
       { id: "ammo-incendiary-ac-is", name: "Incendiary Autocannon Ammo", techBase: "inner-sphere", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3055 }] },
       { id: "ammo-incendiary-ac-clan", name: "Incendiary Autocannon Ammo", techBase: "clan", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3105 }] },
       { id: "ammo-precision-clan", name: "Precision Autocannon Ammo", techBase: "clan", editions: { "master-rules-revised": { feeds: ["ac"], shotsFactor: 0.5 } }, availability: [{ from: 3105 }] },

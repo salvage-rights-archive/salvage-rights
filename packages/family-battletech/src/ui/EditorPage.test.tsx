@@ -535,6 +535,26 @@ describe("The 'Mech editor under Master Rules, Revised", () => {
     expect(screen.queryByText("Patchwork armor")).toBeNull();
   });
 
+  it("cites the book under Type: construction p. 115 for a BattleMech and p. 129 for an OmniMech", async () => {
+    const card = await openUnder(under());
+    const type = within(card).getByLabelText("Type");
+    const note = () => document.getElementById(type.getAttribute("aria-describedby") ?? "")?.textContent ?? "";
+    expect(note()).toMatch(/BattleTech Master Rules, Revised Edition \(FanPro\), p\. 115\.$/);
+    cleanup();
+    const omni = await openUnder(under({ id: "mr-2", unitType: "omnimech" }));
+    const omniType = within(omni).getByLabelText("Type");
+    expect(document.getElementById(omniType.getAttribute("aria-describedby") ?? "")?.textContent).toMatch(/BattleTech Master Rules, Revised Edition \(FanPro\), p\. 129\.$/);
+  });
+
+  it("shows no tournament check, which asks Standard rules and a year the book never names, and keeps it under Total Warfare", async () => {
+    await openUnder(under());
+    expect(screen.queryByRole("heading", { name: "Tournament check" })).toBeNull();
+    expect(screen.queryByText(/no year or era/)).toBeNull();
+    cleanup();
+    await openUnder(bipedRecord({ id: "tw-3", editionId: "total-warfare", year: 3070, rulesLevel: "standard" }));
+    expect(await screen.findByRole("heading", { name: "Tournament check" })).toBeTruthy();
+  });
+
   it("hides the FrankenMech and patchwork options even for a unit that came with a higher level", async () => {
     const card = await openUnder(under({ rulesLevel: "experimental", year: 3100 }));
     expect(within(card).queryByLabelText("Rules level")).toBeNull();
@@ -551,10 +571,13 @@ describe("The 'Mech editor under Master Rules, Revised", () => {
     const status = within(dialog).getByRole("status").textContent ?? "";
     expect(status).toMatch(/^\d+ items? in \d+ groups?$/);
     expect(dialog.textContent).not.toMatch(/ level\b/);
+    // "Show everything" would only lift the tech base here, and the book keeps each base to its own equipment: there is nothing for it to show, so it is not offered.
+    expect(within(dialog).queryByLabelText("Show everything")).toBeNull();
     cleanup();
     await openUnder(bipedRecord({ id: "tw-2", editionId: "total-warfare", year: 3070, rulesLevel: "standard" }));
     await user.click(await screen.findByRole("button", { name: "Add equipment" }));
     expect(within(await screen.findByRole("dialog")).getByRole("status").textContent).toMatch(/at Standard level or below$/);
+    expect(within(screen.getByRole("dialog")).getByLabelText("Show everything")).toBeTruthy();
   });
 
   it("keeps a unit saved under Total Warfare showing and editing as it was, whatever edition the home page has picked", async () => {
