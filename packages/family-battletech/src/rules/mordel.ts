@@ -8,6 +8,7 @@ import type { MechType } from "../data/chassis";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { setYear } from "./availability";
 import { explosiveLocations } from "./case";
+import { stemOf } from "./walk";
 import type { Item } from "./walk";
 import { levelAtLeast, lowestLevelFor } from "./levels";
 import type { MtfActuators } from "./mtf";
@@ -476,6 +477,9 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     const stack = sect(entry["stacks"], `${name} stacks`);
     const steps = num(stack?.["count"], `${name} stack count`);
     if (row?.amount && steps !== undefined && steps > 0) mount.amount = steps * row.amount.step;
+    // A Mechanical Jump Booster's size is the Jumping MP it gives, which Mordel keeps with the movement figures.
+    const boosterMP = num(sect(unit["movement"], "movement")?.["mechanical_jump_booster"], "mechanical jump booster movement");
+    if (row?.amount && stemOf(row.id) === "mechanical-jump-booster" && boosterMP !== undefined && boosterMP > 0) mount.amount = boosterMP;
     if (str(entry["facing"], `${name} facing`)?.toLowerCase() === "rear") mount.rear = true;
     if (!row && theirSlots !== undefined && theirSlots >= 0) mount.slots = theirSlots;
     else if (!row && slotless) mount.slots = 0;
