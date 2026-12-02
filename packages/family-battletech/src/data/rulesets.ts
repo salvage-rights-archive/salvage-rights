@@ -8,6 +8,7 @@ import { MECH_TYPES, RULES_LEVELS } from "./chassis";
 import type { MechType, RulesLevel } from "./chassis";
 import { ALL_EDITIONS, ERAS, SUB_ERAS } from "./editions";
 import type { EraRow } from "./editions";
+import { MASTER_RULES_REVISED_LIST } from "./equipment/master-rules";
 
 export type GameId = "classic" | "gothic";
 export type TechBaseChoice = "inner-sphere" | "clan" | "mixed";
@@ -34,6 +35,8 @@ export interface Ruleset {
   dated: boolean;
   /** Whether C-bill cost is shown. */
   cost: boolean;
+  /** An edition that offers only what its book lists: the catalog ids it lists. Absent: no list, every row of the game is offered. */
+  equipment?: ReadonlySet<string>;
   /** The page that lists the game's equipment, cited once for membership. */
   listCite?: { book: string; page: number };
   /** From this level up the game's lists are lifted: every catalog row, part and body type, every tech base and 'Mech type, each still
@@ -98,6 +101,7 @@ export const MASTER_RULES_REVISED: Ruleset = {
   techBases: ["inner-sphere", "clan"],
   unitTypes: ["mech", "omnimech"],
   dated: false,
+  equipment: new Set(MASTER_RULES_REVISED_LIST.map(([id]) => id)),
 };
 
 export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOTHIC };
@@ -131,6 +135,9 @@ export const listsOpen = (ruleset: Ruleset, level: RulesLevel | undefined): bool
 
 /** Whether a row tagged with `games` (absent: Classic only) is on the game's list. */
 export const listed = (games: readonly GameId[] | undefined, ruleset: Ruleset): boolean => (games ?? DEFAULT_GAMES).includes(ruleset.game);
+
+/** Whether the ruleset's edition lists the catalog row: always, unless the edition keeps a list of its own. */
+export const rowListed = (id: string, ruleset: Ruleset): boolean => ruleset.equipment === undefined || ruleset.equipment.has(id);
 
 /** Whether a row may be offered in the game to a unit at `level`: it is on the game's list, or the lists are open at that level. */
 export const inGame = (games: readonly GameId[] | undefined, ruleset: Ruleset, level: RulesLevel | undefined): boolean => listed(games, ruleset) || listsOpen(ruleset, level);
