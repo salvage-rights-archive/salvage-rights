@@ -9,8 +9,10 @@ import type { PartKind } from "./availability";
 import { bipedRecord } from "./fixtures";
 import { patchworkOffered } from "./levels";
 import { armorChoices, cockpitChoices, configChoices, jumpChoices, tonnageChoices, wingOffered } from "./protomech/options";
+import { offeredEquipment } from "./protomech/offered";
 import { newProtoRecord } from "./protomech/record";
-import { loadCatalog } from "./catalog";
+import type { ProtoRecord } from "./protomech/record";
+import { createCatalog, loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 
 const EDITION = "master-rules-revised";
@@ -24,7 +26,8 @@ describe("the Master Rules, Revised equipment list", () => {
     const ids = MASTER_RULES_REVISED_LIST.map(([id]) => id);
     expect(ids.filter((id) => !catalog.byId(id))).toEqual([]);
     expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([]);
-    expect(MASTER_RULES_REVISED_LIST.filter(([, page]) => page < 1 || page > 162)).toEqual([]);
+    // Printed pages: the Special Case Rules' Arrow IV rounds (76, 77), the construction text and equipment chapters (115 to 148).
+    expect(MASTER_RULES_REVISED_LIST.filter(([, page]) => page !== 76 && page !== 77 && (page < 115 || page > 148))).toEqual([]);
   });
   it("lists what the book prints and nothing later, and a current edition lists everything", () => {
     expect(rowListed("medium-laser-is", MASTER_RULES_REVISED)).toBe(true);
@@ -98,6 +101,12 @@ describe("options the Master Rules, Revised book does not have", () => {
     const ids = (choices: { id: string }[]) => choices.map((c) => c.id);
     const old = proto(EDITION);
     expect([ids(cockpitChoices(old)), ids(armorChoices(old)), ids(jumpChoices(old)), ids(configChoices(old))]).toEqual([["standard"], ["standard"], ["standard"], ["biped"]]);
+    // Equipment goes by the book's list alone: no rules level hides what it lists, and the Clan unit is not lent Star League Inner Sphere items.
+    const offered = (record: ProtoRecord, cat: Catalog) => offeredEquipment(record, cat).map((r) => r.id);
+    expect(offered({ ...old, rulesLevel: "introductory" }, catalog)).toContain("gauss-rifle-clan");
+    expect(offered({ ...proto("total-warfare"), rulesLevel: "introductory" }, catalog)).not.toContain("gauss-rifle-clan");
+    const lent = createCatalog(catalog.all().map((r) => (r.id === "medium-laser-is" ? { ...r, units: [...(r.units ?? ["mech", "industrialmech"]), "protomech" as const] } : r)));
+    expect([offered(old, lent), offered(proto("total-warfare"), lent)].map((ids) => ids.includes("medium-laser-is"))).toEqual([false, true]);
     expect(wingOffered(old)).toBe(false);
     expect(Math.max(...tonnageChoices(old))).toBe(9);
     const now = proto("total-warfare");

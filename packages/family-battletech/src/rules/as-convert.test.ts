@@ -236,6 +236,15 @@ describe("weapon damage by range (ASC pp. 99-110, errata v1.6)", () => {
     expect(sums(mech(60, 4, [...lrm20, item("ammo-smoke-lrm-is")]))).toBeNull();
   });
 
+  it("a Clan special munition feeds the Clan launcher as the Inner Sphere one does, so a ton of Swarm beside one ton of LRM 15 ammunition leaves the ammunition rule undecided", () => {
+    // 8 shots of LRM 15 ammunition are under the 10 the rule asks; a ton of Swarm could add 8 more, so how it is shared decides, and the book does not say.
+    const clan = (...bins: string[]) => mech(60, 4, [item("lrm-15-clan"), ...bins.map((id) => item(id))], {}, { techBase: "clan" });
+    const standard = damage(clan("ammo-lrm-15-clan"));
+    expect([standard.value === null, standard.working.some((w) => w.detail.includes("too few shots"))]).toEqual([false, true]);
+    const swarm = damage(clan("ammo-lrm-15-clan", "ammo-swarm-clan"));
+    expect([swarm.value, swarm.findings.map((f) => f.code)]).toEqual([null, ["special-ammunition"]]);
+  });
+
   it("a weapon the book or our catalog cannot place is a finding and no value; artillery and melee items are left to their abilities", () => {
     const stuck = damage(mech(60, 4, [item("medium-laser-is"), item("centurion-weapon-system-is")]));
     expect(stuck.value).toBeNull();
