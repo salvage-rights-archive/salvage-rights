@@ -305,7 +305,7 @@ at zero is spent. The separate low-gravity wall mines in chapter 84 are a story 
 
 - **The Medisynth still has no chassis.** The Pronghorn IMV and the Saker VTOL now have vehicle and aircraft records;
   the medical vehicle is the obvious next one.
-- **No ship classes beyond carrier, destroyer, courier and shuttle.** The pirate raider is a converted-destroyer
+- **Ship classes, now partly filled.** Carrier (200,000 t), destroyer, **cruiser** and **frigate** (ch. 18 names them in one order; ch. 135 gives a decommissioned frigate at eight thousand tons and a cruiser at over eleven thousand), plus courier and shuttle. Still no battleship, battlecruiser or dedicated assault hull named in service.
   profile, not a hull class.
 - **No cost for cybernetics.** Genemods and intoxicants now carry provisional effects (`src/data/kit.ts`); the
   implants in `data/rpg.ts` still have no price.
@@ -321,15 +321,17 @@ at zero is spent. The separate low-gravity wall mines in chapter 84 are a story 
    flavour the story invented once? May we use them in the catalogue?
 2. Does a plasma blade run off the mech's batteries, as modelled, or off its own cell?
 3. Spike now has a provisional effect line. What should it actually do, and is it legal anywhere?
-4. Are flechette rifles standard for all marines, or only the Guard?
-5. Which ship classes does the fleet actually field, beyond carrier and destroyer?
-6. Do mortars and towed artillery exist in the setting, or is all artillery mech-mounted and ship-called?
-7. Do the Singularity's security divisions fight as infantry, or only as remote-mech control teams?
+4. Do the Singularity's security divisions fight as infantry, or only as remote-mech control teams?
+5. Do **mortars** exist in the setting at all? Artillery does (chs 37, 135), and no mortar is named anywhere in the capture.
+6. **Is a dose of raw deathroot flower an intoxicant in the same sense as spike** (ch. 71), and what does stopping look like? Pika asks and Arc cannot answer.
+7. **Which doctor does Libby mean** when he says he knows "one doctor who needs to keep her trap shut about those flowers next year" (ch. 72)?
+8. **Does the 30mm rotary rifle replace the statted 3 km range** with the four kilometres ch. 73 gives it, or are they different models?
 
-8. **Is a dose of raw deathroot flower an intoxicant in the same sense as spike** (ch. 71), and what does stopping look like? Pika asks and Arc cannot answer.
-9. **Which doctor does Libby mean** when he says he knows "one doctor who needs to keep her trap shut about those flowers next year" (ch. 72)?
-10. **Does the 30mm rotary rifle replace the statted 3 km range** with the four kilometres ch. 73 gives it, or are they different models?
+**Settled from the capture since this list was written.**
 
+- **Flechette rifles are not Guard-only.** Ch. 135 puts them in ordinary marine hands: a gate guard of "four marines, all armed with flechette rifles", and a marine honour line in exosuits carrying them.
+- **The fleet's combat classes are named.** Ch. 18 orders "Two cruisers, three destroyers, and two frigates"; ch. 135 gives a decommissioned frigate at eight thousand tons and a cruiser at over eleven thousand. No battleship or battlecruiser is named in service.
+- **Artillery exists; mortars do not.** Ch. 37's course includes "concealed artillery perched high above"; ch. 135 has "if we call for an artillery strike, bring the thunder" and a machine dismissed as "a walking artillery platform". No mortar appears anywhere in the capture, so the remaining question is mortars alone.
 ## 11. Chapter index
 
 Personnel: 37, 55, 56, 84, 100–104, 111–113, 121, 124, 127–130, 133, 135, 139. Mech: 28, 31, 36, 55, 61, 73, 76,

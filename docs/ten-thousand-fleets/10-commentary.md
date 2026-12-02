@@ -118,9 +118,10 @@ keeps both spellings rather than guessing.)
 ## 7. Still open for David
 
 1. May reader designs — the Arcturus variant first — enter the catalogue as house variants?
-2. Does the Imperium have orbital communications coverage, or is the jungle gap deliberate?
-3. Armour penetration and armour value, still the oldest open question.
-4. Which science points from Discord he wants reflected in the rules, now that he has named it as the channel.
+2. Armour penetration and armour value, still the oldest open question.
+3. Which science points from Discord he wants reflected in the rules, now that he has named it as the channel.
+
+**Settled from the capture since this list was written.** The Imperium does have orbital communications — ch. 135 moves "a communications satellite into geosynchronous orbit" to support an operation — and the jungle gap is terrain, not absence: the same chapter has "the satellites lost track of them in the jungle". Coverage is tasked per operation rather than assumed.
 
 ## 8. Reddit
 

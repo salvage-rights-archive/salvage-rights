@@ -169,6 +169,7 @@ digital-game features, and the delivery plan keeps release one a workshop and pl
    a layered board.
 4. Should a printed tile name its world, or stay generic so one box serves every world?
 
-5. **Is Chel a moon of Vidako or a planet in the same sky** (ch. 71 puts it overhead as a crescent)? The answer decides whether Chel's fight ground and Vidako's share a map set.
+
+**Settled from the capture since this list was written.** Chel is an **artificial moon** — ch. 49's news broadcast calls it "the artificial moon of Chel", and ch. 60 repeats it when a cadet-crewed ship is routed from Pinnacle Station to Chel before the gate at L2. So Chel is a body in Vidako's sky and not a distant world of its own; who built it, and whether there are others, is not stated.
 
 Until these are answered, the tables in `src/data/terrain.ts` are the authority and the printed tiles stay generic.

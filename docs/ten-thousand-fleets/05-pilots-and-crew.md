@@ -116,7 +116,8 @@ records), experience and advancement, and a skill roll interface.
 ## 6. Open questions for David
 
 1. Do the class lists match his intent? The four names are canon; the class lists are the table's reading of them.
-2. Do psychics exist among all three races, or only some? The current model allows any race to be psychic.
-3. What are the setting's psychic powers, and are they one per game or one per turn?
-4. Which cybernetics exist, and do any of them have a cost beyond the skill bonus (strain, upkeep, social effect)?
-5. Is the RPG integration wanted as a full skill system, or only as named pilots with edges?
+2. What are the setting's psychic powers, and are they one per game or one per turn?
+3. Which cybernetics exist, and do any of them have a cost beyond the skill bonus (strain, upkeep, social effect)?
+4. Is the RPG integration wanted as a full skill system, or only as named pilots with edges?
+
+**Settled from the capture since this list was written.** Among the Imperium's member races, psychics are the **LeShaii's**: ch. 88 has Cassie say "You're the first race of psychers to ever join the imperium", and the same scene notes nobody is sure "how psychers interact with neural lace". Whether an individual human or Torean ever tests as psychic is not shown.
