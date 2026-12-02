@@ -47,6 +47,7 @@ import type { LocationCode, MechRecord, Mount } from "./mech";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorPoints, equipmentItems, heatSinkCapacity, jumpMP as jumpJets, mascOf, movementPenalty, own, roundHalfUp, stemOf, structureTotal, tidy, tsmOf } from "./walk";
 import type { Item } from "./walk";
+import { chosenMunition, dispenserBv } from "./munitions";
 
 export interface PilotSkills {
   gunnery: number;
@@ -598,6 +599,8 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
     if (row.kind === "heat-sink" || row.kind === "jump-jet" || row.kind === "ammunition" || WEAPONS.has(row.id)) continue;
     const physical = own(PHYSICAL_BV.rows, row.id);
     const entry = EQUIPMENT.get(row.id);
+    // A mine dispenser is worth a 10-point minefield of its mine (TO:AUE p. 195): the record names no mine type, so the standard mine it carries unless another is named (p. 175).
+    const mine = entry ? undefined : dispenserBv(chosenMunition(row, undefined, catalog, record.editionId));
     if (physical) {
       const t = record.tons;
       const d = physical.damage;
@@ -607,6 +610,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       const guns = weapons.filter((w) => /machine-gun-(is|clan)$/.test(w.item.row.id) && w.item.mount.location === mount.location);
       equipment += BV_METHOD.machineGunArray * guns.reduce((s, w) => s + w.bv, 0);
     } else if (entry && !entry.options.defensive) equipment += entry.bv * (row.kind === "weapon" && aesArms.has(mount.location) ? aes.weaponFactor : 1);
+    else if (mine !== undefined) equipment += mine;
     else if (!entry && !LAM_BV.fuelSlotIds.includes(row.id) && own(CASE_ROWS, row.id) === undefined) unlisted({ mount, row }, "the books print no Battle Value for it");
   }
 

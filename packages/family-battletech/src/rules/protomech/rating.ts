@@ -6,6 +6,7 @@ import { TARGET_MODIFIER } from "../../data/bv";
 import { PROTO_BV, PROTO_COST, PROTO_LAUNCHER_SIZES, PROTO_MELEE, PROTO_QUAD_MELEE, PROTO_WING } from "../../data/protomech";
 import type { Catalog } from "../catalog";
 import { priceOf, roundUpCents } from "../cost";
+import { chosenMunition, dispenserBv } from "../munitions";
 import { armorPoints, ammoKg, engineKg, engineRating, launcherOf, mountName, plainRun, rowOf, runMP, structurePoints, tubesOf } from "./build";
 import { isGlider, isQuad } from "./config";
 import { armorTypeOf, cockpitCost, cockpitOf, jumpMP, jumpSystemOf, wingKg } from "./options";
@@ -65,6 +66,9 @@ function figuresOf(mount: ProtoMount, catalog: Catalog, record: ProtoRecord): Om
   if (!row) return "an item not in our equipment table";
   if (row.id === PROTO_MELEE.row) return { bv: Math.ceil(record.tons / PROTO_MELEE.tonsPerDamage) * PROTO_MELEE.bvFactor, ammoPerTon: 0, defensive: false, defensiveAmmo: false };
   if (row.id === PROTO_QUAD_MELEE.row) return { bv: Math.ceil(record.tons / PROTO_QUAD_MELEE.tonsPerStep) * PROTO_QUAD_MELEE.damagePerStep * PROTO_QUAD_MELEE.bvFactor, ammoPerTon: 0, defensive: false, defensiveAmmo: false };
+  // A mine dispenser is worth a 10-point minefield of the standard mine it carries unless another is named (TO:AUE pp. 175, 195).
+  const mine = dispenserBv(chosenMunition(row, undefined, catalog, record.editionId));
+  if (mine !== undefined) return { bv: mine, ammoPerTon: 0, defensive: false, defensiveAmmo: false };
   const entry = bvEntryOf(row.id);
   if (!entry) return "an item with no Battle Value in our tables";
   return { bv: entry.options.none === true ? 0 : entry.bv, ammoPerTon: entry.ammoBv ?? 0, defensive: entry.options.defensive === true, defensiveAmmo: entry.options.defensiveAmmo === true };
