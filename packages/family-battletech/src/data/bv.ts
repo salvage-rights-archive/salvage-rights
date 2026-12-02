@@ -336,8 +336,6 @@ export const SPECIAL_MUNITIONS: Sourced & { stems: string[]; why: string } = {
     "ammo-caseless-ac", "ammo-flak-ac", "ammo-tracer-ac", "ammo-air-defense-arrow", "ammo-arrow-iv-cluster", "ammo-cluster-long-tom", "ammo-cluster-sniper",
     "ammo-cluster-thumper", "ammo-flechette-artillery", "ammo-arrow-iv-illumination", "ammo-illumination-artillery", "ammo-arrow-iv-laser-inhibiting",
     "ammo-inferno-iv", "ammo-arrow-iv-smoke", "ammo-smoke-artillery", "ammo-thunder-fascam-artillery", "ammo-thunder-active-iv", "ammo-thunder-vibrabomb-iv",
-    "ammo-flamer-coolant", "ammo-flamer-corrosive", "ammo-flamer-flame-retardant-foam", "ammo-flamer-inferno-fuel", "ammo-flamer-oil-slick",
-    "ammo-flamer-paint-obscurant", "ammo-flamer-water",
   ],
   why: "a special munition: its BV comes from its launcher's ammunition BV (TO:AUE p. 198), the row does not say which launcher, and the book does not say how its modifier is applied",
 };
@@ -374,6 +372,16 @@ export const FACTORED_MUNITIONS: Sourced & { rows: Record<string, { launcher: st
     "ammo-fuel-air-sniper-cannon": { launcher: "^sniper-cannon-(is|clan)$", factor: 1.4 },
     "ammo-fuel-air-long-tom-cannon": { launcher: "^long-tom-cannon-(is|clan)$", factor: 1.4 },
   },
+};
+/** Flamer, fluid gun and sprayer fluids: a bin of one counts as a bin of the standard ammunition of the weapon it serves (the ammunition table gives each "x1", TO:AUE printed
+ * p. 227). Every fluid but Water can explode when its bin takes a critical hit (pp. 173-175), so only Water is left out of the explosive ammunition count. The Alternative
+ * Munitions Table's modifiers for Corrosive and Inferno Fuel (p. 198) are not applied here: that table adds to a unit's base BV when a force is built. */
+export const FLUID_MUNITIONS: Sourced & { stems: string[]; launcher: string; inert: string[] } = {
+  cite: { book: TO, page: 227 },
+  checked: "page",
+  stems: ["ammo-flamer-coolant", "ammo-flamer-corrosive", "ammo-flamer-flame-retardant-foam", "ammo-flamer-inferno-fuel", "ammo-flamer-oil-slick", "ammo-flamer-paint-obscurant", "ammo-flamer-water"],
+  launcher: "^(fluid-gun|vehicle-flamer|heavy-flamer|sprayer)-(is|clan)$",
+  inert: ["ammo-flamer-water"],
 };
 /** Retro-Streak ammunition adds its Ammo BV to the unit's Defensive Battle Value "regardless of the Streak SRM launcher used" (IO:AE printed pp. 187 and 190; the table's double
  * star is "Defensive BV"). The figure is the table's Ammo BV, which the column gives for a ton, so a bin counts its tons; the text says only that the ammunition adds 15. */
