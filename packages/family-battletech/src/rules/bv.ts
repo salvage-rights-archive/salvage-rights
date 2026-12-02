@@ -117,6 +117,9 @@ export interface BvResult {
     targetingComputer?: number;
     /** Battle Value 1 only: the Base Weapon Battle Rating, before the heat adjustment; there `weaponRating` is the Modified Weapon Battle Rating that the Speed Factor multiplies. */
     baseWeaponRating?: number;
+    /** Battle Value 1 only: the heat sink capacity the maximum potential heat is held against, and the heat stealth armor adds to that maximum in the heat adjustment (0 without it). */
+    heatSinkCapacity?: number;
+    stealthHeat?: number;
     /** Battle Value 1 only: the heat adjustment's X and Y and their sum, present when maximum potential heat exceeds the heat sink capacity. */
     heatAdjusted?: { x: number; y: number; rating: number };
   };

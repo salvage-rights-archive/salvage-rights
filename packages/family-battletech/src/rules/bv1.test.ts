@@ -2,12 +2,13 @@
 // Every figure is read from that book's pages (the audit, reader C section 2, read on the page images); nothing is taken from the current
 // (BV2) tables. The first test is the book's own worked example, the Goshawk of p. 159, with every intermediate number it prints.
 import { beforeAll, describe, expect, it } from "vitest";
-import { ARTEMIS, C3, NO_BV_OF_THEIR_OWN, PHYSICAL, SPEED_FACTOR, TAG_ARROW, TARGETING_COMPUTER, bv1AmmoEntry, bv1Entry, launcherOfOneShot } from "../data/bv1";
+import { ARTEMIS, ARTEMIS_AMMO, C3, NO_BV_OF_THEIR_OWN, PHYSICAL, SPEED_FACTOR, TAG_ARROW, TARGETING_COMPUTER, bv1AmmoEntry, bv1Entry, launcherOfOneShot } from "../data/bv1";
 import { MASTER_RULES_REVISED_LIST } from "../data/equipment/master-rules";
 import { battleValue1, skillMultiplier1, speedFactor1 } from "./bv1";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 import { bipedRecord, mount } from "./fixtures";
+import { editRecord, setMyomer } from "./mech";
 import type { MechRecord, Mount } from "./mech";
 
 const EDITION = "master-rules-revised";
@@ -393,6 +394,8 @@ describe("Review focus 5: the items valued as a share of what they link (pp. 157
     const arrow = [at("arrow", "arrow-iv-is", "RT"), at("hom", "ammo-arrow-iv-homing-is", "LT")];
     const without = battleValue1(standard(arrow, {}, { heatSinks: { type: "single", count: 20 } }), catalog);
     const tagged = battleValue1(standard([...arrow, at("tag", "tag-is", "HD")], {}, { heatSinks: { type: "single", count: 20 } }), catalog);
+    expect(without.complete).toBe(true); // the homing ammunition has its figure: the Arrow IV ammunition's (pp. 131-132, 156)
+    expect(without.offensive.ammunition).toBe(11);
     expect(tagged.baseBv - without.baseBv).toBe(200);
     expect(tagged.additions?.map((a) => a.points)).toContain(200);
     expect(without.additions?.map((a) => a.points) ?? []).not.toContain(200);
@@ -480,6 +483,148 @@ describe("movement, defensive equipment and the other priced items", () => {
   });
 });
 
+describe("ammunition that rides on a launcher (pp. 131-132, note B pp. 157-158)", () => {
+  const sinks = { heatSinks: { type: "single", count: 30 } };
+  const caseLt = [at("case", "case-is", "LT")];
+  it("values Artemis-capable ammunition at the per-ton figure of the launcher it feeds: an LRM-10 with Artemis IV is complete at 11 a ton", () => {
+    // Artemis missiles are ordinary missiles for every purpose but price (p. 131); note B keeps only the ammunition out of the x1.2. LRM-10 ammunition is 11 a ton.
+    const bv = battleValue1(standard([at("l", "lrm-10-is", "RT"), at("art", "artemis-iv-is", "RT", { linkedTo: "l" }), at("a", "ammo-artemis-capable-is", "LT"), ...caseLt], {}, sinks), catalog);
+    expect(bv.complete).toBe(true);
+    expect(bv.unvalued).toEqual([]);
+    expect(bv.offensive.ammunition).toBe(11);
+    expect(bv.offensive.weapons[0]?.modifiedBv).toBeCloseTo(108, 6); // the launcher's 90 x 1.2, not its ammunition
+    // The Clan ammunition feeds a Clan launcher at that table's figure: LRM-10 is 14.
+    const clan = innerSphere([at("l", "lrm-10-clan", "RT"), at("a", "ammo-artemis-capable-clan", "LT")], { techBase: "clan" }, { engine: { type: "xl-clan", rating: 250 }, ...sinks });
+    expect(battleValue1(clan, catalog).offensive.ammunition).toBe(14);
+    expect(battleValue1(clan, catalog).complete).toBe(true);
+  });
+  it("counts the same figure for several launchers that share it, and by the tons in the bin", () => {
+    const bv = battleValue1(standard([at("l1", "lrm-10-is", "RT"), at("l2", "lrm-10-is", "RT"), at("a", "ammo-artemis-capable-is", "LT"), at("b", "ammo-artemis-capable-is", "LT"), ...caseLt], {}, sinks), catalog);
+    expect(bv.complete).toBe(true);
+    expect(bv.offensive.ammunition).toBe(22);
+  });
+  it("leaves it unvalued, and says why, when the launchers it could feed have different figures a ton", () => {
+    // An LRM-10 (11 a ton) and an SRM-4 (5 a ton): which one the bin feeds is not on the record.
+    const bv = battleValue1(standard([at("l", "lrm-10-is", "RT"), at("s", "srm-4-is", "RT"), at("a", "ammo-artemis-capable-is", "LT"), ...caseLt], {}, sinks), catalog);
+    expect(bv.complete).toBe(false);
+    expect(bv.unvalued.map((u) => u.name)).toEqual(["a"]);
+    expect(bv.unvalued[0]?.why).toMatch(/different/);
+    expect(bv.offensive.ammunition).toBe(0);
+  });
+  it("leaves it unvalued when no launcher it could feed is on the record", () => {
+    const bv = battleValue1(standard([at("m", "medium-laser-is", "LA"), at("a", "ammo-artemis-capable-is", "LT"), ...caseLt]), catalog);
+    expect(bv.unvalued.map((u) => u.name)).toEqual(["a"]);
+    expect(bv.unvalued[0]?.why).toMatch(/launcher/);
+  });
+  it("values Arrow IV homing ammunition at the Arrow IV ammunition figure, Inner Sphere and Clan", () => {
+    const is = battleValue1(standard([at("w", "arrow-iv-is", "RT"), at("h", "ammo-arrow-iv-homing-is", "LT"), ...caseLt], {}, sinks), catalog);
+    expect(is.complete).toBe(true);
+    expect(is.offensive.ammunition).toBe(11);
+    const clan = innerSphere([at("w", "arrow-iv-clan", "RT"), at("h", "ammo-arrow-iv-homing-clan", "LT")], { techBase: "clan" }, { engine: { type: "xl-clan", rating: 250 }, ...sinks });
+    expect(battleValue1(clan, catalog).complete).toBe(true);
+    expect(battleValue1(clan, catalog).offensive.ammunition).toBe(11);
+  });
+  it("values a Long Tom at the table's 171 with its ammunition at 11 a ton, Inner Sphere and Clan", () => {
+    const is = battleValue1(standard([at("w", "long-tom-artillery-is", "RT"), at("a", "ammo-long-tom-artillery-is", "LT"), ...caseLt], {}, sinks), catalog);
+    expect(is.complete).toBe(true);
+    expect(is.offensive.weapons[0]?.modifiedBv).toBe(171);
+    expect(is.offensive.ammunition).toBe(11);
+    const clan = innerSphere([at("w", "long-tom-artillery-clan", "RT"), at("a", "ammo-long-tom-artillery-clan", "LT")], { techBase: "clan" }, { engine: { type: "xl-clan", rating: 250 }, ...sinks });
+    expect(battleValue1(clan, catalog).complete).toBe(true);
+    expect(battleValue1(clan, catalog).offensive.weapons[0]?.modifiedBv).toBe(171);
+    expect(battleValue1(clan, catalog).offensive.ammunition).toBe(11);
+  });
+});
+
+describe("fix pass: smaller points of BV1", () => {
+  const sinks = { heatSinks: { type: "single", count: 30 } };
+  it("allows Artemis IV on a single-shot launcher (p. 131): the one-shot figure times 1.2", () => {
+    // An LRM-10 (OS) is 18 (p. 156); with Artemis IV, 18 x 1.2 = 21.6.
+    const bv = battleValue1(standard([at("o", "lrm-10-os-is", "RT"), at("art", "artemis-iv-is", "RT", { linkedTo: "o" })], {}, sinks), catalog);
+    expect(bv.offensive.weapons[0]?.modifiedBv).toBeCloseTo(21.6, 6);
+    expect(bv.unvalued).toEqual([]);
+  });
+  it("names an unvalued defensive item by its mount, as every other unvalued item is", () => {
+    const row = catalog.rowFor("guardian-ecm-suite-is", EDITION);
+    if (!row) throw new Error("no ecm row");
+    // A defensive row the tables print no figure for: the Guardian suite under an id with no BV1 entry.
+    const stub: Catalog = { ...catalog, rowFor: (id, edition) => (id === "ecm-suite-is" ? { ...row, id } : catalog.rowFor(id, edition)) };
+    const bv = battleValue1(standard([at("ecm", "ecm-suite-is", "HD")]), stub);
+    expect(bv.unvalued).toEqual([{ mountId: "ecm", name: "ecm", why: expect.stringContaining("BV1") }]);
+  });
+  it("lists a weapon with no printed heat and no BV1 figure once, with both reasons", () => {
+    const bv = battleValue1(standard([at("p", "prototype-small-pulse-laser-is", "LA")]), catalog);
+    expect(bv.unvalued).toHaveLength(1);
+    expect(bv.unvalued[0]).toMatchObject({ mountId: "p", name: "p" });
+    expect(bv.unvalued[0]?.why).toMatch(/BV1 figure/);
+    expect(bv.unvalued[0]?.why).toMatch(/heat/);
+  });
+  it("says triple-strength myomer has no BV of its own once, not once for each of its slots", () => {
+    const record = editRecord(standard([at("ml", "medium-laser-is", "LA")]), (d) => {
+      setMyomer(d, "tsm", catalog);
+    });
+    expect(record.mounts.filter((m) => m.equipmentId === "tsm-is").length).toBeGreaterThan(1);
+    const bv = battleValue1(record, catalog);
+    expect(bv.zeroByRule).toHaveLength(1);
+    expect(bv.zeroByRule[0]?.why).toMatch(/no BV of its own/);
+  });
+  it("says a C3 share is counted when the force has a complete network (note D, p. 157)", () => {
+    const bv = battleValue1(standard([at("f", "medium-laser-is", "LA"), at("c3", "c3-computer-slave-is", "CT")]), catalog);
+    const label = bv.additions?.find((a) => /C3/.test(a.label))?.label ?? "";
+    expect(label).toMatch(/complete network/);
+    expect(label).toMatch(/note D, p\. 157/);
+  });
+  it("works the Goshawk's heat step in the result: 24 from weapons and 6 from jumping, 30 against 22 sinks", () => {
+    const o = battleValue1(goshawk(), catalog).offensive;
+    expect(o.totalWeaponHeat).toBe(24);
+    expect(o.movementHeat).toBe(6);
+    expect(o.heatSinkCapacity).toBe(22);
+    expect(o.stealthHeat).toBe(0);
+    expect(o.heatAdjusted?.x).toBeCloseTo(603.606667, 5);
+    // Stealth armor adds its 10 to the maximum heat of this step.
+    expect(battleValue1(goshawk({ chassis: { ...goshawk().chassis, armorType: "stealth" } }), catalog).offensive.stealthHeat).toBe(10);
+  });
+  it("notes on each weapon line what changed its figure: Artemis, the rear arc", () => {
+    const bv = battleValue1(standard([at("s", "srm-4-is", "RT"), at("art", "artemis-iv-is", "RT", { linkedTo: "s" }), at("r", "medium-laser-is", "CT", { rear: true })], {}, sinks), catalog);
+    expect(bv.offensive.weapons.find((w) => w.mountId === "s")?.notes.join(" ")).toMatch(/x1\.2/);
+    expect(bv.offensive.weapons.find((w) => w.mountId === "r")?.notes.join(" ")).toMatch(/half/);
+  });
+  it("counts the structure of a Light engine at 1.125 and an unknown engine type at 1.5, naming it", () => {
+    // 50 tons: 83 structure points. Light: 83 x 1.125 = 93.375.
+    expect(battleValue1(standard([], {}, { engine: { type: "light", rating: 250 } }), catalog).defensive.structure).toBeCloseTo(93.375, 6);
+    const odd = battleValue1(standard([], {}, { engine: { type: "no-such-engine", rating: 250 } }), catalog);
+    expect(odd.defensive.structure).toBeCloseTo(124.5, 6); // 83 x 1.5
+    expect(odd.complete).toBe(false);
+    expect(odd.unvalued[0]?.name).toContain("no-such-engine");
+  });
+  it("takes 20 a ton from ammunition in a four-legged 'Mech's front legs, CASE or not (they are legs, not arms)", () => {
+    const quad = (mounts: Mount[], techBase: MechRecord["techBase"] = "inner-sphere") => innerSphere(mounts, { configuration: "quad", techBase }, { engine: { type: techBase === "clan" ? "xl-clan" : "standard", rating: 250 } });
+    const ammo = (loc: Mount["location"]) => at("a", "ammo-ac-10-is", loc);
+    expect(explosive(quad([ammo("FLL")]))).toBe(20);
+    expect(explosive(quad([ammo("FRL"), at("case", "case-is", "RT")]))).toBe(20);
+    expect(explosive(quad([at("a", "ammo-lrm-10-clan", "FLL")], "clan"))).toBe(20);
+  });
+  it("lets an Inner Sphere C3 master stand in for a TAG in the Arrow IV and homing missiles rule (note A, p. 157), and a slave not", () => {
+    const arrow = [at("arrow", "arrow-iv-is", "RT"), at("hom", "ammo-arrow-iv-homing-is", "LT")];
+    const heat = { heatSinks: { type: "single", count: 20 } };
+    const master = battleValue1(standard([...arrow, at("c3", "c3-computer-master-is", "HD")], {}, heat), catalog);
+    expect(master.additions?.map((a) => a.points)).toContain(200);
+    const slave = battleValue1(standard([...arrow, at("c3", "c3-computer-slave-is", "HD")], {}, heat), catalog);
+    expect(slave.additions?.map((a) => a.points) ?? []).not.toContain(200);
+  });
+  it("values the Clan heavy and light machine guns and leaves the Inner Sphere ones unvalued", () => {
+    const clanEngine = { engine: { type: "xl-clan", rating: 250 }, ...sinks };
+    const clan = innerSphere([at("h", "heavy-machine-gun-clan", "LA"), at("l", "light-machine-gun-clan", "RA"), at("ha", "ammo-heavy-machine-gun-clan", "CT"), at("la", "ammo-light-machine-gun-clan", "CT")], { techBase: "clan" }, clanEngine);
+    const valued = battleValue1(clan, catalog);
+    expect(valued.complete).toBe(true);
+    expect(valued.offensive.weapons.map((w) => w.modifiedBv).sort()).toEqual([5, 6]);
+    expect(valued.offensive.ammunition).toBe(2); // 1 a ton each
+    const is = battleValue1(standard([at("h", "heavy-machine-gun-is", "LA"), at("l", "light-machine-gun-is", "RA")], {}, sinks), catalog);
+    expect(is.complete).toBe(false);
+    expect(is.unvalued.map((u) => u.name).sort()).toEqual(["h", "l"]);
+  });
+});
+
 describe("the tables", () => {
   it("print the speed factor the formula gives, for every row of p. 153", () => {
     expect(SPEED_FACTOR.table).toHaveLength(26);
@@ -506,6 +651,16 @@ describe("the tables", () => {
     expect(bv.skillMultiplier).toBe(1.25);
     expect(bv.total).toBe(2804);
   });
+  it("rounds before the multiplier, in a case where multiplying the unrounded sum would give another figure", () => {
+    // Our reading of p. 158. A 50-ton standard-engine 'Mech with one Medium Laser and 126 armor points: defensive (252 + 124.5 + 50) x 1.3 = 554.45, offensive 46 x 1.37 =
+    // 63.02, together 617.47: the Battle Value rounds to 617. At Gunnery 0 / Piloting 0 (2.05): 617 x 2.05 = 1,264.85, which rounds to 1,265; the unrounded
+    // 617.47 x 2.05 = 1,265.8135 would round to 1,266.
+    const armor = { HD: { front: 10 }, CT: { front: 20, rear: 6 }, LT: { front: 14, rear: 4 }, RT: { front: 14, rear: 4 }, LA: { front: 12 }, RA: { front: 12 }, LL: { front: 15 }, RL: { front: 15 } };
+    const bv = battleValue1(standard([at("ml", "medium-laser-is", "LA")], { armor }), catalog, { gunnery: 0, piloting: 0 });
+    expect(bv.baseBv).toBe(617);
+    expect(bv.skillMultiplier).toBe(2.05);
+    expect(bv.total).toBe(1265);
+  });
   it("cover every weapon, equipment item and ammunition row the edition lists, or name it as one the book prints no BV for", () => {
     const ruled = [...ARTEMIS.ids, ...C3.ids, ...TARGETING_COMPUTER.ids, ...TAG_ARROW.tagIds];
     const stem = (id: string) => id.replace(/-(is|clan)$/, "");
@@ -516,7 +671,8 @@ describe("the tables", () => {
       if (row.kind === "jump-jet" || row.kind === "heat-sink") continue; // movement and cooling, not valued items
       const launcher = launcherOfOneShot(id);
       if (row.kind === "ammunition") {
-        if (!bv1AmmoEntry(id)) unprinted.push(id);
+        // Artemis-capable ammunition is worked at its launcher's figure on the record (its own tests are above), so it has no row of its own.
+        if (!bv1AmmoEntry(id) && stem(id) !== ARTEMIS_AMMO.stem) unprinted.push(id);
       } else if (!(bv1Entry(id) || (launcher && bv1Entry(launcher)?.oneShotBv !== undefined) || ruled.includes(id) || Object.hasOwn(PHYSICAL.rows, stem(id)) || NO_BV_OF_THEIR_OWN.stems.includes(stem(id)))) {
         unprinted.push(id);
       }
@@ -525,8 +681,8 @@ describe("the tables", () => {
     // figure for each weapon, not for each round fired from it.
     expect(unprinted.sort()).toEqual(
       [
-        "ammo-arrow-iv-homing-clan", "ammo-arrow-iv-homing-is", "ammo-thunder-fascam-artillery-clan", "ammo-thunder-fascam-artillery-is", "ammo-inferno-iv-is", "ammo-thunder-vibrabomb-iv-is",
-        "ammo-artemis-capable-clan", "ammo-artemis-capable-is", "ammo-narc-capable-clan", "ammo-narc-capable-is",
+        "ammo-thunder-fascam-artillery-clan", "ammo-thunder-fascam-artillery-is", "ammo-inferno-iv-is", "ammo-thunder-vibrabomb-iv-is",
+        "ammo-narc-capable-clan", "ammo-narc-capable-is",
         "ammo-armor-piercing-clan", "ammo-armor-piercing-is", "ammo-flechette-clan", "ammo-flechette-is", "ammo-incendiary-ac-clan", "ammo-incendiary-ac-is", "ammo-precision-clan", "ammo-precision-is",
         "ammo-flare-lrm-clan", "ammo-flare-lrm-is", "ammo-fragmentation-clan", "ammo-fragmentation-is", "ammo-incendiary-lrm-clan", "ammo-incendiary-lrm-is", "ammo-inferno-clan", "ammo-inferno-is",
         "ammo-semi-guided-is", "ammo-swarm-clan", "ammo-swarm-is", "ammo-swarm-i-is", "ammo-thunder-clan", "ammo-thunder-is", "ammo-thunder-augmented-is", "ammo-thunder-inferno-is",
