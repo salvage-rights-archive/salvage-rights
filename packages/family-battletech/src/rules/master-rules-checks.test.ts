@@ -121,7 +121,7 @@ describe("the checks the book has no rules for", () => {
     expect(MASTER_RULES_REVISED_RULES.checksOff.filter((id) => old.has(id))).toEqual([]);
     // The 105-ton 'Mech is no band of this book (pp. 115-116: 20 to 100 tons): the weight check says so, citing the book.
     const heavy = findings(under(EDITION, { ...odd, year: 3025 })).filter((f) => f.check === "weight" && f.level === "error" && f.message.includes("is not allowed"));
-    expect(heavy.map((f) => f.cite)).toEqual([{ book: BOOK, page: 115 }]);
+    expect(heavy.map((f) => f.cite)).toEqual([{ book: BOOK, page: 116 }]);
     const now = ids("total-warfare");
     expect(["era", "level", "superheavy"].filter((id) => !now.has(id))).toEqual([]);
   });
@@ -162,8 +162,8 @@ describe("the construction rules that differ", () => {
     const light = (editionId: string, patch: Partial<MechRecord> = {}) => at(editionId, [], patch);
     const says = (tons: number, editionId = EDITION) => rated("weight", light(editionId, { tons })).filter((f) => f.level === "error" && f.message.includes("is not allowed"));
     it("is 20 to 100 tons in steps of 5: a superheavy or a 15-ton 'Mech is an error citing the book", () => {
-      expect(says(105).map((f) => f.cite)).toEqual([{ book: BOOK, page: 115 }]);
-      expect(says(15).map((f) => f.cite)).toEqual([{ book: BOOK, page: 115 }]);
+      expect(says(105).map((f) => f.cite)).toEqual([{ book: BOOK, page: 116 }]);
+      expect(says(15).map((f) => f.cite)).toEqual([{ book: BOOK, page: 116 }]);
       expect(says(105)[0]?.message).not.toContain("superheavy");
       expect(says(105, "total-warfare")).toEqual([]);
       expect(says(100)).toEqual([]);
@@ -179,7 +179,7 @@ describe("the construction rules that differ", () => {
     });
     it("is an error for an OmniMech configuration too, whose pods must fill the base's open tonnage", () => {
       const omni = { chassisId: "x", configurationId: "y", code: "A", baseHeatSinks: 10, baseMountIds: [] };
-      expect(rated("weight", light(EDITION, { omni })).filter((f) => f.level === "error" && f.message.includes("unused")).map((f) => f.cite)).toEqual([{ book: BOOK, page: 115 }]);
+      expect(rated("weight", light(EDITION, { omni })).filter((f) => f.level === "error" && f.message.includes("unused")).map((f) => f.cite)).toEqual([{ book: BOOK, page: 116 }]);
     });
     it("is not said of an OmniMech base, whose open tonnage is pod space", () => {
       const omni = { chassisId: "x", configurationId: "y", code: "Base", isBase: true as const, baseHeatSinks: 10, baseMountIds: [] };
@@ -337,5 +337,77 @@ describe("the construction rules that differ", () => {
     it("does not count a Light TAG as a TAG", () => {
       expect(rated("one-per-unit", at(EDITION, [mount("a", "tag-clan", "RT", null), mount("b", "light-tag-clan", "LT", null)], { techBase: "clan" }))).toEqual([]);
     });
+  });
+});
+
+describe("the page a finding cites under the edition", () => {
+  /** A 50-ton biped from the book's lists that passes its own checks, under the given edition. */
+  const built = (editionId: string, patch: Partial<MechRecord> = {}): MechRecord => {
+    const base = bipedRecord({ editionId, techBase: "inner-sphere", year: editionId === EDITION ? null : 3025, rulesLevel: "standard" });
+    return {
+      ...base,
+      chassis: { ...base.chassis, heatSinks: { type: "single", count: 15 } },
+      mounts: [
+        mount("ac", "ac-10-is", "RT", 0),
+        mount("ammo", "ammo-ac-10-is", "LT", 0),
+        mount("ml-1", "medium-laser-is", "LA", 4),
+        mount("ml-2", "medium-laser-is", "RA", 4),
+        mount("jj-1", "jump-jet-is", "CT", 10),
+        mount("jj-2", "jump-jet-is", "LL", 4),
+        mount("jj-3", "jump-jet-is", "RL", 4),
+        mount("hs-1", "heat-sink-is", "LL", 5),
+        mount("hs-2", "heat-sink-is", "RL", 5),
+        mount("hs-3", "heat-sink-is", "LT", 1),
+        mount("hs-4", "heat-sink-is", "RT", 7),
+        mount("ll", "large-laser-is", "LT", 2),
+        mount("hs-5", "heat-sink-is", "LT", 4),
+        mount("hs-6", "heat-sink-is", "RT", 8),
+        mount("hs-7", "heat-sink-is", "CT", 11),
+      ],
+      ...patch,
+    };
+  };
+  const cites = (record: MechRecord, check: string, level = "error") => findings(record).filter((f) => f.check === check && f.level === level).map((f) => f.cite);
+  const tmPage = (record: MechRecord, check: string) => findings(record).find((f) => f.check === check && f.level === "error")?.cite;
+
+  it("starts from a legal unit with no errors", () => {
+    expect(findings(built(EDITION)).filter((f) => f.level === "error")).toEqual([]);
+  });
+  it("cites the book's page for an over-weight 'Mech (p. 116)", () => {
+    const heavy = (editionId: string) => built(editionId, { mounts: [...built(editionId).mounts, mount("g1", "gauss-rifle-is", "LA", 8), mount("g2", "gauss-rifle-is", "RA", 8)] });
+    expect(cites(heavy(EDITION), "weight")).toEqual([{ book: BOOK, page: 116 }]);
+    expect(tmPage(heavy("total-warfare"), "weight")?.book).toBe("TechManual");
+  });
+  it("cites the book's page for a slot overflow (p. 115)", () => {
+    const over = (editionId: string) => built(editionId, { mounts: [...built(editionId).mounts, mount("x", "ac-20-is", "LT", 9)] });
+    expect(cites(over(EDITION), "slots")).toContainEqual({ book: BOOK, page: 115 });
+    expect(new Set(cites(over(EDITION), "slots").map((c) => c?.book))).toEqual(new Set([BOOK]));
+    expect(tmPage(over("total-warfare"), "slots")?.book).toBe("TechManual");
+  });
+  it("cites the book's page for too much armor in a location (p. 119)", () => {
+    const much = (editionId: string) => built(editionId, { armor: { ...built(editionId).armor, LA: { front: 30 } } });
+    expect(cites(much(EDITION), "armor")).toEqual([{ book: BOOK, page: 119 }]);
+    expect(tmPage(much("total-warfare"), "armor")?.book).toBe("TechManual");
+  });
+  it("cites the book's page for a jump MP above the walking MP (p. 118)", () => {
+    const jumps = (editionId: string) => built(editionId, { mounts: [...built(editionId).mounts, mount("jj-4", "jump-jet-is", "LT", 9), mount("jj-5", "jump-jet-is", "RT", 9)] });
+    expect(cites(jumps(EDITION), "jump")).toEqual([{ book: BOOK, page: 118 }]);
+    expect(tmPage(jumps("total-warfare"), "jump")?.book).toBe("TechManual");
+  });
+  it("cites the book's page for rear fire from an arm (p. 120) and for an engine not in the table (p. 117)", () => {
+    const rear = (editionId: string) => built(editionId, { mounts: built(editionId).mounts.map((m) => (m.id === "ml-1" ? { ...m, rear: true } : m)) });
+    expect(cites(rear(EDITION), "placement")).toEqual([{ book: BOOK, page: 120 }]);
+    const engine = (editionId: string) => built(editionId, { chassis: { ...built(editionId).chassis, engine: { type: "standard", rating: 203 } } });
+    expect(new Set(cites(engine(EDITION), "engine").map((c) => c?.page))).toEqual(new Set([117]));
+  });
+  it("leaves a finding whose rule the book has on no page with no cite, not a wrong one", () => {
+    const head = (editionId: string) => built(editionId, { mounts: [...built(editionId).mounts, mount("jj-arm", "jump-jet-is", "LA", 0)] });
+    const where = (editionId: string) => findings(head(editionId)).filter((f) => f.check === "placement" && f.message.includes("cannot go in the"));
+    expect(where(EDITION)).toHaveLength(1);
+    expect(where(EDITION)[0]?.cite).toBeUndefined();
+    expect(where("total-warfare")[0]?.cite?.book).toBeDefined();
+  });
+  it("keeps a cite that already names the book", () => {
+    expect(cites(built(EDITION, { tons: 105 }), "weight").some((c) => c?.book === BOOK)).toBe(true);
   });
 });
