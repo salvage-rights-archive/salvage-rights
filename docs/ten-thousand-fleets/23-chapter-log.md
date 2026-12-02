@@ -3205,3 +3205,38 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** Whether the egg hatches, and whether what Arc did with the flowers was the right call. Whether Christina's order survives contact with the academy. Whether the Culverin is recovered in the morning. Whether Pika can stop taking the flowers. And whether "medical discharge" is a formal category or Christina's shorthand — the chapter does not say.
 
 **Not added.** The author's note (which mentions a reader suggesting tweezers, and a mis-scheduled chapter), the Patreon and Discord blocks, the featured-fiction promotion, and the content warning are apparatus and commentary. The note's correction to ch. 70's procedure — the forceps — is already how the capture of ch. 70 reads.
+
+## Chapter 72 — Duty
+
+**Stated.** Dawn on 11 February 2848 at the cliff, the march north, and arrival at the academy the next day. Arc's POV.
+
+**The relief.** Christina wakes disoriented, sees the two occupied sleeping bags and slumps, then orders the squad up and moving. Arc objects; Iceni tells him he "would be justified in relieving her of duty"; he notices she has left her flechette rifle by her sleeping bag and shifts his own into his hands. His argument is that the patrol is not a combat effective unit — two wounded needing immediate medical attention, half strength if it comes to a fight. "At this point, sir, I believe that your judgement is compromised. You are endangering your subordinates, and it is my obligation to relieve you of command." He counts the cost to himself while he says it: a disciplinary hearing at least, "if not a court martial or two", a career over before it starts, and possibly no duel with Fletcher Radecki. Christina says "I thought I could trust you", then "I've worked so hard for this! If you do this, they're going to take it all away." His answer is that he had her back longer than he should have and that failing to insist on evac the night before was his mistake. What finally moves him to do it is wanting to be able to look Cassie in the eye.
+
+**The guard.** Pika wakes, says "Affirmative", and holds his rifle without pointing it. Arc ejects the clip from Christina's rifle before he climbs, keeps her away from the rope ladders, and lets her eat and feed Semirye while he calls base: "This is Osprey Three calling base. We have two wounded and need immediate evac." Base asks the condition of Osprey Actual, makes him say "relieved of command" twice, then: "Birds are in the air, Osprey Three. Sit tight."
+
+**The cavalry.** Two hours, and **four Sakers**, each rigged to carry a 'Mech beneath, with a full complement of medics led by **Doctor Nara Seung**. Seung's first question is the one nobody wants: "Since yesterday? Then why didn't you call it in yesterday?" Libby's is worse — this is not a war zone, not a retreat from a Na'xir assault, not a Singularity world: friendly territory, a routine patrol, medical care within reach, "Why did you put the lives of the soldiers under your command at unnecessary risk?" Christina **invokes her right to silence**, which Libby calls the most intelligent decision she has made yet. Asked how Pika came to have deathroot in him, Arc invokes the same right, and gets "God-fucking-dammit" and a promise that he will have to answer for it.
+
+**The dispositions.** Two Sakers take Pika and Semirye straight to Academy Hill; the one Christina is confined in goes with them. A fourth lifts to collect the abandoned Culverin, and a tech crew slings Pika's Tyro for the tow. Libby takes Christina's Outrider himself, "so they can take two of those Sakers right back", and pilots it home so well that Arc thinks he could fly any imperial model, ground or zero-g, including the obsolete last-generation machines in Duke Montalban's guard.
+
+**The march.** A day of silence, then a camp with latrine, netting, tarps and the repellent pouch in the fire. Libby, softened, says "The pound cake is still the best", and takes Arc's account of the patrol — the cornibus kill, the ground giving out, Pika's carry, the eggs. He approves the cliff as an evac point: above the foliage, better comms, room for the Sakers. He does not approve the delay. "It's a tough thing, to relieve someone of command… But you can't hesitate to do the hard things, Sandhurst. This time, everyone came out alive. They might not have."
+
+**What comes next**, in Libby's words: "might be a disciplinary hearing, might be a full court martial", decided by **Commandant Marlowe** and **Rear Admiral Townshend**; a judge advocate will make the argument that Arc did his best with what he had; be honest with them, take it on the chin, look them in the eye. Arc asks for **Judge Advocate Courtenay** by name, and Libby says he will put in the request. Libby also says he thinks Arc has potential, and that he knows "one doctor who needs to keep her trap shut about those flowers next year", which gets them both laughing until Arc cannot stop.
+
+**The arrival.** Arc backs unit seventeen into its hangar, climbs down, and the academy military police are waiting. Passing Natalie Ramírez he says: "Tell Cassie."
+
+**Matched already.** The BA-50 and the patrol's weapons (`07-`); the Saker as scout-lift with five hours of flight (`07-`); the Osprey patrol and its callsigns (`12-` §3); the courts martial procedure and the panel (`12-` §6); Doctor Seung and the infirmary (`22-cast.md`); Libby as the piloting instructor (`22-cast.md`); Courtenay as judge advocate (`22-cast.md`); Christina's Outrider (`02-`).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Relief of command** | Who may do it, how the relieved officer is handled, what it costs | `12-` §6 |
+| **The disciplinary ladder** | Hearing or court martial, decided by Marlowe and Townshend, right to silence, judge advocate | `12-` §6 |
+| **Saker medevac** | Four at once, each slinging a 'Mech, medics aboard | `07-` |
+| **The command net under strain** | "Osprey Three calling base"; base asks after Osprey Actual | `12-` §3 |
+| **Libby's week** | The interrogation, the Outrider, the pound cake, "I think you have potential" | `22-cast.md` |
+| **Iceni on fitness** | "You would be justified in relieving her of duty" | `19-` §4 |
+
+**Open.** Whether the hearing is a disciplinary hearing or a full court martial, and what it finds. Whether Courtenay can act for Arc after briefing the prosecution in ch. 67. What Arc is actually charged with, and by whom the military police hold him. Which doctor Libby means about the flowers — the chapter does not name her. Whether Christina's own hearing runs on the same timetable.
+
+**Not added.** The author's note (scheduling and a duplicate post), the Patreon and Discord blocks, the featured-fiction promotion, and the content warning are apparatus and commentary. Libby's praise of the Outrider's handling is recorded as his skill, not as a stat.
