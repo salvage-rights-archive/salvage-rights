@@ -21,6 +21,7 @@ import {
   HEAT_MULTIPLIER,
   IMPROVED_JUMP_JET_IDS,
   INDUSTRIAL_BV,
+  INTERFACE_COCKPIT_BV,
   LAM_BV,
   LASER_INSULATOR_IDS,
   LAUNCHER_MUNITIONS,
@@ -298,7 +299,9 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const structureMod = own(STRUCTURE_BV_MODIFIER.values, chassis.structure) ?? own(ADVANCED_BV_MODIFIERS.structure, chassis.structure)?.value;
   // A superheavy 'Mech has an engine table of its own (IO:AE printed p.188).
   const engineMod = (superheavyOf(record) ? own(SUPERHEAVY_ENGINE_BV_MODIFIER.values, chassis.engine.type) : undefined) ?? own(ENGINE_BV_MODIFIER.values, chassis.engine.type) ?? own(ADVANCED_BV_MODIFIERS.engine, chassis.engine.type)?.value;
-  const gyroMod = own(GYRO_BV_MODIFIER.values, chassis.gyro);
+  // An interface cockpit: a 'Mech with no gyro is counted as having a standard one (IO:AE p. 187).
+  const interfaceCockpit = INTERFACE_COCKPIT_BV.cockpits.includes(chassis.cockpit);
+  const gyroMod = own(GYRO_BV_MODIFIER.values, interfaceCockpit && chassis.gyro === "none" ? INTERFACE_COCKPIT_BV.gyrolessCountsAs : chassis.gyro);
   for (const [what, value, key] of [
     ...armorTypesUsed(record).map((type) => ["armor type", armorModOf(type), type] as const),
     ["internal structure type", structureMod, chassis.structure],
@@ -634,7 +637,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   if (chassis.cockpit === "vrpp") note(undefined, "Virtual Reality Piloting Pod", "whether the torso-mounted cockpit's armor and final factors apply to it is not stated (IO:AE p. 190)");
   const kits = items.reduce((product, i) => product * (own(BV_RULE_ITEMS.finalMultiplier.multipliers, i.row.id) ?? 1), 1);
   // A drone operating system: the final BV is multiplied by 0.95 and no cockpit modifier applies (TO:AUE p. 193).
-  const sum = (defensiveRating + offensiveRating) * (drone ? BV_RULE_ITEMS.drone.finalFactor : (smallCockpit ? BV_METHOD.smallCockpit : 1) * (torsoCockpit ? TORSO_COCKPIT_BV.finalFactor : 1)) * kits;
+  const sum = (defensiveRating + offensiveRating) * (drone ? BV_RULE_ITEMS.drone.finalFactor : (smallCockpit ? BV_METHOD.smallCockpit : 1) * (torsoCockpit ? TORSO_COCKPIT_BV.finalFactor : 1) * (interfaceCockpit ? INTERFACE_COCKPIT_BV.finalFactor : 1)) * kits;
   const baseBv = roundHalfUp(sum);
   // Pilot interfaces take steps off the skills for the lookup (once per unit), never below 0.
   const steps = [SKILL_MODIFIERS.cockpits[chassis.cockpit], ...[...new Set(items.map((i) => i.row.id))].map((id) => SKILL_MODIFIERS.items[id])].filter((x) => x !== undefined);

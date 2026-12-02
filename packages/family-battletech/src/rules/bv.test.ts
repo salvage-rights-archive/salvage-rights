@@ -304,6 +304,14 @@ describe("the tables", () => {
   });
 });
 describe("Tactical Operations equipment", () => {
+  it("an interface cockpit multiplies the Final BV by 1.30, and with no gyro the 'Mech counts a standard one (IO:AE p. 187)", () => {
+    const chassis = bipedRecord().chassis;
+    const plain = battleValue(biped([m("medium-laser-is", "RA")]), catalog);
+    const machina = battleValue(biped([m("medium-laser-is", "RA")], { chassis: { ...chassis, cockpit: "interface", gyro: "none" } }), catalog);
+    expect([machina.defensive.gyro, machina.complete]).toEqual([plain.defensive.gyro, true]);
+    expect(machina.baseBv).toBe(Math.round((plain.defensive.rating + plain.offensive.rating) * 1.3));
+  });
+
   it("a PPC with a capacitor is worth the table's pair BV and runs 5 hotter", () => {
     const ppc = m("er-ppc-is", "RA");
     const bv = battleValue(biped([ppc, m("ppc-capacitor-is", "RA", { linkedTo: ppc.id })]), catalog);
