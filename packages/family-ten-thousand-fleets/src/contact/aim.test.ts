@@ -84,7 +84,7 @@ describe("firing a burst", () => {
       attackerGunnery: 5,
       distanceKm: 0.05,
       environment: "ground",
-      // Front DR 5 against a rifle's WR 2: it can never penetrate, whatever the dice do. A natural 12 is a hit.
+      // Front AV 5 against a rifle's AP 2: it can never penetrate, whatever the dice do. A natural 12 is a hit.
       target: tyro,
       facing: "front",
       rng: () => 0.999,
@@ -92,6 +92,6 @@ describe("firing a burst", () => {
     expect(shot.rounds).toBe(3);
     expect(shot.result?.hit).toBe(true);
     expect(shot.result?.penetrated).toBe(false);
-    expect(shot.result?.defenceAfter.rating).toBe(4);
+    expect(shot.result?.defenceAfter.av).toBeCloseTo(4.9, 5);
   });
 });

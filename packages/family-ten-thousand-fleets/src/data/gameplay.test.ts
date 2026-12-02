@@ -16,6 +16,8 @@ import {
 } from "./formations";
 import {
   blankPilot,
+  gToleranceFor,
+  meetsSpaceTrack,
   canPilot,
   DEFAULT_SKILL,
   effectiveSkills,
@@ -78,11 +80,12 @@ describe("pilots", () => {
     expect(PILOT_RACES.every((race) => !race.provisional)).toBe(true);
   });
 
-  it("gives every people one or two proposal traits", () => {
+  it("gives every people one to three proposal traits", () => {
     const ids = new Set<string>();
     for (const race of PILOT_RACES) {
       expect(race.traits.length).toBeGreaterThanOrEqual(1);
-      expect(race.traits.length).toBeLessThanOrEqual(2);
+      // The LeShaii carry three: Mindlink, Psionic Interface and the Psycher sense itself (ch. 27).
+      expect(race.traits.length).toBeLessThanOrEqual(3);
       for (const trait of race.traits) {
         expect(trait.proposal).toBe(true);
         expect(ids.has(trait.id)).toBe(false);
@@ -137,6 +140,37 @@ describe("pilots", () => {
       normalisePilot({ ...blankPilot("p1"), psychic: "mindlink" }),
     );
     expect(lines.join(" ")).toContain("one power per game");
+  });
+});
+
+describe("g-force tolerance", () => {
+  it("gives canon's figures at the baseline and at Cassie's body", () => {
+    expect(gToleranceFor(3)).toBe(4.7); // Arc's sheet, ch. 6
+    expect(gToleranceFor(5)).toBe(5.5); // Cassie's sheet, ch. 7
+  });
+
+  it("gates the space track above five g, not at it", () => {
+    expect(meetsSpaceTrack(3)).toBe(false);
+    expect(meetsSpaceTrack(4)).toBe(true);
+  });
+
+  it("never passes canon's nine-gravity ceiling", () => {
+    expect(gToleranceFor(30)).toBe(9);
+    expect(gToleranceFor(9, 5)).toBe(9);
+  });
+
+  it("prints the body stat and the gate on the pilot sheet", () => {
+    const lines = pilotSummary({ ...blankPilot("p1"), fitness: 3 });
+    expect(lines.some((line) => line.includes("4.7 g"))).toBe(true);
+    expect(lines.some((line) => line.includes("space-track gate"))).toBe(
+      true,
+    );
+  });
+
+  it("treats a record without a body stat as the human baseline", () => {
+    expect(gToleranceFor(Number.NaN)).toBe(4.7);
+    expect(normalisePilot({ ...blankPilot("p1") }).fitness).toBe(3);
+    expect(normalisePilot({ ...blankPilot("p1"), fitness: 7 }).fitness).toBe(7);
   });
 });
 

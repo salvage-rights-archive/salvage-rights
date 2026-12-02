@@ -74,7 +74,7 @@ that a correction upstream is a one-line change here, never a rewrite.
 | Jessica Morrow | Imperial Security officer assigned to Cassie; her judgement is the book's most argued-about | 28 |
 | Tarquin Radecki | Senator's son, duel antagonist, read by readers as already selling to the Singularity | 38, 43, 64 |
 | Nalu | Radecki's second; readers proposed making him the provocateur | 41, 43 |
-| Khan | Cadet punished for running; the benchmark for Arc's own discipline | 63, 72 |
+| Sareth Khan | The patrol's fourth pilot in ch. 39 — traumatised, insubordinate, refusing to engage the cornibuses at the drug camp; the benchmark for Arc's own discipline, and the case that marks Iyer's record | 39, 63, 72 |
 | Christina | Cadet whose bad call is compared with Arc's | 72 |
 | Libby | The voice of academy procedure | 72, 96 |
 | Rain Makani | Alu'kan fourth-class cadet, Cassie's roommate | 101 |

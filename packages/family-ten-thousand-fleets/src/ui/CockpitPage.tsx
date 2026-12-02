@@ -184,7 +184,7 @@ export default function CockpitPage(): ReactNode {
         id: mount.weaponId,
         name: mount.name,
         domain: "ground",
-        rating: 1,
+        ap: 1,
         damage: 1,
         mass: 0,
         rangeKm: {},
@@ -305,7 +305,7 @@ export default function CockpitPage(): ReactNode {
             <h2 id="tkf-mfd-arcs">Armour</h2>
             <svg viewBox="0 0 120 120" className="tkf-cockpit__arcs" role="img"
               aria-label={`Armour: ${cockpit.arcs
-                .map((entry) => `${arcLabel(entry.arc)} ${String(entry.defence?.rating ?? 0)} of ${String(entry.defence?.integrity ?? 0)}`)
+                .map((entry) => `${arcLabel(entry.arc)} ${String(entry.defence?.av ?? 0)} of ${String(entry.defence?.integrity ?? 0)}`)
                 .join(", ")}`}
             >
               {cockpit.arcs.map((entry, index) => {
@@ -320,10 +320,10 @@ export default function CockpitPage(): ReactNode {
                       cx={x}
                       cy={y}
                       r="20"
-                      className={`tkf-cockpit__arc tkf-cockpit__arc--${arcTone(entry.defence?.rating)}${facing ? " tkf-cockpit__arc--facing" : ""}`}
+                      className={`tkf-cockpit__arc tkf-cockpit__arc--${arcTone(entry.defence?.av)}${facing ? " tkf-cockpit__arc--facing" : ""}`}
                     />
                     <text x={x} y={y - 2} textAnchor="middle" className="tkf-cockpit__arc-value">
-                      {entry.defence?.rating ?? 0}
+                      {entry.defence?.av ?? 0}
                     </text>
                     <text x={x} y={y + 8} textAnchor="middle" className="tkf-cockpit__arc-integrity">
                       {entry.defence?.integrity ?? 0}
@@ -515,7 +515,7 @@ export default function CockpitPage(): ReactNode {
             const track = tracks[id];
             if (design === undefined || track === undefined) return null;
             const arcs = (design.arcs ?? ["front", "side", "rear"])
-              .map((arc) => `${arcLabel(arc)} ${String(track.defence[arc]?.rating ?? 0)}/${String(track.defence[arc]?.integrity ?? 0)}`)
+              .map((arc) => `${arcLabel(arc)} ${String(track.defence[arc]?.av ?? 0)}/${String(track.defence[arc]?.integrity ?? 0)}`)
               .join(" · ");
             const knockedOut = track.criticals.destroyed;
             return (

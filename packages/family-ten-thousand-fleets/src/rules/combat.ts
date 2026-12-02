@@ -1,7 +1,7 @@
-// The attack sequence. Roll 2D6 + Gunnery against 8 + range band + movement + cover. A hit then compares
-// the weapon's rating with the facing's defensive rating: equal or higher gets through. A hit that does
-// not get through still stresses the armour, lowering that facing's rating by one. This is the core of
-// the game: armour is a threshold, not a pool of points.
+// The attack sequence. Roll 2D6 + Gunnery against 8 + range band + movement + cover. A hit then compares the
+// weapon's Armor Penetration (AP) with the facing's Armor Value (AV): equal or higher gets through. A hit that
+// does not get through still wears the armour, taking 0.1 AV off that location, so repeated smaller weapons can
+// eventually open heavier plate — the setting owner's own rule. Armour is a threshold that erodes, not a pool.
 import { weaponById } from "./catalog";
 import { isClusterWeapon, rollCluster, type ClusterResult } from "./cluster";
 import {
@@ -11,6 +11,7 @@ import {
   roll2D6,
   type Rng,
 } from "./dice";
+import { locationForCritical, type MechLocation } from "./locations";
 import { bandFor, inRange, rangeModifier } from "./ranges";
 import type {
   Arc,
@@ -48,7 +49,7 @@ export interface AttackResult {
   readonly penetrated: boolean;
   readonly damage: number;
   /** The weapon's rating after situational traits such as anti-personnel or anti-air. */
-  readonly effectiveRating?: number;
+  readonly effectiveAp?: number;
   /** A suppression hit forces a morale check at 8 + this value, even if it did not penetrate. */
   readonly suppression?: number;
   /** Battery charge the target loses on a hit from an ion weapon. */
@@ -59,9 +60,21 @@ export interface AttackResult {
   readonly defenceAfter: Defence;
   readonly destroyed: boolean;
   readonly critical?: CriticalEffect;
+  /** Where that critical landed: a crew hit is the centre torso, a sensor hit the head. */
+  readonly criticalLocation?: MechLocation;
   /** Present on a penetrating hit from a missile salvo or another multi-warhead weapon. */
   readonly cluster?: ClusterResult;
 }
+
+/**
+ * A non-penetrating hit takes this much AV off the location. The setting owner's rule is 0.1 per hit, so a
+ * heavier plate can be worn down by smaller weapons, and ten hits cost a full point.
+ */
+export const ARMOUR_WEAR = 0.1;
+
+/** AV after one non-penetrating hit, kept to one decimal place so repeated wear cannot drift. */
+export const wearArmour = (av: number): number =>
+  Math.max(0, Math.round((av - ARMOUR_WEAR) * 10) / 10);
 
 const noRoll = (targetNumber: number): ReturnType<typeof check> => ({
   die: 0,
@@ -110,8 +123,8 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
     input.cover,
   );
   const traits = weapon.traits ?? [];
-  const effectiveRating =
-    weapon.rating +
+  const effectiveAp =
+    weapon.ap +
     (traits.includes("anti-personnel") && input.target.class === "infantry" ? 1 : 0) +
     (traits.includes("anti-air") && input.target.class === "air" ? 1 : 0);
   const suppression = traits.includes("suppression") ? weapon.damage : undefined;
@@ -128,7 +141,7 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
       hit: false,
       penetrated: false,
       damage: 0,
-      effectiveRating,
+      effectiveAp,
       ...(suppression === undefined ? {} : { suppression }),
       ...(ionDrain === undefined ? {} : { ionDrain }),
       ...(area === undefined ? {} : { area }),
@@ -149,7 +162,7 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
       hit: false,
       penetrated: false,
       damage: 0,
-      effectiveRating,
+      effectiveAp,
       ...(suppression === undefined ? {} : { suppression }),
       ...(ionDrain === undefined ? {} : { ionDrain }),
       ...(area === undefined ? {} : { area }),
@@ -159,10 +172,10 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
     };
   }
 
-  // A weapon whose rating reaches the facing's rating gets through; otherwise the hit only stresses the armour.
-  if (effectiveRating < defenceBefore.rating) {
+  // A weapon whose AP reaches the facing's AV gets through; otherwise the hit only wears the armour.
+  if (effectiveAp < defenceBefore.av) {
     const defenceAfter: Defence = {
-      rating: Math.max(0, defenceBefore.rating - 1),
+      av: wearArmour(defenceBefore.av),
       integrity: defenceBefore.integrity,
     };
     return {
@@ -174,7 +187,7 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
       hit: true,
       penetrated: false,
       damage: 0,
-      effectiveRating,
+      effectiveAp,
       ...(suppression === undefined ? {} : { suppression }),
       ...(ionDrain === undefined ? {} : { ionDrain }),
       ...(area === undefined ? {} : { area }),
@@ -191,8 +204,10 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
   const integrity = Math.max(0, defenceBefore.integrity - damage);
   let destroyed = integrity === 0;
   let critical: CriticalEffect | undefined;
+  let criticalLocation: MechLocation | undefined;
   if (!destroyed && (damage >= 2 || roll.margin >= 5)) {
     critical = criticalFor(rng);
+    criticalLocation = locationForCritical(critical);
     if (critical === "catastrophic") destroyed = true;
   }
   return {
@@ -204,17 +219,18 @@ export const resolveAttack = (input: AttackInput): AttackResult | undefined => {
     hit: true,
     penetrated: true,
     damage,
-    effectiveRating,
+    effectiveAp,
     ...(suppression === undefined ? {} : { suppression }),
     ...(ionDrain === undefined ? {} : { ionDrain }),
     ...(area === undefined ? {} : { area }),
     defenceBefore,
     defenceAfter: {
-      rating: defenceBefore.rating,
+      av: defenceBefore.av,
       integrity: destroyed ? 0 : integrity,
     },
     destroyed,
     critical,
+    ...(criticalLocation === undefined ? {} : { criticalLocation }),
     ...(cluster === undefined ? {} : { cluster }),
   };
 };

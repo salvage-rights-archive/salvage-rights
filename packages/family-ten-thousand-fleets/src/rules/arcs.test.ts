@@ -4,7 +4,7 @@ import {
   defenceOf,
   GROUND_ARCS,
   SPACE_ARCS,
-  totalRating,
+  totalAv,
 } from "./arcs";
 import { resolveAttack } from "./combat";
 import { buildUnit } from "./construction";
@@ -33,8 +33,8 @@ describe("arcs", () => {
 
   it("carries a warship's six arcs and sums all of them", () => {
     expect(arcsFor(ship)).toEqual(SPACE_ARCS);
-    expect(totalRating(ship)).toBe(56);
-    expect(defenceOf(ship, "dorsal")?.rating).toBe(6);
+    expect(totalAv(ship)).toBe(56);
+    expect(defenceOf(ship, "dorsal")?.av).toBe(6);
     expect(defenceOf(ship, "front")).toBeUndefined();
   });
 

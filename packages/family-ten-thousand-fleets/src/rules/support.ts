@@ -131,7 +131,7 @@ export const resolveBarrage = (
 
 /** The weapons a barrage scenario can call on, with the trait that justifies each. */
 export const barrageSummary = (weapon: Weapon): string =>
-  `${weapon.name} — WR ${String(weapon.rating)}, damage ${String(weapon.damage)}, ${String(weapon.rangeKm.ground ?? 0)} km` +
+  `${weapon.name} — AP ${String(weapon.ap)}, damage ${String(weapon.damage)}, ${String(weapon.rangeKm.ground ?? 0)} km` +
   (weapon.minRangeKm === undefined
     ? ""
     : `, no closer than ${String(weapon.minRangeKm)} km`) +

@@ -52,7 +52,7 @@ export function SheetView({
               <tr>
                 <th scope="col">Weapon</th>
                 <th scope="col">No.</th>
-                <th scope="col">WR</th>
+                <th scope="col">AP</th>
                 <th scope="col">DMG</th>
                 <th scope="col">Clusters</th>
                 <th scope="col">Ground band</th>
@@ -69,7 +69,7 @@ export function SheetView({
                     <th scope="row">{weapon?.name ?? mounted.weaponId}</th>
                     <td>{String(mounted.count)}</td>
                     <td>
-                      {weapon === undefined ? "—" : String(weapon.rating)}
+                      {weapon === undefined ? "—" : String(weapon.ap)}
                     </td>
                     <td>
                       {weapon === undefined ? "—" : String(weapon.damage)}

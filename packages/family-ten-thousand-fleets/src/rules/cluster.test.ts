@@ -17,7 +17,7 @@ const target: UnitDesign = {
   mass: 20,
   quality: "regular",
   armourTypeId: "light",
-  defence: { front: { rating: 1, integrity: 10 } },
+  defence: { front: { av: 1, integrity: 10 } },
   weapons: [],
   crew: 1,
 };

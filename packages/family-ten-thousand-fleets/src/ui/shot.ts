@@ -96,7 +96,7 @@ export const applyShot = (request: ShotRequest): ShotOutcome => {
     : !result.hit
       ? `missed (${String(result.roll.total)} against ${String(result.targetNumber)})`
       : !result.penetrated
-        ? `hit and stripped one DR (${String(result.roll.total)} against ${String(result.targetNumber)})`
+        ? `hit and wore 0.1 AV off (${String(result.roll.total)} against ${String(result.targetNumber)})`
         : result.destroyed
           ? `destroyed the ${arcLabel(request.facing)} facing`
           : `penetrated for ${String(result.damage)}${result.critical === undefined ? "" : ` and a ${result.critical} critical`}${result.cluster === undefined ? "" : ` (${String(result.cluster.hits)} cluster${result.cluster.hits === 1 ? "" : "s"})`}`;

@@ -35,6 +35,9 @@ reads the mind the human cannot close.
   described as nearly as fond of water as Alu'kans (ch. 131).
 - **Age.** Telomere lengthening keeps the empress looking like her husband's daughter (ch. 64). It is available
   enough to be unremarkable at the top of imperial society.
+- **Limbs and recovery.** A lost limb can be regrown, and regrowth plus rehab takes about a year: what Arc fears
+  for Van Camp is "spending the next year getting a new leg grown and rehabbing it" (ch. 36), which is also the
+  chapter that answers whether the leg was lost at all.
 - **Reproduction.** Imperial genetic medicine can grow an embryo from two men, two women, or a human and a Torean
   (ch. 34, author's note). Parentage is therefore not limited to a male-female pair.
 
@@ -52,6 +55,8 @@ Modifications named in the story:
 | Enhanced NMDA Receptors | Memory and learning (ch. 7) |
 | Hyper-efficient brain flush | Cuts the grogginess of waking; Alu'kans are said not to need it (ch. 7, 76) |
 | Toxin-neutralising protein | Resistance to poison (ch. 7) |
+| High-g cardiovascular overhaul | A full circulatory rebuild — the strongest heart that can be grown, thin muscle layers around the major vessels of the arms and legs, and work on the vessels around the eyes and brain, because a small rupture there means blindness or a stroke. It is the treatment that makes a Kestrel pilot, and Seung warns it **locks the cadet into one option**, so she withholds her blessing until they have cockpit time (ch. 29) |
+| Regenerative retroviral adaptation | Faster healing, useful for life; Seung's own recommendation for a cadet who may not stay in fleet (ch. 29) |
 | Enhanced adrenal gland | Recommended for a pilot who is already at peak cognition (ch. 27) |
 | Cosmetic and identity work | Hair, build, and other visible traits are purchasable; an Alu'kan woman splices in human hair genes (ch. 89) |
 
@@ -111,6 +116,24 @@ uses left-handed amino acids, so a genuinely alien ecosystem would be evidence f
 **Christ the Universal Redeemer** is the other, and the fleet memorial lists it beside the Progenitors, the Covenant
 of Toree and the Chorus of Alu (ch. 132). Religion is background in the story, not a mechanic; it is useful for
 naming chaplains, burial customs and colony colour.
+
+Ch. 36 gives the Redeemer its standing, and it is deliberately vague: Arc is "not certain what proportion of imperial
+citizens actually followed the Church of Christ the Universal Redeemer: certainly not a majority, but perhaps a
+plurality". It also ties the academic calendar to it — a first term that ends in **December** and a break after —
+through universities on Terra that kept the same tradition "since the 19th century, or earlier".
+
+Ch. 46 adds the shape of the whole religious landscape. **The imperial family is Christian** — Arc treats it as common
+knowledge ("I don't really pay attention to the tabloids, and even I know that"). Of "the thousands of religions which had
+begun on humanity's common homeworld, only two had truly adapted during the successive waves of colonization, and found a
+new life among the stars": the **Church of Christ the Universal Redeemer** and, by Arc's own account, **Taara Buddhism**,
+which has a temple in Avataran Shahar on Zurah V that he attended with friends as a boy. Taara Buddhism recognises
+bodhisattvas "whatever world they were born on" — an Alu'kan singer, **Mea**, is one — and its protector figure
+**Sitātapatrā**, the White Parasol, is sold as small statues for mounting in a cockpit. Real sandalwood comes only from
+Terra and is famously fussy elsewhere, so most temples burn artificial scent (ch. 46).
+
+Arc himself has no faith, and his reasons are worth keeping as the setting's sceptical position: shared DNA across
+sentient species and ruins on dead worlds are suggestive of the **Progenitors**, but "that doesn't make them gods", and
+"faith does not require proof" is Pika's answer rather than his.
 
 ## 8. What humans fly
 

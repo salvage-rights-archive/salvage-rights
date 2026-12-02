@@ -3,14 +3,16 @@
 // autocannon, 9 km for a light laser, 370 km for a railgun, 8,000 km for a long-range missile, and a
 // light-second (300,000 km) for capital guns. The story's own gear has ids here too — see
 // docs/ten-thousand-fleets/07-equipment.md for the chapter each was found in.
-import type { ArmourType, UnitClass, Weapon } from "./types";
+import { availableUnder } from "./extensions";
+import type { Ruleset } from "./extensions";
+import type { ArmourType, Equipment, UnitClass, Weapon } from "./types";
 
 export const WEAPONS: readonly Weapon[] = [
   {
     id: "light-autocannon",
     domain: "ground",
     name: "Light Autocannon",
-    rating: 3,
+    ap: 3,
     damage: 1,
     mass: 0.5,
     rangeKm: { ground: 3, space: 3 },
@@ -21,7 +23,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "rotary-autocannon",
     domain: "ground",
     name: "30mm Rotary Autocannon",
-    rating: 4,
+    ap: 4,
     damage: 1,
     mass: 1.5,
     rangeKm: { ground: 3, space: 3 },
@@ -29,10 +31,36 @@ export const WEAPONS: readonly Weapon[] = [
     traits: ["ballistic"],
   },
   {
+    // Ch. 55, 84: fixed bayonets on Na'xir rifles, cadet blades in the duel. Included as a weapon rather than prose so
+    // an unarmed scene has something to roll; the table's smallest line.
+    id: "combat-knife",
+    domain: "infantry",
+    name: "Combat Knife",
+    ap: 1,
+    damage: 1,
+    mass: 0.0004,
+    rangeKm: { ground: 0.05 },
+    traits: ["anti-personnel"],
+    extension: "field-kit",
+  },
+  {
+    // Ch. 26: the gas-dispersal riot variant swaps nozzles on the flamethrower mount. Crowd control, not a war crime
+    // button: it suppresses and stuns, and a sealed suit ignores it.
+    id: "riot-gas-dispersal",
+    domain: "ground",
+    name: "Riot Gas Dispersal",
+    ap: 1,
+    damage: 1,
+    mass: 0.8,
+    rangeKm: { ground: 0.12 },
+    traits: ["area", "suppression", "anti-personnel"],
+    extension: "field-kit",
+  },
+  {
     id: "flechette-rifle",
     domain: "infantry",
     name: "Flechette Rifle",
-    rating: 3,
+    ap: 3,
     damage: 1,
     mass: 0.15,
     rangeKm: { ground: 1.2 },
@@ -43,7 +71,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "light-laser",
     domain: "ground",
     name: "Light Laser",
-    rating: 4,
+    ap: 4,
     damage: 1,
     mass: 2,
     rangeKm: { ground: 9, space: 15 },
@@ -54,7 +82,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "medium-laser",
     domain: "ground",
     name: "Medium Laser",
-    rating: 5,
+    ap: 5,
     damage: 2,
     mass: 4,
     rangeKm: { ground: 12, space: 18 },
@@ -62,13 +90,28 @@ export const WEAPONS: readonly Weapon[] = [
     traits: ["energy"],
   },
   {
+    // Canon: "CO-4 laser rifles have a twelve-klick range" and a CO-4 is called a "mech grade laser rifle" (ch. 135).
+    id: "co-4-laser-rifle",
+    domain: "ground",
+    name: "CO-4 Laser Rifle",
+    ap: 6,
+    damage: 2,
+    mass: 4,
+    rangeKm: { ground: 12, space: 18 },
+    battery: 2,
+    traits: ["energy"],
+  },
+  {
+    // Workbook, F-3 Janissary: "Thermic Labs Mech Grade Flamethrower — Weight: 1 ton, Effective Range: 170 meters,
+    // 32 shots". Ours said 3 t at 200 m — three times the mass, and the reason a Janissary could not be given the
+    // arm-mounted flamethrower the serial says it carries (ch. 26).
     id: "flamethrower",
     domain: "ground",
     name: "Flamethrower",
-    rating: 5,
+    ap: 5,
     damage: 2,
-    mass: 3,
-    rangeKm: { ground: 0.2 },
+    mass: 1,
+    rangeKm: { ground: 0.17 },
     battery: 3,
     traits: ["energy"],
   },
@@ -76,7 +119,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "heavy-laser",
     domain: "ground",
     name: "Heavy Laser",
-    rating: 7,
+    ap: 7,
     damage: 3,
     mass: 8.5,
     rangeKm: { ground: 15, space: 20 },
@@ -87,7 +130,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "organic-lens-laser",
     domain: "ground",
     name: "Organic-Lens Laser",
-    rating: 6,
+    ap: 6,
     damage: 2,
     mass: 6,
     rangeKm: { ground: 4, space: 6 },
@@ -98,7 +141,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "plasma-accelerator",
     domain: "ground",
     name: "Plasma Accelerator",
-    rating: 8,
+    ap: 8,
     damage: 3,
     mass: 5,
     rangeKm: { ground: 2, space: 3 },
@@ -106,23 +149,27 @@ export const WEAPONS: readonly Weapon[] = [
     traits: ["energy"],
   },
   {
+    // Workbook, Lady Ren sheet: "2x IMT Plasma Blades — Weight: 0.5 tons each". Ours said 3 t each, which is what
+    // made Cassie's refit look overweight.
     id: "plasma-blade",
     domain: "ground",
     name: "Plasma Blade",
-    rating: 9,
+    ap: 9,
     damage: 4,
-    mass: 3,
+    mass: 0.5,
     rangeKm: { ground: 0.05 },
     battery: 2,
     traits: ["energy"],
   },
   {
+    // Workbook, Revenant Wolf: "4x Integrated Kotetsu Sonics Ultrasonic Claws — 0.5 tons each". A claw is a fingertip
+    // replacement, not a two-tonne weapon.
     id: "ultrasonic-claws",
     domain: "ground",
     name: "Ultrasonic Claws",
-    rating: 7,
+    ap: 7,
     damage: 3,
-    mass: 2,
+    mass: 0.5,
     rangeKm: { ground: 0.05 },
     battery: 2,
     traits: ["energy"],
@@ -131,7 +178,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "railgun",
     domain: "ground",
     name: "Railgun",
-    rating: 12,
+    ap: 12,
     damage: 4,
     mass: 8,
     rangeKm: { ground: 370, space: 370 },
@@ -142,7 +189,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "short-range-missiles",
     domain: "ground",
     name: "Short-Range Missiles",
-    rating: 6,
+    ap: 6,
     damage: 2,
     cluster: 2,
     mass: 1,
@@ -154,7 +201,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "long-range-missiles",
     domain: "ground",
     name: "Long-Range Missiles",
-    rating: 9,
+    ap: 9,
     damage: 3,
     cluster: 3,
     mass: 1,
@@ -163,10 +210,13 @@ export const WEAPONS: readonly Weapon[] = [
     traits: ["missile"],
   },
   {
+    // Ch. 34: a Tagma's techs "pull the laser cannon on his shoulder ... for an antimissile turret" when the machine
+    // has to survive a missile duel — a shoulder-mount swap, so it stays a ground weapon here. The 1.486 km figure is
+    // ours (one mile); canon gives the fitting, not a range.
     id: "anti-missile",
     domain: "ground",
     name: "Anti-Missile Turret",
-    rating: 2,
+    ap: 2,
     damage: 1,
     mass: 0.5,
     rangeKm: { ground: 1.486, space: 1.486 },
@@ -177,7 +227,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "infantry-rifle",
     domain: "infantry",
     name: "Infantry Rifle",
-    rating: 2,
+    ap: 2,
     damage: 1,
     mass: 0.1,
     rangeKm: { ground: 1 },
@@ -187,7 +237,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "psi-rifle",
     domain: "infantry",
     name: "Psionic Rifle",
-    rating: 3,
+    ap: 3,
     damage: 1,
     mass: 0.2,
     rangeKm: { ground: 1 },
@@ -198,7 +248,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "naval-laser",
     domain: "naval",
     name: "Naval Laser",
-    rating: 16,
+    ap: 16,
     damage: 8,
     mass: 2000,
     rangeKm: { space: 300000 },
@@ -209,7 +259,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "spinal-cannon",
     domain: "naval",
     name: "Spinal Cannon",
-    rating: 20,
+    ap: 20,
     damage: 12,
     mass: 20000,
     rangeKm: { space: 300000 },
@@ -219,7 +269,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "capital-missile",
     domain: "naval",
     name: "Capital Missile",
-    rating: 15,
+    ap: 15,
     damage: 6,
     cluster: 3,
     mass: 50,
@@ -231,7 +281,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "point-defense",
     domain: "naval",
     name: "Point Defence",
-    rating: 8,
+    ap: 8,
     damage: 2,
     mass: 10,
     rangeKm: { space: 1000 },
@@ -241,7 +291,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "space-mine",
     domain: "naval",
     name: "Space Mine",
-    rating: 15,
+    ap: 15,
     damage: 6,
     mass: 2,
     // Laid as a hex marker in space; it never fires as a direct weapon.
@@ -257,7 +307,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "squad-automatic",
     domain: "infantry",
     name: "Squad Automatic Weapon",
-    rating: 2,
+    ap: 2,
     damage: 1,
     mass: 0.02,
     rangeKm: { ground: 0.8 },
@@ -268,7 +318,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "heavy-machine-gun",
     domain: "infantry",
     name: "Heavy Machine Gun",
-    rating: 3,
+    ap: 3,
     damage: 1,
     mass: 0.04,
     rangeKm: { ground: 1.8 },
@@ -279,7 +329,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "marksman-rifle",
     domain: "infantry",
     name: "Marksman Rifle",
-    rating: 2,
+    ap: 2,
     damage: 1,
     mass: 0.015,
     rangeKm: { ground: 1.5 },
@@ -290,7 +340,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "combat-shotgun",
     domain: "infantry",
     name: "Combat Shotgun",
-    rating: 1,
+    ap: 1,
     damage: 1,
     mass: 0.01,
     rangeKm: { ground: 0.1 },
@@ -301,7 +351,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "flechette-pistol",
     domain: "infantry",
     name: "Flechette Pistol",
-    rating: 1,
+    ap: 1,
     damage: 1,
     mass: 0.005,
     rangeKm: { ground: 0.2 },
@@ -312,7 +362,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "man-portable-missile",
     domain: "infantry",
     name: "Man-Portable Missile",
-    rating: 6,
+    ap: 6,
     damage: 2,
     cluster: 2,
     mass: 0.03,
@@ -325,7 +375,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "ground-mine",
     domain: "infantry",
     name: "Ground Mine",
-    rating: 4,
+    ap: 4,
     damage: 2,
     mass: 0.02,
     // A mine is laid, not fired: the empty range table keeps it out of direct-fire selection.
@@ -341,7 +391,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "mortar-60mm",
     domain: "infantry",
     name: "60mm Mortar",
-    rating: 3,
+    ap: 3,
     damage: 1,
     mass: 0.05,
     rangeKm: { ground: 2.5 },
@@ -353,7 +403,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "mortar-81mm",
     domain: "infantry",
     name: "81mm Mortar",
-    rating: 4,
+    ap: 4,
     damage: 2,
     mass: 0.15,
     rangeKm: { ground: 5.6 },
@@ -365,7 +415,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "mortar-120mm",
     domain: "infantry",
     name: "120mm Mortar",
-    rating: 6,
+    ap: 6,
     damage: 3,
     mass: 0.4,
     rangeKm: { ground: 7.2 },
@@ -377,7 +427,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "field-gun-127mm",
     domain: "ground",
     name: "127mm Artillery Gun",
-    rating: 8,
+    ap: 8,
     damage: 4,
     mass: 4,
     rangeKm: { ground: 18 },
@@ -389,7 +439,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "howitzer-155mm",
     domain: "ground",
     name: "155mm Howitzer",
-    rating: 10,
+    ap: 10,
     damage: 5,
     mass: 8,
     rangeKm: { ground: 30 },
@@ -401,7 +451,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "rocket-artillery",
     domain: "ground",
     name: "Rocket Artillery",
-    rating: 11,
+    ap: 11,
     damage: 4,
     cluster: 4,
     mass: 12,
@@ -416,7 +466,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "co-4-laser-rifle",
     domain: "ground",
     name: "CO-4 Laser Rifle",
-    rating: 5,
+    ap: 5,
     damage: 2,
     mass: 4,
     rangeKm: { ground: 12 },
@@ -424,19 +474,21 @@ export const WEAPONS: readonly Weapon[] = [
     traits: ["energy"],
   },
   {
+    // Workbook, F-3 Janissary: "CrCoNi Alloy War-Club — Weight: 5 tons". Ours said 3 t, which undercharged the
+    // standard machine by two tonnes.
     id: "war-club",
     domain: "ground",
     name: "War Club",
-    rating: 6,
+    ap: 6,
     damage: 2,
-    mass: 3,
+    mass: 5,
     rangeKm: { ground: 0.05 },
   },
   {
     id: "crow-foot-rockets",
     domain: "ground",
     name: "Crow's Foot Rockets",
-    rating: 4,
+    ap: 4,
     damage: 1,
     mass: 0.5,
     rangeKm: { ground: 36 },
@@ -447,7 +499,7 @@ export const WEAPONS: readonly Weapon[] = [
     id: "heavy-ion-rifle",
     domain: "ground",
     name: "Heavy Ion Rifle",
-    rating: 9,
+    ap: 9,
     damage: 3,
     mass: 7,
     rangeKm: { ground: 10, space: 10 },
@@ -455,10 +507,100 @@ export const WEAPONS: readonly Weapon[] = [
     traits: ["energy", "ion"],
   },
   {
+    // Workbook, F-1 Myrmidon: "Arm Mounted LB-1 Laser Cannon — 4 tons". Range is ours: the sheet does not give one,
+    // and a cannon on an assault 'Mech is a medium-laser-class weapon.
+    id: "lb-1-laser-cannon",
+    domain: "ground",
+    name: "LB-1 Laser Cannon",
+    ap: 6,
+    damage: 2,
+    mass: 4,
+    rangeKm: { ground: 12, space: 18 },
+    battery: 2,
+    traits: ["energy"],
+  },
+  {
+    // Workbook, F-4 Erinyes: "Arm Mounted Colby Medium Laser — 4 tons".
+    id: "colby-medium-laser",
+    domain: "ground",
+    name: "Colby Medium Laser",
+    ap: 5,
+    damage: 2,
+    mass: 4,
+    rangeKm: { ground: 12, space: 18 },
+    battery: 2,
+    traits: ["energy"],
+  },
+  {
+    // Workbook, Revenant Wolf: "4x 127mm Broadleaf Arms Artillery Guns — 3 tons each, 24 kilometers, 20 rounds each
+    // (0.5 tons)".
+    id: "artillery-127mm",
+    domain: "ground",
+    name: "127 mm Artillery Gun",
+    ap: 8,
+    damage: 4,
+    mass: 3,
+    rangeKm: { ground: 24 },
+    // Minimum range is ours: the sheet gives the 24 km maximum and 20 rounds a gun, not a floor. An artillery piece
+    // cannot shoot at its own feet.
+    minRangeKm: 1,
+    ammoPerTon: 40,
+    traits: ["ballistic", "indirect", "area"],
+  },
+  {
+    // Workbook, F-1 Myrmidon: "AFX 127mm Rifle — 3.5 tons" handheld.
+    id: "afx-127mm-rifle",
+    domain: "ground",
+    name: "AFX 127 mm Rifle",
+    ap: 8,
+    damage: 4,
+    mass: 3.5,
+    rangeKm: { ground: 18 },
+    ammoPerTon: 40,
+    traits: ["ballistic"],
+  },
+  {
+    // Workbook, FS-3RA Asura: "Arm Mounted Integrated Heavy Prototype Ultrashort Pulse Laser — 9 tons".
+    id: "pulse-laser-heavy",
+    domain: "ground",
+    name: "Prototype Ultrashort Pulse Laser",
+    ap: 8,
+    damage: 3,
+    mass: 9,
+    rangeKm: { ground: 15, space: 20 },
+    battery: 4,
+    traits: ["energy"],
+  },
+  {
+    // Workbook, P-3 Riptide and AS-3 Leviathan: "2x Arm Mounted Integrated Plasma Cannons — 8 tons".
+    id: "plasma-cannon",
+    domain: "ground",
+    name: "Plasma Cannon",
+    ap: 8,
+    damage: 3,
+    mass: 8,
+    rangeKm: { ground: 3, space: 4 },
+    battery: 5,
+    traits: ["energy"],
+  },
+  {
+    // Workbook, P-3 Riptide: "12x Subsurface Anti-Air Missiles — 7 missiles to a ton, 40 kilometers".
+    id: "subsurface-aa-missiles",
+    domain: "ground",
+    name: "Subsurface Anti-Air Missiles",
+    ap: 7,
+    damage: 2,
+    cluster: 2,
+    mass: 1,
+    rangeKm: { ground: 40 },
+    ammoPerTon: 7,
+    traits: ["missile", "anti-air"],
+  },
+  {
     id: "bladestorm-missile",
     domain: "ground",
     name: "Bladestorm Missile",
-    rating: 14,
+    ap: 14,
     damage: 6,
     cluster: 3,
     mass: 3,
@@ -469,19 +611,27 @@ export const WEAPONS: readonly Weapon[] = [
 ];
 
 export const ARMOUR_TYPES: readonly ArmourType[] = [
-  { id: "light", domain: "ground", name: "Light Armour", massPerRating: 0.15, maxRating: 12 },
-  { id: "medium", domain: "ground", name: "Medium Armour", massPerRating: 0.2, maxRating: 16 },
-  { id: "heavy", domain: "ground", name: "Heavy Armour", massPerRating: 0.25, maxRating: 20 },
+  { id: "light", domain: "ground", name: "Light Armour", massPerAv: 0.15, maxAv: 12 },
+  { id: "medium", domain: "ground", name: "Medium Armour", massPerAv: 0.2, maxAv: 16 },
+  { id: "heavy", domain: "ground", name: "Heavy Armour", massPerAv: 0.25, maxAv: 20 },
   // RSiNC ceramic plate: the Lady Ren's white and gold armour, with a graphene artificial-muscle layer beneath.
-  { id: "rsinc", domain: "ground", name: "RSiNC Ceramic", massPerRating: 0.22, maxRating: 15 },
+  { id: "rsinc", domain: "ground", name: "RSiNC Ceramic", massPerAv: 0.22, maxAv: 15 },
+  // Workbook, R-3 Outrider: "Adaptive Camouflage Armor". Light plate that changes its signature.
+  { id: "adaptive-camo", domain: "ground", name: "Adaptive Camouflage", massPerAv: 0.18, maxAv: 12 },
+  // Workbook, F-1 Myrmidon: "Neo-Chobham Armour" — Singularity composite, heavier than RSiNC.
+  { id: "neo-chobham", domain: "ground", name: "Neo-Chobham Armour", massPerAv: 0.3, maxAv: 16 },
+  // Workbook, F-4 Erinyes: "4th Generation RSiNC w/ Ablative Coating".
+  { id: "rsinc-ablative", domain: "ground", name: "RSiNC with Ablative Coating", massPerAv: 0.28, maxAv: 18 },
+  // Workbook, P-3 Riptide: "Hull: 8cm thick High Yield Steel Alloy" — a submersible's pressure hull.
+  { id: "steel-hull", domain: "ground", name: "High-Yield Steel Hull", massPerAv: 0.35, maxAv: 20 },
   {
     id: "ablative",
     domain: "ground",
     name: "Ablative Armour",
-    massPerRating: 0.25,
-    maxRating: 18,
+    massPerAv: 0.25,
+    maxAv: 18,
   },
-  { id: "warship", domain: "naval", name: "Warship Armour", massPerRating: 500, maxRating: 30 },
+  { id: "warship", domain: "naval", name: "Warship Armour", massPerAv: 500, maxAv: 30 },
 ];
 
 // Each class mounts its own gear. The split is a column on the one table, not a second copy of it: the
@@ -585,6 +735,65 @@ export const armourTypesFor = (
 const WEAPONS_BY_ID: ReadonlyMap<string, Weapon> = new Map(
   WEAPONS.map((weapon) => [weapon.id, weapon]),
 );
+
+/**
+ * Systems that are fitted rather than fired. The workbook gives each one a weight and a battery draw, so they cost
+ * tonnage like any other part.
+ */
+export const EQUIPMENT: readonly Equipment[] = [
+  {
+    // Workbook, F-3 Janissary refit and FS-3RA Asura: "IMT Plasma Shield Generator — Weight: 2 tons, Range: 15 meter
+    // bubble centered on the generator, Battery Drain: 5% per blast wave negated". Cassie's refit replaces the
+    // standard flamethrower with it.
+    id: "plasma-shield-generator",
+    name: "IMT Plasma Shield Generator",
+    mass: 2,
+    effect:
+      "Negates one blast wave per 5% of battery spent: a near-miss missile or artillery burst inside a 15 m bubble does no damage to the unit, and the referee charges the battery.",
+    extension: "fitted-equipment",
+  },
+  {
+    // Workbook, FS-2 Black Harrier: "2x Lasadyn Laser Designators — 1 ton each, 27 kilometer guidance range".
+    id: "laser-designator",
+    name: "Lasadyn Laser Designator",
+    mass: 1,
+    effect: "Designates a target inside 27 km for laser-guided missiles; the designating unit may not fire that turn.",
+    extension: "fitted-equipment",
+  },
+  {
+    // Workbook, R-3 Outrider: the sensor suite the story leans on (chs. 68, 135).
+    id: "recon-suite",
+    name: "Recon Sensor Suite",
+    mass: 1,
+    effect: "Finds 'Mechs and vehicles eight to nine kilometres out, and identifies a hidden unit at four.",
+    extension: "fitted-equipment",
+  },
+  {
+    // Ch. 113: thrusters for a short hop, with their own fuel counter. Two thrust points and one tonne, so the hop is
+    // paid for rather than assumed.
+    id: "drop-pack",
+    name: "Low-Altitude Drop Pack",
+    mass: 1,
+    effect:
+      "Gives the mech two thrust points for a single hop; it burns its own fuel counter and cannot be re-lit in the same battle once empty.",
+    extension: "fitted-equipment",
+  },
+  {
+    // Ch. 127: Astra Labs' fourth-generation metallic-hydrogen vectoring thrusters, lighter and denser than a drop pack.
+    id: "astralabs-thrusters",
+    name: "Astra Labs 4th-Gen Thrusters",
+    mass: 2,
+    effect:
+      "Three thrust points, usable in space or for a jump; fuel is metallic hydrogen, so it costs half the tonnes for the same delta-v as a standard vectoring mount.",
+    extension: "fitted-equipment",
+  },
+];
+
+const EQUIPMENT_BY_ID: ReadonlyMap<string, Equipment> = new Map(
+  EQUIPMENT.map((item) => [item.id, item]),
+);
+
+export const equipmentById = (id: string): Equipment | undefined => EQUIPMENT_BY_ID.get(id);
 const ARMOUR_BY_ID: ReadonlyMap<string, ArmourType> = new Map(
   ARMOUR_TYPES.map((armour) => [armour.id, armour]),
 );
@@ -593,3 +802,12 @@ export const weaponById = (id: string): Weapon | undefined =>
   WEAPONS_BY_ID.get(id);
 export const armourTypeById = (id: string): ArmourType | undefined =>
   ARMOUR_BY_ID.get(id);
+
+// The optional modules a table has switched on. Everything below is additive: the unfiltered lists stay as they are
+// for the rules maths and the tests, and a caller that cares about a table's choices asks for the filtered view.
+export const weaponsFor = (ruleset?: Ruleset): readonly Weapon[] =>
+  availableUnder(WEAPONS, ruleset);
+export const equipmentFor = (ruleset?: Ruleset): readonly Equipment[] =>
+  availableUnder(EQUIPMENT, ruleset);
+export const armourTypesAvailable = (ruleset?: Ruleset): readonly ArmourType[] =>
+  availableUnder(ARMOUR_TYPES, ruleset);

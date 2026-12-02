@@ -1,0 +1,180 @@
+# 18 · AI and neural lace, as the story has it
+
+Every claim here is drawn from the captured serial, chapters 1–140 (the capture in
+`salvage-rights-archive/10KF/story/`), and carries its chapter. Where the story is silent, this file says so
+rather than inventing an answer. The 287 passages it rests on were extracted by keyword and read in full.
+
+The short version: **there is no AI without neural lace.** The lace is the hardware; the AI is a kernel booted on
+it. The Imperium issues both, pays for both, and shackles the second with hard legal limits — the most important
+being that it may never fire a weapon on its own.
+
+## 1. What gets installed
+
+One procedure, two parts, and they are not separable:
+
+| Part | What it is | Chapter |
+| --- | --- | --- |
+| **Neural lace** | A physical implant, silver metal, grown from implant sites through the tissue until it reaches the optical nerves and the brainstem at the base of the skull | 20, 29 |
+| **AI kernel** | Software booted onto that lace, one per person, chosen a gender and a name at first boot | 20 |
+
+Ch. 14 puts the dependency plainly: a cadet cannot interface with a mech's computer "without the neural lace and
+the shackled AI needed to interface with a mech's computer." Ch. 20's AI states its own purpose — "designed,
+specifically, to interface with Imperial Fleet technology and computer systems, up to and including the Tyro mechs
+you will be using over the course of your training."
+
+Most of the lace sits *inside* the skull, "safely encased inside the protective bone", with only the edges showing
+as "silvery metal which ran in interlocking lines" along the scalp (ch. 29). Cadets wear caps and grow their hair
+back to hide it (chs. 32, 43, 57).
+
+## 2. When it is installed
+
+| Stage | Canon | Chapter |
+| --- | --- | --- |
+| **Eligibility** | Pilot-programme cadets, after "intensive training" — the reward for surviving Hard Burn. The Imperium "does not, as a rule, condone extensive use of cybernetics, but it is impossible to pilot a mech without this technology" | 17 |
+| **The point of no return** | "This is the last point at which you can walk away from the academy without a permanent cybernetic implant in your head, for the rest of your lives" | 17 |
+| **Surgery** | Scheduled per cadet, "implantation will begin in the morning"; the skull is opened — characters say "carve your skull open", "skulls cracked open" | 17, 9, 135 |
+| **Day three** | Post-op examination: blood pressure, heart rate, nausea, vision, swelling (corticosteroids), scans of the lace's growth | 20 |
+| **Kernel activation** | Only on a doctor's approval — "Every pilot program cadet has to be approved by me before their AI kernel is activated" — then an overnight stay in the infirmary | 20 |
+| **Measured gain** | "Recipients of neural lace see an average improvement of **five percentile points**", over the same six months, "the lower someone scored in the first place, the more of an effect" (ch. 27) |
+| **Adaptation** | Cognitive gains "develop over the course of six months post operation"; one cadet's processing speed was "still ticking up, more than six months after" | 27, 81 |
+| **Long term** | "The sort of thing you've got to live with for the rest of your life" | 135 |
+
+The first boot is a small piece of theatre worth using in fiction or in a scenario: the screen reads
+**`ISN Shackled AI Shell v.2.193 unpacking`**, then `Choose gender presentation: Male/Female/Nonbinary/Other`, then
+`Assign AI name`. The doctor tells the cadet to think the words rather than speak them (ch. 20). Arc names his
+Iceni after Boudicca's tribe; the AI immediately starts adapting — it keeps the blue text he asked for without
+being told twice.
+
+The first commands are a shakedown, not a formality: display the cognitive and physical assessment, map the campus
+with GPS, plot a route to the dorm, then connect to a simulator pod and later an actual Tyro (chs. 20, 23). A
+corpsman monitors the first connections (chs. 23, 135).
+
+### Who does not get one
+
+- **Tech students** — "the tech students didn't get neural lace" (ch. 57); "the techs didn't get neural lace" (ch. 30).
+- **Non-humans** — C'rise, Alu'kan: "No one is certain how implanting neural lace into my brain would affect me.
+  It's never been attempted on any of my people before" (ch. 30). She spends the book wishing she had an AI (ch. 135).
+- **The Emperor** — Altair wonders "what it might be like to have a shackled AI" (ch. 64).
+- **Most of the Imperium** — the technology is bound to military pilot service. An Imperial Guard recruit calls the
+  Guard "the only way to get legal neural lace in the Imperium" (ch. 135).
+
+## 3. What it costs
+
+**The story never states a price, in credits or anything else.** There is no figure to build a price list from,
+and this file will not invent one. What canon does establish:
+
+| Fact | Chapter |
+| --- | --- |
+| The Fleet pays: "Fleet spends enough on your mechs, that pretty neural lace we're going to carve your skull open for, an AI to ride in it, and little things like your ammunition" | 9 |
+| It is treated as a capital investment in the pilot, large enough that a tribunal can levy "financial penalties… equal to the imperium's investment in his neural lace" | 67 |
+| It is issued, not bought — cadets "earned the right" to it; there is no scene of anyone purchasing one | 17 |
+| An AI can spend its host's money: Lyra transfers "enough imperial credits from her accounts to cover the cost" of a purchase | 38 |
+| Genetic modification is the expensive tier: "Genetic retroviruses are expensive" — said in the same breath as the lace and the AI, as things Fleet pays for | 9 |
+
+**Implication for the tabletop:** any Requisition price for lace or an AI is ours, not David's. If we set one, it
+should be flagged as a proposal, priced against a pilot's value (the ch. 67 comparison is the only anchor: the lace
+is worth roughly a career-ending fine), and kept out of any claim of canon.
+
+## 4. What an AI can do
+
+| Capability | Evidence | Chapter |
+| --- | --- | --- |
+| Interface with Fleet systems and 'Mechs; the pilot's senses are replaced by the machine's | "Pairing with T-3 Tyro unit seventeen… Neural Lace connection active"; the mech's optics and microphones replace his own | 37, 135 |
+| Fuse sensors | "I have audio, visual, infrared, and radar" | 36 |
+| Sensors are limited by cover | Radar is degraded by canopy and lost outright when a 'Mech drops into a ravine — "It's like she dropped off my radar entirely" | 36 |
+| Read and process a 'Mech's sensor suite for the pilot | Optical sensors in the mechs' heads "combined with the data-processing abilities of Iceni, Lyra, and Talon" | 135 |
+| Overlay information on vision — text, maps, routes, IFF tags | Campus map with GPS and a route; "glowing blue text overlaid his vision"; IFF tags for each mech | 20, 88, 135 |
+| Advise on terrain and tactics | Asked for a place in the system with cover to strip a Kestrel's range advantage, Iceni names the **quarries on Chel** — cuts, canyons and mineshafts — and Arc builds the whole duel plan on it | 41 |
+| Navigate, time-keep, calculate | Fuel-optimal thruster burn; "three hours, twelve minutes, and eight seconds"; range and distance maths | 88, 135 |
+| Route communications | Squad channel, command channel, satellite imaging; patches audio into the mech's speakers | 135 |
+| Record and log | "If her AI hadn't kept a log, the question might have made her doubt her own memory"; a whole day's shopping "kept a record so I couldn't forget" | 135, 88 |
+| Translate and summarise | Translation on request; "Summary, please" | 33, 135 |
+| Research from records and public data | Academy records, repair records, historical background on a princess (ch. 135), a tourist site's history (ch. 32) | 32, 65, 135 |
+| Monitor the host's body | "Your neurons are firing at an exceptional rate… far outside the normal range"; cognitive and physical assessments. When Arc comes down off the cornibus fight shaking, Iceni names the adrenaline crash and evens him out "chemically speaking", but admits she does not have as much control as she would over "a genetically modified adrenal system" (ch. 40) | 20, 40, 135 |
+| Hold private conversations with other AIs, pass messages between hosts, and open a group chat across them | Iceni and Lyra talk; ch. 140's words "conveyed between Lyra and Iceni using the neural lace threaded through both his brain and hers"; Morrow opens a three-way chat with Arc, Cassie and Iceni on the tarmac; Lyra queries Juno for a bodyguard's position (ch. 38) | 29, 32, 38, 135, 140 |
+| Pass security clearances and open locks | Gate clears on the AIs' clearance; a doctor's AI opens a locked door; Praetorian exchanges clearances with a base | 60, 42, 77 |
+| Spend money and handle paperwork | Lyra pays for a purchase | 38 |
+| Run simulations and act as referee/instructor | Skuld builds and referees scenarios, approves or refuses loadout changes | 54, 56 |
+| Project holograms and speak aloud through speakers | Skuld's projection; Iceni speaking over the comm channel in a simulated voice | 54, 135 |
+| Keep secrets from the host when ordered to | Both Arc and Iceni were told not to spoil a surprise | 135 |
+| Offer tactical advice and analysis | "Doubtful that he's suffered any substantial loss of capability yet"; the railgun recoil warning | 88, 135 |
+
+## 5. What an AI cannot do
+
+| Limit | Canon | Chapter |
+| --- | --- | --- |
+| **Fire a weapon, or decide to kill** | "An AI cannot make the decision to fire a weapon, or to take a life. There must always be a human in the loop"; "the imperium's laws prevented artificial intelligences from ever using a weapon independently of a living, biological operator" — Arc wants Iceni to fire missiles for him and cannot have it | 31, 88 |
+| **Perceive or record classified material** | "Shackled Imperial AIs contain a backdoor that can be used to prevent them from perceiving or recording classified information" — the AI knows someone is in the room and cannot see or hear them | 74 |
+| **Read a social situation** | A cough from the secretary's desk at two cadets holding hands becomes a diagnosis: "Lieutenant Junior Grade Hayes seems to be ill… I would recommend remaining at least two meters distance from her." Cassie says Lyra is no better | 21, 43 |
+| **Testify** | "None of those entities are being called as witnesses"; AIs under three years are treated "as children, though legally of course they aren't" | 63 |
+| **Aid an examination** | "I am explicitly forbidden from offering you any aid during your examinations… Save for moral support" | 80 |
+| **Record people nude without consent** | "I am not permitted to record nude images of others without their express consent" | 135 |
+| **Crack secured systems at will** | Shackling exists to prevent it — "Aren't you shackled precisely to prevent that sort of thing?" — though host safety outranks regulations, with case law behind it | 45 |
+| **Obey regulations when the host is at risk** | "The immediate physical safety of my host is a higher priority than following academy regulations", with a case cited — *Coldwater vs.* — for an AI acting against an imminent threat being read as self-defence. Iceni offers to crack the infirmary's scheduling system and is refused | 45 |
+| **Keep up with everything, everywhere** | "Her AI couldn't quite keep up with the speed at which she moved" (adaptive camouflage); foliage "will block most of my sensors"; plasma takes out optics and comms | 39, 135 |
+| **Restore what is gone** | Lace restores physical capability, not memory: "there's simply no way to restore the first" | 42 |
+| **Have a body** | An AI that "didn't even have her own body" | 135 |
+| **Work old software gracefully** | "Primitive… Downright savage, like something that belongs in a museum. But I have the necessary protocols" | 51 |
+| **Be certain** | Advice is framed as "working hypothesis", "doubtful", "I could… but she's just looking at repair records" | 135 |
+
+Two edges worth noting for scenario design. **Host safety overrides orders** — ch. 45: "The immediate physical
+safety of my host is a higher priority than following academy regulations," with precedents treating an AI that
+acts against an imminent threat as self-defence. And **shackling is a backdoor, not a guarantee**: the same
+mechanism that blinds an AI to classified material can be used on it without warning or consent (ch. 74).
+
+## 6. Named AIs
+
+| AI | Paired with | First seen |
+| --- | --- | --- |
+| Iceni | Arcturus "Arc" Sandhurst | 20 |
+| Lyra | Cassie (Cascada Vega Sabran-Solaris) | 21 |
+| Amarok | Commandant Amelia Raab Marlowe | 101 |
+| Aegis | Jessica Morrow, Imperial Guard | 121 |
+| Egeria | Ogden Autenrieth-Fujita the Second | 19 |
+| Skuld | The academy (Fleet-built, third and youngest training AI; siblings at Luna and Morena) | 54 |
+| Praetorian | Fletcher Radecki | 77 |
+| Whisper | Rain | 135 |
+| Talon | Kievit Red Crest | 135 |
+| Mafui'e | Ana Va'ai's instructor | 62 |
+| Sync | Christina Fortin | 66 |
+| Juno | The AI that knows where Jessica Morrow is: Lyra asks, and tells Cassie that "Juno informs me that Jessica is close enough to intervene". Whether Juno is Jessica's own AI or a second Imperial Guard system beside **Aegis** (ch. 121) is not stated | 38 |
+
+AIs are young. Iceni had "only been in existence for a few weeks" at ch. 41; the academy panel notes that none of
+the cadets' AIs is "even three years old" (ch. 63). Skuld is a Fleet-built institutional AI, not a personal one,
+and there are exactly three of her kind (ch. 54).
+
+**The Erinyes program is a model, not a person.** Ogden Autenrieth-Fujita calls it "voracious" for **pilot training
+data**, and what Annie Royce delivers every few months is not enough to "build a model of sufficient complexity" (ch. 42).
+That is why Ward 1 exists: he asks for subjects who can be trained, with high reflex scores, good physical health and the
+ability to learn quickly, and "the less their memories are intact, the better" — which is also the less the Imperium can
+use against Autenrieth-Fujita. For a game it is the cleanest statement of what a mech AI's autonomy costs somebody: not
+a licence fee, but people with their names deleted.
+
+## 7. Legal and social standing
+
+- **Shackled by law.** The phrase is used constantly — "a shackled artificial intelligence" (chs. 63, 64, 74), and
+  the boot screen itself says `ISN Shackled AI Shell`.
+- **Distrusted.** "There appears to be substantial and irrational prejudice against both cybernetic implants and
+  artificial intelligence in the Imperium" (ch. 22); the war behind that prejudice was "only about sixty years" ago
+  (ch. 22). Ana Va'ai is warned she "might get a bit of discrimination" (ch. 135).
+- **A legal grey zone.** Not persons, not property in any way the story tests; not witnesses; not permitted to hold
+  weapons authority. The story never gives them rights language.
+- **Rarer elsewhere.** "Neural lace and integrated AIs are far more common in the Singularity, of course, so most of
+  the data comes from their systems" (ch. 65) — the Singularity is the setting's AI-heavy polity, which is why its
+  remote 'Mechs and control ships exist at all (chs. 23, 36, 135).
+
+## 8. Open questions the story does not answer
+
+These are real gaps. Each needs David, not a guess:
+
+1. **Price.** No figure, anywhere, for lace, kernel, surgery, upkeep or replacement.
+2. **Upkeep.** No maintenance cost, licence fee or service interval is mentioned; the lace is described as permanent.
+3. **Failure.** No case of an AI dying, being removed, or being transferred between hosts; no case of a lace failing
+   after installation. (Sareth Kahn loses his *career*, not his lace — ch. 67.)
+4. **Age and retirement.** AIs are young and treated as children; nothing says what they become at ten or fifty years.
+5. **What happens to the AI when the host dies.** The pilot dies; the AI's fate is unstated.
+6. **Non-human installation.** Explicitly never attempted for the Alu'kan (ch. 30); nothing for other species.
+7. **Whether a civilian can buy one legally.** The Guard line (ch. 135) implies not, but no law is quoted.
+
+Until those are answered, any tabletop rule that prices an AI, or lets one be bought, transferred or outlive its
+pilot, is a proposal of ours and should say so.

@@ -353,7 +353,7 @@ export default function ContactSpikePage(): ReactNode {
     setStatus(
       result.penetrated
         ? `Penetrated the ${arc} for ${String(result.damage)}${result.destroyed ? " and destroyed it" : ""}${result.critical === undefined ? "" : `, ${result.critical} critical`}.`
-        : `Hit the ${arc}; WR ${String(result.effectiveRating ?? 0)} against DR ${String(result.defenceBefore.rating)} — one point of armour stripped.`,
+        : `Hit the ${arc}; AP ${String(result.effectiveAp ?? 0)} against AV ${String(result.defenceBefore.av)} — 0.1 AV worn away.`,
     );
   };
 
@@ -384,7 +384,7 @@ export default function ContactSpikePage(): ReactNode {
       <p className="tkf-lead">
         A greybox proof of the stack, not a game. One yard, one box &lsquo;Mech
         built from the T-3 Tyro, one light laser. Every shot runs the table&apos;s
-        own resolver, so the armour you strip here is the armour on the sheet.
+        own resolver, so the armour you wear here is the armour on the sheet.
       </p>
 
       <div className="tkf-contact">
@@ -495,7 +495,7 @@ export default function ContactSpikePage(): ReactNode {
             <ul className="tkf-contact__arcs">
               {Object.entries(track.defence).map(([arc, defence]) => (
                 <li key={arc}>
-                  <strong>{arc}</strong> DR {String(defence.rating)} · INT{" "}
+                  <strong>{arc}</strong> AV ${String(defence.av)} · INT{" "}
                   {String(defence.integrity)}
                 </li>
               ))}

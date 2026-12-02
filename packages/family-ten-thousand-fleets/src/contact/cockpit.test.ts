@@ -3,6 +3,7 @@ import { playUnitFor } from "../data/counters";
 import { sampleUnitById } from "../rules/data";
 import { groundArcFor, presentArc } from "../rules/los";
 import type { Hex } from "../rules/hex";
+import { ejectPilot } from "../rules/ejection";
 import {
   TWIST_LIMIT_DEG,
   bearingBetween,
@@ -85,7 +86,7 @@ describe("the instrument panel", () => {
       ...playUnitFor(tyro),
       defence: {
         ...playUnitFor(tyro).defence,
-        front: { rating: 5, integrity: 0 },
+        front: { av: 5, integrity: 0 },
       },
       criticals: {
         ...playUnitFor(tyro).criticals,
@@ -111,5 +112,22 @@ describe("the instrument panel", () => {
     const cockpit = cockpitFor(marine, unit, { gunnery: 5 });
 
     expect(cockpit.gunnery).toBe(4);
+  });
+});
+
+describe("the seat in the centre torso", () => {
+  it("prints the centre torso with the pilot in it, and marks it dead once they are out", () => {
+    const cockpit = cockpitFor(tyro, playUnitFor(tyro));
+    const panel = cockpit.panels.find((entry) => entry.id === "centre-torso");
+
+    expect(panel?.label).toContain("Centre torso");
+    expect(panel?.dead).toBe(false);
+    expect(cockpit.ejection.available).toBe(true);
+    expect(cockpit.ejection.location).toBe("centreTorso");
+
+    const out = cockpitFor(tyro, ejectPilot(playUnitFor(tyro), "manual"));
+    expect(out.ejection.ejected).toBe(true);
+    expect(out.panels.find((entry) => entry.id === "centre-torso")?.dead).toBe(true);
+    expect(out.status).toContain("Pilot out — the machine cannot move or fire");
   });
 });

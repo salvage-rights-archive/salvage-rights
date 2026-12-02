@@ -28,11 +28,11 @@ houses, and why the catalogue treats makers as flavour rather than as a construc
 | **IMT** | Plasma accelerator; plasma blade; plasma shield generator; railgun; the Riptide's scaled-up plasma cannon | Workbook; ch. 36, 55, 73, 84, 113 | `plasma-accelerator`, `plasma-blade`, `railgun` |
 | **Thermic Labs** | Mech-grade flamethrower with a 750-litre tank; snub-nosed war pattern; a standalone infantry version demonstrated by DeVault | Workbook; ch. 55, 60, 95, 100, 101 | `flamethrower` |
 | **Kotetsu Sonics** | Ultrasonic claws, sold as an aftermarket swap for the last finger joint (four on a Riptide); junior executives work the imperial court | Workbook; ch. 28, 117, 140 | `ultrasonic-claws` |
-| **Astra Labs** | Fourth-generation metallic-hydrogen vectoring thrusters; lighter and denser fuel than a drop pack; a facility and a test pilot on Luna | Workbook; ch. 108, 127, 140 | `thrust` (construction), drop-pack fluff |
+| **Astra Labs** | Fourth-generation metallic-hydrogen vectoring thrusters; lighter and denser fuel than a drop pack; a facility and a test pilot on Luna | Workbook; ch. 108, 127, 140 | `thrust` (construction), `astralabs-thrusters` (2 t, three thrust points) |
 | **RSiNC** | Ceramic plate armour, light through heavy, with an ablative coat on fourth-generation suits; the Lady Ren's white and gold plates | Workbook; ch. 61, 84, 85 | armour type `rsinc` |
-| **Autenrieth-Fujita Corporation** | YF-4 Megaera prototype; DF-4 Erinyes; control ships and remote mech programmes; AI (Egeria); issues its own invitations at court | Workbook; ch. 42, 59, 136, 140 | threats `pirate-queen-megaera`, `singularity-erinyes`, `singularity-control-ship` |
-| **Livingston-Baylies Manufacturing** | Mech parts and bulk production; merged into Autenrieth-Fujita; the older line the Erinyes replaces | ch. 23, 64, 136 | fluff |
-| **Rydin Heavy Industries (RHI)** | Asteroid-belt mining rights; moving into large-scale mech production; long-time rival of the Autenrieths | ch. 59 | fluff |
+| **Autenrieth-Fujita Corporation** | YF-4 Megaera prototype; DF-4 Erinyes; control ships and remote mech programmes; Ogden's own AI, Egeria; issues its own invitations at court. Named staff: **Andrietta Steytler**, Regional Director, who delivers the Erinyes tournament invitation on Shambala | Workbook; ch. 19, 42, 59, 136, 138, 140 | threats `pirate-queen-megaera`, `singularity-erinyes`, `singularity-control-ship` |
+| **Livingston-Baylies Manufacturing** | Mech parts and bulk production; merged into Autenrieth-Fujita; the older line the Erinyes replaces. Its factories are what the elder Autenrieth-Fujita means to turn over to imperial mech parts and ammunition, while his son means to keep the capacity for himself (ch. 42) | ch. 23, 42, 64, 136 | no separate record: a house, not an item; its parts are the catalogue's |
+| **Rydin Heavy Industries (RHI)** | Asteroid-belt mining rights; moving into large-scale mech production; long-time rival of the Autenrieths | ch. 59 | no separate record: a house, not an item |
 
 Two locations matter as much as the names: **San Teodoro** on Vidako, where Broadleaf's IZ sits, and **Toree**,
 whose houses build the drives the Imperium still cannot match (ch. 93, 123).
@@ -43,6 +43,11 @@ whose houses build the drives the Imperium still cannot match (ch. 93, 123).
   sensors and lasers; `Heavy Industries` mines and fabricates at scale; `Manufacturing` assembles other people's
   parts. A mech built in the Singularity is a stack of contracts, which is why its armour and guns come from
   different houses.
+- **What a Singularity yard can and cannot make for the Imperium.** Standardised **solid-state batteries** are
+  identical in imperial and corporate hands and shells and missiles are simple enough; **proprietary adaptive armour**
+  and the rest of the third-generation imperial line's proprietary components cannot be produced at all (ch. 42). Since
+  war is where the money is, that gap is the whole contract economy in one sentence — a buyer who needs the Imperium's
+  war and cannot be replaced by it.
 - **The Singularity's houses are the state.** Autenrieth-Fujita fields security divisions and control ships, not
   just products (ch. 59, 64). That is the faction's whole doctrine, and the reason its threat profile is corporate
   rather than military.

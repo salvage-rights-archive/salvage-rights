@@ -82,8 +82,8 @@ describe("the cockpit", () => {
     expect(screen.getByRole("heading", { name: "Lance" })).toBeTruthy();
     expect(screen.getByText(/2 in the lance/)).toBeTruthy();
 
-    await user.click(screen.getByRole("button", { name: "Take the seat of Pronghorn APC" }));
-    expect(await screen.findByRole("heading", { name: "Cockpit: Pronghorn APC" })).toBeTruthy();
+    await user.click(screen.getByRole("button", { name: "Take the seat of Pronghorn IMV" }));
+    expect(await screen.findByRole("heading", { name: "Cockpit: Pronghorn IMV" })).toBeTruthy();
   });
 
   it("fires the mount and spends its ammunition in the record", async () => {

@@ -128,7 +128,7 @@ export default function RulesPage() {
           </li>
           <li>
             <strong>Attack.</strong> Choose a target and facing, pay ammunition or
-            battery, roll the check, then compare WR with DR. The console applies
+            battery, roll the check, then compare AP with AV. The console applies
             the damage, critical, suppression check and cluster result.
           </li>
           <li>
@@ -222,9 +222,9 @@ export default function RulesPage() {
       <section className="tkf-section" aria-labelledby="tkf-damage">
         <h2 id="tkf-damage">Damage</h2>
         <p>
-          Each facing has a defensive rating (DR) and an integrity track. A
-          weapon whose rating (WR) reaches the DR gets through and takes
-          integrity; a lower WR strips one DR from that facing instead. A
+          Each facing has a defensive rating (AV) and an integrity track. A
+          weapon whose rating (AP) reaches the AV gets through and takes
+          integrity; a lower AP wears 0.1 AV off that facing instead. A
           penetrating hit with damage 2 or more, or a margin of 5 or more, rolls
           a critical.
         </p>
@@ -274,13 +274,13 @@ export default function RulesPage() {
           ))}
         </ul>
         <table className="tkf-table">
-          <caption>Hits to open a facing (DR − WR)</caption>
+          <caption>Hits to open a facing (AV − AP)</caption>
           <thead>
             <tr>
               <th scope="col">Weapon</th>
               {STRESS_DRS.map((dr) => (
                 <th scope="col" key={dr}>
-                  DR {String(dr)}
+                  AV {String(dr)}
                 </th>
               ))}
             </tr>
@@ -293,7 +293,7 @@ export default function RulesPage() {
                 <tr key={id}>
                   <th scope="row">{weapon.name}</th>
                   {STRESS_DRS.map((dr) => {
-                    const hits = hitsToOpen(weapon.rating, dr);
+                    const hits = hitsToOpen(weapon.ap, dr);
                     return (
                       <td key={dr}>
                         {hits === 0 ? "opens at once" : String(hits)}
@@ -307,7 +307,7 @@ export default function RulesPage() {
         </table>
         <p className="tkf-hint">
           A stripping hit lowers the facing by one. Equal or higher ratings open
-          it at once, so this table is the playtest dial: raise DR to slow the
+          it at once, so this table is the playtest dial: raise AV to slow the
           fight down, lower it to speed it up.
         </p>
       </section>
@@ -395,7 +395,7 @@ export default function RulesPage() {
           <thead>
             <tr>
               <th scope="col">Weapon</th>
-              <th scope="col">WR</th>
+              <th scope="col">AP</th>
               <th scope="col">Damage</th>
               <th scope="col">Mass (t)</th>
               <th scope="col">Ground / space range</th>
@@ -407,7 +407,7 @@ export default function RulesPage() {
             {WEAPONS.map((weapon) => (
               <tr key={weapon.id}>
                 <th scope="row">{weapon.name}</th>
-                <td>{String(weapon.rating)}</td>
+                <td>{String(weapon.ap)}</td>
                 <td>{String(weapon.damage)}</td>
                 <td>{String(weapon.mass)}</td>
                 <td>
@@ -434,16 +434,16 @@ export default function RulesPage() {
           <thead>
             <tr>
               <th scope="col">Type</th>
-              <th scope="col">Tonnes per DR</th>
-              <th scope="col">Maximum DR per facing</th>
+              <th scope="col">Tonnes per AV</th>
+              <th scope="col">Maximum AV per facing</th>
             </tr>
           </thead>
           <tbody>
             {ARMOUR_TYPES.map((armour) => (
               <tr key={armour.id}>
                 <th scope="row">{armour.name}</th>
-                <td>{String(armour.massPerRating)}</td>
-                <td>{String(armour.maxRating)}</td>
+                <td>{String(armour.massPerAv)}</td>
+                <td>{String(armour.maxAv)}</td>
               </tr>
             ))}
           </tbody>
@@ -587,7 +587,7 @@ export default function RulesPage() {
           <thead>
             <tr>
               <th scope="col">Weapon</th>
-              <th scope="col">WR</th>
+              <th scope="col">AP</th>
               <th scope="col">Damage</th>
               <th scope="col">Range</th>
               <th scope="col">Minimum</th>
@@ -598,7 +598,7 @@ export default function RulesPage() {
             {indirectWeapons().map((weapon) => (
               <tr key={weapon.id}>
                 <th scope="row">{weapon.name}</th>
-                <td>{String(weapon.rating)}</td>
+                <td>{String(weapon.ap)}</td>
                 <td>{String(weapon.damage)}</td>
                 <td>{String(weapon.rangeKm.ground ?? 0)} km</td>
                 <td>

@@ -4,40 +4,85 @@ Status: reference plus proposal, 2026-11-30. An inventory of gear the serial act
 it, with the chapter where it appears. Internal reference: see [`species/README.md`](species/README.md).
 
 The point of this note is to stop the catalogue inventing names the setting already has. Each entry says whether it
-is **statted** (it has an id in `src/rules/catalog.ts` and can be mounted), **fluff** (it exists in the story but has
-no separate record yet), or **folded** (it is modelled by an existing rule rather than a new item).
+is **statted** (it has an id and can be carried or mounted — 'Mech parts in `src/rules/catalog.ts`, personal gear in
+`src/data/kit.ts`), **folded** (it is modelled by an existing rule rather than a new item), or **no record** (only
+used where the text itself leaves nothing to model).
+
+**The inclusion ruling (1 December 2026) removed the old "fluff" status.** When in doubt, include it: a mechanic that
+is written can be switched off later, while one that was never written has to be found in the capture again. So every
+item the story names now has a record, and every record that is not core names the optional module that can switch it
+off — see §12. All modules are **on by default**.
 
 ## 1. Personnel weapons and gear
 
 | Item | What the story says | Status | Chapter |
 | --- | --- | --- | --- |
 | BA-50 flechette rifle | Standard marine and Imperial Guard long arm; fires bursts; a sidearm-scale threat to unarmoured torso | statted as `flechette-rifle` | 55, 133, 139 |
-| Imperial Guard exosuit | Full-body suit worn by the guard on ceremonial and close-protection duty | fluff | 111, 121, 135 |
+| Imperial Guard exosuit | Full-body suit worn by the guard on ceremonial and close-protection duty | statted as `guard-exosuit` (kit) | 111, 121, 135 |
 | Laser rifle | Line-infantry and mech-scale rifle; Na'xir fliers carry a yellow version | statted as `light-laser` / `infantry-rifle` proxies | 56, 127, 130 |
 | Psionic rifle | LeShaii weapon using resonating crystals; the beam stuns sentients rather than burning armour | statted as `psi-rifle` | 112 |
-| Combat knife, bayonet | Fixed bayonets on Na'xir rifles; cadet blades in the duel | fluff | 55, 84 |
-| Armoured formalwear | A formal corset rated to stop a flechette rifle at the core | fluff | 27–34 |
-| Field medical kit | Corpsmen and Medisynth vehicles; the story's casualty care is vehicle-mounted | fluff | 99–104 |
+| Combat knife, bayonet | Fixed bayonets on Na'xir rifles; cadet blades in the duel | statted as `combat-knife` (AP 1, melee) | 55, 84 |
+| Armoured formalwear | A formal corset rated to stop a flechette rifle at the core | statted as `armoured-formalwear` (torso AV 3) | 27–34 |
+| Imperial Guard scanner | Handheld sweep that does three jobs: a **magnetic field detector** for GPS trackers, a **radio-frequency scan** for transmissions, and **infrared** for hidden cameras. Jessica runs one over a study room and calls it clean in under a minute | recorded, no stat | 44 |
+| Field medical kit | Corpsmen and Medisynth vehicles; the story's casualty care is vehicle-mounted | statted as `field-medical-kit` | 99–104 |
 | Emergency oxygen | Every mech carries a five-litre tank and converter: forty-eight hours sealed or submerged | folded into scenario rules | 55 |
 
+**Imperial Standard Rations (ISR).** Sealed bagged meals with a flameless heater — magnesium, iron powder and salt,
+plus water to the printed line; overfill it and it boils over onto the ground (ch. 13). Arc draws number ten, chili
+and pasta with artificial meat. The technology predates the exodus from Terra and is still what every service eats in
+the field.
+
 ## 2. Mech weapons and equipment
+
+### Fixed equipment and pod space
+
+A 'Mech is not a sealed pattern. Part of its armament is **chassis** — cast into the frame, built into a limb, or
+welded on at the factory — and the rest is **pod tonnage**: open capacity that the pilot and the maintenance crew
+fill for the mission and swap out again afterwards. The serial shows this without ever naming it. The same F-3
+Janissary carries a plasma blade on a magnetic lock behind the shoulder in one chapter (ch. 9) and four 20 mm
+revolving autocannons with a ten-metre CrCoNi war club in both hands in another (ch. 16). The Kestrel is the other
+case entirely: its arms "had sacrificed articulated hands in favor of twin, integrated heavy lasers" (ch. 1) —
+those two are the machine, and no crew pulls them.
+
+In this table:
+
+- A mount marked **fixed** is chassis. It cannot be re-selected, and a captured machine keeps it.
+- Every other mount is **pod**. A pilot may reload it between games — `withPodLoad` in `rules/construction.ts`
+  replaces the pod and leaves the fixed guns alone.
+- **Pod space** is the pod load's own mass plus whatever the chassis has not spent. Reloading inside that figure is
+  legal; going past it is a mass finding, which the builder and the validator both raise rather than trimming
+  silently.
+
+The Tyro's four hardpoints are pod, which is why the academy can hang lasers on the training machines and why our
+record keeps two autocannons on them as well. The Kestrel's lasers are fixed; its racks are not.
+
+
+**Generations.** The Tyro, Culverin and Janissary are **third-generation** Imperial chassis, and the serial calls
+that generation "on the back end of its life cycle" (ch. 3). That is why the academy still trains on a Tyro and why
+a Culverin is a first-class cadet's qualification rather than a frontline machine: the fleet is buying newer hulls
+while the third generation fills the school and the second-line formations.
+
 
 | Item | What the story says | Status | Chapter |
 | --- | --- | --- | --- |
 | 30 mm rotary autocannon | Seven-barrelled, 1,200 rounds in a Janissary loadout; Broadleaf Arms make | statted as `rotary-autocannon` | 113, 118 |
-| Light autocannon (20 mm) | Twin fire-linked mounts on Tyro and Outrider shoulders | statted as `light-autocannon` | 118 |
-| Plasma accelerator | IMT shoulder mount; too dangerous to fire in a practice session | statted as `plasma-accelerator` | 55, 113 |
+| Ejection seat | The Tyro's cockpit carries a real **ejection seat**: an angular steel frame above and below the cushions that detaches in an instant, fired by an old reliable **two-stage rocket motor**, with no grav version yet. The trainers carry **no escape capsule** — an imperial line 'Mech needs one for zero-g, hostile atmosphere and underwater work, and a Tyro never leaves Vidako — so the Kestrel's two-person pod (ch. 135) is the only capsule the story shows | seat modelled in `rules/ejection.ts`; the capsule is not | 37, 135 |
+| Ejection in vacuum | A Tyro's cockpit is **not built for ejection into a vacuum** — Doctor Seung's phrasing, and the reason an escape capsule has to be swapped into the machine before a fight on Chel (ch. 45) | recorded, no stat | 45 |
+| 20 mm live fire | The cadets' first live autocannon practice after the simulators: "they warn you the things have a kick, but until you actually pull the trigger, you don't understand" | `light-autocannon` | 34 |
+| Anti-missile turret | To survive a missile duel, a Tagma's techs pull the shoulder laser cannon and fit an **antimissile turret** in its place — the swap is canon, the range is ours | `anti-missile`, 0.5 t | 34 |
+| Light autocannon (20 mm) | Twin fire-linked mounts on Tyro and Outrider shoulders — the Tyro's are **Broadleaf Arms** guns, six revolving barrels, **half a tonne each**, **1,200 rounds** between them, emptied in six seconds on full auto and fired in three-round bursts by preference; the **Centauran Optics L-27** light lasers sit beneath them | statted as `light-autocannon`, 600 rounds to the tonne; burst fire needs no rule | 31, 37, 118 |
+| Plasma accelerator | IMT shoulder mount; too dangerous to fire in a practice session. Fires "a toroid of superheated plasma", and a Janissary carries one on the shoulder alongside the war club | statted as `plasma-accelerator` | 39, 55, 113 |
 | Flamethrower | Thermic Labs snub-nosed flame gun with a 750-litre tank; developed against the swarm | statted as `flamethrower` | 55, 100, 113 |
-| Plasma blade | Hilt magnetically locked to a hip; cuts a rifle barrel in half | statted as `plasma-blade` | 113, 114, 128 |
+| Plasma blade | Hilt magnetically locked to the chassis; cuts a rifle barrel in half, and driven up under a cornibus's chin killed it outright — "a line of brilliant white light, edged in purplish-blue" (ch. 40) | statted as `plasma-blade` | 40, 113, 114, 128 |
 | Ultrasonic claws | Kotetsu Sonics aftermarket claws, swapped in for the last finger joint | statted as `ultrasonic-claws` | 28, 117, 128 |
 | Missile pods | Fire-and-forget pods, discarded when empty; shoulder launchers behind them | statted as `short-range-missiles` | 114 |
-| CO-4 laser rifle | Mech-grade laser rifle, treated as scrap after a duel | fluff | 127 |
-| Plasma shield generator | IMT generator fed from the mech's batteries | fluff (battery drain) | 73, 112 |
-| Low-altitude drop pack | Thrusters for a short hop; has its own fuel counter | fluff | 113 |
-| AstraLabs thrusters (4th gen) | Faster than a drop pack or an Outrider's mounts | fluff | 127 |
-| Adaptive camouflage armour | Outrider armour that changes to match its surroundings | fluff | 117 |
-| RSiNC ceramic plate | Lady Ren's white and gold ceramic armour; graphene artificial muscle beneath | fluff | 61 |
-| War club | Blunt mech melee weapon, used when a blade would be wasted | fluff | 128 |
+| CO-4 laser rifle | Mech-grade laser rifle, treated as scrap after a duel; the Tyro's rifle mates to connections built into the palm and reports its own battery charge on a third weapon display | statted as `co-4-laser-rifle` | 37, 127, 129 |
+| Plasma shield generator | IMT generator fed from the mech's batteries | statted as `plasma-shield-generator`, 2 t | 73, 112 |
+| Low-altitude drop pack | Thrusters for a short hop; has its own fuel counter | statted as `drop-pack`, 1 t, two thrust points | 113 |
+| AstraLabs thrusters (4th gen) | Faster than a drop pack or an Outrider's mounts | statted as `astralabs-thrusters`, 2 t, three thrust points | 108, 127 |
+| Adaptive camouflage armour | Outrider armour that changes to match its surroundings, and it drinks batteries: Fortin's Outrider dropped to **76 percent** — "one battery just about entirely drained" — in a few minutes of combat use (ch. 40) | statted as armour type `adaptive-camo` | 40, 117 |
+| RSiNC ceramic plate | Lady Ren's white and gold ceramic armour; graphene artificial muscle beneath | statted as armour type `rsinc` | 61, 85 |
+| War club | Blunt mech melee weapon, used when a blade would be wasted | statted as `war-club`, 5 t | 16, 128 |
 | Targeting computer | Standard mech fire control; can be switched off to aim manually | folded into Gunnery | 31, 36 |
 | Battery bank | One per ten tonnes of chassis; energy weapons spend charge per shot | statted (construction) | 113 |
 | Jump jets / thrusters | Fitted to Janissaries and Outriders; fuel by the tonne | folded (thrust points) | 113, 118 |
@@ -51,8 +96,9 @@ no separate record yet), or **folded** (it is modelled by an existing rule rathe
 | Point defence | Our term for the close-in missile defence a carrier mounts | statted (catalogue only) | — |
 | Capital missile | Our term for the heavy ship-killer missile | statted (catalogue only) | — |
 | Carrier | Fleet core; the ISS carrier is the worked example | statted | 18 |
-| Destroyer | Escort hull; one is cut through by a hive ship | fluff | 19, 139 |
-| Courier ship | Fast dispatch hull used to move mechs and people | fluff | 136 |
+| Destroyer | Escort hull; one is cut through by a hive ship | statted as `iss-destroyer` | 19, 139 |
+| Courier ship | Fast dispatch hull used to move mechs and people | statted as `iss-courier` | 136 |
+| Automated communications buoy (ACB) | Imperial drone buoy that carries a message through a gate, transmits it encrypted and is collected on the far side — the LeShaii pick up Ha'veth's traffic. Three came back in October 2847: one within a day of the carrier group leaving, one three days later, one on the 29th | recorded, no stat | 42 |
 | Drop pod | Detachable hive-ship nodule; the aerial breed launches from it | threat trait | 139 |
 | Gate | Fixed jump point between systems; traffic control and blockade objectives | scenario terrain | 134–139 |
 | Alcubierre drive | In-system warp; Torean drives are the best in the Imperium | folded into arrival rules | 93, 123 |
@@ -61,17 +107,25 @@ no separate record yet), or **folded** (it is modelled by an existing rule rathe
 
 ## 4. Body work: enhancements, lace and cybernetics
 
+**The lace and the AI come together.** Passing Hard Burn earns the right to be fitted with a neural lace *and* a
+"nascent artificial intelligence" — the Imperium does not encourage cybernetics in general, but a 'Mech cannot be
+piloted without them (ch. 17). Implantation is the last point at which a cadet can walk away from the academy
+without a permanent implant; after that the machine and the pilot are wired to each other for life. The head is
+shaved for the surgery, and Torean crest feathers are plucked with the follicles protected, so they grow back
+(ch. 17).
+
 | Item | What the story says | Status | Chapter |
 | --- | --- | --- | --- |
 | Neural lace | Grown through the brain to the optical nerve and brainstem; required to pilot a mech | folded (pilot rule) | 17, 20, 27 |
-| Shackled AI | A kernel riding the lace; cadets name it; it can be locked out of a test | fluff | 20, 80 |
-| Enhanced Reflexes | Retrovirus on the withdrawal reflex; near-universal among aces | fluff | 27 |
-| Enhanced Coordination / Health / Intelligence | The standard pilot package | fluff | 7 |
-| Enhanced NMDA receptors | Memory and learning | fluff | 7 |
+| Shackled AI | A kernel riding the lace; cadets name it; it can be locked out of a test | statted as `shackled-ai` (one re-roll a game) | 20, 80 |
+| Enhanced Reflexes | Retrovirus on the withdrawal reflex; near-universal among aces | statted as genemod `enhanced-reflexes` | 27 |
+| Enhanced Coordination / Health / Intelligence | The standard pilot package | statted as genemods `enhanced-coordination`, `enhanced-health`, `enhanced-intelligence` | 7 |
+| Enhanced NMDA receptors | Memory and learning | statted as genemod `enhanced-nmda-receptors` | 7 |
 | Hyper-efficient brain flush | Cuts waking grogginess; Alu'kans do not need it | folded into traits | 7, 76 |
-| Toxin-neutralising protein | Resistance to poison | fluff | 7 |
-| Enhanced adrenal gland | Recommended for a pilot already at peak cognition | fluff | 27 |
-| Telomere lengthening | Keeps the empress looking decades younger | fluff | 64 |
+| Toxin-neutralising protein | Resistance to poison | statted as genemod `toxin-neutralising-protein` | 7 |
+| Enhanced adrenal gland | Recommended for a pilot already at peak cognition | statted as genemod `enhanced-adrenal-gland` | 27 |
+| Telomere lengthening | Keeps the empress looking decades younger | statted as genemod `telomere-lengthening` | 64 |
+| Prosthetic limb | A corporate clinic can fit "the latest model" of arm within **forty-eight hours**, with a short rehabilitation after — how Autenrieth-Fujita rebuilds a subject. The Imperium's own answer to a lost arm is regrowth (ch. 36) | recorded, no stat | 42 |
 | Cosmetic gene splicing | Hair, build and colour; an Alu'kan splices in human hair genes | folded into traits | 89 |
 | Navigator | Rare human psychic who bridges a fleet jump; Guild-controlled | folded (pilot flag) | 29, 138 |
 
@@ -83,26 +137,28 @@ Navigator is the documented exception: a bridge officer, not a mech pilot. See
 
 | Item | What the story says | Status | Chapter |
 | --- | --- | --- | --- |
-| Spike | A recreational narcotic, snorted; the empress lists it with the things a wild princess might come home having done | fluff | 136 |
-| Unprocessed flowers | A mild leaf narcotic, weaker than the street version; withdrawal is real | fluff | 72, 79 |
-| Tuk'veer | Torean fruit spirit, drunk like a red wine; not a drug, but the setting's other intoxicant | fluff | 86 |
+| Spike | A recreational narcotic, snorted, and cooked from **death root flowers** in jungle labs — ch. 39's camp has the machinery, the tents and the white lab-suits to do it. The empress lists it with the things a wild princess might come home having done | statted as intoxicant `spike` | 26, 31, 39, 136 |
+| Unprocessed flowers | A mild leaf narcotic, weaker than the street version; withdrawal is real | statted as intoxicant `unprocessed-flowers` | 72, 79 |
+| Tuk'veer | Torean fruit spirit, drunk like a red wine; not a drug, but the setting's other intoxicant | statted as intoxicant `tuk-veer` | 86 |
 | Alcohol | Humans and Toreans drink; LeShaii have no tolerance for it and drink water | folded into traits | 138 |
-| Battle stimulants | Not named in the chapters read; do not invent a stat line for them yet | — | — |
+| Battle stimulants | Not named in the chapters read, so there is nothing canon to include — the opposite case from the entries above | — | — |
 
-No drug in the story has a stated game effect. If a campaign wants one, the smallest honest model is a one-use
-re-roll with a cost after the game, not a new subsystem.
+No drug in the story has a stated game effect, so each line in `INTOXICANTS` is a **proposal**: a one-scene benefit
+and a cost after it, never a new subsystem. The inclusion ruling keeps them in the book; a table that wants a dry
+campaign switches the `intoxicants` module off and loses nothing else.
 
 ## 6. Weapons added in the first pass
 
 Seven weapons were added so the story's gear has an id rather than a paragraph. All numbers are **proposal**, tuned
-against the existing scale (light laser WR 4, heavy laser WR 7, railgun WR 12).
+against the existing scale (light laser AP 4, heavy laser AP 7, railgun AP 12).
 
-| Id | Name | WR | Damage | Mass | Range (ground / space) | Why |
+| Id | Name | AP | Damage | Mass | Range (ground / space) | Why |
 | --- | --- | --- | --- | --- | --- | --- |
-| `rotary-autocannon` | 30mm Rotary Autocannon | 4 | 1 | 1.5 t | 3 km / 3 km | The Janissary's seven-barrel gun; better than a light autocannon, not a laser |
+| `rotary-autocannon` | 30mm Rotary Autocannon | 4 | 1 | 1.5 t | 3 km / 3 km | 30 mm rotary: the Megaera's and the pirate refits' gun; better than a light autocannon, not a laser. The Janissary's own twenty-millimetre revolving guns are the `light-autocannon` at 0.5 t each inclusive of ammunition (workbook) |
 | `flechette-rifle` | Flechette Rifle | 3 | 1 | 0.15 t | 1.2 km / — | BA-50; a marine long arm that can hurt an unarmoured torso |
-| `plasma-blade` | Plasma Blade | 9 | 4 | 3 t | 50 m / — | Mech melee; opens most side armour, useless at range |
-| `flamethrower` | Flamethrower | 5 | 2 | 3 t | 200 m / — | The anti-swarm answer; short, and dangerous to use in a building |
+| `plasma-blade` | Plasma Blade | 9 | 4 | 0.5 t | 50 m / — | Mech melee; opens most side armour, useless at range. Weight from the workbook's Lady Ren sheet, "0.5 tons each" |
+| `war-club` | War Club | 6 | 2 | 5 t | 50 m / — | Ten metres of CrCoNi alloy in both hands (chs. 16, 128); weight from the workbook's Janissary sheet |
+| `flamethrower` | Flamethrower | 5 | 2 | 1 t | 170 m / — | The anti-swarm answer; short, and dangerous to use in a building. Canon also gives an arm-mounted **gas-dispersal** riot variant that swaps the nozzles on the same mount, and rubber bullets for a Tyro — police tools the commandant refuses to send cadets out with (ch. 26) |
 | `ultrasonic-claws` | Ultrasonic Claws | 7 | 3 | 2 t | 50 m / — | Kotetsu aftermarket claws; a scout's ambush weapon |
 | `organic-lens-laser` | Organic-Lens Laser | 6 | 2 | 6 t | 4 km / 6 km | Na'xir bio-weapon; the heavy's two cannon and the hive's secondary |
 | `psi-rifle` | Psionic Rifle | 3 | 1 | 0.2 t | 1 km / — | LeShaii infantry weapon; the stun is a scenario rule, not extra damage |
@@ -131,7 +187,7 @@ same scale). Extrapolated entries are marked in the catalogue comment and here; 
 
 ### 7.2 Extrapolated from current equipment
 
-| Real-world analogue | Game entry | WR | Damage | Range | Why this line |
+| Real-world analogue | Game entry | AP | Damage | Range | Why this line |
 | --- | --- | --- | --- | --- | --- |
 | 5.56/7.62 mm squad automatic (M249 class) | `squad-automatic` | 2 | 1 | 0.8 km | The squad's base of fire; suppression, not penetration |
 | .50 cal heavy machine gun (M2 class) | `heavy-machine-gun` | 3 | 1 | 1.8 km | Light-vehicle and aircraft threat; still cannot open a mech's front |
@@ -145,8 +201,8 @@ same scale). Extrapolated entries are marked in the catalogue comment and here; 
 | 227 mm rocket artillery (M270 class) | `rocket-artillery` | 11 | 4 | 40 km | A barrage that covers a hex and its neighbours |
 | Man-portable ATGM (Javelin class) | `man-portable-missile` | 6 | 2 | 2 km | Canon as a rocket launcher; the infantry's one answer to armour |
 
-The calibration rule: squad weapons stop at WR 3, so a fire team cannot open a heavy mech's front (DR 10) in one
-shot. They strip side and rear armour, kill infantry and force morale checks. Artillery starts at WR 8, which is the
+The calibration rule: squad weapons stop at AP 3, so a fire team cannot open a heavy mech's front (AV 10) in one
+shot. They wear side and rear armour, kill infantry and force morale checks. Artillery starts at AP 8, which is the
 first thing that can crack a heavy from the front — and that is why it is off-table, slow, and scenario-limited.
 
 ### 7.3 The rules
@@ -162,7 +218,7 @@ first thing that can crack a heavy from the front — and that is why it is off-
    at 8 + its damage, whether or not the hit penetrated.
 5. **Ion and mines.** An ion hit drains one battery charge from the target. A mine weapon is laid as a hex marker
    with a strength instead of fired. Entering the hex triggers one mine automatically, with no attack roll: compare
-   its WR with the facing's DR, strip one DR if lower, or apply damage and roll a critical if equal or higher. One
+   its AP with the facing's AV, wear 0.1 AV if lower, or apply damage and roll a critical if equal or higher. One
    mine is consumed and the field is revealed. Resolve each unit in an area hex separately.
 6. **Battery budget.** A scenario gives each side a number of off-table barrages, called at the start of a turn and
    landing at the end of it. That is the whole counter-battery rule for now.
@@ -186,9 +242,9 @@ The story names Crow's Foot rockets in chapters 83–84: a mech missile that bre
 `crow-foot-rockets`, the mech-scale ground mine delivered by missile. Two further mines close the domain gap between
 infantry and naval play. Both are **proposal**, and the layout procedure is in `src/rules/mines.ts`.
 
-| Id | Name | Domain / terrain | WR | Damage | Mass | Per tonne | Traits | Why |
+| Id | Name | Domain / terrain | AP | Damage | Mass | Per tonne | Traits | Why |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `ground-mine` | Ground Mine | infantry / ground | 4 | 2 | 0.02 t | 50 | `mine`, `area`, `anti-personnel` | A 20 kg anti-personnel mine; strips a mech's DR, kills stands |
+| `ground-mine` | Ground Mine | infantry / ground | 4 | 2 | 0.02 t | 50 | `mine`, `area`, `anti-personnel` | A 20 kg anti-personnel mine; wears a mech's AV, kills stands |
 | `space-mine` | Space Mine | naval / space | 15 | 6 | 2 t | 5 | `mine`, `area`, `capital` | A capital mine that can open a warship's fore arc |
 | `crow-foot-rockets` | Crow's Foot Rockets | mech / ground | 4 | 1 | 0.5 t | 10 | `missile`, `mine` | The story's missile-delivered scatter mine |
 
@@ -201,25 +257,26 @@ at zero is spent. The separate low-gravity wall mines in chapter 84 are a story 
 | Item | Before | Now |
 | --- | --- | --- |
 | CO-4 laser rifle (12 km, ch. 129) | fluff | `co-4-laser-rifle` |
-| War club (ch. 128) | fluff | `war-club` |
+| War club | **Fielded**: the F-3 Janissary's ten-metre CrCoNi alloy club, held in both articulated hands (chs. 16, 128) | `war-club` |
 | Crow's Foot rockets (ch. 83–84) | mentioned | `crow-foot-rockets` |
 | Ground and space mines (this pass) | trait only, no rule | `ground-mine`, `space-mine`, plus `layMinefield` / `triggerMinefield` |
 | Bladestorm MIRV, Heavy Ion Rifle, DF-4 Erinyes | workbook only | `bladestorm-missile`, `heavy-ion-rifle`, threat `singularity-erinyes` |
 | RSiNC ceramic plate (ch. 61, 85) | fluff | armour type `rsinc` |
 | 127 mm Broadleaf artillery (workbook) | gap | `field-gun-127mm` |
 | BA-50, flechette pistol, 30 mm rotary | partly statted | `flechette-rifle`, `flechette-pistol`, `rotary-autocannon` |
-| Pronghorn IMV | fluff | `light-autocannon` mount, no chassis yet |
-| Plasma shield generator (ch. 73, 112) | fluff | still fluff: a defensive rule without a damage model to hang it on |
-| Adaptive camouflage, Astra Labs thrusters | fluff | unchanged; one is terrain, one is thrust points |
-| Medisynth, grav-trucks, VTOLs | fluff | unchanged: transport, not weapons |
+| Pronghorn IMV | statted | 20 t vehicle record, roof autocannon, 12 passengers, 72 km/h (mass and speed ours) |
+| Plasma shield generator (chs. 21, 73, 112) | statted | `plasma-shield-generator`, 2 t fitted equipment, battery-drain rule in §8 |
+| Adaptive camouflage, Astra Labs thrusters | fluff | `adaptive-camo` armour type; `astralabs-thrusters` fitted equipment |
+| Medisynth, grav-trucks, VTOLs | fluff | Saker VTOL statted; the Medisynth is still the open chassis (see §9); grav-trucks are transport, not weapons |
 
 ## 9. Gaps
 
-- **No vehicle designs of their own.** The Pronghorn has a weapon and a description, not a chassis record. A light
-  IMV and a Medisynth are the obvious next two.
+- **The Medisynth still has no chassis.** The Pronghorn IMV and the Saker VTOL now have vehicle and aircraft records;
+  the medical vehicle is the obvious next one.
 - **No ship classes beyond carrier, destroyer, courier and shuttle.** The pirate raider is a converted-destroyer
   profile, not a hull class.
-- **No cost for cybernetics, and no drug rules.** Spike exists; its effects do not.
+- **No cost for cybernetics.** Genemods and intoxicants now carry provisional effects (`src/data/kit.ts`); the
+  implants in `data/rpg.ts` still have no price.
 - **No separate points cost for support weapons.** Construction charges their mass, not their scarcity; a mortar and
   a machine gun are equally available to any stand.
 - **No counter-battery or ammunition-supply rule.** The battery budget is the placeholder.
@@ -229,7 +286,7 @@ at zero is spent. The separate low-gravity wall mines in chapter 84 are a story 
 1. Are the named manufacturers (Broadleaf, Thermic Labs, IMT, Kotetsu, Centauran Optics, Astra Labs, RSiNC) his, or
    flavour the story invented once? May we use them in the catalogue?
 2. Does a plasma blade run off the mech's batteries, as modelled, or off its own cell?
-3. What does spike do, and is it legal anywhere?
+3. Spike now has a provisional effect line. What should it actually do, and is it legal anywhere?
 4. Are flechette rifles standard for all marines, or only the Guard?
 5. Which ship classes does the fleet actually field, beyond carrier and destroyer?
 6. Do mortars and towed artillery exist in the setting, or is all artillery mech-mounted and ship-called?
@@ -241,3 +298,60 @@ Personnel: 37, 55, 56, 84, 100–104, 111–113, 121, 124, 127–130, 133, 135, 
 84, 95, 100, 112–118, 127–129. Ships: 18, 19, 23, 36, 93, 123, 131–139. Body work: 7, 17, 20, 27, 29, 64, 76, 89,
 138. Drugs: 72, 79, 86, 136, 138. Makers: 19, 23, 36, 42, 59, 61, 64, 73, 76, 84, 85, 95, 99–101, 108, 117, 127,
 129, 136; workbook.
+
+**Priced from the workbook.** These parts now carry sheet weights: `plasma-blade` 0.5 t, `war-club` 5 t,
+`flamethrower` 1 t at 170 m, `ultrasonic-claws` 0.5 t each, `co-4-laser-rifle` 4 t, `anti-missile` 0.5 t. Added from
+the sheets and not previously in the catalogue: `lb-1-laser-cannon` (4 t, the Myrmidon's arm gun),
+`colby-medium-laser` (4 t, the Erinyes), `artillery-127mm` (3 t, 24 km, forty rounds to the tonne), `afx-127mm-rifle`
+(3.5 t, the Myrmidon's handheld), `pulse-laser-heavy` (9 t, the Asura's prototype), `plasma-cannon` (8 t, Riptide and
+Leviathan) and `subsurface-aa-missiles` (1 t, 40 km, seven to the tonne). Armour types added: **adaptive camouflage**
+(Outrider), **Neo-Chobham** (Myrmidon), **4th-generation RSiNC with ablative coating** (Erinyes) and a **high-yield
+steel hull** (Riptide).
+
+### Fitted equipment
+
+Systems that are bolted on rather than fired now cost tonnage like weapons do. Three are priced from the sheets:
+
+| Item | Mass | Effect | Source |
+| --- | --- | --- | --- |
+| IMT Plasma Shield Generator | 2 t | Negates one blast wave per 5% of battery: a near-miss missile or artillery burst inside its 15 m bubble does no damage, and the referee charges the battery | Workbook, Lady Ren and Asura; ch. 21 |
+| Lasadyn Laser Designator | 1 t | Designates a target inside 27 km for laser-guided missiles; the designating unit may not fire that turn | Workbook, FS-2 Black Harrier |
+| Recon Sensor Suite | 1 t | Finds 'Mechs and vehicles eight to nine kilometres out, and identifies a hidden unit at four | chs. 68, 135 |
+
+Cassie's Janissary carries the shield and spends the two tonnes: **48.1 t of 55**. The Asura carries one too, as does
+the workbook's refit sheet.
+
+## 12. Optional modules — the inclusion ruling
+
+Ruling, 1 December 2026: **when in doubt, include it.** A mechanic that is written can be switched off; one that was
+never written has to be rediscovered from the capture. So every named item above has a record, and every record that
+is not core names the module that carries it. The registry is `src/rules/extensions.ts`: `Ruleset` is a table's set of
+explicit choices, and `isEnabled` / `withExtension` / `activeExtensions` read and write it. Everything is **on by
+default** — canon first — and switching a module off is how a table pulls a mechanic it does not want.
+
+| Module | What it carries | Without it |
+| --- | --- | --- |
+| `modular-loadout` | fixed versus pod mounts, `withPodLoad` | every mount is fixed |
+| `fitted-equipment` | shields, designators, recon suites, drop packs, Astra Labs thrusters | only guns and armour cost tonnage |
+| `field-kit` | Guard exosuits, knives, formalwear, medkits, guard drones, shackled AI, oxygen, rations, riot gas | a character carries a rifle and nothing else with a rule |
+| `genemods` | `GENEMODS` in `src/data/kit.ts` | implants are the only way to change a body |
+| `intoxicants` | spike, unprocessed flowers, Tuk'veer, death root | drugs and drink stay colour |
+| `legacy-chassis` | R-2 Skiritai, F-2 Tagma | current-generation records only |
+| `civilian-hulls` | the ISS Courier | warships only |
+| `support-fire` | spotting, ranging shots, barrages, the battery budget (`support.ts`) | no off-table fire |
+| `mines` | `layMinefield` / `triggerMinefield`, Crow's Foot rockets | mines are catalogue entries with no laying rule |
+| `psionics` | LeShaii powers, the psi-rifle's stun, the Pulsar interface | psychic abilities are narrative only |
+| `spare-tonnage` | unspent budget as battery life, top speed and handling | unused mass buys nothing |
+| `load-balance` | left/right mount sides and the lopsided-load finding | every mount counts as central |
+
+```ts
+import { DEFAULT_RULESET, isEnabled, withExtension, equipmentFor } from "./rules";
+
+const historical = withExtension(DEFAULT_RULESET, "genemods", false);
+isEnabled(historical, "genemods"); // false
+equipmentFor(withExtension(DEFAULT_RULESET, "fitted-equipment", false)); // no shield, no drop pack
+```
+
+A record's module is a field on the record (`extension`), not a second list: `weaponsFor`, `equipmentFor`,
+`armourTypesAvailable`, `sampleUnitsFor` and `availableUnder` filter the same arrays the rules maths uses, so a
+switched-off item disappears from the builder without changing any number that is still in play.

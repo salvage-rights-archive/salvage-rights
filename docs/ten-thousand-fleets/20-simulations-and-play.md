@@ -1,0 +1,129 @@
+# 19 · The simulations, and how our play compares
+
+The academy's simulator scenes are the closest thing the serial has to a tabletop session, and they are unusually
+detailed. This file records what a simulation is and is not in the story (chs. 22–88, 135), then compares it with
+what `ui/PlayPage.tsx` actually does. Where we differ, it says whether that is a decision or a gap.
+
+## 1. The room and the kit
+
+- **Simulator hall, Bachman Training Center.** Two sunken bays three metres below a central catwalk, "lines of
+  simulator pods extended, one after the other, to either side, every one attended by a corpsman from the
+  infirmary" (ch. 23).
+- **Pods** are spheres open at the back, a pilot's seat inside, five-point harness, flat screen on a stalk, control
+  sticks with the left trigger on autocannons and the right on lasers (chs. 23, 24, 31).
+- **Corpsman monitoring** before, during and after connection, with an emergency disconnect for irregularities
+  (ch. 23); the first connection of the year is monitored as a matter of course (ch. 135). Libby tells the class
+  that fewer than **one percent** of candidates have trouble connecting; Iceni, who has the records, says the true
+  rate is **0.49 percent** — one cadet in two hundred (ch. 23).
+- **Pods are networked.** Two cadets fight each other across pods over comms (ch. 36); a squad of four shares a
+  scenario (ch. 73).
+- **Booking.** An upperclassman who has tested out on both the **Tyro and the Janissary** may sign up for simulator
+  time without an instructor's permission, and may extend that privilege to underclassmen — no regulation forbids it
+  (ch. 36: Vijay Iyer does exactly this for Arc). Open pods are scarce, so what people get are early mornings and late
+  evenings, in **two-hour blocks**.
+
+## 2. What a session looks like
+
+1. **Brief.** The instructor or the referee AI states the mission and the forces: Skuld gives Arc "the same troops
+   and equipment as the field commander was given… facing the same forces, with only the information our ground
+   commanders actually had" (ch. 55). Kekoa: "Each squad will be deployed to a simulated island. Your goal will be
+   to protect the designated facility… I've removed the standard long-range missiles from your designated enemy"
+   (ch. 73).
+2. **Countdown.** "Thirty seconds until the scenario begins… Your task is to defend the landing strip, repair and
+   refuel facilities" — with the objective marked on the map (ch. 73).
+3. **Play.** Fully immersed: the cadet sees from the 'Mech's optics, with a wireframe damage display, battery
+   percentage, ammunition counts, a targeting reticule and an overhead map at the edges of vision (chs. 24, 31, 48).
+4. **The first session's course**, in the order the training programme sets it: flat meadow with a waypoint, then
+   uphill and downhill, then boulders, then a lakeshore where the sand gives way under the feet (ch. 24). The
+   training Tyro carries **no weapons at all**, shoulder hardpoints included, and the cadet's first task is to stand
+   up. Falling damages armour by location — the story's example is a fall that ruins **6 percent** of the right arm's
+   RSiNC plating for **3 percent** of effective torso armour and **4 percent** on the right leg — and the programme
+   resets the machine once the damage stops it walking (ch. 24).
+5. **Debrief and score.** Skuld appears at the end and gives the score immediately (ch. 80). Objectives decide it, not
+   kills: Arc says of the Na'xir probe, "we didn't destroy the hive, but that wasn't the point… we did that. We beat
+   the initial scouting patrol, then beat the response team, and got eyes on both the hive and the oxygen generating
+   vines" (ch. 56).
+
+**The ch. 36 duel, as a worked example.** Two pods, one cadet each, two hundred metres apart in native Vidakan jungle:
+canopy overhead, a ravine with a river in it, death root spilling over the edge, tree cats thrown in and spiked
+terrors held back for a later run. Cassie's Tyro drops off Iceni's radar entirely when she uses the riverbed as a
+trench — canopy degrades radar and the ravine takes her out of it — and she finishes with a plasma blade driven into
+the centre torso. Cassie asked for a blade for each of them, and Iyer approved it. The lesson the chapter draws is not
+tactical: Arc can read what she is doing and still cannot move the machine fast enough to answer it, which is the gap
+between years of practice and none.
+
+## 3. What a simulation can do
+
+| Capability | Evidence | Chapter |
+| --- | --- | --- |
+| Full sensory substitution — the 'Mech's body becomes yours | "he was a pounding heartbeat… thirty-five tons of electronics"; disconnecting is "just as jarring" | 24, 135 |
+| Change terrain mid-scenario | "the simulation shimmered. Wide, sweeping plains… faded out of existence, to be replaced by the thick trunks of native Vidakan trees" | 36 |
+| Run historical scenarios with only the information the commander had | Admiral Wai's ground-probe; "only the information our ground commanders actually had" | 55 |
+| Freeze, rewind, slow motion, fast forward | "Freeze simulation… Back up and play that again for me at one-tenth speed"; "fast forward this simulation to the first point of contact" | 55, 56 |
+| Reset and retry, unlimited between classes | "you may also reset from the beginning as many times as you would like, between now and the end of the class" | 55 |
+| Score each attempt and compare times | "the score earned in your single attempt will stand"; Kievit "had a much faster time… as fast as any time I'm aware of, counting fleet war-games" | 80, 56 |
+| Accommodate a custom machine and fudged physics | a Culverin given a Kestrel's missile load and "unlimited ammunition"; "while it's useful for a simulation to obey the laws of physics, it isn't strictly speaking necessary" | 48 |
+| Test a loadout before touching the hangar | "a lot less time consuming to test out a different weapons loadout in a sim… before ever picking a wrench up" | 48 |
+| Oppose cadets with cadets, or with scripted enemies | "Pairs or teams of cadets were set against simulated opponents, or even against each other" | 62 |
+| Referee the rules | Skuld refuses a loadout change that would give an unfair advantage; grants it once the default scenario is beaten | 56 |
+| End itself on a condition | "The simulation has determined that we are taking on water… Simulation ending" | 73 |
+| Zero-g, low-g and drop scenarios | Chel at "just under one sixth of a g"; simulated air drops with detachable thruster packs | 48, 58 |
+
+## 4. What a simulation cannot do
+
+| Limit | Evidence | Chapter |
+| --- | --- | --- |
+| Replace the real machine | "There was a weight to the Tyro that any computer, no matter how good, couldn't entirely fake"; the sim "just didn't do justice to an actual mech" | 76, 62 |
+| Let the AI fight | the fire prohibition holds inside the sim too — "An AI cannot make the decision to fire a weapon" | 31 |
+| Give an exam attempt twice | "You will run the simulation once, and once only. The score earned in your single attempt will stand" | 80 |
+| Let the AI help in an exam | "I am explicitly forbidden from offering you any aid during your examinations" | 80 |
+| Model everything about a pilot | C'rise's pod adds "points of interaction to the default scenario… It isn't quite the same as real life" | 73 |
+| Work without concessions for the unmodified | "The basic sims automate a lot of things for people who don't have neural lace… Balance, for one thing" | 23 |
+| Kill anyone | "It was a simulation, and none of these soldiers were real" | 56 |
+
+## 5. Tacticalis is canon, and it is the game we are building
+
+Ch. 54, Professor DeVault's lecture: tactical simulations "are widely considered to have been invented almost
+eleven-hundred years ago, in the long defunct nation-state of Prussia… Some of the earliest iterations used grids of
+squares, and later hexagons or rulers. There might be a referee, for double blind rules, or dice to simulate random
+chance. Many of you may even be familiar with **Tacticalis, the wargame sponsored by the emperor himself**. We have
+two tournament winners with us here this morning."
+
+So the tabletop game in the setting is hex-based, diced, refereed, and played for score. That is what `PlayPage`
+implements.
+
+## 6. How our play compares
+
+| Canon feature | Ours | Status |
+| --- | --- | --- |
+| Hexes and rulers | Hex grid, `rules/hex.ts`, ranges in hexes | **Match** |
+| Dice for chance | `rules/dice.ts`, one roll per attack, morale and critical | **Match** |
+| A referee | none; the table referees itself | **Gap** (deliberate: no software adjudicator) |
+| Double-blind rules | line of sight and cover only; both sides visible on one screen | **Gap** |
+| A stated mission and objectives | scenario brief: budget, deployment, objectives list | **Match** |
+| A turn limit, and a call when time is up | `scenario.turnLimit`; "Time is up. Check the objectives and call the winner." | **Match** |
+| A score after the attempt | **added 1 December**: a debrief line under the objectives — objectives met, turns spent, hulls lost, and the verdict | **Match, new** |
+| Speed as the tiebreak | turns spent are reported against the limit; nothing ranks two runs | **Partial** |
+| Survivors as the measure | hulls lost are counted (destroyed or abandoned); no civilian or objective-value conversion | **Partial** |
+| Freeze, rewind, slow motion | none — a table cannot rewind | **N/A** |
+| Reset and retry | none; the log records one run | **Gap** (a deliberate one: our log is the record) |
+| Custom loadouts, fudged physics | the builder and the scenario budget already allow custom machines | **Match** |
+| AI refusing to fire | the AI is a tracker, not a combatant; every shot is a human decision at the table | **Match in spirit** |
+| Squad call signs and comms | none | **Gap** (out of scope for a table aid) |
+
+The one behaviour we now share with canon that we did not before is the **debrief**: `rules/debrief.ts` reads the
+result off the table the way Skuld does — objectives first, then turns, then losses — and prints one line, with the
+same refusal to soften a result once the attempt is over.
+
+## 7. Deliberate differences
+
+Two canonical behaviours are left out on purpose, and it is worth writing down why:
+
+- **No reset.** Canon's classroom lets a cadet run a scenario twenty times; its exams allow one attempt. We cannot
+  tell which a given table is doing, and a reset button on a live battle log invites erasing a real game. If a group
+  wants the exam rule, the debrief line already says the score stands.
+- **No referee AI.** Skuld is a character, not a rule. Putting adjudication in the app would mean the app overruling
+  the table on line of sight, cover or a disputed arc — exactly the arguments the game is for.
+
+If either should change, it needs a decision from the setting's owner about what a tournament game is scored on —
+the serial gives the shape (objectives, time, survivors) but never a points table.

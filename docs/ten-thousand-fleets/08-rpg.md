@@ -96,7 +96,35 @@ ours.
 
 | Rank       | Experience | What it means                                      |
 | ---------- | ---------- | -------------------------------------------------- |
-| Cadet      | 0          | Four years at the Imperial Mech Academy on Vidako  |
+| Cadet      | 0          | Four years at the Imperial Mech Academy on Vidako; the space-based track opens only to cadets who can pull more than 5 g without passing out (ch. 6) |
+
+**Merits, in canon numbers.** A passed course is worth up to **50 merits** by grade; five courses a semester, two
+semesters a year, so a perfect year is **2,000 merits**. One genetic treatment from the infirmary costs **1,000
+merits** — two perfect years buys one. Best time on the obstacle course is **10**, a guest lecture after supper is
+**20**, and upperclassmen earn merits for running the drills (ch. 9) and for **working in the infirmary** on the side (ch. 43). Small things count too: **making his bed every
+morning** through Hard Burn had earned Arc **forty-two** merits by the first day of classes, out of a total of
+**one hundred and thirty-two** — a little over a tenth of a genetic treatment, which matches the thousand-credit
+figure above (ch. 22). By the end of that week he is at **one hundred and eighty-two**, and the fifty-merit jump is
+exactly what Commandant Marlowe paid him for the street rescue (chs. 26, 29) — the ledger keeps adding up. Piloting earns its own: **running** in a simulator pod, as opposed to walking, is worth
+**ten merits** on the record (ch. 23), and a **patrol into the jungle** pays them too, which is why Arc takes
+Iyer's offer as a step toward graduation rather than a risk (ch. 35). The palace trip paid **one hundred merits** to each of them, "the equivalent of acing two academic courses", which
+put Arc just shy of **three hundred** — and the thing he wanted, the **Hyper Efficient Brain Flush** retrovirus
+against exhaustion, costs the same **one thousand** as any other genetic treatment, so the gap cannot be closed in
+the time he has (ch. 36). Room inspections go from daily to random once Hard Burn ends, so that particular drip slows.
+The exchange rate is the setting's; we do not yet model a merits ledger, and adding one is a feature decision
+rather than a transcription.
+
+**G-force tolerance.** Derived from Fitness, never stored: `3.5 + 0.4 × Fitness`, capped at 9 g. Fitness 3 — the
+human baseline — is 4.7 g, which is Arc's measured figure (ch. 6); Fitness 5 is Cassie's 5.5 g (ch. 7); the ceiling
+is the 9 g a veteran pilot can pull beyond grav-field compensation (ch. 7). **More than 5 g** clears the space-based
+track; at 5 g or below the cadet is placed in ground-based training, which is what happens to Arc unless he builds
+the body to carry it. Arc's own figure moves: **4.7 g** at the start of term (ch. 6) and **4.9 g** by November (ch. 45),
+with the year-end requirement being five. The slope between the three canon figures is ours and awaits playtest.
+
+**A worked sheet.** Ch. 45 prints Arc's assessment: age 18, Cadet 4th Class, Cardiac Health 51st percentile, Cognitive
+Processing Speed **99.9th** (asterisked in the display, unexplained), Hand Eye Coordination 66th, Reflexes 50th, Spatial
+Intelligence 92nd, Strength 48th, G-Force Tolerance 4.9, genetic modifications none, qualification T-3 Tyro. It is a good
+check on the model: the cadet who wins a strategy tournament and cannot yet take five g.
 | Ensign     | 20         | A first billet, a lance that is not a simulator    |
 | Lieutenant | 50         | A lance of your own, and the names that go with it |
 | Captain    | 100        | A ship, a crew, and a captain's responsibility     |

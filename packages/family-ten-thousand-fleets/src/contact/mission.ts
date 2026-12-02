@@ -120,9 +120,9 @@ const FALLBACK: UnitDesign = {
   weapons: [{ weaponId: RIFLE_ID, count: 3 }],
   transport: 1,
   defence: {
-    front: { rating: 2, integrity: 1 },
-    side: { rating: 2, integrity: 1 },
-    rear: { rating: 1, integrity: 1 },
+    front: { av: 2, integrity: 1 },
+    side: { av: 2, integrity: 1 },
+    rear: { av: 1, integrity: 1 },
   },
   arcs: ["front", "side", "rear"],
   criticals: [],
@@ -132,7 +132,7 @@ const FALLBACK: UnitDesign = {
 
 const standDesign = (): UnitDesign => DESIGN ?? FALLBACK;
 
-const BLANK_DEFENCE: Defence = { rating: 1, integrity: 1 };
+const BLANK_DEFENCE: Defence = { av: 1, integrity: 1 };
 
 const defenceOfDesign = (design: UnitDesign): GroundDefence => ({
   front: design.defence.front ?? BLANK_DEFENCE,
@@ -477,12 +477,12 @@ export const resultOf = (state: MissionState, meta: ResultMeta): ContactResult =
       const before = stand.baseDefence[arc];
       const after = stand.defence[arc];
       if (before === undefined || after === undefined) return [];
-      if (after.rating === before.rating && after.integrity === before.integrity) return [];
+      if (after.av === before.av && after.integrity === before.integrity) return [];
       return [
         {
           unitId: stand.design.id,
           arc,
-          rating: after.rating,
+          av: after.av,
           integrity: after.integrity,
           criticals: [],
           destroyed: stand.troopers <= 0,

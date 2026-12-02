@@ -323,6 +323,21 @@
     margin: 0.75rem 0 0;
     padding: 0;
   }
+
+  // The centre torso, where the pilot sits. Dashed so it reads as a marked location, not armour.
+  &__cockpit {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-dasharray: 5 3;
+  }
+
+  &__systems {
+    margin: 0.5rem 0 0;
+    font-size: 0.8rem;
+    text-align: center;
+    color: var(--tkf-muted);
+  }
 }
 
 .tkf-arc {

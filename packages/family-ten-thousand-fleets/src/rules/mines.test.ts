@@ -74,7 +74,7 @@ describe("mine weapons", () => {
 });
 
 describe("triggering a minefield", () => {
-  it("does not roll to hit: a ground mine strips a Tyro's front when its WR is lower", () => {
+  it("does not roll to hit: a ground mine wears 0.1 AV off a Tyro's front when its AP is lower", () => {
     const field = layMinefield({
       id: "field-1",
       weaponId: "ground-mine",
@@ -87,7 +87,7 @@ describe("triggering a minefield", () => {
     const result = triggerMinefield({ minefield: field, target: tyro(), facing: "front" });
     expect(result?.penetrated).toBe(false);
     expect(result?.damage).toBe(0);
-    expect(result?.defenceAfter).toEqual({ rating: 4, integrity: 3 });
+    expect(result?.defenceAfter).toEqual({ av: 4.9, integrity: 3 });
     expect(result?.minefield).toMatchObject({
       strength: 2,
       armed: true,
@@ -95,7 +95,7 @@ describe("triggering a minefield", () => {
     });
   });
 
-  it("does damage when the rating reaches the armour, and rolls a critical", () => {
+  it("does damage when the AP reaches the AV, and rolls a critical", () => {
     const field = layMinefield({
       id: "field-2",
       weaponId: "ground-mine",
@@ -110,14 +110,14 @@ describe("triggering a minefield", () => {
       minefield: field,
       target: {
         ...target,
-        defence: { ...target.defence, side: { rating: 4, integrity: 3 } },
+        defence: { ...target.defence, side: { av: 4, integrity: 3 } },
       },
       facing: "side",
       rng: scripted([0.1, 0.1]),
     });
     expect(result?.penetrated).toBe(true);
     expect(result?.damage).toBe(2);
-    expect(result?.defenceAfter).toEqual({ rating: 4, integrity: 1 });
+    expect(result?.defenceAfter).toEqual({ av: 4, integrity: 1 });
     expect(result?.critical).toBe("weapon");
     expect(result?.minefield).toMatchObject({
       strength: 1,

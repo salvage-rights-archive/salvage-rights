@@ -1,5 +1,5 @@
 // The first-person layer moves the dice off the player's hands without changing a number the table prints. One
-// trigger pull is one tabletop attack: the same `resolveAttack`, the same WR/DR gate, the same cluster roll. What the
+// trigger pull is one tabletop attack: the same `resolveAttack`, the same AP/AV gate, the same cluster roll. What the
 // renderer needs on top of that is only the burst, the dispersion cone and the touch aim assist, and all three are
 // pure functions here so they can be tested without a GPU.
 import { weaponById } from "../rules/catalog";

@@ -27,7 +27,7 @@ export interface PilotRace {
   readonly provisional: boolean;
   /** The unit classes this race can pilot. */
   readonly classes: readonly UnitClass[];
-  /** One or two traits, all proposal. */
+  /** Two or three traits, all proposal. */
   readonly traits: readonly PilotTrait[];
   readonly notes: string;
 }
@@ -125,6 +125,15 @@ export const PILOT_RACES: readonly PilotRace[] = [
           "Cannot take cybernetics or use neural lace; flies psionic-interface mechs only.",
         proposal: true,
       },
+      {
+        // Canon: a LeShaii cannot switch the sense off — "It's very loud, here… I can hardly avoid hearing it, even
+        // when I try" (ch. 27), and a disciplined mind is the defence (chs. 47, 88). The numbers are a proposal.
+        id: "psycher",
+        name: "Psycher",
+        effect:
+          "Reads minds without a check: the referee tells you when a hidden unit is within 6 hexes, and roughly how many minds it has. In a crowd, a mindstorm or under psychic attack, pass a Piloting check at −1 or lose 1 Gunnery until you move clear.",
+        proposal: true,
+      },
     ],
     notes:
       "Crustacean-descended psychers. Their mechs use a psionic interface; standard neural lace has never been implanted in one of them.",
@@ -199,6 +208,32 @@ export interface PilotSkills {
   readonly piloting: number;
 }
 
+/**
+ * G-force tolerance: the number the academy gates the space-based track on, and the only figure in canon that can
+ * stop a cadet flying a Kestrel. The scale is the setting's, not ours: **5 g** is the entry gate for a Kestrel or a
+ * Leviathan and Doctor Seung will not clear a cadet below it (ch. 6); Cassie measures **5.5 g** (ch. 7); a veteran
+ * pilot can pull **9 g** beyond grav-field compensation (ch. 7). What we add is how the body stat produces it: the
+ * human baseline of Fitness 3 gives 4.7 g — exactly Arc's measured figure on his own sheet — and each point of
+ * Fitness is worth 0.4 g.
+ */
+export const G_TOLERANCE_BASE = 3.5;
+export const G_TOLERANCE_PER_FITNESS = 0.4;
+export const G_TOLERANCE_CEILING = 9;
+export const SPACE_TRACK_MIN_G = 5;
+export const FITNESS_BASELINE = 3;
+
+/** Tolerance for a Fitness score, plus any gene-mod or conditioning bonus the table allows. Never past canon's 9 g. */
+export const gToleranceFor = (fitness: number, bonus = 0): number => {
+  const body = Number.isFinite(fitness) ? fitness : FITNESS_BASELINE;
+  const extra = Number.isFinite(bonus) ? bonus : 0;
+  const raw = G_TOLERANCE_BASE + G_TOLERANCE_PER_FITNESS * body + extra;
+  return Math.max(1, Math.min(G_TOLERANCE_CEILING, Math.round(raw * 10) / 10));
+};
+
+/** The space-based track needs **more than** 5 g; a mid-figure body does not clear it. */
+export const meetsSpaceTrack = (fitness: number, bonus = 0): boolean =>
+  gToleranceFor(fitness, bonus) > SPACE_TRACK_MIN_G;
+
 /** The optional role-playing layer. Absent means the table plays the base record. */
 export interface PilotRpg {
   readonly skills: readonly {
@@ -215,6 +250,11 @@ export interface Pilot {
   readonly raceId: PilotRaceId;
   /** Always present, with or without the RPG layer. */
   readonly skills: PilotSkills;
+  /**
+   * The body stat the g-force gate reads, on the same 1–9 scale as the roleplaying layer's Fitness. Absent means
+   * the human baseline of 3, which is 4.7 g — under the space-track gate.
+   */
+  readonly fitness?: number;
   /** At most one power. A psychic cannot take cybernetics. */
   readonly psychic?: PsychicPowerId;
   /** Psychics do not take cybernetics. */
@@ -259,6 +299,7 @@ export const blankPilot = (id: string = crypto.randomUUID()): Pilot => ({
   name: "",
   raceId: "human",
   skills: { gunnery: DEFAULT_SKILL, piloting: DEFAULT_SKILL },
+  fitness: FITNESS_BASELINE,
 });
 
 /**
@@ -277,6 +318,10 @@ export const normalisePilot = (pilot: Pilot): Pilot => {
       gunnery: clampSkill(pilot.skills.gunnery),
       piloting: clampSkill(pilot.skills.piloting),
     },
+    fitness:
+      pilot.fitness === undefined || !Number.isFinite(pilot.fitness)
+        ? FITNESS_BASELINE
+        : Math.max(1, Math.min(9, Math.round(pilot.fitness))),
     psychic,
     cybernetics:
       psychic === undefined && !navigator ? pilot.cybernetics : undefined,
@@ -321,6 +366,7 @@ export const pilotSummary = (pilot: Pilot): string[] => {
   const lines = [
     `${pilotLabel(pilot)} — ${race?.name ?? "Unknown race"}${race?.provisional === true ? " (provisional)" : ""}`,
     `Gunnery ${String(pilot.skills.gunnery)}, Piloting ${String(pilot.skills.piloting)}`,
+    `Fitness ${String(pilot.fitness ?? FITNESS_BASELINE)}, g-force tolerance ${gToleranceFor(pilot.fitness ?? FITNESS_BASELINE).toFixed(1)} g${meetsSpaceTrack(pilot.fitness ?? FITNESS_BASELINE) ? " — cleared for the space track" : ` — under the ${String(SPACE_TRACK_MIN_G)} g space-track gate`}`,
   ];
   for (const trait of race?.traits ?? [])
     lines.push(`Trait: ${trait.name} — ${trait.effect}`);

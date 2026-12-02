@@ -31,7 +31,7 @@ const contact: Contact = {
     {
       unitId: "marine-squad",
       design: marine,
-      defence: marine.defence as Record<string, { rating: number; integrity: number }>,
+      defence: marine.defence as Record<string, { av: number; integrity: number }>,
       counters: { battery: 0, ammo: { "infantry-rifle": 1200 } },
       morale: "steady",
       troopers: 4,
@@ -41,7 +41,7 @@ const contact: Contact = {
     {
       unitId: "t3-tyro",
       design: tyro,
-      defence: tyro.defence as Record<string, { rating: number; integrity: number }>,
+      defence: tyro.defence as Record<string, { av: number; integrity: number }>,
       counters: { battery: 3, ammo: { "light-autocannon": 1200 } },
       morale: "steady",
       heading: 3,
@@ -65,7 +65,7 @@ const result: ContactResult = {
     {
       unitId: "t3-tyro",
       arc: "front",
-      rating: 4,
+      av: 4,
       integrity: 1,
       criticals: ["sensors"],
       destroyed: false,

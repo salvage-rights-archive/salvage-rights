@@ -7,7 +7,9 @@ same mass budget, whether it walks, rolls, flies, or burns for the outer system.
 
 ## Why mass-based
 
-The workbook already builds 'Mechs this way. A T-3 Tyro is 35 tonnes, 16 m tall, carries four light
+The workbook already builds 'Mechs this way, and chapter 24 confirms the two figures a reader can check from the
+cockpit: the Tyro stands on feet "built sturdy enough to support thirty-five tons", and a cadet in the pod looks
+down on the world "from a height of approximately sixteen meters". A T-3 Tyro is 35 tonnes, 16 m tall, carries four light
 hardpoints, two autocannon, two light lasers, four solid-state batteries, and RSiNC light armour. A
 Culverin is 70 tonnes and a Kestrel is 80 tonnes, with eight battery packs and eight tonnes of
 thruster fuel. Mass explains why a Culverin cannot carry a Kestrel's thruster package, and why a
@@ -45,15 +47,22 @@ entries differ by class; the order does not.
 
 | Class | Mass | Height | Chassis mass fraction | Max AV per location |
 | --- | --- | --- | --- | --- |
-| Light | 20–35 t | 12–18 m | 55–60% | mass ÷ 7 |
-| Medium | 40–55 t | 16–22 m | 55–60% | mass ÷ 7 |
-| Heavy | 60–75 t | 20–26 m | 55–60% | mass ÷ 7 |
-| Assault | 80–100 t | 24–30 m | 50–60% | mass ÷ 7 |
+| Light | 20–35 t | 12–18 m | 22% + 1% per km/h of walk | mass ÷ 7 |
+| Medium | 40–55 t | 16–22 m | 22% + 1% per km/h of walk | mass ÷ 7 |
+| Heavy | 60–75 t | 20–26 m | 22% + 1% per km/h of walk | mass ÷ 7 |
+| Assault | 80–100 t | 24–30 m | 22% + 1% per km/h of walk | mass ÷ 7 |
 
 The workbook's 35-tonne Tyro, 70-tonne Culverin, and 80-tonne Kestrel fit these bands. Chassis mass
 includes structure, myomer, cockpit framing, and the walking engine. A zero-G chassis is 30–35% of
-mass instead of 55–60%, because it has no legs or ground drivetrain; the saved mass goes into
-thrusters and fuel.
+mass because it has no legs or ground drivetrain; the saved mass goes into thrusters and fuel.
+
+**Why the fraction is 22% and not 55%.** An earlier draft used 55–60%, which reads plausible and is wrong. The
+workbook prices the F-3 Janissary's armament at **19 tonnes** — a 5 t plasma accelerator, four 2 t L-27 lasers, a 1 t
+flamethrower and a 5 t war club — on a 55 t chassis with six batteries and RSiNC medium armour. A 55–60% frame
+spends 30 t on structure alone, leaving 25 t for armour, guns, power and support, so the canon machine came out over
+budget every time; and Cassie's refit, with two plasma blades and a plasma shield generator, could not be built at
+all. At 22% + 1% per km/h the Janissary comes to **52.4 t** and the Sabran refit to **45.4 t**, both legal with room
+for a mission load. The old band was ours, not the workbook's, and the canon sheets are the test it failed.
 
 **Battery banks.** One bank per ten tonnes of chassis, rounded to the nearest; each bank holds 100
 charge and masses about one tonne (the Tyro's four packs total 3.5 t).
@@ -72,11 +81,11 @@ armour within its chassis fraction:
 
 | Walk speed | Chassis fraction |
 | --- | --- |
-| 10 km/h | 55% |
-| 15 km/h | 60% |
-| 20 km/h | 65% |
-| 30 km/h | 75% |
-| 40 km/h | 85% |
+| 10 km/h | 32% |
+| 15 km/h | 37% |
+| 20 km/h | 42% |
+| 30 km/h | 52% |
+| 40 km/h | 62% (cap) |
 
 Zero-G 'Mechs instead buy **thruster points**: one tonne of thruster hardware gives one thrust
 point per turn at full burn; one tonne of fuel gives four thrust points of endurance. A Kestrel's
@@ -208,6 +217,45 @@ table-range answer.
 The Kestrel is a dogfighter: 32 thrust points is eight turns of full burn at four points a turn, and its heavy
 lasers are AP 7, enough to threaten another 'Mech but not a warship. That is why the Leviathan exists.
 
+### 2.10 Spare tonnage and balance
+
+A design does not have to spend its budget. That was already legal; what it **buys** is now a rule (`spare-tonnage`,
+on by default). A machine under its budget is carrying less frame, less plate and fewer guns than it could, so it is
+lighter and livelier:
+
+| Bonus | Rate | Cap |
+| --- | --- | --- |
+| Battery endurance | +1 charge per spare tonne, 'Mechs only | +6 |
+| Top speed | +5% of the sheet speed per 10% of budget spare | +20% |
+| Handling | +1 to Piloting checks at 10% spare or more | +1 |
+
+The speed bonus is real in play: `baseMp` reads `effectiveSpeedKph`, not the sheet figure, so a scout with 40% of its
+budget free moves a hex further. Battery charges and handling are printed for the table; the handling bonus is applied
+to Piloting checks by the referee, because no single check in the engine owns it.
+
+The trade is the whole point: every tonne spare is a tonne not spent on armour or guns. An underweight machine is not
+a free upgrade, it is a different bet.
+
+**Which sort of underweight is it?** More than a quarter of the budget unspent usually means a record is missing kit,
+not that the machine was built light. `spareCapacity` says so in an `advisory` string and the builder prints it beside
+the bonus; the finding list stays reserved for illegal designs. The bonus still applies — canon machines really are
+lighter than their frame — but the note asks the question before a table believes the number.
+
+**Balance** (`load-balance`, also on). Mounts may declare a side — `left`, `right` or `centre`; an undeclared mount is
+central and cannot unbalance anything. `loadBalance` adds the declared mass on each side and reports the difference. A
+machine is lopsided when one side carries **more than a tonne and more than 10%** of the side-mounted mass. The
+validator raises a `balance` finding, and the machine loses the handling bonus until the load is trimmed or the other
+side is loaded to match.
+
+```ts
+spareCapacity(design); // { tons, fraction, batteryCharges, speedBonusKph, handlingBonus }
+loadBalance(design);   // { left, right, centre, imbalanceTons, heavySide, balanced }
+```
+
+Both are modules: switch `spare-tonnage` off and unused mass buys nothing; switch `load-balance` off and every mount
+is central. Existing records declare no sides, so the balance rule only applies once a builder or a record says where
+a mount sits.
+
 ## 3. Infantry
 
 Infantry is built per squad, not per trooper, to keep the table manageable.
@@ -277,10 +325,16 @@ squad and a boarding tube; a shuttle carries cargo.
 | Class | Mass | Sections | Crew | Typical weapons |
 | --- | --- | --- | --- | --- |
 | Corvette | 1,000–5,000 t | 4 | 20–60 | 2 naval lasers, point defence |
-| Destroyer | 10,000–30,000 t | 6 | 80–200 | 4 naval lasers, missiles, railgun |
-| Carrier | 80,000–150,000 t | 6 | 500–1,500 | Point defence, missiles, hangar |
-| Battleship | 100,000–250,000 t | 6 | 800–2,000 | Spinal cannon, naval lasers, missiles |
+| Frigate | 5,000–10,000 t | 6 | 40–120 | Naval laser, missiles, point defence |
+| Destroyer | 10,000–30,000 t | 6 | 80–200 | Naval laser, missiles, railgun |
+| Carrier | **200,000 t** | 6 | 500–1,500 | Point defence, missiles, hangar |
+| Battleship | 250,000–400,000 t | 6 | 800–2,000 | Spinal cannon, naval lasers, missiles |
 | Hive ship (Na'xir) | 300,000 t | 6 | — | Spinal cannon, organic lenses, pods |
+
+Mass anchors from the story: the carrier is 200,000 t because a hive ship is "about three-hundred thousand
+ tons" and "about fifty percent more than our current carriers" (ch. 139); a destroyer is 15,000 t (ch. 19);
+a frigate is 8,000 t, the *Olybrius* pattern, sixty marines and forty-eight missiles (ch. 135). The frigate
+and battleship bands are ours, and the destroyer band runs wide so one class covers 15,000 t hulls and larger.
 
 **Mass budget.** A warship spends roughly 40% on hull and drives, 20% on armour, 15% on weapons,
 15% on fuel, and 10% on crew, hangars, and systems. Those are starting ratios, not laws; a carrier
@@ -301,9 +355,10 @@ carries one squad. A carrier's hangar is its main weapon: 12 zero-G 'Mechs and t
 FTL. A warship's fuel is measured in days at 1 g; a carrier carries 30 days, a destroyer 15. The
 gate is a scenario objective, not a construction item.
 
-**Worked example: ISS-pattern carrier (proposal).** 100,000 t: hull 40,000; armour 20,000 (AV 60 per
-section); weapons 8,000; hangar 10,000 (12 'Mech bays); fuel 15,000 (30 days); crew and systems
-7,000. Armament: 8 point-defence mounts, 4 capital missile racks, 2 naval lasers. Requisition 2,000 (fleet scale, weapons included).
+**Worked example: ISS-pattern carrier (proposal).** 200,000 t, the mass ch. 139 implies for a fleet carrier:
+hull 80,000; armour 40,000 (AV 60 per section); weapons 16,000; hangar 12,000 (12 'Mech bays); fuel
+30,000 (30 days); crew and systems 14,000; stores 8,000. Armament: 8 point-defence mounts, 4 capital
+missile racks, 2 naval lasers. Requisition 4,000 (fleet scale, weapons included).
 
 ## 7. Validation
 
@@ -333,7 +388,7 @@ quality factor: green ×0.8, regular ×1.0, veteran ×1.2, elite ×1.5.
 Examples: Tyro ≈ 17.5 + 40 + 15 = 73 RP; Culverin ≈ 35 + 89.6 + 27 = 152 RP; Kestrel ≈ 40 + 165.6
 + 21 = 227 RP. A 150-point duel is two Tyros; a 600-point skirmish is a mixed lance.
 
-Capital units use a fleet scale of one RP per 50 tonnes, so a 100,000-tonne carrier is 2,000 RP before
+Capital units use a fleet scale of one RP per 50 tonnes, so a 200,000-tonne carrier is 4,000 RP before
 weapons; fleet scenarios use 6,000-point budgets.
 
 The formula deliberately makes armour and weapons expensive relative to chassis. A player who

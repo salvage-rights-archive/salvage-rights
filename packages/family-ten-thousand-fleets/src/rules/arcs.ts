@@ -21,10 +21,10 @@ export const arcsFor = (design: Pick<UnitDesign, "arcs">): readonly Arc[] =>
 export const defenceOf = (design: UnitDesign, arc: Arc): Defence | undefined =>
   design.defence[arc];
 
-/** Every rating on the record, summed: the armour bill and the requisition price both use this. */
-export const totalRating = (design: Pick<UnitDesign, "defence">): number =>
+/** Every AV on the record, summed: the armour bill and the requisition price both use this. */
+export const totalAv = (design: Pick<UnitDesign, "defence">): number =>
   Object.values(design.defence).reduce(
-    (sum, defence) => sum + (defence?.rating ?? 0),
+    (sum, defence) => sum + (defence?.av ?? 0),
     0,
   );
 

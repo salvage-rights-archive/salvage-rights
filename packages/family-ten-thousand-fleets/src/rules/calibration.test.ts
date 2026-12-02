@@ -9,12 +9,14 @@ import { weaponById } from "./catalog";
 import { sampleUnitById } from "./data";
 
 describe("armour stress calibration", () => {
-  it("counts the stripping hits before a weapon opens a facing", () => {
-    // A light laser (WR 4) against a Tyro's front (DR 5) strips it to 4, then gets through on the next hit.
-    expect(hitsToOpen(4, 5)).toBe(1);
-    // A railgun (WR 12) opens the same facing immediately.
+  it("counts the wearing hits before a weapon opens a facing", () => {
+    // A light laser (AP 4) wears a Tyro's front (AV 5) by 0.1 a hit: ten hits to 4.0, then the next gets through.
+    expect(hitsToOpen(4, 5)).toBe(10);
+    // One tenth of a point of wear is a single hit.
+    expect(hitsToOpen(4.9, 5)).toBe(1);
+    // A railgun (AP 12) opens the same facing immediately.
     expect(hitsToOpen(12, 5)).toBe(0);
-    // Equal ratings open at once, by the core rule.
+    // Equal AP and AV open at once, by the core rule.
     expect(hitsToOpen(5, 5)).toBe(0);
   });
 
@@ -30,8 +32,8 @@ describe("armour stress calibration", () => {
     if (!tyro || !laser) throw new Error("Missing sample or weapon");
     const front = tyro.defence.front;
     if (!front) throw new Error("Tyro has no front");
-    // One stripping hit, then three integrity points at one damage each.
-    expect(hitsToKill(laser.rating, front, laser.damage)).toBe(4);
+    // Ten wearing hits, then three integrity points at one damage each.
+    expect(hitsToKill(laser.ap, front, laser.damage)).toBe(13);
   });
 
   it("sorts the catalogue strongest first for a facing", () => {
@@ -39,11 +41,11 @@ describe("armour stress calibration", () => {
     const front = tyro?.defence.front;
     if (!front) throw new Error("Tyro has no front");
     const table = stressTable(front);
-    expect(table[0]?.rating).toBe(20);
+    expect(table[0]?.ap).toBe(20);
     expect(
       table.every(
         (row, index) =>
-          index === 0 || (table[index - 1]?.rating ?? 0) >= row.rating,
+          index === 0 || (table[index - 1]?.ap ?? 0) >= row.ap,
       ),
     ).toBe(true);
   });

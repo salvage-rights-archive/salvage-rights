@@ -97,7 +97,7 @@ options. First-person 'Mech games are a motion-sickness risk and the settings ar
 
 | Tabletop rule | In the game |
 | --- | --- |
-| Weapon rating vs facing DR | A hit that does not reach the facing's DR stresses it by one; a penetrating hit takes integrity and can crit |
+| Weapon rating vs facing AV | A hit that does not reach the facing's AV wears it by 0.1; a penetrating hit takes integrity and can crit |
 | To-hit chart | The same band × Gunnery target numbers drive the reticle's hit chance and the shot resolution |
 | Cluster hits | A missile hit rolls the cluster chart; the warheads that land are separate impacts and separate damage |
 | Range bands in km | Sensor range and weapon range in metres on the map; band modifier applied at the actual distance |

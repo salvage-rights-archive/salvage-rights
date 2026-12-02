@@ -15,6 +15,11 @@ in play:
 | Gunnery | 1 (green) to 6 (elite); the default is 4 |
 | Piloting | 1 (green) to 6 (elite); the default is 4 |
 
+The academy's own assessment sheet is the model for the numbers behind those ratings. Ch. 45 shows one on a holo-display:
+**Cardiac Health**, **Cognitive Processing Speed**, **Hand Eye Coordination**, **Reflexes**, **Spatial Intelligence** and
+**Strength** as percentiles, **G-Force Tolerance (Head to Toe)** in g, then **Genetic Modifications** and
+**Qualifications** in plain text. Percentiles are of the cadet cohort, not of humanity.
+
 The optional role-playing layer adds **skills** and **edges** on top. It never replaces the base figures, so a table
 that ignores the RPG and a table that uses it read the same Gunnery and Piloting numbers off the same sheet.
 

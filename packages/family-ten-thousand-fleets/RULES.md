@@ -210,21 +210,29 @@ always overrule it.
 
 A unit is a mass budget in tonnes. The parts may use less; they may never use more.
 
-- **Chassis.** A mech spends 50–85% of its mass on frame, myomer, cockpit, and walking engine; a
-  zero-G frame spends 34%. Vehicles spend 40–75%, air craft 30–60%, spacecraft 35%, infantry 10%.
-  Faster chassis cost more mass.
+- **Chassis.** A ground 'Mech spends **22% plus one point per km/h of walking speed**, capped at 62%; a
+  zero-G frame spends 34%. Vehicles spend 35% + speed/200 (40–75%), aircraft 30% + speed/500 (30–60%),
+  spacecraft 35%, infantry 10%. Faster chassis cost more mass.
 - **Armour.** Each point of DR costs mass by type: light 0.15 t, medium 0.2 t, heavy or ablative
   0.25 t, warship 500 t. Ratings are bought separately for front, side, and rear.
 - **Weapons.** Each mounted weapon costs its catalogue mass, times the number mounted. A weapon's
   ammunition is separate; the catalogue gives rounds or missiles per tonne.
 - **Batteries.** A mech carries one battery bank per ten tonnes of chassis, rounded; each bank holds
   100 charge and masses about a tonne. Energy weapons spend charge per shot.
+- **Spare tonnage.** Unspent budget is a lighter machine: +1 battery charge per spare tonne to a cap of
+  six ('Mechs), +5% top speed per 10% of budget spare (cap +20%), and +1 to Piloting at 10% spare or
+  more. Movement uses `effectiveSpeedKph`, so the speed bonus is real. Past a quarter of the budget the
+  engine prints an advisory that missing kit is the likelier explanation. The trade is armour and guns
+  not bought.
+- **Balance.** A mount may declare `left`, `right` or `centre`; undeclared is centre. One side carrying
+  more than a tonne and more than 10% of the side-mounted mass is a finding, and the machine loses the
+  handling bonus until trimmed.
 - **Fuel.** Spacecraft and zero-G mechs buy thruster fuel by the tonne; one tonne gives four thrust
   points.
 - **Support.** Cockpit, sensors, life support, and fittings are 5% of the mass budget.
 - **Validation.** The engine reports over-budget mass, unknown weapons or armour, a rating above the
-  armour type's maximum, missing crew, missing speed or thrust, and negative transport or batteries.
-  A record with findings is still readable and saveable.
+  armour type's maximum, missing crew, missing speed or thrust, negative transport or batteries, and a
+  lopsided left/right load. A record with findings is still readable and saveable.
 
 ### Requisition
 
@@ -280,6 +288,7 @@ Space uses the same check and the same WR/DR comparison. What changes:
 - `bandFor`, `rangeModifier`, `inRange` — the long-range tables.
 - `check`, `roll2D6` — deterministic 2D6 with an injectable RNG.
 - `buildUnit`, `massOf`, `validateUnit`, `requisitionValue` — construction, findings, points.
+- `spareCapacity`, `effectiveSpeedKph`, `loadBalance` — lightness bonuses and left/right balance.
 - `SAMPLE_UNITS` — one worked unit per class, all passing validation.
 - `THREATS`, `asUnitDesign`, `hiveGrowth` — the enemy catalogue and its helpers.
 - `WEAPONS`, `ARMOUR_TYPES` — the starting catalogue.

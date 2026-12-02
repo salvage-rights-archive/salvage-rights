@@ -77,7 +77,7 @@ describe("threats as targets", () => {
     const heavy = threatById("naxir-heavy");
     if (!heavy) throw new Error("Missing Na'xir heavy");
     const target = asUnitDesign(heavy);
-    expect(target?.defence.front).toEqual({ rating: 10, integrity: 5 });
+    expect(target?.defence.front).toEqual({ av: 10, integrity: 5 });
     expect(target?.class).toBe("mech");
   });
 
@@ -127,7 +127,7 @@ describe("threats as targets", () => {
     });
     expect(result?.hit).toBe(true);
     expect(result?.penetrated).toBe(false);
-    expect(result?.defenceAfter.rating).toBe(9);
+    expect(result?.defenceAfter.av).toBeCloseTo(9.9, 5);
   });
 });
 

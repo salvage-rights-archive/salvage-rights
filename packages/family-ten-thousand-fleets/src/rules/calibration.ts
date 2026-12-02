@@ -1,16 +1,17 @@
-// Armour stress, worked out rather than simulated. A hit whose weapon rating (WR) is below a facing's defensive rating
-// (DR) strips exactly one DR, so a facing opens after DR − WR hits; a weapon whose rating equals the DR opens it at
-// once. Once open, integrity falls by the weapon's damage per hit. That makes the whole feel of the core rule a small
-// table, which is what a playtest needs: if armour strips too fast, change the strip rate or the DR values, and read
-// the new numbers here.
+// Armour stress, worked out rather than simulated. A hit whose Armor Penetration (AP) is below a facing's Armor
+// Value (AV) wears 0.1 AV off it, so a facing opens after ten times the AP-to-AV gap in hits; a weapon whose AP
+// reaches the AV opens it at once. Once open, integrity falls by the weapon's damage per hit. That makes the whole
+// feel of the core rule a small table, which is what a playtest needs: if armour wears too fast, change the wear
+// rate or the AV values, and read the new numbers here.
 import { WEAPONS } from "./catalog";
+import { ARMOUR_WEAR } from "./combat";
 import type { Defence, Weapon } from "./types";
 
-/** Hits that only stress the armour before a weapon of this rating can get through. Zero means it opens at once. */
-export const hitsToOpen = (
-  weaponRating: number,
-  defensiveRating: number,
-): number => Math.max(0, defensiveRating - weaponRating);
+/** Non-penetrating hits before a weapon of this AP gets through. Zero means it opens at once. */
+export const hitsToOpen = (weaponAp: number, armourAv: number): number =>
+  weaponAp >= armourAv
+    ? 0
+    : Math.ceil((armourAv - weaponAp) / ARMOUR_WEAR - 1e-9);
 
 /** Penetrating hits needed to take the integrity track down. */
 export const hitsToDestroy = (integrity: number, damage: number): number =>
@@ -20,16 +21,16 @@ export const hitsToDestroy = (integrity: number, damage: number): number =>
 
 /** Every hit needed to destroy one facing, assuming the same weapon and no criticals. */
 export const hitsToKill = (
-  weaponRating: number,
+  weaponAp: number,
   defence: Defence,
   damage: number,
 ): number =>
-  hitsToOpen(weaponRating, defence.rating) +
+  hitsToOpen(weaponAp, defence.av) +
   hitsToDestroy(defence.integrity, damage);
 
 export interface StressRow {
   readonly weapon: string;
-  readonly rating: number;
+  readonly ap: number;
   readonly damage: number;
   readonly hitsToOpen: number;
   readonly hitsToKill: number;
@@ -38,14 +39,14 @@ export interface StressRow {
 /** One weapon against one facing, for a table or a test. */
 export const stressRow = (weapon: Weapon, defence: Defence): StressRow => ({
   weapon: weapon.name,
-  rating: weapon.rating,
+  ap: weapon.ap,
   damage: weapon.damage,
-  hitsToOpen: hitsToOpen(weapon.rating, defence.rating),
-  hitsToKill: hitsToKill(weapon.rating, defence, weapon.damage),
+  hitsToOpen: hitsToOpen(weapon.ap, defence.av),
+  hitsToKill: hitsToKill(weapon.ap, defence, weapon.damage),
 });
 
 /** The whole catalogue against one facing, strongest first. */
 export const stressTable = (defence: Defence): StressRow[] =>
   WEAPONS.map((weapon) => stressRow(weapon, defence)).sort(
-    (a, b) => b.rating - a.rating,
+    (a, b) => b.ap - a.ap,
   );
