@@ -7,6 +7,8 @@ import { ARMOR, HEAT_SINK_RULES, MYOMER, STRUCTURE_TYPES } from "../data/chassis
 import type { MechType } from "../data/chassis";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { setYear } from "./availability";
+import { explosiveLocations } from "./case";
+import type { Item } from "./walk";
 import { levelAtLeast, lowestLevelFor } from "./levels";
 import type { MtfActuators } from "./mtf";
 import { ARM_FULL, armorSpread, armsOf, configurationOf, layout, locationName, mountParts, partMountBase, slotsTaken, splitOf } from "./mech";
@@ -559,8 +561,15 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     const caseRow = catalog.byId("case-clan");
     if (!caseRow) note("The unit has Clan CASE, which is not in our equipment table.");
     else {
-      mounts.push({ id: "case-1", equipmentId: caseRow.id, name: caseRow.name, techBase: "clan", location: null, slot: null });
-      note("Mordel does not say which locations Clan CASE protects; one CASE is added unplaced.");
+      // Mordel's flag covers the whole unit: a CASE goes in every location that holds ammunition or explosive equipment, as the design tool it comes from fits it.
+      const held = explosiveLocations(mounts.flatMap((mount) => { const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId); return row ? [{ mount, row }] : []; }) as Item[]);
+      if (held.length === 0) {
+        mounts.push({ id: "case-1", equipmentId: caseRow.id, name: caseRow.name, techBase: "clan", location: null, slot: null });
+        note("Mordel does not say which locations Clan CASE protects; one CASE is added unplaced.");
+      } else {
+        held.forEach((location, i) => mounts.push({ id: `case-${String(i + 1)}`, equipmentId: caseRow.id, name: caseRow.name, techBase: "clan", location, slot: null }));
+        note("Mordel does not say which locations Clan CASE protects; one is placed in each location that holds ammunition or explosive equipment.");
+      }
     }
   }
 

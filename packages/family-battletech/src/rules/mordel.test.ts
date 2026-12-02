@@ -195,16 +195,19 @@ describe("fromMordel", () => {
     expect(imported(mordelWith(mordelBiped(), { tech_base: "Clan", structure: { type: "Standard", technology: "Clan" } })).record.chassis.structureTech).toBeUndefined();
   });
 
-  it("reads a mixed-tech unit's parts by their own technology and Clan CASE as one unplaced mount", () => {
+  it("reads a mixed-tech unit's parts by their own technology and Clan CASE where the ammunition is, or as one unplaced mount", () => {
     const mixed = imported(
       mordelWith(mordelBiped(), { mixed_tech: true, engine: { type: "XL", technology: "Clan", rating: 200 }, structure: { type: "Endo Steel" } }),
     );
     expect(mixed.record).toMatchObject({ techBase: "mixed", chassis: { engine: { type: "xl-clan" }, structure: "endo-steel" } });
     expect(mixed.notes.join("\n")).toMatch(/did not say whether the structure "Endo Steel" is Clan/);
 
-    const clan = imported(mordelWith(mordelBiped(), { tech_base: "Clan", fire_control: { artemis: false, apollo: false, clan_case: true } }));
+    const clan = imported(mordelWith(mordelBiped(), { tech_base: "Clan", fire_control: { artemis: false, apollo: false, clan_case: true }, equipment: [] }));
     expect(mountOf(clan.record, "CASE")).toMatchObject({ equipmentId: "case-clan", location: null, slot: null });
     expect(clan.notes).toContain("Mordel does not say which locations Clan CASE protects; one CASE is added unplaced.");
+    // With ammunition aboard, the flag is read as a CASE in each location that holds it.
+    const loaded = imported(mordelWith(mordelBiped(), { mixed_tech: true, fire_control: { artemis: false, apollo: false, clan_case: true }, equipment: [entry(1, "Machine Gun", "RA"), entry(2, "Machine Gun (Ammo 200)", "LT")] }));
+    expect(loaded.record.mounts.filter((m) => m.equipmentId === "case-clan").map((m) => m.location)).toEqual(["LT"]);
   });
 
   it.each<[string, string | null, string | null]>([
