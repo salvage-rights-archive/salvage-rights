@@ -76,9 +76,9 @@ describe("a quad ProtoMech", () => {
     expect(errors(ultra, "location")).toEqual([]);
   });
 
-  it("costs 500 a ton for structure and 540 a ton for its legs once, with no arm actuators", () => {
+  it("costs 500 a ton for structure and 540 a ton twice for its four legs, with no arm actuators", () => {
     const lines = Object.fromEntries(protoCost(build(8, 3, "quad"), catalog).lines.map((l) => [l.label, l.cost]));
-    expect([lines["Internal structure"], lines["Leg actuators, both legs"], lines["Arm actuators, both arms"]]).toEqual([4000, 4320, undefined]);
+    expect([lines["Internal structure"], lines["Leg actuators, four legs"], lines["Leg actuators, both legs"], lines["Arm actuators, both arms"]]).toEqual([4000, 8640, undefined, undefined]);
   });
 
   it("alone carries the quad melee system, valued at 2 damage per 5 tons times 1.25, and takes no magnetic clamp", () => {
