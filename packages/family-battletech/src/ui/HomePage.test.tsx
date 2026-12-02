@@ -69,7 +69,7 @@ describe("Classic BattleTech home", () => {
     expect(await screen.findByText("No 'Mechs saved yet.")).toBeTruthy();
     expect(screen.getByRole("link", { name: "Import from Mordel" }).getAttribute("href")).toBe("/battletech/classic/import");
     expect(await rawEdition()).toBeUndefined();
-    expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual"]);
+    expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules, Revised"]);
     await user.selectOptions(select, "bcr-tm");
     expect(screen.getByText(/^Play: BattleTech Core Rulebook \(Catalyst Game Labs\), 2026, first printing, errata v0\.1 \(10 August 2026\)\. Construction: TechManual/)).toBeTruthy();
     await waitFor(async () => {
@@ -437,5 +437,79 @@ describe("Classic BattleTech home", () => {
     await waitFor(() => {
       expect(screen.getByRole("alert").textContent).toBe("We could not save that on this device.");
     });
+  });
+});
+
+describe("Classic BattleTech home under Master Rules, Revised", () => {
+  const pickEdition = async (user: ReturnType<typeof userEvent.setup>) => {
+    renderHome();
+    await user.selectOptions(await screen.findByLabelText("Edition"), "master-rules-revised");
+    return screen.findByRole("form", { name: "Build a new one" });
+  };
+  const optionTexts = (select: HTMLElement) => [...(select as HTMLSelectElement).options].map((o) => o.text);
+
+  it("offers only the BattleMech and the OmniMech, Inner Sphere and Clan, weights 20 to 100, and no rules level, year or era", async () => {
+    const user = userEvent.setup();
+    const form = await pickEdition(user);
+    const type = within(form).getByLabelText<HTMLSelectElement>("Type");
+    expect(optionTexts(type)).toEqual(["BattleMech", "OmniMech"]);
+    expect(type.querySelectorAll("optgroup")).toHaveLength(0);
+    expect(optionTexts(within(form).getByLabelText("Tech base"))).toEqual(["Inner Sphere", "Clan"]);
+    const tons = optionTexts(within(form).getByLabelText("Tonnage"));
+    expect([tons[0], tons.at(-1), tons.length]).toEqual(["20 tons", "100 tons", 17]);
+    expect(optionTexts(within(form).getByLabelText("Configuration"))).toEqual(["Biped", "Quad"]);
+    for (const label of ["Rules level", "Year", "Era"]) expect(within(form).queryByLabelText(label), label).toBeNull();
+    expect(within(form).queryByText(/year/i)).toBeNull();
+    // The current editions keep every one of them.
+    await user.selectOptions(screen.getByLabelText("Edition"), "total-warfare");
+    for (const label of ["Rules level", "Year", "Era"]) expect(within(form).getByLabelText(label), label).toBeTruthy();
+    expect(within(form).getByLabelText("Type").querySelectorAll("optgroup").length).toBeGreaterThan(0);
+  });
+
+  it("starts a 'Mech with the edition, a standard level that asks nothing, no year and no era, whatever level the form held before", async () => {
+    const user = userEvent.setup();
+    renderHome();
+    const form = await screen.findByRole("form", { name: "Build a new one" });
+    await user.selectOptions(within(form).getByLabelText("Rules level"), "experimental");
+    await user.selectOptions(screen.getByLabelText("Edition"), "master-rules-revised");
+    await user.type(within(form).getByLabelText("Name"), "Digger");
+    await user.selectOptions(within(form).getByLabelText("Tech base"), "clan");
+    await user.selectOptions(within(form).getByLabelText("Tonnage"), "50");
+    expect(within(form).getByRole<HTMLButtonElement>("button", { name: "Start building" }).disabled).toBe(false);
+    await user.click(within(form).getByRole("button", { name: "Start building" }));
+    await waitFor(async () => {
+      const [entry] = await (await openFamilyStorage()).list();
+      expect(entry?.record).toMatchObject({ editionId: "master-rules-revised", rulesLevel: "standard", techBase: "clan", tons: 50, year: null, name: { chassis: "Digger" } });
+      expect(entry?.record?.era).toBeUndefined();
+    });
+  });
+
+  it("starts an OmniMech chassis under the edition the same way", async () => {
+    const user = userEvent.setup();
+    const form = await pickEdition(user);
+    await user.selectOptions(within(form).getByLabelText("Type"), "omnimech");
+    await user.type(within(form).getByLabelText("Name"), "Pod");
+    await user.click(within(form).getByRole("button", { name: "Start building" }));
+    await waitFor(async () => {
+      const [entry] = await (await openFamilyStorage()).list();
+      expect(entry?.chassis).toMatchObject({ editionId: "master-rules-revised", rulesLevel: "standard", year: null });
+      expect(entry?.chassis?.era).toBeUndefined();
+    });
+  });
+
+  it("keeps the edition picked after a reload and still offers the form as the edition has it", async () => {
+    const user = userEvent.setup();
+    await pickEdition(user);
+    await waitFor(async () => {
+      expect(await rawEdition()).toBe("master-rules-revised");
+    });
+    cleanup();
+    renderHome();
+    await waitFor(() => {
+      expect(screen.getByLabelText<HTMLSelectElement>("Edition").value).toBe("master-rules-revised");
+    });
+    expect(screen.queryByLabelText("Rules level")).toBeNull();
+    expect(screen.getByText(/^Play: BattleTech Master Rules, Revised Edition/)).toBeTruthy();
+    expect(screen.queryByText(/Both editions build from the TechManual/)).toBeNull();
   });
 });
