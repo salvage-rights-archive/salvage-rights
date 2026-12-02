@@ -3240,3 +3240,42 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** Whether the hearing is a disciplinary hearing or a full court martial, and what it finds. Whether Courtenay can act for Arc after briefing the prosecution in ch. 67. What Arc is actually charged with, and by whom the military police hold him. Which doctor Libby means about the flowers — the chapter does not name her. Whether Christina's own hearing runs on the same timetable.
 
 **Not added.** The author's note (scheduling and a duplicate post), the Patreon and Discord blocks, the featured-fiction promotion, and the content warning are apparatus and commentary. Libby's praise of the Outrider's handling is recorded as his skill, not as a stat.
+
+## Chapter 73 — Riptide
+
+**Stated.** Tuesday 11 February 2848, Academy Hill: the simulator hall at the Bachman Training Center. Cassie's POV.
+
+**The substitution.** Libby is not there. **Lieutenant Kekoa** stands on the catwalk instead — the Alu'kan who ran Hard Burn for this class — and says Libby has been "called away temporarily" and should be back "by Monday, at the latest". Lyra wonders whether he is being punished; Cassie wonders what it means for her Saturday test, and Lyra doubts Marlowe will let it slip. (The reader knows where Libby is: ch. 72 has him flying a Saker to a sea cliff.)
+
+**The lecture.** What the cadets lack, Kekoa says with a grin, is **marine operations**. Every species in the Imperium needs water, as do the Singularity and "so far as we can tell, the Na'xir swarm", so wars will be fought on beaches, across archipelagos, and over deep-sea extraction rigs. The Tyro is watertight for a reason, and every cadet has an **emergency five-litre tank of liquid oxygen** with a converter "rated to keep you alive for up to forty-eight hours" sealed inside the machine should the normal systems fail or the 'Mech go under.
+
+**The exercise.** Four squads, four simulated islands, each defending a facility against **one Riptide** — with the enemy's standard long-range missiles removed to make it fair. Lyra's relief: "At least we won't be nuked from eight thousand kilometers away."
+
+**The squad.** Rain, Vee and C'rise join Cassie. C'rise cannot pilot a Tyro — her **Pulsar** is fifty tons — so the squad's mass argument runs: the Riptide outmasses four Tyros by fifty tons, and by thirty-five with the Pulsar in the line. Cassie asks what the Pulsar carries, and gets the specs: a resonating laser rifle close to a CO-4 but shorter-ranged with less battery, **integrated vectoring thrusters** rather than a detachable landing pack, a hull built to amplify the pilot's abilities **by a factor of a thousand** — five or six metres of reach becomes five kilometres, which is how C'rise feels the enemy before it surfaces — and crystals grown through the armour, pulsing soft blue, whose resonating structure Lyra cannot explain. C'rise's pod works with her AI to add interaction points to whatever scenario the instructor sets.
+
+**The plan.** Cassie takes the pods at the end of the row, next to C'rise; puts Vee in a **drop pack** for thrusters; and loads everyone with ballistics and **super cavitation rounds**, because lasers "diffuse in water pretty quickly" and these rounds "penetrate water better than lasers". Ryan McCarthy swaps pods happily after her sonic-claw advice. Cassie gives up the CO-4 for a **Broadleaf Arms 30mm rifle**: seven barrels, four thousand rounds a minute theoretical and twelve hundred carried, rated to about four kilometres against the CO-4's twelve — "neither of those figures accounted for shooting into an ocean".
+
+**The fight.** A beach, a reef, and a facility a kilometre inland. The Riptide breaches beyond the reef and puts twin toroids of plasma across the beach from two arm-mounted cannons that are scaled-up IMT Plasma Accelerators; Rain's Tyro is caught, legs melted, systems arcing, the upper half landing in the sand. C'rise is airborne first, Vee second, and Cassie's thruster pack — plus the warning — is the only reason she is not hit. Then hatches open and **four anti-air missiles** come out, one locked on her. No chaff, no flares, no anti-missile turret, no plasma shield: she charges the Riptide to break the missile's arming, takes the blast across her rear armour, throws the rifle aside, and puts a plasma blade hilt-deep in its torso before a cannon arm swats her into the sea. "Internal compartments flooding. Critical systems shorting out."
+
+**After.** Two more attempts, no wins — Cassie decides they were not meant to win — and, to her surprise, enjoyment: a challenge, and the first time she has fought alongside friends. She examines the friendship with C'rise and settles on "maybe not a friend quite yet. But getting there", tracing it to the meditation sessions and Rain's dinner on the roof of Tycho Hall.
+
+**The news.** On the catwalk, Jessica is holding **Monica Yarborough** at the top of the stairs — navy skirt-suit, wire-framed spectacles — who insists on speaking privately. It is, Cassie guesses, about the duel; Yarborough corrects her: "It's about whether he even makes it to the duel." Four Sakers went out that morning with Libby, Doctor Seung, medics and techs; two have landed with a pair of cadets for the infirmary; a third cadet is detained by academy military police; and Arc and Libby are walking two working machines back through the jungle with the MPs waiting for Arc when he arrives. "This puts everything we talked about at risk." Cassie's relief is only that he is alive.
+
+**Matched already.** The Bachman hall and the catwalk (`20-`); the pod display, wireframe armour and battery readout (`20-`); the sonic claws (`07-`, `09-`); the plasma blade and the IMT Plasma Accelerator (`07-`, `09-`); the drop pack (`07-`); Lady Ren's plasma shield (`07-`); the CO-4's twelve kilometres (`07-`); Tycho Hall's roof (`12-` §6); the Saturday test Marlowe ordered (`12-` §6, `22-cast.md`); Yarborough's access (`22-cast.md`).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The Riptide** | 190 t, submarine as much as 'Mech, plasma-cannon arms, four anti-air missiles | `07-` |
+| **Broadleaf Arms 30mm rifle** | Seven barrels, 1,200 rounds carried, 4 km rated | `07-` |
+| **Super cavitation rounds** | Ballistic rounds that keep velocity in water | `07-` |
+| **Tyro emergency oxygen** | Five litres of LOX, forty-eight hours | `07-` |
+| **Marine operations** | Why water fights are the coming fight, and the island exercise | `12-` §6 |
+| **Bachman Training Center** | The hall, the catwalk, the pod swap | `12-` §6 |
+| **Kekoa, C'rise, Rain and Vee, Yarborough** | The substitution, the Pulsar's abilities, the sim squad, the warning | `22-cast.md` |
+| **Lyra and C'rise's AI in the sim** | Loadout trade-offs, missile warning, added interaction points | `19-` §4 |
+
+**Open.** Whose navy fields a Riptide, and whether the simulation's version is representative. Whether the exercise was meant to be unwinnable. Whether the 30mm rifle's four kilometres supersedes the statted three. Whether Libby's absence has anything to do with punishment, as Lyra suspects. And what "everything we talked about" now amounts to with Arc in custody.
+
+**Not added.** The author's note (the early release, and the same tweezers correction repeated), the Patreon and Discord blocks, the featured-fiction promotion, and the content warning are apparatus and commentary. The squad's mass arithmetic (190 against 140, or 155 with the Pulsar) is recorded as dialogue, not as a rule.

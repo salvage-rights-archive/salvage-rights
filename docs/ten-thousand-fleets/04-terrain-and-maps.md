@@ -169,4 +169,6 @@ digital-game features, and the delivery plan keeps release one a workshop and pl
    a layered board.
 4. Should a printed tile name its world, or stay generic so one box serves every world?
 
+5. **Is Chel a moon of Vidako or a planet in the same sky** (ch. 71 puts it overhead as a crescent)? The answer decides whether Chel's fight ground and Vidako's share a map set.
+
 Until these are answered, the tables in `src/data/terrain.ts` are the authority and the printed tiles stay generic.
