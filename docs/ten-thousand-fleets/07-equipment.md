@@ -89,6 +89,9 @@ while the third generation fills the school and the second-line formations.
 | Plasma shield generator | IMT generator fed from the mech's batteries | statted as `plasma-shield-generator`, 2 t | 73, 112 |
 | Low-altitude drop pack | Thrusters for a short hop; has its own fuel counter. **Dropping one is a tactic**: ch. 62 has Cassie burn hers to close, hit the release as the nozzles gutter, and lose **three tons** "all at once—nearly ten percent of a Tyro's total mass", which she feels in how the machine moves. That is canon mass for a fuelled pack, against the **1 t** this record stats it at — a gap to close when the equipment pass next runs | statted as `drop-pack`, 1 t, two thrust points; canon says a full pack is about 3 t | 62, 113 |
 | Fire-support loadout on a light chassis | Ch. 62's field expedient: **three short-range missiles on one shoulder**, the way "most Culverins mount" them, in place of a Tyro's autocannon and laser. It works and it costs balance — "the mech's a full two tons heavier on the other side" — and long-range racks will not fit a Tyro at all, per Lyra | improvisation, no stat | 62 |
+| Broadleaf Arms 30mm rifle | The handheld alternative to the CO-4: a **seven-barrelled rotary autocannon** good for "four thousand rounds in a minute" if the ammunition existed, twelve hundred carried in short bursts in practice, and a rated range of about **four kilometres against the CO-4's twelve** — neither figure accounting for shooting into an ocean. Cassie takes it in ch. 73 and finds the recoil alone enough to "threaten to throw her off course" | 30mm rotary; recorded, no stat | 73 |
+| Super cavitation rounds | Ballistic ammunition built to keep velocity underwater, which is why ch. 73 arms a marine fight with autocannons rather than lasers: the rounds "penetrate water better than lasers", and lasers "diffuse in water pretty quickly" | 73 |
+| Tyro emergency oxygen | A **five-litre tank of liquid oxygen** and a converter "rated to keep you alive for up to forty-eight hours" sealed inside the machine, for when the normal extraction systems fail or the 'Mech is submerged. Part of why the Tyro is watertight at all (ch. 73) | 73 |
 | AstraLabs thrusters (4th gen) | Faster than a drop pack or an Outrider's mounts | statted as `astralabs-thrusters`, 2 t, three thrust points | 108, 127 |
 | Adaptive camouflage armour | Outrider armour that changes to match its surroundings, and it drinks batteries: Fortin's Outrider dropped to **76 percent** — "one battery just about entirely drained" — in a few minutes of combat use (ch. 40) | statted as armour type `adaptive-camo` | 40, 117 |
 | RSiNC ceramic plate | Lady Ren's white and gold ceramic armour; graphene artificial muscle beneath | statted as armour type `rsinc` | 61, 85 |
@@ -121,6 +124,7 @@ while the third generation fills the school and the second-line formations.
 
 | Item | What the story says | Status | Chapter |
 | --- | --- | --- | --- |
+| **Riptide** | A **190-tonne** naval 'Mech, "as much an armored submarine as a mech": it breaches from open water beyond a reef, its two arms are **scaled-up IMT Plasma Accelerators** (the Janissary's shoulder weapon at capital size), and hatches in its streamlined torso release **four anti-air missiles**. One volley wrecked a Tyro outright in ch. 73; the counter found on the day was to charge it so a locked missile could not arm in the closing distance | recorded, no stat | 73 |
 | **Saker** VTOL | Armed scout-lift: "one rotary autocannon in a turret mounted beneath the cockpit, and eight short-range missiles on each wing", and about **five hours** of flight before it must come back — which is why a four-ship squad keeps one aircraft airborne and leaves the other three at the landing site | recorded, no stat Ch. 72 shows the medevac use: **four** Sakers lifting at once, "each rigged to carry a mech beneath it", with a full complement of medics under the fleet physician, two of them going straight back to Academy Hill with the wounded while a third collects an abandoned machine and a tech crew slings the fourth to a Tyro for the tow home | 55 |
 | **Pronghorn** IMV | Carries a twelve-man marine squad and mounts a **roof autocannon**; four of them in one company fired four guns in the same volley | recorded, no stat | 55 |
 
@@ -321,6 +325,10 @@ at zero is spent. The separate low-gravity wall mines in chapter 84 are a story 
 5. Which ship classes does the fleet actually field, beyond carrier and destroyer?
 6. Do mortars and towed artillery exist in the setting, or is all artillery mech-mounted and ship-called?
 7. Do the Singularity's security divisions fight as infantry, or only as remote-mech control teams?
+
+8. **Is a dose of raw deathroot flower an intoxicant in the same sense as spike** (ch. 71), and what does stopping look like? Pika asks and Arc cannot answer.
+9. **Which doctor does Libby mean** when he says he knows "one doctor who needs to keep her trap shut about those flowers next year" (ch. 72)?
+10. **Does the 30mm rotary rifle replace the statted 3 km range** with the four kilometres ch. 73 gives it, or are they different models?
 
 ## 11. Chapter index
 

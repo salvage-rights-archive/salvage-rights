@@ -1798,3 +1798,43 @@ Dawn 11 February to the return on the 12th. The chapter the sweep has been build
 6. Whether the Culverin comes back intact from the fourth Saker's errand.
 
 **Not added.** The author's note, the promotions and the content warning. Arc's rifle handling and Libby's piloting are recorded as conduct and skill, not as statlines.
+
+## 49. Chapter 73 (Riptide), checked
+
+Tuesday 11 February, Cassie's side of the same day ch. 72 spends on a sea cliff. A training chapter that carries more canon than its shape suggests: a new enemy machine, a new weapon, a new room in the academy, and the numbers that make a marine fight different from a land one.
+
+**What it establishes.**
+
+- **The Riptide** (`07-`). 190 tonnes, "as much an armored submarine as a mech", two arm-mounted plasma cannons that are scaled-up IMT Plasma Accelerators, four anti-air missiles behind hull hatches, and enough firepower to wreck a Tyro in one volley. The only counter the cadets find is to close inside the missile's arming envelope.
+- **The Broadleaf Arms 30mm rifle** (`07-`). Seven barrels, four thousand rounds a minute theoretical, twelve hundred carried, four kilometres rated against the CO-4's twelve — and a recoil that nearly throws a Tyro off course.
+- **Super cavitation rounds** (`07-`). The reason a marine fight is a ballistic fight: lasers diffuse in water, and these rounds do not.
+- **Tyro emergency oxygen** (`07-`). Five litres of liquid oxygen and a converter rated for forty-eight hours, sealed inside the machine. It explains why the Tyro is watertight at all.
+- **Marine operations** (`12-` §6). Kekoa's strategic argument — everything needs water, so wars will be coastal — and the exercise that teaches it: four squads, four islands, one Riptide each, long-range missiles removed.
+- **Bachman Training Center** (`12-` §6). The hall and the catwalk named as the place the simulators live.
+- **The Pulsar** (`22-cast.md`). Fifty tonnes, four metres taller than a Tyro, crystals grown through the armour, integrated vectoring thrusters, and a hull that amplifies the pilot's range a thousandfold. The most detailed LeShaii machine the sweep has had.
+- **The news arrives** (`22-cast.md`). Yarborough tells Cassie what ch. 72 showed: four Sakers, two back with wounded, one cadet in custody, Arc and Libby walking home.
+
+**Matched already, and left alone.** The Bachman hall, the pod display and the countdown (`20-`); sonic claws (`07-`, `09-`); the plasma blade and the IMT accelerator (`07-`, `09-`); the drop pack (`07-`); the CO-4's range (`07-`); the Saturday test (`12-` §6); Yarborough's access (`22-cast.md`).
+
+**Judgement calls.**
+
+1. **The Riptide is recorded, not statted.** Mass, armament and behaviour as the chapter gives them; no armour value, no damage track. Whether the simulator's Riptide is a faithful model of a real one is an open question, not an assumption.
+2. **The mass arithmetic stays dialogue.** "Fifty tons" and "thirty-five" are Rain's and C'rise's running sums against four Tyros and a Pulsar; the docs quote the sums rather than making them a rule.
+3. **The thousandfold amplification is recorded as stated.** Five or six metres to five kilometres is C'rise's own illustration. Turning that into a tabletop range would be a rules decision nobody has made.
+4. **The crystals' function stays unknown.** Lyra says plainly that she has no idea what a resonating crystalline structure does, and the docs do not supply an answer.
+5. **The 30mm rifle's four kilometres is not written over the statted three.** `07-` §10 now carries the question of whether they are the same weapon or two models.
+6. **The forty-eight hours is an emergency reserve.** The text rates it for failed oxygen extraction or being submerged; the docs do not turn it into a dive endurance.
+7. **The missile question stays open in the text.** Cassie does not know whether Vee or C'rise drew two missiles; the chapter's cast list says Vee, and the docs record both the uncertainty and whose answer that is.
+8. **The chronology is recorded, not repaired.** Ch. 73 is dated 11 February and describes the Sakers leaving "this morning", while ch. 72 has the wounded flown out the same day and the march home finishing "the next day". The two accounts are compatible if Yarborough is speaking on the 11th; the docs note the overlap instead of moving a date.
+9. **Lyra's suspicion about punishment is labelled as suspicion.** Nothing in the chapter confirms that Libby is in trouble with anyone but his own conscience and his commandant.
+
+**Open.**
+
+1. Whose navy fields a Riptide.
+2. Whether the exercise was designed to be unwinnable.
+3. Whether the 30mm rifle supersedes the statted 3 km weapon.
+4. Whether Libby's absence has a disciplinary cause.
+5. What Yarborough's "everything we talked about" now amounts to.
+6. Whether the Pulsar's amplification has limits the simulation did not model.
+
+**Not added.** The author's note, the promotions and the content warning. Kekoa's grin and Yarborough's heels are characterisation and stay in the log.

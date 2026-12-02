@@ -104,6 +104,8 @@ is worth roughly a career-ending fine), and kept out of any claim of canon.
 | Project holograms and speak aloud through speakers | Skuld's projection; Iceni speaking over the comm channel in a simulated voice | 54, 135 |
 | Keep secrets from the host when ordered to | Both Arc and Iceni were told not to spoil a surprise | 135 |
 | Judge a commander's fitness, and say so | Ch. 72: Iceni tells Arc "I believe you would be justified in relieving her of duty, at this point", and then, when he hesitates, "But you have to" | 72 |
+| Audit the pilot's loadout and call the trade-offs | Ch. 73: Lyra summarises the Pulsar for Cassie, objects that an all-ballistic loadout is "giving up a lot of range", and screams a missile lock the instant it happens | 73 |
+| Modify a referee's scenario from inside the pod | Ch. 73: C'rise's pod "works with my AI to add points of interaction to the default scenario" the instructor prepares | 73 |
 | Offer tactical advice and analysis | "Doubtful that he's suffered any substantial loss of capability yet"; the railgun recoil warning | 88, 135 |
 | Join a planning session as a participant | In ch. 48 every pilot's AI in the study room hooks into the holo-projector's speakers "so that they could be part of the conversation", cross-check each other's analysis ("We have cross-checked our analysis") and then hand the table a figure — Radecki's hit rate is eight percent lower with missiles than with direct fire. This is the useful precedent for a referee: the AIs are not tools being queried, they are the analysts in the room | 48 |
 
@@ -191,6 +193,9 @@ These are real gaps. Each needs David, not a guess:
 5. **What happens to the AI when the host dies.** The pilot dies; the AI's fate is unstated.
 6. **Non-human installation.** Explicitly never attempted for the Alu'kan (ch. 30); nothing for other species.
 7. **Whether a civilian can buy one legally.** The Guard line (ch. 135) implies not, but no law is quoted.
+
+8. **Does an AI's judgement of its pilot's fitness carry formal weight** (ch. 72: Iceni says Arc "would be justified" in relieving Christina), or is it only advice?
+9. **Is an AI's log evidence**? Ch. 71 has Iceni's route record finding a plant in the dark, and ch. 72 has Arc invoking silence; nothing says whether a log can be subpoenaed.
 
 Until those are answered, any tabletop rule that prices an AI, or lets one be bought, transferred or outlive its
 pilot, is a proposal of ours and should say so.

@@ -273,6 +273,9 @@ must be recorded and carried back).
 5. Does the Singularity fight with mechs, ships, or something else entirely?
 6. What does the Black Raptor Fleet want, and would David allow us to invent it for a campaign?
 
+7. **Does the egg left inside Pika hatch** (chs 70–71), and if it does, what it does to a man his size?
+8. **Whose navy fields the Riptide** (ch. 73)? It appears only as a simulator threat with its long-range missiles removed, and nothing says whether it is Imperium, Singularity, pirate or alien.
+
 ## 9. Chapter index
 
 Na'xir: 18, 55, 56, 93, 95, 99, 107, 112, 117, 139. Death root and the Snarl: 78, 102, 128, 130. The entity: 116,
