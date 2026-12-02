@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE, MECH_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { MechType } from "../data/chassis";
 import { baseOf, CLASSIC } from "../data/rulesets";
-import { DEFAULT_EDITION, EDITIONS, bookName, bvLabel, editionName } from "../data/editions";
+import { ALL_EDITIONS, DEFAULT_EDITION, bookName, offeredEditions, bvLabel, editionName } from "../data/editions";
 import { configurationAvailable, configurationChoices, eraOutside, erasForTechBase, erasOfYear, setEra, setYear, typeAvailable } from "../rules/availability";
 import type { When } from "../rules/availability";
 import { eraChoice, eraFull, eraList, useEraRoom } from "./eraChoice";
@@ -210,7 +210,7 @@ export default function HomePage() {
 
   const reload = (s: FamilyStorage) => attempt(STORAGE_READ_FAILED, async () => void setEntries(classicOnly(await s.list())));
 
-  const current = EDITIONS.find((e) => e.id === edition);
+  const current = ALL_EDITIONS.find((e) => e.id === edition);
   const bookLine = (["play", "construction"] as const)
     .flatMap((role) => {
       const book = current?.books.find((b) => b.role === role);
@@ -574,7 +574,7 @@ export default function HomePage() {
               void chooseEdition(event.target.value);
             }}
           >
-            {EDITIONS.map((e) => (
+            {offeredEditions().map((e) => (
               <option key={e.id} value={e.id}>
                 {e.name}
               </option>
@@ -615,7 +615,7 @@ export default function HomePage() {
                       <span className="bt-row__credit">
                         Base chassis: <OfficialBadge record={resolveBase(chassis)} />
                       </span>
-                      <span className="bt-row__credit">Built under {EDITIONS.find((e) => e.id === chassis.editionId)?.name ?? chassis.editionId}</span>
+                      <span className="bt-row__credit">Built under {editionName(chassis.editionId)}</span>
                     </span>
                     <span className="bt-row__actions">
                       <button
