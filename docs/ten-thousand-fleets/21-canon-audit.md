@@ -1422,3 +1422,37 @@ January 21, 2848, hangar 417. The reveal the last chapter set up, and the first 
 4. Whether Cassie ever pilots her own 'Mech.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note, and the cast list's jokes are apparatus and commentary.
+
+## 38. Chapter 62 (Fire Support), checked
+
+January 21–22, 2848. A chapter with no enemy in it: one tarmac walk, one court-martial appointment, and a simulator bout that is really a lesson in how fire support works.
+
+**What it establishes.**
+
+- **The bottom of the merit scale** (`08-`). Ten merits in Introductory Pilot Evaluation is a **C-**, and it belongs to the last pilot candidate in the class of 2851. The grade-to-merit ladder had a ceiling of fifty; it now has a floor.
+- **Ana Va'ai** (`22-cast.md`). Recommended by the junior senator from Proxima, dead last in her year, and — after one afternoon of Cassie's coaching — a natural static gunner. The Culverin she flies later is set up by this chapter's lesson.
+- **Mafui'e, corrected** (`19-` §6). The AI table called him "Ana Va'ai's instructor"; he is her AI, and calls her "his cadet". A two-word error in a name column, fixed rather than left to propagate into later chapters where he will speak again.
+- **Two AIs building one scenario** (`19-` §4). Lyra lays out the terrain, Mafui'e picks the enemy, and then they count the match down "in a sort of chorus". The AIs are not tools being queried; they are the referee pair.
+- **The drop pack's mass** (`07-`). Cassie burns hers to close, hits the release as the nozzles gutter, and loses **three tons** — "nearly ten percent of a Tyro's total mass". Canon mass for a fuelled pack, against the **1 t** the record currently stats.
+- **Improvised fire support** (`07-`). Three shoulder-mounted short-range missiles on a Tyro, the way most Culverins carry them, at the cost of two tons of one-sided weight; long-range racks cannot be fitted to a Tyro at all.
+
+**Matched already, and left alone.** The Mangonel and Culverin as fire-support chassis (`12-` §4); the drop pack as equipment (`07-`); pairs and teams in second-semester sims (`20-` §3); Khan's court martial (`12-` §6); Va'ai's later squad (`12-` §3).
+
+**Judgement calls.**
+
+1. **The drop pack is recorded as a gap, not restatted.** Canon says three tons; the record says one. The stat is ours and tests run against it, so the row now carries both figures and names the job for the next equipment pass. Silently changing a tonnage to match one line of prose would move every loadout that carries a pack.
+2. **"Ten merits is a C-" extends the scale downward.** The chapter gives the number and the letter together, so the ladder can now be read from C- to a perfect course, and `08-` says so.
+3. **Mafui'e's label is a correction, not a split.** Nothing anywhere else describes him as an instructor; the ch. 62 text makes him the cadet's own AI, and the table was simply wrong.
+4. **The improvisation is filed as equipment, not as a new chassis.** A Tyro with three shoulder SRMs is a loadout trick, not a variant with a record of its own.
+5. **"Two tons heavier on the other side" is specific to that rig.** It is canon's number for one shoulder pod set and is not turned into a general balancing rule.
+6. **The laser rule is quoted, not codified.** "Once a laser had been fired, no one could actually dodge it" is a statement about the setting's weapons; the combat record already handles hits and the docs do not add a new dodge rule on the strength of one paragraph.
+7. **Cassie's motive is characterisation.** The chapter is explicit that she is using the class as leverage on Libby; the docs record the bargain and the doctrine she teaches, not a reputation mechanic.
+
+**Open.**
+
+1. Whether the drop pack is restatted at three tons.
+2. Whether Va'ai qualifies, and when the Culverin arrives.
+3. Whether beating the year actually moves Libby.
+4. What Arc says at the court martial, which ch. 63 opens.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note on *Spare*, and the cast list's jokes are apparatus and commentary.
