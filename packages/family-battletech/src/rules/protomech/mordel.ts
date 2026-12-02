@@ -125,7 +125,10 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
   }
   if (record.configuration !== "glider") {
     record.jump = Math.max(0, jump ?? 0);
-    if (run !== undefined && walk !== undefined && run === walk * 2 && plainRun(walk) !== run) {
+    // Mordel names the booster in its myomer type and gives the running MP without it; a running MP of twice the walking MP is read the same way.
+    const myomer = unit["myomer"];
+    if (isObject(myomer) && typeof myomer["type"] === "string" && /booster/i.test(myomer["type"])) record.booster = true;
+    else if (run !== undefined && walk !== undefined && run === walk * 2 && plainRun(walk) !== run) {
       record.booster = true;
       note("Its running MP is twice its walking MP, so it is read as having the Myomer Booster.");
     }
@@ -263,7 +266,7 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
 
 /** The catalog row for a name Mordel gives: a missile launcher ("LRM 3", "SRM 2", "Streak SRM 4") is its family row with the tubes, any other item is matched by name. */
 function findRow(name: string, catalog: Catalog, tech: TechBase): { row?: EquipmentRow; tubes?: number } {
-  const launch = /^(LRM|SRM|Streak SRM)[\s-]*(\d+)$/i.exec(name.trim());
+  const launch = /^(LRM|SRM|Streak SRM|Streak LRM)[\s-]*(\d+)$/i.exec(name.trim());
   if (launch) {
     const kind = (launch[1] ?? "").toLowerCase().replace(/\s+/g, "");
     const family = own(PROTO_LAUNCHERS.rows, kind === "streaksrm" ? "streak" : kind);
