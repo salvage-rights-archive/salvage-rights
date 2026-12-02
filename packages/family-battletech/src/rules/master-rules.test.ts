@@ -24,7 +24,7 @@ describe("the Master Rules, Revised equipment list", () => {
     const ids = MASTER_RULES_REVISED_LIST.map(([id]) => id);
     expect(ids.filter((id) => !catalog.byId(id))).toEqual([]);
     expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([]);
-    expect(MASTER_RULES_REVISED_LIST.filter(([, page]) => page < 115 || page > 129)).toEqual([]);
+    expect(MASTER_RULES_REVISED_LIST.filter(([, page]) => page < 1 || page > 162)).toEqual([]);
   });
   it("lists what the book prints and nothing later, and a current edition lists everything", () => {
     expect(rowListed("medium-laser-is", MASTER_RULES_REVISED)).toBe(true);

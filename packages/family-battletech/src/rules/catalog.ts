@@ -5,7 +5,7 @@
 import { isStarLeagueTech } from "../data/chassis";
 import type { RulesLevel, Span } from "../data/chassis";
 import { AMMO_GROUPS, AMMO_OTHER_GROUP, EQUIPMENT_GROUPS, GROUP_ORDER, OTHER_GROUP } from "../data/equipment/groups";
-import { inGame, lendsStarLeague, rowListed, rulesetOf } from "../data/rulesets";
+import { inGame, lendsStarLeague, rowOffered, rulesetOf } from "../data/rulesets";
 import type { GameId } from "../data/rulesets";
 import type { UnitId } from "../data/units";
 import { DEFAULT_UNITS } from "../data/units";
@@ -68,6 +68,9 @@ export interface EquipmentRow {
   bvInferred?: true;
   /** The games that offer the item (data/rulesets.ts); absent means Classic only. */
   games?: GameId[];
+  /** A row no current book prints: only a record of a named edition may have it. Hidden wherever the record's edition is not named, never matched by an import name,
+   * and an availability error on a record of any other edition (see `rowOffered`). Absent: every edition the game and its list allow. */
+  onlyEditions?: string[];
   /** The page that gives the item's rules level, where it is not `cite` (a game's overlay sets it), and whether that level is our
    * inference rather than printed. */
   levelCite?: { book: string; page: number };
@@ -262,13 +265,15 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}): Ca
   const byId = new Map(rows.map((r) => [r.id, r]));
   const names = new Map<string, EquipmentRow>();
   const aliases = new Map<string, EquipmentRow>();
-  for (const r of rows) {
+  // An import names what a current book prints: a row only an older edition prints never matches a name and never claims one.
+  const matchable = rows.filter((r) => r.onlyEditions === undefined);
+  for (const r of matchable) {
     const key = `${r.techBase}|${normalize(r.name)}`;
     const claimed = names.get(key);
     if (claimed) throw new Error(`equipment ${claimed.id} and ${r.id} have the same name within a tech base`);
     names.set(key, r);
   }
-  for (const r of rows) {
+  for (const r of matchable) {
     for (const a of [...r.aliases, ...(Object.hasOwn(SHEET_ALIASES, r.id) ? (SHEET_ALIASES[r.id] ?? []) : [])]) {
       const key = `${r.techBase}|${normalize(a)}`;
       const claimed = names.get(key) ?? aliases.get(key);
@@ -320,7 +325,7 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}): Ca
     offered: (editionId, { techBase, year, unit = "mech", level }) => {
       const ruleset = rulesetOf(editionId);
       return rows
-        .filter((r) => inGame(r.games, ruleset, level) && rowListed(r.id, ruleset) && mountableOn(r, unit) && (techBase === "mixed" || r.techBase === techBase || (techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(r.techBase, r.availability))) && available(r, editionId, year))
+        .filter((r) => inGame(r.games, ruleset, level) && rowOffered(r, editionId) && mountableOn(r, unit) && (techBase === "mixed" || r.techBase === techBase || (techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(r.techBase, r.availability))) && available(r, editionId, year))
         .map((r) => inEdition(r, editionId));
     },
     available,

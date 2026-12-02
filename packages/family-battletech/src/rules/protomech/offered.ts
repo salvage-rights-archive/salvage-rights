@@ -5,7 +5,7 @@
 // holds stays in the list (`keep`), and the rules check reports it.
 import { isStarLeagueTech } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
-import { inGame, rowListed, rulesetOf } from "../../data/rulesets";
+import { inGame, rowOffered, rulesetOf } from "../../data/rulesets";
 import { PROTO_CONFIGS, PROTO_DATES, PROTO_EXCLUDED, PROTO_LAUNCHERS, PROTO_PLACEMENT } from "../../data/protomech";
 import type { ProtoDates } from "../../data/protomech";
 import { baseFits, equipmentPhase, ownSpans, pastEraCap } from "../availability";
@@ -78,7 +78,7 @@ export function itemLevel(row: EquipmentRow, record: ProtoRecord, catalog: Catal
 
 /** Whether the row is on offer: mountable, on the edition's list, at or under the rules level, Clan or Star League technology and in the record's time. `everything` lifts the tech base and time limits. */
 export function itemAvailable(row: EquipmentRow, record: ProtoRecord, catalog: Catalog, everything = false): boolean {
-  if (!protoMountable(row) || !configAllows(row, record) || !inGame(row.games, rulesetOf(record.editionId), record.rulesLevel) || !rowListed(row.id, rulesetOf(record.editionId))) return false;
+  if (!protoMountable(row) || !configAllows(row, record) || !inGame(row.games, rulesetOf(record.editionId), record.rulesLevel) || !rowOffered(row, record.editionId)) return false;
   const seen = catalog.rowFor(row.id, record.editionId) ?? row;
   const level = equipmentLevel(seen);
   if (!levelAtLeast(levelOfRecord(record), level)) return false;

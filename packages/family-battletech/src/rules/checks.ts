@@ -28,7 +28,7 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
-import { lendsStarLeague, listed, partListed, rowListed, RULESETS, rulesetOf } from "../data/rulesets";
+import { lendsStarLeague, listed, partListed, rowListed, rowOffered, RULESETS, rulesetOf } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
 import { RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
@@ -575,6 +575,11 @@ function availabilityCheck({ record, catalog }: CheckInput): Finding[] {
     // An edition with its own book builds from that book's list alone, and the book keeps each base to its own equipment.
     if (edition && !rowListed(row.id, ruleset)) {
       out.push(finding("availability", "error", notListed(mount.name, edition), { where, cite: constructionCite(edition) }));
+    }
+    // An item only an older edition's book prints: a record of any other edition, current or Gothic, may not carry it.
+    if (row.onlyEditions && !rowOffered(row, record.editionId)) {
+      const books = row.onlyEditions.map((id) => rulesetOf(id).rules?.name ?? id).join(" or ");
+      out.push(finding("availability", "error", `${mount.name} is only in ${books}, which a ${ruleset.name} 'Mech may not use.`, { where, cite: row.cite }));
     }
     if (record.techBase !== "mixed" && row.techBase !== record.techBase && !(record.techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(row.techBase, row.availability))) {
       out.push(
