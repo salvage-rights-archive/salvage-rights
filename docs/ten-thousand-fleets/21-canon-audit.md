@@ -1624,3 +1624,35 @@ January 30 and February 7, 2848. The court martial closes, a patrol opens, and t
 4. Whether Abioye's guard posting at Volans takes him out of the war.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note, and the cast list's jokes.
+
+## 44. Chapter 68 (The Trail), checked
+
+February 10 onward, the first two days of the Osprey patrol. The chapter's real work is done sitting down: three candidate battlegrounds, argued over ration pouches, before the jungle interrupts.
+
+**What it establishes.**
+
+- **The three Chel sites** (`04-` §2). Each has a stated rule, which is what makes them usable rather than scenery. The **Great Polar Fault** is a four-hundred-kilometre canyon three kilometres deep, opened about forty years ago by a meteor, unstable enough that missiles may be banned on it, and narrow enough that there is no indirect fire. The **Astra Resources bastnäsite mines** are two hundred metres of tight shafts and pits where nothing but a bunker-buster or a warhead reaches the bottom, and the commandant will not licence either. **The Deeps** are unmapped gaps between huge rock faces where "who knows where the two of you end up" — the only site neither side can prepare for.
+- **Astra Resources Corporation** (`09-`). A mining house, not a 'Mech builder: yttrium out of bastnäsite, for the comms in imperial machines, abandoned about a decade before the chapter. It needed its own row because **Astra Labs** already has one and they are not the same company.
+- **Osprey Actual** (`12-` §3). The callsign the squad leader answers to, and the patrol's standing routine: fire doused with repellent, netting over the bags, four watches with the experienced pilots in the middle.
+- **Pika** (`22-cast.md`). His chapter. The mining reports, the briefing, and then the tackle: rifle abandoned, arms spread, a Tyro at a full run into a cornibus's chest.
+- **The Culverin's failure** (`22-cast.md`). Unlocked feet, a shoulder pod firing inside its arming range, and estuary mud — three small mechanical facts that add up to forty tons on its back.
+
+**Matched already, and left alone.** Spiked-terror behaviour (`06-`); zombie flies, leatherbacks and death-root (`13-`); the Broadleaf rifle (`07-`); the Culverin and Outrider (`02-`, `12-`); the southern estuaries (`04-`); the duel's ground rule (`11-` §4).
+
+**Judgement calls.**
+
+1. **The three sites are recorded as terrain notes, not as new tiles.** `04-` §2 has a deliberate nine-type set with a note explaining why the defile from ch. 55 is *not* a tenth; the Chel sites go in the same way, as the argument for a Chel-surface set later, with their rules attached.
+2. **The chapter's own tactical claims are kept as claims.** "No indirect fire" and "nothing but bunker-busters" are what the mining briefs and Pika say, not physics the docs assert.
+3. **Astra Resources is not merged with Astra Labs.** Two names, one shared word, no chapter connecting them; the row says so explicitly rather than guessing.
+4. **The watch rotation's motive is left as Arc's suspicion.** He reinterprets Iyer's arrangement; the docs record the arrangement and the doubt, and do not upgrade it.
+5. **The tackle is described, not statted.** No charge bonus, no ramming rule, no collision damage: a Tyro ran into a beast and carried it off.
+6. **Rations stay colour.** Leatherback stew and the lemon-pepper red sail go in the log because they characterise Pika and the academy's local-meat experiment, not because the docs need a food table.
+
+**Open.**
+
+1. Which site Arc picks.
+2. Whether Semirye is injured.
+3. How the cornibus fight ends.
+4. Whether the local-meat substitutions become permanent.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note, and the cast list's jokes.
