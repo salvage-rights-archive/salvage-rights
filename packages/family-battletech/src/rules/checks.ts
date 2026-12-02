@@ -975,7 +975,7 @@ function unitTypeCheck({ record, catalog }: CheckInput): Finding[] {
     const row = rowOf(catalog, record, m);
     if (row && stemOf(row.id) !== "jump-jet") add(`${m.name} is not a standard jump jet; an ${unit} may use only standard jump jets.`, rules.cites.jump, { mountId: m.id });
   }
-  if (chassis.cockpit !== "industrial-afc") {
+  if (chassis.cockpit !== "industrial-afc" && chassis.fireControl !== true) {
     for (const m of record.mounts) {
       if (m.equipmentId !== null && rules.needsFireControl.includes(m.equipmentId)) {
         add(`${m.name} needs Advanced Fire Control; this ${unit}'s ${own(COCKPITS.types, chassis.cockpit) ? `${partName(COCKPITS, chassis.cockpit)} cockpit has` : "cockpit has"} none.`, rules.cites.fireControl, { mountId: m.id, location: m.location ?? undefined });

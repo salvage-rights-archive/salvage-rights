@@ -627,7 +627,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const speedMP = standardLam ? runForSpeed + Math.round(flank / 2) : runForSpeed + Math.ceil(jumpMP / 2);
   const speed = speedFactor(speedMP);
   // An IndustrialMech without Advanced Fire Control multiplies its Offensive Battle Rating by 0.9 (v4.1, Determine Speed Factor).
-  const noFireControl = industrialRulesOf(record) !== undefined && chassis.cockpit !== INDUSTRIAL_BV.fireControlCockpit;
+  const noFireControl = industrialRulesOf(record) !== undefined && chassis.cockpit !== INDUSTRIAL_BV.fireControlCockpit && chassis.fireControl !== true;
   const offensiveRating = weaponRating * speed * (noFireControl ? INDUSTRIAL_BV.offensiveFactor : 1);
 
   // ---- Final ----------------------------------------------------------------------------------------------------
