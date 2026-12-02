@@ -269,6 +269,8 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const patchwork = patchworkActive(record);
   const stealth = chassis.armorType === "stealth" && !patchwork; // stealth armor installed as patchwork gives no stealth modifiers (TO:AUE p.189)
   const tsm = tsmOf(record, items) !== undefined;
+  // Industrial TSM follows the TSM rules but for its movement (Total Warfare p. 143), so it doubles physical weapon damage too.
+  const industrialTsm = chassis.myomer === "industrial-tsm" || items.some((i) => i.row.id === "industrial-tsm-is");
   const mascFound = mascOf(record, items);
   const masc = mascFound.mounts.length > 0; // a chassis that only names MASC has no MASC to run on: the mount is what counts (the placement check asks for it)
 
@@ -608,7 +610,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       const t = record.tons;
       const d = physical.damage;
       const damage = typeof d === "number" ? d : physicalDamage(d, t);
-      equipment += damage * (tsm && !physical.fixed ? 2 : 1) * physical.factor * (aesArms.has(mount.location) ? aes.weaponFactor : 1);
+      equipment += damage * ((tsm || industrialTsm) && !physical.fixed ? 2 : 1) * physical.factor * (aesArms.has(mount.location) ? aes.weaponFactor : 1);
     } else if (MACHINE_GUN_ARRAY_IDS.includes(row.id)) {
       const guns = weapons.filter((w) => /machine-gun-(is|clan)$/.test(w.item.row.id) && w.item.mount.location === mount.location);
       equipment += BV_METHOD.machineGunArray * guns.reduce((s, w) => s + w.bv, 0);
@@ -618,7 +620,6 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   }
 
   // Industrial TSM counts the tonnage 1.15 times (v4.1, Calculate Weapon Battle Rating, step 8); it is not TSM for movement or physical damage.
-  const industrialTsm = chassis.myomer === "industrial-tsm" || items.some((i) => i.row.id === "industrial-tsm-is");
   // 10 percent of the tonnage for each limb with an Actuator Enhancement System (TO:AUE p. 192); with Triple-Strength Myomer the two are added.
   const tonnage = record.tons * ((tsm ? BV_METHOD.tsmTonnage : industrialTsm ? INDUSTRIAL_BV.tsmTonnage : 1) + aes.tonnageFactor * aesLimbs.size);
   weaponRating += ammunition + equipment + tonnage;

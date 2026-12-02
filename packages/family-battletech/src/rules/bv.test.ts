@@ -410,6 +410,8 @@ describe("Dark Age, signature and enhancement rules (TO:AUE pp. 192-194, IO:AE p
   it("claws are 1 damage per 7 tons rounded up, doubled by Triple-Strength Myomer, times 1.275", () => {
     expect(battleValue(biped([m("claws-is", "RA")]), catalog).offensive.equipment).toBe(10.2);
     expect(battleValue(biped([m("claws-is", "RA"), m("tsm-is", "LT")]), catalog).offensive.equipment).toBe(20.4);
+    // Industrial TSM follows the TSM rules for damage (Total Warfare p. 143).
+    expect(battleValue(biped([m("claws-is", "RA")], { chassis: { ...bipedRecord().chassis, myomer: "industrial-tsm" } }), catalog).offensive.equipment).toBe(20.4);
   });
 
   it("a lance is 1 damage per 5 tons rounded up, doubled by Triple-Strength Myomer, times 1", () => {
