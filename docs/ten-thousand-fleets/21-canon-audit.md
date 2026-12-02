@@ -1490,3 +1490,38 @@ January 22, 2848, Montalban Hall. The first courtroom in the sweep, and the chap
 4. Whether the grief defence moves the panel at all.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note on West Point and the UCMJ, and the cast list's jokes are apparatus and commentary.
+
+## 40. Chapter 64 (Tarquin Radecki), checked
+
+January 23, 2848, Auctoritas Station. The first chapter from inside the emperor's head, and the first that shows the duel being fought on two fronts at once — one on Chel, one in a committee room.
+
+**What it establishes.**
+
+- **The intelligence committee** (`11-` §1). A dozen senators of the **Imperial Senate Committee for Intelligence and Security**, chaired by the matriarch of Alu, with the Director of Imperial Intelligence attending and his senior analyst presenting. Altair's own statement of its limits is the useful part: the committee's purpose is oversight, "not to dictate military policy", and a senator who instructs the admiralty is out of order even when he is right about the risk.
+- **Tarquin Radecki** (`22-cast.md`). Senior senator of Proxima Centauri and Fletcher's father, a man who "never served a day in his life" and is quite willing to lecture the admiralty. Ch. 64 supplies the price he puts on his son's duel — a public apology, Cassie's repudiation of Arc, and a committee seat for **Senator Lipień** — and the reasoning behind it: his son will win, "will likely kill this foolish boy", and the embarrassment will hobble Cassie's claim on the throne.
+- **The back channel, and what replaced it** (`09-`). **Marten Rensburg** was "our voice of reason on their board", and with him went the prospect of Autenrieth-Fujita and Livingston-Baylies selling the Imperium solid-state batteries and munitions. Livingston-Baylies is instead "turning out mech parts… just not for us. Some new production model."
+- **The ground is Chel** (`11-` §4, `12-` §6). Radecki's side concedes a surface fight because "first year cadets haven't started zero-g training yet" — which quietly abandons ch. 41's demand for orbit and fixes the duel's setting.
+- **Why the AIs are not witnesses, restated from the throne** (`19-` §7). Altair wishes he had a shackled AI to read a room for him, and plans to ask his daughter about neural lace over the break. The chapter's interest is that the most powerful man in the Imperium envies the thing his own courts treat as a child.
+- **Four children** (`11-` §4). "The genetic engineering approved by his own parents for all four of their children" — four, where the serial names Cassie and Orion.
+
+**Matched already, and left alone.** The Senate's power over budgets and confirmations and Radecki's son trading a block of votes for an admiral's confirmation (ch. 38); Lipień as Proxima's junior senator and Radecki's one-time protégée (`11-` §1); U'ilani's age and grandchildren (`species/alukan.md`); Yarborough and Void Skimmer (`22-cast.md`); Auctoritas Station, Terra and Chel (`11-` §2); the duel's law, seconds and procedure (`11-` §4, chs. 34, 41, 43); the empress's modification and her view of Cassie's affairs as security (`22-cast.md`, ch. 50).
+
+**Judgement calls.**
+
+1. **"All four of their children" is recorded as canon with two unnamed.** It is a passing thought, not a roll-call, but the number is explicit and the docs should not pretend the family has two children. The row now says four and names the two the serial shows.
+2. **The Chel concession is logged as a change of plan, not a contradiction.** Ch. 41 had Radecki's second insisting on orbit; ch. 64 has the ground conceded. Two chapters, an intervening negotiation, and the later text wins on the facts.
+3. **Rensburg's board seat is kept separate from his vice-presidency.** Ch. 42 kills the Vice President of Autenrieth-Fujita; ch. 64 makes him the Imperium's friend on the Singularity's board. Both are recorded, one person, two roles.
+4. **The kiss is a public act, and is recorded as one.** It is the answer Cassie gives to a reporter's question, in front of cameras, and the docs keep it in the press machinery rather than in her relationship timeline.
+5. **Radecki's numbers are his, not the docs'.** "Sixty-two years of peace" is a senator's rhetorical figure and sits in the log as his claim; the Singularity's independence date is not derived from it.
+6. **Cordelia's French is kept as a tell, not a translation.** The docs note that Altair reads the switch as the end of the performance; no gloss is offered for the phrase.
+7. **No new institution is invented.** The committee is recorded with what the chapter shows — membership, chair, attendance, limits — and no powers are extrapolated beyond Altair's own line.
+
+**Open.**
+
+1. Whether Altair pays any part of the price, and what Cordelia does about it.
+2. Who the new Singularity asset is.
+3. What Livingston-Baylies' "new production model" is, and who buys it.
+4. The names of the other two imperial children.
+5. Whether the duel on Chel goes ahead as announced.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, and the author's note, which confirms the duel as volume two's climax and a reaction chapter to come.
