@@ -51,11 +51,13 @@ The story capture (chs. 1–140) against everything the app ships. Method first,
 | Pronghorn IMV mass | 20 t | Not stated (it carries a 12-marine squad, ch. 55) | Provisional |
 | Marine squad mass | 6 t | Not stated | Provisional |
 | Assault shuttle mass | 100 t | Not stated | Provisional |
-| "Pinnacle must move" | — | A protest sign in New Toledo (ch. 32); could mean the station, the elevator or a firm | **Open**: do not assume |
+| "Pinnacle must move" | — | A protest sign in New Toledo (ch. 32); ch. 135 shows what Pinnacle is | **Partly answered**: Pinnacle is the **station above Vidako**, three rings of cargo, concourse and habitation, reached by the planet's space elevator, and compared with Auctoritas as "a child's toy" to it. What the sign wants moved — the station, the elevator, or a firm — is still not stated |
 
 ## 4. What we are missing
 
 - **Which Void Skimmer is which.** Chapter 18 names the Torean director of imperial intelligence as **Wik** Void
+
+- **A fourth Void Skimmer, with a rank.** Ch. 138 has an admiral briefed that "Rear Admiral Void Skimmer lost his flagship and most of his carrier group at Bian", which makes the admiral distinct from Wik (intelligence) and the professor (Zee, ch. 30). Whether the admiral is Meecha is not said, and no line yet puts two of them in the same room.
   Skimmer. Chapter 6 has Arc citing **Meecha** Void Skimmer's analysis of the Battle of Sol, and chapter 1 has a
   **Professor** Void-Skimmer teaching Astronautics. Our cast row had folded all three into one man with two first
   names; that was wrong and is now split, and chapter 30's cast list gives the professor the first name **Zee** — so
