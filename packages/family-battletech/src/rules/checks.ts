@@ -417,7 +417,8 @@ function jumpCheck({ record, catalog }: CheckInput): Finding[] {
   const first = jets[0];
   if (!first) return [];
   const out: Finding[] = [];
-  const isImproved = (m: Mount) => rowOf(catalog, record, m)?.id.startsWith("improved-") === true;
+  // The prototype improved jump jet jumps as far as the improved one does (IO:AE printed p.97), so the limit below reads it as one.
+  const isImproved = (m: Mount) => /^(prototype-)?improved-/.test(rowOf(catalog, record, m)?.id ?? "");
   const improved = jets.filter(isImproved);
   const standard = jets.filter((m) => !isImproved(m));
   const cite = tm(PAGE.jump);

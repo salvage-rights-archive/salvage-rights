@@ -305,7 +305,7 @@ export const UNFIXED: Record<string, string> = {
   // Items whose BV is a modifier or a figure that depends on the unit, which the BV rules here do not compute (TO:AUE pp.192-197).
   "blue-shield-is": "it adds 0.2 to the armor type modifier and counts as a Gauss weapon for the defensive rating (TO:AUE pp.192, 194)",
   "talons-clan": "its BV is the kick damage after Triple-Strength Myomer times 1 (TO:AUE p.197), and the pair of Talons with their 1.5 on kicks (p.102) leaves the figure unclear",
-  "mechanical-jump-booster-is": "it adds Jumping MP chosen by the designer, which the record does not hold (TO:AUE p.192)",
+  "ram-plate-clan": "the scenario rule that introduces it prints no Battle Value (Operational Turning Points: Hanseatic Crusade p. 30)",
   "jump-pack-is": "it adds Jumping MP from the pack weight and the unit weight, not computed here (TO:AUE p.192)",
   "jump-pack-clan": "it adds Jumping MP from the pack weight and the unit weight, not computed here (TO:AUE p.192)",
   "protomech-quad-melee-weapon-system-clan": "its BV is its damage (2 per 5 tons of a quadruped ProtoMech) times 1.25 (IO:AE p. 190); the ProtoMech editor works it out for a quad, and no other unit carries it",
@@ -411,6 +411,17 @@ export const LAUNCHER_MUNITIONS: Sourced & { stems: string[] } = {
 export const UNLISTED_IS_ZERO: Sourced & { books: string[] } = { cite: { book: TO, page: 192 }, checked: "page", books: [TM, TO] };
 export const MACHINE_GUN_ARRAY_IDS = ["machine-gun-array-is", "machine-gun-array-clan"];
 export const IMPROVED_JUMP_JET_IDS = ["improved-jump-jet-is", "improved-jump-jet-clan"];
+/** Prototype improved jump jets make 2 heat for each hex jumped, at least 6 (IO:AE p. 97). No BV rule names them, so the jumping heat of the method is that figure. */
+export const PROTOTYPE_IMPROVED_JUMP_JET: Sourced & { ids: string[]; heatPerMP: number; minimumHeat: number } = {
+  cite: { book: IO, page: 97 },
+  checked: "page",
+  ids: ["prototype-improved-jump-jet-is"],
+  heatPerMP: 2,
+  minimumHeat: 6,
+};
+/** BattleMech Mechanical Jump Boosters: BV as normal with the maximum jump distance (TO:AUE p. 192). The boosters make no heat, and a unit with jump jets
+ * as well uses one system in a turn (p. 105), so the longer of the two jumps counts and only the jets make jumping heat. */
+export const MECHANICAL_JUMP_BOOSTER_BV: Sourced & { ids: string[] } = { cite: { book: TO, page: 192 }, checked: "page", ids: ["mechanical-jump-booster-is"] };
 /**
  * Rows whose Battle Value is a rule, not a number (TO:AUE pp. 192-194 and IO:AE pp. 185, 190):
  * - signature systems: the Chameleon LPS and the Null-Signature System add the long-range to-hit modifier to the defensive target
@@ -498,6 +509,29 @@ export interface BvGroup extends Sourced {
 }
 
 const G = { gauss: true, inert: true } as const;
+
+/**
+ * One-shot launchers, by the launcher they are the one-shot form of: the second figure, after the slash, that the tables print beside the
+ * launcher's BV (TechManual p. 317, Inner Sphere; p. 318, Clan). The heat counts at a quarter (the method's heat step). An improved one-shot
+ * launcher has no line in any BV table; its entry says it functions exactly as its standard counterpart (TO:AUE p. 139), so it takes the
+ * one-shot figure. That is our reading, and mordel.net's totals fit it.
+ */
+export const ONE_SHOT_BV: Sourced & { tags: string[]; rows: Record<string, number> } = {
+  cite: { book: TM, page: 317 },
+  checked: "page",
+  tags: ["os", "ios"],
+  rows: {
+    "lrm-5-is": 9, "lrm-10-is": 18, "lrm-15-is": 27, "lrm-20-is": 36,
+    "mrm-10-is": 11, "mrm-20-is": 22, "mrm-30-is": 34, "mrm-40-is": 45,
+    "srm-2-is": 4, "srm-4-is": 8, "srm-6-is": 12,
+    "streak-srm-2-is": 6, "streak-srm-4-is": 12, "streak-srm-6-is": 18,
+    "narc-missile-beacon-is": 6, "improved-narc-launcher-is": 15,
+    "lrm-5-clan": 11, "lrm-10-clan": 22, "lrm-15-clan": 33, "lrm-20-clan": 44,
+    "srm-2-clan": 4, "srm-4-clan": 8, "srm-6-clan": 12,
+    "streak-srm-2-clan": 8, "streak-srm-4-clan": 16, "streak-srm-6-clan": 24,
+    "narc-missile-beacon-clan": 6,
+  },
+};
 
 export const WEAPON_BV: BvGroup[] = [
   {
@@ -808,7 +842,7 @@ export const EQUIPMENT_BV: BvGroup[] = [
       // Supercharger: used in the unit ratings but with no BV of its own (note C, TO:AUE p.195)
       ["supercharger-is", 0, undefined, { none: true }], ["supercharger-clan", 0, undefined, { none: true }],
       // The Partial Wing: no BV of its own; its Jumping MP bonus counts in the speed and defensive factors (TO:AUE p.194).
-      ["partial-wing-is", 0, undefined, { none: true }], ["partial-wing-clan", 0, undefined, { none: true }],
+      ["partial-wing-is", 0, undefined, { none: true }], ["partial-wing-clan", 0, undefined, { none: true }], ["mechanical-jump-booster-is", 0, undefined, { none: true }],
     ],
   },
 ];

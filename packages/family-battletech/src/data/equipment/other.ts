@@ -86,6 +86,24 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
+    defaults: { kind: "jump-jet", techBase: "inner-sphere", cite: { book: IO, page: 97 }, checked: "page", rulesLevel: "experimental" },
+    items: [
+      // Prototype improved jump jet (the recovered prototype of the Succession Wars): built as a standard jump jet is (its weight, one slot), with
+      // Jumping MP up to the Running MP; 2 heat a hex jumped, at least 6 (data/bv.ts). Introduced 3022 (Federated Suns); the improved jump jet is
+      // its standard production (3069). The page prints no price, so it is priced as the standard jet it is built as (data/cost.ts).
+      { id: "prototype-improved-jump-jet-is", name: "Prototype Improved Jump Jet", aliases: ["Prototype Improved Jump Jets", "Improved (Prototype) Jump Jet", "Improved Jump Jet (Prototype)", "IJJ-P"], tons: "jump-jet", slots: 1, availability: [{ from: 3022 }], locations: ["CT", "LT", "RT", "LL", "RL", "FLL", "FRL", "RLL", "RRL"] },
+    ],
+  },
+  {
+    defaults: { kind: "other", techBase: "clan", cite: { book: "Operational Turning Points: Hanseatic Crusade", page: 30 }, checked: "page", rulesLevel: "experimental", levelInferred: true, yearsInferred: true },
+    items: [
+      // Ram plate: a four-legged 'Mech with a reinforced structure only (not checked yet), a ton for every 10 tons of the 'Mech and one slot in each
+      // torso location. The page is a scenario's special rule, dated 3140: it prints no tech base, rules level, price or Battle Value. The tech base
+      // is the builder's (the Rhino is the Clan side's), the level is the one the Rhino's record sheet in the same book prints, and the half-ton rounding is ours.
+      { id: "ram-plate-clan", name: "Ram Plate", aliases: ["Ram Plates"], tons: "tenth-tons", slots: 1, availability: [{ from: 3140 }], locations: [], locationsQuad: ["LT", "CT", "RT"], perMech: 3, splitWeight: true },
+    ],
+  },
+  {
     defaults: { kind: "other", techBase: "inner-sphere", cite: { book: "TechManual", page: 342 }, checked: "page" },
     items: [
       // Electronics, CASE and fire control (Inner Sphere)

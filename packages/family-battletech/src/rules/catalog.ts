@@ -118,6 +118,9 @@ export interface EquipmentRow {
   playCite?: { book: string; page: number };
   /** Conventional infantry weapons only: the per-trooper figures (see InfantryStats). */
   infantry?: InfantryStats;
+  /** A one-shot missile launcher (data/equipment/one-shot.ts): `of` is the launcher it is the one-shot form of, and `improved` marks the improved
+   * one-shot kind. Its weight, price and Battle Value follow from that launcher's. */
+  oneShot?: { of: string; improved?: true };
   /** A non-missile direct-fire or pulse weapon: its weight counts toward a targeting computer (TechManual p. 238). */
   directFire?: true;
   /** A munition the player chooses for an item rather than mounts: the stems (ids without `-is` or `-clan`) of the items it may be chosen for, a mine

@@ -5,6 +5,7 @@ import { GOTHIC_EQUIPMENT } from "../data/equipment/gothic";
 import { OTHER } from "../data/equipment/other";
 import { WEAPONS } from "../data/equipment/weapons";
 import { battleValue, skillMultiplier, speedFactor } from "./bv";
+import { priceOf } from "./cost";
 import { createCatalog, expand } from "./catalog";
 import type { EquipmentRow } from "./catalog";
 import { bipedRecord, mount } from "./fixtures";
@@ -446,6 +447,23 @@ describe("items an IndustrialMech check against mordel.net turned up", () => {
 
   it("quarters the heat of a one-shot rocket launcher", () => {
     expect(battleValue(biped([m("rocket-launcher-10-is", "RA")]), catalog).offensive.totalWeaponHeat).toBe(0.75);
+  });
+
+  it("makes a one-shot and an improved one-shot row of a launcher: the table's second BV figure, a quarter of the heat, the weight and the price (TM pp.291, 317, 342; TO:AUE pp.138, 221)", () => {
+    const rows = ["srm-6-os-is", "srm-6-ios-clan", "srm-2-ios-clan", "streak-srm-2-os-is"].map((id) => catalog.byId(id));
+    expect(rows.map((r) => [r?.name, r?.tons])).toEqual([["SRM 6 (OS)", 3.5], ["SRM 6 (I-OS)", 1], ["SRM 2 (I-OS)", 0.25], ["Streak SRM 2 (OS)", 2]]);
+    // The Inner Sphere one-shot option is extinct from 2800 to 3030, inside the Streak launcher's own years (2647 to 2845, then 3035).
+    expect(rows[3]?.availability).toEqual([{ from: 2676, to: 2800 }, { from: 3035 }]);
+    expect(rows.slice(0, 2).map((r) => (r ? priceOf(r)?.price : undefined))).toEqual([40_000, 64_000]);
+    const bv = battleValue(biped([m("srm-6-os-is", "RA"), m("srm-6-ios-clan", "LA")]), catalog);
+    expect([bv.offensive.weapons.map((w) => w.unmodifiedBv), bv.offensive.totalWeaponHeat, bv.unvalued]).toEqual([[12, 12], 2, []]);
+  });
+
+  it("counts 2 heat a hex, at least 6, for prototype improved jump jets, and the longer jump of the jets and a Mechanical Jump Booster (IO:AE p.97; TO:AUE p.192)", () => {
+    expect(battleValue(biped(many(2, "prototype-improved-jump-jet-is")), catalog).offensive.movementHeat).toBe(6);
+    expect(battleValue(biped(many(4, "prototype-improved-jump-jet-is")), catalog).offensive.movementHeat).toBe(8);
+    const booster = battleValue(biped([m("jump-jet-is", "CT"), m("mechanical-jump-booster-is", "LL", { amount: 6 }), m("mechanical-jump-booster-is", "RL", { amount: 6 })]), catalog);
+    expect([booster.offensive.jumpMP, booster.offensive.movementHeat, booster.unvalued]).toEqual([6, 3, []]);
   });
 
   it("multiplies the weapons by 0.8 and the final BV by 0.95 for a drone operating system", () => {

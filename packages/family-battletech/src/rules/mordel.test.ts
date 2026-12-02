@@ -509,4 +509,11 @@ describe("Mordel's words for the superheavy, Primitive and QuadVee parts", () =>
     const { record } = imported(withEquipment([entry(1, "Long Tom Artillery Cannon", "LT"), entry(2, "Long Tom Artillery Cannon (Ammo 5)", "RT"), entry(3, "Sniper Artillery Cannon", "RA"), entry(4, "Sniper Artillery Cannon (Ammo 10)", "RT")]));
     expect(record.mounts.map((m) => m.equipmentId)).toEqual(["long-tom-cannon-is", "ammo-long-tom-cannon-is", "sniper-cannon-is", "ammo-sniper-cannon-is"]);
   });
+
+  it("reads an improved one-shot launcher, a prototype jump jet, a prototype autocannon's bin and the Jumping MP of a Mechanical Jump Booster", () => {
+    const list = [entry(1, "SRM 6 (I-OS)", "LA"), entry(2, "Improved (Prototype) Jump Jet", "LL"), entry(3, "Autocannon/10 (Prototype)", "RA"), entry(4, "Autocannon/10 (Prototype) (Ammo 8)", "RT"), entry(5, "Mechanical Jump Booster", "LL")];
+    const { record } = imported(withEquipment(list, { movement: { walk: 4, run: 6, jump: 1, mechanical_jump_booster: 5 } }));
+    expect(record.mounts.map((m) => m.equipmentId)).toEqual(["srm-6-ios-is", "prototype-improved-jump-jet-is", "primitive-prototype-ac-10-is", "ammo-primitive-prototype-ac-10-is", "mechanical-jump-booster-is"]);
+    expect(record.mounts[4]?.amount).toBe(5);
+  });
 });

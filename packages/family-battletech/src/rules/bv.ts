@@ -40,8 +40,12 @@ import {
   SKILL_MODIFIERS,
   UNFIXED,
   UNLISTED_IS_ZERO,
+  MECHANICAL_JUMP_BOOSTER_BV,
+  ONE_SHOT_BV,
+  PROTOTYPE_IMPROVED_JUMP_JET,
   WEAPON_BV,
 } from "../data/bv";
+import { oneShotId } from "../data/equipment/one-shot";
 import type { BvGroup, BvOptions } from "../data/bv";
 import { clanStructure } from "./case";
 import { physicalDamage } from "./formulas";
@@ -131,6 +135,13 @@ function indexOf(groups: BvGroup[]): Map<string, Entry> {
   return map;
 }
 const WEAPONS = indexOf(WEAPON_BV);
+// A one-shot launcher's rows (the plain and the improved kind) carry the launcher's one-shot figure and a quarter of its heat.
+for (const [launcher, bv] of Object.entries(ONE_SHOT_BV.rows)) {
+  for (const tag of ONE_SHOT_BV.tags) {
+    const id = oneShotId(launcher, tag);
+    WEAPONS.set(id, { id, bv, options: { heat: "oneShot" }, cite: ONE_SHOT_BV.cite, checked: ONE_SHOT_BV.checked });
+  }
+}
 const EQUIPMENT = indexOf(EQUIPMENT_BV);
 /** Ammunition row id to the entry whose ammunition it is; the first claim on a row stands. */
 const AMMO = new Map<string, Entry>();
@@ -292,8 +303,12 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const jumpBase = Math.max(jumpJets(items), items.filter((i) => BV_RULE_ITEMS.superCooledMyomer.umuIds.includes(i.row.id)).length);
   // A Partial Wing adds Jumping MP to a unit that can jump, counted at standard atmosphere: 2 for a light or medium Mech, 1 for a heavy or assault one (TO:AUE pp. 107, 194).
   const partialWing = has(PARTIAL_WING_IDS);
-  const jumpMP = jumpBase + (partialWing && jumpBase > 0 ? (record.tons <= PARTIAL_WING_BV.mediumMaxTons ? PARTIAL_WING_BV.lightMedium : PARTIAL_WING_BV.heavyAssault) : 0);
+  const jetMP = jumpBase + (partialWing && jumpBase > 0 ? (record.tons <= PARTIAL_WING_BV.mediumMaxTons ? PARTIAL_WING_BV.lightMedium : PARTIAL_WING_BV.heavyAssault) : 0);
+  // Mechanical Jump Boosters: the Jumping MP the designer chose (each leg's mount carries it); the longer of the two jumps counts (TO:AUE pp. 105, 192).
+  const boosterMP = items.reduce((most, i) => (MECHANICAL_JUMP_BOOSTER_BV.ids.includes(i.row.id) ? Math.max(most, i.mount.amount ?? i.row.amount?.min ?? 0) : most), 0);
+  const jumpMP = Math.max(jetMP, boosterMP);
   const improvedJets = has(IMPROVED_JUMP_JET_IDS);
+  const prototypeJets = has(PROTOTYPE_IMPROVED_JUMP_JET.ids);
   const cruise = jumpMP * LAM_BV.cruisePerJumpMP;
   const flank = Math.ceil(cruise * LAM_BV.flankFactor);
 
@@ -450,7 +465,13 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const coolant = pods === 0 ? 0 : Math.min(2 * sinkCount, Math.ceil((sinkCount * pods) / 5));
   // The wing's +3 heat modifier is our reading: the p. 194 BV entry names only the jump distance, and the heat bonus is on p. 107 (p. 106: it applies whether or not the unit can jump).
   const capacity = sinks + coolant + (partialWing ? PARTIAL_WING_BV.heat : 0) + items.reduce((sum, i) => sum + (own(HEAT_EFFICIENCY_BONUS, i.row.id) ?? 0), 0);
-  const jumpHeat = jumpBase === 0 ? 0 : Math.max(BV_METHOD.jumpHeatMinimum, improvedJets ? Math.ceil(jumpBase / 2) : jumpBase); // the wing's bonus MP makes no jump heat (TO:AUE p. 106)
+  // The wing's bonus MP makes no jump heat (TO:AUE p. 106). Prototype improved jets make 2 heat a hex, at least 6 (IO:AE p. 97).
+  const jumpHeat =
+    jumpBase === 0
+      ? 0
+      : prototypeJets
+        ? Math.max(PROTOTYPE_IMPROVED_JUMP_JET.minimumHeat, jumpBase * PROTOTYPE_IMPROVED_JUMP_JET.heatPerMP)
+        : Math.max(BV_METHOD.jumpHeatMinimum, improvedJets ? Math.ceil(jumpBase / 2) : jumpBase);
   const airMechHeat = standardLam ? Math.round(flank / 3) : 0; // one heat per 3 MP, IO:AE p. 102
   // RISC super-cooled myomer: no movement heat for a unit with no jump jets or UMU (IO:AE p. 185).
   const cool = BV_RULE_ITEMS.superCooledMyomer;

@@ -79,7 +79,7 @@ export const MOVE_EQUIPMENT = {
   supercharger: ["supercharger"],
   umu: ["umu"],
   /** Jump options that page 93 gives no value for: the jump jets are all it counts. */
-  unconverted: ["mechanical-jump-booster", "partial-wing"],
+  unconverted: ["mechanical-jump-booster", "partial-wing", "prototype-improved-jump-jet"],
 };
 
 /** Target Movement Modifier by ground Move in inches (errata v1.6 inserts this table before "Converting Armor", p. 95). */

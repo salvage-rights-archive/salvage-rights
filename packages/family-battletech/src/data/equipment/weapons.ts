@@ -96,10 +96,11 @@
 // supercharger, turrets, vehicular jump jets, compact and laser heat sinks, the Blue Shield, Chameleon LPS, null-signature and
 // void-signature systems, the booby trap, aquatic survival system, collapsible command module, HarJel), cockpit, structure,
 // engine and armor systems, items for other unit types only (vehicle, aerospace, battle armor, ProtoMech, naval, drone,
-// space station and DropShip equipment, the Long Tom, cruise missiles, satellite imagers and the sub-capital weapons), and the
-// improved one-shot launcher, a modifier.
+// space station and DropShip equipment, the Long Tom, cruise missiles, satellite imagers and the sub-capital weapons). The
+// one-shot and improved one-shot launchers are options on a launcher: their rows are made from the launchers' rows at the end of this file.
 
 import type { EquipmentGroup, EquipmentRow } from "../../rules/catalog";
+import { oneShotGroups } from "./one-shot";
 
 const IO = "Interstellar Operations: Alternate Eras";
 const TO = "Tactical Operations: Advanced Units and Equipment";
@@ -830,3 +831,6 @@ export const WEAPONS: EquipmentGroup[] = [
     ],
   },
 ];
+
+// The one-shot and improved one-shot forms of the missile launchers above (see ./one-shot.ts).
+WEAPONS.push(...oneShotGroups(WEAPONS));

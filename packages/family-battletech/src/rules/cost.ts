@@ -27,6 +27,7 @@ import {
   SUPERHEAVY_COST,
 } from "../data/cost";
 import type { Price } from "../data/cost";
+import { ONE_SHOT } from "../data/equipment/one-shot";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { CLAN_CASE_IDS, clanStructure, explosiveLocations } from "./case";
 import { armorTypeAt, armorTypesUsed, armsOf, configurationOf, engineRatingOf, industrialRulesOf, patchworkActive, patchworkTons, primitiveRulesOf, superheavyOf } from "./mech";
@@ -83,6 +84,12 @@ const LIMBS: { arms: string[]; legs: string[] } = {
 
 /** The price of a catalog row: its own id first, then its id without the tech base ending. */
 export function priceOf(row: EquipmentRow): { price: Price; cite: Cite; checked: Checked } | undefined {
+  if (row.oneShot) {
+    // A one-shot launcher is its launcher's price times the option's factor (TechManual p. 291; TO:AUE p. 221).
+    const rule = row.oneShot.improved ? ONE_SHOT.improved : ONE_SHOT.standard;
+    const launcher = priceOf({ id: row.oneShot.of } as EquipmentRow);
+    return launcher && typeof launcher.price === "number" ? { price: launcher.price * rule.costFactor, cite: rule.costCite, checked: "page" } : undefined;
+  }
   for (const key of [row.id, stemOf(row.id)]) {
     for (const group of EQUIPMENT_COST) {
       const price = own(group.prices, key);
@@ -276,7 +283,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       continue;
     }
     if (row.kind === "jump-jet") {
-      const kind = row.id.startsWith("improved-") ? "improved" : stemOf(row.id) === "jump-jet" ? "standard" : undefined;
+      const kind = row.id.startsWith("improved-") ? "improved" : stemOf(row.id) === "jump-jet" ? "standard" : stemOf(row.id) === "prototype-improved-jump-jet" ? "prototype improved" : undefined;
       if (kind === undefined) skip(mount.name, "no jump jet price for this kind in the cost tables", row.id);
       else jets.set(kind, [...(jets.get(kind) ?? []), mount]);
       continue;
