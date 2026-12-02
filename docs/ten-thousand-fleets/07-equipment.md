@@ -165,7 +165,7 @@ Navigator is the documented exception: a bridge officer, not a mech pilot. See
 
 | Item | What the story says | Status | Chapter |
 | --- | --- | --- | --- |
-| Spike | A recreational narcotic, snorted, and cooked from **death root flowers** in jungle labs — ch. 39's camp has the machinery, the tents and the white lab-suits to do it. The empress lists it with the things a wild princess might come home having done | statted as intoxicant `spike` | 26, 31, 39, 136 |
+| Spike | A recreational narcotic, snorted, and cooked from **death root flowers** in jungle labs — ch. 39's camp has the machinery, the tents and the white lab-suits to do it. The empress lists it with the things a wild princess might come home having done | statted as intoxicant `spike` Ch. 71 has Arc go into the jungle at night for the **unprocessed flowers** rather than the drug, because a tree cat eats them after a sting and the flowers kill the eggs in the bloodstream. It is still spike's base: he does not know whether Pika can stop taking it once started, only that it should be weaker than the Pylons' version. The leftovers cannot come back to the academy, and Arc washes his hands clean of the sap before he wakes anyone | 26, 31, 39, 136 |
 | Unprocessed flowers | A mild leaf narcotic, weaker than the street version; withdrawal is real | statted as intoxicant `unprocessed-flowers` | 72, 79 |
 | Tuk'veer | Torean fruit spirit, drunk like a red wine; not a drug, but the setting's other intoxicant | statted as intoxicant `tuk-veer` | 86 |
 | Alcohol | Humans and Toreans drink; LeShaii have no tolerance for it and drink water | folded into traits | 138 |

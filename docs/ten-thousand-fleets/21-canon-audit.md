@@ -1721,3 +1721,42 @@ February 10, 2848, the estuary and a sea-cliff. The pay-off of a seed planted in
 4. Whether the rescue arrives before either of them gets worse.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the content warning, and the author's note.
+
+## 47. Chapter 71 (The Dark Jungle), checked
+
+Night of 10–11 February 2848. The quiet chapter after the action, and the one that turns a monster encounter into a duty question: a patrol commander hiding a concussion to save a classmate's career, and a first year going alone into the jungle for a plant.
+
+**What it establishes.**
+
+- **The suns have names** (`04-` §4). **K'in**, orange, and **Neto**, red, with a colour cast that makes Vidako's sea wrong to a cadet raised under one yellow star. This is the first time the binary is named anywhere in the capture, and it is recorded as names and colours only.
+- **Chel is in that sky** (`04-` §4). A crescent sliver overhead at night, which means a disc, which means it is close. Every earlier use of "Chel" in these docs — the duel ground, Radecki's estate, the sites in `04-` §2 — still reads correctly; what is new is that Chel is a body you can see from Vidako.
+- **Deathroot is medicine** (`13-`). The bright red flowers are what a tree cat chews after a zombie-fly sting, and in the bloodstream they kill the eggs. This is the chapter's real gift: a plausible, non-magical answer to the egg problem that was set up in ch. 39 and paid off in ch. 70.
+- **Deathroot is also spike** (`07-`). The same plant, processed, is the street drug. The chapter states the relationship through Pika recognising it, and through Arc's warning that leftovers must not come back to the academy.
+- **The cost of an evacuation** (`12-` §6). Christina's whole case, in her own words: a medical board, weeks or months off patrols, probably out of the simulators, possibly a year to make up, "if they let her come back at all", and the phrase **medical discharge**.
+- **Semirye's history** (`22-cast.md`). A concussion last spring, and a childhood crash that nearly cost her the neural lace. It makes the current injury a pattern and the concealment a real gamble rather than a whim.
+- **Pika's request** (`22-cast.md`). Shoot me if it reaches my brain. Arc says "Sure" and Iceni calls it a lie.
+- **Iceni's route log and arithmetic** (`19-` §4). The AI's record of ground covered is what makes the night errand possible, and it is the AI, not Arc, that knows how many leaves a tree cat eats.
+
+**Matched already, and left alone.** The BA-50 flechette rifle (`07-`); the ISR pouch and its flameless heater (`07-`); the zombie fly, the tree cat and its death-root habit (`13-`); spike (`07-`); Culverin and Outrider (`02-`); the Saker and the academy's reach (`07-`, `12-`); Tycho Hall and the four-year course (`12-` §6).
+
+**Judgement calls.**
+
+1. **K'in and Neto are recorded as names and colours, nothing more.** The chapter does not say their spectral classes, and `04-` §4's distribution table is a design argument, not a claim about Vidako. No attempt is made to slot the system into it.
+2. **Whether Chel is Vidako's moon or a companion planet stays open.** The chapter says a crescent sliver; the docs say a body close enough to show a disc, and stop there.
+3. **Deathroot's two descriptions are both kept.** Ch. 71 has bright red flowers shaped like jagged blades; chs 101 and 112 have saw-toothed leaves and buds. Recorded as one plant described at different stages rather than one of them being corrected.
+4. **The dose is a cat's dose.** Two or three leaves is what a tree cat eats; six is Arc's extrapolation for a larger body. The docs keep the distinction, because it is the difference between canon and a character's guess.
+5. **Spike and deathroot now cross-reference each other.** Raw plant in `13-`, processed drug in `07-`, each pointing at the other, because readers will look in both places.
+6. **"Medical discharge" is quoted, not defined.** Christina uses the phrase; nothing in the chapter establishes it as a formal finding, and the docs say so in the open list rather than inventing a regulation.
+7. **The unlawful-order thought stays private.** Arc thinks *unless those orders are unlawful*, and the docs record that he thought it, not that the order was in fact unlawful. No regulation is invented to settle it.
+8. **No mechanics were added.** No egg timer, no addiction penalty, no "field medicine" skill. The chapter supplies narrative cause and effect, and the docs keep it there.
+
+**Open.**
+
+1. Whether the egg hatches.
+2. Whether Pika can stop taking the flowers, and what the withdrawal would look like.
+3. Whether Christina's order is judged — and by whom — once the squad is back.
+4. Whether the Culverin is recovered.
+5. Whether a dose of the raw flowers is an intoxicant in game terms, which `07-` already lists as an open question about spike.
+6. Whether Chel is moon or planet.
+
+**Not added.** The author's note (a reader's tweezers suggestion and a mis-scheduled chapter), the promotions and the content warning. The note's correction to ch. 70 is already reflected in how that chapter reads: the capture has Arc using thumb forceps, not fingers.
