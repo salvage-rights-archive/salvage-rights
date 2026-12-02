@@ -300,6 +300,8 @@ describe("fromMordel: IndustrialMechs (unit type im)", () => {
   it("makes the cockpit's Advanced Fire Control, which Mordel lists as an item with no place, the industrial cockpit's variant", () => {
     const { record } = imported(industrial([entry(null, "Advanced Fire Control System", null, { slots: 0 }), entry(1, "Medium Laser", "RA")]));
     expect(record.chassis.cockpit).toBe("industrial-afc");
+    const tripod = imported(industrial([entry(null, "Advanced Fire Control System", null, { slots: 0 })], { cockpit: { type: "Tripod", technology: IS } }));
+    expect([tripod.record.chassis.cockpit, tripod.record.chassis.fireControl]).toEqual(["tripod", true]);
     expect(record.mounts.map((m) => m.name)).toEqual(["Medium Laser"]);
   });
 

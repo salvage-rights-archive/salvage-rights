@@ -170,6 +170,8 @@ export interface MechRecord {
     engine: { type: string; rating: number };
     gyro: string;
     cockpit: string;
+    /** Advanced Fire Control on an IndustrialMech whose cockpit is not the industrial one (a tripod or torso-mounted cockpit), as an importer read it. The industrial cockpit carries it as its own variant. */
+    fireControl?: boolean;
     structure: string;
     /** The tech base of a structure type printed for both bases (standard) on a mixed record, as an importer read it. Absent means the
      * structure type's own base, or Inner Sphere for a standard one. Only the Clan reading changes anything (automatic CASE, TM p.210). */

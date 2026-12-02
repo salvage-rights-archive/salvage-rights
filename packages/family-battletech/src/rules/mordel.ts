@@ -523,7 +523,8 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
 
   if (advancedFireControl) {
     if (chassis.cockpit === "industrial") chassis.cockpit = "industrial-afc";
-    else note("The unit lists Advanced Fire Control, which only an industrial cockpit has; it was left out.");
+    else if (mordelType === "im") chassis.fireControl = true;
+    else note("The unit lists Advanced Fire Control, which only an IndustrialMech has; it was left out.");
   }
 
   // Parts named only in the chassis that the catalog stands for with mounts (Triple-Strength Myomer)
