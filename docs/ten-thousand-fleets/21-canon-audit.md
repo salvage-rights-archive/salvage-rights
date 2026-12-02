@@ -1558,3 +1558,36 @@ January 30, 2848. A quiet academy chapter that turns the duel's preparation into
 4. Whether Cassie's daily beatings actually move the qualification list.
 
 **Not added.** The Patreon and Discord blocks, the featured-novel promotion, the author's note, and the cast list's jokes.
+
+## 42. Chapter 66 (Espionage), checked
+
+January 30, 2848, all of it off the record. The chapter's title is exact: an intelligence operation run by first- and fourth-year cadets against their own chief of maintenance, and the answer to the question ch. 65 posed is a machine nobody has seen.
+
+**What it establishes.**
+
+- **The Karabela** (`07-` §2). "A Kestrel K, or Karabela": a modified Kestrel A, set up for dog-fighting, **lasers instead of autocannons**, **MIRV** missiles, and the ablative entry tiles traded for **RSiNC ceramic plate**. Cassie's reading of the armour trade is the useful part of the chapter — on an airless moon entry tiles are ballast, and the substitute buys protection against autocannons and railguns without giving up anything against lasers or plasma.
+- **MIRV behaviour** (`01-`). One launch becomes three independently targeted warheads; eight missiles become twenty-four; four volleys is "nearly a hundred missiles" from above, after which the lasers do the killing.
+- **The limit of Jessica's access** (`22-cast.md`). Arc's judgement, not hers: Marlowe almost certainly knows which records have been opened and is looking the other way, which is a favour with a ceiling, and he will not spend it on a duel.
+- **Jastrow's line** (`22-cast.md`). He will not brief against an opponent — "that wouldn't be impartial" — and still answers in a way he can defend: he inspects every machine that arrives, "hypothetically speaking". It is the cleanest statement in the book of a man helping without lying.
+- **The telepathy law** (`species/leshii.md` §3). The senate is still writing the rules on LeShaii telepathy, and the Na'xir attack has delayed the timeline — which is why C'rise can do this at all, and why Arc's objection has to be moral rather than legal.
+- **The campus's industrial half** (`12-` §6). South of the dormitories: fenced hangar bays, testing fields, landing pads, munitions warehouses — "more like an industrial complex than a college".
+
+**Matched already, and left alone.** C'rise's species and her inability to take lace (`22-cast.md`, `species/leshii.md`); Jessica's drones and taps (`22-cast.md`); Jastrow's authority (`12-` §6); Sync (`19-` §6); the south peninsula (`04-`); chaff and flares (`07-`); Kotetsu's ultrasonic claws (`07-`, `09-`); the workbook's Kestrel K row (`12-` roster).
+
+**Judgement calls.**
+
+1. **The Karabela is recorded from the prose, with the workbook split named.** The workbook's `fs3-kestrel-k` is an 80 t machine with 32 SRMs, vectoring thrusters and 10 g; the prose has lasers instead of autocannons, MIRV racks and RSiNC plate. Standing rule applies: the stat block stays as it is, the divergence is written down, and the next equipment pass rules on it. It is also possible the workbook's entry is a different build under the same letter — that is one of the possibilities the note leaves open.
+2. **"Nearly a hundred missiles" is kept as Arc's arithmetic, not as a firing table.** Eight launchers, three warheads, four volleys is his estimate; the docs give the mechanic and his figure, not a new salvo rule.
+3. **RSiNC is spelled as the prose spells it** in the new row, and the existing armour table's `RSiNC` entries are untouched.
+4. **C'rise's method is recorded as surface reading.** She catches what a direct question makes him think; she is not described as extracting anything buried, and the docs do not upgrade her.
+5. **Jastrow's suspicion is left as a detail, not a plot.** He looks at C'rise twice; the docs note it in the log and do not assert that he knew.
+6. **The ethics are logged as Arc's, not the book's verdict.** He decides he can live with it; the docs do not adjudicate.
+
+**Open.**
+
+1. The Karabela's true missile load.
+2. What goes in *Lady Ren*'s free hand.
+3. Whether Jastrow reports the conversation.
+4. Whether Libby's "awfully close to insubordination" becomes anything on the record.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note, and the cast list's jokes.
