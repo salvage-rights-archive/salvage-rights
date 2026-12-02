@@ -10,6 +10,8 @@ export interface Edition {
   name: string;
   books: { role: "play" | "construction"; title: string; printing: string; errata?: string }[];
   unitTypes: { id: string; name: string; ready: boolean }[];
+  /** Set once the edition's own Battle Value system is built: what its figure is called. Absent: the figure is the TechManual's, "BV2". */
+  battleValue?: "BV1";
 }
 
 // The 'Mech types (BattleMech, IndustrialMech, OmniMech) come from MECH_TYPES in data/chassis.ts, which also holds their rules; the
@@ -91,10 +93,16 @@ export function editionName(id: string): string {
   return ALL_EDITIONS.find((e) => e.id === currentEditionId(id))?.name ?? id;
 }
 
-/** What a record's Battle Value is called: "BV1" under the Master Rules, Revised, "BV2" (the TechManual system) under any other
- * edition, including an id the tool does not know. */
+/** What a record's Battle Value is called: "BV1" under an older edition whose own system is built (`Edition.battleValue`), "BV2" (the
+ * TechManual system) under any other edition, including an id the tool does not know. */
 export function bvLabel(editionId: string | undefined): "BV1" | "BV2" {
-  return editionId === "master-rules-revised" ? "BV1" : "BV2";
+  return ALL_EDITIONS.find((e) => e.id === editionId)?.battleValue ?? "BV2";
+}
+
+/** The label spelled out, for the first use on a page: `BV2 (Battle Value 2)`. */
+export function bvSpelled(editionId: string | undefined): string {
+  const label = bvLabel(editionId);
+  return `${label} (Battle Value ${label.slice(2)})`;
 }
 
 /** The play rules the tool encodes and the printed page of each in each edition's play book (Total Warfare, corrected eleventh
