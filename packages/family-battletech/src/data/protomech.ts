@@ -191,6 +191,17 @@ export const PROTO_LAUNCHERS: Sourced & { rows: Record<string, ProtoLauncher> } 
     },
     srm: { label: "SRM", row: "srm-2-clan", maxTubes: 6, kgPerTube: 250, kgPerMissile: 10, tubeCost: 10_000, bv: [15, 21, 30, 39, 47, 59], ammoBv: [2, 3, 4, 5, 6, 7] },
     streak: { label: "Streak SRM", row: "streak-srm-2-clan", maxTubes: 6, kgPerTube: 500, kgPerMissile: 10, tubeCost: 15_000, bv: [20, 40, 59, 79, 99, 118], ammoBv: [3, 5, 7, 10, 13, 15] },
+    // The Streak LRM by the tube (TO:AUE p. 139): 400 kg and 15,000 C-bills a tube (p. 221), 120 missiles a ton (p. 220), Battle Value by the tube (p. 197).
+    streaklrm: {
+      label: "Streak LRM",
+      row: "streak-lrm-protomech-tube-clan",
+      maxTubes: 20,
+      kgPerTube: 400,
+      kgPerMissile: 8.33,
+      tubeCost: 15_000,
+      bv: [17, 34, 51, 68, 86, 103, 120, 137, 155, 173, 190, 207, 224, 241, 259, 276, 293, 310, 327, 345],
+      ammoBv: [2, 4, 7, 9, 11, 13, 15, 17, 19, 22, 24, 26, 28, 30, 32, 35, 37, 39, 41, 43],
+    },
   },
 };
 /** The catalog rows a launcher is sold in whole sizes as: a size the book prices as that launcher uses its cost, not the per tube one (p. 293 note). */
@@ -221,6 +232,8 @@ export const PROTO_AMMO_KG: Sourced & { rows: Record<string, number> } = {
     "protomech-ac-2-clan": 25,
     "protomech-ac-4-clan": 50,
     "protomech-ac-8-clan": 100,
+    // The heavy flamer is not on the p. 88 table either: 1,000 kg over its 10 shots a ton (TO:AUE p. 218).
+    "heavy-flamer-clan": 100,
     // Chemical lasers on a ProtoMech: ammunition by the shot, 1,000 kg over the shots a ton carries (60, 30 and 10), rounded up (TO:AUE p. 131).
     "chemical-laser-small-clan": 17,
     "chemical-laser-medium-clan": 34,

@@ -149,6 +149,18 @@ describe("the ProtoMech-only items", () => {
     expect(protoCost(one, catalog).lines.some((l) => l.cost === 50_000)).toBe(true);
   });
 
+  it("values a Streak LRM by the tube, a heavy flamer's ammunition by the shot and a mine dispenser as a 10-point standard minefield (TO:AUE pp. 195, 197, 218, 220)", () => {
+    const record = newProtoRecord({ tons: 10, walk: 4, year: 3090 });
+    const streak = mount("a", "streak-lrm-protomech-tube-clan", "t", { tubes: 7, shots: 12 });
+    const flamer = mount("b", "heavy-flamer-clan", "t", { shots: 9 });
+    record.mounts = [streak, flamer, mount("c", "vehicular-mine-dispenser-clan", "t")];
+    expect([ammoKg(streak), ammoKg(flamer)]).toEqual([700, 900]);
+    const bv = protoBattleValue(record, catalog);
+    expect(bv.lines.map((l) => [l.bv, l.ammoBv])).toEqual([[120, 10.5], [15, 1.8], [8, 0]]);
+    expect(bv.unvalued).toEqual([]);
+    expect(protoCost(record, catalog).lines.find((l) => l.label === "Streak LRM 7")?.cost).toBe(105_000);
+  });
+
   it("weighs the magnetic clamp by the tonnage of the ProtoMech and holds it to the torso; the quad melee system is not offered to a biped", () => {
     const kgAt = (tons: number) => tally(record({ tons, mounts: [mount("c", "magnetic-clamp-system-clan", "t")] }), catalog).total - tally(record({ tons, mounts: [] }), catalog).total;
     expect([kgAt(5), kgAt(8), kgAt(10)]).toEqual([250, 500, 1000]);
