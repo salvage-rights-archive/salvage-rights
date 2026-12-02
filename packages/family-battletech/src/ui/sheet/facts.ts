@@ -12,7 +12,7 @@ import { levelOfRecord, levelRow } from "../../rules/levels";
 import { rulesetOf } from "../../data/rulesets";
 import type { GameId } from "../../data/rulesets";
 import { ARMOR } from "../../data/chassis";
-import { armorTypeAt, layout as buildLayout, locationName, patchworkActive, structurePoints, totalHeatSinks, walkMP, weights } from "../../rules/mech";
+import { armorTypeAt, layout as buildLayout, locationName, mechTypeOf, patchworkActive, structurePoints, totalHeatSinks, walkMP, weights } from "../../rules/mech";
 import { configurationLevel } from "../../rules/omni";
 import { equipmentItems, heatSinkCapacity, mascOf, movementPenalty, penalisedMovement, tsmOf } from "../../rules/walk";
 import type { Layout, LocationCode, MechRecord } from "../../rules/mech";
@@ -147,7 +147,8 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   const structure = structurePoints(record);
   const codes = layout.supported ? layout.locations : (Object.keys(record.armor) as LocationCode[]);
   // A box design keeps its printed value only until it is changed; after that the figure is ours. mordel.net imports always keep theirs.
-  const printed = record.source?.values.battleValue;
+  // A source's figure (mordel.net, a printed sheet) is always BV2: under a BV1 label it is not the unit's figure, so the sheet prints ours.
+  const printed = bvLabel(record.editionId, mechTypeOf(record).id) === "BV1" ? undefined : record.source?.values.battleValue;
   const imported = record.source?.kind === "book" && changedSinceImport(record).size > 0 ? undefined : printed;
   const isBase = record.omni?.isBase === true;
   const computed = imported === undefined && !isBase ? battleValueOf(record, catalog) : undefined;
@@ -167,7 +168,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     frankenmech: record.frankenmech !== undefined,
     techBase: Object.hasOwn(TECH_BASE_NAMES, record.techBase) ? (TECH_BASE_NAMES[record.techBase] ?? record.techBase) : record.techBase,
     edition: editionName(record.editionId),
-    bvLabel: bvLabel(record.editionId),
+    bvLabel: bvLabel(record.editionId, mechTypeOf(record).id),
     level: levelRow(record.omni ? configurationLevel(record, catalog) : levelOfRecord(record, catalog), ruleset).label,
     year: record.year === null ? undefined : String(record.year),
     inventory: gothic && options.dazzle === true ? withDazzle(inventoryLines(record, catalog)) : inventoryLines(record, catalog),

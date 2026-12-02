@@ -9,7 +9,7 @@ import { bookName, bvHint, bvLabel, GOTHIC_EDITIONS } from "../../data/editions"
 import { GOTHIC_BOX_SPECS, gothicBoxMechs } from "../../data/gothic-units";
 import { GOTHIC, GOTHIC_BASE, baseOf } from "../../data/rulesets";
 import { configurationChoices, setEra, setYear } from "../../rules/availability";
-import { battleValueOf } from "../../rules/battle-value";
+import { battleValueOf, figureText } from "../../rules/battle-value";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { levelRow, withLevel } from "../../rules/levels";
@@ -242,7 +242,7 @@ export default function GothicHomePage() {
         <h2 id="bt-saved" ref={headingRef} tabIndex={-1}>
           Your Gothic 'Mechs
         </h2>
-        {savedBv && <p className="bt-hint">{bvHint(rows.map((entry) => entry.record?.editionId))}</p>}
+        {savedBv && <p className="bt-hint">{bvHint(rows.map((entry) => entry.record?.editionId), "mech")}</p>}
         {storage && rows.length === 0 ? (
           <p ref={emptyRef} tabIndex={-1}>
             No Gothic 'Mechs saved yet.
@@ -270,7 +270,7 @@ export default function GothicHomePage() {
                     <strong>{name}</strong> {record.tons} tons
                     <span className="bt-row__credit">
                       Rules level: {levelRow(record.rulesLevel ?? "standard", GOTHIC).label}
-                      {catalog && `. ${bvLabel(record.editionId)} ${battleValueOf(record, catalog).total.toLocaleString("en-US")}`}
+                      {catalog && `. ${bvLabel(record.editionId, mechTypeOf(record).id)} ${figureText(battleValueOf(record, catalog))}`}
                     </span>
                   </span>
                   <span className="bt-row__actions">
@@ -349,7 +349,7 @@ export default function GothicHomePage() {
       <section className="bt-section" aria-labelledby="bt-box">
         <h2 id="bt-box">Start from a box 'Mech</h2>
         <p className="bt-hint">Each one is saved as a copy of your own, and opens in the editor.</p>
-        {!savedBv && <p className="bt-hint">{bvHint(["gothic"])}</p>}
+        {!savedBv && <p className="bt-hint">{bvHint(["gothic"], "mech")}</p>}
         {BOX_GROUPS.map((group) => (
           <div key={group.chassis} role="group" aria-label={group.chassis}>
             <h3>{group.chassis}</h3>
@@ -358,7 +358,7 @@ export default function GothicHomePage() {
                 <li key={spec.model} className="bt-row">
                   <span className="bt-row__text">
                     {spec.tons} tons
-                    <span className="bt-row__credit">{`${levelRow(spec.level, GOTHIC).label}, ${bvLabel("gothic")} ${spec.printedBv.toLocaleString("en-US")} as printed`}</span>
+                    <span className="bt-row__credit">{`${levelRow(spec.level, GOTHIC).label}, ${bvLabel("gothic", "mech")} ${spec.printedBv.toLocaleString("en-US")} as printed`}</span>
                     {BOX_NOTES[spec.model] !== undefined && <span className="bt-row__credit">{BOX_NOTES[spec.model]}</span>}
                   </span>
                   <span className="bt-row__actions">

@@ -100,7 +100,7 @@ export default function AeroBvPanel({ record, catalog }: { record: AeroRecord; c
 
 /** The current AeroTech edition uses the TechManual system, BV2; the older editions have their own system and keep the words. */
 function aeroBvName(editionId: string): string {
-  return editionId === DEFAULT_AERO_EDITION ? bvLabel(editionId) : "Battle Value";
+  return editionId === DEFAULT_AERO_EDITION ? bvLabel(editionId, "aero") : "Battle Value";
 }
 
 function Figures({ bv, cost, editionId }: { bv: AeroBv; cost: AeroCost | null; editionId: string }) {
@@ -122,7 +122,7 @@ function Figures({ bv, cost, editionId }: { bv: AeroBv; cost: AeroCost | null; e
   const { box, scrolls } = useScrolls();
   return (
     <section ref={box} className="bt-panel bt-calc" aria-labelledby="aero-calc-heading" data-testid="aero-calc" tabIndex={scrolls ? 0 : undefined}>
-      <h2 id="aero-calc-heading">{`${name === "Battle Value" ? name : `${bvSpelled(editionId)}`} and cost`}</h2>
+      <h2 id="aero-calc-heading">{`${name === "Battle Value" ? name : `${bvSpelled(editionId, "aero")}`} and cost`}</h2>
       <p className="sr-visually-hidden" role="status">
         {announced}
       </p>

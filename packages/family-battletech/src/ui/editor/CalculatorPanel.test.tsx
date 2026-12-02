@@ -6,6 +6,7 @@ import { battleValue } from "../../rules/bv";
 import { loadCatalog } from "../../rules/catalog";
 import { unitCost } from "../../rules/cost";
 import { mordelBiped, mount } from "../../rules/fixtures";
+import { editRecord, setMyomer } from "../../rules/mech";
 import type { MechRecord } from "../../rules/mech";
 import { fromMordel } from "../../rules/mordel";
 import CalculatorPanel from "./CalculatorPanel";
@@ -133,6 +134,20 @@ describe("The Battle Value under Master Rules, Revised", () => {
     expect(within(region).queryByText("Tonnage")).toBeTruthy(); // BV2's offensive tonnage row
     expect(within(region).queryByText("Base weapon rating")).toBeNull();
   });
+  it("never compares a mordel.net figure with BV1 or shows it as the unit's own: it is BV2, and is said to be", async () => {
+    const base = await bipedRecord();
+    const source = base.source;
+    if (!source) throw new Error("no source");
+    const record = { ...base, editionId: "master-rules-revised", source: { ...source, values: { ...source.values, battleValue: 1 } } };
+    const catalog = await loadCatalog();
+    render(<CalculatorPanel record={record} catalog={catalog} />);
+    const region = screen.getByRole("region", { name: "BV1 (Battle Value 1) and cost" });
+    expect(region.textContent).not.toContain("Mordel gives");
+    expect(region.textContent).not.toContain("difference");
+    expect(within(region).queryByTestId("bv-printed")).toBeNull();
+    expect(within(region).getByTestId("bv-total").textContent).toBe(grouped(battleValueOf(record, catalog).total));
+    expect(region.textContent).toContain("mordel.net gives BV2 1, a different system, so it is not compared with the BV1 above.");
+  });
   it("shows no Battle Value for an OmniMech base", async () => {
     const base = await bipedRecord();
     const omni = { chassisId: "x", configurationId: "y", code: "Base", isBase: true as const, baseHeatSinks: 10, baseMountIds: [] };
@@ -140,6 +155,65 @@ describe("The Battle Value under Master Rules, Revised", () => {
     const region = screen.getByRole("region", { name: /and cost/ });
     expect(within(region).queryByTestId("bv-total")).toBeNull();
     expect(region.textContent).toContain("The base has no BV1");
+  });
+  it("gives the OmniMech base note of this book's own page (p. 129), not TechManual's", async () => {
+    const base = await bipedRecord();
+    const omni = { chassisId: "x", configurationId: "y", code: "Base", isBase: true as const, baseHeatSinks: 10, baseMountIds: [] };
+    const { unmount } = render(<CalculatorPanel record={{ ...base, editionId: "master-rules-revised", omni }} catalog={await loadCatalog()} />);
+    const note = within(screen.getByRole("region", { name: /and cost/ })).getByText(/^The base has no BV1/).textContent;
+    expect(note).toContain("BattleTech Master Rules, Revised Edition (FanPro), p. 129");
+    expect(note).not.toContain("TechManual");
+    unmount();
+    render(<CalculatorPanel record={{ ...base, omni }} catalog={await loadCatalog()} />);
+    expect(within(screen.getByRole("region", { name: /and cost/ })).getByText(/^The base has no BV2/).textContent).toContain("TechManual p. 44");
+  });
+  it("offers the skill table's 0 to 7 under BV1, and 0 to 8 under BV2", async () => {
+    const record = await bipedRecord();
+    const catalog = await loadCatalog();
+    const { unmount } = render(<CalculatorPanel record={{ ...record, editionId: "master-rules-revised" }} catalog={catalog} />);
+    const options = (label: string) => within(screen.getByRole("region", { name: /and cost/ })).getByLabelText<HTMLSelectElement>(label).options;
+    expect([...options("Gunnery")].map((o) => o.value)).toEqual(["0", "1", "2", "3", "4", "5", "6", "7"]);
+    expect([...options("Piloting")].map((o) => o.value)).toEqual(["0", "1", "2", "3", "4", "5", "6", "7"]);
+    unmount();
+    render(<CalculatorPanel record={record} catalog={catalog} />);
+    expect([...options("Gunnery")].map((o) => o.value)).toEqual(["0", "1", "2", "3", "4", "5", "6", "7", "8"]);
+  });
+  it("hides the triple-strength myomer modifier under BV1, where the myomer is only a movement input, and keeps it under BV2", async () => {
+    const catalog = await loadCatalog();
+    const record = editRecord(await bipedRecord(), (d) => {
+      setMyomer(d, "tsm", catalog);
+    });
+    const user = userEvent.setup();
+    const { unmount } = render(<CalculatorPanel record={{ ...record, editionId: "master-rules-revised" }} catalog={catalog} />);
+    await user.click(screen.getByRole("button", { name: "Show BV1 breakdown" }));
+    expect(screen.queryByText("Triple-strength myomer")).toBeNull();
+    unmount();
+    render(<CalculatorPanel record={record} catalog={catalog} />);
+    await user.click(screen.getByRole("button", { name: "Show BV2 breakdown" }));
+    expect(screen.getByText("Triple-strength myomer")).toBeTruthy();
+  });
+  it("shows the heat working in the BV1 breakdown: the maximum heat and what makes it, the capacity, X and Y, and a weapon's notes", async () => {
+    const catalog = await loadCatalog();
+    const record = editRecord({ ...(await bipedRecord()), editionId: "master-rules-revised" }, (d) => {
+      for (const n of [1, 2, 3, 4]) d.mounts.push({ id: `hot-${String(n)}`, equipmentId: "large-laser-is", name: "Large Laser", techBase: "inner-sphere", location: n % 2 ? "LA" : "RA", slot: null });
+      d.mounts.push({ id: "back", equipmentId: "medium-laser-is", name: "Rear Laser", techBase: "inner-sphere", location: "CT", slot: null, rear: true });
+      d.mounts.push({ id: "srm", equipmentId: "srm-4-is", name: "Short Missiles", techBase: "inner-sphere", location: "LT", slot: null });
+      d.mounts.push({ id: "art", equipmentId: "artemis-iv-is", name: "Artemis", techBase: "inner-sphere", location: "LT", slot: null, linkedTo: "srm" });
+    });
+    const bv = battleValueOf(record, catalog);
+    const o = bv.offensive;
+    expect(o.heatAdjusted).toBeDefined();
+    const user = userEvent.setup();
+    render(<CalculatorPanel record={record} catalog={catalog} />);
+    const region = screen.getByRole("region", { name: "BV1 (Battle Value 1) and cost" });
+    await user.click(within(region).getByRole("button", { name: "Show BV1 breakdown" }));
+    const row = (name: string) => within(region).getByText(name).closest("div")?.querySelector("dd")?.textContent;
+    expect(row("Maximum potential heat")).toBe(`${grouped(o.totalWeaponHeat)} weapons + ${grouped(o.movementHeat)} movement = ${grouped(o.totalWeaponHeat + o.movementHeat)}`);
+    expect(row("Heat sink capacity")).toBe(grouped(o.heatSinkCapacity ?? NaN));
+    expect(row("Heat adjustment X")).toBe(grouped(o.heatAdjusted?.x ?? NaN));
+    expect(row("Heat adjustment Y")).toBe(grouped(o.heatAdjusted?.y ?? NaN));
+    expect(within(region).getByText("Rear Laser: 23 (half, rear arc)")).toBeTruthy();
+    expect(within(region).getByText("Short Missiles: 46.8 (full; Artemis IV: x1.2)")).toBeTruthy();
   });
 });
 
