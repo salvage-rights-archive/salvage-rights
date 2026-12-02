@@ -348,7 +348,9 @@ describe("Tactical Operations equipment", () => {
     const newMunitions = (r: EquipmentRow) => /^ammo-(mortar|copperhead|remote-sensor-dispenser)-/.test(r.id);
     // The mine and grenade choices are never mounted (their BV is the dispenser's or launcher's); Retro-Streak, the improved ATM and the fuel-air shells are valued by rule (data/bv.ts).
     const byRule = (r: EquipmentRow) => r.choiceFor !== undefined || stemOf(r.id) in FACTORED_MUNITIONS.rows || FLUID_MUNITIONS.stems.includes(stemOf(r.id)) || stemOf(r.id) in DEFENSIVE_MUNITIONS.rows;
-    const leftOpen = (r: EquipmentRow) => byRule(r) || r.id in UNFIXED || SPECIAL_MUNITIONS.stems.includes(stemOf(r.id)) || LAUNCHER_MUNITIONS.stems.includes(stemOf(r.id)) || stemOf(r.id) in DEAD_FIRE_AMMO_BV.family || newMunitions(r);
+    // Rows only Master Rules, Revised prints (onlyEditions, no current book): their Battle Value is the edition's BV1 work, which the edition waits for.
+    const oldEditionOnly = ["long-tom-artillery-is", "long-tom-artillery-clan", "ammo-long-tom-artillery-is", "ammo-long-tom-artillery-clan", "ammo-incendiary-ac-is", "ammo-incendiary-ac-clan", "ammo-flare-lrm-is", "ammo-flare-lrm-clan"];
+    const leftOpen = (r: EquipmentRow) => byRule(r) || oldEditionOnly.includes(r.id) || r.id in UNFIXED || SPECIAL_MUNITIONS.stems.includes(stemOf(r.id)) || LAUNCHER_MUNITIONS.stems.includes(stemOf(r.id)) || stemOf(r.id) in DEAD_FIRE_AMMO_BV.family || newMunitions(r);
     // Abomination-only rows (Gothic) have no Battle Value: Abominations carry none.
     const abominationOnly = (r: EquipmentRow) => r.units?.length === 1 && r.units[0] === "abomination";
     const open = catalog.all().filter((r) => !abominationOnly(r) && !known.has(r.id) && !zero(r) && !leftOpen(r) && !["heat-sink", "jump-jet"].includes(r.kind) && !LAM_BV.fuelSlotIds.includes(r.id) && !(r.id in CASE_ROWS));

@@ -176,13 +176,13 @@ export const AMMUNITION: EquipmentGroup[] = [
       { id: "ammo-narc-missile-beacon-clan", name: "Narc Missile Beacon Ammo", aliases: ["Narc Ammo"], shotsPerTon: 6, availability: [{ from: 2828 }], prototypeYear: 2820, units: ["mech", "industrialmech", "vehicle"] },
       // Special munitions (Clan)
       { id: "ammo-artemis-capable-clan", feeds: ["lrm", "srm", "mml"], name: "Artemis-Capable Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-narc-capable-clan", name: "Narc-Capable Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-fragmentation-clan", name: "Fragmentation Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-narc-capable-clan", feeds: ["lrm", "srm", "mml"], name: "Narc-Capable Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-fragmentation-clan", feeds: ["lrm", "srm", "mml"], name: "Fragmentation Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-harpoon-clan", name: "Harpoon SRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-inferno-clan", name: "Inferno SRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-inferno-clan", feeds: ["srm"], name: "Inferno SRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-tear-gas-clan", name: "Tear Gas SRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-swarm-clan", name: "Swarm LRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-thunder-clan", name: "Thunder LRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-swarm-clan", feeds: ["lrm"], name: "Swarm LRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-thunder-clan", feeds: ["lrm"], name: "Thunder LRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
       // Nail and rivet gun ammunition (Clan); the Clan year is the Clan weapon's, the table prints a dash
       { id: "ammo-nail-rivet-gun-clan", shots: 300, name: "Nail/Rivet Gun Ammo", availability: [{ from: 1950 }], units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-nail-rivet-gun-half-clan", shots: 150, name: "Nail/Rivet Gun Ammo (Half Ton)", tons: 0.5, availability: [{ from: 1950 }], units: ["mech", "industrialmech", "vehicle"] },
@@ -657,6 +657,24 @@ export const AMMUNITION: EquipmentGroup[] = [
       { id: "ammo-fuel-air-thumper-cannon-clan", name: "Fuel-Air Shell (Thumper Cannon) Ammo" },
       { id: "ammo-fuel-air-sniper-cannon-clan", name: "Fuel-Air Shell (Sniper Cannon) Ammo" },
       { id: "ammo-fuel-air-long-tom-cannon-clan", name: "Fuel-Air Shell (Long Tom Cannon) Ammo" },
+    ],
+  },
+  // Rounds only BattleTech Master Rules, Revised Edition prints (read against its page images), hidden from every other edition (`onlyEditions`). The book prints no dates:
+  // each row takes the span of its nearest row (the Long Tom ammunition the Thumper's and Sniper's, the incendiary autocannon round the flechette round's, the Clan precision
+  // round the Clan armor-piercing round's, the Flare LRM the incendiary LRM's, the Clan Narc explosive pod the Clan Narc beacon's) and is marked inferred. Each has the shape of that
+  // nearest row: the Long Tom's ammunition is five shots a ton (p. 122 table), the Narc pods six, and the missile and autocannon rounds carry the launcher's own shots (`feeds`)
+  // or, for the autocannon rounds, none of their own, as the rows beside them do. Only standard launchers take a Flare round (p. 141), so it feeds the LRM alone.
+  {
+    defaults: { kind: "ammunition", cite: { book: "BattleTech Master Rules, Revised Edition", page: 133 }, checked: "page", onlyEditions: ["master-rules-revised"], tons: 1, slots: 1, yearsInferred: true },
+    items: [
+      { id: "ammo-long-tom-artillery-is", name: "Long Tom Artillery Ammo", techBase: "inner-sphere", shotsPerTon: 5, availability: [{ from: 1950 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 122 } },
+      { id: "ammo-long-tom-artillery-clan", name: "Long Tom Artillery Ammo", techBase: "clan", shotsPerTon: 5, availability: [{ from: 1950 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 123 } },
+      { id: "ammo-incendiary-ac-is", name: "Incendiary Autocannon Ammo", techBase: "inner-sphere", availability: [{ from: 3055 }] },
+      { id: "ammo-incendiary-ac-clan", name: "Incendiary Autocannon Ammo", techBase: "clan", availability: [{ from: 3105 }] },
+      { id: "ammo-precision-clan", name: "Precision Autocannon Ammo", techBase: "clan", availability: [{ from: 3105 }] },
+      { id: "ammo-flare-lrm-is", name: "Flare LRM Ammo", techBase: "inner-sphere", feeds: ["lrm"], availability: [{ from: 2342 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 141 } },
+      { id: "ammo-flare-lrm-clan", name: "Flare LRM Ammo", techBase: "clan", feeds: ["lrm"], availability: [{ from: 2825 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 141 } },
+      { id: "ammo-narc-explosive-clan", name: "Narc Missile Beacon (Explosive) Ammo", aliases: ["Narc Explosive Ammo"], techBase: "clan", shotsPerTon: 6, availability: [{ from: 2828 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 146 } },
     ],
   },
 ];
