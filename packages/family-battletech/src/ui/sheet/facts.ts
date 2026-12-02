@@ -9,7 +9,7 @@ import { battleValueOf } from "../../rules/battle-value";
 import { BV_METHOD } from "../../data/bv";
 import { changedSinceImport } from "../../rules/mordel";
 import { levelOfRecord, levelRow } from "../../rules/levels";
-import { rulesetOf } from "../../data/rulesets";
+import { asksLevels, rulesetOf } from "../../data/rulesets";
 import type { GameId } from "../../data/rulesets";
 import { ARMOR } from "../../data/chassis";
 import { armorTypeAt, layout as buildLayout, locationName, mechTypeOf, patchworkActive, structurePoints, totalHeatSinks, walkMP, weights } from "../../rules/mech";
@@ -64,7 +64,8 @@ export interface SheetFacts {
   frankenmech: boolean;
   techBase: string;
   edition: string;
-  level: string;
+  /** The rules level, or none where the edition's book marks no levels: the sheet prints no level line then. */
+  level: string | undefined;
   year: string | undefined;
   inventory: InventoryLine[];
   /** `(LRM 5) 24, (AC/10) 10`, or "" when there is no ammunition. */
@@ -169,7 +170,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     techBase: Object.hasOwn(TECH_BASE_NAMES, record.techBase) ? (TECH_BASE_NAMES[record.techBase] ?? record.techBase) : record.techBase,
     edition: editionName(record.editionId),
     bvLabel: bvLabel(record.editionId, mechTypeOf(record).id),
-    level: levelRow(record.omni ? configurationLevel(record, catalog) : levelOfRecord(record, catalog), ruleset).label,
+    level: asksLevels(ruleset) ? levelRow(record.omni ? configurationLevel(record, catalog) : levelOfRecord(record, catalog), ruleset).label : undefined,
     year: record.year === null ? undefined : String(record.year),
     inventory: gothic && options.dazzle === true ? withDazzle(inventoryLines(record, catalog)) : inventoryLines(record, catalog),
     ammo,
