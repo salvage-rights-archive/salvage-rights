@@ -147,6 +147,11 @@ export const listed = (games: readonly GameId[] | undefined, ruleset: Ruleset): 
 /** Whether the ruleset's edition lists the catalog row: always, unless the edition keeps a list of its own. */
 export const rowListed = (id: string, ruleset: Ruleset): boolean => ruleset.equipment === undefined || ruleset.equipment.has(id);
 
+/** Whether a record of the edition may have the catalog row at all: the edition lists it, and a row only some editions print (`onlyEditions`) names this one.
+ * Every place that offers or accepts catalog rows asks this, not `rowListed` alone. */
+export const rowOffered = (row: { id: string; onlyEditions?: readonly string[] }, editionId: string | undefined): boolean =>
+  rowListed(row.id, rulesetOf(editionId)) && (row.onlyEditions === undefined || (editionId !== undefined && row.onlyEditions.includes(editionId)));
+
 /** Whether a Clan 'Mech takes Star League Inner Sphere technology as its own: yes, unless the edition's book keeps each base to its own equipment (Master Rules, Revised p. 115). */
 export const lendsStarLeague = (ruleset: Ruleset): boolean => ruleset.rules?.starLeagueLending !== false;
 

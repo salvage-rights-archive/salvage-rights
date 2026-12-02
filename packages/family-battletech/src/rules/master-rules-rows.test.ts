@@ -1,0 +1,123 @@
+// The Master Rules, Revised munitions the catalog holds, and the items only that book prints (rows with `onlyEditions`).
+import { beforeAll, describe, expect, it } from "vitest";
+import { MASTER_RULES_REVISED_LIST } from "../data/equipment/master-rules";
+import { equipmentAvailable } from "./availability";
+import { runChecks } from "./checks";
+import { loadCatalog } from "./catalog";
+import type { Catalog, EquipmentRow } from "./catalog";
+import { bipedRecord, mount } from "./fixtures";
+import type { MechRecord } from "./mech";
+import type { TechBase } from "./mech";
+
+const EDITION = "master-rules-revised";
+const BOOK = "BattleTech Master Rules, Revised Edition";
+let catalog: Catalog;
+beforeAll(async () => {
+  catalog = await loadCatalog();
+});
+
+const pageOf = (id: string) => MASTER_RULES_REVISED_LIST.find(([listed]) => listed === id)?.[1];
+const under = (editionId: string, techBase: TechBase = "inner-sphere", patch: Partial<MechRecord> = {}): MechRecord =>
+  bipedRecord({ editionId, techBase, year: null, rulesLevel: "standard", ...patch });
+
+/** What the book prints that no current book does: id and printed page. */
+const ONLY: [id: string, page: number][] = [
+  ["long-tom-artillery-is", 122],
+  ["ammo-long-tom-artillery-is", 122],
+  ["long-tom-artillery-clan", 123],
+  ["ammo-long-tom-artillery-clan", 123],
+  ["ammo-flare-lrm-is", 141],
+  ["ammo-flare-lrm-clan", 141],
+  ["ammo-incendiary-ac-is", 133],
+  ["ammo-incendiary-ac-clan", 133],
+  ["ammo-precision-clan", 133],
+  ["ammo-narc-explosive-clan", 146],
+];
+
+describe("the book's special munitions the catalog already holds", () => {
+  const LISTED: [page: number, ids: string[]][] = [
+    [76, ["ammo-arrow-iv-homing-is", "ammo-arrow-iv-homing-clan"]],
+    [77, ["ammo-thunder-fascam-artillery-is", "ammo-thunder-fascam-artillery-clan", "ammo-inferno-iv-is", "ammo-thunder-vibrabomb-iv-is"]],
+    [131, ["ammo-artemis-capable-is", "ammo-artemis-capable-clan"]],
+    [133, ["ammo-armor-piercing-is", "ammo-armor-piercing-clan", "ammo-flechette-is", "ammo-flechette-clan", "ammo-precision-is"]],
+    [141, ["ammo-fragmentation-is", "ammo-fragmentation-clan", "ammo-incendiary-lrm-is", "ammo-incendiary-lrm-clan", "ammo-inferno-is", "ammo-inferno-clan"]],
+    [142, ["ammo-semi-guided-is", "ammo-swarm-is", "ammo-swarm-clan"]],
+    [143, ["ammo-swarm-i-is"]],
+    [144, ["ammo-thunder-is", "ammo-thunder-clan", "ammo-thunder-augmented-is", "ammo-thunder-inferno-is", "ammo-thunder-vibrabomb-is", "ammo-thunder-active-is"]],
+    [145, ["ammo-narc-capable-is", "ammo-narc-capable-clan"]],
+    [146, ["ammo-improved-narc-ecm-is", "ammo-improved-narc-explosive-is", "ammo-improved-narc-haywire-is", "ammo-improved-narc-nemesis-is", "ammo-narc-explosive-is"]],
+  ];
+  it("lists each with the page the book describes it on", () => {
+    for (const [page, ids] of LISTED) expect(ids.map((id) => [id, pageOf(id)])).toEqual(ids.map((id) => [id, page]));
+  });
+  it("offers each to a record of its base under the edition, and leaves the later books' rounds out", () => {
+    for (const [, ids] of LISTED) {
+      for (const id of ids) {
+        const row = catalog.byId(id)!;
+        expect([id, equipmentAvailable(row, under(EDITION, row.techBase), catalog)]).toEqual([id, true]);
+      }
+    }
+    expect(equipmentAvailable(catalog.byId("ammo-arrow-iv-cluster-is")!, under(EDITION), catalog)).toBe(false);
+    expect(equipmentAvailable(catalog.byId("ammo-inferno-iv-clan")!, under(EDITION, "clan"), catalog)).toBe(false);
+    expect(equipmentAvailable(catalog.byId("ammo-semi-guided-is")!, under(EDITION, "clan"), catalog)).toBe(false);
+  });
+});
+
+describe("the items only the book prints", () => {
+  it("are catalog rows that name the book, its page and the one edition", () => {
+    for (const [id, page] of ONLY) {
+      const row = catalog.byId(id);
+      expect([id, row?.onlyEditions, row?.cite, row?.checked, pageOf(id)]).toEqual([id, [EDITION], { book: BOOK, page }, "page", page]);
+    }
+  });
+  it("carry the figures the Long Tom's table row prints, and take a ton of ammunition for five shots", () => {
+    for (const base of ["is", "clan"] as const) {
+      const gun = catalog.byId(`long-tom-artillery-${base}`)!;
+      expect([gun.heat, gun.tons, gun.slots, gun.damage, gun.splittable, gun.techBase]).toEqual([20, 30, 30, "20/10", true, base === "is" ? "inner-sphere" : "clan"]);
+      const ammo = catalog.byId(`ammo-${gun.id}`)!;
+      expect([ammo.shotsPerTon, ammo.tons, ammo.slots]).toEqual([5, 1, 1]);
+    }
+  });
+  it("are hidden under every current edition and Gothic, at every level, and offered to a record of their base under the edition", () => {
+    for (const [id] of ONLY) {
+      const row = catalog.byId(id)!;
+      for (const level of ["introductory", "standard", "advanced", "experimental", "unlimited"] as const) {
+        for (const editionId of ["total-warfare", "bcr-tm", "gothic", "classic"]) {
+          const record = under(editionId, row.techBase, { rulesLevel: level });
+          expect([id, editionId, level, equipmentAvailable(row, record, catalog, true)]).toEqual([id, editionId, level, false]);
+          expect(catalog.offered(editionId, { techBase: row.techBase, year: null, level }).map((r: EquipmentRow) => r.id)).not.toContain(id);
+        }
+      }
+      expect([id, equipmentAvailable(row, under(EDITION, row.techBase), catalog)]).toEqual([id, true]);
+      expect(catalog.offered(EDITION, { techBase: row.techBase, year: null }).map((r: EquipmentRow) => r.id)).toContain(id);
+      const other = row.techBase === "clan" ? "inner-sphere" : "clan";
+      expect([id, equipmentAvailable(row, under(EDITION, other), catalog)]).toEqual([id, false]);
+    }
+  });
+  it("are an availability error on a record of a current edition that carries one, and none under the edition", () => {
+    const record = under("total-warfare", "inner-sphere", { year: 3025, mounts: [mount("t", "long-tom-artillery-is", "RT", null)] });
+    const errors = (r: MechRecord) => runChecks(r, catalog).filter((f) => f.check === "availability" && f.level === "error");
+    const found = errors(record);
+    expect(found).toHaveLength(1);
+    expect(found[0]?.message).toContain("Master Rules, Revised");
+    expect(found[0]?.where).toEqual({ mountId: "t" });
+    expect(errors({ ...record, editionId: EDITION })).toEqual([]);
+  });
+  it("never match a name from an import under a current edition", () => {
+    expect(catalog.match("Long Tom Artillery", "inner-sphere")).toBeUndefined();
+    expect(catalog.match("Precision Autocannon Ammo", "clan")).toBeUndefined();
+    expect(catalog.match("Incendiary Autocannon Ammo", "inner-sphere")).toBeUndefined();
+    expect(catalog.match("Flare LRM Ammo", "inner-sphere")).toBeUndefined();
+    expect(catalog.match("Narc Missile Beacon (Explosive) Ammo", "clan")).toBeUndefined();
+    expect(catalog.match("Narc Missile Beacon (Explosive) Ammo", "inner-sphere")?.id).toBe("ammo-narc-explosive-is");
+  });
+});
+
+describe("the Clan munitions feed the launchers their Inner Sphere rows do", () => {
+  it("states `feeds` on each", () => {
+    for (const stem of ["narc-capable", "fragmentation", "inferno", "swarm", "thunder"]) {
+      expect([stem, catalog.byId(`ammo-${stem}-clan`)?.feeds]).toEqual([stem, catalog.byId(`ammo-${stem}-is`)?.feeds]);
+      expect(catalog.byId(`ammo-${stem}-is`)?.feeds).toBeDefined();
+    }
+  });
+});

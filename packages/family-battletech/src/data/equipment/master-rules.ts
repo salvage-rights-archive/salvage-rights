@@ -1,8 +1,9 @@
 // What BattleTech Master Rules, Revised Edition (FanPro 35000) lists of the one equipment catalog: each catalog row its Weapons and
 // Equipment Tables print (printed pp. 121-123, read against the page images), the standard ammunition of each weapon that table gives an
 // Ammo Per Ton figure, and the jump jet of the construction text (p. 118). A row not listed here is not offered under the edition. The
-// figures are the rows' own; the few the book prints differently are the rows' `editions` overlays. Not listed yet: the book's special
-// munitions (pp. 133, 141-146), and the Long Tom, which has no catalog row. Plain data.
+// figures are the rows' own; the few the book prints differently are the rows' `editions` overlays. The list ends with the book's special
+// munitions (pp. 76-77, 131, 133, 141-146) and the five items no current book prints (the Long Tom artillery and its ammunition, the Flare
+// LRM, incendiary and Clan precision autocannon, and Clan Narc explosive rounds), whose rows carry `onlyEditions`. Plain data.
 
 const page = (printed: number, ids: string[]): [id: string, page: number][] => ids.map((id) => [id, printed]);
 
@@ -49,5 +50,34 @@ export const MASTER_RULES_REVISED_LIST: readonly (readonly [id: string, page: nu
     "ammo-sniper-artillery-clan", "thumper-artillery-clan", "ammo-thumper-artillery-clan", "active-probe-clan", "light-active-probe-clan",
     "a-pods-clan", "artemis-iv-clan", "case-clan", "double-heat-sink-clan", "heat-sink-clan", "ecm-suite-clan", "masc-clan", "tag-clan",
     "light-tag-clan", "targeting-computer-clan",
+  ]),
+  // The Equipment chapter's special munitions (pp. 131, 133, 141-146) and the Arrow IV rounds of the Special Case Rules (pp. 76-77), by the page that
+  // describes each. The chapter bars no round from a base except where a comment below says so; a round this edition's book does not name (the Arrow IV cluster,
+  // Illumination, Smoke and Laser-Inhibiting rounds, the Clan Inferno-IV) is not listed.
+  ...page(76, ["ammo-arrow-iv-homing-is", "ammo-arrow-iv-homing-clan"]),
+  // Only the FASCAM and homing rounds are open to Clan units (p. 76); Vibrabomb-IV and Inferno-IV are Inner Sphere.
+  ...page(77, ["ammo-thunder-fascam-artillery-is", "ammo-thunder-fascam-artillery-clan", "ammo-inferno-iv-is", "ammo-thunder-vibrabomb-iv-is"]),
+  ...page(122, ["long-tom-artillery-is", "ammo-long-tom-artillery-is"]),
+  ...page(123, ["long-tom-artillery-clan", "ammo-long-tom-artillery-clan"]),
+  ...page(131, ["ammo-artemis-capable-is", "ammo-artemis-capable-clan"]),
+  ...page(133, [
+    "ammo-armor-piercing-is", "ammo-armor-piercing-clan", "ammo-flechette-is", "ammo-flechette-clan", "ammo-incendiary-ac-is", "ammo-incendiary-ac-clan",
+    "ammo-precision-is", "ammo-precision-clan",
+  ]),
+  ...page(141, [
+    "ammo-flare-lrm-is", "ammo-flare-lrm-clan", "ammo-fragmentation-is", "ammo-fragmentation-clan", "ammo-incendiary-lrm-is", "ammo-incendiary-lrm-clan",
+    "ammo-inferno-is", "ammo-inferno-clan",
+  ]),
+  // Semi-guided is for Inner Sphere units only (p. 142); Swarm-I, Thunder-Augmented, -Inferno, -Vibrabomb and -Active are too (pp. 143-145).
+  ...page(142, ["ammo-semi-guided-is", "ammo-swarm-is", "ammo-swarm-clan"]),
+  ...page(143, ["ammo-swarm-i-is"]),
+  ...page(144, [
+    "ammo-thunder-is", "ammo-thunder-clan", "ammo-thunder-augmented-is", "ammo-thunder-inferno-is", "ammo-thunder-vibrabomb-is", "ammo-thunder-active-is",
+  ]),
+  ...page(145, ["ammo-narc-capable-is", "ammo-narc-capable-clan"]),
+  // The Narc explosive pod is the one Narc munition Clan units may use, in a Narc missile beacon (p. 146); the other pods are the iNarc's and Inner Sphere only.
+  ...page(146, [
+    "ammo-improved-narc-ecm-is", "ammo-improved-narc-explosive-is", "ammo-improved-narc-haywire-is", "ammo-improved-narc-nemesis-is",
+    "ammo-narc-explosive-is", "ammo-narc-explosive-clan",
   ]),
 ];
