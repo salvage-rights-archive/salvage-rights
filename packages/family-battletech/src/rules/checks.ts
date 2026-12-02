@@ -30,7 +30,7 @@ import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
 import { lendsStarLeague, listed, partListed, rowListed, rowOffered, RULESETS, rulesetOf } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
-import { RETIRED_ERA_IDS } from "../data/editions";
+import { editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { ammoFamily, heatSinkTypeOf, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
 import { heatSinkMixAllowed, levelAtLeast, levelIn, levelItems, levelOfRecord, levelRow, mixedPhase } from "./levels";
@@ -128,13 +128,16 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
   const type = mechTypeOf(record);
   const limits = type.tonnage;
   const standard = record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0;
-  const heavy = type.superheavy === true && record.tons >= SUPERHEAVY.minTons && record.tons <= SUPERHEAVY.maxTons && record.tons % SUPERHEAVY.step === 0;
+  const rules = rulesetOf(record.editionId).rules;
+  // The edition's book has no superheavy band: its 'Mechs weigh 20 to 100 tons (pp. 115-116).
+  const superheavy = type.superheavy === true && rules === undefined;
+  const heavy = superheavy && record.tons >= SUPERHEAVY.minTons && record.tons <= SUPERHEAVY.maxTons && record.tons % SUPERHEAVY.step === 0;
   if (isPositive(record.tons) && !(standard || heavy)) {
-    const more = type.superheavy === true ? `, or ${SUPERHEAVY.minTons} to ${SUPERHEAVY.maxTons} tons as a superheavy 'Mech` : "";
+    const more = superheavy ? `, or ${SUPERHEAVY.minTons} to ${SUPERHEAVY.maxTons} tons as a superheavy 'Mech` : "";
     out.push(
       finding("weight", "error", `${/^[AEIOU]/i.test(type.label) ? "An" : "A"} ${type.label} weighs ${limits.min} to ${limits.max} tons in steps of ${limits.step}${more}; ${num(record.tons)} is not allowed.`, {
         where,
-        cite: record.tons > limits.max && type.superheavy === true ? SUPERHEAVY.cite : limits.cite,
+        cite: rules ? constructionCite(rules) : record.tons > limits.max && type.superheavy === true ? SUPERHEAVY.cite : limits.cite,
       }),
     );
   }
@@ -160,7 +163,6 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
     });
     out.push(finding("omni-pod-space", "note", `Pod space: ${tons(tidy(record.tons - total))}; open slots: ${open.length > 0 ? open.join(", ") : "none"}.`, { where, cite: tm(20) }));
   } else if (total < record.tons) {
-    const rules = rulesetOf(record.editionId).rules;
     const unused = tons(tidy(record.tons - total));
     // The book says a 'Mech's weight may not fall short of its tonnage, so the unused tons are an error there, a warning elsewhere.
     out.push(
@@ -568,18 +570,19 @@ function availabilityCheck({ record, catalog }: CheckInput): Finding[] {
     if (!row) continue;
     const where = { mountId: mount.id };
     // Another game's item, in a game that never lifts its list (Classic): no level allows it. Where the game lifts its list, the level check reports it.
-    if (!listed(row.games, ruleset) && ruleset.openAt === undefined) {
+    const otherGame = !listed(row.games, ruleset) && ruleset.openAt === undefined;
+    if (otherGame) {
       const owners = (row.games ?? []).map((game) => RULESETS[game].name).join(" or ");
       out.push(finding("availability", "error", `${mount.name} is ${owners} equipment, which a ${ruleset.name} 'Mech may not use.`, { where, cite: row.cite }));
     }
-    // An edition with its own book builds from that book's list alone, and the book keeps each base to its own equipment.
-    if (edition && !rowListed(row.id, ruleset)) {
+    // An edition with its own book builds from that book's list alone, and the book keeps each base to its own equipment. An item of another game is already refused above.
+    if (edition && !otherGame && !rowListed(row.id, ruleset)) {
       out.push(finding("availability", "error", notListed(mount.name, edition), { where, cite: constructionCite(edition) }));
     }
     // An item only an older edition's book prints: a record of any other edition, current or Gothic, may not carry it.
     if (row.onlyEditions && !rowOffered(row, record.editionId)) {
       const books = row.onlyEditions.map((id) => rulesetOf(id).rules?.name ?? id).join(" or ");
-      out.push(finding("availability", "error", `${mount.name} is only in ${books}, which a ${ruleset.name} 'Mech may not use.`, { where, cite: row.cite }));
+      out.push(finding("availability", "error", `${mount.name} is printed only in ${books}; a 'Mech under ${editionName(record.editionId)} may not carry it.`, { where, cite: row.cite }));
     }
     if (record.techBase !== "mixed" && row.techBase !== record.techBase && !(record.techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(row.techBase, row.availability))) {
       out.push(
@@ -974,7 +977,10 @@ function unitTypeCheck({ record, catalog }: CheckInput): Finding[] {
   const add = (message: string, cite: { book: string; page: number }, where?: Finding["where"]) => out.push(finding("unit-type", "error", message, { where, cite }));
   const ruleset = rulesetOf(record.editionId);
   if (ruleset.rules && !ruleset.unitTypes.includes(type.id)) {
-    add(notListed(aOrAn(type.label), ruleset.rules), constructionCite(ruleset.rules), { field: "unitType" });
+    add(`${ruleset.rules.name} has no ${type.label} rules; build this unit under a current edition.`, constructionCite(ruleset.rules), { field: "unitType" });
+  }
+  if (ruleset.rules && !ruleset.techBases.includes(record.techBase)) {
+    add(`${ruleset.rules.name} has no rules for a ${techBaseName(record.techBase).toLowerCase()} technology 'Mech; build it as Inner Sphere or Clan.`, constructionCite(ruleset.rules), { field: "techBase" });
   }
   if (!type.ready && !record.omni) {
     out.push(finding("unit-type", "note", `${type.label} rules are not built yet, so this is checked as a BattleMech.`, { where: { field: "unitType" }, cite: type.cite }));
@@ -1088,7 +1094,8 @@ function artemisCheck({ record, catalog }: CheckInput): Finding[] {
   const artemis = record.mounts.filter((m) => rowOf(catalog, record, m)?.needs === "launcher");
   const hostOf = (a: Mount) => launchers.find((l) => l.id === a.linkedTo) ?? (a.linkedTo === undefined ? launchers.find((l) => l.location === a.location) : undefined);
   const isFixed = (m: Mount) => !m.pod;
-  if (record.omni && launchers.some(isFixed)) {
+  // TechManual's fixed-or-pod rule for an OmniMech is not in the edition's book, whose p. 131 lets each class of launcher decide for itself.
+  if (record.omni && !rules && launchers.some(isFixed)) {
     const baseHas = artemis.some((a) => isFixed(a));
     for (const a of artemis.filter((x) => x.pod)) {
       const host = hostOf(a);
@@ -1133,32 +1140,65 @@ function ammoOfWeapon(catalog: Catalog, weaponId: string): string | undefined {
 
 /**
  * Master Rules, Revised p.120: every kind of weapon that uses ammunition carries at least a ton of it, half a ton for a machine gun, however many
- * of the weapon there are. A kind is one ammunition family, as the superheavy cell rule groups them; a special munition of the weapon counts, and
- * one that feeds the weapon's missile family (Artemis-capable, Inferno). An OmniMech base carries none yet, so it is not asked.
+ * of the weapon there are. A kind is one ammunition family, as the superheavy cell rule groups them, and its own bins (special munitions of the
+ * same weapon among them) are counted first. A special munition that fits several kinds (a missile round names the launcher families it feeds with
+ * `feeds`; the edition's `munitionFills` names the weapons of the rest) is then shared out, a bin to one kind at most, so that as many kinds as
+ * possible are covered; the kinds left short are reported. An OmniMech base carries none yet, so it is not asked.
  */
 function minimumAmmoCheck({ record, catalog }: CheckInput): Finding[] {
   const rules = rulesetOf(record.editionId).rules;
   if (!rules || record.omni?.isBase) return [];
-  const kinds = new Map<string, { first: Mount; name: string; machineGun: boolean; missiles: string | undefined }>();
+  type Kind = { first: Mount; name: string; weapon: string; machineGun: boolean; missiles: string | undefined; carried: number };
+  const kinds = new Map<string, Kind>();
   for (const mount of record.mounts) {
     const row = rowOf(catalog, record, mount);
     const key = row && row.kind !== "ammunition" ? ammoOfWeapon(catalog, row.id) : undefined;
     if (row && key !== undefined && !kinds.has(key)) {
-      kinds.set(key, { first: mount, name: row.name, machineGun: /machine-gun$/.test(stemOf(row.id)), missiles: /^(lrm|srm|mml|atm)-/.exec(row.id)?.[1] });
+      kinds.set(key, { first: mount, name: row.name, weapon: stemOf(row.id), machineGun: /machine-gun$/.test(stemOf(row.id)), missiles: /^(lrm|srm|mml|atm)-/.exec(row.id)?.[1], carried: 0 });
     }
   }
-  const out: Finding[] = [];
-  for (const [key, kind] of kinds) {
-    const carried = record.mounts.reduce((sum, m) => {
-      const bin = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
-      if (bin?.kind !== "ammunition" || !(ammoKey(bin.id) === key || (kind.missiles !== undefined && (bin.feeds as readonly string[] | undefined)?.includes(kind.missiles)))) return sum;
-      return sum + (typeof bin.tons === "number" ? bin.tons : 1);
-    }, 0);
-    const least = kind.machineGun ? rules.minimumAmmo.machineGunTons : rules.minimumAmmo.tons;
-    if (carried < least) {
-      const place = kind.first.location ? ` in the ${locationName(kind.first.location)}` : "";
-      out.push(finding("minimum-ammo", "error", `${kind.name}${place} has ${carried === 0 ? "no ammunition" : `only ${tons(carried)} of ammunition`}; ${rules.name} asks at least ${tons(least)} for each kind of weapon that uses it.`, { where: { mountId: kind.first.id }, cite: { book: rules.book, page: rules.minimumAmmo.page } }));
+  // Each bin goes to the kind whose own ammunition it is; any other special munition waits to be shared out.
+  const spare: { row: EquipmentRow; tons: number }[] = [];
+  for (const mount of record.mounts) {
+    const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
+    if (row?.kind !== "ammunition") continue;
+    const tons = typeof row.tons === "number" ? row.tons : 1;
+    const own = kinds.get(ammoKey(row.id));
+    if (own) own.carried += tons;
+    else spare.push({ row, tons });
+  }
+  const least = (kind: Kind) => (kind.machineGun ? rules.minimumAmmo.machineGunTons : rules.minimumAmmo.tons);
+  const fits = (bin: EquipmentRow, kind: Kind) =>
+    (kind.missiles !== undefined && (bin.feeds as readonly string[] | undefined)?.includes(kind.missiles) === true) ||
+    rules.munitionFills.some((fill) => fill.ammo.includes(stemOf(bin.id)) && fill.fills.includes(kind.weapon));
+  const short = [...kinds.values()].filter((kind) => kind.carried < least(kind));
+  // The most kinds that the spare bins can bring up to the least, the earlier kinds first where several choices cover as many.
+  const used = spare.map(() => false);
+  let best: Kind[] = [];
+  const cover = (i: number, covered: Kind[]): void => {
+    const kind = short[i];
+    if (kind === undefined) {
+      if (covered.length > best.length) best = covered;
+      return;
     }
+    const take = (from: number, got: number): void => {
+      if (got >= least(kind) - 1e-9) return cover(i + 1, [...covered, kind]);
+      for (let b = from; b < spare.length; b++) {
+        const bin = spare[b];
+        if (used[b] || bin === undefined || !fits(bin.row, kind)) continue;
+        used[b] = true;
+        take(b + 1, got + bin.tons);
+        used[b] = false;
+      }
+    };
+    take(0, kind.carried);
+    cover(i + 1, covered);
+  };
+  cover(0, []);
+  const out: Finding[] = [];
+  for (const kind of short.filter((k) => !best.includes(k))) {
+    const place = kind.first.location ? ` in the ${locationName(kind.first.location)}` : "";
+    out.push(finding("minimum-ammo", "error", `${kind.name}${place} has ${kind.carried === 0 ? "no ammunition" : `only ${tons(kind.carried)} of ammunition`}; ${rules.name} asks at least ${tons(least(kind))} for each kind of weapon that uses it.`, { where: { mountId: kind.first.id }, cite: { book: rules.book, page: rules.minimumAmmo.page } }));
   }
   return out;
 }

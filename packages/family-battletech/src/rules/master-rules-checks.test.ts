@@ -1,6 +1,7 @@
 // The checks of a 'Mech built under Master Rules, Revised: what its book lists, no rules levels, no Star League lending.
 import { beforeAll, describe, expect, it } from "vitest";
 import { MASTER_RULES_REVISED_RULES } from "../data/master-rules";
+import { editionName } from "../data/editions";
 import { equipmentAvailable, partChoices } from "./availability";
 import { runChecks } from "./checks";
 import { loadCatalog } from "./catalog";
@@ -61,7 +62,33 @@ describe("what the book does not list", () => {
     const patchwork = under(EDITION, { patchwork: { HD: "ferro-fibrous" } });
     expect(findings(patchwork).filter((f) => f.check === "parts" && f.message.includes("Master Rules, Revised"))).toHaveLength(1);
     const industrial = under(EDITION, { unitType: "industrialmech" });
-    expect(findings(industrial).filter((f) => f.check === "unit-type" && f.level === "error" && f.message.includes("Master Rules, Revised"))).toHaveLength(1);
+    const said = findings(industrial).filter((f) => f.check === "unit-type" && f.level === "error" && f.message.includes("Master Rules, Revised"));
+    expect(said.map((f) => f.message)).toEqual(["Master Rules, Revised has no IndustrialMech rules; build this unit under a current edition."]);
+  });
+  it("names the record's own edition for a row only this book prints, not the game", () => {
+    const record = under("total-warfare", { mounts: [mount("l", "long-tom-artillery-is", "RT", null)] });
+    const said = findings(record).filter((f) => f.check === "availability" && f.message.includes("printed only")).map((f) => f.message);
+    expect(said).toEqual([`l is printed only in Master Rules, Revised; a 'Mech under ${editionName("total-warfare")} may not carry it.`]);
+  });
+  it("does not say twice that an item of another game is unlisted", () => {
+    const record = under(EDITION, { mounts: [mount("b", "light-blazer-gothic", "RA", null)] });
+    const said = findings(record).filter((f) => f.check === "availability" && f.level === "error" && f.where?.mountId === "b");
+    expect(said.map((f) => f.message)).toEqual([expect.stringContaining("equipment, which")]);
+  });
+  it("is an error for a tech base the book has no rules for", () => {
+    const found = findings(under(EDITION, { techBase: "mixed" })).filter((f) => f.level === "error" && f.where?.field === "techBase");
+    expect(found.map((f) => [f.check, f.cite])).toEqual([["unit-type", { book: BOOK, page: 115 }]]);
+    expect(found[0]?.message).toContain("Master Rules, Revised");
+    expect(findings(under("total-warfare", { techBase: "mixed" })).filter((f) => f.check === "unit-type" && f.level === "error")).toEqual([]);
+  });
+  it("leaves patchwork and FrankenMech to the one 'not listed' error", () => {
+    const patchwork = under(EDITION, { patchwork: { CL: "ferro-fibrous" } });
+    expect(findings(patchwork).filter((f) => f.check === "patchwork")).toEqual([]);
+    expect(findings({ ...patchwork, editionId: "total-warfare" }).filter((f) => f.check === "patchwork")).not.toEqual([]);
+    const franken = under(EDITION, { frankenmech: { donors: { LL: 20 } } });
+    expect(findings(franken).filter((f) => f.check === "frankenmech")).toEqual([]);
+    expect(findings(franken).filter((f) => f.check === "parts" && f.where?.field === "frankenmech")).toHaveLength(1);
+    expect(findings({ ...franken, editionId: "total-warfare" }).filter((f) => f.check === "frankenmech")).not.toEqual([]);
   });
 });
 
@@ -89,6 +116,9 @@ describe("the checks the book has no rules for", () => {
     const ids = (editionId: string) => new Set(findings(under(editionId, { ...odd, year: 3025 })).map((f) => (f.where?.field === "era" ? "era" : f.check))); // the era check reports under "availability"
     const old = ids(EDITION);
     expect(MASTER_RULES_REVISED_RULES.checksOff.filter((id) => old.has(id))).toEqual([]);
+    // The 105-ton 'Mech is no band of this book (pp. 115-116: 20 to 100 tons): the weight check says so, citing the book.
+    const heavy = findings(under(EDITION, { ...odd, year: 3025 })).filter((f) => f.check === "weight" && f.level === "error" && f.message.includes("is not allowed"));
+    expect(heavy.map((f) => f.cite)).toEqual([{ book: BOOK, page: 115 }]);
     const now = ids("total-warfare");
     expect(["era", "level", "superheavy"].filter((id) => !now.has(id))).toEqual([]);
   });
@@ -108,11 +138,32 @@ describe("the construction rules that differ", () => {
     it("leaves standard armor as it was", () => {
       expect([17, 80, 169].map((p) => armorTons(withArmor(EDITION, "standard", "inner-sphere", p)))).toEqual([17, 80, 169].map((p) => armorTons(withArmor("total-warfare", "standard", "inner-sphere", p))));
     });
+    it("buys 58 points with 3 tons of Clan ferro-fibrous, where flooring gives 57, and 3 tons hold 58", () => {
+      const clan = (editionId: string) => withArmor(editionId, "ferro-fibrous-clan", "clan", 58);
+      expect([armorPointsForTons(clan(EDITION), 3), armorPointsForTons(clan("total-warfare"), 3)]).toEqual([58, 57]);
+      expect([armorTons(clan(EDITION)), armorTons(clan("total-warfare"))]).toEqual([3, 3.5]);
+    });
+    it("is no tons for no points, never minus zero", () => {
+      for (const points of [0, -4]) expect(armorTons(withArmor(EDITION, "standard", "inner-sphere", points))).toBe(0);
+      expect(armorTons(withArmor(EDITION, "ferro-fibrous", "inner-sphere", 0))).toBe(0);
+    });
     it("buys 67 points with 3.5 tons of Clan ferro-fibrous, and rounds the points of a ton to the nearest", () => {
       const clan = withArmor(EDITION, "ferro-fibrous-clan", "clan", 0);
       expect(armorPointsForTons(clan, 3.5)).toBe(67);
       expect(armorPointsForTons(withArmor(EDITION, "ferro-fibrous", "inner-sphere", 0), 3.5)).toBe(63);
       expect(armorPointsForTons(withArmor("total-warfare", "ferro-fibrous", "inner-sphere", 0), 3.5)).toBe(62);
+    });
+  });
+
+  describe("tonnage (pp. 115-116)", () => {
+    const light = (editionId: string, patch: Partial<MechRecord> = {}) => at(editionId, [], patch);
+    const says = (tons: number, editionId = EDITION) => rated("weight", light(editionId, { tons })).filter((f) => f.level === "error" && f.message.includes("is not allowed"));
+    it("is 20 to 100 tons in steps of 5: a superheavy or a 15-ton 'Mech is an error citing the book", () => {
+      expect(says(105).map((f) => f.cite)).toEqual([{ book: BOOK, page: 115 }]);
+      expect(says(15).map((f) => f.cite)).toEqual([{ book: BOOK, page: 115 }]);
+      expect(says(105)[0]?.message).not.toContain("superheavy");
+      expect(says(105, "total-warfare")).toEqual([]);
+      expect(says(100)).toEqual([]);
     });
   });
 
@@ -122,6 +173,10 @@ describe("the construction rules that differ", () => {
       const got = (editionId: string) => rated("weight", light(editionId)).filter((f) => f.message.includes("unused")).map((f) => [f.level, f.cite?.book]);
       expect(got(EDITION)).toEqual([["error", BOOK]]);
       expect(got("total-warfare")).toEqual([["warning", "TechManual"]]);
+    });
+    it("is an error for an OmniMech configuration too, whose pods must fill the base's open tonnage", () => {
+      const omni = { chassisId: "x", configurationId: "y", code: "A", baseHeatSinks: 10, baseMountIds: [] };
+      expect(rated("weight", light(EDITION, { omni })).filter((f) => f.level === "error" && f.message.includes("unused")).map((f) => f.cite)).toEqual([{ book: BOOK, page: 115 }]);
     });
     it("is not said of an OmniMech base, whose open tonnage is pod space", () => {
       const omni = { chassisId: "x", configurationId: "y", code: "Base", isBase: true as const, baseHeatSinks: 10, baseMountIds: [] };
@@ -157,6 +212,52 @@ describe("the construction rules that differ", () => {
       const omni = { chassisId: "x", configurationId: "y", code: "Base", isBase: true as const, baseHeatSinks: 10, baseMountIds: ["g"] };
       expect(need(at(EDITION, [mount("g", "ac-10-is", "RT", null)], { omni }))).toEqual([]);
     });
+    describe("a special munition that is a weapon's only ammunition", () => {
+      const only = (weapon: string, bin: string) => need(at(EDITION, [mount("g", weapon, "RT", null), mount("b", bin, "LT", null)]));
+      it("counts for a standard autocannon, and not for an Ultra, LB-X or Rotary", () => {
+        for (const round of ["ammo-armor-piercing-is", "ammo-flechette-is", "ammo-precision-is", "ammo-incendiary-ac-is"]) expect([round, only("ac-10-is", round)]).toEqual([round, []]);
+        for (const weapon of ["ultra-ac-10-is", "lb-10-x-ac-is", "rotary-ac-5-is"]) expect([weapon, only(weapon, "ammo-armor-piercing-is")]).toHaveLength(2);
+        expect(only("ultra-ac-10-is", "ammo-armor-piercing-is")).toHaveLength(1);
+      });
+      it("counts Narc explosive pods for the Narc beacon, the iNarc pods for the iNarc launcher, and the Arrow IV rounds for the Arrow IV", () => {
+        expect(only("narc-missile-beacon-is", "ammo-narc-explosive-is")).toEqual([]);
+        for (const pod of ["ecm", "explosive", "haywire", "nemesis"]) expect([pod, only("improved-narc-launcher-is", `ammo-improved-narc-${pod}-is`)]).toEqual([pod, []]);
+        for (const round of ["ammo-arrow-iv-homing-is", "ammo-thunder-fascam-artillery-is", "ammo-inferno-iv-is", "ammo-thunder-vibrabomb-iv-is"]) expect([round, only("arrow-iv-is", round)]).toEqual([round, []]);
+        expect(only("narc-missile-beacon-is", "ammo-improved-narc-ecm-is")).toHaveLength(1);
+        expect(only("arrow-iv-is", "ammo-narc-explosive-is")).toHaveLength(1);
+      });
+      it("serves the autocannon it is for, one ton to one class", () => {
+        const guns = [mount("a", "ac-10-is", "RT", null), mount("c", "ac-5-is", "LT", null)];
+        expect(need(at(EDITION, [...guns, mount("b", "ammo-armor-piercing-is", "CT", null)]))).toHaveLength(1);
+        expect(need(at(EDITION, [...guns, mount("b", "ammo-armor-piercing-is", "CT", null), mount("d", "ammo-flechette-is", "CT", null)]))).toEqual([]);
+      });
+    });
+    describe("a special munition shared between classes", () => {
+      const two = [mount("a", "lrm-5-is", "RT", null), mount("b", "lrm-20-is", "LT", null)];
+      it("serves one class a ton, so an LRM 5 and an LRM 20 with one ton of Swarm are one class short", () => {
+        expect(need(at(EDITION, [...two, mount("s", "ammo-swarm-is", "CT", null)]))).toHaveLength(1);
+        expect(need(at(EDITION, [...two, mount("s", "ammo-swarm-is", "CT", null), mount("t", "ammo-swarm-is", "CT", null)]))).toEqual([]);
+      });
+      it("spends the standard bins of a class first", () => {
+        expect(need(at(EDITION, [...two, mount("x", "ammo-lrm-5-is", "CT", null), mount("s", "ammo-swarm-is", "CT", null)]))).toEqual([]);
+      });
+      it("covers one ATM launcher with an ER bin and not two", () => {
+        const atm = (ids: string[]) => at(EDITION, [...ids.map((id, i) => mount(`w${i}`, id, "RT", null)), mount("e", "ammo-er-atm-clan", "LT", null)], { techBase: "clan" });
+        expect(need(atm(["atm-3-clan"]))).toEqual([]);
+        expect(need(atm(["atm-3-clan", "atm-6-clan"]))).toHaveLength(1);
+      });
+    });
+    it("needs none for a one-shot launcher, and a bin for a Thumper", () => {
+      expect(need(at(EDITION, [mount("o", "lrm-10-os-is", "RT", null)]))).toEqual([]);
+      expect(need(at(EDITION, [mount("t", "thumper-artillery-is", "RT", null)]))).toHaveLength(1);
+      expect(need(at(EDITION, [mount("t", "thumper-artillery-is", "RT", null), mount("b", "ammo-thumper-artillery-is", "LT", null)]))).toEqual([]);
+    });
+    it("counts the pod bins of an OmniMech configuration", () => {
+      const omni = { chassisId: "x", configurationId: "y", code: "A", baseHeatSinks: 10, baseMountIds: ["g"] };
+      const pod = { ...mount("b", "ammo-ac-10-is", "LT", null), pod: true as const };
+      expect(need(at(EDITION, [mount("g", "ac-10-is", "RT", null), pod], { omni }))).toEqual([]);
+      expect(need(at(EDITION, [mount("g", "ac-10-is", "RT", null)], { omni }))).toHaveLength(1);
+    });
     it("asks it of an anti-missile system, and of nothing under Total Warfare", () => {
       expect(need(at(EDITION, [mount("a", "ams-is", "RT", null)]))).toHaveLength(1);
       expect(need(at("total-warfare", [mount("g", "ac-10-is", "RT", null)]))).toEqual([]);
@@ -171,6 +272,13 @@ describe("the construction rules that differ", () => {
     });
     it("is all launchers together under Total Warfare, where the SRM needs one too", () => {
       expect(rated("artemis", at("total-warfare", lrmAndSrm))).toHaveLength(1);
+    });
+    it("holds per class on an OmniMech too: a fixed LRM with Artemis and a pod SRM without pass", () => {
+      const omni = { chassisId: "x", configurationId: "y", code: "A", baseHeatSinks: 10, baseMountIds: ["lrm", "a"] };
+      const mounts = [mount("lrm", "lrm-10-is", "RT", null), art("a", "lrm"), { ...mount("srm", "srm-4-is", "LT", null), pod: true as const }];
+      const says = (editionId: string) => findings(under(editionId, { mounts, omni })).filter((f) => f.check === "artemis" || f.check === "omni-artemis");
+      expect(says(EDITION)).toEqual([]);
+      expect(says("total-warfare").map((f) => [f.check, f.cite?.book])).toEqual([["omni-artemis", "TechManual"]]);
     });
     it("still wants every launcher of a class to have it", () => {
       const found = rated("artemis", at(EDITION, [...lrmAndSrm, mount("lrm2", "lrm-15-is", "LA", null)]));
