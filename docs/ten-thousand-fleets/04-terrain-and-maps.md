@@ -93,6 +93,8 @@ colour are part of the setting. The distribution below is the ordinary main-sequ
 | B | Blue | ~0.13% | Harsh blue, rare |
 | O | Blue giant | ~0.003% | Blinding at close range |
 
+**Vidako's own suns have names.** Ch. 71 gives them as **K'in**, orange, and **Neto**, red — a binary that makes the sea the wrong shade of green or blue to an eye raised under a single yellow star, while the whitecaps and the sound of the surf are exactly the same. The same chapter puts **Chel** in that sky as "a crescent-shaped sliver" overhead at night, so Chel is close enough to Vidako to show a disc: a body in the same sky, not a name on a distant chart.
+
 Consequences for the plan:
 
 - **Default tile light is M.** A box of tiles that is mostly yellow is wrong for this setting; the ordinary map is

@@ -3164,3 +3164,44 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** Whether the egg left inside Pika kills him, and what the academy's rescue can do when it arrives. Whether Semirye's concussion is as bad as it looks. What the squad does about the abandoned Culverin. And whether Arc's resolution about flamethrowers becomes an actual equipment request.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the content warning, and the author's note (which says the egg scene was set up back in Hard Burn) are apparatus and commentary. The chapter's surgical detail is recorded as procedure, not statted as a rule.
+
+## Chapter 71 — The Dark Jungle
+
+**Stated.** Night of 10–11 February 2848, the sea cliff and the treeline below it. Arc's POV.
+
+**The sky.** Vidako's binary suns are named at last: **K'in**, orange, and **Neto**, red. Their light makes the sea the wrong shade of green or blue to a boy raised under one yellow star, though the whitecaps and the sound of the surf are exactly the same. **Chel** hangs overhead as a crescent sliver, close enough to show a disc.
+
+**Arc's arithmetic.** Two patrols, casualties each time. He asks Iceni whether he is doing something wrong; the AI answers that there is such a thing as bad luck — the ground turned under Semirye's foot — and that Sareth Khan was not bad luck but "a lack of judgement on the part of Cadet Iyer, Lieutenant Commander Libby, and arguably the medical staff as well", none of it Arc's.
+
+**Semirye wakes** fuzzy and sore, remembers the terror getting up on her machine and coming down, and is indignant that they left her Culverin behind. Christina promises they will go back for it once she is better.
+
+**The argument.** Arc asks for evac, formally, on the ladder: Semirye should not interface until she has been checked, and Pika still has at least one egg inside him. Christina refuses. A Saker flight out means a medical board, weeks or months off patrols, probably out of the simulators, possibly a year to make up, "if they let her come back at all". Her plan: one night's camp, collect the Culverin, walk the three machines home, and let Semirye take it easy for the three months left in term. "If she walks her own mech back, no one has any reason to ask questions." She calls it what Semirye would want, and calls his obedience what it means to be a soldier. Arc thinks *unless those orders are unlawful* and says "Yes sir."
+
+**Semirye's history**, dragged out of Christina on the ladder: a concussion last spring toward the end of term, and a crash as a child severe enough that the academy "almost didn't let her get the neural lace".
+
+**Camp.** Two people make a poor camp: Arc digs the latrine thirty metres downslope where rock gives way to earth, walks Semirye to it to be sick, shovels dirt over the place. No fire — four ration pouches steam on their own chemical heaters. Christina feeds Semirye; Arc carries Pika's lemon-pepper red sail over and wakes him to eat.
+
+**Pika's request.** He asks how many eggs are left. "At least one." He says eggs are delicate and it may not hatch, then: if it reaches his brain, Arc should shoot him — "that would be better than feeling it… gnaw at you. It would be mercy. And my mother will understand. She would thank you." Arc says "Sure," and Iceni points out that he has just lied to his friend.
+
+**The night.** Christina takes first watch and tells him she chose him because she thought he would have her back; he promises to follow orders and thinks about unlawful ones. Then, once she is asleep, he wakes Pika, hands him Pika's own rifle, and goes down the bluff into the treeline alone — the first time he has been in Vidako's jungle at night — with the light on his **BA-50 flechette rifle**. A tree cat screams somewhere and he hopes the sound carries.
+
+**Deathroot.** He finds it after forty minutes only because **Iceni kept a record of the route** they took up the cliff. He cuts the **bright red flowers, shaped like jagged blades**, with his utility knife, taking more than he can dose. Back at camp Pika recognises it as the plant **spike** is cooked from; Arc explains the difference: spike is the processed street drug, and these are the flowers **tree cats eat after a zombie-fly sting**, which kill the eggs in the bloodstream. Two or three leaves is a cat's dose; Arc brought six for a bigger body. Pika asks whether he will be able to stop taking it, and Arc admits he does not know, only that it should be weaker than the Pylons' version — "if you live long enough for that to be a problem". The leftovers must not go back to the academy. Pika eats all six rather than risk too few, and thanks Arc for going alone into the jungle for him.
+
+**Dawn.** Arc scrubs his hands with canteen water so no trace of the flowers is left, dries them on his jumpsuit, and wakes Christina at dawn because that was an order.
+
+**Matched already.** The flechette rifle as standard issue (`07-`); the ISR ration pouch with its flameless heater (`07-`); the zombie fly, the tree cat and its death-root habit (`13-`); spike (`07-`); the Culverin and the Outrider (`02-`); the academy's Sakers (`07-`, `12-`); Tycho Hall and the cadet course (`12-` §6).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Deathroot as medicine** | Tree cats chew the flowers after a sting; the flowers kill the eggs | `13-` |
+| **The suns' names** | K'in orange, Neto red; Chel a crescent overhead | `04-` §4 |
+| **The cost of an evacuation** | Medical board, patrols, sims, a made-up year, "medical discharge" | `12-` §6 |
+| **Semirye's concussion history** | Last spring, and a childhood crash short of a neural lace | `22-cast.md` |
+| **Pika's request** | Shoot me if it reaches my brain | `22-cast.md` |
+| **Iceni's route log and medical arithmetic** | The record of ground covered; "run the numbers" | `19-` §4 |
+
+**Open.** Whether the egg hatches, and whether what Arc did with the flowers was the right call. Whether Christina's order survives contact with the academy. Whether the Culverin is recovered in the morning. Whether Pika can stop taking the flowers. And whether "medical discharge" is a formal category or Christina's shorthand — the chapter does not say.
+
+**Not added.** The author's note (which mentions a reader suggesting tweezers, and a mis-scheduled chapter), the Patreon and Discord blocks, the featured-fiction promotion, and the content warning are apparatus and commentary. The note's correction to ch. 70's procedure — the forceps — is already how the capture of ch. 70 reads.
