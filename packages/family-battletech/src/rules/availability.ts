@@ -14,7 +14,7 @@ import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, isStarLeagueTech, MEC
 import type { ConfigurationRow, MechType, MechTypeRow, PartFacts, PartUnit, RulesLevel, Span } from "../data/chassis";
 import { CLAN_SUB_ERAS } from "../data/editions";
 import type { EraRow } from "../data/editions";
-import { inGame, listsOpen, rulesetOf } from "../data/rulesets";
+import { inGame, listsOpen, rowListed, rulesetOf } from "../data/rulesets";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { mountableOn } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -184,6 +184,7 @@ function equipmentOffered(row: EquipmentRow, record: Subject & Pick<MechRecord, 
   if (equipmentBarredFor(row, record)) return undefined; // the unit's own rules bar it: hidden, never marked (the Picker keeps the item a mount already is) // a row whose `units` leaves out the unit's type is never offered to it, not even with Show everything
   if (CLAN_CASE_IDS.includes(row.id) && !clanCaseAllowed(record)) return undefined; // Clan CASE is for a Clan structure (TM p.210); hidden, never marked, even with Show everything
   if (!inGame(row.games, rulesetOf(record.editionId), record.rulesLevel)) return undefined; // another game's row: hidden, never marked, even with Show everything
+  if (!rowListed(row.id, rulesetOf(record.editionId))) return undefined; // not in the edition's book: hidden the same way
   const level = equipmentLevel(catalog.rowFor(row.id, record.editionId) ?? row);
   return levelAtLeast(recordLevel(record), level) ? level : undefined;
 }
