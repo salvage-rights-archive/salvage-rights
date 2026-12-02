@@ -14,7 +14,7 @@ import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, isStarLeagueTech, MEC
 import type { ConfigurationRow, MechType, MechTypeRow, PartFacts, PartUnit, RulesLevel, Span } from "../data/chassis";
 import { CLAN_SUB_ERAS } from "../data/editions";
 import type { EraRow } from "../data/editions";
-import { inGame, listsOpen, rowListed, rulesetOf } from "../data/rulesets";
+import { inGame, listsOpen, partListed, rowListed, rulesetOf } from "../data/rulesets";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { mountableOn } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -263,6 +263,7 @@ function partOffered(kind: PartKind, key: string, record: Subject, unit: PartUni
     if (kind === "cockpit" && key !== requiredCockpit({ tons: record.tons ?? 0, configuration: record.configuration ?? "biped", unitType: record.unitType })) return undefined;
   }
   if (!inGame(part.games, rulesetOf(record.editionId), record.rulesLevel)) return undefined; // another game's part: hidden, even with Show everything
+  if (!partListed(kind, key, rulesetOf(record.editionId))) return undefined; // not in the edition's book: hidden the same way
   const level = partLevel(kind, key, part);
   if (!levelAtLeast(recordLevel(record), level)) return undefined;
   if (part.only !== undefined && part.only !== record.configuration) return undefined;
@@ -300,6 +301,7 @@ function configurationOffered(key: string, record: Subject): RulesLevel | undefi
   const omni = mechTypeOf(record).omni;
   if (omni && !omni.bodies.includes(key)) return undefined;
   if (!inGame(row.games, rulesetOf(record.editionId), record.rulesLevel)) return undefined; // another game's body type: hidden, even with Show everything
+  if (!partListed("configuration", key, rulesetOf(record.editionId))) return undefined; // not in the edition's book
   const level = partLevel("configuration", key, row);
   return levelAtLeast(recordLevel(record), level) ? level : undefined;
 }

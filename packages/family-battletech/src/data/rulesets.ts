@@ -4,7 +4,7 @@
 // caller that passes no edition gets Classic's answer. No equipment lives here: which catalog rows, chassis parts and body types
 // a game offers is the `games` field on those rows (absent means Classic only), and the few Gothic values that differ from a
 // catalog row are the sparse overlay in data/equipment/gothic.ts (gothic-design s.2, s.2.1). Plain data and small lookups.
-import { MECH_TYPES, RULES_LEVELS } from "./chassis";
+import { MECH_TYPES, PARTS_IN_EDITION, RULES_LEVELS } from "./chassis";
 import type { MechType, RulesLevel } from "./chassis";
 import { ALL_EDITIONS, ERAS, SUB_ERAS } from "./editions";
 import type { EraRow } from "./editions";
@@ -37,6 +37,8 @@ export interface Ruleset {
   cost: boolean;
   /** An edition that offers only what its book lists: the catalog ids it lists. Absent: no list, every row of the game is offered. */
   equipment?: ReadonlySet<string>;
+  /** The same for chassis parts, body types and construction options, as `kind:key` (data/chassis.ts PARTS_IN_EDITION). Absent: every part. */
+  parts?: ReadonlySet<string>;
   /** The page that lists the game's equipment, cited once for membership. */
   listCite?: { book: string; page: number };
   /** From this level up the game's lists are lifted: every catalog row, part and body type, every tech base and 'Mech type, each still
@@ -102,6 +104,7 @@ export const MASTER_RULES_REVISED: Ruleset = {
   unitTypes: ["mech", "omnimech"],
   dated: false,
   equipment: new Set(MASTER_RULES_REVISED_LIST.map(([id]) => id)),
+  parts: new Set((PARTS_IN_EDITION["master-rules-revised"] ?? []).map(([part]) => part)),
 };
 
 export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOTHIC };
@@ -138,6 +141,9 @@ export const listed = (games: readonly GameId[] | undefined, ruleset: Ruleset): 
 
 /** Whether the ruleset's edition lists the catalog row: always, unless the edition keeps a list of its own. */
 export const rowListed = (id: string, ruleset: Ruleset): boolean => ruleset.equipment === undefined || ruleset.equipment.has(id);
+
+/** Whether the ruleset's edition has the chassis part, body type or construction option: always, unless the edition keeps a list of its own. */
+export const partListed = (kind: string, key: string, ruleset: Ruleset): boolean => ruleset.parts === undefined || ruleset.parts.has(`${kind}:${key}`);
 
 /** Whether a row may be offered in the game to a unit at `level`: it is on the game's list, or the lists are open at that level. */
 export const inGame = (games: readonly GameId[] | undefined, ruleset: Ruleset, level: RulesLevel | undefined): boolean => listed(games, ruleset) || listsOpen(ruleset, level);

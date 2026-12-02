@@ -1504,6 +1504,23 @@ export const SUPERHEAVY: SuperheavyRules = {
 };
 
 const TM_P = (page: number): Cite => ({ book: "TechManual", page });
+/** The chassis parts and body types an older edition's book has, as `kind:key` with the printed page that gives each; an edition with no
+ * entry has every part. BattleTech Master Rules, Revised Edition: one cockpit and one gyro (pp. 116, 118), standard, Light and XL engines
+ * (pp. 117-118), standard and endo steel structure (p. 116), standard, ferro-fibrous and stealth armor (p. 119), single and double heat
+ * sinks (p. 118), MASC and triple-strength myomer (pp. 122-123), and the biped and four-legged bodies (pp. 82, 115). Read against the pages. */
+export const PARTS_IN_EDITION: Record<string, readonly (readonly [part: string, page: number])[]> = {
+  "master-rules-revised": [
+    ["engine:standard", 117], ["engine:light", 118], ["engine:xl", 118], ["engine:xl-clan", 118],
+    ["gyro:standard", 118],
+    ["cockpit:standard", 116],
+    ["structure:standard", 116], ["structure:endo-steel", 116], ["structure:endo-steel-clan", 116],
+    ["armor:standard", 119], ["armor:ferro-fibrous", 119], ["armor:ferro-fibrous-clan", 119], ["armor:stealth", 119],
+    ["heatSink:single", 118], ["heatSink:double", 118], ["heatSink:double-clan", 118],
+    ["myomer:standard", 115], ["myomer:masc", 122], ["myomer:masc-clan", 123], ["myomer:tsm", 122],
+    ["configuration:biped", 115], ["configuration:quad", 82],
+  ],
+};
+
 export const MECH_TYPES: MechTypeRow[] = [
   {
     id: "mech",

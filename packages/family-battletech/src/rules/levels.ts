@@ -3,7 +3,7 @@
 // know (an unknown part or an unmatched mount simply asks nothing of the level).
 import { INTRODUCTORY_PARTS, ARMOR, FRANKENMECH, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINK_RULES, HEAT_SINKS, MIXED_TECHNOLOGY, PATCHWORK_ARMOR, RULES_LEVELS, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { PartFacts, RulesLevel, RulesLevelRow, Span } from "../data/chassis";
-import { CLASSIC, inGame, listed, listsOpen, rulesetOf } from "../data/rulesets";
+import { CLASSIC, inGame, listed, listsOpen, partListed, rulesetOf } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive, superheavyOf } from "./mech";
@@ -32,7 +32,7 @@ export const isFrankenMech = (record: Pick<MechRecord, "frankenmech">): boolean 
  * cannot be one, p.213). A record that already is one keeps the option shown. Hide, do not mark. */
 export const frankenMechOffered = (record: Pick<MechRecord, "frankenmech" | "rulesLevel" | "unitType" | "omni"> & { editionId?: string }): boolean =>
   isFrankenMech(record) ||
-  (record.omni === undefined && record.unitType !== "omnimech" && record.rulesLevel !== undefined && levelAtLeast(record.rulesLevel, FRANKENMECH.rulesLevel) && inGame(undefined, rulesetOf(record.editionId), record.rulesLevel)); // a Classic option: in another game only where it lifts its lists
+  (record.omni === undefined && record.unitType !== "omnimech" && record.rulesLevel !== undefined && levelAtLeast(record.rulesLevel, FRANKENMECH.rulesLevel) && inGame(undefined, rulesetOf(record.editionId), record.rulesLevel) && partListed("option", "frankenmech", rulesetOf(record.editionId))); // a Classic option: in another game only where it lifts its lists, and not in an older edition whose book lacks it
 
 /** Whether two heat sink types may share a 'Mech. An Inner Sphere double with a Clan double: on a mixed technology record (that is itself an
  * Advanced option, so the level check asks for Advanced). Any other pairing: only on a FrankenMech, or at Fan-made level or higher (owner's
