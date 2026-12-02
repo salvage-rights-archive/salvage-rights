@@ -73,7 +73,8 @@ describe("the items only the book prints", () => {
   it("carry the figures the Long Tom's table row prints, and take a ton of ammunition for five shots", () => {
     for (const base of ["is", "clan"] as const) {
       const gun = catalog.byId(`long-tom-artillery-${base}`)!;
-      expect([gun.heat, gun.tons, gun.slots, gun.damage, gun.splittable, gun.techBase]).toEqual([20, 30, 30, "20/10", true, base === "is" ? "inner-sphere" : "clan"]);
+      // Not splittable (p. 120 names only the Arrow IV, Thumper and Sniper), and typed like its sibling artillery rows. At 30 slots no 'Mech holds it: it waits for the vehicle slice.
+      expect([gun.heat, gun.tons, gun.slots, gun.damage, gun.splittable, gun.type, gun.techBase]).toEqual([20, 30, 30, "20/10", undefined, "AE, S, F", base === "is" ? "inner-sphere" : "clan"]);
       const ammo = catalog.byId(`ammo-${gun.id}`)!;
       expect([ammo.shotsPerTon, ammo.tons, ammo.slots]).toEqual([5, 1, 1]);
     }
@@ -110,6 +111,12 @@ describe("the items only the book prints", () => {
     expect(catalog.match("Flare LRM Ammo", "inner-sphere")).toBeUndefined();
     expect(catalog.match("Narc Missile Beacon (Explosive) Ammo", "clan")).toBeUndefined();
     expect(catalog.match("Narc Missile Beacon (Explosive) Ammo", "inner-sphere")?.id).toBe("ammo-narc-explosive-is");
+  });
+  it("match a name from an import under the edition that prints them, and under no other", () => {
+    for (const [id] of ONLY) {
+      const row = catalog.byId(id)!;
+      expect([id, catalog.match(row.name, row.techBase, EDITION)?.id, catalog.match(row.name, row.techBase, "total-warfare")?.id]).toEqual([id, id, undefined]);
+    }
   });
 });
 
