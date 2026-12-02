@@ -10,7 +10,7 @@ import { svEditorHref, svSheetHref } from "./routes";
 import { openSvStorage } from "./storage";
 import type { SvEntry, SvStorage } from "./storage";
 import { SvOfficialBadge } from "./SvOfficial";
-import { bvLabel } from "../../data/editions";
+import { bvHint, bvLabel } from "../../data/editions";
 
 export default function SvShelf() {
   const [storage, setStorage] = useState<SvStorage>();
@@ -59,6 +59,7 @@ export default function SvShelf() {
   return (
     <section className="bt-section" aria-labelledby="bt-support-vehicles">
       <h2 id="bt-support-vehicles">Your Support Vehicles</h2>
+      {entries.some((entry) => entry.record) && <p className="bt-hint">{bvHint(entries.map((entry) => entry.record?.editionId))}</p>}
       <div role="status">{status}</div>
       {problem !== "" && (
         <p role="alert" className="bt-problem">

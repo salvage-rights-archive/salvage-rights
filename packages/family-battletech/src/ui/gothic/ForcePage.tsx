@@ -21,7 +21,7 @@ import { AbominationSheets } from "./AbominationSheet";
 import { bundleForce, downloadForces, fromForceFile, importConflicts, openGothicStorage, planForceImport } from "./storage";
 import type { ForceBundle, ForceEntry, GothicStorage, TakenIds } from "./storage";
 import { useGothicTheme } from "./theme";
-import { bvLabel } from "../../data/editions";
+import { bvLabel, bvSpelled } from "../../data/editions";
 
 const FORCES = `${GOTHIC_BASE}/force`;
 const mechName = (record: MechRecord) => `${record.name.chassis} ${record.name.model}`.trim();
@@ -562,7 +562,7 @@ function ForceBuilder({ initial, roster, storage, catalog }: { initial: GothicFo
 
       <section className="bt-section" aria-labelledby="bt-force-summary">
         <h2 id="bt-force-summary">The force at a glance</h2>
-        <p data-testid="force-bv">{`'Mech ${bvLabel("gothic")} (Battle Value ${bvLabel("gothic").slice(2)}): ${bv.toLocaleString("en-US")}`}</p>
+        <p data-testid="force-bv">{`'Mech ${bvSpelled("gothic")}: ${bv.toLocaleString("en-US")}`}</p>
         <p className="bt-hint">Abomination units have no Battle Value in the book, so they add nothing to it. Each 'Mech counts at its pilot's skills.{inferredBv ? " A 'Mech here carries an item with no printed Battle Value, so the total includes an inferred figure." : ""}</p>
         {initiative.length === 0 ? (
           <p>No Initiative modifier applies.</p>

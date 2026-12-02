@@ -63,6 +63,16 @@ describe("family storage", () => {
   });
 });
 
+describe("a stored edition that is not offered", () => {
+  it("reads an edition that exists but is not offered yet as Total Warfare, and an offered one as itself", async () => {
+    const storage = await openFamilyStorage();
+    await (await openStore("battletech")).set("edition", "master-rules-revised");
+    expect(await storage.getEdition()).toBe("total-warfare");
+    await (await openStore("battletech")).set("edition", "bcr-tm");
+    expect(await storage.getEdition()).toBe("bcr-tm");
+  });
+});
+
 describe("an edition id from an earlier version", () => {
   it("reads as Core Rulebook (BCR) / TechManual in the setting, a saved 'Mech and a file, and never throws", async () => {
     const storage = await openFamilyStorage();

@@ -105,6 +105,12 @@ export function bvSpelled(editionId: string | undefined): string {
   return `${label} (Battle Value ${label.slice(2)})`;
 }
 
+/** One hint line for a list of saved units that show the bare label: each label the units use, said once in plain words. */
+export function bvHint(editionIds: readonly (string | undefined)[]): string {
+  const labels = [...new Set(editionIds.map(bvLabel))].sort();
+  return labels.map((label) => `${label} is Battle Value ${label.slice(2)}, ${label === "BV2" ? "the TechManual system" : "the system of this edition's own book"}.`).join(" ");
+}
+
 /** The play rules the tool encodes and the printed page of each in each edition's play book (Total Warfare, corrected eleventh
  * printing; Core Rulebook, first printing), read against the page images. `differs` says how the books differ where it bears on
  * what the tool keeps; the values are the same in both unless a row's own `editions` override says otherwise. */

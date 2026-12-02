@@ -256,6 +256,17 @@ describe("Classic BattleTech home", () => {
     expect(document.activeElement).toBe(screen.getByRole("heading", { name: "Your 'Mechs" }));
   });
 
+  it("spells Battle Value 2 out once above the saved list, and only when a 'Mech is saved", async () => {
+    renderHome();
+    expect(await screen.findByText("No 'Mechs saved yet.")).toBeTruthy();
+    expect(screen.queryByText("BV2 is Battle Value 2, the TechManual system.")).toBeNull();
+    cleanup();
+    await (await openFamilyStorage()).save(saved("a", "TW-1"));
+    renderHome();
+    expect(await screen.findByText("Test Walker TW-1")).toBeTruthy();
+    expect(screen.getAllByText("BV2 is Battle Value 2, the TechManual system.")).toHaveLength(1);
+  });
+
   it("lists a saved OmniMech once, opens its configurations with their figures, and builds one from the form", async () => {
     const user = userEvent.setup();
     await (await openFamilyStorage()).saveOmni(gladiator());

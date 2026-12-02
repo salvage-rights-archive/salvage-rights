@@ -6,7 +6,7 @@ import type { AeroRecord } from "../../rules/aero";
 import { aeroBattleValue, aeroCost } from "../../rules/aero-bv";
 import type { AeroBv, AeroCost } from "../../rules/aero-bv";
 import { DEFAULT_AERO_EDITION } from "../../data/aero";
-import { bvLabel } from "../../data/editions";
+import { bvLabel, bvSpelled } from "../../data/editions";
 import { Disclosure, Rows, cbills, useScrolls } from "../editor/CalculatorPanel";
 
 // Adding 0 turns a deduction of nothing (-0) into 0.
@@ -122,7 +122,7 @@ function Figures({ bv, cost, editionId }: { bv: AeroBv; cost: AeroCost | null; e
   const { box, scrolls } = useScrolls();
   return (
     <section ref={box} className="bt-panel bt-calc" aria-labelledby="aero-calc-heading" data-testid="aero-calc" tabIndex={scrolls ? 0 : undefined}>
-      <h2 id="aero-calc-heading">{`${name === "Battle Value" ? name : `${name} (Battle Value 2)`} and cost`}</h2>
+      <h2 id="aero-calc-heading">{`${name === "Battle Value" ? name : `${bvSpelled(editionId)}`} and cost`}</h2>
       <p className="sr-visually-hidden" role="status">
         {announced}
       </p>
