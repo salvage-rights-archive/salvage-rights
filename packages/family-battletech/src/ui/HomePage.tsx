@@ -18,7 +18,7 @@ import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
 import { configurationTitle, newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
-import { battleValue } from "../rules/bv";
+import { battleValueOf } from "../rules/battle-value";
 import { unitCost } from "../rules/cost";
 import type { Catalog } from "../rules/catalog";
 import type { OmniChassis } from "../rules/omni";
@@ -78,7 +78,7 @@ function Configurations({ chassis, catalog }: { chassis: OmniChassis; catalog: C
         const id = record.omni?.configurationId ?? "";
         const config = chassis.configurations.find((c) => c.id === id);
         const title = config ? configurationTitle(config) : id;
-        const figures = catalog ? `${bvLabel(record.editionId)} ${battleValue(record, catalog).total.toLocaleString("en-US")}, ${unitCost(record, catalog).total.toLocaleString("en-US")} C-bills` : "Working out the figures.";
+        const figures = catalog ? `${bvLabel(record.editionId)} ${battleValueOf(record, catalog).total.toLocaleString("en-US")}, ${unitCost(record, catalog).total.toLocaleString("en-US")} C-bills` : "Working out the figures.";
         return (
           <li key={id} className="bt-row">
             <span className="bt-row__text">

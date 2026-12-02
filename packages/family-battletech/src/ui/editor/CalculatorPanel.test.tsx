@@ -1,6 +1,7 @@
 import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, it } from "vitest";
+import { battleValueOf } from "../../rules/battle-value";
 import { battleValue } from "../../rules/bv";
 import { loadCatalog } from "../../rules/catalog";
 import { unitCost } from "../../rules/cost";
@@ -100,6 +101,45 @@ describe("The Battle Value and cost panel", () => {
     const status = within(screen.getByRole("region", { name: /^BV2 \(Battle Value 2\)/ })).getByRole("status");
     await waitFor(() => { expect(status.textContent).toMatch(/^BV2 [\d,]+/); }, { timeout: 3000 });
     expect(status.textContent).not.toContain("Battle Value");
+  });
+});
+
+describe("The Battle Value under Master Rules, Revised", () => {
+  it("is BV1: labelled so, worked by that book, with its breakdown and a cite line naming the book and pp. 152-159", async () => {
+    const record = { ...(await bipedRecord()), editionId: "master-rules-revised" };
+    const catalog = await loadCatalog();
+    const user = userEvent.setup();
+    render(<CalculatorPanel record={record} catalog={catalog} />);
+    const region = screen.getByRole("region", { name: "BV1 (Battle Value 1) and cost" });
+    expect(within(region).getByTestId("bv-total").textContent).toContain(grouped(battleValueOf(record, catalog).total));
+    expect(within(region).getByTestId("bv-total").textContent).not.toContain(grouped(battleValue(record, catalog).total));
+    expect(region.textContent).toContain("BV1: BattleTech Master Rules, Revised Edition (FanPro), pp. 152-159.");
+    expect(region.textContent).not.toContain("Battle Value v4.1");
+    await user.click(within(region).getByRole("button", { name: "Show BV1 breakdown" }));
+    expect(within(region).getByText("Tonnage")).toBeTruthy();
+    expect(within(region).getByText("Base weapon rating")).toBeTruthy();
+    expect(within(region).getByText("Defensive battle rating")).toBeTruthy();
+    expect(within(region).queryByText("Gyro")).toBeNull();
+  });
+  it("keeps the current edition's figure, breakdown and cite line as they were", async () => {
+    const record = await bipedRecord();
+    const catalog = await loadCatalog();
+    const user = userEvent.setup();
+    render(<CalculatorPanel record={record} catalog={catalog} />);
+    const region = screen.getByRole("region", { name: "BV2 (Battle Value 2) and cost" });
+    expect(region.textContent).toContain("BV2: TechManual (Catalyst Game Labs), Battle Value v4.1 (replaces pp. 302-314), tables pp. 315-317.");
+    await user.click(within(region).getByRole("button", { name: "Show BV2 breakdown" }));
+    expect(within(region).getByText("Gyro")).toBeTruthy();
+    expect(within(region).queryByText("Tonnage")).toBeTruthy(); // BV2's offensive tonnage row
+    expect(within(region).queryByText("Base weapon rating")).toBeNull();
+  });
+  it("shows no Battle Value for an OmniMech base", async () => {
+    const base = await bipedRecord();
+    const omni = { chassisId: "x", configurationId: "y", code: "Base", isBase: true as const, baseHeatSinks: 10, baseMountIds: [] };
+    render(<CalculatorPanel record={{ ...base, editionId: "master-rules-revised", omni }} catalog={await loadCatalog()} />);
+    const region = screen.getByRole("region", { name: /and cost/ });
+    expect(within(region).queryByTestId("bv-total")).toBeNull();
+    expect(region.textContent).toContain("The base has no BV1");
   });
 });
 

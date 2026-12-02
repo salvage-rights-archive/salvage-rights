@@ -5,7 +5,7 @@ import { DAZZLE, HANDLER } from "../../data/gothic";
 import { SHEET_HEAT_SINKS, TECH_BASE_NAMES } from "../../data/sheet";
 import { ammoLines, ammoSlotLabels, inventoryLines } from "../../rules/catalog";
 import type { Catalog, InventoryLine } from "../../rules/catalog";
-import { battleValue as battleValueOf } from "../../rules/bv";
+import { battleValueOf } from "../../rules/battle-value";
 import { BV_METHOD } from "../../data/bv";
 import { changedSinceImport } from "../../rules/mordel";
 import { levelOfRecord, levelRow } from "../../rules/levels";

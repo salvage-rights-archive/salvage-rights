@@ -5,7 +5,7 @@ import { useDeferredValue, useEffect, useId, useMemo, useRef, useState } from "r
 import { bookName, bvLabel, bvSpelled, playCites } from "../../data/editions";
 import { rulesetOf } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
-import { battleValue } from "../../rules/bv";
+import { battleValueOf } from "../../rules/battle-value";
 import type { BvResult } from "../../rules/bv";
 import { unitCost } from "../../rules/cost";
 import type { UnitCost } from "../../rules/cost";
@@ -59,6 +59,8 @@ export function Rows({ rows }: { rows: [string, string][] }) {
 
 function BvBreakdown({ bv, name }: { bv: BvResult; name: string }) {
   const { defensive: d, offensive: o, modifiers: m } = bv;
+  // BV1 (Master Rules, Revised) adds the 'Mech's tonnage where BV2 has a gyro line, takes heat off the defensive rating, and has a base weapon rating before its heat step.
+  const one = d.tonnage !== undefined;
   return (
     <>
       <h4>Defensive</h4>
@@ -66,9 +68,10 @@ function BvBreakdown({ bv, name }: { bv: BvResult; name: string }) {
         rows={[
           ["Armor", number(d.armor)],
           ["Structure", number(d.structure)],
-          ["Gyro", number(d.gyro)],
+          ...(one ? [["Tonnage", number(d.tonnage ?? 0)] as [string, string]] : [["Gyro", number(d.gyro)] as [string, string]]),
           ["Defensive equipment", number(d.equipment)],
           ["Explosive ammunition and equipment", `-${number(d.explosiveAmmo)}`],
+          ...(d.heatSubtraction !== undefined ? [["Heat beyond the heat sinks", `-${number(d.heatSubtraction)}`] as [string, string]] : []),
           ["Subtotal", number(d.subtotal)],
           ["Target movement factor", number(d.factor)],
           ["Defensive battle rating", number(d.rating)],
@@ -77,15 +80,15 @@ function BvBreakdown({ bv, name }: { bv: BvResult; name: string }) {
       <h4>Offensive</h4>
       <ul className="bt-calc__weapons">
         {o.weapons.map((w) => (
-          <li key={w.mountId}>{`${w.name}: ${number(w.modifiedBv)} (${w.counted === "half" ? "half, past heat efficiency" : w.counted === "no heat" ? "no heat" : "full"})`}</li>
+          <li key={w.mountId}>{`${w.name}: ${number(w.modifiedBv)} (${w.counted === "half" ? "half, past heat efficiency" : w.counted === "rear half" ? "half, rear arc" : w.counted === "no heat" ? "no heat" : "full"})`}</li>
         ))}
       </ul>
       <Rows
         rows={[
           ["Ammunition", number(o.ammunition)],
           ["Offensive equipment", number(o.equipment)],
-          ["Tonnage", number(o.tonnage)],
-          ["Weapon rating", number(o.weaponRating)],
+          ...(one ? [["Targeting computer", number(o.targetingComputer ?? 0)] as [string, string], ["Base weapon rating", number(o.baseWeaponRating ?? 0)] as [string, string]] : [["Tonnage", number(o.tonnage)] as [string, string]]),
+          [one ? "Modified weapon rating (heat)" : "Weapon rating", number(o.weaponRating)],
           ["Speed (run and jump)", `${String(o.speedMP)} MP, factor ${number(o.speedFactor)}`],
           ["Offensive battle rating", number(o.rating)],
         ]}
@@ -93,6 +96,7 @@ function BvBreakdown({ bv, name }: { bv: BvResult; name: string }) {
       <h4>Modifiers</h4>
       <Rows
         rows={[
+          ...(bv.additions ?? []).map((a) => [a.label, `+${number(a.points)}`] as [string, string]),
           [`Base ${name} (Gunnery 4, Piloting 5)`, number(bv.baseBv)],
           [`Pilot skill, Gunnery ${String(bv.pilot.gunnery)} / Piloting ${String(bv.pilot.piloting)}`, `x ${number(bv.skillMultiplier)}`],
           ...(m.smallCockpit ? [["Small cockpit", "applied"] as [string, string]] : []),
@@ -160,7 +164,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const isBase = record.omni?.isBase === true;
   // Typing in an armor box changes the record on every key; the figures follow at low priority so the box never waits for them.
   const deferred = useDeferredValue(record);
-  const bv = useMemo(() => battleValue(deferred, catalog, pilot), [deferred, catalog, pilot]);
+  const bv = useMemo(() => battleValueOf(deferred, catalog, pilot), [deferred, catalog, pilot]);
   const cost = useMemo(() => unitCost(deferred, catalog, { omni }), [deferred, catalog, omni]);
   const { box, scrolls } = useScrolls();
 
@@ -312,7 +316,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
       )}
 
       <p className="bt-calc__cite">
-        {`${name}: ${bookName("TechManual")}, Battle Value v4.1 (replaces pp. 302-314), tables pp. 315-317. ${ruleset.cost ? `Cost: ${costCite}. ` : ""}Pilot skill${ruleset.cost && record.omni === undefined ? " and the OmniMech choice" : ""} ${ruleset.cost && record.omni === undefined ? "are" : "is"} not saved with the 'Mech. Play rules it counts, from the play book of this 'Mech's edition: ${playCites(record.editionId)}`}
+        {`${name}: ${bv.cite ? `${bookName(bv.cite.book)}, pp. ${String(bv.cite.firstPage)}-${String(bv.cite.lastPage)}.` : `${bookName("TechManual")}, Battle Value v4.1 (replaces pp. 302-314), tables pp. 315-317.`} ${ruleset.cost ? `Cost: ${costCite}. ` : ""}Pilot skill${ruleset.cost && record.omni === undefined ? " and the OmniMech choice" : ""} ${ruleset.cost && record.omni === undefined ? "are" : "is"} not saved with the 'Mech. Play rules it counts, from the play book of this 'Mech's edition: ${playCites(record.editionId)}`}
       </p>
     </section>
   );

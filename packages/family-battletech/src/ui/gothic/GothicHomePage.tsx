@@ -9,7 +9,7 @@ import { bookName, bvHint, bvLabel, GOTHIC_EDITIONS } from "../../data/editions"
 import { GOTHIC_BOX_SPECS, gothicBoxMechs } from "../../data/gothic-units";
 import { GOTHIC, GOTHIC_BASE, baseOf } from "../../data/rulesets";
 import { configurationChoices, setEra, setYear } from "../../rules/availability";
-import { battleValue } from "../../rules/bv";
+import { battleValueOf } from "../../rules/battle-value";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { levelRow, withLevel } from "../../rules/levels";
@@ -270,7 +270,7 @@ export default function GothicHomePage() {
                     <strong>{name}</strong> {record.tons} tons
                     <span className="bt-row__credit">
                       Rules level: {levelRow(record.rulesLevel ?? "standard", GOTHIC).label}
-                      {catalog && `. ${bvLabel(record.editionId)} ${battleValue(record, catalog).total.toLocaleString("en-US")}`}
+                      {catalog && `. ${bvLabel(record.editionId)} ${battleValueOf(record, catalog).total.toLocaleString("en-US")}`}
                     </span>
                   </span>
                   <span className="bt-row__actions">
