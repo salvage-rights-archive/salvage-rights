@@ -52,8 +52,8 @@ export const MASTER_RULES_REVISED_LIST: readonly (readonly [id: string, page: nu
     "light-tag-clan", "targeting-computer-clan",
   ]),
   // The Equipment chapter's special munitions (pp. 131, 133, 141-146) and the Arrow IV rounds of the Special Case Rules (pp. 76-77), by the page that
-  // describes each. The chapter bars no round from a base except where a comment below says so; a round this edition's book does not name (the Arrow IV cluster,
-  // Illumination, Smoke and Laser-Inhibiting rounds, the Clan Inferno-IV) is not listed.
+  // describes each. The chapter bars no round from a base except where a comment below says so; a round this edition's book does not give an Arrow IV (the cluster,
+  // Illumination and Laser-Inhibiting rounds, the Clan Inferno-IV) is not listed. The book does have smoke rounds, for off-board artillery only (p. 76), which no 'Mech carries.
   ...page(76, ["ammo-arrow-iv-homing-is", "ammo-arrow-iv-homing-clan"]),
   // Only the FASCAM and homing rounds are open to Clan units (p. 76); Vibrabomb-IV and Inferno-IV are Inner Sphere.
   ...page(77, ["ammo-thunder-fascam-artillery-is", "ammo-thunder-fascam-artillery-clan", "ammo-inferno-iv-is", "ammo-thunder-vibrabomb-iv-is"]),
@@ -68,7 +68,8 @@ export const MASTER_RULES_REVISED_LIST: readonly (readonly [id: string, page: nu
     "ammo-flare-lrm-is", "ammo-flare-lrm-clan", "ammo-fragmentation-is", "ammo-fragmentation-clan", "ammo-incendiary-lrm-is", "ammo-incendiary-lrm-clan",
     "ammo-inferno-is", "ammo-inferno-clan",
   ]),
-  // Semi-guided is for Inner Sphere units only (p. 142); Swarm-I, Thunder-Augmented, -Inferno, -Vibrabomb and -Active are too (pp. 143-145).
+  // Semi-guided is for Inner Sphere units only (p. 142). The book does not limit Swarm-I (p. 143) to Inner Sphere: that limit is the catalog's row, and no Clan row is added.
+  // Thunder-Augmented, -Inferno, -Vibrabomb and -Active (p. 144) are listed as the catalog has them, Inner Sphere.
   ...page(142, ["ammo-semi-guided-is", "ammo-swarm-is", "ammo-swarm-clan"]),
   ...page(143, ["ammo-swarm-i-is"]),
   ...page(144, [

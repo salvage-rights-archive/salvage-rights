@@ -834,8 +834,8 @@ export const WEAPONS: EquipmentGroup[] = [
     // The Long Tom artillery piece of BattleTech Master Rules, Revised Edition (printed pp. 122-123, read against the page images; the Equipment chapter names it on p. 131).
     // No current book's table lists it for a BattleMech (the Long Tom Cannon above is a different item), so the row is hidden from every other edition (`onlyEditions`).
     // The book prints no dates: the span is the Thumper's and Sniper's, so the years are marked inferred. Heat, tons and slots are the book's, as is the damage, 20 in the
-    // target hex and 10 in those next to it; the book's range is a maximum of 20 mapsheets, which the range figures cannot hold. Splittable like the other artillery (p. 120).
-    defaults: { kind: "weapon", cite: { book: "BattleTech Master Rules, Revised Edition", page: 122 }, checked: "page", onlyEditions: ["master-rules-revised"], availability: [{ from: 1950 }], yearsInferred: true, tons: 30, slots: 30, heat: 20, damage: "20/10", splittable: true },
+    // target hex and 10 in those next to it; the book's range is a maximum of 20 mapsheets, which the range figures cannot hold. Not splittable: p. 120 names only the Arrow IV, Thumper and Sniper. At 30 slots no 'Mech can hold it, so it waits for the vehicle slice.
+    defaults: { kind: "weapon", cite: { book: "BattleTech Master Rules, Revised Edition", page: 122 }, checked: "page", onlyEditions: ["master-rules-revised"], availability: [{ from: 1950 }], yearsInferred: true, tons: 30, slots: 30, type: "AE, S, F", heat: 20, damage: "20/10" },
     items: [
       { id: "long-tom-artillery-is", name: "Long Tom Artillery", techBase: "inner-sphere" },
       { id: "long-tom-artillery-clan", name: "Long Tom Artillery", techBase: "clan", cite: { book: "BattleTech Master Rules, Revised Edition", page: 123 } },

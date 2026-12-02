@@ -220,8 +220,9 @@ export interface Catalog {
   byId(id: string): EquipmentRow | undefined;
   /** The row as the edition sees it: its own values with that edition's overrides applied, then its game's overlay. */
   rowFor(id: string, editionId: string): EquipmentRow | undefined;
-  /** Exact name, then alias, within the tech base; case, spacing, hyphens, slashes and periods are ignored. */
-  match(name: string, techBase: TechBase): EquipmentRow | undefined;
+  /** Exact name, then alias, within the tech base; case, spacing, hyphens, slashes and periods are ignored. A row only some editions print (`onlyEditions`) matches
+   * only when `editionId` is one of them; without an edition it never does. */
+  match(name: string, techBase: TechBase, editionId?: string): EquipmentRow | undefined;
   /** The rows an edition offers a unit of the type (a BattleMech when no `unit` is given) in a tech base and year: those on its game's
    * list, or every row where `level` reaches the level at which the game lifts its list. */
   offered(editionId: string, want: { techBase: TechBase | "mixed"; year: number | null; unit?: UnitId; level?: RulesLevel }): EquipmentRow[];
@@ -265,15 +266,14 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}): Ca
   const byId = new Map(rows.map((r) => [r.id, r]));
   const names = new Map<string, EquipmentRow>();
   const aliases = new Map<string, EquipmentRow>();
-  // An import names what a current book prints: a row only an older edition prints never matches a name and never claims one.
-  const matchable = rows.filter((r) => r.onlyEditions === undefined);
-  for (const r of matchable) {
+  // Every row claims its name, a row only an older edition prints included, so that no two share one; `match` leaves such a row out unless the caller's edition prints it.
+  for (const r of rows) {
     const key = `${r.techBase}|${normalize(r.name)}`;
     const claimed = names.get(key);
     if (claimed) throw new Error(`equipment ${claimed.id} and ${r.id} have the same name within a tech base`);
     names.set(key, r);
   }
-  for (const r of matchable) {
+  for (const r of rows) {
     for (const a of [...r.aliases, ...(Object.hasOwn(SHEET_ALIASES, r.id) ? (SHEET_ALIASES[r.id] ?? []) : [])]) {
       const key = `${r.techBase}|${normalize(a)}`;
       const claimed = names.get(key) ?? aliases.get(key);
@@ -314,11 +314,11 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}): Ca
       const row = byId.get(id);
       return row && inEdition(row, editionId);
     },
-    match: (name, techBase) => {
+    match: (name, techBase, editionId) => {
       for (const spelling of [name, ...sheetNameVariants(name)]) {
         const key = `${techBase}|${normalize(spelling)}`;
         const found = names.get(key) ?? aliases.get(key);
-        if (found) return found;
+        if (found && (found.onlyEditions === undefined || (editionId !== undefined && found.onlyEditions.includes(editionId)))) return found;
       }
       return undefined;
     },
