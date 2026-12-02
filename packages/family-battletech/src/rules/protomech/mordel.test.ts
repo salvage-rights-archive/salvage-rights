@@ -95,6 +95,13 @@ describe("fromMordelProto", () => {
     expect(protoBattleValue(record, catalog).offensive.ammunition).toBeCloseTo(2.04, 2);
   });
 
+  it("reads the Myomer Booster from Mordel's myomer type, whose running MP is the one without it", () => {
+    const base = delphyne();
+    const boosted = imported({ ...base, unit: { ...base.unit, myomer: { type: "ProtoMech Myomer Booster", technology: "Clan" } } });
+    const plain = imported({ ...base, unit: { ...base.unit, myomer: { type: "Standard", technology: "Clan" } } });
+    expect([boosted.record.booster, plain.record.booster]).toEqual([true, false]);
+  });
+
   it("refuses what is not a ProtoMech or not a unit, and never throws", () => {
     expect(run({ status: "Error", message: "Unit not found" })).toEqual({ ok: false, message: 'Mordel answered with the status "Error": Unit not found.' });
     expect(run({ unit: { unit_type_short: "bm" } }).ok).toBe(false);
