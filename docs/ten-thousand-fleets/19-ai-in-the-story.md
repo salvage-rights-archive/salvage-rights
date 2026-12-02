@@ -103,6 +103,7 @@ is worth roughly a career-ending fine), and kept out of any claim of canon.
 | Do the arithmetic on a fleet movement | Ch. 50: given her father's briefing, Lyra estimates the four carrier groups at "a minimum of twenty-seven thousand personnel", notes that troop transports and marine complements for a ground war would push that substantially higher, and puts the figure in proportion — "still a relatively small proportion of the imperium's total fleet" | 50 |
 | Project holograms and speak aloud through speakers | Skuld's projection; Iceni speaking over the comm channel in a simulated voice | 54, 135 |
 | Keep secrets from the host when ordered to | Both Arc and Iceni were told not to spoil a surprise | 135 |
+| Judge a commander's fitness, and say so | Ch. 72: Iceni tells Arc "I believe you would be justified in relieving her of duty, at this point", and then, when he hesitates, "But you have to" | 72 |
 | Offer tactical advice and analysis | "Doubtful that he's suffered any substantial loss of capability yet"; the railgun recoil warning | 88, 135 |
 | Join a planning session as a participant | In ch. 48 every pilot's AI in the study room hooks into the holo-projector's speakers "so that they could be part of the conversation", cross-check each other's analysis ("We have cross-checked our analysis") and then hand the table a figure — Radecki's hit rate is eight percent lower with missiles than with direct fire. This is the useful precedent for a referee: the AIs are not tools being queried, they are the analysts in the room | 48 |
 

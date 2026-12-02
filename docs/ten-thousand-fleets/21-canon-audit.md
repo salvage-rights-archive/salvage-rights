@@ -1760,3 +1760,41 @@ Night of 10–11 February 2848. The quiet chapter after the action, and the one 
 6. Whether Chel is moon or planet.
 
 **Not added.** The author's note (a reader's tweezers suggestion and a mis-scheduled chapter), the promotions and the content warning. The note's correction to ch. 70 is already reflected in how that chapter reads: the capture has Arc using thumb forceps, not fingers.
+
+## 48. Chapter 72 (Duty), checked
+
+Dawn 11 February to the return on the 12th. The chapter the sweep has been building toward since ch. 67: a cadet decides his commander is endangering the squad and takes her command off her in front of everyone, then has to live inside the system he has just invoked.
+
+**What it establishes.**
+
+- **Relief of command** (`12-` §6). A subordinate may relieve a commander whose judgement is compromised — Arc's phrasing is "my obligation" — and the handling is concrete: the relieved officer is disarmed, kept away from the ladders, allowed to eat and tend a casualty, and reported over the net as "relieved of command". Arc expects "a disciplinary hearing, at least, if not a court martial or two".
+- **The ladder above the panel** (`12-` §6). Hearing or full court martial, at **Commandant Marlowe**'s and **Rear Admiral Townshend**'s discretion; a **judge advocate** assigned; the **right to silence** available and used twice on the page; and Courtenay named as the advocate Arc asks for.
+- **The Saker as medevac** (`07-`). Four at once, each slung for a 'Mech beneath, medics aboard under the fleet physician, two aircraft straight back to Academy Hill, one to collect the Culverin, one to tow the Tyro.
+- **The command net** (`12-` §3). "Osprey Three calling base"; base asking after Osprey Actual; the operator requiring the relief to be said twice before acting.
+- **Libby** (`22-cast.md`). The interrogation, the Outrider flown home by an instructor who can fly anything, the pound cake, "you can't hesitate to do the hard things", "I think you have potential, son", and the promise to request Courtenay.
+- **Seung** (`22-cast.md`). "Since yesterday? Then why didn't you call it in yesterday?"
+- **Pika** (`22-cast.md`). Awake, armed, dilated, hearing half of it.
+- **Iceni** (`19-` §4). It is the AI that names the justification for relief, and the AI that pushes when Arc hesitates.
+
+**Matched already, and left alone.** The BA-50 (`07-`); the Saker's five hours (`07-`); the Osprey callsigns (`12-` §3); the ch. 43 court martial and the panel (`12-` §6); Seung, Libby and Courtenay's existing rows (`22-cast.md`).
+
+**Judgement calls.**
+
+1. **The relief is recorded as procedure, not as a rule with numbers.** The chapter gives the obligation, the handling and the paperwork; the docs record those and add no check, no authority rating, no dice.
+2. **The right to silence is recorded as a right, without inventing its basis.** Christina and Arc both invoke it; nothing says where it comes from, and the docs do not supply a statute.
+3. **"Might be a disciplinary hearing, might be a full court martial" is quoted whole.** Libby is guessing at the discretion of two senior officers, and the docs keep the uncertainty rather than picking one.
+4. **Courtenay's conflict is flagged, not resolved.** He briefed the prosecution in ch. 67 and Arc asks for him as his own advocate in ch. 72. That is a real question about the academy's legal practice, and it goes to the open list rather than being smoothed over.
+5. **Libby's "one doctor" stays unnamed.** The line is "I think maybe I know one doctor who needs to keep her trap shut about those flowers next year" — Vogel lectured on the eggs, Seung runs the infirmary, and the chapter does not say which. Recorded as ambiguity.
+6. **Pika's condition is Arc's reading, and is labelled as such.** Dilated eyes, swaying, hearing half of what he is told — "he thought", in the text.
+7. **No charge is named.** Arc is taken by military police at the hangar; nothing in the chapter says what he is held on, and the docs do not invent one.
+
+**Open.**
+
+1. Hearing or court martial, and the finding.
+2. Whether Courtenay can act for Arc at all.
+3. What Arc is charged with, and who holds him.
+4. Which doctor Libby means.
+5. Whether Christina's hearing is separate, and what happens to her Outrider and her place on patrols.
+6. Whether the Culverin comes back intact from the fourth Saker's errand.
+
+**Not added.** The author's note, the promotions and the content warning. Arc's rifle handling and Libby's piloting are recorded as conduct and skill, not as statlines.

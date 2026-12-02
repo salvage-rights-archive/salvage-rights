@@ -121,7 +121,7 @@ while the third generation fills the school and the second-line formations.
 
 | Item | What the story says | Status | Chapter |
 | --- | --- | --- | --- |
-| **Saker** VTOL | Armed scout-lift: "one rotary autocannon in a turret mounted beneath the cockpit, and eight short-range missiles on each wing", and about **five hours** of flight before it must come back — which is why a four-ship squad keeps one aircraft airborne and leaves the other three at the landing site | recorded, no stat | 55 |
+| **Saker** VTOL | Armed scout-lift: "one rotary autocannon in a turret mounted beneath the cockpit, and eight short-range missiles on each wing", and about **five hours** of flight before it must come back — which is why a four-ship squad keeps one aircraft airborne and leaves the other three at the landing site | recorded, no stat Ch. 72 shows the medevac use: **four** Sakers lifting at once, "each rigged to carry a mech beneath it", with a full complement of medics under the fleet physician, two of them going straight back to Academy Hill with the wounded while a third collects an abandoned machine and a tech crew slings the fourth to a Tyro for the tow home | 55 |
 | **Pronghorn** IMV | Carries a twelve-man marine squad and mounts a **roof autocannon**; four of them in one company fired four guns in the same volley | recorded, no stat | 55 |
 
 ### Ground cars and private aircraft
