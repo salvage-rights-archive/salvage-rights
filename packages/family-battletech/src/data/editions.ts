@@ -56,8 +56,24 @@ export const GOTHIC_EDITIONS: Edition[] = [
     unitTypes: UNIT_TYPES.filter((u) => u.id === "mech"),
   },
 ];
+// The older Classic editions, newest first. Each keeps its own book's figures and that book's errata; none borrows a later book's.
+// BattleTech Master Rules, Revised Edition is one book for both play and construction. It builds BattleMechs (biped and four-legged),
+// OmniMechs, vehicles and ProtoMechs (printed pp. 82, 115-129) and lists infantry and battle armor; it has no IndustrialMechs. A type is
+// marked ready when its rules are built for this edition, and an edition is offered once one is (`offeredEditions`).
+const MASTER_RULES_REVISED_BOOK = "BattleTech Master Rules, Revised Edition";
+export const LEGACY_EDITIONS: Edition[] = [
+  {
+    id: "master-rules-revised",
+    game: "classic",
+    name: "Master Rules, Revised",
+    books: (["play", "construction"] as const).map((role) => ({ role, title: MASTER_RULES_REVISED_BOOK, printing: "FanPro 35000", errata: "1 October 2004" })),
+    unitTypes: UNIT_TYPES.filter((u) => ["mech", "omnimech", "vehicle", "protomech", "infantry"].includes(u.id)).map((u) => ({ ...u, ready: false })),
+  },
+];
+/** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready. */
+export const offeredEditions = (): Edition[] => [...EDITIONS, ...LEGACY_EDITIONS.filter((e) => e.unitTypes.some((u) => u.ready))];
 /** Every edition of every game, for lookups by id. */
-export const ALL_EDITIONS: Edition[] = [...EDITIONS, ...GOTHIC_EDITIONS];
+export const ALL_EDITIONS: Edition[] = [...EDITIONS, ...LEGACY_EDITIONS, ...GOTHIC_EDITIONS];
 
 export const DEFAULT_EDITION = "total-warfare";
 
@@ -134,6 +150,8 @@ export const BOOKS: Record<string, BookDates> = {
   "AeroTech 2: Revised Edition": { printing: "FanPro 35011", printed: "2004-01", approx: true },
   "AeroTech 2: Record Sheets": { printing: "FanPro 10973", printed: "2002-01", approx: true },
   "Strategic Operations: Advanced Aerospace Rules": { printing: "third printing", printed: "2021-01", approx: true, errata: "v5.0", errataDated: "2024-11-15" },
+  // The Revised Edition prints only a year, so the month is a placeholder; its errata sheet is dated 10/01/2004, read as 1 October.
+  "BattleTech Master Rules, Revised Edition": { printing: "FanPro 35000", printed: "2004-01", approx: true, errata: "1 October 2004", errataDated: "2004-10-01" },
   // A scenario book: it prints only its copyright year (2020), so the month is a placeholder. Cited for the Ram Plate alone.
   "Operational Turning Points: Hanseatic Crusade": { printing: "CGL 35TP025", printed: "2020-01", approx: true },
   // BattleTech: Gothic, dated from the library copies' creation dates (rulebook and sheets 2025-11-29, Primer 2025-03-24). Gothic values
@@ -170,6 +188,7 @@ const PUBLISHERS: Record<string, string> = {
   "Quick-Strike: Introductory 'Mech Cards": "Catalyst Game Labs",
   "BattleTech Quick-Start Rules": "Catalyst Game Labs",
   "Alpha Strike Companion": "Catalyst Game Labs",
+  "BattleTech Master Rules, Revised Edition": "FanPro",
   AeroTech: "FASA",
   BattleSpace: "FASA",
   "AeroTech 2": "FASA",

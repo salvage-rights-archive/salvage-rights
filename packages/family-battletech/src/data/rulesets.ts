@@ -14,6 +14,8 @@ export type TechBaseChoice = "inner-sphere" | "clan" | "mixed";
 
 export interface Ruleset {
   game: GameId;
+  /** The one edition these answers are for, where an edition of a game has its own (the older Classic editions). Absent: the game's. */
+  edition?: string;
   /** The game's name as screens and findings show it. */
   name: string;
   /** Era table for selectors, `setEra`, `setYear`, `eraOfYear`. */
@@ -84,10 +86,27 @@ export const GOTHIC: Ruleset = {
   openAt: "unlimited",
 };
 
+/**
+ * BattleTech Master Rules, Revised Edition (FanPro 35000), an older Classic edition. A unit is Inner Sphere or Clan: the construction
+ * rules build factory models and leave mixing the two to the customizing rules (printed p. 115). No table in the book prints an
+ * introduction date, so nothing is dated: what the book lists is on offer. It has its own prices (pp. 149-151).
+ */
+export const MASTER_RULES_REVISED: Ruleset = {
+  ...CLASSIC,
+  edition: "master-rules-revised",
+  subEras: undefined,
+  techBases: ["inner-sphere", "clan"],
+  unitTypes: ["mech", "omnimech"],
+  dated: false,
+};
+
 export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOTHIC };
+/** The editions that answer for themselves, not as their game does. */
+const EDITION_RULESETS: Record<string, Ruleset> = { "master-rules-revised": MASTER_RULES_REVISED };
 
 /** The ruleset of the game an edition belongs to; an edition id the tool does not know, or none, is Classic. */
 export function rulesetOf(editionId: string | undefined): Ruleset {
+  if (editionId !== undefined && Object.hasOwn(EDITION_RULESETS, editionId)) return EDITION_RULESETS[editionId] ?? CLASSIC;
   const game = ALL_EDITIONS.find((edition) => edition.id === editionId)?.game ?? "classic";
   return RULESETS[game];
 }
