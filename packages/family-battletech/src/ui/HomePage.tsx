@@ -17,11 +17,13 @@ import type { AeroType } from "../data/aero";
 import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
+import { copyChassisToEdition, copyToEdition } from "../rules/copy-edition";
 import { configurationTitle, newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
 import { battleValueOf, figureText } from "../rules/battle-value";
 import { unitCost } from "../rules/cost";
 import type { Catalog } from "../rules/catalog";
 import type { OmniChassis } from "../rules/omni";
+import CopyEdition from "./editor/CopyEdition";
 import LevelSelect from "./editor/LevelSelect";
 import { OfficialBadge } from "./editor/Marks";
 import TypeSelect from "./editor/TypeSelect";
@@ -110,6 +112,8 @@ export default function HomePage() {
   const [edition, setEdition] = useState(DEFAULT_EDITION);
   const chosenEdition = useRef<string | null>(null);
   const [confirming, setConfirming] = useState<{ id: string; name: string }>();
+  /** The saved unit the copy-to-another-edition dialog is open for (a 'Mech, or an OmniMech chassis with its configurations); the catalog is loaded before it opens. */
+  const [copying, setCopying] = useState<{ name: string; editionId: string; unit: { record: MechRecord } | { chassis: OmniChassis }; catalog: Catalog }>();
   /** The chassis rows opened to show their configurations; the catalog they are valued with loads when the first one opens. */
   const [open, setOpen] = useState<Set<string>>(new Set());
   const [catalog, setCatalog] = useState<Catalog>();
@@ -240,6 +244,35 @@ export default function HomePage() {
     if (!storage) return;
     const saved = await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni({ ...structuredClone(chassis), id: crypto.randomUUID(), name: { ...chassis.name, chassis: `${chassis.name.chassis} (copy)` } }));
     if (saved && (await reload(storage))) say("Copy saved.");
+  };
+
+  /** Opens the copy dialog for a saved unit: the catalog is needed to say what the other edition lacks. */
+  const askCopy = async (name: string, unit: { record: MechRecord } | { chassis: OmniChassis }) => {
+    const loaded = catalog ?? (await loadCatalog());
+    setCatalog(loaded);
+    setCopying({ name, editionId: "record" in unit ? unit.record.editionId : unit.chassis.editionId, unit, catalog: loaded });
+  };
+  const copyLacks = (target: string) => {
+    if (!copying) return [];
+    return "record" in copying.unit ? copyToEdition(copying.unit.record, target, copying.catalog).lacks : copyChassisToEdition(copying.unit.chassis, target, copying.catalog).lacks;
+  };
+  /** Makes the copy under the chosen edition, saves it, and opens it in the editor. */
+  const copyTo = async (targetEditionId: string) => {
+    if (!storage || !copying) return;
+    const { unit, catalog: forCopy } = copying;
+    setCopying(undefined);
+    let id: string;
+    let write: () => Promise<void>;
+    if ("record" in unit) {
+      const { record } = copyToEdition(unit.record, targetEditionId, forCopy);
+      id = record.id;
+      write = () => storage.save(record);
+    } else {
+      const { chassis } = copyChassisToEdition(unit.chassis, targetEditionId, forCopy);
+      id = chassis.id;
+      write = () => storage.saveOmni(chassis);
+    }
+    if (await attempt(STORAGE_WRITE_FAILED, write)) void navigate(`${baseOf("classic")}/editor?id=${encodeURIComponent(id)}`);
   };
 
   const remove = async (id: string) => {
@@ -652,6 +685,9 @@ export default function HomePage() {
                       <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${name}`} onClick={() => { void duplicateOmni(chassis); }}>
                         Duplicate
                       </button>
+                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Copy to another edition: ${name}`} onClick={() => { void askCopy(name, { chassis }); }}>
+                        Copy to another edition
+                      </button>
                       <button
                         type="button"
                         className="bt-button bt-button--secondary"
@@ -736,6 +772,16 @@ export default function HomePage() {
                     <button
                       type="button"
                       className="bt-button bt-button--secondary"
+                      aria-label={`Copy to another edition: ${name}`}
+                      onClick={() => {
+                        void askCopy(name, { record });
+                      }}
+                    >
+                      Copy to another edition
+                    </button>
+                    <button
+                      type="button"
+                      className="bt-button bt-button--secondary"
                       aria-label={`Export ${name}`}
                       onClick={() => {
                         downloadMech(record);
@@ -775,6 +821,19 @@ export default function HomePage() {
               Export all
             </button>
           </p>
+        )}
+        {copying && (
+          <CopyEdition
+            name={copying.name}
+            editionId={copying.editionId}
+            lacksFor={copyLacks}
+            onCopy={(target) => {
+              void copyTo(target);
+            }}
+            onClose={() => {
+              setCopying(undefined);
+            }}
+          />
         )}
         {confirming && (
           <div
