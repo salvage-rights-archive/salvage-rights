@@ -1,0 +1,115 @@
+// The record sheet of a 'Mech built under Master Rules, Revised (BattleTech Master Rules, Revised Edition, FanPro 35000): the weapon figures as the
+// edition reads them, the artillery's range in mapsheets (printed pp. 122-123), the autocannon rounds' shots (p. 133), and no rules level.
+import { cleanup, render, within } from "@testing-library/react";
+import { afterEach, beforeAll, describe, expect, it } from "vitest";
+import { ammoLines, ammoSlotLabels, inventoryLines, loadCatalog } from "../../rules/catalog";
+import type { Catalog } from "../../rules/catalog";
+import { bipedRecord, mount } from "../../rules/fixtures";
+import type { MechRecord } from "../../rules/mech";
+import RecordSheet from "./RecordSheet";
+import { sheetFacts } from "./facts";
+
+const EDITION = "master-rules-revised";
+let catalog: Catalog;
+beforeAll(async () => {
+  catalog = await loadCatalog();
+});
+afterEach(cleanup);
+
+const under = (editionId: string, ids: string[], patch: Partial<MechRecord> = {}): MechRecord =>
+  bipedRecord({ editionId, techBase: "inner-sphere", year: null, rulesLevel: "standard", mounts: ids.map((id, i) => mount(`m${String(i)}`, id, "RT", null)), ...patch });
+const clanUnder = (editionId: string, ids: string[]) => under(editionId, ids, { techBase: "clan" });
+const line = (record: MechRecord, name: string) => inventoryLines(record, catalog).find((l) => l.name === name);
+
+describe("the weapon lines the edition prints", () => {
+  it("print the artillery as the edition reads its rows: Thumper 5/2 and Sniper 10/5, and the current edition's figures unchanged", () => {
+    const record = under(EDITION, ["thumper-artillery-is", "sniper-artillery-is"]);
+    expect([line(record, "Thumper Artillery")?.damage, line(record, "Sniper Artillery")?.damage]).toEqual(["5/2", "10/5"]);
+    const current = under("total-warfare", ["thumper-artillery-is", "sniper-artillery-is"], { year: 3070 });
+    expect([line(current, "Thumper Artillery")?.damage, line(current, "Sniper Artillery")?.damage]).toEqual(["15A", "20A"]);
+  });
+  it("print the Arrow IV as the book does, 20/10, with its own range in mapsheets, 5 for the Inner Sphere and 6 for the Clan", () => {
+    expect([line(under(EDITION, ["arrow-iv-is"]), "Arrow IV")?.damage, line(under(EDITION, ["arrow-iv-is"]), "Arrow IV")?.mapsheets]).toEqual(["20/10", 5]);
+    expect([line(clanUnder(EDITION, ["arrow-iv-clan"]), "Arrow IV")?.damage, line(clanUnder(EDITION, ["arrow-iv-clan"]), "Arrow IV")?.mapsheets]).toEqual(["20/10", 6]);
+  });
+  it("print the maximum range in mapsheets, from the row, where the range bands would be: Thumper 14, Sniper 12, Long Tom 20", () => {
+    const record = under(EDITION, ["thumper-artillery-is", "sniper-artillery-is", "long-tom-artillery-is"]);
+    for (const [name, maps] of [["Thumper Artillery", 14], ["Sniper Artillery", 12], ["Long Tom Artillery", 20]] as const) {
+      const printed = line(record, name);
+      expect([name, printed?.mapsheets, printed?.min, printed?.short, printed?.medium, printed?.long]).toEqual([name, maps, "", "", "", ""]);
+    }
+    for (const id of ["thumper-artillery-clan", "sniper-artillery-clan", "long-tom-artillery-clan", "arrow-iv-clan"]) expect(catalog.rowFor(id, EDITION)?.mapsheets, id).toBeGreaterThan(0);
+    expect(line(record, "Long Tom Artillery")).toMatchObject({ heat: "20", damage: "20/10" });
+  });
+  it("keep the figure on the row, so a row with none prints its bands and a current edition prints no mapsheets for the same rows", () => {
+    expect(catalog.rowFor("long-tom-artillery-is", EDITION)?.mapsheets).toBe(20);
+    expect(catalog.byId("thumper-artillery-is")?.mapsheets).toBeUndefined();
+    for (const id of ["thumper-artillery-is", "sniper-artillery-is", "arrow-iv-is"]) expect([id, catalog.rowFor(id, "total-warfare")?.mapsheets]).toEqual([id, undefined]);
+    const current = under("total-warfare", ["thumper-artillery-is"], { year: 3070 });
+    expect(line(current, "Thumper Artillery")).toMatchObject({ min: "—", short: "—", medium: "—", long: "—" });
+    expect(line(current, "Thumper Artillery")?.mapsheets).toBeUndefined();
+    expect(line(under(EDITION, ["medium-laser-is"]), "Medium Laser")).toMatchObject({ min: "—", short: "3", medium: "6", long: "9" });
+  });
+});
+
+describe("the autocannon rounds' shots (p. 133)", () => {
+  /** An AC/10 (10 shots a ton) or an AC/20 (5 a ton) with one ton of a round. */
+  const shots = (editionId: string, gun: string, round: string) => ammoLines(under(editionId, [gun, round], { year: editionId === EDITION ? null : 3070 }), catalog).find((l) => l.name.includes("Autocannon"))?.shots;
+  it("halve the weapon's shots for armor-piercing and precision rounds, rounding down", () => {
+    expect([shots(EDITION, "ac-10-is", "ammo-armor-piercing-is"), shots(EDITION, "ac-10-is", "ammo-precision-is")]).toEqual([5, 5]);
+    expect([shots(EDITION, "ac-20-is", "ammo-armor-piercing-is"), shots(EDITION, "ac-20-is", "ammo-precision-is")]).toEqual([2, 2]);
+    expect(shots(EDITION, "ac-2-is", "ammo-armor-piercing-is")).toBe(22);
+  });
+  it("print the weapon's own shots for the flechette and incendiary rounds", () => {
+    expect([shots(EDITION, "ac-10-is", "ammo-flechette-is"), shots(EDITION, "ac-10-is", "ammo-incendiary-ac-is"), shots(EDITION, "ac-20-is", "ammo-flechette-is")]).toEqual([10, 10, 5]);
+  });
+  it("name the weapon on the sheet, and print none for a unit with no standard autocannon (an Ultra takes none, p. 133)", () => {
+    const record = under(EDITION, ["ac-10-is", "ammo-armor-piercing-is"]);
+    expect(ammoLines(record, catalog)).toEqual([{ name: "Armor-Piercing Autocannon Ammo", shots: 5, choices: [{ launcher: "Autocannon/10", shots: 5 }], short: "Armor-Piercing" }]);
+    expect(sheetFacts(record, catalog).ammo).toBe("(Autocannon/10 Armor-Piercing) 5");
+    expect([...ammoSlotLabels(record, catalog).values()]).toEqual(["Ammo (Autocannon/10 Armor-Piercing) 5"]);
+    const ultra = under(EDITION, ["ultra-ac-10-is", "ammo-armor-piercing-is"]);
+    expect(sheetFacts(ultra, catalog).ammo).toBe("(Armor-Piercing Autocannon)");
+  });
+  it("leave the current editions as they were: no shots for these rounds", () => {
+    for (const edition of ["total-warfare", "bcr-tm"]) {
+      const record = under(edition, ["ac-10-is", "ammo-armor-piercing-is", "ammo-precision-is", "ammo-flechette-is"], { year: 3070 });
+      expect([edition, sheetFacts(record, catalog).ammo]).toEqual([edition, "(Armor-Piercing Autocannon), (Precision Autocannon), (Flechette Autocannon)"]);
+    }
+  });
+  it("sum the bins of a round and give each launcher its own figure when two autocannon could fire it", () => {
+    const record = under(EDITION, ["ac-10-is", "ac-5-is", "ammo-armor-piercing-is"]);
+    expect(sheetFacts(record, catalog).ammo).toBe("(Autocannon/10 Armor-Piercing) 5 or (Autocannon/5 Armor-Piercing) 10");
+  });
+});
+
+describe("the sheet drawn under the edition", () => {
+  const lines = (record: MechRecord) => {
+    const { container } = render(<RecordSheet record={record} catalog={catalog} />);
+    return [...(container.querySelector("svg.bt-sheet")?.querySelectorAll("text") ?? [])].map((t) => t.textContent.replace(/\s+/g, " ").trim());
+  };
+  const record = under(EDITION, ["thumper-artillery-is", "ac-10-is", "ammo-armor-piercing-is"]);
+
+  it("names the edition and prints no rules level, and the current edition still prints its level", () => {
+    expect(lines(record)).toContain("Rules edition: Master Rules, Revised");
+    expect(lines(record).some((l) => l.startsWith("Rules level"))).toBe(false);
+    cleanup();
+    expect(lines(under("total-warfare", ["ac-10-is"], { year: 3070 }))).toContain("Rules level: Standard");
+  });
+  it("prints the mapsheets in the inventory where the range bands are, and the autocannon round's shots in the ammunition", () => {
+    const { container } = render(<RecordSheet record={record} catalog={catalog} />);
+    const rows = [...container.querySelectorAll("svg.bt-sheet [data-line]")].map((g) => [...g.querySelectorAll("text")].map((t) => t.textContent));
+    expect(rows).toContainEqual(["1", "Thumper Artillery", "RT", "6", "5/2", "Max 14 mapsheets"]);
+    expect(rows).toContainEqual(["1", "Autocannon/10", "RT", "3", "10", "—", "5", "10", "15"]);
+    expect([...container.querySelectorAll("svg.bt-sheet text")].map((t) => t.textContent)).toContain("Ammo: (Autocannon/10 Armor-Piercing) 5");
+  });
+  it("says the same in its text version: no rules level, the mapsheets across the range cells, and the same ammunition", () => {
+    const { container } = render(<RecordSheet record={record} catalog={catalog} />);
+    const text = within(container.querySelector<HTMLElement>(".bt-sheet-text") as HTMLElement);
+    expect(text.getByText("Rules edition")).toBeTruthy();
+    expect(text.queryByText("Rules level")).toBeNull();
+    const row = text.getByText("Thumper Artillery").closest("tr") as HTMLTableRowElement;
+    expect([...row.cells].map((c) => [c.textContent, c.colSpan])).toEqual([["1", 1], ["Thumper Artillery", 1], ["RT", 1], ["6", 1], ["5/2", 1], ["Max 14 mapsheets", 4]]);
+    expect(text.getByText("Ammo: (Autocannon/10 Armor-Piercing) 5")).toBeTruthy();
+  });
+});

@@ -44,9 +44,9 @@ export const AMMUNITION: EquipmentGroup[] = [
       { id: "ammo-ultra-ac-5-is", name: "Ultra AC/5 Ammo", aliases: ["UAC/5 Ammo"], shotsPerTon: 20, availability: [{ from: 2640, to: 2915 }, { from: 3035 }], prototypeYear: 2635, units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-ultra-ac-10-is", name: "Ultra AC/10 Ammo", aliases: ["UAC/10 Ammo"], shotsPerTon: 10, availability: [{ from: 3057 }], prototypeYear: 3055, units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-ultra-ac-20-is", name: "Ultra AC/20 Ammo", aliases: ["UAC/20 Ammo"], shotsPerTon: 5, availability: [{ from: 3060 }], prototypeYear: 3057, units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-armor-piercing-is", name: "Armor-Piercing Autocannon Ammo", availability: [{ from: 3059 }] },
-      { id: "ammo-flechette-is", name: "Flechette Autocannon Ammo", availability: [{ from: 3055 }] },
-      { id: "ammo-precision-is", name: "Precision Autocannon Ammo", availability: [{ from: 3062 }] },
+      { id: "ammo-armor-piercing-is", name: "Armor-Piercing Autocannon Ammo", editions: { "master-rules-revised": { feeds: ["ac"], shotsFactor: 0.5 } }, availability: [{ from: 3059 }] },
+      { id: "ammo-flechette-is", name: "Flechette Autocannon Ammo", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3055 }] },
+      { id: "ammo-precision-is", name: "Precision Autocannon Ammo", editions: { "master-rules-revised": { feeds: ["ac"], shotsFactor: 0.5 } }, availability: [{ from: 3062 }] },
       // Gauss, machine gun, flamer and plasma ammunition (Inner Sphere)
       { id: "ammo-light-gauss-rifle-is", name: "Light Gauss Rifle Ammo", shotsPerTon: 16, availability: [{ from: 3056 }], prototypeYear: 3049, units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-gauss-rifle-is", name: "Gauss Rifle Ammo", shotsPerTon: 8, availability: [{ from: 2590, to: 2865 }, { from: 3040 }], prototypeYear: 2587, units: ["mech", "industrialmech", "vehicle"] },
@@ -455,8 +455,8 @@ export const AMMUNITION: EquipmentGroup[] = [
     items: [
       { id: "ammo-flak-ac-clan", name: "Flak Autocannon Ammo", availability: [{ from: 2310 }] },
       { id: "ammo-caseless-ac-clan", name: "Caseless Autocannon Ammo", shotsFactor: 2, availability: [{ from: 3109 }], rulesLevel: "experimental", cite: { book: IO, page: 53 }, playCite: { book: TO, page: 224 } },
-      { id: "ammo-armor-piercing-clan", name: "Armor-Piercing Autocannon Ammo", availability: [{ from: 3105 }], cite: { book: IO, page: 53 } },
-      { id: "ammo-flechette-clan", name: "Flechette Autocannon Ammo", availability: [{ from: 3105 }], cite: { book: IO, page: 53 } },
+      { id: "ammo-armor-piercing-clan", name: "Armor-Piercing Autocannon Ammo", editions: { "master-rules-revised": { feeds: ["ac"], shotsFactor: 0.5 } }, availability: [{ from: 3105 }], cite: { book: IO, page: 53 } },
+      { id: "ammo-flechette-clan", name: "Flechette Autocannon Ammo", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3105 }], cite: { book: IO, page: 53 } },
       { id: "ammo-tracer-ac-clan", name: "Tracer Autocannon Ammo", availability: [{ from: 2300 }] },
       { id: "ammo-arrow-iv-cluster-clan", name: "Arrow IV (Cluster) Ammo", availability: [{ from: 2850 }] },
       { id: "ammo-cluster-long-tom-clan", name: "Cluster (Long Tom) Ammo", availability: [{ from: 1950 }] },
@@ -663,15 +663,15 @@ export const AMMUNITION: EquipmentGroup[] = [
   // each row takes the span of its nearest row (the Long Tom ammunition the Thumper's and Sniper's, the incendiary autocannon round the flechette round's, the Clan precision
   // round the Clan armor-piercing round's, the Flare LRM the incendiary LRM's, the Clan Narc explosive pod the Clan Narc beacon's) and is marked inferred. Each has the shape of that
   // nearest row: the Long Tom's ammunition is five shots a ton (p. 122 table), the Narc pods six, and the missile and autocannon rounds carry the launcher's own shots (`feeds`)
-  // or, for the autocannon rounds, none of their own, as the rows beside them do. Only standard launchers take a Flare round (p. 141), so it feeds the LRM alone.
+  // or, for the autocannon rounds, none of their own, as the rows beside them do: the shots they print on a sheet come from the standard autocannon on the unit, by the row's edition override (`feeds: ["ac"]`, half for armor-piercing and precision, p. 133), which the other editions do not have. Only standard launchers take a Flare round (p. 141), so it feeds the LRM alone.
   {
     defaults: { kind: "ammunition", cite: { book: "BattleTech Master Rules, Revised Edition", page: 133 }, checked: "page", onlyEditions: ["master-rules-revised"], tons: 1, slots: 1, yearsInferred: true },
     items: [
       { id: "ammo-long-tom-artillery-is", name: "Long Tom Artillery Ammo", techBase: "inner-sphere", shotsPerTon: 5, availability: [{ from: 1950 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 122 } },
       { id: "ammo-long-tom-artillery-clan", name: "Long Tom Artillery Ammo", techBase: "clan", shotsPerTon: 5, availability: [{ from: 1950 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 123 } },
-      { id: "ammo-incendiary-ac-is", name: "Incendiary Autocannon Ammo", techBase: "inner-sphere", availability: [{ from: 3055 }] },
-      { id: "ammo-incendiary-ac-clan", name: "Incendiary Autocannon Ammo", techBase: "clan", availability: [{ from: 3105 }] },
-      { id: "ammo-precision-clan", name: "Precision Autocannon Ammo", techBase: "clan", availability: [{ from: 3105 }] },
+      { id: "ammo-incendiary-ac-is", name: "Incendiary Autocannon Ammo", techBase: "inner-sphere", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3055 }] },
+      { id: "ammo-incendiary-ac-clan", name: "Incendiary Autocannon Ammo", techBase: "clan", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3105 }] },
+      { id: "ammo-precision-clan", name: "Precision Autocannon Ammo", techBase: "clan", editions: { "master-rules-revised": { feeds: ["ac"], shotsFactor: 0.5 } }, availability: [{ from: 3105 }] },
       { id: "ammo-flare-lrm-is", name: "Flare LRM Ammo", techBase: "inner-sphere", feeds: ["lrm"], availability: [{ from: 2342 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 141 } },
       { id: "ammo-flare-lrm-clan", name: "Flare LRM Ammo", techBase: "clan", feeds: ["lrm"], availability: [{ from: 2825 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 141 } },
       { id: "ammo-narc-explosive-clan", name: "Narc Missile Beacon (Explosive) Ammo", aliases: ["Narc Explosive Ammo"], techBase: "clan", shotsPerTon: 6, availability: [{ from: 2828 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 146 } },
