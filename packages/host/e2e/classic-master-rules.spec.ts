@@ -76,6 +76,8 @@ test("pick Master Rules, Revised, see a form without a rules level, year or era,
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hammer record sheet");
   const sheet = page.getByRole("img", { name: "Hammer record sheet" });
   await expect(sheet.locator("text", { hasText: "Rules edition: Master Rules, Revised" })).toBeVisible();
+  await expect(sheet.locator("text", { hasText: /^Rules level/ })).toHaveCount(0);
+  await expect(sheet.locator("text", { hasText: /^BV1:/ })).toBeVisible();
 });
 
 test("the edition's home, editor and sheet have no axe violations in either theme and do not scroll sideways at 320 px", async ({ page }) => {

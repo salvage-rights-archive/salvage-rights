@@ -1,4 +1,5 @@
 // The 'Mech data block: type and movement, the weapons and equipment inventory, the ammunition and the Battle Value.
+import { mapsheetsText } from "../../rules/catalog";
 import type { InventoryLine } from "../../rules/catalog";
 import Frame from "./Frame";
 import type { Rect } from "./Frame";
@@ -31,6 +32,9 @@ const COLUMNS = {
   med: { at: 570, anchor: "middle" as const },
   lng: { at: 616, anchor: "middle" as const },
 };
+/** Artillery that has no range bands prints its longest range in mapsheets across the four band columns: centred on them, as wide as they are. */
+const MAPSHEETS_AT = (COLUMNS.min.at + COLUMNS.lng.at) / 2;
+const MAPSHEETS_WIDTH = COLUMNS.lng.at - COLUMNS.min.at + 22;
 const HEADINGS: [keyof typeof COLUMNS, string][] = [
   ["qty", "Qty"],
   ["type", "Type"],
@@ -79,6 +83,11 @@ function Inventory({ x, top, bottom, lines }: { x: number; top: number; bottom: 
             {!line.sub && cell("loc", line.location)}
             {line.heat !== "" && cell("ht", line.heat)}
             {line.damage !== "" && cell("dmg", line.damage)}
+            {line.mapsheets !== undefined && (
+              <text x={x + MAPSHEETS_AT} y={baseline(index)} fontSize={step.size} textAnchor="middle" fill={INK} {...squeeze(mapsheetsText(line.mapsheets), step.size, MAPSHEETS_WIDTH)}>
+                {mapsheetsText(line.mapsheets)}
+              </text>
+            )}
             {line.min !== "" && cell("min", line.min)}
             {line.short !== "" && cell("sht", line.short)}
             {line.medium !== "" && cell("med", line.medium)}
@@ -123,7 +132,7 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
       {pair("Tech Base:", facts.techBase, x + 330, y + 188, 25, 160)}
       {facts.year !== undefined && pair("Year:", facts.year, x + 330, y + 220, 25, 160)}
       {pair("Rules edition:", facts.edition, x + 24, y + 254, 24, 400)}
-      {pair("Rules level:", facts.level, x + 24, y + 280, 24, facts.frankenmech ? 290 : 400)}
+      {facts.level !== undefined && pair("Rules level:", facts.level, x + 24, y + 280, 24, facts.frankenmech ? 290 : 400)}
       {facts.frankenmech && (
         <text x={x + rect.w - 24} y={y + 280} fontSize={24} fontWeight={700} fontStyle="italic" textAnchor="end" fill={INK} {...squeeze("FrankenMech: donor parts", 24, 200)}>
           FrankenMech: donor parts
