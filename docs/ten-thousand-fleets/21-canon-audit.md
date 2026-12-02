@@ -1656,3 +1656,36 @@ February 10 onward, the first two days of the Osprey patrol. The chapter's real 
 4. Whether the local-meat substitutions become permanent.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note, and the cast list's jokes.
+
+## 45. Chapter 69 (Two Meetings), checked
+
+February 10, 2848. Two conversations in one afternoon, and the rare chapter where the academy's administration is the best material in it.
+
+**What it establishes.**
+
+- **The qualification list** (`12-` §6). Fourteen classmates beaten, each one coached afterwards, and **Ana Va'ai** petitioning the commandant for merits on Cassie's behalf. Libby's order is neither alphabetical nor by grade: it favours cadets already requested for patrols, and it puts the best grade in the course last. Asked which factor did that, he asks to speak in private.
+- **Marlowe's ruling** (`12-` §6). "No special treatment" means no favours *and* no penalties: "this cadet shall not be penalized for the mere fact of her birth". The remedy is administrative and cheap — make the fifteenth a test day, a Saturday, with a Saker overhead and the commandant handling traffic, because bumping the rest of the year is not acceptable.
+- **Libby's case** (`22-cast.md`). Stated properly with permission, and better than a caricature: succession, institutional exposure, squad-mates' safety and careers, the bodyguard, and the impossibility of a squad leader holding ground against a possible empress.
+- **Yarborough's mission** (`22-cast.md`, `11-` §4). The dead drop, the recording, the expected second offer on Chel, and the two things Terra actually wants: a refusal, and Arc winning "convincingly, while leaving the senator's son alive". The impeachment is Cassie's guess and is not denied.
+- **Intelligence shielding** (`19-` §5). The chapter's most reusable fact for the tabletop and for any AI scene: after the meeting Lyra can say someone was present and that words were exchanged, and cannot produce a syllable or an image. Jessica's version is that nothing "manufactured or programmed in the imperium" records them.
+
+**Matched already, and left alone.** Marlowe's faculty briefing (`22-cast.md`); Libby's runs (`12-` §6); Ana (`22-cast.md`); Karisa's war room and Jessica's scanner (`22-cast.md`); Yarborough and Void Skimmer (`11-` §1); Lipień (`11-` §1); Radecki's offer (ch. 64); the shackling backdoor (`19-` §5); Sakers (`07-`).
+
+**Judgement calls.**
+
+1. **This chapter answers ch. 65's open question about Libby.** The suspicion that he was stalling is now canon, and the log for ch. 65 stands as written — it was an open question when it was recorded, and the answer is filed here rather than backdated.
+2. **The fourteen is recorded as a count at this date, not a running total.** The number is what Marlowe says on the tenth; chapters after this one may move it.
+3. **Marlowe's ruling is logged as a policy statement, not a regulation.** The docs do not write a "no penalties" rule into the academy's establishment; they record what the commandant said and did.
+4. **The intelligence shielding is recorded against the existing classified-material limit**, because the mechanism is the same one ch. 74 uses from the other side; no new trait or modifier is invented for it.
+5. **The impeachment stays a guess.** Cassie infers it, Yarborough neither confirms nor denies, and the docs keep it as her reading.
+6. **Yarborough's manner is not moralised.** She is pleasant while discussing whether Arc lives; the log records the manner and leaves the judgement to the reader.
+7. **The g-force modification line is kept as a character fact.** It is the only academy benefit Cassie actually wants, and it says something about how she was raised.
+
+**Open.**
+
+1. What Yarborough says to Arc, and what he does with it.
+2. Whether the second offer comes, and whether Lyra can record it.
+3. What passes between Marlowe and Libby after Cassie leaves.
+4. Whether the fifteenth qualifies her.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note, and any invented detail about the dead drop's location or method.

@@ -3090,3 +3090,40 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** Which site Arc chooses, and how he tells Pika. What the beast does once it is off the Culverin. Whether Semirye is hurt. And whether the academy's use of local meat reaches the cadet menu permanently.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note (which says the three sites were debated at length among Patreon readers and that the final choice "worked out really well"), and the cast list's jokes ("Big damn hero", "Pilot down!") are apparatus and commentary.
+
+## Chapter 69 — Two Meetings
+
+**Stated.** February 10, 2848, Academy Hill. Cassie's POV.
+
+**The commandant's office.** Cassie reports as ordered and finds **Libby** already there, his chair dragged aside so that the two of them do not look like a pair facing the desk. Marlowe's summary is that Cassie has now beaten **fourteen** classmates in impromptu simulator duels and spent the rest of each session coaching them — enough that **Ana Va'ai** made an appointment to ask that she be awarded merits for it. Offered the assumption that a princess has no need of academy-issue retroviruses, Cassie corrects her: she would like the **g-force modifications** her parents did not think worth buying at birth, though they might be awkward to balance against everything else.
+
+**The schedule.** Libby calls it an attempt to undermine the chain of command, and Marlowe asks Cassie for her reason. The answer is a question about the Tyro qualification schedule — and when Marlowe pulls it up, she stops scrolling. It is neither alphabetical nor ordered by first-semester grades, and it puts the highest grade in the course **dead last**. Libby's explanation is preference for cadets already requested for patrols, plus "various other factors"; asked which factor placed Cadet Sabran-Solaris last, he asks to discuss it in private. Marlowe instead reads him the faculty briefing she gave before the princess arrived: no special treatment means no favours *and* no penalties, and "this cadet shall not be penalized for the mere fact of her birth".
+
+**Libby's case.** With permission, he states it: the risk to the succession if she is killed, the consequences to the institution if she is hurt, the danger her presence poses to squad-mates and their careers, the complication of her bodyguard, and the impossibility of a squad leader holding ground against someone who might be empress. Cassie is permitted to answer and does: she has no interest in succeeding her father. Marlowe cuts it there, amends the schedule herself — **Saturday the fifteenth**, normally not a test day, with a **Saker** for oversight and the traffic arrangements on the commandant — and dismisses her. Cassie leaves before she can hear the rest.
+
+**The summons.** Lyra has held a message from **Jessica**: come to the war room in Tycho Hall. That is unusual, because Jessica is normally outside Marlowe's door. Cassie walks over thinking about Arc and Pika, and about how empty the dining hall is with both gone.
+
+**The war room.** Two women face each other across the holo-table; Cassie knows one. Jessica has her cap off beside the portable scanner she uses to sweep for devices, and the stranger — skirt-suit, wire-frame glasses, heels, hair in a tight bun — asks her to close the door and then introduces herself: **Monica Yarborough**, senior analyst, Imperial Intelligence under Director Void Skimmer, sent at the emperor's request.
+
+**What Terra wants.** Eighteen days ago Tarquin Radecki offered the emperor and empress a deal: his son calls off the duel for a seat on the appropriations committee for **Amélie Lipień**, plus Cassie's public break with Arc and Arc's public apology. The terms are not what moved the director — "the blatant corruption implied" is. Intelligence expects Radecki to make a second, higher offer to Cassie herself once she is on Chel, and hopes that concern for Arc will make her crumble. She is to turn it down whatever it is, and let **Lyra record it**; instructions to a dead drop follow, and Imperial Intelligence will carry the recording to Void Skimmer. Cassie's guess that this is an impeachment is not denied: Radecki "is about to learn a very hard lesson in what happens when someone crosses the emperor". The other convenience named is that Arc should win — "convincingly, while leaving the senator's son alive". Yarborough will stay on-planet to meet Arc when the patrol returns, and Void Skimmer anticipated that Cassie would insist on being in that room.
+
+**What cannot be recorded.** When Yarborough leaves, Jessica admits she had no idea the woman was on-planet until a coded message demanded a meeting at the academy gates, and that she will not be findable now — safe-house, assumed identity, "like ghosts when they want to be". Then Cassie asks Lyra, and gets the answer that matters: Lyra knows someone was in the room and that a conversation happened, and can recover **not one word and not one image**, not even a name. Jessica's summary is that when they do not want to be recorded, "nothing, and I mean nothing, manufactured or programmed in the imperium will pick them up".
+
+
+**Matched already.** Marlowe as commandant and her no-special-treatment briefing to the faculty (`22-cast.md`, ch. 21); Libby's simulator authority and his daily qualification runs (`22-cast.md`, `12-` §6); Ana Va'ai as the cadet Cassie coached into a gunner (`22-cast.md`, `12-` §6); Karisa Lynstan-Hanigata's assignment of the war room and Jessica's portable scanner (`22-cast.md`, ch. 47); Yarborough and Void Skimmer (`22-cast.md`, `11-` §1); Lipień as Proxima's junior senator and Radecki's protégée (`11-` §1); Radecki's offer in the emperor's office (`11-` §4, ch. 64); the state of the succession and Cassie's disinterest in it (`11-` §4); the shackling backdoor on classified material (`19-` §5); Sakers as the academy's overhead machine (`07-`, `12-`).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The qualification list** | Fourteen beaten cadets, the coaching, Ana's merit petition, and Libby's ordering | `12-` §6 |
+| **Libby's reasoning** | Succession, squad safety, bodyguard, and a future empress in the squad | `22-cast.md` |
+| **Marlowe's ruling** | No special treatment means no penalties either; the fifteenth is made a test day | `12-` §6 |
+| **Yarborough's mission** | The dead drop, the recording, the impeachment, and "leave the senator's son alive" | `22-cast.md`, `11-` §4 |
+| **Intelligence shielding** | Lyra cannot recover a word or an image; nothing imperial picks them up | `19-` §5 |
+| **Jessica's blind spot** | She did not know an intelligence officer was on-planet | `22-cast.md` |
+| **Cassie's g-force mods** | The one academy-issue modification she actually wants | `22-cast.md` |
+
+**Open.** What Yarborough says to Arc. Whether Radecki makes the second offer, and how it is recorded. What Libby and the commandant say once Cassie has left the room. And whether the fifteenth goes as planned.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, and the author's note (which explains that Yarborough was written as Wik's protégé and grew because the emperor needed a representative on Vidako) are apparatus and commentary. The scene's profanity is kept to what the chapter attributes.
