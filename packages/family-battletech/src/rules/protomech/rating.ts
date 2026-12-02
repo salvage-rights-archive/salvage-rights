@@ -165,10 +165,11 @@ export function protoCost(record: ProtoRecord, catalog: Catalog): ProtoCost {
   add("Life support", C.lifeSupport);
   add("Sensors", C.sensorsPerTon * tons);
   add("Musculature", C.musculaturePerTon * tons);
-  // A quad and a glider have a structure cost of their own per ton, whatever their weight (IO:AE p. 180); a quad has no arms to put actuators in, and its one leg location pays the printed 540 a ton: the book prints no separate four-leg figure (book panel; mordel.net charges 360 a ton more, as if the arm actuators were kept).
+  // A quad and a glider have a structure cost of their own per ton, whatever their weight (IO:AE p. 180); a quad has no arms to put actuators in, and its four legs pay the printed 540 a ton twice. The book prints no four-leg figure; the doubling follows mordel.net's reading, posted to the errata threads (owner's ruling, 2026-12-01).
   add("Internal structure", (Object.hasOwn(C.structurePerTonBy, record.configuration ?? "") ? (C.structurePerTonBy[record.configuration ?? ""] ?? C.structurePerTon) : C.structurePerTon) * tons);
   if (!isQuad(record)) add("Arm actuators, both arms", 2 * C.armActuatorPerTon * tons);
-  add("Leg actuators, both legs", C.legActuatorPerTon * tons);
+  if (isQuad(record)) add("Leg actuators, four legs", 2 * C.legActuatorPerTon * tons);
+  else add("Leg actuators, both legs", C.legActuatorPerTon * tons);
   const rating = engineRating(record);
   if (rating !== null && engineKg(record) !== null) add(`Engine, rating ${String(rating)}`, (C.engineFactor * rating * tons) / C.engineDivisor);
   if (record.jump > 0) {
