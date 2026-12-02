@@ -112,14 +112,16 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   const isDefensive = (id: string) => DEFENSIVE_STEMS.includes(stemOf(id));
   const isPhysical = (id: string) => Object.hasOwn(PHYSICAL.rows, stemOf(id));
   const weapons: W[] = [];
-  /** Every weapon's heat, the defensive ones (an anti-missile system fires) and the physical ones included. */
+  /** Every weapon's heat but an anti-missile system's (see below), the physical weapons included. */
   const heatOf: { item: Item; heat: number }[] = [];
   for (const item of items) {
     const { row, mount } = item;
     if (row.kind !== "weapon") continue;
     if (row.heat === undefined) unvalued.push({ mountId: mount.id, name: mount.name, why: "its heat is not printed, so the heat steps cannot be worked out" });
     const heat = (row.heat ?? 0) * heatMultiplier(row.id);
-    heatOf.push({ item, heat });
+    // An anti-missile system's heat is not counted: the book calls it defensive equipment (p. 152) and counts the heat of the weapons a 'Mech fires (p. 153). Our reading
+    // before was that it fires too; the Battle Value printed for the Grim Reaper GRM-R-PR29 in Maximum Tech, Revised (p. 99) is reached only without its 1 heat.
+    if (!isDefensive(row.id)) heatOf.push({ item, heat });
     if (isDefensive(row.id) || isPhysical(row.id)) continue;
     const launcher = launcherOfOneShot(row.id);
     const entry = bv1Entry(launcher ?? row.id);

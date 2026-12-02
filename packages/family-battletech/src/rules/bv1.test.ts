@@ -191,6 +191,17 @@ describe("Review focus 2: no heat step when the heat sinks out-dissipate the hea
     // X = (15 x 216) / 16 = 202.5; Y = (216 - 202.5) / 2 = 6.75; 209.25
     expect(bv.offensive.weaponRating).toBeCloseTo(209.25, 6);
   });
+  it("leaves an anti-missile system's heat out of the maximum potential heat: it is defensive equipment (p. 152), not one of the weapons fired (p. 153)", () => {
+    // The same lasers (14) and 2 for running: 16 against 16 sinks. The AMS (heat 1, defensive, BV 32) would make it 17 and cost 5 points and a heat step; the figure
+    // printed for the Grim Reaper GRM-R-PR29 in Maximum Tech, Revised (p. 99, 1,133) is only reached without it. Our reading before: the AMS fires, so its heat counts.
+    // Defensive: (250 + 124.5 + 50 + 32) x 1.3 = 593.45. Offensive: 216 x 1.37 = 295.92 (no step). 593.45 + 295.92 = 889.37.
+    const bv = battleValue1(standard([...lasers, at("ams", "ams-is", "CT")], {}, { heatSinks: { type: "single", count: 16 } }), catalog);
+    expect(bv.offensive.totalWeaponHeat).toBe(14);
+    expect(bv.defensive.heatSubtraction).toBe(0);
+    expect(bv.offensive.heatAdjusted).toBeUndefined();
+    expect(bv.defensive.rating).toBeCloseTo(593.45, 6);
+    expect(bv.baseBv).toBe(889);
+  });
   it("counts a double heat sink as 2 and Ultra heat doubled, Streak heat halved (p. 153)", () => {
     // An Ultra AC/10 (heat 4, doubled: 8) and a Streak SRM-4 (heat 3, halved: 1.5): 9.5, running 2: 11.5 against 5 double sinks (10).
     const bv = battleValue1(standard([at("u", "ultra-ac-10-is", "RT"), at("s", "streak-srm-4-is", "LT")], {}, { heatSinks: { type: "double", count: 5 } }), catalog);
@@ -311,7 +322,7 @@ describe("Review focus 5: the items valued as a share of what they link (pp. 157
   it("values a C3 master, slave or improved C3 computer at 35 percent of the unit's weapons, added to the final BV", () => {
     // Medium Laser 46, rear Medium Laser 23, SRM-4 39; its ammunition (5) and the AMS (defensive) are not in the share: 108 x 0.35 = 37.8.
     // Defensive: (250 + 124.5 + 50 + the AMS 32) x 1.3 = 456.5 x 1.3 = 593.45 (the SRM ammunition is in a torso with CASE).
-    // Offensive: (46 + 23 + 39 + 5) x 1.37 = 113 x 1.37 = 154.81 (heat 3 + 3 + the AMS's 1 + 2 = 9, within 10). 593.45 + 154.81 = 748.26; + 37.8 = 786.06.
+    // Offensive: (46 + 23 + 39 + 5) x 1.37 = 113 x 1.37 = 154.81 (heat 3 + 3 + 2 = 8, within 10; the AMS adds none). 593.45 + 154.81 = 748.26; + 37.8 = 786.06.
     const weapons = [at("f", "medium-laser-is", "LA"), at("r", "medium-laser-is", "CT", { rear: true }), at("s", "srm-4-is", "RT"), at("a", "ammo-srm-4-is", "RT"), at("case", "case-is", "RT"), at("ams", "ams-is", "LT")];
     const without = battleValue1(standard(weapons), catalog);
     expect(without.defensive.equipment).toBe(32);
