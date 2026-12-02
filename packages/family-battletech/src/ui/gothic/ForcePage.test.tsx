@@ -50,7 +50,7 @@ describe("The Gothic force page", () => {
     const catalog = await loadCatalog();
     const box = gothicBoxMechs(catalog);
     const expected = ["UM-R60B", "PXH-1T"].reduce((sum, model) => sum + battleValue(box.find((r) => r.name.model === model)!, catalog, { gunnery: 4, piloting: 5 }).total, 0);
-    expect(screen.getByTestId("force-bv").textContent).toBe(`'Mech Battle Value: ${expected.toLocaleString("en-US")}`);
+    expect(screen.getByTestId("force-bv").textContent).toBe(`'Mech BV2 (Battle Value 2): ${expected.toLocaleString("en-US")}`);
     expect(screen.getByText(/Abomination units have no Battle Value in the book/)).toBeTruthy();
   });
 

@@ -1,7 +1,7 @@
 // The 'Mech editor: one saved record, edited in place, with the rules check beside it. The page holds the record's history
 // (for Undo and Redo), derives everything else from the current record, and hands each panel what it shows and an
 // `onEdit(change)` callback. Every edit goes through `editRecord`.
-import { editionName } from "../data/editions";
+import { bvLabel, editionName } from "../data/editions";
 import { baseOf, gameBase, gameOfPath, listsOpen, RULESETS, rulesetOf } from "../data/rulesets";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, CSSProperties, ReactNode } from "react";
@@ -779,7 +779,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
   const source = record.source;
   const figures = source
     ? [
-        source.values.battleValue !== undefined && `Battle Value ${source.values.battleValue}`,
+        source.values.battleValue !== undefined && `${bvLabel(record.editionId)} ${source.values.battleValue}`,
         source.values.cost !== undefined && `cost ${source.values.cost} C-bills`,
         source.values.rulesLevel !== undefined && `rules level ${source.values.rulesLevel}`,
         source.values.era !== undefined && `era ${source.values.era}`,

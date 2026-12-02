@@ -69,7 +69,7 @@ describe("The 'Mech editor", () => {
     expect(await screen.findByRole("heading", { level: 1, name: "Test Walker TW-1" })).toBeTruthy();
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getByText("Designed by Nobody In Particular on mordel.net")).toBeTruthy();
-    expect(screen.getByText("Mordel's figures: Battle Value 1000, cost 2000000 C-bills, rules level Introductory, era Succession Wars")).toBeTruthy();
+    expect(screen.getByText("Mordel's figures: BV2 1000, cost 2000000 C-bills, rules level Introductory, era Succession Wars")).toBeTruthy();
     cleanup();
     await saved(mordelOdd(), true);
     await open("own-1");

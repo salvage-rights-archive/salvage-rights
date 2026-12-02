@@ -2,7 +2,7 @@
 // structure diagrams, the weapons and equipment inventory, the ammunition and the notes. Our own drawing, with no logos or art; the arrangement of blocks
 // follows the publisher's. The type never goes under 20 units. Pure: it reads nothing but its props. The sheet is paper: white, with black ink.
 import { ARMOR } from "../../data/chassis";
-import { bookName } from "../../data/editions";
+import { bookName, bvLabel } from "../../data/editions";
 import type { Catalog } from "../../rules/catalog";
 import { chosenMunition, nameWithMunition } from "../../rules/munitions";
 import { officialLabel } from "../../rules/official";
@@ -107,7 +107,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
     ["Heat sinks", String(sinks)],
     ["Crew", String(crewOf(record))],
     ["Weight used", `${String(tally.total)} of ${String(record.tons)} tons`],
-    ["Battle Value", bv.total.toLocaleString("en-US")],
+    [bvLabel(record.editionId), bv.total.toLocaleString("en-US")],
     ["Cost", `${cost.total.toLocaleString("en-US")} C-bills`],
   ];
   const rows = inventoryRows(record, catalog);

@@ -24,6 +24,16 @@ describe("the AeroTech Battle Value and cost panel", () => {
     expect(fighterFacts(record, catalog, profile).bv).toBe("");
   });
 
+  it("keeps the words Battle Value for an AeroTech 2 record, which has its own system, and says BV2 only for the current edition", () => {
+    const old = render(<AeroBvPanel record={fighter("aerotech2")} catalog={catalog} />);
+    expect(old.container.querySelector("h2")?.textContent).toBe("Battle Value and cost");
+    expect(old.container.querySelector("h3")?.textContent).toBe("Battle Value");
+    expect(old.container.textContent).not.toContain("BV2");
+    cleanup();
+    const current = render(<AeroBvPanel record={fighter("tw-tm-so")} catalog={catalog} />);
+    expect(current.container.querySelector("h2")?.textContent).toBe("BV2 (Battle Value 2) and cost");
+  });
+
   it("is not there at all for AeroTech (1986), which prints no Battle Value", () => {
     const { container } = render(<AeroBvPanel record={fighter("aerotech-1986")} catalog={catalog} />);
     expect(container.innerHTML).toBe("");

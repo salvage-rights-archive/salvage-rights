@@ -2,7 +2,7 @@
 // rules/cost.ts) and shown with the lines they come from. Nothing here is stored on the record: the pilot's skills and the
 // OmniMech choice are the player's questions of the moment ("what would it be with a Gunnery 3 pilot?"), not facts of the unit.
 import { useDeferredValue, useEffect, useId, useMemo, useRef, useState } from "react";
-import { bookName, playCites } from "../../data/editions";
+import { bookName, bvLabel, playCites } from "../../data/editions";
 import { rulesetOf } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
 import { battleValue } from "../../rules/bv";
@@ -57,7 +57,7 @@ export function Rows({ rows }: { rows: [string, string][] }) {
   );
 }
 
-function BvBreakdown({ bv }: { bv: BvResult }) {
+function BvBreakdown({ bv, name }: { bv: BvResult; name: string }) {
   const { defensive: d, offensive: o, modifiers: m } = bv;
   return (
     <>
@@ -93,7 +93,7 @@ function BvBreakdown({ bv }: { bv: BvResult }) {
       <h4>Modifiers</h4>
       <Rows
         rows={[
-          ["Base Battle Value (Gunnery 4, Piloting 5)", number(bv.baseBv)],
+          [`Base ${name} (Gunnery 4, Piloting 5)`, number(bv.baseBv)],
           [`Pilot skill, Gunnery ${String(bv.pilot.gunnery)} / Piloting ${String(bv.pilot.piloting)}`, `x ${number(bv.skillMultiplier)}`],
           ...(m.smallCockpit ? [["Small cockpit", "applied"] as [string, string]] : []),
           ...(m.torsoCockpit ? [["Torso-mounted cockpit", "applied"] as [string, string]] : []),
@@ -169,13 +169,14 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const bvText = `${incompleteBv ? "at least " : ""}${number(bv.total)}`;
   const costText = `${incompleteCost ? "at least " : ""}${cbills(cost.total)}`;
   const ruleset = rulesetOf(record.editionId);
+  const name = bvLabel(record.editionId);
   const sourceBv = record.source?.values.battleValue;
   const printedBook = record.source?.kind === "book";
   const changedBook = printedBook && changedSinceImport(record).size > 0;
   const inferredBv = deferred.mounts.some((m) => (m.equipmentId ? catalog.byId(m.equipmentId)?.bvInferred : false));
 
   // A status line that is read out once the figures have settled for a moment, not on every key.
-  const summary = !ruleset.cost ? `Battle Value ${bvText}.` : isBase ? `Cost of the base ${costText}.` : `Battle Value ${bvText}. Cost ${costText}.`;
+  const summary = !ruleset.cost ? `${name} ${bvText}.` : isBase ? `Cost of the base ${costText}.` : `${name} ${bvText}. Cost ${costText}.`;
   const [announced, setAnnounced] = useState("");
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -189,7 +190,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const ids = { gunnery: useId(), piloting: useId(), omni: useId() };
   return (
     <section ref={box} className="bt-panel bt-calc" aria-labelledby="bt-calc-heading" tabIndex={scrolls ? 0 : undefined}>
-      <h2 id="bt-calc-heading">{ruleset.cost ? "Battle Value and cost" : "Battle Value"}</h2>
+      <h2 id="bt-calc-heading">{ruleset.cost ? `${name} (Battle Value ${name.slice(2)}) and cost` : `${name} (Battle Value ${name.slice(2)})`}</h2>
       <p className="sr-visually-hidden" role="status">
         {announced}
       </p>
@@ -215,9 +216,9 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
         ))}
       </div>
 
-      <h3>Battle Value</h3>
+      <h3>{name}</h3>
       {isBase ? (
-        <p className="bt-hint">The base has no Battle Value: it is not a legal unit until a configuration fills its pods (TechManual p. 44).</p>
+        <p className="bt-hint">{`The base has no ${name}: it is not a legal unit until a configuration fills its pods (TechManual p. 44).`}</p>
       ) : (
       <>
       <p className="bt-calc__figure" data-testid="bv-total">
@@ -238,8 +239,8 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
       {inferredBv && !(printedBook && sourceBv !== bv.baseBv) && <p className="bt-hint">An item here has no printed Battle Value, so the figure is inferred.</p>}
       {incompleteBv && (
         <div className="bt-calc__incomplete">
-          <p>{`Incomplete: ${plural(bv.unvalued.length, "item has", "items have")} no BV figure, so the total is at least this much.`}</p>
-          <Disclosure label="items with no BV figure">
+          <p>{`Incomplete: ${plural(bv.unvalued.length, "item has", "items have")} no ${name} figure, so the total is at least this much.`}</p>
+          <Disclosure label={`items with no ${name} figure`}>
             <ul>
               {bv.unvalued.map((item, index) => (
                 <li key={`${item.mountId ?? item.name}-${String(index)}`}>{`${item.name}: ${item.why}`}</li>
@@ -257,8 +258,8 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
           </ul>
         </Disclosure>
       )}
-      <Disclosure label="Battle Value breakdown">
-        <BvBreakdown bv={bv} />
+      <Disclosure label={`${name} breakdown`}>
+        <BvBreakdown bv={bv} name={name} />
       </Disclosure>
       </>
       )}
@@ -303,7 +304,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
       )}
 
       <p className="bt-calc__cite">
-        {`Battle Value: ${bookName("TechManual")}, Battle Value v4.1 (replaces pp. 302-314), tables pp. 315-317. ${ruleset.cost ? `Cost: ${bookName("TechManual")}, p. 285, errata v8.0. ` : ""}Pilot skill${ruleset.cost && record.omni === undefined ? " and the OmniMech choice" : ""} ${ruleset.cost && record.omni === undefined ? "are" : "is"} not saved with the 'Mech. Play rules it counts, from the play book of this 'Mech's edition: ${playCites(record.editionId)}`}
+        {`${name}: ${bookName("TechManual")}, Battle Value v4.1 (replaces pp. 302-314), tables pp. 315-317. ${ruleset.cost ? `Cost: ${bookName("TechManual")}, p. 285, errata v8.0. ` : ""}Pilot skill${ruleset.cost && record.omni === undefined ? " and the OmniMech choice" : ""} ${ruleset.cost && record.omni === undefined ? "are" : "is"} not saved with the 'Mech. Play rules it counts, from the play book of this 'Mech's edition: ${playCites(record.editionId)}`}
       </p>
     </section>
   );

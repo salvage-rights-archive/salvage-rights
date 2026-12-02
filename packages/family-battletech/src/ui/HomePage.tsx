@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE, MECH_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { MechType } from "../data/chassis";
 import { baseOf, CLASSIC } from "../data/rulesets";
-import { DEFAULT_EDITION, EDITIONS, bookName, editionName } from "../data/editions";
+import { DEFAULT_EDITION, EDITIONS, bookName, bvLabel, editionName } from "../data/editions";
 import { configurationAvailable, configurationChoices, eraOutside, erasForTechBase, erasOfYear, setEra, setYear, typeAvailable } from "../rules/availability";
 import type { When } from "../rules/availability";
 import { eraChoice, eraFull, eraList, useEraRoom } from "./eraChoice";
@@ -78,7 +78,7 @@ function Configurations({ chassis, catalog }: { chassis: OmniChassis; catalog: C
         const id = record.omni?.configurationId ?? "";
         const config = chassis.configurations.find((c) => c.id === id);
         const title = config ? configurationTitle(config) : id;
-        const figures = catalog ? `Battle Value ${battleValue(record, catalog).total.toLocaleString("en-US")}, ${unitCost(record, catalog).total.toLocaleString("en-US")} C-bills` : "Working out the figures.";
+        const figures = catalog ? `${bvLabel(record.editionId)} ${battleValue(record, catalog).total.toLocaleString("en-US")}, ${unitCost(record, catalog).total.toLocaleString("en-US")} C-bills` : "Working out the figures.";
         return (
           <li key={id} className="bt-row">
             <span className="bt-row__text">

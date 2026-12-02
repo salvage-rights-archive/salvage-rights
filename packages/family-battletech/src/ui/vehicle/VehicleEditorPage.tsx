@@ -21,6 +21,7 @@ import { VEHICLE_HOME, vehicleSheetHref } from "./routes";
 import { downloadVehicle, openVehicleStorage } from "./storage";
 import type { VehicleStorage } from "./storage";
 import "./vehicle.scss";
+import { bvLabel } from "../../data/editions";
 
 type Loaded =
   | { state: "loading" }
@@ -215,9 +216,9 @@ function FiguresPanel({ record, catalog }: { record: VehicleRecord; catalog: Cat
   const [open, setOpen] = useState(false);
   return (
     <section className="bt-panel" aria-labelledby="vehicle-figures">
-      <h2 id="vehicle-figures">Battle Value and cost</h2>
+      <h2 id="vehicle-figures">{`${bvLabel(record.editionId)} (Battle Value ${bvLabel(record.editionId).slice(2)}) and cost`}</h2>
       <p>
-        <strong>{`Battle Value ${bv.total.toLocaleString("en-US")}`}</strong>
+        <strong>{`${bvLabel(record.editionId)} ${bv.total.toLocaleString("en-US")}`}</strong>
         {`, ${cost.total.toLocaleString("en-US")} C-bills`}
       </p>
       {!bv.complete && <p className="bt-hint">{`Not counted, no printed Battle Value: ${bv.unvalued.join(", ")}.`}</p>}

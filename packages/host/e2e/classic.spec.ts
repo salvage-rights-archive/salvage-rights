@@ -237,7 +237,7 @@ test("change the rules level in the editor and see the picker and the rules chec
   await expect(level).toHaveValue("fan-made");
 });
 
-test("build a 50-ton biped, place a medium laser and see Battle Value and cost under the rules check change with the pilot", async ({ page }) => {
+test("build a 50-ton biped, place a medium laser and see BV2 and cost under the rules check change with the pilot", async ({ page }) => {
   await page.goto(HOME);
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill("Hammer");
@@ -248,7 +248,7 @@ test("build a 50-ton biped, place a medium laser and see Battle Value and cost u
   await form.getByRole("button", { name: "Start building" }).click();
   await expect(page.getByText("Built under: Core Rulebook (BCR) / TechManual")).toBeVisible();
   const rules = page.getByRole("region", { name: "Rules check" });
-  const calc = page.getByRole("region", { name: "Battle Value and cost" });
+  const calc = page.getByRole("region", { name: "BV2 (Battle Value 2) and cost" });
   await expect(calc).toContainText("BattleTech Core Rulebook (Catalyst Game Labs): weapon figures p. 248-252");
   // The calculator sits directly beneath the rules check.
   const above = await rules.boundingBox();
@@ -273,7 +273,7 @@ test("build a 50-ton biped, place a medium laser and see Battle Value and cost u
 
   await calc.getByLabel("Gunnery").selectOption("2");
   await expect(bv()).not.toHaveText(armed);
-  await calc.getByRole("button", { name: "Show Battle Value breakdown" }).click();
+  await calc.getByRole("button", { name: "Show BV2 breakdown" }).click();
   await expect(calc.getByText("Defensive battle rating")).toBeVisible();
 });
 
@@ -359,7 +359,7 @@ test("build an OmniMech, add a configuration, compare them and reach a configura
   await expect(page.getByRole("table").getByRole("columnheader")).toHaveText(["Prime", "A (copy)"]);
   await tabs.getByRole("tab", { name: "Base" }).click();
   await expect(page.getByLabel("Engine rating")).toBeEnabled();
-  await expect(page.getByText("The base has no Battle Value")).toBeVisible();
+  await expect(page.getByText("The base has no BV2")).toBeVisible();
   await page.getByRole("button", { name: "Save" }).click();
   await expect(page.getByText("Saved.")).toBeVisible();
   await page.getByRole("link", { name: "Record sheet" }).click();

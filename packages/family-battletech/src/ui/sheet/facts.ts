@@ -1,6 +1,6 @@
 // The words and figures the record sheet prints for a 'Mech, worked out once so the drawing and the screen reader's copy
 // of the sheet say the same thing.
-import { editionName } from "../../data/editions";
+import { bvLabel, editionName } from "../../data/editions";
 import { DAZZLE, HANDLER } from "../../data/gothic";
 import { SHEET_HEAT_SINKS, TECH_BASE_NAMES } from "../../data/sheet";
 import { ammoLines, ammoSlotLabels, inventoryLines } from "../../rules/catalog";
@@ -69,6 +69,8 @@ export interface SheetFacts {
   inventory: InventoryLine[];
   /** `(LRM 5) 24, (AC/10) 10`, or "" when there is no ammunition. */
   ammo: string;
+  /** What the sheet calls the figure: BV2 or BV1, by the record's edition. */
+  bvLabel: "BV1" | "BV2";
   battleValue: string;
   /** Where the Battle Value came from: Mordel gave it, or we worked it out with the default pilot (Gunnery 4, Piloting 5). */
   battleValueFrom: string;
@@ -165,6 +167,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     frankenmech: record.frankenmech !== undefined,
     techBase: Object.hasOwn(TECH_BASE_NAMES, record.techBase) ? (TECH_BASE_NAMES[record.techBase] ?? record.techBase) : record.techBase,
     edition: editionName(record.editionId),
+    bvLabel: bvLabel(record.editionId),
     level: levelRow(record.omni ? configurationLevel(record, catalog) : levelOfRecord(record, catalog), ruleset).label,
     year: record.year === null ? undefined : String(record.year),
     inventory: gothic && options.dazzle === true ? withDazzle(inventoryLines(record, catalog)) : inventoryLines(record, catalog),

@@ -265,7 +265,7 @@ describe("Classic BattleTech home", () => {
     await user.click(screen.getByRole("button", { name: "Configurations of Gladiator" }));
     const list = await screen.findByRole("list", { name: "Configurations of Gladiator" });
     await waitFor(() => {
-      expect(within(list).getAllByText(/Battle Value [\d,]+, [\d,.]+ C-bills/)).toHaveLength(2);
+      expect(within(list).getAllByText(/BV2 [\d,]+, [\d,.]+ C-bills/)).toHaveLength(2);
     });
     expect(within(list).getByRole("link", { name: "Open Gladiator A" }).getAttribute("href")).toBe("/battletech/classic/editor?id=gladiator&c=a");
     const form = screen.getByRole("form", { name: "Build a new one" });

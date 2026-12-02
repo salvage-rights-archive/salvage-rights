@@ -3,6 +3,7 @@
 // side-by-side comparison. The chassis lives in the page's history; every change here goes back to it through `onChassis`.
 import { useDeferredValue, useId, useMemo, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
+import { bvLabel } from "../../data/editions";
 import { locationName } from "../../rules/mech";
 import type { LocationCode, MechRecord } from "../../rules/mech";
 import { battleValue } from "../../rules/bv";
@@ -341,9 +342,10 @@ export function CompareView({ chassis, catalog }: { chassis: OmniChassis; catalo
       }),
     [chassis, catalog],
   );
+  const name = bvLabel(chassis.editionId);
   const space = podSpace(chassis, catalog).tons;
   const lines: [string, (r: (typeof rows)[number]) => string][] = [
-    ["Battle Value", (r) => r.bv],
+    [name, (r) => r.bv],
     ["Cost (C-bills)", (r) => r.cost],
     ["Pod tons used", (r) => (r.pods === null ? "unknown" : `${number(r.pods)}${space === null ? "" : ` of ${number(space)}`}`)],
     ["Heat, firing every weapon, of capacity", (r) => r.heat],
@@ -355,7 +357,7 @@ export function CompareView({ chassis, catalog }: { chassis: OmniChassis; catalo
       <h2 id="bt-compare-heading">Configurations side by side</h2>
       <div className="bt-compare__scroll" tabIndex={0} role="region" aria-label="Comparison table">
         <table>
-          <caption className="sr-visually-hidden">Battle Value, cost, pod tons, heat, jump and rules level of each configuration</caption>
+          <caption className="sr-visually-hidden">{name}, cost, pod tons, heat, jump and rules level of each configuration</caption>
           <thead>
             <tr>
               <td />
@@ -378,7 +380,7 @@ export function CompareView({ chassis, catalog }: { chassis: OmniChassis; catalo
           </tbody>
         </table>
       </div>
-      <p className="bt-hint">Battle Value is for a Gunnery 4, Piloting 5 pilot. Cost includes the Omni factor of 1.25.</p>
+      <p className="bt-hint">{`${name} (Battle Value ${name.slice(2)}) is for a Gunnery 4, Piloting 5 pilot. Cost includes the Omni factor of 1.25.`}</p>
     </section>
   );
 }

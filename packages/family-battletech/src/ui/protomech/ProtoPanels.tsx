@@ -22,6 +22,7 @@ import { OfficialMark, OfficialMarkPanel } from "../editor/Marks";
 import ProtoDiagram from "./ProtoDiagram";
 import { locationDomId, mountDomId, mountFor, pickerLabel, setChassis } from "./edit";
 import type { ProtoOnEdit } from "./edit";
+import { bvLabel } from "../../data/editions";
 
 const num = (n: number): string => String(tidy(n));
 const money = (n: number): string => `${n.toLocaleString("en-US")} C-bills`;
@@ -308,9 +309,9 @@ export function RatingPanel({ record, catalog }: { record: ProtoRecord; catalog:
   const weight = useMemo(() => tally(record, catalog), [record, catalog]);
   return (
     <section className="bt-panel bt-calc" aria-labelledby="pm-rating">
-      <h2 id="pm-rating">Weight, Battle Value and cost</h2>
+      <h2 id="pm-rating">{`Weight, ${bvLabel(record.editionId)} (Battle Value ${bvLabel(record.editionId).slice(2)}) and cost`}</h2>
       <p>
-        <strong data-testid="pm-bv">{`Battle Value ${String(bv.total)}`}</strong>
+        <strong data-testid="pm-bv">{`${bvLabel(record.editionId)} ${String(bv.total)}`}</strong>
         {" for a Gunnery 4 pilot. "}
         <strong data-testid="pm-cost">{`Cost ${money(cost.total)}`}</strong>
       </p>
@@ -325,7 +326,7 @@ export function RatingPanel({ record, catalog }: { record: ProtoRecord; catalog:
           ))}
         </ul>
       </details>
-      {[...bv.unvalued.map((u) => `${u.name}: ${u.why} (no BV)`), ...cost.unpriced.map((u) => `${u.name}: ${u.why} (no price)`)].map((line) => (
+      {[...bv.unvalued.map((u) => `${u.name}: ${u.why} (no ${bvLabel(record.editionId)})`), ...cost.unpriced.map((u) => `${u.name}: ${u.why} (no price)`)].map((line) => (
         <p key={line} className="bt-hint">{line}</p>
       ))}
     </section>
