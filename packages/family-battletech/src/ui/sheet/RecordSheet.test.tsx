@@ -55,7 +55,7 @@ describe("The record sheet", () => {
     expect(ac).toContainEqual(["1", "Autocannon/10", "RT", "3", "10", "—", "5", "10", "15"]);
     expect(ac).toContainEqual(["1", "Medium Laser", "LA", "3", "5", "—", "3", "6", "9"]);
     expect(lines).toContain("Ammo: (Autocannon/10) 10");
-    expect(lines).toContain("BV: 1,000 (mordel.net)");
+    expect(lines).toContain("BV2: 1,000 (mordel.net)");
     expect(lines.filter((line) => line === "Roll Again").length).toBeGreaterThan(10);
     expect(lines).toContain("Single Heat Sinks: 10 (10)");
     expect(lines).toContain("Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Designed by Nobody In Particular on mordel.net.");
@@ -77,7 +77,7 @@ describe("The record sheet", () => {
     delete record.source;
     const { lines } = await drawn(record);
     const catalog = await loadCatalog();
-    expect(lines).toContain(`BV: ${battleValue(record, catalog).total.toLocaleString("en-US")} (calculated, pilot 4/5)`);
+    expect(lines).toContain(`BV2: ${battleValue(record, catalog).total.toLocaleString("en-US")} (calculated, pilot 4/5)`);
     expect(lines.some((line) => line.includes("mordel.net"))).toBe(false);
   });
 
@@ -264,7 +264,7 @@ describe("The Gothic record sheet", () => {
     const { lines } = draw(record, catalog);
     expect(lines).toContain("GOTHIC");
     expect(lines).toContain("Rules level: Unofficial");
-    expect(lines.some((line) => /^BV: [\d,]+ \(as printed on the sheet\)$/.test(line))).toBe(true);
+    expect(lines.some((line) => /^BV2: [\d,]+ \(as printed on the sheet\)$/.test(line))).toBe(true);
     expect(lines.some((line) => /cost|c-bill/i.test(line))).toBe(false);
     expect(lines).toContain("Frayed");
   });
@@ -275,7 +275,7 @@ describe("The Gothic record sheet", () => {
       d.armor.LA = { front: (d.armor.LA?.front ?? 0) + 1 };
     });
     const { lines } = draw(changed, catalog);
-    expect(lines.some((line) => /^BV: [\d,]+ \(calculated, pilot 4\/5\)$/.test(line))).toBe(true);
+    expect(lines.some((line) => /^BV2: [\d,]+ \(calculated, pilot 4\/5\)$/.test(line))).toBe(true);
   });
 
   it("prints a Handler line on a 45-ton 'Mech and none on a 35-ton one", async () => {

@@ -75,6 +75,12 @@ export function editionName(id: string): string {
   return ALL_EDITIONS.find((e) => e.id === currentEditionId(id))?.name ?? id;
 }
 
+/** What a record's Battle Value is called: "BV1" under the Master Rules, Revised, "BV2" (the TechManual system) under any other
+ * edition, including an id the tool does not know. */
+export function bvLabel(editionId: string | undefined): "BV1" | "BV2" {
+  return editionId === "master-rules-revised" ? "BV1" : "BV2";
+}
+
 /** The play rules the tool encodes and the printed page of each in each edition's play book (Total Warfare, corrected eleventh
  * printing; Core Rulebook, first printing), read against the page images. `differs` says how the books differ where it bears on
  * what the tool keeps; the values are the same in both unless a row's own `editions` override says otherwise. */

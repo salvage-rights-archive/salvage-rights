@@ -1,4 +1,4 @@
-import { cleanup, render, screen, within } from "@testing-library/react";
+import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, it } from "vitest";
 import { battleValue } from "../../rules/bv";
@@ -20,7 +20,7 @@ const bipedRecord = async (): Promise<MechRecord> => {
 const panel = async (record: MechRecord) => {
   const catalog = await loadCatalog();
   render(<CalculatorPanel record={record} catalog={catalog} />);
-  return { catalog, region: screen.getByRole("region", { name: "Battle Value and cost" }) };
+  return { catalog, region: screen.getByRole("region", { name: "BV2 (Battle Value 2) and cost" }) };
 };
 const grouped = (n: number) => n.toLocaleString("en-US", { maximumFractionDigits: 2 });
 
@@ -63,7 +63,7 @@ describe("The Battle Value and cost panel", () => {
   it("opens and closes a breakdown with a button that says whether it is open", async () => {
     const user = userEvent.setup();
     const { region } = await panel(await bipedRecord());
-    const toggle = within(region).getByRole("button", { name: "Show Battle Value breakdown" });
+    const toggle = within(region).getByRole("button", { name: "Show BV2 breakdown" });
     expect(toggle.getAttribute("aria-expanded")).toBe("false");
     await user.click(toggle);
     expect(toggle.getAttribute("aria-expanded")).toBe("true");
@@ -75,10 +75,10 @@ describe("The Battle Value and cost panel", () => {
     const odd = { id: "odd", equipmentId: "no-such-item", name: "Frobnicator", techBase: "inner-sphere" as const, location: "CT" as const, slot: null };
     const user = userEvent.setup();
     const { region } = await panel({ ...base, mounts: [...base.mounts, odd] });
-    expect(region.textContent).toContain("Incomplete: 1 item has no BV figure");
+    expect(region.textContent).toContain("Incomplete: 1 item has no BV2 figure");
     expect(within(region).getByTestId("bv-total").textContent).toMatch(/^at least /);
     expect(within(region).getByTestId("cost-total").textContent).toMatch(/^at least /);
-    await user.click(within(region).getByRole("button", { name: "Show items with no BV figure" }));
+    await user.click(within(region).getByRole("button", { name: "Show items with no BV2 figure" }));
     expect(within(region).getByText(/Frobnicator: /)).toBeTruthy();
   });
 
@@ -91,5 +91,14 @@ describe("The Battle Value and cost panel", () => {
     const ours = battleValue(record, catalog).baseBv;
     expect(region.textContent).toContain(`Mordel gives 1; we work out ${grouped(ours)}`);
     expect(region.textContent).toContain(`a difference of ${grouped(ours - 1)}`);
+  });
+
+  it("calls the figure BV2 in the summary for a record whose edition id the tool does not know", async () => {
+    const record = { ...(await bipedRecord()), editionId: "no-such-edition" };
+    const catalog = await loadCatalog();
+    render(<CalculatorPanel record={record} catalog={catalog} />);
+    const status = within(screen.getByRole("region", { name: /^BV2 \(Battle Value 2\)/ })).getByRole("status");
+    await waitFor(() => { expect(status.textContent).toMatch(/^BV2 [\d,]+/); }, { timeout: 3000 });
+    expect(status.textContent).not.toContain("Battle Value");
   });
 });

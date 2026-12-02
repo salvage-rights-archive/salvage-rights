@@ -23,7 +23,7 @@ export default function SheetText({ facts, record, marks = [], heading = "The re
     ...(facts.year === undefined ? [] : [["Year", facts.year] as [string, string]]),
     ...(facts.gothic ? ([["Frayed MechWarrior", "check box"], ...(facts.gothic.handler ? [["Handler", "check box"]] : []), ...(facts.gothic.searchlight ? [["Searchlight", "check box"]] : [])] as [string, string][]) : []),
     ["Heat sinks", facts.heatSinks.summary],
-    ["Battle Value", `${facts.battleValue} (${facts.battleValueFrom})`],
+    [facts.bvLabel, `${facts.battleValue} (${facts.battleValueFrom})`],
     ...marks,
   ];
   const slots = facts.layout.supported ? facts.layout.locations : [];

@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
 import { Link, useNavigate } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE } from "../../data/chassis";
-import { bookName, GOTHIC_EDITIONS } from "../../data/editions";
+import { bookName, bvLabel, GOTHIC_EDITIONS } from "../../data/editions";
 import { GOTHIC_BOX_SPECS, gothicBoxMechs } from "../../data/gothic-units";
 import { GOTHIC, GOTHIC_BASE, baseOf } from "../../data/rulesets";
 import { configurationChoices, setEra, setYear } from "../../rules/availability";
@@ -267,7 +267,7 @@ export default function GothicHomePage() {
                     <strong>{name}</strong> {record.tons} tons
                     <span className="bt-row__credit">
                       Rules level: {levelRow(record.rulesLevel ?? "standard", GOTHIC).label}
-                      {catalog && `. Battle Value ${battleValue(record, catalog).total.toLocaleString("en-US")}`}
+                      {catalog && `. ${bvLabel(record.editionId)} ${battleValue(record, catalog).total.toLocaleString("en-US")}`}
                     </span>
                   </span>
                   <span className="bt-row__actions">
@@ -354,7 +354,7 @@ export default function GothicHomePage() {
                 <li key={spec.model} className="bt-row">
                   <span className="bt-row__text">
                     {spec.tons} tons
-                    <span className="bt-row__credit">{`${levelRow(spec.level, GOTHIC).label}, Battle Value ${spec.printedBv.toLocaleString("en-US")} as printed`}</span>
+                    <span className="bt-row__credit">{`${levelRow(spec.level, GOTHIC).label}, ${bvLabel("gothic")} ${spec.printedBv.toLocaleString("en-US")} as printed`}</span>
                     {BOX_NOTES[spec.model] !== undefined && <span className="bt-row__credit">{BOX_NOTES[spec.model]}</span>}
                   </span>
                   <span className="bt-row__actions">
