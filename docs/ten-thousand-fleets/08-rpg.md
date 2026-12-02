@@ -99,18 +99,18 @@ ours.
 | Cadet      | 0          | Four years at the Imperial Mech Academy on Vidako; the space-based track opens only to cadets who can pull more than 5 g without passing out (ch. 6) |
 
 **Merits, in canon numbers.** A passed course is worth up to **50 merits** by grade; five courses a semester, two
-semesters a year, so a perfect year is **2,000 merits**. One genetic treatment from the infirmary costs **1,000
+semesters a year, so a perfect semester is **250 merits** and a perfect year **500**. One genetic treatment from the infirmary costs **1,000
 merits** — two perfect years buys one. Best time on the obstacle course is **10**, a guest lecture after supper is
 **20**, and upperclassmen earn merits for running the drills (ch. 9) and for **working in the infirmary** on the side (ch. 43). Small things count too: **making his bed every
 morning** through Hard Burn had earned Arc **forty-two** merits by the first day of classes, out of a total of
 **one hundred and thirty-two** — a little over a tenth of a genetic treatment, which matches the thousand-credit
 figure above (ch. 22). By the end of that week he is at **one hundred and eighty-two**, and the fifty-merit jump is
 exactly what Commandant Marlowe paid him for the street rescue (chs. 26, 29) — the ledger keeps adding up. Piloting earns its own: **running** in a simulator pod, as opposed to walking, is worth
-**ten merits** on the record (ch. 23), and a **patrol into the jungle** pays them too, which is why Arc takes
+**ten merits** on the record (ch. 23); ch. 56 pays **ten merits each** to Arc and to Kievit Red Crest for beating the Na'xir probe, DeVault's reward for two very different approaches, and a **patrol into the jungle** pays them too, which is why Arc takes
 Iyer's offer as a step toward graduation rather than a risk (ch. 35). The palace trip paid **one hundred merits** to each of them, "the equivalent of acing two academic courses", which
 put Arc just shy of **three hundred** — and the thing he wanted, the **Hyper Efficient Brain Flush** retrovirus
 against exhaustion, costs the same **one thousand** as any other genetic treatment, so the gap cannot be closed in
-the time he has (ch. 36). Room inspections go from daily to random once Hard Burn ends, so that particular drip slows.
+the time he has (ch. 36). Ch. 52 is the first full report card, and it settles the arithmetic: five courses and **250** merits possible in the semester, of which Arc takes **210** — Astronautics A- (92), 40; Imperial Naval History A (100), 50; Introductory Pilot Evaluation A- (93), 40; War and Its Theorists A (98), 45; Xenobiology 101 B+ (89), 35 — for a cumulative **657**. The narration calls that "halfway" to his first genetic retrovirus; at the thousand-merit price above it is nearer two-thirds. Cassie takes an A- in Xenobiology and As elsewhere and puts it down to heredity — she has **Enhanced NMDA receptors** — while Arc has no modifications at all. Room inspections go from daily to random once Hard Burn ends, so that particular drip slows.
 The exchange rate is the setting's; we do not yet model a merits ledger, and adding one is a feature decision
 rather than a transcription.
 
@@ -131,6 +131,8 @@ check on the model: the cadet who wins a strategy tournament and cannot yet take
 | Commander  | 170        | A squadron, and orders that outlive the day        |
 | Commodore  | 260        | A task force, and the politics that come with it   |
 | Admiral    | 380        | Fleets. The war, seen whole                        |
+
+**The enlisted side.** Ch. 57 supplies the rung below the officer ladder, in Natalie's own words: a cadet graduates as an **Ensign**, "That's O-1", while a tech student graduates as an **E-3 on a maintenance crew**. That gap is why she calls the cadet tables "officer country" and says she sticks "out like a sore thumb" eating there, and it is the clearest statement in the serial of what the tech track costs its students in rank.
 
 Experience buys improvements on the character sheet, and the price rises with the value being bought:
 

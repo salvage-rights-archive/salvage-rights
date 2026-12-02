@@ -40,10 +40,26 @@ which they expected to be quick and clean" (ch. 42).
 
 | Breed | Description | Chapter |
 | --- | --- | --- |
-| Warrior | 2.5 m, around 200 kg, overlapping near-black chitin plates, rifle with a bladed bayonet | 55 |
-| Flier | Buzzing wings, yellow laser rifle, used as a scout and a first wave | 55, 56 |
-| Heavy | Twelve metres tall, thirty tonnes, eight legs, scorpion tail and stinger, war harness with breathing gear and two laser cannon | 55 |
+| Warrior | 2.5 m, around 200 kg, overlapping near-black chitin plates, rifle with a bladed bayonet. **Four legs**, which give better balance and stability than two; Iceni clocks them at **30 km/h** carrying rifle and breathing rig over torn ground and corpses, and an unloaded sprint would be faster than a human's. Keeps fighting after losing a limb. Extremely resistant to **impact** damage — a direct CrCoNi war-club hit need not kill even a Heavy — and vulnerable to **heat** | 55, 56 |
+| Worker (tunneller) | Digs. Reinforces the passages it cares about with webbing, and can bring a tunnel up close enough to the surface that the weight of a 'Mech collapses it — the sinkhole that swallowed a fifty-five tonne Janissary, and the way Cal Madine lost his Outrider | 56 |
+| Flier | A metre and a half long and around fifty kilograms: **four legs** for locomotion, **two arms** ending in opposable claws, **two pincers**, and membranous buzzing wings. Wears a backpack of tanks and a breathing mask, and carries a rifle-analogue. "A closer equivalent to infantry than any kind of vehicle", in Arc's tag — **Na'xir Aeriel Troops** — and more than two dozen came at one scout. Faster than any other 'Mech but perhaps not the Outrider; dodges autocannon fire and cannot evade lasers; a flamethrower's area is what kills them. Yellow laser rifle, used as a scout and a first wave | 55, 56 |
+| Heavy | Twelve metres tall, thirty tonnes, eight legs, scorpion tail and stinger, war harness with breathing gear and two laser cannon. Arc tags them **Na'xir Heavy Armor**, "close enough to a grav tank"; Iceni objects that grav tanks do not have claws, fangs or tails. They scuttle slowly and let the infantry clear a path, and the **laser cannon are the real threat**: two shots took an Outrider apart — one melted through a thigh, the next traced its torso and lit off the autocannon's ammo belts. The stinger is faster than the eye and tore a Torean marine in half | 55, 56 |
 | Hive | A landed ship with a spinal cannon, incubation chambers and workers | 139 |
+
+Ch. 54 is the training model rather than a sighting: the two silhouettes shown to cadets both have **eight legs**
+and compound eyes, and the smaller of them has wings "like those of a bee, or a fly". The new academy scenarios
+are built "with every piece of data fleet can send back from the front lines at Ha'veth, at Bian, and at Tau Ceti",
+which is the fleet's own short list of fronts as of mid-January 2848.
+
+**What the first contact establishes** (ch. 55, in the simulation of Wai's probe). The fliers' oxygen tanks are the
+weak point: three burst under a flamethrower and threw the wearers to the ground, and four more caught fire and
+climbed straight into the Sakers. The chitin does better against flechettes than against heavier autocannon rounds.
+Something in or near a hive **actively raises the local oxygen level**, which is the first evidence of deliberate
+terraforming and, in Arc's reading, infrastructure the swarm must defend — worth a target in any campaign. The
+response to a lost patrol is competent and immediate: hundreds of warriors on foot, more fliers overhead, and six
+**Heavies** in one wave.
+
+**What the class learned** (ch. 56). Autocannon fire is largely wasted on them; railguns penetrate; **flamethrowers are the workhorse**, because a 'Mech can take a little fire and a warrior cannot. The hive is a mound of grey and tan striated whorls that has swallowed most of a LeShaii city: more than **twelve acres**, roughly a large sports stadium in footprint, and **nearly sixty storeys** high. Vines on its exterior pull in carbon dioxide and pump out oxygen — a **six percent** rise in local concentration across the simulation — which is the terraforming Arc had already spotted from orbit-side data.
 
 The swarm's chitin is described as top-of-the-line armour, its infantry as more manoeuvrable than imperial marines
 with senses as good as the best infantry sensors, and its forelegs as able to tear a man in half (ch. 93). That is
@@ -91,7 +107,14 @@ What the story establishes:
 
 - **Remote-piloted mechs and control ships.** The F-1 Myrmidon, sixty tonnes, broke the Imperium's line at Wolf 1069
   with a pilot sitting in a mobile base behind the front (workbook; ch. 23, 31, 62). Admiral Nakagami turned the war
-  by destroying the control ships and their pilots, not the mechs (ch. 23, 36).
+  by destroying the control ships and their pilots, not the mechs (ch. 23, 36). Ch. 53 dates the lesson from the
+  other side: sixty-five years on, the fleet still measures itself against "another tragedy such as the Imperium
+  experienced at Wolf 1069" (ch. 53, Rear Admiral Townshend on the planetary net).
+- **The first losses of the Na'xir war.** Ch. 53 reports the *Vitellius* engaged with a Na'xir fleet "on the
+  outskirts of the Tau Ceti system, in the star's extensive debris disk", and the loss of the **Livian-class
+  destroyer** *Orestilla* with a crew complement of **362** — potentially "the single greatest loss of imperial life
+  during a combat engagement since the Singularity War". The war's cost is therefore counted in hulls and crews
+  before it is counted in worlds, which is what makes the press question about Wai's "entire fleet" land.
 - **Fourth-generation hardware.** The DF-4 Erinyes is the first fourth-generation mech mass-produced in either
   polity: Bladestorm MIRV warheads at 150 kt, an LB heavy ion rifle, RSiNC ablative armour (workbook; ch. 42, 59,
   136). Autenrieth-Fujita also builds the YF-4 Megaera prototype (ch. 19).

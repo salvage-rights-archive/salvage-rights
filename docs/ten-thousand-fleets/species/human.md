@@ -52,10 +52,10 @@ Modifications named in the story:
 | --- | --- |
 | Enhanced Reflexes | Rewires the withdrawal reflex and associated brain circuits; statistically linked to surviving combat, and near-universal among ace pilots (ch. 27) |
 | Enhanced Coordination, Health, Intelligence | The standard "good pilot" package (ch. 7) |
-| Enhanced NMDA Receptors | Memory and learning (ch. 7) |
+| Enhanced NMDA Receptors | Memory and learning; Cassie has them, and ch. 52 has her take an A- in Xenobiology and As elsewhere against Arc's unmodified B+ (chs. 7, 52) |
 | Hyper-efficient brain flush | Cuts the grogginess of waking; Alu'kans are said not to need it (ch. 7, 76) |
 | Toxin-neutralising protein | Resistance to poison (ch. 7) |
-| High-g cardiovascular overhaul | A full circulatory rebuild — the strongest heart that can be grown, thin muscle layers around the major vessels of the arms and legs, and work on the vessels around the eyes and brain, because a small rupture there means blindness or a stroke. It is the treatment that makes a Kestrel pilot, and Seung warns it **locks the cadet into one option**, so she withholds her blessing until they have cockpit time (ch. 29) |
+| High-g cardiovascular overhaul | A full circulatory rebuild — the strongest heart that can be grown, thin muscle layers around the major vessels of the arms and legs, and work on the vessels around the eyes and brain, because a small rupture there means blindness or a stroke. It is the treatment that makes a Kestrel pilot, and Seung warns it **locks the cadet into one option**, so she withholds her blessing until they have cockpit time (ch. 29). Ch. 51 adds the rest of what a g-force pilot pays for — modifications for **lung efficiency** and against **cancerous growths**, which is why Iceni objects to cigar smoke — and the other side of the ledger: a land-combat specialist like Estrada "never needed to undergo the training meant to help her pilot under crushing g forces" (ch. 51) |
 | Regenerative retroviral adaptation | Faster healing, useful for life; Seung's own recommendation for a cadet who may not stay in fleet (ch. 29) |
 | Enhanced adrenal gland | Recommended for a pilot who is already at peak cognition (ch. 27) |
 | Cosmetic and identity work | Hair, build, and other visible traits are purchasable; an Alu'kan woman splices in human hair genes (ch. 89) |
@@ -130,6 +130,14 @@ which has a temple in Avataran Shahar on Zurah V that he attended with friends a
 bodhisattvas "whatever world they were born on" — an Alu'kan singer, **Mea**, is one — and its protector figure
 **Sitātapatrā**, the White Parasol, is sold as small statues for mounting in a cockpit. Real sandalwood comes only from
 Terra and is famously fussy elsewhere, so most temples burn artificial scent (ch. 46).
+
+Ch. 47 puts the holiday itself on the record, and does it as comedy rather than doctrine. Lyra, working from her
+archives, calls Christmas "a fusion of traditions developed across centuries throughout a variety of pre-colonization
+Terran nation-states, half of them apparently more secular than religious", and lists what her media holdings contain:
+an "abominable snowman", and an apparently radioactive cervid purported to fly through the air. Cassie's answer is the
+setting's own verdict — "Welcome to the mess that is religion in the imperium. Try not to think about it too hard."
+Worth keeping because it fixes the tone: the Imperium's Christianity is a syncretic, half-secular inheritance that
+nobody in it can fully explain, rather than a doctrinal system.
 
 Arc himself has no faith, and his reasons are worth keeping as the setting's sceptical position: shared DNA across
 sentient species and ruins on dead worlds are suggestive of the **Progenitors**, but "that doesn't make them gods", and

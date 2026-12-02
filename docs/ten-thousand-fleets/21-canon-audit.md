@@ -786,3 +786,568 @@ that finally establishes what religion looks like in this setting and what Rain'
 
 **Not added.** The mole-rat souvenir, the chowder, the swim, the clerks' stares. The author's note is commentary on
 religion and on Alu'kan custom.
+
+## 23. Chapter 47 (Twilight), checked
+
+**What the chapter is.** The other half of ch. 46's Saturday — the girls' evening while Arc and Pika shop — and the
+quietest chapter in the book: six people on a roof mending what the last twenty chapters broke. No machines, no
+politics. It still yields the three things a setting needs most: **the city's plan**, **the academy's roof**, and the
+**rules of LeShaii telepathy**. That last one is the largest addition, because it turns a species trait into training
+with a syllabus, and gives the Imperium a reason to want it.
+
+**Added.**
+
+- **The city's plan** (`11-` §3). San Teodoro is laid over three high points, two west of the river and one east, joined
+  by two bridges that cross both the river and The Pylons. From the academy's roof the districts sort themselves:
+  **Government Hill** across the river, **Downtown** just north of it between the rise and the coast (its lit signs
+  naming Meridian Power, Great Bay Shipping, Broadleaf Arms and the First Bank), **Uptown** on the third hill, and
+  **Coastside** below it on the water, with the spaceport island and the **Pinnacle Space Elevator** across a short
+  stretch of bay. Until now the docs had the districts as a list without a shape; a chase, a surveillance scene or a
+  map can use a shape.
+- **Tycho Hall's roof** (`12-` §6). Three storeys, a short stair, a door with a red/green lock, ducts and air-conditioning
+  units, and a clear west side. The useful part is the *permission*: Rain has standing access because she asked the
+  Residential Advisor for somewhere to be alone and Karisa cleared it with Doctor Seung. That is a better answer than a
+  cracked lock — the academy has a procedure for a cadet in distress, and the medical officer is in it.
+- **The course** (`12-` §6). Three and a half years remain in the first November, and the class is the class of 2851.
+- **Christmas at home** (`11-` §4). Cassie's presents go to **Terra** by cargo ship; she is managing her mother's temper
+  by volume, and shielding **Admiral Nakagami** from the fallout.
+- **The holiday itself** (`species/human.md` §7). Lyra's "fusion of traditions" line and the radioactive flying cervid in
+  her media archive, with Cassie's verdict that religion in the Imperium is a mess nobody should examine too hard.
+- **Sleep** (`species/leshii.md` §3). The best telepathy rule the story has given us. A sleeping mind broadcasts what a
+  waking one suppresses, "even less" control applies asleep, and the sensation is a tablet at full volume — or, with
+  three roommates, "a confused mess". This is what makes the `psycher` trait a liability rather than a bonus, and it
+  gives a referee a reason to make a LeShaii NPC leave a crowded room.
+- **The lessons** (`species/leshii.md` §3). C'rise offered over a month ago and was refused; the room reverses it, and
+  the argument that does it is Jessica's — the Imperium will need telepathic shielding for anyone handling classified
+  material. Training starts awake, with **emptying the mind**, and the dreams come after.
+- **Cast** (`22-cast.md`): C'rise's full name and her promotion from the room's problem to its teacher; Vee's confession
+  and the promise to stop cutting classes; Rain's intervention and her reason for it; Ramírez's inclusion as "part of the
+  team"; Karisa's arrangement.
+
+**A duplicate found and fixed.** `22-cast.md` had **Doctor Nara Seung** twice: correctly in §1, the academy faculty and
+staff, and again in §2 among the cadets and classmates — a second row for the same woman, carrying the ch. 45 material
+about her office, the centrifuge gate and her terms for the duel on Chel. The two have been merged into the §1 row and
+the stray deleted. Worth flagging because the file is a reading aid that a person consults rather than reads, so a
+duplicate row is invisible until someone counts.
+
+**Judgement calls.**
+
+1. **The course length.** Rain's "three and a half more years here", said in November of the first year by a cadet of the
+   class of 2851, implies a four-year course. The chapter does not state a length, so `12-` §6 gives the figure and the
+   arithmetic behind it rather than the bare claim.
+2. **Who the six are.** Rain calls Ramírez "part of the team now" and excludes the upperclassmen by name. That reads as
+   the first-year squad forming, but she is talking about a social group and not a unit, so the cast row keeps her words
+   and does not call them a squad.
+3. **Nakagami.** The chapter assumes he is exposed to the Empress's displeasure and never says why. It would be easy to
+   write him in as the academy's commandant or as the officer who kept the children at Vidako; both would be invention.
+   Recorded as an open question instead.
+
+**Open.**
+
+1. Which of the city's three high points Academy Hill is. The chapter lists the three and puts the campus above the city
+   without joining the two.
+2. Whether the academy course is officially four years, and whether the three and a half years are counted from
+   commissioning or from the end of the first term.
+3. What Nakagami's connection to the imperial children's Christmas is.
+4. Whether the roof arrangement is a standing medical accommodation that other cadets can request, and what happens to it
+   when Rain leaves Tycho Hall.
+5. Whether the Imperium does institute shielding training, and whether it becomes a qualification the way g-tolerance is.
+
+**Not added.** The wrapping paper and the communal scissors, the pork loin, the jokes about whose dreams are loudest,
+and the two sunsets are colour. The author's note is commentary: twenty chapters ahead on Patreon, and a LitRPG
+convention in Denver.
+
+## 24. Chapter 48 (End of Semester), checked
+
+**What the chapter is.** The term closing: a training montage with real numbers in it, an intelligence problem solved off
+the academy's own flight recorders, a simulation that goes badly in a useful way, and Cal Madine alone in a dark room. It
+is the most mechanically load-bearing chapter since ch. 45, and the first to give the duel a *quantified* opponent.
+
+**Added.**
+
+- **Low-gravity ground fighting** (`04-terrain-and-maps.md` §2). Chel at just under a sixth of a g turns a run into a
+  ten-metre hop, a fall into a slow descent everyone can shoot at, and it lengthens missile range while leaving
+  direct-fire range alone — which is why the match opens at thirty-six kilometres. The tile set does not change; a
+  gravity figure on the scenario does.
+- **The anti-missile shoulder fit** (`07-equipment.md`). Two Broadleaf Arms turrets, half a tonne and six hundred rounds
+  each, on the light-laser hardpoints via a ball-and-socket mount for near-360° coverage. A useful reminder that the
+  sheet already priced this exactly — `02-unit-construction.md` has 0.5 t and 600 rounds — so the chapter confirms the
+  numbers rather than moving them.
+- **Chaff, flares, thrusters, internal gyros** (`07-`). The Kestrel package a Tyro lacks, and the reason Arc's machine
+  cannot recover once it is airborne. Folded to a decoy modifier; the story gives no range, duration or price.
+- **The centrifuge** (`07-`, `12-` §6). Seven-metre arm on the athletic building's second floor, corpsman-fitted, and
+  **thirty million credits** of machinery the academy will not replace with grav-plates because grav-tech is still new
+  and a refit would cost millions more. That is a setting fact as much as an equipment one: the Imperium has grav
+  fields and still runs centrifuge training on a spinning arm.
+- **Cockpit recordings** (`07-`). Everything an academy machine does is recorded, hundreds of hours over two years, and
+  the Imperial Guard has backdoor access to the academy's systems. For a game this is the intelligence layer — a
+  referee now has a canonical way for a player to study an opponent, with a cost (someone has to have the access).
+- **AIs in the planning room** (`19-` §4). They hook into the holo-projector's speakers, cross-check each other and hand
+  the table a figure. Not tools being queried: participants.
+- **Analysing an opponent** (`12-` §6). Jessica's filter is the reusable method, and the finding is a rules datum —
+  **Radecki's missile hit rate is eight percent lower than his direct-fire rate** because he leans on his targeting
+  computer and never nudges the machine himself.
+- **The academic calendar** (`12-` §6). The term ends in December; the last week is essays and exams; classes resume
+  **13 January**; DeVault wants twenty pages printed on paper.
+- **Chel's surface** (`11-` §3): rock, canyons and embankments left by the mass-lift, black star-strewn sky, one sun.
+- **Cast** (`22-cast.md`): Cal Madine and his father in the chapter's one quiet scene, Ọlatẹru flying the sim herself,
+  Bhaskar's diagnosis, Ramírez's mounting sketch, and a new row for **Corpsman Miller**.
+
+**A rank split in the source, recorded.** The chapter calls Cal's father **Vice Admiral**; its own dramatis personae
+calls him a **Rear Admiral**; ch. 8 already had him as a vice admiral commanding the Second Fleet. The docs keep the
+chapter and the fleet list, and the cast row says outright that the source disagrees with itself. This is the same
+treatment as the *Honor*/*Honorius* and Nicé/Nicté splits — the variant is named, not smoothed away.
+
+**Judgement calls.**
+
+1. **"Railguns" plural.** Ọlatẹru says the Culverin's normal armament is "railguns"; our unit table has a single railgun
+   rifle. Recorded as loose speech rather than changed, because the table's figure comes from the workbook and neither
+   reading can be falsified from the text.
+2. **Eight percent.** Iceni's figure is a straight comparison "accounting for all other factors", which is more precision
+   than a tabletop needs. It is recorded as canon and left unstatted; turning it into a −1 on missile attacks is our
+   call and is not written into the rules.
+3. **The Anti-missile turret row.** `07-` already had one, describing a Tagma's field conversion. The ch. 48 fit is a
+   different mount on a different machine, so it gets its own row rather than being folded into that one.
+
+**Open.**
+
+1. Whether the two shoulder turrets are ever actually fitted to unit seventeen, and what they cost in armour or heat.
+2. Whether the academy's grav-plate grant ever lands — which decides whether the centrifuge room is still spinning in a
+   later year.
+3. How to model Radecki's manual-aim weakness at the table: a Gunnery penalty on missiles, a trait, or a scenario note.
+4. Whether chaff and flares exist outside the Kestrel family at all.
+5. What "this deployment" is in Madine's call — the Second Fleet's move, or a separate operation the news has not
+   reported yet.
+
+**Not added.** Miller's tour of the price tag, the raspberry at DeVault, the suitcase with the busted wheels, and Arc's
+private worry that three weeks with nothing to do will bore her are colour. The author's note is commentary: the posting
+schedule, and Farragut Madine's rank among the series' bad fathers.
+
+## 25. Chapter 49 (Scandal), checked
+
+December 20, 2847 — the same day as ch. 48, and the second half of it. The academy empties, the car drives into San
+Teodoro, the princess walks a press gauntlet to the Montalbans' plane, and the flight to New Toledo is where the duel
+stops being a campus matter. Almost everything the chapter establishes is political rather than mechanical; nothing in
+it changes a stat.
+
+**What it establishes.**
+
+- **Press and scandal** (`11-` §4, new row). Cassie's account of the mechanism, and the most reusable political
+  machinery in the book: the planetary net is the only imperium most people have, the first version told sets the tone,
+  a romantic rivalry is the cheapest frame available ("fling enough shit at the wall"), and the product is a lever on a
+  senator's votes rather than a verdict on anyone's honour. For a table this is the reputation layer the setting
+  actually has — it arrives with the medium, the audience and the price named, rather than as an abstract score.
+- **The senate's abolitionist bloc** (`11-` §1, Senate row). The scandal's second audience: politicians who want the
+  throne gone and everything in the senate's hands, and who read any imperial embarrassment as proof that the family is
+  "a drain on resources. Antiquated". The constitutional argument now has two named sides.
+- **The spaceport cordon** (`11-` §3, San Teodoro). Five metres of separation, city police reinforcing spaceport
+  security, drones overhead, and a portable staircase as the only route from car to aircraft.
+- **The Guard's method** (`12-` §4). The cover arrangement from the principal's side: a cadet who matches her
+  qualifications on campus, a bodyguard off it, and the sweep, the driving and the liaison as the visible part.
+- **Ground cars and private aircraft** (`07-` §3, new subsection). An armoured grav-car whose computers do the driving
+  and whose manual override is the remaining hole, and a ducal plane boarded from a staircase in the open.
+- **The Sandhursts' means** (`11-` §4, cast). The fare home is beyond the family, which is why the break is spent with
+  the Montalbans; and the press has reached Zurah before the news has.
+- **Cast** (`22-cast.md`): a new row for **Senator Tarquin Radecki**, who had existed only inside his son's, plus ch. 49
+  detail for Catalina, Camden, Audrey, Nicté, Jessica, Fletcher and the Rain–Pika thread.
+
+**Matched already, and left alone.** December 20 (ch. 48); Chel as "the artificial moon" in the press (chs. 41, 43);
+duels as public, legal business (ch. 41); Jessica's cover and the "Cadet Morrow" exposure (chs. 21, 35); her mandate
+(ch. 44); the Montalbans as hosts (ch. 34); Catalina's patronage of Rain (ch. 7); the Saker as transport (ch. 32);
+Nicé/Nicté (chs. 33, 140).
+
+**Judgement calls.**
+
+1. **A subsection, not new rows.** `07-` §3 is titled ships and hulls and a grav-car is neither, so the two vehicles
+   went into a `Ground cars and private aircraft` subsection under it. A table running an escort needs the car, and
+   the file that already holds the Saker is where it will look for one.
+2. **The manual override.** The chapter's logic is that the car is armoured and computer-driven and that the human
+   override is the hole left in it, which is why the driver must be cleared rather than hired. Recorded as a
+   vulnerability note, not as an armour value: the text gives none.
+3. **"Something like a mother-figure".** Cassie's hedge is kept as she said it. Nothing in this chapter says what
+   Catalina wants from Rain.
+4. **A name the docs had wrong.** `10-commentary.md` listed "Tarquin Radecki" as the senator's *son*. The capture
+   settles it the other way: the cast list attached to the duel broadcast reads "Tarquin Radecki - Senior Senator of
+   Proxima Centauri and father of Fletcher Radecki", and the impeachment proceedings are against the senator. The
+   commentary row now reads Fletcher, which is what every other document already had.
+5. **The kiss.** Recorded as the counter-move Cassie chooses, in the log and the press row, and not adjudicated as a
+   relationship beat.
+
+**Open.**
+
+1. Whether the interview costs the Radeckis anything, or is as free as Cassie says it is.
+2. Whether Rain takes up the Stellar Abyss invitation; this chapter does not say.
+3. What Catalina's interest in Rain actually is.
+4. When the news reaches Zurah — Arc's "must have got as far as Zurah by now" is a guess about his own parents.
+5. Whether Jessica's misgiving about the kiss is vindicated later in the sweep.
+
+**Not added.** The chauffeur and the suitcases, the bucket-of-ice-water look, the cat marking its territory, the
+plane's cushions and the reporter's holo-drama line are colour. The author's note is commentary: the Patreon lead, the
+convention schedule, and Jessica wanting a team for Cassie's second year.
+
+## 26. Chapter 50 (Maneuvers), checked
+
+December 20, 2847, New Toledo — the second half of the day ch. 49 began. The duke's plane, a police-blocked convoy, the Palacio de las Orquídeas, and a Cassie chapter: a bug hunt, her parents' briefing, and a twelve-year-old reciting the constitution. This is the most useful political chapter in the sweep so far, and it changes no stat.
+
+**What it establishes.**
+
+- **Rights and Obligations** (`11-` §4, new row). For the first time the constitution is enumerated: the emperor has **ten Rights and three Obligations**, a duke **six and two**, and a Princess Imperial **four beyond Election and Espousal** — Recommendation, Service, Support, Impeachment. Because Cassie completes and corrects the child's recital, this reads as canon rather than as a child's summary. The chapter also names what is not on the list — there is no right to call off a duel — and gives the system's real currency a name: **soft power**. For a table this is a constitutional frame for imperial play, and the first statement of a princess's domestic powers.
+- **The vetting of a partner** (`11-` §4, new row). Imperial intelligence runs a background check on anyone entering a relationship with a royal, "much more… extensive" than the academy's own preliminary investigation, and the file goes to the emperor and empress. Reusable as written: the Guard already holds the dossier.
+- **The empress** (`11-` §4, cast). Cordelia Anne Sabran-Solaris is **Yves Arsène Sabran's** daughter, Duke of Teegarden's Star; extensively gene-modified so she looks hardly older than her daughter; and — the useful line — not bound by the laws limiting an emperor's lifespan, since she can never reign in her own right. That is the first statement in the sweep that an imperial lifespan is legally capped.
+- **Espousal's scope and second name** (`11-` §4). "The Obligation of Espousal only covers marriages. Not boyfriends." The name appears as a Right in ch. 34 and as an Obligation here; the split is recorded, not smoothed.
+- **The four-group push** (`12-` §2, §5). Ha'veth, Madine following, *Carinus* to Bian, *Vitellius* to Tau Ceti, contact at Shaii'veth, and the *Numerian* to the Singularity border. Lyra's **twenty-seven thousand** is the first order-of-magnitude figure for a fleet commitment in the source.
+- **Practising in a Tagma** (`12-` §6). Two F-2s, lent to Arc for a month.
+- **The tonnage limit in prose** (`07-` §2). Ajewọle's "practical limit to how many guns you can bolt onto something" says in words what the weight table says in tonnes, which is exactly the corroboration the anti-missile row needed.
+- **Two AI rows** (`19-` §4): Lyra's fleet arithmetic, and the private lace channel between Cassie and Jessica.
+- **A personal invitation** (`11-` §3). Formal event versus private visit, and the security difference between them — parade and streets closed for one, a convoy on a police-blocked route for the other.
+- **Cast** (`22-cast.md`): Itzia, Esteban, Marcus, Santiago, Cordelia and Jessica, plus new rows for **Cree Void Skimmer** and **Masarik**.
+
+**Matched already, and left alone.** New Toledo and the palace (chs. 32–34, 49); the duke's Tagmas (chs. 32, 33); the *Numerian* and Orion (ch. 21); Wai's Fifth Fleet and the Second Fleet (ch. 42); Espousal (chs. 28, 34, 38); Altair at fifty-four (ch. 34); telomere work (ch. 64); F-2 Tagma as last-generation ducal chassis (ch. 32).
+
+**Judgement calls.**
+
+1. **A child's recital as canon.** The enumeration comes from Itzia, who is twelve and admits gaps. It is recorded as canon because Cassie supplies the parts she leaves out and the two of them agree on the counts; the row says who is speaking.
+2. **Carinus and Vitellius.** Both are named as the hulls two rear admirals are bringing, and neither is called a carrier. The ship rows say "the hull" and leave the type open rather than promoting them to carriers to tidy the briefing.
+3. **Madine's rank.** Third data point, second contradiction: ch. 48 prose says Vice, its cast list and ch. 50's briefing say Rear. The docs keep Vice from ch. 8 and the order of battle, and now record the split in three places instead of resolving it.
+4. **The schematic.** Cassie opens a schematic and the chapter ends. Nothing is written about it, because nothing is known.
+5. **The bug.** Jessica's theory is a bribed cleaner, not the duke, and the count is one device. Both are kept as her guess.
+
+**Open.**
+
+1. What the schematic is — almost certainly the duel refit, but the text does not say.
+2. Whether the bug matters later, and whose it was.
+3. Whether the four groups are the deployment Madine was warned not to be distracted by, or a larger mobilisation.
+4. What an emperor's statutory lifespan limit actually is; ch. 50 establishes that one exists and gives no number.
+5. Whether the F-2 loan matters mechanically — a Tagma is not a Janissary, so what Arc learns in one may not transfer.
+
+**Not added.** The cigar smoke, Itzia's nose wrinkle and her knowledge of the palace paintings, and the author's note are colour and commentary.
+
+## 27. Chapter 51 (Dancing on Fire), checked
+
+December 23, 2847. A training chapter, and the first in the sweep that is mostly about how a machine feels in the hands.
+
+**What it establishes.**
+
+- **Tagma C riot loadout** (`07-` §2). Baton rounds, CS gas, no war club, one blade, PADS: the first police 'Mech the story shows, and a complete variant rather than a refit.
+- **PADS** (`07-` §2). Seven laser-guided rockets in a shoulder launcher, anti-drone. A weapon class the catalogue did not have.
+- **Thruster doctrine** (`07-` §2). Four named uses — charge, jump to higher ground, controlled fall, evasion — AI-fired at first, with measured performance: 50, 60 and 70 km/h out of a 27.9 km/h sprint. That is the most precise movement data in the sweep, and it corroborates the thrust-point abstraction rather than replacing it.
+- **Old-chassis wear** (`12-`, last-generation section). No factory parts for ten or twelve years, a hesitating right leg, a sprint that falls short. The `legacy-chassis` module now has a cost as well as a feature list.
+- **Basiliscus and Licinius** (`12-` §5) and the **Church of the Progenitors** (`11-` §1): a ship, a wreck, and a religious body that funds xeno-archeology, all new to the material.
+- **The guard's base** (`11-` §3): east side of New Toledo, hangar, walled firing range.
+- **G-force modifications** (`species/human.md` §3): lung efficiency and cancer prevention, plus the fact that a land-combat specialist skips the whole programme.
+- **AI in old hardware** (`19-` §4): legacy protocols and unprompted readouts.
+- **Cast** (`22-cast.md`): Estrada and Lysholm get rows of their own; Esteban, Marcus and Santiago each gain the chapter's deal-making.
+
+**Matched already.** The F-2 Tagma as last-generation chassis (ch. 32, `12-`); the two lieutenants already named as the squad's pilots (chs. 32, 34); thrusters as fitted equipment (`07-`); the high-g cardiovascular overhaul and its lock-in (ch. 29); the palace and the guard (chs. 32–35, 50).
+
+**Judgement calls.**
+
+1. **Mass.** The narration says "sixty-odd tons"; the workbook sheet says 55 t, and "twenty tons heavier than a Tyro" implies about 40 t for a Tyro. The workbook keeps the crunch, per the standing rule, and both the `07-` row and the log record that the prose disagrees.
+2. **PADS gets a row, not a stat.** It is described by name, count and guidance type with no range, mass or damage. Statting it would be invention; recording it means a later chapter can fill the numbers in.
+3. **The riot loadout stays one row.** It is one machine's shape, not four separate items, and splitting it would lose that.
+4. **The Church of the Progenitors is a body, not a power.** It sits in §1 with an explicit note that the sweep knows nothing of its doctrine, size or standing, rather than being promoted beside the Imperium and the Singularity.
+5. **HD 189733 b is real astronomy.** It is the setting borrowing a catalogue star, and it is recorded as the story's use of it. Neither `17-atlas.md` nor the app's star data carries HD 189733, so nothing is added there; whether it should be is left open rather than invented.
+
+**Open.**
+
+1. What happened at HD 189733 b — the derelict, the Church's interest and the classification are all deliberately withheld.
+2. Whether Lysholm is used again, and what comp time is worth in a ducal guard.
+3. Whether Tagma hours transfer to a Janissary or a Kestrel at all.
+4. Whether HD 189733 belongs in the atlas and the star data.
+5. Whether the PADS launcher is standard on the C variant or a fit for the range.
+
+**Not added.** Iceni's disgust at tobacco smoke, the smell of an old cockpit, and the author's note are colour and commentary.
+
+## 28. Chapter 52 (Gifts), checked
+
+December 23, 2847, New Toledo — the report card, the duke's grievance, Christmas Eve at the palace, and two presents. A quiet chapter that happens to carry three hard numbers and one arithmetic error in our own docs.
+
+**What it establishes.**
+
+- **The semester report card** (`08-`). Five courses and **250** merits possible in the term; Arc takes **210**, course by course, for a **cumulative 657**, and Cassie takes an A- in Xenobiology against As elsewhere. The first time the sweep can check the merit economy against a full term rather than a running total.
+- **The merit arithmetic, corrected** (`08-`). The doc said a perfect year was 2,000 merits. Five courses at up to fifty, two semesters, is 500, and the chapter's own 250 a semester settles it; the figure is fixed, which also restores the doc's adjacent claim that two perfect years buy one thousand-merit treatment.
+- **The garrison and the emergency power** (`12-` §4, `11-` §4). Vidako's duke normally keeps one squad of four; the emperor stations twelve times that number at no cost — a company, with techs, pilots, munitions, transports and the *Honorius* in orbit. In a Singularity attack, a pirate raid or the Swarm, he invokes **in loco imperatoris** and takes the entire academy under his command. The first time the sweep has the power's triggers and the size of the standing force.
+- **Vidako's economy** (`11-` §2, `13-`). Very little cleared land; meat from an off-world tourist hunting industry that keeps what it kills and sells the spare at a premium; no room for lamb; a native leatherback steak better than vat-grown beef. The space elevator is "the single most significant economic driver on the planet", built free of charge, and its distance from New Toledo is the duchy's standing grievance.
+- **Christmas at New Toledo** (`11-` §2, §3, §4). **La Nochebuena**, fish and shellfish for Christmas Eve, a midnight service at a cathedral in the centre of the city, and the family's public appearance on the **south balcony** — half an hour of a crowd with hand-drawn signs and children on shoulders, under Jessica's half-dozen drones working with the duke's guard and the city police.
+- **The exhibition** (`11-` §4). Cassie's counter-offer: a travelling exhibition from Terran museums — El Greco, Picasso, Dalí and **Benéitez's portrait of the first emperor** — given as a friend's gift rather than traded for a vote.
+- **Nakagami's memoir** (`22-cast.md`). The admiral as **"Uncle Jack"**, close enough to the imperial children to inscribe a book to a cadet he has never met, with notes in the margins.
+- **Iceni's claim to be someone** (`19-` §5). The AI breaks the news of the grades unprompted and answers "I have to tell someone" with "Am I not someone?"
+- **Cassie's modification** (`species/human.md`). Enhanced NMDA receptors, offered by her as the explanation for a near-perfect term.
+
+**Matched already, and left alone.** The palace, the duchess's Christmas invitation and the guard (chs. 32–35, 49–51); Nakagami (chs. 7, 36, 47); Taara Buddhism, Sitātapatrā and the shop in The Valley (ch. 46); the leatherback (chs. 7, 104); the merits economy (chs. 9, 22, 29, 36); the *Honorius* (chs. 37, 43, 44); *in loco imperatoris* (ch. 13); Zurah V's mulberry-and-rice agriculture (chs. 1, 11).
+
+**Judgement calls.**
+
+1. **A doc error, not a canon variant.** 2,000 merits a year was our own arithmetic; the chapter contradicts it, so it is corrected in place rather than recorded as a split. Every other disagreement in this sweep is a source disagreement and is left standing.
+2. **"Halfway".** 657 of 1,000 is not half, so the word is kept as the narrator's and the price stays at the thousand the doc already had. Inventing a 1,314-merit price to make the sentence true would be the wrong trade.
+3. **The company.** "An entire company of front line mechs" and "twelve times that number" of a squad of four appear in one speech. Forty-eight is the only reading that satisfies both, and the ch. 103 chart makes it three platoons; a company's establishment is never stated, so the doc gives the figures and says they are arithmetic.
+4. **Fifteen years.** Ch. 33's ten years against ch. 52's "nearly fifteen" is a source split like any other; both cast rows carry both readings.
+5. **The *Honorius*.** Ch. 52 puts her in orbit over Vidako in December; chs. 43–44 have her taking a run around the system in the second semester with the zero-g pilots aboard. Both can be true of a hull that is stationed in the system, so nothing is resolved and the ship row notes the Christmas mention.
+6. **"Benéitez".** A surname as printed, no first name, known here only for a portrait of the first emperor. Recorded as the chapter gives it rather than guessed at.
+7. **The exhibition is not a new power.** It sits in the house rows as an example of soft power spent, not as its own polity-table entry.
+
+**Open.**
+
+1. Whether Arc ever buys the retrovirus, and which modification he chooses.
+2. Whether the exhibition happens, what travels, and who pays for it.
+3. Whether the *Honorius* in orbit is a standing station or a visit.
+4. What became of the duke's request for a second elevator.
+5. Whether the crowd's enthusiasm for Cassie is an asset or, as her mother's ch. 50 warning implies, a cost.
+6. Whether Arc's unmodified status changes on the page before the duel.
+
+**Not added.** The four centimetres of regrown hair and the need for a trim, the chef's rub, Cassie's face in his shoulder, the security of the corridor, and the author's note are colour and commentary. The fade to black is the author's own editorial line.
+
+## 29. Chapter 53 (The New Year), checked
+
+December 25, 2847 into 2848, New Toledo and then the road back to San Teodoro. A domestic chapter that turns out to carry the fleet's only total, the war's first confirmed loss, and the first working use of a constitutional right the sweep had only listed.
+
+**What it establishes.**
+
+- **The academy against the fleet** (`12-` §1, `11-` §2). Townshend: "almost a hundred and fifty mechs at any given time… one fifth the mech forces spread throughout the entire fleet". Two numbers that multiply to roughly **750 fleet 'Mechs** — the first order-of-magnitude figure for the Imperial Fleet's 'Mech strength anywhere in the sweep, and an inference from his arithmetic rather than a stated establishment.
+- **The first losses of the Na'xir war** (`12-` §5, `06-`). The *Vitellius* engaged "on the outskirts of the Tau Ceti system, in the star's extensive debris disk" and substantially damaged; the **Livian-class destroyer** *Orestilla* lost with a complement of **362**, potentially the worst single loss of imperial life in a combat engagement since the Singularity War. The war now has hulls, a class name and a casualty baseline.
+- **The Right of Recommendation in use** (`11-` §4). Santiago Montalban asks Cassie for hers after his father refuses; she defers the decision to the family and promises to spend the right so the duke need not break commitments already made. Ch. 50 enumerated the right; ch. 53 shows what it is for.
+- **The imperial family's public duty** (`11-` §4). Cassie's own statement — "to calm the public, to comfort people when they are frightened" — plus a full press exchange: the war, Wai's actual command (a carrier battle group), the senate-fissure line, and Arc answering the "irresponsible" question himself.
+- **Townshend on the page** (`22-cast.md`). Superintendent of the academy, not its commandant; budgets, regulations, supplies and politics; sixty-five years of preparation since Wolf 1069; "stay calm, and go about your business".
+- **Biosynth Corporation and the engineered lynx** (`09-`, `13-`). A megacorp selling revivified animals as luxury companions, with heightened bonding and redirected aggression; Carámbano at sixteen kilograms.
+- **Cadet selection** (`12-` §6). A duke recommends cadets and selects them three years ahead; Esteban's sponsorship of Estrada is the same machinery.
+- **AIs alone together** (`19-`). Lyra has "only had Iceni to talk to all night", and Cassie declines to ask what they discussed.
+
+**Matched already, and left alone.** The Montalbans and the palace (chs. 32–35, 49–52); Jessica's mandate (chs. 28, 44, 49–50); Wai's carrier group and the rumours about it (chs. 42, 50); Wolf 1069 as the Singularity's benchmark (chs. 23, 36); the cathedral and the south balcony (ch. 52); the Na'xir war's opening (chs. 42, 54).
+
+**Judgement calls.**
+
+1. **750 is arithmetic, not canon.** Townshend says "one fifth"; he does not say 750. The doc gives his two figures and marks the total as inferred, because a fleet order of battle built on an unmarked inference is exactly how a game doc starts inventing canon.
+2. **The *Orestilla* is the first confirmed loss.** The sweep has plenty of ships destroyed in the *past* (the *Adversity*, the *Leyding*) and one admiral who "lost his flagship" at Bian, but this is the first hull the war itself is reported to have taken, and it is recorded as such rather than folded into the Bian losses.
+3. **Livian-class.** A destroyer class named once, with a crew of 362. Nothing else in the sweep uses the name, so the row says what the chapter says and stops.
+4. **Carámbano is not a unit.** The lynx is a status item and a narrative guard animal; `13-` records the canon detail and offers a provisional stat line only if a table needs one, clearly labelled.
+5. **Biosynth's allegiance is unknown.** The chapter says "one of the mega-corps" and never places it in the Singularity or the Imperium, so `09-` records the uncertainty rather than filing it with Autenrieth-Fujita.
+6. **Four months.** Cassie's own count from the day they met, and the first date the relationship is given; it sits in the cast row rather than as a setting fact.
+7. **The recommendation is not a plot resolution.** Cassie neither grants nor refuses it, so nothing is recorded as decided; the doc says what she promised and the conditions she set.
+
+**Open.**
+
+1. Whether Santiago gets to the academy, and through whose recommendation.
+2. How badly the *Vitellius* was damaged, and whether Masarik survives the book.
+3. Whether the *Orestilla* was lost with all hands, which the reporter only hypothesises.
+4. Whether the press's turn to the war displaces the ch. 49 duel scandal or merely pauses it.
+5. Whether the Montalbans' stiffness over Santiago outlasts the visit.
+6. Whether Biosynth is a Singularity house, and whether the imperial family keeps engineered animals too.
+
+**Not added.** The breakfast menu, the coffee, Cassie's pine-green dress, the lynx's mewing, the shower joke, the palace servants' discretion and the author's note are colour and commentary.
+
+## 30. Chapter 54 (Applied Tactics and Simulations), checked
+
+January 12, 2848, room 207 and then the first class of the second semester. A quiet academy chapter that nonetheless defines the course the whole story's tactics come from, names the three AIs that train the officer corps, and puts a date on the fourth-year draft.
+
+**What it establishes.**
+
+- **Applied Tactics and Simulations** (`12-` §6, `20-` §1). The practicum behind every simulation scene in chs. 55–56, 62, 73 and 80: war studies majors only, admitted on DeVault's recommendation, repeatable for credit, held in a half-sphere "nearly a third" of the war studies building with a balcony a third of the way up the dome. The chapter also supplies the course's doctrine — no rules abstraction, no terrain modifiers to memorise, no morale system to game, only the fleet's engagement records and classified blueprints, adjudicated by Skuld.
+- **Tacticalis is a game, and DeVault says so in as many words** (`20-` §5). "This, however, is not Tacticalis. That is a game. A very useful game, as both a propaganda piece and a manner of identifying talented minds, but a game nevertheless." This is the single most useful line in the sweep for the tabletop project: canon puts our product on the recruitment-and-propaganda side of the institution, not the training side, and `20-` now says so rather than leaving the two conflated.
+- **Skuld and the three training AIs** (`19-` §6). Third and youngest of the Fleet-built training AIs; siblings at **Luna** (ship-captains) and **Morena** (marine colonels); at the academy "since the founding of the academy, at the end of the Singularity War"; a black box; and the only AI seen addressing other AIs as a group — "my brothers and sisters, who I know are listening", which Iceni reads as every AI on campus.
+- **Kievit Red Crest** (`22-cast.md`, `species/torean.md`). The Tacticalis winner the year before Arc: nearly all-white plumage with a red streak through the crest, and, from public records, "the previous two winners washed out during Hard Burn". Talent-spotting is real in this setting and survival is not guaranteed by it, which is the counterweight to DeVault's own pitch.
+- **Nakagami at a distance** (`11-` §5, `22-cast.md`). Chief of fleet operations and, by Cal's reckoning, "the highest ranking officer in the entire fleet"; his memoirs reach Arc signed, annotated and inscribed "Uncle Jack" — all of which ch. 52 already established; what ch. 54 adds is the post itself, chief of fleet operations, and Cal's measure of what it costs a man like his father to get near it.
+- **Stellar Abyss, and the Alu'kan ring as engineering** (`11-` §2). The ring and the contours of its ocean floor were made, biome by biome, with some stretches deliberately left alone; the **Golden Banks** are a reef the Alu'ka designed. Pika dives it with "my mother and the rest of the pod" and invites the whole group next winter, which is the homeliest Alu'kan scene in the sweep.
+- **The fourth-year draft** (`12-` §5). "They will both be shipping out on the ISS *Honorius* before the week is out, as will all of our fourth year cadets" — the academy's first class leaving for the war in the first week of the semester.
+
+
+**Matched already, and left alone.** Skuld as one of exactly three Fleet-built training AIs (`19-` §6); Kievit as a Torean tournament winner (`22-cast.md`); Prussia, Tacticalis and the emperor's sponsorship of it (`20-` §5); the *Honorius* and the first class's spring deployment (`12-` §5); the Na'xir ground breeds (`06-` §1); room 207 in Tycho Hall (`12-` §6, log ch. 1); the recommendation machinery (`12-` §6, ch. 53); and Madine's rank split (`12-` §2, `22-cast.md`).
+
+**Judgement calls.**
+
+1. **"Almost eleven-hundred years" is DeVault's arithmetic, not ours.** It puts the invention of wargames in the 1740s, well before Kriegsspiel (1824). The doc quotes the lecture and does not correct it; a professor's aside is canon of character, not a date to be fixed.
+2. **Kitree and Kievit are now a recorded split, not a person.** `species/torean.md` previously listed "Kitree / Kievit Red Crest" as one cadet. Both are Torean, both called Red Crest, both hostile to outsiders — and the chapter gives no surname, no history and no meeting that ties them together. The species table now says the given name is spelled two ways and that the identity is unsettled, and `22-cast.md` keeps a row under each spelling, which is how the sweep has handled *Honor*/*Honorius* and Nicé/Nicté.
+3. **Madine's rank, fourth data point, and the first from his son.** Ch. 48's prose says Vice; its cast list and ch. 50's briefing say Rear; ch. 54 has Cal say Rear. The order of battle keeps Vice because that is the rank in the fleet document, but the entry now records that the split has moved into ordinary prose.
+4. **The January draft and the May cruise are left as a tension.** Ch. 43 has upperclassmen on the zero-g track aboard for much of the second semester, with the commandant using their schedule to postpone a duel until May; ch. 54 has every fourth-year cadet gone in the first week. The provisional reading — one deployment in two movements, the *Honorius* sailing first and taking the training cruise later — is not supported by anything on the page, so it is marked as unconfirmed rather than written into `12-` §5 as fact.
+5. **The Na'xir silhouettes are a training model, not a sighting.** `06-` §1 files them as what the simulation was built from, not as a field report: two forms, both eight-legged and compound-eyed, the smaller winged. The winged one corroborates the Flier first described in ch. 55 rather than adding a breed.
+6. **Nothing is statted.** The holo-tank, Skuld, the course and the ring get no numbers beyond the quotes: a third of a building, a third of a dome, four rows of seats, three AIs, two tournament winners.
+
+**Open.**
+
+1. Whether Kitree (ch. 30) and Kievit (ch. 54) are the same cadet.
+2. Whether the January *Honorius* draft and ch. 43's May training cruise are two movements of one deployment.
+3. Which year Arc won Tacticalis, and whether the two washouts sit immediately before Kievit's win.
+4. Whether Skuld's greeting reaches every AI on Vidako or only her two siblings; Iceni reads it as everyone, which is a guess, not a statement.
+5. What became of the Kestrel pilot Ireti promised Arc, now that she has shipped out.
+6. Whether the Golden Banks have a fixed place on the ring, and whether "Biome" stretches are named anywhere else.
+
+**Not added.** The unmatched sock, Cal's pillow and the empty bunk, the muted newscast, the elevator ride, the joke about Vee swimming, Lyra's "ridiculous" diagnosis, and the author's note with its Patreon count, revision schedule and pinup poll are colour and commentary.
+
+## 31. Chapter 55 (The Ambush at Ha'veth), checked
+
+January 13, 2848, the Applied Tactics cubicles. The first chapter of the sweep that is almost entirely a battle — fought inside a simulation, which the chapter is careful to keep reminding the reader of — and the first extended look at a Na'xir-held world.
+
+**What it establishes.**
+
+- **Wai's ground-probe, as an order of battle** (`12-` §1). The sweep's only full ground force: a combined-arms company of one Outrider, two Janissaries, at least one Culverin, a forty-eight man marine platoon in four Pronghorn-carried squads, and four Sakers. Arc's own reading is that it is "a bit understrength" and "light on energy weapons", which is the chapter's thesis stated before the shooting starts.
+- **The swarm's infantry profile** (`06-` §1). The flier is now on the page in detail: 1.5 m, ~50 kg, four legs, two clawed arms, two pincers, membranous wings, a tank backpack and breathing mask, and a rifle-analogue. "A closer equivalent to infantry than any kind of vehicle."
+- **Flechettes, autocannon and lasers** (`06-` §1). The finding that matters for loadouts: fliers dodge autocannon rounds, cannot evade lasers, are killed by a flamethrower's area, and their chitin resists flechettes better than heavier autocannon. The lighter round is the worse one against this enemy.
+- **Oxygen tanks as the weak point** (`06-` §1). Three burst under a flamethrower; the wearers went down with them. Every Na'xir outside its own atmosphere is carrying a bomb.
+- **Terraforming as critical infrastructure** (`06-` §1). Oxygen rising east of the island, traced to something in or near the hive. Arc's judgement — that the swarm must defend it, and that it implies they cannot operate in imperial atmosphere without suits — is the first campaign-level target the war has produced.
+- **Ha'veth under a red dwarf** (`04-` §4). Black flora, no blue or green, a sea that runs brown to orange. The clearest evidence yet that the setting's default light is not yellow and its palette is not Earth's.
+- **The defile** (`04-` §2). A road cut with ten-metre rock faces and wooded tops, twenty-four metres wide: cover for infantry above, a killing zone below, and a ceiling that stops flyers scattering. The ground the nine-tile set cannot build.
+- **The Saker and the Pronghorn** (`07-` §3). A rotary autocannon under the cockpit and eight short-range missiles a wing, with about five hours of endurance — which is why a four-ship squad rotates rather than deploys as a flight. The Pronghorn's roof autocannon makes it a gun platform as well as a carrier.
+- **The practicum cubicles** (`12-` §6). Each cadet gets a room for the semester, keyed to lace, biometrics and AI, with Skuld and the staff holding override.
+- **AIs studying humans** (`19-` §5). Iceni and Lyra worked through half a million items of human courtship media and concluded it is "wildly inaccurate" — the same social blindness already recorded, now with a method and a sample size.
+
+
+**Matched already, and left alone.** The simulation's freeze, rewind, one-tenth-speed replay and unlimited resets (`20-` §3), which all appear here as used rather than described; Wai's ground-probe as the historical scenario (`20-` §3); the Saker and Pronghorn as lift and carriers (`01-`, `02-`); LeShaii shell architecture and the crystal plinth (`species/leshii.md`, already sourced to chs. 42 and 55); the Flier and Heavy rows (`06-` §1); and Iceni's habit of offering tactical advice with a caveat (`19-`).
+
+**Judgement calls.**
+
+1. **The Culverin count stays open.** The force summary names one Outrider and two Janissaries, then says "one of the Culverins" carried a plasma blade and puts "the Culverin" at the rear. `12-` §1 records at least one and states the ambiguity, because that table is the document a game reads force sizes from: quietly adding a second Culverin there is exactly how an inference becomes canon.
+2. **The simulation is a model, and the chapter says so twice.** Skuld limits the player to "only the information our ground commanders actually had", and Arc remembers mid-scene that Wai already had his answers "weeks or months before". So `06-` files the tactical findings as what the simulation establishes, not as field intelligence — and the sim is itself built from data the reader has never seen verified.
+3. **"Aeriel" is left as written.** It is the label Arc asks for, not a fleet designation; recording it exactly keeps a later reader from silently "fixing" a word that may be the character's error or the author's.
+4. **Flechette versus autocannon is doctrine, not trivia.** It decides loadouts: the marine platoon's standard long arm is the worse weapon against Na'xir chitin, which is what makes "I knew I wanted more lasers" a lesson rather than a grumble.
+5. **The defile is an argument, not a tenth tile.** `04-` §2 states nine terrain types and the box is planned and priced on nine. The chapter's road cut is written in as the case for a later tile, on the same rule that keeps the 750-'Mech total marked as inference.
+6. **Nothing is statted.** Sizes, masses, armament and endurance are quoted as the chapter gives them; no stat lines are invented for the Saker, the Pronghorn or the flier.
+
+**Open.**
+
+1. How many Culverins the probe company actually carried.
+2. Whether the scenario reproduces Wai's real engagement or Skuld's reconstruction of it, which Arc suspects.
+3. What the swarm wants the raised oxygen for — its own atmosphere, or denial of the world to the LeShaii.
+4. Whether "Aeriel" is a misspelling of "aerial" and, if so, whose.
+5. How many Heavies a hive can field, given six arriving at short notice.
+6. What Wai's actual probe cost, since the simulation can be reset and the real one could not.
+
+**Not added.** The romance-holo-drama exchange, the whistle at the map, the author's "most advanced RTS game ever" framing, and the Patreon and publication news are colour and commentary.
+
+## 32. Chapter 56 (Paths to Victory), checked
+
+January 13, 2848, the same Applied Tactics session as ch. 55, run to its close and its debrief. Where ch. 55 showed the swarm, this one measures it, and it is the first chapter to put the academy's marking scheme on the page.
+
+**What it establishes.**
+
+- **The warrior, in numbers** (`06-` §1). Four legs, 30 km/h carrying rifle and breathing rig over broken ground and corpses, still fighting with a limb gone, extremely resistant to impact and vulnerable to heat. That is the whole tactical problem of the war in one line, and it is why the flamethrower becomes standard.
+- **The tunnelling worker** (`06-` §1). A breed that beats a fifty-five tonne Janissary with geology rather than firepower: it webs the passages it needs and brings a tunnel up until the ground gives under a 'Mech's weight. Cal Madine loses an Outrider to one, which is the chapter's neatest piece of characterisation — the cadet who began by resenting Arc's luck is the one brave enough to say where he failed.
+- **The Heavy's real weapon** (`06-` §1). Not the stinger, which kills a marine spectacularly, but the two laser cannon, which took an Outrider apart in two shots and cooked off its ammunition. The war-game's lesson and the chapter's: the anti-infantry machine is not the anti-Heavy one.
+- **"Na'xir Heavy Armor"** (`06-` §1). Arc's convenience label, "close enough to a grav tank", with Iceni objecting that grav tanks have no claws, fangs or tails. Canon is explicit that fleet command has its own names and that the cadets are working blind, which is the licence the bestiary has been using.
+- **The hive, measured** (`06-` §1). Twelve acres of footprint, nearly sixty storeys, most of a LeShaii city inside it, and exterior vines converting carbon dioxide to oxygen at a six percent rise. The first hard numbers for a hive anywhere in the sweep.
+- **Flamethrower doctrine** (`07-` §2). Arc and Kievit say the word at the same instant, and Arc's reasoning is the doctrine: missiles wreck your own machine, a 'Mech can take some fire, a warrior cannot.
+- ***Galerius*'s drop-ships** (`12-` §5). The supply limit Skuld sets on an approved loadout change, which also tells us how the probe got to the ground.
+- **Ten merits each** (`08-`). DeVault's reward, and the first merits of the second semester.
+- **Kievit on the page** (`22-cast.md`, `species/torean.md`). "Mole-rat", the throat-trill, the citrus scent, "the class of '47", and the forest ambush she found by repetition.
+
+
+**Matched already, and left alone.** The simulation's freeze, rewind, half-speed replay, unlimited resets and scored attempts (`20-` §3), all used here rather than described; the Flier and Heavy rows (`06-` §1); the probe's order of battle (`12-` §1); the flamethrower's existing entry (`07-` §2); Kievit as tournament winner and fastest run (`22-cast.md`, ch. 54); Ireti's promise of a Kestrel pilot (ch. 44).
+
+**Judgement calls.**
+
+1. **Kievit's year stays a split.** Three signals, none decisive: DeVault's spoken line calls her **Cadet Third Class**, the chapter's own cast list calls her **second class** (with "2rd" for want of a proofread), and she says she has had little competition "since the class of '47 left". A second-class cadet in 2848 entered in 2846 and would have overlapped the class of '47 for a year, which makes the cast list the better fit — but that is arithmetic on our side, not a statement, so `22-cast.md` gives both and says so.
+2. **The third spelling is recorded, not normalised.** *Kitree* (ch. 30), *Kievit* (chs. 54, 56) and *Kieva* (the ch. 56 author's note) now all appear in `species/torean.md`. The shared epithet — "mole-rat" for Cassie in ch. 30, for Arc in ch. 56 — nudges toward one cadet but proves nothing, and the entry keeps the question open rather than closing it.
+3. **The numbers are the simulation's.** 30 km/h, twelve acres, sixty storeys and the six percent oxygen rise are all Iceni's readings inside Skuld's scenario, built from fleet data. They are filed as the simulation's figures and attributed, because a scenario can only be as right as its inputs.
+4. **"Heavy Armor" is a cadet's label, and the file says so.** Arc coins it for convenience and canon is explicit that fleet command has its own names; `06-` keeps the label alongside the breed rather than treating it as a designation.
+5. **The merits are second-semester.** Ten each does not disturb the ch. 52 report card, which is term one's 210 of 250.
+6. **Nothing is statted.** No stat lines are invented for the worker, the vines or the hive; the measurements are quoted where the chapter quotes them.
+
+**Open.**
+
+1. Whether Kitree, Kievit and Kieva are one cadet, and which year she is in.
+2. Who the Kestrel pilot is — ch. 57 answers it.
+3. Whether the hive holds LeShaii prisoners, which is Arc's stated reason for not bombarding it.
+4. Whether the six percent oxygen rise is deliberate terraforming or a by-product of the vines.
+5. What the "surprise" Arc and Cassie have for the sparring partner is.
+
+**Not added.** The author's note on the intended Arc/Kievit contrast, the Patreon count, and the class-presentation jokes are colour and commentary.
+
+## 33. Chapter 57 (Clipped Wings), checked
+
+January 13, 2848, evening. Where ch. 56 measured the enemy, this one populates the second semester: a new pilot, a new duchy, the war on the news, and the first half of a match. It is also the chapter that says out loud what a recommendation costs a cadet who cannot fly.
+
+**What it establishes.**
+
+- **Volans and the Taiwos** (`11-` §2). Cassie names the duchy in a single question and Abioye confirms the house: third son of **Duke Sijuade**, from Ireti's planet, rival for the same year's recommendation. It is the second ducal family placed by conversation alone, after Montalban.
+- **Abioye Taiwo** (`22-cast.md`). A qualified Kestrel pilot medically grounded by **juvenile myoclonic epilepsy** at the end of his second year, because g-forces trigger the seizures: clearance pulled even on medication, a year repeated, and a place at the academy for the whole semester while his cohort leaves on the *Honorius*. His bearing is drawn as carefully as his diagnosis — the clipped hair over the lace, the shaved sides, the beard, the voice that carries — and Iceni reads the body language before Arc does.
+- **The enlisted ladder** (`08-`). Natalie's "That's O-1" against her own "E-3 on a maintenance crew" is the clearest statement in the serial of what the tech track costs: the same academy, a different rank for life, and "officer country" as a room she is a guest in.
+- **The Ha'veth ground war** (`11-` §2). Wai's egg and hammer, Madine's "deliberate, methodical offensive", island by island, and refugees in front of a field hospital. It is also the first time the campaign's political problem is stated: an imperial world cannot be irradiated, so the fleet fights slowly.
+- **AI on the actuators** (`19-` §4). Arc hands Iceni the thrusters because "You can do it quicker than I can", and she hands back the bill — four g's in a real machine. A capability line, and a boundary line.
+- **The turret fit working** (`07-` §2). Six of eight missiles downed, two broken on the canyon walls, on the run where Arc had died in every earlier attempt.
+- **A cadet-run match** (`20-` §2). Terrain from a flat-screen, a countdown from a peer, "Preferred loadout?" at the seat, and a reason to keep the Tyro: the hall is public and Radecki is not to know about Cassie's Kestrel.
+
+**Matched already, and left alone.** Tech students without neural lace (`19-` §2); the Bachman hall, its two bays and catwalk (`20-` §1); the Ha'veth dates and the carrier group (`11-` §2); Gamma Squad as Taiwo's (`12-` §3); the duel with Radecki and Cassie's Kestrel offer (chs. 41, 48); Doctor Seung's clearances (`12-` §6).
+
+**Judgement calls.**
+
+1. **Madine's rank now splits inside a single chapter.** Ch. 57's narration calls him "Vice Admiral Farragut Madine" and its dramatis personae heads him "Farragut Madine, Vice Admiral", while that same list gives Wai "Rear Admiral of the Imperial Fleet" — and chs. 48, 50 and 54 all have him Rear. Both readings are recorded in `11-` §5 and `22-cast.md`; nothing is normalised, because the serial is inconsistent and picking a side would hide it.
+2. **Volans is a duchy, not a map pin.** The name arrives only inside Cassie's question. The docs say so and invent no capital, no system, no seat.
+3. **Nothing is statted from the diagnosis.** Juvenile myoclonic epilepsy is recorded as canon medical fact about one character; no game mechanic, penalty or trait is derived from it, since the serial states only that g-forces are a trigger and that a clearance was withdrawn.
+4. **"Six of eight" is arithmetic on the text.** Iceni says the turrets accounted for "the rest" after two hit the canyon walls; the count is ours and is presented as a count, not a quote.
+5. **The Tyro-only decision is filed as environment, not statistics** (`20-` §2): why a cadet would deliberately fly below his best machine in an open hall, which is the sort of thing the play layer should be able to represent.
+6. **The dinner is cast material, not a scene to model.** Cal's thaw, Vee claiming Natalie, C'rise alerting to Ha'veth, and Arc off double rations all go to `22-cast.md` and nowhere else.
+
+**Open.**
+
+1. The island the hive stands on, and the rest of the archipelago.
+2. Whether Taiwo's condition recurs; whether he ever flies again.
+3. What Radecki does when he learns about the Kestrel.
+4. Who wins the match, which ch. 58 answers.
+
+**Not added.** The Patreon and Discord blocks, the *Perfect Ten* promotion, the author's note on Taiwo's role in book three, and the cast list's jokes are apparatus and commentary.
+
+## 34. Chapter 58 (Obstacles), checked
+
+January 14, 2848, Academy Hill — the first Cassie-POV chapter of the sweep that turns on the academy's own administration rather than on an enemy. It also names a journalist two chapters late, which is the sort of thing this log exists to keep straight.
+
+**What it establishes.**
+
+- **The qualification queue** (`12-` §6). The Tyro trial was documented from Arc's side in chs. 36–37, where he took it early because a patrol needed him. Ch. 58 shows the other side: **more than forty** runs a year, **one a day**, each needing a **Saker** aloft and the **San Teodoro police** to reroute traffic, and dates **notified** rather than chosen — patrol picks first, then the year in rough order of skill. Cassie's slot is **18 March**, two months out, and she is **last of her entire year**. That is a procedure with a queue, and a queue can be used.
+- **Libby as the schedule's holder** (`10-`, `22-cast.md`). The same instructor who was generous in chs. 36 and 40 answers a request for an earlier slot with "You won't find any special treatment here, cadet". Both are in character; the docs hold both.
+- **The lecture side of the academy** (`12-` §6). **Talleyrand Hall**, **Comparative Torean Politics**, and a human professor — **Calderari** — teaching humans how the fleets and ark-ships are run. It is the first time the sweep has been inside a non-pilot course.
+- **Nina** (`22-cast.md`). The reporter who pressed Arc about the space elevator at the duke's dinner in ch. 50 was given no name there; ch. 58 names her and puts her in front of a camera reading a housekeeper's story. Recorded as named-in-retrospect, the same convention used for Nalu/Balu.
+- **The marriage clause, broadcast** (`11-` §4). "The constitution requires his approval for either of his children to be married" — the Right of Espousal in its plainest form, and the first statement that it binds **Orion** as well as Cassie.
+- **Procy-Chocky** (`13-`). A cadet nickname for a documented delicacy, which is how a world acquires slang.
+- **C'rise's teaching in use** (`22-cast.md`). The promise of ch. 47 is exercised under stress rather than in calm, and the chapter notes her Imperial Standard improving — the LeShaii's integration measured in grammar.
+
+**Matched already, and left alone.** Vidako's rainy season (ch. 24), the engineered live oaks (`13-`), the locusts and their export quarantine (`13-`), the trial's three hours and sixty percent (`12-` §6), Sixkiller's recovery-room acquaintance with Cassie (ch. 135), the Right of Espousal (`11-` §4).
+
+**Judgement calls.**
+
+1. **The queue is procedure, and Arc's theory stays a theory.** Nothing in the chapter confirms that Libby is protecting Cassie; Arc offers it as "a theory. You're not going to like it", and Cassie's own fear is that the academy will not let her fly. The log records both as dialogue and refuses to promote either to fact.
+2. **18 March is not an error to correct.** It sits two months into the semester and reads as a backlog, which is exactly what Libby describes; the docs note the lead time rather than smoothing it.
+3. **Nina is dated to when she was named, not when she appeared.** The row says the ch. 50 reporter is her, with both chapters cited, because a name arriving later does not move the earlier scene.
+4. **Calderari leaves §7 with a trace.** The unplaced list keeps a sentence recording that she was on it until this chapter placed her, so the file's own history stays readable rather than being tidied away.
+5. **No weather rule was invented.** The rainy season is canon and already logged at ch. 24; nothing in ch. 58 turns it into a terrain or visibility modifier, so `04-` gains no row.
+6. **Nothing is statted from the gossip or the queue.** No reputation mechanic, no press mechanic: both are narrative until a chapter gives them numbers.
+
+**Open.**
+
+1. Whether Libby's motive is ever stated.
+2. Whether Cassie's plan — beat the year one by one — succeeds, and against whom.
+3. What the palace does about the story; whether the emperor or Arc's parents answer it.
+4. Whether any of the qualifiers ahead of her fail, which is the only route to an earlier slot.
+
+**Not added.** The Patreon and Discord blocks, the *Fall of Duties* promotion, the author's note on giving Cassie a conflict independent of the duel, and the cast list's jokes are apparatus and commentary.
+
+## 35. Chapter 59 (Negotiation), checked
+
+January 15, 2848, Shamballa — the first chapter of the sweep with no Imperium in it at all, and the one that turns the Singularity from a rumour in a boardroom holo into an industrial base with a plan.
+
+**What it establishes.**
+
+- **The Singularity's own account of itself** (`11-` §2). Independence young enough that a bottle of **Balvenie 2764** predates it; "atomized" corporations with their own security divisions, arms plants and shipyards; no appetite for territory since the armistice, because "the very principles which drove us to separate" are "antithetical to the sort of hierarchical, central control necessary to field a fleet at scale". That last line is the strategic problem the three megacorps have, stated by the man about to solve it.
+- **The RHI lease** (`09-`). A **century** of asteroid-belt mineral extraction rights to Rydin Heavy Industries, **sixty-forty**, with **right of first refusal** on osmium, palladium and a short list of deposits — and RHI taking it because its own Ranarsalr veins are failing and it has an expensive extractor fleet to feed. The war economy's first contract.
+- **Thirty 'Mechs a year** (`09-`). The Livingston-Baylies lines are to gear up to that rate, which is the first production figure the Singularity has anywhere in the sweep, and the measure of what the Imperium has not noticed.
+- **The core simulator bay** (`11-` §2). A secure shaft from the executive floors to the asteroid's core, a repurposed docking bay, four pods, four regrown pilots and the first quartet of Erinyes with their cockpits open.
+- **Lars Rydin** (`22-cast.md`). A hundred and fourteen, gold-wire glasses that Egeria identifies as an unregistered encrypted device, a twenty-year absence since the Hyperborea chromium business, and a security file "a kilometer long".
+- **The succession** (`22-cast.md`). Ogden the First dead in his bed two mornings later, "his artificial heart non-functional"; Ogden the Second confirmed CEO that evening and the deal signed; Lobar Shioya offered, and taking, the rank of admiral.
+- **Egeria in a negotiation** (`19-` §4). Predicted lines, sample replies over the ocular nerve, and a device in the room she can read but not place.
+
+**Matched already, and left alone.** Shamballa, the compound and the boardroom with its panic button (`11-` §2); Ranarsalr (`11-`, `17-`); the *Trjegul* (`12-` §5); Egeria as a shackled AI (`19-`); the Erinyes programme (`06-`, `09-`); Evelyn's capture and marriage (ch. 19); Rensburg's murder (ch. 42).
+
+**Judgement calls.**
+
+1. **The death is left unattributed, because the chapter leaves it so.** Everything in the scene reads as the son arranging it — the rehearsed bad-cop routine, the corrected fifty-fifty, the three-day interval — and then the last line files the death in "Shioya's file detailing just how many deaths Rydin had arranged". Both readings belong to the text; the docs record the death and the file entry and name no killer.
+2. **Thirty a year is a target, not output.** The sentence is "will continue to gear up until they are producing thirty mechs a year"; `09-` words it as intent for that reason.
+3. **No date is derived from the whisky.** The label is the text's joke about a young polity, and `11-` repeats the joke rather than dating the independence off a bottle.
+4. **Rydin's age is recorded, not extrapolated.** A hundred and fourteen with telomere treatments and a greying beard says something about lifespans, but `07-`'s telomere entry already carries what the story gives, and nothing here is turned into a rule.
+5. **The lease is a fact about one deal, not a treasury mechanic.** No corporate-economics subsystem is invented for sixty-forty splits or first-refusal clauses.
+6. **The faction stays narrative.** 06- already models the Singularity as a force with ships and doctrine; this chapter adds industry and intent, not new unit statistics.
+
+**Open.**
+
+1. Who killed Ogden the First.
+2. Whether the thirty-a-year figure is met, and by when.
+3. What RHI is paid beyond the lease for arming a war.
+4. Whether the Imperium ever learns of the army being built at the core of Shamballa.
+
+**Not added.** The Patreon and Discord blocks, *The Menace Above* promotion, the author's note on Ogden consolidating power, and the cast list's jokes are apparatus and commentary.

@@ -83,21 +83,26 @@ is worth roughly a career-ending fine), and kept out of any claim of canon.
 | Fuse sensors | "I have audio, visual, infrared, and radar" | 36 |
 | Sensors are limited by cover | Radar is degraded by canopy and lost outright when a 'Mech drops into a ravine — "It's like she dropped off my radar entirely" | 36 |
 | Read and process a 'Mech's sensor suite for the pilot | Optical sensors in the mechs' heads "combined with the data-processing abilities of Iceni, Lyra, and Talon" | 135 |
+| Feed the host a live script, invisible to the room | Ch. 59: Ogden has "planned out half a dozen responses for every line of conversation that he and Egeria could predict", and she shows him "a handful of sample responses using his ocular nerve, the text invisible to anyone but him" through a negotiation. In the same scene she reads Rydin's gold-wire glasses as "an encrypted connection with his lace" on a device that "matches no publicly registered trademarks or patents I can find" | 59 |
 | Overlay information on vision — text, maps, routes, IFF tags | Campus map with GPS and a route; "glowing blue text overlaid his vision"; IFF tags for each mech | 20, 88, 135 |
 | Advise on terrain and tactics | Asked for a place in the system with cover to strip a Kestrel's range advantage, Iceni names the **quarries on Chel** — cuts, canyons and mineshafts — and Arc builds the whole duel plan on it | 41 |
 | Navigate, time-keep, calculate | Fuel-optimal thruster burn; "three hours, twelve minutes, and eight seconds"; range and distance maths | 88, 135 |
+| Actuate the machine directly, faster than the pilot can | Ch. 57: "The moment Cassie starts the match, I want you to light those thrusters off and take us into the canyon. You can do it quicker than I can." Iceni takes the vectoring thrusters on the count, rotates and relights them twice to keep the Tyro off the canyon wall, and reports the price afterwards — "If this was in a real mech, I would have just hit you with four g's of acceleration" | 57 |
 | Route communications | Squad channel, command channel, satellite imaging; patches audio into the mech's speakers | 135 |
 | Record and log | "If her AI hadn't kept a log, the question might have made her doubt her own memory"; a whole day's shopping "kept a record so I couldn't forget" | 135, 88 |
 | Translate and summarise | Translation on request; "Summary, please" | 33, 135 |
 | Research from records and public data | Academy records, repair records, historical background on a princess (ch. 135), a tourist site's history (ch. 32) | 32, 65, 135 |
 | Monitor the host's body | "Your neurons are firing at an exceptional rate… far outside the normal range"; cognitive and physical assessments. When Arc comes down off the cornibus fight shaking, Iceni names the adrenaline crash and evens him out "chemically speaking", but admits she does not have as much control as she would over "a genetically modified adrenal system" (ch. 40) | 20, 40, 135 |
-| Hold private conversations with other AIs, pass messages between hosts, and open a group chat across them | Iceni and Lyra talk; ch. 140's words "conveyed between Lyra and Iceni using the neural lace threaded through both his brain and hers"; Morrow opens a three-way chat with Arc, Cassie and Iceni on the tarmac; Lyra queries Juno for a bodyguard's position (ch. 38) | 29, 32, 38, 135, 140 |
+| Hold private conversations with other AIs, pass messages between hosts, and open a group chat across them | Iceni and Lyra talk; ch. 140's words "conveyed between Lyra and Iceni using the neural lace threaded through both his brain and hers"; Morrow opens a three-way chat with Arc, Cassie and Iceni on the tarmac; Lyra queries Juno for a bodyguard's position (ch. 38); and Cassie and Jessica keep "the private chat we maintained between their two sets of neural lace", which is how Cassie asks "Clear?" before unlocking her door and gets "Clear" back (ch. 50) | 29, 32, 38, 50, 135, 140 |
 | Pass security clearances and open locks | Gate clears on the AIs' clearance; a doctor's AI opens a locked door; Praetorian exchanges clearances with a base | 60, 42, 77 |
 | Spend money and handle paperwork | Lyra pays for a purchase | 38 |
 | Run simulations and act as referee/instructor | Skuld builds and referees scenarios, approves or refuses loadout changes | 54, 56 |
+| Interface with obsolete hardware, and read it aloud | Ch. 51, in a decades-old F-2 Tagma: "Primitive. Downright savage, like something that belongs in a museum. But I have the necessary protocols for this old software" — and once hooked up, Iceni calls the speed unprompted as Arc runs the perimeter, "Twenty kilometers an hour", then twenty-five, then "Twenty-seven point nine kilometers an hour. It should be over twenty-eight", which is the machine's bad leg rather than the pilot's fault | 51 |
+| Do the arithmetic on a fleet movement | Ch. 50: given her father's briefing, Lyra estimates the four carrier groups at "a minimum of twenty-seven thousand personnel", notes that troop transports and marine complements for a ground war would push that substantially higher, and puts the figure in proportion — "still a relatively small proportion of the imperium's total fleet" | 50 |
 | Project holograms and speak aloud through speakers | Skuld's projection; Iceni speaking over the comm channel in a simulated voice | 54, 135 |
 | Keep secrets from the host when ordered to | Both Arc and Iceni were told not to spoil a surprise | 135 |
 | Offer tactical advice and analysis | "Doubtful that he's suffered any substantial loss of capability yet"; the railgun recoil warning | 88, 135 |
+| Join a planning session as a participant | In ch. 48 every pilot's AI in the study room hooks into the holo-projector's speakers "so that they could be part of the conversation", cross-check each other's analysis ("We have cross-checked our analysis") and then hand the table a figure — Radecki's hit rate is eight percent lower with missiles than with direct fire. This is the useful precedent for a referee: the AIs are not tools being queried, they are the analysts in the room | 48 |
 
 ## 5. What an AI cannot do
 
@@ -105,7 +110,7 @@ is worth roughly a career-ending fine), and kept out of any claim of canon.
 | --- | --- | --- |
 | **Fire a weapon, or decide to kill** | "An AI cannot make the decision to fire a weapon, or to take a life. There must always be a human in the loop"; "the imperium's laws prevented artificial intelligences from ever using a weapon independently of a living, biological operator" — Arc wants Iceni to fire missiles for him and cannot have it | 31, 88 |
 | **Perceive or record classified material** | "Shackled Imperial AIs contain a backdoor that can be used to prevent them from perceiving or recording classified information" — the AI knows someone is in the room and cannot see or hear them | 74 |
-| **Read a social situation** | A cough from the secretary's desk at two cadets holding hands becomes a diagnosis: "Lieutenant Junior Grade Hayes seems to be ill… I would recommend remaining at least two meters distance from her." Cassie says Lyra is no better | 21, 43 |
+| **Read a social situation** | A cough from the secretary's desk at two cadets holding hands becomes a diagnosis: "Lieutenant Junior Grade Hayes seems to be ill… I would recommend remaining at least two meters distance from her." Cassie says Lyra is no better. Ch. 55 is the same blindness at scale: Iceni and Lyra worked through "approximately five-hundred thousand different pieces of media" on human courtship and concluded that it is "wildly inaccurate compared to your actual behavior" | 21, 43, 55 |
 | **Testify** | "None of those entities are being called as witnesses"; AIs under three years are treated "as children, though legally of course they aren't" | 63 |
 | **Aid an examination** | "I am explicitly forbidden from offering you any aid during your examinations… Save for moral support" | 80 |
 | **Record people nude without consent** | "I am not permitted to record nude images of others without their express consent" | 135 |
@@ -115,6 +120,8 @@ is worth roughly a career-ending fine), and kept out of any claim of canon.
 | **Restore what is gone** | Lace restores physical capability, not memory: "there's simply no way to restore the first" | 42 |
 | **Have a body** | An AI that "didn't even have her own body" | 135 |
 | **Work old software gracefully** | "Primitive… Downright savage, like something that belongs in a museum. But I have the necessary protocols" | 51 |
+| **Ask to count** | Iceni posts the semester's results into Arc's vision while he is in the shower, then answers his "I have to tell someone" with "Am I not someone?" | 52 |
+| **Talk among themselves** | Lyra, at the end of a night with both hosts asleep: "I've only had Iceni to talk to all night—which I suppose is better than nothing." Cassie decides not to ask what two AIs discuss when nobody is listening | 53 |
 | **Be certain** | Advice is framed as "working hypothesis", "doubtful", "I could… but she's just looking at repair records" | 135 |
 
 Two edges worth noting for scenario design. **Host safety overrides orders** — ch. 45: "The immediate physical
@@ -141,7 +148,13 @@ mechanism that blinds an AI to classified material can be used on it without war
 
 AIs are young. Iceni had "only been in existence for a few weeks" at ch. 41; the academy panel notes that none of
 the cadets' AIs is "even three years old" (ch. 63). Skuld is a Fleet-built institutional AI, not a personal one,
-and there are exactly three of her kind (ch. 54).
+and there are exactly three of her kind (ch. 54): she is the third and youngest of the three the Imperial Fleet
+built to train officers, her siblings at **Luna** and **Morena** making ship-captains and marine colonels, and she
+has been at the academy since its founding at the end of the Singularity War. She is the one AI seen addressing
+other AIs as a group — "good morning to my brothers and sisters, who I know are listening" — and Iceni, hearing
+it, reports that "she's speaking to me… I think she's talking to all of us at once". Her projection is a woman of
+indeterminate age assembled from points of light, "like dabs of paint flung together, brushstrokes still visible",
+and DeVault calls her a black box that cadets cannot game.
 
 **The Erinyes program is a model, not a person.** Ogden Autenrieth-Fujita calls it "voracious" for **pilot training
 data**, and what Annie Royce delivers every few months is not enough to "build a model of sufficient complexity" (ch. 42).

@@ -2129,3 +2129,631 @@ is a historical figure, a living one, or a myth. What Rain's birthplace was, and
 
 **Not added.** The mole-rat souvenir, the chowder, the swim, and the clerks' stares are colour. The author's note is
 commentary on religion in the Imperium and on Alu'kan custom.
+
+## Chapter 47 — Twilight
+
+**Stated.** The same Saturday 6 November 2847, from the other side. While Arc and Pika are down in the Valley, Cassie
+wraps his present on the dorm desk — commissary paper, tape and marker, addressed "To: Arc, From: Cassie" — and packs it
+in her empty suitcase, because the whole gift will travel with them on the flight to **New Toledo** for the winter break.
+Her family's presents have already gone the other way, home to **Terra** on the last cargo ship to call at Vidako:
+academy shirts wrapped around a framed photograph of her in uniform, holo-files of more pictures and a recorded message,
+and a hand-written card. She is hoping the abundance of them defuses her mother's temper, and that **Admiral Nakagami**
+does not bear the brunt of the Empress's disappointment that neither of her children will be home for the holiday.
+
+**The city, from the roof.** Rain collects Cassie, Vee, **Natalie Ramírez**, Jessica and C'rise from the dining hall with
+their meals in containers, and takes them up to the roof of Tycho Hall. From three storeys up, San Teodoro is laid out:
+**three high points**, two on the west side of the river and one on the east, with gently sloped valleys between them, and
+**two bridges** carrying the roads over the river and over **The Pylons**. **Government Hill** stands across the river;
+just north of it, wedged between the rise and the coast, the glass towers of **Downtown** carry the lit signs of
+**Meridian Power Corporation**, **Great Bay Shipping**, **Broadleaf Arms** and the **First Bank of San Teodoro**;
+**Uptown**, on the third hill, is residential towers with balconies and rooftop gardens and parks, and the hill slopes
+down to the ocean at **Coastside**. Beyond it all, across a short stretch of bay, is the island with the spaceport and the
+**Pinnacle Space Elevator**, a line of blinking lights running up into the sky. One of the two suns is already down when
+they arrive; the second sets as they begin.
+
+**The roof, and the intervention.** The door has a lock that shows red for closed and green for open, and Rain's passage
+through it is not a cracked lock: in the second week of **Hard Burn** she told the Residential Advisor, Karisa, that she
+needed somewhere she could be alone sometimes, and Karisa spoke to **Doctor Seung** and they agreed. Rain uses it rarely.
+Her reason for using it now is that Cassie and Vee have stopped talking: she calls the dinner an intervention herself —
+Vee's word is Ramírez's, who is delighted to be included — and says the team is the six of them, not the upperclassmen,
+because the first years have *three and a half more years here*, even after Ọlatẹru's class is gone.
+
+Vee says it plainly: she likes Arc, the awkwardness is hers to get over, Cassie has done nothing wrong, and she will stop
+cutting classes. Cassie apologises for giving her space instead of talking to her. Then C'rise, who has said almost
+nothing, tells the room what it is like to be her: everyone insists on secrets while their minds "are screaming for
+anyone who can hear", their dreams are worse — every suppressed anxiety or fantasy surfacing at night, like someone
+playing a tablet at full volume, or a roommate on each side and one behind until it is "a confused mess" — and she did not
+come to the academy to be hated. Cassie admits the real objection is her own: someone else knowing what is in her head
+feels like an invasion of privacy. She apologises and asks to start again.
+
+**The class that follows.** C'rise offered over a month ago to teach Cassie to quiet her mind, and Cassie never went.
+Jessica's objection is the one that carries the room, and it is a security argument: the Imperium is only beginning to
+understand LeShaii telepathy, and a cadet with access to classified information will need exactly this training. Rain asks
+whether she can teach them to quiet their dreams; Jessica and Cassie back it. C'rise agrees to teach all of them, awake
+first because it is easier, beginning with emptying the mind.
+
+**Matched already.** San Teodoro's Downtown businesses and Uptown (`11-` §3 already cited ch. 47 for them); the world's
+only orbital elevator and New Toledo's grievance; Tycho Hall as the first-year dormitory and the class of 2851 (`12-`
+§6); The Pylons as the slum cut off by the two bridges (`12-`, chs. 26, 40); Karisa as the Residential Advisor (chs. 3,
+35, 44); Doctor Seung as the academy's medical gate (chs. 4, 45); C'rise's name as *Shaii'eth C'rise of Bian*
+(`species/leshii.md`); Vee's feelings for Arc from chs. 38 and 41; Toreans blushing (`species/torean.md`, which already
+cited ch. 47); Vidako's two suns.
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The city's plan** | Three hills, two bridges, Government Hill, Downtown, Uptown, Coastside, the elevator island | `11-setting-reference.md` §3 |
+| **Tycho Hall's roof** | Red/green lock, ducts and AC units, the west side; Rain's access arranged by Karisa and Seung | `12-units-and-formations.md` §6 |
+| **The course** | Three and a half more years in the first November; the class commissions in 2851 | `12-` §6 |
+| **Christmas at home** | Presents to Terra, the Empress's temper, Nakagami's exposure | `11-` §4 |
+| **The holiday itself** | A syncretic, half-secular inheritance nobody can explain | `species/human.md` §7 |
+| **Telepathy and sleep** | Sleeping minds broadcast; three roommates worse than one; training begins with emptying the mind | `species/leshii.md` §3 |
+| **Cast** | C'rise as teacher, Vee's confession, Rain's intervention, Ramírez, Karisa's arrangement | `22-cast.md` |
+
+**A duplicate found and fixed.** `22-cast.md` carried **Doctor Nara Seung** twice — once correctly in §1, the faculty and
+staff, and once in §2 among the cadets and classmates, where a second row described the same woman's office, her gate on
+centrifuge time and her ch. 45 terms for the duel. The ch. 45 material has been folded into the §1 row and the stray row
+deleted. It is the second structural fault the sweep has caught in that file, after the invented Chel gravity figure.
+
+**Note on the record.** Cassie wonders how much of Rain's insistence on the group comes from "the Alu'kan need for a pod,
+even if her friend wasn't actually raised in one". That is Cassie's speculation and is recorded as hers, not as a
+statement about Alu'kan psychology.
+
+**Open.** Which of the city's three high points Academy Hill itself is, since the chapter describes the three without
+placing the campus on one. Whether the course is four years: three and a half years remaining in November of the first
+year, with the class of 2851, implies it, and nothing states the length. What hand Admiral Nakagami has in the imperial
+children's holiday, which the chapter assumes and does not explain. Whether other cadets can ask for the same roof
+arrangement. Whether the Imperium actually institutes shielding training, as Jessica predicts it will have to.
+
+**Not added.** The commissary wrapping paper and the room's communal scissors, the vat-grown pork loin, the jokes about
+whose dreams are the loudest, and the sunsets themselves are colour. The author's note is commentary (twenty chapters
+ahead on Patreon, and a LitRPG convention in Denver).
+
+## Chapter 48 — End of Semester
+
+**Stated.** Sunday 20 December 2847, the first term running out. Arc is frustrated that Ireti Ọlatẹru has still not found
+him a Kestrel pilot to spar against. With Doctor Seung's approval he trains in the **centrifuge** — second floor of the
+athletic building, a seven-metre arm, corpsman **Miller** strapping him in, breathing first ("deep breaths in, and then
+push the air out through your lips like you're breathing through a straw"), and the warning that the first ride feels
+like "a leatherback stand on your chest". The academy has not switched to grav-plates: a grant application is out, but
+"grav-tech is still kind of new", the machine cost **over thirty million credits** when installed, and a refit would cost
+millions more.
+
+**The war room, and what the archive is for.** Every academy 'Mech "from the Tyros on up to the Kestrels" records
+everything it does in operation; the databanks hold **hundreds of hours** of the past two years, mostly used by
+instructors on their own students. Jessica filters Radecki's footage for the duel — everything since he tested onto a
+Kestrel, excluding routine patrols and any sortie where no weapon fired — and when Vee asks how she got it, the answer is
+the **Imperial Guard's backdoor access into academy systems**, which Bhaskar extends to "most imperial computers". The
+pilot AIs hook into the holo-projector's speakers to take part; Iceni reports that they have cross-checked the analysis,
+and Radecki's **missile hit rate is eight percent lower** than his direct-fire rate. Bhaskar's reading is that he relies
+on his targeting systems completely, makes no manual adjustment and does not let his AI nudge the manoeuvring — "I can
+only assume it's a lack of confidence".
+
+**The plan changes.** Arc wants two **Broadleaf Arms automated anti-missile turrets**, half a tonne and six hundred rounds
+each, on unit seventeen's shoulders. Cassie proposes ripping out the autocannons and is corrected — they are the answer to
+ablative armour — so the light lasers go instead ("they aren't much good against a Kestrel, anyway"), with a
+**ball-and-socket** mount to get as near a three-hundred-and-sixty-degree arc as the shoulder allows, fed from the
+existing ammo runs.
+
+**The sim.** Ọlatẹru flies it herself. She builds an unorthodox **Culverin** variant carrying a Kestrel A's loadout —
+**thirty-two short-range missiles** and twin **Centauran Optics heavy lasers** in place of the normal railguns — and
+fudges the simulation twice over, once for magazine space and once by assuming unlimited ammunition. Cassie referees:
+"Surface of Chel loaded… Just under one sixth of a g", weapons free at **thirty-six kilometres** because the missiles
+out-range themselves on a low-gravity moon. On Chel the ground is rocky and irregular, a series of canyons and ravines
+left where the rock and stone were cut out of Vidako; the sky is black and star-strewn with one of the two stars giving
+light. Arc's first jump, meant as a run, carries the Tyro **ten metres** up. The turrets kill three of eight missiles;
+a near miss picks the machine up and throws it, and it tumbles "like a skipping stone" before stopping. The lesson is his
+own list — thrusters, chaff, flares — and Ọlatẹru's answer is that he is "basically asking for a Kestrel", which also has
+the internal gyroscopes that stop a machine tumbling. Her terms for the rematch: "While I'm here, we fight."
+
+**The last week.** Essays and exams; Arc works straight through a Thursday on DeVault's essay and then has to print
+**twenty pages on actual paper**, because DeVault likes to write on it with a pen. A light drizzle; Iceni explains that
+his cerebrospinal fluid is flushing his brain and that sleeping would have prevented it. Classes resume **13 January**,
+which makes the break just over three weeks, and **Duchess Nicté** sends a car to take them to the spaceport.
+
+**Cal.** Arc comes back for his suitcase and finds the room dark, Cal Madine at the leftmost desk with a recorded call
+from his father, **Vice Admiral Farragut Madine**: he has seen the news, he intends to be ready for a fight, "there's an
+element in fleet command that may be underestimating this whole thing", and Cal had better be top of his class — "Do not
+disappoint me." Cal is staying at the academy alone for the holiday. Arc offers an ear and is refused: "I don't need your
+pity, Sandhurst. Get going. Don't keep your princess waiting. I'll be fine."
+
+**Matched already.** The centrifuge gate as Doctor Seung's to clear (`12-` §6, ch. 43); the Kestrel A's loadout as two heavy
+lasers, thirty-two SRMs and an anti-missile turret (`12-` unit table); the anti-missile turret at **half a tonne and six
+hundred rounds**, which `02-unit-construction.md` §1 already stats exactly so; the Culverin's railgun rifle (`12-` unit
+table, which reads singular where ch. 48 says "railguns"); the leatherback as Vidakan herd game (`13-flora-and-fauna.md`);
+Vice Admiral Farragut Madine and the Second Fleet (chs. 8, 42); Cal's place in dorm 207 (ch. 1); the war room as a
+Tycho Hall study room (ch. 44); Chel at just under a sixth of a g (ch. 43 and the atlas).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Centrifuge** | Seven-metre arm, corpsman, thirty million credits, no grav-plate refit | `07-equipment.md`, `12-` §6 |
+| **Anti-missile shoulder fit** | Two Broadleaf turrets, 600 rounds each, ball-and-socket mount | `07-` |
+| **Chaff, flares, thrusters, gyros** | The Kestrel package a Tyro does not have | `07-` |
+| **Cockpit recordings** | Everything recorded; the Guard's backdoor access | `07-`, `19-` §4 |
+| **Low-gravity ground fighting** | Ten-metre jumps, slow falls, longer missile range, no steering | `04-terrain-and-maps.md` §2 |
+| **Chel's surface** | Rock, canyons from the extraction, black sky, one sun | `11-` §3 |
+| **AIs in the planning room** | Hooked into the speakers, cross-checking each other | `19-` §4 |
+| **Analysing an opponent** | The archive filter, and Radecki's eight-percent missile deficit | `12-` §6 |
+| **The academic calendar** | Term ends December; break to 13 January; twenty printed pages | `12-` §6 |
+| **Cast** | Cal and his father, Ọlatẹru, Bhaskar, Ramírez, and Corpsman Miller | `22-cast.md` |
+
+**A rank split in the source.** The chapter's text calls Cal's father **Vice Admiral** Farragut Madine; its own dramatis
+personae calls him a **Rear Admiral**, and ch. 8 had him already as a vice admiral in command of the Second Fleet. The
+docs follow the chapter and the fleet list, and the cast row records the split rather than choosing silently.
+
+**Open.** Whether the anti-missile fit is ever built, and what it costs unit seventeen in armour or heat. Whether the
+academy's grant for grav-plates ever lands, which decides how the centrifuge room reads in a later year. What Radecki's
+manual-aim weakness means for a tabletop duel — whether it is a skill penalty, a trait, or only a scenario note. Whether
+Cal's father's "deployment" is the Second Fleet's move or something else. Whether chaff and flares exist outside the
+Kestrel family at all.
+
+**Not added.** Miller's tour of the centrifuge's price tag, the raspberry at DeVault, the suitcase with the
+busted wheels, and Arc's worry that Cassie will be bored of him are colour. The author's note is commentary (the chapter
+schedule, and Farragut Madine's standing among the series' bad fathers).
+
+## Chapter 49 — Scandal
+
+**Stated.** December 20, 2847, the same day as ch. 48 and the other half of it: Tycho Hall's foyer with the suitcases,
+a campus emptied by the morning's departures, and **Jessica Morrow** walking round the grav-car before the princess is
+allowed into it. The chapter is the road out of Vidako — the Montalbans' private plane, San Teodoro's spaceport, a
+cordon of city police and spaceport security holding the press five metres back — and the politics already waiting at
+the far end of the flight.
+
+**The scandal.** **Fletcher Radecki** gives a doorstep interview on his way off-world, and it is on the planetary net
+before Arc and Cassie reach the spaceport: "Duel of Honor for Imperial Princess's Hand", "Senator's Son Fights for
+Princess Cascada". He offers the honour of his family as the whole reason — "once the honor of my family had been
+insulted, I didn't have a choice" — refuses to comment on "any private relationship with Her Imperial Highness", and
+lets a reporter retail the refusal as confirmation. Cassie's analysis is the chapter's real content: billions only know
+what hits their planetary net, whoever talks first sets the tone, and the technique is to "fling enough shit at the wall
+that sooner or later, something sticks". A romantic rivalry costs the Radeckis nothing and buys the senator a lever on
+bills, and the story can be dragged out at every camera her family faces for months. She is angrier about the tactic
+than about the man — "it's why I have less than zero interest in ever standing for election" — and tells Arc flatly
+that he did not do this.
+
+**The counter-move.** At the foot of the stairs the same reporter asks whether she is playing games with two men. Cassie
+stops, tells Arc to kiss her, and does it in front of the cameras: "I don't want anyone believing that I have the
+slightest feeling for that asshole." Jessica hauls her up the stairs, and her verdict is that it will be all over the
+local net in five minutes flat. Arc's question is whether they have to do it all over again in New Toledo, and the
+answer is yes.
+
+**The Guard's method.** Cassie explains the arrangement Arc has been living beside: on campus Jessica stays out of
+sight and does what every other cadet does, matches Cassie's qualifications, and will follow her on her first tour of
+duty; off campus she is an imperial guard, which means sweeping the car for bombs and bugs, driving it herself because
+a chauffeur "isn't cleared to drive the princess", and working spaceport security to keep the media back. The car's
+computers do most of the driving and the manual override is the vulnerability. Her drill for the walk to the plane is
+five sentences, and Cassie breaks it at the first microphone.
+
+**The call home.** **Camden** and **Audrey Sandhurst** send a recorded message: they hope he has a friend staying over
+the break, they cannot afford to fly him home, there will be two whole months at home after the second semester, and
+the reporters have found them — "they want to interview us, Arc". Arc records a reply with Cassie in the frame and
+answers the question directly: "It's pretty much all true."
+
+**The holiday split.** Pika has left first, and he has invited **Rain** to **Stellar Abyss**; Rain is spending the
+break with **Senator Dorotea Catalina**, who has become something like a mother-figure. Cassie's read on Pika's chances
+is the chapter's quietest line: she likes Rain, but any relationship she has will not be simple, and Pika may not
+understand what he is getting into.
+
+**Matched already.** December 20 as the end of term (ch. 48); Chel as the duel's ground, called "the artificial moon of
+Chel" in the press (chs. 41, 43); duels as public and legal business (ch. 41); Jessica's cover and its exposure as
+"Cadet Morrow" (chs. 21, 35); her mandate as Cassie's life and not Arc's (ch. 44); the Montalbans as the holiday hosts
+(ch. 34); Rain's connection to Catalina (ch. 7); Arc's family on Zurah V and the silk mills (chs. 20, 38); the fleet
+Saker as the austere transport (ch. 32); Nicé/Nicté as a spelling split (chs. 33, 140).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Press and scandal** | Who talks first sets the tone; a scandal as a lever on bills | `11-` §4 |
+| **The senate's abolitionist bloc** | Politicians who want everything in the senate's hands | `11-` §1 |
+| **The spaceport cordon** | Five metres, city police, police drones, the portable stairs | `11-` §3 |
+| **Guard cover and advance work** | Cadet on campus, guard off it; the sweep, the driving, the drill | `12-` §4, `22-cast.md` |
+| **Armoured grav-car** | Armour, tinted glass, computers drive, manual override | `07-` §3, ground cars |
+| **Ducal private plane** | The Montalbans' aircraft and the staircase in the open | `07-` §3, ground cars |
+| **Nicté's plane** | The duchess sends the family's own aircraft | `11-` §4, cast |
+| **The Sandhursts' means** | The fare home is beyond them; the press has reached Zurah | `11-` §4, cast |
+| **Cast** | Tarquin Radecki as a senator in his own right; Catalina, Camden, Audrey, Nicté, Jessica, Fletcher, Rain and Pika | `22-cast.md` |
+
+**A senator who was only a father.** Tarquin Radecki had no row of his own in `22-cast.md`; he existed inside his son's,
+and ch. 49 makes him a political actor who owns the lever. He now has a row in §3, with the chapters that establish him.
+
+**Open.** Whether the interview costs the Radeckis anything at all, which this chapter does not resolve. Whether
+Catalina's interest in Rain is patronage, family or something with a price. Whether Rain takes up Stellar Abyss. When
+the news actually reaches Zurah — Arc's "must have got as far as Zurah by now" is a guess about his own parents.
+Whether Jessica's misgiving about the kiss is vindicated later in the sweep.
+
+**Not added.** The chauffeur wrestling the suitcases, the bucket-of-ice-water look, the cat that has just marked its
+territory, the plane's cushions and the reporter's holo-drama line are colour. The author's note is commentary: the
+Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's second year.
+
+## Chapter 50 — Maneuvers
+
+**Stated.** December 20, 2847, New Toledo: the duke's private plane, a second line of reporters and cameras at the airport, and a fast-moving convoy along a police-blocked route into the Palacio de las Orquídeas. The visit is framed by the duchess as a **personal invitation** rather than a formal event, which is why there is no parade of 'Mechs in Montalban colours this time. The chapter is Cassie's: a bug in her bathroom, a background check she asked for, her parents' briefing, and Itzia Montalban asking the questions everyone else avoids.
+
+**The bug.** Jessica finds one device, "a few years old", hidden in the toilet tank. Not the duke's work, she thinks — he would buy better — but a cleaner paid off on the assumption the princess would be given the same rooms. She offers to work out which servant was compromised; Cassie's first order is to sweep Arc's room instead.
+
+**The vetting.** Jessica's admission is the chapter's structural gift: at her request **imperial intelligence ran a thorough background check** on Arc, a process "much more… extensive" than the preliminary investigation every academy applicant gets and which Orion read in ch. 21. The findings are exculpatory and a little sad — an average working-class family, no criminal records, no large debts, no relatives in the Singularity — and the file sits with the emperor and empress. Jessica's objection is not the cadet: "I don't think there's much of a chance your father will ever approve of him." Cassie's answer is the constitution's scope — the **Obligation of Espousal** covers marriages and not boyfriends — and three years of academy plus a term of service each before any of it matters.
+
+**The briefing.** Her parents' message needs a retina scan, a passcode and a thumbprint, which is how she knows it is not a holiday greeting. Cordelia opens it: the children's gifts are coming by courier to Vidako and will arrive after the holidays, and Cassie has "dragged him into our world", so Arc is now her responsibility. Altair's half is the war. Wai has broken the Na'xir in orbit at Ha'veth and is bogged down clearing hives off the surface, with LeShaii losses the palace is keeping quiet; **Rear Admiral Madine**'s group is following; **Rear Admiral Cree Void Skimmer** takes the *Carinus* to Bian; **Rear Admiral Masarik** takes the *Vitellius* to Tau Ceti; contact is already made at Shaii'veth; and further groups, the *Numerian* among them, go to the Singularity border so it does not "appear weak". Cassie's arithmetic is that four carrier groups at once is more than the Imperium has committed since the Singularity War; Lyra puts it at "a minimum of twenty-seven thousand personnel" and notes the marine complements would raise that.
+
+**Itzia's lesson.** The duke's daughter is twelve, has grown, and knocks to ask whether Cassie is frightened for Arc. The answer is more angry than afraid. What follows is the constitution from a child's side — the emperor has **ten Rights and three Obligations**, a duke six and two, and a princess imperial four beyond Election and Espousal: one recommendation a year to each academy, Service, Support, and Impeachment. None of them stops a duel, which is the point. What Cassie has is **soft power**, and Radecki has shown he does not care what she wants.
+
+**The plan.** In the cigar lounge Esteban, Marcus, Santiago and Arc are arguing about how much can be bolted onto a Tyro — "there's a practical limit to how many guns you can bolt onto something" — and Cassie arrives with the request that Arc be allowed to practise in one of the duke's **two F-2 Tagmas** over the month: "It's not quite a Janissary, but close enough." The chapter ends on a schematic on her tablet which the text does not describe.
+
+**Matched already.** New Toledo and the Palacio de las Orquídeas as the holiday destination (chs. 32, 34, 49); the duke's Tagmas and the palace 'Mech strength (chs. 32, 33); Orion aboard the *Numerian* (ch. 21); Wai's Fifth Fleet at Ha'veth and the Second Fleet moving behind it (ch. 42); the Right/Obligation of Espousal (chs. 28, 34, 38); Altair at fifty-four (ch. 34); the empress's telomere work (ch. 64); Jessica's mandate and the lace (chs. 28, 44); F-2 Tagma as last-generation chassis in ducal service (ch. 32).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Rights and Obligations** | Emperor 10/3, duke 6/2, a princess's four rights; soft power | `11-` §4 |
+| **The vetting of a partner** | Imperial intelligence check; the file with the emperor | `11-` §4 |
+| **Espousal covers marriage only** | "Not boyfriends"; the rule's second name | `11-` §4 |
+| **The empress** | Daughter of the Duke of Teegarden's Star; gene-mod; lifespan law | `11-` §4, cast |
+| **A personal invitation** | No 'Mech parade; police-blocked convoy | `11-` §3 |
+| **Four carrier groups** | Ha'veth, Bian, Tau Ceti, the Singularity border | `12-` §2 |
+| **Carinus, Vitellius, Numerian** | The hulls named in the briefing | `12-` §5 |
+| **Practising in a Tagma** | Two F-2s, lent for a month | `12-` §6 |
+| **AI force arithmetic** | Lyra's 27,000 and her proportion | `19-` §4 |
+| **The private lace chat** | Cassie and Jessica, "Clear?" | `19-` §4 |
+| **A limit on the Tyro** | Ajewọle on bolting things to a chassis | `07-` §2 |
+| **The bug hunt** | One old device, a bribed cleaner | `22-cast.md` |
+| **Cast** | Itzia, Esteban, Marcus, Santiago, Cordelia, Jessica; new rows for Cree Void Skimmer and Masarik | `22-cast.md` |
+
+**The Madine rank split, again.** Ch. 48's prose called Farragut Madine a vice admiral and its own cast list a rear admiral. Ch. 50 has the emperor's briefing call him **Rear Admiral**. The docs keep the vice-admiral reading from ch. 8 and the fleet's order of battle, and both cast rows now say that the source disagrees with itself twice.
+
+**Open.** What the schematic is — the chapter cuts away, so the refit cannot be described until a later chapter does. Whether the bug was the duke's people or, as Jessica guesses, a bribed cleaner. Whether the four groups are the war the Second Fleet was told not to be distracted by (ch. 48) or a wider commitment still being staffed. What the empress's "signals" warning costs Cassie politically.
+
+**Not added.** The cigar smoke in Arc's clothes, Itzia's nose wrinkle and encyclopedic knowledge of the palace paintings, and the author's note are colour and commentary. Jessica being "swayed" is the chapter's own cast list talking.
+
+## Chapter 51 — Dancing on Fire
+
+**Stated.** December 23, 2847, New Toledo: two days after the palace, and Arc's first time in a cockpit since the academy. Esteban and Marcus are on his team from the moment they hear the circumstances of the duel, but neither of them flies a Tagma, so the machines belong to the squad's last two pilots — **Pilar de Estrada** and **Willard Lysholm**.
+
+**The two pilots.** Estrada is young enough that Arc assumes a single fleet tour, and Esteban confirms it; she is one of the pilots he sponsored to the academy "with the understanding that as soon as her obligations to the imperium were met, she served in his guard". She salutes with deliberateness and precision, and before she gives up her off-duty hours she wants **comp time** "approved by Lieutenant Colonel Marín", which Marcus secures by promising the colonel "a bottle of her favorite tequila". Her terms to Arc are that he not waste her time. Lysholm is the harder conversation: a decade older, grey, lined, unable to meet the princess's eye — "the attitude of a whipped dog: half afraid that he was about to be struck, half snarling" — and an alcoholic, which is why Esteban's condition on the loan includes not having to sober him up at the end of a shift. He was **busted down** from lieutenant commander, having served aboard the *Licinius* and then the *Basiliscus*, and the *Basiliscus* is where it fell apart: **HD 189733 b**, a gas giant where the **Church of the Progenitors** had funded a xeno-archeology team digging into a floating derelict station in the upper atmosphere, "through an atmosphere that rains molten glass". Everything went wrong, the file is classified, and he was released from service afterwards. Marcus says you can see "the ghosts" in him.
+
+**The machine.** On the twenty-third Arc climbs into a vibrantly painted F-2 Tagma, bright red with fiery orange flourishes — "the difference between mechs meant to be seen, and mechs meant for battle" — and it is a **C variant**, a riot-control machine: rotary autocannon with six hundred **baton rounds** apiece in place of shoulder lasers, a **CS gas** nozzle where a flame-thrower would sit with two hundred gallons and thirty-two shots, no war club, a **plasma blade** on one thigh as a backup, and a shoulder launcher of seven laser-guided rockets labelled **PADS**, Precision Anti-Drone System. One tonne of thruster fuel. Iceni calls the software "primitive… like something that belongs in a museum" and carries "the necessary protocols for this old software" regardless.
+
+**The lesson.** Estrada's method is a baseline lap before anything else: 20 km/h, then 25, then a sprint of 27.9 where it should be over twenty-eight, because the right leg hesitates and the left arm has no full range — "decades of repair after repair", with no factory-new parts for ten or twelve years now that every plant has moved to the third-generation line. Then the thrusters, in four uses: **a charge**, **a jump to higher ground**, **a controlled fall**, and **evasion**. She demonstrates the charge at 50, then 60, then 70 km/h, and the evasion by bursting sideways out of a blade's reach and landing clean. Arc's answer names what he has been missing since ch. 48's simulation — "this is exactly what I need to dodge those missiles" — and Estrada's offer is to teach him to "dance on fire".
+
+**Matched already.** Esteban and Marcus as the guard's commanders (chs. 32–34); Estrada and Lysholm already named as the squad's two lieutenants (chs. 32, 34); the F-2 Tagma as last-generation chassis with no factory support (ch. 32, `12-`); thrusters as fitted equipment, fuel by the tonne (`07-`); the g-force modification path and its cost (chs. 29, 43); the palace and the guard (chs. 32–35, 50).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Tagma C riot loadout** | Baton rounds, CS gas, no club, one blade | `07-` §2 |
+| **PADS** | Seven laser-guided anti-drone rockets | `07-` §2 |
+| **Thruster doctrine** | Four uses; 50–70 km/h from a 27.9 km/h sprint | `07-` §2 |
+| **Old-chassis wear** | No F-2 parts in ten or twelve years; a bad leg | `12-`, last-generation section |
+| **Basiliscus, Licinius** | Lysholm's ships and the HD 189733 b rescue | `12-` §5 |
+| **Church of the Progenitors** | Funds xeno-archeology; the dig was theirs | `11-` §1 |
+| **The guard's base** | East side of New Toledo; hangar and firing range | `11-` §3 |
+| **The g-force training** | Lung and cancer modifications; land pilots skip it | `species/human.md` §3 |
+| **The AI in old hardware** | Legacy protocols, and calling the speed aloud | `19-` §4 |
+| **Cast** | Estrada and Lysholm in their own rows; Esteban, Marcus, Santiago | `22-cast.md` |
+
+**Open.** What happened at HD 189733 b, which the chapter deliberately withholds: the derelict, the Church's interest and the classification are all left hanging. Whether Lysholm comes back. Whether Tagma hours transfer to a Janissary or a Kestrel at all. And the machine's mass: the narration says sixty-odd tons, the workbook sheet says 55, and the workbook keeps the crunch.
+
+**Not added.** Iceni's disgust at the tobacco smoke, the smell of an old cockpit, and the author's note are colour and commentary.
+
+## Chapter 52 — Gifts
+
+**Stated.** December 23, 2847, New Toledo, evening into Christmas Eve. The first term's final grades post while Arc is in the shower, and Iceni reads them into his vision: Astronautics A- (92), 40 merits; Imperial Naval History A (100), 50; Introductory Pilot Evaluation A- (93), 40; War and Its Theorists A (98), 45; Xenobiology 101 B+ (89), 35. **Two hundred and ten merits of a possible two hundred and fifty**, and a **cumulative 657** — which the narration calls halfway to his first genetic retrovirus. Cassie has an A- in Xenobiology and As everywhere else, "after all, had Enhanced NMDA receptors".
+
+**The dinner.** The duchess catches them in the corridor first, dressed for dinner and entirely aware of what she has interrupted, and tells them the next two days are spoken for. At the table Duke Alvarez airs the grievance the whole duchy runs on: "the single most significant economic driver on the planet was placed so far from the capital", and imperial requests are not taken seriously. Arc answers him in his own house and then realises he has interrupted a duke — a company of front-line 'Mechs with their techs, pilots, munitions, Sakers and grav-trucks, the *Honorius* in orbit, and a space elevator the world did not pay for; "in a crisis… you invoke *in loco imperatoris* and take the entire academy under your command"; the duke normally keeps **a single squad of four**, and the emperor has stationed **twelve times that number**. Marcus takes the cadet's side out loud. Cassie ends it with the one thing the duke cannot refuse: a **travelling exhibition** — El Greco, Picasso, Dalí, Benéitez's portrait of the first emperor — and no price, because "friends accept each other's gifts in the spirit in which they were offered".
+
+**Christmas Eve.** A feast of indigenous and transplanted Terran seafood, the preeminent citizens of the city invited; then the family's public appearance on the **south balcony**, with Cassie alongside them and Arc fading back against the wall beside Marcus. Half an hour of waving at a crowd of hand-drawn signs, children on shoulders and "enthusiasm bordering on hysteria" that Marcus, fifteen years in the family, has never seen. Jessica is on the roof with half a dozen drones, tied into the duke's guard and the city police. A midnight service at the **cathedral at the centre of the city** follows, where Arc — who has felt the same at the Taaran Buddhist Temple at home — is reminded that he does not believe any of it.
+
+**The gifts.** In her room, in linen pajamas: Nakagami's **memoir of the Singularity War**, inscribed by the admiral himself to "Cadet Sandhurst" and signed **'Uncle' Jack Nakagami**, with notes in the margins left to find; and the **Sitātapatrā** statue Arc bought in The Valley, so that something of his rides in her cockpit. The chapter fades to black on the two of them.
+
+**Matched already.** The palace and the duchess's Christmas invitation (chs. 32–34, 49); Nakagami (chs. 7, 36, 47); Taara Buddhism and the statue's purchase (ch. 46); the leatherback as meat (ch. 7) and as game (ch. 104); the merits economy (chs. 9, 22, 29, 36); Cassie's NMDA receptors (ch. 7); *in loco imperatoris* (ch. 13); the *Honorius* (chs. 37, 43, 44); Zurah V's mulberry-and-rice agriculture (chs. 1, 11).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Semester 1 report card** | Five courses, 210 of 250 merits, 657 cumulative | `08-` merits |
+| **The merit arithmetic** | 250 a semester, 500 a year — the doc's 2,000 corrected | `08-` |
+| **The garrison** | A squad of four normally; twelve times that from the emperor | `12-` §4, `11-` §4 |
+| **In loco imperatoris triggers** | Singularity attack, pirate raid, the Swarm | `11-` §4 |
+| **Vidako's economy** | Scarce cleared land, tourist hunting, leatherback, no lamb | `11-` §2, `13-` |
+| **The space elevator** | Free of charge; the planet's biggest economic driver | `11-` §2 |
+| **Christmas at New Toledo** | Nochebuena, the cathedral, the south balcony, the crowd | `11-` §2, §3, §4 |
+| **The exhibition offer** | El Greco, Picasso, Dalí, Benéitez's first emperor | `11-` §4 |
+| **The Swarm named** | "The Swarm that's hit the LeShaii worlds" | `11-` §1 |
+| **The statue delivered** | Sitātapatrā handed over on Christmas Eve | `11-` §3 |
+| **Nakagami's memoir** | Inscribed, annotated, "'Uncle' Jack" | `22-cast.md` |
+| **Iceni and the grades** | "Am I not someone?" | `19-` §5 |
+| **Cassie's NMDA receptors** | The explanation for her grades | `species/human.md` |
+| **Cast** | Arc, Cassie, Nakagami, Esteban, Marcus, Alvarez, Nicté | `22-cast.md` |
+
+**The merits arithmetic.** `08-` said a perfect year was **2,000 merits** — five courses at up to fifty, twice a year, is 500, and the chapter's own 250-a-semester confirms it. The line is corrected to 250 and 500, which also restores the doc's other claim that two perfect years buy one thousand-merit treatment. The narration's "halfway" to the first retrovirus does not match 657 of 1,000; it is recorded as prose, not as a second price.
+
+**The company.** "An entire company of front line mechs" and "twelve times that number" of a four-'Mech squad are both in the same speech, which makes the company forty-eight — three platoons on the ch. 103 chart, though no chapter states a company's establishment. The figures are recorded side by side and left unreconciled.
+
+**The marriage's age.** Ch. 33 gave Esteban and Marcus ten years; ch. 52 has Marcus say "nearly fifteen years now". Both rows carry the split.
+
+**Open.** Whether Arc ever buys the retrovirus, and which one; whether the exhibition happens and who curates it; whether the *Honorius* counted "in orbit" over Vidako at Christmas is the cadet training ship of the spring semester or a standing station; what became of the duke's request for a second elevator; and whether the crowd's enthusiasm for Cassie costs the family politically, as her mother's warning in ch. 50 implies.
+
+**Not added.** Arc's four centimetres of regrown hair and his need for a trim, the duke's chef and the garlic in the rub, Cassie's face buried in his shoulder, and the author's note are colour and commentary. The fade to black is the author's own line and is not a scene to be written.
+
+## Chapter 53 — The New Year
+
+**Stated.** December 25, 2847, New Toledo, then the rest of the winter break into 2848. Cassie's POV, for the first time in bed with someone: four months since they met, "no second thoughts at all", and Lyra complaining that she has "only had Iceni to talk to all night". Jessica comes in to say that breakfast is being laid out and that Itzia's present is "rambunctious"; she also warns Cassie not to fall "too head over heels", on the grounds that "some men lose interest after—", and is told with absolute certainty that Arc will not.
+
+**The cat.** Itzia's Christmas present is **Carámbano** — "icicle" — a light-grey, dark-spotted cat with tufted ears and long cheek fur, which Duke Alvarez explains is a revivified **Iberian lynx** from a megacorp's luxury-companion line: the wild population died out in the mid-21st century, the DNA survived in zoos, and about a century of breeding has heightened its bonding and redirected its hunting into going for the face of anyone who threatens its owner. Males reach sixteen kilograms. Marcus's verdict is that it will be "gentle as a baby" with Itzia and "a nasty little bodyguard" if she needs one; Lyra offers to show Cassie Biosynth's promotional images of what the claws do, and is told no.
+
+**The press.** A second cathedral service on Christmas Day, and the media waiting between the doors and the duke's car behind a police line. Cassie decides the family's public duty — "to calm the public, to comfort people when they are frightened" — outweighs "no comment", and answers: she has been briefed on "the ongoing fleet operations in the former LeShaii systems"; Wai took a **carrier battle group**, not an entire fleet, "which I believe is a matter of public record", and has the family's full confidence; the idea that the duel reflects a senate fissure is "Ridiculous". When a reporter asks whether it is instead "motivated entirely by your romantic entanglements… with the Imperium at war", Arc answers — "Tell that to Fletcher Radecki, since he's the one who wanted it" — and she closes by wishing everyone a good holiday, "whatever your faith". Jessica steps in front of the microphones to end it. In the car the duke asks what he may say when the same questions come to him, and Cassie promises to have Lyra summarise whatever he is cleared for.
+
+**The war.** A passenger liner from the core worlds brings word that the ***Vitellius*** has engaged a Na'xir fleet "on the outskirts of the Tau Ceti system, in the star's extensive debris disk", with "substantial damage". Fleet confirms the loss of the ***Orestilla***, a **Livian-class destroyer** with a crew of **362** — potentially "the single greatest loss of imperial life during a combat engagement since the Singularity War". The family watches it in a den off a holo-projector, and **Rear Admiral Townshend**, Superintendent of the academy, is the talking head: sixty-five years of preparation since Wolf 1069, "the Na'xir are tough", Vidako is "one of the best protected worlds outside of the core" because the academy can field "almost a hundred and fifty mechs at any given time… one fifth the mech forces spread throughout the entire fleet", and the message is "stay calm, and go about your business".
+
+**Santiago.** The interview ends and the duke's son stands up: "You can't seriously still expect me to study architecture now, can you?" His father says he does, and that he has "already selected cadets for the next three years". Santiago then asks the princess imperial for **her recommendation** instead — "It isn't your choice, Papá. I'm not asking you anymore." Cassie refuses to be used against her hosts in their own house, gives him the rest of this year and one more to finish school, and promises to spend her recommendation only if he and his parents agree, "so that your father isn't put in the position of breaking the commitments he has already made". The house is stiff for the rest of the visit; the cadets spend their remaining days at the firing range with Estrada and fly back to San Teodoro at the end of the break.
+
+**Matched already.** The Montalban family and the palace (chs. 32–35, 49–52); Jessica's mandate and manner (chs. 28, 44, 49–50); the Right of Recommendation (ch. 50); Wai's carrier group at Ha'veth and the reports of its loss (chs. 42, 50); the Na'xir war (chs. 42, 54); Wolf 1069 as the Singularity's benchmark (chs. 23, 36); Esteban's sponsorship of Estrada as the same patronage machinery (ch. 51).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Right of Recommendation in use** | Santiago asks Cassie; she defers to the family and promises to spend it | `11-` §4 |
+| **The imperial family's public duty** | Calm the public; the cathedral scrum and its answers | `11-` §4 |
+| **Wai's command corrected** | A carrier battle group, not a fleet | `11-` §4 |
+| **The academy against the fleet** | 150 'Mechs = one fifth of fleet 'Mech strength | `12-` §1, `11-` §2 |
+| **Tau Ceti engagement** | *Vitellius* damaged in the debris disk | `12-` §5, `06-` |
+| **Orestilla** | Livian-class destroyer, 362 crew, lost | `12-` §5, `06-` |
+| **Debris disk as terrain** | The star's extensive debris disk | `04-` §3 |
+| **Townshend** | Superintendent; Wolf 1069; "stay calm" | `22-cast.md` |
+| **Cadet recommendations** | A duke selects three years ahead | `12-` §6 |
+| **Biosynth Corporation** | Luxury-companion line; the engineered lynx | `09-`, `13-` |
+| **Carámbano** | Itzia's sixteen-kilogram bodyguard cat | `13-`, `22-cast.md` |
+| **AIs talking alone** | Lyra and Iceni through the night | `19-` |
+| **Cast** | Townshend, Santiago, Itzia, Jessica, Cassie, Alvarez | `22-cast.md` |
+
+**The fleet's total.** Townshend's two numbers multiply to about **750 'Mechs** in the Imperial Fleet. Neither figure is given as an establishment, and the fleet's order of battle in the source has never been counted, so `12-` records 750 as an inference from his arithmetic and nothing more.
+
+**Open.** Whether Santiago gets his recommendation and the academy; whether the Montalbans' stiffness heals; how badly the *Vitellius* was hurt; whether the *Orestilla* was lost with all hands; and whether the press's turn to the war — rather than the duel — is the ch. 49 scandal being crowded out or merely paused.
+
+**Not added.** The breakfast menu, the coffee, the lynx's grumpy mewing, Cassie's dress, the shower joke and the author's note are colour and commentary.
+
+## Chapter 54 — Applied Tactics and Simulations
+
+**Stated.** January 12, 2848, Academy Hill, Vidako — room 207 on Sunday evening, then the first class of the new semester the next morning, the 13 January the academy calendar gives for resumption. Arc's POV.
+
+**The return.** Pika is back from **Stellar Abyss**, having dived the **Golden Banks** "with my mother and the rest of the pod"; the ring is not natural and the ocean floor was engineered "for a variety of biomes", some left to develop on their own and others purpose-built — "I say we, but really I mean my ancestors". He invites Arc, Cassie, Vee and Rain home next winter. Cal never left: he studied, exercised and grabbed simulator time, and has taken the pillow off Delvan Beck's empty bunk. The room has two desks and **no holo-projector**, so the newscast plays muted on a tablet. Cassie's present comes out of Arc's suitcase: **Admiral Nakagami's memoirs**, signed and annotated in his own hand. Cal cannot contain himself — "the chief of fleet operations", "the highest ranking officer in the entire fleet" — and says his father "had to beg half a dozen senators" for a recommendation, while Arc "just—win a few games, start dating a princess". Arc decides not to mention that the inscription reads **"Uncle Jack."**
+
+**Dinner, and the night.** Cassie sits beside him rather than across. Vee's crest is coming in as **pin feathers** — thin, stiff, waxy tubes with the colour still buried, "almost like quills", and itching badly. The talk turns to the first class cadets, who will graduate into the war: **Ireti Ọlatẹru** has been kind to them since the first day, and Cassie's cousin will be commissioned too. Vee's comfort — that they will put someone that important on a carrier in the core worlds, "same as they'd do for you" — is the wrong thing to say; Cassie stiffens and says she does not want to be treated any differently from any other pilot. That night Arc sleeps alone for the first time in weeks and cannot settle; Lyra tells Cassie her hormones are "all out of whack", and the two settle on the semester's **weekend pass** — dinner in the city and "the biggest bed they have".
+
+**The practicum.** Arc's first class is **Applied Tactics and Simulations** with Professor DeVault — "the equivalent of a lab course in the sciences" rather than a lecture, held in the **holo-tank** that takes up nearly a third of the war studies building. War studies majors only, admitted **only on DeVault's recommendation**, met every semester and **repeatable for credit** as often as a cadet will take it. Tactical simulations, he says, were invented "almost eleven-hundred years ago, in the long defunct nation-state of Prussia", and the emperor's own game, **Tacticalis**, is played in the room by two tournament winners: Arc, and **Kievit Red Crest**, a Torean with "nearly entirely white feathers, save for a streak of red through her crest", who won the year before him. Iceni adds that "the previous two winners washed out during Hard Burn". DeVault then rejects the game outright — "This, however, is not Tacticalis. That is a game… a game nevertheless" — and promises no terrain modifiers to memorise and no morale system to game, the point at which Arc winces.
+
+
+**Skuld.** The referee is **Skuld**, "the third, and youngest, artificial intelligence built by the Imperial Fleet to train the next generation of officers", her siblings at **Luna** and **Morena** making ship-captains and marine colonels. She has been at the academy "since the founding of the academy, at the end of the Singularity War", and greets "my brothers and sisters, who I know are listening" — Iceni, hearing it, says "I think she's talking to all of us at once". She is a black box cadets cannot game; Sloane's question about fairness gets "Who said that war was fair?" This semester's scenarios are new, built "with every piece of data fleet can send back from the front lines at Ha'veth, at Bian, and at Tau Ceti": the **Na'xir swarm**, two silhouettes, both eight-legged and compound-eyed, the smaller winged "like those of a bee, or a fly". "Together, we will learn to fight them. And you will learn to beat them."
+
+**The draft.** Ọlatẹru and Bhaskar Xiao-Solaris are teaching assistants for the opening session only: "they will both be shipping out on the ISS *Honorius* before the week is out, as will all of our fourth year cadets." The academy empties into the war in the first week of the semester, and Ireti's promised **Kestrel pilot** to spar against is still unkept.
+
+**Matched already.** Skuld as a Fleet-built institutional AI with siblings at Luna and Morena (`19-` §6); Kievit as a tournament-winning Torean cadet (`22-cast.md`); Prussia, Tacticalis and the emperor's sponsorship of it (`20-` §5); *Honorius* and the first class's spring deployment (`12-` §5); the Na'xir breeds and the war's fronts (`06-`); DeVault, Cal, Bhaskar, Ireti, Vee and Pika (`22-cast.md`); room 207 and Tycho Hall (`12-` §6); and Madine's Rear/Vice split (`12-` §2).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Stellar Abyss** | Ring and ocean engineered by Alu'kan ancestors; the pod | `11-` §2 |
+| **Golden Banks** | A designed reef; the holiday dive; next winter's invitation | `11-` §2, `22-cast.md` |
+| **Applied Tactics and Simulations** | Practicum, majors only, by recommendation, repeatable for credit | `12-` §6, `20-` §1 |
+| **The holo-tank** | A third of the war studies building; balcony, four rows, controls | `12-` §6, `20-` §1 |
+| **Tacticalis rejected** | "That is a game" — propaganda and talent-spotting, not training | `20-` §5, `22-cast.md` |
+| **Skuld's origin** | Third and youngest; Luna and Morena; since the academy's founding | `19-` §6 |
+| **An AI addressing AIs** | "My brothers and sisters, who I know are listening" | `19-` §6 |
+| **Kievit Red Crest** | White plumage, red streak; won the year before Arc; two washouts | `22-cast.md`, `species/torean.md` |
+| **Nakagami's memoirs** | Signed, annotated, "Uncle Jack"; chief of fleet operations | `11-` §5, `22-cast.md` |
+| **The price of a recommendation** | "Half a dozen senators", begged by Cal's father | `12-` §6, `11-` §5, `22-cast.md` |
+| **Madine's rank** | "Rear Admiral Farragut Madine" — a fourth data point | `11-` §5, `22-cast.md` |
+| **Fourth years to the front** | Shipping out on the *Honorius* before that week is out | `12-` §5 |
+| **Teaching assistants** | Ọlatẹru and Xiao-Solaris, for one session | `22-cast.md` |
+| **Na'xir silhouettes** | Eight legs, compound eyes, the smaller one winged | `06-` §1 |
+| **The three fronts** | Ha'veth, Bian and Tau Ceti as the fleet's own list | `06-` §1 |
+| **Pin feathers** | Vee's regrowing crest, and the itch | `species/torean.md` |
+| **Weekend pass** | One a semester; a hotel in the city | `12-` §6 |
+| **Dorm kit** | Two desks, no holo-projector | `12-` §6 |
+
+**Open.** Whether **Kitree** (ch. 30) and **Kievit** (ch. 54) are the same cadet — both Torean, both "Red Crest", both hostile, and the serial spells the given name two ways, so `species/torean.md` now records the split rather than asserting one person. Whether the January draft to the *Honorius* reconciles with ch. 43's May training cruise, which the commandant uses to postpone a duel; the text does not try. Which year Arc won Tacticalis, since Kievit won "the year before you". Whether Skuld's greeting reaches every AI on Vidako or only her two siblings — Iceni reads it as everyone. And what Ireti's Kestrel pilot was, now that she is leaving.
+
+**Not added.** The unmatched sock, Cal's pillow, the elevator ride and the newscast's content, the joke about Vee swimming, Lyra's "ridiculous" diagnosis as comedy, and the author's note with its Patreon count, revision schedule and pinup poll.
+
+## Chapter 55 — The Ambush at Ha'veth
+
+**Stated.** January 13, 2848, Academy Hill, Vidako — the morning after ch. 54's first class, which fixes that chapter's Sunday to the eve of the calendar's 13 January resumption. Arc's POV.
+
+**The cubicle.** Every cadet in Applied Tactics gets a room of their own: the lowest level of the dome, along the outside wall, joined by a semi-circular corridor. Ireti installs him — "This space will be yours for the duration of the current semester, and it's keyed to your neural lace, biometrics, and AI. Professors, TAs, and Skuld have override privileges, of course." It is a plain grey room with a padded chair, a small desk for a tablet and a holo-projector, and Skuld appears at its centre to brief him.
+
+**The brief.** A simulation of **Admiral Wai's initial ground-probe** against an outlying Na'xir hive on the largest island of the northern archipelago: the same troops and equipment the field commander had, "facing the same forces, with only the information our ground commanders actually had". The mission is to assess the Na'xir forces and installations and return "actionable intelligence on their combat capabilities". Iceni is authorised to start it, Arc may reset it as often as he likes until the end of class, and Skuld answers to her name.
+
+**The force.** "A fairly fast moving combined arms company… A bit understrength." One Outrider to scout and spot for the Culverin, two Janissaries for assault or reinforcing infantry, and at least one Culverin behind them — the summary never counts the Culverins, but "one of the Culverins" carried a plasma blade and the plan puts "the Culverin" at the rear, so the text implies more than one and never says how many. The bulk is a forty-eight man marine platoon in four twelve-man squads, each carried by its own Pronghorn, with four Sakers overhead. The Saker mounts "one rotary autocannon in a turret mounted beneath the cockpit, and eight short-range missiles on each wing" and can stay up about five hours. Arc's one criticism is the one the chapter proves: "that's a lot of ballistics. The whole group is light on energy weapons," and he would have brought more lasers.
+
+**The map.** Ha'veth — LHS 1140 until the LeShaii joined — orbits a red dwarf, and the ground reads "distinctly unnatural" to Arc: every leaf and blade of flora evolved to drink sunlight is **pitch black**, blue and green are "practically non-existent", and the sea fades "from a dark brown in the deeps to a sort of light orange just offshore". LeShaii fisheries line the shore, roads cross the island, the lowlands have been cleared for towns of wide, low, shell-segmented buildings with a **crystal plinth** at the centre of each. The hive island looks "like someone had loaded a brush with black paint and then flung it at the map": thickest in the west with a ridgeline that runs off north and curves east "like an uncoiling bullwhip", a dagger shape thrust southeast into the muddy-brown sea, and a dissolving tail of clumps and promontories beyond. The hive sits on the thick western mass; Wai dropped his probe on the dagger, three hundred kilometres away. The Sakers could cross that in an hour, but alone and without air control, so three stay at the landing site and one flies, swapping every hour. Two things show up at once: the Na'xir left the LeShaii roads intact, which suits the Pronghorns, and they have begun **terraforming** — oxygen rising east of the island, something in or near the hive actively changing the local atmosphere.
+
+**First contact.** More than two dozen fliers: a metre and a half long, around fifty kilograms, four legs, two arms ending in opposable claws, two enormous pincers, membranous buzzing wings, a tank backpack and breathing mask, and a rifle-analogue. Arc tags them **Na'xir Aeriel Troops** and decides they are "a closer equivalent to infantry than any kind of vehicle" — faster than any other 'Mech, perhaps not faster than the Outrider.
+
+
+**The ambush.** Arc picks ground a scout's data can find: a road cut through the rising rock of the foothills, sheared faces about ten metres high on both sides with wooded tops, the road itself "only twenty four meters across". Dispositions: both Janissaries forward, marines on the heights at twelve a squad, the other two squads with the Pronghorns anchoring just behind the Janissaries, the Culverin at the rear, all Sakers airborne — and the Outrider to let itself be seen, then draw them in, withdrawing "just fast enough to stay ahead of them". Orders are to **target the breathing tanks** and cycle through weapon types to gather data; the Culverin's railguns and missiles are held back to stop anyone escaping. When Iceni offers indirect bombardment on the Outrider's targeting data, Arc refuses it: "this is a fact-finding mission. The admiral wants to know what they can do."
+
+**The result.** The fliers bunch into the cut, realise what they have walked into, and try to scatter; the rock faces leave them only forward, up, or back. "All units fire." The Outrider drops to one knee and its CO-4 erases a flier outright; BA-50 flechettes come in bursts from the heights, four Pronghorn autocannons fire, a Janissary's Thermic Labs flamethrower gouts, and the other Janissary fires its shoulder IMT plasma accelerator. **Three oxygen tanks burst**, throwing their wearers down; four more fliers catch fire and climb in panic straight into the Sakers. All of them die. At one-tenth speed Iceni reads the recording: they **dodge autocannon rounds**, reacting faster than any human could, they cannot evade lasers, and the flamethrower covers too large an area to escape — and their chitin resists flechettes better than heavier autocannon. "I knew I wanted more lasers," Arc grumbles.
+
+**The second wave.** The patrol got a message out before it died, and the Na'xir commander reasons correctly that a patrol which met, pursued and was destroyed means a substantial force. Hundreds of warriors come on foot — two and a half metres, two hundred kilograms and up, overlapping near-black chitin plates, rifles with bladed bayonets — with more fliers overhead and **six Heavies**: twelve metres, thirty tons, eight legs, thick carapace, scorpion tail and stinger, war harness with tanks, breathing apparatus and two laser cannon, "nearly the size of a Tyro". The chapter ends on Arc grinning at them: "Let's see what it takes to kill you."
+
+**Matched already.** The Flier and Heavy rows and the swarm's ground profile (`06-` §1); the simulation's freeze, rewind, slow-motion and unlimited reset (`20-` §3); Wai's ground-probe as the historical scenario (`20-` §3); the Saker and Pronghorn as carriers (`01-`, `02-`); the LeShaii shell architecture and crystal plinths (`species/leshii.md`, ch. 42); Iceni's tactical advice and her refusal to pretend to experience (`19-`).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The practicum cubicles** | Lowest level of the dome; keyed to lace, biometrics and AI | `12-` §6 |
+| **Wai's order of battle** | Outrider, two Janissaries, Culverin(s), 48 marines, four Pronghorns, four Sakers | `12-` §1 |
+| **Saker armament** | Rotary autocannon under the cockpit, eight missiles a wing, five hours | `07-` §3 |
+| **Pronghorn** | Twelve-man squad, roof autocannon | `07-` §3 |
+| **Flier anatomy** | 1.5 m, 50 kg, four legs, two clawed arms, two pincers, tank and mask | `06-` §1 |
+| **Fliers dodge autocannon, not lasers** | The tactical finding of the ambush | `06-` §1 |
+| **Oxygen tanks as the weak point** | Three burst; four more burned | `06-` §1 |
+| **Atmospheric terraforming** | Rising oxygen; a hive installation worth targeting | `06-` §1 |
+| **Ha'veth's palette** | Black flora, brown-to-orange sea, no green | `04-` §4 |
+| **The defile** | A road cut as the ground the nine tile types cannot build | `04-` §2 |
+| **AIs researching humans** | Half a million media items; "wildly inaccurate" | `19-` §5 |
+
+**Open.** Whether the company carries one Culverin or more; whether what Arc plays is Wai's actual engagement or Skuld's reconstruction of it — Arc's own thought is that the admiral "gotten what he was going to get, from someone else, weeks or months before"; what the swarm wants the raised oxygen for; whether "Aeriel" is Arc's misspelling or the simulation's label; and how many Heavies a full hive can field, since six arrive at short notice.
+
+**Not added.** The romance-holo-drama exchange, the whistle at the map, the "most advanced RTS game ever" framing in the author's note, and the Patreon and publishing news are colour and commentary.
+
+## Chapter 56 — Paths to Victory
+
+**Stated.** January 13, 2848, Academy Hill, Vidako — the same class session as ch. 55, run on to the debrief. Arc's POV.
+
+**The fight.** "As it turned out, it took quite a lot." Seen as a war-game, the Na'xir infantry are simply better than imperial marines: nearly a metre taller, much heavier, four-legged for balance, **30 km/h** carrying rifle and breathing rig over torn ground and corpses, and still fighting after losing a limb. Their charge crosses the open faster than the simulated units expect, and Arc suspects the detail came from real battle data and did not go well for Wai. Fliers swoop, pot-shot with yellow laser rifles and scatter. The Heavies come on slowly and let the infantry clear the way, their stingers stabbing faster than the eye and tearing a Torean marine in half. Their **laser cannon** are the real threat: two shots wreck the Outrider — one melts through a thigh, the next traces the torso and lights off the autocannon's ammo belts, and the pilot rides the ejection seat out. The marines answer with flechettes, portable rockets and tripod-mounted infantry lasers. Autocannon rounds are "for the most part ineffective"; the Janissaries' flamethrowers continue to impress.
+
+**The sinkhole.** The ground collapses under the leftmost Janissary and the fifty-five tonne machine drops six metres. It keeps its feet by letting go of its rifle, and then Na'xir infantry swarm up out of the hole and start stabbing bayonets into the seams between armour panels. "They're trying to pry the ceramic plates off," Arc realises, and has the other Janissary wash it off with flame. The Culverin is finally committed: claws dig in, grav-field generators raise the missile racks at an enormous battery drain, half its dozen long-range missiles go up, and three short-range missiles leave a shoulder pack that falls away as they clear. The short-range volley shreds the front line for ten metres around each impact; two railgun shots — the shoulder IMT and the portable rifle — crack a Heavy's carapace and drop it. The long-range missiles come down behind the enemy rear, where a hundred-metre blast radius cannot reach Arc's own troops. Then the counter-charge, to see what a plasma blade does to Heavy Armor. The Na'xir retreat.
+
+**The hive.** Arc gets within sight of it and identifies the oxygen installations, but judges an assault too costly with what is left. The hive is a mound of grey and tan striated whorls that has swallowed most of the LeShaii city: more than **twelve acres** in footprint, "roughly the size of one of the imperium's larger sports stadiums", and **nearly sixty storeys** high. Vines on its exterior take in carbon dioxide and pump out oxygen — a **six percent** rise in concentration across the run. He will not bombard it: the city may be wanted again one day, and nobody knows whether the swarm takes prisoners.
+
+**The approval.** A loadout change needs Skuld's or DeVault's permission. Skuld refuses — "I can't allow you to make any changes which would give you an unfair advantage over the other cadets." Arc argues the probe's objectives were already met: the scouting patrol beaten, the response team beaten, eyes on the hive and the vines. She is, he thinks, surprised; "Well done. Most students lose to that reaction force," and then she allows any change that "could have been accomplished with the supplies taken to the ground by the **Galerius**'s drop-ships". Arc strips every autocannon out, fits light lasers to the 'Mechs and adds tripod lasers and rocket launchers to the marines, and runs the scenario again and again, Iceni logging weapon effectiveness. The profile that emerges is blunt: the ground troops are extremely resistant to **impact** damage — even a direct hit from a CrCoNi war club need not kill a Heavy.
+
+**The debrief.** Cal admits he lost his Outrider to the collapsing ground; DeVault explains the **tunnelling worker** breed, which reinforces the passages it cares about with webbing but can bring a tunnel up under a 'Mech's weight. Sloane dropped short-range missiles on her own Janissary to close a hole in her line. Asked for thoughts, Arc and Kievit Red Crest say "Flamethrowers" at the same moment. Arc's explanation carries the class: missiles wreck your own machine, but a 'Mech can take some fire while a warrior cannot. DeVault notes that both of them beat the scenario, that **Kievit was much faster**, "as fast as any time I'm aware of… counting fleet war-games", and that she found it by repetition and an ambush point in the forest south of the road. Christina Fortin asked for loadout changes too; the difference, DeVault says, is that Arc only asked after beating the default scenario. **Ten merits each** to Red Crest and Sandhurst.
+
+**Kievit, and Ireti.** Kievit vaults a row of seats into his aisle, calls him "mole-rat", trills in her throat, and says she has had little competition "since the class of '47 left". Ireti has the Kestrel pilot: finding him was not the problem, convincing him was, and she has a slot at **twenty-hundred** that night, outside the sim building, with Arc's friends and tech crew invited. "Cassie and I might have a surprise for him, too."
+
+
+**Matched already.** The probe's order of battle (`12-` §1); the Flier, Heavy and swarm profile (`06-` §1); the simulation's freeze, rewind, half-speed replay and unlimited resets (`20-` §3); the score-and-compare table (`20-` §3); the flamethrower's record (`07-` §2); Kievit as a tournament winner and the fastest known run (`22-cast.md`); Ireti's promise of a Kestrel pilot (chs. 44, 55).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Warrior speed and resilience** | 30 km/h over broken ground; four legs; fights on with a limb gone | `06-` §1 |
+| **Tunnelling worker** | Brings tunnels up under a 'Mech's weight; the sinkhole | `06-` §1 |
+| **Heavy laser cannon** | Two shots destroyed an Outrider; the stinger halves a marine | `06-` §1 |
+| **Hive dimensions** | Twelve acres, nearly sixty storeys, a city swallowed | `06-` §1 |
+| **Oxygen vines** | Six percent rise in local concentration | `06-` §1 |
+| **Flamethrower doctrine** | The workhorse; heat is the swarm's weakness | `07-` §2 |
+| **Impact resistance** | Autocannon wasted; railguns penetrate; a war club need not kill a Heavy | `06-` §1 |
+| ***Galerius*'s drop-ships** | The limit on approved loadout changes | `12-` §5 |
+| **Ten merits** | DeVault's reward to Red Crest and Sandhurst | `08-` |
+| **Kievit, on the page** | "Mole-rat", the trill, the citrus scent, class of '47, the forest ambush | `22-cast.md` |
+| **Kievit's year** | "Cadet Third Class" in DeVault's line, second class in the cast list | `22-cast.md` |
+| **A third spelling** | "Kieva" in the author's note | `species/torean.md`, `22-cast.md` |
+| **The Kestrel pilot** | Found; hard to convince; 20:00 slot; bring friends and techs | `22-cast.md` |
+
+**Open.** Whether **Kitree** (ch. 30), **Kievit** (chs. 54, 56) and **Kieva** (author's note) are one cadet, and which year she is in — the chapter contradicts itself twice on the second question. Who the Kestrel pilot is, which ch. 57 answers. What the "surprise" Arc and Cassie have for him is. Whether the hive holds LeShaii prisoners, which is why Arc refuses to bombard it. And whether the six percent oxygen figure is the hive's own working or an accident of the vines.
+
+**Not added.** The "most advanced RTS game ever" framing, the author's note on the Arc/Kievit contrast and the Patreon count, and the jokes about presenting a file to the class are colour and commentary.
+
+## Chapter 57 — Clipped Wings
+
+**Stated.** January 13, 2848, evening. Academy Hill and the Bachman Training Center. Arc's POV.
+
+**The news.** Arc messages Natalie on her **tablet** — the tech students have no neural lace — then reconsiders and invites her to dinner at **Tycho Hall** first. In the dorm he shares with Pika and Cal, the two of them are watching a news clip propped on a desk: "There's fighting in every system in LeShaii space now. On top of Tau Ceti." The clip is Ha'veth — the red sun, the dark sky, not a trace of blue — with Wai and Madine standing on the surface in front of a field hospital while lines of bandaged LeShaii refugees shuffle between the tents and the food lines. Asked why they do not simply drop nuclear warheads on the hive or use naval railguns from orbit, Wai answers: "It's also easier to crack an egg with a hammer. But then you couldn't cook with it. Look, this is an imperial world, and these are our people." Madine calls the retake "a deliberate, methodical offensive", island by island, to spare civilian life and the ecosystem. Cal freezes the image and grumbles that they will have to take it island by island, and that news-casts like this exist "just trying to keep the media from panicking". Arc works out the other half: DeVault's intelligence package came from somewhere, and the class will spend the semester fighting the Na'xir.
+
+**Dinner.** Arc invites Cal to eat with them, and catches his own hesitation — before break he would have read it as disdain, and would never have considered that the other cadet might be lonely. "I'll mention it to John and Sloane. Maybe." At the table: C'rise next to Rain, and C'rise immediately alert at the word Ha'veth. Arc is off double rations, the medical staff having decided he has put on enough weight. Natalie arrives without a limp — Doctor Seung's people did good work — and gives the chapter its ranking lesson: cadets graduate as **Ensigns**, "That's O-1", while she will be "an E-3 on a maintenance crew", which makes the cadet tables "officer country" and her "a sore thumb". Vee has decided Natalie is part of the group and has moved up to make room. Cal, Sloane and Rixey arrive with trays; Rixey does the talking and asks to hear about the Na'xir intelligence, while Cal, who should have been the one asking, looks distinctly uncomfortable.
+
+**Taiwo.** Arc and Cassie walk to Bachman arm-in-arm, Natalie and Vee behind them comparing tastes in music. Ireti is waiting at the foot of the steps with **Cadet Second Class Abioye Taiwo**: taller than Ireti, black hair clipped tight over the silver of his neural lace with the sides shaved, a neatly trimmed beard — the only cadet Arc has seen with one — and a voice that carries off the stone steps. Cassie places him at once: "Any relation to the dukes of Volans?" He is the **third son of Duke Sijuade**, from Ireti's own planet, and they were "in some competition for recommendations that year". He qualified to fly a **Kestrel**, and then at the end of his second year was diagnosed with **juvenile myoclonic epilepsy** — symptoms going back to his first year or earlier — and since g-forces trigger the seizures, Doctor Seung pulled his zero-g clearance even on medication. "He essentially had to go back and start his second year over." So he will not leave on the *Honorius* with Ireti, and will be at the academy for the whole second semester. His price, when Vee asks: "A treasure beyond price. She agreed that I could take her to dinner in the city, and that she would wear a dress." Iceni, reading the body language, tells Arc what Cassie has already concluded.
+
+**The match.** In the sim hall the upperclassmen are clearing out of the pods. Cassie takes the flat-screen between them and offers the **lunar surface**; Arc asks for a **Tyro** and nothing else "until the *Honorius* leaves", so that Fletcher Radecki cannot learn she has offered him a Kestrel. Preferred loadout: Natalie's thruster modification, **anti-missile turrets in place of the autocannons**, a plasma blade on the right hip, the laser rifle. On "Go" Iceni lights the thrusters and takes the Tyro sideways into the canyon — "If this was in a real mech, I would have just hit you with four g's of acceleration" — rotates and relights them to avoid the wall, and the shoulder turrets take six of eight incoming missiles while two break on the cliff. Debris comes down and Arc thrusts out of its way. "This was where Arc had died on every previous simulation," and the winter's thruster work with Lieutenant Estrada is why he is still standing. "Now, we make him come in close."
+
+
+**Matched already.** Tech students and neural lace (`19-` §2); the Bachman hall and its pods (`20-` §1); the Ha'veth campaign's dates and ships (`11-` §2, chs. 42, 45); Natalie as crew chief and her thigh wound (chs. 32, 36); Taiwo's squad (`12-` §3, Gamma Squad); the Radecki duel and Cassie's offer of a Kestrel (chs. 41, 48); Doctor Seung's clearances (`12-` §6).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Volans** | The Taiwo duchy, and Ireti's homeworld | `11-` §2 |
+| **Duke Sijuade's house** | Third son Abioye; a family Cassie knows at sight | `11-` §2 |
+| **Abioye Taiwo** | Second-class cadet, qualified Kestrel pilot, medically grounded, Ireti's price | `22-cast.md` |
+| **The medical disqualification** | Juvenile myoclonic epilepsy; g-forces a trigger; clearance pulled on medication | `12-` §6 |
+| **Ensign and E-3** | The officer and enlisted first rungs, in Natalie's words | `08-` |
+| **Madine's rank again** | Vice in one chapter's prose and its cast list | `11-` §5, `22-cast.md` |
+| **The Ha'veth ground campaign** | Island by island, refugees, no nuclear or orbital solution | `11-` §2 |
+| **AI on the actuators** | Iceni flies the thrusters on command, and reports the four g | `19-` §4 |
+| **The turret fit working** | Six of eight missiles downed in the canyon | `07-` §2 |
+| **A cadet-run match** | Terrain set from the flat-screen, the countdown, "Preferred loadout?" | `20-` §2 |
+| **Cal thawing** | The invitation, the hesitation, the arrival with Rixey and Sloane | `22-cast.md` |
+
+**Open.** The name of the island the hive stands on, and any of the archipelago's other islands. Whether Taiwo's epilepsy is heard of again in later chapters. What Radecki does when he learns Arc has a Kestrel to practise against. Who wins this match — the chapter ends on Arc's plan, and ch. 58 has the answer.
+
+**Not added.** The Patreon and Discord blocks, the *Perfect Ten* promotion, the author's note on Taiwo's purpose in book three, and the dramatis personae's jokes ("Has a date", "Quite pleased with her own insight") are apparatus and commentary.
+
+## Chapter 58 — Obstacles
+
+**Stated.** January 14, 2848, Academy Hill. Cassie's POV.
+
+**The morning.** Rainy season: banks of fog, a light drizzle, and the black leaves of the live oaks beaded with water that rolls off at a touch. Vee walks Cassie to her **Comparative Torean Politics** lecture eating **Procyoni chocolate locusts** out of a commissary bag — "Procy-Chocky", demanded thereafter "as tribute" — and complaining that the weather makes her feathers "all bedraggled". Cassie admits she feels like she is "walking on eggshells" around her, and says so rather than not; Vee's answer is that she went home and partied all break, reminded herself there are "a couple billion other cute boys in the imperium, and none of them are dating my friend", and got laid. The reconciliation is done by teasing and chocolate. Vee is taking the course for an "easy A" and bets a bag of locusts that Torean politics is taught by a human: **Professor Calderari**, middle-aged with her hair in a bun, is setting up the holoprojector when they come in. The class is "meant to teach humans how the fleets and the ark-ships are run".
+
+**The queue.** After the afternoon sims Cassie catches **Lieutenant Commander Libby**, who praises her thruster work — "Most students don't work on that until they're trying to qualify with an Outrider" — and asks for a qualification slot. He offers **Wednesday, 18 March**: "two standard months away". The academy has **over forty** of these runs to get through, each one requiring a **Saker** in the air and the **San Teodoro police** to reroute traffic, and it does not run more than one a day. She argues she is ready now and would like a patrol before the semester ends; "You won't find any special treatment here, cadet." She takes the slot. Lyra then tells her the thing that matters: nobody signs up — cadets are **notified** of a date — those requested by upperclassmen for patrols first, then the year in rough order of skill, and Cassie is scheduled **last out of her entire year**. Pika and Rain were simply given dates.
+
+**The theory.** At dinner and afterwards, in the corridor with the other cadets on the couches, Arc offers the explanation she has been avoiding: people get hurt on patrol. He reminds her of **Van Camp** being cut out of his cockpit after New Toledo, and of **Sareth Khan**, one of his own patrol, whose friend bled out in the jungle last year before help could reach him. "Have you considered that maybe Libby doesn't want you out there at all?" Cassie has, and shies away from what it would mean for her future in the fleet. She will not go over Libby's head to Marlowe, because "I really will come off as an entitled princess". Arc offers to cancel his evening with Abioye Taiwo; she refuses — he needs the practice and they have fencing club tomorrow anyway — and sends him off with a kiss and a promise to be on the roof or in their room.
+
+**The story.** Charlotte Sixkiller and Milla Cieszyński are caught giggling on a love seat, and confess to "front row seats to live imperial drama". A Palacio housekeeper has sold the planetary net a story about the holiday: two suites given, "one of those bedrooms didn't see much use at all", under the headline **"Princess escapes to winter love nest!"** The anchor is **Nina**, the blonde who pressed Arc about the space elevator at the duke's dinner, and her panel's second voice supplies the constitutional hook — "the constitution requires his approval for either of his children to be married". Cassie works out the timetable that actually frightens her: the planetary net now, Terra in a few weeks, Arc's parents not long after. She storms out, takes the stairs rather than wait for the elevator, and swears at the door of the dorm.
+
+**The plan.** Rain, Vee and C'rise are waiting for her. C'rise refuses to let the anger go to waste: "That is what makes this the perfect time" — the mind is loudest when it is upset, so everyone sits on their beds while she dims the lights and has Cassie breathe each worry out in turn. Cassie notices, in passing, how much the LeShaii's Imperial Standard has improved. What comes out of the quiet is a decision, not a calm: if Libby means to keep her out of a cockpit, she will prove she deserves one — she will beat every other pilot in her year, one by one, until he has to let her test out.
+
+
+**Matched already.** The rainy season, first seen arriving in late September (ch. 24); the engineered black-leaved live oaks (`13-`); the Procyoni locusts and their quarantine rule (`13-`, ch. 38); the Tyro qualification trial itself, its three hours and sixty percent (`12-` §6, chs. 36–37); Libby holding the non-patrol cadets until after the break (ch. 38); the recovery room Cassie shared with Charlotte Sixkiller (ch. 135); C'rise's promise to teach the room to empty its mind (ch. 47); the Right of Espousal (`11-` §4).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The qualification queue** | Over forty runs a year, one a day, Saker and city traffic, dates notified not chosen | `12-` §6 |
+| **Cassie's slot** | 18 March, and last of her year | `12-` §6, `22-cast.md` |
+| **Talleyrand Hall** | The elective lecture building | `12-` §6 |
+| **Comparative Torean Politics** | Vee's easy A, and a human professor | `12-` §6 |
+| **Professor Calderari** | Human, middle-aged, hair in a bun | `22-cast.md` (moved out of §7) |
+| **Fencing club** | The Wednesday-night fixture | `12-` §6 |
+| **Nina** | The anchor, and the space-elevator reporter named at last | `22-cast.md` |
+| **Procy-Chocky** | The cadets' name for the locusts, demanded as tribute | `13-` |
+| **Sixkiller and Cieszyński** | The gossip site, the love seat, the guilty giggle | `22-cast.md` |
+| **Vee's reconciliation** | The break, the eggshells, "couple billion other cute boys" | `22-cast.md` |
+| **C'rise's lesson applied** | Emptying the mind mid-anger; her improving Imperial Standard | `22-cast.md` |
+| **"Either of his children"** | The constitution's marriage clause, from a news panel | `11-` §4 |
+| **Libby the gatekeeper** | The schedule's holder, and the refusal of special treatment | `10-`, `22-cast.md` |
+
+**Open.** Whether Libby's motive is ever confirmed — the chapter gives Arc's theory and Cassie's fear, not a statement. Whether Cassie's plan works, and who she beats first. What the palace does about the story, and whether the emperor, or Arc's parents, ever answer it. Whether any of the forty-odd qualifiers ahead of her fail.
+
+**Not added.** The Patreon and Discord blocks, the *Fall of Duties* promotion, the author's note on giving Cassie a conflict of her own, and the dramatis personae's jokes ("Henceforth shall be addicted", "::winces in sympathy::") are apparatus and commentary.
+
+## Chapter 59 — Negotiation
+
+**Stated.** January 15, 2848, Shamballa, asteroid 2679 WLX, the Singularity. Ogden Autenrieth-Fujita the Second's POV — the first chapter of the sweep set entirely outside the Imperium.
+
+**The room.** Lobar Shioya opens with the succession: "None of us have failed to notice just how many of your father's burdens you have stepped up to shoulder over the past few months… It comforts them, I think, to have a sense of... continuity." Ogden pours two fingers of **Balvenie 2764**, a bottle older than the Singularity's independence, and works the conversation he has rehearsed with **Egeria**, who feeds him "a handful of sample responses using his ocular nerve, the text invisible to anyone but him". The politics, in their own words: war is unpredictable once begun ("Only a complete fool believes otherwise"); the Na'xir have "shattered six decades of peace"; the borders "which have held until now may not be the borders our children grow up with". Shioya observes that a distracted, weakened enemy is vulnerable — and Ogden cuts him off: "Don't say it out loud." The Imperium's industrial capacity, population and organisation are beyond the Na'xir's and beyond the Singularity's; the principles that drove the separation are "antithetical to the sort of hierarchical, central control necessary to field a fleet at scale", which is why no mega-corp has pushed for territory since the armistice. The corporations are "too—atomized", each with its own security division, arms production and shipyards, and Autenrieth-Fujita had no large-scale 'Mech line until Ogden's marriage into Livingston-Baylies. Rydin has no convenient daughter, "But he does have a healthy amount of self-interest." Shioya's answer is the security director's: "I've got a file a kilometer long on everyone this man has ordered murdered over the years."
+
+**The father.** Evelyn wheels in Ogden the First in his grav-chair: skin papery, dark circles, lips trembling, rarely walking further than bed to bathroom. He wishes she had joined the family earlier, wants grandchildren, pats her hand with a kindness he never showed his son. Evelyn is kept by force — "holding her entire family and everyone she cared about hostage" — and the chapter is explicit that her husband enjoys the knowledge.
+
+**Rydin.** Three people come up in the elevator: Rydin, whose party arrived on the *Trjegul*, and two security personnel relieved of "their most obvious weapons". He is a hundred and fourteen, beard greying through telomere treatments and the rest of his hair still blonde, in black cloth "so deep it seemed to eat the light" threaded with gold, and gold-wire glasses that Egeria reads as an encrypted link to his lace in no public register. Twenty years since his last visit — "that unfortunate business about the chromium deposits off Hyperborea's debris disk". The deal on the table: leasing the asteroid belt's mineral extraction rights to **Rydin Heavy Industries** for the next century, a **sixty-forty** split of profits, plus **right of first refusal** on osmium, palladium and a short list of other deposits for Livingston-Baylies and subsidiaries at going market rates.
+
+**The bad cop.** Ogden's father demands fifty-fifty, having been told the terms were even; Ogden lets him. Rydin freezes, asks whether the acting vice president can make the deal or not, calls the old man "a half-rotted corpse that screwed me two decades ago", and rises: three days on Shamballa, the original offer standing, then RHI looks elsewhere — "Perhaps it is time for a new vision to lead the way forward." Only afterwards does Evelyn supply the intelligence that makes the bluff safe: RHI's "veins in the Ranarsalr belt are running dry", it is already missing contracts, and it needs somewhere to send "that very new, very expensive fleet of mineral extractors" before debts force a sale.
+
+**The army.** Ogden takes Shioya down a secure elevator shaft to the core of the asteroid and shows him a repurposed docking bay: four simulator pods, four people who were in hospital beds weeks before, artificial limbs and new hair after "extensive neural surgery", and the first quartet of **DF-4 Erinyes** production models clamped along the walls with their cockpits open. The Livingston-Baylies lines "will continue to gear up until they are producing **thirty mechs a year**", fed by the ore Rydin will extract. "This is the beginning of the force which will, guided by your hand, win the war that my father and his generation lost against the Imperium." Shioya asks what is needed of him. "I need you to be my admiral."
+
+**The succession.** Two mornings later, Ogden the First is found dead in his bed, "his artificial heart non-functional". That evening Ogden, confirmed as CEO, signs the deal with Rydin. "Shioya's file detailing just how many deaths Rydin had arranged gained an additional entry."
+
+
+**Matched already.** Shamballa and asteroid 2679 WLX (`11-` §2); the compound, its boardroom, the black marble and the CEO's panic button (`11-` §2); Ranarsalr and its drying veins (`11-` §2, `17-`); the *Trjegul* (`11-` §7, `12-` §5); Egeria as Ogden's shackled AI (`19-`); the DF-4 Erinyes and Autenrieth-Fujita's production (`06-`, `09-`); Livingston-Baylies as the older line the Erinyes replaces (`09-`); Evelyn's capture and marriage (ch. 19, `22-cast.md`); Ogden's killing of Rensburg (ch. 42).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The RHI lease** | A century of belt mineral rights, sixty-forty, first refusal on osmium and palladium | `09-` |
+| **RHI's need** | Ranarsalr running dry, contracts missed, an extractor fleet to place, debts | `09-` |
+| **Lars Rydin** | A hundred and fourteen, the gold-wire glasses, the Hyperborea feud | `22-cast.md` |
+| **Thirty 'Mechs a year** | The production target before the war begins | `09-` |
+| **The core simulator bay** | A repurposed docking bay below the compound, four pods, four Erinyes | `11-` §2 |
+| **Ogden the First's death** | Found in bed, artificial heart non-functional | `22-cast.md` |
+| **Shioya the admiral** | The security director who changes sides and takes the fleet | `22-cast.md` |
+| **The Singularity's politics** | Atomised corps, the armistice, why it cannot field a fleet at scale | `11-` §2 |
+| **Balvenie 2764** | A bottle older than the independence | `11-` §2 |
+| **Egeria in the room** | Replies fed over the ocular nerve; the glasses identified as an unregistered lace device | `19-` §4 |
+
+**Open.** Who killed Ogden the First — the chapter's own last line files the death among Rydin's murders, while everything before it points at the son, and nothing settles it. Whether the thirty-a-year figure is reached. What RHI gets beyond the lease for arming a war. Whether the Imperium ever learns an army is being built — which later chapters answer.
+
+**Not added.** The Patreon and Discord blocks, *The Menace Above* promotion, the author's note on Ogden consolidating power, and the dramatis personae's jokes ("Very dead", "Turncoat", "Loves it when a plan comes together") are apparatus and commentary.

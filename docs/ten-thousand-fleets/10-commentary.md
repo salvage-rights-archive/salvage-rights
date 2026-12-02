@@ -72,11 +72,11 @@ that a correction upstream is a one-line change here, never a rewrite.
 | C'rise | LeShaii roommate; the comms specialist; carries the jungle arc | 27, 30, 99, 126 |
 | Ọlatẹru | Cadet who intervenes on C'rise's behalf; readers' favourite minor character | 30 |
 | Jessica Morrow | Imperial Security officer assigned to Cassie; her judgement is the book's most argued-about | 28 |
-| Tarquin Radecki | Senator's son, duel antagonist, read by readers as already selling to the Singularity | 38, 43, 64 |
+| Fletcher Radecki | Senator's son, duel antagonist, read by readers as already selling to the Singularity | 38, 43, 64 |
 | Nalu | Radecki's second; readers proposed making him the provocateur | 41, 43 |
 | Sareth Khan | The patrol's fourth pilot in ch. 39 — traumatised, insubordinate, refusing to engage the cornibuses at the drug camp; the benchmark for Arc's own discipline, and the case that marks Iyer's record | 39, 63, 72 |
 | Christina | Cadet whose bad call is compared with Arc's | 72 |
-| Libby | The voice of academy procedure | 72, 96 |
+| Libby | The voice of academy procedure — and in ch. 58 the voice of the queue: over forty qualification runs to get through, one a day, and no slot for a princess before 18 March, because "You won't find any special treatment here, cadet" | 58, 72, 96 |
 | Rain Makani | Alu'kan fourth-class cadet, Cassie's roommate | 101 |
 | Britta Lange | Name chapter; readers use it for the survival-minded cadet | 110 |
 | Lady Ren | Marlowe's machine and the yardstick for a heavy duel | 112 |
