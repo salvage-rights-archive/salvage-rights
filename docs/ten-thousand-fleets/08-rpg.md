@@ -106,7 +106,7 @@ morning** through Hard Burn had earned Arc **forty-two** merits by the first day
 **one hundred and thirty-two** — a little over a tenth of a genetic treatment, which matches the thousand-credit
 figure above (ch. 22). By the end of that week he is at **one hundred and eighty-two**, and the fifty-merit jump is
 exactly what Commandant Marlowe paid him for the street rescue (chs. 26, 29) — the ledger keeps adding up. Piloting earns its own: **running** in a simulator pod, as opposed to walking, is worth
-**ten merits** on the record (ch. 23); ch. 56 pays **ten merits each** to Arc and to Kievit Red Crest for beating the Na'xir probe, DeVault's reward for two very different approaches, and a **patrol into the jungle** pays them too, which is why Arc takes
+**ten merits** on the record (ch. 23); ch. 62 gives the bottom of the scale, **ten merits** in Introductory Pilot Evaluation being a **C-** and the score of the last pilot candidate in the class; ch. 56 pays **ten merits each** to Arc and to Kievit Red Crest for beating the Na'xir probe, DeVault's reward for two very different approaches, and a **patrol into the jungle** pays them too, which is why Arc takes
 Iyer's offer as a step toward graduation rather than a risk (ch. 35). The palace trip paid **one hundred merits** to each of them, "the equivalent of acing two academic courses", which
 put Arc just shy of **three hundred** — and the thing he wanted, the **Hyper Efficient Brain Flush** retrovirus
 against exhaustion, costs the same **one thousand** as any other genetic treatment, so the gap cannot be closed in

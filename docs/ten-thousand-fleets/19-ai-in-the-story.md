@@ -96,7 +96,7 @@ is worth roughly a career-ending fine), and kept out of any claim of canon.
 | Hold private conversations with other AIs, pass messages between hosts, and open a group chat across them | Iceni and Lyra talk; ch. 140's words "conveyed between Lyra and Iceni using the neural lace threaded through both his brain and hers"; Morrow opens a three-way chat with Arc, Cassie and Iceni on the tarmac; Lyra queries Juno for a bodyguard's position (ch. 38); and Cassie and Jessica keep "the private chat we maintained between their two sets of neural lace", which is how Cassie asks "Clear?" before unlocking her door and gets "Clear" back (ch. 50) | 29, 32, 38, 50, 135, 140 |
 | Pass security clearances and open locks | Gate clears on the AIs' clearance; a doctor's AI opens a locked door; Praetorian exchanges clearances with a base | 60, 42, 77 |
 | Spend money and handle paperwork | Lyra pays for a purchase | 38 |
-| Run simulations and act as referee/instructor | Skuld builds and referees scenarios, approves or refuses loadout changes | 54, 56 |
+| Run simulations and act as referee/instructor | Skuld builds and referees scenarios, approves or refuses loadout changes; in ch. 62 two cadets' AIs build one between them — Lyra takes the terrain and Mafui'e picks the enemy, one Myrmidon — and then count the match down "in a sort of chorus" | 54, 56, 62 |
 | Interface with obsolete hardware, and read it aloud | Ch. 51, in a decades-old F-2 Tagma: "Primitive. Downright savage, like something that belongs in a museum. But I have the necessary protocols for this old software" — and once hooked up, Iceni calls the speed unprompted as Arc runs the perimeter, "Twenty kilometers an hour", then twenty-five, then "Twenty-seven point nine kilometers an hour. It should be over twenty-eight", which is the machine's bad leg rather than the pilot's fault | 51 |
 | Do the arithmetic on a fleet movement | Ch. 50: given her father's briefing, Lyra estimates the four carrier groups at "a minimum of twenty-seven thousand personnel", notes that troop transports and marine complements for a ground war would push that substantially higher, and puts the figure in proportion — "still a relatively small proportion of the imperium's total fleet" | 50 |
 | Project holograms and speak aloud through speakers | Skuld's projection; Iceni speaking over the comm channel in a simulated voice | 54, 135 |
@@ -142,7 +142,7 @@ mechanism that blinds an AI to classified material can be used on it without war
 | Praetorian | Fletcher Radecki | 77 |
 | Whisper | Rain | 135 |
 | Talon | Kievit Red Crest | 135 |
-| Mafui'e | Ana Va'ai's instructor | 62 |
+| Mafui'e | Ana Va'ai, "his cadet" — a male voice on the sim channel, who asks for simple terrain because she still has trouble over rough ground | 62 |
 | Sync | Christina Fortin | 66 |
 | Juno | The AI that knows where Jessica Morrow is: Lyra asks, and tells Cassie that "Juno informs me that Jessica is close enough to intervene". Whether Juno is Jessica's own AI or a second Imperial Guard system beside **Aegis** (ch. 121) is not stated | 38 |
 

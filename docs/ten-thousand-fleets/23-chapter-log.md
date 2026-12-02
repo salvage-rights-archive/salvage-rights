@@ -2836,3 +2836,37 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** Whether Lady Ren really has no light lasers: ch. 61 says the four shoulder mounts carry missile pods, while Jastrow's ch. 21 inventory and the `f3-janissary-sabran` record both list four L-27s. What the right-arm assembly is — probably the sealed plasma shield generator Jastrow described, but ch. 61 does not name it. How the machine handles, which the next chapter's test flight answers. And whether Cassie ever gets to pilot it herself.
 
 **Not added.** The Patreon and Discord blocks, the reincarnation-fiction promotion, the author's note on putting two people in a cockpit, and the cast list's jokes ("Mech-sexual", "Don't scratch the paint", "Ninja, vanish!") are apparatus and commentary.
+
+## Chapter 62 — Fire Support
+
+**Stated.** January 21–22, 2848. The tarmac outside hangar 417, then the simulator hall. Cassie's POV.
+
+**The tarmac.** Arc walks Lady Ren out and takes her round the tarmac "much more cautiously than Cassie would have in his place" — she would have lit the thrusters on her first time out. Jastrow calls them back in: a day to fill the tanks and clear the fuel lines, dummy missiles to test the targeting systems, then a slot for weapons and thruster testing, and "the next week or so will serve as a shakedown". Cassie's private cost is the sentence she does not say aloud: the first time her 'Mech leaves the hangar, she is not the one flying it. Lyra asks whether she regrets the loan; she does not, and the resentment settles on Libby instead — "it's made me even more determined not to put up with Libby's garbage."
+
+**Arc's news.** Sareth Khan's court martial has reached the stage where it needs testimony, and Arc has an appointment tomorrow, which he is dreading. Cassie's answer is procedural and calm: they would need to appoint a judge advocate, seat a panel and give time to prepare a defence — "All you need to do is show up and tell them what happened. Then it's out of your hands."
+
+**The bargain.** The last pilot candidate in the class of 2851 is **Ana Va'ai**, recommended by the **junior senator from Proxima**, whose grade in Introductory Pilot Evaluation was **ten merits** — a C-. Cassie barely knows her. Second-semester sim time has moved off the basics into pairs and teams against simulated opponents "or even against each other", which gives Cassie her opening: she catches Va'ai at her pod and offers a match in exchange for the rest of the afternoon's coaching. Va'ai's eyes light up at the offer, which tells Cassie how close to washing out she probably is. "It's going to be a massacre, but—I'll do my best."
+
+**The bout.** Va'ai's AI is **Mafui'e**, who asks for simple ground because his cadet still has trouble over rough terrain. Cassie's loadout: a plasma blade at either hip, no rifle, and a **low-altitude drop pack** — thrusters, at the price of a thrown-off centre of gravity. The terrain comes up a black lava field: whorled and rippled stone, glowing openings onto live flows, gas plumes for cover, and Va'ai's Tyro three hundred metres off with a laser rifle. The AIs count down together — Mafui'e, Lyra, then both at once. Cassie throws herself left on the thrusters with the autocannons going, and the chapter states the rule the whole fight turns on: "Once a laser had been fired, no one could actually dodge it… But what Cassie could do was to change direction in that moment between Ana lining up her shot, and pulling the trigger." Va'ai fires deliberately, so every shot is telegraphed; Cassie zig-zags in, close enough at fifty metres to light both blades, throw the Tyro at the other machine and **drop the pack** — three tons, "nearly ten percent of a Tyro's total mass", and the difference in how the machine moves is immediate. The twin sweep burns an afterimage in the shape of a squashed broad X, through ceramic, through graphene muscle, through the cockpit; Va'ai's Tyro falls in two pieces.
+
+**The lesson.** After the reset Cassie gives the coaching she promised, and it is real doctrine: nothing wrong with planting yourself and choosing targets, since that is what a Culverin or a **Mangonel** does — but they have scouts feeding them targeting data, long-range weapons and a screening force. So swap the Tyro's autocannon and laser for **three short-range missiles on one shoulder**, "the way most Culverins mount" them. Va'ai objects that the machine is now "a full two tons heavier on the other side"; Cassie tells her not to worry because she will not be moving. LRM racks will not fit a Tyro at all — Lyra confirms it. Then a new scenario, built by the two AIs between them: volcanic outcrops, eroded pillars, steaming vents and ridgelines, and one **Myrmidon**. Cassie takes the high ground to spot, is lasered in the shoulder the moment she shows her head, Lyra sends the location, and Va'ai's three missiles tear the Myrmidon apart. "If we put you in a fire support mech, I'd be glad to have you watch my back any day." They reset and run it again with two enemies.
+
+**The point.** On the stairs, with Va'ai hugging her, Cassie makes a point of meeting Libby's eyes. Not only will she prove she is better than all of them, she can help her classmates while she does it.
+
+
+**Matched already.** The Mangonel as a fire-support machine (`12-` §4, chs. 33–34); Mafui'e as Va'ai's AI (`19-` §6); Ana Va'ai as last in the class and a later Culverin pilot (`22-cast.md`); the low-altitude drop pack (`07-`); pairs and teams in second-semester sims (`20-` §3); Khan's court martial as a coming proceeding (`12-` §6, chs. 39, 63–72); the Tyro's shoulder autocannons and the laser rifle (`07-`).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Ten merits is a C-** | The bottom of the grade scale, and last place in the year | `08-` |
+| **Ana Va'ai's standing** | Junior senator's recommendation, dead last, and Cassie's bargain | `22-cast.md` |
+| **Mafui'e corrected** | Not an instructor: Va'ai's AI, who calls her "his cadet" | `19-` §6 |
+| **Two AIs building one scenario** | Lyra on terrain, Mafui'e on the enemy, counting down in chorus | `19-` §4 |
+| **The drop pack's mass** | Three tons on release, "nearly ten percent of a Tyro" | `07-` |
+| **Improvised fire support** | Three shoulder SRMs on a Tyro, two tons of imbalance, no LRMs | `07-` |
+
+**Open.** Whether the drop pack should be restatted at 3 t rather than 1 t — canon gives the fuelled mass and the record does not, so the equipment pass has a number to settle. Whether Va'ai passes her qualification. Whether Cassie's campaign of beating the year actually moves Libby. And what Arc says at the court martial, which ch. 63 opens.
+
+**Not added.** The Patreon and Discord blocks, the otome-fiction promotion, the author's note on reading *Spare* while planning Cassie's career, and the cast list's jokes ("Dealing with complicated feelings", "Basically in heaven") are apparatus and commentary.
