@@ -24,6 +24,7 @@ import {
   SUPERHEAVY,
 } from "../data/chassis";
 import type { ArmorType, ConfigurationRow, IndustrialRules, MechType, MechTypeRow, PrimitiveRules, RulesLevel, StructureRow, SuperheavyRules } from "../data/chassis";
+import { rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 
 export type LocationCode = "HD" | "CT" | "LT" | "RT" | "LA" | "RA" | "LL" | "RL" | "CL" | "FLL" | "FRL" | "RLL" | "RRL";
@@ -402,6 +403,17 @@ function ceilHalf(x: number): number {
 }
 const tidy = (x: number) => Math.round(x * 1000) / 1000;
 
+/** The tons of armor for a number of points of a type with this multiplier. TechManual rounds up to the half ton; a book whose armor
+ * rounds to the nearest point (Master Rules, Revised p. 119) takes the smallest half ton whose points, rounded, reach the figure. */
+function armorTonsFor(record: Pick<MechRecord, "editionId">, points: number, multiplier: number): number {
+  const perTon = ARMOR.basePointsPerTon * multiplier;
+  if (rulesetOf(record.editionId).rules?.armorRounding !== "nearest") return ceilHalf(points / perTon);
+  let t = ceilHalf((points - 0.5) / perTon);
+  while (Math.round(t * perTon + 1e-9) < points) t += 0.5;
+  while (t > 0 && Math.round((t - 0.5) * perTon + 1e-9) >= points) t -= 0.5;
+  return t;
+}
+
 /** Engine weight: the printed column for the type times its stated factor, rounded up to a half ton. null if unknown. */
 export function engineTons(type: string, rating: number): number | null {
   const engine = own(ENGINE_TYPES.types, type);
@@ -637,7 +649,7 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
     label: "Armor",
     tons: perLocation
       ? perLocation.some((t) => t === null) ? null : tidy(perLocation.reduce((sum: number, t) => sum + (t ?? 0), 0))
-      : armorType && Number.isFinite(points) ? ceilHalf(points / (ARMOR.basePointsPerTon * armorType.multiplier)) : null,
+      : armorType && Number.isFinite(points) ? armorTonsFor(record, points, armorType.multiplier) : null,
   });
 
   let energyTons = 0;
@@ -693,7 +705,9 @@ export function maxArmor(record: MechRecord): Partial<Record<LocationCode, numbe
 /** The armor points a number of tons buys: the armor type's points per ton (16 times its multiplier), a part point lost (TechManual pp.54-55). Null for an armor type we have no row for. */
 export function armorPointsForTons(record: MechRecord, tons: number): number | null {
   const type = own(ARMOR.types, record.chassis.armorType);
-  return type && Number.isFinite(tons) && tons >= 0 ? Math.floor(tons * ARMOR.basePointsPerTon * type.multiplier + 1e-9) : null;
+  if (!type || !Number.isFinite(tons) || tons < 0) return null;
+  const exact = tons * ARMOR.basePointsPerTon * type.multiplier + 1e-9;
+  return rulesetOf(record.editionId).rules?.armorRounding === "nearest" ? Math.round(exact) : Math.floor(exact); // p. 119: the nearest point, not a part point lost
 }
 
 /**
