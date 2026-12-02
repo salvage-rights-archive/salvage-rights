@@ -1518,6 +1518,8 @@ export const PARTS_IN_EDITION: Record<string, readonly (readonly [part: string, 
     ["heatSink:single", 118], ["heatSink:double", 118], ["heatSink:double-clan", 118],
     ["myomer:standard", 115], ["myomer:masc", 122], ["myomer:masc-clan", 123], ["myomer:tsm", 122],
     ["configuration:biped", 115], ["configuration:quad", 82],
+    // A ProtoMech has the one cockpit, armor and jump jet of its construction rules and may not be four-legged (pp. 82, 124-126).
+    ["protomech:standard", 124], ["protomech:biped", 124],
   ],
 };
 

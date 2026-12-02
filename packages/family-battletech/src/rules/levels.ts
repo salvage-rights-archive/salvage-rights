@@ -64,7 +64,7 @@ export function patchworkOffered(record: Pick<MechRecord, "patchwork" | "chassis
   if (patchworkActive(record)) return true;
   if (record.omni !== undefined || record.unitType === "omnimech" || record.rulesLevel === undefined) return false;
   const phase = patchworkPhase(record);
-  return phase !== null && levelAtLeast(record.rulesLevel, levelIn(PATCHWORK_ARMOR.rulesLevel, phase)) && inGame(undefined, rulesetOf(record.editionId), record.rulesLevel);
+  return phase !== null && levelAtLeast(record.rulesLevel, levelIn(PATCHWORK_ARMOR.rulesLevel, phase)) && inGame(undefined, rulesetOf(record.editionId), record.rulesLevel) && partListed("option", "patchwork", rulesetOf(record.editionId));
 }
 
 /** The tech bases a unit at `level` and in `when` may choose, the ones that do not fit hidden: at Introductory only Inner Sphere (3025

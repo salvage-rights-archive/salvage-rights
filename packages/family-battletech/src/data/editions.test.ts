@@ -1,13 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { ALL_EDITIONS, EDITIONS, LEGACY_EDITIONS, bookName, bvLabel, editionName, latestDate, offeredEditions } from "./editions";
+import { ALL_EDITIONS, EDITIONS, LEGACY_EDITIONS, bookName, bvLabel, bvSpelled, editionName, latestDate, offeredEditions } from "./editions";
 import { CLASSIC, rulesetOf } from "./rulesets";
 
 describe("bvLabel", () => {
-  it("calls the TechManual figure BV2 for every edition but the Master Rules, Revised", () => {
-    for (const id of ["total-warfare", "bcr-tm", "gothic", undefined, "no-such-edition"]) expect(bvLabel(id)).toBe("BV2");
+  it("calls the TechManual figure BV2 under every edition that has no Battle Value system of its own built", () => {
+    for (const id of ["total-warfare", "bcr-tm", "gothic", undefined, "no-such-edition", "master-rules-revised"]) expect(bvLabel(id)).toBe("BV2");
   });
-  it("calls the Master Rules, Revised figure BV1", () => {
-    expect(bvLabel("master-rules-revised")).toBe("BV1");
+  it("calls a figure BV1 only under an edition whose own Battle Value is built, so no BV2 figure is ever shown as BV1", () => {
+    const built = ALL_EDITIONS.filter((e) => e.battleValue === "BV1").map((e) => e.id);
+    for (const edition of ALL_EDITIONS) expect(bvLabel(edition.id)).toBe(built.includes(edition.id) ? "BV1" : "BV2");
+    expect(built).toEqual([]); // Master Rules, Revised joins this list when its Battle Value system is built
+    expect(bvSpelled("total-warfare")).toBe("BV2 (Battle Value 2)");
   });
 });
 
