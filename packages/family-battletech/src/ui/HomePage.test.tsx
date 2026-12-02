@@ -467,6 +467,20 @@ describe("Classic BattleTech home under Master Rules, Revised", () => {
     expect(within(form).getByLabelText("Type").querySelectorAll("optgroup").length).toBeGreaterThan(0);
   });
 
+  it("cites the book under Type, not TechManual: construction p. 115 for a BattleMech and p. 129 for an OmniMech", async () => {
+    const user = userEvent.setup();
+    const form = await pickEdition(user);
+    const type = within(form).getByLabelText<HTMLSelectElement>("Type");
+    const note = () => document.getElementById(type.getAttribute("aria-describedby") ?? "")?.textContent ?? "";
+    expect(note()).toMatch(/BattleTech Master Rules, Revised Edition \(FanPro\), p\. 115\.$/);
+    expect(note()).not.toContain("TechManual");
+    await user.selectOptions(type, "omnimech");
+    expect(note()).toMatch(/BattleTech Master Rules, Revised Edition \(FanPro\), p\. 129\.$/);
+    await user.selectOptions(screen.getByLabelText("Edition"), "total-warfare");
+    await user.selectOptions(within(form).getByLabelText("Type"), "mech");
+    expect(note()).toMatch(/TechManual \(Catalyst Game Labs\), p\. 44\.$/);
+  });
+
   it("starts a 'Mech with the edition, a standard level that asks nothing, no year and no era, whatever level the form held before", async () => {
     const user = userEvent.setup();
     renderHome();
@@ -510,7 +524,8 @@ describe("Classic BattleTech home under Master Rules, Revised", () => {
       expect(screen.getByLabelText<HTMLSelectElement>("Edition").value).toBe("master-rules-revised");
     });
     expect(screen.queryByLabelText("Rules level")).toBeNull();
-    expect(screen.getByText(/^Play: BattleTech Master Rules, Revised Edition/)).toBeTruthy();
+    expect(screen.getByText("Play and construction: BattleTech Master Rules, Revised Edition (FanPro), FanPro 35000, errata 1 October 2004.")).toBeTruthy();
+    expect(screen.queryByText(/Construction: BattleTech Master Rules/)).toBeNull();
     expect(screen.queryByText(/Both editions build from the TechManual/)).toBeNull();
   });
 });

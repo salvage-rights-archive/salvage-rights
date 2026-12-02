@@ -159,6 +159,11 @@ export const lendsStarLeague = (ruleset: Ruleset): boolean => ruleset.rules?.sta
 /** Whether a record's rules level asks anything of what the game lists: not where the edition's book marks no levels. */
 export const asksLevels = (ruleset: Ruleset): boolean => ruleset.rules?.levels !== false;
 
+/** Whether the equipment picker offers "Show everything", which lifts the tech base and the item dates (never the edition's list, the unit type or the level). Not where there is
+ * nothing for it to lift: Gothic has neither, and an edition with a list of its own, no levels and no dates (Master Rules, Revised) keeps each base to its own equipment, so lifting
+ * the tech base would only show items its check then refuses. */
+export const showEverythingOffered = (ruleset: Ruleset): boolean => ruleset.game !== "gothic" && !(ruleset.equipment !== undefined && !asksLevels(ruleset) && !ruleset.dated);
+
 /** Whether the ruleset names any eras, so that a unit has a year and an era to pick: Classic and Gothic do, the older Classic editions do not. */
 export const namesEras = (ruleset: Ruleset): boolean => ruleset.eras.length > 0;
 

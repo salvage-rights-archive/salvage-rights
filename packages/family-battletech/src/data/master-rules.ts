@@ -32,6 +32,12 @@ export interface EditionRules {
   bladePages: Record<string, number>;
   /** Equipment a unit may carry only one of, by catalog id stem (ECM p. 136, TAG p. 147, targeting computer p. 148); `what` is how a finding names them. */
   onePerUnit: { what: string; stems: string[]; page: number }[];
+  /** The page where the book starts the rules of a unit type (the note under Type): BattleMech construction p. 115, OmniMechs p. 129. A type the book has no page for is not listed. */
+  typePages: Record<string, number>;
+  /** The book's own printed page for the rule a finding rests on, by the finding's `rule` where it has one and else its check id, for a finding whose cite names another book.
+   * The check runner puts this page in place of that cite; a finding with no entry here keeps no cite, because the book has the rule on no page, and a wrong page is worse than none
+   * (audit A sections 4 and 2.1-2.9, audit B for the equipment pages). */
+  checkPages: Record<string, number>;
   /** Check ids that do not apply: what they check is not in the book. */
   checksOff: string[];
   /** Its cost tables (pp. 149-151): their pages, and the prices that differ from the current ones (data/cost-master-rules.ts). */
@@ -45,7 +51,7 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
   levels: false,
   starLeagueLending: false,
   armorRounding: "nearest",
-  underweight: { level: "error", page: 115 },
+  underweight: { level: "error", page: 116 },
   minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 120 },
   munitionFills: [
     // The autocannon rounds are for the standard autocannons alone, not the Ultra, LB-X or Rotary (p. 133).
@@ -65,6 +71,32 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     { what: "TAG", stems: ["tag"], page: 147 },
     { what: "targeting computer", stems: ["targeting-computer"], page: 148 },
   ],
+  typePages: { mech: 115, omnimech: 129 },
+  checkPages: {
+    // The total weight "may not exceed or fall short" of the tonnage (p. 116); an OmniMech's pods may not weigh more than its pod space (p. 129).
+    weight: 116,
+    "omni-overweight": 129,
+    "omni-pod-space": 129,
+    // The Critical Space Table (p. 115); what endo steel takes (p. 116) and what ferro-fibrous and stealth armor take (p. 119).
+    slots: 115,
+    "slots-structure": 116,
+    "slots-armor": 119,
+    armor: 119,
+    engine: 117,
+    "heat-sinks": 118,
+    "omni-heat-sink-type": 118,
+    "omni-heat-sink-slots": 129,
+    jump: 118,
+    // Only torso, leg and head mounts may fire to the rear, and an item sits in one location unless it may split (p. 120). The linked-host and per-item location findings have no page.
+    "placement-rear": 120,
+    split: 120,
+    // What an OmniMech's pods may not hold, and the arm actuators of an arm that carries a heavy weapon (p. 129).
+    "omni-pod-forbidden": 129,
+    "omni-arm-actuators": 129,
+    // MASC with triple-strength myomer (MASC, p. 145; triple-strength myomer, p. 148, says the same), and the Guardian ECM Suite stealth armor needs (p. 147).
+    myomer: 145,
+    stealth: 147,
+  },
   checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech"],
   cost: MASTER_RULES_REVISED_COST,
 };
