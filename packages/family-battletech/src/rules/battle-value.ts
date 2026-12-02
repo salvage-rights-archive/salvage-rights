@@ -5,9 +5,13 @@ import { bvLabel } from "../data/editions";
 import { battleValue } from "./bv";
 import type { BvResult, PilotSkills } from "./bv";
 import { battleValue1 } from "./bv1";
+import { mechTypeOf } from "./mech";
 import type { Catalog } from "./catalog";
 import type { MechRecord } from "./mech";
 
+/** A figure as a list line says it: with its thousands separator, and "at least" in front when an item had no figure to add (as the calculator panel and the OmniMech table say it). */
+export const figureText = (bv: BvResult): string => `${bv.unvalued.length > 0 ? "at least " : ""}${bv.total.toLocaleString("en-US")}`;
+
 export function battleValueOf(record: MechRecord, catalog: Catalog, pilot?: PilotSkills): BvResult {
-  return bvLabel(record.editionId) === "BV1" ? battleValue1(record, catalog, pilot) : battleValue(record, catalog, pilot);
+  return bvLabel(record.editionId, mechTypeOf(record).id) === "BV1" ? battleValue1(record, catalog, pilot) : battleValue(record, catalog, pilot);
 }

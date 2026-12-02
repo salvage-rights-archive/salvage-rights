@@ -59,7 +59,7 @@ export default function VehicleShelf() {
   return (
     <section className="bt-section" aria-labelledby="bt-vehicles">
       <h2 id="bt-vehicles">Your vehicles</h2>
-      {entries.some((entry) => entry.record) && <p className="bt-hint">{bvHint(entries.map((entry) => entry.record?.editionId))}</p>}
+      {entries.some((entry) => entry.record) && <p className="bt-hint">{bvHint(entries.map((entry) => entry.record?.editionId), "vehicle")}</p>}
       <div role="status">{status}</div>
       {problem !== "" && (
         <p role="alert" className="bt-problem">
@@ -76,7 +76,7 @@ export default function VehicleShelf() {
                 <strong>{name}</strong>
                 {record ? (
                   <>
-                    <span className="bt-row__credit">{`${motiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, ${bvLabel(record.editionId)} ${vehicleBv(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
+                    <span className="bt-row__credit">{`${motiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, ${bvLabel(record.editionId, "vehicle")} ${vehicleBv(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
                     <span className="bt-row__credit">
                       <VehicleOfficialBadge record={record} />
                     </span>

@@ -261,6 +261,21 @@ describe("The Battle Value on the sheet under Master Rules, Revised", () => {
     expect(current.bvLabel).toBe("BV2");
     expect(current.battleValue).toBe(figure(battleValue(record, catalog)));
   });
+  it("keeps a mordel.net figure off a BV1 sheet: it is BV2, so the sheet prints our BV1 and says it is calculated", async () => {
+    const catalog = await loadCatalog();
+    const record = await recordOf(mordelBiped());
+    expect(record.source?.values.battleValue).toBe(1000);
+    const old = { ...record, editionId: "master-rules-revised" };
+    const facts = sheetFacts(old, catalog);
+    expect(facts.bvLabel).toBe("BV1");
+    expect(facts.battleValue).toBe(battleValueOf(old, catalog).total.toLocaleString("en-US"));
+    expect(facts.battleValueFrom).toBe("calculated, pilot 4/5");
+    const { lines } = await drawn(old);
+    expect(lines).toContain(`BV1: ${battleValueOf(old, catalog).total.toLocaleString("en-US")} (calculated, pilot 4/5)`);
+    expect(lines.some((line) => line.includes("BV1: 1,000"))).toBe(false);
+    // Under the current edition the source's figure is still the sheet's.
+    expect(sheetFacts(record, catalog).battleValue).toBe("1,000");
+  });
   it("prints no Battle Value for an OmniMech base, as under the current rules", async () => {
     const catalog = await loadCatalog();
     const record = await recordOf(mordelBiped());

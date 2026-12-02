@@ -142,7 +142,7 @@ export default function SvSheet({ record, catalog, textHeading }: { record: Supp
     ["Crew", `${String(crew.crew)} (minimum ${String(crew.minimum)})`],
     ["Heat sinks", String(sinks)],
     ["Weight used", `${String(tally.total)} of ${String(record.tons)} tons`],
-    [bvLabel(record.editionId), bv.total.toLocaleString("en-US")],
+    [bvLabel(record.editionId, "support-vehicle"), bv.total.toLocaleString("en-US")],
     ["Cost", `${cost.total.toLocaleString("en-US")} C-bills`],
   ];
   const rows = inventoryRows(record, catalog);

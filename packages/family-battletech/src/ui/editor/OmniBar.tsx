@@ -342,8 +342,8 @@ export function CompareView({ chassis, catalog }: { chassis: OmniChassis; catalo
       }),
     [chassis, catalog],
   );
-  const name = bvLabel(chassis.editionId);
-  const spelled = bvSpelled(chassis.editionId);
+  const name = bvLabel(chassis.editionId, "omnimech");
+  const spelled = bvSpelled(chassis.editionId, "omnimech");
   const space = podSpace(chassis, catalog).tons;
   const lines: [string, (r: (typeof rows)[number]) => string][] = [
     [name, (r) => r.bv],

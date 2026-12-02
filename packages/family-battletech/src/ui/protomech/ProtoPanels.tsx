@@ -309,9 +309,9 @@ export function RatingPanel({ record, catalog }: { record: ProtoRecord; catalog:
   const weight = useMemo(() => tally(record, catalog), [record, catalog]);
   return (
     <section className="bt-panel bt-calc" aria-labelledby="pm-rating">
-      <h2 id="pm-rating">{`Weight, ${bvSpelled(record.editionId)} and cost`}</h2>
+      <h2 id="pm-rating">{`Weight, ${bvSpelled(record.editionId, "protomech")} and cost`}</h2>
       <p>
-        <strong data-testid="pm-bv">{`${bvLabel(record.editionId)} ${String(bv.total)}`}</strong>
+        <strong data-testid="pm-bv">{`${bvLabel(record.editionId, "protomech")} ${String(bv.total)}`}</strong>
         {" for a Gunnery 4 pilot. "}
         <strong data-testid="pm-cost">{`Cost ${money(cost.total)}`}</strong>
       </p>
@@ -326,7 +326,7 @@ export function RatingPanel({ record, catalog }: { record: ProtoRecord; catalog:
           ))}
         </ul>
       </details>
-      {[...bv.unvalued.map((u) => `${u.name}: ${u.why} (no ${bvLabel(record.editionId)})`), ...cost.unpriced.map((u) => `${u.name}: ${u.why} (no price)`)].map((line) => (
+      {[...bv.unvalued.map((u) => `${u.name}: ${u.why} (no ${bvLabel(record.editionId, "protomech")})`), ...cost.unpriced.map((u) => `${u.name}: ${u.why} (no price)`)].map((line) => (
         <p key={line} className="bt-hint">{line}</p>
       ))}
     </section>

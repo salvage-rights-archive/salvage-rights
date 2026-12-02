@@ -10,11 +10,13 @@ import type { BvResult } from "../../rules/bv";
 import { unitCost } from "../../rules/cost";
 import type { UnitCost } from "../../rules/cost";
 import { changedSinceImport } from "../../rules/mordel";
-import { industrialRulesOf } from "../../rules/mech";
+import { industrialRulesOf, mechTypeOf } from "../../rules/mech";
 import type { MechRecord } from "../../rules/mech";
 
 export const DEFAULT_PILOT = { gunnery: 4, piloting: 5 };
 const SKILLS = [0, 1, 2, 3, 4, 5, 6, 7, 8];
+/** The skill table of BV1 runs 0 to 7 (p. 158). */
+const SKILLS_BV1 = SKILLS.filter((n) => n <= 7);
 
 const number = (x: number) => x.toLocaleString("en-US", { maximumFractionDigits: 2 });
 /** C-Bills with separators; two decimals only when the cost has cents. */
@@ -57,6 +59,17 @@ export function Rows({ rows }: { rows: [string, string][] }) {
   );
 }
 
+/** The heat step of BV1, shown: the maximum potential heat and what makes it, the capacity it is held against, and X and Y when it is over. */
+function heatRows(o: BvResult["offensive"]): [string, string][] {
+  const stealth = o.stealthHeat ?? 0;
+  const maximum = o.totalWeaponHeat + o.movementHeat + stealth;
+  return [
+    ["Maximum potential heat", `${number(o.totalWeaponHeat)} weapons + ${number(o.movementHeat)} movement${stealth > 0 ? ` + ${number(stealth)} stealth armor` : ""} = ${number(maximum)}`],
+    ["Heat sink capacity", number(o.heatSinkCapacity ?? 0)],
+    ...(o.heatAdjusted ? ([["Heat adjustment X", number(o.heatAdjusted.x)], ["Heat adjustment Y", number(o.heatAdjusted.y)]] as [string, string][]) : []),
+  ];
+}
+
 function BvBreakdown({ bv, name }: { bv: BvResult; name: string }) {
   const { defensive: d, offensive: o, modifiers: m } = bv;
   // BV1 (Master Rules, Revised) adds the 'Mech's tonnage where BV2 has a gyro line, takes heat off the defensive rating, and has a base weapon rating before its heat step.
@@ -80,14 +93,14 @@ function BvBreakdown({ bv, name }: { bv: BvResult; name: string }) {
       <h4>Offensive</h4>
       <ul className="bt-calc__weapons">
         {o.weapons.map((w) => (
-          <li key={w.mountId}>{`${w.name}: ${number(w.modifiedBv)} (${w.counted === "half" ? "half, past heat efficiency" : w.counted === "rear half" ? "half, rear arc" : w.counted === "no heat" ? "no heat" : "full"})`}</li>
+          <li key={w.mountId}>{`${w.name}: ${number(w.modifiedBv)} (${[w.counted === "half" ? "half, past heat efficiency" : w.counted === "rear half" ? "half, rear arc" : w.counted === "no heat" ? "no heat" : "full", ...(one ? w.notes.filter((note) => note !== "rear-firing: half") : [])].join("; ")})`}</li>
         ))}
       </ul>
       <Rows
         rows={[
           ["Ammunition", number(o.ammunition)],
           ["Offensive equipment", number(o.equipment)],
-          ...(one ? [["Targeting computer", number(o.targetingComputer ?? 0)] as [string, string], ["Base weapon rating", number(o.baseWeaponRating ?? 0)] as [string, string]] : [["Tonnage", number(o.tonnage)] as [string, string]]),
+          ...(one ? [["Targeting computer", number(o.targetingComputer ?? 0)] as [string, string], ["Base weapon rating", number(o.baseWeaponRating ?? 0)] as [string, string], ...heatRows(o)] : [["Tonnage", number(o.tonnage)] as [string, string]]),
           [one ? "Modified weapon rating (heat)" : "Weapon rating", number(o.weaponRating)],
           ["Speed (run and jump)", `${String(o.speedMP)} MP, factor ${number(o.speedFactor)}`],
           ["Offensive battle rating", number(o.rating)],
@@ -101,7 +114,7 @@ function BvBreakdown({ bv, name }: { bv: BvResult; name: string }) {
           [`Pilot skill, Gunnery ${String(bv.pilot.gunnery)} / Piloting ${String(bv.pilot.piloting)}`, `x ${number(bv.skillMultiplier)}`],
           ...(m.smallCockpit ? [["Small cockpit", "applied"] as [string, string]] : []),
           ...(m.torsoCockpit ? [["Torso-mounted cockpit", "applied"] as [string, string]] : []),
-          ...(m.tsm ? [["Triple-strength myomer", "applied"] as [string, string]] : []),
+          ...(m.tsm && !one ? [["Triple-strength myomer", "applied"] as [string, string]] : []),
         ]}
       />
     </>
@@ -176,9 +189,11 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   // Where the cost comes from: the edition's own cost tables where its book has them (Master Rules, Revised), TechManual's otherwise.
   const own = ruleset.rules;
   const costCite = own ? `${bookName(own.book)}, pp. ${String(own.cost.tables.mech)}-${String(own.cost.pricePage)}` : `${bookName("TechManual")}, p. 285, errata v8.0`;
-  const name = bvLabel(record.editionId);
-  const spelled = bvSpelled(record.editionId);
+  const name = bvLabel(record.editionId, mechTypeOf(record).id);
+  const spelled = bvSpelled(record.editionId, mechTypeOf(record).id);
   const sourceBv = record.source?.values.battleValue;
+  // A source's figure (mordel.net, a printed sheet) is always BV2: it is never compared with a BV1 figure, only noted as the source's.
+  const compared = name === "BV1" ? undefined : sourceBv;
   const printedBook = record.source?.kind === "book";
   const changedBook = printedBook && changedSinceImport(record).size > 0;
   const inferredBv = deferred.mounts.some((m) => (m.equipmentId ? catalog.byId(m.equipmentId)?.bvInferred : false));
@@ -214,7 +229,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
                 setPilot({ ...pilot, [skill]: Number(event.target.value) });
               }}
             >
-              {SKILLS.map((n) => (
+              {(name === "BV1" ? SKILLS_BV1 : SKILLS).map((n) => (
                 <option key={n} value={n}>
                   {n}
                 </option>
@@ -226,25 +241,32 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
 
       <h3>{name}</h3>
       {isBase ? (
-        <p className="bt-hint">{`The base has no ${name}: it is not a legal unit until a configuration fills its pods (TechManual p. 44).`}</p>
+        <p className="bt-hint">
+          {name === "BV1" && own
+            ? `The base has no ${name}: it holds only the fixed parts, and the pods are chosen before a battle, so the figure belongs to a configuration (${bookName(own.book)}, p. 129).`
+            : `The base has no ${name}: it is not a legal unit until a configuration fills its pods (TechManual p. 44).`}
+        </p>
       ) : (
       <>
       <p className="bt-calc__figure" data-testid="bv-total">
         {bvText}
       </p>
-      {printedBook && sourceBv !== undefined && (
-        <p className="bt-calc__printed" data-testid="bv-printed">{changedBook ? `The sheet printed ${number(sourceBv)} before the changes; the figure above is calculated, pilot 4/5.` : `As printed on the sheet: ${number(sourceBv)}`}</p>
+      {printedBook && compared !== undefined && (
+        <p className="bt-calc__printed" data-testid="bv-printed">{changedBook ? `The sheet printed ${number(compared)} before the changes; the figure above is calculated, pilot 4/5.` : `As printed on the sheet: ${number(compared)}`}</p>
       )}
-      {sourceBv !== undefined && sourceBv !== bv.baseBv && (
+      {compared !== undefined && compared !== bv.baseBv && (
         <p className="bt-calc__differs">
           {printedBook
             ? changedBook
-              ? `Changed from the sheet: it printed ${number(sourceBv)}; we work out ${number(bv.baseBv)} at Gunnery 4, Piloting 5.${inferredBv ? " An item here has no printed Battle Value, so ours is inferred." : ""}`
-              : `Differs from the printed Battle Value: the sheet prints ${number(sourceBv)}; we work out ${number(bv.baseBv)} at Gunnery 4, Piloting 5, a difference of ${number(Math.abs(sourceBv - bv.baseBv))}.${inferredBv ? " An item here has no printed Battle Value, so ours is inferred." : ""}`
-            : `Mordel gives ${number(sourceBv)}; we work out ${number(bv.baseBv)} at Gunnery 4, Piloting 5, a difference of ${number(Math.abs(sourceBv - bv.baseBv))}. The record sheet prints Mordel's figure.`}
+              ? `Changed from the sheet: it printed ${number(compared)}; we work out ${number(bv.baseBv)} at Gunnery 4, Piloting 5.${inferredBv ? " An item here has no printed Battle Value, so ours is inferred." : ""}`
+              : `Differs from the printed Battle Value: the sheet prints ${number(compared)}; we work out ${number(bv.baseBv)} at Gunnery 4, Piloting 5, a difference of ${number(Math.abs(compared - bv.baseBv))}.${inferredBv ? " An item here has no printed Battle Value, so ours is inferred." : ""}`
+            : `Mordel gives ${number(compared)}; we work out ${number(bv.baseBv)} at Gunnery 4, Piloting 5, a difference of ${number(Math.abs(compared - bv.baseBv))}. The record sheet prints Mordel's figure.`}
         </p>
       )}
-      {inferredBv && !(printedBook && sourceBv !== bv.baseBv) && <p className="bt-hint">An item here has no printed Battle Value, so the figure is inferred.</p>}
+      {sourceBv !== undefined && compared === undefined && (
+        <p className="bt-hint" data-testid="bv-source-note">{`${printedBook ? "The sheet prints" : "mordel.net gives"} BV2 ${number(sourceBv)}, a different system, so it is not compared with the BV1 above.`}</p>
+      )}
+      {inferredBv && !(printedBook && compared !== undefined && compared !== bv.baseBv) && <p className="bt-hint">An item here has no printed Battle Value, so the figure is inferred.</p>}
       {incompleteBv && (
         <div className="bt-calc__incomplete">
           <p>{`Incomplete: ${plural(bv.unvalued.length, "item has", "items have")} no ${name} figure, so the total is at least this much.`}</p>

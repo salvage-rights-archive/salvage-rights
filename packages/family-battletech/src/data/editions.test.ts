@@ -1,18 +1,36 @@
 import { describe, expect, it } from "vitest";
-import { ALL_EDITIONS, EDITIONS, LEGACY_EDITIONS, bookName, bvLabel, bvSpelled, editionName, latestDate, offeredEditions } from "./editions";
+import { ALL_EDITIONS, EDITIONS, LEGACY_EDITIONS, bookName, bvHint, bvLabel, bvSpelled, editionName, latestDate, offeredEditions } from "./editions";
 import { CLASSIC, rulesetOf } from "./rulesets";
 
 describe("bvLabel", () => {
   it("calls the TechManual figure BV2 under every edition that has no Battle Value system of its own built", () => {
     for (const id of ["total-warfare", "bcr-tm", "gothic", undefined, "no-such-edition"]) expect(bvLabel(id)).toBe("BV2");
   });
-  it("calls a figure BV1 only under an edition whose own Battle Value is built, so no BV2 figure is ever shown as BV1", () => {
-    const built = ALL_EDITIONS.filter((e) => e.battleValue === "BV1").map((e) => e.id);
-    for (const edition of ALL_EDITIONS) expect(bvLabel(edition.id)).toBe(built.includes(edition.id) ? "BV1" : "BV2");
-    expect(built).toEqual(["master-rules-revised"]);
-    expect(bvLabel("master-rules-revised")).toBe("BV1");
-    expect(bvSpelled("master-rules-revised")).toBe("BV1 (Battle Value 1)");
-    expect(bvSpelled("total-warfare")).toBe("BV2 (Battle Value 2)");
+  it("calls a figure BV1 only for a unit type whose own Battle Value is built, so no BV2 figure is ever shown as BV1", () => {
+    const built = ALL_EDITIONS.filter((e) => e.battleValue !== undefined).map((e) => [e.id, e.battleValue]);
+    expect(built).toEqual([["master-rules-revised", ["mech", "omnimech"]]]);
+    for (const edition of ALL_EDITIONS) {
+      for (const unit of edition.unitTypes) expect(bvLabel(edition.id, unit.id), `${edition.id} ${unit.id}`).toBe(edition.battleValue?.includes(unit.id) ? "BV1" : "BV2");
+    }
+    expect(bvLabel("master-rules-revised", "mech")).toBe("BV1");
+    expect(bvLabel("master-rules-revised", "omnimech")).toBe("BV1");
+    expect(bvSpelled("master-rules-revised", "mech")).toBe("BV1 (Battle Value 1)");
+    expect(bvSpelled("total-warfare", "mech")).toBe("BV2 (Battle Value 2)");
+  });
+  it("labels a vehicle, a ProtoMech and an infantry record under Master Rules, Revised BV2: its own Battle Value is built for 'Mechs alone", () => {
+    for (const unit of ["vehicle", "protomech", "infantry", "support-vehicle", "battlearmor", "aero"]) {
+      expect(bvLabel("master-rules-revised", unit), unit).toBe("BV2");
+      expect(bvSpelled("master-rules-revised", unit), unit).toBe("BV2 (Battle Value 2)");
+      expect(bvHint(["master-rules-revised"], unit), unit).not.toContain("BV1");
+    }
+  });
+  it("answers BV1 to a caller that names no unit type only when every unit type the edition lists is built", () => {
+    expect(bvLabel("master-rules-revised")).toBe("BV2");
+    expect(bvLabel("total-warfare")).toBe("BV2");
+  });
+  it("says BV1 in a hint only for 'Mechs", () => {
+    expect(bvHint(["master-rules-revised", "total-warfare"], "mech")).toContain("BV1 is Battle Value 1");
+    expect(bvHint(["master-rules-revised"], "vehicle")).toBe("BV2 is Battle Value 2, the TechManual system.");
   });
 });
 

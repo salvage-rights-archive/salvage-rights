@@ -59,12 +59,12 @@ export function BaCalc({ record, catalog }: { record: BaRecord; catalog: Catalog
   const cost = useMemo(() => unitCost(record, catalog), [record, catalog]);
   return (
     <section className="bt-panel bt-calc" aria-labelledby="ba-calc">
-      <h2 id="ba-calc">{`${bvSpelled(record.editionId)} and cost`}</h2>
+      <h2 id="ba-calc">{`${bvSpelled(record.editionId, "battlearmor")} and cost`}</h2>
       <p>
-        <strong>{`${bvLabel(record.editionId)} ${number(bv.total)}`}</strong>
+        <strong>{`${bvLabel(record.editionId, "battlearmor")} ${number(bv.total)}`}</strong>
         {` for the ${String(record.troopers)} suits, ${number(bv.perSuit)} each.`}
       </p>
-      <Disclosure label={`How the ${bvLabel(record.editionId)} is worked out`}>
+      <Disclosure label={`How the ${bvLabel(record.editionId, "battlearmor")} is worked out`}>
         <Rows rows={[...bv.steps.map((s): [string, string] => [s.label, number(s.value)]), ["Troopers", String(record.troopers)], ["Skills", `Gunnery ${String(record.skills.gunnery)}, Anti-'Mech ${String(record.skills.antiMech)}`]]} />
         {bv.unvalued.length > 0 && <p className="bt-hint">{`Counted as nothing, with no Battle Value in the tables: ${bv.unvalued.join(", ")}.`}</p>}
         <p className="bt-hint">TechManual Battle Value v4.1, pp. 310-311.</p>

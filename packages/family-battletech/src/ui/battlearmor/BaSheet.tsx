@@ -87,7 +87,7 @@ export default function BaSheet({ record, catalog }: { record: BaRecord; catalog
         Battle armor record sheet
       </text>
       <text x={42} y={204} fontSize={22} fill={INK}>
-        {`${cls?.label ?? record.weightClass} ${record.body}, ${record.techBase === "clan" ? "Clan" : "Inner Sphere"}, ${String(record.troopers)} troopers. ${bvLabel(record.editionId)} ${String(bv.total)}.`}
+        {`${cls?.label ?? record.weightClass} ${record.body}, ${record.techBase === "clan" ? "Clan" : "Inner Sphere"}, ${String(record.troopers)} troopers. ${bvLabel(record.editionId, "battlearmor")} ${String(bv.total)}.`}
       </text>
       <text className="bt-sheet__head" x={1670} y={170} fontSize={24} textAnchor="end" letterSpacing={3} fill={INK}>
         SALVAGE RIGHTS

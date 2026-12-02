@@ -216,9 +216,9 @@ function FiguresPanel({ record, catalog }: { record: VehicleRecord; catalog: Cat
   const [open, setOpen] = useState(false);
   return (
     <section className="bt-panel" aria-labelledby="vehicle-figures">
-      <h2 id="vehicle-figures">{`${bvSpelled(record.editionId)} and cost`}</h2>
+      <h2 id="vehicle-figures">{`${bvSpelled(record.editionId, "vehicle")} and cost`}</h2>
       <p>
-        <strong>{`${bvLabel(record.editionId)} ${bv.total.toLocaleString("en-US")}`}</strong>
+        <strong>{`${bvLabel(record.editionId, "vehicle")} ${bv.total.toLocaleString("en-US")}`}</strong>
         {`, ${cost.total.toLocaleString("en-US")} C-bills`}
       </p>
       {!bv.complete && <p className="bt-hint">{`Not counted, no printed Battle Value: ${bv.unvalued.join(", ")}.`}</p>}

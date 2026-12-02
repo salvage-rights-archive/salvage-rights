@@ -82,7 +82,7 @@ function Block({ record, catalog, index, y }: { record: ProtoRecord; catalog: Ca
     [facts.runLabel, facts.run],
     [facts.jumpLabel, facts.jump],
     ["Heat sinks", facts.heatSinks],
-    [bvLabel(record.editionId), facts.bv],
+    [bvLabel(record.editionId, "protomech"), facts.bv],
   ];
   const inventoryX = x + 1000;
   return (
@@ -93,7 +93,7 @@ function Block({ record, catalog, index, y }: { record: ProtoRecord; catalog: Ca
       {lines.map(([label, value], i) => (
         <g key={label}>
           <text x={x + 24} y={y + 108 + i * 38} fontSize={24} fill={INK}>{`${label}:`}</text>
-          <text x={x + 220} y={y + 108 + i * 38} fontSize={24} fontWeight={700} fill={INK} data-testid={label === bvLabel(record.editionId) ? `sheet-bv-${String(index)}` : undefined}>
+          <text x={x + 220} y={y + 108 + i * 38} fontSize={24} fontWeight={700} fill={INK} data-testid={label === bvLabel(record.editionId, "protomech") ? `sheet-bv-${String(index)}` : undefined}>
             {value}
           </text>
         </g>
@@ -151,7 +151,7 @@ export default function ProtoSheet({ records, catalog }: { records: ProtoRecord[
             <div key={`${record.id}-${String(i)}`}>
               <h3>{`${String(i + 1)}. ${facts.title}`}</h3>
               <dl>
-                {[["Tonnage", facts.tons], [facts.walkLabel, facts.walk], [facts.runLabel, facts.run], [facts.jumpLabel, facts.jump], ["Heat sinks", facts.heatSinks], [bvLabel(record.editionId), facts.bv], ["Cost", `${facts.cost} C-bills`], ...(facts.options === "" ? [] : [["Options", facts.options]]), ["Armor", facts.locations.map((l) => `${l.name} ${String(l.armor)}`).join(", ")], ["Internal structure", facts.locations.map((l) => `${l.name} ${String(l.structure ?? 0)}`).join(", ")], ["Marked", facts.official.badge]].map(([term, value]) => (
+                {[["Tonnage", facts.tons], [facts.walkLabel, facts.walk], [facts.runLabel, facts.run], [facts.jumpLabel, facts.jump], ["Heat sinks", facts.heatSinks], [bvLabel(record.editionId, "protomech"), facts.bv], ["Cost", `${facts.cost} C-bills`], ...(facts.options === "" ? [] : [["Options", facts.options]]), ["Armor", facts.locations.map((l) => `${l.name} ${String(l.armor)}`).join(", ")], ["Internal structure", facts.locations.map((l) => `${l.name} ${String(l.structure ?? 0)}`).join(", ")], ["Marked", facts.official.badge]].map(([term, value]) => (
                   <div key={term}>
                     <dt>{term}</dt>
                     <dd>{value}</dd>
