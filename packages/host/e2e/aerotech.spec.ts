@@ -79,7 +79,7 @@ test("the AeroTech home and editor have no axe violations in either theme and fi
   }
 });
 
-test("the editor's Battle Value and cost panel shows both figures with their breakdowns, has no axe violations in either theme and fits 320 px", async ({ page }) => {
+test("the editor's BV2 and cost panel shows both figures with their breakdowns, has no axe violations in either theme and fits 320 px", async ({ page }) => {
   test.setTimeout(150_000);
   const editor = await startUnit(page, "tw-tm-so", "Value Sabre");
   await page.getByRole("button", { name: "Add equipment to Nose" }).click();
@@ -88,10 +88,10 @@ test("the editor's Battle Value and cost panel shows both figures with their bre
   await page.getByRole("button", { name: "Save", exact: true }).click();
   await expect(page.getByText("Saved.")).toBeVisible();
   const openPanel = async () => {
-    const panel = page.getByRole("region", { name: "Battle Value and cost" });
+    const panel = page.getByRole("region", { name: "BV2 (Battle Value 2) and cost" });
     await expectPage(panel.getByTestId("bv-total")).toHaveText(/^\d[\d,]*$/);
     await expect(panel.getByTestId("cost-total")).toHaveText(/^\d[\d,.]* C-bills$/);
-    await panel.getByRole("button", { name: "Show Battle Value breakdown" }).click();
+    await panel.getByRole("button", { name: "Show BV2 breakdown" }).click();
     await panel.getByRole("button", { name: "Show cost breakdown" }).click();
     await expect(panel.getByText("Defensive battle rating")).toBeVisible();
     await expect(panel.getByText("Final multiplier")).toBeVisible();

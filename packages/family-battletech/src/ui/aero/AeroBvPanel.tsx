@@ -5,6 +5,8 @@ import type { Catalog } from "../../rules/catalog";
 import type { AeroRecord } from "../../rules/aero";
 import { aeroBattleValue, aeroCost } from "../../rules/aero-bv";
 import type { AeroBv, AeroCost } from "../../rules/aero-bv";
+import { DEFAULT_AERO_EDITION } from "../../data/aero";
+import { bvLabel } from "../../data/editions";
 import { Disclosure, Rows, cbills, useScrolls } from "../editor/CalculatorPanel";
 
 // Adding 0 turns a deduction of nothing (-0) into 0.
@@ -93,14 +95,20 @@ export default function AeroBvPanel({ record, catalog }: { record: AeroRecord; c
   const bv = useMemo(() => aeroBattleValue(deferred, catalog), [deferred, catalog]);
   const cost = useMemo(() => aeroCost(deferred, catalog), [deferred, catalog]);
   // An edition that prints no Battle Value (AeroTech, BattleSpace) has no panel at all: hide, do not mark.
-  return bv ? <Figures bv={bv} cost={cost} /> : null;
+  return bv ? <Figures bv={bv} cost={cost} editionId={record.editionId} /> : null;
 }
 
-function Figures({ bv, cost }: { bv: AeroBv; cost: AeroCost | null }) {
+/** The current AeroTech edition uses the TechManual system, BV2; the older editions have their own system and keep the words. */
+function aeroBvName(editionId: string): string {
+  return editionId === DEFAULT_AERO_EDITION ? bvLabel(editionId) : "Battle Value";
+}
+
+function Figures({ bv, cost, editionId }: { bv: AeroBv; cost: AeroCost | null; editionId: string }) {
+  const name = aeroBvName(editionId);
   const bvText = `${bv.unvalued.length > 0 ? "at least " : ""}${number(bv.total)}`;
   const costText = cost ? `${cost.unpriced.length > 0 ? "at least " : ""}${cbills(cost.total)}` : "not worked out yet";
 
-  const summary = `Battle Value ${bvText}. Cost ${costText}.`;
+  const summary = `${name} ${bvText}. Cost ${costText}.`;
   const [announced, setAnnounced] = useState("");
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -114,16 +122,16 @@ function Figures({ bv, cost }: { bv: AeroBv; cost: AeroCost | null }) {
   const { box, scrolls } = useScrolls();
   return (
     <section ref={box} className="bt-panel bt-calc" aria-labelledby="aero-calc-heading" data-testid="aero-calc" tabIndex={scrolls ? 0 : undefined}>
-      <h2 id="aero-calc-heading">Battle Value and cost</h2>
+      <h2 id="aero-calc-heading">{`${name === "Battle Value" ? name : `${name} (Battle Value 2)`} and cost`}</h2>
       <p className="sr-visually-hidden" role="status">
         {announced}
       </p>
-      <h3>Battle Value</h3>
+      <h3>{name}</h3>
       <p className="bt-calc__figure" data-testid="bv-total">
         {bvText}
       </p>
-      {bv.unvalued.length > 0 && <Missing items={bv.unvalued} what="BV figure" />}
-      <Disclosure label="Battle Value breakdown">
+      {bv.unvalued.length > 0 && <Missing items={bv.unvalued} what={`${name} figure`} />}
+      <Disclosure label={`${name} breakdown`}>
         <BvBreakdown bv={bv} />
       </Disclosure>
 
@@ -145,7 +153,7 @@ function Figures({ bv, cost }: { bv: AeroBv; cost: AeroCost | null }) {
         </p>
       )}
 
-      <p className="bt-calc__cite">{`Battle Value: ${bv.cite}, at Gunnery 4, Piloting 5.${cost ? ` Cost: ${cost.cite}.` : ""}`}</p>
+      <p className="bt-calc__cite">{`${name}: ${bv.cite}, at Gunnery 4, Piloting 5.${cost ? ` Cost: ${cost.cite}.` : ""}`}</p>
     </section>
   );
 }

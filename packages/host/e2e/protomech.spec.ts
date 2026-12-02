@@ -37,7 +37,7 @@ test("build a ProtoMech at 320 px, save it, and open the Point sheet", async ({ 
   await page.getByRole("combobox", { name: "Add to Left Arm" }).selectOption({ label: "ER Micro Laser" });
   await page.getByRole("button", { name: "Add to Left Arm" }).click();
   await expect(page.getByRole("button", { name: "Remove ER Micro Laser from Left Arm" })).toBeVisible();
-  await expect(page.getByTestId("pm-bv")).toContainText("Battle Value");
+  await expect(page.getByTestId("pm-bv")).toContainText("BV2");
   await page.getByRole("button", { name: "Save", exact: true }).click();
   await expect(page.getByText("Saved.")).toBeVisible();
   const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));

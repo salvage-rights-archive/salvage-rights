@@ -10,6 +10,7 @@ import { vehicleEditorHref, vehicleSheetHref } from "./routes";
 import { openVehicleStorage } from "./storage";
 import type { VehicleEntry, VehicleStorage } from "./storage";
 import { VehicleOfficialBadge } from "./VehicleOfficial";
+import { bvLabel } from "../../data/editions";
 
 export default function VehicleShelf() {
   const [storage, setStorage] = useState<VehicleStorage>();
@@ -74,7 +75,7 @@ export default function VehicleShelf() {
                 <strong>{name}</strong>
                 {record ? (
                   <>
-                    <span className="bt-row__credit">{`${motiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, Battle Value ${vehicleBv(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
+                    <span className="bt-row__credit">{`${motiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, ${bvLabel(record.editionId)} ${vehicleBv(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
                     <span className="bt-row__credit">
                       <VehicleOfficialBadge record={record} />
                     </span>
