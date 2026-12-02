@@ -1,0 +1,61 @@
+// What BattleTech Master Rules, Revised Edition (FanPro 35000) prices differently from data/cost.ts, or alone: plain data on the edition's rules
+// (`EditionRules.cost`, data/master-rules.ts), read by rules/cost.ts through `rulesetOf(editionId).rules`. The audit found every BattleMech formula of
+// the book's Costs table (printed p. 149) equal to the current one, so none is repeated here; a weapon or equipment price equal to the current one is not
+// stored either, and the lookup falls through to it. What is here, read on the page images (printed p. 151, the Weapon and Equipment Prices table):
+//   - the one price that differs from the current books' (the Light Active Probe), and the Long Tom artillery no current book prices for a BattleMech;
+//   - ammunition, which the book prices a ton or as a multiple of the standard round (a current book prices none of it for a unit's cost, TechManual p. 282),
+//     apart from the Arrow IV rounds, whose prices equal `MUNITION_PRICE`'s.
+// Nothing quotes the book.
+import type { Price } from "./cost";
+
+/** An ammunition price as the book prints it: C-bills a ton, or a multiple of the standard round of the weapon the round is fired from. */
+export type AmmoPrice = { perTon: number } | { times: number };
+
+export interface EditionCost {
+  /** The page of the BattleMech Costs Table: the structural lines, the jump jets, the OmniMech conversion cost and the final multiplier. */
+  tablePage: number;
+  /** The page of the Weapon and Equipment Prices table: every price below, and every price the lookup falls through to. */
+  pricePage: number;
+  /** Prices by catalog id, or by id without its tech base ending (`-is`, `-clan`); an ammunition key without the `-half` of a half-ton bin. Only what differs from, or is absent
+   * in, the current prices (data/cost.ts). */
+  prices: Record<string, Price | AmmoPrice>;
+  /** Listed catalog ids the book prints no price for. The lookup never takes the current price for them, nor for a row the edition does not list. */
+  unpriced: readonly string[];
+}
+
+export const MASTER_RULES_REVISED_COST: EditionCost = {
+  tablePage: 149,
+  pricePage: 151,
+  prices: {
+    "light-active-probe": 150_000,
+    "long-tom-artillery": 450_000,
+    // Ammunition a ton (the Ammo Cost column).
+    "ammo-ams": { perTon: 2_000 },
+    "ammo-ac-2": { perTon: 1_000 }, "ammo-ac-5": { perTon: 4_500 }, "ammo-ac-10": { perTon: 6_000 }, "ammo-ac-20": { perTon: 10_000 },
+    "ammo-vehicle-flamer": { perTon: 1_000 },
+    "ammo-heavy-gauss-rifle": { perTon: 20_000 }, "ammo-gauss-rifle": { perTon: 20_000 }, "ammo-light-gauss-rifle": { perTon: 20_000 },
+    "ammo-lb-2-x": { perTon: 2_000 }, "ammo-lb-2-x-cluster": { perTon: 3_300 }, "ammo-lb-5-x": { perTon: 9_000 }, "ammo-lb-5-x-cluster": { perTon: 15_000 },
+    "ammo-lb-10-x": { perTon: 12_000 }, "ammo-lb-10-x-cluster": { perTon: 20_000 }, "ammo-lb-20-x": { perTon: 20_000 }, "ammo-lb-20-x-cluster": { perTon: 34_000 },
+    "ammo-machine-gun": { perTon: 1_000 }, "ammo-heavy-machine-gun": { perTon: 1_000 }, "ammo-light-machine-gun": { perTon: 500 },
+    "ammo-rotary-ac-2": { perTon: 3_000 }, "ammo-rotary-ac-5": { perTon: 12_000 },
+    "ammo-ultra-ac-2": { perTon: 1_000 }, "ammo-ultra-ac-5": { perTon: 9_000 }, "ammo-ultra-ac-10": { perTon: 12_000 }, "ammo-ultra-ac-20": { perTon: 20_000 },
+    "ammo-atm-3": { perTon: 75_000 }, "ammo-atm-6": { perTon: 75_000 }, "ammo-atm-9": { perTon: 75_000 }, "ammo-atm-12": { perTon: 75_000 },
+    "ammo-lrm-5": { perTon: 30_000 }, "ammo-lrm-10": { perTon: 30_000 }, "ammo-lrm-15": { perTon: 30_000 }, "ammo-lrm-20": { perTon: 30_000 },
+    "ammo-mrm-10": { perTon: 5_000 }, "ammo-mrm-20": { perTon: 5_000 }, "ammo-mrm-30": { perTon: 5_000 }, "ammo-mrm-40": { perTon: 5_000 },
+    "ammo-srm-2": { perTon: 27_000 }, "ammo-srm-4": { perTon: 27_000 }, "ammo-srm-6": { perTon: 27_000 },
+    "ammo-streak-srm-2": { perTon: 54_000 }, "ammo-streak-srm-4": { perTon: 54_000 }, "ammo-streak-srm-6": { perTon: 54_000 },
+    "ammo-inferno": { perTon: 13_500 },
+    "ammo-long-tom-artillery": { perTon: 10_000 }, "ammo-sniper-artillery": { perTon: 6_000 }, "ammo-thumper-artillery": { perTon: 4_500 },
+    "ammo-narc-missile-beacon": { perTon: 6_000 }, "ammo-narc-explosive": { perTon: 1_500 },
+    "ammo-improved-narc-launcher": { perTon: 7_500 }, "ammo-improved-narc-ecm": { perTon: 15_000 }, "ammo-improved-narc-explosive": { perTon: 1_500 },
+    "ammo-improved-narc-haywire": { perTon: 20_000 }, "ammo-improved-narc-nemesis": { perTon: 10_000 },
+    // Special munitions priced as a multiple of the standard round (the autocannon, missile, Artemis and Narc rounds).
+    "ammo-armor-piercing": { times: 4 }, "ammo-flechette": { times: 1.5 }, "ammo-incendiary-ac": { times: 2 }, "ammo-precision": { times: 6 },
+    "ammo-flare-lrm": { times: 1 }, "ammo-fragmentation": { times: 2 }, "ammo-incendiary-lrm": { times: 1.5 }, "ammo-semi-guided": { times: 3 },
+    "ammo-swarm": { times: 2 }, "ammo-swarm-i": { times: 3 }, "ammo-thunder": { times: 2 }, "ammo-thunder-augmented": { times: 4 }, "ammo-thunder-inferno": { times: 1 },
+    "ammo-thunder-vibrabomb": { times: 2.5 }, "ammo-thunder-active": { times: 3 },
+    "ammo-artemis-capable": { times: 2 }, "ammo-narc-capable": { times: 2 },
+  },
+  // The ATM line has one ammunition price, for the standard round: the ER and HE rounds have none.
+  unpriced: ["ammo-er-atm-clan", "ammo-he-atm-clan"],
+};

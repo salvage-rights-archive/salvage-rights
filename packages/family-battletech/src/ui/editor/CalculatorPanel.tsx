@@ -169,6 +169,9 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const bvText = `${incompleteBv ? "at least " : ""}${number(bv.total)}`;
   const costText = `${incompleteCost ? "at least " : ""}${cbills(cost.total)}`;
   const ruleset = rulesetOf(record.editionId);
+  // Where the cost comes from: the edition's own cost tables where its book has them (Master Rules, Revised), TechManual's otherwise.
+  const own = ruleset.rules;
+  const costCite = own ? `${bookName(own.book)}, pp. ${String(own.cost.tablePage)}-${String(own.cost.pricePage)}` : `${bookName("TechManual")}, p. 285, errata v8.0`;
   const name = bvLabel(record.editionId);
   const spelled = bvSpelled(record.editionId);
   const sourceBv = record.source?.values.battleValue;
@@ -272,7 +275,11 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
         {costText}
       </p>
       {record.omni !== undefined ? (
-        <p className="bt-hint">OmniMech: cost x 1.25 on the whole sum, the base and any pods together (TechManual p. 285).</p>
+        <p className="bt-hint">
+          {own
+            ? `OmniMech: a quarter of the structural, weapon and equipment cost is added before the final multiplier, the base and any pods together (${bookName(own.book)}, p. ${String(own.cost.tablePage)}).`
+            : "OmniMech: cost x 1.25 on the whole sum, the base and any pods together (TechManual p. 285)."}
+        </p>
       ) : industrialRulesOf(deferred) === undefined && (
       <label className="bt-check" htmlFor={ids.omni}>
         <input
@@ -305,7 +312,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
       )}
 
       <p className="bt-calc__cite">
-        {`${name}: ${bookName("TechManual")}, Battle Value v4.1 (replaces pp. 302-314), tables pp. 315-317. ${ruleset.cost ? `Cost: ${bookName("TechManual")}, p. 285, errata v8.0. ` : ""}Pilot skill${ruleset.cost && record.omni === undefined ? " and the OmniMech choice" : ""} ${ruleset.cost && record.omni === undefined ? "are" : "is"} not saved with the 'Mech. Play rules it counts, from the play book of this 'Mech's edition: ${playCites(record.editionId)}`}
+        {`${name}: ${bookName("TechManual")}, Battle Value v4.1 (replaces pp. 302-314), tables pp. 315-317. ${ruleset.cost ? `Cost: ${costCite}. ` : ""}Pilot skill${ruleset.cost && record.omni === undefined ? " and the OmniMech choice" : ""} ${ruleset.cost && record.omni === undefined ? "are" : "is"} not saved with the 'Mech. Play rules it counts, from the play book of this 'Mech's edition: ${playCites(record.editionId)}`}
       </p>
     </section>
   );

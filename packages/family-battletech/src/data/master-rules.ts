@@ -2,6 +2,8 @@
 // edition's ruleset (`Ruleset.rules`, data/rulesets.ts). Every shared rule reads it through `rulesetOf(record.editionId).rules` and
 // branches only where the book differs; a ruleset with no `rules` (the current editions, Gothic) takes the existing code untouched.
 // Pages are printed pages, read against the page images (.superpowers/master-rules-audit.md). Nothing here quotes the book.
+import { MASTER_RULES_REVISED_COST } from "./cost-master-rules";
+import type { EditionCost } from "./cost-master-rules";
 
 export interface EditionRules {
   /** The book as findings cite it. */
@@ -32,6 +34,8 @@ export interface EditionRules {
   onePerUnit: { what: string; stems: string[]; page: number }[];
   /** Check ids that do not apply: what they check is not in the book. */
   checksOff: string[];
+  /** Its cost tables (pp. 149-151): their pages, and the prices that differ from the current ones (data/cost-master-rules.ts). */
+  cost: EditionCost;
 }
 
 export const MASTER_RULES_REVISED_RULES: EditionRules = {
@@ -62,4 +66,5 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     { what: "targeting computer", stems: ["targeting-computer"], page: 148 },
   ],
   checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech"],
+  cost: MASTER_RULES_REVISED_COST,
 };

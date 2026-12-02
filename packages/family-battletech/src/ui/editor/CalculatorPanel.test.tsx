@@ -102,3 +102,27 @@ describe("The Battle Value and cost panel", () => {
     expect(status.textContent).not.toContain("Battle Value");
   });
 });
+
+describe("The cost cite line under Master Rules, Revised", () => {
+  it("names that book and its pages for the cost, where the current books name TechManual", async () => {
+    const record = { ...(await bipedRecord()), editionId: "master-rules-revised" };
+    const catalog = await loadCatalog();
+    render(<CalculatorPanel record={record} catalog={catalog} />);
+    const region = screen.getByRole("region", { name: /and cost/ });
+    expect(region.textContent).toContain("Cost: BattleTech Master Rules, Revised Edition (FanPro), pp. 149-151. ");
+    expect(region.textContent).not.toContain("p. 285");
+    expect(within(region).getByTestId("cost-total").textContent).toBe(`${grouped(unitCost(record, catalog).total)} C-bills`);
+  });
+  it("shows the OmniMech conversion cost as its own line, as the book does", async () => {
+    const record = { ...(await bipedRecord()), editionId: "master-rules-revised" };
+    const user = userEvent.setup();
+    const catalog = await loadCatalog();
+    render(<CalculatorPanel record={record} catalog={catalog} />);
+    const region = screen.getByRole("region", { name: /and cost/ });
+    await user.click(within(region).getByRole("checkbox", { name: /OmniMech/ }));
+    expect(within(region).getByTestId("cost-total").textContent).toBe(`${grouped(unitCost(record, catalog, { omni: true }).total)} C-bills`);
+    await user.click(within(region).getByRole("button", { name: /cost breakdown/ }));
+    expect(region.textContent).toContain("OmniMech conversion");
+    expect(region.textContent).toContain("BattleTech Master Rules, Revised Edition (FanPro), p. 149");
+  });
+});

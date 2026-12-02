@@ -3,6 +3,8 @@
 // price for is left out of the total and listed in `unpriced`; a price the book does not print for a tech base but which we
 // took from the Inner Sphere entry is listed in `notes`. The figures are in data/cost.ts.
 import type { Cite, Checked } from "../data/chassis";
+/** A page of a book, where the book may be one the current tables do not cite (Master Rules, Revised): `Cite` is what the data tables name. */
+type BookCite = { book: string; page: number };
 import {
   ACTUATOR_COST,
   ARMOR_COST,
@@ -17,6 +19,7 @@ import {
   JUMP_JET_COST,
   LIFE_SUPPORT_COST,
   MASC_COST,
+  MUNITION_PRICE,
   MUSCULATURE_COST,
   NON_FUSION_ENGINES,
   RETRACTABLE_BLADE_COST,
@@ -27,6 +30,8 @@ import {
   SUPERHEAVY_COST,
 } from "../data/cost";
 import type { Price } from "../data/cost";
+import type { AmmoPrice, EditionCost } from "../data/cost-master-rules";
+import { rowOffered, rulesetOf } from "../data/rulesets";
 import { ONE_SHOT } from "../data/equipment/one-shot";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { CLAN_CASE_IDS, clanStructure, explosiveLocations } from "./case";
@@ -40,7 +45,7 @@ export interface CostLine {
   cost: number;
   /** How it was worked out, in numbers: "5,000 x 200 x 25 / 75". */
   how: string;
-  cite: Cite;
+  cite: BookCite;
   checked: Checked;
 }
 export interface Unpriced {
@@ -56,9 +61,9 @@ export interface UnitCost {
   lines: CostLine[];
   structural: number;
   equipment: number;
-  /** The Land-Air 'Mech conversion cost added before the final multiplier; 0 for any other body. */
+  /** The conversion cost added before the final multiplier: a Land-Air 'Mech's, or an OmniMech's under an edition whose book prices it so (Master Rules, Revised p. 149); 0 for any other. */
   conversion: number;
-  /** The Omni conversion factor times (1 + tons / 100), applied to the sum of the lines. */
+  /** The Omni conversion factor times (1 + tons / 100), applied to the sum of the lines; under Master Rules, Revised only (1 + tons / 100), the Omni part being `conversion`. */
   multiplier: number;
   unpriced: Unpriced[];
   notes: string[];
@@ -82,12 +87,12 @@ const LIMBS: { arms: string[]; legs: string[] } = {
   legs: ["LL", "RL", "CL", "FLL", "FRL", "RLL", "RRL"],
 };
 
-/** The price of a catalog row: its own id first, then its id without the tech base ending. */
-export function priceOf(row: EquipmentRow): { price: Price; cite: Cite; checked: Checked } | undefined {
+/** The price of a catalog row in the current books: its own id first, then its id without the tech base ending. */
+function currentPriceOf(row: EquipmentRow, editionId?: string): { price: Price; cite: Cite; checked: Checked } | undefined {
   if (row.oneShot) {
     // A one-shot launcher is its launcher's price times the option's factor (TechManual p. 291; TO:AUE p. 221).
     const rule = row.oneShot.improved ? ONE_SHOT.improved : ONE_SHOT.standard;
-    const launcher = priceOf({ id: row.oneShot.of } as EquipmentRow);
+    const launcher = priceOf({ id: row.oneShot.of } as EquipmentRow, editionId);
     return launcher && typeof launcher.price === "number" ? { price: launcher.price * rule.costFactor, cite: rule.costCite, checked: "page" } : undefined;
   }
   for (const key of [row.id, stemOf(row.id)]) {
@@ -97,6 +102,52 @@ export function priceOf(row: EquipmentRow): { price: Price; cite: Cite; checked:
     }
   }
   return undefined;
+}
+
+/** What an edition with its own cost tables prices a row at, or nothing: the row must be one it offers, and not one its book prints no price for. The edition's
+ * own prices are looked up first; a row without one takes the current price, which the book's price list prints equal (a test holds each listed row to the page). */
+function editionLookup(row: EquipmentRow, editionId: string | undefined): { cost: EditionCost; cite: BookCite } | undefined {
+  const rules = rulesetOf(editionId).rules;
+  if (!rules) return undefined;
+  return { cost: rules.cost, cite: { book: rules.book, page: rules.cost.pricePage } };
+}
+const editionListed = (row: EquipmentRow, editionId: string | undefined, unpriced: readonly string[]) => rowOffered(row, editionId) && !unpriced.includes(row.id);
+
+/** The price of a catalog row, for a record of the edition: the current price, or under an edition with its own cost tables (Master Rules, Revised) that book's. A row such
+ * an edition does not offer, lists with no price, or prices as ammunition has none here: never the current price borrowed. */
+export function priceOf(row: EquipmentRow, editionId?: string): { price: Price; cite: BookCite; checked: Checked } | undefined {
+  const edition = editionLookup(row, editionId);
+  if (!edition) return currentPriceOf(row, editionId);
+  if (row.kind === "ammunition" || !editionListed(row, editionId, edition.cost.unpriced)) return undefined;
+  for (const key of [row.id, stemOf(row.id)]) {
+    const price = own(edition.cost.prices, key);
+    if (price !== undefined && !isAmmoPrice(price)) return { price, cite: edition.cite, checked: "page" };
+  }
+  const current = currentPriceOf(row, editionId);
+  return current && { ...current, cite: edition.cite };
+}
+
+const isAmmoPrice = (price: Price | AmmoPrice): price is AmmoPrice => typeof price === "object" && "times" in price;
+
+/** The price of a catalog row of ammunition under an edition with its own cost tables: C-bills a ton, or a multiple of the standard round the book prints. Nothing under any
+ * other edition (a current book prices no ammunition for a unit's cost, TechManual p. 282) and nothing for a row the edition does not offer or prints no price for. */
+export function ammoPriceOf(row: EquipmentRow, editionId: string | undefined): { price: AmmoPrice; cite: BookCite; checked: Checked } | undefined {
+  const edition = editionLookup(row, editionId);
+  if (!edition || row.kind !== "ammunition" || !editionListed(row, editionId, edition.cost.unpriced)) return undefined;
+  // A half-ton bin has the price of its ton.
+  const stem = stemOf(row.id).replace(/-half$/, "");
+  for (const key of [row.id, stem]) {
+    const price = own(edition.cost.prices, key) ?? own(MUNITION_PRICE.rows, key);
+    if (price !== undefined && typeof price === "object" && ("perTon" in price || "times" in price)) return { price, cite: edition.cite, checked: "page" };
+  }
+  return undefined;
+}
+
+/** What one bin of ammunition costs, in C-bills: the price a ton times the bin's tons, so a half-ton bin costs half. Not worked out for a multiple of the standard round, whose
+ * figure depends on the weapon it is fired from. */
+export function ammoBinCost(row: EquipmentRow, editionId: string | undefined): number | undefined {
+  const found = ammoPriceOf(row, editionId);
+  return found && "perTon" in found.price && typeof row.tons === "number" ? found.price.perTon * row.tons : undefined;
 }
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -129,8 +180,16 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   const equipment: CostLine[] = [];
   const unpriced: Unpriced[] = [];
   const notes: string[] = [];
-  const add = (into: CostLine[], label: string, cost: number, how: string, source: { cite: Cite; checked: Checked }) =>
-    into.push({ label, cost, how, cite: source.cite, checked: source.checked });
+  // An edition with its own cost tables cites its book for every line: the Costs Table for the structural lines, the price list for the equipment.
+  const edition = rulesetOf(record.editionId).rules;
+  const add = (into: CostLine[], label: string, cost: number, how: string, source: { cite: BookCite; checked: Checked }) =>
+    into.push({
+      label,
+      cost,
+      how,
+      cite: edition ? { book: edition.book, page: into === structural ? edition.cost.tablePage : edition.cost.pricePage } : source.cite,
+      checked: source.checked,
+    });
   const skip = (name: string, why: string, id: string | null = null) => unpriced.push({ id, name, why });
   const assume = (label: string) => notes.push(`${label}: the book prints one price for both tech bases and none for this Clan part, so the Inner Sphere price is used.`);
   const tonsKnown = Number.isFinite(tons) && tons > 0;
@@ -301,9 +360,9 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       }
       continue;
     }
-    const found = priceOf(row);
+    const found = priceOf(row, record.editionId);
     if (!found) {
-      skip(mount.name, "the cost tables print no price for it", row.id);
+      skip(mount.name, edition ? `${edition.name} prints no price for it` : "the cost tables print no price for it", row.id);
       continue;
     }
     if (typeof found.price === "number") add(equipment, mount.name, found.price, money(found.price), found);
@@ -322,28 +381,35 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   }
   // Automatic CASE on a Clan internal structure: 50,000 for each location that holds ammunition or explosive equipment (TechManual p.210, price p.292).
   if (clanStructure(record)) {
-    const price = priceOf({ id: "case-clan" } as EquipmentRow);
+    const price = priceOf({ id: "case-clan" } as EquipmentRow, record.editionId);
     if (price && typeof price.price === "number") for (const loc of explosiveLocations(items)) add(equipment, `CASE (${loc})`, price.price, money(price.price), price);
   }
   const amplifiers = weightLine(record, catalog, "Power amplifiers");
   if (amplifiers !== null && amplifiers > 0) add(equipment, "Power amplifiers", INDUSTRIAL_COST.amplifierPerTon * amplifiers, `${money(INDUSTRIAL_COST.amplifierPerTon)} x ${amplifiers}`, INDUSTRIAL_COST);
   for (const [kind, group] of jets) {
     const row = own(JUMP_JET_COST.rows, kind);
-    if (row && tonsKnown) add(equipment, `Jump jets (${kind}, ${group.length})`, jumpJetCost(row.perJetSquared, group.length, tons), `${row.perJetSquared} x ${group.length}^2 x ${tons}`, JUMP_JET_COST);
+    // The book's Costs Table counts jump jets in the structural cost (p. 149), which its OmniMech conversion cost is a share of with the equipment: the total is the same.
+    if (row && tonsKnown) add(edition ? structural : equipment, `Jump jets (${kind}, ${group.length})`, jumpJetCost(row.perJetSquared, group.length, tons), `${row.perJetSquared} x ${group.length}^2 x ${tons}`, JUMP_JET_COST);
   }
 
   // Land-Air 'Mech conversion equipment, added before the final multiplier
   const sum = (lines: CostLine[]) => lines.reduce((total, l) => total + l.cost, 0);
   const structuralTotal = sum(structural);
   const equipmentTotal = sum(equipment);
-  const conversion = special?.conversion === undefined ? 0 : conversionCost(special.conversion, structuralTotal + equipmentTotal);
+  const omni = options.omni ?? record.omni !== undefined;
+  // Master Rules, Revised prices the OmniMech as a conversion cost, a quarter of the structural, weapon and equipment cost, added before the final multiplier (p. 149): the same
+  // sum as the current 1.25 on the whole, shown as the book shows it.
+  const omniShare = edition && omni && !industrial && special?.conversion === undefined ? FINAL_COST.omniFactor - 1 : undefined;
+  const conversion = special?.conversion !== undefined ? conversionCost(special.conversion, structuralTotal + equipmentTotal) : omniShare !== undefined ? conversionCost(omniShare, structuralTotal + equipmentTotal) : 0;
   const conversionLines: CostLine[] =
-    special?.conversion === undefined
-      ? []
-      : [{ label: "Conversion equipment", cost: conversion, how: `${special.conversion} x ${money(structuralTotal + equipmentTotal)}`, cite: special.cite, checked: special.checked }];
+    special?.conversion !== undefined
+      ? [{ label: "Conversion equipment", cost: conversion, how: `${special.conversion} x ${money(structuralTotal + equipmentTotal)}`, cite: special.cite, checked: special.checked }]
+      : edition && omniShare !== undefined
+        ? [{ label: "OmniMech conversion", cost: conversion, how: `${omniShare} x ${money(structuralTotal + equipmentTotal)}`, cite: { book: edition.book, page: edition.cost.tablePage }, checked: "page" }]
+        : [];
 
   // An IndustrialMech: the tonnage is divided by 400 and there is no Omni factor (printed p.285).
-  const multiplier = tonsKnown ? (industrial ? finalMultiplier(tons, false, INDUSTRIAL_COST.tonsDivisor) : finalMultiplier(tons, options.omni ?? record.omni !== undefined)) : 1;
+  const multiplier = tonsKnown ? (industrial ? finalMultiplier(tons, false, INDUSTRIAL_COST.tonsDivisor) : finalMultiplier(tons, omni && omniShare === undefined)) : 1;
   if (!tonsKnown) skip("Final multiplier", "the tonnage is not a positive number");
   const total = roundUpCents((structuralTotal + equipmentTotal + conversion) * multiplier);
   return {
