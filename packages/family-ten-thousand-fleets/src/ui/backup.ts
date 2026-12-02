@@ -12,6 +12,9 @@ import type {
 
 export const BACKUP_VERSION = 1;
 
+/** The largest backup file we read. A full device is a few hundred kilobytes; anything past this is not ours. */
+export const BACKUP_MAX_BYTES = 5 * 1024 * 1024;
+
 export interface TkfBackup {
   readonly version: number;
   readonly exportedAt: string;
@@ -49,12 +52,41 @@ const isCharacter = (value: unknown): value is Character =>
   typeof (value as Partial<Character>).id === "string" &&
   typeof (value as Partial<Character>).name === "string";
 
+const isRecord = (value: unknown): value is Record<string, unknown> =>
+  typeof value === "object" && value !== null && !Array.isArray(value);
+
+const CLASSES: readonly string[] = ["mech", "infantry", "vehicle", "air", "spacecraft"];
+
+/** Enough of a design for every page to draw it: the pages read these fields without asking first. */
+const isDesign = (value: unknown): boolean =>
+  isRecord(value) &&
+  typeof value.id === "string" &&
+  typeof value.name === "string" &&
+  typeof value.class === "string" &&
+  CLASSES.includes(value.class) &&
+  typeof value.mass === "number" &&
+  Array.isArray(value.weapons) &&
+  isRecord(value.defence);
+
 const isSavedUnit = (value: unknown): value is SavedUnit =>
-  typeof value === "object" &&
-  value !== null &&
-  typeof (value as Partial<SavedUnit>).id === "string" &&
-  typeof (value as Partial<SavedUnit>).design === "object" &&
-  (value as Partial<SavedUnit>).design !== null;
+  isRecord(value) && typeof value.id === "string" && isDesign(value.design);
+
+const isForce = (value: unknown): value is SavedForce =>
+  isRecord(value) &&
+  typeof value.id === "string" &&
+  typeof value.name === "string" &&
+  Array.isArray(value.unitIds) &&
+  value.unitIds.every((id) => typeof id === "string");
+
+const isPlay = (value: unknown): value is PlayState =>
+  isRecord(value) &&
+  typeof value.turn === "number" &&
+  typeof value.phase === "string" &&
+  typeof value.terrainId === "string" &&
+  isRecord(value.units) &&
+  Object.values(value.units).every(
+    (unit) => isRecord(unit) && isRecord(unit.defence) && isRecord(unit.counters) && isRecord(unit.criticals),
+  );
 
 const isSavedCharacter = (value: unknown): value is SavedCharacter =>
   typeof value === "object" &&
@@ -72,6 +104,7 @@ const isCampaign = (value: unknown): value is CampaignState =>
   Array.isArray((value as Partial<CampaignState>).log);
 
 export const parseBackup = (text: string): TkfBackup | undefined => {
+  if (text.length > BACKUP_MAX_BYTES) return undefined;
   try {
     const value: unknown = JSON.parse(text);
     if (typeof value !== "object" || value === null) return undefined;
@@ -84,6 +117,8 @@ export const parseBackup = (text: string): TkfBackup | undefined => {
       !candidate.characters.every(isSavedCharacter)
     )
       return undefined;
+    if (candidate.force !== undefined && !isForce(candidate.force)) return undefined;
+    if (candidate.play !== undefined && !isPlay(candidate.play)) return undefined;
     if (
       !Array.isArray(candidate.campaigns) ||
       !candidate.campaigns.every(isCampaign)

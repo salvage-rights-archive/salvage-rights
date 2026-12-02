@@ -48,7 +48,7 @@ export default function RpgRulesPage() {
           is <strong>8 + difficulty</strong>. A natural 2 always fails; a
           natural 12 always succeeds.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Difficulty</caption>
           <thead>
             <tr>
@@ -72,7 +72,7 @@ export default function RpgRulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
         <p className="tkf-hint">
           Attack: roll Agility + Shooting against the target&apos;s Defence (8 +
           Agility). A success wounds; a failure means the shot is spent.
@@ -89,7 +89,7 @@ export default function RpgRulesPage() {
           checked separately: a failed nerve check costs one, and a bad failure
           two.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Cover</caption>
           <thead>
             <tr>
@@ -107,7 +107,7 @@ export default function RpgRulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="rpg-baseline">
@@ -117,7 +117,7 @@ export default function RpgRulesPage() {
           other peoples are written as modifiers on this row, not as separate
           stat blocks.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Human baseline</caption>
           <thead>
             <tr>
@@ -135,7 +135,7 @@ export default function RpgRulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="rpg-modifiers">
@@ -145,7 +145,7 @@ export default function RpgRulesPage() {
           Alu&apos;kan are strong and heavy, LeShaii are aware and imposing;
           humans take no shift and start with an extra skill point.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>
             Modifiers to the human baseline, and the resulting starting values
           </caption>
@@ -176,7 +176,7 @@ export default function RpgRulesPage() {
               );
             })}
           </tbody>
-        </table>
+        </table></div>
         <p className="tkf-hint">
           Starting skill points: human {String(startingSkillPoints("human"))},
           every other people {String(startingSkillPoints("torean"))}.
@@ -185,7 +185,7 @@ export default function RpgRulesPage() {
 
       <section className="tkf-section" aria-labelledby="rpg-derived">
         <h2 id="rpg-derived">Derived figures</h2>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Computed from the characteristics; never typed in</caption>
           <thead>
             <tr>
@@ -231,7 +231,7 @@ export default function RpgRulesPage() {
               <td>—</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="rpg-skills">
@@ -241,7 +241,7 @@ export default function RpgRulesPage() {
           character buys four points (five for a human), no skill above 2, and
           its background adds one level to its own skill for free.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Skills and their characteristics</caption>
           <thead>
             <tr>
@@ -263,12 +263,12 @@ export default function RpgRulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="rpg-backgrounds">
         <h2 id="rpg-backgrounds">Backgrounds</h2>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Each background grants its skill at 1</caption>
           <thead>
             <tr>
@@ -291,7 +291,7 @@ export default function RpgRulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="rpg-psychics">
@@ -321,7 +321,7 @@ export default function RpgRulesPage() {
           on top of the bought points and the background, and names the role the
           character is qualified to lead in a lance.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Specialities</caption>
           <thead>
             <tr>
@@ -344,7 +344,7 @@ export default function RpgRulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
         <p className="tkf-hint">
           A background and a speciality may name the same skill; the levels
           stack, which is the point of choosing a track that matches the
@@ -360,7 +360,7 @@ export default function RpgRulesPage() {
           psychic powers instead and never an implant. One edge, and{" "}
           {String(MAX_START_IMPLANTS)} implant, at the start.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Edges</caption>
           <thead>
             <tr>
@@ -381,8 +381,8 @@ export default function RpgRulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
-        <table className="tkf-table">
+        </table></div>
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Implants</caption>
           <thead>
             <tr>
@@ -403,7 +403,7 @@ export default function RpgRulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
         <p className="tkf-hint">
           Proposal. Edges and implants are ours, and the first thing to cut if
           playtest disagrees.
@@ -417,7 +417,7 @@ export default function RpgRulesPage() {
           is never bought. The ladder is the career the serial follows: a volume
           per academy year, then a volume per rank.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>The career ladder</caption>
           <thead>
             <tr>
@@ -435,7 +435,7 @@ export default function RpgRulesPage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="rpg-advance">
@@ -447,7 +447,7 @@ export default function RpgRulesPage() {
           derived figures move on their own, so nothing on the sheet is typed
           twice.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Costs</caption>
           <thead>
             <tr>
@@ -485,7 +485,7 @@ export default function RpgRulesPage() {
               <td>{String(EDGE_COST)} XP</td>
             </tr>
           </tbody>
-        </table>
+        </table></div>
       </section>
 
       <section className="tkf-section" aria-labelledby="rpg-encounters">

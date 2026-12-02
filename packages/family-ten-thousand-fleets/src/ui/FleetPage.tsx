@@ -129,7 +129,7 @@ export default function FleetPage(): ReactNode {
                   <button
                     type="button"
                     className="tkf-button"
-                    aria-label={`Take a sensor lock on ${enemy.name} from ${ship.name}`}
+                    aria-label={`Take a lock on ${enemy.name} from ${ship.name}`}
                     disabled={ship.ship.lost}
                     onClick={() => act((current, rng) => lockOn(current, ship.id, enemy.id, rng))}
                   >

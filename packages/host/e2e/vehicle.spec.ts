@@ -13,7 +13,7 @@ async function chooseTheme(page: Page, theme: "Light" | "Dark") {
 /** Builds a bare Standard-level tracked vehicle from the Classic home and returns the editor's path. */
 async function startVehicle(page: Page, name: string): Promise<string> {
   await page.goto(`${DEV}${CLASSIC}/home`);
-  await expect(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
+  await expectPage(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill(name);
   await form.getByLabel("Year").fill("3060");

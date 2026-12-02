@@ -84,8 +84,8 @@ export default function RpgBestiaryPage() {
             aria-labelledby={`rpg-bestiary-${kind}`}
           >
             <h2 id={`rpg-bestiary-${kind}`}>{KIND_LABELS[kind]}</h2>
-            <div className="tkf-tablewrap">
-              <table className="tkf-table" aria-label={KIND_LABELS[kind]}>
+            <div>
+              <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table" aria-label={KIND_LABELS[kind]}>
                 <thead>
                   <tr>
                     <th scope="col">Name</th>
@@ -106,7 +106,7 @@ export default function RpgBestiaryPage() {
                     </tr>
                   ))}
                 </tbody>
-              </table>
+              </table></div>
             </div>
 
             {forms.map((form) => (
@@ -146,8 +146,8 @@ export default function RpgBestiaryPage() {
           spooks it.
         </p>
         {ENCOUNTER_TABLES.map((table) => (
-          <div className="tkf-tablewrap" key={`${table.id}-wrap`}>
-            <table className="tkf-table" key={table.id}>
+          <div key={`${table.id}-wrap`}>
+            <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table" key={table.id}>
               <caption>{table.name}</caption>
               <thead>
                 <tr>
@@ -167,7 +167,7 @@ export default function RpgBestiaryPage() {
                   </tr>
                 ))}
               </tbody>
-            </table>
+            </table></div>
           </div>
         ))}
       </section>
