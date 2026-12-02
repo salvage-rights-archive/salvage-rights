@@ -1689,3 +1689,35 @@ February 10, 2848. Two conversations in one afternoon, and the rare chapter wher
 4. Whether the fifteenth qualifies her.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note, and any invented detail about the dead drop's location or method.
+
+## 46. Chapter 70 (Carried), checked
+
+February 10, 2848, the estuary and a sea-cliff. The pay-off of a seed planted in Hard Burn, and the first chapter where the squad's survival depends on cadet first aid rather than on 'Mechs.
+
+**What it establishes.**
+
+- **The sting and the eggs** (`13-`). A zombie fly's sting goes through a jumpsuit and plants eggs in the muscle beneath. They have to be cut out; they are slippery enough to slide deeper on a failed grip, which is what turns a field procedure into a slow, widening incision. Chitosan closes a wound with eggs still inside it, which is the chapter's actual cliff-hanger.
+- **The field trauma kit** (`07-`). Disinfectant swabs, a utility knife, thumb forceps, chitosan spray, bandages — and a procedure described closely enough to be recorded as canon method: incise, spread, pinch out, wipe, close. It is now the most detailed medical passage in the sweep.
+- **The emergency release** (`12-` §3). A manual code typed at the hull, deliberately slow and deliberately not remote, because a remote input can be cracked by an enemy. Good, hard, unglamorous engineering detail, and the sort of thing a scenario needs.
+- **Semirye's concussion** (`22-cast.md`). Uneven pupils, confusion, in and out; the ejection seat's neck braces and her helmet did their job. "She's got hurt again" makes it a repetition, not an accident.
+- **Pika's carry** (`22-cast.md`). Thirty-five tons of Tyro, a fireman's carry up a rope ladder, one rung at a time, with the swarm coming over the water.
+
+**Matched already, and left alone.** The spiked terror as patrol quarry (`06-`, `12-` §6); zombie flies and their habits (`13-`); Vogel's lecture (`22-cast.md`); the CO-4 (`07-`); the Culverin and Outrider (`02-`); the Tyro's ladder (`07-`); Sakers (`07-`, `12-`).
+
+**Judgement calls.**
+
+1. **The surgery is recorded as method, not as a mechanic.** There is no "field surgery" check, no dice, no infection timer: the chapter narrates a procedure and the docs keep it as procedure. Anything mechanical would be invention.
+2. **"At least one egg" stays at least one.** Neither Arc nor Christina knows how many are left; the docs say what the characters know.
+3. **The emergency release is recorded without inventing a device.** The code is manual and typed; nothing is said about who holds the code, and the docs do not guess.
+4. **Zombie flies are not restatted.** The laser behaviour — dozens burned per shot, most disintegrating — is added as a fact about shooting them, not as a new damage rule against swarms.
+5. **The abandoned Culverin is left abandoned.** The docs note it in the log and do not assert that it was recovered.
+6. **"She's got hurt again" is quoted, not explained.** The earlier injury is not identified here, and the docs do not go looking for it in this chapter.
+
+**Open.**
+
+1. The egg left inside Pika.
+2. Semirye's condition when she wakes.
+3. Whether the Culverin is recovered.
+4. Whether the rescue arrives before either of them gets worse.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the content warning, and the author's note.

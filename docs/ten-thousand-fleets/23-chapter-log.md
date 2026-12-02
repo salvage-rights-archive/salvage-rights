@@ -3119,7 +3119,7 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 | **The qualification list** | Fourteen beaten cadets, the coaching, Ana's merit petition, and Libby's ordering | `12-` §6 |
 | **Libby's reasoning** | Succession, squad safety, bodyguard, and a future empress in the squad | `22-cast.md` |
 | **Marlowe's ruling** | No special treatment means no penalties either; the fifteenth is made a test day | `12-` §6 |
-| **Yarborough's mission** | The dead drop, the recording, the impeachment, and "leave the senator's son alive" | `22-cast.md`, `11-` §4 |
+| **Yarborough's mission** | The dead drop, the recording, the impeachment **Cassie predicts**, and "leave the senator's son alive" | `22-cast.md`, `11-` §4 |
 | **Intelligence shielding** | Lyra cannot recover a word or an image; nothing imperial picks them up | `19-` §5 |
 | **Jessica's blind spot** | She did not know an intelligence officer was on-planet | `22-cast.md` |
 | **Cassie's g-force mods** | The one academy-issue modification she actually wants | `22-cast.md` |
@@ -3127,3 +3127,40 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** What Yarborough says to Arc. Whether Radecki makes the second offer, and how it is recorded. What Libby and the commandant say once Cassie has left the room. And whether the fifteenth goes as planned.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, and the author's note (which explains that Yarborough was written as Wik's protégé and grew because the emperor needed a representative on Vidako) are apparatus and commentary. The scene's profanity is kept to what the chapter attributes.
+
+## Chapter 70 — Carried
+
+**Stated.** February 10, 2848, the estuary and a sea-cliff ten kilometres east. Arc's POV.
+
+**The kill.** The right way to kill a Vidakan spiked terror is from kilometres away, on a hill, with an Outrider calling in a missile strike before the thing knows there are 'Mechs in the vicinity. Tackling a cornibus in a fighting mood with a training machine is not on Arc's list. Pika's thirty-five tons carry it off Semirye's Culverin end over end anyway, and Arc and Christina fire together as it regains its feet: Arc's CO-4 burns a hole in its upper right chest, Christina's takes it in the jowl and blows the back of its skull out.
+
+**The sound-off.** "Osprey three, no damage and no injuries." Pika: armour damage to front torso and arms, weapons online, no injuries. Semirye does not answer, and her Culverin has not moved. "She's got hurt again," Christina says — not the first time — and moves to open the cockpit herself, until Arc points out that the commander stays outside and Pika points out that he is the strongest if she needs moving.
+
+**The cockpit.** A dozen metres below, Pika finds the **emergency release**: a manual access code typed at the hull, cumbersome and slow, and better than sawing the armour off or trusting a remote input an enemy could crack. The armour telescopes away and the cockpit inside is upside down, Semirye on her back in the ejection seat with the neck braces and her helmet doing their job. Pupils different sizes, confused: "I think she might have a concussion."
+
+**The flies.** They cannot stay: the swarm is breaking off the water and moving inland. Pika hauls Semirye out, closes the cockpit behind her, and starts up the rope ladder with her over his shoulders in a fireman's carry, one careful rung at a time, while Arc and Christina fire everything they have into the oncoming cloud. Lasers do not wound a zombie fly; each shot burns through dozens of them and most simply disintegrate, and the battery readout drops with every volley. It is not enough: the leading edge reaches the machines, and as Pika slides into his seat and the armour begins to close, a fly goes through the gap. "I've got her," he says. "And I've killed the fly."
+
+**The cliff.** Ten kilometres east, a sea-cliff with a wind off the southern ocean strong enough that they cannot hear each other speak — which is why Christina knew the flies would not come there. Pika kneels his Tyro to shorten the climb and carries Semirye down. Then Arc sees him wince, and the blood on his jumpsuit.
+
+**The sting.** A fly got him in the shoulder as the cockpit sealed, and he crushed it, and it has been stinking up the cockpit since. Arc's first instinct is the eggs: **Doctor Vogel**'s Hard Burn lecture is still in his head — "small, slippery little buggers… tend to slide further into the body every time you miss a good grip", which is how a patient ends up in shock. Iceni confirms a Saker could land and transmit from here, but it is hours of round trip and the eggs should come out immediately.
+
+**The operation.** Christina builds the fire and brings the knife and the first-aid kit; Arc gets a thin fire going in a rock crevice and throws a repellent pouch on it. A circular hole is punched into Pika's pectoral muscle beneath the shoulder. Neither of them has ever done this. Christina cuts, Arc goes in with thumb forceps, and the first egg squirts deeper. He comes at the next from underneath and pops it out; then Christina widens the incision and there are half a dozen more. Pika passes out around the third or fourth, which makes the work easier and the blood loss worse. The last two are the worst: taking the top one drives the other deeper, and Christina refuses to open him up again — "He's lost a lot of blood" — so she sprays the wound with **chitosan**, Arc holds it closed, and they bandage it with at least one egg still inside him.
+
+**Where it leaves them.** Semirye groans and does not wake; Pika breathes and does not move; Christina is as frightened as Arc is. Two of them have to keep two others alive until the academy can come.
+
+
+**Matched already.** The spiked terror as Vidakan megafauna that patrols are meant to kill (`06-`, `12-` §6); zombie flies drawn to carcasses in the estuaries (`13-`); Doctor Vogel's Hard Burn lecture on the eggs (`22-cast.md`, ch. 39); the CO-4 laser rifle (`07-`); the Culverin and the Outrider as hulls (`02-`, `12-`); the Tyro's rope ladder and cockpit access (`07-`); Sakers as the academy's overhead machine and its emergency reach (`07-`, `12-`); the four-watch camp routine (`12-` §3).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The sting and the eggs** | Through a jumpsuit into muscle, eggs cut out in the field, one left in | `13-` |
+| **The field trauma kit** | Knife, thumb forceps, chitosan, swabs, bandages — and what they cannot do | `07-` |
+| **The emergency release** | A manual code at the hull, not a remote input | `12-` §3 |
+| **Semirye's concussion** | Pupils uneven, confused, in and out | `22-cast.md` |
+| **Pika's carry** | A fireman's carry up a rope ladder under fire | `22-cast.md` |
+
+**Open.** Whether the egg left inside Pika kills him, and what the academy's rescue can do when it arrives. Whether Semirye's concussion is as bad as it looks. What the squad does about the abandoned Culverin. And whether Arc's resolution about flamethrowers becomes an actual equipment request.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the content warning, and the author's note (which says the egg scene was set up back in Hard Burn) are apparatus and commentary. The chapter's surgical detail is recorded as procedure, not statted as a rule.
