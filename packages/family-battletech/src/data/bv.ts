@@ -155,6 +155,7 @@ export interface ModifierRow {
 }
 const TO_ARMOR_MODIFIERS: BvCite = { book: TO, page: 192 };
 const IO_ARMOR_MODIFIERS: BvCite = { book: IO, page: 185 };
+const IO_ARMOR_EQUIPMENT_TABLE: BvCite = { book: IO, page: 190 };
 const TO_STRUCTURE_MODIFIERS: BvCite = { book: TO, page: 194 };
 const TO_ENGINE_MODIFIERS: BvCite = { book: TO, page: 193 };
 const row = (value: number, cite: BvCite, likeThe?: string): ModifierRow => ({ value, cite, checked: likeThe === undefined ? "page" : "text", ...(likeThe === undefined ? {} : { likeThe }) });
@@ -168,11 +169,12 @@ export const ADVANCED_BV_MODIFIERS: { armor: Record<string, ModifierRow>; struct
     reactive: row(1.5, TO_ARMOR_MODIFIERS),
     "reactive-clan": row(1.5, TO_ARMOR_MODIFIERS),
     "anti-penetrative-ablation": row(1.2, IO_ARMOR_MODIFIERS),
-    // Heat-dissipating 1.05 and ballistic-reinforced 1.2 are this table's (p. 185); the book's equipment table on p. 190 prints 1.1 and 1.5.
-    // Same book and printing (second and third are equal), so no later source: undated, the modifiers table kept; see CONFLICTS.md.
-    "heat-dissipating": row(1.05, IO_ARMOR_MODIFIERS),
+    // The book prints two figures for heat-dissipating and ballistic-reinforced armor: 1.05 and 1.2 in the modifiers table (p. 185), 1.1 and 1.5 in
+    // the equipment table (p. 190). Same book and printing, and no errata settles it. We take p. 190, as mordel.net and MegaMekLab do, until
+    // an errata says otherwise (owner's ruling, 2026-12-01; see CONFLICTS.md).
+    "heat-dissipating": row(1.1, IO_ARMOR_EQUIPMENT_TABLE),
     "impact-resistant": row(1.0, IO_ARMOR_MODIFIERS),
-    "ballistic-reinforced": row(1.2, IO_ARMOR_MODIFIERS),
+    "ballistic-reinforced": row(1.5, IO_ARMOR_EQUIPMENT_TABLE),
     "prototype-ferro-fibrous": row(1.0, TO_ARMOR_MODIFIERS, "ferro-fibrous (all)"),
     primitive: row(1.0, { book: IO, page: 187 }, "standard armor (Barrier Armor Rating 10)"),
   },
