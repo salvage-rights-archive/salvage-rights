@@ -1,10 +1,11 @@
 // The C-Bill cost of a BattleMech (TechManual, Basic Cost Calculations, printed pp.274-285). A pure function over the record
 // and the catalog: nothing here throws on a record it does not understand. A part or item the cost tables do not print a
 // price for is left out of the total and listed in `unpriced`; a price the book does not print for a tech base but which we
-// took from the Inner Sphere entry is listed in `notes`. The figures are in data/cost.ts.
+// took from the Inner Sphere entry is listed in `notes`. The figures are in data/cost.ts. Under an edition with its own cost tables
+// (Master Rules, Revised, printed pp. 149-151) the edition's list and parts gate every price, its page cites replace TechManual's,
+// and the OmniMech's quarter is its own "OmniMech conversion" line on p. 149 where the current books multiply the whole sum by 1.25.
 import type { Cite, Checked } from "../data/chassis";
-/** A page of a book, where the book may be one the current tables do not cite (Master Rules, Revised): `Cite` is what the data tables name. */
-type BookCite = { book: string; page: number };
+import type { BookPage } from "../data/vehicle";
 import {
   ACTUATOR_COST,
   ARMOR_COST,
@@ -19,7 +20,6 @@ import {
   JUMP_JET_COST,
   LIFE_SUPPORT_COST,
   MASC_COST,
-  MUNITION_PRICE,
   MUSCULATURE_COST,
   NON_FUSION_ENGINES,
   RETRACTABLE_BLADE_COST,
@@ -30,8 +30,9 @@ import {
   SUPERHEAVY_COST,
 } from "../data/cost";
 import type { Price } from "../data/cost";
+import { editionAmmoPrice } from "../data/cost-master-rules";
 import type { AmmoPrice, EditionCost } from "../data/cost-master-rules";
-import { rowOffered, rulesetOf } from "../data/rulesets";
+import { partListed, rowOffered, rulesetOf } from "../data/rulesets";
 import { ONE_SHOT } from "../data/equipment/one-shot";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { CLAN_CASE_IDS, clanStructure, explosiveLocations } from "./case";
@@ -45,7 +46,7 @@ export interface CostLine {
   cost: number;
   /** How it was worked out, in numbers: "5,000 x 200 x 25 / 75". */
   how: string;
-  cite: BookCite;
+  cite: BookPage;
   checked: Checked;
 }
 export interface Unpriced {
@@ -57,7 +58,8 @@ export interface Unpriced {
 export interface UnitCost {
   /** Final cost rounded up to the nearest .01 C-bill, as the book (errata v8.0, p.274) says; of the priced parts only when `unpriced` is not empty. */
   total: number;
-  /** Structural lines, equipment lines, then the conversion cost of a Land-Air 'Mech, in the order they are added. */
+  /** Structural lines, equipment lines, then the conversion line, in the order they are added: a Land-Air 'Mech's conversion equipment, or under Master Rules, Revised an
+   * OmniMech's "OmniMech conversion" (printed p. 149). */
   lines: CostLine[];
   structural: number;
   equipment: number;
@@ -69,7 +71,7 @@ export interface UnitCost {
   notes: string[];
 }
 export interface CostOptions {
-  /** True multiplies the cost by 1.25 (printed p.285). Absent, the record says: a resolved OmniMech configuration (or the base) has it, any other 'Mech does not. */
+  /** True multiplies the cost by 1.25 (printed p.285); under Master Rules, Revised it adds the quarter as the "OmniMech conversion" line before the final multiplier (printed p.149). Absent, the record says: a resolved OmniMech configuration (or the base) has it, any other 'Mech does not. */
   omni?: boolean;
 }
 
@@ -106,7 +108,7 @@ function currentPriceOf(row: EquipmentRow, editionId?: string): { price: Price; 
 
 /** What an edition with its own cost tables prices a row at, or nothing: the row must be one it offers, and not one its book prints no price for. The edition's
  * own prices are looked up first; a row without one takes the current price, which the book's price list prints equal (a test holds each listed row to the page). */
-function editionLookup(row: EquipmentRow, editionId: string | undefined): { cost: EditionCost; cite: BookCite } | undefined {
+function editionLookup(editionId: string | undefined): { cost: EditionCost; cite: BookPage } | undefined {
   const rules = rulesetOf(editionId).rules;
   if (!rules) return undefined;
   return { cost: rules.cost, cite: { book: rules.book, page: rules.cost.pricePage } };
@@ -115,30 +117,28 @@ const editionListed = (row: EquipmentRow, editionId: string | undefined, unprice
 
 /** The price of a catalog row, for a record of the edition: the current price, or under an edition with its own cost tables (Master Rules, Revised) that book's. A row such
  * an edition does not offer, lists with no price, or prices as ammunition has none here: never the current price borrowed. */
-export function priceOf(row: EquipmentRow, editionId?: string): { price: Price; cite: BookCite; checked: Checked } | undefined {
-  const edition = editionLookup(row, editionId);
+export function priceOf(row: EquipmentRow, editionId?: string): { price: Price; cite: BookPage; checked: Checked } | undefined {
+  const edition = editionLookup(editionId);
   if (!edition) return currentPriceOf(row, editionId);
   if (row.kind === "ammunition" || !editionListed(row, editionId, edition.cost.unpriced)) return undefined;
   for (const key of [row.id, stemOf(row.id)]) {
     const price = own(edition.cost.prices, key);
-    if (price !== undefined && !isAmmoPrice(price)) return { price, cite: edition.cite, checked: "page" };
+    if (price !== undefined) return { price, cite: edition.cite, checked: "page" };
   }
   const current = currentPriceOf(row, editionId);
   return current && { ...current, cite: edition.cite };
 }
 
-const isAmmoPrice = (price: Price | AmmoPrice): price is AmmoPrice => typeof price === "object" && "times" in price;
-
 /** The price of a catalog row of ammunition under an edition with its own cost tables: C-bills a ton, or a multiple of the standard round the book prints. Nothing under any
  * other edition (a current book prices no ammunition for a unit's cost, TechManual p. 282) and nothing for a row the edition does not offer or prints no price for. */
-export function ammoPriceOf(row: EquipmentRow, editionId: string | undefined): { price: AmmoPrice; cite: BookCite; checked: Checked } | undefined {
-  const edition = editionLookup(row, editionId);
+export function ammoPriceOf(row: EquipmentRow, editionId: string | undefined): { price: AmmoPrice; cite: BookPage; checked: Checked } | undefined {
+  const edition = editionLookup(editionId);
   if (!edition || row.kind !== "ammunition" || !editionListed(row, editionId, edition.cost.unpriced)) return undefined;
   // A half-ton bin has the price of its ton.
   const stem = stemOf(row.id).replace(/-half$/, "");
   for (const key of [row.id, stem]) {
-    const price = own(edition.cost.prices, key) ?? own(MUNITION_PRICE.rows, key);
-    if (price !== undefined && typeof price === "object" && ("perTon" in price || "times" in price)) return { price, cite: edition.cite, checked: "page" };
+    const price = editionAmmoPrice(edition.cost, key);
+    if (price !== undefined) return { price, cite: edition.cite, checked: "page" };
   }
   return undefined;
 }
@@ -181,27 +181,36 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   const unpriced: Unpriced[] = [];
   const notes: string[] = [];
   // An edition with its own cost tables cites its book for every line: the Costs Table for the structural lines, the price list for the equipment.
-  const edition = rulesetOf(record.editionId).rules;
-  const add = (into: CostLine[], label: string, cost: number, how: string, source: { cite: BookCite; checked: Checked }) =>
+  const ruleset = rulesetOf(record.editionId);
+  const edition = ruleset.rules;
+  const add = (into: CostLine[], label: string, cost: number, how: string, source: { cite: BookPage; checked: Checked }) =>
     into.push({
       label,
       cost,
       how,
-      cite: edition ? { book: edition.book, page: into === structural ? edition.cost.tablePage : edition.cost.pricePage } : source.cite,
+      cite: edition ? { book: edition.book, page: into === structural ? edition.cost.tables.mech : edition.cost.pricePage } : source.cite,
       checked: source.checked,
     });
   const skip = (name: string, why: string, id: string | null = null) => unpriced.push({ id, name, why });
-  const assume = (label: string) => notes.push(`${label}: the book prints one price for both tech bases and none for this Clan part, so the Inner Sphere price is used.`);
+  // Under an edition with its own tables the book's one row covers both bases (Master Rules, Revised p. 149): nothing is assumed.
+  const assume = (label: string) => {
+    if (!edition) notes.push(`${label}: the book prints one price for both tech bases and none for this Clan part, so the Inner Sphere price is used.`);
+  };
+  // Under that edition a part its book does not list has no price here, never a current book's figure.
+  const unlisted = (kind: string, key: string) => edition !== undefined && !partListed(kind, key, ruleset);
+  const noPrice = (kind: string, key: string, otherwise: string) => (unlisted(kind, key) ? `${edition?.name ?? ""} prints no price for it` : otherwise);
   const tonsKnown = Number.isFinite(tons) && tons > 0;
   const industrial = industrialRulesOf(record) !== undefined;
   const config = configurationOf(record.configuration);
-  const special = own(CONFIGURATION_COST, record.configuration);
+  const configListed = !unlisted("configuration", record.configuration);
+  const configCost = own(CONFIGURATION_COST, record.configuration);
+  const special = configListed ? configCost : undefined;
   const { items, unknown } = equipmentItems(record, catalog);
 
   // Cockpit, life support, sensors, musculature
-  const cockpit = own(COCKPIT_COST.rows, chassis.cockpit);
+  const cockpit = unlisted("cockpit", chassis.cockpit) ? undefined : own(COCKPIT_COST.rows, chassis.cockpit);
   if (cockpit) add(structural, `Cockpit (${chassis.cockpit})`, cockpit.cost, money(cockpit.cost), { cite: cockpit.cite ?? COCKPIT_COST.cite, checked: COCKPIT_COST.checked });
-  else skip(`Cockpit "${chassis.cockpit}"`, "the cost table has no such cockpit");
+  else skip(`Cockpit "${chassis.cockpit}"`, noPrice("cockpit", chassis.cockpit, "the cost table has no such cockpit"));
   add(structural, "Life support", LIFE_SUPPORT_COST.cost, money(LIFE_SUPPORT_COST.cost), LIFE_SUPPORT_COST);
   if (tonsKnown) {
     add(structural, "Sensors", SENSORS_COST.perTon * tons, `${money(SENSORS_COST.perTon)} x ${tons}`, SENSORS_COST);
@@ -211,22 +220,25 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     const heavy = superheavyOf(record) !== undefined;
     const primitive = primitiveRulesOf(record) !== undefined;
     const musculature = heavy ? { perTon: SUPERHEAVY_COST.musculaturePerTon, cite: SUPERHEAVY_COST.cite } : primitive ? { perTon: PRIMITIVE_COST.musculaturePerTon, cite: PRIMITIVE_COST.cite } : MUSCULATURE_COST.rows[key];
-    if (musculature) add(structural, key === "standard" ? "Musculature" : `Musculature (${key})`, musculature.perTon * tons, `${money(musculature.perTon)} x ${tons}`, { cite: musculature.cite ?? MUSCULATURE_COST.cite, checked: MUSCULATURE_COST.checked });
+    if (unlisted("myomer", key)) skip(`Musculature "${key}"`, noPrice("myomer", key, ""));
+    else if (musculature) add(structural, key === "standard" ? "Musculature" : `Musculature (${key})`, musculature.perTon * tons, `${money(musculature.perTon)} x ${tons}`, { cite: musculature.cite ?? MUSCULATURE_COST.cite, checked: MUSCULATURE_COST.checked });
   } else skip("Sensors and musculature", "the tonnage is not a positive number");
 
   // Internal structure (a tripod's costs more)
   const heavySuper = superheavyOf(record) !== undefined;
   const heavyPrice = heavySuper ? own(SUPERHEAVY_COST.structurePerTon, chassis.structure) : undefined;
-  const structure = heavySuper ? (heavyPrice === undefined ? undefined : { perTon: heavyPrice, cite: SUPERHEAVY_COST.cite }) : own(STRUCTURE_COST.rows, chassis.structure);
+  // A configuration the book does not list has no structure factor of its own to price by.
+  const structureListed = !unlisted("structure", chassis.structure) && (configListed || configCost?.structureFactor === undefined);
+  const structure = !structureListed ? undefined : heavySuper ? (heavyPrice === undefined ? undefined : { perTon: heavyPrice, cite: SUPERHEAVY_COST.cite }) : own(STRUCTURE_COST.rows, chassis.structure);
   if (structure && tonsKnown) {
     const factor = special?.structureFactor ?? 1;
     if (structure.assumed) assume(`Internal structure "${chassis.structure}"`);
     const source = factor === 1 ? { cite: structure.cite ?? STRUCTURE_COST.cite, checked: STRUCTURE_COST.checked } : { cite: special?.cite ?? STRUCTURE_COST.cite, checked: special?.checked ?? STRUCTURE_COST.checked };
     add(structural, `Internal structure (${chassis.structure})`, structure.perTon * tons * factor, `${money(structure.perTon)} x ${tons}${factor === 1 ? "" : ` x ${factor}`}`, source);
-  } else if (tonsKnown) skip(`Internal structure "${chassis.structure}"`, "the cost table has no such structure");
+  } else if (tonsKnown) skip(`Internal structure "${chassis.structure}"`, noPrice(configListed ? "structure" : "configuration", configListed ? chassis.structure : record.configuration, "the cost table has no such structure"));
 
   // Actuators: the arms and legs the configuration has (a quad's legs carry a full set each, as the book's quad example prices them)
-  if (config && tonsKnown) {
+  if (config && tonsKnown && configListed) {
     const limbs = Object.keys(config.size) as LocationCode[];
     const A = ACTUATOR_COST.perTon;
     let actuators = 0;
@@ -247,57 +259,57 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     const factor = superheavyOf(record) ? SUPERHEAVY_COST.actuatorFactor : 1;
     add(structural, "Actuators", actuators * factor, `(${parts.join(" + ")}) x ${tons}${factor === 1 ? "" : ` x ${factor}`}`, factor === 1 ? ACTUATOR_COST : { cite: SUPERHEAVY_COST.textCite, checked: SUPERHEAVY_COST.checked });
     if (record.configuration === "tripod") notes.push("Tripod actuators: the book prints no list for the center leg; it is priced with the same upper leg, lower leg and foot actuators as the other two.");
-  } else if (tonsKnown) skip("Actuators", `no limb layout for the "${record.configuration}" configuration`);
+  } else if (tonsKnown) skip("Actuators", configListed ? `no limb layout for the "${record.configuration}" configuration` : noPrice("configuration", record.configuration, ""));
 
   // Engine
-  const engine = own(ENGINE_COST.rows, chassis.engine.type);
+  const engine = unlisted("engine", chassis.engine.type) ? undefined : own(ENGINE_COST.rows, chassis.engine.type);
   if (engine && tonsKnown && Number.isFinite(chassis.engine.rating)) {
     if (engine.assumed) assume(`Engine "${chassis.engine.type}"`);
     // A Primitive 'Mech's engine is the rating raised a fifth (IO:AE printed p.117); that is the engine bought.
     const built = engineRatingOf(record);
     add(structural, `Engine (${chassis.engine.type} ${built})`, engineCost(engine.perRating, built, tons), `${money(engine.perRating)} x ${built} x ${tons} / ${ENGINE_COST.divisor}`, { cite: engine.cite ?? ENGINE_COST.cite, checked: ENGINE_COST.checked });
-  } else skip(`Engine "${chassis.engine.type}" ${chassis.engine.rating}`, engine ? "the tonnage or rating is not a number" : "the cost table has no such engine");
+  } else skip(`Engine "${chassis.engine.type}" ${chassis.engine.rating}`, engine ? "the tonnage or rating is not a number" : noPrice("engine", chassis.engine.type, "the cost table has no such engine"));
 
   // Gyro: its cost is per ton of gyro, and the weight rules already work that out
-  const gyro = own(GYRO_COST.rows, chassis.gyro);
+  const gyro = unlisted("gyro", chassis.gyro) ? undefined : own(GYRO_COST.rows, chassis.gyro);
   const gyroTons = weightLine(record, catalog, "Gyro");
   if (gyro && gyroTons !== null) add(structural, `Gyro (${chassis.gyro})`, gyro.perGyroTon * gyroTons, `${money(gyro.perGyroTon)} x ${gyroTons}`, GYRO_COST);
-  else skip(`Gyro "${chassis.gyro}"`, gyro ? "its weight could not be worked out" : "the cost table has no such gyro");
+  else skip(`Gyro "${chassis.gyro}"`, gyro ? "its weight could not be worked out" : noPrice("gyro", chassis.gyro, "the cost table has no such gyro"));
 
   // Heat sinks: the count is the chassis's; the placed heat sink mounts only say where they go
-  const sinks = own(HEAT_SINK_COST.rows, chassis.heatSinks.type);
+  const sinks = unlisted("heatSink", chassis.heatSinks.type) ? undefined : own(HEAT_SINK_COST.rows, chassis.heatSinks.type);
   if (sinks && Number.isFinite(chassis.heatSinks.count)) {
     if (sinks.assumed) assume(`Heat sinks "${chassis.heatSinks.type}"`);
     // With a non-fusion engine there are no free sinks: every one is paid for (printed p.278).
     const free = NON_FUSION_ENGINES.includes(chassis.engine.type) ? 0 : sinks.free;
     const paid = Math.max(0, chassis.heatSinks.count - free);
     add(structural, `Heat sinks (${chassis.heatSinks.type}, ${paid} paid for)`, heatSinkCost(sinks.each, free, chassis.heatSinks.count), `${money(sinks.each)} x ${paid}`, HEAT_SINK_COST);
-  } else skip(`Heat sinks "${chassis.heatSinks.type}"`, "the cost table has no such heat sink");
+  } else skip(`Heat sinks "${chassis.heatSinks.type}"`, noPrice("heatSink", chassis.heatSinks.type, "the cost table has no such heat sink"));
   // The second kind of a mixed record is priced at its own figure, and none of its sinks come free with the engine.
   for (const group of chassis.heatSinks.extra ?? []) {
-    const row = own(HEAT_SINK_COST.rows, group.type);
+    const row = unlisted("heatSink", group.type) ? undefined : own(HEAT_SINK_COST.rows, group.type);
     if (row && Number.isFinite(group.count)) {
       if (row.assumed) assume(`Heat sinks "${group.type}"`);
       add(structural, `Heat sinks (${group.type}, ${group.count} paid for)`, row.each * group.count, `${money(row.each)} x ${group.count}`, HEAT_SINK_COST);
-    } else skip(`Heat sinks "${group.type}"`, "the cost table has no such heat sink");
+    } else skip(`Heat sinks "${group.type}"`, noPrice("heatSink", group.type, "the cost table has no such heat sink"));
   }
 
   // Armor
   // A Primitive IndustrialMech's commercial armor is bought at the primitive armor price, the table's "Primitive 'Mech/Industrial Armor" (IO:AE printed pp.181, 215).
-  const armor = own(ARMOR_COST.rows, primitiveRulesOf(record) !== undefined ? "primitive" : chassis.armorType);
+  const armor = unlisted("armor", chassis.armorType) ? undefined : own(ARMOR_COST.rows, primitiveRulesOf(record) !== undefined ? "primitive" : chassis.armorType);
   const armorTons = weightLine(record, catalog, "Armor");
   if (patchworkActive(record)) {
     // Patchwork armor is priced a type at a time, on the tons of the locations that wear it (each rounded up to the half ton, TO:AUE p.189).
     for (const type of armorTypesUsed(record)) {
-      const row = own(ARMOR_COST.rows, type);
+      const row = unlisted("armor", type) ? undefined : own(ARMOR_COST.rows, type);
       const typeTons = (Object.entries(record.armor) as [LocationCode, { front: number; rear?: number } | undefined][])
         .filter(([loc]) => armorTypeAt(record, loc) === type)
         .reduce<number | null>((sum, [, a]) => { const t = patchworkTons(type, a ? a.front + (a.rear ?? 0) : 0); return sum === null || t === null ? null : sum + t; }, 0);
       if (row && typeTons !== null) add(structural, `Armor (${type}, ${typeTons} tons)`, row.perTon * typeTons, `${money(row.perTon)} x ${typeTons}`, { cite: row.cite ?? ARMOR_COST.cite, checked: ARMOR_COST.checked });
-      else skip(`Armor "${type}"`, row ? "its weight could not be worked out" : "the cost table has no such armor");
+      else skip(`Armor "${type}"`, row ? "its weight could not be worked out" : noPrice("armor", type, "the cost table has no such armor"));
     }
   } else if (armor && armorTons !== null) add(structural, `Armor (${chassis.armorType}, ${armorTons} tons)`, armor.perTon * armorTons, `${money(armor.perTon)} x ${armorTons}`, { cite: armor.cite ?? ARMOR_COST.cite, checked: ARMOR_COST.checked });
-  else skip(`Armor "${chassis.armorType}"`, armor ? "its weight could not be worked out" : "the cost table has no such armor");
+  else skip(`Armor "${chassis.armorType}"`, armor ? "its weight could not be worked out" : noPrice("armor", chassis.armorType, "the cost table has no such armor"));
 
   // Equipment: jump jets are priced together (the count is squared); everything else one mount at a time
   // (Structure and armor slots are priced with the structure or armor, so the walk leaves them out.)
@@ -310,6 +322,11 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   const jets = new Map<string, Mount[]>();
   const pricedOnce = new Set<string>();
   for (const { mount, row, tons: mountTons } of items) {
+    // Under an edition with its own list a row the book does not offer is priced by no rule below, special-cased or not (its ammunition is never bought for the cost).
+    if (edition && row.kind !== "ammunition" && !rowOffered(row, record.editionId)) {
+      skip(mount.name, `${edition.name} does not list it`, row.id);
+      continue;
+    }
     // A fixed-count item (partial wing, talons, blue shield) is bought once, at the weight of all its mounts together.
     if (row.splitWeight && !TSM_ROWS.includes(row.id)) {
       if (pricedOnce.has(row.id)) continue;
@@ -382,7 +399,9 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   // Automatic CASE on a Clan internal structure: 50,000 for each location that holds ammunition or explosive equipment (TechManual p.210, price p.292).
   if (clanStructure(record)) {
     const price = priceOf({ id: "case-clan" } as EquipmentRow, record.editionId);
-    if (price && typeof price.price === "number") for (const loc of explosiveLocations(items)) add(equipment, `CASE (${loc})`, price.price, money(price.price), price);
+    // Under Master Rules, Revised the book says the automatic CASE costs no weight or slots (p. 136) and prints no price of its own: the table's CASE price is our reading.
+    const how = (cost: number) => (edition ? `${money(cost)} (the book prints no separate price for automatic CASE; the table's CASE price is used, our reading)` : money(cost));
+    if (price && typeof price.price === "number") for (const loc of explosiveLocations(items)) add(equipment, `CASE (${loc})`, price.price, how(price.price), price);
   }
   const amplifiers = weightLine(record, catalog, "Power amplifiers");
   if (amplifiers !== null && amplifiers > 0) add(equipment, "Power amplifiers", INDUSTRIAL_COST.amplifierPerTon * amplifiers, `${money(INDUSTRIAL_COST.amplifierPerTon)} x ${amplifiers}`, INDUSTRIAL_COST);
@@ -405,7 +424,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     special?.conversion !== undefined
       ? [{ label: "Conversion equipment", cost: conversion, how: `${special.conversion} x ${money(structuralTotal + equipmentTotal)}`, cite: special.cite, checked: special.checked }]
       : edition && omniShare !== undefined
-        ? [{ label: "OmniMech conversion", cost: conversion, how: `${omniShare} x ${money(structuralTotal + equipmentTotal)}`, cite: { book: edition.book, page: edition.cost.tablePage }, checked: "page" }]
+        ? [{ label: "OmniMech conversion", cost: conversion, how: `${omniShare} x ${money(structuralTotal + equipmentTotal)}`, cite: { book: edition.book, page: edition.cost.tables.mech }, checked: "page" }]
         : [];
 
   // An IndustrialMech: the tonnage is divided by 400 and there is no Omni factor (printed p.285).

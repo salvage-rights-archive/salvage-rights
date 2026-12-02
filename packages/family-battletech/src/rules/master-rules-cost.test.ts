@@ -13,6 +13,7 @@
 //          book prints its price a ton). MASC (rating x tons x 1,000) EQUAL. Hatchet, sword and targeting computer by the ton EQUAL.
 // So no formula differs; the edition has its own page cites for the cost lines and the sparse prices in data/cost-master-rules.ts.
 import { beforeAll, describe, expect, it } from "vitest";
+import { MASTER_RULES_REVISED_COST } from "../data/cost-master-rules";
 import { MASTER_RULES_REVISED_LIST } from "../data/equipment/master-rules";
 import { loadCatalog } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -172,7 +173,7 @@ describe("the book's price list", () => {
     expect(priceOf(ppc, EDITION)).toBeUndefined();
     const record = handMech(EDITION, { mounts: [mount("p", "light-ppc-is", "RA", null)] });
     const cost = unitCost(record, catalog);
-    expect(cost.unpriced.map((u) => [u.id, u.why])).toEqual([["light-ppc-is", "Master Rules, Revised prints no price for it"]]);
+    expect(cost.unpriced.map((u) => [u.id, u.why])).toEqual([["light-ppc-is", "Master Rules, Revised does not list it"]]);
     expect(cost.lines.find((l) => l.label.startsWith("Light PPC"))).toBeUndefined();
   });
 
@@ -259,11 +260,115 @@ describe("the book's price list", () => {
     });
     expect(none).toEqual(NO_PRICE);
   });
-  it("does not change a current edition's prices", () => {
-    for (const id of ["ac-10-is", "medium-laser-is", "arrow-iv-is", "light-active-probe-clan", "hatchet-is"]) {
-      const r = row(id, "total-warfare");
-      expect(priceOf(r, "total-warfare")).toEqual(priceOf(r));
-      expect(priceOf(r, "classic")).toEqual(priceOf(r));
+  it("keeps a current edition's prices and cites: TechManual's figure, whichever current edition id asks", () => {
+    const FIXED: [id: string, price: number | { perTon: number }, page: number][] = [
+      ["ac-10-is", 200_000, 290],
+      ["medium-laser-is", 40_000, 291],
+      ["hatchet-is", { perTon: 5_000 }, 292],
+    ];
+    for (const [id, price, page] of FIXED) {
+      for (const editionId of ["total-warfare", "classic"]) {
+        expect([id, editionId, priceOf(row(id, "total-warfare"), editionId)]).toEqual([id, editionId, { price, cite: { book: "TechManual", page }, checked: "page" }]);
+      }
     }
+  });
+});
+
+// ---------------------------------------------------------------------------------------------------------------------------------
+// The edition gate: a part or item the book does not list is never priced at a current book's figure
+// ---------------------------------------------------------------------------------------------------------------------------------
+describe("a part or item the book does not list", () => {
+  const lines = (record: MechRecord, start: string) => unitCost(record, catalog).lines.filter((l) => l.label.startsWith(start));
+  const whyOf = (record: MechRecord, name: RegExp) => unitCost(record, catalog).unpriced.filter((u) => name.test(u.name)).map((u) => u.why);
+  const chassisWith = (patch: Partial<MechRecord["chassis"]>) => {
+    const record = handMech(EDITION);
+    return { ...record, chassis: { ...record.chassis, ...patch } };
+  };
+
+  it("leaves an XL gyro and an improved jump jet unpriced and without a line, where the same record under Total Warfare prices both", () => {
+    const record = handMech(EDITION, { chassis: { ...handMech(EDITION).chassis, gyro: "xl" }, mounts: [mount("j", "improved-jump-jet-is", "CT", null)] });
+    const cost = unitCost(record, catalog);
+    expect(cost.unpriced.map((u) => [u.id, u.why]).sort()).toEqual([
+      [null, "Master Rules, Revised prints no price for it"],
+      ["improved-jump-jet-is", "Master Rules, Revised does not list it"],
+    ].sort());
+    expect(cost.lines.filter((l) => /^(Gyro|Jump jets|Improved)/.test(l.label))).toEqual([]);
+    const current = unitCost({ ...record, editionId: "total-warfare" }, catalog);
+    expect(current.lines.some((l) => l.label.startsWith("Gyro (xl)"))).toBe(true);
+    expect(current.lines.some((l) => l.label.startsWith("Jump jets (improved"))).toBe(true);
+  });
+  it.each([
+    ["a small cockpit", { cockpit: "small" }, /^Cockpit/, "Cockpit"],
+    ["an endo-composite structure", { structure: "endo-composite" }, /^Internal structure/, "Internal structure"],
+    ["an XXL engine", { engine: { type: "xxl", rating: 200 } }, /^Engine/, "Engine"],
+    ["a compact heat sink", { heatSinks: { type: "compact", count: 12 } }, /^Heat sinks/, "Heat sinks"],
+    ["a mixed group of compact heat sinks", { heatSinks: { type: "single", count: 12, extra: [{ type: "compact", count: 2 }] } }, /^Heat sinks "compact"/, "Heat sinks (compact"],
+    ["reactive armor", { armorType: "reactive" }, /^Armor/, "Armor"],
+  ] as [string, Partial<MechRecord["chassis"]>, RegExp, string][])("leaves %s unpriced, citing no price", (_what, patch, name, label) => {
+    const record = chassisWith(patch);
+    expect(whyOf(record, name)).toEqual(["Master Rules, Revised prints no price for it"]);
+    expect(lines(record, label)).toEqual([]);
+  });
+  it("leaves a configuration the book does not list unpriced, with no actuators or structure line borrowed for it", () => {
+    const record = handMech(EDITION, { configuration: "tripod" });
+    const cost = unitCost(record, catalog);
+    expect(cost.unpriced.map((u) => u.why)).toContain("Master Rules, Revised prints no price for it");
+    expect(cost.lines.filter((l) => /^(Actuators|Internal structure)/.test(l.label))).toEqual([]);
+  });
+  it("leaves an item the book does not list unpriced before any special rule prices it: a retractable blade, a UMU, an improved jump jet", () => {
+    for (const id of ["retractable-blade-is", "umu-is", "improved-jump-jet-is", "prototype-improved-jump-jet-is", "environmental-sealing-is", "wheels-is"]) {
+      if (catalog.byId(id) === undefined) continue;
+      const record = handMech(EDITION, { mounts: [mount("x", id, "LA", null)] });
+      const cost = unitCost(record, catalog);
+      expect([id, cost.unpriced.map((u) => [u.id, u.why])]).toEqual([id, [[id, "Master Rules, Revised does not list it"]]]);
+      expect([id, cost.lines.length]).toEqual([id, unitCost(handMech(EDITION, { mounts: [] }), catalog).lines.length]);
+    }
+  });
+  it("still prices a part the book lists: a double heat sink, ferro-fibrous armor, an XL engine, endo steel", () => {
+    const record = chassisWith({ heatSinks: { type: "double", count: 12 }, armorType: "ferro-fibrous", engine: { type: "xl", rating: 200 }, structure: "endo-steel" });
+    expect(unitCost(record, catalog).unpriced.filter((u) => u.id === null)).toEqual([]);
+  });
+});
+
+// ---------------------------------------------------------------------------------------------------------------------------------
+// The edition's own table: its shape, and one reading note
+// ---------------------------------------------------------------------------------------------------------------------------------
+describe("the edition's cost data", () => {
+  it("keeps equipment prices and ammunition prices apart", () => {
+    const { prices, ammo } = MASTER_RULES_REVISED_COST as unknown as { prices: Record<string, unknown>; ammo?: Record<string, unknown> };
+    expect(Object.keys(prices).filter((key) => key.startsWith("ammo-"))).toEqual([]);
+    expect(ammo).toBeDefined();
+    expect(Object.keys(ammo ?? {}).filter((key) => !key.startsWith("ammo-"))).toEqual([]);
+    for (const value of Object.values(ammo ?? {})) expect(value).toSatisfy((v: object) => "perTon" in v || "times" in v);
+  });
+  it("names only listed rows as ones the book prints no price for", () => {
+    const listed = MASTER_RULES_REVISED_LIST.map(([id]) => id);
+    expect(MASTER_RULES_REVISED_COST.unpriced.filter((id) => !listed.includes(id))).toEqual([]);
+  });
+  it("gives the page of each table: the 'Mech's, the vehicle's, the ProtoMech's and the infantry's", () => {
+    expect((MASTER_RULES_REVISED_COST as unknown as { tables?: unknown }).tables).toEqual({ mech: 149, vehicle: 150, protomech: 150, infantry: 150 });
+    expect((MASTER_RULES_REVISED_COST as unknown as { tablePage?: unknown }).tablePage).toBeUndefined();
+  });
+});
+
+describe("a Clan 'Mech under the edition", () => {
+  const clan = (patch: Partial<MechRecord> = {}): MechRecord => {
+    const base = handMech(EDITION, { techBase: "clan", ...patch });
+    return { ...base, chassis: { ...base.chassis, engine: { type: "xl-clan", rating: 200 }, structure: "endo-steel-clan", heatSinks: { type: "double-clan", count: 12 } } };
+  };
+  it("takes the book's one row for both bases, so says nothing of an assumed Inner Sphere price (p. 149)", () => {
+    expect(unitCost(clan(), catalog).notes).toEqual([]);
+    expect(unitCost({ ...clan(), editionId: "total-warfare" }, catalog).notes).toHaveLength(3);
+  });
+  it("charges the automatic CASE a location that holds ammunition at the table's CASE price, and says that is our reading (p. 136)", () => {
+    const record = clan({ mounts: [named("Machine Gun", mount("mg", "machine-gun-clan", "RA", null)), mount("a", "ammo-machine-gun-clan", "LT", null)] });
+    const cost = unitCost(record, catalog);
+    const line = cost.lines.find((l) => l.label === "CASE (LT)");
+    expect([line?.cost, line?.cite]).toEqual([50_000, { book: BOOK, page: 151 }]);
+    expect(line?.how).toContain("no separate price");
+    expect(line?.how).toContain("our reading");
+    expect(cost.lines.filter((l) => l.label.startsWith("CASE"))).toHaveLength(1);
+    const current = unitCost({ ...record, editionId: "total-warfare" }, catalog).lines.find((l) => l.label === "CASE (LT)");
+    expect(current?.how).toBe("50,000");
   });
 });

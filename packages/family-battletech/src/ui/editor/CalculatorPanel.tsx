@@ -171,7 +171,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const ruleset = rulesetOf(record.editionId);
   // Where the cost comes from: the edition's own cost tables where its book has them (Master Rules, Revised), TechManual's otherwise.
   const own = ruleset.rules;
-  const costCite = own ? `${bookName(own.book)}, pp. ${String(own.cost.tablePage)}-${String(own.cost.pricePage)}` : `${bookName("TechManual")}, p. 285, errata v8.0`;
+  const costCite = own ? `${bookName(own.book)}, pp. ${String(own.cost.tables.mech)}-${String(own.cost.pricePage)}` : `${bookName("TechManual")}, p. 285, errata v8.0`;
   const name = bvLabel(record.editionId);
   const spelled = bvSpelled(record.editionId);
   const sourceBv = record.source?.values.battleValue;
@@ -277,7 +277,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
       {record.omni !== undefined ? (
         <p className="bt-hint">
           {own
-            ? `OmniMech: a quarter of the structural, weapon and equipment cost is added before the final multiplier, the base and any pods together (${bookName(own.book)}, p. ${String(own.cost.tablePage)}).`
+            ? `OmniMech: a quarter of the structural, weapon and equipment cost is added before the final multiplier, the base and any pods together (${bookName(own.book)}, p. ${String(own.cost.tables.mech)}).`
             : "OmniMech: cost x 1.25 on the whole sum, the base and any pods together (TechManual p. 285)."}
         </p>
       ) : industrialRulesOf(deferred) === undefined && (
@@ -290,7 +290,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
             setOmni(event.target.checked);
           }}
         />
-        OmniMech (cost x 1.25)
+        {own ? "OmniMech (the conversion adds a quarter before the final multiplier)" : "OmniMech (cost x 1.25)"}
       </label>
       )}
       {incompleteCost && (

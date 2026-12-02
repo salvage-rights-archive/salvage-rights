@@ -6,29 +6,33 @@
 //   - ammunition, which the book prices a ton or as a multiple of the standard round (a current book prices none of it for a unit's cost, TechManual p. 282),
 //     apart from the Arrow IV rounds, whose prices equal `MUNITION_PRICE`'s.
 // Nothing quotes the book.
+import { MUNITION_PRICE } from "./cost";
 import type { Price } from "./cost";
 
 /** An ammunition price as the book prints it: C-bills a ton, or a multiple of the standard round of the weapon the round is fired from. */
 export type AmmoPrice = { perTon: number } | { times: number };
 
 export interface EditionCost {
-  /** The page of the BattleMech Costs Table: the structural lines, the jump jets, the OmniMech conversion cost and the final multiplier. */
-  tablePage: number;
+  /** The page of each unit type's Costs Table. The 'Mech's holds the structural lines, the jump jets, the OmniMech conversion cost and the final multiplier. */
+  tables: { mech: number; vehicle: number; protomech: number; infantry: number };
   /** The page of the Weapon and Equipment Prices table: every price below, and every price the lookup falls through to. */
   pricePage: number;
-  /** Prices by catalog id, or by id without its tech base ending (`-is`, `-clan`); an ammunition key without the `-half` of a half-ton bin. Only what differs from, or is absent
-   * in, the current prices (data/cost.ts). */
-  prices: Record<string, Price | AmmoPrice>;
+  /** Equipment prices by catalog id, or by id without its tech base ending (`-is`, `-clan`). Only what differs from, or is absent in, the current prices (data/cost.ts). */
+  prices: Record<string, Price>;
+  /** Ammunition prices by catalog id without its tech base ending and without the `-half` of a half-ton bin: a ton's price, or a multiple of the standard round. */
+  ammo: Record<string, AmmoPrice>;
   /** Listed catalog ids the book prints no price for. The lookup never takes the current price for them, nor for a row the edition does not list. */
   unpriced: readonly string[];
 }
 
 export const MASTER_RULES_REVISED_COST: EditionCost = {
-  tablePage: 149,
+  tables: { mech: 149, vehicle: 150, protomech: 150, infantry: 150 },
   pricePage: 151,
   prices: {
     "light-active-probe": 150_000,
     "long-tom-artillery": 450_000,
+  },
+  ammo: {
     // Ammunition a ton (the Ammo Cost column).
     "ammo-ams": { perTon: 2_000 },
     "ammo-ac-2": { perTon: 1_000 }, "ammo-ac-5": { perTon: 4_500 }, "ammo-ac-10": { perTon: 6_000 }, "ammo-ac-20": { perTon: 10_000 },
@@ -56,6 +60,14 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
     "ammo-thunder-vibrabomb": { times: 2.5 }, "ammo-thunder-active": { times: 3 },
     "ammo-artemis-capable": { times: 2 }, "ammo-narc-capable": { times: 2 },
   },
-  // The ATM line has one ammunition price, for the standard round: the ER and HE rounds have none.
+  // Listed ids the book prints no price for (the ATM line has one ammunition price, for the standard round: the ER and HE rounds have none). The lookup would otherwise
+  // read a later table that gains those keys; a test holds every id here to the edition's list.
   unpriced: ["ammo-er-atm-clan", "ammo-he-atm-clan"],
 };
+
+/** What the edition prices a ton of ammunition at, by catalog id without its tech base ending (a half-ton bin under its ton's key): its own table first, then the current munition
+ * prices, which the book's list prints equal for the Arrow IV rounds. */
+export function editionAmmoPrice(cost: EditionCost, key: string): AmmoPrice | undefined {
+  if (Object.hasOwn(cost.ammo, key)) return cost.ammo[key];
+  return Object.hasOwn(MUNITION_PRICE.rows, key) ? MUNITION_PRICE.rows[key] : undefined;
+}
