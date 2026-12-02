@@ -28,7 +28,8 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
-import { listed, RULESETS, rulesetOf } from "../data/rulesets";
+import { lendsStarLeague, listed, partListed, rowListed, RULESETS, rulesetOf } from "../data/rulesets";
+import type { EditionRules } from "../data/master-rules";
 import { RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { heatSinkTypeOf, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
@@ -545,9 +546,15 @@ function unavailableBecause(row: EquipmentRow, name: string, year: number): stri
   return `${name} is extinct in ${year}${last?.to === undefined ? "" : `; it was last available in ${last.to}`}.`;
 }
 
+/** The finding for something an edition's book does not list: plain words, the book named. */
+const notListed = (what: string, edition: EditionRules): string => `${what} is not in ${edition.name}, so a 'Mech built under that book may not use it.`;
+/** Where the edition's book says a 'Mech is built from its own list, each base keeping to its own equipment. */
+const constructionCite = (edition: EditionRules): { book: string; page: number } => ({ book: edition.book, page: edition.constructionPage });
+
 function availabilityCheck({ record, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
   const ruleset = rulesetOf(record.editionId);
+  const edition = ruleset.rules;
   for (const mount of record.mounts) {
     const row = rowOf(catalog, record, mount);
     if (!row) continue;
@@ -557,11 +564,15 @@ function availabilityCheck({ record, catalog }: CheckInput): Finding[] {
       const owners = (row.games ?? []).map((game) => RULESETS[game].name).join(" or ");
       out.push(finding("availability", "error", `${mount.name} is ${owners} equipment, which a ${ruleset.name} 'Mech may not use.`, { where, cite: row.cite }));
     }
-    if (record.techBase !== "mixed" && row.techBase !== record.techBase && !(record.techBase === "clan" && isStarLeagueTech(row.techBase, row.availability))) {
+    // An edition with its own book builds from that book's list alone, and the book keeps each base to its own equipment.
+    if (edition && !rowListed(row.id, ruleset)) {
+      out.push(finding("availability", "error", notListed(mount.name, edition), { where, cite: constructionCite(edition) }));
+    }
+    if (record.techBase !== "mixed" && row.techBase !== record.techBase && !(record.techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(row.techBase, row.availability))) {
       out.push(
         finding("availability", "error", `${mount.name} is ${techBaseName(row.techBase)} equipment, which ${record.techBase === "clan" ? "a" : "an"} ${techBaseName(record.techBase)} 'Mech may not use.`, {
           where,
-          cite: tm(PAGE.techBase),
+          cite: edition ? constructionCite(edition) : tm(PAGE.techBase),
         }),
       );
     }
@@ -714,7 +725,11 @@ function configurationCheck({ record }: CheckInput): Finding[] {
   const row = configurationOf(record.configuration);
   if (!row) return [];
   const out: Finding[] = [];
-  if (record.configuration === "tripod" && record.techBase === "clan" && !isStarLeagueTech(row.techBase, row.availability)) {
+  const ruleset = rulesetOf(record.editionId);
+  if (ruleset.rules && !partListed("configuration", record.configuration, ruleset)) {
+    out.push(finding("configuration", "error", notListed(`The ${row.name} body`, ruleset.rules), { where: { field: "configuration" }, cite: constructionCite(ruleset.rules) }));
+  }
+  if (record.configuration === "tripod" && record.techBase === "clan" && !(lendsStarLeague(ruleset) && isStarLeagueTech(row.techBase, row.availability))) {
     out.push(
       finding("configuration", "note", "The book gives the tripod's technology as Inner Sphere, and this record is Clan.", { where: { field: "configuration" }, cite: row.levelCite }),
     );
@@ -817,26 +832,42 @@ function spansText(spans: Span[], part: PartFacts, techBase: MechRecord["techBas
 function partsCheck({ record, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
   const { chassis } = record;
-  const parts: [string, { cite: Cite; types: Record<string, PartFacts & { name: string }> }, string, string][] = [
-    ["structure", STRUCTURE_TYPES, chassis.structure, "chassis.structure"],
-    ["armor", ARMOR, chassis.armorType, "chassis.armorType"],
-    ["engine", ENGINE_TYPES, chassis.engine.type, "chassis.engine"],
-    ["cockpit", COCKPITS, chassis.cockpit, "chassis.cockpit"],
-    ["gyro", GYROS, chassis.gyro, "chassis.gyro"],
-    ["heat sink", HEAT_SINKS, chassis.heatSinks.type, "chassis.heatSinks"],
-    ["myomer", MYOMER, chassis.myomer, "chassis.myomer"],
+  // The last is the part's name in PARTS_IN_EDITION, which the label (`heat sink`) is not.
+  const parts: [string, { cite: Cite; types: Record<string, PartFacts & { name: string }> }, string, string, string][] = [
+    ["structure", STRUCTURE_TYPES, chassis.structure, "chassis.structure", "structure"],
+    ["armor", ARMOR, chassis.armorType, "chassis.armorType", "armor"],
+    ["engine", ENGINE_TYPES, chassis.engine.type, "chassis.engine", "engine"],
+    ["cockpit", COCKPITS, chassis.cockpit, "chassis.cockpit", "cockpit"],
+    ["gyro", GYROS, chassis.gyro, "chassis.gyro", "gyro"],
+    ["heat sink", HEAT_SINKS, chassis.heatSinks.type, "chassis.heatSinks", "heatSink"],
+    ["myomer", MYOMER, chassis.myomer, "chassis.myomer", "myomer"],
   ];
-  for (const group of chassis.heatSinks.extra ?? []) parts.push(["heat sink", HEAT_SINKS, group.type, "chassis.heatSinks"]);
-  for (const type of armorTypesUsed(record).slice(1)) parts.push(["armor", ARMOR, type, "patchwork"]);
-  for (const [what, table, key, field] of parts) {
+  for (const group of chassis.heatSinks.extra ?? []) parts.push(["heat sink", HEAT_SINKS, group.type, "chassis.heatSinks", "heatSink"]);
+  for (const type of armorTypesUsed(record).slice(1)) parts.push(["armor", ARMOR, type, "patchwork", "armor"]);
+  const ruleset = rulesetOf(record.editionId);
+  const edition = ruleset.rules;
+  if (edition) {
+    // The options the book has no rules for: a record that carries one anyway (imported or edited by hand) is told.
+    const options: [boolean, string, string, string][] = [
+      [patchworkActive(record), "patchwork", "Patchwork armor", "patchwork"],
+      [record.frankenmech !== undefined, "frankenmech", "The FrankenMech option", "frankenmech"],
+    ];
+    for (const [used, key, name, field] of options) {
+      if (used && !partListed("option", key, ruleset)) out.push(finding("parts", "error", notListed(name, edition), { where: { field }, cite: constructionCite(edition) }));
+    }
+  }
+  for (const [what, table, key, field, kind] of parts) {
     const part = own(table.types, key) ? table.types[key] : undefined;
     if (!part) continue;
     const where = { field };
     const cite = part.cite ?? table.cite;
+    if (edition && !partListed(kind, key, ruleset)) {
+      out.push(finding("parts", "error", notListed(`${part.name} ${what}`, edition), { where, cite: constructionCite(edition) }));
+    }
     const clanOnly = part.techBase === "clan" && record.techBase === "inner-sphere";
-    const isOnly = part.techBase === "inner-sphere" && record.techBase === "clan" && !isStarLeagueTech(part.techBase, partSpans(part, "inner-sphere"));
+    const isOnly = part.techBase === "inner-sphere" && record.techBase === "clan" && !(lendsStarLeague(ruleset) && isStarLeagueTech(part.techBase, partSpans(part, "inner-sphere")));
     if (clanOnly || isOnly) {
-      out.push(finding("parts", "error", `${part.name} ${what} is ${clanOnly ? "Clan" : "Inner Sphere"} technology; this is ${record.techBase === "clan" ? "a Clan" : "an Inner Sphere"} 'Mech.`, { where, cite }));
+      out.push(finding("parts", "error", `${part.name} ${what} is ${clanOnly ? "Clan" : "Inner Sphere"} technology; this is ${record.techBase === "clan" ? "a Clan" : "an Inner Sphere"} 'Mech.`, { where, cite: edition ? constructionCite(edition) : cite }));
     }
     const spans = partSpans(part, record.techBase);
     const phase = partPhase(part, record);
@@ -928,6 +959,10 @@ function unitTypeCheck({ record, catalog }: CheckInput): Finding[] {
   const type = mechTypeOf(record);
   const out: Finding[] = [];
   const add = (message: string, cite: { book: string; page: number }, where?: Finding["where"]) => out.push(finding("unit-type", "error", message, { where, cite }));
+  const ruleset = rulesetOf(record.editionId);
+  if (ruleset.rules && !ruleset.unitTypes.includes(type.id)) {
+    add(notListed(aOrAn(type.label), ruleset.rules), constructionCite(ruleset.rules), { field: "unitType" });
+  }
   if (!type.ready && !record.omni) {
     out.push(finding("unit-type", "note", `${type.label} rules are not built yet, so this is checked as a BattleMech.`, { where: { field: "unitType" }, cite: type.cite }));
   }
@@ -1535,8 +1570,10 @@ export function runChecks(record: MechRecord, catalog: Catalog): Finding[] {
     layoutFailed = true;
   }
   const out: Finding[] = [];
+  const checksOff = rulesetOf(record.editionId).rules?.checksOff ?? [];
   for (const check of CHECKS) {
     if (check.editions !== "all" && !check.editions.includes(record.editionId)) continue;
+    if (checksOff.includes(check.id)) continue; // what the edition's book has no rules for
     if (layoutFailed && check.id === "unsupported") {
       out.push(finding("unsupported", "note", "The slot layout could not be worked out, so the slots and placement checks were skipped."));
       continue;

@@ -9,6 +9,8 @@ import type { MechType, RulesLevel } from "./chassis";
 import { ALL_EDITIONS, ERAS, SUB_ERAS } from "./editions";
 import type { EraRow } from "./editions";
 import { MASTER_RULES_REVISED_LIST } from "./equipment/master-rules";
+import { MASTER_RULES_REVISED_RULES } from "./master-rules";
+import type { EditionRules } from "./master-rules";
 
 export type GameId = "classic" | "gothic";
 export type TechBaseChoice = "inner-sphere" | "clan" | "mixed";
@@ -44,6 +46,8 @@ export interface Ruleset {
   /** From this level up the game's lists are lifted: every catalog row, part and body type, every tech base and 'Mech type, each still
    * tested for its level. Absent: the lists always hold. */
   openAt?: RulesLevel;
+  /** Where an older edition builds differently from TechManual, and how (data/master-rules.ts). Absent: the existing rules, unchanged. */
+  rules?: EditionRules;
 }
 
 /** What a row with no `games` field belongs to. */
@@ -105,6 +109,7 @@ export const MASTER_RULES_REVISED: Ruleset = {
   dated: false,
   equipment: new Set(MASTER_RULES_REVISED_LIST.map(([id]) => id)),
   parts: new Set((PARTS_IN_EDITION["master-rules-revised"] ?? []).map(([part]) => part)),
+  rules: MASTER_RULES_REVISED_RULES,
 };
 
 export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOTHIC };
@@ -141,6 +146,12 @@ export const listed = (games: readonly GameId[] | undefined, ruleset: Ruleset): 
 
 /** Whether the ruleset's edition lists the catalog row: always, unless the edition keeps a list of its own. */
 export const rowListed = (id: string, ruleset: Ruleset): boolean => ruleset.equipment === undefined || ruleset.equipment.has(id);
+
+/** Whether a Clan 'Mech takes Star League Inner Sphere technology as its own: yes, unless the edition's book keeps each base to its own equipment (Master Rules, Revised p. 115). */
+export const lendsStarLeague = (ruleset: Ruleset): boolean => ruleset.rules?.starLeagueLending !== false;
+
+/** Whether a record's rules level asks anything of what the game lists: not where the edition's book marks no levels. */
+export const asksLevels = (ruleset: Ruleset): boolean => ruleset.rules?.levels !== false;
 
 /** Whether the ruleset's edition has the chassis part, body type or construction option: always, unless the edition keeps a list of its own. */
 export const partListed = (kind: string, key: string, ruleset: Ruleset): boolean => ruleset.parts === undefined || ruleset.parts.has(`${kind}:${key}`);

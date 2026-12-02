@@ -5,7 +5,7 @@
 import { isStarLeagueTech } from "../data/chassis";
 import type { RulesLevel, Span } from "../data/chassis";
 import { AMMO_GROUPS, AMMO_OTHER_GROUP, EQUIPMENT_GROUPS, GROUP_ORDER, OTHER_GROUP } from "../data/equipment/groups";
-import { inGame, rowListed, rulesetOf } from "../data/rulesets";
+import { inGame, lendsStarLeague, rowListed, rulesetOf } from "../data/rulesets";
 import type { GameId } from "../data/rulesets";
 import type { UnitId } from "../data/units";
 import { DEFAULT_UNITS } from "../data/units";
@@ -320,7 +320,7 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}): Ca
     offered: (editionId, { techBase, year, unit = "mech", level }) => {
       const ruleset = rulesetOf(editionId);
       return rows
-        .filter((r) => inGame(r.games, ruleset, level) && rowListed(r.id, ruleset) && mountableOn(r, unit) && (techBase === "mixed" || r.techBase === techBase || (techBase === "clan" && isStarLeagueTech(r.techBase, r.availability))) && available(r, editionId, year))
+        .filter((r) => inGame(r.games, ruleset, level) && rowListed(r.id, ruleset) && mountableOn(r, unit) && (techBase === "mixed" || r.techBase === techBase || (techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(r.techBase, r.availability))) && available(r, editionId, year))
         .map((r) => inEdition(r, editionId));
     },
     available,

@@ -78,14 +78,12 @@ describe("the Master Rules, Revised chassis parts", () => {
     expect(configurationChoices(record("inner-sphere"), "").map(([key]) => key).sort()).toEqual(["biped", "quad"]);
   });
   it("offers a Clan 'Mech the Clan makes of them", () => {
-    // The Inner Sphere XL engine is still offered to a Clan 'Mech here: the current rule that lends the Clans Star League technology. The
-    // book keeps each base to its own equipment (p. 115); that rule is the construction checks' to change, not this list's.
-    const kinds: PartKind[] = ["engine", "gyro", "cockpit", "structure", "armor", "heatSink"];
-    for (const kind of kinds) expect(keys(kind, "clan").filter((key) => !partListed(kind, key, MASTER_RULES_REVISED))).toEqual([]);
-    expect(keys("engine", "clan")).toContain("xl-clan");
-    expect(keys("structure", "clan")).toContain("endo-steel-clan");
-    expect(keys("armor", "clan")).toContain("ferro-fibrous-clan");
-    expect(keys("heatSink", "clan")).toContain("double-clan");
+    expect(keys("engine", "clan")).toEqual(["standard", "xl-clan"]);
+    expect(keys("gyro", "clan")).toEqual(["standard"]);
+    expect(keys("cockpit", "clan")).toEqual(["standard"]);
+    expect(keys("structure", "clan")).toEqual(["endo-steel-clan", "standard"]);
+    expect(keys("armor", "clan")).toEqual(["ferro-fibrous-clan", "standard"]);
+    expect(keys("heatSink", "clan")).toEqual(["double-clan", "single"]);
   });
 });
 
