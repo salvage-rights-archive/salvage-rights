@@ -307,6 +307,8 @@ at zero is spent. The separate low-gravity wall mines in chapter 84 are a story 
 - **No separate points cost for support weapons.** Construction charges their mass, not their scarcity; a mortar and
   a machine gun are equally available to any stand.
 - **No counter-battery or ammunition-supply rule.** The battery budget is the placeholder.
+- **The Karabela's missile load is a split, not a gap in canon.** Ch. 66 gives the machine lasers for autocannons, **MIRV** racks and RSiNC plate; the workbook's `fs3-kestrel-k` carries 32 SRMs and vectoring thrusters instead. Nothing here is restatted until the equipment pass rules; both readings are live, including the possibility that the workbook entry is a different build under the same letter.
+
 
 ## 10. Open questions for David
 

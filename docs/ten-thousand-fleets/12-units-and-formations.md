@@ -57,7 +57,7 @@ order-of-magnitude figure the sweep has for the fleet's 'Mech strength.
 | **Delta Squad** | Broken up in ch. 104; McCarthy and Sixkiller folded into Beta, Morrow into Salamander | 104 |
 | **Beta Squad** | Under Lieutenant Commander Libby | 104 |
 | **Hunter Squad** | Named when Arc's evaluation is discussed | 110 |
-| **Osprey patrol** | Ch. 67 gives the squad that goes south on 7 February its designation: **Osprey**, commanded by Christina Fortin in her Outrider, with **Semirye de Ligne** as Osprey Two in a Culverin, Arc as Three and Pika as Four in the two Tyros. Order of march through the city is Outrider, Tyros, Culverin, and the column holds **eighteen kilometres an hour** — "about all a Culverin can handle" | 67 |
+| **Osprey patrol** | Ch. 67 gives the squad that goes south on 7 February its designation: **Osprey**, commanded by Christina Fortin in her Outrider, with **Semirye de Ligne** as Osprey Two in a Culverin, Arc as Three and Pika as Four in the two Tyros. Order of march through the city is Outrider, Tyros, Culverin, and the column holds **eighteen kilometres an hour** — "about all a Culverin can handle" Ch. 68 adds the working detail: the commander answers as **Osprey Actual** on the squad net, camps are made off the trail with a fire doused in fly-repellent and sleep under netting, and the night runs on **four watches**, with the two experienced pilots taking the middle two — which Arc first read as kindness from Iyer and now suspects of being caution: "it wouldn't surprise him at all if the more experienced pilots didn't trust the newer cadets to stay awake for the middle watches" | 67 |
 | **Stalker Squad** | A patrol designation, with a Saker overhead. While a cadet is on the testing course **Stalker Actual** — Bhaskar Nova Xiao-Solaris — holds tactical command in the field: the cadet does not call unless he needs help, but if the patrol calls he does exactly what Stalker Actual says, because it means something dangerous has entered the testing zone, and the patrol leader may fold him into the squad in an emergency | 37 |
 | **Screamer Wing** | The wing Arc relieves at Pinnacle | 119, 120 |
 | **Goshawk Wing** | Arc's wing; he is "Goshawk Actual" | 120 |
@@ -198,6 +198,9 @@ Admiral (Nakagami); Vice Admiral (Madine); Colonel (Lee Ascania, marines). The R
 - **Not stated:** company, regiment, brigade and division sizes; whether the Guard has numbered companies;
   whether house guards have standing 'Mech strength beyond a single squad.
 - **Open for David:** the four ark-fleet names; the Guard's establishment; and whether the ch. 103 structure
+- **Carried open from the court martial (ch. 67):** whether a cadet separated from service can actually be made to pay a fine "equal to the imperium's investment in his neural lace", and by what process. Recorded as open; the story has not answered it.
+- **Carried open from the court martial (ch. 67):** what a panel's opinion entered in an officer's personnel file does to a career. Vijay Iyer and Lieutenant Commander Libby both carry one, and no chapter yet says what it costs either of them.
+
   holds across member peoples or is imperial-fleet only.
 
 ### Last-generation chassis still in service

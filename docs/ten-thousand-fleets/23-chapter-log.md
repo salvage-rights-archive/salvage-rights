@@ -3051,3 +3051,42 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** What the patrol finds on the south coast. Whether Khan's fine is enforceable, and by whom, now that he is out. Whether Vijay's file entry follows him into fleet. And whether the beard outlasts the commandant's patience.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note ("Pesky patrols, getting in the way of duel prep!"), and the cast list's jokes are apparatus and commentary. The dormitory scene is recorded in the log as what it is — two people with two hours — and nothing is added to it.
+
+## Chapter 68 — The Trail
+
+**Stated.** February 10, 2848, jungle south of San Teodoro, then two days on the trail. Arc's POV.
+
+**The carcass.** Eight hours into the patrol and not a hundred kilometres from the city, Christina sends the squad the location of a leatherback kill, and the three machines stop twenty or thirty metres off to keep the swarm of zombie flies undisturbed — which is not far enough for the optical sensors in a 'Mech's head. Iceni and the other two AIs work the evidence against decades of academy patrol data: no larvae, so the animal died at most a day ago, and at a hundred and fifty kilometres an hour a spiked terror could already be a hundred and fifty from here. "That's too close to the city."
+
+**The trail and the camp.** Christina follows it due south and drops a waypoint for the night: a slow rocky curve of an unnamed tributary running rust-red in the sunset, boulders bare of vines. Arc brings unit seventeen out of the beast's own trail and through the underbrush, wincing at what Natalie will say about the paint. The stream runs too fast for zombie flies; a fire doused with repellent and netting over the sleeping bags does for the rest. They dig the latrine, set a toilet roll on a stick, heat ration pouches against a boulder with stream water, and four watches go: Arc first, then Semirye, Christina third, Pika last — the experienced pilots taking the middle watches, which Arc had taken for kindness from Vijay and now suspects of being caution.
+
+**Rations.** Leatherback stew, part of the academy's experiment in using local meat instead of vat-grown, is "not bad". Pika has brought the lemon-pepper red sail for every meal, because "it's the only one of these things that has actual fish in it", and when Arc objects, answers: "Variety would be shellfish."
+
+**Three sites.** Pika has the last of the mining-company reports, obtained with a bit of back and forth and a mention of his mother's name.
+- **The Great Polar Fault.** Opened about forty years ago when a meteor hit Chel and the rock proved more fragile than anyone thought: a canyon over four hundred kilometres long with walls dropping three kilometres. Unstable enough that missiles might be banned outright; narrow enough that "he'd basically have to get over it and aim straight down at you. No indirect fire." Arc's objection is being buried under a kilometre of rubble.
+- **Astra Resources' abandoned bastnäsite mines.** Yttrium for comms, worked out and left about a decade ago; stone in yellows, oranges and near-black. Shafts and pits tighter than the canyon and two hundred metres deep, which keeps him safe from everything but bunker-busters and nuclear warheads — "and the commandant won't let him use those". Arc's worry is tunnels too tight for a 'Mech.
+- **The Deeps.** A collapse about a decade after Chel was assembled exposed gaps between very large rock faces, unmapped, possibly reaching the moon's core. A few dozen people have gone down over the years and about half came out. The other sites can be mapped by both sides; this one cannot, and "if you lead him into the Deeps, who knows where the two of you end up."
+
+**The reasoning.** Arc spends his first watch weighing them: the Fault limits Radecki's angle of attack, the mines force him into knife range where plasma blades and a Kestrel's lack of hands matter, the Deeps make it chance. Iceni's contribution is that she does not want to be buried underground with him, and that the risk of it is high whichever they pick. Nothing is sent: Pika cannot message the final choice until they are back at the academy.
+
+**The estuary.** Over two days the trail runs to a death-root choked estuary where the jungle meets the southern ocean, the vines' red blade-flowers growing out over deep water until Arc cannot tell islet from plant. The Culverin anchors while the Outrider takes the centre and the Tyros the flanks; foliage cuts sensor range and the dark water is loud with flies. Christina calls a contact coming in fast from behind, and the wheel comes too late.
+
+**The cornibus.** It hits Semirye's Culverin before she can lock her feet. Three shoulder SRMs go past it before their warheads arm. Arc burns a line along its right flank with the laser rifle; she takes a step back, the estuary mud gives way, and forty tons go over backwards. The beast rears and slams both forelegs into the prostrate chest, again and again — and then Pika, rifle abandoned, arms spread, charges it at a full run and carries it off her.
+
+
+**Matched already.** Spiked terrors as thirty-ton predators that do not share territory (`06-`); zombie flies and their habits (`13-`); leatherbacks as herd game (`13-`); death-root vines on the southern coast (`13-`, `04-`); the Broadleaf flechette rifle and the Tyro's cockpit access (`07-`); the Culverin's railguns and shoulder pod (`02-`, `12-`); the south-peninsula estuaries and the terrain set (`04-`); the duel's ground rule and the commandant's authority over it (`11-` §4, ch. 41); Pika's family and the mining companies (`22-cast.md`, ch. 65).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The three Chel sites** | The Great Polar Fault, the Astra mines and the Deeps, with their tactical rules | `04-` §2 |
+| **Astra Resources Corporation** | Yttrium and bastnäsite mining on Chel; distinct from Astra Labs | `09-` |
+| **Osprey Actual** | The squad net's callsign for the commander | `12-` §3 |
+| **Four watches** | Experienced pilots take the middle two, and why | `12-` §3 |
+| **Pika's tackle** | A Tyro's charge taking a cornibus off a fallen Culverin | `22-cast.md` |
+| **Semirye's fall** | Unlocked feet, three SRMs inside arming range, mud | `22-cast.md` |
+
+**Open.** Which site Arc chooses, and how he tells Pika. What the beast does once it is off the Culverin. Whether Semirye is hurt. And whether the academy's use of local meat reaches the cadet menu permanently.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note (which says the three sites were debated at length among Patreon readers and that the final choice "worked out really well"), and the cast list's jokes ("Big damn hero", "Pilot down!") are apparatus and commentary.
