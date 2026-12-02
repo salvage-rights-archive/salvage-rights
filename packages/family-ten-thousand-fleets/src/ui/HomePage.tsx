@@ -5,6 +5,7 @@ import { Link } from "react-router";
 import keyArt from "../../content/key-art.webp";
 import { forceRequisition } from "../data/formations";
 import {
+  BACKUP_MAX_BYTES,
   createBackup,
   downloadBackup,
   parseBackup,
@@ -39,11 +40,22 @@ export default function HomePage() {
     if (!storage) return;
     setArchiveProblem("");
     try {
+      if (file.size > BACKUP_MAX_BYTES) {
+        setArchiveProblem("That file is too large to be a Ten Thousand Fleets backup.");
+        return;
+      }
       const backup = parseBackup(await file.text());
       if (backup === undefined) {
         setArchiveProblem("That file is not a Ten Thousand Fleets backup.");
         return;
       }
+      const count = backup.units.length + backup.characters.length;
+      if (
+        !window.confirm(
+          `Restore this backup of ${String(count)} units and characters? Records with the same name on this device are replaced, and the current force and battle are replaced.`,
+        )
+      )
+        return;
       await restoreBackup(storage, backup);
       await reload();
       setArchiveStatus("Backup restored. Every record is on this device again.");

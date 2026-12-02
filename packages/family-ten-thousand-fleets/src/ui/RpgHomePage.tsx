@@ -99,7 +99,7 @@ export default function RpgHomePage() {
           training therefore averages 10, which clears a routine task (8) more
           often than not; training and the other peoples move that number.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Characteristics</caption>
           <thead>
             <tr>
@@ -117,7 +117,7 @@ export default function RpgHomePage() {
               </tr>
             ))}
           </tbody>
-        </table>
+        </table></div>
         <p className="tkf-hint">
           Derived from the baseline: Wounds 12, Composure 10, Initiative 6, Move
           6, Defence 11.
@@ -130,7 +130,7 @@ export default function RpgHomePage() {
           Each people is a modifier on the human row, drawn from how the serial
           writes them. All of these are proposal and await playtest.
         </p>
-        <table className="tkf-table">
+        <div className="tkf-tablewrap" role="group" tabIndex={0} aria-label="Table; scrolls sideways on a narrow screen"><table className="tkf-table">
           <caption>Racial starting values</caption>
           <thead>
             <tr>
@@ -157,7 +157,7 @@ export default function RpgHomePage() {
               );
             })}
           </tbody>
-        </table>
+        </table></div>
         <p className="tkf-hint">
           Humans take no characteristic bonus; they start with one extra skill
           point instead, because they are the generalists who fly everything.

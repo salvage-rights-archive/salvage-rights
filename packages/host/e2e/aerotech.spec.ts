@@ -198,7 +198,7 @@ test("a DropShip and a WarShip are built, checked and printed: editor and sheet 
 
 test("the Classic home offers an aerospace unit that opens the AeroTech editor, and links to the AeroTech home", async ({ page }) => {
   await page.goto(`${DEV}/battletech/classic/home`);
-  await expect(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
+  await expectPage(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill("Classic Door");
   await form.getByLabel("Type").selectOption("aero:aerospace-fighter");
