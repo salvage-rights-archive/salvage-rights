@@ -2,7 +2,7 @@
 // rules/cost.ts) and shown with the lines they come from. Nothing here is stored on the record: the pilot's skills and the
 // OmniMech choice are the player's questions of the moment ("what would it be with a Gunnery 3 pilot?"), not facts of the unit.
 import { useDeferredValue, useEffect, useId, useMemo, useRef, useState } from "react";
-import { bookName, bvLabel, playCites } from "../../data/editions";
+import { bookName, bvLabel, bvSpelled, playCites } from "../../data/editions";
 import { rulesetOf } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
 import { battleValue } from "../../rules/bv";
@@ -170,6 +170,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const costText = `${incompleteCost ? "at least " : ""}${cbills(cost.total)}`;
   const ruleset = rulesetOf(record.editionId);
   const name = bvLabel(record.editionId);
+  const spelled = bvSpelled(record.editionId);
   const sourceBv = record.source?.values.battleValue;
   const printedBook = record.source?.kind === "book";
   const changedBook = printedBook && changedSinceImport(record).size > 0;
@@ -190,7 +191,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const ids = { gunnery: useId(), piloting: useId(), omni: useId() };
   return (
     <section ref={box} className="bt-panel bt-calc" aria-labelledby="bt-calc-heading" tabIndex={scrolls ? 0 : undefined}>
-      <h2 id="bt-calc-heading">{ruleset.cost ? `${name} (Battle Value ${name.slice(2)}) and cost` : `${name} (Battle Value ${name.slice(2)})`}</h2>
+      <h2 id="bt-calc-heading">{ruleset.cost ? `${spelled} and cost` : `${spelled}`}</h2>
       <p className="sr-visually-hidden" role="status">
         {announced}
       </p>

@@ -3,7 +3,7 @@
 // side-by-side comparison. The chassis lives in the page's history; every change here goes back to it through `onChassis`.
 import { useDeferredValue, useId, useMemo, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
-import { bvLabel } from "../../data/editions";
+import { bvLabel, bvSpelled } from "../../data/editions";
 import { locationName } from "../../rules/mech";
 import type { LocationCode, MechRecord } from "../../rules/mech";
 import { battleValue } from "../../rules/bv";
@@ -343,6 +343,7 @@ export function CompareView({ chassis, catalog }: { chassis: OmniChassis; catalo
     [chassis, catalog],
   );
   const name = bvLabel(chassis.editionId);
+  const spelled = bvSpelled(chassis.editionId);
   const space = podSpace(chassis, catalog).tons;
   const lines: [string, (r: (typeof rows)[number]) => string][] = [
     [name, (r) => r.bv],
@@ -380,7 +381,7 @@ export function CompareView({ chassis, catalog }: { chassis: OmniChassis; catalo
           </tbody>
         </table>
       </div>
-      <p className="bt-hint">{`${name} (Battle Value ${name.slice(2)}) is for a Gunnery 4, Piloting 5 pilot. Cost includes the Omni factor of 1.25.`}</p>
+      <p className="bt-hint">{`${spelled} is for a Gunnery 4, Piloting 5 pilot. Cost includes the Omni factor of 1.25.`}</p>
     </section>
   );
 }

@@ -10,7 +10,7 @@ import { vehicleEditorHref, vehicleSheetHref } from "./routes";
 import { openVehicleStorage } from "./storage";
 import type { VehicleEntry, VehicleStorage } from "./storage";
 import { VehicleOfficialBadge } from "./VehicleOfficial";
-import { bvLabel } from "../../data/editions";
+import { bvHint, bvLabel } from "../../data/editions";
 
 export default function VehicleShelf() {
   const [storage, setStorage] = useState<VehicleStorage>();
@@ -59,6 +59,7 @@ export default function VehicleShelf() {
   return (
     <section className="bt-section" aria-labelledby="bt-vehicles">
       <h2 id="bt-vehicles">Your vehicles</h2>
+      {entries.some((entry) => entry.record) && <p className="bt-hint">{bvHint(entries.map((entry) => entry.record?.editionId))}</p>}
       <div role="status">{status}</div>
       {problem !== "" && (
         <p role="alert" className="bt-problem">
