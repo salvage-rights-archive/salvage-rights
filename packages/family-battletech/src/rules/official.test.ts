@@ -4,8 +4,8 @@ import { makeClean, mordelBiped, mordelWith } from "./fixtures";
 import { editRecord, setConfiguration } from "./mech";
 import type { MechRecord } from "./mech";
 import { fromMordel } from "./mordel";
-import { CHECKS } from "./checks";
-import { RULES_CHECK_VERSION, markOfficial, officialLabel, officialState, rulesCheckVersion, standardCompliance } from "./official";
+import { CHECKS, EDITION_CHECKS } from "./checks";
+import { RULES_CHECK_VERSION, markOfficial, officialLabel, officialState, rulesCheckVersion, rulesCheckVersionOf, standardCompliance } from "./official";
 import { setYear } from "./availability";
 
 const catalog = await loadCatalog();
@@ -52,6 +52,23 @@ describe("RULES_CHECK_VERSION", () => {
     expect(rulesCheckVersion(ids, ["TechManual@v8.0"])).not.toBe(rulesCheckVersion([...ids, "new-check"], ["TechManual@v8.0"]));
     expect(rulesCheckVersion(ids, ["TechManual@v8.0"])).not.toBe(rulesCheckVersion(ids, ["TechManual@v9.0"]));
     expect(rulesCheckVersion()).toBe(RULES_CHECK_VERSION);
+  });
+
+  it("is the same for a record of a current edition as before, and takes in the edition checks for a record under an edition with rules", () => {
+    expect(rulesCheckVersionOf("total-warfare")).toBe(RULES_CHECK_VERSION);
+    expect(rulesCheckVersionOf("gothic")).toBe(RULES_CHECK_VERSION);
+    const ids = [...CHECKS, ...EDITION_CHECKS].map((c) => c.id);
+    expect(rulesCheckVersionOf("master-rules-revised")).toBe(rulesCheckVersion(ids));
+    expect(rulesCheckVersionOf("master-rules-revised")).not.toBe(RULES_CHECK_VERSION);
+    expect(rulesCheckVersionOf("master-rules-revised")).not.toBe(rulesCheckVersion([...ids, "new-edition-check"]));
+  });
+
+  it("is the one a verified record carries", () => {
+    const verified = (editionId: string) => standardCompliance({ ...clean(), editionId }, catalog);
+    expect(verified("total-warfare")).toMatchObject({ verified: true, version: RULES_CHECK_VERSION });
+    const old = verified("master-rules-revised");
+    expect(old).toMatchObject({ verified: true, version: rulesCheckVersionOf("master-rules-revised") });
+    expect(old.verified && old.version).not.toBe(RULES_CHECK_VERSION);
   });
 });
 
