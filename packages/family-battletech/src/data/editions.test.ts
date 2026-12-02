@@ -4,12 +4,14 @@ import { CLASSIC, rulesetOf } from "./rulesets";
 
 describe("bvLabel", () => {
   it("calls the TechManual figure BV2 under every edition that has no Battle Value system of its own built", () => {
-    for (const id of ["total-warfare", "bcr-tm", "gothic", undefined, "no-such-edition", "master-rules-revised"]) expect(bvLabel(id)).toBe("BV2");
+    for (const id of ["total-warfare", "bcr-tm", "gothic", undefined, "no-such-edition"]) expect(bvLabel(id)).toBe("BV2");
   });
   it("calls a figure BV1 only under an edition whose own Battle Value is built, so no BV2 figure is ever shown as BV1", () => {
     const built = ALL_EDITIONS.filter((e) => e.battleValue === "BV1").map((e) => e.id);
     for (const edition of ALL_EDITIONS) expect(bvLabel(edition.id)).toBe(built.includes(edition.id) ? "BV1" : "BV2");
-    expect(built).toEqual([]); // Master Rules, Revised joins this list when its Battle Value system is built
+    expect(built).toEqual(["master-rules-revised"]);
+    expect(bvLabel("master-rules-revised")).toBe("BV1");
+    expect(bvSpelled("master-rules-revised")).toBe("BV1 (Battle Value 1)");
     expect(bvSpelled("total-warfare")).toBe("BV2 (Battle Value 2)");
   });
 });

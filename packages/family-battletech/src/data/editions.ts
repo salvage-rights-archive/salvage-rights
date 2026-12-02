@@ -69,6 +69,7 @@ export const LEGACY_EDITIONS: Edition[] = [
     game: "classic",
     name: "Master Rules, Revised",
     books: (["play", "construction"] as const).map((role) => ({ role, title: MASTER_RULES_REVISED_BOOK, printing: "FanPro 35000", errata: "1 October 2004" })),
+    battleValue: "BV1",
     unitTypes: UNIT_TYPES.filter((u) => ["mech", "omnimech", "vehicle", "protomech", "infantry"].includes(u.id)).map((u) => ({ ...u, ready: false })),
   },
 ];
