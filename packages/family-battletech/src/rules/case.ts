@@ -20,8 +20,8 @@ export function clanStructure(record: Pick<MechRecord, "techBase"> & { chassis?:
   if (record.techBase === "clan") return true;
   if (record.techBase !== "mixed") return false;
   const printed = own(STRUCTURE_TYPES.types, record.chassis?.structure ?? "")?.techBase;
-  if (printed !== undefined) return printed === "clan"; // a type printed for one base (endo steel) keeps it; a stale structureTech is ignored
-  return record.chassis?.structureTech === "clan"; // a standard structure: the base the import read for it
+  if (printed !== undefined && printed !== "both") return printed === "clan"; // a type printed for one base (endo steel) keeps it; a stale structureTech is ignored
+  return record.chassis?.structureTech === "clan"; // a structure printed for both bases (standard, industrial): the base the import read for it
 }
 
 /** True when a Clan CASE mount may be on this record. FrankenMech hook: a FrankenMech may carry it only where the CASE sits on Clan parts,

@@ -30,6 +30,7 @@ describe("automatic Clan CASE", () => {
     expect(exposure(withChassis(unit({ techBase: "mixed", mounts }), { structure: "endo-steel-clan" }))).toBe(0);
     expect(exposure(withChassis(unit({ techBase: "mixed", mounts }), { structure: "endo-steel" }))).toBe(15);
     expect(exposure(withChassis(unit({ techBase: "mixed", mounts }), { structureTech: "clan" }))).toBe(0); // a standard structure the import read as Clan
+    expect(exposure(withChassis(unit({ techBase: "mixed", mounts }), { structure: "industrial", structureTech: "clan" }))).toBe(0); // an industrial frame is printed for both bases too
     expect(exposure(withChassis(unit({ techBase: "mixed", mounts }), { structureTech: "inner-sphere" }))).toBe(15);
   });
 
