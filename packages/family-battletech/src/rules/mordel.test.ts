@@ -321,9 +321,9 @@ describe("fromMordel: IndustrialMechs (unit type im)", () => {
 
   it("matches an ammunition bin by the launcher's tag, and drops a tag it has no use for", () => {
     const { record } = imported(
-      industrial([entry(1, "MML 7 (Ammo 17) [LRM]", "LT"), entry(2, "MML 7 (Ammo 14) [SRM]", "LT"), entry(3, "Fluid Gun (Ammo 20) [Water]", "RT")]),
+      industrial([entry(1, "MML 7 (Ammo 17) [LRM]", "LT"), entry(2, "MML 7 (Ammo 14) [SRM]", "LT"), entry(3, "Fluid Gun (Ammo 20) [Water]", "RT"), entry(4, "Fluid Gun (Ammo 20) [Inferno]", "RT")]),
     );
-    expect(record.mounts.map((m) => m.equipmentId)).toEqual(["ammo-mml-7-lrm-is", "ammo-mml-7-srm-is", "ammo-fluid-gun-is"]);
+    expect(record.mounts.map((m) => m.equipmentId)).toEqual(["ammo-mml-7-lrm-is", "ammo-mml-7-srm-is", "ammo-fluid-gun-is", "ammo-flamer-inferno-fuel-is"]);
   });
 
   it("reads Mordel's names for improved heavy weapons and a bin tag with a munition after a slash, and a capacitor labelled Clan as the Inner Sphere one", () => {

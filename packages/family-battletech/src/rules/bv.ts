@@ -14,6 +14,7 @@ import {
   DEAD_FIRE_AMMO_BV,
   DEFENSIVE_MUNITIONS,
   FACTORED_MUNITIONS,
+  FLUID_MUNITIONS,
   ENGINE_BV_MODIFIER,
   EQUIPMENT_BV,
   GYRO_BV_MODIFIER,
@@ -186,7 +187,7 @@ function deadFireAmmo(row: EquipmentRow, items: { row: EquipmentRow }[]): Entry 
  * with the factor applied to the ammunition figure. A reason, in place of an entry, when the unit has no such launcher or has launchers whose ammunition is worth different amounts;
  * undefined for any other row. */
 function factoredAmmo(row: EquipmentRow, items: { row: EquipmentRow }[]): Entry | string | undefined {
-  const rule = own(FACTORED_MUNITIONS.rows, stemOf(row.id));
+  const rule = own(FACTORED_MUNITIONS.rows, stemOf(row.id)) ?? (FLUID_MUNITIONS.stems.includes(stemOf(row.id)) ? { launcher: FLUID_MUNITIONS.launcher, factor: 1 } : undefined);
   if (rule === undefined) return undefined;
   const fires = new RegExp(rule.launcher);
   const found = new Map<string, Entry>();
@@ -414,7 +415,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
     const { mount, row, slots } = item;
     const ammoEntry = row.kind === "ammunition" ? AMMO.get(row.id) : undefined;
     const fuel = (isLam && LAM_BV.fuelSlotIds.includes(row.id)) || FUEL_TANK_IDS.includes(row.id);
-    if ((row.kind === "ammunition" && !ammoEntry?.options.inert) || fuel) {
+    if ((row.kind === "ammunition" && !ammoEntry?.options.inert && !FLUID_MUNITIONS.inert.includes(stemOf(row.id))) || fuel) {
       const cell = superheavyOf(record) && mount.location !== null && mount.slot !== null ? `${mount.location}:${mount.slot}` : undefined;
       if (cell === undefined || !packedCells.has(cell)) explosive += slots * BV_METHOD.explosiveAmmoPerSlot * exposure(mount.location);
       if (cell !== undefined) packedCells.add(cell);

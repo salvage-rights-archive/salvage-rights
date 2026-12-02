@@ -199,6 +199,16 @@ const own = <T>(table: Record<string, T>, key: string): T | undefined => (Object
 // ---------------------------------------------------------------------------------------------------------------
 // The importer
 // ---------------------------------------------------------------------------------------------------------------
+/** Mordel's tags for the fluid in a flamer, fluid gun or sprayer bin, and the catalog name of that fluid's ammunition. */
+const FLUID_TAGS: [RegExp, string][] = [
+  [/inferno/i, "Inferno Fuel Ammo (Flamer/Fluid Gun)"],
+  [/corrosive/i, "Corrosive Ammo (Fluid Gun/Sprayer)"],
+  [/oil/i, "Oil Slick Ammo (Fluid Gun/Sprayer)"],
+  [/retard/i, "Flame-Retardant Foam Ammo (Fluid Gun/Sprayer)"],
+  [/coolant/i, "Coolant Ammo (Flamer/Fluid Gun/Sprayer)"],
+  [/paint|obscurant/i, "Paint/Obscurant Ammo (Fluid Gun/Sprayer)"],
+];
+
 /** `requested` is the unit type asked for (bm or im), used when the response does not say its own. */
 export function fromMordel(response: unknown, catalog: Catalog, editionId: string, now: string, newId: () => string, requested = "bm", mtf?: MtfActuators): MordelImport {
   try {
@@ -375,6 +385,10 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     // A multiple-missile launcher's tag may carry the munition after a slash ("[SRM / Artemis IV]"): the part before it names the bin.
     const tag = bin[3]?.split("/")[0]?.trim();
     const stems = [bin[3] ? `${bin[1]} ${bin[3]}` : undefined, tag && tag !== bin[3] ? `${bin[1]} ${tag}` : undefined, bin[1]].filter((x): x is string => x !== undefined);
+    // A flamer, fluid gun or sprayer bin tagged with its fluid is that fluid's row (every fluid but Water is explosive, so the tag matters to the Battle Value).
+    const fluid = bin[3] && /flamer|fluid gun|sprayer/i.test(bin[1] ?? "") ? FLUID_TAGS.find(([pattern]) => pattern.test(bin[3] ?? ""))?.[1] : undefined;
+    const fluidRow = fluid ? catalog.match(fluid, tech) : undefined;
+    if (fluidRow) return { row: fluidRow };
     // The tagged stem first: "LB 20-X AC (Ammo 5) [Cluster]" is the cluster bin, not the standard one (the live Barghest BGS-1T, bm 823).
     for (const stem of stems) {
       const bins = [catalog.match(`${stem} Ammo`, tech), catalog.match(`${stem} Ammo (Half Ton)`, tech)].filter((r): r is EquipmentRow => r !== undefined);
