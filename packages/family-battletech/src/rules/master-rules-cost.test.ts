@@ -1,0 +1,269 @@
+// The C-bill cost of a 'Mech built under Master Rules, Revised (BattleTech Master Rules, Revised Edition, FanPro 35000), by its own cost tables.
+//
+// The book's cost lines (printed pages), each against the formula data/cost.ts already holds from TechManual:
+//   p. 149 BattleMech Costs Table: cockpit 200,000; life support 50,000; sensors, standard and triple-strength musculature, standard and endo steel
+//          structure, the six actuators, standard / light / XL engine, gyro, jump jets, standard and double heat sinks, standard / ferro-fibrous /
+//          stealth armor: every one EQUAL to the current formula (audit C, 1.1).
+//   p. 149 OmniMech conversion cost, a quarter of (weapons and equipment + structural), added before the final multiplier: the same sum as the
+//          current 1.25 on the whole, so EQUAL in total. The edition shows it as its own line, as the book does.
+//   p. 149 Final multiplier, 1 + tons / 100: EQUAL (FINAL_COST.tonsDivisor 100).
+//   p. 150 Vehicle, ProtoMech and infantry tables: not a BattleMech's, so not here.
+//   p. 151 Weapon and Equipment Prices: every priced row EQUAL to the current price except the Light Active Probe (150,000 against 50,000); the
+//          Long Tom artillery and every ammunition price are only this book's (ammunition is not part of a unit's cost, p. 282 of TechManual, but the
+//          book prints its price a ton). MASC (rating x tons x 1,000) EQUAL. Hatchet, sword and targeting computer by the ton EQUAL.
+// So no formula differs; the edition has its own page cites for the cost lines and the sparse prices in data/cost-master-rules.ts.
+import { beforeAll, describe, expect, it } from "vitest";
+import { MASTER_RULES_REVISED_LIST } from "../data/equipment/master-rules";
+import { loadCatalog } from "./catalog";
+import type { Catalog, EquipmentRow } from "./catalog";
+import { ammoBinCost, ammoPriceOf, priceOf, unitCost } from "./cost";
+import { bipedRecord, mount } from "./fixtures";
+import type { MechRecord, Mount } from "./mech";
+import { stemOf } from "./walk";
+
+const EDITION = "master-rules-revised";
+const BOOK = "BattleTech Master Rules, Revised Edition";
+let catalog: Catalog;
+beforeAll(async () => {
+  catalog = await loadCatalog();
+});
+const row = (id: string, editionId = EDITION): EquipmentRow => {
+  const found = catalog.rowFor(id, editionId);
+  if (!found) throw new Error(`no row ${id}`);
+  return found;
+};
+
+// ---------------------------------------------------------------------------------------------------------------------------------
+// The 'Mech worked by hand from the book's table (p. 149) and price list (p. 151)
+// ---------------------------------------------------------------------------------------------------------------------------------
+// A 50-ton biped: standard cockpit, standard structure, standard musculature, a 200 standard engine, the 2-ton gyro, 12 single heat sinks,
+// 5 tons of standard armor (80 points), a full set of actuators, three jump jets, two medium lasers and an AC/10 with its ammunition.
+//
+//   Cockpit                      200,000
+//   Life support                  50,000
+//   Sensors                       50 x 2,000                          = 100,000
+//   Musculature, standard         50 x 2,000                          = 100,000
+//   Structure, standard           50 x 400                            =  20,000
+//   Arm actuators, each arm       100 + 50 + 80 = 230   (two arms)     =     460 a ton of 'Mech
+//   Leg actuators, each leg       150 + 80 + 120 = 350  (two legs)     =     700 a ton of 'Mech
+//                                 (460 + 700) x 50 = 1,160 x 50       =  58,000
+//   Engine, standard              (5,000 x 200 x 50) / 75             = 666,666.666...
+//   Gyro                          300,000 a ton of gyro x 2 tons      = 600,000
+//   Heat sinks, standard          2,000 for each over 10: 2 x 2,000   =   4,000
+//   Armor, standard               10,000 x 5 tons                     =  50,000
+//   Jump jets                     50 x 3 jets squared (9) x 200       =  90,000
+//   Structural cost (all of the above)                                = 1,938,666.666...
+//   Weapons and equipment: medium laser 40,000 x 2 = 80,000; AC/10 200,000; its ammunition is not bought  = 280,000
+//   Structural + weapons and equipment                                = 2,218,666.666...
+//   Final multiplier  1 + (50 / 100)                                  = 1.5
+//   Total  2,218,666.666... x 1.5 (the engine's third makes 1,000,000 exactly)   = 3,328,000
+//   As an OmniMech: conversion (2,218,666.666... x .25) = 554,666.666...; (2,218,666.666... + 554,666.666...) x 1.5 = 4,160,000
+const named = (name: string, m: Mount): Mount => ({ ...m, name });
+function handMech(editionId: string, patch: Partial<MechRecord> = {}): MechRecord {
+  const base = bipedRecord({ editionId, techBase: "inner-sphere", year: null, rulesLevel: "standard" });
+  return {
+    ...base,
+    chassis: { ...base.chassis, heatSinks: { type: "single", count: 12 } },
+    mounts: [
+      named("AC/10", mount("ac", "ac-10-is", "RT", null)),
+      mount("ammo", "ammo-ac-10-is", "LT", null),
+      named("Medium Laser", mount("ml-1", "medium-laser-is", "LA", null)),
+      named("Medium Laser", mount("ml-2", "medium-laser-is", "RA", null)),
+      mount("jj-1", "jump-jet-is", "CT", null),
+      mount("jj-2", "jump-jet-is", "LL", null),
+      mount("jj-3", "jump-jet-is", "RL", null),
+    ],
+    ...patch,
+  };
+}
+const byLabel = (record: MechRecord, options = {}) => Object.fromEntries(unitCost(record, catalog, options).lines.map((l) => [l.label.replace(/ \(.*/, ""), l.cost]));
+
+describe("a 'Mech priced from the book's table", () => {
+  it("works out every line and the total as the page does", () => {
+    const cost = unitCost(handMech(EDITION), catalog);
+    expect(cost.unpriced).toEqual([]);
+    expect(cost.lines.map((l) => [l.label.replace(/ \(.*/, ""), Math.round(l.cost * 1000) / 1000])).toEqual([
+      ["Cockpit", 200_000],
+      ["Life support", 50_000],
+      ["Sensors", 100_000],
+      ["Musculature", 100_000],
+      ["Internal structure", 20_000],
+      ["Actuators", 58_000],
+      ["Engine", 666_666.667],
+      ["Gyro", 600_000],
+      ["Heat sinks", 4_000],
+      ["Armor", 50_000],
+      ["Jump jets", 90_000],
+      ["AC/10", 200_000],
+      ["Medium Laser", 40_000],
+      ["Medium Laser", 40_000],
+    ]);
+    expect(cost.structural).toBeCloseTo(1_938_666.667, 3);
+    expect(cost.equipment).toBe(280_000);
+    expect(cost.conversion).toBe(0);
+    expect(cost.multiplier).toBe(1.5);
+    expect(cost.total).toBe(3_328_000);
+  });
+  it("gives the same total under Total Warfare, whose formulas are equal, and cites TechManual there", () => {
+    const current = unitCost(handMech("total-warfare"), catalog);
+    expect(current.total).toBe(3_328_000);
+    expect(current.lines.every((l) => l.cite.book === "TechManual")).toBe(true);
+  });
+  it("cites the book's table (p. 149) for the structural lines and its price list (p. 151) for the weapons", () => {
+    const cost = unitCost(handMech(EDITION), catalog);
+    const pages = cost.lines.map((l) => [l.label.replace(/ \(.*/, ""), l.cite.book, l.cite.page]);
+    expect(pages).toEqual([
+      ...["Cockpit", "Life support", "Sensors", "Musculature", "Internal structure", "Actuators", "Engine", "Gyro", "Heat sinks", "Armor", "Jump jets"].map((label) => [label, BOOK, 149]),
+      ["AC/10", BOOK, 151],
+      ["Medium Laser", BOOK, 151],
+      ["Medium Laser", BOOK, 151],
+    ]);
+  });
+  it("prices an OmniMech with the conversion cost (a quarter of the rest) added before the final multiplier (p. 149)", () => {
+    const cost = unitCost(handMech(EDITION), catalog, { omni: true });
+    expect(cost.conversion).toBeCloseTo(554_666.667, 3);
+    expect(cost.multiplier).toBe(1.5);
+    expect(cost.total).toBe(4_160_000);
+    const conversion = cost.lines.find((l) => l.label === "OmniMech conversion");
+    expect(conversion?.cite).toEqual({ book: BOOK, page: 149 });
+    expect(unitCost(handMech("total-warfare"), catalog, { omni: true }).total).toBe(4_160_000);
+    expect(unitCost(handMech("total-warfare"), catalog, { omni: true }).conversion).toBe(0);
+    expect(byLabel(handMech(EDITION), { omni: true })["OmniMech conversion"]).toBeCloseTo(554_666.667, 3);
+  });
+});
+
+// ---------------------------------------------------------------------------------------------------------------------------------
+// The price list (p. 151)
+// ---------------------------------------------------------------------------------------------------------------------------------
+describe("the book's price list", () => {
+  it("prices the Light Active Probe at 150,000 under the edition and 50,000 under Total Warfare", () => {
+    const edition = priceOf(row("light-active-probe-clan"), EDITION);
+    expect([edition?.price, edition?.cite]).toEqual([150_000, { book: BOOK, page: 151 }]);
+    expect(priceOf(row("light-active-probe-clan", "total-warfare"))?.price).toBe(50_000);
+    const record = handMech(EDITION, { techBase: "clan", mounts: [named("Light Active Probe", mount("p", "light-active-probe-clan", "HD", null))] });
+    expect(byLabel(record)["Light Active Probe"]).toBe(150_000);
+    expect(byLabel({ ...record, editionId: "total-warfare" })["Light Active Probe"]).toBe(50_000);
+  });
+  it("prices the Long Tom artillery at 450,000 and its ammunition at 10,000 a ton (p. 151)", () => {
+    for (const side of ["is", "clan"]) {
+      expect(priceOf(row(`long-tom-artillery-${side}`), EDITION)?.price).toBe(450_000);
+      expect(ammoPriceOf(row(`ammo-long-tom-artillery-${side}`), EDITION)?.price).toEqual({ perTon: 10_000 });
+      expect(ammoBinCost(row(`ammo-long-tom-artillery-${side}`), EDITION)).toBe(10_000);
+    }
+    expect(priceOf(row("long-tom-artillery-is"))).toBeUndefined();
+  });
+  it("prices a half-ton bin at half the ton's price, not a whole ton's", () => {
+    expect(ammoBinCost(row("ammo-machine-gun-is"), EDITION)).toBe(1_000);
+    expect(ammoBinCost(row("ammo-machine-gun-half-is"), EDITION)).toBe(500);
+    expect(ammoBinCost(row("ammo-light-machine-gun-half-clan"), EDITION)).toBe(250);
+    expect(ammoBinCost(row("ammo-heavy-machine-gun-half-clan"), EDITION)).toBe(500);
+  });
+  it("prices a special munition as the book gives it: a price a ton, or a multiple of the standard round", () => {
+    expect(ammoPriceOf(row("ammo-inferno-is"), EDITION)?.price).toEqual({ perTon: 13_500 });
+    expect(ammoPriceOf(row("ammo-swarm-is"), EDITION)?.price).toEqual({ times: 2 });
+    expect(ammoPriceOf(row("ammo-thunder-vibrabomb-is"), EDITION)?.price).toEqual({ times: 2.5 });
+    expect(ammoPriceOf(row("ammo-arrow-iv-homing-is"), EDITION)?.price).toEqual({ perTon: 15_000 });
+    expect(ammoPriceOf(row("ammo-flare-lrm-is"), EDITION)?.price).toEqual({ times: 1 });
+    expect(ammoBinCost(row("ammo-swarm-is"), EDITION)).toBeUndefined();
+  });
+  it("gives no price under the edition to a row its book does not list, though a current book prints one", () => {
+    const ppc = row("light-ppc-is", "total-warfare");
+    expect(priceOf(ppc)?.price).toBeGreaterThan(0);
+    expect(priceOf(ppc, EDITION)).toBeUndefined();
+    const record = handMech(EDITION, { mounts: [mount("p", "light-ppc-is", "RA", null)] });
+    const cost = unitCost(record, catalog);
+    expect(cost.unpriced.map((u) => [u.id, u.why])).toEqual([["light-ppc-is", "Master Rules, Revised prints no price for it"]]);
+    expect(cost.lines.find((l) => l.label.startsWith("Light PPC"))).toBeUndefined();
+  });
+
+  // What p. 151 prints for each row the book lists, by id without its tech base ending, written down from the page image apart from the code. A number is
+  // C-bills each; perTon is for each ton of the item's weight. Heat sinks, jump jets and triple-strength myomer are priced by the structural table (p. 149)
+  // and MASC by its formula, not by this list.
+  const BY_FORMULA = ["jump-jet", "heat-sink", "double-heat-sink", "tsm", "masc"];
+  const BOOK_PRICE: Record<string, number | { perTon: number }> = {
+    "er-large-laser": 200_000, "er-medium-laser": 80_000, "er-small-laser": 11_250, "er-micro-laser": 10_000, flamer: 7_500,
+    "heavy-large-laser": 250_000, "heavy-medium-laser": 100_000, "heavy-small-laser": 20_000,
+    "large-laser": 100_000, "medium-laser": 40_000, "small-laser": 11_250, ppc: 200_000, "er-ppc": 300_000,
+    "large-pulse-laser": 175_000, "medium-pulse-laser": 60_000, "small-pulse-laser": 16_000, "micro-pulse-laser": 12_500,
+    "ac-2": 75_000, "ac-5": 125_000, "ac-10": 200_000, "ac-20": 300_000, "vehicle-flamer": 7_500,
+    "heavy-gauss-rifle": 500_000, "gauss-rifle": 300_000, "light-gauss-rifle": 275_000,
+    "lb-2-x-ac": 150_000, "lb-5-x-ac": 250_000, "lb-10-x-ac": 400_000, "lb-20-x-ac": 600_000,
+    "heavy-machine-gun": 7_500, "machine-gun": 5_000, "light-machine-gun": 5_000, "rotary-ac-2": 175_000, "rotary-ac-5": 275_000,
+    "ultra-ac-2": 120_000, "ultra-ac-5": 200_000, "ultra-ac-10": 320_000, "ultra-ac-20": 480_000,
+    "atm-3": 50_000, "atm-6": 125_000, "atm-9": 225_000, "atm-12": 350_000,
+    "lrm-5": 30_000, "lrm-10": 100_000, "lrm-15": 175_000, "lrm-20": 250_000, "mrm-10": 50_000, "mrm-20": 125_000, "mrm-30": 225_000, "mrm-40": 350_000,
+    "rocket-launcher-10": 15_000, "rocket-launcher-15": 30_000, "rocket-launcher-20": 45_000,
+    "srm-2": 10_000, "srm-4": 60_000, "srm-6": 80_000, "streak-srm-2": 15_000, "streak-srm-4": 90_000, "streak-srm-6": 120_000,
+    "arrow-iv": 450_000, "long-tom-artillery": 450_000, "sniper-artillery": 300_000, "thumper-artillery": 187_500,
+    "beagle-active-probe": 200_000, "active-probe": 200_000, "light-active-probe": 150_000, ams: 100_000, "a-pods": 1_500, "artemis-iv": 100_000, case: 50_000,
+    "c3-computer-master": 1_500_000, "c3-computer-slave": 250_000, "guardian-ecm-suite": 200_000, "ecm-suite": 200_000, hatchet: { perTon: 5_000 },
+    "improved-c3-computer": 750_000, "improved-narc-launcher": 250_000, "narc-missile-beacon": 100_000, sword: { perTon: 10_000 }, tag: 50_000, "light-tag": 40_000,
+    "targeting-computer": { perTon: 10_000 },
+  };
+  // Ammunition by the ton (a plain number is C-bills a ton; times is a multiple of the standard round of the weapon it is fired from). The book prints no ammunition
+  // price for the Clan ER or HE ATM rounds (the ATM line has the one ammunition price), so they are named in NO_PRICE below.
+  const BOOK_AMMO: Record<string, number | { times: number }> = {
+    "ammo-ams": 2_000, "ammo-ac-2": 1_000, "ammo-ac-5": 4_500, "ammo-ac-10": 6_000, "ammo-ac-20": 10_000, "ammo-vehicle-flamer": 1_000,
+    "ammo-heavy-gauss-rifle": 20_000, "ammo-gauss-rifle": 20_000, "ammo-light-gauss-rifle": 20_000,
+    "ammo-lb-2-x": 2_000, "ammo-lb-2-x-cluster": 3_300, "ammo-lb-5-x": 9_000, "ammo-lb-5-x-cluster": 15_000, "ammo-lb-10-x": 12_000, "ammo-lb-10-x-cluster": 20_000,
+    "ammo-lb-20-x": 20_000, "ammo-lb-20-x-cluster": 34_000, "ammo-machine-gun": 1_000, "ammo-heavy-machine-gun": 1_000, "ammo-light-machine-gun": 500,
+    "ammo-rotary-ac-2": 3_000, "ammo-rotary-ac-5": 12_000, "ammo-ultra-ac-2": 1_000, "ammo-ultra-ac-5": 9_000, "ammo-ultra-ac-10": 12_000, "ammo-ultra-ac-20": 20_000,
+    "ammo-armor-piercing": { times: 4 }, "ammo-flechette": { times: 1.5 }, "ammo-incendiary-ac": { times: 2 }, "ammo-precision": { times: 6 },
+    "ammo-atm-3": 75_000, "ammo-atm-6": 75_000, "ammo-atm-9": 75_000, "ammo-atm-12": 75_000,
+    "ammo-lrm-5": 30_000, "ammo-lrm-10": 30_000, "ammo-lrm-15": 30_000, "ammo-lrm-20": 30_000,
+    "ammo-mrm-10": 5_000, "ammo-mrm-20": 5_000, "ammo-mrm-30": 5_000, "ammo-mrm-40": 5_000,
+    "ammo-srm-2": 27_000, "ammo-srm-4": 27_000, "ammo-srm-6": 27_000, "ammo-streak-srm-2": 54_000, "ammo-streak-srm-4": 54_000, "ammo-streak-srm-6": 54_000,
+    "ammo-flare-lrm": { times: 1 }, "ammo-fragmentation": { times: 2 }, "ammo-incendiary-lrm": { times: 1.5 }, "ammo-inferno": 13_500, "ammo-semi-guided": { times: 3 },
+    "ammo-swarm": { times: 2 }, "ammo-swarm-i": { times: 3 }, "ammo-thunder": { times: 2 }, "ammo-thunder-augmented": { times: 4 }, "ammo-thunder-inferno": { times: 1 },
+    "ammo-thunder-vibrabomb": { times: 2.5 }, "ammo-thunder-active": { times: 3 },
+    "ammo-arrow-iv": 10_000, "ammo-arrow-iv-homing": 15_000, "ammo-thunder-fascam-artillery": { times: 1.5 }, "ammo-inferno-iv": { times: 1 }, "ammo-thunder-vibrabomb-iv": { times: 2 },
+    "ammo-long-tom-artillery": 10_000, "ammo-sniper-artillery": 6_000, "ammo-thumper-artillery": 4_500,
+    "ammo-artemis-capable": { times: 2 }, "ammo-narc-capable": { times: 2 }, "ammo-narc-missile-beacon": 6_000, "ammo-narc-explosive": 1_500,
+    "ammo-improved-narc-launcher": 7_500, "ammo-improved-narc-ecm": 15_000, "ammo-improved-narc-explosive": 1_500, "ammo-improved-narc-haywire": 20_000, "ammo-improved-narc-nemesis": 10_000,
+  };
+  /** Listed rows whose price the book does not print: the Clan ATM's ER and HE rounds (p. 151 has one ATM ammunition price, for the standard round). */
+  const NO_PRICE = ["ammo-er-atm-clan", "ammo-he-atm-clan"];
+  const listedRows = MASTER_RULES_REVISED_LIST.map(([id]) => id);
+  const stemOfAmmo = (id: string) => stemOf(id).replace(/-half$/, "");
+
+  it("prices every listed row as the page prints it, or names it as one the book prints no price for", () => {
+    const wrong: string[] = [];
+    for (const id of listedRows) {
+      const r = row(id);
+      if (r.kind === "ammunition") {
+        const found = ammoPriceOf(r, EDITION)?.price;
+        const printed = BOOK_AMMO[stemOfAmmo(id)];
+        if (NO_PRICE.includes(id)) {
+          if (found !== undefined) wrong.push(`${id} priced though the book prints none`);
+        } else if (printed === undefined) wrong.push(`${id} not in the test's page list`);
+        else if (JSON.stringify(found) !== JSON.stringify(typeof printed === "number" ? { perTon: printed } : printed)) wrong.push(`${id}: ${JSON.stringify(found)}`);
+      } else if (!BY_FORMULA.includes(stemOf(id))) {
+        const found = priceOf(r, EDITION)?.price;
+        const printed = BOOK_PRICE[stemOf(id)];
+        if (printed === undefined) wrong.push(`${id} not in the test's page list`);
+        else if (JSON.stringify(found) !== JSON.stringify(printed)) wrong.push(`${id}: ${JSON.stringify(found)}`);
+      }
+    }
+    expect(wrong).toEqual([]);
+  });
+  it("prices every row only this book prints (`onlyEditions`)", () => {
+    const only = catalog.all().filter((r) => r.onlyEditions?.includes(EDITION));
+    expect(only.length).toBeGreaterThan(0);
+    const missing = only.filter((r) => (r.kind === "ammunition" ? ammoPriceOf(r, EDITION) : priceOf(r, EDITION)) === undefined && !NO_PRICE.includes(r.id));
+    expect(missing.map((r) => r.id)).toEqual([]);
+  });
+  it("names the rows with no printed price as unpriced, and nothing else", () => {
+    const none = listedRows.filter((id) => {
+      const r = row(id);
+      return !BY_FORMULA.includes(stemOf(id)) && (r.kind === "ammunition" ? ammoPriceOf(r, EDITION) : priceOf(r, EDITION)) === undefined;
+    });
+    expect(none).toEqual(NO_PRICE);
+  });
+  it("does not change a current edition's prices", () => {
+    for (const id of ["ac-10-is", "medium-laser-is", "arrow-iv-is", "light-active-probe-clan", "hatchet-is"]) {
+      const r = row(id, "total-warfare");
+      expect(priceOf(r, "total-warfare")).toEqual(priceOf(r));
+      expect(priceOf(r, "classic")).toEqual(priceOf(r));
+    }
+  });
+});
