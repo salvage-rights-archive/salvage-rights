@@ -596,8 +596,9 @@ export const WEAPON_BV: BvGroup[] = [
       ["x-pulse-laser-small-is", 21], ["x-pulse-laser-medium-is", 71], ["x-pulse-laser-large-is", 178],
       ["hyper-velocity-ac-2-is", 53, 7, { gaussSlots: 1 }], ["hyper-velocity-ac-5-is", 109, 14, { gaussSlots: 1 }], ["hyper-velocity-ac-10-is", 158, 20, { gaussSlots: 1 }],
       // The fluid gun carries Water ammunition unless the design says otherwise, and water does not explode (TO:AUE, Fluid Gun and Flamer/Fluid Gun/Sprayer Ammunition), so its bins are inert.
-      ["fluid-gun-is", 6, 1, { inert: true }], ["heavy-flamer-is", 15, 2], ["improved-heavy-gauss-is", 385, 48, { gauss: true }], /* Ammunition BV 0, not Tactical Operations' 2 (p. 194): later source: TechManual, errata v8.0 p. 35. */ ["magshot-is", 15, 0, { gauss: true }],
-      ["silver-bullet-gauss-is", 198, 25, { gauss: true }],
+      ["fluid-gun-is", 6, 1, { inert: true }], ["heavy-flamer-is", 15, 2], ["improved-heavy-gauss-is", 385, 48, G], /* Ammunition BV 0, not Tactical Operations' 2 (p. 194): later source: TechManual, errata v8.0 p. 35. */ ["magshot-is", 15, 0, G],
+      // Gauss ammunition is not explosive: the Improved Heavy Gauss follows the Heavy Gauss (TO:AUE p. 126), a hit on a Magshot or Silver Bullet bin only empties it (pp. 126-127).
+      ["silver-bullet-gauss-is", 198, 25, G],
       ["mech-mortar-1-is", 10, 1], ["mech-mortar-2-is", 14, 2], ["mech-mortar-4-is", 26, 3], ["mech-mortar-8-is", 50, 6],
       ["light-rifle-is", 21, 3], ["medium-rifle-is", 51, 6], ["heavy-rifle-is", 91, 11],
       ["vehicular-grenade-launcher-is", 15], ["taser-is", 40, 5, { gauss: true }],
