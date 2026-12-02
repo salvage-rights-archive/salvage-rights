@@ -1456,3 +1456,37 @@ January 21–22, 2848. A chapter with no enemy in it: one tarmac walk, one court
 4. What Arc says at the court martial, which ch. 63 opens.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note on *Spare*, and the cast list's jokes are apparatus and commentary.
+
+## 39. Chapter 63 (The Court Martial), checked
+
+January 22, 2848, Montalban Hall. The first courtroom in the sweep, and the chapter that puts the ch. 39 patrol on trial a second time — this time with the squad leader in the dock's shadow.
+
+**What it establishes.**
+
+- **Court-martial procedure** (`12-` §6). The accused elects a **panel**; eight officers sit in two rows behind a divider, with a judge advocate presiding and one each for prosecution and defence; witnesses are briefed beforehand, seated where directed, sworn under the pains and penalties of perjury, and examined by prosecution then defence. The briefing's most useful line for the docs is the one that tells witnesses they are not on trial and need not salute, speak to or even look at the panel.
+- **Who sits** (`12-` §6). The commandant and the superintendent are on the panel, and among the other six there is one representative each of the **Alu'kan** and **Torean** species — the first sign the Imperium's justice is multi-species in composition as well as in jurisdiction.
+- **Why AIs do not testify** (`19-` §7). Not a privilege and not a disability: the court simply will not put an intelligence under about three years old on the stand, because it takes that long to have "a real context for human behaviors and social norms" — "we think of them as children, though legally of course they aren't". It is the clearest statement in the serial of where AIs sit in law, and it comes from a prosecutor being helpful rather than a judge being stern.
+- **The defence's theory** (`22-cast.md`). Lack of mental responsibility, built on **Özacar**'s death the previous spring and Khan's withdrawal afterwards, and then turned into an attack on Iyer's judgement: two people warned him, one of them a first-year who had never met Khan.
+- **The cost to Iyer** (`22-cast.md`). Arc's answer under oath — that a commander cannot accept a subordinate refusing an order, that Iyer showed "weakness, instead of discipline" — is the chapter's real verdict, and it is delivered by the boy Iyer went out of his way to help.
+
+**Matched already, and left alone.** The ch. 39 patrol and Khan's flight (chs. 39–40); Özacar's death (`22-cast.md`); courts martial as the serious-incident route (`12-` §6); Marlowe and Townshend (`22-cast.md`); the pulsar as imperial emblem (`11-` §5).
+
+**Judgement calls.**
+
+**Judgement calls.**
+
+1. **Özacar is named two chapters earlier than the file claimed.** The `22-cast.md` row said he was named in ch. 67's testimony; ch. 63 names him on the stand in Fortin's examination. The row is corrected, with both citations kept.
+2. **The profanity is quoted once, in two versions.** Fortin gives "Fuck this. I'm not getting killed for a bunch of drug running scum bags"; Arc remembers "The fuck I will" and the same gist. Two witnesses, two recollections, no contradiction to resolve — the log records both rather than harmonising them.
+3. **The panel's composition is practice, not statute.** Eight officers with two species represented is what this court martial looks like; the docs do not turn it into a rule about how every panel must be constituted.
+4. **The AI-child rationale stays a quote.** It is the court's explanation, offered by one lieutenant, and `19-` §7 keeps it in his words rather than paraphrasing it into a legal doctrine the serial never states.
+5. **Nothing is statted from the proceedings.** No reputation, discipline or morale mechanic is invented: Khan's fate and Iyer's damaged record are narrative facts until a chapter gives them numbers.
+6. **Arc's testimony is recorded as an event, not a character shift.** He damages a friend under oath and knows it; the docs note the fact and leave the relationship to later chapters.
+
+**Open.**
+
+1. The panel's finding, and whether it is insubordination, cowardice in the face of the enemy, or both.
+2. What becomes of Vijay's career.
+3. Whether Iyer forgives the testimony.
+4. Whether the grief defence moves the panel at all.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note on West Point and the UCMJ, and the cast list's jokes are apparatus and commentary.

@@ -170,7 +170,7 @@ a licence fee, but people with their names deleted.
 - **Distrusted.** "There appears to be substantial and irrational prejudice against both cybernetic implants and
   artificial intelligence in the Imperium" (ch. 22); the war behind that prejudice was "only about sixty years" ago
   (ch. 22). Ana Va'ai is warned she "might get a bit of discrimination" (ch. 135).
-- **A legal grey zone.** Not persons, not property in any way the story tests; not witnesses; not permitted to hold
+- **A legal grey zone.** Not persons, not property in any way the story tests; not witnesses — ch. 63 gives the court's reasoning, in Lieutenant Courtenay's words: "Your AIs are all very young—none of them even three years old. We prefer not to put artificial intelligences on the stand… until they've had a bit more time to adjust to human interaction. It generally takes a few years for them to have a real context for human behaviors and social norms. Essentially, we think of them as children, though legally of course they aren't", and they are not called "unless there's no other choice". Iceni's reaction is that her recollection "would be far more precise and accurate than yours"; not permitted to hold
   weapons authority. The story never gives them rights language.
 - **Rarer elsewhere.** "Neural lace and integrated AIs are far more common in the Singularity, of course, so most of
   the data comes from their systems" (ch. 65) — the Singularity is the setting's AI-heavy polity, which is why its
