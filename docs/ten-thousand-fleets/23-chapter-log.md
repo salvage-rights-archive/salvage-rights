@@ -2757,3 +2757,82 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** Who killed Ogden the First — the chapter's own last line files the death among Rydin's murders, while everything before it points at the son, and nothing settles it. Whether the thirty-a-year figure is reached. What RHI gets beyond the lease for arming a war. Whether the Imperium ever learns an army is being built — which later chapters answer.
 
 **Not added.** The Patreon and Discord blocks, *The Menace Above* promotion, the author's note on Ogden consolidating power, and the dramatis personae's jokes ("Very dead", "Turncoat", "Loves it when a plan comes together") are apparatus and commentary.
+
+## Chapter 60 — Fencing
+
+**Stated.** January 21, 2848 (the Monday evening of the following week), Academy Hill. Arc's POV.
+
+**The departure.** The last of the **forty-five** cadets of the class of '48 left Pinnacle Station for the ISS *Honorius*, with "just over a hundred and twenty" fourth-year technical cadets, **six professors**, **nine FS-3 Kestrels**, a model of each of the three imperial line 'Mechs and one **AS-3 Leviathan**. The *Honorius* is "a decommissioned cruiser which had been given to the academy for precisely this purpose": Pinnacle to **Chel** — the moon Arc has named as the ground for his duel — then out to the gate at **L2**, an extended patrol to the system's **fifth planet** and back, simulating 'Mech drops on Chel and the fifth planet and **zero-g deployments to defend or assault a gate**. Home by **22 May**, in time for graduation and orders. The third-year zero-g pilots split: a group dropped on Chel and a group at the top of the orbital elevator on **Pinnacle** — "a dozen or so" cadets and tech crews, **Fletcher Radecki** among them, patrolling moon and station for the rest of the semester, the same patrols that met Arc's transport on the way down. Nobody expects combat: a pirate would have to be suicidal inside a system holding "nearly two hundred imperial mechs and a still very functional cruiser", and the duke's guard besides. About **two hundred** students leave, and the campus feels hollow.
+
+**The knock-on.** The senior cadets had carried the jungle patrols that keep the spiked terrors off the city; that now falls to the class of '49, whose leaders fill their squads with second years like Christina Fortin. "It was time for the mole rats as a group, not an isolated individual, to get themselves into actual cockpits." Libby runs a qualification run every day but the weekend, and by the time the fourth years leave **six first years** are qualified on a Tyro: Arc, **Cal Madine**, **John Rixey** and the rest of the military-brat crew — all with simulator time from before the academy, which Rixey confirms over breakfast — and **Milla Cieszyński**, "only a decent pilot but still the top shot in the class with any kind of ranged weapon", a **CO-4** laser rifle included. All six get patrol schedules; new qualifiers are added the moment they pass; Arc is pushed to the **bottom** of the rotation so the new pilots get trigger time, and finds himself scheduled with Christina again.
+
+**DeVault's class.** The professor let the cadets exhaust their own analysis of the Na'xir run before showing them fleet command's recommendations from the same data — "that, Cadet, would not have been an authentic education exploration of our course material" — and his defence of the method is that they will spend their careers evaluating other people's staff work. Then the reveal: **standardised loadouts for each chassis, the "E" variants** — lasers, flamethrowers and plasma accelerators, **bunker busters** for Culverins to collapse the tunnels, and **ground-penetrating radar** now that the swarm's subterranean habits are known. The three machines on the holo: a Culverin, an Outrider and a Janissary carrying **two plasma blade handles** at the thighs instead of the CrCoNi war club, and a snub-nosed 'Mech-scale gun: the **Thermic Labs** arm-mount flamethrower rebuilt as a **handheld**, because Outriders and Tyros have no hardpoint in the right place. Both handhelds and E variants are available in every scenario from now on.
+
+**Fortin and Pika.** Christina admits she **requested** Arc — "you showed me that you're someone I can trust to watch my back" — and asks him for a name: she is supposed to take a second mole-rat and does not know the year well enough. Arc wants to say Cassie, who is months from a test. Iceni: **Pika** first, then Rain; Vee's grades and her habit of wrecking simulated 'Mechs on "advanced tactical maneuvers" put her nearly as low as Cassie. Arc names Pika, and when Fortin asks whether that is friendship or judgement, answers that he would "never in a million years leave someone behind", thinking of Sareth Khan. She adds him to her proposed squad roster.
+
+**Fencing.** Tuesday and Thursday evenings, two hours, in the athletic center; the club is run by **Commandant Marlowe**, in gym clothes and a padded jacket with her hair in a braid. Vijay Iyer's hint — "Have you seen her mech?" — is the chapter's tease. Marlowe's doctrine: this is not sport fencing, it is a discipline only a few decades old, because 'Mech-scale plasma blades are new; the first-generation imperial 'Mechs carried "hunks of sharpened alloy". So: cut, block or set aside, drilled until it is second nature. A third of the room drills with **weighted wooden clubs**, Iyer among them; picked third-years prowl the floor correcting first-years. Arc is paired with Iyer, who tells him to stop swinging at the blade and "slice me in half". Cassie is one of the best in the room, enough that Marlowe relieves her partner, and afterwards she cannot stop talking about how the commandant moves "the smallest amount needed to simply not be there".
+
+**The hangar.** Radecki is in orbit, so the secret can move: Cassie walks Arc south through the fence gate and the hangar bays, the AIs' lace clearances opening the way, to a hangar he has never entered — **417** — and asks whether he is ready to see the machine he will pilot on Chel.
+
+
+**Matched already.** The *Honorius* and her spring run (`12-` §5, chs. 43, 44); hangar 417 and Cassie's Janissary in its packing plastic, from Jastrow's inventory (chs. 14, 21); the class of '48 and its numbering (`12-` §6); the spiked terrors and the jungle patrol schedule (`13-`, `12-` §6); Libby's queue and the forty-odd qualification runs (`12-` §6, ch. 58); the CO-4 laser rifle (`02-`, `07-`); Thermic Labs' flamethrower (`07-`, `09-`, chs. 55, 60); Milla Cieszyński as top shot (`22-cast.md`); Sloane as an Emonstone (`22-cast.md`); Pika's loyalty (chs. 39–40); Marlowe's record (`22-cast.md`).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The "E" variants** | Fleet's standardised anti-Na'xir loadout per chassis | `07-` |
+| **Bunker busters and ground radar** | Collapsing tunnels and watching them being dug | `07-` |
+| **The handheld flamethrower** | Thermic Labs' standalone snub-nose, for chassis with no right hardpoint | `07-` |
+| **The Honorius's run** | Cruiser, class of '48, Chel, L2 gate, fifth planet, 22 May | `12-` §5 |
+| **Class numbering** | Cohorts named for graduation year: '48 and '49 | `12-` §6 |
+| **The patrol burden** | Jungle patrols pass to the class of '49 | `12-` §6 |
+| **Qualification pace** | Daily runs; six first-years qualified; Arc last in the rotation | `12-` §6 |
+| **Fencing club** | Marlowe, the doctrine, the wooden clubs, Tuesday and Thursday | `12-` §6 |
+| **Marlowe the instructor** | Out of uniform, and the tease about her machine | `22-cast.md` |
+| **Iyer's clubs** | The weighted-club third of the room | `22-cast.md` |
+| **Fortin recruiting** | She requested Arc; Pika named to her roster | `22-cast.md` |
+| **Sloane's house** | Emonstone cadet branch, and the inefficiency grievance | `22-cast.md` |
+
+**Open.** What the machine in hangar 417 is, which ch. 61 opens. Which chassis the commandant flies, which ch. 80 answers — nobody on the page has seen it. Whether Pika passes his test in time for Fortin's roster. And whether the E variants' quirks survive contact: the class has now been handed a fleet-designed answer and has not yet flown it.
+
+**Not added.** The Patreon and Discord blocks, the *Hornier Single-Celled Organism* promotion, the author's note on the Lady Ren art and Marlowe's mech appearing in ch. 80, and the cast list's jokes ("Mid-season upgrade", "Constitutionally incapable of making things easy") are apparatus and commentary.
+
+## Chapter 61 — Lady Ren
+
+**Stated.** January 21, 2848, evening, hangar 417. Arc's POV.
+
+**The reveal.** Cassie messages **Chief Jastrow** and Natalie, and **Jessica** keeps everyone else out — Arc has stopped being surprised when the imperial guard steps out of the shadows of the next building. The hangar is dark but for amber, red and green warning lights, until Lyra brings up the lights on a machine Arc has only seen as a file. It was **Orion's suggestion**, and part of the agreement with her parents once the empress realised she could not be stopped: if Cassie was coming to the academy anyway, she should have a 'Mech that would keep her safe, "instead of whatever 'old piece of junk' the academy would give me" — which Arc, defending unit seventeen, objects to.
+
+**The machine.** A **custom Janissary, built from the ground up**. Twenty-two metres, about fifty-five tonnes, "perhaps a bit more with the missiles attached, and a bit less once it had dropped the fire-and-forget pods": hulking shoulders, thin waist, wide feet. The RSiNC ceramic is bright, spotless **white**, with **metallic gold** on the two slanted plates guarding the sides of the torso, a few key pieces on the lower legs and the plate between the legs; at the head the sensor slit glows stylised **blue**, "giving the appearance of a helmet or vestigial face". Where a Janissary carries four light lasers, two at each shoulder, this one carries **two additional missile pods**, one on each hardpoint; there are extra **thrust-vectoring nozzles** on the lower legs and the rear torso; there is **no anti-missile turret**, but an assembly on the right arm where a Janissary mounts its flamethrower, which Arc knows is meant to compensate. A **plasma blade** handle is mag-locked to either thigh, and a standard laser rifle sits on a nearby rack. Named **Lady Ren**.
+
+**The cockpit.** The white chest plates are already irised open, revealing a **full emergency escape pod**, built for zero-g and wrapped in radiation shielding; with no need for an ejection seat the pilot's chair is fixed, upholstered in white and gold, built to cradle its pilot. It is not designed for two. Cassie has Arc sit, then sits on his lap and swings out the flat screen to enrol him — "Add user: Arcturus Sandhurst. Access level: pilot" — thumbprint, then a right-eye scan from an inset laser that feels "like it had been stabbed directly into his brain".
+
+**The name.** Sun Shangxiang, the daughter of a Chinese warlord in the second century, who kept a bodyguard of a hundred women armed with swords even after she was married off to another warlord, and whose husband feared what she would do as much as any rival; the sources give her several names — Lady Sun, Sun Ren — and she appears in an ancient opera. Cassie's answer on the constitution is precise: her father "only has the right to tell me 'no,' not to pick a husband out. And he wouldn't do that anyway. Mother might."
+
+**The loan.** Arc tries to refuse the machine, offering to take unit seventeen instead so that nothing happens to a 'Mech Cassie has never flown. "Which do you think is more important to me—you, or a mech?" she answers. "And if she gets totaled, they'll make me another. But if you get killed, they can't bring you back." The kiss that follows is interrupted by Natalie arriving at volume — "What've you got hidden away in this place, princesa?" — and then by the rest of the crew: **Dan Moore**, **Billy Tremblay**, Jessica and **Chief Jastrow**.
+
+**The chief.** Jastrow's ruling is the one that matters: it is the princess's personal 'Mech and not the academy's, so "If she wants to let you bang it up, she can do that. But this is no Tyro, Sandhurst. This is a lot of mech, right here." He will not let the cadets near it unsupervised — "like giving a toddler a brush and letting him at the Mona Lisa" — and takes the lead himself. Natalie threatens never to forgive him otherwise; Cassie has to bury her face in Arc's arm.
+
+**First power.** Tremblay and Moore take the forklift to **warehouse A-01** for **ten solid-state batteries** — "Six for today, and four to keep here in the hangar" — and they go in through open ports at the rear of the torso, on the wall and ceiling gantries, after which the cockpit lights come up. The thruster tanks have never been filled, so the lines need flushing before those fire. Arc straps into the five-point harness with Cassie back in his lap — "If you think I'm letting you take my mech out for the first time without even being in the cockpit, you're crazy" — and Iceni connects. The chapter ends with Lady Ren walking out of 417 onto the tarmac, Chel high above the dark horizon.
+
+
+**Matched already.** Hangar 417 and the Janissary in its packing plastic, from Jastrow's inventory (chs. 14, 21); Orion's hand in the arrangement and the empress's conditions (`22-cast.md`, `11-`); the Right of Espousal and what the emperor may and may not dictate (`11-` §4); solid-state batteries and the six a Janissary carries (`12-` §6); Jessica as Cassie's shadow (ch. 28 onward); the E variants issued the day before (ch. 60).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Lady Ren's build and livery** | Custom Janissary, 22 m, ~55 t, white with gold plates and a blue eye-slit | `12-` §6 |
+| **Its armament as seen** | Missile pods on the shoulder hardpoints, extra nozzles, right-arm assembly, two blades, rifle on a rack | `12-` §6 |
+| **The cockpit** | Chest plates iris open on a full zero-g escape pod with radiation shielding; fixed chair | `12-` §6 |
+| **Pilot enrolment** | "Access level: pilot" by thumbprint and right-eye scan | `12-` §6 |
+| **The battery procedure** | Ten fetched from warehouse A-01; six today, four kept | `12-` §6 |
+| **The name** | Sun Shangxiang, Lady Sun, Sun Ren — and the hundred sword-armed women | `12-` §6 |
+| **Jastrow's ruling** | The princess's machine, not the academy's, and he takes the lead | `22-cast.md` |
+| **Natalie's claim** | "Ditch the boyfriend and take me instead!" | `22-cast.md` |
+| **The forklift run** | Tremblay and Moore to warehouse A-01 | `22-cast.md` |
+
+**Open.** Whether Lady Ren really has no light lasers: ch. 61 says the four shoulder mounts carry missile pods, while Jastrow's ch. 21 inventory and the `f3-janissary-sabran` record both list four L-27s. What the right-arm assembly is — probably the sealed plasma shield generator Jastrow described, but ch. 61 does not name it. How the machine handles, which the next chapter's test flight answers. And whether Cassie ever gets to pilot it herself.
+
+**Not added.** The Patreon and Discord blocks, the reincarnation-fiction promotion, the author's note on putting two people in a cockpit, and the cast list's jokes ("Mech-sexual", "Don't scratch the paint", "Ninja, vanish!") are apparatus and commentary.
