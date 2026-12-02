@@ -120,6 +120,31 @@ describe("the items only the book prints", () => {
   });
 });
 
+describe("the single-shot launchers (p. 140)", () => {
+  // SRM, MRM, LRM and Narc missile beacon launchers, either base where the catalog has the launcher. Not the improved one-shot, which this book does not print, and not the Streak SRM
+  // or the iNarc launcher, which the page does not name. The page speaks of the launchers without a base, and its own Clan LRM and SRM are those launchers, so the Clan rows are listed too.
+  const SIZES = { lrm: [5, 10, 15, 20], mrm: [10, 20, 30, 40], srm: [2, 4, 6] } as const;
+  const IDS = [
+    ...Object.entries(SIZES).flatMap(([family, sizes]) => sizes.map((n) => `${family}-${String(n)}-os-is`)),
+    ...(["lrm", "srm"] as const).flatMap((family) => SIZES[family].map((n) => `${family}-${String(n)}-os-clan`)),
+    "narc-missile-beacon-os-is", "narc-missile-beacon-os-clan",
+  ];
+  it("lists each one-shot row of those launchers with page 140", () => {
+    expect(IDS.map((id) => [id, pageOf(id)])).toEqual(IDS.map((id) => [id, 140]));
+    expect(MASTER_RULES_REVISED_LIST.filter(([id]) => /-(os|ios)-(is|clan)$/.test(id)).map(([id]) => id).sort()).toEqual([...IDS].sort());
+  });
+  it("offers each to a record of its base under the edition, and leaves out the improved, Streak and iNarc one-shots", () => {
+    for (const id of IDS) {
+      const row = catalog.byId(id)!;
+      expect([id, equipmentAvailable(row, under(EDITION, row.techBase), catalog)]).toEqual([id, true]);
+    }
+    for (const id of ["lrm-10-ios-is", "srm-4-ios-clan", "streak-srm-2-os-is", "streak-srm-4-os-clan", "improved-narc-launcher-os-is"]) {
+      const row = catalog.byId(id);
+      expect([id, row !== undefined && equipmentAvailable(row, under(EDITION, row.techBase), catalog)]).toEqual([id, false]);
+    }
+  });
+});
+
 describe("the Clan munitions feed the launchers their Inner Sphere rows do", () => {
   it("states `feeds` on each", () => {
     for (const stem of ["narc-capable", "fragmentation", "inferno", "swarm", "thunder"]) {
