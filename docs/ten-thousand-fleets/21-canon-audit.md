@@ -1591,3 +1591,36 @@ January 30, 2848, all of it off the record. The chapter's title is exact: an int
 4. Whether Libby's "awfully close to insubordination" becomes anything on the record.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note, and the cast list's jokes.
+
+## 43. Chapter 67 (Osprey), checked
+
+January 30 and February 7, 2848. The court martial closes, a patrol opens, and the book's two hardest-working supporting characters — Abioye and Natalie — get their first proper use.
+
+**What it establishes.**
+
+- **Khan's sentence** (`12-` §6, `22-cast.md`). Expelled and separated from imperial military service "for psychological reasons"; no confinement and no less-than-honourable discharge, but a lifetime ban and a fine "equal to the imperium's investment in his neural lace". The panel also enters its opinion in the personnel files of **Libby and Iyer**: Khan should never have been in that cockpit. It is the first judicial outcome in the sweep with a shape the docs can cite — a finding, a sentence, and a precedent that blame spreads to the supervisor.
+- **The Osprey patrol** (`12-` §3). Four machines with numbers: Christina One, Semirye Two in the Culverin, Arc Three, Pika Four, marching Outrider–Tyros–Culverin at eighteen kilometres an hour. The docs had the academy's patrol practice but not a named squad with an order of march.
+- **Abioye's standing** (`22-cast.md`). The beard is the joke and the point: a duke's son with every genetic modification already bought can treat the merit system as "a twenty millimeter shell does to an ant", and has a place waiting in his father's guard at Volans. He came back to finish what he started, and for Ireti.
+- **Abioye's reading of the Karabela** (`22-cast.md`, `07-`). Not tactically new, but canonically the best analysis in the book: armour instead of thrusters, missiles instead of accuracy, "the choices of a man who is, fundamentally, afraid".
+- **The qualifier's shape** (`12-` §6). A three-hour timer, and a pass two minutes inside it, is a concrete measure of what "qualified" costs.
+- **The right arm** (`07-`, `02-`). Rebuilt from scratch by Natalie's crew, tested for motion and function, with the blades magnetically locked to the shoulders — the repair is now on the record as a rebuild, not a patch.
+
+**Matched already, and left alone.** Fortin's Outrider and her command (`22-cast.md`, `12-` §3); Pika (`22-cast.md`); the patrol burden and southern terrain (`12-` §6, `04-`); the court martial's panel procedure (`12-` §6); the lace as a capital investment and the ch. 67 fine (`19-` §3); Volans and the Taiwos (`11-` §2); *Lady Ren*'s blades (`07-`).
+
+**Judgement calls.**
+
+1. **The fine is recorded as a fine, not as a debt schedule.** "Equal to the imperium's investment in his neural lace" is the only figure canon gives, and the docs keep it in those terms — `19-` §3 already refused to invent a credit price, and that refusal stands.
+2. **Libby gets a clause, not a chapter.** The panel's opinion in her file is a fact about the case; the docs do not turn it into a finding against her competence.
+3. **Semirye is introduced with what the chapter shows** — third class, Culverin, Christina's roommate, the bob — and her later concussion (ch. 70) is left to that chapter.
+4. **The dormitory night is logged, not narrated.** Two people arrange two hours; the docs record the arrangement, the morning, and Jessica's line, and nothing else.
+5. **"Quantity is a quality of its own" is quoted as Abioye quoting Stalin.** Arc's objection to the attribution is kept, because it is characterisation, not a correction.
+6. **Eighteen kilometres an hour is recorded as the Culverin's limit**, not a general patrol speed.
+
+**Open.**
+
+1. What Osprey finds on the south coast.
+2. Whether a separated cadet's fine can be collected at all.
+3. What the file entry does to Vijay's career.
+4. Whether Abioye's guard posting at Volans takes him out of the war.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note, and the cast list's jokes.

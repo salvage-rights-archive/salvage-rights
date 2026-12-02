@@ -3014,3 +3014,40 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** What the Karabela actually carries, since the prose and the workbook disagree on its missile load. What Natalie and Arc fit to *Lady Ren*'s free hand. Whether Jastrow worked out that C'rise was reading him — he looked at her twice. And whether Libby's warning becomes a charge.
 
 **Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note (which confirms the Karabela is already in the 'Mech files), and the cast list's jokes are apparatus and commentary.
+
+## Chapter 67 — Osprey
+
+**Stated.** January 30 and February 7, 2848, Academy Hill and the road south. Arc's POV.
+
+**The beard.** Arc meets **Abioye Taiwo** in the simulator hall with an updated file from Natalie, Iceni and Lyra: *Lady Ren*'s real capabilities plus their best guess at the Karabela. He asks how Abioye gets away with a beard against a clean-shaven regulation. Because Abioye is a duke's son who "secured every genetic modification I could desire" before enrolling, the merit system "has approximately as much value to me as a twenty millimeter shell does to an ant"; Marlowe calls him in and shouts every so often, he shaves to keep her happy, and starts growing it back. He will not be joining fleet at all — there is a place waiting in his father's guard at Volans — and he came back only "to make up my wasted year", among other reasons Arc guesses at and Abioye declines to discuss.
+
+**Three runs in.** Abioye's verdict on the Karabela is that it is "the choices of a man who is, fundamentally, afraid": a pilot with the most manoeuvrable machine in the imperial arsenal who spends his upgrade on armour, "the armor!", rather than the fourth generation's thrusters, and who answers a weakness at missiles by filling the air with them until accuracy stops mattering. "Quantity is a quality of its own," Abioye says — Stalin, Arc notes, not a leader he would quote. Arc admits the near-miss over the Kestrel and asks whether he can win; Abioye's answer is that no one ever has perfect knowledge of the enemy, and that all you can do is plan on what you know and adapt.
+
+**Khan's sentence.** Three days before the patrol, **Lieutenant Courtenay** calls Arc, Vijay and Christina to Montalban Hall. The panel returned its judgement that morning: **Sareth Khan** expelled, separated from imperial military service "for psychological reasons", no confinement and no less-than-honourable discharge, never to serve again, and **fined the Imperium's investment in his neural lace**. The panel also entered its opinion in the personnel files of **Libby and Iyer** — that Khan should never have been permitted into that cockpit and should have been referred for psychiatric counselling. Vijay stiffens, slumps, and says only "I was in command; it's my responsibility". Iceni's private note is that Khan will find work regardless, with a duke or a mercenary company.
+
+**Pika's trial.** He passes, careful and methodical, two minutes inside a three-hour timer. With that, and a crew assigned to his machine, nothing stands between Arc and the patrol but classes and the meeting they have just had.
+
+**The night.** Cassie arranges the dorm room to herself — Rain has taken the others to a holo-projection of an old twenty-eighth-century drama about the first colony on Proxima Centauri — and Arc does not make it back to his own bunk. He wakes to a pillow in the face from Vee, and the walk of shame down the third floor past Sloane, past **Milla Cieszyński** ("Looks to me like he's taking a walk of shame"), and past **Jessica**, who holds the elevator door and says only: "Go take a shower. You certainly won't get one in the jungle."
+
+**The patrol forms.** On the tarmac: two Tyros, Christina's Outrider, and — not the Janissary Arc expected — a Culverin, its fourth pilot a young woman with a white bob tinted faintly lilac. **Semirye de Ligne**, third class and one of Christina's roommates, asks whether Arc has screened a Culverin before and takes his promise to block anything headed her way. Vijay comes to see them off. Christina's instructions are to follow her lead, to talk Pika through the first night's camp, and to keep to eighteen kilometres an hour, "about all a Culverin can handle". Natalie, at the rope ladder, reports the rebuilt right arm good and the plasma blades magnetically locked one to each shoulder.
+
+**The designation.** "Our designation for this patrol is **Osprey**." Christina is Osprey One, Semirye Two, Arc Three, Pika Four. The gates open, the Outrider lopes ahead, and Arc follows.
+
+
+**Matched already.** Christina Fortin in command, with her Outrider (`22-cast.md`, `12-` §3); Pika as an Alu'kan Tyro pilot (`22-cast.md`); the patrol burden and the south-peninsula terrain (`12-` §6, `04-`); the court martial's procedure and the presiding panel (`12-` §6, ch. 63); the neural lace as the Imperium's capital investment in a pilot, and the ch. 67 fine as its only price anchor (`19-` §3); Abioye as third son of Duke Sijuade of Volans and Ireti's rival (`22-cast.md`, `11-` §2); Marlowe's commandancy (`22-cast.md`); the plasma blades and the rebuilt right arm (`07-`, `02-`); *Lady Ren*'s refit (`10-`).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The Osprey designation** | Osprey One to Four, and the column's eighteen-kilometre pace | `12-` §3 |
+| **Khan's sentence** | Expulsion for psychological reasons, a lifetime ban, and a fine equal to his lace | `12-` §6, `22-cast.md` |
+| **The panel's opinion in files** | Entered against Libby and Iyer, not just Khan | `12-` §6, `22-cast.md` |
+| **The qualifier's timer** | Three hours, with Pika two minutes inside it | `12-` §6 |
+| **Abioye's beard** | A merit system he can afford to ignore, and a guard posting waiting at Volans | `22-cast.md` |
+| **Semirye de Ligne** | Third class, Culverin, Christina's roommate, and the bob | `22-cast.md` |
+| **Milla's line** | "Looks to me like he's taking a walk of shame" | `22-cast.md` |
+
+**Open.** What the patrol finds on the south coast. Whether Khan's fine is enforceable, and by whom, now that he is out. Whether Vijay's file entry follows him into fleet. And whether the beard outlasts the commandant's patience.
+
+**Not added.** The Patreon and Discord blocks, the featured-fiction promotion, the author's note ("Pesky patrols, getting in the way of duel prep!"), and the cast list's jokes are apparatus and commentary. The dormitory scene is recorded in the log as what it is — two people with two hours — and nothing is added to it.
