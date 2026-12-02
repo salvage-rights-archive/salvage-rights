@@ -1,5 +1,6 @@
 // The checks of a 'Mech built under Master Rules, Revised: what its book lists, no rules levels, no Star League lending.
 import { beforeAll, describe, expect, it } from "vitest";
+import { MASTER_RULES_REVISED_LIST } from "../data/equipment/master-rules";
 import { MASTER_RULES_REVISED_RULES } from "../data/master-rules";
 import { editionName } from "../data/editions";
 import { equipmentAvailable, partChoices } from "./availability";
@@ -20,6 +21,8 @@ beforeAll(async () => {
 const under = (editionId: string, patch: Partial<MechRecord> = {}): MechRecord =>
   bipedRecord({ editionId, techBase: "inner-sphere", year: null, rulesLevel: "standard", ...patch });
 const findings = (record: MechRecord) => runChecks(record, catalog);
+/** The single-shot launchers the book lists (p. 140): the catalog's one-shot rows, by the "-os-" before the tech base ending. */
+const ONE_SHOT_LISTED = MASTER_RULES_REVISED_LIST.filter(([id]) => /-os-(is|clan)$/.test(id));
 const offered = (id: string, record: MechRecord) => equipmentAvailable(catalog.byId(id)!, record, catalog);
 const notListed = (record: MechRecord) => findings(record).filter((f) => f.message.includes("Master Rules, Revised"));
 
@@ -251,6 +254,15 @@ describe("the construction rules that differ", () => {
       expect(need(at(EDITION, [mount("o", "lrm-10-os-is", "RT", null)]))).toEqual([]);
       expect(need(at(EDITION, [mount("t", "thumper-artillery-is", "RT", null)]))).toHaveLength(1);
       expect(need(at(EDITION, [mount("t", "thumper-artillery-is", "RT", null), mount("b", "ammo-thumper-artillery-is", "LT", null)]))).toEqual([]);
+    });
+    it("asks no bin for any single-shot launcher the book lists (p. 140), and offers each", () => {
+      expect(ONE_SHOT_LISTED.length).toBeGreaterThan(0);
+      for (const [id] of ONE_SHOT_LISTED) {
+        const row = catalog.byId(id)!;
+        const record = at(EDITION, [mount("o", id, "RT", null)], { techBase: row.techBase });
+        expect([id, equipmentAvailable(row, record, catalog), need(record)]).toEqual([id, true, []]);
+        expect([id, findings(record).filter((f) => f.check === "availability")]).toEqual([id, []]);
+      }
     });
     it("counts the pod bins of an OmniMech configuration", () => {
       const omni = { chassisId: "x", configurationId: "y", code: "A", baseHeatSinks: 10, baseMountIds: ["g"] };

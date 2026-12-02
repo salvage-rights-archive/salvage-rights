@@ -2,7 +2,7 @@
 // Equipment Tables print (printed pp. 121-123, read against the page images), the standard ammunition of each weapon that table gives an
 // Ammo Per Ton figure, and the jump jet of the construction text (p. 118). A row not listed here is not offered under the edition. The
 // figures are the rows' own; the few the book prints differently are the rows' `editions` overlays. The list ends with the book's special
-// munitions (pp. 76-77, 131, 133, 141-146) and the five items no current book prints (the Long Tom artillery and its ammunition, the Flare
+// munitions (pp. 76-77, 131, 133, 141-146), the single-shot launchers (p. 140) and the five items no current book prints (the Long Tom artillery and its ammunition, the Flare
 // LRM, incendiary and Clan precision autocannon, and Clan Narc explosive rounds), whose rows carry `onlyEditions`. Plain data.
 
 const page = (printed: number, ids: string[]): [id: string, page: number][] => ids.map((id) => [id, printed]);
@@ -63,6 +63,13 @@ export const MASTER_RULES_REVISED_LIST: readonly (readonly [id: string, page: nu
   ...page(133, [
     "ammo-armor-piercing-is", "ammo-armor-piercing-clan", "ammo-flechette-is", "ammo-flechette-clan", "ammo-incendiary-ac-is", "ammo-incendiary-ac-clan",
     "ammo-precision-is", "ammo-precision-clan",
+  ]),
+  // The single-shot (OS) launchers of the SRM, MRM, LRM and Narc missile beacon (p. 140, priced at half normal on p. 151). The page names the launchers without a base, so each base's
+  // own launchers have one; it names neither the improved one-shot nor the Streak SRM or iNarc launcher, which are not listed.
+  ...page(140, [
+    "lrm-5-os-is", "lrm-10-os-is", "lrm-15-os-is", "lrm-20-os-is", "mrm-10-os-is", "mrm-20-os-is", "mrm-30-os-is", "mrm-40-os-is",
+    "srm-2-os-is", "srm-4-os-is", "srm-6-os-is", "narc-missile-beacon-os-is",
+    "lrm-5-os-clan", "lrm-10-os-clan", "lrm-15-os-clan", "lrm-20-os-clan", "srm-2-os-clan", "srm-4-os-clan", "srm-6-os-clan", "narc-missile-beacon-os-clan",
   ]),
   ...page(141, [
     "ammo-flare-lrm-is", "ammo-flare-lrm-clan", "ammo-fragmentation-is", "ammo-fragmentation-clan", "ammo-incendiary-lrm-is", "ammo-incendiary-lrm-clan",
