@@ -243,7 +243,7 @@ test("build a 50-ton biped, place a medium laser and see BV2 and cost under the 
   await form.getByLabel("Name").fill("Hammer");
   await form.getByLabel("Tonnage").selectOption("50");
   // Built under the Core Rulebook: the editor header names the edition and the calculator cites that play book.
-  await page.getByLabel("Edition").selectOption("bcr-tm");
+  await page.getByLabel("Edition", { exact: true }).selectOption("bcr-tm");
   await form.getByLabel("Year").fill("3060");
   await form.getByRole("button", { name: "Start building" }).click();
   await expect(page.getByText("Built under: Core Rulebook (BCR) / TechManual")).toBeVisible();

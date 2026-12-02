@@ -6,6 +6,7 @@ import { MemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { openStore } from "@salvage-rights/shared";
 import { bipedRecord, gladiator } from "../rules/fixtures";
+import { splitRecord } from "../rules/omni";
 import HomePage from "./HomePage";
 import { AERO_HOME } from "./aero/routes";
 import { openAeroStorage } from "./aero/storage";
@@ -511,5 +512,67 @@ describe("Classic BattleTech home under Master Rules, Revised", () => {
     expect(screen.queryByLabelText("Rules level")).toBeNull();
     expect(screen.getByText(/^Play: BattleTech Master Rules, Revised Edition/)).toBeTruthy();
     expect(screen.queryByText(/Both editions build from the TechManual/)).toBeNull();
+  });
+});
+
+describe("Classic BattleTech home: copy to another edition", () => {
+  const unit = (id: string, patch: Partial<ReturnType<typeof bipedRecord>> = {}) =>
+    saved(id, "TW-1", { editionId: "total-warfare", mounts: [{ id: "m", equipmentId: "light-ppc-is", name: "Light PPC", techBase: "inner-sphere", location: "RA", slot: 0 }], ...patch });
+
+  it("opens a labelled dialog with focus on the edition list, offers the other editions, names what the edition lacks, and closes on Escape with focus back on the button", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).save(unit("a"));
+    renderHome();
+    const button = await screen.findByRole("button", { name: "Copy to another edition: Test Walker TW-1" });
+    await user.click(button);
+    const dialog = await screen.findByRole("dialog", { name: "Copy Test Walker TW-1 to another edition" });
+    const select = within(dialog).getByLabelText<HTMLSelectElement>("Copy to");
+    expect(document.activeElement).toBe(select);
+    expect([...select.options].map((o) => o.text)).toEqual(["Core Rulebook (BCR) / TechManual", "Master Rules, Revised"]);
+    expect(within(dialog).getByText(/has everything this unit uses/)).toBeTruthy();
+    await user.selectOptions(select, "master-rules-revised");
+    const lacks = within(dialog).getByRole("list", { name: "What Master Rules, Revised does not have" });
+    expect(within(lacks).getByText("Light PPC")).toBeTruthy();
+    await user.keyboard("{Escape}");
+    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(document.activeElement).toBe(button);
+    expect(await (await openFamilyStorage()).list()).toHaveLength(1);
+  });
+
+  it("makes the copy under the chosen edition on confirm, keeping what the edition lacks, and leaves the original alone", async () => {
+    const user = userEvent.setup();
+    const storage = await openFamilyStorage();
+    await storage.save(unit("a"));
+    renderHome();
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition: Test Walker TW-1" }));
+    const dialog = await screen.findByRole("dialog");
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    await waitFor(async () => {
+      expect(await storage.list()).toHaveLength(2);
+    });
+    const records = (await storage.list()).flatMap((e) => (e.record ? [e.record] : []));
+    const copy = records.find((r) => r.id !== "a");
+    expect(copy).toMatchObject({ editionId: "master-rules-revised", rulesLevel: "standard", year: null, name: { model: "TW-1 (copy)" } });
+    expect(copy?.mounts.map((m) => m.equipmentId)).toEqual(["light-ppc-is"]);
+    expect(records.find((r) => r.id === "a")?.editionId).toBe("total-warfare");
+  });
+
+  it("is offered for an OmniMech chassis too, and copies it with its configurations", async () => {
+    const user = userEvent.setup();
+    const storage = await openFamilyStorage();
+    const chassis = splitRecord({ ...unit("o"), unitType: "omnimech" }, [], () => "cfg-1");
+    await storage.saveOmni(chassis);
+    renderHome();
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition: Test Walker" }));
+    const dialog = await screen.findByRole("dialog");
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    await waitFor(async () => {
+      expect(await storage.list()).toHaveLength(2);
+    });
+    const copy = (await storage.list()).flatMap((e) => (e.chassis ? [e.chassis] : [])).find((c) => c.id !== "o");
+    expect(copy).toMatchObject({ editionId: "master-rules-revised", primaryId: "cfg-1" });
+    expect(copy?.configurations).toHaveLength(1);
   });
 });

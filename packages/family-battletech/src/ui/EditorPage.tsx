@@ -39,7 +39,9 @@ import type { EraRow } from "../data/editions";
 import LevelSelect from "./editor/LevelSelect";
 import TypeSelect from "./editor/TypeSelect";
 import ArmorPanel from "./editor/ArmorPanel";
+import CopyEdition from "./editor/CopyEdition";
 import LeaveConfirm from "./editor/LeaveConfirm";
+import { copyChassisToEdition, copyToEdition } from "../rules/copy-edition";
 import CalculatorPanel from "./editor/CalculatorPanel";
 import { inferredWeight } from "./editor/gothicNotes";
 import FindingsPanel from "./editor/FindingsPanel";
@@ -639,6 +641,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
   const refocus = useRef<string | undefined>(undefined);
   const [pictureFailed, setPictureFailed] = useState(false);
   const [weightOpen, setWeightOpen] = useState(false);
+  const [copying, setCopying] = useState(false);
   const doc = history.present;
   const chassis = isChassis(doc) ? doc : undefined;
   // The record the page shows: the plain 'Mech, or the selected configuration (or the base) resolved from the chassis.
@@ -735,6 +738,28 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
     setSavedDoc(next);
     setSelected(next.primaryId);
     setStatus("Made an OmniMech: the parts that stay in every configuration are the base, and the weapons and other equipment are the Prime's pods.");
+  };
+
+  /** What another edition lacks of this unit (an OmniMech chassis as a whole), and the copy under it, saved and opened. */
+  const copyLacks = (target: string) => (isChassis(doc) ? copyChassisToEdition(doc, target, catalog).lacks : copyToEdition(doc, target, catalog).lacks);
+  const copyTo = async (target: string) => {
+    setCopying(false);
+    let id: string;
+    try {
+      if (isChassis(doc)) {
+        const { chassis: made } = copyChassisToEdition(doc, target, catalog);
+        id = made.id;
+        await storage.saveOmni(made);
+      } else {
+        const { record: made } = copyToEdition(doc, target, catalog);
+        id = made.id;
+        await storage.save(made);
+      }
+    } catch {
+      setProblem(STORAGE_WRITE_FAILED);
+      return;
+    }
+    void navigate(`${gameBase(record)}/editor?id=${encodeURIComponent(id)}`);
   };
 
   const layout = useMemo(() => safeLayout(record, catalog), [record, catalog]);
@@ -879,6 +904,19 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
               }}
             >
               Export this configuration
+            </button>
+          )}
+          {/* Copies what is saved, so it waits for Save: the copy opens in its own editor. Gothic has one edition, so it has nowhere to copy to. */}
+          {!gothic && (
+            <button
+              type="button"
+              className="bt-button bt-button--secondary"
+              disabled={dirty}
+              onClick={() => {
+                setCopying(true);
+              }}
+            >
+              Copy to another edition
             </button>
           )}
           {/* A navigation: leaving with unsaved changes asks first, and the sheet shows what is saved. */}
@@ -1238,6 +1276,19 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
         />
       </div>
 
+      {copying && (
+        <CopyEdition
+          name={chassis ? chassis.name.chassis || "this OmniMech" : title || "this 'Mech"}
+          editionId={record.editionId}
+          lacksFor={copyLacks}
+          onCopy={(target) => {
+            void copyTo(target);
+          }}
+          onClose={() => {
+            setCopying(false);
+          }}
+        />
+      )}
       {blocker.state === "blocked" && <LeaveConfirm proceed={blocker.proceed} reset={blocker.reset} />}
     </div>
   );

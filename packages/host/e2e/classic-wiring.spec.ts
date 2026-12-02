@@ -5,7 +5,7 @@ const HOME = `${DEV}${CLASSIC}/home`;
 
 test("edition: a unit built under the Core Rulebook cites that play book in the editor and on its sheet", async ({ page }) => {
   await page.goto(HOME);
-  await page.getByLabel("Edition").selectOption("bcr-tm");
+  await page.getByLabel("Edition", { exact: true }).selectOption("bcr-tm");
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill("Edition Walker");
   await form.getByLabel("Year").fill("3060");
