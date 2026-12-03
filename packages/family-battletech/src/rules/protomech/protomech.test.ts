@@ -168,6 +168,11 @@ describe("the ProtoMech-only items", () => {
     expect(protoBattleValue(boosted, catalog).offensive.speed).toBe(8); // twice the Walking MP, nothing added
   });
 
+  it("weighs chemical laser ammunition by the exact shot and rounds once, not each shot (owner's ruling of 2026-12-03, TO:AUE p. 131)", () => {
+    const chem = (id: string, shots: number) => ammoKg(mount("a", id, "t", { shots }));
+    expect([chem("chemical-laser-medium-clan", 3), chem("chemical-laser-small-clan", 6), chem("chemical-laser-large-clan", 2)]).toEqual([100, 100, 200]);
+  });
+
   it("weighs the magnetic clamp by the tonnage of the ProtoMech and holds it to the torso; the quad melee system is not offered to a biped", () => {
     const kgAt = (tons: number) => tally(record({ tons, mounts: [mount("c", "magnetic-clamp-system-clan", "t")] }), catalog).total - tally(record({ tons, mounts: [] }), catalog).total;
     expect([kgAt(5), kgAt(8), kgAt(10)]).toEqual([250, 500, 1000]);

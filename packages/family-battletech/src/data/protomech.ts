@@ -234,9 +234,10 @@ export const PROTO_AMMO_KG: Sourced & { rows: Record<string, number> } = {
     "protomech-ac-8-clan": 100,
     // The heavy flamer is not on the p. 88 table either: 1,000 kg over its 10 shots a ton (TO:AUE p. 218).
     "heavy-flamer-clan": 100,
-    // Chemical lasers on a ProtoMech: ammunition by the shot, 1,000 kg over the shots a ton carries (60, 30 and 10), rounded up (TO:AUE p. 131).
-    "chemical-laser-small-clan": 17,
-    "chemical-laser-medium-clan": 34,
+    // Chemical lasers on a ProtoMech: ammunition by the shot, 1,000 kg over the shots a ton carries (60, 30 and 10) (TO:AUE p. 131). The book says to round each shot up to the kilogram; the owner ruled on
+    // 2026-12-03 to match Mordel and MegaMekLab, which sum the exact weights and round once per mount (ammoKg), so the shot weights are kept exact.
+    "chemical-laser-small-clan": 1000 / 60,
+    "chemical-laser-medium-clan": 1000 / 30,
     "chemical-laser-large-clan": 100,
   },
 };
