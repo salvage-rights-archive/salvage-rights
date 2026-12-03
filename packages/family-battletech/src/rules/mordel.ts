@@ -492,6 +492,13 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     const fixedFlag = entry["fixed"];
     if (typeof fixedFlag === "boolean") fixedFlags.set(mount.id, fixedFlag);
     else if (fixedFlag !== undefined && fixedFlag !== null) wrong(`${name} fixed flag`);
+    // An item Mordel flags as armored is the item plus an armored component linked to it (TO:AUE p.95: half a ton a slot; the book bars it on ammunition bins).
+    const armoredRow = entry["armored"] === true && row && row.kind !== "ammunition" ? catalog.byId(`armored-component-${mountTech === "clan" ? "clan" : "is"}`) : undefined;
+    if (armoredRow) {
+      const armor: Mount = { id: `${mount.id}-armored`, equipmentId: armoredRow.id, name: armoredRow.name, techBase: mountTech, location: mount.location, slot: null, linkedTo: mount.id };
+      mounts.push(armor);
+      if (typeof fixedFlag === "boolean") fixedFlags.set(armor.id, fixedFlag);
+    }
     if (theirId !== undefined) idToMount.set(theirId, mount.id);
     if (theirSlots !== undefined) partSlots.set(mount.id, theirSlots);
     const target = num(entry["associated_id"], `${name} associated_id`);
