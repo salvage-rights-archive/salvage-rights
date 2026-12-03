@@ -20,7 +20,7 @@ import { tidy } from "../../../rules/walk";
 export const MAX_LINES_DRAWN = 14;
 
 /** How many inventory lines the sheet's block has room for: the current blank prints fourteen, the AeroTech 2 sheets nine (as the flagged page does). */
-export const linesFor = (profile: Pick<SheetProfile, "layout">): number => (profile.layout === "current" ? MAX_LINES_DRAWN : 9);
+export const linesFor = (profile: Pick<SheetProfile, "layout">): number => (profile.layout === "current" ? MAX_LINES_DRAWN : 8);
 
 export interface WeaponLine {
   qty: number;
