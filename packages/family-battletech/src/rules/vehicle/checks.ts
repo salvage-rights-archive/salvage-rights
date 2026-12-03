@@ -12,7 +12,8 @@ import { asEquipment, chosenMunition, choicesFor } from "../munitions";
 import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow } from "../levels";
 import { baseFits, equipmentPhase, eraNeedsPick } from "../availability";
 import type { Finding } from "../checks";
-import { citeToEdition } from "../checks";
+import { ammoShortfalls, artemisByClass, citeToEdition } from "../checks";
+import type { AmmoBin, AmmoWeapon } from "../checks";
 import { canon } from "../official";
 import type { OfficialState } from "../official";
 import { officialLabel } from "../official";
@@ -61,11 +62,12 @@ const typeCheck: VehicleCheck = {
     else if (record.tons > row.maxTons) out.push(finding("type", "error", `A ${row.label} vehicle weighs at most ${tons(row.maxTons)}; this one is ${tons(record.tons)}.`, { where: { field: "tons" }, cite: MOTIVE_CITE }));
     if (record.turret && record.motive === "vtol") out.push(finding("type", "error", "A VTOL may not carry a turret.", { where: { field: "turret" }, cite: tm(98), rule: "type-vtol-turret" }));
     // Armored motive systems are for tracked, wheeled, hover, hydrofoil, naval and WiGE vehicles only; of the types built here that leaves out the VTOL (TO:AUE p. 95).
-    if (record.motive === "vtol" && record.mounts.some((m) => (m.equipmentId ?? "").startsWith("armored-motive-system-"))) out.push(finding("type", "error", "A VTOL may not carry an armored motive system.", { where: { field: "mounts" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 95 } }));
+    // The book has none of the three Tactical Operations rules that follow (nor the items): under it the equipment check says the item is not in the book, and that is all.
+    if (!edition && record.motive === "vtol" && record.mounts.some((m) => (m.equipmentId ?? "").startsWith("armored-motive-system-"))) out.push(finding("type", "error", "A VTOL may not carry an armored motive system.", { where: { field: "mounts" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 95 } }));
     // A reusable drop chute: wheeled, tracked, hover or WiGE vehicles only, none over 100 tons (TO:AUE p. 160).
-    if (record.mounts.some((m) => (m.equipmentId ?? "").startsWith("reusable-vdc-")) && (!["tracked", "wheeled", "hover", "wige"].includes(record.motive) || record.tons > 100)) out.push(finding("type", "error", "A drop chute is for wheeled, tracked, hover and WiGE vehicles of 100 tons or less.", { where: { field: "mounts" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 160 } }));
+    if (!edition && record.mounts.some((m) => (m.equipmentId ?? "").startsWith("reusable-vdc-")) && (!["tracked", "wheeled", "hover", "wige"].includes(record.motive) || record.tons > 100)) out.push(finding("type", "error", "A drop chute is for wheeled, tracked, hover and WiGE vehicles of 100 tons or less.", { where: { field: "mounts" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 160 } }));
     // The VTOL jet booster is for VTOLs only (TO:AUE p. 162: it doubles a VTOL's cruising speed for flanking).
-    if (record.motive !== "vtol" && record.mounts.some((m) => (m.equipmentId ?? "").startsWith("vtol-jet-booster-"))) out.push(finding("type", "error", "A VTOL jet booster is for VTOLs only.", { where: { field: "mounts" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 162 } }));
+    if (!edition && record.motive !== "vtol" && record.mounts.some((m) => (m.equipmentId ?? "").startsWith("vtol-jet-booster-"))) out.push(finding("type", "error", "A VTOL jet booster is for VTOLs only.", { where: { field: "mounts" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 162 } }));
     return out;
   },
 };
@@ -109,7 +111,7 @@ const engineCheck: VehicleCheck = {
       return out;
     }
     const row = motiveRowOf(record);
-    if (row?.minCruise !== undefined && record.cruise < row.minCruise) out.push(finding("engine", "error", `A WiGE vehicle has at least ${row.minCruise} Cruising MP; this one has ${record.cruise}.`, { where: { field: "cruise" }, cite: tm(101) }));
+    if (!edition && row?.minCruise !== undefined && record.cruise < row.minCruise) out.push(finding("engine", "error", `A WiGE vehicle has at least ${row.minCruise} Cruising MP; this one has ${record.cruise}.`, { where: { field: "cruise" }, cite: tm(101) }));
     if (row && suspensionFactor(record) === null) {
       out.push(finding("engine", "warning", `The book prints no suspension factor for a ${row.label} vehicle of ${tons(record.tons)}, so the engine cannot be worked out.`, { where: { field: "engine" }, cite: SUSPENSION_CITE }));
       return out;
@@ -146,11 +148,12 @@ const armorCheck: VehicleCheck = {
       else out.push(finding("armor", "warning", `${name ?? type} armor is not available to this unit's tech base, year or rules level.`, { where: { field: "armor.type" }, cite: ARMOR_CITE }));
     }
     // Hardened armor may not be carried by VTOL, WiGE or hover vehicles (TO:AUE p. 92).
-    if (type === "hardened" && ["vtol", "wige", "hover"].includes(record.motive)) out.push(finding("armor", "error", "Hardened armor may not be carried by VTOL, WiGE or hover vehicles.", { where: { field: "armor.type" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 92 } }));
+    // Hardened, vehicular stealth and modular armor are of later books: under the edition the armor type check above says the book lacks them, and the rules about them are not said.
+    if (!edition && type === "hardened" && ["vtol", "wige", "hover"].includes(record.motive)) out.push(finding("armor", "error", "Hardened armor may not be carried by VTOL, WiGE or hover vehicles.", { where: { field: "armor.type" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 92 } }));
     // ... and only on standard units, never on an OmniVehicle (TO:AUE p. 92).
-    if (type === "hardened" && record.omni !== undefined) out.push(finding("armor", "error", "Hardened armor is for standard units, not OmniVehicles.", { where: { field: "armor.type" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 92 } }));
-    if (type === VEHICULAR_STEALTH.id && !hasStealthEcm(record.mounts)) out.push(finding("armor", "error", "Vehicular stealth armor needs a working ECM suite of any type; the vehicle carries none.", { where: { field: "armor.type" }, cite: VEHICULAR_STEALTH.cite }));
-    const modular = modularItems(record.mounts);
+    if (!edition && type === "hardened" && record.omni !== undefined) out.push(finding("armor", "error", "Hardened armor is for standard units, not OmniVehicles.", { where: { field: "armor.type" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 92 } }));
+    if (!edition && type === VEHICULAR_STEALTH.id && !hasStealthEcm(record.mounts)) out.push(finding("armor", "error", "Vehicular stealth armor needs a working ECM suite of any type; the vehicle carries none.", { where: { field: "armor.type" }, cite: VEHICULAR_STEALTH.cite }));
+    const modular = edition ? [] : modularItems(record.mounts);
     if (modular.length > 0) {
       out.push(finding("armor", "note", `Modular armor adds ${plural(modularPoints(record.mounts), "armor point")}. While any of it stands the vehicle takes +1 on Driving rolls and has 1 less Cruise MP (flank follows), and stealth armor does not work; Battle Value counts the points and not the penalties.`, { where: { field: "armor.type" }, cite: MODULAR_ARMOR.cite }));
       for (const where of crowdedModular(record.mounts, (m) => m.location)) out.push(finding("armor", "error", `The ${vehicleLocationName(where)} holds more than one modular armor item; the book allows one to a location.`, { where: { field: "mounts" }, cite: MODULAR_ARMOR.armorCite }));
@@ -248,14 +251,15 @@ const equipmentCheck: VehicleCheck = {
         } else if (!mountableOn(row, "vehicle")) out.push(finding("equipment", "error", `${row.name} is not printed for vehicles.`, { where: at, cite: row.cite }));
         else if (!equipmentOffered(row, record, catalog)) out.push(finding("equipment", "warning", `${row.name} ${unavailableReason(row, record, catalog)}.`, { where: at, cite: row.cite }));
         // The munition chosen for a mine dispenser or grenade launcher: one the item does not take reads as the default; one the unit may not have is advice, as any item is.
-        const choices = choicesFor(row, catalog, record.editionId);
+        const choices = edition ? [] : choicesFor(row, catalog, record.editionId); // the book has no mine dispenser or grenade launcher to choose a munition for
         if (choices.length > 0) {
           const chosen = chosenMunition(row, m.munition, catalog, record.editionId);
           if (m.munition !== undefined && !choices.some((c) => c.id === m.munition)) out.push(finding("equipment", "note", `${name} names the munition ${quoted(m.munition)}, which it does not take; it counts as ${chosen?.name ?? "the standard type"}.`, { where: at, cite: row.cite }));
           else if (chosen !== undefined && !equipmentOffered(asEquipment(chosen, "vehicle"), record, catalog)) out.push(finding("equipment", "warning", `${chosen.name} ${unavailableReason(chosen, record, catalog)}.`, { where: at, cite: chosen.cite }));
         }
         const facts = itemFacts(m, record, catalog);
-        if (facts.ammo) {
+        // A bin of at least a ton is TechManual's rule; the book asks a ton for each kind of weapon in all, which the minimum-ammunition check below says (p. 120).
+        if (facts.ammo && !edition) {
           const small = SMALL_BIN.test(row.id.replace(/^ammo-/, ""));
           const least = small ? VEHICLE_RULES.ammo.smallMinTons : VEHICLE_RULES.ammo.minTons;
           if ((facts.tons ?? 0) < least) out.push(finding("equipment", "error", `${name} is a bin of ${tons(facts.tons ?? 0)}; a bin of this ammunition is at least ${tons(least)}.`, { where: at, cite: VEHICLE_RULES.ammo.cite, rule: "equipment-ammo" }));
@@ -275,7 +279,7 @@ const equipmentCheck: VehicleCheck = {
       if (row.kind === "ammunition") ammo.add(row.id);
     }
     for (const id of weapons) {
-      if (catalog.byId(ammoIdOf(id)) !== undefined && !ammo.has(ammoIdOf(id))) out.push(finding("equipment", "warning", `${catalog.byId(id)?.name ?? id} has no ammunition on the unit.`, { where: { field: "mounts" }, cite: VEHICLE_RULES.ammo.cite, rule: "equipment-ammo" }));
+      if (!edition && catalog.byId(ammoIdOf(id)) !== undefined && !ammo.has(ammoIdOf(id))) out.push(finding("equipment", "warning", `${catalog.byId(id)?.name ?? id} has no ammunition on the unit.`, { where: { field: "mounts" }, cite: VEHICLE_RULES.ammo.cite, rule: "equipment-ammo" }));
     }
     for (const id of ammo) {
       const weapon = id.replace(/^ammo-/, "");
@@ -363,9 +367,47 @@ const omniCheck: VehicleCheck = {
   },
 };
 
+/** Artemis IV under the book (p. 131): every launcher of a class carries it or none does. A vehicle's mount has no link to its launcher, so each Artemis goes to the next launcher in its own location that has none yet
+ * (our reading of p. 131: an Artemis sits with the launcher it serves, and in order where a location holds several). */
+const artemisCheck: VehicleCheck = {
+  id: "artemis",
+  run({ record, catalog }) {
+    const edition = bookOf(record);
+    if (!edition) return [];
+    const launchers = record.mounts.filter((m) => /^(lrm|srm|mml)-\d+-(is|clan)$/.test(m.equipmentId ?? ""));
+    const armed = new Set<string>();
+    for (const a of record.mounts) {
+      if (!/^(prototype-)?artemis-iv-/.test(a.equipmentId ?? "") || rowOf(a, record, catalog)?.needs !== "launcher") continue;
+      const host = launchers.find((l) => l.location === a.location && !armed.has(l.id));
+      if (host) armed.add(host.id);
+    }
+    if (armed.size === 0) return [];
+    const items = launchers.map((l) => ({ id: l.id, name: l.name || rowOf(l, record, catalog)?.name || "an unnamed launcher", equipmentId: l.equipmentId, place: ` in the ${vehicleLocationName(l.location)}` }));
+    return artemisByClass(edition.book, items, armed).map(({ launcher, message }) => finding("artemis", "error", message, { where: { mountId: launcher.id }, cite: { book: edition.book.book, page: edition.book.artemis.page } }));
+  },
+};
+
+/** Minimum ammunition under the book: p. 128 sends a vehicle's builder to the BattleMech rule (p. 120), which the 'Mech check reads too. */
+const minimumAmmoCheck: VehicleCheck = {
+  id: "minimum-ammo",
+  run({ record, catalog }) {
+    const edition = bookOf(record);
+    if (!edition) return [];
+    const weapons: AmmoWeapon[] = [];
+    const bins: AmmoBin[] = [];
+    for (const m of record.mounts) {
+      const facts = itemFacts(m, record, catalog);
+      if (facts.row === undefined) continue;
+      if (facts.ammo) bins.push({ row: facts.row, tons: facts.tons ?? VEHICLE_RULES.ammo.minTons });
+      else weapons.push({ mountId: m.id, row: facts.row, place: ` in the ${vehicleLocationName(m.location)}` });
+    }
+    return ammoShortfalls(edition.book, weapons, bins, catalog).map(({ mountId, message }) => finding("minimum-ammo", "error", message, { where: { mountId }, cite: { book: edition.book.book, page: edition.book.minimumAmmo.page } }));
+  },
+};
+
 export const VEHICLE_CHECKS: VehicleCheck[] = [typeCheck, weightCheck, engineCheck, armorCheck, heatCheck, equipmentCheck, turretCheck, timeCheck, officialCheck];
 /** The checks of an edition's own vehicle rules, run after the table above and each returning nothing where the edition has none. */
-export const EDITION_VEHICLE_CHECKS: VehicleCheck[] = [omniCheck];
+export const EDITION_VEHICLE_CHECKS: VehicleCheck[] = [omniCheck, artemisCheck, minimumAmmoCheck];
 
 /** Every finding for the unit. Never throws: a check that fails on a record it does not understand gives a note. Under an edition with its own book, the checks the book has no rules for are left out (it names no
  * year, era or rules level) and each finding is cited to the book's page for its rule. */
