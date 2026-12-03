@@ -17,7 +17,7 @@ off — see §12. All modules are **on by default**.
 
 | Item | What the story says | Status | Chapter |
 | --- | --- | --- | --- |
-| BA-50 flechette rifle | Standard marine and Imperial Guard long arm; fires bursts; a sidearm-scale threat to unarmoured torso | statted as `flechette-rifle` | 55, 133, 139 |
+| BA-50 flechette rifle | Standard marine and Imperial Guard long arm; fires bursts; a sidearm-scale threat to unarmoured torso | statted as `flechette-rifle`; also the weapon cadets carry at the shoulder on punishment marches, in full uniform, round the centre of campus (ch. 79) | 55, 79, 133, 139 |
 | Imperial Guard exosuit | Full-body suit worn by the guard on ceremonial and close-protection duty | statted as `guard-exosuit` (kit) | 111, 121, 135 |
 | Laser rifle | Line-infantry and mech-scale rifle; Na'xir fliers carry a yellow version | statted as `light-laser` / `infantry-rifle` proxies | 56, 127, 130 |
 | Psionic rifle | LeShaii weapon using resonating crystals; the beam stuns sentients rather than burning armour | statted as `psi-rifle` | 112 |
