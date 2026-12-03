@@ -55,7 +55,8 @@ export interface BaRecord {
   official?: OfficialMark;
   notes: Record<string, string>;
   /** Under an edition whose book lists fixed suits (data/master-rules-units.ts): the suit this unit is, by `SuitEntry.id`, and the weapon option it chose, by `SuitOption.id`. Nothing under that edition reads the construction fields above. */
-  listed?: { entry: string; option?: string };
+  /** `options` are the special equipment of Level Three that suits may have (`UnitOption.id`, Maximum Tech p. 42: submersible). */
+  listed?: { entry: string; option?: string; options?: string[] };
   picture?: { dataUrl: string };
 }
 
@@ -175,7 +176,7 @@ export function withDefaults(value: unknown, fallbackId = ""): BaRecord | undefi
   };
   if (isString(v.era)) record.era = v.era;
   if (RULES_LEVELS.some((l) => l.id === v.rulesLevel)) record.rulesLevel = v.rulesLevel as RulesLevel;
-  if (isObject(v.listed) && isString(v.listed.entry)) record.listed = { entry: v.listed.entry, ...(isString(v.listed.option) ? { option: v.listed.option } : {}) };
+  if (isObject(v.listed) && isString(v.listed.entry)) record.listed = { entry: v.listed.entry, ...(isString(v.listed.option) ? { option: v.listed.option } : {}), ...(Array.isArray(v.listed.options) && v.listed.options.some(isString) ? { options: v.listed.options.filter(isString) } : {}) };
   const official = officialOf(v.official);
   if (official) record.official = official;
   if (isObject(v.picture) && isString(v.picture.dataUrl)) record.picture = { dataUrl: v.picture.dataUrl };

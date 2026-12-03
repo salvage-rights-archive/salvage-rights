@@ -4,14 +4,17 @@
 import { useMemo, useRef } from "react";
 import { Link } from "react-router";
 import { bvLabel } from "../../data/editions";
-import { listedUnits, rulesetOf } from "../../data/rulesets";
+import { FIELD_GUN_ID } from "../../data/infantry-tables";
+import { listedLevel, listedUnits, rulesetOf } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
 import { checkInfantry } from "../../rules/infantry/checks";
 import { infantryBv, infantryCost } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
-import { GUNNERY, listedPages, platoonDamage, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
+import { GUNNERY, listedPages, optionsOffered, platoonDamage, platoonEntriesOffered, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
 import { NumberField, SelectField, TextField } from "../aero/fields";
 import CopyAction, { CopyNotes } from "../editor/CopyAction";
+import LevelSelect from "../editor/LevelSelect";
+import ListedOptions from "../ListedOptions";
 import { copyInfantryToEdition } from "../../rules/listed-copy";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
@@ -25,6 +28,8 @@ import "./infantry.scss";
 
 const money = (n: number): string => n.toLocaleString("en-US");
 const MOTIVE_TITLES: Record<string, string> = { foot: "Foot platoons", motorized: "Motorized platoons", jump: "Jump platoons" };
+
+const page = (n: number) => `p. ${String(n)}`;
 
 export default function ListedInfantryEditor({ initial, catalog, storage }: { initial: InfantryRecord; catalog: Catalog; storage: InfantryStorage }) {
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -41,13 +46,27 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
   if (!units || !pages) return null;
   const clanTroopers = units.platoons.entries[0]?.troopers.clan ?? 0;
   const antiMechTimes = ruleset.rules?.cost.units?.antiMechTimes ?? 0;
+  // Hide, do not mark: the types the unit's level offers (Maximum Tech's from Level Three); a type the record already holds is kept as saved.
   const groups = ["foot", "motorized", "jump"].map((motive) => ({
     label: MOTIVE_TITLES[motive] ?? motive,
-    options: units.platoons.entries.filter((e) => e.motive === motive).map((e) => ({ value: e.id, label: platoonName(e) })),
+    options: platoonEntriesOffered(units, ruleset, record.rulesLevel).filter((e) => e.motive === motive).map((e) => ({ value: e.id, label: platoonName(e) })),
   }));
+  const three = units.levelThree;
+  const held = record.listed?.options ?? [];
+  // The special equipment of this platoon at this level: what its type and weapon may have, and what it already has.
+  const offeredOptions = entry === undefined || three === undefined || entry.engineers === true ? [] : optionsOffered(units, ruleset, record.rulesLevel, entry.motive, entry.weapon);
+  const shownOptions = three === undefined || entry?.engineers === true ? [] : three.options.filter((o) => offeredOptions.some((x) => x.id === o.id) || held.includes(o.id));
+  const narcOn = held.includes("narc");
+  const gunOn = held.includes("field-gun");
+  const gunRows = gunOn ? catalog.offered(record.editionId, { techBase: record.techBase, year: record.year, level: record.rulesLevel }).filter((r) => FIELD_GUN_ID.test(r.id)) : [];
+  const gunCurrent = record.fieldGun.weapon === null || gunRows.some((r) => r.id === record.fieldGun.weapon) ? undefined : catalog.byId(record.fieldGun.weapon);
+  const here = (id: string): string => {
+    const by = listedLevel("part", id, ruleset);
+    return by === undefined ? page(units.platoons.unitsPage) : `${by.book}, ${page(by.page)}`;
+  };
   const troopers = entry === undefined ? undefined : startingTroopers(entry, record.techBase);
   const label = bvLabel(record.editionId, "infantry");
-  const page = (n: number) => `p. ${String(n)}`;
+  const costCite = cost.cite !== undefined && cost.cite.book !== ruleset.rules?.book ? `${cost.cite.book}, ${page(cost.cite.page)}` : page(pages.cost);
 
   return (
     <div className="sr-page bt-editor" onBlur={endGroup}>
@@ -85,10 +104,13 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
           ) : (
             <ul className="bt-list bt-readout">
               <li>{platoonName(entry)}</li>
-              <li>{`${String(troopers)} troopers (${record.techBase === "clan" ? "Clan" : "Inner Sphere"} platoon, ${page(units.platoons.unitsPage)})`}</li>
-              <li>{`Movement ${platoonMoveText(entry)} (${page(units.platoons.unitsPage)})`}</li>
+              <li>{`${String(troopers)} troopers (${record.techBase === "clan" ? "Clan" : "Inner Sphere"} platoon, ${here(`platoon:${entry.id}`)})`}</li>
+              <li>{`Movement ${platoonMoveText(entry)} (${here(`platoon:${entry.id}`)})`}</li>
               <li>{`Damage ${String(platoonDamage(units, entry, troopers ?? 0))} at full strength (${page(units.platoons.tablesPage)})`}</li>
-              <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${page(pages.cost)})`}</li>
+              {entry.weapon === "lrm" && three !== undefined && (
+                <li>{`Range modifiers by hex, 0 to ${String(three.lrmRange.length - 1)}: ${three.lrmRange.map((n) => (n > 0 ? `+${String(n)}` : String(n))).join(", ")} (${here(`platoon:${entry.id}`)})`}</li>
+              )}
+              <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${costCite})`}</li>
               <li>{bv.bv === undefined ? `${label}: the book prints none.` : `${label} ${String(bv.bv)} (${page(pages.bv)})`}</li>
               {(bv.notes ?? []).map((note) => (
                 <li key={note} className="bt-readout__note">{note}</li>
@@ -105,6 +127,7 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
             <div className="bt-grid">
               <TextField id="field-name" label="Name" value={record.name.chassis} onChange={(v) => { edit((d) => void (d.name.chassis = v), "name"); }} />
               <TextField id="field-name-model" label="Model" value={record.name.model} onChange={(v) => { edit((d) => void (d.name.model = v), "model"); }} />
+              <LevelSelect record={record} ruleset={ruleset} onChange={(rulesLevel) => { edit((d) => void (d.rulesLevel = rulesLevel), "rulesLevel"); }} />
               <SelectField id="field-techBase" label="Tech base" hint={`A Clan platoon is ${String(clanTroopers)} troopers.`} value={record.techBase} options={bases.map((b) => ({ value: b, label: b === "clan" ? "Clan" : "Inner Sphere" }))} onChange={(v) => { edit((d) => void (d.techBase = v === "clan" ? "clan" : "inner-sphere")); }} />
             </div>
           </section>
@@ -122,6 +145,8 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
                     const chosen = units.platoons.entries.find((e) => e.id === value);
                     d.listed = { entry: value };
                     if (chosen) d.motive = chosen.motive;
+                    // The equipment of the old type does not follow the player to the new one.
+                    d.fieldGun = { weapon: null, count: 0 };
                   });
                 }}
               />
@@ -132,6 +157,42 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
               <NumberField id="field-gunnery" label="Gunnery skill" value={record.skills.gunnery} min={GUNNERY.min} max={GUNNERY.max} onValid={(v) => { edit((d) => void (d.skills.gunnery = Math.floor(v ?? d.skills.gunnery)), "gunnery"); }} />
             </div>
           </section>
+          {three !== undefined && (
+            <ListedOptions
+              options={shownOptions}
+              chosen={held}
+              book={three.book}
+              onToggle={(id, on) => {
+                edit((d) => {
+                  if (d.listed === undefined) return;
+                  const options = (d.listed.options ?? []).filter((o) => o !== id);
+                  if (on) options.push(id);
+                  const next: NonNullable<InfantryRecord["listed"]> = { entry: d.listed.entry };
+                  if (options.length > 0) next.options = options;
+                  if (d.listed.narc !== undefined && options.includes("narc")) next.narc = d.listed.narc;
+                  d.listed = next;
+                  if (id === "field-gun" && !on) d.fieldGun = { weapon: null, count: 0 };
+                });
+              }}
+            >
+              {narcOn && entry !== undefined && three !== undefined && (
+                <NumberField id="field-narc" label="Narc launchers" value={record.listed?.narc ?? 1} min={1} max={three.narcMost[entry.motive]} hint={`One a squad, up to ${String(three.narcMost[entry.motive])} (${here("unit-option:narc")}).`} onValid={(v) => { edit((d) => { if (d.listed) d.listed = { ...d.listed, narc: Math.floor(v ?? 1) }; }, "narc"); }} />
+              )}
+              {gunOn && (
+                <>
+                  <SelectField
+                    id="field-fieldGun"
+                    label="Field gun"
+                    hint="An autocannon or a Gauss rifle, one type to a platoon; each needs a trooper for every ton it weighs."
+                    value={record.fieldGun.weapon ?? ""}
+                    options={[{ value: "", label: "No field gun" }, ...[...gunRows, ...(gunCurrent === undefined ? [] : [gunCurrent])].map((r) => ({ value: r.id, label: `${r.name}${r.techBase === "clan" ? " (Clan)" : ""}` }))]}
+                    onChange={(v) => { edit((d) => { d.fieldGun.weapon = v === "" ? null : v; if (v === "") d.fieldGun.count = 0; else if (d.fieldGun.count === 0) d.fieldGun.count = 1; }); }}
+                  />
+                  <NumberField id="field-fieldGun-count" label="Field guns" value={record.fieldGun.count} min={0} onValid={(v) => { edit((d) => void (d.fieldGun.count = Math.floor(v ?? 0)), "fieldGunCount"); }} />
+                </>
+              )}
+            </ListedOptions>
+          )}
           <section className="bt-panel bt-editor__notes" aria-labelledby="inf-notes">
             <h2 id="inf-notes">Notes</h2>
             <div className="bt-field">
