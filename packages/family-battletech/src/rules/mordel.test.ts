@@ -210,6 +210,12 @@ describe("fromMordel", () => {
     expect(loaded.record.mounts.filter((m) => m.equipmentId === "case-clan").map((m) => m.location)).toEqual(["LT"]);
   });
 
+  it("leaves a location that holds CASE II without the Clan CASE the unit flag stands for", () => {
+    const equipment = [entry(1, "Machine Gun (Ammo 200)", "LT"), entry(2, "CASE II", "LT", { technology: "Clan" }), entry(3, "Machine Gun (Ammo 200)", "RA"), entry(4, "Machine Gun (Ammo 200)", "RT")];
+    const { record } = imported(mordelWith(mordelBiped(), { mixed_tech: true, fire_control: { artemis: false, apollo: false, clan_case: true }, equipment }));
+    expect(record.mounts.filter((m) => m.equipmentId === "case-clan").map((m) => m.location).sort()).toEqual(["RA", "RT"]);
+  });
+
   it.each<[string, string | null, string | null]>([
     ["LRM 10 (Ammo 12)", "ammo-lrm-10-is", null],
     ["Machine Gun (Ammo 200)", "ammo-machine-gun-is", null],
