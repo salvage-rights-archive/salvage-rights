@@ -105,6 +105,31 @@ test("an OmniMech editor, base and comparison have no axe violations in either t
   }
 });
 
+test("an OmniVehicle editor, base, comparison and sheet have no axe violations in either theme", async ({ page }) => {
+  test.setTimeout(120_000);
+  await page.goto(`${DEV}${CLASSIC}/home`);
+  const form = page.getByRole("form", { name: "Build a new one" });
+  await form.getByLabel("Name").fill("Hephaestus");
+  await form.getByLabel("Type", { exact: true }).selectOption("vehicle:hover");
+  await form.getByLabel("Year").fill("3060");
+  await form.getByLabel(/^Omni/).check();
+  await form.getByRole("button", { name: "Start building" }).click();
+  await expect(page.getByRole("tab", { name: /Prime/ })).toBeVisible();
+  const editor = new URL(page.url());
+  const path = `${editor.pathname.replace(/^\/salvage-rights/, "")}${editor.search}`;
+  const sheet = path.replace("vehicle-editor", "vehicle-sheet");
+  for (const theme of ["Light", "Dark"] as const) {
+    await chooseTheme(page, DEV, theme);
+    await page.goto(`${DEV}${path}`);
+    await page.getByRole("button", { name: "Compare configurations" }).click();
+    await scan(page, theme, "the OmniVehicle editor, Prime and comparison");
+    await page.getByRole("tab", { name: "Base" }).click();
+    await scan(page, theme, "the OmniVehicle base");
+    await page.goto(`${DEV}${sheet}`);
+    await scan(page, theme, "the OmniVehicle sheet");
+  }
+});
+
 test("free edition has no axe violations in either theme", async ({ page }) => {
   await expectNoViolations(page, FREE, ["/", "/about", "/settings"]);
 });

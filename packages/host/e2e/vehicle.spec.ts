@@ -133,3 +133,66 @@ test("vehicular stealth and modular armor on a vehicle: offered from the year an
   const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
   expect(widths.scroll).toBe(widths.client);
 });
+
+test("builds the Hephaestus as an OmniVehicle: a base and a Prime by hand, compared, printed, and still listed after a reload", async ({ page }) => {
+  test.setTimeout(240_000);
+  await page.goto(`${DEV}${CLASSIC}/home`);
+  await expectPage(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
+  const form = page.getByRole("form", { name: "Build a new one" });
+  await form.getByLabel("Name").fill("Hephaestus");
+  await form.getByLabel("Type", { exact: true }).selectOption("vehicle:hover");
+  await form.getByLabel("Tech base").selectOption("clan");
+  await form.getByLabel("Year").fill("3060");
+  await form.getByLabel("Tonnage").fill("30");
+  await form.getByLabel("Cruising MP").fill("8");
+  await form.getByLabel(/^Omni/).check();
+  await form.getByRole("button", { name: "Start building" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Hephaestus Prime" })).toBeVisible();
+  const tabs = page.getByRole("tablist", { name: "Base and configurations" });
+  await expect(tabs.getByRole("tab")).toHaveText(["Base", "Prime (Primary)"]);
+  // The base: armor, a turret holding up to 5 tons, and a fixed active probe.
+  await expect(page.locator("#field-armor-type")).toBeDisabled();
+  await tabs.getByRole("tab", { name: "Base" }).click();
+  await page.locator("#field-armor-type").selectOption("ferro-fibrous-clan");
+  await page.locator("#field-armor-tons").fill("5");
+  await page.locator("#field-turret").check();
+  await page.locator("#field-turret-capacity").fill("5");
+  for (const [label, points] of [["Front armor", "20"], ["Left Side armor", "20"], ["Right Side armor", "20"], ["Rear armor", "18"], ["Turret armor", "18"]] as const) await page.getByLabel(label).fill(points);
+  await page.getByRole("button", { name: "Add equipment" }).click();
+  await page.getByLabel("Search by name").fill("active probe");
+  await page.getByRole("button", { name: /^Active Probe/ }).first().click();
+  await expect(page.getByRole("heading", { name: "Pod space and cost" })).toBeVisible();
+  await expect(page.getByText(/Cost of the base 1,255,000 C-bills/)).toBeVisible();
+  await expect(page.getByText(/The base has no BV2/)).toBeVisible();
+  // The Prime: two medium pulse lasers and a TAG in the turret, an ECM suite in the body.
+  await tabs.getByRole("tab", { name: /^Prime/ }).click();
+  for (const [search, name, place] of [["medium pulse laser", /^Medium Pulse Laser/, "Turret"], ["medium pulse laser", /^Medium Pulse Laser/, "Turret"], ["tag", /^TAG/, "Turret"], ["ecm suite", /^ECM Suite/, "Body"]] as const) {
+    await page.getByRole("button", { name: "Add equipment" }).click();
+    await page.getByLabel("Search by name").fill(search);
+    await page.getByRole("button", { name }).first().click();
+    await page.getByLabel(/^Location of /).last().selectOption({ label: place });
+  }
+  await page.getByRole("button", { name: "Compare configurations" }).click();
+  const table = page.getByRole("table");
+  await expect(table.getByRole("cell", { name: "777", exact: true })).toBeVisible();
+  await expect(table.getByRole("cell", { name: "1,995,000", exact: true })).toBeVisible();
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  // Print the Prime and the base.
+  await page.getByRole("link", { name: "Record sheet" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Hephaestus Prime record sheet" })).toBeVisible();
+  await expect(page.getByRole("img", { name: "Hephaestus Prime record sheet" })).toBeVisible();
+  await page.goto(page.url().replace(/&c=[^&]+/, "&c=base"));
+  await expect(page.getByRole("heading", { level: 1, name: "Hephaestus Base record sheet" })).toBeVisible();
+  // Reload: the chassis is still listed on the Classic home, with its configurations.
+  await page.goto(`${DEV}${CLASSIC}/home`);
+  await expectPage(page.getByRole("link", { name: "Open Hephaestus" })).toBeVisible();
+  await page.getByRole("button", { name: "Configurations of Hephaestus" }).click();
+  await expect(page.getByRole("link", { name: "Open Hephaestus Prime" })).toBeVisible();
+  // 320 px: nothing is lost to the side.
+  await page.setViewportSize({ width: 320, height: 700 });
+  await page.getByRole("link", { name: "Open Hephaestus Prime" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Hephaestus Prime" })).toBeVisible();
+  const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+  expect(widths.scroll).toBe(widths.client);
+});

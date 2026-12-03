@@ -3,6 +3,8 @@ import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
+import { BASE, omniLinkOf, primaryOf } from "../../rules/omni-core";
+import { vehicleOmni } from "../../rules/vehicle/omni";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { checkVehicle } from "../../rules/vehicle/checks";
 import VehicleBoundary from "./VehicleBoundary";
@@ -17,7 +19,7 @@ type Loaded =
   | { state: "missing" }
   | { state: "unreadable"; message: string }
   | { state: "failed" }
-  | { state: "ready"; catalog: Catalog; record: VehicleRecord };
+  | { state: "ready"; catalog: Catalog; record: VehicleRecord; /** The saved unit or chassis the sheet is of, for the link back to its editor. */ savedId: string; chassis: boolean };
 
 /** The sheet for the unit named in the address; whatever goes wrong while drawing it is caught and offered a way out. */
 export default function VehicleSheetPage() {
@@ -31,6 +33,8 @@ export default function VehicleSheetPage() {
 }
 
 function SheetLoader({ id }: { id: string }) {
+  const [params] = useSearchParams();
+  const configuration = params.get("c") ?? undefined;
   const [loaded, setLoaded] = useState<Loaded>({ state: "loading" });
   useEffect(() => {
     let live = true;
@@ -40,8 +44,14 @@ function SheetLoader({ id }: { id: string }) {
         const entry = await storage.get(id);
         if (!live) return;
         if (!entry) setLoaded({ state: "missing" });
-        else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
-        else setLoaded({ state: "ready", catalog, record: entry.record });
+        else if (entry.chassis) {
+          // An OmniVehicle chassis prints one configuration, or the base (c=base); the Primary where the address names none.
+          const wanted = configuration === BASE || entry.chassis.configurations.some((c) => c.id === configuration) ? configuration : primaryOf(entry.chassis)?.id;
+          const record = vehicleOmni.resolve(entry.chassis, wanted ?? BASE) ?? vehicleOmni.resolve(entry.chassis, BASE);
+          if (record) setLoaded({ state: "ready", catalog, record, savedId: entry.id, chassis: true });
+          else setLoaded({ state: "unreadable", message: "" });
+        } else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
+        else setLoaded({ state: "ready", catalog, record: entry.record, savedId: entry.id, chassis: false });
       } catch {
         if (live) setLoaded({ state: "failed" });
       }
@@ -49,9 +59,9 @@ function SheetLoader({ id }: { id: string }) {
     return () => {
       live = false;
     };
-  }, [id]);
+  }, [id, configuration]);
 
-  if (loaded.state === "ready") return <Sheet record={loaded.record} catalog={loaded.catalog} />;
+  if (loaded.state === "ready") return <Sheet record={loaded.record} catalog={loaded.catalog} savedId={loaded.savedId} configuration={loaded.chassis ? (omniLinkOf(loaded.record.omni)?.configurationId ?? BASE) : undefined} />;
   // No heading while loading: the frame names the page after the first heading it finds, which should be the unit's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (
@@ -73,7 +83,7 @@ function SheetLoader({ id }: { id: string }) {
   );
 }
 
-function Sheet({ record, catalog }: { record: VehicleRecord; catalog: Catalog }) {
+function Sheet({ record, catalog, savedId, configuration }: { record: VehicleRecord; catalog: Catalog; savedId: string; configuration?: string | undefined }) {
   const errors = useMemo(() => checkVehicle(record, catalog).filter((f) => f.level === "error").length, [record, catalog]);
   return (
     <div className="sr-page bt-sheetpage">
@@ -83,7 +93,7 @@ function Sheet({ record, catalog }: { record: VehicleRecord; catalog: Catalog })
           <Link className="bt-back" to={VEHICLE_HOME}>
             <span aria-hidden="true">&larr; </span>Your 'Mechs and vehicles
           </Link>
-          <Link className="bt-button bt-button--secondary" to={vehicleEditorHref(record.id)}>
+          <Link className="bt-button bt-button--secondary" to={vehicleEditorHref(savedId, configuration)}>
             Edit
           </Link>
           <button
