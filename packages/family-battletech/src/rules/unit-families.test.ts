@@ -27,6 +27,22 @@ describe("which families an edition builds", () => {
     for (const id of [TW, "bcr-tm", undefined, "no-such-edition"]) expect(FAMILIES.map((u) => buildsUnitType(id, u)), String(id)).toEqual(Array(FAMILIES.length).fill(true));
     expect([buildsUnitType("gothic", "mech"), buildsUnitType("gothic", "omnimech"), buildsUnitType("gothic", "vehicle")]).toEqual([true, false, false]);
   });
+  it("is true for every family the new-unit form offers where the edition keeps no list of its own, and familyOffered is the same answer", () => {
+    const offered = ["mech", "omnimech", "industrialmech", "primitive-mech", "vehicle", "support-vehicle", "aero", "protomech", "battlearmor", "infantry"];
+    for (const id of [TW, "bcr-tm"]) {
+      expect(offered.map((u) => buildsUnitType(id, u)), id).toEqual(Array(offered.length).fill(true));
+      expect(offered.map((u) => familyOffered(id, u)), id).toEqual(Array(offered.length).fill(true));
+    }
+    // Under an edition with a list of its own the list is the answer, and the new-unit form follows it.
+    for (const u of offered) expect(familyOffered(MR, u), u).toBe(buildsUnitType(MR, u));
+    expect(["protomech", "aero", "battlearmor"].map((u) => familyOffered(MR, u))).toEqual([false, false, false]);
+  });
+  it("offers each family's copy to both current editions", () => {
+    for (const family of ["aero", "support-vehicle", "battlearmor", "protomech"]) {
+      expect(copyTargets(TW, family).map((e) => e.id), family).toEqual(["bcr-tm"]);
+      expect(copyTargets("bcr-tm", family).map((e) => e.id), family).toEqual([TW]);
+    }
+  });
   it("has no second list on the ruleset", () => {
     expect(Object.keys(rulesetOf(MR))).not.toContain("unitTypes");
     expect(Object.keys(rulesetOf(TW))).not.toContain("unitTypes");

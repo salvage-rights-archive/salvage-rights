@@ -163,18 +163,16 @@ export const showEverythingOffered = (ruleset: Ruleset): boolean => ruleset.game
 /** Whether the ruleset names any eras, so that a unit has a year and an era to pick: Classic and Gothic do, the older Classic editions do not. */
 export const namesEras = (ruleset: Ruleset): boolean => ruleset.eras.length > 0;
 
-/** Whether an edition builds a unit type (a 'Mech type, or a family such as vehicle, protomech or infantry): the edition's own list says so (`Edition.unitTypes`, ready), and it is the one
- * answer for every reader: the new-unit form, the unit-type check, the type choices, a type's level and the copy to another edition. An edition the tool does not know builds what Classic does. */
+/** Whether an edition builds a unit type (a 'Mech type, or a family such as vehicle, protomech, aero or infantry): the one answer for every reader (the new-unit form, the unit-type check, the type
+ * choices, a type's level and the copy to another edition). An edition that keeps a list of its own (`Edition.ownUnitTypes`) builds what that list marks ready; any other builds every family the
+ * tool has, and so does an edition the tool does not know (it reads as Classic). */
 export function buildsUnitType(editionId: string | undefined, unitType: string): boolean {
   const edition = ALL_EDITIONS.find((e) => e.id === editionId) ?? ALL_EDITIONS.find((e) => e.id === DEFAULT_EDITION);
-  return edition?.unitTypes.some((u) => u.id === unitType && u.ready) === true;
+  return edition?.ownUnitTypes !== true || edition.unitTypes.some((u) => u.id === unitType && u.ready);
 }
 
-/** Whether the new-unit form offers a unit type (the 'Mech types and the other families: vehicle, support-vehicle, aero, protomech, battlearmor, infantry)
- * under an edition: always, unless the edition keeps a list of its own, and then only a unit type it builds (`buildsUnitType`). */
-export function familyOffered(editionId: string | undefined, unitType: string): boolean {
-  return rulesetOf(editionId).parts === undefined || buildsUnitType(editionId, unitType);
-}
+/** Whether the new-unit form offers a unit type (the 'Mech types and the other families: vehicle, support-vehicle, aero, protomech, battlearmor, infantry) under an edition: the one answer, `buildsUnitType`. */
+export const familyOffered = (editionId: string | undefined, unitType: string): boolean => buildsUnitType(editionId, unitType);
 
 /** Whether the ruleset's edition has the chassis part, body type or construction option: always, unless the edition keeps a list of its own. */
 export const partListed = (kind: string, key: string, ruleset: Ruleset): boolean => ruleset.parts === undefined || ruleset.parts.has(`${kind}:${key}`);
