@@ -580,7 +580,11 @@ describe("the equipment limits the book names for vehicles", () => {
     expect(one(["guardian-ecm-suite-is", "guardian-ecm-suite-is"]).map((f) => f.cite)).toEqual([{ book: BOOK, page: 136 }]);
     expect(one(["tag-is", "tag-is"]).map((f) => f.cite)).toEqual([{ book: BOOK, page: 147 }]);
     expect(one(["targeting-computer-is", "targeting-computer-is"]).map((f) => f.cite)).toEqual([{ book: BOOK, page: 148 }]);
+    // A Light TAG counts toward the one TAG (owner ruling 2026-12-03, as for a 'Mech): the vehicle check reads the same list.
+    expect(one(["tag-is", "light-tag-clan"]).map((f) => f.cite)).toEqual([{ book: BOOK, page: 147 }]);
+    expect(one(["light-tag-clan", "light-tag-clan"]).map((f) => f.cite)).toEqual([{ book: BOOK, page: 147 }]);
     expect(one(["tag-is", "guardian-ecm-suite-is", "targeting-computer-is"])).toEqual([]);
+    expect(said(build(TW, { motive: "tracked", tons: 100, cruise: 3 }, [["f", "tag-is"], ["f", "light-tag-clan"]]), "equipment", "error").filter((f) => f.message.includes("too many"))).toEqual([]);
     expect(said(build(TW, { motive: "tracked", tons: 100, cruise: 3 }, [["f", "tag-is"], ["f", "tag-is"]]), "equipment", "error").filter((f) => f.message.includes("too many"))).toEqual([]);
   });
   it("weighs a targeting computer from the direct-fire weapons on the vehicle: 1 ton for every 4 tons of them, Inner Sphere", () => {

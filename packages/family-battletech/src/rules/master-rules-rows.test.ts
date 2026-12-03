@@ -92,12 +92,22 @@ describe("the items only the book prints", () => {
     expect(found[0]?.where).toEqual({ mountId: "t" });
     expect(errors({ ...record, editionId: EDITION })).toEqual([]);
   });
-  it("are an error on a 'Mech under the edition, citing the page that prints the row", () => {
-    const record = under(EDITION, "inner-sphere", { mounts: [mount("t", "long-tom-artillery-is", "RT", null)] });
-    const found = runChecks(record, catalog).filter((f) => f.check === "unit-type" && f.level === "error");
-    expect(found.map((f) => f.message)).toEqual(["t is not equipment a BattleMech may mount."]);
-    // The row now cites the current book, which the runner drops from a record of another edition.
-    expect(found[0]?.cite).toBeUndefined();
+  it("are an error on a 'Mech under the edition, citing the page of the book's list that offers the row (122 Inner Sphere, 123 Clan)", () => {
+    for (const [id, base, printed] of [["long-tom-artillery-is", "inner-sphere", 122], ["long-tom-artillery-clan", "clan", 123]] as const) {
+      const record = under(EDITION, base, { mounts: [mount("t", id, "RT", null)] });
+      const found = runChecks(record, catalog).filter((f) => f.check === "unit-type" && f.level === "error");
+      expect(found.map((f) => f.message), id).toEqual(["t is not equipment a BattleMech may mount."]);
+      expect(found[0]?.cite, id).toEqual({ book: BOOK, page: printed });
+    }
+    // A current edition keeps the row's own cite (the current book), which names no page of this book.
+    const current = under("total-warfare", "inner-sphere", { mounts: [mount("t", "long-tom-artillery-is", "RT", null)] });
+    expect(runChecks(current, catalog).filter((f) => f.check === "unit-type" && f.level === "error")[0]?.cite?.book).toBe("Tactical Operations: Advanced Units and Equipment");
+  });
+  it("match the Long Tom Artillery and its ammunition from an import under a current edition", () => {
+    expect(catalog.match("Long Tom Artillery", "inner-sphere", "total-warfare")?.id).toBe("long-tom-artillery-is");
+    expect(catalog.match("Long Tom Artillery", "clan", "total-warfare")?.id).toBe("long-tom-artillery-clan");
+    expect(catalog.match("Long Tom Artillery Ammo", "inner-sphere", "total-warfare")?.id).toBe("ammo-long-tom-artillery-is");
+    expect(catalog.match("Long Tom Artillery Ammo", "clan", "total-warfare")?.id).toBe("ammo-long-tom-artillery-clan");
   });
   it("never match a name from an import under a current edition", () => {
     expect(catalog.match("Precision Autocannon Ammo", "clan")).toBeUndefined();

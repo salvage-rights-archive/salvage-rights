@@ -39,6 +39,8 @@ export interface Ruleset {
   cost: boolean;
   /** An edition that offers only what its book lists: the catalog ids it lists. Absent: no list, every row of the game is offered. */
   equipment?: ReadonlySet<string>;
+  /** The printed page of the book's list that offers each of those rows (`listedPage`). */
+  equipmentPages?: ReadonlyMap<string, number>;
   /** The same for chassis parts, body types and construction options, as `kind:key` (data/chassis.ts PARTS_IN_EDITION). Absent: every part. */
   parts?: ReadonlySet<string>;
   /** The page that lists the game's equipment, cited once for membership. */
@@ -106,6 +108,7 @@ export const MASTER_RULES_REVISED: Ruleset = {
   techBases: ["inner-sphere", "clan"],
   dated: false,
   equipment: new Set([...MASTER_RULES_REVISED_LIST, ...MASTER_RULES_REVISED_VEHICLE_LIST].map(([id]) => id)),
+  equipmentPages: new Map([...MASTER_RULES_REVISED_LIST, ...MASTER_RULES_REVISED_VEHICLE_LIST].map(([id, printed]): [string, number] => [id, printed])),
   parts: new Set((PARTS_IN_EDITION["master-rules-revised"] ?? []).map(([part]) => part)),
   rules: MASTER_RULES_REVISED_RULES,
 };
@@ -144,6 +147,9 @@ export const listed = (games: readonly GameId[] | undefined, ruleset: Ruleset): 
 
 /** Whether the ruleset's edition lists the catalog row: always, unless the edition keeps a list of its own. */
 export const rowListed = (id: string, ruleset: Ruleset): boolean => ruleset.equipment === undefined || ruleset.equipment.has(id);
+
+/** The printed page of the edition's book whose list offers the row, or undefined where the edition has no list or does not list the row. */
+export const listedPage = (id: string, ruleset: Ruleset): number | undefined => ruleset.equipmentPages?.get(id);
 
 /** Whether a record of the edition may have the catalog row at all: the edition lists it, and a row only some editions print (`onlyEditions`) names this one.
  * Every place that offers or accepts catalog rows asks this, not `rowListed` alone. */

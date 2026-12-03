@@ -28,7 +28,7 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
-import { buildsUnitType, lendsStarLeague, listed, partListed, rowListed, rowOffered, RULESETS, rulesetOf } from "../data/rulesets";
+import { buildsUnitType, lendsStarLeague, listed, listedPage, partListed, rowListed, rowOffered, RULESETS, rulesetOf } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
 import { editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
@@ -1005,7 +1005,9 @@ function unitTypeCheck({ record, catalog }: CheckInput): Finding[] {
   for (const mount of record.mounts) {
     const row = rowOf(catalog, record, mount);
     if (row && !mountableOn(row, type.unit)) {
-      add(`${mount.name} is not equipment a ${type.label} may mount.`, row.cite, { mountId: mount.id, location: mount.location ?? undefined });
+      // Under an edition with a list of its own the page that offers the row names it (the row's own cite is a current book's, which the runner would drop from a record of this edition).
+      const listed = listedPage(row.id, ruleset);
+      add(`${mount.name} is not equipment a ${type.label} may mount.`, ruleset.rules !== undefined && listed !== undefined ? { book: ruleset.rules.book, page: listed } : row.cite, { mountId: mount.id, location: mount.location ?? undefined });
     }
   }
   const rules = type.industrial;
