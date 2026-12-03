@@ -40,6 +40,7 @@ import LevelSelect from "./editor/LevelSelect";
 import TypeSelect from "./editor/TypeSelect";
 import ArmorPanel from "./editor/ArmorPanel";
 import CopyEdition from "./editor/CopyEdition";
+import { importNotes, notesTitleOf } from "./editor/copyNotes";
 import LeaveConfirm from "./editor/LeaveConfirm";
 import { copyChassisToEdition, copyState, copyToEdition } from "../rules/copy-edition";
 import type { Lack } from "../rules/copy-edition";
@@ -1309,15 +1310,4 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
       {blocker.state === "blocked" && <LeaveConfirm proceed={blocker.proceed} reset={blocker.reset} />}
     </div>
   );
-}
-
-/** What the notes under the unit are called: "Import notes", or the title the page that opened this one gave them (a copy's). */
-function notesTitleOf(state: unknown): string {
-  const title = typeof state === "object" && state !== null && "notesTitle" in state ? (state as { notesTitle: unknown }).notesTitle : undefined;
-  return typeof title === "string" && title !== "" ? title : "Import notes";
-}
-
-function importNotes(state: unknown): string[] {
-  const notes = typeof state === "object" && state !== null && "notes" in state ? (state as { notes: unknown }).notes : undefined;
-  return Array.isArray(notes) ? notes.filter((n): n is string => typeof n === "string") : [];
 }

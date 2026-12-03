@@ -2,8 +2,8 @@
 // (for Undo and Redo) lives here, everything else is derived from the current record, and each panel gets what it shows and an `onEdit(change)` callback.
 // What is saved may also be an OmniVehicle chassis: the page then holds the chassis, shows the base or one configuration as an ordinary vehicle, and writes
 // each edit back into the base or that configuration (rules/omni-core.ts `applyEditToDoc`), with the tabs, comparison and breakage readout the 'Mech editor shares.
-import { useEffect, useMemo, useState } from "react";
-import { Link, useSearchParams } from "react-router";
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
+import { Link, useLocation, useNavigate, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import type { Finding } from "../../rules/checks";
@@ -15,6 +15,11 @@ import { vehicleChassisFindings, vehicleOmni, vehiclePodSpace } from "../../rule
 import type { VehicleChassis } from "../../rules/vehicle/omni";
 import { vehicleTally } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
+import { copyState, copyTargets } from "../../rules/copy-edition";
+import type { Lack } from "../../rules/copy-edition";
+import { copyVehicleChassisToEdition, copyVehicleToEdition } from "../../rules/vehicle/copy";
+import CopyEdition from "../editor/CopyEdition";
+import { cameFromCopy, importNotes, notesTitleOf } from "../editor/copyNotes";
 import FindingsPanel from "../editor/FindingsPanel";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { BaseBreaks, CompareView, ConfigurationBar, OMNI_PANEL_ID, omniTabId } from "../editor/OmniBar";
@@ -24,13 +29,14 @@ import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import VehicleBoundary from "./VehicleBoundary";
 import VehicleOfficialPanel, { VehicleOfficialBadge } from "./VehicleOfficial";
 import { ArmorPanel, EnginePanel, EquipmentPanel, HeatPanel, IdentityPanel, locationFieldId, mountDomId } from "./VehicleParts";
-import { VEHICLE_HOME, vehicleSheetHref } from "./routes";
+import { VEHICLE_HOME, vehicleEditorHref, vehicleSheetHref } from "./routes";
 import { VEHICLE_COMPARE, VehiclePodSpace, podSpaceText, vehicleCompareNote } from "./VehiclePodSpace";
 import type { VehicleOnEdit } from "./edit";
 import { downloadVehicle, openVehicleStorage } from "./storage";
 import type { VehicleStorage } from "./storage";
 import "./vehicle.scss";
-import { bvLabel, bvSpelled } from "../../data/editions";
+import { bvLabel, bvSpelled, editionName } from "../../data/editions";
+import { vehicleBookOf, figureNotes, pageOf } from "./book";
 
 /** What the editor holds: a plain vehicle, or an OmniVehicle chassis whose selected configuration (or base) is shown as a record. */
 type Doc = VehicleRecord | VehicleChassis;
@@ -123,6 +129,20 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
   const [selected, setSelected] = useState<string>(() => (isOmni(initial) ? (startAt === BASE || initial.configurations.some((c) => c.id === startAt) ? (startAt ?? BASE) : (primaryOf(initial)?.id ?? BASE)) : ""));
   const [comparing, setComparing] = useState(false);
   const [alert, setAlert] = useState("");
+  const [copying, setCopying] = useState(false);
+  const navigate = useNavigate();
+  // What the page that opened this editor said (a copy's notes): shown under the unit, as the 'Mech editor shows an import's.
+  const routedState = useLocation().state;
+  const notes = importNotes(routedState);
+  const notesTitle = notesTitleOf(routedState);
+  const notesId = useId();
+  const copyHintId = useId();
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  const fromCopy = cameFromCopy(routedState);
+  useEffect(() => {
+    // A copy opens at its heading, so a screen reader starts on the copy and not on the button that made it.
+    if (fromCopy) headingRef.current?.focus();
+  }, [fromCopy]);
 
   const chassis = isOmni(doc) ? doc : undefined;
   // The record the page shows: the plain vehicle, or the selected configuration (or the base) resolved from the chassis.
@@ -181,6 +201,31 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
     setStatus("Made an OmniVehicle: the items the books bar from pods are the base, and the other weapons and equipment are the Prime's pods.");
   };
 
+  /** What another edition lacks of what is saved (a chassis as a whole), and the copy under it, saved and opened in its own editor. */
+  const copyLacks = useCallback((target: string): Lack[] => (isOmni(doc) ? copyVehicleChassisToEdition(doc, target, catalog).lacks : copyVehicleToEdition(doc, target, catalog).lacks), [doc, catalog]);
+  const copyTo = async (target: string) => {
+    setCopying(false);
+    let id: string;
+    let lacks: Lack[];
+    try {
+      if (isOmni(doc)) {
+        const made = copyVehicleChassisToEdition(doc, target, catalog);
+        id = made.chassis.id;
+        lacks = made.lacks;
+        await storage.saveChassis(made.chassis);
+      } else {
+        const made = copyVehicleToEdition(doc, target, catalog);
+        id = made.record.id;
+        lacks = made.lacks;
+        await storage.save(made.record);
+      }
+    } catch {
+      setAlert(STORAGE_WRITE_FAILED);
+      return;
+    }
+    void navigate(vehicleEditorHref(id), { state: copyState(record.editionId, target, lacks) });
+  };
+
   const findings = useMemo(() => [...checkVehicle(record, catalog), ...(chassis ? vehicleChassisFindings(chassis) : [])], [record, chassis, catalog]);
   const tally = useMemo(() => vehicleTally(record, catalog), [record, catalog]);
 
@@ -198,7 +243,8 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
           <Link className="bt-back" to={VEHICLE_HOME}>
             <span aria-hidden="true">&larr; </span>Your 'Mechs and vehicles
           </Link>
-          <h1 tabIndex={-1}>{title || "Unnamed vehicle"}</h1>
+          <h1 ref={headingRef} tabIndex={-1}>{title || "Unnamed vehicle"}</h1>
+          {vehicleBookOf(record.editionId) !== undefined && <p className="bt-hint">Built under: {editionName(record.editionId)}</p>}
           <p>
             <VehicleOfficialBadge record={record} />
           </p>
@@ -231,6 +277,17 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
               Make Omni
             </button>
           )}
+          {/* Copies what is saved, so it waits for Save: the copy opens in its own editor. Offered only where another edition builds vehicles. */}
+          {copyTargets(record.editionId, "vehicle").length > 0 && (
+            <button type="button" className="bt-button bt-button--secondary" disabled={dirty} aria-describedby={dirty ? copyHintId : undefined} onClick={() => { setCopying(true); }}>
+              Copy to another edition
+            </button>
+          )}
+          {dirty && (
+            <span id={copyHintId} className="sr-visually-hidden">
+              Save first: the copy is made from what is saved
+            </span>
+          )}
           <button type="button" className="bt-weight__toggle" aria-expanded={weightOpen} aria-controls="vehicle-weight-lines" onClick={() => { setWeightOpen(!weightOpen); }}>
             {weightText}
           </button>
@@ -254,6 +311,16 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
           </ul>
         )}
         {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+        {notes.length > 0 && (
+          <details className="bt-notes" aria-labelledby={notesId}>
+            <summary id={notesId}>{notesTitle}</summary>
+            <ul>
+              {notes.map((note, index) => (
+                <li key={index}>{note}</li>
+              ))}
+            </ul>
+          </details>
+        )}
       </div>
 
       {chassis && (
@@ -296,6 +363,20 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
         <EquipmentPanel record={record} catalog={catalog} onEdit={onEdit} />
       </div>
 
+      {copying && (
+        <CopyEdition
+          name={chassis ? chassis.name.chassis || "this OmniVehicle" : title || "this vehicle"}
+          editionId={record.editionId}
+          family="vehicle"
+          lacksFor={copyLacks}
+          onCopy={(target) => {
+            void copyTo(target);
+          }}
+          onClose={() => {
+            setCopying(false);
+          }}
+        />
+      )}
       {blocker.state === "blocked" && <LeaveConfirm proceed={blocker.proceed} reset={blocker.reset} />}
     </div>
   );
@@ -307,6 +388,8 @@ function FiguresPanel({ record, catalog, chassis }: { record: VehicleRecord; cat
   const cost = useMemo(() => vehicleCost(record, catalog), [record, catalog]);
   const space = useMemo(() => (chassis ? vehiclePodSpace(chassis, catalog) : undefined), [chassis, catalog]);
   const [open, setOpen] = useState(false);
+  // Under an edition with a vehicle book of its own the cost lines name that book's pages and the notes say what the book does not price or value.
+  const book = vehicleBookOf(record.editionId);
   return (
     <section className="bt-panel" aria-labelledby="vehicle-figures">
       <h2 id="vehicle-figures">{chassis ? "Pod space and cost" : `${bvSpelled(record.editionId, "vehicle")} and cost`}</h2>
@@ -314,9 +397,10 @@ function FiguresPanel({ record, catalog, chassis }: { record: VehicleRecord; cat
         {space !== undefined ? <strong>{podSpaceText(space, record.turret && record.motive !== "vtol")}</strong> : <strong>{`${bvLabel(record.editionId, "vehicle")} ${(bv?.total ?? 0).toLocaleString("en-US")}`}</strong>}
         {`${space !== undefined ? ". Cost of the base " : ", "}${cost.total.toLocaleString("en-US")} C-bills`}
       </p>
-      {space !== undefined && <p className="bt-hint">{`The base has no ${bvLabel(record.editionId, "vehicle")}: it is not a legal unit until a configuration fills its pods (TechManual p. 95).`}</p>}
-      {bv !== undefined && !bv.complete && <p className="bt-hint">{`Not counted, no printed Battle Value: ${bv.unvalued.join(", ")}.`}</p>}
-      {cost.unpriced.length > 0 && <p className="bt-hint">{`Not priced: ${cost.unpriced.map((u) => `${u.name} (${u.why})`).join("; ")}.`}</p>}
+      {space !== undefined && <p className="bt-hint">{`The base has no ${bvLabel(record.editionId, "vehicle")}: it is not a legal unit until a configuration fills its pods (${book === undefined ? "TechManual p. 95" : pageOf(book, book.omniPage)}).`}</p>}
+      {figureNotes(bv, cost, bvLabel(record.editionId, "vehicle"), book !== undefined).map((note) => (
+        <p key={note} className="bt-hint">{note}</p>
+      ))}
       <button type="button" className="bt-weight__toggle" aria-expanded={open} aria-controls="vehicle-figure-lines" onClick={() => { setOpen(!open); }}>
         {open ? "Hide the steps" : "Show the steps"}
       </button>
@@ -326,7 +410,7 @@ function FiguresPanel({ record, catalog, chassis }: { record: VehicleRecord; cat
             <li key={`bv-${line.label}`} className="bt-hint">{`${line.label}: ${String(line.value)}${line.note ? ` (${line.note})` : ""}`}</li>
           ))}
           {cost.lines.map((line) => (
-            <li key={`c-${line.label}`} className="bt-hint">{`${line.label}: ${line.cost === 0 ? "" : `${Math.round(line.cost).toLocaleString("en-US")} = `}${line.how}`}</li>
+            <li key={`c-${line.label}`} className="bt-hint">{`${line.label}: ${line.cost === 0 ? "" : `${Math.round(line.cost).toLocaleString("en-US")} = `}${line.how}${book === undefined ? "" : ` (${pageOf(book, line.cite.page)})`}`}</li>
           ))}
         </ul>
       )}
