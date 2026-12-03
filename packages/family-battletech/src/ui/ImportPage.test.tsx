@@ -212,11 +212,13 @@ describe("Import from Mordel", () => {
       expect(state.notes.some((note) => note.startsWith("Rules level set to"))).toBe(false);
     });
 
-    it("imports a ProtoMech, which the edition does not build, under Total Warfare, with a note that says so", async () => {
+    it("imports a ProtoMech under the edition, with no year, no era and level Standard, and says nothing of a rules level", async () => {
       const { storage, state } = await start(PROTO, "pm 14");
       const [entry] = await (await openProtoStorage()).list();
-      expect(entry?.record).toMatchObject({ editionId: "total-warfare" });
-      expect(state.notes).toContain("Master Rules, Revised does not build ProtoMechs, so this one is imported under Total Warfare / TechManual.");
+      expect(entry?.record).toMatchObject({ editionId: "master-rules-revised", year: null, rulesLevel: "standard" });
+      expect(entry?.record?.era).toBeUndefined();
+      expect(state.notes.some((note) => note.startsWith("Rules level set to"))).toBe(false);
+      expect(state.notes.some((note) => note.includes("does not build"))).toBe(false);
       expect(await storage.getEdition()).toBe("master-rules-revised");
     });
 

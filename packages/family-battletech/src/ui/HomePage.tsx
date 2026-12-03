@@ -359,14 +359,14 @@ export default function HomePage() {
   const aeroRow = aeroPicked?.row;
 
   // The ProtoMech the current rules build (Clan only, from its prototype years), offered where the level, year and era allow it (hidden, never marked).
-  const protoOptions = !familyOffered(edition, "protomech") ? [] : protoNewOptions({ rulesLevel: level, year: yearTyped, era: eraChosen?.id, clanOffered: offeredBases.some(([value]) => value === "clan") });
+  const protoOptions = !familyOffered(edition, "protomech") ? [] : protoNewOptions({ rulesLevel: level, year: yearTyped, era: eraChosen?.id, clanOffered: offeredBases.some(([value]) => value === "clan"), editionId: edition });
   const protoPicked = protoOptions.some((option) => option.id === protoType);
   // Infantry is Level Two (Total Warfare p. 9): not offered at Introductory.
   const infantryOffered = familyOffered(edition, "infantry") && levelAtLeast(level ?? "standard", "standard");
   const infantryPicked = infantryWanted && infantryOffered;
   const buildProto = async () => {
     if (!storage || !draft.chassis.trim() || missing !== "") return;
-    const made = newProtoRecord({ chassis: draft.chassis.trim(), model: draft.model.trim(), tons: protoTons, walk: protoWalk, year: yearTyped, ...(eraChosen ? { era: eraChosen.id } : {}), rulesLevel: level });
+    const made = newProtoRecord({ chassis: draft.chassis.trim(), model: draft.model.trim(), tons: protoTons, walk: protoWalk, year: yearTyped, ...(eraChosen ? { era: eraChosen.id } : {}), rulesLevel: level, editionId: edition });
     const protoStorage = await openProtoStorage().catch(() => undefined);
     if (!protoStorage || !(await attempt(STORAGE_WRITE_FAILED, () => protoStorage.save(made)))) return;
     void navigate(protoEditorHref(made.id));

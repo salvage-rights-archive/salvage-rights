@@ -20,8 +20,8 @@ beforeAll(async () => {
 });
 
 describe("which families an edition builds", () => {
-  it("is the edition's own ready list: Master Rules, Revised builds the BattleMech, the OmniMech and the combat vehicle", () => {
-    expect(["mech", "omnimech", "industrialmech", "vehicle", "protomech", "infantry"].map((id) => buildsUnitType(MR, id))).toEqual([true, true, false, true, false, false]);
+  it("is the edition's own ready list: Master Rules, Revised builds the BattleMech, the OmniMech, the combat vehicle and the ProtoMech", () => {
+    expect(["mech", "omnimech", "industrialmech", "vehicle", "protomech", "infantry"].map((id) => buildsUnitType(MR, id))).toEqual([true, true, false, true, true, false]);
   });
   it("is every 'Mech type and each listed family for the current editions, one 'Mech for Gothic, and Classic's for an edition it does not know", () => {
     for (const id of [TW, "bcr-tm", undefined, "no-such-edition"]) expect(FAMILIES.map((u) => buildsUnitType(id, u)), String(id)).toEqual(Array(FAMILIES.length).fill(true));
@@ -35,10 +35,10 @@ describe("which families an edition builds", () => {
     }
     // Under an edition with a list of its own the list is the answer, and the new-unit form follows it.
     for (const u of offered) expect(familyOffered(MR, u), u).toBe(buildsUnitType(MR, u));
-    expect(["protomech", "aero", "battlearmor"].map((u) => familyOffered(MR, u))).toEqual([false, false, false]);
+    expect(["protomech", "aero", "battlearmor"].map((u) => familyOffered(MR, u))).toEqual([true, false, false]);
   });
   it("offers each family's copy to both current editions", () => {
-    for (const family of ["aero", "support-vehicle", "battlearmor", "protomech"]) {
+    for (const family of ["aero", "support-vehicle", "battlearmor"]) {
       expect(copyTargets(TW, family).map((e) => e.id), family).toEqual(["bcr-tm"]);
       expect(copyTargets("bcr-tm", family).map((e) => e.id), family).toEqual([TW]);
     }

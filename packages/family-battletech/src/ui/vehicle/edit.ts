@@ -17,8 +17,8 @@ import { tidy } from "../../rules/walk";
 export type VehicleChange = (draft: VehicleRecord) => void;
 export type VehicleOnEdit = (change: VehicleChange, field?: string) => void;
 
-/** What the page says when the copy to another edition cannot be made (the saved unit is as it was; a failed save is `STORAGE_WRITE_FAILED`). */
-export const COPY_FAILED = "We could not make that copy, so nothing was saved.";
+// The sentence a failed copy gives is shared with the other families (ui/editor/copyNotes.ts).
+export { COPY_FAILED } from "../editor/copyNotes";
 
 /** A copy of a vehicle or an OmniVehicle chassis under another edition, made but not yet saved: its id, what the edition lacks, and how to save it. Making it can fail on its own, apart from saving it. */
 export interface MadeCopy {
