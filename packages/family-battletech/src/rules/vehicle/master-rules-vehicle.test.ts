@@ -543,14 +543,7 @@ describe("the equipment limits the book names for vehicles", () => {
   });
 });
 
-describe("OmniVehicles (p. 129)", () => {
-  it("are said not to be worked out, since the vehicle record has no pods and no fixed turret weight", () => {
-    const omni = { ...under({ motive: "tracked", tons: 20, cruise: 5 }), omni: {} };
-    const found = said(omni, "omni");
-    expect(found.map((f) => [f.level, f.cite])).toEqual([["note", { book: BOOK, page: 129 }]]);
-    expect(said(under({ motive: "tracked", tons: 20, cruise: 5 }), "omni")).toEqual([]);
-  });
-});
+// OmniVehicles under the book (p. 129) are tested in master-rules-omni.test.ts.
 
 describe("a sound vehicle under the book", () => {
   // 20-ton tracked, Cruising 5: rating 100 (3.0 on the table) x 1.5 = 4.5. Structure 2.0, controls 1.0, a medium laser 1, a machine gun 0.5 and its half-ton bin 0.5: 9.5 tons

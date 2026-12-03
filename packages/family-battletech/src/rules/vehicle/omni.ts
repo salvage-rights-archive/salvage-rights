@@ -222,13 +222,14 @@ function defaultFixed(record: VehicleRecord, catalog: Catalog): string[] {
 }
 
 /**
- * Whether a vehicle may be built Omni here: only a combat vehicle motive type (a support vehicle's is its own, later, plan), and not under an edition whose book has vehicle rules of its
- * own (Master Rules, Revised, p. 129, which is a later task). The form, Make Omni and the check read this. Support vehicles keep the omni modification of their own record.
+ * Whether a vehicle may be built Omni here: only a combat vehicle motive type (a support vehicle's is its own, later, plan). Under an edition whose book has vehicle rules of its own
+ * (Master Rules, Revised) it is any of the types that book builds: p. 127 offers the choice of an OmniVehicle or a standard one for every type, and p. 129 applies the OmniMech pod rules.
+ * The form, Make Omni and the check read this. Support vehicles keep the omni modification of their own record.
  */
 export function vehicleAllowed(record: Pick<VehicleRecord, "motive" | "editionId">): Allowed {
   if (motiveOf(record.motive) === undefined) return { ok: false, why: "Only a combat vehicle can be built as an OmniVehicle here; this motive type is not one", cite: tm(FIGURES.pages.alternate) };
   const book = rulesetOf(record.editionId).rules;
-  if (book?.vehicle !== undefined) return { ok: false, why: `OmniVehicles under ${book.name} are not built yet` };
+  if (book?.vehicle !== undefined && !book.vehicle.motives.includes(record.motive)) return { ok: false, why: `${book.name} does not build this type of vehicle, so it has no OmniVehicle of it`, cite: { book: book.book, page: book.vehicle.checkPages["type"] ?? book.vehicle.omni.page } };
   return { ok: true };
 }
 
@@ -263,13 +264,15 @@ export const vehicleOmni: OmniFamily<VehicleRecord, VehicleChassis> = {
 /** What the equipment in a turret weighs, ammunition left out (p. 108), against what its fixed weight holds: ten times the turret. undefined without a turret or without a fixed weight. */
 export function turretLoad(record: VehicleRecord, catalog: Catalog): { tons: number; capacity: number } | undefined {
   if (!record.turret || record.motive === "vtol" || record.turretTons === undefined) return undefined;
-  const countsAmmo: boolean = FIGURES.turretCountsAmmo;
+  // The edition's book says its own: a 2-ton turret holds 20 tons (Master Rules, Revised p. 129); TechManual's is in `OMNI_VEHICLE_FIGURES` (p. 108).
+  const figures = rulesetOf(record.editionId).rules?.vehicle?.omni ?? FIGURES;
+  const countsAmmo: boolean = figures.turretCountsAmmo;
   const tons = record.mounts.reduce((sum, m) => {
     if (m.location !== "t") return sum;
     const facts = itemFacts(m, record, catalog);
     return facts.ammo && !countsAmmo ? sum : sum + (facts.tons ?? 0);
   }, 0);
-  return { tons: tidy(tons), capacity: tidy(record.turretTons * FIGURES.turretCapacity) };
+  return { tons: tidy(tons), capacity: tidy(record.turretTons * figures.turretCapacity) };
 }
 
 /** The pod space of a base record: the tons its fixed parts leave, the item slots left, and how much of the tons the turret may take. */
@@ -368,7 +371,8 @@ const tonsText = (x: number): string => `${String(tidy(x))} ${tidy(x) === 1 ? "t
 const slotsText = (n: number): string => `${String(n)} item slot${n === 1 ? "" : "s"}`;
 
 /**
- * What is wrong, or worth saying, about a vehicle's Omni side, under TechManual (an edition with a vehicle book of its own has its own, later, rules). A record with no `omni` says only
+ * What is wrong, or worth saying, about a vehicle's Omni side. The cites are TechManual's; under an edition with a vehicle book of its own (Master Rules, Revised) the check runner puts that book's
+ * page in their place (`EditionVehicleRules.checkPages`, p. 129), and the turret's capacity and what counts against it come from the edition's data (`turretLoad`). A record with no `omni` says only
  * that it carries a fixed turret weight when it has no chassis to give it one. A record marked Omni with no whole link is on no chassis. Every other check of the vehicle runs on the record as
  * it is: a configuration is an ordinary vehicle.
  */
@@ -383,7 +387,8 @@ export function omniFindings(record: VehicleRecord, catalog: Catalog): Finding[]
     out.push(finding("omni-unit-type", "error", "Only a combat vehicle is built as an OmniVehicle here; this motive type is not one (a support vehicle's Omni design is its own).", { where: { field: "motive" }, cite: tm(FIGURES.pages.alternate) }));
   }
   if (link === undefined) {
-    out.push(finding("omni-detached", "note", "This vehicle is marked Omni but is not on a chassis, so it has no base and no pods. Make Omni splits it into a base and a Prime; its cost keeps the Omni factor either way.", { where: { field: "omni" }, cite: tm(FIGURES.pages.base) }));
+    const factor = rulesetOf(record.editionId).rules?.vehicle?.omni.costFactor ?? true;
+    out.push(finding("omni-detached", "note", `This vehicle is marked Omni but is not on a chassis, so it has no base and no pods. Make Omni splits it into a base and a Prime${factor ? "; its cost keeps the Omni factor either way" : ""}.`, { where: { field: "omni" }, cite: tm(FIGURES.pages.base) }));
     return out;
   }
   if (record.heatSinks.count < link.baseHeatSinks) {
@@ -408,6 +413,8 @@ export function omniFindings(record: VehicleRecord, catalog: Catalog): Finding[]
     out.push(finding("omni-pod-space", "note", `Pod space: ${tonsText(space.tons)}, ${slotsText(space.items)}${turret && load !== undefined ? `, with up to ${tonsText(space.turretTons)} of it in the turret` : ""}.`, { cite: tm(FIGURES.pages.turret) }));
   }
   // Omni technology is one row for every Omni unit: Inner Sphere 3052, Clan 2856 (production), prototypes about 2854 (TechManual p. 292; Interstellar Operations: Alternate Eras p. 45).
+  // An edition with a book of its own names no year (Master Rules, Revised), so there is nothing to date.
+  if (rulesetOf(record.editionId).rules?.vehicle !== undefined) return out;
   const clan = record.techBase === "clan";
   const phase = phaseIn(clan ? OMNI_TECHNOLOGY.clanAvailability : OMNI_TECHNOLOGY.availability, clan ? OMNI_TECHNOLOGY.clanPrototypeYear : undefined, windowOf(record));
   const dates = clan ? `Clan ${String(OMNI_TECHNOLOGY.clanAvailability[0]?.from)}, prototypes about ${String(OMNI_TECHNOLOGY.clanPrototypeYear)}` : `Inner Sphere ${String(OMNI_TECHNOLOGY.availability[0]?.from)}`;
