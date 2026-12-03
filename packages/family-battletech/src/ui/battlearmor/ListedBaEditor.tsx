@@ -92,17 +92,13 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
                 ))}
                 <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${page(pages.cost)})`}</li>
                 <li>{bv.unvalued.length > 0 ? `${label}: the book prints none.` : `${label} ${String(bv.total)} (${page(pages.bv)})`}</li>
+                {suit.notes.map((note) => (
+                  <li key={note.text} className="bt-readout__note">{`${note.text} (${page(note.page)})`}</li>
+                ))}
+                {(bv.notes ?? []).map((note) => (
+                  <li key={note} className="bt-readout__note">{note}</li>
+                ))}
               </ul>
-              {(suit.notes.length > 0 || (bv.notes ?? []).length > 0) && (
-                <ul className="bt-list">
-                  {suit.notes.map((note) => (
-                    <li key={note.text}>{`${note.text} (${page(note.page)})`}</li>
-                  ))}
-                  {(bv.notes ?? []).map((note) => (
-                    <li key={note}>{note}</li>
-                  ))}
-                </ul>
-              )}
             </>
           )}
         </section>

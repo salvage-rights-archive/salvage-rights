@@ -150,6 +150,12 @@ a.bt-button {
   padding: 0;
 }
 
+// A note line under the figures of the infantry and battle armor editors: set apart from the figure above and from the next note.
+.bt-readout .bt-readout__note {
+  margin-top: var(--sr-space-2);
+  color: var(--sr-ink-muted);
+}
+
 // The configurations of a saved OmniMech, opened under its row.
 .bt-row__configs {
   flex: 1 1 100%;

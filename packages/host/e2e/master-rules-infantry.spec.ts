@@ -178,3 +178,38 @@ test("the infantry and battle armor screens under the edition have no axe violat
     await noSidewaysScroll(page, path);
   }
 });
+
+/** The gaps in pixels between each figure line from the Battle Value line on (the note lines) and the line above it, in a figures panel. */
+async function noteGaps(page: Page, panel: string): Promise<number[]> {
+  await expectPage(page.getByRole("region", { name: panel })).toContainText("BV1");
+  return page.getByRole("region", { name: panel }).locator("li").evaluateAll((items) => {
+    const boxes = items.map((li) => ({ text: li.textContent ?? "", box: li.getBoundingClientRect() }));
+    const at = boxes.findIndex((b) => /^BV1 /.test(b.text));
+    return boxes.slice(at + 1).map((b, i) => b.box.top - (boxes[at + i]?.box.bottom ?? 0));
+  });
+}
+
+test("the note lines in the figures panels are set apart from the figures and from each other, in both themes at 320 px", async ({ page }) => {
+  test.setTimeout(240_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  const platoon = await startPlatoon(page, "Note Platoon", "Foot platoon, rifles", "Clan");
+  await startSuit(page, "Note Suit", "Kage", "Inner Sphere");
+  await page.getByLabel("Weapon set").selectOption({ label: "Compact TAG" });
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  const suitId = new URL(page.url()).searchParams.get("id") ?? "";
+  for (const theme of ["Light", "Dark"] as const) {
+    await chooseTheme(page, theme);
+    await page.goto(`${DEV}${platoon}`);
+    const platoonGaps = await noteGaps(page, "Platoon figures");
+    expect(platoonGaps.length, `the platoon notes in the ${theme} theme`).toBeGreaterThanOrEqual(1);
+    for (const gap of platoonGaps) expect(gap, `a platoon note's gap in the ${theme} theme`).toBeGreaterThanOrEqual(8);
+    await scan(page, theme, "the platoon editor with its notes");
+    await page.goto(`${DEV}${CLASSIC}/battlearmor-editor?id=${encodeURIComponent(suitId)}`);
+    const suitGaps = await noteGaps(page, "Suit figures");
+    expect(suitGaps.length, `the suit notes in the ${theme} theme`).toBeGreaterThanOrEqual(2);
+    for (const gap of suitGaps) expect(gap, `a suit note's gap in the ${theme} theme`).toBeGreaterThanOrEqual(8);
+    await scan(page, theme, "the suit editor with its notes");
+    await noSidewaysScroll(page, "the suit editor at 320 px");
+  }
+});
