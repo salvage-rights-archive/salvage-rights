@@ -2526,3 +2526,44 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 3. What Phoebe was to the *Adversity* — `12-`, ship table.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
+
+## 67. Chapter 91 (The Proximan Princess), checked
+
+13 August 2848, a civilian liner from Zurah V to Pinnacle Station. The sweep's first chapter spent in transit, and its first look at how the other half of the Imperium travels.
+
+**What it establishes.**
+
+- **The *Proximan Princess*** (`12-`). A century-old liner: ring, twelve thrusters, no grav-generator, a circuit of half a dozen systems.
+- **Seren Maria Cardona-Solaris** (`11-` §4). The princess the ship is named for, dead in 2717.
+- **The senate's wartime measure** (`11-` §1, `11-` §10). Priority seats as the compromise against pressing ships and crews.
+- **The gate, described** (`18-`, `11-` §8). A hundred-metre square, vectoring thrusters, and what the transit does to a passenger.
+- **Grav-generators** (`07-`). The modern alternative to a spinning ring, and a way to date a hull.
+- **The war in mid-August 2848** (`06-` §1). Tau Ceti, Ha'veth, the *Carinus* lost, Shaii'veth and three carriers.
+- **Five new names** (`22-`). Indira Katari, Marco Soares, Cui Jia, Mrs. Adaway, and the duke's deal.
+- **Vee's parcel** (`22-`). The band, the Alu'kan bassist and the standing threat.
+- **Cassie's hair** (`22-`). Grown out and cut at an angle.
+
+**Matched already, and left alone.** Pinnacle Station (`11-` §3); the gate and its transit effects (`07-` §3, `18-`); the three academies (`11-` §3); the senate (`11-` §1); Iyer, Nadarajah and the mole rats (`22-`); Hard Burn (`12-`); warp-ghosts (`species/leshii.md`); the Alu'kan bassist (`species/alukan.md` §4); Vee and the ark-fleet (`22-`); the *Carinus* and Cree Void Skimmer (`12-`, `22-`); Nakagami (`22-`, `11-` §5).
+
+**Judgement calls.**
+
+1. **Seren Maria is recorded as history and not as cast.** She died in 2717 and exists in the capture only as the name of a ship; `11-` §4 carries her in the Cardona row rather than opening a cast row for a woman no scene includes.
+2. **The war paragraph is recorded as reported news, with Arc's doubt attached.** Every figure in it comes off a liner's screens, including the three carriers, and the narration says Arc is "doubtful" of the numbers. `06-` says so plainly and does not promote any of it to order of battle.
+3. **"Admirals Wai and Farragut" is kept as spoken.** `22-` and `12-` have Wai as a rear admiral and Farragut Madine as a vice admiral; a news reader's plural is not evidence of a promotion, so the chapter's phrase is quoted in the log and no rank changes.
+4. **The *Carinus* loss updates the ch. 50 row rather than replacing it.** The ch. 50 briefing has Cree Void Skimmer "bringing" her to Bian; ch. 91 has her destroyed there. The cast row carries both, in order, with the admiral surviving and his command gone.
+5. **The priority measure is recorded as a senate act with its politics.** It is temporary, it was a compromise, and what was traded away was a proposal to press independent ships and crews — all three facts are kept together, because the third is what makes the first interesting.
+6. **Trillie's species is not stated and is not guessed.** Kala is called Alu'kan and her harmony is described as an Alu'kan voice; Trillie is only "no human could mimic", which implies and does not say. The cast row describes what the text describes.
+7. **Cui Jia's reasons are filed, not invented.** She refuses to explain why she turned down the other academies, and `12-` §8 records the refusal as the open question it is.
+8. **The gate gained description, not a rule.** Its hundred metres and vectoring thrusters go into `18-`'s gate section as what a gate looks like; nothing about its size changes the range or movement numbers.
+9. **The grav-generator entry is the text's inference, not the author's note's.** Ch. 91 says the absence of one is the first clue to the ship's age; the author's note explains the wider distribution, and that part is left in the log as commentary rather than written into `07-` as setting law.
+10. **Cassie's haircut is recorded as appearance.** The chapter notes that the change is why Arc misses her in the crowd; nothing is inferred about what it means for her or for the court.
+11. **Iyer's rank is consistent, so nothing changes.** Ch. 91 calls him a first class and the "nominal leader of the Zuran contingent"; `22-` already had him two years senior and Arc's mentor, and the row now carries the leadership phrase as the shipboard arrangement it is.
+12. **The algae farms are a clause, not a new world.** Soares's home industry goes into the existing Zurah row in `11-` §2 rather than into `17-atlas.md`, because the atlas charts bodies and the farms are an industry on Zurah IV.
+
+**Open, and where each one now lives.**
+
+1. Whether the temporary priority measure survives the war, and whether a ship is ever pressed — `11-` §10.
+2. Who Cui Jia is and why she chose Vidako — `12-` §8.
+3. Whether the reported Shaii'veth numbers are real — `06-`, with Arc's doubt attached.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.

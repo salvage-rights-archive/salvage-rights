@@ -52,6 +52,13 @@ table:
   choke points: the **Black Raptor Fleet**, which kept its warp drives; the **Na'xir**, with no indication they use gates
   at all; and the **Singularity**, which cannot build gates and may have gone back to warp research.
 
+**What a gate looks like, and what crossing it costs.** Ch. 91 is the only close look at one: a roughly square
+frame more than a **hundred metres** on a side, wide enough for a carrier, held on station at the L2 point by
+automatic vectoring thrusters against drift and debris, and lit by lines of deep purple and indigo that pulse
+like waves of plasma poured through glass pipes — each one as thick as a tree trunk at that scale. Automatic
+shades come down over the windows for the crossing, because the transit runs through a dimension whose light the
+eye cannot take: a headache if you are lucky, and vomiting for anyone who reads the signals anyway.
+
 For a scenario: a gate fight is the default; anything else needs a reason to stand — a world that must be held, a convoy
 that cannot run, or an enemy with warp. The same logic makes a defence of Vidako's orbital elevator or a carrier group's
 arrival a decision rather than a formality.

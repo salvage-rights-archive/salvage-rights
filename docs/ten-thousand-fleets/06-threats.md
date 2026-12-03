@@ -27,6 +27,17 @@ which they expected to be quick and clean" (ch. 42).
 Na'xir out (ch. 89) — said on a beach on Stellar Abyss by a cadet who has fought them once, and treated by nobody
 as a plan. Useful as a campaign clock; not arithmetic the tables should assume.
 
+**Where the war stands in mid-August 2848, as a liner's news screens put it** (ch. 91). A massive fleet build-up at
+**Tau Ceti**, with the settled opinion that the emperor will not let an imperial world fall — a sentiment that does not
+extend to the three LeShaii worlds, imperial since the fourth people joined. The first attempt to destroy the hive on
+**Ha'veth** was repulsed, and nobody is yet willing to glass a subcontinent, so **Admirals Wai and Farragut** are
+retaking the planet island by island. **Rear Admiral Cree Void Skimmer's** flagship, the ***Carinus***, was destroyed
+preventing a Na'xir landing at **Bian**; he survived and lost almost his entire command. The worst of it is
+**Shaii'veth**, where the LeShaii home world still stands — credited to **Admiral Nakagami** going there to take
+command in person — while the system's second habitable world fell before he arrived; three carriers, if the reports
+are right, is near **a third of every 'Mech and pilot in the Imperium**. Arc distrusts the numbers on the news, and
+the docs record them as reported rather than confirmed.
+
 ### Ships
 
 | Fact | Detail | Chapter |
