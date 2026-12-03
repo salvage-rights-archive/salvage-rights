@@ -589,15 +589,16 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     if (!caseRow) note("The unit has Clan CASE, which is not in our equipment table.");
     else {
       // Mordel's flag covers the whole unit: a CASE goes in every location that holds ammunition or explosive equipment, as the design tool it comes from fits it.
-      // A location that holds CASE II is protected already, and the unit's price shows no Clan CASE beside it.
-      const caseII = new Set(mounts.filter((m) => /^case-ii-/.test(m.equipmentId ?? "")).map((m) => m.location));
-      const held = explosiveLocations(mounts.flatMap((mount) => { const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId); return row ? [{ mount, row }] : []; }) as Item[]).filter((location) => !caseII.has(location));
-      if (held.length === 0 && caseII.size === 0) {
+      // Where torsos hold ammunition the CASE goes in them alone, as an Inner Sphere unit's CASE must (TechManual p.210: torsos only); with none in a torso it goes where the ammunition is.
+      const everywhere = explosiveLocations(mounts.flatMap((mount) => { const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId); return row ? [{ mount, row }] : []; }) as Item[]);
+      const inTorsos = everywhere.filter((location) => location === "CT" || location === "LT" || location === "RT");
+      const held = inTorsos.length > 0 ? inTorsos : everywhere;
+      if (held.length === 0) {
         mounts.push({ id: "case-1", equipmentId: caseRow.id, name: caseRow.name, techBase: "clan", location: null, slot: null });
         note("Mordel does not say which locations Clan CASE protects; one CASE is added unplaced.");
       } else {
         held.forEach((location, i) => mounts.push({ id: `case-${String(i + 1)}`, equipmentId: caseRow.id, name: caseRow.name, techBase: "clan", location, slot: null }));
-        note("Mordel does not say which locations Clan CASE protects; one is placed in each location that holds ammunition or explosive equipment.");
+        note("Mordel does not say which locations Clan CASE protects; one is placed in each torso that holds ammunition or explosive equipment (or in each location that does, if no torso does).");
       }
     }
   }

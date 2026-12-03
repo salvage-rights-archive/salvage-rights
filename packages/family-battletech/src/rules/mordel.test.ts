@@ -210,10 +210,13 @@ describe("fromMordel", () => {
     expect(loaded.record.mounts.filter((m) => m.equipmentId === "case-clan").map((m) => m.location)).toEqual(["LT"]);
   });
 
-  it("leaves a location that holds CASE II without the Clan CASE the unit flag stands for", () => {
-    const equipment = [entry(1, "Machine Gun (Ammo 200)", "LT"), entry(2, "CASE II", "LT", { technology: "Clan" }), entry(3, "Machine Gun (Ammo 200)", "RA"), entry(4, "Machine Gun (Ammo 200)", "RT")];
-    const { record } = imported(mordelWith(mordelBiped(), { mixed_tech: true, fire_control: { artemis: false, apollo: false, clan_case: true }, equipment }));
-    expect(record.mounts.filter((m) => m.equipmentId === "case-clan").map((m) => m.location).sort()).toEqual(["RA", "RT"]);
+  it("puts the unit flag's Clan CASE in the torsos that hold ammunition when other locations hold some too, and where the ammunition is when no torso does (TM p.210: CASE in torsos only)", () => {
+    const flag = { mixed_tech: true, fire_control: { artemis: false, apollo: false, clan_case: true } };
+    const bin = (id: number, where: string) => entry(id, "Machine Gun (Ammo 200)", where);
+    const both = imported(mordelWith(mordelBiped(), { ...flag, equipment: [bin(1, "LT"), bin(2, "RA"), bin(3, "RT"), bin(4, "LA")] }));
+    expect(both.record.mounts.filter((m) => m.equipmentId === "case-clan").map((m) => m.location).sort()).toEqual(["LT", "RT"]);
+    const limbs = imported(mordelWith(mordelBiped(), { ...flag, equipment: [bin(1, "RA"), bin(2, "LL")] }));
+    expect(limbs.record.mounts.filter((m) => m.equipmentId === "case-clan").map((m) => m.location).sort()).toEqual(["LL", "RA"]);
   });
 
   it.each<[string, string | null, string | null]>([
