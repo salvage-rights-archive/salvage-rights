@@ -2,7 +2,7 @@
 // that offers it gives (the Master Rules book is Level Two, anything no list names is Unlimited), and a copy takes the lowest level of the target's ladder that accepts what it carries.
 import { beforeAll, describe, expect, it } from "vitest";
 import { MASTER_RULES_REVISED_RULES } from "../data/master-rules";
-import { asksLevels, rulesetOf } from "../data/rulesets";
+import { asksLevels, MASTER_RULES_REVISED, rulesetOf } from "../data/rulesets";
 import { equipmentAvailable } from "./availability";
 import { copyToEdition, fitToEdition } from "./copy-edition";
 import { runChecks } from "./checks";
@@ -148,5 +148,17 @@ describe("Mixed technology under Master Rules, Revised (Maximum Tech p. 57: a Le
     const copy = copyToEdition({ ...under(TW), techBase: "mixed" }, MR, catalog);
     expect(copy.lacks.map((l) => l.what)).not.toContain("Mixed technology");
     expect(copy.record.rulesLevel).toBe("experimental");
+  });
+});
+
+describe("the level descriptions name a book once", () => {
+  it("never repeat in the words of a description the book the cite beside it already names", async () => {
+    const { levelRow } = await import("./levels");
+    for (const level of MASTER_RULES_REVISED.levels) {
+      const row = levelRow(level, MASTER_RULES_REVISED);
+      if (row.cite === undefined) continue;
+      const shown = `${row.description} ${row.cite.book}, p. ${String(row.cite.page)}.`;
+      for (const name of ["Master Rules", "Maximum Tech"]) expect([level, shown.split(name).length - 1 <= 1]).toEqual([level, true]);
+    }
   });
 });

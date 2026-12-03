@@ -32,9 +32,9 @@ test("the level control under the edition names Level Two, Level Three and the l
   const level = form.getByLabel("Rules level");
   await expect(level.locator("option")).toHaveText(["Level Two", "Level Three", "Licensed non-canon", "Fan-made", "Unlimited"]);
   await expect(level).toHaveValue("standard");
-  await expect(form.getByText("The Master Rules book: what a tournament plays.")).toBeVisible();
+  await expect(form.getByText(/What a tournament plays. BattleTech Master Rules, Revised Edition, p. 6./)).toBeVisible();
   await level.selectOption("experimental");
-  await expect(form.getByText(/Adds the optional rules and equipment of Maximum Tech, Revised\. Maximum Tech, Revised, p\. 6\./)).toBeVisible();
+  await expect(form.getByText(/Adds the optional rules and equipment, for play beyond the tournament game. Maximum Tech, Revised, p. 6./)).toBeVisible();
   // Nothing the edition and the level do not offer shows: no Introductory, Advanced or Experimental.
   await expect(level.locator("option", { hasText: /^(Introductory|Advanced|Experimental)$/ })).toHaveCount(0);
 });
