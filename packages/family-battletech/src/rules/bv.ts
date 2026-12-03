@@ -48,7 +48,7 @@ import {
 import { oneShotId } from "../data/equipment/one-shot";
 import type { BvGroup, BvOptions } from "../data/bv";
 import { clanStructure } from "./case";
-import { physicalDamage } from "./formulas";
+import { physicalDamage, talonsAddedDamage } from "./formulas";
 import { arcLocation, armorTypeAt, armorTypesUsed, industrialRulesOf, mountParts, patchworkActive, superheavyOf, totalHeatSinks, walkMP } from "./mech";
 import type { LocationCode, MechRecord, Mount } from "./mech";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -624,6 +624,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
 
   // Other equipment, added in full. A targeting computer adds nothing here: its 25 percent is the x1.25 on its weapons above.
   let equipment = 0;
+  const countedOnce = new Set<string>();
   for (const { mount, row } of items) {
     if (row.kind === "heat-sink" || row.kind === "jump-jet" || row.kind === "ammunition" || WEAPONS.has(row.id)) continue;
     const physical = own(PHYSICAL_BV.rows, row.id);
@@ -633,8 +634,11 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
     if (physical) {
       const t = record.tons;
       const d = physical.damage;
-      const damage = typeof d === "number" ? d : physicalDamage(d, t);
-      equipment += damage * ((tsm || industrialTsm) && !physical.fixed ? 2 : 1) * physical.factor * (aesArms.has(mount.location) ? aes.weaponFactor : 1);
+      if (physical.once && countedOnce.has(row.id)) continue;
+      if (physical.once) countedOnce.add(row.id);
+      // Talons already count the Triple-Strength Myomer doubling inside the damage they add.
+      const damage = d === "talons" ? talonsAddedDamage(t, tsm || industrialTsm) : typeof d === "number" ? d : physicalDamage(d, t);
+      equipment += damage * ((tsm || industrialTsm) && !physical.fixed && d !== "talons" ? 2 : 1) * physical.factor * (aesArms.has(mount.location) ? aes.weaponFactor : 1);
     } else if (MACHINE_GUN_ARRAY_IDS.includes(row.id)) {
       const guns = weapons.filter((w) => /machine-gun-(is|clan)$/.test(w.item.row.id) && w.item.mount.location === mount.location);
       equipment += BV_METHOD.machineGunArray * guns.reduce((s, w) => s + w.bv, 0);

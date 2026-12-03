@@ -140,6 +140,13 @@ export function physicalDamage(kind: "hatchet" | "sword" | "blade" | "claws" | "
   return kind === "hatchet" || kind === "lance" ? up(5) : kind === "sword" ? up(10) + 1 : kind === "claws" ? up(7) : kind === "mace" ? up(4) : up(10);
 }
 
+/** What Talons add to one kick (TO:AUE printed p.103): the kick is the unit's tonnage over 5 rounded up, doubled by Triple-Strength Myomer, and the Talons make it 1.5
+ * times that, rounded to the nearest whole number with .5 up. The kick without them is the part that is not Talons', so the figure is the difference. */
+export function talonsAddedDamage(tons: number, tsm: boolean): number {
+  const kick = Math.ceil(tons / 5 - 1e-9) * (tsm ? 2 : 1);
+  return Math.floor(kick * 1.5 + 0.5 + 1e-9) - kick;
+}
+
 /** The value of a formula for a mount; undefined when the name is not a formula. */
 export function resolveFormula(name: string, row: EquipmentRow, record: MechRecord, catalog: Catalog, mount?: Mount): number | undefined {
   return Object.hasOwn(FORMULAS, name) ? FORMULAS[name]?.(row, record, catalog, mount) : undefined;
