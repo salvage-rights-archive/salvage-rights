@@ -224,8 +224,10 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   }
 
   // Armor
-  // A Primitive IndustrialMech's commercial armor is bought at the primitive armor price, the table's "Primitive 'Mech/Industrial Armor" (IO:AE printed pp.181, 215).
-  const armor = own(ARMOR_COST.rows, primitiveRulesOf(record) !== undefined ? "primitive" : chassis.armorType);
+  // A Primitive BattleMech's armor is bought at the table's "Primitive 'Mech/Industrial Armor" price (IO:AE printed pp.181, 215). A Primitive IndustrialMech mounts
+  // Commercial armor (printed p.118: BAR 5, 1.5 times the points), which is the TechManual's Commercial armor and keeps its price of 3,000 a ton (TechManual p.278);
+  // the primitive row carries the rating and dates of the TechManual's Industrial armor, not Commercial's. Mordel's author reads it the same way (2026-12-02).
+  const armor = own(ARMOR_COST.rows, primitiveRulesOf(record) !== undefined && chassis.armorType !== "commercial" ? "primitive" : chassis.armorType);
   const armorTons = weightLine(record, catalog, "Armor");
   if (patchworkActive(record)) {
     // Patchwork armor is priced a type at a time, on the tons of the locations that wear it (each rounded up to the half ton, TO:AUE p.189).

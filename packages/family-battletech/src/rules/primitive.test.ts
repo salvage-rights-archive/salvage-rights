@@ -35,6 +35,20 @@ describe("a Primitive 'Mech", () => {
     expect(unitCost(record, catalog).lines.find((l) => l.label === "Musculature")?.cost).toBe(40_000);
   });
 
+  it("buys a Primitive BattleMech's armor at 5,000 a ton (IO:AE p.215) and a Primitive IndustrialMech's commercial armor at 3,000 a ton (TechManual p.278)", () => {
+    const armorLine = (record: MechRecord) => {
+      const tons = weights(record, catalog.factsOf).lines.find((l) => l.label === "Armor")!.tons;
+      return { tons, cost: unitCost(record, catalog).lines.find((l) => l.label.startsWith("Armor"))?.cost };
+    };
+    const big = armorLine(mackie());
+    expect(big.cost).toBe(5_000 * big.tons);
+    const digger = newRecord({ chassis: "Digger", model: "D-1", tons: 40, walk: 2, techBase: "inner-sphere", configuration: "biped", year: 2360, rulesLevel: "advanced", unitType: "primitive-industrialmech" }, "classic", "digger");
+    digger.armor = { HD: { front: 9 }, CT: { front: 20, rear: 6 }, LT: { front: 14, rear: 4 }, RT: { front: 14, rear: 4 }, LA: { front: 10 }, RA: { front: 10 }, LL: { front: 14 }, RL: { front: 14 } };
+    const small = armorLine(digger);
+    expect(small.tons).toBeGreaterThan(0);
+    expect(small.cost).toBe(3_000 * small.tons);
+  });
+
   it("is checked: Inner Sphere, a biped or quad, no modern parts, no jumping before 2464, nothing introduced after 2500", () => {
     expect(messages(mackie())).toEqual([]);
     expect(messages(editRecord(mackie(), (d) => void (d.techBase = "clan"))).some((m) => m.includes("is Inner Sphere"))).toBe(true);
