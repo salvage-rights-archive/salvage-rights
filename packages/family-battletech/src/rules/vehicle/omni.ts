@@ -6,19 +6,14 @@
 //
 // The checks that belong to an Omni record (`omniFindings`) live here and are run by rules/vehicle/checks.ts. These modules import each other, in a cycle used only
 // at call time: the family object below wraps `check` in an arrow for that reason.
-import { OMNI_TECHNOLOGY } from "../../data/chassis";
-import type { RulesLevel } from "../../data/chassis";
-import { DEFAULT_EDITION } from "../../data/editions";
 import { rulesetOf } from "../../data/rulesets";
 import { OMNI_VEHICLE_FIGURES, motiveOf } from "../../data/vehicle";
 import { podMountable } from "../catalog";
 import type { Catalog } from "../catalog";
 import { citeToEdition } from "../checks";
 import type { Finding } from "../checks";
-import { levelAtLeast } from "../levels";
-import { BASE, chassisFindings, configurationTitle, isChassis, omniLinkOf } from "../omni-core";
-import type { Allowed, ChassisCore, ConfigurationCore, OmniFamily, OmniLinkCore } from "../omni-core";
-import { phaseIn, windowOf } from "../time";
+import { BASE, chassisFindings, configurationTitle, definedNotes, fixedMountsAfter, identityOf, omniLinkOf, omniTechnologyMessage, overlayOf, readChassis, stripPod, writeConfigurationEdit, writeIdentity } from "../omni-core";
+import type { Allowed, ChassisCore, ChassisReading, ConfigurationCore, OmniFamily, OmniLinkCore } from "../omni-core";
 import { tidy } from "../walk";
 import type { Lack } from "../copy-edition";
 import { checkVehicle } from "./checks";
@@ -43,15 +38,10 @@ export interface VehicleConfiguration extends ConfigurationCore<VehicleMount> {
 export type VehicleChassis = ChassisCore<VehicleBase, VehicleConfiguration>;
 
 const defaultId = () => crypto.randomUUID();
-const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
-const stripPod = (m: VehicleMount): VehicleMount => {
-  const plain = { ...m };
-  delete plain.pod;
-  return plain;
-};
 
 function build(chassis: VehicleChassis, configuration: VehicleConfiguration | undefined): VehicleRecord {
   const base = chassis.base;
+  const overlay = overlayOf(chassis, configuration);
   const fixed = base.mounts.map((m) => structuredClone(m));
   const pods = (configuration?.mounts ?? []).map((m): VehicleMount => ({ ...structuredClone(m), pod: true }));
   const link: OmniLinkCore = { chassisId: chassis.id, configurationId: configuration?.id ?? BASE, code: configuration?.code ?? "Base", baseHeatSinks: base.heatSinks.count, baseMountIds: fixed.map((m) => m.id) };
@@ -63,7 +53,7 @@ function build(chassis: VehicleChassis, configuration: VehicleConfiguration | un
     name: { chassis: chassis.name.chassis, model: configuration ? configurationTitle(configuration) : "Base" },
     motive: base.motive,
     techBase: chassis.techBase,
-    year: configuration && configuration.year !== undefined ? configuration.year : chassis.year,
+    year: overlay.year,
     tons: chassis.tons,
     cruise: base.cruise,
     engine: structuredClone(base.engine),
@@ -72,16 +62,13 @@ function build(chassis: VehicleChassis, configuration: VehicleConfiguration | un
     heatSinks: { ...structuredClone(base.heatSinks), count: base.heatSinks.count + (configuration?.heatSinks ?? 0) },
     mounts: [...fixed, ...pods],
     omni: link,
-    notes: structuredClone(configuration?.notes ?? chassis.notes),
+    notes: definedNotes(overlay.notes),
   };
   if (base.turretTons !== undefined) record.turretTons = base.turretTons;
   if (chassis.era !== undefined) record.era = chassis.era;
-  const level = configuration?.rulesLevel ?? chassis.rulesLevel;
-  if (level !== undefined) record.rulesLevel = level;
-  const picture = configuration?.picture ?? chassis.picture;
-  if (picture) record.picture = structuredClone(picture);
-  const official = configuration ? configuration.official : chassis.official;
-  if (official) record.official = structuredClone(official);
+  if (overlay.rulesLevel !== undefined) record.rulesLevel = overlay.rulesLevel;
+  if (overlay.picture) record.picture = overlay.picture;
+  if (overlay.official) record.official = overlay.official;
   return record;
 }
 
@@ -105,18 +92,7 @@ function applyConfigurationEdit(chassis: VehicleChassis, configurationId: string
   const added = Math.max(0, edited.heatSinks.count - chassis.base.heatSinks.count);
   if (added > 0) configuration.heatSinks = added;
   else delete configuration.heatSinks;
-  if (!same(edited.year, configuration.year !== undefined ? configuration.year : chassis.year)) configuration.year = edited.year;
-  if (edited.rulesLevel !== (configuration.rulesLevel ?? chassis.rulesLevel)) {
-    if (edited.rulesLevel === undefined || edited.rulesLevel === chassis.rulesLevel) delete configuration.rulesLevel;
-    else configuration.rulesLevel = edited.rulesLevel;
-  }
-  if (!same(edited.notes, configuration.notes ?? chassis.notes)) configuration.notes = structuredClone(edited.notes);
-  if (!same(edited.picture, configuration.picture ?? chassis.picture)) {
-    if (edited.picture) configuration.picture = structuredClone(edited.picture);
-    else delete configuration.picture;
-  }
-  if (edited.official) configuration.official = structuredClone(edited.official);
-  else delete configuration.official;
+  writeConfigurationEdit(chassis, configuration, edited);
   return next;
 }
 
@@ -126,17 +102,6 @@ function applyConfigurationEdit(chassis: VehicleChassis, configurationId: string
  */
 function applyBaseEdit(chassis: VehicleChassis, edited: VehicleRecord): VehicleChassis {
   const next = structuredClone(chassis);
-  const before = new Set(chassis.base.mounts.map((m) => m.id));
-  const podIds = new Set(chassis.configurations.flatMap((c) => c.mounts.map((m) => m.id)));
-  const taken = new Set([...before, ...podIds, ...edited.mounts.map((m) => m.id)]);
-  const renamed = new Map<string, string>();
-  for (const m of edited.mounts) {
-    if (before.has(m.id) || !podIds.has(m.id)) continue;
-    let n = 1;
-    while (taken.has(`${m.id}-base-${String(n)}`)) n += 1;
-    renamed.set(m.id, `${m.id}-base-${String(n)}`);
-    taken.add(`${m.id}-base-${String(n)}`);
-  }
   next.base = {
     ...next.base,
     motive: edited.motive,
@@ -145,27 +110,11 @@ function applyBaseEdit(chassis: VehicleChassis, edited: VehicleRecord): VehicleC
     turret: edited.turret,
     armor: structuredClone(edited.armor),
     heatSinks: structuredClone(edited.heatSinks),
-    mounts: edited.mounts.map((m) => {
-      const mount = stripPod(structuredClone(m));
-      mount.id = renamed.get(mount.id) ?? mount.id;
-      return mount;
-    }),
+    mounts: fixedMountsAfter(chassis, edited.mounts),
   };
   if (edited.turretTons !== undefined && edited.turret) next.base.turretTons = edited.turretTons;
   else delete next.base.turretTons;
-  next.name = { ...next.name, chassis: edited.name.chassis };
-  next.techBase = edited.techBase;
-  next.year = edited.year;
-  if (edited.era === undefined) delete next.era;
-  else next.era = edited.era;
-  if (edited.rulesLevel === undefined) delete next.rulesLevel;
-  else next.rulesLevel = edited.rulesLevel;
-  next.tons = edited.tons;
-  next.notes = structuredClone(edited.notes);
-  if (edited.picture) next.picture = structuredClone(edited.picture);
-  else delete next.picture;
-  if (edited.official) next.official = structuredClone(edited.official);
-  else delete next.official;
+  writeIdentity(next, edited);
   return next;
 }
 
@@ -183,13 +132,8 @@ function split(record: VehicleRecord, fixedMountIds: readonly string[], newId: (
   const turret = record.turret && record.motive !== "vtol";
   const weight = !turret ? undefined : (record.turretTons ?? (catalog ? turretTons(record, catalog) : undefined));
   const chassis: VehicleChassis = {
+    ...identityOf(record),
     schema: 1,
-    id: record.id,
-    editionId: record.editionId,
-    name: { chassis: record.name.chassis },
-    techBase: record.techBase,
-    year: record.year,
-    tons: record.tons,
     base: {
       motive: record.motive,
       cruise: record.cruise,
@@ -202,11 +146,7 @@ function split(record: VehicleRecord, fixedMountIds: readonly string[], newId: (
     },
     configurations: [prime],
     primaryId: prime.id,
-    notes: structuredClone(record.notes),
   };
-  if (record.era !== undefined) chassis.era = record.era;
-  if (record.rulesLevel !== undefined) chassis.rulesLevel = record.rulesLevel;
-  if (record.picture) chassis.picture = structuredClone(record.picture);
   return chassis;
 }
 
@@ -229,7 +169,7 @@ function defaultFixed(record: VehicleRecord, catalog: Catalog): string[] {
  * The form, Make Omni and the check read this. Support vehicles keep the omni modification of their own record.
  */
 export function vehicleAllowed(record: Pick<VehicleRecord, "motive" | "editionId">): Allowed {
-  if (motiveOf(record.motive) === undefined) return { ok: false, why: "Only a combat vehicle can be built as an OmniVehicle here; this motive type is not one", cite: tm(FIGURES.pages.alternate) };
+  if (motiveOf(record.motive) === undefined) return { ok: false, why: "Only a combat vehicle can be built as an OmniVehicle here; this motive type is not one", cite: tm(FIGURES.pages.allowed) };
   const book = rulesetOf(record.editionId).rules;
   if (book?.vehicle !== undefined && !book.vehicle.motives.includes(record.motive)) return { ok: false, why: `${book.name} does not build this type of vehicle, so it has no OmniVehicle of it`, cite: { book: book.book, page: book.vehicle.checkPages["type"] ?? book.vehicle.omni.page } };
   return { ok: true };
@@ -300,63 +240,24 @@ export const vehicleChassisFindings = (chassis: VehicleChassis): Finding[] => ci
 // ---------------------------------------------------------------------------------------------------------------
 // Reading a chassis from storage or a file
 // ---------------------------------------------------------------------------------------------------------------
-const isObject = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
-const isString = (v: unknown): v is string => typeof v === "string";
 const isNumber = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
-const unknownKeys = (v: Record<string, unknown>, known: readonly string[]): Record<string, unknown> => Object.fromEntries(Object.entries(v).filter(([k]) => !known.includes(k)));
 
-const CHASSIS_KEYS = ["schema", "id", "editionId", "name", "techBase", "year", "era", "rulesLevel", "tons", "base", "configurations", "primaryId", "notes", "imageUrl", "picture", "source", "official"] as const;
-const BASE_KEYS = ["motive", "cruise", "engine", "turret", "turretTons", "armor", "heatSinks", "mounts"] as const;
-const CONFIGURATION_KEYS = ["id", "code", "name", "year", "rulesLevel", "mounts", "heatSinks", "notes", "imageUrl", "picture", "source", "official"] as const;
-
-/** The vehicle fields of a plain object, read as a record is, so a base and a configuration are as lenient as a vehicle. */
-const asRecord = (v: Record<string, unknown>): VehicleRecord => withDefaults({ ...v, schema: 1, id: "" }, "") as VehicleRecord;
+/** What a vehicle tells the shared reading of a stored chassis (rules/omni-core.ts `readChassis`): its lenient record reader and the fields of its base and its configurations. */
+const READING: ChassisReading<VehicleBase, VehicleConfiguration, VehicleRecord> = {
+  asRecord: (v) => withDefaults({ ...v, schema: 1, id: "" }, "") as VehicleRecord,
+  baseKeys: ["motive", "cruise", "engine", "turret", "turretTons", "armor", "heatSinks", "mounts"],
+  base: (read, stored) => ({ motive: read.motive, cruise: read.cruise, engine: read.engine, turret: read.turret, armor: read.armor, heatSinks: read.heatSinks, mounts: read.mounts, ...(isNumber(stored.turretTons) ? { turretTons: stored.turretTons } : {}) }),
+  configurationExtraKeys: ["heatSinks"],
+  configuration: (stored, into) => {
+    if (isNumber(stored.heatSinks)) into.heatSinks = stored.heatSinks;
+  },
+};
 
 /**
  * Reads a chassis from storage or a file, leniently as a vehicle record is: every field this version knows is filled with its default where it is missing or of the wrong kind, and keys
  * this version does not know are kept, on the chassis, its base, each configuration and each item. Undefined for what is not a chassis (the shape `isChassis` names), or a schema other than 1.
  */
-export function vehicleChassisWithDefaults(value: unknown): VehicleChassis | undefined {
-  if (!isChassis(value)) return undefined;
-  const v = value as unknown as Record<string, unknown>;
-  const baseIn = isObject(v.base) ? v.base : {};
-  const read = asRecord(baseIn);
-  const base: VehicleBase = { ...unknownKeys(baseIn, BASE_KEYS), motive: read.motive, cruise: read.cruise, engine: read.engine, turret: read.turret, armor: read.armor, heatSinks: read.heatSinks, mounts: read.mounts };
-  if (isNumber(baseIn.turretTons)) base.turretTons = baseIn.turretTons;
-  const nameIn = isObject(v.name) ? v.name : {};
-  const configurations = (Array.isArray(v.configurations) ? v.configurations : []).filter(isObject).map((c, i): VehicleConfiguration => {
-    const plain = asRecord(c);
-    const configuration: VehicleConfiguration = { ...unknownKeys(c, CONFIGURATION_KEYS), id: isString(c.id) ? c.id : `configuration-${String(i + 1)}`, code: isString(c.code) ? c.code : "", mounts: plain.mounts };
-    if (isString(c.name)) configuration.name = c.name;
-    if (isNumber(c.year) || c.year === null) configuration.year = c.year;
-    if (isString(c.rulesLevel)) configuration.rulesLevel = c.rulesLevel as RulesLevel;
-    if (isNumber(c.heatSinks)) configuration.heatSinks = c.heatSinks;
-    if (isObject(c.notes)) configuration.notes = plain.notes;
-    if (plain.picture) configuration.picture = plain.picture;
-    if (plain.official) configuration.official = plain.official;
-    return configuration;
-  });
-  const top = asRecord({ notes: v.notes, picture: v.picture, official: v.official, techBase: v.techBase, tons: v.tons });
-  const chassis: VehicleChassis = {
-    ...unknownKeys(v, CHASSIS_KEYS),
-    schema: 1,
-    id: isString(v.id) ? v.id : "",
-    editionId: isString(v.editionId) ? v.editionId : DEFAULT_EDITION,
-    name: { ...unknownKeys(nameIn, ["chassis", "alternate"]), chassis: isString(nameIn.chassis) ? nameIn.chassis : "", ...(isString(nameIn.alternate) ? { alternate: nameIn.alternate } : {}) },
-    techBase: top.techBase,
-    year: isNumber(v.year) ? v.year : null,
-    tons: top.tons,
-    base,
-    configurations,
-    primaryId: isString(v.primaryId) ? v.primaryId : "",
-    notes: top.notes,
-  };
-  if (isString(v.era)) chassis.era = v.era;
-  if (isString(v.rulesLevel)) chassis.rulesLevel = v.rulesLevel as RulesLevel;
-  if (top.picture) chassis.picture = top.picture;
-  if (top.official) chassis.official = top.official;
-  return chassis;
-}
+export const vehicleChassisWithDefaults = (value: unknown): VehicleChassis | undefined => readChassis(value, READING);
 
 // ---------------------------------------------------------------------------------------------------------------
 // The checks of an Omni record
@@ -410,13 +311,9 @@ export function omniFindings(record: VehicleRecord, catalog: Catalog): Finding[]
     const space = spaceOfBase(record, catalog);
     out.push(finding("omni-pod-space", "note", `Pod space: ${tonsText(space.tons)}, ${slotsText(space.items)}${turret && load !== undefined ? `, with up to ${tonsText(space.turretTons)} of it in the turret` : ""}.`, { cite: tm(FIGURES.pages.turret) }));
   }
-  // Omni technology is one row for every Omni unit: Inner Sphere 3052, Clan 2856 (production), prototypes about 2854 (TechManual p. 292; Interstellar Operations: Alternate Eras p. 45).
-  // An edition with a book of its own names no year (Master Rules, Revised), so there is nothing to date.
+  // Omni technology is one row for every Omni unit (rules/omni-core.ts). An edition with a book of its own names no year (Master Rules, Revised), so there is nothing to date.
   if (rulesetOf(record.editionId).rules?.vehicle !== undefined) return out;
-  const clan = record.techBase === "clan";
-  const phase = phaseIn(clan ? OMNI_TECHNOLOGY.clanAvailability : OMNI_TECHNOLOGY.availability, clan ? OMNI_TECHNOLOGY.clanPrototypeYear : undefined, windowOf(record));
-  const dates = clan ? `Clan ${String(OMNI_TECHNOLOGY.clanAvailability[0]?.from)}, prototypes about ${String(OMNI_TECHNOLOGY.clanPrototypeYear)}` : `Inner Sphere ${String(OMNI_TECHNOLOGY.availability[0]?.from)}`;
-  if (phase === null) out.push(finding("omni-technology", "warning", `Omni technology is not available in this year (${dates}).`, { where: { field: "year" }, cite: tm(292) }));
-  else if (phase === "prototype" && !levelAtLeast(record.rulesLevel ?? "standard", "experimental")) out.push(finding("omni-technology", "warning", `Before production Omni technology is a prototype, which needs Experimental rules (${dates}).`, { where: { field: "year" }, cite: tm(292) }));
+  const dated = omniTechnologyMessage(record);
+  if (dated !== undefined) out.push(finding("omni-technology", "warning", dated, { where: { field: "year" }, cite: tm(292) }));
   return out;
 }

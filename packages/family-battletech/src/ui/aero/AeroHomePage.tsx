@@ -136,7 +136,7 @@ export default function AeroHomePage() {
     if (!storage || !canBuild) return;
     const made = recordFromDraft(draft);
     // An OmniFighter is a chassis (its fixed base and a Prime to start) and is saved as one.
-    const write = omniOffered && omniWanted ? () => storage.saveChassis(fighterOmni.split(made, [], () => crypto.randomUUID())) : () => storage.save(made);
+    const write = omniOffered && omniWanted ? async () => storage.saveChassis(fighterOmni.split(made, [], () => crypto.randomUUID(), await loadCatalog())) : () => storage.save(made);
     if (!(await attempt(STORAGE_WRITE_FAILED, write))) return;
     void navigate(editorHref(made.id));
   };

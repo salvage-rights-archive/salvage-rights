@@ -19,13 +19,11 @@ import type { PartKind } from "../rules/availability";
 import { frankenMechOffered, heatSinkMixAllowed, heatSinkMixPossible, levelOfRecord, levelRow, techBaseChoices, withLevel } from "../rules/levels";
 import {
   BASE,
-  defaultFixedMounts,
   mechOmni,
   omniChassisFindings,
   primaryOf,
   resolveBase,
   resolveConfiguration,
-  splitRecord,
 } from "../rules/omni";
 import type { OmniChassis } from "../rules/omni";
 import { applyEditToDoc } from "../rules/omni-core";
@@ -721,7 +719,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
       setProblem(`${allowed.why}${allowed.cite ? ` (${allowed.cite.book} p. ${String(allowed.cite.page)})` : ""}.`);
       return;
     }
-    const next = splitRecord({ ...doc, unitType: "omnimech" }, defaultFixedMounts(doc, catalog));
+    const next = mechOmni.split(doc, mechOmni.defaultFixed(doc, catalog), () => crypto.randomUUID(), catalog);
     try {
       await storage.convertToOmni(next);
     } catch {

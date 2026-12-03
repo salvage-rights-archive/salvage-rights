@@ -8,7 +8,7 @@ import { fighterChassisFindings, fighterChassisWithDefaults, fighterOmni, fighte
 import type { FighterChassis } from "./aero-omni";
 import { SABUTAI_FIXED, aeroMount, sabutaiChassis, sabutaiPrime } from "./aero-omni-fixtures";
 import { loadCatalog } from "./catalog";
-import { BASE, applyEditToDoc, brokenBy, omniLinkOf } from "./omni-core";
+import { BASE, applyEditToDoc, brokenBy, copyChassisToEdition, omniLinkOf } from "./omni-core";
 
 const catalog = await loadCatalog();
 const AT2 = "aerotech2";
@@ -242,6 +242,13 @@ describe("the chassis", () => {
     const onBase = applyEditToDoc(fighterOmni, chassis, BASE, (r) => ({ ...r, fuelTons: 4 }), catalog) as FighterChassis;
     expect(onBase.base.fuelTons).toBe(4);
     expect(onBase.configurations[0]).toEqual(chassis.configurations[0]);
+  });
+  it("copies a chassis through the shared core and says, once, each weapon the target's list leaves out (the fighter has no copy between editions on screen, so this is the part a chassis needs)", () => {
+    const copy = copyChassisToEdition(fighterOmni, sabutai(), AT1, catalog, ids());
+    expect(copy.chassis).toMatchObject({ editionId: AT1, name: { chassis: "Sabutai (copy)" } });
+    expect(copy.lacks).toEqual(expect.arrayContaining(["Gauss Rifle", "ER PPC"]));
+    expect(new Set(copy.lacks).size).toBe(copy.lacks.length);
+    expect(copyChassisToEdition(fighterOmni, sabutai(), "tw-tm-so", catalog, ids()).lacks).toEqual([]);
   });
   it("a base edit that makes a configuration overweight names it", () => {
     const chassis = sabutai();
