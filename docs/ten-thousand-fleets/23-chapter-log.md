@@ -4239,3 +4239,82 @@ this in.", "Making tough decisions.", "god-king of the simulator pods", "Not let
 wear a red shirt after all...", "Undecided between the big boys.", "Back to being Mom-friend.", "Would probably make a
 great therapist.", "The one who needs five alarms to wake up."
 
+## Chapter 97 — Salamander
+
+**Stated.** 18–19 August 2848, Academy Hill, Vidako — the Outrider simulation and the first academic class,
+then the patrol's departure from the hangars. Arc's POV.
+
+**The plan.** Arc sets his year's order in the sim: **an Outrider first**, then working his way up through the
+weight classes, with **a Leviathan immediately before the Kestrel** so that the training runs straight into a
+Kestrel with no interruption. He takes the **mech-grade laser rifle** and takes the Outrider across a level
+stretch of grassland with a ridge and a brook ahead, then lights his thrusters and leaves a grassfire behind
+him, at **94.4 km/h** unassisted and **110 km/h** on the thrusters. This year the first connection is made
+**without a corpsman monitoring** the cadets, where the ch. 96 intake were watched.
+
+**The class.** In **Halliday Hall** after lunch, a lecture hall crowded with second- and third-year students
+and crews from the technical programme filling their language requirements, Arc takes **Torean** from
+**Professor Zee Void Skimmer**, the only Torean member of the academic faculty. She teaches because the
+alternative is "a pathetically underqualified human linguistics professor": Toreans have a **syrinx** rather
+than a larynx and can mimic almost any sound; the language is **tonal** in the way Mandarin and Cantonese are;
+a wave of **linguistic consolidation** on the ark-ships during the early diaspora is what makes one course
+teachable at all; a full name runs **chir-zee-ro-zee-ch-kit**, and "Zee" is a slice of it rather than a
+nickname; surnames mark the **ark-fleet** a Torean was born in, there are **four** fleets, and a cadet who
+says three is corrected to four. Arc's reason for choosing Torean over four semesters of Ole'Alu: the
+**Harriers** have explored more of the universe than any other species and still fly as the Imperium's scouts,
+so if anyone finds the Na'xir home world it will be them, and he wants to read their reports and listen to
+their recordings without a translator.
+
+**The patrol.** On the morning of 19 August Arc, Cassie and C'rise walk to the south end of campus, where
+**Kievit Red Crest** waits on the tarmac between the hangars. All three wear jumpsuits and boots and carry a
+week's supplies; Natalie and the crews have four 'Mechs — three **Tyros** and C'rise's **Pulsar** — fuelled,
+loaded and charged. **Lieutenant Commander Libby** and **Chief Jastrow** are there. Libby's eyes avoid Cassie
+as though she were not there, and he calls the crew "an interesting choice of squad" and asks whether it is
+the crew Kievit wants; Kievit answers that it will make things interesting. Jastrow approves Arc's new
+snub-nosed flame gun and has it waiting in his hangar, on condition of a written report on its effectiveness
+against zombie flies. The unit call sign for the patrol is **Salamander**, and Libby's last word is that he
+does not want the patrol to be interesting.
+
+**Semirye.** Grounded: she cannot connect to a sim until **Doctor Seung** has taken a new set of brain scans,
+she is off the patrol roster for the foreseeable future, and she is not certain the academy will let her
+finish the programme. Her first concussion was a skiing fall in the Alps at eleven, and Christina is "not your
+biggest fan" — Professor DeVault bounced her out of the war studies programme.
+
+**Matched already.** The five line models and the five-hour battery (`07-` §2, `12-` §6); a Tyro at 35 t and
+16 m (`02-` §1); the Outrider at 40 t, with its guns, adaptive camouflage and 94 km/h (`12-` §7); three Tyros
+and a Pulsar (`12-` §3); the Harriers, the Black Raptor Fleet and the hundred and forty-five years (`06-` §5,
+from a reference pass that cites ch. 97 ahead of this sweep); Syrinx, tonal Torean, the consolidation and Zee
+as a phoneme (`species/torean.md`, same caveat); Seung's medical gate (`22-` §1).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Arc's order for the year** | Outrider first, weight classes, Leviathan before the Kestrel, Kestrel last | `22-` §2 |
+| **The Outrider's height** | Eighteen metres, about two metres taller than a Tyro | `02-` §1 |
+| **Outrider speeds** | 94.4 km/h unassisted, 110 km/h on the thrusters | `07-` §2 |
+| **Integrated thrusters** | Fuel tanks and vectoring nozzles from the factory; a Tyro needs the drop pack | `07-` §2 |
+| **The training module** | Level grassland with a ridge and a brook; thrusters set it smoking | `20-` §1 |
+| **Halliday Hall** | The academic building and its lecture hall | `12-` §6, `11-` §3 |
+| **Salamander** | The patrol's unit call sign, not the squad of chs 99–104 | `12-` §3 |
+| **The patrol on 19 August** | Kievit's crew, four 'Mechs, a week's supplies, the gate | `12-` §3, `22-` §2 |
+| **Four surnames** | A cadet corrected from three | `07-` §10, `species/torean.md` §1 |
+| **The full name** | chir-zee-ro-zee-ch-kit | `species/torean.md` §3, `22-` §1 |
+| **The language class** | The only Torean on the faculty teaches it | `12-` §6, `22-` §1 |
+| **Semirye's status** | Grounded pending scans, off the roster, may not finish | `22-` §2 |
+| **Christina's standing** | "Not your biggest fan"; out of the war studies programme | `22-` §2 |
+| **Arc's reason for Torean** | To read the Harriers' reports and find the Na'xir home world | `22-` §2 |
+| **The flame gun's test** | Approved against a written report for the flies | `22-` §1 |
+| **No corpsman this year** | First connections unwatched | `22-` §1 |
+| **The Harriers as a body** | Arc's name for the Torean fleets | `06-` §5, `12-` §8 |
+
+**Open, filed where the docs keep them.** Whether the Harriers is the Black Raptor Fleet or Toree's fleets as
+a body (`12-` §8); whether the Torean ark-fleets have a fifth name (`12-` §8).
+
+**Not added.** The author's note (Patreon at chapter 117 and the twenty-chapter lead, the discord, the mech
+link and Victor Yanez's art, and the note that the patrol does not really get going until next week), the
+advertisement, and the dramatis personae's annotations — "Was feeling a need for speed in this chapter ;)",
+"Has 100% brought a two-person sleeping bag.", "Feeling curmudgeonly.", "Can she break the patrol curse?! :)",
+"Only throwing slight amounts of shade.", "Mostly grounded at the moment.", "First on screen patrol!", "Off to
+adventure! Though obviously we won't really get into it until next week :)", "I'm pretty much annihilated
+tonight while I write this; had parent teacher conferences, and didn't get home from work until 8:30pm."
+

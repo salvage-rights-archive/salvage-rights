@@ -5,6 +5,7 @@ detailed. This file records what a simulation is and is not in the story (chs. 2
 what `ui/PlayPage.tsx` actually does. Where we differ, it says whether that is a decision or a gap.
 
 ## 1. The room and the kit
+- **Training modules.** The Tyro's first module is a level stretch of grassland with a ridge and a brook, and an Outrider's thrusters set the grass smoking (ch. 97).
 
 - **Simulator hall, Bachman Training Center.** Two sunken bays three metres below a central catwalk, "lines of
   simulator pods extended, one after the other, to either side, every one attended by a corpsman from the

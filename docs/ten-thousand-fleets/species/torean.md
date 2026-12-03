@@ -61,10 +61,10 @@ The single most useful piece of Torean lore for a game:
   is the in-setting reason a single Torean course is teachable at all (ch. 97).
 - **Names are compressed for outsiders.** A full name can be a long string of syllables — the professor's is
   rendered in the story as a run of sounds that begins "chir-zee" — and Toreans abroad pick one phoneme as a
-  common name. "Zee" is a slice of her real name, not a nickname in the human sense (ch. 97).
+  common name. "Zee" is a slice of her real name, not a nickname in the human sense, and her full name is rendered **chir-zee-ro-zee-ch-kit** (ch. 97).
 - **Surnames are fleet names.** Red Crest, Nightjar, Void Skimmer and Black Raptor mark the ark-fleet a Torean was
   born in, not a family line. The fleet names were translated into Imperial Standard for their meaning (ch. 97).
-  That is why Toreans appear to have only three or four surnames.
+  That is why Toreans appear to have only three or four surnames; ch. 97 settles it at **four**, when a cadet guesses three and the professor corrects him.
 - **Register.** Torean has words Imperial Standard cannot carry — most importantly a word for the grief of a
   people longing for a home world none of them has known (ch. 111). A language whose speakers can mimic any sound
   still cannot translate that.

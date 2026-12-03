@@ -106,7 +106,7 @@ while the third generation fills the school and the second-line formations.
 | War club | Blunt mech melee weapon, used when a blade would be wasted | statted as `war-club`, 5 t | 16, 128 |
 | Targeting computer | Standard mech fire control; can be switched off to aim manually | folded into Gunnery | 31, 36 |
 | Battery bank | One per ten tonnes of chassis; energy weapons spend charge per shot | statted (construction) | 113 |
-| Jump jets / thrusters | Fitted to Janissaries and Outriders; fuel by the tonne, carried as **one tonne** in a Tagma with its own reserve indicator beside the battery readout. Ch. 51 gives the doctrine in four uses — **a charge** (forward speed), **jumping to higher ground**, **controlling a fall**, and **evasion** — worked in short bursts the AI fires at first, "especially to start with", with a lateral burst throwing the machine clear of a blade and landing clean. Measured from a 27.9 km/h sprint, thrust carried the Tagma through **50, 60 and 70 km/h** before it touched down | folded (thrust points) | 51, 113, 118 |
+| Jump jets / thrusters | Fitted to Janissaries and Outriders; fuel by the tonne, carried as **one tonne** in a Tagma with its own reserve indicator beside the battery readout. Ch. 51 gives the doctrine in four uses — **a charge** (forward speed), **jumping to higher ground**, **controlling a fall**, and **evasion** — worked in short bursts the AI fires at first, "especially to start with", with a lateral burst throwing the machine clear of a blade and landing clean. Measured from a 27.9 km/h sprint, thrust carried the Tagma through **50, 60 and 70 km/h** before it touched down | folded (thrust points) Ch. 97 fits an Outrider's thrusters at the factory: integrated fuel tanks and vectoring nozzles, where a Tyro needs the low-altitude drop pack bolted on, for **94.4 km/h** unassisted and **110 km/h** on them — against the roster's "thrusters 94 km/h" (`12-` §7), which gives the thrust figure the unassisted top speed (see `21-` §73) | 51, 97, 113, 118 |
 
 ## 3. Ships and hulls
 
@@ -359,6 +359,10 @@ weapon stat, and **mobile** mines that a crew moves into position rather than a 
   The meaning is settled for this project outside the capture (2026-12-03): the black spade is the mark that says
   ace. No chapter spells the convention out, so the docs state it as answered and cite no chapter for the meaning
   itself — which is why `21-` §69's note that it was unexplained has been corrected.
+- **Toreans have four surnames, not three.** Ch. 97 has a cadet guess "one of three last names" and
+  Professor Void Skimmer correct her with "Four", because the surnames mark the ark-fleet a Torean was
+  born in and four fleets exist (chs 18, 45). `species/torean.md` §1's "three or four" is settled
+  at four.
 
 ## 11. Chapter index
 

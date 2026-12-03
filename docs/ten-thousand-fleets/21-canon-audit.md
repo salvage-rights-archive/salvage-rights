@@ -2804,3 +2804,68 @@ designations (`12-` §7); a Culverin's seventy tons (`02-` §2); Seung's clearan
 
 **Not added.** The author's note, the advertisement, the mech link, and the dramatis personae's annotations.
 
+## 73. Chapter 97 (Salamander), checked
+
+18–19 August 2848, Academy Hill, Vidako — the Outrider sim, the first academic class and the patrol's
+departure. Arc's POV.
+
+**What it establishes.**
+
+- **The year's order** (`22-` §2). Outrider first, up through the weight classes, Leviathan immediately before
+  the Kestrel, Kestrel last. The chapter gives no order for the Janissary or the Culverin, and only these four
+  positions are stated.
+- **The Outrider's build** (`07-` §2, `02-` §1, `12-` §7). Eighteen metres, about two metres taller than a
+  Tyro's sixteen; integrated fuel tanks and vectoring nozzles from the factory where a Tyro needs the
+  low-altitude drop pack; 94.4 km/h unassisted and 110 km/h on the thrusters. Its guns, adaptive camouflage
+  and 40 t are already recorded.
+- **The training module** (`20-` §1). A level stretch of grassland with a ridge and a brook, and a fuelled
+  Outrider's thrusters set the grass smoking — the sim's fire is cosmetic.
+- **The Torean course** (`12-` §6, `22-` §1, `species/torean.md` §3). Halliday Hall, the only Torean on the
+  academic faculty, the syrinx, the tonal language, the consolidation on the ark-ships, the exact full name,
+  and the four surnames.
+- **The patrol** (`12-` §3, `22-` §2). The unit call sign **Salamander**, the crew Kievit picks, four 'Mechs,
+  a week's supplies, Libby's last word, and Jastrow's flame gun test.
+- **Semirye** (`22-` §2). Grounded pending scans, off the patrol roster, doubtful of finishing, and the cause
+  of her first concussion.
+- **The Harriers** (`06-` §5, `12-` §8). Arc uses the name for the Torean fleets as a body.
+
+**Matched already, and left alone.** The five models and the five-hour battery (`07-` §2, `12-` §6); the Tyro
+at 35 t, 16 m, four hardpoints (`02-` §1); the Outrider's 40 t, 2× 20 mm and 2× L-27, CO-4, adaptive
+camouflage (`12-` §7); three Tyros and a Pulsar (`12-` §3); the Harriers, the Black Raptor Fleet, the four
+fleets and the hundred and forty-five years (`06-` §5); Syrinx, the tonal language, the consolidation and Zee
+as a phoneme (`species/torean.md`); Seung's medical gate and the centrifuge (`12-` §6, `22-` §1); the
+officers' club (`12-` §6); the code of conduct and the demerits (`12-` §6).
+
+**Judgement calls.**
+
+1. **The reference docs already cite ch. 97.** `06-` §5 and `species/torean.md` were compiled from the whole
+   capture ahead of this sweep, so this pass confirmed them against the chapter rather than adding them again;
+   anything they had wrong is corrected there, not duplicated here.
+2. **"Salamander" is a call sign, not the squad.** Ch. 97 is the patrol's unit call sign; the *Salamander
+   Squad* of chs 99, 103 and 104 is a formation, and `12-` §3 records both without merging them.
+3. **The speed split is recorded, not reconciled.** The roster gives "thrusters 94 km/h" (`12-` §7); ch. 97
+   has 94.4 km/h unassisted and 110 km/h on the thrusters. Both stay; the equipment row carries the chapter's
+   figures and names the roster's.
+4. **Eighteen metres and sixteen agree.** Ch. 97's Outrider is "about two meters taller" than the Tyro, and
+   `02-` §1's Tyro is "approximately sixteen meters", so no conflict is raised and the Tyro's figure is left
+   as the source.
+5. **Four surnames is settled, the hedge was ours.** `species/torean.md` had "three or four"; ch. 97's
+   professor corrects a cadet's three to four, and the count was already four fleets in `06-` §5, so the file
+   now says four and cites 97.
+6. **The weight-class order is not a full order.** "Working my way up through the weight classes" is Arc's
+   phrasing and does not place the Janissary and the Culverin; only the four stated positions are recorded.
+7. **"War studies" and ch. 94's "Applied Tactics and Simulations" are kept apart.** Ch. 94 has Christina out
+   of the tactics course and ch. 97 has DeVault bounce her out of the war studies programme; both are recorded
+   in `22-` and the docs do not decide whether they are the same act.
+8. **The corpsman detail is an exception, not a rewrite.** `20-` §1 keeps the corpsman protocol as the ch. 96
+   practice, and `22-` §1 records that ch. 97's first connections go unwatched.
+9. **Semirye's first concussion has a cause.** Ch. 97's skiing fall at eleven is added to her row alongside
+   the ch. 75 childhood crash that nearly cost her the lace; nothing says they are the same accident.
+10. **The chapter ends at the gate.** The patrol is loaded and cleared, and nothing about the jungle operation
+    itself is established.
+
+**Open, and where it now lives.**
+
+1. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8.
+2. Whether Cassie's room moved — `12-` §8 (carried from ch. 96).
+3. What Milla caught on K2-155d — `11-` §10 (carried from ch. 96).

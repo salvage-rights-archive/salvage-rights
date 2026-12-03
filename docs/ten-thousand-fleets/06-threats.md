@@ -210,7 +210,7 @@ has not been seen for a hundred and forty-five years (ch. 45, 97). Fleet intelli
 
 This is the most useful enemy in the setting because it is blank: Torean, technologically ahead in drives, with no
 known port, no supply line, and no stated goal. DeVault calls them "the Harriers of Toree" in the same breath (ch. 45), so the Harriers are probably the same
-fleet under a second name. Ch. 135 has **Void Skimmer** count **four** ark-fleets and tell a cadet that meeting a
+fleet under a second name. Ch. 97 has Arc call the Torean fleets "the Harriers" as a body, which reads as a name for Toree's four fleets rather than the Black Raptor alone. Ch. 135 has **Void Skimmer** count **four** ark-fleets and tell a cadet that meeting a
 Black Raptor is unlikely, "and if you do I recommend you flee" — so the name, the count and the danger are canon,
 and whether the Harriers is that same fleet stays open in `12-units-and-formations.md` §8.
 
