@@ -3,13 +3,13 @@
 // listed, unless the platoon already holds it (it then stays listed and the rules check reports it).
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
-import { ARMOR_KITS, BEASTS, FIELD_ARTILLERY_ID, FIELD_GUN_ID, FIELD_GUN_RULES, FORMATIONS, MOTIVES, SECONDARY_SLOT_TROOPS, SPECIALIZATIONS, XCT, XCT_ENVIRONMENTS, armorKitOf, beastOf, motiveOf } from "../../data/infantry-tables";
+import { ARMOR_KITS, BEASTS, FIELD_GUN_ID, FIELD_GUN_RULES, FORMATIONS, MOTIVES, SECONDARY_SLOT_TROOPS, SPECIALIZATIONS, XCT, XCT_ENVIRONMENTS, armorKitOf, beastOf, motiveOf } from "../../data/infantry-tables";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { DEFAULT_LEVEL, levelAtLeast, techBaseChoices } from "../../rules/levels";
 import { checkInfantry } from "../../rules/infantry/checks";
 import type { InfantryFinding } from "../../rules/infantry/checks";
-import { beastSize, infantryBv, infantryCost, lineCode, offered as optionOffered, platoonOf, standardSize } from "../../rules/infantry/platoon";
+import { beastSize, fieldArtilleryOffered, infantryBv, infantryCost, lineCode, offered as optionOffered, platoonOf, standardSize } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
 import SneakSystemsField from "./SneakSystemsField";
 import CopyAction, { CopyNotes } from "../editor/CopyAction";
@@ -113,7 +113,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
   const towing = FIELD_GUN_RULES.motives.includes(platoon.motive?.id ?? "foot");
   const heavy = useMemo(() => catalog.offered(record.editionId, { techBase: record.techBase, year: record.year, level }), [catalog, record.editionId, record.techBase, record.year, level]);
   const gunsOffered = withCurrent(heavy.filter((r) => FIELD_GUN_ID.test(r.id)), record.fieldGun.weapon);
-  const artilleryOffered = withCurrent(heavy.filter((r) => FIELD_ARTILLERY_ID.test(r.id)), record.fieldArtillery);
+  const artilleryOffered = withCurrent(fieldArtilleryOffered(catalog, { editionId: record.editionId, techBase: record.techBase, year: record.year, level }), record.fieldArtillery);
   const showGuns = optionOffered(level, record.year, {}, record.fieldGun.weapon !== null || record.fieldArtillery !== null) && (towing || record.fieldGun.weapon !== null || record.fieldArtillery !== null);
   const showMedics = optionOffered(level, record.year, {}, record.paramedics > 0 || record.tagTroops > 0);
   const showXct = optionOffered(level, record.year, XCT, record.xct !== null);

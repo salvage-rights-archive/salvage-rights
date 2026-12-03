@@ -3,7 +3,7 @@
 // keys this version does not know are kept. Rules: TechManual pp. 144-155 with errata v8.0 (see data/infantry-tables.ts).
 import { TARGET_MODIFIER } from "../../data/bv";
 import { INFANTRY_WEAPON_BV } from "../../data/infantry-bv";
-import { ADVANCED_INFANTRY_BV, ANTI_MECH, ARMOR_KITS, BEAST_COST, CREATURE_SIZES, FIELD_GUN_RULES, FORMATIONS, INFANTRY_BV, MOTIVES, RANGE_MODIFIERS, SECONDARY_SLOT_TROOPS, SNEAK_SYSTEMS, SPECIALIST_BASE_TONS, STEALTH_MODIFIERS, WEAPON_RULES, XCT, armorKitOf, beastOf, motiveOf, specializationOf, xctOf } from "../../data/infantry-tables";
+import { ADVANCED_INFANTRY_BV, ANTI_MECH, ARMOR_KITS, BEAST_COST, CREATURE_SIZES, FIELD_ARTILLERY_ID, FIELD_GUN_RULES, FORMATIONS, INFANTRY_BV, MOTIVES, RANGE_MODIFIERS, SECONDARY_SLOT_TROOPS, SNEAK_SYSTEMS, SPECIALIST_BASE_TONS, STEALTH_MODIFIERS, WEAPON_RULES, XCT, armorKitOf, beastOf, motiveOf, specializationOf, xctOf } from "../../data/infantry-tables";
 import type { ArmorKit, Beast, Formation, Motive, Specialization, XctRow } from "../../data/infantry-tables";
 import type { RulesLevel } from "../../data/chassis";
 import { bvEntryOf, skillMultiplier, speedFactor } from "../bv";
@@ -508,6 +508,22 @@ export function infantryBv(record: InfantryRecord, catalog: Catalog): InfantryBv
 /** Hide, do not mark: an Advanced option is offered from the Advanced rules level and from its year; one the record already holds stays listed (the rules check reports it). */
 export function offered(level: RulesLevel, year: number | null, option: { year?: number }, held = false): boolean {
   return held || (levelAtLeast(level, "advanced") && (year === null || option.year === undefined || option.year <= year));
+}
+
+/** The field artillery pieces to offer a platoon (TO:AUE pp. 122-123: Advanced, both tech bases; the Sniper, Thumper and Long Tom, an Arrow IV piece and the artillery cannons). The Long Tom row is a vehicle's in
+ * the catalog and the others a BattleMech's, so both lists are read; the page names the pieces whatever unit type the row is for. */
+export function fieldArtilleryOffered(catalog: Catalog, want: { editionId: string; techBase: InfantryTechBase; year: number | null; level: RulesLevel }): EquipmentRow[] {
+  const seen = new Set<string>();
+  const out: EquipmentRow[] = [];
+  for (const unit of ["mech", "vehicle"] as const) {
+    for (const row of catalog.offered(want.editionId, { ...want, unit })) {
+      if (FIELD_ARTILLERY_ID.test(row.id) && !seen.has(row.id) && levelAtLeast(want.level, "advanced")) {
+        seen.add(row.id);
+        out.push(row);
+      }
+    }
+  }
+  return out;
 }
 
 /** The armor kits a tech base and year may use (Advanced). */
