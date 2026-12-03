@@ -1,6 +1,8 @@
 // The vehicle's equipment picker: an in-page dialog over the catalog. It offers what rules/vehicle/availability.ts says the unit may use (printed for
 // vehicles, at its rules level, tech base and time), sorted into the Classic groups, each a disclosure over its list.
 import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { asksLevels, CLASSIC, rulesetOf, showEverythingOffered } from "../../data/rulesets";
+import type { Ruleset } from "../../data/rulesets";
 import { equipmentLevel, levelRow, DEFAULT_LEVEL } from "../../rules/levels";
 import { groupOf, groupRank, podMountable } from "../../rules/catalog";
 import type { Catalog, EquipmentRow, GroupKey } from "../../rules/catalog";
@@ -22,26 +24,34 @@ export interface PickerSource {
   describe: (row: EquipmentRow) => string;
   /** What the "show everything" box says it lists, in the unit kind's own words. */
   everythingHint?: string;
+  /** False where there is nothing for "Show everything" to lift (an edition that keeps its own list, with no levels and no dates): the box is not offered. Absent: it is. */
+  showEverything?: boolean;
+  /** What the picker says it is showing without the box, where the unit kind's rules level, tech base and year are not what decides it. */
+  offeredHint?: string;
 }
 
 /** `podsOnly`: a configuration of an OmniVehicle is offered only what a pod may carry (the rows without `pod: false`). */
 export function vehiclePickerSource(record: VehicleRecord, catalog: Catalog, podsOnly = false): PickerSource {
+  const ruleset = rulesetOf(record.editionId);
+  const lifts = showEverythingOffered(ruleset);
   return {
-    offered: (everything, keep) => offeredEquipment(record, catalog, everything, keep).filter((row) => !podsOnly || podMountable(row)),
+    // The edition's list, level and dates decide what is offered; where it keeps its own list and asks no level or date, "Show everything" has nothing to lift (as in the 'Mech picker).
+    ...(lifts ? {} : { showEverything: false, offeredHint: "Showing what the book lists for this unit's tech base." }),
+    offered: (everything, keep) => offeredEquipment(record, catalog, everything && lifts, keep).filter((row) => !podsOnly || podMountable(row)),
     describe: (row) => {
       const facts = itemFacts({ id: "trial", equipmentId: row.id, name: row.name, location: "body" }, record, catalog);
       const size = facts.tons === null ? "weight not known for a vehicle" : row.kind === "ammunition" ? `${plural(1, "slot")}, any weight from ${row.id.includes("machine-gun") || row.id.includes("nail") ? "half a ton" : "a ton"}` : `${plural(facts.tons, "ton")}, ${plural(facts.slots, "slot")}`;
-      return describeRow(row, size);
+      return describeRow(row, size, ruleset);
     },
   };
 }
 
-/** The picker line: tech base, the size text, a level above Standard and the prototype year. */
-export function describeRow(row: EquipmentRow, size: string): string {
+/** The picker line: tech base, the size text, a level above Standard and the prototype year, the last two only where the unit's edition asks levels and dates its equipment. */
+export function describeRow(row: EquipmentRow, size: string, ruleset: Ruleset = CLASSIC): string {
   const parts = [TECH_BASE_NAMES[row.techBase], size];
   const level = equipmentLevel(row);
-  if (level !== DEFAULT_LEVEL && level !== "introductory") parts.push(`${levelRow(level).label} level`);
-  if (row.prototypeYear !== undefined) parts.push(datesText(row.prototypeYear, row.availability[0]?.from).toLowerCase());
+  if (asksLevels(ruleset) && level !== DEFAULT_LEVEL && level !== "introductory") parts.push(`${levelRow(level).label} level`);
+  if (row.prototypeYear !== undefined && ruleset.dated) parts.push(datesText(row.prototypeYear, row.availability[0]?.from).toLowerCase());
   return parts.join(", ");
 }
 
@@ -97,19 +107,23 @@ export default function VehiclePicker({ source, title, current, onChoose, onClos
             }}
           />
         </div>
-        <div className="bt-field">
-          <label>
-            <input
-              type="checkbox"
-              checked={everything}
-              onChange={(event) => {
-                setEverything(event.target.checked);
-              }}
-            />{" "}
-            Show everything
-          </label>
-          <span className="bt-hint">{everything ? (source.everythingHint ?? "Showing every item printed for vehicles, whatever its tech base or era. Items above the unit's rules level stay hidden.") : "Showing what this unit's rules level, tech base and year allow."}</span>
-        </div>
+        {source.showEverything === false ? (
+          <p className="bt-hint">{source.offeredHint}</p>
+        ) : (
+          <div className="bt-field">
+            <label>
+              <input
+                type="checkbox"
+                checked={everything}
+                onChange={(event) => {
+                  setEverything(event.target.checked);
+                }}
+              />{" "}
+              Show everything
+            </label>
+            <span className="bt-hint">{everything ? (source.everythingHint ?? "Showing every item printed for vehicles, whatever its tech base or era. Items above the unit's rules level stay hidden.") : "Showing what this unit's rules level, tech base and year allow."}</span>
+          </div>
+        )}
         {total === 0 ? (
           <p>No equipment matches.</p>
         ) : (

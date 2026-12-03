@@ -1,24 +1,37 @@
 // The vehicles saved on this device, listed on the Classic home beside the 'Mechs: each opens in the vehicle editor or its record sheet. An OmniVehicle chassis is one row
 // that opens to its configurations (the shared rows of ui/editor/ConfigurationRows.tsx), each with its own Battle Value and cost.
-import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { Link, useNavigate } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
+import { copyState, copyTargets } from "../../rules/copy-edition";
+import type { Lack } from "../../rules/copy-edition";
 import { duplicateChassis } from "../../rules/omni-core";
+import { copyVehicleChassisToEdition, copyVehicleToEdition } from "../../rules/vehicle/copy";
+import CopyEdition from "../editor/CopyEdition";
 import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
 import { vehicleCost } from "../../rules/vehicle/cost";
 import { vehicleOmni } from "../../rules/vehicle/omni";
 import type { VehicleChassis } from "../../rules/vehicle/omni";
 import { motiveRowOf } from "../../rules/vehicle/vehicle";
+import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { ConfigurationRows } from "../editor/ConfigurationRows";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import { VEHICLE_EDITOR, VEHICLE_SHEET, vehicleEditorHref, vehicleSheetHref } from "./routes";
 import { openVehicleStorage } from "./storage";
 import type { VehicleEntry, VehicleStorage } from "./storage";
 import { VehicleOfficialBadge } from "./VehicleOfficial";
-import { bvHint, bvLabel } from "../../data/editions";
+import { bvHint, bvLabel, editionName } from "../../data/editions";
+import { vehicleBookOf } from "./book";
+
+const CATALOG_FAILED = "We could not load the equipment list, so the copy cannot be made. Try again.";
+
+/** The saved unit the copy dialog is open for: a vehicle, or an OmniVehicle chassis with its configurations. */
+type CopyOf = { name: string; editionId: string; unit: { record: VehicleRecord } | { chassis: VehicleChassis }; catalog: Catalog };
 
 export default function VehicleShelf() {
+  const navigate = useNavigate();
+  const [copying, setCopying] = useState<CopyOf>();
   const [storage, setStorage] = useState<VehicleStorage>();
   const [entries, setEntries] = useState<VehicleEntry[]>([]);
   const [catalog, setCatalog] = useState<Catalog>();
@@ -74,6 +87,55 @@ export default function VehicleShelf() {
     }
   };
 
+  /** Opens the copy dialog for a saved unit: the catalog is needed to say what the other edition lacks. */
+  const askCopy = async (name: string, unit: CopyOf["unit"]) => {
+    let loaded = catalog;
+    if (!loaded) {
+      try {
+        loaded = await loadCatalog();
+      } catch {
+        setStatus("");
+        setProblem(CATALOG_FAILED);
+        return;
+      }
+      setCatalog(loaded);
+    }
+    setProblem("");
+    setCopying({ name, editionId: "record" in unit ? unit.record.editionId : unit.chassis.editionId, unit, catalog: loaded });
+  };
+  const copyLacks = useCallback(
+    (target: string): Lack[] => {
+      if (!copying) return [];
+      return "record" in copying.unit ? copyVehicleToEdition(copying.unit.record, target, copying.catalog).lacks : copyVehicleChassisToEdition(copying.unit.chassis, target, copying.catalog).lacks;
+    },
+    [copying],
+  );
+  /** Makes the copy under the chosen edition, saves it, and opens it in the vehicle editor with notes that say it is a copy and what the edition lacks. */
+  const copyTo = async (targetEditionId: string) => {
+    if (!storage || !copying) return;
+    const { unit, catalog: forCopy, editionId } = copying;
+    setCopying(undefined);
+    let id: string;
+    let lacks: Lack[];
+    try {
+      if ("record" in unit) {
+        const made = copyVehicleToEdition(unit.record, targetEditionId, forCopy);
+        id = made.record.id;
+        lacks = made.lacks;
+        await storage.save(made.record);
+      } else {
+        const made = copyVehicleChassisToEdition(unit.chassis, targetEditionId, forCopy);
+        id = made.chassis.id;
+        lacks = made.lacks;
+        await storage.saveChassis(made.chassis);
+      }
+    } catch {
+      setProblem(STORAGE_WRITE_FAILED);
+      return;
+    }
+    void navigate(vehicleEditorHref(id), { state: copyState(editionId, targetEditionId, lacks) });
+  };
+
   if (entries.length === 0 && problem === "") return null;
   return (
     <section className="bt-section" aria-labelledby="bt-vehicles">
@@ -97,6 +159,7 @@ export default function VehicleShelf() {
                   <strong>{chassisName}</strong>
                   {` OmniVehicle, ${String(chassis.tons)} tons, ${configurations}`}
                   <span className="bt-row__credit">{`${motiveRowOf({ motive: chassis.base.motive })?.label ?? chassis.base.motive}`}</span>
+                  {vehicleBookOf(chassis.editionId) !== undefined && <span className="bt-row__credit">Built under {editionName(chassis.editionId)}</span>}
                 </span>
                 <span className="bt-row__actions">
                   <button
@@ -123,6 +186,11 @@ export default function VehicleShelf() {
                   <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${chassisName}`} onClick={() => { void duplicate(chassis); }}>
                     Duplicate
                   </button>
+                  {copyTargets(chassis.editionId, "vehicle").length > 0 && (
+                    <button type="button" className="bt-button bt-button--secondary" aria-label={`Copy to another edition: ${chassisName}`} onClick={() => { void askCopy(chassisName, { chassis }); }}>
+                      Copy to another edition
+                    </button>
+                  )}
                   <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${chassisName}`} onClick={() => { setConfirming({ id: entry.id, name: chassisName }); }}>
                     Delete
                   </button>
@@ -156,6 +224,7 @@ export default function VehicleShelf() {
                     <span className="bt-row__credit">
                       <VehicleOfficialBadge record={record} />
                     </span>
+                    {vehicleBookOf(record.editionId) !== undefined && <span className="bt-row__credit">Built under {editionName(record.editionId)}</span>}
                   </>
                 ) : (
                   <span className="bt-row__credit">{entry.unreadable}</span>
@@ -170,6 +239,11 @@ export default function VehicleShelf() {
                     <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${name}`} to={vehicleSheetHref(entry.id)}>
                       Record sheet
                     </Link>
+                    {copyTargets(record.editionId, "vehicle").length > 0 && (
+                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Copy to another edition: ${name}`} onClick={() => { void askCopy(name, { record }); }}>
+                        Copy to another edition
+                      </button>
+                    )}
                   </>
                 )}
                 <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={() => { setConfirming({ id: entry.id, name }); }}>
@@ -199,6 +273,20 @@ export default function VehicleShelf() {
             </button>
           </span>
         </div>
+      )}
+      {copying && (
+        <CopyEdition
+          name={copying.name}
+          editionId={copying.editionId}
+          family="vehicle"
+          lacksFor={copyLacks}
+          onCopy={(target) => {
+            void copyTo(target);
+          }}
+          onClose={() => {
+            setCopying(undefined);
+          }}
+        />
       )}
     </section>
   );

@@ -20,8 +20,8 @@ beforeAll(async () => {
 });
 
 describe("which families an edition builds", () => {
-  it("is the edition's own ready list: Master Rules, Revised builds the BattleMech and the OmniMech", () => {
-    expect(["mech", "omnimech", "industrialmech", "vehicle", "protomech", "infantry"].map((id) => buildsUnitType(MR, id))).toEqual([true, true, false, false, false, false]);
+  it("is the edition's own ready list: Master Rules, Revised builds the BattleMech, the OmniMech and the combat vehicle", () => {
+    expect(["mech", "omnimech", "industrialmech", "vehicle", "protomech", "infantry"].map((id) => buildsUnitType(MR, id))).toEqual([true, true, false, true, false, false]);
   });
   it("is every 'Mech type and each listed family for the current editions, one 'Mech for Gothic, and Classic's for an edition it does not know", () => {
     for (const id of [TW, "bcr-tm", undefined, "no-such-edition"]) expect(FAMILIES.map((u) => buildsUnitType(id, u)), String(id)).toEqual(Array(FAMILIES.length).fill(true));
@@ -34,16 +34,16 @@ describe("which families an edition builds", () => {
 });
 
 describe("one flag moves every reader", () => {
-  const vehicle = LEGACY_EDITIONS[0]?.unitTypes.find((u) => u.id === "vehicle");
+  const infantry = LEGACY_EDITIONS[0]?.unitTypes.find((u) => u.id === "infantry");
   const omni = LEGACY_EDITIONS[0]?.unitTypes.find((u) => u.id === "omnimech");
   afterEach(() => {
-    if (vehicle) vehicle.ready = false;
+    if (infantry) infantry.ready = false;
     if (omni) omni.ready = true;
   });
   it("the new-unit form and the copy list follow a family's flag", () => {
-    expect([familyOffered(MR, "vehicle"), copyTargets(TW, "vehicle").map((e) => e.id)]).toEqual([false, ["bcr-tm"]]);
-    vehicle!.ready = true;
-    expect([familyOffered(MR, "vehicle"), copyTargets(TW, "vehicle").map((e) => e.id)]).toEqual([true, ["bcr-tm", MR]]);
+    expect([familyOffered(MR, "infantry"), copyTargets(TW, "infantry").map((e) => e.id)]).toEqual([false, ["bcr-tm"]]);
+    infantry!.ready = true;
+    expect([familyOffered(MR, "infantry"), copyTargets(TW, "infantry").map((e) => e.id)]).toEqual([true, ["bcr-tm", MR]]);
   });
   it("the unit-type check, the type choice and the copy's list of what is missing follow an OmniMech's flag", () => {
     const record = bipedRecord({ editionId: MR, unitType: "omnimech", techBase: "inner-sphere", year: null, rulesLevel: "standard" });
@@ -61,7 +61,7 @@ describe("where a unit may be copied", () => {
     expect(ids(TW, "mech")).toEqual(["bcr-tm", MR]);
     expect(ids(TW, "omnimech")).toEqual(["bcr-tm", MR]);
     expect(ids(MR, "mech")).toEqual([TW, "bcr-tm"]);
-    expect(ids(TW, "vehicle")).toEqual(["bcr-tm"]);
+    expect(ids(TW, "vehicle")).toEqual(["bcr-tm", MR]);
     expect(ids(MR, "vehicle")).toEqual([TW, "bcr-tm"]);
   });
 });

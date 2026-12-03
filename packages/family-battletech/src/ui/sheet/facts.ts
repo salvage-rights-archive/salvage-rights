@@ -113,7 +113,7 @@ export function withDazzle(lines: InventoryLine[]): InventoryLine[] {
 }
 
 /** The edition's line on the sheet: its name, and, under an edition with a book of its own, the book's printing too. */
-function editionLine(editionId: string, ruleset: ReturnType<typeof rulesetOf>): string {
+export function editionLine(editionId: string, ruleset: ReturnType<typeof rulesetOf>): string {
   const printing = ruleset.rules === undefined ? undefined : ALL_EDITIONS.find((e) => e.id === editionId)?.books.find((b) => b.role === "play")?.printing;
   return printing === undefined ? editionName(editionId) : `${editionName(editionId)} (${printing})`;
 }

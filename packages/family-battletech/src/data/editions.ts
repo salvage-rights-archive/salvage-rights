@@ -72,7 +72,7 @@ export const LEGACY_EDITIONS: Edition[] = [
     name: "Master Rules, Revised",
     books: (["play", "construction"] as const).map((role) => ({ role, title: MASTER_RULES_REVISED_BOOK, printing: "FanPro 35000", errata: "1 October 2004" })),
     battleValue: ["mech", "omnimech", "vehicle"],
-    unitTypes: UNIT_TYPES.filter((u) => ["mech", "omnimech", "vehicle", "protomech", "infantry"].includes(u.id)).map((u) => ({ ...u, ready: u.id === "mech" || u.id === "omnimech" })),
+    unitTypes: UNIT_TYPES.filter((u) => ["mech", "omnimech", "vehicle", "protomech", "infantry"].includes(u.id)).map((u) => ({ ...u, ready: u.id === "mech" || u.id === "omnimech" || u.id === "vehicle" })),
   },
 ];
 /** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready. */

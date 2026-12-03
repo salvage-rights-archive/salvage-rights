@@ -12,6 +12,7 @@ import { vehicleCost } from "../../rules/vehicle/cost";
 import { slotTally } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import type { CompareColumn } from "../editor/OmniBar";
+import { vehicleBookOf } from "./book";
 
 const number = (x: number) => x.toLocaleString("en-US", { maximumFractionDigits: 2 });
 const tons = (x: number) => `${number(x)} ${x === 1 ? "ton" : "tons"}`;
@@ -62,8 +63,11 @@ export const VEHICLE_COMPARE: readonly CompareColumn<VehicleRecord, VehicleChass
   },
 ];
 
-/** The line under the vehicle table: whose Battle Value it is, and the Omni factor in the cost. */
-export const vehicleCompareNote = (editionId: string): string => `${bvSpelled(editionId, "vehicle")} is for a Gunnery 4, Piloting 5 crew. Cost includes the Omni factor of 1.25.`;
+/** The line under the vehicle table: whose Battle Value it is, and the Omni factor in the cost (where the edition's book prints none, that is said instead). */
+export const vehicleCompareNote = (editionId: string): string => {
+  const book = vehicleBookOf(editionId);
+  return `${bvSpelled(editionId, "vehicle")} is for a Gunnery 4, Piloting 5 crew. ${book === undefined || book.omniCostFactor ? "Cost includes the Omni factor of 1.25." : `Cost has no Omni factor: the book prints none (p. ${String(book.costPage)}).`}`;
+};
 
 /** What a configuration's pods use of the pod space the base leaves; nothing on the base itself (the figures panel says its pod space). */
 export function VehiclePodSpace({ chassis, selected, catalog, onEditBase }: { chassis: VehicleChassis; selected: string; catalog: Catalog; onEditBase: () => void }) {
