@@ -267,3 +267,36 @@ export const SKILL_MULTIPLIER: { page: number; rows: readonly (readonly number[]
     [0.95, 0.9, 0.85, 0.8, 0.75, 0.7, 0.65, 0.6],
   ],
 };
+
+// ---------------------------------------------------------------------------------------------------------------------------------
+// ProtoMechs (pp. 155-156, 158): the steps that differ from a combat vehicle's
+// ---------------------------------------------------------------------------------------------------------------------------------
+/** The ProtoMech Missile Weapons BV table (p. 155): [tubes, item BV, ammunition BV a ton] for a launcher of a number of tubes that is not a standard size. The standard sizes (LRM 5, 10, 15 and 20, SRM 2, 4
+ * and 6, Streak SRM 2, 4 and 6) are the Clan table's rows (p. 157), which `protoLauncherBv` reads. The odd steps are as printed. */
+export const PROTO_MISSILES: { page: number; tables: Record<string, readonly (readonly [tubes: number, bv: number, ammoBv: number])[]>; standard: Record<string, { id: (tubes: number) => string; sizes: readonly number[] }> } = {
+  page: 155,
+  tables: {
+    lrm: [[1, 17, 2], [2, 25, 3], [3, 35, 5], [4, 46, 6], [6, 69, 9], [7, 92, 12], [8, 93, 12], [9, 95, 12], [11, 139, 18], [12, 141, 18], [13, 161, 20], [14, 163, 21], [16, 214, 27], [17, 215, 27], [18, 217, 27], [19, 218, 28]],
+    srm: [[1, 15, 2], [3, 30, 4], [5, 58, 8]],
+    streak: [[1, 20, 3], [3, 59, 8], [5, 99, 13]],
+  },
+  standard: {
+    lrm: { id: (tubes) => `lrm-${String(tubes)}-clan`, sizes: [5, 10, 15, 20] },
+    srm: { id: (tubes) => `srm-${String(tubes)}-clan`, sizes: [2, 4, 6] },
+    streak: { id: (tubes) => `streak-srm-${String(tubes)}-clan`, sizes: [2, 4, 6] },
+  },
+};
+
+/** The Battle Value of a ProtoMech launcher of `tubes` tubes of a kind (`PROTO_LAUNCHERS` key), with its ammunition BV a ton and the page it is on: the ProtoMech table (p. 155), else the Clan table row
+ * for a standard size (pp. 157-158). Undefined for a kind or a count the book prints no figure for (the Streak LRM is not in it). */
+export function protoLauncherBv(kind: string, tubes: number): { bv: number; ammoBv: number; page: number } | undefined {
+  const printed = Object.hasOwn(PROTO_MISSILES.tables, kind) ? PROTO_MISSILES.tables[kind]?.find(([count]) => count === tubes) : undefined;
+  if (printed) return { bv: printed[1], ammoBv: printed[2], page: PROTO_MISSILES.page };
+  const standard = Object.hasOwn(PROTO_MISSILES.standard, kind) ? PROTO_MISSILES.standard[kind] : undefined;
+  const entry = standard?.sizes.includes(tubes) ? bv1Entry(standard.id(tubes)) : undefined;
+  return entry?.ammoBv === undefined ? undefined : { bv: entry.bv, ammoBv: entry.ammoBv, page: entry.pages[0] ?? PROTO_MISSILES.page };
+}
+
+/** A ProtoMech Defensive Battle Rating adds its armor factor once, half its internal structure points and its tonnage, with no Vehicle Type Modifier, and its Defensive Movement Factor is 0.1 higher
+ * (pp. 154, 156). The skill multiplier reads the table column 5 for every ProtoMech, whose pilot has no Piloting Skill (p. 158). */
+export const PROTO_DEFENSIVE = { page: 156, armorFactor: 1, structureFactor: 0.5, tonnage: 1, movementBonus: 0.1, skillColumn: 5, skillPage: 158 };

@@ -12,7 +12,8 @@ import { protoLowestLevel } from "../../rules/protomech/checks";
 import type { ProtoFinding } from "../../rules/protomech/checks";
 import { markProtoOfficial, protoOfficialState } from "../../rules/protomech/official";
 import { offeredEquipment } from "../../rules/protomech/offered";
-import { protoBattleValue, protoCost } from "../../rules/protomech/rating";
+import { protoBattleValueFor } from "../../rules/protomech/battle-value";
+import { protoCost } from "../../rules/protomech/rating";
 import type { ProtoRecord } from "../../rules/protomech/record";
 import { tidy } from "../../rules/walk";
 import { NumberField, SelectField, TextField, fieldId } from "../aero/fields";
@@ -304,7 +305,7 @@ export function WeaponsPanel({ record, catalog, onEdit }: PartProps & { catalog:
 
 /** Weight lines, Battle Value and cost, with what could not be valued. */
 export function RatingPanel({ record, catalog }: { record: ProtoRecord; catalog: Catalog }) {
-  const bv = useMemo(() => protoBattleValue(record, catalog), [record, catalog]);
+  const bv = useMemo(() => protoBattleValueFor(record, catalog), [record, catalog]);
   const cost = useMemo(() => protoCost(record, catalog), [record, catalog]);
   const weight = useMemo(() => tally(record, catalog), [record, catalog]);
   return (
@@ -317,8 +318,18 @@ export function RatingPanel({ record, catalog }: { record: ProtoRecord; catalog:
       </p>
       <details>
         <summary>How it adds up</summary>
-        <p className="bt-hint">{`Defensive: armor ${num(bv.defensive.armor)} + structure ${num(bv.defensive.structure)} + equipment ${num(bv.defensive.equipment)} = ${num(bv.defensive.subtotal)}, times ${num(bv.defensive.factor)} (target modifier +${String(bv.defensive.targetModifier)}, and 0.1 for a ProtoMech) = ${num(bv.defensive.rating)}.`}</p>
-        <p className="bt-hint">{`Offensive: weapons and ammunition ${num(bv.offensive.weapons)}, times the Speed Factor ${num(bv.offensive.speedFactor)} (speed ${String(bv.offensive.speed)}) = ${num(bv.offensive.rating)}.`}</p>
+        {bv.steps !== undefined ? (
+          <ul className="bt-list">
+            {bv.steps.map((step) => (
+              <li key={step.label} className="bt-hint">{`${step.label}: ${num(step.value)}${step.note === undefined ? "" : ` (${step.note})`}`}</li>
+            ))}
+          </ul>
+        ) : (
+          <>
+            <p className="bt-hint">{`Defensive: armor ${num(bv.defensive.armor)} + structure ${num(bv.defensive.structure)} + equipment ${num(bv.defensive.equipment)} = ${num(bv.defensive.subtotal)}, times ${num(bv.defensive.factor)} (target modifier +${String(bv.defensive.targetModifier)}, and 0.1 for a ProtoMech) = ${num(bv.defensive.rating)}.`}</p>
+            <p className="bt-hint">{`Offensive: weapons and ammunition ${num(bv.offensive.weapons)}, times the Speed Factor ${num(bv.offensive.speedFactor)} (speed ${String(bv.offensive.speed)}) = ${num(bv.offensive.rating)}.`}</p>
+          </>
+        )}
         <p className="bt-hint">{`Cost: ${money(cost.structural)} structure and ${money(cost.equipment)} equipment, times ${num(cost.multiplier)}. Ammunition is not priced, as in the book's worked example.`}</p>
         <ul className="bt-list">
           {weight.lines.map((line) => (
