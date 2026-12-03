@@ -7,8 +7,9 @@
 import { ARMOR, ENGINE_TYPES, MIXED_TECHNOLOGY, MODULAR_ARMOR, PATCHWORK_ARMOR, VEHICULAR_STEALTH } from "../data/chassis";
 import { crowdedModular, hasStealthEcm, modularItems, modularPoints } from "./advanced-armor";
 import type { RulesLevel } from "../data/chassis";
-import { CAPITAL_FIGURES, CAPITAL_SYSTEMS, CRAFT_FIGURES, DEFAULT_AERO_EDITION, capitalSystemFigure, FIGHTER_ARMOR_TYPES, FIGHTER_FIGURES, fighterPatchworkTypes, aeroEditionName, aeroTypesFor, figureOf, kindFigureOf } from "../data/aero";
-import type { AeroArmorType, AeroTypeRow, FigureGroup, FighterKind, FighterPatchworkType } from "../data/aero";
+import { CAPITAL_FIGURES, CAPITAL_SYSTEMS, CRAFT_FIGURES, DEFAULT_AERO_EDITION, capitalSystemFigure, FIGHTER_ARMOR_TYPES, FIGHTER_FIGURES, fighterPatchworkTypes, aeroEditionName, aeroTypesFor, figureOf, kindFigureOf, omniFighterCite } from "../data/aero";
+import type { AeroArmorType, AeroTypeRow, FigureGroup, FighterKind, FighterPatchworkType, OmniFighterTopic } from "../data/aero";
+import { fighterLinkOf, omniFindings, omniWeights } from "./aero-omni";
 import { AERO_WEAPON_EDITIONS, aeroWeaponOffered } from "../data/aero-weapons";
 import { armorTypeAt, capitalKind, fighterArcs, fighterArmor, fighterArmorLimit, fighterArmorTons, fighterPatchworkActive, energyWeaponHeat, fighterHeat, fighterKind, fighterPartsNotOffered, fighterTally, engineRating, fuelPoints, locationsOf, subCompact, vessel, wingsMatch, aeroLocationName } from "./aero";
 import type { AeroRecord } from "./aero";
@@ -50,6 +51,11 @@ const kindPageOf = <T>(group: Record<FighterKind, FigureGroup<T>>, kind: Fighter
 const withCite = (cite: string | undefined): { cite?: string } => (cite === undefined ? {} : { cite });
 const typeRow = (record: AeroRecord): AeroTypeRow | undefined => aeroTypesFor(record.editionId).find((row) => row.type === record.unitType);
 const KIND_NAMES: Record<FighterKind, string> = { aerospace: "aerospace", conventional: "conventional" };
+const tonsText = (x: number): string => `${num(x)} ${tidy(x) === 1 ? "ton" : "tons"}`;
+const omniCite = (editionId: string, topic: OmniFighterTopic): string | undefined => {
+  const cite = omniFighterCite(editionId, topic);
+  return cite === undefined ? undefined : bookPage(cite);
+};
 
 // ---- The checks ---------------------------------------------------------------------------------------------------------------
 
@@ -80,8 +86,12 @@ const weightCheck: AeroCheck = {
     if (!fighterKind(record) && !ship) return [];
     const tally = ship ? ship.tally : fighterTally(record, catalog);
     const out: AeroFinding[] = [];
-    if (tally.remaining < 0) out.push({ check: "weight", level: "error", message: `The parts weigh ${num(tally.total)} tons, ${num(-tally.remaining)} over the unit's ${num(record.tons)}.`, where: { field: "tons" } });
-    else if (tally.remaining > 0 && tally.unknown.length === 0) out.push({ check: "weight", level: "note", message: ship ? `${num(tally.remaining)} tons of the unit's ${num(record.tons)} are left over, which the book counts as cargo space.` : `${num(tally.remaining)} tons of the unit's ${num(record.tons)} are not used.`, where: { field: "tons" } });
+    // A configuration of an OmniFighter has the pod space its base leaves (TechManual p. 181): what is over is said in pod tons. The base is no finished unit: what its fixed parts leave is pod space, which the Omni check says, not waste.
+    const pods = ship ? undefined : omniWeights(record, catalog);
+    const onBase = !ship && fighterLinkOf(record.omni)?.isBase === true;
+    if (tally.remaining < 0 && pods !== undefined) out.push({ check: "weight", level: "error", message: `The pods weigh ${tonsText(pods.podTons)}, which is ${tonsText(-tally.remaining)} over the pod space of ${tonsText(pods.space)}.`, where: { field: "tons" }, ...withCite(omniCite(record.editionId, "base")) });
+    else if (tally.remaining < 0) out.push({ check: "weight", level: "error", message: `The parts weigh ${num(tally.total)} tons, ${num(-tally.remaining)} over the unit's ${num(record.tons)}.`, where: { field: "tons" } });
+    else if (tally.remaining > 0 && tally.unknown.length === 0 && !onBase) out.push({ check: "weight", level: "note", message: ship ? `${num(tally.remaining)} tons of the unit's ${num(record.tons)} are left over, which the book counts as cargo space.` : `${num(tally.remaining)} tons of the unit's ${num(record.tons)} are not used.`, where: { field: "tons" } });
     const mounts = tally.unknown.filter((id) => id !== "engine");
     if (mounts.length > 0) out.push({ check: "weight", level: "note", message: `${String(mounts.length)} item${mounts.length === 1 ? "" : "s"} could not be weighed because we have no weight for ${mounts.length === 1 ? "it" : "them"}, so the total is short.`, where: { field: "mounts" } });
     return out;
@@ -528,8 +538,11 @@ const officialCheck: AeroCheck = {
 
 // ---- Running them ---------------------------------------------------------------------------------------------------------------
 
+/** OmniFighters: the base, the pods, the heat sinks and the fuel (rules/aero-omni.ts). A fighter not marked Omni says nothing. */
+const omniCheck: AeroCheck = { id: "omni", run: ({ record, catalog }) => omniFindings(record, catalog) };
+
 /** One table of checks. The small craft, DropShip and capital ship pieces add their checks here. */
-export const AERO_CHECKS: AeroCheck[] = [typeCheck, weightCheck, engineCheck, lotsCheck, fuelCheck, armorCheck, patchworkCheck, heatCheck, arcsCheck, equipmentCheck, yearCheck, datesCheck, levelCheck, officialCheck, ...VESSEL_CHECKS];
+export const AERO_CHECKS: AeroCheck[] = [typeCheck, weightCheck, engineCheck, lotsCheck, fuelCheck, armorCheck, patchworkCheck, heatCheck, arcsCheck, equipmentCheck, yearCheck, datesCheck, levelCheck, officialCheck, omniCheck, ...VESSEL_CHECKS];
 
 /** Every finding for the unit under its own edition. Never throws: a check that fails on a record it does not understand gives a note. */
 export function checkAero(record: AeroRecord, catalog: Catalog): AeroFinding[] {

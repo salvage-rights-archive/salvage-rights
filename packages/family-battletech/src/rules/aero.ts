@@ -37,6 +37,8 @@ export interface AeroMount {
   aft?: true;
   /** The size the player chose for an item sold by size, as on a 'Mech mount. */
   amount?: number;
+  /** Set only on a resolved OmniFighter configuration: this item is one of the configuration's pods, not fixed equipment of the base (rules/aero-omni.ts). */
+  pod?: true;
 }
 
 export interface AeroBay {
@@ -194,7 +196,7 @@ function numbers(v: unknown): Record<string, number> {
   return isObject(v) ? (Object.fromEntries(Object.entries(v).filter(([, n]) => isNumber(n))) as Record<string, number>) : {};
 }
 
-const MOUNT_KEYS = ["id", "equipmentId", "name", "arc", "bay", "aft", "amount"] as const;
+const MOUNT_KEYS = ["id", "equipmentId", "name", "arc", "bay", "aft", "amount", "pod"] as const;
 function mountOf(v: Record<string, unknown>, index: number): AeroMount {
   const mount: AeroMount = {
     ...unknownKeys(v, MOUNT_KEYS),
@@ -206,6 +208,7 @@ function mountOf(v: Record<string, unknown>, index: number): AeroMount {
   if (isString(v.bay)) mount.bay = v.bay;
   if (v.aft === true) mount.aft = true;
   if (isNumber(v.amount)) mount.amount = v.amount;
+  if (v.pod === true) mount.pod = true;
   return mount;
 }
 
