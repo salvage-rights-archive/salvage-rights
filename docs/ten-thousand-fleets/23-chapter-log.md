@@ -3631,3 +3631,43 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** Whether the four end conditions are ever used. What Cuevas and her crew film from outside. Whether the Deeps' instability matters in the fight. And what Arc does with his emperor's command, now that he is in the cockpit.
 
 **Not added.** The author's note (Patreon at chapter 102, the mech art he has ordered, and the bunk he shared with his wife against a radiator), the mech-stat link, the advertisement, and the dramatis personae's annotations — "Achievement: Well Rested Boyfriend: Unlocked.", "Would not have minded an excuse to call this off for medical reasons.", "No panic attacks!", ""My duty is to carb load you."", "Post-duel celebration planner.", "Anti-anxiety psycher.", ""Shoot the assholes, buddy.""
+
+## Chapter 83 — The Duel on Chel II: Into the Deeps
+
+**Stated.** 18 May 2848, the surface of Chel and the caverns under it — the fight itself, and the first half of it lost.
+
+**The approach.** Iceni has the waypoint: the Deeps are **forty-five kilometres** out, with a **thirty-six-kilometre radius** closed to all air and ground traffic, violators to be fired upon — "exactly the range of a short-range missile," Arc mutters. The fuel matters: Lady Ren has **one tonne** for her thrusters and Radecki carries **eight times** that, so Iceni angles the nozzles to forty-five degrees and burns for three seconds at **three and a half gravities**, Arc's body at almost two hundred and forty kilograms, breathing out through his lips like a straw the way the first centrifuge session taught him and feeling the skinsuit's hydrostatic channels take the load. The parabola carries him up over the grey horizon — Vidako's curve hanging above it, the stars wheeling — and down again: ten minutes to target at ninety-five per cent, landing at **ninety-one** with the legs flexed the way Estrada taught.
+
+**The shield.** Mated to the left arm and held in front of the chest to pin the rifle against the chassis: two plates of ceramic armour Natalie Ramírez salvaged, with lightweight composite metal foam sprayed between them, "capable of stopping fifty caliber bullets by itself". Roughly rectangular, but the lower edge is two angles meeting at a sharp point.
+
+**The audience.** Three **media satellites** in synchronous orbit above the site, outside the closure and filming. Marlowe: "There isn't much we can do about them at the moment. Just ignore them."
+
+**The ground.** The Deeps from outside are a **sinkhole**, the surface collapsed into a roughly circular depression broken by cracks, with **three entrances**, each marked in advance as wide enough for a **twenty-two-metre, fifty-five-ton** mech. Iceni switches the optical feed to low light; the rock faces come up in bright monochrome outlines. Arc walks to the nearest entrance, reports himself in, and drops.
+
+**The first exchange.** He lays **Crow's Foot** mines across the upper slopes from two missile launches — dozens of submunitions that fall in Chel's light gravity and acquire with seismic, acoustic and infrared sensors, not pressure plates, "planted in a pair" — then preps chaff and flares. Radecki is faster than expected: the Kestrel can pull **ten gravities**, and Jessica's training data has him handling **at least seven**. Contact at the north entry, and Arc empties the cavern with ten million aluminium-coated glass-fibre dipoles under eight millimetres long, blue-burning flares of magnesium, Teflon and Viton, and Iceni's jammer matching the cloud's radar frequency to the mech. Radecki answers with **eight short-range missiles** and two **Centauran Optics heavy lasers** "strong enough to melt warship armor". The mines catch him, Arc's rifle splashes ceramic off his upper left torso, one laser burns a rock face instead of the mech — and the other takes the shield dead centre. Two of Radecki's **twenty-four MIRV** warheads finish it; Lady Ren's left arm is left holding scrap, while the other twenty-two go wide or die in the chaff, and the classified **IMT plasma shield generator** flashes a bubble of plasma that eats the blast.
+
+**The law.** Wishing Iceni could fire his shoulder missile packs the moment Radecki showed himself, Arc is stopped by the Imperium's own rule: "the imperium's laws prevented artificial intelligences from ever using a weapon independently of a living, biological operator."
+
+**Buried Mountain.** He drops into the next cavern, throws the ruined shield away and takes position behind the enormous rounded-pyramid rock that splits it. Radecki comes down fast, and the exchange goes badly: half a dozen missiles shatter the rock, a heavy laser hits directly over the cockpit, and a dozen MIRV warheads pepper the upper half of the mech. Arc's body is thrown against the restraints; there is smoke in the cockpit and some of the lights are out. The readout says the upper half is yellow except the centre torso, which is glowing orange — "Radecki's aim had been true, and he'd shot to kill" — and the rifle's barrel is pitted and torn, so he throws that away too. A mine from the earlier salvo detonates late behind him; only one of the pair went off.
+
+**The offer.** Radecki, on the comm: "You can still surrender... You must know you're beaten. My AI says you've lost your shield, your rifle, and just about all your missiles. And I know I got you right above the cockpit. You're lucky there's anything at all left between you and the vacuum. One girl isn't worth dying, mole-rat." Arc's answer: "Fuck off. If you want to win this, Radecki, you're going to have to chase me." Then he takes Lady Ren down into **Dead Man's Drop**.
+
+**Matched already.** The Deeps as the ground and the first chamber's dimensions (`04-`, `11-` §4, ch. 82); the duel's conduct and the overwatch (`11-` §4, ch. 82); the Karabela as a Kestrel K with a duel fit (`07-`, ch. 66); Crow's Foot rockets as mech-scale mines (`07-` §7.5); chaff and flares as a Kestrel fit (`07-`); the IMT plasma shield generator (`09-`, `02-`); the ban on an AI firing alone (`19-` §5, `21-` §); "mole-rat" as the academy's slang (`13-`, ch. 46); the skinsuit and the centrifuge (`07-`, `08-`, ch. 82).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The closures** | 36 km of no traffic, and media satellites holding outside it | `11-` §4 |
+| **The fuel asymmetry** | One tonne against eight, the burn, the percentages | `11-` §4 |
+| **The cavern names and the sinkhole** | Exley Gap, Buried Mountain Cavern, Dead Man's Drop | `04-` §5 |
+| **The salvaged shield** | Two ceramic plates and metal foam, built by Natalie | `07-` |
+| **The Karabela in the air** | Centauran heavy lasers and twenty-four MIRVs | `07-` |
+| **Crow's Foot detail** | Pairs, and seismic, acoustic and infrared fusing | `07-` §7.5 |
+| **Chaff and flares in use** | Ten million dipoles, the blue flare mix, the jammer | `07-` |
+| **The AI weapons law, on the page** | No weapon without a living operator | `19-` §5 |
+| **Radecki's kill shot and taunt** | "One girl isn't worth dying, mole-rat" | `22-cast.md` |
+
+**Open.** Who wins — the chapter ends with Arc going down into the maze, not out of it. Whether the shield can be replaced before any second duel. What the media satellites' footage shows the Imperium. And what is down Dead Man's Drop, which the survey maps barely cover.
+
+**Not added.** The author's note (Patreon at chapter 103, the dead home computer and the replacement laptop, the original plan that had the duel end volume one, and his invitation to correct his physics), the mech-stat link, the advertisement, and the dramatis personae's annotations — "Past the time for anxiety.", "Maybe should have painted her mech with vertical black and white stripes to referee this thing...", "Overconfident."
