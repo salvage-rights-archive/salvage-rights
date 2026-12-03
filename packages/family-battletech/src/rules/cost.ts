@@ -4,6 +4,7 @@
 // took from the Inner Sphere entry is listed in `notes`. The figures are in data/cost.ts. Under an edition with its own cost tables
 // (Master Rules, Revised, printed pp. 149-151) the edition's list and parts gate every price, its page cites replace TechManual's,
 // and the OmniMech's quarter is its own "OmniMech conversion" line on p. 149 where the current books multiply the whole sum by 1.25.
+import { ENGINE_TYPES } from "../data/chassis";
 import type { Cite, Checked } from "../data/chassis";
 import type { BookPage } from "../data/vehicle";
 import {
@@ -349,7 +350,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   if (sinks && Number.isFinite(chassis.heatSinks.count)) {
     if (sinks.assumed) assume(`Heat sinks "${chassis.heatSinks.type}"`);
     // With a non-fusion engine there are no free sinks: every one is paid for (printed p.278).
-    const free = NON_FUSION_ENGINES.includes(chassis.engine.type) || chassis.engine.type === "ice-low-tech" ? 0 : sinks.free;
+    const free = NON_FUSION_ENGINES.includes(chassis.engine.type) || own(ENGINE_TYPES.types, chassis.engine.type)?.iceMech === true ? 0 : sinks.free;
     const paid = Math.max(0, chassis.heatSinks.count - free);
     add(structural, `Heat sinks (${chassis.heatSinks.type}, ${paid} paid for)`, heatSinkCost(sinks.each, free, chassis.heatSinks.count), `${money(sinks.each)} x ${paid}`, HEAT_SINK_COST, levelThree("heatSink", chassis.heatSinks.type));
   } else skip(`Heat sinks "${chassis.heatSinks.type}"`, noPrice("heatSink", chassis.heatSinks.type, "the cost table has no such heat sink"));

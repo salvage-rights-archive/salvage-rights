@@ -46,7 +46,7 @@ describe("very light 'Mechs (p. 64)", () => {
     const weighs = (record: MechRecord) => errors(record, "weight").filter((f) => /weighs/.test(f.message));
     expect(weighs(three({ tons: 10 }))).toEqual([]);
     expect(weighs(three({ tons: 15 }))).toEqual([]);
-    expect(weighs(three({ tons: 10, rulesLevel: "standard" })).length).toBe(1);
+    expect(weighs(three({ tons: 10, rulesLevel: "standard" }))).toEqual([]); // below Level Three the level check names it, once (review 9, T37)
     // A weight between the two, or a ton under ten, is still wrong.
     expect(weighs(three({ tons: 12 })).length).toBe(1);
     expect(levelItems(three({ tons: 10 }), catalog).some((i) => i.what === "option" && i.level === "experimental" && i.cite?.page === 64)).toBe(true);
@@ -104,9 +104,9 @@ describe("utility 'Mechs (pp. 64-65)", () => {
     // 50 t: 10 t, not 5.
     expect(weightLine(utility(), catalog, "Structure")).toBe(10);
     expect(weightLine(three(), catalog, "Structure")).toBe(5);
-    // Endo steel is half of that: 5 t.
+    // The book says a utility 'Mech must allocate a fifth of its tonnage to internal structure, whatever the type: endo steel is 10 t too (our reading of p. 64; review 9, T20).
     const base = utility();
-    expect(weightLine({ ...base, chassis: { ...base.chassis, structure: "endo-steel" } }, catalog, "Structure")).toBe(5);
+    expect(weightLine({ ...base, chassis: { ...base.chassis, structure: "endo-steel" } }, catalog, "Structure")).toBe(10);
   });
   it("have the combine, lift hoist and chainsaw at the book's weights, slots and prices, listed on p. 65", () => {
     const row = (id: string) => catalog.rowFor(id, MR) as EquipmentRow;
@@ -221,5 +221,31 @@ describe("Battle Value of the construction options (Maximum Tech p. 92)", () => 
     const whole = battleValue1(plain(), catalog).defensive.subtotal;
     expect(battleValue1(plain({ levelThree: { armored: { engine: true } } }), catalog).defensive.subtotal - whole).toBe(30);
     expect(battleValue1(plain({ levelThree: { armored: { cockpit: true } } }), catalog).defensive.subtotal - whole).toBe(5);
+  });
+});
+
+describe("the large internal combustion engine is an internal combustion engine in a BattleMech (p. 64, review 9 T19)", () => {
+  const lasers = [mount("l1", "medium-laser-is", "LA", 4), mount("l2", "medium-laser-is", "RA", 4)];
+  const large = (patch: Partial<MechRecord> = {}): MechRecord => {
+    const base = three({ mounts: [...lasers, mount("jj", "jump-jet-is", "CT", 10)], ...patch });
+    return { ...base, chassis: { ...base.chassis, engine: { type: "large-ice", rating: 405 } } };
+  };
+  it("is barred from a Clan 'Mech and from jump jets, as the low-tech engine is, and may take a mechanical booster", () => {
+    expect(errors(large({ techBase: "clan" }), "level-three").filter((f) => /Clan/.test(f.message)).length).toBe(1);
+    expect(errors(large(), "level-three").map((f) => f.cite)).toEqual([{ book: MAXIMUM, page: 64 }]);
+    expect(errors(large({ mounts: [...lasers, mount("mjb", "mechanical-jump-booster-is", "LL", 0)] }), "level-three")).toEqual([]);
+  });
+  it("carries power amplifiers and no free heat sinks, as the low-tech engine does", () => {
+    expect(freeHeatSinks(large())).toBe(0);
+    expect(weightLine(large(), catalog, "Power amplifiers")).toBe(1);
+  });
+});
+
+describe("a very light 'Mech below Level Three (p. 64, review 9 T37)", () => {
+  it("is told once that it needs Level Three, not also that its tonnage is not allowed", () => {
+    const record = three({ tons: 10, rulesLevel: "standard" });
+    const said = runChecks(record, catalog).filter((f) => f.level === "error" && f.where?.field === "tons");
+    expect(said.map((f) => [f.check, f.cite])).toEqual([["level", { book: MAXIMUM, page: 64 }]]);
+    expect(said[0]?.message).toContain("Level Three");
   });
 });
