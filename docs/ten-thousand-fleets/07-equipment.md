@@ -139,7 +139,7 @@ actually be the one in the cockpit."
 
 | Item | What the story says | Status | Chapter |
 | --- | --- | --- | --- |
-| **Riptide** | A **190-tonne** naval 'Mech, "as much an armored submarine as a mech": it breaches from open water beyond a reef, its two arms are **scaled-up IMT Plasma Accelerators** (the Janissary's shoulder weapon at capital size), and hatches in its streamlined torso release **four anti-air missiles**. One volley wrecked a Tyro outright in ch. 73; the counter found on the day was to charge it so a locked missile could not arm in the closing distance | recorded, no stat | 73 |
+| **Riptide** | A **190-tonne** naval 'Mech, "as much an armored submarine as a mech": it breaches from open water beyond a reef, its two arms are **scaled-up IMT Plasma Accelerators** (the Janissary's shoulder weapon at capital size), and hatches in its streamlined torso release **four anti-air missiles**. One volley wrecked a Tyro outright in ch. 73; the counter found on the day was to charge it so a locked missile could not arm in the closing distance | recorded, no stat Ch. 106 puts one in a core-world duke's personal guard — one of the four 'Mechs two of his pilots steal when they defect — and supplies the case for holding the equatorial seas: they are "only navigable six months of the year, when the ice melts", and a Riptide "can break through two or three meters of ice, easily". Asked whether the stolen machine is loaded with nuclear warheads, Iceni declines to lie to him, and Arc's mass argument is that it "by itself out masses the entire rest of the squad. It's like fighting eight mechs instead of four." | 73, 106 |
 | **Saker** VTOL | Armed scout-lift: "one rotary autocannon in a turret mounted beneath the cockpit, and eight short-range missiles on each wing", and about **five hours** of flight before it must come back — which is why a four-ship squad keeps one aircraft airborne and leaves the other three at the landing site | recorded, no stat Ch. 72 shows the medevac use: **four** Sakers lifting at once, "each rigged to carry a mech beneath it", with a full complement of medics under the fleet physician, two of them going straight back to Academy Hill with the wounded while a third collects an abandoned machine and a tech crew slings the fourth to a Tyro for the tow home Ch. 104 counts them at work on one operation: **two** flying the injured to the hospital and **three** "hoisting the broken grav-trucks", which was not enough to lift the force home — so twenty 'Mechs walked back from the Snarl while the VTOLs "took it in turns to cover the route… in pairs", refuelling at the academy airfield between sorties. | 55, 104 |
 | **Pronghorn** IMV | Carries a twelve-man marine squad and mounts a **roof autocannon**; four of them in one company fired four guns in the same volley | recorded, no stat | 55 |
 
@@ -350,6 +350,11 @@ not proof.
   maximum range, while §7.1 records the Culverin's four **127 mm Broadleaf artillery guns** and 18 km of reach.
   A machine may carry both, and nothing on the page says the sabot comes out of the 127 mm tube; the railgun is
   therefore recorded beside the field gun and not merged with it.
+
+**No 'Mech-scale warhead is priced.** Ch. 105 puts **nuclear warheads** on the Culverin's ejectable munitions
+  platform and ch. 106 has a stolen Riptide carrying them, so the setting fields them at cadet scale; nothing in
+  the workbook prices or statts one, and the sims treat their use as a scenario condition rather than a purchase.
+  Recorded as present, not statted.
 
 - **No count of Culverin pilots.** Ch. 104 has de Ligne say there "aren't a lot of Culverin pilots at the moment" and that the
   model is unpopular because it cannot manoeuvre without a team around it, and no chapter gives a number for the fleet or the

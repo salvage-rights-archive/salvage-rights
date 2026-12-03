@@ -3642,3 +3642,94 @@ the roster's 200 t, and the record is unchanged.
 13. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
 
 14. Whether Cassie's room moved — `12-` §8 (carried).
+
+## 82. Chapter 106 (Cold War), checked
+
+**What the chapter adds.** A school day, and three things worth recording. The practicum's shape for the year — the
+move to mornings, the fall in simulator hours, the rise in patrols — which dates the five-model battery's end from
+the faculty's side. The **Karelia** exercise, the first scenario in the capture built on a named world's real
+history and a named duke's household, complete with the reading that sits behind it (**Irya Länsman** on the
+re-unification defence of Karelia) and a set of constraints — four squads, carrier-standard kit only, composition
+approved by the end of the hour — that make it usable as written. And the **Riptide**, which stops being a
+simulator threat with its missiles removed and becomes a machine with a role: ice-breaking, sea control six months
+of the year, nuclear warheads aboard, and enough mass that a four-'Mech guard is "like fighting eight mechs instead
+of four".
+
+**Where each claim sits.**
+
+1. **The scenario** (`12-` §6, new row). Brief, force, stolen chassis, arctic camouflage, the four-squad platoon,
+   DeVault's approval deadline, Sloane's overkill question and his answer. Jane Chill's fictional biography is
+   carried in the same row rather than in `22-`, because she is a character in an exercise and the cast doc holds
+   people in the story.
+
+2. **The reading** (`11-` §2, on the Karelia row). Länsman led the planet's defence during the re-unification and
+   ran a guerrilla war against imperial supply lines. The chapter does not date her, so the docs do not either.
+
+3. **The Riptide** (`07-` §2, `06-` §8). Ice, seas, warheads and the mass argument recorded; nothing restatted,
+   and the 190-tonne figure stands. `06-` §8's "whose navy" question is **narrowed** — a core-world duke's personal
+   guard has one — and explicitly not closed, because the guard is a scenario's, not an order of battle.
+
+4. **Cui Jia** (`22-`, `12-` §8). Recorded as she is on the page: a cadet who has decided to leave, not a cadet who
+   has left. `12-` §8's ch. 91 question about who she is and why she came stays open, and the new question is the
+   narrower one — whether she stays.
+
+5. **The Kataris** (`11-` §4). Arc's aside that his ancestors came when "the Kataris started subsidizing people to
+   come over" is the only statement of the house's part in settlement, and it is recorded as his account rather
+   than as history. His "we weren't from Morena" answers Kievit's question about conquered worlds and is not a
+   claim about where the family did come from beyond Zurah V.
+
+**What the sweep checked and corrected.**
+
+1. **`species/torean.md` over-read a phrase.** The bullet said a Torean who cannot stand their fleet "can move to
+   another when two fleets meet; there is no other exit" — the second clause is the doc's inference dressed as
+   canon, where Kievit says only that a Torean "could go to a different ark-fleet when two of them met up". The
+   sentence now says that is the only route the chapter offers, and adds her own line — her people "haven't had the
+   luxury to fight against each other", not for a very long time.
+
+2. **Sloane's class is an annotation, not prose.** The dramatis personae calls her a **third class**; the prose has
+   her a fourth-class cadet in Arc's War Studies lecture (ch. 22). The annotation is not adopted, and the cast row
+   is unchanged.
+
+3. **Nothing was taken from the cast list.** Five of its nine entries carry character notes the prose does not; all
+   of them are authorial commentary and are listed as not added.
+
+4. **The Na'xir taxonomy stays unstated** (`06-` §1). Cassie's "some kind of reptile, aren't they - not birds?" is a
+   cadet's guess, and the doc now says so rather than letting the guess harden into a description.
+
+**Open, and where it now lives.**
+
+1. Whether Cui Jia stays at the academy — `12-` §8 (new).
+
+2. Whether the Karelia scenario is fiction throughout — `12-` §8 (new).
+
+3. What a 'Mech-scale nuclear warhead costs — `07-` §9 (new).
+
+4. Whose navy fields a Riptide — `06-` §8 (carried, narrowed).
+
+5. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+6. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+7. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+8. How many Culverin pilots exist — `07-` §9 (carried).
+
+9. What Milla Cieszyński caught on K2-155d — `11-` §10 (carried).
+
+10. Why Amity Vogel went back to K2-155d — `11-` §10 (carried).
+
+11. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+12. Who flies Lady Ren, and for whom — `12-` §8 (carried).
+
+13. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+14. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+15. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+16. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+17. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+18. Whether Cassie's room moved — `12-` §8 (carried).
