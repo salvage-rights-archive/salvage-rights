@@ -152,7 +152,8 @@ function kgPerShot(mount: Pick<ProtoMount, "equipmentId">, ctx: AmmoContext | un
   return shots === undefined ? undefined : 1000 / shots;
 }
 
-/** The weight of the ammunition carried for a mount (the weight per shot x the shots, up to the next whole kilogram, p. 88; under Master Rules, Revised the table of its p. 126); 0 for an item with none. */
+/** The weight of the ammunition carried for a mount (the weight per shot x the shots, up to the next whole kilogram, TechManual p. 88; under Master Rules, Revised the table of its p. 126, whose page prints no rounding: the
+ * whole kilogram is our reading, kept from TechManual, so an LRM bin that is not a multiple of 3 missiles weighs the next kilogram up, and Battle Value reads the weight so rounded); 0 for an item with none. */
 export function ammoKg(mount: ProtoMount, ctx?: AmmoContext): number {
   const shots = mount.shots !== undefined && mount.shots > 0 ? mount.shots : 0;
   const launch = launcherOf(mount);

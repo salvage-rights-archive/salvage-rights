@@ -298,8 +298,8 @@ export function protoLauncherBv(kind: string, tubes: number): { bv: number; ammo
 }
 
 /** A ProtoMech Defensive Battle Rating adds its armor factor once, half its internal structure points and its tonnage, with no Vehicle Type Modifier, and its Defensive Movement Factor is 0.1 higher
- * (pp. 154, 156). The skill multiplier reads the table column 5 for every ProtoMech, whose pilot has no Piloting Skill (p. 158). */
-export const PROTO_DEFENSIVE = { page: 156, armorFactor: 1, structureFactor: 0.5, tonnage: 1, movementBonus: 0.1, skillColumn: 5, skillPage: 158 };
+ * (pp. 154, 156); `vehiclePage` is the page of the vehicle method that section sends the reader to. The skill multiplier reads the table column 5 for every ProtoMech, whose pilot has no Piloting Skill (p. 158). */
+export const PROTO_DEFENSIVE = { vehiclePage: 154, page: 156, armorFactor: 1, structureFactor: 0.5, tonnage: 1, movementBonus: 0.1, skillColumn: 5, skillPage: 158 };
 
 // ---------------------------------------------------------------------------------------------------------------------------------
 // Infantry and battle armor (p. 155, the Infantry Battle Values table; the rule text p. 156; the skill multipliers p. 158)

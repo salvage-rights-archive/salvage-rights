@@ -1,14 +1,14 @@
 // Copying a ProtoMech to another edition, built on the shared pieces as the vehicle's copy is (rules/vehicle/copy.ts): `copyTargets` says where a ProtoMech may go, `fitToEdition` leaves off the year, era and
 // level the target has no use for, and nothing is taken out of the copy: what the target does not have stays and its rules check names it. `protoLacks` says all of it beforehand, from the same answers
 // the ProtoMech checks use (the ruleset's lists and tech bases, `rowOffered`, `partListed`, the book's weights), so the dialog can tell the player what the check will say before the copy is made.
-import { PROTO_JUMP_SYSTEMS, PROTO_COCKPITS, PROTO_ARMOR_TYPES, PROTO_CONFIGS, PROTO_WEIGHT, PROTO_WING } from "../../data/protomech";
+import { PROTO_JUMP_SYSTEMS, PROTO_COCKPITS, PROTO_ARMOR_TYPES, PROTO_CONFIGS, PROTO_WING } from "../../data/protomech";
 import { asksLevels, lendsStarLeague, partListed, rowOffered, rulesetOf } from "../../data/rulesets";
 import type { Catalog } from "../catalog";
 import { copyName, datingLacks, fitToEdition, targetName, yearLack } from "../copy-edition";
 import type { Lack } from "../copy-edition";
 import { own } from "../walk";
 import { protoLowestLevel } from "./checks";
-import { protoBookOf } from "./edition";
+import { protoBookOf, protoWeights } from "./edition";
 import type { ProtoRecord } from "./record";
 
 export interface ProtoCopy {
@@ -17,7 +17,7 @@ export interface ProtoCopy {
 }
 
 /** The weights a ProtoMech may have under an edition: the book's 2 to 9 tons, or the current rules' 2 to 15. */
-const weights = (editionId: string): { min: number; max: number } => protoBookOf(editionId)?.rules.weight ?? { min: PROTO_WEIGHT.min, max: PROTO_WEIGHT.max };
+const weights = (editionId: string): { min: number; max: number } => protoWeights(editionId);
 
 /** What `record` carries that `targetEditionId` does not have: its weight, chassis, tech base, year, era and level, its parts and its items. */
 export function protoLacks(record: ProtoRecord, targetEditionId: string, catalog: Catalog): Lack[] {
