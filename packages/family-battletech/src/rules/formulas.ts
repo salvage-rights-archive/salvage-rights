@@ -141,6 +141,13 @@ export const FORMULAS: Record<string, Formula> = {
     const cargo = record.mounts.find((m) => m.id === mount?.linkedTo);
     return ceilHalf((cargo ? (catalog.factsOf(cargo, record)?.tons ?? 0) : 0) * 0.05) || 0;
   },
+  // Maximum Tech, Revised (Level Three), a vehicle's additions. Amphibious equipment (p. 68): a tenth of the vehicle's structure, itself a tenth of its tons up to the half ton, and so up to the half ton again (our reading of
+  // p. 68, which prints no rounding: every weight in the book rounds to the half ton).
+  "amphibious-tons": (_row, record) => ceilHalf(ceilHalf(record.tons / 10) / 10),
+  // Vehicle jump jets (p. 70) weigh as a 'Mech's jets of the vehicle's tonnage, a jet for each Jumping MP chosen.
+  "vehicle-jump-tons": (row, record, catalog, mount) => jumpJet(row, record, catalog, mount) * Math.max(1, mount?.amount ?? row.amount?.min ?? 1),
+  // The drone carrier's sensor package (p. 71): 2 tons and half a ton for each drone it controls.
+  "drone-carrier-tons": (row, _record, _catalog, mount) => 2 + 0.5 * Math.max(1, mount?.amount ?? row.amount?.min ?? 1),
   // AES slots (TO:AUE p. 90): one per weight class of the 'Mech.
   "aes-slots": (_row, record) => weightClass(record.tons),
 };

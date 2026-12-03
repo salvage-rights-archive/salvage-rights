@@ -1611,6 +1611,8 @@ export const PARTS_IN_BOOK: Record<string, readonly (readonly [part: string, pag
     ["option:patchwork", 75],
     // The construction options of pp. 62-65: the low-tech internal combustion engine, very light 10 and 15 ton 'Mechs, utility 'Mechs, armless 'Mechs, the critical space limits and armored components.
     ["engine:ice-low-tech", 64], ["option:very-light", 64], ["option:utility", 64], ["option:armless", 62], ["option:limits", 63], ["option:armored", 62], ["option:fractional", 57],
+    // The vehicle options of pp. 65-66: a second turret, sponson turrets, the VTOL chin turret and dual or co-axial rotors.
+    ["option:second-turret", 65], ["option:sponsons", 66], ["option:chin-turret", 66], ["option:rotors", 66],
   ],
 };
 

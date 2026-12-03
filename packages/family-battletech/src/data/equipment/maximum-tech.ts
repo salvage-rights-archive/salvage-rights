@@ -3,7 +3,7 @@
 // Level Three unless it says otherwise (p. 6). The rows here are the ones the catalog already holds with the book's own figures (audit A section 2); a row whose figures differ is `editions` overlay work
 // and joins the list with it. A row not listed here is not offered at Level Three. Plain data, no book text.
 
-import type { EquipmentGroup } from "../../rules/catalog";
+import type { EditionRowChange, EquipmentGroup } from "../../rules/catalog";
 
 const page = (printed: number, ids: string[]): [id: string, page: number][] => ids.map((id) => [id, printed]);
 
@@ -40,6 +40,23 @@ export const MAXIMUM_TECH_REVISED_ROWS: EquipmentGroup[] = (["inner-sphere", "cl
     items: [{ id: `hand-held-weapon-${techBase === "clan" ? "clan" : "is"}`, name: "Hand-Held Weapon", tons: "hand-held-tons", slots: 0 }],
   },
   {
+    // The special vehicle additions Maximum Tech prints figures for and no current book's catalog row holds (pp. 67-71; the bridgelayer, bulldozer, minesweeper, MASH unit and VTOL jet booster are catalog rows listed below).
+    // A vehicle's own. One item each, but the coolant system's two (p. 69); weights and the formulas that give them are in rules/formulas.ts; prices (pp. 87-88) are in data/cost-master-rules.ts. The book prints no year.
+    defaults: { kind: "other", techBase, cite: { book: BOOK, page: 67 }, checked: "page", onlyEditions: [EDITION], units: ["vehicle"], availability: [{ from: 2100 }] },
+    items: [
+      { id: `additional-crew-${techBase === "clan" ? "clan" : "is"}`, name: "Additional Crew", tons: 0.5, slots: 1 },
+      { id: `amphibious-equipment-${techBase === "clan" ? "clan" : "is"}`, name: "Amphibious Equipment", tons: "amphibious-tons", slots: 1, cite: { book: BOOK, page: 68 } },
+      { id: `dune-buggy-equipment-${techBase === "clan" ? "clan" : "is"}`, name: "Dune Buggy Equipment", tons: 0, slots: 1, cite: { book: BOOK, page: 68 } },
+      { id: `snowmobile-equipment-${techBase === "clan" ? "clan" : "is"}`, name: "Snowmobile Equipment", tons: 0, slots: 1, cite: { book: BOOK, page: 69 } },
+      { id: `coolant-system-${techBase === "clan" ? "clan" : "is"}`, name: "Coolant System", tons: 9, slots: 2, cite: { book: BOOK, page: 69 } },
+      { id: `vehicle-jump-jets-${techBase === "clan" ? "clan" : "is"}`, name: "Vehicle Jump Jets", tons: "vehicle-jump-tons", slots: 1, amount: { unit: "jets", min: 1, step: 1 }, cite: { book: BOOK, page: 70 } },
+      { id: `mobile-hq-${techBase === "clan" ? "clan" : "is"}`, name: "Mobile HQ", tons: "chosen-tons", slots: 1, amount: { unit: "tons", min: 3, step: 0.5 }, cite: { book: BOOK, page: 70 } },
+      { id: `drone-carrier-package-${techBase === "clan" ? "clan" : "is"}`, name: "Drone Carrier Sensor Package", tons: "drone-carrier-tons", slots: 1, amount: { unit: "drones", min: 1, step: 1 }, cite: { book: BOOK, page: 71 } },
+      { id: `drone-remote-equipment-${techBase === "clan" ? "clan" : "is"}`, name: "Drone Remote Equipment", tons: "tenth-tons", slots: 1, cite: { book: BOOK, page: 71 } },
+      { id: `drone-sensor-equipment-${techBase === "clan" ? "clan" : "is"}`, name: "Drone Sensor Equipment", tons: "chosen-tons", slots: 1, amount: { unit: "tons", min: 0.5, step: 0.5 }, cite: { book: BOOK, page: 71 } },
+    ],
+  },
+  {
     // The utility 'Mech's cargo bay (the Utility Mech Equipment Table, p. 65): a slot for each ton, a utility 'Mech's alone, never with the internal combustion engine. The catalog's cargo rows are a vehicle's under this edition (Master Rules p. 135), so the bay is a row of its own, weighed as the amount chosen.
     defaults: { kind: "other", techBase, cite: { book: BOOK, page: 65 }, checked: "page", onlyEditions: [EDITION], units: ["mech"], availability: [{ from: 2100 }] },
     items: [{ id: `cargo-bay-${techBase === "clan" ? "clan" : "is"}`, name: "Utility 'Mech Cargo", tons: "chosen-tons", slots: "ceil-amount", amount: { unit: "tons", min: 0.5, step: 0.5 } }],
@@ -48,6 +65,12 @@ export const MAXIMUM_TECH_REVISED_ROWS: EquipmentGroup[] = (["inner-sphere", "cl
 
 /** The ids of those rows, by stem, for the list. */
 const SYSTEM_IDS = SYSTEMS.flatMap(({ stem }) => [`${stem}-is`, `${stem}-clan`]);
+
+/** What Maximum Tech changes about a catalog row's unit types under the edition (the Master Rules table, data/equipment/master-rules.ts, holds the first book's): the bridgelayer (p. 67) is a vehicle's here, one item whatever its
+ * tonnage, where the catalog's rows are the quad 'Mech's of a current book. */
+export const MAXIMUM_TECH_REVISED_ROW_CHANGES: Record<string, EditionRowChange> = Object.fromEntries(
+  ["light", "medium", "heavy"].flatMap((size) => ["is", "clan"].map((side): [string, EditionRowChange] => [`bridgelayer-${size}-${side}`, { removeUnits: ["mech", "industrialmech"], addUnits: ["vehicle"], by: { vehicle: { slots: 1 } } }])),
+);
 
 export const MAXIMUM_TECH_REVISED_LIST: readonly (readonly [id: string, page: number])[] = [
   // The improved jump jets: twice the weight, two slots a point, jump heat halved (p. 81).
@@ -61,6 +84,15 @@ export const MAXIMUM_TECH_REVISED_LIST: readonly (readonly [id: string, page: nu
   ...page(65, ["combine-is", "lift-hoist-is", "chainsaw-is", "cargo-bay-is", "cargo-bay-clan"]),
   // The hand-held weapon (p. 79).
   ...page(79, ["hand-held-weapon-is", "hand-held-weapon-clan"]),
+  // The vehicle options of pp. 66-71, by the page of each entry: the VTOL jet booster, additional crew, mast mount, bridgelayers and bulldozer, minesweeper, MASH unit, amphibious, dune buggy, snowmobile, coolant system, jump jets, mobile HQ and drones.
+  ...(["is", "clan"] as const).flatMap((s) => [
+    ...page(66, [`vtol-jet-booster-${s}`]),
+    ...page(67, [`additional-crew-${s}`, `vtol-mast-mount-${s}`, `bridgelayer-light-${s}`, `bridgelayer-medium-${s}`, `bridgelayer-heavy-${s}`, `bulldozer-${s}`]),
+    ...page(68, [`minesweeper-${s}`, `mash-core-unit-${s}`, `mash-added-theater-${s}`, `amphibious-equipment-${s}`, `dune-buggy-equipment-${s}`]),
+    ...page(69, [`snowmobile-equipment-${s}`, `coolant-system-${s}`]),
+    ...page(70, [`vehicle-jump-jets-${s}`, `mobile-hq-${s}`]),
+    ...page(71, [`drone-carrier-package-${s}`, `drone-remote-equipment-${s}`, `drone-sensor-equipment-${s}`]),
+  ]),
   // The Inner Sphere table (p. 85).
   ...page(85, [
     "x-pulse-laser-large-is", "x-pulse-laser-medium-is", "x-pulse-laser-small-is", "vehicular-grenade-launcher-is",

@@ -2,10 +2,10 @@
 // arithmetic on the figures in data/vehicle.ts. One record serves every motive type. A record is plain data; nothing here throws on a record it
 // does not understand: a motive type, engine, armor type or location it does not know is kept as it is, and keys this version does not know are
 // kept too, so a record written by a later version survives a round trip through this one.
-import { ARMOR } from "../../data/chassis";
+import { ARMOR, ENGINE_WEIGHTS, LARGE_ENGINE_WEIGHTS } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
 import { DEFAULT_EDITION } from "../../data/editions";
-import type { EditionVehicleRules } from "../../data/master-rules";
+import type { EditionVehicleLevelThree, EditionVehicleRules } from "../../data/master-rules";
 import { rulesetOf } from "../../data/rulesets";
 import { VEHICLE_ARMOR, VEHICLE_ENGINES, VEHICLE_RULES, motiveOf } from "../../data/vehicle";
 import type { MotiveId, MotiveRow } from "../../data/vehicle";
@@ -62,28 +62,58 @@ export interface VehicleRecord {
   mounts: VehicleMount[];
   official?: OfficialMark;
   omni?: unknown;
+  /** What Maximum Tech, Revised (Level Three) adds to the vehicle, under the edition that has it (data/master-rules.ts `EditionVehicleLevelThree`): the turret options and the VTOL's rotor arrangement. The special additions are mounts. */
+  levelThree?: VehicleLevelThree;
   notes: Record<string, string>;
   picture?: { dataUrl: string };
+}
+
+/** The Level Three choices of a vehicle that are no item: a second turret (p. 65), a pair of sponsons (p. 66), a VTOL's chin turret (p. 66) and its dual or co-axial rotors (p. 66). */
+export interface VehicleLevelThree {
+  turrets?: { second?: true; sponsons?: true; chin?: true };
+  rotors?: "dual" | "co-axial";
 }
 
 // ---- Locations ----------------------------------------------------------------------------------------------------------------
 // TechManual p. 98 (internal structure locations: front, left, right, rear, and the optional turret; rotor on a VTOL) and p. 107 (the body).
 
-export const VEHICLE_LOCATION_NAMES: Record<string, string> = { f: "Front", l: "Left Side", r: "Right Side", b: "Rear", t: "Turret", rot: "Rotor", body: "Body" };
+export const VEHICLE_LOCATION_NAMES: Record<string, string> = { f: "Front", l: "Left Side", r: "Right Side", b: "Rear", t: "Turret", rot: "Rotor", body: "Body", t2: "Second Turret", ch: "Chin Turret", sl: "Left Sponson", sr: "Right Sponson", motive: "Motive System" };
 
 /** A location's display name; a code we do not know prints as itself in quotes, never as "undefined". */
 export function vehicleLocationName(code: string): string {
   return own(VEHICLE_LOCATION_NAMES, code) ? (VEHICLE_LOCATION_NAMES[code] ?? code) : `"${code}"`;
 }
 
-/** The locations that hold armor and structure, in the order the sheet draws them. */
-export function armorLocations(record: Pick<VehicleRecord, "motive" | "turret">): string[] {
-  return ["f", "l", "r", "b", ...(record.turret && record.motive !== "vtol" ? ["t"] : []), ...(record.motive === "vtol" ? ["rot"] : [])];
+/** The turret options a record has under an edition that gives them (Maximum Tech, Revised: the record's `levelThree`, read only where the edition's vehicle rules carry Level Three): none under any other edition. */
+export const turretOptions = (record: Partial<Pick<VehicleRecord, "editionId" | "levelThree">>): NonNullable<VehicleLevelThree["turrets"]> =>
+  record.editionId !== undefined && levelThreeOf({ editionId: record.editionId }) !== undefined ? (record.levelThree?.turrets ?? {}) : {};
+
+/** The locations that hold armor and structure, in the order the sheet draws them. A second turret (p. 65) and a chin turret (p. 66) are locations of their own, each with the standard structure and its own armor. */
+export function armorLocations(record: Pick<VehicleRecord, "motive" | "turret"> & Partial<Pick<VehicleRecord, "editionId" | "levelThree">>): string[] {
+  const options = turretOptions(record);
+  return [
+    "f", "l", "r", "b",
+    ...(record.turret && record.motive !== "vtol" ? ["t"] : []),
+    ...(record.turret && record.motive !== "vtol" && options.second === true ? ["t2"] : []),
+    ...(record.motive === "vtol" ? ["rot"] : []),
+    ...(record.motive === "vtol" && options.chin === true ? ["ch"] : []),
+  ];
 }
 
-/** The locations an item may sit in: the four sides, the turret where there is one, and the body. Never the rotor (TechManual p. 107). */
-export function mountLocations(record: Pick<VehicleRecord, "motive" | "turret">): string[] {
-  return ["f", "l", "r", "b", ...(record.turret && record.motive !== "vtol" ? ["t"] : []), "body"];
+/** The locations an item may sit in: the four sides, the turrets where there are any, and the body. Never the rotor (TechManual p. 107). Under the edition with Level Three, a sponson's weapons (a side's, with their own
+ * mounts, p. 66) and the motive system (p. 68) are places too. */
+export function mountLocations(record: Pick<VehicleRecord, "motive" | "turret"> & Partial<Pick<VehicleRecord, "editionId" | "levelThree">>): string[] {
+  const options = turretOptions(record);
+  const level3 = record.editionId !== undefined && levelThreeOf({ editionId: record.editionId }) !== undefined;
+  return [
+    "f", "l", "r", "b",
+    ...(record.turret && record.motive !== "vtol" ? ["t"] : []),
+    ...(record.turret && record.motive !== "vtol" && options.second === true ? ["t2"] : []),
+    ...(record.motive === "vtol" && options.chin === true ? ["ch"] : []),
+    ...(options.sponsons === true ? ["sl", "sr"] : []),
+    ...(level3 ? ["motive"] : []),
+    "body",
+  ];
 }
 
 // ---- New record -----------------------------------------------------------------------------------------------------------------
@@ -150,7 +180,22 @@ function mountOf(v: Record<string, unknown>, index: number): VehicleMount {
   return mount;
 }
 
-const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "cruise", "engine", "turret", "turretTons", "armor", "heatSinks", "mounts", "official", "omni", "notes", "picture"] as const;
+const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "cruise", "engine", "turret", "turretTons", "armor", "heatSinks", "mounts", "official", "omni", "levelThree", "notes", "picture"] as const;
+
+/** The Level Three choices of a stored record: only the shapes this version writes; anything else is dropped. */
+function levelThreeOfRecord(value: unknown): VehicleLevelThree | undefined {
+  if (!isObject(value)) return undefined;
+  const out: VehicleLevelThree = {};
+  if (isObject(value.turrets)) {
+    const turrets: NonNullable<VehicleLevelThree["turrets"]> = {};
+    if (value.turrets.second === true) turrets.second = true;
+    if (value.turrets.sponsons === true) turrets.sponsons = true;
+    if (value.turrets.chin === true) turrets.chin = true;
+    if (Object.keys(turrets).length > 0) out.turrets = turrets;
+  }
+  if (value.rotors === "dual" || value.rotors === "co-axial") out.rotors = value.rotors;
+  return Object.keys(out).length === 0 ? undefined : out;
+}
 
 function officialOf(v: unknown): OfficialMark | undefined {
   if (!isObject(v) || (v.status !== "official" && v.status !== "not-official")) return undefined;
@@ -195,6 +240,8 @@ export function withDefaults(value: unknown, fallbackId = ""): VehicleRecord | u
   if (isString(v.era)) record.era = v.era;
   if (isString(v.rulesLevel)) record.rulesLevel = v.rulesLevel as RulesLevel; // one this version does not know is kept, and read as Standard
   if (v.omni !== undefined) record.omni = v.omni;
+  const levelThree = levelThreeOfRecord(v.levelThree);
+  if (levelThree !== undefined) record.levelThree = levelThree;
   if (isNumber(v.turretTons)) record.turretTons = v.turretTons;
   const official = officialOf(v.official);
   if (official) record.official = official;
@@ -208,6 +255,13 @@ const ceilHalf = (x: number): number => Math.ceil(tidy(x * 2)) / 2;
 
 /** How the record's edition builds a vehicle where its book differs from TechManual (data/master-rules.ts); undefined where the edition has no rules of its own, and every rule below then stays as it was. */
 export const vehicleRulesOf = (record: Pick<VehicleRecord, "editionId">): EditionVehicleRules | undefined => rulesetOf(record.editionId).rules?.vehicle;
+
+/** What Maximum Tech, Revised adds to a vehicle of the record's edition (Level Three); undefined where the edition has no such book, and every rule that reads it then stays as it was. */
+export const levelThreeOf = (record: Pick<VehicleRecord, "editionId">): EditionVehicleLevelThree | undefined => vehicleRulesOf(record)?.levelThree;
+
+/** The Level Three engine row of the record's engine (the Combined Engines Table, p. 58): its vehicle items, share of the weight and whether it is a large engine; undefined for an engine that is not one of those. */
+const levelThreeEngine = (record: Partial<Pick<VehicleRecord, "editionId">> & Pick<VehicleRecord, "engine">) =>
+  record.editionId === undefined ? undefined : own(levelThreeOf({ editionId: record.editionId })?.engines ?? {}, record.engine.type);
 
 /** The motive type's row; undefined for one this version does not know. */
 export const motiveRowOf = (record: Pick<VehicleRecord, "motive">): MotiveRow | undefined => motiveOf(record.motive);
@@ -229,12 +283,15 @@ export function suspensionFactor(record: Pick<VehicleRecord, "motive" | "tons">)
 }
 
 /** Engine Rating: tons x cruising MP less the suspension factor, up to a multiple of 5, held to 10..400 (p. 100). null where the suspension factor is not printed. */
-export function engineRating(record: Pick<VehicleRecord, "motive" | "tons" | "cruise">): number | null {
+export function engineRating(record: Pick<VehicleRecord, "motive" | "tons" | "cruise"> & Partial<Pick<VehicleRecord, "editionId" | "engine">>): number | null {
   const suspension = suspensionFactor(record);
   if (suspension === null) return null;
   const { min, max, step } = VEHICLE_RULES.engine;
   const rounded = Math.ceil(tidy((record.tons * record.cruise - suspension) / step)) * step;
-  return Math.min(max, Math.max(min, rounded));
+  // A large engine (Maximum Tech, Revised p. 58) is rated above 400, up to 500.
+  const large = record.engine !== undefined && levelThreeEngine({ editionId: record.editionId, engine: record.engine })?.large === true;
+  const top = large ? (levelThreeOf({ editionId: record.editionId ?? "" })?.largeMaxRating ?? max) : max;
+  return Math.min(top, Math.max(min, rounded));
 }
 
 /** The unrounded rating the formula gives, to say when the book's limits had to be applied. */
@@ -246,11 +303,20 @@ export const baseRating = (record: Pick<VehicleRecord, "motive" | "tons" | "crui
 /** Flank MP: cruising x 1.5, up (p. 100). */
 export const flankMP = (record: Pick<VehicleRecord, "cruise">): number => Math.ceil(tidy(record.cruise * VEHICLE_RULES.engine.flank));
 
-export const isFusion = (engineType: string): boolean => engineType !== "ice";
+export const isFusion = (engineType: string): boolean => engineType !== "ice" && engineType !== "large-ice";
 
 /** Engine weight: the Master Engine Table's, times 1.5 for a fusion engine (up to the half ton), and for a hover vehicle no less than a fifth of the tons (pp. 101-102). null for a rating or type the table lacks. */
 export function engineWeight(record: Pick<VehicleRecord, "motive" | "tons" | "cruise" | "engine"> & Partial<Pick<VehicleRecord, "editionId">>): number | null {
   const rating = engineRating(record);
+  // Maximum Tech, Revised p. 58, the Combined Engines Table: a large engine reads the Large Fusion Engine Table (ratings above 400), the XXL engine the standard table, and each weighs its share of that weight; a fusion engine is
+  // shielded as the book's other vehicle engines are (x 1.5, p. 128), an internal combustion one is not (our reading of pp. 58 and 128).
+  const level3 = levelThreeEngine(record);
+  if (level3 !== undefined) {
+    const table = rating === null ? undefined : own(level3.large ? LARGE_ENGINE_WEIGHTS : ENGINE_WEIGHTS.rows, String(rating));
+    if (table === undefined) return null;
+    const weight = ceilHalf(level3.fusion ? table * VEHICLE_RULES.fusionShield.factor * level3.share : table * level3.share);
+    return record.motive === "hover" ? Math.max(weight, ceilHalf(record.tons * VEHICLE_RULES.fusionShield.hoverMinShare)) : weight;
+  }
   // Master Rules, Revised p. 128, our reading: the book has the XL engine cut "the total weight of the engine plus shielding" in half and the Light engine's by three-quarters, so the weight is that share
   // of (the standard table weight x 1.5), rounded up to the half ton once. TechManual rounds the XL or Light engine to the half ton first and then shields it.
   const share = record.editionId === undefined ? undefined : own(vehicleRulesOf({ editionId: record.editionId })?.engineShare ?? {}, record.engine.type);
@@ -261,7 +327,7 @@ export function engineWeight(record: Pick<VehicleRecord, "motive" | "tons" | "cr
 }
 
 /** The slots the engine type costs (a negative number is a slot gained), p. 101. 0 for a type the table does not list. */
-export const engineSlots = (record: Pick<VehicleRecord, "engine">): number => VEHICLE_ENGINES.find((e) => e.id === record.engine.type)?.slots ?? 0;
+export const engineSlots = (record: Pick<VehicleRecord, "engine"> & Partial<Pick<VehicleRecord, "editionId">>): number => levelThreeEngine(record)?.slots ?? VEHICLE_ENGINES.find((e) => e.id === record.engine.type)?.slots ?? 0;
 
 /** Lift, dive or rotor weight: a tenth of the tons, up to the half ton; none for the other motive types (p. 102). */
 export function liftTons(record: Pick<VehicleRecord, "motive" | "tons">): number {
@@ -354,10 +420,16 @@ export function itemFacts(mount: VehicleMount, record: VehicleRecord, catalog: C
   let tons: number | null;
   if (ammo) tons = mount.amount ?? VEHICLE_RULES.ammo.minTons;
   else if (row.tons === "vtol-booster-tons") tons = ceilHalf((engineWeight(record) ?? 0) / 10); // a tenth of this vehicle's own engine weight (TO:AUE p. 162)
+  // The supercharger of Maximum Tech, Revised (p. 84) weighs a tenth of the engine's weight, up to the half ton, and a vehicle's engine weighs its shielded weight (p. 128): the vehicle's own engine, not a 'Mech's.
+  else if (row.tons === "supercharger" && levelThreeOf(record) !== undefined) tons = ceilHalf((engineWeight(record) ?? 0) / 10);
   else if (typeof by?.tons === "number") tons = by.tons;
   else if (typeof row.tons === "number") tons = row.tons;
   else tons = catalog.factsOf(pseudoMount(mount, row), pseudoRecord(record, row, catalog))?.tons ?? null;
-  const slots = typeof by?.slots === "number" ? by.slots : typeof row.slots === "number" ? row.slots : 1;
+  // Neither Level Three table prints a vehicle item count (audit A, open point 1), so a weapon or piece of equipment the Maximum Tech list gives a vehicle counts one item, as every weapon and special item does in
+  // the Master Rules book (p. 126): our reading. The special additions have their own counts (pp. 67-71).
+  const level3 = levelThreeOf(record);
+  const oneItem = level3 !== undefined && row.levelCite?.book === level3.book && typeof by?.slots !== "number" && !ammo && !level3.additions.some((a) => a.stems.includes(stemOf(row.id)));
+  const slots = typeof by?.slots === "number" ? by.slots : oneItem ? 1 : typeof row.slots === "number" ? row.slots : 1;
   const weapon = row.kind === "weapon";
   const ballistic = vehicleRulesOf(record)?.ballistic.includes(stemOf(row.id)) === true; // the vehicle flamer, in a book that counts it ballistic (Master Rules, Revised p. 137)
   return { row, tons, slots, heat: by?.heat ?? row.heat ?? 0, energy: row.heavyEnergy === true || (weapon && !ballistic && groupOf(row).id === "energy"), ammo, weapon };
@@ -387,6 +459,26 @@ export function turretTons(record: VehicleRecord, catalog: Catalog): number {
     return facts.ammo || (weaponsOnly && !facts.weapon) ? sum : sum + (facts.tons ?? 0);
   }, 0);
   return ceilHalf(held * VEHICLE_RULES.turret.share);
+}
+
+/** What is mounted in the given locations, ammunition left out, and the other equipment too where the edition counts only weapons (as `turretTons`). */
+export function heldIn(record: VehicleRecord, catalog: Catalog, places: readonly string[], everything = false): number {
+  const weaponsOnly = !everything && vehicleRulesOf(record)?.turretCounts === "weapons";
+  return record.mounts.reduce((sum, m) => {
+    if (!places.includes(m.location)) return sum;
+    const facts = itemFacts(m, record, catalog);
+    return facts.ammo || (weaponsOnly && !facts.weapon) ? sum : sum + (facts.tons ?? 0);
+  }, 0);
+}
+
+/** The second turret's weight (Maximum Tech, Revised p. 66): a tenth of what it holds, up to the half ton, as the first turret's; the chin turret's (p. 66) the same. Zero where the vehicle has none. */
+export function extraTurretTons(record: VehicleRecord, catalog: Catalog, place: "t2" | "ch"): number {
+  return armorLocations(record).includes(place) ? ceilHalf(heldIn(record, catalog, [place]) * VEHICLE_RULES.turret.share) : 0;
+}
+
+/** A pair of sponsons' weight (p. 66): a tenth of the contents of both, up to the half ton. Zero without sponsons. */
+export function sponsonTons(record: VehicleRecord, catalog: Catalog): number {
+  return turretOptions(record).sponsons === true ? ceilHalf(heldIn(record, catalog, ["sl", "sr"]) * VEHICLE_RULES.turret.share) : 0;
 }
 
 /** Power amplifiers: an ICE engine's weight share of the energy weapons, up to the half ton (p. 107). */
@@ -443,6 +535,9 @@ export function vehicleTally(record: VehicleRecord, catalog: Catalog): VehicleTa
     { label: "Heat sinks", tons: sinks },
     { label: "Armor", tons: record.armor.tons },
     { label: "Turret", tons: turretTons(record, catalog) },
+    { label: "Second turret", tons: extraTurretTons(record, catalog, "t2") },
+    { label: "Chin turret", tons: extraTurretTons(record, catalog, "ch") },
+    { label: "Sponson turrets", tons: sponsonTons(record, catalog) },
     { label: "Power amplifiers", tons: amplifierTons(record, catalog) },
     { label: "Weapons and equipment", tons: equipment },
     { label: "Ammunition", tons: ammunition },

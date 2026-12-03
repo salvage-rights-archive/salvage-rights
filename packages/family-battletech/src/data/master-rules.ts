@@ -54,6 +54,49 @@ export interface EditionVehicleRules {
   checkPages: Record<string, number>;
   /** Vehicle check ids that do not apply: the book has no years, eras or rules levels to ask for. */
   checksOff: string[];
+  /** What its second book, Maximum Tech, adds at Level Three. Absent: nothing. */
+  levelThree?: EditionVehicleLevelThree;
+}
+
+/** One special vehicle addition of Maximum Tech, Revised (pp. 67-71) and where it may go: catalog id stems, the printed page of its entry, the mount locations its entry names (absent: none named), the motive types
+ * it is for (absent: all), whether it is top-mounted or enhances the motive system (the two things a VTOL may not use, p. 67), and the other addition it may not be built with. */
+export interface VehicleAddition {
+  what: string;
+  stems: readonly string[];
+  page: number;
+  places?: readonly string[];
+  motives?: readonly string[];
+  top?: true;
+  motiveSystem?: true;
+  notWith?: "sponsons";
+}
+
+/** What Maximum Tech, Revised adds to a vehicle's construction under the edition (Level Three), as data the vehicle checks and weights read, each with its page (plan 9, task 8). Out of scope, named in the notes:
+ * super-heavy tanks (p. 65), large naval vessels (pp. 65-66), trailers (pp. 69-70) and structures (pp. 48-50). */
+export interface EditionVehicleLevelThree {
+  book: string;
+  /** The engines the Combined Engines Table (p. 58) adds for a vehicle, by `ENGINE_TYPES` id: the vehicle items each takes, the share of the shielded table weight it weighs (XXL a third, XL a half), whether it reads the Large Fusion Engine Table
+   * (ratings above 400), whether it burns fuel, and the part of the edition's list that offers it where that is not its own key (the large internal combustion engine is listed with the large engine: the 'Mech list holds no
+   * such part). The compact engine is "NA" for vehicles and not here. */
+  engines: Record<string, { slots: number; share: number; large: boolean; fusion: boolean; listedAs?: string }>;
+  /** The most a large engine is rated (p. 58), the least rating a vehicle's standard engine is held to being no concern of this table. */
+  largeMaxRating: number;
+  enginePage: number;
+  /** The armor types of the Combined Armor Table (p. 75) a vehicle may wear besides the book's own; hardened armor has "-" for vehicle slots there, so it is not one. `ARMOR.types` ids. */
+  armor: string[];
+  armorPage: number;
+  /** The turret options (pp. 65-66): the motive types sponsons are for (tracked, wheeled and VTOL: structure bars the naval vessel and the hovercraft), and the one that has a chin turret. */
+  turrets: { sponsonMotives: string[]; chinMotives: string[]; page: number; sponsonPage: number; chinPage: number };
+  /** Dual and co-axial rotors (p. 66), for a VTOL. */
+  rotors: { kinds: string[]; motives: string[]; page: number };
+  /** The jet booster (p. 66, VTOL only) and the supercharger (p. 84): the motive types each is for. */
+  booster: { stems: string[]; motives: string[]; page: number };
+  supercharger: { stems: string[]; barredMotives: string[]; page: number };
+  additions: VehicleAddition[];
+  /** A mobile HQ's communications gear (p. 70): at least this many tons for a basic field HQ (+1 Initiative), the advanced mobile HQ from `advancedTons` (+2). */
+  mobileHq: { stems: string[]; basicTons: number; advancedTons: number; page: number };
+  /** A drone's remote equipment needs at least this many tons of special sensors (p. 71). */
+  drone: { remote: string[]; sensor: string[]; sensorTons: number; page: number };
 }
 
 /** How the book builds a ProtoMech where it differs from TechManual (pp. 124-126, audit A section 5.3). The ProtoMech code reads this through `rulesetOf(record.editionId).rules?.protomech`; a ruleset
@@ -302,6 +345,44 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
       "omni-pod-space": 129,
     },
     checksOff: ["time"],
+    levelThree: {
+      book: "Maximum Tech, Revised",
+      // The Combined Engines Table (p. 58), vehicle item column: Large 1, Clan Large XL 2, Clan Large XXL 3, Clan XXL 2, IS XXL 4, IS Large XL 3, IS Large XXL 5, Large ICE 1 (the table's XL rows, 2 and 1, are TechManual's).
+      engines: {
+        large: { slots: 1, share: 1, large: true, fusion: true },
+        "large-xl": { slots: 3, share: 0.5, large: true, fusion: true },
+        "large-xl-clan": { slots: 2, share: 0.5, large: true, fusion: true },
+        "large-xxl": { slots: 5, share: 1 / 3, large: true, fusion: true },
+        "large-xxl-clan": { slots: 3, share: 1 / 3, large: true, fusion: true },
+        xxl: { slots: 4, share: 1 / 3, large: false, fusion: true },
+        "xxl-clan": { slots: 2, share: 1 / 3, large: false, fusion: true },
+        "large-ice": { slots: 1, share: 2, large: true, fusion: false, listedAs: "large" },
+      },
+      largeMaxRating: 500,
+      enginePage: 58,
+      armor: ["light-ferro-fibrous", "heavy-ferro-fibrous", "laser-reflective", "laser-reflective-clan", "reactive", "reactive-clan"],
+      armorPage: 75,
+      turrets: { sponsonMotives: ["tracked", "wheeled", "vtol"], chinMotives: ["vtol"], page: 65, sponsonPage: 66, chinPage: 66 },
+      rotors: { kinds: ["dual", "co-axial"], motives: ["vtol"], page: 66 },
+      booster: { stems: ["vtol-jet-booster"], motives: ["vtol"], page: 66 },
+      supercharger: { stems: ["supercharger"], barredMotives: ["vtol", "hydrofoil", "naval", "submarine"], page: 84 },
+      additions: [
+        { what: "additional crew", stems: ["additional-crew"], page: 67 },
+        { what: "mast mount", stems: ["vtol-mast-mount"], page: 67, motives: ["vtol"] },
+        { what: "bridgelayer", stems: ["bridgelayer-light", "bridgelayer-medium", "bridgelayer-heavy"], page: 67, places: ["f"], top: true },
+        { what: "bulldozer", stems: ["bulldozer"], page: 67, places: ["f"], motives: ["tracked", "wheeled"] },
+        { what: "minesweeper", stems: ["minesweeper"], page: 68, places: ["f"] },
+        { what: "MASH unit", stems: ["mash-core-unit", "mash-added-theater"], page: 68, places: ["b"], motives: ["tracked", "wheeled", "hover", "hydrofoil", "naval", "submarine"] },
+        { what: "amphibious equipment", stems: ["amphibious-equipment"], page: 68, places: ["motive"], motives: ["tracked", "wheeled"], motiveSystem: true },
+        { what: "dune buggy equipment", stems: ["dune-buggy-equipment"], page: 68, places: ["motive"], motives: ["wheeled"], motiveSystem: true },
+        { what: "snowmobile equipment", stems: ["snowmobile-equipment"], page: 69, places: ["motive"], motives: ["tracked", "wheeled"], motiveSystem: true },
+        { what: "coolant system", stems: ["coolant-system"], page: 69, places: ["b"] },
+        { what: "vehicle jump jets", stems: ["vehicle-jump-jets"], page: 70, places: ["l", "r", "motive"], motives: ["tracked", "wheeled", "hover"], motiveSystem: true, notWith: "sponsons" },
+        { what: "mobile HQ", stems: ["mobile-hq"], page: 70, places: ["b"] },
+      ],
+      mobileHq: { stems: ["mobile-hq"], basicTons: 3, advancedTons: 7, page: 70 },
+      drone: { remote: ["drone-remote-equipment"], sensor: ["drone-sensor-equipment"], sensorTons: 0.5, page: 71 },
+    },
   },
   units: MASTER_RULES_REVISED_UNITS,
   protomech: {
