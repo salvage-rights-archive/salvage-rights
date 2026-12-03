@@ -30,6 +30,7 @@ export function NumberField({
   hint,
   name,
   min,
+  max,
   disabled,
   live,
 }: {
@@ -44,6 +45,8 @@ export function NumberField({
   hint?: string;
   /** Numbers below this are not taken. */
   min?: number;
+  /** Numbers above this are not taken. */
+  max?: number;
   /** Read-only: a part fixed elsewhere, shown here as it is. */
   disabled?: boolean;
   /** The hint changes with what is typed and is announced politely. */
@@ -54,14 +57,14 @@ export function NumberField({
     const trimmed = text.trim();
     if (trimmed === "") return allowEmpty ? null : undefined;
     const n = Number(trimmed);
-    return Number.isFinite(n) && (min === undefined || n >= min) ? n : undefined;
+    return Number.isFinite(n) && (min === undefined || n >= min) && (max === undefined || n <= max) ? n : undefined;
   };
   const parsed = draft === undefined ? undefined : parse(draft);
   const invalid = draft !== undefined && parsed === undefined;
   // A draft that no longer matches the record (after Undo, say) gives way to the record's value.
   const shown = draft !== undefined && (invalid || parsed === value) ? draft : value === null ? "" : String(value);
   return (
-    <Field id={id} label={label} live={live} hint={invalid ? (min === undefined || min <= 0 ? "Enter a number." : `Enter a number of ${String(min)} or more.`) : hint}>
+    <Field id={id} label={label} live={live} hint={invalid ? (max !== undefined && min !== undefined ? `Enter a number from ${String(min)} to ${String(max)}.` : max !== undefined ? `Enter a number of ${String(max)} or less.` : min === undefined || min <= 0 ? "Enter a number." : `Enter a number of ${String(min)} or more.`) : hint}>
       {(describedBy) => (
         <input
           id={id}

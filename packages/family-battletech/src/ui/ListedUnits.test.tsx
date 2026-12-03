@@ -133,6 +133,7 @@ describe("the infantry editor under the edition", () => {
       "Damage 13 at full strength (p. 62)",
       "Cost 2,400,000 C-bills (p. 150)",
       "BV1 41 (p. 155)",
+      "A Clan platoon of 25 is valued at the printed figure, unscaled (our reading of p. 156, which scales only a battle armor Point or squad).",
     ]);
   });
   it("follows the player's choices: another type, anti-'Mech training and Gunnery", async () => {
@@ -203,7 +204,7 @@ describe("the battle armor editor under the edition", () => {
     await user.type(troopers, "6");
     expect(await screen.findByText(/has 5 troopers; this unit has 6/)).toBeTruthy();
   });
-  it("says the book prints no BV for the Cavalier, and no movement for the Infiltrator Mk. II", async () => {
+  it("says the book prints no BV for the Cavalier, and gives the Infiltrator Mk. II the standard movement row", async () => {
     await saveBa(suitUnit("cavalier", "flamer"));
     openBa("b1");
     await byId("field-listed");
@@ -212,7 +213,52 @@ describe("the battle armor editor under the edition", () => {
     await saveBa({ ...suitUnit("infiltrator-mk-ii"), id: "b2" });
     openBa("b2");
     await byId("field-listed");
-    expect(figures("Suit figures")).toContain("Movement not printed (the book says only that it is faster)");
+    expect(figures("Suit figures")).toContain("Movement 3 Jump / 1 Ground");
+  });
+  it("sets the troopers to the full count of the suit chosen, up for a Point of five and down for a squad of four", async () => {
+    const user = userEvent.setup();
+    await saveBa(suitUnit("fenrir", "srm-4"));
+    openBa("b1");
+    const troopers = await byId("field-troopers");
+    expect(troopers.value).toBe("4");
+    await user.selectOptions(await byId("field-techBase"), "clan");
+    await user.selectOptions(await byId("field-listed"), "Elemental");
+    expect((await byId("field-troopers")).value).toBe("5");
+    await user.selectOptions(await byId("field-techBase"), "inner-sphere");
+    await user.selectOptions(await byId("field-listed"), "Kanazuchi");
+    expect((await byId("field-troopers")).value).toBe("4");
+  });
+  it("takes a Gunnery of 0 to 7 only, as the Battle Value table prints it, in both editors", async () => {
+    const user = userEvent.setup();
+    await saveBa(suitUnit("elemental", "flamer"));
+    openBa("b1");
+    const gunnery = await byId("field-gunnery");
+    await user.clear(gunnery);
+    await user.type(gunnery, "8");
+    expect(gunnery.getAttribute("aria-invalid")).toBe("true");
+    expect(screen.getByText("Enter a number from 0 to 7.")).toBeTruthy();
+    expect(figures("Suit figures")).toContain("BV1 245 (p. 155)");
+    await user.clear(gunnery);
+    await user.type(gunnery, "7");
+    expect(gunnery.getAttribute("aria-invalid")).toBeNull();
+    cleanup();
+    await saveInfantry(platoonUnit());
+    openInfantry("i1");
+    const platoonGunnery = await byId("field-gunnery");
+    await user.clear(platoonGunnery);
+    await user.type(platoonGunnery, "9");
+    expect(platoonGunnery.getAttribute("aria-invalid")).toBe("true");
+  });
+  it("shows the TAG note among a TAG suit's figures, and the Clan platoon note among a Clan platoon's", async () => {
+    await saveBa(suitUnit("kage", "tag"));
+    openBa("b1");
+    await byId("field-listed");
+    expect(figures("Suit figures").some((f) => /200 is added to its final Battle Value/.test(f ?? ""))).toBe(true);
+    cleanup();
+    await saveInfantry(platoonUnit("foot-rifle", { techBase: "clan" }));
+    openInfantry("i1");
+    await byId("field-listed");
+    expect(figures("Platoon figures").some((f) => /unscaled/.test(f ?? ""))).toBe(true);
   });
   it("keeps the construction editor for a current edition", async () => {
     await saveBa({ ...newBaRecord({ weightClass: "medium", chassis: "Plain" }, TW), id: "b1" });

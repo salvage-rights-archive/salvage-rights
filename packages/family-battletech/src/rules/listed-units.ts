@@ -198,6 +198,13 @@ export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset)
 
 // ---- words for the screens and the sheets ----
 
+/** The pages the figures of a listed unit are printed on, read from the edition's data and tables so that no screen types one: the price (p. 150), the Battle Value (p. 155) and its scaling (p. 156), where the suits start and end, the tables, and the anti-'Mech rules. */
+export function listedPages(ruleset: Ruleset): { cost: number; bv: number; bvScale: number; suitsFrom: number; suitsTo: number; antiMech: readonly number[] } | undefined {
+  const units = listedUnits(ruleset);
+  if (!units) return undefined;
+  return { cost: ruleset.rules?.cost.units?.page ?? 0, bv: BV1_UNITS.page, bvScale: BV1_UNITS.scalePage, suitsFrom: units.suits.tablesPage, suitsTo: units.suits.lastPage, antiMech: units.antiMech.pages };
+}
+
 const WEAPON_WORDS: Record<PlatoonWeapon, string> = { rifle: "rifles", "machine-gun": "machine guns", flamer: "flamers", laser: "portable lasers", srm: "SRMs" };
 const MOTIVE_WORDS: Record<string, string> = { foot: "Foot", motorized: "Motorized", jump: "Jump" };
 

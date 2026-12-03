@@ -13,7 +13,7 @@ import type { BaRecord } from "../rules/battlearmor/record";
 import { newInfantryRecord } from "../rules/infantry/platoon";
 import type { InfantryRecord } from "../rules/infantry/platoon";
 import BaSheetPage from "./battlearmor/BaSheetPage";
-import ListedBaSheet, { listedBaFacts, salvoBoxes } from "./battlearmor/ListedBaSheet";
+import ListedBaSheet, { listedBaFacts } from "./battlearmor/ListedBaSheet";
 import { BA_SHEET } from "./battlearmor/routes";
 import { openBaStorage } from "./battlearmor/storage";
 import InfantrySheetPage from "./infantry/InfantrySheetPage";
@@ -64,13 +64,28 @@ describe("the platoon sheet", () => {
     expect(container.querySelector('[data-table="Leg attacks (p. 72)"]')?.textContent).toContain("22-28");
     expect(container.querySelector('[data-table="Swarm hit location (p. 73)"]')?.textContent).toContain("12HD");
   });
+  it("prints the price and the BV1 each with its page, from the book's data, and the note on a Clan platoon's figure", () => {
+    const { container } = render(<ListedInfantrySheet record={platoonUnit("foot-rifle", { techBase: "clan" })} catalog={catalog} />);
+    const texts = [...container.querySelectorAll("text, tspan")].map((t) => t.textContent ?? "");
+    expect(texts.some((t) => /^Cost 600,000 C-bills \(p\. 150\); BV1 23 \(p\. 155\)$/.test(t))).toBe(true);
+    expect(texts.some((t) => /unscaled/.test(t))).toBe(true);
+  });
+  it("wraps a long note of the player's inside the sheet, line by line, and keeps its own line breaks", () => {
+    const note = `${"A long note that goes on and on about the platoon and what it did. ".repeat(6)}\nSecond paragraph.`;
+    const { container } = render(<ListedInfantrySheet record={platoonUnit("foot-rifle", { notes: note })} catalog={catalog} />);
+    const lines = [...container.querySelectorAll("[data-notes] tspan")];
+    expect(lines.length).toBeGreaterThan(3);
+    for (const line of lines) expect(Number(line.getAttribute("x")) + (line.textContent ?? "").length * 24 * 0.55).toBeLessThanOrEqual(1700);
+    expect(lines.at(-1)?.textContent).toBe("Second paragraph.");
+  });
   it("states the facts as text: the type, troopers, movement, damage, training, price and BV1", () => {
     expect(listedInfantryFacts(platoonUnit("jump-laser", { techBase: "clan", antiMech: true }), catalog)).toEqual([
       "Jump platoon, portable lasers, Clan technology",
       "25 troopers; movement 2 Jump / 1 Ground",
       "Damage 13 at full strength; Gunnery 4; trained against 'Mechs",
       "Range modifiers by hex from 0: 0 -2, 1 0, 2 +2, 3 +4, 4 out, 5 out, 6 out",
-      "Cost 12,000,000 C-bills; BV1 71",
+      "Cost 12,000,000 C-bills (p. 150); BV1 71 (p. 155)",
+      "A Clan platoon of 25 is valued at the printed figure, unscaled (our reading of p. 156, which scales only a battle armor Point or squad).",
     ]);
     expect(bandRows(U.antiMech.leg.platoon, 28)).toEqual([["22-28", "4"], ["16-21", "7"], ["10-15", "10"], ["5-9", "12"], ["1-4", "No attack"]]);
   });
@@ -90,10 +105,78 @@ describe("the battle armor sheet", () => {
     const three = render(<ListedBaSheet record={suitUnit("elemental", "flamer", { troopers: 3 })} catalog={catalog} />);
     expect(three.container.querySelectorAll("[data-trooper]")).toHaveLength(3);
     expect(three.container.querySelectorAll("[data-salvo]")).toHaveLength(2);
-    expect(salvoBoxes(["SRM 2", "Flamer"])).toBe(2);
-    expect(salvoBoxes(["Medium Pulse Laser"])).toBe(0);
     cleanup();
     expect(render(<ListedBaSheet record={suitUnit("fenrir", "machine-guns")} catalog={catalog} />).container.querySelectorAll("[data-salvo]")).toHaveLength(0);
+  });
+  it("draws the boxes each suit's weapons have, not only an SRM-2's: the Fenrir's SRM 4 four, the Purifier's Narc two, the Undine's torpedo one, the Sloth's mines one a trooper", () => {
+    const boxes = (record: BaRecord) => {
+      const { container } = render(<ListedBaSheet record={record} catalog={catalog} />);
+      const found = [...container.querySelectorAll("[data-salvo-group]")].map((g) => [g.getAttribute("data-salvo-group"), g.querySelectorAll("[data-salvo]").length]);
+      cleanup();
+      return found;
+    };
+    expect(boxes(suitUnit("fenrir", "srm-4"))).toEqual([["SRM 4", 4]]);
+    expect(boxes(suitUnit("purifier", "narc"))).toEqual([["Compact Narc launcher (two salvos)", 2]]);
+    expect(boxes(suitUnit("undine"))).toEqual([["Torpedo rack (one salvo, as an LRM 5)", 1]]);
+    expect(boxes(suitUnit("sloth"))).toEqual([["Magnetic mine launcher (1 mine a trooper)", 4]]);
+    expect(boxes(suitUnit("sloth", undefined, { troopers: 3 }))).toEqual([["Magnetic mine launcher (1 mine a trooper)", 3]]);
+    expect(boxes(suitUnit("elemental", "flamer"))).toEqual([["SRM 2", 2]]);
+    expect(boxes(suitUnit("kage", "flamer"))).toEqual([]);
+  });
+  it("draws the leg and swarm tables for a suit that makes those attacks, the leg table alone for the Undine, and neither for the others", () => {
+    const tables = (id: string, option?: string) => {
+      const { container } = render(<ListedBaSheet record={suitUnit(id, option)} catalog={catalog} />);
+      const found = ["Leg attacks (p. 72)", "Swarm attacks (p. 72)", "Swarm hit location (p. 73)"].map((t) => container.querySelector(`[data-table="${t}"]`) !== null);
+      cleanup();
+      return found;
+    };
+    expect(tables("elemental", "flamer")).toEqual([true, true, true]);
+    expect(tables("undine")).toEqual([true, false, false]);
+    for (const id of ["gnome", "fenrir", "kanazuchi", "sloth", "infiltrator-stealth"]) expect([id, ...tables(id, id === "fenrir" ? "srm-4" : undefined)]).toEqual([id, false, false, false]);
+  });
+  it("puts each field of the unit block in its own text, so that no run of spaces is left to collapse, and labels every armor box with a number (the trooper's own is 0)", () => {
+    const { container } = render(<ListedBaSheet record={suitUnit("elemental", "small-laser")} catalog={catalog} />);
+    const texts = [...container.querySelectorAll("text, tspan")].map((t) => t.textContent ?? "");
+    expect(texts.filter((t) => /\s{2,}/.test(t))).toEqual([]);
+    expect(texts).toContain("Gunnery skill: 4");
+    expect(texts).toContain("Troopers: 5 of 5");
+    expect(texts.some((t) => t.startsWith("Cost 3,500,000 C-bills"))).toBe(true);
+    expect(texts.some((t) => t.startsWith("BV1 279"))).toBe(true);
+    const labels = [...container.querySelectorAll("[data-trooper='1'] text")].map((t) => t.textContent);
+    expect(labels).toEqual(["Trooper 1", "10", "9", "8", "7", "6", "5", "4", "3", "2", "1", "0"]);
+  });
+  it("wraps every long line inside the sheet: nothing of any suit block, damage column or notes runs past its panel", () => {
+    // A line width is estimated as the sheet own helper does, 0.55 of the type size a character; the unit block ends at x 1160, the tables start at 1190 and the sheet ends at 1700.
+    for (const entry of U.suits.entries) {
+      for (const option of entry.options) {
+        const { container } = render(<ListedBaSheet record={suitUnit(entry.id, option.id)} catalog={catalog} />);
+        const over = [...container.querySelectorAll("text")]
+          .filter((t) => !t.closest("[data-table]") && !t.hasAttribute("textLength") && t.getAttribute("text-anchor") !== "middle")
+          .flatMap((t) => (t.querySelector("tspan") === null ? [{ t, line: t }] : [...t.querySelectorAll("tspan")].map((line) => ({ t, line }))))
+          .map(({ t, line }) => {
+            const x = Number(line.getAttribute("x") ?? t.getAttribute("x") ?? 0);
+            return { text: line.textContent ?? "", x, y: Number(t.getAttribute("y") ?? 0), end: x + (line.textContent ?? "").length * Number(t.getAttribute("font-size") ?? 24) * 0.55 };
+          })
+          // Inside the unit block (y 250 to 2090, x under 1160) a line has to end by 1160; anywhere else by the sheet edge, 1700.
+          .filter((l) => (l.x < 1160 && l.y > 250 && l.y < 2090 ? l.end > 1160 : l.end > 1700) && l.text.length > 0);
+        expect([entry.id, option.id, over.map((o) => o.text)]).toEqual([entry.id, option.id, []]);
+        cleanup();
+      }
+    }
+  });
+  it("breaks a long damage text into lines inside its own column, clear of the range column", () => {
+    const { container } = render(<ListedBaSheet record={suitUnit("sylph")} catalog={catalog} />);
+    const lines = [...container.querySelectorAll("[data-weapon='2'] [data-col='damage'] tspan")];
+    expect(lines.length).toBeGreaterThan(1);
+    for (const line of lines) expect(Number(line.getAttribute("x")) + (line.textContent ?? "").length * 24 * 0.55).toBeLessThanOrEqual(Number(container.querySelector("[data-weapon='2'] [data-col='range']")?.getAttribute("x")) + 1);
+    expect(lines.map((l) => l.textContent).join(" ")).toBe("2 a surviving trooper in the target hex, 1 beside it");
+  });
+  it("shows the TAG note beside the figures, and no note for a suit with no TAG", () => {
+    const tagged = render(<ListedBaSheet record={suitUnit("kage", "tag")} catalog={catalog} />);
+    expect(tagged.container.textContent).toMatch(/200 is added to its final Battle Value/);
+    expect(listedBaFacts(suitUnit("kage", "tag"), catalog).some((f) => /200 is added/.test(f))).toBe(true);
+    cleanup();
+    expect(render(<ListedBaSheet record={suitUnit("kage", "flamer")} catalog={catalog} />).container.textContent).not.toMatch(/200 is added/);
   });
   it("prints the attack and missile tables with row 12, which the book's printed form leaves out, and the leg and swarm tables", () => {
     const { container } = render(<ListedBaSheet record={suitUnit("elemental", "flamer")} catalog={catalog} />);

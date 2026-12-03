@@ -9,7 +9,7 @@ import type { Catalog } from "../../rules/catalog";
 import { checkInfantry } from "../../rules/infantry/checks";
 import { infantryBv, infantryCost } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
-import { platoonDamage, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
+import { GUNNERY, listedPages, platoonDamage, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
 import { NumberField, SelectField, TextField } from "../aero/fields";
 import CopyAction, { CopyNotes } from "../editor/CopyAction";
 import { copyInfantryToEdition } from "../../rules/listed-copy";
@@ -31,13 +31,16 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
   const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
   const ruleset = rulesetOf(record.editionId);
   const units = listedUnits(ruleset);
+  const pages = listedPages(ruleset);
   const entry = platoonEntryOf(record);
   const findings = useMemo(() => checkInfantry(record, catalog), [record, catalog]);
   const cost = useMemo(() => infantryCost(record, catalog), [record, catalog]);
   const bv = useMemo(() => infantryBv(record, catalog), [record, catalog]);
   const title = `${record.name.chassis} ${record.name.model}`.trim();
   const bases = ruleset.techBases.filter((b) => b !== "mixed");
-  if (!units) return null;
+  if (!units || !pages) return null;
+  const clanTroopers = units.platoons.entries[0]?.troopers.clan ?? 0;
+  const antiMechTimes = ruleset.rules?.cost.units?.antiMechTimes ?? 0;
   const groups = ["foot", "motorized", "jump"].map((motive) => ({
     label: MOTIVE_TITLES[motive] ?? motive,
     options: units.platoons.entries.filter((e) => e.motive === motive).map((e) => ({ value: e.id, label: platoonName(e) })),
@@ -85,24 +88,27 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
               <li>{`${String(troopers)} troopers (${record.techBase === "clan" ? "Clan" : "Inner Sphere"} platoon, ${page(units.platoons.unitsPage)})`}</li>
               <li>{`Movement ${platoonMoveText(entry)} (${page(units.platoons.unitsPage)})`}</li>
               <li>{`Damage ${String(platoonDamage(units, entry, troopers ?? 0))} at full strength (${page(units.platoons.tablesPage)})`}</li>
-              <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${page(ruleset.rules?.cost.units?.page ?? 150)})`}</li>
-              <li>{bv.bv === undefined ? `${label}: the book prints none.` : `${label} ${String(bv.bv)} (${page(155)})`}</li>
+              <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${page(pages.cost)})`}</li>
+              <li>{bv.bv === undefined ? `${label}: the book prints none.` : `${label} ${String(bv.bv)} (${page(pages.bv)})`}</li>
+              {(bv.notes ?? []).map((note) => (
+                <li key={note}>{note}</li>
+              ))}
             </ul>
           )}
         </section>
       </div>
 
       <div className="bt-editor__body">
-        <div className="bt-editor__fields">
-          <section className="bt-panel" aria-labelledby="inf-identity">
+        <div className="bt-editor__fields bt-editor__fields--listed">
+          <section className="bt-panel bt-editor__identity" aria-labelledby="inf-identity">
             <h2 id="inf-identity">Identity</h2>
             <div className="bt-grid">
               <TextField id="field-name" label="Name" value={record.name.chassis} onChange={(v) => { edit((d) => void (d.name.chassis = v), "name"); }} />
               <TextField id="field-name-model" label="Model" value={record.name.model} onChange={(v) => { edit((d) => void (d.name.model = v), "model"); }} />
-              <SelectField id="field-techBase" label="Tech base" hint="A Clan platoon is 25 troopers." value={record.techBase} options={bases.map((b) => ({ value: b, label: b === "clan" ? "Clan" : "Inner Sphere" }))} onChange={(v) => { edit((d) => void (d.techBase = v === "clan" ? "clan" : "inner-sphere")); }} />
+              <SelectField id="field-techBase" label="Tech base" hint={`A Clan platoon is ${String(clanTroopers)} troopers.`} value={record.techBase} options={bases.map((b) => ({ value: b, label: b === "clan" ? "Clan" : "Inner Sphere" }))} onChange={(v) => { edit((d) => void (d.techBase = v === "clan" ? "clan" : "inner-sphere")); }} />
             </div>
           </section>
-          <section className="bt-panel" aria-labelledby="inf-platoon">
+          <section className="bt-panel bt-editor__main" aria-labelledby="inf-platoon">
             <h2 id="inf-platoon">Platoon</h2>
             <div className="bt-grid">
               <ListedEntryField
@@ -121,12 +127,12 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
               />
               <label className="bt-check bt-grid__wide" htmlFor="field-antiMech">
                 <input id="field-antiMech" type="checkbox" checked={record.antiMech} onChange={(e) => { edit((d) => void (d.antiMech = e.target.checked)); }} />
-                {`Trained against 'Mechs: five times the price (${page(ruleset.rules?.cost.units?.page ?? 150)})`}
+                {`Trained against 'Mechs: ${String(antiMechTimes)} times the price (${page(pages.cost)})`}
               </label>
-              <NumberField id="field-gunnery" label="Gunnery skill" value={record.skills.gunnery} min={0} onValid={(v) => { edit((d) => void (d.skills.gunnery = Math.floor(v ?? d.skills.gunnery)), "gunnery"); }} />
+              <NumberField id="field-gunnery" label="Gunnery skill" value={record.skills.gunnery} min={GUNNERY.min} max={GUNNERY.max} onValid={(v) => { edit((d) => void (d.skills.gunnery = Math.floor(v ?? d.skills.gunnery)), "gunnery"); }} />
             </div>
           </section>
-          <section className="bt-panel" aria-labelledby="inf-notes">
+          <section className="bt-panel bt-editor__notes" aria-labelledby="inf-notes">
             <h2 id="inf-notes">Notes</h2>
             <div className="bt-field">
               <label htmlFor="field-notes">Notes for the record sheet</label>

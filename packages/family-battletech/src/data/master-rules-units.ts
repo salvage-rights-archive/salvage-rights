@@ -100,7 +100,10 @@ export interface EditionUnits {
     attack: readonly (readonly number[])[];
     /** Missiles hitting: 2D6 rows 2 to 12 by active troopers 1 to 5 (p. 63). */
     missiles: readonly (readonly number[])[];
+    /** The page of the suit tables, which is also where the suits start (p. 63). */
     tablesPage: number;
+    /** The last page that has a suit's entry (p. 71). */
+    lastPage: number;
   };
   antiMech: {
     /** Base to-hit by the troopers left, from the most troopers that give it; null is no attack. The book prints no modifier for a prone or immobile 'Mech on a leg attack (p. 72), so none is stored. */
@@ -342,6 +345,7 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
     // The Battle Armor Missiles Table (p. 63): missiles that hit, columns 2, 4, 6, 8 and 10 missiles fired.
     missiles: [[1, 1, 2, 2, 3], [1, 2, 2, 3, 3], [1, 2, 3, 3, 4], [1, 2, 3, 4, 6], [1, 2, 4, 4, 6], [1, 3, 4, 5, 6], [2, 3, 4, 5, 6], [2, 3, 5, 6, 8], [2, 3, 5, 7, 8], [2, 4, 6, 8, 10], [2, 4, 6, 8, 10]],
     tablesPage: 63,
+    lastPage: 71,
   },
   antiMech: {
     leg: { platoon: [[22, 4], [16, 7], [10, 10], [5, 12], [1, null]], suit: [[4, 4], [3, 7], [2, 10], [1, 12]] },
