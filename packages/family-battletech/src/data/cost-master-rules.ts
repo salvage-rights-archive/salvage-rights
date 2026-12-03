@@ -25,7 +25,7 @@ export interface EditionCost {
   /** Listed catalog ids the book prints no price for. The lookup never takes the current price for them, nor for a row the edition does not list. */
   unpriced: readonly string[];
   /** Where an edition that gives levels by list prices what a second book lists (Maximum Tech, Revised): that book, the page of its Weapon and Equipment Prices, and the page of the cost table that prices each kind of part. */
-  levelThree?: { book: string; pricePage: number; pages: Record<string, number> };
+  levelThree?: { book: string; pricePage: number; pages: Record<string, number>; prices: Record<string, Price>; ammo: Record<string, AmmoPrice> };
   /** The infantry and battle armor price list (p. 150): fixed prices by platoon type and suit. */
   units?: { page: number; platoons: Record<`${PlatoonMotive}:${PlatoonPriceRow}`, number>; suits: Record<string, number>; antiMechTimes: number };
 }
@@ -53,7 +53,12 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
   pricePage: 151,
   // Maximum Tech, Revised prices its Level Three items (printed pp. 87-89, read against the page images): the weapon and equipment prices and the first half of the Expanded BattleMech Cost Table
   // (cockpit, sensors, musculature, structure, arm actuators) are on p. 87; the leg actuators, gyro, jump jets, heat sinks, armor and turret on p. 88; the engines are the Combined Engines Table, p. 58.
-  levelThree: { book: "Maximum Tech, Revised", pricePage: 87, pages: { cockpit: 87, sensors: 87, musculature: 87, structure: 87, myomer: 87, actuators: 87, gyro: 88, jump: 88, heatSink: 88, armor: 88, turret: 88, engine: 58 } },
+  levelThree: { book: "Maximum Tech, Revised", pricePage: 87, pages: { cockpit: 87, sensors: 87, musculature: 87, structure: 87, myomer: 87, actuators: 87, gyro: 88, jump: 88, heatSink: 88, armor: 88, turret: 88, engine: 58 },
+    // The prices Maximum Tech prints that differ from the current books' or are absent from them (p. 87), by catalog id without its tech base ending: the heavy flamer and the null-signature system.
+    prices: { "heavy-flamer": 20_000, "null-signature-system": 2_000_000 },
+    // Its ammunition prices a ton (p. 87), by catalog id without its tech base ending.
+    ammo: { "ammo-heavy-flamer": { perTon: 2_000 } },
+  },
   units: MASTER_RULES_REVISED_UNIT_COST,
   prices: {
     "light-active-probe": 150_000,

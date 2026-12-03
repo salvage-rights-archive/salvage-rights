@@ -8,18 +8,22 @@ const page = (printed: number, ids: string[]): [id: string, page: number][] => i
 export const MAXIMUM_TECH_REVISED_LIST: readonly (readonly [id: string, page: number])[] = [
   // The improved jump jets: twice the weight, two slots a point, jump heat halved (p. 81).
   ...page(81, ["improved-jump-jet-is", "improved-jump-jet-clan"]),
+  // Component armor: half a ton a slot, a ton for the cockpit (p. 62), priced 150,000 a slot (p. 87).
+  ...page(62, ["armored-component-is", "armored-component-clan"]),
   // The Inner Sphere table (p. 85).
   ...page(85, [
     "x-pulse-laser-large-is", "x-pulse-laser-medium-is", "x-pulse-laser-small-is", "vehicular-grenade-launcher-is",
     "light-ac-2-is", "ammo-light-ac-2-is", "light-ac-5-is", "ammo-light-ac-5-is",
     "long-tom-cannon-is", "ammo-long-tom-cannon-is", "sniper-cannon-is", "ammo-sniper-cannon-is",
     "thunderbolt-5-is", "ammo-thunderbolt-5-is", "thunderbolt-10-is", "ammo-thunderbolt-10-is", "thunderbolt-15-is", "ammo-thunderbolt-15-is", "thunderbolt-20-is", "ammo-thunderbolt-20-is",
+    "laser-anti-missile-system-is", "heavy-flamer-is", "ammo-heavy-flamer-is", "thumper-cannon-is", "ammo-thumper-cannon-is", "null-signature-system-is",
     "angel-ecm-is", "bloodhound-active-probe-is", "case-ii-is", "compact-heat-sink-is", "coolant-pod-is", "ppc-capacitor-is", "supercharger-is",
   ]),
   // The Clan table (p. 86).
   ...page(86, [
     "er-pulse-laser-large-clan", "er-pulse-laser-medium-clan", "er-pulse-laser-small-clan", "vehicular-grenade-launcher-clan",
     "streak-lrm-5-clan", "ammo-streak-lrm-5-clan", "streak-lrm-10-clan", "ammo-streak-lrm-10-clan", "streak-lrm-15-clan", "ammo-streak-lrm-15-clan", "streak-lrm-20-clan", "ammo-streak-lrm-20-clan",
+    "laser-anti-missile-system-clan", "angel-ecm-clan",
     "artemis-v-clan", "case-ii-clan", "coolant-pod-clan", "laser-heat-sink-clan", "supercharger-clan",
   ]),
 ];

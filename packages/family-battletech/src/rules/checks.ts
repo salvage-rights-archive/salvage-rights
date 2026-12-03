@@ -21,6 +21,7 @@ import {
   MIXED_TECHNOLOGY,
   MYOMER,
   PATCHWORK_ARMOR,
+  partIn,
   SHEET,
   SHIELDS,
   STRUCTURE_TYPES,
@@ -229,7 +230,7 @@ function slotsCheck({ record, layout }: CheckInput): Finding[] {
     const anyUnplaced = armorMounts.some((m) => !m.location);
     for (const loc of layout.locations) {
       const type = armorTypeAt(record, loc);
-      const wanted = slotsFor(record, patchworkSlotsFor(type) ?? 0);
+      const wanted = slotsFor(record, patchworkSlotsFor(type, record.editionId) ?? 0);
       const found = armorMounts.filter((m) => m.location === loc).length;
       if (found === wanted || (found < wanted && anyUnplaced)) continue;
       out.push(
@@ -820,7 +821,7 @@ function lamCheck({ record, catalog }: CheckInput): Finding[] {
     add(`${partName(STRUCTURE_TYPES, structure)} structure takes critical slots, which a Land-Air 'Mech may not use.`, { field: "chassis.structure" });
   }
   for (const type of armorTypesUsed(record)) {
-    const slots = type === armorType && !patchworkActive(record) ? ARMOR.types[type]?.slots : patchworkSlotsFor(type);
+    const slots = type === armorType && !patchworkActive(record) ? ARMOR.types[type]?.slots : patchworkSlotsFor(type, record.editionId);
     if ((slots ?? 0) > 0 && own(ARMOR.types, type)) {
       add(`${partName(ARMOR, type)} armor takes critical slots, which a Land-Air 'Mech may not use.`, { field: type === armorType ? "chassis.armorType" : "patchwork" });
     }
@@ -890,8 +891,9 @@ function partsCheck({ record, catalog }: CheckInput): Finding[] {
     }
   }
   for (const [what, table, key, field, kind] of parts) {
-    const part = own(table.types, key) ? table.types[key] : undefined;
-    if (!part) continue;
+    const base = own(table.types, key) ? table.types[key] : undefined;
+    if (!base) continue;
+    const part = partIn(base, record.editionId); // the record's edition may print a part's tech base differently (Maximum Tech's gyros)
     const where = { field };
     const cite = part.cite ?? table.cite;
     if (edition && !partListed(kind, key, ruleset) && !listsOpen(ruleset, record.rulesLevel)) {
@@ -1291,7 +1293,7 @@ function patchworkCheck({ record, layout }: CheckInput): Finding[] {
   for (const [loc, type] of Object.entries(record.patchwork ?? {}) as [LocationCode, string | undefined][]) {
     if (type === undefined || type === record.chassis.armorType) continue;
     const where = { location: loc, field: "patchwork" };
-    if (own(ARMOR.types, type) && patchworkSlotsFor(type) === undefined) {
+    if (own(ARMOR.types, type) && patchworkSlotsFor(type, record.editionId) === undefined) {
       out.push(finding("patchwork", "error", `${partName(ARMOR, type)} armor is not on the Patchwork Armor Table, so it may not be mounted in the ${locationName(loc)}.`, { where, cite }));
     }
     if (layout.supported && !layout.locations.includes(loc)) {
@@ -1734,11 +1736,25 @@ export const CHECKS: Check[] = [
   { id: "split", editions: "all", run: splitCheck },
 ];
 
+/** What Maximum Tech, Revised keeps from OmniMechs (p. 75): hardened and reactive armor. An OmniMech is the unit type `omnimech` or a record with the Omni mark; the armor types are the chassis' and every patchwork one. */
+function levelThreeCheck({ record }: CheckInput): Finding[] {
+  const rules = rulesetOf(record.editionId).rules?.levelThree;
+  if (rules === undefined) return [];
+  const out: Finding[] = [];
+  if (record.unitType === "omnimech" || record.omni !== undefined) {
+    for (const type of armorTypesUsed(record)) {
+      if (rules.omniBarredArmor.types.includes(type)) out.push(finding("omni-armor", "error", `${partName(ARMOR, type)} armor may not be mounted on an OmniMech.`, { where: { field: type === record.chassis.armorType ? "chassis.armorType" : "patchwork" }, cite: { book: rules.book, page: rules.omniBarredArmor.page } }));
+    }
+  }
+  return out;
+}
+
 /** The checks of an edition's own rules (`Ruleset.rules`), run after the table above and each returning nothing where the ruleset has none.
  * They are kept apart so that the shared table, and the rules-check version worked out from it (rules/official.ts), stay as the current editions have them. */
 export const EDITION_CHECKS: Check[] = [
   { id: "minimum-ammo", editions: "all", run: minimumAmmoCheck },
   { id: "one-per-unit", editions: "all", run: onePerUnitCheck },
+  { id: "level-three", editions: "all", run: levelThreeCheck },
 ];
 
 const NO_LAYOUT: Layout = { supported: false, locations: [], slots: {}, unplaced: [], conflicts: [], overflow: [], partSlots: [] };

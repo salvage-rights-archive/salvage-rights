@@ -131,8 +131,11 @@ export function priceOf(row: EquipmentRow, editionId?: string): { price: Price; 
   if (!edition) return currentPriceOf(row, editionId);
   if (row.kind === "ammunition" || !editionListed(row, editionId, edition.cost.unpriced)) return undefined;
   for (const key of [row.id, stemOf(row.id)]) {
+    // The book that lists the row prices it: the Master Rules table for its own rows, Maximum Tech's for the Level Three rows it prices differently.
+    const level3 = levelThreeCite(row, editionId) !== undefined ? own(edition.cost.levelThree?.prices ?? {}, key) : undefined;
+    if (level3 !== undefined) return { price: level3, cite: levelThreeCite(row, editionId) ?? edition.cite, checked: "page" };
     const price = own(edition.cost.prices, key);
-    if (price !== undefined) return { price, cite: levelThreeCite(row, editionId) ?? edition.cite, checked: "page" };
+    if (price !== undefined) return { price, cite: edition.cite, checked: "page" };
   }
   const current = currentPriceOf(row, editionId);
   return current && { ...current, cite: levelThreeCite(row, editionId) ?? edition.cite };
@@ -146,6 +149,9 @@ export function ammoPriceOf(row: EquipmentRow, editionId: string | undefined): {
   // A half-ton bin has the price of its ton.
   const stem = stemOf(row.id).replace(/-half$/, "");
   for (const key of [row.id, stem]) {
+    const level3 = edition.cost.levelThree;
+    const own3 = level3 !== undefined && levelThreeCite(row, editionId) !== undefined ? own(level3.ammo, key) : undefined;
+    if (own3 !== undefined) return { price: own3, cite: levelThreeCite(row, editionId) ?? edition.cite, checked: "page" };
     const price = editionAmmoPrice(edition.cost, key);
     if (price !== undefined) return { price, cite: edition.cite, checked: "page" };
   }

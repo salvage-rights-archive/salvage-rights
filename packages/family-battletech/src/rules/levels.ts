@@ -3,7 +3,7 @@
 // know (an unknown part or an unmatched mount simply asks nothing of the level).
 import { INTRODUCTORY_PARTS, ARMOR, FRANKENMECH, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINK_RULES, HEAT_SINKS, MIXED_TECHNOLOGY, PATCHWORK_ARMOR, RULES_LEVELS, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { PartFacts, RulesLevel, RulesLevelRow, Span } from "../data/chassis";
-import { CLASSIC, buildsUnitType, inGame, listed, listedLevel, listsOpen, partListed, rowListed, rulesetOf, techBaseOffered } from "../data/rulesets";
+import { CLASSIC, buildsUnitType, inGame, listed, listedLevel, listsOpen, partListed, partOffered, rowListed, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive, superheavyOf } from "./mech";
@@ -64,7 +64,10 @@ export function patchworkOffered(record: Pick<MechRecord, "patchwork" | "chassis
   if (patchworkActive(record)) return true;
   if (record.omni !== undefined || record.unitType === "omnimech" || record.rulesLevel === undefined) return false;
   const phase = patchworkPhase(record);
-  return phase !== null && levelAtLeast(record.rulesLevel, levelIn(PATCHWORK_ARMOR.rulesLevel, phase)) && inGame(undefined, rulesetOf(record.editionId), record.rulesLevel) && partListed("option", "patchwork", rulesetOf(record.editionId));
+  const ruleset = rulesetOf(record.editionId);
+  // Where the edition gives levels by list, the level the option needs is the one of the list that names it (Maximum Tech p. 75: Level Three).
+  const needed = ruleset.rules?.levels === "by-list" ? listedPartLevel("option", "patchwork", ruleset) : levelIn(PATCHWORK_ARMOR.rulesLevel, phase);
+  return phase !== null && levelAtLeast(record.rulesLevel, needed) && inGame(undefined, ruleset, record.rulesLevel) && partOffered("option", "patchwork", record.editionId, record.rulesLevel);
 }
 
 /** The tech bases a unit at `level` and in `when` may choose, the ones that do not fit hidden: at Introductory only Inner Sphere (3025
@@ -246,7 +249,8 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   if (patchworkActive(record)) {
     // Patchwork armor is an Advanced option (TO:AUE p.189), Experimental before its production year (IO:AE p.45); each type it brings has its own level.
     const phase = patchworkPhase(record);
-    items.push(asListed({ what: "option", name: "Patchwork armor", level: levelIn(PATCHWORK_ARMOR.rulesLevel, phase), ...(phase === "prototype" ? { prototype: `Production ${String(PATCHWORK_ARMOR.availability[0]?.from ?? "")}` } : {}), cite: PATCHWORK_ARMOR.cite, where: { field: "patchwork" } }, listed(undefined, ruleset), ruleset));
+    const byList = ruleset.rules?.levels === "by-list";
+    items.push(asListed({ what: "option", name: "Patchwork armor", level: byList ? listedPartLevel("option", "patchwork", ruleset) : levelIn(PATCHWORK_ARMOR.rulesLevel, phase), ...(phase === "prototype" ? { prototype: `Production ${String(PATCHWORK_ARMOR.availability[0]?.from ?? "")}` } : {}), cite: citeOfList("part", "option:patchwork", ruleset) ?? PATCHWORK_ARMOR.cite, where: { field: "patchwork" }, ...(byList && !partListed("option", "patchwork", ruleset) ? { unlisted: true as const } : {}) }, listed(undefined, ruleset) && partListed("option", "patchwork", ruleset), ruleset));
     for (const type of armorTypesUsed(record)) if (type !== chassis.armorType) part("armor", ARMOR, type, "patchwork", "armor");
   }
   part("heat sink", HEAT_SINKS, chassis.heatSinks.type, "chassis.heatSinks", "heatSink");

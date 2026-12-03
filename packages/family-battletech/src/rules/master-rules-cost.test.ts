@@ -398,18 +398,18 @@ describe("a part or item the book does not list", () => {
     return { ...record, chassis: { ...record.chassis, ...patch } };
   };
 
-  it("leaves an XL gyro unpriced and without a line, where the same record under Total Warfare prices it (the improved jump jet is Maximum Tech's, priced on its p. 88)", () => {
+  it("prices the XL gyro and the improved jump jet, which are Maximum Tech's (pp. 62, 81), on its cost table (p. 88), and leaves a superheavy gyro unpriced", () => {
     const record = handMech(EDITION, { chassis: { ...handMech(EDITION).chassis, gyro: "xl" }, mounts: [mount("j", "improved-jump-jet-is", "CT", null)] });
     const cost = unitCost(record, catalog);
-    expect(cost.unpriced.map((u) => [u.id, u.why])).toEqual([[null, "Master Rules, Revised prints no price for it"]]);
-    expect(cost.lines.filter((l) => /^(Gyro)/.test(l.label))).toEqual([]);
+    expect(cost.unpriced).toEqual([]);
+    expect(cost.lines.filter((l) => /^(Gyro)/.test(l.label)).map((l) => l.cite)).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
+    expect(unitCost(handMech(EDITION, { chassis: { ...handMech(EDITION).chassis, gyro: "superheavy" } }), catalog).unpriced.map((u) => [u.id, u.why])).toEqual([[null, "Master Rules, Revised prints no price for it"]]);
     expect(cost.lines.filter((l) => l.label.startsWith("Jump jets (improved")).map((l) => l.cite)).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
     const current = unitCost({ ...record, editionId: "total-warfare" }, catalog);
     expect(current.lines.some((l) => l.label.startsWith("Gyro (xl)"))).toBe(true);
     expect(current.lines.some((l) => l.label.startsWith("Jump jets (improved"))).toBe(true);
   });
   it.each([
-    ["a small cockpit", { cockpit: "small" }, /^Cockpit/, "Cockpit"],
     ["an endo-composite structure", { structure: "endo-composite" }, /^Internal structure/, "Internal structure"],
     ["a prototype XL engine", { engine: { type: "prototype-xl", rating: 200 } }, /^Engine/, "Engine"],
   ] as [string, Partial<MechRecord["chassis"]>, RegExp, string][])("leaves %s unpriced, citing no price", (_what, patch, name, label) => {
@@ -438,6 +438,8 @@ describe("a part or item the book does not list", () => {
     expect(cited(chassisWith({ heatSinks: { type: "compact", count: 12 } }), "Heat sinks")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
     expect(cited(chassisWith({ heatSinks: { type: "single", count: 12, extra: [{ type: "compact", count: 2 }] } }), "Heat sinks (compact")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
     expect(cited(chassisWith({ armorType: "reactive" }), "Armor")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
+    expect(cited(chassisWith({ cockpit: "small" }), "Cockpit")).toEqual([{ book: "Maximum Tech, Revised", page: 87 }]);
+    expect(cited(chassisWith({ gyro: "xl" }), "Gyro")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
     for (const patch of [{ engine: { type: "xxl", rating: 200 } }, { heatSinks: { type: "compact", count: 12 } }, { armorType: "reactive" }] as Partial<MechRecord["chassis"]>[]) expect(unitCost(chassisWith(patch), catalog).unpriced.filter((u) => u.id === null)).toEqual([]);
   });
   it("still prices a part the book lists: a double heat sink, ferro-fibrous armor, an XL engine, endo steel", () => {

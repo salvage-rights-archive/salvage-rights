@@ -96,6 +96,8 @@ export interface EquipmentRow {
   standardFrom?: number;
   /** Ammunition only, for the families that come in two bin sizes: the shots one bin carries (what Mordel prints). */
   shots?: number;
+  /** Heat the sheet prints as a roll ("2D6") where the book gives one; `heat` then holds the figure the Battle Value heat count uses. */
+  heatRoll?: string;
   /** Play statistics, as the book prints them for one weapon. `heat` is per firing (per shot for the rotary and ultra
    * autocannons); `damage` is the text the record sheet shows ("5", "1/Msl", "25/20/10", "Special"); `type` is the
    * weapons table's Type column; `range` is minimum, short, medium and long in hexes (minimum 0 where the table prints a
@@ -136,7 +138,7 @@ export interface EquipmentRow {
    * type for a mine dispenser, a grenade type for a vehicular grenade launcher (TO:AUE pp. 137, 175-179). The row is never offered as equipment; see rules/munitions.ts. */
   choiceFor?: string[];
   /** What differs under another edition: construction values, or play figures where the edition's play book prints them differently (the Core Rulebook's Type column). Shared values stay in the row. */
-  editions?: Record<string, Partial<Pick<EquipmentRow, "tons" | "slots" | "availability" | "locations" | "locationsQuad" | "type" | "heat" | "damage" | "range" | "mapsheets" | "shotsPerTon" | "feeds" | "shotsFactor">>>;
+  editions?: Record<string, Partial<Pick<EquipmentRow, "tons" | "slots" | "availability" | "locations" | "locationsQuad" | "type" | "heat" | "heatRoll" | "damage" | "range" | "mapsheets" | "shotsPerTon" | "feeds" | "shotsFactor" | "pod" | "podCite">>>;
   /** False for an item an OmniMech cannot carry in a pod: it may only be fixed equipment of the base (or, for MASC and the like, part of the
    * base chassis). Absent means it may be pod-mounted. `podCite` is the page that says so. */
   pod?: false;
@@ -460,7 +462,7 @@ export function inventoryLines(record: MechRecord, catalog: Catalog): InventoryL
       const modes = row?.modes;
       // A physical weapon that makes no heat (a hatchet, a sword) prints a dash, as the published sheets do; a gun's 0 stays 0.
       const physical = row !== undefined && Object.hasOwn(PHYSICAL_BV.rows, row.id);
-      const heat = row?.heat === undefined || (physical && row.heat === 0) ? DASH : String(row.heat);
+      const heat = row?.heatRoll !== undefined ? row.heatRoll : row?.heat === undefined || (physical && row.heat === 0) ? DASH : String(row.heat);
       // A multi-mode launcher prints its name and heat, then one line per mode with that mode's damage and ranges.
       const first: InventoryLine = modes
         ? { qty, name, location: location ?? DASH, heat, damage: "", min: "", short: "", medium: "", long: "" }

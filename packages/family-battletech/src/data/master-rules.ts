@@ -80,6 +80,14 @@ export interface EditionProtoRules {
   barred: { what: string; stems: string[]; page: number }[];
 }
 
+/** What Maximum Tech, Revised adds to a 'Mech's construction under the edition (Level Three), where it is a rule and not a figure: data the checks read, each with the page that says it (plan 9). */
+export interface EditionLevelThree {
+  /** The book, as findings cite it. */
+  book: string;
+  /** Armor types an OmniMech may not wear (p. 75: hardened and reactive; the Clan one is the same armor). `ARMOR.types` ids. */
+  omniBarredArmor: { types: string[]; page: number };
+}
+
 export interface EditionRules {
   /** The book as findings cite it. */
   book: string;
@@ -118,6 +126,8 @@ export interface EditionRules {
   checksOff: string[];
   /** Its cost tables (pp. 149-151): their pages, and the prices that differ from the current ones (data/cost-master-rules.ts). */
   cost: EditionCost;
+  /** What its second book, Maximum Tech, adds at Level Three. Absent: nothing. */
+  levelThree?: EditionLevelThree;
   /** How it builds a combat vehicle. Absent: the vehicle rules as they are. */
   vehicle?: EditionVehicleRules;
   /** How it builds a ProtoMech. Absent: the ProtoMech rules as they are. */
@@ -188,8 +198,10 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     myomer: 145,
     stealth: 147,
   },
-  checksOff: ["era", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech"],
+  // Patchwork armor is a Level Three option now (Maximum Tech p. 75), so its check runs.
+  checksOff: ["era", "shields", "lam", "superheavy", "primitive", "quadvee", "frankenmech"],
   cost: MASTER_RULES_REVISED_COST,
+  levelThree: { book: "Maximum Tech, Revised", omniBarredArmor: { types: ["hardened", "reactive", "reactive-clan"], page: 75 } },
   vehicle: {
     // The Vehicle Table (p. 127): Tracked, Wheeled, Hovercraft, Hydrofoil, Displacement Hull, Submarine and VTOL.
     motives: ["tracked", "wheeled", "hover", "hydrofoil", "naval", "submarine", "vtol"],

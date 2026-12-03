@@ -70,7 +70,20 @@ export interface PartFacts {
   games?: GameId[];
   /** A part no current book prints: only a record of a named edition may have it (as `onlyEditions` on an equipment row). Absent: every edition the game and its list allow. */
   onlyEditions?: string[];
+  /** What an edition's book prints differently for the part: only the fields that differ (a test fails on a field that repeats the part). */
+  editions?: Record<string, PartOverlay>;
 }
+
+/** The figures of a part an edition's book may print differently: its tech base, and for a cockpit the head slots of its sensors and life support. */
+export interface PartOverlay {
+  techBase?: "inner-sphere" | "clan" | "both";
+  sensors?: number[];
+  lifeSupport?: number[];
+}
+
+/** The part as an edition sees it: its own figures with that edition's overlay on top. */
+export const partIn = <T extends PartFacts>(part: T, editionId: string | undefined): T =>
+  editionId !== undefined && part.editions !== undefined && Object.hasOwn(part.editions, editionId) ? { ...part, ...part.editions[editionId] } : part;
 
 // ---------------------------------------------------------------------------------------------------------------
 // Internal structure points by tonnage (printed p.47). Quads use the legs column for all four legs. The weight of the
@@ -355,6 +368,8 @@ export const ENGINE_TYPES: Sourced & { types: Record<string, EngineType> } = {
     "xl-clan": { name: "XL Fusion (Clan)", label: "XL Fusion Engine", weightFactor: 0.5, factorCite: P214, factorChecked: "text", ct: 6, side: 2, techBase: "clan", availability: [{ from: 2827 }], prototypeYear: 2824, availabilityCite: UTA(38) },
     light: { name: "Light Fusion", label: "Light Fusion Engine", weightFactor: 0.75, factorCite: P214, factorChecked: "text", ct: 6, side: 2, techBase: "inner-sphere", availability: [{ from: 3062 }], prototypeYear: 3055, availabilityCite: UTA(38) },
     compact: {
+      // The Combined Engines Table (Maximum Tech p. 58) prints the compact engine's row with no Inner Sphere or Clan label, so the edition opens it to both (our reading of p. 58).
+      editions: { "master-rules-revised": { techBase: "both" } },
       name: "Compact Fusion",
       label: "Compact Fusion Engine",
       weightFactor: 1.5,
@@ -445,9 +460,10 @@ export const GYROS: Sourced & { types: Record<string, GyroType> } = {
   checked: "page",
   types: {
     standard: { name: "Standard", label: "Gyro", multiplier: 1.0, slots: 4, availability: [{ from: 2350 }], prototypeYear: 2300, availabilityCite: UTA(42), games: WITH_GOTHIC },
-    compact: { name: "Compact", label: "Compact Gyro", multiplier: 1.5, slots: 2, techBase: "inner-sphere", availability: [{ from: 3068 }], prototypeYear: 3055, availabilityCite: UTA(42) },
-    "heavy-duty": { name: "Heavy-Duty", label: "Heavy Duty Gyro", multiplier: 2.0, slots: 4, techBase: "inner-sphere", availability: [{ from: 3067 }], prototypeYear: 3055, availabilityCite: UTA(42) },
-    xl: { name: "XL", label: "XL Gyro", multiplier: 0.5, slots: 6, techBase: "inner-sphere", availability: [{ from: 3067 }], prototypeYear: 3055, availabilityCite: UTA(42) },
+    // Maximum Tech (p. 62) bars no tech base from the three special gyros, so the edition opens them to both.
+    compact: { editions: { "master-rules-revised": { techBase: "both" } }, name: "Compact", label: "Compact Gyro", multiplier: 1.5, slots: 2, techBase: "inner-sphere", availability: [{ from: 3068 }], prototypeYear: 3055, availabilityCite: UTA(42) },
+    "heavy-duty": { editions: { "master-rules-revised": { techBase: "both" } }, name: "Heavy-Duty", label: "Heavy Duty Gyro", multiplier: 2.0, slots: 4, techBase: "inner-sphere", availability: [{ from: 3067 }], prototypeYear: 3055, availabilityCite: UTA(42) },
+    xl: { editions: { "master-rules-revised": { techBase: "both" } }, name: "XL", label: "XL Gyro", multiplier: 0.5, slots: 6, techBase: "inner-sphere", availability: [{ from: 3067 }], prototypeYear: 3055, availabilityCite: UTA(42) },
     // No gyro: only a BattleMech with an interface cockpit may be built without one, and its gyro slots are then empty (Interstellar Operations:
     // Alternate Eras, rules printed p.110). It weighs nothing, takes no slots and is dated and levelled as the interface cockpit is.
     none: { name: "None", label: "No Gyro", multiplier: 0, slots: 0, techBase: "both", rulesLevel: "experimental", introduced: { is: 3078, clan: 3083, prototype: ["is", "clan"] }, cite: { book: IO, page: 110 }, checked: "page", rules: "Only a 'Mech with an interface cockpit may go without a gyro." },
@@ -485,7 +501,8 @@ export const COCKPITS: Sourced & { types: Record<string, CockpitType> } = {
   types: {
     standard: { name: "Standard", tons: 3, cockpit: [3], sensors: [2, 5], lifeSupport: [1, 6], availability: [{ from: 2470 }], prototypeYear: 2468, availabilityCite: UTA(33), games: WITH_GOTHIC },
     // The Small Cockpit row prints 3067 (Federated Suns) for the Inner Sphere and "Clan Intro: 3080".
-    small: { name: "Small", tons: 2, cockpit: [3], sensors: [2, 4], lifeSupport: [1], techBase: "both", introduced: { is: 3067, clan: 3080 }, prototypeYear: { is: 3060 }, availabilityCite: UTA(33) },
+    // Maximum Tech (p. 61) frees head slot 6 alone: the sensors stay where the standard cockpit has them, so slot 4 stays free as it is there.
+    small: { editions: { "master-rules-revised": { sensors: [2, 5] } }, name: "Small", tons: 2, cockpit: [3], sensors: [2, 4], lifeSupport: [1], techBase: "both", introduced: { is: 3067, clan: 3080 }, prototypeYear: { is: 3060 }, availabilityCite: UTA(33) },
     // The tripod's special cockpit weighs 4 tons up to 100 tons and takes the same slots as the standard one (Interstellar
     // Operations: Alternate Eras, Tripod 'Mech Construction Rules, printed p.159); a superheavy tripod's is the 5-ton one below.
     tripod: { name: "Tripod", tons: 4, only: "tripod", tonnage: { min: 10, max: 100 }, cite: IO_TRIPOD_CONSTRUCTION, cockpit: [3], sensors: [2, 5], lifeSupport: [1, 6] },
@@ -939,7 +956,10 @@ export const PATCHWORK_ARMOR: {
   addendumCite: Cite;
   checked: Checked;
   slots: Record<string, number>;
+  /** The slots an edition's book prints differently, by edition: Maximum Tech (p. 75) gives Ferro-Fibrous 3, Heavy Ferro-Fibrous 4 and Reactive 3 for an Inner Sphere 'Mech. */
+  editions?: Record<string, Record<string, number>>;
 } = {
+  editions: { "master-rules-revised": { "ferro-fibrous": 3, "heavy-ferro-fibrous": 4, reactive: 3 } },
   rulesLevel: "advanced",
   availability: [{ from: 3075 }],
   prototypeYear: 0,
@@ -1551,6 +1571,9 @@ export const PARTS_IN_BOOK: Record<string, readonly (readonly [part: string, pag
     ["armor:laser-reflective", 75], ["armor:laser-reflective-clan", 75], ["armor:reactive", 75], ["armor:reactive-clan", 75],
     ["heatSink:compact", 80], ["heatSink:laser", 80],
     ["techBase:mixed", 57],
+    ["cockpit:small", 61],
+    ["gyro:compact", 62], ["gyro:heavy-duty", 62], ["gyro:xl", 62],
+    ["option:patchwork", 75],
   ],
 };
 

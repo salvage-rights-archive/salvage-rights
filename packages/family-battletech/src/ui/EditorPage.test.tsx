@@ -576,12 +576,12 @@ describe("The 'Mech editor under Master Rules, Revised", () => {
     expect(await screen.findByRole("heading", { name: "Tournament check" })).toBeTruthy();
   });
 
-  it("hides the FrankenMech and patchwork options even for a unit that came with a higher level, which now shows as Level Three", async () => {
+  it("hides the FrankenMech option even for a unit that came with a higher level, which now shows as Level Three, and offers patchwork armor there (Maximum Tech p. 75)", async () => {
     const card = await openUnder(under({ rulesLevel: "experimental", year: 3100 }));
     expect((within(card).getByLabelText("Rules level") as HTMLSelectElement).value).toBe("experimental");
     expect(within(card).queryByLabelText("Year")).toBeNull();
     expect(screen.queryByLabelText(/FrankenMech/)).toBeNull();
-    expect(screen.queryByText("Patchwork armor")).toBeNull();
+    expect(screen.getByText("Patchwork armor")).toBeTruthy();
   });
 
   it("lists the book's equipment in the picker at the level of the unit, in the edition's words, and names the level under Total Warfare", async () => {
