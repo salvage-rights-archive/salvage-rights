@@ -11,7 +11,7 @@ import type { InfantryRecord } from "../../rules/infantry/platoon";
 import { platoonDamage, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import SheetTable from "../sheet/SheetTable";
-import { INK } from "../sheet/text";
+import { INK, squeeze } from "../sheet/text";
 
 const W = 1700;
 const H = 2200;
@@ -119,7 +119,7 @@ export default function ListedInfantrySheet({ record, catalog }: { record: Infan
 
       <text x={x0} y={tablesTop + 560} fontSize={28} fontWeight={700} fill={INK}>Notes</text>
       <text x={x0} y={tablesTop + 604} fontSize={24} fill={INK}>{record.notes ?? ""}</text>
-      <text x={40} y={H - 30} fontSize={18} fill={INK}>{TRADEMARK_LINE}</text>
+      <text x={40} y={H - 30} fontSize={18} fill={INK} {...squeeze(TRADEMARK_LINE, 18, 1620)}>{TRADEMARK_LINE}</text>
     </svg>
   );
 }

@@ -132,7 +132,8 @@ export default function ListedBaSheet({ record, catalog }: { record: BaRecord; c
       <SheetTable x={1190} y={1090} w={480} title="Leg attacks (p. 72)" head={["Active", "To-hit"]} rows={bandRows(units.antiMech.leg.suit, 5)} rowH={30} font={22} />
       <SheetTable x={1190} y={1290} w={480} title="Swarm attacks (p. 72)" head={["Active", "To-hit"]} rows={bandRows(units.antiMech.swarm.suit, 5)} rowH={30} font={22} />
       <SheetTable x={1190} y={1470} w={480} title="Swarm hit location (p. 73)" head={["2D6", "Location"]} rows={units.antiMech.swarmHits.map((loc, i) => [String(i + 2), loc])} rowH={30} font={22} />
-      <text x={1190} y={1890} fontSize={20} fill={INK}>{`Active: the troopers still fighting. Swarm: ${String(units.antiMech.swarm.proneOrImmobile)} against a prone or immobile 'Mech.`}</text>
+      <text x={1190} y={1910} fontSize={20} fill={INK}>Active: the troopers still fighting.</text>
+      <text x={1190} y={1936} fontSize={20} fill={INK}>{`Swarm: ${String(units.antiMech.swarm.proneOrImmobile)} against a prone or immobile 'Mech.`}</text>
 
       <text x={40} y={H - 40} fontSize={18} fill={INK} {...squeeze(TRADEMARK_LINE, 18, 1620)}>{TRADEMARK_LINE}</text>
     </svg>
