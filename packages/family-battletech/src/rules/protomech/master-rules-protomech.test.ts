@@ -169,6 +169,14 @@ describe("the findings cite the book's own pages", () => {
     expect(named(launcher(6), "tubes")).toEqual([]);
     expect(named(make({ tons: 9, walk: 3, mainGun: true, mounts: [mount("m", "machine-gun-clan", "mg")] }), "ammo")[0]?.cite).toBe(at(126));
   });
+  it("makes a weapon that uses ammunition and has none an error, as p. 126 makes the bin a requirement; the current editions keep it a warning", () => {
+    const bare = (editionId: string) => named(make({ tons: 9, walk: 3, mainGun: true, mounts: [mount("m", "machine-gun-clan", "mg")] }, editionId), "ammo").map((f) => [f.level, f.cite]);
+    expect(bare(MR)).toEqual([["error", at(126)]]);
+    expect(bare(TW)).toEqual([["warning", "TechManual, p. 88"]]);
+    // A launcher with no volleys is the same, and a weapon with its ammunition is not.
+    const launcher = (shots: number) => named(make({ tons: 9, walk: 3, mainGun: true, mounts: [mount("m", "srm-2-clan", "mg", { tubes: 2, shots })] }), "ammo").map((f) => f.level);
+    expect([launcher(0), launcher(3)]).toEqual([["error"], []]);
+  });
   it("makes the weight add up to the tonnage, our reading of p. 116 for a procedure p. 124 bases on the 'Mech's", () => {
     const light = make({ tons: 4, walk: 3 });
     const found = named(light, "weight").filter((f) => f.level === "error");
