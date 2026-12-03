@@ -6,12 +6,14 @@ import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, RouterProvider, createMemoryRouter, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { PROTO_DEFENSIVE } from "../../data/bv1";
 import { loadCatalog } from "../../rules/catalog";
 import { protoBattleValue } from "../../rules/protomech/rating";
 import { newProtoRecord } from "../../rules/protomech/record";
 import type { ProtoMount, ProtoRecord } from "../../rules/protomech/record";
 import HomePage from "../HomePage";
 import { openFamilyStorage } from "../storage";
+import { protoBookUi } from "./book";
 import ProtoEditorPage from "./ProtoEditorPage";
 import ProtoSavedUnits from "./ProtoSavedUnits";
 import ProtoSheet from "./ProtoSheet";
@@ -221,6 +223,12 @@ describe("the record sheet under the edition", () => {
     expect(firstFacts).toHaveLength(2);
     // A 20-point line hangs about 5 below its baseline and a 24-point capital rises about 18 above its own; leave 4 clear besides.
     firstFacts.forEach((fact, i) => expect(fact - (editionLines[i] ?? 0), `block ${String(i + 1)}`).toBeGreaterThanOrEqual(5 + 18 + 4));
+  });
+
+  it("takes the pages its Battle Value is worked on from the Battle Value tables: the vehicle method (p. 154) up to the ProtoMech changes (p. 156)", () => {
+    expect([PROTO_DEFENSIVE.vehiclePage, PROTO_DEFENSIVE.page]).toEqual([154, 156]);
+    expect(protoBookUi(MR)?.bvPages).toBe("pp. 154-156");
+    expect(protoBookUi(TW)).toBeUndefined();
   });
 
   it("keeps the current edition's sheet as it was", async () => {
