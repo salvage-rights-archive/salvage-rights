@@ -2,8 +2,8 @@
 // Equipment Tables print (printed pp. 121-123, read against the page images), the standard ammunition of each weapon that table gives an
 // Ammo Per Ton figure, and the jump jet of the construction text (p. 118). A row not listed here is not offered under the edition. The
 // figures are the rows' own; the few the book prints differently are the rows' `editions` overlays. The list ends with the book's special
-// munitions (pp. 76-77, 131, 133, 141-146), the single-shot launchers (p. 140) and the five items no current book prints (the Long Tom artillery and its ammunition, the Flare
-// LRM, incendiary and Clan precision autocannon, and Clan Narc explosive rounds), whose rows carry `onlyEditions`. Plain data.
+// munitions (pp. 76-77, 131, 133, 141-146), the single-shot launchers (p. 140) and the six items no current book prints (the Long Tom artillery and its ammunition, the Flare
+// LRM, incendiary and Clan precision autocannon, Clan Narc explosive and Clan Swarm-I rounds), whose rows carry `onlyEditions`. Plain data.
 
 import type { EditionRowChange } from "../../rules/catalog";
 
@@ -77,10 +77,10 @@ export const MASTER_RULES_REVISED_LIST: readonly (readonly [id: string, page: nu
     "ammo-flare-lrm-is", "ammo-flare-lrm-clan", "ammo-fragmentation-is", "ammo-fragmentation-clan", "ammo-incendiary-lrm-is", "ammo-incendiary-lrm-clan",
     "ammo-inferno-is", "ammo-inferno-clan",
   ]),
-  // Semi-guided is for Inner Sphere units only (p. 142). The book does not limit Swarm-I (p. 143) to Inner Sphere: that limit is the catalog's row, and no Clan row is added.
+  // Semi-guided is for Inner Sphere units only (p. 142). The book does not limit Swarm-I (p. 143) to Inner Sphere, so under this edition Clan units have a row of their own (listed below).
   // Thunder-Augmented, -Inferno, -Vibrabomb and -Active (p. 144) are listed as the catalog has them, Inner Sphere.
   ...page(142, ["ammo-semi-guided-is", "ammo-swarm-is", "ammo-swarm-clan"]),
-  ...page(143, ["ammo-swarm-i-is"]),
+  ...page(143, ["ammo-swarm-i-is", "ammo-swarm-i-clan"]),
   ...page(144, [
     "ammo-thunder-is", "ammo-thunder-clan", "ammo-thunder-augmented-is", "ammo-thunder-inferno-is", "ammo-thunder-vibrabomb-is", "ammo-thunder-active-is",
   ]),

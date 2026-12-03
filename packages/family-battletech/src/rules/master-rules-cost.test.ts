@@ -253,6 +253,7 @@ describe("the book's price list", () => {
   it("prices a special munition as the book gives it: a price a ton, or a multiple of the standard round", () => {
     expect(ammoPriceOf(row("ammo-inferno-is"), EDITION)?.price).toEqual({ perTon: 13_500 });
     expect(ammoPriceOf(row("ammo-swarm-is"), EDITION)?.price).toEqual({ times: 2 });
+    expect(ammoPriceOf(row("ammo-swarm-i-clan"), EDITION)?.price).toEqual({ times: 3 });
     expect(ammoPriceOf(row("ammo-thunder-vibrabomb-is"), EDITION)?.price).toEqual({ times: 2.5 });
     expect(ammoPriceOf(row("ammo-arrow-iv-homing-is"), EDITION)?.price).toEqual({ perTon: 15_000 });
     expect(ammoPriceOf(row("ammo-flare-lrm-is"), EDITION)?.price).toEqual({ times: 1 });

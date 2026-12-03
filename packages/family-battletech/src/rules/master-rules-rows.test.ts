@@ -32,6 +32,7 @@ const ONLY: [id: string, page: number][] = [
   ["ammo-incendiary-ac-clan", 133],
   ["ammo-precision-clan", 133],
   ["ammo-narc-explosive-clan", 146],
+  ["ammo-swarm-i-clan", 143],
 ];
 
 describe("the book's special munitions the catalog already holds", () => {
@@ -156,7 +157,7 @@ describe("the single-shot launchers (p. 140)", () => {
 
 describe("the Clan munitions feed the launchers their Inner Sphere rows do", () => {
   it("states `feeds` on each", () => {
-    for (const stem of ["narc-capable", "fragmentation", "inferno", "swarm", "thunder"]) {
+    for (const stem of ["narc-capable", "fragmentation", "inferno", "swarm", "swarm-i", "thunder"]) {
       expect([stem, catalog.byId(`ammo-${stem}-clan`)?.feeds]).toEqual([stem, catalog.byId(`ammo-${stem}-is`)?.feeds]);
       expect(catalog.byId(`ammo-${stem}-is`)?.feeds).toBeDefined();
     }
