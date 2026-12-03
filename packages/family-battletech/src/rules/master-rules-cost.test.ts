@@ -14,7 +14,7 @@
 // So no formula differs; the edition has its own page cites for the cost lines and the sparse prices in data/cost-master-rules.ts.
 import { beforeAll, describe, expect, it } from "vitest";
 import { MASTER_RULES_REVISED_COST } from "../data/cost-master-rules";
-import { MASTER_RULES_REVISED_LIST } from "../data/equipment/master-rules";
+import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_VEHICLE_LIST } from "../data/equipment/master-rules";
 import { loadCatalog } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { ammoBinCost, ammoPriceOf, priceOf, unitCost } from "./cost";
@@ -354,7 +354,7 @@ describe("the edition's cost data", () => {
     for (const value of Object.values(ammo ?? {})) expect(value).toSatisfy((v: object) => "perTon" in v || "times" in v);
   });
   it("names only listed rows as ones the book prints no price for", () => {
-    const listed = MASTER_RULES_REVISED_LIST.map(([id]) => id);
+    const listed = [...MASTER_RULES_REVISED_LIST, ...MASTER_RULES_REVISED_VEHICLE_LIST].map(([id]) => id);
     expect(MASTER_RULES_REVISED_COST.unpriced.filter((id) => !listed.includes(id))).toEqual([]);
   });
   it("gives the page of each table: the 'Mech's, the vehicle's, the ProtoMech's and the infantry's", () => {

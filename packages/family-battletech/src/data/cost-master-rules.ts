@@ -60,9 +60,9 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
     "ammo-thunder-vibrabomb": { times: 2.5 }, "ammo-thunder-active": { times: 3 },
     "ammo-artemis-capable": { times: 2 }, "ammo-narc-capable": { times: 2 },
   },
-  // Listed ids the book prints no price for (the ATM line has one ammunition price, for the standard round: the ER and HE rounds have none). The lookup would otherwise
+  // Listed ids the book prints no price for (the ATM line has one ammunition price, for the standard round: the ER and HE rounds have none; cargo space, p. 135, is tonnage set aside and the price list has no row for it). The lookup would otherwise
   // read a later table that gains those keys; a test holds every id here to the edition's list.
-  unpriced: ["ammo-er-atm-clan", "ammo-he-atm-clan"],
+  unpriced: ["ammo-er-atm-clan", "ammo-he-atm-clan", "cargo-standard-is", "cargo-standard-clan"],
 };
 
 /** What the edition prices a ton of ammunition at, by catalog id without its tech base ending (a half-ton bin under its ton's key): its own table first, then the current munition

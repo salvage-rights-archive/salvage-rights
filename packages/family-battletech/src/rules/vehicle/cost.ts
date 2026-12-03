@@ -1,11 +1,17 @@
 // The C-bill cost of a Combat Vehicle: TechManual's Combat Vehicle Costs table (printed p. 279) for the structure, engine, heat sinks, armor, turret
 // and power amplifiers, the equipment prices the 'Mech cost uses (data/cost.ts), and the Final Unit Cost Formulas Table (p. 285) for the tonnage
 // multiplier. An item with no printed price is left out and listed in `unpriced`. Rounded up to a hundredth of a C-bill, as errata v8.0 says of p. 274.
+// Under an edition with a book of its own (Master Rules, Revised) the book's Vehicle Costs Table and Cost Multipliers (printed p. 150) and price list (p. 151) are cited instead; every formula is
+// equal to TechManual's, so the figures are the same. What changes is what is priced: a part or item the book does not list is unpriced and never taken at a TechManual figure, the ammunition carried is
+// bought at the price list's price a ton (the list's weapon prices are "unloaded", and Maximum Tech, Revised prints costs that include the rounds), and there is no OmniVehicle factor, which p. 150
+// does not print.
 import { ARMOR_COST } from "../../data/cost";
+import { rowOffered, rulesetOf } from "../../data/rulesets";
 import { COST_FORMULA_CITE, VEHICLE_COST } from "../../data/vehicle";
 import type { BookPage } from "../../data/vehicle";
-import { perTonCost, priceOf, roundUpCents } from "../cost";
+import { ammoPriceOf, perTonCost, priceOf, roundUpCents } from "../cost";
 import type { Catalog } from "../catalog";
+import { ammoIdOf } from "../vehicle-shared";
 import { amplifierTons, engineRating, freeHeatSinks, isFusion, itemFacts, liftTons, motiveRowOf, rowOf, structureTons, controlTons, turretTons } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 import { own } from "../walk";
@@ -29,7 +35,10 @@ const money = (x: number): string => String(Math.round(x * 1000) / 1000).replace
 export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { omni?: boolean } = {}): VehicleCost {
   const lines: VehicleCostLine[] = [];
   const unpriced: VehicleCost["unpriced"] = [];
-  const cite = VEHICLE_COST.cite;
+  // Under an edition with its own cost tables the book's page is the cite, and the book's lists decide what is priced (all of it from p. 150, the equipment from p. 151).
+  const book = rulesetOf(record.editionId).rules;
+  const edition = book?.vehicle === undefined ? undefined : { book, rules: book.vehicle };
+  const cite: BookPage = edition ? { book: edition.book.book, page: edition.book.cost.tables.vehicle } : VEHICLE_COST.cite;
   const add = (label: string, cost: number, how: string, at: BookPage = cite) => lines.push({ label, cost, how, cite: at });
   const motive = motiveRowOf(record);
   const structure = structureTons(record);
@@ -43,7 +52,8 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
   }
   const rating = engineRating(record);
   const perRating = own(VEHICLE_COST.engine, record.engine.type) ? VEHICLE_COST.engine[record.engine.type] : undefined;
-  if (rating === null || perRating === undefined) unpriced.push({ name: "the engine", why: perRating === undefined ? "the cost table has no such engine" : "its rating is not known" });
+  if (edition && !edition.rules.engines.includes(record.engine.type)) unpriced.push({ name: "the engine", why: `${edition.book.book} does not list it` });
+  else if (rating === null || perRating === undefined) unpriced.push({ name: "the engine", why: perRating === undefined ? "the cost table has no such engine" : "its rating is not known" });
   else add("Engine", (perRating * rating * record.tons) / VEHICLE_COST.engineDivisor, `${money(perRating)} x ${String(rating)} x ${String(record.tons)} / ${String(VEHICLE_COST.engineDivisor)}`);
   // Heat sinks: a fusion engine's first ten are free; with any other engine every sink is paid for.
   const paid = Math.max(0, record.heatSinks.count - (isFusion(record.engine.type) ? freeHeatSinks(record) : 0));
@@ -51,7 +61,8 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
   // The advanced armor types are priced per ton as the 'Mech table prices them (TO:AUE p. 217, IO:AE p. 215).
   const armorEach = own(VEHICLE_COST.armorPerTon, record.armor.type) ? VEHICLE_COST.armorPerTon[record.armor.type] : own(ARMOR_COST.rows, record.armor.type)?.perTon;
   if (record.armor.tons > 0) {
-    if (armorEach === undefined) unpriced.push({ name: `${record.armor.type} armor`, why: "the cost table has no such armor" });
+    if (edition && !edition.rules.armor.includes(record.armor.type)) unpriced.push({ name: `${record.armor.type} armor`, why: `${edition.book.book} does not list it` });
+    else if (armorEach === undefined) unpriced.push({ name: `${record.armor.type} armor`, why: "the cost table has no such armor" });
     else add("Armor", armorEach * record.armor.tons, `${money(armorEach)} x ${String(record.armor.tons)} t`);
   }
   const turret = turretTons(record, catalog);
@@ -65,10 +76,32 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
       unpriced.push({ name: m.name || "an unnamed item", why: "not in our equipment table" });
       continue;
     }
-    const found = priceOf(row);
+    if (edition && row.kind === "ammunition") {
+      const ammo = ammoPriceOf(row, record.editionId);
+      const tons = itemFacts(m, record, catalog).tons ?? 0;
+      if (ammo === undefined) unpriced.push({ name: row.name, why: `${edition.book.book} prints no price for it` });
+      else if ("perTon" in ammo.price) add(row.name, ammo.price.perTon * tons, `${money(ammo.price.perTon)} x ${String(tons)} t`, ammo.cite);
+      else {
+        // "N x normal" (p. 151): N times the price a ton of the standard round of the weapon the munition is fired from, which is the one the unit carries (our reading: the one weapon of its families).
+        const standard = new Set<number>();
+        for (const w of record.mounts) {
+          const weapon = rowOf(w, record, catalog);
+          const family = weapon === undefined ? undefined : /^([a-z]+)-\d+/.exec(weapon.id)?.[1];
+          const bin = weapon === undefined || family === undefined || !(row.feeds as readonly string[] | undefined)?.includes(family) ? undefined : catalog.rowFor(ammoIdOf(weapon.id), record.editionId);
+          const price = bin === undefined ? undefined : ammoPriceOf(bin, record.editionId)?.price;
+          if (price !== undefined && "perTon" in price) standard.add(price.perTon);
+        }
+        const [only] = [...standard];
+        if (standard.size === 1 && only !== undefined) add(row.name, ammo.price.times * only * tons, `${String(ammo.price.times)} x ${money(only)} x ${String(tons)} t`, ammo.cite);
+        else unpriced.push({ name: row.name, why: `${standard.size === 0 ? "no weapon on the unit fires it" : "the weapons that could fire it have different ammunition prices"}, so the standard round it is a multiple of is not known` });
+      }
+      continue;
+    }
+    const found = priceOf(row, record.editionId);
     const facts = itemFacts(m, record, catalog);
     if (!found) {
-      unpriced.push({ name: row.name, why: "the cost tables print no price for it" });
+      // Under the edition: the book lists the row and prints no price (cargo space), or does not list it at all.
+      unpriced.push({ name: row.name, why: edition ? (rowOffered(row, record.editionId) ? `${edition.book.book} prints no price for it` : `${edition.book.book} does not list it`) : "the cost tables print no price for it" });
       continue;
     }
     const at = found.cite;
@@ -80,9 +113,10 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
     else if ("perAmount" in found.price) add(row.name, found.price.perAmount * (m.amount ?? row.amount?.min ?? 0), `${money(found.price.perAmount)} x ${String(m.amount ?? row.amount?.min ?? 0)}`, at);
     else unpriced.push({ name: row.name, why: "its price depends on the 'Mech's engine" });
   }
-  const omni = options.omni ?? record.omni !== undefined;
+  // p. 150 prints no OmniVehicle factor, so under the book a vehicle marked Omni costs as any other.
+  const omni = edition ? false : (options.omni ?? record.omni !== undefined);
   const multiplier = (omni ? VEHICLE_COST.omniFactor : 1) * (1 + record.tons / (motive?.costDivisor ?? 100));
   const total = roundUpCents(lines.reduce((sum, l) => sum + l.cost, 0) * multiplier);
-  lines.push({ label: "Final cost multiplier", cost: 0, how: `${omni ? "1.25 x " : ""}(1 + ${String(record.tons)} / ${String(motive?.costDivisor ?? 100)})`, cite: COST_FORMULA_CITE });
+  lines.push({ label: "Final cost multiplier", cost: 0, how: `${omni ? "1.25 x " : ""}(1 + ${String(record.tons)} / ${String(motive?.costDivisor ?? 100)})`, cite: edition ? cite : COST_FORMULA_CITE });
   return { total, lines, multiplier, unpriced };
 }
