@@ -41,13 +41,13 @@ describe("the weapon lines the edition prints", () => {
     for (const id of ["thumper-artillery-clan", "sniper-artillery-clan", "long-tom-artillery-clan", "arrow-iv-clan"]) expect(catalog.rowFor(id, EDITION)?.mapsheets, id).toBeGreaterThan(0);
     expect(line(record, "Long Tom Artillery")).toMatchObject({ heat: "20", damage: "20/10" });
   });
-  it("keep the figure on the row, so a row with none prints its bands and a current edition prints no mapsheets for the same rows", () => {
+  it("keep the figure on the row, so a row with none prints its bands, and a current edition prints the boards its own table gives (TO:AUE p. 216) for the same rows", () => {
     expect(catalog.rowFor("long-tom-artillery-is", EDITION)?.mapsheets).toBe(20);
-    expect(catalog.byId("thumper-artillery-is")?.mapsheets).toBeUndefined();
-    for (const id of ["thumper-artillery-is", "sniper-artillery-is", "arrow-iv-is"]) expect([id, catalog.rowFor(id, "total-warfare")?.mapsheets]).toEqual([id, undefined]);
+    // The edition keeps its own 14, 12 and 5 (pp. 122-123); the current books' table prints 21, 18 and 8 boards.
+    expect(catalog.rowFor("thumper-artillery-is", EDITION)?.mapsheets).toBe(14);
+    for (const [id, boards] of [["thumper-artillery-is", 21], ["sniper-artillery-is", 18], ["arrow-iv-is", 8]] as const) expect([id, catalog.rowFor(id, "total-warfare")?.mapsheets]).toEqual([id, boards]);
     const current = under("total-warfare", ["thumper-artillery-is"], { year: 3070 });
-    expect(line(current, "Thumper Artillery")).toMatchObject({ min: "—", short: "—", medium: "—", long: "—" });
-    expect(line(current, "Thumper Artillery")?.mapsheets).toBeUndefined();
+    expect(line(current, "Thumper Artillery")).toMatchObject({ min: "", short: "", medium: "", long: "", mapsheets: 21 });
     expect(line(under(EDITION, ["medium-laser-is"]), "Medium Laser")).toMatchObject({ min: "—", short: "3", medium: "6", long: "9" });
   });
 });

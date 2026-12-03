@@ -29,7 +29,8 @@ describe("the Long Tom artillery piece under the current editions (TO:AUE pp. 21
         const gun = row(`long-tom-artillery-${base}`, editionId);
         expect([gun.tons, gun.heat, gun.damage, gun.type, gun.rulesLevel, gun.availability, gun.onlyEditions, gun.splittable]).toEqual([30, 20, "25A", "AE, S, F", "advanced", [{ from: 1950 }], undefined, undefined]);
         expect([gun.cite, gun.playCite, gun.techBase]).toEqual([{ book: TO, page: 217 }, { book: TO, page: 216 }, base === "is" ? "inner-sphere" : "clan"]);
-        expect(gun.mapsheets).toBeUndefined();
+        // The longest range the combat data table prints for the piece, in boards (p. 216); the edition's own 20 is its overlay.
+        expect(gun.mapsheets).toBe(30);
         const ammo = row(`ammo-long-tom-artillery-${base}`, editionId);
         expect([ammo.shotsPerTon, ammo.tons, ammo.slots, ammo.rulesLevel, ammo.onlyEditions]).toEqual([5, 1, 1, "advanced", undefined]);
       }
@@ -63,6 +64,21 @@ describe("the Long Tom artillery piece under the current editions (TO:AUE pp. 21
   });
 });
 
+describe("the other artillery pieces' longest range in boards under the current editions (TO:AUE p. 216)", () => {
+  it("is the combat data table's: Arrow IV 8 (Inner Sphere) or 9 (Clan), Thumper 21, Sniper 18, Long Tom 30; the edition keeps its own 5, 6, 14, 12 and 20", () => {
+    const boards: [string, number, number][] = [["arrow-iv-is", 8, 5], ["arrow-iv-clan", 9, 6], ["thumper-artillery-is", 21, 14], ["thumper-artillery-clan", 21, 14], ["sniper-artillery-is", 18, 12], ["sniper-artillery-clan", 18, 12], ["long-tom-artillery-is", 30, 20], ["long-tom-artillery-clan", 30, 20]];
+    for (const [id, current, book] of boards) {
+      expect([id, ...CURRENT.map((e) => row(id, e).mapsheets), row(id, EDITION).mapsheets]).toEqual([id, current, current, book]);
+    }
+  });
+  it("prices the Long Tom's ton of ammunition from its own page, 217, and the Cluster and Copperhead rounds at 1.5 times it (15,000 a ton)", () => {
+    expect(MUNITION_PRICE.rowCites["ammo-long-tom-artillery"]).toEqual({ book: TO, page: 217 });
+    for (const stem of ["ammo-cluster-long-tom", "ammo-copperhead-long-tom"]) expect([stem, MUNITION_PRICE.rows[stem]]).toEqual([stem, { times: 1.5 }]);
+    // 10,000 x 1.5: the same product the multiplier rows give for the other pieces' rounds.
+    expect((MUNITION_PRICE.rows["ammo-long-tom-artillery"] as { perTon: number }).perTon * 1.5).toBe(15_000);
+  });
+});
+
 describe("the Long Tom artillery piece under Master Rules, Revised (printed pp. 122-123)", () => {
   it("keeps the book's own figures: damage 20 in the target hex and 10 beside it, 20 mapsheets, 30 slots", () => {
     for (const base of ["is", "clan"]) {
@@ -70,6 +86,14 @@ describe("the Long Tom artillery piece under Master Rules, Revised (printed pp. 
       expect([gun.damage, gun.mapsheets, gun.slots, gun.tons, gun.heat, gun.units]).toEqual(["20/10", 20, 30, 30, 20, ["vehicle"]]);
     }
     expect(row("long-tom-artillery-is", EDITION).by?.vehicle?.slots).toBe(1);
+  });
+  it("is offered to a vehicle and to no 'Mech under the edition, as under the current ones (the 'Mech's table prints no space for it)", () => {
+    for (const base of ["inner-sphere", "clan"] as const) {
+      const id = base === "clan" ? "long-tom-artillery-clan" : "long-tom-artillery-is";
+      expect(offeredTo(EDITION, base, "vehicle")).toContain(id);
+      expect(offeredTo(EDITION, base, "mech")).not.toContain(id);
+      expect(offeredTo(EDITION, base, "industrialmech")).not.toContain(id);
+    }
   });
 });
 
