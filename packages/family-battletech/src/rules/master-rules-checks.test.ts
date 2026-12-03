@@ -334,8 +334,13 @@ describe("the construction rules that differ", () => {
       expect(rated("one-per-unit", at(EDITION, [mount("a", "guardian-ecm-suite-is", "RT", null), mount("b", "tag-is", "LT", null)]))).toEqual([]);
       expect(rated("one-per-unit", at("total-warfare", two("guardian-ecm-suite-is")))).toEqual([]);
     });
-    it("does not count a Light TAG as a TAG", () => {
-      expect(rated("one-per-unit", at(EDITION, [mount("a", "tag-clan", "RT", null), mount("b", "light-tag-clan", "LT", null)], { techBase: "clan" }))).toEqual([]);
+    it("counts a Light TAG as a TAG under the edition (p. 147), and applies no cap under the current editions (TechManual p. 238)", () => {
+      const both = [mount("a", "tag-clan", "RT", null), mount("b", "light-tag-clan", "LT", null)];
+      expect(rated("one-per-unit", at(EDITION, both, { techBase: "clan" })).map((f) => [f.level, f.where, f.cite?.page])).toEqual([["error", { mountId: "b" }, 147]]);
+      for (const current of ["total-warfare", "bcr-tm"]) {
+        expect(rated("one-per-unit", at(current, both, { techBase: "clan" }))).toEqual([]);
+        expect(rated("one-per-unit", at(current, two("tag-is")))).toEqual([]);
+      }
     });
   });
 });

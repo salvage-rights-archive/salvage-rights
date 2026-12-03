@@ -145,8 +145,8 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
   bladePages: { hatchet: 138, sword: 147 },
   onePerUnit: [
     { what: "ECM suite", stems: ["guardian-ecm-suite", "ecm-suite"], page: 136 },
-    // The audit gives p. 147 one TAG a unit and says nothing of the Light TAG. Counting only the TAG is our reading of p. 147 (it reports fewer false errors), not the audit's.
-    { what: "TAG", stems: ["tag"], page: 147 },
+    // p. 147 prints one TAG system to a unit; the owner ruled (2026-12-03) that a Light TAG counts toward it. TechManual p. 238 and Total Warfare print no cap, so only this edition has one.
+    { what: "TAG", stems: ["tag", "light-tag"], page: 147 },
     { what: "targeting computer", stems: ["targeting-computer"], page: 148 },
   ],
   typePages: { mech: 115, omnimech: 129 },
