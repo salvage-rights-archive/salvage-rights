@@ -565,7 +565,7 @@ export const OTHER: EquipmentGroup[] = [
     defaults: { kind: "heat-sink", cite: { book: TO, page: 217 }, checked: "page", tons: 0 },
     items: [
       { id: "compact-heat-sink-is", editions: { "master-rules-revised": { tons: 1.5 } }, name: "Compact Heat Sink", aliases: ["Compact Heat Sinks", "2 Compact Heat Sinks"], techBase: "inner-sphere", slots: 1, availability: [{ from: 3079 }], prototypeYear: 3058, rulesLevel: "experimental" },
-      { id: "laser-heat-sink-clan", name: "Laser Heat Sink", aliases: ["Laser Heat Sinks"], techBase: "clan", slots: 2, availability: [{ from: 3051 }], prototypeYear: 3040, rulesLevel: "advanced" },
+      { id: "laser-heat-sink-clan", editions: { "master-rules-revised": { tons: 1 } }, name: "Laser Heat Sink", aliases: ["Laser Heat Sinks"], techBase: "clan", slots: 2, availability: [{ from: 3051 }], prototypeYear: 3040, rulesLevel: "advanced" },
     ],
   },
   // -------------------------------------------------------------------------------------------------------------
