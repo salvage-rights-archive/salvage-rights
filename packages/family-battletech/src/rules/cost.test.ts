@@ -105,6 +105,13 @@ describe("unitCost", () => {
     expect(line(withChassis({ heatSinks: { type: "double", count: 10 } }), "Heat sinks")).toBe(60_000);
   });
 
+  it("charges every compact sink, the engine's ten included, and none of ten single sinks (owner's ruling of 2026-12-03)", () => {
+    expect(line(withChassis({ heatSinks: { type: "compact", count: 10 } }), "Heat sinks")).toBe(30_000);
+    expect(line(withChassis({ heatSinks: { type: "compact", count: 12 } }), "Heat sinks")).toBe(36_000);
+    expect(line(withChassis({ heatSinks: { type: "single", count: 10 } }), "Heat sinks")).toBe(0);
+    expect(line(withChassis({ heatSinks: { type: "double", count: 12 } }), "Heat sinks")).toBe(72_000);
+  });
+
   it("squares the number of jump jets, for standard and for improved (TM p.278)", () => {
     const jets = (id: string, n: number) => mongoose({ mounts: Array.from({ length: n }, (_, i) => mount(`j${i}`, id, "CT", null)) });
     expect(line(jets("jump-jet-is", 4), "Jump jets")).toBe(200 * 16 * 25);

@@ -179,8 +179,10 @@ export const HEAT_SINK_COST: Sourced & { rows: Record<string, { each: number; fr
     single: { each: 2_000, free: 10 },
     double: { each: 6_000, free: 0 },
     "double-clan": { each: 6_000, free: 0, assumed: true },
-    // TO:AUE p.217: 3,000 each for compact sinks and 6,000 for laser sinks; the free sinks of the engine are priced as for singles
-    compact: { each: 3_000, free: 10 },
+    // TO:AUE p.219 (construction data table): 3,000 each for compact sinks and 6,000 for laser sinks. TM p.278 frees only the single sinks above
+    // the engine's ten (the Mongoose example, TM p.275, frees them because they are single), and prints no row for compact sinks, so the free ten
+    // are not extended to them: a 'Mech with compact sinks pays for every one, the engine's ten included (owner's ruling of 2026-12-03).
+    compact: { each: 3_000, free: 0 },
     laser: { each: 6_000, free: 0 },
   },
 };
