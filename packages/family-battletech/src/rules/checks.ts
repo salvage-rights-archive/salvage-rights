@@ -373,7 +373,7 @@ function heatSinkCheck({ record, catalog }: CheckInput): Finding[] {
   const rating = engineRatingOf(record);
   if (isPositive(rating)) {
     // An OmniMech's engine holds only the base's sinks critical-free: every sink a configuration adds takes slots (TechManual p.54).
-    const held = Math.min(record.omni ? record.omni.baseHeatSinks : count, count, Math.floor(rating / HEAT_SINK_RULES.ratingPerHeldSink));
+    const held = (own(HEAT_SINKS.types, type) ? HEAT_SINKS.types[type]?.notInEngine : undefined) ? 0 : Math.min(record.omni ? record.omni.baseHeatSinks : count, count, Math.floor(rating / HEAT_SINK_RULES.ratingPerHeldSink));
     const placed = sinks.reduce((n, m) => n + sinksOf(m), 0);
     if (placed + held !== count + extraCount) {
       const podSinks = record.omni ? sinks.filter((m) => m.pod).length : 0;
