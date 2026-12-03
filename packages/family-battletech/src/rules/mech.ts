@@ -309,6 +309,7 @@ export function structureSlotsOf(record: Pick<MechRecord, "tons" | "chassis">): 
 
 /** Heat sinks that cost no tonnage: ten with a fusion engine, and for an IndustrialMech what its engine type gives (TechManual p.71). */
 export function freeHeatSinks(record: Pick<MechRecord, "unitType" | "chassis">): number {
+  if (own(HEAT_SINKS.types, record.chassis.heatSinks.type)?.notInEngine) return 0; // a prototype double cannot sit in an engine (IO:AE p.65)
   const free = industrialRulesOf(record)?.freeHeatSinks;
   return free === undefined ? HEAT_SINK_RULES.freeWithEngine : (own(free, record.chassis.engine.type) ?? HEAT_SINK_RULES.freeWithEngine);
 }
