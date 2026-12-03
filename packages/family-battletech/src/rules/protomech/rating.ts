@@ -237,7 +237,7 @@ export function protoCost(record: ProtoRecord, catalog: Catalog): ProtoCost {
       equipment += price;
       add(name, price);
     }
-    // The book prices the weapon unloaded and the rounds by the ton, so a ProtoMech carrying ammunition buys it (p. 151; Maximum Tech, Revised prints costs that include it).
+    // The book prices the weapon unloaded and the rounds by the ton, so a ProtoMech carrying ammunition buys it (p. 151; Technical Readout: 3060 prints costs, p. 195, that include it).
     if (book !== undefined && ammoKg(mount, { editionId: record.editionId, catalog }) > 0) {
       const ammo = ammoPriceOfMount(mount, catalog, record);
       if (typeof ammo === "string") unpriced.push({ mountId: mount.id, name: `${name} ammunition`, why: ammo });
