@@ -14,3 +14,6 @@ export function importNotes(state: unknown): string[] {
 
 /** Whether the unit was opened by a copy, so the editor starts at its heading. */
 export const cameFromCopy = (state: unknown): boolean => (state as { copied?: unknown } | null)?.copied === true;
+
+/** What a page says when the copy to another edition cannot be made (the saved unit is as it was; a failed save is `STORAGE_WRITE_FAILED`). One sentence for every family. */
+export const COPY_FAILED = "We could not make that copy, so nothing was saved.";

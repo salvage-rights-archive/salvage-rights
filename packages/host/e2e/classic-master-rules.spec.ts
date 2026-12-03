@@ -40,7 +40,7 @@ test("pick Master Rules, Revised, see a form without a rules level, year or era,
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   await expect(page.getByText("Play and construction: BattleTech Master Rules, Revised Edition (FanPro), FanPro 35000, errata 1 October 2004.")).toBeVisible();
-  await expect(form.getByLabel("Type", { exact: true }).locator("option")).toHaveText(["BattleMech", "OmniMech", "Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)"]);
+  await expect(form.getByLabel("Type", { exact: true }).locator("option")).toHaveText(["BattleMech", "OmniMech", "Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)", "ProtoMech"]);
   await expect(form.getByLabel("Tech base").locator("option")).toHaveText(["Inner Sphere", "Clan"]);
   await expect(form.getByLabel("Tonnage").locator("option").first()).toHaveText("20 tons");
   await expect(form.getByLabel("Tonnage").locator("option").last()).toHaveText("100 tons");
@@ -367,4 +367,120 @@ test("the vehicle screens under the edition have no axe violations in either the
   await page.getByRole("button", { name: "Copy to another edition: Scan Tank" }).click();
   await expect(page.getByRole("dialog")).toBeVisible();
   await noSidewaysScroll(page, "the vehicle copy dialog at 320 px");
+});
+
+/** Picks the edition on the Classic home and starts a ProtoMech under it; returns the editor's path. */
+async function startProtoUnderTheEdition(page: Page, name: string, tons: string): Promise<string> {
+  await page.goto(HOME);
+  await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
+  const form = page.getByRole("form", { name: "Build a new one" });
+  await form.getByLabel("Name").fill(name);
+  await form.getByLabel("Type", { exact: true }).selectOption({ label: "ProtoMech" });
+  await form.getByLabel("Tonnage").selectOption(tons);
+  await form.getByRole("button", { name: "Start building" }).click();
+  await expect(page.getByRole("heading", { level: 1, name })).toBeVisible();
+  const url = new URL(page.url());
+  return `${url.pathname.replace(/^\/salvage-rights/, "")}${url.search}`;
+}
+
+test("pick the edition, build a ProtoMech with BV1, the book's pages and the ammunition bought, and open its sheet", async ({ page }) => {
+  test.setTimeout(150_000);
+  await page.goto(HOME);
+  await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
+  const form = page.getByRole("form", { name: "Build a new one" });
+  await form.getByLabel("Type", { exact: true }).selectOption({ label: "ProtoMech" });
+  await expect(form.getByLabel("Tonnage").locator("option")).toHaveText(["2 tons", "3 tons", "4 tons", "5 tons", "6 tons", "7 tons", "8 tons", "9 tons"]);
+  for (const label of ["Rules level", "Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
+
+  await startProtoUnderTheEdition(page, "Roc", "7");
+  await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
+  for (const label of ["Rules level", "Year", "Era", "Chassis", "Cockpit", "Armor type"]) await expect(page.getByLabel(label, { exact: true })).toHaveCount(0);
+  await expect(page.getByLabel("Myomer Booster")).toHaveCount(0);
+  await page.getByLabel("Main gun mount").check();
+  await page.getByLabel("Add to Main Gun", { exact: true }).selectOption({ label: "ER Medium Laser" });
+  await page.getByRole("button", { name: "Add to Main Gun", exact: true }).click();
+  await page.getByLabel("Heat sinks", { exact: true }).fill("5");
+  await page.getByLabel("Add to Torso", { exact: true }).selectOption({ label: "Machine Gun" });
+  await page.getByRole("button", { name: "Add to Torso", exact: true }).click();
+  await page.getByLabel("Shots of ammunition").fill("20");
+  await expect(page.getByText("100 kg.")).toBeVisible();
+  const figures = page.getByRole("region", { name: "Weight, BV1 (Battle Value 1) and cost" });
+  await expect(figures.getByTestId("pm-bv")).toHaveText(/^BV1 \d/);
+  await figures.getByText("How it adds up").click();
+  await expect(figures).toContainText("BattleTech Master Rules, Revised Edition (FanPro), pp. 154-156");
+  await expect(figures).toContainText("BattleTech Master Rules, Revised Edition (FanPro), p. 151");
+  await expect(page.getByRole("region", { name: "Rules check" })).toContainText("BattleTech Master Rules, Revised Edition, p. 116");
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  await page.getByRole("link", { name: "Record sheet" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("ProtoMech record sheet");
+  const sheet = page.getByRole("img", { name: /ProtoMech Point record sheet: Roc/ });
+  await expect(sheet.locator("text", { hasText: "Built and played under BattleTech Master Rules, Revised Edition (FanPro 35000)" })).toBeVisible();
+  await expect(sheet.locator("text", { hasText: /^BV1:/ })).toBeVisible();
+  await expect(page.getByText("The book prints a Battle Value for each ProtoMech and none for a Point")).toBeVisible();
+});
+
+test("copy a ProtoMech to Total Warfare and back, from the saved list and from the editor", async ({ page }) => {
+  test.setTimeout(150_000);
+  await startProtoUnderTheEdition(page, "Relay Proto", "5");
+  await page.goto(HOME);
+  const row = page.getByRole("listitem").filter({ hasText: "Relay Proto" });
+  await expect(row).toContainText("Built under Master Rules, Revised");
+  await row.getByRole("button", { name: "Copy to another edition: Relay Proto" }).click();
+  const dialog = page.getByRole("dialog", { name: /^Copy Relay Proto to another edition$/ });
+  await expect(dialog.getByLabel("Copy to")).toBeFocused();
+  await expect(dialog.getByLabel("Copy to").locator("option")).toHaveText(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual"]);
+  await dialog.getByLabel("Copy to").selectOption("total-warfare");
+  await expect(dialog.getByRole("list", { name: "What Total Warfare / TechManual does not have" })).toContainText("A year");
+  const results = await new AxeBuilder({ page }).analyze();
+  expect(results.violations, "the ProtoMech copy dialog").toEqual([]);
+  await dialog.getByRole("button", { name: "Make the copy" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Relay Proto (copy)");
+  await expect(page.getByLabel("Rules level")).toBeVisible();
+  await expect(page.getByLabel("Year", { exact: true })).toBeVisible();
+  await expect(page.getByText("Copy notes")).toBeVisible();
+
+  // And back, from the editor: the copy under Total Warfare is saved, so the button is enabled.
+  await page.getByRole("button", { name: "Copy to another edition" }).click();
+  const back = page.getByRole("dialog", { name: /^Copy Relay Proto \(copy\) to another edition$/ });
+  await back.getByLabel("Copy to").selectOption("master-rules-revised");
+  await back.getByRole("button", { name: "Make the copy" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Relay Proto (copy) (copy)");
+  await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
+  for (const label of ["Rules level", "Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
+});
+
+test("the ProtoMech screens under the edition have no axe violations in either theme and do not scroll sideways at 320 px", async ({ page }) => {
+  test.setTimeout(240_000);
+  const editor = await startProtoUnderTheEdition(page, "Scan Proto", "7");
+  await page.getByLabel("Main gun mount").check();
+  await page.getByLabel("Add to Main Gun", { exact: true }).selectOption({ label: "ER Medium Laser" });
+  await page.getByRole("button", { name: "Add to Main Gun", exact: true }).click();
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  const id = new URL(page.url()).searchParams.get("id") ?? "";
+  const sheet = `${CLASSIC}/protomech-sheet?id=${encodeURIComponent(id)}`;
+  const home = `${CLASSIC}/home`;
+  for (const theme of ["Light", "Dark"] as const) {
+    await chooseTheme(page, theme);
+    for (const path of [home, editor, sheet]) {
+      await page.goto(`${DEV}${path}`);
+      await scan(page, theme, path);
+    }
+    await page.goto(`${DEV}${editor}`);
+    await page.getByRole("button", { name: "Copy to another edition" }).click();
+    await expect(page.getByRole("dialog")).toBeVisible();
+    await scan(page, theme, "the ProtoMech copy dialog");
+    await page.keyboard.press("Escape");
+  }
+  await page.setViewportSize({ width: 320, height: 700 });
+  for (const path of [home, editor, sheet]) {
+    await page.goto(`${DEV}${path}`);
+    await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await noSidewaysScroll(page, path);
+  }
+  await page.goto(`${DEV}${home}`);
+  await page.getByRole("button", { name: "Copy to another edition: Scan Proto" }).click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await noSidewaysScroll(page, "the ProtoMech copy dialog at 320 px");
 });

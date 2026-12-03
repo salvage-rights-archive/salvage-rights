@@ -158,10 +158,11 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
             setProblem(made.message);
             return;
           }
-          const proto = made.record;
+          // Under an edition that dates nothing and marks no levels (Master Rules, Revised) the ProtoMech has no year, era or level, as a 'Mech imported there has none.
+          const proto = fitToEdition(made.record);
           const protoStorage = await openProtoStorage();
           if (!(await attempt(STORAGE_WRITE_FAILED, () => protoStorage.save(proto)))) return;
-          void navigate(editorHref(proto.id), { state: { notes: [...(place.note ? [place.note] : []), `Rules level set to ${levelRow(proto.rulesLevel ?? DEFAULT_LEVEL).label}, the lowest level that accepts everything this design uses.`, ...made.notes] } });
+          void navigate(editorHref(proto.id), { state: { notes: [...(place.note ? [place.note] : []), ...(asksLevels(rulesetOf(proto.editionId)) ? [`Rules level set to ${levelRow(proto.rulesLevel ?? DEFAULT_LEVEL).label}, the lowest level that accepts everything this design uses.`] : []), ...made.notes] } });
           return;
         }
         const facts = omniFacts(fetched.value);

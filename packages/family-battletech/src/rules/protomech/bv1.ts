@@ -46,9 +46,13 @@ export function protoBattleValue1(record: ProtoRecord, catalog: Catalog, pilot: 
       continue;
     }
     const stem = stemOf(row.id);
-    // CASE, MASC and triple-strength myomer have no BV of their own (note C, p. 158); a TAG has none unless Arrow IV homing missiles are in play (note A), which a ProtoMech cannot carry.
-    if (NO_BV_OF_THEIR_OWN.stems.includes(stem) || TAG_ARROW.tagIds.includes(row.id)) {
-      noBv.push(`${name} (no BV of its own: p. ${String(NO_BV_OF_THEIR_OWN.page)})`);
+    // CASE, MASC and triple-strength myomer have no BV of their own (note C); a TAG has none unless Arrow IV homing missiles are in play (note A), which a ProtoMech cannot carry.
+    if (NO_BV_OF_THEIR_OWN.stems.includes(stem)) {
+      noBv.push(`${name} (no BV of its own: it changes neither the damage dealt nor survival, p. ${String(NO_BV_OF_THEIR_OWN.page)})`);
+      continue;
+    }
+    if (TAG_ARROW.tagIds.includes(row.id)) {
+      noBv.push(`${name} (no BV of its own; it adds ${String(TAG_ARROW.points)} to the final BV only beside an Arrow IV with homing missiles, which a ProtoMech cannot carry, p. ${String(TAG_ARROW.page)})`);
       continue;
     }
     const entry = bv1Entry(row.id);

@@ -24,6 +24,9 @@ import ProtoDiagram from "./ProtoDiagram";
 import { locationDomId, mountDomId, mountFor, pickerLabel, setChassis } from "./edit";
 import type { ProtoOnEdit } from "./edit";
 import { bvLabel, bvSpelled } from "../../data/editions";
+import { asksLevels, rulesetOf } from "../../data/rulesets";
+import { figureNotes } from "../vehicle/book";
+import { pageOf, protoBookUi } from "./book";
 
 const num = (n: number): string => String(tidy(n));
 const money = (n: number): string => `${n.toLocaleString("en-US")} C-bills`;
@@ -53,15 +56,18 @@ function Readout({ lines }: { lines: (string | undefined)[] }) {
 
 export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog: Catalog }) {
   const lowest = protoLowestLevel(record, catalog);
+  const ruleset = rulesetOf(record.editionId);
+  // Under an edition with a ProtoMech book of its own the unit is Clan and nothing else, and the book marks no level (hide, do not mark).
+  const book = protoBookUi(record.editionId);
   return (
     <section className="bt-panel" aria-labelledby="pm-identity">
       <h2 id="pm-identity">Identity</h2>
       <div className="bt-grid">
         <TextField id="field-name" label="Name" value={record.name.chassis} onChange={(v) => { onEdit((d) => void (d.name.chassis = v), "name"); }} />
         <TextField id="field-name-model" label="Model" value={record.name.model} onChange={(v) => { onEdit((d) => void (d.name.model = v), "name-model"); }} />
-        <LevelSelect record={record} onChange={(level) => { onEdit((d) => void (d.rulesLevel = level)); }} />
+        <LevelSelect record={record} ruleset={ruleset} onChange={(level) => { onEdit((d) => void (d.rulesLevel = level)); }} />
         <YearEraFields record={record} onEdit={onEdit} hint="Needed above Introductory. The year decides which equipment exists." />
-        {record.cockpit !== "interface" && (levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, "advanced") || record.techBase === "mixed") ? (
+        {book === undefined && record.cockpit !== "interface" && (levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, "advanced") || record.techBase === "mixed") ? (
           <SelectField id="field-techBase" label="Tech base" value={record.techBase} options={[{ value: "clan", label: "Clan" }, { value: "mixed", label: "Mixed" }]} onChange={(v) => { onEdit((d) => { d.techBase = v; eraFollowsBase(d); }); }} hint="Clan, or Mixed Technology at Advanced rules (Tactical Operations: Advanced Units and Equipment, p. 189)." />
         ) : (
           <div className="bt-field">
@@ -74,7 +80,7 @@ export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog
             ) : (
               <>
                 <span id="field-techBase">Clan</span>
-                <span className="bt-hint">ProtoMechs are built with Clan technology (TechManual, p. 80); Mixed Technology comes with Advanced rules.</span>
+                <span className="bt-hint">{book === undefined ? "ProtoMechs are built with Clan technology (TechManual, p. 80); Mixed Technology comes with Advanced rules." : `ProtoMechs are built with Clan technology only (${pageOf(book, book.chassisPage)}).`}</span>
               </>
             )}
           </div>
@@ -91,7 +97,7 @@ export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog
           />
         )}
       </div>
-      <p className="bt-hint">{`The lowest rules level that fits everything on the unit: ${levelRow(lowest).label}.`}</p>
+      {asksLevels(ruleset) && <p className="bt-hint">{`The lowest rules level that fits everything on the unit: ${levelRow(lowest).label}.`}</p>}
     </section>
   );
 }
@@ -106,6 +112,7 @@ export function ChassisPanel({ record, onEdit }: PartProps) {
   const reach = jumpReach(record);
   const glider = isGlider(record);
   const labels = speedLabels(record);
+  const book = protoBookUi(record.editionId);
   return (
     <section className="bt-panel" aria-labelledby="pm-chassis">
       <h2 id="pm-chassis">Engine, movement and heat sinks</h2>
@@ -115,7 +122,7 @@ export function ChassisPanel({ record, onEdit }: PartProps) {
         {!glider && <NumberField id="field-jump" label={system?.unit ?? "Jumping MP"} value={record.jump} min={0} hint={`At most the ${system?.reach === "run" ? "Running MP" : "Walking MP"}, ${String(reach)}.`} onValid={(v) => { onEdit((d) => void (d.jump = v ?? 0), "jump"); }} />}
         {cockpits.length > 1 && <SelectField id="field-cockpit" label="Cockpit" value={record.cockpit ?? "standard"} options={cockpits.map((c) => ({ value: c.id, label: c.label }))} onChange={(v) => { onEdit((d) => { setOption(d, "cockpit", v); if (v === "interface") d.techBase = "mixed"; else if (record.cockpit === "interface") d.techBase = "clan"; }); }} />}
         <NumberField id="field-heatSinks" label="Heat sinks" value={record.heatSinks} min={0} hint="One for each point of energy weapon heat." onValid={(v) => { onEdit((d) => void (d.heatSinks = v ?? 0), "heatSinks"); }} />
-        {!glider && (
+        {!glider && book === undefined && (
           <div className="bt-field">
             <label className="pm-check">
               <input id="field-booster" type="checkbox" checked={record.booster} onChange={(e) => { onEdit((d) => void (d.booster = e.target.checked)); }} />
@@ -197,10 +204,12 @@ function limitsHint(record: ProtoRecord): string {
   const gun = limitOf(record, "mg");
   const items = (n: number) => `${String(n)} ${n === 1 ? "item" : "items"}`;
   const arms = locationsOf(record).includes("la") && arm ? `each arm ${items(arm.items)} of ${(arm.kg ?? 0).toLocaleString("en-US")} kg at most, ` : "";
-  return `The torso holds ${items(torso?.items ?? 0)} weighing ${(torso?.kg ?? 0).toLocaleString("en-US")} kg together (less one item for each of Electric Discharge armor and the partial wing), ${arms}the main gun ${items(gun?.items ?? 1)} of any weight. The head and legs hold none. Ammunition does not count against these limits.`;
+  const less = protoBookUi(record.editionId) === undefined ? " (less one item for each of Electric Discharge armor and the partial wing)" : "";
+  return `The torso holds ${items(torso?.items ?? 0)} weighing ${(torso?.kg ?? 0).toLocaleString("en-US")} kg together${less}, ${arms}the main gun ${items(gun?.items ?? 1)} of any weight. The head and legs hold none. Ammunition does not count against these limits.`;
 }
 
 export function WeaponsPanel({ record, catalog, onEdit }: PartProps & { catalog: Catalog }) {
+  const ammoCtx = { editionId: record.editionId, catalog };
   const offered = useMemo(() => offeredEquipment(record, catalog, false, record.mounts.map((m) => m.equipmentId ?? "")), [record, catalog]);
   const [pick, setPick] = useState<Record<string, string>>({});
   // The locations that may hold items, then any other place that holds one anyway (it stays visible, and the rules check reports it).
@@ -245,8 +254,8 @@ export function WeaponsPanel({ record, catalog, onEdit }: PartProps & { catalog:
                       {launch && (
                         <NumberField id={`${mountDomId(mount.id)}-tubes`} label="Tubes" value={tubesOf(mount)} min={1} hint={`1 to ${String(launch.launcher.maxTubes)}; ${String(launch.launcher.kgPerTube)} kg a tube.`} onValid={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) m.tubes = v ?? 1; }, `${mount.id}-tubes`); }} />
                       )}
-                      {usesAmmo(mount) && (
-                        <NumberField id={`${mountDomId(mount.id)}-shots`} label="Shots of ammunition" value={mount.shots ?? 0} min={0} hint={`${num(ammoKg(mount))} kg.`} onValid={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) m.shots = v ?? 0; }, `${mount.id}-shots`); }} />
+                      {usesAmmo(mount, ammoCtx) && (
+                        <NumberField id={`${mountDomId(mount.id)}-shots`} label="Shots of ammunition" value={mount.shots ?? 0} min={0} hint={`${num(ammoKg(mount, ammoCtx))} kg.`} onValid={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) m.shots = v ?? 0; }, `${mount.id}-shots`); }} />
                       )}
                       {PROTO_REAR_LOCATIONS.includes(code) && (
                         <div className="bt-field">
@@ -308,6 +317,8 @@ export function RatingPanel({ record, catalog }: { record: ProtoRecord; catalog:
   const bv = useMemo(() => protoBattleValueFor(record, catalog), [record, catalog]);
   const cost = useMemo(() => protoCost(record, catalog), [record, catalog]);
   const weight = useMemo(() => tally(record, catalog), [record, catalog]);
+  const book = protoBookUi(record.editionId);
+  const label = bvLabel(record.editionId, "protomech");
   return (
     <section className="bt-panel bt-calc" aria-labelledby="pm-rating">
       <h2 id="pm-rating">{`Weight, ${bvSpelled(record.editionId, "protomech")} and cost`}</h2>
@@ -330,15 +341,16 @@ export function RatingPanel({ record, catalog }: { record: ProtoRecord; catalog:
             <p className="bt-hint">{`Offensive: weapons and ammunition ${num(bv.offensive.weapons)}, times the Speed Factor ${num(bv.offensive.speedFactor)} (speed ${String(bv.offensive.speed)}) = ${num(bv.offensive.rating)}.`}</p>
           </>
         )}
-        <p className="bt-hint">{`Cost: ${money(cost.structural)} structure and ${money(cost.equipment)} equipment, times ${num(cost.multiplier)}. Ammunition is not priced, as in the book's worked example.`}</p>
+        {book !== undefined && <p className="bt-hint">{`${label} follows ${book.name}, ${book.bvPages}: a ProtoMech is worked as a conventional vehicle, with the changes the book gives it.`}</p>}
+        <p className="bt-hint">{book === undefined ? `Cost: ${money(cost.structural)} structure and ${money(cost.equipment)} equipment, times ${num(cost.multiplier)}. Ammunition is not priced, as in the book's worked example.` : `Cost: ${money(cost.structural)} structure and ${money(cost.equipment)} equipment, including the ammunition carried, which the price list sells by the ton (${pageOf(book, book.pricePage)}), times ${num(cost.multiplier)} (the ProtoMech Cost Table, ${pageOf(book, book.costPage)}).`}</p>
         <ul className="bt-list">
           {weight.lines.map((line) => (
             <li key={line.label} className="bt-hint">{`${line.label}: ${num(line.kg)} kg`}</li>
           ))}
         </ul>
       </details>
-      {[...bv.unvalued.map((u) => `${u.name}: ${u.why} (no ${bvLabel(record.editionId, "protomech")})`), ...cost.unpriced.map((u) => `${u.name}: ${u.why} (no price)`)].map((line) => (
-        <p key={line} className="bt-hint">{line}</p>
+      {(book === undefined ? [...bv.unvalued.map((u) => `${u.name}: ${u.why} (no ${label})`), ...cost.unpriced.map((u) => `${u.name}: ${u.why} (no price)`)] : figureNotes({ unvalued: bv.unvalued.map((u) => `${u.name} (${u.why})`), noBv: bv.noBv }, cost, label, true)).map((note) => (
+        <p key={note} className="bt-hint">{note}</p>
       ))}
     </section>
   );

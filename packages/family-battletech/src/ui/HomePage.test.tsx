@@ -474,12 +474,12 @@ describe("Classic BattleTech home under Master Rules, Revised", () => {
   };
   const optionTexts = (select: HTMLElement) => [...(select as HTMLSelectElement).options].map((o) => o.text);
 
-  it("offers only the BattleMech, the OmniMech and the seven vehicle types, Inner Sphere and Clan, weights 20 to 100, and no rules level, year or era", async () => {
+  it("offers only the BattleMech, the OmniMech, the seven vehicle types and the ProtoMech, Inner Sphere and Clan, weights 20 to 100, and no rules level, year or era", async () => {
     const user = userEvent.setup();
     const form = await pickEdition(user);
     const type = within(form).getByLabelText<HTMLSelectElement>("Type");
-    expect(optionTexts(type)).toEqual(["BattleMech", "OmniMech", "Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)"]);
-    expect(type.querySelectorAll("optgroup")).toHaveLength(1); // the vehicles, in a group of their own
+    expect(optionTexts(type)).toEqual(["BattleMech", "OmniMech", "Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)", "ProtoMech"]);
+    expect(type.querySelectorAll("optgroup")).toHaveLength(2); // the vehicles and the ProtoMech, each in a group of its own
     expect(optionTexts(within(form).getByLabelText("Tech base"))).toEqual(["Inner Sphere", "Clan"]);
     const tons = optionTexts(within(form).getByLabelText("Tonnage"));
     expect([tons[0], tons.at(-1), tons.length]).toEqual(["20 tons", "100 tons", 17]);
