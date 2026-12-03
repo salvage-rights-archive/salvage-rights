@@ -273,7 +273,7 @@ export function turretLoad(record: VehicleRecord, catalog: Catalog): { tons: num
 }
 
 /** The pod space of a base record: the tons its fixed parts leave, the item slots left, and how much of the tons the turret may take. */
-function spaceOfBase(base: VehicleRecord, catalog: Catalog): { tons: number; items: number; turretTons: number } {
+export function spaceOfBase(base: VehicleRecord, catalog: Catalog): { tons: number; items: number; turretTons: number } {
   const tons = tidy(base.tons - vehicleTally(base, catalog).total);
   const slots = slotTally(base, catalog);
   const load = turretLoad(base, catalog);

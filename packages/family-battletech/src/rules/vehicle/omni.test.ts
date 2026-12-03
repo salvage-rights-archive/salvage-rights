@@ -79,6 +79,9 @@ describe("the book's Hephaestus as an OmniVehicle (TechManual pp. 99-108, 285)",
     expect(found.find((f) => f.check === "omni-pod-space")).toMatchObject({ level: "note", cite: { book: "TechManual", page: 108 } });
     expect(found.find((f) => f.check === "omni-pod-space")?.message).toBe("Pod space: 6 tons, 8 item slots, with up to 5 tons of it in the turret.");
   });
+  it("an empty turret of a fixed weight is not remarked on", () => {
+    expect(said(vehicleOmni.resolve(hephaestus(), BASE)!, "turret")).toEqual([]);
+  });
   it("a configuration over the pod space says so in pod tons", () => {
     const heavy = primeOf(withPods(hephaestus(), [mount("x", "medium-pulse-laser-clan", "f")]));
     expect(said(heavy, "weight").find((f) => f.level === "error")?.message).toBe("The pods weigh 8 tons, which is 2 tons over the pod space of 6 tons.");
