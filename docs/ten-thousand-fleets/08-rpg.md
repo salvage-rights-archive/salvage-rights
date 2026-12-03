@@ -126,7 +126,7 @@ with the year-end requirement being five. The slope between the three canon figu
 **A worked sheet.** Ch. 45 prints Arc's assessment: age 18, Cadet 4th Class, Cardiac Health 51st percentile, Cognitive
 Processing Speed **99.9th** (asterisked in the display, unexplained), Hand Eye Coordination 66th, Reflexes 50th, Spatial
 Intelligence 92nd, Strength 48th, G-Force Tolerance 4.9, genetic modifications none, qualification T-3 Tyro. It is a good
-check on the model: the cadet who wins a strategy tournament and cannot yet take five g.
+check on the model: the cadet who wins a strategy tournament and cannot yet take five g. **Ch. 81 reprints the same sheet six months on, on Seung's tablet, and it has moved:** Strength **49th** and **G-Force Tolerance 5.1**, the gain she attributes to the **centrifuge training**, which is now over the **five-g** threshold she set for the duel; cognitive processing is "still ticking up, more than six months after the neural lace was installed", where she expected the number to have stabilised. So canon gives a cadet sheet twice, and the second one is the progression the model's slope is trying to describe.
 | Ensign     | 20         | A first billet, a lance that is not a simulator    |
 | Lieutenant | 50         | A lance of your own, and the names that go with it |
 | Captain    | 100        | A ship, a crew, and a captain's responsibility     |
