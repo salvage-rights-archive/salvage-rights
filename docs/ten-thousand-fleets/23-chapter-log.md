@@ -3282,60 +3282,18 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 
 ## Chapter 74 — Command
 
-**Stated.** 12 February 2848, Academy Hill, Vidako, from the walk to the commandant's office to the end of the
-interview there. Arc's POV. The day after ch. 73's 11 February, with the Sakers and the march home behind him.
+**Stated.** 12 February 2848, Academy Hill, Vidako, from the walk to the commandant's office to the end of the interview there. Arc's POV. The day after ch. 73's 11 February, with the Sakers and the march home behind him.
 
-**The walk.** Two military police escort Arc across campus in full view of the cadets: fleet **blue** under a black
-armoured tactical vest lettered MILITARY POLICE front and back, sidearm holstered, one on each shoulder. He knows the
-faces — **Kievit Red Crest**, head turning "owl-like as if on a swivel" beneath a black-leaved live oak; **Jimmy
-Tierny**, his old infirmary roommate, gaping; **Professor DeVault** caught between lectures by history students, meeting
-his eyes and frowning, which is where Arc works out that a **transfer to the naval academy at Luna** would have kept him
-out of all of it and away from Cassie both. His friends are waiting at the foot of the **Montalban Hall** steps: Rain,
-C'rise and Vee with Cassie, Jessica deliberately half-hidden behind her, Vijay Ayer, Abioye Taiwo, and Cal Madine
-looking "disapproving, with a severe frown and furrowed brow, but he was there" — with John Rixey and Sloane
-Emonstone-Granville, who Arc suspects came for Cal. Cassie gets one line through the doors before they shut: his messages
-are blocked, **Pika is stable**, and he "probably saved his life".
+**The walk.** Two military police escort Arc across campus in full view of the cadets: fleet **blue** under a black armoured tactical vest lettered MILITARY POLICE front and back, sidearm holstered, one on each shoulder. He knows the faces — **Kievit Red Crest**, head turning "owl-like as if on a swivel" beneath a black-leaved live oak; **Jimmy Tierny**, his old infirmary roommate, gaping; **Professor DeVault** caught between lectures by history students, meeting his eyes and frowning, which is where Arc works out that a **transfer to the naval academy at Luna** would have kept him out of all of it and away from Cassie both. His friends are waiting at the foot of the **Montalban Hall** steps: Rain, C'rise and Vee with Cassie, Jessica deliberately half-hidden behind her, Vijay Ayer, Abioye Taiwo, and Cal Madine looking "disapproving, with a severe frown and furrowed brow, but he was there" — with John Rixey and Sloane Emonstone-Granville, who Arc suspects came for Cal. Cassie gets one line through the doors before they shut: his messages are blocked, **Pika is stable**, and he "probably saved his life".
 
-**C'rise, through the block.** In the waiting room the words arrive "faintly, as if from a great distance, echoing
-like voices bouncing in a cavern", some of the echoes in a language Arc does not know, and it "almost hurt" to focus.
-The school network has been cut off from his AI, so this is the only channel left, and her instruction is to stop fighting
-it. The news is medical: the eggs were **two**, both **already dead**, and the medics credit "the toxin in the leaves" —
-"Just like what Doctor Vogel said about the indigenous tree-cats." **Pika weighs a hundred and thirty-six kilograms**,
-C'rise read it off his records in the room, and he is **Alu'kan**: "It takes a lot of anything to knock him out,
-never mind kill him." She warns him there will be someone in the meeting he has to trust, and is cut off before she
-can say who.
+**C'rise, through the block.** In the waiting room the words arrive "faintly, as if from a great distance, echoing like voices bouncing in a cavern", some of the echoes in a language Arc does not know, and it "almost hurt" to focus. The school network has been cut off from his AI, so this is the only channel left, and her instruction is to stop fighting it. The news is medical: the eggs were **two**, both **already dead**, and the medics credit "the toxin in the leaves" — "Just like what Doctor Vogel said about the indigenous tree-cats." **Pika weighs a hundred and thirty-six kilograms**, C'rise read it off his records in the room, and he is **Alu'kan**: "It takes a lot of anything to knock him out, never mind kill him." She warns him there will be someone in the meeting he has to trust, and is cut off before she can say who.
 
-**The notice.** Marlowe reads **formal notice of the allegations**: absence without leave; leaving his post **as sentinel**
-before being relieved; wrongful use and possession of a controlled substance, **deathroot flower**; and the standing rule
-that **any time a subordinate relieves a superior of duty, for any cause, a hearing shall be convened**. Any one of the
-three would be enough for a court martial, and a sentinel leaving his post **could be executed in wartime** — the Imperium
-is at war with the **Na'xir swarm**. The right to counsel is read, with an academy **judge-advocate** to serve; the
-course is an **initial inquiry** at which a judge-advocate presents evidence **to the commandant**, whose recommendation
-goes to the **superintendent, Rear Admiral Townshend** — court martial, academy disciplinary hearing, or dismissal of some
-or all of it, and "several weeks" to assemble. No violent crime is alleged, so the judgement is that he is neither a
-danger nor a security risk: **not detained**, classes as normal, **barred from patrols**, **no weekend pass**. Arc asks for
+**The notice.** Marlowe reads **formal notice of the allegations**: absence without leave; leaving his post **as sentinel** before being relieved; wrongful use and possession of a controlled substance, **deathroot flower**; and the standing rule that **any time a subordinate relieves a superior of duty, for any cause, a hearing shall be convened**. Any one of the three would be enough for a court martial, and a sentinel leaving his post **could be executed in wartime** — the Imperium is at war with the **Na'xir swarm**. The right to counsel is read, with an academy **judge-advocate** to serve; the course is an **initial inquiry** at which a judge-advocate presents evidence **to the commandant**, whose recommendation goes to the **superintendent, Rear Admiral Townshend** — court martial, academy disciplinary hearing, or dismissal of some or all of it, and "several weeks" to assemble. No violent crime is alleged, so the judgement is that he is neither a danger nor a security risk: **not detained**, classes as normal, **barred from patrols**, **no weekend pass**. Arc asks for
 **Judge-Advocate Courtenay**, whom he met testifying at Khan's court martial, and is told "You may. I'll see to it."
 
-**Yarborough.** Marlowe is dismissed from her own office, jaw clenched, and the stranger introduces herself: **Monica
-Yarborough**, senior analyst for **Imperial Intelligence**, working "beneath Director Void Skimmer", on Vidako two days
-and kept waiting in the city while Arc was on patrol — which is why she heard of the evacuation almost as he called it in.
-She sets a pocket device on the desk: **white noise** against recording, **jammers** against transmission, and a **charged
-crystal** "courtesy of our new LeShaii citizens, to force away any telepathic observers". C'rise feels it at a distance
-as a spike of pain and a withdrawal. A **classified acknowledgement form** goes to Iceni to sign, with the warning that
-sharing any of it is a crime, that Cassie and her parents are already read in, and that Jessica should be used to secure
-the room. The subject is the duel: **Senator Tarquin Radecki** is using it "to apply pressure to the imperial family in
-an attempt to position his own political ally on a powerful senate committee", which she calls corruption "by definition".
-Arc is to hear the final offer out, **record it with Iceni**, refuse it, and hand over every piece of evidence. The charges
-are not part of the deal — "I'm not going to sweep whatever happened in the jungle under the rug" — but she has told
-Marlowe, and will tell Townshend, that **the emperor requires the duel to proceed**: they may punish him however they
-like so long as he is on **Chel** at the appointed time. Then the order itself, in the emperor's name: win, decisively,
-so that no excuse is left to the Radeckis — and **Fletcher Radecki stays alive**.
+**Yarborough.** Marlowe is dismissed from her own office, jaw clenched, and the stranger introduces herself: **Monica Yarborough**, senior analyst for **Imperial Intelligence**, working "beneath Director Void Skimmer", on Vidako two days and kept waiting in the city while Arc was on patrol — which is why she heard of the evacuation almost as he called it in. She sets a pocket device on the desk: **white noise** against recording, **jammers** against transmission, and a **charged crystal** "courtesy of our new LeShaii citizens, to force away any telepathic observers". C'rise feels it at a distance as a spike of pain and a withdrawal. A **classified acknowledgement form** goes to Iceni to sign, with the warning that sharing any of it is a crime, that Cassie and her parents are already read in, and that Jessica should be used to secure the room. The subject is the duel: **Senator Tarquin Radecki** is using it "to apply pressure to the imperial family in an attempt to position his own political ally on a powerful senate committee", which she calls corruption "by definition". Arc is to hear the final offer out, **record it with Iceni**, refuse it, and hand over every piece of evidence. The charges are not part of the deal — "I'm not going to sweep whatever happened in the jungle under the rug" — but she has told Marlowe, and will tell Townshend, that **the emperor requires the duel to proceed**: they may punish him however they like so long as he is on **Chel** at the appointed time. Then the order itself, in the emperor's name: win, decisively, so that no excuse is left to the Radeckis — and **Fletcher Radecki stays alive**.
 
-**Matched already.** The courts-martial procedure and the panel (`12-` §6, chs 63, 67, 72); the inquiry's existence and
-Libby's promise to request Courtenay (`12-`, ch. 72); military police holding Arc (`12-`, ch. 72); the AI backdoor that
-blinds an AI to classified material (`19-` §5, chs 69, 74); Chel as the duel's ground (`11-`, chs 64, 135); Radecki's
-father and the committee seat (`11-`, `22-cast.md`, chs 38, 69); crystals as LeShaii technology and jamming
-(`species/leshii.md`); the egg and the death root (`13-`, chs 70–71); Doctor Vogel (`22-cast.md`, ch. 74 already listed).
+**Matched already.** The courts-martial procedure and the panel (`12-` §6, chs 63, 67, 72); the inquiry's existence and Libby's promise to request Courtenay (`12-`, ch. 72); military police holding Arc (`12-`, ch. 72); the AI backdoor that blinds an AI to classified material (`19-` §5, chs 69, 74); Chel as the duel's ground (`11-`, chs 64, 135); Radecki's father and the committee seat (`11-`, `22-cast.md`, chs 38, 69); crystals as LeShaii technology and jamming (`species/leshii.md`); the egg and the death root (`13-`, chs 70–71); Doctor Vogel (`22-cast.md`, ch. 74 already listed).
 
 **Missing, now added.**
 
@@ -3352,13 +3310,40 @@ father and the committee seat (`11-`, `22-cast.md`, chs 38, 69); crystals as LeS
 | **Director Void Skimmer** | Named as Yarborough's director, against ch. 138's Rear Admiral | `22-cast.md` |
 | **The cast at the steps** | Tierny/Tierney, Madine, Rixey, Sloane, DeVault, Kievit, and Pika's weight | `22-cast.md` |
 
-**Open.** What the initial inquiry finds, and which route Marlowe recommends. Whether Courtenay can act for Arc after
-briefing the prosecution at ch. 67, which nobody in the chapter raises. Whether the two eggs are a correction of ch. 70's
-one or a difference in telling. Whether the academy's discipline is genuinely independent of Yarborough's
-instruction, or only formally so. Whether a hundred and thirty-six kilograms is ordinary for an Alu'kan.
+**Open.** What the initial inquiry finds, and which route Marlowe recommends. Whether Courtenay can act for Arc after briefing the prosecution at ch. 67, which nobody in the chapter raises. Whether the two eggs are a correction of ch. 70's one or a difference in telling. Whether the academy's discipline is genuinely independent of Yarborough's instruction, or only formally so. Whether a hundred and thirty-six kilograms is ordinary for an Alu'kan.
 
-**Not added.** The author's note (a Patreon chapter count, the mech-art link, the Mango Tuesday), the Patreon and
-Discord blocks, the featured-fiction advertisement, and the content warning are apparatus and commentary. The cast
-list's own jokes — "Actually lost this sim fight!" against Cassie, "Kicked out of her own office. Ouch." against
-Marlowe, "This was supposed to be a simple assignment!" against Yarborough — are authorial annotation, not narration, and
-stay out of the docs.
+**Not added.** The author's note (a Patreon chapter count, the mech-art link, the Mango Tuesday), the Patreon and Discord blocks, the featured-fiction advertisement, and the content warning are apparatus and commentary. The cast list's own jokes — "Actually lost this sim fight!" against Cassie, "Kicked out of her own office. Ouch." against Marlowe, "This was supposed to be a simple assignment!" against Yarborough — are authorial annotation, not narration, and stay out of the docs.
+
+## Chapter 75 — Choosing the Battleground
+
+**Stated.** 12 February 2848, from the corridor outside the commandant's office to the roof of Tycho Hall after dark. Arc's POV, the same day as ch. 74 and the same evening ch. 73 spends on the catwalk.
+
+**C'rise pays for the jammer.** She comes out of the women's bathroom with a paper towel held to her nose — a nosebleed and a headache — and says the thing that matters: "I didn't think anyone here would have the right technology to be able to do that." Arc works out from Iceni that she has come from the right direction to have been under Marlowe's office, and she asks for "a very dark, very quiet room."
+
+**The steps of Montalban Hall.** Cassie reaches him first and kisses him as if proving he is alive; Iceni relays Lyra's message that Cassie wants him not to speak of "the person that I cannot remember" until they are somewhere that cannot be recorded. **Cal Madine** gives the hard reading of the trouble Arc is in: relieving a commander at gunpoint is for one who is "dead, or unconscious, or having some sort of psychotic break", and "there's always—always—a hearing afterward." **Abioye Taiwo** supplies the practical one: the academy "hardly ever" confines anyone, because it is "a school, not a military detention facility"; being allowed the simulators and classes "is a good sign"; cadets get in trouble for fighting, cheating and drunken weekend trouble often enough that the procedures exist; listen to the judge-advocate and get back to work. **Rixey** jokes about the firing squad and takes the others back to Tycho Hall, **Sloane** walks C'rise home, and Abioye tells Arc to be in a simulator pod the next evening.
+
+**The infirmary.** Two visitors at a time, so Cassie and Vee wait in the lobby. Pika is alone in a room with the curtain pulled back, an IV in his arm and a fresh bandage where the fly went in, and in a temper — **withdrawal from the deathroot**, on **Doctor Seung**'s diagnosis: he holds out a trembling hand, and Rain lists the rest — irritability, diarrhoea, nausea, difficulty sleeping — and "an imperial standard week" for it to run its course. The eggs are on the tray in a stoppered test tube, "two pale, shrunken grape-like eggs", kept because they prove the point: "The flowers killed the eggs." **Semirye** came that morning, "upset. Worried that the academy will release her for medical disability", and Pika thinks she has had more concussions than she admits. Then the real errand: Pika has been waiting to ask **where Arc wants to fight**, so that he can send it to Radecki's second and to the commandant.
+
+**The Deeps.** Arc picks them and explains why: the Great Polar Fault "still lets him fly above and take pot-shots down at me"; the Astra mines are "mapped—he could study the layout"; in the Deeps Radecki is "forced to get in close, and he can't plan ahead." Pika's objection is the plain one — it is "the most dangerous option", nobody knows "just how far down those fissures go", and "you could both be trapped, and never come out". Arc answers "Yeah. Tell them." On the way out he remembers that Yarborough's command is not why he is doing this: "whether it was for Cassie, for her father, or for himself, Arc was determined to win."
+
+**The roof.** Rain's standing access is **Karisa**'s arrangement, remembered by Cassie; Jessica opens the roof door without being asked how, sweeps it — "No bugs, jammers up, and I've got a drone in the air to keep an eye out for snipers" — and disappears into the machinery. Yarborough briefed Cassie the same way while Arc was on patrol: win, do not kill him, tell no one but each other, and record any offer. Cassie's verdict on Radecki is that he would not be "as merciful as my father wants you to be." Her own news is that the meeting with Marlowe and Libby went her way: "I've got a qualification test on Saturday." They stay until the binary suns set and the drizzle drives them in.
+
+**Matched already.** The roof and Rain's access to it (`12-` §6); the three Chel duel sites with their rules (`04-` §2, `11-`, ch. 68); relief of command and the hearing that follows (`12-` §6, chs 72, 74); the egg and the death root (`13-`, chs 70–74); Semirye's concussion and what a medical board costs (`12-` §6, `22-cast.md`, ch. 71); Arc's restrictions (`12-` §6, ch. 74); Yarborough and the recorded offer (`22-cast.md`, chs 69, 74); Jessica's sweeps (`22-cast.md`, chs 44, 66).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The ground chosen** | The Deeps, sent through Pika to Radecki's second and the commandant, with Arc's reasons and Pika's warning | `04-` §2, `11-` |
+| **Deathroot withdrawal** | Tremors, irritability, diarrhoea, nausea, insomnia; an imperial standard week | `07-` §5 |
+| **The infirmary** | Two-bed wards with a curtain, an IV, two visitors at a time | `12-` §6 |
+| **Academy confinement practice** | It is a school, not a detention facility; sims and classes are a good sign; listen to the judge-advocate | `12-` §6 |
+| **Cal's rule for relief** | Dead, unconscious or a psychotic break, and always a hearing afterward | `12-` §6 |
+| **Semirye's fear** | Released for medical disability; more concussions than admitted | `12-` §6, `22-cast.md` |
+| **The eggs kept** | Two shrunken eggs in a stoppered test tube, as proof the flowers worked | `13-` |
+| **The cost to C'rise** | Nosebleed and headache after the crystal; the right technology for it is not supposed to be here | `05-` §3, `22-cast.md` |
+| **The cast** | Taiwo's years, Karisa's access, Cassie's test, Jessica's drone, Pika and Rain | `22-cast.md` |
+
+**Open.** Whether the commandant can refuse the Deeps as she refused to licence the mines' weapons, and what a duel in unmapped fissures does to the law that the ground must be reasonable. Whether Abioye Taiwo is a fourth-year or a second-class cadet speaking loosely. Whether Semirye is released for medical disability. Whether a week's withdrawal is a general rule or Pika's particular dose. And whether Rain's attention to Pika means what Arc thinks it means.
+
+**Not added.** The author's note (Patreon chapter 95, the mech-art link, a Cassie chapter promised next), the Patreon and Discord blocks, the featured-fiction advertisement and the content warning. The dramatis personae is **identical to ch. 74's**, down to the same four entries and the same two-chapter-stale jokes about Cassie losing the sim and Marlowe being kicked out of her office — an authorial paste, recorded here and not read as a canon signal.

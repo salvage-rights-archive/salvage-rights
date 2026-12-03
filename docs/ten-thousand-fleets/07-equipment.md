@@ -171,7 +171,7 @@ Navigator is the documented exception: a bridge officer, not a mech pilot. See
 | Item | What the story says | Status | Chapter |
 | --- | --- | --- | --- |
 | Spike | A recreational narcotic, snorted, and cooked from **death root flowers** in jungle labs — ch. 39's camp has the machinery, the tents and the white lab-suits to do it. The empress lists it with the things a wild princess might come home having done | statted as intoxicant `spike` Ch. 71 has Arc go into the jungle at night for the **unprocessed flowers** rather than the drug, because a tree cat eats them after a sting and the flowers kill the eggs in the bloodstream. It is still spike's base: he does not know whether Pika can stop taking it once started, only that it should be weaker than the Pylons' version. The leftovers cannot come back to the academy, and Arc washes his hands clean of the sap before he wakes anyone | 26, 31, 39, 136 |
-| Unprocessed flowers | A mild leaf narcotic, weaker than the street version; withdrawal is real | statted as intoxicant `unprocessed-flowers` | 72, 79 |
+| Unprocessed flowers | A mild leaf narcotic, weaker than the street version; withdrawal is real | statted as intoxicant `unprocessed-flowers` Ch. 75 is what the withdrawal is, in Rain's list and Pika's body: irritability that comes "so quickly" he frightens himself, **tremors** he holds his hand out to show, diarrhoea, nausea and difficulty sleeping, and **an imperial standard week** in the infirmary for it to "run its course" — **Doctor Seung**'s diagnosis, and the reason a cadet on the flowers is "a big, cranky baby" for seven days | 72, 79, 75 |
 | Tuk'veer | Torean fruit spirit, drunk like a red wine; not a drug, but the setting's other intoxicant | statted as intoxicant `tuk-veer` | 86 |
 | Alcohol | Humans and Toreans drink; LeShaii have no tolerance for it and drink water | folded into traits | 138 |
 | Battle stimulants | Not named in the chapters read, so there is nothing canon to include — the opposite case from the entries above | — | — |
@@ -324,7 +324,7 @@ at zero is spent. The separate low-gravity wall mines in chapter 84 are a story 
 3. Spike now has a provisional effect line. What should it actually do, and is it legal anywhere?
 4. Do the Singularity's security divisions fight as infantry, or only as remote-mech control teams?
 5. Do **mortars** exist in the setting at all? Artillery does (chs 37, 135), and no mortar is named anywhere in the capture.
-6. **Is a dose of raw deathroot flower an intoxicant in the same sense as spike** (ch. 71), and what does stopping look like? Pika asks and Arc cannot answer.
+6. **Is a dose of raw deathroot flower an intoxicant in the same sense as spike** (ch. 71), and what does stopping look like? Pika asks and Arc cannot answer. **Partly answered** by ch. 75: stopping has a named course — irritability, tremors, diarrhoea, nausea, difficulty sleeping, and **an imperial standard week** in the infirmary on Doctor Seung's diagnosis — so the withdrawal is canon. Whether the flowers count as an intoxicant in spike's sense, and what the game should do with a week of it, is still David's.
 7. **Which doctor does Libby mean** when he says he knows "one doctor who needs to keep her trap shut about those flowers next year" (ch. 72)?
 8. **Does the 30mm rotary rifle replace the statted 3 km range** with the four kilometres ch. 73 gives it, or are they different models?
 
