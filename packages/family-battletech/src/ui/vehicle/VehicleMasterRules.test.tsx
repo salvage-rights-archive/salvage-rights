@@ -179,6 +179,36 @@ describe("the vehicle editor under the edition", () => {
     expect(figures.textContent).not.toContain("no printed Battle Value");
   });
 
+  it("sets cargo space in tenths under the edition and in half tons under the current rules, and explains a refused size, a size below the least too, with the size kept", async () => {
+    const user = userEvent.setup();
+    await save(tank({ mounts: [mount("c", "cargo-standard-is", "body", 4)] }));
+    openEditor("t1");
+    const size = await byId("vehicle-mount-c-size");
+    expect(document.getElementById("vehicle-mount-c-size-hint")?.textContent).toBe("0.1 tons or more, in steps of 0.1.");
+    // A tenth is a size under the edition; an off-step size is not, and says what was kept (the size the player began with).
+    await user.clear(size);
+    await user.type(size, "0.3");
+    expect(size.value).toBe("0.3");
+    await user.clear(size);
+    await user.type(size, "0.35");
+    expect(document.getElementById("vehicle-mount-c-size-hint")?.textContent).toBe("0.35 is not a size we can take. Sizes are 0.1 tons or more, in steps of 0.1. Kept 0.3.");
+    await user.tab();
+    // Left with a size that is refused, the field shows the size it kept.
+    expect(size.value).toBe("0.3");
+    cleanup();
+    await save(tank({ mounts: [mount("c", "cargo-standard-is", "body", 4)] }, TW));
+    openEditor("t1");
+    const half = await byId("vehicle-mount-c-size");
+    expect(document.getElementById("vehicle-mount-c-size-hint")?.textContent).toBe("0.5 tons or more, in steps of 0.5.");
+    await user.clear(half);
+    await user.type(half, "0.3");
+    expect(document.getElementById("vehicle-mount-c-size-hint")?.textContent).toBe("0.3 is not a size we can take. Sizes are 0.5 tons or more, in steps of 0.5. Kept 4.");
+    await user.clear(half);
+    await user.type(half, "2.5");
+    await waitFor(() => { expect(document.getElementById("vehicle-mount-c-size-hint")?.textContent).toBe("0.5 tons or more, in steps of 0.5."); });
+    expect(half.value).toBe("2.5");
+  });
+
   it("keeps the wording of the current editions for an item with no printed Battle Value", async () => {
     await save(tank({ mounts: [mount("c", "cargo-standard-is", "body", 2)] }, TW));
     openEditor("t1");
@@ -202,6 +232,7 @@ describe("the vehicle editor under the edition", () => {
     openEditor("t1");
     const panel = (await screen.findByRole("heading", { name: "Weapons and equipment" })).closest("section") as HTMLElement;
     expect(panel.textContent).toContain("All the ammunition for one kind of weapon counts as one item");
+    expect(panel.textContent).toContain("Ammunition is sold by the ton, machine gun ammunition by the half ton.");
   });
 
   it("sets an OmniVehicle's turret capacity from the book: a 2-ton turret holds 20 tons (p. 129)", async () => {

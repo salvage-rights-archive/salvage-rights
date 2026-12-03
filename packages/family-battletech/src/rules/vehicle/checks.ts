@@ -314,8 +314,8 @@ const turretCheck: VehicleCheck = {
   id: "turret",
   run({ record }) {
     if (!record.turret || record.motive === "vtol") return [];
-    // An OmniVehicle turret has the weight its base set and may be empty in a configuration (TechManual p. 108).
-    if (record.turretTons !== undefined) return [];
+    // An OmniVehicle turret has the weight its base set and may be empty in a configuration (TechManual p. 108); a fixed weight of nothing is the empty turret's note again.
+    if (record.turretTons !== undefined && record.turretTons > 0) return [];
     const inside = record.mounts.some((m) => m.location === "t");
     return inside ? [] : [finding("turret", "note", "The turret holds nothing, so it weighs nothing; a vehicle may go without it.", { where: { field: "turret" }, cite: tm(107) })];
   },

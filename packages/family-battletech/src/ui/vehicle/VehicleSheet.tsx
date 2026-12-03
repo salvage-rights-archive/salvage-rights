@@ -123,8 +123,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
   const onBase = link?.isBase === true;
   // The base is not a unit and has no Battle Value: where it would go the sheet says what the base leaves for pods, the body and the turret apart (TechManual p. 109).
   const space = onBase ? spaceOfBase(record, catalog) : undefined;
-  const turret = record.turret && record.motive !== "vtol";
-  const bvRow: [string, string] = space === undefined ? [bvLabel(record.editionId, "vehicle"), bv.total.toLocaleString("en-US")] : ["Pod space", `${String(space.tons)} tons${turret ? ` (turret ${String(space.turretTons)} tons)` : ""}, ${String(space.items)} items`];
+  const bvRow: [string, string] = space === undefined ? [bvLabel(record.editionId, "vehicle"), bv.total.toLocaleString("en-US")] : ["Pod space", `${String(space.tons)} tons${space.turretTons === undefined ? "" : ` (turret ${String(space.turretTons)} tons)`}, ${String(space.items)} items`];
   const data: [string, string][] = [
     ["Type", `${motive?.label ?? record.motive}${record.turret ? ", with a turret" : ""}`],
     ["Tonnage", `${String(record.tons)} tons`],
