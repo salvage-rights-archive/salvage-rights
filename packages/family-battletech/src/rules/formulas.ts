@@ -117,10 +117,10 @@ export const FORMULAS: Record<string, Formula> = {
     return ceilHalf(held / 10) || 0; // an empty turret is 0, not -0
   },
   // Armored component (TO:AUE p. 95, Armored Components): half a ton for every slot of the component it armors, at least half a ton. The component is the
-  // mount it is linked to; with none linked the item is the minimum.
+  // mount it is linked to; one linked to no item stands for that many slots of a fixed part (engine, gyro, cockpit, an actuator), its `amount`, at least one.
   "armored-component-tons": (_row, record, catalog, mount) => {
     const armored = record.mounts.find((m) => m.id === mount?.linkedTo);
-    const slots = armored ? (catalog.factsOf(armored, record)?.slots ?? 0) : 0;
+    const slots = armored ? (catalog.factsOf(armored, record)?.slots ?? 0) : Math.max(1, mount?.amount ?? 1);
     return Math.max(0.5, slots * 0.5);
   },
   // Dumper (TechManual p. 243): 5 percent of the cargo it is assigned to, up to the half ton. The cargo is the mount it is linked to.

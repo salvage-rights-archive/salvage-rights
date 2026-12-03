@@ -404,6 +404,19 @@ describe("Dark Age, signature and enhancement rules (TO:AUE pp. 192-194, IO:AE p
     expect(battleValue(biped([jets, m("armored-component-is", "LL", { linkedTo: jets.id })]), catalog).defensive.equipment).toBe(5);
   });
 
+  it("an armored component linked to no item stands for that many slots of a fixed part (its amount), 5 defensive points each", () => {
+    const base = battleValue(biped([]), catalog).defensive.equipment;
+    expect(battleValue(biped([m("armored-component-is", "CT", { amount: 3 })]), catalog).defensive.equipment - base).toBe(15);
+    expect(battleValue(biped([m("armored-component-is", "HD")]), catalog).defensive.equipment - base).toBe(5);
+  });
+
+  it("an armored component on the gyro takes 5 percent of the gyro's own BV a slot, as the gyro is counted in the defensive rating", () => {
+    const plain = battleValue(biped([]), catalog).defensive;
+    const armored = battleValue(biped([m("armored-component-is", "CT", { amount: 4, armors: "gyro" })]), catalog).defensive;
+    expect(plain.gyro).toBeGreaterThan(0);
+    expect(armored.equipment - plain.equipment).toBeCloseTo(4 * 0.05 * plain.gyro, 6);
+  });
+
   it("HarJel II and III multiply the armor BV of their location and cost a defensive point a slot", () => {
     const rows: [string, number, number][] = [["harjel-ii-clan", 202, 1], ["harjel-iii-clan", 204, 2]]; // the left arm's 8 points x 2.5 x 0.1 or 0.2 on 200
     for (const [id, armor, slots] of rows) {

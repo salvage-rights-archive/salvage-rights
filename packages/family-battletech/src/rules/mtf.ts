@@ -57,6 +57,9 @@ export function readMtf(text: string): MtfLines {
   return out;
 }
 
+/** A slot line with the armored mark taken off ("Hand Actuator (armored)" is a hand actuator, armored). */
+export const plainLine = (line: string): string => line.replace(/\s*\(armored\)\s*$/i, "");
+
 export interface ArmActuators {
   lowerArm: boolean;
   hand: boolean;
@@ -66,14 +69,14 @@ export interface ArmActuators {
 
 /** The one arm rule: which of lower arm and hand an arm's slot lines give it. No hand without a lower arm. */
 export function armActuators(slotLines: string[]): ArmActuators {
-  const lines = slotLines.map((l) => l.toLowerCase());
+  const lines = slotLines.map((l) => plainLine(l).toLowerCase());
   const lowerArm = lines.includes("lower arm actuator");
   const listed = lines.includes("hand actuator");
   return { lowerArm, hand: lowerArm && listed, ...(listed && !lowerArm ? { handDropped: true as const } : {}) };
 }
 
 /** Whether a location's lines start with a shoulder: the mark of an arm, as opposed to a section that only names one. */
-export const hasShoulder = (slotLines: string[] | undefined): boolean => (slotLines ?? []).some((l) => /^shoulder$/i.test(l));
+export const hasShoulder = (slotLines: string[] | undefined): boolean => (slotLines ?? []).some((l) => /^shoulder$/i.test(plainLine(l)));
 
 export interface MtfActuators {
   /** The arms the file lists. A quad has none, whatever the file says. */
@@ -82,6 +85,8 @@ export interface MtfActuators {
   legsMissing: Partial<Record<LocationCode, string[]>>;
   /** Set when the arms come from a printed record sheet in the canon table, not from the unit's own file. */
   sheet?: { book: string; page: number };
+  /** The slots of the unit's own fixed parts (engine, gyro, cockpit, sensors, life support, actuators) that the file marks armored, by location and part, in file order. */
+  armored?: { location: LocationCode; part: string; slots: number }[];
 }
 
 /** The link to the .mtf file in a Mordel unit response (`unit.files.megamek`), if it has one. */
@@ -96,13 +101,20 @@ export function parseMtfActuators(text: string): MtfActuators | undefined {
   const { slots } = readMtf(text);
   if (slots.size === 0) return undefined;
   const quad = slots.has("FLL") || slots.has("FRL");
-  const out: MtfActuators = { arms: {}, legsMissing: {} };
+  const out: MtfActuators = { arms: {}, legsMissing: {}, armored: [] };
   for (const [code, lines] of slots) {
+    for (const line of lines) {
+      const part = plainLine(line);
+      if (part === line || !FIXED_LINES.has(part.toLowerCase())) continue;
+      const seen = out.armored?.find((a) => a.location === code && a.part === part);
+      if (seen) seen.slots += 1;
+      else out.armored?.push({ location: code, part, slots: 1 });
+    }
     if (code === "LA" || code === "RA") {
       if (!quad && hasShoulder(lines)) out.arms[code] = armActuators(lines);
       continue;
     }
-    const have = lines.map((l) => l.toLowerCase());
+    const have = lines.map((l) => plainLine(l).toLowerCase());
     if (!LEG_LINES.some((part) => have.includes(part.toLowerCase()))) continue; // a leg section with no actuator at all is not this body's leg
     const missing = LEG_LINES.filter((part) => !have.includes(part.toLowerCase()));
     if (missing.length > 0) out.legsMissing[code] = missing;

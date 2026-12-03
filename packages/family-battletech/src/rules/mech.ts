@@ -67,6 +67,8 @@ export interface Mount {
   /** Slots the item takes when the catalog has no row for it: what the source said. Layout reads it only then. */
   slots?: number;
   linkedTo?: string;
+  /** On an armored component linked to no item: the fixed part its slots armor (as the file names it: Gyro, Fusion Engine, Cockpit, Hip), for the Battle Value of the part. */
+  armors?: string;
   /** The size the player chose for an item sold by size (a jump pack's tons, a mechanical jump booster's Jumping MP): see `EquipmentRow.amount`. */
   amount?: number;
   /** The item fires to the rear. Only torso, leg and head mounts may (TechManual p.57; see `canFireRear`); the Battle Value rules, the sheet and both importers read it. */

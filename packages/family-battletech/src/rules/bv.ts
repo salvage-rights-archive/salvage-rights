@@ -384,7 +384,12 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   for (const { mount, row } of items) {
     if (!armoredRule.ids.includes(row.id)) continue;
     const host = items.find((i) => i.mount.id === mount.linkedTo);
-    if (!host) continue;
+    if (!host) {
+      // Linked to no item at all: it armors slots of a fixed part, which has no BV of its own.
+      // The gyro has a BV of its own in the defensive rating, so each slot is 5 percent of that; the other parts have none.
+      if (mount.linkedTo === undefined) defensiveEquipment += Math.max(1, mount.amount ?? 1) * (/^gyro$/i.test(mount.armors ?? "") && gyro > 0 ? gyro * armoredRule.share : armoredRule.noBvPerSlot);
+      continue;
+    }
     const hostBv = (WEAPONS.get(host.row.id) ?? EQUIPMENT.get(host.row.id))?.bv ?? 0;
     defensiveEquipment += host.slots * (hostBv > 0 ? hostBv * armoredRule.share : armoredRule.noBvPerSlot);
   }
