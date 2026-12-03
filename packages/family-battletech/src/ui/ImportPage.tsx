@@ -162,7 +162,7 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
           const proto = fitToEdition(made.record);
           const protoStorage = await openProtoStorage();
           if (!(await attempt(STORAGE_WRITE_FAILED, () => protoStorage.save(proto)))) return;
-          void navigate(editorHref(proto.id), { state: { notes: [...(place.note ? [place.note] : []), ...(asksLevels(rulesetOf(proto.editionId)) ? [`Rules level set to ${levelRow(proto.rulesLevel ?? DEFAULT_LEVEL).label}, the lowest level that accepts everything this design uses.`] : []), ...made.notes] } });
+          void navigate(editorHref(proto.id), { state: { notes: [...(place.note ? [place.note] : []), ...(asksLevels(rulesetOf(proto.editionId)) ? [`Rules level set to ${levelRow(proto.rulesLevel ?? DEFAULT_LEVEL, rulesetOf(proto.editionId)).label}, the lowest level that accepts everything this design uses.`] : []), ...made.notes] } });
           return;
         }
         const facts = omniFacts(fetched.value);
@@ -255,7 +255,7 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
         const record = fitToEdition(result.record);
         if (!(await attempt(STORAGE_WRITE_FAILED, () => storage.save(record)))) return;
         void navigate(`/battletech/classic/editor?id=${encodeURIComponent(result.record.id)}`, {
-          state: { notes: [...(asksLevels(rulesetOf(record.editionId)) ? [`Rules level set to ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL).label}, the lowest level that accepts everything this design uses.`] : []), ...result.notes] },
+          state: { notes: [...(asksLevels(rulesetOf(record.editionId)) ? [`Rules level set to ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, rulesetOf(record.editionId)).label}, the lowest level that accepts everything this design uses.`] : []), ...result.notes] },
         });
       } catch {
         setStatus("");

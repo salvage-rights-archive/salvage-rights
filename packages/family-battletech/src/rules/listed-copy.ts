@@ -2,6 +2,7 @@
 // shared pieces as the other families' copies are (rules/protomech/copy.ts): `copyTargets` says where a unit may go, `fitToEdition` leaves off the year, era and level the target has no use for, and
 // `lacks` says everything the target does not have or the copy could not carry. Out of the edition, the construction fields are filled from the entry; into it, the entry is left for the player to choose.
 import { WEIGHT_CLASSES } from "../data/battlearmor";
+import type { RulesLevel } from "../data/chassis";
 import type { WeightClassRow } from "../data/battlearmor";
 import type { PlatoonEntry, SuitEntry } from "../data/master-rules-units";
 import { listedUnits, rulesetOf } from "../data/rulesets";
@@ -37,6 +38,12 @@ function resetFrom<T extends object, K extends keyof T>(copy: T, fresh: T, keys:
 }
 
 /** A copy of the platoon under another edition, with a new id and "(copy)" after its model. Nothing is removed from a platoon the target can hold. */
+/** A copy into an edition that gives its levels by list has no entry yet, and the entries the book prints are its first level (Level Two), so the copy starts there. */
+function atFirstLevel(copy: { rulesLevel?: RulesLevel }, targetEditionId: string): void {
+  const target = rulesetOf(targetEditionId);
+  if (target.rules?.levels === "by-list" && target.levels[0] !== undefined) copy.rulesLevel = target.levels[0];
+}
+
 export function copyInfantryToEdition(record: InfantryRecord, targetEditionId: string): InfantryCopy {
   const copy: InfantryRecord = { ...structuredClone(record), id: crypto.randomUUID(), editionId: targetEditionId, name: { ...record.name, model: copyName(record.name.model) } };
   const lacks: Lack[] = [];
@@ -65,6 +72,7 @@ export function copyInfantryToEdition(record: InfantryRecord, targetEditionId: s
   }
   unclaim(copy as { official?: unknown });
   fitToEdition(copy);
+  atFirstLevel(copy, targetEditionId);
   lacks.push(...datingLacks(record, targetEditionId), ...yearLack(copy, targetEditionId));
   return { record: copy, lacks };
 }
@@ -152,6 +160,7 @@ export function copyBattleArmorToEdition(record: BaRecord, targetEditionId: stri
   }
   unclaim(copy);
   fitToEdition(copy);
+  atFirstLevel(copy, targetEditionId);
   // The checks of a current edition read a suit with no rules level as Standard, so the year they ask for is asked of the copy too.
   lacks.push(...datingLacks(record, targetEditionId), ...yearLack({ ...copy, rulesLevel: copy.rulesLevel ?? "standard" }, targetEditionId));
   // Whatever the target's own checks still raise on the copy, the dialog names: the weight a suit has over its class, a weapon that does not fit a location.

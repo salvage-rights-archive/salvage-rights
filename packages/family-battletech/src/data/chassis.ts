@@ -68,6 +68,8 @@ export interface PartFacts {
   checked?: Checked;
   /** The games that offer the part (data/rulesets.ts); absent means Classic only. */
   games?: GameId[];
+  /** A part no current book prints: only a record of a named edition may have it (as `onlyEditions` on an equipment row). Absent: every edition the game and its list allow. */
+  onlyEditions?: string[];
 }
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -1502,6 +1504,20 @@ export const SUPERHEAVY: SuperheavyRules = {
   },
   datesCite: { book: IO, page: 153 },
 };
+
+/** The chassis part tables by the kind a list names them with (`engine:xl`): the one place a part is found by kind and key. */
+export const PART_TABLES: Record<"engine" | "gyro" | "cockpit" | "structure" | "armor" | "heatSink" | "myomer", { types: Record<string, PartFacts & { name: string; only?: string }> }> = {
+  engine: ENGINE_TYPES,
+  gyro: GYROS,
+  cockpit: COCKPITS,
+  structure: STRUCTURE_TYPES,
+  armor: ARMOR,
+  heatSink: HEAT_SINKS,
+  myomer: MYOMER,
+};
+/** A part's facts by the kind and key a list names it with; undefined for a kind with no table here (a body type, an option) or a key it lacks. */
+export const partFacts = (kind: string, key: string): (PartFacts & { name: string }) | undefined =>
+  Object.hasOwn(PART_TABLES, kind) && Object.hasOwn(PART_TABLES[kind as keyof typeof PART_TABLES].types, key) ? PART_TABLES[kind as keyof typeof PART_TABLES].types[key] : undefined;
 
 const TM_P = (page: number): Cite => ({ book: "TechManual", page });
 /** The chassis parts and body types an older edition's book has, as `kind:key` with the printed page that gives each; an edition with no

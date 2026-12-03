@@ -11,7 +11,7 @@ import { citeToEdition, runChecks } from "./checks";
 import type { Finding } from "./checks";
 import { lacksOf } from "./copy-edition";
 import type { Lack } from "./copy-edition";
-import { levelItems, levelRow, lowestLevelFor } from "./levels";
+import { levelItems, levelRow, levelWords, lowestLevelFor } from "./levels";
 import { armsOf, configurationOf, layout as buildLayout, mechTypeOf, mountParts, newRecord, slotsTaken, splitOf, weights } from "./mech";
 import type { LocationCode, MechRecord, Mount, NewMechOptions, OmniLink } from "./mech";
 import { BASE, brokenBy as brokenByCore, chassisFindings, configurationTitle, fixedMountsAfter, identityOf, nextCode as nextCodeOf, overlayOf, primaryFirst, stripPod, writeConfigurationEdit, writeIdentity } from "./omni-core";
@@ -308,7 +308,7 @@ export function omniChassisFindings(chassis: OmniChassis, catalog: Catalog): Fin
   const level = asksLevels(ruleset) ? lowestLevelFor(base, catalog) : "standard";
   if (level !== "introductory" && level !== "standard") {
     const holds = levelItems(base, catalog).find((i) => i.what !== "type" && i.level === level);
-    if (holds) out.push({ check: "omni-base-level", level: "note", message: `The base holds ${holds.name}, which is ${levelRow(level).label} level; every configuration is at least that level.`, cite: holds.cite, where: undefined });
+    if (holds) out.push({ check: "omni-base-level", level: "note", message: `The base holds ${holds.name}, which is ${levelWords(levelRow(level, ruleset).label)}; every configuration is at least that level.`, cite: holds.cite, where: undefined });
   }
   return citeToEdition(out, chassis.editionId);
 }

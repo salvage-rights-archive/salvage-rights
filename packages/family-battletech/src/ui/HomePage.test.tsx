@@ -412,7 +412,7 @@ describe("Classic BattleTech home", () => {
     expect(new Set(ids).size).toBe(2);
   });
 
-  it("imports a 'Mech file saved under Master Rules, Revised with no year, no era and level Standard, whatever the file carries", async () => {
+  it("imports a 'Mech file saved under Master Rules, Revised with no year, no era and a level its ladder has, whatever the file carries", async () => {
     const user = userEvent.setup();
     const storage = await openFamilyStorage();
     renderHome();
@@ -426,7 +426,8 @@ describe("Classic BattleTech home", () => {
       expect(screen.getByRole("status").textContent).toBe("'Mech imported.");
     });
     const [entry] = await storage.list();
-    expect(entry?.record).toMatchObject({ editionId: "master-rules-revised", year: null, rulesLevel: "standard" });
+    // The file said Advanced, which the edition's ladder lacks (Level Two, Level Three, then the levels above the books), so it reads as the next one up, Level Three.
+    expect(entry?.record).toMatchObject({ editionId: "master-rules-revised", year: null, rulesLevel: "experimental" });
     expect(entry?.record?.era).toBeUndefined();
   });
 
@@ -474,7 +475,7 @@ describe("Classic BattleTech home under Master Rules, Revised", () => {
   };
   const optionTexts = (select: HTMLElement) => [...(select as HTMLSelectElement).options].map((o) => o.text);
 
-  it("offers only the BattleMech, the OmniMech, the seven vehicle types, the ProtoMech, battle armor and infantry, Inner Sphere and Clan, weights 20 to 100, and no rules level, year or era", async () => {
+  it("offers only the BattleMech, the OmniMech, the seven vehicle types, the ProtoMech, battle armor and infantry, Inner Sphere and Clan, weights 20 to 100, the edition's own levels, and no year or era", async () => {
     const user = userEvent.setup();
     const form = await pickEdition(user);
     const type = within(form).getByLabelText<HTMLSelectElement>("Type");
@@ -484,7 +485,8 @@ describe("Classic BattleTech home under Master Rules, Revised", () => {
     const tons = optionTexts(within(form).getByLabelText("Tonnage"));
     expect([tons[0], tons.at(-1), tons.length]).toEqual(["20 tons", "100 tons", 17]);
     expect(optionTexts(within(form).getByLabelText("Configuration"))).toEqual(["Biped", "Quad"]);
-    for (const label of ["Rules level", "Year", "Era"]) expect(within(form).queryByLabelText(label), label).toBeNull();
+    for (const label of ["Year", "Era"]) expect(within(form).queryByLabelText(label), label).toBeNull();
+    expect(optionTexts(within(form).getByLabelText("Rules level"))).toEqual(["Level Two", "Level Three", "Licensed non-canon", "Fan-made", "Unlimited"]);
     expect(within(form).queryByText(/year/i)).toBeNull();
     // The current editions keep every one of them.
     await user.selectOptions(screen.getByLabelText("Edition"), "total-warfare");
@@ -506,7 +508,7 @@ describe("Classic BattleTech home under Master Rules, Revised", () => {
     expect(note()).toMatch(/TechManual \(Catalyst Game Labs\), p\. 44\.$/);
   });
 
-  it("starts a 'Mech with the edition, a standard level that asks nothing, no year and no era, whatever level the form held before", async () => {
+  it("starts a 'Mech with the edition at Level Two, no year and no era, whatever level the form held before", async () => {
     const user = userEvent.setup();
     renderHome();
     const form = await screen.findByRole("form", { name: "Build a new one" });
@@ -548,7 +550,7 @@ describe("Classic BattleTech home under Master Rules, Revised", () => {
     await waitFor(() => {
       expect(screen.getByLabelText<HTMLSelectElement>("Edition").value).toBe("master-rules-revised");
     });
-    expect(screen.queryByLabelText("Rules level")).toBeNull();
+    expect(optionTexts(screen.getByLabelText("Rules level"))).toEqual(["Level Two", "Level Three", "Licensed non-canon", "Fan-made", "Unlimited"]);
     expect(screen.getByText("Play and construction: BattleTech Master Rules, Revised Edition (FanPro), FanPro 35000, errata 1 October 2004.")).toBeTruthy();
     expect(screen.queryByText(/Construction: BattleTech Master Rules/)).toBeNull();
     expect(screen.queryByText(/Both editions build from the TechManual/)).toBeNull();
@@ -622,7 +624,8 @@ describe("Classic BattleTech home: copy to another edition", () => {
     });
     const records = (await storage.list()).flatMap((e) => (e.record ? [e.record] : []));
     const copy = records.find((r) => r.id !== "a");
-    expect(copy).toMatchObject({ editionId: "master-rules-revised", rulesLevel: "standard", year: null, name: { model: "TW-1 (copy)" } });
+    // The Light PPC is on no list of the edition, so the copy is at the level its lists open at.
+    expect(copy).toMatchObject({ editionId: "master-rules-revised", rulesLevel: "unlimited", year: null, name: { model: "TW-1 (copy)" } });
     expect(copy?.mounts.map((m) => m.equipmentId)).toEqual(["light-ppc-is"]);
     expect(records.find((r) => r.id === "a")?.editionId).toBe("total-warfare");
   });
