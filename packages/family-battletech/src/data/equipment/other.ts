@@ -361,8 +361,8 @@ export const OTHER: EquipmentGroup[] = [
       { id: "space-mine-dispenser-is", name: "Mine Dispenser (Space)", techBase: "inner-sphere", tons: 10, slots: 1, heat: 0, damage: "Special", availability: [{ from: 2200 }], yearsInferred: true, units: ["aero", "smallcraft", "dropship", "ship"], by: { vehicle: { slots: 1, note: "Large support vehicle only" } } },
       { id: "space-mine-dispenser-clan", name: "Mine Dispenser (Space)", techBase: "clan", tons: 10, slots: 1, heat: 0, damage: "Special", availability: [{ from: 2200 }], yearsInferred: true, units: ["aero", "smallcraft", "dropship", "ship"], by: { vehicle: { slots: 1, note: "Large support vehicle only" } } },
       // The VTOL jet booster weighs a tenth of the vehicle engine weight (itemFacts) and costs 10,000 for each point of engine rating; VTOLs only (the vehicle check).
-      { id: "vtol-jet-booster-is", name: "VTOL Jet Booster", techBase: "inner-sphere", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 3009 }], rulesLevel: "experimental", units: ["vehicle"], playCite: { book: TO, page: 162 } },
-      { id: "vtol-jet-booster-clan", name: "VTOL Jet Booster", techBase: "clan", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 2839 }], rulesLevel: "experimental", units: ["vehicle"], playCite: { book: TO, page: 162 } },
+      { id: "vtol-jet-booster-is", name: "VTOL Jet Booster", techBase: "inner-sphere", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 3009 }], rulesLevel: "experimental", units: ["vehicle"], cite: { book: TO, page: 223 }, playCite: { book: TO, page: 162 } },
+      { id: "vtol-jet-booster-clan", name: "VTOL Jet Booster", techBase: "clan", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 2839 }], rulesLevel: "experimental", units: ["vehicle"], cite: { book: TO, page: 223 }, playCite: { book: TO, page: 162 } },
     ],
   },
   {
@@ -561,8 +561,8 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
-    // Heat sinks of the advanced types (TO:AUE pp.128-129, table p.217). Weight is counted with the chassis heat sinks, as for the rows above.
-    defaults: { kind: "heat-sink", cite: { book: TO, page: 217 }, checked: "page", tons: 0 },
+    // Heat sinks of the advanced types (TO:AUE pp.128-129, table p.219). Weight is counted with the chassis heat sinks, as for the rows above.
+    defaults: { kind: "heat-sink", cite: { book: TO, page: 219 }, checked: "page", tons: 0 },
     items: [
       { id: "compact-heat-sink-is", name: "Compact Heat Sink", aliases: ["Compact Heat Sinks", "2 Compact Heat Sinks"], techBase: "inner-sphere", slots: 1, availability: [{ from: 3079 }], prototypeYear: 3058, rulesLevel: "experimental" },
       { id: "laser-heat-sink-clan", name: "Laser Heat Sink", aliases: ["Laser Heat Sinks"], techBase: "clan", slots: 2, availability: [{ from: 3051 }], prototypeYear: 3040, rulesLevel: "advanced" },
