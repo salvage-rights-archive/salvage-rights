@@ -5143,3 +5143,65 @@ the dramatis personae's annotations — "First time squad-leader! AI: Iceni", "H
 crash. AI: Lyra", "Teaching moment! AI: Amarok", "Possibly maturing?", "Considers himself to be in the best
 squad, here.", "All friends alive! Success. AI: Whisper", "Under heavy medical restrictions.", "Making sure
 her boyfriend doesn't do anything stupid.", "Staff officer in training."
+
+## Chapter 105 — Enemy Action
+
+26 August 2848, Academy Hill, Vidako, and the first day back. Cassie's chapter, and her first from the
+Culverin's cockpit: the seventy-tonne machine anchored by its articulated foot-claws, its railgun throwing a
+microparticle tungsten sabot through a simulated F-1 Myrmidon at twenty kilometres, and Cassie admitting
+that she can see what people like about the big guns before going back to disliking everything else about
+it. She and Arc have missed four days and "roughly sixteen hours of time in the pods" on the patrol and the
+march, and the morning's work is to mark off the next chassis — "probably a Leviathan", which she calls the
+space whale.
+
+Over lunch Jessica briefs them in the duel war room, with Kaia Hallik sent for trays and a Torean dish
+ordered to hold the princess's attention. The impeachment has the senator looking for a deal — resign and go
+back to Proxima Centauri in exile once the charges against him and Fletcher are dropped, with "Fletcher's
+crew of little thugs" expendable — while three senators and two dukes, Proxima and Luyten's Star, still
+argue for unity. The Xiao grip on the Luyten senators is Caelum's marriage explained, and Cressida's arrival
+timed to an election. Milla Cieszyński has been marched to the infirmary by two MPs and put under quarantine
+protocols, and Doctor Amity Vogel — formerly Brantly, and the graduate student who went to K2-155d a decade
+ago and came back without her husband — is in quarantine too.
+
+The rest is Arc's: the rash has the shape of a bacterial infection and no bacteria in it, so his theory is a
+lifeform the academy's instruments were never built to see, and his answer a xenobiologist they can trust.
+He quotes an old Terran spy turned novelist — "Once is happenstance. Twice is coincidence. Three times is
+enemy action" — which gives the chapter its title, and Cassie calls him a bookworm and then says she loves
+it. Jessica's closing promise is the guard's actual order of priorities: if this becomes an immediate danger
+to the princess, "I will take you off this world and back to Terra in a heartbeat", and "If I had a choice
+between saving your life and letting this entire system fall, I would save you. Without hesitation."
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| **The Culverin's railgun** | Tungsten sabot at twenty kilometres, nuclear warheads, and the spotter and curvature that limit it | `07-` §2, §9 |
+| **The five hours, from the cadet's side** | Sixteen hours of pod time missed, and the next chassis a Leviathan | `12-` §6 |
+| **The Radecki deal** | Resign and exile to Proxima, charges dropped, both Radeckis under house arrest | `11-` §4 |
+| **The Xiao marriage** | Caelum's election arithmetic, Kai Li, the Luyten bloc, "she was born late" | `11-` §4 |
+| **Milla's quarantine** | Two MPs, protocols approved, a hive-like welt and no bacteria | `11-` §10, `22-` |
+| **Vogel in quarantine** | The graduate student who went back, now under guard in the infirmary | `11-` §10, `22-` |
+| **Arc's theory** | Not carbon-based, and a xenobiologist they can trust | `22-` |
+| **The spy turned novelist** | "Three times is enemy action" | `22-` |
+| **Jessica's promise** | "I would save you. Without hesitation." | `22-` |
+| **Kaia Hallik** | The Alu'kan guard's full name | `12-` §4 |
+
+**Matched already, and left alone.** The rabbit braised in blackberry over **se-lik** and its place at the
+imperial table (`species/torean.md`, which already cites ch. 105); the **F-1 Myrmidon** as a sixty-tonne
+Singularity chassis (`06-`); the **Leviathan** at two hundred tonnes, which the chapter's "over two hundred
+tons" corroborates without changing (`12-` §7, `02-`); the five-hour battery on each of the five models
+(`12-` §6, `07-` §2); Cieszyński's rash and the ch. 98 quarantine order (`11-`, `22-`); Vogel as **Amity
+Vogel Brantly** on the 2837 dig (ch. 98); the duel war room and its key (ch. 49).
+
+**Open, filed where the docs keep them.** Whether the Culverin's railgun is the same weapon as the four 127
+mm Broadfield guns, or a second mount (`07-` §9, new). Nothing else is filed.
+
+**Not added.** The author's notes (the welcomes to fruit David Deden and Jacob, and to fruit dragon and
+Dallin Dahl, Patreon at chapter 124, the Discord, the mech link and Victor Yanez's art, the note about
+writing Arc a role-reversal with the younger cadets, and the note about a Terra visit in book four), the two
+advertisements, and the dramatis personae's annotations — "Thrust into the role of reluctant mentor. AI:
+Iceni", "Cosmopolitan. AI: Lyra", "The next Delvan Beck?", "Helping friends. Mole rat ringleader.", "Winner
+of the Tacticalis tournament a year before Arc, 2rd class Cadet. Torean. Sim Queen.", "Son of Algae farmers.
+Tough Love.", "Husband of Ruth. Head of the academy department of History and War Studies. Teaching history
+and tactics at the same time.", "Not so clever about naming made-up humans.", "Has not yet learned to be
+properly paranoid. Trying to help her boyfriend.", "Ian Fleming quote! AI: Iceni", "Heart reached via
+stomach, in this case. AI: Lyra", "Engaging in food-based manipulation. AI: Aegis".

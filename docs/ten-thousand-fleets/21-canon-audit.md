@@ -3558,3 +3558,87 @@ normal reaction to her first real fight; it goes to the cast row and stops there
 12. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
 
 13. Whether Cassie's room moved — `12-` §8 (carried).
+
+## 81. Chapter 105 (Enemy Action), checked
+
+26 August 2848, Academy Hill, Vidako. Cassie's POV — her second, and the first to spend a whole chapter
+inside a 'Mech simulator.
+
+**What it establishes.**
+
+- **The Culverin's railgun** (`07-` §2, §9). A microparticle tungsten sabot, twenty kilometres of reach, anchored foot-claws and an ejectable munitions
+  platform, nuclear warheads launched from high ground — and the two limits stated from inside the cockpit: a
+  spotter, and the curvature of the planet at nineteen kilometres.
+
+- **The five hours, from the cadet's side** (`12-` §6). Four days away costs Cassie and Arc "roughly sixteen hours of time in the pods", and the course is worked
+  off model by model until the next one, a Leviathan.
+
+- **The Radecki deal** (`11-` §4). Resign and exile to Proxima Centauri in return for the charges against both Radeckis, with Fletcher's crew
+  expendable, and three senators and two dukes still pressing for unity.
+
+- **The Xiao marriage** (`11-` §4). Caelum's courtship read as election arithmetic, Kai Li's hold on the Luyten senators, and Cressida's arrival
+  timed a week before the final vote.
+
+- **Two quarantines** (`11-` §10, `22-`). Cieszyński under protocols Seung asked for and was granted, and Vogel — formerly Brantly — in the infirmary
+  as well, with neither question answered.
+
+- **The instrument problem** (`22-`). Arc's reading of the rash as a sensor failure rather than a ghost, and his answer — a xenobiologist they can
+  trust, and possibly a lifeform that is not carbon-based.
+
+- **The guard's order of priorities** (`22-`). Jessica's two statements, that she would take the princess off the world in a heartbeat and that she would
+  save her before the system.
+
+- **Kaia Hallik** (`12-` §4). A surname for the Alu'kan guard, who has been "Kaia" since ch. 98.
+
+1. **The railgun is not merged with the 127 mm gun.** Ch. 105 calls the weapon a railgun and its round a
+microparticle tungsten sabot; the equipment doc has four 127 mm Broadfield guns on the same chassis at 18
+km. Nothing on the page says the sabot leaves that tube, so both are recorded and the question is filed in
+`07-` §9 rather than settled by guess.
+
+2. **Nuclear warheads are recorded, not statted.** The chapter has Cassie launch them from high ground and
+does not describe the weapon beyond its mounting. `02-` already gives capital missile racks a nuclear
+option, so nothing new is priced for a 'Mech-scale warhead.
+
+3. **Fleming stays in the log.** The text says only "an old Terran spy turned novelist"; the name is the
+author's cast annotation ("Ian Fleming quote!") and the docs do not adopt it, so `22-` quotes the rule and
+leaves the attribution where the story left it.
+
+4. **Politics go in as state of play.** The Radecki offer and the Xiao marriage are recorded on the house
+rows they belong to, in the conditional voice the chapter uses — a deal "looking at", an election arithmetic
+"some people think" was a lie — and nothing is promoted to settled history.
+
+5. **Both quarantines are logged as open.** Ch. 105 is the first chapter to put Vogel under guard, and it
+answers why the question was asked (she went back) without answering why she went, or what either woman has.
+
+6. **The 200-tonne Leviathan is corroboration, not a new figure.** Ch. 105's "over two hundred tons" matches
+the roster's 200 t, and the record is unchanged.
+
+**Open, and where it now lives.**
+
+1. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (new).
+
+2. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+3. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+4. How many Culverin pilots exist — `07-` §9 (carried).
+
+5. What Milla Cieszyński caught on K2-155d — `11-` §10 (carried, updated).
+
+6. Why Amity Vogel went back to K2-155d — `11-` §10 (carried, updated).
+
+7. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+8. Who flies Lady Ren, and for whom — `12-` §8 (carried).
+
+9. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+10. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+11. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+12. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+13. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+14. Whether Cassie's room moved — `12-` §8 (carried).
