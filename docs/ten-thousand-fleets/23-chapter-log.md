@@ -4455,3 +4455,116 @@ didn't work out timing wise", and the note that the detail will never be fully f
 just be two many minor characters"), the advertisement (*Bloodtide Rising*), and the dramatis personae's
 annotations — "Running meetings. AI: Aegis", "The one who organizes the notes.", "The muscle.", "Drools when
 she sleeps - but totally in a cute way, not a gross way!"
+
+## Chapter 99 — The Snarl
+
+**Stated.** 21 August 2848, the Snarl, Vidako — the patrol's second day in the jungle, from the morning camp
+to the edge of the Snarl at sundown. Arc's POV.
+
+**The camp.** Kievit wakes Arc and Cassie with the toe of her boot and finds them in one pile of sleeping
+bags: "Maybe next time we should bring two separate tents" — and when Cassie offers to share one, "I meant
+so I could split you up. This isn't going to be a problem, is it?" Breakfast is four steaming pouches
+against the rock Kievit had made certain was there: sausage patties for Arc and Cassie, vat-grown chicken
+with noodles and vegetables for Kievit, and **Trial menu twenty-seven** — artificial crabmeat — for C'rise,
+"Part of the ongoing experiment to fit LeShaii troops into fleet". The bedding is waterproof and
+Kevlar-textiled against a zombie fly's ovipositor, and on the equator Vidako "never really got cold, even at
+night".
+
+**The route so far.** Northwest through the fields on the outskirts of the city to the shore, then hugging
+the coastline as it moves away from San Teodoro; a bridge rated for heavy freight through the marshlands
+before the coast curves back east; and **Broadleaf Industrial Zone** — "factories, warehouses, armories,
+loading docks and office buildings large enough to be a town in itself", ringed by company housing between
+the machinery and the jungle, "connected by a long bridge across the bay to Coastside", with relays that
+keep a patrol's comm signals steady. Arc is glad to leave it behind on the second day: camping at the edge
+of a concrete slab "didn't hold much appeal".
+
+**The job.** Lieutenant Commander Libby passes on a request just after dawn — **Medisynth Pharmaceuticals**
+has lost contact with one of its bioprospecting teams. The team filed a planned route with its corporate
+office, which went to San Teodoro's rescue services once contact was lost and from there to Libby, who also
+gave Kievit the expedition's last known position. Kievit has no Outrider, "which is what I'd normally take
+for something like this", and says so; her ace in the hole is C'rise. The search is hers to set: C'rise in
+the middle as the long-range detection system, and the other three "in a triangle formation, with me at the
+point and Sandhurst and Solaris bringing up the rear, out to either side" to "make sure you can do your
+scans without being interrupted". The extract plan is first aid from the emergency kits and the Sakers on a
+clear signal, with one person up to high ground if comms will not hold; the Sakers cannot come in, because
+"the death root will crush them" — "They aren't armored like the mechs are, and they don't have plasma
+blades to cut their way free" — so they will meet the squad halfway instead.
+
+**The numbers.** C'rise gives her range for the first time: unaugmented, "Ten or twenty meters"; with the
+resonating crystals built into the Pulsar, "A thousand times that… Somewhere between a hundred and
+two-hundred kilometers", which Kievit corrects to klicks. Familiarity reaches further — "It's easier for me
+to find a mind I'm already familiar with" — and in a Pulsar from orbit, "in theory, I should be able to find
+a familiar mind anywhere on the planet", though she has "never tried anything that far before". Her first
+attempt at that range fails: she cannot find **Rain** at that distance through a 'Mech, and Kievit's answer
+is that they are then no worse off than without her. The plan turns on it anyway — she is the detector, and
+then the comms link to Libby by way of Rain, "like an entire comm network that isn't vulnerable to EMPs,
+local interference", which is why Kievit wants **Skuld** modelling LeShaii 'Mechs in the sims.
+
+**The Snarl.** C'rise's bearing points west-by-northwest, and Kievit's reaction is "Shit." Her explanation:
+death root "spreads out from a central point", sending "colonies in every direction, and some of them take
+and some of them don't", and the ones that thrive send out more — "Then the Snarl is the center of it all",
+at least "around here", since she has never been to the centre of the continent and calls this "bad enough".
+It is "not any place I want to go, especially with people on their first patrol", but the squad pushes on:
+no lunch, no stopping for the night, and Arc's warning that they will arrive tired met with "That place is
+bad, Sandhurst. We can't leave civilians there longer than absolutely necessary." They follow the trail of
+the grav-trucks — crushed greenery, two rings of stones around fire pits, bark scraped off trees — until the
+signs end at a ravine thirty metres deep, which all three Tyros cross on their vectoring thrusters. The last
+light of the day is going as they reach the edge of the Snarl.
+
+**Matched already.** K'in and Neto as Vidako's two suns (`04-`); Coastside, Uptown and the bay (`11-` §3);
+Broadleaf Arms and the IZ (`09-` §2); Talon as Kievit's AI (`19-` §6); the Salamander Squad row and unit
+seventeen (`12-` §3); Calle Infierno and the Valley (`12-` §6); Skuld as the sim's scenario builder (`20-`
+§3); the death root and the Snarl (`06-` §2, `13-`); LeShaii telepathy as an EMP-proof comms network
+(`species/leshii.md` §3, which already cited 99); the migration of LeShaii pilots into the fleet's rations
+and logistics (`species/leshii.md` §7).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+
+| --- | --- | --- |
+
+| **Broadleaf IZ** | The complex, its housing, the bay bridge, the relays | `11-` §3, `09-` §2 |
+
+| **The IZ's location** | Across the bay from Coastside, on San Teodoro's coast | `11-` §3 |
+
+| **Medisynth Pharmaceuticals** | A pharmaceutical house with bioprospecting teams | `09-` §2 |
+
+| **The lost team's paperwork** | A filed route, rescue services, then Libby | `09-` §2, `12-` §3 |
+
+| **Squad composition and tactics** | Kievit as Salamander Actual, the triangle, C'rise in the middle | `12-` §3 |
+
+| **The extract plan** | First aid, Sakers on a signal, high ground | `12-` §3 |
+
+| **Sakers cannot enter the Snarl** | Crushed by the death root, unarmoured, no blades | `06-` §2, `12-` §3 |
+
+| **C'rise's ranges** | Ten or twenty metres; one to two hundred klicks with the crystals | `species/leshii.md` §3, `22-` §2 |
+
+| **The comms plan** | C'rise to Rain to Libby, an EMP-proof network | `12-` §3, `species/leshii.md` §3 |
+
+| **Skuld modelling LeShaii 'Mechs** | Kievit's request, Arc's "when we get back" | `20-` §3 |
+
+| **The Snarl defined** | The centre of the death-root spread, locally | `06-` §2 |
+
+| **Kievit's idioms** | "Klicks" corrected from kilometres; two tents | `22-` §2 |
+
+| **The ration trial** | Trial menu twenty-seven, for LeShaii troops in fleet | `species/leshii.md` §7 |
+
+| **Zombie-fly bedding** | Kevlar layer against ovipositors, on the equator | `13-` (Fauna) |
+
+| **Talon named** | Sensor processing beside Iceni and Lyra | `19-` §6 |
+
+| **The mole rats** | Arc's worry about the look of sleeping beside Cassie | `12-` §3, `12-` §8 |
+
+**Open, filed where the docs keep them.** Whether first-years are with Salamander Squad (`12-` §8); whether
+the unchassised **Medisynth** vehicle is Medisynth Pharmaceuticals' (`07-` §9).
+
+**Not added.** The author's note (the welcome to Thelcke, TinySri, Mike Frenkel, Balakay, Femboy, AI, David
+and Charles Harold, Patreon at chapter 119 and the twenty-chapter lead, the discord, the mech link and
+Victor Yanez's art, the admission that the chapter "had some adjustments made from when it hit Patreon" to
+line its events up with another strand, the new 'Mech design, and "it's totally not Arc's fault this time,
+right? Right?"), the advertisement (*Blood of Dragons*), and the dramatis personae's annotations — "Son of
+Camden Sandhurst and Audrey Pirotte Sandhurst, brother of Phoebe. Still a trouble magnet. AI: Iceni",
+"Daughter of Emperor Altair, sister of Prince Orion. Dangerous snuggles. AI: Lyra", "Second class cadet, RA
+for the year, and cousin of Beecher. Curse remains lol", "LeShaii third class cadet, psycher, and Cassie's
+roommate. Learning on the job"

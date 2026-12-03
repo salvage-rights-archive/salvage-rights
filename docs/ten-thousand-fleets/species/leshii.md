@@ -60,6 +60,13 @@ The core of the species, and the part with the most rules attached.
   confused mess". One mind in the room is easier than three (ch. 47).
 - **Range and familiarity.** It is easier to reach a mind she already knows and has linked with before (ch. 126).
   She can search a mountainside for a mind, but the search takes her attention away from everything else (ch. 100).
+- **Range, in figures.** Ch. 99 is the only place the numbers are given: unaugmented, **ten or twenty
+metres**; with the resonating crystals built into the Pulsar, "A thousand times that… Somewhere between a
+hundred and two-hundred kilometers"; and further again for a mind she already knows — "The better I know
+someone, the further out I can touch them" — up to a theoretical "anywhere on the planet" from orbit, which
+she has never tried. **The pairing is a split, recorded and not reconciled:** ch. 73 has the thousandfold
+factor turn five or six metres into five kilometres, ch. 99 has ten or twenty metres become one or two
+hundred.
 - **Permission.** The LeShaii agreed not to pry without permission as a condition of joining the Imperium (ch. 7).
   Imperial law on telepathic use is still being written and debated in the senate during the story (ch. 66).
 - **Shielding.** Telepathy can be defended against, and C'rise teaches it. Cassie spends months learning to
@@ -151,6 +158,10 @@ story, and their value to a fleet is the mech, the comms and the mind.
 The Imperium has no doctrine for fighting a psychic enemy, and says so: there was no way to fight the mind loose
 under the mountain until the LeShaii joined (ch. 129). A LeShaii consultant is now the default expert on anything
 telepathic (ch. 116, 126).
+
+- **Rations.** The fleet's feeding system is being widened for them: C'rise eats **trial menu
+twenty-seven**, artificial crabmeat included, which is "Part of the ongoing experiment to fit LeShaii troops
+into fleet" (ch. 99).
 
 ## 8. What this could add to the table
 

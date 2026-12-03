@@ -2963,3 +2963,98 @@ AI's opinion in a private exchange, and `19-` §6 attributes it rather than trea
 3. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8 (carried).
 
 4. Whether Cassie's room moved — `12-` §8 (carried from ch. 96).
+
+## 75. Chapter 99 (The Snarl), checked
+
+21 August 2848, the Snarl, Vidako. The patrol's second day in the jungle: the camp, a day's march on the
+Medisynth team's trail, and the edge of the Snarl at sundown. Arc's POV.
+
+**What it establishes.**
+
+- **C'rise's range, in figures** (`species/leshii.md` §3, `22-` §2). Ten or twenty metres unaugmented, a
+thousand times that with the crystals, further for a familiar mind, and a theoretical anywhere-on-the-planet
+from orbit.
+
+- **The squad's method** (`12-` §3). Kievit as Salamander Actual, the triangle formation, C'rise as the
+detector, the extract plan, and the Sakers meeting them halfway.
+
+- **Sakers against the Snarl** (`06-` §2). They cannot land in the death root: unarmoured and without plasma
+blades, they would be crushed.
+
+- **The Snarl itself** (`06-` §2). The centre of the death-root spread, locally at least, which is a sharper
+definition than the docs carried.
+
+- **Broadleaf Industrial Zone** (`11-` §3, `09-` §2). The complex, its company housing, the bay bridge to
+Coastside, and the relays that keep comms steady.
+
+- **Medisynth Pharmaceuticals** (`09-` §2). A bioprospecting corporation, and the paperwork trail that
+reached Libby.
+
+- **The comms plan** (`12-` §3, `species/leshii.md` §3). C'rise to Rain to Libby, and the observation that
+it is an EMP-proof network.
+
+- **Talon** (`19-` §6). Named and given the sensor work beside Iceni and Lyra.
+
+- **Camp practice** (`13-` Fauna, `species/leshii.md` §7, `22-` §2). The Kevlar bedding, the ration trial,
+and "klicks" as Kievit's idiom.
+
+**Matched already, and left alone.** K'in and Neto (`04-`, ch. 71); Uptown, Coastside and the spaceport bay
+(`11-` §3); the death root and the Snarl as a region (`06-` §2); C'rise's thousandfold factor and the Pulsar
+(`22-` §2, ch. 73); LeShaii telepathy as the fleet's comms answer (`species/leshii.md` §3, already citing
+ch. 99); Skuld as scenario builder (`20-` §3); the Salamander Squad and unit seventeen (`12-` §3); Calle
+Infierno in the Valley (`12-` §6); the zombie fly's habits (`13-` Fauna).
+
+**Judgement calls.**
+
+1. **The IZ was in the wrong place in our own reference and has been corrected.** `11-` §3's New Toledo row
+read "an airport with a press cordon, and Broadleaf's IZ outside it". No chapter in the capture places a
+Broadleaf IZ near New Toledo — the only mention of the complex is ch. 99, which puts it across the bay from
+Coastside on San Teodoro's coast, and `09-` §2 already had it outside San Teodoro. The clause is removed
+from the New Toledo row and the IZ given its own entry.
+
+2. **The range figures are a split, not a correction.** Ch. 73 has a thousandfold factor turn five or six
+metres into five kilometres; ch. 99 has ten or twenty metres become one or two hundred klicks. Both stay,
+and `species/leshii.md` §3 now says so explicitly rather than choosing one.
+
+3. **"Klicks" is recorded as Kievit's idiom.** She corrects C'rise's "kilometers" and says "We call them
+klicks while we're running around out here"; the docs keep kilometres in the figures and the aside in the
+cast row.
+
+4. **The mole rats line leaves the squad open.** Arc's worry about "a very bad look in front of the mole
+rats" implies first-years are somewhere in the picture, but the chapter puts four pilots in four 'Mechs and
+no other cadet on the ground, so the composition is filed open in `12-` §8 rather than decided.
+
+5. **"Lost its scientists to the death root" is not from this chapter.** `12-` §3's Salamander Squad row
+carried that from the chs 103–104 material compiled ahead of this sweep. Ch. 99 has the team missing,
+afraid, and at the edge of C'rise's range, and nothing more, so this pass adds only what ch. 99 says.
+
+6. **The day count is the chapter's own.** It calls the morning "their second day in the jungle" and heads
+the scene 21 August, with the patrol leaving on 19 August; the count is recorded as written and not
+renumbered.
+
+7. **Medisynth is filed as a corporation, not as a vehicle.** `07-` §9's unchassised medical vehicle and ch.
+99's pharmaceutical house share a name and nothing else on the page, so the corporation goes into `09-` §2
+and the question of whether it builds the vehicle goes to `07-` §9 as an open item.
+
+8. **The Broadleaf relays are capability, not crunch.** They explain steady comms along the coast and give
+no figures, so they stay in `11-` §3 with the site and out of `07-`.
+
+9. **Talon was already recorded, from ch. 135.** Ch. 99 is a year earlier than the chapter that first put it
+in the docs, so `19-` §6 now cites both and quotes the earlier naming.
+
+10. **Skuld's request is filed as a request.** Kievit wants LeShaii 'Mechs modelled in the sims and Arc
+answers "When we get back"; nothing on the page says it happened, so `20-` §3 records the ask.
+
+**Open, and where it now lives.**
+
+1. Whether first-years are with Salamander Squad — `12-` §8 (new).
+
+2. Whether the Medisynth medical vehicle is made by Medisynth Pharmaceuticals — `07-` §9 (new).
+
+3. What Milla caught on K2-155d — `11-` §10 (carried).
+
+4. Whether Amity Vogel went back to K2-155d for her husband — `11-` §10 (carried from ch. 98).
+
+5. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8 (carried).
+
+6. Whether Cassie's room moved — `12-` §8 (carried from ch. 96).

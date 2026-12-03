@@ -116,6 +116,13 @@ there: a colony of **death root**, a vine network that grabs vehicles and mechs 
   the story gives a table.
 - **A terrain feature.** It does not move or pursue. It waits where it is, which makes it an ambush marker and an
   objective guard rather than a unit with a movement phase.
+- **What the Snarl is, in the field.** Ch. 99 gives the shape of it: death root "spreads out from a central
+point", sending "colonies in every direction, and some of them take and some of them don't", and the
+colonies that thrive send out more — "Then the Snarl is the center of it all", at least "around here", since
+Kievit Red Crest has never been to the centre of the continent and calls this "bad enough". It is "not any
+place I want to go, especially with people on their first patrol". It is also where a **Saker cannot
+follow**: the rescue VTOLs would be crushed, being neither armoured like the 'Mechs nor fitted with plasma
+blades to cut themselves free.
 
 ## 3. The entity under Mount Tlāloqueh
 

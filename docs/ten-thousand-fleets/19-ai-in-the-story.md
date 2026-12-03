@@ -153,7 +153,7 @@ mechanism that blinds an AI to classified material can be used on it without war
 | Skuld | The academy (Fleet-built, third and youngest training AI; siblings at Luna and Morena) Ch. 94 has Kievit Red Crest refused permission to hook Skuld into a study room's holoprojectors for extra games — "Artificial Intelligences like Skuld aren't a toy, Red Crest" — in Professor DeVault's voice | 54, 94 |
 | Praetorian | Fletcher Radecki | 77 |
 | Whisper | Rain — reads her the adoption paperwork over her own ocular nerve, offering summary or detail, and is the calm voice through the panic: "It's a trauma response. Don't let yourself spiral. Just breathe." | 89 |
-| Talon | Kievit Red Crest | 135 |
+| Talon | Kievit Red Crest Ch. 99 is the first chapter to name it, and gives it the sensor work: the 'Mechs' optical sensors "combined with the data-processing abilities of Iceni, Lyra, and Talon - Kievit's artificial intelligence" turn a blazed trail into painted lines on the map. | 135, 99 |
 | Mafui'e | Ana Va'ai, "his cadet" — a male voice on the sim channel, who asks for simple terrain because she still has trouble over rough ground | 62 |
 | Sync | Christina Fortin | 66 |
 | Juno | The AI that knows where Jessica Morrow is: Lyra asks, and tells Cassie that "Juno informs me that Jessica is close enough to intervene". Whether Juno is Jessica's own AI or a second Imperial Guard system beside **Aegis** (ch. 121) is not stated | 38 |
