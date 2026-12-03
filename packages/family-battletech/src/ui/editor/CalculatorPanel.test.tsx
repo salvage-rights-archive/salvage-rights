@@ -244,10 +244,12 @@ describe("The cost cite line under Master Rules, Revised", () => {
     const catalog = await loadCatalog();
     const { unmount } = render(<CalculatorPanel record={{ ...record, editionId: "master-rules-revised" }} catalog={catalog} />);
     const box = within(screen.getByRole("region", { name: /and cost/ })).getByRole("checkbox", { name: /OmniMech/ });
-    const label = box.closest("label")?.textContent ?? "";
-    expect(label).not.toContain("1.25");
-    expect(label).toContain("quarter");
-    expect(label).toContain("before the final multiplier");
+    // The label is the short word, so it is not clipped in the side panel; the explanation is a hint the box is described by.
+    expect(box.closest("label")?.textContent).toBe("OmniMech");
+    const hint = document.getElementById(box.getAttribute("aria-describedby") ?? "")?.textContent ?? "";
+    expect(hint).not.toContain("1.25");
+    expect(hint).toContain("quarter");
+    expect(hint).toContain("before the final multiplier");
     unmount();
     render(<CalculatorPanel record={record} catalog={catalog} />);
     expect(within(screen.getByRole("region", { name: /and cost/ })).getByRole("checkbox", { name: /OmniMech/ }).closest("label")?.textContent).toContain("x 1.25");

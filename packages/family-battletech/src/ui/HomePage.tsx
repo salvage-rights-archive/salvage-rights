@@ -17,7 +17,8 @@ import type { AeroType } from "../data/aero";
 import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
-import { copyChassisToEdition, copyToEdition } from "../rules/copy-edition";
+import { copyChassisToEdition, copyState, copyToEdition, fitToEdition } from "../rules/copy-edition";
+import type { Lack } from "../rules/copy-edition";
 import { configurationTitle, newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
 import { battleValueOf, figureText } from "../rules/battle-value";
 import { unitCost } from "../rules/cost";
@@ -62,6 +63,7 @@ import type { FamilyStorage, SavedEntry } from "./storage";
 import emptyBay from "../artwork/empty-bay.jpg";
 import GamePicture from "./GamePicture";
 
+const CATALOG_FAILED = "We could not load the equipment list, so the copy cannot be made. Try again.";
 const MAX_IMPORT_BYTES = 1024 * 1024;
 /** This page lists the Classic designs only; Gothic ones are on the Gothic home. */
 const classicOnly = (entries: SavedEntry[]) => entries.filter((entry) => entry.game === "classic");
@@ -250,14 +252,23 @@ export default function HomePage() {
 
   /** Opens the copy dialog for a saved unit: the catalog is needed to say what the other edition lacks. */
   const askCopy = async (name: string, unit: { record: MechRecord } | { chassis: OmniChassis }) => {
-    const loaded = catalog ?? (await loadCatalog());
-    setCatalog(loaded);
+    let loaded = catalog;
+    if (!loaded) {
+      const got = await attempt(CATALOG_FAILED, async () => {
+        loaded = await loadCatalog();
+      });
+      if (!got || !loaded) return;
+      setCatalog(loaded);
+    }
     setCopying({ name, editionId: "record" in unit ? unit.record.editionId : unit.chassis.editionId, unit, catalog: loaded });
   };
-  const copyLacks = (target: string) => {
-    if (!copying) return [];
-    return "record" in copying.unit ? copyToEdition(copying.unit.record, target, copying.catalog).lacks : copyChassisToEdition(copying.unit.chassis, target, copying.catalog).lacks;
-  };
+  const copyLacks = useCallback(
+    (target: string) => {
+      if (!copying) return [];
+      return "record" in copying.unit ? copyToEdition(copying.unit.record, target, copying.catalog).lacks : copyChassisToEdition(copying.unit.chassis, target, copying.catalog).lacks;
+    },
+    [copying],
+  );
   /** Makes the copy under the chosen edition, saves it, and opens it in the editor. */
   const copyTo = async (targetEditionId: string) => {
     if (!storage || !copying) return;
@@ -265,16 +276,23 @@ export default function HomePage() {
     setCopying(undefined);
     let id: string;
     let write: () => Promise<void>;
+    let from: string;
+    let lacks: Lack[];
     if ("record" in unit) {
-      const { record } = copyToEdition(unit.record, targetEditionId, forCopy);
+      const { record, lacks: missing } = copyToEdition(unit.record, targetEditionId, forCopy);
       id = record.id;
+      from = unit.record.editionId;
+      lacks = missing;
       write = () => storage.save(record);
     } else {
-      const { chassis } = copyChassisToEdition(unit.chassis, targetEditionId, forCopy);
+      const { chassis, lacks: missing } = copyChassisToEdition(unit.chassis, targetEditionId, forCopy);
       id = chassis.id;
+      from = unit.chassis.editionId;
+      lacks = missing;
       write = () => storage.saveOmni(chassis);
     }
-    if (await attempt(STORAGE_WRITE_FAILED, write)) void navigate(`${baseOf("classic")}/editor?id=${encodeURIComponent(id)}`);
+    // The new editor opens with a note that it is a copy and what the other edition lacks, as an import opens with its notes.
+    if (await attempt(STORAGE_WRITE_FAILED, write)) void navigate(`${baseOf("classic")}/editor?id=${encodeURIComponent(id)}`, { state: copyState(from, targetEditionId, lacks) });
   };
 
   const remove = async (id: string) => {
@@ -470,6 +488,7 @@ export default function HomePage() {
       setYear(made, yearTyped);
       if (eraChosen) made.era = eraChosen.id;
     }
+    fitToEdition(made);
     if (!(await attempt(STORAGE_WRITE_FAILED, () => ("base" in made ? storage.saveOmni(made) : storage.save(made))))) return;
     void navigate(`/battletech/classic/editor?id=${encodeURIComponent(made.id)}`);
   };
@@ -514,8 +533,8 @@ export default function HomePage() {
               used.add(next);
               return next;
             };
-            for (const record of library.mechs) await storage.save({ ...withLevel(record, catalog), id: idFor(record.id) });
-            for (const chassis of library.omnis) await storage.saveOmni({ ...chassis, id: idFor(chassis.id) });
+            for (const record of library.mechs) await storage.save(fitToEdition({ ...withLevel(record, catalog), id: idFor(record.id) }));
+            for (const chassis of library.omnis) await storage.saveOmni(fitToEdition({ ...chassis, id: idFor(chassis.id) }));
           });
           if (done && (await reload(storage))) say(`${plural(library.mechs.length + library.omnis.length, "design")} imported.`);
         }
@@ -526,13 +545,13 @@ export default function HomePage() {
         } else if ("chassis" in result) {
           const done = await attempt(STORAGE_WRITE_FAILED, async () => {
             const taken = (await storage.list()).some((e) => e.id === result.chassis.id);
-            await storage.saveOmni(taken ? { ...result.chassis, id: crypto.randomUUID() } : result.chassis);
+            await storage.saveOmni(fitToEdition(taken ? { ...result.chassis, id: crypto.randomUUID() } : result.chassis));
           });
           if (done && (await reload(storage))) say("OmniMech imported.");
         } else {
           const done = await attempt(STORAGE_WRITE_FAILED, async () => {
             const taken = (await storage.list()).some((e) => e.id === result.record.id);
-            const record = withLevel(result.record, await loadCatalog());
+            const record = fitToEdition(withLevel(result.record, await loadCatalog()));
             await storage.save(taken ? { ...record, id: crypto.randomUUID() } : record);
           });
           if (done && (await reload(storage))) say("'Mech imported.");
@@ -563,7 +582,7 @@ export default function HomePage() {
         } else {
           const result = fromMtf(text, await loadCatalog(), edition, new Date().toISOString(), () => crypto.randomUUID());
           if (!result.ok) message = result.message;
-          else void navigate("/battletech/classic/editor", { state: { draft: result.record, notes: result.notes } });
+          else void navigate("/battletech/classic/editor", { state: { draft: fitToEdition(result.record), notes: result.notes } });
         }
       } catch {
         message = "We could not read that file.";
@@ -625,7 +644,7 @@ export default function HomePage() {
         {bookLine && <p className="bt-hint">{bookLine}</p>}
         {ruleset.rules === undefined && (
           <p className="bt-hint">
-            Both editions build from the TechManual; the Core Rulebook publishes no construction rules. They differ in the play
+            The two current editions build from the TechManual; the Core Rulebook publishes no construction rules. They differ in the play
             book the sheet and the rules check cite.
           </p>
         )}

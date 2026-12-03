@@ -2,7 +2,9 @@ import { useCallback, useEffect, useState } from "react";
 import type { FormEvent } from "react";
 import { Link, useNavigate } from "react-router";
 import { editionName } from "../data/editions";
+import { asksLevels, rulesetOf } from "../data/rulesets";
 import { loadCatalog } from "../rules/catalog";
+import { fitToEdition, importEdition } from "../rules/copy-edition";
 import { DEFAULT_LEVEL, levelRow } from "../rules/levels";
 import { UNIT_TYPE_OF, fromMordel, importOmniSet, importOmniSingle, omniFacts, parseMordelRef } from "../rules/mordel";
 import type { OmniImport } from "../rules/mordel";
@@ -145,12 +147,13 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
           setProblem(fetched.message);
           return;
         }
-        const edition = await storage.getEdition();
+        const stored = await storage.getEdition();
         const now = new Date().toISOString();
         const newId = () => crypto.randomUUID();
         if (unitType === "pm") {
           // A ProtoMech is its own kind of record, kept in its own store and opened in the ProtoMech editor.
-          const made = fromMordelProto(fetched.value, catalog, edition, now, newId);
+          const place = importEdition(stored, "protomech");
+          const made = fromMordelProto(fetched.value, catalog, place.editionId, now, newId);
           if (!made.ok) {
             setProblem(made.message);
             return;
@@ -158,7 +161,7 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
           const proto = made.record;
           const protoStorage = await openProtoStorage();
           if (!(await attempt(STORAGE_WRITE_FAILED, () => protoStorage.save(proto)))) return;
-          void navigate(editorHref(proto.id), { state: { notes: [`Rules level set to ${levelRow(proto.rulesLevel ?? DEFAULT_LEVEL).label}, the lowest level that accepts everything this design uses.`, ...made.notes] } });
+          void navigate(editorHref(proto.id), { state: { notes: [...(place.note ? [place.note] : []), `Rules level set to ${levelRow(proto.rulesLevel ?? DEFAULT_LEVEL).label}, the lowest level that accepts everything this design uses.`, ...made.notes] } });
           return;
         }
         const facts = omniFacts(fetched.value);
@@ -175,11 +178,23 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
           } else mtfNote = "Mordel gave no .mtf file for this unit, so the arm actuators are worked out from the equipment instead.";
           setStatus("");
         } else mtfNote = "The .mtf file is not read for OmniMechs yet, so the arms come from Mordel's figures alone.";
-        const result = fromMordel(fetched.value, catalog, edition, now, newId, unitType, mtf);
+        // The stored edition, unless it does not build this kind of unit (an IndustrialMech, say): then the default edition, and the notes say so.
+        let edition = stored;
+        let result = fromMordel(fetched.value, catalog, edition, now, newId, unitType, mtf);
         if (!result.ok) {
           setProblem(result.message);
           return;
         }
+        const place = importEdition(edition, facts.omni ? "omnimech" : result.record.unitType ?? "mech");
+        if (place.editionId !== edition) {
+          edition = place.editionId;
+          result = fromMordel(fetched.value, catalog, edition, now, newId, unitType, mtf);
+          if (!result.ok) {
+            setProblem(result.message);
+            return;
+          }
+        }
+        if (place.note) result.notes.unshift(place.note);
         if (mtfNote) result.notes.push(mtfNote);
         if (facts.omni) {
           // An OmniMech: a [BASE] unit and its variants become one chassis. Any unit that cannot be had is left out with a note; with no
@@ -230,15 +245,16 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
           }
           setStatus("");
           if (mtfNote) made.notes.push(mtfNote);
-          const chassis = made.chassis;
+          if (place.note) made.notes.unshift(place.note);
+          const chassis = fitToEdition(made.chassis);
           if (!(await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni(chassis)))) return;
           void navigate(`/battletech/classic/editor?id=${encodeURIComponent(chassis.id)}`, { state: { notes: made.notes } });
           return;
         }
-        const record = result.record;
+        const record = fitToEdition(result.record);
         if (!(await attempt(STORAGE_WRITE_FAILED, () => storage.save(record)))) return;
         void navigate(`/battletech/classic/editor?id=${encodeURIComponent(result.record.id)}`, {
-          state: { notes: [`Rules level set to ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL).label}, the lowest level that accepts everything this design uses.`, ...result.notes] },
+          state: { notes: [...(asksLevels(rulesetOf(record.editionId)) ? [`Rules level set to ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL).label}, the lowest level that accepts everything this design uses.`] : []), ...result.notes] },
         });
       } catch {
         setStatus("");

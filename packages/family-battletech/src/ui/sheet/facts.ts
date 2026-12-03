@@ -1,6 +1,6 @@
 // The words and figures the record sheet prints for a 'Mech, worked out once so the drawing and the screen reader's copy
 // of the sheet say the same thing.
-import { bvLabel, editionName } from "../../data/editions";
+import { ALL_EDITIONS, bvLabel, editionName } from "../../data/editions";
 import { DAZZLE, HANDLER } from "../../data/gothic";
 import { SHEET_HEAT_SINKS, TECH_BASE_NAMES } from "../../data/sheet";
 import { ammoLines, ammoSlotLabels, inventoryLines } from "../../rules/catalog";
@@ -112,6 +112,12 @@ export function withDazzle(lines: InventoryLine[]): InventoryLine[] {
   });
 }
 
+/** The edition's line on the sheet: its name, and, under an edition with a book of its own, the book's printing too. */
+function editionLine(editionId: string, ruleset: ReturnType<typeof rulesetOf>): string {
+  const printing = ruleset.rules === undefined ? undefined : ALL_EDITIONS.find((e) => e.id === editionId)?.books.find((b) => b.role === "play")?.printing;
+  return printing === undefined ? editionName(editionId) : `${editionName(editionId)} (${printing})`;
+}
+
 export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazzle?: boolean } = {}): SheetFacts {
   const ruleset = rulesetOf(record.editionId);
   const gothic = ruleset.game === "gothic";
@@ -168,7 +174,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     tons: String(record.tons),
     frankenmech: record.frankenmech !== undefined,
     techBase: Object.hasOwn(TECH_BASE_NAMES, record.techBase) ? (TECH_BASE_NAMES[record.techBase] ?? record.techBase) : record.techBase,
-    edition: editionName(record.editionId),
+    edition: editionLine(record.editionId, ruleset),
     bvLabel: bvLabel(record.editionId, mechTypeOf(record).id),
     level: asksLevels(ruleset) ? levelRow(record.omni ? configurationLevel(record, catalog) : levelOfRecord(record, catalog), ruleset).label : undefined,
     year: record.year === null ? undefined : String(record.year),
