@@ -30,8 +30,6 @@ export interface VehicleCost {
   unpriced: { name: string; why: string }[];
 }
 
-/** Sponsons are priced 4,000 a ton of the pair (Maximum Tech, Revised p. 88). */
-const SPONSON_PER_TON = 4_000;
 const money = (x: number): string => String(Math.round(x * 1000) / 1000).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 
 export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { omni?: boolean } = {}): VehicleCost {
@@ -74,8 +72,8 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
   if (turret > 0) add("Turret", VEHICLE_COST.turretPerTon * turret, `${money(VEHICLE_COST.turretPerTon)} x ${String(turret)} t`);
   // A second turret and a chin turret cost as the first, 5,000 a ton of the turret; a pair of sponsons 4,000 a ton of the pair (Maximum Tech, Revised p. 88).
   if (level3 !== undefined) {
-    const at: BookPage = { book: level3.book, page: 88 };
-    for (const [label, tons, each] of [["Second turret", extraTurretTons(record, catalog, "t2"), VEHICLE_COST.turretPerTon], ["Chin turret", extraTurretTons(record, catalog, "ch"), VEHICLE_COST.turretPerTon], ["Sponson turrets", sponsonTons(record, catalog), SPONSON_PER_TON]] as const) {
+    const at: BookPage = { book: level3.book, page: level3.turrets.costPage };
+    for (const [label, tons, each] of [["Second turret", extraTurretTons(record, catalog, "t2"), VEHICLE_COST.turretPerTon], ["Chin turret", extraTurretTons(record, catalog, "ch"), VEHICLE_COST.turretPerTon], ["Sponson turrets", sponsonTons(record, catalog), level3.turrets.sponsonPerTon]] as const) {
       if (tons > 0) add(label, each * tons, `${money(each)} x ${String(tons)} t`, at);
     }
   }

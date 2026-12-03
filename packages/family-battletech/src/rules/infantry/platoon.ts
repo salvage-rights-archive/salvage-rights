@@ -386,6 +386,8 @@ export interface InfantryCost {
   unpriced: string[];
   /** Under an edition whose book lists fixed platoon types: the book and page of the table that prices this platoon (Maximum Tech's for a Level Three type or special equipment). */
   cite?: { book: string; page: number };
+  /** Where the equipment priced beside it is printed, when the platoon carries any. */
+  optionCite?: { book: string; page: number };
 }
 const priceNumber = (row: EquipmentRow | undefined): number | undefined => {
   const found = row ? priceOf(row) : undefined;
@@ -401,7 +403,7 @@ export function infantryCost(record: InfantryRecord, catalog: Catalog): Infantry
   const units = listedUnits(ruleset);
   if (units && ruleset.rules) {
     const listed = listedInfantryCost(record, units, ruleset.rules.cost, catalog);
-    return { total: listed.total ?? 0, perTrooper: 0, notes: listed.lines.map((l) => l.what), unpriced: listed.total === undefined ? (listed.unpriced.length > 0 ? listed.unpriced : ["the platoon type"]) : [], cite: listed.cite };
+    return { total: listed.total ?? 0, perTrooper: 0, notes: listed.lines.map((l) => l.what), unpriced: listed.total === undefined ? (listed.unpriced.length > 0 ? listed.unpriced : ["the platoon type"]) : [], cite: listed.cite, ...(listed.optionCite === undefined ? {} : { optionCite: listed.optionCite }) };
   }
   const p = platoonOf(record, catalog);
   const notes: string[] = [];
