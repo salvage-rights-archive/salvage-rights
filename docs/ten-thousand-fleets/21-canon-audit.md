@@ -2213,3 +2213,43 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 4. What Arc does with his emperor's command.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
+
+## 59. Chapter 83 (The Duel on Chel II: Into the Deeps), checked
+
+18 May 2848. The duel's first half: an approach flown on a fuel budget, one exchange at the north entrance, a second in Buried Mountain Cavern, and a retreat into the unmapped Deeps.
+
+**What it establishes.**
+
+- **The closures** (`11-` §4). Ten kilometres for combatants, thirty-six for traffic with violators fired upon, and three media satellites squatting outside it.
+- **The fuel asymmetry** (`11-` §4). One tonne against eight; a three-second 3.5 g burn; 95 per cent in, 91 per cent down.
+- **The ground's names** (`04-` §5). The sinkhole and its three entrances, Exley Gap, Buried Mountain Cavern, Dead Man's Drop.
+- **The salvaged shield** (`07-`). Ceramic plates and composite metal foam, built by a first-year tech.
+- **The Karabela's fit** (`07-`). Two Centauran heavy lasers, twenty-four MIRV short-range missiles.
+- **Crow's Foot detail** (`07-` §7.5). Pairs, and seismic, acoustic and infrared fusing.
+- **Chaff, flares and jamming** (`07-`). The dipoles' size, the flare chemistry, the jammer's trick.
+- **The AI weapons ban** (`19-` §5). The Imperium's law, quoted in the cockpit.
+- **Radecki's kill shot and his offer** (`22-`). A laser over the cockpit, and "One girl isn't worth dying, mole-rat".
+
+**Matched already, and left alone.** The Deeps and the first chamber (`04-`, `11-`, ch. 82); the overwatch's rules (`11-`, ch. 82); the Karabela (`07-`, ch. 66); Crow's Foot as a mech mine (`07-` §7.5); chaff and flares as a Kestrel fit (`07-`); the IMT plasma shield (`09-`, `02-`); the AI weapons ban (`19-` §5); "mole-rat" (`13-`); the skinsuit (`07-`, ch. 82).
+
+**Judgement calls.**
+
+1. **Two exclusion radii, two purposes.** Ch. 82's ten kilometres keeps other craft away from the combatants and halts the duel; ch. 83's thirty-six kilometres keeps all traffic out of the site and is enforced with fire. `11-` §4 records them as two separate closures rather than one rule with two numbers.
+2. **Fuel is reported as the text reports it.** Percentages and the single tonne are kept; no tank capacity, burn rate or range is derived beyond them.
+3. **The 3.5 g burn sits inside Arc's 5.1 g tolerance** (`08-`), and nothing is inferred about a limit the chapter does not test.
+4. **The Kestrel's ten g and Radecki's seven are different numbers.** One is the airframe's acceleration, the other the tolerance Jessica's training data shows; `11-` says which is which.
+5. **The twenty-two-metre entrance is the mech's own size**, not a stated clearance margin, so no squeeze rule is derived from it.
+6. **Exley's disappearance is a map's story.** The crevice is named for an explorer who never came back; the docs record the name and the tale without inventing a body.
+7. **The mines' fusing is hardware, not a bonus.** Seismic, acoustic and infrared acquisition is recorded as what the round does; no targeting modifier is added to the game's tables on the strength of it.
+8. **The AI weapons ban was already canon** (`19-` §5, and the audit's earlier line). Ch. 83 anchors it in a cockpit, and the docs add the anchor rather than a new rule.
+9. **"Shot to kill" is Iceni's reading**, and the docs attribute it to her rather than to the narration.
+10. **The chapter ends with Arc retreating.** No result is recorded, and the log says so; the verdict belongs to the next chapter.
+
+**Open.**
+
+1. Who wins.
+2. Whether the shield can be replaced.
+3. What the media footage shows.
+4. What is down Dead Man's Drop.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
