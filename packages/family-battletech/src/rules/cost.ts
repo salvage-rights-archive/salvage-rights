@@ -14,6 +14,7 @@ import {
   GYRO_COST,
   HEAT_SINK_COST,
   INDUSTRIAL_COST,
+  JUMP_BOOSTER_COST,
   JUMP_JET_COST,
   LIFE_SUPPORT_COST,
   MASC_COST,
@@ -254,6 +255,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   const masc = mascOf(record, items);
   if (masc.named && masc.mounts.length === 0) skip(`Myomer "${chassis.myomer}"`, "MASC is named but not mounted, so its weight and price are not known");
   const jets = new Map<string, Mount[]>();
+  const boosters: Mount[] = [];
   const pricedOnce = new Set<string>();
   for (const { mount, row, tons: mountTons } of items) {
     // A fixed-count item (partial wing, talons, blue shield) is bought once, at the weight of all its mounts together.
@@ -293,6 +295,10 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       else jets.set(kind, [...(jets.get(kind) ?? []), mount]);
       continue;
     }
+    if (stemOf(row.id) === "mechanical-jump-booster") {
+      boosters.push(mount); // priced once for the set, after the walk
+      continue;
+    }
     if (stemOf(row.id) === "masc") {
       if (itemTons === undefined || !Number.isFinite(chassis.engine.rating)) skip(mount.name, "its weight or the engine rating is not known", row.id);
       else add(equipment, mount.name, mascCost(chassis.engine.rating, itemTons), `${money(MASC_COST.perRatingTon)} x ${chassis.engine.rating} x ${itemTons}`, MASC_COST);
@@ -329,6 +335,12 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   if (clanStructure(record)) {
     const price = priceOf({ id: "case-clan" } as EquipmentRow);
     if (price && typeof price.price === "number") for (const loc of explosiveLocations(items)) add(equipment, `CASE (${loc})`, price.price, money(price.price), price);
+  }
+  if (boosters.length > 0) {
+    // The set is bought once, at the Jumping MP the player chose (the same on every leg).
+    const mp = Math.max(...boosters.map((b) => b.amount ?? catalog.byId(b.equipmentId ?? "")?.amount?.min ?? 1));
+    if (tonsKnown) add(equipment, "Mechanical jump boosters", JUMP_BOOSTER_COST.perTonMpSquared * tons * mp * mp, `${money(JUMP_BOOSTER_COST.perTonMpSquared)} x ${tons} x ${mp}^2`, JUMP_BOOSTER_COST);
+    else skip("Mechanical jump boosters", "the tonnage is not a positive number");
   }
   const amplifiers = weightLine(record, catalog, "Power amplifiers");
   if (amplifiers !== null && amplifiers > 0) add(equipment, "Power amplifiers", INDUSTRIAL_COST.amplifierPerTon * amplifiers, `${money(INDUSTRIAL_COST.amplifierPerTon)} x ${amplifiers}`, INDUSTRIAL_COST);

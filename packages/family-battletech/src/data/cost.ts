@@ -169,6 +169,8 @@ export const JUMP_JET_COST: Sourced & { rows: Record<string, { perJetSquared: nu
   // A prototype improved jump jet is built as a standard jump jet (IO:AE p.97) and no cost table prints a price of its own, so it takes the standard jet's.
   rows: { standard: { perJetSquared: 200 }, improved: { perJetSquared: 500 }, "prototype improved": { perJetSquared: 200 }, umu: { perJetSquared: 200 } },
 };
+/** Mechanical jump boosters: 150 x the unit tons x the Jumping MP squared, for the set (TO:AUE printed p.223, the note to the Heavy Weapons and Equipment Construction Data table, whose cost column for the row points to it). */
+export const JUMP_BOOSTER_COST: Sourced & { perTonMpSquared: number } = { cite: { book: TO, page: 223 }, checked: "page", perTonMpSquared: 150 };
 /** MASC: 1,000 x engine rating x MASC tons (printed p.278; errata v8.0 corrects the printed "Engine Tonnage" to "Engine Rating"). */
 export const MASC_COST: Sourced & { perRatingTon: number } = { cite: { book: TM, page: 278 }, checked: "page", perRatingTon: 1_000 };
 /** Heat sinks of a fusion-engined 'Mech (printed p.278): singles cost for those over the engine's 10; doubles cost for all of them. */
