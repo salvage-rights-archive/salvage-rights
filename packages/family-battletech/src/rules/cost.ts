@@ -157,8 +157,11 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
 
   // Internal structure (a tripod's costs more)
   const heavySuper = superheavyOf(record) !== undefined;
-  const heavyPrice = heavySuper ? own(SUPERHEAVY_COST.structurePerTon, chassis.structure) : undefined;
-  const structure = heavySuper ? (heavyPrice === undefined ? undefined : { perTon: heavyPrice, cite: SUPERHEAVY_COST.cite }) : own(STRUCTURE_COST.rows, chassis.structure);
+  // The superheavy table prints one row for a type; a Clan type it has no row of its own for takes that row, as on a standard 'Mech.
+  const heavyOwn = heavySuper ? own(SUPERHEAVY_COST.structurePerTon, chassis.structure) : undefined;
+  const heavyShared = heavySuper && heavyOwn === undefined && chassis.structure.endsWith("-clan") ? own(SUPERHEAVY_COST.structurePerTon, chassis.structure.slice(0, -"-clan".length)) : undefined;
+  const heavyPrice = heavyOwn ?? heavyShared;
+  const structure = heavySuper ? (heavyPrice === undefined ? undefined : { perTon: heavyPrice, cite: SUPERHEAVY_COST.cite, assumed: heavyShared !== undefined }) : own(STRUCTURE_COST.rows, chassis.structure);
   if (structure && tonsKnown) {
     const factor = special?.structureFactor ?? 1;
     if (structure.assumed) assume(`Internal structure "${chassis.structure}"`);
