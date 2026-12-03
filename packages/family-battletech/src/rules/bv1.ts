@@ -39,7 +39,7 @@ import { armorPoints, equipmentItems, heatSinkCapacity, jumpMP as jumpJets, masc
 import type { Item } from "./walk";
 
 /** Target Movement Modifier of a unit that moved this many hexes (the Attack Modifiers Table, p. 33). */
-function movementModifier(hexes: number): number {
+export function movementModifier(hexes: number): number {
   return TARGET_MOVEMENT.bands.find((band) => hexes <= band.upTo)?.modifier ?? 0;
 }
 
@@ -55,6 +55,20 @@ export function speedFactor1(total: number): number {
 export function skillMultiplier1(pilot: PilotSkills): number {
   const clamp = (n: number) => Math.min(7, Math.max(0, Math.round(n)));
   return SKILL_MULTIPLIER.rows[clamp(pilot.gunnery)]?.[clamp(pilot.piloting)] ?? 1;
+}
+
+/** Artemis-capable ammunition is worth the per-ton figure of the launcher it feeds (p. 131, note B): the standard launchers of its families on the unit (`launcherIds`). When they differ, or
+ * there is none, which launcher the bin feeds is not known, and the answer is the reason it stays unvalued. Both the 'Mech and the vehicle calculation read it. */
+export function artemisAmmoBv(feeds: readonly string[], launcherIds: readonly string[], unit = "'Mech"): number | string {
+  const figures = new Set<number>();
+  for (const id of launcherIds) {
+    const family = /^([a-z]+)-\d+-(is|clan)$/.exec(id)?.[1];
+    const figure = family !== undefined && feeds.includes(family) ? bv1Entry(id)?.ammoBv : undefined;
+    if (figure !== undefined) figures.add(figure);
+  }
+  if (figures.size === 0) return `no launcher on this ${unit} for it to feed that the tables of ${BV1_BOOK} give an ammunition figure for (p. ${String(ARTEMIS_AMMO.page)})`;
+  if (figures.size > 1) return `the launchers it could feed have different ammunition figures a ton (${[...figures].sort((a, b) => a - b).join(", ")}), so which one the bin feeds is not on the record (p. ${String(ARTEMIS_AMMO.page)})`;
+  return [...figures][0] ?? 0;
 }
 
 const heatMultiplier = (id: string): number => {
@@ -220,26 +234,13 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   const linked = weapons.filter((w) => TARGETING_COMPUTER.linked.some((pattern) => pattern.test(w.item.row.id)));
   const targetingComputer = has(TARGETING_COMPUTER.ids) ? linked.reduce((sum, w) => sum + effective(w), 0) * TARGETING_COMPUTER.share : 0;
 
-  // Artemis-capable ammunition is worth the per-ton figure of the launcher it feeds (p. 131, note B): the standard launchers of its families on the record. When they differ, or
-  // there is none, which launcher the bin feeds is not known, and it stays unvalued.
-  const artemisAmmoBv = (feeds: readonly string[]): number | string => {
-    const figures = new Set<number>();
-    for (const w of weapons) {
-      const family = /^([a-z]+)-\d+-(is|clan)$/.exec(w.item.row.id)?.[1];
-      const figure = family !== undefined && feeds.includes(family) ? bv1Entry(w.item.row.id)?.ammoBv : undefined;
-      if (figure !== undefined) figures.add(figure);
-    }
-    if (figures.size === 0) return `no launcher on this 'Mech for it to feed that the tables of ${BV1_BOOK} give an ammunition figure for (p. ${String(ARTEMIS_AMMO.page)})`;
-    if (figures.size > 1) return `the launchers it could feed have different ammunition figures a ton (${[...figures].sort((a, b) => a - b).join(", ")}), so which one the bin feeds is not on the record (p. ${String(ARTEMIS_AMMO.page)})`;
-    return [...figures][0] ?? 0;
-  };
   let ammunition = 0;
   for (const { mount, row, tons } of items) {
     if (row.kind !== "ammunition" || DEFENSIVE_AMMO_STEMS.includes(stemOf(row.id).replace(/-half$/, ""))) continue;
     const entry = bv1AmmoEntry(row.id);
     if (entry) ammunition += entry.ammoBv * binTons(tons);
     else if (stemOf(row.id).replace(/-half$/, "") === ARTEMIS_AMMO.stem) {
-      const figure = artemisAmmoBv(row.feeds ?? []);
+      const figure = artemisAmmoBv(row.feeds ?? [], weapons.map((w) => w.item.row.id));
       if (typeof figure === "number") ammunition += figure * binTons(tons);
       else unvalued.push({ mountId: mount.id, name: mount.name, why: figure });
     } else unvalued.push({ mountId: mount.id, name: mount.name, why: WHY_NONE });

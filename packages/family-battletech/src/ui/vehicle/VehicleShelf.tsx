@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
-import { vehicleBv } from "../../rules/vehicle/bv";
+import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
 import { motiveRowOf } from "../../rules/vehicle/vehicle";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import { vehicleEditorHref, vehicleSheetHref } from "./routes";
@@ -76,7 +76,7 @@ export default function VehicleShelf() {
                 <strong>{name}</strong>
                 {record ? (
                   <>
-                    <span className="bt-row__credit">{`${motiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, ${bvLabel(record.editionId, "vehicle")} ${vehicleBv(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
+                    <span className="bt-row__credit">{`${motiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, ${bvLabel(record.editionId, "vehicle")} ${vehicleBattleValue(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
                     <span className="bt-row__credit">
                       <VehicleOfficialBadge record={record} />
                     </span>

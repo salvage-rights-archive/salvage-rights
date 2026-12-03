@@ -131,6 +131,24 @@ export const PHYSICAL = {
 export const ARTILLERY_STEMS = C3.artillery;
 
 // ---------------------------------------------------------------------------------------------------------------------------------
+// Combat vehicles (pp. 154-155, 158): the steps that differ from a 'Mech's
+// ---------------------------------------------------------------------------------------------------------------------------------
+/** The Vehicle Type Modifiers Table (p. 154), by motive type id: tracked 0.8, wheeled 0.7, hover 0.6, VTOL 0.4, and 0.5 for surface vessels, hydrofoils and submarines ("Naval"). A motive type not here
+ * (the book's Vehicle Table has none besides these) has no modifier. */
+export const VEHICLE_TYPE_MODIFIER = {
+  page: 154,
+  values: { tracked: 0.8, wheeled: 0.7, hover: 0.6, naval: 0.5, hydrofoil: 0.5, submarine: 0.5, vtol: 0.4 } as Record<string, number>,
+};
+/** A vehicle's Defensive Battle Rating adds its armor factor once and half its internal structure points, the turret's and rotor's included (p. 154), and nothing for tonnage. */
+export const VEHICLE_DEFENSIVE = { page: 154, armorFactor: 1, structureFactor: 0.5 };
+/** Equipment a vehicle's Defensive Battle Rating counts (p. 154): anti-missile systems with their ammunition and ECM suites; the anti-personnel pod is not named for a vehicle, so it is offensive equipment. */
+export const VEHICLE_DEFENSIVE_STEMS = ["ams", "guardian-ecm-suite", "ecm-suite"];
+/** A VTOL's Target Movement Modifier is the one for jumping (p. 59, and p. 154's "bonuses for VTOL movement capability"): 1 more than the hexes alone give. */
+export const VEHICLE_VTOL = { page: 59 };
+/** Items with no BV of their own on a vehicle: cargo space changes neither the damage it deals nor its survival, and the book counts only what does (p. 152). */
+export const VEHICLE_NO_BV = { page: 152, stems: ["cargo-standard"] };
+
+// ---------------------------------------------------------------------------------------------------------------------------------
 // Weapons and equipment (pp. 156-158)
 // ---------------------------------------------------------------------------------------------------------------------------------
 export type Bv1Row = readonly [key: string, bv: number, ammoBv?: number, oneShotBv?: number];

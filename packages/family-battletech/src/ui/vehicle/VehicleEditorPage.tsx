@@ -6,7 +6,7 @@ import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import type { Finding } from "../../rules/checks";
 import { checkVehicle } from "../../rules/vehicle/checks";
-import { vehicleBv } from "../../rules/vehicle/bv";
+import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
 import { vehicleCost } from "../../rules/vehicle/cost";
 import { vehicleTally } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
@@ -211,7 +211,7 @@ function Editor({ initial, catalog, storage }: { initial: VehicleRecord; catalog
 
 /** Battle Value and cost, with the steps. */
 function FiguresPanel({ record, catalog }: { record: VehicleRecord; catalog: Catalog }) {
-  const bv = useMemo(() => vehicleBv(record, catalog), [record, catalog]);
+  const bv = useMemo(() => vehicleBattleValue(record, catalog), [record, catalog]);
   const cost = useMemo(() => vehicleCost(record, catalog), [record, catalog]);
   const [open, setOpen] = useState(false);
   return (
