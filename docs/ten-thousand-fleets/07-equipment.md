@@ -24,6 +24,7 @@ off — see §12. All modules are **on by default**.
 | Combat knife, bayonet | Fixed bayonets on Na'xir rifles; cadet blades in the duel | statted as `combat-knife` (AP 1, melee) | 55, 84 |
 | Armoured formalwear | A formal corset rated to stop a flechette rifle at the core | statted as `armoured-formalwear` (torso AV 3) | 27–34 |
 | Imperial Guard scanner | Handheld sweep that does three jobs: a **magnetic field detector** for GPS trackers, a **radio-frequency scan** for transmissions, and **infrared** for hidden cameras. Jessica runs one over a study room and calls it clean in under a minute | recorded, no stat | 44 |
+| Imperial Intelligence counter-surveillance device | A pocket unit doing three jobs at once: **white noise** to interfere with audio-recording, **jammers** to prevent transmissions, and a **charged crystal** "courtesy of our new LeShaii citizens, to force away any telepathic observers". Yarborough sets it on the commandant's desk and calls the result privacy; C'rise, reaching Arc through a blocked network, feels it as a spike of pain and a withdrawal | recorded, no stat | 74 |
 | Field medical kit | Corpsmen and Medisynth vehicles; the story's casualty care is vehicle-mounted | statted as `field-medical-kit` | 99–104 |
 | Emergency oxygen | Every mech carries a five-litre tank and converter: forty-eight hours sealed or submerged | folded into scenario rules | 55 |
 

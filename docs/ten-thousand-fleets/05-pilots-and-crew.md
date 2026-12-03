@@ -79,6 +79,7 @@ These are mutually exclusive, because the setting's psychics do not take AI cybe
   is +1 Gunnery with a sensor lock. The base figure stays on the sheet and the effective figure is shown beside it.
 - Choosing a psychic power clears any implant; choosing an implant clears any power. The model enforces this, so an
   illegal combination cannot be saved.
+- **Telepathy reaches past a network block, and a jammer stops it.** Ch. 74 is the worked case: the academy has blocked "all messages carried through the school network to your AI", and C'rise reaches Arc anyway — "faintly, as if from a great distance, echoing like voices bouncing in a cavern", some of the echoes in a language Arc does not know, and the effort of focusing "almost hurt". Her instruction is not to fight it: "Just try to let it happen without fighting, and that will make things easier." Against that, a **charged crystal** forces observers away (ch. 74; `07-equipment.md` §1), and it hurts the psychic at the far end. For a game that is a **range band and a jammer** — a mindlink that works across a blocked channel but not into a warded room — and not a line-of-sight power.
 
 Cybernetics are common; psychics are rare. The sheet does not roll for either. If a campaign wants rarity, the RPG
 layer is where it belongs.

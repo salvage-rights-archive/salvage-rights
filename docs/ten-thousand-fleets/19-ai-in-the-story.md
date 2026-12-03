@@ -104,6 +104,7 @@ is worth roughly a career-ending fine), and kept out of any claim of canon.
 | Project holograms and speak aloud through speakers | Skuld's projection; Iceni speaking over the comm channel in a simulated voice | 54, 135 |
 | Keep secrets from the host when ordered to | Both Arc and Iceni were told not to spoil a surprise | 135 |
 | Judge a commander's fitness, and say so | Ch. 72: Iceni tells Arc "I believe you would be justified in relieving her of duty, at this point", and then, when he hesitates, "But you have to" | 72 |
+| Take service of classified notice, and hold the clearance record | Ch. 74: Yarborough is "sending a form to your AI that you need to acknowledge" — the acknowledgement that Arc understands the classification and that sharing it is a crime — and it is served on **Iceni**, not on paper. The same AI is then ordered, on the record, to record the coming approach from Radecki. An AI's usefulness here is as a witness the Imperium controls and can blind | 74 |
 | Audit the pilot's loadout and call the trade-offs | Ch. 73: Lyra summarises the Pulsar for Cassie, objects that an all-ballistic loadout is "giving up a lot of range", and screams a missile lock the instant it happens | 73 |
 | Modify a referee's scenario from inside the pod | Ch. 73: C'rise's pod "works with my AI to add points of interaction to the default scenario" the instructor prepares | 73 |
 | Offer tactical advice and analysis | "Doubtful that he's suffered any substantial loss of capability yet"; the railgun recoil warning | 88, 135 |
