@@ -10,6 +10,9 @@ export interface Edition {
   name: string;
   books: { role: "play" | "construction"; title: string; printing: string; errata?: string }[];
   unitTypes: { id: string; name: string; ready: boolean }[];
+  /** Set where `unitTypes` is the whole answer to "does this edition build it": an older edition or a game whose books build a few families. Absent: the edition builds every family the tool has,
+   * ready or not, and `unitTypes` only names the 'Mech types and families the new-unit form lists. */
+  ownUnitTypes?: true;
   /** Set once the edition's own Battle Value system is built: the ids of the unit types whose figure it works out, which is called "BV1". Any other unit type under the edition,
    * and every unit type under an edition without it, shows the TechManual's figure, "BV2". */
   battleValue?: readonly string[];
@@ -57,6 +60,7 @@ export const GOTHIC_EDITIONS: Edition[] = [
     name: "BattleTech: Gothic / TechManual",
     books: [{ role: "play", title: "BattleTech: Gothic", printing: "2025 box set rulebook" }, TECHMANUAL],
     unitTypes: UNIT_TYPES.filter((u) => u.id === "mech"),
+    ownUnitTypes: true,
   },
 ];
 // The older Classic editions, newest first. Each keeps its own book's figures and that book's errata; none borrows a later book's.
@@ -73,6 +77,7 @@ export const LEGACY_EDITIONS: Edition[] = [
     books: (["play", "construction"] as const).map((role) => ({ role, title: MASTER_RULES_REVISED_BOOK, printing: "FanPro 35000", errata: "1 October 2004" })),
     battleValue: ["mech", "omnimech", "vehicle"],
     unitTypes: UNIT_TYPES.filter((u) => ["mech", "omnimech", "vehicle", "protomech", "infantry"].includes(u.id)).map((u) => ({ ...u, ready: u.id === "mech" || u.id === "omnimech" || u.id === "vehicle" })),
+    ownUnitTypes: true,
   },
 ];
 /** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready. */
