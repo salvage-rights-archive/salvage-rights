@@ -2091,3 +2091,46 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 3. Whether the faculty could have stopped the duel.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's jokes.
+
+## 56. Chapter 80 (Up the Gravity Well), checked
+
+15 May 2848 — the last academy chapter, and a structural one: it closes the semester with three exams and a brutal simulation, then moves the whole cast off Vidako and reveals that the commandant is an ace.
+
+**What it establishes.**
+
+- **The spring exam week** (`12-` §6). 11–15 May by the Imperial Standard Calendar; four papers with the tablets locked by academy controls; grades carried out with the ships' data-packages.
+- **The pilot evaluation** (`12-` §6). A Saker drop from a hundred and fifty metres, a thirty-kilometre approach under paintball and laser fire from second years, and Estrada's winter training paying off.
+- **The applied-tactics final** (`12-` §6, `20-` §3). A Na'xir invasion off-gate, Chel and Pinnacle Station, two landings, the ducal guard's four machines, a 670,000-person denominator, one attempt, and a score computed from civilians saved.
+- **The swarm's arrival premise** (`06-` §1). DeVault's scenario assumes alternative FTL; the docs say plainly that the capture shows no such crossing.
+- **The Revenant Wolf** (`07-`). Sixty tons, custom, digitigrade with claws and toed feet, torso lasers, two plasma blades, and the ace of spades.
+- **Marlowe's identity** (`22-`). Raab before her marriage, full captain on taking the post, the Revenant Wolf, and Catalina.
+- **Catalina** (`22-`). The painter wife, the September show, and the name Marlowe took.
+- **New Toledo's population** (`11-` §2). Six hundred and seventy thousand, which is also the exam's denominator.
+- **The route to Chel** (`11-` §4). Saker, space elevator, Pinnacle Station, shuttle, forty-eight hours of low gravity.
+- **Arc's merit balance** (`08-`). 657 down to 157, with the retrovirus deferred to the next winter break.
+- **The AI's examination wall** (`19-` §5). Explicitly forbidden from helping during a paper.
+- **Milla's summer** (`22-`). The archaeological expedition and the reason a first year is on it.
+
+**Matched already, and left alone.** Unit seventeen, hangar 311 and the merit economy (`12-`, `08-`); the Saker (`01-`, `02-`); Estrada (`22-`, ch. 71); Skuld (`19-` §6); the swarm and the gate (`06-` §1); the ducal guard (`12-` §3); the Revenant Wolf's stat line (`12-` §7); Pinnacle Station (`11-` §3); New Toledo (`11-` §2); Lady Ren (`12-` §3).
+
+**Judgement calls.**
+
+1. **The off-gate arrival is an instructor's premise, not intelligence.** It is recorded in `06-` with DeVault's framing intact and a plain statement that no chapter confirms a swarm drive — the threat profiles in `06-` §6 are left as they are.
+2. **The Raab reveal was already in the docs.** The name Amelia Raab Marlowe came in with the later chapters' material; ch. 80 is where the serial discloses it, so the cast row now anchors the disclosure and the reason she hid it rather than presenting it as new information.
+3. **The Wolf's description and its stat sheet are both recorded.** The serial gives the frame, the blades and the torso lasers; the published sheet gives 4× 127 mm artillery, 4× Kotetsu claws and 2× plasma blades. Neither is read as contradicting the other, and `07-` says so.
+4. **The ace of spades is recorded, not explained.** The same mark appears on Beecher Red Crest's Blood Hawk miniature (ch. 79); the docs note the coincidence and file the question rather than assigning it to a pilot.
+5. **157 is arithmetic, not a stated figure.** The chapter gives 657 and "five hundred merits"; the balance is subtracted and marked as ours.
+6. **The exam score is checked.** 616,417 of 670,000 is 92.0 per cent, and the lowest pass, 435,500, is 65 per cent — both consistent with the text's own arithmetic, which Kievit states aloud.
+7. **"Two Spiked Terrors stomping on his skull" stays a simile.** It is not evidence about the creature's size or behaviour, and `13-`'s entry is untouched.
+8. **Grades travelling with ships is consistent with the setting's comms.** It matches the ch. 77 point that nothing from Chel reaches the planetary net, and no ansible is inferred.
+9. **The commandant's promotion is recorded as rank, not as a change of authority.** She is a full captain and the commandant; `11-` §5's rank ladder is not rewritten.
+10. **Milla's expedition is recorded as an opportunity, not a mission.** Nothing in the chapter says where the dig is or what it is for.
+
+**Open.**
+
+1. What the ace of spades means.
+2. Whether the swarm has non-gate FTL.
+3. What 157 merits cost Arc beyond the deferred retrovirus.
+4. What Catalina's September show is for.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
