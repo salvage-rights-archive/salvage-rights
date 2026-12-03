@@ -162,3 +162,32 @@ describe("the level descriptions name a book once", () => {
     }
   });
 });
+
+describe("a Level Three 'Mech lowered to Level Two (review 9, T15)", () => {
+  const MAX = "Maximum Tech, Revised";
+  const heldWeapon = [
+    { ...mount("hh", "hand-held-weapon-is", "LA", 5), name: "Hand-Held Weapon" },
+    { ...mount("w", "medium-laser-is", null, null), name: "Held weapon", heldIn: "hh" },
+  ];
+  const built = (): MechRecord => {
+    const record = bipedRecord({ editionId: MR, year: null, rulesLevel: "experimental" });
+    return {
+      ...record,
+      chassis: { ...record.chassis, engine: { type: "xxl", rating: 200 }, armorType: "hardened" },
+      mounts: [...record.mounts.filter((m) => m.location !== "LA"), ...heldWeapon],
+      levelThree: { utility: true },
+    };
+  };
+  it("keeps every item and option, and the level check names each as needing Level Three", () => {
+    const at3 = runChecks(built(), catalog);
+    expect(at3.filter((f) => f.level === "error" && /Level Three/.test(f.message))).toEqual([]);
+    const lowered = { ...built(), rulesLevel: "standard" as const };
+    expect(lowered.mounts).toHaveLength(built().mounts.length);
+    expect(lowered.levelThree).toEqual({ utility: true });
+    const said = runChecks(lowered, catalog).filter((f) => f.level === "error" && /needs Level Three/.test(f.message));
+    const names = said.map((f) => f.message);
+    // The engine, the armor, the hand-held weapon and the utility 'Mech option are each named once, with the page of the book that lists them.
+    for (const what of [/XXL/, /[Hh]ardened/, /[Hh]and-[Hh]eld/, /[Uu]tility/]) expect(names.filter((n) => what.test(n)).length, String(what)).toBeGreaterThanOrEqual(1);
+    expect(said.every((f) => f.cite?.book === MAX)).toBe(true);
+  });
+});

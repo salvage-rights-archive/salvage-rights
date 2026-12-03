@@ -217,7 +217,13 @@ export const BV1_LEVEL_THREE = {
   /** The weapon and equipment tables (p. 90) and the rules of the 'Mech section (pp. 91-92). */
   pages: { rows: 90, general: 90, mech: 91, mechMore: 92 },
   /** The Engine Multipliers Table (p. 91): the factor on the internal structure points, as the XL engine's is in the base system. By `ENGINE_TYPES` id. */
-  engineMultipliers: { large: 1.125, "xxl-clan": 0.75, "large-xl-clan": 0.75, "large-xxl-clan": 0.5, xxl: 0.5, "large-xl": 0.75, "large-xxl": 0.375 } as Record<string, number>,
+  engineMultipliers: {
+    large: 1.125, "xxl-clan": 0.75, "large-xl-clan": 0.75, "large-xxl-clan": 0.5, xxl: 0.5, "large-xl": 0.75, "large-xxl": 0.375,
+    // The table lists no other engine, and an item with no rule has no significant effect (p. 90): the compact, the low-tech internal combustion and the large internal combustion engine count as the standard engine's 1.5.
+    compact: 1.5, "ice-low-tech": 1.5, "large-ice": 1.5,
+  } as Record<string, number>,
+  /** The heat movement makes (pp. 58, 81): an extra-extralight engine, large or not, runs at 6 and doubles a jump's heat (at least 6); improved jump jets halve a jump's heat, a point for every 2 hexes or part of 2, at least 3. */
+  movementHeat: { hotEngines: ["xxl", "xxl-clan", "large-xxl", "large-xxl-clan"], running: 6, jumpFactor: 2, jumpMinimum: 6, enginePage: 58, improvedStem: "improved-jump-jet", improvedPerPoint: 2, improvedMinimum: 3, improvedPage: 81 },
   /** Hardened armor (p. 90): the armor factor times 4 in place of 2, and 1 off the Running MP, in the defensive movement factor and the speed factor alike. */
   hardened: { armorFactor: 4, runPenalty: 1 },
   /** Internal structure (p. 92): the structure's BV doubled for reinforced, halved for composite. */
@@ -251,7 +257,21 @@ export const BV1_LEVEL_THREE = {
   /** A PPC with a capacitor counts as one weapon (p. 90): the pair's figure replaces the PPC's, and the capacitor adds 5 heat charged (p. 83). */
   capacitor: { id: "ppc-capacitor-is", pairs: { "ppc-is": 247, "er-ppc-is": 321 } as Record<string, number>, heat: 5 },
   /** Items the chapter lists or the catalog holds as Level Three that carry no rule of their own: no significant effect (p. 90), counted 0. Catalog id stems. */
-  noEffect: ["compact-heat-sink", "laser-heat-sink", "enhanced-satellite-uplink", "long-range-targeting", "short-range-targeting", "anti-aircraft-targeting", "multi-trac", "armored-component", "improved-jump-jet", "supercharger", "case-ii", "coolant-pod", "null-signature-system", "variable-range-targeting", "multi-trac-ii", "cockpit-command-console", "enhanced-imaging-interface", "ppc-capacitor"],
+  noRule: ["compact-heat-sink", "laser-heat-sink", "enhanced-satellite-uplink", "long-range-targeting", "short-range-targeting", "anti-aircraft-targeting", "multi-trac"],
+  /** Items with a rule that counts them in another figure (so no Battle Value of their own), by catalog id stem: which figure, and the page of the rule (pp. 90-92). */
+  counted: {
+    "armored-component": { in: "defensive figure", page: 92 },
+    "improved-jump-jet": { in: "speed and heat figures", page: 92 },
+    supercharger: { in: "defensive and speed figures", page: 91 },
+    "case-ii": { in: "defensive figure", page: 92 },
+    "coolant-pod": { in: "heat figure", page: 92 },
+    "null-signature-system": { in: "defensive and heat figures", page: 92 },
+    "variable-range-targeting": { in: "weapon figure", page: 91 },
+    "multi-trac-ii": { in: "weapon and heat figures", page: 91 },
+    "cockpit-command-console": { in: "defensive figure", page: 91 },
+    "enhanced-imaging-interface": { in: "weapon, defensive and piloting figures", page: 91 },
+    "ppc-capacitor": { in: "weapon and heat figures", page: 90 },
+  } as Record<string, { in: string; page: number }>,
   /** The jump pack (p. 92, with the weights of p. 81's example): not counted as jets; its Jumping MP times 5 is added to the final BV. The pack's MP is its tons over the tons a jet weighs for the 'Mech's
    * weight class (0.5 for 10 to 55 tons, 1 for 60 to 85, 2 for 90 to 100: the example gives 8, 4 and 2 MP for a 4-ton pack), and never more than the Walking MP (p. 81). */
   jumpPack: { stem: "jump-pack", perMp: 5, tonsPerJet: [{ upTo: 55, tons: 0.5 }, { upTo: 85, tons: 1 }, { upTo: Infinity, tons: 2 }] },
@@ -263,10 +283,11 @@ export const BV1_LEVEL_THREE = {
   ammo: {
     page: 91,
     rounds: [
-      { stem: "ammo-armor-piercing", factor: 6, feeds: ["ac"] },
-      { stem: "ammo-caseless-ac", factor: 1, feeds: ["ac"] },
-      { stem: "ammo-flechette", factor: 0.5, feeds: ["ac"] },
-      { stem: "ammo-tracer-ac", factor: 1, feeds: ["ac"] },
+      // Special munitions are made for the standard and the light autocannons (p. 76).
+      { stem: "ammo-armor-piercing", factor: 6, feeds: ["ac", "light-ac"] },
+      { stem: "ammo-caseless-ac", factor: 1, feeds: ["ac", "light-ac"] },
+      { stem: "ammo-flechette", factor: 0.5, feeds: ["ac", "light-ac"] },
+      { stem: "ammo-tracer-ac", factor: 1, feeds: ["ac", "light-ac"] },
       { stem: "ammo-flare-lrm", factor: 0.05, feeds: ["lrm"] },
       { stem: "ammo-fragmentation", factor: 0.5, feeds: ["lrm", "srm", "mml"] },
       { stem: "ammo-heat-seeking-lrm", factor: 1, feeds: ["lrm", "mml"] },
