@@ -405,8 +405,12 @@ test("pick the edition, build a ProtoMech with BV1, the book's pages and the amm
   await page.getByLabel("Shots of ammunition").fill("20");
   await expect(page.getByText("100 kg.")).toBeVisible();
   const figures = page.getByRole("region", { name: "Weight, BV1 (Battle Value 1) and cost" });
-  await expect(figures.getByTestId("pm-bv")).toHaveText(/^BV1 \d/);
+  // The figure, worked by hand for this build (a 7 t ProtoMech at the form's Walking MP of 4, no armor, no jump, the ER Medium Laser in the main gun, a Machine Gun with 20 shots in the torso):
+  // structure 2 + 7 + 2 + 2 + 4 + 1 = 18, half 9; tonnage 7: 16. Running 6 is +2: factor 1.2 + 0.1 = 1.3; 16 x 1.3 = 20.8. Weapons 108 + 5 + (100 kg of ammunition = 0.1) = 113.1; Speed Factor of 6 is 1.12:
+  // 113.1 x 1.12 = 126.672. 20.8 + 126.672 = 147.472, which rounds to 147; Gunnery 4 is x 1.
+  await expect(figures.getByTestId("pm-bv")).toHaveText("BV1 147");
   await figures.getByText("How it adds up").click();
+  await expect(figures).toContainText("Defensive + Offensive, rounded: 147 (20.8 + 126.672 = 147.472)");
   await expect(figures).toContainText("BattleTech Master Rules, Revised Edition (FanPro), pp. 154-156");
   await expect(figures).toContainText("BattleTech Master Rules, Revised Edition (FanPro), p. 151");
   await expect(page.getByRole("region", { name: "Rules check" })).toContainText("BattleTech Master Rules, Revised Edition, p. 116");
