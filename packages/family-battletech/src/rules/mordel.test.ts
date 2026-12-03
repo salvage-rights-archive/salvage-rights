@@ -380,6 +380,19 @@ describe("fromMordel: IndustrialMechs (unit type im)", () => {
     expect(facts(record, mountOf(record, "Head Turret"))).toMatchObject({ tons: 0.5 });
   });
 
+  it("turns Mordel's armored flag on an item into an armored component linked to it: half a ton and 150,000 a slot of the item, in the item's own tech base", () => {
+    const { record } = imported(
+      withEquipment([entry(1, "Gauss Rifle", "RT", { slots: 6, armored: true, technology: "Clan" }), entry(2, "Medium Laser", "LT", { armored: false })]),
+    );
+    const gauss = mountOf(record, "Gauss Rifle");
+    const armor = record.mounts.filter((m) => m.equipmentId === "armored-component-clan");
+    expect(armor).toHaveLength(1);
+    expect(armor[0]).toMatchObject({ linkedTo: gauss?.id, location: "RT" });
+    expect(record.mounts.filter((m) => m.equipmentId?.startsWith("armored-component"))).toHaveLength(1);
+    expect(facts(record, armor[0])).toMatchObject({ tons: 3, slots: 0 });
+    expect(unitCost(record, catalog).lines.find((l) => l.label === "Armored Component")?.cost).toBe(6 * 150_000);
+  });
+
   it("takes the hand actuator out of an arm that carries a tool that replaces it, and both lower arm and hand for a pile driver", () => {
     const { record, notes } = imported(industrial([entry(1, "Backhoe", "LA", { slots: 6 }), entry(2, "Heavy Duty Pile-Driver", "RA", { slots: 8 })]));
     expect(record.arms).toEqual({ LA: { lowerArm: true, hand: false }, RA: { lowerArm: false, hand: false } });
