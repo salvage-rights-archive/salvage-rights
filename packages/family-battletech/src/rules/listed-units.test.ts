@@ -9,7 +9,7 @@ import { newBaRecord, withDefaults as baWithDefaults } from "./battlearmor/recor
 import { loadCatalog } from "./catalog";
 import { checkInfantry } from "./infantry/checks";
 import { infantryBv, infantryCost, newInfantryRecord, withDefaults as infantryWithDefaults } from "./infantry/platoon";
-import { checkListed, listedInfantryBv1, listedInfantryCost, listedSuitBv1, listedSuitCost, newListedBattleArmor, newListedInfantry, platoonDamage, platoonEntryOf, startingTroopers, suitEntryOf } from "./listed-units";
+import { checkListed, listedInfantryBv1, platoonMoveText, platoonName, suitMoveText, suitWeaponLines, listedInfantryCost, listedSuitBv1, listedSuitCost, newListedBattleArmor, newListedInfantry, platoonDamage, platoonEntryOf, startingTroopers, suitEntryOf } from "./listed-units";
 import type { BaRecord } from "./battlearmor/record";
 import type { InfantryRecord } from "./infantry/platoon";
 import { MASTER_RULES_REVISED_COST } from "../data/cost-master-rules";
@@ -86,9 +86,9 @@ describe("the editions' unit types", () => {
     for (const current of EDITIONS) expect(current.unitTypes.map((u) => u.id)).not.toContain("battlearmor");
     expect(ALL_EDITIONS.length).toBeGreaterThan(3);
   });
-  it("offer neither family under the edition until its screens are built", () => {
-    expect(buildsUnitType(EDITION, "battlearmor")).toBe(false);
-    expect(familyOffered(EDITION, "infantry")).toBe(false);
+  it("offer both families under the edition, and battle armor to no current edition's list", () => {
+    expect(buildsUnitType(EDITION, "battlearmor")).toBe(true);
+    expect(familyOffered(EDITION, "infantry")).toBe(true);
   });
 });
 
@@ -219,5 +219,36 @@ describe("the families' own readers under the edition", () => {
     const cavalier = suited("cavalier", "flamer");
     expect(battleValue(cavalier, catalog)).toMatchObject({ total: 0, unvalued: ["the book prints no Battle Value for the Cavalier"] });
     expect(checkBa({ ...record, listed: undefined }, catalog).map((f) => f.check)).toEqual(["listed-entry"]);
+  });
+});
+
+describe("what a screen or a sheet says of an entry", () => {
+  it("words a platoon's movement and a suit's as the book prints it, and says so when the book prints none", () => {
+    expect(platoonMoveText(platoon("foot-rifle"))).toBe("1 Ground");
+    expect(platoonMoveText(platoon("motorized-laser"))).toBe("2 Ground");
+    expect(platoonMoveText(platoon("jump-srm"))).toBe("2 Jump / 1 Ground");
+    expect(suitMoveText(suit("elemental"))).toBe("3 Jump / 1 Ground");
+    expect(suitMoveText(suit("kage"))).toBe("4 Jump");
+    expect(suitMoveText(suit("kanazuchi"))).toBe("1 Ground");
+    expect(suitMoveText(suit("undine"))).toBe("1 Ground, 3 submerged");
+    expect(suitMoveText(suit("sylph"))).toBe("1 Ground, VTOL (the book prints no MP for it)");
+    expect(suitMoveText(suit("infiltrator-mk-ii"))).toBe("not printed (the book says only that it is faster)");
+  });
+  it("lists a suit's weapons with the catalog row's figures under the edition, or the entry's own", async () => {
+    const catalog = await loadCatalog();
+    const lines = suitWeaponLines(suit("elemental"), suit("elemental").options[1], catalog, EDITION);
+    expect(lines).toEqual([
+      { count: 1, name: "SRM 2", damage: "2/Msl", range: "3 / 6 / 9", page: undefined },
+      { count: 1, name: "Flamer", damage: "2", range: "1 / 2 / 3", page: undefined },
+    ]);
+    const gnome = suitWeaponLines(suit("gnome"), suit("gnome").options[0], catalog, EDITION);
+    expect(gnome.map((l) => [l.name, l.damage, l.range, l.page])).toEqual([["ER Small Laser", "5", "2 / 4 / 6", undefined], ["Advanced SRM-2 (2 shots)", "2 a missile", "1-4 / 5-8 / 9-12", 64]]);
+    expect(suitWeaponLines(suit("fenrir"), suit("fenrir").options[3], catalog, EDITION)[0]).toMatchObject({ count: 3, name: "Machine Gun" });
+    expect(suitWeaponLines(suit("fenrir"), undefined, catalog, EDITION)).toEqual([]);
+  });
+  it("names a platoon type and gives its figures", () => {
+    expect(platoonName(platoon("jump-machine-gun"))).toBe("Jump platoon, machine guns");
+    expect(platoonName(platoon("motorized-laser"))).toBe("Motorized platoon, portable lasers");
+    expect(platoonName(platoon("foot-srm"))).toBe("Foot platoon, SRMs");
   });
 });

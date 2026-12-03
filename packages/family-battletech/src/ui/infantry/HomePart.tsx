@@ -2,7 +2,9 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { motiveOf } from "../../data/infantry-tables";
+import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { newInfantryRecord } from "../../rules/infantry/platoon";
+import { newListedInfantry, platoonEntryOf, platoonName, startingTroopers } from "../../rules/listed-units";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
 import { setYear } from "../../rules/availability";
 import type { RulesLevel } from "../../data/chassis";
@@ -17,13 +19,25 @@ export const INFANTRY_CHOICE = {
 };
 
 /** Makes and saves a new platoon from the build form and returns its id. */
-export async function startInfantry(form: { name: string; model: string; techBase: string; year: number | null; era?: string; rulesLevel?: RulesLevel }): Promise<string> {
-  const record = newInfantryRecord({ techBase: form.techBase === "clan" ? "clan" : "inner-sphere", rulesLevel: form.rulesLevel, name: form.name, model: form.model });
+export async function startInfantry(form: { name: string; model: string; techBase: string; year: number | null; era?: string; rulesLevel?: RulesLevel; editionId?: string; platoonType?: string }): Promise<string> {
+  const techBase = form.techBase === "clan" ? "clan" : "inner-sphere";
+  // Under an edition whose book lists fixed platoon types the platoon is one of them, and nothing of the construction is asked.
+  const entry = form.editionId === undefined ? undefined : listedUnits(rulesetOf(form.editionId))?.platoons.entries.find((e) => e.id === form.platoonType);
+  const record = form.editionId !== undefined && entry !== undefined
+    ? { ...newListedInfantry(form.editionId, entry, techBase, false), name: { chassis: form.name, model: form.model } }
+    : newInfantryRecord({ techBase, rulesLevel: form.rulesLevel, name: form.name, model: form.model });
   setYear(record, form.year);
   if (form.era) record.era = form.era;
   const storage = await openInfantryStorage();
   await storage.save(record);
   return record.id;
+}
+
+/** What a saved platoon's row says of it: a book type is named and its troopers counted from the entry; any other is counted from its squads. */
+function shelfLine(record: InfantryRecord): string {
+  const entry = platoonEntryOf(record);
+  if (entry) return `${platoonName(entry)}, ${String(startingTroopers(entry, record.techBase))} troopers`;
+  return `${String(record.squads * record.perSquad)} troopers, ${motiveOf(record.motive)?.label ?? record.motive}`;
 }
 
 const titleOf = (record: InfantryRecord): string => `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed platoon";
@@ -55,7 +69,7 @@ export function InfantrySaved() {
           return (
             <li key={entry.id} className="bt-row">
               <span className="bt-row__text">
-                <strong>{title}</strong> {`${String(record.squads * record.perSquad)} troopers, ${motiveOf(record.motive)?.label ?? record.motive}`}
+                <strong>{title}</strong> {shelfLine(record)}
               </span>
               <span className="bt-row__actions">
                 <Link className="bt-button" aria-label={`Open ${title}`} to={editorHref(record.id)}>

@@ -75,11 +75,11 @@ export const LEGACY_EDITIONS: Edition[] = [
     game: "classic",
     name: "Master Rules, Revised",
     books: (["play", "construction"] as const).map((role) => ({ role, title: MASTER_RULES_REVISED_BOOK, printing: "FanPro 35000", errata: "1 October 2004" })),
-    battleValue: ["mech", "omnimech", "vehicle", "protomech"],
+    battleValue: ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"],
     unitTypes: [
-      ...UNIT_TYPES.filter((u) => ["mech", "omnimech", "vehicle", "protomech", "infantry"].includes(u.id)).map((u) => ({ ...u, ready: u.id === "mech" || u.id === "omnimech" || u.id === "vehicle" || u.id === "protomech" })),
+      ...UNIT_TYPES.filter((u) => ["mech", "omnimech", "vehicle", "protomech", "infantry"].includes(u.id)).map((u) => ({ ...u, ready: u.id === "mech" || u.id === "omnimech" || u.id === "vehicle" || u.id === "protomech" || u.id === "infantry" })),
       // Battle armor is a unit type of this edition alone (its book lists the suits, pp. 63-71); the shared list is as it was.
-      { id: "battlearmor", name: "Battle armor", ready: false },
+      { id: "battlearmor", name: "Battle armor", ready: true },
     ],
     ownUnitTypes: true,
   },

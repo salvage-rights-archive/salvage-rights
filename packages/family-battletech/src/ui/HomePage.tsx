@@ -3,7 +3,8 @@ import type { ChangeEvent } from "react";
 import { Link, useNavigate } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE, MECH_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { MechType, RulesLevel } from "../data/chassis";
-import { asksLevels, baseOf, familyOffered, namesEras, rulesetOf } from "../data/rulesets";
+import { asksLevels, baseOf, familyOffered, listedUnits, namesEras, rulesetOf } from "../data/rulesets";
+import { newListedBattleArmor, platoonName } from "../rules/listed-units";
 import { ALL_EDITIONS, DEFAULT_EDITION, bookName, offeredEditions, bvHint, bvLabel, editionName } from "../data/editions";
 import { configurationAvailable, configurationChoices, eraOutside, erasForTechBase, erasOfYear, setEra, setYear, typeAvailable } from "../rules/availability";
 import type { When } from "../rules/availability";
@@ -144,6 +145,9 @@ export default function HomePage() {
   const [baPick, setBaPick] = useState<string>();
   const [baClass, setBaClass] = useState<string>();
   const [baBody, setBaBody] = useState<"humanoid" | "quad">("humanoid");
+  /** Under an edition whose book lists fixed entries: the suit and the platoon type chosen in the new-unit form. */
+  const [baSuit, setBaSuit] = useState<string>();
+  const [infantryType, setInfantryType] = useState<string>();
   /** Bumped when a battle armor unit is saved or deleted, so the list of them reads again. */
   const [baListed, setBaListed] = useState(0);
   /** The year typed in the build form, as text; empty or not a year means no year, and nothing is hidden by time. */
@@ -434,13 +438,25 @@ export default function HomePage() {
 
   // Battle armor: offered at the levels that include it (Standard and above) while some weight class exists for the year and tech base (hide, do not mark).
   const baSubject = { techBase: techBase === "clan" ? ("clan" as const) : ("inner-sphere" as const), year: yearTyped, era: eraChosen?.id, rulesLevel: level, editionId: edition };
-  const baClasses = familyOffered(edition, "battlearmor") && suitOffered(level) && techBase !== "mixed" ? weightClassChoices(baSubject) : [];
-  const baOptions = baClasses.length === 0 ? [] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
+  const listed = listedUnits(ruleset);
+  // Under an edition whose book lists fixed suits, the form asks for a suit of the chosen tech base and no weight class (hide, do not mark).
+  const baSuits = listed && familyOffered(edition, "battlearmor") && techBase !== "mixed" ? listed.suits.entries.filter((s) => s.techBase === baSubject.techBase) : [];
+  const baSuitChosen = baSuits.find((s) => s.id === baSuit) ?? baSuits[0];
+  const baClasses = !listed && familyOffered(edition, "battlearmor") && suitOffered(level) && techBase !== "mixed" ? weightClassChoices(baSubject) : [];
+  const baOptions = baClasses.length === 0 && baSuits.length === 0 ? [] : listed ? [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: one of the book's named suits, opened in the battle armor editor. Master Rules, Revised, pp. 63-71." }] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
   const baPicked = baOptions.find((option) => option.id === baPick);
   const baClassId = baClasses.find((row) => row.id === baClass)?.id ?? baClasses[0]?.id ?? WEIGHT_CLASSES[1]?.id ?? "light";
 
   const buildBa = async () => {
     if (!storage || !baPicked || !draft.chassis.trim() || missing !== "") return;
+    if (listed && baSuitChosen) {
+      const suited = { ...newListedBattleArmor(edition, baSuitChosen, undefined), name: { chassis: draft.chassis.trim(), model: draft.model.trim() } };
+      const listedStorage = await openBaStorage().catch(() => undefined);
+      if (!listedStorage || !(await attempt(STORAGE_WRITE_FAILED, () => listedStorage.save(suited)))) return;
+      setBaListed((n) => n + 1);
+      void navigate(baEditorHref(suited.id));
+      return;
+    }
     const made = newBaRecord(
       { id: crypto.randomUUID(), chassis: draft.chassis.trim(), model: draft.model.trim(), techBase: baSubject.techBase, year: yearTyped, ...(eraChosen ? { era: eraChosen.id } : {}), rulesLevel: level, weightClass: baClassId as (typeof WEIGHT_CLASSES)[number]["id"], body: baClassId === "pal" ? "humanoid" : baBody },
       edition,
@@ -482,7 +498,7 @@ export default function HomePage() {
     if (svPicked) return buildSv();
     if (infantryPicked) {
       if (missing !== "" || !draft.chassis.trim()) return;
-      const id = await startInfantry({ name: draft.chassis.trim(), model: draft.model.trim(), techBase, year: yearTyped, era: eraChosen?.id, rulesLevel: level }).catch(() => undefined);
+      const id = await startInfantry({ name: draft.chassis.trim(), model: draft.model.trim(), techBase, year: yearTyped, era: eraChosen?.id, rulesLevel: level, ...(listed ? { editionId: edition, platoonType: infantryType ?? listed.platoons.entries[0]?.id } : {}) }).catch(() => undefined);
       if (id === undefined) setProblem(STORAGE_WRITE_FAILED);
       else void navigate(`/battletech/classic/infantry-editor?id=${encodeURIComponent(id)}`);
       return;
@@ -1099,6 +1115,15 @@ export default function HomePage() {
                 <NumberField id="bt-new-sv-tons" label="Tonnage" value={svTonnage} min={0.1} hint={`From 0.1 to ${String(svPicked.row.maxTons)} tons; under 5 tons is a Small unit, weighed to the kilogram.`} onValid={(tons) => { setSvTons(tons ?? undefined); }} />
                 <NumberField id="bt-new-sv-cruise" label={svPicked.row.air ? "Safe Thrust" : "Cruising MP"} value={svPicked.row.id === "airship" ? Math.min(2, svCruise) : svCruise} min={svPicked.row.id === "airship" ? 0.25 : 1} hint={svPicked.row.id === "airship" ? "At most 2, in steps of a quarter." : undefined} onValid={(cruise) => { setSvCruise(cruise ?? 1); }} />
               </>
+            ) : baPicked && listed ? (
+              <div className="bt-field">
+                <label htmlFor="bt-new-ba-suit">Suit</label>
+                <select id="bt-new-ba-suit" value={baSuitChosen?.id ?? ""} onChange={(e) => { setBaSuit(e.target.value); }}>
+                  {baSuits.map((s) => (
+                    <option key={s.id} value={s.id}>{s.name}</option>
+                  ))}
+                </select>
+              </div>
             ) : baPicked ? (
               <>
                 <div className="bt-field">
@@ -1122,6 +1147,15 @@ export default function HomePage() {
                 <NumberField id="bt-new-aero-tons" label="Tonnage" value={aeroTons ?? startTons(aeroRow)} min={0} hint={weightHint(aeroRow.weight)} onValid={(tons) => { setAeroTons(tons ?? undefined); }} />
                 <NumberField id="bt-new-aero-thrust" label="Safe Thrust" value={aeroThrust} min={0} onValid={(thrust) => { setAeroThrust(thrust ?? 0); }} />
               </>
+            ) : infantryPicked && listed ? (
+              <div className="bt-field">
+                <label htmlFor="bt-new-infantry-type">Platoon type</label>
+                <select id="bt-new-infantry-type" value={infantryType ?? listed.platoons.entries[0]?.id ?? ""} onChange={(e) => { setInfantryType(e.target.value); }}>
+                  {listed.platoons.entries.map((e) => (
+                    <option key={e.id} value={e.id}>{platoonName(e)}</option>
+                  ))}
+                </select>
+              </div>
             ) : infantryPicked ? null : (
             <>
             <div className="bt-field">
@@ -1148,7 +1182,9 @@ export default function HomePage() {
             )}
           </div>
           <p className="bt-hint">
-            {infantryPicked ? (
+            {infantryPicked && listed ? (
+              "You start with the platoon type you pick, trained as ordinary troops. The book offers fifteen types and no other options."
+            ) : infantryPicked ? (
               "You start with a platoon of the standard size for its type and affiliation, no weapons and no armor. The infantry rules check shows what is left to do."
             ) : protoPicked ? (
               "You start with the chassis and an engine for the walking speed, no jump jets, no heat sinks, no armor and no equipment. The ProtoMech editor's rules check shows what is left to do."
