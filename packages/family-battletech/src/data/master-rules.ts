@@ -68,10 +68,11 @@ export interface EditionProtoRules {
   pages: { chassis: number; cockpit: number; engine: number; jump: number; armor: number; locations: number; torsoWeight: number; mainGun: number; rear: number; heat: number; launchers: number; ammo: number; weight: number };
   /** The ProtoMech Ammunition Weights Table (p. 126) rows that name a Clan weapon, by catalog id: the kilograms a shot weighs are the figure of `PROTO_AMMO_KG` for the same id (equal to TechManual's). The
    * table's AC/2 and AC/5 are read as the Ultra AC/2 and Ultra AC/5, the only Clan autocannon of those sizes (our reading). A weapon not listed weighs its ammunition as the same ammunition weighs for
-   * other units, a ton over the shots a ton (the page says the table's weights "will not always match" those of other units), and is worked out from the catalog. */
+   * other units, a ton over the shots a ton (the page says its weights are rounded for ease and may differ from the same ammunition's in other units), and is worked out from the catalog. */
   ammoRows: string[];
   /** The kilograms one missile weighs, by launcher kind (`PROTO_LAUNCHERS` key): the table's LRM is 25 kg for 3 missiles, the SRM 10 a missile. The Streak SRM is not on the table: read as the SRM's 10
-   * (our reading; Maximum Tech, Revised's cost of the Hydra, which buys 300 kg for 10 volleys of a Streak SRM 3, agrees). A kind not here is not a launcher the book has (the Streak LRM). */
+   * (our reading; the Hydra's sheet in Technical Readout: 3060 (FanPro 10987), p. 200, weighs "Ammo (Streak) 10" for a Streak SRM 3 at 300 kg, and its cost on p. 195 buys that weight: both agree). A kind not
+   * here is not a launcher the book has (the Streak LRM). */
   missileKg: Record<string, number>;
   /** What the book keeps from a ProtoMech by catalog id stem, and the page that says so (p. 125: special construction, MASC, CASE, A-pods, targeting computers; p. 126: ATMs, double heat sinks). */
   barred: { what: string; stems: string[]; page: number }[];

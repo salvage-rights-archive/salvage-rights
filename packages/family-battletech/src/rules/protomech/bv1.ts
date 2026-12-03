@@ -93,7 +93,7 @@ export function protoBattleValue1(record: ProtoRecord, catalog: Catalog, pilot: 
 
   // ---- Offensive Battle Rating (pp. 154-155) --------------------------------------------------------------------------------------
   // The Speed Factor is of the Running MP and the Jumping MP added together (p. 153): the page for a ProtoMech sends the reader to the vehicle's "Flanking MP + VTOL MP" and a ProtoMech has no flanking
-  // speed of its own, so its Running MP stands for it and its jump adds as a 'Mech's does (our reading of p. 155; Roc, Harpy and Gorgon in Maximum Tech, Revised work out at the printed figures).
+  // speed of its own, so its Running MP stands for it and its jump adds as a 'Mech's does (our reading of p. 155; the Roc and the Minotaur reach the Battle Values Technical Readout: 3060 prints on pp. 201 and 203 only with the full jump).
   const speed = running + jumping;
   const speedFactor = speedFactor1(speed);
   const offensiveRating = weaponBv * speedFactor;
