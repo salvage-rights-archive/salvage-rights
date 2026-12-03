@@ -74,7 +74,10 @@ hundred.
   The lessons begin in ch. 47, and C'rise teaches the whole dormitory rather than one cadet: awake first, because
   that is easier, starting from **emptying the mind**, with the sleeping mind to follow. The argument that carries it
   is Jessica's, and it is a security one — the Imperium is only beginning to understand how LeShaii telepathy works,
-  and anyone with access to classified information will eventually need the same training (ch. 47).
+  and anyone with access to classified information will eventually need the same training (ch. 47). Ch. 102 is
+  the training paying off in a firefight: Cassie comes out of C'rise's wave ready to fight and says so — "Touch
+  and go for a minute… I guess I'm going to have to do something really nice for her now. For all those
+  mediation lessons. It actually helped."
 - **Communications.** A linked pair or group can talk without radios, which makes a LeShaii an EMP-proof comm
   network (ch. 99, 101). Familiarity is the limit: a network of strangers is much weaker than a network of
   friends. Ch. 101 is the network at the distance ch. 99 planned for, and what it costs: C'rise reaches **Rain**
@@ -87,7 +90,10 @@ hundred.
   like an octopus (ch. 103).
 - **Attack.** Psychic force is a weapon: a wave of panic that breaks an enemy's nerve, a scream that stuns, a
   directed beam carried on a laser. The psionic rifle uses resonating crystals rather than lenses and is meant to
-  stun sentients rather than kill (ch. 100, 102, 112, 130).
+  stun sentients rather than kill (ch. 100, 102, 112, 130). Ch. 102 is the wave in battle: it stuns the death
+  root — tendrils limp, roots recoiling "as if burned" — and it is indiscriminate, taking Arc at his harness
+  and leaving Kievit swinging at nothing while Cassie hunts an enemy that is not there; C'rise, who threw it, is
+  untouched. It buys the squad half a kilometre and no more.
 - **Collective trauma.** Enough traumatised LeShaii together can produce a psychic event that acts like a weapon —
   a nightmare born of a fleeing population that broke an invading army (ch. 117). It needs many LeShaii and a
   species that is already psychic (ch. 112). This is also why LeShaii refugees are dispersed across the Imperium

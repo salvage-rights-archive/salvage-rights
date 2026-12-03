@@ -112,8 +112,25 @@ there: a colony of **death root**, a vine network that grabs vehicles and mechs 
 
 - **Distributed, not individual.** The colony has a single mind of sorts, described as only debatably sapient
   (ch. 130). Killing a tendril does nothing; the colony has to be fought as a whole.
-- **It can be frightened.** A wave of psychic fear makes the colony recoil (ch. 102, 128). That is the one lever
-  the story gives a table.
+- **It can be frightened, and only for a while.** A wave of psychic fear makes the colony recoil (ch. 102, 128),
+  and ch. 102 is the event with its numbers: every tendril grasping the four 'Mechs went limp and twitching, the
+  roots round C'rise's Pulsar recoiled "as if burned", and the organism that Arc "wouldn't have thought… could
+  even feel fear" let go. It bought the squad "perhaps half a kilometre" before the colony recovered and came
+  on harder than before — "every root they passed reached out, straining for them" — so a table should price it
+  as a pause, not a victory. The wave is indiscriminate too: it hit the squad as hard as the vines, which is in
+  `species/leshii.md` §3.
+- **It herds.** Ch. 102's most useful field sign is that the colony steers rather than merely attacks. Iceni's
+  count over the past kilometre comes back "sixty-eight percent from the left… only thirty-two percent from the
+  right", and Kievit reads it at once — "This thing is trying to turn us. We must be getting close to the
+  edge" — then orders the squad to break into the heavier side. A referee can hide an exit by weighting the
+  attacks away from it, and a scout can find it by counting.
+- **It uses the ground.** The roots that had grown into a crevice's cracks "moved all at once, squeezing until
+  the rock shattered", dropping boulders on the two 'Mechs carrying grav-trucks. The colony's attack need not
+  be its tendrils; it can be the cliff above the road.
+- **Aware, not incidental.** Iceni's conclusion after the run is the line the §7 frame should carry: "Our
+  mistake was to treat this thing like an environmental hazard. It's just as aware as a tree cat or a
+  cornibus." The chapter also notices a change of appetite — on the way in the attacks were "half-hearted",
+  perhaps because the 'Mechs were not organic; with civilians aboard they were not.
 - **A terrain feature.** It does not move or pursue. It waits where it is, which makes it an ambush marker and an
   objective guard rather than a unit with a movement phase.
 - **What the Snarl is, in the field.** Ch. 99 gives the shape of it: death root "spreads out from a central
@@ -336,7 +353,7 @@ Five ready-made uses of the above, each tied to a chapter:
 | Frame | Forces | Objective | Rule in play |
 | --- | --- | --- | --- |
 | **Hive assault** (ch. 139) | Imperial combined arms vs hive and spawning warriors | Destroy the incubation chambers before the clock runs out | Swarm spawning, hive as objective |
-| **Extraction from the Snarl** (chs 99–100, see §2) | A mech lance and a recovery vehicle vs death root | Get the civilians and vehicles out of the growth | Tendrils, distributed, fear; one 'Mech to each trapped vehicle and one on the flame gun, and the fire that holds the tendrils off is what poisons the air and runs out |
+| **Extraction from the Snarl** (chs 99–102, see §2) | A mech lance and a recovery vehicle vs death root, then a platoon against the whole colony | Get the civilians and vehicles out of the growth | Tendrils, distributed, fear, and a herd instinct; one 'Mech to each vehicle and one on the flame gun, and the fire that holds the tendrils off is what poisons the air and burns the fuel |
 | **The fourth mind** (ch. 116, 130) | A mech lance plus one LeShaii vs an unseen entity | Find it, survive it, and hold the site until relief | Psychic detection and morale attacks |
 | **Ringworld defence** (reef line ch. 89, terraces ch. 95) | Alu'kan defenders and allies vs a raid | Hold the reef line and the terrace approaches | Alu'kan amphibious trait, water terrain |
 | **The empty fleet** (ch. 45) | Any force vs a Black Raptor probe | Identify the fleet and escape with the record | Warp entry, no resupply |
@@ -390,6 +407,11 @@ must be recorded and carried back).
     hulk found with its arms torn off and its cockpit cracked open is one "you never hear about… from someone
     who was there". The chapter leaves it where she leaves it: a thing that kills a pilot outside his machine,
     and a story nobody can produce a report for.
+
+17. **Does the colony feel fear, or only react to a stimulus** (ch. 102)? The psychic wave left every tendril
+    limp and had the roots recoiling "as if burned", which is either an animal emotion or an organism
+    answering one, and the chapter does not say which. Arc is explicit that he "wouldn't have thought" it could
+    feel fear at all. `06-` §2 records the effect; the question stays here.
 
 ## 9. Chapter index
 
