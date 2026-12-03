@@ -40,7 +40,7 @@ test("pick Master Rules, Revised, see a form without a rules level, year or era,
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   await expect(page.getByText("Play and construction: BattleTech Master Rules, Revised Edition (FanPro), FanPro 35000, errata 1 October 2004.")).toBeVisible();
-  await expect(form.getByLabel("Type", { exact: true }).locator("option")).toHaveText(["BattleMech", "OmniMech", "Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)", "ProtoMech"]);
+  await expect(form.getByLabel("Type", { exact: true }).locator("option")).toHaveText(["BattleMech", "OmniMech", "Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)", "ProtoMech", "Battle armor", "Conventional infantry"]);
   await expect(form.getByLabel("Tech base").locator("option")).toHaveText(["Inner Sphere", "Clan"]);
   await expect(form.getByLabel("Tonnage").locator("option").first()).toHaveText("20 tons");
   await expect(form.getByLabel("Tonnage").locator("option").last()).toHaveText("100 tons");
