@@ -14,12 +14,12 @@ import type { Lack } from "./copy-edition";
 import { levelItems, levelRow, lowestLevelFor } from "./levels";
 import { armsOf, configurationOf, layout as buildLayout, mechTypeOf, mountParts, newRecord, slotsTaken, splitOf, weights } from "./mech";
 import type { LocationCode, MechRecord, Mount, NewMechOptions, OmniLink } from "./mech";
-import { BASE, brokenBy as brokenByCore, chassisFindings, nextCode as nextCodeOf, primaryFirst } from "./omni-core";
+import { BASE, brokenBy as brokenByCore, chassisFindings, configurationTitle, nextCode as nextCodeOf, primaryFirst } from "./omni-core";
 import type { Allowed, BrokenConfiguration, ChassisCore, ConfigurationCore, OmniFamily } from "./omni-core";
 import { rowOf } from "./walk";
 
 export type { OmniLink, BrokenConfiguration };
-export { BASE, addConfiguration, copyConfiguration, deleteConfiguration, moveConfiguration, primaryOf, renameConfiguration } from "./omni-core";
+export { BASE, addConfiguration, configurationTitle, copyConfiguration, deleteConfiguration, moveConfiguration, primaryOf, renameConfiguration } from "./omni-core";
 export type MechSource = NonNullable<MechRecord["source"]>;
 
 /** Everything fixed (TechManual pp.19-20): the chassis parts, the armor and the fixed mounts. No pod equipment; the base is not a legal unit. */
@@ -55,9 +55,6 @@ function podSinkSplit(mounts: Pick<Mount, "equipmentId">[], extra: { type: strin
 }
 
 const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
-
-/** The model line of a configuration: its code, then its name. */
-export const configurationTitle = (c: Pick<OmniConfiguration, "code" | "name">) => (c.name ? `${c.code} ${c.name}` : c.code);
 
 function build(chassis: OmniChassis, configuration: OmniConfiguration | undefined): MechRecord {
   const pods = (configuration?.mounts ?? []).map((m): Mount => ({ ...structuredClone(m), pod: true }));
@@ -367,7 +364,7 @@ export const configurationLevel = (record: MechRecord, catalog: Catalog): RulesL
 export function omniChassisFindings(chassis: OmniChassis, catalog: Catalog): Finding[] {
   const ruleset = rulesetOf(chassis.editionId);
   // An edition with a book of its own says what that book asks: Master Rules, Revised (p. 129) asks for no Alternate, so one configuration is not remarked on there.
-  const out = chassisFindings(chassis, "OmniMech", ruleset.rules);
+  const out = chassisFindings(chassis, mechOmni);
   const base = resolveBase(chassis);
   const level = asksLevels(ruleset) ? lowestLevelFor(base, catalog) : "standard";
   if (level !== "introductory" && level !== "standard") {

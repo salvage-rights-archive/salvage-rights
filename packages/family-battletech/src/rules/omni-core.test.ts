@@ -1,6 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
 import { DEFAULT_EDITION } from "../data/editions";
-import type { EditionRules } from "../data/master-rules";
 import type { Catalog } from "./catalog";
 import type { Finding } from "./checks";
 import { BASE, applyEditToDoc, brokenBy, chassisFindings, copyChassisToEdition, deleteConfiguration, isChassis, nextCode, omniLinkOf } from "./omni-core";
@@ -125,12 +124,18 @@ describe("isChassis", () => {
 
 describe("chassisFindings", () => {
   const one = chassisOf(10, { Prime: [] });
-  it("notes a single configuration under an edition with no rules", () => {
-    expect(chassisFindings(one, "OmniVehicle", undefined).some((f) => f.check === "omni-configurations" && f.level === "note" && f.message.includes("OmniVehicle"))).toBe(true);
+  it("notes a single configuration with the page the family names for the Alternate", () => {
+    const family = toyFamily({ alternateCite: () => ({ book: "TechManual", page: 20 }) });
+    const found = chassisFindings(one, family).find((f) => f.check === "omni-configurations");
+    expect(found).toMatchObject({ level: "note", cite: { book: "TechManual", page: 20 } });
+    expect(found?.message).toContain("OmniVehicle");
   });
-  it("leaves it unremarked where the book asks no Alternate", () => {
-    const rules = { omni: { page: 129, alternateRequired: false } } as unknown as EditionRules;
-    expect(chassisFindings(one, "OmniVehicle", rules).some((f) => f.check === "omni-configurations")).toBe(false);
+  it("cites the family's own page, not a fixed one", () => {
+    const family = toyFamily({ alternateCite: () => ({ book: "Other Book", page: 7 }) });
+    expect(chassisFindings(one, family).find((f) => f.check === "omni-configurations")?.cite).toEqual({ book: "Other Book", page: 7 });
+  });
+  it("leaves it unremarked where the family's book asks no Alternate", () => {
+    expect(chassisFindings(one, toyFamily({ alternateCite: () => undefined })).some((f) => f.check === "omni-configurations")).toBe(false);
   });
 });
 
