@@ -1970,3 +1970,44 @@ Tuesday 11 February, Cassie's side of the same day ch. 72 spends on a sea cliff.
 5. Whether the drop pack is a standard fit for a qualification run or a dispensation.
 
 **Not added.** The author's note, the Patreon and Discord blocks, the featured-fiction advertisement, the content warning, and the dramatis personae's jokes.
+
+## 53. Chapter 77 (Karabela), checked
+
+15 February on Chel, the same day as ch. 76, and the first chapter from inside the duel's other side. It confirms the ground the commandant accepted, builds the station around it, and turns the ch. 75 question of who is planting what into an order with a supplier, a count and a method.
+
+**What it establishes.**
+
+- **The site is approved** (`11-` §4, `04-` §8). "Duel site confirmed and approved by the commandant. It's The Deeps" — not one of the mines. This closes the first half of `04-` §8's question; the "reasonable location" reading stays open.
+- **Fleet Station Chel** (`11-` §3). Segmented into airlocked modules that each check credentials, about two hundred marines, six fusion reactors buried two hundred metres down and dispersed, oxygen held per compartment, and zero-g Kestrel storage in Hangar 2.
+- **The wing** (`12-` §3, `22-cast.md`). Four pilots on Chel under Fletcher's squadron command: himself, Kitree, Naku and **Britta Lange**, the only one who is not his, from Terra.
+- **The Karabela's camouflage** (`07-` §1). Three-tone grey air-brushed over black for optical camouflage, with Kitree's objection and Fletcher's answer. The 32 short-range missiles of the stat line are not contradicted.
+- **The Radeckis' second offer** (`11-` §4, `06-` §8). A recorded commitment of support to a candidate of their choice before the next imperial election, held to be released at will; acceptance immaterial, because the duel supplies the scandal either way.
+- **The marriage plan** (`11-` §1). Cressida unwed, and a match the family's service might buy.
+- **The minefield** (`07-` §7.5). Two dozen mobile dual-activation mines from Astra Resources, proximity triggers plus a short-range ignition code, laid in pairs, weeks early, in the mapped chambers only.
+- **Kitree's part in it** (`22-cast.md`). She is the one who will carry and lay them; she asks for a promise he will get out.
+- **Fletcher's own reasoning** (`22-cast.md`). Marlowe's coming promotion, "no court martials" because of his father, Kitree as convenience, and children ruling as worth dying for.
+
+**Matched already, and left alone.** The Karabela's mass and loadout (`07-`, ch. 66); Chel's quarries and the three sites (`11-`, chs 41, 43, 48; `04-` §2, ch. 68); Praetorian and clearances (`19-` §4); the press machinery (`11-` §4, chs 49, 64); Cressida (`11-` §1); the cast's earlier appearances (`22-`, chs 30, 38, 41); Astra Resources (`09-`); the mine rules (`07-` §7.5).
+
+**Judgement calls.**
+
+1. **The approval settles the ground, not the law.** `04-` §8's item is marked **partly answered**: the commandant accepts the Deeps, and what an unmapped site does to the "reasonable location" rule is untouched, because the chapter argues tactics rather than law.
+2. **The naming split is recorded four ways, not resolved.** Ch. 77's body has **Naku** and, twice, **Naru**; its cast list has **Nalu**; chs 30 and 41 have **Nalu**; ch. 41's cast list has **Balu**. The cast row now carries all four and the docs use the body spelling for the chapter's own facts.
+3. **"Dual-activation" is left unexplained.** The chapter gives a proximity trigger and an ignition code and does not say what the second activation is; `06-` §8 files the question rather than choosing.
+4. **The mines are canon, the code is not.** `07-` §7.5 records the count, the supplier, the pair-laying and the mapped-chambers limit as canon, and states plainly that remote arming is a scenario rule the `mine` trait does not model and that mobility is a crew action rather than a stat.
+5. **Britta Lange is a suspicion, not a finding.** Fletcher's reasoning is quoted as his; nothing corroborates it, and the cast row says so.
+6. **Fletcher's "head of the squadron" is recorded as stated.** A second-class cadet with command overrides is what the chapter says; whether it is a cadet appointment or a staff one is filed open rather than explained.
+7. **The marriage talk is his calculation.** Cressida's own view does not appear, and `11-` §1 attributes the plan to Tarquin's message.
+8. **The Karabela's paint is not a rules effect.** `07-` records the camouflage as canon description; no modifier is invented, and the chapter does not claim one in play.
+9. **The station's numbers are quoted, not derived.** Six reactors, two hundred metres and "nearly two-hundred marines" are the chapter's; nothing is rounded or extrapolated into a garrison order of battle.
+10. **The atlas was corrected, not extended.** Chel was charted only as a *site* on Vidako IV, which contradicted `11-` §3's canon that it is Vidako's moon. It is now a **moon body** of Vidako carrying Fleet Station Chel (moved off the planet) and **The Deeps** as a battlefield site. The radius is marked ours in the body blurb; the gravity is the canon sixth of a g.
+
+**Open.**
+
+1. Whether the mines are laid, and whether anyone sweeps the Deeps before the duel.
+2. What "dual-activation" means — trigger plus code, or two independent triggers.
+3. Whether Britta Lange is an imperial spy.
+4. Whether the second offer reaches Cassie, and what she does with it.
+5. Whether a cadet's squadron command is a cadet or staff appointment.
+
+**Not added.** The author's note, the Patreon and Discord blocks, the featured-fiction advertisement, the content warning, and the dramatis personae's jokes.
