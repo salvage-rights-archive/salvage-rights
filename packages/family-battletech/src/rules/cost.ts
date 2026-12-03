@@ -34,6 +34,7 @@ import { editionAmmoPrice } from "../data/cost-master-rules";
 import type { AmmoPrice, EditionCost } from "../data/cost-master-rules";
 import { partListed, rowOffered, rulesetOf } from "../data/rulesets";
 import { ONE_SHOT } from "../data/equipment/one-shot";
+import { ammoIdOf } from "./vehicle-shared";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { CLAN_CASE_IDS, clanStructure, explosiveLocations } from "./case";
 import { armorTypeAt, armorTypesUsed, armsOf, configurationOf, engineRatingOf, industrialRulesOf, patchworkActive, patchworkTons, primitiveRulesOf, superheavyOf } from "./mech";
@@ -148,6 +149,29 @@ export function ammoPriceOf(row: EquipmentRow, editionId: string | undefined): {
 export function ammoBinCost(row: EquipmentRow, editionId: string | undefined): number | undefined {
   const found = ammoPriceOf(row, editionId);
   return found && "perTon" in found.price && typeof row.tons === "number" ? found.price.perTon * row.tons : undefined;
+}
+
+/** What one bin of ammunition a 'Mech carries costs under an edition that prices it (Master Rules, Revised p. 151): the price a ton times the bin's tons, or for a munition the
+ * book prices as a multiple of normal, that multiple times the price a ton of the standard round of the weapon it is fired from (our reading: the one weapon of its families the
+ * 'Mech carries; two weapons at different prices leave it unpriced). A string is the reason the bin has no price. */
+function ammoBinPrice(row: EquipmentRow, binTons: number | undefined, editionId: string | undefined, items: readonly { row: EquipmentRow }[], catalog: Catalog): { cost: number; how: string; cite: BookPage; checked: Checked } | string {
+  const found = ammoPriceOf(row, editionId);
+  const edition = rulesetOf(editionId).rules;
+  if (found === undefined) return `${edition?.name ?? "the edition"} prints no price for it`;
+  const tons = binTons ?? row.tons;
+  if (typeof tons !== "number") return "its weight could not be worked out";
+  if ("perTon" in found.price) return { cost: ammoBinCost(row, editionId) ?? found.price.perTon * tons, how: `${money(found.price.perTon)} x ${String(tons)} t`, cite: found.cite, checked: found.checked };
+  const standard = new Set<number>();
+  for (const { row: weapon } of items) {
+    const family = /^([a-z]+)-\d+/.exec(weapon.id)?.[1];
+    if (family === undefined || !(row.feeds as readonly string[] | undefined)?.includes(family)) continue;
+    const standardBin = catalog.rowFor(ammoIdOf(weapon.id), editionId ?? "");
+    const bin = standardBin === undefined ? undefined : ammoPriceOf(standardBin, editionId)?.price;
+    if (bin !== undefined && "perTon" in bin) standard.add(bin.perTon);
+  }
+  const [only] = [...standard];
+  if (standard.size === 1 && only !== undefined) return { cost: found.price.times * only * tons, how: `${String(found.price.times)} x ${money(only)} x ${String(tons)} t`, cite: found.cite, checked: found.checked };
+  return `${standard.size === 0 ? "no weapon on the 'Mech fires it" : "the weapons that could fire it have different ammunition prices"}, so the standard round it is a multiple of is not known`;
 }
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -352,7 +376,15 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       else add(equipment, "Tracks", engineCost(INDUSTRIAL_COST.tracksPerRating, chassis.engine.rating, tons), `${money(INDUSTRIAL_COST.tracksPerRating)} x ${chassis.engine.rating} x ${tons} / ${ENGINE_COST.divisor}`, INDUSTRIAL_COST);
       continue;
     }
-    if (row.kind === "ammunition") continue; // ammunition is not bought for a unit's cost (p.282)
+    if (row.kind === "ammunition") {
+      // A current book leaves ammunition out of a unit's cost (p.282). Master Rules, Revised buys it with the weapons, at the price list's price a ton (p. 151).
+      if (edition) {
+        const bin = ammoBinPrice(row, mountTons, record.editionId, items, catalog);
+        if (typeof bin === "string") skip(mount.name, bin, row.id);
+        else add(equipment, row.name, bin.cost, bin.how, bin);
+      }
+      continue;
+    }
     if (CLAN_CASE_IDS.includes(row.id) && clanStructure(record)) continue; // a Clan structure's CASE is automatic and priced by location, below (p.210)
     if (stemOf(row.id) === "umu") {
       jets.set("umu", [...(jets.get("umu") ?? []), mount]);
