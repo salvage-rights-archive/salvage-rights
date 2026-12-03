@@ -264,6 +264,15 @@ const BASE_SYSTEMS: readonly GalaxySystem[] = [
             "2, 3, 7, 22, 28",
           ),
           site(
+            "testing-quarry",
+            "The testing quarry",
+            "battlefield",
+            3,
+            62,
+            "An abandoned granite quarry south of San Teodoro across the farmlands: pale faces falling a hundred and eighty metres to overgrown slopes and pools of no known depth, and the first waypoint of the academy's Tyro qualification course (chs 37, 76).",
+            "37, 76",
+          ),
+          site(
             "fleet-chel",
             "Fleet Station Chel",
             "station",

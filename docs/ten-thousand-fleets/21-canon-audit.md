@@ -1919,3 +1919,54 @@ Tuesday 11 February, Cassie's side of the same day ch. 72 spends on a sea cliff.
 6. Whether Rain's attention to Pika is reciprocated, and what Arc's reading is worth.
 
 **Not added.** The author's note, the Patreon and Discord blocks, the featured-fiction advertisement, the content warning, and the cast list — which is the previous chapter's, pasted whole, stale jokes included.
+
+## 52. Chapter 76 (Unit Twelve), checked
+
+15 February, the Saturday chs 69 and 75 promised, and the chapter that pays off the qualification thread: the course ch. 37 described from the outside is flown from the cockpit, the princess is cleared to fly, and the academy's own record falls. It also supplies the first full picture of who stands at the foot of a cadet's machine.
+
+**What it establishes.**
+
+- **The result** (`12-` §6, `22-cast.md`). Twenty-seven minutes ahead of the mission clock and a **new academy record**, thirty-two seconds better than **Beecher Red Crest's**; "you're a Tyro pilot".
+- **The patrol over the course** (`12-` §6, `20-` §6). A Saker aloft and a cadet-led patrol on the call sign **Sparrow Hawk Actual**, confirming on comms and taking command "in the event of an emergency". The testing cadet's own call sign stays **Mole Rat Actual**.
+- **The pass mark, in the chapter's own words** (`12-` §6, §8). "A hit rate in excess of sixty-percent".
+- **Unit twelve's fit** (`12-` §6, `07-` §1). A fuelled high-altitude drop pack, a plasma blade magnetically locked to each hip, and a BA 30 mm rotating autocannon instead of the standard laser rifle, chosen for rate of fire.
+- **The course's mechanics from inside** (`12-` §6). Proximity-activated targets, a descent from the rim that trips several at once and confuses the automated scoring, shoulder tracers, and a final target marked a **Singularity Myrmidon**.
+- **Speed under load** (`07-` §1). "Just under twenty-eight kilometers an hour" with a fuelled pack aboard, against ch. 37's 28.6 km/h.
+- **The cockpit's furniture** (`07-` §1). A stock seat rather than a fitted one, a harness secured by hand, and ceramic plates telescoping inward to seal the machine.
+- **A cadet's crew** (`12-` §6, `22-cast.md`). First-year tech students and a crew chief the student-leader picked, display-screen glasses, Guard vetting of every name, and a three-hour inspection of the machine.
+- **An AI's alarm** (`19-` §4). Lyra protests a hundred-and-eighty-metre drop and is overruled, and is then the one calling the kills and the clock.
+- **The spelling split** (`07-` §1). "Seven-barrelled" and "seven-barelled" in the same chapter.
+- **The place** (`galaxy.ts`). The quarry charted as a battlefield site on Vidako IV.
+
+**Matched already, and left alone.** The three-waypoint course and the quarry (`12-` §6, ch. 37); the sixty percent threshold and the Saker (`12-` §6); Mole Rat Actual as Libby's (`12-`, chs 29, 37); the moved date (`12-`, chs 69, 75); hangar 311 (`12-`, chs 36–41); the 30 mm rifle (`07-`, ch. 73); the drop pack (`07-`, ch. 62); the ejection seat (`07-`, ch. 37); the sim's limits (`20-` §4, ch. 62); Ramírez and Morrow (`22-cast.md`, chs 36–44); Arc's restrictions (`12-`, chs 74–75); Lyra's piloting (`19-` §4).
+
+**Judgement calls.**
+
+1. **The date is arithmetic, not a stamp.** The chapter opens "February 15, 2848" and calls it Saturday; ch. 73 dates 11 February a Tuesday, so ch. 75's "qualification test on Saturday" is the 15th and ch. 69's move is what put it there. Recorded as the moved date, not a new one.
+2. **Hangar 311 is a number on a door, not an identification.** Ch. 76 says a hangar labelled 311 held Cassie's test machine; the docs record the number and file the question of whether it is Arc's hangar rather than deciding it.
+3. **"In excess of sixty-percent" is a wording split.** Ch. 37 says a sixty percent hit rate; neither figure is adjusted, and `12-` §8 now carries the question of whether exactly sixty passes.
+4. **Unit twelve is a training machine, not a new mount.** *Lady Ren* stays in 417 and nothing in the chapter gives Cassie a Tyro of her own. Her qualified status is recorded; her machine is not.
+5. **The 28 km/h figure is a speed under load.** It corroborates ch. 37's 28.6 rather than correcting it, and `07-` states it as the pack's cost in speed.
+6. **The Myrmidon is a target designation.** The course's last target is marked one; the chapter does not say the Singularity fields Myrmidons or that the academy expects them.
+7. **Lyra's "panic" is Arc's reading.** The narration hears "a note of panic in the AIs mental voice"; `19-` attributes it to him rather than asserting an AI emotion.
+8. **Red Crest's authority is scoped to the test.** A cadet leading a patrol over a qualification run takes command in an emergency; nothing generalises that to cadets commanding cadets elsewhere.
+9. **The statue is an object, not a rule.** Sitātapatrā is recorded as Arc's gift carried in a pocket; no game effect is invented for it.
+10. **The spelling split is recorded, not normalised.** "Seven-barrelled" appears in the loadout paragraph and "seven-barelled" in the sweep of the artillery position; both are quoted.
+
+**Wiring check, the four layers.** The chapter's canon is now in every place it belongs, and the check was run rather than assumed:
+
+- **Tacticalis (tabletop).** `12-` §6 gains the outcome, the patrol call sign and the crew row; `07-` §1 gains the pack's descent, the stock seat and the rifle's use; `20-` §6's call-sign gap now cites the canon call signs. No scenario was added: a qualification run is an academy test, not a Tacticalis engagement, and `01-` §4's scenarios are unchanged.
+- **Videogame.** No entry was added, and none invented: ch. 76 already stands as the evidence in `20-` §4 for what a simulation cannot fake, while `16-`, the document that decides the video game, carries no per-chapter citations to extend.
+- **Atlas.** `src/data/galaxy.ts` gains **the testing quarry** as a battlefield site on Vidako IV, south of San Teodoro, citing chs 37 and 76; `galaxy.test.ts` and the rest of the package suite pass with it (424 tests).
+- **RPG.** Deliberately unchanged. The chapter adds no creature, people or kit the bestiary or codex carries; the quarry and the estuary are places, and places live in the atlas.
+- **Code against docs.** Every stat key named in `02-`, `07-` and `12-` (92 distinct records) resolves to a name in the rules code, checked mechanically; the fleet, contact and RPG data tables were not touched by this chapter.
+
+**Open.**
+
+1. Whether a hangar labelled 311 is Arc's hangar or one of several carrying the number.
+2. How a qualification run is scored when the course is taken out of order.
+3. Whether exactly sixty percent passes, or "in excess of" means more.
+4. What an academy record earns in merits, standing or patrol priority.
+5. Whether the drop pack is a standard fit for a qualification run or a dispensation.
+
+**Not added.** The author's note, the Patreon and Discord blocks, the featured-fiction advertisement, the content warning, and the dramatis personae's jokes.
