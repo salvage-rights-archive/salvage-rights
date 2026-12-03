@@ -148,7 +148,7 @@ mechanism that blinds an AI to classified material can be used on it without war
 | Iceni | Arcturus "Arc" Sandhurst | 20 |
 | Lyra | Cassie (Cascada Vega Sabran-Solaris) | 21 |
 | Amarok | Commandant Amelia Raab Marlowe | 101 |
-| Aegis | Jessica Morrow, Imperial Guard and first named on the page in ch. 81, where Cassie hears it as Aegis records the Radecki meeting at Jessica's command — two copies of the conversation, one per AI | 81, 121 |
+| Aegis | Jessica Morrow, Imperial Guard and first named on the page in ch. 81, where Cassie hears it as Aegis records the Radecki meeting at Jessica's command — two copies of the conversation, one per AI Ch. 98 gives it a working voice beside her: it supplies the fact she has forgotten ("That is correct", "covering for Jessica's lapse in memory"), predicts her principal ("Cassie is going to hate you for this answer"), and argues the detail should have been issued better kit — "every member of this detail would have been given neural lace and an artificial intelligence before we even got to the system" — with the promise to Clarke that she will have "someone to talk to when Clarke gets through Hard Burn". | 81, 121, 98 |
 | Egeria | Ogden Autenrieth-Fujita the Second | 19 |
 | Skuld | The academy (Fleet-built, third and youngest training AI; siblings at Luna and Morena) Ch. 94 has Kievit Red Crest refused permission to hook Skuld into a study room's holoprojectors for extra games — "Artificial Intelligences like Skuld aren't a toy, Red Crest" — in Professor DeVault's voice | 54, 94 |
 | Praetorian | Fletcher Radecki | 77 |

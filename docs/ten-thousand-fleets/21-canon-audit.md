@@ -2869,3 +2869,97 @@ officers' club (`12-` §6); the code of conduct and the demerits (`12-` §6).
 1. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8.
 2. Whether Cassie's room moved — `12-` §8 (carried from ch. 96).
 3. What Milla caught on K2-155d — `11-` §10 (carried from ch. 96).
+
+## 74. Chapter 98 (Outstanding Threats), checked
+
+19 August 2848, Academy Hill, Vidako. Jessica Morrow's first POV chapter: a guard briefing on the three
+threats standing against the princess imperial.
+
+**What it establishes.**
+
+- **Jessica's rank** (`22-` §2, `11-` §5). **Special agent**, held after "nine months living her life as a
+cadet at the academy", and taken as her own condition for heading the detail.
+
+- **The briefing room** (`12-` §6). The room Sandhurst's group used as a war room, ten chairs, an electronic
+lock, and Clarke's sweep and jammers.
+
+- **The detail's reach** (`12-` §4, `22-` §2). Ten chairs and ten times last year's resources; the kitchen
+posting, the 'Mech monitors, the geostationary commsat, the Luna precedent, and the stated priority of
+princess before boyfriend.
+
+- **The principal's calendar** (`22-` §2). Three years, with New Toledo, jungle patrols, San Teodoro, Terra,
+Zurah V and the *Honorius* tour named as expectation.
+
+- **Cuevas's file** (`22-` §3). Full name, age, the tap under sealed warrant, the two-assignation finding,
+and the leak priced at two thousand credits.
+
+- **The bomb** (`22-` §2, `11-` §3). A device on a 'Mech battery, *The Sad Clown*, 29 August, Pinnacle
+Station security.
+
+- **The quarantine** (`22-` §2, `11-` §10). Seung collects Milla from Tycho Hall; the order filed an hour
+later and approved by Marlowe half an hour after that.
+
+- **Biodine's 2837 dig** (`11-` §2, `22-` §1). A decade-old expedition to the same world, its deaths, its
+settlement, and **Daniel Brantly**.
+
+- **Aegis at work** (`19-` §6). Supplying a forgotten fact, forecasting Cassie's reaction, and arguing the
+detail should have been issued neural lace.
+
+**Matched already, and left alone.** Jessica's mandate, methods and access (`22-` §2, `12-` §4); Aegis and
+its two copies of the Radecki recording (`19-` §6); Kaia, Eshika Kana and Lynn Clarke as named guard (`12-`
+§4); Kaia in the Alu'kan contingent (`species/alukan.md`); Rimas as first-year tech student and crew chief
+(`22-` §2); Milla, Seung and the rash (`22-` §2, `11-` §10); Vogel's authority over the quarantine rule
+(`22-` §1); the fleet academy on Luna and its place in the three academies (`11-` §3); the study rooms and
+the officers' club (`12-` §6); Tarquin Radecki and the appropriations seat (`22-` §3); the Palacio de las
+Orquídeas (`11-` §3).
+
+**Judgement calls.**
+
+1. **A guard rank is not an academy one.** "Special agent" goes into `11-` §5 with the court's titles rather
+than `12-` §7's formation ranks, because the chapter presents it as a promotion inside the Imperial Guard
+and not a cadet grade.
+
+2. **The three years are a projection, not a schedule.** "probably Zurah V between semesters" is Jessica's
+estimate and is recorded with that hedge; nothing in the chapter dates any of the visits.
+
+3. **The bomb is a plan, not an outcome.** Ch. 98 stops before the twenty-ninth. `22-` records the plot and
+the interception Eshika is preparing, and says nothing about whether it works.
+
+4. **Benny and Benjamin are recorded side by side.** Ch. 76's narrative and its cast list have **Benny**;
+ch. 98 has **Benjamin**. Neither is corrected to the other.
+
+5. **Daniel Brantly leaves the unplaced list on this pass's evidence only.** Ch. 98 makes him Vogel's
+husband and one of the 2837 dead, so `22-` moves him out of §7 into §1 and keeps the ch. 116 reference the
+list already carried, since that chapter has not been swept here.
+
+6. **Two expeditions, one woman.** The 2837 Biodine dig had **Amity Vogel Brantly** as a graduate student;
+the dig whose crates reach the academy in ch. 92 is the one "the professor who led the expedition" ran.
+`22-` §1 records both roles and does not merge them, and nothing says what she was doing in the eleven years
+between.
+
+7. **The first name agrees, and stops there.** Ch. 98 has "Amelia Marlowe"; `22-` §1 already carries
+**Amelia Raab Marlowe** from later chapters. No correction is made either way, and the middle name is not
+attributed to this chapter.
+
+8. **The rash is quarantined, not explained.** `11-` §10 still carries the question and now records what the
+quarantine order was — filed by Seung, approved by Marlowe — while saying plainly that no chapter names the
+condition.
+
+9. **The commsat and the 'Mech monitors are capability, not crunch.** No figures are given for either, so
+they stay in `12-` §4 with the guard and out of `07-`.
+
+10. **Cast colour stays in the cast.** Kaia's size, Eshika's notes and Clarke's sleeping are quoted in `22-`
+§2 and nowhere else; the chapter gives them no bearing on the threat work.
+
+11. **Aegis's judgement is recorded as Aegis's.** That every agent should have had lace and an AI is the
+AI's opinion in a private exchange, and `19-` §6 attributes it rather than treating it as guard policy.
+
+**Open, and where it now lives.**
+
+1. What Milla caught on K2-155d — `11-` §10 (carried, and narrowed by the quarantine).
+
+2. Whether Amity Vogel went back to K2-155d for her husband — `11-` §10 (new).
+
+3. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8 (carried).
+
+4. Whether Cassie's room moved — `12-` §8 (carried from ch. 96).
