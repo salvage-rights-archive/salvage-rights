@@ -177,9 +177,25 @@ describe("targeting (p. 91)", () => {
 });
 
 describe("what Maximum Tech gives no rule for", () => {
-  it("counts 0 and says p. 90 gives it none: the compact and laser heat sinks, the coolant pod's own value and the satellite uplink", () => {
-    const result = bv(base({ mounts: [at("enhanced-satellite-uplink-is", "HD", 5)] }));
+  it("counts 0 and says p. 90 gives it none: the coolant pod's own value", () => {
+    const result = bv(base({ mounts: [at("coolant-pod-is", "LT", 5)] }));
     expect(result.zeroByRule.some((z) => /no significant effect/.test(z.why) && /p\. 90/.test(z.why))).toBe(true);
     expect(result.unvalued).toEqual([]);
+  });
+});
+
+describe("what a unit leaves to its side (pp. 91-93)", () => {
+  const note = (record: MechRecord) => bv(record).zeroByRule.map((z) => z.why).filter((why) => /200/.test(why));
+  it("says beside the satellite uplink that its side adds 200 with the page, and adds none to the unit's figure", () => {
+    const plain = bv(base());
+    const result = bv(base({ mounts: [at("enhanced-satellite-uplink-is", "HD", 5)] }));
+    expect(note(base({ mounts: [at("enhanced-satellite-uplink-is", "HD", 5)] }))).toEqual(["no BV of its own; its side adds 200, once for the side, not in this figure (Maximum Tech, Revised p. 91)"]);
+    expect(result.total).toBe(plain.total);
+    expect(result.additions).toEqual(plain.additions);
+    expect(result.unvalued).toEqual([]);
+  });
+  it("says beside the command console that its side adds 200 too, with the page, on top of the 25 its own figure takes", () => {
+    const record = base({ mounts: [at("cockpit-command-console-is", "HD", 5)] });
+    expect(note(record)).toEqual(["its side adds 200, not in this figure, and an uplink's does not stack with it on a mobile HQ (Maximum Tech, Revised p. 91); its own 25 is in the defensive figure"]);
   });
 });

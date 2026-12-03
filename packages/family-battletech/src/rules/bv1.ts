@@ -312,6 +312,9 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     }
     else if (TAG_ARROW.tagIds.includes(row.id)) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own; with Arrow IV and homing missiles it adds ${String(TAG_ARROW.points)} to the final BV (p. ${String(TAG_ARROW.page)})` });
     else if (stem === L3.jumpPack.stem) continue; // valued on the final figure, below
+    // The uplink and the command console add to the side, not the unit (pp. 91, 93): a note beside the figure, as the TAG and Arrow IV note is, never a part of it.
+    else if (stem === L3.sideBonus.uplinkStem) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own; its side adds ${String(L3.sideBonus.uplink)}, once for the side, not in this figure (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.mech)})` });
+    else if (stem === L3.sideBonus.consoleStem) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `its side adds ${String(L3.sideBonus.commandConsole)}, not in this figure, and an uplink's does not stack with it on a mobile HQ (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.mech)}); its own ${String(L3.cockpits.commandConsole)} is in the defensive figure` });
     else if (L3.noEffect.includes(stem)) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no significant effect on Battle Value (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.general)})` });
     else {
       const entry = bv1Entry(row.id);

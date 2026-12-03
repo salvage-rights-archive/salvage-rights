@@ -256,7 +256,7 @@ export const BV1_LEVEL_THREE = {
    * weight class (0.5 for 10 to 55 tons, 1 for 60 to 85, 2 for 90 to 100: the example gives 8, 4 and 2 MP for a 4-ton pack), and never more than the Walking MP (p. 81). */
   jumpPack: { stem: "jump-pack", perMp: 5, tonsPerJet: [{ upTo: 55, tons: 0.5 }, { upTo: 85, tons: 1 }, { upTo: Infinity, tons: 2 }] },
   /** What the unit's figure leaves to its side: the satellite uplink and the command console, 200 each, once for a side (p. 91). */
-  sideBonus: { uplinkIds: ["enhanced-satellite-uplink-is", "enhanced-satellite-uplink-clan"], uplink: 200, commandConsole: 200 },
+  sideBonus: { uplinkIds: ["enhanced-satellite-uplink-is", "enhanced-satellite-uplink-clan"], uplinkStem: "enhanced-satellite-uplink", consoleStem: "cockpit-command-console", uplink: 200, commandConsole: 200 },
 };
 
 /** The weapon and equipment rows of Maximum Tech's table (p. 90), by full catalog id: [id, item BV, ammunition BV a ton, single-shot BV]. A row printed with a slash prints the item BV and the single-shot BV. */
