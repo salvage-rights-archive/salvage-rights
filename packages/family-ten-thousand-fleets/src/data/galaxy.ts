@@ -284,7 +284,7 @@ const BASE_SYSTEMS: readonly GalaxySystem[] = [
         gravityG: 0.16,
         atmosphere: "none",
         blurb:
-          "Vidako's artificial moon at just under a sixth of a g: Alu'kan engineers hauled trillions of tons of rock into orbit over decades and smashed it together, and the cuts, canyons, quarries and fissures left behind are the academy's training ground and the duelling ground of the book (chs 43, 44, 48). The radius here is ours; the gravity is canon.",
+          "Vidako's artificial moon at just under a sixth of a g: Alu'kan engineers hauled trillions of tons of rock into orbit over decades and smashed it together, and the cuts, canyons, quarries and fissures left behind are the academy's training ground and the duelling ground of the book (chs 43, 44, 48). The radius and orbit here are ours; the gravity is canon.",
         sites: [
           site(
             "fleet-chel",
@@ -292,7 +292,7 @@ const BASE_SYSTEMS: readonly GalaxySystem[] = [
             "station",
             0,
             -60,
-            "Vidako's naval station and the story's most common location stamp: highly segmented, every module behind its own airlock, with six fusion reactors buried two hundred metres down (ch. 77).",
+            "Vidako's naval station and the story's most common location stamp: highly segmented, every module behind its own airlock, with six fusion reactors buried two hundred metres down (ch. 77). Coordinates are ours.",
             "41, 43, 48, 57, 64, 77",
           ),
           site(
@@ -301,7 +301,7 @@ const BASE_SYSTEMS: readonly GalaxySystem[] = [
             "battlefield",
             41,
             -18,
-            "A fissure system in Chel's rock, mapped only as far as the entrance and chosen by Arc as the duel's ground: close quarters that strip a Kestrel's range advantage, accepted by the commandant (chs 68, 75, 77).",
+            "A fissure system in Chel's rock, mapped only as far as the entrance and chosen by Arc as the duel's ground: close quarters that strip a Kestrel's range advantage, accepted by the commandant (chs 68, 75, 77). Coordinates are ours.",
             "68, 75, 77",
           ),
         ],

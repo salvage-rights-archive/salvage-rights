@@ -98,6 +98,8 @@ ours.
 | ---------- | ---------- | -------------------------------------------------- |
 | Cadet      | 0          | Four years at the Imperial Mech Academy on Vidako; the space-based track opens only to cadets who can pull more than 5 g without passing out (ch. 6) |
 
+**Demerits, in canon numbers.** Ch. 78 is the only priced sentence in the capture: **two hundred and fifty demerits** for each of two charges (absence without leave, and leaving a sentry post), with the rest of the semester's passes gone and **five hours of walking tours** per charge. That sits inside ch. 26's fifty-to-four-hundred band for fighting, so the scale is at least consistent front to back; a table should treat 250 as the high end of a career-damaging offence rather than the maximum.
+
 **Merits, in canon numbers.** A passed course is worth up to **50 merits** by grade; five courses a semester, two
 semesters a year, so a perfect semester is **250 merits** and a perfect year **500**. One genetic treatment from the infirmary costs **1,000
 merits** — two perfect years buys one. Best time on the obstacle course is **10**, a guest lecture after supper is
