@@ -8,6 +8,7 @@ import { groupOf } from "../catalog";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { engineTons } from "../mech";
 import { own, tidy } from "../walk";
+import { protoBookOf } from "./edition";
 import { plainRun } from "./movement";
 import { isGlider, isQuad, limitRows } from "./config";
 import { armorTypeOf, cockpitKg, jumpSystemOf, torsoItemsLost, wingKg } from "./options";
@@ -109,17 +110,45 @@ export function mountKg(mount: ProtoMount, catalog: Catalog, record: Pick<ProtoR
   return typeof tons === "number" ? Math.round(tons * 1000) : undefined;
 }
 
-/** The weight of the ammunition carried for a mount (the weight per shot x the shots, up to the next whole kilogram, p. 88); 0 for an item with none. */
-export function ammoKg(mount: ProtoMount): number {
+/** What `ammoKg` and `usesAmmo` need to read the edition's ProtoMech book: the record's edition, and the catalog for a weapon the book's table does not list. Without it, TechManual's table. */
+export interface AmmoContext {
+  editionId?: string;
+  catalog?: Catalog;
+}
+
+/** The kilograms one shot of a (non-launcher) item's ammunition weighs: TechManual's table, or under an edition with a ProtoMech book of its own the rows that book prints (equal figures) and, for
+ * any other weapon, its ammunition's ton over its shots a ton, found in the catalog (the book says its table's weights need not match the same ammunition for other units, p. 126). */
+function kgPerShot(mount: Pick<ProtoMount, "equipmentId">, ctx: AmmoContext | undefined): number | undefined {
+  if (mount.equipmentId === null) return undefined;
+  const book = protoBookOf(ctx?.editionId);
+  if (book === undefined || book.rules.ammoRows.includes(mount.equipmentId)) return own(PROTO_AMMO_KG.rows, mount.equipmentId);
+  // The ammunition row of a weapon is "ammo-" and its id, with an LB-X weapon's "-x-ac-" as "-x-" ("lb-2-x-ac-clan" fires "ammo-lb-2-x-clan").
+  const shots = ctx?.catalog?.rowFor(`ammo-${mount.equipmentId}`.replace("-x-ac-", "-x-"), ctx.editionId ?? "")?.shotsPerTon;
+  return shots === undefined ? undefined : 1000 / shots;
+}
+
+/** The weight of the ammunition carried for a mount (the weight per shot x the shots, up to the next whole kilogram, p. 88; under Master Rules, Revised the table of its p. 126); 0 for an item with none. */
+export function ammoKg(mount: ProtoMount, ctx?: AmmoContext): number {
   const shots = mount.shots !== undefined && mount.shots > 0 ? mount.shots : 0;
   const launch = launcherOf(mount);
-  if (launch) return Math.ceil(tidy(shots * tubesOf(mount) * launch.launcher.kgPerMissile));
-  const per = mount.equipmentId === null ? undefined : own(PROTO_AMMO_KG.rows, mount.equipmentId);
+  if (launch) {
+    const book = protoBookOf(ctx?.editionId);
+    const per = book === undefined ? launch.launcher.kgPerMissile : book.rules.missileKg[launch.kind];
+    return per === undefined ? 0 : Math.ceil(tidy(shots * tubesOf(mount) * per));
+  }
+  const per = kgPerShot(mount, ctx);
   return per === undefined ? 0 : Math.ceil(tidy(shots * per));
 }
 
-/** Whether an item takes ammunition (so the editor asks for shots): launchers and the weapons the Ammunition Weight Table lists. */
-export const usesAmmo = (mount: Pick<ProtoMount, "equipmentId">): boolean => launcherOf(mount) !== undefined || (mount.equipmentId !== null && own(PROTO_AMMO_KG.rows, mount.equipmentId) !== undefined);
+/** Whether an item takes ammunition (so the editor asks for shots): launchers and the weapons the Ammunition Weight Table lists (under an edition's own book, those whose ammunition the catalog has too). */
+export function usesAmmo(mount: Pick<ProtoMount, "equipmentId">, ctx?: AmmoContext): boolean {
+  const launch = launcherOf(mount);
+  if (launch) {
+    const book = protoBookOf(ctx?.editionId);
+    return book === undefined || book.rules.missileKg[launch.kind] !== undefined;
+  }
+  return kgPerShot(mount, ctx) !== undefined;
+}
 
 /** An energy weapon, for the heat sinks it needs: the Energy group, and plasma weapons, which a ProtoMech treats as energy weapons (errata v8.0, p. 235). */
 export const isEnergy = (row: EquipmentRow): boolean => row.kind === "weapon" && (groupOf(row).id === "energy" || row.id.startsWith("plasma-"));
@@ -167,7 +196,7 @@ export function tally(record: ProtoRecord, catalog: Catalog): Tally {
   for (const mount of record.mounts) {
     const name = mountName(mount) || "Unnamed item";
     add(name, mountKg(mount, catalog, record));
-    const ammo = ammoKg(mount);
+    const ammo = ammoKg(mount, { editionId: record.editionId, catalog });
     if (ammo > 0) add(`${name} ammunition`, ammo);
   }
   return { lines, total: lines.reduce((sum, line) => sum + line.kg, 0), unknown };

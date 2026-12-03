@@ -54,6 +54,29 @@ export interface EditionVehicleRules {
   checksOff: string[];
 }
 
+/** How the book builds a ProtoMech where it differs from TechManual (pp. 124-126, audit A section 5.3). The ProtoMech code reads this through `rulesetOf(record.editionId).rules?.protomech`; a ruleset
+ * with none keeps the current code. Every structure, armor, engine, jump jet, heat sink and location figure the book prints equals TechManual's (audit A 5.3), so none is repeated: what is here is
+ * what the book adds, drops or reads differently. */
+export interface EditionProtoRules {
+  /** The weights the book builds: 2 to 9 tons in whole tons (p. 124), and no Ultraheavy band, quad or glider. */
+  weight: { min: number; max: number };
+  /** The printed page of each rule a finding rests on: the chassis (weight, tech base, biped, structure) p. 124; the cockpit, engine, jump jets, armor and location limits p. 125; the main gun, rear
+   * fire, heat sinks, launchers and ammunition p. 126. `weight` is the 'Mech rule that a unit's weight may not fall short of its tonnage (p. 116), which the ProtoMech procedure says it is based on
+   * (p. 124): our reading, so the ProtoMech's unspent weight is an error as the 'Mech's is. */
+  pages: { chassis: number; cockpit: number; engine: number; jump: number; armor: number; locations: number; torsoWeight: number; mainGun: number; rear: number; heat: number; launchers: number; ammo: number; weight: number };
+  /** The ProtoMech Ammunition Weights Table (p. 126) rows that name a Clan weapon, by catalog id: the kilograms a shot weighs are the figure of `PROTO_AMMO_KG` for the same id (equal to TechManual's). The
+   * table's AC/2 and AC/5 are read as the Ultra AC/2 and Ultra AC/5, the only Clan autocannon of those sizes (our reading). A weapon not listed weighs its ammunition as the same ammunition weighs for
+   * other units, a ton over the shots a ton (the page says the table's weights "will not always match" those of other units), and is worked out from the catalog. */
+  ammoRows: string[];
+  /** The kilograms one missile weighs, by launcher kind (`PROTO_LAUNCHERS` key): the table's LRM is 25 kg for 3 missiles, the SRM 10 a missile. The Streak SRM is not on the table: read as the SRM's 10
+   * (our reading; Maximum Tech, Revised's cost of the Hydra, which buys 300 kg for 10 volleys of a Streak SRM 3, agrees). A kind not here is not a launcher the book has (the Streak LRM). */
+  missileKg: Record<string, number>;
+  /** What the book keeps from a ProtoMech by catalog id stem, and the page that says so (p. 125: special construction, MASC, CASE, A-pods, targeting computers; p. 126: ATMs, double heat sinks). */
+  barred: { what: string; stems: string[]; page: number }[];
+  /** ProtoMech check ids that do not apply: the book has no years, eras or rules levels to ask for. */
+  checksOff: string[];
+}
+
 export interface EditionRules {
   /** The book as findings cite it. */
   book: string;
@@ -93,6 +116,8 @@ export interface EditionRules {
   cost: EditionCost;
   /** How it builds a combat vehicle. Absent: the vehicle rules as they are. */
   vehicle?: EditionVehicleRules;
+  /** How it builds a ProtoMech. Absent: the ProtoMech rules as they are. */
+  protomech?: EditionProtoRules;
   /** What the book says of Omni units: the page of its rules, and whether it asks for a Primary and at least one Alternate (TechManual p. 20 does; this book does not). Absent: TechManual's. */
   omni?: { page: number; alternateRequired: boolean };
 }
@@ -207,5 +232,20 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
       "omni-pod-space": 129,
     },
     checksOff: ["time"],
+  },
+  protomech: {
+    weight: { min: 2, max: 9 },
+    pages: { chassis: 124, cockpit: 125, engine: 125, jump: 125, armor: 125, locations: 125, torsoWeight: 126, mainGun: 126, rear: 126, heat: 126, launchers: 126, ammo: 126, weight: 116 },
+    ammoRows: ["ams-clan", "heavy-machine-gun-clan", "light-machine-gun-clan", "machine-gun-clan", "narc-missile-beacon-clan", "ultra-ac-2-clan", "ultra-ac-5-clan"],
+    missileKg: { lrm: 25 / 3, srm: 10, streak: 10 },
+    barred: [
+      { what: "CASE", stems: ["case"], page: 125 },
+      { what: "A-pods", stems: ["a-pods"], page: 125 },
+      { what: "MASC", stems: ["masc"], page: 125 },
+      { what: "targeting computers", stems: ["targeting-computer"], page: 125 },
+      { what: "ATMs", stems: ["atm-3", "atm-6", "atm-9", "atm-12"], page: 126 },
+      { what: "double heat sinks", stems: ["double-heat-sink"], page: 126 },
+    ],
+    checksOff: ["level", "year", "era"],
   },
 };
