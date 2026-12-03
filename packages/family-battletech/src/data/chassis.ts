@@ -16,7 +16,7 @@ import type { UnitId } from "./units";
 const WITH_GOTHIC: GameId[] = ["classic", "gothic"];
 
 export interface Cite {
-  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook";
+  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised";
   page: number;
 }
 export type Checked = "page" | "text";
@@ -359,6 +359,31 @@ export interface EngineType extends PartFacts {
   side: number;
 }
 const P214: Cite = { book: "TechManual", page: 214 };
+/**
+ * The Large Fusion Engine Table (Maximum Tech, Revised printed p. 58, read against the page image): the tons of a large engine for the ratings above 400, up to 500. The extralight and XXL kinds weigh a half and a third of it
+ * (the Combined Engines Table, same page), to the half ton, and a large internal combustion engine twice it.
+ */
+export const LARGE_ENGINE_WEIGHTS: Record<number, number> = {
+  405: 56.5, 410: 61, 415: 66.5, 420: 72.5, 425: 79.5, 430: 87.5, 435: 97, 440: 107.5, 445: 119.5, 450: 133.5,
+  455: 150, 460: 168.5, 465: 190, 470: 214.5, 475: 243, 480: 275.5, 485: 313, 490: 356, 495: 405.5, 500: 462.5,
+};
+const largeWeights = (factor: number): Record<number, number> =>
+  Object.fromEntries(Object.entries(LARGE_ENGINE_WEIGHTS).map(([rating, tons]) => [Number(rating), Math.ceil(Math.round(tons * factor * 2 * 1e6) / 1e6) / 2]));
+const LARGE_ENGINE = (name: string, factor: number, side: number, techBase: "inner-sphere" | "clan" | "both", rules?: string): EngineType => ({
+  name,
+  label: name.replace(/ \(.*\)$/, "") + " Engine",
+  weightFactor: factor,
+  weightTable: largeWeights(factor),
+  ct: 8,
+  side,
+  techBase,
+  onlyEditions: ["master-rules-revised"],
+  cite: { book: "Maximum Tech, Revised", page: 58 },
+  checked: "page",
+  ...(rules === undefined ? {} : { rules, rulesCite: { book: "Maximum Tech, Revised", page: 58 } }),
+});
+const XXL_HEAT = "Runs hotter: 2 heat standing, 4 walking, 6 running, and jumping heat is doubled (at least 6).";
+
 export const ENGINE_TYPES: Sourced & { types: Record<string, EngineType> } = {
   cite: { book: "TechManual", page: 50 },
   checked: "page",
@@ -420,6 +445,13 @@ export const ENGINE_TYPES: Sourced & { types: Record<string, EngineType> } = {
       rules: "Runs hotter: 2 heat standing, 4 walking, 6 running, and jumping heat is doubled (at least 6).",
       rulesCite: { book: TO, page: 121 },
     },
+    // The large engines of Maximum Tech, Revised (p. 58): ratings above 400, 2 more slots in the center torso, a 5-ton gyro. No current book's table has them under these rules, so they are the edition's alone.
+    large: LARGE_ENGINE("Large Fusion", 1, 0, "both"),
+    "large-xl": LARGE_ENGINE("Large XL Fusion", 0.5, 3, "inner-sphere"),
+    "large-xl-clan": LARGE_ENGINE("Large XL Fusion (Clan)", 0.5, 2, "clan"),
+    "large-xxl": LARGE_ENGINE("Large XXL Fusion", 1 / 3, 6, "inner-sphere", XXL_HEAT),
+    "large-xxl-clan": LARGE_ENGINE("Large XXL Fusion (Clan)", 1 / 3, 4, "clan", XXL_HEAT),
+    "large-ice": LARGE_ENGINE("Large Internal Combustion", 2, 0, "both"),
     // Age of War extralight engine: mounted as an Inner Sphere XL (Interstellar Operations: Alternate Eras printed p.66).
     "prototype-xl": {
       name: "XL Fusion (Prototype)",
@@ -1565,6 +1597,7 @@ export const PARTS_IN_EDITION: Record<string, readonly (readonly [part: string, 
 export const PARTS_IN_BOOK: Record<string, readonly (readonly [part: string, page: number])[]> = {
   "Maximum Tech, Revised": [
     ["engine:compact", 58], ["engine:xxl", 58], ["engine:xxl-clan", 58],
+    ["engine:large", 58], ["engine:large-xl", 58], ["engine:large-xl-clan", 58], ["engine:large-xxl", 58], ["engine:large-xxl-clan", 58],
     ["cockpit:torso-mounted", 61],
     ["structure:reinforced", 62], ["structure:composite", 62],
     ["armor:hardened", 75], ["armor:light-ferro-fibrous", 75], ["armor:heavy-ferro-fibrous", 75],

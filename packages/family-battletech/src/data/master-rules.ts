@@ -86,6 +86,12 @@ export interface EditionLevelThree {
   book: string;
   /** Armor types an OmniMech may not wear (p. 75: hardened and reactive; the Clan one is the same armor). `ARMOR.types` ids. */
   omniBarredArmor: { types: string[]; page: number };
+  /** The large engines: their `ENGINE_TYPES` ids, and the least rating a large engine is built at (p. 58: ratings above 400). */
+  largeEngines: { types: string[]; minRating: number; page: number };
+  /** The targeting and tracking systems (pp. 58-59): a 'Mech has one, and a targeting computer or a C3 computer counts as one when the 'Mech has any of these. Catalog id stems. */
+  targeting: { systems: string[]; counts: string[]; what: string; page: number };
+  /** The command console is for 'Mechs of at least this many tons (p. 60: heavy or assault), and Inner Sphere only (p. 59). Catalog id stems. */
+  commandConsole: { stems: string[]; minTons: number; page: number };
 }
 
 export interface EditionRules {
@@ -201,7 +207,14 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
   // Patchwork armor is a Level Three option now (Maximum Tech p. 75), so its check runs.
   checksOff: ["era", "shields", "lam", "superheavy", "primitive", "quadvee", "frankenmech"],
   cost: MASTER_RULES_REVISED_COST,
-  levelThree: { book: "Maximum Tech, Revised", omniBarredArmor: { types: ["hardened", "reactive", "reactive-clan"], page: 75 } },
+  levelThree: {
+    book: "Maximum Tech, Revised",
+    omniBarredArmor: { types: ["hardened", "reactive", "reactive-clan"], page: 75 },
+    largeEngines: { types: ["large", "large-xl", "large-xl-clan", "large-xxl", "large-xxl-clan", "large-ice"], minRating: 401, page: 58 },
+    // Our reading of pp. 58-59: the one-system sentence counts the targeting computer and the C3 computer, which the page says count as a targeting and tracking system, only against the Level Three systems.
+    targeting: { systems: ["long-range-targeting", "short-range-targeting", "variable-range-targeting", "anti-aircraft-targeting", "multi-trac", "multi-trac-ii"], counts: ["targeting-computer", "c3-computer-master", "c3-computer-slave", "improved-c3-computer"], what: "targeting or tracking system", page: 58 },
+    commandConsole: { stems: ["cockpit-command-console"], minTons: 60, page: 60 },
+  },
   vehicle: {
     // The Vehicle Table (p. 127): Tracked, Wheeled, Hovercraft, Hydrofoil, Displacement Hull, Submarine and VTOL.
     motives: ["tracked", "wheeled", "hover", "hydrofoil", "naval", "submarine", "vtol"],

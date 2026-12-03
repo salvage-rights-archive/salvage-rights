@@ -6,6 +6,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { equipmentAvailable } from "./availability";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
+import { MAXIMUM_TECH_REVISED_ROWS } from "../data/equipment/maximum-tech";
 import { bipedRecord, mount } from "./fixtures";
 import { levelItems, lowestLevelFor } from "./levels";
 
@@ -13,6 +14,8 @@ let catalog: Catalog;
 beforeAll(async () => {
   catalog = await loadCatalog();
 });
+// The rows the catalog held when the checksums were taken: the rows Maximum Tech adds for Master Rules, Revised alone are new, and a test of their own holds them (master-rules-large-engines.test.ts).
+const baseline = () => catalog.all().filter((r) => !MAXIMUM_TECH_REVISED_ROWS.some((group) => group.items.some((item) => item.id === r.id)));
 const hash = (lines: string[]) => createHash("sha256").update(lines.join("\n")).digest("hex").slice(0, 16);
 
 const LEVELS = ["introductory", "standard", "advanced", "experimental", "licensed-noncanon", "fan-made", "unlimited"] as const;
@@ -36,7 +39,7 @@ describe("Master Rules, Revised at Level Two, as it was before the edition had l
       const ids = catalog.offered("master-rules-revised", { techBase, year: null, level: "standard" }).map((r) => r.id).sort();
       seen.push(`offered ${techBase} ${String(ids.length)} ${hash(ids)}`);
       const record = bipedRecord({ editionId: "master-rules-revised", techBase, year: null, rulesLevel: "standard" });
-      const avail = catalog.all().filter((r) => r.techBase === techBase).map((r) => `${r.id} ${String(equipmentAvailable(r, record, catalog))}`);
+      const avail = baseline().filter((r) => r.techBase === techBase).map((r) => `${r.id} ${String(equipmentAvailable(r, record, catalog))}`);
       seen.push(`available ${techBase} ${String(avail.length)} ${hash(avail)} ${String(avail.filter((a) => a.endsWith("true")).length)}`);
     }
     expect(seen).toEqual([
@@ -62,7 +65,7 @@ describe("the current editions and Gothic, as they were before Master Rules, Rev
     it(`${edition}: the level items, lowest level and availability of a 'Mech mounting each row`, () => {
       const items: string[] = [];
       const lowest: string[] = [];
-      for (const row of catalog.all()) {
+      for (const row of baseline()) {
         const record = bipedRecord({ editionId: edition, techBase: row.techBase, year: null, rulesLevel: "unlimited", mounts: [mount("m", row.id, "RT", 0)] });
         items.push(`${row.id} ${levelItems(record, catalog).map((i) => `${i.what}:${i.name}:${i.level}`).join(",")}`);
         lowest.push(`${row.id} ${lowestLevelFor(record, catalog)}`);
