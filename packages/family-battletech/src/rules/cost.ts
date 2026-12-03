@@ -200,9 +200,7 @@ export function ammoBinPrice(
 // Formulas for the variable-cost items, one per rule the book states as a formula. Each takes only numbers.
 // ---------------------------------------------------------------------------------------------------------------
 /** Engine (p.278): the type's figure times the rating times the 'Mech's tonnage, over 75. */
-/** Maximum Tech, Revised prices a slot of component armor at 150,000 (p. 87). */
-const COMPONENT_ARMOR_PER_SLOT = 150_000;
-export const engineCost =(perRating: number, rating: number, tons: number) => (perRating * rating * tons) / ENGINE_COST.divisor;
+export const engineCost = (perRating: number, rating: number, tons: number) => (perRating * rating * tons) / ENGINE_COST.divisor;
 /** Jump jets (p.278): the type's figure times the square of the number of jets times the 'Mech's tonnage. */
 export const jumpJetCost = (perJetSquared: number, jets: number, tons: number) => perJetSquared * jets * jets * tons;
 /** MASC (p.278): 1,000 times the engine rating times the MASC's tons. */
@@ -267,7 +265,12 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   else skip(`Cockpit "${chassis.cockpit}"`, noPrice("cockpit", chassis.cockpit, "the cost table has no such cockpit"));
   add(structural, "Life support", LIFE_SUPPORT_COST.cost, money(LIFE_SUPPORT_COST.cost), LIFE_SUPPORT_COST);
   if (tonsKnown) {
-    add(structural, "Sensors", SENSORS_COST.perTon * tons, `${money(SENSORS_COST.perTon)} x ${tons}`, SENSORS_COST);
+    // Under the edition with Level Three the variable-range and Multi-Trac II systems are sensor packages priced by the 'Mech's tonnage in place of the standard sensors (Maximum Tech p. 87).
+    const sensorPrices = edition?.cost.levelThree?.sensors ?? {};
+    const sensorSystem = items.find(({ row }) => own(sensorPrices, stemOf(row.id)));
+    const sensorBook = edition?.cost.levelThree === undefined ? undefined : { book: edition.cost.levelThree.book, page: edition.cost.levelThree.pages.sensors ?? edition.cost.levelThree.pricePage };
+    if (sensorSystem !== undefined && sensorBook !== undefined) add(structural, "Sensors", (sensorPrices[stemOf(sensorSystem.row.id)] ?? 0) * tons, `${money(sensorPrices[stemOf(sensorSystem.row.id)] ?? 0)} x ${tons}`, { cite: sensorBook, checked: "page" }, sensorBook);
+    else add(structural, "Sensors", SENSORS_COST.perTon * tons, `${money(SENSORS_COST.perTon)} x ${tons}`, SENSORS_COST);
     const tsm = tsmOf(record, items);
     const key = tsm === "prototype" ? "prototype-tsm" : tsm ? "tsm" : own(MUSCULATURE_COST.rows, chassis.myomer) ? chassis.myomer : "standard";
     // A superheavy 'Mech's musculature is priced by its own formula (IO:AE printed p.217).
@@ -320,7 +323,8 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   if (edition?.cost.levelThree !== undefined) {
     const armored = armoredParts(record);
     const book = { book: edition.cost.levelThree.book, page: edition.cost.levelThree.pricePage };
-    for (const [label, part] of [["Armored engine", armored.engine], ["Armored cockpit", armored.cockpit]] as const) if (part) add(structural, label, part.slots * COMPONENT_ARMOR_PER_SLOT, `${money(COMPONENT_ARMOR_PER_SLOT)} x ${part.slots}`, { cite: book, checked: "page" }, book);
+    const perSlot = edition.cost.levelThree.componentArmorPerSlot;
+    for (const [label, part] of [["Armored engine", armored.engine], ["Armored cockpit", armored.cockpit]] as const) if (part) add(structural, label, part.slots * perSlot, `${money(perSlot)} x ${part.slots}`, { cite: book, checked: "page" }, book);
   }
 
   // Engine
@@ -339,7 +343,9 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   else skip(`Gyro "${chassis.gyro}"`, gyro ? "its weight could not be worked out" : noPrice("gyro", chassis.gyro, "the cost table has no such gyro"));
 
   // Heat sinks: the count is the chassis's; the placed heat sink mounts only say where they go
-  const sinks = unlisted("heatSink", chassis.heatSinks.type) ? undefined : own(HEAT_SINK_COST.rows, chassis.heatSinks.type);
+  // The sinks Maximum Tech prices on rows of its own (the compact sink) take that row, whatever the current books print.
+  const sinkRow = (type: string): { each: number; free: number; assumed?: true } | undefined => (levelThree("heatSink", type) !== undefined ? own(edition?.cost.levelThree?.heatSinks ?? {}, type) : undefined) ?? own(HEAT_SINK_COST.rows, type);
+  const sinks = unlisted("heatSink", chassis.heatSinks.type) ? undefined : sinkRow(chassis.heatSinks.type);
   if (sinks && Number.isFinite(chassis.heatSinks.count)) {
     if (sinks.assumed) assume(`Heat sinks "${chassis.heatSinks.type}"`);
     // With a non-fusion engine there are no free sinks: every one is paid for (printed p.278).
@@ -349,7 +355,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   } else skip(`Heat sinks "${chassis.heatSinks.type}"`, noPrice("heatSink", chassis.heatSinks.type, "the cost table has no such heat sink"));
   // The second kind of a mixed record is priced at its own figure, and none of its sinks come free with the engine.
   for (const group of chassis.heatSinks.extra ?? []) {
-    const row = unlisted("heatSink", group.type) ? undefined : own(HEAT_SINK_COST.rows, group.type);
+    const row = unlisted("heatSink", group.type) ? undefined : sinkRow(group.type);
     if (row && Number.isFinite(group.count)) {
       if (row.assumed) assume(`Heat sinks "${group.type}"`);
       add(structural, `Heat sinks (${group.type}, ${group.count} paid for)`, row.each * group.count, `${money(row.each)} x ${group.count}`, HEAT_SINK_COST, levelThree("heatSink", group.type));
@@ -424,6 +430,8 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       continue;
     }
     if (CLAN_CASE_IDS.includes(row.id) && clanStructure(record)) continue; // a Clan structure's CASE is automatic and priced by location, below (p.210)
+    // A sensor package is priced in the sensors line (Maximum Tech p. 87), and only the first one counts (a 'Mech has one targeting system).
+    if (own(edition?.cost.levelThree?.sensors ?? {}, stemOf(row.id))) continue;
     if (stemOf(row.id) === "umu") {
       jets.set("umu", [...(jets.get("umu") ?? []), mount]);
       continue;

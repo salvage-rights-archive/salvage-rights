@@ -10,7 +10,7 @@ import { DEFAULT_LEVEL, levelRow } from "../../rules/levels";
 import { battleValue, unitCost } from "../../rules/battlearmor/bv";
 import type { BaRecord } from "../../rules/battlearmor/record";
 import type { Catalog } from "../../rules/catalog";
-import { listedPages, listedSuitBv1, suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
+import { costCiteText, listedPages, listedSuitBv1, suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
 import { bandRows } from "../infantry/ListedInfantrySheet";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import SheetTable, { tableHeight } from "../sheet/SheetTable";
@@ -34,7 +34,7 @@ export function listedBaFacts(record: BaRecord, catalog: Catalog): string[] {
   const ruleset = rulesetOf(record.editionId);
   const three = listedUnits(ruleset)?.levelThree;
   const held = three === undefined ? [] : three.options.filter((o) => record.listed?.options?.includes(o.id) === true && o.for.includes("suit"));
-  const costAt = cost.cite !== undefined && cost.cite.book !== ruleset.rules?.book ? `${cost.cite.book}, p. ${String(cost.cite.page)}` : `p. ${String(pages?.cost ?? 0)}`;
+  const costAt = cost.cite === undefined ? `p. ${String(pages?.cost ?? 0)}` : costCiteText(cost.cite, cost.optionCite, ruleset.rules?.book);
   const listedBv = listedUnits(ruleset) === undefined ? undefined : listedSuitBv1(record, listedUnits(ruleset)!);
   const bvAt = listedBv?.cites.some((c) => c.book === three?.book) === true ? `${three?.book ?? ""}, p. ${String(BV1_LEVEL_THREE.units.page)}` : `p. ${String(pages?.bv ?? 0)}`;
   return [

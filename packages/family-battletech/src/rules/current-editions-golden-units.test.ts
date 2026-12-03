@@ -103,8 +103,9 @@ const suit = (): BaRecord => {
 };
 
 type Digest = { findings: string[]; cost: string; bv: string };
-const findingLine = (f: { check: string; level: string; cite?: { book: string; page: number }; where?: { field?: string; location?: string; mountId?: string } }) =>
-  `${f.check}|${f.level}|${f.cite ? `${f.cite.book} p${String(f.cite.page)}` : "-"}|${f.where?.field ?? f.where?.location ?? f.where?.mountId ?? "-"}`;
+type Cited = { check: string; level: string; cite?: string | { book: string; page: number }; where?: { field?: string; location?: string; mountId?: string; arc?: string } };
+const findingLine = (f: Cited) =>
+  `${f.check}|${f.level}|${f.cite === undefined ? "-" : typeof f.cite === "string" ? f.cite : `${f.cite.book}, p. ${String(f.cite.page)}`}|${f.where?.field ?? f.where?.location ?? f.where?.mountId ?? f.where?.arc ?? "-"}`;
 const costFigures = (c: { total: number; lines?: { label: string; cost: number }[] }) => `${String(c.total)} ${stable((c.lines ?? []).map((l) => [l.label, l.cost]))}`;
 
 function mechDigest(record: ReturnType<typeof bipedRecord>): Digest {
@@ -142,7 +143,7 @@ function samples(edition: string, level: "standard" | undefined): Record<string,
   }
   const p = { ...proto(), editionId: edition, ...at };
   out.protomech = { findings: checkProto(p, catalog).map(findingLine), cost: costFigures(protoCost(p, catalog)), bv: String(protoBattleValueFor(p, catalog).total) };
-  const f = { ...newAeroRecord({ id: "f", unitType: "aerospace-fighter", tons: 50, safeThrust: 5, year: 3060 }, "tw-tm-so"), mounts: [{ id: "a", equipmentId: "medium-laser-is", name: "ML", location: "NO" }] };
+  const f = { ...newAeroRecord({ id: "f", unitType: "aerospace-fighter", tons: 50, safeThrust: 5, year: 3060 }, "tw-tm-so"), mounts: [{ id: "a", equipmentId: "medium-laser-is", name: "ML", arc: "NO" }] };
   out.fighter = { findings: checkAero(f, catalog).map(findingLine), cost: costFigures(aeroCost(f, catalog) ?? { total: -1 }), bv: String(aeroBattleValue(f, catalog)?.total ?? -1) };
   const inf = { ...newInfantryRecord({ editionId: edition, motive: "motorized", year: 3060 }, "i"), primary: "inf-auto-rifle-is", ...at };
   out.infantry = { findings: checkInfantry(inf, catalog).map(findingLine), cost: costFigures({ total: infantryCost(inf, catalog).total }), bv: String(infantryBv(inf, catalog).bv ?? -1) };
@@ -166,12 +167,12 @@ function samples(edition: string, level: "standard" | undefined): Record<string,
 // Per edition: [count, checksum] of the part lines, the row lines, and the sample lines (every unit's findings, cost and Battle Value).
 type Golden = Record<string, { parts: [number, string]; rows: [number, string]; units: [number, string] }>;
 const GOLDEN: Golden = {
-  "total-warfare": { parts: [73, "77dd4b6a9fccd9ad"], rows: [1601, "aa5125c950ebc5d1"], units: [74, "842f71d6115fb94c"] },
-  "bcr-tm": { parts: [73, "77dd4b6a9fccd9ad"], rows: [1601, "288694ecaaf6457f"], units: [74, "842f71d6115fb94c"] },
-  // The units checksum was first taken from the tree at 3cab3b2 (91 lines, 5d636c8291bf6de1). The same sample run at a516340 gave these 89 lines: the two more were a "level" error on the
-  // tripod and on the Land-Air 'Mech (cited to IO:AE, in Advanced's words) that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition
-  // plays, and the level check, now on for the edition, asked the body for TechManual's level and not the list's). Both are gone, and the checksum is a516340's exactly.
-  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "8aaae74faff6d129"], units: [89, "c8fb1762f8ef7a0e"] },
+  "total-warfare": { parts: [73, "77dd4b6a9fccd9ad"], rows: [1601, "aa5125c950ebc5d1"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [73, "77dd4b6a9fccd9ad"], rows: [1601, "288694ecaaf6457f"], units: [73, "c731d92fc77fa095"] },
+  // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
+  // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
+  // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.
+  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "8aaae74faff6d129"], units: [88, "e91849d9325a4347"] },
 };
 
 describe("the part overlays, row figures and sample units of the current editions and of Master Rules, Revised at Level Two", () => {

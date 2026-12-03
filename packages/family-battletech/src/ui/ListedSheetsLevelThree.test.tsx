@@ -69,7 +69,7 @@ describe("the suit sheet at Level Three", () => {
     const facts = listedBaFacts(unit(["submersible"]), catalog).join(" | ");
     expect(facts).toContain("Rules level: Level Three");
     expect(facts).toContain("Special equipment: Submersible");
-    expect(facts).toContain(`Cost 4,800,000 C-bills (${MAXIMUM}, p. 89)`);
+    expect(facts).toContain(`Cost 4,800,000 C-bills (p. 150; ${MAXIMUM}, p. 89)`);
     expect(facts).toContain(`BV1 178 (${MAXIMUM}, p. 93)`);
   });
   it("draws the sheet", () => {

@@ -84,7 +84,10 @@ export interface ListedCost {
   /** Undefined when the record names no entry the edition lists, or the edition prints no price. */
   total: number | undefined;
   lines: { what: string; amount: number }[];
+  /** Where the base price is printed. */
   cite: { book: string; page: number };
+  /** Where the equipment priced beside it is printed, when the unit carries any. */
+  optionCite?: { book: string; page: number };
   /** What the book prices but this cannot work out (a field gun the catalog has no price for). */
   unpriced: string[];
 }
@@ -137,10 +140,10 @@ export function listedInfantryCost(record: InfantryRecord, units: EditionUnits, 
   const isLevelThree = entry !== undefined && !units.platoons.entries.includes(entry);
   const price = entry === undefined ? undefined : isLevelThree ? level3?.units?.platoons[entry.id] : prices?.platoons[`${entry.motive}:${priceRowOf(entry.weapon)}`];
   const options = carriedOf(record, units, entry?.motive ?? "foot");
-  // Maximum Tech's tables: foot and motorized prices are on p. 88, the jump platoon's and the special equipment on p. 89 (the cost table of its pages 88-89).
-  const level3Page = options.length > 0 || entry?.motive === "jump" ? 89 : (level3?.units?.page ?? 88);
-  const cite = isLevelThree || options.length > 0 ? { book: level3?.book ?? book, page: level3Page } : { book, page: prices?.page ?? 150 };
-  if (entry === undefined || price === undefined || prices === undefined) return { total: undefined, lines: [], cite, unpriced: [] };
+  // Maximum Tech's tables: foot and motorized prices are on p. 88, the jump platoon's and the special equipment on p. 89 (the cost table of its pages 88-89). The base price is cited to the book that prints it, the equipment beside it to Maximum Tech's.
+  const cite = isLevelThree ? { book: level3?.book ?? book, page: (entry?.motive === "jump" ? level3?.units?.jumpPage : level3?.units?.page) ?? 88 } : { book, page: prices?.page ?? 150 };
+  const optionCite = options.length > 0 ? { book: level3?.book ?? book, page: level3?.units?.optionsPage ?? 89 } : undefined;
+  if (entry === undefined || price === undefined || prices === undefined) return { total: undefined, lines: [], cite, ...(optionCite === undefined ? {} : { optionCite }), unpriced: [] };
   const lines = [{ what: `${money(price)} C-bills for the type`, amount: price }];
   const unpriced: string[] = [];
   let subtotal = price;
@@ -162,7 +165,16 @@ export function listedInfantryCost(record: InfantryRecord, units: EditionUnits, 
     }
   }
   for (const o of options) if (typeof o.cost === "object" && "times" in o.cost && o.cost.last === true) step(`${o.name}, ${String(o.cost.times)} times the cost`, subtotal * (o.cost.times - 1));
-  return { total: unpriced.length > 0 ? undefined : subtotal, lines, cite, unpriced };
+  return { total: unpriced.length > 0 ? undefined : subtotal, lines, cite, ...(optionCite === undefined ? {} : { optionCite }), unpriced };
+}
+
+/** The pages a unit's price is printed on, as the screens say them: the page of the base price, with the book's name unless it is the edition's own, and the page of the equipment priced beside it (`optionCite`), joined to it
+ * as "pp. 88, 89" where both are one book's. */
+export function costCiteText(cite: { book: string; page: number }, optionCite: { book: string; page: number } | undefined, ownBook: string | undefined): string {
+  const where = (c: { book: string }) => (c.book === ownBook ? "" : `${c.book}, `);
+  const one = (c: { book: string; page: number }) => `${where(c)}p. ${String(c.page)}`;
+  if (optionCite === undefined || (optionCite.book === cite.book && optionCite.page === cite.page)) return one(cite);
+  return optionCite.book === cite.book ? `${where(cite)}pp. ${String(cite.page)}, ${String(optionCite.page)}` : `${one(cite)}; ${one(optionCite)}`;
 }
 
 /** What the field guns of a platoon cost (Maximum Tech p. 38): the weapon's price, p. 151 of the Master Rules book, and a ton of its ammunition, each; or why it cannot be worked out. */
@@ -185,9 +197,10 @@ export function listedSuitCost(record: BaRecord, units: EditionUnits, cost: Edit
   const book = rulesetOf(record.editionId).rules?.book ?? "";
   const suit = record.listed === undefined ? undefined : units.suits.entries.find((e) => e.id === record.listed?.entry);
   const options = carriedOf(record, units, "suit");
-  const cite = options.length > 0 ? { book: cost.levelThree?.book ?? book, page: 89 } : { book, page: prices?.page ?? 150 };
+  const cite = { book, page: prices?.page ?? 150 };
+  const optionCite = options.length > 0 ? { book: cost.levelThree?.book ?? book, page: cost.levelThree?.units?.optionsPage ?? 89 } : undefined;
   const price = suit === undefined ? undefined : prices?.suits[suit.id];
-  if (suit === undefined || price === undefined) return { total: undefined, lines: [], cite, unpriced: [] };
+  if (suit === undefined || price === undefined) return { total: undefined, lines: [], cite, ...(optionCite === undefined ? {} : { optionCite }), unpriced: [] };
   const scaled = roundHalfUp((price / suit.troopers) * record.troopers);
   const lines = [{ what: record.troopers === suit.troopers ? `${money(price)} C-bills for the unit` : `${money(price)} C-bills for ${String(suit.troopers)} troopers, scaled to ${String(record.troopers)}`, amount: scaled }];
   let total = scaled;
@@ -197,7 +210,7 @@ export function listedSuitCost(record: BaRecord, units: EditionUnits, cost: Edit
       total *= o.cost.times;
     }
   }
-  return { total, lines, cite, unpriced: [] };
+  return { total, lines, cite, ...(optionCite === undefined ? {} : { optionCite }), unpriced: [] };
 }
 
 const skillOf = (gunnery: number): number => skillMultiplier1({ gunnery, piloting: BV1_UNITS.skillColumn });
@@ -300,7 +313,7 @@ export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset,
       if (o.id === "field-gun") fieldGunFindings(record, entry, catalog, o.page, from, add);
     }
     // Combat engineers carry no special equipment: no TAG, ECM, camo, Narc launchers or field guns (p. 41); anti-'Mech training is allowed.
-    if (entry.engineers === true && (options.length > 0 || (record.fieldGun.weapon !== null && record.fieldGun.count > 0))) add("error", "listed-option", "Combat engineers carry no special equipment: no ECM or camo suits, Narc launchers, TAG or field guns.", 41, "listed", three.book);
+    if (entry.engineers === true && (options.length > 0 || (record.fieldGun.weapon !== null && record.fieldGun.count > 0))) add("error", "listed-option", "Combat engineers carry no special equipment: no ECM or camo suits, Narc launchers, TAG or field guns.", three.engineersPage, "listed", three.book);
     return out;
   }
   const suit = record.listed === undefined ? undefined : units.suits.entries.find((e) => e.id === record.listed?.entry);

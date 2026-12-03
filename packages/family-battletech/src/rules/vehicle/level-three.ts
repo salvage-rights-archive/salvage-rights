@@ -93,7 +93,7 @@ export function levelThreeFindings(record: VehicleRecord, catalog: Catalog): Fin
     if (rule.notWith === "sponsons" && options.sponsons === true) say("error", `${name} may not be built with sponson turrets.`, rule.page, at);
   }
   for (const [place, held] of occupants) {
-    if (held.size > 1) say("error", `A location holds one such item, and the ${place === "motive" ? "motive system" : place} holds ${[...held].join(" and ")}.`, 67, { field: "mounts" });
+    if (held.size > 1) say("error", `A location holds one such item, and the ${place === "motive" ? "motive system" : place} holds ${[...held].join(" and ")}.`, book.occupancyPage, { field: "mounts" });
   }
 
   // ---- Communications and drones ------------------------------------------------------------------------------------------------------------

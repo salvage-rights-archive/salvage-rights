@@ -9,7 +9,7 @@ import { battleValue, unitCost } from "../../rules/battlearmor/bv";
 import { checkBa } from "../../rules/battlearmor/checks";
 import type { BaRecord } from "../../rules/battlearmor/record";
 import type { Catalog } from "../../rules/catalog";
-import { GUNNERY, listedPages, listedSuitBv1, optionsOffered, suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
+import { costCiteText, GUNNERY, listedPages, listedSuitBv1, optionsOffered, suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
 import { NumberField, SelectField, TextField } from "../aero/fields";
 import CopyAction, { CopyNotes } from "../editor/CopyAction";
 import LevelSelect from "../editor/LevelSelect";
@@ -52,7 +52,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
   const groups = [{ label: record.techBase === "clan" ? "Clan suits" : "Inner Sphere suits", options: suitsOf(record.techBase).map((s) => ({ value: s.id, label: s.name })) }];
   const label = bvLabel(record.editionId, "battlearmor");
   const bvCite = listedBv?.cites.some((c) => c.book === units.levelThree?.book) === true ? `${units.levelThree?.book ?? ""}, ${page(BV1_LEVEL_THREE.units.page)}` : page(pages.bv);
-  const costCite = cost.cite !== undefined && cost.cite.book !== ruleset.rules?.book ? `${cost.cite.book}, ${page(cost.cite.page)}` : page(pages.cost);
+  const costCite = cost.cite === undefined ? page(pages.cost) : costCiteText(cost.cite, cost.optionCite, ruleset.rules?.book);
   // The special equipment of Level Three a suit may have (submersible, Maximum Tech p. 42) from the level that lists it; what the record already holds stays.
   const three = units.levelThree;
   const held = record.listed?.options ?? [];

@@ -72,9 +72,11 @@ describe("the parts of the Expanded BattleMech Cost Table (pp. 87-88)", () => {
       expect([gyro, line?.how.startsWith(`${perTon.toLocaleString("en-US")} x`)]).toEqual([gyro, true]);
     }
   });
-  it("price the heat sinks: compact 3,000 and laser 6,000 each (p. 88)", () => {
+  it("price the heat sinks: compact 3,000 and laser 6,000 each, every one of them (p. 88)", () => {
+    // The table prints "2,000 per each over 10" for the standard sink only; the compact, double and laser rows read "each", so the engine's ten compact sinks are charged too (owner, 2026-12-03).
     const paid = (type: string, count: number) => lines({ heatSinks: { type, count } }, "Heat sinks")[0];
-    expect([paid("compact", 12)?.how, paid("laser", 12)?.how]).toEqual(["3,000 x 2", "6,000 x 12"]);
+    expect([paid("compact", 12)?.how, paid("compact", 12)?.cost, paid("laser", 12)?.how]).toEqual(["3,000 x 12", 36_000, "6,000 x 12"]);
+    expect(paid("compact", 12)?.cite).toEqual({ book: MAXIMUM, page: 88 });
   });
   it("price the armor a ton: hardened 15,000, light ferro-fibrous 15,000, heavy ferro-fibrous 25,000, laser-reflective 30,000, reactive 30,000 (p. 88)", () => {
     for (const [armorType, perTon] of [["hardened", 15_000], ["light-ferro-fibrous", 15_000], ["heavy-ferro-fibrous", 25_000], ["laser-reflective", 30_000], ["reactive", 30_000]] as const) {
@@ -88,8 +90,16 @@ describe("the parts of the Expanded BattleMech Cost Table (pp. 87-88)", () => {
       [10_000, 40_000, 200_000, 40_000, 200_000].map((basePrice) => (basePrice * 450 * 50) / 75),
     );
   });
-  it("price a variable-range targeting system 10,000 and Multi-Trac II 5,000 a ton of the system (p. 87)", () => {
-    const record = { ...base(), mounts: [mount("v", "variable-range-targeting-is", "HD", 5), mount("m", "multi-trac-ii-is", "HD", 5)] };
-    expect(unitCost(record, catalog).lines.filter((l) => l.label === "v" || l.label === "m").map((l) => l.cost).sort((a, b) => a - b)).toEqual([2_500, 5_000]);
+  it("price the sensors by the 'Mech's tonnage, in place of the standard sensors: variable-range targeting 10,000 a ton and Multi-Trac II 5,000 a ton of the 'Mech (p. 87)", () => {
+    // The Expanded BattleMech Cost Table's Tonnage is the 'Mech's, as for the musculature; the targeting system is a sensor package, so the targeting item adds no price of its own.
+    const sensors = (id: string | null) => {
+      const record = { ...base(), mounts: id === null ? [] : [mount("v", id, "HD", 5)] };
+      const cost = unitCost(record, catalog);
+      return [cost.lines.filter((l) => l.label === "Sensors").map((l) => [l.cost, l.how, l.cite]), cost.lines.filter((l) => l.label === "v"), cost.unpriced.filter((u) => u.name === "v")];
+    };
+    expect(sensors(null)).toEqual([[[100_000, "2,000 x 50", expect.anything()]], [], []]);
+    expect(sensors("variable-range-targeting-is")).toEqual([[[500_000, "10,000 x 50", { book: MAXIMUM, page: 87 }]], [], []]);
+    expect(sensors("multi-trac-ii-is")).toEqual([[[250_000, "5,000 x 50", { book: MAXIMUM, page: 87 }]], [], []]);
+    expect(sensors("multi-trac-ii-clan")).toEqual([[[250_000, "5,000 x 50", { book: MAXIMUM, page: 87 }]], [], []]);
   });
 });

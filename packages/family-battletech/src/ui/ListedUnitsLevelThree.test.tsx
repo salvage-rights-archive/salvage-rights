@@ -89,15 +89,15 @@ describe("special equipment on a platoon at Level Three", () => {
     await byId("field-listed");
     expect(figures("Platoon figures")).toContain("Cost 600,000 C-bills (p. 150)");
     await user.click(screen.getByRole("checkbox", { name: /^ECM suits/ }));
-    expect(figures("Platoon figures")).toContain("Cost 1,200,000 C-bills (Maximum Tech, Revised, p. 89)");
+    expect(figures("Platoon figures")).toContain("Cost 1,200,000 C-bills (p. 150; Maximum Tech, Revised, p. 89)");
     await user.click(screen.getByRole("checkbox", { name: /^Heavy armor/ }));
-    expect(figures("Platoon figures")).toContain("Cost 1,400,000 C-bills (Maximum Tech, Revised, p. 89)");
+    expect(figures("Platoon figures")).toContain("Cost 1,400,000 C-bills (p. 150; Maximum Tech, Revised, p. 89)");
     await user.click(screen.getByRole("checkbox", { name: /^Narc launchers/ }));
     // A launcher is 10,000 and the suits' factor comes last: (600,000 + 100,000 + 10,000) x 2.
-    expect(figures("Platoon figures")).toContain("Cost 1,420,000 C-bills (Maximum Tech, Revised, p. 89)");
+    expect(figures("Platoon figures")).toContain("Cost 1,420,000 C-bills (p. 150; Maximum Tech, Revised, p. 89)");
     await user.clear(await byId("field-narc"));
     await user.type(await byId("field-narc"), "3");
-    expect(figures("Platoon figures")).toContain("Cost 1,460,000 C-bills (Maximum Tech, Revised, p. 89)");
+    expect(figures("Platoon figures")).toContain("Cost 1,460,000 C-bills (p. 150; Maximum Tech, Revised, p. 89)");
   });
   it("asks which field gun and how many for a motorized platoon, and prices them", async () => {
     const user = userEvent.setup();
@@ -110,7 +110,7 @@ describe("special equipment on a platoon at Level Three", () => {
     // 960,000 and two guns at 125,000 and a ton of ammunition at 4,500 each.
     await user.clear(await byId("field-fieldGun-count"));
     await user.type(await byId("field-fieldGun-count"), "2");
-    expect(figures("Platoon figures")).toContain("Cost 1,219,000 C-bills (Maximum Tech, Revised, p. 89)");
+    expect(figures("Platoon figures")).toContain("Cost 1,219,000 C-bills (p. 150; Maximum Tech, Revised, p. 89)");
   });
   it("offers a combat engineer platoon no special equipment, and prices it 3,000,000 (p. 41)", async () => {
     await saveInfantry(platoonUnit("motorized-engineers"));
@@ -130,6 +130,15 @@ describe("special equipment on a platoon at Level Three", () => {
     expect(shown).toContain("Damage 6 at full strength (p. 62)");
     expect(shown).toContain("Range modifiers by hex, 0 to 12: +8, +6, +4, +2, 0, 0, 0, +2, +2, +2, +4, +4, +5 (Maximum Tech, Revised, p. 40)");
     expect(shown).toContain("Cost 2,800,000 C-bills (Maximum Tech, Revised, p. 89)");
+  });
+  it("cites both pages of Maximum Tech's cost table for a foot LRM platoon with equipment: p. 88 for the platoon, p. 89 for the suits", async () => {
+    const user = userEvent.setup();
+    await saveInfantry(platoonUnit("foot-lrm"));
+    openInfantry("i1");
+    await byId("field-listed");
+    expect(figures("Platoon figures")).toContain("Cost 1,400,000 C-bills (Maximum Tech, Revised, p. 88)");
+    await user.click(screen.getByRole("checkbox", { name: /^ECM suits/ }));
+    expect(figures("Platoon figures")).toContain("Cost 2,800,000 C-bills (Maximum Tech, Revised, pp. 88, 89)");
   });
   it("values a platoon with the tables of Maximum Tech's p. 93, shows what the equipment added and the squad's share", async () => {
     const user = userEvent.setup();
@@ -178,7 +187,7 @@ describe("the battle armor editor at Level Three", () => {
     await byId("field-listed");
     expect(figures("Suit figures")).toContain("Cost 2,400,000 C-bills (p. 150)");
     await user.click(await screen.findByRole("checkbox", { name: /^Submersible/ }));
-    expect(figures("Suit figures")).toContain("Cost 4,800,000 C-bills (Maximum Tech, Revised, p. 89)");
+    expect(figures("Suit figures")).toContain("Cost 4,800,000 C-bills (p. 150; Maximum Tech, Revised, p. 89)");
     expect(figures("Suit figures")).toContain("BV1 178 (Maximum Tech, Revised, p. 93)");
   });
 });
