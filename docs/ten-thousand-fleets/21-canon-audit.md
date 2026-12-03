@@ -2174,3 +2174,42 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 4. What Yarborough's recording is for.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
+
+## 58. Chapter 82 (The Duel on Chel I: Launch), checked
+
+18 May 2848, from 03:47 to the launch. A chapter of preparation, and the place where the duel's procedure is finally stated on the page.
+
+**What it establishes.**
+
+- **The skinsuit** (`07-`). Nickel-titanium shape-memory coils, hydrostatic channels of three litres, the mating collar, the retracting face-shield.
+- **The duel's conduct** (`11-` §4). Slower machine first, the overwatch in the Wolf, the start called at the chamber's entrance, weapons free, four end conditions, the ten-kilometre exclusion.
+- **The first chamber's dimensions** (`04-` §5). Three surface entrances, ~130 m, two acres, just over 36 m tall, dead ends below.
+- **Station life** (`12-` §6). 0.67 g in living quarters, marine racks, nine to a room, a two-hundred-seat mess.
+- **C'rise's calming** (`22-`). A psycher's touch taking a pilot from 140 to 115.
+- **Pika as second** (`22-`). Carb loading, the head, the protein bars.
+- **Marlowe's patches** (`22-`). The ace beside her rank, the wolf on her arms.
+- **The AI's stake** (`19-` §4). "our conjoined existence".
+
+**Matched already, and left alone.** The Deeps as ground (`11-`, `04-`, chs 75, 77); the supervision and the party (`11-`, ch. 78); Lady Ren (`12-` §7); the Revenant Wolf (`07-`, ch. 80); Seung's clearance (`08-`, ch. 81); C'rise, Pika and Marlowe in the cast (`22-`).
+
+**Judgement calls.**
+
+1. **0.67 g is the station's, not Chel's.** The moon's own pull is a sixth of a g, which the atlas and `20-` already carry; the generators' 0.67 g is internal habitat gravity, and `12-` says so rather than overwriting the surface figure.
+2. **The start time is arithmetic.** 03:47 plus three hours, twelve minutes and eight seconds gives 07:00; the docs do not print a start time the chapter does not state.
+3. **The four end conditions are this duel's arbitration.** They are Marlowe's stated procedure as overwatch, and `11-` records them as such, not as a general duelling code that later duels must follow.
+4. **The ten-kilometre exclusion is recorded with its consequence** — a halt — because that is the enforcement the chapter gives.
+5. **The chamber's "two acres" is left in the serial's units.** No conversion is offered into the tile scale, since `04-`'s hexes are ours.
+6. **The Kestrel's thirty metres is consistent with `02-`'s class band** (80–100 t, 24–30 m), so no number is changed anywhere.
+7. **C'rise's touch is recorded as an ability, not a mechanic.** No psycher rule is derived from one demonstration on one cadet.
+8. **The skinsuit's three litres stay a hardware fact.** Nothing is added to the g-tolerance model, which still runs on the assessment sheet.
+9. **Marlowe's wolf patch is recorded as the text calls it** — not standard uniform — with no heraldry attached to it.
+10. **The chapter ends at the launch.** Nothing here is evidence about the fight, and the log says so; the combat chapters that follow will carry their own audit.
+
+**Open.**
+
+1. Whether the end conditions are ever used.
+2. What Cuevas films.
+3. Whether the Deeps' instability matters.
+4. What Arc does with his emperor's command.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.

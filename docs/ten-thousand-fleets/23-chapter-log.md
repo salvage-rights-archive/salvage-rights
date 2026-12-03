@@ -3594,3 +3594,40 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** What Cuevas does with what she films. Whether Lipień knows her name is being traded. Whether Fletcher's private offer ever reaches his father, and what his father does about it. And what the recording of that meeting is for, now that Yarborough has it.
 
 **Not added.** The author's note (Patreon at chapter 101, and the note that the duel runs over three chapters), the mech-stat link, the advertisement, and the dramatis personae's annotations — "First time piloting in low gravity!", "Thoroughly disgusted.", "Didn't really expect this meeting to go anywhere.", "Maybe slightly double crossing dad here, also.", "Guard Dog.", ""As I have foreseen."", "Gets to play with the best mech."
+
+## Chapter 82 — The Duel on Chel I: Launch
+
+**Stated.** 18 May 2848, Fleet Station Chel, from 03:47 to the launch — the duel's first chapter, and nothing in it is a fight yet.
+
+**The sleepless hour.** Arc cannot sleep, and Iceni tells him the time and the stakes: "You have three hours, twelve minutes, and eight seconds until you are due to be in your cockpit or forfeit the duel," and finds it ironic that he is now "purposefully depriving" himself of rest "prior to an event that could, despite all precautions, easily result in an end to our conjoined existence". The quarters are **marine racks**: triple bunks bolted to floor and wall, nine to a room, Cassie in the middle above him and Jessica above her, Pika squeezed into the bottom centre with an arm and a leg hanging, Rain and C'rise above him, Natalie and the tech crew on the third set. Marlowe, Yarborough and the faculty, Seung's team among them, are in officers' country. He learns the head: a suction attachment, no showers, washcloths and spray-heads, water that clumps and sticks rather than running, suction drains underfoot.
+
+**The gravity.** Chel's own pull is about a sixth of Vidako's, but the station's generators hold living quarters at **0.67 g**, "the minimum necessary to prevent substantial muscle and bone degeneration" — enough to eat a mostly normal breakfast, with the drinks still in pouches and straws. The marine mess seats up to **two hundred** at a time where Tycho Hall's never held more than sixty.
+
+**The maps.** Arc spends the hour before breakfast on the Deeps: a jumble of rock settled into an only somewhat stable arrangement, still shifting now and then. The first chamber — the roomiest ground he and Radecki will have — has **three entrances from the surface**, is nearly **a hundred and thirty metres** at its longest, covers "about two acres", and is just over **thirty-six metres** tall: barely room for a thirty-metre Kestrel to fly, "practically knife fighting range for two mechs". Below that it is tunnels and crevices, and any turn can be a dead end.
+
+**Breakfast, and after.** Pika refuses to let him skip it — "Am I your second, or not? ... it's my responsibility to bring you to the hangar with enough calories in your belly" — and Arc forces down powdered eggs, toast, jam and vat-grown sausage; thirty minutes out, Iceni gives him the word and he throws all of it up in a head outside the dining hall. Pika follows with a pierced water pouch and protein bars and pats him on the back "like Arc imagined someone might comfort a crying infant".
+
+**Hangar five.** Seung reads him at a hundred and forty beats a minute, "getting up toward panic attack territory", and Marlowe asks whether they should call it off. Arc says no, and **C'rise** asks whether she may help, touches his forehead, and takes the panic out of him — "something like the sensation of slipping into a hot bath" — until the doctor watches his heart rate fall to a hundred and fifteen and clears him, with the feed from his suit's monitors to watch.
+
+**The suit and the rules.** The fleet skinsuit goes on: nickel-titanium shape-memory coils between its layers that tighten under current and hold their shape in vacuum, and liquid-filled channels using hydrostatic pressure against g — three litres of water. Marlowe's own suit is not a loaner, and beside her rank insignia sits "a single black ace of spades symbol", with a non-regulation patch of "a spectral wolf, fangs barred" on her upper arms. She lays out the duel: **the slower mech launches first**, she is already outside in the **Revenant Wolf**, she calls Radecki to launch once Arc is in the first chamber, and calls the start when he reaches one of the three entrances — then both are weapons free. It ends on four conditions, all three on one channel: a **surrender**, an **automated ejection**, a pilot **unable to respond** through destruction or unconsciousness, or her own judgement or Seung's. Any of them means immediate cease fire and disengagement. **Any other mech or craft within ten kilometres** and she calls a halt. And, softened: "There's no shame in surrendering, Cadet." Against which sits what Yarborough told him: "Your emperor commands you to crush Fletcher Radecki... he does not accept failure."
+
+**The goodbye.** DeVault shakes his hand and expects him in the simulations course again next year. Vee is jealous, Rain plans a restaurant on Pinnacle Station for after, Pika promises a party and pushes protein bars into his hands, Cassie takes one kiss before the helmet and hands it to him. He kicks off the floor rather than use the ladder, swings into the cockpit past the gold-enamelled armour, and Iceni blooms into his senses. Natalie has his feeds on the hangar's holo-projector. "This is the Revenant Wolf. Airspace is clear," Marlowe calls. "I am overwatch, and I am arbitrator of this duel. Cadet Sandhurst, you are clear to launch." Lady Ren steps forward.
+
+**Matched already.** The Deeps as the chosen ground (`11-` §4, `04-` §5, chs 75, 77); the duel's supervision and the Chel party (`11-` §4, ch. 78); Lady Ren (`12-` §7); the Revenant Wolf and its ace of spades (`07-`, ch. 80); Seung's clearance and the centrifuge (`08-`, ch. 81); C'rise as a psycher (`22-cast.md`, chs 30, 47); Pika as second (`22-cast.md`, ch. 77); Marlowe's rank (`22-cast.md`, ch. 80); Yarborough's instruction (chs 73–74).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The skinsuit** | Shape-memory coils, three litres of hydrostatic water, mating collar, retracting face-shield | `07-` |
+| **The duel's conduct** | Launch order, the start call, four end conditions, the ten-kilometre exclusion | `11-` §4 |
+| **The first chamber** | Three entrances, 130 m, two acres, 36 m tall, and the dead ends below | `04-` §5 |
+| **Station gravity and billets** | 0.67 g internal, marine racks, the two-hundred-seat mess | `12-` §6 |
+| **C'rise's calming** | A touch, and 140 down to 115 | `22-cast.md` |
+| **Pika's duties as second** | Carb loading, the head, the protein bars | `22-cast.md` |
+| **Marlowe's patches** | The ace of spades beside her rank, the wolf on her arms | `22-cast.md` |
+| **What the AI has at stake** | "our conjoined existence" | `19-` §4 |
+
+**Open.** Whether the four end conditions are ever used. What Cuevas and her crew film from outside. Whether the Deeps' instability matters in the fight. And what Arc does with his emperor's command, now that he is in the cockpit.
+
+**Not added.** The author's note (Patreon at chapter 102, the mech art he has ordered, and the bunk he shared with his wife against a radiator), the mech-stat link, the advertisement, and the dramatis personae's annotations — "Achievement: Well Rested Boyfriend: Unlocked.", "Would not have minded an excuse to call this off for medical reasons.", "No panic attacks!", ""My duty is to carb load you."", "Post-duel celebration planner.", "Anti-anxiety psycher.", ""Shoot the assholes, buddy.""
