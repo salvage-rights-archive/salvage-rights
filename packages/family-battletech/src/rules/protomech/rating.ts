@@ -5,7 +5,9 @@ import { bvEntryOf, speedFactor } from "../bv";
 import { TARGET_MODIFIER } from "../../data/bv";
 import { PROTO_BV, PROTO_COST, PROTO_LAUNCHER_SIZES, PROTO_MELEE, PROTO_QUAD_MELEE, PROTO_WING } from "../../data/protomech";
 import type { Catalog } from "../catalog";
-import { priceOf, roundUpCents } from "../cost";
+import { ammoBinPrice, priceOf, roundUpCents } from "../cost";
+import { ammoIdOf } from "../vehicle-shared";
+import { protoBookOf } from "./edition";
 import { chosenMunition, dispenserBv } from "../munitions";
 import { armorPoints, ammoKg, engineKg, engineRating, launcherOf, mountName, plainRun, rowOf, runMP, structurePoints, tubesOf } from "./build";
 import { isGlider, isQuad } from "./config";
@@ -13,6 +15,7 @@ import { armorTypeOf, cockpitCost, cockpitOf, jumpMP, jumpSystemOf, wingKg } fro
 import type { ProtoMount, ProtoRecord } from "./record";
 import { PROTO_PARTS } from "../../data/protomech";
 import { roundHalfUp, tidy } from "../walk";
+import { rulesetOf } from "../../data/rulesets";
 
 export interface Unvalued {
   mountId?: string;
@@ -87,7 +90,7 @@ export function protoBattleValue(record: ProtoRecord, catalog: Catalog): ProtoBv
   // Defensive Battle Rating: armor x 2.5, structure x 1.5, defensive equipment (its ammunition up to the systems' own BV), then the Defensive Factor + 0.1.
   const defensiveItems = valued.filter((v) => v.defensive);
   const systems = defensiveItems.reduce((sum, v) => sum + v.bv, 0);
-  const defensiveAmmo = defensiveItems.filter((v) => v.defensiveAmmo).reduce((sum, v) => sum + (ammoKg(v.mount) / 1000) * v.ammoPerTon, 0);
+  const defensiveAmmo = defensiveItems.filter((v) => v.defensiveAmmo).reduce((sum, v) => sum + (ammoKg(v.mount, { editionId: record.editionId, catalog }) / 1000) * v.ammoPerTon, 0);
   const equipment = systems + Math.min(defensiveAmmo, systems);
   const armor = armorPoints(record) * PROTO_BV.armorFactor;
   const structure = (structurePoints(record) ?? 0) * PROTO_BV.structureFactor;
@@ -104,7 +107,7 @@ export function protoBattleValue(record: ProtoRecord, catalog: Catalog): ProtoBv
   // Offensive Battle Rating: the weapons at their printed BV (the ProtoMech method prints no rear-facing step), plus ammunition by the kilogram, never more
   // than the BV of the weapons it is for, times the Speed Factor.
   const weapons = valued.filter((v) => !v.defensive);
-  const lines: ProtoBvLine[] = weapons.map((v) => ({ mountId: v.mount.id, name: v.name, bv: v.bv, counted: v.bv, ammoBv: (ammoKg(v.mount) / 1000) * v.ammoPerTon }));
+  const lines: ProtoBvLine[] = weapons.map((v) => ({ mountId: v.mount.id, name: v.name, bv: v.bv, counted: v.bv, ammoBv: (ammoKg(v.mount, { editionId: record.editionId, catalog }) / 1000) * v.ammoPerTon }));
   const byModel = new Map<string, { weapons: number; ammo: number }>();
   weapons.forEach((v, i) => {
     const line = lines[i];
@@ -128,6 +131,8 @@ export function protoBattleValue(record: ProtoRecord, catalog: Catalog): ProtoBv
 export interface ProtoCostLine {
   label: string;
   cost: number;
+  /** How the figure is worked, for a line the edition buys by weight (the ammunition): "1,000 x 0.1 t". */
+  how?: string;
 }
 export interface ProtoCost {
   /** The unit's cost in C-bills, rounded up to the cent after the final multiplier (errata v8.0 to TechManual p. 274). */
@@ -137,6 +142,8 @@ export interface ProtoCost {
   multiplier: number;
   lines: ProtoCostLine[];
   unpriced: Unvalued[];
+  /** Under an edition with a book of its own (Master Rules, Revised): the book and the pages of its ProtoMech Cost Table and its price list. Absent under the current editions. */
+  book?: { name: string; tablePage: number; pricePage: number };
 }
 
 /** The price of one mounted item: a launcher at its catalog launcher's price where its size is a standard one, else by the tube (p. 293 note); anything else at the catalog's price. */
@@ -145,14 +152,32 @@ function priceOfMount(mount: ProtoMount, catalog: Catalog, record: ProtoRecord):
   if (launch) {
     const tubes = tubesOf(mount);
     const standard = (PROTO_LAUNCHER_SIZES[launch.kind] ?? []).includes(tubes) ? catalog.byId(`${launch.kind === "streak" ? "streak-srm" : launch.kind}-${String(tubes)}-clan`) : undefined;
-    const printed = standard ? priceOf(standard)?.price : undefined;
+    const printed = standard ? priceOf(standard, record.editionId)?.price : undefined;
     return typeof printed === "number" ? printed : tubes * launch.launcher.tubeCost;
   }
   const row = rowOf(catalog, record, mount);
   if (!row) return "an item not in our equipment table";
-  const price = priceOf(row)?.price;
+  const price = priceOf(row, record.editionId)?.price;
   if (price === undefined) return "an item with no price in our tables";
   return typeof price === "number" ? price : "an item priced by a size or weight we do not work out here";
+}
+
+/** What the ammunition carried for a mount costs under an edition that buys it (Master Rules, Revised p. 151): the price a ton of the ammunition of the weapon, by the tons the kilograms are. A launcher of any
+ * tubes is its family ammunition (the price is the same for every size of a kind). A string is the reason it has no price. */
+function ammoPriceOfMount(mount: ProtoMount, catalog: Catalog, record: ProtoRecord): { cost: number; how: string } | string {
+  const launch = launcherOf(mount);
+  const weaponId = launch ? launch.launcher.row : mount.equipmentId;
+  if (weaponId === null) return "an item not in our equipment table";
+  // An LB-X weapon fires "ammo-lb-2-x-clan", not "ammo-lb-2-x-ac-clan".
+  const row = catalog.rowFor(ammoIdOf(weaponId).replace("-x-ac-", "-x-"), record.editionId);
+  if (!row) return "no ammunition row for it in our equipment table";
+  const items = record.mounts.flatMap((m) => {
+    const weapon = rowOf(catalog, record, m);
+    return weapon === undefined ? [] : [{ row: weapon }];
+  });
+  const kg = ammoKg(mount, { editionId: record.editionId, catalog });
+  const bin = ammoBinPrice(row, kg / 1000, record.editionId, items, catalog, { unit: "ProtoMech", book: protoBookOf(record.editionId)?.name ?? "the edition" });
+  return typeof bin === "string" ? bin : { cost: bin.cost, how: bin.how };
 }
 
 export function protoCost(record: ProtoRecord, catalog: Catalog): ProtoCost {
@@ -191,6 +216,7 @@ export function protoCost(record: ProtoRecord, catalog: Catalog): ProtoCost {
   const structural = lines.reduce((sum, line) => sum + line.cost, 0);
 
   let equipment = 0;
+  const book = protoBookOf(record.editionId);
   for (const mount of record.mounts) {
     const price = priceOfMount(mount, catalog, record);
     const name = mountName(mount) || "Unnamed item";
@@ -199,7 +225,19 @@ export function protoCost(record: ProtoRecord, catalog: Catalog): ProtoCost {
       equipment += price;
       add(name, price);
     }
+    // The book prices the weapon unloaded and the rounds by the ton, so a ProtoMech carrying ammunition buys it (p. 151; Maximum Tech, Revised prints costs that include it).
+    if (book !== undefined && ammoKg(mount, { editionId: record.editionId, catalog }) > 0) {
+      const ammo = ammoPriceOfMount(mount, catalog, record);
+      if (typeof ammo === "string") unpriced.push({ mountId: mount.id, name: `${name} ammunition`, why: ammo });
+      else {
+        equipment += ammo.cost;
+        lines.push({ label: `${name} ammunition`, cost: ammo.cost, how: ammo.how });
+      }
+    }
   }
   const multiplier = 1 + tons / C.tonsDivisor;
-  return { total: roundUpCents((structural + equipment) * multiplier), structural, equipment, multiplier, lines, unpriced };
+  const result: ProtoCost = { total: roundUpCents((structural + equipment) * multiplier), structural, equipment, multiplier, lines, unpriced };
+  const rules = rulesetOf(record.editionId).rules;
+  if (book !== undefined && rules !== undefined) result.book = { name: book.name, tablePage: rules.cost.tables.protomech, pricePage: rules.cost.pricePage };
+  return result;
 }
