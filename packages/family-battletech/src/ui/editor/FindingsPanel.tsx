@@ -40,8 +40,8 @@ export default function FindingsPanel({
     };
   }, []);
   const count = (level: Finding["level"]) => findings.filter((f) => f.level === level).length;
-  const summary =
-    findings.length === 0 ? "No problems found." : `${count("error")} errors, ${count("warning")} warnings, ${count("note")} notes`;
+  const counted = (level: Finding["level"], word: string) => `${count(level)} ${word}${count(level) === 1 ? "" : "s"}`;
+  const summary = findings.length === 0 ? "No problems found." : `${counted("error", "error")}, ${counted("warning", "warning")}, ${counted("note", "note")}`;
   return (
     <section ref={box} className="bt-panel bt-findings" aria-labelledby="bt-rules-heading" tabIndex={scrolls ? 0 : undefined}>
       <div ref={inner}>

@@ -152,6 +152,16 @@ describe("The record sheet", () => {
     expect(huge.lines).toContain("Single Heat Sinks: 4000000000 (4000000000)");
   });
 
+  it("explains the asterisk on the heat table's heading: the levels starred on the heat scale are the ones with an effect", async () => {
+    const { svg, lines } = await drawn(await recordOf(mordelBiped()));
+    expect(lines).toContain("Heat Level*");
+    expect(lines).toContain("* The levels starred on the Heat Scale have an effect.");
+    // The scale stars exactly the levels the table lists.
+    const starred = [...svg.querySelectorAll("[data-heat-scale] [data-level]")].filter((g) => g.textContent.endsWith("*")).map((g) => g.getAttribute("data-level"));
+    const listed = [...svg.querySelectorAll("[data-heat]")].map((g) => g.getAttribute("data-heat"));
+    expect(starred.sort()).toEqual(listed.sort());
+  });
+
   it("steps the inventory type down to hold 14 lines at its default size and up to 19 at its smallest", () => {
     const room = 391;
     expect(inventoryStep(14, room).size).toBe(23);
