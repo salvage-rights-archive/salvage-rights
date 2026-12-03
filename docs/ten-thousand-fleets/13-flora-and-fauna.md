@@ -53,8 +53,9 @@ copied.
 | Rival cadet | City (Academy Hill and San Teodoro) | 4, 8, 10, 23, 29, 41 | Upperclassmen haze first-years; cadets settle grudges with fists and training blades; formal duels on chosen ground; fights end at a yield or an instructor's word | 6 Wounds, Defence 10, fists or training blade 1, not-to-the-death trait |
 
 **There is no mole-rat animal.** In the serial, "mole rat" is the academy's name for a first-year cadet, whose
-head is shaved for the neural-lace operation (ch. 17, 29). The only literal mole rat is a novelty toy in a San
-Teodoro tourist shop (ch. 46). The bestiary carries the slang on the rival-cadet entry and has no mole-rat
+head is shaved for the neural-lace operation (chs 17, 29). Ch. 89 has Pika greet a cadet arriving into the fourth
+class as "a new mole rat" before she has been near the implant chair, so the word names the intake as much as the
+haircut. The only literal mole rat is a novelty toy in a San Teodoro tourist shop (ch. 46). The bestiary carries the slang on the rival-cadet entry and has no mole-rat
 creature or mole-rat encounter result.
 
 The serial names the gang **Calle Infierno**, out of The Pylons. Its colours are reds, oranges and yellows, but

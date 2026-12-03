@@ -20,9 +20,9 @@ That single line explains most of their design: colouring, pod structure, swimmi
 | Home | Ringworlds, not a planet. Three ringworlds in the Imperium (ch. 18) |
 | Named places | Stellar Abyss, Chel, and Alu itself (ch. 21, 89, 93) |
 | Government | Matriarchs, a Council of Matriarchs per ringworld, and a senator in the imperial senate (ch. 21, 64) |
-| Social unit | The pod; adoption into a pod is a legal act (ch. 89) |
+| Social unit | The pod; adoption into a pod is a legal act, approved by a senator and countersigned by the imperial bureaucracy (ch. 89) |
 | Faith | The Chorus of Alu; the Church of the Progenitors is common among them (ch. 132, 46) |
-| Language | Ole'Alu — clicks and long consonants, meant to be sung underwater (ch. 89, 111) |
+| Language | Ole'Alu, "old Alu'kan" in ch. 89 — clicks and long consonants, meant to be sung underwater (chs 89, 111) |
 | Role in fleet | Mechs, vehicles and infantry; engineers and miners; the Riptide is their machine (ch. 10, 32, 117) |
 
 ## 2. Body
@@ -42,6 +42,11 @@ That single line explains most of their design: colouring, pod structure, swimmi
   than any human, and are assumed safe in water that would drown a cadet (ch. 15). Seeing one swim is described as
   a piece fitting into a jigsaw (ch. 15). They have gills nowhere in the text — it is breath-holding, not
   amphibian breathing.
+- **Off-world skin.** Iolana's account of what living off the ringworlds does to an Alu'kan: "We aren't meant
+  to spend years on space stations or ships, or on dry human worlds." Rain has had dry patches all her life and
+  loses them within days of arriving on Stellar Abyss — "I haven't had a dry patch since we arrived" (ch. 89).
+  Rain also wonders, watching Iolana stand straight, whether she would be that tall "if she'd gotten proper food
+  to eat when I was a child" (ch. 89).
 - **Waking.** An Alu'kan comes awake instantly, with none of the grogginess humans show even with a brain-flush
   modification (ch. 76).
 - **Fighting.** Unarmed combat is a core academy skill and Alu'kan size makes them the daunting pairing; Rain,
@@ -49,14 +54,14 @@ That single line explains most of their design: colouring, pod structure, swimmi
 
 ## 3. Language and names
 
-- **Ole'Alu.** The language has clicks and long consonants, and is described as meant to be sung from underwater
-  (ch. 89). It has no human "r" sound, which is how Pika guesses a stranger was born off the ringworlds (ch. 5).
+- **Ole'Alu.** The language has clicks and long consonants, and ch. 89 has the old speech "the way it was meant to
+  be sung, from underwater" — the name Ole'Alu is what the sweep finds for it three chapters later (ch. 111). It has no human "r" sound, which is how Pika guesses a stranger was born off the ringworlds (ch. 5).
 - **A water people's vocabulary.** Ole'Alu names a dozen kinds of tide, the distinct patterns a school of fish
   makes, and gradations of returning echo (ch. 111). Imperial Standard has no equivalents; that gap is the point
   of the passage.
 - **Names carry the pod.** The formal form is a chain: given name, parent, pod. Pika is introduced as "Pika, son of
   Matriarch Iolana, from Ringworld Stellar Abyss" (ch. 21) and appears in the cast list as "Pika kan Iola hana
-  Hakai" (ch. 132). Rain is adopted into the Hakai Pod by paperwork countersigned by a senator (ch. 89).
+  Hakai" (ch. 132). Rain is **offered** adoption into the Hakai Pod: the paperwork is complete — approved by the **junior senator from Stellar Abyss** and countersigned by the imperial bureaucracy, with updated identification — and the only thing missing is her own approval, which ch. 89 ends without giving (ch. 89).
 - **Matriarch as title.** A matriarch is both a mother and a political rank. U'ilani is matriarch and senator of
   Alu (ch. 64); Iolana is one of five matriarchs on Stellar Abyss (ch. 21).
 
@@ -65,6 +70,10 @@ That single line explains most of their design: colouring, pod structure, swimmi
 - **Pods, not families.** The pod is the unit of loyalty, adoption and obligation. Pika's mother worries about him
   getting "youthful aggression" out of his system and sends him to fleet; his pod is politically powerful enough
   that this is a family decision with public consequences (ch. 21).
+- **Adoption is paperwork.** A pod is entered by law as well as by blood: the file Iolana brings down to the beach
+  is "all the paperwork necessary to adopt you into the Hakai Pod", approved by the **junior senator from Stellar
+  Abyss**, countersigned by the imperial bureaucracy, and carrying updated identification. What is left is the
+  adoptee's consent, and Iolana will not hurry it — "We aren't going to tell you what to do" (ch. 89).
 - **Matriarchy.** The Council of Matriarchs governs a ringworld. Mothers arrange matings — Admiral Wai is summoned
   home to be mated and refuses — and a young Alu'kan woman is expected to stay with the pod and have children while
   the men go to war (ch. 21, 27, 89). Pika states the norm plainly: "My mother will choose a fine woman for me… If
@@ -74,6 +83,12 @@ That single line explains most of their design: colouring, pod structure, swimmi
 - **That expectation is contested.** Nane splices in hair, joins fleet, and says outright that some traditions
   deserve to be thrown out; Rain, raised among humans, is the other end of the same argument (ch. 89, 46). This is
   the story's clearest generational conflict inside a species.
+- **The Star Walkers.** Young Alu'kan, "mostly women", who take a **genetic retrovirus** that splices in human
+  DNA — hair is the usual result, and it takes years to grow out — and then join fleet instead of staying with
+  a pod. Pika calls them "non-traditional"; one of them says some traditions "deserve to get thrown out with the
+  trash". The matriarchs' case, as she reports it, is that "service in fleet is for men", and what beat it was
+  legal rather than social: the imperial laws against gender discrimination meant they could not refuse her
+  (ch. 89).
 - **Mating and sexuality.** Among Alu'kan men, bisexuality is described as the norm (ch. 46, author's note). Mating
   is a family matter rather than a courtship, which is why Pika finds human dating incomprehensible (ch. 46).
 - **Ringnets.** Networks of related pods that visit the sacred terrace-pools of Alu together; the matriarchs treat
@@ -100,9 +115,12 @@ The Alu'kan contribution to the setting's scale, and the part most worth stealin
 - **Stellar Abyss**, Pika's ringworld: a yellow sun, a sea holding as much water as three million habitable worlds,
   rim mountain chains sixteen hundred kilometres above sea level, archipelagos and continents that appear to rise
   into the sky at the horizon, and a tended reef a hundred metres out that protects the city of White Sands from
-  open-ocean storm swells (ch. 89).
+  open-ocean storm swells (ch. 89). The chapter is set there on 12 August 2848, and the lagoon on that last day
+  holds Alu'kan families and a single visiting human one, with the humans and Toreans the oddities rather than Rain.
 - **Alu.** Referenced as the home world with the sacred terrace-pools, and as a senate seat (ch. 46, 64). Whether
-  Alu is the original world, a ringworld, or both is not stated.
+  Alu is the original world, a ringworld, or both is not stated — though ch. 89 has Iolana call it "the home
+  world" outright and offer to take Rain there once she finishes her second year, "before you make a final decision",
+  which settles that it is the ancestral world and not what kind of body it is.
 - **Defences.** Nobody in the story knows what a ringworld's defences are, and it is not public information
   (ch. 95). That is an open door for a campaign.
 
@@ -125,13 +143,14 @@ written: heavy, close, and ground-bound, with their spacecraft handled by the fl
 
 | Character | Shows |
 | --- | --- |
+| Iolana | Matriarch of Pod Hakai and Pika's mother; arranges Rain's passage to the ringworld and offers her adoption into the pod (ch. 89) |
 | Pika kan Iola hana Hakai | Cadet, ringworld noble, swimmer, unarmed fighter, Riptide pilot, the pod system in person |
 | Rain Makani | Small, quiet, raised among humans, expert swimmer and claw fighter, adopted into a pod |
 | Lieutenant Kekoa | Academy instructor; the Alu'kan officer as disciplinarian and swimming master (ch. 8–17) |
 | Admiral Wai "the Ship-Breaker" | The only Alu'kan admiral; refuses the matriarchs' summons (ch. 27) |
 | U'ilani | Matriarch and senator of Alu; a hundred and four years old, twenty-seven times a grandmother (ch. 64) |
 | Kaia | Imperial Guard (ch. 98, 121) |
-| Nane | The modern Alu'kan woman: gene-spliced hair, fleet service, rejects the pod's expectations (ch. 89) |
+| Nane | Pod Au, fourth class; the modern Alu'kan woman — gene-spliced human hair, fleet service, and a flat refusal of the pod's expectations (ch. 89) |
 
 ## 8. What this could add to the table
 
@@ -164,6 +183,9 @@ Proposal, not canon:
   the Progenitors, the Covenant of Toree and Christ the Universal Redeemer, so it is a faith and not a custom; what
   it teaches is still unstated)? Does an Alu'kan need a custom cockpit for every mech class?
 
+**Carried open from ch. 89:** whether Rain accepts the adoption into Pod Hakai, and whether she goes to Alu; who
+the junior senator from Stellar Abyss is; and what the Star Walkers want beyond fleet service, and how the
+matriarchs are answering them beyond the legal argument that beat them.
 **Settled from the capture since this list was written.** **Alu'kan are not a psychic people.** Ch. 88 has Cassie
 call the LeShaii "the first race of psychers to ever join the imperium", which rules out any member people before
 them, so the question of Alu'kan psychics is answered in the negative rather than left open.

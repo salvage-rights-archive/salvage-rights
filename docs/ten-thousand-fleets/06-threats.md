@@ -23,6 +23,10 @@ Imperial Fleet sent a carrier group under **Admiral Wai** to take the planet bac
 the Second Fleet were moving to reinforce him — the Imperium, in the Singularity's reading, "bogged down in an operation
 which they expected to be quick and clean" (ch. 42).
 
+**The only forecast of its length in the capture is Arc's, repeated by Pika.** Four or five years to push the
+Na'xir out (ch. 89) — said on a beach on Stellar Abyss by a cadet who has fought them once, and treated by nobody
+as a plan. Useful as a campaign clock; not arithmetic the tables should assume.
+
 ### Ships
 
 | Fact | Detail | Chapter |
@@ -260,7 +264,7 @@ Five ready-made uses of the above, each tied to a chapter:
 | **Hive assault** (ch. 139) | Imperial combined arms vs hive and spawning warriors | Destroy the incubation chambers before the clock runs out | Swarm spawning, hive as objective |
 | **Extraction from the Snarl** (see §2) | A mech lance and a recovery vehicle vs death root | Get the civilians and vehicles out of the growth | Tendrils, distributed, fear |
 | **The fourth mind** (ch. 116, 130) | A mech lance plus one LeShaii vs an unseen entity | Find it, survive it, and hold the site until relief | Psychic detection and morale attacks |
-| **Ringworld defence** (ch. 89, 95) | Alu'kan defenders and allies vs a raid | Hold the reef line and the terrace approaches | Alu'kan amphibious trait, water terrain |
+| **Ringworld defence** (reef line ch. 89, terraces ch. 95) | Alu'kan defenders and allies vs a raid | Hold the reef line and the terrace approaches | Alu'kan amphibious trait, water terrain |
 | **The empty fleet** (ch. 45) | Any force vs a Black Raptor probe | Identify the fleet and escape with the record | Warp entry, no resupply |
 
 Two more that come from the notes rather than the threats: a **Navigator escort** (a rare human psychic who cannot

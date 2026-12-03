@@ -2443,3 +2443,46 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 3. Whether Cassie's public vow binds her — `11-` §10.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
+
+## 65. Chapter 89 (Stellar Abyss), checked
+
+12 August 2848, White Sands on the Alu'kan ringworld. A homecoming chapter with almost no plot in it: an offer, a refusal that is not quite one, and a fourth-class cadet who is what the species' next generation looks like.
+
+**What it establishes.**
+
+- **White Sands** (`11-` §3). The city behind the reef, and the beach as a place rather than a name.
+- **The ringworld's setting** (`11-` §2, `species/alukan.md` §5). The yellow sun, the water, the rims, the horizon that rises.
+- **Adoption as a legal act** (`species/alukan.md` §4). Senatorial approval, imperial countersignature, updated identification, consent outstanding.
+- **The Star Walkers** (`species/alukan.md` §4, `11-` §8). Spliced hair, fleet service, and the gender argument won on law.
+- **Nane, Iolana, Eleka, Torres** (`22-`). The pod's next generation, its matriarch, the senator in the argument, and the marine Rain still measures safety by.
+- **Off-world skin** (`species/alukan.md` §2). Iolana's physiology in her own words.
+- **Whisper on the page** (`19-` §6). The AI's manner, and a correction to its first appearance.
+- **Arc's forecast** (`06-` §1). Four or five years, as Pika repeats it.
+- **The light rule** (`04-` §4). The narration now says what the terrain chapter had been arguing from star-class data.
+
+**Matched already, and left alone.** Stellar Abyss and its engineered ocean (`11-`, chs 21, 46, 54); the pod, the Council of Matriarchs and arranged mating (`species/alukan.md` §4); no natural hair (`species/alukan.md` §2); Admiral Wai (`12-`, `22-`); Senator Catalina (`22-`); the *Nerva* (`22-`); Whisper (`19-` §6); "mole rat" (`13-`, `14-`); neural lace (`19-`).
+
+**Judgement calls.**
+
+1. **Rain is offered adoption, not adopted.** The earlier `species/alukan.md` line said she "is adopted"; the chapter is explicit that the only thing missing is her approval, so the row now says offered and the consent outstanding. That corrects our wording, not the story.
+2. **Whisper's first appearance is corrected from 135 to 89.** The AI is named and given lines here, earlier in the serial than the cast table had it; 135 keeps its place as a later appearance.
+3. **The junior senator from Stellar Abyss is filed as an office, not a person.** No name is given, and it is not assumed to be U'ilani, who is matriarch and senator of **Alu** (ch. 64) — a different seat.
+4. **Senator Eleka is recorded only as far as Nane takes her.** The chapter gives the argument and the law she cites, not the senator's world, species or answer, and the cast row says so rather than filling the gap.
+5. **The gender-discrimination law is Nane's own account**, given to a peer, and `species/alukan.md` attributes it to her rather than stating it as the setting's law.
+6. **"Nene" is a typographical slip for Nane**, in "Nene explained" a few paragraphs after she introduces herself, and is recorded as a slip rather than as a second character.
+7. **Iolana arranging the passage does not contradict ch. 85.** Ch. 85 has Rain going to Stellar Abyss "on Senator Catalina's invitation"; ch. 89 has Iolana arranging her passage from Vidako and back. An invitation and a berth are different things, and both are kept.
+8. **Alu is called "the home world" and still not located.** Iolana's phrase is recorded in `species/alukan.md` §5 as settling that Alu is ancestral and explicitly not as settling whether it is a planet or a ring, which the earlier note had left open entirely.
+9. **The paperwork is recorded as process, not politics.** A junior senator's approval plus a bureaucratic countersignature is what the chapter shows; nothing is inferred about how routine an adoption is or what a senator's part in one normally amounts to.
+10. **Rain's reason for refusing stays in her words and is not diagnosed.** She says she cannot be a wife or mother in a pod and that nobody should be dragged down by what happened to her; the docs record that as her account, beside Whisper calling the panic a trauma response, and convert neither into a clinical finding.
+11. **The light passage is cited, not turned into a rule.** `04-` already argued the palette from star-class distribution; ch. 89 states it in the narration, so the chapter is cited there rather than the tables being rebuilt.
+12. **Arc's forecast is a character's estimate.** Four or five years is Pika relaying what Arc thinks; `06-` files it as a campaign clock and says plainly it is not arithmetic.
+13. **Two citations were sharpened rather than left.** The ringworld-defence scenario frame now says the reef line is ch. 89's and the terraces ch. 95's, since ch. 89 contains no raid at all; and the atlas's note that ringworlds are charted without a host star now records ch. 89 as the pattern holding rather than a gap closing.
+
+**Open, and where each one now lives.**
+
+1. Whether Rain accepts the adoption, and whether she goes to Alu — `11-` §10.
+2. Who the junior senator from Stellar Abyss is — `11-` §10.
+3. What the Star Walkers want beyond fleet service — `species/alukan.md` §9.
+4. Senator Eleka's seat, species and answer — recorded in the cast row as unstated.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.

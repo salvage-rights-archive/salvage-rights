@@ -152,7 +152,7 @@ mechanism that blinds an AI to classified material can be used on it without war
 | Egeria | Ogden Autenrieth-Fujita the Second | 19 |
 | Skuld | The academy (Fleet-built, third and youngest training AI; siblings at Luna and Morena) | 54 |
 | Praetorian | Fletcher Radecki | 77 |
-| Whisper | Rain | 135 |
+| Whisper | Rain — reads her the adoption paperwork over her own ocular nerve, offering summary or detail, and is the calm voice through the panic: "It's a trauma response. Don't let yourself spiral. Just breathe." | 89 |
 | Talon | Kievit Red Crest | 135 |
 | Mafui'e | Ana Va'ai, "his cadet" — a male voice on the sim channel, who asks for simple terrain because she still has trouble over rough ground | 62 |
 | Sync | Christina Fortin | 66 |

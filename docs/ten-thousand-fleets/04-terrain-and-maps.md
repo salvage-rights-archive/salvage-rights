@@ -115,6 +115,12 @@ the deeps to a sort of light orange just offshore". That is the palette rule for
 vegetation, warm water, no green at all unless a scenario says otherwise — and it is why the renderer keys off the
 star class rather than a fixed daylight white.
 
+**Ch. 89 states the distribution in the narration.** "So many of the Imperium Stellarum's settled worlds orbited
+red dwarf stars, or, perhaps, an orange sun at best, such as Vidako's K'in, one half of the binary pair. That sort
+of light tended to make everything muddy and brown." The chapter then uses a yellow sun as the exception that
+proves the palette: on Stellar Abyss "the blue of the sea and the sky were almost overwhelming". A G-class tile is
+a deliberate contrast, not the default.
+
 The sun's colour is also a cheap way to make two maps of the same terrain feel like different worlds, which is the
 point of a setting with ten thousand fleets.
 
