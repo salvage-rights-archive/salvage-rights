@@ -996,9 +996,14 @@ a.bt-button {
   // A long name (Autocannon/10) wraps inside its cell instead of running under the Actions button.
   &__name {
     min-width: 0;
-    font-size: 0.85rem;
+    font-size: 0.8rem;
     font-weight: 700;
     overflow-wrap: anywhere;
+  }
+
+  // The last letter of a word before a slash stays with the slash, so a wrapped name never starts a line with it.
+  &__keep {
+    white-space: nowrap;
   }
 
   &__toggle {

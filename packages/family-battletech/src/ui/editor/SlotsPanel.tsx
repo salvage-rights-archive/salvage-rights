@@ -502,15 +502,26 @@ export default function SlotsPanel({
   );
 }
 
-/** A name that may break after each slash (Autocannon/10), so a narrow cell wraps it there and not in the middle of a word. The words are the same. */
+/** A name that may break after each slash (Autocannon/10), so a narrow cell wraps it there. Where the cell is too narrow even for the word and its slash, the break falls inside the
+ * word, and the word's last letter stays with the slash (`bt-slot__keep`), so no line of the name starts with a slash. The words are the same. */
 function breakable(name: string): ReactNode {
   const parts = name.split("/");
   return parts.map((part, index) => (
     <Fragment key={index}>
-      {part}
-      {index < parts.length - 1 && (
+      {index < parts.length - 1 && part !== "" ? (
         <>
-          /<wbr />
+          {part.slice(0, -1)}
+          <span className="bt-slot__keep">{`${part.slice(-1)}/`}</span>
+          <wbr />
+        </>
+      ) : (
+        <>
+          {part}
+          {index < parts.length - 1 && (
+            <>
+              /<wbr />
+            </>
+          )}
         </>
       )}
     </Fragment>

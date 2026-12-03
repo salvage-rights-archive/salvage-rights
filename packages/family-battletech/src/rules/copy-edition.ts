@@ -30,6 +30,9 @@ export interface ChassisCopy {
   lacks: Lack[];
 }
 
+/** A name with "(copy)" after it: on its own where the name is empty or blank, so a name read with a space between its parts never shows a doubled or a trailing space. */
+export const copyName = (name: string): string => (name.trim() === "" ? "(copy)" : `${name.trim()} (copy)`);
+
 /** The editions a unit of `editionId` may be copied to: every offered edition but its own. */
 export const copyTargets = (editionId: string): Edition[] => offeredEditions().filter((edition) => edition.id !== editionId);
 
@@ -143,7 +146,7 @@ function yearLack(unit: { year: number | null; rulesLevel?: MechRecord["rulesLev
 
 /** A copy of the record under another edition, with a new id and "(copy)" after its model; no part or item is removed. `lacks` names everything the target does not have or the copy leaves off. */
 export function copyToEdition(record: MechRecord, targetEditionId: string, catalog: Catalog): EditionCopy {
-  const copy: MechRecord = { ...structuredClone(record), id: crypto.randomUUID(), editionId: targetEditionId, name: { ...record.name, model: `${record.name.model} (copy)` } };
+  const copy: MechRecord = { ...structuredClone(record), id: crypto.randomUUID(), editionId: targetEditionId, name: { ...record.name, model: copyName(record.name.model) } };
   unclaim(copy);
   fitToEdition(copy);
   // An edition that asks for levels gets the lowest that takes everything the copy carries (the source's own where the source asked for levels too).
@@ -153,7 +156,7 @@ export function copyToEdition(record: MechRecord, targetEditionId: string, catal
 
 /** The same for an OmniMech: the whole chassis with every configuration, as Duplicate copies it. `lacks` is what the base or any configuration lacks, each once. */
 export function copyChassisToEdition(chassis: OmniChassis, targetEditionId: string, catalog: Catalog): ChassisCopy {
-  const copy: OmniChassis = { ...structuredClone(chassis), id: crypto.randomUUID(), editionId: targetEditionId, name: { ...chassis.name, chassis: `${chassis.name.chassis} (copy)` } };
+  const copy: OmniChassis = { ...structuredClone(chassis), id: crypto.randomUUID(), editionId: targetEditionId, name: { ...chassis.name, chassis: copyName(chassis.name.chassis) } };
   unclaim(copy);
   for (const configuration of copy.configurations) unclaim(configuration);
   fitToEdition(copy);

@@ -11,6 +11,7 @@ import { GOTHIC, GOTHIC_BASE, baseOf } from "../../data/rulesets";
 import { configurationChoices, setEra, setYear } from "../../rules/availability";
 import { battleValueOf, figureText } from "../../rules/battle-value";
 import { loadCatalog } from "../../rules/catalog";
+import { copyName } from "../../rules/copy-edition";
 import type { Catalog } from "../../rules/catalog";
 import { levelRow, withLevel } from "../../rules/levels";
 import { mechTypeOf, newRecord } from "../../rules/mech";
@@ -285,7 +286,7 @@ export default function GothicHomePage() {
                       className="bt-button bt-button--secondary"
                       aria-label={`Duplicate ${name}`}
                       onClick={() => {
-                        void saveCopy(record, { ...structuredClone(record), id: crypto.randomUUID(), name: { ...record.name, model: `${record.name.model} (copy)` } }, "stay");
+                        void saveCopy(record, { ...structuredClone(record), id: crypto.randomUUID(), name: { ...record.name, model: copyName(record.name.model) } }, "stay");
                       }}
                     >
                       Duplicate

@@ -17,7 +17,7 @@ import type { AeroType } from "../data/aero";
 import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
-import { copyChassisToEdition, copyState, copyToEdition, fitToEdition } from "../rules/copy-edition";
+import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition } from "../rules/copy-edition";
 import type { Lack } from "../rules/copy-edition";
 import { configurationTitle, newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
 import { battleValueOf, figureText } from "../rules/battle-value";
@@ -238,7 +238,7 @@ export default function HomePage() {
       storage.save({
         ...structuredClone(record),
         id: crypto.randomUUID(),
-        name: { ...record.name, model: `${record.name.model} (copy)` },
+        name: { ...record.name, model: copyName(record.name.model) },
       }),
     );
     if (saved && (await reload(storage))) say("Copy saved.");
@@ -246,7 +246,7 @@ export default function HomePage() {
 
   const duplicateOmni = async (chassis: OmniChassis) => {
     if (!storage) return;
-    const saved = await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni({ ...structuredClone(chassis), id: crypto.randomUUID(), name: { ...chassis.name, chassis: `${chassis.name.chassis} (copy)` } }));
+    const saved = await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni({ ...structuredClone(chassis), id: crypto.randomUUID(), name: { ...chassis.name, chassis: copyName(chassis.name.chassis) } }));
     if (saved && (await reload(storage))) say("Copy saved.");
   };
 
