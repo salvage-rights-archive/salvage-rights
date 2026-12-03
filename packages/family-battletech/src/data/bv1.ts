@@ -18,7 +18,7 @@ export const DEFENSIVE = {
   /** Each armor point counts this many. */
   armorFactor: 2,
   /** Each internal structure point counts this many, by engine type (p. 152). An engine type not here has no printed rate. */
-  structureFactor: { standard: 1.5, xl: 0.75, light: 1.125, "xl-clan": 1.125 } as Record<string, number>,
+  structureFactor: { standard: 1.5, xl: 0.75, light: 1.125, "xl-clan": 1.125 } as Record<string, number>, // Maximum Tech's large and XXL engines are BV1_LEVEL_THREE.engineMultipliers
   /** Points off for each ton of explosive ammunition (p. 153), and the tons a Gauss rifle counts as. */
   explosivePerTon: 20,
   gaussTons: 1,
@@ -117,7 +117,7 @@ export const TAG_ARROW = {
 /** Items the tables give no BV of their own, though the defensive rules use them (note C, p. 157-158). */
 export const NO_BV_OF_THEIR_OWN = { page: 157, stems: ["case", "masc", "tsm"] };
 /** Equipment the book counts as defensive (p. 152): anti-missile systems with their ammunition, anti-personnel pods and ECM suites. Everything else is offensive. */
-export const DEFENSIVE_STEMS = ["ams", "a-pods", "guardian-ecm-suite", "ecm-suite"];
+export const DEFENSIVE_STEMS = ["ams", "a-pods", "guardian-ecm-suite", "ecm-suite", "laser-anti-missile-system", "angel-ecm"]; // the last two are Maximum Tech's (p. 90)
 /** The anti-missile system's ammunition, which is defensive with it. */
 export const DEFENSIVE_AMMO_STEMS = ["ammo-ams"];
 /** The physical weapons (the Other Equipment tables, pp. 157-158): damage times a factor. A hatchet does a club's damage, 1 for every 5 tons (p. 40); a sword's is 1 for every 10 tons,
@@ -207,6 +207,64 @@ export const BV1_ROWS: readonly Bv1Group[] = [
   },
 ];
 
+// ---------------------------------------------------------------------------------------------------------------------------------
+// Level Three (Maximum Tech, Revised, FanPro 35013, printed pp. 90-92, read against the page images)
+// ---------------------------------------------------------------------------------------------------------------------------------
+/** What Maximum Tech adds to the system for a 'Mech built with its Level Three equipment and rules: the rows of p. 90, the general and 'Mech rules of pp. 90-92. An item the chapter gives no rule has no
+ * significant effect on Battle Value (p. 90) and counts 0. */
+export const BV1_LEVEL_THREE = {
+  book: "Maximum Tech, Revised",
+  /** The weapon and equipment tables (p. 90) and the rules of the 'Mech section (pp. 91-92). */
+  pages: { rows: 90, general: 90, mech: 91, mechMore: 92 },
+  /** The Engine Multipliers Table (p. 91): the factor on the internal structure points, as the XL engine's is in the base system. By `ENGINE_TYPES` id. */
+  engineMultipliers: { large: 1.125, "xxl-clan": 0.75, "large-xl-clan": 0.75, "large-xxl-clan": 0.5, xxl: 0.5, "large-xl": 0.75, "large-xxl": 0.375 } as Record<string, number>,
+  /** Hardened armor (p. 90): the armor factor times 4 in place of 2, and 1 off the Running MP, in the defensive movement factor and the speed factor alike. */
+  hardened: { armorFactor: 4, runPenalty: 1 },
+  /** Internal structure (p. 92): the structure's BV doubled for reinforced, halved for composite. */
+  structure: { reinforced: 2, composite: 0.5 } as Record<string, number>,
+  /** Component armor (p. 92): added to the Defensive Battle Rating for each critical slot it protects. */
+  componentArmorPerSlot: 5,
+  /** Cockpits (p. 91): the torso-mounted adds the center torso's armor, front and rear, times 2; a small or torso-mounted cockpit uses the Piloting Skill 1 higher, the enhanced imaging one 1 lower; enhanced
+   * imaging adds 5 percent to the weapons' BV and takes 25 off the Defensive Battle Rating; the command console adds 25. */
+  cockpits: { torsoArmorFactor: 2, smallPiloting: 1, torsoPiloting: 1, eiPiloting: -1, eiWeaponShare: 0.05, eiDefensive: -25, commandConsole: 25 },
+  eiIds: ["enhanced-imaging-interface-clan"],
+  commandConsoleIds: ["cockpit-command-console-is", "cockpit-command-console-clan"],
+  /** The heavy-duty gyro (p. 92) adds this to the Defensive Battle Rating; the other new gyros balance out. */
+  heavyDutyGyro: 30,
+  /** The supercharger (p. 91): the defensive movement factor takes the greatest possible movement, the speed total 1 more as for MASC (our reading: once for each of the two enhancements). */
+  superchargerIds: ["supercharger-is", "supercharger-clan"],
+  /** The null-signature system (p. 92): 0.5 on the defensive movement factor, and its heat added to the maximum potential heat. */
+  nullSignature: { ids: ["null-signature-system-is"], factor: 0.5 },
+  /** The coolant pod (p. 92): 1 for each pod added to the heat sink capacity. */
+  coolantPod: { ids: ["coolant-pod-is", "coolant-pod-clan"], capacity: 1 },
+  /** CASE II (p. 92): the explosive ammunition penalty in its location is 5 a ton, not 20. */
+  caseIi: { ids: ["case-ii-is", "case-ii-clan"], perTon: 5 },
+  /** Targeting (p. 91): variable-range adds 10 percent to the weapons' BV; Multi-Trac II counts rear weapons at full value in the weapons and in the heat. */
+  variableRange: { ids: ["variable-range-targeting-is", "variable-range-targeting-clan"], share: 0.1 },
+  multiTracIi: { ids: ["multi-trac-ii-is", "multi-trac-ii-clan"] },
+  /** The Artemis V (p. 90): 30 percent on the launcher it serves. */
+  artemisV: { ids: ["artemis-v-clan"], factor: 1.3 },
+  /** A PPC with a capacitor counts as one weapon (p. 90): the pair's figure replaces the PPC's, and the capacitor adds 5 heat charged (p. 83). */
+  capacitor: { id: "ppc-capacitor-is", pairs: { "ppc-is": 247, "er-ppc-is": 321 } as Record<string, number>, heat: 5 },
+  /** Items the chapter lists or the catalog holds as Level Three that carry no rule of their own: no significant effect (p. 90), counted 0. Catalog id stems. */
+  noEffect: ["compact-heat-sink", "laser-heat-sink", "enhanced-satellite-uplink", "long-range-targeting", "short-range-targeting", "anti-aircraft-targeting", "multi-trac", "armored-component", "improved-jump-jet", "supercharger", "case-ii", "coolant-pod", "null-signature-system", "variable-range-targeting", "multi-trac-ii", "cockpit-command-console", "enhanced-imaging-interface", "ppc-capacitor"],
+  /** The jump pack (p. 92, with the weights of p. 81's example): not counted as jets; its Jumping MP times 5 is added to the final BV. The pack's MP is its tons over the tons a jet weighs for the 'Mech's
+   * weight class (0.5 for 10 to 55 tons, 1 for 60 to 85, 2 for 90 to 100: the example gives 8, 4 and 2 MP for a 4-ton pack), and never more than the Walking MP (p. 81). */
+  jumpPack: { stem: "jump-pack", perMp: 5, tonsPerJet: [{ upTo: 55, tons: 0.5 }, { upTo: 85, tons: 1 }, { upTo: Infinity, tons: 2 }] },
+  /** What the unit's figure leaves to its side: the satellite uplink and the command console, 200 each, once for a side (p. 91). */
+  sideBonus: { uplinkIds: ["enhanced-satellite-uplink-is", "enhanced-satellite-uplink-clan"], uplink: 200, commandConsole: 200 },
+};
+
+/** The weapon and equipment rows of Maximum Tech's table (p. 90), by full catalog id: [id, item BV, ammunition BV a ton, single-shot BV]. A row printed with a slash prints the item BV and the single-shot BV. */
+export const BV1_LEVEL_THREE_ROWS: readonly Bv1Row[] = [
+  ["x-pulse-laser-large-is", 178], ["x-pulse-laser-medium-is", 71], ["x-pulse-laser-small-is", 21], ["vehicular-grenade-launcher-is", 1], ["heavy-flamer-is", 20, 3],
+  ["light-ac-2-is", 30, 3], ["light-ac-5-is", 62, 5], ["long-tom-cannon-is", 348, 48], ["sniper-cannon-is", 115, 16], ["thumper-cannon-is", 58, 7],
+  ["thunderbolt-5-is", 64, 8, 13], ["thunderbolt-10-is", 127, 16, 25], ["thunderbolt-15-is", 229, 26, 46], ["thunderbolt-20-is", 305, 35, 61],
+  ["angel-ecm-is", 100], ["bloodhound-active-probe-is", 25], ["laser-anti-missile-system-is", 105],
+  ["er-pulse-laser-large-clan", 271], ["er-pulse-laser-medium-clan", 116], ["er-pulse-laser-small-clan", 36], ["laser-anti-missile-system-clan", 105], ["vehicular-grenade-launcher-clan", 1],
+  ["streak-lrm-5-clan", 87, 11, 17], ["streak-lrm-10-clan", 173, 22, 35], ["streak-lrm-15-clan", 260, 32, 52], ["streak-lrm-20-clan", 346, 43, 69], ["angel-ecm-clan", 100],
+];
+
 /** A catalog row's table entry. */
 export interface Bv1Entry {
   bv: number;
@@ -218,6 +276,8 @@ export interface Bv1Entry {
 const stemOf = (id: string) => id.replace(/-(is|clan)$/, "");
 const BY_KEY = new Map<string, Bv1Entry>();
 for (const group of BV1_ROWS) for (const [key, bv, ammoBv, oneShotBv] of group.rows) BY_KEY.set(key, { bv, ammoBv, oneShotBv, pages: group.pages });
+// Maximum Tech's rows (p. 90) join them by full id; their page is that book's, not the Master Rules book's.
+for (const [key, bv, ammoBv, oneShotBv] of BV1_LEVEL_THREE_ROWS) BY_KEY.set(key, { bv, ammoBv, oneShotBv, pages: [BV1_LEVEL_THREE.pages.rows] });
 
 /** The table entry of a weapon or equipment row: its full id, else the id without its tech base ending; a single-shot row ("lrm-5-os-is") is its launcher's entry. */
 export function bv1Entry(id: string): Bv1Entry | undefined {
