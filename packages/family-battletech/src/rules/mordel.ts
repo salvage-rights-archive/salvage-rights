@@ -154,6 +154,9 @@ const MYOMER_WORDS: Record<string, Words> = {
   industrialtriplestrength: { is: "industrial-tsm" },
   industrialtriplestrengthmyomer: { is: "industrial-tsm" },
   primitive: { is: "standard" },
+  riscsupercooledmyomer: { is: "super-cooled" },
+  supercooledmyomer: { is: "super-cooled" },
+  supercooled: { is: "super-cooled" },
   superheavy: { is: "standard" }, // a superheavy 'Mech's own myomer, which is plain (IO:AE p.157)
 };
 const HEAT_SINK_WORDS: Record<string, Words> = {
