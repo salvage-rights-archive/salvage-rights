@@ -545,6 +545,19 @@ describe("Mordel's words for the superheavy, Primitive and QuadVee parts", () =>
     expect(imported(mordelWith(mordelBiped(), { gyro: part("Superheavy", "Inner Sphere"), cockpit: part("Superheavy", "Inner Sphere") })).record.chassis).toMatchObject({ gyro: "superheavy", cockpit: "superheavy" });
   });
 
+  it("lays the ammunition bins of one weapon on a superheavy 'Mech two to a slot, as the book lets them share (IO:AE p.157), so four bins fill two slots", () => {
+    const bins = [1, 2, 3, 4].map((i) => entry(i, "AC/10 Ammo", "LT"));
+    const { record } = imported(mordelWith(mordelBiped(), { tons: 150, gyro: part("Superheavy", "Inner Sphere"), cockpit: part("Superheavy", "Inner Sphere"), equipment: bins }));
+    const slots = record.mounts.filter((m) => m.name === "AC/10 Ammo").map((m) => m.slot);
+    expect(slots[0]).toBe(slots[1]);
+    expect(slots[2]).toBe(slots[3]);
+    expect(slots[0]).not.toBe(slots[2]);
+    expect(layout(record, catalog.factsOf).conflicts).toEqual([]);
+    // a standard 'Mech gives each bin its own slot
+    const standard = imported(mordelWith(mordelBiped(), { equipment: bins })).record;
+    expect(new Set(standard.mounts.filter((m) => m.name === "AC/10 Ammo").map((m) => m.slot)).size).toBe(4);
+  });
+
   it("reads a Land-Air 'Mech's configuration and leaves out its landing gear and avionics, which the layout fixes", () => {
     const lam = imported(mordelWith(mordelBiped(), { configuration: "Land-Air (Standard)", equipment: [entry(1, "Landing Gear", "CT"), entry(2, "Avionics", "H"), entry(3, "Medium Laser", "RA")] })).record;
     expect([lam.configuration, lam.mounts.map((m) => m.name)]).toEqual(["lam", ["Medium Laser"]]);
