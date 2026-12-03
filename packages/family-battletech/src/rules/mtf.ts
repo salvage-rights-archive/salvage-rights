@@ -80,6 +80,8 @@ export interface MtfActuators {
   arms: Partial<Record<"LA" | "RA", ArmActuators>>;
   /** The legs that lack one of hip, upper leg, lower leg or foot actuator. Our records keep all four, so the importer only reports these. */
   legsMissing: Partial<Record<LocationCode, string[]>>;
+  /** Set when the arms come from a printed record sheet in the canon table, not from the unit's own file. */
+  sheet?: { book: string; page: number };
 }
 
 /** The link to the .mtf file in a Mordel unit response (`unit.files.megamek`), if it has one. */
