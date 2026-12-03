@@ -305,7 +305,8 @@ export function BaseBreaks<R extends { id: string; editionId: string }, Ch exten
           ))}
         </ul>
       )}
-      <p className="bt-hint">Nothing was changed in the configurations; fix each one or undo the base change.</p>
+      {/* The advice is for the case where something is broken: with nothing broken there is nothing to fix or undo. */}
+      {broken.length > 0 && <p className="bt-hint">Nothing was changed in the configurations; fix each one or undo the base change.</p>}
     </section>
   );
 }
