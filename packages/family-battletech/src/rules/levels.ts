@@ -261,6 +261,7 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
     if (record.levelThree?.utility === true) used.push(["utility", "Utility 'Mech", "levelThree"]);
     if (record.levelThree?.armless === true) used.push(["armless", "Armless 'Mech", "levelThree"]);
     if (record.levelThree?.limits === true) used.push(["limits", "Critical space limits", "levelThree"]);
+    if (record.levelThree?.fractional === true) used.push(["fractional", "Fractional accounting", "levelThree"]);
     if (record.levelThree?.armored?.engine === true || record.levelThree?.armored?.cockpit === true) used.push(["armored", "Armored components", "levelThree"]);
     for (const [key, name, field] of used) items.push(asListed({ what: "option", name, level: listedPartLevel("option", key, ruleset), cite: citeOfList("part", `option:${key}`, ruleset), where: { field } }, partListed("option", key, ruleset), ruleset));
   }

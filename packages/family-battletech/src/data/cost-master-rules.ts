@@ -64,7 +64,7 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
     },
     // The rows Maximum Tech lists and prints no price for: the long-range, short-range, anti-aircraft and Multi-Trac systems and the satellite uplink (pp. 87-89 have none), both tech bases.
     // The utility 'Mech's cargo bay has no price either: the Utility Mech Equipment Table prints none (p. 65).
-    unpriced: ["long-range-targeting", "short-range-targeting", "anti-aircraft-targeting", "multi-trac", "enhanced-satellite-uplink", "cargo-bay"].flatMap((stem) => [`${stem}-is`, `${stem}-clan`]),
+    unpriced: ["long-range-targeting", "short-range-targeting", "anti-aircraft-targeting", "multi-trac", "enhanced-satellite-uplink", "cargo-bay", "hand-held-weapon"].flatMap((stem) => [`${stem}-is`, `${stem}-clan`]),
     // Its ammunition prices a ton (p. 87), by catalog id without its tech base ending.
     ammo: {
       "ammo-heavy-flamer": { perTon: 2_000 }, "ammo-light-ac-2": { perTon: 2_000 }, "ammo-light-ac-5": { perTon: 5_000 },

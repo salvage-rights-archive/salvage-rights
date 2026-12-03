@@ -447,6 +447,28 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       }
       continue;
     }
+    // A hand-held weapon costs twice what it holds (Maximum Tech p. 87): its weapons and ammunition at the price list's prices, its single heat sinks at 2,000 each, its armor at the armor's price a ton.
+    if (stemOf(row.id) === "hand-held-weapon" && edition?.cost.levelThree !== undefined) {
+      const at = { book: edition.cost.levelThree.book, page: edition.cost.levelThree.pricePage };
+      let inside = 0;
+      const parts: string[] = [];
+      for (const held of record.mounts.filter((m) => m.heldIn === mount.id)) {
+        const heldRow = held.equipmentId === null ? undefined : catalog.rowFor(held.equipmentId, record.editionId);
+        if (!heldRow) { skip(held.name, "not in our equipment table", held.equipmentId); continue; }
+        const heldTons = catalog.factsOf(held, record)?.tons ?? 0;
+        let cost: number | undefined;
+        if (heldRow.kind === "heat-sink") cost = own(HEAT_SINK_COST.rows, "single")?.each;
+        else if (heldRow.kind === "ammunition") { const bin = ammoBinPrice(heldRow, heldTons, record.editionId, items, catalog); cost = typeof bin === "string" ? undefined : bin.cost; }
+        else { const price = priceOf(heldRow, record.editionId)?.price; cost = typeof price === "number" ? price : price !== undefined && "perWeight" in price ? price.perWeight * heldTons + (price.base ?? 0) : undefined; }
+        if (cost === undefined) skip(held.name, `${edition.name} prints no price for it`, heldRow.id);
+        else { inside += cost; parts.push(`${held.name} ${money(cost)}`); }
+      }
+      const armorPoints = mount.amount ?? 0;
+      const armorPerTon = own(ARMOR_COST.rows, chassis.armorType)?.perTon ?? 0;
+      if (armorPoints > 0) { const armorCost = armorPerTon * ceilHalf(armorPoints / 16); inside += armorCost; parts.push(`armor ${money(armorCost)}`); }
+      add(equipment, row.name, 2 * inside, `2 x (${parts.join(" + ") || "nothing held"})`, { cite: at, checked: "page" }, at);
+      continue;
+    }
     const found = priceOf(row, record.editionId);
     if (!found) {
       skip(mount.name, edition ? `${edition.name} prints no price for it` : "the cost tables print no price for it", row.id);

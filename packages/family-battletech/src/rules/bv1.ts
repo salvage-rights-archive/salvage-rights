@@ -350,6 +350,18 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     const packMp = Math.min(Math.floor((pack.tons ?? 0) / perJet + 1e-9), walk);
     additions.push({ label: `Jump pack: ${String(packMp)} MP x ${String(L3.jumpPack.perMp)} (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.mechMore)})`, points: packMp * L3.jumpPack.perMp });
   }
+  // A hand-held weapon: the BV of the weapons and ammunition it holds plus the armor it mounts times 2, added straight onto the final BV (Maximum Tech p. 92).
+  for (const host of record.mounts.filter((m) => m.equipmentId !== null && stemOf(m.equipmentId) === L3.handHeld.stem)) {
+    let points = 0;
+    for (const held of record.mounts.filter((m) => m.heldIn === host.id)) {
+      const heldRow = held.equipmentId === null ? undefined : catalog.rowFor(held.equipmentId, record.editionId);
+      if (!heldRow) continue;
+      if (heldRow.kind === "weapon") points += bv1Entry(heldRow.id)?.bv ?? 0;
+      else if (heldRow.kind === "ammunition") points += (bv1AmmoEntry(heldRow.id)?.ammoBv ?? 0) * binTons(catalog.factsOf(held, record)?.tons);
+    }
+    points += (host.amount ?? 0) * DEFENSIVE.armorFactor;
+    additions.push({ label: `Hand-held weapon: what it holds and its armor times ${String(DEFENSIVE.armorFactor)} (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.mechMore)})`, points });
+  }
   const sum = defensiveRating + offensiveRating + additions.reduce((s, a) => s + a.points, 0);
   const baseBv = roundHalfUp(sum);
   // The skill multiplier comes last and is applied to the rounded Battle Value (our reading of p. 158: the multiplier follows "all other modifiers", the rounding is p. 154's).

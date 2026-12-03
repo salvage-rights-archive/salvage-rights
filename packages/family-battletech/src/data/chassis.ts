@@ -1610,7 +1610,7 @@ export const PARTS_IN_BOOK: Record<string, readonly (readonly [part: string, pag
     ["gyro:compact", 62], ["gyro:heavy-duty", 62], ["gyro:xl", 62],
     ["option:patchwork", 75],
     // The construction options of pp. 62-65: the low-tech internal combustion engine, very light 10 and 15 ton 'Mechs, utility 'Mechs, armless 'Mechs, the critical space limits and armored components.
-    ["engine:ice-low-tech", 64], ["option:very-light", 64], ["option:utility", 64], ["option:armless", 62], ["option:limits", 63], ["option:armored", 62],
+    ["engine:ice-low-tech", 64], ["option:very-light", 64], ["option:utility", 64], ["option:armless", 62], ["option:limits", 63], ["option:armored", 62], ["option:fractional", 57],
   ],
 };
 

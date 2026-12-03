@@ -70,6 +70,8 @@ export interface Mount {
   /** Slots the item takes when the catalog has no row for it: what the source said. Layout reads it only then. */
   slots?: number;
   linkedTo?: string;
+  /** The id of the hand-held weapon (Maximum Tech pp. 79-80) that holds this item: it is carried in the weapon, so it has no location and no slot of the 'Mech, and weighs and costs inside the weapon. */
+  heldIn?: string;
   /** The size the player chose for an item sold by size (a jump pack's tons, a mechanical jump booster's Jumping MP): see `EquipmentRow.amount`. */
   amount?: number;
   /** The item fires to the rear. Only torso, leg and head mounts may (TechManual p.57; see `canFireRear`); the Battle Value rules, the sheet and both importers read it. */
@@ -183,7 +185,7 @@ export interface MechRecord {
   arms?: Partial<Record<"LA" | "RA", { lowerArm: boolean; hand: boolean }>>;
   /** The construction options Maximum Tech, Revised offers at Level Three (data/master-rules.ts `levelThree.options`): a utility 'Mech (p. 64), an armless 'Mech (p. 62), the critical space limits (p. 63), armored components of the
    * engine and the cockpit (p. 62). Absent: none. Only an edition that lists them reads it; a very light or low-tech 'Mech is known by its tonnage and its engine. */
-  levelThree?: { utility?: boolean; armless?: boolean; limits?: boolean; armored?: { engine?: boolean; cockpit?: boolean } };
+  levelThree?: { utility?: boolean; armless?: boolean; limits?: boolean; fractional?: boolean; armored?: { engine?: boolean; cockpit?: boolean } };
   mounts: Mount[];
   notes: { overview?: string; capabilities?: string; deployment?: string; variants?: string; notables?: string };
   /** Mordel's picture of the unit, as imported. */
@@ -423,22 +425,24 @@ function armorTonsFor(record: Pick<MechRecord, "editionId">, points: number, mul
 }
 
 /** Engine weight: the printed column for the type times its stated factor, rounded up to a half ton. null if unknown. */
-export function engineTons(type: string, rating: number): number | null {
+export function engineTons(type: string, rating: number, fractional = false): number | null {
   const engine = own(ENGINE_TYPES.types, type);
   if (engine?.weightTable) return own(engine.weightTable, rating) ?? null;
   const standard = own(ENGINE_WEIGHTS.rows, rating);
-  return engine && standard !== undefined ? ceilHalf(standard * engine.weightFactor) : null;
+  // Fractional accounting (Maximum Tech p. 57) keeps the fraction, to two decimals.
+  return engine && standard !== undefined ? (fractional ? Math.round(standard * engine.weightFactor * 100) / 100 : ceilHalf(standard * engine.weightFactor)) : null;
 }
 
 /** Structure weight: a tenth of the tonnage, times the type's factor, rounded up to a half ton; a tripod's is then 10 percent
  * heavier, rounded up to a half ton again (IO:AE printed p.159). null if unknown. */
-export function structureTons(type: string, tons: number, configuration = "biped", utility = false): number | null {
+export function structureTons(type: string, tons: number, configuration = "biped", utility = false, fractional = false): number | null {
   const structure = own(STRUCTURE_TYPES.types, type);
   if (!structure || !structureRowOf(tons)) return null;
   // A superheavy 'Mech's structure weighs twice what the type's share of a standard one does (IO:AE printed p.155: 20, 10, 15 and 40 percent).
   // A utility 'Mech puts a fifth of its tonnage in structure, twice the tenth (Maximum Tech p. 64).
   const heavy = (tons > SUPERHEAVY.standardMaxTons ? SUPERHEAVY.structure.weightMultiplier : 1) * (utility ? 2 : 1);
-  const base = ceilHalf(tons * STRUCTURE_WEIGHT.fractionOfTons * structure.weightFactor * heavy);
+  const exact = tons * STRUCTURE_WEIGHT.fractionOfTons * structure.weightFactor * heavy;
+  const base = fractional ? Math.round(exact * 100) / 100 : ceilHalf(exact); // fractional accounting keeps the fraction (Maximum Tech p. 57)
   const extra = configurationOf(configuration)?.structureExtra;
   return extra === undefined ? base : ceilHalf(base * (1 + extra));
 }
@@ -539,6 +543,7 @@ function fixedLabels(record: MechRecord, config: NonNullable<ReturnType<typeof c
 /** How many slots a mount takes: one for a structure or armor slot, else the catalog's count, else what the source said, else one. */
 export function slotsTaken(mount: Mount, record: MechRecord, factsOf: FactsOf): number {
   if (mount.part) return 1;
+  if (mount.heldIn !== undefined) return 0; // carried in a hand-held weapon, not in the 'Mech
   const slots = factsOf(mount, record)?.slots ?? mount.slots ?? 1;
   // A superheavy 'Mech's equipment takes half the cells it would on a standard one, rounded up (IO:AE printed p.157).
   return slotsFor(record, slots);
@@ -629,10 +634,10 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
   const { chassis } = record;
   const lines: WeightLine[] = [];
 
-  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration, record.levelThree?.utility === true) });
+  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration, record.levelThree?.utility === true, record.levelThree?.fractional === true) });
   const conversion = conversionTons(record);
   if (conversion !== null) lines.push({ label: "Conversion equipment", tons: conversion });
-  lines.push({ label: "Engine", tons: engineTons(chassis.engine.type, engineRatingOf(record)) });
+  lines.push({ label: "Engine", tons: engineTons(chassis.engine.type, engineRatingOf(record), record.levelThree?.fractional === true) });
 
   const gyro = own(GYROS.types, chassis.gyro);
   const rating = engineRatingOf(record);
@@ -659,12 +664,12 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
     label: "Armor",
     tons: perLocation
       ? perLocation.some((t) => t === null) ? null : tidy(perLocation.reduce((sum: number, t) => sum + (t ?? 0), 0))
-      : armorType && Number.isFinite(points) ? armorTonsFor(record, points, armorType.multiplier) : null,
+      : armorType && Number.isFinite(points) ? (record.levelThree?.fractional === true ? Math.round((points / (ARMOR.basePointsPerTon * armorType.multiplier)) * 100) / 100 : armorTonsFor(record, points, armorType.multiplier)) : null,
   });
 
   let energyTons = 0;
   for (const mount of record.mounts) {
-    if (mount.part) continue; // its weight is in the structure or armor line
+    if (mount.part || mount.heldIn !== undefined) continue; // its weight is in the structure or armor line, or in the hand-held weapon that holds it
     const facts = factsOf(mount, record);
     if (!facts) lines.push({ label: mount.name, tons: null });
     else if (facts.tons > 0) lines.push({ label: mount.name, tons: facts.tons });
