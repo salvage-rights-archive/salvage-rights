@@ -3,7 +3,7 @@
 // know (an unknown part or an unmatched mount simply asks nothing of the level).
 import { INTRODUCTORY_PARTS, ARMOR, FRANKENMECH, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINK_RULES, HEAT_SINKS, MIXED_TECHNOLOGY, PATCHWORK_ARMOR, RULES_LEVELS, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { PartFacts, RulesLevel, RulesLevelRow, Span } from "../data/chassis";
-import { CLASSIC, buildsUnitType, inGame, listed, listedLevel, listsOpen, partListed, partOffered, rowListed, rulesetOf, techBaseOffered } from "../data/rulesets";
+import { CLASSIC, buildsUnitType, fanMadeOpen, inGame, listed, listedLevel, listsOpen, partListed, partOffered, rowListed, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive, superheavyOf } from "./mech";
@@ -280,7 +280,7 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
     const row = catalog.rowFor(mount.equipmentId, record.editionId);
     if (!row) continue;
     seen.add(row.id);
-    items.push(asListed({ what: "equipment", name: row.name, ...inPhase(equipmentLevel(row), phaseIn(row.availability, row.prototypeYear, window), row.prototypeYear, row.availability, row.prototypeLevel), cite: row.levelCite ?? row.cite, where: { mountId: mount.id }, ...(ruleset.rules?.levels === "by-list" && !rowListed(row.id, ruleset) ? { unlisted: true as const } : {}) }, listed(row.games, ruleset) && rowListed(row.id, ruleset), ruleset));
+    items.push(asListed({ what: "equipment", name: row.name, ...inPhase(equipmentLevel(row), phaseIn(row.availability, row.prototypeYear, window), row.prototypeYear, row.availability, row.prototypeLevel), cite: row.levelCite ?? row.cite, where: { mountId: mount.id }, ...(ruleset.rules?.levels === "by-list" && !rowListed(row.id, ruleset) ? { unlisted: true as const } : {}) }, (listed(row.games, ruleset) && rowListed(row.id, ruleset)) || fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel), ruleset));
   }
   return items;
 }
