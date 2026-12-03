@@ -201,18 +201,18 @@ describe("ammunition by the shot, in kilograms (p. 126)", () => {
     const kg = (id: string, extra: Partial<ProtoMount> = {}) => ammoKg(mount("m", id, "t", { shots: 4, ...extra }), ctx());
     // 4 shots each: 4 x 40, 4 x 10, 4 x 5, 4 x 5, 4 x 150; an SRM-3: 4 volleys x 3 missiles x 10.
     expect([kg("ams-clan"), kg("heavy-machine-gun-clan"), kg("light-machine-gun-clan"), kg("machine-gun-clan"), kg("narc-missile-beacon-clan"), kg("srm-2-clan", { tubes: 3 })]).toEqual([160, 40, 20, 20, 600, 120]);
-    // The table's AC/2 (20) and AC/5 (50) are the Clan's Ultra AC/2 and Ultra AC/5, the only Clan autocannon of those sizes (our reading of p. 126).
-    expect([kg("ultra-ac-2-clan"), kg("ultra-ac-5-clan")]).toEqual([80, 200]);
+    // The table names ammunition classes, so its AC/2 (20) and AC/5 (50) are every Clan autocannon of those sizes: the Ultra and the LB-X (our reading of p. 126, whose first column is headed "Ammo Type").
+    expect([kg("ultra-ac-2-clan"), kg("ultra-ac-5-clan"), kg("lb-2-x-ac-clan"), kg("lb-5-x-ac-clan")]).toEqual([80, 200, 80, 200]);
   });
   it("weighs a missile of the LRM at a third of 25 kg, and carries the fraction: 5 volleys of an LRM-20 are 100 missiles, 833.33 rounded up to 834", () => {
     const lrm = mount("m", "lrm-5-clan", "mg", { tubes: 20, shots: 5 });
     expect([ammoKg(lrm, ctx()), ammoKg(lrm)]).toEqual([834, 833]); // the current editions' 8.33 a missile gives 833
   });
   it("weighs a weapon the table does not list as its ton over its shots a ton, as the same ammunition weighs for other units", () => {
-    // LB 2-X: 45 shots a ton, 1,000 / 45 = 22.2 kg a shot, so 9 shots = 200 kg; TechManual's table says 20 a shot, 180.
-    const lb = mount("m", "lb-2-x-ac-clan", "mg", { shots: 9 });
-    expect([ammoKg(lb, ctx()), ammoKg(lb)]).toEqual([200, 180]);
-    expect(usesAmmo(lb, ctx())).toBe(true);
+    // The Vehicle Flamer, the one other Clan weapon with ammunition that is light enough for a ProtoMech, is not a class of the table: 20 shots a ton, 1,000 / 20 = 50 kg a shot, so 6 shots = 300 kg.
+    const flamer = mount("m", "vehicle-flamer-clan", "mg", { shots: 6 });
+    expect(ammoKg(flamer, ctx())).toBe(300);
+    expect(usesAmmo(flamer, ctx())).toBe(true);
     expect(usesAmmo(mount("l", "er-micro-laser-clan", "t"), ctx())).toBe(false);
   });
 });
