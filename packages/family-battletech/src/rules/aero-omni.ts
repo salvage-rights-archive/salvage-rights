@@ -11,23 +11,19 @@
 // Our readings, where the books are silent (listed in the plan's handoff): (1) AeroTech 2 says only that an aerospace fighter may be Omni "in the same way as OmniMechs"; we let its pods carry heat
 // sinks as an OmniMech's do (AeroTech 2: Revised, p. 55, and TechManual p. 193 say so) and fuel (its own Vandal carries a ton of it in its Primary, printed p. 85). (2) A base's heat sinks and fuel are the base's; a configuration's own
 // level is the highest of its base and pods. (3) CASE, ammunition and heat sinks take no weapon slot in an arc under the current rules (TechManual p. 196); AeroTech 2 (p. 47) and its Revised Edition (p. 66) limit weapons, so CASE takes none there either (`FIGHTER_FIGURES.arms`).
-import { OMNI_TECHNOLOGY } from "../data/chassis";
-import type { RulesLevel } from "../data/chassis";
 import { aeroEditionName, omniFighterCite, omniFighterOf } from "../data/aero";
 import type { OmniFighterTopic } from "../data/aero";
 import { aeroWeaponOffered, AERO_WEAPON_EDITIONS } from "../data/aero-weapons";
 import { podMountable } from "./catalog";
 import type { Catalog } from "./catalog";
 import type { Finding } from "./checks";
-import { levelAtLeast } from "./levels";
-import { BASE, chassisFindings, configurationTitle, isChassis, omniLinkOf } from "./omni-core";
-import type { Allowed, ChassisCore, ConfigurationCore, OmniFamily, OmniLinkCore } from "./omni-core";
+import { BASE, chassisFindings, configurationTitle, definedNotes, fixedMountsAfter, identityOf, omniLinkOf, omniTechnologyMessage, overlayOf, readChassis, stripPod, writeConfigurationEdit, writeIdentity } from "./omni-core";
+import type { Allowed, ChassisCore, ChassisReading, ConfigurationCore, OmniFamily, OmniLinkCore } from "./omni-core";
 import { aeroLocationName, fighterArcs, fighterKind, fighterTally, locationsOf, withDefaults } from "./aero";
 import type { AeroMount, AeroRecord, NewAeroFields } from "./aero";
 import { newAeroRecord } from "./aero";
 import { checkAero } from "./aero-checks";
 import type { AeroFinding } from "./aero-checks";
-import { phaseIn, windowOf } from "./time";
 import { tidy } from "./walk";
 
 /** Everything fixed (TechManual p. 181): the engine and its Thrust, the fuel, the armor, the heat sinks and any fixed weapons. No pod equipment; the base is not a legal unit. The tonnage is the chassis'. */
@@ -45,12 +41,6 @@ export type FighterChassis = ChassisCore<FighterBase, FighterConfiguration>;
 export type FighterLink = OmniLinkCore & { baseFuelTons: number; baseHeatSinkType: string };
 
 const defaultId = () => crypto.randomUUID();
-const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
-const stripPod = (m: AeroMount): AeroMount => {
-  const plain = { ...m };
-  delete plain.pod;
-  return plain;
-};
 
 /** The link of a resolved fighter, with the base's fuel and heat sink type; undefined for a record on no chassis. */
 export function fighterLinkOf(value: unknown): FighterLink | undefined {
@@ -62,6 +52,7 @@ export function fighterLinkOf(value: unknown): FighterLink | undefined {
 
 function build(chassis: FighterChassis, configuration: FighterConfiguration | undefined): AeroRecord {
   const base = chassis.base;
+  const overlay = overlayOf(chassis, configuration);
   const fixed = base.mounts.map((m) => structuredClone(m));
   const pods = (configuration?.mounts ?? []).map((m): AeroMount => ({ ...structuredClone(m), pod: true }));
   const link: FighterLink = {
@@ -81,7 +72,7 @@ function build(chassis: FighterChassis, configuration: FighterConfiguration | un
     name: { chassis: chassis.name.chassis, model: configuration ? configurationTitle(configuration) : "Base" },
     unitType: base.unitType,
     techBase: chassis.techBase,
-    year: configuration && configuration.year !== undefined ? configuration.year : chassis.year,
+    year: overlay.year,
     tons: chassis.tons,
     thrust: structuredClone(base.thrust),
     engine: structuredClone(base.engine),
@@ -90,15 +81,12 @@ function build(chassis: FighterChassis, configuration: FighterConfiguration | un
     heatSinks: { ...structuredClone(base.heatSinks), count: base.heatSinks.count + (configuration?.heatSinks ?? 0) },
     mounts: [...fixed, ...pods],
     omni: link,
-    notes: structuredClone(configuration?.notes ?? chassis.notes) as AeroRecord["notes"],
+    notes: definedNotes(overlay.notes),
   };
   if (chassis.era !== undefined) record.era = chassis.era;
-  const level = configuration?.rulesLevel ?? chassis.rulesLevel;
-  if (level !== undefined) record.rulesLevel = level;
-  const picture = configuration?.picture ?? chassis.picture;
-  if (picture && "dataUrl" in picture) record.picture = structuredClone(picture) as AeroRecord["picture"];
-  const official = configuration ? configuration.official : chassis.official;
-  if (official) record.official = structuredClone(official);
+  if (overlay.rulesLevel !== undefined) record.rulesLevel = overlay.rulesLevel;
+  if (overlay.picture) record.picture = overlay.picture;
+  if (overlay.official) record.official = overlay.official;
   return record;
 }
 
@@ -125,18 +113,7 @@ function applyConfigurationEdit(chassis: FighterChassis, configurationId: string
   const fuel = Math.max(0, tidy(edited.fuelTons - chassis.base.fuelTons));
   if (fuel > 0) configuration.fuelTons = fuel;
   else delete configuration.fuelTons;
-  if (!same(edited.year, configuration.year !== undefined ? configuration.year : chassis.year)) configuration.year = edited.year;
-  if (edited.rulesLevel !== (configuration.rulesLevel ?? chassis.rulesLevel)) {
-    if (edited.rulesLevel === undefined || edited.rulesLevel === chassis.rulesLevel) delete configuration.rulesLevel;
-    else configuration.rulesLevel = edited.rulesLevel;
-  }
-  if (!same(edited.notes, configuration.notes ?? chassis.notes)) configuration.notes = structuredClone(edited.notes);
-  if (!same(edited.picture, configuration.picture ?? chassis.picture)) {
-    if (edited.picture) configuration.picture = structuredClone(edited.picture);
-    else delete configuration.picture;
-  }
-  if (edited.official) configuration.official = structuredClone(edited.official);
-  else delete configuration.official;
+  writeConfigurationEdit(chassis, configuration, edited);
   return next;
 }
 
@@ -146,17 +123,6 @@ function applyConfigurationEdit(chassis: FighterChassis, configurationId: string
  */
 function applyBaseEdit(chassis: FighterChassis, edited: AeroRecord): FighterChassis {
   const next = structuredClone(chassis);
-  const before = new Set(chassis.base.mounts.map((m) => m.id));
-  const podIds = new Set(chassis.configurations.flatMap((c) => c.mounts.map((m) => m.id)));
-  const taken = new Set([...before, ...podIds, ...edited.mounts.map((m) => m.id)]);
-  const renamed = new Map<string, string>();
-  for (const m of edited.mounts) {
-    if (before.has(m.id) || !podIds.has(m.id)) continue;
-    let n = 1;
-    while (taken.has(`${m.id}-base-${String(n)}`)) n += 1;
-    renamed.set(m.id, `${m.id}-base-${String(n)}`);
-    taken.add(`${m.id}-base-${String(n)}`);
-  }
   next.base = {
     ...next.base,
     unitType: edited.unitType,
@@ -165,25 +131,9 @@ function applyBaseEdit(chassis: FighterChassis, edited: AeroRecord): FighterChas
     fuelTons: edited.fuelTons,
     armor: structuredClone(edited.armor),
     heatSinks: structuredClone(edited.heatSinks),
-    mounts: edited.mounts.map((m) => {
-      const mount = stripPod(structuredClone(m));
-      mount.id = renamed.get(mount.id) ?? mount.id;
-      return mount;
-    }),
+    mounts: fixedMountsAfter(chassis, edited.mounts),
   };
-  next.name = { ...next.name, chassis: edited.name.chassis };
-  next.techBase = edited.techBase;
-  next.year = edited.year;
-  if (edited.era === undefined) delete next.era;
-  else next.era = edited.era;
-  if (edited.rulesLevel === undefined) delete next.rulesLevel;
-  else next.rulesLevel = edited.rulesLevel;
-  next.tons = edited.tons;
-  next.notes = structuredClone(edited.notes) as FighterChassis["notes"];
-  if (edited.picture) next.picture = structuredClone(edited.picture) as FighterChassis["picture"];
-  else delete next.picture;
-  if (edited.official) next.official = structuredClone(edited.official);
-  else delete next.official;
+  writeIdentity(next, edited);
   return next;
 }
 
@@ -198,13 +148,8 @@ function split(record: AeroRecord, fixedMountIds: readonly string[], newId: () =
   const model = record.name.model.trim();
   if (model !== "" && model.toLowerCase() !== "prime") prime.name = model;
   const chassis: FighterChassis = {
+    ...identityOf(record),
     schema: 1,
-    id: record.id,
-    editionId: record.editionId,
-    name: { chassis: record.name.chassis },
-    techBase: record.techBase,
-    year: record.year,
-    tons: record.tons,
     base: {
       unitType: record.unitType,
       thrust: structuredClone(record.thrust),
@@ -216,11 +161,7 @@ function split(record: AeroRecord, fixedMountIds: readonly string[], newId: () =
     },
     configurations: [prime],
     primaryId: prime.id,
-    notes: structuredClone(record.notes) as FighterChassis["notes"],
   };
-  if (record.era !== undefined) chassis.era = record.era;
-  if (record.rulesLevel !== undefined) chassis.rulesLevel = record.rulesLevel;
-  if (record.picture) chassis.picture = structuredClone(record.picture) as FighterChassis["picture"];
   return chassis;
 }
 
@@ -251,7 +192,7 @@ export function fighterAllowed(record: Pick<AeroRecord, "unitType" | "editionId"
   return { ok: true };
 }
 
-/** What the target edition does not have of a fighter: the weapons its weapon list leaves out. (Aerospace has Duplicate and no copy between editions; this is the part a chassis needs.) */
+/** What the target edition does not have of a fighter: the weapons its weapon list leaves out. (Aerospace has Duplicate and no copy between editions in the editor; the core's chassis copy reads this, and it is tested.) */
 function lacksOf(record: AeroRecord, target: string, catalog: Catalog): string[] {
   const listed = (Object.values(AERO_WEAPON_EDITIONS) as string[]).includes(target);
   const names: string[] = [];
@@ -323,63 +264,25 @@ export function fighterChassisFindings(chassis: FighterChassis): AeroFinding[] {
 // ---------------------------------------------------------------------------------------------------------------
 // Reading a chassis from storage or a file
 // ---------------------------------------------------------------------------------------------------------------
-const isObject = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
-const isString = (v: unknown): v is string => typeof v === "string";
 const isNumber = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
-const unknownKeys = (v: Record<string, unknown>, known: readonly string[]): Record<string, unknown> => Object.fromEntries(Object.entries(v).filter(([k]) => !known.includes(k)));
 
-const CHASSIS_KEYS = ["schema", "id", "editionId", "name", "techBase", "year", "era", "rulesLevel", "tons", "base", "configurations", "primaryId", "notes", "imageUrl", "picture", "source", "official"] as const;
-const BASE_KEYS = ["unitType", "thrust", "engine", "fuelTons", "armor", "heatSinks", "mounts"] as const;
-const CONFIGURATION_KEYS = ["id", "code", "name", "year", "rulesLevel", "mounts", "heatSinks", "fuelTons", "notes", "imageUrl", "picture", "source", "official"] as const;
-
-/** The fighter fields of a plain object, read as a record is, so a base and a configuration are as lenient as a fighter. */
-const asRecord = (v: Record<string, unknown>): AeroRecord => withDefaults({ ...v, schema: 1, id: "" }, "") as AeroRecord;
+/** What a fighter tells the shared reading of a stored chassis (rules/omni-core.ts `readChassis`): its lenient record reader and the fields of its base and its configurations. */
+const READING: ChassisReading<FighterBase, FighterConfiguration, AeroRecord> = {
+  asRecord: (v) => withDefaults({ ...v, schema: 1, id: "" }, "") as AeroRecord,
+  baseKeys: ["unitType", "thrust", "engine", "fuelTons", "armor", "heatSinks", "mounts"],
+  base: (read) => ({ unitType: read.unitType, thrust: read.thrust, engine: read.engine, fuelTons: read.fuelTons, armor: read.armor, heatSinks: read.heatSinks, mounts: read.mounts }),
+  configurationExtraKeys: ["heatSinks", "fuelTons"],
+  configuration: (stored, into) => {
+    if (isNumber(stored.heatSinks)) into.heatSinks = stored.heatSinks;
+    if (isNumber(stored.fuelTons)) into.fuelTons = stored.fuelTons;
+  },
+};
 
 /**
  * Reads a chassis from storage or a file, leniently as a fighter record is: every field this version knows is filled with its default where it is missing or of the wrong kind, and keys this version
  * does not know are kept, on the chassis, its base, each configuration and each item. Undefined for what is not a chassis (the shape `isChassis` names), or a schema other than 1.
  */
-export function fighterChassisWithDefaults(value: unknown): FighterChassis | undefined {
-  if (!isChassis(value)) return undefined;
-  const v = value as unknown as Record<string, unknown>;
-  const baseIn = isObject(v.base) ? v.base : {};
-  const read = asRecord(baseIn);
-  const base: FighterBase = { ...unknownKeys(baseIn, BASE_KEYS), unitType: read.unitType, thrust: read.thrust, engine: read.engine, fuelTons: read.fuelTons, armor: read.armor, heatSinks: read.heatSinks, mounts: read.mounts };
-  const nameIn = isObject(v.name) ? v.name : {};
-  const configurations = (Array.isArray(v.configurations) ? v.configurations : []).filter(isObject).map((c, i): FighterConfiguration => {
-    const plain = asRecord(c);
-    const configuration: FighterConfiguration = { ...unknownKeys(c, CONFIGURATION_KEYS), id: isString(c.id) ? c.id : `configuration-${String(i + 1)}`, code: isString(c.code) ? c.code : "", mounts: plain.mounts };
-    if (isString(c.name)) configuration.name = c.name;
-    if (isNumber(c.year) || c.year === null) configuration.year = c.year;
-    if (isString(c.rulesLevel)) configuration.rulesLevel = c.rulesLevel as RulesLevel;
-    if (isNumber(c.heatSinks)) configuration.heatSinks = c.heatSinks;
-    if (isNumber(c.fuelTons)) configuration.fuelTons = c.fuelTons;
-    if (isObject(c.notes)) configuration.notes = plain.notes;
-    if (plain.picture) configuration.picture = plain.picture;
-    if (plain.official) configuration.official = plain.official;
-    return configuration;
-  });
-  const top = asRecord({ notes: v.notes, picture: v.picture, official: v.official, techBase: v.techBase, tons: v.tons, editionId: v.editionId });
-  const chassis: FighterChassis = {
-    ...unknownKeys(v, CHASSIS_KEYS),
-    schema: 1,
-    id: isString(v.id) ? v.id : "",
-    editionId: top.editionId,
-    name: { ...unknownKeys(nameIn, ["chassis", "alternate"]), chassis: isString(nameIn.chassis) ? nameIn.chassis : "", ...(isString(nameIn.alternate) ? { alternate: nameIn.alternate } : {}) },
-    techBase: top.techBase,
-    year: isNumber(v.year) ? v.year : null,
-    tons: top.tons,
-    base,
-    configurations,
-    primaryId: isString(v.primaryId) ? v.primaryId : "",
-    notes: top.notes,
-  };
-  if (isString(v.era)) chassis.era = v.era;
-  if (isString(v.rulesLevel)) chassis.rulesLevel = v.rulesLevel as RulesLevel;
-  if (top.picture) chassis.picture = top.picture;
-  if (top.official) chassis.official = top.official;
-  return chassis;
-}
+export const fighterChassisWithDefaults = (value: unknown): FighterChassis | undefined => readChassis(value, READING);
 
 // ---------------------------------------------------------------------------------------------------------------
 // The checks of an Omni record
@@ -429,12 +332,8 @@ export function omniFindings(record: AeroRecord, catalog: Catalog): AeroFinding[
   }
   // Omni technology is one row for every Omni unit: Inner Sphere 3052, Clan 2856 (production), prototypes about 2854 (TechManual p. 292; Interstellar Operations: Alternate Eras p. 45). Only the current rules date it.
   if (omniFighterOf(edition)?.dated === true) {
-    const clan = record.techBase === "clan";
-    const phase = phaseIn(clan ? OMNI_TECHNOLOGY.clanAvailability : OMNI_TECHNOLOGY.availability, clan ? OMNI_TECHNOLOGY.clanPrototypeYear : undefined, windowOf(record));
-    const dates = clan ? `Clan ${String(OMNI_TECHNOLOGY.clanAvailability[0]?.from)}, prototypes about ${String(OMNI_TECHNOLOGY.clanPrototypeYear)}` : `Inner Sphere ${String(OMNI_TECHNOLOGY.availability[0]?.from)}`;
-    const cite = cited(omniFighterCite(edition, "technology"));
-    if (phase === null) out.push(note("omni-technology", "warning", `Omni technology is not available in this year (${dates}).`, { where: { field: "year" }, ...withCite(cite) }));
-    else if (phase === "prototype" && !levelAtLeast(record.rulesLevel ?? "standard", "experimental")) out.push(note("omni-technology", "warning", `Before production Omni technology is a prototype, which needs Experimental rules (${dates}).`, { where: { field: "year" }, ...withCite(cite) }));
+    const dated = omniTechnologyMessage(record);
+    if (dated !== undefined) out.push(note("omni-technology", "warning", dated, { where: { field: "year" }, ...withCite(cited(omniFighterCite(edition, "technology"))) }));
   }
   return out;
 }

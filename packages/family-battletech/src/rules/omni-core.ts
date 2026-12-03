@@ -3,12 +3,18 @@
 // `OmniFamily` adapter that turns a configuration into its own ordinary record and writes an edited record back, and everything else
 // here (the configuration list, the chassis findings, what a base edit breaks, the edit routing and the copy to another edition) is
 // written once. Nothing here throws on a chassis it does not understand.
+//
+// What the core loads: the shared copy helpers (rules/edition-fit.ts), the Omni technology row and the date helpers. It does not load the 'Mech's copy, Omni or check modules;
+// the 'Mech's types are imported for their shapes only.
+import { OMNI_TECHNOLOGY } from "../data/chassis";
 import type { RulesLevel } from "../data/chassis";
 import { namesEras, rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import type { Finding } from "./checks";
-import { copyName, fitToEdition, unclaim } from "./copy-edition";
+import { copyName, fitToEdition, unclaim } from "./edition-fit";
+import { levelAtLeast } from "./levels";
 import type { MechRecord, TechBase } from "./mech";
+import { phaseIn, windowOf } from "./time";
 
 /** The id the editor and `OmniFamily.resolve` use for the unloaded base. */
 export const BASE = "base";
@@ -27,6 +33,19 @@ export interface OmniLinkCore {
   baseHeatSinks: number;
 }
 
+/** Notes as the core keeps them: named paragraphs of text. Every family's record has them, whatever names it gives them. */
+export type OmniNotes = { [name: string]: string | undefined };
+/** A picture as the core keeps it: the picture's data URL. */
+export interface OmniPicture {
+  dataUrl: string;
+}
+/** What the core needs to know of a mount in any family: its id, the pod mark (set only when a configuration is resolved) and, where the family links one item to another, the item it points at. */
+export interface OmniMount {
+  id: string;
+  pod?: true;
+  linkedTo?: string;
+}
+
 /** Only what a pod changes. `M` is the family's mount. */
 export interface ConfigurationCore<M> {
   /** Stable, never reused. */
@@ -38,9 +57,9 @@ export interface ConfigurationCore<M> {
   rulesLevel?: RulesLevel;
   /** Pod items only. */
   mounts: M[];
-  notes?: MechRecord["notes"];
+  notes?: OmniNotes;
   imageUrl?: string;
-  picture?: MechRecord["picture"];
+  picture?: OmniPicture;
   source?: NonNullable<MechRecord["source"]>;
   /** The OFFICIAL mark of this configuration alone (rules/official.ts); the base has its own on the chassis. */
   official?: MechRecord["official"];
@@ -63,9 +82,9 @@ export interface ChassisCore<B, C extends ConfigurationCore<unknown>> {
   configurations: C[];
   /** The Primary configuration (the book's word; "Prime" is the conventional code); it names one of `configurations`. */
   primaryId: string;
-  notes: MechRecord["notes"];
+  notes: OmniNotes;
   imageUrl?: string;
-  picture?: MechRecord["picture"];
+  picture?: OmniPicture;
   source?: NonNullable<MechRecord["source"]>;
   /** The OFFICIAL mark of the base chassis (rules/official.ts); each configuration has its own. */
   official?: MechRecord["official"];
@@ -85,8 +104,8 @@ export interface OmniFamily<R extends { id: string; editionId: string }, Ch exte
   resolve(chassis: Ch, configurationId: string): R | undefined;
   applyBaseEdit(chassis: Ch, edited: R, catalog?: Catalog): Ch;
   applyConfigurationEdit(chassis: Ch, configurationId: string, edited: R): Ch;
-  /** "Make Omni": a plain record becomes a chassis with one Prime, the mounts named being the base's. The catalog, where the family needs it to weigh what the record holds (a vehicle's turret), is given. */
-  split(record: R, fixedMountIds: readonly string[], newId: () => string, catalog?: Catalog): Ch;
+  /** "Make Omni": a plain record becomes a chassis with one Prime, the mounts named being the base's. The catalog is given for a family that needs it to weigh what the record holds (a vehicle's turret). */
+  split(record: R, fixedMountIds: readonly string[], newId: () => string, catalog: Catalog): Ch;
   defaultFixed(record: R, catalog: Catalog): string[];
   allowed(record: R): Allowed;
   /** Every check the family runs on a record. */
@@ -97,7 +116,15 @@ export interface OmniFamily<R extends { id: string; editionId: string }, Ch exte
   alternateCite(editionId: string): { book: string; page: number } | undefined;
 }
 
-const isObject = (value: unknown): value is Record<string, unknown> => typeof value === "object" && value !== null && !Array.isArray(value);
+export const isObject = (value: unknown): value is Record<string, unknown> => typeof value === "object" && value !== null && !Array.isArray(value);
+/** Whether two plain values are equal by value (what an edit changed, for notes and pictures). */
+export const same = (a: unknown, b: unknown): boolean => JSON.stringify(a) === JSON.stringify(b);
+/** A mount without its pod mark (a resolved configuration marks its pods; what is stored does not). The mount given is not changed. */
+export function stripPod<M extends { pod?: true }>(mount: M): M {
+  const plain = { ...mount };
+  delete plain.pod;
+  return plain;
+}
 
 /** Whether a document is a chassis (any family's) and not a plain record: the shape `ChassisCore` names, nothing deeper. */
 export function isChassis(doc: unknown): doc is AnyChassis {
@@ -249,6 +276,238 @@ export function brokenBy<R extends { id: string; editionId: string }, Ch extends
     if (added.length > 0) broken.push({ id: c.id, code: c.code, added });
   }
   return broken;
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// What every adapter does the same: resolving a configuration's own year, level, notes and picture, writing an edit back, reading a stored chassis, the Omni dates
+// ---------------------------------------------------------------------------------------------------------------
+
+/** What a configuration (or the base, where there is none) has of its own beyond the pods: its year, level, notes, picture and mark, each its own where it has one and else the chassis's. */
+export interface Overlay {
+  year: number | null;
+  rulesLevel?: RulesLevel;
+  notes: OmniNotes;
+  imageUrl?: string;
+  picture?: OmniPicture;
+  source?: NonNullable<MechRecord["source"]>;
+  official?: MechRecord["official"];
+}
+
+/**
+ * The year, level, notes, picture, image, source and OFFICIAL mark a resolved record takes: the configuration's own where it has one, else the chassis's. The mark is the exception: a configuration's
+ * is its own alone and the base has the chassis's, so one never shows on the other. What is returned is a copy, and a key is present only where there is a value.
+ */
+export function overlayOf(chassis: AnyChassis, configuration?: ConfigurationCore<unknown>): Overlay {
+  const rulesLevel = configuration?.rulesLevel ?? chassis.rulesLevel;
+  const imageUrl = configuration?.imageUrl ?? chassis.imageUrl;
+  const picture = configuration?.picture ?? chassis.picture;
+  const source = configuration?.source ?? chassis.source;
+  const official = configuration ? configuration.official : chassis.official;
+  return {
+    year: configuration && configuration.year !== undefined ? configuration.year : chassis.year,
+    ...(rulesLevel === undefined ? {} : { rulesLevel }),
+    notes: structuredClone(configuration?.notes ?? chassis.notes),
+    ...(imageUrl === undefined ? {} : { imageUrl }),
+    ...(picture ? { picture: structuredClone(picture) } : {}),
+    ...(source ? { source: structuredClone(source) } : {}),
+    ...(official ? { official: structuredClone(official) } : {}),
+  };
+}
+
+/** Notes without the entries that have no text: what a family's record keeps (its notes are all strings). */
+export const definedNotes = (notes: OmniNotes): Record<string, string> => Object.fromEntries(Object.entries(notes).filter((entry): entry is [string, string] => typeof entry[1] === "string"));
+
+/** What an edited record says of the fields a configuration may have of its own. */
+export interface EditedOverlay {
+  year: number | null;
+  rulesLevel?: RulesLevel | undefined;
+  notes: OmniNotes;
+  picture?: OmniPicture | undefined;
+  official?: MechRecord["official"] | undefined;
+}
+
+/**
+ * Writes an edited record's year, level, notes, picture and OFFICIAL mark into a configuration (a clone of the chassis's, which the caller owns), keeping each only where it differs from what the
+ * chassis would give the configuration anyway, so one that agrees keeps none of its own. The mark is the configuration's alone. The pods and whatever the family adds are the family's to write.
+ */
+export function writeConfigurationEdit(chassis: AnyChassis, configuration: ConfigurationCore<unknown>, edited: EditedOverlay): void {
+  if (!same(edited.year, configuration.year !== undefined ? configuration.year : chassis.year)) configuration.year = edited.year;
+  if (edited.rulesLevel !== (configuration.rulesLevel ?? chassis.rulesLevel)) {
+    if (edited.rulesLevel === undefined || edited.rulesLevel === chassis.rulesLevel) delete configuration.rulesLevel;
+    else configuration.rulesLevel = edited.rulesLevel;
+  }
+  if (!same(edited.notes, configuration.notes ?? chassis.notes)) configuration.notes = structuredClone(edited.notes);
+  if (!same(edited.picture, configuration.picture ?? chassis.picture)) {
+    if (edited.picture) configuration.picture = structuredClone(edited.picture);
+    else delete configuration.picture;
+  }
+  if (edited.official) configuration.official = structuredClone(edited.official);
+  else delete configuration.official;
+}
+
+/** The fields of a record that are the chassis's own: what Make Omni reads off the record, and what an edit of the base writes back. The image address is the 'Mech's alone and is not here. */
+export interface IdentitySource {
+  id: string;
+  editionId: string;
+  name: { chassis: string };
+  techBase: ChassisCore<unknown, ConfigurationCore<unknown>>["techBase"];
+  year: number | null;
+  era?: string | undefined;
+  rulesLevel?: RulesLevel | undefined;
+  tons: number;
+  notes: OmniNotes;
+  picture?: OmniPicture | undefined;
+  official?: MechRecord["official"] | undefined;
+}
+type Identity = Pick<AnyChassis, "id" | "editionId" | "name" | "techBase" | "year" | "tons" | "notes"> & Partial<Pick<AnyChassis, "era" | "rulesLevel" | "picture">>;
+
+/** The identity of a chassis made from a record: id, edition, chassis name, tech base, year, tonnage and notes, and the era, level and picture where the record has them. (The OFFICIAL mark stays with the record.) */
+export function identityOf(record: IdentitySource): Identity {
+  return {
+    id: record.id,
+    editionId: record.editionId,
+    name: { chassis: record.name.chassis },
+    techBase: record.techBase,
+    year: record.year,
+    tons: record.tons,
+    notes: structuredClone(record.notes),
+    ...(record.era === undefined ? {} : { era: record.era }),
+    ...(record.rulesLevel === undefined ? {} : { rulesLevel: record.rulesLevel }),
+    ...(record.picture ? { picture: structuredClone(record.picture) } : {}),
+  };
+}
+
+/** Writes an edited base's identity into the chassis (the caller's clone): the chassis name (its other name part stays), tech base, year, era, level, tonnage, notes, picture and OFFICIAL mark; what the record no longer has is deleted. */
+export function writeIdentity(next: AnyChassis, edited: IdentitySource): void {
+  next.name = { ...next.name, chassis: edited.name.chassis };
+  next.techBase = edited.techBase;
+  next.year = edited.year;
+  if (edited.era === undefined) delete next.era;
+  else next.era = edited.era;
+  if (edited.rulesLevel === undefined) delete next.rulesLevel;
+  else next.rulesLevel = edited.rulesLevel;
+  next.tons = edited.tons;
+  next.notes = structuredClone(edited.notes);
+  if (edited.picture) next.picture = structuredClone(edited.picture);
+  else delete next.picture;
+  if (edited.official) next.official = structuredClone(edited.official);
+  else delete next.official;
+}
+
+/**
+ * The fixed mounts a base edit leaves: the edited record's mounts as the base holds them (no pod mark). A fixed mount new to the base whose id a configuration's pod already has gets a fresh id
+ * (`-base-1`, `-base-2`...), and a mount linked to it follows, so a resolved record never holds two mounts with one id. The edited mounts themselves are not changed.
+ */
+export function fixedMountsAfter<M extends OmniMount>(chassis: ChassisCore<{ mounts: M[] }, ConfigurationCore<M>>, edited: readonly M[]): M[] {
+  const before = new Set(chassis.base.mounts.map((m) => m.id));
+  const podIds = new Set(chassis.configurations.flatMap((c) => c.mounts.map((m) => m.id)));
+  const taken = new Set([...before, ...podIds, ...edited.map((m) => m.id)]);
+  const renamed = new Map<string, string>();
+  for (const m of edited) {
+    if (before.has(m.id) || !podIds.has(m.id)) continue;
+    let n = 1;
+    while (taken.has(`${m.id}-base-${String(n)}`)) n += 1;
+    renamed.set(m.id, `${m.id}-base-${String(n)}`);
+    taken.add(`${m.id}-base-${String(n)}`);
+  }
+  return edited.map((m) => {
+    const mount = stripPod(structuredClone(m));
+    mount.id = renamed.get(mount.id) ?? mount.id;
+    if (mount.linkedTo !== undefined) mount.linkedTo = renamed.get(mount.linkedTo) ?? mount.linkedTo;
+    return mount;
+  });
+}
+
+const isString = (v: unknown): v is string => typeof v === "string";
+const isNumber = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
+const unknownKeys = (v: Record<string, unknown>, known: readonly string[]): Record<string, unknown> => Object.fromEntries(Object.entries(v).filter(([k]) => !known.includes(k)));
+
+const CHASSIS_KEYS = ["schema", "id", "editionId", "name", "techBase", "year", "era", "rulesLevel", "tons", "base", "configurations", "primaryId", "notes", "imageUrl", "picture", "source", "official"] as const;
+const CONFIGURATION_KEYS = ["id", "code", "name", "year", "rulesLevel", "mounts", "notes", "imageUrl", "picture", "source", "official"] as const;
+
+/** The record a family reads out of a plain object: the fields the shared reading takes from it. */
+export interface ReadableRecord<M> {
+  editionId: string;
+  techBase: AnyChassis["techBase"];
+  tons: number;
+  notes: OmniNotes;
+  mounts: M[];
+  picture?: OmniPicture | undefined;
+  official?: MechRecord["official"] | undefined;
+}
+
+/** What a family tells the shared reading of a stored chassis (`readChassis`): its own lenient record reader, the keys of its base and of a configuration beyond the shared ones, and how to build them. */
+export interface ChassisReading<B extends { mounts: unknown[] }, C extends ConfigurationCore<unknown>, R extends ReadableRecord<C["mounts"][number]>> {
+  /** The family's lenient reader of a plain object as one of its records (a base, a configuration or the chassis's own top-level fields). */
+  asRecord(value: Record<string, unknown>): R;
+  /** The keys the family's base holds; every other key of a stored base is kept as it was. */
+  baseKeys: readonly string[];
+  /** The family's base, from the record read out of the stored base and the stored base itself (for fields the record does not have, a vehicle's turret weight). */
+  base(read: R, stored: Record<string, unknown>): B;
+  /** The keys a configuration of the family holds beyond the shared ones (pod heat sinks, pod fuel). */
+  configurationExtraKeys: readonly string[];
+  /** Reads what the family adds to a configuration (its pod heat sinks, its pod fuel) from the stored one. */
+  configuration(stored: Record<string, unknown>, into: C): void;
+}
+
+/**
+ * Reads a chassis from storage or a file, leniently as a unit record is: every field this version knows is filled with its default where it is missing or of the wrong kind, and keys this version
+ * does not know are kept, on the chassis, its name, its base, each configuration and each item. Undefined for what is not a chassis (the shape `isChassis` names). The family supplies its record
+ * reader and what it adds; the chassis shell, the configuration list and the keys kept are read here once for every family.
+ */
+export function readChassis<B extends { mounts: unknown[] }, C extends ConfigurationCore<unknown>, R extends ReadableRecord<C["mounts"][number]>>(value: unknown, reading: ChassisReading<B, C, R>): ChassisCore<B, C> | undefined {
+  if (!isChassis(value)) return undefined;
+  const v = value as unknown as Record<string, unknown>;
+  const baseIn = isObject(v.base) ? v.base : {};
+  const base: B = { ...unknownKeys(baseIn, reading.baseKeys), ...reading.base(reading.asRecord(baseIn), baseIn) };
+  const nameIn = isObject(v.name) ? v.name : {};
+  const known = [...CONFIGURATION_KEYS, ...reading.configurationExtraKeys];
+  const configurations = (Array.isArray(v.configurations) ? v.configurations : []).filter(isObject).map((c, i): C => {
+    const plain = reading.asRecord(c);
+    const configuration = { ...unknownKeys(c, known), id: isString(c.id) ? c.id : `configuration-${String(i + 1)}`, code: isString(c.code) ? c.code : "", mounts: plain.mounts } as C;
+    if (isString(c.name)) configuration.name = c.name;
+    if (isNumber(c.year) || c.year === null) configuration.year = c.year;
+    if (isString(c.rulesLevel)) configuration.rulesLevel = c.rulesLevel as RulesLevel;
+    reading.configuration(c, configuration);
+    if (isObject(c.notes)) configuration.notes = plain.notes;
+    if (plain.picture) configuration.picture = plain.picture;
+    if (plain.official) configuration.official = plain.official;
+    return configuration;
+  });
+  const top = reading.asRecord({ notes: v.notes, picture: v.picture, official: v.official, techBase: v.techBase, tons: v.tons, editionId: v.editionId });
+  const chassis: ChassisCore<B, C> = {
+    ...unknownKeys(v, CHASSIS_KEYS),
+    schema: 1,
+    id: isString(v.id) ? v.id : "",
+    editionId: top.editionId,
+    name: { ...unknownKeys(nameIn, ["chassis", "alternate"]), chassis: isString(nameIn.chassis) ? nameIn.chassis : "", ...(isString(nameIn.alternate) ? { alternate: nameIn.alternate } : {}) },
+    techBase: top.techBase,
+    year: isNumber(v.year) ? v.year : null,
+    tons: top.tons,
+    base,
+    configurations,
+    primaryId: isString(v.primaryId) ? v.primaryId : "",
+    notes: top.notes,
+  };
+  if (isString(v.era)) chassis.era = v.era;
+  if (isString(v.rulesLevel)) chassis.rulesLevel = v.rulesLevel as RulesLevel;
+  if (top.picture) chassis.picture = top.picture;
+  if (top.official) chassis.official = top.official;
+  return chassis;
+}
+
+/**
+ * What the Omni technology dates say of a unit's year (TechManual p. 292, one row for every Omni unit: Inner Sphere 3052, Clan 2856 in production and about 2854 as a prototype;
+ * Interstellar Operations: Alternate Eras p. 45), or undefined when they say nothing: it is on or after the production year, the prototype's year needs only a rules level the unit has, or no year
+ * is set. The caller decides whether its edition dates Omni technology at all and gives the message its finding's level and cite.
+ */
+export function omniTechnologyMessage(record: { editionId: string; techBase: string; year: number | null; era?: string | undefined; rulesLevel?: RulesLevel | undefined }): string | undefined {
+  const clan = record.techBase === "clan";
+  const phase = phaseIn(clan ? OMNI_TECHNOLOGY.clanAvailability : OMNI_TECHNOLOGY.availability, clan ? OMNI_TECHNOLOGY.clanPrototypeYear : undefined, windowOf(record));
+  const dates = clan ? `Clan ${String(OMNI_TECHNOLOGY.clanAvailability[0]?.from)}, prototypes about ${String(OMNI_TECHNOLOGY.clanPrototypeYear)}` : `Inner Sphere ${String(OMNI_TECHNOLOGY.availability[0]?.from)}`;
+  if (phase === null) return `Omni technology is not available in this year (${dates}).`;
+  if (phase === "prototype" && !levelAtLeast(record.rulesLevel ?? "standard", "experimental")) return `Before production Omni technology is a prototype, which needs Experimental rules (${dates}).`;
+  return undefined;
 }
 
 // ---------------------------------------------------------------------------------------------------------------

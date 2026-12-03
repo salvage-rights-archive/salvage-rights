@@ -14,7 +14,7 @@ import type { Lack } from "./copy-edition";
 import { levelItems, levelRow, lowestLevelFor } from "./levels";
 import { armsOf, configurationOf, layout as buildLayout, mechTypeOf, mountParts, newRecord, slotsTaken, splitOf, weights } from "./mech";
 import type { LocationCode, MechRecord, Mount, NewMechOptions, OmniLink } from "./mech";
-import { BASE, brokenBy as brokenByCore, chassisFindings, configurationTitle, nextCode as nextCodeOf, primaryFirst } from "./omni-core";
+import { BASE, brokenBy as brokenByCore, chassisFindings, configurationTitle, fixedMountsAfter, identityOf, nextCode as nextCodeOf, overlayOf, primaryFirst, stripPod, writeConfigurationEdit, writeIdentity } from "./omni-core";
 import type { Allowed, BrokenConfiguration, ChassisCore, ConfigurationCore, OmniFamily } from "./omni-core";
 import { rowOf } from "./walk";
 
@@ -56,9 +56,8 @@ function podSinkSplit(mounts: Pick<Mount, "equipmentId">[], extra: { type: strin
   return { main: mounts.reduce((n, m) => n + sinksIn(m), 0) - more.reduce((a, b) => a + b, 0), extra: more };
 }
 
-const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
-
 function build(chassis: OmniChassis, configuration: OmniConfiguration | undefined): MechRecord {
+  const overlay = overlayOf(chassis, configuration);
   const pods = (configuration?.mounts ?? []).map((m): Mount => ({ ...structuredClone(m), pod: true }));
   const fixed = chassis.base.mounts.map((m) => structuredClone(m));
   const base = chassis.base.chassis;
@@ -71,8 +70,8 @@ function build(chassis: OmniChassis, configuration: OmniConfiguration | undefine
     editionId: chassis.editionId,
     name: { chassis: chassis.name.chassis, model: configuration ? configurationTitle(configuration) : "Base" },
     techBase: chassis.techBase,
-    year: configuration && configuration.year !== undefined ? configuration.year : chassis.year,
-    rulesLevel: configuration?.rulesLevel ?? chassis.rulesLevel,
+    year: overlay.year,
+    rulesLevel: overlay.rulesLevel,
     unitType: "omnimech",
     omni: { chassisId: chassis.id, configurationId: configuration?.id ?? BASE, code: configuration?.code ?? "Base", baseHeatSinks: base.heatSinks.count, ...(base.heatSinks.extra ? { baseExtraHeatSinks: base.heatSinks.extra.map((g) => g.count) } : {}), baseMountIds: fixed.map((m) => m.id) },
     tons: chassis.tons,
@@ -80,20 +79,16 @@ function build(chassis: OmniChassis, configuration: OmniConfiguration | undefine
     chassis: { ...structuredClone(base), heatSinks },
     armor: structuredClone(chassis.base.armor),
     mounts: [...fixed, ...pods],
-    notes: structuredClone(configuration?.notes ?? chassis.notes),
+    notes: overlay.notes,
   };
   if (!configuration) record.omni = { ...(record.omni as OmniLink), isBase: true };
   if (chassis.era !== undefined) record.era = chassis.era;
   const arms = armsOf({ configuration: chassis.body, arms: configuration?.arms });
   if (arms) record.arms = structuredClone(arms);
-  const imageUrl = configuration?.imageUrl ?? chassis.imageUrl;
-  if (imageUrl !== undefined) record.imageUrl = imageUrl;
-  const picture = configuration?.picture ?? chassis.picture;
-  if (picture) record.picture = structuredClone(picture);
-  const source = configuration?.source ?? chassis.source;
-  if (source) record.source = structuredClone(source);
-  const official = configuration ? configuration.official : chassis.official;
-  if (official) record.official = structuredClone(official);
+  if (overlay.imageUrl !== undefined) record.imageUrl = overlay.imageUrl;
+  if (overlay.picture) record.picture = overlay.picture;
+  if (overlay.source) record.source = overlay.source;
+  if (overlay.official) record.official = overlay.official;
   return record;
 }
 
@@ -144,12 +139,6 @@ export function podSpace(chassis: OmniChassis, catalog: Catalog): PodSpace {
 // ---------------------------------------------------------------------------------------------------------------
 // Editing: a resolved record goes back into the chassis
 // ---------------------------------------------------------------------------------------------------------------
-const stripPod = (m: Mount): Mount => {
-  const plain = { ...m };
-  delete plain.pod;
-  return plain;
-};
-
 /**
  * Writes an edited configuration back: its pod mounts, arms, year, level, notes and picture go to the configuration. Fixed mounts and
  * every chassis part stay as the base has them (a configuration cannot change them; TechManual pp.19-20), so whatever the edit did to
@@ -163,18 +152,7 @@ export function applyConfigurationEdit(chassis: OmniChassis, configurationId: st
   configuration.mounts = edited.mounts.filter((m) => !fixed.has(m.id)).map(stripPod);
   if (edited.arms) configuration.arms = structuredClone(edited.arms);
   else delete configuration.arms;
-  if (!same(edited.year, configuration.year !== undefined ? configuration.year : chassis.year)) configuration.year = edited.year;
-  if (edited.rulesLevel !== (configuration.rulesLevel ?? chassis.rulesLevel)) {
-    if (edited.rulesLevel === undefined || edited.rulesLevel === chassis.rulesLevel) delete configuration.rulesLevel;
-    else configuration.rulesLevel = edited.rulesLevel;
-  }
-  if (!same(edited.notes, configuration.notes ?? chassis.notes)) configuration.notes = structuredClone(edited.notes);
-  if (!same(edited.picture, configuration.picture ?? chassis.picture)) {
-    if (edited.picture) configuration.picture = structuredClone(edited.picture);
-    else delete configuration.picture;
-  }
-  if (edited.official) configuration.official = structuredClone(edited.official);
-  else delete configuration.official;
+  writeConfigurationEdit(chassis, configuration, edited);
   return next;
 }
 
@@ -238,44 +216,12 @@ function replacePods(before: OmniChassis, after: OmniChassis, catalog: Catalog):
  */
 export function applyBaseEdit(chassis: OmniChassis, edited: MechRecord, catalog?: Catalog): OmniChassis {
   const next = structuredClone(chassis);
-  const before = new Set(chassis.base.mounts.map((m) => m.id));
-  const podIds = new Set(chassis.configurations.flatMap((c) => c.mounts.map((m) => m.id)));
-  const taken = new Set([...before, ...podIds, ...edited.mounts.map((m) => m.id)]);
-  const renamed = new Map<string, string>();
-  for (const m of edited.mounts) {
-    if (before.has(m.id) || !podIds.has(m.id)) continue;
-    let n = 1;
-    while (taken.has(`${m.id}-base-${String(n)}`)) n += 1;
-    renamed.set(m.id, `${m.id}-base-${String(n)}`);
-    taken.add(`${m.id}-base-${String(n)}`);
-  }
-  next.base = {
-    chassis: structuredClone(edited.chassis),
-    armor: structuredClone(edited.armor),
-    mounts: edited.mounts.map((m) => {
-      const mount = stripPod(structuredClone(m));
-      mount.id = renamed.get(mount.id) ?? mount.id;
-      if (mount.linkedTo !== undefined) mount.linkedTo = renamed.get(mount.linkedTo) ?? mount.linkedTo;
-      return mount;
-    }),
-  };
-  next.name = { ...next.name, chassis: edited.name.chassis };
-  next.techBase = edited.techBase;
-  next.year = edited.year;
-  if (edited.era === undefined) delete next.era;
-  else next.era = edited.era;
-  if (edited.rulesLevel === undefined) delete next.rulesLevel;
-  else next.rulesLevel = edited.rulesLevel;
-  next.tons = edited.tons;
+  next.base = { chassis: structuredClone(edited.chassis), armor: structuredClone(edited.armor), mounts: fixedMountsAfter(chassis, edited.mounts) };
+  writeIdentity(next, edited);
   next.body = edited.configuration;
   if (armsOf({ configuration: next.body, arms: {} }) === undefined) for (const c of next.configurations) delete c.arms;
-  next.notes = structuredClone(edited.notes);
   if (edited.imageUrl === undefined) delete next.imageUrl;
   else next.imageUrl = edited.imageUrl;
-  if (edited.picture) next.picture = structuredClone(edited.picture);
-  else delete next.picture;
-  if (edited.official) next.official = structuredClone(edited.official);
-  else delete next.official;
   return catalog ? replacePods(chassis, next, catalog) : next;
 }
 
@@ -328,14 +274,9 @@ export function splitRecord(record: MechRecord, fixedMountIds: string[], newId: 
   if (record.name.model.trim()) prime.name = record.name.model.trim();
   if (record.arms) prime.arms = structuredClone(record.arms);
   const chassis: OmniChassis = {
+    ...identityOf(record),
     schema: 1,
-    id: record.id,
-    editionId: record.editionId,
-    name: { chassis: record.name.chassis },
     techBase: record.techBase,
-    year: record.year,
-    rulesLevel: record.rulesLevel,
-    tons: record.tons,
     body: record.configuration,
     base: {
       chassis: { ...structuredClone(record.chassis), heatSinks: baseSinks },
@@ -344,12 +285,8 @@ export function splitRecord(record: MechRecord, fixedMountIds: string[], newId: 
     },
     configurations: [prime],
     primaryId: prime.id,
-    notes: structuredClone(record.notes),
   };
-  if (record.era !== undefined) chassis.era = record.era;
   if (record.imageUrl !== undefined) chassis.imageUrl = record.imageUrl;
-  if (record.picture) chassis.picture = structuredClone(record.picture);
-  if (chassis.rulesLevel === undefined) delete chassis.rulesLevel;
   return chassis;
 }
 
