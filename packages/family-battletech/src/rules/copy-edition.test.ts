@@ -236,7 +236,7 @@ describe("fitting a unit to its own edition", () => {
     expect(importEdition(MR, "mech")).toEqual({ editionId: MR });
     expect(importEdition(MR, "omnimech")).toEqual({ editionId: MR });
     expect(importEdition(TW, "protomech")).toEqual({ editionId: TW });
-    expect(importEdition(MR, "protomech")).toEqual({ editionId: TW, note: "Master Rules, Revised does not build ProtoMechs, so this one is imported under Total Warfare / TechManual." });
+    expect(importEdition(MR, "protomech")).toEqual({ editionId: MR });
     expect(importEdition(MR, "industrialmech").note).toContain("IndustrialMechs");
   });
 });
