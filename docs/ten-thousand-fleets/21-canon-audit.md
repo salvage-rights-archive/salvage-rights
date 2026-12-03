@@ -2486,3 +2486,43 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 4. Senator Eleka's seat, species and answer — recorded in the cast row as unstated.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
+
+## 66. Chapter 90 (The Loop), checked
+
+13 August 2848, Avataran Shahar. A chapter with no plot and one revelation, which is that the engine of the whole series has been idling in plain sight since ch. 5.
+
+**What it establishes.**
+
+- **The cemetery, the lake and the tree** (`11-` §3). Vishal Jheel, the ashvattha, the crew pillar, Phoebe's headstone.
+- **The Lofstrom loop** (`11-` §3, `11-` §8, `17-`). The outworld's route to orbit, with the chapter's own numbers.
+- **Mulberry's origin** (`13-`). Terran, imported, suited by chance and engineered for growth.
+- **The domestic larder** (`13-`, `11-` §2). Why a silk world feeds itself.
+- **Arc's objective** (`11-` §10, `06-` §4.2). The pirate, named as his goal at last.
+- **The impeachment trial** (`11-` §10). It exists by mid-August 2848.
+- **The *Adversity* described three ways** (`12-`). Passenger ship, cargo hauler, twenty-nine crew.
+- **The send-off** (`22-`). Camden's twenty-five years, Audrey's protein bars, Teo and the cameras.
+- **The second-year plan** (`12-`). Zero-g track, Kestrel, space.
+
+**Matched already, and left alone.** Zurah V and the silk trade (`11-` §2, `13-`); the garment district (`11-` §3); Phoebe, Camden, Audrey, Teo, Dumb and Dumber (`22-`); the *Adversity* and the Black Queen (`06-`, `12-`); Beecher Red Crest (`22-`); the zero-g track (`12-`); Iceni and the lace (`19-`).
+
+**Judgement calls.**
+
+1. **Arc's goal is recorded as settled, because he says it himself.** The ch. 87 open item asked what he was aiming at; ch. 90 has him name the pirate at Phoebe's grave. `11-` §10 now says so and leaves only the execution open.
+2. **The impeachment trial is recorded as a reporter's phrase, not as procedure.** "Senator Tarquin's impeachment trial" establishes that a trial is under way on 13 August 2848 and nothing more — not the court, the charges or the verdict — so `11-` records exactly that and no more.
+3. **The *Adversity*'s three descriptions are kept side by side.** `12-` called it a passenger ship, ch. 21 has Phoebe taking a berth on a cargo hauler, and ch. 90's monument names twenty-nine crew. No telling is preferred, and what Phoebe was doing aboard is filed as the open question it is.
+4. **The mulberry row's "not stated" was answered, so it was corrected rather than appended to.** Ch. 90 is explicit that the tree came from Terra, that the soil suited it by "one in a million" chance and that the growth rate was engineered; `13-` no longer says the origin is unknown.
+5. **The loop's numbers are recorded as given and not converted into rules.** Eighty kilometres, two thousand kilometres, twenty seats, thirty-five launches, forty minutes and three g are all the chapter's, including the note that about half the launches carry freight only.
+6. **The cemetery's ashvattha is not the San Teodoro shop.** The Valley shop called **The Ashvattha Tree** (ch. 46) and the tree in the Avataran Shahar cemetery are different things, and `11-` §3 now carries both without merging them.
+7. **Phoebe's grave is recorded without disturbing what the reader knows.** Ch. 42 has her alive in Ward 1; ch. 90 is her brother at an empty grave. The docs record the grave, the interred belongings and his grief as they stand, and the cast row keeps her survival exactly where it already was.
+8. **The duke's two payments are kept distinct.** Katari paid for the crew pillar directly and for the headstone out of consideration for twenty-five years of Camden's work — the chapter's own wording, not a claim that the family paid.
+9. **Iceni's estimate is not promoted to canon.** "Statistically, she's likely to be dead" is an AI's inference; `06-` says so, and records Arc's disagreement as his.
+10. **The winter-break decision is Arc's, not the empire's.** He goes home with Cassie because the fare to Zurah is beyond the family, and means to bring Cassie to Zurah in May; the docs record the intent and promise nothing about either visit.
+11. **The loop is filed as infrastructure, not as a vehicle.** It goes in `11-` §3 and the vocabulary of `11-` §8, with a clause in the atlas row, rather than into the craft tables of `12-`, because nothing in the chapter gives it a combat or transport role.
+
+**Open, and where each one now lives.**
+
+1. Who tries a senator's impeachment, and the verdict — `11-` §10.
+2. Whether Arc's hunt happens, and how far the fleet lets him take it — `06-` §8.
+3. What Phoebe was to the *Adversity* — `12-`, ship table.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
