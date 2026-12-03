@@ -313,7 +313,8 @@ export interface Bv1UnitRow {
   antiMech?: number;
 }
 /** The Infantry Battle Values table. The figures are for a standard Clan Point of 5 or an Inner Sphere squad of 4; another size is scaled in proportion (p. 156). Infantry have no Piloting Skill, so the skill
- * multiplier reads the table's column 5 (p. 158). A platoon is keyed by its entry id, a suit by `suit:option` or, where the book prints one figure for the suit, by the suit's id; the Gray Death Light Scout's
+ * multiplier reads the table's column 5 (p. 158). The 25-man Clan platoon takes the platoon rows unscaled: our reading of p. 156, which scales only a battle armor Point or squad (its example is a Clan Point), and the
+ * book prints one platoon row for both tech bases. A platoon is keyed by its entry id, a suit by `suit:option` or, where the book prints one figure for the suit, by the suit's id; the Gray Death Light Scout's
  * options share two rows (`rifle-flamer`, `laser-srm`). The Cavalier, Raiden and Gray Death Standard have no row: the book prints no Battle Value for them. The infantry LRM rows are cut by the errata. */
 export const BV1_UNITS: { page: number; scalePage: number; skillColumn: number; platoons: Record<string, Bv1UnitRow>; suits: Record<string, Bv1UnitRow> } = {
   page: 155,
