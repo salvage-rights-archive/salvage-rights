@@ -196,7 +196,7 @@ test("a long item name in the critical slots shows whole beside its Actions butt
         const tops: number[] = [];
         const chars: string[] = [];
         for (let node = walker.nextNode(); node; node = walker.nextNode()) {
-          const text = node.textContent;
+          const text = node.textContent ?? "";
           for (let i = 0; i < text.length; i++) {
             const range = document.createRange();
             range.setStart(node, i);

@@ -3,7 +3,7 @@
 // know (an unknown part or an unmatched mount simply asks nothing of the level).
 import { INTRODUCTORY_PARTS, ARMOR, FRANKENMECH, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINK_RULES, HEAT_SINKS, MIXED_TECHNOLOGY, PATCHWORK_ARMOR, RULES_LEVELS, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { PartFacts, RulesLevel, RulesLevelRow, Span } from "../data/chassis";
-import { CLASSIC, inGame, listed, listsOpen, partListed, rulesetOf } from "../data/rulesets";
+import { CLASSIC, buildsUnitType, inGame, listed, listsOpen, partListed, rulesetOf } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive, superheavyOf } from "./mech";
@@ -170,7 +170,7 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   const window = windowOf(record);
   // The record's game: what it does not list asks for the level at which the game lifts its lists (Gothic: Unlimited).
   const ruleset = rulesetOf(record.editionId);
-  const typeListed = ruleset.unitTypes.includes(type.id);
+  const typeListed = buildsUnitType(record.editionId, type.id);
   // The dates come with the phase: a prototype asks for Experimental rules, whatever level its book prints it at (IO:AE printed p.27).
   const typePhase = rowPhase(type, record.techBase, window);
   // A BattleMech is the unit the lowest level is built on, so only the other types ask something of the level, and a BattleMech only as a prototype.

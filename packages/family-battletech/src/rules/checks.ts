@@ -28,7 +28,7 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
-import { lendsStarLeague, listed, partListed, rowListed, rowOffered, RULESETS, rulesetOf } from "../data/rulesets";
+import { buildsUnitType, lendsStarLeague, listed, partListed, rowListed, rowOffered, RULESETS, rulesetOf } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
 import { editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
@@ -992,7 +992,7 @@ function unitTypeCheck({ record, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
   const add = (message: string, cite: { book: string; page: number }, where?: Finding["where"]) => out.push(finding("unit-type", "error", message, { where, cite }));
   const ruleset = rulesetOf(record.editionId);
-  if (ruleset.rules && !ruleset.unitTypes.includes(type.id)) {
+  if (ruleset.rules && !buildsUnitType(record.editionId, type.id)) {
     add(`${ruleset.rules.name} has no ${type.label} rules; build this unit under a current edition.`, constructionCite(ruleset.rules), { field: "unitType" });
   }
   if (ruleset.rules && !ruleset.techBases.includes(record.techBase)) {
