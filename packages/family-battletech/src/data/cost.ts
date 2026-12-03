@@ -263,8 +263,9 @@ interface PriceGroup extends Sourced {
 export const EQUIPMENT_COST: PriceGroup[] = [
   {
     // no printed BV/cost; inferred from Mordel unit totals, owner 2026-11-26.
-    // The heavy plasma rifle (catalog row flagged `bvInferred`, which covers the price too): no book we hold prints its cost. 320,000 is the figure that
-    // makes Mordel's cost for the Atlas AS7-Ln (unit 99519, 11,286,000) come out exactly; the light plasma rifle has no unit to work from and no price.
+    // The heavy plasma rifle (catalog row flagged `costInferred`): no book we hold prints its cost, and Mordel's author says the figure Mordel uses is his own
+    // invention, nothing published (his reply, 2026-12-02). 320,000 is the figure that makes Mordel's cost for the Atlas AS7-Ln (unit 99519, 11,286,000) come out
+    // exactly, so it only matches Mordel and has no book behind it; the light plasma rifle has no unit to work from and no price.
     cite: { book: "BattleTech Core Rulebook", page: 248 },
     checked: "text",
     prices: { "heavy-plasma-rifle": 320_000 },
