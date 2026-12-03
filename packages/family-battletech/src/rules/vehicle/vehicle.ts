@@ -5,13 +5,15 @@
 import { ARMOR } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
 import { DEFAULT_EDITION } from "../../data/editions";
+import type { EditionVehicleRules } from "../../data/master-rules";
+import { rulesetOf } from "../../data/rulesets";
 import { VEHICLE_ARMOR, VEHICLE_ENGINES, VEHICLE_RULES, motiveOf } from "../../data/vehicle";
 import type { MotiveId, MotiveRow } from "../../data/vehicle";
-import { groupOf } from "../catalog";
+import { ammoFamily, groupOf } from "../catalog";
 import type { Catalog, EquipmentRow } from "../catalog";
 import type { MechRecord, Mount, OfficialMark, TechBase } from "../mech";
 import { engineTons } from "../mech";
-import { own, tidy } from "../walk";
+import { own, stemOf, tidy } from "../walk";
 
 export { SMALL_BIN, ammoIdOf } from "../vehicle-shared";
 
@@ -198,6 +200,9 @@ export function withDefaults(value: unknown, fallbackId = ""): VehicleRecord | u
 
 const ceilHalf = (x: number): number => Math.ceil(tidy(x * 2)) / 2;
 
+/** How the record's edition builds a vehicle where its book differs from TechManual (data/master-rules.ts); undefined where the edition has no rules of its own, and every rule below then stays as it was. */
+export const vehicleRulesOf = (record: Pick<VehicleRecord, "editionId">): EditionVehicleRules | undefined => rulesetOf(record.editionId).rules?.vehicle;
+
 /** The motive type's row; undefined for one this version does not know. */
 export const motiveRowOf = (record: Pick<VehicleRecord, "motive">): MotiveRow | undefined => motiveOf(record.motive);
 
@@ -238,11 +243,14 @@ export const flankMP = (record: Pick<VehicleRecord, "cruise">): number => Math.c
 export const isFusion = (engineType: string): boolean => engineType !== "ice";
 
 /** Engine weight: the Master Engine Table's, times 1.5 for a fusion engine (up to the half ton), and for a hover vehicle no less than a fifth of the tons (pp. 101-102). null for a rating or type the table lacks. */
-export function engineWeight(record: Pick<VehicleRecord, "motive" | "tons" | "cruise" | "engine">): number | null {
+export function engineWeight(record: Pick<VehicleRecord, "motive" | "tons" | "cruise" | "engine"> & Partial<Pick<VehicleRecord, "editionId">>): number | null {
   const rating = engineRating(record);
-  const table = rating === null ? null : engineTons(record.engine.type, rating);
+  // Master Rules, Revised p. 128, our reading: the book has the XL engine cut "the total weight of the engine plus shielding" in half and the Light engine's by three-quarters, so the weight is that share
+  // of (the standard table weight x 1.5), rounded up to the half ton once. TechManual rounds the XL or Light engine to the half ton first and then shields it.
+  const share = record.editionId === undefined ? undefined : own(vehicleRulesOf({ editionId: record.editionId })?.engineShare ?? {}, record.engine.type);
+  const table = rating === null ? null : engineTons(share === undefined ? record.engine.type : "standard", rating);
   if (table === null) return null;
-  const shielded = isFusion(record.engine.type) ? ceilHalf(table * VEHICLE_RULES.fusionShield.factor) : table;
+  const shielded = share !== undefined ? ceilHalf(table * VEHICLE_RULES.fusionShield.factor * share) : isFusion(record.engine.type) ? ceilHalf(table * VEHICLE_RULES.fusionShield.factor) : table;
   return record.motive === "hover" ? Math.max(shielded, ceilHalf(record.tons * VEHICLE_RULES.fusionShield.hoverMinShare)) : shielded;
 }
 
@@ -264,13 +272,20 @@ export const crewOf = (record: Pick<VehicleRecord, "tons">): number => Math.ceil
 // ---- Armor ----------------------------------------------------------------------------------------------------------------------
 
 /** Armor points the tons give: 16 a ton times the type's multiplier, down. null for a type the table lacks. */
-export function armorPointsFor(type: string, tons: number): number | null {
+export function armorPointsFor(type: string, tons: number, editionId?: string): number | null {
   const row = own(ARMOR.types, type) ? ARMOR.types[type] : undefined;
-  return row === undefined ? null : Math.floor(tidy(tons * VEHICLE_RULES.armor.perTon * row.multiplier));
+  if (row === undefined) return null;
+  const exact = tidy(tons * VEHICLE_RULES.armor.perTon * row.multiplier);
+  // Master Rules, Revised p. 128 ("rounded normally") and p. 137 ("to the nearest whole number"): the nearest point, not a part point lost. The two pages differ only on a half point, which no half-ton
+  // lot of either ferro-fibrous armor ever reaches (16 x 1.12 and 16 x 1.2 give hundredths that never end in .5), so the tie is not ruled on.
+  return editionId !== undefined && rulesetOf(editionId).rules?.armorRounding === "nearest" ? Math.round(exact) : Math.floor(exact);
 }
 
-/** The most armor points a vehicle may mount: 3.5 x tons + 40, down (p. 105). */
+/** The most armor points a vehicle may mount: 3.5 x tons + 40, down (p. 105). Master Rules, Revised has no total cap (see `armorLimit`). */
 export const maxArmorPoints = (record: Pick<VehicleRecord, "tons">): number => Math.floor(tidy(record.tons * VEHICLE_RULES.armor.maxFactor.perTon + VEHICLE_RULES.armor.maxFactor.add));
+
+/** The total a vehicle's armor may not pass: null where the edition's book states none (Master Rules, Revised p. 128: only a VTOL's rotor is limited). */
+export const armorLimit = (record: Pick<VehicleRecord, "tons" | "editionId">): number | null => (vehicleRulesOf(record)?.armorCap === false ? null : maxArmorPoints(record));
 
 /** Slots the armor type costs; 0 for a type the table does not list. */
 export const armorSlots = (record: Pick<VehicleRecord, "armor">): number => VEHICLE_ARMOR.find((a) => a.id === record.armor.type)?.slots ?? 0;
@@ -279,9 +294,17 @@ export const armorSlots = (record: Pick<VehicleRecord, "armor">): number => VEHI
 export const assignedArmor = (record: Pick<VehicleRecord, "motive" | "turret" | "armor">): number => armorLocations(record).reduce((sum, loc) => sum + (record.armor.points[loc] ?? 0), 0);
 
 /** The weight that gives `points` of the armor type, in half-ton lots (p. 105); null for a type the table lacks. */
-export function armorTonsFor(type: string, points: number): number | null {
+export function armorTonsFor(type: string, points: number, editionId?: string): number | null {
   const row = own(ARMOR.types, type) ? ARMOR.types[type] : undefined;
-  return row === undefined ? null : Math.ceil(tidy(points / (VEHICLE_RULES.armor.perTon * row.multiplier)) * 2) / 2;
+  if (row === undefined) return null;
+  const perTon = VEHICLE_RULES.armor.perTon * row.multiplier;
+  if (editionId === undefined || rulesetOf(editionId).rules?.armorRounding !== "nearest") return Math.ceil(tidy(points / perTon) * 2) / 2;
+  // Points that round to the nearest: the smallest half ton whose points, rounded, reach the figure.
+  if (points <= 0) return 0;
+  let tons = ceilHalf((points - 0.5) / perTon);
+  while (Math.round(tidy(tons * perTon)) < points) tons += 0.5;
+  while (tons > 0 && Math.round(tidy((tons - 0.5) * perTon)) >= points) tons -= 0.5;
+  return tons;
 }
 
 // ---- Equipment ------------------------------------------------------------------------------------------------------------------
@@ -330,7 +353,8 @@ export function itemFacts(mount: VehicleMount, record: VehicleRecord, catalog: C
   else tons = catalog.factsOf(pseudoMount(mount, row), pseudoRecord(record, row, catalog))?.tons ?? null;
   const slots = typeof by?.slots === "number" ? by.slots : typeof row.slots === "number" ? row.slots : 1;
   const weapon = row.kind === "weapon";
-  return { row, tons, slots, heat: by?.heat ?? row.heat ?? 0, energy: row.heavyEnergy === true || (weapon && groupOf(row).id === "energy"), ammo, weapon };
+  const ballistic = vehicleRulesOf(record)?.ballistic.includes(stemOf(row.id)) === true; // the vehicle flamer, in a book that counts it ballistic (Master Rules, Revised p. 137)
+  return { row, tons, slots, heat: by?.heat ?? row.heat ?? 0, energy: row.heavyEnergy === true || (weapon && !ballistic && groupOf(row).id === "energy"), ammo, weapon };
 }
 
 /** Heat of every energy weapon fired together: the number of heat sinks the unit needs (p. 104). */
@@ -347,10 +371,12 @@ export const freeHeatSinks = (record: Pick<VehicleRecord, "engine">): number => 
 /** The weight of the turret: a tenth of what is mounted in it, ammunition left out, up to the half ton; nothing without a turret (p. 107). */
 export function turretTons(record: VehicleRecord, catalog: Catalog): number {
   if (!record.turret || record.motive === "vtol") return 0;
+  // Master Rules, Revised p. 128: a tenth of "the tonnage of the mounted weapons", so the other equipment in the turret adds nothing there.
+  const weaponsOnly = vehicleRulesOf(record)?.turretCounts === "weapons";
   const held = record.mounts.reduce((sum, m) => {
     if (m.location !== "t") return sum;
     const facts = itemFacts(m, record, catalog);
-    return facts.ammo ? sum : sum + (facts.tons ?? 0);
+    return facts.ammo || (weaponsOnly && !facts.weapon) ? sum : sum + (facts.tons ?? 0);
   }, 0);
   return ceilHalf(held * VEHICLE_RULES.turret.share);
 }
@@ -362,7 +388,12 @@ export function amplifierTons(record: VehicleRecord, catalog: Catalog): number {
     const facts = itemFacts(m, record, catalog);
     return facts.energy ? sum + (facts.tons ?? 0) : sum;
   }, 0);
-  return energy === 0 ? 0 : ceilHalf(energy * VEHICLE_RULES.amplifiers.share);
+  if (energy === 0) return 0;
+  // Master Rules, Revised p. 128: rounded up to the tenth of a ton, where TechManual rounds up to the half ton.
+  const step = vehicleRulesOf(record)?.amplifierStep;
+  if (step === undefined) return ceilHalf(energy * VEHICLE_RULES.amplifiers.share);
+  const perTon = Math.round(1 / step);
+  return Math.ceil(tidy(energy * VEHICLE_RULES.amplifiers.share * perTon)) / perTon;
 }
 
 // ---- Weight and slots -----------------------------------------------------------------------------------------------------------
@@ -425,6 +456,17 @@ export function slotTally(record: VehicleRecord, catalog: Catalog): SlotTally {
     { label: "armor", slots: armorSlots(record) },
   ].filter((l) => l.slots !== 0);
   const available = baseSlots(record) - lost.reduce((sum, l) => sum + l.slots, 0);
-  const used = record.mounts.reduce((sum, m) => sum + itemFacts(m, record, catalog).slots, 0);
-  return { available, used, lost };
+  // Master Rules, Revised p. 126: all the ammunition carried for one class of launcher or weapon (LRM-10, AC/5...) is one item, however many bins or tons. Our reading of "class": ammunition of one weapon
+  // is the bins whose row ids agree once the munition's own word is left off (`ammoFamily`), and a round that names no one launcher (it `feeds` several) is a class of its own.
+  const perClass = vehicleRulesOf(record)?.ammoItems === "per-class";
+  const classes = new Set<string>();
+  const used = record.mounts.reduce((sum, m) => {
+    const facts = itemFacts(m, record, catalog);
+    if (perClass && facts.ammo && facts.row !== undefined) {
+      classes.add(facts.row.feeds === undefined ? ammoFamily(facts.row.id).replace("-half", "") : facts.row.id);
+      return sum;
+    }
+    return sum + facts.slots;
+  }, 0);
+  return { available, used: used + classes.size, lost };
 }

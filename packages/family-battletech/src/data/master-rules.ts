@@ -5,6 +5,42 @@
 import { MASTER_RULES_REVISED_COST } from "./cost-master-rules";
 import type { EditionCost } from "./cost-master-rules";
 
+/** How the book builds a combat vehicle where it differs from TechManual (pp. 126-129, and the Equipment chapter's "Vehicles" paragraphs). The vehicle code reads this through
+ * `rulesetOf(record.editionId).rules?.vehicle`; a ruleset with none keeps the current code. Each "our reading" is stated where the figure is used (rules/vehicle/vehicle.ts). */
+export interface EditionVehicleRules {
+  /** The motive types the book's Vehicle Table has (p. 127): seven, no WiGE. Ids are `MOTIVES` ids (data/vehicle.ts). */
+  motives: string[];
+  /** The engines a vehicle may have (p. 128): internal combustion or fusion, the fusion standard, XL (Inner Sphere or Clan) or Light; no ICE XL. `ENGINE_TYPES` ids. */
+  engines: string[];
+  /** The armor a vehicle may wear (p. 128): standard or ferro-fibrous (Inner Sphere or Clan). Stealth armor is barred (p. 147). `ARMOR.types` ids. */
+  armor: string[];
+  /** The share of the shielded engine weight (the table weight x 1.5) that an XL or Light engine weighs, rounded up to the half ton once (our reading of p. 128: the book halves "the total weight of the
+   * engine plus shielding", and cuts the Light engine's by three-quarters, read as three-quarters of it). */
+  engineShare: Record<string, number>;
+  /** Power amplifiers round up to this many tons (p. 128: the tenth of a ton), so a vehicle's weights may carry tenths. */
+  amplifierStep: number;
+  /** The book states no total cap on armor (p. 128): only a VTOL's rotor holds at most 2 points. */
+  armorCap: false;
+  /** Weapons the book counts as ballistic where the catalog's group holds them with the energy weapons, by catalog id stem: the vehicle flamer burns fuel from tanks, "considered a ballistic rather than
+   * energy weapon", so a vehicle needs no heat sinks for it (p. 137). */
+  ballistic: string[];
+  /** What a turret's weight is a tenth of: the weapons in it (p. 128), not the other equipment or the ammunition. */
+  turretCounts: "weapons";
+  /** All the ammunition for one class of weapon counts as one item, however many bins or tons (p. 126). */
+  ammoItems: "per-class";
+  /** Catalog id stems (no `-is` or `-clan`) the book gives a BattleMech alone, with the page that says so: a vehicle may not mount them (the Equipment chapter says its items are for BattleMechs
+   * and vehicles "except where otherwise indicated", p. 130). */
+  mechOnly: { what: string; stems: string[]; page: number }[];
+  /** Heavy Gauss rifle (p. 138): a conventional vehicle takes it in the front or the rear alone, and only a fusion engine may power it. */
+  heavyGauss: { stems: string[]; places: string[]; page: number };
+  /** The page of the OmniVehicle rules (p. 129): pods, and a turret designed for a maximum tonnage whose weight is fixed. */
+  omniPage: number;
+  /** The book's own page for the rule a vehicle finding rests on, by the finding's `rule` where it has one and else its check id (as `EditionRules.checkPages`). A finding with no entry keeps no cite. */
+  checkPages: Record<string, number>;
+  /** Vehicle check ids that do not apply: the book has no years, eras or rules levels to ask for. */
+  checksOff: string[];
+}
+
 export interface EditionRules {
   /** The book as findings cite it. */
   book: string;
@@ -42,6 +78,8 @@ export interface EditionRules {
   checksOff: string[];
   /** Its cost tables (pp. 149-151): their pages, and the prices that differ from the current ones (data/cost-master-rules.ts). */
   cost: EditionCost;
+  /** How it builds a combat vehicle. Absent: the vehicle rules as they are. */
+  vehicle?: EditionVehicleRules;
 }
 
 export const MASTER_RULES_REVISED_RULES: EditionRules = {
@@ -105,4 +143,42 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
   },
   checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech"],
   cost: MASTER_RULES_REVISED_COST,
+  vehicle: {
+    // The Vehicle Table (p. 127): Tracked, Wheeled, Hovercraft, Hydrofoil, Displacement Hull, Submarine and VTOL.
+    motives: ["tracked", "wheeled", "hover", "hydrofoil", "naval", "submarine", "vtol"],
+    engines: ["ice", "standard", "xl", "xl-clan", "light"],
+    armor: ["standard", "ferro-fibrous", "ferro-fibrous-clan"],
+    engineShare: { xl: 0.5, "xl-clan": 0.5, light: 0.75 },
+    amplifierStep: 0.1,
+    armorCap: false,
+    ballistic: ["vehicle-flamer"],
+    turretCounts: "weapons",
+    ammoItems: "per-class",
+    mechOnly: [
+      { what: "jump jets", stems: ["jump-jet"], page: 118 },
+      { what: "A-pods", stems: ["a-pods"], page: 131 },
+      { what: "heat sinks of the 'Mech kind", stems: ["heat-sink", "double-heat-sink"], page: 138 },
+      { what: "the hatchet", stems: ["hatchet"], page: 138 },
+      { what: "MASC", stems: ["masc"], page: 145 },
+      { what: "the sword", stems: ["sword"], page: 147 },
+      { what: "triple-strength myomer", stems: ["tsm"], page: 148 },
+    ],
+    heavyGauss: { stems: ["heavy-gauss-rifle"], places: ["f", "b"], page: 138 },
+    omniPage: 129,
+    checkPages: {
+      // The Vehicle Table and its limits (p. 127); the item limit and what counts as an item (p. 126); the cockpit, structure and lift (pp. 127-128).
+      type: 127,
+      "type-vtol-turret": 128,
+      weight: 127,
+      equipment: 126,
+      "equipment-ammo": 120,
+      engine: 128,
+      "engine-table": 117,
+      armor: 128,
+      "armor-stealth": 147,
+      heat: 128,
+      turret: 128,
+    },
+    checksOff: ["time"],
+  },
 };
