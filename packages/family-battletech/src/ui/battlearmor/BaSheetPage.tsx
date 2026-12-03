@@ -5,6 +5,8 @@ import { checkBa } from "../../rules/battlearmor/checks";
 import type { BaRecord } from "../../rules/battlearmor/record";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
+import { listedUnits, rulesetOf } from "../../data/rulesets";
+import ListedBaSheet, { listedBaFacts } from "./ListedBaSheet";
 import { STORAGE_READ_FAILED } from "../storage";
 import "../aero/aero.scss";
 import "./ba.scss";
@@ -88,7 +90,18 @@ function Sheet({ record, catalog }: { record: BaRecord; catalog: Catalog }) {
         <p className="bt-hint">Prints on one page, Letter or A4. In the print dialog, turn off headers and footers.</p>
         {errors > 0 && <p role="status">{`This unit has ${String(errors)} rules ${errors === 1 ? "error" : "errors"}. The sheet shows it as saved.`}</p>}
       </div>
-      <BaSheet record={record} catalog={catalog} />
+      {listedUnits(rulesetOf(record.editionId)) ? (
+        <>
+          <ListedBaSheet record={record} catalog={catalog} />
+          <ul className="bt-sheet-text">
+            {listedBaFacts(record, catalog).map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ul>
+        </>
+      ) : (
+        <BaSheet record={record} catalog={catalog} />
+      )}
     </div>
   );
 }
