@@ -249,6 +249,11 @@ export const partListed = (kind: string, key: string, ruleset: Ruleset): boolean
 export const listedBooks = (ruleset: Ruleset): ReadonlySet<string> =>
   new Set([...(ruleset.equipment?.values() ?? []), ...(ruleset.parts?.values() ?? [])].filter((by) => by.weightFrom !== true).map((by) => by.book));
 
+/** Whether a unit at `level` is built under Maximum Tech's rules as well as the Master Rules book's: the edition has the book (`EditionRules.levelThree`), and the level is the one its list puts its items at, or above. Read from the ruleset, not through
+ * any part the list happens to hold. */
+export const atLevelThree = (ruleset: Ruleset, level: RulesLevel | undefined): boolean =>
+  ruleset.rules?.levelThree !== undefined && level !== undefined && rank(readLevel(level, ruleset)) >= rank(ruleset.rules.levelThree.level);
+
 /** Whether a unit at `level` reaches the level of the list that offers an equipment row (`equipment`) or a part (`kind:key`), for an edition that gives levels by list; always where it does not, or no level is asked. */
 export const reachesListed = (kind: "equipment" | "part", key: string, ruleset: Ruleset, level: RulesLevel | undefined): boolean => {
   const by = ruleset.rules?.levels === "by-list" ? listedLevel(kind, key, ruleset) : undefined;
