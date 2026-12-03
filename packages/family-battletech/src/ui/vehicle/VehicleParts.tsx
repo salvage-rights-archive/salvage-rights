@@ -26,6 +26,35 @@ import VehicleDiagram from "./VehicleDiagram";
 import VehiclePicker, { vehiclePickerSource } from "./VehiclePicker";
 
 const num = (n: number): string => String(tidy(n));
+
+/**
+ * The size of an item sold by size (cargo space, in half tons). A size out of range or off the step is not taken: the last good size is kept, and a short message tied to the field
+ * (its description, announced politely) says which sizes are allowed.
+ */
+function SizeField({ mount, size, onSet }: { mount: VehicleRecord["mounts"][number]; size: { unit: string; min: number; max?: number; step: number }; onSet: (value: number) => void }) {
+  const [refused, setRefused] = useState<number>();
+  const kept = mount.amount ?? size.min;
+  const allowed = `${num(size.min)} to ${size.max === undefined ? "any" : num(size.max)} ${size.unit}, in steps of ${num(size.step)}`;
+  return (
+    <NumberField
+      id={`${mountDomId(mount.id)}-size`}
+      label={`Size of ${mount.name || "item"} (${size.unit})`}
+      value={kept}
+      min={size.min}
+      live
+      hint={refused === undefined ? `${allowed}.` : `${num(refused)} is not a size we can take. Sizes are ${allowed}. Kept ${num(kept)}.`}
+      onValid={(v) => {
+        const steps = v === null ? Number.NaN : v / size.step;
+        if (v === null || v < size.min || (size.max !== undefined && v > size.max) || Math.abs(steps - Math.round(steps)) > 1e-9) {
+          if (v !== null) setRefused(v);
+          return;
+        }
+        setRefused(undefined);
+        onSet(v);
+      }}
+    />
+  );
+}
 const plural = (n: number, word: string) => `${num(n)} ${word}${n === 1 ? "" : "s"}`;
 export const mountDomId = (id: string): string => `vehicle-mount-${id}`;
 export const locationFieldId = (code: string): string => `field-armor-${code}`;
@@ -345,18 +374,7 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
                   )}
                   {size !== undefined && !facts.ammo && (
                     // An item sold by size (cargo space, in half tons): as the 'Mech editor sets it, the size the player chooses is the mount's amount.
-                    <NumberField
-                      id={`${mountDomId(m.id)}-size`}
-                      label={`Size of ${m.name || "item"} (${size.unit})`}
-                      value={m.amount ?? size.min}
-                      min={size.min}
-                      hint={`${num(size.min)} to ${size.max === undefined ? "any" : num(size.max)}, in steps of ${num(size.step)}.`}
-                      onValid={(v) => {
-                        const steps = v === null ? Number.NaN : v / size.step;
-                        if (v === null || v < size.min || (size.max !== undefined && v > size.max) || Math.abs(steps - Math.round(steps)) > 1e-9) return;
-                        onEdit((d) => void (d.mounts.find((x) => x.id === m.id)!.amount = v), `amount-${m.id}`);
-                      }}
-                    />
+                    <SizeField mount={m} size={size} onSet={(v) => { onEdit((d) => void (d.mounts.find((x) => x.id === m.id)!.amount = v), `amount-${m.id}`); }} />
                   )}
                   <button type="button" className="bt-button bt-button--secondary" aria-label={`Replace ${m.name || "item"}`} onClick={() => { setPicking({ replace: m.id }); }}>Replace</button>
                   <button type="button" className="bt-button bt-button--secondary" aria-label={`Remove ${m.name || "item"}`} onClick={() => { onEdit((d) => void (d.mounts = d.mounts.filter((x) => x.id !== m.id))); }}>Remove</button>

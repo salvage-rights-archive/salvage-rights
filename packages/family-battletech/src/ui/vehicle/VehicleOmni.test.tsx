@@ -166,6 +166,24 @@ describe("the vehicle editor on a chassis", () => {
     expect(panel.textContent).toContain("Pod space: 7.5 tons");
   });
 
+  it("says why a size is not taken, tied to the field and announced politely, and keeps the last good size", async () => {
+    const user = userEvent.setup();
+    await saveChassis();
+    openEditor("heph");
+    await user.click(await screen.findByRole("tab", { name: "Base" }));
+    const size = (await screen.findByLabelText("Size of cargo-standard-clan (tons)")) as HTMLInputElement;
+    const hint = () => document.getElementById(`${size.id}-hint`) as HTMLElement;
+    expect(size.getAttribute("aria-describedby")).toBe(`${size.id}-hint`);
+    expect(hint().getAttribute("aria-live")).toBe("polite");
+    expect(hint().textContent).toBe("0.5 to any tons, in steps of 0.5.");
+    fireEvent.change(size, { target: { value: "2.25" } });
+    expect(hint().textContent).toBe("2.25 is not a size we can take. Sizes are 0.5 to any tons, in steps of 0.5. Kept 4.");
+    const panel = (await screen.findByRole("heading", { name: /cost/i })).closest("section") as HTMLElement;
+    expect(panel.textContent).toContain("Pod space: 6 tons");
+    fireEvent.change(size, { target: { value: "2.5" } });
+    expect(hint().textContent).toBe("0.5 to any tons, in steps of 0.5.");
+  });
+
   it("shows a configuration's Battle Value and cost, and what its pods use of the pod space", async () => {
     await saveChassis();
     openEditor("heph");
