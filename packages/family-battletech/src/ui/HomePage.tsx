@@ -20,6 +20,7 @@ import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
 import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition } from "../rules/copy-edition";
 import type { Lack } from "../rules/copy-edition";
 import { newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
+import { duplicateChassis } from "../rules/omni-core";
 import { ConfigurationRows } from "./editor/ConfigurationRows";
 import { battleValueOf, figureText } from "../rules/battle-value";
 import { unitCost } from "../rules/cost";
@@ -41,6 +42,7 @@ import { protoNewOptions } from "./protomech/newOptions";
 import { editorHref as protoEditorHref } from "./protomech/routes";
 import { openProtoStorage } from "./protomech/storage";
 import { MOTIVES } from "../data/vehicle";
+import { newVehicleChassis, vehicleAllowed } from "../rules/vehicle/omni";
 import { newVehicleRecord } from "../rules/vehicle/vehicle";
 import { startTons as vehicleStartTons } from "./vehicle/edit";
 import { vehicleEditorHref } from "./vehicle/routes";
@@ -131,6 +133,8 @@ export default function HomePage() {
   const [vehicleType, setVehicleType] = useState<string>();
   const [vehicleTons, setVehicleTons] = useState<number>();
   const [vehicleCruise, setVehicleCruise] = useState(3);
+  /** True when the Omni box of the vehicle form is ticked: the vehicle is made as an OmniVehicle chassis (a base with an empty Prime). */
+  const [vehicleOmniWanted, setVehicleOmniWanted] = useState(false);
   /** The Support Vehicle chosen in the new-unit list, when one is: it opens the Support Vehicle editor. */
   const [svType, setSvType] = useState<string>();
   const [svTons, setSvTons] = useState<number>();
@@ -238,7 +242,7 @@ export default function HomePage() {
 
   const duplicateOmni = async (chassis: OmniChassis) => {
     if (!storage) return;
-    const saved = await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni({ ...structuredClone(chassis), id: crypto.randomUUID(), name: { ...chassis.name, chassis: copyName(chassis.name.chassis) } }));
+    const saved = await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni(duplicateChassis(chassis)));
     if (saved && (await reload(storage))) say("Copy saved.");
   };
 
@@ -371,10 +375,11 @@ export default function HomePage() {
   const vehicleOptions = MOTIVES.filter((m) => familyOffered(edition, "vehicle") && levelAtLeast(level ?? "standard", m.level)).map((m) => ({ id: m.id, label: m.label, note: `${m.label}: a combat vehicle of up to ${String(m.maxTons)} tons, built under TechManual and opened in the vehicle editor.`, row: m }));
   const vehiclePicked = vehicleOptions.find((option) => option.id === vehicleType);
   const vehicleTonnage = vehicleTons ?? vehicleStartTons(vehiclePicked?.id ?? "");
+  // Omni is offered where the family says an OmniVehicle may be built (hidden elsewhere, never marked): a combat vehicle motive type, under the current rules.
+  const vehicleOmniOffered = vehiclePicked !== undefined && vehicleAllowed({ motive: vehiclePicked.row.id, editionId: edition }).ok;
   const buildVehicle = async () => {
     if (!storage || !vehiclePicked || !draft.chassis.trim() || vehicleTonnage < 1 || missing !== "") return;
-    const made = newVehicleRecord({
-      id: crypto.randomUUID(),
+    const fields = {
       chassis: draft.chassis.trim(),
       model: draft.model.trim(),
       motive: vehiclePicked.row.id,
@@ -384,11 +389,14 @@ export default function HomePage() {
       year: yearTyped,
       ...(eraChosen ? { era: eraChosen.id } : {}),
       rulesLevel: level,
-      editionId: edition,
-    });
+    };
+    const id = crypto.randomUUID();
     const vehicleStorage = await openVehicleStorage().catch(() => undefined);
-    if (!vehicleStorage || !(await attempt(STORAGE_WRITE_FAILED, () => vehicleStorage.save(made)))) return;
-    void navigate(vehicleEditorHref(made.id));
+    if (!vehicleStorage) return;
+    // An OmniVehicle is a chassis (its fixed base and a Prime to start) and is saved as one.
+    const wrote = vehicleOmniOffered && vehicleOmniWanted ? () => vehicleStorage.saveChassis(newVehicleChassis(fields, edition, id)) : () => vehicleStorage.save(newVehicleRecord({ ...fields, id, editionId: edition }));
+    if (!(await attempt(STORAGE_WRITE_FAILED, wrote))) return;
+    void navigate(vehicleEditorHref(id));
   };
 
   // The Support Vehicle motive types the rules level offers (hidden below, never marked).
@@ -1072,6 +1080,12 @@ export default function HomePage() {
               <>
                 <NumberField id="bt-new-vehicle-tons" label="Tonnage" value={vehicleTonnage} min={1} hint={`Whole tons, 1 to ${String(vehiclePicked.row.maxTons)}.`} onValid={(tons) => { setVehicleTons(tons ?? undefined); }} />
                 <NumberField id="bt-new-vehicle-cruise" label="Cruising MP" value={vehicleCruise} min={1} hint={vehiclePicked.row.minCruise === undefined ? undefined : `At least ${String(vehiclePicked.row.minCruise)}.`} onValid={(cruise) => { setVehicleCruise(cruise ?? 1); }} />
+                {vehicleOmniOffered && (
+                  <label className="bt-check bt-grid__wide" htmlFor="bt-new-vehicle-omni">
+                    <input id="bt-new-vehicle-omni" type="checkbox" checked={vehicleOmniWanted} onChange={(event) => { setVehicleOmniWanted(event.target.checked); }} />
+                    Omni (a base with pods, and configurations of them)
+                  </label>
+                )}
               </>
             ) : svPicked ? (
               <>
@@ -1132,7 +1146,10 @@ export default function HomePage() {
             ) : protoPicked ? (
               "You start with the chassis and an engine for the walking speed, no jump jets, no heat sinks, no armor and no equipment. The ProtoMech editor's rules check shows what is left to do."
             ) : vehiclePicked ? (
-              "You start with a standard fusion engine and its ten free heat sinks (an internal combustion engine gives none), no armor, no turret and no equipment. The vehicle editor's rules check shows what is left to do."
+              <>
+                You start with a standard fusion engine and its ten free heat sinks (an internal combustion engine gives none), no armor, no turret and no equipment.{" "}
+                {vehicleOmniOffered && vehicleOmniWanted && "An OmniVehicle starts as a base with an empty Prime configuration. "}The vehicle editor's rules check shows what is left to do.
+              </>
             ) : svPicked ? (
               "You start with a standard chassis, an internal combustion engine, no fuel, no armor and no equipment. The Support Vehicle editor's rules check shows what is left to do."
             ) : baPicked ? (

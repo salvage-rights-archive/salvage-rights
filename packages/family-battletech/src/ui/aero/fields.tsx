@@ -30,6 +30,7 @@ export function NumberField({
   hint,
   name,
   min,
+  disabled,
 }: {
   id: string;
   label: string;
@@ -42,6 +43,8 @@ export function NumberField({
   hint?: string;
   /** Numbers below this are not taken. */
   min?: number;
+  /** Read-only: a part fixed elsewhere, shown here as it is. */
+  disabled?: boolean;
 }) {
   const [draft, setDraft] = useState<string>();
   const parse = (text: string): number | null | undefined => {
@@ -63,6 +66,7 @@ export function NumberField({
           type="text"
           inputMode="decimal"
           value={shown}
+          disabled={disabled}
           aria-invalid={invalid || undefined}
           aria-describedby={describedBy}
           onChange={(event) => {
@@ -80,7 +84,7 @@ export function NumberField({
   );
 }
 
-export function TextField({ id, label, value, onChange, hint, name }: { id: string; label: string; value: string; onChange: (value: string) => void; hint?: string; name?: string }) {
+export function TextField({ id, label, value, onChange, hint, name, disabled }: { id: string; label: string; value: string; onChange: (value: string) => void; hint?: string; name?: string; disabled?: boolean }) {
   return (
     <Field id={id} label={label} hint={hint}>
       {(describedBy) => (
@@ -89,6 +93,7 @@ export function TextField({ id, label, value, onChange, hint, name }: { id: stri
           aria-label={name}
           type="text"
           value={value}
+          disabled={disabled}
           aria-describedby={describedBy}
           onChange={(event) => {
             onChange(event.target.value);
@@ -109,6 +114,7 @@ export function SelectField({
   hint,
   className,
   caption,
+  disabled,
 }: {
   id: string;
   label: string;
@@ -120,6 +126,8 @@ export function SelectField({
   className?: string;
   /** The whole text of the era chosen, under an Era select that shows it short; the select's description. */
   caption?: string;
+  /** Read-only: a part fixed elsewhere, shown here as it is. */
+  disabled?: boolean;
 }) {
   const known = options.some((option) => option.value === value);
   const longest = Math.max(...options.map((option) => option.label.length), known ? 0 : `${value} (as saved)`.length);
@@ -130,6 +138,7 @@ export function SelectField({
           <select
             id={id}
             value={value}
+            disabled={disabled}
             title={options.find((option) => option.value === value)?.full}
             style={{ "--bt-select-min": `${String(longest + 4)}ch` } as CSSProperties}
             aria-describedby={[describedBy, caption ? eraCaptionId(id) : undefined].filter(Boolean).join(" ") || undefined}

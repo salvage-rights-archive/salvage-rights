@@ -13,9 +13,10 @@ import { rowOffered, rulesetOf } from "../../data/rulesets";
 import { OMNI_VEHICLE_FIGURES, motiveOf } from "../../data/vehicle";
 import { podMountable } from "../catalog";
 import type { Catalog } from "../catalog";
+import { citeToEdition } from "../checks";
 import type { Finding } from "../checks";
 import { levelAtLeast } from "../levels";
-import { BASE, configurationTitle, isChassis, omniLinkOf } from "../omni-core";
+import { BASE, chassisFindings, configurationTitle, isChassis, omniLinkOf } from "../omni-core";
 import type { Allowed, ChassisCore, ConfigurationCore, OmniFamily, OmniLinkCore } from "../omni-core";
 import { phaseIn, windowOf } from "../time";
 import { tidy } from "../walk";
@@ -224,7 +225,7 @@ function defaultFixed(record: VehicleRecord, catalog: Catalog): string[] {
  * Whether a vehicle may be built Omni here: only a combat vehicle motive type (a support vehicle's is its own, later, plan), and not under an edition whose book has vehicle rules of its
  * own (Master Rules, Revised, p. 129, which is a later task). The form, Make Omni and the check read this. Support vehicles keep the omni modification of their own record.
  */
-function allowed(record: Pick<VehicleRecord, "motive" | "editionId">): Allowed {
+export function vehicleAllowed(record: Pick<VehicleRecord, "motive" | "editionId">): Allowed {
   if (motiveOf(record.motive) === undefined) return { ok: false, why: "Only a combat vehicle can be built as an OmniVehicle here; this motive type is not one", cite: tm(FIGURES.pages.alternate) };
   const book = rulesetOf(record.editionId).rules;
   if (book?.vehicle !== undefined) return { ok: false, why: `OmniVehicles under ${book.name} are not built yet` };
@@ -248,7 +249,7 @@ export const vehicleOmni: OmniFamily<VehicleRecord, VehicleChassis> = {
   applyConfigurationEdit,
   split,
   defaultFixed,
-  allowed,
+  allowed: vehicleAllowed,
   // Wrapped, not passed by name: these modules import each other, so the bindings may not be ready when this object is made.
   check: (record, catalog) => checkVehicle(record, catalog),
   lacksOf: (record, target, catalog) => lacksOf(record, target, catalog),
@@ -294,6 +295,9 @@ export function omniWeights(record: VehicleRecord, catalog: Catalog): { podTons:
   const fixed = vehicleTally(baseOf(record, link), catalog).total;
   return { podTons: tidy(vehicleTally(record, catalog).total - fixed), space: tidy(record.tons - fixed) };
 }
+
+/** The checks that belong to the chassis and not to one configuration (the Primary, the codes and ids, the years), cited to the chassis's edition. */
+export const vehicleChassisFindings = (chassis: VehicleChassis): Finding[] => citeToEdition(chassisFindings(chassis, vehicleOmni), chassis.editionId, "vehicle");
 
 // ---------------------------------------------------------------------------------------------------------------
 // Reading a chassis from storage or a file
