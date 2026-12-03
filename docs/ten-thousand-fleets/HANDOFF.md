@@ -212,7 +212,7 @@ notice, and do not add an open-source licence to that package.
 - The AV-stress rule (a non-penetrating hit lowers AV by 1) is a deliberate design choice, not an accident. If
   playtest shows armour stripping too fast, tune the rate rather than removing the AP/AV gate.
 - **The docs under `docs/ten-thousand-fleets/` mix line endings.** Most are CRLF, but `14-`, `15-`, `16-` and
-  `17-`, `11-setting-reference.md`, `species/torean.md`, `species/README.md`, `HANDOFF.md`, `README.md` and
+  `17-`, `09-manufacturers.md`, `11-setting-reference.md`, `species/torean.md`, `species/README.md`, `HANDOFF.md`, `README.md` and
   `canon-intake.md` are bare LF. An
   anchor written with `\r\n` in it silently matches nothing on an LF file — it cost a failed edit on
   `14-reaction-and-morale.md` in the ch. 89 sweep. Read and write with `newline=''`, take the separator from the

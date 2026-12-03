@@ -4809,3 +4809,113 @@ mid-chapter advertisement (the same *Second Awakening* text), and the dramatis p
 "Wife of Catalina, Captain and Commandant of the academy, Ace pilot of the Revenant Wolf. Getting a crew
 together. AI: Amarok", "Backup.", "Playing a satellite dish in this chapter. AI: Whisper", "A voice in
 Rain's head.", "Voluntold into a new role."
+
+## Chapter 102 — The Rescue
+
+**Stated.** 21 August 2848 by the chapter's own header — the same continuous morning as chs 100 and 101: the
+grav-trucks cut free, carried out of the Snarl, and the relief arriving at full light. Arc's POV.
+
+**The wave.** C'rise's panic does what nothing else had: "The death root tendrils and vines which had been
+grasping at all four mechs of the squad lay, limp and twitching, along the jungle floor." Arc would not have
+thought the organism "could even feel fear", and it takes him too — thirty-five tons of electronics gone and
+"he was a pounding heartbeat", the five-point harness "like a prison", his fingers tearing at the buckles
+until Iceni's voice talks him down: "your adrenaline and cortisol levels are spiking… I'm doing my best to
+bring them down, but we really need to have more work done on your stress-response systems. Take a deep
+breath, hold it, and release." Kievit is worse: her Tyro's left hand up to its head as if the machine were
+in pain, her blade thrusting "wildly out in front of her, desperately trying to ward away some unseen foe",
+within ten or twenty metres of a grav-truck. Cassie staggered back and then went looking for the nearest
+enemy. C'rise, who threw the wave, is the only one unaffected.
+
+**The carry.** C'rise has already ripped the third truck loose, and Arc takes the last: "Two trucks free,
+and either I or Kievit need to carry the third one", with no confidence in the squad leader until her head
+clears. He cuts it out carefully, afraid of slicing through the roots into the truck and killing everyone
+inside, and lifts it against unit seventeen's chest — "like trying to carry something that was heavier than
+you expected, and awkwardly shaped. A filing cabinet full of paper, maybe." C'rise cuts a gap through a
+curtain of hanging roots at "perhaps twenty meters", high enough for the Pulsar and roomy for the Tyros, and
+the line goes single file: C'rise, Cassie, Arc, with Kievit — voice "as if she'd sung or screamed until her
+throat was raw" — bringing up the rear. Every truck carries the Medisynth mark, "an 'M' with a single long
+stem… wrapped in a stylized 's' made to look like a snake, a modern interpretation of the ancient rod of
+Asclepius."
+
+**The running fight.** The wave buys "perhaps half a kilometre" and then the colony recovers, and the
+difference is appetite: on the way in the attacks were "half-hearted", perhaps because the 'Mechs were not
+organic, and now "every root they passed reached out, straining for them". Arc has the three carrying mechs
+alternate which hand holds a blade — C'rise's right at the front, Cassie's left, his right, Kievit's left at
+the rear — "the only way he could think of to protect the line of march from both directions". Kievit's
+order is "Don't hold back with your shoulder-guns. No point dying with ammo still in your feed", and she
+enforces it with her own twenty-millimetre guns. The monotony is the worst of it: they clear fifty metres
+and push into fresh growth, using plasma blades "like ancient explorers had once swung machetes", and no one
+will use thrusters with a truck of civilians aboard. By full light the autocannons are dry — three-round
+bursts from each gun, "he'd pulled that trigger a hundred times" — and the battery is at **79%** with the
+icon yellow.
+
+**The herd.** What worries Arc is the pattern. Iceni's count over the past kilometre is "sixty-eight percent
+from the left… only thirty-two percent from the right", Kievit reads it instantly — "This thing is trying to
+turn us. We must be getting close to the edge" — and orders the squad to break left into the heavier growth,
+over Cassie's warning that "It's tougher going on that side. We'll take more damage." Arc's answer is "We
+should be almost out of the Snarl. Just push hard with everything you've got", and his private call to her
+is "Salamander Prime", the one place in the sweep where the squad leader is addressed that way.
+
+**The crevice.** The gap is ten metres wide, cut into bare rock, with death root hung across it "like a
+spider's web, sprinkled with sharp-edged, scarlet flowers"; three mechs fire and the clump lets go "like a
+curtain when the curtain-rod breaks". Halfway through, the roots growing in the cracks "moved all at once,
+squeezing until the rock shattered" — the colony bringing the cliff down on the two mechs still carrying
+trucks. Cassie hunches her Tyro over hers; a boulder takes the plate off the 'x' above Arc's cockpit "from
+sixteen meters up", and his rear torso armour goes from yellow to orange. Cassie's machine is buried to the
+knees and cannot move; Arc tries a step and nearly falls, and drops his blade hilt to catch himself with the
+right arm, then finds his second blade has been knocked off its magnetic lock. Kievit, with no truck to
+carry, crosses overhead on her thrusters. Iceni's verdict is the chapter's thesis: "Our mistake was to treat
+this thing like an environmental hazard. It's just as aware as a tree cat or a cornibus."
+
+**The relief.** "Salamander patrol," Marlowe says over the comms, "brace for incoming fire." A dozen Sakers
+come over, mechs lighting thrusters before they touch down and firing on the way in: two Janissaries
+sweeping flame across the root system, flights of short-range missiles falling in a rough circle, Tyros
+landing with plasma blades out and cutting what is left into blackened scraps. Rain's call closes the loop
+opened at 04:35: "Hey C'rise. Message received."
+
+**Matched already.** The Snarl and the death root (`06-` §2, `13-`); the Salamander squad, unit seventeen
+and unit twelve (`12-` §3); the Medisynth team and its grav-trucks (`12-` §3); Rain, Whisper and the relay
+(`19-` §6, ch. 101); Marlowe, the platoon and its relief (`12-` §3, `12-` §6).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+
+| --- | --- | --- |
+
+| **The fear effect, priced** | Every tendril limp, the roots recoiling, half a kilometre, then worse than before | `06-` §2, `species/leshii.md` §3 |
+
+| **The herding** | 68 per cent of attacks from the left, read as a steer | `06-` §2 |
+
+| **The rock** | Roots squeezing a crevice until the cliff comes down | `06-` §2 |
+
+| **Awareness** | "Just as aware as a tree cat or a cornibus" | `06-` §2, `06-` §7 |
+
+| **The 1,200 rounds** | A hundred three-round bursts from each gun, dry by full light | `07-` §2 |
+
+| **Medisynth's livery** | The blue rod-of-Asclepius mark on all three trucks | `09-` §2 |
+
+| **The carry out** | Single file, blades alternating, Arc's one-armed truck | `12-` §3 |
+
+| **"Salamander Prime"** | A second form of address for the squad leader | `12-` §3 |
+
+| **Iceni's arithmetic** | Attack rates counted by side under fire | `19-` §4 |
+
+| **The spike** | Adrenaline and cortisol talked down by a voice | `19-` §4 |
+
+| **Meditation that worked** | Cassie's shielding lessons paying in a firefight | `species/leshii.md` §3 |
+
+| **Sixteen metres again** | A plate knocked off a Tyro "from sixteen meters up" | `02-` |
+
+**Open, filed where the docs keep them.** Whether the colony feels fear or only answers a stimulus (`06-`
+§8, new): the wave left the tendrils limp and the roots recoiling "as if burned", and the chapter does not
+say which reading is right. Nothing else is filed. The team's own explanation of what they did is still ch.
+103's, and this entry does not pre-empt it; the platoon's arrival is complete enough to need nothing.
+
+**Not added.** The author's note (the *Agency* blurb that opens the capture, the welcome to Jacob and Cooper
+Meek, Patreon at chapter 122 and the twenty-chapter lead, the discord, the mech link and Victor Yanez's art,
+the aside that the chapter "leaves us in a good place for a weekend, with the cavalry arriving", and the
+note about the climax of volume three), the mid-chapter advertisement (the same *Agency* text), and the
+dramatis personae's annotations — "Burninating the peasants. I mean vines. AI: Iceni", "Unfortunately will
+be doing more meditation in the future. AI: Lyra", "Impeccable timing. AI: Amarok", "Slightly traumatized.",
+"Did the thing! AI: Whisper", "Wave of psychic mutilation technique, unlocked."

@@ -3252,3 +3252,104 @@ muster's clock because that is the chapter's own.
 7. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8 (carried).
 
 8. Whether Cassie's room moved — `12-` §8 (carried).
+
+## 78. Chapter 102 (The Rescue), checked
+
+21 August 2848 by the chapter's header, the Snarl, Vidako — the same continuous morning as chs 100 and 101:
+the trucks cut free, carried out through a running fight, and the relief arriving. Arc's POV.
+
+**What it establishes.**
+
+- **The fear effect, priced** (`06-` §2, `species/leshii.md` §3). Every tendril limp and twitching, the
+roots round the Pulsar recoiling as if burned, half a kilometre bought and then a colony that came on
+harder.
+
+- **The herding** (`06-` §2). Iceni's 68/32 count, Kievit's reading of it as a steer, and the order to break
+into the heavier side.
+
+- **The ground as a weapon** (`06-` §2). Roots squeezing a crevice's cracks until the rock shattered and the
+cliff came down on the carriers.
+
+- **Awareness** (`06-` §2, `06-` §7). "Our mistake was to treat this thing like an environmental hazard.
+It's just as aware as a tree cat or a cornibus" — and a change of appetite once civilians were aboard.
+
+- **The 1,200 rounds** (`07-` §2). A hundred three-round bursts from each gun until both were dry: the
+magazine figure this record carries, confirmed in action.
+
+- **Medisynth's livery** (`09-` §2). The blue mark on all three trucks — an M with a long stem in a
+snake-like s, read in the text as the rod of Asclepius.
+
+- **The carry out** (`12-` §3, and "Salamander Prime"). Single file, the carrying mechs alternating blade
+hands, Arc's one-armed truck, Kievit at the rear and then handed command back.
+
+- **The spike and the arithmetic** (`19-` §4). Iceni talking Arc down from a cortisol spike and counting
+attack rates by side in the middle of a fight.
+
+- **The training that worked** (`species/leshii.md` §3). Cassie comes out of the wave fighting and credits
+the meditation lessons; the wave hits friends as well as the colony.
+
+- **Sixteen metres again** (`02-`). A plate knocked off a Tyro's upper torso "from sixteen meters up", which
+sides with ch. 24 against ch. 101.
+
+**Matched already, and left alone.** The Snarl and death root (`06-` §2, `13-`); the Salamander squad, unit
+seventeen and unit twelve (`12-` §3); the Medisynth team as a story fact (`12-` §3), with the question of
+what builds the Medisynth vehicle still open (`07-` §9); the Muster platoon and its relief (`12-` §3, `12-`
+§6); Rain and Whisper (`19-` §6); Marlowe's Revenant Wolf (`07-` §2, `12-` §5).
+
+**Judgement calls.**
+
+1. **The fear effect is a pause with a distance on it, not a save.** `06-` §2's rule gives a table one turn
+of release, and the chapter gives a narrative scale — "perhaps half a kilometre" before the colony recovered
+— plus a warning that it came back worse. Both are recorded; neither is turned into a hex range, because the
+chapter's distance is how far the squad carried the trucks, not how far the effect reached.
+
+2. **The 1,200 rounds is arithmetic that agrees.** Three-round bursts from each of two guns, a hundred
+trigger pulls, both dry: 600 a gun. The record already carried 1,200 between them from the workbook, so ch.
+102 is cited as confirmation rather than as a correction, and the rule of three-round bursts is the one the
+prose states.
+
+3. **The date is the book's split, recorded and not repaired.** Chs 100 and 102 are both headed 21 August,
+ch. 101 is headed 22 August, and all three are one continuous morning: ch. 101 is the muster before dawn and
+ch. 102 the rescue after it. Each log entry keeps its own chapter's header and the audit says so, rather
+than picking a date the book does not.
+
+4. **"Salamander Prime" is a variant, not a second call sign.** `12-` §3 already has Kievit as "Salamander
+Actual"; Arc's "Salamander Prime" is the only other form in the sweep. The row records both and does not
+promote one over the other.
+
+5. **The wave's friendly fire is narration, not a new mechanic.** It takes Arc at his harness and leaves
+Kievit swinging at nothing, which is the interesting part for a table — but `05-` and `species/leshii.md`
+already carry the psychics' rules, so the effect is described in the species doc and no friendly-fire rule
+is invented from one scene.
+
+6. **The sixteen metres now has a majority.** Ch. 101's fourteen is against ch. 24's sixteen and ch. 102's
+"from sixteen meters up". The split note says two against one and the tables keep sixteen, which is the
+least the sweep can do without pretending ch. 101 does not say what it says.
+
+7. **Medisynth's livery is identity, not a product.** A blue rod-of-Asclepius mark on three grav-trucks says
+what the corporation looks like; it does not say the corporation makes the Medisynth vehicle `07-` §9 has
+open, and the open question stays open.
+
+8. **Nothing is said about the root node.** The team's explanation is ch. 103's, and the previous entry
+promised not to pre-empt it. This chapter's loose end — whether the colony feels fear — is the only one
+filed.
+
+**Open, and where it now lives.**
+
+1. Does the colony feel fear, or only answer a stimulus — `06-` §8 (new).
+
+2. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+3. What Milla Cieszyński caught on K2-155d — `11-` §10 (carried).
+
+4. Whether Amity Vogel went back to K2-155d — `11-` §10 (carried).
+
+5. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+6. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+7. Can death root crush a sealed 'Mech — `06-` §8 (carried from ch. 100).
+
+8. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8 (carried).
+
+9. Whether Cassie's room moved — `12-` §8 (carried).
