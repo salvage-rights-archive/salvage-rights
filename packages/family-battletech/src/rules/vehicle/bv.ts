@@ -28,6 +28,9 @@ export interface VehicleBvResult {
   /** Items the book prints no BV for: left out of the total. */
   unvalued: string[];
   complete: boolean;
+  /** Battle Value 1 only (rules/vehicle/bv1.ts): the sum rounded before the skill multiplier, as the book rounds it, and the items it gives no BV of their own, each with the page that says so. */
+  baseBv?: number;
+  noBv?: string[];
 }
 
 /** Target Movement Modifier for the hexes moved at flank (Total Warfare p. 117), and 1 more for a VTOL or WiGE (Total Warfare pp. 55 and 117; TechManual p. 316 note). A vehicle with

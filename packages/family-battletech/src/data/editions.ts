@@ -63,7 +63,7 @@ export const GOTHIC_EDITIONS: Edition[] = [
 // BattleTech Master Rules, Revised Edition is one book for both play and construction. It builds BattleMechs (biped and four-legged),
 // OmniMechs, vehicles and ProtoMechs (printed pp. 82, 115-129) and lists infantry and battle armor; it has no IndustrialMechs. A type is
 // marked ready when its rules are built for this edition, and an edition is offered once one is (`offeredEditions`). Built so far: the
-// BattleMech and the OmniMech.
+// BattleMech and the OmniMech; the combat vehicle's construction, cost and Battle Value 1 are built too, but it is offered once its screens are.
 const MASTER_RULES_REVISED_BOOK = "BattleTech Master Rules, Revised Edition";
 export const LEGACY_EDITIONS: Edition[] = [
   {
@@ -71,7 +71,7 @@ export const LEGACY_EDITIONS: Edition[] = [
     game: "classic",
     name: "Master Rules, Revised",
     books: (["play", "construction"] as const).map((role) => ({ role, title: MASTER_RULES_REVISED_BOOK, printing: "FanPro 35000", errata: "1 October 2004" })),
-    battleValue: ["mech", "omnimech"],
+    battleValue: ["mech", "omnimech", "vehicle"],
     unitTypes: UNIT_TYPES.filter((u) => ["mech", "omnimech", "vehicle", "protomech", "infantry"].includes(u.id)).map((u) => ({ ...u, ready: u.id === "mech" || u.id === "omnimech" })),
   },
 ];
