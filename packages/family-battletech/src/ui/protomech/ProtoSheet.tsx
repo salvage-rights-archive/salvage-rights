@@ -3,7 +3,7 @@
 // inventory. Pure: it reads nothing but its props. The sheet is paper: white, with black ink. The type never goes under 20 units.
 import { PROTO_GLIDER, PROTO_LOCATION_NAMES } from "../../data/protomech";
 import type { Catalog } from "../../rules/catalog";
-import { armorPoints, locationsOf, mountName, plainRun, rowOf, runMP, structurePoints, structureRow } from "../../rules/protomech/build";
+import { armorPoints, locationsOf, mountName, plainRun, rowOf, runMP, structurePoints, structureRow, takesPiercing } from "../../rules/protomech/build";
 import { isGlider, speedLabels } from "../../rules/protomech/config";
 import { jumpMP, jumpSystemOf, optionSummary, wingBonus } from "../../rules/protomech/options";
 import { protoBattleValue, protoCost } from "../../rules/protomech/rating";
@@ -24,7 +24,7 @@ const BLOCK_HEIGHT = 376;
 const BLOCK_GAP = 8;
 
 /** The weapons inventory lines of one ProtoMech, as the sheet prints them. */
-export function inventoryOf(record: ProtoRecord, catalog: Catalog): { location: string; name: string; damage: string; range: string; ammo: string }[] {
+export function inventoryOf(record: ProtoRecord, catalog: Catalog): { location: string; name: string; damage: string; range: string; ammo: string; piercing: string }[] {
   const order = ["t", "la", "ra", "mg"];
   const rank = (code: string) => (order.includes(code) ? order.indexOf(code) : order.length);
   return [...record.mounts]
@@ -39,6 +39,7 @@ export function inventoryOf(record: ProtoRecord, catalog: Catalog): { location: 
         damage: row?.damage ?? "",
         range: range === undefined ? "" : `${String(range[1])}/${String(range[2])}/${String(range[3])}`,
         ammo: mount.shots !== undefined && mount.shots > 0 ? String(mount.shots) : "",
+        piercing: takesPiercing(mount) && mount.shots !== undefined && mount.shots > 0 && (mount.apShots ?? 0) > 0 ? String(Math.min(mount.shots, mount.apShots ?? 0)) : "",
       };
     });
 }
@@ -116,7 +117,7 @@ function Block({ record, catalog, index, y }: { record: ProtoRecord; catalog: Ca
           <text x={inventoryX + 150} y={y + 104 + i * 32} fontSize={22} fill={INK} {...squeeze(line.name, 22, 240)}>{line.name}</text>
           <text x={inventoryX + 400} y={y + 104 + i * 32} fontSize={22} fill={INK} {...squeeze(line.damage, 22, 64)}>{line.damage}</text>
           <text x={inventoryX + 470} y={y + 104 + i * 32} fontSize={22} fill={INK}>{line.range}</text>
-          <text x={inventoryX + 570} y={y + 104 + i * 32} fontSize={22} fill={INK}>{line.ammo}</text>
+          <text x={inventoryX + 570} y={y + 104 + i * 32} fontSize={22} fill={INK} {...squeeze(line.piercing === "" ? line.ammo : `${line.ammo} (${line.piercing}AP)`, 22, 66)}>{line.piercing === "" ? line.ammo : `${line.ammo} (${line.piercing}AP)`}</text>
         </g>
       ))}
       <ProtoDiagram locations={facts.locations} use="structure" body={facts.body} frame={{ x: inventoryX + 330, y: y + 196, w: 290, h: 176 }} />
@@ -159,7 +160,7 @@ export default function ProtoSheet({ records, catalog }: { records: ProtoRecord[
               </dl>
               <ul>
                 {facts.inventory.map((line, j) => (
-                  <li key={j}>{`${line.location}: ${line.name}, damage ${line.damage}, range ${line.range}${line.ammo === "" ? "" : `, ${line.ammo} shots`}`}</li>
+                  <li key={j}>{`${line.location}: ${line.name}, damage ${line.damage}, range ${line.range}${line.ammo === "" ? "" : `, ${line.ammo} shots${line.piercing === "" ? "" : ` (${line.piercing} armor-piercing)`}`}`}</li>
                 ))}
               </ul>
             </div>
