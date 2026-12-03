@@ -7,7 +7,7 @@ import { Link, useLocation, useNavigate, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import type { Finding } from "../../rules/checks";
-import { BASE, applyEditToDoc, isChassis, omniLinkOf, primaryOf } from "../../rules/omni-core";
+import { BASE, applyEditToDoc, isChassis, omniLinkOf, omniMarkRefused, primaryOf } from "../../rules/omni-core";
 import { checkVehicle } from "../../rules/vehicle/checks";
 import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
 import { vehicleCost } from "../../rules/vehicle/cost";
@@ -229,6 +229,8 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
   const title = `${record.name.chassis} ${record.name.model}`.trim();
   const weightText = `${String(tally.total)} of ${String(record.tons)} tons${tally.unknown.length === 0 ? "" : ", not counting what could not be weighed"}`;
   const offered = !chassis && vehicleOmni.allowed(record).ok;
+  /** A mark the books do not allow for this vehicle: Make Omni is hidden and the mark can be removed (the finding points here). */
+  const refused = !chassis && omniMarkRefused(vehicleOmni.allowed, record);
 
   return (
     <div
@@ -272,6 +274,11 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
           {offered && (
             <button type="button" className="bt-button bt-button--secondary" onClick={() => { void makeOmni(); }}>
               Make Omni
+            </button>
+          )}
+          {refused && (
+            <button type="button" className="bt-button bt-button--secondary" onClick={() => { onEdit((d) => void delete d.omni, "omni-mark"); }}>
+              Remove the Omni mark
             </button>
           )}
           {/* Copies what is saved, so it waits for Save: the copy opens in its own editor. Offered only where another edition builds vehicles. */}

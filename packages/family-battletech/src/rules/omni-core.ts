@@ -117,6 +117,9 @@ export function omniLinkOf(value: unknown): OmniLinkCore | undefined {
   return ok ? (value as unknown as OmniLinkCore) : undefined;
 }
 
+/** Whether a record carries an Omni mark that the family's books do not allow for it: the case where the editor offers "Remove the Omni mark" (and Make Omni is hidden). */
+export const omniMarkRefused = <R extends { omni?: unknown }>(allowed: (record: R) => Allowed, record: R): boolean => record.omni !== undefined && !allowed(record).ok;
+
 const defaultId = () => crypto.randomUUID();
 
 /** The model line of a configuration: its code, then its name. */

@@ -378,8 +378,11 @@ export function omniFindings(record: VehicleRecord, catalog: Catalog): Finding[]
     out.push(finding("omni-turret-fixed", "error", "A fixed turret weight belongs to an OmniVehicle's base; a vehicle on no chassis weighs its turret from what it holds.", { where: { field: "turret" }, cite: tm(FIGURES.pages.turret) }));
   }
   if (record.omni === undefined) return out;
-  if (motiveOf(record.motive) === undefined) {
-    out.push(finding("omni-unit-type", "error", "Only a combat vehicle is built as an OmniVehicle here; this motive type is not one (a support vehicle's Omni design is its own).", { where: { field: "motive" }, cite: tm(FIGURES.pages.alternate) }));
+  // The one shared answer the form and Make Omni read. A unit the books do not allow is said so and nothing more: it cannot be made Omni, so there is no base to talk of, and the editor offers to remove the mark.
+  const allowed = vehicleAllowed(record);
+  if (!allowed.ok) {
+    out.push(finding("omni-unit-type", "error", `${allowed.why}. Use "Remove the Omni mark" to clear it.`, { where: { field: "motive" }, ...(allowed.cite === undefined ? {} : { cite: allowed.cite }) }));
+    return out;
   }
   if (link === undefined) {
     const factor = rulesetOf(record.editionId).rules?.vehicle?.omni.costFactor ?? true;
