@@ -402,6 +402,13 @@ describe("fromMordel: IndustrialMechs (unit type im)", () => {
     expect(unitCost(record, catalog).lines.find((l) => l.label === "Armored Component")?.cost).toBe(6 * 150_000);
   });
 
+  it("knows Mordel's RISC Super-Cooled Myomer: no note about an unknown myomer, and the musculature priced at 10,000 a ton", () => {
+    const { record, notes } = imported(mordelWith(mordelBiped(), { myomer: { type: "RISC Super-Cooled Myomer", technology: "Inner Sphere" } }));
+    expect(record.chassis.myomer).toBe("super-cooled");
+    expect(notes.join(" ")).not.toMatch(/myomer .* is not one this tool knows/);
+    expect(unitCost(record, catalog).lines.find((l) => l.label.startsWith("Musculature"))?.cost).toBe(10_000 * 50);
+  });
+
   it("takes the hand actuator out of an arm that carries a tool that replaces it, and both lower arm and hand for a pile driver", () => {
     const { record, notes } = imported(industrial([entry(1, "Backhoe", "LA", { slots: 6 }), entry(2, "Heavy Duty Pile-Driver", "RA", { slots: 8 })]));
     expect(record.arms).toEqual({ LA: { lowerArm: true, hand: false }, RA: { lowerArm: false, hand: false } });
