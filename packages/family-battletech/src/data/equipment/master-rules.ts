@@ -114,7 +114,8 @@ export const MASTER_RULES_REVISED_ROWS: Record<string, EditionRowChange> = {
   "ammo-thumper-artillery-is": ADD_VEHICLE, "ammo-thumper-artillery-clan": ADD_VEHICLE, "ammo-sniper-artillery-is": ADD_VEHICLE, "ammo-sniper-artillery-clan": ADD_VEHICLE,
   "ammo-arrow-iv-is": ADD_VEHICLE, "ammo-arrow-iv-clan": ADD_VEHICLE, "ammo-arrow-iv-homing-is": ADD_VEHICLE, "ammo-arrow-iv-homing-clan": ADD_VEHICLE,
   // Artemis IV (p. 131) and the targeting computer (p. 148).
-  "artemis-iv-is": { addUnits: ["vehicle"], by: { vehicle: { slots: 0 } } }, "artemis-iv-clan": { addUnits: ["vehicle"], by: { vehicle: { slots: 0 } } },
+  // A ProtoMech has all the Clan equipment of pp. 122-123 but what pp. 125-126 name, and p. 125 does not name the Artemis IV, so the Clan one is a ProtoMech's too (its weight and the item it counts as are the 'Mech row's).
+  "artemis-iv-is": { addUnits: ["vehicle"], by: { vehicle: { slots: 0 } } }, "artemis-iv-clan": { addUnits: ["vehicle", "protomech"], by: { vehicle: { slots: 0 } } },
   "targeting-computer-is": ONE_ITEM, "targeting-computer-clan": ONE_ITEM,
   // CASE (p. 136): automatic in a Clan unit.
   "case-clan": ADD_VEHICLE,

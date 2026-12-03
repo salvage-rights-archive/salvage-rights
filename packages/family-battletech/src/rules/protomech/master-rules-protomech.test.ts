@@ -209,6 +209,44 @@ describe("ammunition by the shot, in kilograms (p. 126)", () => {
   });
 });
 
+describe("the Artemis IV fire-control system, which p. 125 gives a ProtoMech with the other Clan equipment and p. 131 describes", () => {
+  const ARTEMIS = "artemis-iv-clan";
+  // A 9 t ProtoMech with an LRM 5 and its Artemis IV in the torso (1,000 + 1,000 kg: the torso's two items and its 2,000 kg), the tests change one thing at a time.
+  const armed = (patch: Partial<ProtoRecord> = {}, mounts: ProtoMount[] = [mount("l", "lrm-5-clan", "t", { tubes: 5 }), mount("a", ARTEMIS, "t")]) => make({ tons: 9, walk: 3, mainGun: true, ...patch, mounts });
+  const artemis = (record: ProtoRecord) => named(record, "artemis");
+  it("is offered to the book's ProtoMech, in its Clan form, and to no ProtoMech of the current editions, which keep what they offered", () => {
+    expect(offeredEquipment(make({ tons: 9, walk: 3 }), catalog).map((r) => r.id)).toContain(ARTEMIS);
+    expect(offeredEquipment(make({ tons: 9, walk: 3 }), catalog).map((r) => r.id)).not.toContain("artemis-iv-is");
+    for (const edition of [TW, "bcr-tm"]) expect(offeredEquipment(make({ tons: 9, walk: 3 }, edition), catalog).map((r) => r.id), edition).not.toContain(ARTEMIS);
+  });
+  it("weighs 1,000 kg and is one item of the location, so the torso holds it beside a launcher and finds nothing wrong", () => {
+    const record = armed();
+    expect(tally(record, catalog).lines.find((l) => l.label === "a")?.kg).toBe(1000);
+    expect([named(record, "item"), named(record, "location"), artemis(record)]).toEqual([[], [], []]);
+  });
+  it("holds to the location limits: not in an arm (500 kg, p. 125), and not with a launcher in the main gun, which takes one item (p. 126)", () => {
+    const arm = named(armed({}, [mount("a", ARTEMIS, "la")]), "location");
+    expect(arm.map((f) => [f.level, f.cite])).toEqual([["error", at(125)]]);
+    const gun = named(armed({}, [mount("l", "lrm-5-clan", "mg", { tubes: 5 }), mount("a", ARTEMIS, "mg")]), "location");
+    expect(gun.map((f) => [f.level, f.cite])).toEqual([["error", at(126)]]);
+  });
+  it("must be in the location of the launcher it serves, which must be a standard LRM or SRM size: cited to p. 131 (our reading of p. 131 with p. 126)", () => {
+    const wrong = (mounts: ProtoMount[]) => artemis(armed({}, mounts)).map((f) => [f.level, f.cite, f.where?.mountId]);
+    // Alone, with a launcher in the main gun (not the same location), with a Streak SRM (the page bars it), and with a 7-tube launcher (no standard LRM has 7 tubes).
+    expect(wrong([mount("a", ARTEMIS, "t")])).toEqual([["error", at(131), "a"]]);
+    expect(wrong([mount("l", "lrm-5-clan", "mg", { tubes: 5 }), mount("a", ARTEMIS, "t")])).toEqual([["error", at(131), "a"]]);
+    expect(wrong([mount("k", "streak-srm-2-clan", "t", { tubes: 2 }), mount("a", ARTEMIS, "t")])).toEqual([["error", at(131), "a"]]);
+    expect(wrong([mount("l", "lrm-5-clan", "t", { tubes: 7 }), mount("a", ARTEMIS, "t")])).toEqual([["error", at(131), "a"]]);
+    // A standard size of either kind serves.
+    expect(wrong([mount("s", "srm-2-clan", "t", { tubes: 4 }), mount("a", ARTEMIS, "t")])).toEqual([]);
+  });
+  it("is on every launcher of a class or none (p. 131): an LRM without it beside an LRM with it is an error, an SRM without it is not", () => {
+    const mounts = [mount("l", "lrm-5-clan", "t", { tubes: 5 }), mount("a", ARTEMIS, "t"), mount("m", "lrm-5-clan", "mg", { tubes: 10 })];
+    expect(artemis(armed({}, mounts)).map((f) => [f.level, f.cite, f.where?.mountId])).toEqual([["error", at(131), "m"]]);
+    expect(artemis(armed({}, [mount("l", "lrm-5-clan", "t", { tubes: 5 }), mount("a", ARTEMIS, "t"), mount("s", "srm-2-clan", "mg", { tubes: 2 })]))).toEqual([]);
+  });
+});
+
 describe("the current editions keep their ProtoMechs", () => {
   it("still allows 12 tons, quads, the booster and a dated check", () => {
     const heavy = { ...make({ tons: 12, walk: 3 }, TW), year: 3100, rulesLevel: "advanced" as const };

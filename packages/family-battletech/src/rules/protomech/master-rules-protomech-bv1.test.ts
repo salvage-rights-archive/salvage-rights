@@ -135,6 +135,29 @@ describe("the ProtoMech rules of p. 155-156", () => {
   });
 });
 
+describe("the Artemis IV in a ProtoMech's Battle Value (pp. 157-158, note B)", () => {
+  const torso = (artemis: boolean, tubes = 5) =>
+    make({ tons: 9, walk: 3, mounts: [mount("l", "lrm-5-clan", "t", { tubes, shots: 4 }), ...(artemis ? [mount("a", "artemis-iv-clan", "t", { name: "Artemis IV" })] : [])] });
+  it("adds 20 percent to the launcher it serves and nothing to its ammunition, and has no Battle Value of its own", () => {
+    // LRM 5 (a standard size, the Clan table, p. 157): 55, and with Artemis IV 55 x 1.2 = 66. Its ammunition is 4 volleys x 5 missiles x 25 / 3 = 166.67, 167 kg at 7 a ton = 1.169, the same with or without.
+    const plain = protoBattleValue1(torso(false), catalog);
+    const served = protoBattleValue1(torso(true), catalog);
+    expect([plain.lines[0]?.bv, served.lines[0]?.bv]).toEqual([55, 66]);
+    expect(served.lines[0]?.ammoBv).toBe(plain.lines[0]?.ammoBv);
+    expect(served.unvalued).toEqual([]);
+    expect(served.noBv?.some((line) => line.startsWith("Artemis IV"))).toBe(true);
+    // The weapons total rises by the 11 the bonus adds (66 - 55), before the Speed Factor.
+    expect(served.offensive.weapons - plain.offensive.weapons).toBeCloseTo(11, 6);
+  });
+  it("is left out, and says so, when it serves no launcher: alone, or on a launcher the tables give no standard size", () => {
+    const alone = protoBattleValue1(make({ tons: 9, walk: 3, mounts: [mount("a", "artemis-iv-clan", "t")] }), catalog);
+    expect(alone.unvalued.map((u) => u.name)).toEqual(["a"]);
+    const odd = protoBattleValue1(torso(true, 7), catalog);
+    expect([odd.lines[0]?.bv, odd.unvalued.map((u) => u.name)]).toEqual([92, ["Artemis IV"]]); // LRM 7 is 92 in the ProtoMech table, p. 155, with no bonus
+  });
+});
+
+
 describe("the skill multiplier", () => {
   it("uses the table's 5 column whatever the Piloting skill, because a ProtoMech pilot has none (p. 158)", () => {
     // Roc base 284. Gunnery 3: 1.20 -> 340.8 -> 341; Gunnery 5: 0.90 -> 255.6 -> 256; Gunnery 4 with any Piloting: 1.00.

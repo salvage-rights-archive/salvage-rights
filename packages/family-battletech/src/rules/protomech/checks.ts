@@ -8,13 +8,14 @@ import { LEVEL_ORDER, levelAtLeast, levelIn, levelRow } from "../levels";
 import type { RulesLevel } from "../../data/chassis";
 import type { Catalog } from "../catalog";
 import { own, tidy } from "../walk";
-import { engineKg, engineRating, energyHeat, holdsAt, launcherOf, limitOf, locationsOf, mountName, plainRun, rowOf, structureRow, tally, usesAmmo } from "./build";
+import { artemisHosts, artemisServes, engineKg, engineRating, energyHeat, holdsAt, isArtemis, launcherOf, limitOf, locationsOf, mountName, plainRun, rowOf, structureRow, tally, usesAmmo } from "./build";
 import { configOf, isGlider, isQuad, isUltra } from "./config";
 import { armorTypeOf, cockpitOf, jumpReach, jumpSystemOf, usedOptions } from "./options";
 import { configAllows, datesPhase, itemAvailable, itemLevel, itemPhase, levelOfRecord, protoMountable } from "./offered";
 import type { ProtoRecord } from "./record";
 import { eraNeedsPick } from "../time";
-import { rowOffered } from "../../data/rulesets";
+import { rowOffered, rulesetOf } from "../../data/rulesets";
+import { artemisByClass } from "../checks";
 import { bookCite, protoBookOf } from "./edition";
 
 export interface ProtoFinding {
@@ -152,6 +153,28 @@ const armorCheck: Check = (record, _catalog, out) => {
   if (!row && Number.isFinite(record.tons)) out.push({ check: "armor", level: "note", message: `We have no structure and armor row for ${num(record.tons)} tons, so armor limits are not checked.`, where: { field: "tons" }, cite });
 };
 
+/** The Artemis IV under the edition that gives a ProtoMech one (Master Rules, Revised p. 125, described p. 131): each serves a launcher in its own location, of a standard size and not a Streak SRM, and every
+ * standard launcher of a class (the LRMs, the SRMs) has one or none does. The size reading is ours (p. 131 says "standard missile launchers", p. 126 that a ProtoMech's launchers are built by the tube but may be of a
+ * standard size). */
+function artemisCheck(record: ProtoRecord, out: Out): void {
+  const rules = rulesetOf(record.editionId).rules;
+  if (rules === undefined || !record.mounts.some(isArtemis)) return;
+  const cite = `${rules.book}, p. ${String(rules.artemis.page)}`;
+  const hosts = artemisHosts(record.mounts);
+  for (const mount of record.mounts.filter(isArtemis)) {
+    if (!hosts.has(mount.id)) {
+      const name = mountName(mount) || "An Artemis IV";
+      out.push({ check: "artemis", level: "error", message: `${name} serves no launcher: it goes in the same location as the LRM or SRM launcher it controls, and that launcher is of a standard size (a Streak SRM cannot have one), with an Artemis IV of its own.`, where: { mountId: mount.id, location: mount.location }, cite });
+    }
+  }
+  const armed = new Set([...hosts.values()].map((m) => m.id));
+  const launchers = record.mounts.filter(artemisServes).map((m) => ({ id: m.id, name: mountName(m), equipmentId: m.equipmentId, place: ` in the ${nameOf(m.location).toLowerCase()}` }));
+  for (const { launcher, message } of artemisByClass(rules, launchers, armed)) {
+    const mount = record.mounts.find((m) => m.id === launcher.id);
+    out.push({ check: "artemis", level: "error", message, where: { mountId: launcher.id, location: mount?.location }, cite });
+  }
+}
+
 /** Items by location: what each may hold, rear facing, launcher size, and what the unit can carry at all (TechManual pp. 87-89). */
 const mountsCheck: Check = (record, catalog, out) => {
   const book = protoBookOf(record.editionId);
@@ -168,7 +191,9 @@ const mountsCheck: Check = (record, catalog, out) => {
       continue;
     }
     if (!protoMountable(row)) {
-      // The book names what it keeps from a ProtoMech and the page that says so; any other row a ProtoMech may not mount is outside "the equipment available to Clan BattleMechs" (p. 125).
+      // The book names what it keeps from a ProtoMech and the page that says so (the Artemis IV is not among them, and is offered: p. 125 gives a ProtoMech the rest of the Clan BattleMech equipment of pp. 122-123).
+      // A row not named that is still not offered is one a ProtoMech has another way (the launchers by the tube, heat sinks, jump jets), a one-shot launcher, or a Clan 'Mech item of 12 tons or more (the heavy artillery,
+      // the largest autocannon), whose weight no ProtoMech holds.
       const barred = book?.rules.barred.find((b) => b.stems.some((stem) => row.id === `${stem}-clan` || row.id === `${stem}-is`));
       out.push({ check: "item", level: "error", message: barred === undefined ? `${name} cannot be mounted on a ProtoMech.` : `${name} cannot be mounted on a ProtoMech: ${book?.short ?? "the book"} keeps ${barred.what} from it.`, where, cite: bookCite(record, barred?.page ?? "locations", TM(87)) });
     }
@@ -202,6 +227,7 @@ const mountsCheck: Check = (record, catalog, out) => {
     if (usesAmmo(mount, ammoCtx) && (mount.shots === undefined || mount.shots <= 0)) out.push({ check: "ammo", level: "warning", message: `${name} has no ammunition.`, where, cite: bookCite(record, "ammo", TM(88)) });
     if (!usesAmmo(mount, ammoCtx) && mount.shots !== undefined && mount.shots > 0) out.push({ check: "ammo", level: "note", message: `${name} takes no ammunition, so its ${num(mount.shots)} shots weigh nothing.`, where });
   }
+  if (book !== undefined) artemisCheck(record, out);
   for (const id of PROTO_PLACEMENT.one) {
     const held = record.mounts.filter((m) => m.equipmentId === id);
     const first = held[0];

@@ -9,7 +9,7 @@ import { ammoBinPrice, priceOf, roundUpCents } from "../cost";
 import { ammoIdOf } from "../vehicle-shared";
 import { protoBookOf } from "./edition";
 import { chosenMunition, dispenserBv } from "../munitions";
-import { armorPoints, ammoKg, engineKg, engineRating, launcherOf, mountName, plainRun, rowOf, runMP, structurePoints, tubesOf } from "./build";
+import { armorPoints, ammoKg, artemisHosts, engineKg, engineRating, launcherOf, mountName, plainRun, rowOf, runMP, structurePoints, tubesOf } from "./build";
 import { isGlider, isQuad } from "./config";
 import { armorTypeOf, cockpitCost, cockpitOf, jumpMP, jumpSystemOf, wingKg } from "./options";
 import type { ProtoMount, ProtoRecord } from "./record";
@@ -181,11 +181,14 @@ function ammoPriceOfMount(mount: ProtoMount, catalog: Catalog, record: ProtoReco
   const weaponId = launch ? launch.launcher.row : mount.equipmentId;
   if (weaponId === null) return "an item not in our equipment table";
   // An LB-X weapon fires "ammo-lb-2-x-clan", not "ammo-lb-2-x-ac-clan".
-  const row = catalog.rowFor(ammoIdOf(weaponId).replace("-x-ac-", "-x-"), record.editionId);
+  // A launcher an Artemis IV serves fires Artemis-capable missiles, which the price list sells at twice the normal price (p. 151; our reading: the page has them cost twice as much, p. 131, and the launcher
+  // is of no use with the normal kind). That bin is priced by itself from the one launcher it is for, so another launcher kind on the unit does not change the standard round it is a multiple of.
+  const served = [...artemisHosts(record.mounts).values()].some((host) => host.id === mount.id);
+  const row = catalog.rowFor(served ? "ammo-artemis-capable-clan" : ammoIdOf(weaponId).replace("-x-ac-", "-x-"), record.editionId);
   if (!row) return "no ammunition row for it in our equipment table";
   const items = record.mounts.flatMap((m) => {
     const weapon = rowOf(catalog, record, m);
-    return weapon === undefined ? [] : [{ row: weapon }];
+    return weapon === undefined || (served && m.id !== mount.id) ? [] : [{ row: weapon }];
   });
   const kg = ammoKg(mount, { editionId: record.editionId, catalog });
   const bin = ammoBinPrice(row, kg / 1000, record.editionId, items, catalog, { unit: "ProtoMech", book: protoBookOf(record.editionId)?.name ?? "the edition" });
