@@ -1097,6 +1097,22 @@ function omniCheck({ record, catalog }: CheckInput): Finding[] {
   return out;
 }
 
+/** A standard LRM, SRM or MML launcher as the all-or-none Artemis rule reads it, whatever unit it is on; `place` is how a message says where it sits (" in the Front", or nothing). */
+export interface LauncherItem {
+  id: string;
+  name: string;
+  equipmentId: string | null;
+  place: string;
+}
+/** Master Rules, Revised p. 131: every launcher of a class (the LRMs, the SRMs, the MMLs) carries Artemis IV or none does. `armed` holds the ids of the launchers that have it; returns each launcher without
+ * it whose class has another that does, with the message. The 'Mech check and the vehicle check both read it, so the rule is kept in one place. */
+export function artemisByClass(rules: EditionRules, launchers: LauncherItem[], armed: ReadonlySet<string>): { launcher: LauncherItem; message: string }[] {
+  const classOf = (m: LauncherItem) => LAUNCHER.exec(m.equipmentId ?? "")?.[1] ?? "";
+  return launchers
+    .filter((x) => !armed.has(x.id) && launchers.some((y) => classOf(y) === classOf(x) && armed.has(y.id)))
+    .map((launcher) => ({ launcher, message: `${launcher.name}${launcher.place} has no Artemis IV, but the other ${classOf(launcher).toUpperCase()} launchers do; ${rules.name} has every launcher of a class carry it or none.` }));
+}
+
 /**
  * Artemis IV (TechManual p.207, p.231; errata v8.0), for every unit: if one standard LRM, SRM or MML launcher has it, every one does. Which launcher an
  * Artemis belongs to is its link, else the first launcher in its location. An OmniMech with a fixed launcher takes its state from the base: none where the
@@ -1131,10 +1147,10 @@ function artemisCheck({ record, catalog }: CheckInput): Finding[] {
   if (!artemis.some((a) => ARTEMIS_IV.test(a.equipmentId ?? ""))) return out;
   if (rules) {
     // The book's all-or-none rule is for each class of launcher: the LRMs together, the SRMs together (p. 131).
-    const classOf = (m: Mount) => LAUNCHER.exec(m.equipmentId ?? "")?.[1] ?? "";
-    const has = (l: Mount) => artemis.some((a) => ARTEMIS_IV.test(a.equipmentId ?? "") && hostOf(a)?.id === l.id);
-    for (const l of launchers.filter((x) => !has(x) && launchers.some((y) => classOf(y) === classOf(x) && has(y)))) {
-      out.push(finding("artemis", "error", `${l.name}${l.location ? ` in the ${locationName(l.location)}` : ""} has no Artemis IV, but the other ${classOf(l).toUpperCase()} launchers do; ${rules.name} has every launcher of a class carry it or none.`, { where: { mountId: l.id, location: l.location ?? undefined }, cite }));
+    const armed = new Set(launchers.filter((l) => artemis.some((a) => ARTEMIS_IV.test(a.equipmentId ?? "") && hostOf(a)?.id === l.id)).map((l) => l.id));
+    const items = launchers.map((l) => ({ id: l.id, name: l.name, equipmentId: l.equipmentId, place: l.location ? ` in the ${locationName(l.location)}` : "" }));
+    for (const { launcher, message } of artemisByClass(rules, items, armed)) {
+      out.push(finding("artemis", "error", message, { where: { mountId: launcher.id, location: launchers.find((x) => x.id === launcher.id)?.location ?? undefined }, cite }));
     }
     return out;
   }
@@ -1154,34 +1170,40 @@ function ammoOfWeapon(catalog: Catalog, weaponId: string): string | undefined {
   return ammo?.kind === "ammunition" && (ammo.shotsPerTon !== undefined || ammo.shots !== undefined) ? ammoKey(ammo.id) : undefined;
 }
 
+/** A weapon of a unit as the minimum-ammunition rule reads it; `place` is how a message says where it sits (" in the Front", or nothing). */
+export interface AmmoWeapon {
+  mountId: string;
+  row: EquipmentRow;
+  place: string;
+}
+/** A bin of ammunition of a unit, with the tons it holds. */
+export interface AmmoBin {
+  row: EquipmentRow;
+  tons: number;
+}
+
 /**
- * Master Rules, Revised p.120: every kind of weapon that uses ammunition carries at least a ton of it, half a ton for a machine gun, however many
+ * Master Rules, Revised p.120 (p.128 sends a vehicle's builder there too): every kind of weapon that uses ammunition carries at least a ton of it, half a ton for a machine gun, however many
  * of the weapon there are. A kind is one ammunition family, as the superheavy cell rule groups them, and its own bins (special munitions of the
  * same weapon among them) are counted first. A special munition that fits several kinds (a missile round names the launcher families it feeds with
  * `feeds`; the edition's `munitionFills` names the weapons of the rest) is then shared out, a bin to one kind at most, so that as many kinds as
- * possible are covered; the kinds left short are reported. An OmniMech base carries none yet, so it is not asked.
+ * possible are covered; the kinds left short are reported, each with the first mount of its kind. A one-shot launcher prints no shots a ton and is never asked. The 'Mech check and the vehicle check both read this.
  */
-function minimumAmmoCheck({ record, catalog }: CheckInput): Finding[] {
-  const rules = rulesetOf(record.editionId).rules;
-  if (!rules || record.omni?.isBase) return [];
-  type Kind = { first: Mount; name: string; weapon: string; machineGun: boolean; missiles: string | undefined; carried: number };
+export function ammoShortfalls(rules: EditionRules, weapons: AmmoWeapon[], bins: AmmoBin[], catalog: Catalog): { mountId: string; message: string }[] {
+  type Kind = { first: AmmoWeapon; name: string; weapon: string; machineGun: boolean; missiles: string | undefined; carried: number };
   const kinds = new Map<string, Kind>();
-  for (const mount of record.mounts) {
-    const row = rowOf(catalog, record, mount);
-    const key = row && row.kind !== "ammunition" ? ammoOfWeapon(catalog, row.id) : undefined;
-    if (row && key !== undefined && !kinds.has(key)) {
-      kinds.set(key, { first: mount, name: row.name, weapon: stemOf(row.id), machineGun: /machine-gun$/.test(stemOf(row.id)), missiles: /^(lrm|srm|mml|atm)-/.exec(row.id)?.[1], carried: 0 });
+  for (const w of weapons) {
+    const key = w.row.kind !== "ammunition" ? ammoOfWeapon(catalog, w.row.id) : undefined;
+    if (key !== undefined && !kinds.has(key)) {
+      kinds.set(key, { first: w, name: w.row.name, weapon: stemOf(w.row.id), machineGun: /machine-gun$/.test(stemOf(w.row.id)), missiles: /^(lrm|srm|mml|atm)-/.exec(w.row.id)?.[1], carried: 0 });
     }
   }
   // Each bin goes to the kind whose own ammunition it is; any other special munition waits to be shared out.
-  const spare: { row: EquipmentRow; tons: number }[] = [];
-  for (const mount of record.mounts) {
-    const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
-    if (row?.kind !== "ammunition") continue;
-    const tons = typeof row.tons === "number" ? row.tons : 1;
-    const own = kinds.get(ammoKey(row.id));
-    if (own) own.carried += tons;
-    else spare.push({ row, tons });
+  const spare: AmmoBin[] = [];
+  for (const bin of bins) {
+    const own = kinds.get(ammoKey(bin.row.id));
+    if (own) own.carried += bin.tons;
+    else spare.push(bin);
   }
   const least = (kind: Kind) => (kind.machineGun ? rules.minimumAmmo.machineGunTons : rules.minimumAmmo.tons);
   const fits = (bin: EquipmentRow, kind: Kind) =>
@@ -1211,12 +1233,27 @@ function minimumAmmoCheck({ record, catalog }: CheckInput): Finding[] {
     cover(i + 1, covered);
   };
   cover(0, []);
-  const out: Finding[] = [];
-  for (const kind of short.filter((k) => !best.includes(k))) {
-    const place = kind.first.location ? ` in the ${locationName(kind.first.location)}` : "";
-    out.push(finding("minimum-ammo", "error", `${kind.name}${place} has ${kind.carried === 0 ? "no ammunition" : `only ${tons(kind.carried)} of ammunition`}; ${rules.name} asks at least ${tons(least(kind))} for each kind of weapon that uses it.`, { where: { mountId: kind.first.id }, cite: { book: rules.book, page: rules.minimumAmmo.page } }));
+  return short
+    .filter((k) => !best.includes(k))
+    .map((kind) => ({
+      mountId: kind.first.mountId,
+      message: `${kind.name}${kind.first.place} has ${kind.carried === 0 ? "no ammunition" : `only ${tons(kind.carried)} of ammunition`}; ${rules.name} asks at least ${tons(least(kind))} for each kind of weapon that uses it.`,
+    }));
+}
+
+/** Master Rules, Revised p.120: the least ammunition for each kind of weapon (`ammoShortfalls`). An OmniMech base carries none yet, so it is not asked. */
+function minimumAmmoCheck({ record, catalog }: CheckInput): Finding[] {
+  const rules = rulesetOf(record.editionId).rules;
+  if (!rules || record.omni?.isBase) return [];
+  const weapons: AmmoWeapon[] = [];
+  const bins: AmmoBin[] = [];
+  for (const mount of record.mounts) {
+    const row = rowOf(catalog, record, mount);
+    if (row) weapons.push({ mountId: mount.id, row, place: mount.location ? ` in the ${locationName(mount.location)}` : "" });
+    const bin = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
+    if (bin?.kind === "ammunition") bins.push({ row: bin, tons: typeof bin.tons === "number" ? bin.tons : 1 });
   }
-  return out;
+  return ammoShortfalls(rules, weapons, bins, catalog).map(({ mountId, message }) => finding("minimum-ammo", "error", message, { where: { mountId }, cite: { book: rules.book, page: rules.minimumAmmo.page } }));
 }
 
 /** Master Rules, Revised pp.136, 147, 148: a unit carries at most one ECM suite, one TAG and one targeting computer. */
