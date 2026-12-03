@@ -610,6 +610,29 @@ a.bt-button {
   }
 }
 
+// The editors of the book's fixed entries have three panels: Identity and Notes stack in the first column and the entry's own panel runs down the second, so the Notes panel follows Identity
+// and is not pushed down to the bottom of the taller panel beside it. The second row takes the rest of the height (1fr), so the tall panel does not stretch the first.
+.bt-editor__fields--listed {
+  @container (min-width: 56rem) {
+    grid-template-rows: auto 1fr;
+
+    > .bt-editor__identity {
+      grid-column: 1;
+      grid-row: 1;
+    }
+
+    > .bt-editor__notes {
+      grid-column: 1;
+      grid-row: 2;
+    }
+
+    > .bt-editor__main {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+    }
+  }
+}
+
 // The picture and its controls: upload, and remove when there is one of the player's own.
 .bt-picturebox {
   display: flex;
