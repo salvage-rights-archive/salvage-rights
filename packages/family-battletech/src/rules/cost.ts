@@ -114,7 +114,7 @@ function editionLookup(editionId: string | undefined): { cost: EditionCost; cite
   if (!rules) return undefined;
   return { cost: rules.cost, cite: { book: rules.book, page: rules.cost.pricePage } };
 }
-const editionListed = (row: EquipmentRow, editionId: string | undefined, unpriced: readonly string[]) => rowOffered(row, editionId) && !unpriced.includes(row.id);
+const editionListed = (row: EquipmentRow, editionId: string | undefined, unpriced: readonly string[]) => rowOffered(row, editionId) && !unpriced.includes(row.id) && !(rulesetOf(editionId).rules?.cost.levelThree?.unpriced.includes(row.id) ?? false);
 
 /** The page that prices a row the edition lists from its second book (Maximum Tech's Weapon and Equipment Prices, p. 87), or nothing for a row of the edition's own book. */
 function levelThreeCite(row: EquipmentRow, editionId: string | undefined): BookPage | undefined {

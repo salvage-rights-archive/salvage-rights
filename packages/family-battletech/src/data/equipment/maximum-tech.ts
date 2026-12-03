@@ -3,11 +3,45 @@
 // Level Three unless it says otherwise (p. 6). The rows here are the ones the catalog already holds with the book's own figures (audit A section 2); a row whose figures differ is `editions` overlay work
 // and joins the list with it. A row not listed here is not offered at Level Three. Plain data, no book text.
 
+import type { EquipmentGroup } from "../../rules/catalog";
+
 const page = (printed: number, ids: string[]): [id: string, page: number][] => ids.map((id) => [id, printed]);
+
+const BOOK = "Maximum Tech, Revised";
+const EDITION = "master-rules-revised";
+
+/** The targeting and tracking systems and the satellite uplink of Maximum Tech, Revised (pp. 58-59), as catalog rows of Master Rules, Revised alone: no current book prints them. Each is a row for both tech bases (the book bars neither).
+ * The long-range, short-range, anti-aircraft and Multi-Trac systems take no weight or space (p. 58), the variable-range system and Multi-Trac II half a ton and a slot in the head (p. 59), and the book gives the uplink neither
+ * (p. 59), which the rows read as none. The book prints no year, so the availability is a placeholder that a game without dates never reads. */
+const SYSTEMS: readonly { stem: string; name: string; page: number; tons?: number; slots?: number }[] = [
+  { stem: "long-range-targeting", name: "Long-Range Targeting System", page: 59 },
+  { stem: "short-range-targeting", name: "Short-Range Targeting System", page: 59 },
+  { stem: "variable-range-targeting", name: "Variable-Range Targeting System", page: 59, tons: 0.5, slots: 1 },
+  { stem: "anti-aircraft-targeting", name: "Anti-Aircraft Targeting System", page: 59 },
+  { stem: "multi-trac", name: "Multi-Trac Targeting System", page: 59 },
+  { stem: "multi-trac-ii", name: "Multi-Trac II Targeting System", page: 59, tons: 0.5, slots: 1 },
+  { stem: "enhanced-satellite-uplink", name: "Enhanced Satellite Uplink", page: 59 },
+];
+export const MAXIMUM_TECH_REVISED_ROWS: EquipmentGroup[] = (["inner-sphere", "clan"] as const).map((techBase) => ({
+  defaults: { kind: "other", techBase, cite: { book: BOOK, page: 59 }, checked: "page", onlyEditions: [EDITION], units: ["mech"], availability: [{ from: 2100 }] },
+  items: SYSTEMS.map(({ stem, name, page, tons, slots }) => ({
+    id: `${stem}-${techBase === "clan" ? "clan" : "is"}`,
+    name,
+    tons: tons ?? 0,
+    slots: slots ?? 0,
+    ...(slots === undefined ? {} : { locations: ["HD" as const] }),
+    cite: { book: BOOK, page },
+  })),
+}));
+
+/** The ids of those rows, by stem, for the list. */
+const SYSTEM_IDS = SYSTEMS.flatMap(({ stem }) => [`${stem}-is`, `${stem}-clan`]);
 
 export const MAXIMUM_TECH_REVISED_LIST: readonly (readonly [id: string, page: number])[] = [
   // The improved jump jets: twice the weight, two slots a point, jump heat halved (p. 81).
   ...page(81, ["improved-jump-jet-is", "improved-jump-jet-clan"]),
+  // The targeting and tracking systems and the uplink (p. 59), and the command console, which is Inner Sphere only (p. 59: the Clans do not use it).
+  ...page(59, [...SYSTEM_IDS, "cockpit-command-console-is"]),
   // Component armor: half a ton a slot, a ton for the cockpit (p. 62), priced 150,000 a slot (p. 87).
   ...page(62, ["armored-component-is", "armored-component-clan"]),
   // The Inner Sphere table (p. 85).

@@ -363,7 +363,9 @@ describe("the book's price list", () => {
   it("prices every row only this book prints (`onlyEditions`)", () => {
     const only = catalog.all().filter((r) => r.onlyEditions?.includes(EDITION));
     expect(only.length).toBeGreaterThan(0);
-    const missing = only.filter((r) => (r.kind === "ammunition" ? ammoPriceOf(r, EDITION) : priceOf(r, EDITION)) === undefined && !NO_PRICE.includes(r.id));
+    // Maximum Tech lists rows it prints no price for (the targeting systems and the uplink), named in the edition's cost data.
+    const maximumTechNone = MASTER_RULES_REVISED_COST.levelThree?.unpriced ?? [];
+    const missing = only.filter((r) => (r.kind === "ammunition" ? ammoPriceOf(r, EDITION) : priceOf(r, EDITION)) === undefined && !NO_PRICE.includes(r.id) && !maximumTechNone.includes(r.id));
     expect(missing.map((r) => r.id)).toEqual([]);
   });
   it("names the rows with no printed price as unpriced, and nothing else", () => {
