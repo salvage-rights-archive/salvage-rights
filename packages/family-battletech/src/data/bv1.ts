@@ -107,6 +107,8 @@ export const ARTEMIS = { page: 157, factor: 1.2, ids: ["artemis-iv-is", "artemis
 /** Arrow IV with homing missiles and a TAG (or, for the Inner Sphere, a C3 master) in play together: 200 points on the final BV (note A, pp. 157-158). */
 export const TAG_ARROW = {
   page: 157,
+  /** The page whose note A also names the Light TAG. */
+  lightTagPage: 158,
   points: 200,
   tagIds: ["tag-is", "tag-clan", "light-tag-clan", "c3-computer-master-is"],
   arrowStem: "arrow-iv",

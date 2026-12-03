@@ -42,6 +42,8 @@ export interface BaBv {
   steps: { label: string; value: number }[];
   /** Items counted as nothing because no BV table lists them. */
   unvalued: string[];
+  /** Under an edition that lists suits: how the printed figure is read, in our words (the Arrow IV and TAG rule). */
+  notes?: string[];
 }
 
 /** The highest Target Movement Modifier the suit can present: ground, jump (+1) and VTOL (+1) (v4.1 Defensive Factors Table note). */
@@ -56,7 +58,7 @@ export function battleValue(record: BaRecord, catalog: Catalog): BaBv {
   if (units) {
     const listed = listedSuitBv1(record, units);
     const steps = listed.base === undefined ? [] : [{ label: `Printed figure for ${String(listed.standard)} troopers`, value: listed.base }, ...(listed.troopers === listed.standard ? [] : [{ label: `Scaled to ${String(listed.troopers)} troopers`, value: roundHalfUp((listed.base / listed.standard) * listed.troopers) }])];
-    return { defensive: 0, offensive: 0, perSuit: 0, base: listed.base ?? 0, total: listed.bv ?? 0, steps, unvalued: listed.unvalued === undefined ? [] : [listed.unvalued] };
+    return { defensive: 0, offensive: 0, perSuit: 0, base: listed.base ?? 0, total: listed.bv ?? 0, steps, unvalued: listed.unvalued === undefined ? [] : [listed.unvalued], notes: listed.notes };
   }
   const b = build(record, catalog);
   const steps: BaBv["steps"] = [];

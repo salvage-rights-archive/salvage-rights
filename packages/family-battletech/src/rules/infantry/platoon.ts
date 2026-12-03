@@ -453,6 +453,8 @@ export interface InfantryBv {
   /** The Unit Type Modifier applied: 1 unless the Advanced rules apply (see infantryBv). */
   unitType: number;
   unvalued: string[];
+  /** Under an edition that lists platoons: how the printed figure is read, in our words. */
+  notes?: string[];
 }
 const stemOf = (id: string): string => id.replace(/-(is|clan)$/, "");
 const bvOf = (row: EquipmentRow | undefined): number | undefined => (row ? INFANTRY_WEAPON_BV[stemOf(row.id)] : undefined);
@@ -462,7 +464,7 @@ export function infantryBv(record: InfantryRecord, catalog: Catalog): InfantryBv
   const units = listedUnits(rulesetOf(record.editionId));
   if (units) {
     const listed = listedInfantryBv1(record, units);
-    return { bv: listed.bv, defensive: 0, offensive: 0, weaponBv: 0, speed: 0, targetModifier: 0, skill: listed.skill, unitType: 1, unvalued: listed.bv === undefined ? ["the platoon type"] : [] };
+    return { bv: listed.bv, defensive: 0, offensive: 0, weaponBv: 0, speed: 0, targetModifier: 0, skill: listed.skill, unitType: 1, unvalued: listed.bv === undefined ? ["the platoon type"] : [], notes: listed.notes };
   }
   const p = platoonOf(record, catalog);
   const unvalued: string[] = [];
