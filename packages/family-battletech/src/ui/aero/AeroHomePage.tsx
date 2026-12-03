@@ -10,6 +10,7 @@ import { ERAS, SUB_ERAS, bookName } from "../../data/editions";
 import { eraChoice, eraList, useEraRoom } from "../eraChoice";
 import { eraCaptionText } from "../eraCaption";
 import { eraOutside, erasForTechBase, resolveEra, setEra } from "../../rules/availability";
+import { copyName } from "../../rules/copy-edition";
 import LevelSelect from "../editor/LevelSelect";
 import GamePicture from "../GamePicture";
 import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
@@ -92,7 +93,7 @@ export default function AeroHomePage() {
   const duplicate = async (entry: AeroEntry) => {
     const record = entry.record;
     if (!storage || !record) return;
-    const copy = { ...structuredClone(record), id: crypto.randomUUID(), name: { ...record.name, model: `${record.name.model} (copy)` } };
+    const copy = { ...structuredClone(record), id: crypto.randomUUID(), name: { ...record.name, model: copyName(record.name.model) } };
     if (!(await attempt(STORAGE_WRITE_FAILED, () => storage.save(copy)))) return;
     if (await reload(storage)) say(`Copy of ${nameOf(entry)} saved.`);
   };

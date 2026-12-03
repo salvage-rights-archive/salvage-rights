@@ -176,7 +176,7 @@ test("a long item name in the critical slots shows whole beside its Actions butt
   await page.getByRole("button", { name: "Place Autocannon/10 in Right Torso slot 1", exact: true }).focus();
   await page.keyboard.press("Enter");
   await expect(page.getByRole("list", { name: "Right Torso slots" }).getByRole("button", { name: "Actions for Autocannon/10" })).toBeVisible();
-  for (const width of [1280, 320]) {
+  for (const width of [1280, 1100, 320]) {
     await page.setViewportSize({ width, height: 900 });
     const clipped = await page.evaluate(() =>
       [...document.querySelectorAll<HTMLElement>(".bt-slot--mount")].filter((row) => {
@@ -189,6 +189,26 @@ test("a long item name in the critical slots shows whole beside its Actions butt
       }).length,
     );
     expect(clipped, `rows with a clipped name at ${String(width)} px`).toBe(0);
+    // A name that has to wrap breaks after its slash (Autocannon/ then 10), never before it: no line of a name starts with the slash.
+    const slashFirst = await page.evaluate(() =>
+      [...document.querySelectorAll<HTMLElement>(".bt-slot--mount .bt-slot__name")].filter((name) => {
+        const walker = document.createTreeWalker(name, NodeFilter.SHOW_TEXT);
+        const tops: number[] = [];
+        const chars: string[] = [];
+        for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+          const text = node.textContent;
+          for (let i = 0; i < text.length; i++) {
+            const range = document.createRange();
+            range.setStart(node, i);
+            range.setEnd(node, i + 1);
+            tops.push(Math.round(range.getBoundingClientRect().top));
+            chars.push(text.charAt(i));
+          }
+        }
+        return chars.some((char, i) => char === "/" && i > 0 && tops[i] !== tops[i - 1]);
+      }).length,
+    );
+    expect(slashFirst, `names that start a line with a slash at ${String(width)} px`).toBe(0);
     await noSidewaysScroll(page, `the editor at ${String(width)} px`);
   }
 });

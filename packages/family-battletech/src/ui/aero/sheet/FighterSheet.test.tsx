@@ -111,6 +111,22 @@ describe("The fighter record sheets", () => {
     ]);
   });
 
+  it("explains the asterisk on the current blank's heat table heading, and the note sits clear of the sink circles", () => {
+    const profile = SHEET_PROFILES.find((p) => p.id === "current-aerospace")!;
+    const { svg, lines } = drawn(fighterFor(profile), profile);
+    expect(lines).toContain("Heat Level*");
+    expect(lines).toContain("* The levels starred on the Heat Scale have an effect.");
+    // The scale stars exactly the levels the table lists.
+    const starred = [...svg.querySelectorAll("[data-heat-scale] [data-level]")].filter((g) => g.textContent.endsWith("*")).map((g) => g.getAttribute("data-level"));
+    const listed = [...svg.querySelectorAll("[data-heat]")].map((g) => g.getAttribute("data-heat"));
+    expect(starred.sort()).toEqual(listed.sort());
+    const note = [...svg.querySelectorAll("text")].find((t) => t.textContent.startsWith("* The levels starred"));
+    const lastRow = Math.max(...[...svg.querySelectorAll("[data-heat] text")].map((t) => Number(t.getAttribute("y"))));
+    const circleTop = Math.min(...[...svg.querySelectorAll("[data-sinks] circle")].map((c) => Number(c.getAttribute("cy")) - Number(c.getAttribute("r"))));
+    expect(Number(note?.getAttribute("y"))).toBeGreaterThan(lastRow);
+    expect(Number(note?.getAttribute("y")) + 5).toBeLessThan(circleTop);
+  });
+
   it("shows no publisher's logo, picture or name on any sheet: our labels and the trademark line only", () => {
     for (const profile of SHEET_PROFILES) {
       const { svg, lines } = drawn(fighterFor(profile), profile);

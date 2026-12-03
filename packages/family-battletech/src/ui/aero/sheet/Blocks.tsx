@@ -6,7 +6,7 @@ import { AERO_HEAT_TOP, AT1_HEAT, FIGHTER_RETURN, FLAGGED_HEAT, GROUND_MOVEMENT,
 import type { SheetProfile } from "../../../data/aero-sheet";
 import Frame from "../../sheet/Frame";
 import type { Rect } from "../../sheet/Frame";
-import { MAX_SINKS_DRAWN } from "../../sheet/HeatData";
+import { HEAT_NOTE, MAX_SINKS_DRAWN } from "../../sheet/HeatData";
 import { INK, squeeze } from "../../sheet/text";
 import { linesFor } from "./facts";
 import type { FighterFacts } from "./facts";
@@ -299,7 +299,7 @@ export function HeatData({ rect, facts }: Props) {
   const rows = FLAGGED_HEAT.rows;
   const tableTop = y + 150;
   const circlesTop = y + rect.h - 120;
-  const pitch = 26;
+  const pitch = 24;
   const sinkLine = `Heat Sinks: ${String(facts.sinks.total)} (${String(facts.sinks.capacity)})`;
   return (
     <Frame rect={rect} title="HEAT DATA">
@@ -326,6 +326,10 @@ export function HeatData({ rect, facts }: Props) {
           </g>
         ))}
       </g>
+      {/* What the asterisk on the heading stands for: the scale down the sheet's edge stars each level the table lists. */}
+      <text x={x + 24} y={tableTop + 18 + pitch * rows.length + 2} fontSize={18} fill={INK} {...squeeze(HEAT_NOTE, 18, w - 48)}>
+        {HEAT_NOTE}
+      </text>
       <SinkCircles x={x + 24} y={circlesTop} w={w - 48} count={facts.sinks.total} rows={3} />
     </Frame>
   );

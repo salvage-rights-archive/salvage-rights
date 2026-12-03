@@ -1,6 +1,6 @@
 // Copying a unit to another edition: a new unit under the target, nothing taken out, and a list of what the target does not have.
 import { beforeAll, describe, expect, it } from "vitest";
-import { copyChassisToEdition, copyTargets, copyToEdition, fitToEdition, importEdition } from "./copy-edition";
+import { copyChassisToEdition, copyName, copyTargets, copyToEdition, fitToEdition, importEdition } from "./copy-edition";
 import { runChecks } from "./checks";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
@@ -248,5 +248,19 @@ describe("where a unit may be copied", () => {
     expect(ids(TW)).not.toContain(TW);
     expect(ids(MR)).toContain(TW);
     expect(ids(MR)).not.toContain(MR);
+  });
+});
+
+describe("the name of a copy", () => {
+  it("adds the suffix to a name, and stands alone when the name is empty, so no name has a doubled or trailing space", () => {
+    expect([copyName("TW-1"), copyName(""), copyName("  "), copyName(" TW-1 ")]).toEqual(["TW-1 (copy)", "(copy)", "(copy)", "TW-1 (copy)"]);
+  });
+  it("is what a unit with no model, and an OmniMech with no chassis name, are copied under", () => {
+    const source = plain(TW);
+    source.name = { chassis: "Hammer", model: "" };
+    expect(copyToEdition(source, MR, catalog).record.name).toEqual({ chassis: "Hammer", model: "(copy)" });
+    const chassis = splitRecord({ ...plain(TW), unitType: "omnimech", id: "omni-1" }, ["jj-1", "hs-1"], (() => { let n = 0; return () => `cfg-${++n}`; })());
+    chassis.name = { chassis: "", model: "" };
+    expect(copyChassisToEdition(chassis, MR, catalog).chassis.name.chassis).toBe("(copy)");
   });
 });
