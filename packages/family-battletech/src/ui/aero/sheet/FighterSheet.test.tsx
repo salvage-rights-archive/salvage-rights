@@ -11,6 +11,9 @@ import { MAX_SINKS_DRAWN } from "../../sheet/HeatData";
 import { MAX_BUBBLES_DRAWN, MAX_SI_DRAWN } from "./Diagram";
 import FighterSheet from "./FighterSheet";
 import { weaponLines } from "./facts";
+import { fighterOmni } from "../../../rules/aero-omni";
+import { sabutaiChassis } from "../../../rules/aero-omni-fixtures";
+import { BASE } from "../../../rules/omni-core";
 
 afterEach(cleanup);
 const catalog = await loadCatalog();
@@ -156,4 +159,33 @@ describe("The fighter record sheets", () => {
     // The printed figure keeps the true count.
     expect([...svg.querySelectorAll('[data-area="NO"] text')].map((t) => t.textContent)).toContain("100000000 (1000000000)");
   }, 30_000);
+
+  it("keeps an OmniFighter base's pod space lines between the sheet's name line and its first block, clear of SALVAGE RIGHTS above and the frames below", () => {
+    const base = fighterOmni.resolve(sabutaiChassis(catalog, () => "prime", "tw-tm-so"), BASE);
+    if (!base) throw new Error("no base");
+    const { svg } = drawn(base);
+    const lines = [...svg.querySelectorAll<SVGTextElement>("[data-omni]")];
+    expect(lines).toHaveLength(2);
+    // SALVAGE RIGHTS sits on the baseline 170 and the blocks begin at 220 (a frame's title tab a little above): a 19-unit line's ink runs about 15 above its baseline and 4 below.
+    for (const line of lines) {
+      const y = Number(line.getAttribute("y"));
+      expect(y - 15, line.textContent ?? "").toBeGreaterThanOrEqual(177);
+      expect(y + 4, line.textContent ?? "").toBeLessThanOrEqual(216);
+    }
+  });
+
+  it("keeps the ammunition line of the AeroTech 2 sheets above the heat sink line that follows the inventory", () => {
+    for (const edition of ["aerotech2", "aerotech2-revised"]) {
+      const prime = fighterOmni.resolve(sabutaiChassis(catalog, () => "prime", edition), "prime");
+      if (!prime) throw new Error("no Prime");
+      const { svg } = drawn(prime);
+      const inventory = [...svg.querySelectorAll<SVGTextElement>("[data-inventory] > text")];
+      const ammoLabel = inventory.find((t) => t.textContent.trim() === "Ammo:");
+      const sinks = svg.querySelector<SVGTextElement>("[data-sinks-strip] text");
+      if (!ammoLabel || !sinks) throw new Error("no ammunition or heat sink line");
+      // The heat sink line is 23 units high: its ink starts about 23 above its baseline; the ammunition line's ink ends about 5 below its own.
+      expect(Number(ammoLabel.getAttribute("y")) + 5, edition).toBeLessThan(Number(sinks.getAttribute("y")) - 23);
+      cleanup();
+    }
+  });
 });

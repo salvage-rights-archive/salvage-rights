@@ -20,7 +20,7 @@ export default function SheetHead({ facts, heading, narrow = false }: { facts: P
         {`Built under ${facts.edition}`}
       </text>
       {omniLines.map((line, index) => (
-        <text key={line} data-omni="" x={1670} y={omniLines.length === 1 ? 212 : 199 + index * 18} fontSize={19} fontWeight={index === 0 && facts.omni?.base === true ? 700 : 400} textAnchor="end" fill={INK} {...squeeze(line, 19, 620, true)}>
+        <text key={line} data-omni="" x={1670} y={omniLines.length === 1 ? 207 : 193 + index * 18} fontSize={19} fontWeight={index === 0 && facts.omni?.base === true ? 700 : 400} textAnchor="end" fill={INK} {...squeeze(line, 19, 620, true)}>
           {line}
         </text>
       ))}
