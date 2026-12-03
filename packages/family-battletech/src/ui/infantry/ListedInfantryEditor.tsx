@@ -1,7 +1,7 @@
 // The infantry editor under an edition whose book lists fixed platoon types (BattleTech Master Rules, Revised Edition, p. 61): the player picks one of the book's types, says whether it is trained
 // against 'Mechs and gives its Gunnery. The construction controls (squads, secondary weapon, armor kit, sneak systems, specialties, field guns, the rules level, year and era) are not shown:
 // the book has none of them. The page holds the record's history, as the construction editor does, and every figure is the entry's.
-import { useMemo } from "react";
+import { useMemo, useRef } from "react";
 import { Link } from "react-router";
 import { bvLabel } from "../../data/editions";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
@@ -11,11 +11,13 @@ import { infantryBv, infantryCost } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
 import { platoonDamage, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
 import { NumberField, SelectField, TextField } from "../aero/fields";
+import CopyAction, { CopyNotes } from "../editor/CopyAction";
+import { copyInfantryToEdition } from "../../rules/listed-copy";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
 import ListedEntryField from "../ListedEntryField";
 import ListedFindings from "../ListedFindings";
-import { CLASSIC_HOME, sheetHref } from "./routes";
+import { CLASSIC_HOME, editorHref, sheetHref } from "./routes";
 import { downloadInfantry } from "./storage";
 import type { InfantryStorage } from "./storage";
 import "../aero/aero.scss";
@@ -25,6 +27,7 @@ const money = (n: number): string => n.toLocaleString("en-US");
 const MOTIVE_TITLES: Record<string, string> = { foot: "Foot platoons", motorized: "Motorized platoons", jump: "Jump platoons" };
 
 export default function ListedInfantryEditor({ initial, catalog, storage }: { initial: InfantryRecord; catalog: Catalog; storage: InfantryStorage }) {
+  const headingRef = useRef<HTMLHeadingElement>(null);
   const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
   const ruleset = rulesetOf(record.editionId);
   const units = listedUnits(ruleset);
@@ -50,7 +53,7 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
           <Link className="bt-back" to={CLASSIC_HOME}>
             <span aria-hidden="true">&larr; </span>Your 'Mechs and platoons
           </Link>
-          <h1 tabIndex={-1}>{title || "Unnamed platoon"}</h1>
+          <h1 ref={headingRef} tabIndex={-1}>{title || "Unnamed platoon"}</h1>
           <p className="bt-hint">{`Conventional infantry, as ${ruleset.rules?.name ?? "the edition"} lists it.`}</p>
         </div>
         <div className="bt-actions">
@@ -59,6 +62,7 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
           <button type="button" className="bt-button bt-button--secondary" disabled={!canUndo} onClick={undo}>Undo</button>
           <button type="button" className="bt-button bt-button--secondary" disabled={!canRedo} onClick={redo}>Redo</button>
           <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadInfantry(record); setStatus("Export started."); }}>Export</button>
+          <CopyAction name={title || "this platoon"} record={record} family="infantry" dirty={dirty} make={(target) => copyInfantryToEdition(record, target)} save={(r) => storage.save(r)} hrefOf={editorHref} setStatus={setStatus} />
         </div>
       </header>
       <div className="bt-editor__status">
@@ -67,6 +71,7 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
         <div role="alert" className="bt-problem">{problem}</div>
       </div>
       {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+      <CopyNotes headingRef={headingRef} />
 
       <div className="bt-editor__side">
         <ListedFindings id="inf-rules-heading" findings={findings} />
