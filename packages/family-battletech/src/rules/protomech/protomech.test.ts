@@ -3,7 +3,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { PROTO_MAX_ARMOR_FACTOR, PROTO_STRUCTURE } from "../../data/protomech";
 import { loadCatalog } from "../catalog";
 import type { Catalog } from "../catalog";
-import { ammoKg, armorPoints, engineKg, engineRating, structurePoints, tally } from "./build";
+import { takesPiercing, ammoKg, armorPoints, engineKg, engineRating, structurePoints, tally } from "./build";
 import { checkProto } from "./checks";
 import { offeredEquipment } from "./offered";
 import { protoBattleValue, protoCost } from "./rating";
@@ -181,6 +181,8 @@ describe("the ProtoMech-only items", () => {
     const unit = (extra: Partial<ProtoMount>) => ({ ...record({ tons: 14, mounts: [ac4(extra)] }), mainGun: true });
     const bv = (extra: Partial<ProtoMount>) => protoBattleValue(unit(extra), catalog).offensive.ammunition;
     expect([bv({}), bv({ apShots: 10 })]).toEqual([3, 6]);
+    // The editor offers the count only for the weapons that may use the round.
+    expect([takesPiercing(ac4({})), takesPiercing(mount("u", "ultra-ac-5-clan", "mg")), takesPiercing(mount("s", "srm-2-clan", "t", { tubes: 2 }))]).toEqual([true, false, false]);
   });
 
   it("weighs the magnetic clamp by the tonnage of the ProtoMech and holds it to the torso; the quad melee system is not offered to a biped", () => {
