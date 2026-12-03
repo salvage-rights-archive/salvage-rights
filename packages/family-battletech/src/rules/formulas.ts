@@ -4,6 +4,7 @@
 // a table entry, not a function. The few that read other mounts or a printed band are plain functions. Pure; nothing throws.
 import { bodyOf, engineRatingOf, engineTons } from "./mech";
 import type { Catalog, EquipmentRow } from "./catalog";
+import { HEAT_SINK_RULES } from "../data/chassis";
 import type { MechRecord, Mount } from "./mech";
 
 export type Formula = (row: EquipmentRow, record: MechRecord, catalog: Catalog, mount?: Mount) => number;
@@ -115,6 +116,18 @@ export const FORMULAS: Record<string, Formula> = {
       held += catalog.factsOf(other, record)?.tons ?? 0;
     }
     return ceilHalf(held / 10) || 0; // an empty turret is 0, not -0
+  },
+  // Hand-held weapon (Maximum Tech pp. 79-80): the weight of everything it holds (its weapons, single heat sinks and ammunition), and of the armor it mounts, a sixteenth of a ton a point up to the half ton
+  // (our reading of p. 79: the armor is weighed as a 'Mech's is). What it holds is every mount whose `heldIn` is the weapon's id.
+  "hand-held-tons": (_row, record, catalog, mount) => {
+    if (!mount) return 0;
+    let held = 0;
+    for (const other of record.mounts) {
+      if (other.heldIn !== mount.id) continue;
+      // A single heat sink weighs its ton here; the catalog row carries none, the chassis rule giving the sinks of a 'Mech theirs.
+      held += (other.equipmentId !== null && catalog.byId(other.equipmentId)?.kind === "heat-sink" ? HEAT_SINK_RULES.tonsEach : catalog.factsOf(other, record)?.tons) ?? 0;
+    }
+    return Math.round((held + ceilHalf((mount.amount ?? 0) / 16)) * 1000) / 1000;
   },
   // Armored component (TO:AUE p. 95, Armored Components): half a ton for every slot of the component it armors, at least half a ton. The component is the
   // mount it is linked to; with none linked the item is the minimum.

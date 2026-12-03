@@ -235,6 +235,8 @@ export const BV1_LEVEL_THREE = {
   superchargerIds: ["supercharger-is", "supercharger-clan"],
   /** The null-signature system (p. 92): 0.5 on the defensive movement factor, and its heat added to the maximum potential heat. */
   nullSignature: { ids: ["null-signature-system-is"], factor: 0.5 },
+  /** The hand-held weapon (p. 92): its own BV is what it holds plus its armor times 2, added to the final BV. Catalog id stem. */
+  handHeld: { stem: "hand-held-weapon" },
   /** The armless 'Mech (p. 92): 0.1 on the defensive movement factor, for a design built without arms only. */
   armless: { factor: 0.1 },
   /** The coolant pod (p. 92): 1 for each pod added to the heat sink capacity. */

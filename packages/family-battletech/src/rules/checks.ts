@@ -387,7 +387,7 @@ function heatSinkCheck({ record, catalog }: CheckInput): Finding[] {
   if (count < free) {
     out.push(finding("heat-sinks", "error", `The chassis has ${count} heat sinks; a 'Mech has at least the ${free} heat sinks its engine provides.`, { where, cite: industrialRulesOf(record)?.cites.heatSinks ?? cite }));
   }
-  const sinks = record.mounts.filter((m) => rowOf(catalog, record, m)?.kind === "heat-sink");
+  const sinks = record.mounts.filter((m) => m.heldIn === undefined && rowOf(catalog, record, m)?.kind === "heat-sink");
   const rating = engineRatingOf(record);
   if (isPositive(rating)) {
     // An OmniMech's engine holds only the base's sinks critical-free: every sink a configuration adds takes slots (TechManual p.54).
@@ -1799,6 +1799,21 @@ function optionFindings(record: MechRecord, layout: Layout, catalog: Catalog, ru
   for (const m of record.mounts) {
     const turret = record.mounts.find((t) => t.id === m.linkedTo && [turrets.shoulder.stem, turrets.head.stem, turrets.quad.stem].includes(stemsOf(t)));
     if (turret && splitOf(m)) out.push(finding("level-three", "error", `${m.name} is split between locations, and a turret holds no split weapon.`, { where: { mountId: m.id }, cite: at(turrets.page) }));
+  }
+  // Hand-held weapons (pp. 79-80): one to a 'Mech, carried in a hand, holding weapons, ammunition, single heat sinks, Artemis and TAG alone, in the front arc, with no targeting computer link.
+  const hand = o.handHeld;
+  const hosts = record.mounts.filter((m) => stemsOf(m) === hand.stem);
+  for (const extra of hosts.slice(hand.most)) out.push(finding("level-three", "error", `A 'Mech carries ${String(hand.most)} hand-held weapon; ${extra.name} is one too many.`, { where: { mountId: extra.id }, cite: at(hand.page) }));
+  for (const host of hosts) {
+    const arm = host.location === "LA" || host.location === "RA" ? host.location : undefined;
+    if (arm !== undefined && record.arms?.[arm]?.hand === false) out.push(finding("level-three", "error", `A hand-held weapon needs a hand, and the ${locationName(arm).toLowerCase()} has none.`, { where: { mountId: host.id }, cite: at(hand.page) }));
+    for (const held of record.mounts.filter((m) => m.heldIn === host.id)) {
+      const row = rowOfMount(held);
+      const allowed = row !== undefined && (row.kind === "weapon" || row.kind === "ammunition" || hand.carries.includes(stemsOf(held)));
+      if (!allowed) out.push(finding("level-three", "error", `${held.name} may not be carried in a hand-held weapon; it holds weapons, ammunition, single heat sinks, Artemis and TAG.`, { where: { mountId: held.id }, cite: at(hand.page) }));
+      else if (held.rear === true) out.push(finding("level-three", "error", `${held.name} fires to the front only; a hand-held weapon has no rear arc.`, { where: { mountId: held.id }, cite: at(hand.page) }));
+    }
+    for (const linked of record.mounts.filter((m) => m.linkedTo === host.id && hand.barredLinks.includes(stemsOf(m)))) out.push(finding("level-three", "error", `A hand-held weapon is not linked to ${linked.name}.`, { where: { mountId: linked.id }, cite: at(hand.page) }));
   }
   // Armored components (p. 62): not ammunition (that is CASE's), and a Gauss rifle so armored is not also under CASE.
   const armored = o.armored;

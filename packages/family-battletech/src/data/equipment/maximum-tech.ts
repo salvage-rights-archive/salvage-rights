@@ -35,6 +35,11 @@ export const MAXIMUM_TECH_REVISED_ROWS: EquipmentGroup[] = (["inner-sphere", "cl
     })),
   },
   {
+    // The hand-held weapon (pp. 79-80): one self-contained item for the arm, weighed from what it holds (formula `hand-held-tons`), no slot of the 'Mech's. Its price is twice that of its contents (p. 87), worked out in rules/cost.ts.
+    defaults: { kind: "other", techBase, cite: { book: BOOK, page: 79 }, checked: "page", onlyEditions: [EDITION], units: ["mech"], availability: [{ from: 2100 }], locations: ["LA" as const, "RA" as const], locationsQuad: [] },
+    items: [{ id: `hand-held-weapon-${techBase === "clan" ? "clan" : "is"}`, name: "Hand-Held Weapon", tons: "hand-held-tons", slots: 0 }],
+  },
+  {
     // The utility 'Mech's cargo bay (the Utility Mech Equipment Table, p. 65): a slot for each ton, a utility 'Mech's alone, never with the internal combustion engine. The catalog's cargo rows are a vehicle's under this edition (Master Rules p. 135), so the bay is a row of its own, weighed as the amount chosen.
     defaults: { kind: "other", techBase, cite: { book: BOOK, page: 65 }, checked: "page", onlyEditions: [EDITION], units: ["mech"], availability: [{ from: 2100 }] },
     items: [{ id: `cargo-bay-${techBase === "clan" ? "clan" : "is"}`, name: "Utility 'Mech Cargo", tons: "chosen-tons", slots: "ceil-amount", amount: { unit: "tons", min: 0.5, step: 0.5 } }],
@@ -54,6 +59,8 @@ export const MAXIMUM_TECH_REVISED_LIST: readonly (readonly [id: string, page: nu
   // The BattleMech turrets (p. 63) and the utility 'Mech's equipment (p. 65): the combine, lift hoists and chainsaw, and the cargo bay (p. 64).
   ...page(63, ["battlemech-turret-shoulder-is", "battlemech-turret-shoulder-clan", "battlemech-turret-head-is", "battlemech-turret-quad-is", "battlemech-turret-quad-clan"]),
   ...page(65, ["combine-is", "lift-hoist-is", "chainsaw-is", "cargo-bay-is", "cargo-bay-clan"]),
+  // The hand-held weapon (p. 79).
+  ...page(79, ["hand-held-weapon-is", "hand-held-weapon-clan"]),
   // The Inner Sphere table (p. 85).
   ...page(85, [
     "x-pulse-laser-large-is", "x-pulse-laser-medium-is", "x-pulse-laser-small-is", "vehicular-grenade-launcher-is",

@@ -1279,7 +1279,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
           readOnly={fixedHere}
         />
 
-        <LevelThreePanel record={record} onEdit={edit} readOnly={fixedHere} />
+        <LevelThreePanel record={record} catalog={catalog} onEdit={edit} readOnly={fixedHere} />
 
         <SlotsPanel
           key={panelKey}

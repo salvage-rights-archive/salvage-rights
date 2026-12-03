@@ -36,7 +36,7 @@ export function equipmentItems(record: MechRecord, catalog: Catalog): { items: I
   const items: Item[] = [];
   const unknown: Mount[] = [];
   for (const mount of record.mounts) {
-    if (mount.part) continue;
+    if (mount.part || mount.heldIn !== undefined) continue; // an item carried in a hand-held weapon is valued and priced inside it
     const row = rowOf(catalog, record, mount);
     if (!row) unknown.push(mount);
     else items.push({ mount, row, slots: slotsTaken(mount, record, catalog.factsOf), tons: catalog.factsOf(mount, record)?.tons });

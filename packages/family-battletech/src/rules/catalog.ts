@@ -329,6 +329,10 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}, cha
     const base = mount.equipmentId === null ? undefined : byId.get(mount.equipmentId);
     if (!base) return undefined;
     const row = inEdition(base, record.editionId);
+    // Fractional accounting (Maximum Tech p. 57) counts ammunition by the whole round, a bin of any size taking one slot: the mount's `amount` is its rounds.
+    if (record.levelThree?.fractional === true && row.kind === "ammunition" && row.shotsPerTon !== undefined && mount.amount !== undefined && mount.amount >= 0) {
+      return { tons: Math.round((Math.floor(mount.amount) / row.shotsPerTon) * 100) / 100, slots: 1 } satisfies MountFacts;
+    }
     const whole = resolve(row.tons, row, record, mount);
     const count = mountsRequired(row, record.configuration);
     const tons = whole !== undefined && row.splitWeight && count !== undefined && count > 1 ? whole / count : whole;
