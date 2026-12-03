@@ -163,8 +163,10 @@ has not been seen for a hundred and forty-five years (ch. 45, 97). Fleet intelli
 (ch. 45).
 
 This is the most useful enemy in the setting because it is blank: Torean, technologically ahead in drives, with no
-known port, no supply line, and no stated goal. DeVault calls them "the Harriers of Toree" in the same breath (ch. 45),
-so the Harriers are probably the same fleet under a second name; the uncertainty noted in `12-` §4 stands.
+known port, no supply line, and no stated goal. DeVault calls them "the Harriers of Toree" in the same breath (ch. 45), so the Harriers are probably the same
+fleet under a second name. Ch. 135 has **Void Skimmer** count **four** ark-fleets and tell a cadet that meeting a
+Black Raptor is unlikely, "and if you do I recommend you flee" — so the name, the count and the danger are canon,
+and whether the Harriers is that same fleet stays open in `12-units-and-formations.md` §8.
 
 They matter strategically, not just as colour: a warp drive is the one way to reach a system without going through its
 gate, so a warp-capable enemy can appear behind a defending fleet and hold its own choke points. A campaign can decide what it wants without contradicting canon.

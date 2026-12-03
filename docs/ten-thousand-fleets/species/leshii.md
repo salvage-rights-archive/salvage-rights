@@ -173,9 +173,16 @@ Proposal, not canon:
   correct her (ch. 131), but the story never states it as biology. That "Shaii'eth" is a personal name rather than
   a title; it appears both as C'rise's name and as "our Shaii'eth" (ch. 30, 131).
 - **Open questions for David:** Is every LeShaii a psycher, and does strength vary by family or by training? Can a
-  LeShaii use an imperial mech at all, or only a psionic-interface machine? Does the psychic/cybernetic exclusion
-  apply to them by biology or by choice? What is LeShaii law on reading an unwilling mind, and who enforces it?
-  Are there LeShaii who reject telepathy, and what happens to them?
+  LeShaii use an imperial mech at all, or only a psionic-interface machine (**partly answered**: ch. 135 has C'rise
+  told "You're the test case for every LeShaii pilot who comes after you", so LeShaii pilots are a coming category
+  and not a single exception — nothing yet says whether any of them can fly an imperial chassis)? Does the
+  psychic/cybernetic exclusion apply to them by biology or by choice? What is LeShaii law on reading an unwilling
+  mind, and who enforces it? Are there LeShaii who reject telepathy, and what happens to them?
+
+**Settled from the capture since this list was written.** Not a question on this list, but fixed by ch. 135: Void
+Skimmer counts **four** Torean ark-fleets, which is the figure the species doc uses. And ch. 74's jammer is the
+one piece of technology shown to beat a LeShaii mind, at the cost of a nosebleed to the psychic (ch. 75) — recorded
+in `05-pilots-and-crew.md` §3 rather than here.
 
 ## 10. Chapter index
 

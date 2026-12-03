@@ -198,12 +198,14 @@ Admiral (Nakagami); Vice Admiral (Madine); Colonel (Lee Ascania, marines). The R
 
 - **Excluded as advertising:** *Terminal Fleet*, *Rough Company*, *The Corps*, *Imperial Immortal Legion* and the
   various legionnaire blurbs are featured-story text, not David's setting.
-- **Uncertain:** whether the missing fourth ark-fleet is the Black Raptor Fleet or a separate formation —
-  ch. 45 mentions both the fourth fleet and "the Harriers of Toree" in the same breath. Vee Nightjar's surname
-  shows Torean surnames are ark-fleet names, but only Nightjar and Black Raptor are named so far.
+- **Partly settled:** there are **four** ark-fleets, and the fourth is the **Black Raptor** one — ch. 135 has Void
+  Skimmer correct a cadet: "Four," the surnames "merely mark which ark-fleet we were born in", and meeting a Black
+  Raptor is unlikely but worth fleeing. Ch. 45 had already named the fleet that refused to join and kept its warp
+  drives. What stays open is whether DeVault's **"Harriers of Toree"** (ch. 45) is that fleet under a second name or
+  a separate formation — `06-threats.md` §5 carries the same question.
 - **Not stated:** company, regiment, brigade and division sizes; whether the Guard has numbered companies;
   whether house guards have standing 'Mech strength beyond a single squad.
-- **Open for David:** the four ark-fleet names; the Guard's establishment; and whether the ch. 103 structure
+- **Open for David:** the two ark-fleet names still unknown (four exist, and Nightjar and Black Raptor are named); the Guard's establishment; and whether the ch. 103 structure
   holds across member peoples or is imperial-fleet only.
 - **Carried open from the court martial (ch. 67):** whether a cadet separated from service can actually be made to pay a fine "equal to the imperium's investment in his neural lace", and by what process. Recorded as open; the story has not answered it.
 - **Carried open from the court martial (ch. 67):** what a panel's opinion entered in an officer's personnel file does to a career. Vijay Iyer and Lieutenant Commander Libby both carry one, and no chapter yet says what it costs either of them.

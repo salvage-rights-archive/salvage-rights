@@ -150,8 +150,17 @@ Proposal, not canon:
   readings fit the text, and the story never states it outright. That the ark-fleets are the whole Torean
   population; the text says three fleets are in the Imperium, not that no Toreans live elsewhere.
 - **Open questions for David:** What was the home world called, and when was it lost? How many ark-ships are in a
-  fleet? Is there a Torean psychic tradition, or are they as mind-blind as humans? What does the Covenant of Toree
-  actually require of a believer? Does the Black Raptor Fleet still exist, and would it be hostile?
+  fleet? What does the Covenant of Toree actually require of a believer (**partly answered**: ch. 135 names it a
+  faith — "cleave to the Covenant of Toree" — beside the Progenitors, the Chorus of Alu and Christ the Universal
+  Redeemer; its requirements are unstated)? Does the Black Raptor Fleet still exist, and would it be hostile
+  (**partly answered**: ch. 135's Void Skimmer confirms **four** ark-fleets and says a Black Raptor is unlikely to
+  be met but "if you do I recommend you flee", which settles the name and the danger and not the fleet's survival)?
+
+**Settled from the capture since this list was written.** **Toreans are not psychic.** Ch. 88 has Cassie call the
+LeShaii "the first race of psychers to ever join the imperium", and ch. 74 has Yarborough speak of "our new LeShaii
+citizens" — so the LeShaii are the newest member people, and if they are the first psychics there was no Torean
+tradition before them. Ch. 135 also fixes the count at four ark-fleets, which `12-units-and-formations.md` §8 now
+records alongside the open question of the Harriers alias.
 
 ## 10. Chapter index
 

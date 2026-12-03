@@ -159,9 +159,14 @@ Proposal, not canon:
 - **Inferred:** that the five-member council is the standard ringworld government rather than one world's custom —
   only Stellar Abyss is shown. That "Alu" is the original home world rather than another ringworld.
 - **Open questions for David:** Is Alu a planet, a ringworld, or a founding myth? How many Alu'kan live on the
-  ringworlds versus off them? Are there Alu'kan psychics, or is telepathy exclusively LeShaii? What does the Chorus
-  of Alu teach, and how does it differ from the Church of the Progenitors? Does an Alu'kan need a custom cockpit
-  for every mech class?
+  ringworlds versus off them? What does the Chorus of Alu teach, and how does it differ from the Church of the
+  Progenitors (**partly answered**: ch. 135 names it in the fleet memorial — "sing with the Chorus of Alu" — beside
+  the Progenitors, the Covenant of Toree and Christ the Universal Redeemer, so it is a faith and not a custom; what
+  it teaches is still unstated)? Does an Alu'kan need a custom cockpit for every mech class?
+
+**Settled from the capture since this list was written.** **Alu'kan are not a psychic people.** Ch. 88 has Cassie
+call the LeShaii "the first race of psychers to ever join the imperium", which rules out any member people before
+them, so the question of Alu'kan psychics is answered in the negative rather than left open.
 
 ## 10. Chapter index
 
