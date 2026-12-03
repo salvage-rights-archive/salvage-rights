@@ -10,7 +10,7 @@ import { DEFAULT_LEVEL, levelAtLeast } from "../levels";
 import { partPrototype, partSpans } from "../time";
 import { own } from "../walk";
 import type { MechRecord } from "../mech";
-import { rulesetOf } from "../../data/rulesets";
+import { reachesListed, rulesetOf } from "../../data/rulesets";
 import { vehicleRulesOf } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 
@@ -38,12 +38,26 @@ export function equipmentOffered(row: EquipmentRow, record: VehicleRecord, catal
 }
 
 /** Whether the record's edition lets a vehicle have the part: always, unless its book lists the vehicle parts (`EditionVehicleRules`: motive types, engines, armor). */
-export const partInBook = (list: "motives" | "engines" | "armor", key: string, record: Pick<VehicleRecord, "editionId">): boolean => vehicleRulesOf(record)?.[list].includes(key) !== false;
+export const partInBook = (list: "motives" | "engines" | "armor", key: string, record: Pick<VehicleRecord, "editionId"> & Partial<Pick<VehicleRecord, "rulesLevel">>): boolean => {
+  const book = vehicleRulesOf(record);
+  if (book === undefined || book[list].includes(key)) return true;
+  // The engines and armor of the Combined Tables of Maximum Tech (pp. 58, 75), from Level Three on: a record below that level has the book's own parts, and one already using a part keeps it visible (the check says its level).
+  const l3 = book.levelThree;
+  const named = list === "engines" ? Object.keys(l3?.engines ?? {}) : list === "armor" ? (l3?.armor ?? []) : [];
+  return named.includes(key) && reachesPart(list === "engines" ? "engine" : "armor", key, { editionId: record.editionId, rulesLevel: record.rulesLevel });
+};
+
+/** Whether the record's level reaches the book list that holds an engine or armor type of Maximum Tech (Level Three); always for the book's own parts. */
+const reachesPart = (kind: "engine" | "armor", key: string, record: Pick<VehicleRecord, "editionId"> & Partial<Pick<VehicleRecord, "rulesLevel">>): boolean => reachesListed("part", `${kind}:${kind === "engine" ? (vehicleRulesOf(record)?.levelThree?.engines[key]?.listedAs ?? key) : key}`, rulesetOf(record.editionId), record.rulesLevel);
+
+/** Whether the engine is one a vehicle may have in some book of the edition: a vehicle engine of the tables, or one of Maximum Tech's Combined Engines Table. */
+export const engineKnown = (key: string, record: Pick<VehicleRecord, "editionId">): boolean => VEHICLE_ENGINES.some((e) => e.id === key) || Object.hasOwn(vehicleRulesOf(record)?.levelThree?.engines ?? {}, key);
 
 /** A part in the vehicle's tables: an ICE engine has no dates (TechManual p. 101 allows it to every vehicle), the rest follow the Classic part rules. */
 export function enginePossible(key: string, record: VehicleRecord, everything = false): boolean {
-  if (!VEHICLE_ENGINES.some((e) => e.id === key) || !partInBook("engines", key, record)) return false;
-  return key === "ice" || partAvailable("engine", key, subjectOf(record), everything);
+  if (!engineKnown(key, record) || !partInBook("engines", key, record)) return false;
+  // The large internal combustion engine has no part of its own in the edition list: it is offered where the large engine is (Maximum Tech p. 58, the same table).
+  return key === "ice" || partAvailable("engine", vehicleRulesOf(record)?.levelThree?.engines[key]?.listedAs ?? key, subjectOf(record), everything);
 }
 export function armorPossible(key: string, record: VehicleRecord, everything = false): boolean {
   if (!VEHICLE_ARMOR.some((a) => a.id === key) || !partInBook("armor", key, record)) return false;
@@ -55,7 +69,8 @@ const partLabel = (record: VehicleRecord, name: string, dated: () => string): st
 
 /** Select options: the engines the record may use, and its own even when it may not. */
 export function engineChoices(record: VehicleRecord): [string, string][] {
-  return VEHICLE_ENGINES.flatMap(({ id }): [string, string][] => {
+  const ids = [...VEHICLE_ENGINES.map((e) => e.id), ...Object.keys(vehicleRulesOf(record)?.levelThree?.engines ?? {})];
+  return ids.flatMap((id): [string, string][] => {
     const row = own(ENGINE_TYPES.types, id) ? ENGINE_TYPES.types[id] : undefined;
     if (!row || !(enginePossible(id, record) || id === record.engine.type)) return [];
     const phase = id === "ice" ? "production" : partPhase(row, record);
