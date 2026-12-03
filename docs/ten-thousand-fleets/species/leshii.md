@@ -68,7 +68,11 @@ she has never tried. **The pairing is a split, recorded and not reconciled:** ch
 factor turn five or six metres into five kilometres, ch. 99 has ten or twenty metres become one or two
 hundred.
 - **Permission.** The LeShaii agreed not to pry without permission as a condition of joining the Imperium (ch. 7).
-  Imperial law on telepathic use is still being written and debated in the senate during the story (ch. 66).
+  Imperial law on telepathic use is still being written and debated in the senate during the story (ch. 66). Ch. 103 is the line drawn in the field:
+  Cassie's reading is that C'rise may stand beside the commandant listening "as long as she's only passively
+  receiving, not digging through his mind" — "And it isn't like we're in a courtroom at the moment." Marlowe keeps
+  C'rise at her side through an interview with Doctor Tecuatl and tells her to report anything else she notices; the
+  scientist calls it "an invasion of privacy" and threatens lawyers, and gets no answer but the holster strap.
 - **Shielding.** Telepathy can be defended against, and C'rise teaches it. Cassie spends months learning to
   discipline her mind (chs. 30, 47, 88). This is the in-setting answer to "why doesn't the psycher just read everyone".
   The lessons begin in ch. 47, and C'rise teaches the whole dormitory rather than one cadet: awake first, because
@@ -93,7 +97,10 @@ hundred.
   stun sentients rather than kill (ch. 100, 102, 112, 130). Ch. 102 is the wave in battle: it stuns the death
   root — tendrils limp, roots recoiling "as if burned" — and it is indiscriminate, taking Arc at his harness
   and leaving Kievit swinging at nothing while Cassie hunts an enemy that is not there; C'rise, who threw it, is
-  untouched. It buys the squad half a kilometre and no more.
+  untouched. It buys the squad half a kilometre and no more. Ch. 103 is C'rise's own account of what she did:
+  "It's - like an instinct. An old one, for self-defense. When you get cornered, you just push out everything
+  you're feeling, all at once, and hopefully whatever's hunting you gets scared and goes away" — untrained,
+  indiscriminate, and embarrassing to her afterwards, which is why she apologises for it before anyone asks.
 - **Collective trauma.** Enough traumatised LeShaii together can produce a psychic event that acts like a weapon —
   a nightmare born of a fleeing population that broke an invading army (ch. 117). It needs many LeShaii and a
   species that is already psychic (ch. 112). This is also why LeShaii refugees are dispersed across the Imperium

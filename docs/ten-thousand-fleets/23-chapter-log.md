@@ -4919,3 +4919,144 @@ note about the climax of volume three), the mid-chapter advertisement (the same 
 dramatis personae's annotations — "Burninating the peasants. I mean vines. AI: Iceni", "Unfortunately will
 be doing more meditation in the future. AI: Lyra", "Impeccable timing. AI: Amarok", "Slightly traumatized.",
 "Did the thing! AI: Whisper", "Wave of psychic mutilation technique, unlocked."
+
+## Chapter 103 — A Question of Sentience
+
+**Stated.** 21 August 2848, headed "The Snarl, Vidako" — the same date as chs 100 and 102: the clear-up
+after the rescue, and the interview that follows it. Arc's POV.
+
+**The count.** Waiting to be cut out of the rock gives Arc time to count the force that saved him:
+"Commandant Marlowe had brought a full-strength platoon, which by imperial fleet standards worked out to
+sixteen mechs, organized into four squads of four machines each." The chapter then gives the fleet's
+organisation whole. A single 'Mech is reckoned equal to a three-man marine cell, the smallest marine unit;
+four cells to a squad means twelve marines stand at the same level on a force chart as four 'Mechs; and
+units "didn't generally mix until the company level", where a 'Mech platoon may be supported by a platoon of
+infantry, another of ground vehicles "such as grav-tanks", and a third of Sakers. In space it works
+differently again: Kestrels and Leviathans "deployed in wings instead of squads and operated in conjunction
+with a carrier battle group".
+
+**Sixteen do in minutes what four could not.** Marlowe brought no marines: every machine either had built-in
+thrusters "like the Outriders and the Revenant Wolf itself" or came down on a low-altitude drop pack. Within
+minutes the growth was burning under a Janissary's flame, "the burning remnants of scarlet, narcotic flowers
+drifting on the wind", and Arc finds it "jarring to see the organism which had put four mechs on the run
+devastated so thoroughly by sixteen". He talks himself round: the platoon came in fresh and fully loaded,
+and almost half its machines out-tonned the Tyros — "the single Culverin alone… weighed as much as two
+training mechs" — sitting "a full thirty klicks away, on top of a high bluff", which Iceni has tagged and
+mapped among the allied contacts.
+
+**Mech-envy.** "If either Cassie or I had been in Lady Ren," Arc complains, "we'd have been able to fight
+our way out." Iceni agrees, and puts it better than he does: "Going from that mech back to a Tyro was like
+trading in a Zuran silk dress for a burlap rice sack." Arc apologises for putting her through it, and laughs
+at his own joke — the AI who "not only never worn a dress, but didn't even have her own body".
+
+**The clear-up.** Marlowe sets the terms from the Revenant Wolf: "I want everything within half a klick
+burned back. No roots left", then a patrol, then "get your squad moving rocks". It takes more than an hour,
+three Tyros and an Outrider setting their weapons aside to lift one rock at a time and stack them, before
+Arc and Cassie can walk their machines out of the shattered gap. Abioye Taiwo's Gamma Squad takes the
+perimeter and packets of zombie-fly repellent are dumped into every place a fire is still burning. Arc sets
+the truck he carried down beside the other two — "a line of crumpled, broken vehicles which had somehow
+managed to stay in one piece just long enough to preserve the lives of those inside" — and climbs down to
+his squad.
+
+**The squad on its feet.** "What a clusterfuck," Kievit says. "I should have listened when they told me you
+were bad luck, Sandhurst. I think you need a nickname. Bad News Sandhurst?" It is the first call sign anyone
+offers Arc in the sweep. Cassie changes the subject — "What was that you did, C'rise? When you basically
+flattened everyone?" — and C'rise explains it as instinct, "an old one, for self-defense": "When you get
+cornered, you just push out everything you're feeling, all at once, and hopefully whatever's hunting you
+gets scared and goes away." Cassie reduces it to "She squirted us with psycher-ink. Like an octopus", and
+the three of them are left "half bent over, laughing so hard they could barely catch a breath" while C'rise
+looks like someone who has just had her favourite dress ruined.
+
+**The interview.** Doctor Seung's medics saw all three trucks open — "the frames were too crumpled for the
+doors to be opened normally" — and Marlowe comes out of the Revenant Wolf in a Vidakan jungle-cammo
+jumpsuit, hair braided back and a flechette pistol on her hip. Doctor Tecuatl identifies himself as head of
+bioprospecting expedition three and thanks her; asked what he was doing in the Snarl, he hesitates and asks
+to talk "face to face" rather than on an open channel, and Cassie reads it at once: "That right there sounds
+like politics." C'rise reads it further — "He wants her to move on and not ask questions" — and after Arc
+talks her into walking over, Marlowe announces she will quarantine and examine the samples. What follows is
+the chapter's spine: Tecuatl's claim of Medisynth property, Marlowe's "I might as well be God come down to
+earth", the holster strap unbuttoned as a "precaution", and the threat that settles it — the trucks left
+where they stand for "Cadet de Ligne" to "target the trucks with her missiles and sterilize the whole area".
+
+**The confession.** "There's hundreds of millions of credits worth of specimens in those trucks!" Tecuatl
+says, and then, "We went into the Snarl to get a root node." Kievit has never heard of one. Death root, he
+explains, spreads by **rhizomes**, "like Terran bamboo", running beneath the jungle floor and sending up
+shoots; it also has "certain characteristics of an epiphyte, like some types of figs that can climb along
+other trees, rock faces, or structures and drop roots down to the ground", which is why it is so hard to
+kill. The colonies nearer the city are all juvenile. "No one has ever recovered a mature root node. Until
+now" — and the mature ones "behave more like animals than the type of plants we're used to… They react to
+threats. They hunt prey. The Snarl mostly ignored us until we actually extracted the root node. Then…
+everything went crazy." C'rise cannot let that pass: "You basically dug into the ground and ripped out one
+of its eyes," she says. "Of course it fought back." Tecuatl's answer is that it "isn't sapient… still a
+plant".
+
+**The verdict and the deal.** Marlowe's summary is that the team "wounded a big, ferocious predator and then
+couldn't handle the consequences when it fought back", and her one regret is that she cannot apologise —
+"Not to you. To the death root." The deal: the team keeps all its samples but the root node, which stays
+where it grew; and she will recommend to Rear Admiral Townshend that the species "be re-evaluated by a team
+of imperial scientists, with at least one LeShaii consultant, for sentience", asking him and Duke Montalban
+to forbid any further experimentation on or harvesting of death root colonies until then.
+
+**Matched already.** The force structure itself (`12-` §1 already cites ch. 103 for the platoon, the cell
+and the wing); Tecuatl's full name and "head of bioprospecting expedition three" (`22-`); the psycher-ink
+and the octopus (`species/leshii.md` §3); the Culverin's 70 tonnes (`02-`, `21-`); the Revenant Wolf, drop
+packs and Sakers (`07-` §2); Marlowe as commandant (`22-`); Seung and the corpsmen (`22-`).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+
+| --- | --- | --- |
+
+| **The force chart, completed** | Company level, where infantry, grav-tanks and Sakers first mix, and wings in space | `12-` §1 |
+
+| **The Muster platoon, counted** | Full-strength is sixteen; no marines; thrusters or drop packs; a Culverin on a bluff | `12-` §3 |
+
+| **"Bad News Sandhurst"** | Kievit's proposal, the first call sign offered to Arc | `12-` §3 |
+
+| **The rhizome and the fig** | Bamboo-like spread and epiphyte climbing, which is why it cannot be eradicated | `06-` §2, `13-` |
+
+| **Mature colonies** | The ones that hunt; the juveniles nearer the city do not | `06-` §2, `13-` |
+
+| **The root node** | The extraction as a wound — "ripped out one of its eyes" | `06-` §2, `13-` |
+
+| **Sixteen against four** | The relief's work on the organism that ran a squad off | `06-` §2 |
+
+| **Sentience, officially** | A re-evaluation with a LeShaii consultant, and a ban asked for | `06-` §2, `11-` §4 |
+
+| **The Culverin's thirty klicks** | Fire support at the distance promised Doctor Seung, not a firing position | `07-` §9 |
+
+| **The Culverin's mass again** | "As much as two training mechs" | `02-` |
+
+| **Passive reading** | The legal line in the field, and Marlowe using C'rise as a detector | `species/leshii.md` §3 |
+
+| **The instinct** | C'rise's own account of the wave, and her apology for it | `species/leshii.md` §3 |
+
+| **The confession** | The root node, the samples, "still a plant" | `22-` |
+
+| **Marlowe in the field** | Cammo, the pistol, "God come down to earth", the bluff | `22-` |
+
+| **Arc's mech-envy** | Lady Ren and the Zuran silk dress | `22-`, `12-` §8 |
+
+| **De Ligne's bluff** | Named as the pilot who would fire on the trucks | `22-` |
+
+| **Seung's saw** | Three grav-trucks opened because the doors would not | `22-` |
+
+| **Townshend's rank** | "Admiral" once, "Rear Admiral" twice, in one chapter | `22-` |
+
+| **Bioprospecting policy** | Emergency authority, quarantine, and the ban | `11-` §4 |
+
+**Open, filed where the docs keep them.** Whether death root is sentient and whether the ban holds (`06-`
+§8, new): Marlowe's recommendation is a request to Townshend and Duke Montalban, and no chapter shows either
+answering. Who flies Lady Ren (`12-` §8, new): ch. 103 has Arc speaking of it as a machine he could have
+been in, while the docs also carry it as Cassie's Sabran refit and, at ch. 112, as Marlowe's. Nothing else
+is filed.
+
+**Not added.** The author's notes (the *Coin and Steel* blurb at the top of the capture, the welcome to
+Tomáš Vrbacký, Christian, aa b, Matt O'Connor, robin, Ownmatec, Elysus and B0scakes, Patreon at chapter 123
+and the twenty-chapter lead, the Discord, the mech link and Victor Yanez's art, and "These are the kind of
+scientists who would 100% build Jurassic park"), the mid-chapter advertisement (the same *Coin and Steel*
+text), and the dramatis personae's annotations — "Experiencing mech-envy. AI: Iceni", "Can spot people doing
+shady stuff a mile away. AI: Lyra", "Absolutely zero tolerance for these scientist's crap. AI: Amarok", "Has
+never in his life done anything wrong. Ever.", "Has proposed the first call sign... we'll see if it sticks",
+"Walking lie detector", "Did the thing! AI: Whisper".

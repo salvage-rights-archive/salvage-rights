@@ -14,7 +14,9 @@ on ch. 24's side, knocking a plate off a Tyro's upper torso "from sixteen meters
 against one. A T-3 Tyro is 35 tonnes, 16 m tall, carries four light
 hardpoints, two autocannon, two light lasers, four solid-state batteries, and RSiNC light armour. An Outrider stands eighteen metres, about two metres taller than a Tyro (ch. 97), on integrated fuel tanks and vectoring nozzles. A
 Culverin is 70 tonnes and a Kestrel is 80 tonnes, with eight battery packs and eight tonnes of
-thruster fuel. Mass explains why a Culverin cannot carry a Kestrel's thruster package, and why a
+thruster fuel. Ch. 103 weighs the Culverin from the cockpit: the one on the bluff "weighed as much as two
+training mechs", which is two Tyros at 35 tonnes each. Mass explains why a Culverin cannot carry a Kestrel's
+thruster package, and why a
 warship's spinal cannon is not an option on a 35-tonne chassis. It also gives players a familiar
 budget: tonnes in, unit out.
 
