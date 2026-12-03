@@ -279,12 +279,98 @@ describe("the turret (pp. 128-129)", () => {
 });
 
 describe("minimum ammunition (p. 128 sends the reader to p. 120)", () => {
-  it("is a ton a bin, half a ton for a machine gun, citing the book", () => {
-    const tank = (mounts: [string, string, number?][]) => under({ motive: "tracked", tons: 30, cruise: 3 }, mounts);
-    const small = said(tank([["f", "ac-5-is"], ["body", "ammo-ac-5-is", 0.5]]), "equipment", "error");
-    expect(small.map((f) => f.message)).toEqual(["ammo-ac-5-is is a bin of 0.5 tons; a bin of this ammunition is at least 1 ton."]);
+  const tank = (mounts: [string, string, number?][], patch: Partial<VehicleRecord> = {}) => under({ motive: "tracked", tons: 30, cruise: 3, ...patch }, mounts);
+  const ammoErrors = (record: VehicleRecord) => said(record, "minimum-ammo", "error");
+  it("is a ton of ammunition for each kind of weapon, half a ton for a machine gun, citing the book", () => {
+    const small = ammoErrors(tank([["f", "ac-5-is"], ["body", "ammo-ac-5-is", 0.5]]));
+    expect(small.map((f) => f.message)).toEqual(["Autocannon/5 in the Front has only 0.5 tons of ammunition; Master Rules, Revised asks at least 1 ton for each kind of weapon that uses it."]);
     expect(small[0]?.cite).toEqual({ book: BOOK, page: 120 });
-    expect(said(tank([["f", "machine-gun-is"], ["body", "ammo-machine-gun-is", 0.5]]), "equipment", "error")).toEqual([]);
+    expect(small[0]?.where).toEqual({ mountId: "m0" });
+    expect(ammoErrors(tank([["f", "machine-gun-is"], ["body", "ammo-machine-gun-is", 0.5]]))).toEqual([]);
+    // No bin at all is the same error, worded for none.
+    expect(ammoErrors(tank([["f", "ac-5-is"]])).map((f) => f.message)).toEqual(["Autocannon/5 in the Front has no ammunition; Master Rules, Revised asks at least 1 ton for each kind of weapon that uses it."]);
+  });
+  it("counts the bins of a kind together (a class of ammunition is one item, p. 126), not one by one", () => {
+    // 0.5 + 0.5 of AC/5 ammunition make the ton; 0.4 + 0.4 do not.
+    expect(ammoErrors(tank([["f", "ac-5-is"], ["body", "ammo-ac-5-is", 0.5], ["body", "ammo-ac-5-is", 0.5]]))).toEqual([]);
+    expect(ammoErrors(tank([["f", "ac-5-is"], ["body", "ammo-ac-5-is", 0.4], ["body", "ammo-ac-5-is", 0.4]])).map((f) => f.message[0])).toEqual(["A"]);
+    // Two AC/5 share one ton, as the book asks a ton for each kind however many guns.
+    expect(ammoErrors(tank([["f", "ac-5-is"], ["l", "ac-5-is"], ["body", "ammo-ac-5-is", 1]]))).toEqual([]);
+  });
+  it("counts a half-ton machine gun bin for the machine gun, and asks nothing of a one-shot launcher", () => {
+    expect(ammoErrors(tank([["f", "machine-gun-is"], ["body", "ammo-machine-gun-half-is", 0.5]]))).toEqual([]);
+    expect(ammoErrors(tank([["f", "lrm-10-os-is"], ["f", "srm-4-os-is"]]))).toEqual([]);
+    expect(said(tank([["f", "lrm-10-os-is"]]), "equipment", "warning")).toEqual([]);
+  });
+  it("shares special munitions among the classes as the 'Mech check does, a bin to one kind at most", () => {
+    // Armor-piercing rounds (a ton) fill for the AC/5 that has no standard bin; the AC/10 is still short.
+    const two = tank([["f", "ac-5-is"], ["f", "ac-10-is"], ["body", "ammo-armor-piercing-is", 1]]);
+    expect(ammoErrors(two)).toHaveLength(1);
+    // Two bins of them cover both.
+    expect(ammoErrors(tank([["f", "ac-5-is"], ["f", "ac-10-is"], ["body", "ammo-armor-piercing-is", 1], ["body", "ammo-armor-piercing-is", 1]]))).toEqual([]);
+    // Thunder rounds name the LRM launchers they feed: they cover an LRM-10 with no standard bin, and not an SRM or an autocannon.
+    expect(ammoErrors(tank([["f", "lrm-10-is"], ["body", "ammo-thunder-is", 1]]))).toEqual([]);
+    expect(ammoErrors(tank([["f", "srm-4-is"], ["body", "ammo-thunder-is", 1]]))).toHaveLength(1);
+    expect(ammoErrors(tank([["f", "ac-5-is"], ["body", "ammo-thunder-is", 1]]))).toHaveLength(1);
+  });
+  it("replaces the old bin-by-bin error and the no-ammunition warning under the edition alone", () => {
+    const bare = tank([["f", "ac-5-is"], ["body", "ammo-ac-5-is", 0.5]]);
+    expect(said(bare, "equipment", "error")).toEqual([]);
+    expect(said(tank([["f", "ac-5-is"]]), "equipment", "warning")).toEqual([]);
+    const current = build(TW, { motive: "tracked", tons: 30, cruise: 3 }, [["f", "ac-5-is"], ["body", "ammo-ac-5-is", 0.5]]);
+    expect(said(current, "equipment", "error").map((f) => f.message)).toEqual(["ammo-ac-5-is is a bin of 0.5 tons; a bin of this ammunition is at least 1 ton."]);
+    expect(said(current, "minimum-ammo")).toEqual([]);
+    expect(said(build(TW, { motive: "tracked", tons: 30, cruise: 3 }, [["f", "ac-5-is"]]), "equipment", "warning").map((f) => f.message)).toEqual(["Autocannon/5 has no ammunition on the unit."]);
+  });
+});
+
+describe("Artemis IV on a vehicle, all or none for each class of launcher (p. 131)", () => {
+  const tank = (mounts: [string, string, number?][]) => under({ motive: "tracked", tons: 75, cruise: 3 }, mounts);
+  const artemis = (record: VehicleRecord) => said(record, "artemis", "error");
+  it("is an error for an LRM launcher without it when another LRM launcher has it", () => {
+    // The Artemis in the front serves the LRM-10 there; the LRM-15 in the left side has none.
+    const found = artemis(tank([["f", "lrm-10-is"], ["f", "artemis-iv-is"], ["l", "lrm-15-is"]]));
+    expect(found.map((f) => f.message)).toEqual(["lrm-15-is in the Left Side has no Artemis IV, but the other LRM launchers do; Master Rules, Revised has every launcher of a class carry it or none."]);
+    expect(found[0]?.cite).toEqual({ book: BOOK, page: 131 });
+    expect(found[0]?.where).toEqual({ mountId: "m2" });
+  });
+  it("takes one Artemis for one launcher: a second launcher in the same place needs its own", () => {
+    expect(artemis(tank([["f", "lrm-10-is"], ["f", "lrm-10-is"], ["f", "artemis-iv-is"]])).map((f) => f.where)).toEqual([{ mountId: "m1" }]);
+    expect(artemis(tank([["f", "lrm-10-is"], ["f", "lrm-10-is"], ["f", "artemis-iv-is"], ["f", "artemis-iv-is"]]))).toEqual([]);
+  });
+  it("lets each class decide for itself, and finds nothing where none has it", () => {
+    expect(artemis(tank([["f", "lrm-10-is"], ["f", "artemis-iv-is"], ["l", "srm-4-is"]]))).toEqual([]);
+    expect(artemis(tank([["f", "lrm-10-is"], ["l", "lrm-15-is"]]))).toEqual([]);
+    expect(artemis(tank([["f", "lrm-10-is"], ["f", "artemis-iv-is"], ["l", "lrm-15-is"], ["l", "artemis-iv-is"]]))).toEqual([]);
+  });
+  it("is quiet under the current editions, which this slice leaves as they were", () => {
+    const current = build(TW, { motive: "tracked", tons: 75, cruise: 3 }, [["f", "lrm-10-is"], ["f", "artemis-iv-is"], ["l", "lrm-15-is"]]);
+    expect(said(current, "artemis")).toEqual([]);
+  });
+});
+
+describe("rules of a later book are not said under the edition (the book names neither the item nor the rule)", () => {
+  it("says only that the item is not in the book, not Tactical Operations' rule for it", () => {
+    // An armored motive system on a VTOL, a drop chute on a 120-ton tank and a VTOL jet booster on a tank each break a rule of Tactical Operations, which this book does not have.
+    const vtol = under({ motive: "vtol", tons: 20, cruise: 5 }, [["f", "armored-motive-system-is"]]);
+    expect(said(vtol, "type")).toEqual([]);
+    expect(said(under({ motive: "tracked", tons: 100, cruise: 3 }, [["f", "reusable-vdc-standard-is"]]), "type")).toEqual([]);
+    expect(said(under({ motive: "tracked", tons: 20, cruise: 3 }, [["f", "vtol-jet-booster-is"]]), "type")).toEqual([]);
+    expect(errors(vtol).some((f) => f.message.includes("is not in Master Rules, Revised"))).toBe(true);
+    // Under Total Warfare the rule still stands.
+    expect(said(build(TW, { motive: "vtol", tons: 20, cruise: 5, year: 3075 }, [["f", "armored-motive-system-is"]]), "type", "error")).toHaveLength(1);
+  });
+  it("leaves hardened and vehicular stealth armor to the not-in-the-book error, and modular armor without its notes", () => {
+    for (const type of ["hardened", "vehicular-stealth"]) {
+      const found = said(under({ motive: "vtol", tons: 20, cruise: 5, armor: { type, tons: 0, points: {} } }), "armor", "error");
+      expect(found.map((f) => f.message.replace(/^.* armor is /, "")), type).toEqual(["not in Master Rules, Revised, so a vehicle built under that book may not wear it."]);
+    }
+    expect(said(under({ motive: "tracked", tons: 30, cruise: 3 }, [["f", "modular-armor-is"]]), "armor")).toEqual([]);
+    expect(said(build(TW, { motive: "tracked", tons: 30, cruise: 3, year: 3100 }, [["f", "modular-armor-is"]]), "armor").length).toBeGreaterThan(0);
+  });
+  it("has no WiGE minimum of Cruising MP to say, the type being an error already", () => {
+    expect(said(under({ motive: "wige", tons: 20, cruise: 3 }), "engine", "error")).toEqual([]);
+    expect(said(build(TW, { motive: "wige", tons: 20, cruise: 3 }), "engine", "error")).toHaveLength(1);
   });
 });
 
