@@ -48,10 +48,17 @@ describe("a tank with a turret and a rear weapon, by hand (the Von Luckner, p. 1
   it("works the Defensive Battle Rating: armor once, half the structure, the type modifier and the movement factor", () => {
     const tank = vonLuckner();
     expect(line(tank, "Armor factor")).toBe(176);
-    expect(line(tank, "Structure points")).toBe(20);
+    expect(line(tank, "Half the structure points")).toBe(20);
     expect(line(tank, "Vehicle type modifier")).toBe(0.8);
     expect(line(tank, "Defensive movement factor")).toBe(1.2);
     expect(vehicleBattleValue1(tank, catalog).defensive).toBe(188.16);
+  });
+  it("words its steps plainly: half the structure points, and a speed in MP with its kind", () => {
+    const lines = vehicleBattleValue1(vonLuckner(), catalog).lines;
+    const step = (label: string) => lines.find((l) => l.label === label);
+    expect([step("Half the structure points")?.note, step("Speed factor")?.note]).toEqual(["40 / 2", "5 MP, flanking"]);
+    const vtol = vehicleBattleValue1(under({ motive: "vtol", tons: 10, cruise: 8 }), catalog).lines.find((l) => l.label === "Speed factor");
+    expect(vtol?.note).toBe("24 MP, flanking and VTOL");
   });
   it("works the Offensive Battle Rating: rear weapons half, ammunition full, no heat step, the Speed Factor of the flank MP", () => {
     const tank = vonLuckner();
@@ -84,7 +91,7 @@ describe("the Hunter Light Support Tank: a rear weapon counted half, with no swa
   //   LRM 20 181; flamer 6 in the rear, half = 3; LRM ammunition 2 t x 23 = 46: 230. 8 MP is 1.37: 315.1. 108.16 + 315.1 = 423.26 -> 423.
   const hunter = under({ motive: "tracked", tons: 35, cruise: 5, engine: { type: "standard" }, heatSinks: { count: 10 }, armor: { type: "standard", tons: 6, points: { f: 32, l: 24, r: 24, b: 16 } } }, [["f", "lrm-20-is"], ["body", "ammo-lrm-20-is", 2], ["b", "flamer-is"]]);
   it("is 423", () => {
-    expect([line(hunter, "Structure points"), line(hunter, "Weapons, ammunition and equipment"), line(hunter, "Speed factor"), vehicleBattleValue1(hunter, catalog).total]).toEqual([8, 230, 1.37, 423]);
+    expect([line(hunter, "Half the structure points"), line(hunter, "Weapons, ammunition and equipment"), line(hunter, "Speed factor"), vehicleBattleValue1(hunter, catalog).total]).toEqual([8, 230, 1.37, 423]);
   });
   it("swaps the arcs when the rear weapons are worth more than all the others: the others count half", () => {
     // A 20-ton tracked vehicle with a medium laser (46) in front and a large laser (124) in the rear: the rear is higher, so it counts full and the front half: 124 + 23 = 147.
@@ -112,7 +119,7 @@ describe("a VTOL and a hovercraft, by hand (pp. 59, 153, 154)", () => {
   const ferret = under({ motive: "vtol", tons: 5, cruise: 15, engine: { type: "ice" }, heatSinks: { count: 0 }, armor: { type: "standard", tons: 0.5, points: { f: 2, l: 1, r: 1, b: 2, rot: 2 } } }, [["f", "machine-gun-is"], ["body", "ammo-machine-gun-is", 0.5]]);
   it("works the Ferret to 45", () => {
     const bv = vehicleBattleValue1(ferret, catalog);
-    expect([line(ferret, "Structure points"), line(ferret, "Vehicle type modifier"), line(ferret, "Defensive movement factor"), bv.defensive]).toEqual([2.5, 0.4, 1.5, 6.3]);
+    expect([line(ferret, "Half the structure points"), line(ferret, "Vehicle type modifier"), line(ferret, "Defensive movement factor"), bv.defensive]).toEqual([2.5, 0.4, 1.5, 6.3]);
     expect([line(ferret, "Weapons, ammunition and equipment"), line(ferret, "Speed factor"), bv.total]).toEqual([5.5, 7.06, 45]);
   });
   it("reads \"Flanking MP + VTOL MP\" for a VTOL as its flank MP twice (our reading of p. 154: the page names no other VTOL MP; Maximum Tech, Revised's Ferret, 45, and Ripper, 517, are reached only so)", () => {

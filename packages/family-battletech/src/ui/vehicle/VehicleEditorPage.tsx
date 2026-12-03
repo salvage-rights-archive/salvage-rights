@@ -31,7 +31,8 @@ import VehicleOfficialPanel, { VehicleOfficialBadge } from "./VehicleOfficial";
 import { ArmorPanel, EnginePanel, EquipmentPanel, HeatPanel, IdentityPanel, locationFieldId, mountDomId } from "./VehicleParts";
 import { VEHICLE_HOME, vehicleEditorHref, vehicleSheetHref } from "./routes";
 import { VEHICLE_COMPARE, VehiclePodSpace, podSpaceText, vehicleCompareNote } from "./VehiclePodSpace";
-import type { VehicleOnEdit } from "./edit";
+import { COPY_FAILED, makeVehicleCopy } from "./edit";
+import type { MadeCopy, VehicleOnEdit } from "./edit";
 import { downloadVehicle, openVehicleStorage } from "./storage";
 import type { VehicleStorage } from "./storage";
 import "./vehicle.scss";
@@ -205,25 +206,21 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
   const copyLacks = useCallback((target: string): Lack[] => (isOmni(doc) ? copyVehicleChassisToEdition(doc, target, catalog).lacks : copyVehicleToEdition(doc, target, catalog).lacks), [doc, catalog]);
   const copyTo = async (target: string) => {
     setCopying(false);
-    let id: string;
-    let lacks: Lack[];
+    // The copy is made outside the save's try: a copy that cannot be made is not a save that failed.
+    let made: MadeCopy;
     try {
-      if (isOmni(doc)) {
-        const made = copyVehicleChassisToEdition(doc, target, catalog);
-        id = made.chassis.id;
-        lacks = made.lacks;
-        await storage.saveChassis(made.chassis);
-      } else {
-        const made = copyVehicleToEdition(doc, target, catalog);
-        id = made.record.id;
-        lacks = made.lacks;
-        await storage.save(made.record);
-      }
+      made = makeVehicleCopy(doc, target, catalog);
+    } catch {
+      setAlert(COPY_FAILED);
+      return;
+    }
+    try {
+      await made.save(storage);
     } catch {
       setAlert(STORAGE_WRITE_FAILED);
       return;
     }
-    void navigate(vehicleEditorHref(id), { state: copyState(record.editionId, target, lacks) });
+    void navigate(vehicleEditorHref(made.id), { state: copyState(record.editionId, target, made.lacks) });
   };
 
   const findings = useMemo(() => [...checkVehicle(record, catalog), ...(chassis ? vehicleChassisFindings(chassis) : [])], [record, chassis, catalog]);

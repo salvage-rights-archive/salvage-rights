@@ -1,7 +1,7 @@
 // The printable record sheet of a Combat Vehicle, one SVG of 1700 by 2200 units (Letter proportions, the Classic sheet's own): the vehicle data, the armor and
 // structure diagrams, the weapons and equipment inventory, the ammunition and the notes. Our own drawing, with no logos or art; the arrangement of blocks
 // follows the publisher's. The type never goes under 20 units. Pure: it reads nothing but its props. The sheet is paper: white, with black ink.
-import { ARMOR } from "../../data/chassis";
+import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import { bookName, bvLabel } from "../../data/editions";
 import { namesEras, rulesetOf } from "../../data/rulesets";
 import { mapsheetsText } from "../../rules/catalog";
@@ -132,7 +132,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
     namesEras(ruleset) ? ["Year", record.year === null ? "not set" : String(record.year)] : ["Rules edition", editionLine(record.editionId, ruleset)],
     ["Cruising MP", String(record.cruise)],
     ["Flank MP", String(flankMP(record))],
-    ["Engine", `${record.engine.type}${rating === null ? "" : `, rating ${String(rating)}`}`],
+    ["Engine", `${own(ENGINE_TYPES.types, record.engine.type) ? (ENGINE_TYPES.types[record.engine.type]?.name ?? record.engine.type) : record.engine.type}${rating === null ? "" : `, rating ${String(rating)}`}`],
     ["Armor", `${armorName}, ${String(record.armor.tons)} tons`],
     ["Structure", `${String(structurePoints(record))} points a location`],
     ["Heat sinks", String(sinks)],
@@ -158,7 +158,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
   const ground = motive?.sheet === "ground";
   // The mechanized battle armor rule is TechManual's (p. 20); the book of an older edition has none.
   const omniNotes = link === undefined ? [] : [...(ground && book === undefined ? [MECHANIZED_BA_NOTE] : [])];
-  const noteText = [record.notes["notes"], ...omniNotes, `Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Built from ${book === undefined ? bookName("TechManual") : book.name} (Combat Vehicle construction).`].filter((t): t is string => t !== undefined && t !== "");
+  const noteText = [record.notes["notes"], ...omniNotes, `Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Built from ${book === undefined ? bookName("TechManual") : book.name} : combat vehicle construction.`].filter((t): t is string => t !== undefined && t !== "");
   return (
     <>
       <svg className="bt-sheet" viewBox={`0 0 ${String(SHEET_WIDTH)} ${String(SHEET_HEIGHT)}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label={`${name} record sheet`}>

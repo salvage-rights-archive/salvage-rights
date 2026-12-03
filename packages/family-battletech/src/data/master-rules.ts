@@ -33,6 +33,8 @@ export interface EditionVehicleRules {
   /** Catalog id stems (no `-is` or `-clan`) the book gives a BattleMech alone, with the page that says so: a vehicle may not mount them (the Equipment chapter says its items are for BattleMechs
    * and vehicles "except where otherwise indicated", p. 130). */
   mechOnly: { what: string; stems: string[]; page: number }[];
+  /** The single heat sink is no item of a vehicle: its sinks are the Heat sinks field's count (p. 128; p. 138 bars only the double heat sink from a vehicle). Catalog id stems. */
+  heatSinkField: { stems: string[]; page: number };
   /** Heavy Gauss rifle (p. 138): a conventional vehicle takes it in the front or the rear alone, and only a fusion engine may power it. */
   heavyGauss: { stems: string[]; places: string[]; page: number };
   /** OmniVehicles. The book applies the OmniMech pod rules to them (p. 129) and lets any of its seven types be one (p. 127). */
@@ -172,12 +174,13 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     mechOnly: [
       { what: "jump jets", stems: ["jump-jet"], page: 118 },
       { what: "A-pods", stems: ["a-pods"], page: 131 },
-      { what: "heat sinks of the 'Mech kind", stems: ["heat-sink", "double-heat-sink"], page: 138 },
+      { what: "double heat sinks", stems: ["double-heat-sink"], page: 138 },
       { what: "the hatchet", stems: ["hatchet"], page: 138 },
       { what: "MASC", stems: ["masc"], page: 145 },
       { what: "the sword", stems: ["sword"], page: 147 },
       { what: "triple-strength myomer", stems: ["tsm"], page: 148 },
     ],
+    heatSinkField: { stems: ["heat-sink"], page: 128 },
     heavyGauss: { stems: ["heavy-gauss-rifle"], places: ["f", "b"], page: 138 },
     omni: { page: 129, turretCapacity: 10, turretCountsAmmo: false, costFactor: false },
     checkPages: {

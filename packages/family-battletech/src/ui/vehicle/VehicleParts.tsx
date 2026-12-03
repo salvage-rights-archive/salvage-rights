@@ -22,7 +22,7 @@ import { NumberField, SelectField, TextField } from "../aero/fields";
 import { YearEraFields, eraFollowsBase } from "../YearEraFields";
 import { chosenMunition, munitionShort, reloadCost } from "../../rules/munitions";
 import { vehicleBookOf } from "./book";
-import { mountFor, munitionChoices, strayLocations, syncArmorLocations } from "./edit";
+import { mountFor, munitionChoices, strayLocations, syncArmorLocations, turretShare } from "./edit";
 import type { VehicleOnEdit } from "./edit";
 import VehicleDiagram from "./VehicleDiagram";
 import VehiclePicker, { vehiclePickerSource } from "./VehiclePicker";
@@ -111,7 +111,7 @@ function TurretCapacityField({ record, onEdit }: { record: VehicleRecord; onEdit
         onBlur={() => { setTyped(undefined); }}
       />
       <span id="field-turret-capacity-hint" className="bt-hint">
-        {invalid ? "Enter a number of tons." : `Tons of equipment the turret may hold, ammunition not counted. The turret weighs a ${factor === 10 ? "tenth" : `${String(factor)}th`} of it, up to the half ton: ${plural(record.turretTons ?? 0, "ton")}.`}
+        {invalid ? "Enter a number of tons." : `Tons of equipment the turret may hold, ammunition not counted. The turret weighs ${turretShare(factor)} of it, up to the half ton: ${plural(record.turretTons ?? 0, "ton")}.`}
       </span>
     </div>
   );

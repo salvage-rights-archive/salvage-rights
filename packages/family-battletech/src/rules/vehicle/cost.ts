@@ -9,9 +9,8 @@ import { ARMOR_COST } from "../../data/cost";
 import { rowOffered, rulesetOf } from "../../data/rulesets";
 import { COST_FORMULA_CITE, VEHICLE_COST } from "../../data/vehicle";
 import type { BookPage } from "../../data/vehicle";
-import { ammoPriceOf, perTonCost, priceOf, roundUpCents } from "../cost";
+import { ammoBinPrice, perTonCost, priceOf, roundUpCents } from "../cost";
 import type { Catalog } from "../catalog";
-import { ammoIdOf } from "../vehicle-shared";
 import { amplifierTons, engineRating, freeHeatSinks, isFusion, itemFacts, liftTons, motiveRowOf, rowOf, structureTons, controlTons, turretTons } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 import { own } from "../walk";
@@ -77,24 +76,14 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
       continue;
     }
     if (edition && row.kind === "ammunition") {
-      const ammo = ammoPriceOf(row, record.editionId);
-      const tons = itemFacts(m, record, catalog).tons ?? 0;
-      if (ammo === undefined) unpriced.push({ name: row.name, why: `${edition.book.book} prints no price for it` });
-      else if ("perTon" in ammo.price) add(row.name, ammo.price.perTon * tons, `${money(ammo.price.perTon)} x ${String(tons)} t`, ammo.cite);
-      else {
-        // "N x normal" (p. 151): N times the price a ton of the standard round of the weapon the munition is fired from, which is the one the unit carries (our reading: the one weapon of its families).
-        const standard = new Set<number>();
-        for (const w of record.mounts) {
-          const weapon = rowOf(w, record, catalog);
-          const family = weapon === undefined ? undefined : /^([a-z]+)-\d+/.exec(weapon.id)?.[1];
-          const bin = weapon === undefined || family === undefined || !(row.feeds as readonly string[] | undefined)?.includes(family) ? undefined : catalog.rowFor(ammoIdOf(weapon.id), record.editionId);
-          const price = bin === undefined ? undefined : ammoPriceOf(bin, record.editionId)?.price;
-          if (price !== undefined && "perTon" in price) standard.add(price.perTon);
-        }
-        const [only] = [...standard];
-        if (standard.size === 1 && only !== undefined) add(row.name, ammo.price.times * only * tons, `${String(ammo.price.times)} x ${money(only)} x ${String(tons)} t`, ammo.cite);
-        else unpriced.push({ name: row.name, why: `${standard.size === 0 ? "no weapon on the unit fires it" : "the weapons that could fire it have different ammunition prices"}, so the standard round it is a multiple of is not known` });
-      }
+      // The price a ton, or "N x normal" (p. 151): the one shared function the 'Mech cost reads too.
+      const items = record.mounts.flatMap((w) => {
+        const weapon = rowOf(w, record, catalog);
+        return weapon === undefined ? [] : [{ row: weapon }];
+      });
+      const bin = ammoBinPrice(row, itemFacts(m, record, catalog).tons ?? 0, record.editionId, items, catalog, { unit: "vehicle", book: edition.book.book });
+      if (typeof bin === "string") unpriced.push({ name: row.name, why: bin });
+      else add(row.name, bin.cost, bin.how, bin.cite);
       continue;
     }
     const found = priceOf(row, record.editionId);

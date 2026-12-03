@@ -151,16 +151,24 @@ export function ammoBinCost(row: EquipmentRow, editionId: string | undefined): n
   return found && "perTon" in found.price && typeof row.tons === "number" ? found.price.perTon * row.tons : undefined;
 }
 
-/** What one bin of ammunition a 'Mech carries costs under an edition that prices it (Master Rules, Revised p. 151): the price a ton times the bin's tons, or for a munition the
+/** What one bin of ammunition a unit carries costs under an edition that prices it (Master Rules, Revised p. 151): the price a ton times the bin's tons, or for a munition the
  * book prices as a multiple of normal, that multiple times the price a ton of the standard round of the weapon it is fired from (our reading: the one weapon of its families the
- * 'Mech carries; two weapons at different prices leave it unpriced). A string is the reason the bin has no price. */
-function ammoBinPrice(row: EquipmentRow, binTons: number | undefined, editionId: string | undefined, items: readonly { row: EquipmentRow }[], catalog: Catalog): { cost: number; how: string; cite: BookPage; checked: Checked } | string {
+ * unit carries; two weapons at different prices leave it unpriced). A string is the reason the bin has no price. `words` is how the reasons name the unit ("'Mech" or "vehicle")
+ * and the book (the 'Mech cost says the edition's short name, the vehicle cost the book's). One function for every family that buys its ammunition under the edition. */
+export function ammoBinPrice(
+  row: EquipmentRow,
+  binTons: number | undefined,
+  editionId: string | undefined,
+  items: readonly { row: EquipmentRow }[],
+  catalog: Catalog,
+  words: { unit: string; book?: string } = { unit: "'Mech" },
+): { cost: number; how: string; cite: BookPage; checked: Checked } | string {
   const found = ammoPriceOf(row, editionId);
   const edition = rulesetOf(editionId).rules;
-  if (found === undefined) return `${edition?.name ?? "the edition"} prints no price for it`;
+  if (found === undefined) return `${words.book ?? edition?.name ?? "the edition"} prints no price for it`;
   const tons = binTons ?? row.tons;
   if (typeof tons !== "number") return "its weight could not be worked out";
-  if ("perTon" in found.price) return { cost: ammoBinCost(row, editionId) ?? found.price.perTon * tons, how: `${money(found.price.perTon)} x ${String(tons)} t`, cite: found.cite, checked: found.checked };
+  if ("perTon" in found.price) return { cost: found.price.perTon * tons, how: `${money(found.price.perTon)} x ${String(tons)} t`, cite: found.cite, checked: found.checked };
   const standard = new Set<number>();
   for (const { row: weapon } of items) {
     const family = /^([a-z]+)-\d+/.exec(weapon.id)?.[1];
@@ -171,7 +179,7 @@ function ammoBinPrice(row: EquipmentRow, binTons: number | undefined, editionId:
   }
   const [only] = [...standard];
   if (standard.size === 1 && only !== undefined) return { cost: found.price.times * only * tons, how: `${String(found.price.times)} x ${money(only)} x ${String(tons)} t`, cite: found.cite, checked: found.checked };
-  return `${standard.size === 0 ? "no weapon on the 'Mech fires it" : "the weapons that could fire it have different ammunition prices"}, so the standard round it is a multiple of is not known`;
+  return `${standard.size === 0 ? `no weapon on the ${words.unit} fires it` : "the weapons that could fire it have different ammunition prices"}, so the standard round it is a multiple of is not known`;
 }
 
 // ---------------------------------------------------------------------------------------------------------------
