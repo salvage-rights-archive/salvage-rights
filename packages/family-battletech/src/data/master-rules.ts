@@ -92,6 +92,23 @@ export interface EditionLevelThree {
   targeting: { systems: string[]; counts: string[]; what: string; page: number };
   /** The command console is for 'Mechs of at least this many tons (p. 60: heavy or assault), and Inner Sphere only (p. 59). Catalog id stems. */
   commandConsole: { stems: string[]; minTons: number; page: number };
+  /** The 'Mech construction options (pp. 62-65), each an `option:*` part of the edition's list (data/chassis.ts PARTS_IN_BOOK). */
+  options: {
+    /** The tonnages below the BattleMech's least that are allowed, and the page (p. 64: the 10 and 15 ton table). */
+    veryLight: { tons: readonly number[]; page: number };
+    /** The low-tech internal combustion 'Mech (p. 64): its engine, the catalog id stems barred from it (jump jets; the mechanical booster is allowed), and the share of energy weapons' weight the power amplifiers are. */
+    ice: { engine: string; barred: readonly string[]; amplifierEvery: number; page: number };
+    /** The utility 'Mech (pp. 64-65): its cargo bay rows (a utility 'Mech's alone, never with the internal combustion engine) and what the critical hit table adds. */
+    utility: { cargoStems: readonly string[]; criticalTableAdds: number; page: number };
+    /** The armless 'Mech (p. 62). */
+    armless: { page: number };
+    /** The Critical Space Limits Table (p. 63): the slots marked off at the bottom of a location, by the weight of the 'Mech (up to `maxTons`). */
+    limits: { page: number; rows: readonly { maxTons: number; slots: Partial<Record<string, number>> }[] };
+    /** The BattleMech turrets (p. 63): catalog id stems of each kind, and how many a 'Mech may carry. */
+    turrets: { shoulder: { stem: string; most: number }; head: { stem: string; cockpit: string; most: number }; quad: { stem: string; most: number }; page: number };
+    /** Armored components (p. 62): half a ton a slot, a ton for the cockpit, never ammunition, and a Gauss rifle so armored may not also be under CASE. */
+    armored: { stem: string; ammunition: false; gaussStems: readonly string[]; caseStems: readonly string[]; page: number };
+  };
 }
 
 export interface EditionRules {
@@ -214,6 +231,25 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     // Our reading of pp. 58-59: the one-system sentence counts the targeting computer and the C3 computer, which the page says count as a targeting and tracking system, only against the Level Three systems.
     targeting: { systems: ["long-range-targeting", "short-range-targeting", "variable-range-targeting", "anti-aircraft-targeting", "multi-trac", "multi-trac-ii"], counts: ["targeting-computer", "c3-computer-master", "c3-computer-slave", "improved-c3-computer"], what: "targeting or tracking system", page: 58 },
     commandConsole: { stems: ["cockpit-command-console"], minTons: 60, page: 60 },
+    options: {
+      veryLight: { tons: [10, 15], page: 64 },
+      ice: { engine: "ice-low-tech", barred: ["jump-jet", "improved-jump-jet"], amplifierEvery: 10, page: 64 },
+      utility: { cargoStems: ["cargo-bay"], criticalTableAdds: 2, page: 65 },
+      armless: { page: 62 },
+      // The Critical Space Limits Table (p. 63): very light 10-15 t: 3 in each arm and side torso, 1 in each leg; light 20-35: 2 in each arm and side torso; medium 40-55: 1; heavy 60-75: 1 in each arm; assault: none.
+      limits: {
+        page: 63,
+        rows: [
+          { maxTons: 15, slots: { LA: 3, RA: 3, LT: 3, RT: 3, LL: 1, RL: 1 } },
+          { maxTons: 35, slots: { LA: 2, RA: 2, LT: 2, RT: 2 } },
+          { maxTons: 55, slots: { LA: 1, RA: 1, LT: 1, RT: 1 } },
+          { maxTons: 75, slots: { LA: 1, RA: 1 } },
+          { maxTons: 100, slots: {} },
+        ],
+      },
+      turrets: { shoulder: { stem: "battlemech-turret-shoulder", most: 2 }, head: { stem: "battlemech-turret-head", cockpit: "torso-mounted", most: 1 }, quad: { stem: "battlemech-turret-quad", most: 1 }, page: 63 },
+      armored: { stem: "armored-component", ammunition: false, gaussStems: ["gauss-rifle"], caseStems: ["case", "case-ii"], page: 62 },
+    },
   },
   vehicle: {
     // The Vehicle Table (p. 127): Tracked, Wheeled, Hovercraft, Hydrofoil, Displacement Hull, Submarine and VTOL.

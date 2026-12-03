@@ -22,17 +22,24 @@ const SYSTEMS: readonly { stem: string; name: string; page: number; tons?: numbe
   { stem: "multi-trac-ii", name: "Multi-Trac II Targeting System", page: 59, tons: 0.5, slots: 1 },
   { stem: "enhanced-satellite-uplink", name: "Enhanced Satellite Uplink", page: 59 },
 ];
-export const MAXIMUM_TECH_REVISED_ROWS: EquipmentGroup[] = (["inner-sphere", "clan"] as const).map((techBase) => ({
-  defaults: { kind: "other", techBase, cite: { book: BOOK, page: 59 }, checked: "page", onlyEditions: [EDITION], units: ["mech"], availability: [{ from: 2100 }] },
-  items: SYSTEMS.map(({ stem, name, page, tons, slots }) => ({
-    id: `${stem}-${techBase === "clan" ? "clan" : "is"}`,
-    name,
-    tons: tons ?? 0,
-    slots: slots ?? 0,
-    ...(slots === undefined ? {} : { locations: ["HD" as const] }),
-    cite: { book: BOOK, page },
-  })),
-}));
+export const MAXIMUM_TECH_REVISED_ROWS: EquipmentGroup[] = (["inner-sphere", "clan"] as const).flatMap((techBase) => [
+  {
+    defaults: { kind: "other", techBase, cite: { book: BOOK, page: 59 }, checked: "page", onlyEditions: [EDITION], units: ["mech"], availability: [{ from: 2100 }] },
+    items: SYSTEMS.map(({ stem, name, page, tons, slots }) => ({
+      id: `${stem}-${techBase === "clan" ? "clan" : "is"}`,
+      name,
+      tons: tons ?? 0,
+      slots: slots ?? 0,
+      ...(slots === undefined ? {} : { locations: ["HD" as const] }),
+      cite: { book: BOOK, page },
+    })),
+  },
+  {
+    // The utility 'Mech's cargo bay (the Utility Mech Equipment Table, p. 65): a slot for each ton, a utility 'Mech's alone, never with the internal combustion engine. The catalog's cargo rows are a vehicle's under this edition (Master Rules p. 135), so the bay is a row of its own, weighed as the amount chosen.
+    defaults: { kind: "other", techBase, cite: { book: BOOK, page: 65 }, checked: "page", onlyEditions: [EDITION], units: ["mech"], availability: [{ from: 2100 }] },
+    items: [{ id: `cargo-bay-${techBase === "clan" ? "clan" : "is"}`, name: "Utility 'Mech Cargo", tons: "chosen-tons", slots: "ceil-amount", amount: { unit: "tons", min: 0.5, step: 0.5 } }],
+  },
+]);
 
 /** The ids of those rows, by stem, for the list. */
 const SYSTEM_IDS = SYSTEMS.flatMap(({ stem }) => [`${stem}-is`, `${stem}-clan`]);
@@ -44,6 +51,9 @@ export const MAXIMUM_TECH_REVISED_LIST: readonly (readonly [id: string, page: nu
   ...page(59, [...SYSTEM_IDS, "cockpit-command-console-is"]),
   // Component armor: half a ton a slot, a ton for the cockpit (p. 62), priced 150,000 a slot (p. 87).
   ...page(62, ["armored-component-is", "armored-component-clan"]),
+  // The BattleMech turrets (p. 63) and the utility 'Mech's equipment (p. 65): the combine, lift hoists and chainsaw, and the cargo bay (p. 64).
+  ...page(63, ["battlemech-turret-shoulder-is", "battlemech-turret-shoulder-clan", "battlemech-turret-head-is", "battlemech-turret-quad-is", "battlemech-turret-quad-clan"]),
+  ...page(65, ["combine-is", "lift-hoist-is", "chainsaw-is", "cargo-bay-is", "cargo-bay-clan"]),
   // The Inner Sphere table (p. 85).
   ...page(85, [
     "x-pulse-laser-large-is", "x-pulse-laser-medium-is", "x-pulse-laser-small-is", "vehicular-grenade-launcher-is",

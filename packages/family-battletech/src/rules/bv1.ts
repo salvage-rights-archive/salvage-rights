@@ -34,7 +34,7 @@ import {
 } from "../data/bv1";
 import type { BvResult, PilotSkills, Unvalued, WeaponLine } from "./bv";
 import type { Catalog } from "./catalog";
-import { armorTypeAt, armorTypesUsed, totalHeatSinks, walkMP } from "./mech";
+import { armoredParts, armorTypeAt, armorTypesUsed, totalHeatSinks, walkMP } from "./mech";
 import type { LocationCode, MechRecord } from "./mech";
 import { equipmentItems, heatSinkCapacity, jumpMP as jumpJets, mascOf, own, roundHalfUp, stemOf, structureTotal, tidy, tsmOf } from "./walk";
 import type { Item } from "./walk";
@@ -126,7 +126,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   const fastest = Math.max(runMP, masc ? walk * ENHANCED_MOVEMENT.mascRunFactor : 0, superRun, tsm ? Math.ceil((walk + ENHANCED_MOVEMENT.tsmWalkBonus) * 1.5) : 0);
   const targetModifier = Math.max(movementModifier(fastest), jumpMP > 0 ? movementModifier(jumpMP) + TARGET_MOVEMENT.jumpBonus : 0);
   const hidden = has(L3.nullSignature.ids); // the null-signature system adds 0.5 to the factor (p. 92)
-  const factor = (DEFENSIVE_MOVEMENT_FACTOR.factors[Math.min(targetModifier, DEFENSIVE_MOVEMENT_FACTOR.factors.length - 1)] ?? 1) + (hidden ? L3.nullSignature.factor : 0);
+  const factor = (DEFENSIVE_MOVEMENT_FACTOR.factors[Math.min(targetModifier, DEFENSIVE_MOVEMENT_FACTOR.factors.length - 1)] ?? 1) + (hidden ? L3.nullSignature.factor : 0) + (record.levelThree?.armless === true ? L3.armless.factor : 0);
   // The most heat movement can make in a turn: running, or jumping (p. 21).
   const movementHeat = Math.max(MOVEMENT_HEAT.running, jumpMP > 0 ? Math.max(MOVEMENT_HEAT.jumpMinimum, jumpMP * MOVEMENT_HEAT.jumpPerHex) : 0);
 
@@ -222,7 +222,8 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
 
   // Level Three additions to the base Defensive Battle Rating (Maximum Tech pp. 91-92): component armor 5 a slot (an armored item weighs half a ton a slot), the torso-mounted cockpit's center torso armor times 2,
   // enhanced imaging's -25, the command console's 25 and the heavy-duty gyro's 30.
-  const componentSlots = items.filter((i) => stemOf(i.row.id) === "armored-component").reduce((sum, i) => sum + Math.round((i.tons ?? 0) / 0.5), 0);
+  const parts = armoredParts(record); // the engine and cockpit the record armors (p. 62) count by the slots they protect
+  const componentSlots = items.filter((i) => stemOf(i.row.id) === "armored-component").reduce((sum, i) => sum + Math.round((i.tons ?? 0) / 0.5), 0) + (parts.engine?.slots ?? 0) + (parts.cockpit?.slots ?? 0);
   const ei = has(L3.eiIds);
   const torso = chassis.cockpit === "torso-mounted";
   const levelThreeDefensive =

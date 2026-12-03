@@ -253,6 +253,17 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
     items.push(asListed({ what: "option", name: "Patchwork armor", level: byList ? listedPartLevel("option", "patchwork", ruleset) : levelIn(PATCHWORK_ARMOR.rulesLevel, phase), ...(phase === "prototype" ? { prototype: `Production ${String(PATCHWORK_ARMOR.availability[0]?.from ?? "")}` } : {}), cite: citeOfList("part", "option:patchwork", ruleset) ?? PATCHWORK_ARMOR.cite, where: { field: "patchwork" }, ...(byList && !partListed("option", "patchwork", ruleset) ? { unlisted: true as const } : {}) }, listed(undefined, ruleset) && partListed("option", "patchwork", ruleset), ruleset));
     for (const type of armorTypesUsed(record)) if (type !== chassis.armorType) part("armor", ARMOR, type, "patchwork", "armor");
   }
+  // The Level Three construction options of Maximum Tech (pp. 62-65), each the level of the book that lists it.
+  const options = ruleset.rules?.levelThree?.options;
+  if (options !== undefined) {
+    const used: [key: string, name: string, field: string][] = [];
+    if (type.id === "mech" && options.veryLight.tons.includes(record.tons)) used.push(["very-light", "Very light 'Mech", "tons"]);
+    if (record.levelThree?.utility === true) used.push(["utility", "Utility 'Mech", "levelThree"]);
+    if (record.levelThree?.armless === true) used.push(["armless", "Armless 'Mech", "levelThree"]);
+    if (record.levelThree?.limits === true) used.push(["limits", "Critical space limits", "levelThree"]);
+    if (record.levelThree?.armored?.engine === true || record.levelThree?.armored?.cockpit === true) used.push(["armored", "Armored components", "levelThree"]);
+    for (const [key, name, field] of used) items.push(asListed({ what: "option", name, level: listedPartLevel("option", key, ruleset), cite: citeOfList("part", `option:${key}`, ruleset), where: { field } }, partListed("option", key, ruleset), ruleset));
+  }
   part("heat sink", HEAT_SINKS, chassis.heatSinks.type, "chassis.heatSinks", "heatSink");
   for (const group of chassis.heatSinks.extra ?? []) part("heat sink", HEAT_SINKS, group.type, "chassis.heatSinks", "heatSink");
   const cockpit = own(COCKPITS.types, chassis.cockpit) ? COCKPITS.types[chassis.cockpit] : undefined;
