@@ -56,10 +56,11 @@ describe("copying a Total Warfare 'Mech to Master Rules, Revised", () => {
     // A row shows only what is lacking: no reason where the dialog's heading already says it.
     expect(copy.lacks.filter((l) => l.what === "Light PPC" || l.what === "XL gyro").map((l) => l.why)).toEqual([undefined, undefined]);
   });
-  it("lists the Mixed tech base and keeps it", () => {
+  it("keeps the Mixed tech base, which Maximum Tech lists as Level Three (p. 57), so it is no lack and the copy is at Level Three", () => {
     const copy = copyToEdition(plain(TW, { techBase: "mixed" }), MR, catalog);
     expect(copy.record.techBase).toBe("mixed");
-    expect(whats(copy.lacks)).toContain("Mixed technology");
+    expect(whats(copy.lacks)).not.toContain("Mixed technology");
+    expect(copy.record.rulesLevel).toBe("experimental");
   });
   it("lists a unit type the target does not build", () => {
     const copy = copyToEdition(plain(TW, { unitType: "industrialmech" }), MR, catalog);
@@ -109,7 +110,6 @@ describe("copying a Total Warfare 'Mech to Master Rules, Revised", () => {
     source.mounts.push(mount("lppc", "light-ppc-is", "LT", 2));
     const lacks = copyToEdition(source, MR, catalog).lacks;
     expect(lacks.find((l) => l.what === "Light PPC")?.why).toBeUndefined();
-    expect(lacks.find((l) => l.what === "Mixed technology")?.why).toBe("Builds Inner Sphere or Clan only.");
     const tom = plain(MR);
     tom.mounts.push(mount("tom", "ammo-flare-lrm-is", "RT", 2));
     expect(copyToEdition(tom, TW, catalog).lacks.find((l) => l.what === "Flare LRM Ammo")?.why).toBe("Only Master Rules, Revised prints it.");

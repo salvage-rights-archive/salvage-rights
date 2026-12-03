@@ -53,12 +53,14 @@ describe("the Master Rules, Revised equipment list", () => {
 });
 
 describe("the Master Rules, Revised chassis parts", () => {
-  const record = (techBase: "inner-sphere" | "clan") => bipedRecord({ editionId: EDITION, techBase, year: null, rulesLevel: "experimental" });
+  // Level Two is the Master Rules book (Maximum Tech's parts are Level Three, tested with its list in data/equipment/maximum-tech.test.ts).
+  const record = (techBase: "inner-sphere" | "clan") => bipedRecord({ editionId: EDITION, techBase, year: null, rulesLevel: "standard" });
   const keys = (kind: PartKind, techBase: "inner-sphere" | "clan") => partChoices(kind, record(techBase), "").map(([key]) => key).sort();
   it("lists the parts the book has and not the later ones, and a current edition lists every part", () => {
     expect(partListed("engine", "xl", MASTER_RULES_REVISED)).toBe(true);
     expect(partListed("gyro", "xl", MASTER_RULES_REVISED)).toBe(false);
-    expect(partListed("engine", "compact", MASTER_RULES_REVISED)).toBe(false);
+    expect(partListed("engine", "prototype-xl", MASTER_RULES_REVISED)).toBe(false);
+    expect(partListed("engine", "compact", MASTER_RULES_REVISED)).toBe(true); // Maximum Tech's list (p. 58), Level Three
     expect(partListed("configuration", "quad", MASTER_RULES_REVISED)).toBe(true);
     expect(partListed("configuration", "tripod", MASTER_RULES_REVISED)).toBe(false);
     expect(partListed("gyro", "xl", CLASSIC)).toBe(true);
@@ -71,7 +73,7 @@ describe("the Master Rules, Revised chassis parts", () => {
     });
     expect(unknown).toEqual([]);
   });
-  it("offers an Inner Sphere 'Mech only the book's parts, even at the highest level", () => {
+  it("offers an Inner Sphere 'Mech only the book's parts at Level Two", () => {
     expect(keys("engine", "inner-sphere")).toEqual(["light", "standard", "xl"]);
     expect(keys("gyro", "inner-sphere")).toEqual(["standard"]);
     expect(keys("cockpit", "inner-sphere")).toEqual(["standard"]);

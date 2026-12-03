@@ -24,6 +24,8 @@ export interface EditionCost {
   ammo: Record<string, AmmoPrice>;
   /** Listed catalog ids the book prints no price for. The lookup never takes the current price for them, nor for a row the edition does not list. */
   unpriced: readonly string[];
+  /** Where an edition that gives levels by list prices what a second book lists (Maximum Tech, Revised): that book, the page of its Weapon and Equipment Prices, and the page of the cost table that prices each kind of part. */
+  levelThree?: { book: string; pricePage: number; pages: Record<string, number> };
   /** The infantry and battle armor price list (p. 150): fixed prices by platoon type and suit. */
   units?: { page: number; platoons: Record<`${PlatoonMotive}:${PlatoonPriceRow}`, number>; suits: Record<string, number>; antiMechTimes: number };
 }
@@ -49,6 +51,9 @@ export const MASTER_RULES_REVISED_UNIT_COST: NonNullable<EditionCost["units"]> =
 export const MASTER_RULES_REVISED_COST: EditionCost = {
   tables: { mech: 149, vehicle: 150, protomech: 150, infantry: 150 },
   pricePage: 151,
+  // Maximum Tech, Revised prices its Level Three items (printed pp. 87-89, read against the page images): the weapon and equipment prices and the first half of the Expanded BattleMech Cost Table
+  // (cockpit, sensors, musculature, structure, arm actuators) are on p. 87; the leg actuators, gyro, jump jets, heat sinks, armor and turret on p. 88; the engines are the Combined Engines Table, p. 58.
+  levelThree: { book: "Maximum Tech, Revised", pricePage: 87, pages: { cockpit: 87, sensors: 87, musculature: 87, structure: 87, myomer: 87, actuators: 87, gyro: 88, jump: 88, heatSink: 88, armor: 88, turret: 88, engine: 58 } },
   units: MASTER_RULES_REVISED_UNIT_COST,
   prices: {
     "light-active-probe": 150_000,

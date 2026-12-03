@@ -5,7 +5,7 @@
 // holds stays in the list (`keep`), and the rules check reports it.
 import { isStarLeagueTech } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
-import { asksLevels, inGame, lendsStarLeague, readLevel, rowOffered, rulesetOf } from "../../data/rulesets";
+import { asksLevels, inGame, lendsStarLeague, listsOpen, readLevel, reachesListed, rowOffered, rulesetOf } from "../../data/rulesets";
 import { PROTO_CONFIGS, PROTO_DATES, PROTO_EXCLUDED, PROTO_LAUNCHERS, PROTO_PLACEMENT } from "../../data/protomech";
 import type { ProtoDates } from "../../data/protomech";
 import { baseFits, equipmentPhase, ownSpans, pastEraCap } from "../availability";
@@ -76,11 +76,18 @@ export function itemLevel(row: EquipmentRow, record: ProtoRecord, catalog: Catal
   return levelIn(equipmentLevel(seen), itemPhase(row, record, catalog), row.prototypeLevel);
 }
 
+/** Whether the edition lists the row for a ProtoMech: on its lists, and for an edition that gives levels by list at the first level only (its own book's equipment: a second book such as Maximum Tech has
+ * no ProtoMech rules, so what it lists for 'Mechs is not a ProtoMech's), unless the lists are lifted at the record's level. */
+export const protoListed = (row: EquipmentRow, record: Pick<ProtoRecord, "editionId" | "rulesLevel">): boolean => {
+  const ruleset = rulesetOf(record.editionId);
+  return rowOffered(row, record.editionId, record.rulesLevel) && (listsOpen(ruleset, record.rulesLevel) || reachesListed("equipment", row.id, ruleset, ruleset.levels[0]));
+};
+
 /** Whether the row is on offer: mountable, on the edition's list, at or under the rules level, Clan or Star League technology and in the record's time. `everything` lifts the tech base and time limits. */
 export function itemAvailable(row: EquipmentRow, record: ProtoRecord, catalog: Catalog, everything = false): boolean {
   // The row as the record's edition sees it: an edition's book may name a unit type for a row that the catalog row does not (data/equipment/master-rules.ts).
   const seen = catalog.rowFor(row.id, record.editionId) ?? row;
-  if (!protoMountable(seen) || !configAllows(row, record) || !inGame(row.games, rulesetOf(record.editionId), record.rulesLevel) || !rowOffered(row, record.editionId, record.rulesLevel)) return false;
+  if (!protoMountable(seen) || !configAllows(row, record) || !inGame(row.games, rulesetOf(record.editionId), record.rulesLevel) || !protoListed(row, record)) return false;
   const ruleset = rulesetOf(record.editionId);
   const level = equipmentLevel(seen);
   // An edition whose book marks no rules levels asks none (as for a 'Mech), and one that keeps each base to its own equipment lends no Star League Inner Sphere item.

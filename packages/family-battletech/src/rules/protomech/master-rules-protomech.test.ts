@@ -8,7 +8,7 @@ import type { Catalog } from "../catalog";
 import { ammoKg, engineKg, engineRating, structureKg, structurePoints, tally, usesAmmo } from "./build";
 import { checkProto } from "./checks";
 import { protoBookOf, protoWeights } from "./edition";
-import { rowOffered } from "../../data/rulesets";
+import { listedLevel, MASTER_RULES_REVISED, rowOffered } from "../../data/rulesets";
 import { offeredEquipment, protoMountable } from "./offered";
 import { tonnageChoices } from "./options";
 import { newProtoRecord } from "./record";
@@ -182,7 +182,8 @@ describe("the findings cite the book's own pages", () => {
       expect(found[0]?.message, id).toMatch(words);
     }
     // No row of the edition's Clan tables is left with the bare "cannot be mounted" and nothing else.
-    for (const base of catalog.all().filter((r) => r.techBase === "clan" && rowOffered(r, MR))) {
+    // The edition's own book: Maximum Tech's Level Three rows are not a ProtoMech's (that book has no ProtoMech rules), and a test below names them.
+    for (const base of catalog.all().filter((r) => r.techBase === "clan" && rowOffered(r, MR) && listedLevel("equipment", r.id, MASTER_RULES_REVISED)?.level === "standard")) {
       const seen = catalog.rowFor(base.id, MR) ?? base;
       if (protoMountable(seen)) continue;
       const found = named(make({ tons: 9, walk: 3, mainGun: true, mounts: [mount("x", base.id, "mg")] }), "item").filter((f) => f.level === "error");

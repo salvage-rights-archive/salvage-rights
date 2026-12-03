@@ -3,7 +3,7 @@
 // know (an unknown part or an unmatched mount simply asks nothing of the level).
 import { INTRODUCTORY_PARTS, ARMOR, FRANKENMECH, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINK_RULES, HEAT_SINKS, MIXED_TECHNOLOGY, PATCHWORK_ARMOR, RULES_LEVELS, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { PartFacts, RulesLevel, RulesLevelRow, Span } from "../data/chassis";
-import { CLASSIC, buildsUnitType, inGame, listed, listedLevel, listsOpen, partListed, rowListed, rulesetOf } from "../data/rulesets";
+import { CLASSIC, buildsUnitType, inGame, listed, listedLevel, listsOpen, partListed, rowListed, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive, superheavyOf } from "./mech";
@@ -75,10 +75,12 @@ export function techBaseChoices(level: RulesLevel | undefined, current: string, 
   const all: [string, string][] = [["inner-sphere", "Inner Sphere"], ["clan", "Clan"], ["mixed", "Mixed"]];
   const at = level ?? DEFAULT_LEVEL;
   const phase = mixedPhase(when);
-  const mixedFits = phase !== null && levelAtLeast(at, levelIn(MIXED_TECHNOLOGY.rulesLevel, phase));
+  // Where the edition gives levels by list, the level Mixed technology needs is the one the list that names it gives (Maximum Tech p. 57: Level Three).
+  const mixedLevel = (): RulesLevel => (rulesetOf(when.editionId).rules?.levels === "by-list" ? listedPartLevel("techBase", "mixed", rulesetOf(when.editionId)) : levelIn(MIXED_TECHNOLOGY.rulesLevel, phase));
+  const mixedFits = phase !== null && levelAtLeast(at, mixedLevel());
   const clanFits = levelAtLeast(at, DEFAULT_LEVEL) && clanInTime(when);
   const ruleset = rulesetOf(when.editionId);
-  const offered = (value: string) => listsOpen(ruleset, at) || ruleset.techBases.some((base) => base === value);
+  const offered = (value: string) => listsOpen(ruleset, at) || techBaseOffered(ruleset, value, at);
   // A year in two eras (an Inner Sphere era and a Clan sub-era): the era picked decides the base, a Clan era offering Clan and an Inner Sphere
   // era Inner Sphere, and Mixed by its own dates in both.
   const inYear = erasOfYear(when.year, ruleset);
@@ -116,6 +118,12 @@ function asListed(item: LevelItem, member: boolean, ruleset: Ruleset): LevelItem
 
 /** A level's name as a sentence uses it with the word level after it: "Standard level", but "Level Two" and "Level Three" are named as they stand. */
 export const levelWords = (label: string): string => (label.startsWith("Level ") ? label : `${label} level`);
+
+/** The book and printed page of the list that offers an item to an edition that gives its levels by list, as the cite of its level; nothing where the edition does not or no list names it. */
+const citeOfList = (kind: "equipment" | "part", key: string, ruleset: Ruleset): { book: string; page: number } | undefined => {
+  const found = ruleset.rules?.levels === "by-list" ? listedLevel(kind, key, ruleset) : undefined;
+  return found === undefined ? undefined : { book: found.book, page: found.page };
+};
 
 /** The level a table row states for itself; a row that says nothing is Standard. */
 export function levelOf(row: { rulesLevel?: RulesLevel }): RulesLevel {
@@ -161,11 +169,14 @@ const firstFrom = (spans: Span[] | undefined): number | undefined => (spans === 
 /** What a phase adds to a level item: the level in that phase and, in the prototype phase, the dates. */
 const inPhase = (level: RulesLevel, phase: Phase | null, prototype: number | undefined, spans: Span[] | undefined, prototypeLevel?: RulesLevel) =>
   phase === "prototype" ? { level: levelIn(level, phase, prototypeLevel), prototype: datesText(prototype, firstFrom(spans)) } : { level };
+/** The level the lists of an edition that gives its levels by list put a part or option at (`kind:key`): the level of the book that lists it, and where none does the level its lists open at. */
+export const listedPartLevel = (kind: string, key: string, ruleset: Ruleset): RulesLevel => listedLevel("part", `${kind}:${key}`, ruleset)?.level ?? ruleset.openAt ?? DEFAULT_LEVEL;
+
 /** A part's level: the level its row states when above Standard (hardened armor is Advanced, say), else Introductory for the
  * 3025 parts, else Standard. */
 export const partLevel = (table: keyof typeof INTRODUCTORY_PARTS, key: string, row?: { rulesLevel?: RulesLevel }, ruleset?: Ruleset): RulesLevel => {
   // An edition that gives levels by list asks the list: the level of the book that lists the part, and where none does the level its lists open at.
-  if (ruleset?.rules?.levels === "by-list" && ruleset.parts !== undefined) return listedLevel("part", `${table}:${key}`, ruleset)?.level ?? ruleset.openAt ?? DEFAULT_LEVEL;
+  if (ruleset?.rules?.levels === "by-list" && ruleset.parts !== undefined) return listedPartLevel(table, key, ruleset);
   const stated = row ? levelOf(row) : DEFAULT_LEVEL;
   if (stated !== DEFAULT_LEVEL) return stated;
   return INTRODUCTORY_PARTS[table].includes(key) ? "introductory" : DEFAULT_LEVEL;
@@ -201,7 +212,7 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
     const prototype = record.techBase === "clan" ? (config.clanPrototypeYear ?? config.prototypeYear) : config.prototypeYear;
     items.push(asListed({ what: "configuration", name: config.name, ...inPhase(level, phase, prototype, record.techBase === "clan" ? (config.clanAvailability ?? config.availability) : config.availability), cite: config.levelCite, where: { field: "configuration" } }, listed(config.games, ruleset), ruleset));
   }
-  const baseListed = ruleset.techBases.includes(record.techBase);
+  const baseListed = techBaseOffered(ruleset, record.techBase);
   // Where levels come by list and the edition has no rules for a base, the unit-type check says so already.
   const baseUnlisted = ruleset.rules?.levels === "by-list" && !baseListed ? { unlisted: true as const } : {};
   if (record.techBase === "clan") items.push(asListed({ what: "tech base", name: "Clan technology", level: DEFAULT_LEVEL, where: { field: "techBase" }, ...baseUnlisted }, baseListed, ruleset));
@@ -209,7 +220,7 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
     // Mixed technology is an Advanced option (TO:AUE p.189), Experimental in its prototype years; the book's dates carry a "~", so they print with one.
     const phase = mixedPhase(record);
     const dates = `Prototype ~${MIXED_TECHNOLOGY.clanPrototypeYear}, production ~${MIXED_TECHNOLOGY.availability[0]?.from ?? ""}`;
-    items.push(asListed({ what: "tech base", name: "Mixed technology", level: levelIn(MIXED_TECHNOLOGY.rulesLevel, phase), ...(phase === "prototype" ? { prototype: dates } : {}), cite: MIXED_TECHNOLOGY.cite, where: { field: "techBase" }, ...baseUnlisted }, baseListed, ruleset));
+    items.push(asListed({ what: "tech base", name: "Mixed technology", level: ruleset.rules?.levels === "by-list" ? listedPartLevel("techBase", "mixed", ruleset) : levelIn(MIXED_TECHNOLOGY.rulesLevel, phase), ...(phase === "prototype" ? { prototype: dates } : {}), cite: citeOfList("part", "techBase:mixed", ruleset) ?? MIXED_TECHNOLOGY.cite, where: { field: "techBase" }, ...baseUnlisted }, baseListed, ruleset));
   }
   /** A part's level item: its level, raised to the prototype's while the record's time is in the part's prototype phase, and to the game's
    * open level where the game does not list it. */
