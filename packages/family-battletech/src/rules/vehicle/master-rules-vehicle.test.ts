@@ -11,7 +11,7 @@ import type { Finding } from "../checks";
 import { armorChoices, engineChoices, equipmentOffered, motiveChoices } from "./availability";
 import { checkVehicle } from "./checks";
 import {
-  amplifierTons, armorLimit, armorPointsFor, armorTonsFor, baseSlots, engineRating, engineWeight, itemFacts, maxArmorPoints, newVehicleRecord, slotTally, turretTons, vehicleTally,
+  amplifierTons, armorLimit, armorPointsFor, armorTonsFor, baseSlots, engineRating, engineWeight, itemFacts, maxArmorPoints, newVehicleRecord, rowOf, slotTally, turretTons, vehicleTally,
 } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 
@@ -163,11 +163,19 @@ describe("a vehicle's weights may carry tenths of a ton", () => {
     expect(over.map((f) => [f.level, f.message])).toEqual([["error", "The parts weigh 20.2 tons, which is 0.2 tons over the vehicle's 20 tons."]]);
     expect(over[0]?.cite).toEqual({ book: BOOK, page: 127 });
   });
-  it("finds nothing wrong with a design that adds up exactly, a bin of 0.8 ton among the tenths", () => {
-    // 11.7 + a machine gun 0.5 + its ammunition bin 0.8 + armor 7.0 = 20.0.
-    const exact = under({ motive: "tracked", tons: 20, cruise: 3, engine: { type: "ice" }, heatSinks: { count: 4 }, armor: { type: "standard", tons: 7, points: { f: 40, l: 25, r: 25, b: 22 } } }, [...lasers, ["f", "machine-gun-is"], ["body", "ammo-machine-gun-is", 0.8]]);
+  it("finds nothing wrong with a design that adds up exactly, a half-ton bin among the tenths", () => {
+    // 11.7 + a machine gun 0.5 + its half-ton ammunition bin 0.5 + armor 7.0 + cargo 0.3 = 20.0.
+    const exact = under({ motive: "tracked", tons: 20, cruise: 3, engine: { type: "ice" }, heatSinks: { count: 4 }, armor: { type: "standard", tons: 7, points: { f: 40, l: 25, r: 25, b: 22 } } }, [...lasers, ["f", "machine-gun-is"], ["body", "ammo-machine-gun-is", 0.5], ["body", "cargo-standard-is", 0.3]]);
     expect(vehicleTally(exact, catalog).total).toBe(20);
     expect(said(exact, "weight")).toEqual([]);
+  });
+  it("sets cargo space in tenths of a ton under the edition, and in half tons under the current rules (p. 127 allows any tonnage; p. 135 states no lot)", () => {
+    // The ICE tank with a medium and a small laser has 0.2 ton of amplifiers, so with 8 tons of armor it weighs 19.7 and only a tenth step reaches 20.
+    const cargo = (editionId: string) => rowOf({ id: "c", equipmentId: "cargo-standard-is", name: "Cargo", location: "body" }, { ...design(8), editionId }, catalog)?.amount;
+    expect(cargo(MR)).toEqual({ unit: "tons", min: 0.1, step: 0.1 });
+    expect(cargo(TW)).toEqual({ unit: "tons", min: 0.5, step: 0.5 });
+    expect(said(design(8), "weight").map((f) => f.message)).toEqual(["0.3 tons are not used: the book has the weights add up to the vehicle's 20 tons."]);
+    expect(said(design(8, [["body", "cargo-standard-is", 0.3]]), "weight")).toEqual([]);
   });
   it("leaves a current edition's unused tons a note, as before, and its amplifiers at the half ton", () => {
     // The same design with 7.5 tons of armor: Total Warfare's amplifiers are 0.5, so it weighs 2 + 3 + 1 + 4 + 7.5 + 1.5 + 0.5 = 19.5 and 0.5 ton is unused (a note); the book's 0.2 makes 19.2
@@ -314,13 +322,36 @@ describe("minimum ammunition (p. 128 sends the reader to p. 120)", () => {
     expect(ammoErrors(tank([["f", "ac-5-is"], ["body", "ammo-thunder-is", 1]]))).toHaveLength(1);
   });
   it("replaces the old bin-by-bin error and the no-ammunition warning under the edition alone", () => {
-    const bare = tank([["f", "ac-5-is"], ["body", "ammo-ac-5-is", 0.5]]);
+    const bare = tank([["f", "ac-5-is"], ["body", "ammo-ac-5-is", 1]]);
     expect(said(bare, "equipment", "error")).toEqual([]);
     expect(said(tank([["f", "ac-5-is"]]), "equipment", "warning")).toEqual([]);
     const current = build(TW, { motive: "tracked", tons: 30, cruise: 3 }, [["f", "ac-5-is"], ["body", "ammo-ac-5-is", 0.5]]);
     expect(said(current, "equipment", "error").map((f) => f.message)).toEqual(["ammo-ac-5-is is a bin of 0.5 tons; a bin of this ammunition is at least 1 ton."]);
     expect(said(current, "minimum-ammo")).toEqual([]);
     expect(said(build(TW, { motive: "tracked", tons: 30, cruise: 3 }, [["f", "ac-5-is"]]), "equipment", "warning").map((f) => f.message)).toEqual(["Autocannon/5 has no ammunition on the unit."]);
+  });
+});
+
+describe("ammunition is sold in whole tons, machine gun ammunition in half tons (p. 120, where p. 126 sends a vehicle's builder)", () => {
+  const tank = (mounts: [string, string, number?][], editionId = MR) => build(editionId, { motive: "tracked", tons: 30, cruise: 3 }, mounts);
+  const lots = (record: VehicleRecord) => said(record, "equipment", "error").filter((f) => f.message.includes(" is a bin of "));
+  it("is an error for a bin that is not a whole ton, citing p. 120", () => {
+    const odd = lots(tank([["f", "ac-5-is"], ["body", "ammo-ac-5-is", 0.8]]));
+    expect(odd.map((f) => f.message)).toEqual(["ammo-ac-5-is is a bin of 0.8 tons; the book sells this ammunition by the ton."]);
+    expect(odd[0]?.cite).toEqual({ book: BOOK, page: 120 });
+    // A half ton of autocannon ammunition is not a lot either, and neither is a ton and a half.
+    expect(lots(tank([["f", "ac-5-is"], ["body", "ammo-ac-5-is", 0.5]]))).toHaveLength(1);
+    expect(lots(tank([["f", "ac-5-is"], ["body", "ammo-ac-5-is", 1.5]]))).toHaveLength(1);
+    expect(lots(tank([["f", "ac-5-is"], ["body", "ammo-ac-5-is", 2]]))).toEqual([]);
+  });
+  it("takes machine gun ammunition by the half ton", () => {
+    expect(lots(tank([["f", "machine-gun-is"], ["body", "ammo-machine-gun-is", 0.8]])).map((f) => f.message)).toEqual(["ammo-machine-gun-is is a bin of 0.8 tons; the book sells machine gun ammunition by the half ton."]);
+    expect(lots(tank([["f", "machine-gun-is"], ["body", "ammo-machine-gun-is", 0.5]]))).toEqual([]);
+    expect(lots(tank([["f", "machine-gun-is"], ["body", "ammo-machine-gun-is", 1.5]]))).toEqual([]);
+  });
+  it("leaves the current editions as they were: any weight of at least the least", () => {
+    expect(lots(tank([["f", "ac-5-is"], ["body", "ammo-ac-5-is", 1.5]], TW))).toEqual([]);
+    expect(lots(tank([["f", "machine-gun-is"], ["body", "ammo-machine-gun-is", 0.8]], TW))).toEqual([]);
   });
 });
 

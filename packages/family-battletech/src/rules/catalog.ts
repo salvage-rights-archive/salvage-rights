@@ -250,6 +250,8 @@ export interface EditionRowChange {
   addUnits?: UnitId[];
   removeUnits?: UnitId[];
   by?: EquipmentRow["by"];
+  /** The size the edition lets an item sold by size be chosen in, in place of the row's own (cargo space in tenths of a ton, Master Rules, Revised p. 127). */
+  amount?: EquipmentRow["amount"];
 }
 /** An edition's changes, by catalog id. */
 export type EditionChanges = Record<string, Record<string, EditionRowChange>>;
@@ -265,6 +267,7 @@ function seenIn(row: EquipmentRow, editionId: string, overlays: Overlays, change
   if (change) {
     const units = [...(row.units ?? DEFAULT_UNITS), ...(change.addUnits ?? [])].filter((unit, i, all) => all.indexOf(unit) === i && !(change.removeUnits ?? []).includes(unit));
     changed.units = units;
+    if (change.amount) changed.amount = change.amount;
     if (change.by) changed.by = Object.fromEntries([...new Set([...Object.keys(row.by ?? {}), ...Object.keys(change.by)])].map((unit) => [unit, { ...(row.by as Record<string, object> | undefined)?.[unit], ...(change.by as Record<string, object>)[unit] }]));
   }
   return override || ours || change ? { ...row, ...override, ...changed, ...ours } : row;
