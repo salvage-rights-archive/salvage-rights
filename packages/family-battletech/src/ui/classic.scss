@@ -1333,6 +1333,7 @@ a.bt-button {
 
   &__rows div {
     display: flex;
+    flex-wrap: wrap; /* a long figure (the maximum potential heat sum) drops under its label instead of squeezing it */
     justify-content: space-between;
     gap: var(--sr-space-2);
     padding: 2px 0;
@@ -1347,8 +1348,13 @@ a.bt-button {
     overflow-wrap: anywhere;
   }
 
+  &__rows dt {
+    flex: 1 1 auto;
+  }
+
   &__rows dd {
     flex: none;
+    margin-left: auto;
     text-align: right;
     white-space: nowrap;
     font-variant-numeric: tabular-nums;

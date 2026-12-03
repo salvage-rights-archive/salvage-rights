@@ -14,7 +14,7 @@ import { vehicleOfficialState } from "../../rules/vehicle/checks";
 import { vehicleCost } from "../../rules/vehicle/cost";
 import { omniLinkOf } from "../../rules/omni-core";
 import { spaceOfBase } from "../../rules/vehicle/omni";
-import { armorLocations, crewOf, engineRating, flankMP, itemFacts, motiveRowOf, rowOf, structurePoints, vehicleLocationName, vehicleTally } from "../../rules/vehicle/vehicle";
+import { armorLocations, crewOf, engineRating, flankMP, itemFacts, motiveRowOf, rowOf, structurePoints, turretOptions, vehicleLocationName, vehicleTally } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { own } from "../../rules/walk";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
@@ -104,6 +104,13 @@ export function sheetTitle(record: VehicleRecord): string {
   return `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed vehicle";
 }
 
+/** What Level Three adds to the type line: a second turret, sponsons, a chin turret and the rotor arrangement (Maximum Tech pp. 65-66). */
+function levelThreeTypeText(record: VehicleRecord): string {
+  const turrets = turretOptions(record);
+  const parts = [turrets.second === true ? "a second turret" : "", turrets.sponsons === true ? "sponson turrets" : "", turrets.chin === true ? "a chin turret" : "", record.levelThree?.rotors === "dual" ? "dual rotors" : record.levelThree?.rotors === "co-axial" ? "co-axial rotors" : ""].filter((p) => p !== "");
+  return parts.length === 0 ? "" : `${record.turret ? " and " : ", with "}${parts.join(", ")}`;
+}
+
 const TECH = { "inner-sphere": "Inner Sphere", clan: "Clan", mixed: "Mixed" } as const;
 
 export default function VehicleSheet({ record, catalog, textHeading }: { record: VehicleRecord; catalog: Catalog; textHeading?: string }) {
@@ -127,7 +134,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
   const space = onBase ? spaceOfBase(record, catalog) : undefined;
   const bvRow: [string, string] = space === undefined ? [bvLabel(record.editionId, "vehicle"), bv.total.toLocaleString("en-US")] : ["Pod space", `${String(space.tons)} tons${space.turretTons === undefined ? "" : ` (turret ${String(space.turretTons)} tons)`}, ${String(space.items)} items`];
   const data: [string, string][] = [
-    ["Type", `${motive?.label ?? record.motive}${record.turret ? ", with a turret" : ""}`],
+    ["Type", `${motive?.label ?? record.motive}${record.turret ? ", with a turret" : ""}${levelThreeTypeText(record)}`],
     ["Tonnage", `${String(record.tons)} tons`],
     ["Tech base", TECH[record.techBase]],
     namesEras(ruleset) ? ["Year", record.year === null ? "not set" : String(record.year)] : ["Rules edition", editionLine(record.editionId, ruleset)],
