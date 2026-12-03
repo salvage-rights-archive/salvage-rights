@@ -30,7 +30,9 @@ const level = (record: Pick<VehicleRecord, "rulesLevel">) => record.rulesLevel ?
 /** An equipment row a vehicle may be offered: printed for vehicles, and at the record's level, tech base and time. `everything` lifts the tech base and time. */
 export function equipmentOffered(row: EquipmentRow, record: VehicleRecord, catalog: Catalog, everything = false): boolean {
   // The row as the record's edition sees it: a book may give a row to vehicles, or keep it from them (data/equipment/master-rules.ts).
-  if (!mountableOn(catalog.rowFor(row.id, record.editionId) ?? row, "vehicle")) return false;
+  // A munition choice is asked about as a copy with its choice mark taken off (`asEquipment`, rules/munitions.ts); the edition's own row of it still carries the mark, so the copy stands.
+  const edition = catalog.rowFor(row.id, record.editionId);
+  if (!mountableOn(edition === undefined || edition.choiceFor !== undefined ? row : edition, "vehicle")) return false;
   // The row as a BattleMech's: the unit check is ours (above); the rest is the one rule for every unit.
   return equipmentAvailable({ ...row, units: ["mech"] }, subjectOf(record), catalog, everything);
 }
