@@ -18,6 +18,7 @@ import {
   MECH_TYPES,
   MYOMER,
   PATCHWORK_ARMOR,
+  partIn,
   SHEET,
   STRUCTURE_TYPES,
   STRUCTURE_WEIGHT,
@@ -353,8 +354,9 @@ export function armorTypesUsed(record: Pick<MechRecord, "chassis" | "patchwork">
 }
 
 /** The critical slots a location's armor type takes when armor is patchwork (the Patchwork Armor Table); undefined for a type the table does not list. */
-export function patchworkSlotsFor(type: string): number | undefined {
-  return own(PATCHWORK_ARMOR.slots, type);
+export function patchworkSlotsFor(type: string, editionId?: string): number | undefined {
+  const own_ = editionId !== undefined && PATCHWORK_ARMOR.editions !== undefined && Object.hasOwn(PATCHWORK_ARMOR.editions, editionId) ? own(PATCHWORK_ARMOR.editions[editionId] ?? {}, type) : undefined;
+  return own_ ?? own(PATCHWORK_ARMOR.slots, type);
 }
 
 /** The tons of armor in one location when armor is patchwork: its points times the type's weight per point (1 over its points per ton),
@@ -461,7 +463,8 @@ function fixedLabels(record: MechRecord, config: NonNullable<ReturnType<typeof c
   for (const loc of Object.keys(size) as LocationCode[]) labels[loc] = Array<string>(size[loc] ?? 0).fill("");
   for (const loc of Object.keys(fixed) as LocationCode[]) fixed[loc]?.forEach((label, i) => set(loc, i, label));
 
-  const cockpit = own(COCKPITS.types, record.chassis.cockpit);
+  const cockpitRow = own(COCKPITS.types, record.chassis.cockpit);
+  const cockpit = cockpitRow && partIn(cockpitRow, record.editionId); // the book of the record's edition may place a cockpit's sensors and life support differently
   if (cockpit) {
     cockpit.cockpit.forEach((n, i) => set("HD", n - 1, cockpit.cockpitLabels?.[i] ?? "Cockpit"));
     for (const n of cockpit.sensors) set("HD", n - 1, "Sensors");
@@ -536,7 +539,7 @@ export function layout(record: MechRecord, factsOf: FactsOf): Layout {
   if (patchworkActive(record)) {
     // Patchwork: each location's type takes its own slots in that location (the Patchwork Armor Table); a type the table lacks takes none.
     const here = configurationOf(record.configuration);
-    const needed = (here ? (Object.keys(here.size) as LocationCode[]) : []).reduce((sum, loc) => sum + slotsFor(record, patchworkSlotsFor(armorTypeAt(record, loc)) ?? 0), 0);
+    const needed = (here ? (Object.keys(here.size) as LocationCode[]) : []).reduce((sum, loc) => sum + slotsFor(record, patchworkSlotsFor(armorTypeAt(record, loc), record.editionId) ?? 0), 0);
     partSlots.push({ part: "armor", needed, present: record.mounts.filter((m) => m.part === "armor").length });
   } else if (armor) {
     // A type with a place for each slot takes as many as the configuration's places add up to (a tripod's third leg takes some).

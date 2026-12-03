@@ -58,7 +58,8 @@ describe("the Master Rules, Revised chassis parts", () => {
   const keys = (kind: PartKind, techBase: "inner-sphere" | "clan") => partChoices(kind, record(techBase), "").map(([key]) => key).sort();
   it("lists the parts the book has and not the later ones, and a current edition lists every part", () => {
     expect(partListed("engine", "xl", MASTER_RULES_REVISED)).toBe(true);
-    expect(partListed("gyro", "xl", MASTER_RULES_REVISED)).toBe(false);
+    expect(partListed("gyro", "superheavy", MASTER_RULES_REVISED)).toBe(false);
+    expect(partListed("gyro", "xl", MASTER_RULES_REVISED)).toBe(true); // Maximum Tech's list (p. 62), Level Three
     expect(partListed("engine", "prototype-xl", MASTER_RULES_REVISED)).toBe(false);
     expect(partListed("engine", "compact", MASTER_RULES_REVISED)).toBe(true); // Maximum Tech's list (p. 58), Level Three
     expect(partListed("configuration", "quad", MASTER_RULES_REVISED)).toBe(true);
@@ -93,10 +94,10 @@ describe("the Master Rules, Revised chassis parts", () => {
 });
 
 describe("options the Master Rules, Revised book does not have", () => {
-  it("does not offer patchwork armor, which the current editions offer at Advanced from 3075", () => {
-    const at = (editionId: string) => patchworkOffered(bipedRecord({ editionId, year: 3080, rulesLevel: "experimental" }));
+  it("offers patchwork armor from Level Three (Maximum Tech p. 75) and not at Level Two, where the current editions offer it at Advanced from 3075", () => {
+    const at = (editionId: string, rulesLevel: "standard" | "experimental" = "experimental") => patchworkOffered(bipedRecord({ editionId, year: 3080, rulesLevel }));
     expect(at("total-warfare")).toBe(true);
-    expect(at(EDITION)).toBe(false);
+    expect([at(EDITION), at(EDITION, "standard")]).toEqual([true, false]);
   });
   it("offers a ProtoMech only the standard cockpit, armor, jump jets and biped body, no wing, and no more than 9 tons", () => {
     const proto = (editionId: string) => ({ ...newProtoRecord({ editionId }), tons: 9, year: 3140, rulesLevel: "experimental" as const });
