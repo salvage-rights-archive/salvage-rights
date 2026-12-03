@@ -11,7 +11,7 @@ import { BASE, applyEditToDoc, isChassis, omniLinkOf, omniMarkRefused, primaryOf
 import { checkVehicle } from "../../rules/vehicle/checks";
 import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
 import { vehicleCost } from "../../rules/vehicle/cost";
-import { vehicleChassisFindings, vehicleOmni, vehiclePodSpace } from "../../rules/vehicle/omni";
+import { vehicleChassisFindings, vehicleOmni, vehiclePodSpace, vehiclePodSpaceText } from "../../rules/vehicle/omni";
 import type { VehicleChassis } from "../../rules/vehicle/omni";
 import { vehicleTally } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
@@ -30,7 +30,7 @@ import VehicleBoundary from "./VehicleBoundary";
 import VehicleOfficialPanel, { VehicleOfficialBadge } from "./VehicleOfficial";
 import { ArmorPanel, EnginePanel, EquipmentPanel, HeatPanel, IdentityPanel, locationFieldId, mountDomId } from "./VehicleParts";
 import { VEHICLE_HOME, vehicleEditorHref, vehicleSheetHref } from "./routes";
-import { VEHICLE_COMPARE, VehiclePodSpace, podSpaceText, vehicleCompareNote } from "./VehiclePodSpace";
+import { VEHICLE_COMPARE, VehiclePodSpace, vehicleCompareNote } from "./VehiclePodSpace";
 import { COPY_FAILED, makeVehicleCopy } from "./edit";
 import type { MadeCopy, VehicleOnEdit } from "./edit";
 import { downloadVehicle, openVehicleStorage } from "./storage";
@@ -398,7 +398,7 @@ function FiguresPanel({ record, catalog, chassis }: { record: VehicleRecord; cat
     <section className="bt-panel" aria-labelledby="vehicle-figures">
       <h2 id="vehicle-figures">{chassis ? "Pod space and cost" : `${bvSpelled(record.editionId, "vehicle")} and cost`}</h2>
       <p>
-        {space !== undefined ? <strong>{podSpaceText(space, record.turret && record.motive !== "vtol")}</strong> : <strong>{`${bvLabel(record.editionId, "vehicle")} ${(bv?.total ?? 0).toLocaleString("en-US")}`}</strong>}
+        {space !== undefined ? <strong>{vehiclePodSpaceText(space)}</strong> : <strong>{`${bvLabel(record.editionId, "vehicle")} ${(bv?.total ?? 0).toLocaleString("en-US")}`}</strong>}
         {`${space !== undefined ? ". Cost of the base " : ", "}${cost.total.toLocaleString("en-US")} C-bills`}
       </p>
       {space !== undefined && <p className="bt-hint">{`The base has no ${bvLabel(record.editionId, "vehicle")}: it is not a legal unit until a configuration fills its pods (${book === undefined ? "TechManual p. 95" : pageOf(book, book.omniPage)}).`}</p>}

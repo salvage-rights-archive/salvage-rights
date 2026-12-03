@@ -51,6 +51,9 @@ export function Blank({ x, y, w, label, value }: { x: number; y: number; w: numb
 // ---- Data and inventory -------------------------------------------------------------------------------------------------------------------
 
 const RANGES = "Range brackets in hexes: SRV 0-6, MRV 7-12, LRV 13-20, ERV 21-25";
+/** What a base's two pod space lines take from the inventory below them: their height, and the inventory lines it then loses (`podSpaceLines`). */
+const POD_SPACE_ROOM = 56;
+const podSpaceLines = (profile: SheetProfile): number => Math.ceil(POD_SPACE_ROOM / (profile.layout === "current" ? 32 : 30));
 
 export function DataBlock({ rect, facts, profile }: Props) {
   const { x, y, w } = rect;
@@ -81,7 +84,18 @@ export function DataBlock({ rect, facts, profile }: Props) {
           <Check x={x + 570} y={y + 204} on={false} label="STOL" />
         </g>
       )}
-      {!at1 && <Inventory rect={{ x, y: y + 236, w, h: rect.h - 236 }} facts={facts} profile={profile} />}
+      {/* An OmniFighter base is no unit and has no Battle Value: its pod space is printed here, under the tech base line, and the inventory starts below it. */}
+      {facts.podSpace !== undefined && (
+        <g data-podspace="">
+          <text x={x + 24} y={y + 236} fontSize={20} fontWeight={700} fill={INK} {...squeeze(facts.podSpace.tons, 20, w - 48, true)}>
+            {facts.podSpace.tons}
+          </text>
+          <text x={x + 24} y={y + 260} fontSize={20} fill={INK} {...squeeze(facts.podSpace.slots, 20, w - 48)}>
+            {facts.podSpace.slots}
+          </text>
+        </g>
+      )}
+      {!at1 && <Inventory rect={{ x, y: y + 236 + POD_SPACE_ROOM * Number(facts.podSpace !== undefined), w, h: rect.h - 236 - POD_SPACE_ROOM * Number(facts.podSpace !== undefined) }} facts={facts} profile={profile} />}
     </Frame>
   );
 }
@@ -92,7 +106,7 @@ function Inventory({ rect, facts, profile }: Props) {
   const pitch = current ? 70 : 62;
   const av = w - 24 - 4 * pitch;
   const columns = { qty: 24, name: current ? 80 : 24, loc: av - 112, ht: av - 46, av };
-  const MAX = linesFor(profile);
+  const MAX = linesFor(profile) - (facts.podSpace === undefined ? 0 : podSpaceLines(profile));
   const shown = facts.weapons.slice(0, MAX);
   const rowH = current ? 32 : 30;
   const top = y + 58;
@@ -159,7 +173,7 @@ function Inventory({ rect, facts, profile }: Props) {
       })}
       {facts.weapons.length > MAX && (
         <text x={x + 24} y={top + (MAX + 1) * rowH + 4} fontSize={20} fill={INK}>
-          {`${String(facts.weapons.length - MAX)} more lines are in the text version of this sheet.`}
+          {`${String(facts.weapons.length - MAX)} more ${facts.weapons.length - MAX === 1 ? "line is" : "lines are"} in the text version of this sheet.`}
         </text>
       )}
       <text x={x + 24} y={top + (MAX + 2) * rowH + 6} fontSize={22} fontWeight={700} fill={INK}>

@@ -106,11 +106,12 @@ describe("the vehicle editor on a chassis", () => {
     const user = userEvent.setup();
     await saveChassis();
     openEditor("heph");
-    for (const id of ["field-motive", "field-cruise", "field-engine", "field-armor-type", "field-armor-tons", "field-tons"]) expect((await byId(id)).disabled, id).toBe(true);
+    for (const id of ["field-motive", "field-cruise", "field-engine", "field-armor-type", "field-armor-tons", "field-tons", "field-era"]) expect((await byId(id)).disabled, id).toBe(true); // the era is the chassis, and a change here would be dropped
+    expect((await byId("field-year")).disabled).toBe(false); // a configuration has a year of its own
     expect((await byId("field-heatSinks")).disabled).toBe(false); // pod heat sinks are the configuration's
     await user.click(screen.getByRole("button", { name: "Edit base" }));
     expect(screen.getByRole("tab", { name: "Base" }).getAttribute("aria-selected")).toBe("true");
-    for (const id of ["field-motive", "field-cruise", "field-engine", "field-armor-type", "field-armor-tons"]) expect((await byId(id)).disabled, id).toBe(false);
+    for (const id of ["field-motive", "field-cruise", "field-engine", "field-armor-type", "field-armor-tons", "field-era"]) expect((await byId(id)).disabled, id).toBe(false);
   });
 
   it("lists the base's fixed items without a way to remove them from a configuration, and the pods with one", async () => {
@@ -151,6 +152,18 @@ describe("the vehicle editor on a chassis", () => {
     expect(panel.textContent).not.toMatch(/BV[12] \d/);
   });
 
+  it("says nothing of the turret's share of the pod space while the base sets no turret weight (never up to 0 tons)", async () => {
+    const user = userEvent.setup();
+    const chassis = heph();
+    delete chassis.base.turretTons;
+    await saveChassis(chassis);
+    openEditor("heph");
+    await user.click(await screen.findByRole("tab", { name: "Base" }));
+    const panel = (await screen.findByRole("heading", { name: /cost/i })).closest("section") as HTMLElement;
+    expect(panel.textContent).toContain("Pod space: 6.5 tons, 8 item slots");
+    expect(panel.textContent).not.toMatch(/in the turret|up to 0/);
+  });
+
   it("sets the size of the base's cargo space in half tons, and the pod space follows", async () => {
     const user = userEvent.setup();
     await saveChassis();
@@ -176,13 +189,13 @@ describe("the vehicle editor on a chassis", () => {
     const hint = () => document.getElementById(`${size.id}-hint`) as HTMLElement;
     expect(size.getAttribute("aria-describedby")).toBe(`${size.id}-hint`);
     expect(hint().getAttribute("aria-live")).toBe("polite");
-    expect(hint().textContent).toBe("0.5 to any tons, in steps of 0.5.");
+    expect(hint().textContent).toBe("0.5 tons or more, in steps of 0.5.");
     fireEvent.change(size, { target: { value: "2.25" } });
-    expect(hint().textContent).toBe("2.25 is not a size we can take. Sizes are 0.5 to any tons, in steps of 0.5. Kept 4.");
+    expect(hint().textContent).toBe("2.25 is not a size we can take. Sizes are 0.5 tons or more, in steps of 0.5. Kept 4.");
     const panel = (await screen.findByRole("heading", { name: /cost/i })).closest("section") as HTMLElement;
     expect(panel.textContent).toContain("Pod space: 6 tons");
     fireEvent.change(size, { target: { value: "2.5" } });
-    expect(hint().textContent).toBe("0.5 to any tons, in steps of 0.5.");
+    expect(hint().textContent).toBe("0.5 tons or more, in steps of 0.5.");
   });
 
   it("shows a configuration's Battle Value and cost, and what its pods use of the pod space", async () => {

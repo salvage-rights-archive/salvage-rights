@@ -19,7 +19,7 @@ export default function SheetText({ facts, record, profile }: { facts: FighterFa
     ["Structural Integrity", facts.si || "not worked out"],
     ["Fuel points", facts.fuel || "not worked out"],
     ["Heat sinks", facts.sinks.line],
-    ...(facts.omni === undefined ? [] : ([["OmniFighter", facts.omni.base ? `The base: it is not a unit and has no Battle Value. ${facts.omni.lines.join(". ")}.` : "A configuration of an OmniFighter chassis."]] as [string, string][])),
+    ...(facts.omni === undefined ? [] : ([["OmniFighter", facts.omni.base ? `The base: it is not a unit and has no Battle Value. ${[facts.podSpace?.tons, facts.podSpace?.slots].filter((line): line is string => line !== undefined).join(". ")}.` : "A configuration of an OmniFighter chassis."]] as [string, string][])),
     ...(printsValue(profile)
       ? ([
           ["BV", facts.omni?.base === true ? "none, the base is not a unit" : facts.bv || "not worked out"],

@@ -6,7 +6,7 @@ import { omniFighterCite } from "../../data/aero";
 import { aeroLocationName, fighterArcs, fighterHeat, heatByArc } from "../../rules/aero";
 import type { AeroRecord } from "../../rules/aero";
 import { aeroBattleValue, aeroCost } from "../../rules/aero-bv";
-import { fighterOmni, fighterPodSpace, omniWeights } from "../../rules/aero-omni";
+import { fighterOmni, fighterPodSpace, fighterPodSpaceText, omniWeights } from "../../rules/aero-omni";
 import type { FighterChassis } from "../../rules/aero-omni";
 import type { Catalog } from "../../rules/catalog";
 import { BASE } from "../../rules/omni-core";
@@ -15,13 +15,7 @@ import type { CompareColumn } from "../editor/OmniBar";
 import { aeroBvName } from "./AeroBvPanel";
 
 const number = (x: number) => (x + 0).toLocaleString("en-US", { maximumFractionDigits: 2 });
-const tons = (x: number) => `${number(x)} ${x === 1 ? "ton" : "tons"}`;
 const slots = (n: number) => `${number(n)} weapon ${n === 1 ? "slot" : "slots"}`;
-
-/** The base's pod space as a sentence: the tons, and the open weapon slots of each arc. */
-export function podSpaceText(space: { tons: number; arcs: Record<string, number> }): string {
-  return `Pod space: ${tons(space.tons)}; open weapon slots: ${Object.entries(space.arcs).map(([arc, open]) => `${aeroLocationName(arc)} ${number(open)}`).join(", ")}`;
-}
 
 // The pod space of a chassis is worked out once for every row of its table.
 const spaceCache = new WeakMap<object, ReturnType<typeof fighterPodSpace>>();
@@ -70,7 +64,7 @@ export function BaseFigures({ record, chassis, catalog }: { record: AeroRecord; 
     <section className="bt-panel" aria-labelledby="aero-base-figures">
       <h2 id="aero-base-figures">Pod space and cost</h2>
       <p>
-        <strong>{podSpaceText(space)}</strong>
+        <strong>{fighterPodSpaceText(space)}</strong>
         {cost === null ? "" : `. Cost of the base ${cost.total.toLocaleString("en-US")} C-bills`}
       </p>
       <p className="bt-hint">{`The base has no ${aeroBvName(record.editionId)}: it is not a legal unit until a configuration fills its pods${cite === undefined ? "" : ` (${cite.book}, p. ${String(cite.page)})`}.`}</p>

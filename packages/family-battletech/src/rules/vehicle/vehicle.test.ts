@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { DEFAULT_EDITION } from "../../data/editions";
+import { VEHICLE_BV2_NO_BV } from "../../data/vehicle";
 import { partChoices } from "../availability";
 import { loadCatalog } from "../catalog";
 import { checkVehicle, markVehicleOfficial, vehicleOfficialState } from "./checks";
@@ -144,6 +145,14 @@ describe("Battle Value and cost, the book's Hephaestus (Primary)", () => {
   });
   it("cost is 1,995,000 C-bills (TechManual p. 285, worked example)", () => {
     expect(vehicleCost(prime, catalog).total).toBe(1_995_000);
+  });
+  it("gives the 4 tons of cargo no Battle Value, and the figure is still complete: the book's own Primary is valued without it (BV v4.1 p. 308)", () => {
+    const withCargo = { ...prime, mounts: [...prime.mounts, { id: "cargo", equipmentId: "cargo-standard-clan", name: "Cargo", location: "body", amount: 4 }] };
+    const bv = vehicleBv(withCargo, catalog);
+    expect([bv.total, bv.complete, bv.unvalued]).toEqual([777, true, []]);
+  });
+  it("reads that from the Battle Value 2 table's own figure, which cites the worked example and not the Master Rules page", () => {
+    expect(VEHICLE_BV2_NO_BV).toEqual({ cite: { book: "TechManual Battle Value v4.1", page: 308 }, stems: ["cargo-standard"] });
   });
 });
 

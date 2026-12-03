@@ -18,43 +18,54 @@ import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { armorChoices, engineChoices, motiveChoices } from "../../rules/vehicle/availability";
 import { tidy } from "../../rules/walk";
 import LevelSelect from "../editor/LevelSelect";
-import { NumberField, SelectField, TextField } from "../aero/fields";
+import { Field, NumberField, SelectField, TextField } from "../aero/fields";
 import { YearEraFields, eraFollowsBase } from "../YearEraFields";
 import { chosenMunition, munitionShort, reloadCost } from "../../rules/munitions";
 import { vehicleBookOf } from "./book";
-import { mountFor, munitionChoices, strayLocations, syncArmorLocations, turretShare } from "./edit";
-import type { VehicleOnEdit } from "./edit";
+import { mountFor, munitionChoices, readSize, sizeAllowed, strayLocations, syncArmorLocations, turretShare } from "./edit";
+import type { SizeRange, VehicleOnEdit } from "./edit";
 import VehicleDiagram from "./VehicleDiagram";
 import VehiclePicker, { vehiclePickerSource } from "./VehiclePicker";
 
 const num = (n: number): string => String(tidy(n));
 
 /**
- * The size of an item sold by size (cargo space, in half tons). A size out of range or off the step is not taken: the last good size is kept, and a short message tied to the field
- * (its description, announced politely) says which sizes are allowed.
+ * The size of an item sold by size (cargo space: half tons, or tenths under Master Rules, Revised). A size that is complete and allowed is taken as it is typed, and any other allowed size when the
+ * field is left (so "2" on the way to "2.5" is not taken as 2); one that is out of range or off the step is not taken, and a short message tied to the field (its description, announced politely) says
+ * which sizes are allowed and which size is kept.
  */
-function SizeField({ mount, size, onSet }: { mount: VehicleRecord["mounts"][number]; size: { unit: string; min: number; max?: number; step: number }; onSet: (value: number) => void }) {
-  const [refused, setRefused] = useState<number>();
+function SizeField({ mount, size, onSet }: { mount: VehicleRecord["mounts"][number]; size: SizeRange; onSet: (value: number) => void }) {
+  const id = `${mountDomId(mount.id)}-size`;
   const kept = mount.amount ?? size.min;
-  const allowed = `${num(size.min)} to ${size.max === undefined ? "any" : num(size.max)} ${size.unit}, in steps of ${num(size.step)}`;
+  const [draft, setDraft] = useState<string>();
+  const read = draft === undefined ? undefined : readSize(draft, size);
+  const allowed = sizeAllowed(size);
+  const hint = read?.kind === "refused" ? `${read.typed === undefined ? "Enter a number" : `${num(read.typed)} is not a size we can take`}. Sizes are ${allowed}. Kept ${num(kept)}.` : `${allowed}.`;
+  // A draft that no longer matches the record (after Undo, say) gives way to the record's size.
+  const shown = draft !== undefined && (read?.kind === "refused" || (read?.kind === "size" && (!read.complete || read.value === kept))) ? draft : num(kept);
   return (
-    <NumberField
-      id={`${mountDomId(mount.id)}-size`}
-      label={`Size of ${mount.name || "item"} (${size.unit})`}
-      value={kept}
-      min={size.min}
-      live
-      hint={refused === undefined ? `${allowed}.` : `${num(refused)} is not a size we can take. Sizes are ${allowed}. Kept ${num(kept)}.`}
-      onValid={(v) => {
-        const steps = v === null ? Number.NaN : v / size.step;
-        if (v === null || v < size.min || (size.max !== undefined && v > size.max) || Math.abs(steps - Math.round(steps)) > 1e-9) {
-          if (v !== null) setRefused(v);
-          return;
-        }
-        setRefused(undefined);
-        onSet(v);
-      }}
-    />
+    <Field id={id} label={`Size of ${mount.name || "item"} (${size.unit})`} hint={hint} live>
+      {(describedBy) => (
+        <input
+          id={id}
+          type="text"
+          inputMode="decimal"
+          value={shown}
+          aria-invalid={read?.kind === "refused" || undefined}
+          aria-describedby={describedBy}
+          onChange={(event) => {
+            const text = event.target.value;
+            setDraft(text);
+            const next = readSize(text, size);
+            if (next.kind === "size" && next.complete) onSet(next.value);
+          }}
+          onBlur={() => {
+            if (read?.kind === "size") onSet(read.value);
+            setDraft(undefined);
+          }}
+        />
+      )}
+    </Field>
   );
 }
 const plural = (n: number, word: string) => `${num(n)} ${word}${n === 1 ? "" : "s"}`;
@@ -153,7 +164,7 @@ export function IdentityPanel({ record, onEdit, fixed = false }: PartProps) {
           }}
         />
         <LevelSelect record={record} ruleset={ruleset} onChange={(next) => { onEdit((d) => void (d.rulesLevel = next)); }} />
-        <YearEraFields record={record} onEdit={onEdit} hint={record.rulesLevel === "unlimited" ? UNLIMITED_NOTE : above && asksLevels(ruleset) ? `Needed at ${level} rules: it sets the era and hides what did not exist yet.` : undefined} />
+        <YearEraFields record={record} onEdit={onEdit} eraDisabled={fixed} hint={record.rulesLevel === "unlimited" ? UNLIMITED_NOTE : above && asksLevels(ruleset) ? `Needed at ${level} rules: it sets the era and hides what did not exist yet.` : undefined} />
         <SelectField
           id="field-techBase"
           label="Tech base"
@@ -333,7 +344,7 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
   return (
     <section className="bt-panel bt-editor__wide" aria-labelledby="vehicle-equipment">
       <h2 id="vehicle-equipment">Weapons and equipment</h2>
-      <p className="bt-hint">{`${String(slots.used)} of ${String(slots.available)} item slots used. Every item takes one slot unless the table says otherwise${vehicleBookOf(record.editionId) === undefined ? "; ammunition goes in a bin of any weight." : ". All the ammunition for one kind of weapon counts as one item, however many bins or tons."}`}</p>
+      <p className="bt-hint">{`${String(slots.used)} of ${String(slots.available)} item slots used. Every item takes one slot unless the table says otherwise${vehicleBookOf(record.editionId) === undefined ? "; ammunition goes in a bin of any weight." : ". All the ammunition for one kind of weapon counts as one item, however many bins or tons. Ammunition is sold by the ton, machine gun ammunition by the half ton."}`}</p>
       {record.mounts.length === 0 ? <p>No equipment yet.</p> : (
         <ul className="bt-list bt-mounts" aria-label="Weapons and equipment">
           {record.mounts.map((m) => {

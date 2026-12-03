@@ -2,9 +2,8 @@
 // Type Modifiers, Defensive Factors and Speed Factor tables (printed pp. 315-316) and the item values in data/bv.ts, which the 'Mech method
 // shares. Nothing here throws: an item the book prints no BV for is left out of the total and listed in `unvalued`, and `complete` says so.
 import { VEHICULAR_STEALTH } from "../../data/chassis";
-import { VEHICLE_NO_BV } from "../../data/bv1";
 import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, TARGET_MODIFIER, TARGETING_COMPUTER_IDS } from "../../data/bv";
-import { AIRBORNE_MOTIVES, VEHICLE_BV, motiveOf } from "../../data/vehicle";
+import { AIRBORNE_MOTIVES, VEHICLE_BV, VEHICLE_BV2_NO_BV, motiveOf } from "../../data/vehicle";
 import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, munitionAmmoEntry, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
 import { bvWithMunition, chosenMunition, grenadeExtraBv } from "../munitions";
 import type { PilotSkills } from "../bv";
@@ -100,9 +99,8 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
       continue;
     }
     if (isModularArmor(row.id)) continue; // its points are in the armor total; it has no Battle Value of its own
-    // Cargo space has no Battle Value either: the book's Hephaestus Primary, whose base keeps 4 tons of it (TechManual p. 108), is valued from its armor, structure, probe, ECM suite and lasers alone (BV v4.1
-    // p. 308), so none is counted for it (our reading of that example for every vehicle).
-    if (VEHICLE_NO_BV.stems.includes(stemOf(row.id))) continue;
+    // Cargo space has no Battle Value either: the book's Hephaestus example (BV v4.1 p. 308, `VEHICLE_BV2_NO_BV`) counts none for the 4 tons its base keeps.
+    if (VEHICLE_BV2_NO_BV.stems.includes(stemOf(row.id))) continue;
     if (ARTEMIS_IDS[row.id] !== undefined) {
       artemis[m.location] = (artemis[m.location] ?? 0) + 1;
       continue;

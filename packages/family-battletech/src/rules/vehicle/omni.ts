@@ -210,18 +210,28 @@ export function turretLoad(record: VehicleRecord, catalog: Catalog): { tons: num
   return { tons: tidy(tons), capacity: tidy(record.turretTons * figures.turretCapacity) };
 }
 
+/** What a base leaves for pods: the tons, the item slots, and of those tons how many the turret may take (absent where the base has no turret or sets no weight for it). */
+export interface VehiclePodSpace {
+  tons: number;
+  items: number;
+  turretTons?: number;
+}
+
 /** The pod space of a base record: the tons its fixed parts leave, the item slots left, and how much of the tons the turret may take. */
-export function spaceOfBase(base: VehicleRecord, catalog: Catalog): { tons: number; items: number; turretTons: number } {
+export function spaceOfBase(base: VehicleRecord, catalog: Catalog): VehiclePodSpace {
   const tons = tidy(base.tons - vehicleTally(base, catalog).total);
   const slots = slotTally(base, catalog);
   const load = turretLoad(base, catalog);
-  return { tons, items: slots.available - slots.used, turretTons: load === undefined ? 0 : Math.max(0, Math.min(tons, tidy(load.capacity - load.tons))) };
+  return { tons, items: slots.available - slots.used, ...(load === undefined ? {} : { turretTons: Math.max(0, Math.min(tons, tidy(load.capacity - load.tons))) }) };
 }
 
 /** What the base leaves for pods (TechManual pp. 95, 108): tons, item slots, and of those tons how many the turret may take. */
-export function vehiclePodSpace(chassis: VehicleChassis, catalog: Catalog): { tons: number; items: number; turretTons: number } {
+export function vehiclePodSpace(chassis: VehicleChassis, catalog: Catalog): VehiclePodSpace {
   return spaceOfBase(build(chassis, undefined), catalog);
 }
+
+/** The pod space as one sentence, for the finding and the screen alike (the finding adds its full stop): the tons, the item slots and, where the base weighs its turret, how much of the tons the turret may take. */
+export const vehiclePodSpaceText = (space: VehiclePodSpace): string => `Pod space: ${tonsText(space.tons)}, ${slotsText(space.items)}${space.turretTons === undefined ? "" : `, with up to ${tonsText(space.turretTons)} of it in the turret`}`;
 
 /** The base of a resolved configuration, worked out from its link: the fixed items and the base's heat sinks, nothing else. */
 const baseOf = (record: VehicleRecord, link: OmniLinkCore): VehicleRecord => ({ ...record, mounts: record.mounts.filter((m) => link.baseMountIds.includes(m.id)), heatSinks: { ...record.heatSinks, count: link.baseHeatSinks } });
@@ -309,7 +319,7 @@ export function omniFindings(record: VehicleRecord, catalog: Catalog): Finding[]
   }
   if (link.isBase) {
     const space = spaceOfBase(record, catalog);
-    out.push(finding("omni-pod-space", "note", `Pod space: ${tonsText(space.tons)}, ${slotsText(space.items)}${turret && load !== undefined ? `, with up to ${tonsText(space.turretTons)} of it in the turret` : ""}.`, { cite: tm(FIGURES.pages.turret) }));
+    out.push(finding("omni-pod-space", "note", `${vehiclePodSpaceText(space)}.`, { cite: tm(FIGURES.pages.turret) }));
   }
   // Omni technology is one row for every Omni unit (rules/omni-core.ts). An edition with a book of its own names no year (Master Rules, Revised), so there is nothing to date.
   if (rulesetOf(record.editionId).rules?.vehicle !== undefined) return out;

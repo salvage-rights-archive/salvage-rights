@@ -15,13 +15,7 @@ import type { CompareColumn } from "../editor/OmniBar";
 import { vehicleBookOf } from "./book";
 
 const number = (x: number) => x.toLocaleString("en-US", { maximumFractionDigits: 2 });
-const tons = (x: number) => `${number(x)} ${x === 1 ? "ton" : "tons"}`;
 const slots = (n: number) => `${number(n)} item ${n === 1 ? "slot" : "slots"}`;
-
-/** The base's pod space as a sentence: the tons, the item slots and, with a turret, how much of the tons the turret may take. */
-export function podSpaceText(space: { tons: number; items: number; turretTons: number }, turret: boolean): string {
-  return `Pod space: ${tons(space.tons)}, ${slots(space.items)}${turret ? `, with up to ${tons(space.turretTons)} of it in the turret` : ""}`;
-}
 
 // The pod space of a chassis is worked out once for every row of its table.
 const spaceCache = new WeakMap<object, ReturnType<typeof vehiclePodSpace>>();

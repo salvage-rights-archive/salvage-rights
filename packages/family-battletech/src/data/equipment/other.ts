@@ -1290,8 +1290,7 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       { id: "armored-component-is", name: "Armored Component", techBase: "inner-sphere", tons: "armored-component-tons", availability: [{ from: 3061 }], units: ["mech", "industrialmech"] },
       { id: "armored-component-clan", name: "Armored Component", techBase: "clan", tons: "armored-component-tons", availability: [{ from: 3061 }], units: ["mech", "industrialmech"] },
-      // Our reading (p. 87, read against the page image): the page bars armor from pods, and the entry (p. 95) and its construction rule (p. 94) name no pod rule of their own, so an armored motive system, which is armor
-      // for the vehicle's motive parts and so as fixed as its lift equipment (TechManual p. 102), is a base part only. The owner may overrule it.
+      // The armored motive system is named by TO:AUE p. 87 as an item that cannot be a pod, and p. 94 says it cannot be pod-mounted (read against the page images), so it is a base part only.
       { id: "armored-motive-system-is", pod: false, podCite: { book: TO, page: 87 }, name: "Armored Motive System", techBase: "inner-sphere", tons: "armored-motive-is", availability: [{ from: 3071 }], units: ["vehicle"] },
       { id: "armored-motive-system-clan", pod: false, podCite: { book: TO, page: 87 }, name: "Armored Motive System", techBase: "clan", tons: "armored-motive-clan", availability: [{ from: 3057 }], units: ["vehicle"] },
     ],

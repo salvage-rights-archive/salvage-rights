@@ -12,14 +12,14 @@ import type { SheetProfile } from "../../../data/aero-sheet";
 import type { Catalog } from "../../../rules/catalog";
 import { officialLabel } from "../../../rules/official";
 import { aeroBattleValue, aeroCost } from "../../../rules/aero-bv";
-import { spaceOfBase } from "../../../rules/aero-omni";
+import { fighterPodSpaceText, spaceOfBase } from "../../../rules/aero-omni";
 import { omniLinkOf } from "../../../rules/omni-core";
-import { tidy } from "../../../rules/walk";
 
 /** Weapon and equipment lines printed before the rest wait for the text copy (the block has room for this many). */
 export const MAX_LINES_DRAWN = 14;
 
-/** How many inventory lines the sheet's block has room for: the current blank prints fourteen, the AeroTech 2 sheets nine (as the flagged page does). */
+/** How many inventory lines the sheet's block has room for: the current blank prints fourteen, the AeroTech 2 sheets eight. The flagged AeroTech 2 page has a ninth row, but the ammunition line that follows
+ * the inventory then runs into the heat sink line below it (the pod space lines of an OmniFighter's base sit above the block), so the ninth line waits for the text copy and the sheet says so. */
 export const linesFor = (profile: Pick<SheetProfile, "layout">): number => (profile.layout === "current" ? MAX_LINES_DRAWN : 8);
 
 export interface WeaponLine {
@@ -71,6 +71,8 @@ export interface FighterFacts {
   bv: string;
   cost: string;
   /** Set on a configuration or the base of an OmniFighter chassis (TechManual p. 181; AeroTech 2 p. 46; AeroTech 2: Revised p. 64). */
+  /** An OmniFighter base only: what it leaves for pods, as the two lines the data block prints where a configuration has its Battle Value (the base has none). One sentence, worked out once (`fighterPodSpaceText`). */
+  podSpace?: { tons: string; slots: string };
   omni?: {
     base: boolean;
     /** What the sheet says at its head: for the base, its pod space and the open weapon slots of each arc, where the Battle Value would go; for a configuration with fixed items, what the shading means (the base's own sheet is not shaded). */
@@ -184,8 +186,10 @@ export function fighterFacts(record: AeroRecord, catalog: Catalog, profile: Shee
       ? undefined
       : {
           base: link.isBase === true,
-          lines: space === undefined ? (fixedShown ? [FIXED_LEGEND] : []) : [`Pod space: ${String(tidy(space.tons))} tons`, `Open weapon slots: ${Object.entries(space.arcs).map(([arc, open]) => `${aeroLocationName(arc)} ${String(open)}`).join(", ")}`],
+          lines: space === undefined && fixedShown ? [FIXED_LEGEND] : [],
         };
+  const [tonsLine = "", slotsLine = ""] = space === undefined ? [] : fighterPodSpaceText(space).split("; ");
+  const podSpace = space === undefined ? undefined : { tons: tonsLine, slots: `${slotsLine.charAt(0).toUpperCase()}${slotsLine.slice(1)}` };
   return {
     title: name,
     typeLabel: record.unitType === "conventional-fighter" ? "Conventional fighter" : "Aerospace fighter",
@@ -206,5 +210,6 @@ export function fighterFacts(record: AeroRecord, catalog: Catalog, profile: Shee
     bv: bv && bv.unvalued.length === 0 ? whole(bv.total) : "",
     cost: cost && cost.unpriced.length === 0 ? whole(cost.total) : "",
     ...(omni === undefined ? {} : { omni }),
+    ...(podSpace === undefined ? {} : { podSpace }),
   };
 }
