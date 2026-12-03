@@ -199,3 +199,32 @@ describe("what a unit leaves to its side (pp. 91-93)", () => {
     expect(note(record)).toEqual(["its side adds 200, not in this figure, and an uplink's does not stack with it on a mobile HQ (Maximum Tech, Revised p. 91); its own 25 is in the defensive figure"]);
   });
 });
+
+describe("the heat of a defensive system (Master Rules, Revised pp. 152-153; Maximum Tech pp. 90, 99)", () => {
+  // The Grim Reaper GRM-R-PR29 as Technical Readout: 3055 Upgrade (FanPro 35006) p. 45 prints it, read against the page image: 55 t, 275 XL, 10 double heat sinks, ferro-fibrous armor, LRM 20 and 2 t of ammunition (RT),
+  // SRM 6 (LA) and 1 t (LT), ER large laser (RA), medium pulse laser (LA), an anti-missile system (CT) and 1 t (RT), CASE (LT). Armor: head 9, center torso 26 and 10, side torsos 18 and 8, arms 18, legs 26.
+  const grim = (): MechRecord =>
+    base({
+      tons: 55,
+      chassis: { engine: { type: "xl", rating: 275 }, gyro: "standard", cockpit: "standard", structure: "standard", armorType: "ferro-fibrous", myomer: "standard", heatSinks: { type: "double", count: 10 } },
+      armor: { HD: { front: 9 }, CT: { front: 26, rear: 10 }, LT: { front: 18, rear: 8 }, RT: { front: 18, rear: 8 }, LA: { front: 18 }, RA: { front: 18 }, LL: { front: 26 }, RL: { front: 26 } },
+      mounts: [
+        at("lrm-20-is", "RT", 0), at("ammo-lrm-20-is", "RT", 5), at("ammo-lrm-20-is", "RT", 6), at("srm-6-is", "LA", 4), at("ammo-srm-6-is", "LT", 0),
+        at("er-large-laser-is", "RA", 4), at("ams-is", "CT", 8), at("ammo-ams-is", "RT", 7), at("medium-pulse-laser-is", "LA", 6), at("case-is", "LT", 1),
+      ],
+    });
+  it("leaves the anti-missile system's heat out of the weapons fired: the page's heat is the weapons' (our reading of p. 153, where p. 152 puts the system with the defensive equipment), and the printed 1,133 comes out", () => {
+    const result = bv(grim());
+    // The weapons' heat is 6 + 4 + 12 + 4 = 26 with 2 for running: 28 against the 20 of ten double sinks, 8 x 5 = 40 off the defensive rating.
+    expect(result.offensive.totalWeaponHeat).toBe(26);
+    expect(result.defensive.heatSubtraction).toBe(40);
+    // Defensive: armor 185 x 2 = 370, structure 91 x 0.75 = 68.25, tonnage 55, the system 32 and its ammunition 11: 536.25, less 80 for the 4 t of ammunition (an extralight engine's slots take it anywhere) and 40 for heat = 416.25, x 1.3.
+    expect(result.defensive.rating).toBeCloseTo(541.125, 6);
+    expect(result.total).toBe(1133);
+  });
+  it("leaves a laser anti-missile system's heat out the same way, whatever its 2D6 prints", () => {
+    const without = bv(base({ mounts: [at("er-large-laser-is", "RA", 4)] }));
+    const withLaserAms = bv(base({ mounts: [at("er-large-laser-is", "RA", 4), at("laser-anti-missile-system-is", "CT", 8)] }));
+    expect(withLaserAms.offensive.totalWeaponHeat).toBe(without.offensive.totalWeaponHeat);
+  });
+});
