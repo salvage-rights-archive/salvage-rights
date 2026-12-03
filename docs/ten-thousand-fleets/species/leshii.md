@@ -78,7 +78,13 @@ The core of the species, and the part with the most rules attached.
 - **Collective trauma.** Enough traumatised LeShaii together can produce a psychic event that acts like a weapon —
   a nightmare born of a fleeing population that broke an invading army (ch. 117). It needs many LeShaii and a
   species that is already psychic (ch. 112). This is also why LeShaii refugees are dispersed across the Imperium
-  rather than housed together (ch. 88, 117).
+  rather than housed together (ch. 88, 117). Ch. 88 is the demonstration: 20,000 survivors in a camp built for 12,000,
+  and **gestalt night-terrors spreading for blocks in every direction**, because trauma slips the discipline LeShaii
+  children are trained in from an early age — one child's nightmare can infect a dozen or two dozen sleepers. An'cet's
+  word for the fix is the species' own: spread people out, into stability, family and counselling. The camp's children
+  made a mythology of it instead, naming whatever they believe followed the ships through the gate — **the Nightmare Singer**,
+  **She Whose Song Brings Torment**, or just **The Woman with the Bloody Hands**, drawn with elongated bloody
+  claws and black eyes, given stone altars in the alleys between the units and small piles of food as offerings.
 - **Jamming.** A charged crystal can push telepathic observers away (ch. 74). Crystals are the species' technology
   of choice for anything to do with minds.
 

@@ -121,7 +121,7 @@ human baseline — is 4.7 g, which is Arc's measured figure (ch. 6); Fitness 5 i
 is the 9 g a veteran pilot can pull beyond grav-field compensation (ch. 7). **More than 5 g** clears the space-based
 track; at 5 g or below the cadet is placed in ground-based training, which is what happens to Arc unless he builds
 the body to carry it. Arc's own figure moves: **4.7 g** at the start of term (ch. 6) and **4.9 g** by November (ch. 45),
-with the year-end requirement being five. The slope between the three canon figures is ours and awaits playtest.
+with the year-end requirement being five. The slope between the three canon figures is ours and awaits playtest. **Ch. 88 adds the ceiling and the paperwork:** Cassie asks her father for the **Comprehensive G-Force Adaptation** for Arc, and gets a Hyper Efficient Brain Flush instead, because the g-work"can't take that during the school year" — the symptoms are worse than in-womb modification and the treatment is unsafe without monitoring, so it has to be a summer at Auctoritas Station with his records and genome transferred from Vidako. A campaign rule follows from it: the big physical modifications are between-term events with a facility attached, not infirmary purchases, which is also why a cadet's merits buy the cheap end of the list.
 
 **A worked sheet.** Ch. 45 prints Arc's assessment: age 18, Cadet 4th Class, Cardiac Health 51st percentile, Cognitive
 Processing Speed **99.9th** (asterisked in the display, unexplained), Hand Eye Coordination 66th, Reflexes 50th, Spatial
