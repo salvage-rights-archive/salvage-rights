@@ -8,6 +8,8 @@ import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import type { AeroRecord } from "../../rules/aero";
 import { checkAero } from "../../rules/aero-checks";
+import { fighterOmni } from "../../rules/aero-omni";
+import { BASE, omniLinkOf, primaryOf } from "../../rules/omni-core";
 import AeroBoundary from "./AeroBoundary";
 import FighterSheet from "./sheet/FighterSheet";
 import { AERO_HOME, editorHref } from "./routes";
@@ -20,7 +22,7 @@ type Loaded =
   | { state: "missing" }
   | { state: "unreadable"; message: string }
   | { state: "failed" }
-  | { state: "ready"; catalog: Catalog; record: AeroRecord };
+  | { state: "ready"; catalog: Catalog; record: AeroRecord; /** The saved unit or chassis the sheet is of, for the link back to its editor. */ savedId: string; chassis: boolean };
 
 /** The sheet for the unit named in the address; whatever goes wrong while drawing it is caught and offered a way out. */
 export default function AeroSheetPage() {
@@ -34,6 +36,8 @@ export default function AeroSheetPage() {
 }
 
 function SheetLoader({ id }: { id: string }) {
+  const [params] = useSearchParams();
+  const configuration = params.get("c") ?? undefined;
   const [loaded, setLoaded] = useState<Loaded>({ state: "loading" });
   useEffect(() => {
     let live = true;
@@ -43,8 +47,14 @@ function SheetLoader({ id }: { id: string }) {
         const entry = await storage.get(id);
         if (!live) return;
         if (!entry) setLoaded({ state: "missing" });
-        else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
-        else setLoaded({ state: "ready", catalog, record: entry.record });
+        else if (entry.chassis) {
+          // An OmniFighter chassis prints one configuration, or the base (c=base); the Primary where the address names none.
+          const wanted = configuration === BASE || entry.chassis.configurations.some((c) => c.id === configuration) ? configuration : primaryOf(entry.chassis)?.id;
+          const record = fighterOmni.resolve(entry.chassis, wanted ?? BASE) ?? fighterOmni.resolve(entry.chassis, BASE);
+          if (record) setLoaded({ state: "ready", catalog, record, savedId: entry.id, chassis: true });
+          else setLoaded({ state: "unreadable", message: "" });
+        } else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
+        else setLoaded({ state: "ready", catalog, record: entry.record, savedId: entry.id, chassis: false });
       } catch {
         if (live) setLoaded({ state: "failed" });
       }
@@ -52,9 +62,9 @@ function SheetLoader({ id }: { id: string }) {
     return () => {
       live = false;
     };
-  }, [id]);
+  }, [id, configuration]);
 
-  if (loaded.state === "ready") return <Sheet record={loaded.record} catalog={loaded.catalog} />;
+  if (loaded.state === "ready") return <Sheet record={loaded.record} catalog={loaded.catalog} savedId={loaded.savedId} configuration={loaded.chassis ? (omniLinkOf(loaded.record.omni)?.configurationId ?? BASE) : undefined} />;
   // No heading while loading: the frame names the page after the first heading it finds, which should be the unit's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (
@@ -76,7 +86,7 @@ function SheetLoader({ id }: { id: string }) {
   );
 }
 
-function Sheet({ record, catalog }: { record: AeroRecord; catalog: Catalog }) {
+function Sheet({ record, catalog, savedId, configuration }: { record: AeroRecord; catalog: Catalog; savedId: string; configuration?: string | undefined }) {
   const profile = sheetProfileFor(record.editionId, record.unitType);
   const errors = useMemo(() => checkAero(record, catalog).filter((f) => f.level === "error").length, [record, catalog]);
   const title = `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed unit";
@@ -88,7 +98,7 @@ function Sheet({ record, catalog }: { record: AeroRecord; catalog: Catalog }) {
           <Link className="bt-back" to={AERO_HOME}>
             <span aria-hidden="true">&larr; </span>Your AeroTech units
           </Link>
-          <Link className="bt-button bt-button--secondary" to={editorHref(record.id)}>
+          <Link className="bt-button bt-button--secondary" to={editorHref(savedId, configuration)}>
             Edit
           </Link>
           {profile && (

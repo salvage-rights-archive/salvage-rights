@@ -99,7 +99,7 @@ export default function AeroBvPanel({ record, catalog }: { record: AeroRecord; c
 }
 
 /** The current AeroTech edition uses the TechManual system, BV2; the older editions have their own system and keep the words. */
-function aeroBvName(editionId: string): string {
+export function aeroBvName(editionId: string): string {
   return editionId === DEFAULT_AERO_EDITION ? bvLabel(editionId, "aero") : "Battle Value";
 }
 
