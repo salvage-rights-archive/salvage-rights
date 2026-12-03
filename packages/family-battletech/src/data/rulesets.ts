@@ -11,6 +11,7 @@ import type { EraRow } from "./editions";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
 import { MASTER_RULES_REVISED_RULES } from "./master-rules";
 import type { EditionRules } from "./master-rules";
+import type { EditionUnits } from "./master-rules-units";
 
 export type GameId = "classic" | "gothic";
 export type TechBaseChoice = "inner-sphere" | "clan" | "mixed";
@@ -162,6 +163,9 @@ export const showEverythingOffered = (ruleset: Ruleset): boolean => ruleset.game
 
 /** Whether the ruleset names any eras, so that a unit has a year and an era to pick: Classic and Gothic do, the older Classic editions do not. */
 export const namesEras = (ruleset: Ruleset): boolean => ruleset.eras.length > 0;
+
+/** The fixed infantry and battle armor entries an edition offers instead of construction, or undefined where those families are built. */
+export const listedUnits = (ruleset: Ruleset): EditionUnits | undefined => ruleset.rules?.units;
 
 /** Whether an edition builds a unit type (a 'Mech type, or a family such as vehicle, protomech, aero or infantry): the one answer for every reader (the new-unit form, the unit-type check, the type
  * choices, a type's level and the copy to another edition). An edition that keeps a list of its own (`Edition.ownUnitTypes`) builds what that list marks ready; any other builds every family the
