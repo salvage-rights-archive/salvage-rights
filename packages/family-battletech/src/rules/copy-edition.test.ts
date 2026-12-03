@@ -110,8 +110,8 @@ describe("copying a Total Warfare 'Mech to Master Rules, Revised", () => {
     expect(lacks.find((l) => l.what === "Light PPC")?.why).toBeUndefined();
     expect(lacks.find((l) => l.what === "Mixed technology")?.why).toBe("Builds Inner Sphere or Clan only.");
     const tom = plain(MR);
-    tom.mounts.push(mount("tom", "long-tom-artillery-is", "RT", 2));
-    expect(copyToEdition(tom, TW, catalog).lacks.find((l) => l.what === "Long Tom Artillery")?.why).toBe("Only Master Rules, Revised prints it.");
+    tom.mounts.push(mount("tom", "ammo-flare-lrm-is", "RT", 2));
+    expect(copyToEdition(tom, TW, catalog).lacks.find((l) => l.what === "Flare LRM Ammo")?.why).toBe("Only Master Rules, Revised prints it.");
   });
   it("names an item the book lists when a Clan 'Mech carried Inner Sphere Star League equipment the book does not lend", () => {
     const clan = plain(TW, { techBase: "clan", year: 3060 });
@@ -172,10 +172,10 @@ describe("the OFFICIAL mark and the import baseline", () => {
 describe("copying a Master Rules, Revised 'Mech to Total Warfare", () => {
   it("lists a row only that book prints, and keeps it", () => {
     const source = plain(MR);
-    source.mounts.push(mount("tom", "long-tom-artillery-is", "RT", 2));
+    source.mounts.push(mount("tom", "ammo-flare-lrm-is", "RT", 2));
     const copy = copyToEdition(source, TW, catalog);
-    expect(copy.record.mounts.some((m) => m.equipmentId === "long-tom-artillery-is")).toBe(true);
-    expect(whats(copy.lacks)).toContain("Long Tom Artillery");
+    expect(copy.record.mounts.some((m) => m.equipmentId === "ammo-flare-lrm-is")).toBe(true);
+    expect(whats(copy.lacks)).toContain("Flare LRM Ammo");
   });
   it("asks the level the unit needs, and says the unit has no year where that level needs one", () => {
     const plainCopy = copyToEdition(plain(MR), TW, catalog);

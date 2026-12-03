@@ -39,9 +39,9 @@ describe("what a vehicle lacks under another edition", () => {
     expect(whats(vehicleOmni.lacksOf(wide, MR, catalog))).toEqual(["Year", "Compact Fusion engine", "Light PPC"]);
   });
   it("names what only the edition prints when it goes the other way, and no Inner Sphere item for a Clan vehicle that no longer borrows it", () => {
-    const longTom = record(MR, { mounts: [mount("w", "long-tom-artillery-is", "f")] });
+    const longTom = record(MR, { techBase: "clan", mounts: [mount("w", "ammo-swarm-i-clan", "f")] });
     const found = copyVehicleToEdition(longTom, TW, catalog).lacks;
-    expect(found.filter((l) => l.what !== "A year")).toEqual([{ what: "Long Tom Artillery", why: "Only Master Rules, Revised prints it." }]);
+    expect(found.filter((l) => l.what !== "A year")).toEqual([{ what: "Swarm-I LRM Ammo", why: "Only Master Rules, Revised prints it." }]);
     const clan = record(TW, { techBase: "clan", mounts: [mount("w", "medium-laser-is", "f")], year: 3060 });
     expect(copyVehicleToEdition(clan, MR, catalog).lacks.filter((l) => l.what === "Medium Laser")).toEqual([{ what: "Medium Laser", why: "No Inner Sphere equipment for a Clan vehicle." }]);
   });

@@ -22,10 +22,6 @@ const under = (editionId: string, techBase: TechBase = "inner-sphere", patch: Pa
 
 /** What the book prints that no current book does: id and printed page. */
 const ONLY: [id: string, page: number][] = [
-  ["long-tom-artillery-is", 122],
-  ["ammo-long-tom-artillery-is", 122],
-  ["long-tom-artillery-clan", 123],
-  ["ammo-long-tom-artillery-clan", 123],
   ["ammo-flare-lrm-is", 141],
   ["ammo-flare-lrm-clan", 141],
   ["ammo-incendiary-ac-is", 133],
@@ -71,15 +67,6 @@ describe("the items only the book prints", () => {
       expect([id, row?.onlyEditions, row?.cite, row?.checked, pageOf(id)]).toEqual([id, [EDITION], { book: BOOK, page }, "page", page]);
     }
   });
-  it("carry the figures the Long Tom's table row prints, and take a ton of ammunition for five shots", () => {
-    for (const base of ["is", "clan"] as const) {
-      const gun = catalog.byId(`long-tom-artillery-${base}`)!;
-      // Not splittable (p. 120 names only the Arrow IV, Thumper and Sniper), and typed like its sibling artillery rows. At 30 slots no 'Mech holds it: it waits for the vehicle slice.
-      expect([gun.heat, gun.tons, gun.slots, gun.damage, gun.splittable, gun.type, gun.techBase]).toEqual([20, 30, 30, "20/10", undefined, "AE, S, F", base === "is" ? "inner-sphere" : "clan"]);
-      const ammo = catalog.byId(`ammo-${gun.id}`)!;
-      expect([ammo.shotsPerTon, ammo.tons, ammo.slots]).toEqual([5, 1, 1]);
-    }
-  });
   it("are hidden under every current edition and Gothic, at every level, and offered to a record of their base under the edition", () => {
     for (const [id] of ONLY) {
       const row = catalog.byId(id)!;
@@ -90,17 +77,14 @@ describe("the items only the book prints", () => {
           expect(catalog.offered(editionId, { techBase: row.techBase, year: null, level }).map((r: EquipmentRow) => r.id)).not.toContain(id);
         }
       }
-      // The Long Tom (and its ammunition) is for vehicles: no 'Mech can hold 30 slots, so the 'Mech picker does not list it.
-      const vehiclesOnly = /long-tom/.test(id);
-      expect([id, equipmentAvailable(row, under(EDITION, row.techBase), catalog)]).toEqual([id, !vehiclesOnly]);
-      expect([id, catalog.offered(EDITION, { techBase: row.techBase, year: null }).map((r: EquipmentRow) => r.id).includes(id)]).toEqual([id, !vehiclesOnly]);
-      if (vehiclesOnly) expect([id, row.units, catalog.offered(EDITION, { techBase: row.techBase, year: null, unit: "vehicle" }).map((r: EquipmentRow) => r.id).includes(id)]).toEqual([id, ["vehicle"], true]);
+      expect([id, equipmentAvailable(row, under(EDITION, row.techBase), catalog)]).toEqual([id, true]);
+      expect([id, catalog.offered(EDITION, { techBase: row.techBase, year: null }).map((r: EquipmentRow) => r.id).includes(id)]).toEqual([id, true]);
       const other = row.techBase === "clan" ? "inner-sphere" : "clan";
       expect([id, equipmentAvailable(row, under(EDITION, other), catalog)]).toEqual([id, false]);
     }
   });
   it("are an availability error on a record of a current edition that carries one, and none under the edition", () => {
-    const record = under("total-warfare", "inner-sphere", { year: 3025, mounts: [mount("t", "long-tom-artillery-is", "RT", null)] });
+    const record = under("total-warfare", "inner-sphere", { year: 3025, mounts: [mount("t", "ammo-flare-lrm-is", "RT", null)] });
     const errors = (r: MechRecord) => runChecks(r, catalog).filter((f) => f.check === "availability" && f.level === "error");
     const found = errors(record);
     expect(found).toHaveLength(1);
@@ -112,10 +96,10 @@ describe("the items only the book prints", () => {
     const record = under(EDITION, "inner-sphere", { mounts: [mount("t", "long-tom-artillery-is", "RT", null)] });
     const found = runChecks(record, catalog).filter((f) => f.check === "unit-type" && f.level === "error");
     expect(found.map((f) => f.message)).toEqual(["t is not equipment a BattleMech may mount."]);
-    expect(found[0]?.cite).toEqual({ book: BOOK, page: 122 });
+    // The row now cites the current book, which the runner drops from a record of another edition.
+    expect(found[0]?.cite).toBeUndefined();
   });
   it("never match a name from an import under a current edition", () => {
-    expect(catalog.match("Long Tom Artillery", "inner-sphere")).toBeUndefined();
     expect(catalog.match("Precision Autocannon Ammo", "clan")).toBeUndefined();
     expect(catalog.match("Incendiary Autocannon Ammo", "inner-sphere")).toBeUndefined();
     expect(catalog.match("Flare LRM Ammo", "inner-sphere")).toBeUndefined();

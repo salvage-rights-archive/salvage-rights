@@ -16,8 +16,8 @@
 //
 // The Capital Weapons tables of both AeroTech 2 books print what the catalog's capital rows already hold (heat, attack value at capital scale, range
 // class, tons: the same in both books and in Total Warfare, archive note for conflict 151), so those rows have no overlay; only the ammunition per shot
-// and the class names are new, and they are catalog fields. The Long Tom artillery piece (AeroTech 2: Revised pp. 72 and 74) has no catalog row: the
-// catalog's Long Tom is the cannon, a different weight, and no TechManual or Total Warfare page names the artillery piece to date it.
+// and the class names are new, and they are catalog fields. The Long Tom artillery piece (AeroTech 2: Revised pp. 72 and 74) has a catalog row now (TO:AUE p. 217, for vehicles only: the aerospace
+// columns are not offered), but this table has no entry for it yet, and the catalog's Long Tom Cannon is a different item.
 //
 // "attack" is the table's single Attack Value (a missile or autocannon value is for the whole weapon), kept as the book prints it ("25/20/10"
 // for the heavy Gauss rifle). "maxRange" is the table's maximum range class. "ammoPerTon" is the Ammo per Ton column (Ammo (tons) in Revised).

@@ -443,7 +443,7 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     checked: "page",
     prices: {
       "bloodhound-active-probe": 500_000, "watchdog-cews": 600_000, "angel-ecm": 750_000, "artemis-v": 250_000,
-      "arrow-iv": 450_000, "thumper-artillery": 187_500, "sniper-artillery": 300_000,
+      "arrow-iv": 450_000, "thumper-artillery": 187_500, "sniper-artillery": 300_000, "long-tom-artillery": 450_000,
       "thumper-cannon": 200_000, "sniper-cannon": 475_000, "long-tom-cannon": 650_000,
       "hyper-velocity-ac-2": 100_000, "hyper-velocity-ac-5": 160_000, "hyper-velocity-ac-10": 230_000,
       "protomech-ac-2": 95_000, "protomech-ac-4": 133_000, "protomech-ac-8": 175_000,
@@ -642,7 +642,7 @@ export const MUNITION_PRICE: Sourced & { rows: Record<string, { perTon: number }
   rows: {
     "ammo-flamer-coolant": { perTon: 3_000 }, "ammo-flamer-corrosive": { perTon: 5_000 }, "ammo-flamer-flame-retardant-foam": { perTon: 1_000 },
     "ammo-flamer-inferno-fuel": { perTon: 2_000 }, "ammo-flamer-oil-slick": { perTon: 2_000 }, "ammo-flamer-paint-obscurant": { perTon: 1_000 },
-    "ammo-flamer-water": { perTon: 500 }, "ammo-air-defense-arrow": { perTon: 45_000 }, "ammo-arrow-iv": { perTon: 10_000 }, "ammo-arrow-iv-homing": { perTon: 15_000 },
+    "ammo-flamer-water": { perTon: 500 }, "ammo-air-defense-arrow": { perTon: 45_000 }, "ammo-arrow-iv": { perTon: 10_000 }, "ammo-arrow-iv-homing": { perTon: 15_000 }, "ammo-long-tom-artillery": { perTon: 10_000 },
     "ammo-caseless-ac": { times: 1.5 }, "ammo-flak-ac": { times: 1.5 }, "ammo-tracer-ac": { times: 1.5 }, "ammo-arrow-iv-cluster": { times: 1.5 },
     "ammo-cluster-long-tom": { times: 1.5 }, "ammo-cluster-sniper": { times: 1.5 }, "ammo-cluster-thumper": { times: 1.5 }, "ammo-flechette-artillery": { times: 1.5 },
     "ammo-copperhead-long-tom": { times: 1.5 }, "ammo-copperhead-sniper": { times: 1.5 }, "ammo-copperhead-thumper": { times: 1.5 },

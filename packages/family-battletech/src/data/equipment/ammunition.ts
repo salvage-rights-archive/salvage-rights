@@ -659,16 +659,23 @@ export const AMMUNITION: EquipmentGroup[] = [
       { id: "ammo-fuel-air-long-tom-cannon-clan", name: "Fuel-Air Shell (Long Tom Cannon) Ammo" },
     ],
   },
+  // Ammunition of the Long Tom artillery piece (TO:AUE printed p. 217: five shots a ton, pre-spaceflight, the date the Thumper and Sniper rows take). It is for the vehicles
+  // that mount the piece (`units`). Master Rules, Revised prints the same five shots a ton (p. 122 table), so the edition has no overlay.
+  {
+    defaults: { kind: "ammunition", cite: { book: TO, page: 217 }, playCite: { book: TO, page: 216 }, checked: "page", tons: 1, slots: 1, shotsPerTon: 5, availability: [{ from: 1950 }], rulesLevel: "advanced", units: ["vehicle"] },
+    items: [
+      { id: "ammo-long-tom-artillery-is", name: "Long Tom Artillery Ammo", techBase: "inner-sphere" },
+      { id: "ammo-long-tom-artillery-clan", name: "Long Tom Artillery Ammo", techBase: "clan" },
+    ],
+  },
   // Rounds only BattleTech Master Rules, Revised Edition prints (read against its page images), hidden from every other edition (`onlyEditions`). The book prints no dates:
-  // each row takes the span of its nearest row (the Long Tom ammunition the Thumper's and Sniper's, the incendiary autocannon round the flechette round's, the Clan precision
+  // each row takes the span of its nearest row (the incendiary autocannon round the flechette round's, the Clan precision
   // round the Clan armor-piercing round's, the Flare LRM the incendiary LRM's, the Clan Narc explosive pod the Clan Narc beacon's, the Clan Swarm-I round the Inner Sphere Swarm-I round's: its entry, p. 143, names no maker or tech base and no erratum limits it) and is marked inferred. Each has the shape of that
-  // nearest row: the Long Tom's ammunition is five shots a ton (p. 122 table), the Narc pods six, and the missile and autocannon rounds carry the launcher's own shots (`feeds`)
+  // nearest row: the Narc pods carry six, and the missile and autocannon rounds carry the launcher's own shots (`feeds`)
   // or, for the autocannon rounds, none of their own, as the rows beside them do: the shots they print on a sheet come from the standard autocannon on the unit, by the row's edition override (`feeds: ["ac"]`, half for armor-piercing and precision, p. 133), which the other editions do not have. Only standard launchers take a Flare round (p. 141), so it feeds the LRM alone.
   {
     defaults: { kind: "ammunition", cite: { book: "BattleTech Master Rules, Revised Edition", page: 133 }, checked: "page", onlyEditions: ["master-rules-revised"], tons: 1, slots: 1, yearsInferred: true },
     items: [
-      { id: "ammo-long-tom-artillery-is", name: "Long Tom Artillery Ammo", units: ["vehicle"], techBase: "inner-sphere", shotsPerTon: 5, availability: [{ from: 1950 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 122 } },
-      { id: "ammo-long-tom-artillery-clan", name: "Long Tom Artillery Ammo", units: ["vehicle"], techBase: "clan", shotsPerTon: 5, availability: [{ from: 1950 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 123 } },
       { id: "ammo-incendiary-ac-is", name: "Incendiary Autocannon Ammo", techBase: "inner-sphere", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3055 }] },
       { id: "ammo-incendiary-ac-clan", name: "Incendiary Autocannon Ammo", techBase: "clan", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3105 }] },
       { id: "ammo-precision-clan", name: "Precision Autocannon Ammo", techBase: "clan", editions: { "master-rules-revised": { feeds: ["ac"], shotsFactor: 0.5 } }, availability: [{ from: 3105 }] },

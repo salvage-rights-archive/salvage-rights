@@ -831,14 +831,20 @@ export const WEAPONS: EquipmentGroup[] = [
     ],
   },
   {
-    // The Long Tom artillery piece of BattleTech Master Rules, Revised Edition (printed pp. 122-123, read against the page images; the Equipment chapter names it on p. 131).
-    // No current book's table lists it for a BattleMech (the Long Tom Cannon above is a different item), so the row is hidden from every other edition (`onlyEditions`).
-    // The book prints no dates: the span is the Thumper's and Sniper's, so the years are marked inferred. Heat, tons and slots are the book's, as is the damage, 20 in the
-    // target hex and 10 in those next to it; the book's range is a maximum of 20 mapsheets, which the range figures cannot hold, so it is `mapsheets` (the Arrow IV, Sniper and Thumper carry theirs in their rows' edition overrides). Not splittable: p. 120 names only the Arrow IV, Thumper and Sniper. At 30 slots no Mech can hold it: it is for vehicles only (`units`), so the Mech picker does not list it. A vehicle counts it as one item (`by`, Master Rules, Revised p. 126: each weapon is one).
-    defaults: { kind: "weapon", cite: { book: "BattleTech Master Rules, Revised Edition", page: 122 }, checked: "page", onlyEditions: ["master-rules-revised"], units: ["vehicle"], by: { vehicle: { slots: 1 } }, availability: [{ from: 1950 }], yearsInferred: true, tons: 30, slots: 30, type: "AE, S, F", heat: 20, damage: "20/10", mapsheets: 20 },
+    // The Long Tom artillery piece as the current rules print it (TO:AUE printed p. 96, tables pp. 216-217, read against the page images): 30 tons, heat 20, 25A, 30 boards, Advanced,
+    // both tech bases, pre-spaceflight (`from: 1950`, as the Thumper and Sniper). It is a different item from the Long Tom Cannon above. The Space table prints a figure for a combat
+    // vehicle (1 item), a support vehicle (15 slots, the note below, as the Arrow IV's) and NA for a BattleMech, so the row is for vehicles only (`units`) and the 'Mech picker does not list
+    // it: the owner ruled on 2026-12-03 that what a current-rules 'Mech mounts is the Long Tom Cannon, not this piece. `slots` is the combat vehicle's figure and is never read for a 'Mech. The
+    // small craft, DropShip and mobile structure columns (1 each) are not offered yet: the aerospace weapon tables have no Long Tom entry. The range, 30 boards, is not stored: the current
+    // artillery rows hold none (the sheet's range columns are for the range bands).
+    // BattleTech Master Rules, Revised Edition prints the piece itself (printed pp. 122-123; the Equipment chapter names it on p. 131) with other figures, kept as that edition's overlay:
+    // damage 20 in the target hex and 10 beside it, a longest range of 20 mapsheets (the range figures cannot hold it, so `mapsheets`) and 30 slots, which no 'Mech can hold: under that
+    // edition too the piece is a vehicle's alone, one item (`by`, Master Rules, Revised p. 126: each weapon is one). Not splittable (p. 120 names only the Arrow IV, Thumper and Sniper).
+    // The edition prints no dates; its list takes the row's pre-spaceflight span.
+    defaults: { kind: "weapon", cite: { book: TO, page: 217 }, playCite: { book: TO, page: 216 }, checked: "page", rulesLevel: "advanced", units: ["vehicle"], by: { vehicle: { slots: 1, note: "Support vehicle: 15 slots" } }, availability: [{ from: 1950 }], tons: 30, slots: 1, type: "AE, S, F", heat: 20, damage: "25A" },
     items: [
-      { id: "long-tom-artillery-is", name: "Long Tom Artillery", techBase: "inner-sphere" },
-      { id: "long-tom-artillery-clan", name: "Long Tom Artillery", techBase: "clan", cite: { book: "BattleTech Master Rules, Revised Edition", page: 123 } },
+      { id: "long-tom-artillery-is", name: "Long Tom Artillery", techBase: "inner-sphere", editions: { "master-rules-revised": { damage: "20/10", mapsheets: 20, slots: 30 } } },
+      { id: "long-tom-artillery-clan", name: "Long Tom Artillery", techBase: "clan", editions: { "master-rules-revised": { damage: "20/10", mapsheets: 20, slots: 30 } } },
     ],
   },
 ];
