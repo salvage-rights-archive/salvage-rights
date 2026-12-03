@@ -303,7 +303,6 @@ export const UNFIXED: Record<string, string> = {
   "docking-collar-post-boom-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   // Items whose BV is a modifier or a figure that depends on the unit, which the BV rules here do not compute (TO:AUE pp.192-197).
   "blue-shield-is": "it adds 0.2 to the armor type modifier and counts as a Gauss weapon for the defensive rating (TO:AUE pp.192, 194)",
-  "talons-clan": "its BV is the kick damage after Triple-Strength Myomer times 1 (TO:AUE p.197), and the pair of Talons with their 1.5 on kicks (p.102) leaves the figure unclear",
   "ram-plate-clan": "the scenario rule that introduces it prints no Battle Value (Operational Turning Points: Hanseatic Crusade p. 30)",
   "jump-pack-is": "it adds Jumping MP from the pack weight and the unit weight, not computed here (TO:AUE p.192)",
   "jump-pack-clan": "it adds Jumping MP from the pack weight and the unit weight, not computed here (TO:AUE p.192)",
@@ -462,7 +461,7 @@ export const HEAT_EFFICIENCY_BONUS: Record<string, number> = { "risc-emergency-c
  * capacity by 1.4 instead and its example gives both results; the table's reading is the one mordel.net and MegaMekLab use, and it is followed until an errata settles it. */
 export const RADICAL_HEAT_SINK: Sourced & { id: string; perSink: number } = { cite: { book: IO, page: 190 }, checked: "page", id: "radical-heat-sink-is", perSink: 0.4 };
 /** Physical weapons: BV is the weapon's damage times the factor (the table's footnote ** says damage after TSM). Damage by 'Mech tonnage: Total Warfare p. 146, TechManual pp. 220, 236, 237. */
-export const PHYSICAL_BV: Sourced & { rows: Record<string, { factor: number; damage: "hatchet" | "sword" | "blade" | "claws" | "mace" | "lance" | number; fixed?: true }> } = {
+export const PHYSICAL_BV: Sourced & { rows: Record<string, { factor: number; damage: "hatchet" | "sword" | "blade" | "claws" | "mace" | "lance" | "talons" | number; fixed?: true; once?: true }> } = {
   cite: { book: TM, page: 317 },
   checked: "page",
   rows: {
@@ -480,6 +479,11 @@ export const PHYSICAL_BV: Sourced & { rows: Record<string, { factor: number; dam
     // Lance: the unit's tonnage over 5, rounded up (TO:AUE p.102), times 1 on the table's line "(Dmg x 1)*", whose footnote takes the damage after every
     // modification such as TSM (p.195), so TSM doubles it as it does the others. A live 80-ton Lance IndustrialMech (Mordel, im 356) reproduces it exactly.
     "lance-is": { factor: 1, damage: "lance" },
+    // Talons: the table line is "(Kick Dmg x 1)*", whose footnote takes the final damage after every modification such as TSM (TO:AUE p.197). The Talons multiply a
+    // kick's damage by 1.5, rounded to the nearest whole number with .5 up, and a kick that Triple-Strength Myomer has doubled is the one they multiply (p.103). A
+    // 'Mech has no Battle Value for the plain kick, so the item is worth the damage it adds to one kick, not the whole kick; the legs' pairs are one item, counted once
+    // (the entry says all legs carry them and the weight is one share for the set). Mordel's author reads it the same way: 10 on a 100-ton 'Mech, 20 with TSM (his reply, 2026-12-02).
+    "talons-clan": { factor: 1, damage: "talons", once: true },
   },
 };
 

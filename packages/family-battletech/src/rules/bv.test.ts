@@ -427,6 +427,18 @@ describe("Dark Age, signature and enhancement rules (TO:AUE pp. 192-194, IO:AE p
     expect(battleValue(biped([m("lance-is", "RA"), m("tsm-is", "LT")]), catalog).offensive.equipment).toBe(20);
   });
 
+  it("talons are worth only the damage they add to one kick (1.5 times the kick, after Triple-Strength Myomer), counted once however many legs carry them", () => {
+    const legs = (extra: Mount[] = [], patch: Partial<MechRecord> = {}) => biped([m("talons-clan", "LL"), m("talons-clan", "RL"), ...extra], patch);
+    // 50 tons: kick 10, with talons 15, so 5; with Triple-Strength Myomer kick 20, with talons 30, so 10.
+    expect(battleValue(legs(), catalog).offensive.equipment).toBe(5);
+    expect(battleValue(legs([m("tsm-is", "LT")]), catalog).offensive.equipment).toBe(10);
+    // 75 tons: kick 15, with talons 22.5 rounded up to 23, so 8. 100 tons: 20, 30, so 10, and 20 with Triple-Strength Myomer.
+    expect(battleValue(legs([], { tons: 75 }), catalog).offensive.equipment).toBe(8);
+    expect(battleValue(legs([], { tons: 100 }), catalog).offensive.equipment).toBe(10);
+    expect(battleValue(legs([m("tsm-is", "LT")], { tons: 100 }), catalog).offensive.equipment).toBe(20);
+    expect(battleValue(legs(), catalog).unvalued).toEqual([]);
+  });
+
   it("the bulldozer and the aquatic survival system are defensive equipment", () => {
     for (const [id, bv] of [["bulldozer-is", 10], ["aquatic-survival-system-clan", 9]] as const) expect(battleValue(biped([m(id, "RA")]), catalog).defensive.equipment, id).toBe(bv);
   });
