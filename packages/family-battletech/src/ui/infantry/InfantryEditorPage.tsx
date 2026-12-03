@@ -20,6 +20,8 @@ import { NumberField, SelectField, TextField } from "../aero/fields";
 import { YearEraFields, eraFollowsBase } from "../YearEraFields";
 import { useEraRoom } from "../eraChoice";
 import InfantryDiagram from "./InfantryDiagram";
+import ListedInfantryEditor from "./ListedInfantryEditor";
+import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { CLASSIC_HOME, sheetHref } from "./routes";
 import { downloadInfantry, openInfantryStorage } from "./storage";
 import type { InfantryStorage } from "./storage";
@@ -56,7 +58,11 @@ export default function InfantryEditorPage() {
       live = false;
     };
   }, [id]);
-  if (loaded.state === "ready") return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+  if (loaded.state === "ready") {
+    // An edition whose book lists fixed platoon types has its own, smaller editor; the construction editor is for every other edition.
+    if (listedUnits(rulesetOf(loaded.record.editionId))) return <ListedInfantryEditor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+    return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+  }
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (
     <div className="sr-page">

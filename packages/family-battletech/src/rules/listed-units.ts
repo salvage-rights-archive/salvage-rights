@@ -6,6 +6,7 @@ import type { EditionCost } from "../data/cost-master-rules";
 import { listedUnits, rulesetOf } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { DamageColumn, EditionUnits, PlatoonEntry, PlatoonPriceRow, PlatoonWeapon, SuitEntry, SuitOption } from "../data/master-rules-units";
+import type { Catalog } from "./catalog";
 import { newBaRecord } from "./battlearmor/record";
 import type { BaRecord } from "./battlearmor/record";
 import { skillMultiplier1 } from "./bv1";
@@ -177,4 +178,52 @@ export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset)
     if (!Object.hasOwn(BV1_UNITS.suits, key)) add("note", "listed-bv", `The book prints no Battle Value for the ${suit.name}, so none is shown.`, BV1_UNITS.page);
   }
   return out;
+}
+
+// ---- words for the screens and the sheets ----
+
+const WEAPON_WORDS: Record<PlatoonWeapon, string> = { rifle: "rifles", "machine-gun": "machine guns", flamer: "flamers", laser: "portable lasers", srm: "SRMs" };
+const MOTIVE_WORDS: Record<string, string> = { foot: "Foot", motorized: "Motorized", jump: "Jump" };
+
+/** A platoon type's name: "Jump platoon, machine guns". */
+export const platoonName = (entry: PlatoonEntry): string => `${MOTIVE_WORDS[entry.motive] ?? entry.motive} platoon, ${WEAPON_WORDS[entry.weapon]}`;
+
+/** A platoon's movement as the Infantry Units Table prints it (p. 61): "3 Jump / 1 Ground". */
+export const platoonMoveText = (entry: PlatoonEntry): string => (entry.mp.jump === undefined ? `${String(entry.mp.ground)} Ground` : `${String(entry.mp.jump)} Jump / ${String(entry.mp.ground)} Ground`);
+
+/** A suit's movement: the standard row of the Infantry Units Table where its entry gives none (p. 61), what the entry prints, or that the book prints no figure. */
+export function suitMoveText(suit: SuitEntry): string {
+  const move = suit.move;
+  if (move === undefined) return "3 Jump / 1 Ground";
+  if (move === "unprinted") return "not printed (the book says only that it is faster)";
+  const parts: string[] = [];
+  if (move.jump !== undefined) parts.push(`${String(move.jump)} Jump`);
+  if (move.ground !== undefined) parts.push(`${String(move.ground)} Ground`);
+  if (move.submerged !== undefined) parts.push(`${String(move.submerged)} submerged`);
+  if (move.mode === "vtol") parts.push("VTOL (the book prints no MP for it)");
+  return parts.join(move.jump !== undefined && move.ground !== undefined ? " / " : ", ");
+}
+
+export interface SuitWeaponLine {
+  count: number;
+  name: string;
+  damage: string;
+  /** Short, medium and long range in hexes, as "1 / 2 / 3"; empty where the entry prints none. */
+  range: string;
+  /** The page of the suit's entry that prints a weapon the catalog has no row for. */
+  page: number | undefined;
+}
+
+/** The weapon lines of a suit's weapon set: a catalog row under the edition prints its own figures, a weapon of the entry its own. Nothing until a set is chosen. */
+export function suitWeaponLines(suit: SuitEntry, option: SuitOption | undefined, catalog: Catalog, editionId: string): SuitWeaponLine[] {
+  const set = option ?? (suit.options.length === 1 ? suit.options[0] : undefined);
+  if (set === undefined) return [];
+  return set.weapons.flatMap((weapon): SuitWeaponLine[] => {
+    if ("row" in weapon) {
+      const row = catalog.rowFor(weapon.row, editionId);
+      if (!row) return [];
+      return [{ count: weapon.count ?? 1, name: row.name, damage: row.damage ?? "", range: row.range ? `${String(row.range[1])} / ${String(row.range[2])} / ${String(row.range[3])}` : "", page: undefined }];
+    }
+    return [{ count: weapon.count ?? 1, name: weapon.name, damage: weapon.damage, range: weapon.range ? weapon.range.join(" / ") : "", page: weapon.page }];
+  });
 }

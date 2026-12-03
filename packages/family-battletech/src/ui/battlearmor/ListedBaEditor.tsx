@@ -1,0 +1,152 @@
+// The battle armor editor under an edition whose book lists fixed suits (BattleTech Master Rules, Revised Edition, pp. 63-71): the player picks one of the book's suits and its weapon set, and says
+// how many troopers are present, their Gunnery and a note. No construction panel is shown: the book has none for battle armor. Every figure is the suit's own, with the page it is on.
+import { useMemo } from "react";
+import { Link } from "react-router";
+import { bvLabel } from "../../data/editions";
+import { listedUnits, rulesetOf } from "../../data/rulesets";
+import { battleValue, unitCost } from "../../rules/battlearmor/bv";
+import { checkBa } from "../../rules/battlearmor/checks";
+import type { BaRecord } from "../../rules/battlearmor/record";
+import type { Catalog } from "../../rules/catalog";
+import { suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
+import { NumberField, SelectField, TextField } from "../aero/fields";
+import LeaveConfirm from "../editor/LeaveConfirm";
+import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
+import ListedEntryField from "../ListedEntryField";
+import ListedFindings from "../ListedFindings";
+import { BA_HOME, sheetHref } from "./routes";
+import { downloadBa } from "./storage";
+import type { BaStorage } from "./storage";
+import "../aero/aero.scss";
+import "./ba.scss";
+
+const money = (n: number): string => n.toLocaleString("en-US");
+
+export default function ListedBaEditor({ initial, catalog, storage }: { initial: BaRecord; catalog: Catalog; storage: BaStorage }) {
+  const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
+  const ruleset = rulesetOf(record.editionId);
+  const units = listedUnits(ruleset);
+  const found = suitEntryOf(record);
+  const suit = found?.suit;
+  const option = found?.option ?? (suit !== undefined && suit.options.length === 1 ? suit.options[0] : undefined);
+  const findings = useMemo(() => checkBa(record, catalog), [record, catalog]);
+  const cost = useMemo(() => unitCost(record, catalog), [record, catalog]);
+  const bv = useMemo(() => battleValue(record, catalog), [record, catalog]);
+  const title = `${record.name.chassis} ${record.name.model}`.trim();
+  const bases = ruleset.techBases.filter((b) => b !== "mixed");
+  if (!units) return null;
+  // Hide, do not mark: the suits of the unit's tech base are offered (a Clan unit is offered only Clan suits), and a suit the record already holds stays.
+  const suitsOf = (base: string) => units.suits.entries.filter((s) => s.techBase === base || s.id === record.listed?.entry);
+  const groups = [{ label: record.techBase === "clan" ? "Clan suits" : "Inner Sphere suits", options: suitsOf(record.techBase).map((s) => ({ value: s.id, label: s.name })) }];
+  const label = bvLabel(record.editionId, "battlearmor");
+  const page = (n: number) => `p. ${String(n)}`;
+  const lines = suit === undefined ? [] : suitWeaponLines(suit, option, catalog, record.editionId);
+
+  return (
+    <div className="sr-page bt-editor" onBlur={endGroup}>
+      <header className="bt-editor__header">
+        <div className="bt-editor__title">
+          <Link className="bt-back" to={BA_HOME}>
+            <span aria-hidden="true">&larr; </span>Your 'Mechs
+          </Link>
+          <h1 tabIndex={-1}>{title || "Unnamed battle armor"}</h1>
+          <p className="bt-hint">{`Battle armor, as ${ruleset.rules?.name ?? "the edition"} lists it.`}</p>
+        </div>
+        <div className="bt-actions">
+          <button type="button" className="bt-button" disabled={!dirty} onClick={() => { void save(); }}>Save</button>
+          <Link className="bt-button bt-button--secondary" to={sheetHref(record.id)}>Record sheet</Link>
+          <button type="button" className="bt-button bt-button--secondary" disabled={!canUndo} onClick={undo}>Undo</button>
+          <button type="button" className="bt-button bt-button--secondary" disabled={!canRedo} onClick={redo}>Redo</button>
+          <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadBa(record); setStatus("Export started."); }}>Export</button>
+        </div>
+      </header>
+      <div className="bt-editor__status">
+        <DraftOffer draft={draft} />
+        <div role="status">{justSaved && !dirty ? "Saved." : status}</div>
+        <div role="alert" className="bt-problem">{problem}</div>
+      </div>
+      {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+
+      <div className="bt-editor__side">
+        <ListedFindings id="ba-findings" findings={findings} />
+        <section className="bt-panel" aria-labelledby="ba-figures">
+          <h2 id="ba-figures">Suit figures</h2>
+          {suit === undefined ? (
+            <p>Choose a suit to see its figures.</p>
+          ) : (
+            <>
+              <ul className="bt-list bt-readout">
+                <li>{`${suit.name}: ${String(record.troopers)} of ${String(suit.troopers)} troopers`}</li>
+                <li>{`Movement ${suitMoveText(suit)}${suit.quad === true ? ", four-legged" : ""}`}</li>
+                <li>{`Armor ${String(suit.armor)} points, plus 1 for the trooper (${page(63)})`}</li>
+                {lines.map((line) => (
+                  <li key={`${line.name}-${String(line.count)}`}>{`${line.count > 1 ? `${String(line.count)} x ` : ""}${line.name}: damage ${line.damage}${line.range === "" ? "" : `, range ${line.range}`}${line.page === undefined ? "" : ` (${page(line.page)})`}`}</li>
+                ))}
+                <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${page(150)})`}</li>
+                <li>{bv.unvalued.length > 0 ? `${label}: the book prints none.` : `${label} ${String(bv.total)} (${page(155)})`}</li>
+              </ul>
+              {suit.notes.length > 0 && (
+                <ul className="bt-list">
+                  {suit.notes.map((note) => (
+                    <li key={note.text}>{`${note.text} (${page(note.page)})`}</li>
+                  ))}
+                </ul>
+              )}
+            </>
+          )}
+        </section>
+      </div>
+
+      <div className="bt-editor__body">
+        <div className="bt-editor__fields">
+          <section className="bt-panel" aria-labelledby="ba-identity">
+            <h2 id="ba-identity">Identity</h2>
+            <div className="bt-grid">
+              <TextField id="field-name" label="Name" value={record.name.chassis} onChange={(v) => { edit((d) => void (d.name.chassis = v), "name"); }} />
+              <TextField id="field-name-model" label="Model" value={record.name.model} onChange={(v) => { edit((d) => void (d.name.model = v), "model"); }} />
+              <SelectField id="field-techBase" label="Tech base" hint="A Clan unit is a Point of five, an Inner Sphere unit a squad of four." value={record.techBase} options={bases.map((b) => ({ value: b, label: b === "clan" ? "Clan" : "Inner Sphere" }))} onChange={(v) => { edit((d) => void (d.techBase = v === "clan" ? "clan" : "inner-sphere")); }} />
+            </div>
+          </section>
+          <section className="bt-panel" aria-labelledby="ba-suit">
+            <h2 id="ba-suit">Suit</h2>
+            <div className="bt-grid">
+              <ListedEntryField
+                id="field-listed"
+                label="Suit"
+                hint={`The book lists the named suits and builds no others (${page(units.suits.tablesPage)}).`}
+                value={record.listed?.entry ?? ""}
+                groups={groups}
+                onChange={(value) => {
+                  edit((d) => {
+                    const chosen = units.suits.entries.find((s) => s.id === value);
+                    d.listed = { entry: value, ...(chosen?.options.length === 1 ? { option: chosen.options[0]?.id } : {}) };
+                    if (chosen) d.troopers = Math.min(d.troopers, chosen.troopers);
+                  });
+                }}
+              />
+              {suit !== undefined && suit.options.length > 1 && (
+                <SelectField
+                  id="field-option"
+                  label="Weapon set"
+                  value={record.listed?.option ?? ""}
+                  options={[...(record.listed?.option === undefined ? [{ value: "", label: "Choose one" }] : []), ...suit.options.map((o) => ({ value: o.id, label: o.name }))]}
+                  onChange={(v) => { edit((d) => { if (d.listed) d.listed = { entry: d.listed.entry, ...(v === "" ? {} : { option: v }) }; }); }}
+                />
+              )}
+              <NumberField id="field-troopers" label="Troopers" value={record.troopers} min={1} hint={suit === undefined ? undefined : `Up to ${String(suit.troopers)}; the figures scale to the troopers present (${page(156)}).`} onValid={(v) => { edit((d) => void (d.troopers = Math.floor(v ?? d.troopers)), "troopers"); }} />
+              <NumberField id="field-gunnery" label="Gunnery skill" value={record.skills.gunnery} min={0} onValid={(v) => { edit((d) => void (d.skills.gunnery = Math.floor(v ?? d.skills.gunnery)), "gunnery"); }} />
+            </div>
+          </section>
+          <section className="bt-panel" aria-labelledby="ba-notes">
+            <h2 id="ba-notes">Notes</h2>
+            <div className="bt-field">
+              <label htmlFor="field-notes">Notes for the record sheet</label>
+              <textarea id="field-notes" rows={3} value={record.notes.unit ?? ""} onChange={(e) => { edit((d) => void (d.notes.unit = e.target.value), "notes"); }} />
+            </div>
+          </section>
+        </div>
+      </div>
+      {blocker.state === "blocked" && <LeaveConfirm proceed={blocker.proceed} reset={blocker.reset} />}
+    </div>
+  );
+}

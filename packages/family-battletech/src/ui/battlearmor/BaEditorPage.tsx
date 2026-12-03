@@ -14,6 +14,8 @@ import { STORAGE_READ_FAILED } from "../storage";
 import "../aero/aero.scss";
 import "./ba.scss";
 import BaBoundary from "./BaBoundary";
+import ListedBaEditor from "./ListedBaEditor";
+import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { ArmorPanel, CapabilitiesNote, EquipmentPanel, IdentityPanel, MotivePanel } from "./BaPanels";
 import { BaCalc, BaFindings, BaOfficialBadge, BaOfficialPanel } from "./BaSide";
 import { targetFor } from "./edit";
@@ -60,7 +62,11 @@ function Loader({ id }: { id: string }) {
     };
   }, [id]);
 
-  if (loaded.state === "ready") return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+  if (loaded.state === "ready") {
+    // An edition whose book lists fixed entries has its own, smaller editor; the construction editor is for every other edition.
+    if (listedUnits(rulesetOf(loaded.record.editionId))) return <ListedBaEditor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+    return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+  }
   // No heading while loading: the frame names the page after the first heading it finds, which should be the unit's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (

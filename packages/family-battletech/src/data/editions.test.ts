@@ -8,7 +8,7 @@ describe("bvLabel", () => {
   });
   it("calls a figure BV1 only for a unit type whose own Battle Value is built, so no BV2 figure is ever shown as BV1", () => {
     const built = ALL_EDITIONS.filter((e) => e.battleValue !== undefined).map((e) => [e.id, e.battleValue]);
-    expect(built).toEqual([["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech"]]]);
+    expect(built).toEqual([["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"]]]);
     for (const edition of ALL_EDITIONS) {
       for (const unit of edition.unitTypes) expect(bvLabel(edition.id, unit.id), `${edition.id} ${unit.id}`).toBe(edition.battleValue?.includes(unit.id) ? "BV1" : "BV2");
     }
@@ -27,22 +27,27 @@ describe("bvLabel", () => {
     expect(bvSpelled("master-rules-revised", "protomech")).toBe("BV1 (Battle Value 1)");
     expect(bvLabel("total-warfare", "protomech")).toBe("BV2");
   });
-  it("labels an infantry record under Master Rules, Revised BV2: its own Battle Value is built for 'Mechs, combat vehicles and ProtoMechs alone", () => {
-    for (const unit of ["infantry", "support-vehicle", "battlearmor", "aero"]) {
+  it("labels infantry and battle armor BV1 under Master Rules, Revised (its book's fixed Battle Values, p. 155) and the types it does not build BV2", () => {
+    for (const unit of ["infantry", "battlearmor"]) {
+      expect(bvLabel("master-rules-revised", unit), unit).toBe("BV1");
+      expect(bvSpelled("master-rules-revised", unit), unit).toBe("BV1 (Battle Value 1)");
+    }
+    for (const unit of ["support-vehicle", "aero"]) {
       expect(bvLabel("master-rules-revised", unit), unit).toBe("BV2");
       expect(bvSpelled("master-rules-revised", unit), unit).toBe("BV2 (Battle Value 2)");
       expect(bvHint(["master-rules-revised"], unit), unit).not.toContain("BV1");
     }
   });
   it("answers BV1 to a caller that names no unit type only when every unit type the edition lists is built", () => {
-    expect(bvLabel("master-rules-revised")).toBe("BV2");
+    expect(bvLabel("master-rules-revised")).toBe("BV1");
     expect(bvLabel("total-warfare")).toBe("BV2");
   });
   it("says BV1 in a hint only for the unit types whose own Battle Value is built", () => {
     expect(bvHint(["master-rules-revised", "total-warfare"], "mech")).toContain("BV1 is Battle Value 1");
     expect(bvHint(["master-rules-revised"], "vehicle")).toBe("BV1 is Battle Value 1, the system of this edition's own book.");
     expect(bvHint(["master-rules-revised"], "protomech")).toBe("BV1 is Battle Value 1, the system of this edition's own book.");
-    expect(bvHint(["master-rules-revised"], "infantry")).toBe("BV2 is Battle Value 2, the TechManual system.");
+    expect(bvHint(["master-rules-revised"], "infantry")).toBe("BV1 is Battle Value 1, the system of this edition's own book.");
+    expect(bvHint(["master-rules-revised"], "aero")).toBe("BV2 is Battle Value 2, the TechManual system.");
   });
 });
 
@@ -58,10 +63,10 @@ describe("the Master Rules, Revised edition", () => {
     expect(bookName("BattleTech Master Rules, Revised Edition")).toBe("BattleTech Master Rules, Revised Edition (FanPro)");
     expect(latestDate("BattleTech Master Rules, Revised Edition")).toBe("2004-10-01");
   });
-  it("is offered once a unit type is ready, which is the BattleMech, the OmniMech, the combat vehicle and the ProtoMech and nothing else, after the current editions", () => {
+  it("is offered once a unit type is ready, which is the BattleMech, the OmniMech, the combat vehicle, the ProtoMech, infantry and battle armor and nothing else, after the current editions", () => {
     expect(EDITIONS.map((e) => e.id)).toEqual(["total-warfare", "bcr-tm"]);
     expect(offeredEditions().map((e) => e.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised"]);
-    expect(LEGACY_EDITIONS.map((e) => [e.id, e.unitTypes.filter((u) => u.ready).map((u) => u.id)])).toEqual([["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech"]]]);
+    expect(LEGACY_EDITIONS.map((e) => [e.id, e.unitTypes.filter((u) => u.ready).map((u) => u.id)])).toEqual([["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"]]]);
   });
   it("reads its own ruleset: Inner Sphere and Clan, no Mixed technology, no dates, and Classic stays as it was", () => {
     const ruleset = rulesetOf("master-rules-revised");
