@@ -8,10 +8,11 @@ import type { EditionUnits } from "../../data/master-rules-units";
 import type { Catalog } from "../../rules/catalog";
 import { infantryBv, infantryCost } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
-import { platoonDamage, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
+import { listedPages, platoonDamage, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import SheetTable from "../sheet/SheetTable";
 import { INK, squeeze } from "../sheet/text";
+import WrappedText from "../sheet/WrappedText";
 
 const W = 1700;
 const H = 2200;
@@ -38,12 +39,14 @@ export function listedInfantryFacts(record: InfantryRecord, catalog: Catalog): s
   const cost = infantryCost(record, catalog);
   const bv = infantryBv(record, catalog);
   const row = units.platoons.range[entry.weapon];
+  const pages = listedPages(rulesetOf(record.editionId));
   return [
     `${platoonName(entry)}, ${record.techBase === "clan" ? "Clan" : "Inner Sphere"} technology`,
     `${String(troopers)} troopers; movement ${platoonMoveText(entry)}`,
     `Damage ${String(platoonDamage(units, entry, troopers))} at full strength; Gunnery ${String(record.skills.gunnery)}; ${record.antiMech ? "trained against 'Mechs" : "not trained against 'Mechs"}`,
     `Range modifiers by hex from 0: ${row.map((m, hex) => `${String(hex)} ${m === null ? "out" : signed(m)}`).join(", ")}`,
-    `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills`}; ${bvLabel(record.editionId, "infantry")} ${bv.bv === undefined ? "not printed" : String(bv.bv)}`,
+    `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (p. ${String(pages?.cost ?? 0)})`}; ${bvLabel(record.editionId, "infantry")} ${bv.bv === undefined ? "not printed" : `${String(bv.bv)} (p. ${String(pages?.bv ?? 0)})`}`,
+    ...(bv.notes ?? []),
   ];
 }
 
@@ -63,8 +66,10 @@ export default function ListedInfantrySheet({ record, catalog }: { record: Infan
     );
   }
   const start = startingTroopers(entry, record.techBase);
+  const [legPage = 0, hitPage = 0] = units.antiMech.pages;
   const x0 = 40;
-  const stripTop = 470;
+  // A note on how the figure is read takes up to two lines under the facts, so the strip starts lower then.
+  const stripTop = facts.length > 5 ? 520 : 470;
   const rows = units.platoons.range[entry.weapon];
   const tablesTop = 760;
   return (
@@ -76,6 +81,7 @@ export default function ListedInfantrySheet({ record, catalog }: { record: Infan
       <text x={40} y={230} fontSize={28} fill={INK}>{facts[2]}</text>
       <text x={40} y={275} fontSize={28} fill={INK}>{facts[4]}</text>
       <text x={40} y={320} fontSize={24} fill={INK}>{`${ruleset.rules?.name ?? ""}: the platoon types are on p. ${String(units.platoons.unitsPage)}, the damage and range tables on p. ${String(units.platoons.tablesPage)}.`}</text>
+      {facts.length > 5 && <WrappedText x={40} y={356} size={22} max={1620} lineHeight={26} text={facts.slice(5).join(" ")} />}
 
       <text x={x0} y={stripTop - 62} fontSize={28} fontWeight={700} fill={INK}>Troopers left, and the damage the platoon deals</text>
       {/* The two marks the book's sheet prints: where a Clan platoon starts and where an Inner Sphere jump platoon starts. */}
@@ -109,16 +115,18 @@ export default function ListedInfantrySheet({ record, catalog }: { record: Infan
       })}
       <text x={x0} y={stripTop + 160} fontSize={22} fill={INK}>{`Cross off one box for each trooper lost, from the right. Boxes beyond ${String(start)} are crossed out for this platoon.`}</text>
 
-      <SheetTable x={x0} y={tablesTop} w={700} title="To-hit modifier by range in hexes (p. 62)" head={["Hex", ...rows.map((_, hex) => String(hex))]} rows={[["Mod", ...rows.map(signed)]]} />
+      <SheetTable x={x0} y={tablesTop} w={700} title={`To-hit modifier by range in hexes (p. ${String(units.platoons.tablesPage)})`} head={["Hex", ...rows.map((_, hex) => String(hex))]} rows={[["Mod", ...rows.map(signed)]]} />
       <text x={x0} y={tablesTop + 160} fontSize={22} fill={INK}>A dash is out of range.</text>
 
-      <SheetTable x={x0} y={tablesTop + 220} w={500} title="Leg attacks (p. 72)" head={["Troopers", "Base to-hit"]} rows={bandRows(units.antiMech.leg.platoon, 28)} />
-      <SheetTable x={620} y={tablesTop + 220} w={500} title="Swarm attacks (p. 72)" head={["Troopers", "Base to-hit"]} rows={bandRows(units.antiMech.swarm.platoon, 28)} />
+      <SheetTable x={x0} y={tablesTop + 220} w={500} title={`Leg attacks (p. ${String(legPage)})`} head={["Troopers", "Base to-hit"]} rows={bandRows(units.antiMech.leg.platoon, 28)} />
+      <SheetTable x={620} y={tablesTop + 220} w={500} title={`Swarm attacks (p. ${String(legPage)})`} head={["Troopers", "Base to-hit"]} rows={bandRows(units.antiMech.swarm.platoon, 28)} />
       <text x={x0} y={tablesTop + 500} fontSize={22} fill={INK}>{`Only a platoon trained against 'Mechs may attack by leg or swarm. Against a prone or immobile 'Mech a swarm attack takes ${String(units.antiMech.swarm.proneOrImmobile)}.`}</text>
-      <SheetTable x={1200} y={tablesTop} w={440} title="Swarm hit location (p. 73)" head={["2D6", "Location"]} rows={units.antiMech.swarmHits.map((loc, i) => [String(i + 2), loc])} />
+      <SheetTable x={1200} y={tablesTop} w={440} title={`Swarm hit location (p. ${String(hitPage)})`} head={["2D6", "Location"]} rows={units.antiMech.swarmHits.map((loc, i) => [String(i + 2), loc])} />
 
       <text x={x0} y={tablesTop + 560} fontSize={28} fontWeight={700} fill={INK}>Notes</text>
-      <text x={x0} y={tablesTop + 604} fontSize={24} fill={INK}>{record.notes ?? ""}</text>
+      <g data-notes="true">
+        <WrappedText x={x0} y={tablesTop + 604} size={24} max={1620} lineHeight={32} text={record.notes ?? ""} />
+      </g>
       <text x={40} y={H - 30} fontSize={18} fill={INK} {...squeeze(TRADEMARK_LINE, 18, 1620)}>{TRADEMARK_LINE}</text>
     </svg>
   );
