@@ -5205,3 +5205,76 @@ Tough Love.", "Husband of Ruth. Head of the academy department of History and Wa
 and tactics at the same time.", "Not so clever about naming made-up humans.", "Has not yet learned to be
 properly paranoid. Trying to help her boyfriend.", "Ian Fleming quote! AI: Iceni", "Heart reached via
 stomach, in this case. AI: Lyra", "Engaging in food-based manipulation. AI: Aegis".
+
+## Chapter 106 — Cold War
+
+27 August 2848, Academy Hill, Vidako, the first day of the practicum, and Arc's chapter. The term opens with the
+thing nobody can act on: Cassie has sent the request to Terra over Imperial Guard channels and nothing will come
+back quickly, because someone has to be found and persuaded to travel all the way out, so the wait is for "something
+to snap". Arc's answer is a history lecture — the Battle of Britain, "Keep calm and carry on", and the fact that the
+poster was not used at the time — which Cassie fields with having "actually been to Britain. Not just read about
+it", and a joke about the Na'xir migrating does the rest.
+
+The practicum gives them something to do. DeVault opens with two housekeeping items that turn out to be the year's
+shape: watch the new intake for leadership potential, and from the second semester the class meets in the morning,
+because by then the third class will have chosen a model and be testing out, so simulator time falls and patrols
+rise. The exercise is **Karelia**: the reading is **Irya Länsman** on the re-unification defence, and the scenario
+is a separatist independence bid that **Duke Fjellner** cannot put down, two of his pilots defecting with all four
+'Mechs of his personal guard — an Outrider, a Janissary, a Culverin and a Riptide — plus infantry, VTOLs and a
+"disturbing variety" of snow vehicles out of mountain caverns. Every cadet gets a platoon of four squads to split
+between 'Mechs, marines and Sakers, from carrier-standard kit only, with the composition approved by the end of the
+hour. Sloane thinks it overkill; DeVault does not argue.
+
+The irony is the fourth machine. Arc is fine with the arctic-camouflaged third-generation chassis until the Riptide
+appears, and then the chapter is a mass argument: the thing "by itself out masses the entire rest of the squad", the
+equatorial seas it holds are navigable six months a year and it "can break through two or three meters of ice,
+easily", and Iceni will not lie to him about the warheads. The defecting pilots are invented, at least one of them —
+**Commander Jane Chill**, class of 2838, Tyro and Janissary qualified, a pirate hunt off a frozen asteroid in the
+Mikaboshi system behind her, and a reputation for traps.
+
+The last movement is the smallest and the one the author's note is about. Four first-years are waiting off the
+steps of Tycho Hall, and **Cui Jia** — top marks on the entrance exam, top of nothing since — is crying, has said
+"I can't do it", and is packing that night. Marco Soares tells her to toughen up. Arc thinks about Delvan Beck's
+empty bunk upstairs and holds the door instead.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| **The Karelia scenario** | Fjellner's four 'Mechs stolen, four squads, carrier-standard kit, composition due | `12-` §6 |
+| **The reading behind it** | Irya Länsman on Karelia's defence during the re-unification | `11-` §2 |
+| **The fall of sim time** | Third class chooses by the second semester; mornings, then patrols | `12-` §6 |
+| **The Riptide's arguments** | Two or three metres of ice, nuclear warheads, eight 'Mechs' worth of mass | `07-` §2, §9; `06-` §8 |
+| **Jane Chill's fiction** | Class of 2838, pirates off a frozen asteroid, adaptive camouflage, traps | `12-` §6 |
+| **Cold-weather logistics** | Heaters, no combustion engines, ice on rotors | `12-` §6 |
+| **His father's pressure on Cal** | Top of class, admiralty track, passed over for a squad | `22-` |
+| **Sloane's advocacy** | "He does miss sitting with you all at meals" | `22-` |
+| **Cui Jia's washout** | "I can't do it", packing that night, dinner instead | `22-`, `12-` §8 |
+| **Delvan Beck's bunk** | Why Arc stops for a first-year | `22-` |
+| **Black-leaved oaks** | Campus trees, both suns, before the rains | `13-` |
+| **The Kataris and Terra** | Emigration subsidised by the house | `11-` §4 |
+| **The neural-lace lock** | Tycho Hall's door reading Arc's lace | `12-` §6 |
+| **The Torean taboo** | Fleets a Torean can move between; no fighting each other | `species/torean.md` |
+
+**Matched already, and left alone.** The Torean taboo on fighting other Toreans and the four ark-fleets as the
+place a Torean's surname points (`species/torean.md` §4, which already cites ch. 106) — the sweep checks that
+citation and finds it accurate, and only narrows one phrase that went beyond what Kievit says. The five-model
+battery and the third class's pod time (`12-` §6); Hard Burn as the course that separates cadets who can from cadets
+who cannot, and its 15–20% wash-out (`12-` §2, §6); the two-week Hard Burn march out to the lake (`12-` §6); Tycho
+Hall's dormitory floors and the empty bunk by ch. 79 (`12-` §6); adaptive camouflage as an armour option (`07-` §2, §8); the Riptide at 190 tonnes against Arc's "out masses the entire rest of the squad" (`07-` §2, `12-` §7);
+Academy Hill's siting above San Teodoro (`12-` §6).
+
+**Open, filed where the docs keep them.** Whether Cui Jia stays — she has decided to go, and nothing yet says
+otherwise (`12-` §8, new). Whether the Karelia scenario is fiction throughout or built on a real incident: the
+chapter calls Commander Chill "very fictional" and says nothing of the kind about the rest (`12-` §8, new). Whose
+navy fields a Riptide — narrowed by a core-world duke's guard, closed by nothing (`06-` §8, updated). What a
+'Mech-scale warhead costs, given that two chapters now field one (`07-` §9, new).
+
+**Not added.** The author's note (the welcome to David Deden and Jacob, Patreon at chapter 124, the Discord, and
+the note that the role-reversal with the younger cadets is Arc in the position Vijay was in during Hard Burn), the
+advertisement, and the dramatis personae's annotations — "Thrust into the role of reluctant mentor. AI: Iceni",
+"Cosmopolitan. AI: Lyra", "The next Delvan Beck?", "Helping friends. Mole rat ringleader.", "Winner of the
+Tacticalis tournament a year before Arc, 2rd class Cadet. Torean. Sim Queen.", "Son of Algae farmers. Tough Love.",
+"Husband of Ruth. Head of the academy department of History and War Studies. Teaching history and tactics at the
+same time.", "Not so clever about naming made-up humans.", "Third class cadet. Has not yet learned to be properly
+paranoid. Trying to help her boyfriend." — the last of which also contradicts the prose's **fourth class**, so the
+annotation is neither adopted nor corrected into the prose.

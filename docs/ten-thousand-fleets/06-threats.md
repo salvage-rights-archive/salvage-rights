@@ -51,6 +51,12 @@ front of them, and calls feeding bodies in "just going to get us a lot of dead m
 Ch. 94 shows the same shortage from the other end: this year's fourth years are held at the academy "until
 after winter break", so the campus is packed with cadets the fleet cannot use yet.
 
+**What they are is never stated.** The cadets guess at the biology and nothing corrects the guess: ch. 106 has
+Cassie ask whether the Na'xir "even migrate", on her own description of them as "some kind of reptile, aren't
+they - not birds?", set against Arc's joke about "dozens of those things marching through the jungle in
+formation, leaving a trail half a klick wide". No chapter gives their taxonomy, and none says whether the swarm
+migrates or only spreads.
+
 ### Ships
 
 | Fact | Detail | Chapter |
@@ -397,7 +403,11 @@ must be recorded and carried back).
 6. What does the Black Raptor Fleet want, and would David allow us to invent it for a campaign?
 
 7. **Does the egg left inside Pika hatch** (chs 70–71), and if it does, what it does to a man his size? **Partly answered** in ch. 74: **two** eggs were cut out and both were **already dead**, which the medics put down to "the toxin in the leaves" — so the count is two rather than the one ch. 70 leaves in him. Nothing says what a live one would do to a man his size, or whether a smaller dose of deathroot would have failed.
-8. **Whose navy fields the Riptide** (ch. 73)? It appears only as a simulator threat with its long-range missiles removed, and nothing says whether it is Imperium, Singularity, pirate or alien.
+8. **Whose navy fields the Riptide** (ch. 73)? It appears as a simulator threat with its long-range missiles
+   removed, and nothing says whether it is Imperium, Singularity, pirate or alien. **Partly answered** in ch. 106:
+   there a Riptide is one of the four 'Mechs in a core-world duke's personal guard, on a world whose equatorial
+   seas matter — which points at imperial service, but the guard belongs to a training scenario rather than to a
+   reported order of battle, so the question is narrowed and not closed.
 9. **Does the minefield in the Deeps exist by the time of the duel** (ch. 77)? Two dozen dual-activation mines are
    ordered, shipped through Astra Resources and assigned to Kitree Red Crest to lay weeks ahead; no chapter shows
    them laid, found, or the ground swept before the fight.

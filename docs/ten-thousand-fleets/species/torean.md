@@ -81,7 +81,9 @@ The Torean polity is not a planet. It is a set of fleets.
 - **Ark-ships are city-ships.** They carry a population, hydroponic farms, and generations of vat-grown food
   (ch. 15, 105). The Na'xir hive ships are explicitly compared to them in scale and purpose (ch. 18).
 - **Fleet identity is nationality.** A Torean who cannot stand their fleet can move to another when two fleets
-  meet; there is no other exit (ch. 106). Blowing up another Torean ship is a taboo, and still is for the older
+  meet, which is the only route the chapter offers (ch. 106); Kievit's own
+  phrasing is that her people "haven't had the luxury to fight against each other", not
+  for a very long time. Blowing up another Torean ship is a taboo, and still is for the older
   generation (ch. 106). A civil war between fleets is close to unthinkable, which is why the Black Raptor
   desertion is such a wound.
 - **Exploration.** The fleets have explored more of the universe than any other species and are still used as
