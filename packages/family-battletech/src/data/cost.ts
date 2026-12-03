@@ -153,6 +153,7 @@ export const ENGINE_COST: Sourced & { divisor: number; rows: Record<string, { pe
     "large-xxl": { perRating: 200_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
     "large-xxl-clan": { perRating: 200_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
     "large-ice": { perRating: 2_500, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    "ice-low-tech": { perRating: 1_250, cite: { book: "Maximum Tech, Revised", page: 58 } },
     // Non-fusion engines, printed p.278 (a BattleMech may not use them; an IndustrialMech may)
     ice: { perRating: 1_250 },
     "fuel-cell": { perRating: 3_500 },

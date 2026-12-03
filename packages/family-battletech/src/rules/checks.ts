@@ -29,7 +29,7 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
-import { buildsUnitType, lendsStarLeague, listed, listedBooks, listedPage, listsOpen, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
+import { buildsUnitType, lendsStarLeague, listed, listedBooks, listedPage, listsOpen, partListed, reachesListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
 import { editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
@@ -131,8 +131,10 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
   const where = { field: "tons" };
   const type = mechTypeOf(record);
   const limits = type.tonnage;
-  const standard = record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0;
   const rules = rulesetOf(record.editionId).rules;
+  // Maximum Tech's very light 'Mechs (p. 64): 10 and 15 tons, a Level Three option of a BattleMech.
+  const veryLight = type.id === "mech" && rules?.levelThree?.options.veryLight.tons.includes(record.tons) === true && reachesListed("part", "option:very-light", rulesetOf(record.editionId), record.rulesLevel);
+  const standard = (record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0) || veryLight;
   // The edition's book has no superheavy band: its 'Mechs weigh 20 to 100 tons (pp. 115-116).
   const superheavy = type.superheavy === true && rules === undefined;
   const heavy = superheavy && record.tons >= SUPERHEAVY.minTons && record.tons <= SUPERHEAVY.maxTons && record.tons % SUPERHEAVY.step === 0;
@@ -1741,8 +1743,77 @@ export const CHECKS: Check[] = [
   { id: "split", editions: "all", run: splitCheck },
 ];
 
+/** The Level Three construction options of a 'Mech (Maximum Tech pp. 62-65): the low-tech internal combustion engine, the utility 'Mech's cargo and critical hit table, the armless 'Mech, the critical space limits, the turrets and armored components. */
+function optionFindings(record: MechRecord, layout: Layout, catalog: Catalog, rules: NonNullable<EditionRules["levelThree"]>): Finding[] {
+  const out: Finding[] = [];
+  const book = rules.book;
+  const o = rules.options;
+  const at = (page: number) => ({ book, page });
+  const stemsOf = (m: Mount) => stemOf(m.equipmentId ?? "");
+  const rowOfMount = (m: Mount) => (m.equipmentId === null ? undefined : catalog.rowFor(m.equipmentId, record.editionId));
+  // The low-tech internal combustion 'Mech (p. 64): not a Clan 'Mech, no jump jets (the mechanical booster is allowed), no cargo bay.
+  if (record.chassis.engine.type === o.ice.engine) {
+    if (record.techBase !== "inner-sphere") out.push(finding("level-three", "error", "Clan technology does not put an internal combustion engine in a BattleMech.", { where: { field: "chassis.engine" }, cite: at(o.ice.page) }));
+    const jets = record.mounts.find((m) => o.ice.barred.includes(stemsOf(m)));
+    if (jets) out.push(finding("level-three", "error", "A BattleMech with an internal combustion engine may not use jump jets; a mechanical jump booster is allowed.", { where: { mountId: jets.id }, cite: at(o.ice.page) }));
+  }
+  // The utility 'Mech (pp. 64-65): cargo bays are its alone, and the critical hit table is read with 2 added.
+  const utility = record.levelThree?.utility === true;
+  for (const m of record.mounts) {
+    if (!o.utility.cargoStems.includes(stemsOf(m))) continue;
+    if (!utility) out.push(finding("level-three", "error", `${m.name} is for a utility 'Mech; this 'Mech is not one.`, { where: { mountId: m.id }, cite: at(o.utility.page) }));
+    else if (record.chassis.engine.type === o.ice.engine) out.push(finding("level-three", "error", `${m.name} is not for a BattleMech with an internal combustion engine.`, { where: { mountId: m.id }, cite: at(o.utility.page) }));
+  }
+  if (utility) out.push(finding("level-three", "note", `Utility 'Mech: the critical hit table is read with ${String(o.utility.criticalTableAdds)} added, a result of 13 counting as 12; on a 14 the head or a limb is blown off, and 4 critical hit locations are rolled.`, { cite: at(o.utility.page) }));
+  // The armless 'Mech (p. 62): no arm armor or equipment.
+  if (record.levelThree?.armless === true) {
+    for (const arm of ["LA", "RA"] as const) {
+      const armor = record.armor[arm];
+      if (armor && armor.front + (armor.rear ?? 0) > 0) out.push(finding("level-three", "error", `An armless 'Mech has no ${locationName(arm).toLowerCase()} armor.`, { where: { location: arm }, cite: at(o.armless.page) }));
+    }
+    const held = record.mounts.find((m) => m.location === "LA" || m.location === "RA");
+    if (held) out.push(finding("level-three", "error", `An armless 'Mech has no arm to carry ${held.name}.`, { where: { mountId: held.id }, cite: at(o.armless.page) }));
+  }
+  // The Critical Space Limits Table (p. 63): the slots marked off at the bottom of a location.
+  if (record.levelThree?.limits === true && layout.supported) {
+    const row = o.limits.rows.find((r) => record.tons <= r.maxTons);
+    for (const m of record.mounts) {
+      const marked = m.location === null || m.slot === null ? 0 : (row?.slots[m.location] ?? 0);
+      const size = m.location === null ? 0 : (layout.slots[m.location]?.length ?? 0);
+      if (marked > 0 && m.slot !== null && m.slot + slotsTaken(m, record, catalog.factsOf) > size - marked) out.push(finding("level-three", "error", `${m.name} sits in the ${String(marked)} slot${marked === 1 ? "" : "s"} marked off at the bottom of the ${locationName(m.location ?? "CT")}.`, { where: { mountId: m.id }, cite: at(o.limits.page) }));
+    }
+  }
+  // The BattleMech turrets (p. 63): a head turret needs the torso-mounted cockpit, a quad turret a four-legged body, a shoulder turret a two-legged one; no split weapons in a turret.
+  const turrets = o.turrets;
+  const quad = configurationOf(record.configuration)?.name === "Quad" || record.configuration === "quad";
+  const count = (stem: string) => record.mounts.filter((m) => stemsOf(m) === stem);
+  for (const [kind, stem, most] of [["shoulder", turrets.shoulder.stem, turrets.shoulder.most], ["head", turrets.head.stem, turrets.head.most], ["quad", turrets.quad.stem, turrets.quad.most]] as const) {
+    const mine = count(stem);
+    for (const m of mine.slice(most)) out.push(finding("level-three", "error", `A 'Mech has at most ${String(most)} ${kind} turret${most === 1 ? "" : "s"}; ${m.name} is one too many.`, { where: { mountId: m.id }, cite: at(turrets.page) }));
+    for (const m of mine) {
+      if (kind === "head" && record.chassis.cockpit !== turrets.head.cockpit) out.push(finding("level-three", "error", "A head turret needs the torso-mounted cockpit.", { where: { mountId: m.id }, cite: at(turrets.page) }));
+      if (kind === "quad" && !quad) out.push(finding("level-three", "error", "A quad turret is for a four-legged 'Mech.", { where: { mountId: m.id }, cite: at(turrets.page) }));
+      if (kind === "shoulder" && quad) out.push(finding("level-three", "error", "A shoulder turret is for a two-legged 'Mech.", { where: { mountId: m.id }, cite: at(turrets.page) }));
+    }
+  }
+  for (const m of record.mounts) {
+    const turret = record.mounts.find((t) => t.id === m.linkedTo && [turrets.shoulder.stem, turrets.head.stem, turrets.quad.stem].includes(stemsOf(t)));
+    if (turret && splitOf(m)) out.push(finding("level-three", "error", `${m.name} is split between locations, and a turret holds no split weapon.`, { where: { mountId: m.id }, cite: at(turrets.page) }));
+  }
+  // Armored components (p. 62): not ammunition (that is CASE's), and a Gauss rifle so armored is not also under CASE.
+  const armored = o.armored;
+  for (const m of record.mounts) {
+    if (stemsOf(m) !== armored.stem) continue;
+    const target = record.mounts.find((t) => t.id === m.linkedTo);
+    if (target === undefined) continue;
+    if (rowOfMount(target)?.kind === "ammunition") out.push(finding("level-three", "error", `${target.name} is ammunition, which armored components do not protect; CASE does.`, { where: { mountId: m.id }, cite: at(armored.page) }));
+    if (armored.gaussStems.includes(stemsOf(target)) && record.mounts.some((c) => armored.caseStems.includes(stemsOf(c)) && c.location === target.location)) out.push(finding("level-three", "error", `${target.name} is armored and under CASE; a Gauss rifle takes one or the other.`, { where: { mountId: m.id }, cite: at(armored.page) }));
+  }
+  return out;
+}
+
 /** What Maximum Tech, Revised keeps from OmniMechs (p. 75): hardened and reactive armor. An OmniMech is the unit type `omnimech` or a record with the Omni mark; the armor types are the chassis' and every patchwork one. */
-function levelThreeCheck({ record }: CheckInput): Finding[] {
+function levelThreeCheck({ record, layout, catalog }: CheckInput): Finding[] {
   const rules = rulesetOf(record.editionId).rules?.levelThree;
   if (rules === undefined) return [];
   const out: Finding[] = [];
@@ -1761,6 +1832,7 @@ function levelThreeCheck({ record }: CheckInput): Finding[] {
       out.push(finding("level-three", "error", `A command console is for a heavy or assault 'Mech, ${rules.commandConsole.minTons} tons or more; this one is ${num(record.tons)} tons.`, { where: { mountId: m.id }, cite: { book, page: rules.commandConsole.page } }));
     }
   }
+  out.push(...optionFindings(record, layout, catalog, rules));
   if (record.unitType === "omnimech" || record.omni !== undefined) {
     for (const type of armorTypesUsed(record)) {
       if (rules.omniBarredArmor.types.includes(type)) out.push(finding("omni-armor", "error", `${partName(ARMOR, type)} armor may not be mounted on an OmniMech.`, { where: { field: type === record.chassis.armorType ? "chassis.armorType" : "patchwork" }, cite: { book: rules.book, page: rules.omniBarredArmor.page } }));

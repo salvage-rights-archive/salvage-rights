@@ -37,6 +37,7 @@ import type { EraRow } from "../data/editions";
 import LevelSelect from "./editor/LevelSelect";
 import TypeSelect from "./editor/TypeSelect";
 import ArmorPanel from "./editor/ArmorPanel";
+import LevelThreePanel from "./editor/LevelThreePanel";
 import CopyEdition from "./editor/CopyEdition";
 import { importNotes, notesTitleOf } from "./editor/copyNotes";
 import LeaveConfirm from "./editor/LeaveConfirm";
@@ -1277,6 +1278,8 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
           onEdit={edit}
           readOnly={fixedHere}
         />
+
+        <LevelThreePanel record={record} onEdit={edit} readOnly={fixedHere} />
 
         <SlotsPanel
           key={panelKey}

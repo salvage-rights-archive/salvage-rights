@@ -181,6 +181,9 @@ export interface MechRecord {
   patchwork?: Partial<Record<LocationCode, string>>;
   /** Which arm actuators a biped's arm has. Absent (or an arm absent from it) means the lower arm and the hand are both there. */
   arms?: Partial<Record<"LA" | "RA", { lowerArm: boolean; hand: boolean }>>;
+  /** The construction options Maximum Tech, Revised offers at Level Three (data/master-rules.ts `levelThree.options`): a utility 'Mech (p. 64), an armless 'Mech (p. 62), the critical space limits (p. 63), armored components of the
+   * engine and the cockpit (p. 62). Absent: none. Only an edition that lists them reads it; a very light or low-tech 'Mech is known by its tonnage and its engine. */
+  levelThree?: { utility?: boolean; armless?: boolean; limits?: boolean; armored?: { engine?: boolean; cockpit?: boolean } };
   mounts: Mount[];
   notes: { overview?: string; capabilities?: string; deployment?: string; variants?: string; notables?: string };
   /** Mordel's picture of the unit, as imported. */
@@ -302,8 +305,19 @@ export function structureSlotsOf(record: Pick<MechRecord, "tons" | "chassis">): 
 
 /** Heat sinks that cost no tonnage: ten with a fusion engine, and for an IndustrialMech what its engine type gives (TechManual p.71). */
 export function freeHeatSinks(record: Pick<MechRecord, "unitType" | "chassis">): number {
+  if (record.chassis.engine.type === "ice-low-tech") return 0; // a low-tech 'Mech adds all its heat sinks (Maximum Tech p. 64)
   const free = industrialRulesOf(record)?.freeHeatSinks;
   return free === undefined ? HEAT_SINK_RULES.freeWithEngine : (own(free, record.chassis.engine.type) ?? HEAT_SINK_RULES.freeWithEngine);
+}
+
+/** The engine and the cockpit a record armors (Maximum Tech p. 62), each with the slots it protects: the engine's slots in the center and side torsos, the cockpit's one. */
+export function armoredParts(record: Pick<MechRecord, "chassis" | "levelThree">): { engine?: { slots: number }; cockpit?: { slots: number } } {
+  const armored = record.levelThree?.armored;
+  const engine = own(ENGINE_TYPES.types, record.chassis.engine.type);
+  return {
+    ...(armored?.engine === true && engine ? { engine: { slots: engine.ct + 2 * engine.side } } : {}),
+    ...(armored?.cockpit === true ? { cockpit: { slots: 1 } } : {}),
+  };
 }
 
 /** Every heat sink on the chassis, both kinds: the number that dissipates heat and counts for Battle Value. */
@@ -418,11 +432,12 @@ export function engineTons(type: string, rating: number): number | null {
 
 /** Structure weight: a tenth of the tonnage, times the type's factor, rounded up to a half ton; a tripod's is then 10 percent
  * heavier, rounded up to a half ton again (IO:AE printed p.159). null if unknown. */
-export function structureTons(type: string, tons: number, configuration = "biped"): number | null {
+export function structureTons(type: string, tons: number, configuration = "biped", utility = false): number | null {
   const structure = own(STRUCTURE_TYPES.types, type);
   if (!structure || !structureRowOf(tons)) return null;
   // A superheavy 'Mech's structure weighs twice what the type's share of a standard one does (IO:AE printed p.155: 20, 10, 15 and 40 percent).
-  const heavy = tons > SUPERHEAVY.standardMaxTons ? SUPERHEAVY.structure.weightMultiplier : 1;
+  // A utility 'Mech puts a fifth of its tonnage in structure, twice the tenth (Maximum Tech p. 64).
+  const heavy = (tons > SUPERHEAVY.standardMaxTons ? SUPERHEAVY.structure.weightMultiplier : 1) * (utility ? 2 : 1);
   const base = ceilHalf(tons * STRUCTURE_WEIGHT.fractionOfTons * structure.weightFactor * heavy);
   const extra = configurationOf(configuration)?.structureExtra;
   return extra === undefined ? base : ceilHalf(base * (1 + extra));
@@ -614,7 +629,7 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
   const { chassis } = record;
   const lines: WeightLine[] = [];
 
-  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration) });
+  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration, record.levelThree?.utility === true) });
   const conversion = conversionTons(record);
   if (conversion !== null) lines.push({ label: "Conversion equipment", tons: conversion });
   lines.push({ label: "Engine", tons: engineTons(chassis.engine.type, engineRatingOf(record)) });
@@ -660,6 +675,12 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
   if (amplifier?.engines.includes(chassis.engine.type) && energyTons > 0) {
     lines.push({ label: "Power amplifiers", tons: ceilHalf(energyTons * amplifier.share) });
   }
+  // A low-tech internal combustion 'Mech carries a ton of power amplifiers for each 10 tons of energy weapons, or part of 10 (Maximum Tech p. 64).
+  if (chassis.engine.type === "ice-low-tech" && energyTons > 0) lines.push({ label: "Power amplifiers", tons: Math.ceil(energyTons / 10) });
+  // Armored components of the engine and the cockpit (Maximum Tech p. 62): half a ton for each slot, the cockpit a ton.
+  const armored = armoredParts(record);
+  if (armored.engine) lines.push({ label: "Armored engine", tons: armored.engine.slots * 0.5 });
+  if (armored.cockpit) lines.push({ label: "Armored cockpit", tons: 1 });
 
   const total = lines.some((l) => l.tons === null) ? null : tidy(lines.reduce((sum, l) => sum + (l.tons ?? 0), 0));
   return { lines, total };
@@ -672,10 +693,13 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
 export function structurePoints(record: MechRecord): Partial<Record<LocationCode, number>> {
   const row = structureRowOf(record.tons);
   if (!row) return {};
+  // An armless 'Mech has no arm structure or armor (Maximum Tech p. 62).
+  const armless = record.levelThree?.armless === true;
   const points: Partial<Record<LocationCode, number>> = { HD: superheavyOf(record) ? SUPERHEAVY.structure.headPoints : HEAD_STRUCTURE.points, CT: row.ct, LT: row.side, RT: row.side };
   // Every limb of a configuration we lay out: the arms take the arm column, every leg the leg column. A tripod's third leg has
   // the same points as its other two (IO:AE printed p.159).
   for (const loc of Object.keys(configurationOf(record.configuration)?.size ?? {}) as LocationCode[]) {
+    if (armless && (loc === "LA" || loc === "RA")) continue;
     if (!(loc in points)) points[loc] = loc === "LA" || loc === "RA" ? row.arm : row.leg;
   }
   // A FrankenMech keeps the structure of each location's donor, so its armor limit follows the donor (Campaign Operations p.213).
