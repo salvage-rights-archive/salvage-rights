@@ -29,7 +29,7 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
-import { buildsUnitType, lendsStarLeague, listed, listedBooks, listedPage, listsOpen, partListed, reachesListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
+import { buildsUnitType, fanMadeOpen, lendsStarLeague, listed, listedBooks, listedPage, listsOpen, partListed, reachesListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
 import { editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
@@ -590,13 +590,13 @@ function availabilityCheck({ record, catalog }: CheckInput): Finding[] {
     if (!row) continue;
     const where = { mountId: mount.id };
     // Another game's item, in a game that never lifts its list (Classic): no level allows it. Where the game lifts its list, the level check reports it.
-    const otherGame = !listed(row.games, ruleset) && ruleset.openAt === undefined;
+    const otherGame = !listed(row.games, ruleset) && ruleset.openAt === undefined && !fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel);
     if (otherGame) {
       const owners = (row.games ?? []).map((game) => RULESETS[game].name).join(" or ");
       out.push(finding("availability", "error", `${mount.name} is ${owners} equipment, which a ${ruleset.name} 'Mech may not use.`, { where, cite: row.cite }));
     }
     // An edition with its own book builds from that book's list alone, and the book keeps each base to its own equipment. An item of another game is already refused above.
-    if (edition && !otherGame && !rowListed(row.id, ruleset) && !listsOpen(ruleset, record.rulesLevel)) {
+    if (edition && !otherGame && !rowListed(row.id, ruleset) && !listsOpen(ruleset, record.rulesLevel) && !fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel)) {
       out.push(finding("availability", "error", notListed(mount.name, edition), { where, cite: constructionCite(edition) }));
     }
     // An item only an older edition's book prints: a record of any other edition, current or Gothic, may not carry it.

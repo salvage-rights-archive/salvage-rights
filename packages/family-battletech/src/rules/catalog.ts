@@ -277,7 +277,7 @@ function seenIn(row: EquipmentRow, editionId: string, overlays: Overlays, change
   // An edition whose levels come from its lists (data/rulesets.ts) sees each row at the level of the list that offers it, and at the level its lists open at where none does.
   const ruleset = rulesetOf(editionId);
   const by = ruleset.rules?.levels === "by-list" && ruleset.equipment !== undefined ? ruleset.equipment.get(row.id) : undefined;
-  const listed: Partial<EquipmentRow> = ruleset.rules?.levels !== "by-list" || ruleset.equipment === undefined ? {} : by ? { rulesLevel: by.level, levelCite: { book: by.book, page: by.page }, levelListed: true } : { rulesLevel: ruleset.openAt ?? row.rulesLevel, levelListed: true };
+  const listed: Partial<EquipmentRow> = ruleset.rules?.levels !== "by-list" || ruleset.equipment === undefined ? {} : by ? { rulesLevel: by.level, levelCite: { book: by.book, page: by.page }, levelListed: true } : { rulesLevel: row.rulesLevel === "fan-made" ? "fan-made" : (ruleset.openAt ?? row.rulesLevel), levelListed: true }; // a Fan-made row keeps its level in every edition (ruling 13)
   return override || ours || change || ruleset.rules?.levels === "by-list" ? { ...row, ...override, ...changed, ...ours, ...listed } : row;
 }
 
@@ -363,7 +363,7 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}, cha
     offered: (editionId, { techBase, year, unit = "mech", level }) => {
       const ruleset = rulesetOf(editionId);
       return rows
-        .filter((r) => inGame(r.games, ruleset, level) && rowOffered(r, editionId, level) && reachesListed("equipment", r.id, ruleset, level) && mountableOn(inEdition(r, editionId), unit) && (techBase === "mixed" || r.techBase === techBase || (techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(r.techBase, r.availability))) && available(r, editionId, year))
+        .filter((r) => inGame(r.games, ruleset, level, r.rulesLevel) && rowOffered(r, editionId, level) && reachesListed("equipment", r.id, ruleset, level) && mountableOn(inEdition(r, editionId), unit) && (techBase === "mixed" || r.techBase === techBase || (techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(r.techBase, r.availability))) && available(r, editionId, year))
         .map((r) => inEdition(r, editionId));
     },
     available,
