@@ -242,7 +242,9 @@ describe("the book's price list", () => {
       expect(ammoPriceOf(row(`ammo-long-tom-artillery-${side}`), EDITION)?.price).toEqual({ perTon: 10_000 });
       expect(ammoBinCost(row(`ammo-long-tom-artillery-${side}`), EDITION)).toBe(10_000);
     }
-    expect(priceOf(row("long-tom-artillery-is"))).toBeUndefined();
+    // A current book prices the piece the same (TO:AUE p. 217), so the edition stores no price of its own: the lookup falls through.
+    expect(priceOf(row("long-tom-artillery-is", "total-warfare"))?.price).toBe(450_000);
+    expect(MASTER_RULES_REVISED_COST.prices["long-tom-artillery"]).toBeUndefined();
   });
   it("prices a half-ton bin at half the ton's price, not a whole ton's", () => {
     expect(ammoBinCost(row("ammo-machine-gun-is"), EDITION)).toBe(1_000);

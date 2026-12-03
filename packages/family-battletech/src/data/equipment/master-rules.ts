@@ -2,7 +2,7 @@
 // Equipment Tables print (printed pp. 121-123, read against the page images), the standard ammunition of each weapon that table gives an
 // Ammo Per Ton figure, and the jump jet of the construction text (p. 118). A row not listed here is not offered under the edition. The
 // figures are the rows' own; the few the book prints differently are the rows' `editions` overlays. The list ends with the book's special
-// munitions (pp. 76-77, 131, 133, 141-146), the single-shot launchers (p. 140) and the six items no current book prints (the Long Tom artillery and its ammunition, the Flare
+// munitions (pp. 76-77, 131, 133, 141-146), the single-shot launchers (p. 140) and the rounds no current book prints (the Flare
 // LRM, incendiary and Clan precision autocannon, Clan Narc explosive and Clan Swarm-I rounds), whose rows carry `onlyEditions`. Plain data.
 
 import type { EditionRowChange } from "../../rules/catalog";

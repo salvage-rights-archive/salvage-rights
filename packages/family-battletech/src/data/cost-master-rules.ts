@@ -2,9 +2,9 @@
 // (`EditionRules.cost`, data/master-rules.ts), read by rules/cost.ts through `rulesetOf(editionId).rules`. The audit found every BattleMech formula of
 // the book's Costs table (printed p. 149) equal to the current one, so none is repeated here; a weapon or equipment price equal to the current one is not
 // stored either, and the lookup falls through to it. What is here, read on the page images (printed p. 151, the Weapon and Equipment Prices table):
-//   - the one price that differs from the current books' (the Light Active Probe), and the Long Tom artillery no current book prices for a BattleMech;
+//   - the one price that differs from the current books' (the Light Active Probe);
 //   - ammunition, which the book prices a ton or as a multiple of the standard round (a current book prices none of it for a unit's cost, TechManual p. 282),
-//     apart from the Arrow IV rounds, whose prices equal `MUNITION_PRICE`'s.
+//     apart from the Arrow IV and Long Tom rounds, whose prices equal `MUNITION_PRICE`'s.
 // Nothing quotes the book.
 import { MUNITION_PRICE } from "./cost";
 import type { Price } from "./cost";
@@ -30,7 +30,6 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
   pricePage: 151,
   prices: {
     "light-active-probe": 150_000,
-    "long-tom-artillery": 450_000,
   },
   ammo: {
     // Ammunition a ton (the Ammo Cost column).
@@ -49,7 +48,7 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
     "ammo-srm-2": { perTon: 27_000 }, "ammo-srm-4": { perTon: 27_000 }, "ammo-srm-6": { perTon: 27_000 },
     "ammo-streak-srm-2": { perTon: 54_000 }, "ammo-streak-srm-4": { perTon: 54_000 }, "ammo-streak-srm-6": { perTon: 54_000 },
     "ammo-inferno": { perTon: 13_500 },
-    "ammo-long-tom-artillery": { perTon: 10_000 }, "ammo-sniper-artillery": { perTon: 6_000 }, "ammo-thumper-artillery": { perTon: 4_500 },
+    "ammo-sniper-artillery": { perTon: 6_000 }, "ammo-thumper-artillery": { perTon: 4_500 },
     "ammo-narc-missile-beacon": { perTon: 6_000 }, "ammo-narc-explosive": { perTon: 1_500 },
     "ammo-improved-narc-launcher": { perTon: 7_500 }, "ammo-improved-narc-ecm": { perTon: 15_000 }, "ammo-improved-narc-explosive": { perTon: 1_500 },
     "ammo-improved-narc-haywire": { perTon: 20_000 }, "ammo-improved-narc-nemesis": { perTon: 10_000 },
@@ -66,7 +65,7 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
 };
 
 /** What the edition prices a ton of ammunition at, by catalog id without its tech base ending (a half-ton bin under its ton's key): its own table first, then the current munition
- * prices, which the book's list prints equal for the Arrow IV rounds. */
+ * prices, which the book's list prints equal for the Arrow IV and Long Tom rounds. */
 export function editionAmmoPrice(cost: EditionCost, key: string): AmmoPrice | undefined {
   if (Object.hasOwn(cost.ammo, key)) return cost.ammo[key];
   return Object.hasOwn(MUNITION_PRICE.rows, key) ? MUNITION_PRICE.rows[key] : undefined;

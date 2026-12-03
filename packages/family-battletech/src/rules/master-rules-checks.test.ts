@@ -69,7 +69,7 @@ describe("what the book does not list", () => {
     expect(said.map((f) => f.message)).toEqual(["Master Rules, Revised has no IndustrialMech rules; build this unit under a current edition."]);
   });
   it("names the record's own edition for a row only this book prints, not the game", () => {
-    const record = under("total-warfare", { mounts: [mount("l", "long-tom-artillery-is", "RT", null)] });
+    const record = under("total-warfare", { mounts: [mount("l", "ammo-flare-lrm-is", "RT", null)] });
     const said = findings(record).filter((f) => f.check === "availability" && f.message.includes("printed only")).map((f) => f.message);
     expect(said).toEqual([`l is printed only in Master Rules, Revised; a 'Mech under ${editionName("total-warfare")} may not carry it.`]);
   });
