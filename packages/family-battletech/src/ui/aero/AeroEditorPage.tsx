@@ -13,7 +13,7 @@ import { checkAero } from "../../rules/aero-checks";
 import type { AeroFinding } from "../../rules/aero-checks";
 import { fighterChassisFindings, fighterOmni } from "../../rules/aero-omni";
 import type { FighterChassis } from "../../rules/aero-omni";
-import { BASE, applyEditToDoc, isChassis, omniLinkOf, primaryOf } from "../../rules/omni-core";
+import { BASE, applyEditToDoc, isChassis, omniLinkOf, omniMarkRefused, primaryOf } from "../../rules/omni-core";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { BaseBreaks, CompareView, ConfigurationBar, OMNI_PANEL_ID, omniTabId } from "../editor/OmniBar";
 import type { OnChassis } from "../editor/OmniBar";
@@ -191,6 +191,8 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
   const findings = useMemo(() => [...checkAero(record, catalog), ...(chassis ? fighterChassisFindings(chassis) : [])], [record, chassis, catalog]);
   const tally = useMemo(() => (fighterKind(record) !== undefined ? fighterTally(record, catalog) : vessel(record, catalog)?.tally), [record, catalog]);
   const offered = !chassis && fighterOmni.allowed(record).ok;
+  /** A mark the books do not allow for this unit: Make Omni is hidden and the mark can be removed (the finding points here). */
+  const refused = !chassis && omniMarkRefused(fighterOmni.allowed, record);
 
   const title = `${record.name.chassis} ${record.name.model}`.trim();
   const weightText =
@@ -247,6 +249,11 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
           {offered && (
             <button type="button" className="bt-button bt-button--secondary" onClick={() => { void makeOmni(); }}>
               Make Omni
+            </button>
+          )}
+          {refused && (
+            <button type="button" className="bt-button bt-button--secondary" onClick={() => { edit((d) => void delete d.omni, "omni-mark"); }}>
+              Remove the Omni mark
             </button>
           )}
           {weightText !== undefined && (

@@ -396,7 +396,11 @@ export function omniFindings(record: AeroRecord, catalog: Catalog): AeroFinding[
   const out: AeroFinding[] = [];
   if (record.omni === undefined) return out;
   const allowed = fighterAllowed(record);
-  if (!allowed.ok) out.push(note("omni-unit-type", "error", `${allowed.why}${fighterKind(record) === "conventional" ? " Its cost takes no Omni factor." : ""}`, { where: { field: "omni" }, ...withCite(cited(allowed.cite)) }));
+  // A unit the books do not allow is said so and nothing more: it cannot be made Omni, so there is no base to talk of, and the editor offers to remove the mark.
+  if (!allowed.ok) {
+    out.push(note("omni-unit-type", "error", `${allowed.why}${fighterKind(record) === "conventional" ? " Its cost takes no Omni factor." : ""} Use "Remove the Omni mark" to clear it.`, { where: { field: "omni" }, ...withCite(cited(allowed.cite)) }));
+    return out;
+  }
   const link = fighterLinkOf(record.omni);
   if (link === undefined) {
     out.push(note("omni-detached", "note", "This fighter is marked Omni but is not on a chassis, so it has no base and no pods. Make Omni splits it into a base and a Prime; its cost keeps the Omni factor either way.", { where: { field: "omni" }, ...withCite(stepCite(record.editionId, "base")) }));
