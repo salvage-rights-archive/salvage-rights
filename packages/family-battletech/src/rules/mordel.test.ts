@@ -362,6 +362,24 @@ describe("fromMordel: IndustrialMechs (unit type im)", () => {
     expect(unitCost(record, catalog).lines.find((l) => l.label === "Partial Wing")?.cost).toBe(175_000);
   });
 
+  it("assigns the items Mordel marks as turret-facing to their torso's shoulder turret, so the turret weighs a tenth of them and is priced", () => {
+    const { record } = imported(
+      withEquipment([entry(1, "Shoulder Turret", "RT"), entry(2, "AC/10", "RT", { slots: 7, facing: "Turret" }), entry(3, "Medium Laser", "RT"), entry(4, "Medium Laser", "LT", { facing: "Turret" })]),
+    );
+    const turret = mountOf(record, "Shoulder Turret");
+    expect(mountOf(record, "AC/10")?.linkedTo).toBe(turret?.id);
+    expect(mountOf(record, "Medium Laser", 0)?.linkedTo).toBeUndefined();
+    expect(mountOf(record, "Medium Laser", 1)?.linkedTo).toBeUndefined(); // no turret in its torso
+    expect(facts(record, turret)).toMatchObject({ tons: 1.5, slots: 1 }); // 12 tons held
+    expect(unitCost(record, catalog).lines.find((l) => l.label === "Shoulder Turret")?.cost).toBe(15_000);
+  });
+
+  it("assigns a turret-facing item in the head to the head turret, whose mechanism sits in the center torso", () => {
+    const { record } = imported(withEquipment([entry(1, "Head Turret", "CT"), entry(2, "Large Laser", "H", { slots: 2, facing: "Turret" })]));
+    expect(mountOf(record, "Large Laser")?.linkedTo).toBe(mountOf(record, "Head Turret")?.id);
+    expect(facts(record, mountOf(record, "Head Turret"))).toMatchObject({ tons: 0.5 });
+  });
+
   it("takes the hand actuator out of an arm that carries a tool that replaces it, and both lower arm and hand for a pile driver", () => {
     const { record, notes } = imported(industrial([entry(1, "Backhoe", "LA", { slots: 6 }), entry(2, "Heavy Duty Pile-Driver", "RA", { slots: 8 })]));
     expect(record.arms).toEqual({ LA: { lowerArm: true, hand: false }, RA: { lowerArm: false, hand: false } });
