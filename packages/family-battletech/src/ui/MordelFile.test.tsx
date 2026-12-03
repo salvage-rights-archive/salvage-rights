@@ -88,3 +88,25 @@ describe("Importing a Mordel Alpha Strike conversion", () => {
     expect(await (await openAsStorage()).list()).toEqual([]);
   });
 });
+
+describe("Importing a Mordel file under Master Rules, Revised", () => {
+  it("keeps the stored edition, and saves the 'Mech with no year, no era and level Standard", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).setEdition("master-rules-revised");
+    renderClassic();
+    // The page reads the stored edition when its storage opens; the file is chosen after that.
+    await waitFor(() => {
+      expect(screen.getByLabelText<HTMLSelectElement>("Edition").value).toBe("master-rules-revised");
+    });
+    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(STRIDER, "Test_Strider_TS-1.mtf"));
+    expect(await screen.findByRole("heading", { level: 1, name: "Test Strider TS-1" })).toBeTruthy();
+    expect(screen.queryByLabelText("Rules level")).toBeNull();
+    await user.click(screen.getByRole("button", { name: "Save" }));
+    await waitFor(async () => {
+      expect(await (await openFamilyStorage()).list()).toHaveLength(1);
+    });
+    const [entry] = await (await openFamilyStorage()).list();
+    expect(entry?.record).toMatchObject({ editionId: "master-rules-revised", year: null, rulesLevel: "standard" });
+    expect(entry?.record?.era).toBeUndefined();
+  });
+});

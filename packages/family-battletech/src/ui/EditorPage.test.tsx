@@ -10,6 +10,7 @@ import type { RulesLevel } from "../data/chassis";
 import { bipedRecord, mount, mordelBiped, mordelOdd, mordelQuad, mordelWith } from "../rules/fixtures";
 import { fromMordel } from "../rules/mordel";
 import type { MechRecord } from "../rules/mech";
+import { splitRecord } from "../rules/omni";
 import EditorPage from "./EditorPage";
 import { openFamilyStorage } from "./storage";
 
@@ -17,8 +18,25 @@ import { openFamilyStorage } from "./storage";
 const PICTURE = "data:image/png;base64,iVBORw0KGgo=";
 const { readPicture } = vi.hoisted(() => ({ readPicture: vi.fn() }));
 vi.mock("./picture", async (original) => ({ ...(await original<typeof import("./picture")>()), readPicture }));
+// A saving that fails, for the tests that say what the editor does then: only a record or chassis other than the one opened is refused.
+const control = vi.hoisted(() => ({ failSaves: false }));
+vi.mock("./storage", async (original) => {
+  const real = await original<typeof import("./storage")>();
+  return {
+    ...real,
+    openFamilyStorage: async () => {
+      const storage = await real.openFamilyStorage();
+      return {
+        ...storage,
+        save: (record: Parameters<typeof storage.save>[0]) => (control.failSaves ? Promise.reject(new Error("disk full")) : storage.save(record)),
+        saveOmni: (chassis: Parameters<typeof storage.saveOmni>[0]) => (control.failSaves ? Promise.reject(new Error("disk full")) : storage.saveOmni(chassis)),
+      };
+    },
+  };
+});
 
 beforeEach(() => {
+  control.failSaves = false;
   globalThis.indexedDB = new IDBFactory();
   readPicture.mockReset();
   readPicture.mockResolvedValue({ ok: true, dataUrl: PICTURE });
@@ -251,7 +269,7 @@ describe("The 'Mech editor", () => {
     expect(markerOf("Gyro")).toBe("Changed since import");
     expect(markerOf("Cockpit")).toBeUndefined();
     // The readout texts are in a section closed by default, and an edit to one is marked.
-    expect((screen.getByText("Readout").closest("details") as HTMLDetailsElement).open).toBe(false);
+    expect((screen.getByText("Readout: the unit's written description").closest("details") as HTMLDetailsElement).open).toBe(false);
     await user.type(screen.getByLabelText("Overview"), "!");
     expect(markerOf("Overview")).toBe("Changed since import");
     await openActions(user, "Left Arm");
@@ -608,6 +626,71 @@ describe("The 'Mech editor: copy to another edition", () => {
     expect(copy).toMatchObject({ editionId: "master-rules-revised", rulesLevel: "standard", year: null });
     expect(await screen.findByText("Built under: Master Rules, Revised")).toBeTruthy();
     expect((await stored("tw-copy"))?.editionId).toBe("total-warfare");
+  });
+
+  it("says in the new editor that it is a copy and what the copy lacks, and puts focus on the page heading", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).save(tw());
+    await open("tw-copy");
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition" }));
+    const dialog = await screen.findByRole("dialog");
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    await screen.findByText("Built under: Master Rules, Revised");
+    const notes = screen.getByText("Copy notes").closest("details") as HTMLElement;
+    expect(notes.textContent).toContain("Copied from Total Warfare / TechManual.");
+    expect(notes.textContent).toContain("Light PPC");
+    expect(notes.textContent).toContain("Year");
+    await waitFor(() => {
+      expect(document.activeElement).toBe(screen.getByRole("heading", { level: 1 }));
+    });
+  });
+
+  it("tells the player the copy could not be saved, and stays on the unit", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).save(tw());
+    await open("tw-copy");
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition" }));
+    const dialog = await screen.findByRole("dialog");
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    control.failSaves = true;
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    expect((await screen.findByRole("alert")).textContent).toBe("We could not save that on this device.");
+    expect(screen.getByText("Built under: Total Warfare / TechManual")).toBeTruthy();
+    expect(await (await openFamilyStorage()).list()).toHaveLength(1);
+  });
+
+  it("copies an OmniMech chassis with its configurations from the editor", async () => {
+    const user = userEvent.setup();
+    const storage = await openFamilyStorage();
+    await storage.saveOmni(splitRecord({ ...tw(), unitType: "omnimech", id: "omni-copy" }, [], () => "cfg-1"));
+    await open("omni-copy");
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition" }));
+    const dialog = await screen.findByRole("dialog");
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    expect(within(within(dialog).getByRole("list", { name: "What Master Rules, Revised does not have" })).getByText("Light PPC")).toBeTruthy();
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    await waitFor(async () => {
+      expect(await storage.list()).toHaveLength(2);
+    });
+    const copy = (await storage.list()).flatMap((e) => (e.chassis ? [e.chassis] : [])).find((c) => c.id !== "omni-copy");
+    expect(copy).toMatchObject({ editionId: "master-rules-revised", primaryId: "cfg-1", rulesLevel: "standard", year: null });
+    expect(copy?.configurations).toHaveLength(1);
+    expect(await screen.findByText("Built under: Master Rules, Revised")).toBeTruthy();
+  });
+
+  it("says why the copy button waits, to a screen reader as well", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).save(tw());
+    await open("tw-copy");
+    const button = await screen.findByRole<HTMLButtonElement>("button", { name: "Copy to another edition" });
+    expect(button.getAttribute("aria-describedby")).toBeNull();
+    await user.clear(await field("Model"));
+    await user.type(await field("Model"), "TW-9");
+    expect(button.disabled).toBe(true);
+    const hint = button.getAttribute("aria-describedby");
+    expect(hint).not.toBeNull();
+    expect(document.getElementById(hint ?? "")?.textContent).toBe("Save first: the copy is made from what is saved");
   });
 
   it("waits for Save while there are unsaved changes, and Escape closes the dialog and returns focus to the button", async () => {

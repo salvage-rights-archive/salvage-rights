@@ -75,7 +75,7 @@ test("pick Master Rules, Revised, see a form without a rules level, year or era,
   await page.getByRole("link", { name: "Record sheet" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hammer record sheet");
   const sheet = page.getByRole("img", { name: "Hammer record sheet" });
-  await expect(sheet.locator("text", { hasText: "Rules edition: Master Rules, Revised" })).toBeVisible();
+  await expect(sheet.locator("text", { hasText: "Rules edition: Master Rules, Revised (FanPro 35000)" })).toBeVisible();
   await expect(sheet.locator("text", { hasText: /^Rules level/ })).toHaveCount(0);
   await expect(sheet.locator("text", { hasText: /^BV1:/ })).toBeVisible();
 });
@@ -161,4 +161,34 @@ test("copy a unit to Total Warfare and back, from the editor and from the saved 
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Relay (copy) (copy)");
   await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
   for (const label of ["Rules level", "Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
+});
+
+test("a long item name in the critical slots shows whole beside its Actions button, at 1280 and at 320 px", async ({ page }) => {
+  await buildUnderTheEdition(page, "Wrap");
+  await page.getByRole("button", { name: "Add equipment" }).click();
+  const picker = page.getByRole("dialog");
+  await picker.getByLabel("Search by name").fill("autocannon/10");
+  await picker.getByRole("button", { name: /^Autocannon\/10/ }).first().click();
+  await expect(picker).toHaveCount(0);
+  // Placed in the right torso, a narrow column: the name has to fit beside the button there.
+  await page.locator(".bt-tray").getByRole("button", { name: "Actions for Autocannon/10" }).click();
+  await page.locator(".bt-tray").getByRole("button", { name: "Place Autocannon/10", exact: true }).click();
+  await page.getByRole("button", { name: "Place Autocannon/10 in Right Torso slot 1", exact: true }).focus();
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("list", { name: "Right Torso slots" }).getByRole("button", { name: "Actions for Autocannon/10" })).toBeVisible();
+  for (const width of [1280, 320]) {
+    await page.setViewportSize({ width, height: 900 });
+    const clipped = await page.evaluate(() =>
+      [...document.querySelectorAll<HTMLElement>(".bt-slot--mount")].filter((row) => {
+        const name = row.querySelector<HTMLElement>(".bt-slot__name");
+        const button = row.querySelector<HTMLElement>(".bt-slot__toggle");
+        if (!name || !button) return false;
+        const n = name.getBoundingClientRect();
+        const b = button.getBoundingClientRect();
+        return name.scrollWidth > name.clientWidth + 1 || n.right > b.left + 1;
+      }).length,
+    );
+    expect(clipped, `rows with a clipped name at ${String(width)} px`).toBe(0);
+    await noSidewaysScroll(page, `the editor at ${String(width)} px`);
+  }
 });

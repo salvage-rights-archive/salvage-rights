@@ -4,6 +4,7 @@
 import { useDeferredValue, useId, useMemo, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
 import { bvLabel, bvSpelled } from "../../data/editions";
+import { asksLevels, rulesetOf } from "../../data/rulesets";
 import { locationName } from "../../rules/mech";
 import type { LocationCode, MechRecord } from "../../rules/mech";
 import { battleValueOf } from "../../rules/battle-value";
@@ -342,6 +343,7 @@ export function CompareView({ chassis, catalog }: { chassis: OmniChassis; catalo
       }),
     [chassis, catalog],
   );
+  const asks = asksLevels(rulesetOf(chassis.editionId));
   const name = bvLabel(chassis.editionId, "omnimech");
   const spelled = bvSpelled(chassis.editionId, "omnimech");
   const space = podSpace(chassis, catalog).tons;
@@ -351,14 +353,15 @@ export function CompareView({ chassis, catalog }: { chassis: OmniChassis; catalo
     ["Pod tons used", (r) => (r.pods === null ? "unknown" : `${number(r.pods)}${space === null ? "" : ` of ${number(space)}`}`)],
     ["Heat, firing every weapon, of capacity", (r) => r.heat],
     ["Jump MP", (r) => String(r.jump)],
-    ["Rules level", (r) => r.level],
+    // An edition whose book marks no rules level has no such row.
+    ...(asks ? [["Rules level", (r: (typeof rows)[number]) => r.level] as [string, (r: (typeof rows)[number]) => string]] : []),
   ];
   return (
     <section className="bt-panel bt-compare" aria-labelledby="bt-compare-heading">
       <h2 id="bt-compare-heading">Configurations side by side</h2>
       <div className="bt-compare__scroll" tabIndex={0} role="region" aria-label="Comparison table">
         <table>
-          <caption className="sr-visually-hidden">{name}, cost, pod tons, heat, jump and rules level of each configuration</caption>
+          <caption className="sr-visually-hidden">{`${name}, cost, pod tons, heat, jump${asks ? " and rules level" : ""} of each configuration`}</caption>
           <thead>
             <tr>
               <td />

@@ -76,14 +76,15 @@ export default function CopyEdition({
         </div>
         <div id={listId} aria-live="polite">
           {lacks.length === 0 ? (
-            <p>{`${edition} has everything this unit uses.`}</p>
+            <p>{`${edition} has everything this unit uses. The rules check may still find rules that book sets differently.`}</p>
           ) : (
             <>
-              <p>{`${edition} does not have the following. The copy keeps each one, and its rules check names it.`}</p>
+              <p>{`${edition} does not have the following. The copy keeps each part and item, and its rules check names it.`}</p>
               <ul aria-label={`What ${edition} does not have`}>
                 {lacks.map((lack) => (
-                  <li key={`${lack.what}|${lack.why}`}>
-                    <strong>{lack.what}</strong>: {lack.why}
+                  <li key={`${lack.what}|${lack.why ?? ""}`}>
+                    <strong>{lack.what}</strong>
+                    {lack.why === undefined ? null : `: ${lack.why}`}
                   </li>
                 ))}
               </ul>
