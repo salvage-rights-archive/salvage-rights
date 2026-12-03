@@ -38,6 +38,8 @@ export interface OmniConfiguration extends ConfigurationCore<Mount> {
 }
 
 export interface OmniChassis extends ChassisCore<OmniBase, OmniConfiguration> {
+  /** A 'Mech is Inner Sphere or Clan; the shared chassis also allows "mixed", which a vehicle may be. */
+  techBase: MechRecord["techBase"];
   /** The body type, MechRecord.configuration ("biped", "quad", "tripod"); called `body` here so that "configuration" means a set of pods. */
   body: string;
 }

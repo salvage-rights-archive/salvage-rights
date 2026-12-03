@@ -8,7 +8,7 @@ import { namesEras, rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import type { Finding } from "./checks";
 import { copyName, fitToEdition, unclaim } from "./copy-edition";
-import type { MechRecord } from "./mech";
+import type { MechRecord, TechBase } from "./mech";
 
 /** The id the editor and `OmniFamily.resolve` use for the unloaded base. */
 export const BASE = "base";
@@ -53,7 +53,7 @@ export interface ChassisCore<B, C extends ConfigurationCore<unknown>> {
   id: string;
   editionId: string;
   name: { chassis: string; alternate?: string };
-  techBase: MechRecord["techBase"];
+  techBase: TechBase | "mixed";
   year: number | null;
   era?: string;
   rulesLevel?: RulesLevel;
@@ -85,8 +85,8 @@ export interface OmniFamily<R extends { id: string; editionId: string }, Ch exte
   resolve(chassis: Ch, configurationId: string): R | undefined;
   applyBaseEdit(chassis: Ch, edited: R, catalog?: Catalog): Ch;
   applyConfigurationEdit(chassis: Ch, configurationId: string, edited: R): Ch;
-  /** "Make Omni": a plain record becomes a chassis with one Prime, the mounts named being the base's. */
-  split(record: R, fixedMountIds: readonly string[], newId: () => string): Ch;
+  /** "Make Omni": a plain record becomes a chassis with one Prime, the mounts named being the base's. The catalog, where the family needs it to weigh what the record holds (a vehicle's turret), is given. */
+  split(record: R, fixedMountIds: readonly string[], newId: () => string, catalog?: Catalog): Ch;
   defaultFixed(record: R, catalog: Catalog): string[];
   allowed(record: R): Allowed;
   /** Every check the family runs on a record. */

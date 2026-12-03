@@ -31,6 +31,8 @@ export interface VehicleMount {
   amount?: number;
   /** The munition chosen for a mine dispenser or a grenade launcher: a catalog row id (rules/munitions.ts). Absent reads as the default type. */
   munition?: string;
+  /** True for an item a configuration of an OmniVehicle carries as a pod; set only when a configuration is resolved (rules/vehicle/omni.ts). */
+  pod?: true;
 }
 
 export interface VehicleRecord {
@@ -51,6 +53,8 @@ export interface VehicleRecord {
   /** The engine type id (ENGINE_TYPES in data/chassis.ts); the rating and weight are derived. */
   engine: { type: string };
   turret: boolean;
+  /** The weight of the turret, fixed: set on an OmniVehicle's base and its configurations, never worked out from what the turret holds (TechManual p. 108). Absent on every other vehicle. */
+  turretTons?: number;
   /** `points` is keyed by the armor locations (`armorLocations`); a key the vehicle lacks is kept. */
   armor: { type: string; tons: number; points: Record<string, number> };
   /** The heat sinks on the unit, all of them: those the engine gives free are the first ten of a fusion engine. */
@@ -137,15 +141,16 @@ function part<T>(v: unknown, known: readonly (keyof T & string)[], fill: (o: Rec
   return { ...unknownKeys(o, known), ...fill(o) };
 }
 
-const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "amount", "munition"] as const;
+const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "amount", "munition", "pod"] as const;
 function mountOf(v: Record<string, unknown>, index: number): VehicleMount {
   const mount: VehicleMount = { ...unknownKeys(v, MOUNT_KEYS), id: str(v.id, `mount-${String(index + 1)}`), equipmentId: isString(v.equipmentId) ? v.equipmentId : null, name: str(v.name, ""), location: str(v.location, "body") };
   if (isNumber(v.amount)) mount.amount = v.amount;
   if (isString(v.munition)) mount.munition = v.munition;
+  if (v.pod === true) mount.pod = true;
   return mount;
 }
 
-const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "cruise", "engine", "turret", "armor", "heatSinks", "mounts", "official", "omni", "notes", "picture"] as const;
+const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "cruise", "engine", "turret", "turretTons", "armor", "heatSinks", "mounts", "official", "omni", "notes", "picture"] as const;
 
 function officialOf(v: unknown): OfficialMark | undefined {
   if (!isObject(v) || (v.status !== "official" && v.status !== "not-official")) return undefined;
@@ -190,6 +195,7 @@ export function withDefaults(value: unknown, fallbackId = ""): VehicleRecord | u
   if (isString(v.era)) record.era = v.era;
   if (isString(v.rulesLevel)) record.rulesLevel = v.rulesLevel as RulesLevel; // one this version does not know is kept, and read as Standard
   if (v.omni !== undefined) record.omni = v.omni;
+  if (isNumber(v.turretTons)) record.turretTons = v.turretTons;
   const official = officialOf(v.official);
   if (official) record.official = official;
   if (isObject(v.picture) && isString(v.picture.dataUrl)) record.picture = { dataUrl: v.picture.dataUrl };
@@ -368,9 +374,11 @@ export function energyHeat(record: VehicleRecord, catalog: Catalog): number {
 /** Heat sinks that cost no weight: ten with a fusion engine, none with an ICE (p. 104). */
 export const freeHeatSinks = (record: Pick<VehicleRecord, "engine">): number => (isFusion(record.engine.type) ? VEHICLE_RULES.heat.freeWithFusion : 0);
 
-/** The weight of the turret: a tenth of what is mounted in it, ammunition left out, up to the half ton; nothing without a turret (p. 107). */
+/** The weight of the turret: a tenth of what is mounted in it, ammunition left out, up to the half ton; nothing without a turret (p. 107). An OmniVehicle's is the fixed weight its base gave it (p. 108). */
 export function turretTons(record: VehicleRecord, catalog: Catalog): number {
   if (!record.turret || record.motive === "vtol") return 0;
+  // An OmniVehicle's turret has the weight its base gave it, whatever it holds (TechManual p. 108).
+  if (record.turretTons !== undefined) return record.turretTons;
   // Master Rules, Revised p. 128: a tenth of "the tonnage of the mounted weapons", so the other equipment in the turret adds nothing there.
   const weaponsOnly = vehicleRulesOf(record)?.turretCounts === "weapons";
   const held = record.mounts.reduce((sum, m) => {

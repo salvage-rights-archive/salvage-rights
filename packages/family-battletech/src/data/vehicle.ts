@@ -133,6 +133,24 @@ export const VEHICLE_COST = {
   omniFactor: 1.25,
 };
 
+/**
+ * OmniVehicles under TechManual (printed pages read against the page images). The base fixes the chassis, engine, lift or dive equipment, controls and
+ * armor, and any item the designer chooses to hardwire (p. 95; structure p. 99, engine p. 101, lift p. 102, controls p. 103, armor p. 106, fixed weapons
+ * p. 107); heat sinks beyond the engine's free ten are a ton each and take no item, even as pods (p. 104); a turret's weight is set in the base from the most
+ * equipment it is to hold and never changes, and the equipment in it, ammunition left out, weighs at most ten times the turret (p. 108); a base sheet notes the
+ * unused tons as pod space for the body and the turret separately (p. 109); a Primary and at least one Alternate (p. 20). Cost: the Omni factor is the
+ * `omniFactor` of VEHICLE_COST, the base is priced with its fixed items and each configuration when finished (pp. 282, 285).
+ */
+export const OMNI_VEHICLE_FIGURES = {
+  /** The equipment in a turret weighs at most this many times the turret (p. 108). */
+  turretCapacity: 10,
+  /** Ammunition does not count against it (p. 108). */
+  turretCountsAmmo: false,
+  pages: { base: 95, turret: 108, heatSinks: 104, sheet: 109, alternate: 20, cost: 285, baseCost: 282, armor: 106, controls: 103, lift: 102, engine: 101, structure: 99 },
+} as const;
+/** Tactical Operations: Advanced Units and Equipment, printed page 87: the Omni (modular) technology rule that bars armor, among other parts, from pods. */
+export const TO_POD_BAR: BookPage = { book: TO, page: 87 };
+
 /** BV (v4.1 replacement pages, "Calculating Vehicle BV"). */
 export const VEHICLE_BV = {
   cite: { book: BV, page: 302 },
