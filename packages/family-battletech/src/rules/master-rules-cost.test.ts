@@ -9,7 +9,7 @@
 //   p. 149 Final multiplier, 1 + tons / 100: EQUAL (FINAL_COST.tonsDivisor 100).
 //   p. 150 Vehicle, ProtoMech and infantry tables: not a BattleMech's, so not here.
 //   p. 151 Weapon and Equipment Prices: every priced row EQUAL to the current price except the Light Active Probe (150,000 against 50,000); the
-//          Long Tom artillery and every ammunition price are only this book's (ammunition is not part of a unit's cost, p. 282 of TechManual, but the
+//          Long Tom artillery and every ammunition price are only this book's (a current book leaves ammunition out of a unit's cost, TechManual p. 282; this one buys it, see the Mech tests below; the
 //          book prints its price a ton). MASC (rating x tons x 1,000) EQUAL. Hatchet, sword and targeting computer by the ton EQUAL.
 // So no formula differs; the edition has its own page cites for the cost lines and the sparse prices in data/cost-master-rules.ts.
 import { beforeAll, describe, expect, it } from "vitest";
@@ -54,11 +54,11 @@ const row = (id: string, editionId = EDITION): EquipmentRow => {
 //   Armor, standard               10,000 x 5 tons                     =  50,000
 //   Jump jets                     50 x 3 jets squared (9) x 200       =  90,000
 //   Structural cost (all of the above)                                = 1,938,666.666...
-//   Weapons and equipment: medium laser 40,000 x 2 = 80,000; AC/10 200,000; its ammunition is not bought  = 280,000
-//   Structural + weapons and equipment                                = 2,218,666.666...
+//   Weapons and equipment: medium laser 40,000 x 2 = 80,000; AC/10 200,000; its 1-ton bin of ammunition 6,000 x 1 t (p. 151)  = 286,000
+//   Structural + weapons and equipment                                = 2,224,666.666...
 //   Final multiplier  1 + (50 / 100)                                  = 1.5
-//   Total  2,218,666.666... x 1.5 (the engine's third makes 1,000,000 exactly)   = 3,328,000
-//   As an OmniMech: conversion (2,218,666.666... x .25) = 554,666.666...; (2,218,666.666... + 554,666.666...) x 1.5 = 4,160,000
+//   Total  2,224,666.666... x 1.5 (the engine's third makes 1,000,000 exactly)   = 3,337,000   (under Total Warfare, which leaves ammunition out: 3,328,000)
+//   As an OmniMech: conversion (2,224,666.666... x .25) = 556,166.666...; (2,224,666.666... + 556,166.666...) x 1.5 = 4,171,250
 const named = (name: string, m: Mount): Mount => ({ ...m, name });
 function handMech(editionId: string, patch: Partial<MechRecord> = {}): MechRecord {
   const base = bipedRecord({ editionId, techBase: "inner-sphere", year: null, rulesLevel: "standard" });
@@ -96,16 +96,17 @@ describe("a 'Mech priced from the book's table", () => {
       ["Armor", 50_000],
       ["Jump jets", 90_000],
       ["AC/10", 200_000],
+      ["Autocannon/10 Ammo", 6_000],
       ["Medium Laser", 40_000],
       ["Medium Laser", 40_000],
     ]);
     expect(cost.structural).toBeCloseTo(1_938_666.667, 3);
-    expect(cost.equipment).toBe(280_000);
+    expect(cost.equipment).toBe(286_000);
     expect(cost.conversion).toBe(0);
     expect(cost.multiplier).toBe(1.5);
-    expect(cost.total).toBe(3_328_000);
+    expect(cost.total).toBe(3_337_000);
   });
-  it("gives the same total under Total Warfare, whose formulas are equal, and cites TechManual there", () => {
+  it("leaves the ammunition out under Total Warfare, whose formulas are otherwise equal, and cites TechManual there", () => {
     const current = unitCost(handMech("total-warfare"), catalog);
     expect(current.total).toBe(3_328_000);
     expect(current.lines.every((l) => l.cite.book === "TechManual")).toBe(true);
@@ -116,20 +117,110 @@ describe("a 'Mech priced from the book's table", () => {
     expect(pages).toEqual([
       ...["Cockpit", "Life support", "Sensors", "Musculature", "Internal structure", "Actuators", "Engine", "Gyro", "Heat sinks", "Armor", "Jump jets"].map((label) => [label, BOOK, 149]),
       ["AC/10", BOOK, 151],
+      ["Autocannon/10 Ammo", BOOK, 151],
       ["Medium Laser", BOOK, 151],
       ["Medium Laser", BOOK, 151],
     ]);
   });
   it("prices an OmniMech with the conversion cost (a quarter of the rest) added before the final multiplier (p. 149)", () => {
     const cost = unitCost(handMech(EDITION), catalog, { omni: true });
-    expect(cost.conversion).toBeCloseTo(554_666.667, 3);
+    expect(cost.conversion).toBeCloseTo(556_166.667, 3);
     expect(cost.multiplier).toBe(1.5);
-    expect(cost.total).toBe(4_160_000);
+    expect(cost.total).toBe(4_171_250);
     const conversion = cost.lines.find((l) => l.label === "OmniMech conversion");
     expect(conversion?.cite).toEqual({ book: BOOK, page: 149 });
     expect(unitCost(handMech("total-warfare"), catalog, { omni: true }).total).toBe(4_160_000);
     expect(unitCost(handMech("total-warfare"), catalog, { omni: true }).conversion).toBe(0);
-    expect(byLabel(handMech(EDITION), { omni: true })["OmniMech conversion"]).toBeCloseTo(554_666.667, 3);
+    expect(byLabel(handMech(EDITION), { omni: true })["OmniMech conversion"]).toBeCloseTo(556_166.667, 3);
+  });
+});
+
+// ---------------------------------------------------------------------------------------------------------------------------------
+// The ammunition a 'Mech carries is bought with its weapons (p. 151; the printed costs in Maximum Tech, Revised pp. 99-115 and on the Fourth Edition record sheets)
+// ---------------------------------------------------------------------------------------------------------------------------------
+// Each 'Mech below is worked as the audit worked it (maximum-tech-audit-B.md, 4.1): (structural + weapons + ammunition) x (1 + tons / 100). The audit prints the structural
+// total and the weapons total but not the heat sinks and armor behind it, so those are the split that makes its structural total: the fixed lines are worked here and what
+// is left is armor at 10,000 a ton and the single heat sinks beyond ten at 2,000.
+const sheetMech = (tons: number, engine: number, jets: number, heatSinks: number, armorPoints: number, weapons: [string, string][], ammo: string[]): MechRecord => {
+  const base = handMech(EDITION);
+  return {
+    ...base,
+    tons,
+    chassis: { ...base.chassis, engine: { type: "standard", rating: engine }, heatSinks: { type: "single", count: heatSinks } },
+    armor: { CT: { front: armorPoints } },
+    mounts: [
+      ...weapons.map(([id, name], i) => named(name, mount(`w${String(i)}`, id, "RT", null))),
+      ...ammo.map((id, i) => mount(`a${String(i)}`, id, "LT", null)),
+      ...Array.from({ length: jets }, (_, i) => mount(`j${String(i)}`, "jump-jet-is", "CT", null)),
+    ],
+  };
+};
+const ML: [string, string] = ["medium-laser-is", "Medium Laser"];
+const MG: [string, string] = ["machine-gun-is", "Machine Gun"];
+const SRM2: [string, string] = ["srm-2-is", "SRM 2"];
+const LRM20: [string, string] = ["lrm-20-is", "LRM 20"];
+const LL: [string, string] = ["large-laser-is", "Large Laser"];
+
+describe("a 'Mech's ammunition under the edition", () => {
+  it("buys the Wasp WSP-1A's ton of SRM 2 ammunition: (1,295,200 + 50,000 + 27,000) x 1.2 = 1,646,640, the printed cost", () => {
+    // 20 t, 120 engine, 6 jump jets, 10 sinks, 48 armor points (3 t). Structural 1,295,200 (cockpit 200,000 + life support 50,000 + sensors 40,000 + musculature 40,000
+    // + structure 8,000 + actuators 23,200 + engine 160,000 + gyro 600,000 + jump jets 144,000 + armor 30,000). Weapons: medium laser 40,000 + SRM 2 10,000.
+    // Ammunition: 1 t x 27,000. Multiplier 1 + 20 / 100.
+    const cost = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, SRM2], ["ammo-srm-2-is"]), catalog);
+    expect(cost.unpriced).toEqual([]);
+    expect(cost.structural).toBe(1_295_200);
+    expect(cost.equipment).toBe(77_000);
+    expect(cost.total).toBe(1_646_640);
+    const bin = cost.lines.find((l) => /Ammo/.test(l.label));
+    expect([bin?.cost, bin?.how, bin?.cite]).toEqual([27_000, "27,000 x 1 t", { book: BOOK, page: 151 }]);
+  });
+  it("buys the Stinger STG-3R's ton of machine gun ammunition: (1,295,200 + 50,000 + 1,000) x 1.2 = 1,615,440", () => {
+    // Same 20 t chassis as the Wasp; weapons medium laser 40,000 + two machine guns 5,000 each = 50,000; ammunition 1 t x 1,000.
+    expect(unitCost(sheetMech(20, 120, 6, 10, 48, [ML, MG, MG], ["ammo-machine-gun-is"]), catalog).total).toBe(1_615_440);
+  });
+  it("buys the Phoenix Hawk PXH-1's ton of machine gun ammunition: (2,614,200 + 190,000 + 1,000) x 1.45 = 4,067,540", () => {
+    // 45 t, 270 engine, 6 jump jets, 10 sinks, 128 armor points (8 t = 80,000, the rest of the structural total after the fixed lines).
+    // Weapons: large laser 100,000 + two medium lasers 80,000 + two machine guns 10,000 = 190,000; ammunition 1 t x 1,000.
+    const cost = unitCost(sheetMech(45, 270, 6, 10, 128, [LL, ML, ML, MG, MG], ["ammo-machine-gun-is"]), catalog);
+    expect(cost.structural).toBe(2_614_200);
+    expect(cost.total).toBe(4_067_540);
+  });
+  it("buys the Archer ARC-2R's four tons of LRM 20 ammunition: (2,975,866.67 + 660,000 + 120,000) x 1.7 = 6,384,973.34, printed as 6,384,974", () => {
+    // 70 t, 280 engine, no jets, 20 single sinks (10 paid, 20,000), 176 armor points (11 t = 110,000). Structural 2,975,866.67 (the engine's third).
+    // Weapons: two LRM 20 at 250,000 + four medium lasers at 40,000 = 660,000. Ammunition: four 1-ton bins x 30,000.
+    const cost = unitCost(sheetMech(70, 280, 0, 20, 176, [LRM20, LRM20, ML, ML, ML, ML], Array(4).fill("ammo-lrm-20-is") as string[]), catalog);
+    expect(cost.structural).toBeCloseTo(2_975_866.667, 3);
+    expect(cost.lines.filter((l) => /Ammo/.test(l.label)).map((l) => l.cost)).toEqual([30_000, 30_000, 30_000, 30_000]);
+    expect(cost.total).toBe(6_384_973.34);
+    expect(Math.ceil(cost.total)).toBe(6_384_974);
+  });
+  it("leaves a 'Mech with no ammunition as it was", () => {
+    const cost = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, SRM2], []), catalog);
+    expect(cost.total).toBe(1_614_240);
+    expect(cost.lines.some((l) => /Ammo/.test(l.label))).toBe(false);
+  });
+  it("prices a half-ton bin at half the ton, a special munition as a multiple of its weapon's standard round, and names a bin the book prices no way", () => {
+    const half = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, MG], ["ammo-machine-gun-half-is"]), catalog);
+    expect(half.lines.find((l) => /Ammo/.test(l.label))?.cost).toBe(500);
+    const swarm = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, LRM20], ["ammo-swarm-is"]), catalog);
+    expect(swarm.lines.find((l) => /Ammo|Swarm/.test(l.label))?.cost).toBe(60_000); // 2 x 30,000 x 1 t
+    expect(swarm.unpriced).toEqual([]);
+    const lone = unitCost(sheetMech(20, 120, 6, 10, 48, [ML], ["ammo-swarm-is"]), catalog);
+    expect(lone.unpriced.map((u) => u.id)).toEqual(["ammo-swarm-is"]);
+    const unlisted = unitCost(sheetMech(20, 120, 6, 10, 48, [ML], ["ammo-er-atm-clan"]), catalog);
+    expect(unlisted.unpriced.map((u) => u.id)).toEqual(["ammo-er-atm-clan"]);
+  });
+  it("leaves a current-edition 'Mech's cost without ammunition (TechManual p. 282)", () => {
+    const record = { ...sheetMech(20, 120, 6, 10, 48, [ML, SRM2], ["ammo-srm-2-is"]), editionId: "total-warfare" };
+    const cost = unitCost(record, catalog);
+    expect(cost.lines.some((l) => /Ammo/.test(l.label))).toBe(false);
+    expect(cost.total).toBe(1_614_240);
+  });
+  it("keeps the OmniMech conversion a quarter of the structural cost and the weapons and equipment together, the ammunition counted as equipment (p. 149)", () => {
+    // Our reading of "Weapons and Equipment Cost": the p. 151 list prices ammunition among the weapons, so the bin is part of that cost.
+    const cost = unitCost(sheetMech(20, 120, 6, 10, 48, [ML, SRM2], ["ammo-srm-2-is"]), catalog, { omni: true });
+    expect(cost.conversion).toBe(0.25 * (1_295_200 + 77_000));
+    expect(cost.total).toBe(2_058_300);
   });
 });
 
