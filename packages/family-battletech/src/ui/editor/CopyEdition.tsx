@@ -14,6 +14,7 @@ export default function CopyEdition({
   editionId,
   family,
   lacksFor,
+  leavesOff,
   onCopy,
   onClose,
 }: {
@@ -25,6 +26,8 @@ export default function CopyEdition({
   family: string;
   /** What the unit carries that the edition does not have. */
   lacksFor: (targetEditionId: string) => Lack[];
+  /** True for a family whose copy cannot keep everything (it fills in or leaves off what the target holds differently): the dialog then says it carries what it can. */
+  leavesOff?: boolean;
   onCopy: (targetEditionId: string) => void;
   onClose: () => void;
 }) {
@@ -82,7 +85,7 @@ export default function CopyEdition({
             <p>{`${edition} has everything this unit uses. The rules check may still find rules that book sets differently.`}</p>
           ) : (
             <>
-              <p>{`${edition} does not have the following. The copy keeps each part and item, and its rules check names it.`}</p>
+              <p>{leavesOff ? `${edition} does not have the following. The copy carries what it can, and each line says what it leaves off or what you choose next.` : `${edition} does not have the following. The copy keeps each part and item, and its rules check names it.`}</p>
               <ul aria-label={`What ${edition} does not have`}>
                 {lacks.map((lack) => (
                   <li key={`${lack.what}|${lack.why ?? ""}`}>

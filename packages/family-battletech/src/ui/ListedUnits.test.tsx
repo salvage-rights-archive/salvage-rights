@@ -231,3 +231,50 @@ describe("the shelves", () => {
     expect(await screen.findByText(/Kanazuchi, 4 troopers/)).toBeTruthy();
   });
 });
+
+describe("copy to another edition", () => {
+  const openCopy = async (user: ReturnType<typeof userEvent.setup>) => {
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition" }));
+    return screen.findByRole("dialog");
+  };
+  it("offers a platoon of the edition both current editions, and says what each lacks before anything is made", async () => {
+    const user = userEvent.setup();
+    await saveInfantry(platoonUnit("jump-laser", { techBase: "clan" }));
+    openInfantry("i1");
+    const dialog = await openCopy(user);
+    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual"]);
+    expect(within(dialog).getByText(/^Portable laser/)).toBeTruthy();
+    expect(within(dialog).getByText(/25 troopers/)).toBeTruthy();
+    // This copy leaves things off, so the dialog does not promise to keep every part and item.
+    expect(within(dialog).queryByText(/keeps each part and item/)).toBeNull();
+    expect(within(dialog).getByText(/carries what it can/)).toBeTruthy();
+  });
+  it("saves the copy and opens it in its own editor, with the lacks as copy notes", async () => {
+    const user = userEvent.setup();
+    await saveInfantry(platoonUnit("foot-rifle"));
+    openInfantry("i1");
+    const dialog = await openCopy(user);
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    await waitFor(async () => {
+      const list = await (await openInfantryStorage()).list();
+      expect(list.map((e) => e.record?.editionId).sort()).toEqual([MR, TW]);
+    });
+    expect(await screen.findByText("Copy notes")).toBeTruthy();
+    expect(screen.getByText(/Not in Total Warfare \/ TechManual: Rifle\./)).toBeTruthy();
+    await byId("field-squads");
+  });
+  it("offers a suit unit the same, and a current unit a copy into the edition, naming its design as a lack", async () => {
+    const user = userEvent.setup();
+    await saveBa(suitUnit("kage", "tag"));
+    openBa("b1");
+    const dialog = await openCopy(user);
+    expect(within(dialog).getByText(/^Compact TAG/)).toBeTruthy();
+    cleanup();
+    await saveBa({ ...newBaRecord({ weightClass: "medium", chassis: "Plain", year: 3050, rulesLevel: "standard" }, TW), id: "b2" });
+    openBa("b2");
+    const into = await openCopy(user);
+    expect(optionTexts(within(into).getByLabelText("Copy to"))).toContain("Master Rules, Revised");
+    await user.selectOptions(within(into).getByLabelText("Copy to"), "Master Rules, Revised");
+    expect(within(into).getByText(/^The suit's design/)).toBeTruthy();
+  });
+});

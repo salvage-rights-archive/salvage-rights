@@ -1,13 +1,15 @@
 // The battle armor editor: one saved suit, edited in place, with the rules check beside it. The page holds the record's history (for Undo and
 // Redo), derives everything else from the current record, and hands each panel what it shows and an `onEdit(change)` callback. Same layout,
 // controls, findings and leave-confirm as the 'Mech editor.
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { checkBa } from "../../rules/battlearmor/checks";
 import { build } from "../../rules/battlearmor/construct";
 import type { BaRecord } from "../../rules/battlearmor/record";
+import CopyAction, { CopyNotes } from "../editor/CopyAction";
+import { copyBattleArmorToEdition } from "../../rules/listed-copy";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
 import { STORAGE_READ_FAILED } from "../storage";
@@ -19,7 +21,7 @@ import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { ArmorPanel, CapabilitiesNote, EquipmentPanel, IdentityPanel, MotivePanel } from "./BaPanels";
 import { BaCalc, BaFindings, BaOfficialBadge, BaOfficialPanel } from "./BaSide";
 import { targetFor } from "./edit";
-import { BA_HOME, sheetHref } from "./routes";
+import { BA_HOME, editorHref, sheetHref } from "./routes";
 import { downloadBa, openBaStorage } from "./storage";
 import type { BaStorage } from "./storage";
 
@@ -86,6 +88,7 @@ function Loader({ id }: { id: string }) {
 function Editor({ initial, catalog, storage }: { initial: BaRecord; catalog: Catalog; storage: BaStorage }) {
   const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
   const [weightOpen, setWeightOpen] = useState(false);
+  const headingRef = useRef<HTMLHeadingElement>(null);
 
   const findings = useMemo(() => checkBa(record, catalog), [record, catalog]);
   const built = useMemo(() => build(record, catalog), [record, catalog]);
@@ -100,7 +103,7 @@ function Editor({ initial, catalog, storage }: { initial: BaRecord; catalog: Cat
           <Link className="bt-back" to={BA_HOME}>
             <span aria-hidden="true">&larr; </span>Your 'Mechs
           </Link>
-          <h1 tabIndex={-1}>{title || "Unnamed battle armor"}</h1>
+          <h1 ref={headingRef} tabIndex={-1}>{title || "Unnamed battle armor"}</h1>
           <p className="bt-hint">Battle armor, built under TechManual.</p>
           <p>
             <BaOfficialBadge record={record} />
@@ -122,6 +125,7 @@ function Editor({ initial, catalog, storage }: { initial: BaRecord; catalog: Cat
           <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadBa(record); setStatus("Export started."); }}>
             Export
           </button>
+          <CopyAction name={title || "this battle armor"} record={record} family="battlearmor" dirty={dirty} make={(target) => copyBattleArmorToEdition(record, target, catalog)} save={(r) => storage.save(r)} hrefOf={editorHref} setStatus={setStatus} />
           <button type="button" className="bt-weight__toggle" aria-expanded={weightOpen} aria-controls="ba-weight-lines" onClick={() => { setWeightOpen(!weightOpen); }}>
             {weightText}
           </button>
@@ -143,6 +147,7 @@ function Editor({ initial, catalog, storage }: { initial: BaRecord; catalog: Cat
           </ul>
         )}
         {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+        <CopyNotes headingRef={headingRef} />
         <CapabilitiesNote record={record} catalog={catalog} />
       </div>
 
