@@ -116,6 +116,14 @@ the time he has (ch. 36). Ch. 52 is the first full report card, and it settles t
 The exchange rate is the setting's; we do not yet model a merits ledger, and adding one is a feature decision
 rather than a transcription.
 
+**A deployment rate, and Arc's own arithmetic (ch. 93).** Milla Cieszyński comes back from **eighty days on world**
+at **ten merits a day** — **eight hundred** — plus "a bonus for every weird alien critter I bagged", and with last
+year's grades that is "more than enough for my first retrovirus", which corroborates the thousand-merit price from
+the other end of a career. Field time therefore pays a flat daily rate, the cheapest rule the capture offers for a
+campaign that sends a cadet off-world. Arc's counterfactual in the same scene is a cadet's estimate rather than a
+total: but for the **five hundred merits** the ch. 80 hearing took he says he would have been "getting close to
+choosing" his own retrovirus, where the ledger (657 before the hearing, 157 after) still leaves hundreds to find.
+
 **Patronage skips the ledger, and the story says so (ch. 92).** The Brain Flush Arc had been saving a thousand
 merits toward arrives free, "customized for your genetic profile", in a bio-hazard case handed over on the
 elevator down to San Teodoro — the emperor's apology "for making you fight Radecki. And that one functioning

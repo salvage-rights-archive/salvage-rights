@@ -38,6 +38,17 @@ command in person — while the system's second habitable world fell before he a
 are right, is near **a third of every 'Mech and pilot in the Imperium**. Arc distrusts the numbers on the news, and
 the docs record them as reported rather than confirmed.
 
+**The buildup, as a cadet's room hears it (ch. 93).** The senate has approved **new signing terms for marines**,
+and the scuttlebutt in Tycho Hall is **half a million more** trained and shipped to the front — every enlisted
+marine promised a **regenerative retrovirus** as a signing bonus, with a hundred new marines seen marching through
+New Albion spaceport. Cal Madine's arithmetic is the fleet's: **six weeks** to make a marine against **four years**
+to make a pilot, in a war now fought **in four systems**. Pilots are the scarcer thing — the first class is down to
+**forty-five** from forty-eight after Radecki, Naku and Kitree Red Crest were drummed out, one class is "more than
+half of a carrier complement, by itself", and the admiralty is offering to **buy out** the contracts of academy
+graduates serving in ducal guards. Arc's objection is tactical rather than sentimental: Na'xir infantry out-sense
+and out-armour marines and can tear a man in half with their forelegs, so he wants **Pronghorns** and 'Mechs in
+front of them, and calls feeding bodies in "just going to get us a lot of dead marines".
+
 ### Ships
 
 | Fact | Detail | Chapter |
@@ -315,6 +326,11 @@ must be recorded and carried back).
    sooner or later…" — and ch. 42 has her alive and delivering data to Autenrieth-Fujita, so Iceni's
    "statistically she's likely to be dead" is an inference and not a fact. Nothing shows him chasing her, and he
    puts himself two and a half years short of being able to.
+
+14. **Where do the Na'xir come from?** Ch. 93 states the gap outright — "I don't think we even know where they're
+    coming from, yet" — and puts the answer years away: the **ark-fleets** would have to find a home world, and the
+    Imperium would then have to build and hold a **gate** near it. Nothing in the capture names a Na'xir origin, and
+    `17-atlas.md`'s Shaii'veth row has been corrected so that it no longer implies one.
 
 ## 9. Chapter index
 

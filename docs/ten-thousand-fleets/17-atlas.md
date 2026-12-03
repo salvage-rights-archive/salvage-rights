@@ -53,7 +53,7 @@ distances are real.
 | Luyten's Star | Luyten's Star | 12.35 ly | Luyten I, II | |
 | Teegarden's Star | Teegarden's Star | 12.5 ly | Teegarden I, II | Xiao |
 | Morena | GJ 1002 | 15.8 ly | Morena I, II | |
-| Shaii'veth | *unknown* (charted at Gliese 581) | 20.3 ly | Shaii'veth Prime | Na'xir home |
+| Shaii'veth | *unknown* (charted at Gliese 581) | 20.3 ly | Shaii'veth Prime | LeShaii home world |
 | Hadiqa | Gliese 667 C | 23 ly | Hadiqa II | triple star |
 | Wolf 1069 | Wolf 1069 | 31.2 ly | Wolf I | capital Amarok City |
 | Bian | Gliese 12 | 39.7 ly | Bian B | Void Skimmer's battle |
@@ -184,6 +184,9 @@ reads these numbers yet; they are a contract, not a rule.
 - **Two systems have no name.** K2-72 and TOI-715 are charted under their star designation until David names them.
 - **Shaii'veth's star is unknown.** It is charted at Gliese 581 because the earlier draft did; the system card marks it
   as our reading. Every other system is on the star the canon post names.
+- **Shaii'veth is not a Na'xir world.** Its row used to read "Na'xir home"; ch. 91 makes it the LeShaii home
+  world that still stands, and ch. 93 has the Imperium admit it does not know where the Na'xir come from, so the
+  label was corrected rather than kept.
 - **The naval game itself.** No squadrons, no movement, no interception.
 - **Real phone hardware.** Verified at 390 px in a desktop browser, not on a handset.
 - **Search across the infodex.** The filter is by polity only.
