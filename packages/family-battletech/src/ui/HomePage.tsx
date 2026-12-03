@@ -443,7 +443,7 @@ export default function HomePage() {
   const baSuits = listed && familyOffered(edition, "battlearmor") && techBase !== "mixed" ? listed.suits.entries.filter((s) => s.techBase === baSubject.techBase) : [];
   const baSuitChosen = baSuits.find((s) => s.id === baSuit) ?? baSuits[0];
   const baClasses = !listed && familyOffered(edition, "battlearmor") && suitOffered(level) && techBase !== "mixed" ? weightClassChoices(baSubject) : [];
-  const baOptions = baClasses.length === 0 && baSuits.length === 0 ? [] : listed ? [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: one of the book's named suits, opened in the battle armor editor. Master Rules, Revised, pp. 63-71." }] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
+  const baOptions = baClasses.length === 0 && baSuits.length === 0 ? [] : listed ? [{ id: "battlearmor", label: "Battle armor", note: `Battle armor: one of the book's named suits, opened in the battle armor editor. ${ruleset.rules?.name ?? "The book"}, pp. ${String(listed.suits.tablesPage)}-${String(listed.suits.lastPage)}.` }] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
   const baPicked = baOptions.find((option) => option.id === baPick);
   const baClassId = baClasses.find((row) => row.id === baClass)?.id ?? baClasses[0]?.id ?? WEIGHT_CLASSES[1]?.id ?? "light";
 

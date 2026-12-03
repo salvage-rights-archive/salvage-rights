@@ -8,7 +8,7 @@ import { battleValue, unitCost } from "../../rules/battlearmor/bv";
 import { checkBa } from "../../rules/battlearmor/checks";
 import type { BaRecord } from "../../rules/battlearmor/record";
 import type { Catalog } from "../../rules/catalog";
-import { suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
+import { GUNNERY, listedPages, suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
 import { NumberField, SelectField, TextField } from "../aero/fields";
 import CopyAction, { CopyNotes } from "../editor/CopyAction";
 import { copyBattleArmorToEdition } from "../../rules/listed-copy";
@@ -29,6 +29,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
   const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
   const ruleset = rulesetOf(record.editionId);
   const units = listedUnits(ruleset);
+  const pages = listedPages(ruleset);
   const found = suitEntryOf(record);
   const suit = found?.suit;
   const option = found?.option ?? (suit !== undefined && suit.options.length === 1 ? suit.options[0] : undefined);
@@ -37,13 +38,15 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
   const bv = useMemo(() => battleValue(record, catalog), [record, catalog]);
   const title = `${record.name.chassis} ${record.name.model}`.trim();
   const bases = ruleset.techBases.filter((b) => b !== "mixed");
-  if (!units) return null;
+  if (!units || !pages) return null;
+  const clanSize = units.suits.entries.find((s) => s.techBase === "clan")?.troopers ?? 0;
+  const squadSize = units.suits.entries.find((s) => s.techBase === "inner-sphere")?.troopers ?? 0;
   // Hide, do not mark: the suits of the unit's tech base are offered (a Clan unit is offered only Clan suits), and a suit the record already holds stays.
   const suitsOf = (base: string) => units.suits.entries.filter((s) => s.techBase === base || s.id === record.listed?.entry);
   const groups = [{ label: record.techBase === "clan" ? "Clan suits" : "Inner Sphere suits", options: suitsOf(record.techBase).map((s) => ({ value: s.id, label: s.name })) }];
   const label = bvLabel(record.editionId, "battlearmor");
   const page = (n: number) => `p. ${String(n)}`;
-  const lines = suit === undefined ? [] : suitWeaponLines(suit, option, catalog, record.editionId);
+  const lines = suit === undefined ? [] : suitWeaponLines(suit, option, catalog, record.editionId, record.troopers);
 
   return (
     <div className="sr-page bt-editor" onBlur={endGroup}>
@@ -83,17 +86,20 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
               <ul className="bt-list bt-readout">
                 <li>{`${suit.name}: ${String(record.troopers)} of ${String(suit.troopers)} troopers`}</li>
                 <li>{`Movement ${suitMoveText(suit)}${suit.quad === true ? ", four-legged" : ""}`}</li>
-                <li>{`Armor ${String(suit.armor)} points, plus 1 for the trooper (${page(63)})`}</li>
+                <li>{`Armor ${String(suit.armor)} points, plus 1 for the trooper (${page(units.suits.tablesPage)})`}</li>
                 {lines.map((line) => (
                   <li key={`${line.name}-${String(line.count)}`}>{`${line.count > 1 ? `${String(line.count)} x ` : ""}${line.name}: damage ${line.damage}${line.range === "" ? "" : `, range ${line.range}`}${line.page === undefined ? "" : ` (${page(line.page)})`}`}</li>
                 ))}
-                <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${page(150)})`}</li>
-                <li>{bv.unvalued.length > 0 ? `${label}: the book prints none.` : `${label} ${String(bv.total)} (${page(155)})`}</li>
+                <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${page(pages.cost)})`}</li>
+                <li>{bv.unvalued.length > 0 ? `${label}: the book prints none.` : `${label} ${String(bv.total)} (${page(pages.bv)})`}</li>
               </ul>
-              {suit.notes.length > 0 && (
+              {(suit.notes.length > 0 || (bv.notes ?? []).length > 0) && (
                 <ul className="bt-list">
                   {suit.notes.map((note) => (
                     <li key={note.text}>{`${note.text} (${page(note.page)})`}</li>
+                  ))}
+                  {(bv.notes ?? []).map((note) => (
+                    <li key={note}>{note}</li>
                   ))}
                 </ul>
               )}
@@ -103,16 +109,16 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
       </div>
 
       <div className="bt-editor__body">
-        <div className="bt-editor__fields">
-          <section className="bt-panel" aria-labelledby="ba-identity">
+        <div className="bt-editor__fields bt-editor__fields--listed">
+          <section className="bt-panel bt-editor__identity" aria-labelledby="ba-identity">
             <h2 id="ba-identity">Identity</h2>
             <div className="bt-grid">
               <TextField id="field-name" label="Name" value={record.name.chassis} onChange={(v) => { edit((d) => void (d.name.chassis = v), "name"); }} />
               <TextField id="field-name-model" label="Model" value={record.name.model} onChange={(v) => { edit((d) => void (d.name.model = v), "model"); }} />
-              <SelectField id="field-techBase" label="Tech base" hint="A Clan unit is a Point of five, an Inner Sphere unit a squad of four." value={record.techBase} options={bases.map((b) => ({ value: b, label: b === "clan" ? "Clan" : "Inner Sphere" }))} onChange={(v) => { edit((d) => void (d.techBase = v === "clan" ? "clan" : "inner-sphere")); }} />
+              <SelectField id="field-techBase" label="Tech base" hint={`A Clan unit is a Point of ${String(clanSize)}, an Inner Sphere unit a squad of ${String(squadSize)}.`} value={record.techBase} options={bases.map((b) => ({ value: b, label: b === "clan" ? "Clan" : "Inner Sphere" }))} onChange={(v) => { edit((d) => void (d.techBase = v === "clan" ? "clan" : "inner-sphere")); }} />
             </div>
           </section>
-          <section className="bt-panel" aria-labelledby="ba-suit">
+          <section className="bt-panel bt-editor__main" aria-labelledby="ba-suit">
             <h2 id="ba-suit">Suit</h2>
             <div className="bt-grid">
               <ListedEntryField
@@ -125,7 +131,8 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
                   edit((d) => {
                     const chosen = units.suits.entries.find((s) => s.id === value);
                     d.listed = { entry: value, ...(chosen?.options.length === 1 ? { option: chosen.options[0]?.id } : {}) };
-                    if (chosen) d.troopers = Math.min(d.troopers, chosen.troopers);
+                    // The unit starts the suit at its full Point or squad, whether that is more or fewer than before.
+                    if (chosen) d.troopers = chosen.troopers;
                   });
                 }}
               />
@@ -138,11 +145,11 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
                   onChange={(v) => { edit((d) => { if (d.listed) d.listed = { entry: d.listed.entry, ...(v === "" ? {} : { option: v }) }; }); }}
                 />
               )}
-              <NumberField id="field-troopers" label="Troopers" value={record.troopers} min={1} hint={suit === undefined ? undefined : `Up to ${String(suit.troopers)}; the figures scale to the troopers present (${page(156)}).`} onValid={(v) => { edit((d) => void (d.troopers = Math.floor(v ?? d.troopers)), "troopers"); }} />
-              <NumberField id="field-gunnery" label="Gunnery skill" value={record.skills.gunnery} min={0} onValid={(v) => { edit((d) => void (d.skills.gunnery = Math.floor(v ?? d.skills.gunnery)), "gunnery"); }} />
+              <NumberField id="field-troopers" label="Troopers" value={record.troopers} min={1} hint={suit === undefined ? undefined : `Up to ${String(suit.troopers)}; the figures scale to the troopers present (${page(pages.bvScale)}).`} onValid={(v) => { edit((d) => void (d.troopers = Math.floor(v ?? d.troopers)), "troopers"); }} />
+              <NumberField id="field-gunnery" label="Gunnery skill" value={record.skills.gunnery} min={GUNNERY.min} max={GUNNERY.max} onValid={(v) => { edit((d) => void (d.skills.gunnery = Math.floor(v ?? d.skills.gunnery)), "gunnery"); }} />
             </div>
           </section>
-          <section className="bt-panel" aria-labelledby="ba-notes">
+          <section className="bt-panel bt-editor__notes" aria-labelledby="ba-notes">
             <h2 id="ba-notes">Notes</h2>
             <div className="bt-field">
               <label htmlFor="field-notes">Notes for the record sheet</label>
