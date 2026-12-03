@@ -252,6 +252,7 @@ function slotsCheck({ record, layout }: CheckInput): Finding[] {
         finding("slots", "error", `${type} armor takes ${wanted} slot${wanted === 1 ? "" : "s"} in the ${locationName(loc)}; the record places ${found}.`, {
           where: { location: loc, field: "chassis.armorType" },
           cite: ARMOR.cite,
+          rule: "slots-stealth",
         }),
       );
     }
@@ -454,6 +455,14 @@ function jumpCheck({ record, catalog }: CheckInput): Finding[] {
   return out;
 }
 
+/** Which rule of the placement check an item's place rests on, for an edition whose book has that rule on a page of its own (`EditionRules.checkPages`): the jump jets (an OmniMech's
+ * have the page of its own rules) and CASE. Another item has no key, so an edition's book that does not say where it goes cites nothing. */
+function placementRule(row: EquipmentRow, record: MechRecord): string | undefined {
+  if (row.kind === "jump-jet") return record.omni === undefined ? "placement-jump" : "placement-jump-omni";
+  if (/^(?:prototype-)?case-(?:is|clan)$/.test(row.id)) return "placement-case";
+  return undefined;
+}
+
 function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
   if (!layout.supported) return [];
   const out: Finding[] = [];
@@ -514,7 +523,8 @@ function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
         allowed.length === 0
           ? `${mount.name} cannot be mounted on a ${record.configuration}.`
           : `${mount.name} cannot go in the ${locationName(outside)}; it may go in ${allowed.map(locationName).join(", ")}.`;
-      out.push(finding("placement", "error", message, { where, cite: row.cite }));
+      const ruleKey = placementRule(row, record);
+      out.push(finding("placement", "error", message, { where, cite: row.cite, ...(ruleKey ? { rule: ruleKey } : {}) }));
     }
   }
   // Items the 'Mech carries a fixed number of (Triple-Strength Myomer): the count is checked both ways against the record.
@@ -528,21 +538,24 @@ function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
     const found = record.mounts.filter((m) => m.equipmentId === id);
     const part = partName(MYOMER, record.chassis.myomer);
     const isMyomer = TSM_ROWS.includes(id) || Object.values(MYOMER.types).some((t) => t.catalogId === id);
+    // The book's page for triple-strength myomer (the edition's `placement-tsm`); another item's count has none.
+    const tsmKey = TSM_ROWS.includes(id) ? { rule: "placement-tsm" } : {};
     const spread = locationsFor(row, record.configuration);
     if (spread && spread.length === required && found.length === required && found.every((m) => m.location !== null) && !spread.every((place) => found.some((m) => m.location === place))) {
-      out.push(finding("placement", "error", `${row.name} must be mounted once in each of ${spread.map(locationName).join(", ")}.`, { where: { mountId: found[0]?.id }, cite: row.cite }));
+      out.push(finding("placement", "error", `${row.name} must be mounted once in each of ${spread.map(locationName).join(", ")}.`, { where: { mountId: found[0]?.id }, cite: row.cite, ...tsmKey }));
     }
     if (found.length !== required) {
       out.push(
         finding("placement", "error", `${row.name} must be mounted ${required === 1 ? "once" : `${num(required)} times`}; this 'Mech has ${found.length}.`, {
           where: found[0] ? { mountId: found[0].id } : { field: "chassis.myomer" },
           cite: isMyomer ? MYOMER.cite : row.cite,
+          ...tsmKey,
         }),
       );
     }
     // A MASC mount stands on its own (a record may name MASC in the chassis, mount it, or both); only the fixed-count myomers need the chassis to name them.
     if (isMyomer && found.length > 0 && named !== id && !MASC_IDS.includes(id)) {
-      out.push(finding("placement", "error", `${row.name} is mounted, but the chassis myomer is ${part}.`, { where: { mountId: found[0]?.id, field: "chassis.myomer" }, cite: MYOMER.cite }));
+      out.push(finding("placement", "error", `${row.name} is mounted, but the chassis myomer is ${part}.`, { where: { mountId: found[0]?.id, field: "chassis.myomer" }, cite: MYOMER.cite, ...tsmKey }));
     }
   }
   return out;
@@ -1718,11 +1731,15 @@ export function runChecks(record: MechRecord, catalog: Catalog): Finding[] {
       out.push(finding(check.id, "note", `The ${check.id} check could not be completed for this record.`));
     }
   }
-  const cited = out.map((f) => bookCite(f, rulesetOf(record.editionId).rules));
+  const cited = citeToEdition(out, record.editionId);
   // Unlimited: the check still says everything, but nothing it finds blocks the sheet.
   if (record.rulesLevel === "unlimited") return cited.map((f) => (f.level === "error" ? { ...f, level: "warning" as const } : f));
   return cited;
 }
+
+/** Findings as `runChecks` hands them on: without their `rule` key and, under an edition with a book of its own, cited to that book (`bookCite`).
+ * Whatever shows findings made outside `runChecks` (the OmniMech chassis findings) goes through this too. */
+export const citeToEdition = (findings: Finding[], editionId: string): Finding[] => findings.map((f) => bookCite(f, rulesetOf(editionId).rules));
 
 /** A finding as `runChecks` hands it on: without its `rule` key, and, under an edition with a book of its own, cited to that book. A cite that names another book is replaced
  * by the book's page for the rule where `checkPages` has one, and left off where it has none (the book has the rule on no page: no cite beats a wrong one). A cite that

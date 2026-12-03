@@ -3,9 +3,10 @@
 // layout and the sheet read that record exactly as they read any 'Mech (TechManual pp.19-20, 44-58, read against the page image).
 // Nothing here throws on a chassis it does not understand: an unknown configuration id resolves to nothing, never an exception.
 import type { RulesLevel } from "../data/chassis";
+import { asksLevels, namesEras, rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import { podMountable } from "./catalog";
-import { runChecks } from "./checks";
+import { citeToEdition, runChecks } from "./checks";
 import type { Finding } from "./checks";
 import { levelItems, levelRow, lowestLevelFor } from "./levels";
 import { armsOf, layout as buildLayout, mountParts, newRecord, slotsTaken, splitOf, weights } from "./mech";
@@ -463,9 +464,11 @@ export const configurationLevel = (record: MechRecord, catalog: Catalog): RulesL
 export function omniChassisFindings(chassis: OmniChassis, catalog: Catalog): Finding[] {
   const out: Finding[] = [];
   const add = (check: string, level: Finding["level"], message: string, cite?: Finding["cite"], where?: Finding["where"]) => out.push({ check, level, message, cite, where });
+  const ruleset = rulesetOf(chassis.editionId);
   const count = chassis.configurations.length;
   if (count === 0) add("omni-configurations", "error", "This OmniMech has no configuration; there is nothing to build.", tm(20));
-  else if (count === 1) add("omni-configurations", "note", "This OmniMech has one configuration; an OmniMech has a Primary configuration and at least one Alternate.", tm(20));
+  // An edition with a book of its own says what that book asks: Master Rules, Revised (p. 129) asks for no Alternate, so one configuration is not remarked on there.
+  else if (count === 1 && ruleset.rules === undefined) add("omni-configurations", "note", "This OmniMech has one configuration; an OmniMech has a Primary configuration and at least one Alternate.", tm(20));
   if (count > 0 && !chassis.configurations.some((c) => c.id === chassis.primaryId)) add("omni-primary", "error", "No configuration is marked as the Primary.", tm(20));
   const seen = new Set<string>();
   const codes = new Set<string>();
@@ -474,17 +477,17 @@ export function omniChassisFindings(chassis: OmniChassis, catalog: Catalog): Fin
     seen.add(c.id);
     if (codes.has(c.code)) add("omni-primary", "error", `Two configurations are both named ${c.code}.`, tm(20));
     codes.add(c.code);
-    if (c.year != null && chassis.year !== null && c.year < chassis.year) {
+    if (namesEras(ruleset) && c.year != null && chassis.year !== null && c.year < chassis.year) {
       add("omni-era", "error", `${c.code} is dated ${c.year}, before the chassis year ${chassis.year}; a configuration is on or after its chassis.`, tm(292));
     }
   }
   const base = resolveBase(chassis);
-  const level = lowestLevelFor(base, catalog);
+  const level = asksLevels(ruleset) ? lowestLevelFor(base, catalog) : "standard";
   if (level !== "introductory" && level !== "standard") {
     const holds = levelItems(base, catalog).find((i) => i.what !== "type" && i.level === level);
     if (holds) add("omni-base-level", "note", `The base holds ${holds.name}, which is ${levelRow(level).label} level; every configuration is at least that level.`, holds.cite);
   }
-  return out;
+  return citeToEdition(out, chassis.editionId);
 }
 
 export interface BrokenConfiguration {
