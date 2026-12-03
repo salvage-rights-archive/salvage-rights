@@ -51,6 +51,8 @@ export interface InfantryRecord {
   fieldArtillery: string | null;
   skills: { gunnery: number; antiMech: number };
   notes?: string;
+  /** Under an edition whose book lists fixed platoon types (data/master-rules-units.ts): the type this platoon is, by `PlatoonEntry.id`. Nothing under that edition reads the construction fields above. */
+  listed?: { entry: string };
 }
 
 const isObject = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
@@ -114,7 +116,7 @@ export function withDefaults(value: unknown, fallbackId: string): InfantryRecord
   const secondary = isObject(value.secondary) ? value.secondary : {};
   const skills = isObject(value.skills) ? value.skills : {};
   const gun = isObject(value.fieldGun) ? value.fieldGun : {};
-  return {
+  const record: InfantryRecord = {
     ...base,
     ...(value as Partial<InfantryRecord>),
     schema: 1,
@@ -138,6 +140,9 @@ export function withDefaults(value: unknown, fallbackId: string): InfantryRecord
     fieldGun: { weapon: typeof gun.weapon === "string" ? gun.weapon : null, count: whole(gun.count, 0) },
     fieldArtillery: typeof value.fieldArtillery === "string" ? value.fieldArtillery : null,
   };
+  if (isObject(value.listed) && typeof value.listed.entry === "string") record.listed = { entry: value.listed.entry };
+  else delete record.listed;
+  return record;
 }
 
 /** The location codes of the platoon's lines: `pl` for one line, `pl1`, `pl2`... for sub-platoons. */
