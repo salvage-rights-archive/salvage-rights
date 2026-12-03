@@ -29,7 +29,7 @@ import {
 } from "../rules/omni";
 import type { OmniChassis } from "../rules/omni";
 import { applyEditToDoc } from "../rules/omni-core";
-import { BaseBreaks, CompareView, ConfigurationBar, OMNI_PANEL_ID, PodSpacePanel, omniTabId } from "./editor/OmniBar";
+import { BaseBreaks, CompareView, ConfigurationBar, MECH_COMPARE, OMNI_PANEL_ID, PodSpacePanel, mechCompareNote, omniTabId } from "./editor/OmniBar";
 import type { OnChassis } from "./editor/OmniBar";
 import { eraLabel } from "../data/editions";
 import { eraChoice, eraList, useEraRoom } from "./eraChoice";
@@ -991,9 +991,9 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
 
       {chassis && (
         <div className="bt-editor__omni">
-          <ConfigurationBar chassis={chassis} selected={activeId} onSelect={setSelected} onChassis={editChassis} comparing={comparing} onCompare={setComparing} />
-          {savedDoc !== undefined && isChassis(savedDoc) && <BaseBreaks saved={savedDoc} chassis={chassis} catalog={catalog} />}
-          {comparing && <CompareView chassis={chassis} catalog={catalog} />}
+          <ConfigurationBar chassis={chassis} label={mechOmni.label} selected={activeId} onSelect={setSelected} onChassis={editChassis} comparing={comparing} onCompare={setComparing} />
+          {savedDoc !== undefined && isChassis(savedDoc) && <BaseBreaks family={mechOmni} before={savedDoc} after={chassis} catalog={catalog} />}
+          {comparing && <CompareView family={mechOmni} chassis={chassis} columns={MECH_COMPARE} note={mechCompareNote(chassis.editionId)} catalog={catalog} />}
           <PodSpacePanel chassis={chassis} record={record} catalog={catalog} onEditBase={() => { setSelected(BASE); }} />
         </div>
       )}

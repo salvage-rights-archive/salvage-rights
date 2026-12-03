@@ -19,7 +19,8 @@ import { mechTypeOf, newRecord } from "../rules/mech";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
 import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition } from "../rules/copy-edition";
 import type { Lack } from "../rules/copy-edition";
-import { configurationTitle, newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
+import { newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
+import { ConfigurationRows } from "./editor/ConfigurationRows";
 import { battleValueOf, figureText } from "../rules/battle-value";
 import { unitCost } from "../rules/cost";
 import type { Catalog } from "../rules/catalog";
@@ -76,35 +77,26 @@ const plural = (n: number, word: string) => `${String(n)} ${word}${n === 1 ? "" 
 
 /** The configurations of one saved chassis, each with its Battle Value and cost, Primary first. */
 function Configurations({ chassis, catalog }: { chassis: OmniChassis; catalog: Catalog | undefined }) {
+  const records = new Map(resolveAll(chassis).map((record) => [record.omni?.configurationId ?? "", record]));
   return (
-    <ul className="bt-list bt-row__configs" aria-label={`Configurations of ${chassis.name.chassis}`}>
-      {resolveAll(chassis).map((record) => {
-        const id = record.omni?.configurationId ?? "";
-        const config = chassis.configurations.find((c) => c.id === id);
-        const title = config ? configurationTitle(config) : id;
+    <ConfigurationRows
+      chassis={chassis}
+      editorRoute="/battletech/classic/editor"
+      sheetRoute="/battletech/classic/sheet"
+      detail={(id) => {
+        const record = records.get(id);
+        if (!record) return null;
         const figures = catalog ? `${bvLabel(record.editionId, mechTypeOf(record).id)} ${figureText(battleValueOf(record, catalog))}, ${unitCost(record, catalog).total.toLocaleString("en-US")} C-bills` : "Working out the figures.";
         return (
-          <li key={id} className="bt-row">
-            <span className="bt-row__text">
-              <strong>{`${chassis.name.chassis} ${title}`}</strong>
-              {id === chassis.primaryId && " (Primary)"}
-              <span className="bt-row__credit">
-                <OfficialBadge record={record} />
-              </span>
-              <span className="bt-row__credit">{figures}</span>
+          <>
+            <span className="bt-row__credit">
+              <OfficialBadge record={record} />
             </span>
-            <span className="bt-row__actions">
-              <Link className="bt-button" aria-label={`Open ${chassis.name.chassis} ${title}`} to={`/battletech/classic/editor?id=${encodeURIComponent(chassis.id)}&c=${encodeURIComponent(id)}`}>
-                Open
-              </Link>
-              <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${chassis.name.chassis} ${title}`} to={`/battletech/classic/sheet?id=${encodeURIComponent(chassis.id)}&c=${encodeURIComponent(id)}`}>
-                Record sheet
-              </Link>
-            </span>
-          </li>
+            <span className="bt-row__credit">{figures}</span>
+          </>
         );
-      })}
-    </ul>
+      }}
+    />
   );
 }
 
