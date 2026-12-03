@@ -1,7 +1,7 @@
 // The infantry editor: one saved platoon, edited in place, with the rules check beside it. The page holds the record's history (for Undo and
 // Redo) and derives everything else from the current record. Hide, do not mark: what the rules level, tech base, year or era leaves out is not
 // listed, unless the platoon already holds it (it then stays listed and the rules check reports it).
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { ARMOR_KITS, BEASTS, FIELD_ARTILLERY_ID, FIELD_GUN_ID, FIELD_GUN_RULES, FORMATIONS, MOTIVES, SECONDARY_SLOT_TROOPS, SPECIALIZATIONS, XCT, XCT_ENVIRONMENTS, armorKitOf, beastOf, motiveOf } from "../../data/infantry-tables";
 import { loadCatalog } from "../../rules/catalog";
@@ -12,6 +12,8 @@ import type { InfantryFinding } from "../../rules/infantry/checks";
 import { beastSize, infantryBv, infantryCost, lineCode, offered as optionOffered, platoonOf, standardSize } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
 import SneakSystemsField from "./SneakSystemsField";
+import CopyAction, { CopyNotes } from "../editor/CopyAction";
+import { copyInfantryToEdition } from "../../rules/listed-copy";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
 import LevelSelect from "../editor/LevelSelect";
@@ -22,7 +24,7 @@ import { useEraRoom } from "../eraChoice";
 import InfantryDiagram from "./InfantryDiagram";
 import ListedInfantryEditor from "./ListedInfantryEditor";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
-import { CLASSIC_HOME, sheetHref } from "./routes";
+import { CLASSIC_HOME, editorHref, sheetHref } from "./routes";
 import { downloadInfantry, openInfantryStorage } from "./storage";
 import type { InfantryStorage } from "./storage";
 import "../aero/aero.scss";
@@ -85,6 +87,7 @@ const weaponLabel = (row: EquipmentRow): string => `${row.name}${row.techBase ==
 
 function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalog: Catalog; storage: InfantryStorage }) {
   const room = useEraRoom();
+  const headingRef = useRef<HTMLHeadingElement>(null);
   const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
   const level = record.rulesLevel ?? DEFAULT_LEVEL;
 
@@ -143,7 +146,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
           <Link className="bt-back" to={CLASSIC_HOME}>
             <span aria-hidden="true">&larr; </span>Your 'Mechs and platoons
           </Link>
-          <h1 tabIndex={-1}>{title || "Unnamed platoon"}</h1>
+          <h1 ref={headingRef} tabIndex={-1}>{title || "Unnamed platoon"}</h1>
           <p className="bt-hint">Conventional infantry, built under TechManual.</p>
         </div>
         <div className="bt-actions">
@@ -152,6 +155,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
           <button type="button" className="bt-button bt-button--secondary" disabled={!canUndo} onClick={undo}>Undo</button>
           <button type="button" className="bt-button bt-button--secondary" disabled={!canRedo} onClick={redo}>Redo</button>
           <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadInfantry(record); setStatus("Export started."); }}>Export</button>
+          <CopyAction name={title || "this platoon"} record={record} family="infantry" dirty={dirty} make={(target) => copyInfantryToEdition(record, target)} save={(r) => storage.save(r)} hrefOf={editorHref} setStatus={setStatus} />
         </div>
       </header>
       <div className="bt-editor__status">
@@ -160,6 +164,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
         <div role="alert" className="bt-problem">{problem}</div>
       </div>
       {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+      <CopyNotes headingRef={headingRef} />
 
       <div className="bt-editor__side">
         <section className="bt-panel bt-findings" aria-labelledby="inf-rules-heading">

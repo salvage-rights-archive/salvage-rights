@@ -1,6 +1,6 @@
 // The battle armor editor under an edition whose book lists fixed suits (BattleTech Master Rules, Revised Edition, pp. 63-71): the player picks one of the book's suits and its weapon set, and says
 // how many troopers are present, their Gunnery and a note. No construction panel is shown: the book has none for battle armor. Every figure is the suit's own, with the page it is on.
-import { useMemo } from "react";
+import { useMemo, useRef } from "react";
 import { Link } from "react-router";
 import { bvLabel } from "../../data/editions";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
@@ -10,11 +10,13 @@ import type { BaRecord } from "../../rules/battlearmor/record";
 import type { Catalog } from "../../rules/catalog";
 import { suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
 import { NumberField, SelectField, TextField } from "../aero/fields";
+import CopyAction, { CopyNotes } from "../editor/CopyAction";
+import { copyBattleArmorToEdition } from "../../rules/listed-copy";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
 import ListedEntryField from "../ListedEntryField";
 import ListedFindings from "../ListedFindings";
-import { BA_HOME, sheetHref } from "./routes";
+import { BA_HOME, editorHref, sheetHref } from "./routes";
 import { downloadBa } from "./storage";
 import type { BaStorage } from "./storage";
 import "../aero/aero.scss";
@@ -23,6 +25,7 @@ import "./ba.scss";
 const money = (n: number): string => n.toLocaleString("en-US");
 
 export default function ListedBaEditor({ initial, catalog, storage }: { initial: BaRecord; catalog: Catalog; storage: BaStorage }) {
+  const headingRef = useRef<HTMLHeadingElement>(null);
   const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
   const ruleset = rulesetOf(record.editionId);
   const units = listedUnits(ruleset);
@@ -49,7 +52,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
           <Link className="bt-back" to={BA_HOME}>
             <span aria-hidden="true">&larr; </span>Your 'Mechs
           </Link>
-          <h1 tabIndex={-1}>{title || "Unnamed battle armor"}</h1>
+          <h1 ref={headingRef} tabIndex={-1}>{title || "Unnamed battle armor"}</h1>
           <p className="bt-hint">{`Battle armor, as ${ruleset.rules?.name ?? "the edition"} lists it.`}</p>
         </div>
         <div className="bt-actions">
@@ -58,6 +61,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
           <button type="button" className="bt-button bt-button--secondary" disabled={!canUndo} onClick={undo}>Undo</button>
           <button type="button" className="bt-button bt-button--secondary" disabled={!canRedo} onClick={redo}>Redo</button>
           <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadBa(record); setStatus("Export started."); }}>Export</button>
+          <CopyAction name={title || "this battle armor"} record={record} family="battlearmor" dirty={dirty} make={(target) => copyBattleArmorToEdition(record, target, catalog)} save={(r) => storage.save(r)} hrefOf={editorHref} setStatus={setStatus} />
         </div>
       </header>
       <div className="bt-editor__status">
@@ -66,6 +70,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
         <div role="alert" className="bt-problem">{problem}</div>
       </div>
       {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+      <CopyNotes headingRef={headingRef} />
 
       <div className="bt-editor__side">
         <ListedFindings id="ba-findings" findings={findings} />
