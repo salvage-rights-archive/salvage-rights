@@ -5,7 +5,6 @@
 // written once. Nothing here throws on a chassis it does not understand.
 import type { RulesLevel } from "../data/chassis";
 import { namesEras, rulesetOf } from "../data/rulesets";
-import type { EditionRules } from "../data/master-rules";
 import type { Catalog } from "./catalog";
 import type { Finding } from "./checks";
 import { copyName, fitToEdition, unclaim } from "./copy-edition";
@@ -120,6 +119,9 @@ export function omniLinkOf(value: unknown): OmniLinkCore | undefined {
 
 const defaultId = () => crypto.randomUUID();
 
+/** The model line of a configuration: its code, then its name. */
+export const configurationTitle = (c: Pick<ConfigurationCore<unknown>, "code" | "name">): string => (c.name ? `${c.code} ${c.name}` : c.code);
+
 /** The configuration shown first: the Primary, else the first. */
 export const primaryOf = <Ch extends AnyChassis>(chassis: Ch): Ch["configurations"][number] | undefined => chassis.configurations.find((c) => c.id === chassis.primaryId) ?? chassis.configurations[0];
 
@@ -195,17 +197,20 @@ export function moveConfiguration<Ch extends AnyChassis>(chassis: Ch, configurat
 const tm = (page: number) => ({ book: "TechManual", page });
 
 /**
- * The checks that belong to the chassis and not to one configuration: the Primary and the configurations, their codes, ids and years. An edition
- * whose book asks for no Alternate (`rules.omni.alternateRequired` false; Master Rules, Revised p.129) is not told that one configuration is few.
- * The findings are not yet cited to the edition (`citeToEdition`), and the base's level note, which needs the family's own levels, is the family's to add.
+ * The checks that belong to the chassis and not to one configuration: the Primary and the configurations, their codes, ids and years. The page
+ * that asks for a Primary and an Alternate is the family's (`alternateCite`): where its edition's book asks for no Alternate (Master Rules, Revised
+ * p.129) it names none, and one configuration is not remarked on. The findings are not yet cited to the edition (`citeToEdition`), and the base's
+ * level note, which needs the family's own levels, is the family's to add.
  */
-export function chassisFindings(chassis: AnyChassis, label: OmniFamily<never, never>["label"], rules: EditionRules | undefined): Finding[] {
+export function chassisFindings(chassis: AnyChassis, family: Pick<OmniFamily<never, never, unknown>, "label" | "alternateCite">): Finding[] {
+  const label = family.label;
   const out: Finding[] = [];
   const add = (check: string, level: Finding["level"], message: string, cite?: Finding["cite"], where?: Finding["where"]) => out.push({ check, level, message, cite, where });
   const ruleset = rulesetOf(chassis.editionId);
   const count = chassis.configurations.length;
+  const alternate = family.alternateCite(chassis.editionId);
   if (count === 0) add("omni-configurations", "error", `This ${label} has no configuration; there is nothing to build.`, tm(20));
-  else if (count === 1 && rules?.omni?.alternateRequired !== false) add("omni-configurations", "note", `This ${label} has one configuration; an ${label} has a Primary configuration and at least one Alternate.`, tm(20));
+  else if (count === 1 && alternate !== undefined) add("omni-configurations", "note", `This ${label} has one configuration; an ${label} has a Primary configuration and at least one Alternate.`, alternate);
   if (count > 0 && !chassis.configurations.some((c) => c.id === chassis.primaryId)) add("omni-primary", "error", "No configuration is marked as the Primary.", tm(20));
   const seen = new Set<string>();
   const codes = new Set<string>();
