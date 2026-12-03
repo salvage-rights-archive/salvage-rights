@@ -1,5 +1,5 @@
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, RouterProvider, createMemoryRouter } from "react-router";
@@ -148,6 +148,22 @@ describe("the vehicle editor on a chassis", () => {
     expect(panel.textContent).toContain("Pod space: 6 tons, 8 item slots, with up to 5 tons of it in the turret");
     expect(panel.textContent).toContain("1,255,000 C-bills");
     expect(panel.textContent).not.toMatch(/BV[12] \d/);
+  });
+
+  it("sets the size of the base's cargo space in half tons, and the pod space follows", async () => {
+    const user = userEvent.setup();
+    await saveChassis();
+    openEditor("heph");
+    await user.click(await screen.findByRole("tab", { name: "Base" }));
+    const size = (await screen.findByLabelText("Size of cargo-standard-clan (tons)")) as HTMLInputElement;
+    expect(size.value).toBe("4");
+    await user.clear(size);
+    await user.type(size, "2.5");
+    const panel = (await screen.findByRole("heading", { name: /cost/i })).closest("section") as HTMLElement;
+    await waitFor(() => expect(panel.textContent).toContain("Pod space: 7.5 tons, 8 item slots"));
+    // A size off the half-ton step is not taken.
+    fireEvent.change(size, { target: { value: "2.25" } });
+    expect(panel.textContent).toContain("Pod space: 7.5 tons");
   });
 
   it("shows a configuration's Battle Value and cost, and what its pods use of the pod space", async () => {
