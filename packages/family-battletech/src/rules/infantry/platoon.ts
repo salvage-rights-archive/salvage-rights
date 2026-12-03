@@ -470,7 +470,7 @@ export function infantryBv(record: InfantryRecord, catalog: Catalog): InfantryBv
   const units = listedUnits(rulesetOf(record.editionId));
   if (units) {
     const listed = listedInfantryBv1(record, units);
-    return { bv: listed.bv, defensive: 0, offensive: 0, weaponBv: 0, speed: 0, targetModifier: 0, skill: listed.skill, unitType: 1, unvalued: listed.bv === undefined ? ["the platoon type"] : [], notes: listed.notes };
+    return { bv: listed.bv, defensive: 0, offensive: 0, weaponBv: 0, speed: 0, targetModifier: 0, skill: listed.skill, unitType: 1, unvalued: listed.bv === undefined ? [listed.unvalued ?? "the platoon type"] : [], notes: listed.notes };
   }
   const p = platoonOf(record, catalog);
   const unvalued: string[] = [];
