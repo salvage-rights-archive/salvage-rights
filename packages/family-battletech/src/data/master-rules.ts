@@ -87,6 +87,12 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     "omni-heat-sink-type": 118,
     "omni-heat-sink-slots": 129,
     jump: 118,
+    // Where a jump jet may go (p. 118; an OmniMech's, p. 129), where CASE may go (p. 135), triple-strength myomer's count and places (p. 148) and stealth armor's slots (p. 147).
+    "placement-jump": 118,
+    "placement-jump-omni": 129,
+    "placement-case": 135,
+    "placement-tsm": 148,
+    "slots-stealth": 147,
     // Only torso, leg and head mounts may fire to the rear, and an item sits in one location unless it may split (p. 120). The linked-host and per-item location findings have no page.
     "placement-rear": 120,
     split: 120,

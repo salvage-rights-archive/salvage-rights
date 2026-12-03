@@ -119,18 +119,22 @@ export function bvHint(editionIds: readonly (string | undefined)[], unitType?: s
 }
 
 /** The play rules the tool encodes and the printed page of each in each edition's play book (Total Warfare, corrected eleventh
- * printing; Core Rulebook, first printing), read against the page images. `differs` says how the books differ where it bears on
- * what the tool keeps; the values are the same in both unless a row's own `editions` override says otherwise. */
+ * printing; Core Rulebook, first printing; Master Rules, Revised, FanPro 35000, read against its extract by the number printed on
+ * each page). `differs` says how Total Warfare and the Core Rulebook differ where it bears on what the tool keeps; their values are
+ * the same unless a row's own `editions` override says otherwise. Master Rules, Revised has figures of its own (its own catalog
+ * rows) and a page for every rule here: its target movement bands are in the Attack Modifiers Table (p. 33; the text that sends the
+ * reader to it is on p. 30), its physical weapons are the hatchet and the sword (p. 41), and its damage transfer is the
+ * "Transferring Damage" rule (p. 35). */
 export const PLAY_RULES: { id: string; what: string; pages: Record<string, string>; differs?: string }[] = [
-  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
-  { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
-  { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103" } },
-  { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
-  { id: "masc", what: "MASC", pages: { "total-warfare": "137", "bcr-tm": "204" }, differs: "speed equal (twice Walking MP); failure follows Escalating Failure (Core Rulebook p. 180), not Total Warfare's leg criticals" },
-  { id: "tsm", what: "triple-strength myomer", pages: { "total-warfare": "143", "bcr-tm": "205" } },
-  { id: "stealth-armor", what: "stealth armor", pages: { "total-warfare": "142", "bcr-tm": "202" } },
-  { id: "physical-weapons", what: "physical weapons", pages: { "total-warfare": "146", "bcr-tm": "81" } },
-  { id: "damage-transfer", what: "damage transfer", pages: { "total-warfare": "123", "bcr-tm": "89" } },
+  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252", "master-rules-revised": "121-123" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
+  { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102", "master-rules-revised": "47" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
+  { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103", "master-rules-revised": "47-48" } },
+  { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68", "master-rules-revised": "33" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
+  { id: "masc", what: "MASC", pages: { "total-warfare": "137", "bcr-tm": "204", "master-rules-revised": "145" }, differs: "speed equal (twice Walking MP); failure follows Escalating Failure (Core Rulebook p. 180), not Total Warfare's leg criticals" },
+  { id: "tsm", what: "triple-strength myomer", pages: { "total-warfare": "143", "bcr-tm": "205", "master-rules-revised": "148" } },
+  { id: "stealth-armor", what: "stealth armor", pages: { "total-warfare": "142", "bcr-tm": "202", "master-rules-revised": "147" } },
+  { id: "physical-weapons", what: "physical weapons", pages: { "total-warfare": "146", "bcr-tm": "81", "master-rules-revised": "41" } },
+  { id: "damage-transfer", what: "damage transfer", pages: { "total-warfare": "123", "bcr-tm": "89", "master-rules-revised": "35" } },
 ];
 
 /** A citation line for the edition's play book: its title and each play rule's page, as `Core Rulebook: movement heat p. 102; ...`. */

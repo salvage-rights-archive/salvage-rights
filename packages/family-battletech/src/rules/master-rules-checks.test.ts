@@ -400,9 +400,36 @@ describe("the page a finding cites under the edition", () => {
     const engine = (editionId: string) => built(editionId, { chassis: { ...built(editionId).chassis, engine: { type: "standard", rating: 203 } } });
     expect(new Set(cites(engine(EDITION), "engine").map((c) => c?.page))).toEqual(new Set([117]));
   });
+  it("cites the book's page for a jump jet outside the places it may go (p. 118), and p. 129 on an OmniMech", () => {
+    const arm = (editionId: string, patch: Partial<MechRecord> = {}) => built(editionId, { ...patch, mounts: [...built(editionId).mounts, mount("jj-arm", "jump-jet-is", "LA", 0)] });
+    const where = (record: MechRecord) => findings(record).filter((f) => f.check === "placement" && f.message.includes("cannot go in the"));
+    expect(where(arm(EDITION)).map((f) => f.cite)).toEqual([{ book: BOOK, page: 118 }]);
+    expect(where(arm("total-warfare"))[0]?.cite?.book).toBe("TechManual");
+    const omni = arm(EDITION, { unitType: "omnimech", omni: { chassisId: "o", configurationId: "c", code: "Prime", baseMountIds: [], baseHeatSinks: 0 } });
+    expect(where(omni).map((f) => f.cite)).toEqual([{ book: BOOK, page: 129 }]);
+  });
+  it("cites the book's page for CASE outside the torso (p. 135)", () => {
+    const case2 = (editionId: string) => built(editionId, { mounts: [...built(editionId).mounts, mount("case", "case-is", "LA", 0)] });
+    const where = (record: MechRecord) => findings(record).filter((f) => f.check === "placement" && f.message.includes("cannot go in the"));
+    expect(where(case2(EDITION)).map((f) => f.cite)).toEqual([{ book: BOOK, page: 135 }]);
+    expect(where(case2("total-warfare"))[0]?.cite?.book).toBe("TechManual");
+  });
+  it("cites the book's page for triple-strength myomer mounted the wrong number of times (p. 148)", () => {
+    const tsm = (editionId: string) => built(editionId, { chassis: { ...built(editionId).chassis, myomer: "tsm" } });
+    const wrong = findings(tsm(EDITION)).filter((f) => f.check === "placement" && f.level === "error" && /must be mounted/.test(f.message));
+    expect(wrong.length).toBeGreaterThan(0);
+    expect(wrong.map((f) => f.cite)).toEqual(wrong.map(() => ({ book: BOOK, page: 148 })));
+  });
+  it("cites the book's page for stealth armor's slots in the wrong places (p. 147)", () => {
+    const stealth = (editionId: string) => built(editionId, { chassis: { ...built(editionId).chassis, armorType: "stealth" } });
+    const slots = findings(stealth(EDITION)).filter((f) => f.check === "slots" && f.where?.field === "chassis.armorType" && f.where.location !== undefined);
+    expect(slots.length).toBeGreaterThan(0);
+    expect(slots.map((f) => f.cite)).toEqual(slots.map(() => ({ book: BOOK, page: 147 })));
+  });
   it("leaves a finding whose rule the book has on no page with no cite, not a wrong one", () => {
-    const head = (editionId: string) => built(editionId, { mounts: [...built(editionId).mounts, mount("jj-arm", "jump-jet-is", "LA", 0)] });
-    const where = (editionId: string) => findings(head(editionId)).filter((f) => f.check === "placement" && f.message.includes("cannot go in the"));
+    // An Artemis IV with no launcher in its location: the book has no page for what a linked item needs.
+    const stray = (editionId: string) => built(editionId, { mounts: [...built(editionId).mounts, mount("art", "artemis-iv-is", "LA", 0)] });
+    const where = (editionId: string) => findings(stray(editionId)).filter((f) => f.check === "placement" && /same location|attaches/.test(f.message));
     expect(where(EDITION)).toHaveLength(1);
     expect(where(EDITION)[0]?.cite).toBeUndefined();
     expect(where("total-warfare")[0]?.cite?.book).toBeDefined();
