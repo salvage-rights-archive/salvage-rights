@@ -7,6 +7,8 @@ import { MOTIVE_CITE } from "../../data/vehicle";
 import { bookName } from "../../data/editions";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { DEFAULT_LEVEL, techBaseChoices } from "../../rules/levels";
+import { omniLinkOf } from "../../rules/omni-core";
+import { OMNI_VEHICLE_FIGURES } from "../../data/vehicle";
 import {
   amplifierTons, armorLocations, armorPointsFor, armorTonsFor, assignedArmor, baseRating, crewOf, energyHeat, engineRating, engineSlots, engineWeight, flankMP, freeHeatSinks, isFusion, itemFacts, maxArmorPoints, motiveRowOf, mountLocations, slotTally, structurePoints, structureTons, suspensionFactor,
   vehicleLocationName,
@@ -45,18 +47,56 @@ function Readout({ lines }: { lines: (string | undefined)[] }) {
 interface PartProps {
   record: VehicleRecord;
   onEdit: VehicleOnEdit;
+  /** Read-only: seen from a configuration of an OmniVehicle, the base's parts are shown as they are and changed on the base. */
+  fixed?: boolean;
 }
 
-export function IdentityPanel({ record, onEdit }: PartProps) {
+/** The turret's capacity in tons of equipment, ammunition not counted (TechManual p. 108): the weight set on the base is a tenth of it, up to the half ton. What is typed is shown as typed until the field is left. */
+function TurretCapacityField({ record, onEdit }: { record: VehicleRecord; onEdit: VehicleOnEdit }) {
+  const capacity = tidy((record.turretTons ?? 0) * OMNI_VEHICLE_FIGURES.turretCapacity);
+  const [typed, setTyped] = useState<string>();
+  const parsed = typed === undefined || typed.trim() === "" ? undefined : Number(typed);
+  const invalid = typed !== undefined && (parsed === undefined || !Number.isFinite(parsed) || parsed < 0);
+  return (
+    <div className="bt-field">
+      <label htmlFor="field-turret-capacity">Turret capacity</label>
+      <input
+        id="field-turret-capacity"
+        type="text"
+        inputMode="decimal"
+        value={typed ?? String(capacity)}
+        aria-invalid={invalid || undefined}
+        aria-describedby="field-turret-capacity-hint"
+        onChange={(event) => {
+          const text = event.target.value;
+          setTyped(text);
+          const n = Number(text.trim());
+          if (text.trim() !== "" && Number.isFinite(n) && n >= 0) {
+            // A tenth of the tons it may hold, up to the half ton.
+            onEdit((d) => void (d.turretTons = Math.ceil(tidy((n / OMNI_VEHICLE_FIGURES.turretCapacity) * 2)) / 2), "turret-capacity");
+          }
+        }}
+        onBlur={() => { setTyped(undefined); }}
+      />
+      <span id="field-turret-capacity-hint" className="bt-hint">
+        {invalid ? "Enter a number of tons." : `Tons of equipment the turret may hold, ammunition not counted. The turret weighs a tenth of it, up to the half ton: ${plural(record.turretTons ?? 0, "ton")}.`}
+      </span>
+    </div>
+  );
+}
+
+export function IdentityPanel({ record, onEdit, fixed = false }: PartProps) {
   const level = record.rulesLevel ?? DEFAULT_LEVEL;
   const row = motiveRowOf(record);
   const above = level !== "introductory";
+  const link = omniLinkOf(record.omni);
+  const onChassis = link !== undefined;
   return (
     <section className="bt-panel" aria-labelledby="vehicle-identity">
       <h2 id="vehicle-identity">Identity</h2>
       <div className="bt-grid">
-        <TextField id="field-name" label="Name" value={record.name.chassis} onChange={(v) => { onEdit((d) => void (d.name.chassis = v), "name"); }} />
-        <TextField id="field-name-model" label="Model" value={record.name.model} onChange={(v) => { onEdit((d) => void (d.name.model = v), "name-model"); }} />
+        <TextField id="field-name" label="Name" value={record.name.chassis} disabled={fixed} onChange={(v) => { onEdit((d) => void (d.name.chassis = v), "name"); }} />
+        <TextField id="field-name-model" label={onChassis ? "Configuration name" : "Model"} value={record.name.model} disabled={onChassis} onChange={(v) => { onEdit((d) => void (d.name.model = v), "name-model"); }} />
         <SelectField
           id="field-motive"
           label="Type"
@@ -64,10 +104,14 @@ export function IdentityPanel({ record, onEdit }: PartProps) {
           options={motiveChoices(record).map(([value, label]) => ({ value, label }))}
           hint={row ? `Combat vehicle, ${row.label}, up to ${String(row.maxTons)} tons. ${bookName(MOTIVE_CITE.book)}, p. ${String(MOTIVE_CITE.page)}.` : undefined}
           className="bt-level"
+          disabled={fixed}
           onChange={(v) => {
             onEdit((d) => {
               d.motive = v;
-              if (v === "vtol") d.turret = false;
+              if (v === "vtol") {
+                d.turret = false;
+                delete d.turretTons;
+              }
               syncArmorLocations(d);
             });
           }}
@@ -79,21 +123,39 @@ export function IdentityPanel({ record, onEdit }: PartProps) {
           label="Tech base"
           value={record.techBase}
           options={techBaseChoices(record.rulesLevel, record.techBase, record).map(([value, label]) => ({ value, label }))}
+          disabled={fixed}
           onChange={(v) => { onEdit((d) => { d.techBase = v === "clan" || v === "mixed" ? v : "inner-sphere"; eraFollowsBase(d); }); }}
         />
-        <NumberField id="field-tons" label="Tons" value={record.tons} min={1} hint={row ? `Whole tons, 1 to ${String(row.maxTons)}.` : undefined} onValid={(v) => { onEdit((d) => void (d.tons = v ?? d.tons), "tons"); }} />
+        <NumberField id="field-tons" label="Tons" value={record.tons} min={1} disabled={fixed} hint={row ? `Whole tons, 1 to ${String(row.maxTons)}.` : undefined} onValid={(v) => { onEdit((d) => void (d.tons = v ?? d.tons), "tons"); }} />
         {record.motive !== "vtol" && (
           <label className="bt-check bt-grid__wide" htmlFor="field-turret">
-            <input id="field-turret" type="checkbox" checked={record.turret} onChange={(event) => { onEdit((d) => { d.turret = event.target.checked; syncArmorLocations(d); }); }} />
+            <input
+              id="field-turret"
+              type="checkbox"
+              checked={record.turret}
+              disabled={fixed}
+              onChange={(event) => {
+                onEdit((d) => {
+                  d.turret = event.target.checked;
+                  // An OmniVehicle's base sets the turret's weight: the half ton to start, a tenth of the 5 tons it then may hold (TechManual p. 108).
+                  if (omniLinkOf(d.omni)?.isBase === true) {
+                    if (d.turret) d.turretTons ??= 0.5;
+                    else delete d.turretTons;
+                  }
+                  syncArmorLocations(d);
+                });
+              }}
+            />
             Turret (one, in its own location)
           </label>
         )}
+        {link?.isBase === true && record.turret && record.motive !== "vtol" && <TurretCapacityField record={record} onEdit={onEdit} />}
       </div>
     </section>
   );
 }
 
-export function EnginePanel({ record, onEdit }: PartProps) {
+export function EnginePanel({ record, onEdit, fixed = false }: PartProps) {
   const rating = engineRating(record);
   const weight = engineWeight(record);
   const base = baseRating(record);
@@ -102,12 +164,13 @@ export function EnginePanel({ record, onEdit }: PartProps) {
     <section className="bt-panel" aria-labelledby="vehicle-engine">
       <h2 id="vehicle-engine">Engine</h2>
       <div className="bt-grid">
-        <NumberField id="field-cruise" label="Cruising MP" value={record.cruise} min={1} onValid={(v) => { onEdit((d) => void (d.cruise = v ?? d.cruise), "cruise"); }} />
+        <NumberField id="field-cruise" label="Cruising MP" value={record.cruise} min={1} disabled={fixed} onValid={(v) => { onEdit((d) => void (d.cruise = v ?? d.cruise), "cruise"); }} />
         <SelectField
           id="field-engine"
           label="Engine"
           value={record.engine.type}
           options={engineChoices(record).map(([value, label]) => ({ value, label }))}
+          disabled={fixed}
           onChange={(v) => {
             onEdit((d) => {
               const was = d.engine.type;
@@ -132,7 +195,7 @@ export function EnginePanel({ record, onEdit }: PartProps) {
   );
 }
 
-export function ArmorPanel({ record, onEdit, selected, onSelect }: PartProps & { selected?: string; onSelect: (code: string) => void }) {
+export function ArmorPanel({ record, onEdit, selected, onSelect, fixed = false }: PartProps & { selected?: string; onSelect: (code: string) => void }) {
   const here = armorLocations(record);
   const available = armorPointsFor(record.armor.type, record.armor.tons);
   const assigned = assignedArmor(record);
@@ -147,6 +210,7 @@ export function ArmorPanel({ record, onEdit, selected, onSelect }: PartProps & {
           label="Armor type"
           value={record.armor.type}
           options={armorChoices(record).map(([value, label]) => ({ value, label }))}
+          disabled={fixed}
           onChange={(v) => { onEdit((d) => void (d.armor.type = v)); }}
         />
         <NumberField
@@ -154,6 +218,7 @@ export function ArmorPanel({ record, onEdit, selected, onSelect }: PartProps & {
           label="Armor tons"
           value={record.armor.tons}
           min={0}
+          disabled={fixed}
           hint="In lots of half a ton."
           onValid={(v) => { onEdit((d) => void (d.armor.tons = v ?? d.armor.tons), "armor-tons"); }}
         />
@@ -164,6 +229,7 @@ export function ArmorPanel({ record, onEdit, selected, onSelect }: PartProps & {
             label={`${vehicleLocationName(loc)} armor`}
             value={record.armor.points[loc] ?? 0}
             min={0}
+            disabled={fixed}
             hint={loc === "rot" ? "A rotor holds 2 points at most." : undefined}
             onValid={(v) => { onEdit((d) => void (d.armor.points[loc] = v ?? 0), `armor-${loc}`); }}
           />
@@ -190,11 +256,14 @@ export function HeatPanel({ record, catalog, onEdit }: PartProps & { catalog: Ca
   const heat = energyHeat(record, catalog);
   const free = freeHeatSinks(record);
   const amps = amplifierTons(record, catalog);
+  // Seen from a configuration of an OmniVehicle, the base's sinks are fixed and the sinks above them are the configuration's pods: a ton each and no item (TechManual p. 104).
+  const link = omniLinkOf(record.omni);
+  const pods = link !== undefined && link.isBase !== true;
   return (
     <section className="bt-panel" aria-labelledby="vehicle-heat">
       <h2 id="vehicle-heat">Heat sinks</h2>
       <div className="bt-grid">
-        <NumberField id="field-heatSinks" label="Heat sinks" value={record.heatSinks.count} min={0} hint={isFusion(record.engine.type) ? `The fusion engine gives ${String(free)} at no weight.` : "An internal combustion engine gives none: each costs a ton."} onValid={(v) => { onEdit((d) => void (d.heatSinks.count = v ?? 0), "heatSinks"); }} />
+        <NumberField id="field-heatSinks" label="Heat sinks" value={record.heatSinks.count} min={pods ? link.baseHeatSinks : 0} hint={pods ? `The base has ${String(link.baseHeatSinks)}; every sink above that is a pod, a ton each and no item slot.` : isFusion(record.engine.type) ? `The fusion engine gives ${String(free)} at no weight.` : "An internal combustion engine gives none: each costs a ton."} onValid={(v) => { onEdit((d) => void (d.heatSinks.count = v ?? 0), "heatSinks"); }} />
       </div>
       <Readout lines={[`Energy weapons fired together make ${plural(heat, "point")} of heat.`, amps > 0 ? `Power amplifiers: ${plural(amps, "ton")}.` : undefined]} />
     </section>
@@ -204,6 +273,10 @@ export function HeatPanel({ record, catalog, onEdit }: PartProps & { catalog: Ca
 /** One weapon, ammunition bin or other item on the unit. */
 export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalog: Catalog }) {
   const [picking, setPicking] = useState<{ replace?: string } | undefined>();
+  // Seen from a configuration of an OmniVehicle, the base's items are shown and kept, and the items added are pods, which the books bar some items from (TO:AUE pp. 87, 142, 162).
+  const link = omniLinkOf(record.omni);
+  const podsOnly = link !== undefined && link.isBase !== true;
+  const fixedIds = new Set(podsOnly ? link.baseMountIds : []);
   const places = mountLocations(record);
   const strays = strayLocations(record, places);
   const slots = slotTally(record, catalog);
@@ -225,9 +298,20 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
       <h2 id="vehicle-equipment">Weapons and equipment</h2>
       <p className="bt-hint">{`${String(slots.used)} of ${String(slots.available)} item slots used. Every item takes one slot unless the table says otherwise; ammunition goes in a bin of any weight.`}</p>
       {record.mounts.length === 0 ? <p>No equipment yet.</p> : (
-        <ul className="bt-list bt-mounts">
+        <ul className="bt-list bt-mounts" aria-label="Weapons and equipment">
           {record.mounts.map((m) => {
             const facts = itemFacts(m, record, catalog);
+            if (fixedIds.has(m.id)) {
+              return (
+                <li key={m.id} id={mountDomId(m.id)} tabIndex={-1} className="bt-row">
+                  <span className="bt-row__text">
+                    <strong>{m.name || "Unnamed item"}</strong>
+                    <span className="bt-row__credit">{`${facts.tons === null ? "weight not known" : plural(facts.tons, "ton")}, ${vehicleLocationName(m.location)}`}</span>
+                    <span className="bt-row__credit">Fixed in the base</span>
+                  </span>
+                </li>
+              );
+            }
             const choices = facts.row === undefined ? [] : munitionChoices(record, catalog, facts.row, m.munition);
             const chosen = chosenMunition(facts.row, m.munition, catalog, record.editionId);
             const reload = reloadCost(chosen);
@@ -269,7 +353,7 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
       <p>
         <button type="button" className="bt-button" onClick={() => { setPicking({}); }}>Add equipment</button>
       </p>
-      {picking && <VehiclePicker source={vehiclePickerSource(record, catalog)} title={picking.replace === undefined ? "Add equipment" : "Replace equipment"} current={record.mounts.find((m) => m.id === picking.replace)?.equipmentId ?? undefined} onChoose={choose} onClose={() => { setPicking(undefined); }} />}
+      {picking && <VehiclePicker source={vehiclePickerSource(record, catalog, podsOnly)} title={picking.replace === undefined ? "Add equipment" : "Replace equipment"} current={record.mounts.find((m) => m.id === picking.replace)?.equipmentId ?? undefined} onChoose={choose} onClose={() => { setPicking(undefined); }} />}
     </section>
   );
 }
