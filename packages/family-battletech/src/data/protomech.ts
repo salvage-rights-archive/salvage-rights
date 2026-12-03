@@ -241,6 +241,8 @@ export const PROTO_AMMO_KG: Sourced & { rows: Record<string, number> } = {
     "chemical-laser-large-clan": 100,
   },
 };
+/** The ProtoMech autocannons, the only ProtoMech weapons that fire an armor-piercing round (TO:AUE p. 98; TW p. 140 limits the round to standard and light autocannons). */
+export const PROTO_AC_ROWS: string[] = ["protomech-ac-2-clan", "protomech-ac-4-clan", "protomech-ac-8-clan"];
 /** Catalog ids a ProtoMech may not mount although the catalog lists others of their kind: ATMs, MMLs, MRMs, rockets and one-shot launchers (TechManual p. 231 as amended by errata v8.0).
  * The catalog's own `units` list decides everything else. */
 export const PROTO_EXCLUDED = /^(atm|mml|mrm|rocket)/;
