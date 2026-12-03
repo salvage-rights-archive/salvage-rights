@@ -4318,3 +4318,140 @@ advertisement, and the dramatis personae's annotations — "Was feeling a need f
 adventure! Though obviously we won't really get into it until next week :)", "I'm pretty much annihilated
 tonight while I write this; had parent teacher conferences, and didn't get home from work until 8:30pm."
 
+## Chapter 98 — Outstanding Threats
+
+**Stated.** 19 August 2848, Academy Hill, Vidako. Jessica Morrow's first point-of-view chapter, and the only
+look at the academy from inside the guard: a briefing of the whole detail in a swept study room, on the
+three threats it is tracking.
+
+**The room.** Jessica asks Commandant Marlowe for "the same room that Sandhurst and his friends had used as
+their 'war room' leading up to the duel", because "that made things simpler", and finds **ten chairs** round
+the long table. Lynn Clarke secures it: walls, floor and ceiling swept, the holo-projectors and the speakers
+taken apart, the lights changed, jammers up — "Short of building a safe room from scratch, this is as secure
+as you're going to get on campus."
+
+**Her rank.** **Special agent**, and it does not sit well: "The rank still felt odd and uncomfortable to
+hear out loud, especially when Jessica had spent nine months living her life as a cadet at the academy." It
+was her price for the job — "she'd be damned if she was going to let anyone else head up this detail" — and
+Clarke uses it formally: "My apologies, special agent Morrow." Round the table: **Kaia**, the largest guard
+in the room and an Alu'kan; **Eshika Kana**; and Clarke, a fourth-class cadet in the same uniform as Jessica
+with one less strip on the shoulders, asleep on the table until Kaia's elbow wakes her. The cast list gives
+each of them one line — Kaia "the muscle", Eshika "the one who organizes the notes", Clarke drooling in her
+sleep.
+
+**The job.** Cassie's **remaining three years** at the academy, including New Toledo and the Montalbans
+again, patrols into the jungle, day trips into San Teodoro, "visits to Terra and probably Zurah V between
+semesters", and "a tour on the ISS Honorius during the end of her last year here". Jessica's complaint is
+resources — "We already have ten times the resources that I did last year", "resources that I should have
+had to begin with" — and the corners she no longer has to cut: an agent on **food prep duty in the
+kitchens**, where she "had to settle for a monitor" in 2847; **monitoring devices** in Cassie's 'Mech "and
+the same for the boyfriend"; and a **dedicated geosynchronous communications satellite** over the peninsula
+"running a full stealth protocol", so that the detail reads a patrol's comm transcripts "before the academy
+does". She will not put an agent on the patrol — "I can't demand a spot in someone's patrol without pulling
+rank as an imperial guard, and that will annoy our principal", the arrangement being "that we don't take
+over her life" — and means to be the third seat once Sandhurst "gets the nod to lead patrols on his own".
+There is one precedent for this work, "at the fleet academy on Luna", which is at least "in the same system
+as Auctoritas Station"; on Vidako there is "no backup at all". Her standing order on Arc is the professional
+one and she knows it will cost her: **the princess first**, and then "once she's secure, do what you can to
+get Sandhurst out alive, at your discretion".
+
+**Threat one, the reporter.** **Rebecca Inocencia Cuevas**, "age thirty-seven imperial standard years,
+though she's had substantial genetic work done to look younger", and "not above sleeping with sources" — "at
+least two assignations with Radecki" are confirmed. Her comms are tapped "under a sealed warrant filed with
+local planetary authority" and show nothing: "All signs indicate she's clean, for a given value of the
+word." Nothing she did is chargeable, including smearing an imperial "to boost your traffic on the local
+planetary net", because "she's smart enough not to dip into libel territory". The opening is the **leak**
+out of Duke Montalban's palace: the story that Arc was spending his nights in Cassie's room cost her **two
+thousand imperial credits**, visible in her expense authorisation, and a maid at the **Palacio de las
+Orquídeas** "quite coincidentally paid off a bit of debt just two weeks after the story broke". Jessica will
+send the name to Montalban's head of security so that she "no longer has a position" before the next New
+Toledo trip — the exhibition the princess helped arrange, "several hundred million credits worth of original
+pieces being shipped from Terra", invitations already out.
+
+**Threat two, the mole.** **Benjamin "Sticks" Rimas**, head of Cassie's tech crew last semester, now
+confirmed "in communication with the former senator Tarquin Radecki's people" — whether he was already
+compromised or "approached during the break" is not known. Cassie has not noticed he is gone: "As far as the
+princess imperial is aware, Rimas didn't return to the academy this year", which reads as ordinary
+attrition, and "she took it at face value". He was picked up **at the spaceport coming out of Luyten's
+Star** in "a clean operation, no issues with the locals", and is on his way to Terra for "more thorough
+questioning". What he arranged was a bomb — "a rather innocuous looking device which would, when attached to
+one of the batteries in the princess's mech, draw power from said battery and activate", and "The result
+would be a rather impressive explosion." It comes in on a freighter called ***The Sad Clown*** on "the
+morning of the twenty-ninth", and Eshika means to meet it with "three other agents and whatever Pinnacle
+Station security will lend me."
+
+**Threat three, the rash.** Cassie's message to Doctor Seung landed. On the morning of 19 August Seung "came
+to Tycho Hall and collected Cieszyński", who then "missed all of her classes, her simulator time, and her
+meals"; "An hour after they grabbed her, a quarantine order was filed under Doctor Seung's signature, and
+half an hour after that, it was approved by Commandant Marlowe." Jessica's own read is that it may be
+nothing — "People get rashes all the time" — but that "it isn't our job to leave anything to chance"; Seung
+will cite "imperial law about medical privacy rights" unless there is "reason to suspect a direct threat to
+the princess's safety", and Eshika is to establish contact anyway, "even if I have to break in her bedroom
+window and drag her out in her pajamas."
+
+**Biodine, and the earlier expedition.** Clarke's search turns up a **2837** dig on **K2-155d** funded by
+**Biodine Incorporated**, with a graduate student called **Amity Vogel Brantly** attached: "It sounds like
+it was a real clusterfuck, too. They lost people." Vogel's doctorate is in xenobiology from **Yale on
+Terra**; she was married then to **Professor Daniel Brantly**, who "did not return" — "Both, depending on
+what I'm looking at", reported missing and then declared dead without a body — and Biodine, in Clarke's
+reading, "was doing their best to clean this up after it happened", with "a massive out of court settlement
+to the families" and "a pretty nice package, as a widow" for Vogel. Eshika asks whether she went back to
+look for him — "You don't think she went back to look for him, do you?" — and the chapter does not answer;
+Jessica's own view is that "There's no way he could still be there a decade later… Maybe his corpse." It
+ends with Jessica going to see Vogel, over Kaia's "Don't go alone" and two guards to watch her back, and the
+data to be assembled for Marlowe.
+
+**Matched already.** Jessica's detail and its methods, and her authority over academy systems (`22-` §2,
+`12-` §4); Aegis (`19-` §6); Kaia, Eshika Kana and Lynn Clarke as named guard (`12-` §4,
+`species/alukan.md`); Rimas as Cassie's crew chief (`22-` §2); Milla, Seung, the rash and the K2-155d dig
+(`22-` §2, `11-` §2, `11-` §10); Vogel and her authority over the quarantine rule (`22-` §1); the first name
+**Amelia** for the commandant (`22-` §1, which carries **Amelia Raab Marlowe** from later chapters); the
+fleet academy on Luna and the three academies (`11-` §3); the study rooms, Halliday Hall and the officers'
+club (`12-` §6); Tarquin Radecki's reach and the Lipień seat (`22-` §3).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+
+| --- | --- | --- |
+
+| **Jessica's rank** | Special agent, taken as her price for heading the detail | `22-` §2, `11-` §5 |
+
+| **The briefing room** | Sandhurst's old war room, ten chairs, lock, swept and jammed | `12-` §6 |
+
+| **The detail's kit** | Kitchens, 'Mech monitors, a geostationary stealth commsat | `12-` §4, `22-` §2 |
+
+| **The principal's calendar** | Three years, six destinations, the *Honorius* tour | `22-` §2 |
+
+| **The priority order** | The princess first, Sandhurst at discretion | `12-` §4, `22-` §2 |
+
+| **Cuevas's file** | Full name, age, the genetic work, the sealed warrant | `22-` §3 |
+
+| **The leak** | Two thousand credits, and the Palacio de las Orquídeas maid | `22-` §3 |
+
+| **The bomb** | A device on a 'Mech battery, *The Sad Clown*, 29 August | `22-` §2, `11-` §3 |
+
+| **Rimas's arrest** | Picked up out of Luyten's Star, en route to Terra | `22-` §2 |
+
+| **Rimas's first name** | Benjamin, where ch. 76 has Benny | `22-` §2 |
+
+| **The quarantine** | Seung collects Milla; the order filed and approved | `22-` §2, `11-` §10 |
+
+| **Biodine's 2837 dig** | A previous expedition, deaths, a settlement | `11-` §2, `22-` §1 |
+
+| **Daniel Brantly** | Vogel's husband, lost on K2-155d | `22-` §1 |
+
+| **Vogel's doctorate** | Xenobiology, Yale on Terra | `22-` §1 |
+
+| **Aegis at work** | Covering a lapse, predicting Cassie, arguing for kit | `19-` §6 |
+
+**Open, filed where the docs keep them.** What Milla caught — now quarantined and still unnamed (`11-` §10);
+whether Amity Vogel went back to K2-155d for her husband (`11-` §10).
+
+**Not added.** The author's note (the welcome to Galaxyace1 and Lleokey97, Patreon at chapter 118 and the
+twenty-chapter lead, the discord, the mech link and Victor Yanez's art, the wish to have done a Jessica
+chapter sooner and the abandoned idea of a solo assassination "without anyone else ever knowing" that "just
+didn't work out timing wise", and the note that the detail will never be fully fleshed out because it "would
+just be two many minor characters"), the advertisement (*Bloodtide Rising*), and the dramatis personae's
+annotations — "Running meetings. AI: Aegis", "The one who organizes the notes.", "The muscle.", "Drools when
+she sleeps - but totally in a cute way, not a gross way!"
