@@ -12,8 +12,9 @@ import type { Catalog } from "./catalog";
 import { lowestLevelFor, levelAtLeast, levelRow } from "./levels";
 import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive } from "./mech";
 import type { MechRecord } from "./mech";
-import { resolveAll, resolveBase } from "./omni";
+import { mechOmni, resolveAll, resolveBase } from "./omni";
 import type { OmniChassis } from "./omni";
+import { copyChassisToEdition as copyChassisCore } from "./omni-core";
 import { own } from "./walk";
 
 /** One thing the target edition does not have: `what` names it. `why` is there only where it says something the dialog's heading ("does not have the following") does not. */
@@ -42,7 +43,7 @@ const targetName = (targetEditionId: string): string => rulesetOf(targetEditionI
 type PartTable = { types: Record<string, { name: string; techBase?: string }> };
 
 /** What `record` (a plain record, or a configuration or base resolved from a chassis) carries that `targetEditionId` does not have. */
-function lacksOf(record: MechRecord, targetEditionId: string, catalog: Catalog): Lack[] {
+export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Catalog): Lack[] {
   const target = rulesetOf(targetEditionId);
   const name = targetName(targetEditionId);
   const out: Lack[] = [];
@@ -134,7 +135,7 @@ export function fitToEdition<T extends Fittable>(unit: T): T {
 
 /** What the copy does not carry of the source's own claims: the OFFICIAL mark is the player's statement about that design and does not follow a copy, and the import baseline (what
  * "changed since import" compares with) is the design as imported, which the copy no longer is. The source's own figures stay. */
-function unclaim(unit: { official?: MechRecord["official"]; source?: MechRecord["source"] }): void {
+export function unclaim(unit: { official?: MechRecord["official"]; source?: MechRecord["source"] }): void {
   delete unit.official;
   if (unit.source) delete unit.source.baseline;
 }
@@ -158,10 +159,7 @@ export function copyToEdition(record: MechRecord, targetEditionId: string, catal
 
 /** The same for an OmniMech: the whole chassis with every configuration, as Duplicate copies it. `lacks` is what the base or any configuration lacks, each once. */
 export function copyChassisToEdition(chassis: OmniChassis, targetEditionId: string, catalog: Catalog): ChassisCopy {
-  const copy: OmniChassis = { ...structuredClone(chassis), id: crypto.randomUUID(), editionId: targetEditionId, name: { ...chassis.name, chassis: copyName(chassis.name.chassis) } };
-  unclaim(copy);
-  for (const configuration of copy.configurations) unclaim(configuration);
-  fitToEdition(copy);
+  const { chassis: copy, lacks } = copyChassisCore(mechOmni, chassis, targetEditionId, catalog);
   const target = rulesetOf(targetEditionId);
   if (asksLevels(target)) {
     const sourceAsksLevels = asksLevels(rulesetOf(chassis.editionId));
@@ -170,10 +168,6 @@ export function copyChassisToEdition(chassis: OmniChassis, targetEditionId: stri
       copy.rulesLevel = levels.reduce((a, b) => (levelAtLeast(a, b) ? a : b));
     }
     if (!sourceAsksLevels) for (const configuration of copy.configurations) delete configuration.rulesLevel;
-  }
-  const lacks: Lack[] = [];
-  for (const record of [resolveBase(chassis), ...resolveAll(chassis)]) {
-    for (const lack of lacksOf(record, targetEditionId, catalog)) if (!lacks.some((l) => l.what === lack.what && l.why === lack.why)) lacks.push(lack);
   }
   for (const lack of yearLack(copy, targetEditionId)) lacks.push(lack);
   return { chassis: copy, lacks };

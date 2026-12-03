@@ -1318,6 +1318,8 @@ export interface OmniRules {
   fixed: { part: string; rule: string; cite: Cite }[];
   /** What a configuration alone may carry or change. */
   pod: { part: string; rule: string; cite: Cite }[];
+  /** Custom bodies a later design offers at its own level (a fan-made OmniLAM): data rows that `mechOmni.allowed` will read. None today. */
+  custom?: { body: string; level: RulesLevel }[];
   checked: Checked;
 }
 /**
@@ -1523,6 +1525,17 @@ export const PARTS_IN_EDITION: Record<string, readonly (readonly [part: string, 
   ],
 };
 
+/**
+ * Omni Technology, one row for every Omni unit (TechManual p.292 prints 3052 / 2854 as the introduction dates). Construction Options (IO:AE p.45,
+ * read against the page image): prototype ~2854 (Clan Coyote, Clan Star Adder), production 2856 (Clan Coyote), common 2864, "IS Intro: 3052"
+ * (Draconis Combine); the Inner Sphere prints no earlier prototype. Production is the gate; the Clan prototype year opens it at Experimental level.
+ */
+export const OMNI_TECHNOLOGY: { availability: Span[]; clanAvailability: Span[]; clanPrototypeYear: number } = {
+  availability: [{ from: 3052 }],
+  clanAvailability: [{ from: 2856 }],
+  clanPrototypeYear: 2854,
+};
+
 export const MECH_TYPES: MechTypeRow[] = [
   {
     id: "mech",
@@ -1612,12 +1625,9 @@ export const MECH_TYPES: MechTypeRow[] = [
     cite: TM_P(19),
     availabilityCite: { book: IO_AE, page: 45 },
     checked: "page",
-    // Omni Technology, Construction Options (IO:AE p.45, page): prototype ~2854 (Clan Coyote, Clan Star Adder), production 2856 (Clan Coyote),
-    // common 2864, "IS Intro: 3052" (Draconis Combine); the Inner Sphere prints no earlier prototype. TechManual p.292 prints 3052 / 2854 as the
-    // introduction dates. Production is the gate; the Clan prototype year opens it at Experimental level.
-    availability: [{ from: 3052 }],
-    clanAvailability: [{ from: 2856 }],
-    clanPrototypeYear: 2854,
+    availability: OMNI_TECHNOLOGY.availability,
+    clanAvailability: OMNI_TECHNOLOGY.clanAvailability,
+    clanPrototypeYear: OMNI_TECHNOLOGY.clanPrototypeYear,
     tonnage: { min: 20, max: 100, step: 5, cite: TM_P(46) },
     superheavy: true,
     omni: {

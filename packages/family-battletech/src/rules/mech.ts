@@ -26,6 +26,7 @@ import {
 import type { ArmorType, ConfigurationRow, IndustrialRules, MechType, MechTypeRow, PrimitiveRules, RulesLevel, StructureRow, SuperheavyRules } from "../data/chassis";
 import { rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
+import type { OmniLinkCore } from "./omni-core";
 
 export type LocationCode = "HD" | "CT" | "LT" | "RT" | "LA" | "RA" | "LL" | "RL" | "CL" | "FLL" | "FRL" | "RLL" | "RRL";
 export const LOCATION_NAMES: Record<LocationCode, string> = {
@@ -124,19 +125,9 @@ export function arcLocation(mount: Mount): LocationCode | null {
 export const mountCanFireRear = (mount: Mount): boolean => canFireRear(mount.location) && canFireRear(splitOf(mount)?.location ?? mount.location);
 
 /** What a resolved OmniMech configuration remembers of its chassis, so cost, Battle Value, the checks and the sheet read it as any 'Mech. */
-export interface OmniLink {
-  chassisId: string;
-  configurationId: string;
-  /** The configuration's code ("Prime", "A", "MS1-OA"). */
-  code: string;
-  /** True for the unloaded base: it is not a legal unit, so it has no Battle Value. */
-  isBase?: true;
-  /** The heat sinks the base carries; the engine's critical-free ones are the lesser of this and its rating divided by 25 (TechManual p.54). */
-  baseHeatSinks: number;
-  /** The base's sinks of each further kind on a mixed chassis (parallel to `chassis.heatSinks.extra`); pods may add more of those kinds. */
+export interface OmniLink extends OmniLinkCore {
+  /** The base's sinks of each further kind on a mixed chassis (parallel to `chassis.heatSinks.extra`); pods may add more of those kinds. The engine's critical-free sinks are the lesser of `baseHeatSinks` and its rating divided by 25 (TechManual p.54). */
   baseExtraHeatSinks?: number[];
-  /** Which mounts are fixed equipment of the base; every other mount is a pod item. */
-  baseMountIds: string[];
 }
 
 export interface MechRecord {

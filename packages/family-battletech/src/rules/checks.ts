@@ -38,6 +38,7 @@ import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDa
 import type { Catalog, EquipmentRow } from "./catalog";
 import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
 import { locationName, type Layout, type LocationCode, type MechRecord, type Mount } from "./mech";
+import { mechOmni } from "./omni";
 import { mountedShields, missingActuators, shieldStats } from "./shields";
 import { equipmentItems, mascOf, movementPenalty, rowOf, stemOf, TSM_ROWS, tsmOf } from "./walk";
 
@@ -1076,11 +1077,9 @@ const ARM_HEAVY = /(^|-)(gauss|ppc)(-|$)|(^|-)ac-\d|-x-ac-/;
 function omniCheck({ record, catalog }: CheckInput): Finding[] {
   if (!record.omni) return [];
   const out: Finding[] = [];
-  const rules = mechTypeOf(record).omni;
-  const body = configurationOf(record.configuration);
-  if (rules && body && !rules.bodies.includes(record.configuration)) {
-    out.push(finding("omni-unit-type", "error", `${/^[AEIOU]/i.test(body.name) ? "An" : "A"} ${body.name} cannot be built as an OmniMech.`, { where: { field: "configuration" }, cite: rules.bodyCite }));
-  }
+  // A body this tool does not know is left to the other checks; a known one the books bar is refused by the predicate the form and Make Omni read too.
+  const allowed = configurationOf(record.configuration) && mechTypeOf(record).omni ? mechOmni.allowed(record) : { ok: true as const };
+  if (!allowed.ok) out.push(finding("omni-unit-type", "error", `${allowed.why}.`, { where: { field: "configuration" }, cite: allowed.cite }));
   for (const m of record.mounts) {
     const row = rowOf(catalog, record, m);
     if (!row) continue;

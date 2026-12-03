@@ -22,6 +22,7 @@ import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, partLevel } from 
 import { SUPERHEAVY } from "../data/chassis";
 import { industrialRulesOf, mechTypeOf, primitiveRulesOf, requiredCockpit, superheavyOf } from "./mech";
 import type { MechRecord } from "./mech";
+import { mechOmni } from "./omni";
 import { datesText, eraOfRecord, eraOfYear, erasOfYear, partPrototype, partSpans, phaseIn, rowPhase, windowOf } from "./time";
 import { marked } from "./time";
 import type { Outside, Phase, When, Window } from "./time";
@@ -302,8 +303,7 @@ function configurationOffered(key: string, record: Subject): RulesLevel | undefi
   const industrial = industrialRulesOf(record);
   if (industrial && !industrial.configurations.includes(key)) return undefined;
   // An OmniMech takes the bodies the books allow: not a Land-Air 'Mech (IO:AE p.108); the tripod's tech base is its own row's.
-  const omni = mechTypeOf(record).omni;
-  if (omni && !omni.bodies.includes(key)) return undefined;
+  if (mechTypeOf(record).omni && !mechOmni.allowed({ ...record, configuration: key } as MechRecord).ok) return undefined;
   if (!inGame(row.games, rulesetOf(record.editionId), record.rulesLevel)) return undefined; // another game's body type: hidden, even with Show everything
   if (!partListed("configuration", key, rulesetOf(record.editionId))) return undefined; // not in the edition's book
   const level = partLevel("configuration", key, row);
