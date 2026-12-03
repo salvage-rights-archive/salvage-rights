@@ -6,7 +6,7 @@ import type { SheetFacts } from "./facts";
 import { INK, squeeze } from "./text";
 
 const ROW = 24;
-const HEAT_NOTE = "* The levels starred on the Heat Scale have an effect.";
+export const HEAT_NOTE = "* The levels starred on the Heat Scale have an effect.";
 /** Most circles in a column of heat sinks. */
 const COLUMN = 10;
 /** Most heat sink circles drawn, however many the record says (a slip of the keys must not hang the page); the printed line keeps the true count. */
