@@ -2,7 +2,8 @@
 // the weight of every mounted item and its ammunition, and the weight tally. Every figure is read from data/protomech.ts; this file only does the
 // arithmetic. Kilograms throughout. Pure functions; nothing here throws, and a record that does not fit the tables (a weight the book has no row for,
 // an item we do not know) gives undefined or null for that figure and a note in `unknown`, never a guess.
-import { PROTO_AMMO_KG, PROTO_BANDED_KG, PROTO_CODES, PROTO_CONFIGS, PROTO_LAUNCHERS, PROTO_PARTS, PROTO_STRUCTURE } from "../../data/protomech";
+import { PROTO_AMMO_KG, PROTO_BANDED_KG, PROTO_CODES, PROTO_CONFIGS, PROTO_LAUNCHER_SIZES, PROTO_LAUNCHERS, PROTO_PARTS, PROTO_STRUCTURE } from "../../data/protomech";
+import { ARTEMIS } from "../../data/bv1";
 import type { ProtoLauncher, ProtoLocation, ProtoStructureRow } from "../../data/protomech";
 import { groupOf } from "../catalog";
 import type { Catalog, EquipmentRow } from "../catalog";
@@ -90,6 +91,30 @@ export function launcherOf(mount: Pick<ProtoMount, "equipmentId">): { kind: stri
 
 /** The tubes a launcher mount has, whole and at least 1; a launcher with none stated is read as one tube. */
 export const tubesOf = (mount: Pick<ProtoMount, "tubes">): number => (mount.tubes !== undefined && Number.isInteger(mount.tubes) && mount.tubes >= 1 ? mount.tubes : 1);
+
+/** Whether the mount is an Artemis IV fire-control system. */
+export const isArtemis = (mount: Pick<ProtoMount, "equipmentId">): boolean => mount.equipmentId !== null && ARTEMIS.ids.includes(mount.equipmentId);
+
+/** A launcher the Artemis IV may serve: an LRM or SRM launcher of a size a standard one comes in (never a Streak SRM). The book says the Artemis goes on "standard missile launchers" (Master Rules,
+ * Revised p. 131) and that a ProtoMech's launcher built by the tube is not a standard-issue one but may be of a standard size (p. 126): our reading is that a size a standard launcher has is one it may serve. */
+export function artemisServes(mount: Pick<ProtoMount, "equipmentId" | "tubes">): boolean {
+  const launch = launcherOf(mount);
+  return launch !== undefined && ARTEMIS.launchers.test(mount.equipmentId ?? "") && (PROTO_LAUNCHER_SIZES[launch.kind] ?? []).includes(tubesOf(mount));
+}
+
+/** The launcher each Artemis IV serves, by the Artemis mount's id: the first launcher of a standard size in its own location that no other Artemis has (each launcher needs its own, p. 131). An Artemis with no
+ * such launcher is not in the map. A ProtoMech holds one in the torso at most beside a launcher (the arms hold 500 kg, the main gun one item), so no link is stored on the record. */
+export function artemisHosts(mounts: readonly ProtoMount[]): Map<string, ProtoMount> {
+  const hosts = new Map<string, ProtoMount>();
+  const claimed = new Set<string>();
+  for (const artemis of mounts.filter(isArtemis)) {
+    const host = mounts.find((m) => !claimed.has(m.id) && m.location === artemis.location && artemisServes(m));
+    if (host === undefined) continue;
+    claimed.add(host.id);
+    hosts.set(artemis.id, host);
+  }
+  return hosts;
+}
 
 /** What a mount is called: a launcher by its tubes ("SRM 3"), anything else by its name. */
 export function mountName(mount: ProtoMount): string {
