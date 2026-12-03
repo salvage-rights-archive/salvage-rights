@@ -33,6 +33,11 @@ describe("the platoon sheet at Level Three", () => {
     const texts = [...container.querySelectorAll("text")].map((t) => t.textContent);
     expect(texts).toEqual(expect.arrayContaining(["12", "+8", "+5"]));
   });
+  it("cites Maximum Tech's p. 40 for an LRM platoon's range table, not the Master Rules page", () => {
+    const { container } = render(<ListedInfantrySheet record={platoon("foot-lrm")} catalog={catalog} />);
+    const titles = [...container.querySelectorAll("text")].map((t) => t.textContent ?? "").filter((t) => t.startsWith("To-hit modifier by range"));
+    expect(titles).toEqual([`To-hit modifier by range in hexes (${MAXIMUM}, p. 40)`]);
+  });
   it("says in its facts the level, the equipment, and the pages of the cost and the Battle Value", () => {
     const facts = listedInfantryFacts(platoon("foot-rifle", {}, { options: ["ecm", "narc"], narc: 2 }), catalog);
     expect(facts.join(" | ")).toContain("Rules level: Level Three");

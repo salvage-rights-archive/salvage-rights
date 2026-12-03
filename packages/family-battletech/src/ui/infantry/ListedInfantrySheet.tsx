@@ -4,7 +4,7 @@
 // sheet truncates it), the leg and swarm tables and the swarm hit location table. Pure: it reads nothing but its props. Paper: white, black ink.
 import { bvLabel } from "../../data/editions";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
-import { asksLevels, listedUnits, rulesetOf } from "../../data/rulesets";
+import { asksLevels, listedLevel, listedUnits, rulesetOf } from "../../data/rulesets";
 import { DEFAULT_LEVEL, levelRow } from "../../rules/levels";
 import type { EditionUnits, PlatoonEntry } from "../../data/master-rules-units";
 import type { Catalog } from "../../rules/catalog";
@@ -137,7 +137,7 @@ export default function ListedInfantrySheet({ record, catalog }: { record: Infan
       ))}
       <text x={x0} y={stripTop + (heavy ? 190 : 160)} fontSize={22} fill={INK}>{`Cross off one box for each trooper lost, from the right. Boxes beyond ${String(start)} are crossed out for this platoon.`}</text>
 
-      <SheetTable x={x0} y={tablesTop} w={700} title={`To-hit modifier by range in hexes (p. ${String(units.platoons.tablesPage)})`} head={["Hex", ...rows.map((_, hex) => String(hex))]} rows={[["Mod", ...rows.map(signed)]]} />
+      <SheetTable x={x0} y={tablesTop} w={700} title={`To-hit modifier by range in hexes (${entry.weapon === "lrm" && units.levelThree !== undefined ? `${units.levelThree.book}, p. ${String(listedLevel("part", `platoon:${entry.id}`, ruleset)?.page ?? 0)}` : `p. ${String(units.platoons.tablesPage)}`})`} head={["Hex", ...rows.map((_, hex) => String(hex))]} rows={[["Mod", ...rows.map(signed)]]} />
       <text x={x0} y={tablesTop + 160} fontSize={22} fill={INK}>A dash is out of range.</text>
 
       <SheetTable x={x0} y={tablesTop + 220} w={500} title={`Leg attacks (p. ${String(legPage)})`} head={["Troopers", "Base to-hit"]} rows={bandRows(units.antiMech.leg.platoon, 28)} />
