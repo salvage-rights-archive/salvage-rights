@@ -166,9 +166,9 @@ describe("the construction rules that differ", () => {
   describe("tonnage (pp. 115-116)", () => {
     const light = (editionId: string, patch: Partial<MechRecord> = {}) => at(editionId, [], patch);
     const says = (tons: number, editionId = EDITION) => rated("weight", light(editionId, { tons })).filter((f) => f.level === "error" && f.message.includes("is not allowed"));
-    it("is 20 to 100 tons in steps of 5: a superheavy or a 15-ton 'Mech is an error citing the book", () => {
+    it("is 20 to 100 tons in steps of 5: a superheavy .Mech is an error citing the book", () => {
       expect(says(105).map((f) => f.cite)).toEqual([{ book: BOOK, page: 116 }]);
-      expect(says(15).map((f) => f.cite)).toEqual([{ book: BOOK, page: 116 }]);
+      expect(says(15)).toEqual([]); // a very light weight is the level check's to name (Level Three, Maximum Tech p. 64), once: review 9, T37
       expect(says(105)[0]?.message).not.toContain("superheavy");
       expect(says(105, "total-warfare")).toEqual([]);
       expect(says(100)).toEqual([]);

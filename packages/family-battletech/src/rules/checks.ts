@@ -133,7 +133,8 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
   const limits = type.tonnage;
   const rules = rulesetOf(record.editionId).rules;
   // Maximum Tech's very light 'Mechs (p. 64): 10 and 15 tons, a Level Three option of a BattleMech.
-  const veryLight = type.id === "mech" && rules?.levelThree?.options.veryLight.tons.includes(record.tons) === true && reachesListed("part", "option:very-light", rulesetOf(record.editionId), record.rulesLevel);
+  // The level check says a very light 'Mech needs Level Three (one finding, not two), so the weight check accepts the tonnage at any level.
+  const veryLight = type.id === "mech" && rules?.levelThree?.options.veryLight.tons.includes(record.tons) === true;
   const standard = (record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0) || veryLight;
   // The edition's book has no superheavy band: its 'Mechs weigh 20 to 100 tons (pp. 115-116).
   const superheavy = type.superheavy === true && rules === undefined;
@@ -1752,7 +1753,8 @@ function optionFindings(record: MechRecord, layout: Layout, catalog: Catalog, ru
   const stemsOf = (m: Mount) => stemOf(m.equipmentId ?? "");
   const rowOfMount = (m: Mount) => (m.equipmentId === null ? undefined : catalog.rowFor(m.equipmentId, record.editionId));
   // The low-tech internal combustion 'Mech (p. 64): not a Clan 'Mech, no jump jets (the mechanical booster is allowed), no cargo bay.
-  if (record.chassis.engine.type === o.ice.engine) {
+  const iceEngine = own(ENGINE_TYPES.types, record.chassis.engine.type) && ENGINE_TYPES.types[record.chassis.engine.type]?.iceMech === true;
+  if (iceEngine) {
     if (record.techBase !== "inner-sphere") out.push(finding("level-three", "error", "Clan technology does not put an internal combustion engine in a BattleMech.", { where: { field: "chassis.engine" }, cite: at(o.ice.page) }));
     const jets = record.mounts.find((m) => o.ice.barred.includes(stemsOf(m)));
     if (jets) out.push(finding("level-three", "error", "A BattleMech with an internal combustion engine may not use jump jets; a mechanical jump booster is allowed.", { where: { mountId: jets.id }, cite: at(o.ice.page) }));
@@ -1762,7 +1764,7 @@ function optionFindings(record: MechRecord, layout: Layout, catalog: Catalog, ru
   for (const m of record.mounts) {
     if (!o.utility.cargoStems.includes(stemsOf(m))) continue;
     if (!utility) out.push(finding("level-three", "error", `${m.name} is for a utility 'Mech; this 'Mech is not one.`, { where: { mountId: m.id }, cite: at(o.utility.page) }));
-    else if (record.chassis.engine.type === o.ice.engine) out.push(finding("level-three", "error", `${m.name} is not for a BattleMech with an internal combustion engine.`, { where: { mountId: m.id }, cite: at(o.utility.page) }));
+    else if (iceEngine) out.push(finding("level-three", "error", `${m.name} is not for a BattleMech with an internal combustion engine.`, { where: { mountId: m.id }, cite: at(o.utility.page) }));
   }
   if (utility) out.push(finding("level-three", "note", `Utility 'Mech: the critical hit table is read with ${String(o.utility.criticalTableAdds)} added, a result of 13 counting as 12; on a 14 the head or a limb is blown off, and 4 critical hit locations are rolled.`, { cite: at(o.utility.page) }));
   // The armless 'Mech (p. 62): no arm armor or equipment.

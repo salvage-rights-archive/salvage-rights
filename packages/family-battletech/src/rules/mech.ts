@@ -307,7 +307,7 @@ export function structureSlotsOf(record: Pick<MechRecord, "tons" | "chassis">): 
 
 /** Heat sinks that cost no tonnage: ten with a fusion engine, and for an IndustrialMech what its engine type gives (TechManual p.71). */
 export function freeHeatSinks(record: Pick<MechRecord, "unitType" | "chassis">): number {
-  if (record.chassis.engine.type === "ice-low-tech") return 0; // a low-tech 'Mech adds all its heat sinks (Maximum Tech p. 64)
+  if (own(ENGINE_TYPES.types, record.chassis.engine.type)?.iceMech === true) return 0; // an internal combustion 'Mech adds all its heat sinks (Maximum Tech p. 64)
   const free = industrialRulesOf(record)?.freeHeatSinks;
   return free === undefined ? HEAT_SINK_RULES.freeWithEngine : (own(free, record.chassis.engine.type) ?? HEAT_SINK_RULES.freeWithEngine);
 }
@@ -435,13 +435,13 @@ export function engineTons(type: string, rating: number, fractional = false): nu
 
 /** Structure weight: a tenth of the tonnage, times the type's factor, rounded up to a half ton; a tripod's is then 10 percent
  * heavier, rounded up to a half ton again (IO:AE printed p.159). null if unknown. */
-export function structureTons(type: string, tons: number, configuration = "biped", utility = false, fractional = false): number | null {
+export function structureTons(type: string, tons: number, configuration = "biped", utilityShare: number | undefined = undefined, fractional = false): number | null {
   const structure = own(STRUCTURE_TYPES.types, type);
   if (!structure || !structureRowOf(tons)) return null;
   // A superheavy 'Mech's structure weighs twice what the type's share of a standard one does (IO:AE printed p.155: 20, 10, 15 and 40 percent).
-  // A utility 'Mech puts a fifth of its tonnage in structure, twice the tenth (Maximum Tech p. 64).
-  const heavy = (tons > SUPERHEAVY.standardMaxTons ? SUPERHEAVY.structure.weightMultiplier : 1) * (utility ? 2 : 1);
-  const exact = tons * STRUCTURE_WEIGHT.fractionOfTons * structure.weightFactor * heavy;
+  // A utility 'Mech allocates a fixed share of its tonnage to internal structure, whatever the type (Maximum Tech p. 64, the share is the edition's data).
+  const heavy = tons > SUPERHEAVY.standardMaxTons ? SUPERHEAVY.structure.weightMultiplier : 1;
+  const exact = utilityShare === undefined ? tons * STRUCTURE_WEIGHT.fractionOfTons * structure.weightFactor * heavy : tons * utilityShare;
   const base = fractional ? Math.round(exact * 100) / 100 : ceilHalf(exact); // fractional accounting keeps the fraction (Maximum Tech p. 57)
   const extra = configurationOf(configuration)?.structureExtra;
   return extra === undefined ? base : ceilHalf(base * (1 + extra));
@@ -634,7 +634,7 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
   const { chassis } = record;
   const lines: WeightLine[] = [];
 
-  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration, record.levelThree?.utility === true, record.levelThree?.fractional === true) });
+  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration, record.levelThree?.utility === true ? rulesetOf(record.editionId).rules?.levelThree?.options.utility.structureShare : undefined, record.levelThree?.fractional === true) });
   const conversion = conversionTons(record);
   if (conversion !== null) lines.push({ label: "Conversion equipment", tons: conversion });
   lines.push({ label: "Engine", tons: engineTons(chassis.engine.type, engineRatingOf(record), record.levelThree?.fractional === true) });
@@ -681,7 +681,7 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
     lines.push({ label: "Power amplifiers", tons: ceilHalf(energyTons * amplifier.share) });
   }
   // A low-tech internal combustion 'Mech carries a ton of power amplifiers for each 10 tons of energy weapons, or part of 10 (Maximum Tech p. 64).
-  if (chassis.engine.type === "ice-low-tech" && energyTons > 0) lines.push({ label: "Power amplifiers", tons: Math.ceil(energyTons / 10) });
+  if (own(ENGINE_TYPES.types, chassis.engine.type)?.iceMech === true && energyTons > 0) lines.push({ label: "Power amplifiers", tons: Math.ceil(energyTons / (rulesetOf(record.editionId).rules?.levelThree?.options.ice.amplifierEvery ?? 10)) });
   // Armored components of the engine and the cockpit (Maximum Tech p. 62): half a ton for each slot, the cockpit a ton.
   const armored = armoredParts(record);
   if (armored.engine) lines.push({ label: "Armored engine", tons: armored.engine.slots * 0.5 });

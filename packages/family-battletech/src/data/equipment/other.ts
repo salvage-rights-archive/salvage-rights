@@ -432,7 +432,7 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       // Electronics and other equipment, pp. 218-219
       { id: "chaff-pod-is", name: "Chaff Pod", tons: 1, slots: 1, type: "PB, E, OS, X", heat: 0, availability: [{ from: 3079 }], prototypeYear: 3069, rulesLevel: "experimental", units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "building"] },
-      { id: "coolant-pod-is", editions: { "master-rules-revised": { pod: false, podCite: { book: "Maximum Tech, Revised", page: 77 } } }, name: "Coolant Pod", tons: 1, slots: 1, type: "PE, OS, X", availability: [{ from: 3079 }], prototypeYear: 3049, rulesLevel: "experimental", units: ["mech", "industrialmech", "aero"] },
+      { id: "coolant-pod-is", editions: { "master-rules-revised": { pod: false, podCite: { book: "Maximum Tech, Revised", page: 77 }, locations: ["LT", "CT", "RT"] } }, name: "Coolant Pod", tons: 1, slots: 1, type: "PE, OS, X", availability: [{ from: 3079 }], prototypeYear: 3049, rulesLevel: "experimental", units: ["mech", "industrialmech", "aero"] },
       // Drone Operating System (table p. 219, rules p. 118): a tenth of the drone unit's weight plus the half-ton sensor system the rules require with it (one item here), one slot, "ES" in both columns (written as 2200). Price: 5,000 plus 10,000 for each ton of the item.
       { id: "drone-operating-system-is", name: "Drone Operating System", aliases: ["Drone OS"], tons: "drone-os-tons", slots: 1, type: "E", availability: [{ from: 2200 }], rulesLevel: "advanced", units: ["mech", "industrialmech", "vehicle", "aero"] },
       { id: "electronic-warfare-equipment-is", name: "Electronic Warfare Equipment", aliases: ["EW Equipment"], tons: 7.5, slots: 4, type: "E", range: [0, 0, 0, 3], availability: [{ from: 3025 }], prototypeYear: 3020, rulesLevel: "experimental", units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "building"], by: { vehicle: { slots: 1, note: "Support vehicle: 4 slots" }, aero: { slots: 1 }, smallcraft: { slots: 1 }, dropship: { slots: 0 }, building: { slots: 1 } } },
@@ -444,7 +444,7 @@ export const OTHER: EquipmentGroup[] = [
       // Electronics and other equipment, pp. 218-219
       // Drone Operating System (table p. 219, rules p. 118): a tenth of the drone unit's weight plus the half-ton sensor system the rules require with it (one item here), one slot, "ES" in both columns (written as 2200). Price: 5,000 plus 10,000 for each ton of the item.
       { id: "drone-operating-system-clan", name: "Drone Operating System", aliases: ["Drone OS"], tons: "drone-os-tons", slots: 1, type: "E", availability: [{ from: 2200 }], rulesLevel: "advanced", units: ["mech", "industrialmech", "vehicle", "aero"] },
-      { id: "coolant-pod-clan", editions: { "master-rules-revised": { pod: false, podCite: { book: "Maximum Tech, Revised", page: 77 } } }, name: "Coolant Pod", tons: 1, slots: 1, type: "PE, OS, X", availability: [{ from: 3079 }], prototypeYear: 3056, rulesLevel: "experimental", units: ["mech", "industrialmech", "aero"] },
+      { id: "coolant-pod-clan", editions: { "master-rules-revised": { pod: false, podCite: { book: "Maximum Tech, Revised", page: 77 }, locations: ["LT", "CT", "RT"] } }, name: "Coolant Pod", tons: 1, slots: 1, type: "PE, OS, X", availability: [{ from: 3079 }], prototypeYear: 3056, rulesLevel: "experimental", units: ["mech", "industrialmech", "aero"] },
     ],
   },
   {
@@ -564,7 +564,7 @@ export const OTHER: EquipmentGroup[] = [
     // Heat sinks of the advanced types (TO:AUE pp.128-129, table p.217). Weight is counted with the chassis heat sinks, as for the rows above.
     defaults: { kind: "heat-sink", cite: { book: TO, page: 217 }, checked: "page", tons: 0 },
     items: [
-      { id: "compact-heat-sink-is", name: "Compact Heat Sink", aliases: ["Compact Heat Sinks", "2 Compact Heat Sinks"], techBase: "inner-sphere", slots: 1, availability: [{ from: 3079 }], prototypeYear: 3058, rulesLevel: "experimental" },
+      { id: "compact-heat-sink-is", editions: { "master-rules-revised": { tons: 1.5 } }, name: "Compact Heat Sink", aliases: ["Compact Heat Sinks", "2 Compact Heat Sinks"], techBase: "inner-sphere", slots: 1, availability: [{ from: 3079 }], prototypeYear: 3058, rulesLevel: "experimental" },
       { id: "laser-heat-sink-clan", name: "Laser Heat Sink", aliases: ["Laser Heat Sinks"], techBase: "clan", slots: 2, availability: [{ from: 3051 }], prototypeYear: 3040, rulesLevel: "advanced" },
     ],
   },
