@@ -40,7 +40,7 @@ test("pick Master Rules, Revised, see a form without a rules level, year or era,
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   await expect(page.getByText("Play and construction: BattleTech Master Rules, Revised Edition (FanPro), FanPro 35000, errata 1 October 2004.")).toBeVisible();
-  await expect(form.getByLabel("Type", { exact: true }).locator("option")).toHaveText(["BattleMech", "OmniMech"]);
+  await expect(form.getByLabel("Type", { exact: true }).locator("option")).toHaveText(["BattleMech", "OmniMech", "Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)"]);
   await expect(form.getByLabel("Tech base").locator("option")).toHaveText(["Inner Sphere", "Clan"]);
   await expect(form.getByLabel("Tonnage").locator("option").first()).toHaveText("20 tons");
   await expect(form.getByLabel("Tonnage").locator("option").last()).toHaveText("100 tons");
@@ -211,4 +211,160 @@ test("a long item name in the critical slots shows whole beside its Actions butt
     expect(slashFirst, `names that start a line with a slash at ${String(width)} px`).toBe(0);
     await noSidewaysScroll(page, `the editor at ${String(width)} px`);
   }
+});
+
+/** Picks the edition on the Classic home and starts a vehicle of the type (an option value such as `vehicle:tracked`); returns the editor's path. */
+async function startVehicleUnderTheEdition(page: Page, name: string, type: string, tons: string, omni = false): Promise<string> {
+  await page.goto(HOME);
+  await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
+  const form = page.getByRole("form", { name: "Build a new one" });
+  await form.getByLabel("Name").fill(name);
+  await form.getByLabel("Type", { exact: true }).selectOption(type);
+  await form.getByLabel("Tonnage").fill(tons);
+  if (omni) await form.getByLabel(/^Omni/).check();
+  await form.getByRole("button", { name: "Start building" }).click();
+  await expect(page.getByRole("heading", { level: 1, name })).toBeVisible();
+  const url = new URL(page.url());
+  return `${url.pathname.replace(/^\/salvage-rights/, "")}${url.search}`;
+}
+
+const BOOK = "BattleTech Master Rules, Revised Edition (FanPro)";
+
+test("pick the edition, build a tracked tank and a VTOL with BV1 and the book's cost cite, and open the tank's sheet", async ({ page }) => {
+  test.setTimeout(150_000);
+  await page.goto(HOME);
+  await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
+  const form = page.getByRole("form", { name: "Build a new one" });
+  // The seven types the book builds, in a group of their own, and a form with no rules level, year or era.
+  await expect(form.locator('optgroup[label="Vehicles (opens the vehicle editor)"] option')).toHaveText(["Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)"]);
+  for (const label of ["Rules level", "Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
+
+  await startVehicleUnderTheEdition(page, "Anvil", "vehicle:tracked", "40");
+  await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
+  for (const label of ["Rules level", "Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
+  await expect(page.getByLabel("Tech base").locator("option")).toHaveText(["Inner Sphere", "Clan"]);
+  await page.getByLabel("Armor tons").fill("5");
+  await page.getByLabel("Front armor").fill("30");
+  await page.getByRole("button", { name: "Add equipment" }).click();
+  const picker = page.getByRole("dialog");
+  await expect(picker.getByLabel("Show everything")).toHaveCount(0);
+  await picker.getByLabel("Search by name").fill("medium laser");
+  await picker.getByRole("button", { name: /^Medium Laser/ }).first().click();
+  await expect(page.getByRole("button", { name: /^Remove Medium Laser/ })).toBeVisible();
+  const figures = page.getByRole("region", { name: "BV1 (Battle Value 1) and cost" });
+  await expect(figures).toContainText(/BV1 \d/);
+  await figures.getByRole("button", { name: "Show the steps" }).click();
+  await expect(figures).toContainText(`${BOOK}, p. 150`);
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  await page.getByRole("link", { name: "Record sheet" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Anvil record sheet");
+  const sheet = page.getByRole("img", { name: "Anvil record sheet" });
+  await expect(sheet.locator("text", { hasText: "Master Rules, Revised (FanPro 35000)" })).toBeVisible();
+  await expect(sheet.locator("text", { hasText: /^BV1$/ })).toBeVisible();
+
+  // A VTOL: no turret, a rotor of at most 2 armor points.
+  await startVehicleUnderTheEdition(page, "Kite", "vehicle:vtol", "20");
+  await expect(page.getByLabel(/^Turret/)).toHaveCount(0);
+  await expect(page.getByText("A rotor holds 2 points at most.")).toBeVisible();
+  await page.getByLabel("Armor tons").fill("3");
+  await page.getByLabel("Rotor armor").fill("2");
+  await expect(page.getByRole("region", { name: "BV1 (Battle Value 1) and cost" })).toContainText(/BV1 \d/);
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  await page.goto(HOME);
+  await expect(page.getByRole("link", { name: "Open Anvil" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Open Kite" })).toBeVisible();
+});
+
+test("build an OmniVehicle under the edition with a Prime, compare it, and see the book's turret and cost rules", async ({ page }) => {
+  test.setTimeout(150_000);
+  await startVehicleUnderTheEdition(page, "Pod", "vehicle:tracked", "40", true);
+  await expect(page.getByRole("tab", { name: "Base" })).toBeVisible();
+  await expect(page.getByRole("tab", { name: "Prime (Primary)" })).toHaveAttribute("aria-selected", "true");
+  // The base: a turret with a capacity, from which its weight is fixed (a 2-ton turret holds 20 tons, p. 129).
+  await page.getByRole("tab", { name: "Base" }).click();
+  await page.getByLabel(/^Turret/).check();
+  await page.getByLabel("Turret capacity").fill("20");
+  await expect(page.getByText("The turret weighs a tenth of it, up to the half ton: 2 tons.")).toBeVisible();
+  await expect(page.getByRole("region", { name: "Pod space and cost" })).toContainText(`The base has no BV1: it is not a legal unit until a configuration fills its pods (${BOOK}, p. 129).`);
+  await page.getByRole("tab", { name: "Prime (Primary)" }).click();
+  await page.getByRole("button", { name: "Add equipment" }).click();
+  await page.getByLabel("Search by name").fill("medium laser");
+  await page.getByRole("button", { name: /^Medium Laser/ }).first().click();
+  await expect(page.getByRole("button", { name: /^Remove Medium Laser/ })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Pod space" })).toBeVisible();
+  await page.getByRole("button", { name: "Compare configurations" }).click();
+  await expect(page.getByRole("table").getByRole("rowheader", { name: "BV1" })).toBeVisible();
+  await expect(page.getByText("Cost has no Omni factor: the book prints none (p. 150).")).toBeVisible();
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  await page.goto(HOME);
+  await expect(page.getByText(/OmniVehicle, 40 tons, 1 configuration/)).toBeVisible();
+});
+
+test("copy a tank to Total Warfare and back, from the saved list and from the editor", async ({ page }) => {
+  test.setTimeout(150_000);
+  // A new vehicle is saved as it is made, so there is nothing to save.
+  await startVehicleUnderTheEdition(page, "Relay Tank", "vehicle:tracked", "40");
+  await page.goto(HOME);
+  const row = page.getByRole("listitem").filter({ hasText: "Relay Tank" });
+  await row.getByRole("button", { name: "Copy to another edition: Relay Tank" }).click();
+  const dialog = page.getByRole("dialog", { name: /^Copy Relay Tank to another edition$/ });
+  await expect(dialog.getByLabel("Copy to")).toBeFocused();
+  await expect(dialog.getByLabel("Copy to").locator("option")).toHaveText(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual"]);
+  await dialog.getByLabel("Copy to").selectOption("total-warfare");
+  await expect(dialog.getByRole("list", { name: "What Total Warfare / TechManual does not have" })).toContainText("A year");
+  const results = await new AxeBuilder({ page }).analyze();
+  expect(results.violations, "the vehicle copy dialog").toEqual([]);
+  await dialog.getByRole("button", { name: "Make the copy" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Relay Tank (copy)");
+  await expect(page.getByLabel("Rules level")).toBeVisible();
+  await expect(page.getByLabel("Year", { exact: true })).toBeVisible();
+  await expect(page.getByText("Copy notes")).toBeVisible();
+
+  // And back, from the editor: the copy under Total Warfare is saved, so the button is enabled.
+  await page.getByRole("button", { name: "Copy to another edition" }).click();
+  const back = page.getByRole("dialog", { name: /^Copy Relay Tank \(copy\) to another edition$/ });
+  await back.getByLabel("Copy to").selectOption("master-rules-revised");
+  await back.getByRole("button", { name: "Make the copy" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Relay Tank (copy) (copy)");
+  await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
+  for (const label of ["Rules level", "Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
+});
+
+test("the vehicle screens under the edition have no axe violations in either theme and do not scroll sideways at 320 px", async ({ page }) => {
+  test.setTimeout(240_000);
+  const editor = await startVehicleUnderTheEdition(page, "Scan Tank", "vehicle:tracked", "40");
+  await page.getByLabel("Armor tons").fill("5");
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  const sheet = editor.replace("vehicle-editor", "vehicle-sheet");
+  const home = `${CLASSIC}/home`;
+  for (const theme of ["Light", "Dark"] as const) {
+    await chooseTheme(page, theme);
+    for (const path of [home, editor, sheet]) {
+      await page.goto(`${DEV}${path}`);
+      await scan(page, theme, path);
+    }
+    await page.goto(`${DEV}${editor}`);
+    await page.getByRole("button", { name: "Add equipment" }).click();
+    await expect(page.getByRole("dialog")).toBeVisible();
+    await scan(page, theme, "the vehicle equipment picker");
+    await page.keyboard.press("Escape");
+    await page.getByRole("button", { name: "Copy to another edition" }).click();
+    await expect(page.getByRole("dialog")).toBeVisible();
+    await scan(page, theme, "the vehicle copy dialog");
+    await page.keyboard.press("Escape");
+  }
+  await page.setViewportSize({ width: 320, height: 700 });
+  for (const path of [home, editor, sheet]) {
+    await page.goto(`${DEV}${path}`);
+    await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await noSidewaysScroll(page, path);
+  }
+  await page.goto(`${DEV}${home}`);
+  await page.getByRole("button", { name: "Copy to another edition: Scan Tank" }).click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await noSidewaysScroll(page, "the vehicle copy dialog at 320 px");
 });
