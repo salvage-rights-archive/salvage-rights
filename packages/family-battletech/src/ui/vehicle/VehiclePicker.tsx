@@ -2,7 +2,7 @@
 // vehicles, at its rules level, tech base and time), sorted into the Classic groups, each a disclosure over its list.
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { equipmentLevel, levelRow, DEFAULT_LEVEL } from "../../rules/levels";
-import { groupOf, groupRank } from "../../rules/catalog";
+import { groupOf, groupRank, podMountable } from "../../rules/catalog";
 import type { Catalog, EquipmentRow, GroupKey } from "../../rules/catalog";
 import { datesText } from "../../rules/time";
 import { itemFacts } from "../../rules/vehicle/vehicle";
@@ -24,9 +24,10 @@ export interface PickerSource {
   everythingHint?: string;
 }
 
-export function vehiclePickerSource(record: VehicleRecord, catalog: Catalog): PickerSource {
+/** `podsOnly`: a configuration of an OmniVehicle is offered only what a pod may carry (the rows without `pod: false`). */
+export function vehiclePickerSource(record: VehicleRecord, catalog: Catalog, podsOnly = false): PickerSource {
   return {
-    offered: (everything, keep) => offeredEquipment(record, catalog, everything, keep),
+    offered: (everything, keep) => offeredEquipment(record, catalog, everything, keep).filter((row) => !podsOnly || podMountable(row)),
     describe: (row) => {
       const facts = itemFacts({ id: "trial", equipmentId: row.id, name: row.name, location: "body" }, record, catalog);
       const size = facts.tons === null ? "weight not known for a vehicle" : row.kind === "ammunition" ? `${plural(1, "slot")}, any weight from ${row.id.includes("machine-gun") || row.id.includes("nail") ? "half a ton" : "a ton"}` : `${plural(facts.tons, "ton")}, ${plural(facts.slots, "slot")}`;

@@ -265,6 +265,11 @@ export function applyEditToDoc<R extends { id: string; editionId: string }, Ch e
   return selected === BASE ? family.applyBaseEdit(chassis, edited, catalog) : family.applyConfigurationEdit(chassis, selected, edited);
 }
 
+/** A copy of a chassis in the same edition: a new id and "(copy)" after its name; everything else, the OFFICIAL marks too, is as it was. */
+export function duplicateChassis<Ch extends AnyChassis>(chassis: Ch, newId: () => string = defaultId): Ch {
+  return { ...structuredClone(chassis), id: newId(), name: { ...chassis.name, chassis: copyName(chassis.name.chassis) } };
+}
+
 /**
  * A copy of a chassis under another edition: a new id, "(copy)" after its name, no OFFICIAL mark or import baseline on the chassis or any
  * configuration, and the year, era and level the target has no use for left off (`fitToEdition`). `lacks` is what the base or any configuration

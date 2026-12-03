@@ -8,27 +8,18 @@ import { vehicleCost } from "./cost";
 import { newVehicleChassis, turretLoad, vehicleChassisWithDefaults, vehicleOmni, vehiclePodSpace } from "./omni";
 import type { VehicleChassis } from "./omni";
 import { newVehicleRecord, slotTally, turretTons, vehicleTally, withDefaults } from "./vehicle";
+import { HEPHAESTUS_FIXED, hephaestusChassis, hephaestusPrime, mountOf } from "./fixtures";
 import type { VehicleMount, VehicleRecord } from "./vehicle";
 
 const catalog = await loadCatalog();
 
-// The book's Hephaestus (TechManual pp. 99-108, 285; Battle Value v4.1, worked example): a 30-ton Clan hover vehicle, Cruising 8 (rating 240 less the 130 suspension factor = 110, a
-// 6-ton engine), lift equipment 3 t, controls 1.5 t, structure 3 t, 5 tons of Clan ferro-fibrous armor (96 points), and a turret of 0.5 t (a tenth of the 5 t it may hold). 11 tons are
-// left; Michael fixes a Clan active probe (1 t, 1 slot) and 4 tons of cargo (1 slot) in the body, leaving 6 tons and 8 of the 10 item slots (11 less the armor's 1) for pods. The Prime puts
-// 2 Clan medium pulse lasers (4 t, 2 slots) and a Clan TAG (1 t, 1 slot) in the turret, which is at its 5 t, and a Clan ECM suite (1 t, 1 slot) in the body: 6 tons and 4 slots.
-const mount = (id: string, equipmentId: string, location: string, amount?: number): VehicleMount => ({ id, equipmentId, name: equipmentId, location, ...(amount === undefined ? {} : { amount }) });
-const FIXED = ["probe", "cargo"];
-const hephaestusPrime = (): VehicleRecord => ({
-  ...newVehicleRecord({ id: "heph", chassis: "Hephaestus", model: "Prime", year: 3060, motive: "hover", tons: 30, cruise: 8, techBase: "clan" }),
-  turret: true,
-  armor: { type: "ferro-fibrous-clan", tons: 5, points: { f: 20, l: 20, r: 20, b: 18, t: 18 } },
-  mounts: [mount("probe", "active-probe-clan", "body"), mount("cargo", "cargo-standard-clan", "body", 4), mount("l1", "medium-pulse-laser-clan", "t"), mount("l2", "medium-pulse-laser-clan", "t"), mount("tag", "tag-clan", "t"), mount("ecm", "ecm-suite-clan", "body")],
-});
 const ids = () => {
   let n = 0;
   return () => `c${String(++n)}`;
 };
-const hephaestus = (): VehicleChassis => vehicleOmni.split(hephaestusPrime(), FIXED, ids(), catalog);
+const hephaestus = (): VehicleChassis => hephaestusChassis(catalog, ids());
+const mount = mountOf;
+const FIXED = HEPHAESTUS_FIXED;
 const primeOf = (chassis: VehicleChassis) => vehicleOmni.resolve(chassis, chassis.primaryId)!;
 const said = (record: VehicleRecord, check: string) => checkVehicle(record, catalog).filter((f) => f.check === check);
 const withPods = (chassis: VehicleChassis, mounts: VehicleMount[], heatSinks?: number): VehicleChassis => ({
