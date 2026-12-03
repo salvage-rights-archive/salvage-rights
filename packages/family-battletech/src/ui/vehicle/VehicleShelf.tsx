@@ -1,10 +1,11 @@
 // The vehicles saved on this device, listed on the Classic home beside the 'Mechs: each opens in the vehicle editor or its record sheet. An OmniVehicle chassis is one row
 // that opens to its configurations (the shared rows of ui/editor/ConfigurationRows.tsx), each with its own Battle Value and cost.
 import { useCallback, useEffect, useRef, useState } from "react";
+import type { ChangeEvent } from "react";
 import { Link, useNavigate } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
-import { copyState, copyTargets } from "../../rules/copy-edition";
+import { copyState, copyTargets, fitToEdition } from "../../rules/copy-edition";
 import type { Lack } from "../../rules/copy-edition";
 import { duplicateChassis } from "../../rules/omni-core";
 import { copyVehicleChassisToEdition, copyVehicleToEdition } from "../../rules/vehicle/copy";
@@ -16,9 +17,9 @@ import type { VehicleChassis } from "../../rules/vehicle/omni";
 import { motiveRowOf } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { ConfigurationRows } from "../editor/ConfigurationRows";
-import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
+import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, fileGame, wrongGameMessage } from "../storage";
 import { VEHICLE_EDITOR, VEHICLE_SHEET, vehicleEditorHref, vehicleSheetHref } from "./routes";
-import { openVehicleStorage } from "./storage";
+import { fromVehicleFile, openVehicleStorage } from "./storage";
 import type { VehicleEntry, VehicleStorage } from "./storage";
 import { VehicleOfficialBadge } from "./VehicleOfficial";
 import { bvHint, bvLabel, editionName } from "../../data/editions";
@@ -26,6 +27,8 @@ import { vehicleBookOf } from "./book";
 import { COPY_FAILED, makeVehicleCopy } from "./edit";
 import type { MadeCopy } from "./edit";
 
+/** The most a vehicle file may be: a vehicle or a chassis with its configurations is far smaller, as a 'Mech file is. */
+const MAX_IMPORT_BYTES = 1024 * 1024;
 const CATALOG_FAILED = "We could not load the equipment list, so the copy cannot be made. Try again.";
 
 /** The saved unit the copy dialog is open for: a vehicle, or an OmniVehicle chassis with its configurations. */
@@ -134,12 +137,56 @@ export default function VehicleShelf() {
     void navigate(vehicleEditorHref(made.id), { state: copyState(editionId, targetEditionId, made.lacks) });
   };
 
-  if (entries.length === 0 && problem === "") return null;
+  /**
+   * Reads a vehicle file, a plain vehicle or an OmniVehicle chassis as Export makes them, and saves it fitted to its own edition (no year, era or level where the edition has none), as a 'Mech import is.
+   * A design whose id is already saved is added as a new one. A file that is too large, not JSON, another game's or not a vehicle is refused with a message, and nothing is saved.
+   */
+  const upload = async (event: ChangeEvent<HTMLInputElement>) => {
+    const input = event.target;
+    const chosen = input.files?.[0];
+    if (!chosen || !storage) return;
+    setStatus("");
+    setProblem("");
+    let message = "";
+    if (chosen.size > MAX_IMPORT_BYTES) message = "That file is too large to be a vehicle file.";
+    else {
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(await chosen.text());
+      } catch {
+        message = "That file is not a vehicle file.";
+      }
+      message ||= wrongGameMessage("classic", fileGame(parsed)) ?? "";
+      if (!message) {
+        const result = fromVehicleFile(parsed);
+        if (!result.ok) message = result.message;
+        else {
+          try {
+            const taken = new Set((await storage.list()).map((e) => e.id));
+            if ("chassis" in result) {
+              await storage.saveChassis(fitToEdition(taken.has(result.chassis.id) ? { ...result.chassis, id: crypto.randomUUID() } : result.chassis));
+              setStatus("OmniVehicle imported.");
+            } else {
+              await storage.save(fitToEdition(taken.has(result.record.id) ? { ...result.record, id: crypto.randomUUID() } : result.record));
+              setStatus("Vehicle imported.");
+            }
+            setEntries(await storage.list());
+          } catch {
+            setStatus("");
+            message = STORAGE_WRITE_FAILED;
+          }
+        }
+      }
+    }
+    if (message) setProblem(message);
+    input.value = "";
+  };
+
   return (
     <section className="bt-section" aria-labelledby="bt-vehicles">
       <h2 id="bt-vehicles">Your vehicles</h2>
       {entries.some((entry) => entry.record ?? entry.chassis) && <p className="bt-hint">{bvHint(entries.map((entry) => entry.record?.editionId ?? entry.chassis?.editionId), "vehicle")}</p>}
-      <div role="status">{status}</div>
+      {entries.length > 0 && <div role="status">{status}</div>}
       {problem !== "" && (
         <p role="alert" className="bt-problem">
           {problem}
@@ -252,6 +299,22 @@ export default function VehicleShelf() {
           );
         })}
       </ul>
+      <div className="bt-field">
+        <label htmlFor="bt-vehicle-file">Import a vehicle file</label>
+        <input
+          id="bt-vehicle-file"
+          type="file"
+          accept="application/json,.json"
+          aria-describedby="bt-vehicle-file-hint"
+          disabled={!storage}
+          onChange={(event) => {
+            void upload(event);
+          }}
+        />
+        <p id="bt-vehicle-file-hint" className="bt-hint">
+          One vehicle or OmniVehicle, as Export makes it. Designs whose id you already have are added as new ones.
+        </p>
+      </div>
       {confirming && (
         <div
           className="bt-confirm"
