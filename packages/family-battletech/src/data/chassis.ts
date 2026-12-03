@@ -1318,8 +1318,6 @@ export interface OmniRules {
   fixed: { part: string; rule: string; cite: Cite }[];
   /** What a configuration alone may carry or change. */
   pod: { part: string; rule: string; cite: Cite }[];
-  /** Custom bodies a later design offers at its own level (a fan-made OmniLAM): data rows that `mechOmni.allowed` will read. None today. */
-  custom?: { body: string; level: RulesLevel }[];
   checked: Checked;
 }
 /**

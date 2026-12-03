@@ -9,6 +9,7 @@ import type { Edition } from "../data/editions";
 import { asksLevels, buildsUnitType, familyOffered, lendsStarLeague, namesEras, partListed, rowOffered, rulesetOf } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog } from "./catalog";
+import { copyName, fitToEdition, unclaim } from "./edition-fit";
 import { lowestLevelFor, levelAtLeast, levelRow } from "./levels";
 import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive } from "./mech";
 import type { MechRecord } from "./mech";
@@ -16,6 +17,9 @@ import { mechOmni, resolveAll, resolveBase } from "./omni";
 import type { OmniChassis } from "./omni";
 import { copyChassisToEdition as copyChassisCore } from "./omni-core";
 import { own } from "./walk";
+
+// The three pieces every family's copy shares live in rules/edition-fit.ts; they are exported from here too, for the callers that always took them from this module.
+export { copyName, fitToEdition, unclaim };
 
 /** One thing the target edition does not have: `what` names it. `why` is there only where it says something the dialog's heading ("does not have the following") does not. */
 export interface Lack {
@@ -30,9 +34,6 @@ export interface ChassisCopy {
   chassis: OmniChassis;
   lacks: Lack[];
 }
-
-/** A name with "(copy)" after it: on its own where the name is empty or blank, so a name read with a space between its parts never shows a doubled or a trailing space. */
-export const copyName = (name: string): string => (name.trim() === "" ? "(copy)" : `${name.trim()} (copy)`);
 
 /** The editions a unit of `editionId` and of unit type `family` ("mech", "omnimech", "vehicle"...) may be copied to: every offered edition but its own that builds the family. */
 export const copyTargets = (editionId: string, family: string): Edition[] => offeredEditions().filter((edition) => edition.id !== editionId && buildsUnitType(edition.id, family));
@@ -118,35 +119,6 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
     }
   }
   return out;
-}
-
-type Dated = { year?: number | null; era?: string; rulesLevel?: MechRecord["rulesLevel"] };
-/** A record of any family that is built under an edition: it has the edition's id and the fields the edition may leave off (a 'Mech, an OmniMech chassis with its configurations, a vehicle). */
-type Fittable = Dated & { editionId: string; configurations?: Dated[] };
-
-function fitOne(unit: Dated, ruleset: Ruleset, whole: boolean): void {
-  if (!namesEras(ruleset)) {
-    if (unit.year !== undefined) unit.year = null;
-    delete unit.era;
-  }
-  if (!asksLevels(ruleset) && (whole || unit.rulesLevel !== undefined)) unit.rulesLevel = "standard";
-}
-
-/** A unit's year, era and level as its own edition reads them: where the edition names no eras it has no year and no era, and where the edition asks no levels it is Standard. A unit
- * the edition does not change is left as it is. An OmniMech chassis is read the same, each configuration with it. It changes the unit it is given and returns it. The copy to another
- * edition, every import and a new unit all pass through here, so no unit under such an edition carries a year, an era or a level it has no use for. */
-export function fitToEdition<T extends Fittable>(unit: T): T {
-  const ruleset = rulesetOf(unit.editionId);
-  fitOne(unit, ruleset, true);
-  for (const configuration of unit.configurations ?? []) fitOne(configuration, ruleset, false);
-  return unit;
-}
-
-/** What the copy does not carry of the source's own claims: the OFFICIAL mark is the player's statement about that design and does not follow a copy, and the import baseline (what
- * "changed since import" compares with) is the design as imported, which the copy no longer is. The source's own figures stay. */
-export function unclaim(unit: { official?: unknown; source?: { baseline?: unknown } }): void {
-  delete unit.official;
-  if (unit.source) delete unit.source.baseline;
 }
 
 /** Whether the target dates its equipment, asks a year above Introductory, and the copy has none: said as a lack so the player sets one. */

@@ -146,10 +146,9 @@ export const OMNI_VEHICLE_FIGURES = {
   turretCapacity: 10,
   /** Ammunition does not count against it (p. 108). */
   turretCountsAmmo: false,
-  pages: { base: 95, turret: 108, heatSinks: 104, sheet: 109, alternate: 20, cost: 285, baseCost: 282, armor: 106, controls: 103, lift: 102, engine: 101, structure: 99 },
+  /** The pages the checks cite: the base (p. 95), the turret (p. 108), heat sinks (p. 104), what may be Omni (p. 20), the Primary and Alternate (p. 20) and the structure (p. 99). */
+  pages: { base: 95, turret: 108, heatSinks: 104, allowed: 20, alternate: 20, structure: 99 },
 } as const;
-/** Tactical Operations: Advanced Units and Equipment, printed page 87: the Omni (modular) technology rule that bars armor, among other parts, from pods. */
-export const TO_POD_BAR: BookPage = { book: TO, page: 87 };
 
 /** BV (v4.1 replacement pages, "Calculating Vehicle BV"). */
 export const VEHICLE_BV = {
