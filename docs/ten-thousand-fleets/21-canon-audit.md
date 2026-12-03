@@ -2568,7 +2568,7 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
 
-## 68. Chapter 92 (Morena), checked
+## 68. Chapter 92 (Reunion), checked
 
 13 August 2848, Pinnacle Station down to San Teodoro and the academy. The arrival chapter, and the first one in the sweep with the new intake in it.
 
@@ -2609,3 +2609,47 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 3. Whether Lady Ren gets thrusters for the zero-g track — `22-`, Cassie's row.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
+
+## 69. Chapter 93 (Dead Worlds), checked
+
+13 August 2848, Academy Hill, Vidako — the same afternoon as ch. 92, from the tarmac to room 207. Arc's POV.
+
+**What it establishes.**
+
+- **K2-155d** (`11-` §2). A red dwarf just under three hundred light years out, liquid water, one and a half g's, and a dead industrial civilisation thirteen thousand years old.
+- **The dead and the Na'xir** (`11-` §10, `06-` §8). A date that coincides with the first mention of the Na'xir in LeShaii texts, and nothing more than that.
+- **The Na'xir origin** (`11-` §10, `06-` §8). The fleet does not know where they come from; the ark-fleets would have to find out, and a gate would have to be built and held.
+- **The marine buildup** (`06-` §1, `12-` §1). New senate signing terms, half a million more marines, a regenerative retrovirus for each, six weeks against a pilot's four years.
+- **The class of forty-five** (`12-` §1, `22-`). Three drummed out, and one class worth more than half a carrier complement.
+- **The buy-out** (`11-` §10). A standing offer to buy academy graduates out of ducal guards.
+- **Portable grav-generators** (`07-` §3). Expensive, and they change weight rather than mass.
+- **The regenerative retrovirus** (`07-` §4). Every marine's signing bonus.
+- **A deployment rate** (`08-` §6). Ten merits a day in the field, eighty days on world.
+- **K2-155d's life** (`13-`). Lichen, moss, bacteria, weeds, fish, insects, and the radiotrophic fungi at every ruin.
+- **The miniatures** (`22-`). Beecher's Kestrel and the Revenant Wolf, both carrying the ace of spades.
+
+**Matched already, and left alone.** K2-155d and the crates (`11-` §2, ch. 92); Milla's dig (`22-`, ch. 80); merits and the thousand-merit price (`08-`); Seung and the infirmary (`22-`); Tycho Hall and room 207 (`12-` §6); the four systems (`11-` §1, `06-` §1); the ark-fleets (`12-` §8); Pronghorns and marine platoons (`12-` §1); the E variants (`21-`, ch. 80); the ace of spades (`07-`, ch. 80).
+
+**Judgement calls.**
+
+1. **Ch. 92's title in the log and §68 is corrected to *Reunion*.** The capture's own heading for the chapter is "92: Reunion"; "Morena" was the working name the sweep began with, and it now matches the source like every other entry.
+2. **The dead city is not identified with the Na'xir.** C'rise's line puts the structures "around the same time our earliest texts first mention the Na'xir", which dates them and says nothing about who they were. `11-` §2 records the coincidence in her own words and `11-` §10 keeps the identification open rather than reaching for the obvious guess.
+3. **The atlas was corrected, not extended.** `17-atlas.md` labelled Shaii'veth "Na'xir home", which cannot stand against a chapter in which the fleet admits it does not know where the Na'xir come from, and against ch. 91, where Shaii'veth is the LeShaii home world still holding. The row now reads "LeShaii home world" and §8 says why it changed.
+4. **The half-million is scuttlebutt, the signing terms are law.** The chapter has Cal say the senate "approved new signing terms" and the number as "scuttlebutt", so `06-` §1 keeps the distinction instead of reporting the total as an establishment figure.
+5. **The forty-five are recorded as a class, not as graduates.** Pika's line puts every first-class cadet at the front "as soon as they graduate in May"; the count is of the class and `12-` does not turn it into a commissioning figure.
+6. **The three who were drummed out are named as the chapter names them.** Radecki, Naku and Kitree Red Crest, from forty-eight to forty-five; the Naku/Nalu/Balu split already recorded in `22-` is untouched by this line.
+7. **Milla's retrovirus is filed as her choice, not as a statted package.** She names hand-eye coordination and Seung as the clinician; `07-`'s statted *enhanced-coordination* genemod is a different thing in the rules, and the docs do not equate them.
+8. **The 800 merits corroborate the thousand-merit price and add a rate.** Eighty days at ten a day is arithmetic the chapter does itself; `08-` §6 records it as the field rate and notes that Arc's "getting close" counterfactual is a cadet's estimate against a ledger that still leaves hundreds to find.
+9. **The grav-generator entry is Cassie's engineering, not a new rule.** Weight is not mass in the chapter's own sentence, and `07-` records it as the reason the tarmac still runs forklifts rather than as a change to how loads are moved.
+10. **The E variants are corroborated as presets.** Ch. 93 has "the academy's got the new E variants programmed into the computers", which is the reading `21-` took from ch. 80, so no new machine was invented.
+11. **The ace of spades now has a second chapter and still no meaning.** Ch. 93 shows it on two painted miniatures — Marlowe's machine and Beecher's — and Rixey reads it as an ace's mark. That supports the reading without explaining it, so the question in `07-` stays open.
+12. **Milla's forecast about Vogel is recorded as Milla's.** "This is gonna make Vogel's career… she's gone from the academy by next year" is a cadet's guess; the cast row keeps what the capture later establishes and adds nothing here.
+13. **The setting line was read as a location, not a change of scene.** "Academy Hill, Vidako" with the same 13 August date continues ch. 92's day, which is why the log calls it the same afternoon.
+
+**Open, and where each one now lives.**
+
+1. Who the dead of K2-155d were, and whether they are the Na'xir — `11-` §10, `06-` §8.
+2. Where the Na'xir come from — `11-` §10, `06-` §8.
+3. Whether anyone takes the ducal-guard buy-out — `11-` §10.
+
+**Not added.** The author's note, the *Chaos Disciples* advertisement, the mech link, and the dramatis personae's annotations.

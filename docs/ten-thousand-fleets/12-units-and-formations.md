@@ -33,6 +33,14 @@ fifth the mech forces spread throughout the entire fleet" — so the Imperial Fl
 all. That is an inference from two of his numbers rather than a stated establishment, and it is the only
 order-of-magnitude figure the sweep has for the fleet's 'Mech strength.
 
+**A class, and what it is worth (ch. 93).** The first class is **forty-five** — forty-eight before Radecki, Naku
+and Kitree Red Crest were drummed out — and Cal Madine's figure for it is that "one class is more than half of a
+carrier complement, by itself", spread out to bring squads and wings back up to full strength. Against that the
+senate's new marine terms aim at **half a million** more at **six weeks** of training each, where a pilot takes
+**four years**; a **Pronghorn** carries a squad, which is Rixey's answer to Arc's objection that marines cannot
+stand against Na'xir infantry. The same scene has the academy's **E variants programmed into the computers** for
+pod time, which is the loadout-preset reading of ch. 80 rather than new machines.
+
 ## 2. Fleet formations
 
 | Formation | Notes | Ch. |

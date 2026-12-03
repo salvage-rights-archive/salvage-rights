@@ -3983,7 +3983,7 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 
 **Not added.** The author's note (Patreon at chapter 111, the Guild Mage volume seven release, and the design note on old and new technology coexisting — grav-generators on core worlds, among the rich, in new fleet equipment and where the Imperium has subsidised development), the advertisement, and the dramatis personae's annotations — "Thoroughly kissed.", "Doing the kissing.", "S-M-R-T.", "Has been tutored by Arc all summer.", "Son of Algae farmers, which is just as nasty as it sounds.", "Amused by all this nonsense.", "Nominal leader of the Zuran contingent of cadets."
 
-## Chapter 92 — Morena
+## Chapter 92 — Reunion
 
 **Stated.** 13 August 2848, Pinnacle Station down to San Teodoro and the academy — the arrival, and the first chapter of the sweep with the new intake in it.
 
@@ -4021,3 +4021,45 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open, filed where the docs keep them.** What the K2-155d crates hold, since the chapter stops at the question (`11-` §10). Who tries the senator, on what charges and with what verdict — advanced again and still unanswered (`11-` §10). And whether Cassie puts thrusters on Lady Ren to reach the zero-g track, which she is only thinking about (`22-`).
 
 **Not added.** The author's note (Patreon at chapter 112, the Discord, the mech-stat link, and the pleasure of writing cadets younger than the main cast), the advertisement, and the dramatis personae's annotations — "Back among friends.", "Has plans for the annual lake march.", "Mostly went through it, though she did get to keep her hair...", "Finds the sky quite disturbing.", "Politicking.", "Now in charge of a whole detail.", "L337 H4X0R.", "Thinks they're just gonna let him wander around lost... lol", "Had an exciting summer vacation.", "Amused by reactions."
+
+## Chapter 93 — Dead Worlds
+
+**Stated.** 13 August 2848, Academy Hill, Vidako — the same afternoon as ch. 92, from the tarmac where the crates are stacked to room 207 in Tycho Hall. Arc's POV.
+
+**K2-155d.** **Milla Cieszyński** unfolds a tablet and explains the world she spent the summer on: a **red dwarf** with a three-planet system "just under three-hundred light years from Terra", **liquid water** at close to Terran temperature, and the reason nobody settled it — **one and a half g's**, more mass than Vidako even before the Alu'kan hauled rock into orbit to make **Chel**. "It isn't worth it to try mass lifting; better to just crack them open and make a ring," Cassie says, "but most humans haven't exactly warmed up to the Alu'kan way of doing things yet." Milla weighed a hundred and ten kilos there and spent as much time in a mech as she could to spare her back.
+
+**The dig.** The sky is pink, red and orange under a red sun; the rock has arches, columns and striated shapes that were once under an ocean, and dark patches that are **lichen**. "Indigenous flora and fauna… Nothing too advanced. Lichen, moss, bacteria, some weeds, fish, insects." Then the site: a bay that looks like a meteor crater and is not, with **regular spires** rising from the shore. "Not human," Milla says. "We dated some of the metal we found… The structures are **thirteen thousand years old**… built before the earliest human cities." C'rise supplies the date's other end — "Around the same time our earliest texts first mention the Na'xir" — while watching the crates being loaded rather than the tablet.
+
+**What it means.** Bones for **Vogel** to grind for DNA, tools, and ruins around craters on every continent, each ringed by **radiotrophic fungi**. Arc's reading is the expedition's: "You think these people nuked themselves into extinction?" Milla nods. Thirteen thousand years is long enough for the radiation to fall to safe levels, and they monitored it throughout. "There was a while that it looked like we might wreck Terra just like this… This world is like a picture of how we might have ended." Milla's own forecast is for Vogel — "This is gonna make Vogel's career… she's gone from the academy by next year" — and for herself.
+
+**The merits.** **Eighty days on world at ten merits a day**, plus a bonus for every specimen she bagged, plus last year's grades: "more than enough for my first retrovirus." She has chosen already — **hand-eye coordination**, "so I can sit back on top of a mountain three-hundred and fifty clicks away with a rail gun and pick off bugs" — and **Doctor Seung** will do the work. Arc, who is the best shot he knows with an unmodified ballistic weapon before any of it, feels "just the beginning of jealousy": but for the **five hundred merits** the jungle cost him he would have been close to choosing his own, and then he remembers the case in his tunic.
+
+**Back on campus.** Forklifts still load the crates, and Arc wonders why; Cassie's answer is cost and mass — a portable grav-generator that small is "expensive as hell", and "reducing the weight doesn't change the mass of something", so a careless load still runs people over. Tycho Hall's second floor fills up: **Ryan McCarthy** and **Jimmy Tierney** in a doorway, Tierney shouting about the duel — "That bit with the swords at the end!" — and Iceni opening 207 before Arc can reach the handle. **Pika** is there, **Cal Madine** is hanging uniform shirts one at a time, and **John Rixey** is in the second chair.
+
+**The war, as the room has it.** The senate has approved **new signing terms for marines**, and the scuttlebutt is **half a million** more: "six weeks training time, compared to four years", every enlisted marine promised a **regenerative retrovirus**, a hundred of them seen marching at New Albion spaceport, and **four systems** being fought over. The first class is down to **forty-five** from **forty-eight** — Radecki, Naku and Kitree Red Crest drummed out — and "one class is more than half of a carrier complement, by itself". Cal's father has a standing offer out to buy academy graduates out of ducal guards; Arc thinks only **Pilar de Estrada** might take it. Nobody knows where the Na'xir come from, and the **ark-fleets** — the Imperium's explorers, with "the best Alcubierre drives out of anyone" — would need years to find a home world and a **gate** built and held beside it. Arc's answer is to use the pod time they all get on the new **E variants** and learn to take the Na'xir apart before May.
+
+**The windowsill.** Out of the suitcase come silk, the signed **Jack Nakagami** memoir, and two painted miniatures: **Beecher Red Crest's** red Kestrel and the grey **Revenant Wolf**, Commandant Marlowe's machine, which Arc saw on Chel. Rixey spots the black spade on both chests and works it out — "She's an ace, too?"
+
+**Matched already.** K2-155d and the crates (`11-` §2, ch. 92); Milla's summer dig (`22-`, ch. 80); the Alu'kan ring-building habit (`11-` §2, `species/alukan.md`); Doctor Vogel and quarantine (`22-`, ch. 92); merits and retroviruses (`08-`, chs. 22, 36, 52); Doctor Seung and the infirmary (`22-`, chs. 17, 20); the forklift-and-grav-generator economics (`07-`, ch. 91); Tycho Hall, room 207 and Iceni's lock (`12-` §6, chs. 1, 14); Pika, Cal and Rixey (`22-`); the marine signing bonus and the four systems (`06-` §1, `11-` §1); the ark-fleets (`12-` §8); Pronghorns and marine platoons (`12-` §1, ch. 55); the E variants (`21-` §43, ch. 80); the ace of spades (`07-`, ch. 80); Chel (`11-` §2, chs. 79–86).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **K2-155d** | The world, the gravity, the dead cities and the fungi | `11-` §2 |
+| **The dead civilisation** | Thirteen thousand years old, non-human, nuclear | `11-` §10, `06-` §8 |
+| **The Na'xir origin** | The fleet does not know where they come from | `11-` §10, `06-` §8 |
+| **The marine buildup** | Half a million more, six weeks each, a retrovirus as bounty | `06-` §1, `12-` §1 |
+| **The class of forty-five** | Forty-eight less three, and half a carrier complement | `12-` §1, `22-` |
+| **The buy-out offer** | Ducal-guard contracts bought back to fleet | `11-` §10 |
+| **The portable grav-generator** | Why the tarmac still runs forklifts | `07-` §3 |
+| **The regenerative retrovirus** | Every marine's signing bonus | `07-` §4 |
+| **A deployment rate** | Eighty days at ten merits a day | `08-` §6 |
+| **Milla's retrovirus** | Hand-eye coordination, and Seung to do it | `22-` |
+| **K2-155d's life** | Lichen, moss, fish, insects, radiotrophic fungi | `13-` |
+| **The miniatures** | Beecher's Kestrel and the Revenant Wolf, both with a spade | `22-` |
+| **The cast in the room** | Cal, Pika, Rixey and Tierney | `22-` |
+
+**Open, filed where the docs keep them.** Who the dead of K2-155d were, and whether the Na'xir have anything to do with them, since the chapter offers a date and not an identification (`11-` §10, `06-` §8). Where the Na'xir actually come from, which the fleet itself says it does not know (`11-` §10, `06-` §8). And whether anyone takes the ducal-guard buy-out (`11-` §10).
+
+**Not added.** The author's note (the newest Patreon subscribers, the discord, the mech link, the half-million figure's source in the WW2 US Marines, the Blood Hawk art, and the week's teaching), the advertisement for *Chaos Disciples*, and the dramatis personae's annotations — "Roomate bonding time.", "Knows the difference between mass and weight :).", "Hears lots of fleet rumors.", "Casually drops that her society has written records going back thirteen thousand years...", "Away-team member. Apparently did not wear a red-shirt, though.", "Hugger."

@@ -66,6 +66,7 @@ the published chapters give no separate "Red ..." name; red is the gang's colour
 | Lifeform    | Ground                  | Chapters | What the serial gives                                               | Our numbers                                    |
 | ----------- | ----------------------- | -------- | ------------------------------------------------------------------- | ---------------------------------------------- |
 | Shadow-life | Station (Luyten's Star) | 104      | Its own native life; skin bubbles in twelve hours without treatment | 1 Wound, Defence 15, no attack, contact hazard |
+| K2-155d surface life | Dead world (K2-155d) | 93 | Lichen, moss, bacteria, weeds, fish and insects, "nothing too advanced"; **radiotrophic fungi** at the edge of every ruin, which is the expedition's evidence of a nuclear extinction | none — flavour and a hazard check for a dig scenario |
 
 ## Encounter tables
 
