@@ -7,13 +7,13 @@ import { EraCaption, eraCaptionId } from "../eraCaption";
 
 export const fieldId = (path: string): string => `field-${path.replace(/[^A-Za-z0-9]+/g, "-")}`;
 
-export function Field({ id, label, hint, className, children }: { id: string; label: string; hint?: string; className?: string; children: (describedBy: string | undefined) => ReactNode }) {
+export function Field({ id, label, hint, className, live, children }: { id: string; label: string; hint?: string; className?: string; /** The hint changes with what is typed and is announced politely. */ live?: boolean; children: (describedBy: string | undefined) => ReactNode }) {
   return (
     <div className={className ? `bt-field ${className}` : "bt-field"}>
       <label htmlFor={id}>{label}</label>
       {children(hint ? `${id}-hint` : undefined)}
       {hint && (
-        <span id={`${id}-hint`} className="bt-hint">
+        <span id={`${id}-hint`} className="bt-hint" {...(live ? { "aria-live": "polite" as const } : {})}>
           {hint}
         </span>
       )}
@@ -31,6 +31,7 @@ export function NumberField({
   name,
   min,
   disabled,
+  live,
 }: {
   id: string;
   label: string;
@@ -45,6 +46,8 @@ export function NumberField({
   min?: number;
   /** Read-only: a part fixed elsewhere, shown here as it is. */
   disabled?: boolean;
+  /** The hint changes with what is typed and is announced politely. */
+  live?: boolean;
 }) {
   const [draft, setDraft] = useState<string>();
   const parse = (text: string): number | null | undefined => {
@@ -58,7 +61,7 @@ export function NumberField({
   // A draft that no longer matches the record (after Undo, say) gives way to the record's value.
   const shown = draft !== undefined && (invalid || parsed === value) ? draft : value === null ? "" : String(value);
   return (
-    <Field id={id} label={label} hint={invalid ? (min === undefined || min <= 0 ? "Enter a number." : `Enter a number of ${String(min)} or more.`) : hint}>
+    <Field id={id} label={label} live={live} hint={invalid ? (min === undefined || min <= 0 ? "Enter a number." : `Enter a number of ${String(min)} or more.`) : hint}>
       {(describedBy) => (
         <input
           id={id}
