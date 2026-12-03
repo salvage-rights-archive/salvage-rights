@@ -49,8 +49,7 @@ describe("the twenty suits (pp. 61-71)", () => {
     expect([suit("fenrir").quad, suit("sloth").quad, suit("kage").quad]).toEqual([true, true, undefined]);
     expect([suit("kage").move, suit("fenrir").move, suit("kanazuchi").move]).toEqual([{ jump: 4 }, { ground: 4 }, { ground: 1 }]);
     expect(U.suits.entries.filter((s) => !s.antiMech).map((s) => s.id)).toEqual(["gnome", "undine", "fenrir", "infiltrator-stealth", "kanazuchi", "sloth"]);
-    // The book gives the Infiltrator Mk. II a speed and no figure (p. 69), and the Sylph's VTOL motion no MP (p. 65): neither is made up.
-    expect(suit("infiltrator-mk-ii").move).toBe("unprinted");
+    // The book gives the Sylph's VTOL motion no MP (p. 65), so none is made up; the Infiltrator Mk. II takes the standard row (our reading, tested below).
     expect(suit("sylph").move).toEqual({ ground: 1, mode: "vtol" });
   });
   it("offer Fenrir five weapon sets and the Kanazuchi one", () => {
@@ -64,6 +63,59 @@ describe("the twenty suits (pp. 61-71)", () => {
     const row = (id: string) => catalog.rowFor(id, EDITION)!;
     expect([row("small-laser-is").damage, row("flamer-is").damage, row("machine-gun-is").damage, row("er-small-laser-clan").damage, row("micro-pulse-laser-clan").damage]).toEqual(["3", "2", "2", "5", "3"]);
     expect([row("small-laser-is").range, row("medium-pulse-laser-is").range, row("srm-4-is").range, row("er-small-laser-clan").range]).toEqual([[0, 1, 2, 3], [0, 2, 4, 6], [0, 3, 6, 9], [0, 2, 4, 6]]);
+  });
+});
+
+describe("the suits' notes and weapons, with the page each rule is on", () => {
+  const noteOn = (id: string, page: number, words: RegExp) => suit(id).notes.some((n) => n.page === page && words.test(n.text));
+  it("word the Sylph's attacker movement modifier as the errata do, on p. 65", () => {
+    expect(noteOn("sylph", 65, /jumping/)).toBe(true);
+    expect(suit("sylph").notes.some((n) => /standard attacker/.test(n.text))).toBe(false);
+    expect(suit("sylph").notes.some((n) => n.page === 66 && /bomb/.test(n.text))).toBe(true);
+  });
+  it("cite the Infiltrator's lifted four-shot limit to the book's Rules Changes, p. 161", () => {
+    expect(noteOn("infiltrator-stealth", 161, /four shots/)).toBe(true);
+    expect(suit("infiltrator-stealth").notes.some((n) => n.page === 69 && /four shots/.test(n.text))).toBe(false);
+  });
+  it("carry the play rules an entry prints: the Kage probe line (p. 70), the Fenrir hits (p. 68), the Sloth tables (p. 71), the Infiltrator grenade (p. 69), the Undine pooled missiles (p. 66)", () => {
+    expect(noteOn("kage", 70, /probe/)).toBe(true);
+    expect(noteOn("fenrir", 68, /Missiles Table/)).toBe(true);
+    expect(noteOn("sloth", 71, /Missiles Table/) && noteOn("sloth", 71, /8 to hit/)).toBe(true);
+    expect(noteOn("infiltrator-stealth", 69, /1D6/)).toBe(true);
+    expect(noteOn("undine", 66, /added up/)).toBe(true);
+  });
+  it("give the Infiltrator Mk. II the standard movement row, as our reading of pp. 66 and 69 (the book says only that it is faster and prints no MP)", () => {
+    expect(suit("infiltrator-mk-ii").move).toBeUndefined();
+    expect(noteOn("infiltrator-mk-ii", 69, /standard row/)).toBe(true);
+  });
+  it("give the Undine's torpedo the minimum range of the LRM 5 it works as (6, p. 121)", () => {
+    const torpedo = suit("undine").options[0]!.weapons.find((w) => "name" in w);
+    expect(torpedo).toMatchObject({ minimum: 6, range: ["1-7", "8-14", "15-21"] });
+  });
+  it("store the salvos or shots each weapon has, for the boxes of the sheet (pp. 63-71)", () => {
+    const shots = (id: string, option?: string) => (option === undefined ? suit(id).options[0]! : suit(id).options.find((o) => o.id === option)!).weapons.map((w) => [("row" in w ? w.row : w.name), w.shots, w.count ?? 1]);
+    expect(shots("elemental", "flamer")[0]).toEqual(["srm-2-clan", 2, 1]);
+    expect(shots("gnome")[1]).toEqual(["Advanced SRM-2 (2 shots)", 2, 1]);
+    expect(shots("fenrir", "srm-4")[0]).toEqual(["srm-4-is", 4, 1]);
+    expect(shots("purifier", "narc")[0]).toEqual(["Compact Narc launcher (two salvos)", 2, 1]);
+    expect(shots("undine")[1]).toEqual(["Torpedo rack (one salvo, as an LRM 5)", 1, 1]);
+    expect(shots("kanazuchi")[1]).toEqual(["srm-2-is", 1, 2]);
+    expect(shots("standard-is", "srm")[0]).toEqual(["srm-2-is", 2, 1]);
+    // A suit with no weapon that runs out has none.
+    expect(shots("kage", "flamer")[0]).toEqual(["flamer-is", undefined, 1]);
+  });
+  it("mark the options that carry a TAG, and no others (Fa Shih, Kage and Purifier)", () => {
+    const tagged = U.suits.entries.flatMap((s) => s.options.filter((o) => o.tag === true).map((o) => `${s.id}:${o.id}`));
+    expect(tagged).toEqual(["fa-shih:tag", "kage:tag", "purifier:tag"]);
+  });
+  it("read the Gray Death Light Scout's weapons from the unarmored infantry table (p. 62) and print no damage of their own", () => {
+    const scout = suit("gray-death-light-scout").options.map((o) => [o.id, o.weapons.map((w) => ("infantry" in w ? w.infantry : "no"))]);
+    expect(scout).toEqual([["rifle", ["rifle"]], ["flamer", ["flamer"]], ["machine-gun", ["machine-gun"]], ["laser", ["laser"]], ["srm", ["srm"]]]);
+    expect(JSON.stringify(suit("gray-death-light-scout"))).not.toContain("Damage Table");
+  });
+  it("let the Undine make a leg attack in deep water, where it makes no other anti-'Mech attack (p. 66)", () => {
+    expect([suit("undine").antiMech, suit("undine").legInWater]).toEqual([false, true]);
+    expect(U.suits.entries.filter((s) => s.legInWater === true).map((s) => s.id)).toEqual(["undine"]);
   });
 });
 

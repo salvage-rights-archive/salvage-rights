@@ -9,7 +9,7 @@ import { newBaRecord, withDefaults as baWithDefaults } from "./battlearmor/recor
 import { loadCatalog } from "./catalog";
 import { checkInfantry } from "./infantry/checks";
 import { infantryBv, infantryCost, newInfantryRecord, withDefaults as infantryWithDefaults } from "./infantry/platoon";
-import { checkListed, listedInfantryBv1, platoonMoveText, platoonName, suitMoveText, suitWeaponLines, listedInfantryCost, listedSuitBv1, listedSuitCost, newListedBattleArmor, newListedInfantry, platoonDamage, platoonEntryOf, startingTroopers, suitEntryOf } from "./listed-units";
+import { GUNNERY, checkListed, listedInfantryBv1, platoonMoveText, platoonName, suitMoveText, suitWeaponLines, listedInfantryCost, listedSuitBv1, listedSuitCost, newListedBattleArmor, newListedInfantry, platoonDamage, platoonEntryOf, startingTroopers, suitEntryOf } from "./listed-units";
 import type { BaRecord } from "./battlearmor/record";
 import type { InfantryRecord } from "./infantry/platoon";
 import { MASTER_RULES_REVISED_COST } from "../data/cost-master-rules";
@@ -139,6 +139,13 @@ describe("the cost of a suit unit (p. 150)", () => {
     expect(listedSuitCost(suited("elemental", "flamer", { troopers: 3 }), U, cost).total).toBe(2_100_000);
     expect(listedSuitCost(suited("cavalier", "flamer"), U, cost).total).toBe(2_400_000);
   });
+  it("rounds half up after scaling (no printed price leaves a fraction, so the test gives the Kage a price that does)", () => {
+    const odd = { ...cost, units: { ...cost.units!, suits: { ...cost.units!.suits, kage: 1_000_002 } } };
+    // 1,000,002 / 4 x 3 = 750,001.5, which rounds up; rounding down would give 750,001.
+    expect(listedSuitCost(suited("kage", "flamer", { troopers: 3 }), U, odd).total).toBe(750_002);
+    // 1,000,002 / 4 x 1 = 250,000.5
+    expect(listedSuitCost(suited("kage", "flamer", { troopers: 1 }), U, odd).total).toBe(250_001);
+  });
 });
 
 describe("the Battle Value 1 of a suit unit (p. 155, scaled by troopers p. 156)", () => {
@@ -165,6 +172,36 @@ describe("the Battle Value 1 of a suit unit (p. 155, scaled by troopers p. 156)"
   });
   it("is unvalued until a suit with several weapon sets has one chosen", () => {
     expect(listedSuitBv1(suited("fenrir"), U).bv).toBeUndefined();
+  });
+  it("rounds once, after scaling and the skill multiplier: a Kage TAG unit of 3 at Gunnery 3 is 63 / 4 x 3 x 1.2 = 56.7, so 57", () => {
+    // Rounding after each step would give 47 x 1.2 = 56.4, so 56.
+    expect(listedSuitBv1(gunnery(suited("kage", "tag", { troopers: 3 }), 3), U)).toMatchObject({ bv: 57, base: 63, skill: 1.2 });
+  });
+  it("values a full 25-man Clan platoon at the printed figure, unscaled (our reading of p. 156, which scales Points and squads only), and says so", () => {
+    const clan = listedInfantryBv1(infantry("foot-rifle", { techBase: "clan" }), U);
+    expect([clan.bv, clan.troopers, clan.standard]).toEqual([23, 25, 25]);
+    expect(clan.notes.some((n) => /unscaled/.test(n) && /p\. 156/.test(n))).toBe(true);
+    expect(listedInfantryBv1(infantry("foot-rifle"), U).notes).toEqual([]);
+  });
+  it("notes the 200 points of the Arrow IV and TAG rule on a suit with a TAG, and on no other: the figure is the printed one", () => {
+    // pp. 157-158, note A: 200 is added to the final Battle Value of a unit with a TAG when its group has an Arrow IV with homing missiles. The book does not leave battle armor out: our reading is that a suit counts.
+    for (const [id, option, printed] of [["kage", "tag", 63], ["fa-shih", "tag", 75], ["purifier", "tag", 70]] as const) {
+      const bv = listedSuitBv1(suited(id, option), U);
+      expect([id, bv.bv]).toEqual([id, printed]);
+      expect(bv.notes).toHaveLength(1);
+      expect(bv.notes[0]).toMatch(/200/);
+      expect(bv.notes[0]).toMatch(/Arrow IV with homing missiles/);
+      expect(bv.notes[0]).toMatch(/pp\. 157 and 158/);
+      expect(bv.notes[0]).toMatch(/our reading/);
+    }
+    expect(listedSuitBv1(suited("kage", "flamer"), U).notes).toEqual([]);
+    expect(listedSuitBv1(suited("elemental", "flamer"), U).notes).toEqual([]);
+  });
+  it("shows the note beside the figure the families' own readers give", async () => {
+    const catalog = await loadCatalog();
+    expect(battleValue(suited("kage", "tag"), catalog).notes?.[0]).toMatch(/200/);
+    expect(battleValue(suited("kage", "flamer"), catalog).notes).toEqual([]);
+    expect(infantryBv(infantry("foot-rifle", { techBase: "clan" }), catalog).notes?.[0]).toMatch(/p\. 156/);
   });
 });
 
@@ -193,6 +230,14 @@ describe("the rules check of a listed unit", () => {
   });
   it("cites the suit's own page for what it finds", () => {
     expect(checkListed(suited("fenrir"), rules)[0]?.cite).toBe(`${BOOK}, p. 68`);
+  });
+  it("errors on a Gunnery outside the 0 to 7 the Battle Value table prints, citing p. 158, for a platoon and a suit", () => {
+    for (const bad of [8, -1, 3.5]) {
+      expect(checkListed(gunnery(infantry("foot-rifle"), bad), rules).map((f) => [f.level, f.check, f.cite])).toEqual([["error", "listed-gunnery", `${BOOK}, p. 158`]]);
+      expect(checkListed(gunnery(suited("elemental", "flamer"), bad), rules).map((f) => [f.level, f.check, f.cite, f.where?.field])).toEqual([["error", "listed-gunnery", `${BOOK}, p. 158`, "skills"]]);
+    }
+    for (const ok of [0, 4, 7]) expect(found(gunnery(infantry("foot-rifle"), ok))).toEqual([]);
+    expect(GUNNERY).toEqual({ min: 0, max: 7, page: 158 });
   });
   it("notes that the book prints no Battle Value for the three suits that have none", () => {
     expect(found(suited("cavalier", "flamer"))).toEqual([["note", "listed-bv"]]);
@@ -228,23 +273,48 @@ describe("what a screen or a sheet says of an entry", () => {
     expect(platoonMoveText(platoon("motorized-laser"))).toBe("2 Ground");
     expect(platoonMoveText(platoon("jump-srm"))).toBe("2 Jump / 1 Ground");
     expect(suitMoveText(suit("elemental"))).toBe("3 Jump / 1 Ground");
-    expect(suitMoveText(suit("kage"))).toBe("4 Jump");
+    // A suit that jumps and gives no ground figure still walks the standard 1 (p. 61): both are printed.
+    expect(suitMoveText(suit("kage"))).toBe("4 Jump / 1 Ground");
+    expect(suitMoveText(suit("gnome"))).toBe("2 Jump / 1 Ground");
+    expect(suitMoveText(suit("gray-death-light-scout"))).toBe("4 Jump / 1 Ground");
     expect(suitMoveText(suit("kanazuchi"))).toBe("1 Ground");
     expect(suitMoveText(suit("undine"))).toBe("1 Ground, 3 submerged");
     expect(suitMoveText(suit("sylph"))).toBe("1 Ground, VTOL (the book prints no MP for it)");
-    expect(suitMoveText(suit("infiltrator-mk-ii"))).toBe("not printed (the book says only that it is faster)");
+    // The Mk. II has the standard row (our reading of pp. 66 and 69).
+    expect(suitMoveText(suit("infiltrator-mk-ii"))).toBe("3 Jump / 1 Ground");
   });
-  it("lists a suit's weapons with the catalog row's figures under the edition, or the entry's own", async () => {
+  it("lists a suit's weapons with the catalog row's figures under the edition, or the entry's own, with every range in the book's bands", async () => {
     const catalog = await loadCatalog();
     const lines = suitWeaponLines(suit("elemental"), suit("elemental").options[1], catalog, EDITION);
     expect(lines).toEqual([
-      { count: 1, name: "SRM 2", damage: "2/Msl", range: "3 / 6 / 9", page: undefined },
-      { count: 1, name: "Flamer", damage: "2", range: "1 / 2 / 3", page: undefined },
+      { count: 1, name: "SRM 2", damage: "2/Msl", range: "1-3 / 4-6 / 7-9", page: undefined, boxes: 2 },
+      { count: 1, name: "Flamer", damage: "2", range: "1 / 2 / 3", page: undefined, boxes: 0 },
     ]);
     const gnome = suitWeaponLines(suit("gnome"), suit("gnome").options[0], catalog, EDITION);
-    expect(gnome.map((l) => [l.name, l.damage, l.range, l.page])).toEqual([["ER Small Laser", "5", "2 / 4 / 6", undefined], ["Advanced SRM-2 (2 shots)", "2 a missile", "1-4 / 5-8 / 9-12", 64]]);
+    expect(gnome.map((l) => [l.name, l.damage, l.range, l.page])).toEqual([["ER Small Laser", "5", "1-2 / 3-4 / 5-6", undefined], ["Advanced SRM-2 (2 shots)", "2 a missile", "1-4 / 5-8 / 9-12", 64]]);
+    // The Undine's torpedo works as an LRM 5, so its minimum range of 6 prints with its bands (p. 121).
+    expect(suitWeaponLines(suit("undine"), undefined, catalog, EDITION)[1]).toMatchObject({ range: "1-7 / 8-14 / 15-21 (minimum 6)", boxes: 1 });
     expect(suitWeaponLines(suit("fenrir"), suit("fenrir").options[3], catalog, EDITION)[0]).toMatchObject({ count: 3, name: "Machine Gun" });
     expect(suitWeaponLines(suit("fenrir"), undefined, catalog, EDITION)).toEqual([]);
+  });
+  it("counts the boxes a suit's sheet draws: the salvos of each weapon that runs out, for each weapon and, for the Sloth's mines, each trooper", async () => {
+    const catalog = await loadCatalog();
+    const boxes = (id: string, option?: string, troopers?: number) => suitWeaponLines(suit(id), option === undefined ? undefined : suit(id).options.find((o) => o.id === option), catalog, EDITION, troopers).map((l) => [l.name, l.boxes]);
+    expect(boxes("fenrir", "srm-4")).toEqual([["SRM 4", 4]]);
+    expect(boxes("purifier", "narc")).toEqual([["Compact Narc launcher (two salvos)", 2]]);
+    expect(boxes("kanazuchi")).toEqual([["Medium Laser", 0], ["SRM 2", 2]]);
+    expect(boxes("sloth")).toEqual([["Small Laser", 0], ["Magnetic mine launcher (1 mine a trooper)", 4]]);
+    expect(boxes("sloth", undefined, 3)[1]).toEqual(["Magnetic mine launcher (1 mine a trooper)", 3]);
+    expect(boxes("standard-is", "srm")).toEqual([["SRM 2", 2]]);
+    expect(boxes("standard-is", "flamer")).toEqual([["Flamer", 0]]);
+  });
+  it("reads the Gray Death Light Scout's damage from the unarmored infantry table of p. 62 by the troopers left: with four, 2 for a laser or SRM and 1 for a machine gun, flamer or rifle", async () => {
+    const catalog = await loadCatalog();
+    const scout = suit("gray-death-light-scout");
+    const damage = (option: string, troopers?: number) => suitWeaponLines(scout, scout.options.find((o) => o.id === option), catalog, EDITION, troopers).map((l) => [l.damage, l.page]);
+    expect(["laser", "srm", "machine-gun", "flamer", "rifle"].map((o) => damage(o, 4)[0])).toEqual([["2", 62], ["2", 62], ["1", 62], ["1", 62], ["1", 62]]);
+    // The squad's own size is the default; three left still deal 2 with a laser (3-4), two deal 1 (1-2); a machine gun's one band is 1-4.
+    expect([damage("laser")[0]?.[0], damage("laser", 3)[0]?.[0], damage("laser", 2)[0]?.[0], damage("laser", 1)[0]?.[0], damage("machine-gun", 3)[0]?.[0]]).toEqual(["2", "2", "1", "1", "1"]);
   });
   it("names a platoon type and gives its figures", () => {
     expect(platoonName(platoon("jump-machine-gun"))).toBe("Jump platoon, machine guns");

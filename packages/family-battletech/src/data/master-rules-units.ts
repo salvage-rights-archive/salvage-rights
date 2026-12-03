@@ -19,11 +19,18 @@ export interface PlatoonEntry {
   troopers: { "inner-sphere": number; clan: number };
 }
 
+/** What the sheet draws boxes for: the salvos or shots a weapon has (a salvo box is crossed off when it is fired), once for each of `count` weapons, and for each trooper present when `perTrooper`. */
+interface SuitWeaponShots {
+  shots?: number;
+  perTrooper?: true;
+}
 export type SuitWeapon =
   /** A catalog row the edition lists: its figures under the edition print. `count` is how many a trooper or the squad carries. */
-  | { row: string; count?: number }
-  /** A weapon the catalog has no row for under the edition, as the suit's entry prints it. */
-  | { name: string; damage: string; range?: readonly [short: string, medium: string, long: string]; count?: number; page: number };
+  | ({ row: string; count?: number } & SuitWeaponShots)
+  /** A weapon the catalog has no row for under the edition, as the suit's entry prints it. `minimum` is its minimum range in hexes. */
+  | ({ name: string; damage: string; range?: readonly [short: string, medium: string, long: string]; minimum?: number; count?: number; page: number } & SuitWeaponShots)
+  /** A weapon that attacks as the platoon weapon of that name does, on the Standard Infantry Damage Table (p. 62): the Gray Death Light Scout, whose entry prints no damage of its own. */
+  | ({ name: string; infantry: PlatoonWeapon; count?: number; page: number } & SuitWeaponShots);
 
 export interface SuitOption {
   /** "small-laser", "flamer", "tag", ... */
@@ -33,6 +40,8 @@ export interface SuitOption {
   weapons: readonly SuitWeapon[];
   /** The Battle Value row this option shares, where the book prints one figure for several options (the Gray Death Light Scout's rifle and flamer): a key under `BV1_UNITS.suits`, after the suit's id. Absent: the option's own id. */
   bv?: string;
+  /** Carries a TAG (the Fa Shih's and Purifier's light TAG, the Kage's compact one): the Arrow IV note of pp. 157-158 may add 200 to its Battle Value. */
+  tag?: true;
 }
 
 export interface SuitMove {
@@ -50,21 +59,25 @@ export interface SuitEntry {
   techBase: "inner-sphere" | "clan";
   /** 5 for a Clan Point, 4 for an Inner Sphere squad (pp. 61, 150). */
   troopers: number;
-  /** Absent: the standard row of the Infantry Units Table (p. 61), 3 Jump and 1 Ground. "unprinted": the book gives the suit a speed but no figure (the Infiltrator Mk. II is "faster", p. 69). */
-  move?: SuitMove | "unprinted";
+  /** Absent: the standard row of the Infantry Units Table (p. 61), 3 Jump and 1 Ground. */
+  move?: SuitMove;
+  /** The entry says the suit is faster or the like and prints no figure, so the standard row is our reading (the Infiltrator Mk. II, pp. 66 and 69). */
+  standardRowReading?: true;
   /** Four-legged (Fenrir, Sloth). */
   quad?: true;
   /** The suit's armor points; the trooper's own point is added by the sheet (p. 63). */
   armor: number;
   /** One entry for a suit with a fixed weapon. */
   options: readonly SuitOption[];
-  /** May make leg and swarm attacks (p. 72), unless its entry bars them. */
+  /** May make leg and swarm attacks (p. 72), unless its entry bars them. The sheet draws the leg and swarm tables for it only. */
   antiMech: boolean;
-  /** May ride an OmniMech (p. 61). */
-  mechanized: boolean;
-  /** Added to the to-hit number at short, medium and long range (null: none printed for short), or the Purifier's mimetic armor. */
+  /** Makes a leg attack, and no other, against a target standing in deep water (the Undine, p. 66). */
+  legInWater?: true;
+  /** Added to the to-hit number at short, medium and long range (null: none printed for short), or the Purifier's mimetic armor. A copy out of the edition cannot carry it, and says so. */
   stealth?: readonly [short: number | null, medium: number, long: number] | "mimetic";
   notes: readonly { text: string; page: number }[];
+  /** The special rules of the entry that the current rules' record has no place for, each named when the suit is copied out of the edition. */
+  uncarried?: readonly { what: string; page: number }[];
   /** Where the suit's rules are. */
   pages: readonly number[];
 }
@@ -119,13 +132,13 @@ const STANDARD_IS_OPTIONS: readonly SuitOption[] = [
   { id: "small-laser", name: "Small laser", weapons: [{ row: "small-laser-is" }] },
   { id: "flamer", name: "Flamer", weapons: [{ row: "flamer-is" }] },
   { id: "machine-gun", name: "Machine gun", weapons: [{ row: "machine-gun-is" }] },
-  { id: "srm", name: "SRM", weapons: [{ row: "srm-2-is" }] },
+  // Our reading of p. 67: the book prints the standard suit an "SRM" option and no launcher size (it says only that no heavy launcher is carried), so it is the SRM 2 the Elemental carries (p. 63), fired in two-shot salvos.
+  { id: "srm", name: "SRM", weapons: [{ row: "srm-2-is", shots: 2 }] },
 ];
 const TAG_RANGE = ["1-3", "4-6", "7-9"] as const;
 
-const suit = (entry: Omit<SuitEntry, "troopers" | "mechanized" | "antiMech"> & { troopers?: number; mechanized?: boolean; antiMech?: boolean }): SuitEntry => ({
+const suit = (entry: Omit<SuitEntry, "troopers" | "antiMech"> & { troopers?: number; antiMech?: boolean }): SuitEntry => ({
   troopers: entry.techBase === "clan" ? 5 : 4,
-  mechanized: true,
   antiMech: true,
   ...entry,
 });
@@ -150,15 +163,15 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
         id: "elemental", name: "Elemental", techBase: "clan", armor: 10, pages: [61, 63],
         // Every trooper carries one SRM-2 launcher (two salvos of two) and one anti-'Mech weapon, the same for the whole Point (p. 63). The small laser is the standard Inner Sphere one, not an ER or pulse laser.
         options: [
-          { id: "small-laser", name: "Small laser", weapons: [{ row: "srm-2-clan" }, SMALL_LASER] },
-          { id: "flamer", name: "Flamer", weapons: [{ row: "srm-2-clan" }, { row: "flamer-clan" }] },
-          { id: "machine-gun", name: "Machine gun", weapons: [{ row: "srm-2-clan" }, { row: "machine-gun-clan" }] },
+          { id: "small-laser", name: "Small laser", weapons: [{ row: "srm-2-clan", shots: 2 }, SMALL_LASER] },
+          { id: "flamer", name: "Flamer", weapons: [{ row: "srm-2-clan", shots: 2 }, { row: "flamer-clan" }] },
+          { id: "machine-gun", name: "Machine gun", weapons: [{ row: "srm-2-clan", shots: 2 }, { row: "machine-gun-clan" }] },
         ],
         notes: [{ text: "Makes leg and swarm attacks, and may ride an OmniMech.", page: 63 }],
       }),
       suit({
-        id: "gnome", name: "Gnome", techBase: "clan", armor: 14, move: { jump: 2 }, antiMech: false, pages: [64],
-        options: [{ id: "standard", name: "ER small laser and SRM-2", weapons: [{ row: "er-small-laser-clan" }, { name: "Advanced SRM-2 (2 shots)", damage: "2 a missile", range: ["1-4", "5-8", "9-12"], page: 64 }] }],
+        id: "gnome", name: "Gnome", techBase: "clan", uncarried: [{ what: "Weapons that are not modular", page: 64 }], armor: 14, move: { jump: 2 }, antiMech: false, pages: [64],
+        options: [{ id: "standard", name: "ER small laser and SRM-2", weapons: [{ row: "er-small-laser-clan" }, { name: "Advanced SRM-2 (2 shots)", damage: "2 a missile", range: ["1-4", "5-8", "9-12"], shots: 2, page: 64 }] }],
         notes: [
           { text: "Right arm carries the laser, left arm an articulated claw; the weapons are not modular.", page: 64 },
           { text: "When the SRM-2 hits with an odd number of missiles, one more hits.", page: 64 },
@@ -166,8 +179,8 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
         ],
       }),
       suit({
-        id: "salamander", name: "Salamander", techBase: "clan", armor: 7, pages: [64, 65],
-        options: [{ id: "standard", name: "Two flamers and an inferno SRM", weapons: [{ row: "flamer-clan", count: 2 }, { name: "Inferno SRM (once a battle)", damage: "by the Attack Table", page: 65 }] }],
+        id: "salamander", name: "Salamander", techBase: "clan", uncarried: [{ what: "Doubled flamer hits", page: 65 }, { what: "Immunity to fire", page: 65 }, { what: "Claws and magnetic boots", page: 65 }], armor: 7, pages: [64, 65],
+        options: [{ id: "standard", name: "Two flamers and an inferno SRM", weapons: [{ row: "flamer-clan", count: 2 }, { name: "Inferno SRM (once a battle)", damage: "by the Attack Table", shots: 1, page: 65 }] }],
         notes: [
           { text: "Doubles the Attack Table result for its flamers.", page: 65 },
           { text: "Immune to fire: flamers and inferno missiles do it no damage.", page: 65 },
@@ -175,19 +188,21 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
         ],
       }),
       suit({
-        id: "sylph", name: "Sylph", techBase: "clan", armor: 5, move: { ground: 1, mode: "vtol" }, pages: [65, 66],
-        options: [{ id: "standard", name: "Micro pulse laser and bomb rack", weapons: [{ row: "micro-pulse-laser-clan" }, { name: "Bomb rack (once a battle)", damage: "2 a surviving trooper in the target hex, 1 beside it", page: 66 }] }],
+        id: "sylph", name: "Sylph", techBase: "clan", uncarried: [{ what: "Jumping attacker modifier when flying", page: 65 }], armor: 5, move: { ground: 1, mode: "vtol" }, pages: [65, 66],
+        options: [{ id: "standard", name: "Micro pulse laser and bomb rack", weapons: [{ row: "micro-pulse-laser-clan" }, { name: "Bomb rack (once a battle)", damage: "2 a surviving trooper in the target hex, 1 beside it", shots: 1, page: 66 }] }],
         notes: [
           { text: "Flies as a VTOL (the book prints no MP for it) and moves 1 MP on the ground, like foot infantry; it may hover and disembark from an airborne VTOL.", page: 65 },
-          { text: "Takes the standard attacker movement modifier on weapon attacks. The bomb rack needs the suit at least 1 level above its hex and has no range; a miss scatters 1 hex.", page: 66 },
+          { text: "Takes the jumping attacker movement modifier on weapon attacks when it moves as a VTOL (the book's errata settle a second sentence on the page that says otherwise).", page: 65 },
+          { text: "The bomb rack needs the suit at least 1 level above its hex and has no range; a miss scatters 1 hex.", page: 66 },
         ],
       }),
       suit({
-        id: "undine", name: "Undine", techBase: "clan", armor: 8, move: { ground: 1, submerged: 3, mode: "underwater" }, antiMech: false, pages: [66],
-        options: [{ id: "standard", name: "ER micro laser and torpedo rack", weapons: [{ row: "er-micro-laser-clan" }, { name: "Torpedo rack (one salvo, as an LRM 5)", damage: "1 a missile", range: ["1-7", "8-14", "15-21"], page: 66 }] }],
+        id: "undine", name: "Undine", techBase: "clan", uncarried: [{ what: "Self-sealing armor", page: 66 }, { what: "Pooled missile hits", page: 66 }], armor: 8, move: { ground: 1, submerged: 3, mode: "underwater" }, antiMech: false, legInWater: true, pages: [66],
+        options: [{ id: "standard", name: "ER micro laser and torpedo rack", weapons: [{ row: "er-micro-laser-clan" }, { name: "Torpedo rack (one salvo, as an LRM 5)", damage: "1 a missile", range: ["1-7", "8-14", "15-21"], minimum: 6, shots: 1, page: 66 }] }],
         notes: [
           { text: "Moves as a submarine at 3 MP in water of Depth 1 or more, and 1 MP on land; the two may be mixed up to 3 in all, at most 1 on land.", page: 66 },
           { text: "Self-sealing: the Hull Breach rules do not apply. It makes no swarm attack, and leg attacks only against a target standing in Depth 1 or deeper water.", page: 66 },
+          { text: "Missile hits are pooled: the missiles all the troopers fire are added up (5 a trooper) and read in the Missile Hits Table column for that total.", page: 66 },
         ],
       }),
       // ---- Inner Sphere squads of four (pp. 61, 66-71) ----
@@ -206,12 +221,12 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
         notes: [{ text: "Played as the standard Inner Sphere suit (our reading of p. 67); the book prints no Battle Value for it.", page: 67 }],
       }),
       suit({
-        id: "fa-shih", name: "Fa Shih", techBase: "inner-sphere", armor: 7, pages: [67, 68],
+        id: "fa-shih", name: "Fa Shih", techBase: "inner-sphere", uncarried: [{ what: "Minefields", page: 68 }, { what: "Mounting BattleMechs and vehicles", page: 68 }], armor: 7, pages: [67, 68],
         options: [
           { id: "small-laser", name: "Small laser", weapons: [{ row: "small-laser-is" }] },
           { id: "flamer", name: "Flamer", weapons: [{ row: "flamer-is" }] },
           { id: "machine-gun", name: "Machine gun", weapons: [{ row: "machine-gun-is" }] },
-          { id: "tag", name: "Light TAG", weapons: [{ name: "Light TAG", damage: "Designates", range: TAG_RANGE, page: 68 }] },
+          { id: "tag", name: "Light TAG", tag: true, weapons: [{ name: "Light TAG", damage: "Designates", range: TAG_RANGE, page: 68 }] },
         ],
         notes: [
           { text: "Each trooper carries a 10-point minefield (conventional, command-detonated or Vibrabomb) and may clear minefields.", page: 68 },
@@ -219,27 +234,34 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
         ],
       }),
       suit({
-        id: "fenrir", name: "Fenrir", techBase: "inner-sphere", armor: 5, move: { ground: 4 }, quad: true, antiMech: false, mechanized: false, pages: [68],
+        id: "fenrir", name: "Fenrir", techBase: "inner-sphere", uncarried: [{ what: "Hit resolution by weapon", page: 68 }], armor: 5, move: { ground: 4 }, quad: true, antiMech: false, pages: [68],
         options: [
           { id: "medium-pulse-laser", name: "Medium pulse laser", weapons: [{ row: "medium-pulse-laser-is" }] },
           { id: "small-pulse-lasers", name: "Two small pulse lasers", weapons: [{ row: "small-pulse-laser-is", count: 2 }] },
           { id: "small-lasers", name: "Three small lasers", weapons: [{ row: "small-laser-is", count: 3 }] },
           { id: "machine-guns", name: "Three machine guns", weapons: [{ row: "machine-gun-is", count: 3 }] },
-          { id: "srm-4", name: "SRM 4", weapons: [{ row: "srm-4-is" }] },
+          { id: "srm-4", name: "SRM 4", weapons: [{ row: "srm-4-is", shots: 4 }] },
         ],
-        notes: [{ text: "Four-legged, 4 MP, cannot jump. The SRM 4 has four salvos of four missiles. No leg or swarm attack and no riding an OmniMech.", page: 68 }],
+        notes: [
+          { text: "Four-legged, 4 MP, cannot jump. The SRM 4 has four salvos of four missiles. No leg or swarm attack and no riding an OmniMech.", page: 68 },
+          { text: "Hits depend on the weapon: the medium pulse laser is rolled on the Attack Table, two small pulse lasers on the Battle Armor Missiles Table, three small lasers or machine guns on the Missile Hits Table of p. 32 at three times the troopers left (a hit for each missile hit), and the SRM 4 on the Battle Armor Missiles Table with the result doubled.", page: 68 },
+        ],
       }),
       suit({
-        id: "gray-death-light-scout", name: "Gray Death Light Scout", techBase: "inner-sphere", armor: 4, move: { jump: 4 }, pages: [68, 69],
-        // The scout carries any standard infantry weapon, one attack with one damage figure from the troopers left (p. 68); the book prints one Battle Value for rifle and flamer and one for laser and SRM.
+        id: "gray-death-light-scout", name: "Gray Death Light Scout", techBase: "inner-sphere", uncarried: [{ what: "Attacks as unarmored infantry", page: 68 }, { what: "Communications and probe sensors", page: 69 }], armor: 4, move: { jump: 4 }, pages: [68, 69],
+        // The scout carries any standard infantry weapon and attacks as unarmored infantry, one attack with one damage figure from the troopers left (p. 68). The entry prints no damage per trooper, so the figure
+        // is read from the Standard Infantry Damage Table of p. 62 by the weapon's column (the book's rule for the platoon weapons; our reading for the scout). The book prints one Battle Value for rifle and flamer and one for laser and SRM.
         options: [
-          { id: "rifle", name: "Rifle", bv: "rifle-flamer", weapons: [{ name: "Rifle", damage: "Standard Infantry Damage Table", page: 62 }] },
-          { id: "flamer", name: "Flamer", bv: "rifle-flamer", weapons: [{ name: "Flamer", damage: "Standard Infantry Damage Table", page: 62 }] },
-          { id: "machine-gun", name: "Machine gun", weapons: [{ name: "Machine gun", damage: "Standard Infantry Damage Table", page: 62 }] },
-          { id: "laser", name: "Portable laser", bv: "laser-srm", weapons: [{ name: "Portable laser", damage: "Standard Infantry Damage Table", page: 62 }] },
-          { id: "srm", name: "SRM", bv: "laser-srm", weapons: [{ name: "SRM", damage: "Standard Infantry Damage Table", page: 62 }] },
+          { id: "rifle", name: "Rifle", bv: "rifle-flamer", weapons: [{ name: "Rifle", infantry: "rifle", page: 62 }] },
+          { id: "flamer", name: "Flamer", bv: "rifle-flamer", weapons: [{ name: "Flamer", infantry: "flamer", page: 62 }] },
+          { id: "machine-gun", name: "Machine gun", weapons: [{ name: "Machine gun", infantry: "machine-gun", page: 62 }] },
+          { id: "laser", name: "Portable laser", bv: "laser-srm", weapons: [{ name: "Portable laser", infantry: "laser", page: 62 }] },
+          { id: "srm", name: "SRM", bv: "laser-srm", weapons: [{ name: "SRM", infantry: "srm", page: 62 }] },
         ],
-        notes: [{ text: "Carries long-range communications and a sensor pack that works as a Beagle active probe.", page: 69 }],
+        notes: [
+          { text: "Attacks as unarmored infantry, one attack with the damage of the troopers left read from the infantry damage table of p. 62; it carries no anti-'Mech weapon.", page: 68 },
+          { text: "Carries long-range communications and a sensor pack that works as a Beagle active probe.", page: 69 },
+        ],
       }),
       suit({
         id: "gray-death-standard", name: "Gray Death Standard", techBase: "inner-sphere", armor: 9, pages: [68, 150], options: STANDARD_IS_OPTIONS,
@@ -247,38 +269,45 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
         notes: [{ text: "Played as the standard Inner Sphere suit (our reading of p. 68); the book prints no Battle Value for it.", page: 68 }],
       }),
       suit({
-        id: "infiltrator-stealth", name: "Infiltrator Stealth", techBase: "inner-sphere", armor: 5, move: { ground: 2 }, antiMech: false, mechanized: false, stealth: [null, 3, 6], pages: [69, 161],
+        id: "infiltrator-stealth", name: "Infiltrator Stealth", techBase: "inner-sphere", uncarried: [{ what: "Grenade hits of 1D6 against infantry", page: 69 }], armor: 5, move: { ground: 2 }, antiMech: false, stealth: [null, 3, 6], pages: [69, 161],
         options: [{ id: "standard", name: "Auto grenade launcher", weapons: [{ name: "Auto grenade launcher (played as a machine gun)", damage: "1 a hit", page: 69 }] }],
         notes: [
           { text: "2 MP, no jump. Stealth armor adds 3 to the to-hit number at medium range and 6 at long range; Beagle and Clan probes cannot find it.", page: 69 },
-          { text: "No leg or swarm attack and no riding an OmniMech. It is no longer limited to four shots (the book's Rules Changes).", page: 69 },
+          { text: "The auto grenade launcher plays as a machine gun that does 1 point a hit; against unarmored infantry each hit does 1D6.", page: 69 },
+          { text: "No leg or swarm attack and no riding an OmniMech.", page: 69 },
+          { text: "It is no longer limited to four shots (the book's Rules Changes).", page: 161 },
         ],
       }),
       suit({
-        id: "infiltrator-mk-ii", name: "Infiltrator Mk. II", techBase: "inner-sphere", armor: 6, move: "unprinted", stealth: [1, 3, 6], pages: [69],
+        id: "infiltrator-mk-ii", name: "Infiltrator Mk. II", techBase: "inner-sphere", uncarried: [{ what: "Limited ECM", page: 69 }, { what: "Assault drop landing", page: 69 }], armor: 6, standardRowReading: true, stealth: [1, 3, 6], pages: [69],
         options: [{ id: "standard", name: "Magshot Gauss rifle", weapons: [{ name: "Magshot Gauss rifle", damage: "2", range: TAG_RANGE, page: 69 }] }],
         notes: [
-          { text: "Faster than the Infiltrator Stealth, but the book prints no MP. No SRM launcher.", page: 69 },
+          // Our reading of pp. 66 and 69: p. 66 gives every suit the standard battle armor rules unless its entry says otherwise, p. 69 calls the Mk. II "faster" than the Stealth and gives it an integral jump pack
+          // and no figure, so it has the standard row of p. 61 (3 Jump, 1 Ground).
+          { text: "Faster than the Infiltrator Stealth, but the book prints no MP, so the standard row is used (our reading of pp. 66 and 69). No SRM launcher.", page: 69 },
           { text: "Stealth armor adds 1 at short, 3 at medium and 6 at long range. Limited ECM on its own hex, working as a Guardian ECM Suite. Lands an assault drop on 3 or better.", page: 69 },
         ],
       }),
       suit({
-        id: "kage", name: "Kage", techBase: "inner-sphere", armor: 5, move: { jump: 4 }, stealth: [null, 3, 6], pages: [69, 70],
+        id: "kage", name: "Kage", techBase: "inner-sphere", uncarried: [{ what: "Support trooper with a compact TAG", page: 70 }], armor: 5, move: { jump: 4 }, stealth: [null, 3, 6], pages: [69, 70],
         options: [
           { id: "small-laser", name: "Small laser", weapons: [{ row: "small-laser-is" }] },
           { id: "flamer", name: "Flamer", weapons: [{ row: "flamer-is" }] },
           { id: "machine-gun", name: "Machine gun", weapons: [{ row: "machine-gun-is" }] },
-          { id: "tag", name: "Compact TAG", weapons: [{ name: "Compact TAG", damage: "Designates", range: TAG_RANGE, page: 70 }] },
+          { id: "tag", name: "Compact TAG", tag: true, weapons: [{ name: "Compact TAG", damage: "Designates", range: TAG_RANGE, page: 70 }] },
         ],
-        notes: [{ text: "Jumps up to 4. Stealth armor adds 3 at medium range and 6 at long range. The weapon is trooper 1's alone; the compact TAG works once a turn while trooper 1 lives.", page: 70 }],
+        notes: [
+          { text: "Jumps up to 4. Stealth armor adds 3 at medium range and 6 at long range. The weapon is trooper 1's alone; the compact TAG works once a turn while trooper 1 lives.", page: 70 },
+          { text: "Beagle active probes and their Clan equivalents cannot find a hidden Kage.", page: 70 },
+        ],
       }),
       suit({
-        id: "kanazuchi", name: "Kanazuchi", techBase: "inner-sphere", armor: 15, move: { ground: 1 }, antiMech: false, mechanized: false, pages: [70],
-        options: [{ id: "standard", name: "Medium laser and two SRM-2 racks", weapons: [{ row: "medium-laser-is" }, { row: "srm-2-is", count: 2 }] }],
+        id: "kanazuchi", name: "Kanazuchi", techBase: "inner-sphere", uncarried: [{ what: "SRM racks that fire once", page: 70 }], armor: 15, move: { ground: 1 }, antiMech: false, pages: [70],
+        options: [{ id: "standard", name: "Medium laser and two SRM-2 racks", weapons: [{ row: "medium-laser-is" }, { row: "srm-2-is", count: 2, shots: 1 }] }],
         notes: [{ text: "1 MP, no jump. The racks fire once each a scenario; the laser and one or both racks may fire in a turn. No leg or swarm attack and no riding an OmniMech.", page: 70 }],
       }),
       suit({
-        id: "longinus", name: "Longinus", techBase: "inner-sphere", armor: 9, pages: [70],
+        id: "longinus", name: "Longinus", techBase: "inner-sphere", uncarried: [{ what: "SRM-2 that bars jumping and anti-'Mech attacks", page: 70 }], armor: 9, pages: [70],
         options: STANDARD_IS_OPTIONS.filter((o) => o.id !== "srm"),
         notes: [{ text: "May carry one SRM-2 with one salvo. While it still carries it, the suit may not jump or make leg or swarm attacks.", page: 70 }],
       }),
@@ -288,11 +317,11 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
         notes: [{ text: "Played as the standard Inner Sphere suit (our reading of p. 67); the book prints no Battle Value for it.", page: 67 }],
       }),
       suit({
-        id: "purifier", name: "Purifier", techBase: "inner-sphere", armor: 6, stealth: "mimetic", pages: [71],
+        id: "purifier", name: "Purifier", techBase: "inner-sphere", uncarried: [{ what: "Narc launcher limits", page: 71 }], armor: 6, stealth: "mimetic", pages: [71],
         options: [
           { id: "er-small-laser", name: "ER small laser", weapons: [{ row: "er-small-laser-is" }] },
-          { id: "tag", name: "Light TAG", weapons: [{ name: "Light TAG", damage: "Designates", range: TAG_RANGE, page: 71 }] },
-          { id: "narc", name: "Compact Narc launcher", weapons: [{ name: "Compact Narc launcher (two salvos)", damage: "Narc beacon", range: ["1-2", "3-4", "5"], page: 71 }] },
+          { id: "tag", name: "Light TAG", tag: true, weapons: [{ name: "Light TAG", damage: "Designates", range: TAG_RANGE, page: 71 }] },
+          { id: "narc", name: "Compact Narc launcher", weapons: [{ name: "Compact Narc launcher (two salvos)", damage: "Narc beacon", range: ["1-2", "3-4", "5"], shots: 2, page: 71 }] },
         ],
         notes: [
           { text: "Mimetic armor: the target movement modifier is +0 if it moved 3 hexes, +1 for 2, +2 for 1 and +3 for 0, in place of the standard ones.", page: 71 },
@@ -300,9 +329,12 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
         ],
       }),
       suit({
-        id: "sloth", name: "Sloth", techBase: "inner-sphere", armor: 5, move: { ground: 3 }, quad: true, antiMech: false, mechanized: false, pages: [71],
-        options: [{ id: "standard", name: "Two small lasers and a magnetic mine launcher", weapons: [{ row: "small-laser-is", count: 2 }, { name: "Magnetic mine launcher (1 mine a trooper)", damage: "4 a mine", page: 71 }] }],
-        notes: [{ text: "Four-legged, 3 MP, no jump. Fires its lasers or its mines in a phase, not both. No leg or swarm attack and no riding an OmniMech.", page: 71 }],
+        id: "sloth", name: "Sloth", techBase: "inner-sphere", uncarried: [{ what: "Lasers or mines in a phase, not both", page: 71 }], armor: 5, move: { ground: 3 }, quad: true, antiMech: false, pages: [71],
+        options: [{ id: "standard", name: "Two small lasers and a magnetic mine launcher", weapons: [{ row: "small-laser-is", count: 2 }, { name: "Magnetic mine launcher (1 mine a trooper)", damage: "4 a mine", shots: 1, perTrooper: true, page: 71 }] }],
+        notes: [
+          { text: "Four-legged, 3 MP, no jump. Fires its lasers or its mines in a phase, not both. No leg or swarm attack and no riding an OmniMech.", page: 71 },
+          { text: "Small laser hits are rolled on the Battle Armor Missiles Table; a magnetic mine needs 8 to hit, modified for movement and terrain as usual.", page: 71 },
+        ],
       }),
     ],
     // The Battle Armor Attack Table (p. 63): troopers that hit, rows 2 to 12 by 1 to 5 active troopers. The sheet prints rows 2 to 11 only; row 12 is the book's own.
