@@ -2000,7 +2000,7 @@ Tuesday 11 February, Cassie's side of the same day ch. 72 spends on a sea cliff.
 7. **The marriage talk is his calculation.** Cressida's own view does not appear, and `11-` §1 attributes the plan to Tarquin's message.
 8. **The Karabela's paint is not a rules effect.** `07-` records the camouflage as canon description; no modifier is invented, and the chapter does not claim one in play.
 9. **The station's numbers are quoted, not derived.** Six reactors, two hundred metres and "nearly two-hundred marines" are the chapter's; nothing is rounded or extrapolated into a garrison order of battle.
-10. **The atlas was corrected, not extended.** Chel was charted only as a *site* on Vidako IV, which contradicted `11-` §3's canon that it is Vidako's moon. It is now a **moon body** of Vidako carrying Fleet Station Chel (moved off the planet) and **The Deeps** as a battlefield site. The radius is marked ours in the body blurb; the gravity is the canon sixth of a g.
+10. **The atlas was extended, and an older error fixed with it.** Chel was charted only as a *site* on Vidako IV, which contradicted `11-` §3's canon that it is Vidako's moon. It is now a **moon body** of Vidako carrying Fleet Station Chel (moved off the planet) and **The Deeps** as a battlefield site. The chapter is what made the extension necessary — Chel is where the station and the duel are, and it was not on the chart as a place at all — and the old placement of the station stayed as a defect found on the way. The radius, the orbit and both new sites' coordinates are marked ours in the atlas text; the gravity is the canon sixth of a g.
 
 **Open.**
 
@@ -2009,5 +2009,47 @@ Tuesday 11 February, Cassie's side of the same day ch. 72 spends on a sea cliff.
 3. Whether Britta Lange is an imperial spy.
 4. Whether the second offer reaches Cassie, and what she does with it.
 5. Whether a cadet's squadron command is a cadet or staff appointment.
+
+**Not added.** The author's note, the Patreon and Discord blocks, the featured-fiction advertisement, the content warning, and the dramatis personae's jokes.
+
+## 54. Chapter 78 (Rear Admiral Townshend), checked
+
+2 March 2848, and the chapter that turns ch. 74's procedure into a worked case. It prices a sentence, disposes of a charge, refers another cadet to a panel, and puts the duel on a calendar with the academy's own staff going along.
+
+**What it establishes.**
+
+- **The preliminary hearing's purpose** (`12-` §6). A recommendation to the superintendent; a same-day judgement means no panel is empanelled; a recommendation of court martial is the only thing that happens.
+- **The relief recorded as justified** (`12-` §6, `22-cast.md`). On Libby's testimony about the refusal to call an evac and the reasons Arc could not call one himself.
+- **Fortin referred onward** (`12-` §6, `22-cast.md`). Her allegations proceed to a full disciplinary panel for knowingly endangering two cadets.
+- **The death root charge dismissed** (`07-` §5, `22-cast.md`). Two dead eggs, a blood concentration, years of unlicensable research, and Vogel's lecture substantiated by six witnesses and her own statement.
+- **The sentence** (`12-` §6, `08-`). Two hundred and fifty demerits per charge, the semester's passes gone, five hours of walking tours per charge, approved by thumbprint.
+- **The advanced survival course** (`12-` §6, §8). The institutional remedy, ordered rather than shown.
+- **The duel's month and arrangements** (`11-` §4). Chel, May, quarters and hangars approved, the media in, Marlowe supervising from her cockpit and Seung's team along.
+- **Townshend in person** (`22-cast.md`). The refusal to be leaned on by anyone, Portsmouth and the Victory, and the order to keep Arc's name quiet until May.
+- **The AI's judgement** (`19-` §4). Iceni could have warned Cassie and chose not to.
+
+**Matched already, and left alone.** Montalban Hall and the courts-martial room (`12-`, chs 63, 67); the inquiry ladder (`12-`, ch. 74); Courtenay (`22-`, ch. 74); the relief and the hearing it triggers (`12-`, chs 72–75); the eggs and the death root (`13-`, `07-` §5); Vogel (`22-`, ch. 71); merits and demerits (`08-`, chs 23, 26, 62); the working tour (`12-`, ch. 65); Radecki on Chel (`12-` §3, ch. 77); Yarborough (`22-`, chs 69, 74); Cassie's record (`12-`, ch. 76).
+
+**Judgement calls.**
+
+1. **The four officials are not a court martial panel.** Ch. 63's panel is eight officers behind a divider; ch. 78's preliminary hearing is the commandant, an instructor, a doctor and the superintendent at a table. Both are recorded as what they are, and the smaller body is not read as a change to the court martial.
+2. **"The circumstances are notes" is a sentence, not a tariff.** The docs record the commandant's words, the figures she imposes and the open question of whether they are standard, rather than deriving a penalty table from one case.
+3. **The walking tours are the working tour under another name.** Ch. 65's merit-earning extra duty is the same practice; `12-` says so and gives ch. 78's hours rather than inventing a separate system.
+4. **The dropped charge is a dismissal, not a precedent.** Townshend's reasoning is quoted and the institutional consequence recorded (Vogel, the write-up, the course); nothing is generalised into a rule about cadet medicine.
+5. **The survival course is an order, not a fact.** `12-` and its open list say no chapter shows it running.
+6. **The duel date is a month, not a day.** "This May" is recorded as May; no date is inferred from the calendar.
+7. **Marlowe's presence is her own decision, reported as such.** It is not folded into the duel's procedure as a rule, because nothing says a commandant always supervises.
+8. **Townshend's Portsmouth is Earth, not a colony.** The Victory and Nelson place Portsmouth on Terra; the docs do not move it.
+9. **Iceni's silence is a judgement with an alternative.** She could have used Lyra and chose not to; `19-` records the line and marks it as her choice rather than as a capability limit.
+10. **A stale citation was removed rather than renumbered.** `06-` cited ch. 78 for the Snarl extraction in its index and in a §7 scenario frame; the captured ch. 78 is this hearing, so the citation is gone from both and the question is filed in `06-` §8 rather than guessed at.
+
+**The atlas, twice touched.** The two loose ends from the ch. 77 commit are closed here: the invented values are now labelled in the atlas itself — "The radius and orbit here are ours; the gravity is canon" on the Chel body, and "Coordinates are ours" on both new sites — and audit §53 no longer describes the change as a correction: it was an **extension** (Chel did not exist as a body at all) that happened to fix an old placement on the way.
+
+**Open.**
+
+1. What the full disciplinary panel does with Fortin.
+2. Whether 250 demerits and five hours a charge is the standard rate.
+3. Whether the advanced survival course is created.
+4. Where the Snarl extraction chapter actually is.
 
 **Not added.** The author's note, the Patreon and Discord blocks, the featured-fiction advertisement, the content warning, and the dramatis personae's jokes.

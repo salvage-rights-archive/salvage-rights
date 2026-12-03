@@ -256,7 +256,7 @@ Five ready-made uses of the above, each tied to a chapter:
 | Frame | Forces | Objective | Rule in play |
 | --- | --- | --- | --- |
 | **Hive assault** (ch. 139) | Imperial combined arms vs hive and spawning warriors | Destroy the incubation chambers before the clock runs out | Swarm spawning, hive as objective |
-| **Extraction from the Snarl** (ch. 78) | A mech lance and a recovery vehicle vs death root | Get the civilians and vehicles out of the growth | Tendrils, distributed, fear |
+| **Extraction from the Snarl** (see §2) | A mech lance and a recovery vehicle vs death root | Get the civilians and vehicles out of the growth | Tendrils, distributed, fear |
 | **The fourth mind** (ch. 116, 130) | A mech lance plus one LeShaii vs an unseen entity | Find it, survive it, and hold the site until relief | Psychic detection and morale attacks |
 | **Ringworld defence** (ch. 89, 95) | Alu'kan defenders and allies vs a raid | Hold the reef line and the terrace approaches | Alu'kan amphibious trait, water terrain |
 | **The empty fleet** (ch. 45) | Any force vs a Black Raptor probe | Identify the fleet and escape with the record | Warp entry, no resupply |
@@ -284,8 +284,11 @@ must be recorded and carried back).
    evidence that she comes from Terra; the capture gives nothing else.
 11. **Does the Radeckis' second offer reach Cassie** (ch. 77), and what does a demand for a recorded commitment of
    support, held for release at a time of their choosing, do to a table that runs the duel as a campaign?
+12. **Where does the Snarl extraction sit?** Earlier passes cited ch. 78 for it, in this section's index and in
+   the §7 frame; the captured ch. 78 is Arc's disciplinary hearing, so both citations are removed rather than
+   guessed at. The chapter that shows the extraction has still to be identified.
 
 ## 9. Chapter index
 
-Na'xir: 18, 55, 56, 93, 95, 99, 107, 112, 117, 139. Death root and the Snarl: 78, 102, 128, 130. The entity: 116,
+Na'xir: 18, 55, 56, 93, 95, 99, 107, 112, 117, 139. Death root and the Snarl: 102, 128, 130. The entity: 116,
 121, 129, 130, 132. Singularity and pirates: 19, 22, 42, 65, 139. Black Raptor: 45, 97.
