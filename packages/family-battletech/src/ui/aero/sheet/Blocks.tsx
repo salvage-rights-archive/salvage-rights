@@ -6,6 +6,7 @@ import { AERO_HEAT_TOP, AT1_HEAT, FIGHTER_RETURN, FLAGGED_HEAT, GROUND_MOVEMENT,
 import type { SheetProfile } from "../../../data/aero-sheet";
 import Frame from "../../sheet/Frame";
 import type { Rect } from "../../sheet/Frame";
+import { FIXED_SHADE } from "../../sheet/CriticalTable";
 import { HEAT_NOTE, MAX_SINKS_DRAWN } from "../../sheet/HeatData";
 import { INK, squeeze } from "../../sheet/text";
 import { linesFor } from "./facts";
@@ -128,6 +129,7 @@ function Inventory({ rect, facts, profile }: Props) {
         const base = top + (index + 1) * rowH;
         return (
           <g key={index} data-line={line === undefined ? undefined : ""}>
+            {line?.fixed === true && facts.omni?.base !== true && <rect data-fixed="" x={x + 20} y={base - 24} width={w - 40} height={rowH - 2} fill={FIXED_SHADE} />}
             <Rule x1={x + 20} x2={x + w - 20} y={base + 4} />
             {line && (
               <>
@@ -181,12 +183,13 @@ export function EquipmentAreas({ rect, facts }: { rect: Rect; facts: FighterFact
         const box = { x: rect.x + (index % 2) * (w + 20), y: rect.y + Math.floor(index / 2) * (h + 20), w, h };
         const lines = facts.weapons.filter((line) => line.loc.split(" ")[0] === code);
         const ammo = facts.ammo.filter((line) => line.includes(`(${code})`));
-        const rows = [...lines.map((line) => ({ text: `${line.qty > 1 ? `${String(line.qty)} x ` : ""}${line.name}`, figures: `Ht ${line.heat}  Dmg ${line.damage}  Rng ${line.hexes}` })), ...ammo.map((text) => ({ text, figures: "" }))];
+        const rows = [...lines.map((line) => ({ text: `${line.qty > 1 ? `${String(line.qty)} x ` : ""}${line.name}`, figures: `Ht ${line.heat}  Dmg ${line.damage}  Rng ${line.hexes}`, fixed: line.fixed && facts.omni?.base !== true })), ...ammo.map((text) => ({ text, figures: "", fixed: false }))];
         const room = Math.floor((box.h - 70) / 62);
         return (
           <Frame key={code} rect={box} title={name.toUpperCase()}>
             {rows.slice(0, room).map((row, i) => (
               <g key={i} data-line="">
+                {row.fixed && <rect data-fixed="" x={box.x + 12} y={box.y + 70 + i * 62 - 24} width={box.w - 24} height={56} fill={FIXED_SHADE} />}
                 <text x={box.x + 20} y={box.y + 70 + i * 62} fontSize={22} fill={INK} {...squeeze(row.text, 22, box.w - 40)}>
                   {row.text}
                 </text>

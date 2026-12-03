@@ -3,7 +3,7 @@
 // holds it, and then it stays listed and the rules check reports it. Every derived figure comes from rules/aero.ts and is left out where
 // the edition prints none.
 import { ENGINE_TYPES } from "../../data/chassis";
-import { CAPITAL_ARMOR_TYPES, CAPITAL_FIGURES, CRAFT_FIGURES, DEFAULT_AERO_EDITION, FIGHTER_FIGURES, aeroTypesFor, fighterArmorTypes, fighterPatchworkTypes, figureOf, kindFigureOf } from "../../data/aero";
+import { CAPITAL_ARMOR_TYPES, CAPITAL_FIGURES, CRAFT_FIGURES, DEFAULT_AERO_EDITION, FIGHTER_FIGURES, aeroEditionName, aeroTypesFor, fighterArmorTypes, fighterPatchworkTypes, figureOf, kindFigureOf } from "../../data/aero";
 import { ERAS, SUB_ERAS } from "../../data/editions";
 import { eraChoice, eraList, useEraRoom } from "../eraChoice";
 import { eraCaptionText } from "../eraCaption";
@@ -33,6 +33,7 @@ import {
 } from "../../rules/aero";
 import type { AeroRecord } from "../../rules/aero";
 import { aeroLowestLevel, fighterArmorOffered, fighterPatchworkOffered } from "../../rules/aero-checks";
+import { fighterLinkOf } from "../../rules/aero-omni";
 import type { Catalog } from "../../rules/catalog";
 import { DEFAULT_LEVEL, levelAtLeast, levelRow } from "../../rules/levels";
 import { own, tidy } from "../../rules/walk";
@@ -64,9 +65,11 @@ function Readout({ lines }: { lines: (string | undefined)[] }) {
 interface PartProps {
   record: AeroRecord;
   onEdit: AeroOnEdit;
+  /** Read-only: seen from a configuration of an OmniFighter, the base's parts are shown as they are and changed on the base. */
+  fixed?: boolean;
 }
 
-export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog: Catalog }) {
+export function IdentityPanel({ record, catalog, onEdit, fixed = false }: PartProps & { catalog: Catalog }) {
   const edition = record.editionId;
   const row = typeRow(edition, record.unitType);
   const level = record.rulesLevel ?? DEFAULT_LEVEL;
@@ -84,6 +87,7 @@ export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog
   const eraOptions = [{ value: "", label: yearEras.length > 1 && eraNeedsPick(record) ? "Choose an era" : "Any era" }, ...eraList(erasForTechBase([...ERAS, ...SUB_ERAS], record.techBase, record.rulesLevel), eraOfRecord(record)).map((era) => eraChoice(era, room, eraOutside(era, record.techBase, record.rulesLevel)))];
   const eraNow = eraOfRecord(record);
   const needsYear = current && record.year === null && level !== "introductory";
+  const onChassis = fighterLinkOf(record.omni) !== undefined;
   return (
     <section className="bt-panel" aria-labelledby="aero-identity">
       <h2 id="aero-identity">Identity</h2>
@@ -92,14 +96,16 @@ export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog
           id="field-name"
           label="Name"
           value={record.name.chassis}
+          disabled={fixed}
           onChange={(v) => {
             onEdit((d) => void (d.name.chassis = v), "name");
           }}
         />
         <TextField
           id="field-name-model"
-          label="Model"
+          label={onChassis ? "Configuration name" : "Model"}
           value={record.name.model}
+          disabled={onChassis}
           onChange={(v) => {
             onEdit((d) => void (d.name.model = v), "name-model");
           }}
@@ -111,6 +117,7 @@ export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog
           options={types}
           hint={row ? `${row.cite}.` : undefined}
           className="bt-level"
+          disabled={fixed}
           onChange={(v) => {
             onEdit((d) => {
               d.unitType = v;
@@ -183,6 +190,7 @@ export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog
             value={yearEras.length > 1 ? (eraNeedsPick(record) ? "" : (eraOfRecord(record)?.id ?? "")) : (eraOfRecord(record)?.id ?? record.era ?? "")}
             options={eraOptions}
             caption={yearEras.length > 1 && eraNeedsPick(record) ? undefined : eraCaptionText(eraNow)}
+            disabled={fixed}
             hint={yearEras.length > 1 ? `The year ${String(record.year)} is in two eras; the era you choose decides the tech base.` : undefined}
             onChange={(v) => {
               onEdit((d) => {
@@ -195,6 +203,7 @@ export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog
           id="field-techBase"
           label="Tech base"
           value={record.techBase}
+          disabled={fixed}
           options={techBaseOptionsFor(record).map(([value, label]) => ({ value, label }))}
           onChange={(v) => {
             onEdit((d) => {
@@ -208,6 +217,7 @@ export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog
           label="Tons"
           value={record.tons}
           min={0}
+          disabled={fixed}
           hint={weightHint(row?.weight)}
           onValid={(v) => {
             onEdit((d) => void (d.tons = v ?? d.tons), "tons");
@@ -220,7 +230,7 @@ export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog
 }
 
 /** Thrust, the engine, structure and fuel, where the unit's edition builds the unit. */
-export function EnginePanel({ record, onEdit }: PartProps) {
+export function EnginePanel({ record, onEdit, fixed = false }: PartProps) {
   const edition = record.editionId;
   const fighter = fighterKind(record);
   const ship = vessel(record);
@@ -246,6 +256,10 @@ export function EnginePanel({ record, onEdit }: PartProps) {
   const towable = ship !== null && figureOf(CRAFT_FIGURES.towingSiShare, edition) !== undefined;
   const kf = capital ? kfDrive(record) : null;
   const sail = capital ? jumpSail(record) : null;
+  // Seen from a configuration of an OmniFighter, the base's fuel is fixed and any fuel above it is the configuration's pods, where the edition names pod fuel (TechManual p. 186; AeroTech 2: Revised p. 55).
+  const link = fighterLinkOf(record.omni);
+  const onConfiguration = link !== undefined && link.isBase !== true;
+  const podFuel = figureOf(FIGHTER_FIGURES.podFuel, edition) === true;
   return (
     <section className="bt-panel" aria-labelledby="aero-engine">
       <h2 id="aero-engine">Engine, structure and fuel</h2>
@@ -256,6 +270,7 @@ export function EnginePanel({ record, onEdit }: PartProps) {
             label={at1 ? "Thrust" : "Safe Thrust"}
             value={record.thrust.safe}
             min={0}
+            disabled={fixed}
             onValid={(v) => {
               onEdit((d) => void (d.thrust.safe = v ?? 0), "thrust");
             }}
@@ -267,6 +282,7 @@ export function EnginePanel({ record, onEdit }: PartProps) {
             label="Engine type"
             value={record.engine.type}
             options={engineOptions}
+            disabled={fixed}
             onChange={(v) => {
               onEdit((d) => void (d.engine.type = v));
             }}
@@ -303,8 +319,9 @@ export function EnginePanel({ record, onEdit }: PartProps) {
           id="field-fuelTons"
           label="Fuel tons"
           value={record.fuelTons}
-          min={0}
-          hint={lot === undefined ? undefined : `sold in lots of ${plural(lot, "ton")}`}
+          min={onConfiguration ? link.baseFuelTons : 0}
+          disabled={onConfiguration && !podFuel}
+          hint={onConfiguration ? (podFuel ? `The base carries ${plural(link.baseFuelTons, "ton")}; fuel above that is pod fuel.` : `The base carries all of this unit's fuel; ${aeroEditionName(edition)} names no pod fuel.`) : lot === undefined ? undefined : `sold in lots of ${plural(lot, "ton")}`}
           onValid={(v) => {
             onEdit((d) => void (d.fuelTons = v ?? 0), "fuelTons");
           }}
@@ -346,7 +363,7 @@ export function EnginePanel({ record, onEdit }: PartProps) {
 }
 
 /** Armor type, tons and the points on each location the edition gives the unit. */
-export function ArmorPanel({ record, onEdit }: PartProps) {
+export function ArmorPanel({ record, onEdit, fixed = false }: PartProps) {
   const edition = record.editionId;
   const fighter = fighterKind(record);
   const ship = vessel(record);
@@ -373,6 +390,7 @@ export function ArmorPanel({ record, onEdit }: PartProps) {
           label="Armor type"
           value={record.armor.type}
           options={types}
+          disabled={fixed}
           onChange={(v) => {
             onEdit((d) => void (d.armor.type = v));
           }}
@@ -383,6 +401,7 @@ export function ArmorPanel({ record, onEdit }: PartProps) {
             label="Armor tons"
             value={record.armor.tons}
             min={0}
+            disabled={fixed}
             hint={armor?.bought === null || armor === null ? undefined : `${plural(armor.bought ?? 0, "point")}`}
             onValid={(v) => {
               onEdit((d) => void (d.armor.tons = v ?? 0), "armor-tons");
@@ -404,6 +423,7 @@ export function ArmorPanel({ record, onEdit }: PartProps) {
                 label={`${aeroLocationName(loc)} armor type`}
                 value={armorTypeAt(record, loc)}
                 options={patchworkTypes}
+                disabled={fixed}
                 hint={patchwork ? `${plural(patchworkSlotsAt(record, loc), "slot")}, ${plural(patchworkTonsAt(record, loc) ?? 0, "ton")}` : undefined}
                 onChange={(v) => {
                   onEdit((d) => void setFighterPatchwork(d, loc, v));
@@ -424,6 +444,7 @@ export function ArmorPanel({ record, onEdit }: PartProps) {
               name={`${aeroLocationName(loc)} armor points`}
               value={record.armor.points[loc] ?? 0}
               min={0}
+              disabled={fixed}
               hint={known.includes(loc) ? (patchwork ? plural(patchworkTonsAt(record, loc) ?? 0, "ton") : undefined) : "this edition has no such location"}
               onValid={(v) => {
                 onEdit((d) => void (d.armor.points[loc] = v ?? 0), `armor-${loc}`);
@@ -445,7 +466,7 @@ export function ArmorPanel({ record, onEdit }: PartProps) {
 }
 
 /** Heat sink type and the sinks added to the engine's free ones. */
-export function HeatPanel({ record, onEdit }: PartProps) {
+export function HeatPanel({ record, onEdit, fixed = false }: PartProps) {
   const edition = record.editionId;
   const fighter = fighterKind(record);
   const ship = vessel(record);
@@ -453,6 +474,9 @@ export function HeatPanel({ record, onEdit }: PartProps) {
   const heat = fighter ? fighterHeat(record) : (ship?.heat ?? null);
   const kinds = kindFigureOf(FIGHTER_FIGURES.heatSinkTypes, fighter ?? "aerospace", edition) ?? ["single", "double"];
   const options = [...kinds, record.heatSinks.type].filter((id, index, all) => all.indexOf(id) === index).map((id) => ({ value: id, label: `${titleCase(id)}` }));
+  // Seen from a configuration of an OmniFighter, the base's sinks and their type are fixed; sinks of the same type above them are the configuration's pods, a ton each and no weapon slot (TechManual p. 193).
+  const link = fighterLinkOf(record.omni);
+  const pods = link !== undefined && link.isBase !== true;
   return (
     <section className="bt-panel" aria-labelledby="aero-heat">
       <h2 id="aero-heat">Heat sinks</h2>
@@ -462,6 +486,7 @@ export function HeatPanel({ record, onEdit }: PartProps) {
           label="Heat sink type"
           value={record.heatSinks.type}
           options={options}
+          disabled={fixed || pods}
           onChange={(v) => {
             onEdit((d) => void (d.heatSinks.type = v));
           }}
@@ -470,7 +495,8 @@ export function HeatPanel({ record, onEdit }: PartProps) {
           id="field-heatSinks-count"
           label="Added heat sinks"
           value={record.heatSinks.count}
-          min={0}
+          min={pods ? link.baseHeatSinks : 0}
+          hint={pods ? `The base adds ${String(link.baseHeatSinks)}; every sink above that is a pod, a ton each and no weapon slot.` : undefined}
           onValid={(v) => {
             onEdit((d) => void (d.heatSinks.count = v ?? 0), "heat-count");
           }}

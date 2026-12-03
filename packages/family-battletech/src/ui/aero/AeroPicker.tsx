@@ -5,7 +5,7 @@ import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { DEFAULT_AERO_EDITION } from "../../data/aero";
 import { aeroCatalogFigures, aeroToHit, aeroWeaponFigures } from "../../data/aero-weapons";
 import type { AeroRecord } from "../../rules/aero";
-import { groupOf, groupRank } from "../../rules/catalog";
+import { groupOf, groupRank, podMountable } from "../../rules/catalog";
 import type { Catalog, EquipmentRow, GroupKey } from "../../rules/catalog";
 import { DEFAULT_LEVEL, equipmentLevel, levelRow } from "../../rules/levels";
 import { dialogKeyDown } from "../editor/dialog";
@@ -42,6 +42,7 @@ export default function AeroPicker({
   catalog,
   title,
   current,
+  podsOnly = false,
   onChoose,
   onClose,
 }: {
@@ -50,6 +51,8 @@ export default function AeroPicker({
   title: string;
   /** The equipment id of an item being replaced: it stays on offer even where the unit's limits would hide it. */
   current?: string;
+  /** The unit is a configuration of an OmniFighter: the items the books bar from pods are not offered (TO:AUE p. 108 and the like). */
+  podsOnly?: boolean;
   onChoose: (row: EquipmentRow) => void;
   onClose: () => void;
 }) {
@@ -68,6 +71,7 @@ export default function AeroPicker({
     const needle = query.trim().toLowerCase();
     const byGroup = new Map<string, Group>();
     for (const row of offeredEquipment(record, catalog, everything, current)) {
+      if (podsOnly && !podMountable(row)) continue;
       if (needle !== "" && ![row.name, ...row.aliases].some((name) => name.toLowerCase().includes(needle))) continue;
       const key = groupOf(row);
       const group = byGroup.get(key.id) ?? { ...key, rows: [] };
@@ -76,7 +80,7 @@ export default function AeroPicker({
     }
     for (const group of byGroup.values()) group.rows.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }) || a.techBase.localeCompare(b.techBase));
     return [...byGroup.values()].sort((a, b) => groupRank(a.id) - groupRank(b.id));
-  }, [catalog, record, everything, query, current]);
+  }, [catalog, record, everything, query, current, podsOnly]);
 
   const total = groups.reduce((sum, group) => sum + group.rows.length, 0);
   const isOpen = (group: Group, index: number) => toggled[group.id] ?? (query.trim() !== "" || index < OPEN_AT_FIRST);
