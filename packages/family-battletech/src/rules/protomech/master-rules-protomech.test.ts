@@ -1,7 +1,6 @@
-// A ProtoMech built under Master Rules, Revised (FanPro 35000): construction, pp. 124-126, read against the page images (audit A section 5.3 and
-// section 4, "unit-type" and "parts"). Four of the designs are the published ProtoMechs of Maximum Tech, Revised (p. 99, "ProtoMech Table"), which
-// the Mordel set holds a record of: their builds (never their Battle Values, which are BV2) add up to their tonnage to the kilogram, and that is the
-// check that the arithmetic below is the book's. Every figure is worked in a comment.
+// A ProtoMech built under Master Rules, Revised (FanPro 35000): construction, pp. 124-126, read against the page images (audit A section 5.3 and section 4, "unit-type" and "parts"). The eight designs are
+// the published ProtoMechs of Technical Readout: 3060 (FanPro 10987), pp. 196-203, built in master-rules-designs.ts from the page images (Maximum Tech, Revised p. 99 prints no builds): each adds up to its
+// tonnage to the kilogram, and that is the check that the arithmetic below is the book's. Every figure is worked in a comment.
 import { beforeAll, describe, expect, it } from "vitest";
 import { PROTO_STRUCTURE } from "../../data/protomech";
 import { createCatalog, loadCatalog } from "../catalog";
@@ -11,8 +10,8 @@ import { checkProto } from "./checks";
 import { offeredEquipment } from "./offered";
 import { newProtoRecord } from "./record";
 import type { ProtoMount, ProtoRecord } from "./record";
+import { MASTER_RULES as MR, PUBLISHED, published } from "./master-rules-designs";
 
-const MR = "master-rules-revised";
 const TW = "total-warfare";
 const BOOK = "BattleTech Master Rules, Revised Edition";
 const at = (page: number): string => `${BOOK}, p. ${String(page)}`;
@@ -23,31 +22,46 @@ beforeAll(async () => {
 
 const mount = (id: string, equipmentId: string, location: string, extra: Partial<ProtoMount> = {}): ProtoMount => ({ id, equipmentId, name: id, location, ...extra });
 const make = (fields: Partial<ProtoRecord> & { tons: number; walk: number }, editionId = MR): ProtoRecord => ({ ...newProtoRecord({ editionId, tons: fields.tons, walk: fields.walk }), ...fields });
+const roc = (): ProtoRecord => published("Roc");
 const errors = (record: ProtoRecord) => checkProto(record, catalog).filter((f) => f.level === "error");
 const named = (record: ProtoRecord, check: string) => checkProto(record, catalog).filter((f) => f.check === check);
 
-/** Roc (7 t), Maximum Tech, Revised p. 99. Walk 5, run 5 x 1.5 = 7.5 -> 8, engine 7 x 8 = 56 -> 60 (rating over 39 not divisible by 5: the next one up).
- *  structure 7 x 100 = 700; engine 60 = 1,500 (Fusion Engine Table, p. 117); cockpit 500; jump 5 x 100 (6 to 9 tons) = 500; heat 5 (ER Medium Laser) x 250 = 1,250;
- *  armor 31 x 50 = 1,550; ER Medium Laser 1,000. 700 + 1,500 + 500 + 500 + 1,250 + 1,550 + 1,000 = 7,000. */
-const roc = (): ProtoRecord => make({ tons: 7, walk: 5, jump: 5, heatSinks: 5, mainGun: true, armor: { hd: 3, t: 10, la: 4, ra: 4, lg: 7, mg: 3 }, mounts: [mount("l", "er-medium-laser-clan", "mg")] });
-/** Harpy (2 t). Walk 3, run 4.5 -> 5, engine 2 x 5 = 10 -> 10 x 25 = 250 (under 40: 25 kg a point). structure 200; engine 250; cockpit 500; jump 3 x 50 (2 to 5 tons) = 150;
- *  armor 11 x 50 = 550; Machine Gun 250; 20 shots x 5 kg = 100. 200 + 250 + 500 + 150 + 550 + 250 + 100 = 2,000. */
-const harpy = (): ProtoRecord => make({ tons: 2, walk: 3, jump: 3, armor: { hd: 2, t: 4, la: 1, ra: 1, lg: 3, mg: 0 }, mounts: [mount("g", "machine-gun-clan", "t", { shots: 20 })] });
-/** Gorgon (8 t). Walk 4, run 6, engine 8 x 6 = 48 -> 50 = 1,500. structure 800; engine 1,500; cockpit 500; heat 1 (ER Micro Laser) x 250 = 250; armor 34 x 50 = 1,700; ER Micro Laser 250;
- *  LRM 10 tubes x 200 = 2,000; ammunition 12 shots x 10 missiles x 25 / 3 = 1,000. 800 + 1,500 + 500 + 250 + 1,700 + 250 + 2,000 + 1,000 = 8,000. */
-const gorgon = (): ProtoRecord =>
-  make({ tons: 8, walk: 4, heatSinks: 1, mainGun: true, armor: { hd: 4, t: 12, la: 4, ra: 4, lg: 7, mg: 3 }, mounts: [mount("e", "er-micro-laser-clan", "t"), mount("m", "lrm-5-clan", "mg", { tubes: 10, shots: 12 })] });
-/** Minotaur (9 t). Walk 3, run 4.5 -> 5, engine 9 x 5 = 45 = 1,000. structure 900; engine 1,000; cockpit 500; jump 3 x 100 = 300; heat 10 (two ER Medium Lasers) x 250 = 2,500; armor 36 x 50 = 1,800;
- *  two ER Medium Lasers 2,000. 900 + 1,000 + 500 + 300 + 2,500 + 1,800 + 2,000 = 9,000. */
-const minotaur = (): ProtoRecord =>
-  make({ tons: 9, walk: 3, jump: 3, heatSinks: 10, armor: { hd: 5, t: 15, la: 3, ra: 3, lg: 10, mg: 0 }, mounts: [mount("a", "er-medium-laser-clan", "t"), mount("b", "er-medium-laser-clan", "t")] });
+// The weights of the eight designs, in kilograms (structure, engine, cockpit 500, jump jets, heat sinks at 250 a point, armor at 50 a point, then the items):
+//  Harpy (2 t, p. 196): walk 3, run 4.5 -> 5, engine 2 x 5 = 10 -> 10 x 25 = 250 (under 40: 25 kg a point). structure 200; engine 250; cockpit 500; jump 3 x 50 (2 to 5 tons) = 150;
+//   armor 11 x 50 = 550; Machine Gun 250; 20 shots x 5 kg = 100. 200 + 250 + 500 + 150 + 550 + 250 + 100 = 2,000.
+//  Siren (3 t, p. 197): walk 10, run 15, engine 3 x 15 = 45 = 1,000 (Fusion Engine Table, p. 117). structure 300; engine 1,000; cockpit 500; armor 12 x 50 = 600; a Light Machine Gun of 250 in each arm and
+//   10 shots x 5 kg = 50 of ammunition beside it, no heat sinks (a machine gun makes no heat). 300 + 1,000 + 500 + 600 + 2 x (250 + 50) = 3,000.
+//  Satyr (4 t, p. 198): walk 7, run 10.5 -> 11, engine 4 x 11 = 44 -> the 45 engine, 1,000. structure 400; engine 1,000; cockpit 500; heat 2 (ER Small Laser) x 250 = 500; armor 12 x 50 = 600; ER Small Laser 500;
+//   Light Active Probe 500 (an equipment item of the torso). 400 + 1,000 + 500 + 500 + 600 + 500 + 500 = 4,000.
+//  Centaur (5 t, p. 199): walk 6, run 9, engine 5 x 9 = 45 = 1,000. structure 500; engine 1,000; cockpit 500; heat 1 (ER Micro Laser) x 250 = 250; armor 20 x 50 = 1,000; ER Micro Laser 250 in the main gun;
+//   SRM 2 tubes 2 x 250 = 500 and its 10 volleys x 2 missiles x 10 kg = 200; LRM 3 tubes 3 x 200 = 600 and its 8 volleys x 3 missiles x 25 / 3 = 200 (the torso holds two items, 500 + 600 = 1,100 kg).
+//   500 + 1,000 + 500 + 250 + 1,000 + 250 + 500 + 200 + 600 + 200 = 5,000.
+//  Hydra (6 t, p. 200): walk 4, run 6, engine 6 x 6 = 36 -> 36 x 25 = 900. structure 600; engine 900; cockpit 500; heat 1 (Micro Pulse Laser) x 250 = 250; armor 29 x 50 = 1,450; Streak SRM 3 tubes 3 x 500 = 1,500
+//   in the main gun with 10 volleys x 3 missiles x 10 kg = 300; Micro Pulse Laser 500. 600 + 900 + 500 + 250 + 1,450 + 1,500 + 300 + 500 = 6,000.
+//  Roc (7 t, p. 201): walk 5, run 5 x 1.5 = 7.5 -> 8, engine 7 x 8 = 56 -> 60 (rating over 39 not divisible by 5: the next one up).
+//   structure 7 x 100 = 700; engine 60 = 1,500 (Fusion Engine Table, p. 117); cockpit 500; jump 5 x 100 (6 to 9 tons) = 500; heat 5 (ER Medium Laser) x 250 = 1,250;
+//   armor 31 x 50 = 1,550; ER Medium Laser 1,000. 700 + 1,500 + 500 + 500 + 1,250 + 1,550 + 1,000 = 7,000.
+//  Gorgon (8 t, p. 202): walk 4, run 6, engine 8 x 6 = 48 -> 50 = 1,500. structure 800; engine 1,500; cockpit 500; heat 1 (ER Micro Laser) x 250 = 250; armor 34 x 50 = 1,700; ER Micro Laser 250;
+//   LRM 10 tubes x 200 = 2,000; ammunition 12 shots x 10 missiles x 25 / 3 = 1,000. 800 + 1,500 + 500 + 250 + 1,700 + 250 + 2,000 + 1,000 = 8,000.
+//  Minotaur (9 t, p. 203): walk 3, run 4.5 -> 5, engine 9 x 5 = 45 = 1,000. structure 900; engine 1,000; cockpit 500; jump 3 x 100 = 300; heat 10 (two ER Medium Lasers) x 250 = 2,500; armor 36 x 50 = 1,800;
+//   two ER Medium Lasers 2,000. 900 + 1,000 + 500 + 300 + 2,500 + 1,800 + 2,000 = 9,000.
 
 describe("the designs the book's rules build", () => {
-  it("weighs four published ProtoMechs at exactly their tonnage and finds nothing wrong, with no year, era or level to ask for", () => {
-    for (const [name, record] of [["Roc", roc()], ["Harpy", harpy()], ["Gorgon", gorgon()], ["Minotaur", minotaur()]] as const) {
-      expect(tally(record, catalog).total, name).toBe(record.tons * 1000);
-      expect(checkProto(record, catalog), name).toEqual([]);
+  it("weighs all eight published ProtoMechs at exactly their tonnage and finds nothing wrong, with no year, era or level to ask for", () => {
+    expect(PUBLISHED.map((p) => p.name)).toEqual(["Harpy", "Siren", "Satyr", "Centaur", "Hydra", "Roc", "Gorgon", "Minotaur"]);
+    for (const p of PUBLISHED) {
+      const record = p.build();
+      expect(tally(record, catalog).total, p.name).toBe(record.tons * 1000);
+      expect(checkProto(record, catalog), p.name).toEqual([]);
     }
+  });
+  it("holds what the Siren, Centaur, Hydra and Satyr put where the other four do not: arm weapons, two torso items, a Streak launcher in the main gun, an equipment item", () => {
+    const siren = tally(published("Siren"), catalog);
+    expect(siren.lines.filter((l) => l.label.startsWith("Light Machine Gun")).map((l) => [l.label, l.kg])).toEqual([["Light Machine Gun", 250], ["Light Machine Gun ammunition", 50], ["Light Machine Gun", 250], ["Light Machine Gun ammunition", 50]]);
+    const centaur = tally(published("Centaur"), catalog);
+    expect(centaur.lines.filter((l) => l.label === "SRM 2" || l.label === "LRM 3").map((l) => l.kg)).toEqual([500, 600]); // 1,100 kg in the torso, under its 2,000
+    expect(tally(published("Hydra"), catalog).lines.filter((l) => l.label.startsWith("Streak SRM 3")).map((l) => l.kg)).toEqual([1500, 300]);
+    expect(tally(published("Satyr"), catalog).lines.find((l) => l.label === "Light Active Probe")?.kg).toBe(500);
   });
   it("reads the structure and armor tables as printed: 2 to 9 tons, one main gun location of 1 box and 3 armor points", () => {
     // Internal Structure Table (p. 124): head, torso, each arm, legs, main gun boxes; ProtoMech Armor Table (p. 125): the most armor in each.
@@ -132,9 +146,19 @@ describe("the findings cite the book's own pages", () => {
     expect(named(make({ tons: 9, walk: 3, mounts: [mount("a", "er-micro-laser-clan", "t", { rear: true })] }), "rear")).toEqual([]);
   });
   it("bars what the book bars: CASE, A-pods, MASC, targeting computers, ATMs and double heat sinks", () => {
-    for (const id of ["case-clan", "a-pods-clan", "masc-clan", "targeting-computer-clan", "atm-6-clan", "double-heat-sink-clan"]) {
+    // Each barred item is an error citing the page that bars it: p. 125 for the special construction, MASC, CASE, A-pods and targeting computers, p. 126 for ATMs and double heat sinks; the message names the thing.
+    const barred: [string, number, string][] = [
+      ["case-clan", 125, "CASE"],
+      ["a-pods-clan", 125, "A-pods"],
+      ["masc-clan", 125, "MASC"],
+      ["targeting-computer-clan", 125, "targeting computers"],
+      ["atm-6-clan", 126, "ATMs"],
+      ["double-heat-sink-clan", 126, "double heat sinks"],
+    ];
+    for (const [id, page, what] of barred) {
       const found = named(make({ tons: 9, walk: 3, mainGun: true, mounts: [mount("x", id, "mg")] }), "item").filter((f) => f.level === "error");
-      expect(found.map((f) => f.cite), id).toEqual([expect.stringContaining(BOOK)]);
+      expect(found.map((f) => f.cite), id).toEqual([at(page)]);
+      expect(found[0]?.message, id).toContain(what);
       expect(offeredEquipment(make({ tons: 9, walk: 3 }), catalog).map((r) => r.id), id).not.toContain(id);
     }
   });
