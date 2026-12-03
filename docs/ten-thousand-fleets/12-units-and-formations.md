@@ -245,8 +245,7 @@ Admiral (Nakagami); Vice Admiral (Madine); Colonel (Lee Ascania, marines). The R
   the capture.
 - **Carried open from ch. 78:** whether the **advanced survival course** for upperclassmen is created, and whether
   the death-root treatment is taught in it as medicine or as a warning.
-- **Carried open from ch. 84:** whether the mines in Dead Man's Drop are ever investigated as a breach of the imperial duelling
-  laws. Arc reads them as planted for him to use and says so on the record; no chapter shows a panel, a report or a charge.
+- **Carried open from ch. 85:** whether the mines case goes anywhere. Yarborough arrests Radecki's two hangars-on and takes the Kestrel's computer unit under the emperor's authority, on duelling-law, conspiracy and trafficking charges; no chapter yet shows a court, and nothing says whether the charges reach Senator Radecki himself.
 **Settled from the capture since this list was written.** Ch. 74 answers the two items ch. 72 left open. **What Arc is charged with** is now on the record: absence without leave, leaving his post as sentinel before being relieved, wrongful use and possession of a controlled substance (deathroot flower), and the automatic hearing any relief of a superior sets off. **Who holds him, and on whose authority,** is answered too: academy military police, who escort him to the commandant and then release him to his classes rather than to detention. Both now sit in §6.
 
 ### Last-generation chassis still in service

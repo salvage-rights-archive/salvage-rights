@@ -2290,3 +2290,40 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 5. What became of the Karabela — recorded in the log as unstated.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
+
+## 61. Chapter 85 (Departures), checked
+
+18 May 2848 and the days after. The duel's aftermath, the mine plot's author, and the party that ends the semester.
+
+**What it establishes.**
+
+- **The mines were Yarborough's** (`11-` §10, `22-`). Triggers removed, all but one set to refuse Radecki, kept live for a record.
+- **The arrests and the charges** (`12-` §8, `22-`). A marine platoon under the emperor's authority; duelling law, conspiracy, trafficking; the Kestrel's computer as evidence.
+- **The AI's access was granted** (`19-` §8). The authorization question is answered; the legal one is not.
+- **The floor under Dead Man's Drop** (`04-` §8). Nearly two thousand metres.
+- **Rock blocks the feed** (`04-` §5). Signal lost in the lower chambers and back where there is less stone.
+- **DelVeccio's** (`11-` §3). Wood, natural fibre, an Italian menu, and the commandant paying.
+- **The cast's summer** (`22-`). Cassie's fight with Yarborough, Radecki's fall and concussion, Vee's ark-fleet, Rain's ringworld.
+
+**Matched already, and left alone.** The Deeps (`04-`, ch. 83); the ejection and verdict (`11-` §4, chs 82, 84); Yarborough (`22-`, chs 69, 78, 81); Auctoritas Station and Pinnacle Station (`11-` §3); Senator Catalina (`11-` §4); Stellar Abyss (`11-`, ch. 45); Naku and Kitree (`22-`).
+
+**Judgement calls.**
+
+1. **The open question filed last chapter is rewritten, not left standing.** Ch. 84's "who left the mines" is answered here by name and method; `11-` §10 now says so and keeps only what is still open, which is whether the charges hold.
+2. **The record mine is the ch. 83 one.** Yarborough's evidence is Radecki's signal detonating "that first mine", which is the late detonation behind Arc; `11-` links the two chapters so the sequence reads as the serial has it.
+3. **The authority is the emperor's.** Yarborough acts on it rather than on the academy's or the Senate's, and the docs keep the distinction.
+4. **The charges are listed as the chapter lists them** — duelling law, conspiracy, and smuggling or weapons trafficking — without inventing a statute or a court.
+5. **Two thousand metres is a floor, not a survey.** `04-` records it as a partial answer to how deep the Deeps go, since one pod's fall is not a map.
+6. **The comms rule is a terrain consequence**, added to `04-` because granite and basalt between the mech and the station are what break the feed.
+7. **Cassie's strength is her own claim in a fight.** "Faster than you and stronger than you" is dialogue; the cast annotation about genetic engineering is not promoted into a rules entry.
+8. **Italian is a Terran dialect here**, and `11-` says so without implying Imperial Standard is anything but the standard.
+9. **The unsaid "I love you" is a beat, not a fact to rule on.** The log records that neither said it and why she did not; nothing is asserted about what either feels beyond the page.
+10. **Yarborough's operation is recorded without endorsement.** The docs give her reasoning and Cassie's objection in the same breath, and neither is adopted as the book's judgement.
+
+**Open.**
+
+1. Whether the charges reach Senator Radecki.
+2. Whether the operation is reviewed.
+3. Arc's and Cassie's summer.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
