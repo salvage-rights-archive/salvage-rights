@@ -6,7 +6,8 @@ import type { Catalog } from "../../rules/catalog";
 import { armorPoints, locationsOf, mountName, plainRun, rowOf, runMP, structurePoints, structureRow } from "../../rules/protomech/build";
 import { isGlider, speedLabels } from "../../rules/protomech/config";
 import { jumpMP, jumpSystemOf, optionSummary, wingBonus } from "../../rules/protomech/options";
-import { protoBattleValue, protoCost } from "../../rules/protomech/rating";
+import { protoBattleValueFor } from "../../rules/protomech/battle-value";
+import { protoCost } from "../../rules/protomech/rating";
 import { protoOfficialState } from "../../rules/protomech/official";
 import { officialLabel } from "../../rules/official";
 import { protoTitle } from "../../rules/protomech/record";
@@ -46,7 +47,7 @@ export function inventoryOf(record: ProtoRecord, catalog: Catalog): { location: 
 
 /** The facts of one block, in the sheet's words. */
 export function protoFacts(record: ProtoRecord, catalog: Catalog) {
-  const bv = protoBattleValue(record, catalog);
+  const bv = protoBattleValueFor(record, catalog);
   const row = structureRow(record);
   const locations = locationsOf(record).map((code) => ({ code, name: PROTO_LOCATION_NAMES[code] ?? code, armor: record.armor[code] ?? 0, structure: row?.structure[code] }));
   return {
