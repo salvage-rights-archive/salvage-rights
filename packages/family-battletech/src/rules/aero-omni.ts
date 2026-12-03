@@ -19,7 +19,7 @@ import type { Catalog } from "./catalog";
 import type { Finding } from "./checks";
 import { BASE, chassisFindings, configurationTitle, definedNotes, fixedMountsAfter, identityOf, omniLinkOf, omniTechnologyMessage, overlayOf, readChassis, stripPod, writeConfigurationEdit, writeIdentity } from "./omni-core";
 import type { Allowed, ChassisCore, ChassisReading, ConfigurationCore, OmniFamily, OmniLinkCore } from "./omni-core";
-import { aeroLocationName, fighterArcs, fighterKind, fighterTally, locationsOf, withDefaults } from "./aero";
+import { aeroLocationName, fighterArcs, fighterKind, fighterTally, withDefaults } from "./aero";
 import type { AeroMount, AeroRecord, NewAeroFields } from "./aero";
 import { newAeroRecord } from "./aero";
 import { checkAero } from "./aero-checks";
@@ -238,6 +238,9 @@ export function fighterPodSpace(chassis: FighterChassis, catalog: Catalog): { to
   return spaceOfBase(build(chassis, undefined), catalog);
 }
 
+/** The pod space as one sentence, for the finding and the screen alike (the finding adds its full stop): the tons and the open weapon slots of each arc, in the record's own order. */
+export const fighterPodSpaceText = (space: { tons: number; arcs: Record<string, number> }): string => `Pod space: ${tonsText(space.tons)}; open weapon slots: ${Object.entries(space.arcs).map(([arc, open]) => `${aeroLocationName(arc)} ${String(open)}`).join(", ")}`;
+
 /** The base of a resolved configuration, worked out from its link: the fixed items, the base's heat sinks and the base's fuel, nothing else. */
 const baseOf = (record: AeroRecord, link: FighterLink): AeroRecord => ({ ...record, mounts: record.mounts.filter((m) => link.baseMountIds.includes(m.id)), fuelTons: link.baseFuelTons, heatSinks: { ...record.heatSinks, count: link.baseHeatSinks } });
 
@@ -326,9 +329,7 @@ export function omniFindings(record: AeroRecord, catalog: Catalog): AeroFinding[
     }
   }
   if (link.isBase) {
-    const space = spaceOfBase(record, catalog);
-    const arcs = locationsOf(record).arcs.filter((arc) => Object.hasOwn(space.arcs, arc));
-    out.push(note("omni-pod-space", "note", `Pod space: ${tonsText(space.tons)}; open weapon slots: ${arcs.map((arc) => `${aeroLocationName(arc)} ${String(space.arcs[arc])}`).join(", ")}.`, { ...withCite(stepCite(edition, "base")) }));
+    out.push(note("omni-pod-space", "note", `${fighterPodSpaceText(spaceOfBase(record, catalog))}.`, { ...withCite(stepCite(edition, "base")) }));
   }
   // Omni technology is one row for every Omni unit: Inner Sphere 3052, Clan 2856 (production), prototypes about 2854 (TechManual p. 292; Interstellar Operations: Alternate Eras p. 45). Only the current rules date it.
   if (omniFighterOf(edition)?.dated === true) {

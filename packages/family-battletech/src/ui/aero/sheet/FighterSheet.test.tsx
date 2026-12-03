@@ -10,7 +10,7 @@ import { aeroBattleValue, aeroCost } from "../../../rules/aero-bv";
 import { MAX_SINKS_DRAWN } from "../../sheet/HeatData";
 import { MAX_BUBBLES_DRAWN, MAX_SI_DRAWN } from "./Diagram";
 import FighterSheet from "./FighterSheet";
-import { weaponLines } from "./facts";
+import { linesFor, weaponLines } from "./facts";
 import { fighterOmni } from "../../../rules/aero-omni";
 import { sabutaiChassis } from "../../../rules/aero-omni-fixtures";
 import { BASE } from "../../../rules/omni-core";
@@ -56,6 +56,24 @@ describe("The fighter record sheets", () => {
       expect(svg.querySelectorAll("[data-line]").length, profile.id).toBeGreaterThanOrEqual(2);
       // A browser refuses (and reports as an error) a text length that is not positive.
       expect([...svg.querySelectorAll("[textLength]")].every((t) => Number(t.getAttribute("textLength")) > 0), profile.id).toBe(true);
+      cleanup();
+    }
+  });
+
+  it("draws eight inventory lines on an AeroTech 2 sheet, and says where the ninth is: in the text copy, never dropped silently", () => {
+    const ids = ["medium-laser-is", "small-laser-is", "large-laser-is", "ac-5-is", "ac-10-is", "srm-4-is", "lrm-10-is", "machine-gun-is", "ppc-is"];
+    expect(linesFor({ layout: "at2" })).toBe(8);
+    expect(linesFor({ layout: "current" })).toBe(14);
+    for (const profile of SHEET_PROFILES.filter((p) => p.layout === "at2" && p.kind === "aerospace")) {
+      const record = fighterFor(profile, { mounts: ids.map((id, i) => ({ id: `w${String(i)}`, equipmentId: id, name: catalog.byId(id)?.name ?? id, arc: "NO" })) });
+      expect(weaponLines(record, catalog), profile.id).toHaveLength(9);
+      const { svg, container } = drawn(record, profile);
+      const inventory = svg.querySelector("[data-inventory]");
+      expect(inventory?.querySelectorAll("[data-line]").length, profile.id).toBe(8);
+      expect(inventory?.textContent, profile.id).toContain("1 more line is in the text version of this sheet.");
+      // The ninth line (the last in the sheet's order) is in the text copy of the sheet.
+      const ninth = weaponLines(record, catalog)[8];
+      expect(container.textContent, profile.id).toContain(ninth?.name ?? "no ninth line");
       cleanup();
     }
   });
@@ -160,14 +178,47 @@ describe("The fighter record sheets", () => {
     expect([...svg.querySelectorAll('[data-area="NO"] text')].map((t) => t.textContent)).toContain("100000000 (1000000000)");
   }, 30_000);
 
-  it("keeps an OmniFighter base's pod space lines between the sheet's name line and its first block, clear of SALVAGE RIGHTS above and the frames below", () => {
-    const base = fighterOmni.resolve(sabutaiChassis(catalog, () => "prime", "tw-tm-so"), BASE);
-    if (!base) throw new Error("no base");
-    const { svg } = drawn(base);
-    const lines = [...svg.querySelectorAll<SVGTextElement>("[data-omni]")];
-    expect(lines).toHaveLength(2);
+  it("puts an OmniFighter base's pod space inside the data block, below the tech base line and above the inventory, and nothing under the SALVAGE RIGHTS mark", () => {
+    for (const edition of ["tw-tm-so", "aerotech2", "aerotech2-revised"]) {
+      const base = fighterOmni.resolve(sabutaiChassis(catalog, () => "prime", edition), BASE);
+      if (!base) throw new Error("no base");
+      const { svg } = drawn(base);
+      // Nothing is printed at the head beside the edition line any more: lines under the mark read as part of it.
+      expect(svg.querySelectorAll("[data-omni]"), edition).toHaveLength(0);
+      const lines = [...svg.querySelectorAll<SVGTextElement>("[data-podspace] text")];
+      expect(lines.map((t) => t.textContent), edition).toEqual(["Pod space: 44.5 tons", "Open weapon slots: Nose 5, Left Wing 4, Right Wing 4, Aft 5"]);
+      const frame = [...svg.querySelectorAll("rect")].find((rect) => rect.getAttribute("rx") === "20" && /FIGHTER DATA|VESSEL DATA/.test(rect.nextElementSibling?.textContent ?? ""));
+      if (!frame) throw new Error("no data block");
+      const top = Number(frame.getAttribute("y"));
+      const bottom = top + Number(frame.getAttribute("height"));
+      const tech = [...svg.querySelectorAll<SVGTextElement>("text")].find((t) => t.textContent === "Tech base:");
+      const inventory = svg.querySelector<SVGTextElement>("[data-inventory] > text");
+      if (!tech || !inventory) throw new Error("no tech base line or inventory");
+      let last = Number(tech.getAttribute("y")) + 6; // ink below the tech base baseline
+      for (const line of lines) {
+        const y = Number(line.getAttribute("y"));
+        // A 20-unit line's ink runs about 16 above its baseline and 5 below: it sits under the tech base line and clear of the line before it.
+        expect(y - 16, `${edition} ${line.textContent ?? ""}`).toBeGreaterThanOrEqual(last);
+        last = y + 5;
+        expect(last, edition).toBeLessThan(bottom);
+      }
+      // The inventory title (24 units, ink about 19 above its baseline) starts below the last pod space line, inside the same block.
+      expect(Number(inventory.getAttribute("y")) - 19, edition).toBeGreaterThanOrEqual(last);
+      expect(Number(inventory.getAttribute("y")), edition).toBeLessThan(bottom);
+      cleanup();
+    }
+  });
+
+  it("keeps the shaded-lines legend of a configuration at the head, clear of SALVAGE RIGHTS above and the frames below", () => {
+    const prime = fighterOmni.resolve(sabutaiChassis(catalog, () => "prime", "tw-tm-so"), "prime");
+    if (!prime) throw new Error("no Prime");
+    const withFixed = fighterOmni.resolve({ ...sabutaiChassis(catalog, () => "prime", "tw-tm-so"), base: { ...sabutaiChassis(catalog, () => "prime", "tw-tm-so").base, mounts: [{ id: "fx", equipmentId: "er-small-laser-clan", name: "ER Small Laser", arc: "NO" }] } }, "prime");
+    if (!withFixed) throw new Error("no Prime with a fixed item");
+    const { svg } = drawn(withFixed);
+    const legends = [...svg.querySelectorAll<SVGTextElement>("[data-omni]")];
+    expect(legends.length).toBeGreaterThan(0);
     // SALVAGE RIGHTS sits on the baseline 170 and the blocks begin at 220 (a frame's title tab a little above): a 19-unit line's ink runs about 15 above its baseline and 4 below.
-    for (const line of lines) {
+    for (const line of legends) {
       const y = Number(line.getAttribute("y"));
       expect(y - 15, line.textContent ?? "").toBeGreaterThanOrEqual(177);
       expect(y + 4, line.textContent ?? "").toBeLessThanOrEqual(216);

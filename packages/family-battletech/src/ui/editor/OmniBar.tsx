@@ -1,6 +1,7 @@
-// What an OmniMech chassis adds to the editor: the tab strip over its base and configurations (Prime, A, B...) with the controls that add,
-// copy, rename, reorder and delete a configuration, the pod space readout, what an edit to the base breaks in each configuration, and the
-// side-by-side comparison. The chassis lives in the page's history; every change here goes back to it through `onChassis`.
+// What an Omni chassis of any family (OmniMech, OmniVehicle, OmniFighter) adds to its editor: the tab strip over its base and configurations (Prime, A, B...) with the controls that add,
+// copy, rename, reorder and delete a configuration (`ConfigurationBar`), what an edit to the base breaks in each configuration (`BaseBreaks`) and the side-by-side comparison (`CompareView`, which
+// takes the family's own columns). The OmniMech's pod space panel and comparison columns are here too; the vehicle and the fighter keep theirs beside their own editors. The chassis lives in the
+// page's history; every change here goes back to it through `onChassis`.
 import { useDeferredValue, useId, useMemo, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
 import { bvLabel, bvSpelled } from "../../data/editions";

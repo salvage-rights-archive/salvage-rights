@@ -150,6 +150,10 @@ export const OMNI_VEHICLE_FIGURES = {
   pages: { base: 95, turret: 108, heatSinks: 104, allowed: 20, alternate: 20, structure: 99 },
 } as const;
 
+/** Items with no Battle Value 2 of their own on a vehicle: cargo space. The book's worked example values the Hephaestus Primary, whose base keeps 4 tons of cargo (TechManual p. 108), from its armor, structure,
+ * probe, ECM suite and lasers alone (BV v4.1 p. 308), so none is counted (our reading of that example for every vehicle). Battle Value 1 has its own list, with its own page (data/bv1.ts). */
+export const VEHICLE_BV2_NO_BV = { cite: { book: BV, page: 308 }, stems: ["cargo-standard"] };
+
 /** BV (v4.1 replacement pages, "Calculating Vehicle BV"). */
 export const VEHICLE_BV = {
   cite: { book: BV, page: 302 },

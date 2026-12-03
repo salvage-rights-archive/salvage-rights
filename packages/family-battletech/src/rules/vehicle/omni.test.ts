@@ -5,7 +5,7 @@ import { BASE, applyEditToDoc, brokenBy, omniLinkOf } from "../omni-core";
 import { vehicleBv } from "./bv";
 import { checkVehicle } from "./checks";
 import { vehicleCost } from "./cost";
-import { newVehicleChassis, turretLoad, vehicleAllowed, vehicleChassisWithDefaults, vehicleOmni, vehiclePodSpace } from "./omni";
+import { newVehicleChassis, turretLoad, vehicleAllowed, vehicleChassisWithDefaults, vehicleOmni, vehiclePodSpace, vehiclePodSpaceText } from "./omni";
 import type { VehicleChassis } from "./omni";
 import { newVehicleRecord, slotTally, turretTons, vehicleTally, withDefaults } from "./vehicle";
 import { HEPHAESTUS_FIXED, hephaestusChassis, hephaestusPrime, mountOf } from "./fixtures";
@@ -158,6 +158,25 @@ describe("what is checked of an OmniVehicle", () => {
   it("a turret weight set on a record that is on no chassis is refused", () => {
     const record: VehicleRecord = { ...hephaestusPrime(), turretTons: 0.5 };
     expect(said(record, "omni-turret-fixed")).toMatchObject([{ level: "error" }]);
+  });
+  it("says the pod space in one sentence for the finding and the screen, and leaves the turret out of it where no turret weight is set", () => {
+    const chassis = hephaestus();
+    const weighed = vehiclePodSpace(chassis, catalog);
+    expect(vehiclePodSpaceText(weighed)).toBe("Pod space: 6 tons, 8 item slots, with up to 5 tons of it in the turret");
+    expect(said(vehicleOmni.resolve(chassis, BASE)!, "omni-pod-space")[0]?.message).toBe(`${vehiclePodSpaceText(weighed)}.`);
+    // The same base with a turret and no weight set: nothing is said of "up to 0 tons in the turret".
+    const unweighed = { ...chassis, base: { ...chassis.base } };
+    delete unweighed.base.turretTons;
+    const space = vehiclePodSpace(unweighed, catalog);
+    expect("turretTons" in space).toBe(false);
+    expect(vehiclePodSpaceText(space)).toBe("Pod space: 6.5 tons, 8 item slots");
+    expect(vehiclePodSpaceText(space)).not.toMatch(/turret/);
+  });
+  it("a fixed turret of 0 tons says what an empty turret says (TechManual p. 107): it weighs nothing and the vehicle may go without it; one of a real weight says nothing", () => {
+    const chassis = hephaestus();
+    const base = (turretTons: number) => vehicleOmni.resolve({ ...chassis, base: { ...chassis.base, turretTons } }, BASE)!;
+    expect(said(base(0), "turret").map((f) => [f.level, f.cite])).toEqual([["note", { book: "TechManual", page: 107 }]]);
+    expect(said(base(0.5), "turret")).toEqual([]);
   });
   it("a turret on a base that has no weight set is an error to fix", () => {
     const chassis = hephaestus();

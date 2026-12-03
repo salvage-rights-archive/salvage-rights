@@ -4,7 +4,7 @@ import { newAeroRecord, fighterArcs, fighterTally, withDefaults } from "./aero";
 import type { AeroRecord } from "./aero";
 import { aeroCost } from "./aero-bv";
 import { checkAero } from "./aero-checks";
-import { fighterChassisFindings, fighterChassisWithDefaults, fighterOmni, fighterPodSpace, newFighterChassis } from "./aero-omni";
+import { fighterChassisFindings, fighterChassisWithDefaults, fighterOmni, fighterPodSpace, fighterPodSpaceText, newFighterChassis } from "./aero-omni";
 import type { FighterChassis } from "./aero-omni";
 import { SABUTAI_FIXED, aeroMount, sabutaiChassis, sabutaiPrime } from "./aero-omni-fixtures";
 import { loadCatalog } from "./catalog";
@@ -212,6 +212,13 @@ describe("the base", () => {
     expect(found.filter((f) => f.check === "weight")).toEqual([]);
     expect(found.find((f) => f.check === "omni-pod-space")).toMatchObject({ level: "note", cite: "TechManual, p. 181" });
     expect(found.find((f) => f.check === "omni-pod-space")?.message).toBe("Pod space: 44.5 tons; open weapon slots: Nose 5, Left Wing 4, Right Wing 4, Aft 5.");
+  });
+  it("says the pod space in one sentence for the finding and the screen", () => {
+    const text = fighterPodSpaceText(fighterPodSpace(sabutai(), catalog));
+    expect(text).toBe("Pod space: 44.5 tons; open weapon slots: Nose 5, Left Wing 4, Right Wing 4, Aft 5");
+    expect(checkAero(fighterOmni.resolve(sabutai(), BASE)!, catalog).find((f) => f.check === "omni-pod-space")?.message).toBe(`${text}.`);
+    // One ton is a ton, not tons.
+    expect(fighterPodSpaceText({ tons: 1, arcs: { NO: 1 } })).toBe("Pod space: 1 ton; open weapon slots: Nose 1");
   });
   it("an overweight configuration is told in pod tons", () => {
     const chassis = sabutai();
