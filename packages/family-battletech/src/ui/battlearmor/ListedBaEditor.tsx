@@ -2,6 +2,7 @@
 // how many troopers are present, their Gunnery and a note. No construction panel is shown: the book has none for battle armor. Every figure is the suit's own, with the page it is on.
 import { useMemo, useRef } from "react";
 import { Link } from "react-router";
+import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { bvLabel } from "../../data/editions";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { battleValue, unitCost } from "../../rules/battlearmor/bv";
@@ -50,7 +51,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
   const suitsOf = (base: string) => units.suits.entries.filter((s) => s.techBase === base || s.id === record.listed?.entry);
   const groups = [{ label: record.techBase === "clan" ? "Clan suits" : "Inner Sphere suits", options: suitsOf(record.techBase).map((s) => ({ value: s.id, label: s.name })) }];
   const label = bvLabel(record.editionId, "battlearmor");
-  const bvCite = listedBv?.cites.some((c) => c.book === units.levelThree?.book) === true ? `${units.levelThree?.book ?? ""}, ${page(93)}` : page(pages.bv);
+  const bvCite = listedBv?.cites.some((c) => c.book === units.levelThree?.book) === true ? `${units.levelThree?.book ?? ""}, ${page(BV1_LEVEL_THREE.units.page)}` : page(pages.bv);
   const costCite = cost.cite !== undefined && cost.cite.book !== ruleset.rules?.book ? `${cost.cite.book}, ${page(cost.cite.page)}` : page(pages.cost);
   // The special equipment of Level Three a suit may have (submersible, Maximum Tech p. 42) from the level that lists it; what the record already holds stays.
   const three = units.levelThree;

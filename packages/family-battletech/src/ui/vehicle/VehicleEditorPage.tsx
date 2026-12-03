@@ -29,6 +29,7 @@ import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import VehicleBoundary from "./VehicleBoundary";
 import VehicleOfficialPanel, { VehicleOfficialBadge } from "./VehicleOfficial";
 import { ArmorPanel, EnginePanel, EquipmentPanel, HeatPanel, IdentityPanel, locationFieldId, mountDomId } from "./VehicleParts";
+import VehicleLevelThree from "./VehicleLevelThree";
 import { VEHICLE_HOME, vehicleEditorHref, vehicleSheetHref } from "./routes";
 import { VEHICLE_COMPARE, VehiclePodSpace, vehicleCompareNote } from "./VehiclePodSpace";
 import { COPY_FAILED, makeVehicleCopy } from "./edit";
@@ -351,6 +352,7 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
         <div className="bt-editor__fields" data-picture="false">
           <IdentityPanel record={record} onEdit={onEdit} fixed={fixedHere} />
           <EnginePanel record={record} onEdit={onEdit} fixed={fixedHere} />
+          <VehicleLevelThree record={record} onEdit={onEdit} fixed={fixedHere} />
           <HeatPanel record={record} catalog={catalog} onEdit={onEdit} />
           <VehicleOfficialPanel key={record.id} record={record} onEdit={onEdit} />
         </div>
