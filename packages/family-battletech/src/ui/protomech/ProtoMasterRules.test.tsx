@@ -7,6 +7,7 @@ import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, RouterProvider, createMemoryRouter, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { loadCatalog } from "../../rules/catalog";
+import { protoBattleValue } from "../../rules/protomech/rating";
 import { newProtoRecord } from "../../rules/protomech/record";
 import type { ProtoMount, ProtoRecord } from "../../rules/protomech/record";
 import HomePage from "../HomePage";
@@ -220,6 +221,19 @@ describe("the shelf and the copy to another edition", () => {
     expect(list.textContent).toMatch(/BV2 \d/);
     expect(list.textContent).toContain("BV1 is Battle Value 1");
     expect(list.textContent).toContain("BV2 is Battle Value 2");
+  });
+
+  it("gives a current-edition row the BV2 the rules give it, nothing else, and offers its copy to the Core Rulebook and Master Rules, Revised (deliberate: the shelf is as the 'Mech and vehicle shelves are)", async () => {
+    const user = userEvent.setup();
+    const record = roc({ id: "p3" }, TW);
+    await save(record);
+    render(<MemoryRouter><ProtoSavedUnits /></MemoryRouter>);
+    const list = (await screen.findByRole("heading", { name: "Your ProtoMechs" })).closest("section") as HTMLElement;
+    await waitFor(() => expect(list.textContent).toContain(`BV2 ${String(protoBattleValue(record, catalog).total)}`));
+    expect(list.textContent).not.toContain("BV1");
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition: Roc A" }));
+    const dialog = await screen.findByRole("dialog");
+    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Core Rulebook (BCR) / TechManual", "Master Rules, Revised"]);
   });
 
   it("copies a saved ProtoMech to the other edition, saved and opened in its own editor with notes that say what it lacks", async () => {
