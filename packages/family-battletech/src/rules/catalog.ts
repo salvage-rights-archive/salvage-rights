@@ -415,7 +415,7 @@ export function inventoryLines(record: MechRecord, catalog: Catalog): InventoryL
       });
       const damageOf = (r: EquipmentRow | undefined) => {
         const physical = r && Object.hasOwn(PHYSICAL_BV.rows, r.id) ? PHYSICAL_BV.rows[r.id]?.damage : undefined;
-        return physical === undefined ? (r?.damage ?? DASH) : String(typeof physical === "number" ? physical : physicalDamage(physical, record.tons));
+        return physical === undefined || physical === "talons" ? (r?.damage ?? DASH) : String(typeof physical === "number" ? physical : physicalDamage(physical, record.tons));
       };
       const modes = row?.modes;
       // A physical weapon that makes no heat (a hatchet, a sword) prints a dash, as the published sheets do; a gun's 0 stays 0.
