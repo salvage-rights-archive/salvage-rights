@@ -52,13 +52,13 @@ export function protoBattleValue1(record: ProtoRecord, catalog: Catalog, pilot: 
       continue;
     }
     const stem = stemOf(row.id);
-    // CASE, MASC and triple-strength myomer have no BV of their own (note C); a TAG has none unless Arrow IV homing missiles are in play (note A), which a ProtoMech cannot carry.
+    // CASE, MASC and triple-strength myomer have no BV of their own (note C); a TAG has none of its own either, but adds to the final BV when the unit or its fighting group has an Arrow IV with homing missiles (note A: a group is not on a record, so that is not worked out here).
     if (NO_BV_OF_THEIR_OWN.stems.includes(stem)) {
       noBv.push(`${name} (no BV of its own: it changes neither the damage dealt nor survival, p. ${String(NO_BV_OF_THEIR_OWN.page)})`);
       continue;
     }
     if (TAG_ARROW.tagIds.includes(row.id)) {
-      noBv.push(`${name} (no BV of its own; it adds ${String(TAG_ARROW.points)} to the final BV only beside an Arrow IV with homing missiles, which a ProtoMech cannot carry, p. ${String(TAG_ARROW.page)})`);
+      noBv.push(`${name} (no BV of its own; with Arrow IV and homing missiles it adds ${String(TAG_ARROW.points)} to the final BV, p. ${String(TAG_ARROW.page)})`);
       continue;
     }
     const entry = bv1Entry(row.id);
@@ -119,20 +119,24 @@ export function protoBattleValue1(record: ProtoRecord, catalog: Catalog, pilot: 
   // ---- Final (p. 154, 158): the sum rounded, then the skill multiplier, last ------------------------------------------------------
   const baseBv = roundHalfUp(defensiveRating + offensiveRating);
   const skillMultiplier = skillMultiplier1({ gunnery: pilot.gunnery, piloting: PROTO_DEFENSIVE.skillColumn });
+  const total = roundHalfUp(baseBv * skillMultiplier);
   const steps: ProtoBvStep[] = [
     { label: "Armor factor", value: tidy(armor), note: `${String(armorPoints(record))} points x ${String(PROTO_DEFENSIVE.armorFactor)}` },
     { label: "Half the structure points", value: tidy(structure), note: `${String(structurePoints(record) ?? 0)} / 2` },
     { label: "Tonnage", value: tonnage, note: "added for a ProtoMech" },
     { label: "Defensive equipment", value: tidy(defensiveEquipment) },
+    { label: "Defensive subtotal", value: tidy(subtotal), note: `${String(tidy(armor))} + ${String(tidy(structure))} + ${String(tonnage)} + ${String(tidy(defensiveEquipment))}` },
     { label: "Defensive movement factor", value: factor, note: `Running ${String(running)}${jumping > 0 ? `, jumping ${String(jumping)} (1 more for the jump)` : ""}: Target Movement Modifier +${String(modifier)}, and 0.1 more for a ProtoMech` },
     { label: "Defensive Battle Rating", value: tidy(defensiveRating) },
     { label: "Weapons, ammunition and equipment", value: tidy(weaponBv), note: swapped ? "the weapons that fire to the rear counted as the front, being worth more" : undefined },
     { label: "Speed factor", value: speedFactor, note: `Running ${String(running)} + Jumping ${String(jumping)} = ${String(speed)}` },
     { label: "Offensive Battle Rating", value: tidy(offensiveRating) },
-    { label: "Skill multiplier", value: skillMultiplier, note: `Gunnery ${String(pilot.gunnery)}, column ${String(PROTO_DEFENSIVE.skillColumn)} (a ProtoMech pilot has no Piloting Skill)` },
+    { label: "Defensive + Offensive, rounded", value: baseBv, note: `${String(tidy(defensiveRating))} + ${String(tidy(offensiveRating))} = ${String(tidy(defensiveRating + offensiveRating))}` },
+    { label: "Skill multiplier", value: skillMultiplier, note: `Gunnery ${String(pilot.gunnery)}, column ${String(PROTO_DEFENSIVE.skillColumn)}: a ProtoMech pilot has no Piloting Skill` },
+    { label: "BV1 for this pilot", value: total },
   ];
   return {
-    total: roundHalfUp(baseBv * skillMultiplier),
+    total,
     defensive: { armor: tidy(armor), structure: tidy(structure), equipment: tidy(defensiveEquipment), subtotal: tidy(subtotal), targetModifier: modifier, factor, rating: tidy(defensiveRating), tonnage },
     offensive: { weapons: tidy(weaponBv), ammunition: tidy(ammunition), speed, speedFactor, rating: tidy(offensiveRating) },
     lines,

@@ -65,7 +65,7 @@ export default function ProtoSheetPage() {
           {point.length > 0 && <button type="button" className="bt-button" onClick={() => { window.print(); }}>Print</button>}
         </div>
         <p className="bt-hint">Prints on one page, Letter or A4. In the print dialog, turn off headers and footers. A Point holds up to five ProtoMechs.</p>
-        {point.some((r) => bvLabel(r.editionId, "protomech") === "BV1") && <p className="bt-hint">The book prints a Battle Value for each ProtoMech and none for a Point, so the sheet shows one for each.</p>}
+        {point.some((r) => bvLabel(r.editionId, "protomech") === "BV1") && <p className="bt-hint">The book works out a Battle Value for each ProtoMech, not for a Point, so the sheet shows one for each.</p>}
         {missing.length > 0 && <p role="status">{`${String(missing.length)} saved ${missing.length === 1 ? "unit" : "units"} named in the address could not be found on this device.`}</p>}
         {errors > 0 && <p role="status">{`The Point has ${String(errors)} rules ${errors === 1 ? "error" : "errors"}. The sheet shows the units as saved.`}</p>}
         <h2>The Point</h2>

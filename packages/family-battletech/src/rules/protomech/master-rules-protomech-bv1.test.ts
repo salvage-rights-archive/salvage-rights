@@ -160,6 +160,41 @@ describe("the Artemis IV in a ProtoMech's Battle Value (pp. 157-158, note B)", (
 });
 
 
+describe("the steps the screen lists", () => {
+  it("run in the order of the method, with the defensive subtotal before the factor and the rounding before the skill, so each can be checked against the book", () => {
+    const bv = protoBattleValue1(roc(), catalog);
+    expect(bv.steps?.map((s) => s.label)).toEqual([
+      "Armor factor",
+      "Half the structure points",
+      "Tonnage",
+      "Defensive equipment",
+      "Defensive subtotal",
+      "Defensive movement factor",
+      "Defensive Battle Rating",
+      "Weapons, ammunition and equipment",
+      "Speed factor",
+      "Offensive Battle Rating",
+      "Defensive + Offensive, rounded",
+      "Skill multiplier",
+      "BV1 for this pilot",
+    ]);
+    const step = (label: string) => bv.steps?.find((s) => s.label === label);
+    // Roc: 31 + 9 + 7 + 0 = 47; 65.8 + 218.16 = 283.96, rounded 284 (p. 154 rounds here and nowhere before).
+    expect(step("Defensive subtotal")).toMatchObject({ value: 47, note: "31 + 9 + 7 + 0" });
+    expect(step("Defensive + Offensive, rounded")).toMatchObject({ value: 284, note: "65.8 + 218.16 = 283.96" });
+    expect(step("Skill multiplier")).toMatchObject({ value: 1, note: "Gunnery 4, column 5: a ProtoMech pilot has no Piloting Skill" });
+    expect(step("BV1 for this pilot")).toMatchObject({ value: 284 });
+    // Gunnery 3 is 1.2: the rounded 284 x 1.2 = 340.8, 341.
+    const better = protoBattleValue1(roc(), catalog, { gunnery: 3, piloting: 5 });
+    expect([better.steps?.find((s) => s.label === "Skill multiplier")?.value, better.steps?.find((s) => s.label === "BV1 for this pilot")?.value]).toEqual([1.2, 341]);
+  });
+  it("says of a TAG that, with Arrow IV and homing missiles in its group, it adds to the final Battle Value (note A), not that a ProtoMech cannot carry them", () => {
+    const bv = protoBattleValue1(make({ tons: 9, walk: 3, mounts: [mount("t", "tag-clan", "t")] }), catalog);
+    expect(bv.noBv).toEqual(["t (no BV of its own; with Arrow IV and homing missiles it adds 200 to the final BV, p. 157)"]);
+  });
+});
+
+
 describe("the skill multiplier", () => {
   it("uses the table's 5 column whatever the Piloting skill, because a ProtoMech pilot has none (p. 158)", () => {
     // Roc base 284. Gunnery 3: 1.20 -> 340.8 -> 341; Gunnery 5: 0.90 -> 255.6 -> 256; Gunnery 4 with any Piloting: 1.00.
