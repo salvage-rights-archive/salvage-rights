@@ -154,6 +154,8 @@ than a stated establishment, and it is recorded rather than reconciled.
 | The advanced survival course | The institutional answer to the death root case, and Townshend's rather than Marlowe's: the file is to be **written up**, the treatment **taught in one of the advanced survival courses, for upperclassmen**, and **Doctor Vogel** is to be "talked to" about "speculation about risky medical procedures in front of first year cadets". No chapter yet shows the course running | 78 |
 | Fighting a Kestrel | It fights at range and from above — a kilometre up, missiles first, **bunker-busters** to dig the other side out of cover and short-range rockets if the first volley fails. Its **fuel tanks explode** when a laser reaches them; it carries **no beam sabre** unless a tech crew replaces a whole arm to fit one, and Kestrel pilots do not train on melee at all, so a chromium club, sonic claws or a plasma blade "will rip him to pieces" at contact range (ch. 44) | 44 |
 | Study rooms | Tycho Hall's are signed out by the **Residential Advisor**, normally for a few hours at a time unless an instructor's group project needs them; each has a holo-projector with a power switch under the table edge (ch. 44) | 44 |
+| Residential Advisors | Third years only, and never fourth years: ch. 94's rule is that a fourth year leaves on the *Honorius* once the first semester ends, so the post goes to someone who will still be there. Karisa Lynstan-Hanigata held it in 2847–8 and is a first class in 2848, and **Kievit Red Crest** took the post for the year — her room refitted with a wraparound screen and her war-gaming collection | 3, 47, 94 |
+| The fourth-year cruise | The fourth years leave at mid-year, not at graduation: ch. 54 shipped the previous cohort out on the *Honorius* in January, and ch. 94 has this year's staying "until after winter break", which is the same rhythm and why the campus is packed in August — with the new intake and the fourth years in it at once | 54, 94 |
 | Applied Tactics and Simulations | **DeVault's practicum**, the course he recruits Arc into in ch. 45. "Very nearly unique among the offerings": war studies majors only, **only on his recommendation**, met every semester and **repeatable for credit** as often as a cadet will take it — he tells them to carry it from now until graduation. The equivalent of a lab course in the sciences rather than a lecture, run in the **holo-tank** with **Skuld** adjudicating; first years sit it beside first class cadets, who act as teaching assistants for the opening session. No formal rules, no terrain modifiers to memorise and no morale system to game — the scenarios run on the fleet's engagement records since unification and on classified blueprints (ch. 54) | 45, 54 |
 | The holo-tank | The half-sphere taking up nearly a third of the war studies building — the dome Arc sees on the approach to Nakagami Hall — and the room Applied Tactics meets in. A balcony a third of the way up the dome holds four rows of seats, a waist-high railing and a bank of flat-screen control panels; DeVault teaches from it with no podium and no notes, and looks more at home there than in a lecture hall. Arc measures it against the holo-planetarium of his childhood at the Avataran Shahar Museum of Science (ch. 54). The lowest level of the dome, along the outside wall, is a ring of **individual cubicles** joined by a semi-circular corridor, one assigned to each cadet for the semester and keyed to that cadet's neural lace, biometrics and AI; professors, TAs and Skuld hold override privileges. Each is a plain grey room with a padded chair, a small desk for a tablet and a holo-projector the size of a desktop, and the scenario can be started by the cadet's own AI on Skuld's authority (chs. 54–55) | 54, 55 |
 | Demerits and conduct | Fighting is a violation of the academy code of conduct, punished by **fifty to four hundred demerits** or expulsion (ch. 26); merits run the other way, and Commandant Marlowe paid Arc and Cassie **fifty merits each** for a street rescue she could not punish and expected to be called heroism once the rumours spread, then confined them to campus for a week (ch. 26) | 26 |
@@ -202,6 +204,10 @@ Ajewọle); Commander (Fjellner); Captain (Marlowe, Lewry); Commandant (Marlowe)
 Admiral (Nakagami); Vice Admiral (Madine); Colonel (Lee Ascania, marines). The RPG ladder already in
 `08-rpg.md` lines up with these.
 
+Ch. 94 adds the appointment the ladder has no rung for: a **third-class patrol leader**, which is what Kievit
+Red Crest offers to recommend Arc for in the second semester of his second year — a cadet in the command chair,
+on the strength of the simulations course and one patrol that has to not be a disaster.
+
 ## 7. Using this in the two games
 
 - **Tacticalis:** the ch. 103 chart is the deployment rule — a scenario is built from squads of four and
@@ -240,6 +246,9 @@ Admiral (Nakagami); Vice Admiral (Madine); Colonel (Lee Ascania, marines). The R
 - **Carried open from ch. 76:** how a qualification run is scored when the course is taken out of order. The
   targets are proximity-activated, a descent from the rim sets several going at once, and the automated system is
   described as falling "into confusion"; nothing says whether such a run is scored, penalised or thrown out.
+- **Carried open from ch. 94:** whether Arc gets the **third-class patrol leader** appointment. Kievit Red
+  Crest's offer is conditional on their first patrol of the year going well and on Libby agreeing, and no
+  chapter yet shows either the patrol or the answer.
 - **Carried open from ch. 76 (a split in wording, not a contradiction):** the pass mark is "a hit rate in excess
   of sixty-percent" there and "a sixty percent hit rate" at ch. 37. Whether exactly sixty passes is unstated, and
   both readings are kept.

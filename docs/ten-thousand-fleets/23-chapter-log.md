@@ -4063,3 +4063,43 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open, filed where the docs keep them.** Who the dead of K2-155d were, and whether the Na'xir have anything to do with them, since the chapter offers a date and not an identification (`11-` §10, `06-` §8). Where the Na'xir actually come from, which the fleet itself says it does not know (`11-` §10, `06-` §8). And whether anyone takes the ducal-guard buy-out (`11-` §10).
 
 **Not added.** The author's note (the newest Patreon subscribers, the discord, the mech link, the half-million figure's source in the WW2 US Marines, the Blood Hawk art, and the week's teaching), the advertisement for *Chaos Disciples*, and the dramatis personae's annotations — "Roomate bonding time.", "Knows the difference between mass and weight :).", "Hears lots of fleet rumors.", "Casually drops that her society has written records going back thirteen thousand years...", "Away-team member. Apparently did not wear a red-shirt, though.", "Hugger."
+
+## Chapter 94 — Planning for the Future
+
+**Stated.** 14 August 2848, Academy Hill, Vidako — the weekend of arrivals, then Sunday afternoon in the infirmary. Arc's POV.
+
+**The weekend.** Students keep arriving in groups of a dozen or more, because fleet "was, it seemed, determined to make certain there would be no lost cadets during a time of war"; the new class of mole rats and the fourth years, who will not leave on the *Honorius* until after winter break, make the campus feel packed. Arc spends Saturday and Sunday catching up at Tycho Hall and saying hello to the upperclassmen and professors he met the year before — and finds that **Karisa Lynstan-Hanigata** will not be the Residential Advisor this year, because she is a first class now. **Kievit Red Crest** has the post, and the room.
+
+**The new RA.** Flopsy is gone, and so are the shoji screens, the potted bamboo, the butsudan and the incense: the walls are plain white, fitted with a **three-hundred-and-sixty-degree wraparound screen** that reaches almost to the floor and covers the ceiling, showing a champagne-and-pink-rose sky under a **triple star**, cliffs carved by an ancient sea, vines and trees, and grasses moving above a river. A display case is half assembled on the desk, beside an army transport sized for dozens of models and a set of painting supplies. The rule she gives them is institutional: fourth years are not offered the RA post, because they leave at mid-year, so it goes to a third year — "Third years only".
+
+**Tacticalis.** This year's tournament went to **Charles Zhèng**, who won with the new Na'xir army list "mostly cause everyone else didn't know how to deal with it" and went on to Luna. With no new blood in **Applied Tactics and Simulations**, Kievit reckons Arc is her only competition — Cal and Sloane are retaking it, and **Christina Fortin** is out of the class entirely: "not on any kind of leadership track, not after what she pulled", lucky to get two patrols, "absolute last of the list". Kievit asked to hook **Skuld** into the study room's holoprojectors and was refused — "Artificial Intelligences like Skuld aren't a toy, Red Crest" — in a pitch-perfect DeVault.
+
+**The deal.** She is setting a map table up in a study room and has loaner armies, because Arc brought two figures and left the rest at home. "You're the only one around besides Skuld and DeVault who should be able to give me a challenge, so you're going to. And in return, I'll make it more than worth your while." Cassie reads it the wrong way and gets "Not like that, princess… I don't want your boyfriend's body - I want his mind." What she offers is a place on her first patrol of the year, two days after commencement, and a recommendation of Arc as a **third-class patrol leader for the second semester** if it does not turn into "some kind of rolling disaster" — "actual experience in the command chair, which you need as soon as you can get it". Arc takes it, on condition that Seung can work around the patrol, and Kievit asks for C'rise as the fourth.
+
+**The vial.** Sunday afternoon, Seung cracks the case open, slots the frosted vial into a machine and puts the read-out on a screen: "Very efficient and already tuned to your genetic profile. Nothing wasted here, no corners skipped." She had expected to find a template off the rack and finds a **matched set**: the Brain Flush leaves room for the **Comprehensive G-Force Adaptation**, reinforcing the vessels around the eyes and brain against a stroke, with adrenaline work at the brainstem. Then the part she would not have built: a section that makes the modified DNA pass through sperm production, "designed to be inherited by any children you have", dominant, with the code to grow that brain from fetus to adolescent without tumours — "the sort of thing that dukes add when they're having work done on their children in the womb". The academy's mandate is "cheap, quick improvements that will result in a better pilot"; this is neither.
+
+**What Arc does with it.** He works out that the emperor was thinking about his future grandchildren, wonders whether Cassie knows, imagines asking her, and decides: "I would just keep this particular revelation to himself for now." Then he thanks Seung, learns the vial stays in cold storage, and flees "not only the office but the entire infirmary".
+
+**The schedule.** Treatment after the patrol, once the mole rats' inoculations are done: **07:00 on Monday 24 August**, nothing to eat that morning or after sleep the night before, professors informed. He will be sick about a week, with the first **twenty-four hours** in the infirmary because that is when a fever is dangerous; the changes then take most of the rest of the year, because the virus accelerates cell death and the body can only turn over so much at once. "One morning, probably over next summer, you'll stay out late and expect to be dead tired… and find it's a pleasant surprise when you feel fresh and well-rested."
+
+**Matched already.** Tycho Hall, the RA and the study rooms (`12-` §6, chs. 3, 47); Karisa and Flopsy (`22-`, chs. 3, 35); Applied Tactics and Skuld (`20-` §5, `19-`, ch. 54); DeVault's refusal to let the AI run games (`19-`, ch. 54); Christina's relief of command and its aftermath (`22-`, chs. 72, 78); merits and the retrovirus price (`08-`, chs. 22, 52); Seung and the g-force adaptation (`08-`, `species/human.md`, chs. 29, 88); the Brain Flush (`07-`, chs. 7, 76, 92); the *Honorius* (`12-`, ch. 54); the third-class year and the patrol list (`12-` §6, ch. 58).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Kievit as RA** | Third years only, and the room refitted | `12-` §6, `22-` |
+| **Beecher's cousin** | The one family fact either of them has | `22-` |
+| **The fourth-year cruise** | They leave at mid-year, not at graduation | `12-` §6, `06-` §1 |
+| **Christina's fall** | Out of the tactics course, last on the patrol list | `22-` |
+| **Third-class patrol leader** | The appointment Kievit offers to recommend | `12-` §7, §8 |
+| **Tacticalis as a scene** | Zhèng's win, the map table, the refused AI | `20-` §5, `11-` §3 |
+| **Skuld is not a toy** | The request that was turned down | `19-` |
+| **The matched set** | Built for the g-force adaptation to fit into | `07-` §4, `08-` §6 |
+| **The heritable section** | Dukes' work, written into the sperm | `08-` §6, `species/human.md` |
+| **The treatment schedule** | Fasting, a day in the infirmary, a week ill | `08-` §6, `22-` |
+| **Arc's silence** | He decides not to tell Cassie | `11-` §10 |
+
+**Open, filed where the docs keep them.** Whether Arc tells Cassie what the virus was built to do, since he decides against it and the chapter ends before anything follows (`11-` §10). Whether he gets the **third-class patrol leader** appointment, which depends on a patrol and on Libby (`12-` §8).
+
+**Not added.** The author's note (the newest Patreon subscriber, the discord, the mech link, "New RA! And she's brought her entire war-gaming collection."), the advertisement for *Reborn as a Demonic Rock*, and the dramatis personae's annotations — "Taking advantage of opportunities.", "Thought she was going to have to get jealous for a moment.", "Third class cadet, RA for the year, and cousin of Beecher. Has a very nice collection of brushes, washes and paints.", "Loves to create super soldiers with cybernetic implants and genetically engineered retroviruses."

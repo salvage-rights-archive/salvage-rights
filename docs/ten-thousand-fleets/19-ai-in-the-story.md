@@ -150,7 +150,7 @@ mechanism that blinds an AI to classified material can be used on it without war
 | Amarok | Commandant Amelia Raab Marlowe | 101 |
 | Aegis | Jessica Morrow, Imperial Guard and first named on the page in ch. 81, where Cassie hears it as Aegis records the Radecki meeting at Jessica's command — two copies of the conversation, one per AI | 81, 121 |
 | Egeria | Ogden Autenrieth-Fujita the Second | 19 |
-| Skuld | The academy (Fleet-built, third and youngest training AI; siblings at Luna and Morena) | 54 |
+| Skuld | The academy (Fleet-built, third and youngest training AI; siblings at Luna and Morena) Ch. 94 has Kievit Red Crest refused permission to hook Skuld into a study room's holoprojectors for extra games — "Artificial Intelligences like Skuld aren't a toy, Red Crest" — in Professor DeVault's voice | 54, 94 |
 | Praetorian | Fletcher Radecki | 77 |
 | Whisper | Rain — reads her the adoption paperwork over her own ocular nerve, offering summary or detail, and is the calm voice through the panic: "It's a trauma response. Don't let yourself spiral. Just breathe." | 89 |
 | Talon | Kievit Red Crest | 135 |

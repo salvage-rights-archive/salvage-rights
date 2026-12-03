@@ -110,6 +110,14 @@ is found and the public is sold the war, and it is not how officers are trained.
 design, which is the thing DeVault is arguing against in the fiction. Worth knowing before anyone calls the tabletop
 "the academy simulator": they are different instruments with different jobs.
 
+**The competitive scene, as ch. 94 shows it.** Tacticalis is played for standing, not just for marks: that year's
+tournament was won by **Charles Zhèng**, who took it with "that new Na'xir army list - mostly cause everyone else
+didn't know how to deal with it", and went on to the fleet academy on Luna. At Vidako the game is a small, fierce
+circle — Kievit Red Crest sets a map table up in a study room and loans armies to anyone who arrives without one,
+and with Christina Fortin out of the practicum she reckons Arc is her only competition "besides Skuld and DeVault".
+The academy will not let an AI run the game for them: her request to hook Skuld into the holoprojectors was turned
+down. For a table, that is the useful shape — a public game with a ranking, played in rooms, refereed by people.
+
 ## 6. How our play compares
 
 | Canon feature | Ours | Status |

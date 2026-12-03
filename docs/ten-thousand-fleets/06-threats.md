@@ -48,6 +48,8 @@ half of a carrier complement, by itself", and the admiralty is offering to **buy
 graduates serving in ducal guards. Arc's objection is tactical rather than sentimental: Na'xir infantry out-sense
 and out-armour marines and can tear a man in half with their forelegs, so he wants **Pronghorns** and 'Mechs in
 front of them, and calls feeding bodies in "just going to get us a lot of dead marines".
+Ch. 94 shows the same shortage from the other end: this year's fourth years are held at the academy "until
+after winter break", so the campus is packed with cadets the fleet cannot use yet.
 
 ### Ships
 
