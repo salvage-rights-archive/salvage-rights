@@ -55,8 +55,35 @@ describe("a suit unit copied out of the edition", () => {
     expect(copy.record).toMatchObject({ editionId: TW, techBase: "clan", troopers: 5, weightClass: "medium", ground: 1, motive: { kind: "jump", mp: 3 }, armor: { type: "standard", points: 10 }, body: "humanoid" });
     expect("listed" in copy.record).toBe(false);
     expect(copy.record.mounts.map((m) => [m.equipmentId, m.location])).toEqual([["ba-srm-2-clan", "ra"], ["ba-small-laser-clan", "la"]]);
-    // A suit unit carries no rules level, so no year is asked of it.
-    expect(whats(copy.lacks)).toEqual([]);
+    // The checks of the current editions treat a suit with no rules level as Standard and ask it for a year, so the copy says it has none.
+    expect(whats(copy.lacks)).toEqual(["A year"]);
+  });
+  it("is named by a lack for every error the target's own checks raise on it, for every suit and platoon and each target edition", async () => {
+    for (const target of [TW, "bcr-tm"]) {
+      for (const entry of U.suits.entries) {
+        for (const option of entry.options) {
+          const copy = copyBattleArmorToEdition(suit(entry.id, option.id), target, catalog);
+          const errors = checkBa(copy.record, catalog).filter((f) => f.level === "error");
+          for (const error of errors) {
+            const named = copy.lacks.some((l) => (error.check === "year" ? l.what === "A year" : l.why?.includes(error.message) === true));
+            expect([target, entry.id, option.id, error.check, named]).toEqual([target, entry.id, option.id, error.check, true]);
+          }
+        }
+      }
+      for (const entry of U.platoons.entries) {
+        const copy = copyInfantryToEdition(platoon(entry.id), target);
+        for (const error of checkInfantry(copy.record, catalog).filter((f) => f.level === "error")) {
+          expect([target, entry.id, error.check, copy.lacks.some((l) => (error.check === "year" ? l.what === "A year" : l.why?.includes(error.message) === true))]).toEqual([target, entry.id, error.check, true]);
+        }
+      }
+    }
+  });
+  it("moves a suit that is too heavy for the class its armor gives up to the lightest class that holds it, and names the weight where none does", () => {
+    // The Fenrir medium pulse laser suit weighs 1,210 kg in the light class (holds 750), 1,305 in the medium (1,000) and 1,510 in the heavy (1,500): only the assault class holds it. The Kanazuchi is 40 kg over the assault class 2,000.
+    expect(copyBattleArmorToEdition(suit("fenrir", "medium-pulse-laser"), TW, catalog).record.weightClass).toBe("assault");
+    const kanazuchi = copyBattleArmorToEdition(suit("kanazuchi"), TW, catalog);
+    expect(kanazuchi.record.weightClass).toBe("assault");
+    expect(kanazuchi.lacks.find((l) => l.what === "Weight")?.why).toMatch(/2040 kg/);
   });
   it("keeps the troopers present, and puts a Gnome in the heavy class and a Kanazuchi in the assault class", () => {
     expect(copyBattleArmorToEdition(suit("elemental", "flamer", { troopers: 3 }), TW, catalog).record.troopers).toBe(3);
@@ -79,6 +106,66 @@ describe("a suit unit copied out of the edition", () => {
   });
   it("names a weapon option that is not chosen", () => {
     expect(whats(copyBattleArmorToEdition(suit("fenrir"), TW, catalog).lacks)).toContain("A weapon set");
+  });
+});
+
+describe("a unit that went into the edition and comes out again is the book entry the player chose, with nothing of the earlier build left", () => {
+  it("resets every construction field of a platoon: the secondary weapon, the armor kit, the specialties, the field guns, the XCT training, the beast, the medics and the TAG troops", () => {
+    const built: InfantryRecord = {
+      ...newInfantryRecord({ editionId: TW, motive: "motorized", techBase: "clan", year: 3055 }),
+      id: "i9", name: { chassis: "Built", model: "B" }, primary: "inf-laser-rifle-is", secondary: { weapon: "inf-machine-gun-support-is", perSquad: 2 }, armor: "flak", sneakSystems: ["camo"], specializations: ["marines"],
+      paramedics: 1, tagTroops: 1, xct: "vacuum", beast: "horse", fieldGun: { weapon: "ac-5-is", count: 2 }, fieldArtillery: "thumper-artillery-is", antiMech: true, skills: { gunnery: 3, antiMech: 6 }, notes: "kept",
+    };
+    const into = copyInfantryToEdition(built, MR).record;
+    const out = copyInfantryToEdition({ ...into, listed: { entry: "foot-rifle" } }, TW).record;
+    const fresh = newInfantryRecord({ editionId: TW, techBase: "clan", motive: "foot" });
+    expect(out).toMatchObject({ motive: "foot", formation: "clan", squads: fresh.squads, perSquad: fresh.perSquad, primary: null, secondary: fresh.secondary, armor: null, specializations: [], paramedics: 0, tagTroops: 0, xct: null, beast: null, fieldGun: fresh.fieldGun, fieldArtillery: null });
+    expect("sneakSystems" in out).toBe(false);
+    // What stays is the identity, the skills, the training and the notes.
+    expect(out).toMatchObject({ name: { chassis: "Built", model: "B (copy) (copy)" }, antiMech: true, skills: { gunnery: 3, antiMech: 6 }, notes: "kept", techBase: "clan" });
+  });
+  it("resets every construction field of a suit unit: the manipulators, the armor type and its slots, the motive, the ground MP, the body and every mount", () => {
+    const built: BaRecord = {
+      ...newBaRecord({ weightClass: "heavy", techBase: "inner-sphere", troopers: 3, year: 3060, body: "quad" }, TW), id: "b9", name: { chassis: "Built", model: "B" },
+      manipulators: { la: "battle-claw", ra: "armored-glove" }, armor: { type: "stealth", points: 12, slots: { ra: 1 } }, motive: { kind: "jump", mp: 2 }, ground: 4, skills: { gunnery: 2, antiMech: 4 }, notes: { unit: "kept" },
+    };
+    built.mounts.push({ id: "m", equipmentId: "ba-flamer-is", name: "Flamer", location: "ra" });
+    const into = copyBattleArmorToEdition(built, MR, catalog).record;
+    const out = copyBattleArmorToEdition({ ...into, listed: { entry: "elemental", option: "flamer" } }, TW, catalog).record;
+    expect(out).toMatchObject({ techBase: "clan", body: "humanoid", manipulators: { la: "none", ra: "none" }, armor: { type: "standard", points: 10 }, motive: { kind: "jump", mp: 3 }, ground: 1, weightClass: "medium" });
+    expect(out.armor.slots).toBeUndefined();
+    expect(out.mounts.map((m) => m.equipmentId)).toEqual(["ba-srm-2-clan", "ba-flamer-clan"]);
+    expect(out).toMatchObject({ name: { chassis: "Built", model: "B (copy) (copy)" }, skills: { gunnery: 2, antiMech: 4 }, notes: { unit: "kept" }, troopers: 3 });
+  });
+});
+
+describe("what the copy of a suit cannot carry is named", () => {
+  it("names the stealth armor, the mimetic armor and the special rules the entry has and the current rules' record has no place for", () => {
+    const lacks = (id: string, option?: string) => copyBattleArmorToEdition(suit(id, option), TW, catalog).lacks;
+    expect(lacks("achileus", "flamer").find((l) => l.what === "Stealth armor")?.why).toMatch(/4 at medium range and 7 at long/);
+    expect(lacks("kage", "flamer").find((l) => l.what === "Stealth armor")?.why).toMatch(/3 at medium range and 6 at long/);
+    expect(lacks("infiltrator-mk-ii").find((l) => l.what === "Stealth armor")?.why).toMatch(/1 at short range/);
+    expect(whats(lacks("purifier", "er-small-laser"))).toContain("Mimetic armor");
+    expect(whats(lacks("fa-shih", "flamer"))).toContain("Minefields");
+    expect(whats(lacks("salamander"))).toEqual(expect.arrayContaining(["Doubled flamer hits", "Immunity to fire"]));
+    expect(whats(lacks("elemental", "flamer"))).not.toContain("Stealth armor");
+    expect(whats(lacks("fenrir", "srm-4"))).toContain("Hit resolution by weapon");
+  });
+  it("names the Infiltrator Mk. II's movement as the standard row, which is what the copy has, and the Undine's water speed where the class caps it", () => {
+    const mk2 = copyBattleArmorToEdition(suit("infiltrator-mk-ii"), TW, catalog);
+    expect([mk2.record.motive, mk2.record.ground]).toEqual([{ kind: "jump", mp: 3 }, 1]);
+    expect(mk2.lacks.find((l) => l.what === "Movement")?.why).toMatch(/standard row/);
+    // The Undine's 3 submerged MP is under every class's cap; a faster one would be lowered, and the copy says so.
+    const undine = U.suits.entries.find((s) => s.id === "undine")!;
+    const real = undine.move;
+    try {
+      undine.move = { ground: 1, submerged: 9, mode: "underwater" };
+      const fast = copyBattleArmorToEdition(suit("undine"), TW, catalog);
+      expect(fast.record.motive).toEqual({ kind: "umu", mp: 4 });
+      expect(fast.lacks.find((l) => l.what === "9 submerged MP")?.why).toBe("A medium suit moves under water at most 4 in the current rules.");
+    } finally {
+      undine.move = real;
+    }
   });
 });
 
