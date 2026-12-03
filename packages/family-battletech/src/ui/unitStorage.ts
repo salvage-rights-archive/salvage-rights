@@ -6,6 +6,7 @@
 // `chassis` spec: the chassis is saved under `<chassis.kind>:<id>` and has its own file kind. A chassis is listed beside the plain units,
 // each once, and is read leniently like a unit (keys this version does not know are kept, a chassis that is not one is reported).
 import { openStore } from "@salvage-rights/shared";
+import { isChassis } from "../rules/omni-core";
 import type { AnyChassis } from "../rules/omni-core";
 import { downloadJson, isPicture } from "./storage";
 
@@ -81,7 +82,6 @@ interface UnitSpec<R, K extends string, Ch extends AnyChassis = never> {
 export type FromFile<R, Ch> = { ok: true; record: R } | ([Ch] extends [never] ? never : { ok: true; chassis: Ch }) | { ok: false; message: string };
 
 const isObject = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
-const isChassisDoc = (v: unknown): v is Record<string, unknown> => isObject(v) && v.schema === 1 && isObject(v.base) && Array.isArray(v.configurations);
 
 export function unitStore<R extends { id: string; name: { chassis: string; model: string }; picture?: unknown }, K extends string, Ch extends AnyChassis = never>(spec: UnitSpec<R, K, Ch>) {
   const prefix = `${spec.kind}:`;
@@ -99,7 +99,7 @@ export function unitStore<R extends { id: string; name: { chassis: string; model
   const readChassis = (value: unknown, fallbackId: string): Ch | undefined => chassisSpec?.withDefaults(isObject(value) && typeof value.id !== "string" ? { ...value, id: fallbackId } : value);
 
   /** Whether what a page holds is this unit type's chassis and not a plain unit. */
-  const isChassisOf = (unit: R | Ch): unit is Ch => chassisSpec !== undefined && isChassisDoc(unit);
+  const isChassisOf = (unit: R | Ch): unit is Ch => chassisSpec !== undefined && isChassis(unit);
 
   function toFile(record: R): UnitFile<R, K>;
   function toFile(chassis: Ch): ChassisFile<Ch>;
@@ -174,7 +174,13 @@ export function unitStore<R extends { id: string; name: { chassis: string; model
       getChassis: async (id) => (chassisPrefix === undefined ? undefined : chassisEntryOf(id, await store.get<unknown>(chassisPrefix + id)).chassis),
       convertToChassis: async (chassis) => {
         await saveChassis(chassis);
-        await store.delete(prefix + chassis.id);
+        try {
+          await store.delete(prefix + chassis.id);
+        } catch (error) {
+          // The plain unit stays, so the chassis is taken out again: two entries under one id would show as two units. The failure is the caller's to report.
+          if (chassisPrefix !== undefined) await store.delete(chassisPrefix + chassis.id).catch(() => undefined);
+          throw error;
+        }
       },
       raw: async (id) => (await store.get<unknown>(prefix + id)) ?? (chassisPrefix === undefined ? undefined : await store.get<unknown>(chassisPrefix + id)),
       remove: async (id) => {
