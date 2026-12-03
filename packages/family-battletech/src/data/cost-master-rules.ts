@@ -25,7 +25,9 @@ export interface EditionCost {
   /** Listed catalog ids the book prints no price for. The lookup never takes the current price for them, nor for a row the edition does not list. */
   unpriced: readonly string[];
   /** Where an edition that gives levels by list prices what a second book lists (Maximum Tech, Revised): that book, the page of its Weapon and Equipment Prices, and the page of the cost table that prices each kind of part. */
-  levelThree?: { book: string; pricePage: number; pricePages?: Record<string, number>; pages: Record<string, number>; prices: Record<string, Price>; ammo: Record<string, AmmoPrice>; unpriced: readonly string[] };
+  levelThree?: { book: string; pricePage: number; pricePages?: Record<string, number>; pages: Record<string, number>; prices: Record<string, Price>; ammo: Record<string, AmmoPrice>; unpriced: readonly string[];
+    /** The platoon types Maximum Tech adds, by entry id: the Expanded Infantry Costs Table (pp. 88-89) and the engineer platoon (p. 41). */
+    units?: { page: number; platoons: Record<string, number> } };
   /** The infantry and battle armor price list (p. 150): fixed prices by platoon type and suit. */
   units?: { page: number; platoons: Record<`${PlatoonMotive}:${PlatoonPriceRow}`, number>; suits: Record<string, number>; antiMechTimes: number };
 }
@@ -70,6 +72,8 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
     // The rows Maximum Tech lists and prints no price for: the long-range, short-range, anti-aircraft and Multi-Trac systems and the satellite uplink (pp. 87-89 have none), both tech bases.
     // The utility 'Mech's cargo bay has no price either: the Utility Mech Equipment Table prints none (p. 65), nor do the vehicle tables for vehicle jump jets (the 'Mech jump jet price is a 'Mech's, p. 88).
     unpriced: ["long-range-targeting", "short-range-targeting", "anti-aircraft-targeting", "multi-trac", "enhanced-satellite-uplink", "cargo-bay", "hand-held-weapon", "vehicle-jump-jets"].flatMap((stem) => [`${stem}-is`, `${stem}-clan`]),
+    // The LRM platoon shares the SRM row of the Expanded Infantry Costs Table (foot 1,400,000, motorized 2,240,000, jump 2,800,000), and combat engineers cost 3 million (p. 41; p. 89 lists them under motorized).
+    units: { page: 88, platoons: { "foot-lrm": 1_400_000, "motorized-lrm": 2_240_000, "jump-lrm": 2_800_000, "motorized-engineers": 3_000_000 } },
     // Its ammunition prices a ton (p. 87), by catalog id without its tech base ending.
     ammo: {
       "ammo-heavy-flamer": { perTon: 2_000 }, "ammo-light-ac-2": { perTon: 2_000 }, "ammo-light-ac-5": { perTon: 5_000 },

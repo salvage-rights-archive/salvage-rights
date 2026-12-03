@@ -23,7 +23,7 @@ const at = (book: string, page: number) => `${book}, p. ${String(page)}`;
 export function checkInfantry(record: InfantryRecord, catalog: Catalog): InfantryFinding[] {
   // An edition whose book lists fixed platoon types checks the choice of type and nothing of the construction.
   const ruleset = rulesetOf(record.editionId);
-  if (listedUnits(ruleset)) return checkListed(record, ruleset);
+  if (listedUnits(ruleset)) return checkListed(record, ruleset, catalog);
   const found: InfantryFinding[] = [];
   const add = (level: InfantryFinding["level"], check: string, message: string, cite?: string, field?: string) => found.push({ level, check, message, cite, where: field ? { field } : undefined });
   const p = platoonOf(record, catalog);

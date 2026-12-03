@@ -11,9 +11,13 @@ export type PlatoonPriceRow = "rifle" | "mg-flamer" | "laser" | "srm";
 export type DamageColumn = "rifle" | "mg-flamer" | "laser-srm";
 
 export interface PlatoonEntry {
-  id: `${PlatoonMotive}-${PlatoonWeapon}`;
+  /** `${motive}-${weapon}` for the book's fifteen; a Level Three entry names its own (`motorized-engineers`). */
+  id: string;
   motive: PlatoonMotive;
-  weapon: PlatoonWeapon;
+  /** "lrm" is a Level Three platoon's (Maximum Tech p. 40): it has no column of its own on the damage table and deals the rifle column's. */
+  weapon: PlatoonWeapon | "lrm";
+  /** The combat engineer platoon (Maximum Tech p. 41): standard motorized rifle infantry that may carry no special equipment. */
+  engineers?: true;
   mp: { ground: number; jump?: number };
   /** The troopers a platoon of the type starts with, by tech base (p. 61): the Clan platoon is 25 in every row. */
   troopers: { "inner-sphere": number; clan: number };
@@ -31,6 +35,33 @@ export type SuitWeapon =
   | ({ name: string; damage: string; range?: readonly [short: string, medium: string, long: string]; minimum?: number; count?: number; page: number } & SuitWeaponShots)
   /** A weapon that attacks as the platoon weapon of that name does, on the Standard Infantry Damage Table (p. 62): the Gray Death Light Scout, whose entry prints no damage of its own. */
   | ({ name: string; infantry: PlatoonWeapon; count?: number; page: number } & SuitWeaponShots);
+
+/** One piece of special equipment of Maximum Tech, Revised (pp. 38-42), Level Three: who may have it, what it adds to the price and to the Battle Value (p. 93), and the page of its entry. Where it multiplies the price, `last` says
+ * the factor is worked after every other modifier (the ECM and camo suits, p. 38); a factor with none is applied to the base price (paratroops, p. 40; submersible units, p. 42: our reading of those two). */
+export interface UnitOption {
+  id: string;
+  name: string;
+  for: readonly (PlatoonMotive | "suit")[];
+  page: number;
+  cost: { times: number; last?: true } | { plus: number } | { perLauncher: number } | "field-gun";
+  bv: { plus: number } | { perLauncher: number } | "field-gun";
+  /** A platoon of one of these weapons only (TAG: laser platoons, p. 40). */
+  weapons?: readonly PlatoonWeapon[];
+}
+
+/** What Maximum Tech, Revised adds to the fixed entries at Level Three (plan 9, task 9). Each entry and option is a part of the edition's list (`platoon:*`, `unit-option:*`, data/chassis.ts PARTS_IN_BOOK), so its level and page come from there. */
+export interface EditionUnitsLevelThree {
+  book: string;
+  /** The LRM platoons (p. 40) and the combat engineers (p. 41). */
+  platoons: readonly PlatoonEntry[];
+  /** The Infantry Range Modifier Table's row for LRM launchers (p. 40): the to-hit number by range, hexes 0 to 12. */
+  lrmRange: readonly number[];
+  options: readonly UnitOption[];
+  /** The Narc launchers a platoon may carry, one a squad (p. 40): up to four for foot and motorized platoons, three for a jump platoon. */
+  narcMost: Record<PlatoonMotive, number>;
+  /** The page of the price table that holds the platoon prices (p. 88). */
+  costPage: number;
+}
 
 export interface SuitOption {
   /** "small-laser", "flamer", "tag", ... */
@@ -83,6 +114,8 @@ export interface SuitEntry {
 }
 
 export interface EditionUnits {
+  /** What its second book adds at Level Three. Absent: nothing. */
+  levelThree?: EditionUnitsLevelThree;
   platoons: {
     entries: readonly PlatoonEntry[];
     /** The Infantry Units Table. */
@@ -120,7 +153,7 @@ const WEAPONS: readonly PlatoonWeapon[] = ["rifle", "machine-gun", "flamer", "la
 /** The motorized and jump rows of the Infantry Units Table give lasers and SRMs 2 MP and the other weapons 3 (p. 61, with the errata that restate them). */
 const slow = (weapon: PlatoonWeapon): boolean => weapon === "laser" || weapon === "srm";
 
-const platoon = (motive: PlatoonMotive, weapon: PlatoonWeapon): PlatoonEntry => ({
+const platoon = (motive: PlatoonMotive, weapon: PlatoonWeapon | "lrm"): PlatoonEntry => ({
   id: `${motive}-${weapon}`,
   motive,
   weapon,
@@ -147,6 +180,28 @@ const suit = (entry: Omit<SuitEntry, "troopers" | "antiMech"> & { troopers?: num
 });
 
 export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
+  levelThree: {
+    book: "Maximum Tech, Revised",
+    platoons: [
+      // The LRM Infantry Table (p. 40): foot 1 MP and 28 troopers, motorized 3 and 28, jump 3 and 21. A jump platoon walks 1 as the Infantry Units Table's jump rows do (p. 61); a Clan platoon is 25, as every row there.
+      platoon("foot", "lrm"), platoon("motorized", "lrm"), platoon("jump", "lrm"),
+      // Combat engineers are standard motorized rifle infantry (p. 41).
+      { ...platoon("motorized", "rifle"), id: "motorized-engineers", engineers: true },
+    ],
+    lrmRange: [8, 6, 4, 2, 0, 0, 0, 2, 2, 2, 4, 4, 5],
+    narcMost: { foot: 4, motorized: 4, jump: 3 },
+    costPage: 88,
+    options: [
+      { id: "ecm", name: "ECM suits", for: ["foot", "motorized", "jump"], page: 38, cost: { times: 2, last: true }, bv: { plus: 1 } },
+      { id: "camo", name: "Camo suits", for: ["foot", "motorized", "jump"], page: 38, cost: { times: 2, last: true }, bv: { plus: 1 } },
+      { id: "field-gun", name: "Field guns", for: ["motorized"], page: 38, cost: "field-gun", bv: "field-gun" },
+      { id: "heavy-armor", name: "Heavy armor", for: ["foot"], page: 39, cost: { plus: 100_000 }, bv: { plus: 14 } },
+      { id: "narc", name: "Narc launchers", for: ["foot", "motorized", "jump"], page: 40, cost: { perLauncher: 10_000 }, bv: { perLauncher: 1 } },
+      { id: "tag", name: "TAG", for: ["foot", "motorized", "jump"], page: 40, cost: { plus: 50_000 }, bv: { plus: 1 }, weapons: ["laser"] },
+      { id: "paratroops", name: "Paratroops", for: ["foot", "motorized", "jump"], page: 40, cost: { times: 2 }, bv: { plus: 1 } },
+      { id: "submersible", name: "Submersible", for: ["foot", "suit"], page: 42, cost: { times: 2 }, bv: { plus: 1 } },
+    ],
+  },
   platoons: {
     entries: MOTIVES.flatMap((motive) => WEAPONS.map((weapon) => platoon(motive, weapon))),
     unitsPage: 61,

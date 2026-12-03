@@ -1613,6 +1613,9 @@ export const PARTS_IN_BOOK: Record<string, readonly (readonly [part: string, pag
     ["engine:ice-low-tech", 64], ["option:very-light", 64], ["option:utility", 64], ["option:armless", 62], ["option:limits", 63], ["option:armored", 62], ["option:fractional", 57],
     // The vehicle options of pp. 65-66: a second turret, sponson turrets, the VTOL chin turret and dual or co-axial rotors.
     ["option:second-turret", 65], ["option:sponsons", 66], ["option:chin-turret", 66], ["option:rotors", 66],
+    // The infantry types and special equipment of pp. 38-42 (Level Three): the LRM platoons on the table of p. 40, the engineers p. 41, each piece of equipment on its entry's page.
+    ["platoon:foot-lrm", 40], ["platoon:motorized-lrm", 40], ["platoon:jump-lrm", 40], ["platoon:motorized-engineers", 41],
+    ["unit-option:ecm", 38], ["unit-option:camo", 38], ["unit-option:field-gun", 38], ["unit-option:heavy-armor", 39], ["unit-option:narc", 40], ["unit-option:tag", 40], ["unit-option:paratroops", 40], ["unit-option:submersible", 42],
   ],
 };
 

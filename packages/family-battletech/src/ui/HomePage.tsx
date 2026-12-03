@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE, MECH_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { MechType, RulesLevel } from "../data/chassis";
 import { asksLevels, baseOf, familyOffered, listedUnits, namesEras, rulesetOf } from "../data/rulesets";
-import { newListedBattleArmor, platoonName } from "../rules/listed-units";
+import { newListedBattleArmor, platoonEntriesOffered, platoonName } from "../rules/listed-units";
 import { ALL_EDITIONS, DEFAULT_EDITION, bookName, offeredEditions, bvHint, bvLabel, editionName } from "../data/editions";
 import { configurationAvailable, configurationChoices, eraOutside, erasForTechBase, erasOfYear, setEra, setYear, typeAvailable } from "../rules/availability";
 import type { When } from "../rules/availability";
@@ -442,6 +442,9 @@ export default function HomePage() {
   // Battle armor: offered at the levels that include it (Standard and above) while some weight class exists for the year and tech base (hide, do not mark).
   const baSubject = { techBase: techBase === "clan" ? ("clan" as const) : ("inner-sphere" as const), year: yearTyped, era: eraChosen?.id, rulesLevel: level, editionId: edition };
   const listed = listedUnits(ruleset);
+  // Under an edition whose book lists fixed platoon types, the types the chosen level offers (Maximum Tech's, from Level Three); the one chosen gives way to the first when the level no longer offers it.
+  const infantryEntries = listed ? platoonEntriesOffered(listed, ruleset, level) : [];
+  const infantryChosen = infantryEntries.find((e) => e.id === infantryType)?.id ?? infantryEntries[0]?.id;
   // Under an edition whose book lists fixed suits, the form asks for a suit of the chosen tech base and no weight class (hide, do not mark).
   const baSuits = listed && familyOffered(edition, "battlearmor") && techBase !== "mixed" ? listed.suits.entries.filter((s) => s.techBase === baSubject.techBase) : [];
   const baSuitChosen = baSuits.find((s) => s.id === baSuit) ?? baSuits[0];
@@ -501,7 +504,7 @@ export default function HomePage() {
     if (svPicked) return buildSv();
     if (infantryPicked) {
       if (missing !== "" || !draft.chassis.trim()) return;
-      const id = await startInfantry({ name: draft.chassis.trim(), model: draft.model.trim(), techBase, year: yearTyped, era: eraChosen?.id, rulesLevel: level, ...(listed ? { editionId: edition, platoonType: infantryType ?? listed.platoons.entries[0]?.id } : {}) }).catch(() => undefined);
+      const id = await startInfantry({ name: draft.chassis.trim(), model: draft.model.trim(), techBase, year: yearTyped, era: eraChosen?.id, rulesLevel: level, ...(listed ? { editionId: edition, platoonType: infantryChosen } : {}) }).catch(() => undefined);
       if (id === undefined) setProblem(STORAGE_WRITE_FAILED);
       else void navigate(`/battletech/classic/infantry-editor?id=${encodeURIComponent(id)}`);
       return;
@@ -1153,8 +1156,8 @@ export default function HomePage() {
             ) : infantryPicked && listed ? (
               <div className="bt-field">
                 <label htmlFor="bt-new-infantry-type">Platoon type</label>
-                <select id="bt-new-infantry-type" value={infantryType ?? listed.platoons.entries[0]?.id ?? ""} onChange={(e) => { setInfantryType(e.target.value); }}>
-                  {listed.platoons.entries.map((e) => (
+                <select id="bt-new-infantry-type" value={infantryChosen ?? ""} onChange={(e) => { setInfantryType(e.target.value); }}>
+                  {infantryEntries.map((e) => (
                     <option key={e.id} value={e.id}>{platoonName(e)}</option>
                   ))}
                 </select>
