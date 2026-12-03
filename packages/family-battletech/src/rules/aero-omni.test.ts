@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { FIGHTER_FIGURES, figureOf } from "../data/aero";
 import { newAeroRecord, fighterArcs, fighterTally, withDefaults } from "./aero";
-import type { AeroRecord } from "./aero";
+import type { AeroMount, AeroRecord } from "./aero";
 import { aeroCost } from "./aero-bv";
 import { checkAero } from "./aero-checks";
 import { fighterChassisFindings, fighterChassisWithDefaults, fighterOmni, fighterPodSpace, fighterPodSpaceText, newFighterChassis } from "./aero-omni";
@@ -30,6 +30,16 @@ describe("the book's Sabutai as an OmniFighter (TechManual pp. 183-196, 285)", (
     const base = fighterOmni.resolve(sabutai(), BASE)!;
     expect(fighterTally(base, catalog).total).toBe(30.5);
     expect(fighterArcs(base, catalog).map((a) => [a.arc, a.limit])).toEqual([["NO", 5], ["LW", 4], ["RW", 4], ["AF", 5]]);
+  });
+  it("takes each fixed weapon off the open slots of its own arc and no other, and no fixed CASE or ammunition (p. 196)", () => {
+    const chassis = sabutai();
+    const withFixed = (...fixed: AeroMount[]): FighterChassis => ({ ...chassis, base: { ...chassis.base, mounts: fixed } });
+    // The base leaves 5 nose, 4 wing, 4 wing and 5 aft slots. One fixed ER small laser (0.5 t) in the nose and two aft leave 4 and 3, the wings alone.
+    expect(fighterPodSpace(withFixed(aeroMount("f1", "er-small-laser-clan", "NO"), aeroMount("f2", "er-small-laser-clan", "AF"), aeroMount("f3", "er-small-laser-clan", "AF")), catalog)).toEqual({ tons: 43, arcs: { NO: 4, LW: 4, RW: 4, AF: 3 } });
+    // A fixed weapon on a wing takes that wing's slot alone.
+    expect(fighterPodSpace(withFixed(aeroMount("f4", "er-small-laser-clan", "LW")), catalog).arcs).toEqual({ NO: 5, LW: 3, RW: 4, AF: 5 });
+    // Fixed CASE and ammunition take tons (the ammunition) and no weapon slot.
+    expect(fighterPodSpace(withFixed(aeroMount("c", "case-clan", "AF"), aeroMount("a", "ammo-gauss-rifle-clan", "NO", 1)), catalog)).toEqual({ tons: 43.5, arcs: { NO: 5, LW: 4, RW: 4, AF: 5 } });
   });
   it("splits with the 5 added double heat sinks, the fuel, armor and engine in the base and the weapons as the Prime's pods", () => {
     const chassis = sabutai();
