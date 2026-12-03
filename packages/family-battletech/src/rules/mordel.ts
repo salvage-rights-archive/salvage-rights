@@ -411,6 +411,7 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
   /** The slots Mordel gave each mount's entry, so a second entry for the same item (a split weapon) can be joined to it. */
   const partSlots = new Map<string, number>();
   const links: { mountId: string; target: number }[] = [];
+  const turretFaced: string[] = [];
   const list = unit["equipment"];
   if (list !== undefined && list !== null && !Array.isArray(list)) wrong("equipment list");
   (Array.isArray(list) ? list : []).forEach((item, index) => {
@@ -480,7 +481,9 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     // A Mechanical Jump Booster's size is the Jumping MP it gives, which Mordel keeps with the movement figures.
     const boosterMP = num(sect(unit["movement"], "movement")?.["mechanical_jump_booster"], "mechanical jump booster movement");
     if (row?.amount && stemOf(row.id) === "mechanical-jump-booster" && boosterMP !== undefined && boosterMP > 0) mount.amount = boosterMP;
-    if (str(entry["facing"], `${name} facing`)?.toLowerCase() === "rear") mount.rear = true;
+    const facing = str(entry["facing"], `${name} facing`)?.toLowerCase();
+    if (facing === "rear") mount.rear = true;
+    if (facing === "turret") turretFaced.push(mount.id);
     if (!row && theirSlots !== undefined && theirSlots >= 0) mount.slots = theirSlots;
     else if (!row && slotless) mount.slots = 0;
     mounts.push(mount);
@@ -498,6 +501,18 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     const mount = mounts.find((m) => m.id === mountId);
     if (mount && to && to !== mountId) mount.linkedTo = to;
     else note(`${mount?.name ?? "An item"} is associated with item ${target}, which is not in the equipment list.`);
+  }
+  // Mordel marks what is mounted in a BattleMech turret with the facing "Turret", and not which turret. A shoulder or quad turret holds the items of its own
+  // torso (TO:AUE printed p.159); a head turret holds the items placed in the head. The turret weighs a tenth of what is assigned to it (printed pp.159, 223).
+  for (const id of turretFaced) {
+    const mount = mounts.find((m) => m.id === id);
+    if (!mount || mount.linkedTo !== undefined) continue;
+    const turret = mounts.find((t) => {
+      const kind = /^battlemech-turret-(shoulder|quad|head)-/.exec(t.equipmentId ?? "")?.[1];
+      return mount.location === "HD" ? kind === "head" : (kind === "shoulder" || kind === "quad") && t.location === mount.location;
+    });
+    if (turret) mount.linkedTo = turret.id;
+    else note(`${mount.name} is marked as turret-mounted, but there is no turret in its location for it, so it is not counted in a turret's weight.`);
   }
 
   // A unit whose jump jets are in the movement and the jump jet section but not in the equipment list (the live Tyson TYS1, bm 25466): the jets are added,
