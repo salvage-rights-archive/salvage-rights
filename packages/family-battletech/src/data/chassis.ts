@@ -1539,6 +1539,21 @@ export const PARTS_IN_EDITION: Record<string, readonly (readonly [part: string, 
   ],
 };
 
+/** The chassis parts and options Maximum Tech, Revised (FanPro 35013) lists as Level Three, by `kind:key` with the printed page that gives each (read against the page images and, for pp. 59-63, the extract text,
+ * audit A section 3): the compact and XXL engines (pp. 57-58), the torso-mounted cockpit (p. 61), reinforced and composite structure (p. 62), the armors of the Combined Armor Table (p. 75), the compact and
+ * laser heat sinks (p. 80), and Mixed technology (p. 57). Items it describes with figures that differ from the table above are overlays and join the list in the same pass. */
+export const PARTS_IN_BOOK: Record<string, readonly (readonly [part: string, page: number])[]> = {
+  "Maximum Tech, Revised": [
+    ["engine:compact", 58], ["engine:xxl", 58], ["engine:xxl-clan", 58],
+    ["cockpit:torso-mounted", 61],
+    ["structure:reinforced", 62], ["structure:composite", 62],
+    ["armor:hardened", 75], ["armor:light-ferro-fibrous", 75], ["armor:heavy-ferro-fibrous", 75],
+    ["armor:laser-reflective", 75], ["armor:laser-reflective-clan", 75], ["armor:reactive", 75], ["armor:reactive-clan", 75],
+    ["heatSink:compact", 80], ["heatSink:laser", 80],
+    ["techBase:mixed", 57],
+  ],
+};
+
 /**
  * Omni Technology, one row for every Omni unit (TechManual p.292 prints 3052 / 2854 as the introduction dates). Construction Options (IO:AE p.45,
  * read against the page image): prototype ~2854 (Clan Coyote, Clan Star Adder), production 2856 (Clan Coyote), common 2864, "IS Intro: 3052"

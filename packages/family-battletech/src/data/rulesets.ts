@@ -4,11 +4,12 @@
 // caller that passes no edition gets Classic's answer. No equipment lives here: which catalog rows, chassis parts and body types
 // a game offers is the `games` field on those rows (absent means Classic only), and the few Gothic values that differ from a
 // catalog row are the sparse overlay in data/equipment/gothic.ts (gothic-design s.2, s.2.1). Plain data and small lookups.
-import { PARTS_IN_EDITION, RULES_LEVELS, partFacts } from "./chassis";
+import { PARTS_IN_BOOK, PARTS_IN_EDITION, RULES_LEVELS, partFacts } from "./chassis";
 import type { RulesLevel } from "./chassis";
 import { ALL_EDITIONS, DEFAULT_EDITION, ERAS, SUB_ERAS } from "./editions";
 import type { EraRow } from "./editions";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
+import { MAXIMUM_TECH_REVISED_LIST, MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS } from "./equipment/maximum-tech";
 import { MASTER_RULES_REVISED_RULES } from "./master-rules";
 import type { EditionRules } from "./master-rules";
 import type { EditionUnits } from "./master-rules-units";
@@ -117,6 +118,10 @@ const MAXIMUM_TECH = "Maximum Tech, Revised";
 /** Everything the Master Rules book lists, at its Level Two (printed p. 6: none of its rules is Level Three). */
 const REVISED_EQUIPMENT = listing(MASTER_RULES_REVISED_RULES.book, "standard", [...MASTER_RULES_REVISED_LIST, ...MASTER_RULES_REVISED_VEHICLE_LIST]);
 const REVISED_PARTS = listing(MASTER_RULES_REVISED_RULES.book, "standard", PARTS_IN_EDITION["master-rules-revised"] ?? []);
+// Maximum Tech's Level Three lists join them (a key the Master Rules book lists keeps that lower listing). The items it lists but prints no weight for are cited to the book their catalog row comes from.
+listing(MAXIMUM_TECH, "experimental", MAXIMUM_TECH_REVISED_LIST, REVISED_EQUIPMENT);
+for (const { id, book, page } of MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS) listing(book, "experimental", [[id, page]], REVISED_EQUIPMENT);
+listing(MAXIMUM_TECH, "experimental", PARTS_IN_BOOK[MAXIMUM_TECH] ?? [], REVISED_PARTS);
 
 export const MASTER_RULES_REVISED: Ruleset = {
   ...CLASSIC,
@@ -234,6 +239,24 @@ export const familyOffered = (editionId: string | undefined, unitType: string): 
 export const partListed = (kind: string, key: string, ruleset: Ruleset): boolean => ruleset.parts === undefined || ruleset.parts.has(`${kind}:${key}`);
 
 /** The part twin of `rowOffered`: the edition lists the part (or its lists are lifted at `level`), and a part only some editions print (`onlyEditions`) names this one. */
+/** The books the lists of an edition name (the Master Rules book, Maximum Tech, and a book a list cites a row to): a finding cited to one of them is cited to a book the edition builds from. */
+export const listedBooks = (ruleset: Ruleset): ReadonlySet<string> => new Set([...(ruleset.equipment?.values() ?? []), ...(ruleset.parts?.values() ?? [])].map((by) => by.book));
+
+/** Whether a unit at `level` reaches the level of the list that offers an equipment row (`equipment`) or a part (`kind:key`), for an edition that gives levels by list; always where it does not, or no level is asked. */
+export const reachesListed = (kind: "equipment" | "part", key: string, ruleset: Ruleset, level: RulesLevel | undefined): boolean => {
+  const by = ruleset.rules?.levels === "by-list" ? listedLevel(kind, key, ruleset) : undefined;
+  return by === undefined || level === undefined || rank(readLevel(level, ruleset)) >= rank(by.level);
+};
+
+/** Whether a unit at `level` may have the tech base: the ruleset names it, or its lists are lifted at the level, or a book it lists names it (Maximum Tech's Mixed technology) at a level the unit reaches. With no level: whether
+ * any level below the one the lists lift at offers it. */
+export function techBaseOffered(ruleset: Ruleset, techBase: string, level?: RulesLevel): boolean {
+  if (ruleset.techBases.some((base) => base === techBase)) return true;
+  if (level !== undefined && listsOpen(ruleset, level)) return true;
+  const by = listedLevel("part", `techBase:${techBase}`, ruleset);
+  return by !== undefined && (level === undefined || rank(level) >= rank(by.level));
+}
+
 export const partOffered = (kind: string, key: string, editionId: string | undefined, level?: RulesLevel): boolean => {
   const ruleset = rulesetOf(editionId);
   const only = partFacts(kind, key)?.onlyEditions;

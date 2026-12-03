@@ -6,7 +6,7 @@
 import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, MYOMER, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import { DEFAULT_EDITION, EDITIONS, offeredEditions, editionName } from "../data/editions";
 import type { Edition } from "../data/editions";
-import { asksLevels, buildsUnitType, familyOffered, lendsStarLeague, levelReread, namesEras, partListed, rowOffered, rulesetOf } from "../data/rulesets";
+import { asksLevels, buildsUnitType, familyOffered, lendsStarLeague, levelReread, namesEras, partListed, rowOffered, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import { copyName, fitToEdition, unclaim } from "./edition-fit";
@@ -71,7 +71,7 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
   // The unit type and tech base.
   const type = mechTypeOf(record);
   if (!buildsUnitType(targetEditionId, type.id)) add(type.label);
-  if (!target.techBases.includes(record.techBase)) {
+  if (!techBaseOffered(target, record.techBase)) {
     const label = record.techBase === "mixed" ? "Mixed technology" : record.techBase;
     add(label, `Builds ${target.techBases.map((b) => (b === "clan" ? "Clan" : "Inner Sphere")).join(" or ")} only.`);
   }
