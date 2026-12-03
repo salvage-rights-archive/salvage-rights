@@ -134,7 +134,7 @@ test("vehicular stealth and modular armor on a vehicle: offered from the year an
   expect(widths.scroll).toBe(widths.client);
 });
 
-test("builds the Hephaestus as an OmniVehicle: a base and a Prime by hand, compared, printed, and still listed after a reload", async ({ page }) => {
+test("builds the Hephaestus as an OmniVehicle: a base and a Prime by hand, compared, printed, exported, deleted and imported back", async ({ page }, testInfo) => {
   test.setTimeout(240_000);
   await page.goto(`${DEV}${CLASSIC}/home`);
   await expectPage(page.getByLabel("Import a file", { exact: true })).toBeEnabled();
@@ -165,7 +165,9 @@ test("builds the Hephaestus as an OmniVehicle: a base and a Prime by hand, compa
   await page.getByRole("button", { name: "Add equipment" }).click();
   await page.getByLabel("Search by name").fill("cargo");
   await page.getByRole("button", { name: /^Cargo, Standard/ }).first().click();
+  // A size is taken when it is complete or when the field is left (a whole ton could be the start of 4.5), so the field is left.
   await page.getByLabel("Size of Cargo, Standard (tons)").fill("4");
+  await page.getByLabel("Size of Cargo, Standard (tons)").blur();
   await expect(page.getByRole("heading", { name: "Pod space and cost" })).toBeVisible();
   await expect(page.getByText(/Pod space: 6 tons, 8 item slots, with up to 5 tons of it in the turret/).first()).toBeVisible();
   await expect(page.getByText(/Cost of the base 1,255,000 C-bills/)).toBeVisible();
@@ -195,6 +197,25 @@ test("builds the Hephaestus as an OmniVehicle: a base and a Prime by hand, compa
   await expectPage(page.getByRole("link", { name: "Open Hephaestus" })).toBeVisible();
   await page.getByRole("button", { name: "Configurations of Hephaestus" }).click();
   await expect(page.getByRole("link", { name: "Open Hephaestus Prime" })).toBeVisible();
+  // Export the chassis from its editor, delete it from the shelf and import the file back: it returns whole, with its configuration.
+  await page.getByRole("link", { name: "Open Hephaestus", exact: true }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Hephaestus Prime" })).toBeVisible();
+  const downloading = page.waitForEvent("download");
+  await page.getByRole("button", { name: "Export", exact: true }).click();
+  const download = await downloading;
+  expect(download.suggestedFilename()).toMatch(/\.vehicle-omni\.json$/);
+  const exported = testInfo.outputPath(download.suggestedFilename());
+  await download.saveAs(exported);
+  await page.goto(`${DEV}${CLASSIC}/home`);
+  await expectPage(page.getByLabel("Import a vehicle file")).toBeEnabled();
+  await page.getByRole("button", { name: "Delete Hephaestus" }).click();
+  await page.getByRole("group", { name: "Confirm delete" }).getByRole("button", { name: "Delete" }).click();
+  await expect(page.getByRole("link", { name: "Open Hephaestus", exact: true })).toHaveCount(0);
+  await page.getByLabel("Import a vehicle file").setInputFiles(exported);
+  await expect(page.getByText("OmniVehicle imported.")).toBeVisible();
+  await page.getByRole("button", { name: "Configurations of Hephaestus" }).click();
+  await expect(page.getByRole("link", { name: "Open Hephaestus Prime" })).toBeVisible();
+  await expect(page.getByText(/BV2 777, 1,995,000 C-bills/)).toBeVisible();
   // 320 px: nothing is lost to the side.
   await page.setViewportSize({ width: 320, height: 700 });
   await page.getByRole("link", { name: "Open Hephaestus Prime" }).click();
