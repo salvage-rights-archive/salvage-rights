@@ -232,8 +232,9 @@ rest; the run's experience stays.
 `data/bestiary.ts` holds twelve entries under the chapters that name them: the death root and the Snarl
 vines of the jungle (ch. 101, 112), the spiked terror the science team's last transmission was about
 (ch. 112), the Vidakan tree cat of the canopy (ch. 7, 11), the zombie flies and the leatherback herds and
-Old Crook Tooth of the estuary and the highlands (ch. 104), the coral fish of the stations, the pale lichen
-of the high rock, the shadow-life of Luyten's Star, and the city's people: Calle Infierno's gangers
+Old Crook Tooth of the estuary and the highlands (chs 39, 52, 122), the coral fish of an imperial
+residence's tanks (ch. 138), the pale lichen of the bare rock (chs 70, 71), the shadow-life of Luyten's Star
+(ch. 116), and the city's people: Calle Infierno's gangers
 (ch. 25, 26) and rival cadets (ch. 8, 41). Each carries a habitat, a size and threat band, a note in the serial's terms,
 a stat line (Wounds, Defence, initiative, an optional attack with damage and reach), traits that explain how
 it behaves, and the chapters it comes from. Only statements the capture makes are marked settled; every

@@ -5060,3 +5060,86 @@ text), and the dramatis personae's annotations — "Experiencing mech-envy. AI: 
 shady stuff a mile away. AI: Lyra", "Absolutely zero tolerance for these scientist's crap. AI: Amarok", "Has
 never in his life done anything wrong. Ever.", "Has proposed the first call sign... we'll see if it sticks",
 "Walking lie detector", "Did the thing! AI: Whisper".
+
+## Chapter 104 — Gamma Squad
+
+21 August 2848, the Snarl, Vidako, and the week after. The day is spent getting the force ready to walk
+home. The injured Medisynth scientists go first, split between two Sakers with Doctor Seung and her corpsmen
+for the helipad at Our Lady of Mercy, and Doctor Tecuatl's demand that the dead be recovered is refused
+outright by Marlowe — "We just needed an entire platoon of mechs to pull you idiots out" — so the families
+hold funerals "with only empty caskets". Seung's reading of the optical feeds from unit seventeen and the
+other three machines settles the question. Then the first field battery swap Arc has taken part in: each
+Salamander 'Mech trades out four batteries, one to each machine in a different squad, and takes a fresher
+replacement, which spreads the lowest cells evenly around the over-strength ad-hoc platoon without changing
+the total. Arc comes out at 88%. Two Sakers fly the injured to the hospital and three hoist the broken
+grav-trucks, and there are not enough left to lift the force home, so twenty 'Mechs walk back from the Snarl
+while the VTOLs cover the route in pairs, refuelling at the academy airfield. Only Semirye de Ligne is
+flown.
+
+Marlowe turns the march into a training exercise, and says why it has to be disguised as one: "if I asked
+Admiral Townshend for permission to run an exercise like this, he wouldn't say yes in a million years". She
+sends Taiwo, Fortin and Lynstan-Hanigata out as an ad-hoc scouting squad, three Outriders thirty klicks
+ahead for two hours' warning; she breaks up Delta Squad, folding McCarthy and Sixkiller into Beta under
+Libby and Morrow into Salamander — which Arc reads as the imperial guard putting Jessica where Cassie is;
+and she moves Arc out of Salamander to take Gamma from Taiwo, leaving one understrength scout squad and "a
+full platoon of four squads for the line of march": Beta, Gamma, Salamander, Alpha. Each squad stands one
+ninety-minute watch, in order, and everyone but Alpha is told to sleep.
+
+The chapter's other half is what the day costs. De Ligne is back in the air on terms — a Thursday scan
+clearing her for the sims with another every week, against an original plan of a month out of the cockpit,
+and a promise to be dropped at "just about the maximum range of my railguns" and no closer — because "there
+aren't a lot of Culverin pilots at the moment"; one more bad concussion and she is out on medical discharge.
+Arc suggests she train cadets instead, "like Libby". Around the fire Vee is being taught to be a staff
+officer and does not want it; Cal Madine asks why Marlowe chose Arc over Iyer and gets the court martial's
+mark on Iyer's record for an answer; and Cassie, in the tent, comes apart for the first time — shaking,
+unable to stop going over "every moment where you could have died… When those rocks came down" — and is held
+until she sleeps. The march itself is uneventful, and the squad is back through the academy gates on the
+evening of Tuesday 25 August, a week outside the city.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| **The march home, sized** | "Twenty-mechs", "seven hundred tons", four line squads plus a scouting squad, one ninety-minute watch each | `12-` §1 |
+| **The scouting squad** | Taiwo, Fortin and Lynstan-Hanigata, three Outriders thirty klicks out, two hours' warning | `12-` §3 |
+| **Gamma handed over** | Arc takes the squad from Taiwo, with Cal Madine, John Rixey and Sloane Emonstone-Granville | `12-` §3 |
+| **Delta broken up** | McCarthy and Sixkiller to Beta, Morrow to Salamander, and the heading deleted from the chart | `12-` §3 |
+| **Salamander at five** | Morrow folded in, then Arc moved out, leaving four machines to walk home | `12-` §3 |
+| **The field battery swap** | Four batteries traded per machine, one to each squad, "back up to 88%" | `07-` §2 |
+| **Five Sakers, and not enough** | Two to the hospital, three on the grav-trucks, the rest covering the walk in pairs | `07-` §2 |
+| **Why nobody flies a Culverin** | No manoeuvrability without Outriders and Janissaries around it; "hardly anyone wants to actually be the one in the cockpit" | `07-` §2, §9 |
+| **De Ligne's terms** | The Thursday scan, the weekly rescans, the maximum railgun range, the medical discharge | `22-`, `07-` §9 |
+| **Marlowe's refusal** | No recovery of the dead, and funerals "with only empty caskets" | `22-` |
+| **The price of the exercise** | "he wouldn't say yes in a million years" | `12-` §1, `22-` |
+| **Cassie's crash** | The shaking, "when those rocks came down", held until she sleeps | `22-` |
+| **Vee's staff work** | "training to be a staff officer", and her refusal of it | `22-` |
+| **Iyer's mark** | The court martial's cost, in Arc's own words to Cal Madine | `22-` |
+| **Our Lady of Mercy** | The downtown hospital and its helipad | `11-` §3 |
+| **The telepathy amplifier** | A 'Mech built to amplify C'rise, which is why Rain says "It hurt" | `species/leshii.md` §4, `22-` |
+
+**Matched already, and left alone.** The BA-50 flechette rifle (`07-`); the Culverin, Outrider and Janissary
+as a working team (`02-`, `07-`); Doctor Seung and the corpsmen (`22-`); the death root and the Snarl
+(`06-`, `13-`); Townshend as "Admiral" where the docs keep Rear Admiral (`22-`); the Saker and its five
+hours (`07-` §2); "Bad News Sandhurst" as a proposal (`12-` §3); the Muster platoon's order of battle as ch.
+101 drew it (`12-` §3).
+
+**Corrected in our own records.** Five rows of `13-flora-and-fauna.md`, one sentence of `08-rpg.md` and four
+chapter arrays in `src/data/bestiary.ts` carried ch. 104 for creatures this chapter does not name — the pale
+lichen, the zombie flies, the leatherback, Old Crook Tooth and the coral fish — and the shadow-life was
+carried under it as well. Read against the capture they are chs 70–71 (the lichen, on bare rock in the
+jungle rather than the highlands), 39–101 (zombie flies), 52 and 122 (leatherback), 122 and 128 (Old Crook
+Tooth, which is a named spiked terror), 138 (coral fish, an ornament in a panelled room at Auctoritas
+Station) and 116 (shadow-life). Two of the rows also carried descriptions the capture does not support —
+lichen "edible if boiled twice" and coral fish as "food and a lesson" — and both are now what the chapters
+actually say.
+
+**Open, filed where the docs keep them.** When Semirye de Ligne joined the Muster platoon, and what the
+three-Outrider scouting squad was called (`12-` §8, both new). How many Culverin pilots the fleet or the
+academy has (`07-` §9, new).
+
+**Not added.** The author's notes (the welcome to Andriy Lytvyn and Daggerlxur, Patreon at chapter 123 and
+the twenty-chapter lead, the Discord, the mech link and Victor Yanez's art, and "These are the kind of
+scientists who would 100% build Jurassic park"), the featured-story advertisement in the page chrome, and
+the dramatis personae's annotations — "First time squad-leader! AI: Iceni", "Having a bit of an adrenaline
+crash. AI: Lyra", "Teaching moment! AI: Amarok", "Possibly maturing?", "Considers himself to be in the best
+squad, here.", "All friends alive! Success. AI: Whisper", "Under heavy medical restrictions.", "Making sure
+her boyfriend doesn't do anything stupid.", "Staff officer in training."
