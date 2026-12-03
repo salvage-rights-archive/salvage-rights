@@ -228,6 +228,18 @@ describe("a fighter already marked Omni (saved before OmniFighters had a shape)"
     openEditor("c");
     expect(await screen.findByText(/Only an aerospace fighter can be built as an OmniFighter/)).toBeTruthy();
     expect(screen.queryByRole("button", { name: "Make Omni" })).toBeNull();
+    // The finding points at the action that clears it, and the action does.
+    expect(screen.getByText(/Use "Remove the Omni mark" to clear it\./)).toBeTruthy();
+    await userEvent.setup().click(screen.getByRole("button", { name: "Remove the Omni mark" }));
+    await waitFor(() => { expect(screen.queryByText(/Only an aerospace fighter can be built as an OmniFighter/)).toBeNull(); });
+    expect(screen.queryByRole("button", { name: "Remove the Omni mark" })).toBeNull();
+  });
+
+  it("offers to remove the mark only where the books do not allow the fighter to be Omni", async () => {
+    await (await openAeroStorage()).save(legacy());
+    openEditor("sabutai");
+    expect(await screen.findByText(/marked Omni but is not on a chassis/)).toBeTruthy();
+    expect(screen.queryByRole("button", { name: "Remove the Omni mark" })).toBeNull();
   });
 
   it("offers Make Omni on an aerospace fighter that is not marked, and hides it on a chassis", async () => {

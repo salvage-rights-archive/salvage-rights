@@ -5,7 +5,7 @@ import { BASE, applyEditToDoc, brokenBy, omniLinkOf } from "../omni-core";
 import { vehicleBv } from "./bv";
 import { checkVehicle } from "./checks";
 import { vehicleCost } from "./cost";
-import { newVehicleChassis, turretLoad, vehicleChassisWithDefaults, vehicleOmni, vehiclePodSpace } from "./omni";
+import { newVehicleChassis, turretLoad, vehicleAllowed, vehicleChassisWithDefaults, vehicleOmni, vehiclePodSpace } from "./omni";
 import type { VehicleChassis } from "./omni";
 import { newVehicleRecord, slotTally, turretTons, vehicleTally, withDefaults } from "./vehicle";
 import { HEPHAESTUS_FIXED, hephaestusChassis, hephaestusPrime, mountOf } from "./fixtures";
@@ -137,6 +137,23 @@ describe("what is checked of an OmniVehicle", () => {
   it("a support-vehicle motive marked Omni is refused", () => {
     const record: VehicleRecord = { ...newVehicleRecord({ id: "s", motive: "tracked", tons: 20 }), motive: "airship", omni: {} };
     expect(said(record, "omni-unit-type")).toMatchObject([{ level: "error", cite: { book: "TechManual", page: 20 } }]);
+  });
+  const omniFindings = (record: VehicleRecord) => checkVehicle(record, catalog).filter((f) => f.check.startsWith("omni"));
+  it("says only that, for a unit the books do not allow: no note that Make Omni keeps the factor, since Make Omni is not offered", () => {
+    const record: VehicleRecord = { ...newVehicleRecord({ id: "s", motive: "tracked", tons: 20 }), motive: "airship", omni: {} };
+    expect(omniFindings(record).map((f) => [f.check, f.level])).toEqual([["omni-unit-type", "error"]]);
+  });
+  it("asks the one shared answer, so a WiGE marked Omni under Master Rules, Revised is refused with that book's own reason and page", () => {
+    const wige: VehicleRecord = { ...newVehicleRecord({ id: "w", editionId: "master-rules-revised", motive: "wige", tons: 20, year: null }), omni: {} };
+    const found = omniFindings(wige);
+    expect(found.map((f) => [f.check, f.level])).toEqual([["omni-unit-type", "error"]]);
+    const answer = vehicleAllowed(wige);
+    expect(answer.ok).toBe(false);
+    expect(found[0]?.message).toBe(`${answer.ok ? "" : answer.why}. Use "Remove the Omni mark" to clear it.`);
+    expect(found[0]?.message).toContain("Master Rules, Revised does not build this type of vehicle");
+    expect(found[0]?.cite).toEqual({ book: "BattleTech Master Rules, Revised Edition", page: 127 });
+    // Under the current rules the same WiGE may be Omni, and being marked on no chassis is only a note.
+    expect(omniFindings({ ...wige, editionId: DEFAULT_EDITION, year: 3060 }).map((f) => f.check)).toEqual(["omni-detached"]);
   });
   it("a turret weight set on a record that is on no chassis is refused", () => {
     const record: VehicleRecord = { ...hephaestusPrime(), turretTons: 0.5 };

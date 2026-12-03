@@ -7,6 +7,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { loadCatalog } from "../../rules/catalog";
 import { hephaestusChassis, hephaestusPrime } from "../../rules/vehicle/fixtures";
 import { newVehicleChassis } from "../../rules/vehicle/omni";
+import { newVehicleRecord } from "../../rules/vehicle/vehicle";
 import HomePage from "../HomePage";
 import VehicleEditorPage from "./VehicleEditorPage";
 import VehicleShelf from "./VehicleShelf";
@@ -224,6 +225,28 @@ describe("Make Omni on a vehicle already marked Omni", () => {
       expect(entry?.chassis?.base).toMatchObject({ turretTons: 0.5, heatSinks: { count: 10 }, mounts: [] });
     });
     expect(await screen.findAllByRole("tab")).toHaveLength(2);
+  });
+
+  it("offers to remove the mark only where the books do not allow the vehicle to be Omni, and then not Make Omni", async () => {
+    const user = userEvent.setup();
+    // Allowed (a tank on no chassis): Make Omni, and no way to remove the mark.
+    await (await openVehicleStorage()).save(legacy());
+    const { unmount } = render(<RouterProvider router={createMemoryRouter([{ path: VEHICLE_EDITOR, element: <VehicleEditorPage /> }], { initialEntries: [`${VEHICLE_EDITOR}?id=heph`] })} />);
+    expect(await screen.findByRole("button", { name: "Make Omni" })).toBeTruthy();
+    expect(screen.queryByRole("button", { name: "Remove the Omni mark" })).toBeNull();
+    unmount();
+    // Not allowed (a WiGE under Master Rules, Revised, whose book has none): the finding, the way out, and no Make Omni.
+    await (await openVehicleStorage()).save({ ...newVehicleRecord({ id: "wige", chassis: "Glide", model: "G1", editionId: "master-rules-revised", motive: "wige", tons: 20, year: null }), omni: {} });
+    openEditor("wige");
+    expect(await screen.findByText(/does not build this type of vehicle, so it has no OmniVehicle of it/)).toBeTruthy();
+    expect(screen.queryByRole("button", { name: "Make Omni" })).toBeNull();
+    expect(screen.getByText(/Use "Remove the Omni mark" to clear it\./)).toBeTruthy();
+    await user.click(screen.getByRole("button", { name: "Remove the Omni mark" }));
+    await waitFor(() => { expect(screen.queryByText(/has no OmniVehicle of it/)).toBeNull(); });
+    expect(screen.queryByRole("button", { name: "Remove the Omni mark" })).toBeNull();
+    // Undo puts the mark back.
+    await user.click(screen.getByRole("button", { name: "Undo" }));
+    expect(await screen.findByRole("button", { name: "Remove the Omni mark" })).toBeTruthy();
   });
 
   it("offers Make Omni on a combat vehicle of the current rules that is not marked, and hides it on a chassis", async () => {

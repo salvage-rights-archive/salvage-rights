@@ -136,6 +136,14 @@ describe("where OmniFighters are allowed (TechManual pp. 20, 181, 183; AeroTech 
     const record = { ...sabutaiPrime(AT1), omni: {} };
     expect(said(record, "omni-unit-type")).toHaveLength(1);
   });
+  it("says only that for a fighter the books do not allow, and points at the action that clears it: no note that Make Omni keeps the factor", () => {
+    const omniSaid = (record: AeroRecord) => checkAero(record, catalog).filter((f) => f.check.startsWith("omni"));
+    const conventional = { ...newAeroRecord({ id: "c", unitType: "conventional-fighter", tons: 20, safeThrust: 5, year: 3060 }, "tw-tm-so"), omni: {} };
+    for (const record of [conventional, { ...sabutaiPrime(AT1), omni: {} }]) {
+      expect(omniSaid(record).map((f) => [f.check, f.level])).toEqual([["omni-unit-type", "error"]]);
+      expect(omniSaid(record)[0]?.message).toContain('Use "Remove the Omni mark" to clear it.');
+    }
+  });
   it("reads each edition's own page, from its data", () => {
     expect(figureOf(FIGHTER_FIGURES.omni, AT2)).toMatchObject({ alternateRequired: false });
     expect(FIGHTER_FIGURES.omni.find((r) => r.editions.includes(AT2R))?.cite[AT2R]).toBe("AeroTech 2: Revised Edition, p. 64");
