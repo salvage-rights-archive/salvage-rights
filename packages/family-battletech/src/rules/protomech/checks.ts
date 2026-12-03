@@ -16,7 +16,7 @@ import type { ProtoRecord } from "./record";
 import { eraNeedsPick } from "../time";
 import { rowOffered, rulesetOf } from "../../data/rulesets";
 import { artemisByClass } from "../checks";
-import { bookCite, protoBookOf } from "./edition";
+import { bookCite, protoBookOf, protoWeights } from "./edition";
 
 export interface ProtoFinding {
   check: string;
@@ -61,7 +61,7 @@ const typeCheck: Check = (record, _catalog, out) => {
   const book = protoBookOf(record.editionId);
   // Under an edition with a ProtoMech book of its own (Master Rules, Revised, p. 124) the weights are the book's 2 to 9 tons, the unit is Clan and a biped, and the book names no level, year or era.
   if (book !== undefined) {
-    const { min, max } = book.rules.weight;
+    const { min, max } = protoWeights(record.editionId);
     const cite = bookCite(record, "chassis", "");
     if (!Number.isInteger(record.tons) || record.tons < min || record.tons > max) {
       out.push({ check: "weight", level: "error", message: `A ProtoMech weighs ${String(min)} to ${String(max)} tons in steps of ${String(PROTO_WEIGHT.step)}; this one is ${num(record.tons)}.`, where: { field: "tons" }, cite });
@@ -203,7 +203,7 @@ const mountsCheck: Check = (record, catalog, out) => {
     } else if (book !== undefined && !itemAvailable(row, record, catalog)) {
       // Under the book each tech base keeps to its own equipment (p. 115, and a ProtoMech is Clan, p. 124): an item the book does not list or an Inner Sphere one is an error, not a date.
       const listed = rowOffered(row, record.editionId);
-      out.push({ check: "item", level: "error", message: listed ? `${name} is not Clan technology, and a ProtoMech is built with Clan technology only.` : `${name} is not in the equipment tables of ${book.short}.`, where, cite: bookCite(record, listed ? "chassis" : 115, "") });
+      out.push({ check: "item", level: "error", message: listed ? `${name} is not Clan technology, and a ProtoMech is built with Clan technology only.` : `${name} is not in the equipment tables of ${book.short}.`, where, cite: bookCite(record, listed ? "chassis" : "equipment", "") });
     } else if (book === undefined && !itemAvailable(row, record, catalog)) {
       const phase = itemPhase(row, record, catalog);
       const needed = levelRow(itemLevel(row, record, catalog)).label;

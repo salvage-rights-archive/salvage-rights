@@ -6,7 +6,7 @@ import { levelAtLeast } from "../../rules/levels";
 import { newProtoRecord } from "../../rules/protomech/record";
 import { PROTO_DATES } from "../../data/protomech";
 import { datesPhase } from "../../rules/protomech/offered";
-import { protoBookOf } from "../../rules/protomech/edition";
+import { protoBookOf, protoWeights } from "../../rules/protomech/edition";
 import { pageOf, protoBookUi } from "./book";
 
 export interface ProtoNewOption {
@@ -20,7 +20,7 @@ export function protoNewOptions(form: { rulesLevel: RulesLevel | undefined; year
   const book = protoBookUi(form.editionId ?? "");
   const rules = protoBookOf(form.editionId)?.rules;
   if (book !== undefined && rules !== undefined) {
-    return [{ id: "protomech", label: "ProtoMech", note: `ProtoMech: a Clan unit of ${String(rules.weight.min)} to ${String(rules.weight.max)} tons, built under ${pageOf(book, book.chassisPage)}, and opened in the ProtoMech editor.` }];
+    return [{ id: "protomech", label: "ProtoMech", note: `ProtoMech: a Clan unit of ${String(protoWeights(form.editionId).min)} to ${String(protoWeights(form.editionId).max)} tons, built under ${pageOf(book, book.chassisPage)}, and opened in the ProtoMech editor.` }];
   }
   if (!levelAtLeast(form.rulesLevel ?? "standard", "standard")) return [];
   const probe = newProtoRecord({ year: form.year, ...(form.era === undefined ? {} : { era: form.era }), ...(form.rulesLevel === undefined ? {} : { rulesLevel: form.rulesLevel }) });

@@ -2,12 +2,14 @@
 // the published ProtoMechs of Technical Readout: 3060 (FanPro 10987), pp. 196-203, built in master-rules-designs.ts from the page images (Maximum Tech, Revised p. 99 prints no builds): each adds up to its
 // tonnage to the kilogram, and that is the check that the arithmetic below is the book's. Every figure is worked in a comment.
 import { beforeAll, describe, expect, it } from "vitest";
-import { PROTO_STRUCTURE } from "../../data/protomech";
+import { PROTO_STRUCTURE, PROTO_WEIGHT } from "../../data/protomech";
 import { createCatalog, loadCatalog } from "../catalog";
 import type { Catalog } from "../catalog";
 import { ammoKg, engineKg, engineRating, structureKg, structurePoints, tally, usesAmmo } from "./build";
 import { checkProto } from "./checks";
+import { protoBookOf, protoWeights } from "./edition";
 import { offeredEquipment } from "./offered";
+import { tonnageChoices } from "./options";
 import { newProtoRecord } from "./record";
 import type { ProtoMount, ProtoRecord } from "./record";
 import { MASTER_RULES as MR, PUBLISHED, published } from "./master-rules-designs";
@@ -169,6 +171,12 @@ describe("the findings cite the book's own pages", () => {
     expect(named(launcher(6), "tubes")).toEqual([]);
     expect(named(make({ tons: 9, walk: 3, mainGun: true, mounts: [mount("m", "machine-gun-clan", "mg")] }), "ammo")[0]?.cite).toBe(at(126));
   });
+  it("sends an item the book does not list to the page that gives a ProtoMech the Clan 'Mech equipment, p. 125 (it is the 'Mech chapter's p. 115 that no ProtoMech rule rests on)", () => {
+    // A ProtoMech autocannon is a later book's weapon, offered to ProtoMechs by the catalog and in no table of this edition.
+    const found = named(make({ tons: 9, walk: 3, mainGun: true, mounts: [mount("x", "protomech-ac-2-clan", "mg", { shots: 1 })] }), "item");
+    expect(found.map((f) => [f.level, f.cite])).toEqual([["error", at(125)]]);
+    expect(found[0]?.message).toContain("not in the equipment tables");
+  });
   it("makes a weapon that uses ammunition and has none an error, as p. 126 makes the bin a requirement; the current editions keep it a warning", () => {
     const bare = (editionId: string) => named(make({ tons: 9, walk: 3, mainGun: true, mounts: [mount("m", "machine-gun-clan", "mg")] }, editionId), "ammo").map((f) => [f.level, f.cite]);
     expect(bare(MR)).toEqual([["error", at(126)]]);
@@ -204,7 +212,7 @@ describe("ammunition by the shot, in kilograms (p. 126)", () => {
     // The table names ammunition classes, so its AC/2 (20) and AC/5 (50) are every Clan autocannon of those sizes: the Ultra and the LB-X (our reading of p. 126, whose first column is headed "Ammo Type").
     expect([kg("ultra-ac-2-clan"), kg("ultra-ac-5-clan"), kg("lb-2-x-ac-clan"), kg("lb-5-x-ac-clan")]).toEqual([80, 200, 80, 200]);
   });
-  it("weighs a missile of the LRM at a third of 25 kg, and carries the fraction: 5 volleys of an LRM-20 are 100 missiles, 833.33 rounded up to 834", () => {
+  it("weighs a missile of the LRM at a third of 25 kg, and carries the fraction: 5 volleys of an LRM-20 are 100 missiles, 833.33 rounded up to 834 (our reading of p. 126, which prints no rounding)", () => {
     const lrm = mount("m", "lrm-5-clan", "mg", { tubes: 20, shots: 5 });
     expect([ammoKg(lrm, ctx()), ammoKg(lrm)]).toEqual([834, 833]); // the current editions' 8.33 a missile gives 833
   });
@@ -254,6 +262,24 @@ describe("the Artemis IV fire-control system, which p. 125 gives a ProtoMech wit
     expect(artemis(armed({}, [mount("l", "lrm-5-clan", "t", { tubes: 5 }), mount("a", ARTEMIS, "t"), mount("s", "srm-2-clan", "mg", { tubes: 2 })]))).toEqual([]);
   });
 });
+
+describe("the edition's ProtoMech data holds nothing twice and nothing unread", () => {
+  it("has no switch for the checks it skips (the book branches of the checks are that switch), and no weight range of its own", () => {
+    const rules = protoBookOf(MR)?.rules;
+    expect(rules).toBeDefined();
+    expect(rules && "checksOff" in rules).toBe(false);
+    expect(rules && "weight" in rules).toBe(false);
+    expect(rules?.ultraheavy).toBe(false);
+  });
+  it("reads the weights from the one table: 2 and 9 under the book (no Ultraheavy band), 2 and 15 under the current editions, and the Tons list and the check agree", () => {
+    expect([protoWeights(MR), protoWeights(TW)]).toEqual([{ min: PROTO_WEIGHT.min, max: PROTO_WEIGHT.standardMax }, { min: PROTO_WEIGHT.min, max: PROTO_WEIGHT.max }]);
+    const list = tonnageChoices(make({ tons: 5, walk: 3 }));
+    expect([list[0], list.at(-1)]).toEqual([PROTO_WEIGHT.min, PROTO_WEIGHT.standardMax]);
+    for (const tons of [list[0] ?? 0, list.at(-1) ?? 0]) expect(named(make({ tons, walk: 3 }), "weight").filter((f) => f.where?.field === "tons"), String(tons)).toEqual([]);
+    expect(named(make({ tons: (list.at(-1) ?? 0) + 1, walk: 3 }), "weight").filter((f) => f.where?.field === "tons")).not.toEqual([]);
+  });
+});
+
 
 describe("the current editions keep their ProtoMechs", () => {
   it("still allows 12 tons, quads, the booster and a dated check", () => {
