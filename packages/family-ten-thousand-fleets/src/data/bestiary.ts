@@ -261,7 +261,7 @@ export const LIFEFORMS: readonly Lifeform[] = [
       ),
     ],
     encounter: "1",
-    chapters: [103],
+    chapters: [122],
     notes:
       "A single enormous estuarine predator with a taste for fishing boats: it took a twenty-seven-man boat before the scouts found it, and the hunt took two standard days. The capture treats it as a named individual, not a species.",
     provisional: false,
@@ -337,9 +337,9 @@ export const LIFEFORMS: readonly Lifeform[] = [
       ),
     ],
     encounter: "always",
-    chapters: [101],
+    chapters: [70, 71],
     notes:
-      "Indigenous lichen that colours the bare rock above the tree line, where the death root does not grow.",
+      "Indigenous lichen that colours the bare rock pale, soft enough to lay a casualty on: Pika sets the concussed de Ligne down on \"some kind of pale, indigenous lichen\" (ch. 70) and Christina finds her on \"a patch of indigenous lichen that colored the bare rock\" (ch. 71).",
     provisional: false,
   },
   {
@@ -368,7 +368,7 @@ export const LIFEFORMS: readonly Lifeform[] = [
       ),
     ],
     encounter: "hazard",
-    chapters: [104],
+    chapters: [116],
     notes:
       "Bacteria the corpsmen call shadow-life: breathe the spores in and, untreated, the skin bubbles inside twelve standard hours. A hazard a scenario places, not a creature to fight.",
     provisional: false,
@@ -393,7 +393,7 @@ export const LIFEFORMS: readonly Lifeform[] = [
       ),
     ],
     encounter: "a tankful",
-    chapters: [95],
+    chapters: [138],
     notes:
       "Colourful fish in the immense lit tanks of an imperial residence, ducking in and out of coral.",
     provisional: false,

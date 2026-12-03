@@ -3463,3 +3463,98 @@ invented from a recommendation that no chapter says was acted on.
 9. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8 (carried).
 
 10. Whether Cassie's room moved — `12-` §8 (carried).
+
+## 80. Chapter 104 (Gamma Squad), checked
+
+21 August 2848, the Snarl, Vidako, and the march home to 25 August. Arc's POV. The first chapter in the
+sweep set entirely after a fight.
+
+**What it establishes.**
+
+- **The march home, sized** (`12-` §1). Twenty 'Mechs, "seven hundred tons", a full platoon of four squads plus an ad-hoc scouting squad,
+  ninety-minute watches in rotation, and the battery swap that evened out the cells — the sweep's worked
+  example of a force improvised in the field.
+
+- **The scouting squad** (`12-` §3). Taiwo, Fortin and Lynstan-Hanigata in three Outriders, thirty klicks ahead, two hours' warning, "a little
+  understrength", and no designation anywhere in the chapter.
+
+- **The squad moves** (`12-` §3). Delta broken up into Beta and Salamander, Gamma handed to Arc, Salamander left at four for the march —
+  recorded as field orders on the existing rows, not as a new order of battle.
+
+- **The battery swap and the Sakers** (`07-` §2). A four-battery trade that spreads the lowest cells across an over-strength force without adding energy, and
+  five Sakers committed to one operation with none left to lift the 'Mechs.
+
+- **The Culverin's unpopularity** (`07-` §2, §9). Not armour but doctrine: no manoeuvrability without Outriders to find targets and Janissaries to keep it
+  alive, and "hardly anyone wants to actually be the one in the cockpit".
+
+- **De Ligne's terms** (`22-`, `07-` §9). The Thursday brain scan, the weekly rescan, the month out of the cockpit that became a sim clearance, the
+  maximum-range drop, and the medical discharge waiting behind one more concussion.
+
+- **Marlowe's refusal** (`22-`, `12-` §1). No recovery of the dead, the cost of the exercise stated outright, and the march run as a push into enemy
+  territory because permission would never have been given.
+
+- **Cassie's first fight, after** (`22-`). The adrenaline crash, recorded as what the chapter calls it — a normal reaction, not an injury, and nothing
+  in the text treats it as one.
+
+- **Vee's staff work, Iyer's record** (`22-`). Marlowe teaching by drafting, against Vee's stated wish to fly; and the court martial priced for the first
+  time, in Arc's own words.
+
+- **Our Lady of Mercy** (`11-` §3). The downtown hospital, its helipad, and the medical chain that puts an academy casualty there rather than in
+  the infirmary.
+
+- **The telepathy amplifier** (`species/leshii.md` §4). The Pulsar described as a machine built to amplify its pilot's telepathy, which is the canon explanation for
+  how far C'rise reached and what it cost Rain.
+
+**The numbers kept separate from the establishment.** Ch. 103's chart (squad four, platoon sixteen) is not
+amended. Ch. 104's twenty 'Mechs are recorded as an over-strength ad-hoc force — Salamander at five, a scout
+squad of three bolted on, Delta's people redistributed — and the "seven hundred tons" is marked as Arc's own
+estimate, which reads as twenty machines at a Tyro's thirty-five tonnes.
+
+1. **The platoon is over strength, and the docs say so.** "A full platoon of four squads" plus the scouting
+squad is not sixteen machines, and `12-` §1 now states both the standard and the exception rather than
+quietly counting to twenty.
+
+2. **The scouting squad has no name.** Marlowe's "ad-hoc scouting squad" is recorded in those words, with
+the absence of a designation filed open rather than filled in.
+
+3. **Delta's dissolution is an order, not a table.** The row keeps the mechanism (Nightjar dragging names
+around a tablet) and the chapters 101 and 104 both, because Delta exists in one and not the other.
+
+4. **The bestiary correction is the sweep's largest change.** Chapter 104 names no animal and no plant. The
+ch. 104 citations the reference docs carried for five creatures were wrong before this sweep, and the
+chapter is what exposed them: fixing the citations also fixed two descriptions that had been invented around
+them.
+
+5. **De Ligne's flying is recorded as an exception, not a clearance.** She is on sims, then in a cockpit at
+the far edge of her own weapons range; the docs keep both halves and file the timing question open.
+
+6. **Cassie's crash is not statted.** No morale or reaction number is invented for a character having a
+normal reaction to her first real fight; it goes to the cast row and stops there.
+
+**Open, and where it now lives.**
+
+1. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (new).
+
+2. What the three-Outrider scouting squad was called — `12-` §8 (new).
+
+3. How many Culverin pilots exist — `07-` §9 (new).
+
+4. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+5. Who flies Lady Ren, and for whom — `12-` §8 (carried).
+
+6. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+7. What Milla Cieszyński caught on K2-155d — `11-` §10 (carried).
+
+8. Whether Amity Vogel went back to K2-155d — `11-` §10 (carried).
+
+9. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+10. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+11. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+12. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+13. Whether Cassie's room moved — `12-` §8 (carried).

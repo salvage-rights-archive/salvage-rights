@@ -62,6 +62,12 @@ record keeps two autocannons on them as well. The Kestrel's lasers are fixed; it
 that generation "on the back end of its life cycle" (ch. 3). That is why the academy still trains on a Tyro and why
 a Culverin is a first-class cadet's qualification rather than a frontline machine: the fleet is buying newer hulls
 while the third generation fills the school and the second-line formations.
+Ch. 104 puts the same point in a pilot's mouth. De Ligne flies the only Culverin on the Snarl operation and
+says why: "There aren't a lot of Culverin pilots at the moment. It's not the most popular model at the best
+of times. You can probably guess why." The reason is doctrine and not armour — a Culverin pilot "really has
+to be alright with working in a team, all of the time. You need Outriders to find you targets, and
+Janissaries to keep you safe. Everyone loves having the heavy guns around, but hardly anyone wants to
+actually be the one in the cockpit."
 
 
 | Item | What the story says | Status | Chapter |
@@ -105,7 +111,7 @@ while the third generation fills the school and the second-line formations.
 | PADS | **Precision Anti-Drone System**: a shoulder launcher of seven **laser-guided rockets** carried on the riot Tagma — the service's answer to drones overhead, and the thing Arc most wants to point at the press | recorded, no stat | 51 |
 | War club | Blunt mech melee weapon, used when a blade would be wasted | statted as `war-club`, 5 t | 16, 128 |
 | Targeting computer | Standard mech fire control; can be switched off to aim manually | folded into Gunnery | 31, 36 |
-| Battery bank | One per ten tonnes of chassis; energy weapons spend charge per shot | statted (construction) | 113 |
+| Battery bank | One per ten tonnes of chassis; energy weapons spend charge per shot | statted (construction) Ch. 104 is the **field swap**: each of Salamander Squad's 'Mechs "traded out four of their batteries, giving one to each mech in a different squad, and getting a relatively fresh replacement", which "spread the lowest batteries evenly around the over-strength, ad-hoc platoon" without changing total reserves. Arc came out of it "back up to 88%": same energy in the force, more time in the field. | 104, 113 |
 | Jump jets / thrusters | Fitted to Janissaries and Outriders; fuel by the tonne, carried as **one tonne** in a Tagma with its own reserve indicator beside the battery readout. Ch. 51 gives the doctrine in four uses — **a charge** (forward speed), **jumping to higher ground**, **controlling a fall**, and **evasion** — worked in short bursts the AI fires at first, "especially to start with", with a lateral burst throwing the machine clear of a blade and landing clean. Measured from a 27.9 km/h sprint, thrust carried the Tagma through **50, 60 and 70 km/h** before it touched down | folded (thrust points) Ch. 97 fits an Outrider's thrusters at the factory: integrated fuel tanks and vectoring nozzles, where a Tyro needs the low-altitude drop pack bolted on, for **94.4 km/h** unassisted and **110 km/h** on them — against the roster's "thrusters 94 km/h" (`12-` §7), which gives the thrust figure the unassisted top speed (see `21-` §73) | 51, 97, 113, 118 |
 
 ## 3. Ships and hulls
@@ -133,7 +139,7 @@ while the third generation fills the school and the second-line formations.
 | Item | What the story says | Status | Chapter |
 | --- | --- | --- | --- |
 | **Riptide** | A **190-tonne** naval 'Mech, "as much an armored submarine as a mech": it breaches from open water beyond a reef, its two arms are **scaled-up IMT Plasma Accelerators** (the Janissary's shoulder weapon at capital size), and hatches in its streamlined torso release **four anti-air missiles**. One volley wrecked a Tyro outright in ch. 73; the counter found on the day was to charge it so a locked missile could not arm in the closing distance | recorded, no stat | 73 |
-| **Saker** VTOL | Armed scout-lift: "one rotary autocannon in a turret mounted beneath the cockpit, and eight short-range missiles on each wing", and about **five hours** of flight before it must come back — which is why a four-ship squad keeps one aircraft airborne and leaves the other three at the landing site | recorded, no stat Ch. 72 shows the medevac use: **four** Sakers lifting at once, "each rigged to carry a mech beneath it", with a full complement of medics under the fleet physician, two of them going straight back to Academy Hill with the wounded while a third collects an abandoned machine and a tech crew slings the fourth to a Tyro for the tow home | 55 |
+| **Saker** VTOL | Armed scout-lift: "one rotary autocannon in a turret mounted beneath the cockpit, and eight short-range missiles on each wing", and about **five hours** of flight before it must come back — which is why a four-ship squad keeps one aircraft airborne and leaves the other three at the landing site | recorded, no stat Ch. 72 shows the medevac use: **four** Sakers lifting at once, "each rigged to carry a mech beneath it", with a full complement of medics under the fleet physician, two of them going straight back to Academy Hill with the wounded while a third collects an abandoned machine and a tech crew slings the fourth to a Tyro for the tow home Ch. 104 counts them at work on one operation: **two** flying the injured to the hospital and **three** "hoisting the broken grav-trucks", which was not enough to lift the force home — so twenty 'Mechs walked back from the Snarl while the VTOLs "took it in turns to cover the route… in pairs", refuelling at the academy airfield between sorties. | 55, 104 |
 | **Pronghorn** IMV | Carries a twelve-man marine squad and mounts a **roof autocannon**; four of them in one company fired four guns in the same volley | recorded, no stat | 55 |
 
 ### Ground cars and private aircraft
@@ -337,7 +343,10 @@ not proof.
 - **The Culverin's fire-support distance (ch. 103).** De Ligne's Culverin sits "a full thirty klicks away, on
   top of a high bluff" as the platoon's fire support, where this record's 127 mm reaches 18 km. The chapter never
   has it fire, and the placement reads as the distance from the fighting she promised Doctor Seung rather than a
-  firing position, so the gun's reach stays 18 km and the thirty klicks is recorded as posture.
+  firing position, so the gun's reach stays 18 km and the thirty klicks is recorded as posture. Ch. 104 restates the same promise from the pilot's side: she was allowed out on condition she "get dropped at just about the maximum range of my railguns and not come any closer", and "one more bad concussion and they'll give me a medical discharge".
+- **No count of Culverin pilots.** Ch. 104 has de Ligne say there "aren't a lot of Culverin pilots at the moment" and that the
+  model is unpopular because it cannot manoeuvre without a team around it, and no chapter gives a number for the fleet or the
+  academy — so the record cannot say whether the shortage is people or hulls.
 - **The Karabela's missile load is a split, not a gap in canon.** Ch. 66 gives the machine lasers for autocannons, **MIRV** racks and RSiNC plate; the workbook's `fs3-kestrel-k` carries 32 SRMs and vectoring thrusters instead. Nothing here is restatted until the equipment pass rules; both readings are live, including the possibility that the workbook entry is a different build under the same letter.
 
 

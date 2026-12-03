@@ -118,7 +118,9 @@ hundred.
 
 - **Psionic interface.** LeShaii mechs are wired to the pilot's mind rather than to a lace (ch. 30). C'rise
   describes joining with her Pulsar as touching a willing mind and being welcomed in, not as replacing her senses
-  with cameras and microphones (ch. 126).
+  with cameras and microphones (ch. 126). Ch. 104 makes the machine an **amplifier**: Arc tells Rain that C'rise reached her
+  "through a mech meant to amplify her telepathy", while also fighting off a swarm of roots and trying to rescue a team, which is
+  why the contact hurt and why C'rise was "more than a little panicked by the time she got through".
 - **The Pulsar.** C'rise's machine: about four metres taller than a Tyro, digitigrade, hunched forward like a
   predatory bird (ch. 73). It is built for either the ground or zero-g track (ch. 105). Its cockpit screen is a
   slice of resonating crystal, its cushions are woven from pak'eth fur, and its interior light is redder than
