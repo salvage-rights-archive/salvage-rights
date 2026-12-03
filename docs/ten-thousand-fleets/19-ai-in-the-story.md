@@ -188,6 +188,8 @@ a licence fee, but people with their names deleted.
   the data comes from their systems" (ch. 65) — the Singularity is the setting's AI-heavy polity, which is why its
   remote 'Mechs and control ships exist at all (chs. 23, 36, 135).
 
+**Two AIs keep in touch, and one of them can measure a pilot without a lab.** Ch. 87 has Iceni regret that she can only "exchange messages every few weeks" with Lyra while Arc is on Zurah V, and produce a cognitive and physical assessment marked as estimates because she has no access to academy testing facilities — inferring strength and cardiac health from run times, weight and muscle mass, and flagging the numbers as estimates rather than presenting them as readings.
+
 ## 8. Open questions the story does not answer
 
 **Can an AI detonate a mine?** Ch. 84 has Iceni trigger two mines on command — mines that accepted her authorization and no one else's — while chs 31 and 83 hold that an AI may not use a weapon "independently of a living, biological operator". Arc gives the order and she fires them, which is the human-in-the-loop reading; but a mine is a weapon that was armed, placed and authorized by someone else, and the chapter does not say who that someone was. The docs record the event and leave the boundary where the story leaves it. **Ch. 85 answers the authorization half and not the legal one:** the mines were set to accept Iceni by Monica Yarborough on purpose, as a trap for Radecki, so the AI was not reaching past a security control — it was using an access someone had deliberately given it. Whether an intelligence officer may arrange a weapon that an AI can fire is a question the story raises through Cassie ("You gambled with his life") and does not settle.
