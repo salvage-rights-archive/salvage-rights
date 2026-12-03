@@ -26,6 +26,8 @@ export interface EditionVehicleRules {
   ballistic: string[];
   /** What a turret's weight is a tenth of: the weapons in it (p. 128), not the other equipment or the ammunition. */
   turretCounts: "weapons";
+  /** Ammunition is sold by the ton, machine gun ammunition by the half ton (p. 120, where p. 126 sends a vehicle's builder): a bin of any other weight is an error. */
+  ammoLot: { tons: number; machineGunTons: number; page: number };
   /** All the ammunition for one class of weapon counts as one item, however many bins or tons (p. 126). */
   ammoItems: "per-class";
   /** Catalog id stems (no `-is` or `-clan`) the book gives a BattleMech alone, with the page that says so: a vehicle may not mount them (the Equipment chapter says its items are for BattleMechs
@@ -166,6 +168,7 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     ballistic: ["vehicle-flamer"],
     turretCounts: "weapons",
     ammoItems: "per-class",
+    ammoLot: { tons: 1, machineGunTons: 0.5, page: 120 },
     mechOnly: [
       { what: "jump jets", stems: ["jump-jet"], page: 118 },
       { what: "A-pods", stems: ["a-pods"], page: 131 },
