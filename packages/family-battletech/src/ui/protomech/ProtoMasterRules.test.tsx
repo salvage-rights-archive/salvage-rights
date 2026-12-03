@@ -141,6 +141,9 @@ describe("the ProtoMech editor under the edition", () => {
     await user.click(within(figures).getByText("How it adds up"));
     expect(figures.textContent).toContain("Defensive movement factor: 1.4");
     expect(figures.textContent).toContain("Speed factor: 2.02");
+    expect(figures.textContent).toContain("Defensive subtotal: 47 (31 + 9 + 7 + 0)");
+    expect(figures.textContent).toContain("Defensive + Offensive, rounded: 284 (65.8 + 218.16 = 283.96)");
+    expect(figures.textContent).toContain("BV1 for this pilot: 284");
     expect(figures.textContent).toContain(`${BOOK}, pp. 154-156`);
     expect(figures.textContent).toContain(`${BOOK}, p. 150`);
     expect(figures.textContent).not.toContain("Ammunition is not priced");
@@ -182,7 +185,7 @@ describe("the ProtoMech editor under the edition", () => {
 });
 
 describe("the record sheet under the edition", () => {
-  it("names the book where the TechManual line stood, labels the Battle Value BV1, and says the book prints none for a Point", async () => {
+  it("names the book where the TechManual line stood, labels the Battle Value BV1, and says the book works out none for a Point", async () => {
     const { container } = render(<ProtoSheet records={[roc()]} catalog={catalog} />);
     expect(container.textContent).toContain("Built and played under BattleTech Master Rules, Revised Edition (FanPro 35000)");
     expect(container.textContent).not.toContain("TechManual");
@@ -197,11 +200,12 @@ describe("the record sheet under the edition", () => {
     expect(container.textContent).not.toContain("BV1");
   });
 
-  it("says on the sheet page that the book prints a Battle Value for each ProtoMech and none for a Point", async () => {
+  it("says on the sheet page that the book works out a Battle Value for each ProtoMech, not for a Point", async () => {
     await save(roc());
     const router = createMemoryRouter([{ path: PROTO_SHEET, element: <ProtoSheetPage /> }], { initialEntries: [`${PROTO_SHEET}?id=p1&id=p1&id=p1&id=p1&id=p1`] });
     render(<RouterProvider router={router} />);
-    expect(await screen.findByText(/prints a Battle Value for each ProtoMech and none for a Point/)).toBeTruthy();
+    expect(await screen.findByText("The book works out a Battle Value for each ProtoMech, not for a Point, so the sheet shows one for each.")).toBeTruthy();
+    expect(screen.queryByText(/prints a Battle Value/)).toBeNull();
   });
 });
 
