@@ -4,6 +4,8 @@
 // Pages are printed pages, read against the page images (.superpowers/master-rules-audit.md). Nothing here quotes the book.
 import { MASTER_RULES_REVISED_COST } from "./cost-master-rules";
 import type { EditionCost } from "./cost-master-rules";
+import { MASTER_RULES_REVISED_UNITS } from "./master-rules-units";
+import type { EditionUnits } from "./master-rules-units";
 
 /** How the book builds a combat vehicle where it differs from TechManual (pp. 126-129, and the Equipment chapter's "Vehicles" paragraphs). The vehicle code reads this through
  * `rulesetOf(record.editionId).rules?.vehicle`; a ruleset with none keeps the current code. Each "our reading" is stated where the figure is used (rules/vehicle/vehicle.ts). */
@@ -118,6 +120,8 @@ export interface EditionRules {
   vehicle?: EditionVehicleRules;
   /** How it builds a ProtoMech. Absent: the ProtoMech rules as they are. */
   protomech?: EditionProtoRules;
+  /** The fixed infantry and battle armor entries the book offers in place of construction (data/master-rules-units.ts). Absent: those families are built. */
+  units?: EditionUnits;
   /** What the book says of Omni units: the page of its rules, and whether it asks for a Primary and at least one Alternate (TechManual p. 20 does; this book does not). Absent: TechManual's. */
   omni?: { page: number; alternateRequired: boolean };
 }
@@ -233,6 +237,7 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     },
     checksOff: ["time"],
   },
+  units: MASTER_RULES_REVISED_UNITS,
   protomech: {
     weight: { min: 2, max: 9 },
     pages: { chassis: 124, cockpit: 125, engine: 125, jump: 125, armor: 125, locations: 125, torsoWeight: 126, mainGun: 126, rear: 126, heat: 126, launchers: 126, ammo: 126, weight: 116 },

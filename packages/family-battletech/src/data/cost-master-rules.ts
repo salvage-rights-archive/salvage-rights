@@ -8,6 +8,7 @@
 // Nothing quotes the book.
 import { MUNITION_PRICE } from "./cost";
 import type { Price } from "./cost";
+import type { PlatoonMotive, PlatoonPriceRow } from "./master-rules-units";
 
 /** An ammunition price as the book prints it: C-bills a ton, or a multiple of the standard round of the weapon the round is fired from. */
 export type AmmoPrice = { perTon: number } | { times: number };
@@ -23,11 +24,32 @@ export interface EditionCost {
   ammo: Record<string, AmmoPrice>;
   /** Listed catalog ids the book prints no price for. The lookup never takes the current price for them, nor for a row the edition does not list. */
   unpriced: readonly string[];
+  /** The infantry and battle armor price list (p. 150): fixed prices by platoon type and suit. */
+  units?: { page: number; platoons: Record<`${PlatoonMotive}:${PlatoonPriceRow}`, number>; suits: Record<string, number>; antiMechTimes: number };
 }
+
+/** The infantry and battle armor price list of the edition (p. 150): the platoon prices by motive and cost row, the anti-'Mech training multiplier, and each suit's price for a standard Point of five or squad of four.
+ * The cost table names no tech base for a platoon, so a Clan platoon pays the same price (our reading of p. 150). */
+export const MASTER_RULES_REVISED_UNIT_COST: NonNullable<EditionCost["units"]> = {
+  page: 150,
+  platoons: {
+    "foot:rifle": 600_000, "foot:mg-flamer": 800_000, "foot:laser": 1_200_000, "foot:srm": 1_400_000,
+    "motorized:rifle": 960_000, "motorized:mg-flamer": 1_280_000, "motorized:laser": 1_920_000, "motorized:srm": 2_240_000,
+    "jump:rifle": 1_200_000, "jump:mg-flamer": 1_600_000, "jump:laser": 2_400_000, "jump:srm": 2_800_000,
+  },
+  suits: {
+    elemental: 3_500_000, gnome: 5_250_000, salamander: 3_325_000, sylph: 3_325_000, undine: 3_500_000,
+    "standard-is": 2_400_000, achileus: 1_920_000, cavalier: 2_400_000, "fa-shih": 2_250_000, fenrir: 3_000_000, "gray-death-light-scout": 1_650_000,
+    "gray-death-standard": 2_400_000, "infiltrator-stealth": 1_800_000, "infiltrator-mk-ii": 2_600_000, kage: 1_850_000, kanazuchi: 3_300_000,
+    longinus: 2_550_000, raiden: 2_400_000, purifier: 2_400_000, sloth: 1_800_000,
+  },
+  antiMechTimes: 5,
+};
 
 export const MASTER_RULES_REVISED_COST: EditionCost = {
   tables: { mech: 149, vehicle: 150, protomech: 150, infantry: 150 },
   pricePage: 151,
+  units: MASTER_RULES_REVISED_UNIT_COST,
   prices: {
     "light-active-probe": 150_000,
   },
