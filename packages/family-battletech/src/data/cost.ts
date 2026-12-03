@@ -282,24 +282,38 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     prices: { "srt-2": 10_000, "srt-4": 60_000, "srt-6": 80_000, "lrt-5": 30_000, "lrt-10": 100_000, "lrt-15": 175_000, "lrt-20": 250_000 },
   },
   {
-    // TO:AUE p.223 and p.217: the turrets cost a rate for each ton of the turret itself (xIT; the sponson pair's is for both sponsons); an armored
-    // component 150,000 for each slot it armors (xCS), and the row weighs half a ton a slot, so 300,000 a ton; the armored motive system 100,000 xIT
+    // TO:AUE p.217 (Heavy Weapons and Equipment Construction Data): an armored component 150,000 for each slot it armors (xCS; the row weighs half a ton a slot,
+    // so 300,000 a ton), the armored motive system 100,000 xIT, modular armor 10,000 a ton, and the cruise missiles
+    cite: { book: TO, page: 217 },
+    checked: "page",
+    prices: {
+      "armored-component": { perWeight: 300_000 }, "armored-motive-system": { perWeight: 100_000 }, "modular-armor": 10_000,
+      "cruise-missile-50": 900_000, "cruise-missile-70": 1_250_000, "cruise-missile-90": 2_550_000, "cruise-missile-120": 3_000_000,
+    },
+  },
+  {
+    // TO:AUE p.221 (the ammunition price beside the weapons is not kept): minesweeper, field base, hyperpulse generators, comm-scanner suites, tug adaptor,
+    // space mine dispenser and the ProtoMech Streak tube
+    cite: { book: TO, page: 221 },
+    checked: "page",
+    prices: {
+      minesweeper: 40_000, "mobile-field-base": 150_000, "mobile-hpg": 1_000_000_000, "ground-mobile-hpg": 4_000_000_000, "small-ncss": 50_000_000, "large-ncss": 250_000_000,
+      "naval-tug-adaptor": 100_000, "space-mine-dispenser": 15_000, "streak-lrm-protomech-tube": 15_000,
+    },
+  },
+  {
+    // TO:AUE p.223: the turrets cost a rate for each ton of the turret itself (xIT; the sponson pair is for both sponsons); the sub-capital cannons, lasers and missiles
+    // (the ammunition price beside the cannons and missiles is not kept); the VTOL jet booster is 10,000 an engine rating point; the satellite imagers and the VTOL mast
+    // mount; a reusable drop chute costs twice the chute it is made from (1,000, 3,000 and 5,000)
     cite: { book: TO, page: 223 },
     checked: "page",
     prices: {
       "battlemech-turret-shoulder": { perWeight: 10_000 }, "battlemech-turret-head": { perWeight: 10_000 }, "battlemech-turret-quad": { perWeight: 10_000 },
       "dual-turret": { perWeight: 5_000 }, "sponson-turret": { perWeight: 4_000 }, "vtol-chin-turret": { perWeight: 5_000 },
-      "armored-component": { perWeight: 300_000 }, "armored-motive-system": { perWeight: 100_000 }, "modular-armor": 10_000,
-      // p.221: sub-capital cannons, lasers and missiles (the ammunition price beside the cannons and missiles is not kept), cruise missiles (p.217), minesweeper,
-      // field base, hyperpulse generators, comm-scanner suites, tug adaptor, space mine dispenser, ProtoMech Streak tube; the VTOL jet booster is 10,000 an engine rating point (the sub-capital weapons are on p. 223, the rest p. 221)
       "light-scc": 330_000, "medium-scc": 780_000, "heavy-scc": 1_300_000, "scl-1": 220_000, "scl-2": 335_000, "scl-3": 450_000,
       piranha: 75_000, stingray: 85_000, swordfish: 110_000, "manta-ray": 150_000,
-      "cruise-missile-50": 900_000, "cruise-missile-70": 1_250_000, "cruise-missile-90": 2_550_000, "cruise-missile-120": 3_000_000,
-      minesweeper: 40_000, "mobile-field-base": 150_000, "mobile-hpg": 1_000_000_000, "ground-mobile-hpg": 4_000_000_000, "small-ncss": 50_000_000, "large-ncss": 250_000_000,
-      "naval-tug-adaptor": 100_000, "space-mine-dispenser": 15_000, "streak-lrm-protomech-tube": 15_000, "vtol-jet-booster": { perRating: 10_000 },
-      // p.223: the satellite imagers and the VTOL mast mount
+      "vtol-jet-booster": { perRating: 10_000 },
       "hi-res-imager": 150_000, "hyperspectral-imager": 550_000, "infrared-imager": 250_000, "vtol-mast-mount": 50_000,
-      // p.223: a reusable drop chute costs twice the chute it is made from (1,000, 3,000 and 5,000)
       "reusable-vdc-standard": 2_000, "reusable-vdc-camouflage": 6_000, "reusable-vdc-stealth": 10_000,
     },
   },
@@ -512,13 +526,22 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     },
   },
   {
-    // TO:AUE pp.219, 221 and 223 (the rest)
+    // TO:AUE p.219
     cite: { book: TO, page: 219 },
     checked: "page",
-    prices: {
-      "cockpit-command-console": 500_000, "collapsible-command-module": 500_000, "full-head-ejection-system": 1_725_000, "chameleon-lps": 600_000,
-      "null-signature-system": 1_400_000, "aquatic-survival-system": 4_000, "supercharger": { perRating: 10_000 }, "void-signature-system": 2_000_000,
-    },
+    prices: { "cockpit-command-console": 500_000, "collapsible-command-module": 500_000, "full-head-ejection-system": 1_725_000, "chameleon-lps": 600_000 },
+  },
+  {
+    // TO:AUE p.221
+    cite: { book: TO, page: 221 },
+    checked: "page",
+    prices: { "null-signature-system": 1_400_000, "aquatic-survival-system": 4_000 },
+  },
+  {
+    // TO:AUE p.223: the supercharger (10,000 an engine rating point) and the void-signature system
+    cite: { book: TO, page: 223 },
+    checked: "page",
+    prices: { supercharger: { perRating: 10_000 }, "void-signature-system": 2_000_000 },
   },
   {
     // TechManual pp.292-293 (Industrial Equipment): searchlight (mounted), ejection seat (IndustrialMech), extended fuel tanks, communications

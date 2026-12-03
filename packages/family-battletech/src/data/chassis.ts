@@ -612,7 +612,7 @@ export const HEAT_SINK_RULES: Sourced & {
   tonsEach: number;
   ratingPerHeldSink: number; // read by the checks (Task 3), not by layout or weights
   /** The two types a mixed technology record may carry together (the owner's ruling of 2026-11-25 under TO:AUE p.189; the standard rule of
-   * TechManual p.53 is one type per 'Mech). Compact and laser sinks keep their own "may not be mixed" rule (TO:AUE p.217). */
+   * TechManual p.53 is one type per 'Mech). Compact and laser sinks keep their own "may not be mixed" rule (TO:AUE p.128). */
   mixable: [string, string];
 } = {
   cite: { book: "TechManual", page: 53 },
@@ -629,10 +629,10 @@ export const HEAT_SINKS: Sourced & { types: Record<string, HeatSinkType> } = {
     single: { name: "Single", slots: 1, games: WITH_GOTHIC },
     double: { name: "Double", slots: 3, techBase: "inner-sphere", availability: [{ from: 2567, to: 2865 }, { from: 3040 }], prototypeYear: 2559, availabilityCite: UTA(36) },
     "double-clan": { name: "Double (Clan)", slots: 2, techBase: "clan", availability: [{ from: 2827 }], prototypeYear: 2825, availabilityCite: UTA(36) },
-    // Tactical Operations: Advanced Units and Equipment: compact sinks (rules p.128, table p.217) weigh 1.5 tons and go two to a slot; laser
-    // sinks (p.129) are Clan doubles in every way (weight, capacity and space) but may not be mixed with standard doubles.
-    compact: { name: "Compact", slots: 1, tonsEach: 1.5, perMount: 2, techBase: "inner-sphere", rulesLevel: "experimental", introduced: { is: 3079 }, prototypeYear: 3058, cite: { book: TO, page: 217 }, checked: "page", rules: "Two sinks fit in each critical slot. May not be mixed with another heat sink type." },
-    laser: { name: "Laser (Clan)", slots: 2, techBase: "clan", rulesLevel: "advanced", introduced: { clan: 3051 }, prototypeYear: 3040, cite: { book: TO, page: 217 }, checked: "page", rules: "Works as a Clan double heat sink. May not be mixed with standard double heat sinks." },
+    // Tactical Operations: Advanced Units and Equipment: compact sinks (rules p.128, table p.219) weigh 1.5 tons and go two to a slot; laser
+    // sinks (p.128) are Clan doubles in every way (weight, capacity and space) but may not be mixed with standard doubles.
+    compact: { name: "Compact", slots: 1, tonsEach: 1.5, perMount: 2, techBase: "inner-sphere", rulesLevel: "experimental", introduced: { is: 3079 }, prototypeYear: 3058, cite: { book: TO, page: 219 }, rulesCite: { book: TO, page: 128 }, checked: "page", rules: "Two sinks fit in each critical slot. May not be mixed with another heat sink type." },
+    laser: { name: "Laser (Clan)", slots: 2, techBase: "clan", rulesLevel: "advanced", introduced: { clan: 3051 }, prototypeYear: 3040, cite: { book: TO, page: 219 }, rulesCite: { book: TO, page: 128 }, checked: "page", rules: "Works as a Clan double heat sink. May not be mixed with standard double heat sinks." },
   },
 };
 
