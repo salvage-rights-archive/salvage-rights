@@ -5,6 +5,8 @@ import { BATTLE_ARMOR_BV, TARGET_MODIFIER } from "../../data/bv";
 import { BA_BOOSTERS, COST_FIGURES, GROUND_MP_COST, armorTypeOf, isMotive, manipulatorOf, weightClassOf } from "../../data/battlearmor";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { priceOf } from "../cost";
+import { listedUnits, rulesetOf } from "../../data/rulesets";
+import { listedSuitBv1, listedSuitCost } from "../listed-units";
 import { skillMultiplier, speedFactor } from "../bv";
 import { roundHalfUp, tidy } from "../walk";
 import { dispenserBv, chosenMunition, grenadeExtraBv } from "../munitions";
@@ -49,6 +51,13 @@ function targetModifier(hexes: number, bonus: number): number {
 }
 
 export function battleValue(record: BaRecord, catalog: Catalog): BaBv {
+  // An edition whose book lists fixed suits values the suit from its table (p. 155): Battle Value 1, not the TechManual's. A suit with no printed figure totals nothing and says why in `unvalued`.
+  const units = listedUnits(rulesetOf(record.editionId));
+  if (units) {
+    const listed = listedSuitBv1(record, units);
+    const steps = listed.base === undefined ? [] : [{ label: `Printed figure for ${String(listed.standard)} troopers`, value: listed.base }, ...(listed.troopers === listed.standard ? [] : [{ label: `Scaled to ${String(listed.troopers)} troopers`, value: roundHalfUp((listed.base / listed.standard) * listed.troopers) }])];
+    return { defensive: 0, offensive: 0, perSuit: 0, base: listed.base ?? 0, total: listed.bv ?? 0, steps, unvalued: listed.unvalued === undefined ? [] : [listed.unvalued] };
+  }
   const b = build(record, catalog);
   const steps: BaBv["steps"] = [];
   const unvalued: string[] = [];
@@ -118,6 +127,13 @@ export interface BaCost {
 }
 
 export function unitCost(record: BaRecord, catalog: Catalog): BaCost {
+  // An edition whose book lists fixed suits prices the suit from its table (p. 150).
+  const ruleset = rulesetOf(record.editionId);
+  const units = listedUnits(ruleset);
+  if (units && ruleset.rules) {
+    const listed = listedSuitCost(record, units, ruleset.rules.cost);
+    return { lines: listed.lines.map((l) => ({ label: l.what, cost: l.amount })), perSuit: 0, total: listed.total ?? 0, unpriced: listed.total === undefined ? ["the suit"] : [] };
+  }
   const cls = weightClassOf(record.weightClass);
   const lines: BaCostLine[] = [];
   const unpriced: string[] = [];
