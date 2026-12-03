@@ -452,6 +452,8 @@ export const ENGINE_TYPES: Sourced & { types: Record<string, EngineType> } = {
     "large-xxl": LARGE_ENGINE("Large XXL Fusion", 1 / 3, 6, "inner-sphere", XXL_HEAT),
     "large-xxl-clan": LARGE_ENGINE("Large XXL Fusion (Clan)", 1 / 3, 4, "clan", XXL_HEAT),
     "large-ice": LARGE_ENGINE("Large Internal Combustion", 2, 0, "both"),
+    // The low-tech internal combustion engine of a BattleMech (Maximum Tech p. 64): twice the weight of the fusion engine of its rating, no extralight kind, no Clan use, no free heat sinks. Its own row, apart from the IndustrialMech engine of the same name.
+    "ice-low-tech": { name: "Internal Combustion (low-tech)", label: "I.C.E. Engine", weightFactor: 2, ct: 6, side: 0, techBase: "inner-sphere", onlyEditions: ["master-rules-revised"], cite: { book: "Maximum Tech, Revised", page: 64 }, checked: "page" },
     // Age of War extralight engine: mounted as an Inner Sphere XL (Interstellar Operations: Alternate Eras printed p.66).
     "prototype-xl": {
       name: "XL Fusion (Prototype)",
@@ -1607,6 +1609,8 @@ export const PARTS_IN_BOOK: Record<string, readonly (readonly [part: string, pag
     ["cockpit:small", 61],
     ["gyro:compact", 62], ["gyro:heavy-duty", 62], ["gyro:xl", 62],
     ["option:patchwork", 75],
+    // The construction options of pp. 62-65: the low-tech internal combustion engine, very light 10 and 15 ton 'Mechs, utility 'Mechs, armless 'Mechs, the critical space limits and armored components.
+    ["engine:ice-low-tech", 64], ["option:very-light", 64], ["option:utility", 64], ["option:armless", 62], ["option:limits", 63], ["option:armored", 62],
   ],
 };
 

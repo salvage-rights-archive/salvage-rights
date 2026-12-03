@@ -37,7 +37,7 @@ import { ONE_SHOT } from "../data/equipment/one-shot";
 import { ammoIdOf } from "./vehicle-shared";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { CLAN_CASE_IDS, clanStructure, explosiveLocations } from "./case";
-import { armorTypeAt, armorTypesUsed, armsOf, configurationOf, engineRatingOf, industrialRulesOf, patchworkActive, patchworkTons, primitiveRulesOf, superheavyOf } from "./mech";
+import { armoredParts, armorTypeAt, armorTypesUsed, armsOf, configurationOf, engineRatingOf, industrialRulesOf, patchworkActive, patchworkTons, primitiveRulesOf, superheavyOf } from "./mech";
 import type { LocationCode, MechRecord, Mount } from "./mech";
 import { equipmentItems, mascOf, own, stemOf, tsmOf, TSM_ROWS, weightLine } from "./walk";
 
@@ -121,7 +121,7 @@ function levelThreeCite(row: EquipmentRow, editionId: string | undefined): BookP
   const ruleset = rulesetOf(editionId);
   const l3 = ruleset.rules?.cost.levelThree;
   const by = listedLevel("equipment", row.id, ruleset);
-  return l3 !== undefined && by !== undefined && by.level !== "standard" ? { book: l3.book, page: l3.pricePage } : undefined;
+  return l3 !== undefined && by !== undefined && by.level !== "standard" ? { book: l3.book, page: l3.pricePages?.[stemOf(row.id)] ?? l3.pricePage } : undefined;
 }
 
 /** The price of a catalog row, for a record of the edition: the current price, or under an edition with its own cost tables (Master Rules, Revised) that book's. A row such
@@ -200,7 +200,9 @@ export function ammoBinPrice(
 // Formulas for the variable-cost items, one per rule the book states as a formula. Each takes only numbers.
 // ---------------------------------------------------------------------------------------------------------------
 /** Engine (p.278): the type's figure times the rating times the 'Mech's tonnage, over 75. */
-export const engineCost = (perRating: number, rating: number, tons: number) => (perRating * rating * tons) / ENGINE_COST.divisor;
+/** Maximum Tech, Revised prices a slot of component armor at 150,000 (p. 87). */
+const COMPONENT_ARMOR_PER_SLOT = 150_000;
+export const engineCost =(perRating: number, rating: number, tons: number) => (perRating * rating * tons) / ENGINE_COST.divisor;
 /** Jump jets (p.278): the type's figure times the square of the number of jets times the 'Mech's tonnage. */
 export const jumpJetCost = (perJetSquared: number, jets: number, tons: number) => perJetSquared * jets * jets * tons;
 /** MASC (p.278): 1,000 times the engine rating times the MASC's tons. */
@@ -297,6 +299,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     const parts: string[] = [];
     for (const loc of limbs) {
       if (LIMBS.arms.includes(loc)) {
+        if (record.levelThree?.armless === true) continue; // an armless 'Mech buys no arm actuators (Maximum Tech p. 62)
         const arm = armsOf(record)?.[loc as "LA" | "RA"] ?? { lowerArm: true, hand: true };
         const each = A.upperArm + (arm.lowerArm ? A.lowerArm : 0) + (arm.hand ? A.hand : 0);
         actuators += each * tons;
@@ -312,6 +315,13 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     add(structural, "Actuators", actuators * factor, `(${parts.join(" + ")}) x ${tons}${factor === 1 ? "" : ` x ${factor}`}`, factor === 1 ? ACTUATOR_COST : { cite: SUPERHEAVY_COST.textCite, checked: SUPERHEAVY_COST.checked });
     if (record.configuration === "tripod") notes.push("Tripod actuators: the book prints no list for the center leg; it is priced with the same upper leg, lower leg and foot actuators as the other two.");
   } else if (tonsKnown) skip("Actuators", configListed ? `no limb layout for the "${record.configuration}" configuration` : noPrice("configuration", record.configuration, ""));
+
+  // Armored components of the engine and the cockpit: 150,000 a slot (Maximum Tech p. 87; the weight rules give the slots).
+  if (edition?.cost.levelThree !== undefined) {
+    const armored = armoredParts(record);
+    const book = { book: edition.cost.levelThree.book, page: edition.cost.levelThree.pricePage };
+    for (const [label, part] of [["Armored engine", armored.engine], ["Armored cockpit", armored.cockpit]] as const) if (part) add(structural, label, part.slots * COMPONENT_ARMOR_PER_SLOT, `${money(COMPONENT_ARMOR_PER_SLOT)} x ${part.slots}`, { cite: book, checked: "page" }, book);
+  }
 
   // Engine
   const engine = unlisted("engine", chassis.engine.type) ? undefined : own(ENGINE_COST.rows, chassis.engine.type);
@@ -333,7 +343,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   if (sinks && Number.isFinite(chassis.heatSinks.count)) {
     if (sinks.assumed) assume(`Heat sinks "${chassis.heatSinks.type}"`);
     // With a non-fusion engine there are no free sinks: every one is paid for (printed p.278).
-    const free = NON_FUSION_ENGINES.includes(chassis.engine.type) ? 0 : sinks.free;
+    const free = NON_FUSION_ENGINES.includes(chassis.engine.type) || chassis.engine.type === "ice-low-tech" ? 0 : sinks.free;
     const paid = Math.max(0, chassis.heatSinks.count - free);
     add(structural, `Heat sinks (${chassis.heatSinks.type}, ${paid} paid for)`, heatSinkCost(sinks.each, free, chassis.heatSinks.count), `${money(sinks.each)} x ${paid}`, HEAT_SINK_COST, levelThree("heatSink", chassis.heatSinks.type));
   } else skip(`Heat sinks "${chassis.heatSinks.type}"`, noPrice("heatSink", chassis.heatSinks.type, "the cost table has no such heat sink"));
@@ -464,7 +474,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     if (price && typeof price.price === "number") for (const loc of explosiveLocations(items)) add(equipment, `CASE (${loc})`, price.price, how(price.price), price);
   }
   const amplifiers = weightLine(record, catalog, "Power amplifiers");
-  if (amplifiers !== null && amplifiers > 0) add(equipment, "Power amplifiers", INDUSTRIAL_COST.amplifierPerTon * amplifiers, `${money(INDUSTRIAL_COST.amplifierPerTon)} x ${amplifiers}`, INDUSTRIAL_COST);
+  if (amplifiers !== null && amplifiers > 0) add(equipment, "Power amplifiers", INDUSTRIAL_COST.amplifierPerTon * amplifiers, `${money(INDUSTRIAL_COST.amplifierPerTon)} x ${amplifiers}`, INDUSTRIAL_COST, chassis.engine.type === "ice-low-tech" && edition?.cost.levelThree !== undefined ? { book: edition.cost.levelThree.book, page: edition.cost.levelThree.pages["amplifier"] ?? edition.cost.levelThree.pricePage } : undefined);
   for (const [kind, group] of jets) {
     const row = own(JUMP_JET_COST.rows, kind);
     // The book's Costs Table counts jump jets in the structural cost (p. 149), which its OmniMech conversion cost is a share of with the equipment: the total is the same.
