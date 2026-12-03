@@ -273,7 +273,7 @@ must be recorded and carried back).
 5. Does the Singularity fight with mechs, ships, or something else entirely?
 6. What does the Black Raptor Fleet want, and would David allow us to invent it for a campaign?
 
-7. **Does the egg left inside Pika hatch** (chs 70–71), and if it does, what it does to a man his size?
+7. **Does the egg left inside Pika hatch** (chs 70–71), and if it does, what it does to a man his size? **Partly answered** in ch. 74: **two** eggs were cut out and both were **already dead**, which the medics put down to "the toxin in the leaves" — so the count is two rather than the one ch. 70 leaves in him. Nothing says what a live one would do to a man his size, or whether a smaller dose of deathroot would have failed.
 8. **Whose navy fields the Riptide** (ch. 73)? It appears only as a simulator threat with its long-range missiles removed, and nothing says whether it is Imperium, Singularity, pirate or alien.
 
 ## 9. Chapter index

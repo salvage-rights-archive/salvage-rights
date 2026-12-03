@@ -3279,3 +3279,86 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** Whose navy fields a Riptide, and whether the simulation's version is representative. Whether the exercise was meant to be unwinnable. Whether the 30mm rifle's four kilometres supersedes the statted three. Whether Libby's absence has anything to do with punishment, as Lyra suspects. And what "everything we talked about" now amounts to with Arc in custody.
 
 **Not added.** The author's note (the early release, and the same tweezers correction repeated), the Patreon and Discord blocks, the featured-fiction promotion, and the content warning are apparatus and commentary. The squad's mass arithmetic (190 against 140, or 155 with the Pulsar) is recorded as dialogue, not as a rule.
+
+## Chapter 74 — Command
+
+**Stated.** 12 February 2848, Academy Hill, Vidako, from the walk to the commandant's office to the end of the
+interview there. Arc's POV. The day after ch. 73's 11 February, with the Sakers and the march home behind him.
+
+**The walk.** Two military police escort Arc across campus in full view of the cadets: fleet **blue** under a black
+armoured tactical vest lettered MILITARY POLICE front and back, sidearm holstered, one on each shoulder. He knows the
+faces — **Kievit Red Crest**, head turning "owl-like as if on a swivel" beneath a black-leaved live oak; **Jimmy
+Tierny**, his old infirmary roommate, gaping; **Professor DeVault** caught between lectures by history students, meeting
+his eyes and frowning, which is where Arc works out that a **transfer to the naval academy at Luna** would have kept him
+out of all of it and away from Cassie both. His friends are waiting at the foot of the **Montalban Hall** steps: Rain,
+C'rise and Vee with Cassie, Jessica deliberately half-hidden behind her, Vijay Ayer, Abioye Taiwo, and Cal Madine
+looking "disapproving, with a severe frown and furrowed brow, but he was there" — with John Rixey and Sloane
+Emonstone-Granville, who Arc suspects came for Cal. Cassie gets one line through the doors before they shut: his messages
+are blocked, **Pika is stable**, and he "probably saved his life".
+
+**C'rise, through the block.** In the waiting room the words arrive "faintly, as if from a great distance, echoing
+like voices bouncing in a cavern", some of the echoes in a language Arc does not know, and it "almost hurt" to focus.
+The school network has been cut off from his AI, so this is the only channel left, and her instruction is to stop fighting
+it. The news is medical: the eggs were **two**, both **already dead**, and the medics credit "the toxin in the leaves" —
+"Just like what Doctor Vogel said about the indigenous tree-cats." **Pika weighs a hundred and thirty-six kilograms**,
+C'rise read it off his records in the room, and he is **Alu'kan**: "It takes a lot of anything to knock him out,
+never mind kill him." She warns him there will be someone in the meeting he has to trust, and is cut off before she
+can say who.
+
+**The notice.** Marlowe reads **formal notice of the allegations**: absence without leave; leaving his post **as sentinel**
+before being relieved; wrongful use and possession of a controlled substance, **deathroot flower**; and the standing rule
+that **any time a subordinate relieves a superior of duty, for any cause, a hearing shall be convened**. Any one of the
+three would be enough for a court martial, and a sentinel leaving his post **could be executed in wartime** — the Imperium
+is at war with the **Na'xir swarm**. The right to counsel is read, with an academy **judge-advocate** to serve; the
+course is an **initial inquiry** at which a judge-advocate presents evidence **to the commandant**, whose recommendation
+goes to the **superintendent, Rear Admiral Townshend** — court martial, academy disciplinary hearing, or dismissal of some
+or all of it, and "several weeks" to assemble. No violent crime is alleged, so the judgement is that he is neither a
+danger nor a security risk: **not detained**, classes as normal, **barred from patrols**, **no weekend pass**. Arc asks for
+**Judge-Advocate Courtenay**, whom he met testifying at Khan's court martial, and is told "You may. I'll see to it."
+
+**Yarborough.** Marlowe is dismissed from her own office, jaw clenched, and the stranger introduces herself: **Monica
+Yarborough**, senior analyst for **Imperial Intelligence**, working "beneath Director Void Skimmer", on Vidako two days
+and kept waiting in the city while Arc was on patrol — which is why she heard of the evacuation almost as he called it in.
+She sets a pocket device on the desk: **white noise** against recording, **jammers** against transmission, and a **charged
+crystal** "courtesy of our new LeShaii citizens, to force away any telepathic observers". C'rise feels it at a distance
+as a spike of pain and a withdrawal. A **classified acknowledgement form** goes to Iceni to sign, with the warning that
+sharing any of it is a crime, that Cassie and her parents are already read in, and that Jessica should be used to secure
+the room. The subject is the duel: **Senator Tarquin Radecki** is using it "to apply pressure to the imperial family in
+an attempt to position his own political ally on a powerful senate committee", which she calls corruption "by definition".
+Arc is to hear the final offer out, **record it with Iceni**, refuse it, and hand over every piece of evidence. The charges
+are not part of the deal — "I'm not going to sweep whatever happened in the jungle under the rug" — but she has told
+Marlowe, and will tell Townshend, that **the emperor requires the duel to proceed**: they may punish him however they
+like so long as he is on **Chel** at the appointed time. Then the order itself, in the emperor's name: win, decisively,
+so that no excuse is left to the Radeckis — and **Fletcher Radecki stays alive**.
+
+**Matched already.** The courts-martial procedure and the panel (`12-` §6, chs 63, 67, 72); the inquiry's existence and
+Libby's promise to request Courtenay (`12-`, ch. 72); military police holding Arc (`12-`, ch. 72); the AI backdoor that
+blinds an AI to classified material (`19-` §5, chs 69, 74); Chel as the duel's ground (`11-`, chs 64, 135); Radecki's
+father and the committee seat (`11-`, `22-cast.md`, chs 38, 69); crystals as LeShaii technology and jamming
+(`species/leshii.md`); the egg and the death root (`13-`, chs 70–71); Doctor Vogel (`22-cast.md`, ch. 74 already listed).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The formal notice of allegations** | Three charges plus the automatic hearing on any relief of a superior, and the right to counsel | `12-` §6 |
+| **The inquiry ladder** | Judge-advocate presents to the commandant, who recommends to the superintendent: court martial, disciplinary hearing, or dismissal | `12-` §6 |
+| **Interim status** | No violent crime alleged, so no detention: classes, no patrols, no weekend pass | `12-` §6 |
+| **Military police** | Fleet blue, black tactical vest, sidearms, escorting a cadet through campus | `12-` §6 |
+| **The counter-surveillance device** | White noise, jammers, and a charged crystal against telepathy | `07-` §1 |
+| **Telepathy past a network block** | Reaches Arc anyway, faint and echoing, and hurts to hold | `05-` §3 |
+| **Classified notice served on an AI** | The acknowledgement form goes to Iceni, not to paper | `19-` §4 |
+| **Two eggs, both dead** | The toxin in the leaves, as the medics read it | `13-`, `06-` §8 |
+| **Director Void Skimmer** | Named as Yarborough's director, against ch. 138's Rear Admiral | `22-cast.md` |
+| **The cast at the steps** | Tierny/Tierney, Madine, Rixey, Sloane, DeVault, Kievit, and Pika's weight | `22-cast.md` |
+
+**Open.** What the initial inquiry finds, and which route Marlowe recommends. Whether Courtenay can act for Arc after
+briefing the prosecution at ch. 67, which nobody in the chapter raises. Whether the two eggs are a correction of ch. 70's
+one or a difference in telling. Whether the academy's discipline is genuinely independent of Yarborough's
+instruction, or only formally so. Whether a hundred and thirty-six kilograms is ordinary for an Alu'kan.
+
+**Not added.** The author's note (a Patreon chapter count, the mech-art link, the Mango Tuesday), the Patreon and
+Discord blocks, the featured-fiction advertisement, and the content warning are apparatus and commentary. The cast
+list's own jokes — "Actually lost this sim fight!" against Cassie, "Kicked out of her own office. Ouch." against
+Marlowe, "This was supposed to be a simple assignment!" against Yarborough — are authorial annotation, not narration, and
+stay out of the docs.

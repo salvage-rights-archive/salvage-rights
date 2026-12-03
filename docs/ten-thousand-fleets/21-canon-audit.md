@@ -1840,3 +1840,70 @@ Tuesday 11 February, Cassie's side of the same day ch. 72 spends on a sea cliff.
 6. Whether the Pulsar's amplification has limits the simulation did not model.
 
 **Not added.** The author's note, the promotions and the content warning. Kekoa's grin and Yarborough's heels are characterisation and stay in the log.
+
+## 50. Chapter 74 (Command), checked
+
+12 February, the day after ch. 73, and the sweep's first chapter set entirely in an office. What it carries is
+procedure and politics rather than equipment: the charge sheet, the ladder above the commandant, the machinery of
+Imperial Intelligence in a room, and the one line that explains why a shackled AI is trusted with anything at all.
+
+**What it establishes.**
+
+- **The formal notice of allegations** (`12-` §6). Three named charges — absence without leave, leaving his post as
+  sentinel before being relieved, and wrongful use and possession of deathroot flower — plus the standing rule that
+  any relief of a superior convenes a hearing on whether the relief was appropriate. Read by the commandant in her own
+  office, with the right to counsel stated and an academy judge-advocate provided.
+- **The inquiry ladder** (`12-` §6). A judge-advocate presents evidence to the commandant; the commandant recommends to
+  the superintendent, Rear Admiral Townshend, as between court martial, academy disciplinary hearing, and dismissal of
+  some or all allegations; "several weeks" to assemble. Interim status turns on the charges, not the evidence: no
+  violent crime alleged means no detention, classes attended, patrols barred, weekend passes refused.
+- **The military police** (`12-` §6). Fleet blue under a black armoured tactical vest lettered MILITARY POLICE front
+  and back, sidearm holstered, two escorts at a cadet's shoulders through the middle of campus.
+- **The counter-surveillance device** (`07-` §1). White noise against audio-recording, jammers against transmissions,
+  and a charged LeShaii crystal against telepathic observers, in one pocket unit.
+- **Telepathy past a block** (`05-` §3). C'rise reaches Arc after the school network is cut off from his AI: faint,
+  echoing, partly in a language he does not know, painful to hold, and not to be fought.
+- **Classified notice as AI paperwork** (`19-` §4). The acknowledgement form confirming Arc understands the
+  classification goes to Iceni, who also cannot see the officer in the room.
+- **Imperial Intelligence at work** (`22-cast.md`, `11-`). Yarborough's rank and director are named, the senate committee
+  is stated as the prize, and the emperor's command is given in his own name: win decisively, and leave Radecki alive.
+- **The egg outcome** (`13-`, `06-` §8). Two eggs, both dead, toxin in the leaves; Pika at 136 kg and Alu'kan.
+
+**Matched already, and left alone.** The court martial and panel (`12-`, chs 63, 67); the relief of command and its
+consequences (`12-`, ch. 72); Arc in military police custody (`12-`, ch. 72); Courtenay's request (`12-`, `22-cast.md`,
+ch. 72); the AI backdoor (`19-` §5, ch. 69); Chel (`11-`, chs 64, 135); the Radecki committee seat (`11-`, chs 38, 69);
+LeShaii crystals (`species/leshii.md`); the death root and zombie fly eggs (`13-`, chs 70–71).
+
+**Judgement calls.**
+
+1. **Allegations are recorded as allegations.** Nothing in the chapter finds any of the three charges proved, and the
+   docs say "allegations" every time.
+2. **"Sentinel" stays a post.** The word occurs once in the whole capture, in the charge sheet. It is not promoted to a
+   rank, a branch or a unit.
+3. **The 136 kg is a records figure, not a mass table.** C'rise reads it off Pika's file; the docs quote it and do not
+   re-derive any chassis or species weights from it.
+4. **Two eggs are not reconciled with one.** Ch. 70 leaves one egg in him and ch. 74 removes two, both dead. The count
+   is recorded in both places and neither chapter is corrected.
+5. **The jammer is equipment, not a species trait.** `07-` §1 carries the device and `05-` §3 points at it; the LeShaii
+   doc keeps the crystal as their technology.
+6. **Tierny is a variant, not a correction.** ch. 74's single line spells the name Tierny where the cast list has
+   Tierney; the docs keep Tierney and record the variant, as with every other spelling split.
+7. **Void Skimmer's title and rank are kept apart.** Director of Imperial Intelligence here, Rear Admiral at Bian in
+   ch. 138. Neither is treated as an error against the other.
+8. **Yarborough's instruction is political, not a rules change.** The emperor requires the duel to be fought and won;
+   nothing about the duel's terms, ground or conduct changes, and the academy retains punishment.
+9. **The crowd at the steps is characterisation.** DeVault's frown, Cal's disapproval, Kievit's swivel, and the colour of
+   the MPs' uniforms stay in the log unless a doc has a use for them.
+10. **The Luna transfer stays a road not taken.** It is Arc's own reflection, not a plot thread, and no doc assumes he
+    could have taken it.
+
+**Open.**
+
+1. What the initial inquiry finds, and which of the three routes Marlowe recommends.
+2. Whether Courtenay can act for Arc after briefing the prosecution at ch. 67.
+3. Whether two eggs correct ch. 70's one, or describe a second sting nobody saw.
+4. Whether the academy's discipline is independent of Imperial Intelligence in practice.
+5. Whether 136 kg is ordinary for an Alu'kan, or Pika is simply large.
+
+**Not added.** The author's note, the Patreon and Discord blocks, the featured-fiction advertisement and the content
+warning. The cast list's jokes are annotation and are named as such in the log rather than quoted into the docs.
