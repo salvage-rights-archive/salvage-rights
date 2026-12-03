@@ -417,7 +417,7 @@ test("pick the edition, build a ProtoMech with BV1, the book's pages and the amm
   const sheet = page.getByRole("img", { name: /ProtoMech Point record sheet: Roc/ });
   await expect(sheet.locator("text", { hasText: "Built and played under BattleTech Master Rules, Revised Edition (FanPro 35000)" })).toBeVisible();
   await expect(sheet.locator("text", { hasText: /^BV1:/ })).toBeVisible();
-  await expect(page.getByText("The book prints a Battle Value for each ProtoMech and none for a Point")).toBeVisible();
+  await expect(page.getByText("The book works out a Battle Value for each ProtoMech, not for a Point")).toBeVisible();
 });
 
 test("copy a ProtoMech to Total Warfare and back, from the saved list and from the editor", async ({ page }) => {
