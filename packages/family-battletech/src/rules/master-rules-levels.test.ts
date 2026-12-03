@@ -10,6 +10,7 @@ import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 import { bipedRecord, mount } from "./fixtures";
 import { levelItems, levelOfRecord, lowestLevelFor, withLevel } from "./levels";
+import { techBaseChoices } from "./levels";
 import { newRecord } from "./mech";
 import type { MechRecord } from "./mech";
 
@@ -66,8 +67,8 @@ describe("the level of an item comes from the list that offers it", () => {
     const xl = under(MR);
     xl.chassis = { ...xl.chassis, engine: { ...xl.chassis.engine, type: "xl" } };
     expect(levelItems(xl, catalog).find((i) => i.what === "engine")).toMatchObject({ level: "standard", cite: { book: BOOK, page: 118 } });
-    const xxl = under(MR);
-    xxl.chassis = { ...xxl.chassis, engine: { ...xxl.chassis.engine, type: "xxl" } };
+    const xxl = under(MR); // a prototype XL engine: no list of the edition names it (the XXL is Level Three now, Maximum Tech p. 58)
+    xxl.chassis = { ...xxl.chassis, engine: { ...xxl.chassis.engine, type: "prototype-xl" } };
     expect(levelItems(xxl, catalog).find((i) => i.what === "engine")?.level).toBe("unlimited");
     expect(lowestLevelFor(xxl, catalog)).toBe("unlimited");
   });
@@ -126,5 +127,26 @@ describe("an edition whose book marks no levels (the ruleset of Master Rules, Re
       const copy = copyToEdition(under(TW, { year: null, rulesLevel: "advanced" }), MR, catalog);
       expect([copy.record.rulesLevel, copy.lacks.map((l) => l.what)]).toEqual(["standard", ["Advanced level"]]);
     });
+  });
+});
+
+describe("Mixed technology under Master Rules, Revised (Maximum Tech p. 57: a Level Three choice)", () => {
+  const bases = (level: MechRecord["rulesLevel"]) => techBaseChoices(level, "inner-sphere", { year: null, editionId: MR }).map(([value]) => value);
+  it("is offered from Level Three and not at Level Two, and Unlimited offers it with the rest", () => {
+    expect(bases("standard")).toEqual(["inner-sphere", "clan"]);
+    expect(bases("experimental")).toEqual(["inner-sphere", "clan", "mixed"]);
+    expect(bases("unlimited")).toContain("mixed");
+  });
+  it("asks Level Three of a unit that chooses it, and gives no unit-type error", () => {
+    const mixed = (rulesLevel: MechRecord["rulesLevel"]) => runChecks({ ...under(MR, { rulesLevel }), techBase: "mixed" }, catalog);
+    expect(mixed("experimental").filter((f) => f.level === "error" && (f.check === "unit-type" || f.check === "level"))).toEqual([]);
+    const low = mixed("standard").filter((f) => f.where?.field === "techBase");
+    expect(low.map((f) => [f.check, f.message.includes("Level Three")])).toEqual([["level", true]]);
+    expect(lowestLevelFor({ ...under(MR), techBase: "mixed" }, catalog)).toBe("experimental");
+  });
+  it("is no lack of a copy into the edition, which lands at Level Three", () => {
+    const copy = copyToEdition({ ...under(TW), techBase: "mixed" }, MR, catalog);
+    expect(copy.lacks.map((l) => l.what)).not.toContain("Mixed technology");
+    expect(copy.record.rulesLevel).toBe("experimental");
   });
 });

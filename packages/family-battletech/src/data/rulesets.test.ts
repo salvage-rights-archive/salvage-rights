@@ -67,10 +67,12 @@ describe("a part", () => {
   });
   it("is offered where the edition lists it, and at Unlimited where it does not", () => {
     expect(partOffered("engine", "xl", "master-rules-revised")).toBe(true);
-    expect(partOffered("engine", "xxl", "master-rules-revised")).toBe(false);
-    expect(partOffered("engine", "xxl", "master-rules-revised", "fan-made")).toBe(false);
-    expect(partOffered("engine", "xxl", "master-rules-revised", "unlimited")).toBe(true);
-    expect(partOffered("engine", "xxl", "total-warfare")).toBe(true);
+    // The prototype XL engine is on no list of the edition; the XXL is on Maximum Tech's (p. 58).
+    expect(partOffered("engine", "prototype-xl", "master-rules-revised")).toBe(false);
+    expect(partOffered("engine", "prototype-xl", "master-rules-revised", "fan-made")).toBe(false);
+    expect(partOffered("engine", "prototype-xl", "master-rules-revised", "unlimited")).toBe(true);
+    expect(partOffered("engine", "prototype-xl", "total-warfare")).toBe(true);
+    expect(partOffered("engine", "xxl", "master-rules-revised")).toBe(true);
   });
   it("that names an edition is never offered under another, not even at Unlimited", () => {
     (ENGINE_TYPES.types as Record<string, unknown>)["fixture-only"] = { name: "Fixture", onlyEditions: ["master-rules-revised"] };

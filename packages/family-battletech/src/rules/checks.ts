@@ -28,7 +28,7 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
-import { buildsUnitType, lendsStarLeague, listed, listedPage, listsOpen, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf } from "../data/rulesets";
+import { buildsUnitType, lendsStarLeague, listed, listedBooks, listedPage, listsOpen, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
 import { editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
@@ -996,7 +996,7 @@ function unitTypeCheck({ record, catalog }: CheckInput): Finding[] {
   if (ruleset.rules && !buildsUnitType(record.editionId, type.id)) {
     add(`${ruleset.rules.name} has no ${type.label} rules; build this unit under a current edition.`, constructionCite(ruleset.rules), { field: "unitType" });
   }
-  if (ruleset.rules && !ruleset.techBases.includes(record.techBase)) {
+  if (ruleset.rules && !techBaseOffered(ruleset, record.techBase)) {
     add(`${ruleset.rules.name} has no rules for a ${techBaseName(record.techBase).toLowerCase()} technology 'Mech; build it as Inner Sphere or Clan.`, constructionCite(ruleset.rules), { field: "techBase" });
   }
   if (!type.ready && !record.omni) {
@@ -1780,7 +1780,8 @@ export function runChecks(record: MechRecord, catalog: Catalog): Finding[] {
 export const citeToEdition = (findings: Finding[], editionId: string, family = "mech"): Finding[] => {
   const edition = rulesetOf(editionId).rules;
   const pages = checkPagesOf(edition, family);
-  return findings.map((f) => bookCite(f, edition, pages));
+  const books = listedBooks(rulesetOf(editionId));
+  return findings.map((f) => bookCite(f, edition, pages, books));
 };
 
 /** The page map of one unit family in an edition's rules: the 'Mech's is the edition's own `checkPages`; any other family's is `checkPages` in that family's part of the rules (`vehicle`, and
@@ -1794,11 +1795,11 @@ function checkPagesOf(edition: EditionRules | undefined, family: string): Record
 
 /** A finding as `runChecks` hands it on: without its `rule` key, and, under an edition with a book of its own, cited to that book. A cite that names another book is replaced
  * by the book's page for the rule where `pages` (the edition's `checkPages`, or a family's own) has one, and left off where it has none (the book has the rule on no page: no cite beats a wrong one). A cite that
- * already names the book stays. */
-function bookCite(finding: Finding, edition: EditionRules | undefined, pages: Record<string, number> | undefined = edition?.checkPages): Finding {
+ * already names the book, or a book the edition lists items from, stays. */
+function bookCite(finding: Finding, edition: EditionRules | undefined, pages: Record<string, number> | undefined = edition?.checkPages, books: ReadonlySet<string> = new Set()): Finding {
   const { rule, cite, ...bare } = finding;
   if (cite === undefined) return bare;
-  if (!edition || cite.book === edition.book) return { ...bare, cite };
+  if (!edition || cite.book === edition.book || books.has(cite.book)) return { ...bare, cite }; // a book the edition lists from (Maximum Tech, Revised) is one it builds from too
   const key = rule ?? finding.check;
   const page = pages !== undefined && Object.hasOwn(pages, key) ? pages[key] : undefined;
   return page === undefined ? bare : { ...bare, cite: { book: edition.book, page } };

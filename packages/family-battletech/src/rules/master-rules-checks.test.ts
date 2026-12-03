@@ -48,7 +48,7 @@ describe("what the book does not list", () => {
     expect(notListed({ ...record, editionId: "total-warfare" })).toEqual([]);
   });
   it("is an error for a part", () => {
-    const record = under(EDITION, { chassis: { ...under(EDITION).chassis, engine: { type: "compact", rating: 200 } } });
+    const record = under(EDITION, { chassis: { ...under(EDITION).chassis, engine: { type: "prototype-xl", rating: 200 } } });
     const found = findings(record).filter((f) => f.check === "parts" && f.level === "error");
     expect(found.map((f) => f.where)).toEqual([{ field: "chassis.engine" }]);
     expect(found[0]?.message).toContain("Master Rules, Revised");
@@ -79,10 +79,11 @@ describe("what the book does not list", () => {
     // Plan 9: the edition lifts its lists at Unlimited, as Gothic does, so an item of another game is reported once, as an item no list of the edition names (it was "equipment, which a Master Rules 'Mech may not use" while the edition never lifted them).
     expect(said.map((f) => f.message)).toEqual([expect.stringContaining("is not in Master Rules, Revised")]);
   });
-  it("is an error for a tech base the book has no rules for", () => {
+  it("asks Level Three of Mixed technology, which Maximum Tech lists (p. 57), and cites that page", () => {
+    // The edition has no tech base left that no book of it names, so the unit-type error for a base is no longer reachable; the level check says it instead.
     const found = findings(under(EDITION, { techBase: "mixed" })).filter((f) => f.level === "error" && f.where?.field === "techBase");
-    expect(found.map((f) => [f.check, f.cite])).toEqual([["unit-type", { book: BOOK, page: 115 }]]);
-    expect(found[0]?.message).toContain("Master Rules, Revised");
+    expect(found.map((f) => [f.check, f.cite])).toEqual([["level", { book: "Maximum Tech, Revised", page: 57 }]]);
+    expect(found[0]?.message).toContain("Level Three");
     expect(findings(under("total-warfare", { techBase: "mixed" })).filter((f) => f.check === "unit-type" && f.level === "error")).toEqual([]);
   });
   it("leaves patchwork and FrankenMech to the one 'not listed' error", () => {

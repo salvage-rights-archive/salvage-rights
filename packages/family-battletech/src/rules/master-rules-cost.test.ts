@@ -398,14 +398,12 @@ describe("a part or item the book does not list", () => {
     return { ...record, chassis: { ...record.chassis, ...patch } };
   };
 
-  it("leaves an XL gyro and an improved jump jet unpriced and without a line, where the same record under Total Warfare prices both", () => {
+  it("leaves an XL gyro unpriced and without a line, where the same record under Total Warfare prices it (the improved jump jet is Maximum Tech's, priced on its p. 88)", () => {
     const record = handMech(EDITION, { chassis: { ...handMech(EDITION).chassis, gyro: "xl" }, mounts: [mount("j", "improved-jump-jet-is", "CT", null)] });
     const cost = unitCost(record, catalog);
-    expect(cost.unpriced.map((u) => [u.id, u.why]).sort()).toEqual([
-      [null, "Master Rules, Revised prints no price for it"],
-      ["improved-jump-jet-is", "Master Rules, Revised does not list it"],
-    ].sort());
-    expect(cost.lines.filter((l) => /^(Gyro|Jump jets|Improved)/.test(l.label))).toEqual([]);
+    expect(cost.unpriced.map((u) => [u.id, u.why])).toEqual([[null, "Master Rules, Revised prints no price for it"]]);
+    expect(cost.lines.filter((l) => /^(Gyro)/.test(l.label))).toEqual([]);
+    expect(cost.lines.filter((l) => l.label.startsWith("Jump jets (improved")).map((l) => l.cite)).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
     const current = unitCost({ ...record, editionId: "total-warfare" }, catalog);
     expect(current.lines.some((l) => l.label.startsWith("Gyro (xl)"))).toBe(true);
     expect(current.lines.some((l) => l.label.startsWith("Jump jets (improved"))).toBe(true);
@@ -413,10 +411,7 @@ describe("a part or item the book does not list", () => {
   it.each([
     ["a small cockpit", { cockpit: "small" }, /^Cockpit/, "Cockpit"],
     ["an endo-composite structure", { structure: "endo-composite" }, /^Internal structure/, "Internal structure"],
-    ["an XXL engine", { engine: { type: "xxl", rating: 200 } }, /^Engine/, "Engine"],
-    ["a compact heat sink", { heatSinks: { type: "compact", count: 12 } }, /^Heat sinks/, "Heat sinks"],
-    ["a mixed group of compact heat sinks", { heatSinks: { type: "single", count: 12, extra: [{ type: "compact", count: 2 }] } }, /^Heat sinks "compact"/, "Heat sinks (compact"],
-    ["reactive armor", { armorType: "reactive" }, /^Armor/, "Armor"],
+    ["a prototype XL engine", { engine: { type: "prototype-xl", rating: 200 } }, /^Engine/, "Engine"],
   ] as [string, Partial<MechRecord["chassis"]>, RegExp, string][])("leaves %s unpriced, citing no price", (_what, patch, name, label) => {
     const record = chassisWith(patch);
     expect(whyOf(record, name)).toEqual(["Master Rules, Revised prints no price for it"]);
@@ -429,13 +424,21 @@ describe("a part or item the book does not list", () => {
     expect(cost.lines.filter((l) => /^(Actuators|Internal structure)/.test(l.label))).toEqual([]);
   });
   it("leaves an item the book does not list unpriced before any special rule prices it: a retractable blade, a UMU, an improved jump jet", () => {
-    for (const id of ["retractable-blade-is", "umu-is", "improved-jump-jet-is", "prototype-improved-jump-jet-is", "environmental-sealing-is", "wheels-is"]) {
+    for (const id of ["retractable-blade-is", "umu-is", "prototype-improved-jump-jet-is", "environmental-sealing-is", "wheels-is"]) {
       if (catalog.byId(id) === undefined) continue;
       const record = handMech(EDITION, { mounts: [mount("x", id, "LA", null)] });
       const cost = unitCost(record, catalog);
       expect([id, cost.unpriced.map((u) => [u.id, u.why])]).toEqual([id, [[id, "Master Rules, Revised does not list it"]]]);
       expect([id, cost.lines.length]).toEqual([id, unitCost(handMech(EDITION, { mounts: [] }), catalog).lines.length]);
     }
+  });
+  it("prices the parts Maximum Tech lists at the figures of its cost tables and cites its page: the XXL engine (p. 58), compact heat sinks and reactive armor (p. 88)", () => {
+    const cited = (record: MechRecord, start: string) => lines(record, start).map((l) => l.cite);
+    expect(cited(chassisWith({ engine: { type: "xxl", rating: 200 } }), "Engine")).toEqual([{ book: "Maximum Tech, Revised", page: 58 }]);
+    expect(cited(chassisWith({ heatSinks: { type: "compact", count: 12 } }), "Heat sinks")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
+    expect(cited(chassisWith({ heatSinks: { type: "single", count: 12, extra: [{ type: "compact", count: 2 }] } }), "Heat sinks (compact")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
+    expect(cited(chassisWith({ armorType: "reactive" }), "Armor")).toEqual([{ book: "Maximum Tech, Revised", page: 88 }]);
+    for (const patch of [{ engine: { type: "xxl", rating: 200 } }, { heatSinks: { type: "compact", count: 12 } }, { armorType: "reactive" }] as Partial<MechRecord["chassis"]>[]) expect(unitCost(chassisWith(patch), catalog).unpriced.filter((u) => u.id === null)).toEqual([]);
   });
   it("still prices a part the book lists: a double heat sink, ferro-fibrous armor, an XL engine, endo steel", () => {
     const record = chassisWith({ heatSinks: { type: "double", count: 12 }, armorType: "ferro-fibrous", engine: { type: "xl", rating: 200 }, structure: "endo-steel" });
