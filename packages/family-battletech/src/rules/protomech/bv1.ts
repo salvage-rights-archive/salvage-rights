@@ -3,12 +3,12 @@
 // ammunition is valued by the kilogram with the fractions kept. The speed and defensive tables are p. 153, the weapon and equipment tables pp. 156-158 and the skill multipliers p. 158 (the 5 column, for
 // a ProtoMech pilot has no Piloting Skill). Every table is in data/bv1.ts; this shares with Battle Value 2 (rules/protomech/rating.ts) only the record and the result's shape. Nothing throws: an item the
 // tables print no figure for is left out and listed in `unvalued`. Where the page leaves a step open the reading taken is marked "our reading of p. N" at the line.
-import { BV1_BOOK, DEFENSIVE_MOVEMENT_FACTOR, NO_BV_OF_THEIR_OWN, PROTO_DEFENSIVE, REAR_FACTOR, TAG_ARROW, VEHICLE_DEFENSIVE_STEMS, bv1Entry, protoLauncherBv } from "../../data/bv1";
+import { ARTEMIS, BV1_BOOK, DEFENSIVE_MOVEMENT_FACTOR, NO_BV_OF_THEIR_OWN, PROTO_DEFENSIVE, REAR_FACTOR, TAG_ARROW, VEHICLE_DEFENSIVE_STEMS, bv1Entry, protoLauncherBv } from "../../data/bv1";
 import type { PilotSkills } from "../bv";
 import { movementModifier, skillMultiplier1, speedFactor1 } from "../bv1";
 import type { Catalog } from "../catalog";
 import { roundHalfUp, stemOf, tidy } from "../walk";
-import { armorPoints, ammoKg, launcherOf, mountName, plainRun, rowOf, structurePoints, tubesOf } from "./build";
+import { armorPoints, ammoKg, artemisHosts, isArtemis, launcherOf, mountName, plainRun, rowOf, structurePoints, tubesOf } from "./build";
 import type { ProtoBv, ProtoBvLine, ProtoBvStep, Unvalued } from "./rating";
 import type { ProtoMount, ProtoRecord } from "./record";
 
@@ -25,6 +25,7 @@ export function protoBattleValue1(record: ProtoRecord, catalog: Catalog, pilot: 
   const ctx = { editionId: record.editionId, catalog };
   const unvalued: Unvalued[] = [];
   const noBv: string[] = [];
+  const artemis: { mount: ProtoMount; name: string }[] = [];
   const weapons: W[] = [];
   let defensiveSystems = 0;
   let defensiveAmmo = 0;
@@ -43,6 +44,11 @@ export function protoBattleValue1(record: ProtoRecord, catalog: Catalog, pilot: 
     const row = rowOf(catalog, record, mount);
     if (!row) {
       unvalued.push({ mountId: mount.id, name, why: "an item not in our equipment table" });
+      continue;
+    }
+    // An Artemis IV has no BV of its own: it raises the launcher it serves, below (note B).
+    if (isArtemis(mount)) {
+      artemis.push({ mount, name });
       continue;
     }
     const stem = stemOf(row.id);
@@ -67,6 +73,18 @@ export function protoBattleValue1(record: ProtoRecord, catalog: Catalog, pilot: 
     } else {
       equipment += entry.bv;
     }
+  }
+
+  // Artemis IV adds 20 percent to the BV of the launcher it serves and nothing to that launcher's ammunition (note B, pp. 157-158).
+  const hosts = artemisHosts(record.mounts);
+  for (const { mount, name } of artemis) {
+    const host = weapons.find((w) => w.mount.id === hosts.get(mount.id)?.id);
+    if (host === undefined) {
+      unvalued.push({ mountId: mount.id, name, why: "it serves no launcher of a standard size in its location, so its bonus is not counted" });
+      continue;
+    }
+    host.bv *= ARTEMIS.factor;
+    noBv.push(`${name} (no BV of its own: it adds ${String(Math.round((ARTEMIS.factor - 1) * 100))} percent to the BV of the launcher it serves, not to its ammunition, p. ${String(ARTEMIS.page)} note B)`);
   }
 
   // Rear-mounted weapons count half; if their total BV is higher than that of the other arcs, the rear arc is taken as the front and the others as the rear (p. 154, repeated p. 155).

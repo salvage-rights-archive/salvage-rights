@@ -78,9 +78,10 @@ export function itemLevel(row: EquipmentRow, record: ProtoRecord, catalog: Catal
 
 /** Whether the row is on offer: mountable, on the edition's list, at or under the rules level, Clan or Star League technology and in the record's time. `everything` lifts the tech base and time limits. */
 export function itemAvailable(row: EquipmentRow, record: ProtoRecord, catalog: Catalog, everything = false): boolean {
-  if (!protoMountable(row) || !configAllows(row, record) || !inGame(row.games, rulesetOf(record.editionId), record.rulesLevel) || !rowOffered(row, record.editionId)) return false;
-  const ruleset = rulesetOf(record.editionId);
+  // The row as the record's edition sees it: an edition's book may name a unit type for a row that the catalog row does not (data/equipment/master-rules.ts).
   const seen = catalog.rowFor(row.id, record.editionId) ?? row;
+  if (!protoMountable(seen) || !configAllows(row, record) || !inGame(row.games, rulesetOf(record.editionId), record.rulesLevel) || !rowOffered(row, record.editionId)) return false;
+  const ruleset = rulesetOf(record.editionId);
   const level = equipmentLevel(seen);
   // An edition whose book marks no rules levels asks none (as for a 'Mech), and one that keeps each base to its own equipment lends no Star League Inner Sphere item.
   const reaches = (needed: typeof level) => !asksLevels(ruleset) || levelAtLeast(levelOfRecord(record), needed);
@@ -96,7 +97,8 @@ export function itemAvailable(row: EquipmentRow, record: ProtoRecord, catalog: C
 export function offeredEquipment(record: ProtoRecord, catalog: Catalog, everything = false, keep: string[] = []): EquipmentRow[] {
   const out: EquipmentRow[] = [];
   for (const base of catalog.all()) {
-    if (keep.includes(base.id) ? protoMountable(base) : itemAvailable(base, record, catalog, everything)) out.push(catalog.rowFor(base.id, record.editionId) ?? base);
+    const seen = catalog.rowFor(base.id, record.editionId) ?? base;
+    if (keep.includes(base.id) ? protoMountable(seen) : itemAvailable(base, record, catalog, everything)) out.push(seen);
   }
   return out;
 }
