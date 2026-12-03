@@ -10,6 +10,8 @@ import { bvEntryOf, skillMultiplier, speedFactor } from "../bv";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { priceOf, roundUpCents } from "../cost";
 import { levelAtLeast } from "../levels";
+import { listedInfantryBv1, listedInfantryCost } from "../listed-units";
+import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { roundHalfUp, tidy } from "../walk";
 
 export type InfantryTechBase = "inner-sphere" | "clan";
@@ -388,6 +390,13 @@ const priceNumber = (row: EquipmentRow | undefined): number | undefined => {
  * plus the armor kit's price for each trooper, times each specialty's factor. The book does not say whether a Secondary Weapon operator pays for
  * his Secondary or his Primary Weapon: he is costed with the Secondary (as his damage is). */
 export function infantryCost(record: InfantryRecord, catalog: Catalog): InfantryCost {
+  // An edition whose book lists fixed platoon types prices the type from its table (p. 150), whatever the construction fields say.
+  const ruleset = rulesetOf(record.editionId);
+  const units = listedUnits(ruleset);
+  if (units && ruleset.rules) {
+    const listed = listedInfantryCost(record, units, ruleset.rules.cost);
+    return { total: listed.total ?? 0, perTrooper: 0, notes: listed.lines.map((l) => l.what), unpriced: listed.total === undefined ? ["the platoon type"] : [] };
+  }
   const p = platoonOf(record, catalog);
   const notes: string[] = [];
   const unpriced: string[] = [];
@@ -449,6 +458,12 @@ const stemOf = (id: string): string => id.replace(/-(is|clan)$/, "");
 const bvOf = (row: EquipmentRow | undefined): number | undefined => (row ? INFANTRY_WEAPON_BV[stemOf(row.id)] : undefined);
 
 export function infantryBv(record: InfantryRecord, catalog: Catalog): InfantryBv {
+  // An edition whose book lists fixed platoon types values the type from its table (p. 155): Battle Value 1, not the TechManual's.
+  const units = listedUnits(rulesetOf(record.editionId));
+  if (units) {
+    const listed = listedInfantryBv1(record, units);
+    return { bv: listed.bv, defensive: 0, offensive: 0, weaponBv: 0, speed: 0, targetModifier: 0, skill: listed.skill, unitType: 1, unvalued: listed.bv === undefined ? ["the platoon type"] : [] };
+  }
   const p = platoonOf(record, catalog);
   const unvalued: string[] = [];
   for (const row of [p.primary, p.secondary]) if (row && bvOf(row) === undefined) unvalued.push(row.name);

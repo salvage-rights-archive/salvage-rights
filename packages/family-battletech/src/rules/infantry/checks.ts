@@ -1,6 +1,8 @@
 // The conventional infantry rules check: advice, never a refusal. Each finding names the printed page its rule rests on.
 import { CREATURE_SIZES, FIELD_ARTILLERY_ID, FIELD_GUN_ID, FIELD_GUN_RULES, SECONDARY_SLOT_TROOPS, WEAPON_RULES, XCT, armorKitOf, specializationOf, xctOf } from "../../data/infantry-tables";
 import type { Catalog } from "../catalog";
+import { listedUnits, rulesetOf } from "../../data/rulesets";
+import { checkListed } from "../listed-units";
 import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelRow } from "../levels";
 import { yearEraFindings } from "../checks";
 import { infantryBv, infantryCost, platoonOf } from "./platoon";
@@ -19,6 +21,9 @@ const TO = "Tactical Operations: Advanced Units and Equipment";
 const at = (book: string, page: number) => `${book}, p. ${String(page)}`;
 
 export function checkInfantry(record: InfantryRecord, catalog: Catalog): InfantryFinding[] {
+  // An edition whose book lists fixed platoon types checks the choice of type and nothing of the construction.
+  const ruleset = rulesetOf(record.editionId);
+  if (listedUnits(ruleset)) return checkListed(record, ruleset);
   const found: InfantryFinding[] = [];
   const add = (level: InfantryFinding["level"], check: string, message: string, cite?: string, field?: string) => found.push({ level, check, message, cite, where: field ? { field } : undefined });
   const p = platoonOf(record, catalog);

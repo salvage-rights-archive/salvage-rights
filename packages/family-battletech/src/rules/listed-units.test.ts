@@ -2,10 +2,17 @@
 import { describe, expect, it } from "vitest";
 import { ALL_EDITIONS, EDITIONS, LEGACY_EDITIONS } from "../data/editions";
 import { MASTER_RULES_REVISED_UNITS as U } from "../data/master-rules-units";
-import { buildsUnitType, familyOffered } from "../data/rulesets";
+import { buildsUnitType, familyOffered, rulesetOf } from "../data/rulesets";
+import { checkBa } from "./battlearmor/checks";
+import { battleValue, unitCost } from "./battlearmor/bv";
 import { newBaRecord, withDefaults as baWithDefaults } from "./battlearmor/record";
-import { newInfantryRecord, withDefaults as infantryWithDefaults } from "./infantry/platoon";
-import { newListedBattleArmor, newListedInfantry, platoonDamage, platoonEntryOf, startingTroopers, suitEntryOf } from "./listed-units";
+import { loadCatalog } from "./catalog";
+import { checkInfantry } from "./infantry/checks";
+import { infantryBv, infantryCost, newInfantryRecord, withDefaults as infantryWithDefaults } from "./infantry/platoon";
+import { checkListed, listedInfantryBv1, listedInfantryCost, listedSuitBv1, listedSuitCost, newListedBattleArmor, newListedInfantry, platoonDamage, platoonEntryOf, startingTroopers, suitEntryOf } from "./listed-units";
+import type { BaRecord } from "./battlearmor/record";
+import type { InfantryRecord } from "./infantry/platoon";
+import { MASTER_RULES_REVISED_COST } from "../data/cost-master-rules";
 
 const EDITION = "master-rules-revised";
 const platoon = (id: string) => U.platoons.entries.find((e) => e.id === id)!;
@@ -82,5 +89,135 @@ describe("the editions' unit types", () => {
   it("offer neither family under the edition until its screens are built", () => {
     expect(buildsUnitType(EDITION, "battlearmor")).toBe(false);
     expect(familyOffered(EDITION, "infantry")).toBe(false);
+  });
+});
+
+// ---- Task 3: checks, cost and Battle Value 1 ----
+
+const BOOK = "BattleTech Master Rules, Revised Edition";
+const rules = rulesetOf(EDITION);
+const infantry = (id: string, patch: Partial<InfantryRecord> = {}): InfantryRecord => ({ ...newListedInfantry(EDITION, platoon(id), "inner-sphere", false), ...patch });
+const suited = (id: string, option?: string, patch: Partial<BaRecord> = {}): BaRecord => ({ ...newListedBattleArmor(EDITION, suit(id), option === undefined ? undefined : suit(id).options.find((o) => o.id === option)), ...patch });
+const gunnery = <T extends InfantryRecord | BaRecord>(record: T, value: number): T => ({ ...record, skills: { ...record.skills, gunnery: value } });
+
+describe("the cost of a platoon (p. 150)", () => {
+  const cost = MASTER_RULES_REVISED_COST;
+  it("is the table's price by motive and weapon row, five times for anti-'Mech training", () => {
+    expect(listedInfantryCost(infantry("foot-rifle"), U, cost).total).toBe(600_000);
+    // 600,000 x 5
+    expect(listedInfantryCost(infantry("foot-rifle", { antiMech: true }), U, cost).total).toBe(3_000_000);
+    // The one machine gun and flamer row prices both.
+    expect(listedInfantryCost(infantry("motorized-machine-gun"), U, cost).total).toBe(1_280_000);
+    expect(listedInfantryCost(infantry("motorized-flamer"), U, cost).total).toBe(1_280_000);
+    // A Clan platoon pays the platoon price (our reading of p. 150, which names no tech base).
+    expect(listedInfantryCost(infantry("foot-laser", { techBase: "clan" }), U, cost).total).toBe(1_200_000);
+    expect(listedInfantryCost(infantry("foot-rifle"), U, cost).cite).toEqual({ book: BOOK, page: 150 });
+  });
+  it("has none for a record that names no entry", () => {
+    expect(listedInfantryCost({ ...infantry("foot-rifle"), listed: undefined }, U, cost).total).toBeUndefined();
+  });
+});
+
+describe("the Battle Value 1 of a platoon (p. 155, skill column 5 on p. 158)", () => {
+  it("is the printed figure for the training, times the skill multiplier, rounded once", () => {
+    expect(listedInfantryBv1(infantry("foot-rifle"), U)).toMatchObject({ bv: 23, base: 23, skill: 1 });
+    expect(listedInfantryBv1(infantry("foot-rifle", { antiMech: true }), U).bv).toBe(32);
+    // 23 x 0.70 = 16.1
+    expect(listedInfantryBv1(gunnery(infantry("foot-rifle"), 7), U)).toMatchObject({ bv: 16, skill: 0.7 });
+    // 23 x 1.80 = 41.4
+    expect(listedInfantryBv1(gunnery(infantry("foot-rifle"), 0), U)).toMatchObject({ bv: 41, skill: 1.8 });
+    expect(listedInfantryBv1(infantry("jump-machine-gun", { antiMech: true }), U).bv).toBe(62);
+    expect(listedInfantryBv1(infantry("foot-rifle"), U).cites).toEqual([{ book: BOOK, page: 155 }, { book: BOOK, page: 158 }]);
+  });
+});
+
+describe("the cost of a suit unit (p. 150)", () => {
+  const cost = MASTER_RULES_REVISED_COST;
+  it("is the table's price for a full Point or squad, scaled by the troopers present (our reading)", () => {
+    expect(listedSuitCost(suited("elemental", "flamer"), U, cost).total).toBe(3_500_000);
+    // 3,500,000 / 5 x 3
+    expect(listedSuitCost(suited("elemental", "flamer", { troopers: 3 }), U, cost).total).toBe(2_100_000);
+    expect(listedSuitCost(suited("cavalier", "flamer"), U, cost).total).toBe(2_400_000);
+  });
+});
+
+describe("the Battle Value 1 of a suit unit (p. 155, scaled by troopers p. 156)", () => {
+  it("is the printed figure for a full Point or squad, the book's own example scaled to 3 troopers being 147", () => {
+    expect(listedSuitBv1(suited("elemental", "flamer"), U)).toMatchObject({ bv: 245, base: 245, troopers: 5, standard: 5 });
+    // 245 / 5 x 3
+    expect(listedSuitBv1(suited("elemental", "flamer", { troopers: 3 }), U).bv).toBe(147);
+    expect(listedSuitBv1(suited("elemental", "small-laser"), U).bv).toBe(279);
+    expect(listedSuitBv1(suited("fenrir", "medium-pulse-laser"), U).bv).toBe(222);
+    // 132 / 4 x 3
+    expect(listedSuitBv1(suited("standard-is", "srm", { troopers: 3 }), U).bv).toBe(99);
+    expect(listedSuitBv1(suited("gnome"), U).bv).toBe(360);
+    // The Gray Death Light Scout's rifle and flamer share one row.
+    expect(listedSuitBv1(suited("gray-death-light-scout", "rifle"), U).bv).toBe(63);
+    expect(listedSuitBv1(suited("gray-death-light-scout", "flamer"), U).bv).toBe(63);
+    // 360 x 0.70 = 252
+    expect(listedSuitBv1(gunnery(suited("gnome"), 7), U).bv).toBe(252);
+  });
+  it("is unvalued, and says the book prints none, for the Cavalier, the Raiden and the Gray Death Standard", () => {
+    for (const id of ["cavalier", "raiden", "gray-death-standard"]) {
+      const bv = listedSuitBv1(suited(id, "flamer"), U);
+      expect([id, bv.bv, bv.unvalued]).toEqual([id, undefined, `the book prints no Battle Value for the ${suit(id).name}`]);
+    }
+  });
+  it("is unvalued until a suit with several weapon sets has one chosen", () => {
+    expect(listedSuitBv1(suited("fenrir"), U).bv).toBeUndefined();
+  });
+});
+
+describe("the rules check of a listed unit", () => {
+  const found = (record: InfantryRecord | BaRecord) => checkListed(record, rules).map((f) => [f.level, f.check]);
+  it("asks for an entry when none is chosen, and cites where they are listed", () => {
+    const none = checkListed({ ...infantry("foot-rifle"), listed: undefined }, rules);
+    expect(none.map((f) => [f.level, f.check, f.cite])).toEqual([["error", "listed-entry", `${BOOK}, p. 61`]]);
+    expect(checkListed({ ...suited("elemental"), listed: undefined }, rules).map((f) => [f.level, f.cite])).toEqual([["error", `${BOOK}, p. 63`]]);
+  });
+  it("errors on an entry the edition does not list", () => {
+    expect(found({ ...infantry("foot-rifle"), listed: { entry: "no-such-type" } })).toEqual([["error", "listed-entry"]]);
+    expect(found({ ...suited("elemental"), listed: { entry: "no-such-suit" } })).toEqual([["error", "listed-entry"]]);
+  });
+  it("passes a platoon and a suit as the book prints them", () => {
+    expect(found(infantry("jump-laser", { antiMech: true }))).toEqual([]);
+    expect(found(suited("elemental", "small-laser"))).toEqual([]);
+    expect(found(suited("kanazuchi"))).toEqual([]);
+  });
+  it("errors on a tech base that is not the suit's, more troopers than it has, and an option that is not its own", () => {
+    expect(found(suited("elemental", "flamer", { techBase: "inner-sphere" }))).toEqual([["error", "listed-tech-base"]]);
+    expect(found(suited("elemental", "flamer", { troopers: 6 }))).toEqual([["error", "listed-troopers"]]);
+    expect(found(suited("elemental", "flamer", { troopers: 0 }))).toEqual([["error", "listed-troopers"]]);
+    expect(found({ ...suited("elemental", "flamer"), listed: { entry: "elemental", option: "srm" } })).toEqual([["error", "listed-option"]]);
+    expect(found(suited("fenrir"))).toEqual([["error", "listed-option"]]);
+  });
+  it("cites the suit's own page for what it finds", () => {
+    expect(checkListed(suited("fenrir"), rules)[0]?.cite).toBe(`${BOOK}, p. 68`);
+  });
+  it("notes that the book prints no Battle Value for the three suits that have none", () => {
+    expect(found(suited("cavalier", "flamer"))).toEqual([["note", "listed-bv"]]);
+  });
+});
+
+describe("the families' own readers under the edition", () => {
+  it("price, value and check a platoon from its entry, whatever its construction fields say", async () => {
+    const catalog = await loadCatalog();
+    const record = infantry("foot-rifle", { squads: 1, perSquad: 1 });
+    expect(infantryCost(record, catalog)).toMatchObject({ total: 600_000, unpriced: [] });
+    expect(infantryBv(record, catalog)).toMatchObject({ bv: 23, unvalued: [] });
+    expect(checkInfantry(record, catalog)).toEqual([]);
+    expect(checkInfantry({ ...record, listed: undefined }, catalog).map((f) => [f.level, f.check])).toEqual([["error", "listed-entry"]]);
+    expect(infantryCost({ ...record, listed: undefined }, catalog).unpriced).toEqual(["the platoon type"]);
+    expect(infantryBv({ ...record, listed: undefined }, catalog).bv).toBeUndefined();
+  });
+  it("price, value and check a suit unit from its entry", async () => {
+    const catalog = await loadCatalog();
+    const record = suited("elemental", "flamer");
+    expect(unitCost(record, catalog)).toMatchObject({ total: 3_500_000, unpriced: [] });
+    expect(battleValue(record, catalog)).toMatchObject({ total: 245, unvalued: [] });
+    expect(checkBa(record, catalog)).toEqual([]);
+    const cavalier = suited("cavalier", "flamer");
+    expect(battleValue(cavalier, catalog)).toMatchObject({ total: 0, unvalued: ["the book prints no Battle Value for the Cavalier"] });
+    expect(checkBa({ ...record, listed: undefined }, catalog).map((f) => f.check)).toEqual(["listed-entry"]);
   });
 });
