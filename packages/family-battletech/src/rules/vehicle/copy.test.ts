@@ -57,7 +57,8 @@ describe("the copy of a vehicle", () => {
     const { record: copy } = copyVehicleToEdition(source, MR, catalog);
     expect(source).toEqual(before);
     expect(copy.id).not.toBe(source.id);
-    expect(copy).toMatchObject({ editionId: MR, year: null, rulesLevel: "standard", name: { chassis: "Anvil", model: "A1 (copy)" }, engine: { type: "compact" } });
+    // The Light PPC and the compact engine are on no list of the edition, so the copy is at the level its lists open at.
+    expect(copy).toMatchObject({ editionId: MR, year: null, rulesLevel: "unlimited", name: { chassis: "Anvil", model: "A1 (copy)" }, engine: { type: "compact" } });
     expect(copy.era).toBeUndefined();
     expect(copy.official).toBeUndefined();
     expect(copy.mounts.map((m) => m.equipmentId)).toEqual(["light-ppc-is"]);
@@ -78,7 +79,7 @@ describe("the copy of an OmniVehicle chassis", () => {
   };
   it("keeps every configuration and its ids, gives a new id and the (copy) name, and lists what the base or any configuration lacks once", () => {
     const { chassis: copy, lacks } = copyVehicleChassisToEdition(chassis(TW), MR, catalog);
-    expect(copy).toMatchObject({ editionId: MR, rulesLevel: "standard", year: null, name: { chassis: "Pod (copy)" }, primaryId: "p" });
+    expect(copy).toMatchObject({ editionId: MR, rulesLevel: "unlimited", year: null, name: { chassis: "Pod (copy)" }, primaryId: "p" });
     expect(copy.id).not.toBe("o");
     expect(copy.configurations.map((c) => [c.id, c.code])).toEqual([["p", "Prime"], ["q", "A"]]);
     expect(whats(lacks)).toEqual(["Year", "Light PPC"]);

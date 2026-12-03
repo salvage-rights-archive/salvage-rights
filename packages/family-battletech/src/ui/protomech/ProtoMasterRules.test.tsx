@@ -68,7 +68,7 @@ async function pickEdition(user: ReturnType<typeof userEvent.setup>, id = MR) {
 }
 
 describe("the new-unit form under the edition", () => {
-  it("lists the ProtoMech, 2 to 9 tons and Clan only, asks for no rules level, year or era, and names the book's page", async () => {
+  it("lists the ProtoMech, 2 to 9 tons and Clan only, asks the edition's rules level but no year or era, and names the book's page", async () => {
     const user = userEvent.setup();
     const form = await pickEdition(user);
     const group = within(form).getByRole("group", { name: "ProtoMech (opens the ProtoMech editor)" });
@@ -76,7 +76,8 @@ describe("the new-unit form under the edition", () => {
     const type = within(form).getByLabelText<HTMLSelectElement>("Type");
     await user.selectOptions(type, "ProtoMech");
     expect(optionTexts(within(form).getByLabelText("Tonnage"))).toEqual(["2 tons", "3 tons", "4 tons", "5 tons", "6 tons", "7 tons", "8 tons", "9 tons"]);
-    for (const label of ["Rules level", "Year", "Era"]) expect(within(form).queryByLabelText(label), label).toBeNull();
+    for (const label of ["Year", "Era"]) expect(within(form).queryByLabelText(label), label).toBeNull();
+    expect(within(form).getByLabelText("Rules level")).toBeTruthy();
     const note = document.getElementById(type.getAttribute("aria-describedby") ?? "")?.textContent ?? "";
     expect(note).toContain(`${BOOK}, p. 124`);
     expect(note).not.toContain("TechManual");
@@ -113,14 +114,15 @@ describe("the new-unit form under the edition", () => {
 });
 
 describe("the ProtoMech editor under the edition", () => {
-  it("asks for no rules level, year or era, has no booster, wing or chassis choice, and says what it was built under", async () => {
+  it("asks the edition's rules level but no year or era, has no booster, wing or chassis choice, and says what it was built under", async () => {
     await save(roc());
     openEditor("p1");
     await byId("field-tons");
-    for (const id of ["field-rulesLevel", "field-year", "field-era", "field-booster", "field-partialWing", "field-configuration", "field-cockpit", "field-armorType", "field-jumpType"]) expect(document.getElementById(id), id).toBeNull();
+    expect(document.getElementById("field-rulesLevel")).not.toBeNull();
+    for (const id of ["field-year", "field-era", "field-booster", "field-partialWing", "field-configuration", "field-cockpit", "field-armorType", "field-jumpType"]) expect(document.getElementById(id), id).toBeNull();
     expect(optionTexts(await byId("field-tons")).map((t) => t.replace(" tons", ""))).toEqual(["2", "3", "4", "5", "6", "7", "8", "9"]);
     expect(screen.getByText("Built under: Master Rules, Revised")).toBeTruthy();
-    expect(screen.queryByText(/lowest rules level/)).toBeNull();
+    expect(screen.getByText("The lowest rules level that fits everything on the unit: Level Two.")).toBeTruthy();
     expect(document.getElementById("field-techBase")?.textContent).toBe("Clan");
     expect(screen.queryByRole("option", { name: "Mixed" })).toBeNull();
   });

@@ -34,7 +34,7 @@ async function buildUnderTheEdition(page: Page, name: string) {
   await expectPage(page.getByRole("heading", { level: 1 })).toHaveText(name);
 }
 
-test("pick Master Rules, Revised, see a form without a rules level, year or era, and build a 50-ton 'Mech with BV1 and the book's cost cite", async ({ page }) => {
+test("pick Master Rules, Revised, see a form with the edition's own rules levels and no year or era, and build a 50-ton 'Mech with BV1 and the book's cost cite", async ({ page }) => {
   await page.goto(HOME);
   await expect(page.getByLabel("Edition", { exact: true }).locator("option")).toHaveText(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules, Revised"]);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
@@ -44,14 +44,15 @@ test("pick Master Rules, Revised, see a form without a rules level, year or era,
   await expect(form.getByLabel("Tech base").locator("option")).toHaveText(["Inner Sphere", "Clan"]);
   await expect(form.getByLabel("Tonnage").locator("option").first()).toHaveText("20 tons");
   await expect(form.getByLabel("Tonnage").locator("option").last()).toHaveText("100 tons");
-  for (const label of ["Rules level", "Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
+  for (const label of ["Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
+  await expect(form.getByLabel("Rules level")).toHaveValue("standard");
   // The pick is kept after a reload.
   await page.reload();
   await expect(page.getByLabel("Edition", { exact: true })).toHaveValue("master-rules-revised");
 
   await buildUnderTheEdition(page, "Hammer");
   await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
-  for (const label of ["Rules level", "Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
+  for (const label of ["Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
   await expect(page.getByLabel("Tech base").locator("option")).toHaveText(["Inner Sphere", "Clan"]);
   await expect(page.getByLabel("Type", { exact: true }).locator("option")).toHaveText(["BattleMech", "OmniMech"]);
   await expect(page.getByLabel(/FrankenMech/)).toHaveCount(0);
@@ -76,7 +77,7 @@ test("pick Master Rules, Revised, see a form without a rules level, year or era,
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hammer record sheet");
   const sheet = page.getByRole("img", { name: "Hammer record sheet" });
   await expect(sheet.locator("text", { hasText: "Rules edition: Master Rules, Revised (FanPro 35000)" })).toBeVisible();
-  await expect(sheet.locator("text", { hasText: /^Rules level/ })).toHaveCount(0);
+  await expect(sheet.locator("text", { hasText: /^Rules level: Level Two$/ })).toHaveCount(1);
   await expect(sheet.locator("text", { hasText: /^BV1:/ })).toBeVisible();
 });
 
@@ -160,7 +161,7 @@ test("copy a unit to Total Warfare and back, from the editor and from the saved 
   await back.getByRole("button", { name: "Make the copy" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Relay (copy) (copy)");
   await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
-  for (const label of ["Rules level", "Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
+  for (const label of ["Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
 });
 
 test("a long item name in the critical slots shows whole beside its Actions button, at 1280 and at 320 px", async ({ page }) => {
@@ -235,13 +236,13 @@ test("pick the edition, build a tracked tank and a VTOL with BV1 and the book's 
   await page.goto(HOME);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
-  // The seven types the book builds, in a group of their own, and a form with no rules level, year or era.
+  // The seven types the book builds, in a group of their own, and a form with the edition's rules levels and no year or era.
   await expect(form.locator('optgroup[label="Vehicles (opens the vehicle editor)"] option')).toHaveText(["Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)"]);
-  for (const label of ["Rules level", "Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
+  for (const label of ["Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
 
   await startVehicleUnderTheEdition(page, "Anvil", "vehicle:tracked", "40");
   await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
-  for (const label of ["Rules level", "Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
+  for (const label of ["Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
   await expect(page.getByLabel("Tech base").locator("option")).toHaveText(["Inner Sphere", "Clan"]);
   await page.getByLabel("Armor tons").fill("5");
   await page.getByLabel("Front armor").fill("30");
@@ -330,7 +331,7 @@ test("copy a tank to Total Warfare and back, from the saved list and from the ed
   await back.getByRole("button", { name: "Make the copy" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Relay Tank (copy) (copy)");
   await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
-  for (const label of ["Rules level", "Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
+  for (const label of ["Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
 });
 
 test("the vehicle screens under the edition have no axe violations in either theme and do not scroll sideways at 320 px", async ({ page }) => {
@@ -390,11 +391,11 @@ test("pick the edition, build a ProtoMech with BV1, the book's pages and the amm
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Type", { exact: true }).selectOption({ label: "ProtoMech" });
   await expect(form.getByLabel("Tonnage").locator("option")).toHaveText(["2 tons", "3 tons", "4 tons", "5 tons", "6 tons", "7 tons", "8 tons", "9 tons"]);
-  for (const label of ["Rules level", "Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
+  for (const label of ["Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
 
   await startProtoUnderTheEdition(page, "Roc", "7");
   await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
-  for (const label of ["Rules level", "Year", "Era", "Chassis", "Cockpit", "Armor type"]) await expect(page.getByLabel(label, { exact: true })).toHaveCount(0);
+  for (const label of ["Year", "Era", "Chassis", "Cockpit", "Armor type"]) await expect(page.getByLabel(label, { exact: true })).toHaveCount(0);
   await expect(page.getByLabel("Myomer Booster")).toHaveCount(0);
   await page.getByLabel("Main gun mount").check();
   await page.getByLabel("Add to Main Gun", { exact: true }).selectOption({ label: "ER Medium Laser" });
@@ -451,7 +452,7 @@ test("copy a ProtoMech to Total Warfare and back, from the saved list and from t
   await back.getByRole("button", { name: "Make the copy" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Relay Proto (copy) (copy)");
   await expect(page.getByText("Built under: Master Rules, Revised")).toBeVisible();
-  for (const label of ["Rules level", "Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
+  for (const label of ["Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
 });
 
 test("the ProtoMech screens under the edition have no axe violations in either theme and do not scroll sideways at 320 px", async ({ page }) => {

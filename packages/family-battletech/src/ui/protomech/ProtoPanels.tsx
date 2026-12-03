@@ -97,7 +97,7 @@ export function IdentityPanel({ record, catalog, onEdit }: PartProps & { catalog
           />
         )}
       </div>
-      {asksLevels(ruleset) && <p className="bt-hint">{`The lowest rules level that fits everything on the unit: ${levelRow(lowest).label}.`}</p>}
+      {asksLevels(ruleset) && <p className="bt-hint">{`The lowest rules level that fits everything on the unit: ${levelRow(lowest, ruleset).label}.`}</p>}
     </section>
   );
 }

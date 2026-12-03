@@ -28,12 +28,12 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
-import { buildsUnitType, lendsStarLeague, listed, listedPage, partListed, rowListed, rowOffered, RULESETS, rulesetOf } from "../data/rulesets";
+import { buildsUnitType, lendsStarLeague, listed, listedPage, listsOpen, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
 import { editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { ammoFamily, heatSinkTypeOf, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
-import { heatSinkMixAllowed, levelAtLeast, levelIn, levelItems, levelOfRecord, levelRow, mixedPhase } from "./levels";
+import { heatSinkMixAllowed, levelAtLeast, levelIn, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase } from "./levels";
 import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDates, superheavyPhase } from "./time";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
@@ -593,11 +593,11 @@ function availabilityCheck({ record, catalog }: CheckInput): Finding[] {
       out.push(finding("availability", "error", `${mount.name} is ${owners} equipment, which a ${ruleset.name} 'Mech may not use.`, { where, cite: row.cite }));
     }
     // An edition with its own book builds from that book's list alone, and the book keeps each base to its own equipment. An item of another game is already refused above.
-    if (edition && !otherGame && !rowListed(row.id, ruleset)) {
+    if (edition && !otherGame && !rowListed(row.id, ruleset) && !listsOpen(ruleset, record.rulesLevel)) {
       out.push(finding("availability", "error", notListed(mount.name, edition), { where, cite: constructionCite(edition) }));
     }
     // An item only an older edition's book prints: a record of any other edition, current or Gothic, may not carry it.
-    if (row.onlyEditions && !rowOffered(row, record.editionId)) {
+    if (row.onlyEditions && !rowOffered(row, record.editionId, record.rulesLevel)) {
       const books = row.onlyEditions.map((id) => rulesetOf(id).rules?.name ?? id).join(" or ");
       out.push(finding("availability", "error", `${mount.name} is printed only in ${books}; a 'Mech under ${editionName(record.editionId)} may not carry it.`, { where, cite: row.cite }));
     }
@@ -738,15 +738,15 @@ function unmatchedCheck({ record, catalog }: CheckInput): Finding[] {
 /** One finding for each thing the record uses that belongs to a higher rules level than the record's own: its name, its level,
  * the page that gives it and the level it needs. A record with no level reads as the lowest that fits, so nothing is reported. */
 function levelCheck({ record, catalog }: CheckInput): Finding[] {
-  const level = record.rulesLevel;
-  if (level === undefined) return [];
-  const ruleset = rulesetOf(record.editionId); // the game's own level names (Gothic: "Unofficial")
+  if (record.rulesLevel === undefined) return [];
+  const ruleset = rulesetOf(record.editionId);
+  const level = readLevel(record.rulesLevel, ruleset); // a record below its edition ladder (saved before it gave levels) is read at the ladder first level // the game's own level names (Gothic: "Unofficial")
   return levelItems(record, catalog)
-    .filter((item) => !levelAtLeast(level, item.level))
+    .filter((item) => item.unlisted !== true && !levelAtLeast(level, item.level))
     .map((item) => {
       const needs = levelRow(item.level, ruleset).label;
-      const why = item.prototype === undefined ? `is ${needs} level` : `is a prototype in this unit's time (${item.prototype.toLowerCase()}), and prototypes are ${needs} level`;
-      return finding("level", "error", `${item.name} (${item.what}) ${why}; this unit is built at ${levelRow(level, ruleset).label} level. It needs ${needs} or higher.`, {
+      const why = item.prototype === undefined ? `is ${levelWords(needs)}` : `is a prototype in this unit's time (${item.prototype.toLowerCase()}), and prototypes are ${levelWords(needs)}`;
+      return finding("level", "error", `${item.name} (${item.what}) ${why}; this unit is built at ${levelWords(levelRow(level, ruleset).label)}. It needs ${needs} or higher.`, {
         where: item.where,
         cite: item.cite ?? tm(PAGE.techBase),
       });
@@ -759,7 +759,7 @@ function configurationCheck({ record }: CheckInput): Finding[] {
   if (!row) return [];
   const out: Finding[] = [];
   const ruleset = rulesetOf(record.editionId);
-  if (ruleset.rules && !partListed("configuration", record.configuration, ruleset)) {
+  if (ruleset.rules && !partListed("configuration", record.configuration, ruleset) && !listsOpen(ruleset, record.rulesLevel)) {
     out.push(finding("configuration", "error", notListed(`The ${row.name} body`, ruleset.rules), { where: { field: "configuration" }, cite: constructionCite(ruleset.rules) }));
   }
   if (record.configuration === "tripod" && record.techBase === "clan" && !(lendsStarLeague(ruleset) && isStarLeagueTech(row.techBase, row.availability))) {
@@ -886,7 +886,7 @@ function partsCheck({ record, catalog }: CheckInput): Finding[] {
       [record.frankenmech !== undefined, "frankenmech", "The FrankenMech option", "frankenmech"],
     ];
     for (const [used, key, name, field] of options) {
-      if (used && !partListed("option", key, ruleset)) out.push(finding("parts", "error", notListed(name, edition), { where: { field }, cite: constructionCite(edition) }));
+      if (used && !partListed("option", key, ruleset) && !listsOpen(ruleset, record.rulesLevel)) out.push(finding("parts", "error", notListed(name, edition), { where: { field }, cite: constructionCite(edition) }));
     }
   }
   for (const [what, table, key, field, kind] of parts) {
@@ -894,7 +894,7 @@ function partsCheck({ record, catalog }: CheckInput): Finding[] {
     if (!part) continue;
     const where = { field };
     const cite = part.cite ?? table.cite;
-    if (edition && !partListed(kind, key, ruleset)) {
+    if (edition && !partListed(kind, key, ruleset) && !listsOpen(ruleset, record.rulesLevel)) {
       out.push(finding("parts", "error", notListed(`${part.name} ${what}`, edition), { where, cite: constructionCite(edition) }));
     }
     const clanOnly = part.techBase === "clan" && record.techBase === "inner-sphere";

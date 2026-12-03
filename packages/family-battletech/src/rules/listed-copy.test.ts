@@ -176,7 +176,8 @@ describe("a unit copied into the edition", () => {
     expect(copy.record).toMatchObject({ editionId: MR, techBase: "clan", antiMech: true, skills: { gunnery: 3 }, year: null, rulesLevel: "standard" });
     expect("listed" in copy.record).toBe(false);
     expect(checkInfantry(copy.record, catalog).map((f) => f.check)).toEqual(["listed-entry"]);
-    expect(whats(copy.lacks)).toEqual(expect.arrayContaining(["Year", "Advanced level", "Platoon construction"]));
+    expect(whats(copy.lacks)).toEqual(expect.arrayContaining(["Year", "Platoon construction"]));
+    expect(whats(copy.lacks)).not.toContain("Advanced level"); // the edition has levels of its own now, and the copy starts at Level Two
   });
   it("names what the book has no use for: a secondary weapon, an armor kit and a specialty", () => {
     const source: InfantryRecord = { ...newInfantryRecord({ editionId: TW }), id: "i2", armor: "flak", specializations: ["marines"], secondary: { weapon: "x", perSquad: 1 }, primary: "y" };

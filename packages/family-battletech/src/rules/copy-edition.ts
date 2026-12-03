@@ -6,7 +6,7 @@
 import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, MYOMER, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import { DEFAULT_EDITION, EDITIONS, offeredEditions, editionName } from "../data/editions";
 import type { Edition } from "../data/editions";
-import { asksLevels, buildsUnitType, familyOffered, lendsStarLeague, namesEras, partListed, rowOffered, rulesetOf } from "../data/rulesets";
+import { asksLevels, buildsUnitType, familyOffered, lendsStarLeague, levelReread, namesEras, partListed, rowOffered, rulesetOf } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import { copyName, fitToEdition, unclaim } from "./edition-fit";
@@ -134,7 +134,7 @@ export function copyToEdition(record: MechRecord, targetEditionId: string, catal
   unclaim(copy);
   fitToEdition(copy);
   // An edition that asks for levels gets the lowest that takes everything the copy carries (the source's own where the source asked for levels too).
-  if (asksLevels(rulesetOf(targetEditionId)) && (!asksLevels(rulesetOf(record.editionId)) || copy.rulesLevel === undefined)) copy.rulesLevel = lowestLevelFor(copy, catalog);
+  if (asksLevels(rulesetOf(targetEditionId)) && (levelReread(rulesetOf(record.editionId), rulesetOf(targetEditionId)) || copy.rulesLevel === undefined)) copy.rulesLevel = lowestLevelFor(copy, catalog);
   return { record: copy, lacks: [...lacksOf(record, targetEditionId, catalog), ...yearLack(copy, targetEditionId)] };
 }
 
@@ -143,12 +143,12 @@ export function copyChassisToEdition(chassis: OmniChassis, targetEditionId: stri
   const { chassis: copy, lacks } = copyChassisCore(mechOmni, chassis, targetEditionId, catalog);
   const target = rulesetOf(targetEditionId);
   if (asksLevels(target)) {
-    const sourceAsksLevels = asksLevels(rulesetOf(chassis.editionId));
-    if (!sourceAsksLevels || copy.rulesLevel === undefined) {
+    const reread = levelReread(rulesetOf(chassis.editionId), target);
+    if (reread || copy.rulesLevel === undefined) {
       const levels = [resolveBase(copy), ...resolveAll(copy)].map((r) => lowestLevelFor(r, catalog));
       copy.rulesLevel = levels.reduce((a, b) => (levelAtLeast(a, b) ? a : b));
     }
-    if (!sourceAsksLevels) for (const configuration of copy.configurations) delete configuration.rulesLevel;
+    if (reread) for (const configuration of copy.configurations) delete configuration.rulesLevel;
   }
   for (const lack of yearLack(copy, targetEditionId)) lacks.push(lack);
   return { chassis: copy, lacks };

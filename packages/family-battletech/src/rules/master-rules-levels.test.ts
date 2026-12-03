@@ -1,0 +1,130 @@
+// Master Rules, Revised with its own ladder of levels (plan 9, tasks 1 and 2): a new unit is at Level Two, a stored unit with no level reads as Level Two, the level of an item is the one the list
+// that offers it gives (the Master Rules book is Level Two, anything no list names is Unlimited), and a copy takes the lowest level of the target's ladder that accepts what it carries.
+import { beforeAll, describe, expect, it } from "vitest";
+import { MASTER_RULES_REVISED_RULES } from "../data/master-rules";
+import { asksLevels, rulesetOf } from "../data/rulesets";
+import { equipmentAvailable } from "./availability";
+import { copyToEdition, fitToEdition } from "./copy-edition";
+import { runChecks } from "./checks";
+import { loadCatalog } from "./catalog";
+import type { Catalog } from "./catalog";
+import { bipedRecord, mount } from "./fixtures";
+import { levelItems, levelOfRecord, lowestLevelFor, withLevel } from "./levels";
+import { newRecord } from "./mech";
+import type { MechRecord } from "./mech";
+
+const MR = "master-rules-revised";
+const TW = "total-warfare";
+const BOOK = "BattleTech Master Rules, Revised Edition";
+let catalog: Catalog;
+beforeAll(async () => {
+  catalog = await loadCatalog();
+});
+
+const under = (editionId: string, patch: Partial<MechRecord> = {}): MechRecord => bipedRecord({ editionId, techBase: "inner-sphere", year: null, rulesLevel: "standard", ...patch });
+
+describe("a unit under Master Rules, Revised", () => {
+  it("is at Level Two when new, and a stored one with no level reads as Level Two", () => {
+    const fresh = newRecord({ chassis: "Digger", model: "", tons: 50, walk: 4, techBase: "inner-sphere", configuration: "biped", year: null }, MR, "new-1");
+    expect(fresh.rulesLevel).toBe("standard");
+    const stored = under(MR);
+    delete stored.rulesLevel;
+    expect(levelOfRecord(stored, catalog)).toBe("standard");
+    expect(withLevel(stored, catalog).rulesLevel).toBe("standard");
+  });
+  it("is read at Level Two when it was saved at a level below the ladder, and sees what Level Two sees", () => {
+    const row = catalog.byId("er-large-laser-is")!;
+    expect(equipmentAvailable(row, under(MR, { rulesLevel: "introductory" }), catalog)).toBe(true);
+  });
+});
+
+describe("the level of an item comes from the list that offers it", () => {
+  it("is Level Two, cited to the Master Rules page, for a row the book lists", () => {
+    const record = under(MR, { mounts: [mount("m", "er-large-laser-is", "RT", 0)] });
+    const item = levelItems(record, catalog).find((i) => i.what === "equipment");
+    expect([item?.level, item?.cite]).toEqual(["standard", { book: BOOK, page: 121 }]);
+  });
+  it("ignores the level the current books print for the row (the Clan Light TAG is Advanced in TechManual, and the book lists it)", () => {
+    const row = catalog.byId("light-tag-clan")!;
+    expect(row.rulesLevel).not.toBe("standard"); // the table level of the current book
+    const record = under(MR, { techBase: "clan", mounts: [mount("m", "light-tag-clan", "RT", 0)] });
+    expect(levelItems(record, catalog).find((i) => i.what === "equipment")?.level).toBe("standard");
+    expect(equipmentAvailable(row, record, catalog)).toBe(true);
+    expect(runChecks(record, catalog).filter((f) => f.check === "level")).toEqual([]);
+  });
+  it("is Unlimited for a row no list names, and the check says the unit needs it", () => {
+    const record = under(MR, { mounts: [mount("m", "mace-is", "RA", 0)] });
+    expect(levelItems(record, catalog).find((i) => i.what === "equipment")?.level).toBe("unlimited");
+    expect(lowestLevelFor(record, catalog)).toBe("unlimited");
+    expect(equipmentAvailable(catalog.byId("mace-is")!, record, catalog)).toBe(false);
+    expect(equipmentAvailable(catalog.byId("mace-is")!, { ...record, rulesLevel: "fan-made" }, catalog)).toBe(false);
+    expect(equipmentAvailable(catalog.byId("mace-is")!, { ...record, rulesLevel: "unlimited" }, catalog)).toBe(true);
+    const findings = runChecks({ ...record, rulesLevel: "unlimited" }, catalog);
+    expect(findings.filter((f) => f.check === "availability" && f.level === "error")).toEqual([]);
+  });
+  it("is the list's level for a part, Level Two for the book's engines and Unlimited for one it lacks", () => {
+    const xl = under(MR);
+    xl.chassis = { ...xl.chassis, engine: { ...xl.chassis.engine, type: "xl" } };
+    expect(levelItems(xl, catalog).find((i) => i.what === "engine")).toMatchObject({ level: "standard", cite: { book: BOOK, page: 118 } });
+    const xxl = under(MR);
+    xxl.chassis = { ...xxl.chassis, engine: { ...xxl.chassis.engine, type: "xxl" } };
+    expect(levelItems(xxl, catalog).find((i) => i.what === "engine")?.level).toBe("unlimited");
+    expect(lowestLevelFor(xxl, catalog)).toBe("unlimited");
+  });
+  it("leaves the current editions' items at the levels their own books give", () => {
+    const record = under(TW, { mounts: [mount("m", "light-tag-clan", "RT", 0)], techBase: "clan" });
+    expect(levelItems(record, catalog).find((i) => i.what === "equipment")?.level).toBe(catalog.byId("light-tag-clan")?.rulesLevel ?? "standard");
+  });
+});
+
+describe("a unit fitted to the edition keeps a level its ladder has, and reads any other as the next one up", () => {
+  it("keeps Level Two, Level Three and above, and reads Introductory as Level Two and Advanced as Level Three", () => {
+    const level = (rulesLevel: MechRecord["rulesLevel"]) => fitToEdition(under(MR, { rulesLevel })).rulesLevel;
+    expect(["standard", "experimental", "licensed-noncanon", "fan-made", "unlimited"].map((l) => level(l as MechRecord["rulesLevel"]))).toEqual(["standard", "experimental", "licensed-noncanon", "fan-made", "unlimited"]);
+    expect([level("introductory"), level("advanced")]).toEqual(["standard", "experimental"]);
+  });
+  it("leaves a current edition's unit exactly as it is", () => {
+    const current = under(TW, { rulesLevel: "advanced" });
+    const before = structuredClone(current);
+    expect(fitToEdition(current)).toEqual(before);
+  });
+});
+
+describe("a copy between an edition with levels by list and another", () => {
+  it("takes the lowest level of the target's ladder that accepts what a Total Warfare 'Mech carries: Level Two for a plain one, whatever level the source had", () => {
+    const copy = copyToEdition(under(TW, { rulesLevel: "advanced" }), MR, catalog);
+    expect(copy.record.rulesLevel).toBe("standard");
+    expect(copy.lacks.map((l) => l.what)).not.toContain("Advanced level");
+  });
+  it("lands on Unlimited when the 'Mech carries an item no list of the edition names", () => {
+    const copy = copyToEdition(under(TW, { rulesLevel: "advanced", mounts: [mount("m", "mace-is", "RA", 0)] }), MR, catalog);
+    expect(copy.record.rulesLevel).toBe("unlimited");
+  });
+  it("gives a Level Three 'Mech copied to Total Warfare the lowest level that edition needs for it, not Level Three", () => {
+    const copy = copyToEdition(under(MR, { rulesLevel: "experimental" }), TW, catalog);
+    expect(copy.record.rulesLevel).toBe(lowestLevelFor(copy.record, catalog));
+    expect(copy.record.rulesLevel).not.toBe("experimental");
+  });
+});
+
+describe("an edition whose book marks no levels (the ruleset of Master Rules, Revised with its levels turned off for one run)", () => {
+  // No edition is left that marks no levels (the older ones to come will), so the code path stays covered by turning the levels off and back on.
+  const without = (run: () => void) => {
+    const rules = MASTER_RULES_REVISED_RULES as { levels: unknown };
+    const kept = rules.levels;
+    rules.levels = false;
+    try {
+      run();
+    } finally {
+      rules.levels = kept;
+    }
+  };
+  it("asks nothing of a level, reads every unit as Standard, and says a level above Standard is left off a copy", () => {
+    without(() => {
+      expect(asksLevels(rulesetOf(MR))).toBe(false);
+      expect(fitToEdition(under(MR, { rulesLevel: "advanced" })).rulesLevel).toBe("standard");
+      const copy = copyToEdition(under(TW, { year: null, rulesLevel: "advanced" }), MR, catalog);
+      expect([copy.record.rulesLevel, copy.lacks.map((l) => l.what)]).toEqual(["standard", ["Advanced level"]]);
+    });
+  });
+});

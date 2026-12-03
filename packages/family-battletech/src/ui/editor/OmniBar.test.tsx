@@ -1,5 +1,6 @@
 import { cleanup, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
+import { MASTER_RULES_REVISED_RULES } from "../../data/master-rules";
 import { loadCatalog } from "../../rules/catalog";
 import { gladiator } from "../../rules/fixtures";
 import { mechOmni } from "../../rules/omni";
@@ -17,10 +18,22 @@ describe("The OmniMech comparison table", () => {
     expect(rowLabels()).toContain("Rules level");
     expect(screen.getByRole("table").querySelector("caption")?.textContent).toContain("rules level");
   });
-  it("has neither under an edition that asks no levels", async () => {
+  it("has a rules level row under Master Rules, Revised, which has levels of its own", async () => {
     await view({ ...gladiator(), editionId: "master-rules-revised" });
-    expect(rowLabels()).not.toContain("Rules level");
-    expect(screen.getByRole("table").querySelector("caption")?.textContent).not.toMatch(/level/i);
+    expect(rowLabels()).toContain("Rules level");
+  });
+  it("has neither under an edition whose book marks no levels (the ruleset of Master Rules, Revised with its levels turned off)", async () => {
+    // No edition is left that marks no levels; the older ones to come will, so the code path is kept by turning the levels off for one run.
+    const rules = MASTER_RULES_REVISED_RULES as { levels: unknown };
+    const kept = rules.levels;
+    rules.levels = false;
+    try {
+      await view({ ...gladiator(), editionId: "master-rules-revised" });
+      expect(rowLabels()).not.toContain("Rules level");
+      expect(screen.getByRole("table").querySelector("caption")?.textContent).not.toMatch(/level/i);
+    } finally {
+      rules.levels = kept;
+    }
   });
   it("keeps the 'Mech rows and the Omni factor note", async () => {
     await view(gladiator());

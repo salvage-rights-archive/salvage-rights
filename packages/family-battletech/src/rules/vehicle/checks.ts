@@ -219,7 +219,7 @@ function unavailableReason(row: EquipmentRow, record: VehicleRecord, catalog: Ca
   const level = equipmentLevel(row);
   const phase = equipmentPhase(row, { ...record, unitType: "mech" }, catalog);
   const needs = levelIn(level, phase, row.prototypeLevel);
-  return !levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, needs) ? `needs ${levelRow(needs).label} rules` : "is not available to this unit's tech base, year or era";
+  return !levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, needs) ? `needs ${levelRow(needs, rulesetOf(record.editionId)).label} rules` : "is not available to this unit's tech base, year or era";
 }
 
 const equipmentCheck: VehicleCheck = {
@@ -242,7 +242,7 @@ const equipmentCheck: VehicleCheck = {
       } else {
         if (edition) {
           // An edition with a book of its own builds from that book's list alone, each base keeping to its own equipment; the book keeps some of its items from vehicles (p. 130 and the entries).
-          if (!rowOffered(row, record.editionId)) out.push(finding("equipment", "error", `${name} is not in ${edition.book.name}, so a vehicle built under that book may not use it.`, { where: at, cite: constructionCite(edition.book) }));
+          if (!rowOffered(row, record.editionId, record.rulesLevel)) out.push(finding("equipment", "error", `${name} is not in ${edition.book.name}, so a vehicle built under that book may not use it.`, { where: at, cite: constructionCite(edition.book) }));
           else if (edition.rules.heatSinkField.stems.includes(stemOf(row.id))) out.push(finding("equipment", "error", `${row.name} is counted in the Heat sinks field, not mounted as an item.`, { where: at, cite: { book: edition.book.book, page: edition.rules.heatSinkField.page } }));
           else if (!mountableOn(row, "vehicle")) {
             const barred = edition.rules.mechOnly.find((entry) => entry.stems.includes(stemOf(row.id)));

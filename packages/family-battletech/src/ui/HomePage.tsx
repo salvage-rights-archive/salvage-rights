@@ -229,6 +229,9 @@ export default function HomePage() {
 
   const chooseEdition = async (id: string) => {
     chosenEdition.current = id;
+    // An edition that gives its levels by list (Master Rules, Revised) has levels of its own, whose ids are not the current editions' Experimental and the rest: a new unit starts at the first (Level Two), and so does one
+    // that goes back to a current edition, whatever level the form held.
+    if (rulesetOf(id).rules?.levels === "by-list" || rulesetOf(edition).rules?.levels === "by-list") setDraft((d) => ({ ...d, rulesLevel: "standard" }));
     setEdition(id);
     if (storage) await attempt(STORAGE_WRITE_FAILED, () => storage.setEdition(id));
   };

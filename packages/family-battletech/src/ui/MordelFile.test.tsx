@@ -100,7 +100,7 @@ describe("Importing a Mordel file under Master Rules, Revised", () => {
     });
     await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(STRIDER, "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: "Test Strider TS-1" })).toBeTruthy();
-    expect(screen.queryByLabelText("Rules level")).toBeNull();
+    expect((screen.getByLabelText("Rules level") as HTMLSelectElement).value).toBe("standard"); // the edition has Level Two and Level Three now
     await user.click(screen.getByRole("button", { name: "Save" }));
     await waitFor(async () => {
       expect(await (await openFamilyStorage()).list()).toHaveLength(1);

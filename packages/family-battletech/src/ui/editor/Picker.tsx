@@ -5,7 +5,7 @@ import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { equipmentAvailable, equipmentOutside, equipmentPhase, marked } from "../../rules/availability";
 import { groupOf, groupRank, podMountable } from "../../rules/catalog";
 import type { Catalog, EquipmentRow, GroupKey } from "../../rules/catalog";
-import { DEFAULT_LEVEL, equipmentLevel, levelRow } from "../../rules/levels";
+import { DEFAULT_LEVEL, equipmentLevel, levelRow, levelWords } from "../../rules/levels";
 import type { MechRecord, Mount } from "../../rules/mech";
 import { datesText } from "../../rules/time";
 import { asksLevels, rulesetOf, showEverythingOffered } from "../../data/rulesets";
@@ -87,7 +87,7 @@ export default function Picker({
     const size = facts ? (row.kind === "heat-sink" ? `weight counted with the chassis heat sinks, ${plural(facts.slots, "slot")}` : `${plural(facts.tons, "ton")}, ${plural(facts.slots, "slot")}`) : "weight and slots not known for this 'Mech";
     const parts = gothic ? [size] : [TECH_BASE_NAMES[row.techBase], size];
     const level = equipmentLevel(row);
-    if (asksLevels(ruleset) && level !== "introductory" && level !== DEFAULT_LEVEL) parts.push(`${levelRow(level, ruleset).label} level`);
+    if (asksLevels(ruleset) && level !== "introductory" && level !== DEFAULT_LEVEL) parts.push(levelWords(levelRow(level, ruleset).label));
     // Both dates where the books print both; "prototype" says the unit's time falls between them, so the item needs Experimental rules.
     if (gothic) parts.push(...gothicNotes(row));
     if (row.prototypeYear !== undefined && ruleset.dated) parts.push(datesText(row.prototypeYear, row.availability[0]?.from).toLowerCase() + (equipmentPhase(row, record, catalog) === "prototype" ? ", a prototype in this unit's time" : ""));
@@ -137,7 +137,7 @@ export default function Picker({
           <p>No equipment matches.</p>
         ) : (
           <>
-            <p role="status">{`${plural(total, "item")} in ${plural(groups.length, "group")}${asksLevels(ruleset) ? `, at ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label} level or below` : ""}`}</p>
+            <p role="status">{`${plural(total, "item")} in ${plural(groups.length, "group")}${asksLevels(ruleset) ? `, at ${levelWords(levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label)} or below` : ""}`}</p>
             {groups.map((group, index) => {
               const open = isOpen(group, index);
               const headingId = `${panelId}-${group.id}-h`;

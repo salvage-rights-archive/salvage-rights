@@ -220,11 +220,11 @@ const mountsCheck: Check = (record, catalog, out) => {
       out.push({ check: "item", level: "error", message: rule?.only ? `${name} is for a quad ProtoMech only.` : rule?.not ? `${name} may not be mounted on a quad or a glider ProtoMech.` : `${name} goes on an arm, and a quad has none.`, where, cite: page(own(PROTO_PLACEMENT.cites, mount.equipmentId ?? "") ?? PROTO_PLACEMENT.cite) });
     } else if (book !== undefined && !itemAvailable(row, record, catalog)) {
       // Under the book each tech base keeps to its own equipment (p. 115, and a ProtoMech is Clan, p. 124): an item the book does not list or an Inner Sphere one is an error, not a date.
-      const listed = rowOffered(row, record.editionId);
+      const listed = rowOffered(row, record.editionId, record.rulesLevel);
       out.push({ check: "item", level: "error", message: listed ? `${name} is not Clan technology, and a ProtoMech is built with Clan technology only.` : `${name} is not in the equipment tables of ${book.short}.`, where, cite: bookCite(record, listed ? "chassis" : "equipment", "") });
     } else if (book === undefined && !itemAvailable(row, record, catalog)) {
       const phase = itemPhase(row, record, catalog);
-      const needed = levelRow(itemLevel(row, record, catalog)).label;
+      const needed = levelRow(itemLevel(row, record, catalog), rulesetOf(record.editionId)).label;
       out.push({
         check: "item",
         level: "warning",

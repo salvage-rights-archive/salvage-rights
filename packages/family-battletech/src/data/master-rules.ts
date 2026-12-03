@@ -87,8 +87,9 @@ export interface EditionRules {
   name: string;
   /** Where the book has a 'Mech built from its own list, each base keeping to its own equipment (the page a "not listed" finding cites). */
   constructionPage: number;
-  /** The book marks no rules level on anything (pp. 5-6, 121-123): a thing it lists is allowed, whatever level the record carries. */
-  levels: false;
+  /** false: the book marks no levels and nothing asks for one (a thing it lists is allowed, whatever level the record carries). "by-list": a record has a level, and the level of a thing is the one the
+   * book that lists it gives (`Ruleset.equipment` and `Ruleset.parts`): the Master Rules book is Level Two (p. 6) and Maximum Tech, Revised is Level Three (its p. 6). */
+  levels: false | "by-list";
   /** Each base keeps to its own equipment (p. 115): Inner Sphere technology is never a Clan 'Mech's own, Star League era or not. */
   starLeagueLending: false;
   /** Armor points come from tons by rounding to the nearest point (p. 119), not down. */
@@ -131,7 +132,7 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
   book: "BattleTech Master Rules, Revised Edition",
   name: "Master Rules, Revised",
   constructionPage: 115,
-  levels: false,
+  levels: "by-list",
   starLeagueLending: false,
   armorRounding: "nearest",
   underweight: { level: "error", page: 116 },
@@ -187,7 +188,7 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     myomer: 145,
     stealth: 147,
   },
-  checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech"],
+  checksOff: ["era", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech"],
   cost: MASTER_RULES_REVISED_COST,
   vehicle: {
     // The Vehicle Table (p. 127): Tracked, Wheeled, Hovercraft, Hydrofoil, Displacement Hull, Submarine and VTOL.

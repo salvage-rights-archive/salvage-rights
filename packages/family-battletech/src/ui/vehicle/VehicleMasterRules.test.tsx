@@ -56,12 +56,13 @@ async function pickEdition(user: ReturnType<typeof userEvent.setup>, id = MR) {
 }
 
 describe("the new-unit form under the edition", () => {
-  it("lists the book's seven vehicle types under Vehicles, no WiGE, and asks for no rules level, year or era", async () => {
+  it("lists the book's seven vehicle types under Vehicles, no WiGE, and asks the edition's rules level but no year or era", async () => {
     const user = userEvent.setup();
     const form = await pickEdition(user);
     const group = within(form).getByRole("group", { name: "Vehicles (opens the vehicle editor)" });
     expect([...group.querySelectorAll("option")].map((o) => o.textContent)).toEqual(["Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)"]);
-    for (const label of ["Rules level", "Year", "Era"]) expect(within(form).queryByLabelText(label), label).toBeNull();
+    for (const label of ["Year", "Era"]) expect(within(form).queryByLabelText(label), label).toBeNull();
+    expect(within(form).getByLabelText("Rules level")).toBeTruthy();
   });
 
   it("says where the book builds the type, not TechManual", async () => {
@@ -123,11 +124,12 @@ describe("the new-unit form under the edition", () => {
 });
 
 describe("the vehicle editor under the edition", () => {
-  it("asks for no rules level, year or era, offers Inner Sphere and Clan and the seven types, and says what it was built under", async () => {
+  it("asks the edition's rules level but no year or era, offers Inner Sphere and Clan and the seven types, and says what it was built under", async () => {
     await save(tank());
     openEditor("t1");
     await byId("field-motive");
-    for (const id of ["field-rulesLevel", "field-year", "field-era"]) expect(document.getElementById(id), id).toBeNull();
+    expect(document.getElementById("field-rulesLevel")).not.toBeNull();
+    for (const id of ["field-year", "field-era"]) expect(document.getElementById(id), id).toBeNull();
     expect(optionTexts(await byId("field-techBase"))).toEqual(["Inner Sphere", "Clan"]);
     expect(optionTexts(await byId("field-motive"))).toEqual(["Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)"]);
     expect(screen.getByText("Built under: Master Rules, Revised")).toBeTruthy();
@@ -223,7 +225,7 @@ describe("the vehicle editor under the edition", () => {
     await user.click(await screen.findByRole("button", { name: "Add equipment" }));
     const dialog = await screen.findByRole("dialog");
     expect(within(dialog).queryByLabelText("Show everything")).toBeNull();
-    expect(dialog.textContent).not.toMatch(/ level/);
+    expect(dialog.textContent).not.toMatch(/Level Two level/);
     expect(dialog.textContent).not.toMatch(/Showing what this unit's rules level/);
   });
 
@@ -372,7 +374,6 @@ describe("the shelf and the copy to another edition", () => {
     await user.selectOptions(within(back).getByLabelText("Copy to"), MR);
     expect(within(within(back).getByRole("list", { name: "What Master Rules, Revised does not have" })).getAllByRole("listitem").map((li) => li.textContent)).toEqual([
       "Year and era: The copy leaves it off; Master Rules, Revised dates nothing.",
-      "Advanced level: The copy is Standard; Master Rules, Revised marks no rules levels.",
     ]);
     await user.click(within(back).getByRole("button", { name: "Make the copy" }));
     await waitFor(async () => {
@@ -421,7 +422,7 @@ describe("the shelf and the copy to another edition", () => {
     await screen.findByLabelText("state");
     const entries = await (await openVehicleStorage()).list();
     const copy = entries.flatMap((e) => (e.chassis ? [e.chassis] : [])).find((c) => c.id !== "o1");
-    expect(copy).toMatchObject({ editionId: MR, rulesLevel: "standard", year: null, name: { chassis: "Pod (copy)" }, primaryId: "p" });
+    expect(copy).toMatchObject({ editionId: MR, rulesLevel: "unlimited", year: null, name: { chassis: "Pod (copy)" }, primaryId: "p" }); // the Light PPC is on no list of the edition
     expect(copy?.configurations.map((c) => c.code)).toEqual(["Prime", "A"]);
     expect(copy?.configurations[0]?.mounts.map((m) => m.equipmentId)).toEqual(["light-ppc-is"]);
 
