@@ -91,7 +91,7 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
               <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${page(pages.cost)})`}</li>
               <li>{bv.bv === undefined ? `${label}: the book prints none.` : `${label} ${String(bv.bv)} (${page(pages.bv)})`}</li>
               {(bv.notes ?? []).map((note) => (
-                <li key={note}>{note}</li>
+                <li key={note} className="bt-readout__note">{note}</li>
               ))}
             </ul>
           )}
