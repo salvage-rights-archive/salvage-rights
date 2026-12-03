@@ -168,7 +168,10 @@ type Golden = Record<string, { parts: [number, string]; rows: [number, string]; 
 const GOLDEN: Golden = {
   "total-warfare": { parts: [73, "77dd4b6a9fccd9ad"], rows: [1601, "aa5125c950ebc5d1"], units: [74, "842f71d6115fb94c"] },
   "bcr-tm": { parts: [73, "77dd4b6a9fccd9ad"], rows: [1601, "288694ecaaf6457f"], units: [74, "842f71d6115fb94c"] },
-  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "8aaae74faff6d129"], units: [91, "5d636c8291bf6de1"] },
+  // The units checksum was first taken from the tree at 3cab3b2 (91 lines, 5d636c8291bf6de1). The same sample run at a516340 gave these 89 lines: the two more were a "level" error on the
+  // tripod and on the Land-Air 'Mech (cited to IO:AE, in Advanced's words) that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition
+  // plays, and the level check, now on for the edition, asked the body for TechManual's level and not the list's). Both are gone, and the checksum is a516340's exactly.
+  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "8aaae74faff6d129"], units: [89, "c8fb1762f8ef7a0e"] },
 };
 
 describe("the part overlays, row figures and sample units of the current editions and of Master Rules, Revised at Level Two", () => {
