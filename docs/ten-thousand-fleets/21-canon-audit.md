@@ -2327,3 +2327,42 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 3. Arc's and Cassie's summer.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
+
+## 62. Chapter 86 (Political Theater), checked
+
+20 May 2848, the Astrea Theater at Auctoritas Station. Volume two closes with the court watching the duel it has been arguing about, and the emperor acting on what it shows.
+
+**What it establishes.**
+
+- **The right of impeachment** (`11-` §1). Invoked against a sitting senator and executed immediately, with no vote shown.
+- **The Astrea Theater** (`11-` §3). Built under Empress Astrea Vesper Solaris, in the round, four bars, under two hundred years old.
+- **The *Nusku*** (`12-`). The courier that beats everyone home, and the drive that carries the only copy.
+- **Isla Emonstone and Malik Al-Jahalin-Solaris** (`22-`). The prince's partner at court, and the cousin who names the law.
+- **Wik's production** (`22-`). The edited feeds, the claim of unaltered substance, and the recording of the offer.
+- **The other three at court** (`22-`). Altair staging the reveal, Cordelia reading the room, Orion naming the mine.
+- **An'cet as senator** (`22-`). An election held on a war front, by the emperor's insistence.
+- **Tuk'veer's origin** (`07-`). Torean home-world fruit, carried through the diaspora.
+
+**Matched already, and left alone.** Auctoritas Station (`11-` §3); the Senate (`11-` §1); the Radecki terms (`22-`, ch. 81); Lipień (`11-` §4); the courier (`12-`, ch. 85); the duel's machines and the shield (`07-`, `12-`, chs 80–84); Tuk'veer (`07-`); An'cet (`22-`); Proxima Virginis (`11-`, `17-`).
+
+**Judgement calls.**
+
+1. **The impeachment is recorded as it happens, not as a procedure.** The emperor invokes, the guard acts, a senator is dragged out protesting; nothing shows a vote, a hearing or a defence, so `11-` describes the event and files the procedure as open rather than inventing one.
+2. **The "on your behalf" tension is a split, not a correction.** Ch. 81 has Fletcher Radecki offering marriage "since it isn't him here, and it's just you and I", and ch. 86 has Wik describe the withdrawal offer as made on the senator's behalf. Both are recorded, with the question filed; the docs do not decide which telling is right.
+3. **Karabella stays a variant.** Altair's narration and the feed captions spell it that way; chs 66 onward have Karabela. The docs keep the earlier spelling and note the variant, as `11-` §10 does for other names.
+4. **Isla's "resident" is not a contradiction of later "doctor".** `10-commentary.md` records her as a doctor decorated at ch. 140; ch. 86 has her still in residency in May, which is a progression the cast row now states.
+5. **The shield painted to match is Cassie's addition**, which is consistent with ch. 83's salvaged shield built by Natalie; the docs note the paint and do not revise the provenance.
+6. **Wik's edit is recorded as his claim.** "Every effort has been made not to alter the substance" is quoted as what he tells the court, alongside the offer of raw data.
+7. **The audience's swings are political weather, not canon rules.** The murmurs, cheers and gasps are logged as what the room did, and nothing is inferred about the Senate's arithmetic.
+8. **Tuk'veer's tree is filed with the drink**, in `07-`, rather than opened as a new flora row; it is canon about a beverage the equipment chapter already carries.
+9. **An'cet's election is recorded with the emperor's reason**, because Altair's stated principle — that letting one crisis suspend democracy sets a precedent for seizing power — is the chapter's own explanation.
+10. **The debt is left as a line of dialogue.** "We owe this Sandhurst kid" is Orion's, and Altair's "I suppose that we do" is recorded as an admission rather than as a promise the docs can hold him to.
+
+**Open, and where each one now lives.**
+
+1. Whether the Senate confirms an impeachment — `11-` §10.
+2. Whether the offer was made on the father's behalf — `11-` §10.
+3. The Karabella/Karabela spelling — `11-` §10.
+4. What the debt to Arc becomes — recorded in the log as unstated.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
