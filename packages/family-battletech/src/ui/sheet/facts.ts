@@ -75,6 +75,8 @@ export interface SheetFacts {
   battleValue: string;
   /** Where the Battle Value came from: Mordel gave it, or we worked it out with the default pilot (Gunnery 4, Piloting 5). */
   battleValueFrom: string;
+  /** Under an edition with Level Three rules, when one changes the figure: why the book's unit tables print another (Level Two's), and the short form for the sheet's own line. */
+  battleValueNote?: { full: string; short: string };
   heatSinks: HeatSinkFacts;
   layout: Layout;
   /** What each ammunition slot of the critical table prints, by mount id. */
@@ -182,6 +184,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     ammo,
     battleValue: isBase ? DASH : imported !== undefined ? imported.toLocaleString("en-US") : `${computed?.complete === false ? "at least " : ""}${(computed?.total ?? 0).toLocaleString("en-US")}`,
     battleValueFrom: isBase ? (total === null ? "the base has none" : `the base has none; pod space ${String(Math.round((record.tons - total) * 1000) / 1000)} tons`) : imported !== undefined ? (record.source?.kind === "book" ? "as printed on the sheet" : "mordel.net") : "calculated, pilot 4/5",
+    ...(computed?.levelThreeNote === undefined || computed.levelTwoTotal === undefined ? {} : { battleValueNote: { full: computed.levelThreeNote, short: `At Level Two ${computed.levelTwoTotal.toLocaleString("en-US")}` } }),
     heatSinks: {
       line: `${label} Heat Sinks: ${counts} (${dissipation})`,
       summary: `${label}, ${counts} (${dissipation})`,
