@@ -151,6 +151,12 @@ on stolen parts — it is what Beecher Red Crest cut apart over the *Adversity*,
 economical repair when Autenrieth-Fujita gives her a matte black YF-4 Megaera prototype built around her own combat
 recordings (chs. 5, 19).
 
+**Arc means to hunt her, and says so.** Ch. 90 is the only place the intention is stated outright, at his
+sister's grave: Iceni tells him the odds of being posted to that particular hunt are astronomical and that
+pirates do not live long, so "statistically, she's likely to be dead" before he graduates — and he answers
+"Not this one. She got away from Beecher Red Crest. She'll still be there." Two and a half years is the
+earliest anyone puts on him acting on it (ch. 90).
+
 What they would field:
 
 | Formation | Core | Role | Profile |
@@ -294,7 +300,12 @@ must be recorded and carried back).
    the §7 frame; the captured ch. 78 is Arc's disciplinary hearing, so both citations are removed rather than
    guessed at. The chapter that shows the extraction has still to be identified.
 
+13. **Does Arc's hunt for the Black Queen ever happen?** Ch. 90 states the intention — a Kestrel, space, "and
+   sooner or later…" — and ch. 42 has her alive and delivering data to Autenrieth-Fujita, so Iceni's
+   "statistically she's likely to be dead" is an inference and not a fact. Nothing shows him chasing her, and he
+   puts himself two and a half years short of being able to.
+
 ## 9. Chapter index
 
 Na'xir: 18, 55, 56, 93, 95, 99, 107, 112, 117, 139. Death root and the Snarl: 102, 128, 130. The entity: 116,
-121, 129, 130, 132. Singularity and pirates: 19, 22, 42, 65, 139. Black Raptor: 45, 97.
+121, 129, 130, 132. Singularity and pirates: 19, 22, 42, 65, 90, 139. Black Raptor: 45, 97.

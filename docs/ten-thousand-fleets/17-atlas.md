@@ -69,7 +69,7 @@ distances are real.
 | Hyperborea | Kepler-186 | 579 ly | Hyperborea V | |
 | Ranarsalr | Kepler-1652 | 822 ly | Ranarsalr I | RHI |
 | Gaia | Kepler-1229 | 875 ly | Gaia I | |
-| Zurah | Kepler-62 | 982 ly | Zurah IV, V | silk trade; ch. 87's "three hundred and one parsecs from the core worlds" is the same distance |
+| Zurah | Kepler-62 | 982 ly | Zurah IV, V | silk trade; ch. 87's "three hundred and one parsecs from the core worlds" is the same distance; **Zurah V reaches orbit by Lofstrom loop rather than an elevator** (ch. 90) |
 | Senja | Kepler-442 | 1,196 ly | Senja I | Indonesian; the far edge |
 
 Three entries are marked `proposal`: Luna's sensor net, Wai's Anchorage at Ha'veth, and the Sabran seat on Teegarden b.

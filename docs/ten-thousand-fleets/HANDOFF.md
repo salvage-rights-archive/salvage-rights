@@ -211,6 +211,11 @@ notice, and do not add an open-source licence to that package.
 - Do not change the credits without a written instruction from David Niemitz and the Salvage Rights Archive Team.
 - The AV-stress rule (a non-penetrating hit lowers AV by 1) is a deliberate design choice, not an accident. If
   playtest shows armour stripping too fast, tune the rate rather than removing the AP/AV gate.
+- **The docs under `docs/ten-thousand-fleets/` mix line endings.** Most are CRLF, but `14-`, `15-`, `16-` and
+  `17-`, `species/torean.md`, `species/README.md`, `HANDOFF.md`, `README.md` and `canon-intake.md` are bare LF. An
+  anchor written with `\r\n` in it silently matches nothing on an LF file — it cost a failed edit on
+  `14-reaction-and-morale.md` in the ch. 89 sweep. Read and write with `newline=''`, take the separator from the
+  file itself, and check `text.replace('\r\n', '').count('\n')` before splitting on lines.
 - The public build is an aggregate of separately licensed families. Do not describe the whole site as
   "open source", and do not imply official affiliation with BattleTech or its owners.
 
