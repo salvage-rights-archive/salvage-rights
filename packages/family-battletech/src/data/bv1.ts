@@ -300,3 +300,41 @@ export function protoLauncherBv(kind: string, tubes: number): { bv: number; ammo
 /** A ProtoMech Defensive Battle Rating adds its armor factor once, half its internal structure points and its tonnage, with no Vehicle Type Modifier, and its Defensive Movement Factor is 0.1 higher
  * (pp. 154, 156). The skill multiplier reads the table column 5 for every ProtoMech, whose pilot has no Piloting Skill (p. 158). */
 export const PROTO_DEFENSIVE = { page: 156, armorFactor: 1, structureFactor: 0.5, tonnage: 1, movementBonus: 0.1, skillColumn: 5, skillPage: 158 };
+
+// ---------------------------------------------------------------------------------------------------------------------------------
+// Infantry and battle armor (p. 155, the Infantry Battle Values table; the rule text p. 156; the skill multipliers p. 158)
+// ---------------------------------------------------------------------------------------------------------------------------------
+export interface Bv1UnitRow {
+  /** The figure printed under "BV" (a platoon not trained against 'Mechs). A suit has one printed figure, whichever column it is in: our reading of audit D 2.1, the six suits with a plain figure being the six the text bars from leg and swarm attacks. */
+  bv?: number;
+  /** The figure printed under the anti-'Mech trained column (a platoon). */
+  antiMech?: number;
+}
+/** The Infantry Battle Values table. The figures are for a standard Clan Point of 5 or an Inner Sphere squad of 4; another size is scaled in proportion (p. 156). Infantry have no Piloting Skill, so the skill
+ * multiplier reads the table's column 5 (p. 158). A platoon is keyed by its entry id, a suit by `suit:option` or, where the book prints one figure for the suit, by the suit's id; the Gray Death Light Scout's
+ * options share two rows (`rifle-flamer`, `laser-srm`). The Cavalier, Raiden and Gray Death Standard have no row: the book prints no Battle Value for them. The infantry LRM rows are cut by the errata. */
+export const BV1_UNITS: { page: number; scalePage: number; skillColumn: number; platoons: Record<string, Bv1UnitRow>; suits: Record<string, Bv1UnitRow> } = {
+  page: 155,
+  scalePage: 156,
+  skillColumn: 5,
+  platoons: {
+    "foot-rifle": { bv: 23, antiMech: 32 }, "foot-machine-gun": { bv: 31, antiMech: 47 }, "foot-flamer": { bv: 28, antiMech: 41 }, "foot-laser": { bv: 37, antiMech: 60 }, "foot-srm": { bv: 60, antiMech: 60 },
+    "motorized-rifle": { bv: 28, antiMech: 42 }, "motorized-machine-gun": { bv: 39, antiMech: 63 }, "motorized-flamer": { bv: 35, antiMech: 54 }, "motorized-laser": { bv: 42, antiMech: 70 }, "motorized-srm": { bv: 70, antiMech: 70 },
+    "jump-rifle": { bv: 29, antiMech: 46 }, "jump-machine-gun": { bv: 37, antiMech: 62 }, "jump-flamer": { bv: 32, antiMech: 51 }, "jump-laser": { bv: 41, antiMech: 71 }, "jump-srm": { bv: 71, antiMech: 71 },
+  },
+  suits: {
+    "elemental:flamer": { bv: 245 }, "elemental:machine-gun": { bv: 234 }, "elemental:small-laser": { bv: 279 },
+    gnome: { bv: 360 }, salamander: { bv: 247 }, sylph: { bv: 211 }, undine: { bv: 168 },
+    "standard-is:flamer": { bv: 150 }, "standard-is:machine-gun": { bv: 141 }, "standard-is:small-laser": { bv: 177 }, "standard-is:srm": { bv: 132 },
+    "achileus:flamer": { bv: 88 }, "achileus:machine-gun": { bv: 86 }, "achileus:small-laser": { bv: 95 },
+    "fa-shih:flamer": { bv: 87 }, "fa-shih:machine-gun": { bv: 85 }, "fa-shih:small-laser": { bv: 94 }, "fa-shih:tag": { bv: 75 },
+    "fenrir:medium-pulse-laser": { bv: 222 }, "fenrir:small-pulse-lasers": { bv: 138 }, "fenrir:small-lasers": { bv: 148 }, "fenrir:machine-guns": { bv: 106 }, "fenrir:srm-4": { bv: 166 },
+    "gray-death-light-scout:rifle-flamer": { bv: 63 }, "gray-death-light-scout:machine-gun": { bv: 65 }, "gray-death-light-scout:laser-srm": { bv: 74 },
+    "infiltrator-stealth": { bv: 60 }, "infiltrator-mk-ii": { bv: 121 },
+    "kage:flamer": { bv: 79 }, "kage:machine-gun": { bv: 77 }, "kage:small-laser": { bv: 88 }, "kage:tag": { bv: 63 },
+    kanazuchi: { bv: 251 },
+    "longinus:flamer": { bv: 168 }, "longinus:machine-gun": { bv: 159 }, "longinus:small-laser": { bv: 195 },
+    "purifier:er-small-laser": { bv: 184 }, "purifier:narc": { bv: 89 }, "purifier:tag": { bv: 70 },
+    sloth: { bv: 109 },
+  },
+};
