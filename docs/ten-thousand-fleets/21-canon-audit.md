@@ -3157,3 +3157,98 @@ keeps it from the scientists. The chapter never says they are dead, and the resc
 5. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8 (carried).
 
 6. Whether Cassie's room moved — `12-` §8 (carried).
+
+## 77. Chapter 101 (Muster), checked
+
+22 August 2848, Academy Hill, Vidako. C'rise's message across the jungle at 04:35, the commandant's alert,
+and the ad-hoc platoon standing on the tarmac by first light. Rain's POV.
+
+**What it establishes.**
+
+- **The Muster platoon** (`12-` §3). Four named squads, the machine mix, the sixteen-hangar lift, and Vee's
+force chart with the commandant's one constraint on it.
+
+- **Threat condition Alpha** (`12-` §6). The academy's alert state, called from the commandant's office,
+with the klaxon, the recorded announcement and the tablet notice.
+
+- **Acting command** (`11-` §5). Marlowe hands Academy Hill to Lieutenant Kekoa and takes Libby as her XO,
+with a debrief on her return.
+
+- **Lizzie** (`19-` §6). Vee's AI, named in passing as the one that sends the notes — another of the cadets' AIs on the page, and the first mention of Vee's.
+
+- **Whisper's log** (`19-` §4). The telepathic message recorded as evidence and quoted back in the office,
+and the neuron reading that goes with it.
+
+- **The relay at range** (`species/leshii.md` §3). C'rise reaching Rain from the Snarl: the pain, her own
+apology, and coordinates delivered as light.
+
+- **Feathers, and custom** (`species/torean.md`, `species/alukan.md`). Vee sleeping without a nightshirt,
+and Whisper on Rain's refusal of her people's mating practices.
+
+- **Two figures, taken again** (`02-`, `07-` §2). The pilot's height above the ground as fourteen metres
+rather than sixteen, and the Revenant Wolf as "nearly double the mass of a Tyro".
+
+- **Milla's absence** (`11-` §10, `22-` §2). Three days, an escort by military police, and no return to the
+dormitory or to class.
+
+**Matched already, and left alone.** The Revenant Wolf (`07-` §2, `12-` §5, ch. 80); the chassis mix and
+their tonnages (`02-`, `07-` §2); the Broadleaf 30 mm rotary and the Thermic Labs gun (`07-` §2); Sakers as
+'Mech lift (`12-` §4); Amarok (`11-` §7, `19-` §6, already citing 101); Whisper (`19-` §6); Libby and Kekoa
+as officers (`11-` §5, `22-` §1); Milla's quarantine (`11-` §10, already open); C'rise's telepathy as an
+EMP-proof network (`species/leshii.md` §3, already citing 101); Tycho Hall, room 207 and the third floor
+(`12-` §6); Academy Hill and its tarmac (`12-` §6).
+
+**Judgement calls.**
+
+1. **The sixteen is arithmetic, and it is marked as arithmetic.** The chapter never says "sixteen 'Mechs":
+it enumerates nine Tyros, three Outriders, two Janissaries, one Culverin and the Wolf, opens sixteen hangars
+and puts a Saker under each machine. The sum and the lift agree, which is why `12-` states the count — and
+states it as a sum of the enumeration rather than as a figure the chapter gives, on the same rule that keeps
+the fleet's 750 as inference.
+
+2. **The Tyro's height is now a split, not a correction.** Ch. 24 has a cadet looking down "from a height of
+approximately sixteen meters"; ch. 101 has the connected point of view "fourteen meters above the floor of
+the hangar". Both are the same measurement, so `02-` keeps both with the difference named, and the tables
+keep sixteen. Choosing one would be the sweep normalising a narration difference.
+
+3. **Nothing is invented around Alpha.** The alert ladder has exactly one rung in the capture — threat
+condition Alpha, with no Bravo, Charlie or lower state named anywhere — so `12-` records the state, the
+klaxon and the notice, and says nothing about what a lower condition would be.
+
+4. **Kekoa's command is a delegation, not a promotion.** "Transferring command of the academy to Lieutenant
+Kekoa until my return" is an acting appointment with a debrief attached, and `11-` §5 records it as such
+beside the rank ladder rather than entering him as commandant.
+
+5. **Lizzie is recorded for what the chapter shows and no more.** She exists as the AI whose notes go to
+Marlowe and Libby. Whether she is a personal AI on the Whisper pattern, or something else, is not stated, so
+`19-` §6 gives the name and the one job.
+
+6. **Milla gets no diagnosis and no closure.** Ch. 101 adds a second account of the same afternoon —
+military police before curfew, where ch. 98 has Doctor Seung collecting her — and both are kept, the open
+item is extended rather than answered, and no reading of the rash is offered.
+
+7. **The Revenant Wolf's mass is the prose's reading.** "Nearly double the mass of a Tyro" is a shade under
+seventy tonnes against the sheet's sixty. It is a loose comparison in a character's head rather than a
+specification, so `07-` names the gap and leaves the stat line alone.
+
+8. **The date boundary is recorded, not resolved.** Ch. 100 is headed 21 August and its night run ends at
+the dawn ch. 101 is dated 22 August; the two headers stand, and this entry takes 04:35 on the 22nd as the
+muster's clock because that is the chapter's own.
+
+**Open, and where it now lives.**
+
+1. The Muster platoon's unnamed pilots — `12-` §8 (new): eleven of sixteen are named.
+
+2. What Milla Cieszyński caught on K2-155d — `11-` §10 (carried, and now with ch. 101's escort).
+
+3. Whether Amity Vogel went back to K2-155d — `11-` §10 (carried).
+
+4. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+5. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+6. Can death root crush a sealed 'Mech — `06-` §8 (carried from ch. 100).
+
+7. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8 (carried).
+
+8. Whether Cassie's room moved — `12-` §8 (carried).

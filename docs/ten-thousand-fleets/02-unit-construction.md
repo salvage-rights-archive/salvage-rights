@@ -9,7 +9,7 @@ same mass budget, whether it walks, rolls, flies, or burns for the outer system.
 
 The workbook already builds 'Mechs this way, and chapter 24 confirms the two figures a reader can check from the
 cockpit: the Tyro stands on feet "built sturdy enough to support thirty-five tons", and a cadet in the pod looks
-down on the world "from a height of approximately sixteen meters". A T-3 Tyro is 35 tonnes, 16 m tall, carries four light
+down on the world "from a height of approximately sixteen meters". Ch. 101 takes the same measurement again and puts it two metres lower, "fourteen meters above the floor of the hangar" when Rain connects to unit forty-four; the two are recorded side by side and the sixteen metres stays the figure the tables use. A T-3 Tyro is 35 tonnes, 16 m tall, carries four light
 hardpoints, two autocannon, two light lasers, four solid-state batteries, and RSiNC light armour. An Outrider stands eighteen metres, about two metres taller than a Tyro (ch. 97), on integrated fuel tanks and vectoring nozzles. A
 Culverin is 70 tonnes and a Kestrel is 80 tonnes, with eight battery packs and eight tonnes of
 thruster fuel. Mass explains why a Culverin cannot carry a Kestrel's thruster package, and why a

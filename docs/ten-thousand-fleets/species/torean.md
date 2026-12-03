@@ -33,6 +33,8 @@ Bird-descended, not mammalian, and the story is precise about what that changes:
 - **Feathers.** A feathered crest on the head and feathers running down the arms, which is why cadet uniforms are
   cut off at the shoulder for them (ch. 8). Plumage colour varies widely — cerulean, peacock green and blue,
   blue-green, white with a red streak, or the black-and-white of Professor Void Skimmer (ch. 3, 54, 97, 138).
+  Ch. 101 has Vee sleeping in no nightshirt, so that a friend's hug is "feathers and bare skin" — the arms,
+  not only the crest, and nothing a Torean thinks twice about.
 - **Crest as display.** The crest flares when excited, ruffles when angry, droops when tired or sad, and twitches
   with irritation (ch. 3, 8, 81, 10). Cassie learns to read it well enough to call it fluency in Torean body
   language (ch. 81).
