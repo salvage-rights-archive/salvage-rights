@@ -3353,3 +3353,113 @@ filed.
 8. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8 (carried).
 
 9. Whether Cassie's room moved — `12-` §8 (carried).
+
+## 79. Chapter 103 (A Question of Sentience), checked
+
+21 August 2848, the Snarl, Vidako — the same date as chs 100 and 102, and the clear-up after the rescue.
+Arc's POV.
+
+**What it establishes.**
+
+- **The force chart, completed** (`12-` §1). A 'Mech as a three-man cell, twelve marines to a squad, no
+mixing below company level, and at company level 'Mechs with infantry, grav-tanks and Sakers — plus wings
+and carrier battle groups in space.
+
+- **The Muster platoon, counted** (`12-` §3). A full-strength platoon is sixteen by fleet standard; Marlowe
+brings none of her marines, comes down on thrusters and drop packs, and keeps the Culverin thirty klicks out
+on a bluff.
+
+- **"Bad News Sandhurst"** (`12-` §3). Kievit's proposal, recorded as a proposal: the sweep's first attempt
+at a call sign for Arc.
+
+- **The rhizome and the epiphyte** (`06-` §2, `13-`). How the colony spreads and how it climbs, which is the
+canon answer to why the Snarl is so hard to clear.
+
+- **Mature colonies** (`06-` §2, `13-`). The older, larger colonies react and hunt; the ones nearer the city
+are juvenile — and nobody had taken a mature root node before this expedition.
+
+- **The root node** (`06-` §2, `13-`). The extraction is the wound that explains ch. 102: C'rise's "you
+ripped out one of its eyes", and the node left behind in the Snarl.
+
+- **Sixteen against four** (`06-` §2). "Devastated so thoroughly by sixteen" — the platoon's work on the
+organism that had run a squad off, with the caveats the chapter itself gives (fresh, fully loaded, half of
+it heavier).
+
+- **Sentience, officially** (`06-` §2, `11-` §4). A recommendation to Townshend for re-evaluation with a
+LeShaii consultant and a request to him and Montalban for a ban on experimentation and harvesting.
+
+- **The Culverin's thirty klicks** (`07-` §9, `02-`). Fire support kept far from the fighting, against a gun
+that reaches 18 km; and a second, independent figure for its mass.
+
+- **The legal line on telepathy** (`species/leshii.md` §3). Passive receiving is allowed and digging is not,
+stated in the field by Cassie and then used by the commandant.
+
+- **C'rise's instinct** (`species/leshii.md` §3). The wave is untrained self-defence, not a technique, and
+she apologises for it.
+
+- **The cast, extended** (`22-`, `11-` §4). Tecuatl's confession, Marlowe's field authority, Arc's
+mech-envy, de Ligne as the bluff, Seung's team cutting the trucks open, Townshend's rank split.
+
+**Matched already, and left alone.** The force structure's core (`12-` §1, already citing ch. 103 for the
+platoon, the cell and the wing); Tecuatl's name and title (`22-`); the psycher-ink and the octopus
+(`species/leshii.md` §3, already citing ch. 103); the Culverin's 70 t (`02-`, `21-`); the Revenant Wolf and
+the drop pack (`07-` §2); Seung and the corpsmen (`22-`); Marlowe as commandant and Townshend as
+superintendent (`22-`).
+
+**Judgement calls.**
+
+1. **The force chart is the chapter's, not ours.** `12-` §1 already carried squad, platoon, cell and wing
+from ch. 103 — the sweep confirms it rather than adding it — so the only new writing there is the company
+level and the space wing, which the doc had not taken from the passage.
+
+2. **"Full-strength" is a standard, not a count invented for the scene.** Ch. 101 draws sixteen machines on
+the tarmac; ch. 103 supplies the term that makes them a standard platoon rather than a lucky number, and the
+Muster row now carries both.
+
+3. **The Culverin's thirty klicks is posture, not range.** The workbook's 127 mm reaches 18 km, and a
+fire-support machine 30 km out could not shoot the fight it was supporting. The chapter never has it fire,
+and the distance is what the promise to Doctor Seung bought — stay far in the rear — so the record keeps 18
+km as the gun's reach and notes the placement as a deployment question. Nothing is restatted.
+
+4. **"Bad News Sandhurst" is a proposal.** Kievit offers it and nobody uses it again in the chapter; the
+record calls it the first call sign offered to Arc and does not promote it. The author's own cast note,
+which speculates whether it will stick, is a dramatis-personae annotation and is not added.
+
+5. **Townshend's rank is split inside one chapter.** Marlowe says she must report to "Admiral Townshend" and
+then recommends to "Rear Admiral Townshend"; the cast row says so and keeps Rear Admiral, which is what chs
+53 and 101 give.
+
+6. **Lady Ren's ownership is not settled here, and the docs now say so.** Ch. 103 has Arc speak of the
+machine as one he could have been piloting; `12-` §7 has it as a Sabran refit that will go back to Vidako
+with Cassie; `11-` §4 has it as Marlowe's heavy at ch. 112. Three readings, one machine, and ch. 112 is not
+yet swept — filed open in `12-` §8 rather than decided.
+
+7. **Tecuatl's biology goes to the threat doc, not a bestiary rewrite.** Rhizome, epiphyte, mature colonies
+and the root node all describe the same organism chs 100 and 102 already stat; `13-` and `06-` record the
+behaviour and the numbers stay as they were.
+
+8. **The sentience question is a policy, not a stat.** It is recorded where the docs keep policy (`11-` §4)
+and where they keep threats (`06-` §2), with the open question in `06-` §8. No intelligence rating is
+invented from a recommendation that no chapter says was acted on.
+
+**Open, and where it now lives.**
+
+1. Is death root sentient, and does the ban hold — `06-` §8 (new).
+
+2. Who flies Lady Ren, and for whom — `12-` §8 (new).
+
+3. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+4. What Milla Cieszyński caught on K2-155d — `11-` §10 (carried).
+
+5. Whether Amity Vogel went back to K2-155d — `11-` §10 (carried).
+
+6. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+7. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+8. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+9. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8 (carried).
+
+10. Whether Cassie's room moved — `12-` §8 (carried).

@@ -334,6 +334,10 @@ not proof.
 - **No separate points cost for support weapons.** Construction charges their mass, not their scarcity; a mortar and
   a machine gun are equally available to any stand.
 - **No counter-battery or ammunition-supply rule.** The battery budget is the placeholder.
+- **The Culverin's fire-support distance (ch. 103).** De Ligne's Culverin sits "a full thirty klicks away, on
+  top of a high bluff" as the platoon's fire support, where this record's 127 mm reaches 18 km. The chapter never
+  has it fire, and the placement reads as the distance from the fighting she promised Doctor Seung rather than a
+  firing position, so the gun's reach stays 18 km and the thirty klicks is recorded as posture.
 - **The Karabela's missile load is a split, not a gap in canon.** Ch. 66 gives the machine lasers for autocannons, **MIRV** racks and RSiNC plate; the workbook's `fs3-kestrel-k` carries 32 SRMs and vectoring thrusters instead. Nothing here is restatted until the equipment pass rules; both readings are live, including the possibility that the workbook entry is a different build under the same letter.
 
 

@@ -156,6 +156,27 @@ roots work together to trap their prey". Ch. 100 is the behaviour: a root loops 
 "didn't fall so much as it recoiled, like a wounded animal"; and cutting three knots of root at once makes
 "every viny whip within fifty meters jerked at once, as if from pain, and then lash toward the mechs that had
 hurt them".
+- **It grows like bamboo and climbs like a fig.** Ch. 103 is the biology, given by the man who knows it best:
+  death root spreads by **rhizomes**, "like Terran bamboo", running beneath the jungle floor and sending up
+  shoots, which is how a colony takes ground so fast; and it also behaves like an **epiphyte**, "like some types
+  of figs that can climb along other trees, rock faces, or structures and drop roots down to the ground", which
+  is why it is so hard to eliminate. Both habits are in `13-flora-and-fauna.md`.
+- **Only the mature colonies hunt.** "They're all juvenile colonies" nearer the city, Tecuatl says, and no one
+  had ever recovered a mature root node until this expedition. The older, larger colonies "behave more like
+  animals than the type of plants we're used to… They react to threats. They hunt prey." The Snarl "mostly
+  ignored" the team until the node came out.
+- **A root node is worth an eye.** Cutting one out is what turned the Snarl from indifferent to homicidal, and
+  C'rise's reading of the frenzy is the chapter's: "You basically dug into the ground and ripped out one of its
+  eyes." The node stayed in the Snarl when the team left, by the commandant's order, and what a colony does
+  without one is not stated.
+- **Sixteen do in minutes what four could not do at all.** The relief platoon burned the growth back and cleared
+  the ground while Arc watched — "jarring to see the organism which had put four mechs on the run devastated so
+  thoroughly by sixteen" — and though the platoon came in fresh and fully loaded, almost half its machines
+  out-tonned the Tyros, the single Culverin weighing as much as two of them.
+- **Sentience is now an official question.** Tecuatl's position is that it "isn't sapient… It is, whatever
+  anomalous behavior it displays, still a plant"; the commandant's is that the species should be re-evaluated by
+  imperial scientists "with at least one LeShaii consultant, for sentience", with all experimentation and
+  harvesting forbidden until then. Filed open in §8; the policy is in `11-` §4.
 - **Whether it can crush a sealed 'Mech is unsettled.** Kievit's official answer is no: it will break a bone
 and crush a ribcage on a pilot outside the cockpit, and there are "plenty of confirmed deaths on the record
 from that". The story that goes with it — a rusted hulk "all overgrown by death root", "arms torn off,
@@ -411,9 +432,15 @@ must be recorded and carried back).
 17. **Does the colony feel fear, or only react to a stimulus** (ch. 102)? The psychic wave left every tendril
     limp and had the roots recoiling "as if burned", which is either an animal emotion or an organism
     answering one, and the chapter does not say which. Arc is explicit that he "wouldn't have thought" it could
-    feel fear at all. `06-` §2 records the effect; the question stays here.
+        `06-` §2 records the effect; the question stays here.
+
+18. **Is death root sentient, and does the ban hold** (ch. 103)? Marlowe means to ask Rear Admiral Townshend
+    and Duke Montalban to forbid all experimentation on and harvesting of death root colonies until imperial
+    scientists — with a LeShaii consultant — have re-evaluated the species "for sentience". Nothing in the
+    capture says whether either agrees, or what a finding either way would mean for Medisynth's samples. The
+    root node itself stayed in the Snarl, and no chapter says what the colony does without it.
 
 ## 9. Chapter index
 
-Na'xir: 18, 55, 56, 93, 95, 99, 107, 112, 117, 139. Death root and the Snarl: 100, 102, 128, 130. The entity: 116,
+Na'xir: 18, 55, 56, 93, 95, 99, 107, 112, 117, 139. Death root and the Snarl: 100, 102, 103, 128, 130. The entity: 116,
 121, 129, 130, 132. Singularity and pirates: 19, 22, 42, 65, 90, 139. Black Raptor: 45, 97.
