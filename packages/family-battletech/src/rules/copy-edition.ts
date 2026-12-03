@@ -38,7 +38,21 @@ export const copyName = (name: string): string => (name.trim() === "" ? "(copy)"
 export const copyTargets = (editionId: string, family: string): Edition[] => offeredEditions().filter((edition) => edition.id !== editionId && buildsUnitType(edition.id, family));
 
 /** How the target edition names itself in a sentence. */
-const targetName = (targetEditionId: string): string => rulesetOf(targetEditionId).rules?.name ?? editionName(targetEditionId);
+export const targetName = (targetEditionId: string): string => rulesetOf(targetEditionId).rules?.name ?? editionName(targetEditionId);
+
+/** What a copy leaves off because the target has no use for it: the year and the era where it names none, and a level above Standard where it asks none. Any family's record. */
+export function datingLacks(unit: { year?: number | null; era?: string; rulesLevel?: MechRecord["rulesLevel"] }, targetEditionId: string): Lack[] {
+  const target = rulesetOf(targetEditionId);
+  const name = targetName(targetEditionId);
+  const out: Lack[] = [];
+  if (!namesEras(target) && (unit.year != null || unit.era !== undefined)) {
+    out.push({ what: unit.year != null && unit.era !== undefined ? "Year and era" : unit.year != null ? "Year" : "Era", why: `The copy leaves it off; ${name} dates nothing.` });
+  }
+  if (!asksLevels(target) && unit.rulesLevel !== undefined && levelAtLeast(unit.rulesLevel, "advanced")) {
+    out.push({ what: `${levelRow(unit.rulesLevel).label} level`, why: `The copy is Standard; ${name} marks no rules levels.` });
+  }
+  return out;
+}
 
 type PartTable = { types: Record<string, { name: string; techBase?: string }> };
 
@@ -73,12 +87,7 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
   if (patchworkActive(record) && !partListed("option", "patchwork", target)) add("Patchwork armor");
   if (record.frankenmech !== undefined && !partListed("option", "frankenmech", target)) add("The FrankenMech option");
   // What the copy leaves off because the target has no use for it: the year and the era where it names none, and a level above Standard where it asks none.
-  if (!namesEras(target) && (record.year != null || record.era !== undefined)) {
-    add(record.year != null && record.era !== undefined ? "Year and era" : record.year != null ? "Year" : "Era", `The copy leaves it off; ${name} dates nothing.`);
-  }
-  if (!asksLevels(target) && record.rulesLevel !== undefined && levelAtLeast(record.rulesLevel, "advanced")) {
-    add(`${levelRow(record.rulesLevel).label} level`, `The copy is Standard; ${name} marks no rules levels.`);
-  }
+  for (const lack of datingLacks(record, targetEditionId)) add(lack.what, lack.why);
   // The chassis parts (and every armor type a patchwork uses, and every heat sink group).
   const used: [string, PartTable, string, string][] = [
     ["structure", STRUCTURE_TYPES, "structure", record.chassis.structure],
@@ -135,13 +144,13 @@ export function fitToEdition<T extends Fittable>(unit: T): T {
 
 /** What the copy does not carry of the source's own claims: the OFFICIAL mark is the player's statement about that design and does not follow a copy, and the import baseline (what
  * "changed since import" compares with) is the design as imported, which the copy no longer is. The source's own figures stay. */
-export function unclaim(unit: { official?: MechRecord["official"]; source?: MechRecord["source"] }): void {
+export function unclaim(unit: { official?: unknown; source?: { baseline?: unknown } }): void {
   delete unit.official;
   if (unit.source) delete unit.source.baseline;
 }
 
 /** Whether the target dates its equipment, asks a year above Introductory, and the copy has none: said as a lack so the player sets one. */
-function yearLack(unit: { year: number | null; rulesLevel?: MechRecord["rulesLevel"] }, targetEditionId: string): Lack[] {
+export function yearLack(unit: { year: number | null; rulesLevel?: MechRecord["rulesLevel"] }, targetEditionId: string): Lack[] {
   const target = rulesetOf(targetEditionId);
   if (!target.dated || unit.year !== null || unit.rulesLevel === undefined || !levelAtLeast(unit.rulesLevel, "standard")) return [];
   return [{ what: "A year", why: `${targetName(targetEditionId)} dates its equipment, and this unit has no year; choose one in the editor.` }];

@@ -9,7 +9,7 @@
 import { OMNI_TECHNOLOGY } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
 import { DEFAULT_EDITION } from "../../data/editions";
-import { rowOffered, rulesetOf } from "../../data/rulesets";
+import { rulesetOf } from "../../data/rulesets";
 import { OMNI_VEHICLE_FIGURES, motiveOf } from "../../data/vehicle";
 import { podMountable } from "../catalog";
 import type { Catalog } from "../catalog";
@@ -20,7 +20,9 @@ import { BASE, chassisFindings, configurationTitle, isChassis, omniLinkOf } from
 import type { Allowed, ChassisCore, ConfigurationCore, OmniFamily, OmniLinkCore } from "../omni-core";
 import { phaseIn, windowOf } from "../time";
 import { tidy } from "../walk";
+import type { Lack } from "../copy-edition";
 import { checkVehicle } from "./checks";
+import { vehicleLacks } from "./copy";
 import { itemFacts, newVehicleRecord, rowOf, slotTally, turretTons, vehicleTally, withDefaults } from "./vehicle";
 import type { NewVehicleFields, VehicleMount, VehicleRecord } from "./vehicle";
 
@@ -233,17 +235,7 @@ export function vehicleAllowed(record: Pick<VehicleRecord, "motive" | "editionId
   return { ok: true };
 }
 
-/** What the target edition does not have of a vehicle: the items its list leaves out. (The copy of a vehicle between editions is master-rules-plan-6, Task 4; this is the part a chassis needs.) */
-function lacksOf(record: VehicleRecord, target: string, catalog: Catalog): string[] {
-  const names: string[] = [];
-  for (const m of record.mounts) {
-    const row = rowOf(m, record, catalog);
-    if (row !== undefined && !rowOffered(row, target)) names.push(row.name);
-  }
-  return [...new Set(names)];
-}
-
-export const vehicleOmni: OmniFamily<VehicleRecord, VehicleChassis> = {
+export const vehicleOmni: OmniFamily<VehicleRecord, VehicleChassis, Lack> = {
   label: "OmniVehicle",
   resolve,
   applyBaseEdit,
@@ -253,7 +245,8 @@ export const vehicleOmni: OmniFamily<VehicleRecord, VehicleChassis> = {
   allowed: vehicleAllowed,
   // Wrapped, not passed by name: these modules import each other, so the bindings may not be ready when this object is made.
   check: (record, catalog) => checkVehicle(record, catalog),
-  lacksOf: (record, target, catalog) => lacksOf(record, target, catalog),
+  // Everything the target lacks: motive type, tech base, an Omni build, engine, armor and items (rules/vehicle/copy.ts).
+  lacksOf: (record, target, catalog) => vehicleLacks(record, target, catalog),
   alternateCite: (editionId) => (rulesetOf(editionId).rules?.omni?.alternateRequired === false ? undefined : tm(FIGURES.pages.alternate)),
 };
 
@@ -261,11 +254,13 @@ export const vehicleOmni: OmniFamily<VehicleRecord, VehicleChassis> = {
 // Pod space and the turret
 // ---------------------------------------------------------------------------------------------------------------
 
+/** What a turret of a fixed weight holds, as a multiple of that weight, and whether ammunition counts against it: the edition's book says its own (Master Rules, Revised p. 129), else TechManual's (p. 108). */
+export const turretFiguresOf = (editionId: string): { turretCapacity: number; turretCountsAmmo: boolean } => rulesetOf(editionId).rules?.vehicle?.omni ?? FIGURES;
+
 /** What the equipment in a turret weighs, ammunition left out (p. 108), against what its fixed weight holds: ten times the turret. undefined without a turret or without a fixed weight. */
 export function turretLoad(record: VehicleRecord, catalog: Catalog): { tons: number; capacity: number } | undefined {
   if (!record.turret || record.motive === "vtol" || record.turretTons === undefined) return undefined;
-  // The edition's book says its own: a 2-ton turret holds 20 tons (Master Rules, Revised p. 129); TechManual's is in `OMNI_VEHICLE_FIGURES` (p. 108).
-  const figures = rulesetOf(record.editionId).rules?.vehicle?.omni ?? FIGURES;
+  const figures = turretFiguresOf(record.editionId);
   const countsAmmo: boolean = figures.turretCountsAmmo;
   const tons = record.mounts.reduce((sum, m) => {
     if (m.location !== "t") return sum;
