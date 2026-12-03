@@ -74,6 +74,7 @@ describe("the rules level control in the infantry editor under the edition", () 
     await user.selectOptions(await byId("field-rulesLevel"), "experimental");
     const types = optionTexts(await byId("field-listed"));
     expect(types).toHaveLength(19);
+    expect(screen.getByText(/The book offers nineteen: a motive and one weapon/)).toBeTruthy();
     expect(types).toEqual(expect.arrayContaining(["Foot platoon, LRMs", "Motorized platoon, LRMs", "Jump platoon, LRMs", "Combat engineer platoon"]));
     // A foot rifle platoon: no TAG (it has no lasers) and no field guns (it is not motorized).
     expect(checkboxes().map((text) => text.split(" (")[0])).toEqual(["ECM suits", "Camo suits", "Heavy armor", "Narc launchers", "Paratroops", "Submersible"]);

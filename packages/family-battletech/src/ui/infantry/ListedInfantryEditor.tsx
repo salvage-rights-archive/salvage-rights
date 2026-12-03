@@ -28,6 +28,7 @@ import "../aero/aero.scss";
 import "./infantry.scss";
 
 const money = (n: number): string => n.toLocaleString("en-US");
+const COUNT_WORDS: Record<number, string> = { 15: "fifteen", 19: "nineteen" };
 const MOTIVE_TITLES: Record<string, string> = { foot: "Foot platoons", motorized: "Motorized platoons", jump: "Jump platoons" };
 
 const page = (n: number) => `p. ${String(n)}`;
@@ -145,7 +146,7 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
               <ListedEntryField
                 id="field-listed"
                 label="Platoon type"
-                hint={`The book offers fifteen: a motive and one weapon (${page(units.platoons.unitsPage)}).`}
+                hint={`The book offers ${COUNT_WORDS[platoonEntriesOffered(units, ruleset, record.rulesLevel).length] ?? String(platoonEntriesOffered(units, ruleset, record.rulesLevel).length)}: a motive and one weapon (${page(units.platoons.unitsPage)}).`}
                 value={record.listed?.entry ?? ""}
                 groups={groups}
                 onChange={(value) => {
