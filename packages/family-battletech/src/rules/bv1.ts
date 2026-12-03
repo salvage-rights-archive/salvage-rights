@@ -6,6 +6,7 @@ import {
   ARTEMIS,
   ARTEMIS_AMMO,
   BV1_BOOK,
+  BV1_LEVEL_THREE,
   BV1_PAGES,
   C3,
   CASE_STEMS,
@@ -33,9 +34,9 @@ import {
 } from "../data/bv1";
 import type { BvResult, PilotSkills, Unvalued, WeaponLine } from "./bv";
 import type { Catalog } from "./catalog";
-import { totalHeatSinks, walkMP } from "./mech";
+import { armorTypeAt, armorTypesUsed, totalHeatSinks, walkMP } from "./mech";
 import type { LocationCode, MechRecord } from "./mech";
-import { armorPoints, equipmentItems, heatSinkCapacity, jumpMP as jumpJets, mascOf, own, roundHalfUp, stemOf, structureTotal, tidy, tsmOf } from "./walk";
+import { equipmentItems, heatSinkCapacity, jumpMP as jumpJets, mascOf, own, roundHalfUp, stemOf, structureTotal, tidy, tsmOf } from "./walk";
 import type { Item } from "./walk";
 
 /** Target Movement Modifier of a unit that moved this many hexes (the Attack Modifiers Table, p. 33). */
@@ -114,12 +115,18 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   const mascFound = mascOf(record, items);
   // A record that names MASC as its myomer has it as surely as one that mounts it: either counts (our reading of p. 145).
   const masc = mascFound.named || mascFound.mounts.length > 0;
-  const runMP = Math.ceil(walk * 1.5);
+  const L3 = BV1_LEVEL_THREE;
+  const hardened = armorTypesUsed(record).includes("hardened"); // Maximum Tech p. 90: hardened armor anywhere takes 1 from the Running MP of the whole 'Mech
+  const supercharged = has(L3.superchargerIds);
+  const runMP = Math.ceil(walk * 1.5) - (hardened ? L3.hardened.runPenalty : 0);
   const jumpMP = jumpJets(items);
   // The highest Target Movement Modifier: running (MASC doubles the Walking MP; triple-strength myomer adds 1 to it first) or jumping, which adds 1.
-  const fastest = Math.max(runMP, masc ? walk * ENHANCED_MOVEMENT.mascRunFactor : 0, tsm ? Math.ceil((walk + ENHANCED_MOVEMENT.tsmWalkBonus) * 1.5) : 0);
+  // A supercharger works like MASC (Maximum Tech p. 84), so it doubles the Walking MP; with MASC both give 2.5 times, rounded down (p. 84); the factor takes the greatest possible movement (p. 91).
+  const superRun = supercharged ? (masc ? Math.floor(walk * 2.5) : walk * ENHANCED_MOVEMENT.mascRunFactor) : 0;
+  const fastest = Math.max(runMP, masc ? walk * ENHANCED_MOVEMENT.mascRunFactor : 0, superRun, tsm ? Math.ceil((walk + ENHANCED_MOVEMENT.tsmWalkBonus) * 1.5) : 0);
   const targetModifier = Math.max(movementModifier(fastest), jumpMP > 0 ? movementModifier(jumpMP) + TARGET_MOVEMENT.jumpBonus : 0);
-  const factor = DEFENSIVE_MOVEMENT_FACTOR.factors[Math.min(targetModifier, DEFENSIVE_MOVEMENT_FACTOR.factors.length - 1)] ?? 1;
+  const hidden = has(L3.nullSignature.ids); // the null-signature system adds 0.5 to the factor (p. 92)
+  const factor = (DEFENSIVE_MOVEMENT_FACTOR.factors[Math.min(targetModifier, DEFENSIVE_MOVEMENT_FACTOR.factors.length - 1)] ?? 1) + (hidden ? L3.nullSignature.factor : 0);
   // The most heat movement can make in a turn: running, or jumping (p. 21).
   const movementHeat = Math.max(MOVEMENT_HEAT.running, jumpMP > 0 ? Math.max(MOVEMENT_HEAT.jumpMinimum, jumpMP * MOVEMENT_HEAT.jumpPerHex) : 0);
 
@@ -134,6 +141,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     if (row.kind !== "weapon") continue;
     const noHeat = "its heat is not printed, so the heat steps cannot be worked out";
     const heat = (row.heat ?? 0) * heatMultiplier(row.id);
+    if (row.id === L3.capacitor.id) continue; // valued with the PPC it charges, below
     // An anti-missile system's heat is not counted: the book calls it defensive equipment (p. 152) and counts the heat of the weapons a 'Mech fires (p. 153). Our reading
     // before was that it fires too; the Battle Value printed for the Grim Reaper GRM-R-PR29 in Maximum Tech, Revised (p. 99) is reached only without its 1 heat.
     if (!isDefensive(row.id)) heatOf.push({ item, heat });
@@ -153,33 +161,52 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   // Artemis IV raises the BV of the launcher it serves, not its ammunition: the launcher it is linked to, else the first standard LRM or SRM launcher in its location (a head
   // Artemis serves a center torso launcher, p. 131). Each launcher has its own.
   const served = new Set<W>();
-  for (const { mount, row } of items.filter((i) => ARTEMIS.ids.includes(i.row.id))) {
+  for (const { mount, row } of items.filter((i) => ARTEMIS.ids.includes(i.row.id) || L3.artemisV.ids.includes(i.row.id))) {
     const host =
       weapons.find((w) => w.item.mount.id === mount.linkedTo) ??
       weapons.find((w) => !served.has(w) && ARTEMIS.launchers.test(w.item.row.id) && (w.item.mount.location === mount.location || (mount.location === "HD" && w.item.mount.location === "CT")));
     if (host && ARTEMIS.launchers.test(host.item.row.id) && !served.has(host)) {
       served.add(host);
-      host.bv = host.table * ARTEMIS.factor;
-      host.notes.push(`${row.name}: x${String(ARTEMIS.factor)}`);
+      const artemisFactor = L3.artemisV.ids.includes(row.id) ? L3.artemisV.factor : ARTEMIS.factor; // the Artemis V is 30 percent (Maximum Tech p. 90), the Artemis IV 20
+      host.bv = host.table * artemisFactor;
+      host.notes.push(`${row.name}: x${String(artemisFactor)}`);
     } else unvalued.push({ mountId: mount.id, name: mount.name, why: "not linked to a launcher it can serve, so its bonus is not counted" });
   }
 
+  // A PPC or ER PPC with a capacitor in its location is one weapon worth the pair's figure, and 5 heat more when charged (Maximum Tech p. 90).
+  const pairedWith = new Set<W>();
+  for (const { mount } of items.filter((i) => i.row.id === L3.capacitor.id)) {
+    const ppc = weapons.find((w) => !pairedWith.has(w) && w.item.mount.location === mount.location && Object.hasOwn(L3.capacitor.pairs, w.item.row.id));
+    if (ppc !== undefined) {
+      pairedWith.add(ppc);
+      const figure = L3.capacitor.pairs[ppc.item.row.id] ?? ppc.table;
+      ppc.table = figure;
+      ppc.bv = figure;
+      ppc.heat += L3.capacitor.heat;
+      const heatEntry = heatOf.find((h) => h.item === ppc.item);
+      if (heatEntry) heatEntry.heat += L3.capacitor.heat;
+      ppc.notes.push(`with a capacitor: ${String(figure)}`);
+    }
+  }
+  const multiTrac = has(L3.multiTracIi.ids); // rear weapons count in full in the weapons and the heat (p. 91)
   // Rear-mounted weapons count half; if their total BV is higher than that of the other firing arcs (an arm's weapons among them), the rear arc is taken as the front and the
   // others as the rear (p. 153). The arc counted as the rear is the one whose weapons count half and whose heat is ignored (our reading of p. 153).
   const rearBv = weapons.filter((w) => w.rear).reduce((sum, w) => sum + w.bv, 0);
   const otherBv = weapons.filter((w) => !w.rear).reduce((sum, w) => sum + w.bv, 0);
-  const swapped = rearBv > otherBv;
-  const asRear = (rear: boolean) => (swapped ? !rear : rear);
+  const swapped = !multiTrac && rearBv > otherBv;
+  const asRear = (rear: boolean) => !multiTrac && (swapped ? !rear : rear);
   const effective = (w: W) => (asRear(w.rear) ? w.bv * REAR_FACTOR : w.bv);
   for (const w of weapons) {
     if (asRear(w.rear)) w.notes.push(swapped && !w.rear ? "forward arc taken as the rear, the rear weapons being worth more: half" : "rear-firing: half");
   }
 
   // ---- Defensive Battle Rating (pp. 152-153) -----------------------------------------------------------------------------------
-  const armor = armorPoints(record) * DEFENSIVE.armorFactor;
-  const structureFactor = own(DEFENSIVE.structureFactor, chassis.engine.type);
+  // Hardened armor counts 4 a point, not 2, in the locations that wear it, a patchwork 'Mech's too (Maximum Tech pp. 90-91).
+  const armor = (Object.entries(record.armor) as [LocationCode, { front: number; rear?: number } | undefined][]).reduce((sum, [loc, a]) => sum + (a ? a.front + (a.rear ?? 0) : 0) * (armorTypeAt(record, loc) === "hardened" ? L3.hardened.armorFactor : DEFENSIVE.armorFactor), 0);
+  const structureFactor = own(DEFENSIVE.structureFactor, chassis.engine.type) ?? own(L3.engineMultipliers, chassis.engine.type);
   if (structureFactor === undefined) unvalued.push({ name: `engine type "${chassis.engine.type}"`, why: "no printed internal structure rate; counted as a standard engine's 1.5" });
-  const structure = structureTotal(record) * (structureFactor ?? DEFENSIVE.structureFactor.standard ?? 1.5);
+  const structureKind = own(L3.structure, chassis.structure) ?? 1; // reinforced doubles the structure's BV, composite halves it (p. 92)
+  const structure = structureTotal(record) * (structureFactor ?? DEFENSIVE.structureFactor.standard ?? 1.5) * structureKind;
 
   // Defensive equipment: anti-missile systems with their ammunition, anti-personnel pods and ECM suites (p. 152). No cap is printed on the ammunition (our reading of p. 152).
   let defensiveEquipment = 0;
@@ -193,6 +220,17 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     }
   }
 
+  // Level Three additions to the base Defensive Battle Rating (Maximum Tech pp. 91-92): component armor 5 a slot (an armored item weighs half a ton a slot), the torso-mounted cockpit's center torso armor times 2,
+  // enhanced imaging's -25, the command console's 25 and the heavy-duty gyro's 30.
+  const componentSlots = items.filter((i) => stemOf(i.row.id) === "armored-component").reduce((sum, i) => sum + Math.round((i.tons ?? 0) / 0.5), 0);
+  const ei = has(L3.eiIds);
+  const torso = chassis.cockpit === "torso-mounted";
+  const levelThreeDefensive =
+    componentSlots * L3.componentArmorPerSlot +
+    (torso ? ((record.armor.CT?.front ?? 0) + (record.armor.CT?.rear ?? 0)) * L3.cockpits.torsoArmorFactor : 0) +
+    (ei ? L3.cockpits.eiDefensive : 0) +
+    (has(L3.commandConsoleIds) ? L3.cockpits.commandConsole : 0) +
+    (chassis.gyro === "heavy-duty" ? L3.heavyDutyGyro : 0);
   // Explosive ammunition (20 a ton) and Gauss rifles (a ton each), by where they are: a Clan 'Mech's only in the center torso, legs and head; an Inner Sphere XL 'Mech's anywhere;
   // any other Inner Sphere 'Mech's in the center torso, legs and head, in a torso with no CASE, and in an arm with no CASE in it or the torso next inward (p. 153).
   const xl = chassis.engine.type.startsWith("xl");
@@ -206,16 +244,21 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   let explosive = 0;
   for (const { mount, row, tons } of items) {
     const ammo = row.kind === "ammunition" && !INERT_AMMO.stems.includes(stemOf(row.id).replace(/-half$/, ""));
-    if (ammo && exposed(mount.location)) explosive += DEFENSIVE.explosivePerTon * binTons(tons);
+    const caseIiHere = mount.location !== null && items.some((i) => i.mount.location === mount.location && L3.caseIi.ids.includes(i.row.id));
+    if (ammo && caseIiHere) explosive += L3.caseIi.perTon * binTons(tons); // CASE II: 5 a ton, not 20 (Maximum Tech p. 92)
+    else if (ammo && exposed(mount.location)) explosive += DEFENSIVE.explosivePerTon * binTons(tons);
     if (row.kind === "weapon" && GAUSS.stems.includes(stemOf(row.id)) && exposed(mount.location)) explosive += DEFENSIVE.explosivePerTon * DEFENSIVE.gaussTons;
   }
 
   // Maximum potential heat: every weapon fired and the hottest movement, the heat of the rear-firing arc ignored (p. 153).
-  const sinks = heatSinkCapacity(record) ?? totalHeatSinks(chassis.heatSinks);
-  const weaponHeat = heatOf.reduce((sum, h) => sum + (asRear(h.item.mount.rear === true) ? 0 : h.heat), 0);
+  const pods = items.filter((i) => L3.coolantPod.ids.includes(i.row.id)).length * L3.coolantPod.capacity; // each coolant pod adds 1 to the heat sink capacity (Maximum Tech p. 92)
+  const sinks = (heatSinkCapacity(record) ?? totalHeatSinks(chassis.heatSinks)) + pods;
+  const nullHeat = items.filter((i) => L3.nullSignature.ids.includes(i.row.id)).reduce((sum, i) => sum + (i.row.heat ?? 0), 0); // the null-signature system's heat joins the maximum (p. 92)
+  const capacitorHeat = 0; // a paired PPC's capacitor heat is in the weapon's own
+  const weaponHeat = heatOf.reduce((sum, h) => sum + (asRear(h.item.mount.rear === true) ? 0 : h.heat), 0) + nullHeat + capacitorHeat;
   const maximumHeat = weaponHeat + movementHeat;
   const heatSubtraction = Math.max(0, maximumHeat - sinks) * DEFENSIVE.heatPoint;
-  const before = armor + structure + record.tons + defensiveEquipment;
+  const before = armor + structure + record.tons + defensiveEquipment + levelThreeDefensive;
   const subtotal = Math.max(DEFENSIVE.floor, before - explosive - heatSubtraction);
   const defensiveRating = subtotal * factor;
 
@@ -230,6 +273,8 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     notes: w.notes,
   }));
   const weaponTotal = weapons.reduce((sum, w) => sum + effective(w), 0);
+  // Variable-range targeting adds 10 percent to the weapons' BV, enhanced imaging 5 (Maximum Tech p. 91; the computer's own fifth is added below).
+  const levelThreeWeapons = weaponTotal * ((has(L3.variableRange.ids) ? L3.variableRange.share : 0) + (ei ? L3.cockpits.eiWeaponShare : 0));
   // A targeting computer is worth a fifth of the lasers, PPCs, Gauss rifles and autocannon it links, rear ones halved, no ammunition (note E, p. 158).
   const linked = weapons.filter((w) => TARGETING_COMPUTER.linked.some((pattern) => pattern.test(w.item.row.id)));
   const targetingComputer = has(TARGETING_COMPUTER.ids) ? linked.reduce((sum, w) => sum + effective(w), 0) * TARGETING_COMPUTER.share : 0;
@@ -265,6 +310,8 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
       zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own: it is counted in the defensive and speed figures (p. ${String(NO_BV_OF_THEIR_OWN.page)})` });
     }
     else if (TAG_ARROW.tagIds.includes(row.id)) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own; with Arrow IV and homing missiles it adds ${String(TAG_ARROW.points)} to the final BV (p. ${String(TAG_ARROW.page)})` });
+    else if (stem === L3.jumpPack.stem) continue; // valued on the final figure, below
+    else if (L3.noEffect.includes(stem)) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no significant effect on Battle Value (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.general)})` });
     else {
       const entry = bv1Entry(row.id);
       if (entry) equipment += entry.bv;
@@ -272,7 +319,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     }
   }
 
-  const base = weaponTotal + targetingComputer + ammunition + equipment;
+  const base = weaponTotal + targetingComputer + levelThreeWeapons + ammunition + equipment;
   // The heat adjustment (p. 154): when the maximum potential heat, with stealth armor's 10 more, exceeds the heat sinks, X = (sinks x base) / heat, Y = (base - X) / 2, and X + Y is
   // the rating. The 10 for stealth armor is printed in this step alone, so it is not in the defensive subtraction (our reading of pp. 153-154).
   const offensiveHeat = maximumHeat + (stealth ? STEALTH.heat : 0);
@@ -281,7 +328,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   const y = (base - x) / 2;
   const modified = over ? x + y : base;
   // Speed: Running MP + Jumping MP, 1 more with MASC or triple-strength myomer; stealth armor adds 0.2 to the factor (p. 154).
-  const speedMP = runMP + jumpMP + (masc || tsm ? ENHANCED_MOVEMENT.speedBonus : 0);
+  const speedMP = runMP + jumpMP + (masc || tsm ? ENHANCED_MOVEMENT.speedBonus : 0) + (supercharged ? ENHANCED_MOVEMENT.speedBonus : 0);
   const speed = tidy(speedFactor1(speedMP) + (stealth ? STEALTH.speedFactor : 0));
   const offensiveRating = modified * speed;
 
@@ -296,10 +343,18 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   const arrow = weapons.some((w) => stemOf(w.item.row.id) === TAG_ARROW.arrowStem);
   const homing = items.some((i) => i.row.kind === "ammunition" && stemOf(i.row.id) === TAG_ARROW.homingAmmoStem);
   if (arrow && homing && has(TAG_ARROW.tagIds)) additions.push({ label: `Arrow IV with homing missiles and a TAG (note A, p. ${String(TAG_ARROW.page)})`, points: TAG_ARROW.points });
+  // A jump pack is not counted as jets: its Jumping MP times 5 goes on the final BV (Maximum Tech p. 92).
+  for (const pack of items.filter((i) => stemOf(i.row.id) === L3.jumpPack.stem)) {
+    const perJet = L3.jumpPack.tonsPerJet.find((band) => record.tons <= band.upTo)?.tons ?? 2;
+    const packMp = Math.min(Math.floor((pack.tons ?? 0) / perJet + 1e-9), walk);
+    additions.push({ label: `Jump pack: ${String(packMp)} MP x ${String(L3.jumpPack.perMp)} (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.mechMore)})`, points: packMp * L3.jumpPack.perMp });
+  }
   const sum = defensiveRating + offensiveRating + additions.reduce((s, a) => s + a.points, 0);
   const baseBv = roundHalfUp(sum);
   // The skill multiplier comes last and is applied to the rounded Battle Value (our reading of p. 158: the multiplier follows "all other modifiers", the rounding is p. 154's).
-  const multiplier = skillMultiplier1(pilot);
+  // A small or torso-mounted cockpit uses the Piloting Skill 1 higher, enhanced imaging 1 lower (Maximum Tech p. 91).
+  const pilotingShift = (chassis.cockpit === "small" ? L3.cockpits.smallPiloting : 0) + (torso ? L3.cockpits.torsoPiloting : 0) + (ei ? L3.cockpits.eiPiloting : 0);
+  const multiplier = skillMultiplier1(pilotingShift === 0 ? pilot : { ...pilot, piloting: pilot.piloting + pilotingShift });
   return {
     total: roundHalfUp(baseBv * multiplier),
     baseBv,
