@@ -3937,3 +3937,48 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open, filed where the docs keep them.** Who tries a senator and what the verdict is, now that a trial is on the page (`11-` §10). Whether Arc's hunt ever happens, and how far the fleet lets him go at it (`06-` §8). And whether Phoebe was crew, working her passage, or a paying passenger on the *Adversity* (`12-`).
 
 **Not added.** The author's note (Patreon at chapter 119, the Discord, the mech-stat link, and the design note about low-tech routes to orbit because Zurah V is an outworld the emperor never paid to equip), the advertisement, and the dramatis personae's annotations — "Visiting his sister before he leaves.", "Appearing in this chapter via video message.", "Not a fan of reporters.", "Clueless about teenage romance.", "All-consuming vortex of food and bro."
+
+## Chapter 91 — The Proximan Princess
+
+**Stated.** 13 August 2848, Zurah V orbit and the L2 gate, then the Vidako system and Pinnacle Station — the same day as ch. 90's departure, spent in transit, and the first chapter in the sweep set aboard a civilian ship.
+
+**The ship.** The *Proximan Princess* is at least a century old, and Iceni can date her by the name: **Seren Maria Cardona-Solaris**, a princess imperial killed in a shuttle accident in **2717**, whose father was a younger son of "a rather politically powerful duke from Proxima". The hull is scraped, burned and patched; the bow carries a rotating wheel of compartments, "a looped string of oblong gray beads", that spins up to about one standard gravity and stops for every burn; a full dozen thrusters run along the shaft, each with its own fuel tank. **No grav-generator**, which is the first clue to her age. She works a circuit — half a dozen systems, exchanging goods at every port — and the only reason Arc has a direct booking is a senate measure.
+
+**Why the cadets are in one compartment.** The war. In other years the academy handed out a flight voucher; this year every cadet has an assigned seat and they are all put in one place, which Nadarajah explains and Vijay takes in stride. The measure behind it is a compromise: with the swarm threatening some worlds, some senators wanted to **press independent ships and their crews into service**, and the senate passed a **temporary priority for military personnel** on civilian transport instead.
+
+**The Zuran contingent.** Vijay Iyer, first class, "nominal leader" of the group, hooking a boot under a seat to stow Arc's suitcase in the webbing. Nadarajah, third class, from Zurah V, broad-shouldered and amused. And three fourth-class cadets still in civilian clothes: **Marco Soares** of Zurah IV, son of algae farmers, who knows Arc by name — "you gave us something to talk about in the algae farms for weeks"; **Indira Katari**, the duke's youngest daughter, dark hair falling "like a waterfall", trained by her father's guard since he agreed to give her his recommendation; and **Cui Jia**, who took top marks on the imperial entrance exam, could have entered any of the three academies, and says only "I have my reasons".
+
+**The deal, let slip.** Indira explains it for the others: simulator access whenever the duke is on world, and a place to run without being mobbed — **nine thousand acres** of Katari mulberry behind security fences — in exchange for tutoring her in the sims and an appearance with her father at the silk festival. Arc's defence is that the groves were "just about the only place I could run in peace".
+
+**The crossing.** Just over six hours to the L2 gate, slightly less than the same leg at Vidako. The frame is a square over a **hundred metres** on a side, found by its emergency lights and lit with deep purple and indigo lines pulsing like plasma poured through glass pipes — as thick as a tree trunk at that scale — with automatic vectoring thrusters holding it on station against drift and debris. Automatic shades come down for the transit, and Cui Jia explains why in one clinical paragraph; Soares takes it as proof of warp-ghosts. The crossing is a lurch, a stomach trying to climb his throat, luggage compartments curling "like burning paper" and the stench of something rotting — and then the Vidako system, and seven hours more to orbit.
+
+**The war, as the screens have it.** A massive build-up at Tau Ceti and the settled certainty that the emperor will not let an imperial world fall, a certainty that skips the three LeShaii worlds. Hav'eth's hive survived the first attempt, and **Admirals Wai and Farragut** are retaking the planet island by island rather than glassing a subcontinent. **Rear Admiral Cree Void Skimmer's** flagship, the ***Carinus***, was destroyed preventing a Na'xir landing at **Bian**; he survived and lost almost his entire command. Worst is **Shaii'veth**, where the home world stands because **Nakagami** went there to take command in person, the system's second habitable world fell before he arrived, and three carriers would be near **a third of every 'Mech and pilot in the Imperium**. Arc distrusts the numbers.
+
+**Vee's parcel.** A refurbished set of headphones that blocks the cabin's chatter, and the entire discography of **Trillie and the Event Horizon**: Trillie's vocals doing what no human voice can, the **Alu'kan** bassist **Kala** singing harmony underneath, and a standing threat that he had better have something intelligent to say about them when he sees her.
+
+**The arrival.** Three months of video messages and a private fear Arc can admit to: that the court has shown Cassie how badly he fits it — symphonies, New York and London theatre, the senator from Hadiqa's birthday dinner, a reception for a new Singularity ambassador. He walks straight past her on the concourse, because her hair has grown out over the year to the jawline and been cut in a sharp angled line, and then she calls his name and the doubt is gone.
+
+**Matched already.** Pinnacle Station and the elevator (`11-` §3, chs 1, 85); the gate and gate transit (`07-`, `18-`, chs 10, 45); the senatorial politics of the war (`11-` §1, chs 38, 49); the three academies (`11-` §3, ch. 13); Iyer, Nadarajah and the mole rats (`22-`, `12-`, chs 35, 123); Hard Burn (`12-`, ch. 8); warp-ghosts (`species/leshii.md`, ch. 88); the Alu'kan bassist in a mixed-species band (`species/alukan.md` §4); Vee and the ark-fleet (`22-`, ch. 85); Cree Void Skimmer and the *Carinus* (`22-`, `12-`, ch. 50); Nakagami and Shaii'veth (`11-` §5, `22-`); Cassie's circle and Lyra (`22-`, `19-`).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The *Proximan Princess*** | A century-old liner, ring, twelve thrusters, no grav-generator | `12-` |
+| **Seren Maria Cardona-Solaris** | A princess imperial killed in 2717, and the ship's namesake | `11-` §4 |
+| **The senate's priority measure** | Wartime seats, against a press-gang proposal | `11-` §1, `11-` §10 |
+| **The gate up close** | A hundred-metre square, vectoring thrusters, the transit's cost | `18-`, `11-` §8 |
+| **Grav-generators** | What a hull without one tells you | `07-` |
+| **The war in August 2848** | Tau Ceti, Hav'eth, the *Carinus*, Shaii'veth and three carriers | `06-` §1 |
+| **Indira Katari** | The duke's daughter, the summer's tutoring, the deal | `22-` |
+| **Marco Soares and Cui Jia** | Two fourth-class cadets, one of them a mystery | `22-`, `12-` §8 |
+| **Mrs. Adaway** | A stranger's thanks, and what the uniform means | `22-` |
+| **Nadarajah and Iyer** | Third and first class, and the Zuran contingent | `22-` |
+| **Ishaan Katari's deal** | Simulator access for tutoring and a festival appearance | `22-` |
+| **Vee's parcel** | Headphones and Trillie and the Event Horizon | `22-` |
+| **Cassie's hair** | Grown to the jawline, cut at an angle | `22-` |
+| **Zurah IV's algae farms** | Where Soares is from | `11-` §2 |
+
+**Open, filed where the docs keep them.** Whether the senate's temporary priority survives the war, and whether anyone presses a ship (`11-` §10). Who Cui Jia is and why she chose Vidako, which she declines to say (`12-` §8). And whether the reported three carriers at Shaii'veth are the order of battle or a newsroom's arithmetic — Arc does not believe the numbers, and `06-` records them as reported (`06-`, ch. 91).
+
+**Not added.** The author's note (Patreon at chapter 111, the Guild Mage volume seven release, and the design note on old and new technology coexisting — grav-generators on core worlds, among the rich, in new fleet equipment and where the Imperium has subsidised development), the advertisement, and the dramatis personae's annotations — "Thoroughly kissed.", "Doing the kissing.", "S-M-R-T.", "Has been tutored by Arc all summer.", "Son of Algae farmers, which is just as nasty as it sounds.", "Amused by all this nonsense.", "Nominal leader of the Zuran contingent of cadets."

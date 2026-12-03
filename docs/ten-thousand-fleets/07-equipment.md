@@ -123,6 +123,7 @@ while the third generation fills the school and the second-line formations.
 | Gate | Fixed jump point between systems; traffic control and blockade objectives | scenario terrain | 134–139 |
 | Alcubierre drive | In-system warp; Torean drives are the best in the Imperium | folded into arrival rules | 93, 123 |
 | Orbital elevator | Vidako's link to orbit; a strategic chokepoint | scenario terrain | 131–132 |
+| Grav-generator | The modern way of holding a crew down in space, and a hull can be dated by not having one: the *Proximan Princess* is a century old and still spins a habitation ring for its gravity, stopping it before every acceleration burn | recorded, no stat | 91 |
 | Hive ship | 300,000 t, lands and becomes a hive | threat profile | 139 |
 
 ### VTOLs and armoured carriers
