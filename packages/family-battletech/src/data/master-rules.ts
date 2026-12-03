@@ -80,6 +80,8 @@ export interface EditionRules {
   cost: EditionCost;
   /** How it builds a combat vehicle. Absent: the vehicle rules as they are. */
   vehicle?: EditionVehicleRules;
+  /** What the book says of Omni units: the page of its rules, and whether it asks for a Primary and at least one Alternate (TechManual p. 20 does; this book does not). Absent: TechManual's. */
+  omni?: { page: number; alternateRequired: boolean };
 }
 
 export const MASTER_RULES_REVISED_RULES: EditionRules = {
@@ -110,6 +112,7 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     { what: "targeting computer", stems: ["targeting-computer"], page: 148 },
   ],
   typePages: { mech: 115, omnimech: 129 },
+  omni: { page: 129, alternateRequired: false },
   checkPages: {
     // The total weight "may not exceed or fall short" of the tonnage (p. 116); an OmniMech's pods may not weigh more than its pod space (p. 129).
     weight: 116,

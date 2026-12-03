@@ -19,9 +19,8 @@ import type { PartKind } from "../rules/availability";
 import { frankenMechOffered, heatSinkMixAllowed, heatSinkMixPossible, levelOfRecord, levelRow, techBaseChoices, withLevel } from "../rules/levels";
 import {
   BASE,
-  applyBaseEdit,
-  applyConfigurationEdit,
   defaultFixedMounts,
+  mechOmni,
   omniChassisFindings,
   primaryOf,
   resolveBase,
@@ -29,6 +28,7 @@ import {
   splitRecord,
 } from "../rules/omni";
 import type { OmniChassis } from "../rules/omni";
+import { applyEditToDoc } from "../rules/omni-core";
 import { BaseBreaks, CompareView, ConfigurationBar, OMNI_PANEL_ID, PodSpacePanel, omniTabId } from "./editor/OmniBar";
 import type { OnChassis } from "./editor/OmniBar";
 import { eraLabel } from "../data/editions";
@@ -660,9 +660,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
 
   /** Applies a change to what is shown: to the plain record, or written back into the base or the selected configuration. */
   const applyTo = (d: Doc, change: Change): Doc => {
-    if (!isChassis(d)) return editRecord(d, change);
-    const edited = editRecord(resolveConfiguration(d, activeId) ?? resolveBase(d), change);
-    return activeId === BASE ? applyBaseEdit(d, edited, catalog) : applyConfigurationEdit(d, activeId, edited);
+    return applyEditToDoc(mechOmni, d, activeId, (r) => editRecord(r, change), catalog);
   };
   const push = (h: History, next: Doc, field?: string): History => {
     if (sameRecord(next, h.present)) return h; // nothing changed: no step, and no run of edits begins
@@ -717,14 +715,9 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
    * the like) goes to the base; the weapons, ammunition and other equipment are the Prime's pods. Saved at once, under the same id. */
   const makeOmni = async () => {
     if (isChassis(doc)) return;
-    const rules = mechTypeOf({ unitType: "omnimech" }).omni;
-    const body = configurationOf(doc.configuration);
-    if (mechTypeOf(doc).industrial) {
-      setProblem("An IndustrialMech cannot be built as an OmniMech (TechManual p. 64).");
-      return;
-    }
-    if (rules && !rules.bodies.includes(doc.configuration)) {
-      setProblem(`${body ? `A ${body.name}` : `A ${doc.configuration} 'Mech`} cannot be built as an OmniMech.`);
+    const allowed = mechOmni.allowed(doc);
+    if (!allowed.ok) {
+      setProblem(`${allowed.why}${allowed.cite ? ` (${allowed.cite.book} p. ${String(allowed.cite.page)})` : ""}.`);
       return;
     }
     const next = splitRecord({ ...doc, unitType: "omnimech" }, defaultFixedMounts(doc, catalog));
