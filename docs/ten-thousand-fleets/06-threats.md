@@ -95,6 +95,16 @@ the design brief for the profile: tough, fast, and dangerous in contact, with no
 
 **How they arrive, and what the Imperium assumes.** Nothing in the capture shows a swarm fleet crossing without the gate, but ch. 80's applied-tactics final is built on the possibility: DeVault's scenario "assumes complete surprise, due to the swarm's use of alternative faster-than-light propulsion, rather than the gate at L2", the first warning being **simultaneous** strikes on Chel and Pinnacle Station while the *Honor* is out of position on patrol. It is an instructor's premise for an exam, not intelligence — no chapter confirms the swarm has such a drive, and the fleet's own doctrine (see §6) is a chain of choke points that would be worth little against it.
 
+**A cadet may engage, and Vidako's defences as the characters count them (ch. 95).** Convocation's standing order
+lets second- and first-class cadets on Chel, Pinnacle Station or the *Honorius* engage Na'xir forces entering the
+system at the discretion of the unit commander, which is the academy admitting the swarm could arrive before orders
+do. The commandant does not expect an assault: pickets at the edge of the local **Oort Cloud** should give time to
+organise. Iceni's count of what would meet them is the guns at **Chel** and **Pinnacle**, the *Honorius* itself and
+"nearly a hundred and fifty mechs", which makes Vidako one of the best-protected worlds in the Imperium — Arc puts
+only Terra and maybe Morena above it, and neither of them knows what an Alu'kan ringworld can do. Marlowe's speech
+also gives the war's scale from the throne's side: **four systems**, every LeShaii world that joined and Tau Ceti,
+"millions of refugees", and battle groups still fighting to retake **Hav'eth**.
+
 ## 2. The Snarl and the death root
 
 The Snarl is a region of jungle the academy uses for field exercises, and it is dangerous because of what grows
@@ -333,6 +343,10 @@ must be recorded and carried back).
     coming from, yet" — and puts the answer years away: the **ark-fleets** would have to find a home world, and the
     Imperium would then have to build and hold a **gate** near it. Nothing in the capture names a Na'xir origin, and
     `17-atlas.md`'s Shaii'veth row has been corrected so that it no longer implies one.
+
+15. **Is the academy's standing order ever used?** Ch. 95 authorizes second- and first-class cadets on Chel,
+    Pinnacle Station or the *Honorius* to engage Na'xir forces entering the Vidako system without waiting for
+    approval. No chapter shows a cadet invoking it, and the swarm has not come.
 
 ## 9. Chapter index
 

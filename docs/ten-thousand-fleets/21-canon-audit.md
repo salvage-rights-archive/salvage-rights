@@ -2697,3 +2697,43 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 2. Whether he is made third-class patrol leader — `12-` §8.
 
 **Not added.** The author's note, the *Reborn as a Demonic Rock* advertisement, the mech link, and the dramatis personae's annotations.
+
+## 71. Chapter 95 (Rules of Engagement), checked
+
+17 August 2848, Academy Hill, Vidako — convocation at Vance Hall, then the walk to the hangars. Arc's POV.
+
+**What it establishes.**
+
+- **The standing order** (`12-` §6, `06-` §1). Cadets on Chel, Pinnacle Station or the *Honorius* may engage Na'xir forces entering the Vidako system without waiting for approval.
+- **The academy's fifty-ninth year** (`12-` §6). Founded in the wake of the Singularity War.
+- **Nine months to commissioning** (`12-` §6, `22-`). May 2849, and the first class goes to the front rather than to escort duty.
+- **Vidako's defences** (`06-` §1). Chel and Pinnacle's guns, the *Honorius*, and nearly a hundred and fifty 'Mechs.
+- **The patrol's make-up** (`12-` §3). Three Tyros and a Pulsar, with no scout, fire support or front line.
+- **Kievit's Kestrel** (`22-`). One patrol before a shift at Pinnacle Station, which is why she flies a trainer.
+- **New names** (`22-`). Diane, Zoya Al-Hamra, and "Ree'chk" for C'rise.
+- **Vogel changed** (`22-`). Hair down, glasses pocketed, and animated — the summer dig showing.
+- **The snub-nosed flame gun** (`07-` §2). Thermic Labs' war-pattern gun, wanted for flies.
+- **Spelling** (`11-` §10). Marlow, Karissa, Tierny, each once.
+
+**Matched already, and left alone.** Third-class caps and stripes (`12-` §6); Vance Hall (`12-` §6); Pinnacle Station, Chel and the *Honorius* (`11-` §3, `12-` §5); the Singularity War (`06-`, `19-`); the four systems (`06-` §1, `11-` §1); Townshend and Montalban (`22-`); the hundred and fifty 'Mechs (`12-` §1); the Oort Cloud pickets (`06-` §1); Thermic Labs' flamethrower (`07-`, `09-`); unit seventeen (`12-`).
+
+**Judgement calls.**
+
+1. **The standing order is quoted, not paraphrased.** It is an authorization to engage at "the discretion of the commanding officer of any individual patrol, flight, ship, or other unit", not an order to seek battle, and `12-` keeps both the scope and the discretion rather than turning it into a licence for the whole academy.
+2. **It does not cover Arc's year.** Second- and first-class cadets are named, and the third class is not — which is why the war reaches him through other people's orders and not his own.
+3. **The three posting names are kept exactly.** Chel, Pinnacle Station and the *ISS Honorius* are the caps the order applies to, which is a useful piece of institutional shape: the academy's cadets are only authorized where its own assets are.
+4. **"Nine months" is read as May 2849.** Ch. 93 has Pika say the first class ships out "as soon as they graduate in May"; nine months from 17 August lands on May, so the two agree and neither is corrected.
+5. **Vidako's standing is recorded as the characters' estimate.** Iceni counts the defences and Arc puts only Terra and maybe Morena above Vidako; neither is doctrine, and `06-` §1 attributes the reading rather than stating a ranking as fact.
+6. **The ringworld gap is recorded as a gap.** Arc says he has never seen an Alu'kan ringworld's defences publicly confirmed; the docs do not fill that in from the Riptide's guns, and Iceni only speculates.
+7. **The academy's fifty-ninth year is recorded as stated and no founding date is computed.** Fifty-nine years before 2848 is not the same as a founding date, and the chapter gives the era — after the Singularity War — not a year.
+8. **Kievit's Tyro is stated, not inferred.** Arc says "Which means she'll be in a Tyro", so the machine comes from her Kestrel qualification plus the Pinnacle shift, and `12-` §3 records it as the patrol's actual composition.
+9. **The patrol's weakness is Arc's complaint.** "No dedicated scout, no fire support, no front line" is his assessment and Cassie's answer is a workaround, so the row carries both rather than ruling the patrol unfit.
+10. **Diane is placed by role, not given a surname.** She is Cassie's crew chief on Ramírez's recommendation and the person Tremblay is sweet on; the chapter says nothing else, and the row stops there.
+11. **Zoya Al-Hamra is a name and a seat.** Tierney's attempt goes nowhere in the capture, and her row says exactly that rather than inventing a class or a squad.
+12. **The spelling variants are recorded in `11-` §10 and not normalised.** Marlow, Karissa and Tierny each appear once against the docs' Marlowe, Karisa and Tierney, which is the same treatment the capture's other variants get.
+
+**Open, and where it now lives.**
+
+1. Whether the standing order is ever invoked — `06-` §8, `12-` §8.
+
+**Not added.** The author's note, the *Horizon's Edge* advertisement, the mech link, and the dramatis personae's annotations.

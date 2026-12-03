@@ -4103,3 +4103,45 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open, filed where the docs keep them.** Whether Arc tells Cassie what the virus was built to do, since he decides against it and the chapter ends before anything follows (`11-` §10). Whether he gets the **third-class patrol leader** appointment, which depends on a patrol and on Libby (`12-` §8).
 
 **Not added.** The author's note (the newest Patreon subscriber, the discord, the mech link, "New RA! And she's brought her entire war-gaming collection."), the advertisement for *Reborn as a Demonic Rock*, and the dramatis personae's annotations — "Taking advantage of opportunities.", "Thought she was going to have to get jealous for a moment.", "Third class cadet, RA for the year, and cousin of Beecher. Has a very nice collection of brushes, washes and paints.", "Loves to create super soldiers with cybernetic implants and genetically engineered retroviruses."
+
+## Chapter 95 — Rules of Engagement
+
+**Stated.** 17 August 2848, Academy Hill, Vidako — convocation at Vance Hall, then the hangars. Arc's POV.
+
+**The walk in.** The class of 2851 is in black caps and grey tunics with the **second stripe** of a third class, and the routine of shining shoes and straightening tunics comes back at once. The new mole rats stick out everywhere: unpolished shoes, caps at the wrong angle, rumpled trousers, moving in clumps and then rushing to follow an older group toward Vance Hall. Vee, walking backwards to talk, asks whether they were that bad. "Some of us probably looked worse," Rain says. "They're afraid," C'rise adds, and when Cassie asks how loud: "Very. Especially in groups like that." A cluster of first-years stands lost to one side — **Cui Jia**, **Marco Soares** and **Indira Katari** among them, and an Alu'kan woman who actually has hair, braided under her cap. Pika bellows, "Cadet Nane! All the rest of you! Follow us!", counts them past him and brings up the rear, "essentially herding" them. Rain's verdict on Nane is that they met her on Stellar Abyss and she is "very enthusiastic".
+
+**The hall.** Two RAs take the first years off their hands; last year Karisa had walked the whole cohort over herself, which Cassie puts down to how committed she was. **Between seven and eight hundred** pilot cadets and technical students fill the auditorium. Arc knows nearly every face now: Milla, cleaned up and sharply dressed; Sloane in the front row with Cal and Rixey; Charlotte Sixkiller with Ana Va'ai; Jimmy Tierny working on **Zoya Al-Hamra** "to little evident success"; Jessica taking a seat behind Cassie beside Vee. The faculty come out led by Libby — DeVault, Jastrow, Seung, Kekoa — and **Doctor Vogel**, who has let her hair down, pocketed her glasses and is whispering with Seung, more animated than Arc ever saw her teach.
+
+**Marlowe's speech.** "I am Captain Amelia Marlowe, Commandant of the Imperial Mech Academy here at Vidako, and it is my pleasure to welcome you for this institution's **fifty-ninth year**." Last year she spoke about the founding, in the wake of the **Singularity War**, and a peace that had largely held since the armistice; cadets could expect pirates, rescue work in hostile biomes, predator clearance for terraforming. "This year, we live in an Imperium at war." **Four systems** assaulted, every LeShaii world that joined and Tau Ceti among them; the first class will graduate in **nine months** and go "directly to the front lines"; millions of refugees are fleeing; battle groups are fighting to hold the line and retake worlds "such as Hav'eth". "Some of you sitting here today will not graduate from the academy. That is by design."
+
+**The standing order.** Second- and first-class cadets, "particularly those currently in our zero-g track", and all cadets stationed on **Chel, Pinnacle Station or the *ISS Honorius***, are — on sentry or patrol duty — "**authorized until further notice to engage any Na'xir forces which enter this system** at the discretion of the commanding officer of any individual patrol, flight, ship, or other unit." A rumble goes through the hall. Marlowe does not expect an assault: early warning from the edge of the local **Oort Cloud** should give time to organise, but "in war it is impossible to predict every eventuality", so it has been agreed between **Rear Admiral Townshend** and **Duke Alvarez Montalban** that cadets must respond at the moment of contact without waiting for approval. Arc's silent whistle is that they must think it at least a possibility; Iceni's answer is the count — guns at **Chel** and **Pinnacle**, the *Honorius*, "nearly a hundred and fifty mechs" — and Arc's that only Terra and maybe Morena would be harder, with no public word on what an Alu'kan ringworld can do.
+
+**Hard Burn again.** The first years will not be attending classes: "our mole rats will proceed directly to Hard Burn." The cheer comes from all three older classes, Pika stomping the floor and Vee trilling, and the mole rats look slightly nauseous.
+
+**The hangars.** Cassie has a message from Jastrow saying the 'Mechs are unpacked, and wants to look before dinner, collecting Natalie and **Diane** on the way — Diane being the tech Bill Tremblay has a crush on, and Cassie's new crew chief on Natalie's recommendation, since her own from last year did not come back. Arc wants "one of the new snub-nosed flame guns that Thermic Labs started turning out for the war", for zombie flies, because there will be no Janissary on Kievit's patrol. C'rise has looked Kievit up: normally a **Kestrel**, but she wants one patrol in before a shift guarding **Pinnacle Station**, which puts her in a **Tyro** — "Three Tyros and your Pulsar isn't a great balance for a patrol. No dedicated scout, no fire support, no front line." Cassie's answer is to bring different guns for the Tyros. Arc: "Trusting the people leading my patrols hasn't had great results in the past."
+
+**The gate.** Jastrow meets the dozen cadets at the hangar gate with his dress uniform already opened up, because they are "on one of the first patrols of the year". Natalie ribs Arc about the summer's photographs and offers to frame one for the hangar; unit seventeen comes up under the spotlights, and Arc shrugs off his tunic and heads for the ladder.
+
+**Matched already.** Third-class caps and stripes (`12-` §6, ch. 4); Vance Hall and convocation (`12-` §6); the class roll (`22-`, chs. 2–4); Karisa as last year's RA (`22-`, chs. 3, 47); Pinnacle Station, Chel and the *Honorius* (`11-` §3, `12-` §5); the Singularity War (`06-`, `19-`); the four systems and Tau Ceti (`06-` §1, `11-` §1); Townshend and Montalban (`22-`, chs. 18, 53); nearly a hundred and fifty 'Mechs (`12-` §1, ch. 53); the Oort Cloud pickets (`06-` §1); Vogel's summer (`22-`, chs. 92–93); Thermic Labs' snub-nosed gun (`07-`, chs. 55, 60); unit seventeen and Ramírez's crew (`12-`, chs. 36–37).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The standing order** | Cadets may engage Na'xir in the Vidako system | `12-` §6, `06-` §1 |
+| **The academy's fifty-ninth year** | Founded after the Singularity War | `12-` §6 |
+| **Nine months to commissioning** | May 2849, and straight to the front | `12-` §6, `22-` |
+| **Vidako's defences** | Chel, Pinnacle, the *Honorius*, 150 'Mechs | `06-` §1 |
+| **The patrol's make-up** | Three Tyros and a Pulsar | `12-` §3 |
+| **Kievit's Kestrel** | One patrol before a Pinnacle Station shift | `22-` |
+| **Diane** | Cassie's new crew chief, and Bill's crush | `22-` |
+| **Zoya Al-Hamra** | A classmate Tierney is working on | `22-` |
+| **Nane's arrival** | Hair braided under the cap, collected by Pika | `22-` |
+| **Vogel changed** | Hair down, glasses pocketed, animated | `22-` |
+| **"Ree'chk"** | Vee's name for C'rise | `22-` |
+| **The flame gun** | Thermic Labs' snub-nosed war pattern | `07-` §2 |
+| **Spelling variants** | Marlow, Karissa, Tierny | `11-` §10 |
+
+**Open, filed where the docs keep them.** Whether the standing order is ever used, since it authorizes a cadet commander to engage without approval and no chapter yet shows it invoked (`06-` §8, `12-` §8).
+
+**Not added.** The author's note (Patreon at chapter 114, the discord, the mech link, and the pleasure of revisiting academy routines with an older cast), the advertisement for *Horizon's Edge*, and the dramatis personae's annotations — "Determined to get a flamethrower for next time the flies attack.", "What can go wrong, right?", "Totally has this speech memorized, and tweaks it from year to year.", "Dress uniform is anathema.", "Stalking her friends online all summer.", "Herding ducklings.", "Not a huge fan of punky Alu'kan.", "Can feel new cadet anxiety!", "Totally going to torment mole rats."
