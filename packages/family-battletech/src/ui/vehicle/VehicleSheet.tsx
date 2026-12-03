@@ -6,7 +6,7 @@ import { bookName, bvLabel } from "../../data/editions";
 import type { Catalog } from "../../rules/catalog";
 import { chosenMunition, nameWithMunition } from "../../rules/munitions";
 import { officialLabel } from "../../rules/official";
-import { vehicleBv } from "../../rules/vehicle/bv";
+import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
 import { vehicleOfficialState } from "../../rules/vehicle/checks";
 import { vehicleCost } from "../../rules/vehicle/cost";
 import { armorLocations, crewOf, engineRating, flankMP, itemFacts, motiveRowOf, rowOf, structurePoints, vehicleLocationName, vehicleTally } from "../../rules/vehicle/vehicle";
@@ -87,7 +87,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
   const nameSize = Math.min(84, Math.floor(1020 / (Math.max(name.length, 1) * 0.62)));
   const motive = motiveRowOf(record);
   const rating = engineRating(record);
-  const bv = vehicleBv(record, catalog);
+  const bv = vehicleBattleValue(record, catalog);
   const cost = vehicleCost(record, catalog);
   const tally = vehicleTally(record, catalog);
   const official = officialLabel(vehicleOfficialState(record));
