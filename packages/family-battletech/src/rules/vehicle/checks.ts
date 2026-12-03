@@ -20,11 +20,12 @@ import type { OfficialState } from "../official";
 import { officialLabel } from "../official";
 import { phaseIn, windowOf } from "../time";
 import { own, stemOf, tidy } from "../walk";
-import { enginePossible, equipmentOffered, armorPossible, partInBook } from "./availability";
+import { enginePossible, engineKnown, equipmentOffered, armorPossible, partInBook } from "./availability";
+import { levelThreeFindings } from "./level-three";
 import { omniFindings, omniWeights } from "./omni";
 import {
-  SMALL_BIN, ammoIdOf, amplifierTons, armorLimit, armorLocations, armorPointsFor, assignedArmor, baseRating, baseSlots, engineRating, engineWeight, energyHeat, flankMP, freeHeatSinks, isFusion, itemFacts, motiveRowOf,
-  mountLocations, rowOf, slotTally, suspensionFactor, vehicleLocationName, vehicleTally,
+  SMALL_BIN, ammoIdOf, amplifierTons, armorLimit, armorLocations, armorPointsFor, assignedArmor, baseRating, baseSlots, engineRating, engineSlots, engineWeight, energyHeat, flankMP, freeHeatSinks, isFusion, itemFacts, motiveRowOf,
+  levelThreeOf, mountLocations, rowOf, slotTally, suspensionFactor, vehicleLocationName, vehicleTally,
 } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 
@@ -100,7 +101,7 @@ const engineCheck: VehicleCheck = {
   run({ record }) {
     const out: Finding[] = [];
     const type = record.engine.type;
-    const known = VEHICLE_ENGINES.some((e) => e.id === type);
+    const known = engineKnown(type, record);
     const edition = bookOf(record);
     const name = own(ENGINE_TYPES.types, type) ? ENGINE_TYPES.types[type]?.name : type;
     if (!known) {
@@ -127,10 +128,11 @@ const engineCheck: VehicleCheck = {
     const rating = engineRating(record);
     if (base !== null && rating !== null) {
       if (base < VEHICLE_RULES.engine.min) out.push(finding("engine", "note", `The formula gives a rating of ${num(base)}; the least a vehicle may have is ${VEHICLE_RULES.engine.min}, so the engine is rated ${VEHICLE_RULES.engine.min}.`, { where: { field: "cruise" }, cite: tm(100), rule: "engine-table" }));
-      if (base > VEHICLE_RULES.engine.max) out.push(finding("engine", "error", `The speed asked for needs an engine rated ${num(Math.ceil(base / 5) * 5)}; no vehicle engine is rated above ${VEHICLE_RULES.engine.max}.`, { where: { field: "cruise" }, cite: tm(100), rule: "engine-table" }));
+      const top = levelThreeOf(record)?.engines[type]?.large === true ? (levelThreeOf(record)?.largeMaxRating ?? VEHICLE_RULES.engine.max) : VEHICLE_RULES.engine.max;
+      if (base > top) out.push(finding("engine", "error", `The speed asked for needs an engine rated ${num(Math.ceil(base / 5) * 5)}; no ${top === VEHICLE_RULES.engine.max ? "vehicle" : "large"} engine is rated above ${top}.`, { where: { field: "cruise" }, cite: tm(100), rule: "engine-table" }));
     }
     if (rating !== null && engineWeight(record) === null) out.push(finding("engine", "warning", `The Master Engine Table has no ${type} engine of rating ${rating}, so its weight is not known.`, { where: { field: "engine" }, cite: tm(101), rule: "engine-table" }));
-    const lost = VEHICLE_ENGINES.find((e) => e.id === type)?.slots ?? 0;
+    const lost = engineSlots(record);
     if (lost !== 0) out.push(finding("engine", "note", lost > 0 ? `The ${type} engine takes ${plural(lost, "item slot")}.` : `The ${type} engine gives ${plural(-lost, "extra item slot")}.`, { where: { field: "engine" }, cite: ENGINE_SLOTS_CITE }));
     return out;
   },
@@ -419,7 +421,8 @@ const minimumAmmoCheck: VehicleCheck = {
 
 export const VEHICLE_CHECKS: VehicleCheck[] = [typeCheck, weightCheck, engineCheck, armorCheck, heatCheck, equipmentCheck, turretCheck, timeCheck, officialCheck];
 /** The checks of an edition's own vehicle rules, run after the table above and each returning nothing where the edition has none. */
-export const EDITION_VEHICLE_CHECKS: VehicleCheck[] = [omniCheck, artemisCheck, minimumAmmoCheck];
+const levelThreeCheck: VehicleCheck = { id: "level-three", run: ({ record, catalog }) => levelThreeFindings(record, catalog) };
+export const EDITION_VEHICLE_CHECKS: VehicleCheck[] = [omniCheck, artemisCheck, minimumAmmoCheck, levelThreeCheck];
 
 /** Every finding for the unit. Never throws: a check that fails on a record it does not understand gives a note. Under an edition with its own book, the checks the book has no rules for are left out (it names no
  * year, era or rules level) and each finding is cited to the book's page for its rule. */

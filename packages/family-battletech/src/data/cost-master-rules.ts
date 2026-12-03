@@ -61,10 +61,15 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
       combine: 150_000, "battlemech-turret-shoulder": { perWeight: 10_000 }, "battlemech-turret-head": { perWeight: 10_000 }, "battlemech-turret-quad": { perWeight: 10_000 },
       // The Expanded BattleMech Cost Table prices the sensors by the tonnage of the system (p. 87): the variable-range system 10,000 a ton, Multi-Trac II 5,000 a ton.
       "variable-range-targeting": { perWeight: 10_000 }, "multi-trac-ii": { perWeight: 5_000 },
+      // The Expanded Vehicle Costs Table (p. 88): additional crew 5,000; amphibious equipment, coolant systems, the mobile HQ's communications gear and the drone control, remote and sensor equipment 10,000 a ton; the dune buggy the
+      // vehicle's tonnage squared x 10 and the snowmobile x 1; the mast mount 50,000. The bridgelayer, bulldozer, minesweeper, MASH unit and jet booster print the figures the catalog already prices them at.
+      "additional-crew": 5_000, "amphibious-equipment": { perWeight: 10_000 }, "coolant-system": { perWeight: 10_000 }, "mobile-hq": { perAmount: 10_000 },
+      "drone-carrier-package": { perWeight: 10_000 }, "drone-remote-equipment": { perWeight: 10_000 }, "drone-sensor-equipment": { perWeight: 10_000 },
+      "dune-buggy-equipment": { perUnitTonSquared: 10 }, "snowmobile-equipment": { perUnitTonSquared: 1 },
     },
     // The rows Maximum Tech lists and prints no price for: the long-range, short-range, anti-aircraft and Multi-Trac systems and the satellite uplink (pp. 87-89 have none), both tech bases.
-    // The utility 'Mech's cargo bay has no price either: the Utility Mech Equipment Table prints none (p. 65).
-    unpriced: ["long-range-targeting", "short-range-targeting", "anti-aircraft-targeting", "multi-trac", "enhanced-satellite-uplink", "cargo-bay", "hand-held-weapon"].flatMap((stem) => [`${stem}-is`, `${stem}-clan`]),
+    // The utility 'Mech's cargo bay has no price either: the Utility Mech Equipment Table prints none (p. 65), nor do the vehicle tables for vehicle jump jets (the 'Mech jump jet price is a 'Mech's, p. 88).
+    unpriced: ["long-range-targeting", "short-range-targeting", "anti-aircraft-targeting", "multi-trac", "enhanced-satellite-uplink", "cargo-bay", "hand-held-weapon", "vehicle-jump-jets"].flatMap((stem) => [`${stem}-is`, `${stem}-clan`]),
     // Its ammunition prices a ton (p. 87), by catalog id without its tech base ending.
     ammo: {
       "ammo-heavy-flamer": { perTon: 2_000 }, "ammo-light-ac-2": { perTon: 2_000 }, "ammo-light-ac-5": { perTon: 5_000 },

@@ -263,7 +263,7 @@ export const CONFIGURATION_COST: Record<string, { structureFactor?: number; conv
 // (printed p.282). A catalog row with no key here is reported as unpriced, never guessed.
 // ---------------------------------------------------------------------------------------------------------------
 /** C-bills each; or per whole ton of the item's weight; or per ton of the 'Mech (the book's "xTT" formulas: spikes are 50 x tonnage). */
-export type Price = number | { perAmount: number } | { perTon: number } | { perUnitTon: number } | { perRating: number } | { perWeight: number; base?: number };
+export type Price = number | { perAmount: number } | { perTon: number } | { perUnitTon: number } | { perUnitTonSquared: number } | { perRating: number } | { perWeight: number; base?: number };
 // `perWeight` is C-bills for each ton of the item's own weight, not rounded to whole tons (a turret: 5,000 x the turret's tonnage), plus `base` where the table prints one (the drone operating system).
 interface PriceGroup extends Sourced {
   prices: Record<string, Price>;
