@@ -76,7 +76,13 @@ hundred.
   is Jessica's, and it is a security one — the Imperium is only beginning to understand how LeShaii telepathy works,
   and anyone with access to classified information will eventually need the same training (ch. 47).
 - **Communications.** A linked pair or group can talk without radios, which makes a LeShaii an EMP-proof comm
-  network (ch. 99, 101). Familiarity is the limit: a network of strangers is much weaker than a network of friends.
+  network (ch. 99, 101). Familiarity is the limit: a network of strangers is much weaker than a network of
+  friends. Ch. 101 is the network at the distance ch. 99 planned for, and what it costs: C'rise reaches **Rain**
+  from the Snarl at **04:35**, as a voice "like red-hot glass behind Rain's eyes", with the coordinates
+  arriving as "strokes of fire" across her eyelids, and her own apology — "I've never touched someone so far
+  away before, and this is more power than I'm used to". Rain is left with a head that throbs for minutes and an
+  AI telling her the contact was "far outside the normal range" of her brain activity; the message then travels
+  the rest of the way by voice.
 - **Concealment.** A LeShaii can flood a mind with distraction — Cassie calls it being squirted with "psycher-ink",
   like an octopus (ch. 103).
 - **Attack.** Psychic force is a weapon: a wave of panic that breaks an enemy's nerve, a scream that stuns, a

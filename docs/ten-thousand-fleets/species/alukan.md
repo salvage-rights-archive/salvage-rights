@@ -91,6 +91,9 @@ That single line explains most of their design: colouring, pod structure, swimmi
   (ch. 89).
 - **Mating and sexuality.** Among Alu'kan men, bisexuality is described as the norm (ch. 46, author's note). Mating
   is a family matter rather than a courtship, which is why Pika finds human dating incomprehensible (ch. 46).
+  Ch. 101 has Whisper name Rain's position back at her — "how insistent you are that you have no interest in
+  following the standard mating practices of your people" — which is the canon statement that the custom can be
+  declined, at least by a cadet raised among humans.
 - **Ringnets.** Networks of related pods that visit the sacred terrace-pools of Alu together; the matriarchs treat
   the visits as a mark of respect to the Progenitors (ch. 46).
 - **Arts.** Alu'kan poetry is common enough that a human keeps a book of it among a dead friend's effects (ch. 90),

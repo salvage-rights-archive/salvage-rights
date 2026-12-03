@@ -4692,3 +4692,120 @@ locations", and the meeting at his son's school), the mid-chapter advertisement 
 text), and the dramatis personae's annotations — "Burninating the peasants. I mean vines. AI: Iceni", "Has
 the football. AI: Lyra", "Has horror stories about all sorts of things in the jungle…", "These people are
 sus.", "Completely, 100% innocent, right?"
+
+## Chapter 101 — Muster
+
+**Stated.** 22 August 2848, Academy Hill, Vidako — from 04:35, when C'rise's message wakes Rain, to the
+platoon's departure on the Sakers at first light. Rain's POV.
+
+**The message.** Rain comes awake screaming in the dark of her dorm room, "and nearly hit her head on the
+frame of the top bunk where C'rise usually slept", and for a moment she is back in the house her mother's
+men came to. Then the voice arrives behind her eyes, "like red-hot glass": "Rain, this is C'rise. I don't
+have very much time - we're in the Snarl, and we've found the missing Medisynth bio prospector team. I need
+you to tell that to Lieutenant Commander Libby, and I need you to give him our coordinates. We need Sakers
+and a medical team, because we may have wounded for transport." Whisper reads her neurons as "firing at an
+exceptional rate… far outside the normal range", and C'rise's apology comes with the coordinates, which land
+as "strokes of fire" across Rain's eyelids: "I've never touched someone so far away before, and this is more
+power than I'm used to."
+
+**The room.** Vee is awake and climbing down, and Rain hugs her before she can think about it — "feathers
+and bare skin", because Vee often does not bother with a nightshirt — and Whisper's comment is that the
+memories surfacing now are "interesting… Particularly with how insistent you are that you have no interest
+in following the standard mating practices of your people." Vee's answer to the emergency is practical: "I'm
+having Lizzie send notes to both Marlowe and Libby. We'll go to whichever of them responds first, alright?
+But that means we need to get dressed." It is 04:39. Rain has Whisper call Pika down to the lobby, and the
+three of them are moving in under five minutes. On the way past the door of the room Milla Cieszyński shares
+with Lucy Dwyer and Sloane Emonstone-Granville, Rain remembers the military police coming "right before
+curfew" three days earlier to escort Milla to the infirmary, and that she has not been back since, and that
+the MPs have not come back either.
+
+**The report.** Marlowe is behind her desk in an unwashed braid and no makeup, her jacket over the chair and
+no junior officer at the front desk, and her first order is "Start from the beginning." Rain's account is
+timed to the minute — "I woke about oh-four-thirty-five, Imperial Standard Time" — and Whisper's log carries
+the name of the team and the answer to the commandant's sharpest question, whether the squad is near the
+Snarl or in it: "In it, sir." Marlowe's reply is a single order to her AI: "Amarok. Raise academy alert to
+threat condition Alpha. Log this and send it to Admiral Townshend. Reliable report of cadet squad engaged in
+the Snarl. I am forming an ad-hoc platoon and executing an air drop to relieve our squad and evacuate
+potential civilian casualties. Lieutenant Commander Libby will be my XO for the mission. Transferring
+command of the academy to Lieutenant Kekoa until my return. Full debrief at that time." A klaxon sounds and
+a recorded voice announces that "This facility is now operating under threat condition alpha"; Marlowe
+silences it in her own office only, and the tablets get the same notice.
+
+**The force chart.** "I suppose I can't leave the three of you behind," Marlowe mutters — "That makes a full
+squad. Libby, and two fourth years for the other squads…" — and Vee asks for the pen. Her case is trust
+rather than rank, "people who've worked together before and trust each other", plus "you probably at least
+want Jessica, or all the imperial guards will basically explode from frustration". The commandant's answer
+is "Fine. Consider this a training exercise", two minutes to draw up a platoon, and one constraint: "every
+mech either needs integrated thrusters or a drop pack." Not half an hour later the squads are read out on
+the tarmac: **Alpha** — Marlowe, Rain, Vee and Pika; **Beta** — Libby, Vijay Iyer, Christina Fortin and
+Semirye de Ligne; **Gamma** — Abioye Taiwo and Cal Madine, and Rain stops listening once her own name has
+been called.
+
+**The platoon.** Sixteen hangars stand open and sixteen Sakers already have their rotors turning, with five
+corpsmen loading supplies and every cadet in a jumpsuit with half a dozen protein bars in a pocket. Marlowe
+wears the same jumpsuit, marked only by the rank patches and the black ace of spades. The machines are nine
+Tyros flown by second years, carrying "a mix of laser rifles that matched her own, Broadleaf Arms 30
+millimeter seven barreled Rotary Autocannons, and the new Thermic Labs snub-nosed flame guns", three
+Outriders "only slightly larger than the training mechs", two Janissaries — Iyer's and Libby's — and Semirye
+de Ligne's Culverin, the only one, which she keeps after "a screaming match between her and Doctor Seung"
+that ends when the commandant makes her promise to stay far in the rear as fire support. And the Revenant
+Wolf: "nearly double the mass of a Tyro", moving in a way that makes "some primitive part of Rain's brain"
+scream predator. Marlowe's brief is that the civilians may include wounded, that the terrain briefing is
+already on the 'Mech computers, and that "We are going in hot."
+
+**The lift.** Rain runs through the open bay door of her hangar to Tyro **unit forty-four**, climbs the rope
+ladder, seals the armour and makes the connection, and finds her point of view "fourteen meters above the
+floor of the hangar" with the Centauran Optics rifle in the rack to her left. Batteries 99%, the drop pack
+full, the autocannons loaded. Each Saker carries one 'Mech slung beneath it on cables, and the flight goes
+over San Teodoro at first light with people stopping in the streets to point, then out across the jungle
+canopy toward the interior. "We're coming," Rain says, to herself and to whatever of the link remains.
+"We're coming for you."
+
+**Matched already.** The Revenant Wolf as Marlowe's machine (`07-` §2, `12-` §5); the Tyro, Outrider,
+Janissary and Culverin mix (`07-` §2, `02-`); the Broadleaf rotary autocannon and the Thermic Labs flame gun
+(`07-` §2); Sakers carrying 'Mechs (`12-` §4); Amarok as Marlowe's AI (`11-` §7, `19-` §6); Whisper as
+Rain's (`19-` §6); Kekoa and Libby as officers (`11-` §5, `22-` §1); Milla's quarantine and the questions
+around it (`11-` §10); C'rise's telepathy as an EMP-proof network already citing ch. 101
+(`species/leshii.md` §3); Tycho Hall's third floor and room 207 (`12-` §6).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+
+| --- | --- | --- |
+
+| **The Muster platoon** | Four squads, sixteen machines, the squads named and the lift counted | `12-` §3 |
+
+| **Threat condition Alpha** | The alert, the klaxon, the tablet notice, and who commands in her absence | `12-` §6 |
+
+| **Acting command** | Kekoa holds the academy; Libby is XO of the mission | `11-` §5 |
+
+| **Lizzie** | Vee's AI, named as the one sending the notes | `19-` §6 |
+
+| **Whisper's log** | The telepathic message recorded, quoted and defended | `19-` §4 |
+
+| **The relay's cost** | A human reached at range, through pain, with coordinates as light | `species/leshii.md` §3 |
+
+| **Feathers at night** | Vee sleeping without a nightshirt; a hug is feathers and skin | `species/torean.md` |
+
+| **Opting out of custom** | Whisper on Rain and her people's mating practices | `species/alukan.md` |
+
+| **The Tyro's height** | Fourteen metres in ch. 101 against sixteen in ch. 24 | `02-` |
+
+| **The Revenant Wolf's mass** | "Nearly double" a Tyro, beside the sheet's sixty tonnes | `07-` §2 |
+
+| **Milla's absence** | Three days, the MPs, and no return | `11-` §10, `22-` §2 |
+
+**Open, filed where the docs keep them.** The platoon's unnamed pilots: ch. 101 names eleven of the sixteen,
+and Rain stops listening after her own name, so the rest of Gamma and all of the fourth squad are unknown
+(`12-` §8, new). Milla's rash stays open and now carries ch. 101's account of the same afternoon (`11-`
+§10). Nothing else: the chapter answers where the squad is and who it reports to, and its only other loose
+end — whether Kekoa keeps the academy after the drop — is ch. 102's and later chapters' business.
+
+**Not added.** The author's note (the *Second Awakening* blurb that opens the capture, the welcome to Marvek
+the Warlord, Patreon at chapter 121 and the twenty-chapter lead, the discord, the mech link and Victor
+Yanez's art, the aside that it is a "Rain POV!", and the paragraph about the Labyrinth Secret Lair), the
+mid-chapter advertisement (the same *Second Awakening* text), and the dramatis personae's annotations —
+"Wife of Catalina, Captain and Commandant of the academy, Ace pilot of the Revenant Wolf. Getting a crew
+together. AI: Amarok", "Backup.", "Playing a satellite dish in this chapter. AI: Whisper", "A voice in
+Rain's head.", "Voluntold into a new role."
