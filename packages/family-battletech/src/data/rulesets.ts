@@ -19,6 +19,8 @@ export interface ListedBy {
   level: RulesLevel;
   book: string;
   page: number;
+  /** The book is named only because the catalog row the weight comes from is cited to it, and the edition builds from no rule of it (Maximum Tech prints no weight for the jump pack). */
+  weightFrom?: true;
 }
 
 /** Builds a list: every key at the book's level and page. A key already listed keeps its first (lower) listing. */
@@ -120,7 +122,7 @@ const REVISED_EQUIPMENT = listing(MASTER_RULES_REVISED_RULES.book, "standard", [
 const REVISED_PARTS = listing(MASTER_RULES_REVISED_RULES.book, "standard", PARTS_IN_EDITION["master-rules-revised"] ?? []);
 // Maximum Tech's Level Three lists join them (a key the Master Rules book lists keeps that lower listing). The items it lists but prints no weight for are cited to the book their catalog row comes from.
 listing(MAXIMUM_TECH, "experimental", MAXIMUM_TECH_REVISED_LIST, REVISED_EQUIPMENT);
-for (const { id, book, page } of MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS) listing(book, "experimental", [[id, page]], REVISED_EQUIPMENT);
+for (const { id, book, page } of MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS) if (!REVISED_EQUIPMENT.has(id)) REVISED_EQUIPMENT.set(id, { level: "experimental", book, page, weightFrom: true });
 listing(MAXIMUM_TECH, "experimental", PARTS_IN_BOOK[MAXIMUM_TECH] ?? [], REVISED_PARTS);
 
 export const MASTER_RULES_REVISED: Ruleset = {
@@ -243,9 +245,9 @@ export const familyOffered = (editionId: string | undefined, unitType: string): 
 /** Whether the ruleset's edition has the chassis part, body type or construction option: always, unless the edition keeps a list of its own. */
 export const partListed = (kind: string, key: string, ruleset: Ruleset): boolean => ruleset.parts === undefined || ruleset.parts.has(`${kind}:${key}`);
 
-/** The part twin of `rowOffered`: the edition lists the part (or its lists are lifted at `level`), and a part only some editions print (`onlyEditions`) names this one. */
-/** The books the lists of an edition name (the Master Rules book, Maximum Tech, and a book a list cites a row to): a finding cited to one of them is cited to a book the edition builds from. */
-export const listedBooks = (ruleset: Ruleset): ReadonlySet<string> => new Set([...(ruleset.equipment?.values() ?? []), ...(ruleset.parts?.values() ?? [])].map((by) => by.book));
+/** The books whose rules the lists of an edition build from (the Master Rules book and Maximum Tech): a finding cited to one of them is cited to a book the edition plays. A book named only for the weight of a row it takes from the catalog (`weightFrom`) is not one. */
+export const listedBooks = (ruleset: Ruleset): ReadonlySet<string> =>
+  new Set([...(ruleset.equipment?.values() ?? []), ...(ruleset.parts?.values() ?? [])].filter((by) => by.weightFrom !== true).map((by) => by.book));
 
 /** Whether a unit at `level` reaches the level of the list that offers an equipment row (`equipment`) or a part (`kind:key`), for an edition that gives levels by list; always where it does not, or no level is asked. */
 export const reachesListed = (kind: "equipment" | "part", key: string, ruleset: Ruleset, level: RulesLevel | undefined): boolean => {
@@ -262,6 +264,7 @@ export function techBaseOffered(ruleset: Ruleset, techBase: string, level?: Rule
   return by !== undefined && (level === undefined || rank(level) >= rank(by.level));
 }
 
+/** The part twin of `rowOffered`: the edition lists the part (or its lists are lifted at `level`), and a part only some editions print (`onlyEditions`) names this one. */
 export const partOffered = (kind: string, key: string, editionId: string | undefined, level?: RulesLevel): boolean => {
   const ruleset = rulesetOf(editionId);
   const only = partFacts(kind, key)?.onlyEditions;

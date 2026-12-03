@@ -448,3 +448,13 @@ describe("the page a finding cites under the edition", () => {
     expect(cites(built(EDITION, { tons: 105 }), "weight").some((c) => c?.book === BOOK)).toBe(true);
   });
 });
+
+describe("a body or part the Master Rules book does not list, at Level Two", () => {
+  it("is one error, from the list, and not also a level error in the words of another game's levels", () => {
+    for (const configuration of ["tripod", "lam"] as const) {
+      const record = under(EDITION, { configuration, rulesLevel: "standard" });
+      const said = findings(record).filter((f) => f.level === "error" && f.where?.field === "configuration");
+      expect(said.map((f) => f.check), configuration).toEqual(["configuration"]);
+    }
+  });
+});

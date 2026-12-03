@@ -210,10 +210,13 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   }
   const config = configurationOf(record.configuration);
   if (config) {
-    const level = config.rulesLevel === DEFAULT_LEVEL ? partLevel("configuration", record.configuration) : config.rulesLevel;
-    const phase = rowPhase(config, record.techBase, window);
+    // An edition that gives levels by list asks its list for the body, and an unlisted body is for the configuration check to say (not a second error in another game's levels).
+    const byList = ruleset.rules?.levels === "by-list";
+    const level = byList ? listedPartLevel("configuration", record.configuration, ruleset) : config.rulesLevel === DEFAULT_LEVEL ? partLevel("configuration", record.configuration) : config.rulesLevel;
+    const bodyUnlisted = byList && listedLevel("part", `configuration:${record.configuration}`, ruleset) === undefined ? { unlisted: true as const } : {};
+    const phase = byList ? null : rowPhase(config, record.techBase, window);
     const prototype = record.techBase === "clan" ? (config.clanPrototypeYear ?? config.prototypeYear) : config.prototypeYear;
-    items.push(asListed({ what: "configuration", name: config.name, ...inPhase(level, phase, prototype, record.techBase === "clan" ? (config.clanAvailability ?? config.availability) : config.availability), cite: config.levelCite, where: { field: "configuration" } }, listed(config.games, ruleset), ruleset));
+    items.push(asListed({ what: "configuration", name: config.name, ...inPhase(level, phase, prototype, record.techBase === "clan" ? (config.clanAvailability ?? config.availability) : config.availability), cite: byList ? (citeOfList("part", `configuration:${record.configuration}`, ruleset) ?? config.levelCite) : config.levelCite, where: { field: "configuration" }, ...bodyUnlisted }, listed(config.games, ruleset), ruleset));
   }
   const baseListed = techBaseOffered(ruleset, record.techBase);
   // Where levels come by list and the edition has no rules for a base, the unit-type check says so already.
