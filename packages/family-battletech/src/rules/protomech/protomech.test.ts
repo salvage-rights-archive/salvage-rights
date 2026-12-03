@@ -161,6 +161,13 @@ describe("the ProtoMech-only items", () => {
     expect(protoCost(record, catalog).lines.find((l) => l.label === "Streak LRM 7")?.cost).toBe(105_000);
   });
 
+  it("takes the boosted Running MP into the Speed Factor with no extra 1 (owner's ruling of 2026-12-03: match Mordel and MegaMekLab)", () => {
+    const plain = newProtoRecord({ tons: 5, walk: 4, year: 3090 });
+    const boosted = { ...plain, booster: true, rulesLevel: "experimental" as const };
+    expect(protoBattleValue(plain, catalog).offensive.speed).toBe(6); // 4 x 1.5
+    expect(protoBattleValue(boosted, catalog).offensive.speed).toBe(8); // twice the Walking MP, nothing added
+  });
+
   it("weighs the magnetic clamp by the tonnage of the ProtoMech and holds it to the torso; the quad melee system is not offered to a biped", () => {
     const kgAt = (tons: number) => tally(record({ tons, mounts: [mount("c", "magnetic-clamp-system-clan", "t")] }), catalog).total - tally(record({ tons, mounts: [] }), catalog).total;
     expect([kgAt(5), kgAt(8), kgAt(10)]).toEqual([250, 500, 1000]);
