@@ -6,7 +6,7 @@
 import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, MYOMER, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import { DEFAULT_EDITION, EDITIONS, offeredEditions, editionName } from "../data/editions";
 import type { Edition } from "../data/editions";
-import { asksLevels, familyOffered, lendsStarLeague, namesEras, partListed, rowOffered, rulesetOf } from "../data/rulesets";
+import { asksLevels, buildsUnitType, familyOffered, lendsStarLeague, namesEras, partListed, rowOffered, rulesetOf } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import { lowestLevelFor, levelAtLeast, levelRow } from "./levels";
@@ -33,8 +33,8 @@ export interface ChassisCopy {
 /** A name with "(copy)" after it: on its own where the name is empty or blank, so a name read with a space between its parts never shows a doubled or a trailing space. */
 export const copyName = (name: string): string => (name.trim() === "" ? "(copy)" : `${name.trim()} (copy)`);
 
-/** The editions a unit of `editionId` may be copied to: every offered edition but its own. */
-export const copyTargets = (editionId: string): Edition[] => offeredEditions().filter((edition) => edition.id !== editionId);
+/** The editions a unit of `editionId` and of unit type `family` ("mech", "omnimech", "vehicle"...) may be copied to: every offered edition but its own that builds the family. */
+export const copyTargets = (editionId: string, family: string): Edition[] => offeredEditions().filter((edition) => edition.id !== editionId && buildsUnitType(edition.id, family));
 
 /** How the target edition names itself in a sentence. */
 const targetName = (targetEditionId: string): string => rulesetOf(targetEditionId).rules?.name ?? editionName(targetEditionId);
@@ -54,7 +54,7 @@ function lacksOf(record: MechRecord, targetEditionId: string, catalog: Catalog):
 
   // The unit type and tech base.
   const type = mechTypeOf(record);
-  if (!target.unitTypes.includes(type.id)) add(type.label);
+  if (!buildsUnitType(targetEditionId, type.id)) add(type.label);
   if (!target.techBases.includes(record.techBase)) {
     const label = record.techBase === "mixed" ? "Mixed technology" : record.techBase;
     add(label, `Builds ${target.techBases.map((b) => (b === "clan" ? "Clan" : "Inner Sphere")).join(" or ")} only.`);
@@ -111,6 +111,8 @@ function lacksOf(record: MechRecord, targetEditionId: string, catalog: Catalog):
 }
 
 type Dated = { year?: number | null; era?: string; rulesLevel?: MechRecord["rulesLevel"] };
+/** A record of any family that is built under an edition: it has the edition's id and the fields the edition may leave off (a 'Mech, an OmniMech chassis with its configurations, a vehicle). */
+type Fittable = Dated & { editionId: string; configurations?: Dated[] };
 
 function fitOne(unit: Dated, ruleset: Ruleset, whole: boolean): void {
   if (!namesEras(ruleset)) {
@@ -123,10 +125,10 @@ function fitOne(unit: Dated, ruleset: Ruleset, whole: boolean): void {
 /** A unit's year, era and level as its own edition reads them: where the edition names no eras it has no year and no era, and where the edition asks no levels it is Standard. A unit
  * the edition does not change is left as it is. An OmniMech chassis is read the same, each configuration with it. It changes the unit it is given and returns it. The copy to another
  * edition, every import and a new unit all pass through here, so no unit under such an edition carries a year, an era or a level it has no use for. */
-export function fitToEdition<T extends MechRecord | OmniChassis>(unit: T): T {
+export function fitToEdition<T extends Fittable>(unit: T): T {
   const ruleset = rulesetOf(unit.editionId);
   fitOne(unit, ruleset, true);
-  if ("configurations" in unit) for (const configuration of unit.configurations) fitOne(configuration, ruleset, false);
+  for (const configuration of unit.configurations ?? []) fitOne(configuration, ruleset, false);
   return unit;
 }
 
