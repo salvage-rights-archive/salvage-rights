@@ -109,6 +109,9 @@ export function mountKg(mount: ProtoMount, catalog: Catalog, record: Pick<ProtoR
   return typeof tons === "number" ? Math.round(tons * 1000) : undefined;
 }
 
+/** Whether a mount may carry armor-piercing rounds: only a ProtoMech autocannon (TO:AUE p. 98; TW p. 140 limits the round to standard and light autocannons). */
+export const takesPiercing = (mount: Pick<ProtoMount, "equipmentId">): boolean => mount.equipmentId !== null && PROTO_AC_ROWS.includes(mount.equipmentId);
+
 /** The weight of the ammunition carried for a mount (the weight per shot x the shots, up to the next whole kilogram, p. 88); 0 for an item with none. */
 export function ammoKg(mount: ProtoMount): number {
   const shots = mount.shots !== undefined && mount.shots > 0 ? mount.shots : 0;
@@ -116,7 +119,7 @@ export function ammoKg(mount: ProtoMount): number {
   if (launch) return Math.ceil(tidy(shots * tubesOf(mount) * launch.launcher.kgPerMissile));
   const per = mount.equipmentId === null ? undefined : own(PROTO_AMMO_KG.rows, mount.equipmentId);
   // An armor-piercing round for a ProtoMech autocannon weighs twice a standard one (a ton holds half as many shots, TW p. 140; the Proto-AC may use it, TO:AUE p. 98).
-  const piercing = mount.equipmentId !== null && PROTO_AC_ROWS.includes(mount.equipmentId) ? Math.min(shots, Math.max(0, mount.apShots ?? 0)) : 0;
+  const piercing = takesPiercing(mount) ? Math.min(shots, Math.max(0, mount.apShots ?? 0)) : 0;
   return per === undefined ? 0 : Math.ceil(tidy((shots + piercing) * per));
 }
 

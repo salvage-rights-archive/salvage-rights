@@ -176,3 +176,31 @@ test("an Ultraheavy glider ProtoMech: offered at Advanced rules in its years, bu
   await page.goto(HOME);
   await expectPage(page.getByText(/Glider, Ultraheavy ProtoMech/).first()).toBeVisible();
 });
+
+test("a ProtoMech autocannon offers armor-piercing shots, only for itself, at 320 px, and the sheet and text copy show them", async ({ page }) => {
+  test.setTimeout(180_000);
+  await page.setViewportSize({ width: 320, height: 700 });
+  await startProto(page, "Piercer");
+  await page.getByLabel("Year", { exact: true }).fill("3080");
+  await page.getByLabel("Rules level").selectOption("advanced");
+  await page.getByLabel("Torso armor", { exact: true }).fill("10");
+  await page.getByRole("combobox", { name: "Add to Torso" }).selectOption({ label: "ProtoMech AC/2" });
+  await page.getByRole("button", { name: "Add to Torso" }).click();
+  await page.getByRole("combobox", { name: "Add to Torso" }).selectOption({ label: "ER Micro Laser" });
+  await page.getByRole("button", { name: "Add to Torso" }).click();
+  // Only the autocannon is offered the field; the laser is not.
+  await expect(page.getByLabel("Armor-piercing shots")).toHaveCount(1);
+  await expect(page.getByText(/Total Warfare p\. 140/)).toBeVisible();
+  await page.getByLabel("Shots of ammunition").fill("8");
+  await page.getByLabel("Armor-piercing shots").fill("3");
+  await expect(page.getByLabel("Armor-piercing shots")).toHaveValue("3");
+  const box = await page.getByLabel("Armor-piercing shots").boundingBox();
+  expect(box?.height ?? 0).toBeGreaterThanOrEqual(43.5);
+  const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+  expect(widths.scroll).toBe(widths.client);
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  await page.getByRole("link", { name: "Record sheet" }).first().click();
+  await expect(page.getByRole("heading", { name: "ProtoMech record sheet" })).toBeVisible();
+  await expect(page.getByText(/8 shots \(3 armor-piercing\)/).first()).toBeAttached();
+});
