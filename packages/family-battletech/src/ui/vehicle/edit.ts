@@ -6,12 +6,12 @@ import { isChassis } from "../../rules/omni-core";
 import { copyVehicleChassisToEdition, copyVehicleToEdition } from "../../rules/vehicle/copy";
 import type { VehicleChassis } from "../../rules/vehicle/omni";
 import type { VehicleStorage } from "./storage";
-import { SMALL_BIN, armorLocations } from "../../rules/vehicle/vehicle";
+import { SMALL_BIN, armorLocations, levelThreeOf } from "../../rules/vehicle/vehicle";
 import type { VehicleMount, VehicleRecord } from "../../rules/vehicle/vehicle";
 import { equipmentOffered } from "../../rules/vehicle/availability";
 import { asEquipment, defaultMunitionId, offeredChoices } from "../../rules/munitions";
 import { motiveOf } from "../../data/vehicle";
-import { tidy } from "../../rules/walk";
+import { stemOf, tidy } from "../../rules/walk";
 
 /** An edit to a record, and the callback the page hands each panel: edits with the same `field` in a row (one visit to a field) are one Undo step. */
 export type VehicleChange = (draft: VehicleRecord) => void;
@@ -72,6 +72,20 @@ export function syncArmorLocations(draft: VehicleRecord): void {
   const known = armorLocations(draft);
   for (const loc of known) draft.armor.points[loc] ??= 0;
   for (const [loc, n] of Object.entries(draft.armor.points)) if (n === 0 && !known.includes(loc)) delete draft.armor.points[loc];
+}
+
+/** The place a new item starts in: the one place its entry names under Maximum Tech's special additions (a bulldozer in the front, a MASH unit in the rear, amphibious equipment in the motive system), else the front for a
+ * weapon and the body for the rest. */
+export function defaultPlace(record: Pick<VehicleRecord, "editionId">, row: EquipmentRow): string {
+  const place = levelThreeOf(record)?.additions.find((a) => a.stems.includes(stemOf(row.id)))?.places?.[0];
+  return place ?? (row.kind === "weapon" ? "f" : "body");
+}
+
+/** The paper doll's own codes for the record's locations (doll/vehicle-doll.tsx): with a second turret the first is its rear turret `bt` and the second its front turret `ft`, and a VTOL's chin turret is the doll's `t`. */
+export function dollCodes(record: Pick<VehicleRecord, "motive" | "turret" | "editionId" | "levelThree">): Record<string, string> {
+  const here = armorLocations(record);
+  if (here.includes("t2")) return { t: "bt", t2: "ft" };
+  return here.includes("ch") ? { ch: "t" } : {};
 }
 
 /** A mount id no mount of the record has. */

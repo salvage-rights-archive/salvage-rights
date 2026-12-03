@@ -3,7 +3,8 @@
 // follows the publisher's. The type never goes under 20 units. Pure: it reads nothing but its props. The sheet is paper: white, with black ink.
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import { bookName, bvLabel } from "../../data/editions";
-import { namesEras, rulesetOf } from "../../data/rulesets";
+import { asksLevels, namesEras, rulesetOf } from "../../data/rulesets";
+import { DEFAULT_LEVEL, levelRow } from "../../rules/levels";
 import { mapsheetsText } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { chosenMunition, nameWithMunition } from "../../rules/munitions";
@@ -24,6 +25,7 @@ import Frame from "../sheet/Frame";
 import type { Rect } from "../sheet/Frame";
 import { INK, squeeze, wrap } from "../sheet/text";
 import VehicleDiagram from "./VehicleDiagram";
+import { dollCodes } from "./edit";
 
 export const SHEET_WIDTH = 1700;
 export const SHEET_HEIGHT = 2200;
@@ -129,6 +131,8 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
     ["Tonnage", `${String(record.tons)} tons`],
     ["Tech base", TECH[record.techBase]],
     namesEras(ruleset) ? ["Year", record.year === null ? "not set" : String(record.year)] : ["Rules edition", editionLine(record.editionId, ruleset)],
+    // An edition that gives its levels by list (Level Two and Level Three) prints the unit's level beside its edition, as the 'Mech sheet does.
+    ...(asksLevels(ruleset) && !namesEras(ruleset) ? [["Rules level", levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label] as [string, string]] : []),
     ["Cruising MP", String(record.cruise)],
     ["Flank MP", String(flankMP(record))],
     ["Engine", `${own(ENGINE_TYPES.types, record.engine.type) ? (ENGINE_TYPES.types[record.engine.type]?.name ?? record.engine.type) : record.engine.type}${rating === null ? "" : `, rating ${String(rating)}`}`],
@@ -140,6 +144,8 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
     bvRow,
     ["Cost", `${cost.total.toLocaleString("en-US")} C-bills`],
   ];
+  // The data frame holds fourteen rows at 50 units; one more (the edition's level) takes them closer.
+  const rowGap = data.length > 14 ? 46 : 50;
   const rows = inventoryRows(record, catalog);
   const ammo = ammoLines(record, catalog);
   const locations = armorLocations(record).map((code) => ({ code, name: vehicleLocationName(code), armor: record.armor.points[code] ?? 0, structure: structurePoints(record) }));
@@ -178,10 +184,10 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
         <Frame rect={RECTS.data} title="VEHICLE DATA">
           {data.map(([label, value], i) => (
             <g key={label}>
-              <text x={RECTS.data.x + 30} y={RECTS.data.y + 80 + i * 50} fontSize={30} fontWeight={700} fill={INK}>
+              <text x={RECTS.data.x + 30} y={RECTS.data.y + 80 + i * rowGap} fontSize={30} fontWeight={700} fill={INK}>
                 {label}
               </text>
-              <text x={RECTS.data.x + 290} y={RECTS.data.y + 80 + i * 50} fontSize={30} fill={INK} {...squeeze(value, 30, RECTS.data.w - 320)}>
+              <text x={RECTS.data.x + 290} y={RECTS.data.y + 80 + i * rowGap} fontSize={30} fill={INK} {...squeeze(value, 30, RECTS.data.w - 320)}>
                 {value}
               </text>
             </g>
@@ -189,7 +195,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
         </Frame>
 
         <Frame rect={RECTS.armor} title="ARMOR AND STRUCTURE">
-          <VehicleDiagram locations={locations} use="armor" motive={record.motive} ink={INK} label={`${name} armor points`} rect={{ x: RECTS.armor.x + 20, y: RECTS.armor.y + 40, w: RECTS.armor.w - 40, h: RECTS.armor.h - 60 }} />
+          <VehicleDiagram locations={locations} use="armor" motive={record.motive} codes={dollCodes(record)} ink={INK} label={`${name} armor points`} rect={{ x: RECTS.armor.x + 20, y: RECTS.armor.y + 40, w: RECTS.armor.w - 40, h: RECTS.armor.h - 60 }} />
         </Frame>
 
         <Frame rect={RECTS.inventory} title="WEAPONS AND EQUIPMENT INVENTORY">

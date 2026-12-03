@@ -3,12 +3,14 @@
 // left (p. 62), the book's two marks for where a Clan platoon and an Inner Sphere jump platoon start, the boxes beyond the platoon's own count crossed out, the whole range row (the book's printed
 // sheet truncates it), the leg and swarm tables and the swarm hit location table. Pure: it reads nothing but its props. Paper: white, black ink.
 import { bvLabel } from "../../data/editions";
-import { listedUnits, rulesetOf } from "../../data/rulesets";
-import type { EditionUnits } from "../../data/master-rules-units";
+import { BV1_LEVEL_THREE } from "../../data/bv1";
+import { asksLevels, listedUnits, rulesetOf } from "../../data/rulesets";
+import { DEFAULT_LEVEL, levelRow } from "../../rules/levels";
+import type { EditionUnits, PlatoonEntry } from "../../data/master-rules-units";
 import type { Catalog } from "../../rules/catalog";
 import { infantryBv, infantryCost } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
-import { listedPages, platoonDamage, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
+import { listedInfantryBv1, listedPages, platoonDamage, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import SheetTable from "../sheet/SheetTable";
 import { INK, squeeze } from "../sheet/text";
@@ -30,6 +32,9 @@ export function bandRows(table: readonly (readonly [number, number | null])[], m
 
 const money = (n: number): string => n.toLocaleString("en-US");
 
+/** The range row of the platoon's weapon: the Infantry Range Modifier Table's (p. 62), or the LRM row of Maximum Tech's (p. 40) for an LRM platoon. */
+const rangeRow = (units: EditionUnits, weapon: PlatoonEntry["weapon"]): readonly (number | null)[] => (weapon === "lrm" ? (units.levelThree?.lrmRange ?? []) : units.platoons.range[weapon]);
+
 /** The sheet's facts as lines of text, for the page below the sheet and the sheet's own description. */
 export function listedInfantryFacts(record: InfantryRecord, catalog: Catalog): string[] {
   const units = listedUnits(rulesetOf(record.editionId));
@@ -38,15 +43,26 @@ export function listedInfantryFacts(record: InfantryRecord, catalog: Catalog): s
   const troopers = startingTroopers(entry, record.techBase);
   const cost = infantryCost(record, catalog);
   const bv = infantryBv(record, catalog);
-  const row = units.platoons.range[entry.weapon];
-  const pages = listedPages(rulesetOf(record.editionId));
+  const row = rangeRow(units, entry.weapon);
+  const ruleset = rulesetOf(record.editionId);
+  const pages = listedPages(ruleset);
+  const listedBv = listedInfantryBv1(record, units);
+  const three = units.levelThree;
+  const held = three === undefined ? [] : three.options.filter((o) => record.listed?.options?.includes(o.id) === true && o.for.includes(entry.motive));
+  // Where a price or a Battle Value comes from Maximum Tech (a Level Three type or special equipment) its page is that book's, else the Master Rules book's.
+  const costAt = cost.cite !== undefined && cost.cite.book !== ruleset.rules?.book ? `${cost.cite.book}, p. ${String(cost.cite.page)}` : `p. ${String(pages?.cost ?? 0)}`;
+  const bvAt = listedBv.cites.some((c) => c.book === three?.book) ? `${three?.book ?? ""}, p. ${String(BV1_LEVEL_THREE.units.page)}` : `p. ${String(pages?.bv ?? 0)}`;
   return [
     `${platoonName(entry)}, ${record.techBase === "clan" ? "Clan" : "Inner Sphere"} technology`,
     `${String(troopers)} troopers; movement ${platoonMoveText(entry)}`,
     `Damage ${String(platoonDamage(units, entry, troopers))} at full strength; Gunnery ${String(record.skills.gunnery)}; ${record.antiMech ? "trained against 'Mechs" : "not trained against 'Mechs"}`,
     `Range modifiers by hex from 0: ${row.map((m, hex) => `${String(hex)} ${m === null ? "out" : signed(m)}`).join(", ")}`,
-    `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (p. ${String(pages?.cost ?? 0)})`}; ${bvLabel(record.editionId, "infantry")} ${bv.bv === undefined ? "not printed" : `${String(bv.bv)} (p. ${String(pages?.bv ?? 0)})`}`,
+    `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (${costAt})`}; ${bvLabel(record.editionId, "infantry")} ${bv.bv === undefined ? "not printed" : `${String(bv.bv)} (${bvAt})`}`,
     ...(bv.notes ?? []),
+    // The level the unit is built at and the special equipment of Maximum Tech it carries (pp. 38-42), where the edition has levels.
+    ...(asksLevels(ruleset) && three !== undefined ? [`Rules level: ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label}.${held.length === 0 ? "" : ` Special equipment: ${held.map((o) => (o.id === "narc" ? `${o.name} (${String(record.listed?.narc ?? 1)})` : o.id === "field-gun" ? `${o.name} (${String(record.fieldGun.count)})` : o.name)).join(", ")}.`}`] : []),
+    ...(held.some((o) => o.id === "heavy-armor") ? [`Heavy armor: each trooper has two boxes; cross off both for one trooper (p. ${String(held.find((o) => o.id === "heavy-armor")?.page ?? 0)}), and the armor adds 1 to the to-hit number against the platoon.`] : []),
+    ...(listedBv.perSquad === undefined ? [] : [`A squad is worth ${String(listedBv.perSquad.bv)}: the platoon's figure over its ${String(listedBv.perSquad.squads)} squads, up (${three?.book ?? ""}, p. ${String(BV1_LEVEL_THREE.units.page)}).`]),
   ];
 }
 
@@ -69,8 +85,10 @@ export default function ListedInfantrySheet({ record, catalog }: { record: Infan
   const [legPage = 0, hitPage = 0] = units.antiMech.pages;
   const x0 = 40;
   // A note on how the figure is read takes up to two lines under the facts, so the strip starts lower then.
-  const stripTop = facts.length > 5 ? 520 : 470;
-  const rows = units.platoons.range[entry.weapon];
+  const noteLines = Math.ceil(facts.slice(5).join(" ").length / 115);
+  const stripTop = facts.length > 5 ? 520 + Math.max(0, noteLines - 2) * 26 : 470;
+  const rows = rangeRow(units, entry.weapon);
+  const heavy = record.listed?.options?.includes("heavy-armor") === true;
   const tablesTop = 760;
   return (
     <svg className="bt-sheet bt-infantry-sheet" viewBox={`0 0 ${String(W)} ${String(H)}`} role="img" aria-label={`Record sheet of ${title}. ${facts.join(". ")}.`} xmlns="http://www.w3.org/2000/svg" fontFamily="Arial, Helvetica, sans-serif">
@@ -113,7 +131,11 @@ export default function ListedInfantrySheet({ record, catalog }: { record: Infan
           </g>
         );
       })}
-      <text x={x0} y={stripTop + 160} fontSize={22} fill={INK}>{`Cross off one box for each trooper lost, from the right. Boxes beyond ${String(start)} are crossed out for this platoon.`}</text>
+      {/* Heavy armor (Maximum Tech p. 39): a second box under each trooper's; both are crossed off for one trooper before the next. */}
+      {heavy && Array.from({ length: start }, (_, i) => (
+        <rect key={i} data-armor-box={i + 1} x={x0 + i * BOX_W} y={stripTop + 124} width={BOX_W - 3} height={30} fill="#fff" stroke={INK} strokeWidth={2} />
+      ))}
+      <text x={x0} y={stripTop + (heavy ? 190 : 160)} fontSize={22} fill={INK}>{`Cross off one box for each trooper lost, from the right. Boxes beyond ${String(start)} are crossed out for this platoon.`}</text>
 
       <SheetTable x={x0} y={tablesTop} w={700} title={`To-hit modifier by range in hexes (p. ${String(units.platoons.tablesPage)})`} head={["Hex", ...rows.map((_, hex) => String(hex))]} rows={[["Mod", ...rows.map(signed)]]} />
       <text x={x0} y={tablesTop + 160} fontSize={22} fill={INK}>A dash is out of range.</text>

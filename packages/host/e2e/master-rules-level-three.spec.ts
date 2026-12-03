@@ -96,3 +96,99 @@ test("build a Level Three 'Mech with an XXL engine, a Thunderbolt and patchwork 
   await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
   await noSidewaysScroll(page, "the Level Three editor at 320 px");
 });
+
+test("build a Level Three vehicle with sponsons and a bulldozer; see its Level Three items, its sheet and its Battle Value notes; scan it in both themes and at 320 px", async ({ page }) => {
+  test.setTimeout(240_000);
+  await page.goto(HOME);
+  await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
+  const form = page.getByRole("form", { name: "Build a new one" });
+  await form.getByLabel("Name").fill("Thorn Tank");
+  await form.getByLabel("Type", { exact: true }).selectOption("vehicle:tracked");
+  await form.getByLabel("Tonnage").fill("40");
+  await form.getByLabel("Rules level").selectOption("experimental");
+  await form.getByRole("button", { name: "Start building" }).click();
+  await expectPage(page.getByRole("heading", { level: 1, name: "Thorn Tank" })).toBeVisible();
+  await expect(page.getByLabel("Rules level")).toHaveValue("experimental");
+
+  // The turret options are Maximum Tech's, so they show at Level Three only, each with its page.
+  const options = page.getByRole("region", { name: "Level Three construction options" });
+  await expect(options).toContainText("Maximum Tech, Revised, p. 66");
+  await options.getByLabel(/^Sponson turrets/).check();
+
+  await page.getByRole("button", { name: "Add equipment" }).click();
+  const dialog = page.getByRole("dialog");
+  await dialog.getByLabel("Search by name").fill("Bulldozer");
+  await dialog.getByRole("button", { name: /^Bulldozer/ }).first().click();
+  await page.keyboard.press("Escape");
+  // A bulldozer goes in the front, the one place its entry names.
+  await expect(page.getByLabel("Location of Bulldozer")).toHaveValue("f");
+  await expect(page.getByRole("region", { name: "Rules check" })).not.toContainText("needs Level Three");
+
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  const editor = new URL(page.url());
+  const editorPath = `${editor.pathname.replace(/^\/salvage-rights/, "")}${editor.search}`;
+  await page.getByRole("link", { name: "Record sheet" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Thorn Tank record sheet");
+  const sheet = page.getByRole("img", { name: "Thorn Tank record sheet" });
+  await expect(sheet.locator("text", { hasText: /^Level Three$/ })).toHaveCount(1);
+  await expect(sheet.locator("text", { hasText: /^Bulldozer$/ })).toBeVisible();
+  const sheetPath = editorPath.replace("vehicle-editor", "vehicle-sheet");
+
+  for (const theme of ["Light", "Dark"] as const) {
+    await chooseTheme(page, theme);
+    for (const path of [editorPath, sheetPath]) {
+      await page.goto(`${DEV}${path}`);
+      await scan(page, theme, `the Level Three vehicle at ${path}`);
+    }
+  }
+  await page.setViewportSize({ width: 320, height: 700 });
+  for (const path of [editorPath, sheetPath]) {
+    await page.goto(`${DEV}${path}`);
+    await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await noSidewaysScroll(page, `the Level Three vehicle at ${path} at 320 px`);
+  }
+});
+
+test("build a Level Three LRM platoon with ECM suits; see its figures with Maximum Tech's pages and its sheet; scan it in both themes and at 320 px", async ({ page }) => {
+  test.setTimeout(240_000);
+  await page.goto(HOME);
+  await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
+  const form = page.getByRole("form", { name: "Build a new one" });
+  await form.getByLabel("Name").fill("Far Shot");
+  await form.getByLabel("Type", { exact: true }).selectOption({ label: "Conventional infantry" });
+  await form.getByLabel("Rules level").selectOption("experimental");
+  await form.getByLabel("Platoon type").selectOption({ label: "Foot platoon, LRMs" });
+  await form.getByRole("button", { name: "Start building" }).click();
+  await expectPage(page.getByRole("heading", { level: 1, name: "Far Shot" })).toBeVisible();
+  await expect(page.getByLabel("Rules level")).toHaveValue("experimental");
+  const figures = page.getByRole("region", { name: "Platoon figures" });
+  await expect(figures).toContainText("Cost 1,400,000 C-bills (Maximum Tech, Revised, p. 88)");
+  await expect(figures).toContainText("BV1 56 (Maximum Tech, Revised, p. 93)");
+  await page.getByLabel(/^ECM suits/).check();
+  await expect(figures).toContainText("Cost 2,800,000 C-bills (Maximum Tech, Revised, p. 89)");
+  await expect(figures).toContainText("BV1 57 (Maximum Tech, Revised, p. 93)");
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  const editor = new URL(page.url());
+  const editorPath = `${editor.pathname.replace(/^\/salvage-rights/, "")}${editor.search}`;
+  await page.getByRole("link", { name: "Record sheet" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Far Shot record sheet");
+  await expect(page.getByRole("img", { name: /Record sheet of Far Shot/ })).toBeVisible();
+  await expect(page.getByRole("listitem").filter({ hasText: "Rules level: Level Three. Special equipment: ECM suits." })).toBeVisible();
+  const sheetPath = editorPath.replace("infantry-editor", "infantry-sheet");
+
+  for (const theme of ["Light", "Dark"] as const) {
+    await chooseTheme(page, theme);
+    for (const path of [editorPath, sheetPath]) {
+      await page.goto(`${DEV}${path}`);
+      await scan(page, theme, `the Level Three platoon at ${path}`);
+    }
+  }
+  await page.setViewportSize({ width: 320, height: 700 });
+  for (const path of [editorPath, sheetPath]) {
+    await page.goto(`${DEV}${path}`);
+    await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await noSidewaysScroll(page, `the Level Three platoon at ${path} at 320 px`);
+  }
+});

@@ -22,7 +22,7 @@ import { Field, NumberField, SelectField, TextField } from "../aero/fields";
 import { YearEraFields, eraFollowsBase } from "../YearEraFields";
 import { chosenMunition, munitionShort, reloadCost } from "../../rules/munitions";
 import { vehicleBookOf } from "./book";
-import { mountFor, munitionChoices, readSize, sizeAllowed, strayLocations, syncArmorLocations, turretShare } from "./edit";
+import { defaultPlace, dollCodes, mountFor, munitionChoices, readSize, sizeAllowed, strayLocations, syncArmorLocations, turretShare } from "./edit";
 import type { SizeRange, VehicleOnEdit } from "./edit";
 import VehicleDiagram from "./VehicleDiagram";
 import VehiclePicker, { vehiclePickerSource } from "./VehiclePicker";
@@ -297,7 +297,7 @@ export function ArmorPanel({ record, onEdit, selected, onSelect, fixed = false }
 
 export function ArmorDrawing({ record, selected, onSelect }: { record: VehicleRecord; selected?: string; onSelect?: (code: string) => void }) {
   const locations = armorLocations(record).map((code) => ({ code, name: vehicleLocationName(code), armor: record.armor.points[code] ?? 0, structure: structurePoints(record) }));
-  return <div className="bt-vehicle-doll"><VehicleDiagram locations={locations} use="armor" motive={record.motive} {...(onSelect ? { onSelect } : {})} {...(selected === undefined ? {} : { selected })} /></div>;
+  return <div className="bt-vehicle-doll"><VehicleDiagram locations={locations} use="armor" motive={record.motive} codes={dollCodes(record)} {...(onSelect ? { onSelect } : {})} {...(selected === undefined ? {} : { selected })} /></div>;
 }
 
 export function HeatPanel({ record, catalog, onEdit }: PartProps & { catalog: Catalog }) {
@@ -338,7 +338,7 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
           const next = mountFor(d, row, at.location, catalog);
           d.mounts[d.mounts.indexOf(at)] = { ...next, id: at.id };
         }
-      } else d.mounts.push(mountFor(d, row, row.kind === "weapon" ? "f" : "body", catalog));
+      } else d.mounts.push(mountFor(d, row, defaultPlace(d, row), catalog));
     });
   };
   return (
