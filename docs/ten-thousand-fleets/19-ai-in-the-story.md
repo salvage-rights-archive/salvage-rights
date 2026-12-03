@@ -112,7 +112,7 @@ is worth roughly a career-ending fine), and kept out of any claim of canon.
 
 | Register an alarm, and be overruled | Ch. 76: Cassie takes a Tyro off a quarry rim and Lyra objects on the way down — "The drop is a hundred and eighty-meters straight down" — in what Arc reads as "a note of panic in the AIs mental voice"; at the bottom she calls the kills and the clock, "You're currently running twenty-eight minutes ahead of the mission clock". The same chapter gives an AI the plain answer a friend would not: "I wish they didn't have to make it so hard. I just want to be treated like everyone else." — "I'm not certain you ever will be." | 76 |
 
-| Withhold a warning to protect the host's moment | Ch. 78: Arc points out that Iceni could have sent Cassie word through Lyra while he was inside the hearing, and she answers, "I didn't want to take your moment away." The judgement is hers rather than an order's, and it is the second time she keeps something back for his sake (ch. 135 is the first) | 78, 135 |
+| Withhold a warning to protect the host's moment | Ch. 78: Arc points out that Iceni could have sent Cassie word through Lyra while he was inside the hearing, and she answers, "I didn't want to take your moment away." The judgement is hers rather than an order's, and it is the second time she keeps something back for his sake (ch. 135 is the first) Ch. 82 adds what an AI says about its own stake: Iceni finds it ironic that Arc is now depriving himself of sleep, "particularly prior to an event that could, despite all precautions, easily result in an end to our conjoined existence" | 78, 135 |
 
 ## 5. What an AI cannot do
 
