@@ -535,3 +535,31 @@ describe("Mordel's words for the superheavy, Primitive and QuadVee parts", () =>
     expect(record.mounts[4]?.amount).toBe(5);
   });
 });
+
+describe("canon designs whose printed sheet leaves arm actuators out", () => {
+  const named = (name: string, extra: Record<string, unknown> = {}) => mordelWith(withEquipment([entry(1, "Medium Laser", "RA")]), { name, canon: true, ...extra });
+  it.each<[string, MechRecord["arms"]]>([
+    ["Mackie MSK-5S", { LA: { lowerArm: false, hand: false }, RA: { lowerArm: false, hand: false } }],
+    ["Mackie MSK-6S", { LA: { lowerArm: false, hand: false }, RA: { lowerArm: false, hand: false } }],
+    ["Wasp WSP-1", { RA: { lowerArm: true, hand: false } }],
+    ["Ostwar OWR-2M", { LA: { lowerArm: true, hand: false }, RA: { lowerArm: true, hand: false } }],
+    ["Helepolis HEP-1H", { RA: { lowerArm: false, hand: false } }],
+    ["Icarus ICR-1X", { LA: { lowerArm: true, hand: false } }],
+    ["Crossbow CRS-X", { LA: { lowerArm: true, hand: false }, RA: { lowerArm: true, hand: false } }],
+    ["BattleAxe BKX-1X", { LA: { lowerArm: true, hand: false }, RA: { lowerArm: true, hand: false } }],
+  ])("reads %s from the table when the Mordel record is silent, and says so", (name, arms) => {
+    const { record, notes } = imported(named(name));
+    expect(record.arms).toEqual(arms);
+    expect(notes.some((n) => /printed record sheet/.test(n))).toBe(true);
+  });
+  it("leaves a unit the table does not name, or one Mordel does not mark canon, alone", () => {
+    expect(imported(named("Wasp WSP-1A")).record.arms).toBeUndefined();
+    expect(imported(named("Wasp WSP-1", { canon: false })).record.arms).toBeUndefined();
+  });
+  it("lets the unit's own .mtf file win over the table", () => {
+    const full = { arms: { LA: { lowerArm: true, hand: true }, RA: { lowerArm: true, hand: true } }, legsMissing: {} };
+    const result = fromMordel(named("Mackie MSK-5S"), catalog, "total-warfare", NOW, () => `rec-${++counter}`, "bm", full);
+    if (!result.ok) throw new Error(result.message);
+    expect(result.record.arms).toBeUndefined();
+  });
+});

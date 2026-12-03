@@ -11,6 +11,7 @@ import { explosiveLocations } from "./case";
 import { stemOf } from "./walk";
 import type { Item } from "./walk";
 import { levelAtLeast, lowestLevelFor } from "./levels";
+import { canonSheetActuators } from "./canon-actuators";
 import type { MtfActuators } from "./mtf";
 import { ARM_FULL, armorSpread, armsOf, configurationOf, layout, locationName, mountParts, partMountBase, slotsTaken, splitOf } from "./mech";
 import type { LocationCode, MechRecord, Mount, TechBase } from "./mech";
@@ -638,7 +639,8 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     if (era !== undefined) values.era = era;
   }
 
-  placeMounts(record, catalog, note, mtf);
+  // The unit's own file wins; with none, and Mordel's record silent, a canon unit's printed sheet (canon-actuators.ts) says.
+  placeMounts(record, catalog, note, mtf ?? canonSheetActuators(unit["name"], unit["canon"]));
   if (record.year !== null) setYear(record, record.year); // the era follows the year where one era holds it; a year in two is left for the player to pick
   record.rulesLevel = lowestLevelFor(record, catalog);
   // Mordel's own `canon` flag is the one thing that makes an import OFFICIAL: a unit it marks canon is the publisher's design, and the
@@ -679,7 +681,9 @@ function inferArms(record: MechRecord, catalog: Catalog, note: (text: string) =>
         note(
           given.handDropped
             ? `The unit's .mtf file lists a hand actuator but no lower arm actuator in the ${where}. The books allow no hand without a lower arm, so both were left out.`
-            : `The unit's .mtf file leaves out the ${given.lowerArm ? "hand" : "lower arm and hand"} actuator${given.lowerArm ? "" : "s"} of the ${where}.`,
+            : mtf?.sheet
+              ? `The printed record sheet (${mtf.sheet.book}, PDF p. ${String(mtf.sheet.page)}) leaves out the ${given.lowerArm ? "hand" : "lower arm and hand"} actuator${given.lowerArm ? "" : "s"} of the ${where}; Mordel's record does not say.`
+              : `The unit's .mtf file leaves out the ${given.lowerArm ? "hand" : "lower arm and hand"} actuator${given.lowerArm ? "" : "s"} of the ${where}.`,
         );
       }
       continue;
