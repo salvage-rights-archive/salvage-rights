@@ -97,6 +97,22 @@ test("build a suit unit, choose its weapon set, and open its sheet", async ({ pa
   await expect(page.getByRole("img", { name: /Record sheet of Relay Point/ })).toBeVisible();
 });
 
+test("the Notes panel follows the Identity panel in both editors at 1280 px, with no gap left by the taller panel beside it", async ({ page }) => {
+  test.setTimeout(120_000);
+  await page.setViewportSize({ width: 1280, height: 900 });
+  for (const start of [() => startPlatoon(page, "Gap Platoon", "Jump platoon, portable lasers", "Clan"), () => startSuit(page, "Gap Suit", "Elemental", "Clan")]) {
+    await start();
+    const identity = await page.getByRole("heading", { level: 2, name: "Identity" }).locator("xpath=ancestor::section[1]").boundingBox();
+    const notes = await page.getByRole("heading", { level: 2, name: "Notes", exact: true }).locator("xpath=ancestor::section[1]").boundingBox();
+    expect(identity).not.toBeNull();
+    expect(notes).not.toBeNull();
+    // The panels are in one column, the notes directly under the identity, a space of at most 32 px between them (the grid gap).
+    expect(Math.abs((notes?.x ?? 0) - (identity?.x ?? 99))).toBeLessThan(2);
+    expect((notes?.y ?? 0) - ((identity?.y ?? 0) + (identity?.height ?? 0))).toBeLessThanOrEqual(32);
+    expect((notes?.y ?? 0) - ((identity?.y ?? 0) + (identity?.height ?? 0))).toBeGreaterThanOrEqual(0);
+  }
+});
+
 test("copy a platoon and a suit unit to Total Warfare and back", async ({ page }) => {
   test.setTimeout(180_000);
   await startPlatoon(page, "Copy Rifles", "Foot platoon, rifles");
