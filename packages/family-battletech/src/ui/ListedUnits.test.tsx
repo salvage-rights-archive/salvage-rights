@@ -119,8 +119,8 @@ describe("the infantry editor under the edition", () => {
     const select = await byId("field-listed");
     expect(optionTexts(select)).toHaveLength(15);
     expect((select as unknown as HTMLSelectElement).querySelectorAll("optgroup")).toHaveLength(3);
-    for (const id of ["field-squads", "field-perSquad", "field-secondary", "field-armor", "field-rulesLevel", "field-year", "field-era", "field-formation", "field-primary", "field-antimech-skill"]) expect(document.getElementById(id), id).toBeNull();
-    for (const id of ["field-name", "field-techBase", "field-antiMech", "field-gunnery", "field-notes"]) expect(document.getElementById(id), id).not.toBeNull();
+    for (const id of ["field-squads", "field-perSquad", "field-secondary", "field-armor", "field-year", "field-era", "field-formation", "field-primary", "field-antimech-skill"]) expect(document.getElementById(id), id).toBeNull();
+    for (const id of ["field-name", "field-techBase", "field-antiMech", "field-gunnery", "field-notes", "field-rulesLevel"]) expect(document.getElementById(id), id).not.toBeNull();
   });
   it("shows the type's figures with their pages: troopers, movement, damage, price and BV1", async () => {
     await saveInfantry(platoonUnit("jump-laser", { techBase: "clan" }));
@@ -185,7 +185,9 @@ describe("the battle armor editor under the edition", () => {
     await saveBa(suitUnit("elemental", "small-laser"));
     openBa("b1");
     await byId("field-listed");
-    for (const id of ["field-weightClass", "field-body", "field-ground", "field-motive", "field-armor", "field-rulesLevel", "field-year"]) expect(document.getElementById(id), id).toBeNull();
+    for (const id of ["field-weightClass", "field-body", "field-ground", "field-motive", "field-armor", "field-year"]) expect(document.getElementById(id), id).toBeNull();
+    // The edition has rules levels of its own since Maximum Tech (Level Two and Level Three), so the level control is shown: it is no construction control.
+    expect(document.getElementById("field-rulesLevel")).not.toBeNull();
     expect(screen.queryByRole("heading", { name: "Equipment" })).toBeNull();
     expect(figures("Suit figures").slice(0, 3)).toEqual(["Elemental: 5 of 5 troopers", "Movement 3 Jump / 1 Ground", "Armor 10 points, plus 1 for the trooper (p. 63)"]);
     expect(figures("Suit figures")).toContain("Cost 3,500,000 C-bills (p. 150)");

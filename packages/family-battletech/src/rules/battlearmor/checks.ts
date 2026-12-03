@@ -280,7 +280,7 @@ export const BA_CHECKS: { id: string; run: Check }[] = [
 export function checkBa(record: BaRecord, catalog: Catalog): BaFinding[] {
   // An edition whose book lists fixed suits checks the choice of suit, tech base, troopers and weapon set, and nothing of the construction.
   const ruleset = rulesetOf(record.editionId);
-  if (listedUnits(ruleset)) return checkListed(record, ruleset);
+  if (listedUnits(ruleset)) return checkListed(record, ruleset, catalog);
   return BA_CHECKS.flatMap((check) => {
     try {
       return check.run(record, catalog);

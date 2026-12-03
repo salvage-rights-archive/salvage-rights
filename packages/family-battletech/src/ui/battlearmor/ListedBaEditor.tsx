@@ -8,9 +8,11 @@ import { battleValue, unitCost } from "../../rules/battlearmor/bv";
 import { checkBa } from "../../rules/battlearmor/checks";
 import type { BaRecord } from "../../rules/battlearmor/record";
 import type { Catalog } from "../../rules/catalog";
-import { GUNNERY, listedPages, suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
+import { GUNNERY, listedPages, optionsOffered, suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
 import { NumberField, SelectField, TextField } from "../aero/fields";
 import CopyAction, { CopyNotes } from "../editor/CopyAction";
+import LevelSelect from "../editor/LevelSelect";
+import ListedOptions from "../ListedOptions";
 import { copyBattleArmorToEdition } from "../../rules/listed-copy";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
@@ -23,6 +25,8 @@ import "../aero/aero.scss";
 import "./ba.scss";
 
 const money = (n: number): string => n.toLocaleString("en-US");
+
+const page = (n: number) => `p. ${String(n)}`;
 
 export default function ListedBaEditor({ initial, catalog, storage }: { initial: BaRecord; catalog: Catalog; storage: BaStorage }) {
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -45,7 +49,11 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
   const suitsOf = (base: string) => units.suits.entries.filter((s) => s.techBase === base || s.id === record.listed?.entry);
   const groups = [{ label: record.techBase === "clan" ? "Clan suits" : "Inner Sphere suits", options: suitsOf(record.techBase).map((s) => ({ value: s.id, label: s.name })) }];
   const label = bvLabel(record.editionId, "battlearmor");
-  const page = (n: number) => `p. ${String(n)}`;
+  const costCite = cost.cite !== undefined && cost.cite.book !== ruleset.rules?.book ? `${cost.cite.book}, ${page(cost.cite.page)}` : page(pages.cost);
+  // The special equipment of Level Three a suit may have (submersible, Maximum Tech p. 42) from the level that lists it; what the record already holds stays.
+  const three = units.levelThree;
+  const held = record.listed?.options ?? [];
+  const shownOptions = three === undefined ? [] : three.options.filter((o) => optionsOffered(units, ruleset, record.rulesLevel, "suit").some((x) => x.id === o.id) || held.includes(o.id));
   const lines = suit === undefined ? [] : suitWeaponLines(suit, option, catalog, record.editionId, record.troopers);
 
   return (
@@ -90,7 +98,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
                 {lines.map((line) => (
                   <li key={`${line.name}-${String(line.count)}`}>{`${line.count > 1 ? `${String(line.count)} x ` : ""}${line.name}: damage ${line.damage}${line.range === "" ? "" : `, range ${line.range}`}${line.page === undefined ? "" : ` (${page(line.page)})`}`}</li>
                 ))}
-                <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${page(pages.cost)})`}</li>
+                <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${costCite})`}</li>
                 <li>{bv.unvalued.length > 0 ? `${label}: the book prints none.` : `${label} ${String(bv.total)} (${page(pages.bv)})`}</li>
                 {suit.notes.map((note) => (
                   <li key={note.text} className="bt-readout__note">{`${note.text} (${page(note.page)})`}</li>
@@ -111,6 +119,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
             <div className="bt-grid">
               <TextField id="field-name" label="Name" value={record.name.chassis} onChange={(v) => { edit((d) => void (d.name.chassis = v), "name"); }} />
               <TextField id="field-name-model" label="Model" value={record.name.model} onChange={(v) => { edit((d) => void (d.name.model = v), "model"); }} />
+              <LevelSelect record={record} ruleset={ruleset} onChange={(rulesLevel) => { edit((d) => void (d.rulesLevel = rulesLevel), "rulesLevel"); }} />
               <SelectField id="field-techBase" label="Tech base" hint={`A Clan unit is a Point of ${String(clanSize)}, an Inner Sphere unit a squad of ${String(squadSize)}.`} value={record.techBase} options={bases.map((b) => ({ value: b, label: b === "clan" ? "Clan" : "Inner Sphere" }))} onChange={(v) => { edit((d) => void (d.techBase = v === "clan" ? "clan" : "inner-sphere")); }} />
             </div>
           </section>
@@ -126,7 +135,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
                 onChange={(value) => {
                   edit((d) => {
                     const chosen = units.suits.entries.find((s) => s.id === value);
-                    d.listed = { entry: value, ...(chosen?.options.length === 1 ? { option: chosen.options[0]?.id } : {}) };
+                    d.listed = { entry: value, ...(chosen?.options.length === 1 ? { option: chosen.options[0]?.id } : {}), ...(d.listed?.options === undefined ? {} : { options: d.listed.options }) };
                     // The unit starts the suit at its full Point or squad, whether that is more or fewer than before.
                     if (chosen) d.troopers = chosen.troopers;
                   });
@@ -138,13 +147,30 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
                   label="Weapon set"
                   value={record.listed?.option ?? ""}
                   options={[...(record.listed?.option === undefined ? [{ value: "", label: "Choose one" }] : []), ...suit.options.map((o) => ({ value: o.id, label: o.name }))]}
-                  onChange={(v) => { edit((d) => { if (d.listed) d.listed = { entry: d.listed.entry, ...(v === "" ? {} : { option: v }) }; }); }}
+                  onChange={(v) => { edit((d) => { if (d.listed) d.listed = { entry: d.listed.entry, ...(v === "" ? {} : { option: v }), ...(d.listed.options === undefined ? {} : { options: d.listed.options }) }; }); }}
                 />
               )}
               <NumberField id="field-troopers" label="Troopers" value={record.troopers} min={1} hint={suit === undefined ? undefined : `Up to ${String(suit.troopers)}; the figures scale to the troopers present (${page(pages.bvScale)}).`} onValid={(v) => { edit((d) => void (d.troopers = Math.floor(v ?? d.troopers)), "troopers"); }} />
               <NumberField id="field-gunnery" label="Gunnery skill" value={record.skills.gunnery} min={GUNNERY.min} max={GUNNERY.max} onValid={(v) => { edit((d) => void (d.skills.gunnery = Math.floor(v ?? d.skills.gunnery)), "gunnery"); }} />
             </div>
           </section>
+          {three !== undefined && (
+            <ListedOptions
+              options={shownOptions}
+              chosen={held}
+              book={three.book}
+              onToggle={(id, on) => {
+                edit((d) => {
+                  if (d.listed === undefined) return;
+                  const options = (d.listed.options ?? []).filter((o) => o !== id);
+                  if (on) options.push(id);
+                  const next: NonNullable<BaRecord["listed"]> = { entry: d.listed.entry, ...(d.listed.option === undefined ? {} : { option: d.listed.option }) };
+                  if (options.length > 0) next.options = options;
+                  d.listed = next;
+                });
+              }}
+            />
+          )}
           <section className="bt-panel bt-editor__notes" aria-labelledby="ba-notes">
             <h2 id="ba-notes">Notes</h2>
             <div className="bt-field">

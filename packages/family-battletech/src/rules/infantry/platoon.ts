@@ -54,7 +54,8 @@ export interface InfantryRecord {
   skills: { gunnery: number; antiMech: number };
   notes?: string;
   /** Under an edition whose book lists fixed platoon types (data/master-rules-units.ts): the type this platoon is, by `PlatoonEntry.id`. Nothing under that edition reads the construction fields above. */
-  listed?: { entry: string };
+  /** `options` are the special equipment of Level Three (`UnitOption.id`, Maximum Tech pp. 38-42) and `narc` the Narc launchers carried (p. 40). */
+  listed?: { entry: string; options?: string[]; narc?: number };
 }
 
 const isObject = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
@@ -142,7 +143,10 @@ export function withDefaults(value: unknown, fallbackId: string): InfantryRecord
     fieldGun: { weapon: typeof gun.weapon === "string" ? gun.weapon : null, count: whole(gun.count, 0) },
     fieldArtillery: typeof value.fieldArtillery === "string" ? value.fieldArtillery : null,
   };
-  if (isObject(value.listed) && typeof value.listed.entry === "string") record.listed = { entry: value.listed.entry };
+  if (isObject(value.listed) && typeof value.listed.entry === "string") {
+    const options = Array.isArray(value.listed.options) ? value.listed.options.filter((o): o is string => typeof o === "string") : [];
+    record.listed = { entry: value.listed.entry, ...(options.length > 0 ? { options } : {}), ...(typeof value.listed.narc === "number" && Number.isFinite(value.listed.narc) ? { narc: Math.max(0, Math.floor(value.listed.narc)) } : {}) };
+  }
   else delete record.listed;
   return record;
 }
@@ -380,6 +384,8 @@ export interface InfantryCost {
   perTrooper: number;
   notes: string[];
   unpriced: string[];
+  /** Under an edition whose book lists fixed platoon types: the book and page of the table that prices this platoon (Maximum Tech's for a Level Three type or special equipment). */
+  cite?: { book: string; page: number };
 }
 const priceNumber = (row: EquipmentRow | undefined): number | undefined => {
   const found = row ? priceOf(row) : undefined;
@@ -394,8 +400,8 @@ export function infantryCost(record: InfantryRecord, catalog: Catalog): Infantry
   const ruleset = rulesetOf(record.editionId);
   const units = listedUnits(ruleset);
   if (units && ruleset.rules) {
-    const listed = listedInfantryCost(record, units, ruleset.rules.cost);
-    return { total: listed.total ?? 0, perTrooper: 0, notes: listed.lines.map((l) => l.what), unpriced: listed.total === undefined ? ["the platoon type"] : [] };
+    const listed = listedInfantryCost(record, units, ruleset.rules.cost, catalog);
+    return { total: listed.total ?? 0, perTrooper: 0, notes: listed.lines.map((l) => l.what), unpriced: listed.total === undefined ? (listed.unpriced.length > 0 ? listed.unpriced : ["the platoon type"]) : [], cite: listed.cite };
   }
   const p = platoonOf(record, catalog);
   const notes: string[] = [];

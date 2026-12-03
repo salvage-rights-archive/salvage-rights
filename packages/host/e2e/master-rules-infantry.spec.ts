@@ -61,7 +61,9 @@ test("build a platoon of the book's types, see its figures with their pages, and
   test.setTimeout(120_000);
   await startPlatoon(page, "Relay Jumpers", "Jump platoon, portable lasers", "Clan");
   await expect(page.getByLabel("Platoon type")).toHaveValue("jump-laser");
-  for (const label of ["Squads", "Troopers a squad", "Secondary weapon", "Armor kit", "Rules level", "Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
+  for (const label of ["Squads", "Troopers a squad", "Secondary weapon", "Armor kit", "Year", "Era"]) await expect(page.getByLabel(label)).toHaveCount(0);
+  // The edition has rules levels of its own (Level Two and Level Three), so the editor shows the control: it is no construction field.
+  await expect(page.getByLabel("Rules level")).toHaveValue("standard");
   const figures = page.getByRole("region", { name: "Platoon figures" });
   await expect(figures).toContainText("25 troopers (Clan platoon, p. 61)");
   await expect(figures).toContainText("Damage 13 at full strength (p. 62)");

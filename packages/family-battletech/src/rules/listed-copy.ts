@@ -17,6 +17,15 @@ import type { InfantryRecord } from "./infantry/platoon";
 import { newInfantryRecord } from "./infantry/platoon";
 import { platoonEntryOf, startingTroopers, suitEntryOf, suitWeaponLines } from "./listed-units";
 
+/** What a copy out of the edition cannot carry of the special equipment of Maximum Tech (Level Three): the current rules build infantry from their own kits, so each piece the record holds is a lack. */
+function equipmentLacks(options: readonly string[] | undefined, editionId: string, family: "platoon" | "suit"): Lack[] {
+  const units = listedUnits(rulesetOf(editionId));
+  return (options ?? []).flatMap((id) => {
+    const found = units?.levelThree?.options.find((o) => o.id === id && o.for.some((kind) => (kind === "suit") === (family === "suit")));
+    return found === undefined ? [] : [{ what: found.name, why: `${units?.levelThree?.book ?? "The book"} (p. ${String(found.page)}) prints it and the current rules build it differently, so it is not carried over.` }];
+  });
+}
+
 export interface InfantryCopy {
   record: InfantryRecord;
   lacks: Lack[];
@@ -26,7 +35,7 @@ export interface BattleArmorCopy {
   lacks: Lack[];
 }
 
-const WEAPON_NAMES: Record<PlatoonEntry["weapon"], string> = { rifle: "Rifle", "machine-gun": "Machine gun", flamer: "Flamer", laser: "Portable laser", srm: "SRM" };
+const WEAPON_NAMES: Record<PlatoonEntry["weapon"], string> = { rifle: "Rifle", "machine-gun": "Machine gun", flamer: "Flamer", laser: "Portable laser", srm: "SRM", lrm: "LRM" };
 
 /** The fields a platoon is built with: a copy out of the edition sets every one from a fresh record, so nothing of an earlier build in the current rules (copied in, then a type chosen) is left. */
 const INFANTRY_BUILD = ["motive", "formation", "squads", "perSquad", "primary", "secondary", "armor", "specializations", "paramedics", "tagTroops", "xct", "beast", "fieldGun", "fieldArtillery"] as const satisfies readonly (keyof InfantryRecord)[];
@@ -56,6 +65,8 @@ export function copyInfantryToEdition(record: InfantryRecord, targetEditionId: s
     delete copy.sneakSystems;
     const { perSquad, squads } = copy;
     lacks.push({ what: WEAPON_NAMES[entry.weapon], why: `No current weapon row stands for the book's ${WEAPON_NAMES[entry.weapon].toLowerCase()}, so no weapon is set.` });
+    if (entry.engineers === true) lacks.push({ what: "Combat engineers", why: "The current rules have no combat engineer platoon, so the copy is a motorized platoon with no weapon." });
+    lacks.push(...equipmentLacks(record.listed?.options, record.editionId, "platoon"));
     const book = startingTroopers(entry, record.techBase);
     if (book !== perSquad * squads) lacks.push({ what: `${String(book)} troopers`, why: `The current rules' ${record.techBase === "clan" ? "Clan" : "Inner Sphere"} ${entry.motive} platoon is ${String(perSquad * squads)} troopers; the book's is ${String(book)}.` });
   }
@@ -106,6 +117,7 @@ export function copyBattleArmorToEdition(record: BaRecord, targetEditionId: stri
     copy.armor = { type: "standard", points: suit.armor };
     copy.ground = move.ground ?? (copy.body === "quad" ? 2 : 1);
     if (move.mode === "vtol") lacks.push({ what: "VTOL movement", why: "The book prints no MP for it, so none is set." });
+    lacks.push(...equipmentLacks(record.listed?.options, record.editionId, "suit"));
     if (suit.standardRowReading === true) lacks.push({ what: "Movement", why: "The book prints no MP for it, so the copy has the standard row of 3 Jump and 1 Ground (our reading of pp. 66 and 69)." });
     // The weapons: matched to the catalog's battle armor rows by name; each one that has none is a lack.
     copy.mounts = [];

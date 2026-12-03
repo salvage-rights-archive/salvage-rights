@@ -3,10 +3,13 @@
 // the cost and the Battle Value read the entry, never the construction fields (which are filled only when the unit is copied to an edition that builds: rules/copy-edition.ts).
 import { BV1_UNITS, SKILL_MULTIPLIER, TAG_ARROW } from "../data/bv1";
 import type { EditionCost } from "../data/cost-master-rules";
-import { listedUnits, rulesetOf } from "../data/rulesets";
+import { listedLevel, listedUnits, reachesListed, rulesetOf } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
-import type { DamageColumn, EditionUnits, PlatoonEntry, PlatoonPriceRow, PlatoonWeapon, SuitEntry, SuitOption } from "../data/master-rules-units";
+import type { RulesLevel } from "../data/chassis";
+import type { DamageColumn, EditionUnits, PlatoonEntry, PlatoonMotive, PlatoonPriceRow, PlatoonWeapon, SuitEntry, SuitOption, UnitOption } from "../data/master-rules-units";
+import { FIELD_GUN_ID } from "../data/infantry-tables";
 import type { Catalog } from "./catalog";
+import { ammoPriceOf, priceOf } from "./cost";
 import { newBaRecord } from "./battlearmor/record";
 import type { BaRecord } from "./battlearmor/record";
 import { skillMultiplier1 } from "./bv1";
@@ -17,10 +20,22 @@ import { roundHalfUp } from "./walk";
 /** The entries of the record's edition, or undefined where it builds these families. */
 const unitsOf = (record: { editionId: string }): EditionUnits | undefined => listedUnits(rulesetOf(record.editionId));
 
+/** Every platoon type the edition lists: the Master Rules book's fifteen, then Maximum Tech's Level Three types (the LRM platoons and the combat engineers). */
+export const platoonEntriesOf = (units: EditionUnits): readonly PlatoonEntry[] => [...units.platoons.entries, ...(units.levelThree?.platoons ?? [])];
+
+/** The platoon types a unit at `level` may be offered: the book's own always, a Level Three type once the level reaches the list that holds it (Maximum Tech's, part `platoon:*`). */
+export const platoonEntriesOffered = (units: EditionUnits, ruleset: Ruleset, level: RulesLevel | undefined): PlatoonEntry[] =>
+  platoonEntriesOf(units).filter((e) => reachesListed("part", `platoon:${e.id}`, ruleset, level));
+
+/** The special equipment of Level Three a unit at `level` may be offered for the kind of unit (a platoon's motive, or a suit), and for a platoon of `weapon` where it is given (TAG is a laser platoon's, p. 40). */
+export function optionsOffered(units: EditionUnits, ruleset: Ruleset, level: RulesLevel | undefined, kind: PlatoonMotive | "suit", weapon?: PlatoonWeapon | "lrm"): UnitOption[] {
+  return (units.levelThree?.options ?? []).filter((o) => o.for.includes(kind) && reachesListed("part", `unit-option:${o.id}`, ruleset, level) && (weapon === undefined || o.weapons === undefined || (weapon !== "lrm" && o.weapons.includes(weapon))));
+}
+
 /** The platoon type a record names, under an edition that lists them. */
 export function platoonEntryOf(record: InfantryRecord): PlatoonEntry | undefined {
   const units = unitsOf(record);
-  return record.listed === undefined ? undefined : units?.platoons.entries.find((e) => e.id === record.listed?.entry);
+  return record.listed === undefined || units === undefined ? undefined : platoonEntriesOf(units).find((e) => e.id === record.listed?.entry);
 }
 
 /** The suit a record names and the weapon option it chose (undefined when it has chosen none). */
@@ -35,10 +50,10 @@ export function suitEntryOf(record: BaRecord): { suit: SuitEntry; option: SuitOp
 export const startingTroopers = (entry: PlatoonEntry, techBase: InfantryTechBase): number => entry.troopers[techBase];
 
 /** The damage table's column a platoon weapon is read from (p. 62): the SRM platoon uses the laser column. */
-export const damageColumnOf = (weapon: PlatoonWeapon): DamageColumn => (weapon === "rifle" ? "rifle" : weapon === "laser" || weapon === "srm" ? "laser-srm" : "mg-flamer");
+export const damageColumnOf = (weapon: PlatoonWeapon | "lrm"): DamageColumn => (weapon === "rifle" || weapon === "lrm" ? "rifle" : weapon === "laser" || weapon === "srm" ? "laser-srm" : "mg-flamer");
 
 /** The damage `troopers` troopers armed with `weapon` deal (p. 62): the first band of the weapon's column that holds that many; none left, none dealt. A platoon and the Gray Death Light Scout read the same table. */
-export function weaponDamage(units: EditionUnits, weapon: PlatoonWeapon, troopers: number): number {
+export function weaponDamage(units: EditionUnits, weapon: PlatoonWeapon | "lrm", troopers: number): number {
   if (troopers <= 0) return 0;
   const bands = units.platoons.damage[damageColumnOf(weapon)];
   const at = bands.findIndex((most) => troopers <= most);
@@ -69,6 +84,8 @@ export interface ListedCost {
   total: number | undefined;
   lines: { what: string; amount: number }[];
   cite: { book: string; page: number };
+  /** What the book prices but this cannot work out (a field gun the catalog has no price for). */
+  unpriced: string[];
 }
 export interface ListedBv {
   /** Undefined when the record names no entry, or the book prints no Battle Value for it (`unvalued` says why). */
@@ -93,33 +110,89 @@ export interface ListedFinding {
   where?: { field: string };
 }
 
-const priceRowOf = (weapon: PlatoonWeapon): PlatoonPriceRow => (weapon === "machine-gun" || weapon === "flamer" ? "mg-flamer" : weapon);
+const priceRowOf = (weapon: PlatoonWeapon | "lrm"): PlatoonPriceRow => (weapon === "machine-gun" || weapon === "flamer" ? "mg-flamer" : weapon === "lrm" ? "srm" : weapon);
 const atPage = (book: string, page: number): string => `${book}, p. ${String(page)}`;
 const money = (n: number): string => n.toLocaleString("en-US");
 
-/** What a platoon costs: the table's price for its motive and weapon row, five times that when it is trained against 'Mechs (p. 150). A Clan platoon pays the same price (our reading of p. 150, which names no tech base). */
-export function listedInfantryCost(record: InfantryRecord, units: EditionUnits, cost: EditionCost): ListedCost {
+/** The special equipment a record carries that the edition's second book lists (Maximum Tech, Level Three), in the order the book lists it; an id it does not list is the check's to name. */
+const carriedOf = (record: { listed?: { options?: readonly string[] } }, units: EditionUnits, kind: PlatoonMotive | "suit"): UnitOption[] =>
+  (units.levelThree?.options ?? []).filter((o) => record.listed?.options?.includes(o.id) === true && o.for.includes(kind));
+
+/** The Narc launchers a platoon carries: the count chosen, one when it has the equipment and no count (p. 40: a launcher to a squad). */
+const narcCount = (record: InfantryRecord): number => Math.max(0, Math.floor(record.listed?.narc ?? 1));
+
+/** What a platoon costs: the table's price for its motive and weapon row (p. 150), or the Level Three type's (Maximum Tech pp. 88-89, 41), five times that when it is trained against 'Mechs (p. 150), then the special equipment of
+ * Maximum Tech, worked in this order (our reading of pp. 38-42, which name only two places in it: paratroops double "the base cost, before adding any other equipment", ECM and camo suits double the cost "after any other cost
+ * modifiers have been added"): the factors of paratroops and submersible units on the base, the additions (heavy armor, Narc launchers, TAG, field guns), then the suits' factors. A Clan platoon pays the same price (our reading of p. 150, which names no tech base). */
+export function listedInfantryCost(record: InfantryRecord, units: EditionUnits, cost: EditionCost, catalog?: Catalog): ListedCost {
   const prices = cost.units;
+  const level3 = cost.levelThree;
   const book = rulesetOf(record.editionId).rules?.book ?? "";
-  const cite = { book, page: prices?.page ?? 150 };
-  const entry = record.listed === undefined ? undefined : units.platoons.entries.find((e) => e.id === record.listed?.entry);
-  const price = entry === undefined ? undefined : prices?.platoons[`${entry.motive}:${priceRowOf(entry.weapon)}`];
-  if (entry === undefined || price === undefined || prices === undefined) return { total: undefined, lines: [], cite };
+  const entry = record.listed === undefined ? undefined : platoonEntriesOf(units).find((e) => e.id === record.listed?.entry);
+  const isLevelThree = entry !== undefined && !units.platoons.entries.includes(entry);
+  const price = entry === undefined ? undefined : isLevelThree ? level3?.units?.platoons[entry.id] : prices?.platoons[`${entry.motive}:${priceRowOf(entry.weapon)}`];
+  const options = carriedOf(record, units, entry?.motive ?? "foot");
+  // Maximum Tech's tables: foot and motorized prices are on p. 88, the jump platoon's and the special equipment on p. 89 (the cost table of its pages 88-89).
+  const level3Page = options.length > 0 || entry?.motive === "jump" ? 89 : (level3?.units?.page ?? 88);
+  const cite = isLevelThree || options.length > 0 ? { book: level3?.book ?? book, page: level3Page } : { book, page: prices?.page ?? 150 };
+  if (entry === undefined || price === undefined || prices === undefined) return { total: undefined, lines: [], cite, unpriced: [] };
   const lines = [{ what: `${money(price)} C-bills for the type`, amount: price }];
-  if (record.antiMech) lines.push({ what: `Anti-'Mech training, ${String(prices.antiMechTimes)} times the price`, amount: price * (prices.antiMechTimes - 1) });
-  return { total: lines.reduce((sum, line) => sum + line.amount, 0), lines, cite };
+  const unpriced: string[] = [];
+  let subtotal = price;
+  const step = (what: string, amount: number) => {
+    lines.push({ what, amount });
+    subtotal += amount;
+  };
+  if (record.antiMech) step(`Anti-'Mech training, ${String(prices.antiMechTimes)} times the price`, subtotal * (prices.antiMechTimes - 1));
+  for (const o of options) if (typeof o.cost === "object" && "times" in o.cost && o.cost.last !== true) step(`${o.name}, ${String(o.cost.times)} times the price`, subtotal * (o.cost.times - 1));
+  for (const o of options) {
+    if (o.cost === "field-gun") {
+      const gun = fieldGunCost(record, catalog);
+      if (typeof gun === "string") unpriced.push(gun);
+      else if (gun > 0) step(`Field guns: ${String(record.fieldGun.count)} at the weapon's price and a ton of ammunition each`, gun);
+    } else if ("plus" in o.cost) step(`${o.name}: ${money(o.cost.plus)} C-bills`, o.cost.plus);
+    else if ("perLauncher" in o.cost) {
+      const launchers = narcCount(record);
+      step(`${o.name}: ${String(launchers)} at ${money(o.cost.perLauncher)} C-bills`, o.cost.perLauncher * launchers);
+    }
+  }
+  for (const o of options) if (typeof o.cost === "object" && "times" in o.cost && o.cost.last === true) step(`${o.name}, ${String(o.cost.times)} times the cost`, subtotal * (o.cost.times - 1));
+  return { total: unpriced.length > 0 ? undefined : subtotal, lines, cite, unpriced };
 }
 
-/** What a suit unit costs: the table's price for a standard Point or squad, scaled to the troopers present (our reading of p. 150, which prices the whole unit; the Battle Value scales by trooper, p. 156). */
+/** What the field guns of a platoon cost (Maximum Tech p. 38): the weapon's price, p. 151 of the Master Rules book, and a ton of its ammunition, each; or why it cannot be worked out. */
+function fieldGunCost(record: InfantryRecord, catalog: Catalog | undefined): number | string {
+  const gun = record.fieldGun;
+  if (gun.weapon === null || gun.count <= 0) return 0;
+  const row = catalog?.rowFor(gun.weapon, record.editionId);
+  if (row === undefined) return "the field gun";
+  const weapon = priceOf(row, record.editionId)?.price;
+  const ammoRow = catalog?.rowFor(`ammo-${row.id}`, record.editionId);
+  const ammo = ammoRow === undefined ? undefined : ammoPriceOf(ammoRow, record.editionId)?.price;
+  if (typeof weapon !== "number" || ammo === undefined || !("perTon" in ammo)) return `the ${row.name} field gun`;
+  return (weapon + ammo.perTon) * gun.count;
+}
+
+/** What a suit unit costs: the table's price for a standard Point or squad, scaled to the troopers present (our reading of p. 150, which prices the whole unit; the Battle Value scales by trooper, p. 156), twice that for a
+ * submersible unit (Maximum Tech p. 42: "can be applied to battle armor"). */
 export function listedSuitCost(record: BaRecord, units: EditionUnits, cost: EditionCost): ListedCost {
   const prices = cost.units;
   const book = rulesetOf(record.editionId).rules?.book ?? "";
-  const cite = { book, page: prices?.page ?? 150 };
   const suit = record.listed === undefined ? undefined : units.suits.entries.find((e) => e.id === record.listed?.entry);
+  const options = carriedOf(record, units, "suit");
+  const cite = options.length > 0 ? { book: cost.levelThree?.book ?? book, page: 89 } : { book, page: prices?.page ?? 150 };
   const price = suit === undefined ? undefined : prices?.suits[suit.id];
-  if (suit === undefined || price === undefined) return { total: undefined, lines: [], cite };
-  const total = roundHalfUp((price / suit.troopers) * record.troopers);
-  return { total, lines: [{ what: record.troopers === suit.troopers ? `${money(price)} C-bills for the unit` : `${money(price)} C-bills for ${String(suit.troopers)} troopers, scaled to ${String(record.troopers)}`, amount: total }], cite };
+  if (suit === undefined || price === undefined) return { total: undefined, lines: [], cite, unpriced: [] };
+  const scaled = roundHalfUp((price / suit.troopers) * record.troopers);
+  const lines = [{ what: record.troopers === suit.troopers ? `${money(price)} C-bills for the unit` : `${money(price)} C-bills for ${String(suit.troopers)} troopers, scaled to ${String(record.troopers)}`, amount: scaled }];
+  let total = scaled;
+  for (const o of options) {
+    if (typeof o.cost === "object" && "times" in o.cost) {
+      lines.push({ what: `${o.name}, ${String(o.cost.times)} times the price`, amount: total * (o.cost.times - 1) });
+      total *= o.cost.times;
+    }
+  }
+  return { total, lines, cite, unpriced: [] };
 }
 
 const skillOf = (gunnery: number): number => skillMultiplier1({ gunnery, piloting: BV1_UNITS.skillColumn });
@@ -128,7 +201,7 @@ const bvCites = (book: string): { book: string; page: number }[] => [{ book, pag
 /** A platoon's Battle Value 1: the printed figure for its type and training, times the skill multiplier at the record's Gunnery (the Piloting column is 5 for infantry, p. 158), rounded once. */
 export function listedInfantryBv1(record: InfantryRecord, units: EditionUnits): ListedBv {
   const book = rulesetOf(record.editionId).rules?.book ?? "";
-  const entry = record.listed === undefined ? undefined : units.platoons.entries.find((e) => e.id === record.listed?.entry);
+  const entry = record.listed === undefined ? undefined : platoonEntriesOf(units).find((e) => e.id === record.listed?.entry);
   const row = entry === undefined ? undefined : BV1_UNITS.platoons[entry.id];
   const base = row === undefined ? undefined : record.antiMech ? row.antiMech : row.bv;
   const troopers = entry === undefined ? 0 : entry.troopers[record.techBase];
@@ -156,21 +229,48 @@ export function listedSuitBv1(record: BaRecord, units: EditionUnits): ListedBv {
   return { ...empty, bv: roundHalfUp(((row.bv / suit.troopers) * record.troopers) * skill), base: row.bv, notes };
 }
 
-/** The check of a listed unit's choices: an entry the edition lists, and for a suit its tech base, its troopers and its weapon set. Advice, never a refusal. Nothing of the construction checks runs. */
-export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset): ListedFinding[] {
+/** The check of a listed unit's choices: an entry the edition lists, and for a suit its tech base, its troopers and its weapon set; for a unit at Level Three, the types and special equipment of Maximum Tech and the level that
+ * offers them. Advice, never a refusal. Nothing of the construction checks runs. */
+export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset, catalog?: Catalog): ListedFinding[] {
   const units = listedUnits(ruleset);
   const book = ruleset.rules?.book ?? "";
   const out: ListedFinding[] = [];
   if (!units) return out;
-  const add = (level: ListedFinding["level"], check: string, message: string, page: number, field?: string) => out.push({ level, check, message, cite: atPage(book, page), ...(field === undefined ? {} : { where: { field } }) });
+  const add = (level: ListedFinding["level"], check: string, message: string, page: number, field?: string, from = book) => out.push({ level, check, message, cite: atPage(from, page), ...(field === undefined ? {} : { where: { field } }) });
+  const three = units.levelThree;
+  const levelName = (level: RulesLevel): string => ruleset.levelLabels?.[level] ?? level;
+  // A part of Maximum Tech's list the record's level does not reach: said once, with the page of the entry.
+  const reaches = (key: string, what: string, field: string): void => {
+    const by = listedLevel("part", key, ruleset);
+    if (by !== undefined && !reachesListed("part", key, ruleset, record.rulesLevel)) add("error", "listed-level", `${what} needs ${levelName(by.level)} rules.`, by.page, field, by.book);
+  };
   // The skill multiplier table prints Gunnery 0 to 7 (p. 158); anything else would be clamped without a word.
   const gunneryAt = record.skills.gunnery;
   if (!Number.isInteger(gunneryAt) || gunneryAt < GUNNERY.min || gunneryAt > GUNNERY.max) add("error", "listed-gunnery", `Gunnery is a whole number from ${String(GUNNERY.min)} to ${String(GUNNERY.max)}; this unit has ${String(gunneryAt)}.`, GUNNERY.page, "skills");
+  const options = record.listed?.options ?? [];
   if ("kind" in record) {
     // A platoon.
-    const entry = record.listed === undefined ? undefined : units.platoons.entries.find((e) => e.id === record.listed?.entry);
+    const entry = record.listed === undefined ? undefined : platoonEntriesOf(units).find((e) => e.id === record.listed?.entry);
     if (record.listed === undefined) add("error", "listed-entry", "Choose a platoon type: the book offers fifteen, each a motive and one weapon.", units.platoons.unitsPage, "listed");
     else if (entry === undefined) add("error", "listed-entry", "The book lists no platoon type by that name; choose one of its fifteen.", units.platoons.unitsPage, "listed");
+    if (entry === undefined || three === undefined) return out;
+    if (!units.platoons.entries.includes(entry)) reaches(`platoon:${entry.id}`, platoonName(entry), "listed");
+    for (const id of options) {
+      const o = three.options.find((candidate) => candidate.id === id);
+      if (o === undefined) {
+        add("error", "listed-option", `The edition's books list no special equipment called "${id}".`, units.platoons.unitsPage, "listed");
+        continue;
+      }
+      reaches(`unit-option:${o.id}`, o.name, "listed");
+      const from = three.book;
+      if (!o.for.includes(entry.motive)) add("error", "listed-option", `${o.name} is not for a ${entry.motive} platoon.`, o.page, "listed", from);
+      if (o.weapons !== undefined && (entry.weapon === "lrm" || !o.weapons.includes(entry.weapon))) add("error", "listed-option", `${o.name} is for platoons armed with ${o.weapons.join(" or ")}s only; this platoon has ${entry.weapon === "lrm" ? "LRMs" : `${entry.weapon}s`}.`, o.page, "listed", from);
+      if (o.id === "heavy-armor" && record.antiMech) add("error", "listed-option", "Heavy-armor troopers make no leg or swarm attacks, so the platoon cannot be trained against 'Mechs.", o.page, "listed", from);
+      if (o.id === "narc" && narcCount(record) > three.narcMost[entry.motive]) add("error", "listed-option", `A ${entry.motive} platoon carries at most ${String(three.narcMost[entry.motive])} Narc launchers; this one has ${String(narcCount(record))}.`, o.page, "listed", from);
+      if (o.id === "field-gun") fieldGunFindings(record, entry, catalog, o.page, from, add);
+    }
+    // Combat engineers carry no special equipment: no TAG, ECM, camo, Narc launchers or field guns (p. 41); anti-'Mech training is allowed.
+    if (entry.engineers === true && (options.length > 0 || (record.fieldGun.weapon !== null && record.fieldGun.count > 0))) add("error", "listed-option", "Combat engineers carry no special equipment: no ECM or camo suits, Narc launchers, TAG or field guns.", 41, "listed", three.book);
     return out;
   }
   const suit = record.listed === undefined ? undefined : units.suits.entries.find((e) => e.id === record.listed?.entry);
@@ -185,6 +285,14 @@ export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset)
   const page = suit.pages[0] ?? units.suits.tablesPage;
   if (record.techBase !== suit.techBase) add("error", "listed-tech-base", `The ${suit.name} is a ${suit.techBase === "clan" ? "Clan" : "Inner Sphere"} suit; set the tech base to match.`, page, "techBase");
   if (record.troopers < 1 || record.troopers > suit.troopers) add("error", "listed-troopers", `A ${suit.name} ${suit.techBase === "clan" ? "Point" : "squad"} has ${String(suit.troopers)} troopers; this unit has ${String(record.troopers)}. Use 1 to ${String(suit.troopers)}.`, page, "troopers");
+  for (const id of options) {
+    const o = three?.options.find((candidate) => candidate.id === id);
+    if (o === undefined) add("error", "listed-option", `The edition's books list no special equipment called "${id}".`, units.suits.tablesPage, "listed");
+    else {
+      reaches(`unit-option:${o.id}`, o.name, "listed");
+      if (!o.for.includes("suit")) add("error", "listed-option", `${o.name} is not for battle armor.`, o.page, "listed", three?.book);
+    }
+  }
   const chosen = record.listed.option;
   if (chosen !== undefined && !suit.options.some((o) => o.id === chosen)) add("error", "listed-option", `That weapon set is not one of the ${suit.name}'s; choose one it has.`, page, "option");
   else if (chosen === undefined && suit.options.length > 1) add("error", "listed-option", `Choose a weapon set for the ${suit.name}: the book gives it ${String(suit.options.length)}.`, page, "option");
@@ -196,6 +304,23 @@ export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset)
   return out;
 }
 
+type AddFinding = (level: ListedFinding["level"], check: string, message: string, page: number, field?: string, from?: string) => void;
+
+/** The field guns of a platoon (Maximum Tech p. 38): an autocannon or Gauss rifle, one type, and the crew the guns need (a trooper for each ton of a gun) from the troopers the platoon has. */
+function fieldGunFindings(record: InfantryRecord, entry: PlatoonEntry, catalog: Catalog | undefined, page: number, from: string, add: AddFinding): void {
+  const gun = record.fieldGun;
+  if (gun.weapon === null || gun.count <= 0) {
+    add("error", "listed-option", "Choose the field gun and how many the platoon tows.", page, "listed", from);
+    return;
+  }
+  const row = catalog?.rowFor(gun.weapon, record.editionId);
+  if (row === undefined) return;
+  if (row.kind !== "weapon" || !FIELD_GUN_ID.test(row.id)) add("error", "listed-option", `${row.name} cannot be towed as a field gun: only an autocannon or a Gauss rifle can.`, page, "listed", from);
+  const crew = (typeof row.tons === "number" ? row.tons : 0) * gun.count;
+  const troopers = entry.troopers[record.techBase];
+  if (crew > troopers) add("error", "listed-option", `${String(gun.count)} ${row.name} need ${String(crew)} troopers to crew them, and the platoon has ${String(troopers)}.`, page, "listed", from);
+}
+
 // ---- words for the screens and the sheets ----
 
 /** The pages the figures of a listed unit are printed on, read from the edition's data and tables so that no screen types one: the price (p. 150), the Battle Value (p. 155) and its scaling (p. 156), where the suits start and end, the tables, and the anti-'Mech rules. */
@@ -205,11 +330,11 @@ export function listedPages(ruleset: Ruleset): { cost: number; bv: number; bvSca
   return { cost: ruleset.rules?.cost.units?.page ?? 0, bv: BV1_UNITS.page, bvScale: BV1_UNITS.scalePage, suitsFrom: units.suits.tablesPage, suitsTo: units.suits.lastPage, antiMech: units.antiMech.pages };
 }
 
-const WEAPON_WORDS: Record<PlatoonWeapon, string> = { rifle: "rifles", "machine-gun": "machine guns", flamer: "flamers", laser: "portable lasers", srm: "SRMs" };
+const WEAPON_WORDS: Record<PlatoonWeapon | "lrm", string> = { rifle: "rifles", "machine-gun": "machine guns", flamer: "flamers", laser: "portable lasers", srm: "SRMs", lrm: "LRMs" };
 const MOTIVE_WORDS: Record<string, string> = { foot: "Foot", motorized: "Motorized", jump: "Jump" };
 
 /** A platoon type's name: "Jump platoon, machine guns". */
-export const platoonName = (entry: PlatoonEntry): string => `${MOTIVE_WORDS[entry.motive] ?? entry.motive} platoon, ${WEAPON_WORDS[entry.weapon]}`;
+export const platoonName = (entry: PlatoonEntry): string => (entry.engineers === true ? "Combat engineer platoon" : `${MOTIVE_WORDS[entry.motive] ?? entry.motive} platoon, ${WEAPON_WORDS[entry.weapon]}`);
 
 /** A platoon's movement as the Infantry Units Table prints it (p. 61): "3 Jump / 1 Ground". */
 export const platoonMoveText = (entry: PlatoonEntry): string => (entry.mp.jump === undefined ? `${String(entry.mp.ground)} Ground` : `${String(entry.mp.jump)} Jump / ${String(entry.mp.ground)} Ground`);
