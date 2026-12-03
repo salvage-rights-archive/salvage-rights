@@ -730,6 +730,14 @@ function inferArms(record: MechRecord, catalog: Catalog, note: (text: string) =>
  * does not fit stays unplaced. */
 function placeMounts(record: MechRecord, catalog: Catalog, note: (text: string) => void, mtf?: MtfActuators) {
   inferArms(record, catalog, note, mtf);
+  // The slots the unit's file marks armored (engine, gyro, cockpit, actuators): Mordel's record does not carry them. Each part is one armored component
+  // standing for its slots there, in the chassis' tech base (TO:AUE p.95: half a ton a slot; p.217: 150,000 a slot; p.192: 5 defensive points a slot).
+  for (const { location, part, slots } of mtf?.armored ?? []) {
+    const row = catalog.byId(`armored-component-${record.techBase === "clan" ? "clan" : "is"}`);
+    if (!row) continue;
+    record.mounts.push({ id: `armored-${String(record.mounts.length + 1)}`, equipmentId: row.id, name: `${row.name} (${part})`, techBase: record.techBase === "clan" ? "clan" : "inner-sphere", location, slot: null, amount: slots, armors: part });
+    note(`The unit's .mtf file marks ${String(slots)} ${part.toLowerCase()} slot${slots === 1 ? "" : "s"} in the ${locationName(location)} as armored, which Mordel's record does not say.`);
+  }
   for (const [code, missing] of Object.entries(mtf?.legsMissing ?? {})) {
     note(`The unit's .mtf file leaves out the ${missing.join(", ").toLowerCase()} of the ${locationName(code as LocationCode)}. We keep every leg actuator, so our cost runs a little above the file's.`);
   }
