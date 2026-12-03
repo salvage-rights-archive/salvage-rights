@@ -160,7 +160,7 @@ shaved for the surgery, and Torean crest feathers are plucked with the follicles
 | Enhanced Reflexes | Retrovirus on the withdrawal reflex; near-universal among aces | statted as genemod `enhanced-reflexes` | 27 |
 | Enhanced Coordination / Health / Intelligence | The standard pilot package | statted as genemods `enhanced-coordination`, `enhanced-health`, `enhanced-intelligence` | 7 |
 | Enhanced NMDA receptors | Memory and learning | statted as genemod `enhanced-nmda-receptors` | 7 |
-| Hyper-efficient brain flush | Cuts waking grogginess; Alu'kans do not need it | folded into traits | 7, 76 |
+| Hyper-efficient brain flush | Cuts waking grogginess; Alu'kans do not need it | folded into traits Ch. 94 is Seung reading Arc's vial and finding a matched set: built from scratch and **already tuned to his genetic profile**, leaving room for the **Comprehensive G-Force Adaptation** — reinforcement of the vessels around the eyes and brain against a stroke, and adrenaline work at the brainstem — plus a **heritable** section the academy never buys | 7, 76, 94 |
 | Toxin-neutralising protein | Resistance to poison | statted as genemod `toxin-neutralising-protein` | 7 |
 | Enhanced adrenal gland | Recommended for a pilot already at peak cognition | statted as genemod `enhanced-adrenal-gland` | 27 |
 | Telomere lengthening | Keeps the empress looking decades younger | statted as genemod `telomere-lengthening` | 64 |
@@ -352,6 +352,13 @@ weapon stat, and **mobile** mines that a crew moves into position rather than a 
 - **Flechette rifles are not Guard-only.** Ch. 135 puts them in ordinary marine hands: a gate guard of "four marines, all armed with flechette rifles", and a marine honour line in exosuits carrying them.
 - **The fleet's combat classes are named.** Ch. 18 orders "Two cruisers, three destroyers, and two frigates"; ch. 135 gives a decommissioned frigate at eight thousand tons and a cruiser at over eleven thousand. No battleship or battlecruiser is named in service.
 - **Artillery exists; mortars do not.** Ch. 37's course includes "concealed artillery perched high above"; ch. 135 has "if we call for an artillery strike, bring the thunder" and a machine dismissed as "a walking artillery platform". No mortar appears anywhere in the capture, so the remaining question is mortars alone.
+
+- **The black spade is an ace's mark.** Ch. 80 puts it on the Revenant Wolf, ch. 79 on Beecher Red Crest's Blood
+  Hawk miniature, and ch. 93 on both miniatures at once with Rixey reading it out loud — "She's an ace, too?"
+  The meaning is settled for this project outside the capture (2026-12-03): the black spade is the mark that says
+  ace. No chapter spells the convention out, so the docs state it as answered and cite no chapter for the meaning
+  itself — which is why `21-` §69's note that it was unexplained has been corrected.
+
 ## 11. Chapter index
 
 Personnel: 37, 55, 56, 84, 100–104, 111–113, 121, 124, 127–130, 133, 135, 139. Mech: 28, 31, 36, 55, 61, 73, 76,

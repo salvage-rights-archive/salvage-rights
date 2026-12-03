@@ -68,6 +68,14 @@ Two consequences worth keeping:
 2. **Genetics is not destiny.** Delvan Beck has every modification his parents could buy and still washes out of
    Hard Burn (ch. 10, 27). The story says so in its own author's note.
 
+**A retrovirus can be made heritable (ch. 94).** Seung finds the section in Arc's vial and names it: open-market,
+high-end work, "the sort of thing that dukes add when they're having work done on their children in the womb".
+It writes the modified DNA into sperm production, dominant so that a partner without any work done still passes the
+instructions on, and carries the code for growing the modified brain from fetus to adolescent without tumours. The
+academy's mandate is "cheap, quick improvements that will result in a better pilot", so it never buys the package —
+and the emperor's vial for Arc includes it. The capture says nothing about whether a cadet could purchase it, or
+what it would cost in merits.
+
 ## 4. Neural lace and the AI
 
 The one implant nearly every human pilot has. It is grown through the brain tissue, reaches the optical nerve and

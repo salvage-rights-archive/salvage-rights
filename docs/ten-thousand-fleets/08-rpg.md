@@ -131,6 +131,18 @@ mine." Cassie adds that the **Comprehensive G-Force Adaptation** is waiting too,
 Auctoritas Station under monitoring. The merits economy is the route for a cadet without a patron, which is worth
 stating in a game that prices enhancements in merits.
 
+**What the emperor's vial contained, and what a course costs in time (ch. 94).** Seung's schedule is the only
+worked administration in the capture: **07:00 on Monday 24 August**, nothing to eat from the night before, **twenty-
+four hours in the infirmary** because that is when a fever turns dangerous, then a week ill in the dorm, with the
+changes arriving over "most of the rest of the year" — the virus speeds cell death to make room for new growth, and
+there is a limit to how much turnover a body takes at once. Seung's own mandate is "cheap, quick improvements that
+will result in a better pilot", and by that standard the emperor's gift is neither: the vial was made from scratch
+to sit inside a matched set with the **Comprehensive G-Force Adaptation**, and it carries a **heritable** package —
+dominant instructions passed through the sperm so that any child inherits the modified brain, with the code to grow
+it from fetus to adolescent without tumours. That is "the sort of thing that dukes add when they're having work done
+on their children in the womb", and the academy does not buy it because it costs more and helps no cadet fight.
+Arc works that out on the page and decides not to tell Cassie, which `11-` §10 files as an open question.
+
 **G-force tolerance.** Derived from Fitness, never stored: `3.5 + 0.4 × Fitness`, capped at 9 g. Fitness 3 — the
 human baseline — is 4.7 g, which is Arc's measured figure (ch. 6); Fitness 5 is Cassie's 5.5 g (ch. 7); the ceiling
 is the 9 g a veteran pilot can pull beyond grav-field compensation (ch. 7). **More than 5 g** clears the space-based

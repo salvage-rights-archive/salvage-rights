@@ -2642,7 +2642,9 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 8. **The 800 merits corroborate the thousand-merit price and add a rate.** Eighty days at ten a day is arithmetic the chapter does itself; `08-` §6 records it as the field rate and notes that Arc's "getting close" counterfactual is a cadet's estimate against a ledger that still leaves hundreds to find.
 9. **The grav-generator entry is Cassie's engineering, not a new rule.** Weight is not mass in the chapter's own sentence, and `07-` records it as the reason the tarmac still runs forklifts rather than as a change to how loads are moved.
 10. **The E variants are corroborated as presets.** Ch. 93 has "the academy's got the new E variants programmed into the computers", which is the reading `21-` took from ch. 80, so no new machine was invented.
-11. **The ace of spades now has a second chapter and still no meaning.** Ch. 93 shows it on two painted miniatures — Marlowe's machine and Beecher's — and Rixey reads it as an ace's mark. That supports the reading without explaining it, so the question in `07-` stays open.
+11. **The ace of spades is settled, after this section was written.** Ch. 93 shows it on two painted miniatures —
+    Marlowe's machine and Beecher's — and Rixey reads it as an ace's mark; the mark is confirmed to mean ace for
+    this project outside the capture, so `07-` §10 records it as answered rather than leaving it open.
 12. **Milla's forecast about Vogel is recorded as Milla's.** "This is gonna make Vogel's career… she's gone from the academy by next year" is a cadet's guess; the cast row keeps what the capture later establishes and adds nothing here.
 13. **The setting line was read as a location, not a change of scene.** "Academy Hill, Vidako" with the same 13 August date continues ch. 92's day, which is why the log calls it the same afternoon.
 
@@ -2653,3 +2655,45 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 3. Whether anyone takes the ducal-guard buy-out — `11-` §10.
 
 **Not added.** The author's note, the *Chaos Disciples* advertisement, the mech link, and the dramatis personae's annotations.
+
+## 70. Chapter 94 (Planning for the Future), checked
+
+14 August 2848, Academy Hill, Vidako — the arrival weekend, then Sunday afternoon in the infirmary. Arc's POV.
+
+**What it establishes.**
+
+- **Kievit Red Crest as Residential Advisor** (`12-` §6, `22-`). A third-year post, and the room refitted around a wraparound screen.
+- **Beecher's cousin** (`22-`). The chapter's cast list, and the only family either of them is given.
+- **The fourth-year cruise** (`12-` §6, `06-` §1). Fourth years leave at mid-year, which is why the campus is packed.
+- **Christina Fortin's standing** (`22-`). Out of Applied Tactics, no leadership track, last on the patrol list.
+- **The third-class patrol leader** (`12-` §7, §8). An appointment offered to Arc for the second semester.
+- **Tacticalis as a competitive scene** (`20-` §5). Zhèng's win with the Na'xir list, the map table, the loaner armies.
+- **Skuld is not a toy** (`19-`). The AI cannot be hooked into a study room's projectors for extra games.
+- **The matched set** (`07-` §4, `08-` §6). The Brain Flush was built with room for the g-force adaptation.
+- **The heritable section** (`08-` §6, `species/human.md`). Dominant instructions written into sperm production, with the code to grow the brain safely.
+- **The treatment schedule** (`08-` §6, `22-`). Fasting, a day in the infirmary, a week ill, changes over the year.
+- **Arc's silence** (`11-` §10). He decides not to tell Cassie, and the chapter ends there.
+
+**Matched already, and left alone.** Tycho Hall, the RA and the study rooms (`12-` §6); Karisa and Flopsy (`22-`); Applied Tactics and the holo-tank (`20-` §5); Skuld (`19-`); Christina's relief of command (`22-`, chs. 72, 78); merits and the thousand-merit price (`08-`); the g-force adaptation (`species/human.md`, ch. 88); the Brain Flush (`07-`, chs. 7, 76); the *Honorius* (`12-`).
+
+**Judgement calls.**
+
+1. **The ace question is settled, and §69 has been corrected.** The black spade is the mark of an ace, answered for this project outside the capture; `07-` §10 records it in its settled list and says plainly that no chapter states the convention, so the meaning is not given a false citation. §69's judgement call that the mark "still has no meaning" has been rewritten to point at that answer.
+2. **The fourth years are not a contradiction.** Ch. 54 shipped the previous cohort out on the *Honorius* in January; ch. 94 has this year's staying "until after winter break", which is the same rhythm seen a year later. `12-` records it as the mid-year cruise rather than as a change of policy.
+3. **Kievit's cousinhood is recorded as the cast list gives it.** "Cousin of Beecher" is a family relation, not a house or a clan, and the docs do not build a Red Crest family tree out of one line.
+4. **The RA rule is institutional, and quoted.** "Third years only" and the reason — a fourth year leaves at mid-year — are Kievit's own explanation, which is why the row cites ch. 94 rather than inferring the rule from Karisa's promotion.
+5. **Christina's fall is recorded as a consequence, not a sentence.** The capture gives "not on any kind of leadership track" and "absolute last of the list"; `22-` keeps both phrases and does not add a penalty the chapter never states.
+6. **The patrol-leader offer is filed as an offer.** It is conditional on the patrol going well and on Libby agreeing, so `12-` §7 describes the appointment and §8 carries it as open rather than writing Arc into the command chair.
+7. **The heritable package is recorded as a property of the vial, not as a new rules option.** `species/human.md` says what Seung says — dukes buy it for children in the womb, the academy never does — and leaves the price and the legality to the capture, which is silent.
+8. **The g-force compatibility is filed as design, not as treatment.** Seung reads the vial's room for vessel reinforcement and adrenaline work; nothing in the chapter says Arc has had any of it, and ch. 88's summer at Auctoritas still stands as the condition.
+9. **The schedule's arithmetic checks.** 14 August 2848 is a Friday, and Monday the twenty-fourth is the Monday ten days later, which is the first working Monday after the patrol leaves — the dates line up with chs. 92 and 93 and need no adjustment.
+10. **"The Honor" is read as the *Honorius*.** The capture shortens the ship's name in one line; every other appearance gives *Honorius*, and `12-` keeps the full name with ch. 94 cited beside it.
+11. **Seung's awkwardness is Arc's reading.** "It felt a bit awkward, because of the way she'd taken Fletcher Radecki's side" is his impression of the room, not a fact about her, and the cast row does not carry it as one.
+12. **Tacticalis is recorded as a scene rather than as a rules change.** Zhèng's Na'xir army list, the map table and the loaner armies say what the game is like to play; no new unit or rule is invented for it.
+
+**Open, and where each one now lives.**
+
+1. Whether Arc tells Cassie what the virus was built to do — `11-` §10.
+2. Whether he is made third-class patrol leader — `12-` §8.
+
+**Not added.** The author's note, the *Reborn as a Demonic Rock* advertisement, the mech link, and the dramatis personae's annotations.
