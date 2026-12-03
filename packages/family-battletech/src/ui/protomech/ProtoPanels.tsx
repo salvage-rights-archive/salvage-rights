@@ -5,7 +5,7 @@ import { PROTO_GLIDER, PROTO_PARTS, PROTO_WING, PROTO_LOCATION_NAMES, PROTO_REAR
 import { groupOf } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { DEFAULT_LEVEL, levelAtLeast, levelRow } from "../../rules/levels";
-import { armorPoints, ammoKg, engineKg, engineRating, holdsAt, launcherOf, limitOf, locationsOf, mountKg, mountName, plainRun, rowOf, runMP, structurePoints, structureRow, tally, tubesOf, usesAmmo } from "../../rules/protomech/build";
+import { armorPoints, ammoKg, engineKg, engineRating, holdsAt, launcherOf, limitOf, locationsOf, mountKg, mountName, plainRun, rowOf, runMP, structurePoints, structureRow, tally, takesPiercing, tubesOf, usesAmmo } from "../../rules/protomech/build";
 import { isGlider, speedLabels } from "../../rules/protomech/config";
 import { armorChoices, armorTypeOf, cockpitChoices, configChoices, jumpChoices, jumpMP, jumpReach, jumpSystemOf, tonnageChoices, wingBonus, wingOffered } from "../../rules/protomech/options";
 import { protoLowestLevel } from "../../rules/protomech/checks";
@@ -245,6 +245,9 @@ export function WeaponsPanel({ record, catalog, onEdit }: PartProps & { catalog:
                       )}
                       {usesAmmo(mount) && (
                         <NumberField id={`${mountDomId(mount.id)}-shots`} label="Shots of ammunition" value={mount.shots ?? 0} min={0} hint={`${num(ammoKg(mount))} kg.`} onValid={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) m.shots = v ?? 0; }, `${mount.id}-shots`); }} />
+                      )}
+                      {takesPiercing(mount) && (
+                        <NumberField id={`${mountDomId(mount.id)}-apshots`} label="Armor-piercing shots" value={mount.apShots ?? 0} min={0} hint={`Of the shots above (at most ${num(mount.shots ?? 0)}); each weighs twice a standard round (Total Warfare p. 140, Tactical Operations: Advanced Units and Equipment p. 98).`} onValid={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (!m) return; const n = Math.min(Math.max(0, v ?? 0), m.shots ?? 0); if (n > 0) m.apShots = n; else delete m.apShots; }, `${mount.id}-apshots`); }} />
                       )}
                       {PROTO_REAR_LOCATIONS.includes(code) && (
                         <div className="bt-field">

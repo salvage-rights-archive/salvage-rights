@@ -2,7 +2,7 @@
 // the weight of every mounted item and its ammunition, and the weight tally. Every figure is read from data/protomech.ts; this file only does the
 // arithmetic. Kilograms throughout. Pure functions; nothing here throws, and a record that does not fit the tables (a weight the book has no row for,
 // an item we do not know) gives undefined or null for that figure and a note in `unknown`, never a guess.
-import { PROTO_AMMO_KG, PROTO_BANDED_KG, PROTO_CODES, PROTO_CONFIGS, PROTO_LAUNCHERS, PROTO_PARTS, PROTO_STRUCTURE } from "../../data/protomech";
+import { PROTO_AC_ROWS, PROTO_AMMO_KG, PROTO_BANDED_KG, PROTO_CODES, PROTO_CONFIGS, PROTO_LAUNCHERS, PROTO_PARTS, PROTO_STRUCTURE } from "../../data/protomech";
 import type { ProtoLauncher, ProtoLocation, ProtoStructureRow } from "../../data/protomech";
 import { groupOf } from "../catalog";
 import type { Catalog, EquipmentRow } from "../catalog";
@@ -109,13 +109,18 @@ export function mountKg(mount: ProtoMount, catalog: Catalog, record: Pick<ProtoR
   return typeof tons === "number" ? Math.round(tons * 1000) : undefined;
 }
 
+/** Whether a mount may carry armor-piercing rounds: only a ProtoMech autocannon (TO:AUE p. 98; TW p. 140 limits the round to standard and light autocannons). */
+export const takesPiercing = (mount: Pick<ProtoMount, "equipmentId">): boolean => mount.equipmentId !== null && PROTO_AC_ROWS.includes(mount.equipmentId);
+
 /** The weight of the ammunition carried for a mount (the weight per shot x the shots, up to the next whole kilogram, p. 88); 0 for an item with none. */
 export function ammoKg(mount: ProtoMount): number {
   const shots = mount.shots !== undefined && mount.shots > 0 ? mount.shots : 0;
   const launch = launcherOf(mount);
   if (launch) return Math.ceil(tidy(shots * tubesOf(mount) * launch.launcher.kgPerMissile));
   const per = mount.equipmentId === null ? undefined : own(PROTO_AMMO_KG.rows, mount.equipmentId);
-  return per === undefined ? 0 : Math.ceil(tidy(shots * per));
+  // An armor-piercing round for a ProtoMech autocannon weighs twice a standard one (a ton holds half as many shots, TW p. 140; the Proto-AC may use it, TO:AUE p. 98).
+  const piercing = takesPiercing(mount) ? Math.min(shots, Math.max(0, mount.apShots ?? 0)) : 0;
+  return per === undefined ? 0 : Math.ceil(tidy((shots + piercing) * per));
 }
 
 /** Whether an item takes ammunition (so the editor asks for shots): launchers and the weapons the Ammunition Weight Table lists. */
