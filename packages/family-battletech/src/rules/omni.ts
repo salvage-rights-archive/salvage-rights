@@ -322,9 +322,9 @@ export const brokenBy = (before: OmniChassis, after: OmniChassis, catalog: Catal
 
 /**
  * Whether a 'Mech may be built Omni: not an IndustrialMech (TechManual p.64), and only a body the books allow, so not a Land-Air 'Mech (IO:AE p.108); a body this
- * tool does not know is refused too. The Configuration list, Make Omni and the `omni-unit-type` check all read this.
+ * tool does not know is refused too. The Configuration list, Make Omni and the `omni-unit-type` check all read this. It takes the unit's rules level too, though nothing reads it yet: a custom OmniLAM (a body offered at Fan-made and up) will, so that one answer can say so.
  */
-function mechAllowed(record: Pick<MechRecord, "unitType" | "configuration">): Allowed {
+export function mechAllowed(record: Pick<MechRecord, "unitType" | "configuration" | "rulesLevel">): Allowed {
   if (mechTypeOf(record).industrial) return { ok: false, why: "An IndustrialMech cannot be built as an OmniMech", cite: tm(64) };
   const rules = mechTypeOf({ unitType: "omnimech" }).omni;
   if (!rules || rules.bodies.includes(record.configuration)) return { ok: true };

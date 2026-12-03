@@ -54,6 +54,16 @@ describe("the book's Hephaestus as an OmniVehicle (TechManual pp. 99-108, 285)",
     expect(vehicleCost(base, catalog).total).toBe(1_255_000);
     expect(omniLinkOf(base.omni)).toMatchObject({ isBase: true, code: "Base" });
   });
+  it("takes a fixed turret item off the turret's share of the pod space, but not fixed ammunition (p. 108 leaves ammunition out), and never gives the turret more than the tons left", () => {
+    const chassis = hephaestus();
+    const withFixed = (...fixed: VehicleMount[]): VehicleChassis => ({ ...chassis, base: { ...chassis.base, mounts: [...chassis.base.mounts, ...fixed] } });
+    // The base leaves 6 tons and the 0.5 ton turret holds 5. A fixed 2-ton Clan medium pulse laser in the turret leaves 4 tons, and 3 of the capacity (5 - 2): the turret may take 3 of the 4.
+    expect(vehiclePodSpace(withFixed(mount("fixed-laser", "medium-pulse-laser-clan", "t")), catalog)).toEqual({ tons: 4, items: 7, turretTons: 3 });
+    // Two tons of fixed ammunition in the turret also leave 4 tons, but the turret's load is no heavier: it may take all 4 (it would be 3 if the ammunition counted).
+    expect(vehiclePodSpace(withFixed(mount("fixed-ammo", "ammo-machine-gun-clan", "t", 2)), catalog)).toMatchObject({ tons: 4, turretTons: 4 });
+    // A fixed item outside the turret takes tons and no capacity: 2 tons of fixed lasers in the body leave 4 tons, and the turret still has its whole 5, so it may take the 4.
+    expect(vehiclePodSpace(withFixed(mount("fixed-body", "medium-pulse-laser-clan", "f")), catalog)).toMatchObject({ tons: 4, turretTons: 4 });
+  });
   it("the Prime's turret holds 5 tons against a capacity of 5", () => {
     expect(turretLoad(primeOf(hephaestus()), catalog)).toEqual({ tons: 5, capacity: 5 });
   });

@@ -9,7 +9,7 @@ import { createCatalog, expand } from "./catalog";
 import { runChecks } from "./checks";
 import { bipedRecord, gladiator } from "./fixtures";
 import { editRecord } from "./mech";
-import { mechOmni, resolveConfiguration } from "./omni";
+import { mechAllowed, mechOmni, resolveConfiguration } from "./omni";
 import type { MechRecord } from "./mech";
 
 const catalog = createCatalog(expand([...WEAPONS, ...AMMUNITION, ...OTHER]));
@@ -30,6 +30,13 @@ describe("the OmniMech family on the shared core", () => {
     const choices = configurationChoices(prime(), "biped").map(([key]) => key);
     expect(choices).toContain("biped");
     expect(choices).not.toContain("lam");
+  });
+
+  it("takes the unit's rules level in the one predicate, ready for a custom OmniLAM that is offered from Fan-made up, and answers as it did at every level for now", () => {
+    for (const rulesLevel of ["introductory", "standard", "advanced", "experimental", "unlimited"] as const) {
+      expect(mechAllowed({ unitType: "omnimech", configuration: "lam", rulesLevel }), rulesLevel).toMatchObject({ ok: false, cite: { page: 108 } });
+      expect(mechAllowed({ unitType: "omnimech", configuration: "biped", rulesLevel }), rulesLevel).toEqual({ ok: true });
+    }
   });
 
   it("refuses an IndustrialMech (TechManual p. 64) and allows a biped BattleMech", () => {
