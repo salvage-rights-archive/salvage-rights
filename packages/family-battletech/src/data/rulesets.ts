@@ -130,8 +130,8 @@ export const MASTER_RULES_REVISED: Ruleset = {
   // The books call the levels by number: the Master Rules book is Level Two, and Maximum Tech's optional rules and equipment are Level Three (Master Rules p. 6, Maximum Tech p. 6).
   levelLabels: { standard: "Level Two", experimental: "Level Three" },
   levelText: {
-    standard: { description: "The Master Rules book: what a tournament plays.", cite: { book: MASTER_RULES_REVISED_RULES.book, page: 6 } },
-    experimental: { description: `Adds the optional rules and equipment of ${MAXIMUM_TECH}.`, cite: { book: MAXIMUM_TECH, page: 6 } },
+    standard: { description: "What a tournament plays.", cite: { book: MASTER_RULES_REVISED_RULES.book, page: 6 } },
+    experimental: { description: "Adds the optional rules and equipment, for play beyond the tournament game.", cite: { book: MAXIMUM_TECH, page: 6 } },
   },
   openAt: "unlimited",
   eras: [], // the book names no eras, so a unit has no era and no year, and screens do not ask for either
