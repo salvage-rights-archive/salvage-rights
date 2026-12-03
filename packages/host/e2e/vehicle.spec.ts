@@ -161,7 +161,13 @@ test("builds the Hephaestus as an OmniVehicle: a base and a Prime by hand, compa
   await page.getByRole("button", { name: "Add equipment" }).click();
   await page.getByLabel("Search by name").fill("active probe");
   await page.getByRole("button", { name: /^Active Probe/ }).first().click();
+  // The base keeps 4 tons of cargo space (TechManual p. 108): that leaves the book's 6 tons and 8 items for pods.
+  await page.getByRole("button", { name: "Add equipment" }).click();
+  await page.getByLabel("Search by name").fill("cargo");
+  await page.getByRole("button", { name: /^Cargo, Standard/ }).first().click();
+  await page.getByLabel("Size of Cargo, Standard (tons)").fill("4");
   await expect(page.getByRole("heading", { name: "Pod space and cost" })).toBeVisible();
+  await expect(page.getByText(/Pod space: 6 tons, 8 item slots, with up to 5 tons of it in the turret/).first()).toBeVisible();
   await expect(page.getByText(/Cost of the base 1,255,000 C-bills/)).toBeVisible();
   await expect(page.getByText(/The base has no BV2/)).toBeVisible();
   // The Prime: two medium pulse lasers and a TAG in the turret, an ECM suite in the body.
@@ -195,4 +201,12 @@ test("builds the Hephaestus as an OmniVehicle: a base and a Prime by hand, compa
   await expect(page.getByRole("heading", { level: 1, name: "Hephaestus Prime" })).toBeVisible();
   const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
   expect(widths.scroll).toBe(widths.client);
+  // The base cargo size is still 4 tons, reachable by keyboard, and fits.
+  await page.getByRole("tab", { name: "Base" }).click();
+  const size = page.getByLabel("Size of Cargo, Standard (tons)");
+  await expect(size).toHaveValue("4");
+  await size.focus();
+  await expect(size).toBeFocused();
+  const baseWidths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+  expect(baseWidths.scroll).toBe(baseWidths.client);
 });
