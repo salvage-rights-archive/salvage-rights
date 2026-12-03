@@ -157,7 +157,7 @@ export function WeaponsPanel({ record, catalog, onEdit }: { record: AeroRecord; 
   return (
     <section className="bt-panel bt-editor__wide" aria-labelledby="aero-weapons">
       <h2 id="aero-weapons">Weapons and equipment by arc</h2>
-      {fighter && arms?.countsAmmo !== true && <p className="bt-hint">Ammunition does not count against an arc in this edition.</p>}
+      {fighter && arms?.countsAmmo !== true && <p className="bt-hint">{`Ammunition${arms?.noSlot?.length ? " and CASE do" : " does"} not count against an arc in this edition.`}</p>}
       {arcs.map((arc) => {
         const mounts = record.mounts.filter((m) => m.arc === arc);
         const summary = arcSummary(record, arc, catalog);
