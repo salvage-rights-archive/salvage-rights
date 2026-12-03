@@ -81,7 +81,7 @@ Added to the reaction roll and to the first-casualty morale check respectively.
 
 The numbers are ours; the behaviour is the capture's. `13-flora-and-fauna.md` and each bestiary entry carry
 the chapter citations. There is no mole-rat entry: "mole rat" is the academy's slang for a first-year cadet
-whose head is shaved for the neural lace (ch. 17, 29), and the only literal one in the serial is a novelty toy
+whose head is shaved for the neural lace (chs 17, 29, 89), and the only literal one in the serial is a novelty toy
 (ch. 46). The city modifiers cover Calle Infierno gangers and cadet fights, not fauna.
 
 ## Where it shows

@@ -180,7 +180,7 @@ reads these numbers yet; they are a contract, not a rule.
 ## 8. What is not done
 
 - **The ringworlds are not on the map.** Stellar Abyss, Indigo Nebula and Nova Expanse are named without a host star, so
-  they sit in the infodex as entries rather than as plotted megastructures.
+  they sit in the infodex as entries rather than as plotted megastructures. Ch. 89 sets an entire chapter on Stellar Abyss and still names no star for it, which is the pattern holding rather than a gap being closed.
 - **Two systems have no name.** K2-72 and TOI-715 are charted under their star designation until David names them.
 - **Shaii'veth's star is unknown.** It is charted at Gliese 581 because the earlier draft did; the system card marks it
   as our reading. Every other system is on the star the canon post names.

@@ -3861,3 +3861,42 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open, filed where the docs keep them.** What the emperor decided about the mine, since his silence is the only answer (`11-` §10). Whether Arc gets the adaptation, and whether anyone tells him what he is signing up for (`11-` §10). Whether Cassie's public vow binds her to a front the war may have left behind (`11-` §10).
 
 **Not added.** The author's note (Patreon at chapter 108, the Princess Diana and Empress Masako parallels, and the intent to show where Earth's orbital elevators are), the mech-stat link, the advertisement, and the dramatis personae's annotations — "Determined to at least get something in return for her photo ops.", "Always one step ahead.", "Having more weight piled on his shoulders than he ever expected when he was just an ambassador.", "Patting kids down.", "A summer of hanging out may have changed that."
+
+## Chapter 89 — Stellar Abyss
+
+**Stated.** 12 August 2848, **White Sands, Stellar Abyss** — the third homecoming, and the one nobody staged: the last day of Pika's visit, and the day his pod asks Rain to join it.
+
+**The ground.** White silica sand, soft and cool and squeaking underfoot when she shifts her weight; salt on the sea-wind; and a yellow sun, which the narration sets against the light most imperial worlds get — "So many of the Imperium Stellarum's settled worlds orbited red dwarf stars, or, perhaps, an orange sun at best, such as Vidako's K'in, one half of the binary pair. That sort of light tended to make everything muddy and brown." To solar north and south the rim chains stand sixteen hundred kilometres above sea level, and between them the horizon shows distant archipelagos and continents that seem to rise into the sky. The reef a hundred metres out is tended, because on a ringworld holding as much water as **three million habitable worlds** the storm-swells have to be managed. The people are the inversion: Alu'kan everywhere, one vacationing human family in a cluster, and a knot of Alu'kan girls in the shallows with human and Torean men — "They're a disgrace," Iolana mutters, and offers to apologise "in place of their mothers".
+
+**Rain in her own body.** No dry patches since she arrived — "I haven't had a dry patch since I was a little girl" — and Iolana's explanation is the cost of living off the ringworlds: "We aren't meant to spend years on space stations or ships, or on dry human worlds." She offers **Alu**, the home world, once Rain has finished her second year: "You should at least know what the home world is like before you make a final decision." Rain keeps her face empty the way "the older working girls" taught her, cannot accept a friendly arm without wanting to run, and is talked down by Whisper — "It's a trauma response. Don't let yourself spiral. Just breathe."
+
+**The offer.** A tablet, a few taps, and a file arrives for Whisper to summarise: all the paperwork to adopt Rain into the **Hakai Pod**, approved by the **junior senator from Stellar Abyss**, countersigned by the imperial bureaucracy, updated identification attached — "the only thing missing is your approval". Rain's answer is that she will never be normal, will never be able to do what the other women do, and that nobody should be dragged down by what happened to her; she runs into the sea rather than finish the sentence. Iolana lets the forms wait: "We're simply offering what you deserved to have from the time you were born. It isn't nearly enough, but I hope that it is a beginning."
+
+**The water, and Pika.** He finds her by singing old Alu'kan underwater — clicks and long consonants she still cannot parse — and they swim the reef and come up chest-deep. She touches the scar high on his chest, almost at the shoulder, where Arc cut the eggs out: "a soldier should have scars. And it's a good one. I got it saving a life." She measures him against **Sergeant Torres**, the marine from the *Nerva* who carried her out; he tells her the adoption was "my suggestion", but that everything past it "was my mother and the other matriarchs. It isn't the sort of decision a man can make."
+
+**Nane.** A fourth-class cadet of **Pod Au** wades up to introduce herself, and she has **hair**: black and white, following the pattern of her face, a white strip up the centre and black at the sides, salt-slicked, and lips distinctly black. A **Star Walker** — a genetic retrovirus spliced in the right human DNA, then years to grow out. The matriarchs hold that fleet service is for men; Rain's first year at the academy is the case Nane made to **Senator Eleka**, and "the Imperial laws against gender discrimination meant they couldn't say no to me". She wants some traditions "thrown out with the trash", hopes "Wai the Shipbreaker leaves some of the Swarm for the rest of us", and takes Rain's warning that cadets get hurt and killed as a promise she means to keep. Pika calls her "a new mole rat", which will make sense "after Hard Burn"; she has Rain sit beside her on the way to the gate. "Save me!" Rain mouths at Pika, and Pika laughs.
+
+**Matched already.** Stellar Abyss and its engineered ocean (`11-` §2, `species/alukan.md` §5, chs 21, 46, 54); the pod, the Council of Matriarchs and arranged mating (`species/alukan.md` §4, ch. 21); Admiral Wai (`22-`, `12-`, ch. 27); Senator Catalina's patronage of Rain (`22-`, chs 7, 49, 85); the *Nerva* (`22-`, ch. 54); Rain's history and her size (`species/alukan.md` §2, chs 3, 5); Whisper as an AI (`19-` §6); the mole-rat slang (`13-`, `14-`, `species/human.md`, chs 17, 29); the lace's convenience (`19-` §1); Pika's scar and the eggs (`22-`, ch. 70); Hard Burn's six weeks (`12-`, `species/human.md`).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **White Sands** | The city, the tended reef, the silica beach | `11-` §3 |
+| **The ringworld's setting** | Yellow sun, three million worlds of water, the rims | `11-` §2, `species/alukan.md` §5 |
+| **Adoption as law** | A senator's approval, a countersignature, consent outstanding | `species/alukan.md` §4, `22-cast.md` |
+| **The Star Walkers** | Spliced hair, fleet service, the matriarchs' argument | `species/alukan.md` §4, `11-` §8 |
+| **Nane** | Pod Au, fourth class, her case to Senator Eleka | `22-cast.md`, `species/alukan.md` §7 |
+| **Iolana** | The matriarch as host, and what she offers | `22-cast.md` |
+| **Senator Eleka** | The seat behind the ruling, and what stays unstated | `22-cast.md` |
+| **Sergeant Torres** | The marine who carried Rain out | `22-cast.md` |
+| **Off-world skin** | Why an Alu'kan raised elsewhere feels wrong in her body | `species/alukan.md` §2 |
+| **Alu as "the home world"** | Iolana's phrase, and what it settles | `species/alukan.md` §5 |
+| **Whisper on the page** | Files read over the ocular nerve; the calm voice | `19-` §6 |
+| **Arc's war forecast** | Four or five years to push the Na'xir out | `06-` §1 |
+| **The light rule** | Red and orange worlds by default, the yellow sun as exception | `04-` §4 |
+| **"A new mole rat"** | The slang used by a cadet, of the intake rather than the haircut | `13-`, `species/human.md`, `14-` |
+
+**Open, filed where the docs keep them.** Whether Rain accepts the adoption into Pod Hakai, and whether she goes to Alu (`11-` §10). Who the junior senator from Stellar Abyss is (`11-` §10). What the Star Walkers want beyond fleet service (`species/alukan.md` §9). And what Senator Eleka's seat, species and answer are, which the cast row records as unstated.
+
+**Not added.** The author's note (Patreon at chapter 109, the Discord, the mech-stat link, and the wish to bring the crew to a ringworld for an adventure), the advertisement, and the dramatis personae's annotations — "Adopting stray kittens.", "Thinks that Rain and Pika are the coolest people ever. Has hair.", "My duty is to carb load you.", "Still traumatized - just living with it."
