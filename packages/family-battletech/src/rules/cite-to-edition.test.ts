@@ -36,3 +36,14 @@ describe("citing a family's findings to the edition's book", () => {
     expect(citeToEdition([found("armor")], "total-warfare", "toyunit")).toEqual([{ check: "armor", level: "error", message: "m", cite: later }]);
   });
 });
+
+describe("a book the edition takes only a weight from is not one it builds from", () => {
+  // Master Rules, Revised lists the jump pack and the enhanced imaging cockpit at Level Three with the weights of the Tactical Operations and Interstellar Operations rows the catalog holds (Maximum Tech prints none),
+  // so those two books are cited on those rows. A finding that cites either one is still re-pointed to the Master Rules page, or loses its cite, as before the edition had a Level Three.
+  const toAue = { book: "Tactical Operations: Advanced Units and Equipment", page: 217 };
+  const ioAe = { book: "Interstellar Operations: Alternate Eras", page: 213 };
+  it("re-points a finding cited to either book, at every level, and keeps one cited to Maximum Tech", () => {
+    const cited = citeToEdition([{ ...found("weight"), cite: toAue }, { ...found("weight"), cite: ioAe }, { ...found("weight"), cite: { book: "Maximum Tech, Revised", page: 81 } }, { ...found("other"), cite: toAue }], MR);
+    expect(cited.map((f) => f.cite)).toEqual([{ book: BOOK, page: 116 }, { book: BOOK, page: 116 }, { book: "Maximum Tech, Revised", page: 81 }, undefined]);
+  });
+});
