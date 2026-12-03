@@ -289,7 +289,7 @@ sheet's, armour *points* are ours because the sheets give a type, not a rating.
 | LeShaii Pulsar | 50 t | psionic interface, 10 g, seven tonnes of fuel | `pulsar` |
 | F-3 Janissary | 55 t | plasma accelerator, 4× L-27, flamethrower, war club | `f3-janissary` |
 | F-3 Janissary (autocannon) | 55 t | 4× 20 mm revolving, war club, plasma blade (ch. 16) | `f3-janissary-autocannon` |
-| Lady Ren (Sabran refit) | 55 t | 2× plasma blade, 4× L-27, missile packs, shield, thrusters | `f3-janissary-sabran` |
+| Lady Ren (Sabran refit) | 55 t | 2× plasma blade, 4× L-27, missile packs, shield, thrusters By ch. 88 the refit team is reporting that she will be ready to go back to Vidako with Cassie when she leaves Terra | `f3-janissary-sabran` |
 | Revenant Wolf | 60 t | 4× 127 mm artillery, 4× Kotetsu claws, 2× plasma blade | `revenant-wolf` |
 | F-1 Myrmidon | 60 t | LB-1 laser cannon, AFX 127 mm rifle, drop thrusters | `f1-myrmidon` |
 | A-3 Culverin | 70 t | SRMs, 12 LRMs, railgun rifle, anti-missile turret | `a3-culverin` |

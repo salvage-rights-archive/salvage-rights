@@ -2405,3 +2405,41 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 3. What comes of Rashmi's confession — recorded in the log as unanswered.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
+
+## 64. Chapter 88 (Macapá), checked
+
+11 August 2848, the Macapá refugee camp and Auctoritas Station. Cassie's homeworld chapter: a state visit staged for the nets, a psychic problem nobody planned for, and a bargain with her father that she wins on paper and loses in substance.
+
+**What it establishes.**
+
+- **Macapá** (`11-` §3). Terra's equatorial elevator city, its spaceport, and the camp on cleared land outside it.
+- **The camp's arithmetic** (`11-` §3). 3,500 homes, 12,000 expected, 20,000 present.
+- **Gestalt night-terrors** (`species/leshii.md` §3). Trauma slipping the discipline, blocks-wide, and the species' answer of dispersal.
+- **The Nightmare Singer** (`species/leshii.md` §3). The children's ghost, its names, its altars and its offerings.
+- **Comprehensive G-Force Adaptation** (`species/human.md` §3, `08-`). The heavy g-work, with the rules for giving it to an adult.
+- **The trade** (`08-`, `22-`). The Brain Flush she got against the adaptation she asked for.
+- **Orion and Isla's engagement** (`22-`). Canon as of this chapter, and the empress's dinner subject.
+- **Cassie's vow, detail and subcommittee** (`22-`). What she promised on camera and what it cost her.
+
+**Matched already, and left alone.** Auctoritas Station (`11-` §3); the twenty-three systems (`11-` §1); Hav'eth and the invasion (`06-`); the LeShaii (`species/leshii.md`); the cast (`22-`); Lady Ren (`07-`, `12-`); the assessments and merits (`08-`); "Uncle Jack" (`22-`); the telepathy law (`species/leshii.md` §3).
+
+**Judgement calls.**
+
+1. **The clinical reason for refusing the adaptation is recorded as the emperor's**, not as physics. The chapter gives it through Altair, and the docs keep the conditions — not during term, adults only with monitoring, at Auctoritas Station — without declaring them a rule of the setting beyond what he says.
+2. **The adaptation and the ch. 7 high-g overhaul are kept as separate entries.** They may well be the same package under two names, and nothing in the capture says so; `species/human.md` now carries both and says plainly that they are not merged.
+3. **The camp's numbers are recorded as given.** 3,500 units for 12,000 people is under three and a half to a home; 20,000 is nearly six. The docs do not "correct" the arithmetic, because the crowding is the chapter's point.
+4. **The night-terrors are recorded as reports.** "There have already been reports" is what An'cet says; ch. 117's weaponised event is the later and larger version, and `species/leshii.md` keeps the progression rather than treating ch. 88 as the same phenomenon.
+5. **The children's names are kept with C'rise's hedge.** She doubts her own translation, so the doc offers the three renderings as attempts rather than as canon names — which also means nothing is settled about whether the thing is real.
+6. **Cassie's vow is recorded with her father's counter in the same breath.** She promises on camera, he says the war may be over before she graduates, and the open item asks which is right rather than choosing.
+7. **The emperor's silence is logged as an answer-shaped silence.** Cassie reads it as one, and the docs record that she read it that way, with the question filed in `11-` §10.
+8. **The engagement is dated to this chapter.** Isla passed the May visit and by 11 August it is an engagement; the earlier cast row said only that she was at court in May.
+9. **The twenty-three systems figure is a repeat, not a new claim.** Ch. 34 has it already; ch. 88's addition is the phrase "nearly a thousand light years out from Terra", which fits the atlas's rim worlds at 982 ly.
+10. **The bio-hazard box is described, not explained.** The case, the foam, the tube and the blinking green cap are what Cassie sees; the docs do not invent a storage protocol for retroviruses.
+
+**Open, and where each one now lives.**
+
+1. What the emperor decided about the mine — `11-` §10.
+2. Whether Arc gets the adaptation, and who tells him what it commits him to — `11-` §10.
+3. Whether Cassie's public vow binds her — `11-` §10.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
