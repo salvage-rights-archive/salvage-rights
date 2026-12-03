@@ -44,17 +44,17 @@ function plain(editionId: string, patch: Partial<MechRecord> = {}): MechRecord {
 const whats = (lacks: { what: string }[]) => lacks.map((l) => l.what);
 
 describe("copying a Total Warfare 'Mech to Master Rules, Revised", () => {
-  it("keeps the light PPC and the XL gyro and lists both", () => {
+  it("keeps the light PPC and the superheavy gyro and lists both (the XL gyro is Maximum Tech's now, p. 62)", () => {
     const source = plain(TW);
     source.mounts.push(mount("lppc", "light-ppc-is", "LT", 2));
-    source.chassis = { ...source.chassis, gyro: "xl" };
+    source.chassis = { ...source.chassis, gyro: "superheavy" };
     const copy = copyToEdition(source, MR, catalog);
     expect(copy.record.editionId).toBe(MR);
     expect(copy.record.mounts.some((m) => m.equipmentId === "light-ppc-is")).toBe(true);
-    expect(copy.record.chassis.gyro).toBe("xl");
-    expect(whats(copy.lacks)).toEqual(expect.arrayContaining(["Light PPC", "XL gyro"]));
+    expect(copy.record.chassis.gyro).toBe("superheavy");
+    expect(whats(copy.lacks)).toEqual(expect.arrayContaining(["Light PPC", "Superheavy gyro"]));
     // A row shows only what is lacking: no reason where the dialog's heading already says it.
-    expect(copy.lacks.filter((l) => l.what === "Light PPC" || l.what === "XL gyro").map((l) => l.why)).toEqual([undefined, undefined]);
+    expect(copy.lacks.filter((l) => l.what === "Light PPC" || l.what === "Superheavy gyro").map((l) => l.why)).toEqual([undefined, undefined]);
   });
   it("keeps the Mixed tech base, which Maximum Tech lists as Level Three (p. 57), so it is no lack and the copy is at Level Three", () => {
     const copy = copyToEdition(plain(TW, { techBase: "mixed" }), MR, catalog);
@@ -66,9 +66,10 @@ describe("copying a Total Warfare 'Mech to Master Rules, Revised", () => {
     const copy = copyToEdition(plain(TW, { unitType: "industrialmech" }), MR, catalog);
     expect(whats(copy.lacks)).toContain("IndustrialMech");
   });
-  it("lists a body type and an option the target does not list", () => {
-    const copy = copyToEdition(plain(TW, { configuration: "tripod", patchwork: { HD: "ferro-fibrous" } }), MR, catalog);
-    expect(whats(copy.lacks)).toEqual(expect.arrayContaining(["Tripod body", "Patchwork armor"]));
+  it("lists a body type and an option the target does not list, and keeps patchwork armor, which Maximum Tech lists (p. 75)", () => {
+    const copy = copyToEdition(plain(TW, { configuration: "tripod", patchwork: { HD: "ferro-fibrous" }, frankenmech: { donors: {} } }), MR, catalog);
+    expect(whats(copy.lacks)).toEqual(expect.arrayContaining(["Tripod body", "The FrankenMech option"]));
+    expect(whats(copy.lacks)).not.toContain("Patchwork armor");
   });
   it("lists each item once, however many of it are mounted", () => {
     const source = plain(TW);
@@ -214,8 +215,8 @@ describe("copying an OmniMech", () => {
   });
   it("lists the base's parts the target lacks", () => {
     const chassis = omni();
-    chassis.base.chassis = { ...chassis.base.chassis, gyro: "xl" };
-    expect(whats(copyChassisToEdition(chassis, MR, catalog).lacks)).toContain("XL gyro");
+    chassis.base.chassis = { ...chassis.base.chassis, gyro: "superheavy" };
+    expect(whats(copyChassisToEdition(chassis, MR, catalog).lacks)).toContain("Superheavy gyro");
   });
 });
 

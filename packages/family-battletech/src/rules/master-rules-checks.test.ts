@@ -62,8 +62,9 @@ describe("what the book does not list", () => {
     expect(notListed({ ...record, editionId: "total-warfare" })).toEqual([]);
   });
   it("is an error for an option, and for a unit type", () => {
-    const patchwork = under(EDITION, { patchwork: { HD: "ferro-fibrous" } });
-    expect(findings(patchwork).filter((f) => f.check === "parts" && f.message.includes("Master Rules, Revised"))).toHaveLength(1);
+    // The FrankenMech option is on no list of the edition (patchwork armor is Maximum Tech's, p. 75).
+    const frank = under(EDITION, { frankenmech: { donors: {} } });
+    expect(findings(frank).filter((f) => f.check === "parts" && f.message.includes("Master Rules, Revised"))).toHaveLength(1);
     const industrial = under(EDITION, { unitType: "industrialmech" });
     const said = findings(industrial).filter((f) => f.check === "unit-type" && f.level === "error" && f.message.includes("Master Rules, Revised"));
     expect(said.map((f) => f.message)).toEqual(["Master Rules, Revised has no IndustrialMech rules; build this unit under a current edition."]);
@@ -86,10 +87,12 @@ describe("what the book does not list", () => {
     expect(found[0]?.message).toContain("Level Three");
     expect(findings(under("total-warfare", { techBase: "mixed" })).filter((f) => f.check === "unit-type" && f.level === "error")).toEqual([]);
   });
-  it("leaves patchwork and FrankenMech to the one 'not listed' error", () => {
-    const patchwork = under(EDITION, { patchwork: { CL: "ferro-fibrous" } });
-    expect(findings(patchwork).filter((f) => f.check === "patchwork")).toEqual([]);
-    expect(findings({ ...patchwork, editionId: "total-warfare" }).filter((f) => f.check === "patchwork")).not.toEqual([]);
+  it("runs the patchwork check, which is Maximum Tech's option now (p. 75), and leaves FrankenMech to the one 'not listed' error", () => {
+    const patchwork = under(EDITION, { patchwork: { LT: "ferro-fibrous" } });
+    expect(findings(patchwork).filter((f) => f.check === "patchwork")).toEqual([]); // a legal patchwork 'Mech draws no finding of its own
+    const nowhere = under(EDITION, { patchwork: { CL: "ferro-fibrous" } }); // a biped has no center leg: the check runs under the edition now, as it does under Total Warfare
+    expect(findings(nowhere).filter((f) => f.check === "patchwork")).not.toEqual([]);
+    expect(findings({ ...nowhere, editionId: "total-warfare" }).filter((f) => f.check === "patchwork")).not.toEqual([]);
     const franken = under(EDITION, { frankenmech: { donors: { LL: 20 } } });
     expect(findings(franken).filter((f) => f.check === "frankenmech")).toEqual([]);
     expect(findings(franken).filter((f) => f.check === "parts" && f.where?.field === "frankenmech")).toHaveLength(1);
