@@ -243,7 +243,7 @@ describe("fitting a unit to its own edition", () => {
 
 describe("where a unit may be copied", () => {
   it("offers the offered editions other than the unit's own", () => {
-    const ids = (id: string) => copyTargets(id).map((e) => e.id);
+    const ids = (id: string) => copyTargets(id, "mech").map((e) => e.id);
     expect(ids(TW)).toContain(MR);
     expect(ids(TW)).not.toContain(TW);
     expect(ids(MR)).toContain(TW);
@@ -260,7 +260,7 @@ describe("the name of a copy", () => {
     source.name = { chassis: "Hammer", model: "" };
     expect(copyToEdition(source, MR, catalog).record.name).toEqual({ chassis: "Hammer", model: "(copy)" });
     const chassis = splitRecord({ ...plain(TW), unitType: "omnimech", id: "omni-1" }, ["jj-1", "hs-1"], (() => { let n = 0; return () => `cfg-${++n}`; })());
-    chassis.name = { chassis: "", model: "" };
+    chassis.name = { chassis: "" };
     expect(copyChassisToEdition(chassis, MR, catalog).chassis.name.chassis).toBe("(copy)");
   });
 });

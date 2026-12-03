@@ -4,9 +4,9 @@
 // caller that passes no edition gets Classic's answer. No equipment lives here: which catalog rows, chassis parts and body types
 // a game offers is the `games` field on those rows (absent means Classic only), and the few Gothic values that differ from a
 // catalog row are the sparse overlay in data/equipment/gothic.ts (gothic-design s.2, s.2.1). Plain data and small lookups.
-import { MECH_TYPES, PARTS_IN_EDITION, RULES_LEVELS } from "./chassis";
-import type { MechType, RulesLevel } from "./chassis";
-import { ALL_EDITIONS, ERAS, SUB_ERAS } from "./editions";
+import { PARTS_IN_EDITION, RULES_LEVELS } from "./chassis";
+import type { RulesLevel } from "./chassis";
+import { ALL_EDITIONS, DEFAULT_EDITION, ERAS, SUB_ERAS } from "./editions";
 import type { EraRow } from "./editions";
 import { MASTER_RULES_REVISED_LIST } from "./equipment/master-rules";
 import { MASTER_RULES_REVISED_RULES } from "./master-rules";
@@ -32,7 +32,6 @@ export interface Ruleset {
   /** Labels that differ from RULES_LEVELS in this game. */
   levelLabels?: Partial<Record<RulesLevel, string>>;
   techBases: TechBaseChoice[];
-  unitTypes: MechType[];
   /** Whether item dates limit what is offered. Without dates every offered item is in production. */
   dated: boolean;
   /** Whether C-bill cost is shown. */
@@ -60,7 +59,6 @@ export const CLASSIC: Ruleset = {
   subEras: SUB_ERAS,
   levels: RULES_LEVELS.map((row) => row.id),
   techBases: ["inner-sphere", "clan", "mixed"],
-  unitTypes: MECH_TYPES.map((row) => row.id),
   dated: true,
   cost: true,
 };
@@ -88,7 +86,6 @@ export const GOTHIC: Ruleset = {
   levels: ["introductory", "standard", "licensed-noncanon", "fan-made", "unlimited"],
   levelLabels: { "licensed-noncanon": "Unofficial" },
   techBases: ["inner-sphere"],
-  unitTypes: ["mech"],
   dated: false,
   cost: false,
   listCite: { book: "BattleTech: Gothic", page: 93 },
@@ -106,7 +103,6 @@ export const MASTER_RULES_REVISED: Ruleset = {
   eras: [], // the book names no eras, so a unit has no era and no year, and screens do not ask for either
   subEras: undefined,
   techBases: ["inner-sphere", "clan"],
-  unitTypes: ["mech", "omnimech"],
   dated: false,
   equipment: new Set(MASTER_RULES_REVISED_LIST.map(([id]) => id)),
   parts: new Set((PARTS_IN_EDITION["master-rules-revised"] ?? []).map(([part]) => part)),
@@ -167,11 +163,17 @@ export const showEverythingOffered = (ruleset: Ruleset): boolean => ruleset.game
 /** Whether the ruleset names any eras, so that a unit has a year and an era to pick: Classic and Gothic do, the older Classic editions do not. */
 export const namesEras = (ruleset: Ruleset): boolean => ruleset.eras.length > 0;
 
+/** Whether an edition builds a unit type (a 'Mech type, or a family such as vehicle, protomech or infantry): the edition's own list says so (`Edition.unitTypes`, ready), and it is the one
+ * answer for every reader: the new-unit form, the unit-type check, the type choices, a type's level and the copy to another edition. An edition the tool does not know builds what Classic does. */
+export function buildsUnitType(editionId: string | undefined, unitType: string): boolean {
+  const edition = ALL_EDITIONS.find((e) => e.id === editionId) ?? ALL_EDITIONS.find((e) => e.id === DEFAULT_EDITION);
+  return edition?.unitTypes.some((u) => u.id === unitType && u.ready) === true;
+}
+
 /** Whether the new-unit form offers a unit type (the 'Mech types and the other families: vehicle, support-vehicle, aero, protomech, battlearmor, infantry)
- * under an edition: always, unless the edition keeps a list of its own, and then only a unit type it lists as ready. */
+ * under an edition: always, unless the edition keeps a list of its own, and then only a unit type it builds (`buildsUnitType`). */
 export function familyOffered(editionId: string | undefined, unitType: string): boolean {
-  if (rulesetOf(editionId).parts === undefined) return true;
-  return ALL_EDITIONS.find((edition) => edition.id === editionId)?.unitTypes.some((u) => u.id === unitType && u.ready) === true;
+  return rulesetOf(editionId).parts === undefined || buildsUnitType(editionId, unitType);
 }
 
 /** Whether the ruleset's edition has the chassis part, body type or construction option: always, unless the edition keeps a list of its own. */

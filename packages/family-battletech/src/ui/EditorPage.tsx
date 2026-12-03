@@ -1303,6 +1303,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
         <CopyEdition
           name={chassis ? chassis.name.chassis || "this OmniMech" : title || "this 'Mech"}
           editionId={record.editionId}
+          family={chassis ? "omnimech" : mechTypeOf(record).id}
           lacksFor={copyLacks}
           onCopy={(target) => {
             void copyTo(target);

@@ -1,0 +1,79 @@
+// One answer to "which unit families does an edition build": `Edition.unitTypes[].ready`. The unit-type check, the type choices, the level of a type, the copy and the
+// new-unit form all read it, so flipping one flag moves every one of them together, and nothing keeps a second list.
+import { afterEach, beforeAll, describe, expect, it } from "vitest";
+import { LEGACY_EDITIONS } from "../data/editions";
+import { buildsUnitType, familyOffered, rulesetOf } from "../data/rulesets";
+import { typeAvailable } from "./availability";
+import { runChecks } from "./checks";
+import { loadCatalog } from "./catalog";
+import type { Catalog } from "./catalog";
+import { copyTargets, copyToEdition, fitToEdition } from "./copy-edition";
+import { bipedRecord } from "./fixtures";
+import { newVehicleRecord } from "./vehicle/vehicle";
+
+const MR = "master-rules-revised";
+const TW = "total-warfare";
+const FAMILIES = ["mech", "omnimech", "industrialmech", "primitive-mech", "vehicle", "infantry"];
+let catalog: Catalog;
+beforeAll(async () => {
+  catalog = await loadCatalog();
+});
+
+describe("which families an edition builds", () => {
+  it("is the edition's own ready list: Master Rules, Revised builds the BattleMech and the OmniMech", () => {
+    expect(["mech", "omnimech", "industrialmech", "vehicle", "protomech", "infantry"].map((id) => buildsUnitType(MR, id))).toEqual([true, true, false, false, false, false]);
+  });
+  it("is every 'Mech type and each listed family for the current editions, one 'Mech for Gothic, and Classic's for an edition it does not know", () => {
+    for (const id of [TW, "bcr-tm", undefined, "no-such-edition"]) expect(FAMILIES.map((u) => buildsUnitType(id, u)), String(id)).toEqual(Array(FAMILIES.length).fill(true));
+    expect([buildsUnitType("gothic", "mech"), buildsUnitType("gothic", "omnimech"), buildsUnitType("gothic", "vehicle")]).toEqual([true, false, false]);
+  });
+  it("has no second list on the ruleset", () => {
+    expect(Object.keys(rulesetOf(MR))).not.toContain("unitTypes");
+    expect(Object.keys(rulesetOf(TW))).not.toContain("unitTypes");
+  });
+});
+
+describe("one flag moves every reader", () => {
+  const vehicle = LEGACY_EDITIONS[0]?.unitTypes.find((u) => u.id === "vehicle");
+  const omni = LEGACY_EDITIONS[0]?.unitTypes.find((u) => u.id === "omnimech");
+  afterEach(() => {
+    if (vehicle) vehicle.ready = false;
+    if (omni) omni.ready = true;
+  });
+  it("the new-unit form and the copy list follow a family's flag", () => {
+    expect([familyOffered(MR, "vehicle"), copyTargets(TW, "vehicle").map((e) => e.id)]).toEqual([false, ["bcr-tm"]]);
+    vehicle!.ready = true;
+    expect([familyOffered(MR, "vehicle"), copyTargets(TW, "vehicle").map((e) => e.id)]).toEqual([true, ["bcr-tm", MR]]);
+  });
+  it("the unit-type check, the type choice and the copy's list of what is missing follow an OmniMech's flag", () => {
+    const record = bipedRecord({ editionId: MR, unitType: "omnimech", techBase: "inner-sphere", year: null, rulesLevel: "standard" });
+    const typeFindings = () => runChecks(record, catalog).filter((f) => f.check === "unit-type" && f.level === "error").length;
+    const lacksOmni = () => copyToEdition({ ...record, editionId: TW }, MR, catalog).lacks.some((l) => l.what === "OmniMech");
+    expect([typeFindings(), typeAvailable("omnimech", record), lacksOmni()]).toEqual([0, true, false]);
+    omni!.ready = false;
+    expect([typeFindings(), typeAvailable("omnimech", record), lacksOmni()]).toEqual([1, false, true]);
+  });
+});
+
+describe("where a unit may be copied", () => {
+  it("offers only the editions that build the unit's family", () => {
+    const ids = (from: string, family: string) => copyTargets(from, family).map((e) => e.id);
+    expect(ids(TW, "mech")).toEqual(["bcr-tm", MR]);
+    expect(ids(TW, "omnimech")).toEqual(["bcr-tm", MR]);
+    expect(ids(MR, "mech")).toEqual([TW, "bcr-tm"]);
+    expect(ids(TW, "vehicle")).toEqual(["bcr-tm"]);
+    expect(ids(MR, "vehicle")).toEqual([TW, "bcr-tm"]);
+  });
+});
+
+describe("fitting a record to its edition", () => {
+  it("takes a vehicle: no year, no era and Standard where the edition names none, and a current-edition vehicle untouched", () => {
+    const under = newVehicleRecord({ editionId: MR, motive: "tracked", tons: 50, year: 3060, era: "clan-invasion", rulesLevel: "advanced" });
+    const fitted = fitToEdition(under);
+    expect(fitted).toBe(under);
+    expect([fitted.year, fitted.era, fitted.rulesLevel]).toEqual([null, undefined, "standard"]);
+    const current = newVehicleRecord({ editionId: TW, motive: "tracked", tons: 50, year: 3060, era: "clan-invasion", rulesLevel: "advanced" });
+    const before = structuredClone(current);
+    expect(fitToEdition(current)).toEqual(before);
+  });
+});

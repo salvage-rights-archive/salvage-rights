@@ -12,6 +12,7 @@ import { dialogKeyDown } from "./dialog";
 export default function CopyEdition({
   name,
   editionId,
+  family,
   lacksFor,
   onCopy,
   onClose,
@@ -20,12 +21,14 @@ export default function CopyEdition({
   name: string;
   /** The edition the unit is built under now. */
   editionId: string;
+  /** The unit's family (its unit type id: "mech", "omnimech", "vehicle"): only an edition that builds it is offered. */
+  family: string;
   /** What the unit carries that the edition does not have. */
   lacksFor: (targetEditionId: string) => Lack[];
   onCopy: (targetEditionId: string) => void;
   onClose: () => void;
 }) {
-  const targets = copyTargets(editionId);
+  const targets = copyTargets(editionId, family);
   const [target, setTarget] = useState(targets[0]?.id ?? "");
   const lacks = useMemo(() => (target === "" ? [] : lacksFor(target)), [lacksFor, target]);
   const box = useRef<HTMLDivElement>(null);

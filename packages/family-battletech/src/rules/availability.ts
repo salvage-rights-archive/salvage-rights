@@ -14,7 +14,7 @@ import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, isStarLeagueTech, MEC
 import type { ConfigurationRow, MechType, MechTypeRow, PartFacts, PartUnit, RulesLevel, Span } from "../data/chassis";
 import { CLAN_SUB_ERAS } from "../data/editions";
 import type { EraRow } from "../data/editions";
-import { asksLevels, inGame, lendsStarLeague, listsOpen, partListed, rowOffered, rulesetOf } from "../data/rulesets";
+import { asksLevels, buildsUnitType, inGame, lendsStarLeague, listsOpen, partListed, rowOffered, rulesetOf } from "../data/rulesets";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { mountableOn } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -370,7 +370,7 @@ export function typeAvailable(id: MechType, record: Subject, everything = false)
   const row = MECH_TYPES.find((r) => r.id === id);
   if (!row) return false;
   const ruleset = rulesetOf(record.editionId);
-  if (!ruleset.unitTypes.includes(id) && !listsOpen(ruleset, record.rulesLevel)) return false;
+  if (!buildsUnitType(record.editionId, id) && !listsOpen(ruleset, record.rulesLevel)) return false;
   if (!levelAsked(record, row.rulesLevel)) return false;
   if (row.industrial && !row.industrial.techBases.some((base) => base === record.techBase)) return false;
   return lifted(record, everything) || fitsTime(typeFit(row, record), record, row.rulesLevel);

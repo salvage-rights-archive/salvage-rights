@@ -847,6 +847,7 @@ export default function HomePage() {
           <CopyEdition
             name={copying.name}
             editionId={copying.editionId}
+            family={"record" in copying.unit ? mechTypeOf(copying.unit.record).id : "omnimech"}
             lacksFor={copyLacks}
             onCopy={(target) => {
               void copyTo(target);
