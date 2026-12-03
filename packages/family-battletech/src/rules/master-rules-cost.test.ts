@@ -17,7 +17,7 @@ import { MASTER_RULES_REVISED_COST } from "../data/cost-master-rules";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_VEHICLE_LIST } from "../data/equipment/master-rules";
 import { loadCatalog } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
-import { ammoBinCost, ammoPriceOf, priceOf, unitCost } from "./cost";
+import { ammoBinCost, ammoBinPrice, ammoPriceOf, priceOf, unitCost } from "./cost";
 import { bipedRecord, mount } from "./fixtures";
 import type { MechRecord, Mount } from "./mech";
 import { stemOf } from "./walk";
@@ -257,6 +257,13 @@ describe("the book's price list", () => {
     expect(ammoPriceOf(row("ammo-arrow-iv-homing-is"), EDITION)?.price).toEqual({ perTon: 15_000 });
     expect(ammoPriceOf(row("ammo-flare-lrm-is"), EDITION)?.price).toEqual({ times: 1 });
     expect(ammoBinCost(row("ammo-swarm-is"), EDITION)).toBeUndefined();
+  });
+  it("is one function for the 'Mech and the vehicle, which differ only in the unit's word in what they say", () => {
+    // Swarm rounds are a multiple of the standard round of the launcher that fires them: with no launcher the reason names the unit asked for.
+    expect(ammoBinPrice(row("ammo-swarm-is"), 1, EDITION, [], catalog)).toBe("no weapon on the 'Mech fires it, so the standard round it is a multiple of is not known");
+    expect(ammoBinPrice(row("ammo-swarm-is"), 1, EDITION, [], catalog, { unit: "vehicle" })).toBe("no weapon on the vehicle fires it, so the standard round it is a multiple of is not known");
+    // A bin is the price a ton times its own tons, whatever the row's tons (a vehicle's bin has the size the player chose).
+    expect(ammoBinPrice(row("ammo-inferno-is"), 3, EDITION, [], catalog)).toMatchObject({ cost: 3 * 13_500 });
   });
   it("prices a single-shot launcher at half the launcher's price, as the list's Single-Shot Launchers row says (p. 151), citing the price page", () => {
     const HALF: [id: string, price: number][] = [

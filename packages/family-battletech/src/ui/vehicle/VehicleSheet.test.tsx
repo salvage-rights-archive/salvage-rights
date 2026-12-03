@@ -5,7 +5,7 @@ import { RouterProvider, createMemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { loadCatalog } from "../../rules/catalog";
 import { BASE } from "../../rules/omni-core";
-import { hephaestusChassis } from "../../rules/vehicle/fixtures";
+import { hephaestusChassis, hephaestusPrime } from "../../rules/vehicle/fixtures";
 import { newVehicleChassis, vehicleOmni } from "../../rules/vehicle/omni";
 import VehicleSheet from "./VehicleSheet";
 import VehicleSheetPage from "./VehicleSheetPage";
@@ -39,6 +39,14 @@ describe("the sheet of an OmniVehicle configuration (TechManual p. 109)", () => 
     sheetOf("prime");
     expect(text("BV2")).toBe("777");
     expect(text("Cost")).toBe("1,995,000 C-bills");
+  });
+
+  it("names the engine as the engine table does, not by its id, and words its footer note plainly", () => {
+    const { container } = render(<VehicleSheet record={hephaestusPrime()} catalog={catalog} />);
+    expect(text("Engine")).toMatch(/^Standard Fusion, rating /);
+    // The footer wraps over lines of the drawing, so its words are read from the drawing's lines joined.
+    const drawn = [...container.querySelectorAll("svg text")].map((t) => t.textContent).join(" ");
+    expect(drawn).toContain("(Catalyst Game Labs) : combat vehicle construction.");
   });
 
   it("shades the fixed items of the inventory and says what the shade is, in one line", () => {

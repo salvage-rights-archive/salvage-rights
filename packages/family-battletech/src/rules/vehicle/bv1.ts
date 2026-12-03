@@ -152,7 +152,7 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
   const defensive = (armor + structure + defensiveEquipment) * typeModifier * factor;
   lines.push(
     { label: "Armor factor", value: tidy(armor), note: `${String(assignedArmor(record))} x ${String(VEHICLE_DEFENSIVE.armorFactor)}` },
-    { label: "Structure points", value: tidy(structure), note: `${String(structurePoints(record) * armorLocations(record).length)} / 2` },
+    { label: "Half the structure points", value: tidy(structure), note: `${String(structurePoints(record) * armorLocations(record).length)} / 2` },
     { label: "Defensive equipment", value: tidy(defensiveEquipment) },
     { label: "Vehicle type modifier", value: typeModifier },
     { label: "Defensive movement factor", value: factor, note: `flank ${String(flank)} MP, Target Movement Modifier +${String(targetModifier)}${vtol ? ` (a VTOL's, with the jumping bonus, p. ${String(VEHICLE_VTOL.page)})` : ""}` },
@@ -166,7 +166,7 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
   const offensive = base * speed;
   lines.push(
     { label: "Weapons, ammunition and equipment", value: tidy(base), note: swapped ? "the forward weapons counted as the rear, the rear ones being worth more" : undefined },
-    { label: "Speed factor", value: speed, note: `${String(speedMP)} MP (flanking${vtol ? " and VTOL" : ""})` },
+    { label: "Speed factor", value: speed, note: `${String(speedMP)} MP, flanking${vtol ? " and VTOL" : ""}` },
     { label: "Offensive Battle Rating", value: tidy(offensive) },
   );
 
