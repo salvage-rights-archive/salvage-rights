@@ -224,7 +224,8 @@ const mountsCheck: Check = (record, catalog, out) => {
         out.push({ check: "tubes", level: "error", message: `A ProtoMech ${launch.launcher.label} launcher has 1 to ${String(launch.launcher.maxTubes)} tubes; this one has ${num(mount.tubes)}.`, where, cite: bookCite(record, "launchers", TM(89)) });
       }
     }
-    if (usesAmmo(mount, ammoCtx) && (mount.shots === undefined || mount.shots <= 0)) out.push({ check: "ammo", level: "warning", message: `${name} has no ammunition.`, where, cite: bookCite(record, "ammo", TM(88)) });
+    // Under the edition's book a weapon that uses ammunition must have a bin (p. 126), so none is an error; under TechManual it is a warning.
+    if (usesAmmo(mount, ammoCtx) && (mount.shots === undefined || mount.shots <= 0)) out.push({ check: "ammo", level: book === undefined ? "warning" : "error", message: `${name} has no ammunition.`, where, cite: bookCite(record, "ammo", TM(88)) });
     if (!usesAmmo(mount, ammoCtx) && mount.shots !== undefined && mount.shots > 0) out.push({ check: "ammo", level: "note", message: `${name} takes no ammunition, so its ${num(mount.shots)} shots weigh nothing.`, where });
   }
   if (book !== undefined) artemisCheck(record, out);
