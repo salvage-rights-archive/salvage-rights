@@ -106,6 +106,8 @@ export interface EditionLevelThree {
     limits: { page: number; rows: readonly { maxTons: number; slots: Partial<Record<string, number>> }[] };
     /** The BattleMech turrets (p. 63): catalog id stems of each kind, and how many a 'Mech may carry. */
     turrets: { shoulder: { stem: string; most: number }; head: { stem: string; cockpit: string; most: number }; quad: { stem: string; most: number }; page: number };
+    /** The hand-held weapon (pp. 79-80): its catalog id stem, how many a 'Mech carries, the other equipment stems it may hold besides weapons and ammunition (single heat sinks, Artemis, TAG), and what it is never linked to. */
+    handHeld: { stem: string; most: number; carries: readonly string[]; barredLinks: readonly string[]; page: number };
     /** Armored components (p. 62): half a ton a slot, a ton for the cockpit, never ammunition, and a Gauss rifle so armored may not also be under CASE. */
     armored: { stem: string; ammunition: false; gaussStems: readonly string[]; caseStems: readonly string[]; page: number };
   };
@@ -248,6 +250,7 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
         ],
       },
       turrets: { shoulder: { stem: "battlemech-turret-shoulder", most: 2 }, head: { stem: "battlemech-turret-head", cockpit: "torso-mounted", most: 1 }, quad: { stem: "battlemech-turret-quad", most: 1 }, page: 63 },
+      handHeld: { stem: "hand-held-weapon", most: 1, carries: ["heat-sink", "artemis-iv", "artemis-v", "tag", "light-tag"], barredLinks: ["targeting-computer"], page: 79 },
       armored: { stem: "armored-component", ammunition: false, gaussStems: ["gauss-rifle"], caseStems: ["case", "case-ii"], page: 62 },
     },
   },
