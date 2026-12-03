@@ -2053,3 +2053,41 @@ Tuesday 11 February, Cassie's side of the same day ch. 72 spends on a sea cliff.
 4. Where the Snarl extraction chapter actually is.
 
 **Not added.** The author's note, the Patreon and Discord blocks, the featured-fiction advertisement, the content warning, and the dramatis personae's jokes.
+
+## 55. Chapter 79 (A Willing Foe), checked
+
+May 2848, and the last quiet chapter before the duel: the semester, the dorm, a dinner, and the plan Arc has been building since the winter break, laid out on a professor's dining table.
+
+**What it establishes.**
+
+- **DeVault's household** (`22-`). First name Othniel, "Neil" since birth; Ruth, an editor at a press that specialises in histories; the apartment on the north edge of campus; the dinner and the toasts.
+- **Room 207's arrangement** (`12-` §6). Delvin Beck's empty mattress pushed against Pika's and bridged, Cal's bunk moved, the Blood Hawk and the memoir on the second desk.
+- **What a punishment march is** (`12-` §6, `07-`). Full uniform, BA-50 at the shoulder, the centre of campus, Saturdays — and cadets other than Arc walking them.
+- **Unit twelve as Cassie's machine** (`12-` §6). Scratched by foliage on her first patrol.
+- **The mess toasts** (`11-` §8, codex). A Royal Navy inheritance, a toast for every day, four of them named.
+- **Red Sail** (`13-`). A native fish of the bay, cooked in place of tuna.
+- **The Deeps' surveyed depth and who mapped them** (`11-` §4). About three hundred metres, close quarters, Alu'kan mining-corporation maps by way of Pika's relatives.
+- **The practicum's threat set** (`20-` §3). Singularity mechs, xenobeasts, pirate rigs and a deliberately house-less duke's guard, refreshed with LeShaii front data every week or two.
+
+**Matched already, and left alone.** Tycho Hall and room 207 (`12-`, chs 38, 47, 54, 65); the BA-50 (`07-`); unit twelve and the qualification trial (`12-`, ch. 76); Skuld and the simulation's rules (`19-`, `20-`); DeVault's transfer offer (`22-`, ch. 74); the Deeps approved as the ground (`11-`, chs 75, 77); Lady Ren (`12-`, ch. 77).
+
+**Judgement calls.**
+
+1. **The toasts are not filled in.** The chapter says a toast for every day but names four and assigns days to only two (Sunday, Saturday); the historical week's order is not imported into the docs or the codex.
+2. **Othniel and Neil are both recorded**, as the name and the name he uses; nothing is inferred about why his parents chose it beyond his mother's joke.
+3. **Delvin Beck is a name and an empty mattress.** The docs say that much and no more: the capture does not say why he left, and nothing is invented to fill it.
+4. **Unit twelve is read as Cassie's patrol machine** from "unit twelve's paint job" after her first patrol, alongside her flying it at the trial in ch. 76. The reading is marked as a reading in `12-`.
+5. **Red Sail is a food fish, not a creature with statistics.** "Native" places it in Vidako's water; the tuna substitution is DeVault's cooking, not a claim about Vidakan cuisine.
+6. **The duke is house-less on purpose.** The practicum's fictional noble is recorded as a training device, and the noble-house lists are untouched — which is what makes Arc's check with Cassie and Iceni worth noting.
+7. **Three hundred metres is the surveyed depth, not the Deeps' floor.** The docs quote the limit as the text gives it and do not extend the map.
+8. **Arc's tactical argument is his, not the setting's rule.** That close quarters "should just about completely negate" a Kestrel's advantages is recorded as an argument he makes to a professor, and left unproven until the duel shows it.
+9. **The author's note's structure is excluded.** Patreon's lead, the duel's end at ch. 84, the 85–86 wrap-up and volume three's start at 87 are publication facts, not canon, and the log records them as excluded rather than folding them into the docs.
+10. **DeVault's two offers are one position, not a contradiction.** The transfer to Luna (ch. 74) and the offer to end the duel outright (chs 79, first made before the winter break) are the same protective impulse with different instruments.
+
+**Open.**
+
+1. Whether the close-quarters plan works.
+2. Who Delvin Beck was.
+3. Whether the faculty could have stopped the duel.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's jokes.

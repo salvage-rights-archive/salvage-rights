@@ -72,6 +72,7 @@ between years of practice and none.
 | Accommodate a custom machine and fudged physics | a Culverin given a Kestrel's missile load and "unlimited ammunition"; "while it's useful for a simulation to obey the laws of physics, it isn't strictly speaking necessary" | 48 |
 | Test a loadout before touching the hangar | "a lot less time consuming to test out a different weapons loadout in a sim… before ever picking a wrench up" | 48 |
 | Oppose cadets with cadets, or with scripted enemies | "Pairs or teams of cadets were set against simulated opponents, or even against each other" | 62 |
+| Throw any threat the Imperium might meet | New combat data from the **LeShaii front** arrives "seemingly every week or two", and DeVault and Skuld run the class against **Singularity mechs, xenobeasts, pirates with jury-rigged guns on out-of-date mechs, and a rebellious duke's personal guard** — the duke left deliberately vague, his machines painted in colours matching no existing noble family | 79 |
 | Referee the rules | Skuld refuses a loadout change that would give an unfair advantage; grants it once the default scenario is beaten | 56 |
 | End itself on a condition | "The simulation has determined that we are taking on water… Simulation ending" | 73 |
 | Zero-g, low-g and drop scenarios | Chel at "just under one sixth of a g"; simulated air drops with detachable thruster packs | 48, 58 |

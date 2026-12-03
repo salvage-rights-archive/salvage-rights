@@ -363,6 +363,17 @@ export const LORE: readonly LoreEntry[] = [
     chapters: [57, 64, 86, 136],
     canonical: true,
   },
+  {
+    id: "toasts",
+    title: "The toast for the day",
+    category: "custom",
+    summary:
+      "A navy custom older than the Imperium, inherited from the wet navy of ancient Terra: a different toast for every day of the week. \"A willing foe, and sea-room\"; Sunday's \"absent friends\"; \"a bloody war or a sickly season\", followed in jest by \"and a quick promotion\"; and Saturday's \"wives and sweethearts — may they never meet\".",
+    inPlay:
+      "A table that opens a session with the day's toast in character has done the setting's work; give it a point of morale or an extra die on the first social check. Saturday's is a joke, and an officer who takes it seriously is the joke.",
+    chapters: [79],
+    canonical: true,
+  },
 ];
 
 const LORE_BY_ID: ReadonlyMap<string, LoreEntry> = new Map(
