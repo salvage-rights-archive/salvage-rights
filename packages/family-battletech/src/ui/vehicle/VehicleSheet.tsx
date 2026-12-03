@@ -9,10 +9,13 @@ import { officialLabel } from "../../rules/official";
 import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
 import { vehicleOfficialState } from "../../rules/vehicle/checks";
 import { vehicleCost } from "../../rules/vehicle/cost";
+import { omniLinkOf } from "../../rules/omni-core";
+import { spaceOfBase } from "../../rules/vehicle/omni";
 import { armorLocations, crewOf, engineRating, flankMP, itemFacts, motiveRowOf, rowOf, structurePoints, vehicleLocationName, vehicleTally } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { own } from "../../rules/walk";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
+import { FIXED_SHADE } from "../sheet/CriticalTable";
 import Frame from "../sheet/Frame";
 import type { Rect } from "../sheet/Frame";
 import { INK, squeeze, wrap } from "../sheet/text";
@@ -34,6 +37,8 @@ export interface InventoryRow {
   heat: string;
   damage: string;
   range: [string, string, string, string];
+  /** An item of an OmniVehicle that the base holds (shaded: our own aid, as on the 'Mech sheet). */
+  fixed: boolean;
 }
 
 const dash = (n: number | undefined): string => (n === undefined || n === 0 ? "-" : String(n));
@@ -41,10 +46,13 @@ const dash = (n: number | undefined): string => (n === undefined || n === 0 ? "-
 /** The weapons and equipment inventory, like items in a place together; ammunition is listed apart (`ammoLines`). */
 export function inventoryRows(record: VehicleRecord, catalog: Catalog): InventoryRow[] {
   const rows = new Map<string, InventoryRow & { count: number }>();
+  const link = omniLinkOf(record.omni);
   for (const m of record.mounts) {
     const facts = itemFacts(m, record, catalog);
     if (facts.ammo) continue;
-    const key = `${m.equipmentId ?? m.name}|${m.location}|${chosenMunition(rowOf(m, record, catalog), m.munition, catalog, record.editionId)?.id ?? ""}`;
+    // On a chassis the base's items are fixed, and so is everything on the base's own sheet.
+    const fixed = link !== undefined && (link.isBase === true || link.baseMountIds.includes(m.id));
+    const key = `${m.equipmentId ?? m.name}|${m.location}|${fixed ? "fixed" : "pod"}|${chosenMunition(rowOf(m, record, catalog), m.munition, catalog, record.editionId)?.id ?? ""}`;
     const found = rows.get(key);
     if (found) {
       found.count += 1;
@@ -55,6 +63,7 @@ export function inventoryRows(record: VehicleRecord, catalog: Catalog): Inventor
     const range = row?.by?.vehicle?.range ?? row?.range;
     rows.set(key, {
       count: 1,
+      fixed,
       qty: "1",
       name: nameWithMunition(m.name || row?.name || "Item", row, m.munition, catalog, record.editionId),
       location: vehicleLocationName(m.location),
@@ -76,6 +85,9 @@ export function ammoLines(record: VehicleRecord, catalog: Catalog): string[] {
   });
 }
 
+/** TechManual p. 20: an OmniVehicle on the ground may carry mechanized battle armor with no loss; airborne and naval ones gain nothing from being Omni. Our reading: the sheet type "ground" (tracked, wheeled, hover, WiGE) is ground-based, since the page names only airships, fixed-wing, naval and VTOL vehicles as gaining nothing. */
+const MECHANIZED_BA_NOTE = "A ground OmniVehicle may carry a squad of mechanized battle armor with no loss in performance (TechManual p. 20).";
+
 export function sheetTitle(record: VehicleRecord): string {
   return `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed vehicle";
 }
@@ -94,6 +106,12 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
   const mark = official.badge === "OFFICIAL" ? `OFFICIAL: ${official.detail}` : official.badge;
   const armorName = own(ARMOR.types, record.armor.type) ? (ARMOR.types[record.armor.type]?.name ?? record.armor.type) : record.armor.type;
   const sinks = Math.max(0, record.heatSinks.count);
+  const link = omniLinkOf(record.omni);
+  const onBase = link?.isBase === true;
+  // The base is not a unit and has no Battle Value: where it would go the sheet says what the base leaves for pods, the body and the turret apart (TechManual p. 109).
+  const space = onBase ? spaceOfBase(record, catalog) : undefined;
+  const turret = record.turret && record.motive !== "vtol";
+  const bvRow: [string, string] = space === undefined ? [bvLabel(record.editionId, "vehicle"), bv.total.toLocaleString("en-US")] : ["Pod space", `${String(space.tons)} tons${turret ? ` (turret ${String(space.turretTons)} tons)` : ""}, ${String(space.items)} items`];
   const data: [string, string][] = [
     ["Type", `${motive?.label ?? record.motive}${record.turret ? ", with a turret" : ""}`],
     ["Tonnage", `${String(record.tons)} tons`],
@@ -107,7 +125,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
     ["Heat sinks", String(sinks)],
     ["Crew", String(crewOf(record))],
     ["Weight used", `${String(tally.total)} of ${String(record.tons)} tons`],
-    [bvLabel(record.editionId, "vehicle"), bv.total.toLocaleString("en-US")],
+    bvRow,
     ["Cost", `${cost.total.toLocaleString("en-US")} C-bills`],
   ];
   const rows = inventoryRows(record, catalog);
@@ -124,7 +142,9 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
     { x: 1435, w: 110, label: "Medium" },
     { x: 1550, w: 100, label: "Long" },
   ];
-  const noteText = [record.notes["notes"], `Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Built from ${bookName("TechManual")} (Combat Vehicle construction).`].filter((t): t is string => t !== undefined && t !== "");
+  const ground = motive?.sheet === "ground";
+  const omniNotes = link === undefined ? [] : [...(ground ? [MECHANIZED_BA_NOTE] : [])];
+  const noteText = [record.notes["notes"], ...omniNotes, `Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Built from ${bookName("TechManual")} (Combat Vehicle construction).`].filter((t): t is string => t !== undefined && t !== "");
   return (
     <>
       <svg className="bt-sheet" viewBox={`0 0 ${String(SHEET_WIDTH)} ${String(SHEET_HEIGHT)}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label={`${name} record sheet`}>
@@ -169,12 +189,18 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
           {rows.slice(0, 14).map((row, i) => {
             const y = RECTS.inventory.y + 130 + i * 38;
             const cells = [row.qty, row.name, row.location, row.heat, row.damage, ...row.range];
-            return cells.map((cell, ci) => (
+            const shade = row.fixed ? <rect key={`shade-${String(i)}`} data-fixed="" x={40} y={y - 28} width={1620} height={36} fill={FIXED_SHADE} /> : null;
+            return [shade, ...cells.map((cell, ci) => (
               <text key={`${String(i)}-${String(ci)}`} x={(columns[ci]?.x ?? 0)} y={y} fontSize={26} fill={INK} {...squeeze(cell, 26, columns[ci]?.w ?? 100)}>
                 {cell}
               </text>
-            ));
+            ))];
           })}
+          {link !== undefined && (
+            <text x={50} y={RECTS.inventory.y + 745} fontSize={22} fill={INK}>
+              Shaded lines are fixed in the base (our own aid, not on the published sheet).
+            </text>
+          )}
           {rows.length > 14 && (
             <text x={50} y={RECTS.inventory.y + 130 + 14 * 38} fontSize={22} fill={INK}>{`and ${String(rows.length - 14)} more lines, listed in the text copy`}</text>
           )}
@@ -241,6 +267,9 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
           </tbody>
         </table>
         <p>{`Ammo: ${ammo.length === 0 ? "none" : ammo.join("; ")}`}</p>
+        {omniNotes.map((note) => (
+          <p key={note}>{note}</p>
+        ))}
         <h3>Armor and structure points</h3>
         <ul>
           {locations.map((l) => (
