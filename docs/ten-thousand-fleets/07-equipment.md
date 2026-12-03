@@ -323,6 +323,10 @@ weapon stat, and **mobile** mines that a crew moves into position rather than a 
 
 - **The Medisynth still has no chassis.** The Pronghorn IMV and the Saker VTOL now have vehicle and aircraft records;
   the medical vehicle is the obvious next one.
+- **Is the Medisynth the company's own vehicle?** `07-equipment.md` §9 carries an unchassised **Medisynth**
+medical vehicle, and ch. 99 names **Medisynth Pharmaceuticals** as the corporation whose bioprospecting team
+goes missing, but no chapter says the vehicle and the corporation are the same house, and the name alone is
+not proof.
 - **Ship classes, now partly filled.** Carrier (200,000 t), destroyer, **cruiser** and **frigate** (ch. 18 names them in one order; ch. 135 gives a decommissioned frigate at eight thousand tons and a cruiser at over eleven thousand), plus courier and shuttle. Still no battleship, battlecruiser or dedicated assault hull named in service.
   profile, not a hull class.
 - **No cost for cybernetics.** Genemods and intoxicants now carry provisional effects (`src/data/kit.ts`); the
