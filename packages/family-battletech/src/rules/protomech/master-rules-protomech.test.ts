@@ -8,7 +8,8 @@ import type { Catalog } from "../catalog";
 import { ammoKg, engineKg, engineRating, structureKg, structurePoints, tally, usesAmmo } from "./build";
 import { checkProto } from "./checks";
 import { protoBookOf, protoWeights } from "./edition";
-import { offeredEquipment } from "./offered";
+import { rowOffered } from "../../data/rulesets";
+import { offeredEquipment, protoMountable } from "./offered";
 import { tonnageChoices } from "./options";
 import { newProtoRecord } from "./record";
 import type { ProtoMount, ProtoRecord } from "./record";
@@ -162,6 +163,30 @@ describe("the findings cite the book's own pages", () => {
       expect(found.map((f) => f.cite), id).toEqual([at(page)]);
       expect(found[0]?.message, id).toContain(what);
       expect(offeredEquipment(make({ tons: 9, walk: 3 }), catalog).map((r) => r.id), id).not.toContain(id);
+    }
+  });
+  it("gives every Clan item of the book's tables that no ProtoMech carries the book's reason and its page, not the bare grant of p. 125", () => {
+    // Our reading of pp. 124-126: p. 125 gives a ProtoMech all the Clan 'Mech equipment of pp. 122-123 but the items it names, so an item that is on the tables and not named is kept off by something else the
+    // book says: its weight against the 9 tons of p. 124, the launchers built by the tube (p. 126), the ammunition bin (p. 126), the heat sinks assigned at construction (p. 126), the jump jets set by the
+    // jump MP (p. 125), or a one-shot launcher that is described apart from those tables.
+    const reasons: [id: string, page: number, words: RegExp][] = [
+      ["arrow-iv-clan", 124, /12 tons.*9 tons/], ["thumper-artillery-clan", 124, /15 tons/], ["sniper-artillery-clan", 124, /20 tons/], ["long-tom-artillery-clan", 124, /30 tons/],
+      ["lb-20-x-ac-clan", 124, /12 tons/], ["ultra-ac-20-clan", 124, /12 tons/],
+      ["lrm-10-clan", 126, /by the tube/], ["srm-4-clan", 126, /by the tube/], ["streak-srm-4-clan", 126, /by the tube/],
+      ["cargo-standard-clan", 125, /cargo space/], ["lrm-5-os-clan", 125, /one-shot/], ["srm-2-os-clan", 125, /one-shot/],
+      ["ammo-lrm-10-clan", 126, /bin/], ["heat-sink-clan", 126, /heat sinks/], ["jump-jet-clan", 125, /jump/],
+    ];
+    for (const [id, page, words] of reasons) {
+      const found = named(make({ tons: 9, walk: 3, mainGun: true, mounts: [mount("x", id, "mg")] }), "item").filter((f) => f.level === "error");
+      expect(found.map((f) => f.cite), id).toEqual([at(page)]);
+      expect(found[0]?.message, id).toMatch(words);
+    }
+    // No row of the edition's Clan tables is left with the bare "cannot be mounted" and nothing else.
+    for (const base of catalog.all().filter((r) => r.techBase === "clan" && rowOffered(r, MR))) {
+      const seen = catalog.rowFor(base.id, MR) ?? base;
+      if (protoMountable(seen)) continue;
+      const found = named(make({ tons: 9, walk: 3, mainGun: true, mounts: [mount("x", base.id, "mg")] }), "item").filter((f) => f.level === "error");
+      expect(found.map((f) => f.message.endsWith("cannot be mounted on a ProtoMech.")), base.id).toEqual([false]);
     }
   });
   it("cites p. 126 for the heat sinks, the launchers and the ammunition", () => {
