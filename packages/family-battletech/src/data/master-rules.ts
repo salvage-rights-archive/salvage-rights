@@ -33,8 +33,17 @@ export interface EditionVehicleRules {
   mechOnly: { what: string; stems: string[]; page: number }[];
   /** Heavy Gauss rifle (p. 138): a conventional vehicle takes it in the front or the rear alone, and only a fusion engine may power it. */
   heavyGauss: { stems: string[]; places: string[]; page: number };
-  /** The page of the OmniVehicle rules (p. 129): pods, and a turret designed for a maximum tonnage whose weight is fixed. */
-  omniPage: number;
+  /** OmniVehicles. The book applies the OmniMech pod rules to them (p. 129) and lets any of its seven types be one (p. 127). */
+  omni: {
+    /** The page of the Omni rules: pods, and a turret designed for a maximum tonnage whose weight is fixed (p. 129). */
+    page: number;
+    /** What a turret of a fixed weight holds, as a multiple of that weight: the book's example is a 2-ton turret with up to 20 tons of equipment in it (p. 129). */
+    turretCapacity: number;
+    /** Whether ammunition counts as "equipment" against that capacity. Our reading of p. 129: it does not (the page says "equipment" and puts no number on rounds). */
+    turretCountsAmmo: boolean;
+    /** Whether an OmniVehicle costs more than another. The Vehicle Costs Table prints no factor (p. 150). */
+    costFactor: boolean;
+  };
   /** The book's own page for the rule a vehicle finding rests on, by the finding's `rule` where it has one and else its check id (as `EditionRules.checkPages`). A finding with no entry keeps no cite. */
   checkPages: Record<string, number>;
   /** Vehicle check ids that do not apply: the book has no years, eras or rules levels to ask for. */
@@ -167,7 +176,7 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
       { what: "triple-strength myomer", stems: ["tsm"], page: 148 },
     ],
     heavyGauss: { stems: ["heavy-gauss-rifle"], places: ["f", "b"], page: 138 },
-    omniPage: 129,
+    omni: { page: 129, turretCapacity: 10, turretCountsAmmo: false, costFactor: false },
     checkPages: {
       // The Vehicle Table and its limits (p. 127); the item limit and what counts as an item (p. 126); the cockpit, structure and lift (pp. 127-128).
       type: 127,
@@ -181,6 +190,15 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
       "armor-stealth": 147,
       heat: 128,
       turret: 128,
+      // What an OmniVehicle's pods may not hold and the fixed turret's capacity (p. 129).
+      "omni-pod-forbidden": 129,
+      "omni-overweight": 129,
+      "omni-turret-capacity": 129,
+      "omni-turret-weight": 129,
+      "omni-turret-fixed": 129,
+      "omni-detached": 129,
+      "omni-unit-type": 127,
+      "omni-pod-space": 129,
     },
     checksOff: ["time"],
   },

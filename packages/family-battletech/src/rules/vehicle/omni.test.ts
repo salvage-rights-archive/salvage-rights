@@ -160,8 +160,9 @@ describe("what is checked of an OmniVehicle", () => {
     expect(vehicleOmni.allowed(hephaestusPrime())).toEqual({ ok: true });
     expect(vehicleOmni.allowed({ ...hephaestusPrime(), motive: "airship" })).toMatchObject({ ok: false, cite: { book: "TechManual", page: 20 } });
   });
-  it("is not offered under an edition whose book has its own vehicle rules", () => {
-    expect(vehicleOmni.allowed({ ...hephaestusPrime(), editionId: "master-rules-revised" })).toMatchObject({ ok: false });
+  it("is offered under an edition whose book has its own vehicle rules, for the types that book builds (Master Rules, Revised p. 127, 129)", () => {
+    expect(vehicleOmni.allowed({ ...hephaestusPrime(), editionId: "master-rules-revised" })).toEqual({ ok: true });
+    expect(vehicleOmni.allowed({ ...hephaestusPrime(), motive: "wige", editionId: "master-rules-revised" })).toMatchObject({ ok: false, cite: { book: "BattleTech Master Rules, Revised Edition", page: 127 } });
   });
   it("asks for an Alternate under TechManual and says so with its page", () => {
     expect(vehicleOmni.alternateCite(DEFAULT_EDITION)).toEqual({ book: "TechManual", page: 20 });
