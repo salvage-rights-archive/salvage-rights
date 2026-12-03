@@ -189,7 +189,7 @@ function equipmentOffered(row: EquipmentRow, record: Subject & Pick<MechRecord, 
   if (!mountableOn(row, mechTypeOf(record).unit)) return undefined;
   if (equipmentBarredFor(row, record)) return undefined; // the unit's own rules bar it: hidden, never marked (the Picker keeps the item a mount already is) // a row whose `units` leaves out the unit's type is never offered to it, not even with Show everything
   if (CLAN_CASE_IDS.includes(row.id) && !clanCaseAllowed(record)) return undefined; // Clan CASE is for a Clan structure (TM p.210); hidden, never marked, even with Show everything
-  if (!inGame(row.games, rulesetOf(record.editionId), record.rulesLevel)) return undefined; // another game's row: hidden, never marked, even with Show everything
+  if (!inGame(row.games, rulesetOf(record.editionId), record.rulesLevel, row.rulesLevel)) return undefined; // another game's row: hidden, never marked, even with Show everything (a Fan-made row goes to every game)
   if (!rowOffered(row, record.editionId, record.rulesLevel)) return undefined; // not in the edition's book (and its lists not lifted at the level), or a row only another edition prints: hidden the same way
   const level = equipmentLevel(catalog.rowFor(row.id, record.editionId) ?? row);
   return levelAsked(record, level) ? level : undefined;

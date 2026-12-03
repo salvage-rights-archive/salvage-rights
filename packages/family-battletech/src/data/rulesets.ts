@@ -172,6 +172,11 @@ const rank = (level: RulesLevel) => RULES_LEVELS.findIndex((row) => row.id === l
 export const listsOpen = (ruleset: Ruleset, level: RulesLevel | undefined): boolean =>
   ruleset.openAt !== undefined && level !== undefined && rank(level) >= rank(ruleset.openAt);
 
+/** Whether a row of level `rowLevel` is lifted for a unit at `level`: a Fan-made row goes to every edition whose ladder has that level, from that level up, whatever game or list it came with (owner ruling 13,
+ * 2026-12-03: Fan-made and above go to every edition, at their own figures). Unlimited lifts every list as before. */
+export const fanMadeOpen = (rowLevel: RulesLevel | undefined, ruleset: Ruleset, level: RulesLevel | undefined): boolean =>
+  rowLevel === "fan-made" && level !== undefined && ruleset.levels.includes("fan-made") && rank(readLevel(level, ruleset)) >= rank("fan-made");
+
 /** Whether a row tagged with `games` (absent: Classic only) is on the game's list. */
 export const listed = (games: readonly GameId[] | undefined, ruleset: Ruleset): boolean => (games ?? DEFAULT_GAMES).includes(ruleset.game);
 
@@ -186,9 +191,9 @@ export const listedLevel = (kind: "equipment" | "part", key: string, ruleset: Ru
 
 /** Whether a record of the edition may have the catalog row at all: the edition lists it, and a row only some editions print (`onlyEditions`) names this one.
  * Every place that offers or accepts catalog rows asks this, not `rowListed` alone. */
-export const rowOffered = (row: { id: string; onlyEditions?: readonly string[] }, editionId: string | undefined, level?: RulesLevel): boolean => {
+export const rowOffered = (row: { id: string; onlyEditions?: readonly string[]; rulesLevel?: RulesLevel }, editionId: string | undefined, level?: RulesLevel): boolean => {
   const ruleset = rulesetOf(editionId);
-  return (rowListed(row.id, ruleset) || listsOpen(ruleset, level)) && (row.onlyEditions === undefined || (editionId !== undefined && row.onlyEditions.includes(editionId)));
+  return (rowListed(row.id, ruleset) || listsOpen(ruleset, level) || fanMadeOpen(row.rulesLevel, ruleset, level)) && (row.onlyEditions === undefined || (editionId !== undefined && row.onlyEditions.includes(editionId)));
 };
 
 /** Whether a Clan 'Mech takes Star League Inner Sphere technology as its own: yes, unless the edition's book keeps each base to its own equipment (Master Rules, Revised p. 115). */
@@ -264,4 +269,4 @@ export const partOffered = (kind: string, key: string, editionId: string | undef
 };
 
 /** Whether a row may be offered in the game to a unit at `level`: it is on the game's list, or the lists are open at that level. */
-export const inGame = (games: readonly GameId[] | undefined, ruleset: Ruleset, level: RulesLevel | undefined): boolean => listed(games, ruleset) || listsOpen(ruleset, level);
+export const inGame = (games: readonly GameId[] | undefined, ruleset: Ruleset, level: RulesLevel | undefined, rowLevel?: RulesLevel): boolean => listed(games, ruleset) || listsOpen(ruleset, level) || fanMadeOpen(rowLevel, ruleset, level);
