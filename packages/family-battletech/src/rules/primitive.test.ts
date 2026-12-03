@@ -35,6 +35,13 @@ describe("a Primitive 'Mech", () => {
     expect(unitCost(record, catalog).lines.find((l) => l.label === "Musculature")?.cost).toBe(40_000);
   });
 
+  it("prices a Primitive BattleMech's cockpit as the standard one, 200,000 (IO:AE p.117, TechManual p.277; owner ruling 2026-12-03), and an IndustrialMech's at the table's 50,000", () => {
+    const cockpit = (record: MechRecord) => unitCost(record, catalog).lines.find((l) => l.label.startsWith("Cockpit"))?.cost;
+    expect(cockpit(mackie())).toBe(200_000);
+    const digger = newRecord({ chassis: "Digger", model: "D-1", tons: 40, walk: 2, techBase: "inner-sphere", configuration: "biped", year: 2360, rulesLevel: "advanced", unitType: "primitive-industrialmech" }, "classic", "digger");
+    expect(cockpit(digger)).toBe(50_000);
+  });
+
   it("buys a Primitive BattleMech's armor at 5,000 a ton (IO:AE p.215) and a Primitive IndustrialMech's commercial armor at 3,000 a ton (TechManual p.278)", () => {
     const armorLine = (record: MechRecord) => {
       const tons = weights(record, catalog.factsOf).lines.find((l) => l.label === "Armor")!.tons ?? 0;

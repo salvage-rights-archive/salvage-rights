@@ -84,7 +84,10 @@ export const COCKPIT_COST: Sourced & { rows: Record<string, { cost: number; cite
     interface: { cost: 1_500_000, cite: { book: IO, page: 213 } },
     "interface-clan": { cost: 1_500_000, cite: { book: IO, page: 213 } },
     vrpp: { cost: 1_250_000, cite: { book: IO, page: 213 } },
-    primitive: { cost: 100_000, cite: { book: IO, page: 215 } },
+    // A Primitive BattleMech cockpit costs what the standard one does (IO:AE p.117, "including costs"; TechManual p.277), by the owner's ruling of 2026-12-03, which follows
+    // Mordel and MegaMek. The p.215 table prints 100,000 for it, the other printed figure (ledger conflict 141, reversed). The IndustrialMech row (50,000) stays: Mordel's
+    // Primitive IndustrialMech costs (im 537, 558, 140) match it. The aerospace fighter row (100,000, below in the aero costs) is untouched: no cached unit carries one.
+    primitive: { cost: 200_000, cite: { book: IO, page: 117 } },
     "primitive-industrial": { cost: 50_000, cite: { book: IO, page: 215 } },
     "superheavy-tripod": { cost: 500_000, cite: { book: IO, page: 217 } },
     superheavy: { cost: 300_000, cite: { book: IO, page: 215 } },
