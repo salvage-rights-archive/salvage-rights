@@ -2134,3 +2134,43 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 4. What Catalina's September show is for.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
+
+## 57. Chapter 81 (Final Offer), checked
+
+16 May 2848, Fleet Station Chel. The duel's last political move happens while Arc is outside learning to fly in a sixth of a g: Radecki's terms, refused on the record.
+
+**What it establishes.**
+
+- **Arc's assessment, second printing** (`08-`). Strength 49th, g-force tolerance 5.1, cognition 99.9th and still climbing, the centrifuge credited for the gain.
+- **The appropriations seat** (`11-` §4). Gilchrist retires, Lipień is the candidate, and the imperial family's support is the price.
+- **Radecki's four terms, and his own fifth** (`22-`). Apology, breakup, recorded commitment, and marriage behind his father's back.
+- **Cassie's answer** (`22-`). Her brother, the committee seats, and the refusal.
+- **Aegis** (`19-` §6, `22-`). Jessica's AI named on the page.
+- **Rebecca Cuevas** (`22-`). Radecki's reporter, aboard with a crew.
+- **Kitree Red Crest** (`22-`). Second Class, out-ranking Cassie, and spoiling for it.
+- **The comms lag** (`11-` §4). Two point five four seconds, recorded.
+- **The zero-g hangar** (`12-` §6). Why the station stores its mechs weightless and why Lady Ren is walked out.
+
+**Matched already, and left alone.** Fleet Station Chel and the forty-eight hours (`11-`, ch. 78); Lady Ren (`12-` §7); Jastrow and Seung (`22-`); the five-g threshold (`12-`, chs 74–75); Yarborough (`22-`, chs 69, 78); Lipień (`11-` §4); the Senate's electoral role (`11-` §1); the duel's supervision (`11-` §4, ch. 78).
+
+**Judgement calls.**
+
+1. **The sheet is a progression, not a contradiction.** Ch. 45 gives strength 48th and 4.9 g; ch. 81 gives 49th and 5.1 g six months later, with the centrifuge named as the cause. Both printings are kept, and `08-` now says which is which; the earlier audit note about 4.9 sitting between rungs stays true of ch. 45.
+2. **Fletcher's marriage offer is recorded as his own.** The chapter is explicit that his father is not in the room, and Cassie's reading of his motive is kept as hers.
+3. **Lipień's consent is not implied.** Nothing says she knows her name is being traded; `11-` records the demand and no more.
+4. **Gilchrist is a name and a retirement.** The docs do not invent a party, a world or a history for him.
+5. **The marriage clause is quoted as it is put.** "He's beneath you" is Radecki's phrase and stays attributed to him.
+6. **The recording is a procedure, not a plot device.** Two copies, one per AI, and a courier that beats the net — all of that is canon, and `19-` files Aegis's first naming against it.
+7. **Kitree's rank is recorded as she states it.** "Second Class" with her own gloss that she is practically first class now the exams are over; the docs keep both.
+8. **The lag is recorded as a number** because the chapter gives one (2.54 s), and it explains live coverage of the duel without any need for an ansible.
+9. **The Leviathan is recorded as a patrol vehicle, not a class.** Chel keeps Kestrels and one Leviathan; nothing is added about its type.
+10. **"Everything is up to Arc, now" is Cassie's line, not the book's verdict.** The chapter ends on her and the log says so.
+
+**Open.**
+
+1. What Cuevas films, and what it is used for.
+2. Whether Lipień learns of the bargain.
+3. Whether Fletcher's private offer reaches his father.
+4. What Yarborough's recording is for.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.

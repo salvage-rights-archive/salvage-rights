@@ -148,7 +148,7 @@ mechanism that blinds an AI to classified material can be used on it without war
 | Iceni | Arcturus "Arc" Sandhurst | 20 |
 | Lyra | Cassie (Cascada Vega Sabran-Solaris) | 21 |
 | Amarok | Commandant Amelia Raab Marlowe | 101 |
-| Aegis | Jessica Morrow, Imperial Guard | 121 |
+| Aegis | Jessica Morrow, Imperial Guard and first named on the page in ch. 81, where Cassie hears it as Aegis records the Radecki meeting at Jessica's command — two copies of the conversation, one per AI | 81, 121 |
 | Egeria | Ogden Autenrieth-Fujita the Second | 19 |
 | Skuld | The academy (Fleet-built, third and youngest training AI; siblings at Luna and Morena) | 54 |
 | Praetorian | Fletcher Radecki | 77 |
