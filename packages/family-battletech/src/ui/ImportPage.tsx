@@ -162,19 +162,17 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
           return;
         }
         const facts = omniFacts(fetched.value);
-        // One more request (of the 120 a minute) for the unit's .mtf file, which says which arm actuators it has. Optional: advice, not refusal.
-        let mtf: MtfActuators | undefined;
-        let mtfNote: string | undefined;
-        if (!facts.omni) {
-          const link = megamekLink(fetched.value);
-          if (link) {
-            setStatus("Loading the unit's .mtf file…");
-            const file = await makeClient(storedKey, waiting).file(link);
-            mtf = file.ok ? parseMtfActuators(file.value) : undefined;
-            if (!mtf) mtfNote = "Mordel's .mtf file for this unit could not be read, so the arm actuators are worked out from the equipment instead.";
-          } else mtfNote = "Mordel gave no .mtf file for this unit, so the arm actuators are worked out from the equipment instead.";
-          setStatus("");
-        } else mtfNote = "The .mtf file is not read for OmniMechs yet, so the arms come from Mordel's figures alone.";
+        // One more request (of the 120 a minute) for each unit's .mtf file, which says which arm actuators it has and which fixed parts are armored. Optional: advice, not refusal.
+        const loadMtf = async (value: unknown): Promise<{ mtf?: MtfActuators; note?: string }> => {
+          const link = megamekLink(value);
+          if (!link) return { note: "Mordel gave no .mtf file for this unit, so the arm actuators are worked out from the equipment instead." };
+          setStatus("Loading the unit's .mtf file…");
+          const file = await makeClient(storedKey, waiting).file(link);
+          const parsed = file.ok ? parseMtfActuators(file.value) : undefined;
+          return parsed ? { mtf: parsed } : { note: "Mordel's .mtf file for this unit could not be read, so the arm actuators are worked out from the equipment instead." };
+        };
+        const { mtf, note: mtfNote } = await loadMtf(fetched.value);
+        setStatus("");
         const result = fromMordel(fetched.value, catalog, edition, now, newId, unitType, mtf);
         if (!result.ok) {
           setProblem(result.message);
@@ -185,8 +183,8 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
           // An OmniMech: a [BASE] unit and its variants become one chassis. Any unit that cannot be had is left out with a note; with no
           // base at all the one unit comes in as a one-configuration chassis (the labelled fallback).
           const client = makeClient(storedKey, waiting);
-          const convert = (value: unknown) => {
-            const r = fromMordel(value, catalog, edition, now, newId, unitType);
+          const convert = (value: unknown, file?: MtfActuators) => {
+            const r = fromMordel(value, catalog, edition, now, newId, unitType, file);
             return r.ok ? r : undefined;
           };
           let made: OmniImport;
@@ -197,7 +195,7 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
             const got = await client.unit(unitType, baseId);
             if (got.ok) baseValue = got.value;
           }
-          const base = baseValue === undefined ? undefined : convert(baseValue);
+          const base = baseValue === undefined ? undefined : convert(baseValue, baseValue === fetched.value ? mtf : (await loadMtf(baseValue)).mtf);
           if (!base) {
             made = importOmniSingle(result.record, catalog, newId, baseId === null ? "This variant names no base (its base may be another member's private unit)." : "The base chassis could not be loaded.", result.fixedIds);
           } else {
@@ -216,7 +214,7 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
                 const got = await client.unit(unitType, variantId);
                 if (got.ok) value = got.value;
               }
-              const converted = value === undefined ? undefined : convert(value);
+              const converted = value === undefined ? undefined : convert(value, value === fetched.value ? mtf : (await loadMtf(value)).mtf);
               if (converted) {
                 variants.push(converted.record);
                 variantFixed.push(converted.fixedIds);

@@ -171,6 +171,24 @@ describe("Import from Mordel", () => {
     expect(state.notes).toContainEqual(expect.stringMatching(/\.mtf file for this unit could not be read/));
   });
 
+  it("reads the .mtf file of an OmniMech too, and its arms come from it", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).setKey("abc123");
+    const plain = mordelBiped() as { unit: object };
+    const omni = { ...plain, unit: { ...plain.unit, omni: true, omni_base_id: null, files: { megamek: "https://www.mordel.net/api/v1/units/bm/9/files/megamek" } } };
+    const mtfText = ["Left Arm:", "Shoulder", "Upper Arm Actuator", "", "Right Arm:", "Shoulder", "Upper Arm Actuator", "Lower Arm Actuator", "", ""].join("\n");
+    const file = vi.fn(() => Promise.resolve<MordelResult<string>>({ ok: true, value: mtfText }));
+    renderImport(fakeClient({ unit: () => Promise.resolve({ ok: true, value: omni }), file }));
+    await user.type(await screen.findByLabelText("Unit number or address"), "9");
+    await user.click(screen.getByRole("button", { name: "Import" }));
+    await screen.findByTestId("where");
+    expect(file).toHaveBeenCalledWith("https://www.mordel.net/api/v1/units/bm/9/files/megamek");
+    const state = JSON.parse(screen.getByTestId("state").textContent) as { notes: string[] };
+    expect(state.notes.join(" ")).not.toMatch(/not read for OmniMechs/);
+    const saved = (await (await openFamilyStorage()).list())[0];
+    expect(saved?.chassis?.configurations[0]?.arms).toEqual({ LA: { lowerArm: false, hand: false }, RA: { lowerArm: true, hand: false } });
+  });
+
   it("imports a ProtoMech into the ProtoMech store and opens the ProtoMech editor with the import notes", async () => {
     const user = userEvent.setup();
     await (await openFamilyStorage()).setKey("abc123");
