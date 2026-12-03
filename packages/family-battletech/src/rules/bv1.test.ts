@@ -685,7 +685,7 @@ describe("the tables", () => {
         "ammo-narc-capable-clan", "ammo-narc-capable-is",
         "ammo-armor-piercing-clan", "ammo-armor-piercing-is", "ammo-flechette-clan", "ammo-flechette-is", "ammo-incendiary-ac-clan", "ammo-incendiary-ac-is", "ammo-precision-clan", "ammo-precision-is",
         "ammo-flare-lrm-clan", "ammo-flare-lrm-is", "ammo-fragmentation-clan", "ammo-fragmentation-is", "ammo-incendiary-lrm-clan", "ammo-incendiary-lrm-is", "ammo-inferno-clan", "ammo-inferno-is",
-        "ammo-semi-guided-is", "ammo-swarm-clan", "ammo-swarm-is", "ammo-swarm-i-is", "ammo-thunder-clan", "ammo-thunder-is", "ammo-thunder-augmented-is", "ammo-thunder-inferno-is",
+        "ammo-semi-guided-is", "ammo-swarm-clan", "ammo-swarm-is", "ammo-swarm-i-is", "ammo-swarm-i-clan", "ammo-thunder-clan", "ammo-thunder-is", "ammo-thunder-augmented-is", "ammo-thunder-inferno-is",
         "ammo-thunder-vibrabomb-is", "ammo-thunder-active-is",
         "ammo-improved-narc-ecm-is", "ammo-improved-narc-explosive-is", "ammo-improved-narc-haywire-is", "ammo-improved-narc-nemesis-is", "ammo-narc-explosive-clan", "ammo-narc-explosive-is",
         "ammo-er-atm-clan", "ammo-he-atm-clan",
