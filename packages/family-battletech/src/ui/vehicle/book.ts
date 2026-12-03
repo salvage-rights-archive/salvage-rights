@@ -28,9 +28,10 @@ export function vehicleBookOf(editionId: string): VehicleBook | undefined {
 export const pageOf = (book: VehicleBook, page: number): string => `${book.name}, p. ${String(page)}`;
 
 /** The lines under the figures: what has no Battle Value and what has no price. Under BV1 an item with no figure is named for the book's tables, and an item the book gives no value of its own is said not to be an error. */
-export function figureNotes(bv: { unvalued: string[]; noBv?: string[] | undefined } | undefined, cost: { unpriced: { name: string; why: string }[] }, label: string, own: boolean): string[] {
+export function figureNotes(bv: { unvalued: string[]; noBv?: string[] | undefined; levelThreeNote?: string | undefined } | undefined, cost: { unpriced: { name: string; why: string }[] }, label: string, own: boolean): string[] {
   const notes: string[] = [];
   const oneBv = label === "BV1";
+  if (bv?.levelThreeNote !== undefined) notes.push(bv.levelThreeNote);
   if (bv !== undefined && bv.unvalued.length > 0) notes.push(oneBv ? `Not counted, no ${label} figure in the book's tables: ${bv.unvalued.join(", ")}.` : `Not counted, no printed Battle Value: ${bv.unvalued.join(", ")}.`);
   if (bv?.noBv !== undefined && bv.noBv.length > 0) notes.push(`No ${label} of its own, and counted as nothing: ${bv.noBv.join(", ")}.`);
   if (cost.unpriced.length > 0) {

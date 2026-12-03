@@ -6,7 +6,7 @@ import { ARMOR, ENGINE_WEIGHTS, LARGE_ENGINE_WEIGHTS } from "../../data/chassis"
 import type { RulesLevel } from "../../data/chassis";
 import { DEFAULT_EDITION } from "../../data/editions";
 import type { EditionVehicleLevelThree, EditionVehicleRules } from "../../data/master-rules";
-import { rulesetOf } from "../../data/rulesets";
+import { atLevelThree, rulesetOf } from "../../data/rulesets";
 import { VEHICLE_ARMOR, VEHICLE_ENGINES, VEHICLE_RULES, motiveOf } from "../../data/vehicle";
 import type { MotiveId, MotiveRow } from "../../data/vehicle";
 import { ammoFamily, groupOf } from "../catalog";
@@ -302,6 +302,37 @@ export const baseRating = (record: Pick<VehicleRecord, "motive" | "tons" | "crui
 
 /** Flank MP: cruising x 1.5, up (p. 100). */
 export const flankMP = (record: Pick<VehicleRecord, "cruise">): number => Math.ceil(tidy(record.cruise * VEHICLE_RULES.engine.flank));
+
+/** How the vehicle moves in play: the Cruising and Flank MP, with what Maximum Tech's equipment does to them (Level Three: the dune buggy and snowmobile equipment each take 1 off the Cruising MP, pp. 68-69; a supercharger or VTOL jet booster
+ * doubles the Cruising MP as MASC doubles the Walking MP, pp. 66 and 84, our reading), and the notes that say why. The design `cruise` is what the engine is sized for and stays as it is. */
+export interface PlayMovement {
+  cruise: number;
+  flank: number;
+  /** The greatest movement with a supercharger or jet booster engaged, and the page of the rule that gives it. */
+  boosted?: { flank: number; cite: { book: string; page: number } };
+  notes: string[];
+}
+export function playMovement(record: Pick<VehicleRecord, "cruise"> & Partial<Pick<VehicleRecord, "editionId" | "rulesLevel" | "mounts">>): PlayMovement {
+  const plain: PlayMovement = { cruise: record.cruise, flank: flankMP(record), notes: [] };
+  const book = record.editionId === undefined ? undefined : levelThreeOf({ editionId: record.editionId });
+  if (book === undefined || record.editionId === undefined || !atLevelThree(rulesetOf(record.editionId), record.rulesLevel)) return plain;
+  const stems = (record.mounts ?? []).map((m) => stemOf(m.equipmentId ?? ""));
+  const cut = stems.reduce((sum, stem) => sum + (own(book.movement.cruiseCut, stem)?.mp ?? 0), 0);
+  const cruise = Math.max(0, record.cruise - cut);
+  const out: PlayMovement = { cruise, flank: flankMP({ cruise }), notes: [] };
+  for (const stem of new Set(stems)) {
+    const rule = own(book.movement.cruiseCut, stem);
+    if (rule !== undefined) out.notes.push(`Cruising MP ${String(rule.mp)} lower, and the Flank MP with it (${book.book}, p. ${String(rule.page)}).`);
+  }
+  if (stems.includes(book.movement.flankLimit.stem)) out.notes.push(`Flank speed only in deep snow or ice; elsewhere the most it moves is its Cruising MP (${book.book}, p. ${String(book.movement.flankLimit.page)}).`);
+  const boosts = stems.map((stem) => own(book.movement.boost, stem)).filter((rule): rule is { factor: number; page: number } => rule !== undefined);
+  const best = boosts.reduce<{ factor: number; page: number } | undefined>((most, rule) => (most === undefined || rule.factor > most.factor ? rule : most), undefined);
+  if (best !== undefined) {
+    out.boosted = { flank: Math.floor(cruise * best.factor), cite: { book: book.book, page: best.page } };
+    out.notes.push(`Engaged, it moves ${String(out.boosted.flank)} MP (${book.book}, p. ${String(best.page)}).`);
+  }
+  return out;
+}
 
 export const isFusion = (engineType: string): boolean => engineType !== "ice" && engineType !== "large-ice";
 

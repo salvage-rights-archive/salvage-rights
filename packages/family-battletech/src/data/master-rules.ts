@@ -98,6 +98,13 @@ export interface EditionVehicleLevelThree {
   additions: VehicleAddition[];
   /** A mobile HQ's communications gear (p. 70): at least this many tons for a basic field HQ (+1 Initiative), the advanced mobile HQ from `advancedTons` (+2). */
   mobileHq: { stems: string[]; basicTons: number; advancedTons: number; page: number };
+  /** How the equipment moves a vehicle, by catalog id stem (pp. 66, 68-69, 84): the Cruising MP the dune buggy and snowmobile equipment take off (the Flank MP follows, being 1.5 times it), the snowmobile's limit on Flank speed, and the
+   * supercharger and the VTOL jet booster, which "work like MASC" and so double the Cruising MP as MASC doubles the Walking MP (our reading of pp. 66 and 84). */
+  movement: {
+    cruiseCut: Record<string, { mp: number; page: number }>;
+    flankLimit: { stem: string; page: number };
+    boost: Record<string, { factor: number; page: number }>;
+  };
   /** A drone's remote equipment needs at least this many tons of special sensors (p. 71). */
   drone: { remote: string[]; sensor: string[]; sensorTons: number; page: number };
 }
@@ -389,6 +396,11 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
         { what: "mobile HQ", stems: ["mobile-hq"], page: 70, places: ["b"] },
       ],
       mobileHq: { stems: ["mobile-hq"], basicTons: 3, advancedTons: 7, page: 70 },
+      movement: {
+        cruiseCut: { "dune-buggy-equipment": { mp: 1, page: 68 }, "snowmobile-equipment": { mp: 1, page: 68 } },
+        flankLimit: { stem: "snowmobile-equipment", page: 69 },
+        boost: { supercharger: { factor: 2, page: 84 }, "vtol-jet-booster": { factor: 2, page: 66 } },
+      },
       drone: { remote: ["drone-remote-equipment"], sensor: ["drone-sensor-equipment"], sensorTons: 0.5, page: 71 },
     },
   },

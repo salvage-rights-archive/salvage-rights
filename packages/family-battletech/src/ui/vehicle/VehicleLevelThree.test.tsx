@@ -103,3 +103,44 @@ describe("the record sheet of a Level Three vehicle", () => {
     expect(texts.some((t) => t.startsWith("REAR TURRET"))).toBe(true);
   });
 });
+
+describe("the record sheet names what a Level Three vehicle is built from, its movement and its Battle Value note (T3, T12, T17, T32)", () => {
+  const printed = () => [...screen.getByRole("img", { name: "Anvil A1 record sheet" }).querySelectorAll("text")].map((t) => t.textContent ?? "").join(" ");
+  it("says it was built from Maximum Tech, Revised as well as the Master Rules book when it is Level Three, and has no space before the colon", () => {
+    render(<VehicleSheet record={unit({ turret: true, levelThree: { turrets: { sponsons: true } }, mounts: [mount("a", "medium-laser-is", "sl"), mount("b", "medium-laser-is", "sr")] })} catalog={catalog} />);
+    expect(printed()).toContain(`${MAXIMUM}: combat vehicle construction`);
+    expect(printed()).not.toContain(" : combat");
+  });
+  it("names the Master Rules book alone for a Level Two vehicle", () => {
+    render(<VehicleSheet record={unit({ turret: true }, "standard")} catalog={catalog} />);
+    expect(printed()).not.toContain(MAXIMUM);
+    expect(printed()).toContain("combat vehicle construction");
+  });
+  it("prints the lowered Cruising MP and the Flank MP with a boost, and the snowmobile's limit on Flank speed", () => {
+    cleanup();
+    render(<VehicleSheet record={unit({ cruise: 4, motive: "wheeled", mounts: [mount("a", "snowmobile-equipment-is", "motive"), mount("b", "supercharger-is", "body")] })} catalog={catalog} />);
+    const text = printed();
+    expect(text).toContain("Cruising MP 3");
+    expect(text).toContain("5 (6 boosted)");
+    expect(text).toMatch(/deep snow or ice/);
+  });
+  it("says that the book's unit tables print the Level Two figure, where a Level Three rule changes the figure", () => {
+    cleanup();
+    render(<VehicleSheet record={unit({ cruise: 4, mounts: [mount("a", "supercharger-is", "body")] })} catalog={catalog} />);
+    expect(printed()).toMatch(/At Level Two this unit is \d+/);
+    expect(printed()).toContain(`${MAXIMUM}, p. 6`);
+  });
+});
+
+describe("the editor shows the movement the Level Three equipment gives and the Battle Value note (T3, T12, T17)", () => {
+  it("says the lowered Cruising and Flank MP, the boost and the snowmobile's limit beside the engine, and the Level Two Battle Value in the figures", async () => {
+    await save(unit({ cruise: 4, motive: "wheeled", mounts: [mount("a", "snowmobile-equipment-is", "motive"), mount("b", "supercharger-is", "body")] }));
+    openEditor("t1");
+    await byId("field-turret");
+    const page = document.body.textContent ?? "";
+    expect(page).toContain("Flank MP 5 (6 boosted)");
+    expect(page).toContain("Cruising MP 3");
+    expect(page).toMatch(/deep snow or ice/);
+    expect(page).toMatch(/At Level Two this unit is \d+/);
+  });
+});

@@ -46,7 +46,7 @@ describe("the sheet of an OmniVehicle configuration (TechManual p. 109)", () => 
     expect(text("Engine")).toMatch(/^Standard Fusion, rating /);
     // The footer wraps over lines of the drawing, so its words are read from the drawing's lines joined.
     const drawn = [...container.querySelectorAll("svg text")].map((t) => t.textContent).join(" ");
-    expect(drawn).toContain("(Catalyst Game Labs) : combat vehicle construction.");
+    expect(drawn).toContain("(Catalyst Game Labs): combat vehicle construction.");
   });
 
   it("shades the fixed items of the inventory and says what the shade is, in one line", () => {

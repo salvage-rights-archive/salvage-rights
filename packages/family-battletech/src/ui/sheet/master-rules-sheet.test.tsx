@@ -127,3 +127,20 @@ describe("the sheet drawn under the edition", () => {
     expect(text.getByText("Ammo: (Autocannon/10 Armor-Piercing) 5")).toBeTruthy();
   });
 });
+
+describe("the Battle Value of a Level Three 'Mech says what the book's unit tables print (p. 6, T17)", () => {
+  const hardened = (rulesLevel: "standard" | "experimental"): MechRecord => {
+    const record = under(EDITION, [], { rulesLevel });
+    return { ...record, chassis: { ...record.chassis, armorType: "hardened" } };
+  };
+  it("prints a short line beside the figure and the whole note in the text version, at Level Three only", () => {
+    const { container } = render(<RecordSheet record={hardened("experimental")} catalog={catalog} />);
+    const short = container.querySelector("[data-testid=sheet-bv-note]")?.textContent ?? "";
+    expect(short).toMatch(/^At Level Two [\d,]+ \(the book's tables\)$/);
+    const text = within(container.querySelector<HTMLElement>(".bt-sheet-text") as HTMLElement);
+    expect(text.getByText("Battle Value note").nextElementSibling?.textContent).toContain("Maximum Tech, Revised, p. 6");
+    cleanup();
+    const low = render(<RecordSheet record={hardened("standard")} catalog={catalog} />);
+    expect(low.container.querySelector("[data-testid=sheet-bv-note]")).toBeNull();
+  });
+});

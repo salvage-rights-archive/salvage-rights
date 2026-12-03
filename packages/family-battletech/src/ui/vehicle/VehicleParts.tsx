@@ -11,7 +11,7 @@ import { omniLinkOf } from "../../rules/omni-core";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import { turretFiguresOf } from "../../rules/vehicle/omni";
 import {
-  amplifierTons, armorLimit, armorLocations, armorPointsFor, armorTonsFor, assignedArmor, baseRating, crewOf, energyHeat, engineRating, engineSlots, engineWeight, flankMP, freeHeatSinks, isFusion, itemFacts, motiveRowOf, mountLocations, slotTally, structurePoints, structureTons, suspensionFactor,
+  amplifierTons, armorLimit, armorLocations, armorPointsFor, armorTonsFor, assignedArmor, baseRating, crewOf, playMovement, energyHeat, engineRating, engineSlots, engineWeight, freeHeatSinks, isFusion, itemFacts, motiveRowOf, mountLocations, slotTally, structurePoints, structureTons, suspensionFactor,
   vehicleLocationName,
 } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
@@ -207,6 +207,7 @@ export function EnginePanel({ record, onEdit, fixed = false }: PartProps) {
   const weight = engineWeight(record);
   const base = baseRating(record);
   const slots = engineSlots(record);
+  const move = playMovement(record);
   return (
     <section className="bt-panel" aria-labelledby="vehicle-engine">
       <h2 id="vehicle-engine">Engine</h2>
@@ -231,7 +232,9 @@ export function EnginePanel({ record, onEdit, fixed = false }: PartProps) {
       </div>
       <Readout
         lines={[
-          `Flank MP ${String(flankMP(record))}.`,
+          `Flank MP ${String(move.flank)}${move.boosted === undefined ? "" : ` (${String(move.boosted.flank)} boosted)`}.`,
+          move.cruise === record.cruise ? undefined : `Cruising MP ${String(move.cruise)} in play; the field above is what the engine is built for.`,
+          ...move.notes,
           rating === null ? "The book prints no suspension factor for this weight, so the engine cannot be worked out." : `Engine rating ${String(rating)}${base !== null && base !== rating ? ` (the formula gives ${num(base)}; the suspension factor is ${String(suspensionFactor(record))})` : ""}.`,
           weight === null ? undefined : `The engine weighs ${plural(weight, "ton")}.`,
           slots === 0 ? undefined : slots > 0 ? `The engine takes ${plural(slots, "item slot")}.` : `The engine gives ${plural(-slots, "extra item slot")}.`,

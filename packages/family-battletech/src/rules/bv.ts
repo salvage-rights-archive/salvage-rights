@@ -127,6 +127,10 @@ export interface BvResult {
   unvalued: Unvalued[];
   /** Items counted as 0 because the books say equipment in none of their BV tables counts as 0 (TO:AUE p. 192); under Battle Value 1, the items the tables mark as having no BV of their own. */
   zeroByRule: Unvalued[];
+  /** Battle Value 1 under an edition with Level Three rules, when one of them changes the figure: what the unit comes to at Level Two, and why that is the figure the book's unit tables print (Maximum Tech, Revised p. 6). */
+  levelThreeNote?: string;
+  /** The Level Two figure that note names. */
+  levelTwoTotal?: number;
   /** Battle Value 1 only: what was added to the final BV beyond the two ratings (the C3 network share, the Arrow IV and TAG points). */
   additions?: { label: string; points: number }[];
   /** Battle Value 1 only: the book and pages the figure is worked from, for the calculator's cite line. Absent under Battle Value 2, whose cite line the panel keeps. */

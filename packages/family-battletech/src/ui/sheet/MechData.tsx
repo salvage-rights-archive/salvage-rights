@@ -159,6 +159,11 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
         {` ${facts.battleValue} `}
         <tspan fontSize={MIN_SIZE}>{`(${facts.battleValueFrom})`}</tspan>
       </text>
+      {facts.battleValueNote !== undefined && (
+        <text x={x + rect.w - 24} y={y + rect.h - 22} fontSize={MIN_SIZE} fontStyle="italic" textAnchor="end" fill={INK} data-testid="sheet-bv-note" {...squeeze(`${facts.battleValueNote.short} (the book's tables)`, MIN_SIZE, 250)}>
+          {`${facts.battleValueNote.short} (the book's tables)`}
+        </text>
+      )}
       {facts.gothic?.searchlight === true && (
         <g data-searchlight="">
           <text x={x + rect.w - 188} y={y + rect.h - 24} fontSize={22} fontWeight={700} fill={INK}>

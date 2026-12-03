@@ -267,6 +267,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
         <p className="bt-hint" data-testid="bv-source-note">{`${printedBook ? "The sheet prints" : "mordel.net gives"} BV2 ${number(sourceBv)}, a different system, so it is not compared with the BV1 above.`}</p>
       )}
       {inferredBv && !(printedBook && compared !== undefined && compared !== bv.baseBv) && <p className="bt-hint">An item here has no printed Battle Value, so the figure is inferred.</p>}
+      {bv.levelThreeNote !== undefined && <p className="bt-hint" data-testid="bv-level-note">{bv.levelThreeNote}</p>}
       {incompleteBv && (
         <div className="bt-calc__incomplete">
           <p>{`Incomplete: ${plural(bv.unvalued.length, "item has", "items have")} no ${name} figure, so the total is at least this much.`}</p>

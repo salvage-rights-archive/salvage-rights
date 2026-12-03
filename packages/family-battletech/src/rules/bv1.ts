@@ -7,6 +7,7 @@ import {
   ARTEMIS_AMMO,
   BV1_BOOK,
   BV1_LEVEL_THREE,
+  BV1_LEVEL_THREE_ROWS,
   BV1_PAGES,
   C3,
   CASE_STEMS,
@@ -85,6 +86,14 @@ export function atLevelThree(record: { editionId: string; rulesLevel?: RulesLeve
   return atLevelThreeOf(rulesetOf(record.editionId), record.rulesLevel);
 }
 
+/** The note beside a Level Three figure that a Level Three rule changes: what the unit comes to at Level Two, which is what Maximum Tech's unit tables print for a unit already published (p. 6: the tables list "the battle values of all previously
+ * published 'Mechs and vehicles", and the worked examples show them reached by the Level Two method), and the pages of the rules that move this figure. Our words. */
+export function levelThreeNote(levelTwo: number, pages: Iterable<number>): string {
+  const listed = [...new Set(pages)].sort((a, b) => a - b);
+  const where = listed.length === 0 ? "" : `; the rules that change this figure are on ${listed.length === 1 ? "p." : "pp."} ${listed.join(", ")}`;
+  return `At Level Two this unit is ${levelTwo.toLocaleString("en-US")}. The book's unit tables leave Level Three adjustments out, so the figure printed for a published unit is the Level Two one (${BV1_LEVEL_THREE.book}, p. ${String(BV1_LEVEL_THREE.pages.levels)}${where}).`;
+}
+
 /** The ammunition BV a ton of a special round at Level Three (Maximum Tech p. 91): the round's multiplier on the figure of the weapon it feeds (`weaponIds` are the unit's weapons; `hasTag` whether the unit carries a
  * TAG, which the Semi-Guided round's x 6 needs), the LB-X cluster round at 0.75 of its weapon's, the Narc pods at their flat figure. Undefined for a round the table does not name, which the base tables value as before;
  * a string for a round whose weapon the unit does not settle (the reason it is left unvalued). */
@@ -127,7 +136,7 @@ interface W {
 }
 
 /** `assumeTag`: work the figure as if a TAG-equipped unit were on the unit's side, which is what a Semi-Guided round's x 6 needs (p. 91); the figure shown beside the plain one. */
-export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotSkills = { gunnery: 4, piloting: 5 }, options: { assumeTag?: boolean } = {}): BvResult {
+export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotSkills = { gunnery: 4, piloting: 5 }, options: { assumeTag?: boolean; levelTwo?: boolean } = {}): BvResult {
   const unvalued: Unvalued[] = [];
   const zeroByRule: Unvalued[] = [];
   const additions: { label: string; points: number }[] = [];
@@ -140,6 +149,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   const clan = record.techBase === "clan";
   const stealth = chassis.armorType === "stealth";
   const levelThree = atLevelThree(record);
+  let specialAmmoUsed = false;
   /** Whether the unit carries one of the Level Three items, at a level that has its rule. */
   const hasThree = (ids: string[]) => levelThree && has(ids);
 
@@ -327,6 +337,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     const special = levelThree ? specialAmmoBv(row, weapons.map((w) => w.item.row.id), hasTag) : undefined;
     if (typeof special === "number") {
       ammunition += special * binTons(tons);
+      specialAmmoUsed = true;
       continue;
     }
     if (typeof special === "string") {
@@ -426,12 +437,30 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   }
   const sum = defensiveRating + offensiveRating + additions.reduce((s, a) => s + a.points, 0);
   const baseBv = roundHalfUp(sum);
+  // The pages of the Level Three rules this unit is worked with: what changes the figure the book's unit tables print (p. 6), which are Level Two's.
+  const pagesUsed = new Set<number>();
+  if (levelThree) {
+    const rowsIds = BV1_LEVEL_THREE_ROWS.map((r) => r[0]);
+    const mech = L3.pages.mech;
+    const more = L3.pages.mechMore;
+    for (const [on, page] of [
+      [hardened, L3.pages.general], [supercharged, mech], [hidden, more], [record.levelThree?.armless === true, more], [hot, L3.movementHeat.enginePage], [allImproved, L3.movementHeat.improvedPage],
+      [own(DEFENSIVE.structureFactor, chassis.engine.type) === undefined && own(L3.engineMultipliers, chassis.engine.type) !== undefined && !["compact", "ice-low-tech", "large-ice"].includes(chassis.engine.type), mech],
+      [own(L3.structure, chassis.structure) !== undefined, more], [componentSlots > 0, more], [torso || ei || hasThree(L3.commandConsoleIds) || chassis.cockpit === "small", mech], [chassis.gyro === "heavy-duty", more],
+      [pods > 0, more], [items.some((i) => L3.caseIi.ids.includes(i.row.id)), more], [multiTrac || hasThree(L3.variableRange.ids), mech], [hasThree(L3.artemisV.ids), L3.pages.rows], [pairedWith.size > 0, L3.pages.rows],
+      [weapons.some((w) => rowsIds.includes(w.item.row.id)), L3.pages.rows], [nullHeat > 0, more], [additions.some((a) => a.label.startsWith("Jump pack") || a.label.startsWith("Hand-held")), more], [specialAmmoUsed, mech],
+    ] as [boolean, number][]) if (on) pagesUsed.add(page);
+  }
   // The skill multiplier comes last and is applied to the rounded Battle Value (our reading of p. 158: the multiplier follows "all other modifiers", the rounding is p. 154's).
   // A small or torso-mounted cockpit uses the Piloting Skill 1 higher, enhanced imaging 1 lower (Maximum Tech p. 91).
   const pilotingShift = (levelThree && chassis.cockpit === "small" ? L3.cockpits.smallPiloting : 0) + (torso ? L3.cockpits.torsoPiloting : 0) + (ei ? L3.cockpits.eiPiloting : 0);
   const multiplier = skillMultiplier1(pilotingShift === 0 ? pilot : { ...pilot, piloting: pilot.piloting + pilotingShift });
+  const total = roundHalfUp(baseBv * multiplier);
+  // The same unit at Level Two, where none of these rules applies: that is the figure the book's unit tables print for it, and the one the note names when the two differ.
+  const levelTwo = levelThree && options.levelTwo !== true ? battleValue1({ ...record, rulesLevel: rulesetOf(record.editionId).levels[0] ?? "standard" }, catalog, pilot, { levelTwo: true }).total : total;
   return {
-    total: roundHalfUp(baseBv * multiplier),
+    total,
+    ...(levelTwo === total ? {} : { levelThreeNote: levelThreeNote(levelTwo, pagesUsed), levelTwoTotal: levelTwo }),
     baseBv,
     pilot,
     skillMultiplier: multiplier,

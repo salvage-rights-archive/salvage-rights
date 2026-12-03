@@ -143,3 +143,21 @@ describe("a Semi-Guided round counts 6 only with a TAG-equipped unit on the side
     expect(withTag.zeroByRule.filter((z) => z.name.toLowerCase().includes("semi-guided") && z.why.includes("TAG-equipped")).length).toBe(0);
   });
 });
+
+describe("the book's unit tables print Level Two figures, and a Level Three figure says so (p. 6, T17)", () => {
+  const hardened = (rulesLevel: "standard" | "experimental") => withChassis({ armorType: "hardened" }, base({ rulesLevel }));
+  it("names the Level Two figure, the page of Maximum Tech's level text and the page of the rule that moves the figure, when a Level Three rule changes it", () => {
+    const high = bv(hardened("experimental"));
+    const low = bv(hardened("standard"));
+    expect(high.total).not.toBe(low.total);
+    expect(high.levelThreeNote).toContain(`At Level Two this unit is ${low.total.toLocaleString("en-US")}`);
+    expect(high.levelThreeNote).toContain("Maximum Tech, Revised, p. 6");
+    expect(high.levelThreeNote).toContain("p. 90");
+  });
+  it("says nothing at Level Two, or when no Level Three rule moves the figure", () => {
+    expect(bv(hardened("standard")).levelThreeNote).toBeUndefined();
+    expect(bv(base()).levelThreeNote).toBeUndefined();
+    // A Level Three item with no rule of its own leaves the figure where Level Two has it.
+    expect(bv(base({ mounts: [at("long-range-targeting-is", "HD")] })).levelThreeNote).toBeUndefined();
+  });
+});
