@@ -177,8 +177,8 @@ describe("targeting (p. 91)", () => {
 });
 
 describe("what Maximum Tech gives no rule for", () => {
-  it("counts 0 and says p. 90 gives it none: the coolant pod's own value", () => {
-    const result = bv(base({ mounts: [at("coolant-pod-is", "LT", 5)] }));
+  it("counts 0 and says p. 90 gives it none: the long-range targeting system has no rule (the coolant pod has one, p. 92, and is counted in the heat figure)", () => {
+    const result = bv(base({ mounts: [at("long-range-targeting-is", "HD", 5)] }));
     expect(result.zeroByRule.some((z) => /no significant effect/.test(z.why) && /p\. 90/.test(z.why))).toBe(true);
     expect(result.unvalued).toEqual([]);
   });
