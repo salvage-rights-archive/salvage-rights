@@ -67,7 +67,7 @@ export interface EditionProtoRules {
    * (p. 124): our reading, so the ProtoMech's unspent weight is an error as the 'Mech's is. */
   pages: { chassis: number; cockpit: number; engine: number; jump: number; armor: number; locations: number; torsoWeight: number; mainGun: number; rear: number; heat: number; launchers: number; ammo: number; weight: number };
   /** The ProtoMech Ammunition Weights Table (p. 126) rows that name a Clan weapon, by catalog id: the kilograms a shot weighs are the figure of `PROTO_AMMO_KG` for the same id (equal to TechManual's). The
-   * table's AC/2 and AC/5 are read as the Ultra AC/2 and Ultra AC/5, the only Clan autocannon of those sizes (our reading). A weapon not listed weighs its ammunition as the same ammunition weighs for
+   * table's first column names ammunition classes, so its AC/2 and AC/5 are read as every Clan autocannon of those sizes, the Ultra and the LB-X (our reading of p. 126; both fit a ProtoMech's main gun). A weapon not listed weighs its ammunition as the same ammunition weighs for
    * other units, a ton over the shots a ton (the page says its weights are rounded for ease and may differ from the same ammunition's in other units), and is worked out from the catalog. */
   ammoRows: string[];
   /** The kilograms one missile weighs, by launcher kind (`PROTO_LAUNCHERS` key): the table's LRM is 25 kg for 3 missiles, the SRM 10 a missile. The Streak SRM is not on the table: read as the SRM's 10
@@ -242,7 +242,7 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
   protomech: {
     weight: { min: 2, max: 9 },
     pages: { chassis: 124, cockpit: 125, engine: 125, jump: 125, armor: 125, locations: 125, torsoWeight: 126, mainGun: 126, rear: 126, heat: 126, launchers: 126, ammo: 126, weight: 116 },
-    ammoRows: ["ams-clan", "heavy-machine-gun-clan", "light-machine-gun-clan", "machine-gun-clan", "narc-missile-beacon-clan", "ultra-ac-2-clan", "ultra-ac-5-clan"],
+    ammoRows: ["ams-clan", "heavy-machine-gun-clan", "light-machine-gun-clan", "machine-gun-clan", "narc-missile-beacon-clan", "ultra-ac-2-clan", "ultra-ac-5-clan", "lb-2-x-ac-clan", "lb-5-x-ac-clan"],
     missileKg: { lrm: 25 / 3, srm: 10, streak: 10 },
     barred: [
       { what: "CASE", stems: ["case"], page: 125 },
