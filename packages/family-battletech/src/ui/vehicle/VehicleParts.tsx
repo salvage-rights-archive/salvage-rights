@@ -315,6 +315,7 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
             const choices = facts.row === undefined ? [] : munitionChoices(record, catalog, facts.row, m.munition);
             const chosen = chosenMunition(facts.row, m.munition, catalog, record.editionId);
             const reload = reloadCost(chosen);
+            const size = facts.row?.amount;
             return (
               <li key={m.id} id={mountDomId(m.id)} tabIndex={-1} className="bt-row">
                 <span className="bt-row__text">
@@ -341,6 +342,21 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
                   )}
                   {facts.ammo && (
                     <NumberField id={`${mountDomId(m.id)}-tons`} label={`Tons of ${m.name || "ammunition"}`} value={m.amount ?? 1} min={0} onValid={(v) => { onEdit((d) => void (d.mounts.find((x) => x.id === m.id)!.amount = v ?? 1), `amount-${m.id}`); }} />
+                  )}
+                  {size !== undefined && !facts.ammo && (
+                    // An item sold by size (cargo space, in half tons): as the 'Mech editor sets it, the size the player chooses is the mount's amount.
+                    <NumberField
+                      id={`${mountDomId(m.id)}-size`}
+                      label={`Size of ${m.name || "item"} (${size.unit})`}
+                      value={m.amount ?? size.min}
+                      min={size.min}
+                      hint={`${num(size.min)} to ${size.max === undefined ? "any" : num(size.max)}, in steps of ${num(size.step)}.`}
+                      onValid={(v) => {
+                        const steps = v === null ? Number.NaN : v / size.step;
+                        if (v === null || v < size.min || (size.max !== undefined && v > size.max) || Math.abs(steps - Math.round(steps)) > 1e-9) return;
+                        onEdit((d) => void (d.mounts.find((x) => x.id === m.id)!.amount = v), `amount-${m.id}`);
+                      }}
+                    />
                   )}
                   <button type="button" className="bt-button bt-button--secondary" aria-label={`Replace ${m.name || "item"}`} onClick={() => { setPicking({ replace: m.id }); }}>Replace</button>
                   <button type="button" className="bt-button bt-button--secondary" aria-label={`Remove ${m.name || "item"}`} onClick={() => { onEdit((d) => void (d.mounts = d.mounts.filter((x) => x.id !== m.id))); }}>Remove</button>
