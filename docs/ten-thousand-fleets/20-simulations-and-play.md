@@ -73,6 +73,7 @@ between years of practice and none.
 | Test a loadout before touching the hangar | "a lot less time consuming to test out a different weapons loadout in a sim… before ever picking a wrench up" | 48 |
 | Oppose cadets with cadets, or with scripted enemies | "Pairs or teams of cadets were set against simulated opponents, or even against each other" | 62 |
 | Throw any threat the Imperium might meet | New combat data from the **LeShaii front** arrives "seemingly every week or two", and DeVault and Skuld run the class against **Singularity mechs, xenobeasts, pirates with jury-rigged guns on out-of-date mechs, and a rebellious duke's personal guard** — the duke left deliberately vague, his machines painted in colours matching no existing noble family | 79 |
+| Score a scenario by the civilians saved, not the units kept | The applied-tactics final (ch. 80) converts the percentage of New Toledo's population evacuated straight into the grade — 6,700 people to the point, 435,500 for the lowest pass — and awards nothing for the city or the force. Arc spends every mech and two hundred and fifty soldiers to reach 92 per cent, and the exam calls it a 92 | 80 |
 | Referee the rules | Skuld refuses a loadout change that would give an unfair advantage; grants it once the default scenario is beaten | 56 |
 | End itself on a condition | "The simulation has determined that we are taking on water… Simulation ending" | 73 |
 | Zero-g, low-g and drop scenarios | Chel at "just under one sixth of a g"; simulated air drops with detachable thruster packs | 48, 58 |

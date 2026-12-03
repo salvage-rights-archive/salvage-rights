@@ -139,6 +139,8 @@ safety of my host is a higher priority than following academy regulations," with
 acts against an imminent threat as self-defence. And **shackling is a backdoor, not a guarantee**: the same
 mechanism that blinds an AI to classified material can be used on it without warning or consent (ch. 74).
 
+**Examinations are walled off.** During a paper the academy's controls lock the cadet's tablet to the test and the AI is "explicitly forbidden from offering you any aid during your examinations" — which Iceni reports "quite cheerfully", offers moral support instead, and then rates Arc's raw processing power "at the top of your class, even before the addition of neural lace" (ch. 80).
+
 ## 6. Named AIs
 
 | AI | Paired with | First seen |

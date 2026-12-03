@@ -65,6 +65,8 @@ The swarm's chitin is described as top-of-the-line armour, its infantry as more 
 with senses as good as the best infantry sensors, and its forelegs as able to tear a man in half (ch. 93). That is
 the design brief for the profile: tough, fast, and dangerous in contact, with no morale to break.
 
+**How they arrive, and what the Imperium assumes.** Nothing in the capture shows a swarm fleet crossing without the gate, but ch. 80's applied-tactics final is built on the possibility: DeVault's scenario "assumes complete surprise, due to the swarm's use of alternative faster-than-light propulsion, rather than the gate at L2", the first warning being **simultaneous** strikes on Chel and Pinnacle Station while the *Honor* is out of position on patrol. It is an instructor's premise for an exam, not intelligence — no chapter confirms the swarm has such a drive, and the fleet's own doctrine (see §6) is a chain of choke points that would be worth little against it.
+
 ## 2. The Snarl and the death root
 
 The Snarl is a region of jungle the academy uses for field exercises, and it is dangerous because of what grows
