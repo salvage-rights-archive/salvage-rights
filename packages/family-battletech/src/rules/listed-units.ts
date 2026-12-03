@@ -1,7 +1,8 @@
 // Infantry and battle armor under an edition whose book offers fixed entries instead of construction (BattleTech Master Rules, Revised Edition, printed pp. 61-73, 150, 155): which entry a record
 // names, what an entry deals, costs and is worth, and the check of the choice. The records keep their one shape; they carry the choice in `listed` and every reader here, the screens, the sheets,
 // the cost and the Battle Value read the entry, never the construction fields (which are filled only when the unit is copied to an edition that builds: rules/copy-edition.ts).
-import { BV1_UNITS, SKILL_MULTIPLIER, TAG_ARROW } from "../data/bv1";
+import { BV1_LEVEL_THREE, BV1_UNITS, SKILL_MULTIPLIER, TAG_ARROW } from "../data/bv1";
+import { bv1Entry } from "../data/bv1";
 import type { EditionCost } from "../data/cost-master-rules";
 import { listedLevel, listedUnits, reachesListed, rulesetOf } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
@@ -98,6 +99,10 @@ export interface ListedBv {
   skill: number;
   cites: { book: string; page: number }[];
   unvalued?: string;
+  /** What Level Three's special equipment added to the platoon's printed figure, line by line (Maximum Tech p. 93): the figure above includes it. */
+  additions?: { label: string; points: number }[];
+  /** A platoon's share for each of its squads: its figure over its squads, up (Maximum Tech p. 93); only at Level Three, where the page prints it. */
+  perSquad?: { squads: number; bv: number };
   /** Our own words on how the figure is read where the book leaves a point open or adds to it elsewhere: a Clan platoon's unscaled figure (p. 156), the 200 of the Arrow IV and TAG rule (pp. 157-158). Empty when there is none. */
   notes: string[];
 }
@@ -198,17 +203,39 @@ export function listedSuitCost(record: BaRecord, units: EditionUnits, cost: Edit
 const skillOf = (gunnery: number): number => skillMultiplier1({ gunnery, piloting: BV1_UNITS.skillColumn });
 const bvCites = (book: string): { book: string; page: number }[] => [{ book, page: BV1_UNITS.page }, { book, page: 158 }];
 
-/** A platoon's Battle Value 1: the printed figure for its type and training, times the skill multiplier at the record's Gunnery (the Piloting column is 5 for infantry, p. 158), rounded once. */
+/** A platoon's Battle Value 1: the printed figure for its type and training (Maximum Tech's table for a Level Three type), with the special equipment's additions (p. 93: added to the platoon's figure before the skill), times the
+ * skill multiplier at the record's Gunnery (the Piloting column is 5 for infantry, p. 158), rounded once. */
 export function listedInfantryBv1(record: InfantryRecord, units: EditionUnits): ListedBv {
-  const book = rulesetOf(record.editionId).rules?.book ?? "";
+  const ruleset = rulesetOf(record.editionId);
+  const book = ruleset.rules?.book ?? "";
   const entry = record.listed === undefined ? undefined : platoonEntriesOf(units).find((e) => e.id === record.listed?.entry);
-  const row = entry === undefined ? undefined : BV1_UNITS.platoons[entry.id];
+  const isLevelThree = entry !== undefined && !units.platoons.entries.includes(entry);
+  const row = entry === undefined ? undefined : isLevelThree ? BV1_LEVEL_THREE.units.platoons[entry.id] : BV1_UNITS.platoons[entry.id];
   const base = row === undefined ? undefined : record.antiMech ? row.antiMech : row.bv;
   const troopers = entry === undefined ? 0 : entry.troopers[record.techBase];
   const skill = skillOf(record.skills.gunnery);
   // Our reading of p. 156: the book scales only a battle armor Point or squad to the troopers present (its example is a Clan Point), so the 25-man Clan platoon of p. 61 is valued at the printed figure, unscaled.
   const notes = record.techBase === "clan" && base !== undefined ? ["A Clan platoon of 25 is valued at the printed figure, unscaled (our reading of p. 156, which scales only a battle armor Point or squad)."] : [];
-  return { bv: base === undefined ? undefined : roundHalfUp(base * skill), base, troopers, standard: troopers, skill, cites: bvCites(book), notes };
+  const cites = isLevelThree || (record.listed?.options?.length ?? 0) > 0 ? [...bvCites(book), { book: BV1_LEVEL_THREE.book, page: BV1_LEVEL_THREE.units.page }] : bvCites(book);
+  const unvalued = entry !== undefined && base === undefined && record.antiMech && row !== undefined ? `the book prints no anti-'Mech trained figure for the ${platoonName(entry)}` : undefined;
+  if (base === undefined) return { bv: undefined, base, troopers, standard: troopers, skill, cites, notes, ...(unvalued === undefined ? {} : { unvalued }) };
+  // The special equipment (Maximum Tech p. 93): +1 each for camo suits, ECM suits, Narc launchers (a launcher), paratroops, submersible units and TAG, +14 for heavy armor, and a field gun's weapon at its own figure.
+  const additions: { label: string; points: number }[] = [];
+  for (const o of carriedOf(record, units, entry?.motive ?? "foot")) {
+    if (o.bv === "field-gun") {
+      const gun = record.fieldGun.weapon === null ? undefined : bv1Entry(record.fieldGun.weapon);
+      if (gun !== undefined && record.fieldGun.count > 0) additions.push({ label: `Field guns: ${String(record.fieldGun.count)} at ${String(gun.bv)}, no ammunition`, points: gun.bv * record.fieldGun.count });
+    } else if ("plus" in o.bv) additions.push({ label: o.name, points: o.bv.plus });
+    else additions.push({ label: `${o.name}: ${String(narcCount(record))} at ${String(o.bv.perLauncher)}`, points: o.bv.perLauncher * narcCount(record) });
+  }
+  const raw = base + additions.reduce((sum, a) => sum + a.points, 0);
+  const total = roundHalfUp(raw * skill);
+  const levelThree = units.levelThree !== undefined && reachesListed("part", `platoon:${units.levelThree.platoons[0]?.id ?? ""}`, ruleset, record.rulesLevel);
+  return {
+    bv: total, base, troopers, standard: troopers, skill, cites, notes,
+    ...(additions.length > 0 ? { additions } : {}),
+    ...(levelThree && record.squads > 0 ? { perSquad: { squads: record.squads, bv: Math.ceil(total / record.squads - 1e-9) } } : {}),
+  };
 }
 
 /** A suit unit's Battle Value 1: the printed figure for its suit and weapon set, scaled in proportion to the troopers present (p. 156), times the skill multiplier, rounded once (p. 152). */
@@ -226,7 +253,10 @@ export function listedSuitBv1(record: BaRecord, units: EditionUnits): ListedBv {
   // Note A of pp. 157 and 158 adds 200 to the final Battle Value of any battlefield unit with a TAG whose fighting group has an Arrow IV with homing missiles. It depends on the rest of the force, which a record does not
   // hold, so it is a note, as for a ProtoMech, and not part of the figure. The pages do not leave battle armor out: our reading is that a suit with a TAG counts.
   const notes = option.tag === true ? [`Carries a TAG: ${String(TAG_ARROW.points)} is added to its final Battle Value when it or its fighting group has an Arrow IV with homing missiles (our reading of pp. ${String(TAG_ARROW.page)} and ${String(TAG_ARROW.lightTagPage)}, which do not leave battle armor out). The figure above does not include it.`] : [];
-  return { ...empty, bv: roundHalfUp(((row.bv / suit.troopers) * record.troopers) * skill), base: row.bv, notes };
+  // Submersible battle armor adds 1, with the infantry equipment's figures (Maximum Tech p. 93): our reading is that it is added to the figure scaled to the troopers present, before the skill multiplier.
+  const wet = carriedOf(record, units, "suit").reduce((sum, o) => sum + ("plus" in o.bv ? o.bv.plus : 0), 0);
+  const additions = wet > 0 ? [{ label: "Submersible", points: wet }] : undefined;
+  return { ...empty, bv: roundHalfUp(((row.bv / suit.troopers) * record.troopers + wet) * skill), base: row.bv, notes, ...(additions === undefined ? {} : { additions }), ...(wet > 0 ? { cites: [...empty.cites, { book: BV1_LEVEL_THREE.book, page: BV1_LEVEL_THREE.units.page }] } : {}) };
 }
 
 /** The check of a listed unit's choices: an entry the edition lists, and for a suit its tech base, its troopers and its weapon set; for a unit at Level Three, the types and special equipment of Maximum Tech and the level that

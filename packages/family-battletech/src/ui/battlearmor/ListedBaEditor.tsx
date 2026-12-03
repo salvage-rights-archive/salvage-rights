@@ -8,7 +8,7 @@ import { battleValue, unitCost } from "../../rules/battlearmor/bv";
 import { checkBa } from "../../rules/battlearmor/checks";
 import type { BaRecord } from "../../rules/battlearmor/record";
 import type { Catalog } from "../../rules/catalog";
-import { GUNNERY, listedPages, optionsOffered, suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
+import { GUNNERY, listedPages, listedSuitBv1, optionsOffered, suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
 import { NumberField, SelectField, TextField } from "../aero/fields";
 import CopyAction, { CopyNotes } from "../editor/CopyAction";
 import LevelSelect from "../editor/LevelSelect";
@@ -40,6 +40,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
   const findings = useMemo(() => checkBa(record, catalog), [record, catalog]);
   const cost = useMemo(() => unitCost(record, catalog), [record, catalog]);
   const bv = useMemo(() => battleValue(record, catalog), [record, catalog]);
+  const listedBv = useMemo(() => (listedUnits(rulesetOf(record.editionId)) === undefined ? undefined : listedSuitBv1(record, listedUnits(rulesetOf(record.editionId))!)), [record]);
   const title = `${record.name.chassis} ${record.name.model}`.trim();
   const bases = ruleset.techBases.filter((b) => b !== "mixed");
   if (!units || !pages) return null;
@@ -49,6 +50,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
   const suitsOf = (base: string) => units.suits.entries.filter((s) => s.techBase === base || s.id === record.listed?.entry);
   const groups = [{ label: record.techBase === "clan" ? "Clan suits" : "Inner Sphere suits", options: suitsOf(record.techBase).map((s) => ({ value: s.id, label: s.name })) }];
   const label = bvLabel(record.editionId, "battlearmor");
+  const bvCite = listedBv?.cites.some((c) => c.book === units.levelThree?.book) === true ? `${units.levelThree?.book ?? ""}, ${page(93)}` : page(pages.bv);
   const costCite = cost.cite !== undefined && cost.cite.book !== ruleset.rules?.book ? `${cost.cite.book}, ${page(cost.cite.page)}` : page(pages.cost);
   // The special equipment of Level Three a suit may have (submersible, Maximum Tech p. 42) from the level that lists it; what the record already holds stays.
   const three = units.levelThree;
@@ -99,7 +101,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
                   <li key={`${line.name}-${String(line.count)}`}>{`${line.count > 1 ? `${String(line.count)} x ` : ""}${line.name}: damage ${line.damage}${line.range === "" ? "" : `, range ${line.range}`}${line.page === undefined ? "" : ` (${page(line.page)})`}`}</li>
                 ))}
                 <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${costCite})`}</li>
-                <li>{bv.unvalued.length > 0 ? `${label}: the book prints none.` : `${label} ${String(bv.total)} (${page(pages.bv)})`}</li>
+                <li>{bv.unvalued.length > 0 ? `${label}: the book prints none.` : `${label} ${String(bv.total)} (${bvCite})`}</li>
                 {suit.notes.map((note) => (
                   <li key={note.text} className="bt-readout__note">{`${note.text} (${page(note.page)})`}</li>
                 ))}
