@@ -402,6 +402,12 @@ describe("fromMordel: IndustrialMechs (unit type im)", () => {
     expect(unitCost(record, catalog).lines.find((l) => l.label === "Armored Component")?.cost).toBe(6 * 150_000);
   });
 
+  it("reads Mordel's plain Actuator Enhancement System in a leg as the leg one (700 x tons), and in an arm as the arm one (500 x tons)", () => {
+    const { record } = imported(withEquipment([entry(1, "Actuator Enhancement System", "LL", { slots: 2 }), entry(2, "Actuator Enhancement System", "RL", { slots: 2 }), entry(3, "Actuator Enhancement System", "LA", { slots: 2 })]));
+    expect(record.mounts.filter((m) => m.name === "Actuator Enhancement System").map((m) => [m.location, m.equipmentId])).toEqual([["LL", "aes-leg-is"], ["RL", "aes-leg-is"], ["LA", "aes-arm-is"]]);
+    expect(unitCost(record, catalog).lines.filter((l) => l.label.startsWith("Actuator Enhancement")).map((l) => l.cost)).toEqual([700 * 50, 700 * 50, 500 * 50]);
+  });
+
   it("knows Mordel's RISC Super-Cooled Myomer: no note about an unknown myomer, and the musculature priced at 10,000 a ton", () => {
     const { record, notes } = imported(mordelWith(mordelBiped(), { myomer: { type: "RISC Super-Cooled Myomer", technology: "Inner Sphere" } }));
     expect(record.chassis.myomer).toBe("super-cooled");

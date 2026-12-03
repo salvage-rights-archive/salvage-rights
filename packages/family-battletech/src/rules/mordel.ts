@@ -474,6 +474,8 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
         note(`Mordel calls ${name} ${tech === "clan" ? "Clan" : "Inner Sphere"}, and the books print it for ${other === "clan" ? "Clan" : "Inner Sphere"} technology only; it was read as that.`);
       }
     }
+    // Mordel names the arm and the leg Actuator Enhancement System alike; the table's plain name is the arm one, so in a leg it is the leg one.
+    if (row?.id.startsWith("aes-arm") && loc !== undefined && /^(LL|RL|FLL|FRL|RLL|RRL)$/.test(loc)) row = catalog.byId(row.id.replace("aes-arm", "aes-leg")) ?? row;
     if (!row) note(why ?? `${name} is not in our equipment table.`);
     const mount: Mount = { id: `mount-${index + 1}`, equipmentId: row?.id ?? null, name, techBase: mountTech, location: loc ?? null, slot: null };
     // An item that is not in the table keeps the slots Mordel gave it; one with no id and no location takes none.
