@@ -266,10 +266,14 @@ const equipmentCheck: VehicleCheck = {
         }
         const facts = itemFacts(m, record, catalog);
         // A bin of at least a ton is TechManual's rule; the book asks a ton for each kind of weapon in all, which the minimum-ammunition check below says (p. 120).
-        if (facts.ammo && !edition) {
+        if (facts.ammo) {
           const small = SMALL_BIN.test(row.id.replace(/^ammo-/, ""));
           const least = small ? VEHICLE_RULES.ammo.smallMinTons : VEHICLE_RULES.ammo.minTons;
-          if ((facts.tons ?? 0) < least) out.push(finding("equipment", "error", `${name} is a bin of ${tons(facts.tons ?? 0)}; a bin of this ammunition is at least ${tons(least)}.`, { where: at, cite: VEHICLE_RULES.ammo.cite, rule: "equipment-ammo" }));
+          const lot = edition === undefined ? undefined : small ? edition.rules.ammoLot.machineGunTons : edition.rules.ammoLot.tons;
+          // The book sells ammunition by the ton, machine gun ammunition by the half ton (p. 120); the book's own minimum is the check below.
+          if (lot !== undefined) {
+            if (!Number.isInteger(tidy((facts.tons ?? 0) / lot))) out.push(finding("equipment", "error", `${name} is a bin of ${tons(facts.tons ?? 0)}; the book sells ${small ? "machine gun ammunition by the half ton" : "this ammunition by the ton"}.`, { where: at, cite: VEHICLE_RULES.ammo.cite, rule: "equipment-ammo" }));
+          } else if ((facts.tons ?? 0) < least) out.push(finding("equipment", "error", `${name} is a bin of ${tons(facts.tons ?? 0)}; a bin of this ammunition is at least ${tons(least)}.`, { where: at, cite: VEHICLE_RULES.ammo.cite, rule: "equipment-ammo" }));
         }
         if (m.location === "body" && facts.weapon) out.push(finding("equipment", "error", `${name} is a weapon in the body, which has no firing arc; put it in a side, the rear, the front or the turret.`, { where: at, cite: tm(107), rule: "equipment-place" }));
       }
@@ -398,7 +402,8 @@ const minimumAmmoCheck: VehicleCheck = {
   id: "minimum-ammo",
   run({ record, catalog }) {
     const edition = bookOf(record);
-    if (!edition) return [];
+    // An OmniVehicle's base is not a unit and its ammunition goes in pods (pp. 120, 129), as the 'Mech check reads it.
+    if (!edition || omniLinkOf(record.omni)?.isBase === true) return [];
     const weapons: AmmoWeapon[] = [];
     const bins: AmmoBin[] = [];
     for (const m of record.mounts) {

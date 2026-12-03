@@ -127,6 +127,15 @@ describe("a configuration's weight (p. 127: the weights may not fall short, and 
   });
 });
 
+describe("minimum ammunition and an OmniVehicle's base (pp. 120 and 129)", () => {
+  it("asks nothing of the base, whose ammunition goes in pods, and still asks a configuration", () => {
+    const chassis = chassisOf(MR);
+    // The fixed machine gun has no bin: the base is not a unit, so it is not asked; the Prime is.
+    expect(said(vehicleOmni.resolve(chassis, BASE)!, "minimum-ammo")).toEqual([]);
+    expect(said(primeOf(chassis), "minimum-ammo", "error")).toHaveLength(1);
+  });
+});
+
 describe("pod heat sinks (our reading of p. 126, where heat sinks are no item; p. 129's slot rule is written for 'Mechs)", () => {
   it("add to the base's and take no item", () => {
     const chassis = chassisOf(MR);

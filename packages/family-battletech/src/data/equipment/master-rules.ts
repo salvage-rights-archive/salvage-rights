@@ -96,6 +96,7 @@ export const MASTER_RULES_REVISED_LIST: readonly (readonly [id: string, page: nu
  * prints no table row for it, so it is a vehicle's alone (`MASTER_RULES_REVISED_ROWS`), and the plain cargo row of each base is the one listed; the insulated and liquid kinds are a later book's. */
 export const MASTER_RULES_REVISED_VEHICLE_LIST: readonly (readonly [id: string, page: number])[] = page(135, ["cargo-standard-is", "cargo-standard-clan"]);
 
+const CARGO_SIZE = { unit: "tons", min: 0.1, step: 0.1 };
 const ADD_VEHICLE: EditionRowChange = { addUnits: ["vehicle"] };
 /** An item that counts as one item of a vehicle's item limit whatever the 'Mech table's slots are (p. 126: each weapon and each piece of special equipment is one item). */
 const ONE_ITEM: EditionRowChange = { addUnits: ["vehicle"], by: { vehicle: { slots: 1 } } };
@@ -125,5 +126,6 @@ export const MASTER_RULES_REVISED_ROWS: Record<string, EditionRowChange> = {
   // The A-pods: BattleMech legs only (p. 131), though the Inner Sphere row lists vehicles for a current book.
   "a-pods-is": { removeUnits: ["vehicle"] },
   // Cargo: a vehicle's, not a BattleMech's (p. 135).
-  "cargo-standard-is": { removeUnits: ["mech", "industrialmech"] }, "cargo-standard-clan": { removeUnits: ["mech", "industrialmech"] },
+  // Any tonnage may be set aside (p. 127 allows any, p. 135 states no lot) and power amplifiers come in tenths (p. 128), so a vehicle reaches its exact tonnage only in steps of a tenth (our reading).
+  "cargo-standard-is": { removeUnits: ["mech", "industrialmech"], amount: CARGO_SIZE }, "cargo-standard-clan": { removeUnits: ["mech", "industrialmech"], amount: CARGO_SIZE },
 };
