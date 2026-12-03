@@ -257,6 +257,49 @@ export const BV1_LEVEL_THREE = {
   jumpPack: { stem: "jump-pack", perMp: 5, tonsPerJet: [{ upTo: 55, tons: 0.5 }, { upTo: 85, tons: 1 }, { upTo: Infinity, tons: 2 }] },
   /** What the unit's figure leaves to its side: the satellite uplink and the command console, 200 each, once for a side (p. 91). */
   sideBonus: { uplinkIds: ["enhanced-satellite-uplink-is", "enhanced-satellite-uplink-clan"], uplinkStem: "enhanced-satellite-uplink", consoleStem: "cockpit-command-console", uplink: 200, commandConsole: 200 },
+  /** Special ammunition (p. 91): each round's multiplier, the launcher families it feeds (a round's weapon is the one of those on the unit, as the Artemis-capable round's is), and whether it counts only with a TAG-equipped
+   * unit on the side (the Semi-Guided round: otherwise the standard value, x 1). The LB-X cluster round is the weapon's own round at 0.75. The Narc pods print a flat BV a ton. Our reading of what the multipliers multiply:
+   * the table does not say; it is the ammunition BV a ton of the weapon the round feeds. */
+  ammo: {
+    page: 91,
+    rounds: [
+      { stem: "ammo-armor-piercing", factor: 6, feeds: ["ac"] },
+      { stem: "ammo-caseless-ac", factor: 1, feeds: ["ac"] },
+      { stem: "ammo-flechette", factor: 0.5, feeds: ["ac"] },
+      { stem: "ammo-tracer-ac", factor: 1, feeds: ["ac"] },
+      { stem: "ammo-flare-lrm", factor: 0.05, feeds: ["lrm"] },
+      { stem: "ammo-fragmentation", factor: 0.5, feeds: ["lrm", "srm", "mml"] },
+      { stem: "ammo-heat-seeking-lrm", factor: 1, feeds: ["lrm", "mml"] },
+      { stem: "ammo-heat-seeking-srm", factor: 1, feeds: ["srm", "mml"] },
+      { stem: "ammo-incendiary-lrm", factor: 1, feeds: ["lrm", "mml"] },
+      { stem: "ammo-semi-guided", factor: 6, feeds: ["lrm"], tag: true },
+      { stem: "ammo-smoke-lrm", factor: 1, feeds: ["lrm", "mml"] },
+      { stem: "ammo-smoke-srm", factor: 1, feeds: ["srm", "mml"] },
+      { stem: "ammo-swarm-i", factor: 1.5, feeds: ["lrm"] },
+    ] as readonly { stem: string; factor: number; feeds: readonly string[]; tag?: true }[],
+    lbxCluster: 0.75,
+    narcPods: { "ammo-narc-explosive": 4, "ammo-bola-narc-pods": 1 } as Record<string, number>,
+  },
+  /** A combat vehicle's additions (p. 92, "conventional vehicles only"): +2 on the Base Weapon Rating for each additional crew member and +10 for a VTOL's mast mount; +10 (bulldozer), +30 (minesweeper) and +15 for each
+   * coolant system on the base Defensive Battle Rating; +5, +10 or +20 for a light, medium or heavy bridge on the Defensive Battle Rating after the factors; +0.1 (amphibious) and +0.05 (dune buggy, snowmobile) on the Vehicle Type
+   * Modifier; the jump MP to the flank MP for the speed factor. The mobile HQ's 100 (3 to 6 tons) or 200 (7 or more) belongs to its side, once (p. 92). By catalog id stem. */
+  vehicle: {
+    page: 92,
+    crew: { stem: "additional-crew", baseWeapon: 2 },
+    mastMount: { stem: "vtol-mast-mount", baseWeapon: 10 },
+    baseDefensive: { bulldozer: 10, minesweeper: 30, "coolant-system": 15 } as Record<string, number>,
+    bridge: { "bridgelayer-light": 5, "bridgelayer-medium": 10, "bridgelayer-heavy": 20 } as Record<string, number>,
+    typeModifier: { "amphibious-equipment": 0.1, "dune-buggy-equipment": 0.05, "snowmobile-equipment": 0.05 } as Record<string, number>,
+    jumpStem: "vehicle-jump-jets",
+    hq: { stem: "mobile-hq", field: 100, mobile: 200 },
+    /** Level Three items of a vehicle that carry no rule of their own: no significant effect (p. 90). The supercharger and the VTOL jet booster are worded for a 'Mech's Running MP (p. 91), which a vehicle has none of (our reading). */
+    noEffect: ["mash-core-unit", "mash-added-theater", "drone-carrier-package", "drone-remote-equipment", "drone-sensor-equipment", "supercharger", "vtol-jet-booster", "case-ii", "coolant-pod", "compact-heat-sink", "laser-heat-sink"],
+  },
+  /** The Level 3 Infantry Battle Values Table and the LRM Infantry Battle Values Table (p. 93): the engineers 42, or 63 trained against 'Mechs, and the LRM platoons (one figure each: the page prints none for anti-'Mech training). */
+  units: {
+    page: 93,
+    platoons: { "motorized-engineers": { bv: 42, antiMech: 63 }, "foot-lrm": { bv: 56 }, "motorized-lrm": { bv: 75 }, "jump-lrm": { bv: 87 } } as Record<string, { bv: number; antiMech?: number }>,
+  },
 };
 
 /** The weapon and equipment rows of Maximum Tech's table (p. 90), by full catalog id: [id, item BV, ammunition BV a ton, single-shot BV]. A row printed with a slash prints the item BV and the single-shot BV. */

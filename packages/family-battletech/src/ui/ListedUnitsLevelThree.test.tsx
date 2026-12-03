@@ -130,6 +130,26 @@ describe("special equipment on a platoon at Level Three", () => {
     expect(shown).toContain("Range modifiers by hex, 0 to 12: +8, +6, +4, +2, 0, 0, 0, +2, +2, +2, +4, +4, +5 (Maximum Tech, Revised, p. 40)");
     expect(shown).toContain("Cost 2,800,000 C-bills (Maximum Tech, Revised, p. 89)");
   });
+  it("values a platoon with the tables of Maximum Tech's p. 93, shows what the equipment added and the squad's share", async () => {
+    const user = userEvent.setup();
+    await saveInfantry(platoonUnit("jump-lrm"));
+    openInfantry("i1");
+    await byId("field-listed");
+    expect(figures("Platoon figures")).toContain("BV1 87 (Maximum Tech, Revised, p. 93)");
+    // 87 over the platoon's 3 squads is 29.
+    expect(figures("Platoon figures")).toContain("A squad: 29 (the platoon's figure over its 3 squads, up; Maximum Tech, Revised, p. 93)");
+    await user.selectOptions(await byId("field-listed"), "foot-rifle");
+    expect(figures("Platoon figures")).toContain("BV1 23 (p. 155)");
+    await user.click(screen.getByRole("checkbox", { name: /^ECM suits/ }));
+    expect(figures("Platoon figures")).toContain("BV1 24 (Maximum Tech, Revised, p. 93)");
+    expect(figures("Platoon figures")).toContain("Includes ECM suits +1");
+  });
+  it("says an LRM platoon trained against 'Mechs has no printed Battle Value", async () => {
+    await saveInfantry(platoonUnit("foot-lrm", { antiMech: true }));
+    openInfantry("i1");
+    await byId("field-listed");
+    expect(figures("Platoon figures")).toContain("BV1: the book prints none.");
+  });
   it("keeps a Level Three type the record holds when the level is lowered, and says it needs Level Three", async () => {
     await saveInfantry(platoonUnit("foot-lrm", { rulesLevel: "standard" }));
     openInfantry("i1");
@@ -157,7 +177,9 @@ describe("the battle armor editor at Level Three", () => {
     await byId("field-listed");
     expect(figures("Suit figures")).toContain("Cost 2,400,000 C-bills (p. 150)");
     await user.click(await screen.findByRole("checkbox", { name: /^Submersible/ }));
-    expect(figures("Suit figures")).toContain("Cost 4,800,000 C-bills (Maximum Tech, Revised, p. 89)");  });
+    expect(figures("Suit figures")).toContain("Cost 4,800,000 C-bills (Maximum Tech, Revised, p. 89)");
+    expect(figures("Suit figures")).toContain("BV1 178 (Maximum Tech, Revised, p. 93)");
+  });
 });
 
 describe("the new-unit form under the edition", () => {

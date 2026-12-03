@@ -4,13 +4,14 @@
 import { useMemo, useRef } from "react";
 import { Link } from "react-router";
 import { bvLabel } from "../../data/editions";
+import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { FIELD_GUN_ID } from "../../data/infantry-tables";
 import { listedLevel, listedUnits, rulesetOf } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
 import { checkInfantry } from "../../rules/infantry/checks";
 import { infantryBv, infantryCost } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
-import { GUNNERY, listedPages, optionsOffered, platoonDamage, platoonEntriesOffered, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
+import { GUNNERY, listedInfantryBv1, listedPages, optionsOffered, platoonDamage, platoonEntriesOffered, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
 import { NumberField, SelectField, TextField } from "../aero/fields";
 import CopyAction, { CopyNotes } from "../editor/CopyAction";
 import LevelSelect from "../editor/LevelSelect";
@@ -41,6 +42,7 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
   const findings = useMemo(() => checkInfantry(record, catalog), [record, catalog]);
   const cost = useMemo(() => infantryCost(record, catalog), [record, catalog]);
   const bv = useMemo(() => infantryBv(record, catalog), [record, catalog]);
+  const listedBv = useMemo(() => (listedUnits(rulesetOf(record.editionId)) === undefined ? undefined : listedInfantryBv1(record, listedUnits(rulesetOf(record.editionId))!)), [record]);
   const title = `${record.name.chassis} ${record.name.model}`.trim();
   const bases = ruleset.techBases.filter((b) => b !== "mixed");
   if (!units || !pages) return null;
@@ -66,6 +68,8 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
   };
   const troopers = entry === undefined ? undefined : startingTroopers(entry, record.techBase);
   const label = bvLabel(record.editionId, "infantry");
+  const bvLevelThree = listedBv?.cites.some((c) => c.book === three?.book) === true;
+  const bvCite = bvLevelThree ? `${three?.book ?? ""}, ${page(BV1_LEVEL_THREE.units.page)}` : page(pages.bv);
   const costCite = cost.cite !== undefined && cost.cite.book !== ruleset.rules?.book ? `${cost.cite.book}, ${page(cost.cite.page)}` : page(pages.cost);
 
   return (
@@ -111,7 +115,11 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
                 <li>{`Range modifiers by hex, 0 to ${String(three.lrmRange.length - 1)}: ${three.lrmRange.map((n) => (n > 0 ? `+${String(n)}` : String(n))).join(", ")} (${here(`platoon:${entry.id}`)})`}</li>
               )}
               <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${costCite})`}</li>
-              <li>{bv.bv === undefined ? `${label}: the book prints none.` : `${label} ${String(bv.bv)} (${page(pages.bv)})`}</li>
+              <li>{bv.bv === undefined ? `${label}: the book prints none.` : `${label} ${String(bv.bv)} (${bvCite})`}</li>
+              {bv.bv !== undefined && listedBv?.additions !== undefined && <li className="bt-readout__note">{`Includes ${listedBv.additions.map((a) => `${a.label} +${String(a.points)}`).join(", ")}`}</li>}
+              {bv.bv !== undefined && listedBv?.perSquad !== undefined && (
+                <li>{`A squad: ${String(listedBv.perSquad.bv)} (the platoon's figure over its ${String(listedBv.perSquad.squads)} squads, up; ${three?.book ?? ""}, ${page(BV1_LEVEL_THREE.units.page)})`}</li>
+              )}
               {(bv.notes ?? []).map((note) => (
                 <li key={note} className="bt-readout__note">{note}</li>
               ))}

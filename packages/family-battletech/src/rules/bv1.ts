@@ -32,8 +32,10 @@ import {
   bv1Entry,
   launcherOfOneShot,
 } from "../data/bv1";
+import { reachesListed, rulesetOf } from "../data/rulesets";
+import type { RulesLevel } from "../data/chassis";
 import type { BvResult, PilotSkills, Unvalued, WeaponLine } from "./bv";
-import type { Catalog } from "./catalog";
+import type { Catalog, EquipmentRow } from "./catalog";
 import { armoredParts, armorTypeAt, armorTypesUsed, totalHeatSinks, walkMP } from "./mech";
 import type { LocationCode, MechRecord } from "./mech";
 import { equipmentItems, heatSinkCapacity, jumpMP as jumpJets, mascOf, own, roundHalfUp, stemOf, structureTotal, tidy, tsmOf } from "./walk";
@@ -58,18 +60,46 @@ export function skillMultiplier1(pilot: PilotSkills): number {
   return SKILL_MULTIPLIER.rows[clamp(pilot.gunnery)]?.[clamp(pilot.piloting)] ?? 1;
 }
 
-/** Artemis-capable ammunition is worth the per-ton figure of the launcher it feeds (p. 131, note B): the standard launchers of its families on the unit (`launcherIds`). When they differ, or
- * there is none, which launcher the bin feeds is not known, and the answer is the reason it stays unvalued. Both the 'Mech and the vehicle calculation read it. */
-export function artemisAmmoBv(feeds: readonly string[], launcherIds: readonly string[], unit = "'Mech"): number | string {
+/** The ammunition BV a ton of the weapon a round feeds, when the unit's weapons of the families it feeds (`weaponIds`) all give one figure; else the reason which weapon it feeds is not on the record. */
+function fedFigure(feeds: readonly string[], weaponIds: readonly string[], unit: string, page: number, noun = "weapon"): number | string {
   const figures = new Set<number>();
-  for (const id of launcherIds) {
+  for (const id of weaponIds) {
     const family = /^([a-z]+)-\d+-(is|clan)$/.exec(id)?.[1];
     const figure = family !== undefined && feeds.includes(family) ? bv1Entry(id)?.ammoBv : undefined;
     if (figure !== undefined) figures.add(figure);
   }
-  if (figures.size === 0) return `no launcher on this ${unit} for it to feed that the tables of ${BV1_BOOK} give an ammunition figure for (p. ${String(ARTEMIS_AMMO.page)})`;
-  if (figures.size > 1) return `the launchers it could feed have different ammunition figures a ton (${[...figures].sort((a, b) => a - b).join(", ")}), so which one the bin feeds is not on the record (p. ${String(ARTEMIS_AMMO.page)})`;
+  if (figures.size === 0) return `no ${noun} on this ${unit} for it to feed that the tables of ${BV1_BOOK} give an ammunition figure for (p. ${String(page)})`;
+  if (figures.size > 1) return `the ${noun}s it could feed have different ammunition figures a ton (${[...figures].sort((a, b) => a - b).join(", ")}), so which one the bin feeds is not on the record (p. ${String(page)})`;
   return [...figures][0] ?? 0;
+}
+
+/** Artemis-capable ammunition is worth the per-ton figure of the launcher it feeds (p. 131, note B): the standard launchers of its families on the unit (`launcherIds`). When they differ, or
+ * there is none, which launcher the bin feeds is not known, and the answer is the reason it stays unvalued. Both the 'Mech and the vehicle calculation read it. */
+export function artemisAmmoBv(feeds: readonly string[], launcherIds: readonly string[], unit = "'Mech"): number | string {
+  return fedFigure(feeds, launcherIds, unit, ARTEMIS_AMMO.page, "launcher");
+}
+
+/** Whether Maximum Tech, Revised's Level Three rules apply to a unit of its edition at its level: the edition has the book, and the level reaches its list. Level Two keeps the Master Rules book's own figures. */
+export function atLevelThree(record: { editionId: string; rulesLevel?: RulesLevel }): boolean {
+  const ruleset = rulesetOf(record.editionId);
+  return ruleset.rules?.levelThree !== undefined && record.rulesLevel !== undefined && reachesListed("part", "option:armless", ruleset, record.rulesLevel);
+}
+
+/** The ammunition BV a ton of a special round at Level Three (Maximum Tech p. 91): the round's multiplier on the figure of the weapon it feeds (`weaponIds` are the unit's weapons; `hasTag` whether the unit carries a
+ * TAG, which the Semi-Guided round's x 6 needs), the LB-X cluster round at 0.75 of its weapon's, the Narc pods at their flat figure. Undefined for a round the table does not name, which the base tables value as before;
+ * a string for a round whose weapon the unit does not settle (the reason it is left unvalued). */
+export function specialAmmoBv(row: Pick<EquipmentRow, "id">, weaponIds: readonly string[], hasTag: boolean, unit = "'Mech"): number | string | undefined {
+  const rules = BV1_LEVEL_THREE.ammo;
+  const stem = stemOf(row.id).replace(/-half$/, "");
+  if (Object.hasOwn(rules.narcPods, stem)) return rules.narcPods[stem];
+  if (/^ammo-lb-\d+-x-cluster$/.test(stem)) {
+    const figure = bv1AmmoEntry(row.id)?.ammoBv;
+    return figure === undefined ? undefined : figure * rules.lbxCluster;
+  }
+  const round = rules.rounds.find((r) => r.stem === stem);
+  if (round === undefined) return undefined;
+  const figure = fedFigure(round.feeds, weaponIds, unit, rules.page);
+  return typeof figure === "number" ? figure * (round.tag === true && !hasTag ? 1 : round.factor) : figure;
 }
 
 const heatMultiplier = (id: string): number => {
@@ -281,8 +311,20 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   const targetingComputer = has(TARGETING_COMPUTER.ids) ? linked.reduce((sum, w) => sum + effective(w), 0) * TARGETING_COMPUTER.share : 0;
 
   let ammunition = 0;
+  const levelThree = atLevelThree(record);
+  const hasTag = items.some((i) => TAG_ARROW.tagIds.includes(i.row.id));
   for (const { mount, row, tons } of items) {
     if (row.kind !== "ammunition" || DEFENSIVE_AMMO_STEMS.includes(stemOf(row.id).replace(/-half$/, ""))) continue;
+    // Special ammunition at Level Three: the table's multiplier on the weapon's round (Maximum Tech p. 91).
+    const special = levelThree ? specialAmmoBv(row, weapons.map((w) => w.item.row.id), hasTag) : undefined;
+    if (typeof special === "number") {
+      ammunition += special * binTons(tons);
+      continue;
+    }
+    if (typeof special === "string") {
+      unvalued.push({ mountId: mount.id, name: mount.name, why: special });
+      continue;
+    }
     const entry = bv1AmmoEntry(row.id);
     if (entry) ammunition += entry.ammoBv * binTons(tons);
     else if (stemOf(row.id).replace(/-half$/, "") === ARTEMIS_AMMO.stem) {
