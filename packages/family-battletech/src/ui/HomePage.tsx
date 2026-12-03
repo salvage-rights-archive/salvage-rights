@@ -48,6 +48,7 @@ import { startTons as vehicleStartTons } from "./vehicle/edit";
 import { vehicleEditorHref } from "./vehicle/routes";
 import { openVehicleStorage } from "./vehicle/storage";
 import VehicleShelf from "./vehicle/VehicleShelf";
+import { pageOf, vehicleBookOf } from "./vehicle/book";
 import { SV_MOTIVES } from "../data/support-vehicle";
 import { newSvRecord, startTons as svStartTons } from "../rules/support-vehicle/sv";
 import type { SvMotiveId } from "../rules/support-vehicle/sv";
@@ -371,8 +372,14 @@ export default function HomePage() {
     void navigate(protoEditorHref(made.id));
   };
 
-  // The Combat Vehicles the rules level offers (hidden below, never marked).
-  const vehicleOptions = MOTIVES.filter((m) => familyOffered(edition, "vehicle") && levelAtLeast(level ?? "standard", m.level)).map((m) => ({ id: m.id, label: m.label, note: `${m.label}: a combat vehicle of up to ${String(m.maxTons)} tons, built under TechManual and opened in the vehicle editor.`, row: m }));
+  // The Combat Vehicles the rules level offers (hidden below, never marked). An edition with a vehicle book of its own offers the types on that book's Vehicle Table and cites that book.
+  const vehicleBook = vehicleBookOf(edition);
+  const vehicleOptions = MOTIVES.filter((m) => familyOffered(edition, "vehicle") && (ruleset.rules?.vehicle ? ruleset.rules.vehicle.motives.includes(m.id) : levelAtLeast(level ?? "standard", m.level))).map((m) => ({
+    id: m.id,
+    label: m.label,
+    note: `${m.label}: a combat vehicle of up to ${String(m.maxTons)} tons, built under ${vehicleBook === undefined ? "TechManual" : `${pageOf(vehicleBook, vehicleBook.typePage)},`} and opened in the vehicle editor.`,
+    row: m,
+  }));
   const vehiclePicked = vehicleOptions.find((option) => option.id === vehicleType);
   const vehicleTonnage = vehicleTons ?? vehicleStartTons(vehiclePicked?.id ?? "");
   // Omni is offered where the family says an OmniVehicle may be built (hidden elsewhere, never marked): a combat vehicle motive type, under the current rules.
