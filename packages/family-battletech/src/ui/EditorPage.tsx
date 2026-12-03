@@ -326,7 +326,7 @@ export function syncArmorMounts(draft: MechRecord): void {
   }
   const wanted = new Map<LocationCode, number>();
   for (const loc of config ? (Object.keys(config.size) as LocationCode[]) : []) {
-    const n = patchworkSlotsFor(armorTypeAt(draft, loc)) ?? 0;
+    const n = patchworkSlotsFor(armorTypeAt(draft, loc), draft.editionId) ?? 0;
     if (n > 0) wanted.set(loc, n);
   }
   const have = new Map<LocationCode, number>();
