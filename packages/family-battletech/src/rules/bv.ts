@@ -379,6 +379,15 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       defensiveAmmo.set(ammoEntry.id, { ...seen, ammo: seen.ammo + (ammoEntry.ammoBv ?? 0) * binTons(tons) });
     }
   }
+  // An armored component: 5 percent of the protected item's BV for each of its slots, or 5 points a slot if the item has none (TO:AUE p.192).
+  const armoredRule = BV_RULE_ITEMS.armoredComponent;
+  for (const { mount, row } of items) {
+    if (!armoredRule.ids.includes(row.id)) continue;
+    const host = items.find((i) => i.mount.id === mount.linkedTo);
+    if (!host) continue;
+    const hostBv = (WEAPONS.get(host.row.id) ?? EQUIPMENT.get(host.row.id))?.bv ?? 0;
+    defensiveEquipment += host.slots * (hostBv > 0 ? hostBv * armoredRule.share : armoredRule.noBvPerSlot);
+  }
   for (const { systems, ammo } of defensiveAmmo.values()) defensiveEquipment += Math.min(systems, ammo);
   defensiveEquipment += Math.min(retroStreak, retroStreakCap(items.map((i) => i.row)));
 

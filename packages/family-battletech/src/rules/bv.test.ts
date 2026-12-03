@@ -391,6 +391,19 @@ describe("Dark Age, signature and enhancement rules (TO:AUE pp. 192-194, IO:AE p
     expect([heat("null-signature-system-is"), heat("chameleon-lps-is"), heat("null-signature-system-is", "chameleon-lps-is")]).toEqual([10, 6, 16]);
   });
 
+  it("an armored component adds 5 percent of the protected item's BV for each of its slots to the defensive rating, or 5 a slot for an item with no BV (TO:AUE p.192, table note J p.195)", () => {
+    const gauss = m("gauss-rifle-is", "RT");
+    const armored = biped([gauss, m("armored-component-is", "RT", { linkedTo: gauss.id })]);
+    expect(battleValue(armored, catalog).defensive.equipment - battleValue(biped([gauss]), catalog).defensive.equipment).toBe(0.05 * 320 * 7);
+    const bare = m("ac-2-is", "LT"); // 1 slot... a weapon with a BV of its own
+    const bareArmored = biped([bare, m("armored-component-is", "LT", { linkedTo: bare.id })]);
+    const slots = catalog.factsOf(bare, biped([bare]))?.slots ?? 0;
+    const bvOf = battleValue(biped([bare]), catalog).offensive.weapons[0]?.unmodifiedBv ?? 0;
+    expect(battleValue(bareArmored, catalog).defensive.equipment).toBeCloseTo(0.05 * bvOf * slots, 5);
+    const jets = m("jump-jet-is", "LL"); // no BV of its own: 5 points a slot
+    expect(battleValue(biped([jets, m("armored-component-is", "LL", { linkedTo: jets.id })]), catalog).defensive.equipment).toBe(5);
+  });
+
   it("HarJel II and III multiply the armor BV of their location and cost a defensive point a slot", () => {
     const rows: [string, number, number][] = [["harjel-ii-clan", 202, 1], ["harjel-iii-clan", 204, 2]]; // the left arm's 8 points x 2.5 x 0.1 or 0.2 on 200
     for (const [id, armor, slots] of rows) {

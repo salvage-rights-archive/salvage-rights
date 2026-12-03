@@ -441,6 +441,8 @@ export const BV_RULE_ITEMS: {
   aes: Sourced & { armIds: string[]; legIds: string[]; weaponFactor: number; tonnageFactor: number };
   /** A unit with a drone operating system multiplies the BV of all its weapons (not ammunition) by 0.8, and its final BV by 0.95. */
   drone: Sourced & { ids: string[]; weaponFactor: number; finalFactor: number };
+  /** An armored component adds to the defensive rating a share of the protected item's BV for each slot it armors, or a flat figure a slot for an item with no BV (printed p.192, table note J on p.195). */
+  armoredComponent: Sourced & { ids: string[]; share: number; noBvPerSlot: number };
 } = {
   signature: {
     cite: { book: TO, page: 193 },
@@ -457,6 +459,7 @@ export const BV_RULE_ITEMS: {
   harjel: { cite: { book: IO, page: 185 }, checked: "page", multipliers: { "harjel-ii-clan": 1.1, "harjel-iii-clan": 1.2 }, perSlot: 1 },
   aes: { cite: { book: TO, page: 192 }, checked: "page", armIds: ["aes-arm-is", "aes-arm-clan"], legIds: ["aes-leg-is", "aes-leg-clan"], weaponFactor: 1.25, tonnageFactor: 0.1 },
   drone: { cite: { book: TO, page: 193 }, checked: "page", ids: ["drone-operating-system-is", "drone-operating-system-clan"], weaponFactor: 0.8, finalFactor: 0.95 },
+  armoredComponent: { cite: { book: TO, page: 192 }, checked: "page", ids: ["armored-component-is", "armored-component-clan"], share: 0.05, noBvPerSlot: 5 },
 };
 /** Rows that add to Heat Efficiency (RISC emergency coolant system: +4, IO:AE p. 190). */
 export const HEAT_EFFICIENCY_BONUS: Record<string, number> = { "risc-emergency-coolant-system-is": 4 };
