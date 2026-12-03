@@ -1,0 +1,107 @@
+// What the ninth review found of combat vehicles under Master Rules, Revised at Level Three (Maximum Tech, Revised, FanPro 35013): the supercharger and VTOL jet booster in the movement and the Battle Value (T3, pp. 66, 84, 91),
+// the Cruising MP the dune buggy and snowmobile equipment take off (T12, pp. 68-69), the items a vehicle cannot carry (T42), and the Coolant Truck's printed 114 (T17, p. 6 and p. 92). Each test says its arithmetic.
+import { beforeAll, describe, expect, it } from "vitest";
+import { loadCatalog } from "../catalog";
+import type { Catalog } from "../catalog";
+import { vehicleBattleValue1, vehicleSpeedMP } from "./bv1";
+import { checkVehicle } from "./checks";
+import { armorLocations, newVehicleRecord, playMovement } from "./vehicle";
+import type { VehicleRecord } from "./vehicle";
+
+const MR = "master-rules-revised";
+const MAXIMUM = "Maximum Tech, Revised";
+let catalog: Catalog;
+beforeAll(async () => {
+  catalog = await loadCatalog();
+});
+
+type Spec = [location: string, id: string, amount?: number];
+/** A vehicle of 20 tons with 10 armor points a side and no weapons unless the specs give some. */
+function vehicle(motive: string, cruise: number, mounts: Spec[] = [], patch: Partial<VehicleRecord> = {}, level: VehicleRecord["rulesLevel"] = "experimental"): VehicleRecord {
+  const base = newVehicleRecord({ id: "v", editionId: MR, motive: motive as "tracked", tons: 20, cruise, year: null, rulesLevel: level });
+  const record = { ...base, ...patch, mounts: mounts.map(([location, equipmentId, amount], i) => ({ id: `m${String(i)}`, equipmentId, name: equipmentId, location, ...(amount === undefined ? {} : { amount }) })) };
+  for (const loc of armorLocations(record)) record.armor.points[loc] = loc === "rot" ? 2 : 10;
+  return record;
+}
+const bv = (record: VehicleRecord) => vehicleBattleValue1(record, catalog);
+
+describe("a supercharger or VTOL jet booster on a vehicle works as MASC does (pp. 84, 66, 91)", () => {
+  // A tracked vehicle of 20 tons at Cruising 4 flanks 6 (Target Movement Modifier +2, factor 1.2). The supercharger doubles the Cruising MP as MASC doubles the Walking MP: 8 (+3, factor 1.3).
+  it("moves at twice its Cruising MP with it, and its Flank MP is the same 6 without", () => {
+    expect(playMovement(vehicle("tracked", 4)).flank).toBe(6);
+    expect(playMovement(vehicle("tracked", 4, [["body", "supercharger-is"]])).boosted).toMatchObject({ flank: 8, cite: { book: MAXIMUM, page: 84 } });
+    expect(playMovement(vehicle("vtol", 5, [["body", "vtol-jet-booster-is"]])).boosted).toMatchObject({ flank: 10, cite: { book: MAXIMUM, page: 66 } });
+  });
+  it("takes the greatest possible movement for the defensive factor: (40 + 4) x 0.8 x 1.3 = 45.76, not x 1.2 = 42.24", () => {
+    expect(bv(vehicle("tracked", 4)).defensive).toBe(42.24);
+    expect(bv(vehicle("tracked", 4, [["body", "supercharger-is"]])).defensive).toBe(45.76);
+  });
+  it("adds 1 to the speed total, as MASC does: 6 flank + 1 = 7", () => {
+    expect([vehicleSpeedMP(vehicle("tracked", 4)), vehicleSpeedMP(vehicle("tracked", 4, [["body", "supercharger-is"]]))]).toEqual([6, 7]);
+  });
+  it("does the same for a VTOL's jet booster, and says no longer that it has no significant effect", () => {
+    const plain = bv(vehicle("vtol", 5, [], { tons: 10 }));
+    const boosted = bv(vehicle("vtol", 5, [["body", "vtol-jet-booster-is"]], { tons: 10 }));
+    expect(boosted.defensive).toBeGreaterThan(plain.defensive);
+    expect((boosted.noBv ?? []).join(" ")).not.toContain("no significant effect");
+    expect((boosted.noBv ?? []).join(" ")).toMatch(/counted in the defensive and speed/);
+  });
+  it("counts nothing of it below Level Three: the unit is valued as the book's tables value it", () => {
+    expect(bv(vehicle("tracked", 4, [["body", "supercharger-is"]], {}, "standard")).defensive).toBe(42.24);
+  });
+});
+
+describe("dune buggy and snowmobile equipment take 1 off the Cruising MP, and the Flank MP with it (pp. 68-69)", () => {
+  it("makes a 4/6 wheeled vehicle 3/5: the Flank MP is 1.5 times the Cruising MP, rounded up", () => {
+    const plain = playMovement(vehicle("wheeled", 4));
+    const buggy = playMovement(vehicle("wheeled", 4, [["motive", "dune-buggy-equipment-is"]]));
+    expect([plain.cruise, plain.flank, buggy.cruise, buggy.flank]).toEqual([4, 6, 3, 5]);
+    expect(buggy.notes.join(" ")).toContain("p. 68");
+  });
+  it("does the same for a snowmobile, and says it may not move at Flank speed except in deep snow or ice (p. 69)", () => {
+    const snow = playMovement(vehicle("tracked", 4, [["motive", "snowmobile-equipment-is"]]));
+    expect([snow.cruise, snow.flank]).toEqual([3, 5]);
+    expect(snow.notes.join(" ")).toMatch(/deep snow or ice/);
+    expect(snow.notes.join(" ")).toContain("p. 69");
+  });
+  it("is the movement the Battle Value reads: the speed total is the lowered flank 5, and the Target Movement Modifier +2 either way for 5 or 6 hexes", () => {
+    expect(vehicleSpeedMP(vehicle("wheeled", 4, [["motive", "dune-buggy-equipment-is"]]))).toBe(5);
+    expect(vehicleSpeedMP(vehicle("wheeled", 4))).toBe(6);
+  });
+  it("leaves the engine rating as the design cruise gives it (the equipment lowers how the vehicle moves, not what the engine is)", () => {
+    expect(playMovement(vehicle("wheeled", 4, [["motive", "dune-buggy-equipment-is"]])).cruise).toBe(3);
+  });
+});
+
+describe("items a vehicle cannot carry stay off the vehicle list of items without a Battle Value (T42, pp. 77, 80)", () => {
+  it("is told, by the rules check, that CASE II, a coolant pod, a compact heat sink and a laser heat sink are for 'Mechs", () => {
+    for (const id of ["case-ii-is", "coolant-pod-is", "compact-heat-sink-is", "laser-heat-sink-clan"]) {
+      const record = vehicle(id.endsWith("clan") ? "tracked" : "tracked", 3, [["body", id]], id.endsWith("clan") ? { techBase: "clan" } : {});
+      const found = checkVehicle(record, catalog).filter((f) => f.level === "error" && f.where?.mountId === "m0");
+      expect(found.length, id).toBeGreaterThan(0);
+    }
+  });
+});
+
+describe("the Coolant Truck 135-K (printed 114 in Maximum Tech's unit table, p. 6): the Level Two figure, with the Level Three coolant system counted for nothing below Level Three (T17)", () => {
+  // 30 tons, wheeled, Cruising 4 (flank 6), a turret of two vehicle flamers, 2 tons of flamer ammunition, 7 tons of armor (112 points: the pip count of the 3025 and 3026 record sheet, read on its page image) and the coolant system in the rear.
+  const truck = (level: VehicleRecord["rulesLevel"]): VehicleRecord => {
+    const record = vehicle("wheeled", 4, [["t", "vehicle-flamer-is"], ["t", "vehicle-flamer-is"], ["body", "ammo-vehicle-flamer-is", 2], ["b", "coolant-system-is"]], { tons: 30, turret: true }, level);
+    record.armor = { type: "standard", tons: 7, points: { f: 112, l: 0, r: 0, b: 0, t: 0 } };
+    return record;
+  };
+  it("is 114 at Level Two, as the book's table prints, and 126 at Level Three with the coolant system's 15", () => {
+    expect([bv(truck("standard")).total, bv(truck("experimental")).total]).toEqual([114, 126]);
+  });
+  it("says at Level Three that the book's unit tables print the Level Two figure, with p. 6 and the page of the rule, and nothing at Level Two", () => {
+    const note = bv(truck("experimental")).levelThreeNote ?? "";
+    expect(note).toContain("114");
+    expect(note).toContain(`${MAXIMUM}, p. 6`);
+    expect(note).toContain("p. 92");
+    expect(bv(truck("standard")).levelThreeNote).toBeUndefined();
+    expect(bv(vehicle("tracked", 3)).levelThreeNote).toBeUndefined();
+  });
+  it("does not mark the Level Two figure incomplete for an item only Level Three values", () => {
+    expect(bv(truck("standard")).unvalued).toEqual([]);
+  });
+});

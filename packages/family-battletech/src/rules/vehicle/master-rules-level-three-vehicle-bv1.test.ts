@@ -93,8 +93,8 @@ describe("what falls to its side, and what counts nothing", () => {
     expect((advanced.noBv ?? []).join(" ")).toMatch(/its side adds 200/);
     expect((advanced.noBv ?? []).join(" ")).toContain("Maximum Tech, Revised p. 92");
   });
-  it("counts every other Level Three item that has no rule as nothing, and says p. 90 gives it none", () => {
-    for (const id of ["mash-core-unit-is", "drone-remote-equipment-is", "drone-sensor-equipment-is", "supercharger-is", "case-ii-is"]) {
+  it("counts every other Level Three item that has no rule as nothing, and says p. 90 gives it none (the supercharger has a rule, p. 91, and CASE II is for Mechs alone, p. 77: neither is one of these)", () => {
+    for (const id of ["mash-core-unit-is", "drone-remote-equipment-is", "drone-sensor-equipment-is"]) {
       const found = bv(tank("tracked", [id.startsWith("drone-sensor") ? ["body", id, 0.5] : ["body", id]]));
       expect([id, found.unvalued]).toEqual([id, []]);
       expect([id, (found.noBv ?? []).some((n) => /Maximum Tech, Revised p\. 90/.test(n))]).toEqual([id, true]);

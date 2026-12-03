@@ -3,7 +3,7 @@
 // follows the publisher's. The type never goes under 20 units. Pure: it reads nothing but its props. The sheet is paper: white, with black ink.
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import { bookName, bvLabel } from "../../data/editions";
-import { asksLevels, namesEras, rulesetOf } from "../../data/rulesets";
+import { asksLevels, atLevelThree, listedLevel, namesEras, rulesetOf } from "../../data/rulesets";
 import { DEFAULT_LEVEL, levelRow } from "../../rules/levels";
 import { mapsheetsText } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
@@ -14,7 +14,7 @@ import { vehicleOfficialState } from "../../rules/vehicle/checks";
 import { vehicleCost } from "../../rules/vehicle/cost";
 import { omniLinkOf } from "../../rules/omni-core";
 import { spaceOfBase } from "../../rules/vehicle/omni";
-import { armorLocations, crewOf, engineRating, flankMP, itemFacts, motiveRowOf, rowOf, structurePoints, turretOptions, vehicleLocationName, vehicleTally } from "../../rules/vehicle/vehicle";
+import { armorLocations, crewOf, engineRating, itemFacts, levelThreeOf, motiveRowOf, playMovement, rowOf, structurePoints, turretOptions, vehicleLocationName, vehicleTally } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { own } from "../../rules/walk";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
@@ -119,6 +119,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
   const motive = motiveRowOf(record);
   const rating = engineRating(record);
   const bv = vehicleBattleValue(record, catalog);
+  const move = playMovement(record);
   const cost = vehicleCost(record, catalog);
   const tally = vehicleTally(record, catalog);
   const official = officialLabel(vehicleOfficialState(record));
@@ -140,8 +141,8 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
     namesEras(ruleset) ? ["Year", record.year === null ? "not set" : String(record.year)] : ["Rules edition", editionLine(record.editionId, ruleset)],
     // An edition that gives its levels by list (Level Two and Level Three) prints the unit's level beside its edition, as the 'Mech sheet does.
     ...(asksLevels(ruleset) && !namesEras(ruleset) ? [["Rules level", levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label] as [string, string]] : []),
-    ["Cruising MP", String(record.cruise)],
-    ["Flank MP", String(flankMP(record))],
+    ["Cruising MP", String(move.cruise)],
+    ["Flank MP", `${String(move.flank)}${move.boosted === undefined ? "" : ` (${String(move.boosted.flank)} boosted)`}`],
     ["Engine", `${own(ENGINE_TYPES.types, record.engine.type) ? (ENGINE_TYPES.types[record.engine.type]?.name ?? record.engine.type) : record.engine.type}${rating === null ? "" : `, rating ${String(rating)}`}`],
     ["Armor", `${armorName}, ${String(record.armor.tons)} tons`],
     ["Structure", `${String(structurePoints(record))} points a location`],
@@ -170,7 +171,11 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
   const ground = motive?.sheet === "ground";
   // The mechanized battle armor rule is TechManual's (p. 20); the book of an older edition has none.
   const omniNotes = link === undefined ? [] : [...(ground && book === undefined ? [MECHANIZED_BA_NOTE] : [])];
-  const noteText = [record.notes["notes"], ...omniNotes, `Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Built from ${book === undefined ? bookName("TechManual") : book.name} : combat vehicle construction.`].filter((t): t is string => t !== undefined && t !== "");
+  // A Level Three vehicle (or one that carries an item Maximum Tech lists) is built from that book too, and the book's name goes with the Master Rules book's.
+  const three = levelThreeOf(record);
+  const usesThree = three !== undefined && (atLevelThree(ruleset, record.rulesLevel) || record.mounts.some((m) => m.equipmentId !== null && listedLevel("equipment", m.equipmentId, ruleset)?.book === three.book));
+  const builtFrom = book === undefined ? bookName("TechManual") : usesThree && three !== undefined ? `${book.name} and ${three.book}` : book.name;
+  const noteText = [record.notes["notes"], ...omniNotes, ...move.notes, ...(bv.levelThreeNote === undefined ? [] : [bv.levelThreeNote]), `Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Built from ${builtFrom}: combat vehicle construction.`].filter((t): t is string => t !== undefined && t !== "");
   return (
     <>
       <svg className="bt-sheet" viewBox={`0 0 ${String(SHEET_WIDTH)} ${String(SHEET_HEIGHT)}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label={`${name} record sheet`}>
@@ -247,8 +252,8 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
         </Frame>
 
         <Frame rect={RECTS.notes} title="NOTES">
-          {noteText.flatMap((t) => wrap(t, 24, 1560)).slice(0, 5).map((line, i) => (
-            <text key={`${String(i)}-${line}`} x={50} y={RECTS.notes.y + 70 + i * 30} fontSize={24} fill={INK}>
+          {noteText.flatMap((t) => wrap(t, 24, 1560)).slice(0, 7).map((line, i) => (
+            <text key={`${String(i)}-${line}`} x={50} y={RECTS.notes.y + 62 + i * 28} fontSize={24} fill={INK}>
               {line}
             </text>
           ))}
@@ -297,7 +302,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
           </tbody>
         </table>
         <p>{`Ammo: ${ammo.length === 0 ? "none" : ammo.join("; ")}`}</p>
-        {omniNotes.map((note) => (
+        {[...omniNotes, ...move.notes, ...(bv.levelThreeNote === undefined ? [] : [bv.levelThreeNote])].map((note) => (
           <p key={note}>{note}</p>
         ))}
         <h3>Armor and structure points</h3>

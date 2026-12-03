@@ -26,12 +26,13 @@ import {
   BV1_LEVEL_THREE,
   BV1_PAGES,
 } from "../../data/bv1";
-import { artemisAmmoBv, atLevelThree, movementModifier, skillMultiplier1, specialAmmoBv, speedFactor1 } from "../bv1";
+import { rulesetOf } from "../../data/rulesets";
+import { artemisAmmoBv, atLevelThree, levelThreeNote, movementModifier, skillMultiplier1, specialAmmoBv, speedFactor1 } from "../bv1";
 import type { PilotSkills } from "../bv";
 import type { Catalog } from "../catalog";
 import { own, roundHalfUp, stemOf, tidy } from "../walk";
 import type { VehicleBvLine, VehicleBvResult } from "./bv";
-import { armorLocations, assignedArmor, flankMP, itemFacts, structurePoints } from "./vehicle";
+import { armorLocations, assignedArmor, itemFacts, playMovement, structurePoints } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 import { mobileHqBonus } from "./level-three";
 
@@ -49,16 +50,17 @@ interface W {
 }
 
 /** The Speed Factor's total of movement points: Flanking MP plus "VTOL MP" (p. 154). Our reading of p. 154: see `VTOL_MP`. With Level Three's vehicle jump jets the jump MP is added to the flank MP, as for a 'Mech (Maximum Tech p. 92). */
-export const vehicleSpeedMP = (record: Pick<VehicleRecord, "cruise" | "motive"> & Partial<Pick<VehicleRecord, "mounts" | "editionId" | "rulesLevel">>): number =>
-  flankMP(record) + (record.motive === "vtol" ? VTOL_MP(record) : 0) + jumpMP(record);
+export const vehicleSpeedMP = (record: Pick<VehicleRecord, "cruise" | "motive"> & Partial<Pick<VehicleRecord, "mounts" | "editionId" | "rulesLevel">>): number => {
+  const move = playMovement(record);
+  // The movement the equipment gives (a dune buggy's lower Cruising MP) is the Flank MP here; a supercharger or jet booster adds 1 to the total, as MASC does (Maximum Tech p. 91).
+  return move.flank + (record.motive === "vtol" ? move.flank : 0) + jumpMP(record) + (move.boosted === undefined ? 0 : BV1_LEVEL_THREE.vehicle.speedBonus);
+};
 
 /** The jump MP of a vehicle's jump jets (Maximum Tech p. 92): the jets chosen, at Level Three. */
 function jumpMP(record: Partial<Pick<VehicleRecord, "mounts" | "editionId" | "rulesLevel">>): number {
   if (record.mounts === undefined || record.editionId === undefined || !atLevelThree({ editionId: record.editionId, ...(record.rulesLevel === undefined ? {} : { rulesLevel: record.rulesLevel }) })) return 0;
   return record.mounts.filter((m) => stemOf(m.equipmentId ?? "") === BV1_LEVEL_THREE.vehicle.jumpStem).reduce((sum, m) => sum + Math.max(1, m.amount ?? 1), 0);
 }
-/** What "VTOL MP" adds for a VTOL (our reading of p. 154). */
-const VTOL_MP = (record: Pick<VehicleRecord, "cruise">): number => flankMP(record);
 
 export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pilot: PilotSkills = { gunnery: 4, piloting: 5 }): VehicleBvResult {
   const lines: VehicleBvLine[] = [];
@@ -69,7 +71,9 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
   // ---- Movement (pp. 33, 59, 153-154) ------------------------------------------------------------------------------------------
   // The Defensive Movement Factor is that of the unit's highest potential Target Movement Modifier: the hexes it can move in a turn (Flanking MP), from the Attack Modifiers Table (p. 33),
   // and for a VTOL the modifier for jumping, 1 more (p. 59: "Use the target movement modifier for jumping to resolve attacks against VTOLs"; p. 154: "bonuses for VTOL movement capability").
-  const flank = flankMP(record);
+  // With a supercharger or VTOL jet booster the greatest possible movement counts (Maximum Tech p. 91), the boosted flank where it is greater.
+  const move = playMovement(record);
+  const flank = Math.max(move.flank, move.boosted?.flank ?? 0);
   const vtol = record.motive === "vtol";
   const targetModifier = Math.min(DEFENSIVE_MOVEMENT_FACTOR.factors.length - 1, movementModifier(flank) + (vtol ? 1 : 0));
   const factor = DEFENSIVE_MOVEMENT_FACTOR.factors[targetModifier] ?? 1;
@@ -86,6 +90,7 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
   let baseWeaponAdd = 0;
   let bridgeAdd = 0;
   let typeModifierAdd = 0;
+  const pagesUsed = new Set<number>(move.boosted === undefined ? [] : [BV1_LEVEL_THREE.pages.mech]);
   const itemList = record.mounts.map((m) => ({ mount: m, facts: itemFacts(m, record, catalog) }));
   const isDefensive = (id: string) => VEHICLE_DEFENSIVE_STEMS.includes(stemOf(id));
   const named = (mount: { name: string }, row: { name: string }) => mount.name || row.name;
@@ -108,8 +113,15 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
       continue;
     }
     if (ARTEMIS.ids.includes(row.id) || C3.ids.includes(row.id) || TARGETING_COMPUTER.ids.includes(row.id)) continue; // valued with the weapons they serve
+    // Below Level Three these are items the book's tables print no rule for: they count nothing, and the level check names each (the unit is valued as the book's unit tables value it).
+    const threeStem = stem === L3.crew.stem || stem === L3.mastMount.stem || stem === L3.jumpStem || stem === L3.hq.stem || Object.hasOwn(L3.baseDefensive, stem) || Object.hasOwn(L3.bridge, stem) || Object.hasOwn(L3.typeModifier, stem) || L3.noEffect.includes(stem) || Object.hasOwn(L3.counted, stem);
+    if (!levelThree && threeStem) {
+      noBv.push(`${named(mount, row)} (counts nothing below Level Three, where Maximum Tech's rule for it applies: ${BV1_LEVEL_THREE.book} p. ${String(L3.page)})`);
+      continue;
+    }
     if (levelThree) {
       const cite = `${BV1_LEVEL_THREE.book} p. ${String(L3.page)}`;
+      if (threeStem) pagesUsed.add(L3.page);
       if (stem === L3.crew.stem) {
         baseWeaponAdd += L3.crew.baseWeapon;
         continue;
@@ -134,6 +146,10 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
       if (stem === L3.hq.stem) {
         const side = mobileHqBonus(record) >= 2 ? L3.hq.mobile : L3.hq.field;
         noBv.push(`${named(mount, row)} (no BV of its own; its side adds ${String(side)}, once for the side and shared with an uplink, not in this figure, ${cite})`);
+        continue;
+      }
+      if (Object.hasOwn(L3.counted, stem)) {
+        noBv.push(`${named(mount, row)} (no BV of its own; counted in the ${L3.counted[stem]?.in ?? ""}, ${BV1_LEVEL_THREE.book} p. ${String(L3.counted[stem]?.page ?? 0)})`);
         continue;
       }
       if (L3.noEffect.includes(stem)) {
@@ -216,7 +232,7 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
     { label: "Defensive equipment", value: tidy(defensiveEquipment) },
     ...(baseDefensiveAdd > 0 ? [{ label: "Level Three additions to the base rating", value: baseDefensiveAdd, note: `${BV1_LEVEL_THREE.book} p. ${String(L3.page)}` }] : []),
     { label: "Vehicle type modifier", value: typeModifier, note: typeModifierAdd > 0 ? `${String(tidy(modifier ?? 1))} and ${String(typeModifierAdd)} for its motive equipment, ${BV1_LEVEL_THREE.book} p. ${String(L3.page)}` : undefined },
-    { label: "Defensive movement factor", value: factor, note: `flank ${String(flank)} MP, Target Movement Modifier +${String(targetModifier)}${vtol ? ` (a VTOL's, with the jumping bonus, p. ${String(VEHICLE_VTOL.page)})` : ""}` },
+    { label: "Defensive movement factor", value: factor, note: `${move.boosted === undefined ? "" : "boosted "}flank ${String(flank)} MP, Target Movement Modifier +${String(targetModifier)}${vtol ? ` (a VTOL's, with the jumping bonus, p. ${String(VEHICLE_VTOL.page)})` : ""}` },
     ...(bridgeAdd > 0 ? [{ label: "Bridge, after the factors", value: bridgeAdd, note: `${BV1_LEVEL_THREE.book} p. ${String(L3.page)}` }] : []),
     { label: "Defensive Battle Rating", value: tidy(defensive) },
   );
@@ -228,7 +244,7 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
   const offensive = base * speed;
   lines.push(
     { label: "Weapons, ammunition and equipment", value: tidy(base), note: swapped ? "the forward weapons counted as the rear, the rear ones being worth more" : undefined },
-    { label: "Speed factor", value: speed, note: `${String(speedMP)} MP, flanking${vtol ? " and VTOL" : ""}${jumpMP(record) > 0 ? " and jumping" : ""}` },
+    { label: "Speed factor", value: speed, note: `${String(speedMP)} MP, flanking${vtol ? " and VTOL" : ""}${jumpMP(record) > 0 ? " and jumping" : ""}${move.boosted === undefined ? "" : ", 1 more for its supercharger or booster"}` },
     { label: "Offensive Battle Rating", value: tidy(offensive) },
   );
 
@@ -247,8 +263,12 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
   // The skill multiplier comes last, on the rounded Battle Value (our reading of p. 158, as for a 'Mech). A vehicle crew has the Gunnery and Piloting (driving) skills the table is indexed by
   // (p. 154: "a vehicle controlled by a vehicle crew with the standard Gunnery and Piloting Skill levels of Gunnery 4 and Piloting 5"), so it reads the table's rows and columns as a 'Mech does.
   const multiplier = skillMultiplier1(pilot);
+  const total = roundHalfUp(baseBv * multiplier);
+  // A Level Three rule that changes the figure: say what the unit is at Level Two, which is what the book's unit tables print for a published unit (p. 6).
+  const levelTwo = levelThree && record.editionId !== undefined ? vehicleBattleValue1({ ...record, rulesLevel: rulesetOf(record.editionId).levels[0] ?? "standard" }, catalog, pilot).total : total;
   return {
-    total: roundHalfUp(baseBv * multiplier),
+    total,
+    ...(levelTwo === total ? {} : { levelThreeNote: levelThreeNote(levelTwo, pagesUsed) }),
     defensive: tidy(defensive),
     offensive: tidy(offensive),
     skillMultiplier: multiplier,

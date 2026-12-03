@@ -215,7 +215,7 @@ export const BV1_ROWS: readonly Bv1Group[] = [
 export const BV1_LEVEL_THREE = {
   book: "Maximum Tech, Revised",
   /** The weapon and equipment tables (p. 90) and the rules of the 'Mech section (pp. 91-92). */
-  pages: { rows: 90, general: 90, mech: 91, mechMore: 92 },
+  pages: { rows: 90, general: 90, mech: 91, mechMore: 92, levels: 6 },
   /** The Engine Multipliers Table (p. 91): the factor on the internal structure points, as the XL engine's is in the base system. By `ENGINE_TYPES` id. */
   engineMultipliers: {
     large: 1.125, "xxl-clan": 0.75, "large-xl-clan": 0.75, "large-xxl-clan": 0.5, xxl: 0.5, "large-xl": 0.75, "large-xxl": 0.375,
@@ -313,8 +313,12 @@ export const BV1_LEVEL_THREE = {
     typeModifier: { "amphibious-equipment": 0.1, "dune-buggy-equipment": 0.05, "snowmobile-equipment": 0.05 } as Record<string, number>,
     jumpStem: "vehicle-jump-jets",
     hq: { stem: "mobile-hq", field: 100, mobile: 200 },
-    /** Level Three items of a vehicle that carry no rule of their own: no significant effect (p. 90). The supercharger and the VTOL jet booster are worded for a 'Mech's Running MP (p. 91), which a vehicle has none of (our reading). */
-    noEffect: ["mash-core-unit", "mash-added-theater", "drone-carrier-package", "drone-remote-equipment", "drone-sensor-equipment", "supercharger", "vtol-jet-booster", "case-ii", "coolant-pod", "compact-heat-sink", "laser-heat-sink"],
+    /** Level Three items of a vehicle that carry no rule of their own: no significant effect (p. 90). CASE II, the coolant pod and the compact and laser heat sinks are for 'Mechs alone (pp. 77, 80), so a vehicle carries none of them. */
+    noEffect: ["mash-core-unit", "mash-added-theater", "drone-carrier-package", "drone-remote-equipment", "drone-sensor-equipment"],
+    /** The supercharger and the VTOL jet booster, which "apply to all types of units" (pp. 90-91): the defensive movement factor takes the greatest movement with them and the speed total gains 1, as for MASC. */
+    counted: { supercharger: { in: "defensive and speed figures", page: 91 }, "vtol-jet-booster": { in: "defensive and speed figures", page: 91 } } as Record<string, { in: string; page: number }>,
+    /** The speed total's gain from a supercharger or jet booster (p. 91). */
+    speedBonus: 1,
   },
   /** The Level 3 Infantry Battle Values Table and the LRM Infantry Battle Values Table (p. 93): the engineers 42, or 63 trained against 'Mechs, and the LRM platoons (one figure each: the page prints none for anti-'Mech training). */
   units: {
