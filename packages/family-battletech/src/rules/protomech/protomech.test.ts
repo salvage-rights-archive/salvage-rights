@@ -173,6 +173,16 @@ describe("the ProtoMech-only items", () => {
     expect([chem("chemical-laser-medium-clan", 3), chem("chemical-laser-small-clan", 6), chem("chemical-laser-large-clan", 2)]).toEqual([100, 100, 200]);
   });
 
+  it("weighs an armor-piercing round for a ProtoMech autocannon twice (a ton holds half as many shots, TW p. 140; the Proto-AC may use it, TO:AUE p. 98), and counts that weight in the ammunition Battle Value", () => {
+    const ac4 = (extra: Partial<ProtoMount>) => mount("a", "protomech-ac-4-clan", "mg", { shots: 10, ...extra });
+    expect([ammoKg(ac4({})), ammoKg(ac4({ apShots: 4 })), ammoKg(ac4({ apShots: 10 }))]).toEqual([500, 700, 1000]);
+    // Only the Proto-AC takes the round here: an Ultra AC/5 is not a standard or light autocannon.
+    expect(ammoKg(mount("u", "ultra-ac-5-clan", "mg", { shots: 10, apShots: 10 }))).toBe(500);
+    const unit = (extra: Partial<ProtoMount>) => ({ ...record({ tons: 14, mounts: [ac4(extra)] }), mainGun: true });
+    const bv = (extra: Partial<ProtoMount>) => protoBattleValue(unit(extra), catalog).offensive.ammunition;
+    expect([bv({}), bv({ apShots: 10 })]).toEqual([3, 6]);
+  });
+
   it("weighs the magnetic clamp by the tonnage of the ProtoMech and holds it to the torso; the quad melee system is not offered to a biped", () => {
     const kgAt = (tons: number) => tally(record({ tons, mounts: [mount("c", "magnetic-clamp-system-clan", "t")] }), catalog).total - tally(record({ tons, mounts: [] }), catalog).total;
     expect([kgAt(5), kgAt(8), kgAt(10)]).toEqual([250, 500, 1000]);
