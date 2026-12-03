@@ -1739,16 +1739,20 @@ export function runChecks(record: MechRecord, catalog: Catalog): Finding[] {
 
 /** Findings as `runChecks` hands them on: without their `rule` key and, under an edition with a book of its own, cited to that book (`bookCite`).
  * Whatever shows findings made outside `runChecks` (the OmniMech chassis findings) goes through this too. */
-export const citeToEdition = (findings: Finding[], editionId: string): Finding[] => findings.map((f) => bookCite(f, rulesetOf(editionId).rules));
+export const citeToEdition = (findings: Finding[], editionId: string, family: "mech" | "vehicle" = "mech"): Finding[] => {
+  const edition = rulesetOf(editionId).rules;
+  const pages = family === "vehicle" ? (edition?.vehicle?.checkPages ?? {}) : edition?.checkPages;
+  return findings.map((f) => bookCite(f, edition, pages));
+};
 
 /** A finding as `runChecks` hands it on: without its `rule` key, and, under an edition with a book of its own, cited to that book. A cite that names another book is replaced
- * by the book's page for the rule where `checkPages` has one, and left off where it has none (the book has the rule on no page: no cite beats a wrong one). A cite that
+ * by the book's page for the rule where `pages` (the edition's `checkPages`, or a family's own) has one, and left off where it has none (the book has the rule on no page: no cite beats a wrong one). A cite that
  * already names the book stays. */
-function bookCite(finding: Finding, edition: EditionRules | undefined): Finding {
+function bookCite(finding: Finding, edition: EditionRules | undefined, pages: Record<string, number> | undefined = edition?.checkPages): Finding {
   const { rule, cite, ...bare } = finding;
   if (cite === undefined) return bare;
   if (!edition || cite.book === edition.book) return { ...bare, cite };
   const key = rule ?? finding.check;
-  const page = Object.hasOwn(edition.checkPages, key) ? edition.checkPages[key] : undefined;
+  const page = pages !== undefined && Object.hasOwn(pages, key) ? pages[key] : undefined;
   return page === undefined ? bare : { ...bare, cite: { book: edition.book, page } };
 }

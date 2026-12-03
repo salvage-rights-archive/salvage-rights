@@ -5,6 +5,8 @@
 // munitions (pp. 76-77, 131, 133, 141-146), the single-shot launchers (p. 140) and the five items no current book prints (the Long Tom artillery and its ammunition, the Flare
 // LRM, incendiary and Clan precision autocannon, and Clan Narc explosive rounds), whose rows carry `onlyEditions`. Plain data.
 
+import type { EditionRowChange } from "../../rules/catalog";
+
 const page = (printed: number, ids: string[]): [id: string, page: number][] => ids.map((id) => [id, printed]);
 
 export const MASTER_RULES_REVISED_LIST: readonly (readonly [id: string, page: number])[] = [
@@ -89,3 +91,39 @@ export const MASTER_RULES_REVISED_LIST: readonly (readonly [id: string, page: nu
     "ammo-narc-explosive-is", "ammo-narc-explosive-clan",
   ]),
 ];
+
+/** The rows the book's vehicle rules list besides its tables (which the list above holds, and which a 'Mech and a vehicle share). Cargo space (p. 135) is tonnage a vehicle sets aside while it is built: the book
+ * prints no table row for it, so it is a vehicle's alone (`MASTER_RULES_REVISED_ROWS`), and the plain cargo row of each base is the one listed; the insulated and liquid kinds are a later book's. */
+export const MASTER_RULES_REVISED_VEHICLE_LIST: readonly (readonly [id: string, page: number])[] = page(135, ["cargo-standard-is", "cargo-standard-clan"]);
+
+const ADD_VEHICLE: EditionRowChange = { addUnits: ["vehicle"] };
+/** An item that counts as one item of a vehicle's item limit whatever the 'Mech table's slots are (p. 126: each weapon and each piece of special equipment is one item). */
+const ONE_ITEM: EditionRowChange = { addUnits: ["vehicle"], by: { vehicle: { slots: 1 } } };
+
+/** What the book's Equipment chapter says of vehicles, against what the catalog rows say (the rows are the 'Mech list as the current books print it, and some are for vehicles in a current book too).
+ * The chapter's items "can be used in BattleMechs and vehicles" except where it says otherwise (p. 130), so a listed row a catalog row leaves off the vehicle list is added here unless the chapter gives
+ * it to the BattleMech alone, and a row the chapter keeps from vehicles is taken off. Read on the page images: the artillery is "generally mounted only in vehicles" (p. 131); the Artemis IV "is not considered
+ * a separate item for purposes of vehicle space limits" (p. 131); the targeting computer is for "Clan and Inner Sphere units" (p. 148); CASE is built into Inner Sphere vehicles and is automatic in Clan units
+ * (p. 136); the A-pods are for a BattleMech's legs (p. 131); cargo space is "during construction of any vehicle", and "BattleMechs cannot allocate internal space to cargo" (p. 135). Jump jets, the hatchet, the
+ * sword, MASC and triple-strength myomer are the BattleMech's alone (pp. 118, 138, 147, 145, 148), and a vehicle carries no heat sink as an item (p. 126), so those rows are left off the vehicle list
+ * (`EditionVehicleRules.mechOnly` names each with its page). A round of ammunition is a vehicle's wherever its launcher is. */
+export const MASTER_RULES_REVISED_ROWS: Record<string, EditionRowChange> = {
+  // Artillery (p. 131) and its rounds.
+  "thumper-artillery-is": ONE_ITEM, "thumper-artillery-clan": ONE_ITEM, "sniper-artillery-is": ONE_ITEM, "sniper-artillery-clan": ONE_ITEM,
+  "ammo-thumper-artillery-is": ADD_VEHICLE, "ammo-thumper-artillery-clan": ADD_VEHICLE, "ammo-sniper-artillery-is": ADD_VEHICLE, "ammo-sniper-artillery-clan": ADD_VEHICLE,
+  "ammo-arrow-iv-is": ADD_VEHICLE, "ammo-arrow-iv-clan": ADD_VEHICLE, "ammo-arrow-iv-homing-is": ADD_VEHICLE, "ammo-arrow-iv-homing-clan": ADD_VEHICLE,
+  // Artemis IV (p. 131) and the targeting computer (p. 148).
+  "artemis-iv-is": { addUnits: ["vehicle"], by: { vehicle: { slots: 0 } } }, "artemis-iv-clan": { addUnits: ["vehicle"], by: { vehicle: { slots: 0 } } },
+  "targeting-computer-is": ONE_ITEM, "targeting-computer-clan": ONE_ITEM,
+  // CASE (p. 136): automatic in a Clan unit.
+  "case-clan": ADD_VEHICLE,
+  // Special munitions of the chapter (pp. 133, 141-146), which go where their launcher does.
+  "ammo-armor-piercing-is": ADD_VEHICLE, "ammo-flechette-is": ADD_VEHICLE, "ammo-incendiary-ac-is": ADD_VEHICLE, "ammo-incendiary-ac-clan": ADD_VEHICLE,
+  "ammo-precision-is": ADD_VEHICLE, "ammo-precision-clan": ADD_VEHICLE, "ammo-flare-lrm-is": ADD_VEHICLE, "ammo-flare-lrm-clan": ADD_VEHICLE,
+  "ammo-improved-narc-ecm-is": ADD_VEHICLE, "ammo-improved-narc-explosive-is": ADD_VEHICLE, "ammo-improved-narc-haywire-is": ADD_VEHICLE, "ammo-improved-narc-nemesis-is": ADD_VEHICLE,
+  "ammo-narc-explosive-is": ADD_VEHICLE, "ammo-narc-explosive-clan": ADD_VEHICLE,
+  // The A-pods: BattleMech legs only (p. 131), though the Inner Sphere row lists vehicles for a current book.
+  "a-pods-is": { removeUnits: ["vehicle"] },
+  // Cargo: a vehicle's, not a BattleMech's (p. 135).
+  "cargo-standard-is": { removeUnits: ["mech", "industrialmech"] }, "cargo-standard-clan": { removeUnits: ["mech", "industrialmech"] },
+};
