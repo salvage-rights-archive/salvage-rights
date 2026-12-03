@@ -324,7 +324,7 @@ function engineCheck({ record }: CheckInput): Finding[] {
   }
   if (!isPositive(rating)) {
     out.push(finding("engine", "error", `The engine rating is ${num(rating)}; it must be a positive number.`, { where, cite: tm(PAGE.engineRating) }));
-  } else if (!own(ENGINE_WEIGHTS.rows, engineRatingOf(record)) && own(ENGINE_TYPES.types, type)) {
+  } else if (!own(ENGINE_WEIGHTS.rows, engineRatingOf(record)) && own(ENGINE_TYPES.types, type) && !own(ENGINE_TYPES.types[type]?.weightTable ?? {}, engineRatingOf(record))) {
     const built = engineRatingOf(record);
     out.push(finding("engine", "error", built === rating ? `An engine rated ${rating} is not in the engine table.` : `A Primitive 'Mech's engine rated ${rating} is built as a ${built}, which is not in the engine table.`, { where, cite: ENGINE_WEIGHTS.cite }));
   }
@@ -896,6 +896,11 @@ function partsCheck({ record, catalog }: CheckInput): Finding[] {
     const part = partIn(base, record.editionId); // the record's edition may print a part's tech base differently (Maximum Tech's gyros)
     const where = { field };
     const cite = part.cite ?? table.cite;
+    // A part only some editions print (Maximum Tech's large engines): a record of any other edition may not carry it.
+    if (part.onlyEditions !== undefined && !part.onlyEditions.includes(record.editionId)) {
+      const books = part.onlyEditions.map((id) => rulesetOf(id).rules?.name ?? id).join(" or ");
+      out.push(finding("parts", "error", `${part.name} ${what} is printed only in ${books}; a 'Mech under ${editionName(record.editionId)} may not carry it.`, { where, cite }));
+    }
     if (edition && !partListed(kind, key, ruleset) && !listsOpen(ruleset, record.rulesLevel)) {
       out.push(finding("parts", "error", notListed(`${part.name} ${what}`, edition), { where, cite: constructionCite(edition) }));
     }
@@ -1741,6 +1746,21 @@ function levelThreeCheck({ record }: CheckInput): Finding[] {
   const rules = rulesetOf(record.editionId).rules?.levelThree;
   if (rules === undefined) return [];
   const out: Finding[] = [];
+  const book = rules.book;
+  const large = rules.largeEngines;
+  if (large.types.includes(record.chassis.engine.type) && record.chassis.engine.rating < large.minRating) {
+    out.push(finding("level-three", "error", `A large engine is rated above 400; this one is rated ${num(record.chassis.engine.rating)}.`, { where: { field: "chassis.engine" }, cite: { book, page: large.page } }));
+  }
+  const systems = record.mounts.filter((m) => rules.targeting.systems.includes(stemOf(m.equipmentId ?? "")));
+  const counted = record.mounts.filter((m) => rules.targeting.counts.includes(stemOf(m.equipmentId ?? "")));
+  if (systems.length > 0) {
+    for (const extra of [...systems, ...counted].slice(1)) out.push(finding("one-per-unit", "error", `${extra.name} is one ${rules.targeting.what} too many; a 'Mech has one (a targeting computer or a C3 computer counts as one).`, { where: { mountId: extra.id }, cite: { book, page: rules.targeting.page } }));
+  }
+  for (const m of record.mounts) {
+    if (rules.commandConsole.stems.includes(stemOf(m.equipmentId ?? "")) && record.tons < rules.commandConsole.minTons) {
+      out.push(finding("level-three", "error", `A command console is for a heavy or assault 'Mech, ${rules.commandConsole.minTons} tons or more; this one is ${num(record.tons)} tons.`, { where: { mountId: m.id }, cite: { book, page: rules.commandConsole.page } }));
+    }
+  }
   if (record.unitType === "omnimech" || record.omni !== undefined) {
     for (const type of armorTypesUsed(record)) {
       if (rules.omniBarredArmor.types.includes(type)) out.push(finding("omni-armor", "error", `${partName(ARMOR, type)} armor may not be mounted on an OmniMech.`, { where: { field: type === record.chassis.armorType ? "chassis.armorType" : "patchwork" }, cite: { book: rules.book, page: rules.omniBarredArmor.page } }));

@@ -25,7 +25,7 @@ export interface EditionCost {
   /** Listed catalog ids the book prints no price for. The lookup never takes the current price for them, nor for a row the edition does not list. */
   unpriced: readonly string[];
   /** Where an edition that gives levels by list prices what a second book lists (Maximum Tech, Revised): that book, the page of its Weapon and Equipment Prices, and the page of the cost table that prices each kind of part. */
-  levelThree?: { book: string; pricePage: number; pages: Record<string, number>; prices: Record<string, Price>; ammo: Record<string, AmmoPrice> };
+  levelThree?: { book: string; pricePage: number; pages: Record<string, number>; prices: Record<string, Price>; ammo: Record<string, AmmoPrice>; unpriced: readonly string[] };
   /** The infantry and battle armor price list (p. 150): fixed prices by platoon type and suit. */
   units?: { page: number; platoons: Record<`${PlatoonMotive}:${PlatoonPriceRow}`, number>; suits: Record<string, number>; antiMechTimes: number };
 }
@@ -55,7 +55,13 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
   // (cockpit, sensors, musculature, structure, arm actuators) are on p. 87; the leg actuators, gyro, jump jets, heat sinks, armor and turret on p. 88; the engines are the Combined Engines Table, p. 58.
   levelThree: { book: "Maximum Tech, Revised", pricePage: 87, pages: { cockpit: 87, sensors: 87, musculature: 87, structure: 87, myomer: 87, actuators: 87, gyro: 88, jump: 88, heatSink: 88, armor: 88, turret: 88, engine: 58 },
     // The prices Maximum Tech prints that differ from the current books' or are absent from them (p. 87), by catalog id without its tech base ending: the heavy flamer and the null-signature system.
-    prices: { "heavy-flamer": 20_000, "null-signature-system": 2_000_000 },
+    prices: {
+      "heavy-flamer": 20_000, "null-signature-system": 2_000_000,
+      // The Expanded BattleMech Cost Table prices the sensors by the tonnage of the system (p. 87): the variable-range system 10,000 a ton, Multi-Trac II 5,000 a ton.
+      "variable-range-targeting": { perWeight: 10_000 }, "multi-trac-ii": { perWeight: 5_000 },
+    },
+    // The rows Maximum Tech lists and prints no price for: the long-range, short-range, anti-aircraft and Multi-Trac systems and the satellite uplink (pp. 87-89 have none), both tech bases.
+    unpriced: ["long-range-targeting", "short-range-targeting", "anti-aircraft-targeting", "multi-trac", "enhanced-satellite-uplink"].flatMap((stem) => [`${stem}-is`, `${stem}-clan`]),
     // Its ammunition prices a ton (p. 87), by catalog id without its tech base ending.
     ammo: { "ammo-heavy-flamer": { perTon: 2_000 } },
   },
