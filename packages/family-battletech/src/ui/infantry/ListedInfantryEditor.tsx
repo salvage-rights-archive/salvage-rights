@@ -11,7 +11,7 @@ import type { Catalog } from "../../rules/catalog";
 import { checkInfantry } from "../../rules/infantry/checks";
 import { infantryBv, infantryCost } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
-import { GUNNERY, listedInfantryBv1, listedPages, optionsOffered, platoonDamage, platoonEntriesOffered, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
+import { costCiteText, GUNNERY, listedInfantryBv1, listedPages, optionsOffered, platoonDamage, platoonEntriesOffered, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
 import { NumberField, SelectField, TextField } from "../aero/fields";
 import CopyAction, { CopyNotes } from "../editor/CopyAction";
 import LevelSelect from "../editor/LevelSelect";
@@ -71,7 +71,7 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
   const label = bvLabel(record.editionId, "infantry");
   const bvLevelThree = listedBv?.cites.some((c) => c.book === three?.book) === true;
   const bvCite = bvLevelThree ? `${three?.book ?? ""}, ${page(BV1_LEVEL_THREE.units.page)}` : page(pages.bv);
-  const costCite = cost.cite !== undefined && cost.cite.book !== ruleset.rules?.book ? `${cost.cite.book}, ${page(cost.cite.page)}` : page(pages.cost);
+  const costCite = cost.cite === undefined ? page(pages.cost) : costCiteText(cost.cite, cost.optionCite, ruleset.rules?.book);
 
   return (
     <div className="sr-page bt-editor" onBlur={endGroup}>

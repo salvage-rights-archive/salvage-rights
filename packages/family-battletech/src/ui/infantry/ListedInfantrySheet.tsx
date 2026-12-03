@@ -10,7 +10,7 @@ import type { EditionUnits, PlatoonEntry } from "../../data/master-rules-units";
 import type { Catalog } from "../../rules/catalog";
 import { infantryBv, infantryCost } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
-import { listedInfantryBv1, listedPages, platoonDamage, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
+import { costCiteText, listedInfantryBv1, listedPages, platoonDamage, platoonEntryOf, platoonMoveText, platoonName, startingTroopers } from "../../rules/listed-units";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import SheetTable from "../sheet/SheetTable";
 import { INK, squeeze } from "../sheet/text";
@@ -50,7 +50,7 @@ export function listedInfantryFacts(record: InfantryRecord, catalog: Catalog): s
   const three = units.levelThree;
   const held = three === undefined ? [] : three.options.filter((o) => record.listed?.options?.includes(o.id) === true && o.for.includes(entry.motive));
   // Where a price or a Battle Value comes from Maximum Tech (a Level Three type or special equipment) its page is that book's, else the Master Rules book's.
-  const costAt = cost.cite !== undefined && cost.cite.book !== ruleset.rules?.book ? `${cost.cite.book}, p. ${String(cost.cite.page)}` : `p. ${String(pages?.cost ?? 0)}`;
+  const costAt = cost.cite === undefined ? `p. ${String(pages?.cost ?? 0)}` : costCiteText(cost.cite, cost.optionCite, ruleset.rules?.book);
   const bvAt = listedBv.cites.some((c) => c.book === three?.book) ? `${three?.book ?? ""}, p. ${String(BV1_LEVEL_THREE.units.page)}` : `p. ${String(pages?.bv ?? 0)}`;
   return [
     `${platoonName(entry)}, ${record.techBase === "clan" ? "Clan" : "Inner Sphere"} technology`,

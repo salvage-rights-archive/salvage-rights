@@ -86,7 +86,9 @@ export interface EditionVehicleLevelThree {
   armor: string[];
   armorPage: number;
   /** The turret options (pp. 65-66): the motive types sponsons are for (tracked, wheeled and VTOL: structure bars the naval vessel and the hovercraft), and the one that has a chin turret. */
-  turrets: { sponsonMotives: string[]; chinMotives: string[]; page: number; sponsonPage: number; chinPage: number };
+  turrets: { sponsonMotives: string[]; chinMotives: string[]; page: number; sponsonPage: number; chinPage: number; costPage: number; sponsonPerTon: number };
+  /** The page that says a location holds one special item (p. 67). */
+  occupancyPage: number;
   /** Dual and co-axial rotors (p. 66), for a VTOL. */
   rotors: { kinds: string[]; motives: string[]; page: number };
   /** The jet booster (p. 66, VTOL only) and the supercharger (p. 84): the motive types each is for. */
@@ -362,7 +364,9 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
       enginePage: 58,
       armor: ["light-ferro-fibrous", "heavy-ferro-fibrous", "laser-reflective", "laser-reflective-clan", "reactive", "reactive-clan"],
       armorPage: 75,
-      turrets: { sponsonMotives: ["tracked", "wheeled", "vtol"], chinMotives: ["vtol"], page: 65, sponsonPage: 66, chinPage: 66 },
+      // A pair of sponsons is priced 4,000 a ton of the pair on the Expanded Vehicle Costs Table (p. 88).
+      turrets: { sponsonMotives: ["tracked", "wheeled", "vtol"], chinMotives: ["vtol"], page: 65, sponsonPage: 66, chinPage: 66, costPage: 88, sponsonPerTon: 4_000 },
+      occupancyPage: 67,
       rotors: { kinds: ["dual", "co-axial"], motives: ["vtol"], page: 66 },
       booster: { stems: ["vtol-jet-booster"], motives: ["vtol"], page: 66 },
       supercharger: { stems: ["supercharger"], barredMotives: ["vtol", "hydrofoil", "naval", "submarine"], page: 84 },

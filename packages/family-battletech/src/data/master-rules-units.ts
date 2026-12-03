@@ -61,6 +61,8 @@ export interface EditionUnitsLevelThree {
   narcMost: Record<PlatoonMotive, number>;
   /** The page of the price table that holds the platoon prices (p. 88). */
   costPage: number;
+  /** The page that says combat engineers carry no special equipment (p. 41). */
+  engineersPage: number;
 }
 
 export interface SuitOption {
@@ -191,6 +193,7 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
     lrmRange: [8, 6, 4, 2, 0, 0, 0, 2, 2, 2, 4, 4, 5],
     narcMost: { foot: 4, motorized: 4, jump: 3 },
     costPage: 88,
+    engineersPage: 41,
     options: [
       { id: "ecm", name: "ECM suits", for: ["foot", "motorized", "jump"], page: 38, cost: { times: 2, last: true }, bv: { plus: 1 } },
       { id: "camo", name: "Camo suits", for: ["foot", "motorized", "jump"], page: 38, cost: { times: 2, last: true }, bv: { plus: 1 } },

@@ -128,6 +128,8 @@ export interface BaCost {
   unpriced: string[];
   /** Under an edition whose book lists fixed suits: the book and page of the table that prices this unit (Maximum Tech's for a submersible suit). */
   cite?: { book: string; page: number };
+  /** Where the equipment priced beside it is printed, when the unit carries any. */
+  optionCite?: { book: string; page: number };
 }
 
 export function unitCost(record: BaRecord, catalog: Catalog): BaCost {
@@ -136,7 +138,7 @@ export function unitCost(record: BaRecord, catalog: Catalog): BaCost {
   const units = listedUnits(ruleset);
   if (units && ruleset.rules) {
     const listed = listedSuitCost(record, units, ruleset.rules.cost);
-    return { lines: listed.lines.map((l) => ({ label: l.what, cost: l.amount })), perSuit: 0, total: listed.total ?? 0, unpriced: listed.total === undefined ? ["the suit"] : [], cite: listed.cite };
+    return { lines: listed.lines.map((l) => ({ label: l.what, cost: l.amount })), perSuit: 0, total: listed.total ?? 0, unpriced: listed.total === undefined ? ["the suit"] : [], cite: listed.cite, ...(listed.optionCite === undefined ? {} : { optionCite: listed.optionCite }) };
   }
   const cls = weightClassOf(record.weightClass);
   const lines: BaCostLine[] = [];

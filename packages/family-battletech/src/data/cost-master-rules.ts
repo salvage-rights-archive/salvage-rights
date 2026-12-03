@@ -26,8 +26,14 @@ export interface EditionCost {
   unpriced: readonly string[];
   /** Where an edition that gives levels by list prices what a second book lists (Maximum Tech, Revised): that book, the page of its Weapon and Equipment Prices, and the page of the cost table that prices each kind of part. */
   levelThree?: { book: string; pricePage: number; pricePages?: Record<string, number>; pages: Record<string, number>; prices: Record<string, Price>; ammo: Record<string, AmmoPrice>; unpriced: readonly string[];
+    /** The sensor packages the Expanded BattleMech Cost Table prices by the 'Mech's tonnage in place of the standard sensors (p. 87), by catalog id without its tech base ending: C-bills a ton of the 'Mech. */
+    sensors: Record<string, number>;
+    /** The heat sinks the Expanded BattleMech Cost Table prices on its own rows (p. 88), by the chassis heat sink type: the price of each and how many the engine gives free (the table frees only the standard sink's ten). */
+    heatSinks: Record<string, { each: number; free: number }>;
+    /** A slot of component armor (p. 87). */
+    componentArmorPerSlot: number;
     /** The platoon types Maximum Tech adds, by entry id: the Expanded Infantry Costs Table (pp. 88-89) and the engineer platoon (p. 41). */
-    units?: { page: number; platoons: Record<string, number> } };
+    units?: { page: number; jumpPage: number; optionsPage: number; platoons: Record<string, number> } };
   /** The infantry and battle armor price list (p. 150): fixed prices by platoon type and suit. */
   units?: { page: number; platoons: Record<`${PlatoonMotive}:${PlatoonPriceRow}`, number>; suits: Record<string, number>; antiMechTimes: number };
 }
@@ -61,19 +67,25 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
       "heavy-flamer": 20_000, "null-signature-system": 2_000_000,
       // The combine of a utility 'Mech is 150,000 (p. 87); the turrets are priced 10,000 a ton of turret on the Expanded BattleMech Cost Table (p. 88).
       combine: 150_000, "battlemech-turret-shoulder": { perWeight: 10_000 }, "battlemech-turret-head": { perWeight: 10_000 }, "battlemech-turret-quad": { perWeight: 10_000 },
-      // The Expanded BattleMech Cost Table prices the sensors by the tonnage of the system (p. 87): the variable-range system 10,000 a ton, Multi-Trac II 5,000 a ton.
-      "variable-range-targeting": { perWeight: 10_000 }, "multi-trac-ii": { perWeight: 5_000 },
+      // The variable-range and Multi-Trac II systems are sensor packages priced in the sensors line (`sensors` below), so the item adds nothing of its own.
+      "variable-range-targeting": 0, "multi-trac-ii": 0,
       // The Expanded Vehicle Costs Table (p. 88): additional crew 5,000; amphibious equipment, coolant systems, the mobile HQ's communications gear and the drone control, remote and sensor equipment 10,000 a ton; the dune buggy the
       // vehicle's tonnage squared x 10 and the snowmobile x 1; the mast mount 50,000. The bridgelayer, bulldozer, minesweeper, MASH unit and jet booster print the figures the catalog already prices them at.
       "additional-crew": 5_000, "amphibious-equipment": { perWeight: 10_000 }, "coolant-system": { perWeight: 10_000 }, "mobile-hq": { perAmount: 10_000 },
       "drone-carrier-package": { perWeight: 10_000 }, "drone-remote-equipment": { perWeight: 10_000 }, "drone-sensor-equipment": { perWeight: 10_000 },
       "dune-buggy-equipment": { perUnitTonSquared: 10 }, "snowmobile-equipment": { perUnitTonSquared: 1 },
     },
+    // The Expanded BattleMech Cost Table's Sensors rows (p. 87): Tonnage is the 'Mech's, as for the musculature. The standard sensors are 2,000 a ton, so these replace that line.
+    sensors: { "variable-range-targeting": 10_000, "multi-trac-ii": 5_000 },
+    // The Heat Sinks rows (p. 88): "2,000 per each over 10" is the standard sink's alone; the double, compact and laser rows read "each", so every compact sink is charged, the engine's ten included (owner ruling of 2026-12-03).
+    heatSinks: { compact: { each: 3_000, free: 0 }, laser: { each: 6_000, free: 0 } },
+    componentArmorPerSlot: 150_000,
     // The rows Maximum Tech lists and prints no price for: the long-range, short-range, anti-aircraft and Multi-Trac systems and the satellite uplink (pp. 87-89 have none), both tech bases.
     // The utility 'Mech's cargo bay has no price either: the Utility Mech Equipment Table prints none (p. 65), nor do the vehicle tables for vehicle jump jets (the 'Mech jump jet price is a 'Mech's, p. 88).
     unpriced: ["long-range-targeting", "short-range-targeting", "anti-aircraft-targeting", "multi-trac", "enhanced-satellite-uplink", "cargo-bay", "hand-held-weapon", "vehicle-jump-jets"].flatMap((stem) => [`${stem}-is`, `${stem}-clan`]),
-    // The LRM platoon shares the SRM row of the Expanded Infantry Costs Table (foot 1,400,000, motorized 2,240,000, jump 2,800,000), and combat engineers cost 3 million (p. 41; p. 89 lists them under motorized).
-    units: { page: 88, platoons: { "foot-lrm": 1_400_000, "motorized-lrm": 2_240_000, "jump-lrm": 2_800_000, "motorized-engineers": 3_000_000 } },
+    // The LRM platoon shares the SRM row of the Expanded Infantry Costs Table (foot 1,400,000, motorized 2,240,000, jump 2,800,000), and combat engineers cost 3 million (p. 41; the table lists them under motorized, p. 88). The foot and motorized
+    // rows are on p. 88, the jump rows on p. 89, and the Special Equipment and Training rows (the options, and submersible battle armor) on p. 89.
+    units: { page: 88, jumpPage: 89, optionsPage: 89, platoons: { "foot-lrm": 1_400_000, "motorized-lrm": 2_240_000, "jump-lrm": 2_800_000, "motorized-engineers": 3_000_000 } },
     // Its ammunition prices a ton (p. 87), by catalog id without its tech base ending.
     ammo: {
       "ammo-heavy-flamer": { perTon: 2_000 }, "ammo-light-ac-2": { perTon: 2_000 }, "ammo-light-ac-5": { perTon: 5_000 },

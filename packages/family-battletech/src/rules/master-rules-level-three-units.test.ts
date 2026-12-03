@@ -210,3 +210,24 @@ describe("the records keep what they carry", () => {
     expect(platoonEntryOf(record)).toBeUndefined();
   });
 });
+
+describe("the pages a platoon's or suit's price comes from (T41 of review 9)", () => {
+  const cite = (record: InfantryRecord) => {
+    const found = listedInfantryCost(record, U, MASTER_RULES_REVISED_COST, catalog);
+    return [found.cite, found.optionCite];
+  };
+  it("names Maximum Tech p. 88 for a foot or motorized LRM platoon's price and p. 89 for the equipment priced beside it, and p. 89 alone for a jump platoon with none", () => {
+    expect(cite(platoon("foot-lrm"))).toEqual([{ book: MAXIMUM, page: 88 }, undefined]);
+    expect(cite(platoon("foot-lrm", {}, { options: ["ecm"] }))).toEqual([{ book: MAXIMUM, page: 88 }, { book: MAXIMUM, page: 89 }]);
+    expect(cite(platoon("motorized-engineers"))).toEqual([{ book: MAXIMUM, page: 88 }, undefined]);
+    expect(cite(platoon("jump-lrm"))).toEqual([{ book: MAXIMUM, page: 89 }, undefined]);
+    expect(cite(platoon("jump-lrm", {}, { options: ["camo"] }))).toEqual([{ book: MAXIMUM, page: 89 }, { book: MAXIMUM, page: 89 }]);
+  });
+  it("keeps a Master Rules platoon's price on that book's page and puts the equipment on Maximum Tech's", () => {
+    expect(cite(platoon("foot-rifle", {}, { options: ["ecm"] }))).toEqual([{ book: expect.stringContaining("Master Rules"), page: 150 }, { book: MAXIMUM, page: 89 }]);
+    const suit = U.suits.entries.find((s) => s.id === "standard-is")!;
+    const squad = { ...newListedBattleArmor(MR, suit, suit.options[0]), rulesLevel: "experimental" as const, listed: { entry: suit.id, option: suit.options[0]!.id, options: ["submersible"] } };
+    const found = listedSuitCost(squad, U, MASTER_RULES_REVISED_COST);
+    expect([found.cite.page, found.optionCite]).toEqual([150, { book: MAXIMUM, page: 89 }]);
+  });
+});
