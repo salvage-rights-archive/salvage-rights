@@ -116,6 +116,13 @@ the time he has (ch. 36). Ch. 52 is the first full report card, and it settles t
 The exchange rate is the setting's; we do not yet model a merits ledger, and adding one is a feature decision
 rather than a transcription.
 
+**Patronage skips the ledger, and the story says so (ch. 92).** The Brain Flush Arc had been saving a thousand
+merits toward arrives free, "customized for your genetic profile", in a bio-hazard case handed over on the
+elevator down to San Teodoro — the emperor's apology "for making you fight Radecki. And that one functioning
+mine." Cassie adds that the **Comprehensive G-Force Adaptation** is waiting too, on condition of a summer at
+Auctoritas Station under monitoring. The merits economy is the route for a cadet without a patron, which is worth
+stating in a game that prices enhancements in merits.
+
 **G-force tolerance.** Derived from Fitness, never stored: `3.5 + 0.4 × Fitness`, capped at 9 g. Fitness 3 — the
 human baseline — is 4.7 g, which is Arc's measured figure (ch. 6); Fitness 5 is Cassie's 5.5 g (ch. 7); the ceiling
 is the 9 g a veteran pilot can pull beyond grav-field compensation (ch. 7). **More than 5 g** clears the space-based

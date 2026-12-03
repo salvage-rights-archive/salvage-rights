@@ -3982,3 +3982,42 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open, filed where the docs keep them.** Whether the senate's temporary priority survives the war, and whether anyone presses a ship (`11-` §10). Who Cui Jia is and why she chose Vidako, which she declines to say (`12-` §8). And whether the reported three carriers at Shaii'veth are the order of battle or a newsroom's arithmetic — Arc does not believe the numbers, and `06-` records them as reported (`06-`, ch. 91).
 
 **Not added.** The author's note (Patreon at chapter 111, the Guild Mage volume seven release, and the design note on old and new technology coexisting — grav-generators on core worlds, among the rich, in new fleet equipment and where the Imperium has subsidised development), the advertisement, and the dramatis personae's annotations — "Thoroughly kissed.", "Doing the kissing.", "S-M-R-T.", "Has been tutored by Arc all summer.", "Son of Algae farmers, which is just as nasty as it sounds.", "Amused by all this nonsense.", "Nominal leader of the Zuran contingent of cadets."
+
+## Chapter 92 — Morena
+
+**Stated.** 13 August 2848, Pinnacle Station down to San Teodoro and the academy — the arrival, and the first chapter of the sweep with the new intake in it.
+
+**The reunion, with an audience.** Arc finds Cassie's scent before he finds her — rose and jasmine, fruit, sandalwood, some kind of pepper, the smell of the first night in New Toledo — and Jessica Morrow clears her throat to point out that more than a dozen people have stopped in the concourse with tablets. The cordon holding them back is all imperial guard, and it is part of Cassie's negotiation with her father: a **full security detail** this year, "between what happened with Radecki and the war", "basically all good, as far as you're concerned", and a warning that privacy will be harder to find.
+
+**Nil.** One guard is nothing like the others: blonde dreadlocks and multi-coloured hair falls half tied back, a rumpled jacket, a tablet she never puts down, and a seat in the waiting area rather than a place in the cordon. She puts "the local network on the fritz for the next ten minutes", declines to send everyone's tablets a virus that would delete their footage, and introduces herself as Nil — **Lynn Clarke**, fourth-class cadet, and **Cassie's recommendation to the academy for this year's class**. She joined the Guard because the alternative was "some deep, dark hole like Nepenthe" with her legal record wiped, and stays for the lace: "it's the only way to get legal neural lace in the Imperium." Jessica calls her the best computer mind in the guard and "a decision I'm certain to regret", and she opens Arc's tablet without being told the password.
+
+**The elevator down.** The party takes over an entire car and station security clears the platform. Jessica and two guards wall off a pair of seats; C'rise sits behind them. Cassie's news: **Radecki's father** looks "pretty certain" to be finished as a senator, the family is "hoping for actual prison time", and he is "confined to their quarters on Auctoritas Station… when they aren't on trial" — though "he still has a lot of friends. People who owe him favors." Then the gift: a small white case with bio-hazard stickers, cold to the touch, holding a **Hyper Efficient Brain Flush** "customized for your genetic profile" — her father's apology "for making you fight Radecki. And that one functioning mine." The **Comprehensive G-Force Adaptation** is still waiting, and still needs a summer at Auctoritas under monitoring.
+
+**The descent.** A flight of **Kestrels** goes past the car windows — "Of course. It's tradition" — and the new cadets gasp. "That should be me next year," Arc says. Cassie warns she will complain about being on a different track, admits she has thought about thrusters on Lady Ren so she could join him, and says she will qualify on a **Janissary** "because that's the base model". Lady Ren herself is "better than ever" after Jastrow's crew put her back together.
+
+**Hard Burn, and a tent.** Cassie suggests Arc volunteer for the Hard Burn march. "We could share a tent." Iceni has already volunteered them; Lyra is in on it.
+
+**The tarmac.** Kekoa meets them at San Teodoro, eyes twitching at the size of the guard detail, and gives "nearly the exact same speech" as the year before. The new cadets look up, and Cui Jia says the sky "isn't blue"; Arc explains that K'in is orange and not as far toward yellow as Zurah's sun, that Neto is outright red, and that together they make blue and green look like mud, while Vijay promises them black leaves. **Badar Hall** is theirs this year, because the halls rotate when a class graduates. Then a pile of crates ten metres high: **Milla Cieszyński**, third class, from Morena, in camouflage pants, a black tank top and a bandana, arguing with maintenance about quarantine. "Artifacts from K2-155d… You won't believe what we found."
+
+**Matched already.** Pinnacle Station and the elevator (`11-` §3, chs 1, 85); Jessica, C'rise and the guard (`22-`, chs 22, 57); Kekoa and Hard Burn (`22-`, `12-`, chs 8–10); Tycho Hall and the dormitories (`12-` §6); the Janissary and Lady Ren (`07-`, `12-`, chs 80–85); merits and genetic treatment (`08-`, chs 36, 52); the Guard as a route to the lace (`19-` §2); Milla and the summer dig (`22-`, ch. 80); the three academies and Morena (`11-` §3); Vidako's twin suns (`04-` §4, ch. 71).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Lynn Clarke** | A fourth-class cadet on Cassie's recommendation, and a hacker | `22-` |
+| **Cassie's detail** | The negotiation, and the guards meant to be invisible | `22-` |
+| **The Brain Flush** | Tailor-made, cold in its case, given as an apology | `08-` |
+| **The trial's state** | Confined to quarters, career finished, prison hoped for | `11-` §10 |
+| **The Kestrel flyby** | Tradition on the elevator descent | `11-` §3 |
+| **Badar Hall's rotation** | The halls change hands with the graduating class | `12-` |
+| **K2-155d** | The dig, the crates and the quarantine argument | `11-` §2, `11-` §10 |
+| **Morena** | Milla's home world | `11-` §2 |
+| **Milla's return** | Third class, and the fight over the crates | `22-` |
+| **Jessica and Kekoa** | Third class and detail commander; the same speech again | `22-` |
+| **Vogel's authority** | Her name overrides the quarantine rule | `22-` |
+| **The lace line** | "The only way to get legal neural lace", said here first | `19-` §2 |
+
+**Open, filed where the docs keep them.** What the K2-155d crates hold, since the chapter stops at the question (`11-` §10). Who tries the senator, on what charges and with what verdict — advanced again and still unanswered (`11-` §10). And whether Cassie puts thrusters on Lady Ren to reach the zero-g track, which she is only thinking about (`22-`).
+
+**Not added.** The author's note (Patreon at chapter 112, the Discord, the mech-stat link, and the pleasure of writing cadets younger than the main cast), the advertisement, and the dramatis personae's annotations — "Back among friends.", "Has plans for the annual lake march.", "Mostly went through it, though she did get to keep her hair...", "Finds the sky quite disturbing.", "Politicking.", "Now in charge of a whole detail.", "L337 H4X0R.", "Thinks they're just gonna let him wander around lost... lol", "Had an exciting summer vacation.", "Amused by reactions."

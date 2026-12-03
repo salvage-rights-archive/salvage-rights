@@ -56,7 +56,7 @@ corpsman monitors the first connections (chs. 23, 135).
   It's never been attempted on any of my people before" (ch. 30). She spends the book wishing she had an AI (ch. 135).
 - **The Emperor** — Altair wonders "what it might be like to have a shackled AI" (ch. 64).
 - **Most of the Imperium** — the technology is bound to military pilot service. An Imperial Guard recruit calls the
-  Guard "the only way to get legal neural lace in the Imperium" (ch. 135).
+  Guard "the only way to get legal neural lace in the Imperium" — **Lynn Clarke**, in the ch. 92 scene that introduces her, and again at ch. 135.
 
 ## 3. What it costs
 

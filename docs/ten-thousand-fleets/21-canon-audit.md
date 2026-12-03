@@ -2567,3 +2567,45 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 3. Whether the reported Shaii'veth numbers are real — `06-`, with Arc's doubt attached.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
+
+## 68. Chapter 92 (Morena), checked
+
+13 August 2848, Pinnacle Station down to San Teodoro and the academy. The arrival chapter, and the first one in the sweep with the new intake in it.
+
+**What it establishes.**
+
+- **Cassie's security detail** (`22-`). The negotiation with her father, and guards who are meant to be invisible.
+- **Lynn Clarke** (`22-`). A fourth-class cadet on Cassie's recommendation, and the Guard's computer specialist.
+- **The Brain Flush handover** (`08-`). Tailor-made, delivered cold in a bio-hazard case, given as an apology.
+- **The trial's state** (`11-` §10). Confined to quarters between hearings; career finished; prison hoped for.
+- **The Kestrel flyby** (`11-` §3). The tradition on the descent to San Teodoro.
+- **Badar Hall's rotation** (`12-`). Halls change hands with the graduating class.
+- **K2-155d** (`11-` §2, `11-` §10). The dig, the crates, the quarantine argument, and the untouched find.
+- **Morena and Milla** (`11-` §2, `22-`). A core world gains one native, and Milla comes back a third class.
+- **Jessica and Kekoa** (`22-`). The detail's commander, and the same speech for a new year.
+- **The lace line** (`19-` §2). The Guard as the legal route to lace, said here first.
+
+**Matched already, and left alone.** Pinnacle Station and the elevator (`11-` §3); Jessica, C'rise and the Guard (`22-`, `12-`); Kekoa and Hard Burn (`22-`); Tycho Hall (`12-` §6); the Janissary and Lady Ren (`07-`, `12-`); merits and enhancements (`08-`); the Guard's lace route (`19-` §2); Milla and the dig (`22-`, ch. 80); the twin suns (`04-` §4); the three academies (`11-` §3).
+
+**Judgement calls.**
+
+1. **Lynn Clarke's cast row was corrected, not appended to.** It read "Imperial Guard, joins later for the lace" with ch. 135, and ch. 92 is her introduction — a fourth-class cadet in this year's intake, on Cassie's recommendation. The row now starts there, with 135 kept as her later material.
+2. **The lace line's first appearance moves from 135 to 92.** Same speaker, earlier chapter, and `19-` §2 now cites both rather than attributing the line to a chapter that only repeats it.
+3. **Radecki's confinement is recorded as Cassie's account, not as procedure.** "Confined to their quarters… when they aren't on trial" establishes that a restraint exists; nothing says who imposed it, on what authority, or whether it is bail. `11-` §10 keeps the question open.
+4. **The Brain Flush is recorded as patronage, not as a rules change.** `08-` now says a patron can bypass the merits price; the thousand-merit figure and the worked sheet are untouched.
+5. **The adaptation's conditions repeat ch. 88, so `species/human.md` was left alone.** The ch. 92 passage adds who hands the vial over and when, not what the treatment requires.
+6. **K2-155d is filed as a world and a cargo, not as a plot.** The chapter's last line is a hook; `11-` §2 records the world, the crates and the quarantine argument, and `11-` §10 files the find as open rather than inferring it.
+7. **The identification of the dig with Milla's summer rests on her own "we found".** Ch. 80 never names a world; ch. 92 has her organising the crates and speaking in the first person, which links them without describing the site.
+8. **Badar's rotation is recorded as a rule.** Ch. 3 put Ireti at Badar Hall; ch. 92 explains why a hall changes hands, which is exactly the institutional detail `12-` exists to carry.
+9. **The Kestrel flyby is tradition and nothing more.** Nothing says who flies them, and "That should be me next year" is Arc's expectation rather than the arrangement, so the row does not promise him a flyby.
+10. **Morena gains a face and keeps its function.** The row said core world and a hard target; ch. 92 adds that Milla is from there, which is all the chapter gives and does not turn a marine world into a cadet one.
+11. **Jessica's year is recorded as the cast list gives it.** She is a third class here, where `22-` had her posing as a cadet without a year; the row now says which, and the detail-command fact beside it.
+12. **The guard contingent is not counted.** "More than a dozen people" in the concourse are onlookers, not guards, and the size of Cassie's detail is left as the chapter's "full security detail" rather than totalled into a number `12-` would have to defend.
+
+**Open, and where each one now lives.**
+
+1. What the K2-155d crates hold — `11-` §10.
+2. Who tries the senator, on what charges, with what verdict — `11-` §10.
+3. Whether Lady Ren gets thrusters for the zero-g track — `22-`, Cassie's row.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
