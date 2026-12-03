@@ -23,7 +23,7 @@ export function protoBookUi(editionId: string): ProtoBook | undefined {
   const book = protoBookOf(editionId);
   const rules = rulesetOf(editionId).rules;
   if (book === undefined || rules === undefined) return undefined;
-  return { name: bookName(book.name), chassisPage: book.rules.pages.chassis, costPage: rules.cost.tables.protomech, pricePage: rules.cost.pricePage, bvPages: `pp. 154-${String(PROTO_DEFENSIVE.page)}` };
+  return { name: bookName(book.name), chassisPage: book.rules.pages.chassis, costPage: rules.cost.tables.protomech, pricePage: rules.cost.pricePage, bvPages: `pp. ${String(PROTO_DEFENSIVE.vehiclePage)}-${String(PROTO_DEFENSIVE.page)}` };
 }
 
 /** "The book, p. 124": a page of the book as the screens print a cite. */

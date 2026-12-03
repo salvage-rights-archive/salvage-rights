@@ -57,27 +57,27 @@ export interface EditionVehicleRules {
 }
 
 /** How the book builds a ProtoMech where it differs from TechManual (pp. 124-126, audit A section 5.3). The ProtoMech code reads this through `rulesetOf(record.editionId).rules?.protomech`; a ruleset
- * with none keeps the current code. Every structure, armor, engine, jump jet, heat sink and location figure the book prints equals TechManual's (audit A 5.3), so none is repeated: what is here is
- * what the book adds, drops or reads differently. */
+ * with none keeps the current code. Every structure, armor, engine, jump jet, heat sink and location figure the book prints equals TechManual's (audit A 5.3), so none is repeated, nor the weight range
+ * (`PROTO_WEIGHT` holds it, and `ultraheavy` says the book stops at its standard top): what is here is what the book adds, drops or reads differently. The book has no years, eras or rules levels, and the
+ * ProtoMech checks skip those wherever the edition has a book (rules/protomech/checks.ts), so nothing here switches them off. */
 export interface EditionProtoRules {
-  /** The weights the book builds: 2 to 9 tons in whole tons (p. 124), and no Ultraheavy band, quad or glider. */
-  weight: { min: number; max: number };
-  /** The printed page of each rule a finding rests on: the chassis (weight, tech base, biped, structure) p. 124; the cockpit, engine, jump jets, armor and location limits p. 125; the main gun, rear
+  /** Whether the book has the Ultraheavy band (10 to 15 tons, with the quad and the glider): it has not, its weights end at the 9 tons of p. 124, whole tons only. */
+  ultraheavy: boolean;
+  /** The printed page of each rule a finding rests on: the chassis (weight, tech base, biped, structure) p. 124; the cockpit, engine, jump jets, armor, location limits and the equipment a ProtoMech has (all the Clan BattleMech equipment but what is named) p. 125; the main gun, rear
    * fire, heat sinks, launchers and ammunition p. 126. `weight` is the 'Mech rule that a unit's weight may not fall short of its tonnage (p. 116), which the ProtoMech procedure says it is based on
    * (p. 124): our reading, so the ProtoMech's unspent weight is an error as the 'Mech's is. */
-  pages: { chassis: number; cockpit: number; engine: number; jump: number; armor: number; locations: number; torsoWeight: number; mainGun: number; rear: number; heat: number; launchers: number; ammo: number; weight: number };
+  pages: { chassis: number; cockpit: number; engine: number; jump: number; armor: number; locations: number; equipment: number; torsoWeight: number; mainGun: number; rear: number; heat: number; launchers: number; ammo: number; weight: number };
   /** The ProtoMech Ammunition Weights Table (p. 126) rows that name a Clan weapon, by catalog id: the kilograms a shot weighs are the figure of `PROTO_AMMO_KG` for the same id (equal to TechManual's). The
    * table's first column names ammunition classes, so its AC/2 and AC/5 are read as every Clan autocannon of those sizes, the Ultra and the LB-X (our reading of p. 126; both fit a ProtoMech's main gun). A weapon not listed weighs its ammunition as the same ammunition weighs for
    * other units, a ton over the shots a ton (the page says its weights are rounded for ease and may differ from the same ammunition's in other units), and is worked out from the catalog. */
   ammoRows: string[];
   /** The kilograms one missile weighs, by launcher kind (`PROTO_LAUNCHERS` key): the table's LRM is 25 kg for 3 missiles, the SRM 10 a missile. The Streak SRM is not on the table: read as the SRM's 10
    * (our reading; the Hydra's sheet in Technical Readout: 3060 (FanPro 10987), p. 200, weighs "Ammo (Streak) 10" for a Streak SRM 3 at 300 kg, and its cost on p. 195 buys that weight: both agree). A kind not
-   * here is not a launcher the book has (the Streak LRM). */
+   * here is not a launcher the book has (the Streak LRM). A bin's weight is rounded up to the whole kilogram (our reading of p. 126, which prints no rounding: kept from TechManual p. 88), so an LRM bin
+   * of a number of missiles that is not a multiple of 3 (100 missiles are 833.33 kg) weighs the next whole kilogram (834). */
   missileKg: Record<string, number>;
   /** What the book keeps from a ProtoMech by catalog id stem, and the page that says so (p. 125: special construction, MASC, CASE, A-pods, targeting computers; p. 126: ATMs, double heat sinks). */
   barred: { what: string; stems: string[]; page: number }[];
-  /** ProtoMech check ids that do not apply: the book has no years, eras or rules levels to ask for. */
-  checksOff: string[];
 }
 
 export interface EditionRules {
@@ -240,8 +240,8 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
   },
   units: MASTER_RULES_REVISED_UNITS,
   protomech: {
-    weight: { min: 2, max: 9 },
-    pages: { chassis: 124, cockpit: 125, engine: 125, jump: 125, armor: 125, locations: 125, torsoWeight: 126, mainGun: 126, rear: 126, heat: 126, launchers: 126, ammo: 126, weight: 116 },
+    ultraheavy: false,
+    pages: { chassis: 124, cockpit: 125, engine: 125, jump: 125, armor: 125, locations: 125, equipment: 125, torsoWeight: 126, mainGun: 126, rear: 126, heat: 126, launchers: 126, ammo: 126, weight: 116 },
     ammoRows: ["ams-clan", "heavy-machine-gun-clan", "light-machine-gun-clan", "machine-gun-clan", "narc-missile-beacon-clan", "ultra-ac-2-clan", "ultra-ac-5-clan", "lb-2-x-ac-clan", "lb-5-x-ac-clan"],
     missileKg: { lrm: 25 / 3, srm: 10, streak: 10 },
     barred: [
@@ -252,6 +252,5 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
       { what: "ATMs", stems: ["atm-3", "atm-6", "atm-9", "atm-12"], page: 126 },
       { what: "double heat sinks", stems: ["double-heat-sink"], page: 126 },
     ],
-    checksOff: ["level", "year", "era"],
   },
 };
