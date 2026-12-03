@@ -9,11 +9,11 @@
 // below wraps `check` in an arrow for that reason.
 //
 // Our readings, where the books are silent (listed in the plan's handoff): (1) AeroTech 2 says only that an aerospace fighter may be Omni "in the same way as OmniMechs"; we let its pods carry heat
-// sinks as an OmniMech's do (AeroTech 2: Revised, p. 55, and TechManual p. 193 say so) and no fuel (its book names none). (2) A base's heat sinks and fuel are the base's; a configuration's own
-// level is the highest of its base and pods. (3) CASE, ammunition and heat sinks take no weapon slot in an arc under the current rules (TechManual p. 196); how the older books count them is as `fighterArcs` has it.
+// sinks as an OmniMech's do (AeroTech 2: Revised, p. 55, and TechManual p. 193 say so) and fuel (its own Vandal carries a ton of it in its Primary, printed p. 85). (2) A base's heat sinks and fuel are the base's; a configuration's own
+// level is the highest of its base and pods. (3) CASE, ammunition and heat sinks take no weapon slot in an arc under the current rules (TechManual p. 196); AeroTech 2 (p. 47) and its Revised Edition (p. 66) limit weapons, so CASE takes none there either (`FIGHTER_FIGURES.arms`).
 import { OMNI_TECHNOLOGY } from "../data/chassis";
 import type { RulesLevel } from "../data/chassis";
-import { FIGHTER_FIGURES, aeroEditionName, figureOf, omniFighterCite, omniFighterOf } from "../data/aero";
+import { aeroEditionName, omniFighterCite, omniFighterOf } from "../data/aero";
 import type { OmniFighterTopic } from "../data/aero";
 import { aeroWeaponOffered, AERO_WEAPON_EDITIONS } from "../data/aero-weapons";
 import { podMountable } from "./catalog";
@@ -411,8 +411,6 @@ export function omniFindings(record: AeroRecord, catalog: Catalog): AeroFinding[
   }
   if (record.fuelTons < link.baseFuelTons) {
     out.push(note("omni-fuel", "error", `This configuration carries ${tonsText(record.fuelTons)} of fuel and its base ${tonsText(link.baseFuelTons)}; the base's internal fuel cannot be lowered.`, { where: { field: "fuelTons" }, ...withCite(stepCite(edition, "fuel")) }));
-  } else if (record.fuelTons > link.baseFuelTons && figureOf(FIGHTER_FIGURES.podFuel, edition) === undefined) {
-    out.push(note("omni-pod-fuel", "warning", `This configuration carries ${tonsText(tidy(record.fuelTons - link.baseFuelTons))} of fuel in pods; ${aeroEditionName(edition)} names no pod fuel, so all the fuel belongs in the base.`, { where: { field: "fuelTons" }, ...withCite(stepCite(edition, "fuel")) }));
   }
   for (const m of record.mounts) {
     const row = m.pod === true && m.equipmentId !== null ? catalog.byId(m.equipmentId) : undefined;

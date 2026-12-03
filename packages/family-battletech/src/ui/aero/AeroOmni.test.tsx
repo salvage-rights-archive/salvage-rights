@@ -138,10 +138,10 @@ describe("the editor on a chassis", () => {
     for (const id of ["field-thrust", "field-engine", "field-armor-type", "field-armor-tons", "field-heatSinks", "field-heatSinks-count"]) expect((await byId(id)).disabled, id).toBe(false);
   });
 
-  it("leaves the fuel to the base where the edition names no pod fuel (AeroTech 2)", async () => {
+  it("lets a configuration carry pod fuel under AeroTech 2 too, whose Vandal does (printed p. 85)", async () => {
     await saveChassis(sabutai("aerotech2"));
     openEditor("sabutai");
-    expect((await byId("field-fuelTons")).disabled).toBe(true);
+    expect((await byId("field-fuelTons")).disabled).toBe(false);
   });
 
   it("shows the base's pod space where the Battle Value goes, and the base's cost", async () => {
@@ -166,6 +166,8 @@ describe("the editor on a chassis", () => {
     expect(pods.textContent).toContain("Pods use 44.5 of 44.5 tons");
     expect(pods.textContent).toContain("Nose: pods use 2 of 5 weapon slots");
     expect(pods.textContent).toContain("Left Wing: pods use 2 of 4 weapon slots");
+    // The book's figure for the aft arc: its two ER small lasers; the CASE in it takes no weapon slot (TechManual p. 196).
+    expect(pods.textContent).toContain("Aft: pods use 2 of 5 weapon slots");
   });
 
   it("lists the base's fixed items without a way to remove them from a configuration, and the pods with one", async () => {

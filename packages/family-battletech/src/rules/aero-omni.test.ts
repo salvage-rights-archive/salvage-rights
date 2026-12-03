@@ -50,12 +50,31 @@ describe("the book's Sabutai as an OmniFighter (TechManual pp. 183-196, 285)", (
   });
   it("its arcs are the book's and pass the arc limits", () => {
     const prime = primeOf(sabutai());
-    const inArc = (arc: string) => prime.mounts.filter((m) => m.arc === arc && !m.equipmentId?.startsWith("ammo-") && m.equipmentId !== "case-clan").map((m) => m.equipmentId);
-    expect(inArc("NO")).toEqual(["gauss-rifle-clan", "er-small-laser-clan"]);
-    expect(inArc("AF")).toEqual(["er-small-laser-clan", "er-small-laser-clan"]);
+    // Every mount in the arc, the Gauss ammunition and the CASE too: they sit in the fuselage and take no weapon slot (TechManual p. 196).
+    const inArc = (arc: string) => prime.mounts.filter((m) => m.arc === arc).map((m) => m.equipmentId);
+    expect(inArc("NO")).toEqual(["gauss-rifle-clan", "er-small-laser-clan", "ammo-gauss-rifle-clan"]);
+    expect(inArc("AF")).toEqual(["er-small-laser-clan", "er-small-laser-clan", "case-clan"]);
     expect(inArc("LW")).toEqual(["er-ppc-clan", "large-pulse-laser-clan"]);
     expect(inArc("RW")).toEqual(["er-ppc-clan", "large-pulse-laser-clan"]);
     expect(said(prime, "arcs")).toEqual([]);
+    // The book's count: the nose holds 2 weapons, each wing 2 and the aft arc 2 of the slots the armor leaves (5, 4, 4 and 5).
+    expect(fighterArcs(prime, catalog).map((a) => [a.arc, a.items, a.limit])).toEqual([["NO", 2, 5], ["LW", 2, 4], ["RW", 2, 4], ["AF", 2, 5]]);
+  });
+  it("leaves CASE out of the arc count in every fighter, Omni or not, and shows the open slots the book does", () => {
+    // Five weapons and CASE in the aft arc: the sixth item is CASE, which is no weapon.
+    for (const edition of ["tw-tm-so", AT2, AT2R]) {
+      const five = { ...sabutaiPrime(edition), mounts: [...Array.from({ length: 5 }, (_, i) => aeroMount(`w${String(i)}`, "er-small-laser-clan", "AF")), aeroMount("case", "case-clan", "AF")] };
+      expect(fighterArcs(five, catalog).find((a) => a.arc === "AF")?.items, edition).toBe(5);
+      expect(said(five, "arcs"), edition).toEqual([]);
+      // A sixth weapon is over the limit all the same.
+      const six = { ...five, mounts: [...five.mounts, aeroMount("w6", "er-small-laser-clan", "AF")] };
+      expect(said(six, "arcs").map((f) => f.level), edition).toEqual(["error"]);
+    }
+    // A fixed CASE in the base leaves the pod space as it was: the open slots of an arc do not shrink for it.
+    const open = fighterPodSpace(sabutai(), catalog).arcs;
+    const withCase = sabutai();
+    withCase.base.mounts = [aeroMount("fixed-case", "case-clan", "AF")];
+    expect(fighterPodSpace(withCase, catalog).arcs).toEqual(open);
   });
   it("our figures for the Primary and the base agree with the book's: 75 t, 44.5 t of pod space, 192 armor points", () => {
     const chassis = sabutai();
@@ -145,11 +164,13 @@ describe("heat sinks, fuel and pods", () => {
     expect(prime.fuelTons).toBe(4);
     expect(said(prime, "omni-pod-fuel")).toEqual([]);
   });
-  it("AeroTech 2 does not offer pod fuel; AeroTech 2: Revised does (p. 55)", () => {
-    expect(figureOf(FIGHTER_FIGURES.podFuel, AT2)).toBeUndefined();
-    expect(figureOf(FIGHTER_FIGURES.podFuel, AT2R)).toBe(true);
-    expect(said(primeOf(withConfiguration(sabutai(AT2), { fuelTons: 1 })), "omni-pod-fuel")).toMatchObject([{ level: "warning" }]);
-    expect(said(primeOf(withConfiguration(sabutai(AT2R), { fuelTons: 1 })), "omni-pod-fuel")).toEqual([]);
+  it("AeroTech 2 offers pod fuel, as its own Vandal carries a ton in its Primary (printed p. 85), and so do its Revised Edition (p. 55) and the current rules", () => {
+    for (const edition of [AT2, AT2R, "tw-tm-so"]) {
+      expect(figureOf(FIGHTER_FIGURES.podFuel, edition), edition).toBe(true);
+      expect(said(primeOf(withConfiguration(sabutai(edition), { fuelTons: 1 })), "omni-pod-fuel"), edition).toEqual([]);
+    }
+    const at2 = FIGHTER_FIGURES.podFuel.find((row) => row.editions.includes(AT2));
+    expect(at2?.cite[AT2]).toMatch(/p\. 85$/);
   });
   it("less fuel than the base gives omni-fuel", () => {
     const prime = primeOf(sabutai());

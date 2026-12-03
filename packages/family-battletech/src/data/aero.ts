@@ -373,6 +373,9 @@ export interface ArmsFigure {
   items: number;
   /** AeroTech counts ammunition storage as an item; the later books keep ammunition in the fuselage. */
   countsAmmo?: true;
+  /** Catalog id stems (no `-is` or `-clan`) of equipment that is no weapon and takes no weapon slot: the limit is on weapons (TechManual p. 196 names ammunition, CASE and extra heat sinks; AeroTech 2 p. 47 and
+   * its Revised Edition p. 66 count only weapons, so CASE is left out there on our reading of those pages). */
+  noSlot?: readonly string[];
   /** Most tons of weapons the aft arc may hold. */
   aftTons?: number;
 }
@@ -480,7 +483,7 @@ export const FIGHTER_FIGURES: FighterFigures = {
     conventional: [share({ [E.current]: "193" }, ["single"])],
   },
   /** Weapons an arc may hold; construction can never raise it for a fighter. */
-  arms: [share({ [E.at1]: "33" }, { items: 6, countsAmmo: true, aftTons: 2 }), share(LATER("47", "66", "196"), { items: 5 })],
+  arms: [share({ [E.at1]: "33" }, { items: 6, countsAmmo: true, aftTons: 2 }), share(LATER("47", "66", "196"), { items: 5, noSlot: ["case"] })],
   /** The left and right wing arcs must hold the same weapons (AeroTech lets them differ). */
   wingsMatch: [share(LATER("46", "66", "195"), true)],
   /** A fighter has one external stores hardpoint for each this many tons, rounded down. */
@@ -489,8 +492,9 @@ export const FIGHTER_FIGURES: FighterFigures = {
   powerAmplifier: [share({ [E.at2]: "46; errata v1.2", [E.at2r]: "64", [E.current]: "195" }, 0.1)],
   /** Aerospace fighters may be Omni in AeroTech 2 (p. 46, "in the same way as OmniMechs", citing the Master Rules p. 120), its Revised Edition (p. 64, citing Master Rules, Revised p. 129) and the current rules (TechManual p. 181; conventional fighters, Small Craft and DropShips may not, pp. 181, 183). */
   omni: [share({ [E.at2]: "46", [E.at2r]: "64" }, { alternateRequired: false, dated: false, stepPages: false }), share({ [E.current]: "181" }, { alternateRequired: true, dated: true, stepPages: true })],
-  /** Pod-mounted fuel: AeroTech 2: Revised Edition p. 55 ("Extra fuel may also be carried in the form of pods"), TechManual p. 186. AeroTech 2 is silent (our reading: all its fuel is in the base). */
-  podFuel: [share({ [E.at2r]: "55", [E.current]: "186" }, true)],
+  /** Pod-mounted fuel: AeroTech 2: Revised Edition p. 55 ("Extra fuel may also be carried in the form of pods"), TechManual p. 186. AeroTech 2 has no sentence for it, but its own Vandal (printed p. 85, read on the
+   * page image) carries 3 tons of fuel in the base and "+ 1 ton fuel" in its Primary configuration. */
+  podFuel: [share({ [E.at2]: "85", [E.at2r]: "55", [E.current]: "186" }, true)],
 };
 
 /**
