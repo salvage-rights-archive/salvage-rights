@@ -23,6 +23,8 @@ import type { VehicleEntry, VehicleStorage } from "./storage";
 import { VehicleOfficialBadge } from "./VehicleOfficial";
 import { bvHint, bvLabel, editionName } from "../../data/editions";
 import { vehicleBookOf } from "./book";
+import { COPY_FAILED, makeVehicleCopy } from "./edit";
+import type { MadeCopy } from "./edit";
 
 const CATALOG_FAILED = "We could not load the equipment list, so the copy cannot be made. Try again.";
 
@@ -115,25 +117,21 @@ export default function VehicleShelf() {
     if (!storage || !copying) return;
     const { unit, catalog: forCopy, editionId } = copying;
     setCopying(undefined);
-    let id: string;
-    let lacks: Lack[];
+    // The copy is made outside the save's try: a copy that cannot be made is not a save that failed.
+    let made: MadeCopy;
     try {
-      if ("record" in unit) {
-        const made = copyVehicleToEdition(unit.record, targetEditionId, forCopy);
-        id = made.record.id;
-        lacks = made.lacks;
-        await storage.save(made.record);
-      } else {
-        const made = copyVehicleChassisToEdition(unit.chassis, targetEditionId, forCopy);
-        id = made.chassis.id;
-        lacks = made.lacks;
-        await storage.saveChassis(made.chassis);
-      }
+      made = makeVehicleCopy("record" in unit ? unit.record : unit.chassis, targetEditionId, forCopy);
+    } catch {
+      setProblem(COPY_FAILED);
+      return;
+    }
+    try {
+      await made.save(storage);
     } catch {
       setProblem(STORAGE_WRITE_FAILED);
       return;
     }
-    void navigate(vehicleEditorHref(id), { state: copyState(editionId, targetEditionId, lacks) });
+    void navigate(vehicleEditorHref(made.id), { state: copyState(editionId, targetEditionId, made.lacks) });
   };
 
   if (entries.length === 0 && problem === "") return null;

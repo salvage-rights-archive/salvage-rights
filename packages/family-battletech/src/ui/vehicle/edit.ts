@@ -1,6 +1,11 @@
 // What the vehicle pages decide before a record is touched: the edit callback type, the new-unit starting values, the equipment on offer and small
 // edits to a record. Pure functions; every book figure comes from data/vehicle.ts and rules/vehicle.
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
+import type { Lack } from "../../rules/copy-edition";
+import { isChassis } from "../../rules/omni-core";
+import { copyVehicleChassisToEdition, copyVehicleToEdition } from "../../rules/vehicle/copy";
+import type { VehicleChassis } from "../../rules/vehicle/omni";
+import type { VehicleStorage } from "./storage";
 import { SMALL_BIN, armorLocations } from "../../rules/vehicle/vehicle";
 import type { VehicleMount, VehicleRecord } from "../../rules/vehicle/vehicle";
 import { equipmentOffered } from "../../rules/vehicle/availability";
@@ -10,6 +15,27 @@ import { motiveOf } from "../../data/vehicle";
 /** An edit to a record, and the callback the page hands each panel: edits with the same `field` in a row (one visit to a field) are one Undo step. */
 export type VehicleChange = (draft: VehicleRecord) => void;
 export type VehicleOnEdit = (change: VehicleChange, field?: string) => void;
+
+/** What the page says when the copy to another edition cannot be made (the saved unit is as it was; a failed save is `STORAGE_WRITE_FAILED`). */
+export const COPY_FAILED = "We could not make that copy, so nothing was saved.";
+
+/** A copy of a vehicle or an OmniVehicle chassis under another edition, made but not yet saved: its id, what the edition lacks, and how to save it. Making it can fail on its own, apart from saving it. */
+export interface MadeCopy {
+  id: string;
+  lacks: Lack[];
+  save: (storage: VehicleStorage) => Promise<void>;
+}
+export function makeVehicleCopy(unit: VehicleRecord | VehicleChassis, target: string, catalog: Catalog): MadeCopy {
+  if (isChassis(unit)) {
+    const made = copyVehicleChassisToEdition(unit, target, catalog);
+    return { id: made.chassis.id, lacks: made.lacks, save: async (storage) => storage.saveChassis(made.chassis) };
+  }
+  const made = copyVehicleToEdition(unit, target, catalog);
+  return { id: made.record.id, lacks: made.lacks, save: async (storage) => storage.save(made.record) };
+}
+
+/** How a turret's weight is said as a share of what it may hold: "a tenth" for ten, "1/N" for any other figure. */
+export const turretShare = (factor: number): string => (factor === 10 ? "a tenth" : `1/${String(factor)}`);
 
 /** Where a motive type starts: a weight in its range that gives it a useful size (the heaviest it allows, or 20 tons for the light motive types). */
 export const startTons = (motive: string): number => Math.min(motiveOf(motive)?.maxTons ?? 20, 20);

@@ -1775,11 +1775,20 @@ export function runChecks(record: MechRecord, catalog: Catalog): Finding[] {
 
 /** Findings as `runChecks` hands them on: without their `rule` key and, under an edition with a book of its own, cited to that book (`bookCite`).
  * Whatever shows findings made outside `runChecks` (the OmniMech chassis findings) goes through this too. */
-export const citeToEdition = (findings: Finding[], editionId: string, family: "mech" | "vehicle" = "mech"): Finding[] => {
+export const citeToEdition = (findings: Finding[], editionId: string, family = "mech"): Finding[] => {
   const edition = rulesetOf(editionId).rules;
-  const pages = family === "vehicle" ? (edition?.vehicle?.checkPages ?? {}) : edition?.checkPages;
+  const pages = checkPagesOf(edition, family);
   return findings.map((f) => bookCite(f, edition, pages));
 };
+
+/** The page map of one unit family in an edition's rules: the 'Mech's is the edition's own `checkPages`; any other family's is `checkPages` in that family's part of the rules (`vehicle`, and
+ * what a later family adds under its own name). A family the edition has no part for has no pages, and its findings keep no cite. */
+function checkPagesOf(edition: EditionRules | undefined, family: string): Record<string, number> | undefined {
+  if (family === "mech") return edition?.checkPages;
+  const part: unknown = edition !== undefined && Object.hasOwn(edition, family) ? (edition as unknown as Record<string, unknown>)[family] : undefined;
+  const pages = typeof part === "object" && part !== null && "checkPages" in part ? part.checkPages : undefined;
+  return typeof pages === "object" && pages !== null ? (pages as Record<string, number>) : {};
+}
 
 /** A finding as `runChecks` hands it on: without its `rule` key, and, under an edition with a book of its own, cited to that book. A cite that names another book is replaced
  * by the book's page for the rule where `pages` (the edition's `checkPages`, or a family's own) has one, and left off where it has none (the book has the rule on no page: no cite beats a wrong one). A cite that

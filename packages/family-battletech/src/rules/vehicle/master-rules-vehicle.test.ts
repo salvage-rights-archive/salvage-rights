@@ -83,6 +83,15 @@ describe("the engine rating and its weight (p. 128)", () => {
     });
     expect(made).toEqual(weights);
   });
+  it("rounds the Light engine once, at a rating whose table weight is 3.5 (our reading of p. 128)", () => {
+    // Our reading of p. 128: the book cuts "the total weight of the engine plus shielding", so the Light engine is three-quarters of (table x 1.5) and is rounded up to the half ton once.
+    // Rating 105 (35 tons x 3) and 110 (55 tons x 2) both have the table weight 3.5: 3.5 x 1.5 = 5.25, x 0.75 = 3.9375, which rounded once is 4.0. Rounding the
+    // 0.75 first (3.5 x 0.75 = 2.625 -> 3.0) and the shield after (3.0 x 1.5 = 4.5) would give 4.5, which is the way TechManual's own reading goes and not this book's.
+    for (const size of [{ tons: 35, cruise: 3 }, { tons: 55, cruise: 2 }]) {
+      const light = under({ motive: "tracked", ...size, engine: { type: "light" } });
+      expect([engineRating(light), engineWeight(light)]).toEqual([size.tons * size.cruise, 4]);
+    }
+  });
   // TechManual rounds the XL and Light engine first and then shields it: XL 130 is half of 4.5 (2.5) x 1.5 = 3.75 -> 4.0, and 250 is 6.5 x 1.5 = 9.75 -> 10.0; Light 60 is 1.5 x 0.75 = 1.125 -> 1.5, then x 1.5
   // = 2.25 -> 2.5; Light 100 is 2.25 -> 2.5, x 1.5 = 3.75 -> 4.0; Light 350 is 22.125 -> 22.5, x 1.5 = 33.75 -> 34.0.
   it("leaves the current editions' engine weights as they were", () => {
@@ -171,7 +180,7 @@ describe("a vehicle's weights may carry tenths of a ton", () => {
   });
   it("sets cargo space in tenths of a ton under the edition, and in half tons under the current rules (p. 127 allows any tonnage; p. 135 states no lot)", () => {
     // The ICE tank with a medium and a small laser has 0.2 ton of amplifiers, so with 8 tons of armor it weighs 19.7 and only a tenth step reaches 20.
-    const cargo = (editionId: string) => rowOf({ id: "c", equipmentId: "cargo-standard-is", name: "Cargo", location: "body" }, { ...design(8), editionId }, catalog)?.amount;
+    const cargo = (editionId: string) => rowOf({ equipmentId: "cargo-standard-is" }, { ...design(8), editionId }, catalog)?.amount;
     expect(cargo(MR)).toEqual({ unit: "tons", min: 0.1, step: 0.1 });
     expect(cargo(TW)).toEqual({ unit: "tons", min: 0.5, step: 0.5 });
     expect(said(design(8), "weight").map((f) => f.message)).toEqual(["0.3 tons are not used: the book has the weights add up to the vehicle's 20 tons."]);
@@ -557,6 +566,13 @@ describe("the equipment limits the book names for vehicles", () => {
     expect(pods.map((f) => [f.message, f.cite])).toEqual([[`${catalog.byId("a-pods-is")!.name} is for BattleMechs only in Master Rules, Revised; a vehicle may not mount it.`, { book: BOOK, page: 131 }]]);
     const stealth = said(under({ motive: "tracked", tons: 20, cruise: 3, armor: { type: "stealth", tons: 0, points: {} } }), "armor", "error");
     expect(stealth.map((f) => f.cite)).toEqual([{ book: BOOK, page: 147 }]);
+  });
+  it("bars the double heat sink alone from a vehicle (p. 138), and sends a single heat sink to the Heat sinks field (p. 128)", () => {
+    const double = said(tank([["f", "double-heat-sink-is"]]), "equipment", "error");
+    expect(double.map((f) => [f.message, f.cite])).toEqual([[`${catalog.byId("double-heat-sink-is")!.name} is for BattleMechs only in Master Rules, Revised; a vehicle may not mount it.`, { book: BOOK, page: 138 }]]);
+    const single = said(tank([["f", "heat-sink-is"]]), "equipment", "error");
+    expect(single.map((f) => [f.message, f.cite])).toEqual([["Heat Sink is counted in the Heat sinks field, not mounted as an item.", { book: BOOK, page: 128 }]]);
+    expect(MASTER_RULES_REVISED_RULES.vehicle?.mechOnly.flatMap((entry) => entry.stems)).not.toContain("heat-sink");
   });
   it("carries one ECM suite, one TAG and one targeting computer at most (pp. 136, 147, 148)", () => {
     const one = (ids: string[]) => said(tank(ids.map((id): [string, string] => ["f", id])), "equipment", "error").filter((f) => f.message.includes("too many"));
