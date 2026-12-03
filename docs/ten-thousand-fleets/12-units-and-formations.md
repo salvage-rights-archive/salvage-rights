@@ -61,6 +61,7 @@ order-of-magnitude figure the sweep has for the fleet's 'Mech strength.
 | **Stalker Squad** | A patrol designation, with a Saker overhead. While a cadet is on the testing course **Stalker Actual** — Bhaskar Nova Xiao-Solaris — holds tactical command in the field: the cadet does not call unless he needs help, but if the patrol calls he does exactly what Stalker Actual says, because it means something dangerous has entered the testing zone, and the patrol leader may fold him into the squad in an emergency | 37 |
 | **Screamer Wing** | The wing Arc relieves at Pinnacle | 119, 120 |
 | **Goshawk Wing** | Arc's wing; he is "Goshawk Actual" | 120 |
+| **Radecki's Chel wing** | The four pilots stationed on Chel with the class of '48: **Fletcher Radecki**, **Kitree Red Crest**, **Naku** and **Britta Lange**. Ch. 77 has Fletcher as "head of the squadron" with **command overrides**, which he thinks better of using to seal a door because of the questions it would raise; Kitree is "a good pilot to have on his wing"; Naku is his messenger and go-between; Lange is the only one of the four who is "not one of his people", from Terra, and therefore possibly "one of the imperial family's spies". The wing keeps to its own quarters and talks where it cannot be heard — Kitree sweeps the rooms with a scanner before the senator's message is opened. Their machines are Kestrels kept in zero-g storage in **Hangar 2** | 77 |
 
 ## 4. Guards
 

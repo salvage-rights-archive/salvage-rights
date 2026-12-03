@@ -277,6 +277,13 @@ must be recorded and carried back).
 
 7. **Does the egg left inside Pika hatch** (chs 70–71), and if it does, what it does to a man his size? **Partly answered** in ch. 74: **two** eggs were cut out and both were **already dead**, which the medics put down to "the toxin in the leaves" — so the count is two rather than the one ch. 70 leaves in him. Nothing says what a live one would do to a man his size, or whether a smaller dose of deathroot would have failed.
 8. **Whose navy fields the Riptide** (ch. 73)? It appears only as a simulator threat with its long-range missiles removed, and nothing says whether it is Imperium, Singularity, pirate or alien.
+9. **Does the minefield in the Deeps exist by the time of the duel** (ch. 77)? Two dozen dual-activation mines are
+   ordered, shipped through Astra Resources and assigned to Kitree Red Crest to lay weeks ahead; no chapter shows
+   them laid, found, or the ground swept before the fight.
+10. **Is Britta Lange a spy** (ch. 77)? Fletcher suspects it of the only pilot on Chel who is not his, on the
+   evidence that she comes from Terra; the capture gives nothing else.
+11. **Does the Radeckis' second offer reach Cassie** (ch. 77), and what does a demand for a recorded commitment of
+   support, held for release at a time of their choosing, do to a table that runs the duel as a campaign?
 
 ## 9. Chapter index
 
