@@ -4568,3 +4568,127 @@ Camden Sandhurst and Audrey Pirotte Sandhurst, brother of Phoebe. Still a troubl
 "Daughter of Emperor Altair, sister of Prince Orion. Dangerous snuggles. AI: Lyra", "Second class cadet, RA
 for the year, and cousin of Beecher. Curse remains lol", "LeShaii third class cadet, psycher, and Cassie's
 roommate. Learning on the job"
+
+## Chapter 100 — Among the Roots
+
+**Stated.** 21 August 2848, the Snarl, Vidako — the same day as ch. 99 and the night after it: the patrol
+runs the jungle through the dark and reaches the trapped team at first light. Arc's POV.
+
+**The approach.** The usual jungle gives way "at first gradually, and then all at once, to massive colonies
+of death root". Five kilometres out, death root as thick as a 'Mech's arm reaches horizontally to wrap the
+trunk of an enormous jungle tree, picked out in the low-light optics by white outlines and choking the life
+out of everything around it; at two, "great walls of hanging roots, stretching thirty or forty meters high"
+have subsumed the dead trunks, hanging like a curtain "with hardly enough space in the gaps to allow a
+zombie fly to squeeze through, never mind a human or a mech". Kievit's orders before they go in: a plasma
+blade in hand for everyone — "If one of the roots tries to grab you, cut it off. If you can't get a good
+angle, call it out and one of us will help" — and the flame gun held "unless I give an explicit order",
+because "The last thing I want is to burn half the Snarl down around us and kill the people we're trying to
+rescue."
+
+**The stores.** Arc shifts the snub-nosed Thermic Labs flame gun, "with its seven-hundred-and-fifty-liter
+tank hanging down like the clip of a handheld automatic rifle", to his left hand and takes one of the two
+plasma blade hilts off its magnetic lock on the Tyro's armour with his right, unlit, there being "no reason
+to use up battery power until he absolutely had to". The battery reads **91%** after hours at full speed;
+the low-altitude drop pack's own counter is at **72%** and the icon has gone yellow after the ravine
+crossings; the shoulder autocannons are still full, because no spiked terror has found them. The triangle
+cannot hold in the growth — "There was no room to make a triangle anymore" — so it becomes a single line,
+C'rise behind the squad leader and Arc and Cassie bringing up the rear.
+
+**The colony.** What Vogel taught them during Hard Burn is the field manual: death root is "a carnivorous,
+predatory plant that behaved more like an animal than a mere system of roots", its growth "connected by a
+vast subterranean network of mycelium which functioned as a kind of brain, letting the lashing roots work
+together to trap their prey". Ch. 100 is that in action. A metre-thick root loops Cassie's right arm — the
+one holding her blade — and Lyra's reading is that it waited "until they were almost past to grab her - like
+an ambush predator", with Iceni wondering how many 'Mechs this colony has met. Arc severs it with the plasma
+blade and the cut vine "didn't fall so much as it recoiled, like a wounded animal". Kievit's answer on
+whether the roots can crush armour is "Officially, no" — a bone broken, a ribcage crushed, and "plenty of
+confirmed deaths on the record from that" — with the academy story of a rusted hulk found "all overgrown by
+death root", "Arms torn off, cockpit cracked open", that she has never seen a report for and "you never hear
+about… from someone who was there".
+
+**The call.** C'rise, quiet for a while with her search, puts them within "Maybe a kilometer"; the roots are
+thick enough that a signal may not get through, and Kievit tries anyway: "Medisynth bioprospecting team,
+this is Cadet Second Class Kievit Red Crest, leading Salamander patrol. Respond if you can read me, over."
+**Doctor Tecuatl** answers — a man's voice, quieter than Kievit's because he is farther off and behind a lot
+of root, which Iceni compensates for — with "Thank god you're here. We thought we were going to die out in
+the jungle. Can you get us out?", and then a latitude and longitude that Iceni turns into a waypoint. They
+cannot leave the grav-trucks: "They're completely encased in roots at this point, and we can hear the frames
+creaking from the pressure." Two of the team were outside when the roots came, and he does not know whether
+they found shelter. C'rise takes the squad's private channel: "They did something. I'm not sure what,
+because they're all so panicked they aren't thinking clearly. But the roots are angry. I can feel them
+buzzing. They want to kill everyone in those trucks."
+
+**The prison.** The sun comes up at their backs as they close, and the red flowers of the death root catch
+it — "a vibrant, nearly glowing scarlet" against the dull grey brown of the roots. Three knots, layer on
+layer of entwined root, truss the three grav-trucks so completely that only with Iceni's help can Arc pick
+out their shape; the knots creak and the metal crumples, and Arc works out that a patrol which had not run
+through the night would have arrived to bodies. Iceni outlines two shapes nearly lost in the growth — scraps
+of cloth, a boot, bloodstains on the bark — and Arc has it sent to Kievit privately: "No need to panic these
+people more than they already are."
+
+**The cutting.** Kievit's plan is one 'Mech to a truck and Arc on the flame gun: "Three vehicles, four
+mechs… I've got a feeling that as soon as we start cutting, we're going to become the Snarl's next target."
+Arc puts his back to Cassie's Tyro, locks his blade hilt onto the ceramic plate at her thigh and takes the
+flame gun in both hands. On "Three. Cut!" three blades light at once, and "every viny whip within fifty
+meters jerked at once, as if from pain, and then lash toward the mechs that had hurt them"; his jet of fire
+reaches a hundred and seventy metres, the colony ignites, and the smoke will be visible "within twenty or
+thirty klicks in every direction". Iceni's warning is the clock: the air outside is "thoroughly toxic", the
+'Mechs are on their liquid oxygen, that puts "a practical limit on how long we have to get those vehicles
+free", and the scientists cannot still be sealed. Arc asks whether the other AIs have been told, and gets
+"We've discussed it, yes. And we've each informed our partner." Then the gun dies — "I'm out of fuel!" — and
+he finishes on a blade in each hand, thrusters burning what reaches him and autocannon tracers after that.
+Cassie tears the first truck free and carries it to her Tyro's chest: "The Thirty-five-ton Tyro staggered
+under the weight of the grav-truck, the people, and the equipment inside."
+
+**The panic.** The chapter ends with C'rise's Pulsar dragged backwards across the scorched clearing, more
+roots rising to bind it, and her shout — "Let go!" — as the crystals pulse and "a wave of concentrated
+psychic panic erupted from the Pulsar, sweeping over them all". What the colony makes of it is the next
+chapter's.
+
+**Matched already.** Chel's crescent in Vidako's night sky (`04-`); the 750-litre Thermic Labs flame gun,
+its 170-metre reach and its use against the swarm (`07-` §2, `09-` §2); the Tyro's thirty-five tons (`02-`)
+and its five-litre liquid oxygen (`07-` §2); the Pulsar's crystals pulsing when C'rise uses her abilities
+(`species/leshii.md` §4, which already cites ch. 100); a wave of psychic panic as the LeShaii attack
+(`species/leshii.md` §3, also already citing ch. 100); death root taking vehicles (`06-` §2, `13-`);
+Salamander Squad, unit seventeen and the four machines (`12-` §3); the Snarl as the centre of the local
+spread (`06-` §2).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+
+| --- | --- | --- |
+
+| **The colony in the field** | Root walls thirty or forty metres high, the closed canopy, the scarlet flowers | `06-` §2, `13-` |
+
+| **How it hunts** | An ambush predator's timing, a recoil from the blade, fifty metres lashing back | `06-` §2, `13-` |
+
+| **Whether it can crush a 'Mech** | Officially no; the overgrown hulk is a story with no report behind it | `06-` §2, `06-` §8 |
+
+| **Fire and its price** | Ignition, smoke for twenty or thirty klicks, toxic air and the oxygen clock | `06-` §2, `13-` |
+
+| **The flame gun's endurance** | A 750-litre tank emptied in a single engagement | `07-` §2 |
+
+| **The drop pack's fuel** | 72% and yellow after the ravines, against 91% on the chassis battery | `07-` §2 |
+
+| **Tecuatl's voice** | First on the page: the open channel, the coordinates, the trapped trucks | `22-` §3 |
+
+| **The extraction** | Three trucks, one 'Mech each, one on the flame gun, Cassie carrying one out | `12-` §3 |
+
+| **The AIs conferring** | Four AIs hold their own conversation and brief their pilots | `19-` §4 |
+
+| **The scenario frame** | The §7 extraction gains its method, and the index its chapter | `06-` §7, `06-` §9 |
+
+**Open, filed where the docs keep them.** Whether death root can crush a sealed 'Mech (`06-` §8, new): the
+chapter's own answer is "Officially, no", and the anecdote behind the other reading is the sort nobody can
+produce a report for. Nothing else is filed, because ch. 100's two loose ends are the next chapter's
+business and not ours to pre-empt — what the team did to make the roots angry ("They did something"), and
+whether the two caught outside the trucks lived. Ch. 102 is The Rescue.
+
+**Not added.** The author's note (the *God From Nowhere* blurb that opens the capture, the welcome to
+Zaeron, Patreon at chapter 120 and the twenty-chapter lead, the discord, the mech link and Victor Yanez's
+art, the aside that he "did a lot of counting about days to get them to line up in the two different
+locations", and the meeting at his son's school), the mid-chapter advertisement (the same *God From Nowhere*
+text), and the dramatis personae's annotations — "Burninating the peasants. I mean vines. AI: Iceni", "Has
+the football. AI: Lyra", "Has horror stories about all sorts of things in the jungle…", "These people are
+sus.", "Completely, 100% innocent, right?"

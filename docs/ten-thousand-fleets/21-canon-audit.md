@@ -3058,3 +3058,102 @@ answers "When we get back"; nothing on the page says it happened, so `20-` §3 r
 5. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8 (carried).
 
 6. Whether Cassie's room moved — `12-` §8 (carried from ch. 96).
+
+## 76. Chapter 100 (Among the Roots), checked
+
+21 August 2848, the Snarl, Vidako. The night run into the death root and the dawn cutting-out of the
+Medisynth team: the colony's structure and behaviour, the flame gun's price, and the squad's first contact
+with Tecuatl. Arc's POV.
+
+**What it establishes.**
+
+- **The colony, in the field** (`06-` §2, `13-`). Root walls thirty or forty metres high over trunks it has
+killed and now carries, a canopy left open by the death of everything else, scarlet flowers, and a gap below
+the size of a zombie fly.
+
+- **How it hunts** (`06-` §2, `13-`). Vogel's Hard Burn lecture quoted as the biology — carnivorous,
+predatory, a mycelial network that "functioned as a kind of brain" — and then the behaviour: the ambush
+timing, the recoil, and fifty metres of tendrils lashing back the moment the knots are cut.
+
+- **Whether it can crush a 'Mech** (`06-` §2, `06-` §8). Kievit's official no, the ribcage and the confirmed
+deaths, and the overgrown hulk as hearsay. Filed as an open question rather than smoothed into either
+answer.
+
+- **Fire, and what it costs** (`06-` §2, `13-`). The colony ignites and the fire spreads along the roots;
+the smoke is visible twenty or thirty klicks out; and the air turns toxic, which puts the 'Mechs on liquid
+oxygen and the rescue on a clock.
+
+- **The flame gun's endurance** (`07-` §2). The 750-litre tank emptied in one engagement — the first thing
+in the sweep that prices the gun in time rather than shots.
+
+- **The drop pack's fuel** (`07-` §2). 72% and yellow after the ravine crossings, against a chassis battery
+at 91%: the pack's counter read aloud, which is what the record said it had.
+
+- **The extraction** (`12-` §3). One 'Mech to each truck and one on the flame gun, Cassie tearing a truck
+free and carrying it, and the Tyro staggering under it.
+
+- **Tecuatl** (`22-` §3). His first voice on the page: the open channel, the coordinates, the trapped trucks
+and the two people outside.
+
+- **The AIs conferring** (`19-` §4). Iceni's toxic-air clock, and "We've discussed it, yes. And we've each
+informed our partner" — four AIs holding their own conversation and briefing their pilots from it.
+
+- **The scenario frame** (`06-` §7, `06-` §9). The Snarl extraction gains its method, and the chapter index
+gains its chapter.
+
+**Matched already, and left alone.** Chel's crescent (`04-`, ch. 71); the Thermic Labs gun, its tank and its
+170 metres (`07-` §2, `09-` §2, chs 55, 60, 95, already citing 100); the Tyro's mass and its emergency
+oxygen (`02-`, `07-` §2, chs 45, 73); the Pulsar's crystals pulsing under a psycher's use and panic as a
+LeShaii attack (`species/leshii.md` §3, §4, both already citing ch. 100); death root and the Snarl as a
+region (`06-` §2, `13-`); Salamander Squad and unit seventeen (`12-` §3); Tecuatl's name, title and
+expedition (`22-` §3, ch. 103).
+
+**Judgement calls.**
+
+1. **The ch. 78 citation was ours, and ch. 100 retires it.** `06-` §2 still read that death root "grabs
+vehicles and mechs and drags them down (ch. 78, 128)" — the leftover §8 item 12 was written to flag exactly
+that. Ch. 78 is Arc's disciplinary hearing and ch. 100 is the chapter that shows the grab, so the citation
+is replaced and item 12 now records the answer.
+
+2. **No numbers invented for the colony.** Thirty or forty metres of root wall, fifty metres of lashing
+tendrils, a hundred and seventy metres of flame and twenty or thirty klicks of smoke are all the chapter's
+and all go in as the chapter's. The bestiary entry keeps our 24 Wounds and gains nothing: the chapter gives
+behaviour, not a stat line.
+
+3. **"Officially, no" stays a quotation and becomes a question.** Whether the growth can crush armour is the
+one thing here a table would most like settled, so it is filed in `06-` §8 rather than answered in `06-` §2
+on the strength of an anecdote Kievit explicitly cannot source.
+
+4. **The endurance figure is the useful thing, and it has no number.** "I'm out of fuel!" after one
+engagement is better crunch than a shot count the chapter never gives, so `07-` records the tank emptying in
+a single fight and leaves any conversion to the next equipment pass.
+
+5. **The AI row is behaviour, not a rule.** Ch. 48 already had the AIs cross-checking analysis in a planning
+session; ch. 100 has them doing it unasked and then reporting separately to four pilots. `19-` §4 gets the
+second row beside the first, and no capability is claimed beyond what the chapter shows.
+
+6. **Tecuatl keeps 103 and gains 100.** The row's "expedition three" comes from ch. 103, where he gives his
+full name and title; ch. 100 has only "Doctor Tecuatl, head of this expedition", the first time he speaks.
+Both citations stand, the earlier chapter first.
+
+7. **The panic is left where it already was.** `species/leshii.md` §3 cites ch. 100 for a wave of panic as a
+LeShaii attack and §4 for the crystals, so the chapter's ending adds nothing to the species doc; the log
+records the scene and the doc is untouched.
+
+8. **The two missing team members are not a doc item.** Iceni finds cloth, a boot and bloodstains, and Arc
+keeps it from the scientists. The chapter never says they are dead, and the rescue that answers it is ch.
+102's, so recording casualties here would be the sweep writing ahead of the text.
+
+**Open, and where it now lives.**
+
+1. Can death root crush a sealed 'Mech — `06-` §8 (new).
+
+2. Whether first-years are with Salamander Squad — `12-` §8 (carried; ch. 100 is still four machines).
+
+3. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+4. What Milla caught on K2-155d, and whether Amity Vogel went back for her husband — `11-` §10 (carried).
+
+5. Whether the Harriers is the Black Raptor Fleet or Toree's fleets as a body — `12-` §8 (carried).
+
+6. Whether Cassie's room moved — `12-` §8 (carried).
