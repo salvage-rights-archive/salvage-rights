@@ -176,6 +176,7 @@ Zuran silk (ch. 1); the class of 2851 (chs. 2, 4, 7 onward); punishment marches 
 - **Excluded as advertising:** the page captures carry featured-story blurbs. Names such as *Order of Saint
   Merin*, *Heavenly Concord*, *Sovereign Dominion*, *Himetsu Royal Academy* and the *Astrae* system come from
   those ads, not from David's story, and must never enter the setting.
+- **What did Milla Cieszyński catch on K2-155d?** Ch. 96 has a raised red rash over her ribs, which she says she noticed **on the way back** rather than on the planet, and which the academy infirmary treated over the weekend with a cream from a **corpsman** — not Doctor Seung — on the expectation that it clears "within a standard week". Lyra's view is that any medical oddity out of a world with an alien biosphere should be escalated, and Cassie decides to message Seung behind Milla's back. Nothing says what the rash was, whether Milla's decontamination was as complete as it is supposed to be, or what came of the message, and `13-flora-and-fauna.md` records no K2-155d organism that would explain it.
 - **Where do the Na'xir come from?** Ch. 93 has Cal Madine say plainly that the fleet does not know — "I don't
   think we even know where they're coming from, yet" — and Arc puts the answer years away: the **ark-fleets** are
   the Imperium's explorers and carry "the best Alcubierre drives out of anyone", and a home world once found would

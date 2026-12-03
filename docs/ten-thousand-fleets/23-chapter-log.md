@@ -4145,3 +4145,97 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open, filed where the docs keep them.** Whether the standing order is ever used, since it authorizes a cadet commander to engage without approval and no chapter yet shows it invoked (`06-` §8, `12-` §8).
 
 **Not added.** The author's note (Patreon at chapter 114, the discord, the mech link, and the pleasure of revisiting academy routines with an older cast), the advertisement for *Horizon's Edge*, and the dramatis personae's annotations — "Determined to get a flamethrower for next time the flies attack.", "What can go wrong, right?", "Totally has this speech memorized, and tweaks it from year to year.", "Dress uniform is anathema.", "Stalking her friends online all summer.", "Herding ducklings.", "Not a huge fan of punky Alu'kan.", "Can feel new cadet anxiety!", "Totally going to torment mole rats."
+
+## Chapter 96 — Back in the Saddle
+
+**Stated.** Tuesday 18 August 2848, Academy Hill, Vidako — the morning after convocation and the first day of
+classes. Cassie's POV.
+
+**The machine and the showers.** Cassie confirms that **Tyro unit twelve** connects to her neural lace "as seamlessly
+as it had before she'd left in May", then comes out of the third-floor showers in Tycho Hall to find **Milla
+Cieszyński** rubbing cream into a raised red rash over the ribs on her left side. Milla says she noticed it "on
+the way back", not on K2-155d, and that the infirmary gave her the cream over the weekend — from a **corpsman**,
+because "the head of academy medical doesn't care about a rash that'll be gone within a standard week". Lyra's advice
+is to escalate anyway: Milla has "theoretically" been through decontamination, but she was on a world with an alien
+biosphere that was once home to a sapient species, and a corpsman cannot evaluate that risk. Cassie also notes that
+the AIs' rule against recording nudes without consent is probably why no shower photograph of her has ever reached the
+press.
+
+**The argument in room 305.** Vee is still under a pillow; C'rise is working cream into the nacreous growths on her
+scalp, which throw rainbows where the cloth passes; Rain has Vee's tunic on a hanger and has been telling her to get up
+for twenty minutes. C'rise feels Cassie's worry before she says it. Cassie's question is whether she is out of line
+messaging **Doctor Seung** behind Milla's back: Vee says yes, and that Milla would be entitled to be angry; Rain says
+no, and that a bacterial infection in a packed dormitory could be a dozen people before anyone knows. Vee's objection
+is that it could be nothing. C'rise settles it with the only question that matters — which would Cassie regret
+more — and Cassie has Lyra draft the message: "Maybe I'll be out in the jungle before Milla finds out."
+
+**The mole rats.** Breakfast is eggs scrambled with locally farmed crabmeat and cheese, and then the walk to the
+**Bachman Training Center** at the **south end of campus**, near the fenced-off hangars and the tarmac, in the middle
+of a cluster of second-year cadets from Tycho Hall. This year's intake is running an access road in a long straggling
+line with **Lieutenant Kekoa** and a few upperclassmen volunteers yelling at the ones who fall behind.
+**Lynn Clarke** is at the front, braids bouncing, looking as if she could keep the pace up forever — which, if she
+is trying not to stand out, is failing. **Nane** runs mid-pack with her hair in a pony-tail, an odd sight on an
+Alu'kan, along with **Indira Katari**, who has plainly done the physical work over the summer and not only pod time
+with Arc. The last of the Zuran cadets is at the very back: **Cui Jia**, red in the face and gasping, whom Arc knows
+only from the ship and whom **Marco Soares** says aced the imperial entrance exam.
+
+**The brief.** Libby waits in the basement of Bachman Hall, and Cassie stares him down until he looks away first; her
+reading is that Commandant Marlowe would come down on him again if he blocked a sanctioned patrol. **Intermediate Pilot
+Training** begins by putting every cadet through **the five standard third-generation Imperial line models** —
+**R-3 Outrider**, **F-3 Janissary**, **A-3 Culverin**, **FS-3 Kestrel**, **AS-3 Leviathan** — with **no less than
+five hours** in each, twenty-five hours in all, in any order, and only then an appointment to argue for a
+specialisation. A Kestrel or Leviathan needs **Doctor Seung's medical clearance** first. Vee calls the tour a waste of
+fifteen hours and is told she cannot know she has no talent for an Outrider until she has flown one: "there are just as
+many who think they know, and end up being wrong." The course runs on **roughly four hours of morning sim time**
+against patrols and other commitments, some cadets have signed up to supervise the **two-week Hard Burn march out to
+the lake**, and the initial battery should take **seven to ten days**.
+
+**The choices.** Arc saves the **Kestrel** for last so the trial runs straight into qualifier training; Pika is caught
+between the **Culverin** and the **Leviathan**, wanting weight and firepower either way; Vee wants a **Kestrel** for
+speed and space and will take a Leviathan at the end "because at least those big clunkers can fly"; Cassie will test on
+a **Janissary** — "you've got a very nice one waiting for you in the hangar" — and starts on the **Culverin**
+because it is the machine she is sure she would never want, too slow for her; Rain wants **ultrasonic claws** and a
+close fight, which leaves a **Janissary** or an **Outrider**. C'rise expects to be "the exception again" and goes to
+ask Libby what a cadet without neural lace is supposed to do, consoled by Cassie that the LeShaii after her will have
+it easier.
+
+**The first five hours.** Cassie takes the Culverin first, and the sim settles seventy tons of armour, artificial
+muscle and weaponry on her "like prison shackles": a bluff above the Vidakan jungle, "only five hours, and I can move
+on."
+
+**Matched already.** Tyro unit twelve as Cassie's patrol mount (`12-` §6, chs 76, 79); the Bachman hall, its
+catwalk and its pods (`12-` §6, `20-` §1); Libby's Tyro trial, its three waypoints and its sixty percent
+(`12-` §6, chs 36–38); Tycho Hall's third floor and the communal showers (`12-` §6); Milla's K2-155d dig
+and the artifacts (`22-`, chs 92–93); K2-155d itself (`11-` §2, `13-`); C'rise's species, her scalp growths
+and her inability to take lace (`22-`, `species/leshii.md`); Nane, Indira, Cui Jia and Soares among the mole rats
+(`22-`, chs 91, 95); Lynn Clarke's cover as a fourth-class cadet (`22-`, ch. 92); Doctor Seung's medical clearances
+(`12-` §6, ch. 75); the five designations in the roster (`12-` §7); and a Culverin's seventy tons
+(`02-` §2).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Intermediate Pilot Training** | Five hours in each of five models, then an appointment to choose | `12-` §6 |
+| **The five line models** | R-3, F-3, A-3, FS-3, AS-3, all third generation | `07-` §2 |
+| **The third-class timetable** | Four hours of morning sims, set opposite the new intake's | `12-` §6 |
+| **The fourth-class pod ban** | Six weeks before a mole rat gets into a pod | `12-` §6 |
+| **The Hard Burn march** | Two weeks out to the lake, supervised by cadets | `12-` §6 |
+| **Bachman's position** | South end of campus, the hall in the basement | `12-` §6 |
+| **Unit twelve** | Still connects to Cassie's lace after a summer away | `12-` §6 |
+| **The mech choices** | Arc, Cassie, Pika, Vee, Rain and C'rise | `22-` §2 |
+| **Milla's rash** | Noticed on the way back; corpsman's cream; Seung messaged | `22-` §2, `11-` §10 |
+| **The mole rats' run** | Lynn at the front, Cui Jia at the back, Nane mid-pack | `22-` §2 |
+| **Lyra's consent rule** | No nude images of others without consent | `19-` §5 |
+| **Libby** | The instructor, and the reason for the five-model tour | `22-` §1 |
+
+**Open, filed where the docs keep them.** What the rash is, and whether Seung acts on the message — `11-` §10.
+Whether Cassie's room moved, given room 305 here against 207 in the second year — `12-` §8.
+
+**Not added.** The author's note (Patreon at chapter 116 and the twenty-chapter lead, the discord, the mech link and
+Victor Yanez's art, and the warning that we will not see both cadets in all five machines but a few snapshots of each),
+the advertisement, and the dramatis personae's annotations — "Has 100% already planned out the order he's doing
+this in.", "Making tough decisions.", "god-king of the simulator pods", "Not letting anyone skip ahead.", "Maybe she did
+wear a red shirt after all...", "Undecided between the big boys.", "Back to being Mom-friend.", "Would probably make a
+great therapist.", "The one who needs five alarms to wake up."
+

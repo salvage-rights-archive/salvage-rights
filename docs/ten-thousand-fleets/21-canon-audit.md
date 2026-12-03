@@ -2737,3 +2737,70 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 1. Whether the standing order is ever invoked — `06-` §8, `12-` §8.
 
 **Not added.** The author's note, the *Horizon's Edge* advertisement, the mech link, and the dramatis personae's annotations.
+
+## 72. Chapter 96 (Back in the Saddle), checked
+
+18 August 2848, Academy Hill, Vidako — the first morning of classes. Cassie's POV.
+
+**What it establishes.**
+
+- **Intermediate Pilot Training** (`12-` §6). The second year opens the simulator course with a battery, not a
+  specialisation: five hours minimum in each of the five standard third-generation line models — R-3 Outrider,
+  F-3 Janissary, A-3 Culverin, FS-3 Kestrel, AS-3 Leviathan — twenty-five hours, any order, then an appointment
+  to argue for a choice. Nothing skips ahead, and the zero-g machines still need Seung's clearance.
+- **The shape of the year** (`12-` §6). Roughly four hours of morning sim time against patrols, a seven-to-ten
+  day battery, the two-week Hard Burn march out to the lake as a competing commitment, pod time set opposite the new
+  intake's, and no fourth-class cadet in a pod for six weeks. Together that is the first account of what a third
+  class's days look like, against the first-year timetable the doc already had.
+- **The five line models** (`07-` §2). Ch. 96 calls all five "standard third generation Imperial line mech
+  models", which extends the generation ch. 3 assigns to the Tyro, Culverin and Janissary across the Kestrel and
+  Leviathan as well.
+- **Milla's rash** (`22-` §2, `11-` §10). A raised red rash over the ribs, noticed "on the way back" rather
+  than on K2-155d, treated with a corpsman's cream and expected to clear in a week; Cassie decides to message Doctor
+  Seung anyway, on Lyra's argument that a world with an alien biosphere makes any medical oddity worth escalating.
+- **The mole rats' run** (`22-` §2). Lynn Clarke at the front and enjoying it, Nane mid-pack in a pony-tail,
+  Indira conditioned, Cui Jia at the back and struggling.
+- **The choices** (`22-` §2). Arc's Kestrel last, Cassie's Janissary with a Culverin first, Pika's Culverin-or-
+  Leviathan, Vee's Kestrel, Rain's claws, and C'rise's expectation of being the exception again.
+- **Lyra's consent rule** (`19-` §5). The AI will not record nude images of others without express consent, which
+  is what stops Cassie photographing the rash — and, in her own reading, what has kept her out of the press.
+- **Bachman's position** (`12-` §6). South end of campus by the fenced hangars and tarmac, the simulator hall in
+  the basement, stairs down to the cadets' own pods.
+
+**Matched already, and left alone.** Unit twelve and Cassie's lace (`12-` §6, chs 76, 79); the Bachman hall
+(`12-` §6, `20-` §1); Libby's qualification trial and its figures (`12-` §6); Tycho Hall's third floor
+(`12-` §6); K2-155d, its dig and its artifacts (`11-` §2, `13-`, `22-`); C'rise's growths and her missing
+lace (`22-`, `species/leshii.md`); the Zuran mole rats (`22-`, ch. 91); Lynn Clarke's cover (`22-`, ch. 92); the five
+designations (`12-` §7); a Culverin's seventy tons (`02-` §2); Seung's clearances (`12-` §6).
+
+**Judgement calls.**
+
+1. **All five are recorded as third generation.** Ch. 96's phrase covers the Kestrel and Leviathan, which the
+   Generations paragraph had not named; the equipment row says so rather than rewriting ch. 3's sentence.
+2. **"Second year" and "third class" are the same people.** The chapter calls them second-year cadets and the docs
+   call the rank third class; the timetable row uses the year and leaves the rank alone.
+3. **The rash is recorded as Milla's own account.** "Not on the planet, no. I noticed it on the way back" is her
+   statement, not a medical finding, and no chapter names an organism; `11-` §10 says so and `13-` is not
+   amended to imply one.
+4. **Room 305 is a split, not a correction.** Chs 38, 47 and 54 put Cassie in 207; ch. 96 puts her in 305 with four
+   roommates. Nothing says the year moved, so both are kept and the question is filed.
+5. **C'rise's "exception" is her expectation.** She goes to ask Libby what a cadet without lace does with the
+   battery, and the chapter ends before he answers; no rule is invented for her.
+6. **The Culverin's mass is not new.** "Seventy tons of armor, artificial muscle, and weaponry" is the workbook's
+   70 t, and `02-` already carries it; the chapter's contribution is what it feels like to interface with.
+7. **The five-model tour is curriculum, not equipment.** `12-` carries the hours and the appointment, `07-` carries
+   the model list, and neither is turned into a rule for the games.
+8. **Libby gets a cast row.** He has appeared since ch. 30 without one, and ch. 96 is mostly his brief; the row
+   states his course and his argument and stops there.
+9. **Nane's pony-tail is recorded as appearance.** It sits beside the Star Walker detail in her row and changes
+   nothing about the retrovirus.
+10. **Rain is in the room.** Ch. 96 has four roommates, where the Tycho Hall row lists three; the addition is noted
+    with the room-number question rather than written into the hall's description as though it had always been so.
+
+**Open, and where it now lives.**
+
+1. What Milla caught on K2-155d, and what Seung does with Cassie's message — `11-` §10.
+2. Whether Cassie's room moved between the second and third year — `12-` §8.
+
+**Not added.** The author's note, the advertisement, the mech link, and the dramatis personae's annotations.
+
