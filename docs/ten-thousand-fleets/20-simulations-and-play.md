@@ -125,7 +125,7 @@ design, which is the thing DeVault is arguing against in the fiction. Worth know
 | Reset and retry | none; the log records one run | **Gap** (a deliberate one: our log is the record) |
 | Custom loadouts, fudged physics | the builder and the scenario budget already allow custom machines | **Match** |
 | AI refusing to fire | the AI is a tracker, not a combatant; every shot is a human decision at the table | **Match in spirit** |
-| Squad call signs and comms | none | **Gap** (out of scope for a table aid) |
+| Squad call signs and comms | none, though canon fixes the shape: **Mole Rat Actual** for every cadet taking the qualification trial (chs 29, 76) and **Sparrow Hawk Actual** for the patrol covering the course, whose orders the testing cadet follows in an emergency (ch. 76) | **Gap** (deliberate: a table has no comms net) |
 
 The one behaviour we now share with canon that we did not before is the **debrief**: `rules/debrief.ts` reads the
 result off the table the way Skuld does — objectives first, then turns, then losses — and prints one line, with the

@@ -35,7 +35,7 @@ back to hide it (chs. 32, 43, 57).
 | **Surgery** | Scheduled per cadet, "implantation will begin in the morning"; the skull is opened — characters say "carve your skull open", "skulls cracked open" | 17, 9, 135 |
 | **Day three** | Post-op examination: blood pressure, heart rate, nausea, vision, swelling (corticosteroids), scans of the lace's growth | 20 |
 | **Kernel activation** | Only on a doctor's approval — "Every pilot program cadet has to be approved by me before their AI kernel is activated" — then an overnight stay in the infirmary | 20 |
-| **Measured gain** | "Recipients of neural lace see an average improvement of **five percentile points**", over the same six months, "the lower someone scored in the first place, the more of an effect" (ch. 27) |
+| **Measured gain** | "Recipients of neural lace see an average improvement of **five percentile points**", over the same six months, "the lower someone scored in the first place, the more of an effect" (ch. 27) | 27 |
 | **Adaptation** | Cognitive gains "develop over the course of six months post operation"; one cadet's processing speed was "still ticking up, more than six months after" | 27, 81 |
 | **Long term** | "The sort of thing you've got to live with for the rest of your life" | 135 |
 
@@ -109,6 +109,8 @@ is worth roughly a career-ending fine), and kept out of any claim of canon.
 | Modify a referee's scenario from inside the pod | Ch. 73: C'rise's pod "works with my AI to add points of interaction to the default scenario" the instructor prepares | 73 |
 | Offer tactical advice and analysis | "Doubtful that he's suffered any substantial loss of capability yet"; the railgun recoil warning | 88, 135 |
 | Join a planning session as a participant | In ch. 48 every pilot's AI in the study room hooks into the holo-projector's speakers "so that they could be part of the conversation", cross-check each other's analysis ("We have cross-checked our analysis") and then hand the table a figure — Radecki's hit rate is eight percent lower with missiles than with direct fire. This is the useful precedent for a referee: the AIs are not tools being queried, they are the analysts in the room | 48 |
+
+| Register an alarm, and be overruled | Ch. 76: Cassie takes a Tyro off a quarry rim and Lyra objects on the way down — "The drop is a hundred and eighty-meters straight down" — in what Arc reads as "a note of panic in the AIs mental voice"; at the bottom she calls the kills and the clock, "You're currently running twenty-eight minutes ahead of the mission clock". The same chapter gives an AI the plain answer a friend would not: "I wish they didn't have to make it so hard. I just want to be treated like everyone else." — "I'm not certain you ever will be." | 76 |
 
 ## 5. What an AI cannot do
 
