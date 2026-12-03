@@ -514,7 +514,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       host.bv = pair;
       host.mod = pair;
       host.heat += CAPACITOR.heat;
-      host.notes.push("PPC capacitor: pair BV, +5 heat");
+      host.notes.push(CAPACITOR.notPrinted.includes(host.item.row.id) ? "PPC capacitor: pair BV, +5 heat (the pair's BV is not printed in any book; it matches Mordel and MegaMekLab)" : "PPC capacitor: pair BV, +5 heat");
     } else note(cap.mount, cap.mount.name, "not paired with a PPC the table lists, so its BV and heat are not counted");
   }
 

@@ -327,6 +327,15 @@ describe("Tactical Operations equipment", () => {
     expect(bv.defensive.explosiveAmmo).toBe(4); // the pair is a Gauss weapon for the defensive rating: 3 + 1 slots
   });
 
+  it("a Clan ER PPC with a capacitor is worth 548 and runs 5 hotter, as the Inner Sphere pairs do, and says the figure is not printed (owner 2026-12-03)", () => {
+    const ppc = m("er-ppc-clan", "RA");
+    const bv = battleValue(biped([ppc, m("ppc-capacitor-is", "RA", { linkedTo: ppc.id })]), catalog);
+    expect(bv.offensive.weapons[0]).toMatchObject({ unmodifiedBv: 548, heat: 20 });
+    expect(bv.offensive.weapons[0]?.notes.join(" ")).toMatch(/not printed/);
+    expect(bv.unvalued).toEqual([]);
+    expect(bv.defensive.explosiveAmmo).toBe(3); // 2 slots of Clan ER PPC and 1 of capacitor
+  });
+
   it("a laser insulator takes 1 off its laser's heat, and coolant pods add heat capacity but cost defensive points", () => {
     const laser = m("er-large-laser-is", "RA");
     expect(battleValue(biped([laser, m("laser-insulator-is", "RA", { linkedTo: laser.id })]), catalog).offensive.weapons[0]?.heat).toBe(11);

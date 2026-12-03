@@ -277,12 +277,15 @@ export const ARTEMIS_IDS: Record<string, number> = { "artemis-iv-is": 1.2, "arte
 /** PPC capacitors (TO:AUE pp. 194, 222): the BV of the PPC and its capacitor together replaces the PPC's, and the capacitor adds
  * 5 to its heat. The pair rows carry the double dagger (treat as a Gauss weapon for the Defensive Battle Rating), so every slot
  * of the pair costs 1 point where it is exposed. */
-export const CAPACITOR: Sourced & { ids: string[]; heat: number; bv: Record<string, number> } = {
+export const CAPACITOR: Sourced & { ids: string[]; heat: number; bv: Record<string, number>; notPrinted: string[] } = {
   cite: { book: TO, page: 194 },
   checked: "page",
   ids: ["ppc-capacitor-is"],
   heat: 5,
-  bv: { "heavy-ppc-is": 370, "ppc-is": 264, "light-ppc-is": 132, "snub-nose-ppc-is": 252, "er-ppc-is": 343 },
+  bv: { "heavy-ppc-is": 370, "ppc-is": 264, "light-ppc-is": 132, "snub-nose-ppc-is": 252, "er-ppc-is": 343, "er-ppc-clan": 548 },
+  // The table prints the Inner Sphere pairs only. 548 for a Clan ER PPC with a capacitor is the figure Mordel and MegaMekLab share; Mordel's author does not recall
+  // where it came from (his reply, 2026-12-03). No book prints it; the owner ruled on 2026-12-03 to match them.
+  notPrinted: ["er-ppc-clan"],
 };
 /** Items the TO:AUE addendum gives no BV, whose rules do something else (p. 194): a laser insulator takes 1 off its laser's heat; coolant pods add to heat sink capacity and cost 1 defensive point a slot. */
 export const LASER_INSULATOR_IDS = ["laser-insulator-is", "laser-insulator-clan"];
