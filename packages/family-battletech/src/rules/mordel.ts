@@ -754,10 +754,19 @@ function placeMounts(record: MechRecord, catalog: Catalog, note: (text: string) 
   const free = new Map<LocationCode, boolean[]>();
   for (const loc of empty.locations) free.set(loc, (empty.slots[loc] ?? []).map((cell) => cell.kind === "empty"));
 
+  // A superheavy cell holds several heat sinks, or bins of one weapon family (IO:AE p.157): a later one joins the open cell of its kind in its location.
+  const shared: { location: LocationCode; key: string; slot: number; held: number; capacity: number }[] = [];
   for (const mount of record.mounts) {
     if (mount.part || !mount.location) continue;
     const taken = slotsTaken(mount, record, catalog.factsOf);
     if (taken <= 0) continue;
+    const pack = taken === 1 ? catalog.factsOf(mount, record)?.pack : undefined;
+    const open = pack && shared.find((p) => p.location === mount.location && p.key === pack.key && p.held < p.capacity);
+    if (open) {
+      mount.slot = open.slot;
+      open.held += 1;
+      continue;
+    }
     // Each part (two for a split weapon) takes the first free run of its size in its location; if one part finds none, neither is placed.
     const claimed: { cells: boolean[]; first: number; count: number }[] = [];
     for (const part of mountParts(mount, taken)) {
@@ -776,6 +785,7 @@ function placeMounts(record: MechRecord, catalog: Catalog, note: (text: string) 
     if (claimed.length === (split && split.slots < taken ? 2 : 1)) {
       mount.slot = claimed[0]?.first ?? null;
       if (split && claimed[1]) mount.split = { ...split, slot: claimed[1].first };
+      if (pack && mount.slot !== null) shared.push({ location: mount.location, key: pack.key, slot: mount.slot, held: 1, capacity: pack.capacity });
     } else {
       for (const { cells, first, count } of claimed) cells.fill(true, first, first + count);
     }
