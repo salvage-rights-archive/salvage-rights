@@ -9,6 +9,7 @@ import { inGame, lendsStarLeague, rowOffered, rulesetOf } from "../data/rulesets
 import type { GameId } from "../data/rulesets";
 import type { UnitId } from "../data/units";
 import { DEFAULT_UNITS } from "../data/units";
+import { MASTER_RULES_REVISED_ROWS } from "../data/equipment/master-rules";
 import { SHEET_ALIASES, sheetNameVariants } from "../data/equipment/names";
 import { PHYSICAL_BV } from "../data/bv";
 import { FORMULAS, physicalDamage, resolveFormula } from "./formulas";
@@ -243,12 +244,30 @@ export interface Catalog {
 export type GameOverlay = Record<string, Partial<Omit<EquipmentRow, "id" | "games">>>;
 export type Overlays = Partial<Record<GameId, GameOverlay>>;
 
-/** The row as one edition sees it: its own values, that edition's overrides on top, then its game's overlay. */
-function seenIn(row: EquipmentRow, editionId: string, overlays: Overlays): EquipmentRow {
+/** What one edition's book changes about which unit types a catalog row is for and what it counts as there, kept in one table for the edition (data/equipment/master-rules.ts) rather than on each row:
+ * unit types it adds or takes away, and `by` values for a unit type (merged over the row's own). */
+export interface EditionRowChange {
+  addUnits?: UnitId[];
+  removeUnits?: UnitId[];
+  by?: EquipmentRow["by"];
+}
+/** An edition's changes, by catalog id. */
+export type EditionChanges = Record<string, Record<string, EditionRowChange>>;
+
+/** The row as one edition sees it: its own values, that edition's overrides on top, the edition's own table of unit changes, then its game's overlay. */
+function seenIn(row: EquipmentRow, editionId: string, overlays: Overlays, changes: EditionChanges): EquipmentRow {
   const override = row.editions && Object.hasOwn(row.editions, editionId) ? row.editions[editionId] : undefined;
   const overlay = overlays[rulesetOf(editionId).game];
   const ours = overlay && Object.hasOwn(overlay, row.id) ? overlay[row.id] : undefined;
-  return override || ours ? { ...row, ...override, ...ours } : row;
+  const table = Object.hasOwn(changes, editionId) ? changes[editionId] : undefined;
+  const change = table && Object.hasOwn(table, row.id) ? table[row.id] : undefined;
+  const changed: Partial<EquipmentRow> = {};
+  if (change) {
+    const units = [...(row.units ?? DEFAULT_UNITS), ...(change.addUnits ?? [])].filter((unit, i, all) => all.indexOf(unit) === i && !(change.removeUnits ?? []).includes(unit));
+    changed.units = units;
+    if (change.by) changed.by = Object.fromEntries([...new Set([...Object.keys(row.by ?? {}), ...Object.keys(change.by)])].map((unit) => [unit, { ...(row.by as Record<string, object> | undefined)?.[unit], ...(change.by as Record<string, object>)[unit] }]));
+  }
+  return override || ours || change ? { ...row, ...override, ...changed, ...ours } : row;
 }
 
 /** The weapon a round of ammunition is for, whatever its type: the row id without the munition words, so that a superheavy 'Mech's cell may hold two kinds of one weapon's
@@ -265,8 +284,8 @@ export function heatSinkTypeOf(row: Pick<EquipmentRow, "id" | "techBase">): stri
 
 const normalize = (name: string) => name.toLowerCase().replace(/[\s\-/.]/g, "");
 
-export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}): Catalog {
-  const inEdition = (row: EquipmentRow, editionId: string) => seenIn(row, editionId, overlays);
+export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}, changes: EditionChanges = {}): Catalog {
+  const inEdition = (row: EquipmentRow, editionId: string) => seenIn(row, editionId, overlays, changes);
   const byId = new Map(rows.map((r) => [r.id, r]));
   const names = new Map<string, EquipmentRow>();
   const aliases = new Map<string, EquipmentRow>();
@@ -329,7 +348,7 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}): Ca
     offered: (editionId, { techBase, year, unit = "mech", level }) => {
       const ruleset = rulesetOf(editionId);
       return rows
-        .filter((r) => inGame(r.games, ruleset, level) && rowOffered(r, editionId) && mountableOn(r, unit) && (techBase === "mixed" || r.techBase === techBase || (techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(r.techBase, r.availability))) && available(r, editionId, year))
+        .filter((r) => inGame(r.games, ruleset, level) && rowOffered(r, editionId) && mountableOn(inEdition(r, editionId), unit) && (techBase === "mixed" || r.techBase === techBase || (techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(r.techBase, r.availability))) && available(r, editionId, year))
         .map((r) => inEdition(r, editionId));
     },
     available,
@@ -350,7 +369,7 @@ export function loadCatalog(): Promise<Catalog> {
       import("../data/equipment/other"),
       import("../data/equipment/gothic"),
     ]);
-    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT]), { gothic: gothic.GOTHIC_OVERLAY });
+    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT]), { gothic: gothic.GOTHIC_OVERLAY }, { "master-rules-revised": MASTER_RULES_REVISED_ROWS });
   })().catch((error: unknown) => {
     loading = undefined; // let a later call try again
     throw error;

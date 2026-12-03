@@ -8,7 +8,7 @@ import { PARTS_IN_EDITION, RULES_LEVELS } from "./chassis";
 import type { RulesLevel } from "./chassis";
 import { ALL_EDITIONS, DEFAULT_EDITION, ERAS, SUB_ERAS } from "./editions";
 import type { EraRow } from "./editions";
-import { MASTER_RULES_REVISED_LIST } from "./equipment/master-rules";
+import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
 import { MASTER_RULES_REVISED_RULES } from "./master-rules";
 import type { EditionRules } from "./master-rules";
 
@@ -104,7 +104,7 @@ export const MASTER_RULES_REVISED: Ruleset = {
   subEras: undefined,
   techBases: ["inner-sphere", "clan"],
   dated: false,
-  equipment: new Set(MASTER_RULES_REVISED_LIST.map(([id]) => id)),
+  equipment: new Set([...MASTER_RULES_REVISED_LIST, ...MASTER_RULES_REVISED_VEHICLE_LIST].map(([id]) => id)),
   parts: new Set((PARTS_IN_EDITION["master-rules-revised"] ?? []).map(([part]) => part)),
   rules: MASTER_RULES_REVISED_RULES,
 };
