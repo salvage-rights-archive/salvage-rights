@@ -151,7 +151,7 @@ export interface EditionUnits {
 const MOTIVES: readonly PlatoonMotive[] = ["foot", "motorized", "jump"];
 const WEAPONS: readonly PlatoonWeapon[] = ["rifle", "machine-gun", "flamer", "laser", "srm"];
 /** The motorized and jump rows of the Infantry Units Table give lasers and SRMs 2 MP and the other weapons 3 (p. 61, with the errata that restate them). */
-const slow = (weapon: PlatoonWeapon): boolean => weapon === "laser" || weapon === "srm";
+const slow = (weapon: PlatoonWeapon | "lrm"): boolean => weapon === "laser" || weapon === "srm";
 
 const platoon = (motive: PlatoonMotive, weapon: PlatoonWeapon | "lrm"): PlatoonEntry => ({
   id: `${motive}-${weapon}`,

@@ -89,15 +89,15 @@ describe("what falls to its side, and what counts nothing", () => {
     const basic = bv(tank("tracked", [["b", "mobile-hq-is", 4]]));
     const advanced = bv(tank("tracked", [["b", "mobile-hq-is", 7]]));
     expect(basic.total).toBe(42);
-    expect(basic.noBv.join(" ")).toMatch(/its side adds 100/);
-    expect(advanced.noBv.join(" ")).toMatch(/its side adds 200/);
-    expect(advanced.noBv.join(" ")).toContain("Maximum Tech, Revised p. 92");
+    expect((basic.noBv ?? []).join(" ")).toMatch(/its side adds 100/);
+    expect((advanced.noBv ?? []).join(" ")).toMatch(/its side adds 200/);
+    expect((advanced.noBv ?? []).join(" ")).toContain("Maximum Tech, Revised p. 92");
   });
   it("counts every other Level Three item that has no rule as nothing, and says p. 90 gives it none", () => {
     for (const id of ["mash-core-unit-is", "drone-remote-equipment-is", "drone-sensor-equipment-is", "supercharger-is", "case-ii-is"]) {
       const found = bv(tank("tracked", [id.startsWith("drone-sensor") ? ["body", id, 0.5] : ["body", id]]));
       expect([id, found.unvalued]).toEqual([id, []]);
-      expect([id, found.noBv.some((n) => /Maximum Tech, Revised p\. 90/.test(n))]).toEqual([id, true]);
+      expect([id, (found.noBv ?? []).some((n) => /Maximum Tech, Revised p\. 90/.test(n))]).toEqual([id, true]);
       expect([id, found.total]).toEqual([id, 42]);
     }
   });

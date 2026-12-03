@@ -254,7 +254,7 @@ export function listedSuitBv1(record: BaRecord, units: EditionUnits): ListedBv {
   // hold, so it is a note, as for a ProtoMech, and not part of the figure. The pages do not leave battle armor out: our reading is that a suit with a TAG counts.
   const notes = option.tag === true ? [`Carries a TAG: ${String(TAG_ARROW.points)} is added to its final Battle Value when it or its fighting group has an Arrow IV with homing missiles (our reading of pp. ${String(TAG_ARROW.page)} and ${String(TAG_ARROW.lightTagPage)}, which do not leave battle armor out). The figure above does not include it.`] : [];
   // Submersible battle armor adds 1, with the infantry equipment's figures (Maximum Tech p. 93): our reading is that it is added to the figure scaled to the troopers present, before the skill multiplier.
-  const wet = carriedOf(record, units, "suit").reduce((sum, o) => sum + ("plus" in o.bv ? o.bv.plus : 0), 0);
+  const wet = carriedOf(record, units, "suit").reduce((sum, o) => sum + (typeof o.bv === "object" && "plus" in o.bv ? o.bv.plus : 0), 0);
   const additions = wet > 0 ? [{ label: "Submersible", points: wet }] : undefined;
   return { ...empty, bv: roundHalfUp(((row.bv / suit.troopers) * record.troopers + wet) * skill), base: row.bv, notes, ...(additions === undefined ? {} : { additions }), ...(wet > 0 ? { cites: [...empty.cites, { book: BV1_LEVEL_THREE.book, page: BV1_LEVEL_THREE.units.page }] } : {}) };
 }

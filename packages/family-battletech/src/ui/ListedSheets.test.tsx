@@ -86,6 +86,8 @@ describe("the platoon sheet", () => {
       "Range modifiers by hex from 0: 0 -2, 1 0, 2 +2, 3 +4, 4 out, 5 out, 6 out",
       "Cost 12,000,000 C-bills (p. 150); BV1 71 (p. 155)",
       "A Clan platoon of 25 is valued at the printed figure, unscaled (our reading of p. 156, which scales only a battle armor Point or squad).",
+      // The edition has rules levels of its own (Level Two and Level Three), so the facts end with the unit's level.
+      "Rules level: Level Two.",
     ]);
     expect(bandRows(U.antiMech.leg.platoon, 28)).toEqual([["22-28", "4"], ["16-21", "7"], ["10-15", "10"], ["5-9", "12"], ["1-4", "No attack"]]);
   });
