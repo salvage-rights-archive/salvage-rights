@@ -277,8 +277,8 @@ export function WeaponsPanel({ record, catalog, onEdit }: PartProps & { catalog:
               <div className="bt-grid">
                 <div className="bt-field">
                   <label htmlFor={`pm-add-${code}`}>{`Add to ${name}`}</label>
-                  <select id={`pm-add-${code}`} value={chosen} onChange={(e) => { setPick({ ...pick, [code]: e.target.value }); }}>
-                    <option value="">{full ? "Full (adding more is a rules error)" : "Choose an item"}</option>
+                  <select id={`pm-add-${code}`} value={chosen} aria-describedby={full ? `pm-add-${code}-full` : undefined} onChange={(e) => { setPick({ ...pick, [code]: e.target.value }); }}>
+                    <option value="">{full ? "Full" : "Choose an item"}</option>
                     {groups.map((g) => (
                       <optgroup key={g.label} label={g.label}>
                         {g.rows.map((row) => (
@@ -289,6 +289,11 @@ export function WeaponsPanel({ record, catalog, onEdit }: PartProps & { catalog:
                       </optgroup>
                     ))}
                   </select>
+                  {full && (
+                    <span id={`pm-add-${code}-full`} className="bt-hint">
+                      This location is full: adding more is a rules error.
+                    </span>
+                  )}
                 </div>
                 <button
                   type="button"
