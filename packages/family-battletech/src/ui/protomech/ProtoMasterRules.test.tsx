@@ -175,6 +175,23 @@ describe("the ProtoMech editor under the edition", () => {
     expect(document.getElementById("pm-mount-g-shots-hint")?.textContent).toBe("100 kg.");
   });
 
+  it("says only Full in the picker of a location that holds all it may, with the reason in the hint under it (so it fits at 320 px)", async () => {
+    await save(roc());
+    openEditor("p1");
+    const add = await byId("pm-add-mg"); // the main gun holds one item and has the laser
+    expect(optionTexts(add)[0]).toBe("Full");
+    expect(document.getElementById(add.getAttribute("aria-describedby") ?? "")?.textContent).toBe("This location is full: adding more is a rules error.");
+    const open = await byId("pm-add-t"); // the torso holds two
+    expect(optionTexts(open)[0]).toBe("Choose an item");
+    expect(open.getAttribute("aria-describedby")).toBeNull();
+  });
+
+  it("offers the Artemis IV in the item list, which p. 125 gives a ProtoMech", async () => {
+    await save(roc());
+    openEditor("p1");
+    expect(optionTexts(await byId("pm-add-t"))).toContain("Artemis IV");
+  });
+
   it("offers no Streak LRM, ATM or Electric Discharge choice in the item list", async () => {
     await save(roc());
     openEditor("p1");
@@ -192,6 +209,18 @@ describe("the record sheet under the edition", () => {
     expect(container.textContent).not.toContain("TechManual");
     expect(container.querySelector('[data-testid="sheet-bv-0"]')?.textContent).toBe("284");
     expect(container.textContent).toContain("BV1");
+  });
+
+  it("keeps the edition line of a Point that mixes editions clear of the first fact line under it: the baselines are far enough apart for the 20-point line's descenders and the 24-point line's capitals", () => {
+    const { container } = render(<ProtoSheet records={[roc(), roc({ id: "p2" }, TW)]} catalog={catalog} />);
+    const texts = [...container.querySelectorAll("text")];
+    const baseline = (match: (t: SVGTextElement) => boolean): number[] => texts.filter((t): t is SVGTextElement => match(t as SVGTextElement)).map((t) => Number(t.getAttribute("y")));
+    const editionLines = baseline((t) => /^Master Rules, Revised|^Total Warfare/.test(t.textContent ?? "") && t.getAttribute("font-size") === "20");
+    const firstFacts = baseline((t) => t.textContent === "Tonnage:");
+    expect(editionLines).toHaveLength(2);
+    expect(firstFacts).toHaveLength(2);
+    // A 20-point line hangs about 5 below its baseline and a 24-point capital rises about 18 above its own; leave 4 clear besides.
+    firstFacts.forEach((fact, i) => expect(fact - (editionLines[i] ?? 0), `block ${String(i + 1)}`).toBeGreaterThanOrEqual(5 + 18 + 4));
   });
 
   it("keeps the current edition's sheet as it was", async () => {

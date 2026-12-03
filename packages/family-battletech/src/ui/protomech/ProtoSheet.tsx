@@ -102,8 +102,8 @@ function Block({ record, catalog, index, y, edition }: { record: ProtoRecord; ca
       )}
       {lines.map(([label, value], i) => (
         <g key={label}>
-          <text x={x + 24} y={y + 108 + i * 38} fontSize={24} fill={INK}>{`${label}:`}</text>
-          <text x={x + 220} y={y + 108 + i * 38} fontSize={24} fontWeight={700} fill={INK} data-testid={label === bvLabel(record.editionId, "protomech") ? `sheet-bv-${String(index)}` : undefined}>
+          <text x={x + 24} y={y + 118 + i * 36} fontSize={24} fill={INK}>{`${label}:`}</text>
+          <text x={x + 220} y={y + 118 + i * 36} fontSize={24} fontWeight={700} fill={INK} data-testid={label === bvLabel(record.editionId, "protomech") ? `sheet-bv-${String(index)}` : undefined}>
             {value}
           </text>
         </g>
