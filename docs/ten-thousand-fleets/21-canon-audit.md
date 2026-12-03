@@ -2253,3 +2253,40 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 4. What is down Dead Man's Drop.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
+
+## 60. Chapter 84 (The Duel on Chel III: Dead Man’s Drop), checked
+
+18 May 2848, the bottom of the Deeps. The duel is decided by terrain, a pair of mines nobody admits to placing, and a thrust instead of a slash.
+
+**What it establishes.**
+
+- **The ending of the duel** (`11-` §4). Ambush at the shaft, the laser sheared, the foot and nozzles lost, the blade hilt-deep, the pod firing.
+- **The bottom of the drop** (`04-` §5). A distorted-diamond chamber, then an abyss of unknown depth with Robin Exley's name attached to it.
+- **The escape pod** (`07-`). Spherical, armoured, fired by the explosive bolts that cut the neural link.
+- **Mines as equipment** (`07-` §7.5). Laid unarmed, carried and released to spread, authorized to one AI.
+- **Thrust over slash** (`12-` §6). The lesson, its two teachers, and the armour that made the difference.
+
+**Matched already, and left alone.** The four end conditions (`11-`, ch. 82); the caverns (`04-`, ch. 83); the Karabela (`07-`, chs 66, 83); the AI weapons ban (`19-` §5); Lady Ren's blades (`12-` §7); the taunt (`22-`, ch. 83).
+
+**Judgement calls.**
+
+1. **The mines' provenance is left unnamed.** Arc's deduction is quoted and the person he means is not identified, because the chapter does not identify her; the question is filed in `11-` §10 rather than resolved by inference.
+2. **The AI detonating a mine is filed, not ruled on.** Iceni triggers the pair on Arc's order, which reads as a human in the loop; but the mines were armed and authorized by someone absent. `19-` §8 records the event as an open boundary and does not amend the rule.
+3. **Robin Exley's death is a suspicion.** The text is "he suspected", so `04-` marks it as Arc's reading and does not state that she died there.
+4. **The ejection is the second of ch. 82's conditions**, and the docs say so: the cross-reference is canon's own, and it makes the rule pay off exactly once in the fight.
+5. **The kill question stays unasked and unanswered.** Arc is "just about to have to make a decision" when the pod fires; the docs record the moment and do not claim what he would have done.
+6. **The damage is recorded from the readout, not turned into numbers.** Green-to-orange, the lost foot, the three nozzles, the buckled structure are kept as the fiction reports them; no armour value is derived.
+7. **RSiNC's performance is a physical detail, not a stat line.** The blade skidding off the intact torso and going in where mines and a missile had already cracked the armour reflects what the chapter shows, and the equipment tables are unchanged.
+8. **The Karabela's wreck is not accounted for.** It falls into the abyss; nothing says it is recovered, so the docs say nothing.
+9. **"Thrust, not slash" is attributed to both teachers** the chapter names, and filed as instruction in `12-` rather than as a rule that a thrust always wins.
+10. **The volume's structure is excluded.** Two wrap-up chapters and volume three on Friday are publication facts, and the log lists them as not added.
+
+**Open, and where each one now lives.**
+
+1. Who left the mines and why one stayed live — `11-` §10.
+2. Whether the duelling-law breach is investigated — `12-` §8.
+3. Whether an AI may detonate a mine — `19-` §8.
+4. How deep the Deeps go and what is below the abyss — `04-` §8.
+5. What became of the Karabela — recorded in the log as unstated.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.

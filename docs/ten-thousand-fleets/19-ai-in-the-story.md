@@ -190,6 +190,8 @@ a licence fee, but people with their names deleted.
 
 ## 8. Open questions the story does not answer
 
+**Can an AI detonate a mine?** Ch. 84 has Iceni trigger two mines on command — mines that accepted her authorization and no one else's — while chs 31 and 83 hold that an AI may not use a weapon "independently of a living, biological operator". Arc gives the order and she fires them, which is the human-in-the-loop reading; but a mine is a weapon that was armed, placed and authorized by someone else, and the chapter does not say who that someone was. The docs record the event and leave the boundary where the story leaves it.
+
 These are real gaps. Each needs David, not a guess:
 
 1. **Price.** No figure, anywhere, for lace, kernel, surgery, upkeep or replacement.

@@ -3671,3 +3671,38 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open.** Who wins — the chapter ends with Arc going down into the maze, not out of it. Whether the shield can be replaced before any second duel. What the media satellites' footage shows the Imperium. And what is down Dead Man's Drop, which the survey maps barely cover.
 
 **Not added.** The author's note (Patreon at chapter 103, the dead home computer and the replacement laptop, the original plan that had the duel end volume one, and his invitation to correct his physics), the mech-stat link, the advertisement, and the dramatis personae's annotations — "Past the time for anxiety.", "Maybe should have painted her mech with vertical black and white stripes to referee this thing...", "Overconfident."
+
+## Chapter 84 — The Duel on Chel III: Dead Man’s Drop
+
+**Stated.** 18 May 2848, the caverns under Chel — the duel's end, won by going where the enemy's advantages could not follow.
+
+**What Arc has left.** Nearly nothing: "Save for his plasma blades, all of Arc's weapons were grayed out." The missile pods are discarded, the shoulder launchers empty, the shield and rifle gone from the last chapter, and the wire-frame readout is green and yellow with the legs worse than the rest.
+
+**Why the tunnels are the fight.** The lower Deeps are the tightest caves, where any missile Radecki has left — by Arc's count, two volleys — would damage both machines in the confined blast, the range is too short for guided flight, and a heavy laser is as likely to bring thousands of tons of rock down as to hit. A smart opponent would hang back and wait, or fire down the shaft to bury him; which is why Arc needed him angry, and why "he'd made himself send that taunt over the comms".
+
+**The mines.** Two more sit on the south wall, not armed. Radecki could have carried them to an entrance and let them spread and secure themselves on their own limited mobility in low gravity. But they answer to **Iceni** specifically — "The mine checked for authorization and determined that I was authorized to connect. I didn't have to so much as attempt to crack a passkey" — and only one of the pair could have been triggered by anyone else. Arc's reading: whoever set this up wanted Radecki able to break the duelling laws and unable to win by it, and he says he can think of "one person who came to Vidako with the express purpose of not only making certain Radecki lost but also bringing the imperium down on his family like a hammer."
+
+**The ambush.** He hides in a triangular crevice, plasma blade unlit in the right hand, nozzles parallel to the floor, and waits. Radecki's descent is slow and skilled; he comes out with his **left wing a jagged stump** and a **vectoring nozzle gone from the lower right leg**, leftovers from the first exchange. "I know you're down here somewhere, Sandhurst... The thought of trash like you getting his hands on a princess imperial makes me sick." Arc says "Now", and Iceni fires both mines. The blast throws the Karabela forward into the crevice; Arc comes out with a lit blade, shears the lower barrel off the left heavy laser with one swipe, plants a foot on the other machine's right torso and burns thrusters in its face — melting armour and sensors — and is gone before Radecki has control again.
+
+**The chase.** Into unmapped passages, Iceni mapping as they go, Radecki ranting behind him — "You're a coward! People like you should know when they're beaten" — and then firing his remaining heavy laser. Only the orientation saves Arc: legs back, head forward, thruster pushing him parallel to the crevice, a posture impossible in higher gravity. The beam takes the undamaged feet and legs instead of the scarred torso, and the readout goes green to orange: "the surreal sensation of losing a left foot", and **three vectoring nozzles** with it — "with a note of panic in her voice that he wasn't used to hearing."
+
+**The abyss.** He throws Lady Ren into a yawning drop — "he suspected this was where **Robin Exley** had met her end" — lights both plasma blades, and stops the fall on his thrusters. The Karabela comes out of the crevice, scrapes a missile rack on jagged rock, and lights up its last laser. Arc closes. A beam takes his **left torso**, severing artificial graphene muscle, breaking circuits, buckling the support structure, and he finishes it the way Cassie and Commandant Marlowe both taught him: "the quickest and most direct attack one could make with a sword wasn't a slash, but a thrust." The left blade skews off the Karabela's intact **RSiNC** right torso; the right goes hilt-deep into the left, already cracked by his mines and by the missile that took the wing. Then he drops the second hilt, grabs the wrist of the surviving laser and levers the barrel off into the black, "where it pointed impotently off into the black".
+
+**The end.** "Surrender," Arc growls. "To a pathetic boy from the outworlds? Never." He drags the blade toward the cockpit, "just about to have to make a decision as to whether he was actually willing to kill a man", and the explosive bolts in the Karabela's rear plating fire: a spherical armoured pod shoots out, the neural link severs, and the mech goes limp. "He ejected. The duel is over." Arc tears the blade out, the Kestrel falls into the abyss, and he wonders whether he should see to the pod before deciding that is what Seung came for. "Find us a way out of here."
+
+**Matched already.** The four end conditions, including ejection (`11-` §4, ch. 82); the Deeps' caverns (`04-` §5, ch. 83); the Karabela's fit and the missiles (`07-`, chs 66, 83); the AI weapons ban (`19-` §5); the plasma blades on Lady Ren (`12-` §7); the taunt and the kill shot (`22-cast.md`, ch. 83); Exley Gap (`04-`, ch. 83).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The ending** | Mines, the shear, the thrust, the ejection | `11-` §4 |
+| **The bottom of the drop** | A distorted-diamond chamber, then an abyss of unknown depth | `04-` §5 |
+| **The escape pod** | Explosive bolts, a sphere, the link cut | `07-` |
+| **Unarmed mines and their authorization** | Laid and left, spreading on their own, answering to one AI | `07-` §7.5 |
+| **Thrust, not slash** | Cassie's and Marlowe's lesson, and why the right torso held | `12-` §6 |
+| **Radecki's refusal and ejection** | "Never", and the pod firing first | `22-cast.md` |
+
+**Open, filed where the docs keep them.** Who left the mines, and why one was left triggerable (`11-` §10). Whether the duelling-law breach is ever investigated (`12-` §8). Whether an AI may detonate a mine (`19-` §8). How deep the Deeps go and what is under the abyss (`04-` §8). And what became of the Karabela, which falls with nothing said about recovery.
+
+**Not added.** The author's note (Patreon at chapter 104, the Revenant Wolf art from Victor, two wrap-up chapters and volume three beginning on Friday, also on Novelpedia and Novelcult), the mech-stat link, the advertisement, and the dramatis personae's annotations — "Victor.", "Loser."
