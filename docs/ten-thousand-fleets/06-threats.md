@@ -108,7 +108,7 @@ also gives the war's scale from the throne's side: **four systems**, every LeSha
 ## 2. The Snarl and the death root
 
 The Snarl is a region of jungle the academy uses for field exercises, and it is dangerous because of what grows
-there: a colony of **death root**, a vine network that grabs vehicles and mechs and drags them down (ch. 78, 128).
+there: a colony of **death root**, a vine network that grabs vehicles and mechs and drags them down (ch. 100, 128).
 
 - **Distributed, not individual.** The colony has a single mind of sorts, described as only debatably sapient
   (ch. 130). Killing a tendril does nothing; the colony has to be fought as a whole.
@@ -123,6 +123,33 @@ Kievit Red Crest has never been to the centre of the continent and calls this "b
 place I want to go, especially with people on their first patrol". It is also where a **Saker cannot
 follow**: the rescue VTOLs would be crushed, being neither armoured like the 'Mechs nor fitted with plasma
 blades to cut themselves free.
+- **The growth, seen from outside.** Ch. 100 walks the patrol in. Five kilometres out, death root as thick as
+a 'Mech's arm reaches horizontally to wrap the trunk of an enormous jungle tree; at two, "great walls of
+hanging roots, stretching thirty or forty meters high" have subsumed the dead trunks and hang like a curtain,
+"with hardly enough space in the gaps to allow a zombie fly to squeeze through, never mind a human or a mech".
+The colony began as a skeleton on those trees and now carries them. Everything else has died, so the canopy is
+open overhead: Chel's crescent stands high, and this far from the city the Milky Way is visible. The flowers are
+the only colour in it — "sharp-leaved, red flowers", "a vibrant, nearly glowing scarlet" against the dull
+grey brown of the root.
+- **It hunts as one animal.** What Doctor Vogel taught them during Hard Burn is the field manual: death root is
+a "carnivorous, predatory plant" that "behaved more like an animal than a mere system of roots", its growth
+"connected by a vast subterranean network of mycelium which functioned as a kind of brain, letting the lashing
+roots work together to trap their prey". Ch. 100 is the behaviour: a root loops a 'Mech's blade arm and waits
+"until they were almost past" before taking it — "like an ambush predator", as Lyra reads it; a severed vine
+"didn't fall so much as it recoiled, like a wounded animal"; and cutting three knots of root at once makes
+"every viny whip within fifty meters jerked at once, as if from pain, and then lash toward the mechs that had
+hurt them".
+- **Whether it can crush a sealed 'Mech is unsettled.** Kievit's official answer is no: it will break a bone
+and crush a ribcage on a pilot outside the cockpit, and there are "plenty of confirmed deaths on the record
+from that". The story that goes with it — a rusted hulk "all overgrown by death root", "arms torn off,
+cockpit cracked open" — is the one "you never hear about… from someone who was there". Filed open in §8.
+- **Fire works, and is the last resort.** A flame gun ignites the colony: fire "crept up and down the roots",
+and the smoke is visible "within twenty or thirty klicks in every direction". Iceni states the cost — the air
+outside becomes "thoroughly toxic", the 'Mechs switch from filtration to their liquid oxygen tanks and
+converter, and that "puts a practical limit on how long we have to get those vehicles free", because the
+scientists cannot still be sealed. Kievit's order beforehand is to hold the flame gun "unless I give an
+explicit order", since the alternative is burning "half the Snarl down around us and kill the people we're
+trying to rescue".
 
 ## 3. The entity under Mount Tlāloqueh
 
@@ -309,7 +336,7 @@ Five ready-made uses of the above, each tied to a chapter:
 | Frame | Forces | Objective | Rule in play |
 | --- | --- | --- | --- |
 | **Hive assault** (ch. 139) | Imperial combined arms vs hive and spawning warriors | Destroy the incubation chambers before the clock runs out | Swarm spawning, hive as objective |
-| **Extraction from the Snarl** (see §2) | A mech lance and a recovery vehicle vs death root | Get the civilians and vehicles out of the growth | Tendrils, distributed, fear |
+| **Extraction from the Snarl** (chs 99–100, see §2) | A mech lance and a recovery vehicle vs death root | Get the civilians and vehicles out of the growth | Tendrils, distributed, fear; one 'Mech to each trapped vehicle and one on the flame gun, and the fire that holds the tendrils off is what poisons the air and runs out |
 | **The fourth mind** (ch. 116, 130) | A mech lance plus one LeShaii vs an unseen entity | Find it, survive it, and hold the site until relief | Psychic detection and morale attacks |
 | **Ringworld defence** (reef line ch. 89, terraces ch. 95) | Alu'kan defenders and allies vs a raid | Hold the reef line and the terrace approaches | Alu'kan amphibious trait, water terrain |
 | **The empty fleet** (ch. 45) | Any force vs a Black Raptor probe | Identify the fleet and escape with the record | Warp entry, no resupply |
@@ -323,7 +350,10 @@ must be recorded and carried back).
 1. What does a Na'xir hive ship's spinal cannon actually roll against — is it a capital weapon in our sense, or
    something the armour rules should treat differently?
 2. How many warriors are in a "generation", and is 5,000 per chamber per 43 days the right reading?
-3. Is the death root a plant, a fungus, or something else, and does fire actually hurt it?
+3. Is the death root a plant, a fungus, or something else, and does fire actually hurt it? **Partly answered**
+   in ch. 100: Vogel calls it a plant and a predator, its colonies joined by a mycelial network that
+   "functioned as a kind of brain", and fire takes hold of it and spreads along the roots at the price of
+   toxic smoke. Whether flame kills a colony or only burns the growth it reaches is still unstated.
 4. What is the entity under the mountain — a survivor of a dead civilisation, a weapon, or a species?
 5. Does the Singularity fight with mechs, ships, or something else entirely?
 6. What does the Black Raptor Fleet want, and would David allow us to invent it for a campaign?
@@ -337,9 +367,10 @@ must be recorded and carried back).
    evidence that she comes from Terra; the capture gives nothing else.
 11. **Does the Radeckis' second offer reach Cassie** (ch. 77), and what does a demand for a recorded commitment of
    support, held for release at a time of their choosing, do to a table that runs the duel as a campaign?
-12. **Where does the Snarl extraction sit?** Earlier passes cited ch. 78 for it, in this section's index and in
-   the §7 frame; the captured ch. 78 is Arc's disciplinary hearing, so both citations are removed rather than
-   guessed at. The chapter that shows the extraction has still to be identified.
+12. **Where does the Snarl extraction sit?** **Answered**: ch. 100. Earlier passes cited ch. 78, which is Arc's
+   disciplinary hearing, and the entry sat open until the sweep reached the chapter that shows the job — the
+   patrol makes contact with the Medisynth team in the Snarl, finds three grav-trucks trussed in root, and
+   begins cutting them free (`12-` §3). The §7 frame and the §2 citations now point at chs 99–100.
 
 13. **Does Arc's hunt for the Black Queen ever happen?** Ch. 90 states the intention — a Kestrel, space, "and
    sooner or later…" — and ch. 42 has her alive and delivering data to Autenrieth-Fujita, so Iceni's
@@ -355,7 +386,12 @@ must be recorded and carried back).
     Pinnacle Station or the *Honorius* to engage Na'xir forces entering the Vidako system without waiting for
     approval. No chapter shows a cadet invoking it, and the swarm has not come.
 
+16. **Can death root crush a sealed 'Mech** (ch. 100)? Kievit's official answer is no, and the anecdote of a
+    hulk found with its arms torn off and its cockpit cracked open is one "you never hear about… from someone
+    who was there". The chapter leaves it where she leaves it: a thing that kills a pilot outside his machine,
+    and a story nobody can produce a report for.
+
 ## 9. Chapter index
 
-Na'xir: 18, 55, 56, 93, 95, 99, 107, 112, 117, 139. Death root and the Snarl: 102, 128, 130. The entity: 116,
+Na'xir: 18, 55, 56, 93, 95, 99, 107, 112, 117, 139. Death root and the Snarl: 100, 102, 128, 130. The entity: 116,
 121, 129, 130, 132. Singularity and pirates: 19, 22, 42, 65, 90, 139. Black Raptor: 45, 97.
