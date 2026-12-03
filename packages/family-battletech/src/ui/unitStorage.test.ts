@@ -1,13 +1,32 @@
 import "fake-indexeddb/auto";
 import { IDBFactory } from "fake-indexeddb";
-import { beforeEach, describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 import { openStore } from "@salvage-rights/shared";
 import { isChassis } from "../rules/omni-core";
 import type { ChassisCore, ConfigurationCore } from "../rules/omni-core";
 import { unitStore } from "./unitStorage";
 
+/** A key the store will not delete while it is set: the failure Make Omni must undo its first write for. */
+const failing = vi.hoisted(() => ({ deleteKey: undefined as string | undefined }));
+vi.mock("@salvage-rights/shared", async (original) => {
+  const actual = await original<typeof import("@salvage-rights/shared")>();
+  return {
+    ...actual,
+    openStore: async (...args: Parameters<typeof actual.openStore>) => {
+      const real = await actual.openStore(...args);
+      return Object.assign(Object.create(real) as typeof real, {
+        delete: async (key: string) => {
+          if (key === failing.deleteKey) throw new Error("the store would not delete");
+          return real.delete(key);
+        },
+      });
+    },
+  };
+});
+
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();
+  failing.deleteKey = undefined;
 });
 
 // A toy unit and a toy chassis: the store must need nothing from any one unit type.
@@ -98,6 +117,23 @@ describe("a unit store with a chassis kind", () => {
     await storage.convertToChassis(toyChassis("same"));
     const list = await storage.list();
     expect(list.filter((e) => e.id === "same").map((e) => e.chassis !== undefined)).toEqual([true]);
+  });
+
+  it("takes the core's own test for a chassis: a plain unit that merely has a base and configurations is still a plain unit", () => {
+    const lookalike = { ...toy("u2"), schema: 1, base: {}, configurations: [] } as unknown as Toy;
+    expect(store.toFile(lookalike)).toMatchObject({ kind: "toy-unit", record: { id: "u2" } });
+  });
+
+  it("leaves no second copy when Make Omni cannot delete the plain unit: the chassis is taken out again and the failure is thrown", async () => {
+    const storage = await store.open();
+    await storage.save(toy("half"));
+    failing.deleteKey = "toy-unit:half";
+    await expect(storage.convertToChassis(toyChassis("half"))).rejects.toThrow("the store would not delete");
+    failing.deleteKey = undefined;
+    // The plain unit is as it was and no chassis is left beside it: one entry under the id.
+    const list = await storage.list();
+    expect(list.filter((e) => e.id === "half").map((e) => [e.record !== undefined, e.chassis !== undefined])).toEqual([[true, false]]);
+    expect(await (await openStore("battletech")).keys()).not.toContain("toy-omni:half");
   });
 
   it("removes whichever is saved under the id", async () => {
