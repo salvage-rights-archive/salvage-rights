@@ -3781,3 +3781,45 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 **Open, filed where the docs keep them.** Whether the Senate confirms an impeachment or merely watches it (`11-` §10). Whether the offer Wik quotes was really made "on his father's behalf", since ch. 81 has the son acting behind him (`11-` §10). The Karabella/Karabela spelling (`11-` §10). And what the emperor does about a debt to a cadet.
 
 **Not added.** The author's note (Patreon at chapter 106, and the reaction scene as a reader suggestion), the mech-stat link, the advertisement, and the dramatis personae's annotations — "Juggling several balls in this scene.", "What will it take for Arc to move from 'the boyfriend' to a name? :)", "And now publicly out as dating the eldest son of the emperor.", "Last seen all the way back in chapter 21.", "Look at that - he does actually care whether his son lives!", "Pleased with his protege."
+
+## Chapter 87 — Silk City
+
+**Stated.** 10 August 2848, **Avataran Shahar, Zurah V** — volume three opens on Arc's homeworld, six weeks or so into the break, with no mechs in it at all.
+
+**The world.** Nine imperial months under Vidako's orange-red binary — K'in and Neto — have left Arc unprepared for a nearly yellow sun and green leaves; "there was something deeply correct about foliage being green". Mid-August by the academy's imperial calendar is **early spring** here, with the mulberries coming into season and the air sappy, woody and sweet with jasmine. **Katari Silk Corporation**'s guards no longer shadow his morning run the way they did when the break began, because they are the reason he is not trailed by drones: the groves are company property and Duke Ishaan has already threatened charges for industrial espionage.
+
+**The numbers.** Arc asks Iceni for an updated assessment, and gets one flagged as her estimates, with no academy facilities within three hundred parsecs. At nineteen: cardiac health 55th, cognition 99.9th (still asterisked), hand-eye 67th, reflexes 50th, spatial intelligence 92nd, strength 51st, **g-force tolerance 5.4**, no genetic modifications, qualifications T-3 Tyro. Her evidence is his heart rate, his run times, shifts in muscle against body fat, his weight — and "the fact that your mother had to purchase you new shirts".
+
+**The distance.** Zurah is **three hundred and one parsecs** from the core worlds, "the only imperium world further out is Senja", and Iceni cannot even talk to Lyra except by messages "every few weeks". "It isn't even worth measuring in light years," she grumbles.
+
+**The vultures.** A hooded synthetic-fibre shirt, a pass scanned at the gate, and then the street: half a dozen drones at two storeys, two electric cars, and the pair Arc calls **Dumb and Dumber** crossing from Samar's table with their coffee paid so the proprietor stays sweet. Their opening line is the Imperial Gala, where Cassie went with **Célestin Sabran** — her first cousin, heir with her to Teegarden's Star and La Cité des Étoiles, and a man with less interest in women "than he would have had in a Vidakan Spiked Terror". Arc says nothing, because "what they wanted from him was a reaction", and any reaction becomes a headline on the **Interstellar Media Corporation**'s gossip sites. He escapes into the metro with the morning shift of silk workers, who have no qualms about shoving media out of the way.
+
+**Breakfast.** His mother **Audrey** has cooked rice with an egg cracked over it every morning of the break, and tells him again how much weight he has put on — enough, she says, that he looks like he could lift a ladder in each hand. She is proud and she is worried: three people from this system go to the academy in a good year, and he won his place without begging Duke Ishaan for a recommendation. "But you did all that right after Phoebe died." Arc tells her nothing has changed in how he feels — he has not stopped missing his sister or being angry that the people who killed her are still out there — and then, when she asks whether qualifying for a Kestrel is still what he wants, says yes. The narration is plain that this is a lie: "It was only a step, one step of many."
+
+**Nutmeg Street.** He takes the back way past three dumpsters and cat-sized rats, doubles back two and a half blocks, and loses them. **Teo Xie** and **Rashmi Nayar** are waiting at the corner of Nutmeg Street in the Garment District, where the signs are Imperial Standard over Hindi, beside the **bonda** cart that parks there every day — fried balls of potato, ginger, green pepper, coriander, fennel, turmeric, curry leaves, onion, cumin and garam masala. Teo's view is that nobody is looking for Arc round here; Rashmi's is that they need not help.
+
+**The shopping.** Scarves for Vee, Rain and C'rise; **pillowcases** for Pika and Cal on Rashmi's suggestion, plus two more for Natalie and Jessica; something for Ruth DeVault because she had them to dinner; and a short blue robe with white lace at the sleeves for Cassie, in a shade close to the dress she wore to the Montalbans, because Iceni kept a record of her measurements from a day's shopping.
+
+**Rashmi.** And then, in the shop, the thing that has been underneath the whole visit: she had assumed, for years, that sooner or later she and Arc would end up together — after school, once he had a job at the mills, when there was time — and then saw him on the planetary net with a princess. "I guess I missed my shot." She tells him he does not have to say anything, and goes outside to wait with Teo.
+
+**Matched already.** Avataran Shahar, the mulberry groves, the mills and the Silk Festival (`11-` §2–§3, chs 1, 35); Katari Silk and Duke Ishaan (`11-` §4); the Sandhurst family (`11-` §4, chs 1, 20); Teo and Rashmi (`22-cast.md`, ch. 20); Célestin and Teegarden's Star (`11-` §2, `10-commentary.md`); Arc's assessment sheets (`08-`, chs 45, 81); the neural lace and the AIs (`19-` §1–§2); Vidako's binary stars (`11-` §2); the mulberry purple of Zurah V's parade colours (`12-` §3).
+
+**Missing, now added.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The distance out** | Three hundred and one parsecs; only Senja is further | `11-` §2, checked against `17-` |
+| **The seasons** | Imperial August is local early spring | `11-` §2 |
+| **The street** | KSC's gate, the metro, the dumpsters, the bonda cart | `11-` §3 |
+| **Interstellar Media Corporation** | The gossip machine, and no owner named | `11-` §1 |
+| **The household** | Audrey's breakfast, Camden's shift, Phoebe a year and a half gone | `11-` §4 |
+| **Mulberry** | The tree the trade feeds on, and its fruit | `13-` |
+| **Célestin Sabran** | The cousin Cassie took to the gala as a decoy | `22-cast.md` |
+| **Dumb and Dumber** | The two paparazzi, their drones and their coffee | `22-cast.md` |
+| **Teo and Rashmi** | The bonda, the "stealth mode", the confession | `22-cast.md` |
+| **The third sheet** | 55th, 67th, 51st, 5.4 g, all estimates | `08-` |
+| **AIs correspond** | Messages every few weeks, and an assessment without a lab | `19-` §7 |
+
+**Open, filed where the docs keep them.** Who funds the coverage of Arc (`11-` §10). What Arc's actual objective is, since he tells his mother the Kestrel is the goal and the narration says that was a lie (`11-` §10). And what, if anything, comes of Rashmi's confession — recorded in the log as unanswered.
+
+**Not added.** The author's note (Patreon at chapter 107, the decision to open the serial on the elevator rather than the homeworld, and *Spare* as a model for the media pressure), the mech-stat link, the advertisement, and the dramatis personae's annotations — "Her little boy is growing up!", "Paparazzi. Partner of Dumber.", "Girl next door. Oof.", "Connoisseur of street food."

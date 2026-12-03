@@ -2366,3 +2366,42 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 4. What the debt to Arc becomes — recorded in the log as unstated.
 
 **Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
+
+## 63. Chapter 87 (Silk City), checked
+
+10 August 2848, Avataran Shahar on Zurah V. Volume three opens away from the academy, with a homeworld, a media siege, a family breakfast and one hard conversation in a silk shop.
+
+**What it establishes.**
+
+- **Zurah's distance** (`11-` §2). Three hundred and one parsecs, with Senja the only world further out.
+- **The seasons** (`11-` §2). Imperial August is local early spring; the mulberries are just coming in.
+- **The city's working geography** (`11-` §3). KSC's gates, the silk workers' metro, the dumpsters and rats, the bonda cart on Nutmeg Street.
+- **Interstellar Media Corporation** (`11-` §1). The gossip machine behind the coverage, with no ownership stated.
+- **The household** (`11-` §4). Audrey's breakfasts, Camden's shift, Phoebe dead a year and a half, the uncaught killers.
+- **Mulberry** (`13-`). The tree the silk economy feeds on.
+- **Célestin Sabran and the paparazzi** (`22-`). The decoy cousin, and Dumb and Dumber with their drones.
+- **The third assessment** (`08-`). 55th cardiac, 67th hand-eye, 51st strength, 5.4 g, all flagged as estimates.
+- **AI correspondence** (`19-` §7). Iceni and Lyra messaging every few weeks; an assessment made without a lab.
+
+**Matched already, and left alone.** Silk City and the groves (`11-` §2–§3); Katari and Ishaan (`11-` §4); the Sandhursts (`11-` §4); Teo and Rashmi (`22-`, ch. 20); Célestin and Teegarden's Star (`11-` §2); the assessments (`08-`, chs 45, 81); the lace and the AIs (`19-` §1–§2); mulberry purple (`12-` §3).
+
+**Judgement calls.**
+
+1. **The parsec figure was checked against the atlas, not just filed.** 301 parsecs is 981.7 light years, and `17-atlas.md` already charts Zurah at 982 ly from Kepler-62; the two agree, and the atlas row now says the serial's figure is the same distance rather than a rival one.
+2. **The assessment is recorded as an estimate.** Iceni labels it as inference from heart rate, run times, muscle and shirts, and `08-` keeps that label on every number rather than treating them as measurements.
+3. **Arc's "goal" is recorded as a lie the narration admits**, and the objective he does not name is filed in `11-` §10 rather than inferred from Phoebe's death, even though the chapter puts the anger right beside it.
+4. **The gala decoy is Cassie's arrangement.** Célestin's relationship to her, his inheritance and his lack of interest in women are all stated by the narration, and the cast row keeps them as such.
+5. **The mulberry's origin is not guessed.** The chapter never says whether the trees are native or engineered, and `13-` says so.
+6. **IMC has no stated owner.** The row describes what the corporation does and says plainly that the capture names nobody behind it.
+7. **Rashmi's confession is recorded, not adjudicated.** Her assumption, her timing and her exit are kept as she says them, and nothing is promised about what Arc does next.
+8. **"Stealth mode" is Teo's joke**, and `22-` attributes it to him rather than treating it as a tactic with a name.
+9. **The duke's threat is recorded as the reason the drones hold off.** Ishaan Katari's industrial-espionage charge is what keeps KSC's airspace clear, which fits the silk money already in `11-` §4.
+10. **The calendar distinction is the chapter's own.** Imperial standard months against local seasons is how the text tells time here, and `11-` keeps both without converting one into the other.
+
+**Open, and where each one now lives.**
+
+1. Who funds Arc's coverage — `11-` §10.
+2. What Arc's real objective is — `11-` §10.
+3. What comes of Rashmi's confession — recorded in the log as unanswered.
+
+**Not added.** The author's note, the mech-stat link, the advertisement, and the dramatis personae's annotations.
