@@ -146,6 +146,13 @@ export const ENGINE_COST: Sourced & { divisor: number; rows: Record<string, { pe
     xxl: { perRating: 100_000, cite: { book: TO, page: 219 } },
     "xxl-clan": { perRating: 100_000, cite: { book: TO, page: 219 } },
     "prototype-xl": { perRating: 100_000, cite: { book: IO, page: 211 } },
+    // The large engines of Maximum Tech, Revised (Combined Engines Table, printed p. 58): twice the cost of the smaller ones, cumulative for the extralight and XXL kinds; only that edition has them.
+    large: { perRating: 10_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    "large-xl": { perRating: 40_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    "large-xl-clan": { perRating: 40_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    "large-xxl": { perRating: 200_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    "large-xxl-clan": { perRating: 200_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    "large-ice": { perRating: 2_500, cite: { book: "Maximum Tech, Revised", page: 58 } },
     // Non-fusion engines, printed p.278 (a BattleMech may not use them; an IndustrialMech may)
     ice: { perRating: 1_250 },
     "fuel-cell": { perRating: 3_500 },
