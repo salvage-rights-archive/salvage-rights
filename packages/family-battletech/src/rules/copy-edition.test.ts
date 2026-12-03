@@ -89,9 +89,10 @@ describe("copying a Total Warfare 'Mech to Master Rules, Revised", () => {
     expect(whats(copyToEdition(plain(TW, { era: "star-league" }), MR, catalog).lacks)).toEqual(["Year and era"]);
     expect(whats(copyToEdition(plain(TW, { year: null }), MR, catalog).lacks)).toEqual([]);
   });
-  it("says the level is left off when it is above Standard and the target asks no levels", () => {
+  it("reads the level afresh under an edition that gives levels by list: nothing about a level is left off, and the copy is at the lowest level of its ladder that takes what it carries", () => {
+    // Plan 9: Master Rules, Revised has levels of its own (Level Two and Level Three), so the source's Advanced is not carried and not a lack either.
     const above = copyToEdition(plain(TW, { year: null, rulesLevel: "advanced" }), MR, catalog);
-    expect(whats(above.lacks)).toEqual(["Advanced level"]);
+    expect(whats(above.lacks)).toEqual([]);
     expect(above.record.rulesLevel).toBe("standard");
     expect(copyToEdition(plain(TW, { year: null, rulesLevel: "introductory" }), MR, catalog).lacks).toEqual([]);
     expect(copyToEdition(plain(TW, { year: null, rulesLevel: "standard" }), MR, catalog).lacks).toEqual([]);
@@ -206,7 +207,8 @@ describe("copying an OmniMech", () => {
     expect(copy.chassis.configurations.map((c) => c.id)).toEqual(chassis.configurations.map((c) => c.id));
     expect(copy.chassis.primaryId).toBe(chassis.primaryId);
     expect(copy.chassis.name.chassis).toBe(`${chassis.name.chassis} (copy)`);
-    expect([copy.chassis.rulesLevel, copy.chassis.year]).toEqual(["standard", null]);
+    // The Light PPC is on no list of the edition (the Master Rules book does not print it), so the chassis lands on the level its lists open at.
+    expect([copy.chassis.rulesLevel, copy.chassis.year]).toEqual(["unlimited", null]);
     expect(whats(copy.lacks).filter((w) => w === "Light PPC")).toHaveLength(1);
     expect(chassis).toEqual(before);
   });
@@ -218,9 +220,10 @@ describe("copying an OmniMech", () => {
 });
 
 describe("fitting a unit to its own edition", () => {
-  it("takes the year, the era and the level off a unit whose edition has none, and leaves a current edition's unit alone", () => {
+  it("takes the year and the era off a unit whose edition names none, reads a level its ladder lacks as the next one up, and leaves a current edition's unit alone", () => {
+    // Master Rules, Revised has Level Two and Level Three and no Advanced (plan 9), so an Advanced unit stored under it reads as Level Three.
     const fitted = fitToEdition(plain(MR, { year: 3025, era: "star-league", rulesLevel: "advanced" }));
-    expect([fitted.year, fitted.era, fitted.rulesLevel]).toEqual([null, undefined, "standard"]);
+    expect([fitted.year, fitted.era, fitted.rulesLevel]).toEqual([null, undefined, "experimental"]);
     const current = plain(TW, { year: 3060, era: "clan-invasion", rulesLevel: "advanced" });
     const before = structuredClone(current);
     expect(fitToEdition(current)).toEqual(before);
@@ -230,7 +233,7 @@ describe("fitting a unit to its own edition", () => {
     chassis.configurations[0]!.year = 3030;
     chassis.configurations[0]!.rulesLevel = "advanced";
     fitToEdition(chassis);
-    expect([chassis.year, chassis.rulesLevel, chassis.configurations[0]?.year, chassis.configurations[0]?.rulesLevel]).toEqual([null, "standard", null, "standard"]);
+    expect([chassis.year, chassis.rulesLevel, chassis.configurations[0]?.year, chassis.configurations[0]?.rulesLevel]).toEqual([null, "experimental", null, "experimental"]);
   });
   it("puts a unit the stored edition does not build under the default edition, with a note that says so", () => {
     expect(importEdition(MR, "mech")).toEqual({ editionId: MR });

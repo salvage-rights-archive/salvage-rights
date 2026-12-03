@@ -76,7 +76,8 @@ describe("what the book does not list", () => {
   it("does not say twice that an item of another game is unlisted", () => {
     const record = under(EDITION, { mounts: [mount("b", "light-blazer-gothic", "RA", null)] });
     const said = findings(record).filter((f) => f.check === "availability" && f.level === "error" && f.where?.mountId === "b");
-    expect(said.map((f) => f.message)).toEqual([expect.stringContaining("equipment, which")]);
+    // Plan 9: the edition lifts its lists at Unlimited, as Gothic does, so an item of another game is reported once, as an item no list of the edition names (it was "equipment, which a Master Rules 'Mech may not use" while the edition never lifted them).
+    expect(said.map((f) => f.message)).toEqual([expect.stringContaining("is not in Master Rules, Revised")]);
   });
   it("is an error for a tech base the book has no rules for", () => {
     const found = findings(under(EDITION, { techBase: "mixed" })).filter((f) => f.level === "error" && f.where?.field === "techBase");

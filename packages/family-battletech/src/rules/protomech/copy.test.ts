@@ -50,7 +50,6 @@ describe("what a ProtoMech lacks under the book", () => {
       "Quad (ProtoQuad) chassis",
       "Mixed technology",
       "Year",
-      "Advanced level",
       "The Myomer Booster",
       "Partial wing",
       "Extended jump jets (XJJ)",

@@ -2,7 +2,7 @@
 // level the target has no use for, and nothing is taken out of the copy: what the target does not have stays and its rules check names it. `protoLacks` says all of it beforehand, from the same answers
 // the ProtoMech checks use (the ruleset's lists and tech bases, `rowOffered`, `partListed`, the book's weights), so the dialog can tell the player what the check will say before the copy is made.
 import { PROTO_JUMP_SYSTEMS, PROTO_COCKPITS, PROTO_ARMOR_TYPES, PROTO_CONFIGS, PROTO_WING } from "../../data/protomech";
-import { asksLevels, lendsStarLeague, partListed, rowOffered, rulesetOf } from "../../data/rulesets";
+import { asksLevels, lendsStarLeague, levelReread, partListed, rowOffered, rulesetOf } from "../../data/rulesets";
 import type { Catalog } from "../catalog";
 import { copyName, datingLacks, fitToEdition, targetName, yearLack } from "../copy-edition";
 import type { Lack } from "../copy-edition";
@@ -64,6 +64,6 @@ export function copyProtoToEdition(record: ProtoRecord, targetEditionId: string,
   delete copy.official; // the OFFICIAL mark is the player claim about that design and does not follow a copy (a ProtoMech has no import baseline to drop)
   fitToEdition(copy);
   // An edition that asks for levels gets the lowest that takes everything the copy carries (the source's own where the source asked for levels too).
-  if (asksLevels(rulesetOf(targetEditionId)) && (!asksLevels(rulesetOf(record.editionId)) || copy.rulesLevel === undefined)) copy.rulesLevel = protoLowestLevel(copy, catalog);
+  if (asksLevels(rulesetOf(targetEditionId)) && (levelReread(rulesetOf(record.editionId), rulesetOf(targetEditionId)) || copy.rulesLevel === undefined)) copy.rulesLevel = protoLowestLevel(copy, catalog);
   return { record: copy, lacks: [...protoLacks(record, targetEditionId, catalog), ...yearLack(copy, targetEditionId)] };
 }

@@ -3,7 +3,7 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { asksLevels, CLASSIC, rulesetOf, showEverythingOffered } from "../../data/rulesets";
 import type { Ruleset } from "../../data/rulesets";
-import { equipmentLevel, levelRow, DEFAULT_LEVEL } from "../../rules/levels";
+import { equipmentLevel, levelRow, levelWords, DEFAULT_LEVEL } from "../../rules/levels";
 import { groupOf, groupRank, podMountable } from "../../rules/catalog";
 import type { Catalog, EquipmentRow, GroupKey } from "../../rules/catalog";
 import { datesText } from "../../rules/time";
@@ -50,7 +50,7 @@ export function vehiclePickerSource(record: VehicleRecord, catalog: Catalog, pod
 export function describeRow(row: EquipmentRow, size: string, ruleset: Ruleset = CLASSIC): string {
   const parts = [TECH_BASE_NAMES[row.techBase], size];
   const level = equipmentLevel(row);
-  if (asksLevels(ruleset) && level !== DEFAULT_LEVEL && level !== "introductory") parts.push(`${levelRow(level).label} level`);
+  if (asksLevels(ruleset) && level !== DEFAULT_LEVEL && level !== "introductory") parts.push(levelWords(levelRow(level, ruleset).label));
   if (row.prototypeYear !== undefined && ruleset.dated) parts.push(datesText(row.prototypeYear, row.availability[0]?.from).toLowerCase());
   return parts.join(", ");
 }

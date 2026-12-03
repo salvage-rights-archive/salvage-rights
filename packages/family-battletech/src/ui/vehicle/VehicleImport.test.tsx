@@ -69,14 +69,14 @@ describe("the vehicle shelf's Import a vehicle file", () => {
     expect(await ids()).toContain("heph");
   });
 
-  it("fits what it reads to the edition it was saved under: no year, era or level where the edition names none", async () => {
+  it("fits what it reads to the edition it was saved under: no year or era where the edition names none, and a level its ladder has (Advanced reads as Level Three)", async () => {
     const user = userEvent.setup();
     shelf();
     const dated = newVehicleRecord({ id: "mr", chassis: "Anvil", model: "A1", editionId: "master-rules-revised", motive: "tracked", tons: 50, cruise: 3, year: 3060, rulesLevel: "advanced" });
     await user.upload(await input(), file(toVehicleFile(dated)));
     await waitFor(async () => expect(await ids()).toEqual(["mr"]));
     const saved = (await (await openVehicleStorage()).get("mr"))?.record;
-    expect([saved?.year, saved?.rulesLevel]).toEqual([null, "standard"]);
+    expect([saved?.year, saved?.rulesLevel]).toEqual([null, "experimental"]);
   });
 
   it("says plainly what it cannot read, and saves nothing", async () => {

@@ -4,7 +4,7 @@
 // armor lists, `vehicleAllowed`), so the dialog can tell the player what the check will say before the copy is made.
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
-import { asksLevels, lendsStarLeague, rowOffered, rulesetOf } from "../../data/rulesets";
+import { asksLevels, lendsStarLeague, levelReread, rowOffered, rulesetOf } from "../../data/rulesets";
 import { motiveOf } from "../../data/vehicle";
 import type { Catalog } from "../catalog";
 import { mountableOn } from "../catalog";
@@ -104,7 +104,7 @@ export function copyVehicleToEdition(record: VehicleRecord, targetEditionId: str
   unclaim(copy);
   fitToEdition(copy);
   // An edition that asks for levels gets the lowest that takes everything the copy carries (the source's own where the source asked for levels too).
-  if (asksLevels(rulesetOf(targetEditionId)) && (!asksLevels(rulesetOf(record.editionId)) || copy.rulesLevel === undefined)) copy.rulesLevel = lowestLevelFor(copy, catalog);
+  if (asksLevels(rulesetOf(targetEditionId)) && (levelReread(rulesetOf(record.editionId), rulesetOf(targetEditionId)) || copy.rulesLevel === undefined)) copy.rulesLevel = lowestLevelFor(copy, catalog);
   return { record: copy, lacks: [...vehicleLacks(record, targetEditionId, catalog), ...yearLack(copy, targetEditionId)] };
 }
 
@@ -112,15 +112,15 @@ export function copyVehicleToEdition(record: VehicleRecord, targetEditionId: str
 export function copyVehicleChassisToEdition(chassis: VehicleChassis, targetEditionId: string, catalog: Catalog): VehicleChassisCopy {
   const { chassis: copy, lacks } = copyChassisToEdition(vehicleOmni, chassis, targetEditionId, catalog);
   if (asksLevels(rulesetOf(targetEditionId))) {
-    const sourceAsksLevels = asksLevels(rulesetOf(chassis.editionId));
-    if (!sourceAsksLevels || copy.rulesLevel === undefined) {
+    const reread = levelReread(rulesetOf(chassis.editionId), rulesetOf(targetEditionId));
+    if (reread || copy.rulesLevel === undefined) {
       const levels = [BASE, ...copy.configurations.map((c) => c.id)].flatMap((id) => {
         const resolved = vehicleOmni.resolve(copy, id);
         return resolved === undefined ? [] : [lowestLevelFor(resolved, catalog)];
       });
       copy.rulesLevel = levels.reduce((a, b) => (levelAtLeast(a, b) ? a : b), levels[0] ?? "standard");
     }
-    if (!sourceAsksLevels) for (const configuration of copy.configurations) delete configuration.rulesLevel;
+    if (reread) for (const configuration of copy.configurations) delete configuration.rulesLevel;
   }
   for (const lack of yearLack(copy, targetEditionId)) lacks.push(lack);
   return { chassis: copy, lacks };

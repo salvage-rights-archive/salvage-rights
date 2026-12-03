@@ -542,10 +542,13 @@ describe("The 'Mech editor under Master Rules, Revised", () => {
   };
   const texts = (select: HTMLElement) => [...(select as HTMLSelectElement).options].map((o) => o.text);
 
-  it("shows no rules level, year or era, and offers the BattleMech and OmniMech, Inner Sphere and Clan, and no Mixed", async () => {
+  it("shows the rules level as the edition's books name it, no year or era, and offers the BattleMech and OmniMech, Inner Sphere and Clan, and no Mixed", async () => {
     const card = await openUnder(under());
-    for (const label of ["Rules level", "Year", "Era"]) expect(within(card).queryByLabelText(label), label).toBeNull();
-    expect([...card.querySelectorAll("label")].map((l) => l.textContent).slice(0, 4)).toEqual(["Name", "Model", "Type", "Configuration"]);
+    for (const label of ["Year", "Era"]) expect(within(card).queryByLabelText(label), label).toBeNull();
+    // Plan 9: the edition has levels of its own; Introductory, Advanced and Experimental are hidden, the books' Level Two and Level Three come first.
+    expect(texts(within(card).getByLabelText("Rules level"))).toEqual(["Level Two", "Level Three", "Licensed non-canon", "Fan-made", "Unlimited"]);
+    expect((within(card).getByLabelText("Rules level") as HTMLSelectElement).value).toBe("standard");
+    expect([...card.querySelectorAll("label")].map((l) => l.textContent).slice(0, 5)).toEqual(["Name", "Model", "Type", "Rules level", "Configuration"]);
     expect(texts(within(card).getByLabelText("Type"))).toEqual(["BattleMech", "OmniMech"]);
     expect(texts(within(card).getByLabelText("Tech base"))).toEqual(["Inner Sphere", "Clan"]);
     expect(texts(within(card).getByLabelText("Configuration"))).toEqual(["Biped", "Quad"]);
@@ -573,22 +576,22 @@ describe("The 'Mech editor under Master Rules, Revised", () => {
     expect(await screen.findByRole("heading", { name: "Tournament check" })).toBeTruthy();
   });
 
-  it("hides the FrankenMech and patchwork options even for a unit that came with a higher level", async () => {
+  it("hides the FrankenMech and patchwork options even for a unit that came with a higher level, which now shows as Level Three", async () => {
     const card = await openUnder(under({ rulesLevel: "experimental", year: 3100 }));
-    expect(within(card).queryByLabelText("Rules level")).toBeNull();
+    expect((within(card).getByLabelText("Rules level") as HTMLSelectElement).value).toBe("experimental");
     expect(within(card).queryByLabelText("Year")).toBeNull();
     expect(screen.queryByLabelText(/FrankenMech/)).toBeNull();
     expect(screen.queryByText("Patchwork armor")).toBeNull();
   });
 
-  it("lists the book's equipment in the picker without a rules level anywhere, and names the level under Total Warfare", async () => {
+  it("lists the book's equipment in the picker at the level of the unit, in the edition's words, and names the level under Total Warfare", async () => {
     const user = userEvent.setup();
     await openUnder(under());
     await user.click(await screen.findByRole("button", { name: "Add equipment" }));
     const dialog = await screen.findByRole("dialog");
     const status = within(dialog).getByRole("status").textContent ?? "";
-    expect(status).toMatch(/^\d+ items? in \d+ groups?$/);
-    expect(dialog.textContent).not.toMatch(/ level\b/);
+    expect(status).toMatch(/^\d+ items? in \d+ groups?, at Level Two or below$/);
+    expect(dialog.textContent).not.toMatch(/Level Two level/);
     // "Show everything" would only lift the tech base here, and the book keeps each base to its own equipment: there is nothing for it to show, so it is not offered.
     expect(within(dialog).queryByLabelText("Show everything")).toBeNull();
     cleanup();
@@ -623,7 +626,8 @@ describe("The 'Mech editor: copy to another edition", () => {
       expect(await storage.list()).toHaveLength(2);
     });
     const copy = (await storage.list()).flatMap((e) => (e.record ? [e.record] : [])).find((r) => r.id !== "tw-copy");
-    expect(copy).toMatchObject({ editionId: "master-rules-revised", rulesLevel: "standard", year: null });
+    // The Light PPC the source carries is on no list of the edition, so the copy is at the level its lists open at.
+    expect(copy).toMatchObject({ editionId: "master-rules-revised", rulesLevel: "unlimited", year: null });
     expect(await screen.findByText("Built under: Master Rules, Revised")).toBeTruthy();
     expect((await stored("tw-copy"))?.editionId).toBe("total-warfare");
   });
@@ -674,7 +678,7 @@ describe("The 'Mech editor: copy to another edition", () => {
       expect(await storage.list()).toHaveLength(2);
     });
     const copy = (await storage.list()).flatMap((e) => (e.chassis ? [e.chassis] : [])).find((c) => c.id !== "omni-copy");
-    expect(copy).toMatchObject({ editionId: "master-rules-revised", primaryId: "cfg-1", rulesLevel: "standard", year: null });
+    expect(copy).toMatchObject({ editionId: "master-rules-revised", primaryId: "cfg-1", rulesLevel: "unlimited", year: null });
     expect(copy?.configurations).toHaveLength(1);
     expect(await screen.findByText("Built under: Master Rules, Revised")).toBeTruthy();
   });

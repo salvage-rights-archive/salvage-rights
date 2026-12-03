@@ -90,13 +90,13 @@ describe("the sheet drawn under the edition", () => {
   };
   const record = under(EDITION, ["thumper-artillery-is", "ac-10-is", "ammo-armor-piercing-is"]);
 
-  it("names the edition and prints no rules level, and the current edition still prints its level", () => {
+  it("names the edition and prints its own name for the level (Plan 9: the edition has Level Two and Level Three), and the current edition still prints its level", () => {
     expect(lines(record)).toContain("Rules edition: Master Rules, Revised (FanPro 35000)");
-    expect(lines(record).some((l) => l.startsWith("Rules level"))).toBe(false);
+    expect(lines(record)).toContain("Rules level: Level Two");
     cleanup();
     expect(lines(under("total-warfare", ["ac-10-is"], { year: 3070 }))).toContain("Rules level: Standard");
   });
-  it("closes the gap where the rules level line would be: the rule and the inventory move up 26 units, and a current-edition sheet is as it was", () => {
+  it("lays the sheet out with the rules level line, as a current edition's sheet is (the edition had no level line before plan 9, and its rule and inventory sat 26 units higher)", () => {
     const below = (r: MechRecord) => {
       const { container } = render(<RecordSheet record={r} catalog={catalog} />);
       const y = (start: string) => Number([...container.querySelectorAll("svg.bt-sheet text")].find((t) => t.textContent.replace(/\s+/g, " ").trim().startsWith(start))?.getAttribute("y"));
@@ -106,7 +106,8 @@ describe("the sheet drawn under the edition", () => {
       cleanup();
       return result;
     };
-    expect(below(record)).toEqual({ rule: 12, heading: 42 });
+    // The edition prints a level line now, so its sheet is laid out as a current edition's.
+    expect(below(record)).toEqual({ rule: 38, heading: 68 });
     expect(below(under("total-warfare", ["ac-10-is"], { year: 3070 }))).toEqual({ rule: 38, heading: 68 });
   });
   it("prints the mapsheets in the inventory where the range bands are, and the autocannon round's shots in the ammunition", () => {
@@ -116,11 +117,11 @@ describe("the sheet drawn under the edition", () => {
     expect(rows).toContainEqual(["1", "Autocannon/10", "RT", "3", "10", "—", "5", "10", "15"]);
     expect([...container.querySelectorAll("svg.bt-sheet text")].map((t) => t.textContent)).toContain("Ammo: (Autocannon/10 Armor-Piercing) 5");
   });
-  it("says the same in its text version: no rules level, the mapsheets across the range cells, and the same ammunition", () => {
+  it("says the same in its text version: the rules level, the mapsheets across the range cells, and the same ammunition", () => {
     const { container } = render(<RecordSheet record={record} catalog={catalog} />);
     const text = within(container.querySelector<HTMLElement>(".bt-sheet-text") as HTMLElement);
     expect(text.getByText("Rules edition")).toBeTruthy();
-    expect(text.queryByText("Rules level")).toBeNull();
+    expect(text.getByText("Rules level")).toBeTruthy();
     const row = text.getByText("Thumper Artillery").closest("tr") as HTMLTableRowElement;
     expect([...row.cells].map((c) => [c.textContent, c.colSpan])).toEqual([["1", 1], ["Thumper Artillery", 1], ["RT", 1], ["6", 1], ["5/2", 1], ["Max 14 mapsheets", 4]]);
     expect(text.getByText("Ammo: (Autocannon/10 Armor-Piercing) 5")).toBeTruthy();

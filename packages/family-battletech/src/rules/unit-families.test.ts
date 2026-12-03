@@ -86,11 +86,11 @@ describe("where a unit may be copied", () => {
 });
 
 describe("fitting a record to its edition", () => {
-  it("takes a vehicle: no year, no era and Standard where the edition names none, and a current-edition vehicle untouched", () => {
+  it("takes a vehicle: no year, no era and a level its ladder has (Advanced reads as Level Three) where the edition names none, and a current-edition vehicle untouched", () => {
     const under = newVehicleRecord({ editionId: MR, motive: "tracked", tons: 50, year: 3060, era: "clan-invasion", rulesLevel: "advanced" });
     const fitted = fitToEdition(under);
     expect(fitted).toBe(under);
-    expect([fitted.year, fitted.era, fitted.rulesLevel]).toEqual([null, undefined, "standard"]);
+    expect([fitted.year, fitted.era, fitted.rulesLevel]).toEqual([null, undefined, "experimental"]);
     const current = newVehicleRecord({ editionId: TW, motive: "tracked", tons: 50, year: 3060, era: "clan-invasion", rulesLevel: "advanced" });
     const before = structuredClone(current);
     expect(fitToEdition(current)).toEqual(before);

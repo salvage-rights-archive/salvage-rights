@@ -76,6 +76,8 @@ export interface EquipmentRow {
    * inference rather than printed. */
   levelCite?: { book: string; page: number };
   levelInferred?: true;
+  /** Set on the row an edition that gives levels by list sees: `rulesLevel` is then the level of the list that offers it (Unlimited where none does), not the table level of the book the row comes from. */
+  levelListed?: true;
   /** The 'Mech carries exactly this many of the item, each one a separate mount of `slots` slots, placed anywhere or, where
    * `locations` names exactly that many, one in each. `perMechQuad` is the count on a quad where it differs (talons: a slot pair on each of four legs). */
   perMech?: number;
@@ -270,7 +272,11 @@ function seenIn(row: EquipmentRow, editionId: string, overlays: Overlays, change
     if (change.amount) changed.amount = change.amount;
     if (change.by) changed.by = Object.fromEntries([...new Set([...Object.keys(row.by ?? {}), ...Object.keys(change.by)])].map((unit) => [unit, { ...(row.by as Record<string, object> | undefined)?.[unit], ...(change.by as Record<string, object>)[unit] }]));
   }
-  return override || ours || change ? { ...row, ...override, ...changed, ...ours } : row;
+  // An edition whose levels come from its lists (data/rulesets.ts) sees each row at the level of the list that offers it, and at the level its lists open at where none does.
+  const ruleset = rulesetOf(editionId);
+  const by = ruleset.rules?.levels === "by-list" && ruleset.equipment !== undefined ? ruleset.equipment.get(row.id) : undefined;
+  const listed: Partial<EquipmentRow> = ruleset.rules?.levels !== "by-list" || ruleset.equipment === undefined ? {} : by ? { rulesLevel: by.level, levelCite: { book: by.book, page: by.page }, levelListed: true } : { rulesLevel: ruleset.openAt ?? row.rulesLevel, levelListed: true };
+  return override || ours || change || ruleset.rules?.levels === "by-list" ? { ...row, ...override, ...changed, ...ours, ...listed } : row;
 }
 
 /** The weapon a round of ammunition is for, whatever its type: the row id without the munition words, so that a superheavy 'Mech's cell may hold two kinds of one weapon's
@@ -351,7 +357,7 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}, cha
     offered: (editionId, { techBase, year, unit = "mech", level }) => {
       const ruleset = rulesetOf(editionId);
       return rows
-        .filter((r) => inGame(r.games, ruleset, level) && rowOffered(r, editionId) && mountableOn(inEdition(r, editionId), unit) && (techBase === "mixed" || r.techBase === techBase || (techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(r.techBase, r.availability))) && available(r, editionId, year))
+        .filter((r) => inGame(r.games, ruleset, level) && rowOffered(r, editionId, level) && mountableOn(inEdition(r, editionId), unit) && (techBase === "mixed" || r.techBase === techBase || (techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(r.techBase, r.availability))) && available(r, editionId, year))
         .map((r) => inEdition(r, editionId));
     },
     available,
