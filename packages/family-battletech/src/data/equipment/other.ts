@@ -348,8 +348,8 @@ export const OTHER: EquipmentGroup[] = [
       { id: "minesweeper-clan", name: "Minesweeper", techBase: "clan", tons: 3, slots: 1, heat: 0, availability: [{ from: 1950 }], yearsInferred: true, units: ["vehicle", "building"] },
       { id: "mobile-field-base-is", name: "Mobile Field Base", techBase: "inner-sphere", tons: 20, slots: 1, availability: [{ from: 3059 }], units: ["vehicle", "building"] },
       { id: "mobile-field-base-clan", name: "Mobile Field Base", techBase: "clan", tons: 20, slots: 1, availability: [{ from: 3060 }], units: ["vehicle", "building"] },
-      { id: "mobile-hpg-is", name: "Mobile HPG", techBase: "inner-sphere", tons: 50, slots: 1, heat: 40, availability: [{ from: 2655 }], units: ["smallcraft", "dropship", "ship", "building"], by: { vehicle: { slots: 50, note: "Support vehicle only: 50 slots" } } },
-      { id: "mobile-hpg-clan", name: "Mobile HPG", techBase: "clan", tons: 50, slots: 1, heat: 40, availability: [{ from: 2655 }], units: ["smallcraft", "dropship", "ship", "building"], by: { vehicle: { slots: 50, note: "Support vehicle only: 50 slots" } } },
+      { id: "mobile-hpg-is", pod: false, podCite: { book: TO, page: 142 }, name: "Mobile HPG", techBase: "inner-sphere", tons: 50, slots: 1, heat: 40, availability: [{ from: 2655 }], units: ["smallcraft", "dropship", "ship", "building"], by: { vehicle: { slots: 50, note: "Support vehicle only: 50 slots" } } },
+      { id: "mobile-hpg-clan", pod: false, podCite: { book: TO, page: 142 }, name: "Mobile HPG", techBase: "clan", tons: 50, slots: 1, heat: 40, availability: [{ from: 2655 }], units: ["smallcraft", "dropship", "ship", "building"], by: { vehicle: { slots: 50, note: "Support vehicle only: 50 slots" } } },
       { id: "ground-mobile-hpg-is", name: "Ground-Mobile HPG", techBase: "inner-sphere", tons: 12, slots: 12, heat: 20, availability: [{ from: 2751 }], units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "ship", "building"], by: { vehicle: { slots: 1, note: "Support vehicle: 12 slots" }, aero: { slots: 1 }, smallcraft: { slots: 1 }, dropship: { slots: 1 }, ship: { slots: 1 }, building: { slots: 1 } } },
       { id: "ground-mobile-hpg-clan", name: "Ground-Mobile HPG", techBase: "clan", tons: 12, slots: 12, heat: 20, availability: [{ from: 2751 }], units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "ship", "building"], by: { vehicle: { slots: 1, note: "Support vehicle: 12 slots" }, aero: { slots: 1 }, smallcraft: { slots: 1 }, dropship: { slots: 1 }, ship: { slots: 1 }, building: { slots: 1 } } },
       { id: "small-ncss-is", name: "Small NCSS", aliases: ["Small Naval Comm-Scanner Suite"], techBase: "inner-sphere", tons: 100, slots: 0, type: "CAP, E", availability: [{ from: 2200 }], units: ["smallcraft", "dropship", "ship"], by: { vehicle: { slots: 1, note: "Large support vehicle only" } } },
@@ -361,8 +361,8 @@ export const OTHER: EquipmentGroup[] = [
       { id: "space-mine-dispenser-is", name: "Mine Dispenser (Space)", techBase: "inner-sphere", tons: 10, slots: 1, heat: 0, damage: "Special", availability: [{ from: 2200 }], yearsInferred: true, units: ["aero", "smallcraft", "dropship", "ship"], by: { vehicle: { slots: 1, note: "Large support vehicle only" } } },
       { id: "space-mine-dispenser-clan", name: "Mine Dispenser (Space)", techBase: "clan", tons: 10, slots: 1, heat: 0, damage: "Special", availability: [{ from: 2200 }], yearsInferred: true, units: ["aero", "smallcraft", "dropship", "ship"], by: { vehicle: { slots: 1, note: "Large support vehicle only" } } },
       // The VTOL jet booster weighs a tenth of the vehicle engine weight (itemFacts) and costs 10,000 for each point of engine rating; VTOLs only (the vehicle check).
-      { id: "vtol-jet-booster-is", name: "VTOL Jet Booster", techBase: "inner-sphere", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 3009 }], rulesLevel: "experimental", units: ["vehicle"], playCite: { book: TO, page: 162 } },
-      { id: "vtol-jet-booster-clan", name: "VTOL Jet Booster", techBase: "clan", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 2839 }], rulesLevel: "experimental", units: ["vehicle"], playCite: { book: TO, page: 162 } },
+      { id: "vtol-jet-booster-is", pod: false, podCite: { book: TO, page: 162 }, name: "VTOL Jet Booster", techBase: "inner-sphere", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 3009 }], rulesLevel: "experimental", units: ["vehicle"], playCite: { book: TO, page: 162 } },
+      { id: "vtol-jet-booster-clan", pod: false, podCite: { book: TO, page: 162 }, name: "VTOL Jet Booster", techBase: "clan", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 2839 }], rulesLevel: "experimental", units: ["vehicle"], playCite: { book: TO, page: 162 } },
     ],
   },
   {
@@ -1290,8 +1290,10 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       { id: "armored-component-is", name: "Armored Component", techBase: "inner-sphere", tons: "armored-component-tons", availability: [{ from: 3061 }], units: ["mech", "industrialmech"] },
       { id: "armored-component-clan", name: "Armored Component", techBase: "clan", tons: "armored-component-tons", availability: [{ from: 3061 }], units: ["mech", "industrialmech"] },
-      { id: "armored-motive-system-is", name: "Armored Motive System", techBase: "inner-sphere", tons: "armored-motive-is", availability: [{ from: 3071 }], units: ["vehicle"] },
-      { id: "armored-motive-system-clan", name: "Armored Motive System", techBase: "clan", tons: "armored-motive-clan", availability: [{ from: 3057 }], units: ["vehicle"] },
+      // Our reading (p. 87, read against the page image): the page bars armor from pods, and the entry (p. 95) and its construction rule (p. 94) name no pod rule of their own, so an armored motive system, which is armor
+      // for the vehicle's motive parts and so as fixed as its lift equipment (TechManual p. 102), is a base part only. The owner may overrule it.
+      { id: "armored-motive-system-is", pod: false, podCite: { book: TO, page: 87 }, name: "Armored Motive System", techBase: "inner-sphere", tons: "armored-motive-is", availability: [{ from: 3071 }], units: ["vehicle"] },
+      { id: "armored-motive-system-clan", pod: false, podCite: { book: TO, page: 87 }, name: "Armored Motive System", techBase: "clan", tons: "armored-motive-clan", availability: [{ from: 3057 }], units: ["vehicle"] },
     ],
   },
   {
