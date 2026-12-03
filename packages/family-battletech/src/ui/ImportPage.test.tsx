@@ -190,6 +190,45 @@ describe("Import from Mordel", () => {
     expect(state.notes).toContain("Frobnicator 9000 is not in our equipment table.");
   });
 
+  describe("with Master Rules, Revised stored as the edition", () => {
+    const PROTO = { status: "OK", unit: { unit_type_short: "pm", id: 14, name_parts: { name: "Centaur", model: "1" }, tech_base: "Clan", year: 3070, tons: 4, configuration: "Biped", movement: { walk: 4, run: 6, jump: 0 }, locations: [{ code: "H", armor: 3 }], equipment: [] } };
+    const start = async (value: unknown, reference: string) => {
+      const user = userEvent.setup();
+      const storage = await openFamilyStorage();
+      await storage.setKey("abc123");
+      await storage.setEdition("master-rules-revised");
+      renderImport(fakeClient({ unit: () => Promise.resolve<MordelResult<unknown>>({ ok: true, value }) }));
+      await user.type(await screen.findByLabelText("Unit number or address"), reference);
+      await user.click(screen.getByRole("button", { name: "Import" }));
+      await screen.findByTestId("where");
+      return { storage, state: JSON.parse(screen.getByTestId("state").textContent) as { notes: string[] } };
+    };
+
+    it("imports a 'Mech with no year, no era and level Standard, and says nothing of a rules level", async () => {
+      const { storage, state } = await start(mordelOdd(), "474");
+      const [entry] = await storage.list();
+      expect(entry?.record).toMatchObject({ editionId: "master-rules-revised", year: null, rulesLevel: "standard" });
+      expect(entry?.record?.era).toBeUndefined();
+      expect(state.notes.some((note) => note.startsWith("Rules level set to"))).toBe(false);
+    });
+
+    it("imports a ProtoMech, which the edition does not build, under Total Warfare, with a note that says so", async () => {
+      const { storage, state } = await start(PROTO, "pm 14");
+      const [entry] = await (await openProtoStorage()).list();
+      expect(entry?.record).toMatchObject({ editionId: "total-warfare" });
+      expect(state.notes).toContain("Master Rules, Revised does not build ProtoMechs, so this one is imported under Total Warfare / TechManual.");
+      expect(await storage.getEdition()).toBe("master-rules-revised");
+    });
+
+    it("says the same for an IndustrialMech", async () => {
+      const industrial = { ...(mordelOdd() as { unit: object }), unit: { ...(mordelOdd() as { unit: object }).unit, unit_type_short: "im" } };
+      const { storage, state } = await start(industrial, "im 5");
+      const [entry] = await storage.list();
+      expect(entry?.record?.editionId).toBe("total-warfare");
+      expect(state.notes).toContain("Master Rules, Revised does not build IndustrialMechs, so this one is imported under Total Warfare / TechManual.");
+    });
+  });
+
   it("lists My designs with designer, and says so when there are none", async () => {
     await (await openFamilyStorage()).setKey("abc123");
     const row = { unitType: "bm", id: 7, name: "Test Walker TW-1", tons: 50, year: 3025, designer: "Somebody" };

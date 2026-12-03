@@ -91,7 +91,7 @@ describe("the sheet drawn under the edition", () => {
   const record = under(EDITION, ["thumper-artillery-is", "ac-10-is", "ammo-armor-piercing-is"]);
 
   it("names the edition and prints no rules level, and the current edition still prints its level", () => {
-    expect(lines(record)).toContain("Rules edition: Master Rules, Revised");
+    expect(lines(record)).toContain("Rules edition: Master Rules, Revised (FanPro 35000)");
     expect(lines(record).some((l) => l.startsWith("Rules level"))).toBe(false);
     cleanup();
     expect(lines(under("total-warfare", ["ac-10-is"], { year: 3070 }))).toContain("Rules level: Standard");

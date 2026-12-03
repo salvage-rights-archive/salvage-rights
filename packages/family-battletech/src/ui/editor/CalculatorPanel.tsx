@@ -210,7 +210,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
     };
   }, [summary]);
 
-  const ids = { gunnery: useId(), piloting: useId(), omni: useId() };
+  const ids = { gunnery: useId(), piloting: useId(), omni: useId(), omniHint: useId() };
   return (
     <section ref={box} className="bt-panel bt-calc" aria-labelledby="bt-calc-heading" tabIndex={scrolls ? 0 : undefined}>
       <h2 id="bt-calc-heading">{ruleset.cost ? `${spelled} and cost` : `${spelled}`}</h2>
@@ -307,17 +307,25 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
             : "OmniMech: cost x 1.25 on the whole sum, the base and any pods together (TechManual p. 285)."}
         </p>
       ) : industrialRulesOf(deferred) === undefined && (
+      <>
       <label className="bt-check" htmlFor={ids.omni}>
         <input
           id={ids.omni}
           type="checkbox"
+          aria-describedby={own ? ids.omniHint : undefined}
           checked={omniChoice}
           onChange={(event) => {
             setOmni(event.target.checked);
           }}
         />
-        {own ? "OmniMech (the conversion adds a quarter before the final multiplier)" : "OmniMech (cost x 1.25)"}
+        {own ? "OmniMech" : "OmniMech (cost x 1.25)"}
       </label>
+      {own && (
+        <p id={ids.omniHint} className="bt-hint">
+          The conversion adds a quarter before the final multiplier
+        </p>
+      )}
+      </>
       )}
       {incompleteCost && (
         <div className="bt-calc__incomplete">

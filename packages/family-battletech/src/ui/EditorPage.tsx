@@ -3,7 +3,7 @@
 // `onEdit(change)` callback. Every edit goes through `editRecord`.
 import { editionName } from "../data/editions";
 import { asksLevels, baseOf, gameBase, gameOfPath, listsOpen, namesEras, RULESETS, rulesetOf } from "../data/rulesets";
-import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, CSSProperties, ReactNode } from "react";
 import { Link, useBlocker, useLocation, useNavigate, useSearchParams } from "react-router";
 import { ARMOR, STRUCTURE_TYPES } from "../data/chassis";
@@ -41,7 +41,8 @@ import TypeSelect from "./editor/TypeSelect";
 import ArmorPanel from "./editor/ArmorPanel";
 import CopyEdition from "./editor/CopyEdition";
 import LeaveConfirm from "./editor/LeaveConfirm";
-import { copyChassisToEdition, copyToEdition } from "../rules/copy-edition";
+import { copyChassisToEdition, copyState, copyToEdition } from "../rules/copy-edition";
+import type { Lack } from "../rules/copy-edition";
 import CalculatorPanel from "./editor/CalculatorPanel";
 import { inferredWeight } from "./editor/gothicNotes";
 import FindingsPanel from "./editor/FindingsPanel";
@@ -741,25 +742,29 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
   };
 
   /** What another edition lacks of this unit (an OmniMech chassis as a whole), and the copy under it, saved and opened. */
-  const copyLacks = (target: string) => (isChassis(doc) ? copyChassisToEdition(doc, target, catalog).lacks : copyToEdition(doc, target, catalog).lacks);
+  const copyLacks = useCallback((target: string) => (isChassis(doc) ? copyChassisToEdition(doc, target, catalog).lacks : copyToEdition(doc, target, catalog).lacks), [doc, catalog]);
   const copyTo = async (target: string) => {
     setCopying(false);
     let id: string;
+    let lacks: Lack[];
     try {
       if (isChassis(doc)) {
-        const { chassis: made } = copyChassisToEdition(doc, target, catalog);
+        const { chassis: made, lacks: missing } = copyChassisToEdition(doc, target, catalog);
         id = made.id;
+        lacks = missing;
         await storage.saveOmni(made);
       } else {
-        const { record: made } = copyToEdition(doc, target, catalog);
+        const { record: made, lacks: missing } = copyToEdition(doc, target, catalog);
         id = made.id;
+        lacks = missing;
         await storage.save(made);
       }
     } catch {
       setProblem(STORAGE_WRITE_FAILED);
       return;
     }
-    void navigate(`${gameBase(record)}/editor?id=${encodeURIComponent(id)}`);
+    // The new editor opens with a note that it is a copy and what the other edition lacks, as an import opens with its notes.
+    void navigate(`${gameBase(record)}/editor?id=${encodeURIComponent(id)}`, { state: copyState(record.editionId, target, lacks) });
   };
 
   const layout = useMemo(() => safeLayout(record, catalog), [record, catalog]);
@@ -822,14 +827,23 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
   // Items whose weight we worked out because no book prints it (the Light Blazer), each named once for the weight list.
   const inferredWeights = gothic ? [...new Set(record.mounts.flatMap((m) => { const row = m.equipmentId ? catalog.rowFor(m.equipmentId, record.editionId) : undefined; const why = row && inferredWeight(row); return row && why ? [`${row.name}: ${why}`] : []; }))] : [];
   const mark = (path: string) => changed.has(path);
-  const notes = importNotes(useLocation().state);
+  const routedState = useLocation().state;
+  const notes = importNotes(routedState);
+  const notesTitle = notesTitleOf(routedState);
   // Once a 'Mech opened for review is saved, its address names it, so a reload finds it.
   const savedId = unsaved && savedDoc !== undefined && !isChassis(savedDoc) ? savedDoc.id : undefined;
   useEffect(() => {
-    if (savedId !== undefined) void navigate(`${base}/editor?id=${encodeURIComponent(savedId)}`, { replace: true, state: { notes, saved: true } });
+    if (savedId !== undefined) void navigate(`${base}/editor?id=${encodeURIComponent(savedId)}`, { replace: true, state: { notes, notesTitle, saved: true } });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [savedId]);
   const notesId = useId();
+  const copyHintId = useId();
+  // A copy opens at its heading, so a screen reader starts on the copy and not on the button that made it.
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  const cameFromCopy = (routedState as { copied?: unknown } | null)?.copied === true;
+  useEffect(() => {
+    if (cameFromCopy) headingRef.current?.focus();
+  }, [cameFromCopy]);
   const showMordel = !pictureFailed && mordelPicture(record.imageUrl);
   const showPicture = record.picture !== undefined || showMordel;
   const choosePicture = async (event: ChangeEvent<HTMLInputElement>) => {
@@ -865,7 +879,9 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
           <Link className="bt-back" to={`${base}/home`}>
             <span aria-hidden="true">&larr; </span>Your 'Mechs
           </Link>
-          <h1 tabIndex={-1}>{title || "Unnamed 'Mech"}</h1>
+          <h1 ref={headingRef} tabIndex={-1}>
+            {title || "Unnamed 'Mech"}
+          </h1>
           <p className="bt-hint">Built under: {editionName(record.editionId)}</p>
           {!gothic && (
             <p>
@@ -912,12 +928,18 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
               type="button"
               className="bt-button bt-button--secondary"
               disabled={dirty}
+              aria-describedby={dirty ? copyHintId : undefined}
               onClick={() => {
                 setCopying(true);
               }}
             >
               Copy to another edition
             </button>
+          )}
+          {!gothic && dirty && (
+            <span id={copyHintId} className="sr-visually-hidden">
+              Save first: the copy is made from what is saved
+            </span>
           )}
           {/* A navigation: leaving with unsaved changes asks first, and the sheet shows what is saved. */}
           <Link className="bt-button bt-button--secondary" to={`${base}/sheet?id=${encodeURIComponent(chassis ? chassis.id : record.id)}${chassis ? `&c=${encodeURIComponent(activeId)}` : ""}`}>
@@ -964,7 +986,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
         {dirty && <p className="bt-hint">{savedDoc === undefined ? "This 'Mech is not saved yet. Review it, then press Save." : "You have changes that are not saved."}</p>}
         {notes.length > 0 && (
           <details className="bt-notes" aria-labelledby={notesId}>
-            <summary id={notesId}>Import notes</summary>
+            <summary id={notesId}>{notesTitle}</summary>
             <ul>
               {notes.map((note, index) => (
                 <li key={index}>{note}</li>
@@ -1231,7 +1253,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
 
           <section className="bt-panel">
             <details className="bt-notes">
-              <summary>Readout</summary>
+              <summary>Readout: the unit&apos;s written description</summary>
               {NOTE_FIELDS.map(({ key, label }) => (
                 <AreaField
                   key={key}
@@ -1293,6 +1315,12 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
       {blocker.state === "blocked" && <LeaveConfirm proceed={blocker.proceed} reset={blocker.reset} />}
     </div>
   );
+}
+
+/** What the notes under the unit are called: "Import notes", or the title the page that opened this one gave them (a copy's). */
+function notesTitleOf(state: unknown): string {
+  const title = typeof state === "object" && state !== null && "notesTitle" in state ? (state as { notesTitle: unknown }).notesTitle : undefined;
+  return typeof title === "string" && title !== "" ? title : "Import notes";
 }
 
 function importNotes(state: unknown): string[] {
