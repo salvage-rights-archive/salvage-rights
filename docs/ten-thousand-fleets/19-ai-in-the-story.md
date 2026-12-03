@@ -196,7 +196,7 @@ These are real gaps. Each needs David, not a guess:
 7. **Whether a civilian can buy one legally.** The Guard line (ch. 135) implies not, but no law is quoted.
 
 8. **Does an AI's judgement of its pilot's fitness carry formal weight** (ch. 72: Iceni says Arc "would be justified" in relieving Christina), or is it only advice?
-9. **Is an AI's log evidence**? Ch. 71 has Iceni's route record finding a plant in the dark, and ch. 72 has Arc invoking silence; nothing says whether a log can be subpoenaed.
+9. **Is an AI's log evidence**? Ch. 71 has Iceni's route record finding a plant in the dark, and ch. 72 has Arc invoking silence; nothing says whether a log can be subpoenaed. **Partly answered** by ch. 74: Imperial Intelligence orders Arc to have Iceni **record** Radecki's offer and hand the recording over "for evidence", so an AI's record is usable as evidence by the service that can blind it — nothing yet says a court can compel one.
 
 Until those are answered, any tabletop rule that prices an AI, or lets one be bought, transferred or outlive its
 pilot, is a proposal of ours and should say so.

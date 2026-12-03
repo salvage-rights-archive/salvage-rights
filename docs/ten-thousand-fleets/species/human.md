@@ -172,9 +172,19 @@ Clearly proposal, not canon:
   and the Guild, the two faiths, the academies.
 - **Inferred:** that most humans are unmodified (the story only ever shows the academy and the imperial court);
   that Navigator ability is inborn (the emperor's line about not researching human psychers implies it).
-- **Open questions for David:** Are Navigators the only human psychics? Does the psychic/cybernetic exclusion
-  apply to them, given that lace is mandatory for mech pilots? Is telomere treatment available outside the
-  aristocracy? What does a human colony world look like outside the core?
+- **Open questions for David:** Does the psychic/cybernetic exclusion apply to Navigators, given that lace is
+  mandatory for mech pilots? Is telomere treatment available outside the aristocracy (**partly answered**: the empress
+  has had "telomere lengthening treatments", ch. 64, and a corporate magnate of a hundred and fourteen years has had
+  them "over the decades", ch. 59 — so they are not confined to the titled, though no ordinary citizen is shown
+  with them)? What does a human colony world look like outside the core?
+
+**Settled from the capture since this list was written.** **There are no human psychers, and none are being made.**
+Ch. 18 has the emperor, watching a LeShaii read him, reflect that "they hadn't even begun research into whether it
+might be possible to create human psychers", and that the ability to pry into his subjects' thoughts is "the last
+temptation an emperor needed". That answers the Navigator question in the only way canon can — there are no human
+psychers for them to be the only example of — and leaves the Navigator aptitude to be described on its own terms in
+`05-pilots-and-crew.md` §2. The four faiths are named together in ch. 135's memorial, which is where the Chorus and
+the Covenant are cited above.
 
 ## 11. Chapter index
 
