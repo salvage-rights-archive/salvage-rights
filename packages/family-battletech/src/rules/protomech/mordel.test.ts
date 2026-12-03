@@ -3,10 +3,12 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
 import type { Catalog } from "../catalog";
+import { ammoKg } from "./build";
 import { checkProto } from "./checks";
 import { fromMordelProto } from "./mordel";
 import type { ProtoMordelImport } from "./mordel";
 import { protoBattleValue, protoCost } from "./rating";
+import type { ProtoMount } from "./record";
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -93,6 +95,14 @@ describe("fromMordelProto", () => {
     expect(record.mounts.map((m) => [m.equipmentId, m.shots])).toEqual([["chemical-laser-medium-clan", 12]]);
     // 12 shots at 33.33 kg is 400 kg, a 0.4 ton share of the 5 a ton the table prints.
     expect(protoBattleValue(record, catalog).offensive.ammunition).toBeCloseTo(2.0, 2);
+  });
+
+  it("reads the armor-piercing tag on a ProtoMech autocannon's ammunition as armor-piercing shots, which weigh twice (TW p. 140, TO:AUE p. 98), and leaves the other tags as standard rounds", () => {
+    const base = delphyne();
+    const tagged = (tag: string, count: number) => Array.from({ length: count }, () => entry(null, `ProtoMech AC/4 (Ammo 1) [${tag}]`, null));
+    const { record } = imported({ ...base, unit: { ...base.unit, tons: 14, equipment: [entry(1, "ProtoMech AC/4", "MG"), ...tagged("Armor-Piercing", 4), ...tagged("Tracer", 6)] } });
+    expect(record.mounts.map((m) => [m.equipmentId, m.shots, m.apShots])).toEqual([["protomech-ac-4-clan", 10, 4]]);
+    expect(ammoKg(record.mounts[0] as ProtoMount)).toBe(700);
   });
 
   it("reads the Myomer Booster from Mordel's myomer type, whose running MP is the one without it", () => {
