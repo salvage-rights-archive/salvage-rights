@@ -254,6 +254,8 @@ export const ammoFamily = (id: string): string => id.replace(MUNITION_WORDS, "")
 export function heatSinkTypeOf(row: Pick<EquipmentRow, "id" | "techBase">): string {
   if (row.id.startsWith("compact")) return "compact";
   if (row.id.startsWith("laser")) return "laser";
+  if (row.id.startsWith("double-heat-sink-prototype")) return "double-prototype";
+  if (row.id.startsWith("double-heat-sink-recovered")) return "double-recovered";
   return row.id.startsWith("double") ? (row.techBase === "clan" ? "double-clan" : "double") : "single";
 }
 

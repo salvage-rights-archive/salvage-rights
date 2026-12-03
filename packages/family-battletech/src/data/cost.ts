@@ -184,6 +184,10 @@ export const HEAT_SINK_COST: Sourced & { rows: Record<string, { each: number; fr
     // are not extended to them: a 'Mech with compact sinks pays for every one, the engine's ten included (owner's ruling of 2026-12-03).
     compact: { each: 3_000, free: 0 },
     laser: { each: 6_000, free: 0 },
+    // IO:AE printed p.211 (Age of War equipment, 2559P) and p.213 (Late Succession Wars equipment, 3022P). A prototype double cannot be mounted in an engine
+    // (p.65), so the engine's ten free sinks must be single ones and every prototype sink is paid for.
+    "double-prototype": { each: 18_000, free: 0 },
+    "double-recovered": { each: 30_000, free: 0 },
   },
 };
 /** Armor: cost per ton of armor (printed p.278). */

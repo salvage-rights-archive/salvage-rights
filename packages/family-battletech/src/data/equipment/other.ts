@@ -65,10 +65,12 @@ export const OTHER: EquipmentGroup[] = [
       // Heat sinks (Inner Sphere)
       { id: "heat-sink-is", games: ["classic", "gothic"], name: "Heat Sink", aliases: ["Single Heat Sink", "Standard Heat Sink"], slots: 1, availability: [{ from: 2022 }] },
       { id: "double-heat-sink-is", name: "Double Heat Sink", aliases: ["Double Heat Sinks"], slots: 3, availability: [{ from: 2567, to: 2865 }, { from: 3040 }], prototypeYear: 2559 },
-      // Prototype double heat sink (IO:AE printed p. 211 construction data, p. 210 play table, entry p. 65; the Late Succession Wars table, pp. 213 and 212,
-      // prints it again, 3022P, 30,000 C-bills, after the extinction): the same weight and slots as a production double (3 slots, 2 heat each, tons counted from the
-      // chassis), Experimental, never mounted inside an engine; 18,000 C-bills at 2559P (p. 211) and 30,000 at 3022P (p. 213). NOT a row yet: a heat sink is a chassis type, whose cost
-      // and capacity the record cannot carry for the prototype, so a row would be offered in the mount picker with no price. Add the chassis type, then the row (spans 2559-2566 and 3022-3039).
+      // The prototype double heat sinks (IO:AE printed p. 65 rules, p. 211 and p. 213 construction data): the same weight and slots as a production double (3 slots,
+      // 2 heat each, tons counted from the chassis), Experimental, never mounted inside an engine. The Age of War kind (2559, 18,000 C-bills, p. 211) stands to 2566, the
+      // year production begins; the Late Succession Wars kind (3022, 30,000, p. 213; rules p. 97, identical to the first) to 3039. Their chassis types, `double-prototype`
+      // and `double-recovered`, carry the price (data/cost.ts).
+      { id: "double-heat-sink-prototype-is", name: "Double Heat Sink (Prototype)", aliases: ["Prototype Double Heat Sink"], slots: 3, rulesLevel: "experimental", availability: [{ from: 2559, to: 2566 }], cite: { book: "Interstellar Operations: Alternate Eras", page: 65 } },
+      { id: "double-heat-sink-recovered-is", name: "Double Heat Sink (Recovered Prototype)", slots: 3, rulesLevel: "experimental", availability: [{ from: 3022, to: 3039 }], cite: { book: "Interstellar Operations: Alternate Eras", page: 97 } },
     ],
   },
   {
