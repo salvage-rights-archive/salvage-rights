@@ -214,6 +214,8 @@ Zuran silk (ch. 1); the class of 2851 (chs. 2, 4, 7 onward); punishment marches 
 - **The mines in Dead Man's Drop were Imperial Intelligence's, and it says so.** Ch. 85 has **Monica Yarborough** admit it: she had the proximity triggers removed and every mine but one set to refuse Radecki's access, because "we needed to get a record of him triggering at least one mine" — and ch. 83's late detonation behind Arc is that record. She then takes Radecki's two hangars-on into custody with a platoon of marines under **the emperor's authority**, on duelling-law, conspiracy and weapons-trafficking charges, and has the Kestrel's computer unit cut out as proof. What remains unanswered is whether the charges hold, and whether they reach his father.
 - **Spelling:** "Imperium Stellarum" is the standard; "Imperium Stellaris" appears five times. Kirste and
   Kirske Fjellner are both used. Neither is resolved here.
+- **Also:** **Marlow** appears once (ch. 95) for **Marlowe**, **Karissa** once (ch. 95) for **Karisa**, and
+  **Tierny** once (ch. 95) for **Tierney**. The docs keep Marlowe, Karisa and Tierney.
 - **La Cité des Étoiles** — seat of the Sabrans or the imperial capital; the text supports both.
 - **Thread City** — one photograph, no world named.
 - **Open for David:** the full list of ducal houses; which houses hold the remaining core worlds; whether the
