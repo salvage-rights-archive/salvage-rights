@@ -175,6 +175,21 @@ function artemisCheck(record: ProtoRecord, out: Out): void {
   }
 }
 
+/** Why an item of the edition's Clan tables (pp. 122-123), which p. 125 gives a ProtoMech unless it names it, is still not mounted as an item, in our own words and with the page that says so. Our reading of pp. 124-126:
+ * the weight (no ProtoMech is over the 9 tons of p. 124, so a heavier piece cannot be carried even as the main gun), the launchers a ProtoMech builds by the tube (p. 126), the ammunition bin each weapon needs (p. 126), the
+ * heat sinks assigned to the energy weapons (p. 126), the jump jets set by the jump MP (p. 125), and the one-shot launchers, which the book describes apart from the tables p. 125 hands over. */
+export function unmountedReason(row: { id: string; kind: string; tons: unknown }, editionId: string): { why: string; page: "chassis" | "launchers" | "ammo" | "heat" | "jump" | "equipment" } | undefined {
+  const most = protoWeights(editionId).max;
+  if (row.kind === "ammunition") return { why: "ammunition goes in the bin of the weapon that fires it, not in a location", page: "ammo" };
+  if (row.kind === "heat-sink") return { why: "heat sinks are assigned to the energy weapons when the ProtoMech is built, not mounted as items", page: "heat" };
+  if (row.kind === "jump-jet") return { why: "jump jets are set by the jump MP, not mounted as items", page: "jump" };
+  if (/^(lrm|srm|streak-srm)-\d+-clan$/.test(row.id)) return { why: "a ProtoMech builds its missile launchers by the tube, so choose the launcher and give it tubes", page: "launchers" };
+  if (row.id.startsWith("cargo-")) return { why: "a cargo space is a vehicle fitting, not Clan 'Mech equipment of the tables the book gives a ProtoMech", page: "equipment" };
+  if (/-(os|ios)-(is|clan)$/.test(row.id)) return { why: "the book describes one-shot launchers apart from the Clan tables it gives a ProtoMech", page: "equipment" };
+  if (typeof row.tons === "number" && row.tons > most) return { why: `it weighs ${num(row.tons)} tons and no ProtoMech is over ${String(most)} tons`, page: "chassis" };
+  return undefined;
+}
+
 /** Items by location: what each may hold, rear facing, launcher size, and what the unit can carry at all (TechManual pp. 87-89). */
 const mountsCheck: Check = (record, catalog, out) => {
   const book = protoBookOf(record.editionId);
@@ -195,7 +210,10 @@ const mountsCheck: Check = (record, catalog, out) => {
       // A row not named that is still not offered is one a ProtoMech has another way (the launchers by the tube, heat sinks, jump jets), a one-shot launcher, or a Clan 'Mech item of 12 tons or more (the heavy artillery,
       // the largest autocannon), whose weight no ProtoMech holds.
       const barred = book?.rules.barred.find((b) => b.stems.some((stem) => row.id === `${stem}-clan` || row.id === `${stem}-is`));
-      out.push({ check: "item", level: "error", message: barred === undefined ? `${name} cannot be mounted on a ProtoMech.` : `${name} cannot be mounted on a ProtoMech: ${book?.short ?? "the book"} keeps ${barred.what} from it.`, where, cite: bookCite(record, barred?.page ?? "locations", TM(87)) });
+      // Under the edition an item the book does not name is kept off by another thing it says, and the finding gives that reason and its page (our reading of pp. 124-126, in `unmountedReason`).
+      const reason = barred === undefined && book !== undefined ? unmountedReason(row, record.editionId) : undefined;
+      const message = barred !== undefined ? `${name} cannot be mounted on a ProtoMech: ${book?.short ?? "the book"} keeps ${barred.what} from it.` : reason !== undefined ? `${name} cannot be mounted on a ProtoMech: ${reason.why}.` : `${name} cannot be mounted on a ProtoMech.`;
+      out.push({ check: "item", level: "error", message, where, cite: bookCite(record, barred?.page ?? reason?.page ?? "locations", TM(87)) });
     }
     else if (!configAllows(row, record)) {
       const rule = mount.equipmentId === null ? undefined : own(PROTO_PLACEMENT.configs, mount.equipmentId);
