@@ -37,13 +37,25 @@ export interface ProtoBvLine {
   counted: number;
   ammoBv: number;
 }
+/** One step of a Battle Value worked out, as the screen lists it. */
+export interface ProtoBvStep {
+  label: string;
+  value: number;
+  note?: string | undefined;
+}
 export interface ProtoBv {
   /** Final Battle Value for the standard pilot (Gunnery 4), rounded. */
   total: number;
-  defensive: { armor: number; structure: number; equipment: number; subtotal: number; targetModifier: number; factor: number; rating: number };
+  /** `tonnage` is Battle Value 1 only: the ProtoMech's tonnage, added to its Defensive Battle Rating (Master Rules, Revised p. 156). */
+  defensive: { armor: number; structure: number; equipment: number; subtotal: number; targetModifier: number; factor: number; rating: number; tonnage?: number };
   offensive: { weapons: number; ammunition: number; speed: number; speedFactor: number; rating: number };
   lines: ProtoBvLine[];
   unvalued: Unvalued[];
+  /** Battle Value 1 only (rules/protomech/bv1.ts): the sum rounded before the skill multiplier, the multiplier, each step in order, and the items the book gives no BV of their own. */
+  baseBv?: number;
+  skillMultiplier?: number;
+  steps?: ProtoBvStep[];
+  noBv?: string[];
 }
 
 interface Valued {
