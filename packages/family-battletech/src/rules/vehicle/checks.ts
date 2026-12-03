@@ -81,11 +81,12 @@ const weightCheck: VehicleCheck = {
     const out: Finding[] = [];
     if (tally.unknown.length > 0) out.push(finding("weight", "warning", `We could not weigh ${tally.unknown.join(", ")}, so the total leaves them out.`, { where: { field: "mounts" } }));
     // A configuration of an OmniVehicle has the pod space its base leaves (TechManual p. 95): what is over is said in pod tons.
-    const pods = bookOf(record) ? undefined : omniWeights(record, catalog);
-    if (tally.total > record.tons && pods !== undefined) out.push(finding("weight", "error", `The pods weigh ${tons(pods.podTons)}, which is ${tons(tally.total - record.tons)} over the pod space of ${tons(pods.space)}.`, { where: { field: "tons" }, cite: tm(95) }));
+    // Master Rules, Revised p. 129 says the same for its OmniVehicles: the equipment in the pods may not exceed the tons the base leaves.
+    const pods = omniWeights(record, catalog);
+    if (tally.total > record.tons && pods !== undefined) out.push(finding("weight", "error", `The pods weigh ${tons(pods.podTons)}, which is ${tons(tally.total - record.tons)} over the pod space of ${tons(pods.space)}.`, { where: { field: "tons" }, cite: tm(95), rule: "omni-overweight" }));
     else if (tally.total > record.tons) out.push(finding("weight", "error", `The parts weigh ${tons(tally.total)}, which is ${tons(tally.total - record.tons)} over the vehicle's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: tm(97) }));
     // The base of an OmniVehicle is not a finished unit: what its fixed parts leave is pod space, which the Omni check says, not waste.
-    else if (tally.total < record.tons && !(omniLinkOf(record.omni)?.isBase === true && !bookOf(record))) {
+    else if (tally.total < record.tons && omniLinkOf(record.omni)?.isBase !== true) {
       // Master Rules, Revised p. 127: "may not exceed or fall short" of the tonnage, as for a 'Mech; cargo space (p. 135) is how a vehicle puts tonnage to use.
       if (bookOf(record)) out.push(finding("weight", "error", `${tons(record.tons - tally.total)} are not used: the book has the weights add up to the vehicle's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: tm(107) }));
       else out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: they may be cargo space, or are wasted.`, { where: { field: "tons" }, cite: tm(107) }));
@@ -364,15 +365,11 @@ const officialCheck: VehicleCheck = {
 /** Flank MP, so the panel and the sheet say it from one place. */
 export const speedText = (record: Pick<VehicleRecord, "cruise">): string => `${num(record.cruise)} cruising, ${num(flankMP(record))} flank`;
 
-/** OmniVehicles. Under Master Rules, Revised (p. 129) the pods and the turret of a fixed weight are not yet worked out here, so a unit marked Omni says so rather than pass as checked; under TechManual
- * the base, the pods, the turret and the heat sinks are checked (rules/vehicle/omni.ts). */
+/** OmniVehicles: the base, the pods, the turret of a fixed weight and the heat sinks (rules/vehicle/omni.ts). Master Rules, Revised (p. 129) reads the same checks with its own page and turret figures. */
 const omniCheck: VehicleCheck = {
   id: "omni",
   run({ record, catalog }) {
-    const edition = bookOf(record);
-    if (!edition) return omniFindings(record, catalog);
-    if (record.omni === undefined) return [];
-    return [finding("omni", "note", `${edition.book.name} has OmniVehicles with pods and a turret of a fixed weight; this tool does not work out a vehicle's pod space or fixed turret weight yet, so neither is checked.`, { where: { field: "omni" }, cite: { book: edition.book.book, page: edition.rules.omniPage } })];
+    return omniFindings(record, catalog);
   },
 };
 

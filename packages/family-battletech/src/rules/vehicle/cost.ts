@@ -113,8 +113,8 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
     else if ("perAmount" in found.price) add(row.name, found.price.perAmount * (m.amount ?? row.amount?.min ?? 0), `${money(found.price.perAmount)} x ${String(m.amount ?? row.amount?.min ?? 0)}`, at);
     else unpriced.push({ name: row.name, why: "its price depends on the 'Mech's engine" });
   }
-  // p. 150 prints no OmniVehicle factor, so under the book a vehicle marked Omni costs as any other.
-  const omni = edition ? false : (options.omni ?? record.omni !== undefined);
+  // p. 150 prints no OmniVehicle factor, so under the book a vehicle marked Omni costs as any other (the edition's `omni.costFactor`).
+  const omni = edition ? edition.rules.omni.costFactor && (options.omni ?? record.omni !== undefined) : (options.omni ?? record.omni !== undefined);
   const multiplier = (omni ? VEHICLE_COST.omniFactor : 1) * (1 + record.tons / (motive?.costDivisor ?? 100));
   const total = roundUpCents(lines.reduce((sum, l) => sum + l.cost, 0) * multiplier);
   lines.push({ label: "Final cost multiplier", cost: 0, how: `${omni ? "1.25 x " : ""}(1 + ${String(record.tons)} / ${String(motive?.costDivisor ?? 100)})`, cite: edition ? cite : COST_FORMULA_CITE });
