@@ -152,9 +152,9 @@ export interface EditionLevelThree {
     /** The tonnages below the BattleMech's least that are allowed, and the page (p. 64: the 10 and 15 ton table). */
     veryLight: { tons: readonly number[]; page: number };
     /** The low-tech internal combustion 'Mech (p. 64): its engine, the catalog id stems barred from it (jump jets; the mechanical booster is allowed), and the share of energy weapons' weight the power amplifiers are. */
-    ice: { engine: string; barred: readonly string[]; amplifierEvery: number; page: number };
+    ice: { barred: readonly string[]; amplifierEvery: number; page: number };
     /** The utility 'Mech (pp. 64-65): its cargo bay rows (a utility 'Mech's alone, never with the internal combustion engine) and what the critical hit table adds. */
-    utility: { cargoStems: readonly string[]; criticalTableAdds: number; page: number };
+    utility: { cargoStems: readonly string[]; criticalTableAdds: number; structureShare: number; page: number };
     /** The armless 'Mech (p. 62). */
     armless: { page: number };
     /** The Critical Space Limits Table (p. 63): the slots marked off at the bottom of a location, by the weight of the 'Mech (up to `maxTons`). */
@@ -291,8 +291,9 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     commandConsole: { stems: ["cockpit-command-console"], minTons: 60, page: 60 },
     options: {
       veryLight: { tons: [10, 15], page: 64 },
-      ice: { engine: "ice-low-tech", barred: ["jump-jet", "improved-jump-jet"], amplifierEvery: 10, page: 64 },
-      utility: { cargoStems: ["cargo-bay"], criticalTableAdds: 2, page: 65 },
+      ice: { barred: ["jump-jet", "improved-jump-jet"], amplifierEvery: 10, page: 64 },
+      // A utility 'Mech allocates 20 percent of its tonnage to internal structure, whatever the type (p. 64: our reading; the type's own weight factor does not apply).
+      utility: { cargoStems: ["cargo-bay"], criticalTableAdds: 2, structureShare: 0.2, page: 65 },
       armless: { page: 62 },
       // The Critical Space Limits Table (p. 63): very light 10-15 t: 3 in each arm and side torso, 1 in each leg; light 20-35: 2 in each arm and side torso; medium 40-55: 1; heavy 60-75: 1 in each arm; assault: none.
       limits: {
