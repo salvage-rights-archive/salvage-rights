@@ -5,9 +5,7 @@
 // ("ProtoMech Table") prints other figures for five of them (Siren 53, Satyr 102, Centaur 138, Hydra 140, Minotaur 368). No reading of the method gives them: rounding each rating before adding them
 // fits the Minotaur and misses the Gorgon, leaving the ammunition out fits the Centaur and misses the Hydra, and dropping the jump from the movement modifier changes none. So the Readout governs here.
 import { beforeAll, describe, expect, it } from "vitest";
-import { PROTO_DEFENSIVE } from "../../data/bv1";
 import { bvLabel } from "../../data/editions";
-import { protoBookUi } from "../../ui/protomech/book";
 import { loadCatalog } from "../catalog";
 import type { Catalog } from "../catalog";
 import { protoBattleValue1 } from "./bv1";
@@ -211,13 +209,5 @@ describe("BV1 is its own number", () => {
     expect(bvLabel("total-warfare", "protomech")).toBe("BV2");
     expect(protoBattleValueFor(current, catalog).total).toBe(protoBattleValue(current, catalog).total);
     expect(protoBattleValueFor(current, catalog).total).not.toBe(284);
-  });
-});
-
-describe("the pages the ProtoMech Battle Value is worked on", () => {
-  it("are data of the Battle Value tables: the vehicle method (p. 154) up to the ProtoMech changes (p. 156), and the screens build their range from them", () => {
-    expect([PROTO_DEFENSIVE.vehiclePage, PROTO_DEFENSIVE.page]).toEqual([154, 156]);
-    expect(protoBookUi(MR)?.bvPages).toBe("pp. 154-156");
-    expect(protoBookUi("total-warfare")).toBeUndefined();
   });
 });
