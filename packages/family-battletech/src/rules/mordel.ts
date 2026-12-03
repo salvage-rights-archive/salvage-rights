@@ -589,8 +589,10 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     if (!caseRow) note("The unit has Clan CASE, which is not in our equipment table.");
     else {
       // Mordel's flag covers the whole unit: a CASE goes in every location that holds ammunition or explosive equipment, as the design tool it comes from fits it.
-      const held = explosiveLocations(mounts.flatMap((mount) => { const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId); return row ? [{ mount, row }] : []; }) as Item[]);
-      if (held.length === 0) {
+      // A location that holds CASE II is protected already, and the unit's price shows no Clan CASE beside it.
+      const caseII = new Set(mounts.filter((m) => /^case-ii-/.test(m.equipmentId ?? "")).map((m) => m.location));
+      const held = explosiveLocations(mounts.flatMap((mount) => { const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId); return row ? [{ mount, row }] : []; }) as Item[]).filter((location) => !caseII.has(location));
+      if (held.length === 0 && caseII.size === 0) {
         mounts.push({ id: "case-1", equipmentId: caseRow.id, name: caseRow.name, techBase: "clan", location: null, slot: null });
         note("Mordel does not say which locations Clan CASE protects; one CASE is added unplaced.");
       } else {
