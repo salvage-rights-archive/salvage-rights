@@ -446,6 +446,12 @@ describe("EDITIONS", () => {
     expect(playCites("bcr-tm")).toContain("target movement modifier p. 68");
   });
 
+  it("cites Master Rules, Revised's own pages, each read against the page printed number", () => {
+    expect(playCites("master-rules-revised")).toBe(
+      "BattleTech Master Rules, Revised Edition (FanPro): weapon figures p. 121-123; movement heat p. 47; heat effects p. 47-48; target movement modifier p. 33; MASC p. 145; triple-strength myomer p. 148; stealth armor p. 147; physical weapons p. 41; damage transfer p. 35.",
+    );
+  });
+
   it("applies a row's bcr-tm override only under that edition, from the real table", async () => {
     const catalog = await loadCatalog();
     expect(catalog.rowFor("lb-10-x-ac-is", "total-warfare")?.type).toBe("DB, C/S/F");

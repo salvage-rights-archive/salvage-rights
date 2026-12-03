@@ -1,6 +1,6 @@
 // Copying a unit to another edition: a new unit under the target, nothing taken out, and a list of what the target does not have.
 import { beforeAll, describe, expect, it } from "vitest";
-import { copyChassisToEdition, copyTargets, copyToEdition } from "./copy-edition";
+import { copyChassisToEdition, copyTargets, copyToEdition, fitToEdition, importEdition } from "./copy-edition";
 import { runChecks } from "./checks";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
@@ -53,7 +53,8 @@ describe("copying a Total Warfare 'Mech to Master Rules, Revised", () => {
     expect(copy.record.mounts.some((m) => m.equipmentId === "light-ppc-is")).toBe(true);
     expect(copy.record.chassis.gyro).toBe("xl");
     expect(whats(copy.lacks)).toEqual(expect.arrayContaining(["Light PPC", "XL gyro"]));
-    expect(copy.lacks.every((l) => l.why.includes("Master Rules, Revised"))).toBe(true);
+    // A row shows only what is lacking: no reason where the dialog's heading already says it.
+    expect(copy.lacks.filter((l) => l.what === "Light PPC" || l.what === "XL gyro").map((l) => l.why)).toEqual([undefined, undefined]);
   });
   it("lists the Mixed tech base and keeps it", () => {
     const copy = copyToEdition(plain(TW, { techBase: "mixed" }), MR, catalog);
@@ -77,16 +78,46 @@ describe("copying a Total Warfare 'Mech to Master Rules, Revised", () => {
     const copy = copyToEdition(plain(TW, { rulesLevel: "advanced", year: 3060, era: "clan-invasion" }), MR, catalog);
     expect([copy.record.rulesLevel, copy.record.year, copy.record.era]).toEqual(["standard", null, undefined]);
   });
-  it("copies a plain 3025 'Mech with nothing lacking, and the copy has no errors", () => {
-    const copy = copyToEdition(plain(TW), MR, catalog);
+  it("copies a plain 'Mech with no year and no era with nothing lacking, and the copy has no errors", () => {
+    const copy = copyToEdition(plain(TW, { year: null }), MR, catalog);
     expect(copy.lacks).toEqual([]);
     expect(runChecks(copy.record, catalog).filter((f) => f.level === "error").map((f) => f.message)).toEqual([]);
+  });
+  it("says the year and the era are left off when the source has them and the target names no eras", () => {
+    expect(copyToEdition(plain(TW), MR, catalog).lacks.map((l) => l.what)).toEqual(["Year"]);
+    expect(whats(copyToEdition(plain(TW, { year: null, era: "star-league" }), MR, catalog).lacks)).toEqual(["Era"]);
+    expect(whats(copyToEdition(plain(TW, { era: "star-league" }), MR, catalog).lacks)).toEqual(["Year and era"]);
+    expect(whats(copyToEdition(plain(TW, { year: null }), MR, catalog).lacks)).toEqual([]);
+  });
+  it("says the level is left off when it is above Standard and the target asks no levels", () => {
+    const above = copyToEdition(plain(TW, { year: null, rulesLevel: "advanced" }), MR, catalog);
+    expect(whats(above.lacks)).toEqual(["Advanced level"]);
+    expect(above.record.rulesLevel).toBe("standard");
+    expect(copyToEdition(plain(TW, { year: null, rulesLevel: "introductory" }), MR, catalog).lacks).toEqual([]);
+    expect(copyToEdition(plain(TW, { year: null, rulesLevel: "standard" }), MR, catalog).lacks).toEqual([]);
+  });
+  it("lists a weight outside the target's, a superheavy 'Mech under the book that has none", () => {
+    const heavy = copyToEdition(plain(TW, { year: null, tons: 105 }), MR, catalog);
+    expect(whats(heavy.lacks)).toEqual(["105 tons"]);
+    expect(heavy.lacks[0]?.why).toContain("20 to 100");
+    expect(copyToEdition(plain(TW, { year: null, tons: 100 }), MR, catalog).lacks).toEqual([]);
+    expect(copyToEdition(plain(MR, { tons: 100 }), TW, catalog).lacks.some((l) => l.what.includes("tons"))).toBe(false);
+  });
+  it("gives a reason only where it says more than the heading does", () => {
+    const source = plain(TW, { year: null, techBase: "mixed" });
+    source.mounts.push(mount("lppc", "light-ppc-is", "LT", 2));
+    const lacks = copyToEdition(source, MR, catalog).lacks;
+    expect(lacks.find((l) => l.what === "Light PPC")?.why).toBeUndefined();
+    expect(lacks.find((l) => l.what === "Mixed technology")?.why).toBe("Builds Inner Sphere or Clan only.");
+    const tom = plain(MR);
+    tom.mounts.push(mount("tom", "long-tom-artillery-is", "RT", 2));
+    expect(copyToEdition(tom, TW, catalog).lacks.find((l) => l.what === "Long Tom Artillery")?.why).toBe("Only Master Rules, Revised prints it.");
   });
   it("names an item the book lists when a Clan 'Mech carried Inner Sphere Star League equipment the book does not lend", () => {
     const clan = plain(TW, { techBase: "clan", year: 3060 });
     clan.mounts.push(mount("is-ml", "medium-laser-is", "CT", 2));
     const lacks = copyToEdition(clan, MR, catalog).lacks;
-    expect(lacks.some((l) => l.what === "Medium Laser" || l.why.includes("Inner Sphere"))).toBe(true);
+    expect(lacks.some((l) => l.what === "Medium Laser" || (l.why ?? "").includes("Inner Sphere"))).toBe(true);
   });
 });
 
@@ -100,6 +131,41 @@ describe("what a copy is", () => {
     expect(source).toEqual(before);
     copy.record.mounts[0]!.name = "changed";
     expect(source).toEqual(before);
+  });
+});
+
+describe("the OFFICIAL mark and the import baseline", () => {
+  const mark = { status: "official" as const, book: "Total Warfare", page: 1, design: "x" };
+  const baseline = (record: MechRecord) => ({ name: record.name, notes: record.notes, tons: record.tons, year: record.year, techBase: record.techBase, configuration: record.configuration, chassis: record.chassis, armor: record.armor, arms: record.arms, patchwork: record.patchwork, mounts: record.mounts });
+  const marked = (editionId: string): MechRecord => {
+    const record = plain(editionId, { official: mark });
+    record.source = { kind: "mordel", unitType: "mech", id: 1, designer: "a", fetchedAt: "2026-01-01", original: {}, values: {}, baseline: baseline(record) };
+    return record;
+  };
+  it("is not carried to the copy, in either direction; the source stays as it is", () => {
+    for (const [from, to] of [[TW, MR], [MR, TW]] as const) {
+      const source = marked(from);
+      const before = structuredClone(source);
+      const copy = copyToEdition(source, to, catalog);
+      expect(copy.record.official).toBeUndefined();
+      expect(source).toEqual(before);
+    }
+  });
+  it("keeps the source's figures and drops its baseline, which compares the design as imported", () => {
+    const copy = copyToEdition(marked(TW), MR, catalog);
+    expect(copy.record.source).toMatchObject({ kind: "mordel", id: 1 });
+    expect(copy.record.source?.baseline).toBeUndefined();
+  });
+  it("is not carried by an OmniMech copy: not on the chassis, nor on any configuration", () => {
+    const chassis = splitRecord({ ...plain(TW), unitType: "omnimech", id: "omni-1" }, ["jj-1", "hs-1"], (() => { let n = 0; return () => `cfg-${++n}`; })());
+    chassis.official = mark;
+    chassis.source = marked(TW).source;
+    for (const c of chassis.configurations) c.official = mark;
+    const copy = copyChassisToEdition(chassis, MR, catalog).chassis;
+    expect(copy.official).toBeUndefined();
+    expect(copy.configurations.every((c) => c.official === undefined)).toBe(true);
+    expect(copy.source?.baseline).toBeUndefined();
+    expect(chassis.official).toEqual(mark);
   });
 });
 
@@ -148,6 +214,30 @@ describe("copying an OmniMech", () => {
     const chassis = omni();
     chassis.base.chassis = { ...chassis.base.chassis, gyro: "xl" };
     expect(whats(copyChassisToEdition(chassis, MR, catalog).lacks)).toContain("XL gyro");
+  });
+});
+
+describe("fitting a unit to its own edition", () => {
+  it("takes the year, the era and the level off a unit whose edition has none, and leaves a current edition's unit alone", () => {
+    const fitted = fitToEdition(plain(MR, { year: 3025, era: "star-league", rulesLevel: "advanced" }));
+    expect([fitted.year, fitted.era, fitted.rulesLevel]).toEqual([null, undefined, "standard"]);
+    const current = plain(TW, { year: 3060, era: "clan-invasion", rulesLevel: "advanced" });
+    const before = structuredClone(current);
+    expect(fitToEdition(current)).toEqual(before);
+  });
+  it("reads an OmniMech chassis and each of its configurations the same way", () => {
+    const chassis = splitRecord({ ...plain(MR, { year: 3025, rulesLevel: "advanced" }), unitType: "omnimech", id: "o" }, ["jj-1"], () => "cfg-1");
+    chassis.configurations[0]!.year = 3030;
+    chassis.configurations[0]!.rulesLevel = "advanced";
+    fitToEdition(chassis);
+    expect([chassis.year, chassis.rulesLevel, chassis.configurations[0]?.year, chassis.configurations[0]?.rulesLevel]).toEqual([null, "standard", null, "standard"]);
+  });
+  it("puts a unit the stored edition does not build under the default edition, with a note that says so", () => {
+    expect(importEdition(MR, "mech")).toEqual({ editionId: MR });
+    expect(importEdition(MR, "omnimech")).toEqual({ editionId: MR });
+    expect(importEdition(TW, "protomech")).toEqual({ editionId: TW });
+    expect(importEdition(MR, "protomech")).toEqual({ editionId: TW, note: "Master Rules, Revised does not build ProtoMechs, so this one is imported under Total Warfare / TechManual." });
+    expect(importEdition(MR, "industrialmech").note).toContain("IndustrialMechs");
   });
 });
 
