@@ -4,7 +4,7 @@
 // armor lists, `vehicleAllowed`), so the dialog can tell the player what the check will say before the copy is made.
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
-import { asksLevels, lendsStarLeague, levelReread, rowOffered, rulesetOf } from "../../data/rulesets";
+import { asksLevels, lendsStarLeague, levelReread, onlyEditionsAllow, rowOffered, rulesetOf } from "../../data/rulesets";
 import { motiveOf } from "../../data/vehicle";
 import type { Catalog } from "../catalog";
 import { mountableOn } from "../catalog";
@@ -71,7 +71,7 @@ export function vehicleLacks(record: VehicleRecord, targetEditionId: string, cat
     if (!row) continue;
     const theirs = catalog.rowFor(row.id, targetEditionId) ?? row;
     if (!rowOffered(row, targetEditionId)) {
-      add(row.name, row.onlyEditions !== undefined && !row.onlyEditions.includes(targetEditionId) ? `Only ${row.onlyEditions.map(targetName).join(" or ")} prints it.` : undefined);
+      add(row.name, row.onlyEditions !== undefined && !onlyEditionsAllow(row.onlyEditions, targetEditionId) ? `Only ${row.onlyEditions.map(targetName).join(" or ")} prints it.` : undefined);
     } else if (!mountableOn(theirs, "vehicle")) {
       add(row.name, `${name} does not put it on a vehicle.`);
     } else if (lendingEnds && row.techBase === "inner-sphere") {

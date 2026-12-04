@@ -6,7 +6,7 @@
 import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, MYOMER, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import { DEFAULT_EDITION, EDITIONS, offeredEditions, editionName } from "../data/editions";
 import type { Edition } from "../data/editions";
-import { asksLevels, buildsUnitType, familyOffered, lendsStarLeague, levelReread, namesEras, partListed, rowOffered, rulesetOf, techBaseOffered } from "../data/rulesets";
+import { asksLevels, buildsUnitType, familyOffered, lendsStarLeague, levelReread, namesEras, onlyEditionsAllow, partListed, rowOffered, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import { copyName, fitToEdition, unclaim } from "./edition-fit";
@@ -113,7 +113,7 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
     const row = catalog.byId(mount.equipmentId);
     if (!row) continue;
     if (!rowOffered(row, targetEditionId)) {
-      add(row.name, row.onlyEditions !== undefined && !row.onlyEditions.includes(targetEditionId) ? `Only ${row.onlyEditions.map(targetName).join(" or ")} prints it.` : undefined);
+      add(row.name, row.onlyEditions !== undefined && !onlyEditionsAllow(row.onlyEditions, targetEditionId) ? `Only ${row.onlyEditions.map(targetName).join(" or ")} prints it.` : undefined);
     } else if (lendingEnds && row.techBase === "inner-sphere") {
       add(row.name, "No Inner Sphere equipment for a Clan 'Mech.");
     }

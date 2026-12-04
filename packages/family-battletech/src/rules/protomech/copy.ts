@@ -2,7 +2,7 @@
 // level the target has no use for, and nothing is taken out of the copy: what the target does not have stays and its rules check names it. `protoLacks` says all of it beforehand, from the same answers
 // the ProtoMech checks use (the ruleset's lists and tech bases, `rowOffered`, `partListed`, the book's weights), so the dialog can tell the player what the check will say before the copy is made.
 import { PROTO_JUMP_SYSTEMS, PROTO_COCKPITS, PROTO_ARMOR_TYPES, PROTO_CONFIGS, PROTO_WING } from "../../data/protomech";
-import { asksLevels, lendsStarLeague, levelReread, partListed, rowOffered, rulesetOf } from "../../data/rulesets";
+import { asksLevels, lendsStarLeague, levelReread, onlyEditionsAllow, partListed, rowOffered, rulesetOf } from "../../data/rulesets";
 import type { Catalog } from "../catalog";
 import { copyName, datingLacks, fitToEdition, targetName, yearLack } from "../copy-edition";
 import type { Lack } from "../copy-edition";
@@ -52,7 +52,7 @@ export function protoLacks(record: ProtoRecord, targetEditionId: string, catalog
     if (mount.equipmentId === null) continue;
     const row = catalog.byId(mount.equipmentId);
     if (!row) continue;
-    if (!rowOffered(row, targetEditionId)) add(row.name, row.onlyEditions !== undefined && !row.onlyEditions.includes(targetEditionId) ? `Only ${row.onlyEditions.map(targetName).join(" or ")} prints it.` : undefined);
+    if (!rowOffered(row, targetEditionId)) add(row.name, row.onlyEditions !== undefined && !onlyEditionsAllow(row.onlyEditions, targetEditionId) ? `Only ${row.onlyEditions.map(targetName).join(" or ")} prints it.` : undefined);
     else if (lendingEnds && row.techBase === "inner-sphere") add(row.name, "No Inner Sphere equipment for a Clan ProtoMech.");
   }
   return out;

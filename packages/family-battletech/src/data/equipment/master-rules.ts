@@ -5,7 +5,8 @@
 // munitions (pp. 76-77, 131, 133, 141-146), the single-shot launchers (p. 140) and the rounds no current book prints (the Flare
 // LRM, incendiary and Clan precision autocannon, Clan Narc explosive and Clan Swarm-I rounds), whose rows carry `onlyEditions`. Plain data.
 
-import type { EditionRowChange } from "../../rules/catalog";
+import type { EditionChanges, EditionRowChange } from "../../rules/catalog";
+import { MAXIMUM_TECH_REVISED_ROW_CHANGES } from "./maximum-tech";
 
 const page = (printed: number, ids: string[]): [id: string, page: number][] => ids.map((id) => [id, printed]);
 
@@ -130,3 +131,6 @@ export const MASTER_RULES_REVISED_ROWS: Record<string, EditionRowChange> = {
   // Any tonnage may be set aside (p. 127 allows any, p. 135 states no lot) and power amplifiers come in tenths (p. 128), so a vehicle reaches its exact tonnage only in steps of a tenth (our reading).
   "cargo-standard-is": { removeUnits: ["mech", "industrialmech"], amount: CARGO_SIZE }, "cargo-standard-clan": { removeUnits: ["mech", "industrialmech"], amount: CARGO_SIZE },
 };
+
+/** The tables of row changes by edition id, for the catalog: Master Rules, Revised, with the Maximum Tech rows it adds. An edition declared against it reads this table through its lineage. */
+export const ROW_CHANGES_BY_EDITION: EditionChanges = { "master-rules-revised": { ...MASTER_RULES_REVISED_ROWS, ...MAXIMUM_TECH_REVISED_ROW_CHANGES } };
