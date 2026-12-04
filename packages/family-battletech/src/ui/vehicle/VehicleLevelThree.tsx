@@ -2,7 +2,7 @@
 // Each is a part of the edition's list (`option:*`) and shows only to a vehicle whose level reaches the book that lists it, of a kind the book allows it to (or that already uses it, so it can be taken off and the
 // rules check speaks). The special additions of pp. 67-71 are items, offered by the equipment picker.
 import { listedLevel, partOffered, reachesListed, rulesetOf } from "../../data/rulesets";
-import { levelThreeOf, turretOptions } from "../../rules/vehicle/vehicle";
+import { armorLocations, armorTypeAt, levelThreeOf, turretOptions, vehicleLocationName } from "../../rules/vehicle/vehicle";
 import type { VehicleLevelThree, VehicleRecord } from "../../rules/vehicle/vehicle";
 import { SelectField } from "../aero/fields";
 import { syncArmorLocations } from "./edit";
@@ -112,27 +112,28 @@ export default function VehicleLevelThree({ record, onEdit, fixed = false }: { r
         )}
         {structure.patchwork.length > 0 && (
           <fieldset className="bt-grid__wide">
-            <legend>{`Patchwork armor, besides the vehicle's own${cite("patchwork")}: it loses the slots of the armor that needs most`}</legend>
-            {structure.patchwork.filter((a) => a !== record.armor.type).map((type) => (
-              <label key={type} className="bt-check" htmlFor={`field-l3-patch-${type}`}>
-                <input
-                  id={`field-l3-patch-${type}`}
-                  type="checkbox"
-                  checked={record.levelThree?.patchwork?.includes(type) === true}
+            <legend>{`Patchwork armor${cite("patchwork")}: each location wears one type, and the vehicle loses the slots of the armor that needs most`}</legend>
+            <div className="bt-grid">
+              {armorLocations(record).map((loc) => (
+                <SelectField
+                  key={loc}
+                  id={`field-l3-patch-${loc}`}
+                  label={`Armor on the ${vehicleLocationName(loc)}`}
+                  value={armorTypeAt(record, loc)}
+                  options={[record.armor.type, ...structure.patchwork.filter((a) => a !== record.armor.type)].map((type) => ({ value: type, label: type }))}
                   disabled={fixed}
-                  onChange={(event) => {
-                    const on = event.target.checked;
+                  onChange={(v) => {
                     change((l3) => {
-                      const next = (l3.patchwork ?? []).filter((t) => t !== type);
-                      if (on) next.push(type);
-                      if (next.length > 0) l3.patchwork = next;
+                      const next = { ...l3.patchwork };
+                      if (v === record.armor.type) delete next[loc];
+                      else next[loc] = v;
+                      if (Object.keys(next).length > 0) l3.patchwork = next;
                       else delete l3.patchwork;
                     }, "levelThree.patchwork");
                   }}
                 />
-                {type}
-              </label>
-            ))}
+              ))}
+            </div>
           </fieldset>
         )}
         {rotors && (

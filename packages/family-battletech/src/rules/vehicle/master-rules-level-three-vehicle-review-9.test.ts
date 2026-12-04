@@ -5,7 +5,7 @@ import { loadCatalog } from "../catalog";
 import type { Catalog } from "../catalog";
 import { vehicleBattleValue1, vehicleSpeedMP } from "./bv1";
 import { checkVehicle } from "./checks";
-import { armorLocations, armorSlots, newVehicleRecord, playMovement, sponsonTons, structureTons } from "./vehicle";
+import { armorLocations, armorSlots, armorTonsByType, armorTonsOf, armorTypeAt, armorTypesWorn, newVehicleRecord, patchworkActive, playMovement, sponsonTons, structureTons, vehicleTally, withDefaults } from "./vehicle";
 import { vehicleCost } from "./cost";
 import type { VehicleRecord } from "./vehicle";
 
@@ -162,13 +162,65 @@ describe("a vehicle's reinforced structure and patchwork armor (Maximum Tech pp.
   });
   it("takes the most item slots of any armor it wears for the whole vehicle: laser-reflective (1) with reactive (2) loses 2 (p. 75)", () => {
     const one = withThree({}, { armor: { type: "laser-reflective", tons: 3, points: { f: 10, l: 10, r: 10, b: 10 } } });
-    const patchy = withThree({ patchwork: ["reactive"] }, { armor: { type: "laser-reflective", tons: 3, points: { f: 10, l: 10, r: 10, b: 10 } } });
+    const patchy = withThree({ patchwork: { f: "reactive" } }, { armor: { type: "laser-reflective", tons: 3, points: { f: 10, l: 10, r: 10, b: 10 } } });
     expect([armorSlots(one), armorSlots(patchy)]).toEqual([1, 2]);
   });
   it("is Level Three's, lists each armor it uses, and asks Level Three of the option (p. 75)", () => {
-    const low = withThree({ patchwork: ["reactive"] }, { armor: { type: "laser-reflective", tons: 3, points: { f: 10, l: 10, r: 10, b: 10 } } }, "standard");
+    const low = withThree({ patchwork: { f: "reactive" } }, { armor: { type: "laser-reflective", tons: 3, points: { f: 10, l: 10, r: 10, b: 10 } } }, "standard");
     expect(checkVehicle(low, catalog).filter((f) => f.level === "error" && /needs Level Three/.test(f.message)).length).toBeGreaterThanOrEqual(2);
-    const bad = withThree({ patchwork: ["hardened"] });
+    const bad = withThree({ patchwork: { f: "hardened" } });
     expect(checkVehicle(bad, catalog).some((f) => f.level === "error" && /hardened|Hardened/.test(f.message))).toBe(true);
+  });
+});
+
+describe("patchwork armor weighs and costs by location, as the Mech's does (Maximum Tech p. 75; review 9 T11 leftover)", () => {
+  // A 50-ton tracked vehicle, standard armor of its own, ferro-fibrous on the front only. Points: front 8, the other three sides 10.
+  const patchy = (at: Record<string, string> | undefined, level: VehicleRecord["rulesLevel"] = "experimental"): VehicleRecord => {
+    const base = vehicle("tracked", 3, [], { tons: 50 }, level);
+    base.armor = { type: "standard", tons: 0, points: { f: 8, l: 10, r: 10, b: 10 } };
+    return at === undefined ? base : { ...base, levelThree: { patchwork: at } };
+  };
+  const armorLine = (record: VehicleRecord) => vehicleTally(record, catalog).lines.find((l) => l.label === "Armor")?.tons;
+  it("reads each location's own type, and the vehicle's own type where none is chosen", () => {
+    const record = patchy({ f: "ferro-fibrous" });
+    expect(["f", "l", "r", "b"].map((loc) => armorTypeAt(record, loc))).toEqual(["ferro-fibrous", "standard", "standard", "standard"]);
+    expect(armorTypesWorn(record)).toEqual(["ferro-fibrous", "standard"]);
+    expect(patchworkActive(patchy(undefined))).toBe(false);
+  });
+  it("weighs each location by its type, up to the half ton: ferro 8 points = 0.5 t, three sides of standard 10 points = 1 t each, 3.5 t whatever the record's own armor tons say", () => {
+    expect(armorTonsByType(patchy({ f: "ferro-fibrous" }))).toEqual({ "ferro-fibrous": 0.5, standard: 3 });
+    expect(armorTonsOf(patchy({ f: "ferro-fibrous" }))).toBe(3.5);
+    expect(armorLine(patchy({ f: "ferro-fibrous" }))).toBe(3.5);
+    // Without patchwork the typed tons stand.
+    const plain = { ...patchy(undefined), armor: { type: "standard", tons: 4, points: { f: 8, l: 10, r: 10, b: 10 } } };
+    expect(armorLine(plain)).toBe(4);
+  });
+  it("prices each type's tons at its own price (standard 10,000 x 3 t, ferro-fibrous 20,000 x 0.5 t) and has no single Armor line", () => {
+    const lines = vehicleCost(patchy({ f: "ferro-fibrous" }), catalog).lines;
+    expect(lines.find((l) => l.label === "Armor (standard)")?.cost).toBe(30_000);
+    expect(lines.find((l) => l.label === "Armor (ferro-fibrous)")?.cost).toBe(10_000);
+    expect(lines.some((l) => l.label === "Armor")).toBe(false);
+  });
+  it("takes the slots of the type that needs most (ferro-fibrous 2), but not of a type no location wears", () => {
+    expect(armorSlots(patchy({ f: "ferro-fibrous" }))).toBe(2);
+    const every = patchy({ f: "ferro-fibrous", l: "ferro-fibrous", r: "ferro-fibrous", b: "ferro-fibrous" });
+    expect(armorTypesWorn(every)).toEqual(["ferro-fibrous"]);
+  });
+  it("is Level Three's: at Level Two a chosen type is ignored, so the typed tons and the vehicle's own type stand", () => {
+    const low = patchy({ f: "ferro-fibrous" }, "standard");
+    expect(patchworkActive(low)).toBe(false);
+    expect(armorTypeAt(low, "f")).toBe("standard");
+  });
+  it("holds every type worn to the book and the location to the vehicle: stealth is barred on a location, and a location the vehicle lacks is said", () => {
+    const stealthy = checkVehicle(patchy({ f: "stealth" }), catalog);
+    expect(stealthy.some((f) => f.level === "error" && /stealth/i.test(f.message))).toBe(true);
+    const stray = checkVehicle(patchy({ t: "ferro-fibrous" }), catalog);
+    expect(stray.some((f) => /no such location/.test(f.message))).toBe(true);
+  });
+  it("is kept through a save: a record's patchwork is read back as a location-to-type map, and a list is dropped", () => {
+    const back = withDefaults(JSON.parse(JSON.stringify(patchy({ f: "ferro-fibrous" }))));
+    expect(back?.levelThree?.patchwork).toEqual({ f: "ferro-fibrous" });
+    const old = withDefaults({ ...JSON.parse(JSON.stringify(patchy(undefined))), levelThree: { patchwork: ["reactive"] } });
+    expect(old?.levelThree?.patchwork).toBeUndefined();
   });
 });

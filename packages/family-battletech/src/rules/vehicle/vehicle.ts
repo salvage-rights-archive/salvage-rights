@@ -74,8 +74,8 @@ export interface VehicleLevelThree {
   rotors?: "dual" | "co-axial";
   /** Reinforced internal structure (Maximum Tech p. 62). */
   reinforced?: true;
-  /** Patchwork armor (p. 75): the other armor types the vehicle wears in places besides its own `armor.type`; it loses the slots of the one that takes most. */
-  patchwork?: string[];
+  /** Patchwork armor (p. 75): the armor type of each location that wears another than the vehicle's own `armor.type`, by location code. A location holds one type; the vehicle loses the slots of the type that takes most, and the armor weighs and costs by location. */
+  patchwork?: Record<string, string>;
 }
 
 // ---- Locations ----------------------------------------------------------------------------------------------------------------
@@ -199,9 +199,10 @@ function levelThreeOfRecord(value: unknown): VehicleLevelThree | undefined {
   }
   if (value.rotors === "dual" || value.rotors === "co-axial") out.rotors = value.rotors;
   if (value.reinforced === true) out.reinforced = true;
-  if (Array.isArray(value.patchwork)) {
-    const types = value.patchwork.filter((t): t is string => typeof t === "string");
-    if (types.length > 0) out.patchwork = types;
+  if (isObject(value.patchwork)) {
+    const at: Record<string, string> = {};
+    for (const [loc, type] of Object.entries(value.patchwork)) if (typeof type === "string") at[loc] = type;
+    if (Object.keys(at).length > 0) out.patchwork = at;
   }
   return Object.keys(out).length === 0 ? undefined : out;
 }
@@ -405,11 +406,49 @@ export const maxArmorPoints = (record: Pick<VehicleRecord, "tons">): number => M
 export const armorLimit = (record: Pick<VehicleRecord, "tons" | "editionId">): number | null => (vehicleRulesOf(record)?.armorCap === false ? null : maxArmorPoints(record));
 
 /** Slots the armor type costs; 0 for a type the table does not list. */
+/** Whether the patchwork option is open to the record: the edition has Level Three and the vehicle's level reaches it. */
+const patchworkOn = (record: Partial<Pick<VehicleRecord, "editionId" | "rulesLevel">>): boolean =>
+  record.editionId !== undefined && levelThreeOf({ editionId: record.editionId }) !== undefined && atLevelThree(rulesetOf(record.editionId), record.rulesLevel);
+
+type ArmorFacts = Pick<VehicleRecord, "armor" | "motive" | "turret"> & Partial<Pick<VehicleRecord, "editionId" | "rulesLevel" | "levelThree">>;
+
+/** The armor type a location wears: its patchwork choice where patchwork armor is open to the vehicle, else the vehicle's own (Maximum Tech p. 75). */
+export function armorTypeAt(record: ArmorFacts, location: string): string {
+  const chosen = patchworkOn(record) ? record.levelThree?.patchwork?.[location] : undefined;
+  return chosen ?? record.armor.type;
+}
+
+/** Whether the armor is patchwork now: the option is open and some location the vehicle has wears a type other than its own. */
+export const patchworkActive = (record: ArmorFacts): boolean => armorLocations(record).some((loc) => armorTypeAt(record, loc) !== record.armor.type);
+
+/** The armor types the vehicle wears: its own, or with patchwork those of its locations. */
+export function armorTypesWorn(record: ArmorFacts): string[] {
+  if (!patchworkActive(record)) return [record.armor.type];
+  return [...new Set(armorLocations(record).map((loc) => armorTypeAt(record, loc)))];
+}
+
 /** The item slots the armor takes; a patchwork vehicle takes those of the armor that needs the most for the whole vehicle (Maximum Tech p. 75). */
-export const armorSlots = (record: Pick<VehicleRecord, "armor"> & Partial<Pick<VehicleRecord, "editionId" | "rulesLevel" | "levelThree">>): number => {
-  const types = [record.armor.type, ...(record.editionId !== undefined && levelThreeOf({ editionId: record.editionId }) !== undefined && atLevelThree(rulesetOf(record.editionId), record.rulesLevel) ? (record.levelThree?.patchwork ?? []) : [])];
-  return Math.max(0, ...types.map((t) => VEHICLE_ARMOR.find((a) => a.id === t)?.slots ?? 0));
-};
+export const armorSlots = (record: ArmorFacts): number => Math.max(0, ...armorTypesWorn(record).map((t) => VEHICLE_ARMOR.find((a) => a.id === t)?.slots ?? 0));
+
+/** The tons of armor of each type the vehicle wears. Without patchwork the record's own tons of its own type; with it each location is weighed on its own, its points over its type's points a ton, up to
+ * the half ton (the Mech's patchwork does the same, Tactical Operations: AUE p. 189). A type with no figure is null. */
+export function armorTonsByType(record: ArmorFacts): Record<string, number | null> {
+  if (!patchworkActive(record)) return { [record.armor.type]: record.armor.tons };
+  const out: Record<string, number | null> = {};
+  for (const loc of armorLocations(record)) {
+    const type = armorTypeAt(record, loc);
+    const here = armorTonsFor(type, record.armor.points[loc] ?? 0, record.editionId);
+    const so = out[type];
+    out[type] = here === null || so === null ? null : tidy((so ?? 0) + here);
+  }
+  return out;
+}
+
+/** The tons of armor the vehicle carries: the record's own figure, or with patchwork the sum over its locations (null where a type has no figure). */
+export function armorTonsOf(record: ArmorFacts): number | null {
+  const by = Object.values(armorTonsByType(record));
+  return by.some((t) => t === null) ? null : tidy(by.reduce<number>((sum, t) => sum + (t ?? 0), 0));
+}
 
 /** The points assigned to the locations the vehicle has. */
 export const assignedArmor = (record: Pick<VehicleRecord, "motive" | "turret" | "armor">): number => armorLocations(record).reduce((sum, loc) => sum + (record.armor.points[loc] ?? 0), 0);
@@ -574,6 +613,8 @@ export function vehicleTally(record: VehicleRecord, catalog: Catalog): VehicleTa
   const row = motiveRowOf(record);
   const engine = engineWeight(record);
   if (engine === null) unknown.push("the engine");
+  const armorTons = armorTonsOf(record);
+  if (armorTons === null) unknown.push("the armor");
   const lift = liftTons(record);
   const sinks = Math.max(0, record.heatSinks.count - freeHeatSinks(record));
   const lines: TallyLine[] = [
@@ -582,7 +623,7 @@ export function vehicleTally(record: VehicleRecord, catalog: Catalog): VehicleTa
     ...(lift > 0 && row?.lift !== undefined ? [{ label: LIFT_LABELS[row.lift], tons: lift }] : []),
     { label: "Control systems", tons: controlTons(record) },
     { label: "Heat sinks", tons: sinks },
-    { label: "Armor", tons: record.armor.tons },
+    { label: "Armor", tons: armorTons ?? 0 },
     { label: "Turret", tons: turretTons(record, catalog) },
     { label: "Second turret", tons: extraTurretTons(record, catalog, "t2") },
     { label: "Chin turret", tons: extraTurretTons(record, catalog, "ch") },

@@ -153,6 +153,13 @@ describe("an OmniVehicle's Level Three panel (review 9 T13)", () => {
   });
 });
 
+describe("patchwork armor on the record sheet (review 9 T11)", () => {
+  it("says the tons of each type worked by location: 20 front points of ferro-fibrous at 17.92 a ton = 1.5 t, three sides of 15 standard at 16 a ton = 1 t each", () => {
+    render(<VehicleSheet record={unit({ levelThree: { patchwork: { f: "ferro-fibrous" } } })} catalog={catalog} />);
+    expect(document.body.textContent).toMatch(/Patchwork: Ferro-Fibrous 1.5 tons, Standard 3 tons/);
+  });
+});
+
 describe("reinforced structure and patchwork armor in the vehicle panel (review 9 T11)", () => {
   it("offers them at Level Three, sets the record's choice, and shows nothing of them at Level Two", async () => {
     const user = userEvent.setup();
@@ -160,9 +167,13 @@ describe("reinforced structure and patchwork armor in the vehicle panel (review 
     openEditor("t1");
     await byId("field-turret");
     await user.click(await byId("field-l3-reinforced"));
-    await user.click(await byId("field-l3-patch-reactive"));
+    await user.selectOptions(await byId("field-l3-patch-f"), "reactive");
     await waitFor(() => {
-      expect([(document.getElementById("field-l3-reinforced") as HTMLInputElement).checked, (document.getElementById("field-l3-patch-reactive") as HTMLInputElement).checked]).toEqual([true, true]);
+      expect([(document.getElementById("field-l3-reinforced") as HTMLInputElement).checked, (document.getElementById("field-l3-patch-f") as HTMLSelectElement).value, (document.getElementById("field-l3-patch-l") as HTMLSelectElement).value]).toEqual([true, "reactive", "standard"]);
+    });
+    // The armor weighs by location now: the tons field is worked out, not typed.
+    await waitFor(() => {
+      expect((document.getElementById("field-armor-tons") as HTMLInputElement).disabled).toBe(true);
     });
     cleanup();
     await save(unit({ turret: true }, "standard"));
