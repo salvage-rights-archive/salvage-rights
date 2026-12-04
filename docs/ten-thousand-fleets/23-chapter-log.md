@@ -7893,3 +7893,101 @@ split remains. The list stays at 44.
 
 **Not added.** The capture is body-only: it has no author's note, cast list, advertisement or reading-progress
 prompt. The chapter stops on the Autenrieth-Fujita invitation.
+
+## Chapter 141 — Invitations
+
+**The invitation.** Cassie catches Arc's arm before he can take the envelope; Jessica steps out of the crowd and
+takes both invitations in gloved hands. Regional Director Steytler identifies herself. Her cybernetic eyes, ringed
+silver and white, make Lyra suspect an Aristov Neuroptics custom job recording or streaming to an off-site backup.
+Steytler says she was sent to offer a few exclusive invitations before the general announcement.
+
+**The announcement.** Steytler tells the court that Ogden Autenrieth-Fujita the Second has married Evelyn
+Livingston-Baylies, heiress to Livingston-Baylies Manufacturing, and that their combined efforts will usher in a
+fourth generation of Singularity mechs. Cassie hears the claim as years of Singularity advantage, since the
+Imperium's own fourth-generation hardware is not ready for mass production. She objects to a tournament while the
+Na'xir assault continues. Steytler calls the publicity the point: the front has not reached Singularity space, so
+the Singularity can offer front-line fourth-generation mechs, provided it proves them. Jack Nakagami calls the
+event grandstanding and refuses to pull pilots from the front. Steytler says the sixty-four slots can be filled
+from the academy, ducal guards, retired soldiers, industry test pilots and the Interstellar Dueling Federation.
+
+**The prizes.** The purse is payable in imperial or Singularity credits. Second and third place receive a single
+fourth-generation mech system and the Singularity's retrofit expertise; the winner receives a DF-4 Erinyes fresh
+off the assembly line. Corel Van Itter asks whether the prize is a complete fourth-generation mech, and the ducal
+scions calculate what such a machine would do against their obsolete second-generation equipment. Steytler says
+the announcement, applications and redacted Erinyes specifications will be on Terra's world net within the hour.
+She hopes Cassie and Arc will enter, citing his victory in the duel on Chel.
+
+**Cressida.** Cressida arrives with a cluster of sycophants and a dress like cloud shot through with lightning. She
+has accepted an invitation and entered Commander Kirste Fjellner in her name, because her brother Bhaskar is on
+the front. She presses Cassie about duty, bridges to the Singularity, arms for the front and an alliance against
+the Na'xir, and offers to attend in Cassie's place if Cassie has better things to do. Cordelia arrives with a
+half-dozen guards, says the court is honored, promises a response after discussion, and ends the confrontation by
+moving everyone to the banquet hall.
+
+**Dinner.** Arc apologizes for not backing Cassie against Cressida; Cassie says he did well with Van Itter and
+observes that another man defending his territory changes the nobles' calculations. Arc calls himself her shield.
+Cassie puts the Singularity question off until after dinner, when Jessica's people have run the invitations
+through scanners. The family table includes Isla and Doctor Beckford, Célestin, and Uncle Archibald from Morena;
+the other end holds Cressida, Eris, Hataki and Fumiyo. Eris, three glasses in, teases Cassie about the romance and
+the duel; Altair warns her about the report on last night's outing at The Jungle, whose footage the lawyers mostly
+bought up. Cressida calls The Jungle a dive for maintenance workers and spacers. Arc calls the parents' tactics
+diversionary, and the evening ends.
+
+**The strategy session.** The family withdraws to the private sitting room where Cassie took her first steps and
+once knocked her head on the coffee table. Altair and Cordelia take one couch, Arc and Cassie another; Isla and
+Dowager Empress Beatrix take chairs. Beatrix has watched the reception on the security feed and calls this a
+strategy session she would not miss. Commander Seifert, head of the Imperial Guard, stands with Jessica and Lynn
+Clarke. He reports the invitations clean and genuine after checks for biological agents, surveillance equipment,
+poison, radioactive isotopes and nanites; they use paper from a tree native to Ranarsalr, optically variable inks
+and gold nanoparticles as markers.
+
+Cordelia wants the invitations refused. Altair says the war is the reason to consider them. Beatrix asks what the
+Imperium gains. Cassie says reputation, enough to justify Vidako over Luna. Arc says support and intelligence:
+Singularity ships, mechs, munitions or intelligence sharing against the Na'xir, and a chance for engineers to
+tear apart the prize Erinyes. Cordelia calls it a baited trap and remembers the Singularity's surprise attack,
+Wolf 1069 and its millions of dead. Beatrix says she and Seifert are the only ones in the room who lived through
+that war, then turns the question around: the Singularity has five systems, and the front is already practically
+the size of its territory, so an imperial victory is in its interest.
+
+Seifert's practical answer is the *Tarnhelm*, an Imperial Guard carrier, with a full complement of guard mechs,
+marines and escort ships pulled from the fleet into a full-strength carrier group. Beatrix notes that this would
+let them fight their way out. Altair adds intelligence agents, says he would talk that part over with Wik, and
+insists Cassie and Arc would not be in command: an officer he trusts would have final authority. Cassie says
+cadets are used to orders. Cordelia remains opposed. Altair ends the evening and tells Cassie he has sent for
+Doctor Sänger to review the mechs in the morning; Cassie calls it the part of the trip she has been waiting for.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The invitations** | Jessica intercepts, security scans, Ranarsalr paper and nanoparticle markers | `12-`, `22-` |
+| **The tournament** | Sixty-four slots, prizes, DF-4 Erinyes, world-net announcement | `06-`, `09-`, `11-` |
+| **The marriage** | Ogden and Evelyn Livingston-Baylies, fourth-generation push | `09-`, `11-`, `22-` |
+| **Cressida and Fjellner** | Cressida accepts, enters Fjellner, pressures Cassie | `22-` |
+| **The *Tarnhelm*** | Imperial Guard carrier and full carrier group | `12-` |
+| **Seifert** | Head of the guard, security review, escort plan | `12-`, `22-` |
+| **The dinner** | Eris, Hataki, Fumiyo, Uncle Archibald, The Jungle | `11-`, `22-` |
+| **The strategy session** | Beatrix, Cordelia, Altair, Arc, Isla | `22-` |
+| **Sänger** | Mech review next morning | `22-` |
+
+**Matched already, and left alone.** `11-` already had the Singularity, Shamballa and Lee Ascania rows; the sweep
+added the five-system estimate, the tournament terms, and the unplaced Uncle Archibald. `09-` already had
+Autenrieth-Fujita and Livingston-Baylies, including the DF-4; it now carries the ch. 141 marriage announcement. `12-` already had the Imperial Guard; it now carries Seifert and the *Tarnhelm*. `22-` already had
+Steytler, Cressida, Eris, Fumiyo, Hataki, Beatrix, Ogden, Evelyn, Sänger, Célestin, Isla and Beckford; the sweep
+added their ch. 141 detail and a Seifert row.
+
+**Spellings and names.** The chapter spells **Corel Van Itter** where ch. 140 uses **Carel**; the setting reference
+keeps Carel and the cast row records both. It also spells **Shamballa** where ch. 136's invitation has **Shambala**.
+**Uncle Archibald, from Morena** is not given a surname; the Lee Ascania row notes the possible match without
+merging them. This is the first chapter to name the **Interstellar Dueling Federation**.
+
+**Open, filed where the docs keep them.** No whole item closes. #27 is carried: Lynn Clarke is in the family
+strategy session with Seifert and Jessica, but still not assigned as Cassie's fourth. #43 is carried: Altair would
+talk to Wik about intelligence agents, but there is still no first-contact witness briefing. #12 and #13 are
+unchanged. The list remains at 44.
+
+**New question, unnumbered.** Is Uncle Archibald the same man as Colonel Archibald Lee Ascania, and does the
+Singularity's claimed fourth-generation production match what it can actually build? Neither is added to the
+numbered list.
+
+**Not added.** The capture is body-only: no author's note, cast list, advertisement or reading-progress prompt.

@@ -258,7 +258,10 @@ What the story establishes:
   before it is counted in worlds, which is what makes the press question about Wai's "entire fleet" land.
 - **Fourth-generation hardware.** The DF-4 Erinyes is the first fourth-generation mech mass-produced in either
   polity: Bladestorm MIRV warheads at 150 kt, an LB heavy ion rifle, RSiNC ablative armour (workbook; ch. 42, 59,
-  136). Autenrieth-Fujita also builds the YF-4 Megaera prototype (ch. 19).
+  136). Autenrieth-Fujita also builds the YF-4 Megaera prototype (ch. 19). Ch. 141 has Steytler market the DF-4 as
+  the prize in a sixty-four-slot tournament and claim Ogden's marriage to Evelyn Livingston-Baylies will usher in a
+  fourth generation of Singularity mechs; Cassie doubts the Imperium's own industry can mass-produce fourth-generation
+  hardware.
 - **AI and lace are ordinary.** Integrated AIs and neural lace are far more common than in the Imperium, which is
   where most of the Imperium's lace data comes from (ch. 65). Crews are smaller and machines decide more.
 - **It will not spend itself for the Imperium.** It recognises the Na'xir threat and intends to defend its own
