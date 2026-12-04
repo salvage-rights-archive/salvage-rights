@@ -7764,3 +7764,73 @@ him no name. The cast annotations ("Playing dress up off screen...", "In his man
 "I'm holding out for a hero...", "Confirmed lifelong bachelor.", "Drafted into being a sort of lady-in-waiting.",
 "Passing telepathic notes in class.", "The jerk who never bothers to introduce himself.") are left with the
 dramatis personae.
+
+## Chapter 139 — Hive Ships
+
+**The argument in the study.** Jack refuses the word "fucked" only in the sense of defeat: it is a god-damned mess,
+but the Imperium has not lost and it is not hopeless. It simply was not ready. An'cet says the Imperium was more
+prepared than the LeShaii; Altair takes the blame for expecting more time, and Wik says blame is not productive.
+
+**The hive ships.** Jack uses Altair's holo-projector to show half a dozen hive ships. Each is about fifty percent
+more massive than an Imperial carrier, roughly 300,000 t. Glowing veins power a spinal cannon with organic lenses;
+one shot punches through a destroyer's port armour at a rising angle and out the other side. The ships grow along
+the length of the cannon, which makes them powerful but poor at broadsides. Detachable nodules are drop pods full
+of warriors: the aerial breed launches first and survivors fly out of a wrecked pod, followed by standard infantry
+and the heavy assault breed. Each ship carries about a thousand warriors and two incubation chambers of 5,000
+fertilized eggs. The ship lands, becomes the core of a hive with its spinal cannon still pointed at orbit, and
+within forty-eight hours thousands of warriors hatch while workers begin terraforming. Ten ships went to Hav'eth:
+a hundred thousand warriors on the planet within two days.
+
+**The arithmetic.** Jack says the new marine expansion would only match the first wave at four worlds, while each
+incubation chamber adds 5,000 warriors every forty-three days. Altair means to ask the Senate for expansions at the
+Luna naval academy and the Morena marine academy, with Vidako-style mech training. Jack expects triple the pilot
+output in six years, perhaps five. Arc lays out the strategy before Jack can: hold three worlds with stalling
+forces, concentrate on the fourth, wipe it, then move to the next, accepting the cost on the held worlds while the
+new pilots train for the push to the Na'xir home world.
+
+**Biological warfare.** Arc suggests treating the Na'xir like silkworm pests: grasserie, flacherie and white
+muscardine all kill larvae, and the Na'xir have no immunity to diseases of worlds they have never visited. Jack asks
+whether he is serious and notes the conventions of war. Wik says they would need egg samples, but a larva is easier
+to kill than a warrior. Arc says he would never suggest it against humans, Toreans, Alu'kans or LeShaii; the Na'xir
+have never negotiated, and he asks whether they are sapient, make art or have individuals. Altair says someone in
+the hives is smart enough to build warp-capable ships, even if it is a queen; Jack says no queen has been seen.
+An'cet says the ships are not the Na'xir's invention, if the ancestors' texts can be believed. Altair cuts the
+question off: Arc is not cleared for that conversation. Then it is time to dress for the reception.
+
+**The reception.** Cassie has chosen a strapless dark-gray dress whose bodice looks like armour because it is
+armour, rated against BA-50 flechette fire. Arc tells her about Cordelia's speech and his biological-warfare
+suggestion; Cassie laughs, tells him not to suggest war crimes again tonight; the cast list nicknames him "War Crimes." Jessica
+and three other guards take them to the throne room, where Lord Chamberlain Laree Nightjar, a blue-green Torean,
+meets them, notes Arc's ribbon, tells them to breathe, and announces them: Princess Imperial Cascada Vega
+Sabran-Solaris, escorted by Cadet Third Class Arcturus Sandhurst. They step into the throne room.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Hive ships** | Mass, spinal cannon, drop pods, eggs, hatching and terraforming | `06-`, `11-` |
+| **The arithmetic** | 5,000 every 43 days, ten at Hav'eth, marine and pilot expansion | `11-`, `12-` |
+| **The strategy** | Three holding worlds, one clean sweep, then the next | `23-` |
+| **Biological warfare** | Larval diseases, egg samples, the conventions objection | `22-` |
+| **Altair and Wik** | Unpreparedness, intelligence failure, clearances | `22-` |
+| **An'cet** | The ships are not the Na'xir's invention | `22-` |
+| **The reception** | Armoured dress, Jessica's escort, Laree's announcement | `22-` |
+
+**Matched already, and left alone.** `06-threats.md` already had the hive-ship table from ch. 139, including mass,
+spinal cannon, landing, drop pods, Hav'eth, growth, terraforming and disease weakness. `07-equipment.md` already
+had the spinal cannon, destroyer, drop pod and hive-ship rows. `01-` and `02-` already had the 200,000 t carrier
+inference. Those are left as they stand.
+
+**New question, unnumbered.** If the Na'xir did not build the hive ships, who did? Altair explicitly puts a pin in
+it. The numbered list stays at 44.
+
+**Open, filed where the docs keep them.** No whole item closes. #43 advances: Wik is now in the emperor's war
+council, taking responsibility for the intelligence failure and suggesting egg samples, but there is still no
+briefing with the first-contact witnesses. The list remains at 44.
+
+**Not added.** The author's note (Patreon chapter 159, the new subscribers, the Discord, the mech-stat link, the
+Erinyes and Leviathan files, the silkworm-disease spelling and the Thanksgiving break), the advertisement and the
+reading-progress prompt. The cast annotations ("War Crimes.", "No war crimes! Bad!", "Not a war-time consigliere.",
+"Saw the bad times coming and signed up for protection.", "Not a fan of this particular math.", "Doing slightly
+more normal imperial guard things in this chapter.", "Peacock of Peacocks." and Wik's biological-warfare line) are
+left with the dramatis personae.
