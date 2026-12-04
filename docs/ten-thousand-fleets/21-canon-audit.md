@@ -8816,6 +8816,66 @@ cause and the state of their minds remain open. #12 and #13 are unchanged. The l
 **New questions, unnumbered.** Whether Cassie's digitigrade legs survive the simulations; what the Blood Hawk's
 actual loadout is; and what Sänger meant by "we" when he described the Kestrel's original design.
 
+## 119. Chapter 143 — Franken-Mech
+
+**What the chapter adds.**
+
+- **The Franken-Kestrel.** Sänger starts from a stock 80 t Kestrel: he needs a production base for the legs and
+  considers Culverin parts, a microgravity landing claw, or Natalie's proposal to strip the Culverin legs to
+  structure and artificial muscles. Arc chooses the stripped legs. The plan keeps the left arm's integrated naval
+  laser, adds a right hand for a handheld rail gun and plasma blade, retains the anti-missile turret behind the
+  head, and adds a plasma shield Iceni can toggle off in vacuum. The armour redesign is still to come.
+- **The authorization.** Sänger says Emperor Altair personally sent him a message to get Arc's mech into fighting
+  shape; if the Imperium's physics allow it, they will make it work, and if not they will kludge something together.
+- **The debriefing.** Arc, Iceni, Wik Void Skimmer, Monica Yarborough, Commander Seifert and Rear Admiral Bastari
+  meet in a therapist-like room on the Guard subbasement level. Wik and Yarborough run the intelligence debriefing;
+  Bastari represents fleet and Seifert the Guard.
+- **The memory pull.** Yarborough names the records: the Academy Hill arrival and Milla conversation on 13 August,
+  the 9 September infirmary visit, and everything from the Pinnacle Station catapult launch to the 11 October
+  jungle landing. Arc and Iceni consent; Iceni transfers the records. Bastari asks for the Kestrel's flight logs,
+  which Seifert says were already pulled.
+- **The carving.** Yarborough shows Arc a weathered carving of a roughly humanoid figure with two legs, two arms, a
+  symmetrical body and a head extending into a frill. Wik calls its identification with what C'rise killed a best
+  guess, refuses to give the entity's name, and says the incident is classified. Bastari objects to raising Arc's
+  clearance.
+- **The descent and beacon.** Arc recounts the first and second requests to descend after C'rise's drop pod was hit,
+  Goddard's eventual agreement, the communications blackout, the entity's psychic attack, the attack run that
+  disabled the stolen Tyros and the strike on Vogel's beacon. Wik says he would have preferred the beacon left
+  running and Vogel taken alive; Bastari defends Goddard's authority and the pilots' judgement.
+- **The restriction.** Wik says the entity's kind, the signal and the artifacts are above Arc's clearance, that
+  K2-155d is quarantined and no further expeditions will land, and that the Mount Tlāloqueh events are restricted
+  information. Arc may not discuss them with anyone who was not present without authorization.
+- **The open-list closure.** #43 closes: Intelligence's wants are itemized and Wik is identified as Director Void
+  Skimmer. The number is refilled with the carved humanoid's identity.
+
+**Where it went.**
+
+| Item | Where it went |
+| --- | --- |
+| The Franken-Kestrel plan | `07-`, `22-` |
+| The leg and arm choices | `07-`, `22-` |
+| The emperor's authorization | `22-` |
+| The debriefing and memory pull | `19-`, `22-` |
+| The carving | `11-`, `22-` |
+| The descent and beacon | `22-` |
+| The restriction and quarantine | `06-`, `11-`, `22-` |
+
+**Matched already, and left alone.** `11-` already had K2-155d, the Guard mech bay and the palace sub-basements;
+the quarantine and debriefing room are new. `06-` already had the entity from K2-155d; it now carries the quarantine.
+`07-` already had the Kestrel, Culverin, rail gun and plasma shield; the Franken-Kestrel is a new planned row.
+`19-` already had Iceni; it now carries the memory consent and transfer. `22-` already had Wik, Yarborough,
+Seifert, Sänger, Natalie and Arc; the sweep added their detail and a Bastari row.
+
+**The interstitial.** The capture contains a Royal Road anti-piracy line in the middle of the page. It is page
+chrome, not story text, and is not added.
+
+**What the sweep checked and corrected.** The chapter 142 refit sentences were changed from completed work to
+planned or offered work in `07-`, `09-`, `12-`, `21-`, `22-` and `23-` before this chapter was swept.
+
+**Open, filed where the docs keep them.** #43 closes and is refilled with the carved humanoid's identity; the list
+remains at 44. #27 is carried: Lynn is still a cadet and not Cassie's fourth. #4 and #33 are carried: the cause and
+the state of Milla's and Lucy's minds remain open. #12 and #13 are unchanged.
+
 **Open, and where it now lives.**
 
 1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
@@ -8920,6 +8980,6 @@ actual loadout is; and what Sänger meant by "we" when he described the Kestrel'
 42. Which account of K2-155d's end is right — ch. 93's self-nuclear war or ch. 130's enemy fleet — now that ch. 131
     names K2-155d? — `11-` §2 and §10 (new).
 
-43. What does Imperial Intelligence want from the first-contact witnesses at Auctoritas Station, and who is "Wik"? — ch. 133 has Yarborough say she is taking them for a briefing with the director of intelligence; ch. 135 puts **Director Void Skimmer** at the reception; ch. 139 puts him in the emperor's war council, taking responsibility for the intelligence failure and suggesting egg samples, but still gives no witness briefing — `11-` §10 (carried, advanced).
+43. What was the carved humanoid with the frill — is it the same being C'rise killed, and what does the frill signify? — ch. 143 shows the confiscated carving and has Intelligence call the match a best guess — `11-` §10 (new).
 
 44. What does the early end of the first semester and the remote work mean for the cadets' qualifications? — ch. 131 sets the terms; ch. 133 confirms the January return and a second ceremony, but not how the remote work or qualifications will run — `11-` §10; `12-` §8 (carried, advanced).
