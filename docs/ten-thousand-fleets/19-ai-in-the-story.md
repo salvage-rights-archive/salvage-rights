@@ -151,8 +151,8 @@ mechanism that blinds an AI to classified material can be used on it without war
 
 | AI | Paired with | First seen |
 | --- | --- | --- |
-| Iceni | Arcturus "Arc" Sandhurst | 20 |
-| Lyra | Cassie (Cascada Vega Sabran-Solaris) | 21 |
+| Iceni | Arcturus "Arc" Sandhurst; ch. 129 has it plot the 142.86-second descent, take the thrusters, identify the railgun fire, tag the machinery's parts as she identifies them and report the gravity-pulse signal | 20, 129 |
+| Lyra | Cassie (Cascada Vega Sabran-Solaris); ch. 129 relays her gravity-shielding hypothesis to Arc through Iceni | 21, 129 |
 | Amarok | Commandant Amelia Raab Marlowe; ch. 128 has it in the Revenant Wolf as she kills the cornibus and is dropped by the scream | 101, 128 |
 | Aegis | Jessica Morrow, Imperial Guard and first named on the page in ch. 81, where Cassie hears it as Aegis records the Radecki meeting at Jessica's command — two copies of the conversation, one per AI Ch. 98 gives it a working voice beside her: it supplies the fact she has forgotten ("That is correct", "covering for Jessica's lapse in memory"), predicts her principal ("Cassie is going to hate you for this answer"), and argues the detail should have been issued better kit — "every member of this detail would have been given neural lace and an artificial intelligence before we even got to the system" — with the promise to Clarke that she will have "someone to talk to when Clarke gets through Hard Burn". Ch. 121 is Aegis in the armour: it runs diagnostics on the **Aachen Bionics v5.3** exosuit (battery at ninety-nine percent), is hooked into Jessica's flechette pistol and can adjust the force of her powered systems, and calculates that it could jump her onto a single-storey roof without breaking bones. It also asks why she has not found a way to get rid of Doctor Emonstone too, and Jessica's private answer is that Isla has no security until she and Orion are married.| 81, 121, 98 |
 | Egeria | Ogden Autenrieth-Fujita the Second | 19 |

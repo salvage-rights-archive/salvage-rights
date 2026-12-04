@@ -7080,3 +7080,78 @@ the dramatis personae's annotations — "Having a bit of a William Munny moment 
 Amarok", "Does not have pleasant childhood memories. At all. AI: Whisper", "Not having the best day. AI: Oya",
 "Just out of range.", "Making a big boom.", "100% was about to smush a human with that club.", "Having a big damn
 hero moment."
+
+## Chapter 129 — Strafing Run
+
+11 October 2848, low orbit over Vidako and then the lake. Arc, Vee and Goddard take three Kestrels down from the
+von Kármán line, strafe the summit, destroy the transmitter after it has already sent its signal, and splash down;
+C'rise is still fighting the mind when the wing leaves. The chapter is the same morning as ch. 128, from orbit and
+then from the air.
+
+**Permission and descent.** Arc asks permission to return fire the moment C'rise's drop pod comes apart, and Goddard
+refuses: a Kestrel cannot shoot a hundred kilometres through atmosphere, and at full burn it has "seven, maybe eight
+minutes at most" of fuel for atmospheric work, not enough for more than a couple of passes before a crash-landing.
+Arc argues that two minutes is a long time, and that being out of position could cost people. Goddard finally agrees,
+and the three Kestrels drop. Pika, on a Leviathan patrol around Pinnacle, has a dozen intercontinental missiles with
+an eight-thousand-kilometre range ready, but is told not to fire without orders; the wing knows the battle would
+already have to be lost before anyone called missiles onto friendly pilots.
+
+**The entry.** Iceni gives the descent from orbit to the summit as **142.86 seconds** — "two minutes" in Arc's
+rounding. The Kestrels enter on their ablative tiles, the external surface passes **1,600 C** while the cockpit stays
+at **21 C**, and the plasma sheath cuts optical sensors and direct comms until they come out **less than thirty-five
+kilometres up**. The first thing Arc hears on the open channel is Marlowe, Rain, Cassie and the rest screaming under
+the psychic attack. C'rise tells him not to get close, because she does not know the mind's range, and asks him to
+take out the Tyros and the machinery instead.
+
+**The firing pass.** Goddard takes the wing around at **14.9 kilometres**, inside the heavy lasers' reach and outside
+whatever the entity can touch. Arc puts one laser through the hip and one through the torso of the Tyro rising over
+the fallen Lady Ren; Ana's railgun has already spun it and torn an arm off, and Iceni reads the Culverin as far
+enough from the mind's range to act. A third beam, which Arc thinks is Vee's, takes the machine's head. The Tyro
+ejects — Arc sees the seat and parachute — and Goddard reports the other target down.
+
+**The signal and Vogel.** On the second pass the wing fires on the machinery at the summit. Before the six beams wipe
+it off the rock, Iceni reports "Communications signal sent": the transmitter has released an encoded gravity-pulse,
+and Iceni has no record of anything like it that she can access. Goddard orders it destroyed anyway — "No one gets to reply" — and
+the tower is gone. Amity Vogel, who was working the machine an instant before, is gone with it. Arc has just enough
+time to register that she is the first person he has ever killed before C'rise tells him to leave.
+
+**Splashdown.** The wing makes for the lake. A Kestrel is not built for atmospheric flight; below **300 km/h** it
+drops, and the three machines touch the water at **288 km/h**. Arc skips across the surface, settles half-submerged
+near the east end of the long lake, and climbs out onto the armour. Vee and Goddard are down in one piece. From the
+shore, Arc turns toward Mount Tlāloqueh and waits on C'rise.
+
+The chapter also has Goddard call the force on the mountain "two full squads of mechs down there now", which reads
+as eight by the four-machine squad standard and sits against the seven named machines; the counts remain.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Three Kestrels descend** | Goddard, Arc and Vee leave orbit; Pika stays on Leviathan patrol | `12-`; `22-` |
+| **Atmospheric limits** | 7–8 minutes at full burn; 1,600 C outside, 21 C cockpit; 300 km/h floor; 288 km/h splashdown | `07-` §2 |
+| **Heavy lasers** | 8.5 tons each, double a rifle's power, firing at 14.9 km | `07-` §2 |
+| **Ana's shot** | Railgun spins the Tyro and tears an arm off | `22-`; `11-` |
+| **Both Tyros destroyed** | One ejection seat seen; the other target down | `22-`; `11-` |
+| **The gravity-pulse** | "Communications signal sent"; encoded gravity-pulse before the tower is destroyed | `06-`; `11-` |
+| **Vogel killed** | Nothing left where she stood; Arc's first kill | `11-`; `22-`; `06-` |
+| **C'rise still fighting** | Tells Arc to leave; "When I win…" | `22-`; `11-` |
+| **Splashdown** | Three Kestrels down in the lake; Arc climbs out | `12-`; `22-` |
+| **The two-squad count** | Goddard's "two full squads" against seven named machines | `12-` §8 |
+
+**Matched already, and left alone.** The Kestrel's 80 t, ablative tiles and fixed heavy lasers (`07-` §2, chs 1,
+120); Goshawk Wing and its four-machine establishment (`12-` §3, ch. 120); Pika's Leviathan (`12-` §3, ch. 112);
+Iceni's sensor and plotting work (`19-`, chs 20, 88, 102); Goddard's rank and instruction (`22-`, chs 117–120);
+C'rise's Pulsar and psi-rifle (`22-`, chs 73, 112); the lake as the academy's long-standing campsite (`12-` §6).
+
+**Open, filed where the docs keep them.** Who received the encoded gravity-pulse, and what did it trigger (`11-` §10,
+new)? Did either stolen-Tyro pilot survive the strafing run — one ejection seat is seen, neither pilot is confirmed
+(`11-` §10, advanced)? Does C'rise's pushback break the attack, and what happened to Marlowe, Rain, Abioye, Vijay
+and Charlotte on the ground (`11-` §10, carried)? Whether Milla and Lucy were in control, and whether either was
+taken alive (`11-` §10, carried). Whether the cordon had eight 'Mechs or seven (`12-` §8, carried).
+
+**Not added.** The author's note (chapter 148 on Patreon, the twenty-chapter lead, the Discord, the mech-stat link,
+the two new volume-four mech files in the spreadsheet, the reflection on character deaths, and the note that orbital
+mechanics were adjusted after reader feedback), the advertisement, and the dramatis personae's annotations — "Idle
+thoughts on expanding the mech program, at the beginning of this chapter. Any landing you can walk away from…",
+"Tried to give Milla the chance to surrender…", "...but I could drop an ICBM from orbit...", "So, so put upon.",
+"Only one left on the ground capable of calling the play.", "Has a broken volume."

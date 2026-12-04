@@ -219,6 +219,8 @@ The story's horror, and the one enemy that cannot be fought with guns. Ch. 124 i
 
 - **Ch. 128 is the attack from inside six minds:** Marlowe, Rain, Abioye, Vijay and Charlotte all go down, the chapter calls the thing a "cold, dark, hateful mind", and C'rise alone pushes back against the "million mines screaming out at once" and stands her Pulsar up. It also says the menace "had already killed Nara Seung".
 
+- **Ch. 129 is the fight from orbit:** Iceni passes Lyra's working hypothesis that something is manipulating gravity to bend light around a kind of shield, and the transmitter sends an encoded gravity-pulse before the Kestrel wing destroys it. Vogel is killed in the same pass; no recipient or reply is shown.
+
 **External note (Discord, 10 June 2026):** the author counted "about seven villains" at that point, all but one already mentioned; the chapter list still supplies the identities.
 
 For the table this is not a unit. It is a scenario: a mind in a place, with a psychic attack, a gravity effect, and
