@@ -5592,3 +5592,82 @@ Catalina, Captain and Commandant of the academy, Ace pilot of the Revenant Wolf.
 AI: Amarok", "Loves her ghost husband. Will do anything for her ghost husband. Totally and completely sane.",
 "Immediately calls in reinforcements. AI: Aegis", "Currently in quarantine and quite frightened.", "In over her
 head.", "Running into language difficulties."
+
+## Chapter 112 — Contingencies
+
+9 September 2848, the girls' room in Tycho Hall and then the jungle south of the city. The evening after the ghost:
+Arc flat on his back with his head on Cassie's thigh, Vee swinging her legs off the top bunk, Rain beneath Cassie's,
+Pika spread across a desk chair, and one imperial guard outside the door because Cassie talked the other into watching
+the foyer instead of a corridor several dozen cadets need for the bathroom. C'rise comes in before curfew with the
+report: the mind was gone, Vogel knew something, and Vogel said it was her husband.
+
+**The argument.** Vee wants to know whether it could be sentient bacteria; Rain does not see how anything that small
+could think. Cassie raises a **psychic amalgamation** — the refugee camp outside Macapá — and C'rise answers with the
+rule: it can happen, but only from a species that is already psychic and only with a great many LeShaii, and the
+K2-155d expedition was neither. What is left is a species she has never met, or one nobody knows about. Arc's "Those
+aren't real" is about warp ghosts. Cassie's own answer she cannot say aloud: she knows of one more species, the
+**Jendai**, whose **Guild Representative Chasach** sits on Auctoritas Station, and whose people "have been building
+gates since before humans had the steam engine" — and she is the only person in the room cleared to know they exist.
+She tells Arc only that she wishes she could ask "a certain someone", and that they can when she visits her family on
+Terra between semesters.
+
+**The plan.** Arc lays it out because it is the only thing anyone can do: everyone but C'rise qualifies on something
+heavier than a Tyro, and the friends split by where they will be. Pika takes the **Leviathan** he actually wants
+rather than a Culverin chosen for the emergency; Vee takes a **Kestrel**; Rain an **Outrider**; C'rise keeps the
+**Pulsar**, with the plan that she practises pushing emotion through it on patrols, against a cornibus if need be.
+The rifle, she explains, uses **resonating crystals** rather than lenses and its beam is "a carrier for psychic
+disruption" that should stun any sentient being. The emergency plan is therefore to get C'rise to her machine, fall in
+around her, and keep a psychic thread off her while she fights it. Vee: "Is it weird that it actually makes me feel
+better to have a backup plan?" Pika: "I'd rather have it and not need it." Cassie's part is the morning's
+qualification, which she expects to be a few targets and a quarry circuit — and Arc coughs.
+
+**The test.** Libby has "pulled a fast one": the machine is **Lady Ren**, Cassie's own refit, not a Tyro, and the
+hunters know her waypoint. She runs the trail at a touch under twenty-eight kilometres an hour, wondering what the
+Revenant Wolf's digitigrade legs would do for her, and is warned by Lyra in time — "Artillery shells, coming in!" —
+to throw the machine sideways before three fountains of earth and green paint and a fourth that turns a tree into
+splinters. The plasma shield comes on by itself. She answers with the whole load: **twenty-eight** short-range
+missiles in one volley, pods ejected, dummy **MIRV** shells splitting into more than a hundred descending threats, and
+four 'Mechs cannot shoot them all down. At the crest: two Outriders, a Tyro, and **Marlowe's Revenant Wolf**. Karisa
+Lynstan-Hanigata loses an arm and her rifle to the bombardment and draws a plasma blade one-handed; Kekoa complains
+that the test is supposed to be without damage; Cassie puts both scouts down, kicks through one Outrider's head,
+slices three fingers off the other's claws, lands on a fallen machine's legs rather than its cockpit, stabs the Tyro
+and then bisects it at the waist. Three down, and Marlowe draws a blade and flexes her claws: "Now, show me what
+you've learned at fencing club." The two machines clash under the tree, and the chapter ends there.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The Jendai** | A species Cassie cannot discuss; Chasach; the gates | `11-` §1, §10 |
+| **The contingency plan** | Two squads, and C'rise as the weapon | `12-` §3 |
+| **The mech choices** | Kestrel, Leviathan, Outrider, Pulsar | `22-` |
+| **The psi-rifle** | Resonating crystals, a psychic carrier, stun | `22-` |
+| **Lady Ren's pilot** | Cassie, in her own refit | `12-` §6, §7 |
+| **Cassie's test** | Four hunters, one volley, three down | `12-` §6 |
+| **The 28 missiles** | One volley, dummy MIRV, pods ejected | `07-` §2 |
+| **The plasma shield** | Switched on automatically | `07-` §2 |
+| **The Revenant Wolf** | Torso lasers, blade, claws, digitigrade legs | `07-` §2 |
+| **Karisa and Kekoa** | The two instructors in the hunt | `22-` |
+| **Lyra's warning** | "Artillery shells, coming in!" | `19-` §4 |
+| **Chasach** | Cassie's guess ties him to the Jendai | `22-` |
+| **The commentary row** | It called Lady Ren Marlowe's | `10-`, corrected |
+
+**Matched already, and left alone.** The psi-rifle as a stun weapon and the Pulsar's crystal technology
+(`07-` §1, `species/leshii.md`, chs. 100, 102); the plasma shield's battery cost (`07-` §2, chs. 73, 103); Lady Ren
+as Cassie's Sabran refit (`12-` §6, §7, chs. 61, 85); the 127 mm quad as the Culverin's and the Revenant Wolf's mount
+(`07-` §2, `12-` §7); Marlowe's AI **Amarok** and Cassie's **Lyra** (`11-` §7, `19-` §6); death root and the tree
+cat in the jungle (`13-`, chs. 71, 100); the "no damage" expectation at a test (`12-` §6, ch. 109); Jessica's detail
+and the code name (`12-` §4, ch. 111).
+
+**Open, filed where the docs keep them.** Who the Jendai are, and whether the mind was one of them (`11-` §10, new).
+What the fourth mind was (`11-` §10, carried). What became of Daniel Brantly (`11-` §10, carried). What Milla caught
+(`11-` §10, carried). Whether Britta Lange is a spy (`11-` §10, carried). How many hunters there were (`12-` §8,
+carried). Whether Cui Jia stays (`12-` §8, carried).
+
+**Not added.** The author's note (the welcome to Quentin Cameron and Raven, Patreon at chapter 132, the Discord, the
+mech-stat link, the note that Marlowe chose to push Cassie and that Libby unfairly gets the blame, and the last
+chapter of volume three), the advertisement, the page furniture, and the dramatis personae's annotations — "Making
+backup plans. AI: Iceni", "Knows of one more alien race, and can't say it out loud. AI: Lyra", "Very much enjoying
+herself. AI: Amarok", "Losing badly.", "An Alu'kan officer serving as part of the academy staff. Recruited for an
+all-star squad, here.", "Has chosen the largest mech he could.", "Camo, here we come. AI: Whisper", "Needs to meet
+more alien races!", "Might need to paint her Kestrel red. To make it go faster."

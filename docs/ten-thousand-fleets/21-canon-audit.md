@@ -4304,3 +4304,110 @@ language problem the chapter's own subject.
 21. Can death root crush a sealed 'Mech — `06-` §8 (carried).
 
 22. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+## 88. Chapter 112 (Contingencies), checked
+
+**What the chapter adds.** The first plan anyone makes against a mind without a body, and the first time the friends'
+machines are chosen on the page. It also settles a question that has been carried since ch. 103 — who flies **Lady
+Ren** — by putting Cassie in her own refit for the qualification, and it opens a new species: the **Jendai**, known
+only from Cassie's interior monologue and explicitly beyond the clearance of everyone else in the room. Cassie's test
+is the second half, run against four hunters including two instructors.
+
+**Where each claim sits.**
+
+1. **Lady Ren's ownership** (`12-` §6, Hangar 417 row; `12-` §8, question removed; `11-` §6, corrected; `10-`,
+   corrected). Cassie calls the machine "my mech", Libby puts her in it for the test, and Marlowe is in the Revenant
+   Wolf. The open bullet in `12-` §8 is deleted rather than carried, and the two documents that had it as Marlowe's
+   are corrected.
+
+2. **The Jendai** (`11-` §1, new row; `11-` §10, new open). Cassie's private reasoning, Chasach, the gates older than
+   the steam engine, and the clearance that stops her saying it aloud. `22-` carries the same material in her row and
+   in Chasach's, marked as her inference.
+
+3. **The contingency squads** (`12-` §3, new row). The two halves, the four machine choices, and the role chosen for
+   C'rise, recorded as a plan rather than a formation.
+
+4. **The second test** (`12-` §6, new row). The machine, the four hunters, the missile volley, the three kills and the
+   duel that the chapter stops in the middle of.
+
+5. **The loadout** (`07-` §2). Twenty-eight missiles and dummy MIRV shells, the shield's automatic activation, and
+   the Revenant Wolf's lasers, blade, claws and digitigrade legs.
+
+6. **The psi-rifle** (`22-`). C'rise's own account of the resonating crystals and the psychic carrier, which the
+   equipment doc already records from ch. 112's first-build citation.
+
+**What the sweep checked and corrected.**
+
+1. **Lady Ren is Cassie's, and three documents said otherwise.** `11-` §6 called her Marlowe's heavy "at ch. 112";
+   `12-` §8 carried the ownership open, with the note that ch. 112 was not yet swept; `10-`'s commentary row called
+   her Marlowe's machine. Ch. 112 has Cassie flying her and Marlowe in the Revenant Wolf, so the reference is
+   corrected, the open bullet is removed, and the commentary row is marked as a reader's slip rather than silently
+   rewritten.
+
+2. **The 127 mm quad is not assigned.** Lyra starts to identify the mount and Cassie cuts her off with "I know". The
+   record's only quad-127 machines are the Culverin and the Revenant Wolf, and the Wolf is on the hill, so the
+   artillery is most likely the commandant's — recorded as the reading, not as a statement.
+
+3. **The date is the chapter's opening, not the test's.** Ch. 112 carries 9 September and closes on a morning its own
+   dialogue places the day after; ch. 108 scheduled Cassie for Thursday the 10th. The row says the chapter opens on
+   the 9th and runs into the 10th, and no contradiction is recorded.
+
+4. **The Jendai are Cassie's knowledge, not the narrator's.** Everything about them is interior monologue, including
+   the guess that the mind could be one; the docs mark the guess and do not treat Chasach's species as confirmed
+   beyond it.
+
+5. **The amalgamation is ruled out on the page.** C'rise's rule is that it takes many LeShaii and a species already
+   psychic, and the K2-155d expedition was neither, so no open question is filed for it; `species/leshii.md` already
+   carries the rule from ch. 112.
+
+6. **"Libby pulled a fast one" is the machine swap, not a new test.** The trial is ch. 108's; what changed is that
+   Cassie runs it in Lady Ren instead of a Tyro, and the row says so rather than describing a second kind of test.
+
+7. **The psi-rifle's claims are C'rise's.** "Should temporarily stun" is her expectation, not a demonstrated result,
+   and the cast row and audit keep the modal.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (new).
+
+2. What the fourth mind on infirmary sub-level two was — `11-` §10 (carried).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash spreading across her face — `11-` §10 (carried, updated).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+7. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+8. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+9. Whether Cui Jia stays — `12-` §8 (carried, advanced).
+
+10. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+11. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+12. Whose navy fields a Riptide — `06-` §8 (carried).
+
+13. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+14. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+15. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+16. How many Culverin pilots exist — `07-` §9 (carried).
+
+17. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+18. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+19. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+20. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+21. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+22. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
