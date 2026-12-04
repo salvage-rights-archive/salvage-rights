@@ -7533,3 +7533,60 @@ prompt, and the dramatis personae's annotations — "Super nervous.", "Hands app
 be taking this trip with his girlfriend.", "Very organized.", "Bringing everyone down!", "Summarily kicked out of
 his cabin.", "Drafting her friends into service for the duration of the voyage.", and "Ironically, has spent more time
 on humanity's homeworld than Arc has."
+
+## Chapter 135 — Homecoming
+
+**The docks, 18 October.** The *Spur Wing* is docked at **Auctoritas Station** three and a half days after the Mars
+gate. Cassie sits at the captain's desk, seven inches of hair and a cadet's cap to manage, while Arc polishes both
+their shoes. **Isla Emonstone** arrives with a makeup case and a thermochromic dress; she has been minding **Lucy
+Dwyer** and **Milla Cieszyński**, both in medically induced comas, and says the *Spur Wing* was never set up to keep
+patients under that long. The infection is bacterial, Donovan has a theory about taking it off the planet, and he is
+packing them for transport off the ship.
+
+**The departure list.** Cassie, Arc and Isla go first, with C'rise, Commandant Marlowe and the imperial guard. Jessica,
+Lynn Clarke, Eshika Kana and Kaia Hallik are the detail: Jessica and Lynn in front, Eshika and Kaia behind. Natalie,
+Diane and Bill will slip out in the second wave while Donovan oversees the patient transfer. Marlowe waits at the
+docking collar in dress uniform, ribbons, a crutch and a cast; **Monica Yarborough** is nowhere to be seen.
+
+**The walk out.** The airlock opens onto a media cordon. Forty imperial guards in exosuits hold flechette rifles, with
+four black, gold-and-purple **Janissary** mechs, two to each side, and the press shout through the noise: why Cassie
+is home mid-semester, whether she will testify in the impeachment, whether Arc is here for another duel. Cassie walks
+on Arc's arm; he is trembling, but he does not hesitate.
+
+**The reception.** Emperor **Altair** and Empress **Cordelia** wait with a reception committee: Admiral **Jack
+Nakagami**, Director **Wik Void Skimmer**, Senators **An'cet**, **U'ilani** and **Dorotea Catalina**, **Graham
+Emonstone**, Colonel **Archibald Lee Ascania** and **Célestin Sabran**. The Al-Jahalins, Cardonas, Kataris and Taiwos
+send no one, and Cassie finds the complete absence remarkable. She introduces Arc; he salutes as "Cadet Third Class
+Sandhurst," and the empress looks at him like a bird of prey. The emperor greets Marlowe as "Captain Raab" and
+"Commandant Marlowe," recalls her award ceremony after the Senja's Kuiper Belt pirates, welcomes the Revenant Wolf
+back to Terra, and helps her toward the grav-cars for the cameras.
+
+**The lead car.** Cassie and Arc ride with her parents. Behind the tinted windows Emperor Altair puts the imperial
+manner aside, leans forward, and tells Arc it is high time they got to know one another.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The homecoming** | *Spur Wing* docks at Auctoritas, 18 October; three and a half days from Mars | `11-`; `23-` |
+| **The patients** | Lucy Dwyer and Milla Cieszyński in medically induced comas; bacterial infection; transfer off the ship | `22-` |
+| **The departure** | Cassie, Arc, Isla, C'rise, Marlowe and the guard detail; Natalie, Diane and Bill in the second wave | `22-` |
+| **The reception** | Forty guards, four Janissaries, the emperor and empress, loyalists and family | `11-`; `22-` |
+| **The absent houses** | Al-Jahalins, Cardonas, Kataris and Taiwos send no one | `11-` |
+| **Arc meets the parents** | Salute, introduction, the empress's attention | `22-` |
+| **Marlowe** | "Captain Raab," "Commandant Marlowe," the Revenant Wolf, Senja's Kuiper Belt | `11-`; `22-` |
+| **The grav-car** | Emperor drops the royal manner and asks to know Arc | `22-` |
+
+**Matched already, and left alone.** Terra and Auctoritas (`11-`, chs 18, 25, 64, 134); Marlowe's Senja campaign
+(`11-`, ch. 87); An'cet (`22-`, chs 86, 88); Isla (`22-`, chs 86, 115, 125, 133); Milla and Lucy (`22-`, chs 111–131);
+Jessica and Lynn (`22-`, chs 124, 133, 134).
+
+**Open, filed where the docs keep them.** Ch. 135 closes the Terra item's family meeting: the emperor and empress are
+waiting at the dock and Cassie introduces Arc. The slot is refilled by the absent uncommitted houses; what Milla
+caught, Lynn's place in the detail, Jessica's and Jastrow's injuries, the patients' minds, and Imperial Intelligence's
+questions all advance; the remote-work item carries. The open list remains at 44.
+
+**Not added.** The author's note's Patreon and Discord business, the mech-stat link, the advertisement and the
+reading-progress prompt; its line that this is the first of four sections is recorded here. The cast annotations
+("Panicking.", "Home.", "The shotgun is figurative.", "Looking like she's ready to hide a body.") are left with the
+dramatis personae.
