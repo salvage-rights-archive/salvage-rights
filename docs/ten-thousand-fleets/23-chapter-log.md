@@ -5749,6 +5749,71 @@ brick. AI: Aegis", "This march is basically routine for him, at this point.", "S
 socks.", "Would prefer not to encounter the giant lizards.", "Determined not to get stung by a zombie fly this
 time.", "Quietly acquired a girlfriend."
 
+## Chapter 114 — Barrage
+
+15 September 2848, the jungle southeast of San Teodoro and the lake beyond it. On the second day of the field march, with Arc and
+Cassie woken by alarms their AIs timed to the minute, the morning report in Kekoa's tent, two cadets caught trying to
+get into the field infirmary overnight and put on latrine detail, and the mechs green under Jastrow's senior techs.
+
+**The mother and her young.** Jessica's Outrider has been tracking the three spiked terrors all night, and by lunch
+they have turned towards the column and are four kilometres out. Arc's answer is a bombardment rather than a fight:
+Jessica tags them, Cassie fires **ten** short-range missiles — "half of each pod, I think… That way it won't throw off
+my balance" — and the launch is the old Terran ace's "Fox two". Three confirmed kills, and Kekoa turns it into the
+mole rats' demonstration: "that, ladies and gentlemen, is how an efficient squad eliminates a target."
+
+**The flamethrower.** A swarm of zombie flies hits the left flank, and the gun on the Janissary's left arm does what
+lasers and autocannons cannot. Arc keeps it pointed away from the cadets walking behind the machine: "What they could
+not handle was a flamethrower to the face."
+
+**The lake.** A week camped at the lake Hard Burn has been walking towards: swimming lessons for cadets who have never
+been in water, and Kekoa using every day to try out squad leaders — **seven** water runs, a leatherback hunt for fresh
+meat, recovery of supply drops stashed across the lake, and an escort for a simulated Saker crash. Arc puts **Cui Jia**
+forward, Cassie puts **Indira Katari**, and Kekoa says he will watch them both. Every test is debriefed with the whole
+squad at dinner: "You're all going to be officers."
+
+**The mole rats.** The week puts names to more of them. **Kai Agatsuma**, from Nightside City on Mikaboshi, is up
+before anyone else for pushups, squats and stretches. **Eira Kyffin**, from Terra, has the kind of charisma that makes
+a water run go off without a hitch because people follow her. **Lynn Clarke** opens Jessica's sensor suite one night
+and gets three percent more range out of it, to Chief Jastrow's exasperation.
+
+**The return.** Two weeks after they left Academy Hill the column walks back through south San Teodoro with the roads
+closed and the schoolchildren cheering from the rooftops, and Marlowe and Seung are waiting on the tarmac. Jessica's
+news from the rest of the detail: **Doctor Donovan Beckford** arrived from Proxima Virginis four days ago, with his
+resident — Cassie's "future sister-in-law".
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The ten-missile flight** | Half of each pod, "Fox two", thirty-six klicks | `07-` §2 |
+| **The cornibus hunt** | A mother and two young, three kills | `13-` |
+| **The flamethrower** | Zombie flies on the march | `07-` §2, `13-` |
+| **Hard Burn in the field** | Two weeks, the lake, seven try-outs | `12-` §6 |
+| **Targe Squad's field work** | Squad-leader tests and nightly debriefs | `12-` §3 |
+| **The merit total** | 547, from 140 + 220 + 157 | `22-`, Arc |
+| **Agatsuma and Kyffin** | Two more mole rats | `22-` |
+| **Cui Jia and Katari** | Squad-leader candidates | `22-` |
+| **Nane and Soares** | Latrine detail and swimming | `22-` |
+| **Lynn Clarke** | Three percent more sensor range | `22-` |
+| **Beckford and his resident** | Arrived four days before the return | `11-` §10, `22-` |
+
+**Matched already, and left alone.** Spiked terrors and how they are hunted (`13-`, chs 11, 39); zombie flies and the
+flamethrower against them (`13-`, `07-`, chs 39, 95); Jessica's Outrider and its sensors (`12-`, chs 36–37); Kekoa's
+Hard Burn (`12-`, chs 4, 8); the jungle expedition that ends Hard Burn (`12-`, ch. 12); Jastrow and the tech crews
+(`22-`, chs 21, 61).
+
+**Open, filed where the docs keep them.** Whether Cui Jia stays (`12-` §8, carried, advanced by Kekoa's interest). Who
+Terra sends, and whether Cassie leaves (`11-` §10, carried, advanced by Beckford's arrival). Who Orion's fiancée is
+(`11-` §10, new). The rest of the carried list is in `21-` §90.
+
+**Not added.** The author's note (Patreon at chapter 134, the Discord, the mech-stat link, the note about bringing a
+character back from the end of volume two and giving Arc a squad command that was not an absolute mess), the
+advertisement for *Timmy and Splodge in an Upside Up World*, the page furniture, and the dramatis personae's
+annotations — "Enjoying his flamethrower. AI: Iceni", "About to meet her brother's fiance! AI: Lyra", "Constantly
+stuck being the adult. AI: Aegis", "Actually training Arc & co as much as he is the Mole Rats :)", "May have overcome
+some trauma, here.", "Understands the simple truth that her class is the best that ever came through the academy. Also
+is modest."
+
 ## Chapter 115 — Donovan Beckford
 
 27 September 2848, Academy Hill and the officers' club. Targe Squad's morning is over — the mole rats dismissed, the

@@ -4514,6 +4514,113 @@ that shares the jungle with the column.
 
 22. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
 
+## 90. Chapter 114 (Barrage), checked
+
+**What the chapter adds.** Hard Burn's field phase as a course in command rather than a march: Kekoa's seven
+squad-leader try-outs at the lake, a nightly debrief for the whole squad, and a live-fire demonstration that is
+deliberately wasteful because the mole rats have never watched a bombardment be called. It puts names to two more of
+them, advances the Cui Jia question, and brings **Doctor Donovan Beckford** into the story's timeline four days before
+the column returns, with the resident Jessica identifies as Cassie's future sister-in-law.
+
+**Where each claim sits.**
+
+1. **The ten-missile flight** (`07-` §2, missile pods). Half of each pod, the thirty-six-kilometre reach, "Fox two",
+   and the coordinates read out and read back.
+
+2. **The cornibus hunt** (`13-`). A mother and two young at four kilometres, killed by the flight, three confirmed.
+
+3. **The flamethrower** (`07-` §2; `13-`, zombie flies). The mounted gun against a swarm, kept away from the cadets.
+
+4. **Hard Burn in the field** (`12-` §6, new row). The march, the lake, seven try-outs, the return.
+
+5. **Targe Squad's field work** (`12-` §3). The same material from the squad's side, with the names put forward for
+   squad leader.
+
+6. **The merit total** (`22-`, Arc). 140 from this, 220 from the second semester, 157 after the hearing, 547 stated.
+
+7. **The mole rats** (`22-`, Agatsuma and Kyffin new rows). Nightside City, Terra, the water run, the work ethic.
+
+8. **The return and Beckford** (`11-` §10; `22-`, Jessica and Kekoa). The arrival, the resident, the family question.
+
+**What the sweep checked and corrected.**
+
+1. **The merit arithmetic does not close.** Ch. 114's own components are 140 + 220 + 157 = **517**, and the text says
+   "Five-hundred and forty-seven". The figure is recorded as stated, with the sum noted here, and no rule is built on
+   it.
+
+2. **The missile pods row already cited ch. 114 from the initial build and carried no text.** The sweep filled the
+   citation rather than leaving the bare number.
+
+3. **The flamethrower row already cited ch. 113 from a sibling pass.** Ch. 114's use is added without repeating 113's
+   material.
+
+4. **The date is consistent, not contradictory.** The chapter is stamped 15 September 2848, the day after ch. 113's 14 September start, and ends "two weeks
+   after they'd left Academy Hill"; ch. 115 is stamped 27 September, which two weeks counted inclusively from the
+   14th reaches. Recorded, not corrected.
+
+5. **The cornibus hunt adds description, not rules.** The spiked terror's statline is untouched; the doc records the
+   hunt and the three kills.
+
+6. **Cui Jia is advanced, not settled.** Kekoa says he will watch her; nothing in the chapter says whether she stays.
+
+7. **The fiancée is unnamed.** Ch. 114 gives only "future sister-in-law" and Beckford's resident; the identification
+   with Cressida is explicitly not made, in `11-` §10 or anywhere else.
+
+8. **No apparatus leaked into the body.** The Patreon and Discord blocks, the advertisement, and all six dramatis
+   personae annotations are in the log's **Not added.** paragraph.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth mind on infirmary sub-level two was — `11-` §10 (carried).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried; four per test in ch. 117 against
+   five in ch. 108).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried; Culverin 366 added).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried; ch. 114 has Kekoa watching her as a squad-leader candidate).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried; ch. 114 brings Beckford and his resident, but
+    no family).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried; Cal's Alu'kan-carrier rule and the *Galerius* recorded).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Who Orion's fiancée is — `11-` §10 (new).
+
 ## 91. Chapter 115 (Donovan Beckford), checked
 
 **What the chapter adds.** The infection gets its diagnosis, and the diagnosis is not a bacterium at all: Beckford
