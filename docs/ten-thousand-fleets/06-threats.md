@@ -211,7 +211,7 @@ The story's horror, and the one enemy that cannot be fought with guns.
 - It is **invisible to the eye and to ordinary sensors**, and ch. 121 finds it with a ship's **gravitic sensor**:
   a mass of about **ninety kilograms**, the larger of two masses standing close together in the quarantine
   corridor, with a head Jessica reads as a **Protoceratops**'s. Emonstone asks whether it just looked at the
-  sensor, and then the gravity wave comes and wrecks the infirmary. The detection plot is therefore a fourth mind that turns out to have a body (chs 116, 121).
+  sensor, and then the gravity wave comes and wrecks the infirmary. The detection plot is therefore a fourth mind that turns out to have a body (chs 116, 121). Ch. 123's official briefing ties the wave to the grav-sensor test and shows the three patients floating out of the rubble, but the fleet has no weapon that matches the footage.
 
 For the table this is not a unit. It is a scenario: a mind in a place, with a psychic attack, a gravity effect, and
 a win condition that is not "destroy the target".

@@ -6564,3 +6564,188 @@ twenty-chapter lead, the Discord, the mech-stat link, and the note on Patrick St
 "Much happier in a Culverin, thank you.", "Pulling rank.", "Appearing in this chapter as a recording.", "Has
 seniority, not using it.", "Instructor in charge of the actual skill of piloting a mech, and god-king of the
 simulator pods. Acting commander of the academy in this scene.", and "But the tide pools!".
+
+## Chapter 123 — The View From Above
+
+9 October 2848, Pinnacle Station over Vidako. The morning after the academy infirmary comes down, and Arc spends it
+watching the news, then the fleet, then the door closing on him. A flatscreen has been scrounged and cabled in the
+mess hall, and by the third time Arc has seen the loop he can find the infirmary only by the red circle the media
+has drawn on a single municipal traffic camera's view from the bridge between Academy Hill and Government Hill.
+Rebecca Cuevas walks the retired **Commander Whitakker Belval** through it: the image slowed, no fire, no smoke, no
+laser flash, and no weapon he recognises — not a missile, a railgun or a plasma accelerator. Medical helicopters are
+lifting for **Our Lady of Mercy**, military police have closed the campus, the orbital elevator is suspended, and
+Cuevas wants to know why the fleet has said nothing. Belval defends **Rear Admiral Townshend**; the cadets jeer;
+Nadarajah says what the room is thinking.
+
+**The call home.** Iceni cannot raise Lyra, because Cassie and Rain are in the jungle and off the academy net. Arc
+asks for Indira Katari's AI instead, and **Shiva** opens a text link with no noticeable delay: classes are
+cancelled, the cadets are confined to the dorms, Marco walked past armed marines and imperial guard outside the
+infirmary an hour before it happened, every announcement is coming from **Lieutenant Commander Libby**, and some
+students are saying Commandant Marlowe is dead. Arc tells her Libby would have evacuated them if they were not
+safe. Natalie and Vee sit with their hands quietly clasped; Lange catches his eye across the room and gets a shake
+of the head. C'rise says the room is like a pot of boiling water, and Arc asks whether she could find Cassie and
+Rain from a cockpit. Maybe, she says — it is a lot further than reaching across the jungle, and she did not get it
+on the first try.
+
+**The briefing.** **Commander Caius Kershaw** walks in with Goddard and turns the screen off. His head is
+completely shaved, and the absence of silvery tracings across his scalp tells Arc he came up through the naval
+academy rather than as a pilot. The speech is that they are already part of fleet, and the weapon that protects the
+people of the imperium. Goddard takes the screen: no enemy vessel has come through the gate and no Alcubierre
+drive has been detected at the edge of the system, and what follows is classified. At **10:17 imperial standard
+time** a modified grav-sensor was activated in an infirmary subbasement — taken from the *ISS Honorius*, tested
+with **Rear Admiral Townshend's approval** — and almost immediately a gravity wave of incredibly concentrated force
+ripped up out of the lowest subbasement and through the upper floors. C'rise sends Arc one word: the ghost. The
+security footage shows **Vogel**, **Dwyer** and **Cieszyński** floating up out of the rubble in hospital gowns, the
+rash up one side of their faces to the temples in a bizarre, almost fractal pattern of clean lines and sharp
+corners. Rixey asks about personal grav devices; Goddard says the Imperium has none without a fairly large battery,
+and certainly not for civilian use. The two cadets took two Tyros with rifles, broke the gate at the end of the
+access road down from Academy Hill into the outskirts of San Teodoro, and shot up every hangar within reach on the
+way out — a burning Janissary, the wreck of a Saker — before reaching the jungle.
+
+**The standing orders.** Kershaw takes over: two cadets AWOL with their mechs, three targets, and no sign of any
+other threat in-system. The elevator is closed, marines will be in the concourse, and the patrol schedule does not
+change; any ship that tries to leave the planet gets one warning before wing leaders ground it by force. Arc asks
+about the rumour that Marlowe was hurt. Kershaw answers that she was at the site, was treated there for a broken
+leg and checked for shock, put Libby in charge while the medics worked, and has resumed command — he has just come
+off a conference call with her, Townshend and the COs of the *Honor* and Fleet Station Chel. The academy had a full
+squad on patrol, which gives it at least four working mechs, and Arc works out who that is: Cassie, Rain and
+Jessica are going to be sent after Milla and Vogel. Kershaw's verdict on the fugitives is that they will have "a
+very pissed off Revenant Wolf" to deal with.
+
+**The refusal.** Arc catches Goddard in the hall and tells her C'rise is the one who detected the fourth mind and
+could theoretically sense the surface from low orbit. Goddard already knows: Townshend is aware of the cadet as a
+potential resource, a shuttle and escort are ready if she is called, and until then the wing goes about its
+business. Arc asks to be on the escort because she is his wing mate. Goddard refuses — he is not officially
+qualified to pilot a Kestrel, a wing would be fielded with more trigger-time, and apart from his patrol he is
+sitting this one out. "Make your piece with it."
+
+**The wing.** Pika, Vee, Natalie and C'rise come out of the mess together; C'rise waited until she felt Goddard
+leave. Arc tells them the squad is Cassie, Rain and Jessica, which means they are going after Vogel and whatever she
+brought back, and that the four of them are stuck on the station. Pika does not like it and says there is nothing
+to do about it, since they do not even have ground mechs. Vee points out that a Kestrel can technically be taken
+into atmosphere if its speed never drops below about two hundred and sixty kilometres an hour; Natalie slaps her
+head, calls her an idiot in Spanish and asks what she will do when the fuel runs out in "like five minutes",
+because the machine cannot climb back out of the gravity well. C'rise is worried for a different reason: Townshend
+wanted to hear what she felt for himself, and whether she could hurt the mind if she had to. Like in the Snarl.
+Maybe, she says — if she had to, and if she had her mech, but she would need to be a lot closer, down on the
+surface rather than in orbit. She is frightened, and Arc remembers that in the Snarl she lashed out from panic and
+desperation. What he knows is that he cannot stand the thought of sitting it out if they send her down.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The attack's timeline** | 10:17, the *Honor*'s sensor, Townshend's approval, the wave | `11-` §3 |
+| **The escape** | Three patients float out; two Tyros; the gate; the hangars and the Saker | `11-` §3 |
+| **The third escapee** | Vogel, shown floating out with the two cadets | `11-` §3, §10 |
+| **Marlowe** | Broken leg treated on site; resumed command | `22-` |
+| **Kershaw's briefing** | Elevator closed, marines in the concourse, patrols unchanged, one warning | `11-` §3, `22-` |
+| **The broadcast** | Cuevas and Belval; one traffic camera; no known weapon | `22-` |
+| **Personal grav devices** | None without a large battery; not civilian | `07-` §2 |
+| **Kestrel in atmosphere** | 260 km/h floor; five minutes of fuel; cannot climb out | `07-` §2 |
+| **C'rise as a resource** | Townshend's question; shuttle and escort; Arc refused | `12-` §8, `22-` |
+| **Indira's report** | Shiva; classes cancelled; marines at the infirmary | `19-` §2, `22-` |
+| **The wing's evening** | Vee and Natalie's hands; C'rise's fear | `22-` |
+| **The ghost** | C'rise confirms it to Arc at the briefing | `06-` §3 |
+| **The date** | 9 October 2848 | log only |
+
+**Matched already, and left alone.** Pinnacle Station's mess, hangars and chain of command (`11-` §3, `12-` §6,
+chs 118–120); Marlowe's Revenant Wolf (`07-` §2, chs 80–112); C'rise's range and the Pulsar's amplification (`22-`,
+chs 99, 111); the quarantine and its three patients (`11-` §3, chs 110–122); the *Honor*'s gravitic sensor and the
+plan to strip it (`12-` §5, chs 116–117, 122); Libby's authority in Marlowe's absence (`22-`, chs 101–103);
+Nadarajah in Hunter Squad and Screamer Wing (`12-` §3, chs 109–110, 119); the closed orbital elevator (`11-` §3,
+ch. 122); the academy's full squad on patrol (`12-` §3, ch. 122).
+
+**Open, filed where the docs keep them.** Whether C'rise is sent to the surface, and whether Arc escorts her
+(`12-` §8, new). Whether a Kestrel can hold atmosphere long enough to be useful (`07-` §9, new). The carried list
+is in `21-canon-audit.md` §99.
+
+**Not added.** The author's note (the welcome to B0scakes, Alex V, Abundy, Force, John Smith and Haakon Pedersen,
+chapter 143 on Patreon and the twenty-chapter lead, the Discord, the mech-stat link, and the Lonestar LitRPG Con
+and Denver plans), the advertisement for *Rift Mechanic*, the page furniture, and the dramatis personae's
+annotations — "Idle thoughts on expanding the mech program, at the beginning of this chapter.", "Making his play to
+be in the thick of things.", "Impromptu briefing, commence!", "Source of intel!", "Pointing out the obvious.",
+"Not impressed by talking heads.", "Swearing in Spanish is her love language.", "Does not yet comprehend Arc's
+capacity to get into trouble - not truly.", "Our favorite Vidako-based reporter! Managed not to go down with the
+Radeckis.", "On deck.", "Shooting Arc down :)", "Not at all eager to do some risky flying!", and "Talking head."
+
+## Chapter 126 — Insertion
+
+11 October 2848, Pinnacle Station over Vidako and then the drop toward the mountain. The morning of Commandant
+Marlowe's assault on **four hostile targets** at oh-nine hundred, and C'rise is summoned to Commander **Caius
+Kershaw's** office — a desk bolted to the wall and floor like a warship fitting, with just room for one chair in
+front of it and Lieutenant **Tero Goddard** standing at his shoulder.
+
+**The asset.** Kershaw does not soften it: Marlowe has called for "an additional asset" to be transported to the
+surface, and the asset is C'rise and her Pulsar. A communications satellite has been moved into geosynchronous orbit
+to support the assault. Goddard explains the delivery — a **drop pod**, "a bulb of ablative shielding" with bolts
+the pilot can blow once she is low enough to take over on thrusters, and a low-altitude drop she has already
+practised. "We have a few around for training exercises." C'rise is to come down on the mountain, link up with
+Marlowe's two squads and support the assault under her command, with Goddard leading an escort of two more pilots
+and an ad-hoc wing.
+
+**The swap.** C'rise asks for **Vee Nightjar** and **Arcturus Sandhurst**. Goddard refuses: neither has finished
+Kestrel qualification, and "this is not some field trip where you get to bring your friends along." C'rise's answer
+is the operational one she and Arc have already talked through — familiarity matters. She can feel Arc across the
+station; she spent the summer with Cassie and might find her from orbit on a good day; Rain she could find with a
+peninsula between them. Her friends know what her touch feels like and will help rather than flinch, and some of
+them have practised fighting linked in simulators. Kershaw asks whether any of that is materially relevant and gets
+the honest answer; he calls her "the test-case", then orders it: "Make the swap, lieutenant. Lange and Red Crest
+out, Sandhurst and Nightjar in." The wing is to launch on time; the discussion will happen later.
+
+**The wing.** Pika, Vee and Arc are waiting at the second airlock. Pika wanted to come and is told a Leviathan is
+worse in atmosphere than a Kestrel; he stays on patrol as the wing's air cover. Arc has Natalie's crews rotating
+through the machines since the attack, and can be at the catapult in five minutes; the missile racks are loaded
+with **anti-ballistic missiles**, for a ship trying to hook up with Vogel or for a pilot who panics. He predicts
+Marlowe's plan on the walk: she will try to take them all alive, form a cordon with whatever machines she has and
+go into close combat, because "it's a pretty bad look for the administrator of a school to drop a nuke on two of
+the kids who've been entrusted to their care." C'rise sees, for the first time, the mind Cassie brags about.
+
+**The Pulsar.** Inside her own cockpit she feels as if she has come home: cushions woven from **pak'eth** fur the
+colour of sea-sand, an interface screen cut from a single slice of **resonating crystal**, and interior light
+redder than humans prefer, close to the scarlet sun of **Shaii'veth**. Imperial-standard batteries feed **two
+hundred and thirty individual crystals**, and the hum rises around her "like the change in pressure before an
+oncoming storm". Joining is not the lace's replacement of senses; it is touching a willing mind and being welcomed
+in, "like pouring water into a vessel."
+
+**The drop.** Goddard launches first, then Arc, then C'rise, with Vee at the rear. The pod is a simple frame of
+curved panels, heat shields outside, with places for the Pulsar's feet and hands and a rack for its rifle; a
+Kestrel could never use one, having neither hands nor feet, but does not need to. Three Kestrels clamp on at half a
+dozen automated points and carry it down. Goddard's instruction is to let the AIs follow hers — the cadets have not
+trained to do this manually — and to release at about **a thousand metres** above the summit, where the Pulsar's
+thrusters can take over. C'rise waits blind, the pod having no cameras that would survive entry, and reaches for
+Arc's and Vee's minds for comfort as they fall away.
+
+**The shot.** She does not make a thousand metres. At **twelve kilometres** something hits a strut: a beam of
+cerulean light cuts past her left leg, then a second cuts another part of the pod, and the whole frame comes apart
+around her. "Milla, C'rise thought. No one else was going to make a shot like that." She gets hold of her rifle,
+and the Pulsar is free-falling from twelve kilometres while two Tyros far below unload their weapons at her.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Kershaw's order** | The asset, the 09:00 assault, the swap | `11-` §3, `22-` |
+| **The insertion wing** | Goddard, Arc, Vee, C'rise; Pika on patrol | `12-` §3 |
+| **The drop pod** | Ablative bulb, six clamps, 1,000 m release, hit at 12 km | `07-` §2 |
+| **AI-flown descent** | AIs follow Goddard; cadets untrained | `19-` §4 |
+| **The Pulsar's cockpit** | Pak'eth cushions, crystal screen, 230 crystals, red light | `species/leshii.md` |
+| **Milla's shot** | Cerulean laser, two Tyros, C'rise's inference | `22-` |
+| **Arc's prediction** | Cordon and close combat; anti-ballistic missiles | `22-` |
+| **The date** | 11 October 2848, the morning of the assault | log only |
+
+**Matched already, and left alone.** Pinnacle's command chain and Kershaw's post (`12-` §6, `22-`, ch. 118);
+Goddard's zero-g instruction and the wing's training (`12-` §6, chs 118–120); the Pulsar's psi interface,
+crystals and pak'eth fittings (`species/leshii.md`, chs 30, 73, 99, 112, 120); C'rise's range and the familiarity
+rule (`22-`, ch. 99); the stolen Tyros and the infirmary attack (`11-` §3, `12-` §4, ch. 122); Arc's Kestrel
+qualification (`12-` §6, chs 119–120); Vee's Kestrel track (`12-` §7, ch. 117).
+
+**Open, filed where the docs keep them.** Whether C'rise survives the fall from twelve kilometres (`11-` §10, new).
+Who flies the second Tyro beside Milla (`11-` §10, new). The carried list is in `21-canon-audit.md` §102.
+
+**Not added.** The author's note (the advertisement for *Cultivating Revenge*, chapter 146 on Patreon and the
+twenty-chapter lead, the Discord, the mech-stat link, the note about a Friday chapter and the edit note about the
+drop pod), the advertisement, the page furniture, and the dramatis personae's annotations — "Idle thoughts on
+expanding the mech program, at the beginning of this chapter.", "Mind like a steel trap!", "Feeling left out.",
+"...it appears this is, in fact, a field trip, and your friends will be coming along.", and "Has a broken
+volume."

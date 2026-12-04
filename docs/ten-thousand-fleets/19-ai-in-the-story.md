@@ -43,7 +43,7 @@ The first boot is a small piece of theatre worth using in fiction or in a scenar
 **`ISN Shackled AI Shell v.2.193 unpacking`**, then `Choose gender presentation: Male/Female/Nonbinary/Other`, then
 `Assign AI name`. The doctor tells the cadet to think the words rather than speak them (ch. 20). Arc names his
 Iceni after Boudicca's tribe; the AI immediately starts adapting — it keeps the blue text he asked for without
-being told twice.
+being told twice. Indira Katari's AI is **Shiva**, who opens a text link from Pinnacle to the academy net with "no noticeable delay" (ch. 123).
 
 The first commands are a shakedown, not a formality: display the cognitive and physical assessment, map the campus
 with GPS, plot a route to the dorm, then connect to a simulator pod and later an actual Tyro (chs. 20, 23). A
@@ -89,13 +89,14 @@ is worth roughly a career-ending fine), and kept out of any claim of canon.
 | Advise on terrain and tactics | Asked for a place in the system with cover to strip a Kestrel's range advantage, Iceni names the **quarries on Chel** — cuts, canyons and mineshafts — and Arc builds the whole duel plan on it | 41 |
 | Navigate, time-keep, calculate | Fuel-optimal thruster burn; "three hours, twelve minutes, and eight seconds"; range and distance maths | 88, 135 |
 | Actuate the machine directly, faster than the pilot can | Ch. 57: "The moment Cassie starts the match, I want you to light those thrusters off and take us into the canyon. You can do it quicker than I can." Iceni takes the vectoring thrusters on the count, rotates and relights them twice to keep the Tyro off the canyon wall, and reports the price afterwards — "If this was in a real mech, I would have just hit you with four g's of acceleration" | 57 |
+| Fly a formation the pilot has not trained for | Ch. 126: Goddard leads the descent with "Let your AIs follow mine. You cadets haven't trained to do this manually yet," and the three Kestrels clamp the Pulsar's drop pod at six automated points before carrying it into the atmosphere | 126 |
 | Route communications | Squad channel, command channel, satellite imaging; patches audio into the mech's speakers | 135 |
 | Record and log | "If her AI hadn't kept a log, the question might have made her doubt her own memory"; a whole day's shopping "kept a record so I couldn't forget" | 135, 88 |
 | Keep a route log of ground already covered | Ch. 71: Arc finds the deathroot in the dark only because Iceni "had kept a record of what they'd passed on their way up to the top of the cliff" | 71 |
 | Run the medical arithmetic, and cite the literature | Ch. 71: Iceni tells Arc to ask Christina to "run the numbers" on repeat concussions, on the grounds that there are "centuries of medical data" behind it, and supplies the dose a tree cat takes | 71 |
 | Translate and summarise | Translation on request; "Summary, please" | 33, 135 |
 | Research from records and public data | Academy records, repair records, historical background on a princess (ch. 135), a tourist site's history (ch. 32) | 32, 65, 135 |
-| Monitor the host's body | "Your neurons are firing at an exceptional rate… far outside the normal range"; cognitive and physical assessments. When Arc comes down off the cornibus fight shaking, Iceni names the adrenaline crash and evens him out "chemically speaking", but admits she does not have as much control as she would over "a genetically modified adrenal system" (ch. 40) | 20, 40, 135 |
+| Monitor the host's body | "Your neurons are firing at an exceptional rate… far outside the normal range"; cognitive and physical assessments. When Arc comes down off the cornibus fight shaking, Iceni names the adrenaline crash and evens him out "chemically speaking", but admits she does not have as much control as she would over "a genetically modified adrenal system" (ch. 40) Ch. 124 is Lyra reading a host's dissociation: she detects "oscillations in your posteromedial cortex," names it — "That means you're dissociating, Cassie" — and Cassie uses C'rise's breathing to come back.| 20, 40, 124, 135 |
 | Hold private conversations with other AIs, pass messages between hosts, and open a group chat across them | Iceni and Lyra talk; ch. 140's words "conveyed between Lyra and Iceni using the neural lace threaded through both his brain and hers"; Morrow opens a three-way chat with Arc, Cassie and Iceni on the tarmac; Lyra queries Juno for a bodyguard's position (ch. 38); and Cassie and Jessica keep "the private chat we maintained between their two sets of neural lace", which is how Cassie asks "Clear?" before unlocking her door and gets "Clear" back (ch. 50) | 29, 32, 38, 50, 135, 140 |
 | Pass security clearances and open locks | Gate clears on the AIs' clearance; a doctor's AI opens a locked door; Praetorian exchanges clearances with a base | 60, 42, 77 |
 | Spend money and handle paperwork | Lyra pays for a purchase | 38 |
