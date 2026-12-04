@@ -44,8 +44,28 @@
     }
   }
 
+  // A file chooser is not a paper field: it takes the page's own surface and ink, and its button is a secondary button, so it reads in both themes.
   input[type="file"] {
     padding: var(--sr-space-2);
+    background: var(--sr-surface);
+    color: var(--sr-ink);
+    border-color: var(--sr-line);
+
+    &:focus {
+      background: var(--sr-surface);
+    }
+
+    &::file-selector-button {
+      min-height: 32px;
+      margin-right: var(--sr-space-2);
+      padding: 0 var(--sr-space-2);
+      background: var(--sr-secondary-bg);
+      color: var(--sr-on-secondary);
+      border: 0;
+      border-radius: var(--sr-radius);
+      font: inherit;
+      cursor: pointer;
+    }
   }
 }
 
@@ -128,6 +148,12 @@ a.bt-button {
   list-style: none;
   margin: 0;
   padding: 0;
+}
+
+// A note line under the figures of the infantry and battle armor editors: set apart from the figure above and from the next note.
+.bt-readout .bt-readout__note {
+  margin-top: var(--sr-space-2);
+  color: var(--sr-ink-muted);
 }
 
 // The configurations of a saved OmniMech, opened under its row.
@@ -590,6 +616,29 @@ a.bt-button {
   }
 }
 
+// The editors of the book's fixed entries have three panels: Identity and Notes stack in the first column and the entry's own panel runs down the second, so the Notes panel follows Identity
+// and is not pushed down to the bottom of the taller panel beside it. The second row takes the rest of the height (1fr), so the tall panel does not stretch the first.
+.bt-editor__fields--listed {
+  @container (min-width: 56rem) {
+    grid-template-rows: auto 1fr;
+
+    > .bt-editor__identity {
+      grid-column: 1;
+      grid-row: 1;
+    }
+
+    > .bt-editor__notes {
+      grid-column: 1;
+      grid-row: 2;
+    }
+
+    > .bt-editor__main {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+    }
+  }
+}
+
 // The picture and its controls: upload, and remove when there is one of the player's own.
 .bt-picturebox {
   display: flex;
@@ -973,14 +1022,23 @@ a.bt-button {
     grid-column: auto;
   }
 
+  // A long name (Autocannon/10) wraps inside its cell instead of running under the Actions button.
   &__name {
+    min-width: 0;
+    font-size: 0.8rem;
     font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+
+  // The last letter of a word before a slash stays with the slash, so a wrapped name never starts a line with it.
+  &__keep {
+    white-space: nowrap;
   }
 
   &__toggle {
     min-width: 44px;
-    padding: 0 var(--sr-space-1);
-    font-size: 0.8rem;
+    padding: 0 4px;
+    font-size: 0.75rem;
   }
 
   &__actions {
@@ -1275,6 +1333,7 @@ a.bt-button {
 
   &__rows div {
     display: flex;
+    flex-wrap: wrap; /* a long figure (the maximum potential heat sum) drops under its label instead of squeezing it */
     justify-content: space-between;
     gap: var(--sr-space-2);
     padding: 2px 0;
@@ -1289,8 +1348,13 @@ a.bt-button {
     overflow-wrap: anywhere;
   }
 
+  &__rows dt {
+    flex: 1 1 auto;
+  }
+
   &__rows dd {
     flex: none;
+    margin-left: auto;
     text-align: right;
     white-space: nowrap;
     font-variant-numeric: tabular-nums;

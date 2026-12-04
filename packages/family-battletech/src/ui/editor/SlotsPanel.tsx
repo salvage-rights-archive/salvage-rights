@@ -1,8 +1,8 @@
 // The critical slots, laid out like a record sheet, and the equipment that is not in a slot. Every slot is one compact
 // row; a mount's row ends in one Actions button that opens Move, Replace and Remove. Moving works by keyboard and pointer
 // alike: Move (or Place, for an unplaced item) puts the page in a mode where every slot is a button.
-import { useEffect, useRef, useState } from "react";
-import type { CSSProperties } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { bodyOf, canSplitBetween, locationName, mountCanFireRear, slotsTaken, splitOf } from "../../rules/mech";
 import type { Layout, LocationCode, MechRecord, Mount, SlotCell } from "../../rules/mech";
@@ -299,7 +299,7 @@ export default function SlotsPanel({
         <span className="bt-slot__n">{slots}</span>
         <span className="bt-slot__main">
           <span id={mountDomId(mount.id)} tabIndex={-1} className="bt-slot__name">
-            {mount.name}
+            {breakable(mount.name)}
           </span>
           {changed.has(mount.id) && <Changed id={`${mountDomId(mount.id)}-changed`} />}
           {mount.rear && <span className="bt-tag">Fires to the rear</span>}
@@ -500,4 +500,30 @@ export default function SlotsPanel({
       )}
     </section>
   );
+}
+
+/** A name that may break after each slash (Autocannon/10), so a narrow cell wraps it there. Where the cell is too narrow even for the word and its slash, the break falls inside the
+ * word, and the word's last letter stays with the slash (`bt-slot__keep`), so no line of the name starts with a slash. The words are the same. */
+function breakable(name: string): ReactNode {
+  const parts = name.split("/");
+  return parts.map((part, index) => (
+    <Fragment key={index}>
+      {index < parts.length - 1 && part !== "" ? (
+        <>
+          {part.slice(0, -1)}
+          <span className="bt-slot__keep">{`${part.slice(-1)}/`}</span>
+          <wbr />
+        </>
+      ) : (
+        <>
+          {part}
+          {index < parts.length - 1 && (
+            <>
+              /<wbr />
+            </>
+          )}
+        </>
+      )}
+    </Fragment>
+  ));
 }

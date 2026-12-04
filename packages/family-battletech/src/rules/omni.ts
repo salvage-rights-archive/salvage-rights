@@ -3,16 +3,23 @@
 // layout and the sheet read that record exactly as they read any 'Mech (TechManual pp.19-20, 44-58, read against the page image).
 // Nothing here throws on a chassis it does not understand: an unknown configuration id resolves to nothing, never an exception.
 import type { RulesLevel } from "../data/chassis";
+import { LAM } from "../data/chassis";
+import { asksLevels, rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import { podMountable } from "./catalog";
-import { runChecks } from "./checks";
+import { citeToEdition, runChecks } from "./checks";
 import type { Finding } from "./checks";
-import { levelItems, levelRow, lowestLevelFor } from "./levels";
-import { armsOf, layout as buildLayout, mountParts, newRecord, slotsTaken, splitOf, weights } from "./mech";
+import { lacksOf } from "./copy-edition";
+import type { Lack } from "./copy-edition";
+import { levelItems, levelRow, levelWords, lowestLevelFor } from "./levels";
+import { armsOf, configurationOf, layout as buildLayout, mechTypeOf, mountParts, newRecord, slotsTaken, splitOf, weights } from "./mech";
 import type { LocationCode, MechRecord, Mount, NewMechOptions, OmniLink } from "./mech";
+import { BASE, brokenBy as brokenByCore, chassisFindings, configurationTitle, fixedMountsAfter, identityOf, nextCode as nextCodeOf, overlayOf, primaryFirst, stripPod, writeConfigurationEdit, writeIdentity } from "./omni-core";
+import type { Allowed, BrokenConfiguration, ChassisCore, ConfigurationCore, OmniFamily } from "./omni-core";
 import { rowOf } from "./walk";
 
-export type { OmniLink };
+export type { OmniLink, BrokenConfiguration };
+export { BASE, addConfiguration, configurationTitle, copyConfiguration, deleteConfiguration, moveConfiguration, primaryOf, renameConfiguration } from "./omni-core";
 export type MechSource = NonNullable<MechRecord["source"]>;
 
 /** Everything fixed (TechManual pp.19-20): the chassis parts, the armor and the fixed mounts. No pod equipment; the base is not a legal unit. */
@@ -25,54 +32,17 @@ export interface OmniBase {
 }
 
 /** Only what a pod changes. */
-export interface OmniConfiguration {
-  /** Stable, never reused. */
-  id: string;
-  /** "Prime", "A", "B" or the producer's own ("MS1-OA"): free text, shown after the chassis name. */
-  code: string;
-  name?: string;
-  year?: number | null;
-  rulesLevel?: RulesLevel;
+export interface OmniConfiguration extends ConfigurationCore<Mount> {
   /** The lower arm and hand are pod items (TechManual p.45); absent means both are there. */
   arms?: MechRecord["arms"];
-  /** Pod items only: weapons, ammunition, extra heat sinks, extra jump jets, CASE where the base lacks it, electronics. */
-  mounts: Mount[];
-  notes?: MechRecord["notes"];
-  imageUrl?: string;
-  picture?: MechRecord["picture"];
-  source?: MechSource;
-  /** The OFFICIAL mark of this configuration alone (rules/official.ts); the base has its own on the chassis. */
-  official?: MechRecord["official"];
 }
 
-export interface OmniChassis {
-  schema: 1;
-  /** A resolved record's id is `${id}:${configuration.id}`. */
-  id: string;
-  editionId: string;
-  name: { chassis: string; alternate?: string };
+export interface OmniChassis extends ChassisCore<OmniBase, OmniConfiguration> {
+  /** A 'Mech is Inner Sphere or Clan; the shared chassis also allows "mixed", which a vehicle may be. */
   techBase: MechRecord["techBase"];
-  year: number | null;
-  era?: string;
-  rulesLevel?: RulesLevel;
-  tons: number;
   /** The body type, MechRecord.configuration ("biped", "quad", "tripod"); called `body` here so that "configuration" means a set of pods. */
   body: string;
-  base: OmniBase;
-  /** Display order. */
-  configurations: OmniConfiguration[];
-  /** The Primary configuration (the book's word; "Prime" is the conventional code); it names one of `configurations`. */
-  primaryId: string;
-  notes: MechRecord["notes"];
-  imageUrl?: string;
-  picture?: MechRecord["picture"];
-  source?: MechSource;
-  /** The OFFICIAL mark of the base chassis (rules/official.ts); each configuration has its own. */
-  official?: MechRecord["official"];
 }
-
-/** The id the editor and `resolveConfiguration` use for the unloaded base. */
-export const BASE = "base";
 
 const tidy = (x: number) => Math.round(x * 1000) / 1000;
 const SINK = /^(?:double-|compact-|laser-)?heat-sink-(?:is|clan)$/;
@@ -86,12 +56,8 @@ function podSinkSplit(mounts: Pick<Mount, "equipmentId">[], extra: { type: strin
   return { main: mounts.reduce((n, m) => n + sinksIn(m), 0) - more.reduce((a, b) => a + b, 0), extra: more };
 }
 
-const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
-
-/** The model line of a configuration: its code, then its name. */
-export const configurationTitle = (c: Pick<OmniConfiguration, "code" | "name">) => (c.name ? `${c.code} ${c.name}` : c.code);
-
 function build(chassis: OmniChassis, configuration: OmniConfiguration | undefined): MechRecord {
+  const overlay = overlayOf(chassis, configuration);
   const pods = (configuration?.mounts ?? []).map((m): Mount => ({ ...structuredClone(m), pod: true }));
   const fixed = chassis.base.mounts.map((m) => structuredClone(m));
   const base = chassis.base.chassis;
@@ -104,8 +70,8 @@ function build(chassis: OmniChassis, configuration: OmniConfiguration | undefine
     editionId: chassis.editionId,
     name: { chassis: chassis.name.chassis, model: configuration ? configurationTitle(configuration) : "Base" },
     techBase: chassis.techBase,
-    year: configuration && configuration.year !== undefined ? configuration.year : chassis.year,
-    rulesLevel: configuration?.rulesLevel ?? chassis.rulesLevel,
+    year: overlay.year,
+    rulesLevel: overlay.rulesLevel,
     unitType: "omnimech",
     omni: { chassisId: chassis.id, configurationId: configuration?.id ?? BASE, code: configuration?.code ?? "Base", baseHeatSinks: base.heatSinks.count, ...(base.heatSinks.extra ? { baseExtraHeatSinks: base.heatSinks.extra.map((g) => g.count) } : {}), baseMountIds: fixed.map((m) => m.id) },
     tons: chassis.tons,
@@ -113,20 +79,16 @@ function build(chassis: OmniChassis, configuration: OmniConfiguration | undefine
     chassis: { ...structuredClone(base), heatSinks },
     armor: structuredClone(chassis.base.armor),
     mounts: [...fixed, ...pods],
-    notes: structuredClone(configuration?.notes ?? chassis.notes),
+    notes: overlay.notes,
   };
   if (!configuration) record.omni = { ...(record.omni as OmniLink), isBase: true };
   if (chassis.era !== undefined) record.era = chassis.era;
   const arms = armsOf({ configuration: chassis.body, arms: configuration?.arms });
   if (arms) record.arms = structuredClone(arms);
-  const imageUrl = configuration?.imageUrl ?? chassis.imageUrl;
-  if (imageUrl !== undefined) record.imageUrl = imageUrl;
-  const picture = configuration?.picture ?? chassis.picture;
-  if (picture) record.picture = structuredClone(picture);
-  const source = configuration?.source ?? chassis.source;
-  if (source) record.source = structuredClone(source);
-  const official = configuration ? configuration.official : chassis.official;
-  if (official) record.official = structuredClone(official);
+  if (overlay.imageUrl !== undefined) record.imageUrl = overlay.imageUrl;
+  if (overlay.picture) record.picture = overlay.picture;
+  if (overlay.source) record.source = overlay.source;
+  if (overlay.official) record.official = overlay.official;
   return record;
 }
 
@@ -142,12 +104,8 @@ export function resolveConfiguration(chassis: OmniChassis, configurationId: stri
 
 /** Every configuration, the Primary first and the rest in display order. */
 export function resolveAll(chassis: OmniChassis): MechRecord[] {
-  const ordered = [...chassis.configurations].sort((a, b) => Number(b.id === chassis.primaryId) - Number(a.id === chassis.primaryId));
-  return ordered.map((c) => build(chassis, c));
+  return primaryFirst(chassis).map((c) => build(chassis, c));
 }
-
-/** The configuration shown first: the Primary, else the first. */
-export const primaryOf = (chassis: OmniChassis): OmniConfiguration | undefined => chassis.configurations.find((c) => c.id === chassis.primaryId) ?? chassis.configurations[0];
 
 // ---------------------------------------------------------------------------------------------------------------
 // Pod space (TechManual pp.20, 58)
@@ -181,12 +139,6 @@ export function podSpace(chassis: OmniChassis, catalog: Catalog): PodSpace {
 // ---------------------------------------------------------------------------------------------------------------
 // Editing: a resolved record goes back into the chassis
 // ---------------------------------------------------------------------------------------------------------------
-const stripPod = (m: Mount): Mount => {
-  const plain = { ...m };
-  delete plain.pod;
-  return plain;
-};
-
 /**
  * Writes an edited configuration back: its pod mounts, arms, year, level, notes and picture go to the configuration. Fixed mounts and
  * every chassis part stay as the base has them (a configuration cannot change them; TechManual pp.19-20), so whatever the edit did to
@@ -200,18 +152,7 @@ export function applyConfigurationEdit(chassis: OmniChassis, configurationId: st
   configuration.mounts = edited.mounts.filter((m) => !fixed.has(m.id)).map(stripPod);
   if (edited.arms) configuration.arms = structuredClone(edited.arms);
   else delete configuration.arms;
-  if (!same(edited.year, configuration.year !== undefined ? configuration.year : chassis.year)) configuration.year = edited.year;
-  if (edited.rulesLevel !== (configuration.rulesLevel ?? chassis.rulesLevel)) {
-    if (edited.rulesLevel === undefined || edited.rulesLevel === chassis.rulesLevel) delete configuration.rulesLevel;
-    else configuration.rulesLevel = edited.rulesLevel;
-  }
-  if (!same(edited.notes, configuration.notes ?? chassis.notes)) configuration.notes = structuredClone(edited.notes);
-  if (!same(edited.picture, configuration.picture ?? chassis.picture)) {
-    if (edited.picture) configuration.picture = structuredClone(edited.picture);
-    else delete configuration.picture;
-  }
-  if (edited.official) configuration.official = structuredClone(edited.official);
-  else delete configuration.official;
+  writeConfigurationEdit(chassis, configuration, edited);
   return next;
 }
 
@@ -275,111 +216,19 @@ function replacePods(before: OmniChassis, after: OmniChassis, catalog: Catalog):
  */
 export function applyBaseEdit(chassis: OmniChassis, edited: MechRecord, catalog?: Catalog): OmniChassis {
   const next = structuredClone(chassis);
-  const before = new Set(chassis.base.mounts.map((m) => m.id));
-  const podIds = new Set(chassis.configurations.flatMap((c) => c.mounts.map((m) => m.id)));
-  const taken = new Set([...before, ...podIds, ...edited.mounts.map((m) => m.id)]);
-  const renamed = new Map<string, string>();
-  for (const m of edited.mounts) {
-    if (before.has(m.id) || !podIds.has(m.id)) continue;
-    let n = 1;
-    while (taken.has(`${m.id}-base-${String(n)}`)) n += 1;
-    renamed.set(m.id, `${m.id}-base-${String(n)}`);
-    taken.add(`${m.id}-base-${String(n)}`);
-  }
-  next.base = {
-    chassis: structuredClone(edited.chassis),
-    armor: structuredClone(edited.armor),
-    mounts: edited.mounts.map((m) => {
-      const mount = stripPod(structuredClone(m));
-      mount.id = renamed.get(mount.id) ?? mount.id;
-      if (mount.linkedTo !== undefined) mount.linkedTo = renamed.get(mount.linkedTo) ?? mount.linkedTo;
-      return mount;
-    }),
-  };
-  next.name = { ...next.name, chassis: edited.name.chassis };
-  next.techBase = edited.techBase;
-  next.year = edited.year;
-  if (edited.era === undefined) delete next.era;
-  else next.era = edited.era;
-  if (edited.rulesLevel === undefined) delete next.rulesLevel;
-  else next.rulesLevel = edited.rulesLevel;
-  next.tons = edited.tons;
+  next.base = { chassis: structuredClone(edited.chassis), armor: structuredClone(edited.armor), mounts: fixedMountsAfter(chassis, edited.mounts) };
+  writeIdentity(next, edited);
   next.body = edited.configuration;
   if (armsOf({ configuration: next.body, arms: {} }) === undefined) for (const c of next.configurations) delete c.arms;
-  next.notes = structuredClone(edited.notes);
   if (edited.imageUrl === undefined) delete next.imageUrl;
   else next.imageUrl = edited.imageUrl;
-  if (edited.picture) next.picture = structuredClone(edited.picture);
-  else delete next.picture;
-  if (edited.official) next.official = structuredClone(edited.official);
-  else delete next.official;
   return catalog ? replacePods(chassis, next, catalog) : next;
 }
 
-// ---------------------------------------------------------------------------------------------------------------
-// Configurations: add, copy, rename, delete, reorder
-// ---------------------------------------------------------------------------------------------------------------
 const defaultId = () => crypto.randomUUID();
 
 /** The code a new configuration takes: the first letter A to Z no configuration uses; past Z, the source code and a number. */
-export function nextCode(chassis: OmniChassis, from = "A"): string {
-  const used = new Set(chassis.configurations.map((c) => c.code));
-  for (let i = 0; i < 26; i += 1) {
-    const letter = String.fromCharCode(65 + i);
-    if (!used.has(letter)) return letter;
-  }
-  for (let n = 2; ; n += 1) if (!used.has(`${from} ${String(n)}`)) return `${from} ${String(n)}`;
-}
-
-/** A copy of a configuration added at the end: its pods, arms and notes under a new id, the next free code, " (copy)" after its name, and
- * no Mordel source (the copy is not Mordel's). Mount ids are kept: they only need to be unique inside one resolved record. */
-export function copyConfiguration(chassis: OmniChassis, configurationId: string, newId: () => string = defaultId): OmniChassis {
-  const from = chassis.configurations.find((c) => c.id === configurationId);
-  if (!from) return chassis;
-  const copy: OmniConfiguration = { ...structuredClone(from), id: newId(), code: nextCode(chassis, from.code), name: `${from.name ?? ""} (copy)`.trim() };
-  delete copy.source;
-  return { ...chassis, configurations: [...chassis.configurations, copy] };
-}
-
-/** A new, empty configuration (an open frame with every pod ton unused) added at the end. */
-export function addConfiguration(chassis: OmniChassis, newId: () => string = defaultId): OmniChassis {
-  return { ...chassis, configurations: [...chassis.configurations, { id: newId(), code: nextCode(chassis), mounts: [] }] };
-}
-
-export function renameConfiguration(chassis: OmniChassis, configurationId: string, change: { code?: string; name?: string }): OmniChassis {
-  return {
-    ...chassis,
-    configurations: chassis.configurations.map((c) => {
-      if (c.id !== configurationId) return c;
-      const next = { ...c, ...(change.code === undefined ? {} : { code: change.code }) };
-      if (change.name !== undefined) {
-        if (change.name === "") delete next.name;
-        else next.name = change.name;
-      }
-      return next;
-    }),
-  };
-}
-
-/** Deletes a configuration unless it is the last. Deleting the Primary hands that place to `newPrimaryId`, else to the first left. */
-export function deleteConfiguration(chassis: OmniChassis, configurationId: string, newPrimaryId?: string): OmniChassis {
-  if (chassis.configurations.length <= 1 || !chassis.configurations.some((c) => c.id === configurationId)) return chassis;
-  const configurations = chassis.configurations.filter((c) => c.id !== configurationId);
-  const primaryId =
-    chassis.primaryId !== configurationId ? chassis.primaryId : (configurations.find((c) => c.id === newPrimaryId) ?? (configurations[0] as OmniConfiguration)).id;
-  return { ...chassis, configurations, primaryId };
-}
-
-/** Moves a configuration one place earlier (-1) or later (1) in the display order. */
-export function moveConfiguration(chassis: OmniChassis, configurationId: string, step: -1 | 1): OmniChassis {
-  const at = chassis.configurations.findIndex((c) => c.id === configurationId);
-  const to = at + step;
-  if (at < 0 || to < 0 || to >= chassis.configurations.length) return chassis;
-  const configurations = [...chassis.configurations];
-  const [moved] = configurations.splice(at, 1);
-  configurations.splice(to, 0, moved as OmniConfiguration);
-  return { ...chassis, configurations };
-}
+export const nextCode = (chassis: OmniChassis, from = "A"): string => nextCodeOf(chassis.configurations, from);
 
 // ---------------------------------------------------------------------------------------------------------------
 // Making and splitting chassis
@@ -425,14 +274,9 @@ export function splitRecord(record: MechRecord, fixedMountIds: string[], newId: 
   if (record.name.model.trim()) prime.name = record.name.model.trim();
   if (record.arms) prime.arms = structuredClone(record.arms);
   const chassis: OmniChassis = {
+    ...identityOf(record),
     schema: 1,
-    id: record.id,
-    editionId: record.editionId,
-    name: { chassis: record.name.chassis },
     techBase: record.techBase,
-    year: record.year,
-    rulesLevel: record.rulesLevel,
-    tons: record.tons,
     body: record.configuration,
     base: {
       chassis: { ...structuredClone(record.chassis), heatSinks: baseSinks },
@@ -441,12 +285,8 @@ export function splitRecord(record: MechRecord, fixedMountIds: string[], newId: 
     },
     configurations: [prime],
     primaryId: prime.id,
-    notes: structuredClone(record.notes),
   };
-  if (record.era !== undefined) chassis.era = record.era;
   if (record.imageUrl !== undefined) chassis.imageUrl = record.imageUrl;
-  if (record.picture) chassis.picture = structuredClone(record.picture);
-  if (chassis.rulesLevel === undefined) delete chassis.rulesLevel;
   return chassis;
 }
 
@@ -459,51 +299,50 @@ const tm = (page: number) => ({ book: "TechManual", page });
  * book prints a level for Omni technology itself, and the record sheets print each configuration's level from its contents). */
 export const configurationLevel = (record: MechRecord, catalog: Catalog): RulesLevel => lowestLevelFor(record, catalog);
 
-/** The checks that belong to the chassis and not to one configuration: the Primary and the configurations, their codes, ids and years, and the base's level. */
+/** The checks that belong to the chassis and not to one configuration: the Primary and the configurations, their codes, ids and years (the shared `chassisFindings`), and the base's level. */
 export function omniChassisFindings(chassis: OmniChassis, catalog: Catalog): Finding[] {
-  const out: Finding[] = [];
-  const add = (check: string, level: Finding["level"], message: string, cite?: Finding["cite"], where?: Finding["where"]) => out.push({ check, level, message, cite, where });
-  const count = chassis.configurations.length;
-  if (count === 0) add("omni-configurations", "error", "This OmniMech has no configuration; there is nothing to build.", tm(20));
-  else if (count === 1) add("omni-configurations", "note", "This OmniMech has one configuration; an OmniMech has a Primary configuration and at least one Alternate.", tm(20));
-  if (count > 0 && !chassis.configurations.some((c) => c.id === chassis.primaryId)) add("omni-primary", "error", "No configuration is marked as the Primary.", tm(20));
-  const seen = new Set<string>();
-  const codes = new Set<string>();
-  for (const c of chassis.configurations) {
-    if (seen.has(c.id)) add("omni-dup-id", "error", `Two configurations share the id ${c.id}.`);
-    seen.add(c.id);
-    if (codes.has(c.code)) add("omni-primary", "error", `Two configurations are both named ${c.code}.`, tm(20));
-    codes.add(c.code);
-    if (c.year != null && chassis.year !== null && c.year < chassis.year) {
-      add("omni-era", "error", `${c.code} is dated ${c.year}, before the chassis year ${chassis.year}; a configuration is on or after its chassis.`, tm(292));
-    }
-  }
+  const ruleset = rulesetOf(chassis.editionId);
+  // An edition with a book of its own says what that book asks: Master Rules, Revised (p. 129) asks for no Alternate, so one configuration is not remarked on there.
+  const out = chassisFindings(chassis, mechOmni);
   const base = resolveBase(chassis);
-  const level = lowestLevelFor(base, catalog);
+  const level = asksLevels(ruleset) ? lowestLevelFor(base, catalog) : "standard";
   if (level !== "introductory" && level !== "standard") {
     const holds = levelItems(base, catalog).find((i) => i.what !== "type" && i.level === level);
-    if (holds) add("omni-base-level", "note", `The base holds ${holds.name}, which is ${levelRow(level).label} level; every configuration is at least that level.`, holds.cite);
+    if (holds) out.push({ check: "omni-base-level", level: "note", message: `The base holds ${holds.name}, which is ${levelWords(levelRow(level, ruleset).label)}; every configuration is at least that level.`, cite: holds.cite, where: undefined });
   }
-  return out;
+  return citeToEdition(out, chassis.editionId);
 }
-
-export interface BrokenConfiguration {
-  id: string;
-  code: string;
-  /** The errors the edit added to this configuration, in the checks' own words. */
-  added: Finding[];
-}
-
-const keyOf = (f: Finding) => `${f.check}|${f.message}|${f.where?.mountId ?? ""}|${f.where?.field ?? ""}`;
 
 /** What an edit to the base (or anything else) broke: for each configuration, the errors after that were not there before. Nothing is changed. */
-export function brokenBy(before: OmniChassis, after: OmniChassis, catalog: Catalog): BrokenConfiguration[] {
-  const broken: BrokenConfiguration[] = [];
-  for (const c of after.configurations) {
-    const was = new Set(runChecks(resolveConfiguration(before, c.id) ?? resolveBase(before), catalog).filter((f) => f.level === "error").map(keyOf));
-    const record = resolveConfiguration(after, c.id);
-    const added = record ? runChecks(record, catalog).filter((f) => f.level === "error" && !was.has(keyOf(f))) : [];
-    if (added.length > 0) broken.push({ id: c.id, code: c.code, added });
-  }
-  return broken;
+export const brokenBy = (before: OmniChassis, after: OmniChassis, catalog: Catalog): BrokenConfiguration[] => brokenByCore(mechOmni, before, after, catalog);
+
+// ---------------------------------------------------------------------------------------------------------------
+// The OmniMech as the first family on the shared core (rules/omni-core.ts)
+// ---------------------------------------------------------------------------------------------------------------
+
+/**
+ * Whether a 'Mech may be built Omni: not an IndustrialMech (TechManual p.64), and only a body the books allow, so not a Land-Air 'Mech (IO:AE p.108); a body this
+ * tool does not know is refused too. The Configuration list, Make Omni and the `omni-unit-type` check all read this. It takes the unit's rules level too, though nothing reads it yet: a custom OmniLAM (a body offered at Fan-made and up) will, so that one answer can say so.
+ */
+export function mechAllowed(record: Pick<MechRecord, "unitType" | "configuration" | "rulesLevel">): Allowed {
+  if (mechTypeOf(record).industrial) return { ok: false, why: "An IndustrialMech cannot be built as an OmniMech", cite: tm(64) };
+  const rules = mechTypeOf({ unitType: "omnimech" }).omni;
+  if (!rules || rules.bodies.includes(record.configuration)) return { ok: true };
+  const body = configurationOf(record.configuration);
+  const name = body ? `${/^[AEIOU]/i.test(body.name) ? "An" : "A"} ${body.name}` : `A ${record.configuration} 'Mech`;
+  return { ok: false, why: `${name} cannot be built as an OmniMech`, cite: Object.hasOwn(LAM.conversionPercent, record.configuration) ? LAM.cite : rules.bodyCite };
 }
+
+export const mechOmni: OmniFamily<MechRecord, OmniChassis, Lack> = {
+  label: "OmniMech",
+  resolve: resolveConfiguration,
+  applyBaseEdit,
+  applyConfigurationEdit,
+  split: (record, fixedMountIds, newId) => splitRecord(record, [...fixedMountIds], newId),
+  defaultFixed: defaultFixedMounts,
+  allowed: mechAllowed,
+  // Wrapped, not passed by name: these modules import this one, so the bindings may not be ready when this object is made.
+  check: (record, catalog) => runChecks(record, catalog),
+  lacksOf: (record, target, catalog) => lacksOf(record, target, catalog),
+  alternateCite: (editionId) => (rulesetOf(editionId).rules?.omni?.alternateRequired === false ? undefined : tm(20)),
+};

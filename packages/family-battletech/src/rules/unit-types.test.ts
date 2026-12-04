@@ -190,6 +190,8 @@ describe("an IndustrialMech", () => {
     expect([plain.defensive.rating, plain.offensive.rating, plain.baseBv, plain.modifiers.noFireControl]).toEqual([328.2, 52.2, 380, true]);
     const controlled = battleValue(withChassis({ cockpit: "industrial-afc" })(demolition), catalog);
     expect([controlled.offensive.rating, controlled.baseBv]).toEqual([58, 386]);
+    // Advanced Fire Control read by an importer beside a cockpit that is not the industrial one counts the same.
+    expect(battleValue(withChassis({ fireControl: true })(demolition), catalog).offensive.rating).toBe(58);
   });
 
   it("is priced by the IndustrialMech tables: the book's Uni, with the tonnage over 400 and 225 a ton for environmental sealing", () => {

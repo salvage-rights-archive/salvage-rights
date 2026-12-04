@@ -5,7 +5,7 @@
 // holds stays in the list (`keep`), and the rules check reports it.
 import { isStarLeagueTech } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
-import { inGame, rulesetOf } from "../../data/rulesets";
+import { asksLevels, inGame, lendsStarLeague, listsOpen, readLevel, reachesListed, rowOffered, rulesetOf } from "../../data/rulesets";
 import { PROTO_CONFIGS, PROTO_DATES, PROTO_EXCLUDED, PROTO_LAUNCHERS, PROTO_PLACEMENT } from "../../data/protomech";
 import type { ProtoDates } from "../../data/protomech";
 import { baseFits, equipmentPhase, ownSpans, pastEraCap } from "../availability";
@@ -33,7 +33,7 @@ export const subjectOf = (record: ProtoRecord): Subject => ({
   editionId: record.editionId,
 });
 
-export const levelOfRecord = (record: Pick<ProtoRecord, "rulesLevel">): RulesLevel => record.rulesLevel ?? DEFAULT_LEVEL;
+export const levelOfRecord = (record: Pick<ProtoRecord, "rulesLevel" | "editionId">): RulesLevel => readLevel(record.rulesLevel ?? DEFAULT_LEVEL, rulesetOf(record.editionId));
 
 /** Where the record's time falls against a part's printed dates: production, prototype, or neither. No year and no era is no limit. A part with no production year
  * (prototype only) is "production" from its prototype year to its extinction, at the part's own rules level. */
@@ -76,24 +76,36 @@ export function itemLevel(row: EquipmentRow, record: ProtoRecord, catalog: Catal
   return levelIn(equipmentLevel(seen), itemPhase(row, record, catalog), row.prototypeLevel);
 }
 
+/** Whether the edition lists the row for a ProtoMech: on its lists, and for an edition that gives levels by list at the first level only (its own book's equipment: a second book such as Maximum Tech has
+ * no ProtoMech rules, so what it lists for 'Mechs is not a ProtoMech's), unless the lists are lifted at the record's level. */
+export const protoListed = (row: EquipmentRow, record: Pick<ProtoRecord, "editionId" | "rulesLevel">): boolean => {
+  const ruleset = rulesetOf(record.editionId);
+  return rowOffered(row, record.editionId, record.rulesLevel) && (listsOpen(ruleset, record.rulesLevel) || reachesListed("equipment", row.id, ruleset, ruleset.levels[0]));
+};
+
 /** Whether the row is on offer: mountable, on the edition's list, at or under the rules level, Clan or Star League technology and in the record's time. `everything` lifts the tech base and time limits. */
 export function itemAvailable(row: EquipmentRow, record: ProtoRecord, catalog: Catalog, everything = false): boolean {
-  if (!protoMountable(row) || !configAllows(row, record) || !inGame(row.games, rulesetOf(record.editionId), record.rulesLevel)) return false;
+  // The row as the record's edition sees it: an edition's book may name a unit type for a row that the catalog row does not (data/equipment/master-rules.ts).
   const seen = catalog.rowFor(row.id, record.editionId) ?? row;
+  if (!protoMountable(seen) || !configAllows(row, record) || !inGame(row.games, rulesetOf(record.editionId), record.rulesLevel) || !protoListed(row, record)) return false;
+  const ruleset = rulesetOf(record.editionId);
   const level = equipmentLevel(seen);
-  if (!levelAtLeast(levelOfRecord(record), level)) return false;
+  // An edition whose book marks no rules levels asks none (as for a 'Mech), and one that keeps each base to its own equipment lends no Star League Inner Sphere item.
+  const reaches = (needed: typeof level) => !asksLevels(ruleset) || levelAtLeast(levelOfRecord(record), needed);
+  if (!reaches(level)) return false;
   if (everything) return true;
-  if (!(isMixed(record) ? baseFits(row.techBase, "mixed") : row.techBase === "clan" || isStarLeagueTech(row.techBase, seen.availability))) return false;
+  if (!(isMixed(record) ? baseFits(row.techBase, "mixed") : row.techBase === "clan" || (lendsStarLeague(ruleset) && isStarLeagueTech(row.techBase, seen.availability)))) return false;
   if (pastEraCap(subjectOf(record), ownSpans(subjectOf(record), row.techBase, seen.availability))) return false;
   const phase = itemPhase(row, record, catalog);
-  return phase === "production" || (phase === "prototype" && levelAtLeast(levelOfRecord(record), levelIn(level, phase, row.prototypeLevel)));
+  return phase === "production" || (phase === "prototype" && reaches(levelIn(level, phase, row.prototypeLevel)));
 }
 
 /** The catalog rows to offer the unit, as the record's edition sees them; the rows in `keep` (what is already mounted) are always on the list. */
 export function offeredEquipment(record: ProtoRecord, catalog: Catalog, everything = false, keep: string[] = []): EquipmentRow[] {
   const out: EquipmentRow[] = [];
   for (const base of catalog.all()) {
-    if (keep.includes(base.id) ? protoMountable(base) : itemAvailable(base, record, catalog, everything)) out.push(catalog.rowFor(base.id, record.editionId) ?? base);
+    const seen = catalog.rowFor(base.id, record.editionId) ?? base;
+    if (keep.includes(base.id) ? protoMountable(seen) : itemAvailable(base, record, catalog, everything)) out.push(seen);
   }
   return out;
 }

@@ -133,6 +133,18 @@ describe("a superheavy 'Mech", () => {
     expect(cost.lines.find((l) => l.label === "Actuators")?.cost).toBe(2 * 145 * (2 * (100 + 50 + 80) + 2 * (150 + 80 + 120)));
   });
 
+  it("prices Clan endo steel on a superheavy 'Mech at the one printed price, with a note, as it does on a standard 'Mech", () => {
+    const record = editRecord(omega(), (d) => {
+      d.tons = 145;
+      d.chassis.engine = { type: "xl", rating: 290 };
+      d.chassis.structure = "endo-steel-clan";
+    });
+    const cost = unitCost(record, catalog);
+    expect(cost.lines.find((l) => l.label === "Internal structure (endo-steel-clan)")?.cost).toBe(2_320_000);
+    expect(cost.unpriced).toEqual([]);
+    expect(cost.notes.join(" ")).toMatch(/endo-steel-clan.*Inner Sphere price/);
+  });
+
   it("counts a superheavy engine by its own table and the gyro as a standard one", () => {
     const bv = battleValue(omega(), catalog);
     // 150 tons x 0.5 for the gyro; the 227 structure points x 1.5 x the superheavy XL modifier 0.75 (an Inner Sphere XL on a standard 'Mech is 0.5)

@@ -19,7 +19,7 @@ import type { Catalog } from "./catalog";
 import { bvEntryOf } from "./bv";
 import { engineTons } from "./mech";
 import type { OfficialMark, TechBase } from "./mech";
-import { own, roundHalfUp, tidy } from "./walk";
+import { own, roundHalfUp, stemOf, tidy } from "./walk";
 
 export type { AeroShape, AeroType, FighterKind };
 export type AeroUse = "civilian" | "military";
@@ -37,6 +37,8 @@ export interface AeroMount {
   aft?: true;
   /** The size the player chose for an item sold by size, as on a 'Mech mount. */
   amount?: number;
+  /** Set only on a resolved OmniFighter configuration: this item is one of the configuration's pods, not fixed equipment of the base (rules/aero-omni.ts). */
+  pod?: true;
 }
 
 export interface AeroBay {
@@ -194,7 +196,7 @@ function numbers(v: unknown): Record<string, number> {
   return isObject(v) ? (Object.fromEntries(Object.entries(v).filter(([, n]) => isNumber(n))) as Record<string, number>) : {};
 }
 
-const MOUNT_KEYS = ["id", "equipmentId", "name", "arc", "bay", "aft", "amount"] as const;
+const MOUNT_KEYS = ["id", "equipmentId", "name", "arc", "bay", "aft", "amount", "pod"] as const;
 function mountOf(v: Record<string, unknown>, index: number): AeroMount {
   const mount: AeroMount = {
     ...unknownKeys(v, MOUNT_KEYS),
@@ -206,6 +208,7 @@ function mountOf(v: Record<string, unknown>, index: number): AeroMount {
   if (isString(v.bay)) mount.bay = v.bay;
   if (v.aft === true) mount.aft = true;
   if (isNumber(v.amount)) mount.amount = v.amount;
+  if (v.pod === true) mount.pod = true;
   return mount;
 }
 
@@ -459,7 +462,8 @@ export function fighterArcs(record: AeroRecord, catalog?: Catalog): FighterArc[]
   if (!arms || fighterKind(record) === undefined) return [];
   return locationsOf(record).arcs.map((arc) => {
     const inArc = record.mounts.filter((m) => m.arc === arc);
-    const counted = inArc.filter((m) => arms.countsAmmo === true || !isAmmoMount(m, catalog));
+    // The limit is on weapons: ammunition counts only where the edition says (AeroTech), and what the edition names as taking no slot (CASE) never does.
+    const counted = inArc.filter((m) => (arms.countsAmmo === true || !isAmmoMount(m, catalog)) && !(arms.noSlot ?? []).includes(stemOf(m.equipmentId ?? "")));
     const weaponTons = tidy(inArc.filter((m) => !isAmmoMount(m, catalog)).reduce((sum, m) => sum + (mountFacts(m, record.editionId, catalog)?.tons ?? 0), 0));
     return { arc, items: counted.length, limit: arms.items - (patchwork ? patchworkSlotsAt(record, arc) : lost.includes(arc) ? 1 : 0), weaponTons, ...(arc === "AF" && arms.aftTons !== undefined ? { tonsLimit: arms.aftTons } : {}) };
   });

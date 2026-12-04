@@ -3,13 +3,13 @@
 // shares. Nothing here throws: an item the book prints no BV for is left out of the total and listed in `unvalued`, and `complete` says so.
 import { VEHICULAR_STEALTH } from "../../data/chassis";
 import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, TARGET_MODIFIER, TARGETING_COMPUTER_IDS } from "../../data/bv";
-import { AIRBORNE_MOTIVES, VEHICLE_BV, motiveOf } from "../../data/vehicle";
+import { AIRBORNE_MOTIVES, VEHICLE_BV, VEHICLE_BV2_NO_BV, motiveOf } from "../../data/vehicle";
 import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, munitionAmmoEntry, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
 import { bvWithMunition, chosenMunition, grenadeExtraBv } from "../munitions";
 import type { PilotSkills } from "../bv";
 import { isModularArmor, modularPoints } from "../advanced-armor";
 import type { Catalog } from "../catalog";
-import { own, tidy, roundHalfUp } from "../walk";
+import { own, roundHalfUp, stemOf, tidy } from "../walk";
 import { assignedArmor, flankMP, itemFacts, rowOf, structurePoints } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 import { armorLocations } from "./vehicle";
@@ -28,6 +28,11 @@ export interface VehicleBvResult {
   /** Items the book prints no BV for: left out of the total. */
   unvalued: string[];
   complete: boolean;
+  /** Battle Value 1 only (rules/vehicle/bv1.ts): the sum rounded before the skill multiplier, as the book rounds it, and the items it gives no BV of their own, each with the page that says so. */
+  baseBv?: number;
+  noBv?: string[];
+  /** Battle Value 1 under an edition with Level Three rules, when one of them changes the figure: the Level Two figure and why it is the one the book's unit tables print. */
+  levelThreeNote?: string;
 }
 
 /** Target Movement Modifier for the hexes moved at flank (Total Warfare p. 117), and 1 more for a VTOL or WiGE (Total Warfare pp. 55 and 117; TechManual p. 316 note). A vehicle with
@@ -96,6 +101,8 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
       continue;
     }
     if (isModularArmor(row.id)) continue; // its points are in the armor total; it has no Battle Value of its own
+    // Cargo space has no Battle Value either: the book's Hephaestus example (BV v4.1 p. 308, `VEHICLE_BV2_NO_BV`) counts none for the 4 tons its base keeps.
+    if (VEHICLE_BV2_NO_BV.stems.includes(stemOf(row.id))) continue;
     if (ARTEMIS_IDS[row.id] !== undefined) {
       artemis[m.location] = (artemis[m.location] ?? 0) + 1;
       continue;

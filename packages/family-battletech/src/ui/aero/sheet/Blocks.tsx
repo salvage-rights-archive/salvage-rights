@@ -6,7 +6,8 @@ import { AERO_HEAT_TOP, AT1_HEAT, FIGHTER_RETURN, FLAGGED_HEAT, GROUND_MOVEMENT,
 import type { SheetProfile } from "../../../data/aero-sheet";
 import Frame from "../../sheet/Frame";
 import type { Rect } from "../../sheet/Frame";
-import { MAX_SINKS_DRAWN } from "../../sheet/HeatData";
+import { FIXED_SHADE } from "../../sheet/CriticalTable";
+import { HEAT_NOTE, MAX_SINKS_DRAWN } from "../../sheet/HeatData";
 import { INK, squeeze } from "../../sheet/text";
 import { linesFor } from "./facts";
 import type { FighterFacts } from "./facts";
@@ -50,6 +51,9 @@ export function Blank({ x, y, w, label, value }: { x: number; y: number; w: numb
 // ---- Data and inventory -------------------------------------------------------------------------------------------------------------------
 
 const RANGES = "Range brackets in hexes: SRV 0-6, MRV 7-12, LRV 13-20, ERV 21-25";
+/** What a base's two pod space lines take from the inventory below them: their height, and the inventory lines it then loses (`podSpaceLines`). */
+const POD_SPACE_ROOM = 56;
+const podSpaceLines = (profile: SheetProfile): number => Math.ceil(POD_SPACE_ROOM / (profile.layout === "current" ? 32 : 30));
 
 export function DataBlock({ rect, facts, profile }: Props) {
   const { x, y, w } = rect;
@@ -80,7 +84,18 @@ export function DataBlock({ rect, facts, profile }: Props) {
           <Check x={x + 570} y={y + 204} on={false} label="STOL" />
         </g>
       )}
-      {!at1 && <Inventory rect={{ x, y: y + 236, w, h: rect.h - 236 }} facts={facts} profile={profile} />}
+      {/* An OmniFighter base is no unit and has no Battle Value: its pod space is printed here, under the tech base line, and the inventory starts below it. */}
+      {facts.podSpace !== undefined && (
+        <g data-podspace="">
+          <text x={x + 24} y={y + 236} fontSize={20} fontWeight={700} fill={INK} {...squeeze(facts.podSpace.tons, 20, w - 48, true)}>
+            {facts.podSpace.tons}
+          </text>
+          <text x={x + 24} y={y + 260} fontSize={20} fill={INK} {...squeeze(facts.podSpace.slots, 20, w - 48)}>
+            {facts.podSpace.slots}
+          </text>
+        </g>
+      )}
+      {!at1 && <Inventory rect={{ x, y: y + 236 + POD_SPACE_ROOM * Number(facts.podSpace !== undefined), w, h: rect.h - 236 - POD_SPACE_ROOM * Number(facts.podSpace !== undefined) }} facts={facts} profile={profile} />}
     </Frame>
   );
 }
@@ -91,7 +106,7 @@ function Inventory({ rect, facts, profile }: Props) {
   const pitch = current ? 70 : 62;
   const av = w - 24 - 4 * pitch;
   const columns = { qty: 24, name: current ? 80 : 24, loc: av - 112, ht: av - 46, av };
-  const MAX = linesFor(profile);
+  const MAX = linesFor(profile) - (facts.podSpace === undefined ? 0 : podSpaceLines(profile));
   const shown = facts.weapons.slice(0, MAX);
   const rowH = current ? 32 : 30;
   const top = y + 58;
@@ -128,6 +143,7 @@ function Inventory({ rect, facts, profile }: Props) {
         const base = top + (index + 1) * rowH;
         return (
           <g key={index} data-line={line === undefined ? undefined : ""}>
+            {line?.fixed === true && facts.omni?.base !== true && <rect data-fixed="" x={x + 20} y={base - 24} width={w - 40} height={rowH - 2} fill={FIXED_SHADE} />}
             <Rule x1={x + 20} x2={x + w - 20} y={base + 4} />
             {line && (
               <>
@@ -157,7 +173,7 @@ function Inventory({ rect, facts, profile }: Props) {
       })}
       {facts.weapons.length > MAX && (
         <text x={x + 24} y={top + (MAX + 1) * rowH + 4} fontSize={20} fill={INK}>
-          {`${String(facts.weapons.length - MAX)} more lines are in the text version of this sheet.`}
+          {`${String(facts.weapons.length - MAX)} more ${facts.weapons.length - MAX === 1 ? "line is" : "lines are"} in the text version of this sheet.`}
         </text>
       )}
       <text x={x + 24} y={top + (MAX + 2) * rowH + 6} fontSize={22} fontWeight={700} fill={INK}>
@@ -181,12 +197,13 @@ export function EquipmentAreas({ rect, facts }: { rect: Rect; facts: FighterFact
         const box = { x: rect.x + (index % 2) * (w + 20), y: rect.y + Math.floor(index / 2) * (h + 20), w, h };
         const lines = facts.weapons.filter((line) => line.loc.split(" ")[0] === code);
         const ammo = facts.ammo.filter((line) => line.includes(`(${code})`));
-        const rows = [...lines.map((line) => ({ text: `${line.qty > 1 ? `${String(line.qty)} x ` : ""}${line.name}`, figures: `Ht ${line.heat}  Dmg ${line.damage}  Rng ${line.hexes}` })), ...ammo.map((text) => ({ text, figures: "" }))];
+        const rows = [...lines.map((line) => ({ text: `${line.qty > 1 ? `${String(line.qty)} x ` : ""}${line.name}`, figures: `Ht ${line.heat}  Dmg ${line.damage}  Rng ${line.hexes}`, fixed: line.fixed && facts.omni?.base !== true })), ...ammo.map((text) => ({ text, figures: "", fixed: false }))];
         const room = Math.floor((box.h - 70) / 62);
         return (
           <Frame key={code} rect={box} title={name.toUpperCase()}>
             {rows.slice(0, room).map((row, i) => (
               <g key={i} data-line="">
+                {row.fixed && <rect data-fixed="" x={box.x + 12} y={box.y + 70 + i * 62 - 24} width={box.w - 24} height={56} fill={FIXED_SHADE} />}
                 <text x={box.x + 20} y={box.y + 70 + i * 62} fontSize={22} fill={INK} {...squeeze(row.text, 22, box.w - 40)}>
                   {row.text}
                 </text>
@@ -299,7 +316,7 @@ export function HeatData({ rect, facts }: Props) {
   const rows = FLAGGED_HEAT.rows;
   const tableTop = y + 150;
   const circlesTop = y + rect.h - 120;
-  const pitch = 26;
+  const pitch = 24;
   const sinkLine = `Heat Sinks: ${String(facts.sinks.total)} (${String(facts.sinks.capacity)})`;
   return (
     <Frame rect={rect} title="HEAT DATA">
@@ -326,6 +343,10 @@ export function HeatData({ rect, facts }: Props) {
           </g>
         ))}
       </g>
+      {/* What the asterisk on the heading stands for: the scale down the sheet's edge stars each level the table lists. */}
+      <text x={x + 24} y={tableTop + 18 + pitch * rows.length + 2} fontSize={18} fill={INK} {...squeeze(HEAT_NOTE, 18, w - 48)}>
+        {HEAT_NOTE}
+      </text>
       <SinkCircles x={x + 24} y={circlesTop} w={w - 48} count={facts.sinks.total} rows={3} />
     </Frame>
   );

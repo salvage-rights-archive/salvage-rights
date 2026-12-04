@@ -5,13 +5,13 @@ const HOME = `${DEV}${CLASSIC}/home`;
 
 test("edition: a unit built under the Core Rulebook cites that play book in the editor and on its sheet", async ({ page }) => {
   await page.goto(HOME);
-  await page.getByLabel("Edition").selectOption("bcr-tm");
+  await page.getByLabel("Edition", { exact: true }).selectOption("bcr-tm");
   const form = page.getByRole("form", { name: "Build a new one" });
   await form.getByLabel("Name").fill("Edition Walker");
   await form.getByLabel("Year").fill("3060");
   await form.getByRole("button", { name: "Start building" }).click();
   await expectPage(page.getByText("Built under: Core Rulebook (BCR) / TechManual")).toBeVisible();
-  await expect(page.getByRole("region", { name: "Battle Value and cost" })).toContainText("movement heat p. 102");
+  await expect(page.getByRole("region", { name: "BV2 (Battle Value 2) and cost" })).toContainText("movement heat p. 102");
   await page.getByRole("link", { name: "Record sheet" }).click();
   await expect(page.getByRole("img", { name: "Edition Walker record sheet" })).toContainText("Rules edition: Core Rulebook (BCR) / TechManual");
 });

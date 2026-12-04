@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { DEFAULT_EDITION, EDITIONS, editionName, newer, playCites } from "../data/editions";
-import { ammoLines, createCatalog, expand, inventoryLines, loadCatalog, podMountable, type EquipmentGroup } from "./catalog";
+import { ammoLines, ammoSlotLabels, createCatalog, expand, inventoryLines, loadCatalog, podMountable, type EquipmentGroup } from "./catalog";
 import { bipedRecord, mount } from "./fixtures";
 
 const TM = { book: "TechManual", page: 341 };
@@ -34,6 +34,23 @@ const row = (id: string) => {
   if (!found) throw new Error(`no row ${id} in the test table`);
   return found;
 };
+
+describe("a row only an older edition prints (`onlyEditions`)", () => {
+  const only = (id: string, name: string, techBase: "inner-sphere" | "clan" = "inner-sphere") => ({ id, name, techBase, onlyEditions: ["old-ed"], tons: 1, availability: [{ from: 2000 }] });
+  const withOnly = (...items: ReturnType<typeof only>[]) => createCatalog(expand([...GROUPS, { defaults: { kind: "weapon", cite: TM, checked: "page", slots: 1 }, items }]));
+  it("matches a name only for a caller whose edition is one of its editions", () => {
+    const cat = withOnly(only("old-gun-is", "Old Gun"));
+    expect([cat.match("Old Gun", "inner-sphere")?.id, cat.match("Old Gun", "inner-sphere", "test-ed")?.id, cat.match("Old Gun", "inner-sphere", "old-ed")?.id]).toEqual([undefined, undefined, "old-gun-is"]);
+    expect(cat.match("Old Gun", "clan", "old-ed")).toBeUndefined();
+    expect(cat.match("PPC", "inner-sphere", "old-ed")?.id).toBe("ppc-is");
+  });
+  it("still may not share a name with another row of its tech base", () => {
+    expect(() => withOnly(only("old-ppc-is", "PPC"))).toThrow(/same name/);
+    expect(() => withOnly(only("old-jj-is", "Jump Jets"))).toThrow(/same name/);
+    expect(() => withOnly(only("old-a-is", "Old Gun"), only("old-b-is", "Old Gun"))).toThrow(/same name/);
+    expect(() => withOnly(only("old-gun-clan", "PPC", "clan"))).not.toThrow();
+  });
+});
 
 describe("expand", () => {
   it("fills an item from its group's defaults and lets the item override them", () => {
@@ -371,6 +388,16 @@ describe("missile munitions from TO:AUE pp. 226-229 and IO:AE p. 213", () => {
     const record = bipedRecord({ mounts: [mount("l", "lrm-10-is", "RT", 0), mount("a", "ammo-heat-seeking-lrm-is", "LT", 0), mount("s", "ammo-smoke-lrm-is", "CT", 0)] });
     expect(ammoLines(record, real).map((l) => [l.name, l.shots])).toEqual([["Heat-Seeking LRM Ammo", 6], ["Smoke LRM Ammo", 12]]); // LRM 10 carries 12 a ton
   });
+
+  it("a Clan special munition names its launcher on the sheet, as the Inner Sphere one does", async () => {
+    const real = await loadCatalog();
+    const clan = bipedRecord({ techBase: "clan", mounts: [mount("l", "lrm-15-clan", "RT", 0), mount("a", "ammo-lrm-15-clan", "LT", 0), mount("s", "ammo-swarm-clan", "CT", 0)] });
+    expect([...ammoSlotLabels(clan, real).values()]).toEqual(["Ammo (LRM 15) 8", "Ammo (LRM 15 Swarm) 8"]);
+    expect(ammoLines(clan, real).map((l) => [l.name, l.shots])).toEqual([["LRM 15 Ammo", 8], ["Swarm LRM Ammo", 8]]);
+    // With no LRM on the unit there is no launcher to name: the bin keeps its own name and no shots.
+    const none = bipedRecord({ techBase: "clan", mounts: [mount("s", "ammo-swarm-clan", "CT", 0)] });
+    expect([...ammoSlotLabels(none, real).values()]).toEqual(["Ammo (Swarm LRM)"]);
+  });
 });
 
 describe("Tactical Operations: Advanced Units and Equipment unit-type columns (printed pp. 217, 219, 221, 223)", () => {
@@ -417,6 +444,12 @@ describe("EDITIONS", () => {
     expect(editionName("bcr-tm")).toBe("Core Rulebook (BCR) / TechManual");
     expect(playCites("total-warfare")).toContain("Total Warfare (Catalyst Game Labs): weapon figures p. 303-304");
     expect(playCites("bcr-tm")).toContain("target movement modifier p. 68");
+  });
+
+  it("cites Master Rules, Revised's own pages, each read against the page printed number", () => {
+    expect(playCites("master-rules-revised")).toBe(
+      "BattleTech Master Rules, Revised Edition (FanPro): weapon figures p. 121-123; movement heat p. 47; heat effects p. 47-48; target movement modifier p. 33; MASC p. 145; triple-strength myomer p. 148; stealth armor p. 147; physical weapons p. 41; damage transfer p. 35.",
+    );
   });
 
   it("applies a row's bcr-tm override only under that edition, from the real table", async () => {

@@ -1,6 +1,7 @@
 // The sheet's content as text, for a screen reader: the 'Mech data as a list of terms, the inventory as a table, and the
 // armor and structure points of each location as a list. Visually hidden, and not printed.
 import { EMPTY_SLOT } from "../../data/sheet";
+import { mapsheetsText } from "../../rules/catalog";
 import { bracketed } from "./facts";
 import type { SheetFacts } from "./facts";
 import { armorText, structureText } from "./Diagrams";
@@ -18,12 +19,14 @@ export default function SheetText({ facts, record, marks = [], heading = "The re
     ["Tech base", facts.techBase],
     ["Rules edition", facts.edition],
     ...(facts.gothic ? [["Game", "BattleTech: Gothic"] as [string, string]] : []),
-    ["Rules level", facts.level],
+    ...(facts.level === undefined ? [] : [["Rules level", facts.level] as [string, string]]),
     ...(facts.frankenmech ? [["Build", "FrankenMech, built from donor parts"] as [string, string]] : []),
     ...(facts.year === undefined ? [] : [["Year", facts.year] as [string, string]]),
     ...(facts.gothic ? ([["Frayed MechWarrior", "check box"], ...(facts.gothic.handler ? [["Handler", "check box"]] : []), ...(facts.gothic.searchlight ? [["Searchlight", "check box"]] : [])] as [string, string][]) : []),
     ["Heat sinks", facts.heatSinks.summary],
-    ["Battle Value", `${facts.battleValue} (${facts.battleValueFrom})`],
+    ...(facts.engineHeatNote === undefined ? [] : [["Engine heat", facts.engineHeatNote] as [string, string]]),
+    [facts.bvLabel, `${facts.battleValue} (${facts.battleValueFrom})`],
+    ...(facts.battleValueNote === undefined ? [] : [["Battle Value note", facts.battleValueNote.full] as [string, string]]),
     ...marks,
   ];
   const slots = facts.layout.supported ? facts.layout.locations : [];
@@ -57,10 +60,16 @@ export default function SheetText({ facts, record, marks = [], heading = "The re
               <td>{line.location}</td>
               <td>{line.heat}</td>
               <td>{line.damage}</td>
-              <td>{line.min}</td>
-              <td>{line.short}</td>
-              <td>{line.medium}</td>
-              <td>{line.long}</td>
+              {line.mapsheets === undefined ? (
+                <>
+                  <td>{line.min}</td>
+                  <td>{line.short}</td>
+                  <td>{line.medium}</td>
+                  <td>{line.long}</td>
+                </>
+              ) : (
+                <td colSpan={4}>{mapsheetsText(line.mapsheets)}</td>
+              )}
             </tr>
           ))}
         </tbody>

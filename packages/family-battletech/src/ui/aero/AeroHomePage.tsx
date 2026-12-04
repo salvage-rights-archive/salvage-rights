@@ -10,19 +10,30 @@ import { ERAS, SUB_ERAS, bookName } from "../../data/editions";
 import { eraChoice, eraList, useEraRoom } from "../eraChoice";
 import { eraCaptionText } from "../eraCaption";
 import { eraOutside, erasForTechBase, resolveEra, setEra } from "../../rules/availability";
+import { loadCatalog } from "../../rules/catalog";
+import type { Catalog } from "../../rules/catalog";
+import { copyName } from "../../rules/copy-edition";
+import { aeroBattleValue, aeroCost } from "../../rules/aero-bv";
+import { fighterAllowed, fighterOmni } from "../../rules/aero-omni";
+import type { FighterChassis } from "../../rules/aero-omni";
+import { duplicateChassis } from "../../rules/omni-core";
+import { ConfigurationRows } from "../editor/ConfigurationRows";
 import LevelSelect from "../editor/LevelSelect";
+import { aeroBvName } from "./AeroBvPanel";
 import GamePicture from "../GamePicture";
 import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import { draftMissing, newDraft, recordFromDraft, settle, techBaseOptionsFor, typeReady, typesAt, weightHint, yearErasOf } from "./edit";
 import type { AeroDraft } from "./edit";
 import { NumberField, SelectField, TextField } from "./fields";
 import { sheetProfileFor } from "../../data/aero-sheet";
-import { editorHref, sheetHref } from "./routes";
+import { AERO_EDITOR, AERO_SHEET, editorHref, sheetHref } from "./routes";
 import { downloadAero, fromAeroFile, openAeroStorage } from "./storage";
 import type { AeroEntry, AeroStorage } from "./storage";
 import "./aero.scss";
 
-const nameOf = (entry: AeroEntry): string => `${entry.record?.name.chassis ?? ""} ${entry.record?.name.model ?? ""}`.trim() || "Unnamed unit";
+const nameOf = (entry: AeroEntry): string => (entry.chassis ? entry.chassis.name.chassis.trim() : `${entry.record?.name.chassis ?? ""} ${entry.record?.name.model ?? ""}`.trim()) || "Unnamed unit";
+/** The edition a saved unit or chassis is built under; empty for one that cannot be read. */
+const editionOf = (entry: AeroEntry): string => entry.record?.editionId ?? entry.chassis?.editionId ?? "";
 const typeLabel = (editionId: string, unitType: string): string => AERO_EDITIONS.find((e) => e.id === editionId)?.types.find((t) => t.type === unitType)?.label ?? unitType;
 const bookLines = (edition: (typeof AERO_EDITIONS)[number]): string[] =>
   [...new Set(edition.books.map((b) => `${bookName(b.title)}, ${b.printing}${b.errata === undefined ? "" : `, errata ${b.errata}`}`))];
@@ -34,6 +45,11 @@ export default function AeroHomePage() {
   const [status, setStatus] = useState("");
   const [problem, setProblem] = useState("");
   const [draft, setDraft] = useState<AeroDraft>(() => newDraft());
+  /** True when the Omni box of the form is ticked: the fighter is made as an OmniFighter chassis (a base with an empty Prime). */
+  const [omniWanted, setOmniWanted] = useState(false);
+  const [catalog, setCatalog] = useState<Catalog>();
+  /** The chassis rows opened to show their configurations. */
+  const [openRows, setOpenRows] = useState<ReadonlySet<string>>(new Set());
   const keepRef = useRef<HTMLButtonElement>(null);
   const openerRef = useRef<HTMLElement | null>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -61,7 +77,10 @@ export default function AeroHomePage() {
       try {
         const s = await openAeroStorage();
         setStorage(s);
-        setEntries(await s.list());
+        const list = await s.list();
+        setEntries(list);
+        // The catalog is needed only to work out the figures of a chassis's configurations.
+        if (list.some((e) => e.chassis)) void loadCatalog().then(setCatalog).catch(() => undefined);
       } catch {
         setProblem(STORAGE_READ_FAILED);
       }
@@ -76,7 +95,12 @@ export default function AeroHomePage() {
     (entries.length === 0 ? emptyRef.current : headingRef.current)?.focus();
   }, [entries]);
 
-  const reload = (s: AeroStorage) => attempt(STORAGE_READ_FAILED, async () => void setEntries(await s.list()));
+  const reload = (s: AeroStorage) =>
+    attempt(STORAGE_READ_FAILED, async () => {
+      const list = await s.list();
+      setEntries(list);
+      if (list.some((e) => e.chassis) && catalog === undefined) void loadCatalog().then(setCatalog).catch(() => undefined);
+    });
 
   const remove = async (id: string) => {
     if (!storage) return;
@@ -91,8 +115,14 @@ export default function AeroHomePage() {
   };
   const duplicate = async (entry: AeroEntry) => {
     const record = entry.record;
+    if (storage && entry.chassis) {
+      const chassis = entry.chassis;
+      if (!(await attempt(STORAGE_WRITE_FAILED, () => storage.saveChassis(duplicateChassis(chassis))))) return;
+      if (await reload(storage)) say(`Copy of ${nameOf(entry)} saved.`);
+      return;
+    }
     if (!storage || !record) return;
-    const copy = { ...structuredClone(record), id: crypto.randomUUID(), name: { ...record.name, model: `${record.name.model} (copy)` } };
+    const copy = { ...structuredClone(record), id: crypto.randomUUID(), name: { ...record.name, model: copyName(record.name.model) } };
     if (!(await attempt(STORAGE_WRITE_FAILED, () => storage.save(copy)))) return;
     if (await reload(storage)) say(`Copy of ${nameOf(entry)} saved.`);
   };
@@ -100,10 +130,14 @@ export default function AeroHomePage() {
   const ready = typeReady(draft.editionId, draft.unitType);
   const missing = draftMissing(draft);
   const canBuild = storage !== undefined && draft.chassis.trim() !== "" && draft.tons > 0 && ready && missing === "";
+  // Omni is offered where the family says an OmniFighter may be built: an aerospace fighter, in an edition whose book has them (hidden elsewhere, never marked).
+  const omniOffered = fighterAllowed({ unitType: draft.unitType, editionId: draft.editionId }).ok;
   const build = async () => {
     if (!storage || !canBuild) return;
     const made = recordFromDraft(draft);
-    if (!(await attempt(STORAGE_WRITE_FAILED, () => storage.save(made)))) return;
+    // An OmniFighter is a chassis (its fixed base and a Prime to start) and is saved as one.
+    const write = omniOffered && omniWanted ? async () => storage.saveChassis(fighterOmni.split(made, [], () => crypto.randomUUID(), await loadCatalog())) : () => storage.save(made);
+    if (!(await attempt(STORAGE_WRITE_FAILED, write))) return;
     void navigate(editorHref(made.id));
   };
 
@@ -127,18 +161,27 @@ export default function AeroHomePage() {
       if (!result.ok) message = result.message;
       else {
         const used = new Set((await storage.list()).map((e) => e.id));
-        const record = used.has(result.record.id) ? { ...result.record, id: crypto.randomUUID() } : result.record;
-        if ((await attempt(STORAGE_WRITE_FAILED, () => storage.save(record))) && (await reload(storage))) say("Unit imported.");
+        const write =
+          "chassis" in result
+            ? (() => {
+                const chassis: FighterChassis = used.has(result.chassis.id) ? { ...result.chassis, id: crypto.randomUUID() } : result.chassis;
+                return () => storage.saveChassis(chassis);
+              })()
+            : (() => {
+                const record = used.has(result.record.id) ? { ...result.record, id: crypto.randomUUID() } : result.record;
+                return () => storage.save(record);
+              })();
+        if ((await attempt(STORAGE_WRITE_FAILED, write)) && (await reload(storage))) say("Unit imported.");
       }
     }
     if (message) setProblem(message);
     input.value = "";
   };
 
-  const readable = entries.filter((entry) => entry.record !== undefined);
-  const broken = entries.filter((entry) => entry.record === undefined);
+  const readable = entries.filter((entry) => entry.record !== undefined || entry.chassis !== undefined);
+  const broken = entries.filter((entry) => entry.record === undefined && entry.chassis === undefined);
   // Saved units under their editions, in the editions' order; an edition the app does not know comes last under its own id.
-  const editionIds = [...AERO_EDITIONS.map((e) => e.id), ...new Set(readable.map((e) => e.record?.editionId ?? "").filter((id) => !AERO_EDITIONS.some((e) => e.id === id)))];
+  const editionIds = [...AERO_EDITIONS.map((e) => e.id), ...new Set(readable.map(editionOf).filter((id) => !AERO_EDITIONS.some((e) => e.id === id)))];
   const types = AERO_EDITIONS.find((e) => e.id === draft.editionId)?.types ?? [];
   const row = types.find((t) => t.type === draft.unitType);
   const yearEras = yearErasOf(draft);
@@ -162,7 +205,7 @@ export default function AeroHomePage() {
         <ul className="aero-editions">
           {AERO_EDITIONS.map((edition) => {
             const art = AERO_EDITION_ART[edition.id]?.artwork;
-            const count = readable.filter((e) => e.record?.editionId === edition.id).length;
+            const count = readable.filter((e) => editionOf(e) === edition.id).length;
             return (
               <li key={edition.id}>
                 {art && <img src={art.src} alt={art.alt} width={800} height={600} loading="lazy" />}
@@ -202,13 +245,96 @@ export default function AeroHomePage() {
           </p>
         )}
         {editionIds.map((editionId) => {
-          const here = readable.filter((e) => e.record?.editionId === editionId);
+          const here = readable.filter((e) => editionOf(e) === editionId);
           if (here.length === 0) return null;
           return (
             <div key={editionId} role="group" aria-label={aeroEditionName(editionId)}>
               <h3>{aeroEditionName(editionId)}</h3>
               <ul className="bt-list">
                 {here.map((entry) => {
+                  const chassis = entry.chassis;
+                  if (chassis) {
+                    const chassisName = nameOf(entry);
+                    const configurations = `${String(chassis.configurations.length)} configuration${chassis.configurations.length === 1 ? "" : "s"}`;
+                    const expanded = openRows.has(entry.id);
+                    return (
+                      <li key={`omni-${entry.id}`} className="bt-row">
+                        <span className="bt-row__text">
+                          <strong>{chassisName}</strong>
+                          {` OmniFighter, ${String(chassis.tons)} tons, ${configurations}`}
+                          <span className="bt-row__credit">{typeLabel(chassis.editionId, chassis.base.unitType)}</span>
+                        </span>
+                        <span className="bt-row__actions">
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-expanded={expanded}
+                            aria-controls={`omni-configs-${entry.id}`}
+                            aria-label={`Configurations of ${chassisName}`}
+                            onClick={() => {
+                              const next = new Set(openRows);
+                              if (next.has(entry.id)) next.delete(entry.id);
+                              else next.add(entry.id);
+                              setOpenRows(next);
+                            }}
+                          >
+                            Configurations
+                          </button>
+                          <Link className="bt-button" aria-label={`Open ${chassisName}`} to={editorHref(entry.id)}>
+                            Open
+                          </Link>
+                          {sheetProfileFor(chassis.editionId, chassis.base.unitType) && (
+                            <Link className="bt-button bt-button--secondary" aria-label={`Record sheet of ${chassisName}`} to={sheetHref(entry.id)}>
+                              Sheet
+                            </Link>
+                          )}
+                          <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${chassisName}`} onClick={() => { void duplicate(entry); }}>
+                            Duplicate
+                          </button>
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-label={`Export ${chassisName}`}
+                            onClick={() => {
+                              downloadAero(chassis);
+                              say("Export started.");
+                            }}
+                          >
+                            Export
+                          </button>
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-label={`Delete ${chassisName}`}
+                            onClick={(event) => {
+                              openerRef.current = event.currentTarget;
+                              setConfirming({ id: entry.id, name: chassisName });
+                            }}
+                          >
+                            Delete
+                          </button>
+                        </span>
+                        <div id={`omni-configs-${entry.id}`} className="bt-row__configs" hidden={!expanded}>
+                          {expanded && (
+                            <ConfigurationRows
+                              chassis={chassis}
+                              editorRoute={AERO_EDITOR}
+                              sheetRoute={AERO_SHEET}
+                              detail={(id) => {
+                                const resolved = fighterOmni.resolve(chassis, id);
+                                if (!resolved) return null;
+                                if (!catalog) return <span className="bt-row__credit">Working out the figures.</span>;
+                                const bv = aeroBattleValue(resolved, catalog);
+                                const cost = aeroCost(resolved, catalog);
+                                const parts = [bv === null ? undefined : `${aeroBvName(resolved.editionId)} ${bv.total.toLocaleString("en-US")}`, cost === null ? undefined : `${cost.total.toLocaleString("en-US")} C-bills`].filter((p) => p !== undefined);
+                                return parts.length === 0 ? null : <span className="bt-row__credit">{parts.join(", ")}</span>;
+                              }}
+                            />
+                          )}
+                        </div>
+                      </li>
+                    );
+                  }
                   const record = entry.record;
                   if (!record) return null;
                   const name = nameOf(entry);
@@ -363,6 +489,19 @@ export default function AeroHomePage() {
                 setDraft(settle({ ...draft, unitType }));
               }}
             />
+            {omniOffered && (
+              <label className="bt-check bt-grid__wide" htmlFor="bt-new-aero-omni">
+                <input
+                  id="bt-new-aero-omni"
+                  type="checkbox"
+                  checked={omniWanted}
+                  onChange={(event) => {
+                    setOmniWanted(event.target.checked);
+                  }}
+                />
+                Omni (a base with pods, and configurations of them)
+              </label>
+            )}
             {draft.editionId === DEFAULT_AERO_EDITION && (
               <LevelSelect
                 id="bt-new-level"
@@ -416,7 +555,7 @@ export default function AeroHomePage() {
           </div>
           <p className="bt-hint">
             {ready
-              ? "You start with a standard engine, no fuel, no armor, no heat sinks and no equipment. The editor's rules check shows what is left to do."
+              ? `${omniOffered && omniWanted ? "An OmniFighter starts as a base with an empty Prime configuration. " : ""}You start with a standard engine, no fuel, no armor, no heat sinks and no equipment. The editor's rules check shows what is left to do.`
               : `${aeroEditionName(draft.editionId)} lists no unit type we can build yet. Its construction steps are not in the app.`}
           </p>
           <button type="submit" className="bt-button" disabled={!canBuild}>

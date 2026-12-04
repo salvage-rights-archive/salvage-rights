@@ -84,7 +84,10 @@ export const COCKPIT_COST: Sourced & { rows: Record<string, { cost: number; cite
     interface: { cost: 1_500_000, cite: { book: IO, page: 213 } },
     "interface-clan": { cost: 1_500_000, cite: { book: IO, page: 213 } },
     vrpp: { cost: 1_250_000, cite: { book: IO, page: 213 } },
-    primitive: { cost: 100_000, cite: { book: IO, page: 215 } },
+    // A Primitive BattleMech cockpit costs what the standard one does (IO:AE p.117, "including costs"; TechManual p.277), by the owner's ruling of 2026-12-03, which follows
+    // Mordel and MegaMek. The p.215 table prints 100,000 for it, the other printed figure (ledger conflict 141, reversed). The IndustrialMech row (50,000) stays: Mordel's
+    // Primitive IndustrialMech costs (im 537, 558, 140) match it. The aerospace fighter row (100,000, below in the aero costs) is untouched: no cached unit carries one.
+    primitive: { cost: 200_000, cite: { book: IO, page: 117 } },
     "primitive-industrial": { cost: 50_000, cite: { book: IO, page: 215 } },
     "superheavy-tripod": { cost: 500_000, cite: { book: IO, page: 217 } },
     superheavy: { cost: 300_000, cite: { book: IO, page: 215 } },
@@ -146,6 +149,14 @@ export const ENGINE_COST: Sourced & { divisor: number; rows: Record<string, { pe
     xxl: { perRating: 100_000, cite: { book: TO, page: 219 } },
     "xxl-clan": { perRating: 100_000, cite: { book: TO, page: 219 } },
     "prototype-xl": { perRating: 100_000, cite: { book: IO, page: 211 } },
+    // The large engines of Maximum Tech, Revised (Combined Engines Table, printed p. 58): twice the cost of the smaller ones, cumulative for the extralight and XXL kinds; only that edition has them.
+    large: { perRating: 10_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    "large-xl": { perRating: 40_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    "large-xl-clan": { perRating: 40_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    "large-xxl": { perRating: 200_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    "large-xxl-clan": { perRating: 200_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    "large-ice": { perRating: 2_500, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    "ice-low-tech": { perRating: 1_250, cite: { book: "Maximum Tech, Revised", page: 58 } },
     // Non-fusion engines, printed p.278 (a BattleMech may not use them; an IndustrialMech may)
     ice: { perRating: 1_250 },
     "fuel-cell": { perRating: 3_500 },
@@ -163,8 +174,11 @@ export const JUMP_JET_COST: Sourced & { rows: Record<string, { perJetSquared: nu
   cite: { book: TM, page: 278 },
   checked: "page",
   // UMUs cost as jump jets do, 200 x tonnage x (number of UMUs)^2 (TO:AUE p.223, footnote to the Construction Data table).
-  rows: { standard: { perJetSquared: 200 }, improved: { perJetSquared: 500 }, umu: { perJetSquared: 200 } },
+  // A prototype improved jump jet is built as a standard jump jet (IO:AE p.97) and no cost table prints a price of its own, so it takes the standard jet's.
+  rows: { standard: { perJetSquared: 200 }, improved: { perJetSquared: 500 }, "prototype improved": { perJetSquared: 200 }, umu: { perJetSquared: 200 } },
 };
+/** Mechanical jump boosters: 150 x the unit tons x the Jumping MP squared, for the set (TO:AUE printed p.223, the note to the Heavy Weapons and Equipment Construction Data table, whose cost column for the row points to it). */
+export const JUMP_BOOSTER_COST: Sourced & { perTonMpSquared: number } = { cite: { book: TO, page: 223 }, checked: "page", perTonMpSquared: 150 };
 /** MASC: 1,000 x engine rating x MASC tons (printed p.278; errata v8.0 corrects the printed "Engine Tonnage" to "Engine Rating"). */
 export const MASC_COST: Sourced & { perRatingTon: number } = { cite: { book: TM, page: 278 }, checked: "page", perRatingTon: 1_000 };
 /** Heat sinks of a fusion-engined 'Mech (printed p.278): singles cost for those over the engine's 10; doubles cost for all of them. */
@@ -175,9 +189,15 @@ export const HEAT_SINK_COST: Sourced & { rows: Record<string, { each: number; fr
     single: { each: 2_000, free: 10 },
     double: { each: 6_000, free: 0 },
     "double-clan": { each: 6_000, free: 0, assumed: true },
-    // TO:AUE p.217: 3,000 each for compact sinks and 6,000 for laser sinks; the free sinks of the engine are priced as for singles
-    compact: { each: 3_000, free: 10 },
+    // TO:AUE p.219 (construction data table): 3,000 each for compact sinks and 6,000 for laser sinks. TM p.278 frees only the single sinks above
+    // the engine's ten (the Mongoose example, TM p.275, frees them because they are single), and prints no row for compact sinks, so the free ten
+    // are not extended to them: a 'Mech with compact sinks pays for every one, the engine's ten included (owner's ruling of 2026-12-03).
+    compact: { each: 3_000, free: 0 },
     laser: { each: 6_000, free: 0 },
+    // IO:AE printed p.211 (Age of War equipment, 2559P) and p.213 (Late Succession Wars equipment, 3022P). A prototype double cannot be mounted in an engine
+    // (p.65), so the engine's ten free sinks must be single ones and every prototype sink is paid for.
+    "double-prototype": { each: 18_000, free: 0 },
+    "double-recovered": { each: 30_000, free: 0 },
   },
 };
 /** Armor: cost per ton of armor (printed p.278). */
@@ -254,7 +274,7 @@ export const CONFIGURATION_COST: Record<string, { structureFactor?: number; conv
 // (printed p.282). A catalog row with no key here is reported as unpriced, never guessed.
 // ---------------------------------------------------------------------------------------------------------------
 /** C-bills each; or per whole ton of the item's weight; or per ton of the 'Mech (the book's "xTT" formulas: spikes are 50 x tonnage). */
-export type Price = number | { perAmount: number } | { perTon: number } | { perUnitTon: number } | { perRating: number } | { perWeight: number; base?: number };
+export type Price = number | { perAmount: number } | { perTon: number } | { perUnitTon: number } | { perUnitTonSquared: number } | { perRating: number } | { perWeight: number; base?: number };
 // `perWeight` is C-bills for each ton of the item's own weight, not rounded to whole tons (a turret: 5,000 x the turret's tonnage), plus `base` where the table prints one (the drone operating system).
 interface PriceGroup extends Sourced {
   prices: Record<string, Price>;
@@ -262,8 +282,9 @@ interface PriceGroup extends Sourced {
 export const EQUIPMENT_COST: PriceGroup[] = [
   {
     // no printed BV/cost; inferred from Mordel unit totals, owner 2026-11-26.
-    // The heavy plasma rifle (catalog row flagged `bvInferred`, which covers the price too): no book we hold prints its cost. 320,000 is the figure that
-    // makes Mordel's cost for the Atlas AS7-Ln (unit 99519, 11,286,000) come out exactly; the light plasma rifle has no unit to work from and no price.
+    // The heavy plasma rifle (catalog row flagged `costInferred`): no book we hold prints its cost, and Mordel's author says the figure Mordel uses is his own
+    // invention, nothing published (his reply, 2026-12-02). 320,000 is the figure that makes Mordel's cost for the Atlas AS7-Ln (unit 99519, 11,286,000) come out
+    // exactly, so it only matches Mordel and has no book behind it; the light plasma rifle has no unit to work from and no price.
     cite: { book: "BattleTech Core Rulebook", page: 248 },
     checked: "text",
     prices: { "heavy-plasma-rifle": 320_000 },
@@ -275,24 +296,38 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     prices: { "srt-2": 10_000, "srt-4": 60_000, "srt-6": 80_000, "lrt-5": 30_000, "lrt-10": 100_000, "lrt-15": 175_000, "lrt-20": 250_000 },
   },
   {
-    // TO:AUE p.223 and p.217: the turrets cost a rate for each ton of the turret itself (xIT; the sponson pair's is for both sponsons); an armored
-    // component 150,000 for each slot it armors (xCS), and the row weighs half a ton a slot, so 300,000 a ton; the armored motive system 100,000 xIT
+    // TO:AUE p.217 (Heavy Weapons and Equipment Construction Data): an armored component 150,000 for each slot it armors (xCS; the row weighs half a ton a slot,
+    // so 300,000 a ton), the armored motive system 100,000 xIT, modular armor 10,000 a ton, and the cruise missiles
+    cite: { book: TO, page: 217 },
+    checked: "page",
+    prices: {
+      "armored-component": { perWeight: 300_000 }, "armored-motive-system": { perWeight: 100_000 }, "modular-armor": 10_000,
+      "cruise-missile-50": 900_000, "cruise-missile-70": 1_250_000, "cruise-missile-90": 2_550_000, "cruise-missile-120": 3_000_000,
+    },
+  },
+  {
+    // TO:AUE p.221 (the ammunition price beside the weapons is not kept): minesweeper, field base, hyperpulse generators, comm-scanner suites, tug adaptor,
+    // space mine dispenser and the ProtoMech Streak tube
+    cite: { book: TO, page: 221 },
+    checked: "page",
+    prices: {
+      minesweeper: 40_000, "mobile-field-base": 150_000, "mobile-hpg": 1_000_000_000, "ground-mobile-hpg": 4_000_000_000, "small-ncss": 50_000_000, "large-ncss": 250_000_000,
+      "naval-tug-adaptor": 100_000, "space-mine-dispenser": 15_000, "streak-lrm-protomech-tube": 15_000,
+    },
+  },
+  {
+    // TO:AUE p.223: the turrets cost a rate for each ton of the turret itself (xIT; the sponson pair is for both sponsons); the sub-capital cannons, lasers and missiles
+    // (the ammunition price beside the cannons and missiles is not kept); the VTOL jet booster is 10,000 an engine rating point; the satellite imagers and the VTOL mast
+    // mount; a reusable drop chute costs twice the chute it is made from (1,000, 3,000 and 5,000)
     cite: { book: TO, page: 223 },
     checked: "page",
     prices: {
       "battlemech-turret-shoulder": { perWeight: 10_000 }, "battlemech-turret-head": { perWeight: 10_000 }, "battlemech-turret-quad": { perWeight: 10_000 },
       "dual-turret": { perWeight: 5_000 }, "sponson-turret": { perWeight: 4_000 }, "vtol-chin-turret": { perWeight: 5_000 },
-      "armored-component": { perWeight: 300_000 }, "armored-motive-system": { perWeight: 100_000 }, "modular-armor": 10_000,
-      // p.221: sub-capital cannons, lasers and missiles (the ammunition price beside the cannons and missiles is not kept), cruise missiles (p.217), minesweeper,
-      // field base, hyperpulse generators, comm-scanner suites, tug adaptor, space mine dispenser, ProtoMech Streak tube; the VTOL jet booster is 10,000 an engine rating point (the sub-capital weapons are on p. 223, the rest p. 221)
       "light-scc": 330_000, "medium-scc": 780_000, "heavy-scc": 1_300_000, "scl-1": 220_000, "scl-2": 335_000, "scl-3": 450_000,
       piranha: 75_000, stingray: 85_000, swordfish: 110_000, "manta-ray": 150_000,
-      "cruise-missile-50": 900_000, "cruise-missile-70": 1_250_000, "cruise-missile-90": 2_550_000, "cruise-missile-120": 3_000_000,
-      minesweeper: 40_000, "mobile-field-base": 150_000, "mobile-hpg": 1_000_000_000, "ground-mobile-hpg": 4_000_000_000, "small-ncss": 50_000_000, "large-ncss": 250_000_000,
-      "naval-tug-adaptor": 100_000, "space-mine-dispenser": 15_000, "streak-lrm-protomech-tube": 15_000, "vtol-jet-booster": { perRating: 10_000 },
-      // p.223: the satellite imagers and the VTOL mast mount
+      "vtol-jet-booster": { perRating: 10_000 },
       "hi-res-imager": 150_000, "hyperspectral-imager": 550_000, "infrared-imager": 250_000, "vtol-mast-mount": 50_000,
-      // p.223: a reusable drop chute costs twice the chute it is made from (1,000, 3,000 and 5,000)
       "reusable-vdc-standard": 2_000, "reusable-vdc-camouflage": 6_000, "reusable-vdc-stealth": 10_000,
     },
   },
@@ -442,7 +477,7 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     checked: "page",
     prices: {
       "bloodhound-active-probe": 500_000, "watchdog-cews": 600_000, "angel-ecm": 750_000, "artemis-v": 250_000,
-      "arrow-iv": 450_000, "thumper-artillery": 187_500, "sniper-artillery": 300_000,
+      "arrow-iv": 450_000, "thumper-artillery": 187_500, "sniper-artillery": 300_000, "long-tom-artillery": 450_000,
       "thumper-cannon": 200_000, "sniper-cannon": 475_000, "long-tom-cannon": 650_000,
       "hyper-velocity-ac-2": 100_000, "hyper-velocity-ac-5": 160_000, "hyper-velocity-ac-10": 230_000,
       "protomech-ac-2": 95_000, "protomech-ac-4": 133_000, "protomech-ac-8": 175_000,
@@ -505,13 +540,22 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     },
   },
   {
-    // TO:AUE pp.219, 221 and 223 (the rest)
+    // TO:AUE p.219
     cite: { book: TO, page: 219 },
     checked: "page",
-    prices: {
-      "cockpit-command-console": 500_000, "collapsible-command-module": 500_000, "full-head-ejection-system": 1_725_000, "chameleon-lps": 600_000,
-      "null-signature-system": 1_400_000, "aquatic-survival-system": 4_000, "supercharger": { perRating: 10_000 }, "void-signature-system": 2_000_000,
-    },
+    prices: { "cockpit-command-console": 500_000, "collapsible-command-module": 500_000, "full-head-ejection-system": 1_725_000, "chameleon-lps": 600_000 },
+  },
+  {
+    // TO:AUE p.221
+    cite: { book: TO, page: 221 },
+    checked: "page",
+    prices: { "null-signature-system": 1_400_000, "aquatic-survival-system": 4_000 },
+  },
+  {
+    // TO:AUE p.223: the supercharger (10,000 an engine rating point) and the void-signature system
+    cite: { book: TO, page: 223 },
+    checked: "page",
+    prices: { supercharger: { perRating: 10_000 }, "void-signature-system": 2_000_000 },
   },
   {
     // TechManual pp.292-293 (Industrial Equipment): searchlight (mounted), ejection seat (IndustrialMech), extended fuel tanks, communications
@@ -630,18 +674,20 @@ export const EQUIPMENT_COST: PriceGroup[] = [
 ];
 
 /**
- * Alternative munition prices per ton (TO:AUE printed pp. 225 and 227, Heavy Weapons Ammunition Construction Data, read against the page images). The
+ * Alternative munition prices per ton (TO:AUE printed pp. 225 and 227, Heavy Weapons Ammunition Construction Data, read against the page images; the Long Tom artillery's own ton is on p. 217, `rowCites`). The
  * table prints either a price (`perTon`) or a multiplier (`times`) on the price of the standard round of the weapon the munition serves, so a multiplier
  * has no figure of its own here. Keys are the id stems (without `-is` and `-clan`). Arrow IV (Homing) is 15,000 a ton and
  * Arrow IV (Non-Homing), the standard round, 10,000 (one row each since the Core Rulebook split them, printed p. 190). The Copperhead rows are x1.5, as the same table prints them.
  */
-export const MUNITION_PRICE: Sourced & { rows: Record<string, { perTon: number } | { times: number }> } = {
+export const MUNITION_PRICE: Sourced & { rows: Record<string, { perTon: number } | { times: number }>; rowCites: Record<string, Cite> } = {
   cite: { book: TO, page: 227 },
   checked: "page",
+  // A row whose price is printed on another page than the table's: the Long Tom artillery's ton is in the Heavy Weapons and Equipment Construction Data (p. 217), beside the piece's own price.
+  rowCites: { "ammo-long-tom-artillery": { book: TO, page: 217 } },
   rows: {
     "ammo-flamer-coolant": { perTon: 3_000 }, "ammo-flamer-corrosive": { perTon: 5_000 }, "ammo-flamer-flame-retardant-foam": { perTon: 1_000 },
     "ammo-flamer-inferno-fuel": { perTon: 2_000 }, "ammo-flamer-oil-slick": { perTon: 2_000 }, "ammo-flamer-paint-obscurant": { perTon: 1_000 },
-    "ammo-flamer-water": { perTon: 500 }, "ammo-air-defense-arrow": { perTon: 45_000 }, "ammo-arrow-iv": { perTon: 10_000 }, "ammo-arrow-iv-homing": { perTon: 15_000 },
+    "ammo-flamer-water": { perTon: 500 }, "ammo-air-defense-arrow": { perTon: 45_000 }, "ammo-arrow-iv": { perTon: 10_000 }, "ammo-arrow-iv-homing": { perTon: 15_000 }, "ammo-long-tom-artillery": { perTon: 10_000 },
     "ammo-caseless-ac": { times: 1.5 }, "ammo-flak-ac": { times: 1.5 }, "ammo-tracer-ac": { times: 1.5 }, "ammo-arrow-iv-cluster": { times: 1.5 },
     "ammo-cluster-long-tom": { times: 1.5 }, "ammo-cluster-sniper": { times: 1.5 }, "ammo-cluster-thumper": { times: 1.5 }, "ammo-flechette-artillery": { times: 1.5 },
     "ammo-copperhead-long-tom": { times: 1.5 }, "ammo-copperhead-sniper": { times: 1.5 }, "ammo-copperhead-thumper": { times: 1.5 },

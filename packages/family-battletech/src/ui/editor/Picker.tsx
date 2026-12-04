@@ -5,10 +5,10 @@ import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { equipmentAvailable, equipmentOutside, equipmentPhase, marked } from "../../rules/availability";
 import { groupOf, groupRank, podMountable } from "../../rules/catalog";
 import type { Catalog, EquipmentRow, GroupKey } from "../../rules/catalog";
-import { DEFAULT_LEVEL, equipmentLevel, levelRow } from "../../rules/levels";
+import { DEFAULT_LEVEL, equipmentLevel, levelRow, levelWords } from "../../rules/levels";
 import type { MechRecord, Mount } from "../../rules/mech";
 import { datesText } from "../../rules/time";
-import { rulesetOf } from "../../data/rulesets";
+import { asksLevels, rulesetOf, showEverythingOffered } from "../../data/rulesets";
 import { dialogKeyDown } from "./dialog";
 import { gothicNotes } from "./gothicNotes";
 
@@ -42,6 +42,7 @@ export default function Picker({
   const ruleset = rulesetOf(record.editionId);
   const gothic = ruleset.game === "gothic";
   const [query, setQuery] = useState("");
+  const showEverything = showEverythingOffered(ruleset);
   const [everything, setEverything] = useState(false);
   const [toggled, setToggled] = useState<Record<string, boolean>>({});
   const dialog = useRef<HTMLDivElement>(null);
@@ -64,7 +65,7 @@ export default function Picker({
       const row = catalog.rowFor(base.id, record.editionId) ?? base;
       if (podOnly && !podMountable(row)) continue;
       if (!named(row)) continue;
-      const isAvailable = equipmentAvailable(row, record, catalog, everything);
+      const isAvailable = equipmentAvailable(row, record, catalog, everything && showEverythingOffered(ruleset));
       if (!isAvailable && row.id !== current) continue;
       availability.set(row.id, isAvailable);
       const key = groupOf(row);
@@ -74,7 +75,7 @@ export default function Picker({
     }
     for (const group of byGroup.values()) group.rows.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }) || a.techBase.localeCompare(b.techBase));
     return { groups: [...byGroup.values()].sort((a, b) => groupRank(a.id) - groupRank(b.id)), availability };
-  }, [catalog, record, everything, query, current, podOnly]);
+  }, [catalog, record, ruleset, everything, query, current, podOnly]);
 
   const total = groups.reduce((sum, group) => sum + group.rows.length, 0);
   const isOpen = (group: Group, index: number) => toggled[group.id] ?? (query.trim() !== "" || index < OPEN_AT_FIRST);
@@ -86,7 +87,7 @@ export default function Picker({
     const size = facts ? (row.kind === "heat-sink" ? `weight counted with the chassis heat sinks, ${plural(facts.slots, "slot")}` : `${plural(facts.tons, "ton")}, ${plural(facts.slots, "slot")}`) : "weight and slots not known for this 'Mech";
     const parts = gothic ? [size] : [TECH_BASE_NAMES[row.techBase], size];
     const level = equipmentLevel(row);
-    if (level !== "introductory" && level !== DEFAULT_LEVEL) parts.push(`${levelRow(level, ruleset).label} level`);
+    if (asksLevels(ruleset) && level !== "introductory" && level !== DEFAULT_LEVEL) parts.push(levelWords(levelRow(level, ruleset).label));
     // Both dates where the books print both; "prototype" says the unit's time falls between them, so the item needs Experimental rules.
     if (gothic) parts.push(...gothicNotes(row));
     if (row.prototypeYear !== undefined && ruleset.dated) parts.push(datesText(row.prototypeYear, row.availability[0]?.from).toLowerCase() + (equipmentPhase(row, record, catalog) === "prototype" ? ", a prototype in this unit's time" : ""));
@@ -114,8 +115,8 @@ export default function Picker({
             }}
           />
         </div>
-        {/* Gothic has no tech bases or dates to lift, so there is nothing for "Show everything" to show (its list opens at Unlimited). */}
-        {!gothic && (
+        {/* Gothic has no tech bases or dates to lift (its list opens at Unlimited), and Master Rules, Revised keeps each base to its own equipment: nothing for "Show everything" to show. */}
+        {showEverything && (
           <div className="bt-field">
             <label>
               <input
@@ -136,7 +137,7 @@ export default function Picker({
           <p>No equipment matches.</p>
         ) : (
           <>
-            <p role="status">{`${plural(total, "item")} in ${plural(groups.length, "group")}, at ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label} level or below`}</p>
+            <p role="status">{`${plural(total, "item")} in ${plural(groups.length, "group")}${asksLevels(ruleset) ? `, at ${levelWords(levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label)} or below` : ""}`}</p>
             {groups.map((group, index) => {
               const open = isOpen(group, index);
               const headingId = `${panelId}-${group.id}-h`;

@@ -5,12 +5,13 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
 import { Link, useNavigate } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE } from "../../data/chassis";
-import { bookName, GOTHIC_EDITIONS } from "../../data/editions";
+import { bookName, bvHint, bvLabel, GOTHIC_EDITIONS } from "../../data/editions";
 import { GOTHIC_BOX_SPECS, gothicBoxMechs } from "../../data/gothic-units";
 import { GOTHIC, GOTHIC_BASE, baseOf } from "../../data/rulesets";
 import { configurationChoices, setEra, setYear } from "../../rules/availability";
-import { battleValue } from "../../rules/bv";
+import { battleValueOf, figureText } from "../../rules/battle-value";
 import { loadCatalog } from "../../rules/catalog";
+import { copyName } from "../../rules/copy-edition";
 import type { Catalog } from "../../rules/catalog";
 import { levelRow, withLevel } from "../../rules/levels";
 import { mechTypeOf, newRecord } from "../../rules/mech";
@@ -216,6 +217,8 @@ export default function GothicHomePage() {
   };
 
   const rows = entries.filter((entry) => entry.record !== undefined || entry.unreadable !== undefined);
+  /** The saved list prints the bare label only on a readable row; the box list below carries the spelled-out line when it does not. */
+  const savedBv = rows.some((entry) => entry.record !== undefined);
   const exportable = entries.filter((entry) => entry.record !== undefined);
 
   return (
@@ -240,6 +243,7 @@ export default function GothicHomePage() {
         <h2 id="bt-saved" ref={headingRef} tabIndex={-1}>
           Your Gothic 'Mechs
         </h2>
+        {savedBv && <p className="bt-hint">{bvHint(rows.map((entry) => entry.record?.editionId), "mech")}</p>}
         {storage && rows.length === 0 ? (
           <p ref={emptyRef} tabIndex={-1}>
             No Gothic 'Mechs saved yet.
@@ -267,7 +271,7 @@ export default function GothicHomePage() {
                     <strong>{name}</strong> {record.tons} tons
                     <span className="bt-row__credit">
                       Rules level: {levelRow(record.rulesLevel ?? "standard", GOTHIC).label}
-                      {catalog && `. Battle Value ${battleValue(record, catalog).total.toLocaleString("en-US")}`}
+                      {catalog && `. ${bvLabel(record.editionId, mechTypeOf(record).id)} ${figureText(battleValueOf(record, catalog))}`}
                     </span>
                   </span>
                   <span className="bt-row__actions">
@@ -282,7 +286,7 @@ export default function GothicHomePage() {
                       className="bt-button bt-button--secondary"
                       aria-label={`Duplicate ${name}`}
                       onClick={() => {
-                        void saveCopy(record, { ...structuredClone(record), id: crypto.randomUUID(), name: { ...record.name, model: `${record.name.model} (copy)` } }, "stay");
+                        void saveCopy(record, { ...structuredClone(record), id: crypto.randomUUID(), name: { ...record.name, model: copyName(record.name.model) } }, "stay");
                       }}
                     >
                       Duplicate
@@ -346,6 +350,7 @@ export default function GothicHomePage() {
       <section className="bt-section" aria-labelledby="bt-box">
         <h2 id="bt-box">Start from a box 'Mech</h2>
         <p className="bt-hint">Each one is saved as a copy of your own, and opens in the editor.</p>
+        {!savedBv && <p className="bt-hint">{bvHint(["gothic"], "mech")}</p>}
         {BOX_GROUPS.map((group) => (
           <div key={group.chassis} role="group" aria-label={group.chassis}>
             <h3>{group.chassis}</h3>
@@ -354,7 +359,7 @@ export default function GothicHomePage() {
                 <li key={spec.model} className="bt-row">
                   <span className="bt-row__text">
                     {spec.tons} tons
-                    <span className="bt-row__credit">{`${levelRow(spec.level, GOTHIC).label}, Battle Value ${spec.printedBv.toLocaleString("en-US")} as printed`}</span>
+                    <span className="bt-row__credit">{`${levelRow(spec.level, GOTHIC).label}, ${bvLabel("gothic", "mech")} ${spec.printedBv.toLocaleString("en-US")} as printed`}</span>
                     {BOX_NOTES[spec.model] !== undefined && <span className="bt-row__credit">{BOX_NOTES[spec.model]}</span>}
                   </span>
                   <span className="bt-row__actions">

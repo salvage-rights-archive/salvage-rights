@@ -201,6 +201,16 @@ export const TORSO_COCKPIT_BV: Sourced & { cockpit: string; armorFactor: number;
   finalFactor: 0.95,
 };
 
+/** A BattleMech Interface Cockpit multiplies the Final BV by 1.30, and a 'Mech with one and no gyro is counted as having a standard gyro (IO:AE printed p.187, Machina Domini
+ * Interface). The equipment table's line for the cockpit (p.190) prints a step off each skill instead; the rules text is followed, as for the superheavy gyro. */
+export const INTERFACE_COCKPIT_BV: Sourced & { cockpits: string[]; finalFactor: number; gyrolessCountsAs: string } = {
+  cite: { book: IO, page: 187 },
+  checked: "page",
+  cockpits: ["interface", "interface-clan"],
+  finalFactor: 1.3,
+  gyrolessCountsAs: "standard",
+};
+
 /** Target Movement Modifier by hexes moved (Attack Modifiers Table, Total Warfare p. 117): [most hexes in the band, modifier]. Jumping adds 1. */
 export const TARGET_MODIFIER: Sourced & { bands: [number, number][]; jumpBonus: number } = {
   cite: { book: TW, page: 117 },
@@ -267,12 +277,15 @@ export const ARTEMIS_IDS: Record<string, number> = { "artemis-iv-is": 1.2, "arte
 /** PPC capacitors (TO:AUE pp. 194, 222): the BV of the PPC and its capacitor together replaces the PPC's, and the capacitor adds
  * 5 to its heat. The pair rows carry the double dagger (treat as a Gauss weapon for the Defensive Battle Rating), so every slot
  * of the pair costs 1 point where it is exposed. */
-export const CAPACITOR: Sourced & { ids: string[]; heat: number; bv: Record<string, number> } = {
+export const CAPACITOR: Sourced & { ids: string[]; heat: number; bv: Record<string, number>; notPrinted: string[] } = {
   cite: { book: TO, page: 194 },
   checked: "page",
   ids: ["ppc-capacitor-is"],
   heat: 5,
-  bv: { "heavy-ppc-is": 370, "ppc-is": 264, "light-ppc-is": 132, "snub-nose-ppc-is": 252, "er-ppc-is": 343 },
+  bv: { "heavy-ppc-is": 370, "ppc-is": 264, "light-ppc-is": 132, "snub-nose-ppc-is": 252, "er-ppc-is": 343, "er-ppc-clan": 548 },
+  // The table prints the Inner Sphere pairs only. 548 for a Clan ER PPC with a capacitor is the figure Mordel and MegaMekLab share; Mordel's author does not recall
+  // where it came from (his reply, 2026-12-03). No book prints it; the owner ruled on 2026-12-03 to match them.
+  notPrinted: ["er-ppc-clan"],
 };
 /** Items the TO:AUE addendum gives no BV, whose rules do something else (p. 194): a laser insulator takes 1 off its laser's heat; coolant pods add to heat sink capacity and cost 1 defensive point a slot. */
 export const LASER_INSULATOR_IDS = ["laser-insulator-is", "laser-insulator-clan"];
@@ -288,20 +301,15 @@ export const UNFIXED: Record<string, string> = {
   ...Object.fromEntries(["is", "clan"].map((side) => [`bomb-arrow-iv-homing-${side}`, "the Aerospace BV Addendum (TO:AUE p. 197) prints a figure for the non-homing air-launched Arrow IV missile but none for the homing one"])),
   ...Object.fromEntries(["is", "clan"].map((side) => [`bomb-thunder-fascam-${side}`, "its BV is seven 20-point minefields of the mine type named before play (TO:AUE p. 197), which the row does not fix"])),
   ...Object.fromEntries(["light-scc", "medium-scc", "heavy-scc", "scl-1", "scl-2", "scl-3"].map((n) => [`${n}-clan`, "the Clan capital Battle Value table prints no sub-capital cannon or laser line (TO:AUE p. 196)"])),
-  ...Object.fromEntries(["light-plasma-rifle-is", "ammo-light-plasma-rifle-is"].map((id) => [id, "only the Core Rulebook lists it (printed p. 248), with no Battle Value, and no unit we can read carries it to work the figure from"])),
   "dropshuttle-bay-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   "docking-collar-pre-boom-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   "docking-collar-post-boom-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
-  "radical-heat-sink-is": "the book prints two rules that disagree: its table adds the unit's heat sink count x 0.4 to Heat Efficiency, its text multiplies the capacity by 1.4, and the worked example gives both 42 and 36 (IO:AE pp.185, 190)",
   // Items whose BV is a modifier or a figure that depends on the unit, which the BV rules here do not compute (TO:AUE pp.192-197).
   "blue-shield-is": "it adds 0.2 to the armor type modifier and counts as a Gauss weapon for the defensive rating (TO:AUE pp.192, 194)",
-  "talons-clan": "its BV is the kick damage after Triple-Strength Myomer times 1 (TO:AUE p.197), and the pair of Talons with their 1.5 on kicks (p.102) leaves the figure unclear",
-  "mechanical-jump-booster-is": "it adds Jumping MP chosen by the designer, which the record does not hold (TO:AUE p.192)",
+  "ram-plate-clan": "the scenario rule that introduces it prints no Battle Value (Operational Turning Points: Hanseatic Crusade p. 30)",
   "jump-pack-is": "it adds Jumping MP from the pack weight and the unit weight, not computed here (TO:AUE p.192)",
   "jump-pack-clan": "it adds Jumping MP from the pack weight and the unit weight, not computed here (TO:AUE p.192)",
   "protomech-quad-melee-weapon-system-clan": "its BV is its damage (2 per 5 tons of a quadruped ProtoMech) times 1.25 (IO:AE p. 190); the ProtoMech editor works it out for a quad, and no other unit carries it",
-  "vehicular-mine-dispenser-is": "its BV is that of a 10-point minefield of the mine it carries, which the row does not fix (TO:AUE p. 195)",
-  "vehicular-mine-dispenser-clan": "its BV is that of a 10-point minefield of the mine it carries, which the row does not fix (TO:AUE p. 195)",
 };
 /** Special munitions: one catalog row per munition and launcher family (the `-is`/`-clan` stem here), not per launcher size.
  * Their BV is the base ammunition BV of the launcher that fires them, with the Alternative Munitions Table's modifier for some
@@ -329,8 +337,6 @@ export const SPECIAL_MUNITIONS: Sourced & { stems: string[]; why: string } = {
     "ammo-caseless-ac", "ammo-flak-ac", "ammo-tracer-ac", "ammo-air-defense-arrow", "ammo-arrow-iv-cluster", "ammo-cluster-long-tom", "ammo-cluster-sniper",
     "ammo-cluster-thumper", "ammo-flechette-artillery", "ammo-arrow-iv-illumination", "ammo-illumination-artillery", "ammo-arrow-iv-laser-inhibiting",
     "ammo-inferno-iv", "ammo-arrow-iv-smoke", "ammo-smoke-artillery", "ammo-thunder-fascam-artillery", "ammo-thunder-active-iv", "ammo-thunder-vibrabomb-iv",
-    "ammo-flamer-coolant", "ammo-flamer-corrosive", "ammo-flamer-flame-retardant-foam", "ammo-flamer-inferno-fuel", "ammo-flamer-oil-slick",
-    "ammo-flamer-paint-obscurant", "ammo-flamer-water",
   ],
   why: "a special munition: its BV comes from its launcher's ammunition BV (TO:AUE p. 198), the row does not say which launcher, and the book does not say how its modifier is applied",
 };
@@ -368,6 +374,16 @@ export const FACTORED_MUNITIONS: Sourced & { rows: Record<string, { launcher: st
     "ammo-fuel-air-long-tom-cannon": { launcher: "^long-tom-cannon-(is|clan)$", factor: 1.4 },
   },
 };
+/** Flamer, fluid gun and sprayer fluids: a bin of one counts as a bin of the standard ammunition of the weapon it serves (the ammunition table gives each "x1", TO:AUE printed
+ * p. 227). Every fluid but Water can explode when its bin takes a critical hit (pp. 173-175), so only Water is left out of the explosive ammunition count. The Alternative
+ * Munitions Table's modifiers for Corrosive and Inferno Fuel (p. 198) are not applied here: that table adds to a unit's base BV when a force is built. */
+export const FLUID_MUNITIONS: Sourced & { stems: string[]; launcher: string; inert: string[] } = {
+  cite: { book: TO, page: 227 },
+  checked: "page",
+  stems: ["ammo-flamer-coolant", "ammo-flamer-corrosive", "ammo-flamer-flame-retardant-foam", "ammo-flamer-inferno-fuel", "ammo-flamer-oil-slick", "ammo-flamer-paint-obscurant", "ammo-flamer-water"],
+  launcher: "^(fluid-gun|vehicle-flamer|heavy-flamer|sprayer)-(is|clan)$",
+  inert: ["ammo-flamer-water"],
+};
 /** Retro-Streak ammunition adds its Ammo BV to the unit's Defensive Battle Value "regardless of the Streak SRM launcher used" (IO:AE printed pp. 187 and 190; the table's double
  * star is "Defensive BV"). The figure is the table's Ammo BV, which the column gives for a ton, so a bin counts its tons; the text says only that the ammunition adds 15. */
 export const DEFENSIVE_MUNITIONS: Sourced & { rows: Record<string, number> } = { cite: { book: IO, page: 190 }, checked: "page", rows: { "ammo-retro-streak-srm": 15 } };
@@ -396,6 +412,17 @@ export const LAUNCHER_MUNITIONS: Sourced & { stems: string[] } = {
 export const UNLISTED_IS_ZERO: Sourced & { books: string[] } = { cite: { book: TO, page: 192 }, checked: "page", books: [TM, TO] };
 export const MACHINE_GUN_ARRAY_IDS = ["machine-gun-array-is", "machine-gun-array-clan"];
 export const IMPROVED_JUMP_JET_IDS = ["improved-jump-jet-is", "improved-jump-jet-clan"];
+/** Prototype improved jump jets make 2 heat for each hex jumped, at least 6 (IO:AE p. 97). No BV rule names them, so the jumping heat of the method is that figure. */
+export const PROTOTYPE_IMPROVED_JUMP_JET: Sourced & { ids: string[]; heatPerMP: number; minimumHeat: number } = {
+  cite: { book: IO, page: 97 },
+  checked: "page",
+  ids: ["prototype-improved-jump-jet-is"],
+  heatPerMP: 2,
+  minimumHeat: 6,
+};
+/** BattleMech Mechanical Jump Boosters: BV as normal with the maximum jump distance (TO:AUE p. 192). The boosters make no heat, and a unit with jump jets
+ * as well uses one system in a turn (p. 105), so the longer of the two jumps counts and only the jets make jumping heat. */
+export const MECHANICAL_JUMP_BOOSTER_BV: Sourced & { ids: string[] } = { cite: { book: TO, page: 192 }, checked: "page", ids: ["mechanical-jump-booster-is"] };
 /**
  * Rows whose Battle Value is a rule, not a number (TO:AUE pp. 192-194 and IO:AE pp. 185, 190):
  * - signature systems: the Chameleon LPS and the Null-Signature System add the long-range to-hit modifier to the defensive target
@@ -414,6 +441,8 @@ export const BV_RULE_ITEMS: {
   aes: Sourced & { armIds: string[]; legIds: string[]; weaponFactor: number; tonnageFactor: number };
   /** A unit with a drone operating system multiplies the BV of all its weapons (not ammunition) by 0.8, and its final BV by 0.95. */
   drone: Sourced & { ids: string[]; weaponFactor: number; finalFactor: number };
+  /** An armored component adds to the defensive rating a share of the protected item's BV for each slot it armors, or a flat figure a slot for an item with no BV (printed p.192, table note J on p.195). */
+  armoredComponent: Sourced & { ids: string[]; share: number; noBvPerSlot: number };
 } = {
   signature: {
     cite: { book: TO, page: 193 },
@@ -430,11 +459,15 @@ export const BV_RULE_ITEMS: {
   harjel: { cite: { book: IO, page: 185 }, checked: "page", multipliers: { "harjel-ii-clan": 1.1, "harjel-iii-clan": 1.2 }, perSlot: 1 },
   aes: { cite: { book: TO, page: 192 }, checked: "page", armIds: ["aes-arm-is", "aes-arm-clan"], legIds: ["aes-leg-is", "aes-leg-clan"], weaponFactor: 1.25, tonnageFactor: 0.1 },
   drone: { cite: { book: TO, page: 193 }, checked: "page", ids: ["drone-operating-system-is", "drone-operating-system-clan"], weaponFactor: 0.8, finalFactor: 0.95 },
+  armoredComponent: { cite: { book: TO, page: 192 }, checked: "page", ids: ["armored-component-is", "armored-component-clan"], share: 0.05, noBvPerSlot: 5 },
 };
 /** Rows that add to Heat Efficiency (RISC emergency coolant system: +4, IO:AE p. 190). */
 export const HEAT_EFFICIENCY_BONUS: Record<string, number> = { "risc-emergency-coolant-system-is": 4 };
+/** The Radical Heat Sink System adds the unit's heat sink count x 0.4 to Heat Efficiency (IO:AE p. 190, the equipment table's line). The rules text on p. 185 multiplies the
+ * capacity by 1.4 instead and its example gives both results; the table's reading is the one mordel.net and MegaMekLab use, and it is followed until an errata settles it. */
+export const RADICAL_HEAT_SINK: Sourced & { id: string; perSink: number } = { cite: { book: IO, page: 190 }, checked: "page", id: "radical-heat-sink-is", perSink: 0.4 };
 /** Physical weapons: BV is the weapon's damage times the factor (the table's footnote ** says damage after TSM). Damage by 'Mech tonnage: Total Warfare p. 146, TechManual pp. 220, 236, 237. */
-export const PHYSICAL_BV: Sourced & { rows: Record<string, { factor: number; damage: "hatchet" | "sword" | "blade" | "claws" | "mace" | "lance" | number; fixed?: true }> } = {
+export const PHYSICAL_BV: Sourced & { rows: Record<string, { factor: number; damage: "hatchet" | "sword" | "blade" | "claws" | "mace" | "lance" | "talons" | number; fixed?: true; once?: true }> } = {
   cite: { book: TM, page: 317 },
   checked: "page",
   rows: {
@@ -452,6 +485,11 @@ export const PHYSICAL_BV: Sourced & { rows: Record<string, { factor: number; dam
     // Lance: the unit's tonnage over 5, rounded up (TO:AUE p.102), times 1 on the table's line "(Dmg x 1)*", whose footnote takes the damage after every
     // modification such as TSM (p.195), so TSM doubles it as it does the others. A live 80-ton Lance IndustrialMech (Mordel, im 356) reproduces it exactly.
     "lance-is": { factor: 1, damage: "lance" },
+    // Talons: the table line is "(Kick Dmg x 1)*", whose footnote takes the final damage after every modification such as TSM (TO:AUE p.197). The Talons multiply a
+    // kick's damage by 1.5, rounded to the nearest whole number with .5 up, and a kick that Triple-Strength Myomer has doubled is the one they multiply (p.103). A
+    // 'Mech has no Battle Value for the plain kick, so the item is worth the damage it adds to one kick, not the whole kick; the legs' pairs are one item, counted once
+    // (the entry says all legs carry them and the weight is one share for the set). Mordel's author reads it the same way: 10 on a 100-ton 'Mech, 20 with TSM (his reply, 2026-12-02).
+    "talons-clan": { factor: 1, damage: "talons", once: true },
   },
 };
 
@@ -480,6 +518,29 @@ export interface BvGroup extends Sourced {
 }
 
 const G = { gauss: true, inert: true } as const;
+
+/**
+ * One-shot launchers, by the launcher they are the one-shot form of: the second figure, after the slash, that the tables print beside the
+ * launcher's BV (TechManual p. 317, Inner Sphere; p. 318, Clan). The heat counts at a quarter (the method's heat step). An improved one-shot
+ * launcher has no line in any BV table; its entry says it functions exactly as its standard counterpart (TO:AUE p. 139), so it takes the
+ * one-shot figure. That is our reading, and mordel.net's totals fit it.
+ */
+export const ONE_SHOT_BV: Sourced & { tags: string[]; rows: Record<string, number> } = {
+  cite: { book: TM, page: 317 },
+  checked: "page",
+  tags: ["os", "ios"],
+  rows: {
+    "lrm-5-is": 9, "lrm-10-is": 18, "lrm-15-is": 27, "lrm-20-is": 36,
+    "mrm-10-is": 11, "mrm-20-is": 22, "mrm-30-is": 34, "mrm-40-is": 45,
+    "srm-2-is": 4, "srm-4-is": 8, "srm-6-is": 12,
+    "streak-srm-2-is": 6, "streak-srm-4-is": 12, "streak-srm-6-is": 18,
+    "narc-missile-beacon-is": 6, "improved-narc-launcher-is": 15,
+    "lrm-5-clan": 11, "lrm-10-clan": 22, "lrm-15-clan": 33, "lrm-20-clan": 44,
+    "srm-2-clan": 4, "srm-4-clan": 8, "srm-6-clan": 12,
+    "streak-srm-2-clan": 8, "streak-srm-4-clan": 16, "streak-srm-6-clan": 24,
+    "narc-missile-beacon-clan": 6,
+  },
+};
 
 export const WEAPON_BV: BvGroup[] = [
   {
@@ -588,8 +649,9 @@ export const WEAPON_BV: BvGroup[] = [
       ["x-pulse-laser-small-is", 21], ["x-pulse-laser-medium-is", 71], ["x-pulse-laser-large-is", 178],
       ["hyper-velocity-ac-2-is", 53, 7, { gaussSlots: 1 }], ["hyper-velocity-ac-5-is", 109, 14, { gaussSlots: 1 }], ["hyper-velocity-ac-10-is", 158, 20, { gaussSlots: 1 }],
       // The fluid gun carries Water ammunition unless the design says otherwise, and water does not explode (TO:AUE, Fluid Gun and Flamer/Fluid Gun/Sprayer Ammunition), so its bins are inert.
-      ["fluid-gun-is", 6, 1, { inert: true }], ["heavy-flamer-is", 15, 2], ["improved-heavy-gauss-is", 385, 48, { gauss: true }], /* Ammunition BV 0, not Tactical Operations' 2 (p. 194): later source: TechManual, errata v8.0 p. 35. */ ["magshot-is", 15, 0, { gauss: true }],
-      ["silver-bullet-gauss-is", 198, 25, { gauss: true }],
+      ["fluid-gun-is", 6, 1, { inert: true }], ["heavy-flamer-is", 15, 2], ["improved-heavy-gauss-is", 385, 48, G], /* Ammunition BV 0, not Tactical Operations' 2 (p. 194): later source: TechManual, errata v8.0 p. 35. */ ["magshot-is", 15, 0, G],
+      // Gauss ammunition is not explosive: the Improved Heavy Gauss follows the Heavy Gauss (TO:AUE p. 126), a hit on a Magshot or Silver Bullet bin only empties it (pp. 126-127).
+      ["silver-bullet-gauss-is", 198, 25, G],
       ["mech-mortar-1-is", 10, 1], ["mech-mortar-2-is", 14, 2], ["mech-mortar-4-is", 26, 3], ["mech-mortar-8-is", 50, 6],
       ["light-rifle-is", 21, 3], ["medium-rifle-is", 51, 6], ["heavy-rifle-is", 91, 11],
       ["vehicular-grenade-launcher-is", 15], ["taser-is", 40, 5, { gauss: true }],
@@ -597,7 +659,7 @@ export const WEAPON_BV: BvGroup[] = [
       ["enhanced-lrm-5-is", 52, 7], ["enhanced-lrm-10-is", 104, 13], ["enhanced-lrm-15-is", 157, 20], ["enhanced-lrm-20-is", 210, 26],
       ["extended-lrm-5-is", 67, 8], ["extended-lrm-10-is", 133, 17], ["extended-lrm-15-is", 200, 25], ["extended-lrm-20-is", 268, 34],
       ["thunderbolt-5-is", 64, 8], ["thunderbolt-10-is", 127, 16], ["thunderbolt-15-is", 229, 29], ["thunderbolt-20-is", 305, 38],
-      ["arrow-iv-is", 240, 30, { ammo: ["ammo-arrow-iv-is", "ammo-arrow-iv-homing-is"] }], ["sniper-artillery-is", 85, 11], ["thumper-artillery-is", 43, 5],
+      ["arrow-iv-is", 240, 30, { ammo: ["ammo-arrow-iv-is", "ammo-arrow-iv-homing-is"] }], ["long-tom-artillery-is", 368, 46], ["sniper-artillery-is", 85, 11], ["thumper-artillery-is", 43, 5],
     ],
   },
   {
@@ -617,7 +679,7 @@ export const WEAPON_BV: BvGroup[] = [
       ["long-tom-cannon-clan", 329, 41], ["sniper-cannon-clan", 77, 10], ["thumper-cannon-clan", 41, 5],
       ["streak-lrm-5-clan", 86, 11, { heat: "streak" }], ["streak-lrm-10-clan", 173, 22, { heat: "streak" }],
       ["streak-lrm-15-clan", 259, 32, { heat: "streak" }], ["streak-lrm-20-clan", 345, 43, { heat: "streak" }],
-      ["arrow-iv-clan", 240, 30, { ammo: ["ammo-arrow-iv-clan", "ammo-arrow-iv-homing-clan"] }], ["sniper-artillery-clan", 96, 11], ["thumper-artillery-clan", 48, 5],
+      ["arrow-iv-clan", 240, 30, { ammo: ["ammo-arrow-iv-clan", "ammo-arrow-iv-homing-clan"] }], ["long-tom-artillery-clan", 560, 46], ["sniper-artillery-clan", 96, 11], ["thumper-artillery-clan", 48, 5],
     ],
   },
   {
@@ -686,13 +748,12 @@ export const WEAPON_BV: BvGroup[] = [
     rows: [["light-blazer-gothic", 148]],
   },
   {
-    // no printed BV/cost; inferred from Mordel unit totals, owner 2026-11-26.
-    // The heavy plasma rifle (catalog row flagged `bvInferred`): no book we hold prints its Battle Value. 296 with ammunition at 36 is the pair that,
-    // run through this table's method, reproduces Mordel's figure for the Atlas AS7-Ln (unit 99519, 2,386); of the pairs that land there it is the one
-    // in the 8-to-1 weapon-to-ammunition ratio the plasma rifle (210, 26) and the other weapons keep. The light plasma rifle has no unit to work from.
-    cite: { book: "BattleTech Core Rulebook", page: 248 },
-    checked: "text",
-    rows: [["heavy-plasma-rifle-is", 296, 36, { inert: true }]],
+    // Core Rulebook Errata v0.1 (compiled 10 August 2026), Battle Value Update, printed p. 1 (read against the page image): the plasma rifles that debut in
+    // the Core Rulebook print their weapon and per-ton ammunition figures as 96/12 for the light and 278/35 for the heavy. The 296/36 pair held here before
+    // was worked out from Mordel's Atlas AS7-Ln before any book printed it. Mordel's author says a later errata (0.2) changes the heavy's figure again; we do not hold it.
+    cite: { book: "BattleTech Core Rulebook Errata v0.1", page: 1 },
+    checked: "page",
+    rows: [["light-plasma-rifle-is", 96, 12, { inert: true }], ["heavy-plasma-rifle-is", 278, 35, { inert: true }]],
   },
 ];
 /** "Other Equipment" and the physical and industrial items: BV added in full, never sorted by heat. */
@@ -737,7 +798,7 @@ export const EQUIPMENT_BV: BvGroup[] = [
       ["risc-advanced-pds-is", 64, 22, { defensive: true, defensiveAmmo: true }],
       ["risc-viral-jammer-decoy-is", 284, undefined, { defensive: true }], ["risc-viral-jammer-homing-is", 284, undefined, { defensive: true }],
       // The table's double section mark: treat as a Gauss weapon critical space for the Defensive Battle Rating (p. 191).
-      ["risc-emergency-coolant-system-is", 0, undefined, { none: true, gauss: true }],
+      ["risc-emergency-coolant-system-is", 0, undefined, { none: true, gauss: true }], ["radical-heat-sink-is", 0, undefined, { none: true }],
       // Dark Age Equipment, printed p. 190: no BV of their own, they work through the rules in BV_RULE_ITEMS (the laser pulse module's
       // double section mark makes it a Gauss critical space); the remote drone command console prints 0.
       ["risc-laser-pulse-module-is", 0, undefined, { none: true, gauss: true }], ["risc-heat-sink-override-kit-is", 0, undefined, { none: true }],
@@ -789,7 +850,7 @@ export const EQUIPMENT_BV: BvGroup[] = [
       // Supercharger: used in the unit ratings but with no BV of its own (note C, TO:AUE p.195)
       ["supercharger-is", 0, undefined, { none: true }], ["supercharger-clan", 0, undefined, { none: true }],
       // The Partial Wing: no BV of its own; its Jumping MP bonus counts in the speed and defensive factors (TO:AUE p.194).
-      ["partial-wing-is", 0, undefined, { none: true }], ["partial-wing-clan", 0, undefined, { none: true }],
+      ["partial-wing-is", 0, undefined, { none: true }], ["partial-wing-clan", 0, undefined, { none: true }], ["mechanical-jump-booster-is", 0, undefined, { none: true }],
     ],
   },
 ];

@@ -14,6 +14,8 @@
 import type { AeroType } from "./aero";
 import type { FigureGroup } from "./aero";
 import type { BvOptions } from "./bv";
+import { MASTER_RULES_REVISED_COST, editionAmmoPrice } from "./cost-master-rules";
+import type { AmmoPrice } from "./cost-master-rules";
 
 const AT2 = "aerotech2";
 const AT2R = "aerotech2-revised";
@@ -258,27 +260,24 @@ export interface PriceOverlayGroup {
   weapons: Record<string, number>;
   ammoPerTon: Record<string, number>;
 }
+/** What the AeroTech 2 Revised table has never taken from the Master Rules price list: the Long Tom and its ammunition, the Inferno SRM round, and the Narc and iNarc pods other than the
+ * beacon's and the launcher's own rounds. The page prints a price for each (p. 151); the owner has yet to rule whether the aero cost takes them. The "times normal" rounds are no price a ton. */
+const AT2R_LEAVES_OUT = [
+  "long-tom-artillery", "ammo-long-tom-artillery", "ammo-inferno", "ammo-narc-explosive",
+  "ammo-improved-narc-ecm", "ammo-improved-narc-explosive", "ammo-improved-narc-haywire", "ammo-improved-narc-nemesis",
+];
+const MR = MASTER_RULES_REVISED_COST;
+const perTons = (entries: [string, AmmoPrice | undefined][]): Record<string, number> =>
+  Object.fromEntries(entries.flatMap(([key, price]) => (price !== undefined && "perTon" in price && !AT2R_LEAVES_OUT.includes(key) ? [[key, price.perTon]] : [])));
 export const AERO_PRICE_OVERLAYS: PriceOverlayGroup[] = [
   {
-    // BattleTech Master Rules, Revised Edition, Weapon and Equipment Prices, printed p. 151.
+    // BattleTech Master Rules, Revised Edition, Weapon and Equipment Prices, printed p. 151: one table (data/cost-master-rules.ts), which the BattleMech cost reads too.
     editions: [AT2R],
     cite: { [AT2R]: "BattleTech Master Rules, Revised Edition p. 151" },
     checked: "page",
-    weapons: { "light-active-probe": 150_000 },
-    ammoPerTon: {
-      "ammo-ac-2": 1_000, "ammo-ac-5": 4_500, "ammo-ac-10": 6_000, "ammo-ac-20": 10_000, "ammo-vehicle-flamer": 1_000,
-      "ammo-heavy-gauss-rifle": 20_000, "ammo-gauss-rifle": 20_000, "ammo-light-gauss-rifle": 20_000,
-      "ammo-lb-2-x": 2_000, "ammo-lb-2-x-cluster": 3_300, "ammo-lb-5-x": 9_000, "ammo-lb-5-x-cluster": 15_000,
-      "ammo-lb-10-x": 12_000, "ammo-lb-10-x-cluster": 20_000, "ammo-lb-20-x": 20_000, "ammo-lb-20-x-cluster": 34_000,
-      "ammo-heavy-machine-gun": 1_000, "ammo-machine-gun": 1_000, "ammo-light-machine-gun": 500,
-      "ammo-rotary-ac-2": 3_000, "ammo-rotary-ac-5": 12_000, "ammo-ultra-ac-2": 1_000, "ammo-ultra-ac-5": 9_000, "ammo-ultra-ac-10": 12_000, "ammo-ultra-ac-20": 20_000,
-      "ammo-atm-3": 75_000, "ammo-atm-6": 75_000, "ammo-atm-9": 75_000, "ammo-atm-12": 75_000,
-      "ammo-lrm-5": 30_000, "ammo-lrm-10": 30_000, "ammo-lrm-15": 30_000, "ammo-lrm-20": 30_000,
-      "ammo-mrm-10": 5_000, "ammo-mrm-20": 5_000, "ammo-mrm-30": 5_000, "ammo-mrm-40": 5_000,
-      "ammo-srm-2": 27_000, "ammo-srm-4": 27_000, "ammo-srm-6": 27_000, "ammo-streak-srm-2": 54_000, "ammo-streak-srm-4": 54_000, "ammo-streak-srm-6": 54_000,
-      "ammo-arrow-iv": 10_000, "ammo-sniper-artillery": 6_000, "ammo-thumper-artillery": 4_500,
-      "ammo-ams": 2_000, "ammo-improved-narc-launcher": 7_500, "ammo-narc-missile-beacon": 6_000,
-    },
+    weapons: Object.fromEntries(Object.entries(MR.prices).filter(([key, price]) => typeof price === "number" && !AT2R_LEAVES_OUT.includes(key))) as Record<string, number>,
+    // The Arrow IV round's price is the current munition price, which the book's list prints equal, so the edition's table does not repeat it.
+    ammoPerTon: perTons([...Object.entries(MR.ammo), ["ammo-arrow-iv", editionAmmoPrice(MR, "ammo-arrow-iv")]]),
   },
 ];
 

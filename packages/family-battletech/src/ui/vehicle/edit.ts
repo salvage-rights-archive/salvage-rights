@@ -1,15 +1,68 @@
 // What the vehicle pages decide before a record is touched: the edit callback type, the new-unit starting values, the equipment on offer and small
 // edits to a record. Pure functions; every book figure comes from data/vehicle.ts and rules/vehicle.
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
-import { SMALL_BIN, armorLocations } from "../../rules/vehicle/vehicle";
+import type { Lack } from "../../rules/copy-edition";
+import { isChassis } from "../../rules/omni-core";
+import { copyVehicleChassisToEdition, copyVehicleToEdition } from "../../rules/vehicle/copy";
+import type { VehicleChassis } from "../../rules/vehicle/omni";
+import type { VehicleStorage } from "./storage";
+import { SMALL_BIN, armorLocations, levelThreeOf } from "../../rules/vehicle/vehicle";
 import type { VehicleMount, VehicleRecord } from "../../rules/vehicle/vehicle";
 import { equipmentOffered } from "../../rules/vehicle/availability";
 import { asEquipment, defaultMunitionId, offeredChoices } from "../../rules/munitions";
 import { motiveOf } from "../../data/vehicle";
+import { stemOf, tidy } from "../../rules/walk";
 
 /** An edit to a record, and the callback the page hands each panel: edits with the same `field` in a row (one visit to a field) are one Undo step. */
 export type VehicleChange = (draft: VehicleRecord) => void;
 export type VehicleOnEdit = (change: VehicleChange, field?: string) => void;
+
+// The sentence a failed copy gives is shared with the other families (ui/editor/copyNotes.ts).
+export { COPY_FAILED } from "../editor/copyNotes";
+
+/** A copy of a vehicle or an OmniVehicle chassis under another edition, made but not yet saved: its id, what the edition lacks, and how to save it. Making it can fail on its own, apart from saving it. */
+export interface MadeCopy {
+  id: string;
+  lacks: Lack[];
+  save: (storage: VehicleStorage) => Promise<void>;
+}
+export function makeVehicleCopy(unit: VehicleRecord | VehicleChassis, target: string, catalog: Catalog): MadeCopy {
+  if (isChassis(unit)) {
+    const made = copyVehicleChassisToEdition(unit, target, catalog);
+    return { id: made.chassis.id, lacks: made.lacks, save: async (storage) => storage.saveChassis(made.chassis) };
+  }
+  const made = copyVehicleToEdition(unit, target, catalog);
+  return { id: made.record.id, lacks: made.lacks, save: async (storage) => storage.save(made.record) };
+}
+
+/** The sizes an item sold by size may be given: the unit, the least, the most (none for cargo space) and the step. */
+export interface SizeRange {
+  unit: string;
+  min: number;
+  max?: number;
+  step: number;
+}
+
+/** The sizes allowed, in words: "0.5 tons or more, in steps of 0.5" where there is no most, "1 to 100 meters, in steps of 1" where there is. */
+export const sizeAllowed = (size: SizeRange): string => `${size.max === undefined ? `${String(tidy(size.min))} ${size.unit} or more` : `${String(tidy(size.min))} to ${String(tidy(size.max))} ${size.unit}`}, in steps of ${String(tidy(size.step))}`;
+
+const decimalsOf = (text: string): number => (text.includes(".") ? text.length - text.indexOf(".") - 1 : 0);
+
+/**
+ * What a typed size is: `size` where it is at least the least, at most the most and on the step (`complete` once it has as many decimal places as the step, so "2" is not yet the whole of a "2.5" being
+ * typed), else `refused`, with the number typed where it was one.
+ */
+export function readSize(text: string, size: SizeRange): { kind: "size"; value: number; complete: boolean } | { kind: "refused"; typed: number | undefined } {
+  const typed = text.trim();
+  const n = typed === "" ? Number.NaN : Number(typed);
+  if (!Number.isFinite(n)) return { kind: "refused", typed: undefined };
+  const steps = n / size.step;
+  if (n < size.min || (size.max !== undefined && n > size.max) || Math.abs(steps - Math.round(steps)) > 1e-9) return { kind: "refused", typed: n };
+  return { kind: "size", value: n, complete: decimalsOf(typed) >= decimalsOf(String(size.step)) };
+}
+
+/** How a turret's weight is said as a share of what it may hold: "a tenth" for ten, "1/N" for any other figure. */
+export const turretShare = (factor: number): string => (factor === 10 ? "a tenth" : `1/${String(factor)}`);
 
 /** Where a motive type starts: a weight in its range that gives it a useful size (the heaviest it allows, or 20 tons for the light motive types). */
 export const startTons = (motive: string): number => Math.min(motiveOf(motive)?.maxTons ?? 20, 20);
@@ -19,6 +72,20 @@ export function syncArmorLocations(draft: VehicleRecord): void {
   const known = armorLocations(draft);
   for (const loc of known) draft.armor.points[loc] ??= 0;
   for (const [loc, n] of Object.entries(draft.armor.points)) if (n === 0 && !known.includes(loc)) delete draft.armor.points[loc];
+}
+
+/** The place a new item starts in: the one place its entry names under Maximum Tech's special additions (a bulldozer in the front, a MASH unit in the rear, amphibious equipment in the motive system), else the front for a
+ * weapon and the body for the rest. */
+export function defaultPlace(record: Pick<VehicleRecord, "editionId">, row: EquipmentRow): string {
+  const place = levelThreeOf(record)?.additions.find((a) => a.stems.includes(stemOf(row.id)))?.places?.[0];
+  return place ?? (row.kind === "weapon" ? "f" : "body");
+}
+
+/** The paper doll's own codes for the record's locations (doll/vehicle-doll.tsx): with a second turret the first is its rear turret `bt` and the second its front turret `ft`, and a VTOL's chin turret is the doll's `t`. */
+export function dollCodes(record: Pick<VehicleRecord, "motive" | "turret" | "editionId" | "levelThree">): Record<string, string> {
+  const here = armorLocations(record);
+  if (here.includes("t2")) return { t: "bt", t2: "ft" };
+  return here.includes("ch") ? { ch: "t" } : {};
 }
 
 /** A mount id no mount of the record has. */

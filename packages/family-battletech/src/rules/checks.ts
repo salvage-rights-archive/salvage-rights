@@ -21,6 +21,7 @@ import {
   MIXED_TECHNOLOGY,
   MYOMER,
   PATCHWORK_ARMOR,
+  partIn,
   SHEET,
   SHIELDS,
   STRUCTURE_TYPES,
@@ -28,15 +29,17 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
-import { listed, RULESETS, rulesetOf } from "../data/rulesets";
-import { RETIRED_ERA_IDS } from "../data/editions";
+import { buildsUnitType, fanMadeOpen, lendsStarLeague, listed, listedBooks, listedPage, listsOpen, onlyEditionsAllow, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
+import type { EditionRules } from "../data/master-rules";
+import { editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
-import { heatSinkTypeOf, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
-import { heatSinkMixAllowed, levelAtLeast, levelIn, levelItems, levelOfRecord, levelRow, mixedPhase } from "./levels";
+import { ammoFamily, heatSinkTypeOf, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
+import { heatSinkMixAllowed, levelAtLeast, levelIn, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase } from "./levels";
 import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDates, superheavyPhase } from "./time";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
 import { locationName, type Layout, type LocationCode, type MechRecord, type Mount } from "./mech";
+import { mechOmni } from "./omni";
 import { mountedShields, missingActuators, shieldStats } from "./shields";
 import { equipmentItems, mascOf, movementPenalty, rowOf, stemOf, TSM_ROWS, tsmOf } from "./walk";
 
@@ -46,6 +49,8 @@ export interface Finding {
   message: string;
   where?: { location?: LocationCode; mountId?: string; field?: string };
   cite?: { book: string; page: number };
+  /** Which rule of its check the finding rests on, where an edition's book has the rules on different pages (`EditionRules.checkPages`). Read by `runChecks` and not passed on. */
+  rule?: string;
 }
 export interface CheckInput {
   record: MechRecord;
@@ -126,14 +131,20 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
   const where = { field: "tons" };
   const type = mechTypeOf(record);
   const limits = type.tonnage;
-  const standard = record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0;
-  const heavy = type.superheavy === true && record.tons >= SUPERHEAVY.minTons && record.tons <= SUPERHEAVY.maxTons && record.tons % SUPERHEAVY.step === 0;
+  const rules = rulesetOf(record.editionId).rules;
+  // Maximum Tech's very light 'Mechs (p. 64): 10 and 15 tons, a Level Three option of a BattleMech.
+  // The level check says a very light 'Mech needs Level Three (one finding, not two), so the weight check accepts the tonnage at any level.
+  const veryLight = type.id === "mech" && rules?.levelThree?.options.veryLight.tons.includes(record.tons) === true;
+  const standard = (record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0) || veryLight;
+  // The edition's book has no superheavy band: its 'Mechs weigh 20 to 100 tons (pp. 115-116).
+  const superheavy = type.superheavy === true && rules === undefined;
+  const heavy = superheavy && record.tons >= SUPERHEAVY.minTons && record.tons <= SUPERHEAVY.maxTons && record.tons % SUPERHEAVY.step === 0;
   if (isPositive(record.tons) && !(standard || heavy)) {
-    const more = type.superheavy === true ? `, or ${SUPERHEAVY.minTons} to ${SUPERHEAVY.maxTons} tons as a superheavy 'Mech` : "";
+    const more = superheavy ? `, or ${SUPERHEAVY.minTons} to ${SUPERHEAVY.maxTons} tons as a superheavy 'Mech` : "";
     out.push(
       finding("weight", "error", `${/^[AEIOU]/i.test(type.label) ? "An" : "A"} ${type.label} weighs ${limits.min} to ${limits.max} tons in steps of ${limits.step}${more}; ${num(record.tons)} is not allowed.`, {
         where,
-        cite: record.tons > limits.max && type.superheavy === true ? SUPERHEAVY.cite : limits.cite,
+        cite: rules ? { book: rules.book, page: rules.checkPages["weight"] ?? rules.constructionPage } : record.tons > limits.max && type.superheavy === true ? SUPERHEAVY.cite : limits.cite,
       }),
     );
   }
@@ -159,7 +170,13 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
     });
     out.push(finding("omni-pod-space", "note", `Pod space: ${tons(tidy(record.tons - total))}; open slots: ${open.length > 0 ? open.join(", ") : "none"}.`, { where, cite: tm(20) }));
   } else if (total < record.tons) {
-    out.push(finding("weight", "warning", `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${tons(tidy(record.tons - total))} is unused.`, { where, cite: tm(PAGE.weight) }));
+    const unused = tons(tidy(record.tons - total));
+    // The book says a 'Mech's weight may not fall short of its tonnage, so the unused tons are an error there, a warning elsewhere.
+    out.push(
+      rules
+        ? finding("weight", rules.underweight.level, `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${unused} is unused, and ${rules.name} does not let a 'Mech weigh less than its tonnage.`, { where, cite: { book: rules.book, page: rules.underweight.page } })
+        : finding("weight", "warning", `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${unused} is unused.`, { where, cite: tm(PAGE.weight) }),
+    );
   }
   return out;
 }
@@ -203,6 +220,7 @@ function slotsCheck({ record, layout }: CheckInput): Finding[] {
       finding("slots", "error", `${type} takes ${p.needed} critical slots; the record places ${p.present}.`, {
         where: { field: structure ? "chassis.structure" : "chassis.armorType" },
         cite: structure ? STRUCTURE_TYPES.cite : ARMOR.cite,
+        rule: structure ? "slots-structure" : "slots-armor",
       }),
     );
   }
@@ -215,7 +233,7 @@ function slotsCheck({ record, layout }: CheckInput): Finding[] {
     const anyUnplaced = armorMounts.some((m) => !m.location);
     for (const loc of layout.locations) {
       const type = armorTypeAt(record, loc);
-      const wanted = slotsFor(record, patchworkSlotsFor(type) ?? 0);
+      const wanted = slotsFor(record, patchworkSlotsFor(type, record.editionId) ?? 0);
       const found = armorMounts.filter((m) => m.location === loc).length;
       if (found === wanted || (found < wanted && anyUnplaced)) continue;
       out.push(
@@ -239,6 +257,7 @@ function slotsCheck({ record, layout }: CheckInput): Finding[] {
         finding("slots", "error", `${type} armor takes ${wanted} slot${wanted === 1 ? "" : "s"} in the ${locationName(loc)}; the record places ${found}.`, {
           where: { location: loc, field: "chassis.armorType" },
           cite: ARMOR.cite,
+          rule: "slots-stealth",
         }),
       );
     }
@@ -308,7 +327,7 @@ function engineCheck({ record }: CheckInput): Finding[] {
   }
   if (!isPositive(rating)) {
     out.push(finding("engine", "error", `The engine rating is ${num(rating)}; it must be a positive number.`, { where, cite: tm(PAGE.engineRating) }));
-  } else if (!own(ENGINE_WEIGHTS.rows, engineRatingOf(record)) && own(ENGINE_TYPES.types, type)) {
+  } else if (!own(ENGINE_WEIGHTS.rows, engineRatingOf(record)) && own(ENGINE_TYPES.types, type) && !own(ENGINE_TYPES.types[type]?.weightTable ?? {}, engineRatingOf(record))) {
     const built = engineRatingOf(record);
     out.push(finding("engine", "error", built === rating ? `An engine rated ${rating} is not in the engine table.` : `A Primitive 'Mech's engine rated ${rating} is built as a ${built}, which is not in the engine table.`, { where, cite: ENGINE_WEIGHTS.cite }));
   }
@@ -356,7 +375,7 @@ function heatSinkCheck({ record, catalog }: CheckInput): Finding[] {
       const barred = [a.type, b.type].map((t) => (own(HEAT_SINKS.types, t) ? HEAT_SINKS.types[t] : undefined)).find((t) => t?.cite !== undefined);
       const doubles = [a.type, b.type].every((t) => HEAT_SINK_RULES.mixable.includes(t)) && a.type !== b.type;
       const why = a.type === b.type ? "are listed twice; give the sinks of one type a single count" : doubles ? "may be mixed only on a mixed technology 'Mech" : "may be mixed only on a FrankenMech or at Fan-made rules or higher";
-      out.push(finding("heat-sinks", "error", `${partName(HEAT_SINKS, a.type)} and ${partName(HEAT_SINKS, b.type)} heat sinks ${why}; the standard rules allow one type.`, { where, cite: barred?.cite ?? cite }));
+      out.push(finding("heat-sinks", "error", `${partName(HEAT_SINKS, a.type)} and ${partName(HEAT_SINKS, b.type)} heat sinks ${why}; the standard rules allow one type.`, { where, cite: barred?.rulesCite ?? barred?.cite ?? cite }));
     });
   });
   const allowed = groups.map((g) => g.type);
@@ -369,11 +388,11 @@ function heatSinkCheck({ record, catalog }: CheckInput): Finding[] {
   if (count < free) {
     out.push(finding("heat-sinks", "error", `The chassis has ${count} heat sinks; a 'Mech has at least the ${free} heat sinks its engine provides.`, { where, cite: industrialRulesOf(record)?.cites.heatSinks ?? cite }));
   }
-  const sinks = record.mounts.filter((m) => rowOf(catalog, record, m)?.kind === "heat-sink");
+  const sinks = record.mounts.filter((m) => m.heldIn === undefined && rowOf(catalog, record, m)?.kind === "heat-sink");
   const rating = engineRatingOf(record);
   if (isPositive(rating)) {
     // An OmniMech's engine holds only the base's sinks critical-free: every sink a configuration adds takes slots (TechManual p.54).
-    const held = Math.min(record.omni ? record.omni.baseHeatSinks : count, count, Math.floor(rating / HEAT_SINK_RULES.ratingPerHeldSink));
+    const held = (own(HEAT_SINKS.types, type) ? HEAT_SINKS.types[type]?.notInEngine : undefined) ? 0 : Math.min(record.omni ? record.omni.baseHeatSinks : count, count, Math.floor(rating / HEAT_SINK_RULES.ratingPerHeldSink));
     const placed = sinks.reduce((n, m) => n + sinksOf(m), 0);
     if (placed + held !== count + extraCount) {
       const podSinks = record.omni ? sinks.filter((m) => m.pod).length : 0;
@@ -417,7 +436,8 @@ function jumpCheck({ record, catalog }: CheckInput): Finding[] {
   const first = jets[0];
   if (!first) return [];
   const out: Finding[] = [];
-  const isImproved = (m: Mount) => rowOf(catalog, record, m)?.id.startsWith("improved-") === true;
+  // The prototype improved jump jet jumps as far as the improved one does (IO:AE printed p.97), so the limit below reads it as one.
+  const isImproved = (m: Mount) => /^(prototype-)?improved-/.test(rowOf(catalog, record, m)?.id ?? "");
   const improved = jets.filter(isImproved);
   const standard = jets.filter((m) => !isImproved(m));
   const cite = tm(PAGE.jump);
@@ -440,9 +460,18 @@ function jumpCheck({ record, catalog }: CheckInput): Finding[] {
   return out;
 }
 
+/** Which rule of the placement check an item's place rests on, for an edition whose book has that rule on a page of its own (`EditionRules.checkPages`): the jump jets (an OmniMech's
+ * have the page of its own rules) and CASE. Another item has no key, so an edition's book that does not say where it goes cites nothing. */
+function placementRule(row: EquipmentRow, record: MechRecord): string | undefined {
+  if (row.kind === "jump-jet") return record.omni === undefined ? "placement-jump" : "placement-jump-omni";
+  if (/^(?:prototype-)?case-(?:is|clan)$/.test(row.id)) return "placement-case";
+  return undefined;
+}
+
 function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
   if (!layout.supported) return [];
   const out: Finding[] = [];
+  const edition = rulesetOf(record.editionId).rules;
   // Whether a non-splittable item's slots are contiguous is not checked: a mount is one first slot and a count, so its
   // slots are always contiguous in this record model and the check could never fire.
   for (const mount of record.mounts) {
@@ -450,7 +479,7 @@ function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
     const rule = hostRule(row);
     const where = { location: mount.location ?? undefined, mountId: mount.id };
     if (mount.rear && !mountCanFireRear(mount)) {
-      out.push(finding("placement", "error", `${mount.name} is set to fire to the rear, but an arm weapon takes the firing arc of its arm; only torso, leg and head mounts may fire rearward.`, { where, cite: tm(57) }));
+      out.push(finding("placement", "error", `${mount.name} is set to fire to the rear, but an arm weapon takes the firing arc of its arm; only torso, leg and head mounts may fire rearward.`, { where, cite: tm(57), rule: "placement-rear" }));
     }
     if (mount.linkedTo !== undefined) {
       const host = record.mounts.find((m) => m.id === mount.linkedTo);
@@ -460,7 +489,7 @@ function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
         out.push(finding("placement", "error", `${mount.name} is linked to a mount that is not on this 'Mech.`, { where, cite: rule ? tm(rule.page) : row?.cite }));
       } else if (rule && !rule.host.test(host.equipmentId ?? "")) {
         out.push(finding("placement", "error", `${mount.name} attaches to a ${rule.what}; ${host.name} is not one.`, { where, cite: hostCite(rule) }));
-      } else if (rule && mount.location && host.location && mount.location !== host.location) {
+      } else if (rule && mount.location && host.location && mount.location !== host.location && !(edition?.artemis.headServesCenterTorso && row?.needs === "launcher" && mount.location === "HD" && host.location === "CT")) {
         out.push(
           finding("placement", "error", `${mount.name} is in the ${locationName(mount.location)} but ${host.name} is in the ${locationName(host.location)}; they must share a location.`, {
             where,
@@ -499,7 +528,8 @@ function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
         allowed.length === 0
           ? `${mount.name} cannot be mounted on a ${record.configuration}.`
           : `${mount.name} cannot go in the ${locationName(outside)}; it may go in ${allowed.map(locationName).join(", ")}.`;
-      out.push(finding("placement", "error", message, { where, cite: row.cite }));
+      const ruleKey = placementRule(row, record);
+      out.push(finding("placement", "error", message, { where, cite: row.cite, ...(ruleKey ? { rule: ruleKey } : {}) }));
     }
   }
   // Items the 'Mech carries a fixed number of (Triple-Strength Myomer): the count is checked both ways against the record.
@@ -513,21 +543,24 @@ function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
     const found = record.mounts.filter((m) => m.equipmentId === id);
     const part = partName(MYOMER, record.chassis.myomer);
     const isMyomer = TSM_ROWS.includes(id) || Object.values(MYOMER.types).some((t) => t.catalogId === id);
+    // The book's page for triple-strength myomer (the edition's `placement-tsm`); another item's count has none.
+    const tsmKey = TSM_ROWS.includes(id) ? { rule: "placement-tsm" } : {};
     const spread = locationsFor(row, record.configuration);
     if (spread && spread.length === required && found.length === required && found.every((m) => m.location !== null) && !spread.every((place) => found.some((m) => m.location === place))) {
-      out.push(finding("placement", "error", `${row.name} must be mounted once in each of ${spread.map(locationName).join(", ")}.`, { where: { mountId: found[0]?.id }, cite: row.cite }));
+      out.push(finding("placement", "error", `${row.name} must be mounted once in each of ${spread.map(locationName).join(", ")}.`, { where: { mountId: found[0]?.id }, cite: row.cite, ...tsmKey }));
     }
     if (found.length !== required) {
       out.push(
         finding("placement", "error", `${row.name} must be mounted ${required === 1 ? "once" : `${num(required)} times`}; this 'Mech has ${found.length}.`, {
           where: found[0] ? { mountId: found[0].id } : { field: "chassis.myomer" },
           cite: isMyomer ? MYOMER.cite : row.cite,
+          ...tsmKey,
         }),
       );
     }
     // A MASC mount stands on its own (a record may name MASC in the chassis, mount it, or both); only the fixed-count myomers need the chassis to name them.
     if (isMyomer && found.length > 0 && named !== id && !MASC_IDS.includes(id)) {
-      out.push(finding("placement", "error", `${row.name} is mounted, but the chassis myomer is ${part}.`, { where: { mountId: found[0]?.id, field: "chassis.myomer" }, cite: MYOMER.cite }));
+      out.push(finding("placement", "error", `${row.name} is mounted, but the chassis myomer is ${part}.`, { where: { mountId: found[0]?.id, field: "chassis.myomer" }, cite: MYOMER.cite, ...tsmKey }));
     }
   }
   return out;
@@ -544,23 +577,39 @@ function unavailableBecause(row: EquipmentRow, name: string, year: number): stri
   return `${name} is extinct in ${year}${last?.to === undefined ? "" : `; it was last available in ${last.to}`}.`;
 }
 
+/** The finding for something an edition's book does not list: plain words, the book named. */
+const notListed = (what: string, edition: EditionRules): string => `${what} is not in ${edition.name}, so a 'Mech built under that book may not use it.`;
+/** Where the edition's book says a 'Mech is built from its own list, each base keeping to its own equipment. */
+const constructionCite = (edition: EditionRules): { book: string; page: number } => ({ book: edition.book, page: edition.constructionPage });
+
 function availabilityCheck({ record, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
   const ruleset = rulesetOf(record.editionId);
+  const edition = ruleset.rules;
   for (const mount of record.mounts) {
     const row = rowOf(catalog, record, mount);
     if (!row) continue;
     const where = { mountId: mount.id };
     // Another game's item, in a game that never lifts its list (Classic): no level allows it. Where the game lifts its list, the level check reports it.
-    if (!listed(row.games, ruleset) && ruleset.openAt === undefined) {
+    const otherGame = !listed(row.games, ruleset) && ruleset.openAt === undefined && !fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel);
+    if (otherGame) {
       const owners = (row.games ?? []).map((game) => RULESETS[game].name).join(" or ");
       out.push(finding("availability", "error", `${mount.name} is ${owners} equipment, which a ${ruleset.name} 'Mech may not use.`, { where, cite: row.cite }));
     }
-    if (record.techBase !== "mixed" && row.techBase !== record.techBase && !(record.techBase === "clan" && isStarLeagueTech(row.techBase, row.availability))) {
+    // An edition with its own book builds from that book's list alone, and the book keeps each base to its own equipment. An item of another game is already refused above.
+    if (edition && !otherGame && !rowListed(row.id, ruleset) && !listsOpen(ruleset, record.rulesLevel) && !fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel)) {
+      out.push(finding("availability", "error", notListed(mount.name, edition), { where, cite: constructionCite(edition) }));
+    }
+    // An item only an older edition's book prints: a record of any other edition, current or Gothic, may not carry it.
+    if (row.onlyEditions && !rowOffered(row, record.editionId, record.rulesLevel)) {
+      const books = row.onlyEditions.map((id) => rulesetOf(id).rules?.name ?? id).join(" or ");
+      out.push(finding("availability", "error", `${mount.name} is printed only in ${books}; a 'Mech under ${editionName(record.editionId)} may not carry it.`, { where, cite: row.cite }));
+    }
+    if (record.techBase !== "mixed" && row.techBase !== record.techBase && !(record.techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(row.techBase, row.availability))) {
       out.push(
         finding("availability", "error", `${mount.name} is ${techBaseName(row.techBase)} equipment, which ${record.techBase === "clan" ? "a" : "an"} ${techBaseName(record.techBase)} 'Mech may not use.`, {
           where,
-          cite: tm(PAGE.techBase),
+          cite: edition ? constructionCite(edition) : tm(PAGE.techBase),
         }),
       );
     }
@@ -693,15 +742,15 @@ function unmatchedCheck({ record, catalog }: CheckInput): Finding[] {
 /** One finding for each thing the record uses that belongs to a higher rules level than the record's own: its name, its level,
  * the page that gives it and the level it needs. A record with no level reads as the lowest that fits, so nothing is reported. */
 function levelCheck({ record, catalog }: CheckInput): Finding[] {
-  const level = record.rulesLevel;
-  if (level === undefined) return [];
-  const ruleset = rulesetOf(record.editionId); // the game's own level names (Gothic: "Unofficial")
+  if (record.rulesLevel === undefined) return [];
+  const ruleset = rulesetOf(record.editionId);
+  const level = readLevel(record.rulesLevel, ruleset); // a record below its edition ladder (saved before it gave levels) is read at the ladder first level // the game's own level names (Gothic: "Unofficial")
   return levelItems(record, catalog)
-    .filter((item) => !levelAtLeast(level, item.level))
+    .filter((item) => item.unlisted !== true && !levelAtLeast(level, item.level))
     .map((item) => {
       const needs = levelRow(item.level, ruleset).label;
-      const why = item.prototype === undefined ? `is ${needs} level` : `is a prototype in this unit's time (${item.prototype.toLowerCase()}), and prototypes are ${needs} level`;
-      return finding("level", "error", `${item.name} (${item.what}) ${why}; this unit is built at ${levelRow(level, ruleset).label} level. It needs ${needs} or higher.`, {
+      const why = item.prototype === undefined ? `is ${levelWords(needs)}` : `is a prototype in this unit's time (${item.prototype.toLowerCase()}), and prototypes are ${levelWords(needs)}`;
+      return finding("level", "error", `${item.name} (${item.what}) ${why}; this unit is built at ${levelWords(levelRow(level, ruleset).label)}. It needs ${needs} or higher.`, {
         where: item.where,
         cite: item.cite ?? tm(PAGE.techBase),
       });
@@ -713,7 +762,11 @@ function configurationCheck({ record }: CheckInput): Finding[] {
   const row = configurationOf(record.configuration);
   if (!row) return [];
   const out: Finding[] = [];
-  if (record.configuration === "tripod" && record.techBase === "clan" && !isStarLeagueTech(row.techBase, row.availability)) {
+  const ruleset = rulesetOf(record.editionId);
+  if (ruleset.rules && !partListed("configuration", record.configuration, ruleset) && !listsOpen(ruleset, record.rulesLevel)) {
+    out.push(finding("configuration", "error", notListed(`The ${row.name} body`, ruleset.rules), { where: { field: "configuration" }, cite: constructionCite(ruleset.rules) }));
+  }
+  if (record.configuration === "tripod" && record.techBase === "clan" && !(lendsStarLeague(ruleset) && isStarLeagueTech(row.techBase, row.availability))) {
     out.push(
       finding("configuration", "note", "The book gives the tripod's technology as Inner Sphere, and this record is Clan.", { where: { field: "configuration" }, cite: row.levelCite }),
     );
@@ -771,7 +824,7 @@ function lamCheck({ record, catalog }: CheckInput): Finding[] {
     add(`${partName(STRUCTURE_TYPES, structure)} structure takes critical slots, which a Land-Air 'Mech may not use.`, { field: "chassis.structure" });
   }
   for (const type of armorTypesUsed(record)) {
-    const slots = type === armorType && !patchworkActive(record) ? ARMOR.types[type]?.slots : patchworkSlotsFor(type);
+    const slots = type === armorType && !patchworkActive(record) ? ARMOR.types[type]?.slots : patchworkSlotsFor(type, record.editionId);
     if ((slots ?? 0) > 0 && own(ARMOR.types, type)) {
       add(`${partName(ARMOR, type)} armor takes critical slots, which a Land-Air 'Mech may not use.`, { field: type === armorType ? "chassis.armorType" : "patchwork" });
     }
@@ -816,26 +869,48 @@ function spansText(spans: Span[], part: PartFacts, techBase: MechRecord["techBas
 function partsCheck({ record, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
   const { chassis } = record;
-  const parts: [string, { cite: Cite; types: Record<string, PartFacts & { name: string }> }, string, string][] = [
-    ["structure", STRUCTURE_TYPES, chassis.structure, "chassis.structure"],
-    ["armor", ARMOR, chassis.armorType, "chassis.armorType"],
-    ["engine", ENGINE_TYPES, chassis.engine.type, "chassis.engine"],
-    ["cockpit", COCKPITS, chassis.cockpit, "chassis.cockpit"],
-    ["gyro", GYROS, chassis.gyro, "chassis.gyro"],
-    ["heat sink", HEAT_SINKS, chassis.heatSinks.type, "chassis.heatSinks"],
-    ["myomer", MYOMER, chassis.myomer, "chassis.myomer"],
+  // The last is the part's name in PARTS_IN_EDITION, which the label (`heat sink`) is not.
+  const parts: [string, { cite: Cite; types: Record<string, PartFacts & { name: string }> }, string, string, string][] = [
+    ["structure", STRUCTURE_TYPES, chassis.structure, "chassis.structure", "structure"],
+    ["armor", ARMOR, chassis.armorType, "chassis.armorType", "armor"],
+    ["engine", ENGINE_TYPES, chassis.engine.type, "chassis.engine", "engine"],
+    ["cockpit", COCKPITS, chassis.cockpit, "chassis.cockpit", "cockpit"],
+    ["gyro", GYROS, chassis.gyro, "chassis.gyro", "gyro"],
+    ["heat sink", HEAT_SINKS, chassis.heatSinks.type, "chassis.heatSinks", "heatSink"],
+    ["myomer", MYOMER, chassis.myomer, "chassis.myomer", "myomer"],
   ];
-  for (const group of chassis.heatSinks.extra ?? []) parts.push(["heat sink", HEAT_SINKS, group.type, "chassis.heatSinks"]);
-  for (const type of armorTypesUsed(record).slice(1)) parts.push(["armor", ARMOR, type, "patchwork"]);
-  for (const [what, table, key, field] of parts) {
-    const part = own(table.types, key) ? table.types[key] : undefined;
-    if (!part) continue;
+  for (const group of chassis.heatSinks.extra ?? []) parts.push(["heat sink", HEAT_SINKS, group.type, "chassis.heatSinks", "heatSink"]);
+  for (const type of armorTypesUsed(record).slice(1)) parts.push(["armor", ARMOR, type, "patchwork", "armor"]);
+  const ruleset = rulesetOf(record.editionId);
+  const edition = ruleset.rules;
+  if (edition) {
+    // The options the book has no rules for: a record that carries one anyway (imported or edited by hand) is told.
+    const options: [boolean, string, string, string][] = [
+      [patchworkActive(record), "patchwork", "Patchwork armor", "patchwork"],
+      [record.frankenmech !== undefined, "frankenmech", "The FrankenMech option", "frankenmech"],
+    ];
+    for (const [used, key, name, field] of options) {
+      if (used && !partListed("option", key, ruleset) && !listsOpen(ruleset, record.rulesLevel)) out.push(finding("parts", "error", notListed(name, edition), { where: { field }, cite: constructionCite(edition) }));
+    }
+  }
+  for (const [what, table, key, field, kind] of parts) {
+    const base = own(table.types, key) ? table.types[key] : undefined;
+    if (!base) continue;
+    const part = partIn(base, record.editionId); // the record's edition may print a part's tech base differently (Maximum Tech's gyros)
     const where = { field };
     const cite = part.cite ?? table.cite;
+    // A part only some editions print (Maximum Tech's large engines): a record of any other edition may not carry it.
+    if (part.onlyEditions !== undefined && !onlyEditionsAllow(part.onlyEditions, record.editionId)) {
+      const books = part.onlyEditions.map((id) => rulesetOf(id).rules?.name ?? id).join(" or ");
+      out.push(finding("parts", "error", `${part.name} ${what} is printed only in ${books}; a 'Mech under ${editionName(record.editionId)} may not carry it.`, { where, cite }));
+    }
+    if (edition && !partListed(kind, key, ruleset) && !listsOpen(ruleset, record.rulesLevel)) {
+      out.push(finding("parts", "error", notListed(`${part.name} ${what}`, edition), { where, cite: constructionCite(edition) }));
+    }
     const clanOnly = part.techBase === "clan" && record.techBase === "inner-sphere";
-    const isOnly = part.techBase === "inner-sphere" && record.techBase === "clan" && !isStarLeagueTech(part.techBase, partSpans(part, "inner-sphere"));
+    const isOnly = part.techBase === "inner-sphere" && record.techBase === "clan" && !(lendsStarLeague(ruleset) && isStarLeagueTech(part.techBase, partSpans(part, "inner-sphere")));
     if (clanOnly || isOnly) {
-      out.push(finding("parts", "error", `${part.name} ${what} is ${clanOnly ? "Clan" : "Inner Sphere"} technology; this is ${record.techBase === "clan" ? "a Clan" : "an Inner Sphere"} 'Mech.`, { where, cite }));
+      out.push(finding("parts", "error", `${part.name} ${what} is ${clanOnly ? "Clan" : "Inner Sphere"} technology; this is ${record.techBase === "clan" ? "a Clan" : "an Inner Sphere"} 'Mech.`, { where, cite: edition ? constructionCite(edition) : cite }));
     }
     const spans = partSpans(part, record.techBase);
     const phase = partPhase(part, record);
@@ -927,13 +1002,22 @@ function unitTypeCheck({ record, catalog }: CheckInput): Finding[] {
   const type = mechTypeOf(record);
   const out: Finding[] = [];
   const add = (message: string, cite: { book: string; page: number }, where?: Finding["where"]) => out.push(finding("unit-type", "error", message, { where, cite }));
+  const ruleset = rulesetOf(record.editionId);
+  if (ruleset.rules && !buildsUnitType(record.editionId, type.id)) {
+    add(`${ruleset.rules.name} has no ${type.label} rules; build this unit under a current edition.`, constructionCite(ruleset.rules), { field: "unitType" });
+  }
+  if (ruleset.rules && !techBaseOffered(ruleset, record.techBase)) {
+    add(`${ruleset.rules.name} has no rules for a ${techBaseName(record.techBase).toLowerCase()} technology 'Mech; build it as Inner Sphere or Clan.`, constructionCite(ruleset.rules), { field: "techBase" });
+  }
   if (!type.ready && !record.omni) {
     out.push(finding("unit-type", "note", `${type.label} rules are not built yet, so this is checked as a BattleMech.`, { where: { field: "unitType" }, cite: type.cite }));
   }
   for (const mount of record.mounts) {
     const row = rowOf(catalog, record, mount);
     if (row && !mountableOn(row, type.unit)) {
-      add(`${mount.name} is not equipment a ${type.label} may mount.`, row.cite, { mountId: mount.id, location: mount.location ?? undefined });
+      // Under an edition with a list of its own the page that offers the row names it (the row's own cite is a current book's, which the runner would drop from a record of this edition).
+      const listed = listedPage(row.id, ruleset);
+      add(`${mount.name} is not equipment a ${type.label} may mount.`, ruleset.rules !== undefined && listed !== undefined ? { book: ruleset.rules.book, page: listed } : row.cite, { mountId: mount.id, location: mount.location ?? undefined });
     }
   }
   const rules = type.industrial;
@@ -975,7 +1059,7 @@ function unitTypeCheck({ record, catalog }: CheckInput): Finding[] {
     const row = rowOf(catalog, record, m);
     if (row && stemOf(row.id) !== "jump-jet") add(`${m.name} is not a standard jump jet; an ${unit} may use only standard jump jets.`, rules.cites.jump, { mountId: m.id });
   }
-  if (chassis.cockpit !== "industrial-afc") {
+  if (chassis.cockpit !== "industrial-afc" && chassis.fireControl !== true) {
     for (const m of record.mounts) {
       if (m.equipmentId !== null && rules.needsFireControl.includes(m.equipmentId)) {
         add(`${m.name} needs Advanced Fire Control; this ${unit}'s ${own(COCKPITS.types, chassis.cockpit) ? `${partName(COCKPITS, chassis.cockpit)} cockpit has` : "cockpit has"} none.`, rules.cites.fireControl, { mountId: m.id, location: m.location ?? undefined });
@@ -1005,11 +1089,9 @@ const ARM_HEAVY = /(^|-)(gauss|ppc)(-|$)|(^|-)ac-\d|-x-ac-/;
 function omniCheck({ record, catalog }: CheckInput): Finding[] {
   if (!record.omni) return [];
   const out: Finding[] = [];
-  const rules = mechTypeOf(record).omni;
-  const body = configurationOf(record.configuration);
-  if (rules && body && !rules.bodies.includes(record.configuration)) {
-    out.push(finding("omni-unit-type", "error", `${/^[AEIOU]/i.test(body.name) ? "An" : "A"} ${body.name} cannot be built as an OmniMech.`, { where: { field: "configuration" }, cite: rules.bodyCite }));
-  }
+  // A body this tool does not know is left to the other checks; a known one the books bar is refused by the predicate the form and Make Omni read too.
+  const allowed = configurationOf(record.configuration) && mechTypeOf(record).omni ? mechOmni.allowed(record) : { ok: true as const };
+  if (!allowed.ok) out.push(finding("omni-unit-type", "error", `${allowed.why}.`, { where: { field: "configuration" }, cite: allowed.cite }));
   for (const m of record.mounts) {
     const row = rowOf(catalog, record, m);
     if (!row) continue;
@@ -1026,6 +1108,22 @@ function omniCheck({ record, catalog }: CheckInput): Finding[] {
   return out;
 }
 
+/** A standard LRM, SRM or MML launcher as the all-or-none Artemis rule reads it, whatever unit it is on; `place` is how a message says where it sits (" in the Front", or nothing). */
+export interface LauncherItem {
+  id: string;
+  name: string;
+  equipmentId: string | null;
+  place: string;
+}
+/** Master Rules, Revised p. 131: every launcher of a class (the LRMs, the SRMs, the MMLs) carries Artemis IV or none does. `armed` holds the ids of the launchers that have it; returns each launcher without
+ * it whose class has another that does, with the message. The 'Mech check and the vehicle check both read it, so the rule is kept in one place. */
+export function artemisByClass(rules: EditionRules, launchers: LauncherItem[], armed: ReadonlySet<string>): { launcher: LauncherItem; message: string }[] {
+  const classOf = (m: LauncherItem) => LAUNCHER.exec(m.equipmentId ?? "")?.[1] ?? "";
+  return launchers
+    .filter((x) => !armed.has(x.id) && launchers.some((y) => classOf(y) === classOf(x) && armed.has(y.id)))
+    .map((launcher) => ({ launcher, message: `${launcher.name}${launcher.place} has no Artemis IV, but the other ${classOf(launcher).toUpperCase()} launchers do; ${rules.name} has every launcher of a class carry it or none.` }));
+}
+
 /**
  * Artemis IV (TechManual p.207, p.231; errata v8.0), for every unit: if one standard LRM, SRM or MML launcher has it, every one does. Which launcher an
  * Artemis belongs to is its link, else the first launcher in its location. An OmniMech with a fixed launcher takes its state from the base: none where the
@@ -1033,12 +1131,14 @@ function omniCheck({ record, catalog }: CheckInput): Finding[] {
  */
 function artemisCheck({ record, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
-  const cite = tm(PAGE.artemis);
+  const rules = rulesetOf(record.editionId).rules;
+  const cite = rules ? { book: rules.book, page: rules.artemis.page } : tm(PAGE.artemis);
   const launchers = record.mounts.filter((m) => LAUNCHER.test(m.equipmentId ?? ""));
   const artemis = record.mounts.filter((m) => rowOf(catalog, record, m)?.needs === "launcher");
   const hostOf = (a: Mount) => launchers.find((l) => l.id === a.linkedTo) ?? (a.linkedTo === undefined ? launchers.find((l) => l.location === a.location) : undefined);
   const isFixed = (m: Mount) => !m.pod;
-  if (record.omni && launchers.some(isFixed)) {
+  // TechManual's fixed-or-pod rule for an OmniMech is not in the edition's book, whose p. 131 lets each class of launcher decide for itself.
+  if (record.omni && !rules && launchers.some(isFixed)) {
     const baseHas = artemis.some((a) => isFixed(a));
     for (const a of artemis.filter((x) => x.pod)) {
       const host = hostOf(a);
@@ -1056,8 +1156,127 @@ function artemisCheck({ record, catalog }: CheckInput): Finding[] {
     return out;
   }
   if (!artemis.some((a) => ARTEMIS_IV.test(a.equipmentId ?? ""))) return out;
+  if (rules) {
+    // The book's all-or-none rule is for each class of launcher: the LRMs together, the SRMs together (p. 131).
+    const armed = new Set(launchers.filter((l) => artemis.some((a) => ARTEMIS_IV.test(a.equipmentId ?? "") && hostOf(a)?.id === l.id)).map((l) => l.id));
+    const items = launchers.map((l) => ({ id: l.id, name: l.name, equipmentId: l.equipmentId, place: l.location ? ` in the ${locationName(l.location)}` : "" }));
+    for (const { launcher, message } of artemisByClass(rules, items, armed)) {
+      out.push(finding("artemis", "error", message, { where: { mountId: launcher.id, location: launchers.find((x) => x.id === launcher.id)?.location ?? undefined }, cite }));
+    }
+    return out;
+  }
   for (const l of launchers.filter((x) => !artemis.some((a) => hostOf(a)?.id === x.id))) {
     out.push(finding("artemis", "error", `${l.name}${l.location ? ` in the ${locationName(l.location)}` : ""} has no Artemis IV, but this 'Mech uses it; every standard LRM, SRM and MML launcher must have it.`, { where: { mountId: l.id, location: l.location ?? undefined }, cite }));
+  }
+  return out;
+}
+
+/** The key a bin of ammunition goes under: its row's ammunition family (munitions of one weapon share it), a half-ton bin with its ton. */
+const ammoKey = (id: string): string => ammoFamily(id).replace(/-half(?=-(is|clan)$|$)/, "");
+
+/** The ammunition family of a weapon, or undefined when its table row prints no Ammo Per Ton: no ammunition row, or one with no shots a ton
+ * (an energy weapon, a rocket launcher, a one-shot launcher). The ammunition row of a weapon is `ammo-` and its id, less the "-ac" an LB-X name carries. */
+function ammoOfWeapon(catalog: Catalog, weaponId: string): string | undefined {
+  const ammo = catalog.byId(`ammo-${weaponId.replace(/-ac(?=-(is|clan)$)/, "")}`);
+  return ammo?.kind === "ammunition" && (ammo.shotsPerTon !== undefined || ammo.shots !== undefined) ? ammoKey(ammo.id) : undefined;
+}
+
+/** A weapon of a unit as the minimum-ammunition rule reads it; `place` is how a message says where it sits (" in the Front", or nothing). */
+export interface AmmoWeapon {
+  mountId: string;
+  row: EquipmentRow;
+  place: string;
+}
+/** A bin of ammunition of a unit, with the tons it holds. */
+export interface AmmoBin {
+  row: EquipmentRow;
+  tons: number;
+}
+
+/**
+ * Master Rules, Revised p.120 (p.128 sends a vehicle's builder there too): every kind of weapon that uses ammunition carries at least a ton of it, half a ton for a machine gun, however many
+ * of the weapon there are. A kind is one ammunition family, as the superheavy cell rule groups them, and its own bins (special munitions of the
+ * same weapon among them) are counted first. A special munition that fits several kinds (a missile round names the launcher families it feeds with
+ * `feeds`; the edition's `munitionFills` names the weapons of the rest) is then shared out, a bin to one kind at most, so that as many kinds as
+ * possible are covered; the kinds left short are reported, each with the first mount of its kind. A one-shot launcher prints no shots a ton and is never asked. The 'Mech check and the vehicle check both read this.
+ */
+export function ammoShortfalls(rules: EditionRules, weapons: AmmoWeapon[], bins: AmmoBin[], catalog: Catalog): { mountId: string; message: string }[] {
+  type Kind = { first: AmmoWeapon; name: string; weapon: string; machineGun: boolean; missiles: string | undefined; carried: number };
+  const kinds = new Map<string, Kind>();
+  for (const w of weapons) {
+    const key = w.row.kind !== "ammunition" ? ammoOfWeapon(catalog, w.row.id) : undefined;
+    if (key !== undefined && !kinds.has(key)) {
+      kinds.set(key, { first: w, name: w.row.name, weapon: stemOf(w.row.id), machineGun: /machine-gun$/.test(stemOf(w.row.id)), missiles: /^(lrm|srm|mml|atm)-/.exec(w.row.id)?.[1], carried: 0 });
+    }
+  }
+  // Each bin goes to the kind whose own ammunition it is; any other special munition waits to be shared out.
+  const spare: AmmoBin[] = [];
+  for (const bin of bins) {
+    const own = kinds.get(ammoKey(bin.row.id));
+    if (own) own.carried += bin.tons;
+    else spare.push(bin);
+  }
+  const least = (kind: Kind) => (kind.machineGun ? rules.minimumAmmo.machineGunTons : rules.minimumAmmo.tons);
+  const fits = (bin: EquipmentRow, kind: Kind) =>
+    (kind.missiles !== undefined && (bin.feeds as readonly string[] | undefined)?.includes(kind.missiles) === true) ||
+    rules.munitionFills.some((fill) => fill.ammo.includes(stemOf(bin.id)) && fill.fills.includes(kind.weapon));
+  const short = [...kinds.values()].filter((kind) => kind.carried < least(kind));
+  // The most kinds that the spare bins can bring up to the least, the earlier kinds first where several choices cover as many.
+  const used = spare.map(() => false);
+  let best: Kind[] = [];
+  const cover = (i: number, covered: Kind[]): void => {
+    const kind = short[i];
+    if (kind === undefined) {
+      if (covered.length > best.length) best = covered;
+      return;
+    }
+    const take = (from: number, got: number): void => {
+      if (got >= least(kind) - 1e-9) return cover(i + 1, [...covered, kind]);
+      for (let b = from; b < spare.length; b++) {
+        const bin = spare[b];
+        if (used[b] || bin === undefined || !fits(bin.row, kind)) continue;
+        used[b] = true;
+        take(b + 1, got + bin.tons);
+        used[b] = false;
+      }
+    };
+    take(0, kind.carried);
+    cover(i + 1, covered);
+  };
+  cover(0, []);
+  return short
+    .filter((k) => !best.includes(k))
+    .map((kind) => ({
+      mountId: kind.first.mountId,
+      message: `${kind.name}${kind.first.place} has ${kind.carried === 0 ? "no ammunition" : `only ${tons(kind.carried)} of ammunition`}; ${rules.name} asks at least ${tons(least(kind))} for each kind of weapon that uses it.`,
+    }));
+}
+
+/** Master Rules, Revised p.120: the least ammunition for each kind of weapon (`ammoShortfalls`). An OmniMech base carries none yet, so it is not asked. */
+function minimumAmmoCheck({ record, catalog }: CheckInput): Finding[] {
+  const rules = rulesetOf(record.editionId).rules;
+  if (!rules || record.omni?.isBase) return [];
+  const weapons: AmmoWeapon[] = [];
+  const bins: AmmoBin[] = [];
+  for (const mount of record.mounts) {
+    const row = rowOf(catalog, record, mount);
+    if (row) weapons.push({ mountId: mount.id, row, place: mount.location ? ` in the ${locationName(mount.location)}` : "" });
+    const bin = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
+    if (bin?.kind === "ammunition") bins.push({ row: bin, tons: typeof bin.tons === "number" ? bin.tons : 1 });
+  }
+  return ammoShortfalls(rules, weapons, bins, catalog).map(({ mountId, message }) => finding("minimum-ammo", "error", message, { where: { mountId }, cite: { book: rules.book, page: rules.minimumAmmo.page } }));
+}
+
+/** Master Rules, Revised pp.136, 147, 148: a unit carries at most one ECM suite, one TAG and one targeting computer. */
+function onePerUnitCheck({ record }: CheckInput): Finding[] {
+  const rules = rulesetOf(record.editionId).rules;
+  if (!rules) return [];
+  const out: Finding[] = [];
+  for (const limit of rules.onePerUnit) {
+    const found = record.mounts.filter((m) => limit.stems.includes(stemOf(m.equipmentId ?? "")));
+    for (const extra of found.slice(1)) {
+      out.push(finding("one-per-unit", "error", `${extra.name} is one ${limit.what} too many; ${rules.name} allows one to a unit.`, { where: { mountId: extra.id }, cite: { book: rules.book, page: limit.page } }));
+    }
   }
   return out;
 }
@@ -1082,7 +1301,7 @@ function patchworkCheck({ record, layout }: CheckInput): Finding[] {
   for (const [loc, type] of Object.entries(record.patchwork ?? {}) as [LocationCode, string | undefined][]) {
     if (type === undefined || type === record.chassis.armorType) continue;
     const where = { location: loc, field: "patchwork" };
-    if (own(ARMOR.types, type) && patchworkSlotsFor(type) === undefined) {
+    if (own(ARMOR.types, type) && patchworkSlotsFor(type, record.editionId) === undefined) {
       out.push(finding("patchwork", "error", `${partName(ARMOR, type)} armor is not on the Patchwork Armor Table, so it may not be mounted in the ${locationName(loc)}.`, { where, cite }));
     }
     if (layout.supported && !layout.locations.includes(loc)) {
@@ -1214,6 +1433,7 @@ const isExclusiveTool = (row: EquipmentRow) => row.armRemoves !== undefined && s
  */
 function armCheck({ record, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
+  const rules = rulesetOf(record.editionId).rules;
   const byPlace = new Map<LocationCode, { mount: Mount; row: EquipmentRow; stem: string }[]>();
   for (const mount of record.mounts) {
     const row = rowOf(catalog, record, mount);
@@ -1232,8 +1452,12 @@ function armCheck({ record, catalog }: CheckInput): Finding[] {
     for (const { mount, row, stem } of items) {
       const where = { location, mountId: mount.id };
       const blade = own(BLADE_PAGES, stem);
-      const cite = tm((blade ? BLADE_PAGES[stem] : TOOL_PAGES[stem]) ?? PAGE.techBase);
-      if (blade && arm && !(has.lowerArm && has.hand)) {
+      // Master Rules, Revised names the hand actuator alone for a hatchet or a sword (pp. 138, 147); a hand cannot stay without the lower arm.
+      const bladePage = rules && own(rules.bladePages, stem) ? rules.bladePages[stem] : undefined;
+      const cite = rules && bladePage !== undefined ? { book: rules.book, page: bladePage } : tm((blade ? BLADE_PAGES[stem] : TOOL_PAGES[stem]) ?? PAGE.techBase);
+      if (blade && arm && rules && bladePage !== undefined) {
+        if (!has.hand) out.push(finding("arms", "error", `${mount.name} in the ${place} needs the hand actuator in place; ${rules.name} asks that of a ${row.name.toLowerCase()}.`, { where, cite }));
+      } else if (blade && arm && !(has.lowerArm && has.hand)) {
         out.push(finding("arms", "error", `${mount.name} in the ${place} needs the full set of arm actuators, with the lower arm and the hand in place.`, { where, cite }));
       }
       if (row.armRemoves !== undefined && arm) {
@@ -1520,6 +1744,136 @@ export const CHECKS: Check[] = [
   { id: "split", editions: "all", run: splitCheck },
 ];
 
+/** The Level Three construction options of a 'Mech (Maximum Tech pp. 62-65): the low-tech internal combustion engine, the utility 'Mech's cargo and critical hit table, the armless 'Mech, the critical space limits, the turrets and armored components. */
+function optionFindings(record: MechRecord, layout: Layout, catalog: Catalog, rules: NonNullable<EditionRules["levelThree"]>): Finding[] {
+  const out: Finding[] = [];
+  const book = rules.book;
+  const o = rules.options;
+  const at = (page: number) => ({ book, page });
+  const stemsOf = (m: Mount) => stemOf(m.equipmentId ?? "");
+  const rowOfMount = (m: Mount) => (m.equipmentId === null ? undefined : catalog.rowFor(m.equipmentId, record.editionId));
+  // The low-tech internal combustion 'Mech (p. 64): not a Clan 'Mech, no jump jets (the mechanical booster is allowed), no cargo bay.
+  const iceEngine = own(ENGINE_TYPES.types, record.chassis.engine.type) && ENGINE_TYPES.types[record.chassis.engine.type]?.iceMech === true;
+  if (iceEngine) {
+    if (record.techBase !== "inner-sphere") out.push(finding("level-three", "error", "Clan technology does not put an internal combustion engine in a BattleMech.", { where: { field: "chassis.engine" }, cite: at(o.ice.page) }));
+    const jets = record.mounts.find((m) => o.ice.barred.includes(stemsOf(m)));
+    if (jets) out.push(finding("level-three", "error", "A BattleMech with an internal combustion engine may not use jump jets; a mechanical jump booster is allowed.", { where: { mountId: jets.id }, cite: at(o.ice.page) }));
+  }
+  // The utility 'Mech (pp. 64-65): cargo bays are its alone, and the critical hit table is read with 2 added.
+  const utility = record.levelThree?.utility === true;
+  for (const m of record.mounts) {
+    if (!o.utility.cargoStems.includes(stemsOf(m))) continue;
+    if (!utility) out.push(finding("level-three", "error", `${m.name} is for a utility 'Mech; this 'Mech is not one.`, { where: { mountId: m.id }, cite: at(o.utility.page) }));
+    else if (iceEngine) out.push(finding("level-three", "error", `${m.name} is not for a BattleMech with an internal combustion engine.`, { where: { mountId: m.id }, cite: at(o.utility.page) }));
+  }
+  if (utility) out.push(finding("level-three", "note", `Utility 'Mech: the critical hit table is read with ${String(o.utility.criticalTableAdds)} added, a result of 13 counting as 12; on a 14 the head or a limb is blown off, and 4 critical hit locations are rolled.`, { cite: at(o.utility.page) }));
+  // A hand-held weapon is carried by the rules for BattleMech lifting capabilities (p. 79; Master Rules p. 77): it may weigh up to a tenth of the 'Mech's tonnage.
+  for (const m of record.mounts) {
+    if (m.equipmentId === null || stemOf(m.equipmentId) !== o.handHeld.stem) continue;
+    const weighs = catalog.factsOf(m, record)?.tons;
+    const most = record.tons * o.handHeld.liftShare;
+    const ownBook = rulesetOf(record.editionId).rules?.book;
+    if (weighs !== undefined && ownBook !== undefined && weighs > most) out.push(finding("level-three", "error", `A 'Mech lifts at most ${num(most)} t (a tenth of its tonnage); the hand-held weapon weighs ${num(weighs)} t.`, { where: { mountId: m.id }, cite: { book: ownBook, page: o.handHeld.liftPage } }));
+  }
+  // The armless 'Mech (p. 62): no arm armor or equipment.
+  if (record.levelThree?.armless === true) {
+    for (const arm of ["LA", "RA"] as const) {
+      const armor = record.armor[arm];
+      if (armor && armor.front + (armor.rear ?? 0) > 0) out.push(finding("level-three", "error", `An armless 'Mech has no ${locationName(arm).toLowerCase()} armor.`, { where: { location: arm }, cite: at(o.armless.page) }));
+    }
+    const held = record.mounts.find((m) => m.location === "LA" || m.location === "RA");
+    if (held) out.push(finding("level-three", "error", `An armless 'Mech has no arm to carry ${held.name}.`, { where: { mountId: held.id }, cite: at(o.armless.page) }));
+  }
+  // The Critical Space Limits Table (p. 63): the slots marked off at the bottom of a location.
+  if (record.levelThree?.limits === true && layout.supported) {
+    const row = o.limits.rows.find((r) => record.tons <= r.maxTons);
+    for (const m of record.mounts) {
+      const marked = m.location === null || m.slot === null ? 0 : (row?.slots[m.location] ?? 0);
+      const size = m.location === null ? 0 : (layout.slots[m.location]?.length ?? 0);
+      if (marked > 0 && m.slot !== null && m.slot + slotsTaken(m, record, catalog.factsOf) > size - marked) out.push(finding("level-three", "error", `${m.name} sits in the ${String(marked)} slot${marked === 1 ? "" : "s"} marked off at the bottom of the ${locationName(m.location ?? "CT")}.`, { where: { mountId: m.id }, cite: at(o.limits.page) }));
+    }
+  }
+  // The BattleMech turrets (p. 63): a head turret needs the torso-mounted cockpit, a quad turret a four-legged body, a shoulder turret a two-legged one; no split weapons in a turret.
+  const turrets = o.turrets;
+  const quad = configurationOf(record.configuration)?.name === "Quad" || record.configuration === "quad";
+  const count = (stem: string) => record.mounts.filter((m) => stemsOf(m) === stem);
+  for (const [kind, stem, most] of [["shoulder", turrets.shoulder.stem, turrets.shoulder.most], ["head", turrets.head.stem, turrets.head.most], ["quad", turrets.quad.stem, turrets.quad.most]] as const) {
+    const mine = count(stem);
+    for (const m of mine.slice(most)) out.push(finding("level-three", "error", `A 'Mech has at most ${String(most)} ${kind} turret${most === 1 ? "" : "s"}; ${m.name} is one too many.`, { where: { mountId: m.id }, cite: at(turrets.page) }));
+    for (const m of mine) {
+      if (kind === "head" && record.chassis.cockpit !== turrets.head.cockpit) out.push(finding("level-three", "error", "A head turret needs the torso-mounted cockpit.", { where: { mountId: m.id }, cite: at(turrets.page) }));
+      if (kind === "quad" && !quad) out.push(finding("level-three", "error", "A quad turret is for a four-legged 'Mech.", { where: { mountId: m.id }, cite: at(turrets.page) }));
+      if (kind === "shoulder" && quad) out.push(finding("level-three", "error", "A shoulder turret is for a two-legged 'Mech.", { where: { mountId: m.id }, cite: at(turrets.page) }));
+    }
+  }
+  for (const m of record.mounts) {
+    const turret = record.mounts.find((t) => t.id === m.linkedTo && [turrets.shoulder.stem, turrets.head.stem, turrets.quad.stem].includes(stemsOf(t)));
+    if (turret && splitOf(m)) out.push(finding("level-three", "error", `${m.name} is split between locations, and a turret holds no split weapon.`, { where: { mountId: m.id }, cite: at(turrets.page) }));
+  }
+  // Hand-held weapons (pp. 79-80): one to a 'Mech, carried in a hand, holding weapons, ammunition, single heat sinks, Artemis and TAG alone, in the front arc, with no targeting computer link.
+  const hand = o.handHeld;
+  const hosts = record.mounts.filter((m) => stemsOf(m) === hand.stem);
+  for (const extra of hosts.slice(hand.most)) out.push(finding("level-three", "error", `A 'Mech carries ${String(hand.most)} hand-held weapon; ${extra.name} is one too many.`, { where: { mountId: extra.id }, cite: at(hand.page) }));
+  for (const host of hosts) {
+    const arm = host.location === "LA" || host.location === "RA" ? host.location : undefined;
+    if (arm !== undefined && record.arms?.[arm]?.hand === false) out.push(finding("level-three", "error", `A hand-held weapon needs a hand, and the ${locationName(arm).toLowerCase()} has none.`, { where: { mountId: host.id }, cite: at(hand.page) }));
+    for (const held of record.mounts.filter((m) => m.heldIn === host.id)) {
+      const row = rowOfMount(held);
+      const allowed = row !== undefined && (row.kind === "weapon" || row.kind === "ammunition" || hand.carries.includes(stemsOf(held)));
+      if (!allowed) out.push(finding("level-three", "error", `${held.name} may not be carried in a hand-held weapon; it holds weapons, ammunition, single heat sinks, Artemis and TAG.`, { where: { mountId: held.id }, cite: at(hand.page) }));
+      else if (held.rear === true) out.push(finding("level-three", "error", `${held.name} fires to the front only; a hand-held weapon has no rear arc.`, { where: { mountId: held.id }, cite: at(hand.page) }));
+    }
+    for (const linked of record.mounts.filter((m) => m.linkedTo === host.id && hand.barredLinks.includes(stemsOf(m)))) out.push(finding("level-three", "error", `A hand-held weapon is not linked to ${linked.name}.`, { where: { mountId: linked.id }, cite: at(hand.page) }));
+  }
+  // Armored components (p. 62): not ammunition (that is CASE's), and a Gauss rifle so armored is not also under CASE.
+  const armored = o.armored;
+  for (const m of record.mounts) {
+    if (stemsOf(m) !== armored.stem) continue;
+    const target = record.mounts.find((t) => t.id === m.linkedTo);
+    if (target === undefined) continue;
+    if (rowOfMount(target)?.kind === "ammunition") out.push(finding("level-three", "error", `${target.name} is ammunition, which armored components do not protect; CASE does.`, { where: { mountId: m.id }, cite: at(armored.page) }));
+    if (armored.gaussStems.includes(stemsOf(target)) && record.mounts.some((c) => armored.caseStems.includes(stemsOf(c)) && c.location === target.location)) out.push(finding("level-three", "error", `${target.name} is armored and under CASE; a Gauss rifle takes one or the other.`, { where: { mountId: m.id }, cite: at(armored.page) }));
+  }
+  return out;
+}
+
+/** What Maximum Tech, Revised keeps from OmniMechs (p. 75): hardened and reactive armor. An OmniMech is the unit type `omnimech` or a record with the Omni mark; the armor types are the chassis' and every patchwork one. */
+function levelThreeCheck({ record, layout, catalog }: CheckInput): Finding[] {
+  const rules = rulesetOf(record.editionId).rules?.levelThree;
+  if (rules === undefined) return [];
+  const out: Finding[] = [];
+  const book = rules.book;
+  const large = rules.largeEngines;
+  if (large.types.includes(record.chassis.engine.type) && record.chassis.engine.rating < large.minRating) {
+    out.push(finding("level-three", "error", `A large engine is rated above 400; this one is rated ${num(record.chassis.engine.rating)}.`, { where: { field: "chassis.engine" }, cite: { book, page: large.page } }));
+  }
+  const systems = record.mounts.filter((m) => rules.targeting.systems.includes(stemOf(m.equipmentId ?? "")));
+  const counted = record.mounts.filter((m) => rules.targeting.counts.includes(stemOf(m.equipmentId ?? "")));
+  if (systems.length > 0) {
+    for (const extra of [...systems, ...counted].slice(1)) out.push(finding("one-per-unit", "error", `${extra.name} is one ${rules.targeting.what} too many; a 'Mech has one (a targeting computer or a C3 computer counts as one).`, { where: { mountId: extra.id }, cite: { book, page: rules.targeting.page } }));
+  }
+  for (const m of record.mounts) {
+    if (rules.commandConsole.stems.includes(stemOf(m.equipmentId ?? "")) && record.tons < rules.commandConsole.minTons) {
+      out.push(finding("level-three", "error", `A command console is for a heavy or assault 'Mech, ${rules.commandConsole.minTons} tons or more; this one is ${num(record.tons)} tons.`, { where: { mountId: m.id }, cite: { book, page: rules.commandConsole.page } }));
+    }
+  }
+  out.push(...optionFindings(record, layout, catalog, rules));
+  if (record.unitType === "omnimech" || record.omni !== undefined) {
+    for (const type of armorTypesUsed(record)) {
+      if (rules.omniBarredArmor.types.includes(type)) out.push(finding("omni-armor", "error", `${partName(ARMOR, type)} armor may not be mounted on an OmniMech.`, { where: { field: type === record.chassis.armorType ? "chassis.armorType" : "patchwork" }, cite: { book: rules.book, page: rules.omniBarredArmor.page } }));
+    }
+  }
+  return out;
+}
+
+/** The checks of an edition's own rules (`Ruleset.rules`), run after the table above and each returning nothing where the ruleset has none.
+ * They are kept apart so that the shared table, and the rules-check version worked out from it (rules/official.ts), stay as the current editions have them. */
+export const EDITION_CHECKS: Check[] = [
+  { id: "minimum-ammo", editions: "all", run: minimumAmmoCheck },
+  { id: "one-per-unit", editions: "all", run: onePerUnitCheck },
+  { id: "level-three", editions: "all", run: levelThreeCheck },
+];
+
 const NO_LAYOUT: Layout = { supported: false, locations: [], slots: {}, unplaced: [], conflicts: [], overflow: [], partSlots: [] };
 
 /** Every check that applies to the record's edition, in table order. A check that throws becomes a note under its own id
@@ -1534,8 +1888,10 @@ export function runChecks(record: MechRecord, catalog: Catalog): Finding[] {
     layoutFailed = true;
   }
   const out: Finding[] = [];
-  for (const check of CHECKS) {
+  const checksOff = rulesetOf(record.editionId).rules?.checksOff ?? [];
+  for (const check of [...CHECKS, ...EDITION_CHECKS]) {
     if (check.editions !== "all" && !check.editions.includes(record.editionId)) continue;
+    if (checksOff.includes(check.id)) continue; // what the edition's book has no rules for
     if (layoutFailed && check.id === "unsupported") {
       out.push(finding("unsupported", "note", "The slot layout could not be worked out, so the slots and placement checks were skipped."));
       continue;
@@ -1546,7 +1902,38 @@ export function runChecks(record: MechRecord, catalog: Catalog): Finding[] {
       out.push(finding(check.id, "note", `The ${check.id} check could not be completed for this record.`));
     }
   }
+  const cited = citeToEdition(out, record.editionId);
   // Unlimited: the check still says everything, but nothing it finds blocks the sheet.
-  if (record.rulesLevel === "unlimited") return out.map((f) => (f.level === "error" ? { ...f, level: "warning" as const } : f));
-  return out;
+  if (record.rulesLevel === "unlimited") return cited.map((f) => (f.level === "error" ? { ...f, level: "warning" as const } : f));
+  return cited;
+}
+
+/** Findings as `runChecks` hands them on: without their `rule` key and, under an edition with a book of its own, cited to that book (`bookCite`).
+ * Whatever shows findings made outside `runChecks` (the OmniMech chassis findings) goes through this too. */
+export const citeToEdition = (findings: Finding[], editionId: string, family = "mech"): Finding[] => {
+  const edition = rulesetOf(editionId).rules;
+  const pages = checkPagesOf(edition, family);
+  const books = listedBooks(rulesetOf(editionId));
+  return findings.map((f) => bookCite(f, edition, pages, books));
+};
+
+/** The page map of one unit family in an edition's rules: the 'Mech's is the edition's own `checkPages`; any other family's is `checkPages` in that family's part of the rules (`vehicle`, and
+ * what a later family adds under its own name). A family the edition has no part for has no pages, and its findings keep no cite. */
+function checkPagesOf(edition: EditionRules | undefined, family: string): Record<string, number> | undefined {
+  if (family === "mech") return edition?.checkPages;
+  const part: unknown = edition !== undefined && Object.hasOwn(edition, family) ? (edition as unknown as Record<string, unknown>)[family] : undefined;
+  const pages = typeof part === "object" && part !== null && "checkPages" in part ? part.checkPages : undefined;
+  return typeof pages === "object" && pages !== null ? (pages as Record<string, number>) : {};
+}
+
+/** A finding as `runChecks` hands it on: without its `rule` key, and, under an edition with a book of its own, cited to that book. A cite that names another book is replaced
+ * by the book's page for the rule where `pages` (the edition's `checkPages`, or a family's own) has one, and left off where it has none (the book has the rule on no page: no cite beats a wrong one). A cite that
+ * already names the book, or a book the edition lists items from, stays. */
+function bookCite(finding: Finding, edition: EditionRules | undefined, pages: Record<string, number> | undefined = edition?.checkPages, books: ReadonlySet<string> = new Set()): Finding {
+  const { rule, cite, ...bare } = finding;
+  if (cite === undefined) return bare;
+  if (!edition || cite.book === edition.book || books.has(cite.book)) return { ...bare, cite }; // a book the edition lists from (Maximum Tech, Revised) is one it builds from too
+  const key = rule ?? finding.check;
+  const page = pages !== undefined && Object.hasOwn(pages, key) ? pages[key] : undefined;
+  return page === undefined ? bare : { ...bare, cite: { book: edition.book, page } };
 }

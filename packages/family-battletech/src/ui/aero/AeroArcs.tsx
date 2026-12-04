@@ -7,6 +7,7 @@ import { aeroLocationName, capitalKind, capitalSystems, capitalSystemsFor, craft
 import type { AeroMount, AeroRecord } from "../../rules/aero";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { aeroSystemOffered } from "../../rules/aero-checks";
+import { fighterLinkOf } from "../../rules/aero-omni";
 import { tidy } from "../../rules/walk";
 import AeroPicker from "./AeroPicker";
 import { mountFor, strayArcs } from "./edit";
@@ -30,8 +31,21 @@ function arcSummary(record: AeroRecord, arc: string, catalog: Catalog): string {
   return "";
 }
 
-function MountRow({ record, mount, arcs, onEdit }: { record: AeroRecord; mount: AeroMount; arcs: string[]; onEdit: AeroOnEdit }) {
+function MountRow({ record, mount, arcs, onEdit, fixed = false }: { record: AeroRecord; mount: AeroMount; arcs: string[]; onEdit: AeroOnEdit; fixed?: boolean }) {
   const locations = locationsOf(record);
+  // Seen from a configuration of an OmniFighter, the base's items are shown and kept: they are changed on the base.
+  if (fixed) {
+    return (
+      <li className="bt-row">
+        <span className="bt-row__text">
+          <strong id={mountDomId(mount.id)} tabIndex={-1}>
+            {mount.name || "Item"}
+          </strong>
+          <span className="bt-row__credit">Fixed in the base</span>
+        </span>
+      </li>
+    );
+  }
   const ammunition = mount.amount !== undefined || (mount.equipmentId ?? "").startsWith("ammo-");
   const craft = vesselGroup(record) !== undefined && (figureOf(CRAFT_FIGURES.bayLimit, record.editionId) !== undefined || figureOf(CAPITAL_FIGURES.bayLimit, record.editionId) !== undefined);
   const wing = mount.arc === "LW" || mount.arc === "RW";
@@ -127,6 +141,10 @@ export function WeaponsPanel({ record, catalog, onEdit }: { record: AeroRecord; 
   const stray = strayArcs(record, known);
   const arcs = [...known, ...stray];
   const arms = figureOf(FIGHTER_FIGURES.arms, record.editionId);
+  // On a configuration of an OmniFighter the base's items are fixed and the items added are pods, which the books bar some items from.
+  const link = fighterLinkOf(record.omni);
+  const podsOnly = link !== undefined && link.isBase !== true;
+  const fixedIds = new Set(podsOnly ? link.baseMountIds : []);
   useEffect(() => {
     if (adding === undefined && opener.current?.isConnected) opener.current.focus();
   }, [adding]);
@@ -139,7 +157,7 @@ export function WeaponsPanel({ record, catalog, onEdit }: { record: AeroRecord; 
   return (
     <section className="bt-panel bt-editor__wide" aria-labelledby="aero-weapons">
       <h2 id="aero-weapons">Weapons and equipment by arc</h2>
-      {fighter && arms?.countsAmmo !== true && <p className="bt-hint">Ammunition does not count against an arc in this edition.</p>}
+      {fighter && arms?.countsAmmo !== true && <p className="bt-hint">{`Ammunition${arms?.noSlot?.length ? " and CASE do" : " does"} not count against an arc in this edition.`}</p>}
       {arcs.map((arc) => {
         const mounts = record.mounts.filter((m) => m.arc === arc);
         const summary = arcSummary(record, arc, catalog);
@@ -154,7 +172,7 @@ export function WeaponsPanel({ record, catalog, onEdit }: { record: AeroRecord; 
             {mounts.length > 0 && (
               <ul className="bt-list">
                 {mounts.map((mount) => (
-                  <MountRow key={mount.id} record={record} mount={mount} arcs={arcs} onEdit={onEdit} />
+                  <MountRow key={mount.id} record={record} mount={mount} arcs={arcs} onEdit={onEdit} fixed={fixedIds.has(mount.id)} />
                 ))}
               </ul>
             )}
@@ -178,6 +196,7 @@ export function WeaponsPanel({ record, catalog, onEdit }: { record: AeroRecord; 
           record={record}
           catalog={catalog}
           title={`Add equipment to ${aeroLocationName(adding)}`}
+          podsOnly={podsOnly}
           onChoose={choose}
           onClose={() => {
             setAdding(undefined);

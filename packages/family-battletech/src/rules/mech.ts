@@ -18,13 +18,16 @@ import {
   MECH_TYPES,
   MYOMER,
   PATCHWORK_ARMOR,
+  partIn,
   SHEET,
   STRUCTURE_TYPES,
   STRUCTURE_WEIGHT,
   SUPERHEAVY,
 } from "../data/chassis";
 import type { ArmorType, ConfigurationRow, IndustrialRules, MechType, MechTypeRow, PrimitiveRules, RulesLevel, StructureRow, SuperheavyRules } from "../data/chassis";
+import { rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
+import type { OmniLinkCore } from "./omni-core";
 
 export type LocationCode = "HD" | "CT" | "LT" | "RT" | "LA" | "RA" | "LL" | "RL" | "CL" | "FLL" | "FRL" | "RLL" | "RRL";
 export const LOCATION_NAMES: Record<LocationCode, string> = {
@@ -67,6 +70,10 @@ export interface Mount {
   /** Slots the item takes when the catalog has no row for it: what the source said. Layout reads it only then. */
   slots?: number;
   linkedTo?: string;
+  /** The id of the hand-held weapon (Maximum Tech pp. 79-80) that holds this item: it is carried in the weapon, so it has no location and no slot of the 'Mech, and weighs and costs inside the weapon. */
+  heldIn?: string;
+  /** On an armored component linked to no item: the fixed part its slots armor (as the file names it: Gyro, Fusion Engine, Cockpit, Hip), for the Battle Value of the part. */
+  armors?: string;
   /** The size the player chose for an item sold by size (a jump pack's tons, a mechanical jump booster's Jumping MP): see `EquipmentRow.amount`. */
   amount?: number;
   /** The item fires to the rear. Only torso, leg and head mounts may (TechManual p.57; see `canFireRear`); the Battle Value rules, the sheet and both importers read it. */
@@ -123,19 +130,9 @@ export function arcLocation(mount: Mount): LocationCode | null {
 export const mountCanFireRear = (mount: Mount): boolean => canFireRear(mount.location) && canFireRear(splitOf(mount)?.location ?? mount.location);
 
 /** What a resolved OmniMech configuration remembers of its chassis, so cost, Battle Value, the checks and the sheet read it as any 'Mech. */
-export interface OmniLink {
-  chassisId: string;
-  configurationId: string;
-  /** The configuration's code ("Prime", "A", "MS1-OA"). */
-  code: string;
-  /** True for the unloaded base: it is not a legal unit, so it has no Battle Value. */
-  isBase?: true;
-  /** The heat sinks the base carries; the engine's critical-free ones are the lesser of this and its rating divided by 25 (TechManual p.54). */
-  baseHeatSinks: number;
-  /** The base's sinks of each further kind on a mixed chassis (parallel to `chassis.heatSinks.extra`); pods may add more of those kinds. */
+export interface OmniLink extends OmniLinkCore {
+  /** The base's sinks of each further kind on a mixed chassis (parallel to `chassis.heatSinks.extra`); pods may add more of those kinds. The engine's critical-free sinks are the lesser of `baseHeatSinks` and its rating divided by 25 (TechManual p.54). */
   baseExtraHeatSinks?: number[];
-  /** Which mounts are fixed equipment of the base; every other mount is a pod item. */
-  baseMountIds: string[];
 }
 
 export interface MechRecord {
@@ -170,6 +167,8 @@ export interface MechRecord {
     engine: { type: string; rating: number };
     gyro: string;
     cockpit: string;
+    /** Advanced Fire Control on an IndustrialMech whose cockpit is not the industrial one (a tripod or torso-mounted cockpit), as an importer read it. The industrial cockpit carries it as its own variant. */
+    fireControl?: boolean;
     structure: string;
     /** The tech base of a structure type printed for both bases (standard) on a mixed record, as an importer read it. Absent means the
      * structure type's own base, or Inner Sphere for a standard one. Only the Clan reading changes anything (automatic CASE, TM p.210). */
@@ -186,6 +185,9 @@ export interface MechRecord {
   patchwork?: Partial<Record<LocationCode, string>>;
   /** Which arm actuators a biped's arm has. Absent (or an arm absent from it) means the lower arm and the hand are both there. */
   arms?: Partial<Record<"LA" | "RA", { lowerArm: boolean; hand: boolean }>>;
+  /** The construction options Maximum Tech, Revised offers at Level Three (data/master-rules.ts `levelThree.options`): a utility 'Mech (p. 64), an armless 'Mech (p. 62), the critical space limits (p. 63), armored components of the
+   * engine and the cockpit (p. 62). Absent: none. Only an edition that lists them reads it; a very light or low-tech 'Mech is known by its tonnage and its engine. */
+  levelThree?: { utility?: boolean; armless?: boolean; limits?: boolean; fractional?: boolean; armored?: { engine?: boolean; cockpit?: boolean } };
   mounts: Mount[];
   notes: { overview?: string; capabilities?: string; deployment?: string; variants?: string; notables?: string };
   /** Mordel's picture of the unit, as imported. */
@@ -307,8 +309,20 @@ export function structureSlotsOf(record: Pick<MechRecord, "tons" | "chassis">): 
 
 /** Heat sinks that cost no tonnage: ten with a fusion engine, and for an IndustrialMech what its engine type gives (TechManual p.71). */
 export function freeHeatSinks(record: Pick<MechRecord, "unitType" | "chassis">): number {
+  if (own(ENGINE_TYPES.types, record.chassis.engine.type)?.iceMech === true) return 0; // an internal combustion 'Mech adds all its heat sinks (Maximum Tech p. 64)
+  if (own(HEAT_SINKS.types, record.chassis.heatSinks.type)?.notInEngine) return 0; // a prototype double cannot sit in an engine (IO:AE p.65)
   const free = industrialRulesOf(record)?.freeHeatSinks;
   return free === undefined ? HEAT_SINK_RULES.freeWithEngine : (own(free, record.chassis.engine.type) ?? HEAT_SINK_RULES.freeWithEngine);
+}
+
+/** The engine and the cockpit a record armors (Maximum Tech p. 62), each with the slots it protects: the engine's slots in the center and side torsos, the cockpit's one. */
+export function armoredParts(record: Pick<MechRecord, "chassis" | "levelThree">): { engine?: { slots: number }; cockpit?: { slots: number } } {
+  const armored = record.levelThree?.armored;
+  const engine = own(ENGINE_TYPES.types, record.chassis.engine.type);
+  return {
+    ...(armored?.engine === true && engine ? { engine: { slots: engine.ct + 2 * engine.side } } : {}),
+    ...(armored?.cockpit === true ? { cockpit: { slots: 1 } } : {}),
+  };
 }
 
 /** Every heat sink on the chassis, both kinds: the number that dissipates heat and counts for Battle Value. */
@@ -359,8 +373,9 @@ export function armorTypesUsed(record: Pick<MechRecord, "chassis" | "patchwork">
 }
 
 /** The critical slots a location's armor type takes when armor is patchwork (the Patchwork Armor Table); undefined for a type the table does not list. */
-export function patchworkSlotsFor(type: string): number | undefined {
-  return own(PATCHWORK_ARMOR.slots, type);
+export function patchworkSlotsFor(type: string, editionId?: string): number | undefined {
+  const own_ = editionId !== undefined && PATCHWORK_ARMOR.editions !== undefined && Object.hasOwn(PATCHWORK_ARMOR.editions, editionId) ? own(PATCHWORK_ARMOR.editions[editionId] ?? {}, type) : undefined;
+  return own_ ?? own(PATCHWORK_ARMOR.slots, type);
 }
 
 /** The tons of armor in one location when armor is patchwork: its points times the type's weight per point (1 over its points per ton),
@@ -400,22 +415,37 @@ function ceilHalf(x: number): number {
 }
 const tidy = (x: number) => Math.round(x * 1000) / 1000;
 
+/** The tons of armor for a number of points of a type with this multiplier. TechManual rounds up to the half ton; a book whose armor
+ * rounds to the nearest point (Master Rules, Revised p. 119) takes the smallest half ton whose points, rounded, reach the figure. */
+function armorTonsFor(record: Pick<MechRecord, "editionId">, points: number, multiplier: number): number {
+  const perTon = ARMOR.basePointsPerTon * multiplier;
+  if (rulesetOf(record.editionId).rules?.armorRounding !== "nearest") return ceilHalf(points / perTon);
+  if (points <= 0) return 0; // no points weigh nothing, and never minus zero
+  let t = ceilHalf((points - 0.5) / perTon);
+  while (Math.round(t * perTon + 1e-9) < points) t += 0.5;
+  while (t > 0 && Math.round((t - 0.5) * perTon + 1e-9) >= points) t -= 0.5;
+  return t;
+}
+
 /** Engine weight: the printed column for the type times its stated factor, rounded up to a half ton. null if unknown. */
-export function engineTons(type: string, rating: number): number | null {
+export function engineTons(type: string, rating: number, fractional = false): number | null {
   const engine = own(ENGINE_TYPES.types, type);
   if (engine?.weightTable) return own(engine.weightTable, rating) ?? null;
   const standard = own(ENGINE_WEIGHTS.rows, rating);
-  return engine && standard !== undefined ? ceilHalf(standard * engine.weightFactor) : null;
+  // Fractional accounting (Maximum Tech p. 57) keeps the fraction, to two decimals.
+  return engine && standard !== undefined ? (fractional ? Math.round(standard * engine.weightFactor * 100) / 100 : ceilHalf(standard * engine.weightFactor)) : null;
 }
 
 /** Structure weight: a tenth of the tonnage, times the type's factor, rounded up to a half ton; a tripod's is then 10 percent
  * heavier, rounded up to a half ton again (IO:AE printed p.159). null if unknown. */
-export function structureTons(type: string, tons: number, configuration = "biped"): number | null {
+export function structureTons(type: string, tons: number, configuration = "biped", utilityShare: number | undefined = undefined, fractional = false): number | null {
   const structure = own(STRUCTURE_TYPES.types, type);
   if (!structure || !structureRowOf(tons)) return null;
   // A superheavy 'Mech's structure weighs twice what the type's share of a standard one does (IO:AE printed p.155: 20, 10, 15 and 40 percent).
+  // A utility 'Mech allocates a fixed share of its tonnage to internal structure, whatever the type (Maximum Tech p. 64, the share is the edition's data).
   const heavy = tons > SUPERHEAVY.standardMaxTons ? SUPERHEAVY.structure.weightMultiplier : 1;
-  const base = ceilHalf(tons * STRUCTURE_WEIGHT.fractionOfTons * structure.weightFactor * heavy);
+  const exact = utilityShare === undefined ? tons * STRUCTURE_WEIGHT.fractionOfTons * structure.weightFactor * heavy : tons * utilityShare;
+  const base = fractional ? Math.round(exact * 100) / 100 : ceilHalf(exact); // fractional accounting keeps the fraction (Maximum Tech p. 57)
   const extra = configurationOf(configuration)?.structureExtra;
   return extra === undefined ? base : ceilHalf(base * (1 + extra));
 }
@@ -455,7 +485,8 @@ function fixedLabels(record: MechRecord, config: NonNullable<ReturnType<typeof c
   for (const loc of Object.keys(size) as LocationCode[]) labels[loc] = Array<string>(size[loc] ?? 0).fill("");
   for (const loc of Object.keys(fixed) as LocationCode[]) fixed[loc]?.forEach((label, i) => set(loc, i, label));
 
-  const cockpit = own(COCKPITS.types, record.chassis.cockpit);
+  const cockpitRow = own(COCKPITS.types, record.chassis.cockpit);
+  const cockpit = cockpitRow && partIn(cockpitRow, record.editionId); // the book of the record's edition may place a cockpit's sensors and life support differently
   if (cockpit) {
     cockpit.cockpit.forEach((n, i) => set("HD", n - 1, cockpit.cockpitLabels?.[i] ?? "Cockpit"));
     for (const n of cockpit.sensors) set("HD", n - 1, "Sensors");
@@ -515,6 +546,7 @@ function fixedLabels(record: MechRecord, config: NonNullable<ReturnType<typeof c
 /** How many slots a mount takes: one for a structure or armor slot, else the catalog's count, else what the source said, else one. */
 export function slotsTaken(mount: Mount, record: MechRecord, factsOf: FactsOf): number {
   if (mount.part) return 1;
+  if (mount.heldIn !== undefined) return 0; // carried in a hand-held weapon, not in the 'Mech
   const slots = factsOf(mount, record)?.slots ?? mount.slots ?? 1;
   // A superheavy 'Mech's equipment takes half the cells it would on a standard one, rounded up (IO:AE printed p.157).
   return slotsFor(record, slots);
@@ -530,7 +562,7 @@ export function layout(record: MechRecord, factsOf: FactsOf): Layout {
   if (patchworkActive(record)) {
     // Patchwork: each location's type takes its own slots in that location (the Patchwork Armor Table); a type the table lacks takes none.
     const here = configurationOf(record.configuration);
-    const needed = (here ? (Object.keys(here.size) as LocationCode[]) : []).reduce((sum, loc) => sum + slotsFor(record, patchworkSlotsFor(armorTypeAt(record, loc)) ?? 0), 0);
+    const needed = (here ? (Object.keys(here.size) as LocationCode[]) : []).reduce((sum, loc) => sum + slotsFor(record, patchworkSlotsFor(armorTypeAt(record, loc), record.editionId) ?? 0), 0);
     partSlots.push({ part: "armor", needed, present: record.mounts.filter((m) => m.part === "armor").length });
   } else if (armor) {
     // A type with a place for each slot takes as many as the configuration's places add up to (a tripod's third leg takes some).
@@ -605,10 +637,10 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
   const { chassis } = record;
   const lines: WeightLine[] = [];
 
-  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration) });
+  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration, record.levelThree?.utility === true ? rulesetOf(record.editionId).rules?.levelThree?.options.utility.structureShare : undefined, record.levelThree?.fractional === true) });
   const conversion = conversionTons(record);
   if (conversion !== null) lines.push({ label: "Conversion equipment", tons: conversion });
-  lines.push({ label: "Engine", tons: engineTons(chassis.engine.type, engineRatingOf(record)) });
+  lines.push({ label: "Engine", tons: engineTons(chassis.engine.type, engineRatingOf(record), record.levelThree?.fractional === true) });
 
   const gyro = own(GYROS.types, chassis.gyro);
   const rating = engineRatingOf(record);
@@ -635,12 +667,12 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
     label: "Armor",
     tons: perLocation
       ? perLocation.some((t) => t === null) ? null : tidy(perLocation.reduce((sum: number, t) => sum + (t ?? 0), 0))
-      : armorType && Number.isFinite(points) ? ceilHalf(points / (ARMOR.basePointsPerTon * armorType.multiplier)) : null,
+      : armorType && Number.isFinite(points) ? (record.levelThree?.fractional === true ? Math.round((points / (ARMOR.basePointsPerTon * armorType.multiplier)) * 100) / 100 : armorTonsFor(record, points, armorType.multiplier)) : null,
   });
 
   let energyTons = 0;
   for (const mount of record.mounts) {
-    if (mount.part) continue; // its weight is in the structure or armor line
+    if (mount.part || mount.heldIn !== undefined) continue; // its weight is in the structure or armor line, or in the hand-held weapon that holds it
     const facts = factsOf(mount, record);
     if (!facts) lines.push({ label: mount.name, tons: null });
     else if (facts.tons > 0) lines.push({ label: mount.name, tons: facts.tons });
@@ -651,6 +683,12 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
   if (amplifier?.engines.includes(chassis.engine.type) && energyTons > 0) {
     lines.push({ label: "Power amplifiers", tons: ceilHalf(energyTons * amplifier.share) });
   }
+  // A low-tech internal combustion 'Mech carries a ton of power amplifiers for each 10 tons of energy weapons, or part of 10 (Maximum Tech p. 64).
+  if (own(ENGINE_TYPES.types, chassis.engine.type)?.iceMech === true && energyTons > 0) lines.push({ label: "Power amplifiers", tons: Math.ceil(energyTons / (rulesetOf(record.editionId).rules?.levelThree?.options.ice.amplifierEvery ?? 10)) });
+  // Armored components of the engine and the cockpit (Maximum Tech p. 62): half a ton for each slot, the cockpit a ton.
+  const armored = armoredParts(record);
+  if (armored.engine) lines.push({ label: "Armored engine", tons: armored.engine.slots * 0.5 });
+  if (armored.cockpit) lines.push({ label: "Armored cockpit", tons: 1 });
 
   const total = lines.some((l) => l.tons === null) ? null : tidy(lines.reduce((sum, l) => sum + (l.tons ?? 0), 0));
   return { lines, total };
@@ -663,10 +701,13 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
 export function structurePoints(record: MechRecord): Partial<Record<LocationCode, number>> {
   const row = structureRowOf(record.tons);
   if (!row) return {};
+  // An armless 'Mech has no arm structure or armor (Maximum Tech p. 62).
+  const armless = record.levelThree?.armless === true;
   const points: Partial<Record<LocationCode, number>> = { HD: superheavyOf(record) ? SUPERHEAVY.structure.headPoints : HEAD_STRUCTURE.points, CT: row.ct, LT: row.side, RT: row.side };
   // Every limb of a configuration we lay out: the arms take the arm column, every leg the leg column. A tripod's third leg has
   // the same points as its other two (IO:AE printed p.159).
   for (const loc of Object.keys(configurationOf(record.configuration)?.size ?? {}) as LocationCode[]) {
+    if (armless && (loc === "LA" || loc === "RA")) continue;
     if (!(loc in points)) points[loc] = loc === "LA" || loc === "RA" ? row.arm : row.leg;
   }
   // A FrankenMech keeps the structure of each location's donor, so its armor limit follows the donor (Campaign Operations p.213).
@@ -691,7 +732,9 @@ export function maxArmor(record: MechRecord): Partial<Record<LocationCode, numbe
 /** The armor points a number of tons buys: the armor type's points per ton (16 times its multiplier), a part point lost (TechManual pp.54-55). Null for an armor type we have no row for. */
 export function armorPointsForTons(record: MechRecord, tons: number): number | null {
   const type = own(ARMOR.types, record.chassis.armorType);
-  return type && Number.isFinite(tons) && tons >= 0 ? Math.floor(tons * ARMOR.basePointsPerTon * type.multiplier + 1e-9) : null;
+  if (!type || !Number.isFinite(tons) || tons < 0) return null;
+  const exact = tons * ARMOR.basePointsPerTon * type.multiplier + 1e-9;
+  return rulesetOf(record.editionId).rules?.armorRounding === "nearest" ? Math.round(exact) : Math.floor(exact); // p. 119: the nearest point, not a part point lost
 }
 
 /**

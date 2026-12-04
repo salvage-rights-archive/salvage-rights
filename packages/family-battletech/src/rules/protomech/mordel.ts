@@ -4,7 +4,7 @@
 // The fields read are the ones Mordel documents for a unit (name_parts, tons, year, tech_base, configuration, movement, engine, heat_sinks, jump_jets, cockpit, armor,
 // locations, equipment, fluff, canon, sources, battle_value, cost). The documentation says nothing of glider or ultraheavy ProtoMechs and gives a configuration only as a
 // word such as "Biped" or "Quad", so the words are matched loosely (see `chassisOf`).
-import { PROTO_LAUNCHERS, PROTO_WEIGHT } from "../../data/protomech";
+import { PROTO_AC_ROWS, PROTO_LAUNCHERS, PROTO_WEIGHT } from "../../data/protomech";
 import { setYear } from "../availability";
 import type { Catalog, EquipmentRow } from "../catalog";
 import type { TechBase } from "../mech";
@@ -125,7 +125,10 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
   }
   if (record.configuration !== "glider") {
     record.jump = Math.max(0, jump ?? 0);
-    if (run !== undefined && walk !== undefined && run === walk * 2 && plainRun(walk) !== run) {
+    // Mordel names the booster in its myomer type and gives the running MP without it; a running MP of twice the walking MP is read the same way.
+    const myomer = unit["myomer"];
+    if (isObject(myomer) && typeof myomer["type"] === "string" && /booster/i.test(myomer["type"])) record.booster = true;
+    else if (run !== undefined && walk !== undefined && run === walk * 2 && plainRun(walk) !== run) {
       record.booster = true;
       note("Its running MP is twice its walking MP, so it is read as having the Myomer Booster.");
     }
@@ -179,7 +182,7 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
   // Equipment
   const list = unit["equipment"];
   if (list !== undefined && list !== null && !Array.isArray(list)) wrong("equipment list");
-  const ammo: { name: string; shots: number }[] = [];
+  const ammo: { name: string; shots: number; piercing: boolean }[] = [];
   const clan: TechBase = "clan";
   (Array.isArray(list) ? list : []).forEach((item, index) => {
     const entry = sect(item, `equipment entry ${String(index + 1)}`);
@@ -190,7 +193,7 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     }
     const bin = /^(.*\S)\s*\(Ammo\s+(\d+)\)/i.exec(name);
     if (bin) {
-      ammo.push({ name: (bin[1] ?? "").trim(), shots: Number(bin[2]) });
+      ammo.push({ name: (bin[1] ?? "").trim(), shots: Number(bin[2]), piercing: /\[[^\]]*armor-piercing[^\]]*\]/i.test(name) });
       return;
     }
     if (/^partial wing/i.test(name)) {
@@ -216,7 +219,11 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
   if (ammo.length > 0) note("Mordel lists ammunition as entries like \"LRM 3 (Ammo 1)\"; each is read as that many shots of the kind of weapon it names, shared among the weapons of that kind. Check the ammunition counts.");
   // Each entry is one shot of a weapon kind. Mordel does not say which weapon of the kind it feeds, so a kind's shots are shared out evenly among its weapons (the first takes the remainder).
   const totals = new Map<string, number>();
-  for (const { name, shots } of ammo) totals.set(name, (totals.get(name) ?? 0) + shots);
+  const piercingTotals = new Map<string, number>();
+  for (const { name, shots, piercing } of ammo) {
+    totals.set(name, (totals.get(name) ?? 0) + shots);
+    if (piercing) piercingTotals.set(name, (piercingTotals.get(name) ?? 0) + shots);
+  }
   for (const [name, total] of totals) {
     const found = findRow(name, catalog, clan);
     const kind = record.mounts.filter((m) => (found.row ? m.equipmentId === found.row.id && (found.tubes === undefined || m.tubes === found.tubes) : m.name === name));
@@ -224,8 +231,12 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
       note(`Ammunition for ${name} was left out: no such weapon is on the unit.`);
       continue;
     }
+    // Armor-piercing rounds (a ProtoMech autocannon's only) are shared out the same way and weigh twice (TW p. 140, TO:AUE p. 98).
+    const piercing = PROTO_AC_ROWS.includes(found.row?.id ?? "") ? (piercingTotals.get(name) ?? 0) : 0;
     kind.forEach((m, i) => {
       m.shots = Math.floor(total / kind.length) + (i < total % kind.length ? 1 : 0);
+      const share = Math.floor(piercing / kind.length) + (i < piercing % kind.length ? 1 : 0);
+      if (share > 0) m.apShots = share;
     });
   }
 
@@ -263,7 +274,7 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
 
 /** The catalog row for a name Mordel gives: a missile launcher ("LRM 3", "SRM 2", "Streak SRM 4") is its family row with the tubes, any other item is matched by name. */
 function findRow(name: string, catalog: Catalog, tech: TechBase): { row?: EquipmentRow; tubes?: number } {
-  const launch = /^(LRM|SRM|Streak SRM)[\s-]*(\d+)$/i.exec(name.trim());
+  const launch = /^(LRM|SRM|Streak SRM|Streak LRM)[\s-]*(\d+)$/i.exec(name.trim());
   if (launch) {
     const kind = (launch[1] ?? "").toLowerCase().replace(/\s+/g, "");
     const family = own(PROTO_LAUNCHERS.rows, kind === "streaksrm" ? "streak" : kind);

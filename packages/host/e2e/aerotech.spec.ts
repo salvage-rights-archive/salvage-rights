@@ -79,7 +79,7 @@ test("the AeroTech home and editor have no axe violations in either theme and fi
   }
 });
 
-test("the editor's Battle Value and cost panel shows both figures with their breakdowns, has no axe violations in either theme and fits 320 px", async ({ page }) => {
+test("the editor's BV2 and cost panel shows both figures with their breakdowns, has no axe violations in either theme and fits 320 px", async ({ page }) => {
   test.setTimeout(150_000);
   const editor = await startUnit(page, "tw-tm-so", "Value Sabre");
   await page.getByRole("button", { name: "Add equipment to Nose" }).click();
@@ -88,10 +88,10 @@ test("the editor's Battle Value and cost panel shows both figures with their bre
   await page.getByRole("button", { name: "Save", exact: true }).click();
   await expect(page.getByText("Saved.")).toBeVisible();
   const openPanel = async () => {
-    const panel = page.getByRole("region", { name: "Battle Value and cost" });
+    const panel = page.getByRole("region", { name: "BV2 (Battle Value 2) and cost" });
     await expectPage(panel.getByTestId("bv-total")).toHaveText(/^\d[\d,]*$/);
     await expect(panel.getByTestId("cost-total")).toHaveText(/^\d[\d,.]* C-bills$/);
-    await panel.getByRole("button", { name: "Show Battle Value breakdown" }).click();
+    await panel.getByRole("button", { name: "Show BV2 breakdown" }).click();
     await panel.getByRole("button", { name: "Show cost breakdown" }).click();
     await expect(panel.getByText("Defensive battle rating")).toBeVisible();
     await expect(panel.getByText("Final multiplier")).toBeVisible();
@@ -270,6 +270,79 @@ test("fighter armor of the Advanced Armor Table: vehicular stealth is hidden at 
   await page.setViewportSize({ width: 320, height: 700 });
   await page.goto(`${DEV}${editor}`);
   await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
+  const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+  expect(widths.scroll).toBe(widths.client);
+});
+
+test("builds the Sabutai as an OmniFighter: a base and a Prime by hand, compared, printed, and still listed after a reload", async ({ page }) => {
+  test.setTimeout(300_000);
+  await page.goto(`${DEV}${AERO}/home`);
+  await expectPage(page.getByLabel("Import a file")).toBeEnabled();
+  const form = page.getByRole("form", { name: "Build a new unit" });
+  await form.getByLabel("Name").fill("Sabutai");
+  await form.getByLabel("Type", { exact: true }).selectOption("aerospace-fighter");
+  await form.getByLabel("Year").fill("3060");
+  await form.getByLabel("Tech base").selectOption("clan");
+  await form.getByLabel("Tons").fill("75");
+  await form.getByLabel("Safe Thrust").fill("6");
+  await form.getByLabel(/^Omni/).check();
+  await form.getByRole("button", { name: "Start building" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Sabutai Prime" })).toBeVisible();
+  const tabs = page.getByRole("tablist", { name: "Base and configurations" });
+  await expect(tabs.getByRole("tab")).toHaveText(["Base", "Prime (Primary)"]);
+  // On a configuration the engine and armor are the base's and cannot be changed.
+  await expect(page.locator("#field-armor-type")).toBeDisabled();
+  // The base: a Clan XL engine, 3 tons of fuel, 10 tons of Clan ferro-aluminum (192 points) and 15 double heat sinks (5 added).
+  await tabs.getByRole("tab", { name: "Base" }).click();
+  await page.locator("#field-engine").selectOption("xl-clan");
+  await page.locator("#field-fuelTons").fill("3");
+  await page.locator("#field-armor-type").selectOption("ferro-aluminum-clan");
+  await page.locator("#field-armor-tons").fill("10");
+  for (const [label, points] of [["Nose", "62"], ["Left Wing", "45"], ["Right Wing", "45"], ["Aft", "40"]] as const) await page.getByLabel(`${label} armor points`).fill(points);
+  await page.locator("#field-heatSinks").selectOption("double");
+  await page.locator("#field-heatSinks-count").fill("5");
+  await expect(page.getByRole("heading", { name: "Pod space and cost" })).toBeVisible();
+  await expect(page.getByRole("region", { name: "Pod space and cost" }).getByText("Pod space: 44.5 tons; open weapon slots: Nose 5, Left Wing 4, Right Wing 4, Aft 5")).toBeVisible();
+  await expect(page.getByText(/The base has no BV2/)).toBeVisible();
+  // The Prime: a Gauss rifle and an ER small laser in the nose, 2 ER small lasers aft, an ER PPC and a large pulse laser on each wing, a ton of Gauss ammunition, 6 pod heat sinks.
+  await tabs.getByRole("tab", { name: /^Prime/ }).click();
+  const add = async (arc: string, search: string, name: RegExp) => {
+    await page.getByRole("button", { name: `Add equipment to ${arc}` }).click();
+    await page.getByLabel("Search by name").fill(search);
+    await page.getByRole("button", { name }).first().click();
+  };
+  await add("Nose", "gauss rifle", /^Gauss Rifle(?! ?Ammo)/);
+  await add("Nose", "er small laser", /^ER Small Laser/);
+  await add("Aft", "er small laser", /^ER Small Laser/);
+  await add("Aft", "er small laser", /^ER Small Laser/);
+  for (const wing of ["Left Wing", "Right Wing"]) {
+    await add(wing, "er ppc", /^ER PPC/);
+    await add(wing, "large pulse laser", /^Large Pulse Laser/);
+  }
+  await add("Nose", "gauss rifle ammo", /^Gauss Rifle Ammo/);
+  await page.locator("#field-heatSinks-count").fill("11");
+  await expect(page.getByText("Pods use 44.5 of 44.5 tons")).toBeVisible();
+  await page.getByRole("button", { name: "Compare configurations" }).click();
+  const table = page.getByRole("table");
+  await expect(table.getByRole("cell", { name: "44.5 of 44.5", exact: true })).toBeVisible();
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  // Print the Prime and the base.
+  await page.getByRole("link", { name: "Record sheet" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Sabutai Prime record sheet" })).toBeVisible();
+  await expect(page.getByRole("img", { name: /^Sabutai Prime / })).toBeVisible();
+  await page.goto(page.url().replace(/&c=[^&]+/, "&c=base"));
+  await expect(page.getByRole("heading", { level: 1, name: "Sabutai Base record sheet" })).toBeVisible();
+  await expect(page.getByRole("img", { name: /^Sabutai Base / })).toBeVisible();
+  // Reload: the chassis is still listed on the AeroTech home, with its configurations.
+  await page.goto(`${DEV}${AERO}/home`);
+  await expectPage(page.getByRole("link", { name: "Open Sabutai" })).toBeVisible();
+  await page.getByRole("button", { name: "Configurations of Sabutai" }).click();
+  await expect(page.getByRole("link", { name: "Open Sabutai Prime" })).toBeVisible();
+  // 320 px: nothing is lost to the side.
+  await page.setViewportSize({ width: 320, height: 700 });
+  await page.getByRole("link", { name: "Open Sabutai Prime" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Sabutai Prime" })).toBeVisible();
   const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
   expect(widths.scroll).toBe(widths.client);
 });

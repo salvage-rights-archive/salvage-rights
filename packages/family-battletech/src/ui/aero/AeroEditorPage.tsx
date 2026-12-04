@@ -11,28 +11,39 @@ import { fighterKind, fighterTally, locationsOf, vessel, vesselGroup } from "../
 import type { AeroRecord } from "../../rules/aero";
 import { checkAero } from "../../rules/aero-checks";
 import type { AeroFinding } from "../../rules/aero-checks";
+import { fighterChassisFindings, fighterOmni } from "../../rules/aero-omni";
+import type { FighterChassis } from "../../rules/aero-omni";
+import { BASE, applyEditToDoc, isChassis, omniLinkOf, omniMarkRefused, primaryOf } from "../../rules/omni-core";
 import LeaveConfirm from "../editor/LeaveConfirm";
+import { BaseBreaks, CompareView, ConfigurationBar, OMNI_PANEL_ID, omniTabId } from "../editor/OmniBar";
+import type { OnChassis } from "../editor/OmniBar";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
 import AeroBoundary from "./AeroBoundary";
 import AeroOfficialPanel, { AeroOfficialBadge } from "./AeroOfficial";
-import { STORAGE_READ_FAILED } from "../storage";
+import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import { CraftPanel, WeaponsPanel, arcDomId, mountDomId } from "./AeroArcs";
 import AeroFindings from "./AeroFindings";
 import AeroBvPanel from "./AeroBvPanel";
+import { BaseFigures, FIGHTER_COMPARE, FighterPodSpace, fighterCompareNote } from "./FighterPodSpace";
 import { ArmorPanel, EnginePanel, HeatPanel, IdentityPanel, WeightLines } from "./AeroParts";
 import { fieldId } from "./fields";
 import { sheetProfileFor } from "../../data/aero-sheet";
 import { AERO_HOME, sheetHref } from "./routes";
+import type { AeroOnEdit } from "./edit";
 import { downloadAero, openAeroStorage } from "./storage";
 import type { AeroStorage } from "./storage";
 import "./aero.scss";
+
+/** What the editor holds: a plain unit, or an OmniFighter chassis whose selected configuration (or base) is shown as a record. */
+type Doc = AeroRecord | FighterChassis;
+const isOmni = (doc: Doc): doc is FighterChassis => isChassis(doc);
 
 type Loaded =
   | { state: "loading" }
   | { state: "missing" }
   | { state: "unreadable"; message: string }
   | { state: "failed" }
-  | { state: "ready"; storage: AeroStorage; catalog: Catalog; record: AeroRecord };
+  | { state: "ready"; storage: AeroStorage; catalog: Catalog; doc: Doc };
 
 /** The editor for the unit named in the address; whatever goes wrong while showing it is caught and offered a way out. */
 export default function AeroEditorPage() {
@@ -46,6 +57,7 @@ export default function AeroEditorPage() {
 }
 
 function Loader({ id }: { id: string }) {
+  const [params] = useSearchParams();
   const [loaded, setLoaded] = useState<Loaded>({ state: "loading" });
   useEffect(() => {
     let live = true;
@@ -55,8 +67,9 @@ function Loader({ id }: { id: string }) {
         const entry = await storage.get(id);
         if (!live) return;
         if (!entry) setLoaded({ state: "missing" });
+        else if (entry.chassis) setLoaded({ state: "ready", storage, catalog, doc: entry.chassis });
         else if (!entry.record) setLoaded({ state: "unreadable", message: entry.unreadable ?? "" });
-        else setLoaded({ state: "ready", storage, catalog, record: entry.record });
+        else setLoaded({ state: "ready", storage, catalog, doc: entry.record });
       } catch {
         if (live) setLoaded({ state: "failed" });
       }
@@ -66,7 +79,7 @@ function Loader({ id }: { id: string }) {
     };
   }, [id]);
 
-  if (loaded.state === "ready") return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+  if (loaded.state === "ready") return <Editor key={loaded.doc.id} initial={loaded.doc} startAt={params.get("c") ?? undefined} catalog={loaded.catalog} storage={loaded.storage} />;
   // No heading while loading: the frame names the page after the first heading it finds, which should be the unit's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (
@@ -110,12 +123,76 @@ export function targetFor(where: AeroFinding["where"], record: AeroRecord): stri
   return undefined;
 }
 
-function Editor({ initial, catalog, storage }: { initial: AeroRecord; catalog: Catalog; storage: AeroStorage }) {
-  const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
+function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?: string; catalog: Catalog; storage: AeroStorage }) {
+  const { record: doc, saved, dirty, canUndo, canRedo, apply, reset, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory<Doc>(initial, (d) => (isOmni(d) ? storage.saveChassis(d) : storage.save(d)));
   const [weightOpen, setWeightOpen] = useState(false);
+  /** An OmniFighter chassis shows one of its configurations, or the base, as a record; this is which. */
+  const [selected, setSelected] = useState<string>(() => (isOmni(initial) ? (startAt === BASE || initial.configurations.some((c) => c.id === startAt) ? (startAt ?? BASE) : (primaryOf(initial)?.id ?? BASE)) : ""));
+  const [comparing, setComparing] = useState(false);
+  const [alert, setAlert] = useState("");
 
-  const findings = useMemo(() => checkAero(record, catalog), [record, catalog]);
+  const chassis = isOmni(doc) ? doc : undefined;
+  // The record the page shows: the plain unit, or the selected configuration (or the base) resolved from the chassis.
+  const record = useMemo((): AeroRecord => {
+    if (!chassis) return doc as AeroRecord;
+    const primary = primaryOf(chassis);
+    return fighterOmni.resolve(chassis, selected) ?? (primary && fighterOmni.resolve(chassis, primary.id)) ?? (fighterOmni.resolve(chassis, BASE) as AeroRecord);
+  }, [doc, chassis, selected]);
+  const link = omniLinkOf(record.omni);
+  const activeId = chassis ? (link?.configurationId ?? BASE) : "";
+  const inBase = chassis !== undefined && link?.isBase === true;
+  /** Seen from a configuration, the base's parts are shown but not edited. */
+  const fixedHere = chassis !== undefined && !inBase;
+
+  /** Applies a change to what is shown: to the plain unit, or written back into the base or the selected configuration. */
+  const edit: AeroOnEdit = (change, field) => {
+    apply(
+      (d) =>
+        applyEditToDoc(
+          fighterOmni,
+          d,
+          activeId,
+          (r) => {
+            const next = structuredClone(r);
+            change(next);
+            return next;
+          },
+          catalog,
+        ),
+      field,
+    );
+  };
+  /** Changes to the chassis itself: adding, renaming, reordering and deleting configurations. */
+  const onChassis: OnChassis<FighterChassis> = (change, field) => {
+    apply((d) => (isOmni(d) ? change(d) : d), field);
+  };
+
+  /** "Make Omni": the plain fighter becomes a chassis. The items the books bar from pods are the base's; every other item is a pod of one Prime, and the heat sinks and fuel stay in the base. Saved at once, under the same id. */
+  const makeOmni = async () => {
+    if (isOmni(doc)) return;
+    const allowed = fighterOmni.allowed(doc);
+    if (!allowed.ok) {
+      setAlert(`${allowed.why}${allowed.cite ? ` (${allowed.cite.book} p. ${String(allowed.cite.page)})` : ""}.`);
+      return;
+    }
+    const next = fighterOmni.split(doc, fighterOmni.defaultFixed(doc, catalog), () => crypto.randomUUID(), catalog);
+    try {
+      await storage.convertToChassis(next);
+    } catch {
+      setAlert(STORAGE_WRITE_FAILED);
+      return;
+    }
+    setAlert("");
+    reset(next);
+    setSelected(next.primaryId);
+    setStatus("Made an OmniFighter: the items the books bar from pods are the base, and the other weapons and equipment are the Prime's pods.");
+  };
+
+  const findings = useMemo(() => [...checkAero(record, catalog), ...(chassis ? fighterChassisFindings(chassis) : [])], [record, chassis, catalog]);
   const tally = useMemo(() => (fighterKind(record) !== undefined ? fighterTally(record, catalog) : vessel(record, catalog)?.tally), [record, catalog]);
+  const offered = !chassis && fighterOmni.allowed(record).ok;
+  /** A mark the books do not allow for this unit: Make Omni is hidden and the mark can be removed (the finding points here). */
+  const refused = !chassis && omniMarkRefused(fighterOmni.allowed, record);
 
   const title = `${record.name.chassis} ${record.name.model}`.trim();
   const weightText =
@@ -149,7 +226,7 @@ function Editor({ initial, catalog, storage }: { initial: AeroRecord; catalog: C
             Save
           </button>
           {sheetProfileFor(record.editionId, record.unitType) && (
-            <Link className="bt-button bt-button--secondary" to={sheetHref(record.id)}>
+            <Link className="bt-button bt-button--secondary" to={sheetHref(doc.id, chassis ? activeId : undefined)}>
               Record sheet
             </Link>
           )}
@@ -163,12 +240,22 @@ function Editor({ initial, catalog, storage }: { initial: AeroRecord; catalog: C
             type="button"
             className="bt-button bt-button--secondary"
             onClick={() => {
-              downloadAero(record);
+              downloadAero(doc);
               setStatus("Export started.");
             }}
           >
             Export
           </button>
+          {offered && (
+            <button type="button" className="bt-button bt-button--secondary" onClick={() => { void makeOmni(); }}>
+              Make Omni
+            </button>
+          )}
+          {refused && (
+            <button type="button" className="bt-button bt-button--secondary" onClick={() => { edit((d) => void delete d.omni, "omni-mark"); }}>
+              Remove the Omni mark
+            </button>
+          )}
           {weightText !== undefined && (
             <button
               type="button"
@@ -189,7 +276,7 @@ function Editor({ initial, catalog, storage }: { initial: AeroRecord; catalog: C
         <DraftOffer draft={draft} />
         <div role="status">{justSaved && !dirty ? "Saved." : status}</div>
         <div role="alert" className="bt-problem">
-          {problem}
+          {problem || alert}
         </div>
       </div>
 
@@ -197,6 +284,15 @@ function Editor({ initial, catalog, storage }: { initial: AeroRecord; catalog: C
         {weightOpen && tally && <WeightLines lines={tally.lines} />}
         {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
       </div>
+
+      {chassis && (
+        <div className="bt-editor__omni">
+          <ConfigurationBar chassis={chassis} label={fighterOmni.label} selected={activeId} onSelect={setSelected} onChassis={onChassis} comparing={comparing} onCompare={setComparing} />
+          {isOmni(saved) && <BaseBreaks family={fighterOmni} before={saved} after={chassis} catalog={catalog} />}
+          {comparing && <CompareView family={fighterOmni} chassis={chassis} columns={FIGHTER_COMPARE} note={fighterCompareNote(chassis.editionId)} catalog={catalog} />}
+          <FighterPodSpace chassis={chassis} selected={activeId} catalog={catalog} onEditBase={() => { setSelected(BASE); }} />
+        </div>
+      )}
 
       <div className="bt-editor__side">
         <AeroFindings
@@ -208,14 +304,14 @@ function Editor({ initial, catalog, storage }: { initial: AeroRecord; catalog: C
             document.getElementById(id)?.focus();
           }}
         />
-        <AeroBvPanel record={record} catalog={catalog} />
+        {chassis && inBase ? <BaseFigures record={record} chassis={chassis} catalog={catalog} /> : <AeroBvPanel record={record} catalog={catalog} />}
       </div>
 
-      <div className="bt-editor__body">
+      <div className="bt-editor__body" {...(chassis ? { role: "tabpanel", id: OMNI_PANEL_ID, "aria-labelledby": omniTabId(activeId) } : {})}>
         <div className="bt-editor__fields" data-picture="false">
-          <IdentityPanel record={record} catalog={catalog} onEdit={edit} />
-          <EnginePanel record={record} onEdit={edit} />
-          <ArmorPanel record={record} onEdit={edit} />
+          <IdentityPanel record={record} catalog={catalog} onEdit={edit} fixed={fixedHere} />
+          <EnginePanel record={record} onEdit={edit} fixed={fixedHere} />
+          <ArmorPanel record={record} onEdit={edit} fixed={fixedHere} />
           <HeatPanel record={record} onEdit={edit} />
           <AeroOfficialPanel key={record.id} record={record} onEdit={edit} />
         </div>

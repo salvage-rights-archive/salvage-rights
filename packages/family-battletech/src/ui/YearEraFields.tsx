@@ -2,7 +2,7 @@
 // choices follow the tech base and the rules level (hide, do not mark; Unlimited offers all, tagged), and a caption under the select gives the era in full.
 // One component so the rule lives in rules/availability.ts and the layout in one place.
 import { eraNeedsPick, eraOfRecord, eraOutside, erasForTechBase, erasOfYear, resolveEra, setEra, setYear } from "../rules/availability";
-import { rulesetOf } from "../data/rulesets";
+import { namesEras, rulesetOf } from "../data/rulesets";
 import type { When } from "../rules/availability";
 import type { RulesLevel } from "../data/chassis";
 import { NumberField, SelectField } from "./aero/fields";
@@ -17,10 +17,11 @@ export function eraFollowsBase(draft: Draft): void {
   if (erasOfYear(draft.year, rulesetOf(draft.editionId)).length > 1) resolveEra(draft);
 }
 
-/** Year and Era side by side (stacked on a phone). `hint` is the Year's note. */
-export function YearEraFields<R extends Subject>({ record, onEdit, hint }: { record: R; onEdit: (mutate: (draft: R) => void, coalesce?: string) => void; hint?: string }) {
+/** Year and Era side by side (stacked on a phone). `hint` is the Year's note. `eraDisabled` shows the era without letting it change (a configuration of an Omni chassis: the era is the chassis, so a change would be dropped). */
+export function YearEraFields<R extends Subject>({ record, onEdit, hint, eraDisabled = false }: { record: R; onEdit: (mutate: (draft: R) => void, coalesce?: string) => void; hint?: string; eraDisabled?: boolean }) {
   const room = useEraRoom();
   const ruleset = rulesetOf(record.editionId);
+  if (!namesEras(ruleset)) return null; // an edition that names no eras has no year to set and no era to pick (hide, do not mark)
   const yearEras = erasOfYear(record.year, ruleset);
   const pick = yearEras.length > 1 && eraNeedsPick(record);
   const eraNow = eraOfRecord(record);
@@ -45,6 +46,7 @@ export function YearEraFields<R extends Subject>({ record, onEdit, hint }: { rec
         value={pick ? "" : (eraNow?.id ?? record.era ?? "")}
         options={options}
         caption={pick ? undefined : eraCaptionText(eraNow)}
+        disabled={eraDisabled}
         hint={yearEras.length > 1 ? `The year ${String(record.year)} is in two eras; the era you choose decides the tech base.` : undefined}
         onChange={(v) => {
           onEdit((d) => {

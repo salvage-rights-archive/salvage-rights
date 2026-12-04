@@ -619,7 +619,8 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
   const multiplier = finalFor
     ? finalFor.value
     : fighter
-      ? (record.omni !== undefined ? f.omni : 1) * (1 + t / f.fighterDivisor)
+      ? // The Omni factor is for aerospace fighters only; the books never make a conventional fighter Omni (TechManual pp. 181, 285), so one marked so is priced as any other.
+        (record.omni !== undefined && fighter === "aerospace" ? f.omni : 1) * (1 + t / f.fighterDivisor)
       : record.unitType === "small-craft"
         ? 1 + t / f.smallCraftDivisor
         : record.shape === "spheroid"

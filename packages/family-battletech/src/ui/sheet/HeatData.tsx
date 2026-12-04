@@ -6,6 +6,7 @@ import type { SheetFacts } from "./facts";
 import { INK, squeeze } from "./text";
 
 const ROW = 24;
+export const HEAT_NOTE = "* The levels starred on the Heat Scale have an effect.";
 /** Most circles in a column of heat sinks. */
 const COLUMN = 10;
 /** Most heat sink circles drawn, however many the record says (a slip of the keys must not hang the page); the printed line keeps the true count. */
@@ -39,6 +40,15 @@ export function HeatData({ rect, facts }: { rect: Rect; facts: SheetFacts }) {
           </text>
         </g>
       ))}
+      {/* What the asterisk on the heading stands for: the scale down the sheet's edge stars each level the table lists. */}
+      <text x={x + 24} y={tableTop + ROW * HEAT_EFFECTS.rows.length + 22} fontSize={18} fill={INK} {...squeeze(HEAT_NOTE, 18, rect.w - 48)}>
+        {HEAT_NOTE}
+      </text>
+      {facts.engineHeatNote !== undefined && (
+        <text x={x + 24} y={tableTop + ROW * HEAT_EFFECTS.rows.length + 44} fontSize={16} fill={INK} {...squeeze(facts.engineHeatNote, 16, rect.w - 48)}>
+          {facts.engineHeatNote}
+        </text>
+      )}
       {Array.from({ length: drawn }, (_, index) => (
         <circle
           key={index}

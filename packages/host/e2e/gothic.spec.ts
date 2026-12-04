@@ -97,7 +97,7 @@ test("build a force from two box 'Mechs and three units, print all sheets, on a 
   const forcePath = await buildGothicForce(page, DEV);
   const sideways = () => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   expect(await sideways()).toBe(0);
-  await expect(page.getByTestId("force-bv")).toContainText("'Mech Battle Value");
+  await expect(page.getByTestId("force-bv")).toContainText("'Mech BV2");
   await expect(page.getByText("No Initiative modifier applies.")).toBeVisible();
   for (const control of await page.locator("button, select, input:not([type=file]):not([type=checkbox]), a.bt-button").all()) {
     const box = await control.boundingBox();

@@ -1,0 +1,69 @@
+// Owner ruling 13 (2026-12-03): Fan-made rows and above go to every edition, at their own figures. A catalog row whose level is Fan-made is on offer at the Fan-made level and above in every edition whose ladder has that
+// level, whatever game or list the row came with. Nothing else about what an edition or game offers changes. The catalog holds no Fan-made row today, so the rows here are made for the test.
+import { describe, expect, it } from "vitest";
+import { rowOffered } from "../data/rulesets";
+import type { RulesLevel } from "../data/chassis";
+import { createCatalog, expand } from "./catalog";
+import type { EquipmentGroup } from "./catalog";
+import { runChecks } from "./checks";
+import { bipedRecord, mount } from "./fixtures";
+import { levelItems } from "./levels";
+
+const BOOK = { book: "A fan book", page: 1 };
+const GROUPS: EquipmentGroup[] = [
+  {
+    defaults: { kind: "weapon", techBase: "inner-sphere", cite: BOOK, checked: "page", slots: 1, tons: 1, heat: 1, availability: [{ from: 2100 }], units: ["mech"] },
+    items: [
+      // A fan-made row of one game's file, a licensed non-canon one of the same, and a fan-made one of Classic's own table with a figure of its own.
+      { id: "fan-gun-is", name: "Fan Gun", games: ["gothic"], rulesLevel: "fan-made", damage: "3", range: [0, 3, 6, 9] },
+      { id: "licensed-gun-is", name: "Licensed Gun", games: ["gothic"], rulesLevel: "licensed-noncanon", damage: "3", range: [0, 3, 6, 9] },
+      { id: "fan-classic-is", name: "Fan Classic Gun", rulesLevel: "fan-made", damage: "5", range: [0, 3, 6, 9] },
+      { id: "plain-gothic-is", name: "Gothic Gun", games: ["gothic"], rulesLevel: "standard", damage: "3", range: [0, 3, 6, 9] },
+    ],
+  },
+];
+const catalog = createCatalog(expand(GROUPS));
+const LEVELS: RulesLevel[] = ["introductory", "standard", "advanced", "experimental", "licensed-noncanon", "fan-made", "unlimited"];
+const offered = (edition: string, level: RulesLevel) => catalog.offered(edition, { techBase: "inner-sphere", year: null, level }).map((r) => r.id);
+const MR = "master-rules-revised";
+
+describe("a Fan-made row", () => {
+  it("is on offer to Master Rules, Revised at Fan-made and Unlimited, and at no level below", () => {
+    for (const level of ["standard", "experimental", "licensed-noncanon"] as const) expect([level, offered(MR, level).includes("fan-gun-is")]).toEqual([level, false]);
+    for (const level of ["fan-made", "unlimited"] as const) expect([level, offered(MR, level).includes("fan-gun-is")]).toEqual([level, true]);
+  });
+  it("is on offer to a current edition at Fan-made and above, though the file it came from was Gothic's, and to Gothic at Fan-made", () => {
+    for (const edition of ["total-warfare", "core-rulebook"]) {
+      expect([edition, offered(edition, "experimental").includes("fan-gun-is")]).toEqual([edition, false]);
+      expect([edition, offered(edition, "fan-made").includes("fan-gun-is")]).toEqual([edition, true]);
+      expect([edition, offered(edition, "fan-made").includes("fan-classic-is")]).toEqual([edition, true]);
+    }
+    expect(offered("gothic", "fan-made")).toContain("fan-gun-is");
+  });
+  it("carries its own figures: the row is the one catalog row, not a copy", () => {
+    expect(catalog.rowFor("fan-gun-is", MR)).toMatchObject({ damage: "3", tons: 1 });
+    expect(catalog.rowFor("fan-classic-is", MR)).toMatchObject({ damage: "5" });
+  });
+  it("leaves what each edition offers otherwise as it was: a row of another level or of another game stays hidden below Unlimited", () => {
+    // The licensed non-canon row (Gothic's Unofficial) and the plain Gothic row are not Fan-made: no edition but Gothic offers them before Unlimited.
+    for (const edition of [MR, "total-warfare"]) for (const level of LEVELS.filter((l) => l !== "unlimited")) expect([edition, level, offered(edition, level).some((id) => id === "licensed-gun-is" || id === "plain-gothic-is")]).toEqual([edition, level, false]);
+    expect(offered("gothic", "standard")).toContain("plain-gothic-is");
+    expect(offered(MR, "unlimited")).toContain("licensed-gun-is");
+  });
+  it("has no row in today's catalog, so no edition offers anything more for it", async () => {
+    const { loadCatalog } = await import("./catalog");
+    expect((await loadCatalog()).all().filter((r) => r.rulesLevel === "fan-made")).toEqual([]);
+  });
+  it("is not refused by the availability check at Fan-made and is refused below it, and the level it asks is Fan-made, not Unlimited", () => {
+    const at = (level: RulesLevel) => bipedRecord({ editionId: MR, year: null, rulesLevel: level, mounts: [mount("f", "fan-gun-is", "RA", 4)] });
+    const refused = (level: RulesLevel) => runChecks(at(level), catalog).filter((f) => f.check === "availability" && f.level === "error").map((f) => f.message);
+    expect([refused("fan-made"), refused("experimental").length > 0]).toEqual([[], true]);
+    const item = levelItems(at("fan-made"), catalog).find((i) => i.what === "equipment");
+    expect(item?.level).toBe("fan-made");
+  });
+  it("is offered by `rowOffered` the same way", () => {
+    const row = { id: "fan-gun-is", rulesLevel: "fan-made" as const };
+    expect([rowOffered(row, MR, "experimental"), rowOffered(row, MR, "fan-made")]).toEqual([false, true]);
+    expect(rowOffered({ id: "fan-gun-is" }, MR, "fan-made")).toBe(false);
+  });
+});

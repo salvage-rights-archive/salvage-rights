@@ -3,8 +3,9 @@
 // never typed: it is worked out from the record, the rules level and the rules check, and says only what our check covered. Pure functions;
 // nothing here throws on a record it does not understand, and no list of official designs is kept.
 import { EDITIONS, editionName } from "../data/editions";
+import { rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
-import { CHECKS, runChecks } from "./checks";
+import { CHECKS, EDITION_CHECKS, runChecks } from "./checks";
 import type { Finding } from "./checks";
 import { DEFAULT_LEVEL, LEVEL_ORDER, levelAtLeast, levelItems, levelOfRecord } from "./levels";
 import { armsOf } from "./mech";
@@ -95,6 +96,12 @@ export function rulesCheckVersion(checkIds: readonly string[] = CHECKS.map((c) =
 
 export const RULES_CHECK_VERSION = rulesCheckVersion();
 
+/** The version a verification under an edition names: the shared one, except under an edition with rules of its own (`Ruleset.rules`), whose own checks (`EDITION_CHECKS`) are
+ * part of what was checked, so that the version moves when one of them changes. A record of a current edition gets the shared version as it always has. */
+export function rulesCheckVersionOf(editionId: string | undefined): string {
+  return rulesetOf(editionId).rules === undefined ? RULES_CHECK_VERSION : rulesCheckVersion([...CHECKS, ...EDITION_CHECKS].map((c) => c.id));
+}
+
 export interface ComplianceReason {
   text: string;
   /** The finding's place, or the record's field, that the reason points at. */
@@ -130,5 +137,5 @@ export function standardCompliance(record: MechRecord, catalog: Catalog, finding
     }
   }
   if (record.year === null && record.era === undefined) reasons.push({ text: "The unit has no year or era, so its availability was not checked.", where: { field: "year" } });
-  return reasons.length > 0 ? { verified: false, reasons } : { verified: true, edition: editionName(record.editionId), version: RULES_CHECK_VERSION };
+  return reasons.length > 0 ? { verified: false, reasons } : { verified: true, edition: editionName(record.editionId), version: rulesCheckVersionOf(record.editionId) };
 }

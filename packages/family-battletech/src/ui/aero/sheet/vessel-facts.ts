@@ -82,6 +82,7 @@ export function bayLines(record: AeroRecord, catalog: Catalog): WeaponLine[] {
       damage: "",
       hexes: "",
       toHit: "",
+      fixed: false,
     };
   });
 }

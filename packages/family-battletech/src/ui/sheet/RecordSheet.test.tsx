@@ -1,6 +1,7 @@
 import { cleanup, render } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import { gothicBoxMechs } from "../../data/gothic-units";
+import { battleValueOf } from "../../rules/battle-value";
 import { battleValue } from "../../rules/bv";
 import { loadCatalog } from "../../rules/catalog";
 import { makeClean, mordelBiped, mordelQuad, mordelWith, tripodRecord } from "../../rules/fixtures";
@@ -55,7 +56,7 @@ describe("The record sheet", () => {
     expect(ac).toContainEqual(["1", "Autocannon/10", "RT", "3", "10", "—", "5", "10", "15"]);
     expect(ac).toContainEqual(["1", "Medium Laser", "LA", "3", "5", "—", "3", "6", "9"]);
     expect(lines).toContain("Ammo: (Autocannon/10) 10");
-    expect(lines).toContain("BV: 1,000 (mordel.net)");
+    expect(lines).toContain("BV2: 1,000 (mordel.net)");
     expect(lines.filter((line) => line === "Roll Again").length).toBeGreaterThan(10);
     expect(lines).toContain("Single Heat Sinks: 10 (10)");
     expect(lines).toContain("Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Designed by Nobody In Particular on mordel.net.");
@@ -77,7 +78,7 @@ describe("The record sheet", () => {
     delete record.source;
     const { lines } = await drawn(record);
     const catalog = await loadCatalog();
-    expect(lines).toContain(`BV: ${battleValue(record, catalog).total.toLocaleString("en-US")} (calculated, pilot 4/5)`);
+    expect(lines).toContain(`BV2: ${battleValue(record, catalog).total.toLocaleString("en-US")} (calculated, pilot 4/5)`);
     expect(lines.some((line) => line.includes("mordel.net"))).toBe(false);
   });
 
@@ -149,6 +150,16 @@ describe("The record sheet", () => {
     expect(huge.drawn - (await circles(0)).drawn).toBe(MAX_SINKS_DRAWN);
     expect(huge.drawn).toBe((await circles(1_000_000)).drawn);
     expect(huge.lines).toContain("Single Heat Sinks: 4000000000 (4000000000)");
+  });
+
+  it("explains the asterisk on the heat table's heading: the levels starred on the heat scale are the ones with an effect", async () => {
+    const { svg, lines } = await drawn(await recordOf(mordelBiped()));
+    expect(lines).toContain("Heat Level*");
+    expect(lines).toContain("* The levels starred on the Heat Scale have an effect.");
+    // The scale stars exactly the levels the table lists.
+    const starred = [...svg.querySelectorAll("[data-heat-scale] [data-level]")].filter((g) => g.textContent.endsWith("*")).map((g) => g.getAttribute("data-level"));
+    const listed = [...svg.querySelectorAll("[data-heat]")].map((g) => g.getAttribute("data-heat"));
+    expect(starred.sort()).toEqual(listed.sort());
   });
 
   it("steps the inventory type down to hold 14 lines at its default size and up to 19 at its smallest", () => {
@@ -245,6 +256,45 @@ describe("Printed sheet conventions", () => {
 });
 
 
+describe("The Battle Value on the sheet under Master Rules, Revised", () => {
+  it("carries the BV1 figure and label for a 'Mech, and BV2's under the current edition", async () => {
+    const catalog = await loadCatalog();
+    const record = await recordOf(mordelBiped());
+    delete record.source;
+    const old = { ...record, editionId: "master-rules-revised" };
+    const facts = sheetFacts(old, catalog);
+    const figure = (bv: { complete: boolean; total: number }) => `${bv.complete ? "" : "at least "}${bv.total.toLocaleString("en-US")}`;
+    expect(facts.bvLabel).toBe("BV1");
+    expect(facts.battleValue).toBe(figure(battleValueOf(old, catalog)));
+    expect(battleValueOf(old, catalog).total).not.toBe(battleValue(old, catalog).total);
+    const current = sheetFacts(record, catalog);
+    expect(current.bvLabel).toBe("BV2");
+    expect(current.battleValue).toBe(figure(battleValue(record, catalog)));
+  });
+  it("keeps a mordel.net figure off a BV1 sheet: it is BV2, so the sheet prints our BV1 and says it is calculated", async () => {
+    const catalog = await loadCatalog();
+    const record = await recordOf(mordelBiped());
+    expect(record.source?.values.battleValue).toBe(1000);
+    const old = { ...record, editionId: "master-rules-revised" };
+    const facts = sheetFacts(old, catalog);
+    expect(facts.bvLabel).toBe("BV1");
+    expect(facts.battleValue).toBe(battleValueOf(old, catalog).total.toLocaleString("en-US"));
+    expect(facts.battleValueFrom).toBe("calculated, pilot 4/5");
+    const { lines } = await drawn(old);
+    expect(lines).toContain(`BV1: ${battleValueOf(old, catalog).total.toLocaleString("en-US")} (calculated, pilot 4/5)`);
+    expect(lines.some((line) => line.includes("BV1: 1,000"))).toBe(false);
+    // Under the current edition the source's figure is still the sheet's.
+    expect(sheetFacts(record, catalog).battleValue).toBe("1,000");
+  });
+  it("prints no Battle Value for an OmniMech base, as under the current rules", async () => {
+    const catalog = await loadCatalog();
+    const record = await recordOf(mordelBiped());
+    delete record.source;
+    const base = { ...record, editionId: "master-rules-revised", omni: { chassisId: "o", configurationId: "a", code: "Base", isBase: true as const, baseHeatSinks: 10, baseMountIds: [] } };
+    expect(sheetFacts(base, catalog).battleValue).toBe("—");
+  });
+});
+
 describe("The Gothic record sheet", () => {
   const box = async (model: string) => {
     const catalog = await loadCatalog();
@@ -264,7 +314,7 @@ describe("The Gothic record sheet", () => {
     const { lines } = draw(record, catalog);
     expect(lines).toContain("GOTHIC");
     expect(lines).toContain("Rules level: Unofficial");
-    expect(lines.some((line) => /^BV: [\d,]+ \(as printed on the sheet\)$/.test(line))).toBe(true);
+    expect(lines.some((line) => /^BV2: [\d,]+ \(as printed on the sheet\)$/.test(line))).toBe(true);
     expect(lines.some((line) => /cost|c-bill/i.test(line))).toBe(false);
     expect(lines).toContain("Frayed");
   });
@@ -275,7 +325,7 @@ describe("The Gothic record sheet", () => {
       d.armor.LA = { front: (d.armor.LA?.front ?? 0) + 1 };
     });
     const { lines } = draw(changed, catalog);
-    expect(lines.some((line) => /^BV: [\d,]+ \(calculated, pilot 4\/5\)$/.test(line))).toBe(true);
+    expect(lines.some((line) => /^BV2: [\d,]+ \(calculated, pilot 4\/5\)$/.test(line))).toBe(true);
   });
 
   it("prints a Handler line on a 45-ton 'Mech and none on a 35-ton one", async () => {

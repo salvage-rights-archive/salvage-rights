@@ -373,6 +373,9 @@ export interface ArmsFigure {
   items: number;
   /** AeroTech counts ammunition storage as an item; the later books keep ammunition in the fuselage. */
   countsAmmo?: true;
+  /** Catalog id stems (no `-is` or `-clan`) of equipment that is no weapon and takes no weapon slot: the limit is on weapons (TechManual p. 196 names ammunition, CASE and extra heat sinks; AeroTech 2 p. 47 and
+   * its Revised Edition p. 66 count only weapons, so CASE is left out there on our reading of those pages). */
+  noSlot?: readonly string[];
   /** Most tons of weapons the aft arc may hold. */
   aftTons?: number;
 }
@@ -406,6 +409,19 @@ export interface FighterFigures {
   wingsMatch: FigureGroup<boolean>;
   hardpointTons: FigureGroup<number>;
   powerAmplifier: FigureGroup<number>;
+  /** The editions whose books build OmniFighters (aerospace fighters only), each with the page that says so. AeroTech (1986) and BattleSpace print no OmniFighter construction and are not in it. */
+  omni: FigureGroup<OmniFighterFigure>;
+  /** The editions that let a pod carry fuel. */
+  podFuel: FigureGroup<true>;
+}
+
+export interface OmniFighterFigure {
+  /** Whether the book asks for a Primary and at least one Alternate (TechManual p. 20); the AeroTech 2 books say nothing of an Alternate. */
+  alternateRequired: boolean;
+  /** Whether the book dates Omni technology (TechManual p. 292); the older books print no dates. */
+  dated: boolean;
+  /** Whether the book prints a page for each construction step (the current rules do); the older books print one paragraph for all of it. */
+  stepPages: boolean;
 }
 
 export const FIGHTER_FIGURES: FighterFigures = {
@@ -467,14 +483,41 @@ export const FIGHTER_FIGURES: FighterFigures = {
     conventional: [share({ [E.current]: "193" }, ["single"])],
   },
   /** Weapons an arc may hold; construction can never raise it for a fighter. */
-  arms: [share({ [E.at1]: "33" }, { items: 6, countsAmmo: true, aftTons: 2 }), share(LATER("47", "66", "196"), { items: 5 })],
+  arms: [share({ [E.at1]: "33" }, { items: 6, countsAmmo: true, aftTons: 2 }), share(LATER("47", "66", "196"), { items: 5, noSlot: ["case"] })],
   /** The left and right wing arcs must hold the same weapons (AeroTech lets them differ). */
   wingsMatch: [share(LATER("46", "66", "195"), true)],
   /** A fighter has one external stores hardpoint for each this many tons, rounded down. */
   hardpointTons: [share({ [E.current]: "196" }, 5)],
   /** A turbine (internal combustion) conventional fighter with energy weapons carries power amplifiers of this share of their tons, rounded up to a half ton. */
   powerAmplifier: [share({ [E.at2]: "46; errata v1.2", [E.at2r]: "64", [E.current]: "195" }, 0.1)],
+  /** Aerospace fighters may be Omni in AeroTech 2 (p. 46, "in the same way as OmniMechs", citing the Master Rules p. 120), its Revised Edition (p. 64, citing Master Rules, Revised p. 129) and the current rules (TechManual p. 181; conventional fighters, Small Craft and DropShips may not, pp. 181, 183). */
+  omni: [share({ [E.at2]: "46", [E.at2r]: "64" }, { alternateRequired: false, dated: false, stepPages: false }), share({ [E.current]: "181" }, { alternateRequired: true, dated: true, stepPages: true })],
+  /** Pod-mounted fuel: AeroTech 2: Revised Edition p. 55 ("Extra fuel may also be carried in the form of pods"), TechManual p. 186. AeroTech 2 has no sentence for it, but its own Vandal (printed p. 85, read on the
+   * page image) carries 3 tons of fuel in the base and "+ 1 ton fuel" in its Primary configuration. */
+  podFuel: [share({ [E.at2]: "85", [E.at2r]: "55", [E.current]: "186" }, true)],
 };
+
+/**
+ * The printed pages of the current rules' OmniFighter steps (TechManual: base and pod space p. 181, engine p. 184, fuel p. 186, structural integrity p. 188, controls p. 189, armor p. 191, heat sinks
+ * p. 193, weapons and slots p. 196, the cost factor p. 285, a Primary and an Alternate p. 20). The older books print one paragraph for all of it, on the page `FIGHTER_FIGURES.omni` names.
+ */
+export const OMNI_FIGHTER_PAGES = { base: 181, engine: 184, fuel: 186, structure: 188, controls: 189, armor: 191, heatSinks: 193, weapons: 196, cost: 285, alternate: 20, technology: 292 } as const;
+export type OmniFighterTopic = keyof typeof OMNI_FIGHTER_PAGES;
+
+/** What an edition's book says of OmniFighters: undefined where it builds none. `cite` is the page its Omni rule is on, `book` its name. */
+export function omniFighterOf(editionId: string): (OmniFighterFigure & { book: string; page: number; cite: string }) | undefined {
+  const row = FIGHTER_FIGURES.omni.find((r) => r.editions.includes(editionId));
+  const cite = row?.cite[editionId];
+  const match = cite === undefined ? null : /^(.*), pp?\. (\d+)/.exec(cite);
+  return row === undefined || cite === undefined || match === null ? undefined : { ...row.value, book: match[1] ?? "", page: Number(match[2]), cite };
+}
+
+/** The page of one OmniFighter step in an edition's book: the step's own page in the current rules (which print one for each), else the one page the edition has. undefined where the edition has no OmniFighter. */
+export function omniFighterCite(editionId: string, topic: OmniFighterTopic): { book: string; page: number } | undefined {
+  const omni = omniFighterOf(editionId);
+  if (omni === undefined) return undefined;
+  return omni.stepPages ? { book: omni.book, page: OMNI_FIGHTER_PAGES[topic] } : { book: omni.book, page: omni.page };
+}
 
 export interface AeroArmorType {
   id: string;

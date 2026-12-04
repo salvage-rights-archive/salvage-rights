@@ -4,6 +4,7 @@
 // a table entry, not a function. The few that read other mounts or a printed band are plain functions. Pure; nothing throws.
 import { bodyOf, engineRatingOf, engineTons } from "./mech";
 import type { Catalog, EquipmentRow } from "./catalog";
+import { HEAT_SINK_RULES } from "../data/chassis";
 import type { MechRecord, Mount } from "./mech";
 
 export type Formula = (row: EquipmentRow, record: MechRecord, catalog: Catalog, mount?: Mount) => number;
@@ -116,11 +117,23 @@ export const FORMULAS: Record<string, Formula> = {
     }
     return ceilHalf(held / 10) || 0; // an empty turret is 0, not -0
   },
+  // Hand-held weapon (Maximum Tech pp. 79-80): the weight of everything it holds (its weapons, single heat sinks and ammunition), and of the armor it mounts, a sixteenth of a ton a point up to the half ton
+  // (our reading of p. 79: the armor is weighed as a 'Mech's is). What it holds is every mount whose `heldIn` is the weapon's id.
+  "hand-held-tons": (_row, record, catalog, mount) => {
+    if (!mount) return 0;
+    let held = 0;
+    for (const other of record.mounts) {
+      if (other.heldIn !== mount.id) continue;
+      // A single heat sink weighs its ton here; the catalog row carries none, the chassis rule giving the sinks of a 'Mech theirs.
+      held += (other.equipmentId !== null && catalog.byId(other.equipmentId)?.kind === "heat-sink" ? HEAT_SINK_RULES.tonsEach : catalog.factsOf(other, record)?.tons) ?? 0;
+    }
+    return Math.round((held + ceilHalf((mount.amount ?? 0) / 16)) * 1000) / 1000;
+  },
   // Armored component (TO:AUE p. 95, Armored Components): half a ton for every slot of the component it armors, at least half a ton. The component is the
-  // mount it is linked to; with none linked the item is the minimum.
+  // mount it is linked to; one linked to no item stands for that many slots of a fixed part (engine, gyro, cockpit, an actuator), its `amount`, at least one.
   "armored-component-tons": (_row, record, catalog, mount) => {
     const armored = record.mounts.find((m) => m.id === mount?.linkedTo);
-    const slots = armored ? (catalog.factsOf(armored, record)?.slots ?? 0) : 0;
+    const slots = armored ? (catalog.factsOf(armored, record)?.slots ?? 0) : Math.max(1, mount?.amount ?? 1);
     return Math.max(0.5, slots * 0.5);
   },
   // Dumper (TechManual p. 243): 5 percent of the cargo it is assigned to, up to the half ton. The cargo is the mount it is linked to.
@@ -128,6 +141,13 @@ export const FORMULAS: Record<string, Formula> = {
     const cargo = record.mounts.find((m) => m.id === mount?.linkedTo);
     return ceilHalf((cargo ? (catalog.factsOf(cargo, record)?.tons ?? 0) : 0) * 0.05) || 0;
   },
+  // Maximum Tech, Revised (Level Three), a vehicle's additions. Amphibious equipment (p. 68): a tenth of the vehicle's structure, itself a tenth of its tons up to the half ton, and so up to the half ton again (our reading of
+  // p. 68, which prints no rounding: every weight in the book rounds to the half ton).
+  "amphibious-tons": (_row, record) => ceilHalf(ceilHalf(record.tons / 10) / 10),
+  // Vehicle jump jets (p. 70) weigh as a 'Mech's jets of the vehicle's tonnage, a jet for each Jumping MP chosen.
+  "vehicle-jump-tons": (row, record, catalog, mount) => jumpJet(row, record, catalog, mount) * Math.max(1, mount?.amount ?? row.amount?.min ?? 1),
+  // The drone carrier's sensor package (p. 71): 2 tons and half a ton for each drone it controls.
+  "drone-carrier-tons": (row, _record, _catalog, mount) => 2 + 0.5 * Math.max(1, mount?.amount ?? row.amount?.min ?? 1),
   // AES slots (TO:AUE p. 90): one per weight class of the 'Mech.
   "aes-slots": (_row, record) => weightClass(record.tons),
 };
@@ -138,6 +158,13 @@ export const FORMULAS: Record<string, Formula> = {
 export function physicalDamage(kind: "hatchet" | "sword" | "blade" | "claws" | "mace" | "lance", tons: number): number {
   const up = (divisor: number) => Math.ceil(tons / divisor - 1e-9);
   return kind === "hatchet" || kind === "lance" ? up(5) : kind === "sword" ? up(10) + 1 : kind === "claws" ? up(7) : kind === "mace" ? up(4) : up(10);
+}
+
+/** What Talons add to one kick (TO:AUE printed p.103): the kick is the unit's tonnage over 5 rounded up, doubled by Triple-Strength Myomer, and the Talons make it 1.5
+ * times that, rounded to the nearest whole number with .5 up. The kick without them is the part that is not Talons', so the figure is the difference. */
+export function talonsAddedDamage(tons: number, tsm: boolean): number {
+  const kick = Math.ceil(tons / 5 - 1e-9) * (tsm ? 2 : 1);
+  return Math.floor(kick * 1.5 + 0.5 + 1e-9) - kick;
 }
 
 /** The value of a formula for a mount; undefined when the name is not a formula. */

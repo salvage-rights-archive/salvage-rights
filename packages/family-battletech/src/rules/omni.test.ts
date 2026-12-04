@@ -230,6 +230,20 @@ describe("the Omni checks (TechManual pp.19-20, 44-58)", () => {
     expect(omniChassisFindings(advanced, catalog).map((f) => f.check)).toEqual(["omni-base-level"]);
   });
 
+  it("under Master Rules, Revised, makes no era or Alternate finding, names the level its lists give the base, and cites no other book", () => {
+    const base = gladiator();
+    const chassis = { ...base, editionId: "master-rules-revised", year: 3050, base: { ...base.base, mounts: [...base.base.mounts, clanMount("case2", "case-ii-clan", "RT", 9)] } };
+    const one = { ...chassis, configurations: [{ ...(chassis.configurations[0] as OmniConfiguration), year: 3000 }] };
+    // The edition has levels of its own now (plan 9): CASE II is Maximum Tech's (p. 85), so the base is at Level Three, and the note says so in the edition's words.
+    expect(omniChassisFindings(one, catalog).map((f) => [f.check, f.message])).toEqual([["omni-base-level", "The base holds CASE II, which is Level Three; every configuration is at least that level."]]);
+    const noPrimary = omniChassisFindings({ ...one, primaryId: "x" }, catalog);
+    expect(noPrimary.map((f) => f.check)).toEqual(["omni-primary", "omni-base-level"]);
+    expect(noPrimary.every((f) => f.cite === undefined || ["BattleTech Master Rules, Revised Edition", "Maximum Tech, Revised"].includes(f.cite.book))).toBe(true);
+    expect(noPrimary.some((f) => /Alternate/i.test(f.message))).toBe(false);
+    // The current edition still makes them.
+    expect(omniChassisFindings({ ...one, editionId: "total-warfare" }, catalog).map((f) => f.check)).toEqual(["omni-configurations", "omni-era", "omni-base-level"]);
+  });
+
   it("makes a configuration's level the highest of the base and its pods, never below Standard, and refuses the type before its dates", () => {
     expect(configurationLevel(prime(), catalog)).toBe("standard");
     const raised = withPods((pods) => [...pods, clanMount("case2", "case-ii-clan", "LT", 10)]);

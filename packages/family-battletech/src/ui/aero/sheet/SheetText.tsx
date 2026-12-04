@@ -19,9 +19,10 @@ export default function SheetText({ facts, record, profile }: { facts: FighterFa
     ["Structural Integrity", facts.si || "not worked out"],
     ["Fuel points", facts.fuel || "not worked out"],
     ["Heat sinks", facts.sinks.line],
+    ...(facts.omni === undefined ? [] : ([["OmniFighter", facts.omni.base ? `The base: it is not a unit and has no Battle Value. ${[facts.podSpace?.tons, facts.podSpace?.slots].filter((line): line is string => line !== undefined).join(". ")}.` : "A configuration of an OmniFighter chassis."]] as [string, string][])),
     ...(printsValue(profile)
       ? ([
-          ["BV", facts.bv || "not worked out"],
+          ["BV", facts.omni?.base === true ? "none, the base is not a unit" : facts.bv || "not worked out"],
           ["Cost", facts.cost ? `${facts.cost} C-bills` : "not worked out"],
         ] as [string, string][])
       : []),
@@ -56,7 +57,7 @@ export default function SheetText({ facts, record, profile }: { facts: FighterFa
           {facts.weapons.map((line, index) => (
             <tr key={index}>
               <td>{line.qty}</td>
-              <td>{line.name}</td>
+              <td>{`${line.name}${line.fixed && facts.omni !== undefined ? " (fixed in the base)" : ""}`}</td>
               <td>{line.loc}</td>
               <td>{line.heat}</td>
               {line.av.map((value, i) => (

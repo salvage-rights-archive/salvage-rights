@@ -6,7 +6,9 @@ import type { Catalog } from "../../rules/catalog";
 import { checkInfantry } from "../../rules/infantry/checks";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
 import { STORAGE_READ_FAILED } from "../storage";
+import { listedUnits, rulesetOf } from "../../data/rulesets";
 import InfantrySheet, { sheetFacts } from "./InfantrySheet";
+import ListedInfantrySheet, { listedInfantryFacts } from "./ListedInfantrySheet";
 import { CLASSIC_HOME, editorHref } from "./routes";
 import { openInfantryStorage } from "./storage";
 import "../aero/aero.scss";
@@ -59,6 +61,7 @@ export default function InfantrySheetPage() {
 function Sheet({ record, catalog }: { record: InfantryRecord; catalog: Catalog }) {
   const errors = useMemo(() => checkInfantry(record, catalog).filter((f) => f.level === "error").length, [record, catalog]);
   const title = `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed platoon";
+  const listed = listedUnits(rulesetOf(record.editionId)) !== undefined;
   return (
     <div className="sr-page bt-sheetpage">
       <div className="bt-sheetpage__bar">
@@ -77,9 +80,9 @@ function Sheet({ record, catalog }: { record: InfantryRecord; catalog: Catalog }
         <p className="bt-hint">Prints on one page, Letter or A4. In the print dialog, turn off headers and footers.</p>
         {errors > 0 && <p role="status">{`This platoon has ${String(errors)} rules ${errors === 1 ? "error" : "errors"}. The sheet shows it as saved.`}</p>}
       </div>
-      <InfantrySheet record={record} catalog={catalog} />
+      {listed ? <ListedInfantrySheet record={record} catalog={catalog} /> : <InfantrySheet record={record} catalog={catalog} />}
       <ul className="bt-sheet-text">
-        {sheetFacts(record, catalog).map((line) => (
+        {(listed ? listedInfantryFacts(record, catalog) : sheetFacts(record, catalog)).map((line) => (
           <li key={line}>{line}</li>
         ))}
       </ul>

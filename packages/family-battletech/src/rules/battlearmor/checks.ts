@@ -4,6 +4,8 @@ import { ARMOR_TYPES, BA_BOOSTERS, MANIPULATORS, MOTIVE, SQUAD, WEIGHT_CLASSES, 
 import type { Cite, Dated } from "../../data/battlearmor";
 import type { RulesLevel } from "../../data/chassis";
 import type { Catalog } from "../catalog";
+import { listedUnits, rulesetOf } from "../../data/rulesets";
+import { checkListed } from "../listed-units";
 import { LEVEL_ORDER, equipmentLevel, levelAtLeast, levelIn, levelRow } from "../levels";
 import { canon, officialLabel } from "../official";
 import type { OfficialState } from "../official";
@@ -276,6 +278,9 @@ export const BA_CHECKS: { id: string; run: Check }[] = [
 
 /** Every finding for the suit. Never throws: a check that fails on a record it does not understand gives a note. */
 export function checkBa(record: BaRecord, catalog: Catalog): BaFinding[] {
+  // An edition whose book lists fixed suits checks the choice of suit, tech base, troopers and weapon set, and nothing of the construction.
+  const ruleset = rulesetOf(record.editionId);
+  if (listedUnits(ruleset)) return checkListed(record, ruleset, catalog);
   return BA_CHECKS.flatMap((check) => {
     try {
       return check.run(record, catalog);

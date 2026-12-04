@@ -1,27 +1,20 @@
-// What an OmniMech chassis adds to the editor: the tab strip over its base and configurations (Prime, A, B...) with the controls that add,
-// copy, rename, reorder and delete a configuration, the pod space readout, what an edit to the base breaks in each configuration, and the
-// side-by-side comparison. The chassis lives in the page's history; every change here goes back to it through `onChassis`.
+// What an Omni chassis of any family (OmniMech, OmniVehicle, OmniFighter) adds to its editor: the tab strip over its base and configurations (Prime, A, B...) with the controls that add,
+// copy, rename, reorder and delete a configuration (`ConfigurationBar`), what an edit to the base breaks in each configuration (`BaseBreaks`) and the side-by-side comparison (`CompareView`, which
+// takes the family's own columns). The OmniMech's pod space panel and comparison columns are here too; the vehicle and the fighter keep theirs beside their own editors. The chassis lives in the
+// page's history; every change here goes back to it through `onChassis`.
 import { useDeferredValue, useId, useMemo, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
+import { bvLabel, bvSpelled } from "../../data/editions";
+import { asksLevels, rulesetOf } from "../../data/rulesets";
 import { locationName } from "../../rules/mech";
 import type { LocationCode, MechRecord } from "../../rules/mech";
-import { battleValue } from "../../rules/bv";
+import { battleValueOf } from "../../rules/battle-value";
 import { unitCost } from "../../rules/cost";
 import type { Catalog } from "../../rules/catalog";
-import {
-  BASE,
-  brokenBy,
-  configurationLevel,
-  configurationTitle,
-  copyConfiguration,
-  deleteConfiguration,
-  moveConfiguration,
-  podSpace,
-  podTonsUsed,
-  renameConfiguration,
-  resolveConfiguration,
-} from "../../rules/omni";
+import { configurationLevel, podSpace, podTonsUsed } from "../../rules/omni";
 import type { OmniChassis } from "../../rules/omni";
+import { BASE, brokenBy, configurationTitle, copyConfiguration, deleteConfiguration, moveConfiguration, renameConfiguration } from "../../rules/omni-core";
+import type { AnyChassis, OmniFamily } from "../../rules/omni-core";
 import { levelRow } from "../../rules/levels";
 import { equipmentItems, jumpMP, rowOf, heatSinkCapacity } from "../../rules/walk";
 import { citation } from "./FindingsPanel";
@@ -30,25 +23,28 @@ import { TextField } from "../EditorPage";
 export const OMNI_PANEL_ID = "omni-panel";
 export const omniTabId = (id: string) => `omni-tab-${id}`;
 
-type Change = (chassis: OmniChassis) => OmniChassis;
-export type OnChassis = (change: Change, field?: string) => void;
+type Change<Ch extends AnyChassis> = (chassis: Ch) => Ch;
+/** What the page hands the bar to change the chassis: the change, and the field being typed into so a run of edits is one Undo step. */
+export type OnChassis<Ch extends AnyChassis = OmniChassis> = (change: Change<Ch>, field?: string) => void;
 
 const plural = (n: number, word: string) => `${String(n)} ${word}${n === 1 ? "" : "s"}`;
 const number = (x: number) => x.toLocaleString("en-US", { maximumFractionDigits: 2 });
 
-/** The tab strip over the base and the configurations, and the controls for the selected configuration. */
-export function ConfigurationBar({
+/** The tab strip over the base and the configurations, and the controls for the selected configuration. `label` is the family's word ("OmniMech"). */
+export function ConfigurationBar<Ch extends AnyChassis>({
   chassis,
+  label,
   selected,
   onSelect,
   onChassis,
   comparing,
   onCompare,
 }: {
-  chassis: OmniChassis;
+  chassis: Ch;
+  label: OmniFamily<never, never, unknown>["label"];
   selected: string;
   onSelect: (id: string) => void;
-  onChassis: OnChassis;
+  onChassis: OnChassis<Ch>;
   comparing: boolean;
   onCompare: (on: boolean) => void;
 }) {
@@ -199,7 +195,7 @@ export function ConfigurationBar({
               Delete configuration
             </button>
           </div>
-          {only && <p className="bt-hint">An OmniMech keeps at least one configuration.</p>}
+          {only && <p className="bt-hint">{`An ${label} keeps at least one configuration.`}</p>}
           {deleting && (
             <div className="bt-confirm" role="group" aria-label="Confirm delete configuration">
               <p>{`Delete ${configurationTitle(current)}? This cannot be undone.`}</p>
@@ -283,12 +279,14 @@ export function PodSpacePanel({ chassis, record, catalog, onEditBase }: { chassi
 }
 
 /** What the changes since the last save to the base break: for each configuration, the errors it did not have before. Nothing is changed for the player. */
-export function BaseBreaks({ saved, chassis, catalog }: { saved: OmniChassis; chassis: OmniChassis; catalog: Catalog }) {
-  const baseChanged = JSON.stringify([saved.base, saved.tons, saved.body, saved.techBase]) !== JSON.stringify([chassis.base, chassis.tons, chassis.body, chassis.techBase]);
-  const deferred = useDeferredValue(chassis);
-  const broken = useMemo(() => (baseChanged ? brokenBy(saved, deferred, catalog) : []), [baseChanged, saved, deferred, catalog]);
+export function BaseBreaks<R extends { id: string; editionId: string }, Ch extends AnyChassis, L>({ family, before, after, catalog }: { family: OmniFamily<R, Ch, L>; before: Ch; after: Ch; catalog: Catalog }) {
+  // What the base is: its parts, the weight, the tech base and, for a family whose chassis names a body type, that body.
+  const baseKey = (c: Ch) => JSON.stringify([c.base, c.tons, (c as { body?: unknown }).body, c.techBase]);
+  const baseChanged = baseKey(before) !== baseKey(after);
+  const deferred = useDeferredValue(after);
+  const broken = useMemo(() => (baseChanged ? brokenBy(family, before, deferred, catalog) : []), [baseChanged, family, before, deferred, catalog]);
   if (!baseChanged) return null;
-  const summary = broken.length === 0 ? "The changes to the base break nothing in any configuration." : `The changes to the base break ${plural(broken.length, "configuration")} of ${chassis.configurations.length}.`;
+  const summary = broken.length === 0 ? "The changes to the base break nothing in any configuration." : `The changes to the base break ${plural(broken.length, "configuration")} of ${after.configurations.length}.`;
   return (
     <section className="bt-panel" aria-labelledby="bt-breaks-heading">
       <h2 id="bt-breaks-heading">What the base changes break</h2>
@@ -307,55 +305,98 @@ export function BaseBreaks({ saved, chassis, catalog }: { saved: OmniChassis; ch
           ))}
         </ul>
       )}
-      <p className="bt-hint">Nothing was changed in the configurations; fix each one or undo the base change.</p>
+      {/* The advice is for the case where something is broken: with nothing broken there is nothing to fix or undo. */}
+      {broken.length > 0 && <p className="bt-hint">Nothing was changed in the configurations; fix each one or undo the base change.</p>}
     </section>
   );
 }
 
-/** Battle Value, cost, pod tons, heat and speed of every configuration side by side. */
-export function CompareView({ chassis, catalog }: { chassis: OmniChassis; catalog: Catalog }) {
-  const rows = useMemo(
-    () =>
-      chassis.configurations.flatMap((c) => {
-        const record = resolveConfiguration(chassis, c.id);
-        if (!record) return [];
-        const bv = battleValue(record, catalog);
-        const cost = unitCost(record, catalog);
-        const { items } = equipmentItems(record, catalog);
-        const heat = record.mounts.reduce((sum, m) => {
-          const row = rowOf(catalog, record, m);
-          return sum + (row?.kind === "weapon" ? (row.heat ?? 0) : 0);
-        }, 0);
-        return [
-          {
-            id: c.id,
-            title: configurationTitle(c),
-            bv: `${bv.unvalued.length > 0 ? "at least " : ""}${number(bv.total)}`,
-            cost: `${cost.unpriced.length > 0 ? "at least " : ""}${number(cost.total)}`,
-            pods: podTonsUsed(chassis, record, catalog),
-            heat: `${heat} of ${heatSinkCapacity(record) ?? "?"}`,
-            jump: jumpMP(items),
-            level: levelRow(configurationLevel(record, catalog)).label,
-          },
-        ];
-      }),
-    [chassis, catalog],
-  );
-  const space = podSpace(chassis, catalog).tons;
-  const lines: [string, (r: (typeof rows)[number]) => string][] = [
-    ["Battle Value", (r) => r.bv],
-    ["Cost (C-bills)", (r) => r.cost],
-    ["Pod tons used", (r) => (r.pods === null ? "unknown" : `${number(r.pods)}${space === null ? "" : ` of ${number(space)}`}`)],
-    ["Heat, firing every weapon, of capacity", (r) => r.heat],
-    ["Jump MP", (r) => String(r.jump)],
-    ["Rules level", (r) => r.level],
-  ];
+/**
+ * One row of the side-by-side table: what a configuration shows. `label` may depend on the edition (the Battle Value system), `short` is the form the
+ * hidden caption uses, `shown` hides a row the edition's book has no use for (hide, do not mark), and `value` reads the resolved record (and the
+ * chassis, for a figure measured against the base).
+ */
+export interface CompareColumn<R, Ch extends AnyChassis = AnyChassis> {
+  label: string | ((editionId: string) => string);
+  short?: string | ((editionId: string) => string);
+  shown?: (editionId: string) => boolean;
+  value(record: R, catalog: Catalog, chassis: Ch): string;
+}
+const textOf = (text: string | ((editionId: string) => string), editionId: string): string => (typeof text === "function" ? text(editionId) : text);
+
+// The pod space of a chassis, worked out once for every row of its table.
+const spaceCache = new WeakMap<object, number | null>();
+const podTonsOf = (chassis: OmniChassis, catalog: Catalog): number | null => {
+  if (!spaceCache.has(chassis)) spaceCache.set(chassis, podSpace(chassis, catalog).tons);
+  return spaceCache.get(chassis) ?? null;
+};
+const atLeast = (incomplete: boolean, x: number) => `${incomplete ? "at least " : ""}${number(x)}`;
+
+/** The 'Mech's rows: Battle Value, cost, pod tons, heat, jump and (where the edition asks levels) the rules level. */
+export const MECH_COMPARE: readonly CompareColumn<MechRecord, OmniChassis>[] = [
+  { label: (e) => bvLabel(e, "omnimech"), value: (record, catalog) => { const bv = battleValueOf(record, catalog); return atLeast(bv.unvalued.length > 0, bv.total); } },
+  { label: "Cost (C-bills)", short: "cost", value: (record, catalog) => { const cost = unitCost(record, catalog); return atLeast(cost.unpriced.length > 0, cost.total); } },
+  {
+    label: "Pod tons used",
+    short: "pod tons",
+    value: (record, catalog, chassis) => {
+      const used = podTonsUsed(chassis, record, catalog);
+      const space = podTonsOf(chassis, catalog);
+      return used === null ? "unknown" : `${number(used)}${space === null ? "" : ` of ${number(space)}`}`;
+    },
+  },
+  {
+    label: "Heat, firing every weapon, of capacity",
+    short: "heat",
+    value: (record, catalog) => {
+      const heat = record.mounts.reduce((sum, m) => {
+        const row = rowOf(catalog, record, m);
+        return sum + (row?.kind === "weapon" ? (row.heat ?? 0) : 0);
+      }, 0);
+      return `${String(heat)} of ${String(heatSinkCapacity(record) ?? "?")}`;
+    },
+  },
+  { label: "Jump MP", short: "jump", value: (record, catalog) => String(jumpMP(equipmentItems(record, catalog).items)) },
+  // An edition whose book marks no rules level has no such row.
+  { label: "Rules level", short: "rules level", shown: (e) => asksLevels(rulesetOf(e)), value: (record, catalog) => levelRow(configurationLevel(record, catalog)).label },
+];
+
+/** The line under the 'Mech table: which pilot the Battle Value is for, and the Omni factor in the cost. */
+export const mechCompareNote = (editionId: string): string => `${bvSpelled(editionId, "omnimech")} is for a Gunnery 4, Piloting 5 pilot. Cost includes the Omni factor of 1.25.`;
+
+/** Every configuration side by side: the family's rows, a column for each configuration. */
+export function CompareView<R extends { id: string; editionId: string }, Ch extends AnyChassis, L>({
+  family,
+  chassis,
+  columns,
+  note,
+  catalog,
+}: {
+  family: OmniFamily<R, Ch, L>;
+  chassis: Ch;
+  columns: readonly CompareColumn<R, Ch>[];
+  /** The line under the table. */
+  note?: string;
+  catalog: Catalog;
+}) {
+  // The figures are worked out once per change to the chassis, not on every render of the page.
+  const { shown, rows } = useMemo(() => {
+    const shownColumns = columns.filter((c) => c.shown === undefined || c.shown(chassis.editionId));
+    const configurations = chassis.configurations.flatMap((c) => {
+      const record = family.resolve(chassis, c.id);
+      return record ? [{ id: c.id, title: configurationTitle(c), record }] : [];
+    });
+    return { shown: shownColumns.map((column) => ({ column, cells: configurations.map((r) => column.value(r.record, catalog, chassis)) })), rows: configurations };
+  }, [family, chassis, columns, catalog]);
+  const columnsShown = shown.map((s) => s.column);
+  const names = columnsShown.map((c) => textOf(c.short ?? c.label, chassis.editionId));
+  const caption = `${names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1) ?? ""}` : (names[0] ?? "")} of each configuration`;
   return (
     <section className="bt-panel bt-compare" aria-labelledby="bt-compare-heading">
       <h2 id="bt-compare-heading">Configurations side by side</h2>
       <div className="bt-compare__scroll" tabIndex={0} role="region" aria-label="Comparison table">
         <table>
-          <caption className="sr-visually-hidden">Battle Value, cost, pod tons, heat, jump and rules level of each configuration</caption>
+          <caption className="sr-visually-hidden">{caption}</caption>
           <thead>
             <tr>
               <td />
@@ -367,18 +408,21 @@ export function CompareView({ chassis, catalog }: { chassis: OmniChassis; catalo
             </tr>
           </thead>
           <tbody>
-            {lines.map(([label, read]) => (
-              <tr key={label}>
-                <th scope="row">{label}</th>
-                {rows.map((r) => (
-                  <td key={r.id}>{read(r)}</td>
-                ))}
-              </tr>
-            ))}
+            {shown.map(({ column, cells }) => {
+              const label = textOf(column.label, chassis.editionId);
+              return (
+                <tr key={label}>
+                  <th scope="row">{label}</th>
+                  {rows.map((r, i) => (
+                    <td key={r.id}>{cells[i]}</td>
+                  ))}
+                </tr>
+              );
+            })}
           </tbody>
         </table>
       </div>
-      <p className="bt-hint">Battle Value is for a Gunnery 4, Piloting 5 pilot. Cost includes the Omni factor of 1.25.</p>
+      {note !== undefined && <p className="bt-hint">{note}</p>}
     </section>
   );
 }

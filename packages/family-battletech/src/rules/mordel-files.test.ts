@@ -35,6 +35,14 @@ describe("a 'Mech file from Mordel", () => {
     expect(r.official).toBeUndefined();
   });
 
+  it("reads an armored line as the armored part or item: an armored component linked to the item, or standing for the fixed part's slots, never an unknown item", () => {
+    const { record: r, notes } = record(STRIDER.replace("Left Torso:\nHeat Sink\nHeat Sink", "Left Torso:\nHeat Sink (armored)\nHeat Sink").replace("Head:\nLife Support\nSensors\nCockpit", "Head:\nLife Support\nSensors\nCockpit (armored)").replace("Lower Arm Actuator\nMedium Laser", "Lower Arm Actuator (armored)\nMedium Laser"));
+    const armor = r.mounts.filter((m) => m.equipmentId === "armored-component-is");
+    expect(armor.map((m) => [m.location, m.amount, m.linkedTo ? r.mounts.find((x) => x.id === m.linkedTo)?.name : undefined])).toEqual([["LT", undefined, "Heat Sink"], ["LA", 1, undefined], ["HD", 1, undefined]]);
+    expect(r.mounts.filter((m) => m.equipmentId === null && !m.part)).toEqual([]);
+    expect(notes.join(" ")).not.toMatch(/armored\)/);
+  });
+
   it("reads a slot line ending in (R) as the same item firing to the rear", () => {
     const { record: r, notes } = record(STRIDER.replace("Left Torso:\nHeat Sink\nHeat Sink", "Left Torso:\nHeat Sink\nMedium Laser (R)"));
     expect(r.mounts.find((m) => m.location === "LT" && m.slot === 1)).toMatchObject({ name: "Medium Laser", equipmentId: "medium-laser-is", rear: true });

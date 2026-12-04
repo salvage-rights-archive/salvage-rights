@@ -5,7 +5,7 @@ import { battleValue as baBattleValue, unitCost as baCost } from "./battlearmor/
 import { build as baBuild } from "./battlearmor/construct";
 import { newBaRecord, withDefaults as baWithDefaults } from "./battlearmor/record";
 import type { BaMount, BaRecord } from "./battlearmor/record";
-import { bvWithMunition, chosenMunition, choicesFor, dispenserBv, grenadeExtraBv, offeredChoices, reloadCost } from "./munitions";
+import { asEquipment, bvWithMunition, chosenMunition, choicesFor, dispenserBv, grenadeExtraBv, offeredChoices, reloadCost } from "./munitions";
 import { vehicleBv } from "./vehicle/bv";
 import { checkVehicle } from "./vehicle/checks";
 import { equipmentOffered } from "./vehicle/availability";
@@ -91,6 +91,20 @@ describe("a vehicle with a mine dispenser", () => {
     const offered = (current?: string) => offeredChoices(row("vehicular-mine-dispenser-is"), catalog, "total-warfare", current, (c) => equipmentOffered({ ...c, units: ["vehicle"], choiceFor: undefined }, standardLevel, catalog)).map((c) => c.id);
     expect(offered()).not.toContain("mine-emp-command-detonated-is");
     expect(offered("mine-emp-command-detonated-is")).toContain("mine-emp-command-detonated-is");
+  });
+
+  it("offers the mine types and grenades the unit's year and level reach under every current edition, not only the one in force (regression: an edition's row read over the choice)", () => {
+    // A choice row is never mounted, so the picker asks about a copy of it that is (asEquipment); the edition's own row, which still names it a choice, must not be read in its place.
+    for (const editionId of ["total-warfare", "bcr-tm"]) {
+      const at = (year: number, rulesLevel: VehicleRecord["rulesLevel"]) => ({ ...vehicle(undefined, year, rulesLevel), editionId });
+      const offered = (record: VehicleRecord, host: string) => offeredChoices(row(host), catalog, editionId, undefined, (c) => equipmentOffered(asEquipment(c, "vehicle"), record, catalog)).map((c) => c.id);
+      // At 3060 Advanced the five land mine types printed for that year (the EMP types are Experimental); at Standard level the standard mine alone.
+      expect(offered(at(3060, "advanced"), "vehicular-mine-dispenser-is"), editionId).toEqual(["mine-active-is", "mine-command-detonated-is", "mine-inferno-is", "mine-standard-is", "mine-vibrabomb-is"]);
+      expect(offered(at(3060, "standard"), "vehicular-mine-dispenser-is"), editionId).toEqual(["mine-standard-is"]);
+      expect(offered({ ...at(3070, "advanced"), techBase: "clan" }, "vehicular-grenade-launcher-clan"), editionId).toEqual(expect.arrayContaining(["grenade-fragmentation-clan", "grenade-chaff-clan"]));
+      expect(equipmentOffered(asEquipment(row("mine-standard-is"), "vehicle"), at(3060, "advanced"), catalog), editionId).toBe(true);
+      expect(equipmentOffered(asEquipment(row("mine-active-is"), "vehicle"), at(2100, "advanced"), catalog), editionId).toBe(false);
+    }
   });
 
   it("is advised about a type the unit may not have and a type the dispenser does not take", () => {

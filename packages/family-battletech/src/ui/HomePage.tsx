@@ -2,9 +2,10 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
 import { Link, useNavigate } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE, MECH_TYPES, SUPERHEAVY } from "../data/chassis";
-import type { MechType } from "../data/chassis";
-import { baseOf, CLASSIC } from "../data/rulesets";
-import { DEFAULT_EDITION, EDITIONS, bookName, editionName } from "../data/editions";
+import type { MechType, RulesLevel } from "../data/chassis";
+import { asksLevels, baseOf, familyOffered, listedUnits, namesEras, rulesetOf } from "../data/rulesets";
+import { newListedBattleArmor, platoonEntriesOffered, platoonName } from "../rules/listed-units";
+import { ALL_EDITIONS, DEFAULT_EDITION, bookName, offeredEditions, bvHint, bvLabel, editionName } from "../data/editions";
 import { configurationAvailable, configurationChoices, eraOutside, erasForTechBase, erasOfYear, setEra, setYear, typeAvailable } from "../rules/availability";
 import type { When } from "../rules/availability";
 import { eraChoice, eraFull, eraList, useEraRoom } from "./eraChoice";
@@ -17,11 +18,16 @@ import type { AeroType } from "../data/aero";
 import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
-import { configurationTitle, newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
-import { battleValue } from "../rules/bv";
+import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition } from "../rules/copy-edition";
+import type { Lack } from "../rules/copy-edition";
+import { newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
+import { duplicateChassis } from "../rules/omni-core";
+import { ConfigurationRows } from "./editor/ConfigurationRows";
+import { battleValueOf, figureText } from "../rules/battle-value";
 import { unitCost } from "../rules/cost";
 import type { Catalog } from "../rules/catalog";
 import type { OmniChassis } from "../rules/omni";
+import CopyEdition from "./editor/CopyEdition";
 import LevelSelect from "./editor/LevelSelect";
 import { OfficialBadge } from "./editor/Marks";
 import TypeSelect from "./editor/TypeSelect";
@@ -37,11 +43,13 @@ import { protoNewOptions } from "./protomech/newOptions";
 import { editorHref as protoEditorHref } from "./protomech/routes";
 import { openProtoStorage } from "./protomech/storage";
 import { MOTIVES } from "../data/vehicle";
+import { newVehicleChassis, vehicleAllowed } from "../rules/vehicle/omni";
 import { newVehicleRecord } from "../rules/vehicle/vehicle";
 import { startTons as vehicleStartTons } from "./vehicle/edit";
 import { vehicleEditorHref } from "./vehicle/routes";
 import { openVehicleStorage } from "./vehicle/storage";
 import VehicleShelf from "./vehicle/VehicleShelf";
+import { pageOf, vehicleBookOf } from "./vehicle/book";
 import { SV_MOTIVES } from "../data/support-vehicle";
 import { newSvRecord, startTons as svStartTons } from "../rules/support-vehicle/sv";
 import type { SvMotiveId } from "../rules/support-vehicle/sv";
@@ -60,6 +68,7 @@ import type { FamilyStorage, SavedEntry } from "./storage";
 import emptyBay from "../artwork/empty-bay.jpg";
 import GamePicture from "./GamePicture";
 
+const CATALOG_FAILED = "We could not load the equipment list, so the copy cannot be made. Try again.";
 const MAX_IMPORT_BYTES = 1024 * 1024;
 /** This page lists the Classic designs only; Gothic ones are on the Gothic home. */
 const classicOnly = (entries: SavedEntry[]) => entries.filter((entry) => entry.game === "classic");
@@ -72,35 +81,26 @@ const plural = (n: number, word: string) => `${String(n)} ${word}${n === 1 ? "" 
 
 /** The configurations of one saved chassis, each with its Battle Value and cost, Primary first. */
 function Configurations({ chassis, catalog }: { chassis: OmniChassis; catalog: Catalog | undefined }) {
+  const records = new Map(resolveAll(chassis).map((record) => [record.omni?.configurationId ?? "", record]));
   return (
-    <ul className="bt-list bt-row__configs" aria-label={`Configurations of ${chassis.name.chassis}`}>
-      {resolveAll(chassis).map((record) => {
-        const id = record.omni?.configurationId ?? "";
-        const config = chassis.configurations.find((c) => c.id === id);
-        const title = config ? configurationTitle(config) : id;
-        const figures = catalog ? `Battle Value ${battleValue(record, catalog).total.toLocaleString("en-US")}, ${unitCost(record, catalog).total.toLocaleString("en-US")} C-bills` : "Working out the figures.";
+    <ConfigurationRows
+      chassis={chassis}
+      editorRoute="/battletech/classic/editor"
+      sheetRoute="/battletech/classic/sheet"
+      detail={(id) => {
+        const record = records.get(id);
+        if (!record) return null;
+        const figures = catalog ? `${bvLabel(record.editionId, mechTypeOf(record).id)} ${figureText(battleValueOf(record, catalog))}, ${unitCost(record, catalog).total.toLocaleString("en-US")} C-bills` : "Working out the figures.";
         return (
-          <li key={id} className="bt-row">
-            <span className="bt-row__text">
-              <strong>{`${chassis.name.chassis} ${title}`}</strong>
-              {id === chassis.primaryId && " (Primary)"}
-              <span className="bt-row__credit">
-                <OfficialBadge record={record} />
-              </span>
-              <span className="bt-row__credit">{figures}</span>
+          <>
+            <span className="bt-row__credit">
+              <OfficialBadge record={record} />
             </span>
-            <span className="bt-row__actions">
-              <Link className="bt-button" aria-label={`Open ${chassis.name.chassis} ${title}`} to={`/battletech/classic/editor?id=${encodeURIComponent(chassis.id)}&c=${encodeURIComponent(id)}`}>
-                Open
-              </Link>
-              <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${chassis.name.chassis} ${title}`} to={`/battletech/classic/sheet?id=${encodeURIComponent(chassis.id)}&c=${encodeURIComponent(id)}`}>
-                Record sheet
-              </Link>
-            </span>
-          </li>
+            <span className="bt-row__credit">{figures}</span>
+          </>
         );
-      })}
-    </ul>
+      }}
+    />
   );
 }
 
@@ -110,6 +110,8 @@ export default function HomePage() {
   const [edition, setEdition] = useState(DEFAULT_EDITION);
   const chosenEdition = useRef<string | null>(null);
   const [confirming, setConfirming] = useState<{ id: string; name: string }>();
+  /** The saved unit the copy-to-another-edition dialog is open for (a 'Mech, or an OmniMech chassis with its configurations); the catalog is loaded before it opens. */
+  const [copying, setCopying] = useState<{ name: string; editionId: string; unit: { record: MechRecord } | { chassis: OmniChassis }; catalog: Catalog }>();
   /** The chassis rows opened to show their configurations; the catalog they are valued with loads when the first one opens. */
   const [open, setOpen] = useState<Set<string>>(new Set());
   const [catalog, setCatalog] = useState<Catalog>();
@@ -133,6 +135,8 @@ export default function HomePage() {
   const [vehicleType, setVehicleType] = useState<string>();
   const [vehicleTons, setVehicleTons] = useState<number>();
   const [vehicleCruise, setVehicleCruise] = useState(3);
+  /** True when the Omni box of the vehicle form is ticked: the vehicle is made as an OmniVehicle chassis (a base with an empty Prime). */
+  const [vehicleOmniWanted, setVehicleOmniWanted] = useState(false);
   /** The Support Vehicle chosen in the new-unit list, when one is: it opens the Support Vehicle editor. */
   const [svType, setSvType] = useState<string>();
   const [svTons, setSvTons] = useState<number>();
@@ -141,6 +145,9 @@ export default function HomePage() {
   const [baPick, setBaPick] = useState<string>();
   const [baClass, setBaClass] = useState<string>();
   const [baBody, setBaBody] = useState<"humanoid" | "quad">("humanoid");
+  /** Under an edition whose book lists fixed entries: the suit and the platoon type chosen in the new-unit form. */
+  const [baSuit, setBaSuit] = useState<string>();
+  const [infantryType, setInfantryType] = useState<string>();
   /** Bumped when a battle armor unit is saved or deleted, so the list of them reads again. */
   const [baListed, setBaListed] = useState(0);
   /** The year typed in the build form, as text; empty or not a year means no year, and nothing is hidden by time. */
@@ -210,16 +217,21 @@ export default function HomePage() {
 
   const reload = (s: FamilyStorage) => attempt(STORAGE_READ_FAILED, async () => void setEntries(classicOnly(await s.list())));
 
-  const current = EDITIONS.find((e) => e.id === edition);
-  const bookLine = (["play", "construction"] as const)
-    .flatMap((role) => {
-      const book = current?.books.find((b) => b.role === role);
-      return book ? [`${role === "play" ? "Play" : "Construction"}: ${bookName(book.title)}, ${book.printing}${book.errata ? `, errata ${book.errata}` : ""}.`] : [];
-    })
-    .join(" ");
+  const current = ALL_EDITIONS.find((e) => e.id === edition);
+  // One book that serves both roles (Master Rules, Revised) is named once, as the book for play and construction.
+  const bookText = (book: { title: string; printing: string; errata?: string }) => `${bookName(book.title)}, ${book.printing}${book.errata ? `, errata ${book.errata}` : ""}.`;
+  const playBook = current?.books.find((b) => b.role === "play");
+  const buildBook = current?.books.find((b) => b.role === "construction");
+  const bookLine =
+    playBook && buildBook && bookText(playBook) === bookText(buildBook)
+      ? `Play and construction: ${bookText(playBook)}`
+      : [playBook && `Play: ${bookText(playBook)}`, buildBook && `Construction: ${bookText(buildBook)}`].filter(Boolean).join(" ");
 
   const chooseEdition = async (id: string) => {
     chosenEdition.current = id;
+    // An edition that gives its levels by list (Master Rules, Revised) has levels of its own, whose ids are not the current editions' Experimental and the rest: a new unit starts at the first (Level Two), and so does one
+    // that goes back to a current edition, whatever level the form held.
+    if (rulesetOf(id).rules?.levels === "by-list" || rulesetOf(edition).rules?.levels === "by-list") setDraft((d) => ({ ...d, rulesLevel: "standard" }));
     setEdition(id);
     if (storage) await attempt(STORAGE_WRITE_FAILED, () => storage.setEdition(id));
   };
@@ -230,7 +242,7 @@ export default function HomePage() {
       storage.save({
         ...structuredClone(record),
         id: crypto.randomUUID(),
-        name: { ...record.name, model: `${record.name.model} (copy)` },
+        name: { ...record.name, model: copyName(record.name.model) },
       }),
     );
     if (saved && (await reload(storage))) say("Copy saved.");
@@ -238,8 +250,53 @@ export default function HomePage() {
 
   const duplicateOmni = async (chassis: OmniChassis) => {
     if (!storage) return;
-    const saved = await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni({ ...structuredClone(chassis), id: crypto.randomUUID(), name: { ...chassis.name, chassis: `${chassis.name.chassis} (copy)` } }));
+    const saved = await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni(duplicateChassis(chassis)));
     if (saved && (await reload(storage))) say("Copy saved.");
+  };
+
+  /** Opens the copy dialog for a saved unit: the catalog is needed to say what the other edition lacks. */
+  const askCopy = async (name: string, unit: { record: MechRecord } | { chassis: OmniChassis }) => {
+    let loaded = catalog;
+    if (!loaded) {
+      const got = await attempt(CATALOG_FAILED, async () => {
+        loaded = await loadCatalog();
+      });
+      if (!got || !loaded) return;
+      setCatalog(loaded);
+    }
+    setCopying({ name, editionId: "record" in unit ? unit.record.editionId : unit.chassis.editionId, unit, catalog: loaded });
+  };
+  const copyLacks = useCallback(
+    (target: string) => {
+      if (!copying) return [];
+      return "record" in copying.unit ? copyToEdition(copying.unit.record, target, copying.catalog).lacks : copyChassisToEdition(copying.unit.chassis, target, copying.catalog).lacks;
+    },
+    [copying],
+  );
+  /** Makes the copy under the chosen edition, saves it, and opens it in the editor. */
+  const copyTo = async (targetEditionId: string) => {
+    if (!storage || !copying) return;
+    const { unit, catalog: forCopy } = copying;
+    setCopying(undefined);
+    let id: string;
+    let write: () => Promise<void>;
+    let from: string;
+    let lacks: Lack[];
+    if ("record" in unit) {
+      const { record, lacks: missing } = copyToEdition(unit.record, targetEditionId, forCopy);
+      id = record.id;
+      from = unit.record.editionId;
+      lacks = missing;
+      write = () => storage.save(record);
+    } else {
+      const { chassis, lacks: missing } = copyChassisToEdition(unit.chassis, targetEditionId, forCopy);
+      id = chassis.id;
+      from = unit.chassis.editionId;
+      lacks = missing;
+      write = () => storage.saveOmni(chassis);
+    }
+    // The new editor opens with a note that it is a copy and what the other edition lacks, as an import opens with its notes.
+    if (await attempt(STORAGE_WRITE_FAILED, write)) void navigate(`${baseOf("classic")}/editor?id=${encodeURIComponent(id)}`, { state: copyState(from, targetEditionId, lacks) });
   };
 
   const remove = async (id: string) => {
@@ -252,32 +309,38 @@ export default function HomePage() {
 
   // What the form offers follows the rules level and tech base: a choice that no longer fits gives way to the first that does, so the Type
   // and Configuration lists re-filter as those fields change and nothing offered is out of the rules.
-  const yearTyped = /^\d{4}$/.test(yearText.trim()) ? Number(yearText.trim()) : null;
+  // An edition whose book marks no levels builds everything at Standard and asks nothing of it, and one that names no eras has no year or era: the form hides those
+  // controls and reads the unit as Standard with neither (the ruleset decides, rulesets.ts). Whatever the form held before is not used there.
+  const ruleset = rulesetOf(edition);
+  const levelAsked = asksLevels(ruleset);
+  const level: RulesLevel | undefined = levelAsked ? draft.rulesLevel : "standard";
+  const dated = namesEras(ruleset);
+  const yearTyped = dated && /^\d{4}$/.test(yearText.trim()) ? Number(yearText.trim()) : null;
   // The year sets the era, by the tech base: a year in two eras (an Inner Sphere era and a Clan sub-era) takes the one the tech base decides (setYear, resolveEra), so
   // 3025 is the Late Succession War - Renaissance without asking. An era the player picks fills the year (setEra) and the tech base then follows the era and the
   // level. Above Introductory the year is needed; Introductory is 3025 technology and may go without. An era whose tech bases the level does not offer is hidden.
-  const basesHere = techBaseChoices(draft.rulesLevel, "", { year: yearTyped }).map(([value]) => value);
-  const yearEras = erasOfYear(yearTyped, CLASSIC).filter((era) => era.techBases === undefined || era.techBases.some((base) => basesHere.includes(base)));
+  const basesHere = techBaseChoices(level, "", { year: yearTyped, editionId: edition }).map(([value]) => value);
+  const yearEras = erasOfYear(yearTyped, ruleset).filter((era) => era.techBases === undefined || era.techBases.some((base) => basesHere.includes(base)));
   const eraFor = (base: string): string | undefined => {
-    const d: When & { techBase?: string } = { year: yearTyped, techBase: base, ...(eraPick === "" ? {} : { era: eraPick }) };
+    const d: When & { techBase?: string } = { year: yearTyped, editionId: edition, techBase: base, ...(eraPick === "" ? {} : { era: eraPick }) };
     if (yearTyped !== null) setYear(d, yearTyped);
     return d.era;
   };
   let eraId = eraFor(draft.techBase);
-  let offeredBases = techBaseChoices(draft.rulesLevel, "", { year: yearTyped, era: eraId }); // the current choice is not kept here: one the year or era rules out gives way to the first offered
+  let offeredBases = techBaseChoices(level, "", { year: yearTyped, era: eraId, editionId: edition }); // the current choice is not kept here: one the year or era rules out gives way to the first offered
   const techBase = (offeredBases.some(([value]) => value === draft.techBase) ? draft.techBase : (offeredBases[0]?.[0] ?? "inner-sphere")) as NewMechOptions["techBase"];
   if (techBase !== draft.techBase) {
     eraId = eraFor(techBase); // the tech base gave way, so the era follows the one it fell back to
-    offeredBases = techBaseChoices(draft.rulesLevel, "", { year: yearTyped, era: eraId });
+    offeredBases = techBaseChoices(level, "", { year: yearTyped, era: eraId, editionId: edition });
   }
-  const eraChosen = [...CLASSIC.eras, ...(CLASSIC.subEras ?? [])].find((era) => era.id === eraId);
-  const aboveIntroductory = (draft.rulesLevel ?? "standard") !== "introductory";
-  const missing = aboveIntroductory && yearTyped === null ? `A year is needed at ${levelRow(draft.rulesLevel ?? "standard").label} rules: it sets the era, and the era and year decide what is offered.` : aboveIntroductory && yearEras.length > 1 && eraChosen === undefined ? `The year ${String(yearTyped)} is in two eras; choose one, since it decides the tech base.` : "";
-  const when = { year: yearTyped, era: eraChosen?.id };
-  const levelBases = techBaseChoices(draft.rulesLevel, "", { year: null }).map(([value]) => value);
-  const eraOptions = eraList(erasForTechBase([...CLASSIC.eras, ...(CLASSIC.subEras ?? [])], techBase, draft.rulesLevel).filter((era) => era.techBases === undefined || era.techBases.some((base) => levelBases.includes(base))), eraChosen).map((era) => eraChoice(era, room, eraOutside(era, techBase, draft.rulesLevel)));
-  const subject = { techBase, year: yearTyped, era: eraChosen?.id, rulesLevel: draft.rulesLevel };
-  const usable = (id: MechType) => MECH_TYPES.find((t) => t.id === id)?.ready === true && typeAvailable(id, subject);
+  const eraChosen = [...ruleset.eras, ...(ruleset.subEras ?? [])].find((era) => era.id === eraId);
+  const aboveIntroductory = dated && (level ?? "standard") !== "introductory"; // a year is only asked of an edition that names eras
+  const missing = aboveIntroductory && yearTyped === null ? `A year is needed at ${levelRow(level ?? "standard").label} rules: it sets the era, and the era and year decide what is offered.` : aboveIntroductory && yearEras.length > 1 && eraChosen === undefined ? `The year ${String(yearTyped)} is in two eras; choose one, since it decides the tech base.` : "";
+  const when = { year: yearTyped, era: eraChosen?.id, editionId: edition };
+  const levelBases = techBaseChoices(level, "", { year: null, editionId: edition }).map(([value]) => value);
+  const eraOptions = eraList(erasForTechBase([...ruleset.eras, ...(ruleset.subEras ?? [])], techBase, level).filter((era) => era.techBases === undefined || era.techBases.some((base) => levelBases.includes(base))), eraChosen).map((era) => eraChoice(era, room, eraOutside(era, techBase, level)));
+  const subject = { techBase, year: yearTyped, era: eraChosen?.id, rulesLevel: level, editionId: edition };
+  const usable = (id: MechType) => MECH_TYPES.find((t) => t.id === id)?.ready === true && familyOffered(edition, id) && typeAvailable(id, subject);
   const unitType: MechType = draft.unitType !== undefined && usable(draft.unitType) ? draft.unitType : (MECH_TYPES.find((t) => usable(t.id))?.id ?? "mech");
   const typed = { ...subject, unitType };
   const configurations = configurationChoices(typed, "");
@@ -285,7 +348,7 @@ export default function HomePage() {
   const limits = mechTypeOf({ unitType }).tonnage;
   // Superheavy weights are offered where the type may be one, at Advanced rules (Experimental in its prototype years), in the Inner Sphere and in the body's years (hide, do not mark).
   const heavyPhase = superheavyPhase({ year: yearTyped, era: eraChosen?.id, editionId: edition, unitType, configuration, tons: SUPERHEAVY.minTons });
-  const heavyOffered = mechTypeOf({ unitType }).superheavy === true && techBase === "inner-sphere" && heavyPhase !== null && levelAtLeast(draft.rulesLevel ?? "standard", levelIn(SUPERHEAVY.rulesLevel, heavyPhase));
+  const heavyOffered = mechTypeOf({ unitType }).superheavy === true && techBase === "inner-sphere" && heavyPhase !== null && levelAtLeast(level ?? "standard", levelIn(SUPERHEAVY.rulesLevel, heavyPhase));
   const tonnages = [...TONNAGES.filter((t) => t >= limits.min && t <= limits.max), ...(heavyOffered && configuration !== "lam" && configuration !== "bimodal-lam" ? Object.keys(SUPERHEAVY.structure.rows).map(Number) : [])];
   const tons = tonnages.includes(draft.tons) ? draft.tons : (tonnages.find((t) => t >= draft.tons) ?? tonnages.at(-1) ?? draft.tons);
 
@@ -296,34 +359,41 @@ export default function HomePage() {
   // The aerospace units the current rules build, offered at the rules levels that include them (hidden below, never marked).
   const aeroOptions = (["aerospace-fighter", "conventional-fighter", "small-craft", "dropship"] as const).flatMap((type) => {
     const row = typeRow(DEFAULT_AERO_EDITION, type);
-    if (!row || !typeReady(DEFAULT_AERO_EDITION, type) || !levelAtLeast(draft.rulesLevel ?? "standard", row.level ?? "standard")) return [];
+    if (!familyOffered(edition, "aero") || !row || !typeReady(DEFAULT_AERO_EDITION, type) || !levelAtLeast(level ?? "standard", row.level ?? "standard")) return [];
     return [{ id: type, label: row.label, note: `${row.label}: built under the current rules and opened in the AeroTech editor. ${row.cite}.`, row }];
   });
   const aeroPicked = aeroOptions.find((option) => option.id === aeroType);
   const aeroRow = aeroPicked?.row;
 
   // The ProtoMech the current rules build (Clan only, from its prototype years), offered where the level, year and era allow it (hidden, never marked).
-  const protoOptions = protoNewOptions({ rulesLevel: draft.rulesLevel, year: yearTyped, era: eraChosen?.id, clanOffered: offeredBases.some(([value]) => value === "clan") });
+  const protoOptions = !familyOffered(edition, "protomech") ? [] : protoNewOptions({ rulesLevel: level, year: yearTyped, era: eraChosen?.id, clanOffered: offeredBases.some(([value]) => value === "clan"), editionId: edition });
   const protoPicked = protoOptions.some((option) => option.id === protoType);
   // Infantry is Level Two (Total Warfare p. 9): not offered at Introductory.
-  const infantryOffered = levelAtLeast(draft.rulesLevel ?? "standard", "standard");
+  const infantryOffered = familyOffered(edition, "infantry") && levelAtLeast(level ?? "standard", "standard");
   const infantryPicked = infantryWanted && infantryOffered;
   const buildProto = async () => {
     if (!storage || !draft.chassis.trim() || missing !== "") return;
-    const made = newProtoRecord({ chassis: draft.chassis.trim(), model: draft.model.trim(), tons: protoTons, walk: protoWalk, year: yearTyped, ...(eraChosen ? { era: eraChosen.id } : {}), rulesLevel: draft.rulesLevel });
+    const made = newProtoRecord({ chassis: draft.chassis.trim(), model: draft.model.trim(), tons: protoTons, walk: protoWalk, year: yearTyped, ...(eraChosen ? { era: eraChosen.id } : {}), rulesLevel: level, editionId: edition });
     const protoStorage = await openProtoStorage().catch(() => undefined);
     if (!protoStorage || !(await attempt(STORAGE_WRITE_FAILED, () => protoStorage.save(made)))) return;
     void navigate(protoEditorHref(made.id));
   };
 
-  // The Combat Vehicles the rules level offers (hidden below, never marked).
-  const vehicleOptions = MOTIVES.filter((m) => levelAtLeast(draft.rulesLevel ?? "standard", m.level)).map((m) => ({ id: m.id, label: m.label, note: `${m.label}: a combat vehicle of up to ${String(m.maxTons)} tons, built under TechManual and opened in the vehicle editor.`, row: m }));
+  // The Combat Vehicles the rules level offers (hidden below, never marked). An edition with a vehicle book of its own offers the types on that book's Vehicle Table and cites that book.
+  const vehicleBook = vehicleBookOf(edition);
+  const vehicleOptions = MOTIVES.filter((m) => familyOffered(edition, "vehicle") && (ruleset.rules?.vehicle ? ruleset.rules.vehicle.motives.includes(m.id) : levelAtLeast(level ?? "standard", m.level))).map((m) => ({
+    id: m.id,
+    label: m.label,
+    note: `${m.label}: a combat vehicle of up to ${String(m.maxTons)} tons, built under ${vehicleBook === undefined ? "TechManual" : `${pageOf(vehicleBook, vehicleBook.typePage)},`} and opened in the vehicle editor.`,
+    row: m,
+  }));
   const vehiclePicked = vehicleOptions.find((option) => option.id === vehicleType);
   const vehicleTonnage = vehicleTons ?? vehicleStartTons(vehiclePicked?.id ?? "");
+  // Omni is offered where the family says an OmniVehicle may be built (hidden elsewhere, never marked): a combat vehicle motive type, under the current rules.
+  const vehicleOmniOffered = vehiclePicked !== undefined && vehicleAllowed({ motive: vehiclePicked.row.id, editionId: edition }).ok;
   const buildVehicle = async () => {
     if (!storage || !vehiclePicked || !draft.chassis.trim() || vehicleTonnage < 1 || missing !== "") return;
-    const made = newVehicleRecord({
-      id: crypto.randomUUID(),
+    const fields = {
       chassis: draft.chassis.trim(),
       model: draft.model.trim(),
       motive: vehiclePicked.row.id,
@@ -332,18 +402,21 @@ export default function HomePage() {
       cruise: Math.max(vehiclePicked.row.minCruise ?? 1, vehicleCruise),
       year: yearTyped,
       ...(eraChosen ? { era: eraChosen.id } : {}),
-      rulesLevel: draft.rulesLevel,
-      editionId: edition,
-    });
+      rulesLevel: level,
+    };
+    const id = crypto.randomUUID();
     const vehicleStorage = await openVehicleStorage().catch(() => undefined);
-    if (!vehicleStorage || !(await attempt(STORAGE_WRITE_FAILED, () => vehicleStorage.save(made)))) return;
-    void navigate(vehicleEditorHref(made.id));
+    if (!vehicleStorage) return;
+    // An OmniVehicle is a chassis (its fixed base and a Prime to start) and is saved as one.
+    const wrote = vehicleOmniOffered && vehicleOmniWanted ? () => vehicleStorage.saveChassis(newVehicleChassis(fields, edition, id)) : () => vehicleStorage.save(newVehicleRecord({ ...fields, id, editionId: edition }));
+    if (!(await attempt(STORAGE_WRITE_FAILED, wrote))) return;
+    void navigate(vehicleEditorHref(id));
   };
 
   // The Support Vehicle motive types the rules level offers (hidden below, never marked).
   // A Clan unit needs the Clan tech base to exist in the year (IO:AE p. 17); the book prints no motive type dates, so year and tech base cut the list only that far.
   const svTimeOk = techBase !== "clan" || clanInTime({ editionId: edition, year: yearTyped, era: eraChosen?.id });
-  const svOptions = SV_MOTIVES.filter((m) => svTimeOk && levelAtLeast(draft.rulesLevel ?? "standard", m.level)).map((m) => ({ id: m.id, label: `Support vehicle: ${m.label}`, note: `${m.label}: a Support Vehicle of up to ${String(m.maxTons)} tons, built under TechManual and opened in the Support Vehicle editor.`, row: m }));
+  const svOptions = SV_MOTIVES.filter((m) => familyOffered(edition, "support-vehicle") && svTimeOk && levelAtLeast(level ?? "standard", m.level)).map((m) => ({ id: m.id, label: `Support vehicle: ${m.label}`, note: `${m.label}: a Support Vehicle of up to ${String(m.maxTons)} tons, built under TechManual and opened in the Support Vehicle editor.`, row: m }));
   const svPicked = svOptions.find((option) => option.id === svType);
   const svTonnage = svTons ?? svStartTons(svPicked?.id ?? "");
   const buildSv = async () => {
@@ -358,7 +431,7 @@ export default function HomePage() {
       cruise: svPicked.row.id === "airship" ? Math.min(2, svCruise) : svCruise,
       year: yearTyped,
       ...(eraChosen ? { era: eraChosen.id } : {}),
-      rulesLevel: draft.rulesLevel,
+      rulesLevel: level,
       editionId: edition,
     });
     const svStorage = await openSvStorage().catch(() => undefined);
@@ -367,16 +440,31 @@ export default function HomePage() {
   };
 
   // Battle armor: offered at the levels that include it (Standard and above) while some weight class exists for the year and tech base (hide, do not mark).
-  const baSubject = { techBase: techBase === "clan" ? ("clan" as const) : ("inner-sphere" as const), year: yearTyped, era: eraChosen?.id, rulesLevel: draft.rulesLevel, editionId: edition };
-  const baClasses = suitOffered(draft.rulesLevel) && techBase !== "mixed" ? weightClassChoices(baSubject) : [];
-  const baOptions = baClasses.length === 0 ? [] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
+  const baSubject = { techBase: techBase === "clan" ? ("clan" as const) : ("inner-sphere" as const), year: yearTyped, era: eraChosen?.id, rulesLevel: level, editionId: edition };
+  const listed = listedUnits(ruleset);
+  // Under an edition whose book lists fixed platoon types, the types the chosen level offers (Maximum Tech's, from Level Three); the one chosen gives way to the first when the level no longer offers it.
+  const infantryEntries = listed ? platoonEntriesOffered(listed, ruleset, level) : [];
+  const infantryChosen = infantryEntries.find((e) => e.id === infantryType)?.id ?? infantryEntries[0]?.id;
+  // Under an edition whose book lists fixed suits, the form asks for a suit of the chosen tech base and no weight class (hide, do not mark).
+  const baSuits = listed && familyOffered(edition, "battlearmor") && techBase !== "mixed" ? listed.suits.entries.filter((s) => s.techBase === baSubject.techBase) : [];
+  const baSuitChosen = baSuits.find((s) => s.id === baSuit) ?? baSuits[0];
+  const baClasses = !listed && familyOffered(edition, "battlearmor") && suitOffered(level) && techBase !== "mixed" ? weightClassChoices(baSubject) : [];
+  const baOptions = baClasses.length === 0 && baSuits.length === 0 ? [] : listed ? [{ id: "battlearmor", label: "Battle armor", note: `Battle armor: one of the book's named suits, opened in the battle armor editor. ${ruleset.rules?.name ?? "The book"}, pp. ${String(listed.suits.tablesPage)}-${String(listed.suits.lastPage)}.` }] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
   const baPicked = baOptions.find((option) => option.id === baPick);
   const baClassId = baClasses.find((row) => row.id === baClass)?.id ?? baClasses[0]?.id ?? WEIGHT_CLASSES[1]?.id ?? "light";
 
   const buildBa = async () => {
     if (!storage || !baPicked || !draft.chassis.trim() || missing !== "") return;
+    if (listed && baSuitChosen) {
+      const suited = { ...newListedBattleArmor(edition, baSuitChosen, undefined), name: { chassis: draft.chassis.trim(), model: draft.model.trim() } };
+      const listedStorage = await openBaStorage().catch(() => undefined);
+      if (!listedStorage || !(await attempt(STORAGE_WRITE_FAILED, () => listedStorage.save(suited)))) return;
+      setBaListed((n) => n + 1);
+      void navigate(baEditorHref(suited.id));
+      return;
+    }
     const made = newBaRecord(
-      { id: crypto.randomUUID(), chassis: draft.chassis.trim(), model: draft.model.trim(), techBase: baSubject.techBase, year: yearTyped, ...(eraChosen ? { era: eraChosen.id } : {}), rulesLevel: draft.rulesLevel, weightClass: baClassId as (typeof WEIGHT_CLASSES)[number]["id"], body: baClassId === "pal" ? "humanoid" : baBody },
+      { id: crypto.randomUUID(), chassis: draft.chassis.trim(), model: draft.model.trim(), techBase: baSubject.techBase, year: yearTyped, ...(eraChosen ? { era: eraChosen.id } : {}), rulesLevel: level, weightClass: baClassId as (typeof WEIGHT_CLASSES)[number]["id"], body: baClassId === "pal" ? "humanoid" : baBody },
       edition,
     );
     const baStorage = await openBaStorage().catch(() => undefined);
@@ -399,7 +487,7 @@ export default function HomePage() {
         safeThrust: aeroThrust,
         year: yearTyped,
         ...(eraChosen ? { era: eraChosen.id } : {}),
-        rulesLevel: draft.rulesLevel,
+        rulesLevel: level,
       },
       DEFAULT_AERO_EDITION,
     );
@@ -416,19 +504,20 @@ export default function HomePage() {
     if (svPicked) return buildSv();
     if (infantryPicked) {
       if (missing !== "" || !draft.chassis.trim()) return;
-      const id = await startInfantry({ name: draft.chassis.trim(), model: draft.model.trim(), techBase, year: yearTyped, era: eraChosen?.id, rulesLevel: draft.rulesLevel }).catch(() => undefined);
+      const id = await startInfantry({ name: draft.chassis.trim(), model: draft.model.trim(), techBase, year: yearTyped, era: eraChosen?.id, rulesLevel: level, ...(listed ? { editionId: edition, platoonType: infantryChosen } : {}) }).catch(() => undefined);
       if (id === undefined) setProblem(STORAGE_WRITE_FAILED);
       else void navigate(`/battletech/classic/infantry-editor?id=${encodeURIComponent(id)}`);
       return;
     }
     if (!storage || !draft.chassis.trim() || missing !== "") return;
-    const options = { ...draft, techBase, configuration, tons, chassis: draft.chassis.trim(), model: draft.model.trim(), walk: Math.min(draft.walk, walks.at(-1) ?? 1), year: yearTyped };
+    const options = { ...draft, rulesLevel: level, techBase, configuration, tons, chassis: draft.chassis.trim(), model: draft.model.trim(), walk: Math.min(draft.walk, walks.at(-1) ?? 1), year: yearTyped };
     // An OmniMech is a chassis (its fixed base and a Prime to start) and is saved as one.
     const made = unitType === "omnimech" ? newOmniChassis(options, edition, crypto.randomUUID()) : newRecord({ ...options, unitType }, edition, crypto.randomUUID());
     if ("mounts" in made) {
       setYear(made, yearTyped);
       if (eraChosen) made.era = eraChosen.id;
     }
+    fitToEdition(made);
     if (!(await attempt(STORAGE_WRITE_FAILED, () => ("base" in made ? storage.saveOmni(made) : storage.save(made))))) return;
     void navigate(`/battletech/classic/editor?id=${encodeURIComponent(made.id)}`);
   };
@@ -473,8 +562,8 @@ export default function HomePage() {
               used.add(next);
               return next;
             };
-            for (const record of library.mechs) await storage.save({ ...withLevel(record, catalog), id: idFor(record.id) });
-            for (const chassis of library.omnis) await storage.saveOmni({ ...chassis, id: idFor(chassis.id) });
+            for (const record of library.mechs) await storage.save(fitToEdition({ ...withLevel(record, catalog), id: idFor(record.id) }));
+            for (const chassis of library.omnis) await storage.saveOmni(fitToEdition({ ...chassis, id: idFor(chassis.id) }));
           });
           if (done && (await reload(storage))) say(`${plural(library.mechs.length + library.omnis.length, "design")} imported.`);
         }
@@ -485,13 +574,13 @@ export default function HomePage() {
         } else if ("chassis" in result) {
           const done = await attempt(STORAGE_WRITE_FAILED, async () => {
             const taken = (await storage.list()).some((e) => e.id === result.chassis.id);
-            await storage.saveOmni(taken ? { ...result.chassis, id: crypto.randomUUID() } : result.chassis);
+            await storage.saveOmni(fitToEdition(taken ? { ...result.chassis, id: crypto.randomUUID() } : result.chassis));
           });
           if (done && (await reload(storage))) say("OmniMech imported.");
         } else {
           const done = await attempt(STORAGE_WRITE_FAILED, async () => {
             const taken = (await storage.list()).some((e) => e.id === result.record.id);
-            const record = withLevel(result.record, await loadCatalog());
+            const record = fitToEdition(withLevel(result.record, await loadCatalog()));
             await storage.save(taken ? { ...record, id: crypto.randomUUID() } : record);
           });
           if (done && (await reload(storage))) say("'Mech imported.");
@@ -522,7 +611,7 @@ export default function HomePage() {
         } else {
           const result = fromMtf(text, await loadCatalog(), edition, new Date().toISOString(), () => crypto.randomUUID());
           if (!result.ok) message = result.message;
-          else void navigate("/battletech/classic/editor", { state: { draft: result.record, notes: result.notes } });
+          else void navigate("/battletech/classic/editor", { state: { draft: fitToEdition(result.record), notes: result.notes } });
         }
       } catch {
         message = "We could not read that file.";
@@ -574,7 +663,7 @@ export default function HomePage() {
               void chooseEdition(event.target.value);
             }}
           >
-            {EDITIONS.map((e) => (
+            {offeredEditions().map((e) => (
               <option key={e.id} value={e.id}>
                 {e.name}
               </option>
@@ -582,16 +671,19 @@ export default function HomePage() {
           </select>
         </div>
         {bookLine && <p className="bt-hint">{bookLine}</p>}
-        <p className="bt-hint">
-          Both editions build from the TechManual; the Core Rulebook publishes no construction rules. They differ in the play
-          book the sheet and the rules check cite.
-        </p>
+        {ruleset.rules === undefined && (
+          <p className="bt-hint">
+            The two current editions build from the TechManual; the Core Rulebook publishes no construction rules. They differ in the play
+            book the sheet and the rules check cite.
+          </p>
+        )}
       </section>
 
       <section className="bt-section" aria-labelledby="bt-saved">
         <h2 id="bt-saved" ref={headingRef} tabIndex={-1}>
           Your 'Mechs
         </h2>
+        {entries.length > 0 && <p className="bt-hint">{bvHint(entries.map((entry) => entry.record?.editionId ?? entry.chassis?.editionId), "mech")}</p>}
         {storage && entries.length === 0 ? (
           <div className="bt-empty">
             {/* Decorative: the line below says what the empty bay means. Terms: ../artwork/NOTICE.md. */}
@@ -615,7 +707,7 @@ export default function HomePage() {
                       <span className="bt-row__credit">
                         Base chassis: <OfficialBadge record={resolveBase(chassis)} />
                       </span>
-                      <span className="bt-row__credit">Built under {EDITIONS.find((e) => e.id === chassis.editionId)?.name ?? chassis.editionId}</span>
+                      <span className="bt-row__credit">Built under {editionName(chassis.editionId)}</span>
                     </span>
                     <span className="bt-row__actions">
                       <button
@@ -642,6 +734,9 @@ export default function HomePage() {
                       </Link>
                       <button type="button" className="bt-button bt-button--secondary" aria-label={`Duplicate ${name}`} onClick={() => { void duplicateOmni(chassis); }}>
                         Duplicate
+                      </button>
+                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Copy to another edition: ${name}`} onClick={() => { void askCopy(name, { chassis }); }}>
+                        Copy to another edition
                       </button>
                       <button
                         type="button"
@@ -727,6 +822,16 @@ export default function HomePage() {
                     <button
                       type="button"
                       className="bt-button bt-button--secondary"
+                      aria-label={`Copy to another edition: ${name}`}
+                      onClick={() => {
+                        void askCopy(name, { record });
+                      }}
+                    >
+                      Copy to another edition
+                    </button>
+                    <button
+                      type="button"
+                      className="bt-button bt-button--secondary"
                       aria-label={`Export ${name}`}
                       onClick={() => {
                         downloadMech(record);
@@ -766,6 +871,20 @@ export default function HomePage() {
               Export all
             </button>
           </p>
+        )}
+        {copying && (
+          <CopyEdition
+            name={copying.name}
+            editionId={copying.editionId}
+            family={"record" in copying.unit ? mechTypeOf(copying.unit.record).id : "omnimech"}
+            lacksFor={copyLacks}
+            onCopy={(target) => {
+              void copyTo(target);
+            }}
+            onClose={() => {
+              setCopying(undefined);
+            }}
+          />
         )}
         {confirming && (
           <div
@@ -885,12 +1004,14 @@ export default function HomePage() {
             <LevelSelect
               id="bt-new-level"
               record={draft}
+              ruleset={ruleset}
               onChange={(rulesLevel) => {
                 // A tech base the new level does not offer gives way to Inner Sphere (Clan below Standard, Mixed below Advanced).
                 const fits = techBaseChoices(rulesLevel, "inner-sphere", when).some(([value]) => value === draft.techBase);
                 setDraft({ ...draft, rulesLevel, techBase: fits ? draft.techBase : "inner-sphere" });
               }}
             />
+            {dated && (
             <div className="bt-grid__wide bt-yearera">
               <div className="bt-field">
                 <label htmlFor="bt-new-year">Year</label>
@@ -926,9 +1047,12 @@ export default function HomePage() {
                 <EraCaption id="bt-new-era-pick" text={eraCaptionText(eraChosen)} />
               </div>
             </div>
+            )}
+            {dated && (
             <span id="bt-new-year-hint" className="bt-hint bt-grid__wide">
-              {draft.rulesLevel === "unlimited" ? UNLIMITED_NOTE : aboveIntroductory ? "Needed. The year sets the era and hides the body types, parts and tech bases that did not exist yet." : "Optional at Introductory, which is 3025 technology. A year sets the era and hides what did not exist yet."}
+              {level === "unlimited" ? UNLIMITED_NOTE : aboveIntroductory ? "Needed. The year sets the era and hides the body types, parts and tech bases that did not exist yet." : "Optional at Introductory, which is 3025 technology. A year sets the era and hides what did not exist yet."}
             </span>
+            )}
             {!aeroPicked && !protoPicked && !vehiclePicked && !svPicked && !baPicked && !infantryPicked && (
             <div className="bt-field">
               <label htmlFor="bt-new-config">Configuration</label>
@@ -953,8 +1077,8 @@ export default function HomePage() {
             ) : (
             <div className="bt-field">
               <label htmlFor="bt-new-tech">Tech base</label>
-              <select id="bt-new-tech" value={infantryPicked && techBase === "mixed" ? "inner-sphere" : techBase} onChange={(e) => { setDraft({ ...draft, techBase: e.target.value as NewMechOptions["techBase"] }); if (erasOfYear(yearTyped, CLASSIC).length > 1) setEraPick(""); }}>
-                {techBaseChoices(draft.rulesLevel, techBase, when).filter(([value]) => !(infantryPicked && value === "mixed")).map(([value, label]) => (
+              <select id="bt-new-tech" value={infantryPicked && techBase === "mixed" ? "inner-sphere" : techBase} onChange={(e) => { setDraft({ ...draft, techBase: e.target.value as NewMechOptions["techBase"] }); if (erasOfYear(yearTyped, ruleset).length > 1) setEraPick(""); }}>
+                {techBaseChoices(level, techBase, when).filter(([value]) => !(infantryPicked && value === "mixed")).map(([value, label]) => (
                   <option key={value} value={value}>
                     {label}
                   </option>
@@ -985,12 +1109,27 @@ export default function HomePage() {
               <>
                 <NumberField id="bt-new-vehicle-tons" label="Tonnage" value={vehicleTonnage} min={1} hint={`Whole tons, 1 to ${String(vehiclePicked.row.maxTons)}.`} onValid={(tons) => { setVehicleTons(tons ?? undefined); }} />
                 <NumberField id="bt-new-vehicle-cruise" label="Cruising MP" value={vehicleCruise} min={1} hint={vehiclePicked.row.minCruise === undefined ? undefined : `At least ${String(vehiclePicked.row.minCruise)}.`} onValid={(cruise) => { setVehicleCruise(cruise ?? 1); }} />
+                {vehicleOmniOffered && (
+                  <label className="bt-check bt-grid__wide" htmlFor="bt-new-vehicle-omni">
+                    <input id="bt-new-vehicle-omni" type="checkbox" checked={vehicleOmniWanted} onChange={(event) => { setVehicleOmniWanted(event.target.checked); }} />
+                    Omni (a base with pods, and configurations of them)
+                  </label>
+                )}
               </>
             ) : svPicked ? (
               <>
                 <NumberField id="bt-new-sv-tons" label="Tonnage" value={svTonnage} min={0.1} hint={`From 0.1 to ${String(svPicked.row.maxTons)} tons; under 5 tons is a Small unit, weighed to the kilogram.`} onValid={(tons) => { setSvTons(tons ?? undefined); }} />
                 <NumberField id="bt-new-sv-cruise" label={svPicked.row.air ? "Safe Thrust" : "Cruising MP"} value={svPicked.row.id === "airship" ? Math.min(2, svCruise) : svCruise} min={svPicked.row.id === "airship" ? 0.25 : 1} hint={svPicked.row.id === "airship" ? "At most 2, in steps of a quarter." : undefined} onValid={(cruise) => { setSvCruise(cruise ?? 1); }} />
               </>
+            ) : baPicked && listed ? (
+              <div className="bt-field">
+                <label htmlFor="bt-new-ba-suit">Suit</label>
+                <select id="bt-new-ba-suit" value={baSuitChosen?.id ?? ""} onChange={(e) => { setBaSuit(e.target.value); }}>
+                  {baSuits.map((s) => (
+                    <option key={s.id} value={s.id}>{s.name}</option>
+                  ))}
+                </select>
+              </div>
             ) : baPicked ? (
               <>
                 <div className="bt-field">
@@ -1014,6 +1153,15 @@ export default function HomePage() {
                 <NumberField id="bt-new-aero-tons" label="Tonnage" value={aeroTons ?? startTons(aeroRow)} min={0} hint={weightHint(aeroRow.weight)} onValid={(tons) => { setAeroTons(tons ?? undefined); }} />
                 <NumberField id="bt-new-aero-thrust" label="Safe Thrust" value={aeroThrust} min={0} onValid={(thrust) => { setAeroThrust(thrust ?? 0); }} />
               </>
+            ) : infantryPicked && listed ? (
+              <div className="bt-field">
+                <label htmlFor="bt-new-infantry-type">Platoon type</label>
+                <select id="bt-new-infantry-type" value={infantryChosen ?? ""} onChange={(e) => { setInfantryType(e.target.value); }}>
+                  {infantryEntries.map((e) => (
+                    <option key={e.id} value={e.id}>{platoonName(e)}</option>
+                  ))}
+                </select>
+              </div>
             ) : infantryPicked ? null : (
             <>
             <div className="bt-field">
@@ -1040,12 +1188,17 @@ export default function HomePage() {
             )}
           </div>
           <p className="bt-hint">
-            {infantryPicked ? (
+            {infantryPicked && listed ? (
+              "You start with the platoon type you pick, trained as ordinary troops. The book offers fifteen types and no other options."
+            ) : infantryPicked ? (
               "You start with a platoon of the standard size for its type and affiliation, no weapons and no armor. The infantry rules check shows what is left to do."
             ) : protoPicked ? (
               "You start with the chassis and an engine for the walking speed, no jump jets, no heat sinks, no armor and no equipment. The ProtoMech editor's rules check shows what is left to do."
             ) : vehiclePicked ? (
-              "You start with a standard fusion engine and its ten free heat sinks (an internal combustion engine gives none), no armor, no turret and no equipment. The vehicle editor's rules check shows what is left to do."
+              <>
+                You start with a standard fusion engine and its ten free heat sinks (an internal combustion engine gives none), no armor, no turret and no equipment.{" "}
+                {vehicleOmniOffered && vehicleOmniWanted && "An OmniVehicle starts as a base with an empty Prime configuration. "}The vehicle editor's rules check shows what is left to do.
+              </>
             ) : svPicked ? (
               "You start with a standard chassis, an internal combustion engine, no fuel, no armor and no equipment. The Support Vehicle editor's rules check shows what is left to do."
             ) : baPicked ? (

@@ -10,6 +10,12 @@ export interface Edition {
   name: string;
   books: { role: "play" | "construction"; title: string; printing: string; errata?: string }[];
   unitTypes: { id: string; name: string; ready: boolean }[];
+  /** Set where `unitTypes` is the whole answer to "does this edition build it": an older edition or a game whose books build a few families. Absent: the edition builds every family the tool has,
+   * ready or not, and `unitTypes` only names the 'Mech types and families the new-unit form lists. */
+  ownUnitTypes?: true;
+  /** Set once the edition's own Battle Value system is built: the ids of the unit types whose figure it works out, which is called "BV1". Any other unit type under the edition,
+   * and every unit type under an edition without it, shows the TechManual's figure, "BV2". */
+  battleValue?: readonly string[];
 }
 
 // The 'Mech types (BattleMech, IndustrialMech, OmniMech) come from MECH_TYPES in data/chassis.ts, which also holds their rules; the
@@ -54,10 +60,34 @@ export const GOTHIC_EDITIONS: Edition[] = [
     name: "BattleTech: Gothic / TechManual",
     books: [{ role: "play", title: "BattleTech: Gothic", printing: "2025 box set rulebook" }, TECHMANUAL],
     unitTypes: UNIT_TYPES.filter((u) => u.id === "mech"),
+    ownUnitTypes: true,
   },
 ];
+// The older Classic editions, newest first. Each keeps its own book's figures and that book's errata; none borrows a later book's.
+// BattleTech Master Rules, Revised Edition is one book for both play and construction. It builds BattleMechs (biped and four-legged),
+// OmniMechs, vehicles and ProtoMechs (printed pp. 82, 115-129) and lists infantry and battle armor; it has no IndustrialMechs. A type is
+// marked ready when its rules are built for this edition, and an edition is offered once one is (`offeredEditions`). Built so far: the
+// BattleMech and the OmniMech, the combat vehicle and the ProtoMech (each with its own construction, cost and Battle Value 1, and its screens).
+const MASTER_RULES_REVISED_BOOK = "BattleTech Master Rules, Revised Edition";
+export const LEGACY_EDITIONS: Edition[] = [
+  {
+    id: "master-rules-revised",
+    game: "classic",
+    name: "Master Rules, Revised",
+    books: (["play", "construction"] as const).map((role) => ({ role, title: MASTER_RULES_REVISED_BOOK, printing: "FanPro 35000", errata: "1 October 2004" })),
+    battleValue: ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"],
+    unitTypes: [
+      ...UNIT_TYPES.filter((u) => ["mech", "omnimech", "vehicle", "protomech", "infantry"].includes(u.id)).map((u) => ({ ...u, ready: u.id === "mech" || u.id === "omnimech" || u.id === "vehicle" || u.id === "protomech" || u.id === "infantry" })),
+      // Battle armor is a unit type of this edition alone (its book lists the suits, pp. 63-71); the shared list is as it was.
+      { id: "battlearmor", name: "Battle armor", ready: true },
+    ],
+    ownUnitTypes: true,
+  },
+];
+/** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready. */
+export const offeredEditions = (): Edition[] => [...EDITIONS, ...LEGACY_EDITIONS.filter((e) => e.unitTypes.some((u) => u.ready))];
 /** Every edition of every game, for lookups by id. */
-export const ALL_EDITIONS: Edition[] = [...EDITIONS, ...GOTHIC_EDITIONS];
+export const ALL_EDITIONS: Edition[] = [...EDITIONS, ...LEGACY_EDITIONS, ...GOTHIC_EDITIONS];
 
 export const DEFAULT_EDITION = "total-warfare";
 
@@ -75,19 +105,45 @@ export function editionName(id: string): string {
   return ALL_EDITIONS.find((e) => e.id === currentEditionId(id))?.name ?? id;
 }
 
+/** What a unit's Battle Value is called: "BV1" for a unit type the edition's own system is built for (`Edition.battleValue`), "BV2" (the TechManual system) for every
+ * other unit type and under any other edition, including an id the tool does not know. A caller that names no unit type gets "BV1" only when every unit type the
+ * edition lists is built. */
+export function bvLabel(editionId: string | undefined, unitType?: string): "BV1" | "BV2" {
+  const edition = ALL_EDITIONS.find((e) => e.id === editionId);
+  const built = edition?.battleValue;
+  if (!edition || !built) return "BV2";
+  return (unitType === undefined ? edition.unitTypes.every((u) => built.includes(u.id)) : built.includes(unitType)) ? "BV1" : "BV2";
+}
+
+/** The label spelled out, for the first use on a page: `BV2 (Battle Value 2)`. */
+export function bvSpelled(editionId: string | undefined, unitType?: string): string {
+  const label = bvLabel(editionId, unitType);
+  return `${label} (Battle Value ${label.slice(2)})`;
+}
+
+/** One hint line for a list of saved units of one type that show the bare label: each label the units use, said once in plain words. */
+export function bvHint(editionIds: readonly (string | undefined)[], unitType?: string): string {
+  const labels = [...new Set(editionIds.map((id) => bvLabel(id, unitType)))].sort();
+  return labels.map((label) => `${label} is Battle Value ${label.slice(2)}, ${label === "BV2" ? "the TechManual system" : "the system of this edition's own book"}.`).join(" ");
+}
+
 /** The play rules the tool encodes and the printed page of each in each edition's play book (Total Warfare, corrected eleventh
- * printing; Core Rulebook, first printing), read against the page images. `differs` says how the books differ where it bears on
- * what the tool keeps; the values are the same in both unless a row's own `editions` override says otherwise. */
+ * printing; Core Rulebook, first printing; Master Rules, Revised, FanPro 35000, read against its extract by the number printed on
+ * each page). `differs` says how Total Warfare and the Core Rulebook differ where it bears on what the tool keeps; their values are
+ * the same unless a row's own `editions` override says otherwise. Master Rules, Revised has figures of its own (its own catalog
+ * rows) and a page for every rule here: its target movement bands are in the Attack Modifiers Table (p. 33; the text that sends the
+ * reader to it is on p. 30), its physical weapons are the hatchet and the sword (p. 41), and its damage transfer is the
+ * "Transferring Damage" rule (p. 35). */
 export const PLAY_RULES: { id: string; what: string; pages: Record<string, string>; differs?: string }[] = [
-  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
-  { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
-  { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103" } },
-  { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
-  { id: "masc", what: "MASC", pages: { "total-warfare": "137", "bcr-tm": "204" }, differs: "speed equal (twice Walking MP); failure follows Escalating Failure (Core Rulebook p. 180), not Total Warfare's leg criticals" },
-  { id: "tsm", what: "triple-strength myomer", pages: { "total-warfare": "143", "bcr-tm": "205" } },
-  { id: "stealth-armor", what: "stealth armor", pages: { "total-warfare": "142", "bcr-tm": "202" } },
-  { id: "physical-weapons", what: "physical weapons", pages: { "total-warfare": "146", "bcr-tm": "81" } },
-  { id: "damage-transfer", what: "damage transfer", pages: { "total-warfare": "123", "bcr-tm": "89" } },
+  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252", "master-rules-revised": "121-123" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
+  { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102", "master-rules-revised": "47" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
+  { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103", "master-rules-revised": "47-48" } },
+  { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68", "master-rules-revised": "33" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
+  { id: "masc", what: "MASC", pages: { "total-warfare": "137", "bcr-tm": "204", "master-rules-revised": "145" }, differs: "speed equal (twice Walking MP); failure follows Escalating Failure (Core Rulebook p. 180), not Total Warfare's leg criticals" },
+  { id: "tsm", what: "triple-strength myomer", pages: { "total-warfare": "143", "bcr-tm": "205", "master-rules-revised": "148" } },
+  { id: "stealth-armor", what: "stealth armor", pages: { "total-warfare": "142", "bcr-tm": "202", "master-rules-revised": "147" } },
+  { id: "physical-weapons", what: "physical weapons", pages: { "total-warfare": "146", "bcr-tm": "81", "master-rules-revised": "41" } },
+  { id: "damage-transfer", what: "damage transfer", pages: { "total-warfare": "123", "bcr-tm": "89", "master-rules-revised": "35" } },
 ];
 
 /** A citation line for the edition's play book: its title and each play rule's page, as `Core Rulebook: movement heat p. 102; ...`. */
@@ -116,6 +172,11 @@ export const BOOKS: Record<string, BookDates> = {
   "TechManual Battle Value v4.1": { printing: "v4.1 replacement pages", printed: "2021-06-06", errata: "v8.0 (the TechManual's)", errataDated: "2024-08-22" },
   "Tactical Operations: Advanced Units and Equipment": { printing: "corrected seventh printing", printed: "2024-06", approx: true, errata: "v7.0", errataDated: "2023-09-23" },
   "Interstellar Operations: Alternate Eras": { printing: "third corrected printing", printed: "2023-01", approx: true, errata: "v3.01", errataDated: "2023-01-17" },
+  // Read for the Master Rules work: the corrected sixth printing is dated by its library copy (2022-10), the 3058 Upgrade by its CGL copyright year (2011).
+  "Tactical Operations: Advanced Rules": { printing: "corrected sixth printing", printed: "2022-10", approx: true },
+  "Technical Readout: 3058 Upgrade": { printing: "CGL corrected second printing", printed: "2011-01", approx: true },
+  // The credits page (printed p. 4) reads "Version 1.0 (May 2005), based on the 1st printing (2005) published by FanPro LLC". It is not in PUBLISHERS: a row there would change existing cite strings.
+  "Maximum Tech, Revised": { printing: "FanPro 35013, PDF version 1.0", printed: "2005-05" },
   "BattleTech Core Rulebook": { printing: "first printing", printed: "2026-05", approx: true, errata: "v0.1", errataDated: "2026-08-10" },
   "Campaign Operations": { printing: "corrected fourth printing", printed: "2023-01", approx: true, errata: "v5.0", errataDated: "2024-08-22" },
   "Quick-Strike: Introductory 'Mech Cards": { printing: "2012 cards", printed: "2012-01", approx: true },
@@ -128,6 +189,10 @@ export const BOOKS: Record<string, BookDates> = {
   "AeroTech 2: Revised Edition": { printing: "FanPro 35011", printed: "2004-01", approx: true },
   "AeroTech 2: Record Sheets": { printing: "FanPro 10973", printed: "2002-01", approx: true },
   "Strategic Operations: Advanced Aerospace Rules": { printing: "third printing", printed: "2021-01", approx: true, errata: "v5.0", errataDated: "2024-11-15" },
+  // The Revised Edition prints only a year, so the month is a placeholder; its errata sheet is dated 10/01/2004, read as 1 October.
+  "BattleTech Master Rules, Revised Edition": { printing: "FanPro 35000", printed: "2004-01", approx: true, errata: "1 October 2004", errataDated: "2004-10-01" },
+  // A scenario book: it prints only its copyright year (2020), so the month is a placeholder. Cited for the Ram Plate alone.
+  "Operational Turning Points: Hanseatic Crusade": { printing: "CGL 35TP025", printed: "2020-01", approx: true },
   // BattleTech: Gothic, dated from the library copies' creation dates (rulebook and sheets 2025-11-29, Primer 2025-03-24). Gothic values
   // apply only inside Gothic, so these dates never decide a conflict with a Classic book (conflict 33).
   "BattleTech: Gothic": { printing: "2025 box set rulebook", printed: "2025-11", approx: true },
@@ -162,12 +227,14 @@ const PUBLISHERS: Record<string, string> = {
   "Quick-Strike: Introductory 'Mech Cards": "Catalyst Game Labs",
   "BattleTech Quick-Start Rules": "Catalyst Game Labs",
   "Alpha Strike Companion": "Catalyst Game Labs",
+  "BattleTech Master Rules, Revised Edition": "FanPro",
   AeroTech: "FASA",
   BattleSpace: "FASA",
   "AeroTech 2": "FASA",
   "AeroTech 2: Revised Edition": "FanPro",
   "AeroTech 2: Record Sheets": "FanPro",
   "Strategic Operations: Advanced Aerospace Rules": "Catalyst Game Labs",
+  "Operational Turning Points: Hanseatic Crusade": "Catalyst Game Labs",
   "BattleTech: Gothic": "Catalyst Game Labs",
   // The sheets print no page numbers: a cite to them gives the PDF page index (index 0 is the cover).
   "BattleTech: Gothic Deluxe Record Sheets": "Catalyst Game Labs",

@@ -57,18 +57,32 @@ export function useRecordHistory<R extends { id: string }>(initial: R, store: (r
   const record = history.present;
   const dirty = !same(record, saved);
 
-  /** Applies an edit. Edits with the same `field` in a row (one visit to a field) are one Undo step. */
-  const edit = (change: (draft: R) => void, field?: string) => {
+  /** Replaces what is held by what `change` makes of it (a new document, the held one untouched). Edits with the same `field` in a row (one visit to a field) are one Undo step. */
+  const apply = (change: (current: R) => R, field?: string) => {
     setJustSaved(false);
     setStatus("");
     setFound(undefined);
     setHistory((h) => {
-      const next = structuredClone(h.present);
-      change(next);
+      const next = change(h.present);
       if (same(next, h.present)) return h;
       const joins = field !== undefined && h.group === field;
       return { past: joins ? h.past : [...h.past, h.present].slice(-HISTORY_LIMIT), present: next, future: [], group: field };
     });
+  };
+  /** Applies an edit to a copy of what is held. */
+  const edit = (change: (draft: R) => void, field?: string) => {
+    apply((current) => {
+      const next = structuredClone(current);
+      change(next);
+      return next;
+    }, field);
+  };
+  /** Starts over from a document that is already saved (a plain unit made into a chassis): no Undo past it, nothing unsaved. */
+  const reset = (next: R) => {
+    setHistory({ past: [], present: next, future: [] });
+    setSaved(next);
+    setFound(undefined);
+    setJustSaved(false);
   };
   const undo = () => {
     setJustSaved(false);
@@ -133,7 +147,7 @@ export function useRecordHistory<R extends { id: string }>(initial: R, store: (r
     };
   }, [dirty]);
 
-  return { record, dirty, canUndo: history.past.length > 0, canRedo: history.future.length > 0, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft };
+  return { record, saved, dirty, canUndo: history.past.length > 0, canRedo: history.future.length > 0, edit, apply, reset, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft };
 }
 
 /** The offer shown at the top of an editor when unsaved changes from an earlier visit were found. */

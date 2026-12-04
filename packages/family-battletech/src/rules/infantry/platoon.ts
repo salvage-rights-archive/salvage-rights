@@ -3,13 +3,15 @@
 // keys this version does not know are kept. Rules: TechManual pp. 144-155 with errata v8.0 (see data/infantry-tables.ts).
 import { TARGET_MODIFIER } from "../../data/bv";
 import { INFANTRY_WEAPON_BV } from "../../data/infantry-bv";
-import { ADVANCED_INFANTRY_BV, ANTI_MECH, ARMOR_KITS, BEAST_COST, CREATURE_SIZES, FIELD_GUN_RULES, FORMATIONS, INFANTRY_BV, MOTIVES, RANGE_MODIFIERS, SECONDARY_SLOT_TROOPS, SNEAK_SYSTEMS, SPECIALIST_BASE_TONS, STEALTH_MODIFIERS, WEAPON_RULES, XCT, armorKitOf, beastOf, motiveOf, specializationOf, xctOf } from "../../data/infantry-tables";
+import { ADVANCED_INFANTRY_BV, ANTI_MECH, ARMOR_KITS, BEAST_COST, CREATURE_SIZES, FIELD_ARTILLERY_ID, FIELD_GUN_RULES, FORMATIONS, INFANTRY_BV, MOTIVES, RANGE_MODIFIERS, SECONDARY_SLOT_TROOPS, SNEAK_SYSTEMS, SPECIALIST_BASE_TONS, STEALTH_MODIFIERS, WEAPON_RULES, XCT, armorKitOf, beastOf, motiveOf, specializationOf, xctOf } from "../../data/infantry-tables";
 import type { ArmorKit, Beast, Formation, Motive, Specialization, XctRow } from "../../data/infantry-tables";
 import type { RulesLevel } from "../../data/chassis";
 import { bvEntryOf, skillMultiplier, speedFactor } from "../bv";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { priceOf, roundUpCents } from "../cost";
 import { levelAtLeast } from "../levels";
+import { listedInfantryBv1, listedInfantryCost } from "../listed-units";
+import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { roundHalfUp, tidy } from "../walk";
 
 export type InfantryTechBase = "inner-sphere" | "clan";
@@ -51,6 +53,9 @@ export interface InfantryRecord {
   fieldArtillery: string | null;
   skills: { gunnery: number; antiMech: number };
   notes?: string;
+  /** Under an edition whose book lists fixed platoon types (data/master-rules-units.ts): the type this platoon is, by `PlatoonEntry.id`. Nothing under that edition reads the construction fields above. */
+  /** `options` are the special equipment of Level Three (`UnitOption.id`, Maximum Tech pp. 38-42) and `narc` the Narc launchers carried (p. 40). */
+  listed?: { entry: string; options?: string[]; narc?: number };
 }
 
 const isObject = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
@@ -114,7 +119,7 @@ export function withDefaults(value: unknown, fallbackId: string): InfantryRecord
   const secondary = isObject(value.secondary) ? value.secondary : {};
   const skills = isObject(value.skills) ? value.skills : {};
   const gun = isObject(value.fieldGun) ? value.fieldGun : {};
-  return {
+  const record: InfantryRecord = {
     ...base,
     ...(value as Partial<InfantryRecord>),
     schema: 1,
@@ -138,6 +143,12 @@ export function withDefaults(value: unknown, fallbackId: string): InfantryRecord
     fieldGun: { weapon: typeof gun.weapon === "string" ? gun.weapon : null, count: whole(gun.count, 0) },
     fieldArtillery: typeof value.fieldArtillery === "string" ? value.fieldArtillery : null,
   };
+  if (isObject(value.listed) && typeof value.listed.entry === "string") {
+    const options = Array.isArray(value.listed.options) ? value.listed.options.filter((o): o is string => typeof o === "string") : [];
+    record.listed = { entry: value.listed.entry, ...(options.length > 0 ? { options } : {}), ...(typeof value.listed.narc === "number" && Number.isFinite(value.listed.narc) ? { narc: Math.max(0, Math.floor(value.listed.narc)) } : {}) };
+  }
+  else delete record.listed;
+  return record;
 }
 
 /** The location codes of the platoon's lines: `pl` for one line, `pl1`, `pl2`... for sub-platoons. */
@@ -373,6 +384,10 @@ export interface InfantryCost {
   perTrooper: number;
   notes: string[];
   unpriced: string[];
+  /** Under an edition whose book lists fixed platoon types: the book and page of the table that prices this platoon (Maximum Tech's for a Level Three type or special equipment). */
+  cite?: { book: string; page: number };
+  /** Where the equipment priced beside it is printed, when the platoon carries any. */
+  optionCite?: { book: string; page: number };
 }
 const priceNumber = (row: EquipmentRow | undefined): number | undefined => {
   const found = row ? priceOf(row) : undefined;
@@ -383,6 +398,13 @@ const priceNumber = (row: EquipmentRow | undefined): number | undefined => {
  * plus the armor kit's price for each trooper, times each specialty's factor. The book does not say whether a Secondary Weapon operator pays for
  * his Secondary or his Primary Weapon: he is costed with the Secondary (as his damage is). */
 export function infantryCost(record: InfantryRecord, catalog: Catalog): InfantryCost {
+  // An edition whose book lists fixed platoon types prices the type from its table (p. 150), whatever the construction fields say.
+  const ruleset = rulesetOf(record.editionId);
+  const units = listedUnits(ruleset);
+  if (units && ruleset.rules) {
+    const listed = listedInfantryCost(record, units, ruleset.rules.cost, catalog);
+    return { total: listed.total ?? 0, perTrooper: 0, notes: listed.lines.map((l) => l.what), unpriced: listed.total === undefined ? (listed.unpriced.length > 0 ? listed.unpriced : ["the platoon type"]) : [], cite: listed.cite, ...(listed.optionCite === undefined ? {} : { optionCite: listed.optionCite }) };
+  }
   const p = platoonOf(record, catalog);
   const notes: string[] = [];
   const unpriced: string[] = [];
@@ -439,11 +461,19 @@ export interface InfantryBv {
   /** The Unit Type Modifier applied: 1 unless the Advanced rules apply (see infantryBv). */
   unitType: number;
   unvalued: string[];
+  /** Under an edition that lists platoons: how the printed figure is read, in our words. */
+  notes?: string[];
 }
 const stemOf = (id: string): string => id.replace(/-(is|clan)$/, "");
 const bvOf = (row: EquipmentRow | undefined): number | undefined => (row ? INFANTRY_WEAPON_BV[stemOf(row.id)] : undefined);
 
 export function infantryBv(record: InfantryRecord, catalog: Catalog): InfantryBv {
+  // An edition whose book lists fixed platoon types values the type from its table (p. 155): Battle Value 1, not the TechManual's.
+  const units = listedUnits(rulesetOf(record.editionId));
+  if (units) {
+    const listed = listedInfantryBv1(record, units);
+    return { bv: listed.bv, defensive: 0, offensive: 0, weaponBv: 0, speed: 0, targetModifier: 0, skill: listed.skill, unitType: 1, unvalued: listed.bv === undefined ? [listed.unvalued ?? "the platoon type"] : [], notes: listed.notes };
+  }
   const p = platoonOf(record, catalog);
   const unvalued: string[] = [];
   for (const row of [p.primary, p.secondary]) if (row && bvOf(row) === undefined) unvalued.push(row.name);
@@ -488,6 +518,22 @@ export function infantryBv(record: InfantryRecord, catalog: Catalog): InfantryBv
 /** Hide, do not mark: an Advanced option is offered from the Advanced rules level and from its year; one the record already holds stays listed (the rules check reports it). */
 export function offered(level: RulesLevel, year: number | null, option: { year?: number }, held = false): boolean {
   return held || (levelAtLeast(level, "advanced") && (year === null || option.year === undefined || option.year <= year));
+}
+
+/** The field artillery pieces to offer a platoon (TO:AUE pp. 122-123: Advanced, both tech bases; the Sniper, Thumper and Long Tom, an Arrow IV piece and the artillery cannons). The Long Tom row is a vehicle's in
+ * the catalog and the others a BattleMech's, so both lists are read; the page names the pieces whatever unit type the row is for. */
+export function fieldArtilleryOffered(catalog: Catalog, want: { editionId: string; techBase: InfantryTechBase; year: number | null; level: RulesLevel }): EquipmentRow[] {
+  const seen = new Set<string>();
+  const out: EquipmentRow[] = [];
+  for (const unit of ["mech", "vehicle"] as const) {
+    for (const row of catalog.offered(want.editionId, { ...want, unit })) {
+      if (FIELD_ARTILLERY_ID.test(row.id) && !seen.has(row.id) && levelAtLeast(want.level, "advanced")) {
+        seen.add(row.id);
+        out.push(row);
+      }
+    }
+  }
+  return out;
 }
 
 /** The armor kits a tech base and year may use (Advanced). */

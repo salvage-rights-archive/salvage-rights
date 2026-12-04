@@ -2,7 +2,9 @@ import { useCallback, useEffect, useState } from "react";
 import type { FormEvent } from "react";
 import { Link, useNavigate } from "react-router";
 import { editionName } from "../data/editions";
+import { asksLevels, rulesetOf } from "../data/rulesets";
 import { loadCatalog } from "../rules/catalog";
+import { fitToEdition, importEdition } from "../rules/copy-edition";
 import { DEFAULT_LEVEL, levelRow } from "../rules/levels";
 import { UNIT_TYPE_OF, fromMordel, importOmniSet, importOmniSingle, omniFacts, parseMordelRef } from "../rules/mordel";
 import type { OmniImport } from "../rules/mordel";
@@ -145,48 +147,60 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
           setProblem(fetched.message);
           return;
         }
-        const edition = await storage.getEdition();
+        const stored = await storage.getEdition();
         const now = new Date().toISOString();
         const newId = () => crypto.randomUUID();
         if (unitType === "pm") {
           // A ProtoMech is its own kind of record, kept in its own store and opened in the ProtoMech editor.
-          const made = fromMordelProto(fetched.value, catalog, edition, now, newId);
+          const place = importEdition(stored, "protomech");
+          const made = fromMordelProto(fetched.value, catalog, place.editionId, now, newId);
           if (!made.ok) {
             setProblem(made.message);
             return;
           }
-          const proto = made.record;
+          // Under an edition that dates nothing and marks no levels (Master Rules, Revised) the ProtoMech has no year, era or level, as a 'Mech imported there has none.
+          const proto = fitToEdition(made.record);
           const protoStorage = await openProtoStorage();
           if (!(await attempt(STORAGE_WRITE_FAILED, () => protoStorage.save(proto)))) return;
-          void navigate(editorHref(proto.id), { state: { notes: [`Rules level set to ${levelRow(proto.rulesLevel ?? DEFAULT_LEVEL).label}, the lowest level that accepts everything this design uses.`, ...made.notes] } });
+          void navigate(editorHref(proto.id), { state: { notes: [...(place.note ? [place.note] : []), ...(asksLevels(rulesetOf(proto.editionId)) ? [`Rules level set to ${levelRow(proto.rulesLevel ?? DEFAULT_LEVEL, rulesetOf(proto.editionId)).label}, the lowest level that accepts everything this design uses.`] : []), ...made.notes] } });
           return;
         }
         const facts = omniFacts(fetched.value);
-        // One more request (of the 120 a minute) for the unit's .mtf file, which says which arm actuators it has. Optional: advice, not refusal.
-        let mtf: MtfActuators | undefined;
-        let mtfNote: string | undefined;
-        if (!facts.omni) {
-          const link = megamekLink(fetched.value);
-          if (link) {
-            setStatus("Loading the unit's .mtf file…");
-            const file = await makeClient(storedKey, waiting).file(link);
-            mtf = file.ok ? parseMtfActuators(file.value) : undefined;
-            if (!mtf) mtfNote = "Mordel's .mtf file for this unit could not be read, so the arm actuators are worked out from the equipment instead.";
-          } else mtfNote = "Mordel gave no .mtf file for this unit, so the arm actuators are worked out from the equipment instead.";
-          setStatus("");
-        } else mtfNote = "The .mtf file is not read for OmniMechs yet, so the arms come from Mordel's figures alone.";
-        const result = fromMordel(fetched.value, catalog, edition, now, newId, unitType, mtf);
+        // One more request (of the 120 a minute) for each unit's .mtf file, which says which arm actuators it has and which fixed parts are armored. Optional: advice, not refusal.
+        const loadMtf = async (value: unknown): Promise<{ mtf?: MtfActuators; note?: string }> => {
+          const link = megamekLink(value);
+          if (!link) return { note: "Mordel gave no .mtf file for this unit, so the arm actuators are worked out from the equipment instead." };
+          setStatus("Loading the unit's .mtf file…");
+          const file = await makeClient(storedKey, waiting).file(link);
+          const parsed = file.ok ? parseMtfActuators(file.value) : undefined;
+          return parsed ? { mtf: parsed } : { note: "Mordel's .mtf file for this unit could not be read, so the arm actuators are worked out from the equipment instead." };
+        };
+        const { mtf, note: mtfNote } = await loadMtf(fetched.value);
+        setStatus("");
+        // The stored edition, unless it does not build this kind of unit (an IndustrialMech, say): then the default edition, and the notes say so.
+        let edition = stored;
+        let result = fromMordel(fetched.value, catalog, edition, now, newId, unitType, mtf);
         if (!result.ok) {
           setProblem(result.message);
           return;
         }
+        const place = importEdition(edition, facts.omni ? "omnimech" : result.record.unitType ?? "mech");
+        if (place.editionId !== edition) {
+          edition = place.editionId;
+          result = fromMordel(fetched.value, catalog, edition, now, newId, unitType, mtf);
+          if (!result.ok) {
+            setProblem(result.message);
+            return;
+          }
+        }
+        if (place.note) result.notes.unshift(place.note);
         if (mtfNote) result.notes.push(mtfNote);
         if (facts.omni) {
           // An OmniMech: a [BASE] unit and its variants become one chassis. Any unit that cannot be had is left out with a note; with no
           // base at all the one unit comes in as a one-configuration chassis (the labelled fallback).
           const client = makeClient(storedKey, waiting);
-          const convert = (value: unknown) => {
-            const r = fromMordel(value, catalog, edition, now, newId, unitType);
+          const convert = (value: unknown, file?: MtfActuators) => {
+            const r = fromMordel(value, catalog, edition, now, newId, unitType, file);
             return r.ok ? r : undefined;
           };
           let made: OmniImport;
@@ -197,7 +211,7 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
             const got = await client.unit(unitType, baseId);
             if (got.ok) baseValue = got.value;
           }
-          const base = baseValue === undefined ? undefined : convert(baseValue);
+          const base = baseValue === undefined ? undefined : convert(baseValue, baseValue === fetched.value ? mtf : (await loadMtf(baseValue)).mtf);
           if (!base) {
             made = importOmniSingle(result.record, catalog, newId, baseId === null ? "This variant names no base (its base may be another member's private unit)." : "The base chassis could not be loaded.", result.fixedIds);
           } else {
@@ -216,7 +230,7 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
                 const got = await client.unit(unitType, variantId);
                 if (got.ok) value = got.value;
               }
-              const converted = value === undefined ? undefined : convert(value);
+              const converted = value === undefined ? undefined : convert(value, value === fetched.value ? mtf : (await loadMtf(value)).mtf);
               if (converted) {
                 variants.push(converted.record);
                 variantFixed.push(converted.fixedIds);
@@ -230,15 +244,16 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
           }
           setStatus("");
           if (mtfNote) made.notes.push(mtfNote);
-          const chassis = made.chassis;
+          if (place.note) made.notes.unshift(place.note);
+          const chassis = fitToEdition(made.chassis);
           if (!(await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni(chassis)))) return;
           void navigate(`/battletech/classic/editor?id=${encodeURIComponent(chassis.id)}`, { state: { notes: made.notes } });
           return;
         }
-        const record = result.record;
+        const record = fitToEdition(result.record);
         if (!(await attempt(STORAGE_WRITE_FAILED, () => storage.save(record)))) return;
         void navigate(`/battletech/classic/editor?id=${encodeURIComponent(result.record.id)}`, {
-          state: { notes: [`Rules level set to ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL).label}, the lowest level that accepts everything this design uses.`, ...result.notes] },
+          state: { notes: [...(asksLevels(rulesetOf(record.editionId)) ? [`Rules level set to ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, rulesetOf(record.editionId)).label}, the lowest level that accepts everything this design uses.`] : []), ...result.notes] },
         });
       } catch {
         setStatus("");

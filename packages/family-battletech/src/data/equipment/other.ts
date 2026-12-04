@@ -65,10 +65,12 @@ export const OTHER: EquipmentGroup[] = [
       // Heat sinks (Inner Sphere)
       { id: "heat-sink-is", games: ["classic", "gothic"], name: "Heat Sink", aliases: ["Single Heat Sink", "Standard Heat Sink"], slots: 1, availability: [{ from: 2022 }] },
       { id: "double-heat-sink-is", name: "Double Heat Sink", aliases: ["Double Heat Sinks"], slots: 3, availability: [{ from: 2567, to: 2865 }, { from: 3040 }], prototypeYear: 2559 },
-      // Prototype double heat sink (IO:AE printed p. 211 construction data, p. 210 play table, entry p. 65; the Late Succession Wars table, pp. 213 and 212,
-      // prints it again, 3022P, 30,000 C-bills, after the extinction): the same weight and slots as a production double (3 slots, 2 heat each, tons counted from the
-      // chassis), Experimental, never mounted inside an engine; 18,000 C-bills at 2559P (p. 211) and 30,000 at 3022P (p. 213). NOT a row yet: a heat sink is a chassis type, whose cost
-      // and capacity the record cannot carry for the prototype, so a row would be offered in the mount picker with no price. Add the chassis type, then the row (spans 2559-2566 and 3022-3039).
+      // The prototype double heat sinks (IO:AE printed p. 65 rules, p. 211 and p. 213 construction data): the same weight and slots as a production double (3 slots,
+      // 2 heat each, tons counted from the chassis), Experimental, never mounted inside an engine. The Age of War kind (2559, 18,000 C-bills, p. 211) stands to 2566, the
+      // year production begins; the Late Succession Wars kind (3022, 30,000, p. 213; rules p. 97, identical to the first) to 3039. Their chassis types, `double-prototype`
+      // and `double-recovered`, carry the price (data/cost.ts).
+      { id: "double-heat-sink-prototype-is", name: "Double Heat Sink (Prototype)", aliases: ["Prototype Double Heat Sink"], slots: 3, rulesLevel: "experimental", availability: [{ from: 2559, to: 2566 }], cite: { book: "Interstellar Operations: Alternate Eras", page: 65 } },
+      { id: "double-heat-sink-recovered-is", name: "Double Heat Sink (Recovered Prototype)", slots: 3, rulesLevel: "experimental", availability: [{ from: 3022, to: 3039 }], cite: { book: "Interstellar Operations: Alternate Eras", page: 97 } },
     ],
   },
   {
@@ -83,6 +85,24 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       // Jump jets (Inner Sphere)
       { id: "improved-jump-jet-is", name: "Improved Jump Jet", aliases: ["Improved Jump Jets"], tons: "improved-jump-jet", slots: 2, availability: [{ from: 3070 }], yearsInferred: false, locations: ["CT", "LT", "RT", "LL", "RL", "FLL", "FRL", "RLL", "RRL"] },
+    ],
+  },
+  {
+    defaults: { kind: "jump-jet", techBase: "inner-sphere", cite: { book: IO, page: 97 }, checked: "page", rulesLevel: "experimental" },
+    items: [
+      // Prototype improved jump jet (the recovered prototype of the Succession Wars): built as a standard jump jet is (its weight, one slot), with
+      // Jumping MP up to the Running MP; 2 heat a hex jumped, at least 6 (data/bv.ts). Introduced 3022 (Federated Suns); the improved jump jet is
+      // its standard production (3069). The page prints no price, so it is priced as the standard jet it is built as (data/cost.ts).
+      { id: "prototype-improved-jump-jet-is", name: "Prototype Improved Jump Jet", aliases: ["Prototype Improved Jump Jets", "Improved (Prototype) Jump Jet", "Improved Jump Jet (Prototype)", "IJJ-P"], tons: "jump-jet", slots: 1, availability: [{ from: 3022 }], locations: ["CT", "LT", "RT", "LL", "RL", "FLL", "FRL", "RLL", "RRL"] },
+    ],
+  },
+  {
+    defaults: { kind: "other", techBase: "clan", cite: { book: "Operational Turning Points: Hanseatic Crusade", page: 30 }, checked: "page", rulesLevel: "experimental", levelInferred: true, yearsInferred: true },
+    items: [
+      // Ram plate: a four-legged 'Mech with a reinforced structure only (not checked yet), a ton for every 10 tons of the 'Mech and one slot in each
+      // torso location. The page is a scenario's special rule, dated 3140: it prints no tech base, rules level, price or Battle Value. The tech base
+      // is the builder's (the Rhino is the Clan side's), the level is the one the Rhino's record sheet in the same book prints, and the half-ton rounding is ours.
+      { id: "ram-plate-clan", name: "Ram Plate", aliases: ["Ram Plates"], tons: "tenth-tons", slots: 1, availability: [{ from: 3140 }], locations: [], locationsQuad: ["LT", "CT", "RT"], perMech: 3, splitWeight: true },
     ],
   },
   {
@@ -134,7 +154,7 @@ export const OTHER: EquipmentGroup[] = [
       // Industrial equipment a BattleMech may mount (Inner Sphere)
       { id: "backhoe-is", name: "Backhoe", tons: 5, slots: 6, heat: 0, damage: "6", availability: [{ from: 1950 }], locations: ["LA", "RA"], armRemoves: "hand", locationsQuad: ["LT", "RT"], units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
       { id: "chainsaw-is", name: "Chainsaw", tons: 5, slots: 5, heat: 0, damage: "5", availability: [{ from: 1950 }], locations: ["LA", "RA"], armRemoves: "hand", locationsQuad: ["LT", "RT"], units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
-      { id: "combine-is", name: "Combine", tons: 2.5, slots: 4, heat: 0, damage: "3", availability: [{ from: 1950 }], locations: ["LA", "RA"], armRemoves: "hand", locationsQuad: ["LT", "RT"], units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
+      { id: "combine-is", editions: { "master-rules-revised": { tons: 5 } }, name: "Combine", tons: 2.5, slots: 4, heat: 0, damage: "3", availability: [{ from: 1950 }], locations: ["LA", "RA"], armRemoves: "hand", locationsQuad: ["LT", "RT"], units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
       { id: "dual-saw-is", name: "Dual Saw", tons: 7, slots: 7, heat: 0, damage: "7", availability: [{ from: 1950 }], locations: ["LA", "RA"], armRemoves: "hand", locationsQuad: ["LT", "RT"], units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
       { id: "heavy-duty-pile-driver-is", name: "Heavy Duty Pile-Driver", aliases: ["Pile Driver"], tons: 10, slots: 8, heat: 0, damage: "9", availability: [{ from: 1950 }], locations: ["LA", "RA"], armRemoves: "lower-arm", locationsQuad: ["LT", "RT"], units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1, note: "Support vehicle: 1* slots" } } },
       { id: "mining-drill-is", name: "Mining Drill", tons: 3, slots: 4, heat: 0, damage: "4", availability: [{ from: 1950 }], locations: ["LA", "RA"], armRemoves: "hand", locationsQuad: ["LT", "RT"], units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
@@ -330,8 +350,8 @@ export const OTHER: EquipmentGroup[] = [
       { id: "minesweeper-clan", name: "Minesweeper", techBase: "clan", tons: 3, slots: 1, heat: 0, availability: [{ from: 1950 }], yearsInferred: true, units: ["vehicle", "building"] },
       { id: "mobile-field-base-is", name: "Mobile Field Base", techBase: "inner-sphere", tons: 20, slots: 1, availability: [{ from: 3059 }], units: ["vehicle", "building"] },
       { id: "mobile-field-base-clan", name: "Mobile Field Base", techBase: "clan", tons: 20, slots: 1, availability: [{ from: 3060 }], units: ["vehicle", "building"] },
-      { id: "mobile-hpg-is", name: "Mobile HPG", techBase: "inner-sphere", tons: 50, slots: 1, heat: 40, availability: [{ from: 2655 }], units: ["smallcraft", "dropship", "ship", "building"], by: { vehicle: { slots: 50, note: "Support vehicle only: 50 slots" } } },
-      { id: "mobile-hpg-clan", name: "Mobile HPG", techBase: "clan", tons: 50, slots: 1, heat: 40, availability: [{ from: 2655 }], units: ["smallcraft", "dropship", "ship", "building"], by: { vehicle: { slots: 50, note: "Support vehicle only: 50 slots" } } },
+      { id: "mobile-hpg-is", pod: false, podCite: { book: TO, page: 142 }, name: "Mobile HPG", techBase: "inner-sphere", tons: 50, slots: 1, heat: 40, availability: [{ from: 2655 }], units: ["smallcraft", "dropship", "ship", "building"], by: { vehicle: { slots: 50, note: "Support vehicle only: 50 slots" } } },
+      { id: "mobile-hpg-clan", pod: false, podCite: { book: TO, page: 142 }, name: "Mobile HPG", techBase: "clan", tons: 50, slots: 1, heat: 40, availability: [{ from: 2655 }], units: ["smallcraft", "dropship", "ship", "building"], by: { vehicle: { slots: 50, note: "Support vehicle only: 50 slots" } } },
       { id: "ground-mobile-hpg-is", name: "Ground-Mobile HPG", techBase: "inner-sphere", tons: 12, slots: 12, heat: 20, availability: [{ from: 2751 }], units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "ship", "building"], by: { vehicle: { slots: 1, note: "Support vehicle: 12 slots" }, aero: { slots: 1 }, smallcraft: { slots: 1 }, dropship: { slots: 1 }, ship: { slots: 1 }, building: { slots: 1 } } },
       { id: "ground-mobile-hpg-clan", name: "Ground-Mobile HPG", techBase: "clan", tons: 12, slots: 12, heat: 20, availability: [{ from: 2751 }], units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "ship", "building"], by: { vehicle: { slots: 1, note: "Support vehicle: 12 slots" }, aero: { slots: 1 }, smallcraft: { slots: 1 }, dropship: { slots: 1 }, ship: { slots: 1 }, building: { slots: 1 } } },
       { id: "small-ncss-is", name: "Small NCSS", aliases: ["Small Naval Comm-Scanner Suite"], techBase: "inner-sphere", tons: 100, slots: 0, type: "CAP, E", availability: [{ from: 2200 }], units: ["smallcraft", "dropship", "ship"], by: { vehicle: { slots: 1, note: "Large support vehicle only" } } },
@@ -343,8 +363,8 @@ export const OTHER: EquipmentGroup[] = [
       { id: "space-mine-dispenser-is", name: "Mine Dispenser (Space)", techBase: "inner-sphere", tons: 10, slots: 1, heat: 0, damage: "Special", availability: [{ from: 2200 }], yearsInferred: true, units: ["aero", "smallcraft", "dropship", "ship"], by: { vehicle: { slots: 1, note: "Large support vehicle only" } } },
       { id: "space-mine-dispenser-clan", name: "Mine Dispenser (Space)", techBase: "clan", tons: 10, slots: 1, heat: 0, damage: "Special", availability: [{ from: 2200 }], yearsInferred: true, units: ["aero", "smallcraft", "dropship", "ship"], by: { vehicle: { slots: 1, note: "Large support vehicle only" } } },
       // The VTOL jet booster weighs a tenth of the vehicle engine weight (itemFacts) and costs 10,000 for each point of engine rating; VTOLs only (the vehicle check).
-      { id: "vtol-jet-booster-is", name: "VTOL Jet Booster", techBase: "inner-sphere", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 3009 }], rulesLevel: "experimental", units: ["vehicle"], playCite: { book: TO, page: 162 } },
-      { id: "vtol-jet-booster-clan", name: "VTOL Jet Booster", techBase: "clan", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 2839 }], rulesLevel: "experimental", units: ["vehicle"], playCite: { book: TO, page: 162 } },
+      { id: "vtol-jet-booster-is", pod: false, podCite: { book: TO, page: 162 }, name: "VTOL Jet Booster", techBase: "inner-sphere", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 3009 }], rulesLevel: "experimental", units: ["vehicle"], cite: { book: TO, page: 223 }, playCite: { book: TO, page: 162 } },
+      { id: "vtol-jet-booster-clan", pod: false, podCite: { book: TO, page: 162 }, name: "VTOL Jet Booster", techBase: "clan", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 2839 }], rulesLevel: "experimental", units: ["vehicle"], cite: { book: TO, page: 223 }, playCite: { book: TO, page: 162 } },
     ],
   },
   {
@@ -404,7 +424,7 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       // Electronics and other equipment, pp. 216-217
       { id: "watchdog-cews-clan", name: "Watchdog CEWS", tons: 1.5, slots: 2, type: "E", heat: 0, damage: "0", range: [0, 0, 0, 3], availability: [{ from: 3080 }], prototypeYear: 3059, rulesLevel: "experimental", units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft", "dropship", "building"], by: { vehicle: { slots: 1, note: "Support vehicle: 2 slots" }, protomech: { slots: 1 }, aero: { slots: 1 }, smallcraft: { slots: 1 }, dropship: { slots: 0 }, building: { slots: 1 } } },
-      { id: "angel-ecm-clan", name: "Angel ECM", tons: 2, slots: 2, type: "E", heat: 0, damage: "0", range: [0, 0, 0, 6], availability: [{ from: 3058 }], rulesLevel: "experimental", units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft", "dropship", "building"], by: { vehicle: { slots: 1, note: "Support vehicle: 2 slots" }, protomech: { slots: 1 }, aero: { slots: 1 }, smallcraft: { slots: 1 }, dropship: { slots: 0 }, building: { slots: 1 } } },
+      { id: "angel-ecm-clan", editions: { "master-rules-revised": { tons: 1.5 } }, name: "Angel ECM", tons: 2, slots: 2, type: "E", heat: 0, damage: "0", range: [0, 0, 0, 6], availability: [{ from: 3058 }], rulesLevel: "experimental", units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft", "dropship", "building"], by: { vehicle: { slots: 1, note: "Support vehicle: 2 slots" }, protomech: { slots: 1 }, aero: { slots: 1 }, smallcraft: { slots: 1 }, dropship: { slots: 0 }, building: { slots: 1 } } },
       { id: "artemis-v-clan", name: "Artemis V FCS", aliases: ["Artemis V"], tons: 1.5, slots: 2, type: "T", heat: 0, damage: "0", availability: [{ from: 3085 }], prototypeYear: 3061, rulesLevel: "experimental", needs: "launcher", units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "ship", "building"], by: { vehicle: { note: "Support vehicle: +2** slots" } } },
       { id: "case-ii-clan", name: "CASE II", tons: 0.5, slots: 1, type: "PE", availability: [{ from: 3082 }], prototypeYear: 3062, rulesLevel: "experimental", units: ["mech", "industrialmech", "aero"], by: { aero: { slots: 0 } } },
     ],
@@ -414,7 +434,7 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       // Electronics and other equipment, pp. 218-219
       { id: "chaff-pod-is", name: "Chaff Pod", tons: 1, slots: 1, type: "PB, E, OS, X", heat: 0, availability: [{ from: 3079 }], prototypeYear: 3069, rulesLevel: "experimental", units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "building"] },
-      { id: "coolant-pod-is", name: "Coolant Pod", tons: 1, slots: 1, type: "PE, OS, X", availability: [{ from: 3079 }], prototypeYear: 3049, rulesLevel: "experimental", units: ["mech", "industrialmech", "aero"] },
+      { id: "coolant-pod-is", editions: { "master-rules-revised": { pod: false, podCite: { book: "Maximum Tech, Revised", page: 77 }, locations: ["LT", "CT", "RT"] } }, name: "Coolant Pod", tons: 1, slots: 1, type: "PE, OS, X", availability: [{ from: 3079 }], prototypeYear: 3049, rulesLevel: "experimental", units: ["mech", "industrialmech", "aero"] },
       // Drone Operating System (table p. 219, rules p. 118): a tenth of the drone unit's weight plus the half-ton sensor system the rules require with it (one item here), one slot, "ES" in both columns (written as 2200). Price: 5,000 plus 10,000 for each ton of the item.
       { id: "drone-operating-system-is", name: "Drone Operating System", aliases: ["Drone OS"], tons: "drone-os-tons", slots: 1, type: "E", availability: [{ from: 2200 }], rulesLevel: "advanced", units: ["mech", "industrialmech", "vehicle", "aero"] },
       { id: "electronic-warfare-equipment-is", name: "Electronic Warfare Equipment", aliases: ["EW Equipment"], tons: 7.5, slots: 4, type: "E", range: [0, 0, 0, 3], availability: [{ from: 3025 }], prototypeYear: 3020, rulesLevel: "experimental", units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "building"], by: { vehicle: { slots: 1, note: "Support vehicle: 4 slots" }, aero: { slots: 1 }, smallcraft: { slots: 1 }, dropship: { slots: 0 }, building: { slots: 1 } } },
@@ -426,7 +446,7 @@ export const OTHER: EquipmentGroup[] = [
       // Electronics and other equipment, pp. 218-219
       // Drone Operating System (table p. 219, rules p. 118): a tenth of the drone unit's weight plus the half-ton sensor system the rules require with it (one item here), one slot, "ES" in both columns (written as 2200). Price: 5,000 plus 10,000 for each ton of the item.
       { id: "drone-operating-system-clan", name: "Drone Operating System", aliases: ["Drone OS"], tons: "drone-os-tons", slots: 1, type: "E", availability: [{ from: 2200 }], rulesLevel: "advanced", units: ["mech", "industrialmech", "vehicle", "aero"] },
-      { id: "coolant-pod-clan", name: "Coolant Pod", tons: 1, slots: 1, type: "PE, OS, X", availability: [{ from: 3079 }], prototypeYear: 3056, rulesLevel: "experimental", units: ["mech", "industrialmech", "aero"] },
+      { id: "coolant-pod-clan", editions: { "master-rules-revised": { pod: false, podCite: { book: "Maximum Tech, Revised", page: 77 }, locations: ["LT", "CT", "RT"] } }, name: "Coolant Pod", tons: 1, slots: 1, type: "PE, OS, X", availability: [{ from: 3079 }], prototypeYear: 3056, rulesLevel: "experimental", units: ["mech", "industrialmech", "aero"] },
     ],
   },
   {
@@ -509,7 +529,7 @@ export const OTHER: EquipmentGroup[] = [
       // Chameleon Light Polarization Shield (p. 112): six slots, one in each limb and each side torso, no weight
       { id: "chameleon-lps-is", pod: false, podCite: { book: TO, page: 112 }, name: "Chameleon Light Polarization Shield", aliases: ["Chameleon LPS", "Chameleon Light Polarization", "Chameleon Light Polarization Shield (LPS)"], tons: 0, slots: 1, availability: [{ from: 2630 }], perMech: 6, splitWeight: true, locations: ["LA", "RA", "LL", "RL", "LT", "RT"], locationsQuad: ["FLL", "FRL", "RLL", "RRL", "LT", "RT"] },
       // Null-Signature System (p. 148): seven slots, one in each location but the head
-      { id: "null-signature-system-is", pod: false, podCite: { book: TO, page: 148 }, name: "Null-Signature System", aliases: ["Null Signature System"], tons: 0, slots: 1, availability: [{ from: 2630 }], prototypeYear: 2615, perMech: 7, splitWeight: true, locations: ["CT", "LT", "RT", "LA", "RA", "LL", "RL"], locationsQuad: ["CT", "LT", "RT", "FLL", "FRL", "RLL", "RRL"], cite: { book: TO, page: 221 } },
+      { id: "null-signature-system-is", editions: { "master-rules-revised": { heat: 10 } }, pod: false, podCite: { book: TO, page: 148 }, name: "Null-Signature System", aliases: ["Null Signature System"], tons: 0, slots: 1, availability: [{ from: 2630 }], prototypeYear: 2615, perMech: 7, splitWeight: true, locations: ["CT", "LT", "RT", "LA", "RA", "LL", "RL"], locationsQuad: ["CT", "LT", "RT", "FLL", "FRL", "RLL", "RRL"], cite: { book: TO, page: 221 } },
       // Void-Signature System (p. 161)
       { id: "void-signature-system-is", pod: false, podCite: { book: TO, page: 160 }, name: "Void-Signature System", aliases: ["Void Signature System", "Void Signature"], tons: 0, slots: 1, availability: [{ from: 3085 }], prototypeYear: 3070, perMech: 7, splitWeight: true, locations: ["CT", "LT", "RT", "LA", "RA", "LL", "RL"], locationsQuad: ["CT", "LT", "RT", "FLL", "FRL", "RLL", "RRL"], cite: { book: TO, page: 223 } },
     ],
@@ -543,11 +563,11 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
-    // Heat sinks of the advanced types (TO:AUE pp.128-129, table p.217). Weight is counted with the chassis heat sinks, as for the rows above.
-    defaults: { kind: "heat-sink", cite: { book: TO, page: 217 }, checked: "page", tons: 0 },
+    // Heat sinks of the advanced types (TO:AUE pp.128-129, table p.219). Weight is counted with the chassis heat sinks, as for the rows above.
+    defaults: { kind: "heat-sink", cite: { book: TO, page: 219 }, checked: "page", tons: 0 },
     items: [
-      { id: "compact-heat-sink-is", name: "Compact Heat Sink", aliases: ["Compact Heat Sinks", "2 Compact Heat Sinks"], techBase: "inner-sphere", slots: 1, availability: [{ from: 3079 }], prototypeYear: 3058, rulesLevel: "experimental" },
-      { id: "laser-heat-sink-clan", name: "Laser Heat Sink", aliases: ["Laser Heat Sinks"], techBase: "clan", slots: 2, availability: [{ from: 3051 }], prototypeYear: 3040, rulesLevel: "advanced" },
+      { id: "compact-heat-sink-is", editions: { "master-rules-revised": { tons: 1.5 } }, name: "Compact Heat Sink", aliases: ["Compact Heat Sinks", "2 Compact Heat Sinks"], techBase: "inner-sphere", slots: 1, availability: [{ from: 3079 }], prototypeYear: 3058, rulesLevel: "experimental" },
+      { id: "laser-heat-sink-clan", editions: { "master-rules-revised": { tons: 1 } }, name: "Laser Heat Sink", aliases: ["Laser Heat Sinks"], techBase: "clan", slots: 2, availability: [{ from: 3051 }], prototypeYear: 3040, rulesLevel: "advanced" },
     ],
   },
   // -------------------------------------------------------------------------------------------------------------
@@ -1252,7 +1272,7 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       { id: "battlemech-turret-shoulder-is", name: "BattleMech Turret (Shoulder)", techBase: "inner-sphere", slots: 1, availability: [{ from: 2450 }], units: ["mech", "industrialmech"] },
       { id: "battlemech-turret-shoulder-clan", name: "BattleMech Turret (Shoulder)", techBase: "clan", slots: 1, availability: [{ from: 2450 }], units: ["mech", "industrialmech"] },
-      { id: "battlemech-turret-head-is", name: "BattleMech Turret (Head)", techBase: "inner-sphere", slots: 1, availability: [{ from: 3055 }], locations: ["HD"], units: ["mech", "industrialmech"] },
+      { id: "battlemech-turret-head-is", editions: { "master-rules-revised": { locations: ["CT"] } }, name: "BattleMech Turret (Head)", techBase: "inner-sphere", slots: 1, availability: [{ from: 3055 }], locations: ["HD"], units: ["mech", "industrialmech"] },
       { id: "battlemech-turret-quad-is", name: "BattleMech Turret (Quad)", techBase: "inner-sphere", slots: 1, availability: [{ from: 2320 }], units: ["mech", "industrialmech"] },
       { id: "battlemech-turret-quad-clan", name: "BattleMech Turret (Quad)", techBase: "clan", slots: 1, availability: [{ from: 2320 }], units: ["mech", "industrialmech"] },
       { id: "dual-turret-is", name: "Dual Turret (Vehicular)", techBase: "inner-sphere", availability: [{ from: 1950 }], playCite: { book: TO, page: 159 }, yearsInferred: true, units: ["vehicle"] },
@@ -1272,8 +1292,9 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       { id: "armored-component-is", name: "Armored Component", techBase: "inner-sphere", tons: "armored-component-tons", availability: [{ from: 3061 }], units: ["mech", "industrialmech"] },
       { id: "armored-component-clan", name: "Armored Component", techBase: "clan", tons: "armored-component-tons", availability: [{ from: 3061 }], units: ["mech", "industrialmech"] },
-      { id: "armored-motive-system-is", name: "Armored Motive System", techBase: "inner-sphere", tons: "armored-motive-is", availability: [{ from: 3071 }], units: ["vehicle"] },
-      { id: "armored-motive-system-clan", name: "Armored Motive System", techBase: "clan", tons: "armored-motive-clan", availability: [{ from: 3057 }], units: ["vehicle"] },
+      // The armored motive system is named by TO:AUE p. 87 as an item that cannot be a pod, and p. 94 says it cannot be pod-mounted (read against the page images), so it is a base part only.
+      { id: "armored-motive-system-is", pod: false, podCite: { book: TO, page: 87 }, name: "Armored Motive System", techBase: "inner-sphere", tons: "armored-motive-is", availability: [{ from: 3071 }], units: ["vehicle"] },
+      { id: "armored-motive-system-clan", pod: false, podCite: { book: TO, page: 87 }, name: "Armored Motive System", techBase: "clan", tons: "armored-motive-clan", availability: [{ from: 3057 }], units: ["vehicle"] },
     ],
   },
   {

@@ -2,8 +2,8 @@
 // (for Undo and Redo), derives everything else from the current record, and hands each panel what it shows and an
 // `onEdit(change)` callback. Every edit goes through `editRecord`.
 import { editionName } from "../data/editions";
-import { baseOf, gameBase, gameOfPath, listsOpen, RULESETS, rulesetOf } from "../data/rulesets";
-import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { asksLevels, baseOf, gameBase, gameOfPath, listsOpen, namesEras, RULESETS, rulesetOf } from "../data/rulesets";
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ChangeEvent, CSSProperties, ReactNode } from "react";
 import { Link, useBlocker, useLocation, useNavigate, useSearchParams } from "react-router";
 import { ARMOR, STRUCTURE_TYPES } from "../data/chassis";
@@ -19,17 +19,15 @@ import type { PartKind } from "../rules/availability";
 import { frankenMechOffered, heatSinkMixAllowed, heatSinkMixPossible, levelOfRecord, levelRow, techBaseChoices, withLevel } from "../rules/levels";
 import {
   BASE,
-  applyBaseEdit,
-  applyConfigurationEdit,
-  defaultFixedMounts,
+  mechOmni,
   omniChassisFindings,
   primaryOf,
   resolveBase,
   resolveConfiguration,
-  splitRecord,
 } from "../rules/omni";
 import type { OmniChassis } from "../rules/omni";
-import { BaseBreaks, CompareView, ConfigurationBar, OMNI_PANEL_ID, PodSpacePanel, omniTabId } from "./editor/OmniBar";
+import { applyEditToDoc } from "../rules/omni-core";
+import { BaseBreaks, CompareView, ConfigurationBar, MECH_COMPARE, OMNI_PANEL_ID, PodSpacePanel, mechCompareNote, omniTabId } from "./editor/OmniBar";
 import type { OnChassis } from "./editor/OmniBar";
 import { eraLabel } from "../data/editions";
 import { eraChoice, eraList, useEraRoom } from "./eraChoice";
@@ -39,7 +37,12 @@ import type { EraRow } from "../data/editions";
 import LevelSelect from "./editor/LevelSelect";
 import TypeSelect from "./editor/TypeSelect";
 import ArmorPanel from "./editor/ArmorPanel";
+import LevelThreePanel from "./editor/LevelThreePanel";
+import CopyEdition from "./editor/CopyEdition";
+import { importNotes, notesTitleOf } from "./editor/copyNotes";
 import LeaveConfirm from "./editor/LeaveConfirm";
+import { copyChassisToEdition, copyState, copyToEdition } from "../rules/copy-edition";
+import type { Lack } from "../rules/copy-edition";
 import CalculatorPanel from "./editor/CalculatorPanel";
 import { inferredWeight } from "./editor/gothicNotes";
 import FindingsPanel from "./editor/FindingsPanel";
@@ -324,7 +327,7 @@ export function syncArmorMounts(draft: MechRecord): void {
   }
   const wanted = new Map<LocationCode, number>();
   for (const loc of config ? (Object.keys(config.size) as LocationCode[]) : []) {
-    const n = patchworkSlotsFor(armorTypeAt(draft, loc)) ?? 0;
+    const n = patchworkSlotsFor(armorTypeAt(draft, loc), draft.editionId) ?? 0;
     if (n > 0) wanted.set(loc, n);
   }
   const have = new Map<LocationCode, number>();
@@ -639,6 +642,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
   const refocus = useRef<string | undefined>(undefined);
   const [pictureFailed, setPictureFailed] = useState(false);
   const [weightOpen, setWeightOpen] = useState(false);
+  const [copying, setCopying] = useState(false);
   const doc = history.present;
   const chassis = isChassis(doc) ? doc : undefined;
   // The record the page shows: the plain 'Mech, or the selected configuration (or the base) resolved from the chassis.
@@ -656,9 +660,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
 
   /** Applies a change to what is shown: to the plain record, or written back into the base or the selected configuration. */
   const applyTo = (d: Doc, change: Change): Doc => {
-    if (!isChassis(d)) return editRecord(d, change);
-    const edited = editRecord(resolveConfiguration(d, activeId) ?? resolveBase(d), change);
-    return activeId === BASE ? applyBaseEdit(d, edited, catalog) : applyConfigurationEdit(d, activeId, edited);
+    return applyEditToDoc(mechOmni, d, activeId, (r) => editRecord(r, change), catalog);
   };
   const push = (h: History, next: Doc, field?: string): History => {
     if (sameRecord(next, h.present)) return h; // nothing changed: no step, and no run of edits begins
@@ -713,17 +715,12 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
    * the like) goes to the base; the weapons, ammunition and other equipment are the Prime's pods. Saved at once, under the same id. */
   const makeOmni = async () => {
     if (isChassis(doc)) return;
-    const rules = mechTypeOf({ unitType: "omnimech" }).omni;
-    const body = configurationOf(doc.configuration);
-    if (mechTypeOf(doc).industrial) {
-      setProblem("An IndustrialMech cannot be built as an OmniMech (TechManual p. 64).");
+    const allowed = mechOmni.allowed(doc);
+    if (!allowed.ok) {
+      setProblem(`${allowed.why}${allowed.cite ? ` (${allowed.cite.book} p. ${String(allowed.cite.page)})` : ""}.`);
       return;
     }
-    if (rules && !rules.bodies.includes(doc.configuration)) {
-      setProblem(`${body ? `A ${body.name}` : `A ${doc.configuration} 'Mech`} cannot be built as an OmniMech.`);
-      return;
-    }
-    const next = splitRecord({ ...doc, unitType: "omnimech" }, defaultFixedMounts(doc, catalog));
+    const next = mechOmni.split(doc, mechOmni.defaultFixed(doc, catalog), () => crypto.randomUUID(), catalog);
     try {
       await storage.convertToOmni(next);
     } catch {
@@ -735,6 +732,32 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
     setSavedDoc(next);
     setSelected(next.primaryId);
     setStatus("Made an OmniMech: the parts that stay in every configuration are the base, and the weapons and other equipment are the Prime's pods.");
+  };
+
+  /** What another edition lacks of this unit (an OmniMech chassis as a whole), and the copy under it, saved and opened. */
+  const copyLacks = useCallback((target: string) => (isChassis(doc) ? copyChassisToEdition(doc, target, catalog).lacks : copyToEdition(doc, target, catalog).lacks), [doc, catalog]);
+  const copyTo = async (target: string) => {
+    setCopying(false);
+    let id: string;
+    let lacks: Lack[];
+    try {
+      if (isChassis(doc)) {
+        const { chassis: made, lacks: missing } = copyChassisToEdition(doc, target, catalog);
+        id = made.id;
+        lacks = missing;
+        await storage.saveOmni(made);
+      } else {
+        const { record: made, lacks: missing } = copyToEdition(doc, target, catalog);
+        id = made.id;
+        lacks = missing;
+        await storage.save(made);
+      }
+    } catch {
+      setProblem(STORAGE_WRITE_FAILED);
+      return;
+    }
+    // The new editor opens with a note that it is a copy and what the other edition lacks, as an import opens with its notes.
+    void navigate(`${gameBase(record)}/editor?id=${encodeURIComponent(id)}`, { state: copyState(record.editionId, target, lacks) });
   };
 
   const layout = useMemo(() => safeLayout(record, catalog), [record, catalog]);
@@ -779,7 +802,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
   const source = record.source;
   const figures = source
     ? [
-        source.values.battleValue !== undefined && `Battle Value ${source.values.battleValue}`,
+        source.values.battleValue !== undefined && `BV2 ${source.values.battleValue}`,
         source.values.cost !== undefined && `cost ${source.values.cost} C-bills`,
         source.values.rulesLevel !== undefined && `rules level ${source.values.rulesLevel}`,
         source.values.era !== undefined && `era ${source.values.era}`,
@@ -797,14 +820,23 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
   // Items whose weight we worked out because no book prints it (the Light Blazer), each named once for the weight list.
   const inferredWeights = gothic ? [...new Set(record.mounts.flatMap((m) => { const row = m.equipmentId ? catalog.rowFor(m.equipmentId, record.editionId) : undefined; const why = row && inferredWeight(row); return row && why ? [`${row.name}: ${why}`] : []; }))] : [];
   const mark = (path: string) => changed.has(path);
-  const notes = importNotes(useLocation().state);
+  const routedState = useLocation().state;
+  const notes = importNotes(routedState);
+  const notesTitle = notesTitleOf(routedState);
   // Once a 'Mech opened for review is saved, its address names it, so a reload finds it.
   const savedId = unsaved && savedDoc !== undefined && !isChassis(savedDoc) ? savedDoc.id : undefined;
   useEffect(() => {
-    if (savedId !== undefined) void navigate(`${base}/editor?id=${encodeURIComponent(savedId)}`, { replace: true, state: { notes, saved: true } });
+    if (savedId !== undefined) void navigate(`${base}/editor?id=${encodeURIComponent(savedId)}`, { replace: true, state: { notes, notesTitle, saved: true } });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [savedId]);
   const notesId = useId();
+  const copyHintId = useId();
+  // A copy opens at its heading, so a screen reader starts on the copy and not on the button that made it.
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  const cameFromCopy = (routedState as { copied?: unknown } | null)?.copied === true;
+  useEffect(() => {
+    if (cameFromCopy) headingRef.current?.focus();
+  }, [cameFromCopy]);
   const showMordel = !pictureFailed && mordelPicture(record.imageUrl);
   const showPicture = record.picture !== undefined || showMordel;
   const choosePicture = async (event: ChangeEvent<HTMLInputElement>) => {
@@ -840,7 +872,9 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
           <Link className="bt-back" to={`${base}/home`}>
             <span aria-hidden="true">&larr; </span>Your 'Mechs
           </Link>
-          <h1 tabIndex={-1}>{title || "Unnamed 'Mech"}</h1>
+          <h1 ref={headingRef} tabIndex={-1}>
+            {title || "Unnamed 'Mech"}
+          </h1>
           <p className="bt-hint">Built under: {editionName(record.editionId)}</p>
           {!gothic && (
             <p>
@@ -880,6 +914,25 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
             >
               Export this configuration
             </button>
+          )}
+          {/* Copies what is saved, so it waits for Save: the copy opens in its own editor. Gothic has one edition, so it has nowhere to copy to. */}
+          {!gothic && (
+            <button
+              type="button"
+              className="bt-button bt-button--secondary"
+              disabled={dirty}
+              aria-describedby={dirty ? copyHintId : undefined}
+              onClick={() => {
+                setCopying(true);
+              }}
+            >
+              Copy to another edition
+            </button>
+          )}
+          {!gothic && dirty && (
+            <span id={copyHintId} className="sr-visually-hidden">
+              Save first: the copy is made from what is saved
+            </span>
           )}
           {/* A navigation: leaving with unsaved changes asks first, and the sheet shows what is saved. */}
           <Link className="bt-button bt-button--secondary" to={`${base}/sheet?id=${encodeURIComponent(chassis ? chassis.id : record.id)}${chassis ? `&c=${encodeURIComponent(activeId)}` : ""}`}>
@@ -926,7 +979,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
         {dirty && <p className="bt-hint">{savedDoc === undefined ? "This 'Mech is not saved yet. Review it, then press Save." : "You have changes that are not saved."}</p>}
         {notes.length > 0 && (
           <details className="bt-notes" aria-labelledby={notesId}>
-            <summary id={notesId}>Import notes</summary>
+            <summary id={notesId}>{notesTitle}</summary>
             <ul>
               {notes.map((note, index) => (
                 <li key={index}>{note}</li>
@@ -938,9 +991,9 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
 
       {chassis && (
         <div className="bt-editor__omni">
-          <ConfigurationBar chassis={chassis} selected={activeId} onSelect={setSelected} onChassis={editChassis} comparing={comparing} onCompare={setComparing} />
-          {savedDoc !== undefined && isChassis(savedDoc) && <BaseBreaks saved={savedDoc} chassis={chassis} catalog={catalog} />}
-          {comparing && <CompareView chassis={chassis} catalog={catalog} />}
+          <ConfigurationBar chassis={chassis} label={mechOmni.label} selected={activeId} onSelect={setSelected} onChassis={editChassis} comparing={comparing} onCompare={setComparing} />
+          {savedDoc !== undefined && isChassis(savedDoc) && <BaseBreaks family={mechOmni} before={savedDoc} after={chassis} catalog={catalog} />}
+          {comparing && <CompareView family={mechOmni} chassis={chassis} columns={MECH_COMPARE} note={mechCompareNote(chassis.editionId)} catalog={catalog} />}
           <PodSpacePanel chassis={chassis} record={record} catalog={catalog} onEditBase={() => { setSelected(BASE); }} />
         </div>
       )}
@@ -948,7 +1001,8 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
       <div className="bt-editor__side">
         <FindingsPanel findings={findings} targetOf={targetOf} onChoose={focusTarget} />
         {/* The Gothic books name no Official mark and no tournament check, so Gothic records show neither (hide, do not mark). */}
-        {!gothic && <CompliancePanel compliance={compliance} targetOf={targetOf} onChoose={focusTarget} />}
+        {/* An edition whose book marks no levels has no Standard to verify against and no year to date the items by: the tournament check is of the current editions. */}
+        {!gothic && asksLevels(ruleset) && namesEras(ruleset) && <CompliancePanel compliance={compliance} targetOf={targetOf} onChoose={focusTarget} />}
         <CalculatorPanel record={record} catalog={catalog} />
       </div>
 
@@ -1031,6 +1085,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
                 </label>
               )}
               <LevelSelect record={record} ruleset={ruleset} onChange={(level) => { edit((d) => void (d.rulesLevel = level)); }} />
+              {namesEras(ruleset) && (
               <div className="bt-grid__wide bt-yearera">
               <NumberField
                 id="field-year"
@@ -1063,6 +1118,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
               />
               )}
               </div>
+              )}
               <SelectField
                 id="field-configuration"
                 label="Configuration"
@@ -1190,7 +1246,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
 
           <section className="bt-panel">
             <details className="bt-notes">
-              <summary>Readout</summary>
+              <summary>Readout: the unit&apos;s written description</summary>
               {NOTE_FIELDS.map(({ key, label }) => (
                 <AreaField
                   key={key}
@@ -1223,6 +1279,8 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
           readOnly={fixedHere}
         />
 
+        <LevelThreePanel record={record} catalog={catalog} onEdit={edit} readOnly={fixedHere} />
+
         <SlotsPanel
           key={panelKey}
           record={record}
@@ -1236,12 +1294,21 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
         />
       </div>
 
+      {copying && (
+        <CopyEdition
+          name={chassis ? chassis.name.chassis || "this OmniMech" : title || "this 'Mech"}
+          editionId={record.editionId}
+          family={chassis ? "omnimech" : mechTypeOf(record).id}
+          lacksFor={copyLacks}
+          onCopy={(target) => {
+            void copyTo(target);
+          }}
+          onClose={() => {
+            setCopying(false);
+          }}
+        />
+      )}
       {blocker.state === "blocked" && <LeaveConfirm proceed={blocker.proceed} reset={blocker.reset} />}
     </div>
   );
-}
-
-function importNotes(state: unknown): string[] {
-  const notes = typeof state === "object" && state !== null && "notes" in state ? (state as { notes: unknown }).notes : undefined;
-  return Array.isArray(notes) ? notes.filter((n): n is string => typeof n === "string") : [];
 }
