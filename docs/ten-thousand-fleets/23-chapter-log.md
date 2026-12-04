@@ -5360,3 +5360,72 @@ furniture, and the dramatis personae's annotations — "Moving on from training 
 "Second year tech student. New student leader of Cassie's tech crew. Knows a bit of Greek mythology too, it turns
 out.", "Bribable with alcohol.", "Acquiring chronic health problems from the stress induced by his students.",
 "Student-leader of Arc's tech crew. Stalking her friends online all summer." 
+
+## Chapter 109 — The Hunted
+
+9 September 2848, the fields south of San Teodoro, Vidako — the test ch. 108 briefed. Arc walks in knowing he is
+outnumbered and out-sensored, and that the order was not to win but to survive: "We weren't told to win. Only to
+survive." So he assumes the ambush before he meets it. He cuts south off the trail earlier years' tests used, loops
+west until he is due south of the waypoint, and does the arithmetic out loud — four shoulder light lasers good to
+nine kilometres, a Janissary's sensors reading five kilometres through foliage against an Outrider's eight or nine,
+and a jet burn that would need eighty-six kilometres an hour for five minutes and forty-three seconds to cover four
+kilometres, which his fuel will not pay for. What he finds instead is a two-metre streambed, and he crouches the
+machine into it and shuffles.
+
+**The ambush.** It comes at 7.9 kilometres: three lines of light off the hill, one wide, an Outrider's green
+shoulder laser across his torso and a handheld rifle's cerulean bar into his left arm. **Christina Fortin** follows
+her own lasers down the slope on an open channel with a grudge to settle and dies for it — his three remaining
+lasers and a three-round burst of armour-piercing 30 mm take down her camouflage, melt the gun on her shoulder and
+blow the leg off below the knee, and then the plasma accelerator, "completely simulated, down to the visuals", cracks
+the cockpit and shuts her machine down for the rest of the test. Iceni: "Enemy eliminated."
+
+**The squad.** It introduces itself over the comms. **Britta Lange**, Cadet First Class, normally a Kestrel, was
+stationed on Chel in Radecki's wing and is bound for Pinnacle Station — she delayed the trip to watch this, and says
+Fletcher "was a shifty bastard" whose two goons "practically elbowed me out of my own quarters" and that she
+"enjoyed watching" Arc beat him. **Nadarajah**, second class, from Zurah V, tried to talk Vijay into joining and
+could not. **Sophie Aorangi**, first class, keeps him on sensors and calls him a little rabbit. She is the one who
+stays with him: he climbs a cliff in jet-assisted leaps with the drop pack nearly dry, drops back past her as she
+follows, cuts her laser rifle in half with a plasma saber, then lands, detaches the pack and feels the machine come
+alive without it. The chapter ends with him setting out to tag the waypoint "so Libby can't yell at us". The verdict
+is not on the page; the only statement that he passed is the cast list's "Officially cleared to pilot Janissaries,
+now."
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The waypoint's landmark** | A ninety-metre tree on a rise; the no-instruments rule | `12-` §6 |
+| **Arc's route** | Off the trail, round to due south, down a streambed | `12-` §6 |
+| **The sensor ranges** | Five kilometres for a Janissary, eight or nine for an Outrider | `19-` §4 |
+| **The four light lasers** | Two to either shoulder, nine kilometres | `07-` §2, new row |
+| **The 30 mm rotary** | Armour-piercing toggle, three-round burst, paint shells | `07-` §2 |
+| **The plasma accelerator** | Not fired at all; the effect simulated | `07-` §2 |
+| **Training mode** | Paint, shutdowns, and the feed edited twice | `20-` §3 |
+| **The drop pack** | Cut loose, and the machine's response without it | `07-` §2 |
+| **Fortin's grudge** | Open channel, solo attack, and the kill | `22-` |
+| **Lange's account of Radecki** | "A shifty bastard", and the elbowing | `22-`, `11-` §10 |
+| **Aorangi** | First class, Outrider, "little rabbit" | `22-`, new row |
+| **Nadarajah** | Second class, and Vijay's refusal | `22-` |
+| **Vidako's orchards** | Black-leaved apples under sprinklers and rainbows | `11-` §2 |
+| **The hunters' count** | Four machines where ch. 108 promised five | `12-` §8, new |
+
+**Matched already, and left alone.** The waypoint as an instrument-free landmark is the principle behind the Tyro
+trial's buoys (`12-` §6, chs. 36–38) applied to a course with no buoys; sensors degraded by canopy and lost in a
+ravine (`19-` §4, ch. 36); the drop pack's weight felt through the machine (`07-` §2, chs. 62, 76, 100); the plasma
+accelerator as a shoulder mount too dangerous to fire in practice (`07-` §2, chs. 55, 113); the Janissary at
+fifty-five tonnes and twenty-two metres (`12-` §6, ch. 108); Fortin's Outrider and its camouflage draining a battery
+in minutes (`07-` §2, ch. 40); the trial's one-hour clock and five-strong brief (`12-` §6, ch. 108); Radecki's wing
+on Chel and the question of Lange's loyalty (`12-` §6, `11-` §10, ch. 77).
+
+**Open, filed where the docs keep them.** How many hunters there were, now that ch. 108 says five and ch. 109 shows
+four (`12-` §8, new). Whether Britta Lange is a spy, with her own account of the wing now on the page (`11-` §10,
+carried, updated). Whether Cui Jia stays (`12-` §8, carried). Whether the Janissary's autocannon is the 20 mm
+revolving mount or the 30 mm rotary (`07-` §9, carried). What Milla caught (`11-` §10, carried). Who Terra sends, and
+whether Cassie goes (`11-` §10, carried).
+
+**Not added.** The author's note (Patreon at chapter 129, the Discord, the mech-stat link, the goal-setting
+conference and the end of volume three), the advertisement, the page furniture, and the dramatis personae's
+annotations — "Officially cleared to pilot Janissaries, now. AI: Iceni", "Pilots a Kestrel, normally, thought not in
+this scene", "Did not, in fact, get satisfaction in this chapter", "Pilots a Kestrel, though again, not in this
+scene. 100% correct it would have been more fun with Vijay instead of Christina", "Did not fall!" — nor the list's
+"thought" for "though", or the doubled hyphen after Aorangi's name.

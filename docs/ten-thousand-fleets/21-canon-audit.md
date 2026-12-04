@@ -3966,3 +3966,117 @@ Kestrels, because the refit is too expensive and the fuel production is too smal
 19. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
 
 20. Whether Cassie's room moved — `12-` §8 (carried).
+
+## 85. Chapter 109 (The Hunted), checked
+
+**What the chapter adds.** The test performed, and a pilot winning it by refusing the shape of it. Ch. 108's brief
+offered a waypoint and an hour; ch. 109 has Arc treat the waypoint as the trap and the hour as the only requirement,
+which is the first time the serial shows a qualification being passed on judgement rather than on score. It also
+gives the hunted side's arithmetic — sensor ranges, weapon reach, fuel for a burn — and the hunter squad as people
+rather than a threat, with a first-class cadet leading four machines that are not the ones they usually fly.
+
+**Where each claim sits.**
+
+1. **The run and its geography** (`12-` §6, appended to the Janissary qualification row). The ninety-metre tree, the
+   no-instruments rule for waypoints, Arc's off-trail loop and the streambed. The row keeps the result honest: the
+   chapter ends before the waypoint is tagged.
+
+2. **The squad, and its count** (`12-` §6; `12-` §8, new open item). Four machines met, against five briefed, filed
+   as a split rather than a correction.
+
+3. **The weapons** (`07-` §2). A new row for the four shoulder light lasers and their nine kilometres; the 30 mm
+   rotary's armour-piercing burst and paint shells; the plasma accelerator's wholly simulated effect; the drop pack's
+   weight felt again; the adaptive camouflage's limits at speed.
+
+4. **Training mode** (`20-` §3, new row). How a live test is adjudicated: paint, low-power lasers, shutdowns, and a
+   feed edited twice so the pilot sees the paint before the damage.
+
+5. **The AIs** (`19-` §4). The five-kilometre figure against an Outrider's eight or nine, and the map fusion with
+   satellite imagery and ground-level reference photographs.
+
+6. **The people** (`22-`). Fortin's grudge and her class, Lange's first scene and her account of Radecki's wing,
+   Nadarajah's introduction, and the new row for Aorangi, which the cast had not carried at all.
+
+7. **The country** (`11-` §2). Vidako's black-leaved apple orchards under industrial sprinklers, and the field left
+   empty for the intake.
+
+**What the sweep checked and corrected.**
+
+1. **The hunters are five in ch. 108 and four here.** Ch. 108 promises "an entire squad of upperclassmen" and "All five of your
+   mechs" put into training mode; ch. 109 has four machines introduce themselves and Arc speak of cutting "his odds down from
+   four-to-one, to three". The count is recorded as a split: the four named hunters are canon, the fifth's absence is
+   not explained, and `12-` §8 carries the question.
+
+2. **The burn arithmetic does not close.** Arc puts the problem as covering "four kilometers as quickly as possible"
+   and answers "just under eight-six kilometers an hour… That's five minutes and forty-three seconds". Four
+   kilometres at eighty-six is two minutes forty-seven; five minutes forty-three is four kilometres at about
+   forty-two, or eight at eighty-six. The chapter's own figure is recorded as stated and no rule is built on it; the
+   conclusion Arc draws from it — that he cannot burn that long — stands whatever the divisor.
+
+3. **"Eight-six" is a capture typo for eighty-six,** and the log and the audit write the number the meaning gives.
+   Nothing else in the chapter depends on it.
+
+4. **The cast list's classes are adopted only where the prose agrees.** It calls Fortin a **second class** cadet,
+   which fits: she was a third class in Arc's first year, a year ahead of him, and ch. 109 therefore has her second
+   class now. Lange and Aorangi are first class, Nadarajah second, all three consistent with the wing on Chel and the
+   flight from Zurah. The annotations attached to those names are not record.
+
+5. **"Quad-linked" is four tubes.** The prose calls the fit "quad-linked light lasers mounted two to either
+   shoulder" and then counts them separately — "one of his four shoulder-mounted lasers grayed out", "his three
+   remaining lasers" — so the record says four, two per shoulder, and does not invent a linked-fire rule.
+
+6. **The waypoint is a landmark, not a buoy.** The Tyro trial's waypoints light up on the pilot's sensors (chs.
+   36–38); this one is a tree chosen so it can be found "without access to any instruments in an emergency". Both
+   are the academy's practice and neither contradicts the other: the difference is the course, not the rule.
+
+7. **The hunter machines are not the hunters' own.** Lange and Nadarajah both normally fly Kestrels, and the squad
+   fields a Janissary and a Tyro. That is an inference from the prose and the cast list rather than a statement on
+   the page, and it is recorded as the reading that explains the mismatch, not as canon.
+
+8. **The result comes from the cast list.** The prose stops with Arc heading for the waypoint. The list's
+   "Officially cleared to pilot Janissaries, now" is the only statement that he passed, and it is attributed where it
+   is used, the same way Diane Jensen's surname was in `## 84.`.
+
+**Open, and where it now lives.**
+
+1. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (new).
+
+2. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+3. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+4. Whether Cui Jia stays — `12-` §8 (carried, advanced).
+
+5. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+6. What Milla Cieszyński caught, now that it appears contagious — `11-` §10 (carried, updated).
+
+7. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+8. Whether Britta Lange is an imperial spy — `11-` §10 (carried, updated).
+
+9. Whose navy fields a Riptide — `06-` §8 (carried).
+
+10. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+11. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+12. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+13. How many Culverin pilots exist — `07-` §9 (carried).
+
+14. Why Amity Vogel went back to K2-155d — `11-` §10 (carried).
+
+15. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+16. Who flies Lady Ren, and for whom — `12-` §8 (carried).
+
+17. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+18. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+19. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+20. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+21. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
