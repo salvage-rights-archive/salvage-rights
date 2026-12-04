@@ -5165,7 +5165,7 @@ first to say out loud that C'rise is the test case for every LeShaii pilot after
 ## 97. Chapter 121 (The Fourth Body), checked
 
 **What the chapter adds.** The gravity-sensor test and the fourth body it finds: a mass of about ninety kilograms
-whose head Jessica reads as a Protoceratops's, invisible to the eye, which notices the scan and answers with a gravity wave that opens the
+whose head Jessica reads as a Protoceratops's, invisible to the eye, which Emonstone asks whether it noticed before the gravity wave opens the
 infirmary from the third subbasement to the roof. It also puts Jessica's guard work on the page — the substitution
 that sends Karisa out with Cassie, the Aachen Bionics suit, Team Redoubt — and kills Technician Aviz.
 
@@ -5175,7 +5175,7 @@ that sends Karisa out with Cassie, the Aachen Bionics suit, Team Redoubt — and
    missiles, one working reactor, stripped armament, a classroom.
 
 2. **The substitution and Cassie's patrol** (`12-` §3, `22-` Karisa and Jessica). Libby's approval, Flopsy, the
-   sealed file for Lyra, and the reason both Cassie and Arc are sent off campus.
+   sealed file for Lyra, and the reason she wants both Cassie and Arc away from campus.
 
 3. **Team Redoubt** (`12-` §4, `22-` Eshika and Kaia). "Celestial has left San Teodoro", the fallback point, and
    the guards and marines outside the infirmary.
@@ -5199,7 +5199,7 @@ that sends Karisa out with Cassie, the Aachen Bionics suit, Team Redoubt — and
 
 1. **`06-` §3 said the entity was "invisible to sensors".** Ch. 121's grav sensor detects a mass of about ninety
    kilograms, and the chapter is named for the body; the line now says it is invisible to the eye and ordinary
-   sensors, and that a gravitic sensor finds it and is noticed in turn.
+   sensors, and that a gravitic sensor finds it, with Emonstone asking whether it noticed.
 
 2. **`11-` §10 said the *Ollie* had no full name or class.** Ch. 121 gives the *ISS Olybrius*, an eight-thousand-ton
    frigate; the open bullet is removed, `12-` §5 and §6 carry the particulars, and `12-` §8's spelling question is
@@ -5279,11 +5279,17 @@ that sends Karisa out with Cassie, the Aachen Bionics suit, Team Redoubt — and
 24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8
     (carried).
 
-25. Where the three patients and the fourth body went after the gravity wave — `11-` §10 (new).
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
 
-26. Whether Jessica Morrow survived, and what became of Doctor Seung and Chief Jastrow — `11-` §10 (new).
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
 
-27. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (new).
+27. Whether Lynn Clarke becomes Cassie's fourth — `12-` §8 (carried from §96).
+
+28. Where the three patients and the fourth body went after the gravity wave — `11-` §10 (new).
+
+29. Whether Jessica Morrow survived, and what became of Doctor Seung and Chief Jastrow — `11-` §10 (new).
+
+30. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (new).
 
 ## 98. Chapter 122 (Old Crook Tooth), checked
 
