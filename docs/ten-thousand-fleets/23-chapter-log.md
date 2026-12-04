@@ -7698,3 +7698,69 @@ rotating-ring research, the rodeo photography, and the Thanksgiving schedule), t
 reading-progress prompt. The cast annotations ("I can do this, I can do this...", "He's totally sleeping in my bed.",
 "::Dies::", "Such a mech geek.", "Would very much prefer his daughter be in the imperial guard...", "Expects the
 boyfriend to break.", "Conspires with Pika's mother occasionally.") are left with the dramatis personae.
+
+## Chapter 138 — Cognac
+
+**The morning.** Arc is dressed and working out of his battered suitcase in Cassie's room when she comes out of
+the shower. She invites him to take up her father's offer of the study; he would rather sit in her front room and
+do remote work, and says her shower is the most ridiculous thing he has ever experienced. Cassie sends him and
+Iceni a map, warns that Uncle Jack will probably be there, and starts trying on dresses with her mother and C'rise.
+Arc leaves before the fitting begins.
+
+**The corridor.** An imperial guard offers directions; Iceni lays a blue route across Arc's vision but cannot map
+the imperial estate beyond what Lyra sends, because she lacks the permissions. Empress Cordelia comes around the
+corner with C'rise and Isla and a train of staff carrying garment bags and shoeboxes. Arc, out of uniform, is told
+to bow. Cordelia asks whether her daughter is decent, sees the damp spot on Arc's shirt, and sends everyone else on
+ahead for a private word.
+
+**The warning.** Cordelia says she knows Arc and Cassie are sleeping together and wants it kept discreet enough not
+to sabotage Cassie's prospects. She invokes the **Obligation of Espousal**: the emperor must approve a marriage.
+Arc says they are not thinking about a wedding; Cordelia answers that he does not know her daughter as well as he
+thinks, because Cassie has had political calculus drilled into her since childhood. A royal child is a bargaining
+chip. Isla, she says, brings the Emonstone duchy and its influence over the senators from Proxima Virginis. Arc
+brings no wealth and no connections, and love is not enough. The war will grow less popular as the deaths mount;
+Cordelia needs a **power block** to keep the Senate from cutting the throne's legs out. She does not need another
+courtier. She needs a war hero: not merely an ace, but the face of the war, a man the emperor can send to rally a
+planet. Until then, Arc should try not to make the situation worse.
+
+**The study.** The guard outside the emperor's study opens the door for Arc. Inside are a massive carved-wood desk,
+dark panelling, no window, and aquarium tanks and two glass pillar tanks full of fish. Altair is collapsed into a
+chair with a snifter; Admiral Jack Nakagami sits at his right, tunic open; a Torean with a black-and-white feather
+crest stands by a tank; Senator An'cet sits with water and ice. Jack waves off titles; Altair offers the
+cognac and Arc pours himself a glass. Jack says this is the crew Altair calls in to escape the bowing.
+An'cet explains that LeShaii cannot tolerate alcohol and that humans recreationally poison themselves;
+Jack says it says they have balls. Altair says Jack is running "my damned fleet"; Jack answers that
+Altair is lucky he is.
+
+**The war.** Altair asks for Arc's thoughts. Arc gives them: Nakagami was at Shaii'veth personally as of August;
+Rear Admiral Void Skimmer lost his flagship and most of his carrier group at Bian; Rear Admiral Masarik lost a
+destroyer at Tau Ceti; the rumor is genetic treatments to recruit half a million new marines. None of it looks like
+victory or a push back to the front. Nakagami says he went to see for himself, and that reading reports behind a
+desk produces a fog worse than the fog of war — the fog of politics and distance. The front, he says, is fucked.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Cordelia's warning** | Obligation of Espousal, bargaining chip, hero demand | `11-`, `22-` |
+| **The study** | Carved desk, fish tanks, Jack, An'cet, Torean guest | `11-`, `22-` |
+| **The war** | Bian, Tau Ceti, marine expansion, no victory | `12-`, `22-` |
+| **Isla's value** | Proxima Virginis support and Senate influence | `11-`, `22-` |
+| **The fleet** | "my damned fleet" | `12-` |
+| **The morning** | Map, Uncle Jack, dress fitting | `22-` |
+| **The alcohol** | LeShaii water, human cognac | `07-`, `22-` |
+
+**Matched already, and left alone.** The alcohol rule (`07-`) and the coral fish (`13-`) already carried ch. 138.
+Proxima Virginis (`11-`) and the imperial house (`11-`) already had the chapter in their source lists. The
+Imperial Fleet (`12-`) already did too. The emperor's study is new to `11-`, and the cast rows needed the scene.
+
+**Open, filed where the docs keep them.** No numbered item closes and none advances. The 44-item list is carried
+unchanged.
+
+**Not added.** The author's note (Patreon chapter 158, the new subscribers, the Discord, the mech-stat link, *The
+Departed*, Martin Sheen's Boston accent, the Lorca quote and the holiday schedule), the advertisement and the
+reading-progress prompt. The unnamed Torean guest is recorded in the log but gets no cast row; the chapter gives
+him no name. The cast annotations ("Playing dress up off screen...", "In his man-cave.", "DRUNK PSYCHER WAHOO!",
+"I'm holding out for a hero...", "Confirmed lifelong bachelor.", "Drafted into being a sort of lady-in-waiting.",
+"Passing telepathic notes in class.", "The jerk who never bothers to introduce himself.") are left with the
+dramatis personae.
