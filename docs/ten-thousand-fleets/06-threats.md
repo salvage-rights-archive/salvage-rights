@@ -199,7 +199,7 @@ trying to rescue".
 
 ## 3. The entity under Mount Tlāloqueh
 
-The story's horror, and the one enemy that cannot be fought with guns. Ch. 124 is where the name enters the pursuit: **Mount Tlāloqueh**, three thousand metres and the highest point in the local range, is the destination Cassie infers for Vogel and the two stolen Tyros; the chapter puts no entity on the page.
+The story's horror, and the one enemy that ordinary guns cannot touch. Ch. 124 is where the name enters the pursuit: **Mount Tlāloqueh**, three thousand metres and the highest point in the local range, is the destination Cassie infers for Vogel and the two stolen Tyros; the chapter puts no entity on the page.
 
 - It is **old** — the mind C'rise touches feels like a teacher, steady and experienced, not a beast (ch. 130).
 - It has **gravity technology** far beyond the Imperium's, enough to hold a mech off the ground and drop it
@@ -221,10 +221,12 @@ The story's horror, and the one enemy that cannot be fought with guns. Ch. 124 i
 
 - **Ch. 129 is the fight from orbit:** Iceni passes Lyra's working hypothesis that something is manipulating gravity to bend light around a kind of shield, and the transmitter sends an encoded gravity-pulse before the Kestrel wing destroys it. Vogel is killed in the same pass; no recipient or reply is shown.
 
+- **Ch. 130 is the mind's own history, and its death.** C'rise climbs the summit while the Kestrels' six blue bars dismantle the two Tyros, and the mind turns its full attention on her. Its memories show a high-gravity species in dark stone cities, worshipping a black idol with a great frilled head, until a fleet of many warships broke the continents and boiled the seas with mass drivers and nuclear warheads, leaving the entity alone. A human ship lands: a young Amity Vogel, clasping hands with her husband, and the entity's first clumsy attempt to touch a human mind kills him. It devises the bacteria to bridge the gap, and a decade later whispers to Vogel in her lost husband's face and voice, setting her to build a beacon to call its kind. The beacon sends its pulse before the Kestrels destroy it. C'rise survives the memory-cages, pushes her fear through the Pulsar's crystals, exhales the sacred syllable, and the psionic wave puts the summit to sleep; she then kills the mind with the psi-rifle. The grav-field drops her fifty-ton machine, and the summit is left with a scorch mark, a slagged beacon, a dead cornibus, two broken Tyros and no Vogel. C'rise opens Lady Ren to find Cassie awake.
+
 **External note (Discord, 10 June 2026):** the author counted "about seven villains" at that point, all but one already mentioned; the chapter list still supplies the identities.
 
 For the table this is not a unit. It is a scenario: a mind in a place, with a psychic attack, a gravity effect, and
-a win condition that is not "destroy the target".
+a win condition that is psychic rather than mechanical — ch. 130's psi-rifle is the exception that destroys the mind.
 
 ## 4. The Singularity and the pirates
 

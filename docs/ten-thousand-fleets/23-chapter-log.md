@@ -7155,3 +7155,92 @@ mechanics were adjusted after reader feedback), the advertisement, and the drama
 thoughts on expanding the mech program, at the beginning of this chapter. Any landing you can walk away from…",
 "Tried to give Milla the chance to surrender…", "...but I could drop an ICBM from orbit...", "So, so put upon.",
 "Only one left on the ground capable of calling the play.", "Has a broken volume."
+
+## Chapter 130 — Resonance
+
+Mount Tlāloqueh, Vidako, 11 October 2848. C'rise's point of view, from the summit just after the Kestrel pass. The
+three Kestrels are far enough away that she cannot hear them; she watches their IFF tags and six blue laser bars
+dismantle the two damaged Tyros, then climbs back up to face the mind alone. The chapter is the same morning as
+chs 128–129, from the ground and from inside the alien mind.
+
+**The summit.** C'rise's Pulsar leans into the climb as if against a headwind, the frame reflecting the effort of
+forcing her way into conflict with the mind. On the summit she finds the broken mechs, the dead cornibus and the
+cobbled mechanism around which Vogel had been working. She closes her eyes and asks who and what it is and why it
+has come. The mind turns its full attention on her; its language arrives in harsh, sibilant fragments, and she
+answers with images — Vogel, Milla's infected face, the construct.
+
+**The history in the mind.** The entity gives her a torrent of memory, more fully realized than any mind she has
+touched. A black ship with a jagged crown and broken rings hangs in space; a pulse rises from Vidako and hundreds of
+the ships warp into orbit, and the memory carries desolate loneliness, then joy at reunion and victory after a long
+struggle. The deeper memory is its home: dark stone towers under a pastel sky, squat high-gravity people worshipping
+a black idol with a great frilled head, and the entity present at the idol, receiving their adulation. Then a fleet
+of many warships breaks the continents and boils the seas with mass drivers and nuclear warheads, leaving the
+entity alone on a dead world. It sleeps fitfully, wonders how it lives without food or company, and waits.
+
+**The first humans, and Vogel.** A human ship lands among the ruins. In the memory is a young Amity Vogel, clasping
+hands with her husband. The entity tries to take control of the man, but it knows nothing about humans; its clumsy
+psychic grasp kills him instead, and the ship leaves. It devises a bacterium to prepare a human mind and bridge the
+gap, so that the next contact can be controlled. C'rise reads the rest: Vogel returns a decade later with a new
+expedition, the entity whispers to her in her lost husband's face and voice, and once it has two pawns it instructs
+them to build a beacon to call its own kind. It does not care what happens to the people it uses. C'rise asks
+whether it could simply have asked for help; it shows her the fleet that destroyed its world instead, and later
+answers her order with contempt.
+
+**The beacon and the duel.** Arc's voice comes through the speaker — "Targets eliminated. What else do you need?" —
+and C'rise tells him to get out of the way. The beacon sends its pulse before the Kestrels make another pass and
+destroy it; the entity's rage turns toward the fleeing Kestrels, then back to C'rise. She reaches for the panic she
+felt in the Snarl and pushes it through the Pulsar's crystals, and the entity shudders like the death-root colony —
+but it is older and steadier, and it rebuffs her with a memory-cage. It shows her its dead world and its worshippers,
+then tries to trap her in her own childhood on Bian, before her mother died.
+
+C'rise exhales the sacred syllable. The crystals take the note, a hum rises until it drowns everything else, and the
+memory-cage falls apart. The psionic wave spreads across the summit, soothing her friends and classmates into a deep,
+restful sleep and washing away the entity's rage, disdain, arrogance and fear. The entity stands at the foot of her
+mech, one arm raised to hold the Pulsar in a grav-field, hardly bigger than a human. C'rise points the resonating
+rifle and fires; the purple beam, flecked with blue, carries psionic force as much as light. A wordless psychic
+scream, and the mind is gone. The grav-field collapses, the fifty-ton Pulsar falls, and C'rise catches it on its
+knees.
+
+**Aftermath.** The beacon is burning slag, Vogel is gone, the cornibus lies dead beside Marlowe's Revenant Wolf, and
+both Tyros are motionless and broken. Arc calls from the lake — "Are you alright? We saw the light all the way from
+the lake" — and C'rise says she killed it. She cannot say what shape the sleepers will be in when they wake.
+Goddard takes command by default, orders recovery and first aid up the peak, says she will contact Libby, and asks
+for Sakers; Vee answers, "If there's any left functioning." C'rise walks to Lady Ren, opens the emergency access,
+and finds Cassie blinking up at her, helmet thrown aside. "Did we win?" Cassie asks. "Yes, we won," C'rise says,
+and takes her hand.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The summit after the pass** | Six blue bars dismantle the two Tyros; C'rise climbs to the mind | `06-`; `22-` |
+| **The entity's history** | Dead high-gravity world, black idol, enemy fleet, lone survivor | `06-` §3; `11-` §10 |
+| **The first human landing** | Young Amity Vogel and her husband; the entity's first touch kills him | `11-`; `22-` |
+| **The bacteria** | Devised to prepare a human mind and make control possible | `06-` §3 |
+| **The beacon** | Vogel returns a decade later; the entity uses her husband's face and voice; the signal is sent | `06-`; `11-` |
+| **The psionic duel** | Fear wave, memory-cages, the sacred syllable, the wave that puts the summit to sleep | `06-`; `22-` |
+| **The kill** | The purple psi-rifle beam destroys the mind; the grav-field drops the Pulsar | `07-`; `06-` |
+| **K2-155d** | The entity's enemy-fleet memory sits against ch. 93's self-nuclear reading | `11-` §2 |
+| **Cassie wakes** | She asks whether they won; C'rise takes her hand | `22-` |
+| **Goddard takes command** | Recovery, first aid, Libby and Sakers | `22-` |
+
+**Matched already, and left alone.** Mount Tlāloqueh as the entity's site (`11-` §2, chs 124–129); the Pulsar's
+fifty tonnes and crystal interface (`12-` §6, chs 73, 120); the psi-rifle's resonating crystals (`07-` §2, `22-`,
+ch. 112); C'rise's crash and stand-up (`22-`, chs 127–128); the entity's gravity, memory attack and psi-range
+(`06-` §3, chs 121, 127–129); Vogel's quarantine account (`22-`, ch. 111); Goddard's command (`22-`, chs 129,
+135); the Kestrel wing's pass (`12-`, ch. 129).
+
+**Open, filed where the docs keep them.** Did the beacon's signal reach the entity's own kind, and are the hundreds
+of ships it remembers coming to Vidako (`06-` §3, new)? Who destroyed its species — the cylindrical-tank aliens
+C'rise does not recognize — and why (`06-` §3, new)? What was the black crown-topped ship, and how did a mind without
+a body leave its dead world (`06-` §3, new)? What is the entity's species, and did any of its kind survive (`06-`
+§3, new)? Are the dead of K2-155d its species, and which account of their end is right (`11-` §2 and §10, new)?
+What became of Daniel Brantly, and did Vogel know what she was hearing (`11-` §10, advanced)? What happens to Milla,
+Lucy and the other sleepers when they wake (`11-` §10, advanced)? Whether Marlowe, Rain, Abioye, Vijay and Charlotte
+are all alive (`11-` §10, carried). Whether the cordon had eight 'Mechs or seven (`12-` §8, carried).
+
+**Not added.** The author's note (Patreon chapter 150, the twenty-chapter lead, the Discord, the mech-stat link,
+Veterans Day, and the three falling-action chapters before volume four), the advertisement, and the dramatis
+personae's annotations — "Idle thoughts on expanding the mech program, at the beginning of this chapter. Making a
+cameo in this chapter.", "100% recovered first due to her meditation practice w/ C'rise.", "Has boom stick.",
+"In command by default."
