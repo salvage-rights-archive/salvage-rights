@@ -8983,3 +8983,182 @@ the state of Milla's and Lucy's minds remain open. #12 and #13 are unchanged.
 43. What was the carved humanoid with the frill — is it the same being C'rise killed, and what does the frill signify? — ch. 143 shows the confiscated carving and has Intelligence call the match a best guess — `11-` §10 (new).
 
 44. What does the early end of the first semester and the remote work mean for the cadets' qualifications? — ch. 131 sets the terms; ch. 133 confirms the January return and a second ceremony, but not how the remote work or qualifications will run — `11-` §10; `12-` §8 (carried, advanced).
+
+## 120. Chapter 144 (Calico Pierce), checked
+
+**What the chapter adds.**
+
+- **The second round of treatment.** Arc has now taken the **Hyper Efficient Brain Flush** and the **Comprehensive
+  G-Force Adaptation** together. Doctor Janet Astruc, the emperor's personal geneticist, proceeded with both at once
+  during Arc's nearly three months on Auctoritas Station; Arc spends most of a week feverish and the fever breaks at
+  03:42 on 27 October. The Brain Flush is meant to cut his sleep to as little as three standard hours. Cassie explains
+  the difference between her embryonic modifications and Arc's cell-replacement course: his muscle work will hurt, and
+  the blood-vessel reinforcement will go unfelt.
+- **The IDF tournament broadcast.** The tournament announced in ch. 141 is covered as an **Interstellar Dueling
+  Federation** event. Estefanía Sandoval is the number-one ranked challenger, 5-0 since leaving fleet a year and a half
+  ago as a lieutenant and moving from a third-generation Leviathan to an older Black Harrier. Calico Pierce has been
+  champion three years and fought ten duels. The prizes are a purse over thirty million credits, fourth-generation
+  parts and an entire fourth-generation mech; the format is nine arenas, each a different environment. Kirste Fjellner
+  has committed, with footage of her win over Darius Ascania, and Pierce says she will need something other than a
+  Riptide. Sandoval dismisses Broadleaf Arms and Kotetsu Sonics as test pilots who have not fought a real battle in
+  years.
+- **The insult.** Sandoval calls the invitation to Cassie and Arc a publicity stunt and says Cassie has barely a year
+  at the academy and has never been in a real fight; she reduces the Vidako battle to "a couple of cadets" against
+  "some new predator". Cassie threatens to feed Sandoval her own mech parts through a tube. Pierce says Arc has talent but
+  Lady Ren was not a stock Janissary, no one will bring a stock machine, and Arc loses by round two.
+- **The trial and the next visit.** The interviewer corrects Pierce that Tarquin Radecki's impeachment trial has not
+  concluded and a verdict is expected by the end of the year. Cassie and Arc accept Astra Labs' invitation to Luna,
+  where the company has prototype pieces for the Kestrel's replacement.
+
+**Where each claim sits.**
+
+| Item | Where it went |
+| --- | --- |
+| The two retroviruses and Doctor Astruc | `08-`, `11-`, `19-`, `22-` |
+| The week of illness and the 27 October date | `08-`, `11-`, `19-`, `22-` |
+| Cassie's embryonic modification contrast | `08-`, `22-` |
+| The IDF and its champion and challenger | `09-`, `11-`, `22-` |
+| The nine arenas, purse and fourth-generation prizes | `09-`, `11-`, `22-` |
+| Fjellner, Ascania and the Riptide remark | `11-`, `22-` |
+| Broadleaf and Kotetsu test pilots | `09-`, `22-` |
+| The insult and Cassie's reply | `22-` |
+| Pierce on Arc and Lady Ren | `11-`, `22-` |
+| Radecki's unfinished trial | `11-`, `22-` |
+| Astra Labs on Luna | `09-`, `22-` |
+
+**What the sweep checked and corrected.**
+
+1. `08-rpg.md` still treated the Comprehensive G-Force Adaptation as a future summer promise. Ch. 144 shows it
+   administered with the Brain Flush, so the section now carries both, the week of illness and the absence of a new
+   g tolerance figure.
+2. `11-` §10 still listed "Does Arc get the G-Force Adaptation" as open. The bullet is now marked settled, with the
+   treatment's terms and the missing new rating stated.
+3. `11-`'s Shamballa row stopped at ch. 141's announcement. It now carries the ch. 144 IDF framing, the nine arenas,
+   the purse and the fourth-generation prizes.
+4. `11-`'s 'Mech duels row had no professional circuit. It now identifies the Interstellar Dueling Federation, Pierce's
+   three-year championship and Sandoval's 5-0 challenger record.
+5. `11-`'s Radecki row said the impeachment was "reaching its conclusion". Ch. 144 has the trial still open with a
+   verdict expected by the end of the year; the row now says so.
+6. `11-`'s Imperial Palace row had the suite but not the convalescence. It now records Arc's week there and the
+   grav-field meal cart.
+7. `09-manufacturers.md` had Astra Labs' standing invitation but not its acceptance. The row now records the coming
+   Luna visit and the Kestrel-replacement prototype, and the Autenrieth-Fujita, Broadleaf Arms and Kotetsu Sonics rows
+   carry their ch. 144 appearances.
+8. `19-ai-in-the-story.md` now records Iceni's monitoring, the 03:42 report and its remark about the unfelt
+   blood-vessel reinforcement.
+9. `22-cast.md` gains Doctor Janet Astruc, Calico Pierce and Estefanía Sandoval, and the existing Arc, Cassie,
+   Marlowe, Beecher, Jessica, Fjellner, Ascania, Ogden and Radecki rows carry their ch. 144 detail.
+10. Nothing is statted. The chapter gives a purse, a date, a sleep figure and a treatment duration, but no new mech
+    loadout or g tolerance number.
+
+**Open, filed where the docs keep them.** No whole item closes. #13 is carried and advanced: Pierce says Fjellner will
+need something other than a Riptide for a nine-environment tournament, an environment argument rather than a navy one.
+#27 is carried; #4 and #33 are carried; #12 is unchanged. The list remains at 44.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on
+   a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10
+   (carried, advanced).
+
+3. What became of Daniel Brantly — ch. 130's memory shows the first human landing and the entity's clumsy first
+   contact killing Vogel's husband, then its later use of his face and voice; C'rise's reading is marked — `11-` §10
+   (carried, advanced).
+
+4. What Milla Cieszyński caught, with the rash across her face — ch. 135 has her and Lucy Dwyer in medically induced comas on the *Spur Wing*, being prepared for transport off the ship; Cassie calls it a **bacterial infection**, and the cause remains open — `11-` §10 (carried, advanced).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Why were the uncommitted houses absent from Cassie's homecoming — ch. 135's reception is family and loyalists only; ch. 136 puts **Raul Cardona** in Cressida's sitting room watching the homecoming, so at least the Cardonas are with the rival court. Ch. 140 puts **Mirha Al-Jahalin** in the throne-room crowd, so the Al-Jahalins were represented, while the Kataris and Taiwos remain unexplained — `11-` §10 (carried, advanced).
+
+13. Whose navy fields a Riptide — ch. 136 confirms **Kirste Fjellner** is heir to Karelia and commands her father's ducal guard. Ch. 140 has Fjellner say she qualified with a Riptide while serving under Admiral Wai, so the Alu'kan-only rule is not absolute; ch. 144 has Calico Pierce say she will need something other than a Riptide for a nine-environment tournament, which is an environment argument rather than a navy one; Cal Madine's Alu'kan-carrier rule and the *Galerius* remain a split — `06-` §8 (carried, advanced).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8
+    (carried).
+
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
+
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
+
+27. Whether Lynn Clarke becomes Cassie's fourth — ch. 135 puts her in front with Jessica as Cassie's escort at the reception, still not joining the detail — `12-` §8 (carried, advanced).
+
+28. The full extent of Jessica Morrow's and Chief Jastrow's injuries — ch. 132 gives Jessica's headache, blurry vision, vertigo and nausea; ch. 133 has her in a wheelchair with her scalp shaved; ch. 134 has her head still bandaged but steadier on her feet; ch. 135 has the bandages off, in front with Lynn, and relieved to be back among the main body; Jastrow's left sleeve is pinned at the memorial — `11-` §10 (carried, advanced).
+
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
+
+30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 131 confirms the entity was brought
+    back from K2-155d and destroyed, but still leaves the infirmary weapon unstated — `11-` §10 (carried, advanced).
+
+31. The callsigns of Badger Two and Three — `12-` §8 (carried).
+
+32. Whether the cornibus on Mount Tlāloqueh is being controlled, and by what — ch. 128 has Marlowe kill it; ch. 130
+    finds it dead, no controller shown — `11-` §10 (carried).
+
+33. What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and whether their minds can be freed — ch. 131 confirms both are alive and in custody; ch. 135 has them in medically induced comas while what Cassie calls a bacterial infection is treated, and they are being prepared for transport off the *Spur Wing*; Marlowe says only "They're being seen to" — `11-` §10 (carried, advanced).
+
+34. Whether Amity Vogel was directing the work of her own will — ch. 130 has the entity whisper to her in her
+    husband's face and voice and instruct her; ch. 131 confirms she did not survive, but does not settle her agency —
+    `11-` §10 (carried, advanced).
+
+35. Whether the cordon on Mount Tlāloqueh had eight 'Mechs or seven, and who the third Outrider was — ch. 129 has
+    Goddard call it "two full squads of mechs down there now", which reads as eight by the four-machine standard,
+    while the named machines still come to seven — `12-` §8 (carried, advanced).
+
+36. Did the pilot Ana Va'ai hit survive, and did either stolen-Tyro pilot eject? — ch. 129 has the railgun spin the
+    Tyro and tear an arm off, and one ejection seat is seen — `11-` §10 (new).
+
+37. What happened to Charlotte Sixkiller after the scream dropped her machine — ch. 132 has Rain Makani and Abioye
+    Taiwo at the memorial, leaving Charlotte the only one of the five named in ch. 128 still unnamed — `11-` §10
+    (carried, advanced).
+
+38. Who destroyed the entity's species — the fleet of many warships and the cylindrical-tank aliens C'rise does not
+    recognize — and why? — `06-` §3; `11-` §10 (new).
+
+39. What was the black, crown-topped ship, and how did a mind without a body leave its dead world? — `06-` §3 (new).
+
+40. Did the beacon's signal reach the entity's own kind, and are the hundreds of ships in its memory or vision coming
+    to Vidako? — `06-` §3 (new).
+
+41. What is the entity's species, and did any of its kind survive the bombardment? — ch. 131 reports this entity
+    destroyed; any others remain open — `06-` §3 (new).
+
+42. Which account of K2-155d's end is right — ch. 93's self-nuclear war or ch. 130's enemy fleet — now that ch. 131
+    names K2-155d? — `11-` §2 and §10 (new).
+
+43. What was the carved humanoid with the frill — is it the same being C'rise killed, and what does the frill signify? — ch. 143 shows the confiscated carving and has Intelligence call the match a best guess — `11-` §10 (new).
+
+44. What does the early end of the first semester and the remote work mean for the cadets' qualifications? — ch. 131 sets the terms; ch. 133 confirms the January return and a second ceremony, but not how the remote work or qualifications will run — `11-` §10; `12-` §8 (carried, advanced).
