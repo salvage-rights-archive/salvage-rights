@@ -458,3 +458,11 @@ describe("a body or part the Master Rules book does not list, at Level Two", () 
     }
   });
 });
+
+describe("another game's rows at Unlimited (review 9 T35: our reading, for the owner to confirm)", () => {
+  // The plan lifts Master Rules, Revised's lists at Unlimited as Gothic's are (an item no list names is Unlimited), so a Gothic-only row is on offer there; Total Warfare's lists are not lifted and keep the games apart.
+  it("offers a Gothic-only row to Master Rules, Revised at Unlimited and not below, and never to Total Warfare", () => {
+    const offered = (edition: string, level: "standard" | "unlimited") => catalog.offered(edition, { techBase: "inner-sphere", year: null, level }).some((r) => r.id === "light-blazer-gothic");
+    expect([offered(EDITION, "unlimited"), offered(EDITION, "standard"), offered("total-warfare", "unlimited")]).toEqual([true, false, false]);
+  });
+});
