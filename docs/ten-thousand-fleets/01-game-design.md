@@ -266,5 +266,8 @@ These need David's answer or a playtest, in roughly this order:
    centre torso in three; that is deliberately fragile.
 4. Do 'Mechs use the same location table in space, or a simplified four-section table?
 5. Should infantry be stands of three, or fire teams of three with a separate squad leader?
-6. Is *Tacticalis* the right product name, and does the in-fiction game's "Deep Strike" rule become
-   our deep-strike scenario rule?
+6. Is *Tacticalis* the right product name, and do we want the in-fiction game's "Deep Strike" rule?
+   Ch. 107 now says what that rule does — a unit is held off the table and placed on a later turn, which
+   Kievit uses to put Na'xir air behind an enemy's line — so the question is narrower than it was: whether
+   our deep-strike scenario (an attacker dropping onto a defended objective, §4) should take the name, the
+   reserve mechanic, or both. As written they are two different things.

@@ -154,8 +154,9 @@ hundred.
   distinguishes tides: *Vel'Va'Sin* for the quick idle thoughts that cross a distracted mind, *Marath Va'Sin* for
   the slow, deep fears and griefs that surface only occasionally (ch. 111). Imperial Standard has no words for
   either, which is why C'rise's explanations keep failing.
-- **A lullaby.** LeShaii mothers have a phrase they use to settle children, which Cassie hears at the refugee camp
-  and later repeats (ch. 107).
+- **A lullaby.** The words are **"Kush, kush"**, the phrase LeShaii mothers use to put children to bed or calm
+  them. Cassie heard it in the refugee camp and can name it when C'rise uses it; ch. 107 has C'rise stand behind a
+  first-year human cadet at dinner, hands to either side of the cadet's temples, until the crying stops.
 - **Manners.** C'rise's manners read as blunt to humans; her father is a diplomat and reads as smooth. The
   difference is practice, not species (ch. 88, 138).
 - **Drink.** LeShaii do not have human tolerance for alcohol or other toxins, and a psycher who becomes intoxicated

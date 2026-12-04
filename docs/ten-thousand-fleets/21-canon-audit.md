@@ -3733,3 +3733,125 @@ of four".
 17. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
 
 18. Whether Cassie's room moved — `12-` §8 (carried).
+
+## 83. Chapter 107 (Deep Strike), checked
+
+**What the chapter adds.** Two things, and one of them is the answer to a question the last sweep filed. The dinner
+ch. 106 promised happens, and **Cui Jia's** reason for being at Vidako is finally on the page: an arranged husband,
+a family that is hardline about cybernetics because her grandfather died fighting the Singularity, and a hope that
+neural lace would make her unacceptable — which turns the washout into a cadet with a plan rather than a cadet who
+cannot cope. The other is the machinery of the **zero-g and ground tracks** made concrete: approvals by **Lieutenant
+Commander Libby** on **7 September 2848**, a roster read out on the catwalk, the **twenty-five hours** of mandated
+simulator time as the gate to it, and a question left over — Arc has been testing out for **two** models, and the
+chapter ends before anyone says which.
+
+**Where each claim sits.**
+
+1. **The split** (`12-` §6, two rows). The roster goes in its own row because it is a list of names and machines, and
+   the machinery — who approves, what clears a cadet for the choice, how the patrols stagger it — goes in the tracks
+   row that already held the centrifuge and the medical clearance. The chapter reads out only the names Arc knows,
+   and both rows say so rather than presenting the list as the whole year.
+
+2. **Cui Jia** (`22-`, `12-` §8). Her reasons, her Luna scores and the "one more day" go to the cast row; `12-` §8's
+   ch. 106 question is **advanced rather than closed**, because she defers the decision instead of making it.
+
+3. **The two models and the track** (`12-` §8, both new). The chapter's last line is a question, so the docs carry it
+   as one. Nothing names the machines, and the roll-call does not say what Arc's omission means.
+
+4. **Tacticalis** (`20-` §5, `01-` §6). The one game played on the page: painted figures rather than holo tanks, the
+   plastic flying stands, the RA's room as a venue, and the **Deep Strike** rule defined as a unit held off the table
+   and placed later. `01-` §6's open question is **narrowed** rather than answered, because canon now fixes the
+   mechanic and leaves the naming decision to us — and canon's Deep Strike is not our deep-strike scenario.
+
+5. **The Na'xir heavy's armament** (`06-` §1). "Organic lens laser cannons" is the Imperium's name for a weapon
+   already statted as two organic-lens lasers; nothing is restatted, and the ch. 139 figures stand.
+
+6. **The quarantine** (`11-` §10). Updated rather than duplicated: the welt is now behaving as something that passes
+   between cadets, the academy's response is soap and twice-daily checks, and Cassie's refusal to leave is filed with
+   the envoy question, which is where the politics of it will land.
+
+7. **The table's imports and the light** (`11-` §2, `13-`). Red sail, frozen **elua'pu** and engineered **tuna** on
+   the cadet menu; and "the first sunset of the day", which is the binary's second sunset **inferred**, not
+   described — the row says so.
+
+8. **The cost of a court martial** (`12-` §6). Vee's "probably gonna take him twenty years" is the only figure
+   anyone puts on the ch. 67 penalty. It is a cadet's estimate and is recorded as one.
+
+**What the sweep checked and corrected.**
+
+1. **`species/leshii.md` had the lullaby backwards.** The bullet said Cassie hears the phrase at the refugee camp
+   "and later repeats" it, citing ch. 107. In the chapter **C'rise** says it — "Kush, kush" — and Cassie is the one
+   who can name it, which is a different thing and a better one: the LeShaii cadet is comforting a human with her
+   own mother's words. The bullet now gives the words, the temple touch and the correct attribution.
+
+2. **The ch. 106 log entry was missing its table delimiter.** Its "Where it went" table had a header row and rows
+   but no `| --- | --- | --- |` line, so it would have rendered as pipe text rather than a table. The delimiter is
+   restored; nothing else in that entry is touched.
+
+3. **Ch. 101's room is widened, not contradicted.** Ch. 101 gives the room Milla shares as Lucy Dwyer's and
+   Sloane's; ch. 107 puts **Teagan Culligan** in it as well. A chapter naming two roommates is not a chapter giving
+   the roll, so the docs record the third name and no amendment is needed.
+
+4. **The cast list's classes are wrong again.** It gives **Rain Makani** as a fourth class, where she has been one of
+   Cassie's roommates and a third class since ch. 38 and goes through the split with Arc's year in this very chapter;
+   and it repeats the "**2rd class**" typo for Kievit. Neither is adopted. **Sloane's** ch. 106 annotation and this
+   chapter's "Very punk" and "Who needs anti-anxiety meds!" are character notes, not record.
+
+5. **"Casse" for Cassie.** The prose has one instance — "Casse admitted" — in the paragraph about the Na'xir models.
+   A capture typo, not adopted, and not propagated to any doc.
+
+6. **The date is shared, not doubled.** Ch. 106 and ch. 107 both carry 27 August 2848, and they are the same
+   evening: ch. 106 stops at the door with "We're going to have this conversation over dinner", and ch. 107 is the
+   dinner. The two ends of the scene are consistent, and the dinner is not recorded twice.
+
+7. **The split does not contradict the track rule.** `12-` §6 has the tracks chosen "before the upperclassman
+   years"; the third class choosing in September of their third year is inside that, and the row now carries the
+   date so the two statements read together.
+
+8. **The log's older tables did not render.** From ch. 98 to ch. 106 the chapter log was written with a blank
+   line between the header, the delimiter and every row, which breaks a Markdown table into loose pipe text. The
+   blanks are removed throughout the log so that every entry renders as a table; no cell content is changed. The
+   ch. 104, ch. 105 and ch. 106 entries were missing their delimiter rows as well, so they are restored too. Cell
+   content is untouched in every case.
+
+**Open, and where it now lives.**
+
+1. Whether Cui Jia stays — `12-` §8 (carried, advanced).
+
+2. Which two models Arc is testing out for, and whether it is sanctioned — `12-` §8 (new).
+
+3. Which track Arc takes — `12-` §8 (new).
+
+4. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+5. What Milla Cieszyński caught, now that it appears contagious — `11-` §10 (carried, updated).
+
+6. Who Terra sends, and whether Cassie leaves — `11-` §10 (new).
+
+7. Whose navy fields a Riptide — `06-` §8 (carried).
+
+8. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+9. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+10. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+11. How many Culverin pilots exist — `07-` §9 (carried).
+
+12. Why Amity Vogel went back to K2-155d — `11-` §10 (carried).
+
+13. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+14. Who flies Lady Ren, and for whom — `12-` §8 (carried).
+
+15. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+16. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+17. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+18. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+19. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+20. Whether Cassie's room moved — `12-` §8 (carried).
