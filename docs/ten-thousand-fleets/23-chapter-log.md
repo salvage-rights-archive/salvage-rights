@@ -7640,3 +7640,61 @@ that Arc returns tomorrow is recorded here. The cast annotations ("A piece on th
 And minions, as well.", "Sleeps all day, parties all night.", "Still hungover.", "Saddled with a headache-inducing
 little sister.", "Butler extraordinaire. Knows where the bodies are buried.", "Would 100% marry Cressida. For
 reasons.") are left with the dramatis personae.
+
+## Chapter 137 — Imperium
+
+**The car.** The imperial grav-car carries Arc, Cassie, Emperor Altair and Empress Cordelia from the docks toward the
+palace. Altair says the guard has already charted Arc's family tree, finances, teachers and Tacticalis play; what he
+wants is a feel for the man. Cordelia puts the family's two sides plainly: they are parents who want Cassie happy,
+and they are the imperial family, whose good outranks individual happiness. They need to know whether Arc can live
+like this or will crack. Arc pushes back that he has seen the princess as well as the normal girl, and that the
+media, the duel and Yarborough's orders all count. Cassie insists Arc stay in her room; Cordelia objects until
+engagement, and Altair sides with his daughter because she is an adult.
+
+**The station.** Arc has only been to Vidako and Zurah V; Pinnacle is his only orbital station, and Zurah uses a
+Lofstrom loop instead of an elevator. Altair says only the core systems can afford elevators without imperial
+subsidies, then explains Auctoritas: a rotating ring seen from the inside, one kilometre of usable width, just under
+thirty-two kilometres of circumference, 0.423 rotations per standard minute for one g, and a ground speed near eight
+hundred kilometres per hour. The station has clouds and weather, a twenty-two-billion-litre lake and a river, watered
+by a decade of asteroid mining.
+
+**The palace.** The ring ends in a warship-armored bulkhead with a kilometre-high blast door and two guard Janissaries.
+Altair offers Arc a rare guard slot after graduation; Arc declines because he flies a Kestrel and wants DeVault's
+practicum. Cordelia suggests a staff post with Jack; Cassie refuses that too and says she will be on a carrier at the
+Na'xir front. Beyond the tunnel and a second blast door are gardens under curved glass, a marble stair and a palace
+larger than Arc has seen; Altair invites him to the study while the ladies dress.
+
+**The senators.** C'rise, her father An'cet, Senators U'ilani and Catalina are at the palace. Cassie invites C'rise to
+get ready with her; U'ilani says she knows Pika's mother and that Rain should get used to how her people live;
+Catalina admits she misses Rain and despises ship travel; An'cet tells Arc his daughter has said quite a bit about
+him.
+
+**Cassie's suite.** Past the grand foyer, chapel, throne room and dining room, and a security checkpoint where Cassie
+puts Arc on the list as her boyfriend, the palace turns into smaller, carpeted family rooms. Cassie's suite has a
+sitting room, study, bedroom, full bath and kitchenette; the bedroom walls are covered with framed blueprints and
+high-resolution action shots of mech tournaments and duels. She is nervous; Arc laughs and says it is exactly her.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The interview** | Altair and Cordelia test Arc; the family-versus-happiness speech | `22-` |
+| **The room** | Cassie insists Arc stay in her suite; Altair sides with her | `22-` |
+| **Auctoritas** | Rotation, width, circumference, lake, weather, inside-the-ring view | `11-` |
+| **The palace** | Armored blast door, gardens, foyer, family suites, Cassie's rooms | `11-` |
+| **The offers** | Guard slot, staff post with Jack, Cassie's carrier ambition | `22-` |
+| **The senators** | C'rise, An'cet, U'ilani, Catalina | `22-` |
+| **Doctor Sänger** | Mech repairs deferred until tomorrow | `22-` |
+
+**Matched already, and left alone.** Auctoritas (`11-`, chs 18, 25, 64, 134, 135); the Lofstrom loop (`11-`, ch. 90);
+the imperial family (`22-`, chs 34, 50, 64, 86, 135); C'rise and An'cet (`22-`, chs 88, 135); Dorotea and U'ilani
+(`22-`, chs 49, 88, 135); the guard and Janissaries (`11-`, chs 111, 135).
+
+**Open, filed where the docs keep them.** No numbered item closes and none advances. The 44-item list is carried
+unchanged.
+
+**Not added.** The author's note (Patreon chapter 157, the new subscribers, the Discord, the mech-stat link, *Spare*,
+rotating-ring research, the rodeo photography, and the Thanksgiving schedule), the advertisement and the
+reading-progress prompt. The cast annotations ("I can do this, I can do this...", "He's totally sleeping in my bed.",
+"::Dies::", "Such a mech geek.", "Would very much prefer his daughter be in the imperial guard...", "Expects the
+boyfriend to break.", "Conspires with Pika's mother occasionally.") are left with the dramatis personae.
