@@ -7834,3 +7834,62 @@ reading-progress prompt. The cast annotations ("War Crimes.", "No war crimes! Ba
 "Saw the bad times coming and signed up for protection.", "Not a fan of this particular math.", "Doing slightly
 more normal imperial guard things in this chapter.", "Peacock of Peacocks." and Wik's biological-warfare line) are
 left with the dramatis personae.
+
+## Chapter 140 — Before the Throne
+
+**The throne room.** Arc and Cassie come out to the left of the throne into a rectangular hall, with the audience
+below long shallow marble steps. The throne is Ruedi Tobler's monumental star of gold, silver, platinum and bronze,
+backed by a curved transparent-graphene window over Earth; Iceni notes the vulnerability and assumes emergency
+shields. Altair rises, takes Cordelia's arm, and welcomes their daughter home. The public vitality is a performance:
+the weariness Arc saw in the study is gone. Isla stands at the empress's side. Cassie embraces her parents, Arc
+shakes the emperor's hand, and the five arrange themselves for the image that will go to every world.
+
+**The ceremony.** Altair names the Vidako dead — Delroy Watson, Nara Seung and Technician Third Class Aviz — and
+calls the incident first contact with an unidentified hostile life form. He awards the Medal of the Imperium to
+Donovan Beckford and Isla Emonstone for treating the infected, then has Jack Nakagami hand Marlowe the box of silver
+pulsars for every cadet and officer in the Vidako actions, to be distributed when the academy returns. Marlowe is on
+a crutch. Altair promises investigations and testimony and says fleet and imperial intelligence are treating the
+contact with the utmost gravity.
+
+**The crowd.** Arc and Cassie descend into a press of hangers-on. Marcie Easley of Astra Labs thanks Cassie for the
+thruster data, invites them to Luna, names test pilot Lieutenant Riedel, and offers a prototype Kestrel. Mirha
+Al-Jahalin warns Arc that Esteban Montalban killed her uncle over a marriage and that the Montalbans are the wrong
+company. Célestin Sabran flirts with Arc, offers to run interference with Cassie's suitors, and says someone will
+keep taking a shot until Arc puts a ring on her finger. Kirste Fjellner says Arc is smaller than she expected,
+compliments his plasma-blade work, explains she qualified with a Riptide under Admiral Wai, and tells him she
+expects him on Shamballa. Carel van Itter, heir to Tau Ceti, calls Arc a common climber and a disgrace; Arc answers
+that Van Itter is safe at the core in a costume uniform while his home world is under threat. Van Itter boasts of
+two hundred years of family rule and asks what Zurah produces; Arc says silk, offers a mech challenge, and Van
+Itter retreats behind "barbaric." An ash-gray-haired woman from Autenrieth-Fujita then invites both Arc and Cassie
+to the corporation's tournament, saying it wants the best up-and-coming pilots in the universe.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The throne room** | Marble steps, Tobler throne, graphene window, ceremony | `11-` |
+| **The medals** | Medal of the Imperium, silver pulsars, Marlowe's crutch | `11-`, `22-` |
+| **The dead** | Watson, Seung and Aviz honored by name | `22-` |
+| **Astra Labs** | Easley, Riedel and the Luna invitation | `09-`, `22-` |
+| **The Al-Jahalins** | Mirha at the reception, warning Arc off the Montalbans | `11-`, `22-` |
+| **Célestin and Fjellner** | The cousin's interference; the Riptide and Shamballa | `11-`, `22-` |
+| **Van Itter** | Tau Ceti's heir, the insult and the refused challenge | `11-`, `22-` |
+| **Autenrieth-Fujita** | The unnamed representative's invitation | `09-` |
+
+**Matched already, and left alone.** `09-manufacturers.md` already carried Astra Labs, Autenrieth-Fujita and
+Kotetsu Sonics at ch. 140. `11-` already had Van Itter, Al-Jahalin, Sabran, Fjellner, the Medal of the Imperium and
+the Silver Pulsar rows; the sweep added the chapter detail. `12-` already had the Imperial Guard and the *Spur
+Wing* at 140. `22-` already had Célestin and Kirste rows. The unnamed Autenrieth-Fujita woman
+is not identified on the page; she is not merged into Steytler's row.
+
+**Spellings.** The chapter spells **Carel van Itter** in the introduction and **Corel** once; the setting reference
+uses Carel. Ch. 136 has **Kirste** Fjellner and ch. 140 **Kirske**; the cast row records both. `10-commentary.md`
+spells Mirha's house **Al-Jahalini**; the chapter and `11-` use **Al-Jahalin**.
+
+**Open, filed where the docs keep them.** No whole item closes. #12 advances: Mirha Al-Jahalin is at the
+throne-room reception, so the Al-Jahalins were represented; the Kataris and Taiwos remain unexplained. #13 advances:
+Fjellner qualified with a Riptide under Admiral Wai, so the Alu'kan-only rule is not absolute, but the *Galerius*
+split remains. The list stays at 44.
+
+**Not added.** The capture is body-only: it has no author's note, cast list, advertisement or reading-progress
+prompt. The chapter stops on the Autenrieth-Fujita invitation.
