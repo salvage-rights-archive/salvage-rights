@@ -2644,7 +2644,7 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 10. **The E variants are corroborated as presets.** Ch. 93 has "the academy's got the new E variants programmed into the computers", which is the reading `21-` took from ch. 80, so no new machine was invented.
 11. **The ace of spades is settled, after this section was written.** Ch. 93 shows it on two painted miniatures —
     Marlowe's machine and Beecher's — and Rixey reads it as an ace's mark; the mark is confirmed to mean ace for
-    this project outside the capture, so `07-` §10 records it as answered rather than leaving it open.
+    this project outside the capture (Discord, reported 2026-12-04), and an ace is **five confirmed enemy 'Mech kills**, so `07-` §10 records it as answered rather than leaving it open.
 12. **Milla's forecast about Vogel is recorded as Milla's.** "This is gonna make Vogel's career… she's gone from the academy by next year" is a cadet's guess; the cast row keeps what the capture later establishes and adds nothing here.
 13. **The setting line was read as a location, not a change of scene.** "Academy Hill, Vidako" with the same 13 August date continues ch. 92's day, which is why the log calls it the same afternoon.
 
@@ -2678,7 +2678,7 @@ May 2848, and the last quiet chapter before the duel: the semester, the dorm, a 
 
 **Judgement calls.**
 
-1. **The ace question is settled, and §69 has been corrected.** The black spade is the mark of an ace, answered for this project outside the capture; `07-` §10 records it in its settled list and says plainly that no chapter states the convention, so the meaning is not given a false citation. §69's judgement call that the mark "still has no meaning" has been rewritten to point at that answer.
+1. **The ace question is settled, and §69 has been corrected.** The black spade is the mark of an ace, answered for this project outside the capture (Discord, reported 2026-12-04); an ace is **five confirmed enemy 'Mech kills**. `07-` §10 records it in its settled list and says plainly that no chapter states the convention, so the meaning is not given a false citation. §69's judgement call that the mark "still has no meaning" has been rewritten to point at that answer.
 2. **The fourth years are not a contradiction.** Ch. 54 shipped the previous cohort out on the *Honorius* in January; ch. 94 has this year's staying "until after winter break", which is the same rhythm seen a year later. `12-` records it as the mid-year cruise rather than as a change of policy.
 3. **Kievit's cousinhood is recorded as the cast list gives it.** "Cousin of Beecher" is a family relation, not a house or a clan, and the docs do not build a Red Crest family tree out of one line.
 4. **The RA rule is institutional, and quoted.** "Third years only" and the reason — a fourth year leaves at mid-year — are Kievit's own explanation, which is why the row cites ch. 94 rather than inferring the rule from Karisa's promotion.
@@ -7213,3 +7213,181 @@ Watson, Nara Seung and Technician Aviz and C'rise feels the crowd's grief.
 44. What does the early end of the first semester and the remote work mean for the cadets' qualifications and the
     January return? — ch. 131 sets the terms, but not how the remote work will run or what happens if the academy is
     not ready — `11-` §10; `12-` §8 (new).
+
+## 109. Chapter 133 (The Spur Wing), checked
+
+**What the chapter adds.** The last morning on Vidako: more than half the academy has already left, Marlowe pins the
+bronze pulsar on Red Crest, Cassie, Arc and C'rise for the Snarl, and the survivors fly to Pinnacle Station for the
+courier *Spur Wing*. Jessica travels in a wheelchair with Lynn Clarke; Yarborough is waiting at the gate and takes
+Cassie and Arc to the captain's quarters for the run to Terra and a briefing with the director of intelligence.
+
+**Where each claim sits.**
+
+1. **The medal** (`11-`; `22-`). The bronze pulsar, awarded in the Imperium's name, with Libby reading the citation for
+   the 21 August Snarl rescue; Red Crest, Cassie, Arc and C'rise receive it.
+
+2. **The departures** (`11-`; `22-`). More than half the students gone by 14 October; Sloane to Proxima Virginis, Ana
+   Va'ai to Proxima Centauri; the outworlders, including the Zuran cadets, wait.
+
+3. **The Spur Wing** (`11-`; `22-`). An Imperial Intelligence courier, small next to the *Proximan Princess*, with the
+   captain's quarters given to Cassie and Arc and four mechs along.
+
+4. **Yarborough's return** (`11-`; `22-`). Waiting at gate B-24; came from Auctoritas after the 27 September report;
+   promises about forty-eight hours' recovery and a briefing with the director of intelligence.
+
+5. **Jessica and Lynn** (`11-`; `22-`). Jessica in a wheelchair, scalp covered in blonde fuzz over the silver tracery;
+   Lynn Clarke beside her with a sprained ankle; still no prognosis.
+
+6. **The retrovirus** (`22-`). Isla Emonstone returns Arc's case from the infirmary's cold storage.
+
+7. **The four mechs** (`22-`). Natalie, Bill Tremblay and Diane Jensen are along to get Lady Ren, the Kestrel, the
+   Revenant Wolf and the Pulsar fit to fight.
+
+8. **The press and the court** (`11-`; `22-`). Cameras at the spaceport; Cassie warns Arc that her parents are on their
+   side but the imperial court will be "out for blood".
+
+9. **The ace definition** (`07-`; `21-`). The author's Discord answer, reported on 4 December 2026, defines an ace as
+   **five confirmed enemy 'Mech kills**; the capture itself only uses the title.
+
+10. **The log and audit** (`23-`; this section). Both added.
+
+**What the sweep checked and corrected.**
+
+1. **The Terra item still had the ship and officers unnamed.** Ch. 133 names the *Spur Wing* and puts Yarborough
+   aboard; Cassie leaves. The item is narrowed to the captain and a family meeting at Auctoritas, both still unstated.
+
+2. **`11-`'s academy row stopped at ch. 132.** It now has the 14 October departures and the January ceremony.
+
+3. **`11-`'s Our Lady row stopped at ch. 132.** It now has Jessica leaving in a wheelchair with Lynn Clarke.
+
+4. **`11-`'s "Wik" item said the rank, office and agenda were all unstated.** Ch. 133 gives the office — a briefing with
+   the director of intelligence — but not the director's name, the questions, or who Wik is. The item is advanced.
+
+5. **`11-`'s semester item had only "back in January".** Ch. 133 confirms the return and a second medal ceremony; the
+   remote work and the qualification mechanics remain open.
+
+6. **`22-`'s Yarborough row ended at ch. 85.** It now carries the *Spur Wing*, the 27 September report, the captain's
+   quarters and the director's briefing.
+
+7. **`22-`'s Jessica row stopped at ch. 132.** It now has the wheelchair, the shaved scalp and Lynn at the spaceport.
+
+8. **`22-`'s Isla row stopped at ch. 125.** It now carries the retrovirus's return and her place on the flight.
+
+9. **The ace entry had the mark but not the definition.** `07-` said the black spade marked an ace but never said what
+   an ace is; it now records **five confirmed enemy 'Mech kills**, and §69 points at it.
+
+10. **`22-`'s medal and departure rows stopped at ch. 132.** Marlowe, Arc, Cassie, C'rise, Red Crest, Natalie and Kana
+    now carry the ceremony and the *Spur Wing*.
+
+11. **The open list still had 44 items.** No whole item is removed: the Terra item is narrowed, Lynn, Jessica, the
+    debrief and the January return advance. The list remains at 44.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on
+   a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10
+   (carried, advanced).
+
+3. What became of Daniel Brantly — ch. 130's memory shows the first human landing and the entity's clumsy first
+   contact killing Vogel's husband, then its later use of his face and voice; C'rise's reading is marked — `11-` §10
+   (carried, advanced).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who captains the *Spur Wing*, and whether Cassie's family meets her at Auctoritas — ch. 133 answers who Terra sends (Yarborough) and that Cassie leaves; the captain is only "the captain", and no family meeting is shown — `11-` §10 (carried, narrowed).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8
+    (carried).
+
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
+
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
+
+27. Whether Lynn Clarke becomes Cassie's fourth — ch. 133 has her travel to Terra with Jessica, not join the detail — `12-` §8 (carried, advanced).
+
+28. The full extent of Jessica Morrow's and Chief Jastrow's injuries — ch. 132 gives Jessica's headache, blurry vision, vertigo and nausea; ch. 133 has her in a wheelchair at the spaceport, scalp shaved to fuzz, with no prognosis; Jastrow's left sleeve is pinned at the memorial — `11-` §10 (carried, advanced).
+
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
+
+30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 131 confirms the entity was brought
+    back from K2-155d and destroyed, but still leaves the infirmary weapon unstated — `11-` §10 (carried, advanced).
+
+31. The callsigns of Badger Two and Three — `12-` §8 (carried).
+
+32. Whether the cornibus on Mount Tlāloqueh is being controlled, and by what — ch. 128 has Marlowe kill it; ch. 130
+    finds it dead, no controller shown — `11-` §10 (carried).
+
+33. What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and whether their minds can be freed — ch.
+    131 confirms both are alive and in custody; Marlowe says only "They're being seen to" — `11-` §10 (carried,
+    advanced).
+
+34. Whether Amity Vogel was directing the work of her own will — ch. 130 has the entity whisper to her in her
+    husband's face and voice and instruct her; ch. 131 confirms she did not survive, but does not settle her agency —
+    `11-` §10 (carried, advanced).
+
+35. Whether the cordon on Mount Tlāloqueh had eight 'Mechs or seven, and who the third Outrider was — ch. 129 has
+    Goddard call it "two full squads of mechs down there now", which reads as eight by the four-machine standard,
+    while the named machines still come to seven — `12-` §8 (carried, advanced).
+
+36. Did the pilot Ana Va'ai hit survive, and did either stolen-Tyro pilot eject? — ch. 129 has the railgun spin the
+    Tyro and tear an arm off, and one ejection seat is seen — `11-` §10 (new).
+
+37. What happened to Charlotte Sixkiller after the scream dropped her machine — ch. 132 has Rain Makani and Abioye
+    Taiwo at the memorial, leaving Charlotte the only one of the five named in ch. 128 still unnamed — `11-` §10
+    (carried, advanced).
+
+38. Who destroyed the entity's species — the fleet of many warships and the cylindrical-tank aliens C'rise does not
+    recognize — and why? — `06-` §3; `11-` §10 (new).
+
+39. What was the black, crown-topped ship, and how did a mind without a body leave its dead world? — `06-` §3 (new).
+
+40. Did the beacon's signal reach the entity's own kind, and are the hundreds of ships in its memory or vision coming
+    to Vidako? — `06-` §3 (new).
+
+41. What is the entity's species, and did any of its kind survive the bombardment? — ch. 131 reports this entity
+    destroyed; any others remain open — `06-` §3 (new).
+
+42. Which account of K2-155d's end is right — ch. 93's self-nuclear war or ch. 130's enemy fleet — now that ch. 131
+    names K2-155d? — `11-` §2 and §10 (new).
+
+43. What does Imperial Intelligence want from the first-contact witnesses at Auctoritas Station, and who is "Wik"? — ch. 133 has Yarborough say she is taking them for a briefing with the director of intelligence, but not the questions, the director's name or Wik — `11-` §10 (carried, advanced).
+
+44. What does the early end of the first semester and the remote work mean for the cadets' qualifications? — ch. 131 sets the terms; ch. 133 confirms the January return and a second ceremony, but not how the remote work or qualifications will run — `11-` §10; `12-` §8 (carried, advanced).

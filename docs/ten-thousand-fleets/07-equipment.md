@@ -408,9 +408,10 @@ not proof.
 
 - **The black spade is an ace's mark.** Ch. 80 puts it on the Revenant Wolf, ch. 79 on Beecher Red Crest's Blood
   Hawk miniature, and ch. 93 on both miniatures at once with Rixey reading it out loud — "She's an ace, too?"
-  The meaning is settled for this project outside the capture (2026-12-03): the black spade is the mark that says
-  ace. No chapter spells the convention out, so the docs state it as answered and cite no chapter for the meaning
-  itself — which is why `21-` §69's note that it was unexplained has been corrected.
+  The meaning is settled for this project outside the capture (Discord, reported 2026-12-04): the black spade is the
+  mark that says ace, and an ace is **five confirmed enemy 'Mech kills**. No chapter spells the convention out, so the
+  docs state it as answered and cite no chapter for the meaning itself — which is why `21-` §69's note that it was
+  unexplained has been corrected.
 - **Toreans have four surnames, not three.** Ch. 97 has a cadet guess "one of three last names" and
   Professor Void Skimmer correct her with "Four", because the surnames mark the ark-fleet a Torean was
   born in and four fleets exist (chs 18, 45). `species/torean.md` §1's "three or four" is settled
