@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { AERO_BV_OVERLAYS } from "../data/aero-bv";
+import { AERO_BV_OVERLAYS, AERO_PRICE_OVERLAYS } from "../data/aero-bv";
+import { MASTER_RULES_REVISED_COST, editionAmmoPrice } from "../data/cost-master-rules";
 import { bvEntryOf } from "./bv";
 import { craftHeat, newAeroRecord, vessel } from "./aero";
 import type { AeroRecord } from "./aero";
@@ -110,5 +111,38 @@ describe("aerospace cost", () => {
   it("per edition: the Eisensturm costs 17,640,435 in AeroTech 2 Revised (p. 79, ammunition bought) and 17,522,435 by TechManual pp. 283, 285 (none bought)", () => {
     expect(aeroCost(eisensturm("aerotech2-revised"), catalog)?.total).toBe(17640435);
     expect(aeroCost(eisensturm("tw-tm-so"), catalog)?.total).toBe(17522435);
+  });
+});
+
+describe("the AeroTech 2 Revised price overlay (Master Rules, Revised p. 151)", () => {
+  // Pinned before the table was built from the Master Rules cost data: every key and figure the overlay gave, so any change to what the aero cost reads fails here.
+  const WEAPONS = { "light-active-probe": 150_000 };
+  const AMMO_PER_TON = {
+    "ammo-ac-2": 1_000, "ammo-ac-5": 4_500, "ammo-ac-10": 6_000, "ammo-ac-20": 10_000, "ammo-vehicle-flamer": 1_000,
+    "ammo-heavy-gauss-rifle": 20_000, "ammo-gauss-rifle": 20_000, "ammo-light-gauss-rifle": 20_000,
+    "ammo-lb-2-x": 2_000, "ammo-lb-2-x-cluster": 3_300, "ammo-lb-5-x": 9_000, "ammo-lb-5-x-cluster": 15_000,
+    "ammo-lb-10-x": 12_000, "ammo-lb-10-x-cluster": 20_000, "ammo-lb-20-x": 20_000, "ammo-lb-20-x-cluster": 34_000,
+    "ammo-heavy-machine-gun": 1_000, "ammo-machine-gun": 1_000, "ammo-light-machine-gun": 500,
+    "ammo-rotary-ac-2": 3_000, "ammo-rotary-ac-5": 12_000, "ammo-ultra-ac-2": 1_000, "ammo-ultra-ac-5": 9_000, "ammo-ultra-ac-10": 12_000, "ammo-ultra-ac-20": 20_000,
+    "ammo-atm-3": 75_000, "ammo-atm-6": 75_000, "ammo-atm-9": 75_000, "ammo-atm-12": 75_000,
+    "ammo-lrm-5": 30_000, "ammo-lrm-10": 30_000, "ammo-lrm-15": 30_000, "ammo-lrm-20": 30_000,
+    "ammo-mrm-10": 5_000, "ammo-mrm-20": 5_000, "ammo-mrm-30": 5_000, "ammo-mrm-40": 5_000,
+    "ammo-srm-2": 27_000, "ammo-srm-4": 27_000, "ammo-srm-6": 27_000, "ammo-streak-srm-2": 54_000, "ammo-streak-srm-4": 54_000, "ammo-streak-srm-6": 54_000,
+    "ammo-arrow-iv": 10_000, "ammo-sniper-artillery": 6_000, "ammo-thumper-artillery": 4_500,
+    "ammo-ams": 2_000, "ammo-improved-narc-launcher": 7_500, "ammo-narc-missile-beacon": 6_000,
+  };
+  const group = AERO_PRICE_OVERLAYS.find((g) => g.editions.includes("aerotech2-revised"));
+  it("gives exactly these weapon and ammunition prices, cited to the Master Rules page", () => {
+    expect(group?.weapons).toEqual(WEAPONS);
+    expect(group?.ammoPerTon).toEqual(AMMO_PER_TON);
+    expect(group?.cite).toEqual({ "aerotech2-revised": "BattleTech Master Rules, Revised Edition p. 151" });
+    expect([group?.editions, group?.checked]).toEqual([["aerotech2-revised"], "page"]);
+  });
+  it("holds no price the Master Rules cost table prints differently, nor repeats a figure that table holds under another value", () => {
+    for (const [key, price] of Object.entries(group?.ammoPerTon ?? {})) {
+      const book = editionAmmoPrice(MASTER_RULES_REVISED_COST, key);
+      expect([key, book]).toEqual([key, { perTon: price }]);
+    }
+    for (const [key, price] of Object.entries(group?.weapons ?? {})) expect([key, (MASTER_RULES_REVISED_COST.prices as Record<string, unknown>)[key]]).toEqual([key, price]);
   });
 });

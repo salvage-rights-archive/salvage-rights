@@ -44,9 +44,9 @@ export const AMMUNITION: EquipmentGroup[] = [
       { id: "ammo-ultra-ac-5-is", name: "Ultra AC/5 Ammo", aliases: ["UAC/5 Ammo"], shotsPerTon: 20, availability: [{ from: 2640, to: 2915 }, { from: 3035 }], prototypeYear: 2635, units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-ultra-ac-10-is", name: "Ultra AC/10 Ammo", aliases: ["UAC/10 Ammo"], shotsPerTon: 10, availability: [{ from: 3057 }], prototypeYear: 3055, units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-ultra-ac-20-is", name: "Ultra AC/20 Ammo", aliases: ["UAC/20 Ammo"], shotsPerTon: 5, availability: [{ from: 3060 }], prototypeYear: 3057, units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-armor-piercing-is", name: "Armor-Piercing Autocannon Ammo", availability: [{ from: 3059 }] },
-      { id: "ammo-flechette-is", name: "Flechette Autocannon Ammo", availability: [{ from: 3055 }] },
-      { id: "ammo-precision-is", name: "Precision Autocannon Ammo", availability: [{ from: 3062 }] },
+      { id: "ammo-armor-piercing-is", name: "Armor-Piercing Autocannon Ammo", editions: { "master-rules-revised": { feeds: ["ac"], shotsFactor: 0.5 } }, availability: [{ from: 3059 }] },
+      { id: "ammo-flechette-is", name: "Flechette Autocannon Ammo", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3055 }] },
+      { id: "ammo-precision-is", name: "Precision Autocannon Ammo", editions: { "master-rules-revised": { feeds: ["ac"], shotsFactor: 0.5 } }, availability: [{ from: 3062 }] },
       // Gauss, machine gun, flamer and plasma ammunition (Inner Sphere)
       { id: "ammo-light-gauss-rifle-is", name: "Light Gauss Rifle Ammo", shotsPerTon: 16, availability: [{ from: 3056 }], prototypeYear: 3049, units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-gauss-rifle-is", name: "Gauss Rifle Ammo", shotsPerTon: 8, availability: [{ from: 2590, to: 2865 }, { from: 3040 }], prototypeYear: 2587, units: ["mech", "industrialmech", "vehicle"] },
@@ -176,13 +176,13 @@ export const AMMUNITION: EquipmentGroup[] = [
       { id: "ammo-narc-missile-beacon-clan", name: "Narc Missile Beacon Ammo", aliases: ["Narc Ammo"], shotsPerTon: 6, availability: [{ from: 2828 }], prototypeYear: 2820, units: ["mech", "industrialmech", "vehicle"] },
       // Special munitions (Clan)
       { id: "ammo-artemis-capable-clan", feeds: ["lrm", "srm", "mml"], name: "Artemis-Capable Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-narc-capable-clan", name: "Narc-Capable Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-fragmentation-clan", name: "Fragmentation Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-narc-capable-clan", feeds: ["lrm", "srm", "mml"], name: "Narc-Capable Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-fragmentation-clan", feeds: ["lrm", "srm", "mml"], name: "Fragmentation Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-harpoon-clan", name: "Harpoon SRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-inferno-clan", name: "Inferno SRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-inferno-clan", feeds: ["srm"], name: "Inferno SRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-tear-gas-clan", name: "Tear Gas SRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-swarm-clan", name: "Swarm LRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-thunder-clan", name: "Thunder LRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-swarm-clan", feeds: ["lrm"], name: "Swarm LRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-thunder-clan", feeds: ["lrm"], name: "Thunder LRM Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
       // Nail and rivet gun ammunition (Clan); the Clan year is the Clan weapon's, the table prints a dash
       { id: "ammo-nail-rivet-gun-clan", shots: 300, name: "Nail/Rivet Gun Ammo", availability: [{ from: 1950 }], units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-nail-rivet-gun-half-clan", shots: 150, name: "Nail/Rivet Gun Ammo (Half Ton)", tons: 0.5, availability: [{ from: 1950 }], units: ["mech", "industrialmech", "vehicle"] },
@@ -455,8 +455,8 @@ export const AMMUNITION: EquipmentGroup[] = [
     items: [
       { id: "ammo-flak-ac-clan", name: "Flak Autocannon Ammo", availability: [{ from: 2310 }] },
       { id: "ammo-caseless-ac-clan", name: "Caseless Autocannon Ammo", shotsFactor: 2, availability: [{ from: 3109 }], rulesLevel: "experimental", cite: { book: IO, page: 53 }, playCite: { book: TO, page: 224 } },
-      { id: "ammo-armor-piercing-clan", name: "Armor-Piercing Autocannon Ammo", availability: [{ from: 3105 }], cite: { book: IO, page: 53 } },
-      { id: "ammo-flechette-clan", name: "Flechette Autocannon Ammo", availability: [{ from: 3105 }], cite: { book: IO, page: 53 } },
+      { id: "ammo-armor-piercing-clan", name: "Armor-Piercing Autocannon Ammo", editions: { "master-rules-revised": { feeds: ["ac"], shotsFactor: 0.5 } }, availability: [{ from: 3105 }], cite: { book: IO, page: 53 } },
+      { id: "ammo-flechette-clan", name: "Flechette Autocannon Ammo", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3105 }], cite: { book: IO, page: 53 } },
       { id: "ammo-tracer-ac-clan", name: "Tracer Autocannon Ammo", availability: [{ from: 2300 }] },
       { id: "ammo-arrow-iv-cluster-clan", name: "Arrow IV (Cluster) Ammo", availability: [{ from: 2850 }] },
       { id: "ammo-cluster-long-tom-clan", name: "Cluster (Long Tom) Ammo", availability: [{ from: 1950 }] },
@@ -657,6 +657,15 @@ export const AMMUNITION: EquipmentGroup[] = [
       { id: "ammo-fuel-air-thumper-cannon-clan", name: "Fuel-Air Shell (Thumper Cannon) Ammo" },
       { id: "ammo-fuel-air-sniper-cannon-clan", name: "Fuel-Air Shell (Sniper Cannon) Ammo" },
       { id: "ammo-fuel-air-long-tom-cannon-clan", name: "Fuel-Air Shell (Long Tom Cannon) Ammo" },
+    ],
+  },
+  // Ammunition of the Long Tom artillery piece (TO:AUE printed p. 217: five shots a ton, pre-spaceflight, the date the Thumper and Sniper rows take). It is for the vehicles
+  // that mount the piece (`units`). Master Rules, Revised prints the same five shots a ton (p. 122 table), so the edition has no overlay.
+  {
+    defaults: { kind: "ammunition", cite: { book: TO, page: 217 }, playCite: { book: TO, page: 216 }, checked: "page", tons: 1, slots: 1, shotsPerTon: 5, availability: [{ from: 1950 }], rulesLevel: "advanced", units: ["vehicle"] },
+    items: [
+      { id: "ammo-long-tom-artillery-is", name: "Long Tom Artillery Ammo", techBase: "inner-sphere" },
+      { id: "ammo-long-tom-artillery-clan", name: "Long Tom Artillery Ammo", techBase: "clan" },
     ],
   },
 ];

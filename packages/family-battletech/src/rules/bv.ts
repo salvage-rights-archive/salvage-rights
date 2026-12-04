@@ -14,6 +14,7 @@ import {
   DEAD_FIRE_AMMO_BV,
   DEFENSIVE_MUNITIONS,
   FACTORED_MUNITIONS,
+  FLUID_MUNITIONS,
   ENGINE_BV_MODIFIER,
   EQUIPMENT_BV,
   GYRO_BV_MODIFIER,
@@ -21,11 +22,13 @@ import {
   HEAT_MULTIPLIER,
   IMPROVED_JUMP_JET_IDS,
   INDUSTRIAL_BV,
+  INTERFACE_COCKPIT_BV,
   LAM_BV,
   LASER_INSULATOR_IDS,
   LAUNCHER_MUNITIONS,
   MACHINE_GUN_ARRAY_IDS,
   PHYSICAL_BV,
+  RADICAL_HEAT_SINK,
   SKILL_MULTIPLIER,
   SPECIAL_MUNITIONS,
   SUPERHEAVY_ENGINE_BV_MODIFIER,
@@ -37,16 +40,21 @@ import {
   SKILL_MODIFIERS,
   UNFIXED,
   UNLISTED_IS_ZERO,
+  MECHANICAL_JUMP_BOOSTER_BV,
+  ONE_SHOT_BV,
+  PROTOTYPE_IMPROVED_JUMP_JET,
   WEAPON_BV,
 } from "../data/bv";
+import { oneShotId } from "../data/equipment/one-shot";
 import type { BvGroup, BvOptions } from "../data/bv";
 import { clanStructure } from "./case";
-import { physicalDamage } from "./formulas";
+import { physicalDamage, talonsAddedDamage } from "./formulas";
 import { arcLocation, armorTypeAt, armorTypesUsed, industrialRulesOf, mountParts, patchworkActive, superheavyOf, totalHeatSinks, walkMP } from "./mech";
 import type { LocationCode, MechRecord, Mount } from "./mech";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorPoints, equipmentItems, heatSinkCapacity, jumpMP as jumpJets, mascOf, movementPenalty, own, roundHalfUp, stemOf, structureTotal, tidy, tsmOf } from "./walk";
 import type { Item } from "./walk";
+import { chosenMunition, dispenserBv } from "./munitions";
 
 export interface PilotSkills {
   gunnery: number;
@@ -63,8 +71,8 @@ export interface WeaponLine {
   unmodifiedBv: number;
   modifiedBv: number;
   heat: number;
-  /** How it entered the Weapon Battle Rating: "full", "half" (past Heat Efficiency) or "no heat". */
-  counted: "full" | "half" | "no heat";
+  /** How it entered the Weapon Battle Rating: "full", "half" (past Heat Efficiency), "no heat", or (Battle Value 1 only) "rear half": a rear-firing weapon counted at half. */
+  counted: "full" | "half" | "no heat" | "rear half";
   notes: string[];
 }
 export interface BvResult {
@@ -86,6 +94,10 @@ export interface BvResult {
     targetModifier: number;
     factor: number;
     rating: number;
+    /** Battle Value 1 only: the 'Mech's tonnage, which that system adds to the Defensive Battle Rating (there `gyro` is 0). Absent under Battle Value 2. */
+    tonnage?: number;
+    /** Battle Value 1 only: the points taken off for heat the heat sinks cannot dissipate, (maximum potential heat - capacity) x 5, already out of `subtotal`. */
+    heatSubtraction?: number;
   };
   offensive: {
     weapons: WeaponLine[];
@@ -101,11 +113,28 @@ export interface BvResult {
     speedMP: number;
     speedFactor: number;
     rating: number;
+    /** Battle Value 1 only: the targeting computer's BV, a share of its linked weapons' (already in `weaponRating`'s base). */
+    targetingComputer?: number;
+    /** Battle Value 1 only: the Base Weapon Battle Rating, before the heat adjustment; there `weaponRating` is the Modified Weapon Battle Rating that the Speed Factor multiplies. */
+    baseWeaponRating?: number;
+    /** Battle Value 1 only: the heat sink capacity the maximum potential heat is held against, and the heat stealth armor adds to that maximum in the heat adjustment (0 without it). */
+    heatSinkCapacity?: number;
+    stealthHeat?: number;
+    /** Battle Value 1 only: the heat adjustment's X and Y and their sum, present when maximum potential heat exceeds the heat sink capacity. */
+    heatAdjusted?: { x: number; y: number; rating: number };
   };
   modifiers: { smallCockpit: boolean; torsoCockpit: boolean; tsm: boolean; industrialTsm: boolean; noFireControl: boolean };
   unvalued: Unvalued[];
-  /** Items counted as 0 because the books say equipment in none of their BV tables counts as 0 (TO:AUE p. 192). */
+  /** Items counted as 0 because the books say equipment in none of their BV tables counts as 0 (TO:AUE p. 192); under Battle Value 1, the items the tables mark as having no BV of their own. */
   zeroByRule: Unvalued[];
+  /** Battle Value 1 under an edition with Level Three rules, when one of them changes the figure: what the unit comes to at Level Two, and why that is the figure the book's unit tables print (Maximum Tech, Revised p. 6). */
+  levelThreeNote?: string;
+  /** The Level Two figure that note names. */
+  levelTwoTotal?: number;
+  /** Battle Value 1 only: what was added to the final BV beyond the two ratings (the C3 network share, the Arrow IV and TAG points). */
+  additions?: { label: string; points: number }[];
+  /** Battle Value 1 only: the book and pages the figure is worked from, for the calculator's cite line. Absent under Battle Value 2, whose cite line the panel keeps. */
+  cite?: { book: string; firstPage: number; lastPage: number };
 }
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -127,6 +156,13 @@ function indexOf(groups: BvGroup[]): Map<string, Entry> {
   return map;
 }
 const WEAPONS = indexOf(WEAPON_BV);
+// A one-shot launcher's rows (the plain and the improved kind) carry the launcher's one-shot figure and a quarter of its heat.
+for (const [launcher, bv] of Object.entries(ONE_SHOT_BV.rows)) {
+  for (const tag of ONE_SHOT_BV.tags) {
+    const id = oneShotId(launcher, tag);
+    WEAPONS.set(id, { id, bv, options: { heat: "oneShot" }, cite: ONE_SHOT_BV.cite, checked: ONE_SHOT_BV.checked });
+  }
+}
 const EQUIPMENT = indexOf(EQUIPMENT_BV);
 /** Ammunition row id to the entry whose ammunition it is; the first claim on a row stands. */
 const AMMO = new Map<string, Entry>();
@@ -183,7 +219,7 @@ function deadFireAmmo(row: EquipmentRow, items: { row: EquipmentRow }[]): Entry 
  * with the factor applied to the ammunition figure. A reason, in place of an entry, when the unit has no such launcher or has launchers whose ammunition is worth different amounts;
  * undefined for any other row. */
 function factoredAmmo(row: EquipmentRow, items: { row: EquipmentRow }[]): Entry | string | undefined {
-  const rule = own(FACTORED_MUNITIONS.rows, stemOf(row.id));
+  const rule = own(FACTORED_MUNITIONS.rows, stemOf(row.id)) ?? (FLUID_MUNITIONS.stems.includes(stemOf(row.id)) ? { launcher: FLUID_MUNITIONS.launcher, factor: 1 } : undefined);
   if (rule === undefined) return undefined;
   const fires = new RegExp(rule.launcher);
   const found = new Map<string, Entry>();
@@ -267,6 +303,8 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const patchwork = patchworkActive(record);
   const stealth = chassis.armorType === "stealth" && !patchwork; // stealth armor installed as patchwork gives no stealth modifiers (TO:AUE p.189)
   const tsm = tsmOf(record, items) !== undefined;
+  // Industrial TSM follows the TSM rules but for its movement (Total Warfare p. 143), so it doubles physical weapon damage too.
+  const industrialTsm = chassis.myomer === "industrial-tsm" || items.some((i) => i.row.id === "industrial-tsm-is");
   const mascFound = mascOf(record, items);
   const masc = mascFound.mounts.length > 0; // a chassis that only names MASC has no MASC to run on: the mount is what counts (the placement check asks for it)
 
@@ -286,8 +324,12 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const jumpBase = Math.max(jumpJets(items), items.filter((i) => BV_RULE_ITEMS.superCooledMyomer.umuIds.includes(i.row.id)).length);
   // A Partial Wing adds Jumping MP to a unit that can jump, counted at standard atmosphere: 2 for a light or medium Mech, 1 for a heavy or assault one (TO:AUE pp. 107, 194).
   const partialWing = has(PARTIAL_WING_IDS);
-  const jumpMP = jumpBase + (partialWing && jumpBase > 0 ? (record.tons <= PARTIAL_WING_BV.mediumMaxTons ? PARTIAL_WING_BV.lightMedium : PARTIAL_WING_BV.heavyAssault) : 0);
+  const jetMP = jumpBase + (partialWing && jumpBase > 0 ? (record.tons <= PARTIAL_WING_BV.mediumMaxTons ? PARTIAL_WING_BV.lightMedium : PARTIAL_WING_BV.heavyAssault) : 0);
+  // Mechanical Jump Boosters: the Jumping MP the designer chose (each leg's mount carries it); the longer of the two jumps counts (TO:AUE pp. 105, 192).
+  const boosterMP = items.reduce((most, i) => (MECHANICAL_JUMP_BOOSTER_BV.ids.includes(i.row.id) ? Math.max(most, i.mount.amount ?? i.row.amount?.min ?? 0) : most), 0);
+  const jumpMP = Math.max(jetMP, boosterMP);
   const improvedJets = has(IMPROVED_JUMP_JET_IDS);
+  const prototypeJets = has(PROTOTYPE_IMPROVED_JUMP_JET.ids);
   const cruise = jumpMP * LAM_BV.cruisePerJumpMP;
   const flank = Math.ceil(cruise * LAM_BV.flankFactor);
 
@@ -297,7 +339,9 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const structureMod = own(STRUCTURE_BV_MODIFIER.values, chassis.structure) ?? own(ADVANCED_BV_MODIFIERS.structure, chassis.structure)?.value;
   // A superheavy 'Mech has an engine table of its own (IO:AE printed p.188).
   const engineMod = (superheavyOf(record) ? own(SUPERHEAVY_ENGINE_BV_MODIFIER.values, chassis.engine.type) : undefined) ?? own(ENGINE_BV_MODIFIER.values, chassis.engine.type) ?? own(ADVANCED_BV_MODIFIERS.engine, chassis.engine.type)?.value;
-  const gyroMod = own(GYRO_BV_MODIFIER.values, chassis.gyro);
+  // An interface cockpit: a 'Mech with no gyro is counted as having a standard one (IO:AE p. 187).
+  const interfaceCockpit = INTERFACE_COCKPIT_BV.cockpits.includes(chassis.cockpit);
+  const gyroMod = own(GYRO_BV_MODIFIER.values, interfaceCockpit && chassis.gyro === "none" ? INTERFACE_COCKPIT_BV.gyrolessCountsAs : chassis.gyro);
   for (const [what, value, key] of [
     ...armorTypesUsed(record).map((type) => ["armor type", armorModOf(type), type] as const),
     ["internal structure type", structureMod, chassis.structure],
@@ -356,6 +400,20 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       defensiveAmmo.set(ammoEntry.id, { ...seen, ammo: seen.ammo + (ammoEntry.ammoBv ?? 0) * binTons(tons) });
     }
   }
+  // An armored component: 5 percent of the protected item's BV for each of its slots, or 5 points a slot if the item has none (TO:AUE p.192).
+  const armoredRule = BV_RULE_ITEMS.armoredComponent;
+  for (const { mount, row } of items) {
+    if (!armoredRule.ids.includes(row.id)) continue;
+    const host = items.find((i) => i.mount.id === mount.linkedTo);
+    if (!host) {
+      // Linked to no item at all: it armors slots of a fixed part, which has no BV of its own.
+      // The gyro has a BV of its own in the defensive rating, so each slot is 5 percent of that; the other parts have none.
+      if (mount.linkedTo === undefined) defensiveEquipment += Math.max(1, mount.amount ?? 1) * (/^gyro$/i.test(mount.armors ?? "") && gyro > 0 ? gyro * armoredRule.share : armoredRule.noBvPerSlot);
+      continue;
+    }
+    const hostBv = (WEAPONS.get(host.row.id) ?? EQUIPMENT.get(host.row.id))?.bv ?? 0;
+    defensiveEquipment += host.slots * (hostBv > 0 ? hostBv * armoredRule.share : armoredRule.noBvPerSlot);
+  }
   for (const { systems, ammo } of defensiveAmmo.values()) defensiveEquipment += Math.min(systems, ammo);
   defensiveEquipment += Math.min(retroStreak, retroStreakCap(items.map((i) => i.row)));
 
@@ -407,7 +465,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
     const { mount, row, slots } = item;
     const ammoEntry = row.kind === "ammunition" ? AMMO.get(row.id) : undefined;
     const fuel = (isLam && LAM_BV.fuelSlotIds.includes(row.id)) || FUEL_TANK_IDS.includes(row.id);
-    if ((row.kind === "ammunition" && !ammoEntry?.options.inert) || fuel) {
+    if ((row.kind === "ammunition" && !ammoEntry?.options.inert && !FLUID_MUNITIONS.inert.includes(stemOf(row.id))) || fuel) {
       const cell = superheavyOf(record) && mount.location !== null && mount.slot !== null ? `${mount.location}:${mount.slot}` : undefined;
       if (cell === undefined || !packedCells.has(cell)) explosive += slots * BV_METHOD.explosiveAmmoPerSlot * exposure(mount.location);
       if (cell !== undefined) packedCells.add(cell);
@@ -442,7 +500,13 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const coolant = pods === 0 ? 0 : Math.min(2 * sinkCount, Math.ceil((sinkCount * pods) / 5));
   // The wing's +3 heat modifier is our reading: the p. 194 BV entry names only the jump distance, and the heat bonus is on p. 107 (p. 106: it applies whether or not the unit can jump).
   const capacity = sinks + coolant + (partialWing ? PARTIAL_WING_BV.heat : 0) + items.reduce((sum, i) => sum + (own(HEAT_EFFICIENCY_BONUS, i.row.id) ?? 0), 0);
-  const jumpHeat = jumpBase === 0 ? 0 : Math.max(BV_METHOD.jumpHeatMinimum, improvedJets ? Math.ceil(jumpBase / 2) : jumpBase); // the wing's bonus MP makes no jump heat (TO:AUE p. 106)
+  // The wing's bonus MP makes no jump heat (TO:AUE p. 106). Prototype improved jets make 2 heat a hex, at least 6 (IO:AE p. 97).
+  const jumpHeat =
+    jumpBase === 0
+      ? 0
+      : prototypeJets
+        ? Math.max(PROTOTYPE_IMPROVED_JUMP_JET.minimumHeat, jumpBase * PROTOTYPE_IMPROVED_JUMP_JET.heatPerMP)
+        : Math.max(BV_METHOD.jumpHeatMinimum, improvedJets ? Math.ceil(jumpBase / 2) : jumpBase);
   const airMechHeat = standardLam ? Math.round(flank / 3) : 0; // one heat per 3 MP, IO:AE p. 102
   // RISC super-cooled myomer: no movement heat for a unit with no jump jets or UMU (IO:AE p. 185).
   const cool = BV_RULE_ITEMS.superCooledMyomer;
@@ -450,7 +514,8 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   // An IndustrialMech with an internal combustion engine makes no heat by moving (v4.1, Determine Movement Heat Value).
   const industrialNoHeat = INDUSTRIAL_BV.noMovementHeatEngines.includes(chassis.engine.type);
   const movementHeat = industrialNoHeat ? 0 : (noMovementHeat ? 0 : Math.max(BV_METHOD.runningHeat, jumpHeat, airMechHeat)) + (stealth ? BV_METHOD.stealthHeat : 0) + signature.longRangeIds.reduce((sum, id) => sum + (has([id]) ? (own(signature.heat, id) ?? 0) : 0), 0);
-  const heatEfficiency = (isLam ? BV_METHOD.lamHeatEfficiency : BV_METHOD.baseHeatEfficiency) + capacity - movementHeat;
+  const radical = has([RADICAL_HEAT_SINK.id]) ? totalHeatSinks(chassis.heatSinks) * RADICAL_HEAT_SINK.perSink : 0;
+  const heatEfficiency = (isLam ? BV_METHOD.lamHeatEfficiency : BV_METHOD.baseHeatEfficiency) + capacity + radical - movementHeat;
 
   // Each weapon's unmodified BV, heat and place.
   interface W {
@@ -484,7 +549,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       host.bv = pair;
       host.mod = pair;
       host.heat += CAPACITOR.heat;
-      host.notes.push("PPC capacitor: pair BV, +5 heat");
+      host.notes.push(CAPACITOR.notPrinted.includes(host.item.row.id) ? "PPC capacitor: pair BV, +5 heat (the pair's BV is not printed in any book; it matches Mordel and MegaMekLab)" : "PPC capacitor: pair BV, +5 heat");
     } else note(cap.mount, cap.mount.name, "not paired with a PPC the table lists, so its BV and heat are not counted");
   }
 
@@ -594,24 +659,30 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
 
   // Other equipment, added in full. A targeting computer adds nothing here: its 25 percent is the x1.25 on its weapons above.
   let equipment = 0;
+  const countedOnce = new Set<string>();
   for (const { mount, row } of items) {
     if (row.kind === "heat-sink" || row.kind === "jump-jet" || row.kind === "ammunition" || WEAPONS.has(row.id)) continue;
     const physical = own(PHYSICAL_BV.rows, row.id);
     const entry = EQUIPMENT.get(row.id);
+    // A mine dispenser is worth a 10-point minefield of its mine (TO:AUE p. 195): the record names no mine type, so the standard mine it carries unless another is named (p. 175).
+    const mine = entry ? undefined : dispenserBv(chosenMunition(row, undefined, catalog, record.editionId));
     if (physical) {
       const t = record.tons;
       const d = physical.damage;
-      const damage = typeof d === "number" ? d : physicalDamage(d, t);
-      equipment += damage * (tsm && !physical.fixed ? 2 : 1) * physical.factor * (aesArms.has(mount.location) ? aes.weaponFactor : 1);
+      if (physical.once && countedOnce.has(row.id)) continue;
+      if (physical.once) countedOnce.add(row.id);
+      // Talons already count the Triple-Strength Myomer doubling inside the damage they add.
+      const damage = d === "talons" ? talonsAddedDamage(t, tsm || industrialTsm) : typeof d === "number" ? d : physicalDamage(d, t);
+      equipment += damage * ((tsm || industrialTsm) && !physical.fixed && d !== "talons" ? 2 : 1) * physical.factor * (aesArms.has(mount.location) ? aes.weaponFactor : 1);
     } else if (MACHINE_GUN_ARRAY_IDS.includes(row.id)) {
       const guns = weapons.filter((w) => /machine-gun-(is|clan)$/.test(w.item.row.id) && w.item.mount.location === mount.location);
       equipment += BV_METHOD.machineGunArray * guns.reduce((s, w) => s + w.bv, 0);
     } else if (entry && !entry.options.defensive) equipment += entry.bv * (row.kind === "weapon" && aesArms.has(mount.location) ? aes.weaponFactor : 1);
+    else if (mine !== undefined) equipment += mine;
     else if (!entry && !LAM_BV.fuelSlotIds.includes(row.id) && own(CASE_ROWS, row.id) === undefined) unlisted({ mount, row }, "the books print no Battle Value for it");
   }
 
   // Industrial TSM counts the tonnage 1.15 times (v4.1, Calculate Weapon Battle Rating, step 8); it is not TSM for movement or physical damage.
-  const industrialTsm = chassis.myomer === "industrial-tsm" || items.some((i) => i.row.id === "industrial-tsm-is");
   // 10 percent of the tonnage for each limb with an Actuator Enhancement System (TO:AUE p. 192); with Triple-Strength Myomer the two are added.
   const tonnage = record.tons * ((tsm ? BV_METHOD.tsmTonnage : industrialTsm ? INDUSTRIAL_BV.tsmTonnage : 1) + aes.tonnageFactor * aesLimbs.size);
   weaponRating += ammunition + equipment + tonnage;
@@ -620,7 +691,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const speedMP = standardLam ? runForSpeed + Math.round(flank / 2) : runForSpeed + Math.ceil(jumpMP / 2);
   const speed = speedFactor(speedMP);
   // An IndustrialMech without Advanced Fire Control multiplies its Offensive Battle Rating by 0.9 (v4.1, Determine Speed Factor).
-  const noFireControl = industrialRulesOf(record) !== undefined && chassis.cockpit !== INDUSTRIAL_BV.fireControlCockpit;
+  const noFireControl = industrialRulesOf(record) !== undefined && chassis.cockpit !== INDUSTRIAL_BV.fireControlCockpit && chassis.fireControl !== true;
   const offensiveRating = weaponRating * speed * (noFireControl ? INDUSTRIAL_BV.offensiveFactor : 1);
 
   // ---- Final ----------------------------------------------------------------------------------------------------
@@ -630,7 +701,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   if (chassis.cockpit === "vrpp") note(undefined, "Virtual Reality Piloting Pod", "whether the torso-mounted cockpit's armor and final factors apply to it is not stated (IO:AE p. 190)");
   const kits = items.reduce((product, i) => product * (own(BV_RULE_ITEMS.finalMultiplier.multipliers, i.row.id) ?? 1), 1);
   // A drone operating system: the final BV is multiplied by 0.95 and no cockpit modifier applies (TO:AUE p. 193).
-  const sum = (defensiveRating + offensiveRating) * (drone ? BV_RULE_ITEMS.drone.finalFactor : (smallCockpit ? BV_METHOD.smallCockpit : 1) * (torsoCockpit ? TORSO_COCKPIT_BV.finalFactor : 1)) * kits;
+  const sum = (defensiveRating + offensiveRating) * (drone ? BV_RULE_ITEMS.drone.finalFactor : (smallCockpit ? BV_METHOD.smallCockpit : 1) * (torsoCockpit ? TORSO_COCKPIT_BV.finalFactor : 1) * (interfaceCockpit ? INTERFACE_COCKPIT_BV.finalFactor : 1)) * kits;
   const baseBv = roundHalfUp(sum);
   // Pilot interfaces take steps off the skills for the lookup (once per unit), never below 0.
   const steps = [SKILL_MODIFIERS.cockpits[chassis.cockpit], ...[...new Set(items.map((i) => i.row.id))].map((id) => SKILL_MODIFIERS.items[id])].filter((x) => x !== undefined);

@@ -1,10 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { BATTLE_ARMOR_BV, CASE_ROWS, DEAD_FIRE_AMMO_BV, DEFENSIVE_MUNITIONS, EQUIPMENT_BV, FACTORED_MUNITIONS, LAM_BV, LAUNCHER_MUNITIONS, SPECIAL_MUNITIONS, UNFIXED, UNLISTED_IS_ZERO, WEAPON_BV } from "../data/bv";
+import { BATTLE_ARMOR_BV, CASE_ROWS, DEAD_FIRE_AMMO_BV, DEFENSIVE_MUNITIONS, EQUIPMENT_BV, FACTORED_MUNITIONS, FLUID_MUNITIONS, LAM_BV, LAUNCHER_MUNITIONS, SPECIAL_MUNITIONS, UNFIXED, UNLISTED_IS_ZERO, WEAPON_BV } from "../data/bv";
 import { AMMUNITION } from "../data/equipment/ammunition";
 import { GOTHIC_EQUIPMENT } from "../data/equipment/gothic";
 import { OTHER } from "../data/equipment/other";
 import { WEAPONS } from "../data/equipment/weapons";
 import { battleValue, skillMultiplier, speedFactor } from "./bv";
+import { priceOf } from "./cost";
 import { createCatalog, expand } from "./catalog";
 import type { EquipmentRow } from "./catalog";
 import { bipedRecord, mount } from "./fixtures";
@@ -148,6 +149,13 @@ describe("the method's rules", () => {
     expect(battleValue(biped([m("ammo-ac-5-is", "LT"), m("prototype-case-is", "LT")]), catalog).defensive.explosiveAmmo).toBe(8);
   });
 
+  it("a Radical Heat Sink System adds the heat sink count x 0.4 to Heat Efficiency (IO:AE p. 190)", () => {
+    const plain = battleValue(biped([]), catalog);
+    const radical = battleValue(biped([m("radical-heat-sink-is", "LT")]), catalog);
+    expect(radical.offensive.heatEfficiency - plain.offensive.heatEfficiency).toBeCloseTo(bipedRecord().chassis.heatSinks.count * 0.4, 5);
+    expect(radical.unvalued).toEqual([]);
+  });
+
   it("Gauss weapons, and the items the books treat as one, cost one point a slot, but the Gauss ammunition is not explosive", () => {
     expect(battleValue(biped([m("gauss-rifle-is", "RT"), m("ammo-gauss-rifle-is", "RT")]), catalog).defensive.explosiveAmmo).toBe(7);
     expect(battleValue(biped([m("risc-emergency-coolant-system-is", "RT")]), catalog).defensive.explosiveAmmo).toBe(1);
@@ -282,12 +290,17 @@ describe("the method's rules", () => {
 
 describe("what the book does not print", () => {
   it("is reported and left out, never thrown over or guessed; equipment in no table counts 0, a special munition does not", () => {
-    const mounts = [m("medium-laser-is", "RA"), m("vehicular-mine-dispenser-is", "LT"), { ...m("x", null), equipmentId: null, name: "Frobnicator" }, m("ammo-inferno-is", "LT"), m("lift-hoist-is", "LA")];
+    const mounts = [m("medium-laser-is", "RA"), m("blue-shield-is", "LT"), { ...m("x", null), equipmentId: null, name: "Frobnicator" }, m("ammo-inferno-is", "LT"), m("lift-hoist-is", "LA")];
     const bv = battleValue(biped(mounts, { chassis: { ...bipedRecord().chassis, gyro: "mystery", heatSinks: { type: "plasma", count: 10 } } }), catalog);
     expect(bv.complete).toBe(false);
-    expect(bv.unvalued.map((u) => u.name).sort()).toEqual(["Frobnicator", "ammo-inferno-is", "gyro type \"mystery\"", "heat sink type \"plasma\"", "vehicular-mine-dispenser-is"]);
+    expect(bv.unvalued.map((u) => u.name).sort()).toEqual(["Frobnicator", "ammo-inferno-is", "blue-shield-is", "gyro type \"mystery\"", "heat sink type \"plasma\""]);
     expect(bv.zeroByRule.map((u) => u.name)).toEqual(["lift-hoist-is"]);
     expect(bv.offensive.weapons).toHaveLength(1);
+  });
+
+  it("a mine dispenser is worth a 10-point minefield of the standard mine (TO:AUE pp. 195, 197)", () => {
+    const bv = battleValue(biped([m("vehicular-mine-dispenser-is", "LT")]), catalog);
+    expect([bv.offensive.equipment, bv.unvalued]).toEqual([8, []]);
   });
 });
 
@@ -299,11 +312,28 @@ describe("the tables", () => {
   });
 });
 describe("Tactical Operations equipment", () => {
+  it("an interface cockpit multiplies the Final BV by 1.30, and with no gyro the 'Mech counts a standard one (IO:AE p. 187)", () => {
+    const chassis = bipedRecord().chassis;
+    const plain = battleValue(biped([m("medium-laser-is", "RA")]), catalog);
+    const machina = battleValue(biped([m("medium-laser-is", "RA")], { chassis: { ...chassis, cockpit: "interface", gyro: "none" } }), catalog);
+    expect([machina.defensive.gyro, machina.complete]).toEqual([plain.defensive.gyro, true]);
+    expect(machina.baseBv).toBe(Math.round((plain.defensive.rating + plain.offensive.rating) * 1.3));
+  });
+
   it("a PPC with a capacitor is worth the table's pair BV and runs 5 hotter", () => {
     const ppc = m("er-ppc-is", "RA");
     const bv = battleValue(biped([ppc, m("ppc-capacitor-is", "RA", { linkedTo: ppc.id })]), catalog);
     expect(bv.offensive.weapons[0]).toMatchObject({ unmodifiedBv: 343, heat: 20 });
     expect(bv.defensive.explosiveAmmo).toBe(4); // the pair is a Gauss weapon for the defensive rating: 3 + 1 slots
+  });
+
+  it("a Clan ER PPC with a capacitor is worth 548 and runs 5 hotter, as the Inner Sphere pairs do, and says the figure is not printed (owner 2026-12-03)", () => {
+    const ppc = m("er-ppc-clan", "RA");
+    const bv = battleValue(biped([ppc, m("ppc-capacitor-is", "RA", { linkedTo: ppc.id })]), catalog);
+    expect(bv.offensive.weapons[0]).toMatchObject({ unmodifiedBv: 548, heat: 20 });
+    expect(bv.offensive.weapons[0]?.notes.join(" ")).toMatch(/not printed/);
+    expect(bv.unvalued).toEqual([]);
+    expect(bv.defensive.explosiveAmmo).toBe(3); // 2 slots of Clan ER PPC and 1 of capacitor
   });
 
   it("a laser insulator takes 1 off its laser's heat, and coolant pods add heat capacity but cost defensive points", () => {
@@ -326,8 +356,10 @@ describe("Tactical Operations equipment", () => {
     // Alternative munitions added from TO:AUE p. 229 (mortar, remote sensor dispenser and Copperhead rounds): their Battle Value is the Battle Value work's to settle.
     const newMunitions = (r: EquipmentRow) => /^ammo-(mortar|copperhead|remote-sensor-dispenser)-/.test(r.id);
     // The mine and grenade choices are never mounted (their BV is the dispenser's or launcher's); Retro-Streak, the improved ATM and the fuel-air shells are valued by rule (data/bv.ts).
-    const byRule = (r: EquipmentRow) => r.choiceFor !== undefined || stemOf(r.id) in FACTORED_MUNITIONS.rows || stemOf(r.id) in DEFENSIVE_MUNITIONS.rows;
-    const leftOpen = (r: EquipmentRow) => byRule(r) || r.id in UNFIXED || SPECIAL_MUNITIONS.stems.includes(stemOf(r.id)) || LAUNCHER_MUNITIONS.stems.includes(stemOf(r.id)) || stemOf(r.id) in DEAD_FIRE_AMMO_BV.family || newMunitions(r);
+    const byRule = (r: EquipmentRow) => r.choiceFor !== undefined || stemOf(r.id) in FACTORED_MUNITIONS.rows || FLUID_MUNITIONS.stems.includes(stemOf(r.id)) || stemOf(r.id) in DEFENSIVE_MUNITIONS.rows;
+    // Rows only Master Rules, Revised prints (onlyEditions, no current book): their Battle Value is the edition's BV1 work, which the edition waits for.
+    const oldEditionOnly = (r: EquipmentRow) => r.onlyEditions !== undefined;
+    const leftOpen = (r: EquipmentRow) => byRule(r) || oldEditionOnly(r) || r.id in UNFIXED || SPECIAL_MUNITIONS.stems.includes(stemOf(r.id)) || LAUNCHER_MUNITIONS.stems.includes(stemOf(r.id)) || stemOf(r.id) in DEAD_FIRE_AMMO_BV.family || newMunitions(r);
     // Abomination-only rows (Gothic) have no Battle Value: Abominations carry none.
     const abominationOnly = (r: EquipmentRow) => r.units?.length === 1 && r.units[0] === "abomination";
     const open = catalog.all().filter((r) => !abominationOnly(r) && !known.has(r.id) && !zero(r) && !leftOpen(r) && !["heat-sink", "jump-jet"].includes(r.kind) && !LAM_BV.fuelSlotIds.includes(r.id) && !(r.id in CASE_ROWS));
@@ -359,6 +391,32 @@ describe("Dark Age, signature and enhancement rules (TO:AUE pp. 192-194, IO:AE p
   it("the Null-Signature System (10) and the Chameleon LPS (6) add their heat to movement heat together", () => {
     const heat = (...ids: string[]) => battleValue(biped(ids.map((id) => m(id, "CT"))), catalog).offensive.movementHeat - plain.offensive.movementHeat;
     expect([heat("null-signature-system-is"), heat("chameleon-lps-is"), heat("null-signature-system-is", "chameleon-lps-is")]).toEqual([10, 6, 16]);
+  });
+
+  it("an armored component adds 5 percent of the protected item's BV for each of its slots to the defensive rating, or 5 a slot for an item with no BV (TO:AUE p.192, table note J p.195)", () => {
+    const gauss = m("gauss-rifle-is", "RT");
+    const armored = biped([gauss, m("armored-component-is", "RT", { linkedTo: gauss.id })]);
+    expect(battleValue(armored, catalog).defensive.equipment - battleValue(biped([gauss]), catalog).defensive.equipment).toBe(0.05 * 320 * 7);
+    const bare = m("ac-2-is", "LT"); // 1 slot... a weapon with a BV of its own
+    const bareArmored = biped([bare, m("armored-component-is", "LT", { linkedTo: bare.id })]);
+    const slots = catalog.factsOf(bare, biped([bare]))?.slots ?? 0;
+    const bvOf = battleValue(biped([bare]), catalog).offensive.weapons[0]?.unmodifiedBv ?? 0;
+    expect(battleValue(bareArmored, catalog).defensive.equipment).toBeCloseTo(0.05 * bvOf * slots, 5);
+    const jets = m("jump-jet-is", "LL"); // no BV of its own: 5 points a slot
+    expect(battleValue(biped([jets, m("armored-component-is", "LL", { linkedTo: jets.id })]), catalog).defensive.equipment).toBe(5);
+  });
+
+  it("an armored component linked to no item stands for that many slots of a fixed part (its amount), 5 defensive points each", () => {
+    const base = battleValue(biped([]), catalog).defensive.equipment;
+    expect(battleValue(biped([m("armored-component-is", "CT", { amount: 3 })]), catalog).defensive.equipment - base).toBe(15);
+    expect(battleValue(biped([m("armored-component-is", "HD")]), catalog).defensive.equipment - base).toBe(5);
+  });
+
+  it("an armored component on the gyro takes 5 percent of the gyro's own BV a slot, as the gyro is counted in the defensive rating", () => {
+    const plain = battleValue(biped([]), catalog).defensive;
+    const armored = battleValue(biped([m("armored-component-is", "CT", { amount: 4, armors: "gyro" })]), catalog).defensive;
+    expect(plain.gyro).toBeGreaterThan(0);
+    expect(armored.equipment - plain.equipment).toBeCloseTo(4 * 0.05 * plain.gyro, 6);
   });
 
   it("HarJel II and III multiply the armor BV of their location and cost a defensive point a slot", () => {
@@ -397,11 +455,25 @@ describe("Dark Age, signature and enhancement rules (TO:AUE pp. 192-194, IO:AE p
   it("claws are 1 damage per 7 tons rounded up, doubled by Triple-Strength Myomer, times 1.275", () => {
     expect(battleValue(biped([m("claws-is", "RA")]), catalog).offensive.equipment).toBe(10.2);
     expect(battleValue(biped([m("claws-is", "RA"), m("tsm-is", "LT")]), catalog).offensive.equipment).toBe(20.4);
+    // Industrial TSM follows the TSM rules for damage (Total Warfare p. 143).
+    expect(battleValue(biped([m("claws-is", "RA")], { chassis: { ...bipedRecord().chassis, myomer: "industrial-tsm" } }), catalog).offensive.equipment).toBe(20.4);
   });
 
   it("a lance is 1 damage per 5 tons rounded up, doubled by Triple-Strength Myomer, times 1", () => {
     expect(battleValue(biped([m("lance-is", "RA")]), catalog).offensive.equipment).toBe(10);
     expect(battleValue(biped([m("lance-is", "RA"), m("tsm-is", "LT")]), catalog).offensive.equipment).toBe(20);
+  });
+
+  it("talons are worth only the damage they add to one kick (1.5 times the kick, after Triple-Strength Myomer), counted once however many legs carry them", () => {
+    const legs = (extra: Mount[] = [], patch: Partial<MechRecord> = {}) => biped([m("talons-clan", "LL"), m("talons-clan", "RL"), ...extra], patch);
+    // 50 tons: kick 10, with talons 15, so 5; with Triple-Strength Myomer kick 20, with talons 30, so 10.
+    expect(battleValue(legs(), catalog).offensive.equipment).toBe(5);
+    expect(battleValue(legs([m("tsm-is", "LT")]), catalog).offensive.equipment).toBe(10);
+    // 75 tons: kick 15, with talons 22.5 rounded up to 23, so 8. 100 tons: 20, 30, so 10, and 20 with Triple-Strength Myomer.
+    expect(battleValue(legs([], { tons: 75 }), catalog).offensive.equipment).toBe(8);
+    expect(battleValue(legs([], { tons: 100 }), catalog).offensive.equipment).toBe(10);
+    expect(battleValue(legs([m("tsm-is", "LT")], { tons: 100 }), catalog).offensive.equipment).toBe(20);
+    expect(battleValue(legs(), catalog).unvalued).toEqual([]);
   });
 
   it("the bulldozer and the aquatic survival system are defensive equipment", () => {
@@ -414,6 +486,9 @@ describe("items an IndustrialMech check against mordel.net turned up", () => {
   it("counts a fluid gun ammunition as inert (it carries water unless told otherwise) but an extended fuel tank slots as explosive", () => {
     const water = battleValue(biped([m("fluid-gun-is", "RA"), m("ammo-fluid-gun-is", "RT")]), catalog);
     expect(water.defensive.explosiveAmmo).toBe(0);
+    // A named fluid is worth the gun's own ammunition and, unless it is Water, is explosive (TO:AUE pp. 173-175, 227).
+    const fuel = battleValue(biped([m("fluid-gun-is", "RA"), m("ammo-flamer-inferno-fuel-is", "RT"), m("ammo-flamer-water-is", "RT")]), catalog);
+    expect([fuel.defensive.explosiveAmmo, fuel.offensive.ammunition, fuel.unvalued]).toEqual([15, 2, []]);
     const tank = battleValue(biped([m("extended-fuel-tank-is", "CT")]), catalog);
     expect(tank.defensive.explosiveAmmo).toBeGreaterThan(0);
     expect(tank.defensive.explosiveAmmo % 15).toBe(0);
@@ -421,6 +496,23 @@ describe("items an IndustrialMech check against mordel.net turned up", () => {
 
   it("quarters the heat of a one-shot rocket launcher", () => {
     expect(battleValue(biped([m("rocket-launcher-10-is", "RA")]), catalog).offensive.totalWeaponHeat).toBe(0.75);
+  });
+
+  it("makes a one-shot and an improved one-shot row of a launcher: the table's second BV figure, a quarter of the heat, the weight and the price (TM pp.291, 317, 342; TO:AUE pp.138, 221)", () => {
+    const rows = ["srm-6-os-is", "srm-6-ios-clan", "srm-2-ios-clan", "streak-srm-2-os-is"].map((id) => catalog.byId(id));
+    expect(rows.map((r) => [r?.name, r?.tons])).toEqual([["SRM 6 (OS)", 3.5], ["SRM 6 (I-OS)", 1], ["SRM 2 (I-OS)", 0.25], ["Streak SRM 2 (OS)", 2]]);
+    // The Inner Sphere one-shot option is extinct from 2800 to 3030, inside the Streak launcher's own years (2647 to 2845, then 3035).
+    expect(rows[3]?.availability).toEqual([{ from: 2676, to: 2800 }, { from: 3035 }]);
+    expect(rows.slice(0, 2).map((r) => (r ? priceOf(r)?.price : undefined))).toEqual([40_000, 64_000]);
+    const bv = battleValue(biped([m("srm-6-os-is", "RA"), m("srm-6-ios-clan", "LA")]), catalog);
+    expect([bv.offensive.weapons.map((w) => w.unmodifiedBv), bv.offensive.totalWeaponHeat, bv.unvalued]).toEqual([[12, 12], 2, []]);
+  });
+
+  it("counts 2 heat a hex, at least 6, for prototype improved jump jets, and the longer jump of the jets and a Mechanical Jump Booster (IO:AE p.97; TO:AUE p.192)", () => {
+    expect(battleValue(biped(many(2, "prototype-improved-jump-jet-is")), catalog).offensive.movementHeat).toBe(6);
+    expect(battleValue(biped(many(4, "prototype-improved-jump-jet-is")), catalog).offensive.movementHeat).toBe(8);
+    const booster = battleValue(biped([m("jump-jet-is", "CT"), m("mechanical-jump-booster-is", "LL", { amount: 6 }), m("mechanical-jump-booster-is", "RL", { amount: 6 })]), catalog);
+    expect([booster.offensive.jumpMP, booster.offensive.movementHeat, booster.unvalued]).toEqual([6, 3, []]);
   });
 
   it("multiplies the weapons by 0.8 and the final BV by 0.95 for a drone operating system", () => {

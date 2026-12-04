@@ -41,7 +41,7 @@ describe("an Inner Sphere and a Clan double heat sink together", () => {
     ["an Inner Sphere record at Fan-made", ["double", 10], [["double-clan", 4]], { techBase: "inner-sphere", rulesLevel: "fan-made" }, null],
     ["single with double at Advanced", ["single", 10], [["double-clan", 4]], {}, /FrankenMech or at Fan-made/, 53],
     ["single with double at Fan-made", ["single", 10], [["double-clan", 4]], { rulesLevel: "fan-made" }, null],
-    ["compact with laser at Advanced", ["compact", 10], [["laser", 4]], {}, /FrankenMech or at Fan-made/, 217],
+    ["compact with laser at Advanced", ["compact", 10], [["laser", 4]], {}, /FrankenMech or at Fan-made/, 128],
     ["three types at Fan-made", ["double", 10], [["double-clan", 2], ["single", 2]], { rulesLevel: "fan-made" }, null],
   ])("%s", (_name, main, extra, patch, message, page) => {
     const record = withSinks(main, extra, patch);

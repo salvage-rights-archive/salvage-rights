@@ -10,6 +10,7 @@ import type { RulesLevel } from "../data/chassis";
 import { bipedRecord, mount, mordelBiped, mordelOdd, mordelQuad, mordelWith } from "../rules/fixtures";
 import { fromMordel } from "../rules/mordel";
 import type { MechRecord } from "../rules/mech";
+import { splitRecord } from "../rules/omni";
 import EditorPage from "./EditorPage";
 import { openFamilyStorage } from "./storage";
 
@@ -17,8 +18,25 @@ import { openFamilyStorage } from "./storage";
 const PICTURE = "data:image/png;base64,iVBORw0KGgo=";
 const { readPicture } = vi.hoisted(() => ({ readPicture: vi.fn() }));
 vi.mock("./picture", async (original) => ({ ...(await original<typeof import("./picture")>()), readPicture }));
+// A saving that fails, for the tests that say what the editor does then: only a record or chassis other than the one opened is refused.
+const control = vi.hoisted(() => ({ failSaves: false }));
+vi.mock("./storage", async (original) => {
+  const real = await original<typeof import("./storage")>();
+  return {
+    ...real,
+    openFamilyStorage: async () => {
+      const storage = await real.openFamilyStorage();
+      return {
+        ...storage,
+        save: (record: Parameters<typeof storage.save>[0]) => (control.failSaves ? Promise.reject(new Error("disk full")) : storage.save(record)),
+        saveOmni: (chassis: Parameters<typeof storage.saveOmni>[0]) => (control.failSaves ? Promise.reject(new Error("disk full")) : storage.saveOmni(chassis)),
+      };
+    },
+  };
+});
 
 beforeEach(() => {
+  control.failSaves = false;
   globalThis.indexedDB = new IDBFactory();
   readPicture.mockReset();
   readPicture.mockResolvedValue({ ok: true, dataUrl: PICTURE });
@@ -69,7 +87,7 @@ describe("The 'Mech editor", () => {
     expect(await screen.findByRole("heading", { level: 1, name: "Test Walker TW-1" })).toBeTruthy();
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getByText("Designed by Nobody In Particular on mordel.net")).toBeTruthy();
-    expect(screen.getByText("Mordel's figures: Battle Value 1000, cost 2000000 C-bills, rules level Introductory, era Succession Wars")).toBeTruthy();
+    expect(screen.getByText("Mordel's figures: BV2 1000, cost 2000000 C-bills, rules level Introductory, era Succession Wars")).toBeTruthy();
     cleanup();
     await saved(mordelOdd(), true);
     await open("own-1");
@@ -251,7 +269,7 @@ describe("The 'Mech editor", () => {
     expect(markerOf("Gyro")).toBe("Changed since import");
     expect(markerOf("Cockpit")).toBeUndefined();
     // The readout texts are in a section closed by default, and an edit to one is marked.
-    expect((screen.getByText("Readout").closest("details") as HTMLDetailsElement).open).toBe(false);
+    expect((screen.getByText("Readout: the unit's written description").closest("details") as HTMLDetailsElement).open).toBe(false);
     await user.type(screen.getByLabelText("Overview"), "!");
     expect(markerOf("Overview")).toBe("Changed since import");
     await openActions(user, "Left Arm");
@@ -510,5 +528,194 @@ describe("The size and link of a mount", () => {
     await openActions(user, "Left Torso", "a2");
     await user.selectOptions(await screen.findByLabelText("a2 is linked to"), "l2");
     await waitFor(() => { expect(bare()).toBeNull(); });
+  });
+});
+
+describe("The 'Mech editor under Master Rules, Revised", () => {
+  const under = (patch: Partial<MechRecord> = {}): MechRecord => bipedRecord({ id: "mr-1", editionId: "master-rules-revised", year: null, rulesLevel: "standard", mounts: [], ...patch });
+  const openUnder = async (record: MechRecord) => {
+    await (await openFamilyStorage()).save(record);
+    await open(record.id);
+    const card = (await screen.findByRole("heading", { level: 2, name: "Identity" })).closest("section");
+    if (!card) throw new Error("no identity card");
+    return card;
+  };
+  const texts = (select: HTMLElement) => [...(select as HTMLSelectElement).options].map((o) => o.text);
+
+  it("shows the rules level as the edition's books name it, no year or era, and offers the BattleMech and OmniMech, Inner Sphere and Clan, and no Mixed", async () => {
+    const card = await openUnder(under());
+    for (const label of ["Year", "Era"]) expect(within(card).queryByLabelText(label), label).toBeNull();
+    // Plan 9: the edition has levels of its own; Introductory, Advanced and Experimental are hidden, the books' Level Two and Level Three come first.
+    expect(texts(within(card).getByLabelText("Rules level"))).toEqual(["Level Two", "Level Three", "Licensed non-canon", "Fan-made", "Unlimited"]);
+    expect((within(card).getByLabelText("Rules level") as HTMLSelectElement).value).toBe("standard");
+    expect([...card.querySelectorAll("label")].map((l) => l.textContent).slice(0, 5)).toEqual(["Name", "Model", "Type", "Rules level", "Configuration"]);
+    expect(texts(within(card).getByLabelText("Type"))).toEqual(["BattleMech", "OmniMech"]);
+    expect(texts(within(card).getByLabelText("Tech base"))).toEqual(["Inner Sphere", "Clan"]);
+    expect(texts(within(card).getByLabelText("Configuration"))).toEqual(["Biped", "Quad"]);
+    expect(screen.queryByLabelText(/FrankenMech/)).toBeNull();
+    expect(screen.queryByText("Patchwork armor")).toBeNull();
+  });
+
+  it("cites the book under Type: construction p. 115 for a BattleMech and p. 129 for an OmniMech", async () => {
+    const card = await openUnder(under());
+    const type = within(card).getByLabelText("Type");
+    const note = () => document.getElementById(type.getAttribute("aria-describedby") ?? "")?.textContent ?? "";
+    expect(note()).toMatch(/BattleTech Master Rules, Revised Edition \(FanPro\), p\. 115\.$/);
+    cleanup();
+    const omni = await openUnder(under({ id: "mr-2", unitType: "omnimech" }));
+    const omniType = within(omni).getByLabelText("Type");
+    expect(document.getElementById(omniType.getAttribute("aria-describedby") ?? "")?.textContent).toMatch(/BattleTech Master Rules, Revised Edition \(FanPro\), p\. 129\.$/);
+  });
+
+  it("shows no tournament check, which asks Standard rules and a year the book never names, and keeps it under Total Warfare", async () => {
+    await openUnder(under());
+    expect(screen.queryByRole("heading", { name: "Tournament check" })).toBeNull();
+    expect(screen.queryByText(/no year or era/)).toBeNull();
+    cleanup();
+    await openUnder(bipedRecord({ id: "tw-3", editionId: "total-warfare", year: 3070, rulesLevel: "standard" }));
+    expect(await screen.findByRole("heading", { name: "Tournament check" })).toBeTruthy();
+  });
+
+  it("hides the FrankenMech option even for a unit that came with a higher level, which now shows as Level Three, and offers patchwork armor there (Maximum Tech p. 75)", async () => {
+    const card = await openUnder(under({ rulesLevel: "experimental", year: 3100 }));
+    expect((within(card).getByLabelText("Rules level") as HTMLSelectElement).value).toBe("experimental");
+    expect(within(card).queryByLabelText("Year")).toBeNull();
+    expect(screen.queryByLabelText(/FrankenMech/)).toBeNull();
+    expect(screen.getByText("Patchwork armor")).toBeTruthy();
+  });
+
+  it("lists the book's equipment in the picker at the level of the unit, in the edition's words, and names the level under Total Warfare", async () => {
+    const user = userEvent.setup();
+    await openUnder(under());
+    await user.click(await screen.findByRole("button", { name: "Add equipment" }));
+    const dialog = await screen.findByRole("dialog");
+    const status = within(dialog).getByRole("status").textContent ?? "";
+    expect(status).toMatch(/^\d+ items? in \d+ groups?, at Level Two or below$/);
+    expect(dialog.textContent).not.toMatch(/Level Two level/);
+    // "Show everything" would only lift the tech base here, and the book keeps each base to its own equipment: there is nothing for it to show, so it is not offered.
+    expect(within(dialog).queryByLabelText("Show everything")).toBeNull();
+    cleanup();
+    await openUnder(bipedRecord({ id: "tw-2", editionId: "total-warfare", year: 3070, rulesLevel: "standard" }));
+    await user.click(await screen.findByRole("button", { name: "Add equipment" }));
+    expect(within(await screen.findByRole("dialog")).getByRole("status").textContent).toMatch(/at Standard level or below$/);
+    expect(within(screen.getByRole("dialog")).getByLabelText("Show everything")).toBeTruthy();
+  });
+
+  it("keeps a unit saved under Total Warfare showing and editing as it was, whatever edition the home page has picked", async () => {
+    const card = await openUnder(bipedRecord({ id: "tw-1", editionId: "total-warfare", year: 3070, rulesLevel: "standard" }));
+    expect(screen.getByText("Built under: Total Warfare / TechManual")).toBeTruthy();
+    for (const label of ["Rules level", "Year", "Era"]) expect(within(card).getByLabelText(label), label).toBeTruthy();
+  });
+});
+
+describe("The 'Mech editor: copy to another edition", () => {
+  const tw = (): MechRecord => bipedRecord({ id: "tw-copy", editionId: "total-warfare", year: 3025, rulesLevel: "introductory", mounts: [mount("m", "light-ppc-is", "RA", 0)] });
+
+  it("copies the saved unit to the chosen edition, says what it lacks first, and opens the copy in its own editor", async () => {
+    const user = userEvent.setup();
+    const storage = await openFamilyStorage();
+    await storage.save(tw());
+    await open("tw-copy");
+    const button = await screen.findByRole("button", { name: "Copy to another edition" });
+    await user.click(button);
+    const dialog = await screen.findByRole("dialog", { name: /^Copy .* to another edition$/ });
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    expect(within(within(dialog).getByRole("list", { name: "What Master Rules, Revised does not have" })).getByText("Light PPC")).toBeTruthy();
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    await waitFor(async () => {
+      expect(await storage.list()).toHaveLength(2);
+    });
+    const copy = (await storage.list()).flatMap((e) => (e.record ? [e.record] : [])).find((r) => r.id !== "tw-copy");
+    // The Light PPC the source carries is on no list of the edition, so the copy is at the level its lists open at.
+    expect(copy).toMatchObject({ editionId: "master-rules-revised", rulesLevel: "unlimited", year: null });
+    expect(await screen.findByText("Built under: Master Rules, Revised")).toBeTruthy();
+    expect((await stored("tw-copy"))?.editionId).toBe("total-warfare");
+  });
+
+  it("says in the new editor that it is a copy and what the copy lacks, and puts focus on the page heading", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).save(tw());
+    await open("tw-copy");
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition" }));
+    const dialog = await screen.findByRole("dialog");
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    await screen.findByText("Built under: Master Rules, Revised");
+    const notes = screen.getByText("Copy notes").closest("details") as HTMLElement;
+    expect(notes.textContent).toContain("Copied from Total Warfare / TechManual.");
+    expect(notes.textContent).toContain("Light PPC");
+    expect(notes.textContent).toContain("Year");
+    await waitFor(() => {
+      expect(document.activeElement).toBe(screen.getByRole("heading", { level: 1 }));
+    });
+  });
+
+  it("tells the player the copy could not be saved, and stays on the unit", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).save(tw());
+    await open("tw-copy");
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition" }));
+    const dialog = await screen.findByRole("dialog");
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    control.failSaves = true;
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    expect((await screen.findByRole("alert")).textContent).toBe("We could not save that on this device.");
+    expect(screen.getByText("Built under: Total Warfare / TechManual")).toBeTruthy();
+    expect(await (await openFamilyStorage()).list()).toHaveLength(1);
+  });
+
+  it("copies an OmniMech chassis with its configurations from the editor", async () => {
+    const user = userEvent.setup();
+    const storage = await openFamilyStorage();
+    await storage.saveOmni(splitRecord({ ...tw(), unitType: "omnimech", id: "omni-copy" }, [], () => "cfg-1"));
+    await open("omni-copy");
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition" }));
+    const dialog = await screen.findByRole("dialog");
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    expect(within(within(dialog).getByRole("list", { name: "What Master Rules, Revised does not have" })).getByText("Light PPC")).toBeTruthy();
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    await waitFor(async () => {
+      expect(await storage.list()).toHaveLength(2);
+    });
+    const copy = (await storage.list()).flatMap((e) => (e.chassis ? [e.chassis] : [])).find((c) => c.id !== "omni-copy");
+    expect(copy).toMatchObject({ editionId: "master-rules-revised", primaryId: "cfg-1", rulesLevel: "unlimited", year: null });
+    expect(copy?.configurations).toHaveLength(1);
+    expect(await screen.findByText("Built under: Master Rules, Revised")).toBeTruthy();
+  });
+
+  it("says why the copy button waits, to a screen reader as well", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).save(tw());
+    await open("tw-copy");
+    const button = await screen.findByRole<HTMLButtonElement>("button", { name: "Copy to another edition" });
+    expect(button.getAttribute("aria-describedby")).toBeNull();
+    await user.clear(await field("Model"));
+    await user.type(await field("Model"), "TW-9");
+    expect(button.disabled).toBe(true);
+    const hint = button.getAttribute("aria-describedby");
+    expect(hint).not.toBeNull();
+    expect(document.getElementById(hint ?? "")?.textContent).toBe("Save first: the copy is made from what is saved");
+  });
+
+  it("waits for Save while there are unsaved changes, and Escape closes the dialog and returns focus to the button", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).save(tw());
+    await open("tw-copy");
+    const button = await screen.findByRole<HTMLButtonElement>("button", { name: "Copy to another edition" });
+    await user.click(button);
+    await screen.findByRole("dialog");
+    await user.keyboard("{Escape}");
+    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(document.activeElement).toBe(button);
+    await user.clear(await field("Model"));
+    await user.type(await field("Model"), "TW-9");
+    expect(button.disabled).toBe(true);
+  });
+
+  it("is not offered for a Gothic unit", async () => {
+    await (await openFamilyStorage()).save(bipedRecord({ id: "g-1", editionId: "gothic", year: 3015, rulesLevel: "standard", mounts: [] }));
+    await open("g-1");
+    await screen.findByRole("heading", { level: 1 });
+    expect(screen.queryByRole("button", { name: "Copy to another edition" })).toBeNull();
   });
 });

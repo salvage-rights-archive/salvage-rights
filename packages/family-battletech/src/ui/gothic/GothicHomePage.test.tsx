@@ -54,6 +54,19 @@ describe("BattleTech: Gothic home", () => {
     expect(screen.queryByText(/FS9-HB/)).toBeNull();
   });
 
+  it("spells Battle Value 2 out once on the page: under the saved list when a 'Mech is saved, else with the box 'Mechs", async () => {
+    open(GOTHIC_HOME, [GOTHIC_HOME, <GothicHomePage />]);
+    expect(await screen.findByText("No Gothic 'Mechs saved yet.")).toBeTruthy();
+    expect(screen.getAllByText("BV2 is Battle Value 2, the TechManual system.")).toHaveLength(1);
+    expect(screen.getByText("BV2 is Battle Value 2, the TechManual system.").closest("section")?.getAttribute("aria-labelledby")).toBe("bt-box");
+    cleanup();
+    await (await openFamilyStorage()).save(await boxCopy("g1"));
+    open(GOTHIC_HOME, [GOTHIC_HOME, <GothicHomePage />]);
+    expect(await screen.findByRole("link", { name: "Open Firestarter FS9-HB" })).toBeTruthy();
+    expect(screen.getAllByText("BV2 is Battle Value 2, the TechManual system.")).toHaveLength(1);
+    expect(screen.getByText("BV2 is Battle Value 2, the TechManual system.").closest("section")?.getAttribute("aria-labelledby")).toBe("bt-saved");
+  });
+
   it("starts from a box 'Mech: saves a copy of its own and opens the Gothic editor on it", async () => {
     const user = userEvent.setup();
     const spec = GOTHIC_BOX_SPECS.find((s) => s.model === "FS9-HB");

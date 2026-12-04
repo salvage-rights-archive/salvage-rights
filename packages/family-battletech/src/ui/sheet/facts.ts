@@ -1,18 +1,19 @@
 // The words and figures the record sheet prints for a 'Mech, worked out once so the drawing and the screen reader's copy
 // of the sheet say the same thing.
-import { editionName } from "../../data/editions";
+import { ALL_EDITIONS, bvLabel, editionName } from "../../data/editions";
 import { DAZZLE, HANDLER } from "../../data/gothic";
 import { SHEET_HEAT_SINKS, TECH_BASE_NAMES } from "../../data/sheet";
 import { ammoLines, ammoSlotLabels, inventoryLines } from "../../rules/catalog";
 import type { Catalog, InventoryLine } from "../../rules/catalog";
-import { battleValue as battleValueOf } from "../../rules/bv";
+import { battleValueOf } from "../../rules/battle-value";
 import { BV_METHOD } from "../../data/bv";
 import { changedSinceImport } from "../../rules/mordel";
 import { levelOfRecord, levelRow } from "../../rules/levels";
-import { rulesetOf } from "../../data/rulesets";
+import { asksLevels, rulesetOf } from "../../data/rulesets";
 import type { GameId } from "../../data/rulesets";
-import { ARMOR } from "../../data/chassis";
-import { armorTypeAt, layout as buildLayout, locationName, patchworkActive, structurePoints, totalHeatSinks, walkMP, weights } from "../../rules/mech";
+import { jumpPackMP } from "../../rules/bv1";
+import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
+import { armorTypeAt, layout as buildLayout, locationName, mechTypeOf, patchworkActive, structurePoints, totalHeatSinks, walkMP, weights } from "../../rules/mech";
 import { configurationLevel } from "../../rules/omni";
 import { equipmentItems, heatSinkCapacity, mascOf, movementPenalty, penalisedMovement, tsmOf } from "../../rules/walk";
 import type { Layout, LocationCode, MechRecord } from "../../rules/mech";
@@ -64,14 +65,21 @@ export interface SheetFacts {
   frankenmech: boolean;
   techBase: string;
   edition: string;
-  level: string;
+  /** The rules level, or none where the edition's book marks no levels: the sheet prints no level line then. */
+  level: string | undefined;
   year: string | undefined;
   inventory: InventoryLine[];
   /** `(LRM 5) 24, (AC/10) 10`, or "" when there is no ammunition. */
   ammo: string;
+  /** What the sheet calls the figure: BV2 or BV1, by the record's edition. */
+  bvLabel: "BV1" | "BV2";
   battleValue: string;
   /** Where the Battle Value came from: Mordel gave it, or we worked it out with the default pilot (Gunnery 4, Piloting 5). */
   battleValueFrom: string;
+  /** Under an edition with its own book, how the engine runs where its rules say it makes heat of its own (the extra-extralight engine, Maximum Tech p. 58), with the page. */
+  engineHeatNote?: string;
+  /** Under an edition with Level Three rules, when one changes the figure: why the book's unit tables print another (Level Two's), and the short form for the sheet's own line. */
+  battleValueNote?: { full: string; short: string };
   heatSinks: HeatSinkFacts;
   layout: Layout;
   /** What each ammunition slot of the critical table prints, by mount id. */
@@ -107,6 +115,12 @@ export function withDazzle(lines: InventoryLine[]): InventoryLine[] {
     if (!isLaser(line) || !Number.isInteger(heat) || !Number.isInteger(damage)) return [line];
     return [line, { ...line, qty: 0, name: "Dazzle", location: "", heat: String(Math.max(DAZZLE.minHeat, Math.floor(heat / DAZZLE.heatDivisor))), damage: String(Math.max(DAZZLE.minDamage, Math.floor(damage / DAZZLE.damageDivisor))), sub: true as const }];
   });
+}
+
+/** The edition's line on the sheet: its name, and, under an edition with a book of its own, the book's printing too. */
+export function editionLine(editionId: string, ruleset: ReturnType<typeof rulesetOf>): string {
+  const printing = ruleset.rules === undefined ? undefined : ALL_EDITIONS.find((e) => e.id === editionId)?.books.find((b) => b.role === "play")?.printing;
+  return printing === undefined ? editionName(editionId) : `${editionName(editionId)} (${printing})`;
 }
 
 export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazzle?: boolean } = {}): SheetFacts {
@@ -145,9 +159,12 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   const structure = structurePoints(record);
   const codes = layout.supported ? layout.locations : (Object.keys(record.armor) as LocationCode[]);
   // A box design keeps its printed value only until it is changed; after that the figure is ours. mordel.net imports always keep theirs.
-  const printed = record.source?.values.battleValue;
+  // A source's figure (mordel.net, a printed sheet) is always BV2: under a BV1 label it is not the unit's figure, so the sheet prints ours.
+  const printed = bvLabel(record.editionId, mechTypeOf(record).id) === "BV1" ? undefined : record.source?.values.battleValue;
   const imported = record.source?.kind === "book" && changedSinceImport(record).size > 0 ? undefined : printed;
   const isBase = record.omni?.isBase === true;
+  const enginePart = Object.hasOwn(ENGINE_TYPES.types, record.chassis.engine.type) ? ENGINE_TYPES.types[record.chassis.engine.type] : undefined;
+  const engineHeat = ruleset.rules === undefined || enginePart?.rules === undefined ? undefined : `${enginePart.rules}${enginePart.rulesCite === undefined ? "" : ` (${enginePart.rulesCite.book}, p. ${String(enginePart.rulesCite.page)})`}`;
   const computed = imported === undefined && !isBase ? battleValueOf(record, catalog) : undefined;
   // An OmniMech configuration prints the level of its contents, never below Standard; the base prints its pod space where a Battle Value would go.
   const total = isBase ? weights(record, catalog.factsOf).total : null;
@@ -159,18 +176,21 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     run: moved === null ? DASH : String(moved.run),
     walkBest: moved !== null && walkMost > moved.walk ? String(walkMost) : undefined,
     runBest: moved !== null && runMost > moved.run ? String(runMost) : undefined,
-    jump: penalty.noJump ? "0" : taken(jumpJets, jumpJets > 0 ? penalty.jump : 0),
+    jump: `${penalty.noJump ? "0" : taken(jumpJets, jumpJets > 0 ? penalty.jump : 0)}${jumpPackMP(record, catalog) > 0 ? ` (${String(jumpPackMP(record, catalog))} with the jump pack)` : ""}`,
     movementNote: [...(moved === null || record.configuration !== "quadvee" ? [] : [quadveeVehicleMode(record, moved.walk, moved.run)]), ...penalty.short].join("; ") || undefined,
     tons: String(record.tons),
     frankenmech: record.frankenmech !== undefined,
     techBase: Object.hasOwn(TECH_BASE_NAMES, record.techBase) ? (TECH_BASE_NAMES[record.techBase] ?? record.techBase) : record.techBase,
-    edition: editionName(record.editionId),
-    level: levelRow(record.omni ? configurationLevel(record, catalog) : levelOfRecord(record, catalog), ruleset).label,
+    edition: editionLine(record.editionId, ruleset),
+    bvLabel: bvLabel(record.editionId, mechTypeOf(record).id),
+    level: asksLevels(ruleset) ? levelRow(record.omni ? configurationLevel(record, catalog) : levelOfRecord(record, catalog), ruleset).label : undefined,
     year: record.year === null ? undefined : String(record.year),
     inventory: gothic && options.dazzle === true ? withDazzle(inventoryLines(record, catalog)) : inventoryLines(record, catalog),
     ammo,
     battleValue: isBase ? DASH : imported !== undefined ? imported.toLocaleString("en-US") : `${computed?.complete === false ? "at least " : ""}${(computed?.total ?? 0).toLocaleString("en-US")}`,
     battleValueFrom: isBase ? (total === null ? "the base has none" : `the base has none; pod space ${String(Math.round((record.tons - total) * 1000) / 1000)} tons`) : imported !== undefined ? (record.source?.kind === "book" ? "as printed on the sheet" : "mordel.net") : "calculated, pilot 4/5",
+    ...(computed?.levelThreeNote === undefined || computed.levelTwoTotal === undefined ? {} : { battleValueNote: { full: computed.levelThreeNote, short: `At Level Two ${computed.levelTwoTotal.toLocaleString("en-US")}` } }),
+    ...(engineHeat === undefined ? {} : { engineHeatNote: engineHeat }),
     heatSinks: {
       line: `${label} Heat Sinks: ${counts} (${dissipation})`,
       summary: `${label}, ${counts} (${dissipation})`,

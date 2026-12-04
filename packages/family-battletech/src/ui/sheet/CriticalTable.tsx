@@ -14,7 +14,7 @@ const PITCH = 24;
 const SLOT_TYPE = 21;
 const COLUMN_GAP = 6;
 /** The shade behind fixed equipment: light enough that the black type stays plain on a printout. */
-const FIXED_SHADE = "#d9d9d9";
+export const FIXED_SHADE = "#d9d9d9";
 
 /** One location: its name, then its slots in groups of six, a 12-slot location marked 1-3 and 4-6 at the left. */
 function Location({ code, layout, labels, fixed, x, y, width }: { code: LocationCode; layout: Layout; labels: ReadonlyMap<string, string>; fixed: ReadonlySet<string>; x: number; y: number; width: number }) {

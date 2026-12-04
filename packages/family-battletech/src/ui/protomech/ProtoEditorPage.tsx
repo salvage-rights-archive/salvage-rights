@@ -1,7 +1,7 @@
 // The ProtoMech editor: one saved ProtoMech, edited in place, with the rules check beside it, the same layout and controls as the 'Mech editor. The page holds the
 // record's history (for Undo and Redo), derives everything else from the current record, and hands each panel what it shows and an `onEdit(change)` callback.
-import { useEffect, useMemo, useState } from "react";
-import { Link, useLocation, useSearchParams } from "react-router";
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
+import { Link, useLocation, useNavigate, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { tally } from "../../rules/protomech/build";
@@ -9,14 +9,21 @@ import { checkProto } from "../../rules/protomech/checks";
 import type { ProtoFinding } from "../../rules/protomech/checks";
 import type { ProtoRecord } from "../../rules/protomech/record";
 import { protoTitle } from "../../rules/protomech/record";
+import { copyState, copyTargets } from "../../rules/copy-edition";
+import type { Lack } from "../../rules/copy-edition";
+import { copyProtoToEdition } from "../../rules/protomech/copy";
+import { editionName } from "../../data/editions";
+import CopyEdition from "../editor/CopyEdition";
+import { COPY_FAILED, cameFromCopy, importNotes, notesTitleOf } from "../editor/copyNotes";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
-import { STORAGE_READ_FAILED } from "../storage";
+import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import UnitBoundary from "../UnitBoundary";
 import { fieldId } from "../aero/fields";
 import { ArmorPanel, ChassisPanel, FindingsPanel, IdentityPanel, OfficialBadge, OfficialPanel, RatingPanel, WeaponsPanel } from "./ProtoPanels";
+import { protoBookUi } from "./book";
 import { locationDomId, mountDomId } from "./edit";
-import { CLASSIC_HOME, sheetHref } from "./routes";
+import { CLASSIC_HOME, editorHref, sheetHref } from "./routes";
 import { downloadProto, openProtoStorage } from "./storage";
 import type { ProtoStorage } from "./storage";
 import "./protomech.scss";
@@ -88,16 +95,46 @@ export function targetFor(where: ProtoFinding["where"], record: ProtoRecord): st
 function Editor({ initial, catalog, storage }: { initial: ProtoRecord; catalog: Catalog; storage: ProtoStorage }) {
   const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
   const [weightOpen, setWeightOpen] = useState(false);
-  // What an import from Mordel could not match, handed over by the Import page.
+  const [copying, setCopying] = useState(false);
+  const navigate = useNavigate();
+  // What the page that opened this editor said: what an import from Mordel could not match, or what a copy to another edition lacks. Shown under the unit, as the 'Mech editor shows an import's.
   const state: unknown = useLocation().state;
-  const stateNotes = typeof state === "object" && state !== null && "notes" in state ? (state as { notes: unknown }).notes : undefined;
-  const notes = Array.isArray(stateNotes) ? stateNotes.filter((n): n is string => typeof n === "string") : [];
+  const notes = importNotes(state);
+  const notesId = useId();
+  const copyHintId = useId();
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  const fromCopy = cameFromCopy(state);
+  useEffect(() => {
+    // A copy opens at its heading, so a screen reader starts on the copy and not on the button that made it.
+    if (fromCopy) headingRef.current?.focus();
+  }, [fromCopy]);
 
   const findings = useMemo(() => checkProto(record, catalog), [record, catalog]);
   const weight = useMemo(() => tally(record, catalog), [record, catalog]);
   const errorAt = useMemo(() => findings.filter((f) => f.level === "error" && f.where?.location !== undefined).map((f) => f.where?.location ?? ""), [findings]);
 
   const title = protoTitle(record);
+  const book = protoBookUi(record.editionId);
+  /** What another edition lacks of what is saved, and the copy under it, saved and opened in its own editor. */
+  const copyLacks = useCallback((target: string): Lack[] => copyProtoToEdition(record, target, catalog).lacks, [record, catalog]);
+  const copyTo = async (target: string) => {
+    setCopying(false);
+    // The copy is made outside the save try: a copy that cannot be made is not a save that failed.
+    let made: ReturnType<typeof copyProtoToEdition>;
+    try {
+      made = copyProtoToEdition(record, target, catalog);
+    } catch {
+      setStatus(COPY_FAILED);
+      return;
+    }
+    try {
+      await storage.save(made.record);
+    } catch {
+      setStatus(STORAGE_WRITE_FAILED);
+      return;
+    }
+    void navigate(editorHref(made.record.id), { state: copyState(record.editionId, target, made.lacks) });
+  };
   const limit = record.tons * 1000;
   const weightText = `${String(weight.total)} of ${String(limit)} kg${weight.unknown.length > 0 ? ", not counting what could not be weighed" : ""}`;
 
@@ -108,8 +145,8 @@ function Editor({ initial, catalog, storage }: { initial: ProtoRecord; catalog: 
           <Link className="bt-back" to={CLASSIC_HOME}>
             <span aria-hidden="true">&larr; </span>Your Classic units
           </Link>
-          <h1 tabIndex={-1}>{title || "Unnamed ProtoMech"}</h1>
-          <p className="bt-hint">ProtoMech, built under TechManual construction.</p>
+          <h1 ref={headingRef} tabIndex={-1}>{title || "Unnamed ProtoMech"}</h1>
+          <p className="bt-hint">{book === undefined ? "ProtoMech, built under TechManual construction." : `Built under: ${editionName(record.editionId)}`}</p>
           <p><OfficialBadge record={record} /></p>
         </div>
         <div className="bt-actions">
@@ -118,6 +155,17 @@ function Editor({ initial, catalog, storage }: { initial: ProtoRecord; catalog: 
           <button type="button" className="bt-button bt-button--secondary" disabled={!canUndo} onClick={undo}>Undo</button>
           <button type="button" className="bt-button bt-button--secondary" disabled={!canRedo} onClick={redo}>Redo</button>
           <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadProto(record); setStatus("Export started."); }}>Export</button>
+          {/* Copies what is saved, so it waits for Save: the copy opens in its own editor. Offered only where another edition builds ProtoMechs. */}
+          {copyTargets(record.editionId, "protomech").length > 0 && (
+            <button type="button" className="bt-button bt-button--secondary" disabled={dirty} aria-describedby={dirty ? copyHintId : undefined} onClick={() => { setCopying(true); }}>
+              Copy to another edition
+            </button>
+          )}
+          {dirty && (
+            <span id={copyHintId} className="sr-visually-hidden">
+              Save first: the copy is made from what is saved
+            </span>
+          )}
           <button type="button" className="bt-weight__toggle" aria-expanded={weightOpen} aria-controls="pm-weight-lines" onClick={() => { setWeightOpen(!weightOpen); }}>
             {weightText}
           </button>
@@ -140,8 +188,8 @@ function Editor({ initial, catalog, storage }: { initial: ProtoRecord; catalog: 
         )}
         {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
         {notes.length > 0 && (
-          <details className="bt-notes">
-            <summary>Import notes</summary>
+          <details className="bt-notes" open={fromCopy}>
+            <summary id={notesId}>{notesTitleOf(state)}</summary>
             <ul>
               {notes.map((note) => (
                 <li key={note}>{note}</li>
@@ -166,6 +214,20 @@ function Editor({ initial, catalog, storage }: { initial: ProtoRecord; catalog: 
         <WeaponsPanel record={record} catalog={catalog} onEdit={edit} />
       </div>
 
+      {copying && (
+        <CopyEdition
+          name={title || "this ProtoMech"}
+          editionId={record.editionId}
+          family="protomech"
+          lacksFor={copyLacks}
+          onCopy={(target) => {
+            void copyTo(target);
+          }}
+          onClose={() => {
+            setCopying(false);
+          }}
+        />
+      )}
       {blocker.state === "blocked" && <LeaveConfirm proceed={blocker.proceed} reset={blocker.reset} />}
     </div>
   );

@@ -2,6 +2,7 @@
 // structure at a smaller scale. Choosing a location anywhere selects it for the whole page.
 import { useState } from "react";
 import { ARMOR } from "../../data/chassis";
+import { listedLevel, rulesetOf } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
 import { partChoices } from "../../rules/availability";
 import { patchworkOffered } from "../../rules/levels";
@@ -15,6 +16,12 @@ import type { DollUse } from "../doll/layouts";
 import { shieldPoints } from "../../rules/shields";
 import { NumberField, SelectField, fieldId, setPatchwork } from "../EditorPage";
 import type { OnEdit } from "../EditorPage";
+
+/** Where the rule for patchwork armor is printed for the record's edition: the book that lists it (Maximum Tech p. 75 under Master Rules, Revised), else Tactical Operations. */
+const patchworkCite = (editionId: string): string => {
+  const by = listedLevel("part", "option:patchwork", rulesetOf(editionId));
+  return by === undefined ? "Tactical Operations: Advanced Units and Equipment, p. 189" : `${by.book}, p. ${String(by.page)}`;
+};
 
 const WITH_REAR: string[] = ["CT", "LT", "RT"];
 /** Where each location's field sits in the body-shaped grid: [row, column]. A quad's legs take the arms' and legs' places:
@@ -201,7 +208,7 @@ export default function ArmorPanel({
         <details className="bt-patchwork" open={patchwork || undefined}>
           <summary>Patchwork armor</summary>
           <p className="bt-hint">
-            {`A different armor type in each location (Tactical Operations: Advanced Units and Equipment, p. 189). Each location weighs its own armor, rounded up to the half ton, and its type takes its slots in that location. The armor points of one location are all of one type.`}
+            {`A different armor type in each location (${patchworkCite(record.editionId)}). Each location weighs its own armor, rounded up to the half ton, and its type takes its slots in that location. The armor points of one location are all of one type.`}
           </p>
           <div className="bt-grid">
             {locations.map((location) => (
@@ -210,7 +217,7 @@ export default function ArmorPanel({
                 id={`field-patchwork-${location}`}
                 label={`${locationName(location)} armor type`}
                 value={armorTypeAt(record, location)}
-                options={partChoices("armor", record, armorTypeAt(record, location)).filter(([key]) => patchworkSlotsFor(key) !== undefined || key === armorTypeAt(record, location))}
+                options={partChoices("armor", record, armorTypeAt(record, location)).filter(([key]) => patchworkSlotsFor(key, record.editionId) !== undefined || key === armorTypeAt(record, location))}
                 changed={changed.has(`patchwork.${location}`)}
                 disabled={readOnly}
                 onChange={(value) => {

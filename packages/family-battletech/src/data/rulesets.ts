@@ -4,16 +4,46 @@
 // caller that passes no edition gets Classic's answer. No equipment lives here: which catalog rows, chassis parts and body types
 // a game offers is the `games` field on those rows (absent means Classic only), and the few Gothic values that differ from a
 // catalog row are the sparse overlay in data/equipment/gothic.ts (gothic-design s.2, s.2.1). Plain data and small lookups.
-import { MECH_TYPES, RULES_LEVELS } from "./chassis";
-import type { MechType, RulesLevel } from "./chassis";
-import { ALL_EDITIONS, ERAS, SUB_ERAS } from "./editions";
-import type { EraRow } from "./editions";
+import { MECH_TYPES, PARTS_IN_BOOK, PARTS_IN_EDITION, RULES_LEVELS, partFacts } from "./chassis";
+import type { RulesLevel } from "./chassis";
+import { CURRENT_EDITION_PRINTS, apocryphalWalk, kindOf } from "./apocryphal";
+import type { Apocryphal, WalkStep } from "./apocryphal";
+import { ALL_EDITIONS, BOOKS, DEFAULT_EDITION, EDITIONS, ERAS, LEGACY_EDITIONS, SUB_ERAS } from "./editions";
+import type { Edition, EraRow } from "./editions";
+import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_ONLY_ROWS, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
+import { MAXIMUM_TECH_REVISED_LIST, MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS, MAXIMUM_TECH_REVISED_ROWS } from "./equipment/maximum-tech";
+import { MASTER_RULES_REVISED_RULES } from "./master-rules";
+import type { EditionRules } from "./master-rules";
+import { unitListing } from "./master-rules-units";
+import type { EditionUnits } from "./master-rules-units";
+import type { PageMap } from "./edition-diff";
+
+/** Which list of which book offers a row or part, at what rules level, on which printed page. */
+export interface ListedBy {
+  level: RulesLevel;
+  book: string;
+  page: number;
+  /** The book is named only because the catalog row the weight comes from is cited to it, and the edition builds from no rule of it (Maximum Tech prints no weight for the jump pack). */
+  weightFrom?: true;
+}
+
+/** Builds a list: every key at the book's level and page. A key already listed keeps its first (lower) listing. */
+export function listing(book: string, level: RulesLevel, rows: readonly (readonly [key: string, page: number])[], into: Map<string, ListedBy> = new Map()): Map<string, ListedBy> {
+  for (const [key, page] of rows) if (!into.has(key)) into.set(key, { level, book, page });
+  return into;
+}
 
 export type GameId = "classic" | "gothic";
 export type TechBaseChoice = "inner-sphere" | "clan" | "mixed";
 
 export interface Ruleset {
   game: GameId;
+  /** The one edition these answers are for, where an edition of a game has its own (the older Classic editions). Absent: the game's. */
+  edition?: string;
+  /** The edition this one is declared against (data/edition-diff.ts `deriveRuleset`): its rows, overlays, `onlyEditions` names and page map are read through this one. Absent: no base. */
+  base?: string;
+  /** The page map this edition was derived with, kept so a base page can be chained down the lineage (`bookPage`). */
+  pageMap?: PageMap;
   /** The game's name as screens and findings show it. */
   name: string;
   /** Era table for selectors, `setEra`, `setYear`, `eraOfYear`. */
@@ -26,17 +56,26 @@ export interface Ruleset {
   levels: RulesLevel[];
   /** Labels that differ from RULES_LEVELS in this game. */
   levelLabels?: Partial<Record<RulesLevel, string>>;
+  /** The edition's own words for a level, with the page that gives them, where the game's description does not fit its books. */
+  levelText?: Partial<Record<RulesLevel, { description: string; cite: { book: string; page: number } }>>;
   techBases: TechBaseChoice[];
-  unitTypes: MechType[];
   /** Whether item dates limit what is offered. Without dates every offered item is in production. */
   dated: boolean;
   /** Whether C-bill cost is shown. */
   cost: boolean;
+  /** An edition that offers only what its books list: each catalog id it lists, with the level, book and printed page of the list that gives it. Absent: no list, every row of the game is offered. */
+  equipment?: ReadonlyMap<string, ListedBy>;
+  /** The same for chassis parts, body types and construction options, as `kind:key` (data/chassis.ts PARTS_IN_EDITION). Absent: every part. */
+  parts?: ReadonlyMap<string, ListedBy>;
   /** The page that lists the game's equipment, cited once for membership. */
   listCite?: { book: string; page: number };
   /** From this level up the game's lists are lifted: every catalog row, part and body type, every tech base and 'Mech type, each still
    * tested for its level. Absent: the lists always hold. */
   openAt?: RulesLevel;
+  /** Where an older edition builds differently from TechManual, and how (data/master-rules.ts). Absent: the existing rules, unchanged. */
+  rules?: EditionRules;
+  /** What an older edition lists and this one lacks (data/apocryphal.ts `apocryphalWalk`), each at Licensed non-canon with the older book and page. Absent: none. Nothing offers these yet. */
+  apocrypha?: ReadonlyMap<string, Apocryphal>;
 }
 
 /** What a row with no `games` field belongs to. */
@@ -49,7 +88,6 @@ export const CLASSIC: Ruleset = {
   subEras: SUB_ERAS,
   levels: RULES_LEVELS.map((row) => row.id),
   techBases: ["inner-sphere", "clan", "mixed"],
-  unitTypes: MECH_TYPES.map((row) => row.id),
   dated: true,
   cost: true,
 };
@@ -77,17 +115,87 @@ export const GOTHIC: Ruleset = {
   levels: ["introductory", "standard", "licensed-noncanon", "fan-made", "unlimited"],
   levelLabels: { "licensed-noncanon": "Unofficial" },
   techBases: ["inner-sphere"],
-  unitTypes: ["mech"],
   dated: false,
   cost: false,
   listCite: { book: "BattleTech: Gothic", page: 93 },
   openAt: "unlimited",
 };
 
+/**
+ * BattleTech Master Rules, Revised Edition (FanPro 35000), an older Classic edition. A unit is Inner Sphere or Clan: the construction
+ * rules build factory models and leave mixing the two to the customizing rules (printed p. 115). No table in the book prints an
+ * introduction date, so nothing is dated: what the book lists is on offer. It has its own prices (pp. 149-151).
+ */
+const MAXIMUM_TECH = "Maximum Tech, Revised";
+/** Everything the Master Rules book lists, at its Level Two (printed p. 6: none of its rules is Level Three). */
+const REVISED_EQUIPMENT = listing(MASTER_RULES_REVISED_RULES.book, "standard", [...MASTER_RULES_REVISED_LIST, ...MASTER_RULES_REVISED_VEHICLE_LIST]);
+const REVISED_PARTS = listing(MASTER_RULES_REVISED_RULES.book, "standard", [...(PARTS_IN_EDITION["master-rules-revised"] ?? []), ...(MASTER_RULES_REVISED_RULES.units === undefined ? [] : unitListing(MASTER_RULES_REVISED_RULES.units))]);
+// Maximum Tech's Level Three lists join them (a key the Master Rules book lists keeps that lower listing). The items it lists but prints no weight for are cited to the book their catalog row comes from.
+listing(MAXIMUM_TECH, "experimental", MAXIMUM_TECH_REVISED_LIST, REVISED_EQUIPMENT);
+for (const { id, book, page } of MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS) if (!REVISED_EQUIPMENT.has(id)) REVISED_EQUIPMENT.set(id, { level: "experimental", book, page, weightFrom: true });
+listing(MAXIMUM_TECH, "experimental", PARTS_IN_BOOK[MAXIMUM_TECH] ?? [], REVISED_PARTS);
+
+export const MASTER_RULES_REVISED: Ruleset = {
+  ...CLASSIC,
+  edition: "master-rules-revised",
+  levels: ["standard", "experimental", "licensed-noncanon", "fan-made", "unlimited"],
+  // The books call the levels by number: the Master Rules book is Level Two, and Maximum Tech's optional rules and equipment are Level Three (Master Rules p. 6, Maximum Tech p. 6).
+  levelLabels: { standard: "Level Two", experimental: "Level Three" },
+  levelText: {
+    standard: { description: "What a tournament plays.", cite: { book: MASTER_RULES_REVISED_RULES.book, page: 6 } },
+    experimental: { description: "Adds the optional rules and equipment, for play beyond the tournament game.", cite: { book: MAXIMUM_TECH, page: 6 } },
+  },
+  openAt: "unlimited",
+  eras: [], // the book names no eras, so a unit has no era and no year, and screens do not ask for either
+  subEras: undefined,
+  techBases: ["inner-sphere", "clan"],
+  dated: false,
+  equipment: REVISED_EQUIPMENT,
+  parts: REVISED_PARTS,
+  rules: MASTER_RULES_REVISED_RULES,
+};
+
 export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOTHIC };
+/** The editions that answer for themselves, not as their game does. */
+const EDITION_RULESETS: Record<string, Ruleset> = { "master-rules-revised": MASTER_RULES_REVISED };
+
+/** The edition and each base it is declared against, newest first: `[id]` for an edition with no base, `[]` for none. */
+export function lineage(editionId: string | undefined): string[] {
+  const out: string[] = [];
+  for (let id = editionId; id !== undefined && !out.includes(id); id = rulesetOf(id).base) out.push(id);
+  return out;
+}
+
+/** Whether a list of editions a thing is limited to (`onlyEditions`) allows this edition: no list allows every edition, else the edition or one it is declared against must be named. */
+export const onlyEditionsAllow = (only: readonly string[] | undefined, editionId: string | undefined): boolean =>
+  only === undefined || lineage(editionId).some((id) => only.includes(id));
+
+/** The page a page of the oldest edition of the lineage is printed on in the book of `editionId`: each edition's page map applied from the root down. undefined where a step has no entry or the book lacks the page. */
+export function bookPage(editionId: string | undefined, rootPage: number): number | undefined {
+  let page: number | undefined = rootPage;
+  for (const id of lineage(editionId).reverse()) {
+    const map = rulesetOf(id).pageMap;
+    if (map === undefined) continue;
+    const next: number | "absent" | undefined = page === undefined ? undefined : map.map[page];
+    page = typeof next === "number" ? next : undefined;
+  }
+  return page;
+}
+
+/** Adds an edition and its ruleset for a test; returns the undo, which may be called again harmlessly. */
+export function registerEditionForTest(edition: Edition, ruleset: Ruleset): () => void {
+  ALL_EDITIONS.push(edition);
+  EDITION_RULESETS[edition.id] = ruleset;
+  return () => {
+    const at = ALL_EDITIONS.indexOf(edition);
+    if (at >= 0) ALL_EDITIONS.splice(at, 1);
+    if (EDITION_RULESETS[edition.id] === ruleset) delete EDITION_RULESETS[edition.id];
+  };
+}
 
 /** The ruleset of the game an edition belongs to; an edition id the tool does not know, or none, is Classic. */
 export function rulesetOf(editionId: string | undefined): Ruleset {
+  if (editionId !== undefined && Object.hasOwn(EDITION_RULESETS, editionId)) return EDITION_RULESETS[editionId] ?? CLASSIC;
   const game = ALL_EDITIONS.find((edition) => edition.id === editionId)?.game ?? "classic";
   return RULESETS[game];
 }
@@ -110,8 +218,191 @@ const rank = (level: RulesLevel) => RULES_LEVELS.findIndex((row) => row.id === l
 export const listsOpen = (ruleset: Ruleset, level: RulesLevel | undefined): boolean =>
   ruleset.openAt !== undefined && level !== undefined && rank(level) >= rank(ruleset.openAt);
 
+/** Whether a row of level `rowLevel` is lifted for a unit at `level`: a Fan-made row goes to every edition whose ladder has that level, from that level up, whatever game or list it came with (owner ruling 13,
+ * 2026-12-03: Fan-made and above go to every edition, at their own figures). Unlimited lifts every list as before. */
+export const fanMadeOpen = (rowLevel: RulesLevel | undefined, ruleset: Ruleset, level: RulesLevel | undefined): boolean =>
+  rowLevel === "fan-made" && level !== undefined && ruleset.levels.includes("fan-made") && rank(readLevel(level, ruleset)) >= rank("fan-made");
+
 /** Whether a row tagged with `games` (absent: Classic only) is on the game's list. */
 export const listed = (games: readonly GameId[] | undefined, ruleset: Ruleset): boolean => (games ?? DEFAULT_GAMES).includes(ruleset.game);
 
+/** Whether the ruleset's edition lists the catalog row: always, unless the edition keeps a list of its own. */
+export const rowListed = (id: string, ruleset: Ruleset): boolean => ruleset.equipment === undefined || ruleset.equipment.has(id);
+
+/** The printed page of the edition's book whose list offers the row, or undefined where the edition has no list or does not list the row. */
+export const listedPage = (id: string, ruleset: Ruleset): number | undefined => ruleset.equipment?.get(id)?.page;
+
+/** The list that offers an equipment row (by catalog id) or a part (`kind:key`) to the ruleset's edition: its level, book and printed page. Undefined where the edition keeps no list or does not list it. */
+export const listedLevel = (kind: "equipment" | "part", key: string, ruleset: Ruleset): ListedBy | undefined => {
+  const list = kind === "equipment" ? ruleset.equipment : ruleset.parts;
+  // An edition that keeps lists reaches what an older edition lists and it lacks at Licensed non-canon, with the older book and page.
+  return list?.get(key) ?? (list === undefined ? undefined : ruleset.apocrypha?.get(key)?.listed);
+};
+
+/** Whether a record of the edition may have the catalog row at all: the edition lists it, and a row only some editions print (`onlyEditions`) names this one.
+ * Every place that offers or accepts catalog rows asks this, not `rowListed` alone. */
+export const rowOffered = (row: { id: string; onlyEditions?: readonly string[]; rulesLevel?: RulesLevel }, editionId: string | undefined, level?: RulesLevel): boolean => {
+  const ruleset = rulesetOf(editionId);
+  return (rowListed(row.id, ruleset) || listsOpen(ruleset, level) || fanMadeOpen(row.rulesLevel, ruleset, level)) && onlyEditionsAllow(row.onlyEditions, editionId);
+};
+
+/** Whether a Clan 'Mech takes Star League Inner Sphere technology as its own: yes, unless the edition's book keeps each base to its own equipment (Master Rules, Revised p. 115). */
+export const lendsStarLeague = (ruleset: Ruleset): boolean => ruleset.rules?.starLeagueLending !== false;
+
+/** Whether a record's rules level asks anything of what the game lists: not where the edition's book marks no levels. */
+export const asksLevels = (ruleset: Ruleset): boolean => ruleset.rules?.levels !== false;
+
+/** Whether a unit copied from one edition to another takes the lowest level of the target that accepts what it carries, not the level it had: the source marked no levels, or either edition
+ * gives its levels by list (its levels are not the other edition's, and a level above the target's ladder means nothing there). */
+export const levelReread = (source: Ruleset, target: Ruleset): boolean =>
+  asksLevels(target) && (!asksLevels(source) || source.rules?.levels === "by-list" || target.rules?.levels === "by-list");
+
+/** The level a record at `level` is read at under the ruleset: the ladder's first where it is below it (a record saved before the edition gave levels, or one that came from a ladder with lower levels). */
+export const readLevel = (level: RulesLevel, ruleset: Ruleset): RulesLevel => {
+  const first = ruleset.levels[0];
+  return first !== undefined && rank(level) < rank(first) ? first : level;
+};
+
+/** The level of the ladder a stored level stands for, for an edition that gives its levels by list: the level itself where the ladder has it, else the next one up (a level the edition
+ * has no name for needs more than the one below it), else the top. Any other ruleset reads a level as it is. */
+export const onLadder = (level: RulesLevel, ruleset: Ruleset): RulesLevel =>
+  ruleset.rules?.levels !== "by-list" || ruleset.levels.includes(level) ? level : (ruleset.levels.find((candidate) => rank(candidate) >= rank(level)) ?? ruleset.levels[ruleset.levels.length - 1] ?? level);
+
+/** Whether the equipment picker offers "Show everything", which lifts the tech base and the item dates (never the edition's list, the unit type or the level). Not where there is
+ * nothing for it to lift: Gothic has neither, and an edition with a list of its own, no levels and no dates (Master Rules, Revised) keeps each base to its own equipment, so lifting
+ * the tech base would only show items its check then refuses. */
+export const showEverythingOffered = (ruleset: Ruleset): boolean => ruleset.game !== "gothic" && !(ruleset.equipment !== undefined && !ruleset.dated);
+
+/** Whether the ruleset names any eras, so that a unit has a year and an era to pick: Classic and Gothic do, the older Classic editions do not. */
+export const namesEras = (ruleset: Ruleset): boolean => ruleset.eras.length > 0;
+
+/** The fixed infantry and battle armor entries an edition offers instead of construction, or undefined where those families are built. */
+export const listedUnits = (ruleset: Ruleset): EditionUnits | undefined => ruleset.rules?.units;
+
+/** Whether an edition builds a unit type (a 'Mech type, or a family such as vehicle, protomech, aero or infantry): the one answer for every reader (the new-unit form, the unit-type check, the type
+ * choices, a type's level and the copy to another edition). An edition that keeps a list of its own (`Edition.ownUnitTypes`) builds what that list marks ready; any other builds every family the
+ * tool has, and so does an edition the tool does not know (it reads as Classic). */
+export function buildsUnitType(editionId: string | undefined, unitType: string): boolean {
+  const edition = ALL_EDITIONS.find((e) => e.id === editionId) ?? ALL_EDITIONS.find((e) => e.id === DEFAULT_EDITION);
+  return edition?.ownUnitTypes !== true || edition.unitTypes.some((u) => u.id === unitType && u.ready);
+}
+
+/** Whether the new-unit form offers a unit type (the 'Mech types and the other families: vehicle, support-vehicle, aero, protomech, battlearmor, infantry) under an edition: the one answer, `buildsUnitType`. */
+export const familyOffered = (editionId: string | undefined, unitType: string): boolean => buildsUnitType(editionId, unitType);
+
+/** Whether the ruleset's edition has the chassis part, body type or construction option: always, unless the edition keeps a list of its own. */
+export const partListed = (kind: string, key: string, ruleset: Ruleset): boolean => ruleset.parts === undefined || ruleset.parts.has(`${kind}:${key}`);
+
+/** The books whose rules the lists of an edition build from (the Master Rules book and Maximum Tech): a finding cited to one of them is cited to a book the edition plays. A book named only for the weight of a row it takes from the catalog (`weightFrom`) is not one. */
+export const listedBooks = (ruleset: Ruleset): ReadonlySet<string> =>
+  new Set([...(ruleset.equipment?.values() ?? []), ...(ruleset.parts?.values() ?? [])].filter((by) => by.weightFrom !== true).map((by) => by.book));
+
+/** Whether a unit at `level` is built under Maximum Tech's rules as well as the Master Rules book's: the edition has the book (`EditionRules.levelThree`), and the level is the one its list puts its items at, or above. Read from the ruleset, not through
+ * any part the list happens to hold. */
+export const atLevelThree = (ruleset: Ruleset, level: RulesLevel | undefined): boolean =>
+  ruleset.rules?.levelThree !== undefined && level !== undefined && rank(readLevel(level, ruleset)) >= rank(ruleset.rules.levelThree.level);
+
+/** Whether a unit at `level` reaches the level of the list that offers an equipment row (`equipment`) or a part (`kind:key`), for an edition that gives levels by list; always where it does not, or no level is asked. */
+export const reachesListed = (kind: "equipment" | "part", key: string, ruleset: Ruleset, level: RulesLevel | undefined): boolean => {
+  const by = ruleset.rules?.levels === "by-list" ? listedLevel(kind, key, ruleset) : undefined;
+  return by === undefined || level === undefined || rank(readLevel(level, ruleset)) >= rank(by.level);
+};
+
+/** Whether a unit at `level` may have the tech base: the ruleset names it, or its lists are lifted at the level, or a book it lists names it (Maximum Tech's Mixed technology) at a level the unit reaches. With no level: whether
+ * any level below the one the lists lift at offers it. */
+export function techBaseOffered(ruleset: Ruleset, techBase: string, level?: RulesLevel): boolean {
+  if (ruleset.techBases.some((base) => base === techBase)) return true;
+  if (level !== undefined && listsOpen(ruleset, level)) return true;
+  const by = listedLevel("part", `techBase:${techBase}`, ruleset);
+  return by !== undefined && (level === undefined || rank(level) >= rank(by.level));
+}
+
+/** The part twin of `rowOffered`: the edition lists the part (or its lists are lifted at `level`), and a part only some editions print (`onlyEditions`) names this one. */
+export const partOffered = (kind: string, key: string, editionId: string | undefined, level?: RulesLevel): boolean => {
+  const ruleset = rulesetOf(editionId);
+  const only = partFacts(kind, key)?.onlyEditions;
+  return (partListed(kind, key, ruleset) || listsOpen(ruleset, level)) && onlyEditionsAllow(only, editionId);
+};
+
 /** Whether a row may be offered in the game to a unit at `level`: it is on the game's list, or the lists are open at that level. */
-export const inGame = (games: readonly GameId[] | undefined, ruleset: Ruleset, level: RulesLevel | undefined): boolean => listed(games, ruleset) || listsOpen(ruleset, level);
+export const inGame = (games: readonly GameId[] | undefined, ruleset: Ruleset, level: RulesLevel | undefined, rowLevel?: RulesLevel): boolean => listed(games, ruleset) || listsOpen(ruleset, level) || fanMadeOpen(rowLevel, ruleset, level);
+
+// What each edition lacks that an older one had (plan 1998, task 4): the walk of data/apocryphal.ts over the current editions and each older edition, newest first. Gothic is another game and is not in it.
+const NO_APOCRYPHA: ReadonlyMap<string, Apocryphal> = new Map();
+/** What an edition lacks that an older edition lists, or nothing. */
+export const apocryphalIn = (editionId: string | undefined): ReadonlyMap<string, Apocryphal> => rulesetOf(editionId).apocrypha ?? NO_APOCRYPHA;
+/** The apocryphal entry for a key, where a unit at `level` reaches it (Licensed non-canon or above). */
+export const apocryphalAt = (key: string, editionId: string | undefined, level: RulesLevel | undefined): Apocryphal | undefined =>
+  level !== undefined && rank(level) >= rank("licensed-noncanon") ? apocryphalIn(editionId).get(key) : undefined;
+
+/** A BattleMech's weights in the edition, as `weight:N`: the range the book prints (`EditionRules.tonnage`, else the BattleMech range of MECH_TYPES) at the first level of the ladder, on the construction page, and Level Three's
+ * very light tonnages where the edition lists them (Maximum Tech p. 64) at its level. */
+export function mechWeights(ruleset: Ruleset): ReadonlyMap<string, ListedBy> {
+  const out = new Map<string, ListedBy>();
+  const rules = ruleset.rules;
+  if (rules === undefined) return out;
+  const mech = MECH_TYPES.find((row) => row.id === "mech")?.tonnage;
+  const range = rules.tonnage ?? (mech === undefined ? undefined : { min: mech.min, max: mech.max, step: mech.step, page: rules.constructionPage });
+  const level = ruleset.levels[0] ?? "standard";
+  if (range !== undefined) for (let tons = range.min; tons <= range.max; tons += range.step) out.set(`weight:${String(tons)}`, { level, book: rules.book, page: range.page });
+  const three = rules.levelThree;
+  if (three !== undefined) for (const tons of three.options.veryLight.tons) out.set(`weight:${String(tons)}`, { level: three.level, book: three.book, page: three.options.veryLight.page });
+  return out;
+}
+
+/** The ids of the catalog rows only some editions print: the rounds of the Master Rules book and Maximum Tech rows that name an edition. Read from the data, not the lazy catalog. */
+const EDITION_ONLY_IDS: ReadonlySet<string> = new Set(
+  [...MASTER_RULES_REVISED_ONLY_ROWS, ...MAXIMUM_TECH_REVISED_ROWS].flatMap((group) => group.items.filter((item) => (item.onlyEditions ?? group.defaults.onlyEditions) !== undefined).map((item) => item.id)),
+);
+
+/** Whether the current books print a key an older edition lists: a catalog row or part not limited to an older edition, a weight of 20 to 100 tons in fives, a unit type, and any key `CURRENT_EDITION_PRINTS` names. */
+const currentBooksPrint = (key: string): boolean => {
+  if (CURRENT_EDITION_PRINTS.has(key)) return true;
+  switch (kindOf(key)) {
+    case "equipment":
+      return !EDITION_ONLY_IDS.has(key);
+    case "weight": {
+      const tons = Number(key.slice("weight:".length));
+      return tons >= 20 && tons <= 100 && tons % 5 === 0;
+    }
+    case "unitType":
+      return true;
+    case "part": {
+      const [kind = "", name = ""] = key.split(":");
+      if (kind === "configuration" || kind === "protomech" || kind === "techBase") return true;
+      const facts = partFacts(kind, name);
+      return facts !== undefined && facts.onlyEditions === undefined;
+    }
+    default:
+      return false; // options, suits and platoons: only what CURRENT_EDITION_PRINTS names
+  }
+};
+
+const printedOf = (book: string): string | undefined => (Object.hasOwn(BOOKS, book) ? BOOKS[book]?.printed : undefined);
+const playBookDate = (editionId: string, books: readonly { role: string; title: string }[]): string => {
+  const title = books.find((book) => book.role === "play")?.title;
+  const printed = title === undefined ? undefined : printedOf(title);
+  if (printed === undefined) throw new Error(`${editionId}: its play book has no printed date in BOOKS`);
+  return printed;
+};
+
+/** The steps of the walk, newest first: the current editions (they list nothing and print what the catalog holds) and each older edition that keeps lists of its own, with everything it lists (the `option:very-light` key stands
+ * for the weights, which are keys of their own). */
+const APOCRYPHAL_STEPS: readonly WalkStep[] = [
+  ...EDITIONS.map((edition): WalkStep => ({ edition: edition.id, printed: playBookDate(edition.id, edition.books), listed: new Map(), prints: currentBooksPrint })),
+  ...LEGACY_EDITIONS.flatMap((edition): WalkStep[] => {
+    const ruleset = EDITION_RULESETS[edition.id];
+    if (ruleset === undefined) return [];
+    const listed = new Map<string, ListedBy>([...(ruleset.equipment ?? []), ...(ruleset.parts ?? []), ...mechWeights(ruleset)]);
+    listed.delete("option:very-light");
+    for (const unit of edition.unitTypes) {
+      const page = ruleset.rules?.typePages[unit.id];
+      if (unit.ready && page !== undefined && ruleset.rules !== undefined) listed.set(`unitType:${unit.id}`, { level: ruleset.levels[0] ?? "standard", book: ruleset.rules.book, page });
+    }
+    return [{ edition: edition.id, printed: playBookDate(edition.id, edition.books), listed }];
+  }),
+];
+/** The walk as data, so a test can run it for any edition. */
+export const APOCRYPHAL_WALK: readonly WalkStep[] = APOCRYPHAL_STEPS;
+CLASSIC.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, DEFAULT_EDITION, printedOf);
+MASTER_RULES_REVISED.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-revised", printedOf);

@@ -133,6 +133,27 @@ export const VEHICLE_COST = {
   omniFactor: 1.25,
 };
 
+/**
+ * OmniVehicles under TechManual (printed pages read against the page images). The base fixes the chassis, engine, lift or dive equipment, controls and
+ * armor, and any item the designer chooses to hardwire (p. 95; structure p. 99, engine p. 101, lift p. 102, controls p. 103, armor p. 106, fixed weapons
+ * p. 107); heat sinks beyond the engine's free ten are a ton each and take no item, even as pods (p. 104); a turret's weight is set in the base from the most
+ * equipment it is to hold and never changes, and the equipment in it, ammunition left out, weighs at most ten times the turret (p. 108); a base sheet notes the
+ * unused tons as pod space for the body and the turret separately (p. 109); a Primary and at least one Alternate (p. 20). Cost: the Omni factor is the
+ * `omniFactor` of VEHICLE_COST, the base is priced with its fixed items and each configuration when finished (pp. 282, 285).
+ */
+export const OMNI_VEHICLE_FIGURES = {
+  /** The equipment in a turret weighs at most this many times the turret (p. 108). */
+  turretCapacity: 10,
+  /** Ammunition does not count against it (p. 108). */
+  turretCountsAmmo: false,
+  /** The pages the checks cite: the base (p. 95), the turret (p. 108), heat sinks (p. 104), what may be Omni (p. 20), the Primary and Alternate (p. 20) and the structure (p. 99). */
+  pages: { base: 95, turret: 108, heatSinks: 104, allowed: 20, alternate: 20, structure: 99 },
+} as const;
+
+/** Items with no Battle Value 2 of their own on a vehicle: cargo space. The book's worked example values the Hephaestus Primary, whose base keeps 4 tons of cargo (TechManual p. 108), from its armor, structure,
+ * probe, ECM suite and lasers alone (BV v4.1 p. 308), so none is counted (our reading of that example for every vehicle). Battle Value 1 has its own list, with its own page (data/bv1.ts). */
+export const VEHICLE_BV2_NO_BV = { cite: { book: BV, page: 308 }, stems: ["cargo-standard"] };
+
 /** BV (v4.1 replacement pages, "Calculating Vehicle BV"). */
 export const VEHICLE_BV = {
   cite: { book: BV, page: 302 },

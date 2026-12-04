@@ -2,12 +2,14 @@
 // the weight of every mounted item and its ammunition, and the weight tally. Every figure is read from data/protomech.ts; this file only does the
 // arithmetic. Kilograms throughout. Pure functions; nothing here throws, and a record that does not fit the tables (a weight the book has no row for,
 // an item we do not know) gives undefined or null for that figure and a note in `unknown`, never a guess.
-import { PROTO_AMMO_KG, PROTO_BANDED_KG, PROTO_CODES, PROTO_CONFIGS, PROTO_LAUNCHERS, PROTO_PARTS, PROTO_STRUCTURE } from "../../data/protomech";
+import { PROTO_AC_ROWS, PROTO_AMMO_KG, PROTO_BANDED_KG, PROTO_CODES, PROTO_CONFIGS, PROTO_LAUNCHER_SIZES, PROTO_LAUNCHERS, PROTO_PARTS, PROTO_STRUCTURE } from "../../data/protomech";
+import { ARTEMIS } from "../../data/bv1";
 import type { ProtoLauncher, ProtoLocation, ProtoStructureRow } from "../../data/protomech";
 import { groupOf } from "../catalog";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { engineTons } from "../mech";
 import { own, tidy } from "../walk";
+import { protoBookOf } from "./edition";
 import { plainRun } from "./movement";
 import { isGlider, isQuad, limitRows } from "./config";
 import { armorTypeOf, cockpitKg, jumpSystemOf, torsoItemsLost, wingKg } from "./options";
@@ -90,6 +92,30 @@ export function launcherOf(mount: Pick<ProtoMount, "equipmentId">): { kind: stri
 /** The tubes a launcher mount has, whole and at least 1; a launcher with none stated is read as one tube. */
 export const tubesOf = (mount: Pick<ProtoMount, "tubes">): number => (mount.tubes !== undefined && Number.isInteger(mount.tubes) && mount.tubes >= 1 ? mount.tubes : 1);
 
+/** Whether the mount is an Artemis IV fire-control system. */
+export const isArtemis = (mount: Pick<ProtoMount, "equipmentId">): boolean => mount.equipmentId !== null && ARTEMIS.ids.includes(mount.equipmentId);
+
+/** A launcher the Artemis IV may serve: an LRM or SRM launcher of a size a standard one comes in (never a Streak SRM). The book says the Artemis goes on "standard missile launchers" (Master Rules,
+ * Revised p. 131) and that a ProtoMech's launcher built by the tube is not a standard-issue one but may be of a standard size (p. 126): our reading is that a size a standard launcher has is one it may serve. */
+export function artemisServes(mount: Pick<ProtoMount, "equipmentId" | "tubes">): boolean {
+  const launch = launcherOf(mount);
+  return launch !== undefined && ARTEMIS.launchers.test(mount.equipmentId ?? "") && (PROTO_LAUNCHER_SIZES[launch.kind] ?? []).includes(tubesOf(mount));
+}
+
+/** The launcher each Artemis IV serves, by the Artemis mount's id: the first launcher of a standard size in its own location that no other Artemis has (each launcher needs its own, p. 131). An Artemis with no
+ * such launcher is not in the map. A ProtoMech holds one in the torso at most beside a launcher (the arms hold 500 kg, the main gun one item), so no link is stored on the record. */
+export function artemisHosts(mounts: readonly ProtoMount[]): Map<string, ProtoMount> {
+  const hosts = new Map<string, ProtoMount>();
+  const claimed = new Set<string>();
+  for (const artemis of mounts.filter(isArtemis)) {
+    const host = mounts.find((m) => !claimed.has(m.id) && m.location === artemis.location && artemisServes(m));
+    if (host === undefined) continue;
+    claimed.add(host.id);
+    hosts.set(artemis.id, host);
+  }
+  return hosts;
+}
+
 /** What a mount is called: a launcher by its tubes ("SRM 3"), anything else by its name. */
 export function mountName(mount: ProtoMount): string {
   const launch = launcherOf(mount);
@@ -109,17 +135,52 @@ export function mountKg(mount: ProtoMount, catalog: Catalog, record: Pick<ProtoR
   return typeof tons === "number" ? Math.round(tons * 1000) : undefined;
 }
 
-/** The weight of the ammunition carried for a mount (the weight per shot x the shots, up to the next whole kilogram, p. 88); 0 for an item with none. */
-export function ammoKg(mount: ProtoMount): number {
-  const shots = mount.shots !== undefined && mount.shots > 0 ? mount.shots : 0;
-  const launch = launcherOf(mount);
-  if (launch) return Math.ceil(tidy(shots * tubesOf(mount) * launch.launcher.kgPerMissile));
-  const per = mount.equipmentId === null ? undefined : own(PROTO_AMMO_KG.rows, mount.equipmentId);
-  return per === undefined ? 0 : Math.ceil(tidy(shots * per));
+/** Whether a mount may carry armor-piercing rounds: only a ProtoMech autocannon (TO:AUE p. 98; TW p. 140 limits the round to standard and light autocannons), and not under an edition whose own ProtoMech book prints none. */
+export const takesPiercing = (mount: Pick<ProtoMount, "equipmentId">, editionId?: string): boolean => protoBookOf(editionId) === undefined && mount.equipmentId !== null && PROTO_AC_ROWS.includes(mount.equipmentId);
+
+/** What `ammoKg` and `usesAmmo` need to read the edition's ProtoMech book: the record's edition, and the catalog for a weapon the book's table does not list. Without it, TechManual's table. */
+export interface AmmoContext {
+  editionId?: string;
+  catalog?: Catalog;
 }
 
-/** Whether an item takes ammunition (so the editor asks for shots): launchers and the weapons the Ammunition Weight Table lists. */
-export const usesAmmo = (mount: Pick<ProtoMount, "equipmentId">): boolean => launcherOf(mount) !== undefined || (mount.equipmentId !== null && own(PROTO_AMMO_KG.rows, mount.equipmentId) !== undefined);
+/** The kilograms one shot of a (non-launcher) item's ammunition weighs: TechManual's table, or under an edition with a ProtoMech book of its own the rows that book prints (equal figures) and, for
+ * any other weapon, its ammunition's ton over its shots a ton, found in the catalog (the book says its table's weights need not match the same ammunition for other units, p. 126). */
+function kgPerShot(mount: Pick<ProtoMount, "equipmentId">, ctx: AmmoContext | undefined): number | undefined {
+  if (mount.equipmentId === null) return undefined;
+  const book = protoBookOf(ctx?.editionId);
+  if (book === undefined || book.rules.ammoRows.includes(mount.equipmentId)) return own(PROTO_AMMO_KG.rows, mount.equipmentId);
+  // The ammunition row of a weapon is "ammo-" and its id, with an LB-X weapon's "-x-ac-" as "-x-" ("lb-2-x-ac-clan" fires "ammo-lb-2-x-clan").
+  const shots = ctx?.catalog?.rowFor(`ammo-${mount.equipmentId}`.replace("-x-ac-", "-x-"), ctx.editionId ?? "")?.shotsPerTon;
+  return shots === undefined ? undefined : 1000 / shots;
+}
+
+/** The weight of the ammunition carried for a mount (the weight per shot x the shots, up to the next whole kilogram, TechManual p. 88; under Master Rules, Revised the table of its p. 126, whose page prints no rounding: the
+ * whole kilogram is our reading, kept from TechManual, so an LRM bin that is not a multiple of 3 missiles weighs the next kilogram up, and Battle Value reads the weight so rounded); 0 for an item with none. */
+export function ammoKg(mount: ProtoMount, ctx?: AmmoContext): number {
+  const shots = mount.shots !== undefined && mount.shots > 0 ? mount.shots : 0;
+  const launch = launcherOf(mount);
+  if (launch) {
+    const book = protoBookOf(ctx?.editionId);
+    const per = book === undefined ? launch.launcher.kgPerMissile : book.rules.missileKg[launch.kind];
+    return per === undefined ? 0 : Math.ceil(tidy(shots * tubesOf(mount) * per));
+  }
+  const per = kgPerShot(mount, ctx);
+  // An armor-piercing round for a ProtoMech autocannon weighs twice a standard one (a ton holds half as many shots, TW p. 140; the Proto-AC may use it, TO:AUE p. 98).
+  // An edition with a ProtoMech book of its own (Master Rules, Revised) prints no such round, so none is counted there.
+  const piercing = takesPiercing(mount, ctx?.editionId) ? Math.min(shots, Math.max(0, mount.apShots ?? 0)) : 0;
+  return per === undefined ? 0 : Math.ceil(tidy((shots + piercing) * per));
+}
+
+/** Whether an item takes ammunition (so the editor asks for shots): launchers and the weapons the Ammunition Weight Table lists (under an edition's own book, those whose ammunition the catalog has too). */
+export function usesAmmo(mount: Pick<ProtoMount, "equipmentId">, ctx?: AmmoContext): boolean {
+  const launch = launcherOf(mount);
+  if (launch) {
+    const book = protoBookOf(ctx?.editionId);
+    return book === undefined || book.rules.missileKg[launch.kind] !== undefined;
+  }
+  return kgPerShot(mount, ctx) !== undefined;
+}
 
 /** An energy weapon, for the heat sinks it needs: the Energy group, and plasma weapons, which a ProtoMech treats as energy weapons (errata v8.0, p. 235). */
 export const isEnergy = (row: EquipmentRow): boolean => row.kind === "weapon" && (groupOf(row).id === "energy" || row.id.startsWith("plasma-"));
@@ -167,7 +228,7 @@ export function tally(record: ProtoRecord, catalog: Catalog): Tally {
   for (const mount of record.mounts) {
     const name = mountName(mount) || "Unnamed item";
     add(name, mountKg(mount, catalog, record));
-    const ammo = ammoKg(mount);
+    const ammo = ammoKg(mount, { editionId: record.editionId, catalog });
     if (ammo > 0) add(`${name} ammunition`, ammo);
   }
   return { lines, total: lines.reduce((sum, line) => sum + line.kg, 0), unknown };

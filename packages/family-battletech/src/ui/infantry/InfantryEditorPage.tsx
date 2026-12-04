@@ -1,17 +1,19 @@
 // The infantry editor: one saved platoon, edited in place, with the rules check beside it. The page holds the record's history (for Undo and
 // Redo) and derives everything else from the current record. Hide, do not mark: what the rules level, tech base, year or era leaves out is not
 // listed, unless the platoon already holds it (it then stays listed and the rules check reports it).
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
-import { ARMOR_KITS, BEASTS, FIELD_ARTILLERY_ID, FIELD_GUN_ID, FIELD_GUN_RULES, FORMATIONS, MOTIVES, SECONDARY_SLOT_TROOPS, SPECIALIZATIONS, XCT, XCT_ENVIRONMENTS, armorKitOf, beastOf, motiveOf } from "../../data/infantry-tables";
+import { ARMOR_KITS, BEASTS, FIELD_GUN_ID, FIELD_GUN_RULES, FORMATIONS, MOTIVES, SECONDARY_SLOT_TROOPS, SPECIALIZATIONS, XCT, XCT_ENVIRONMENTS, armorKitOf, beastOf, motiveOf } from "../../data/infantry-tables";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { DEFAULT_LEVEL, levelAtLeast, techBaseChoices } from "../../rules/levels";
 import { checkInfantry } from "../../rules/infantry/checks";
 import type { InfantryFinding } from "../../rules/infantry/checks";
-import { beastSize, infantryBv, infantryCost, lineCode, offered as optionOffered, platoonOf, standardSize } from "../../rules/infantry/platoon";
+import { beastSize, fieldArtilleryOffered, infantryBv, infantryCost, lineCode, offered as optionOffered, platoonOf, standardSize } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
 import SneakSystemsField from "./SneakSystemsField";
+import CopyAction, { CopyNotes } from "../editor/CopyAction";
+import { copyInfantryToEdition } from "../../rules/listed-copy";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
 import LevelSelect from "../editor/LevelSelect";
@@ -20,11 +22,14 @@ import { NumberField, SelectField, TextField } from "../aero/fields";
 import { YearEraFields, eraFollowsBase } from "../YearEraFields";
 import { useEraRoom } from "../eraChoice";
 import InfantryDiagram from "./InfantryDiagram";
-import { CLASSIC_HOME, sheetHref } from "./routes";
+import ListedInfantryEditor from "./ListedInfantryEditor";
+import { listedUnits, rulesetOf } from "../../data/rulesets";
+import { CLASSIC_HOME, editorHref, sheetHref } from "./routes";
 import { downloadInfantry, openInfantryStorage } from "./storage";
 import type { InfantryStorage } from "./storage";
 import "../aero/aero.scss";
 import "./infantry.scss";
+import { bvLabel, bvSpelled } from "../../data/editions";
 
 type Loaded =
   | { state: "loading" }
@@ -55,7 +60,11 @@ export default function InfantryEditorPage() {
       live = false;
     };
   }, [id]);
-  if (loaded.state === "ready") return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+  if (loaded.state === "ready") {
+    // An edition whose book lists fixed platoon types has its own, smaller editor; the construction editor is for every other edition.
+    if (listedUnits(rulesetOf(loaded.record.editionId))) return <ListedInfantryEditor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+    return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
+  }
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
   return (
     <div className="sr-page">
@@ -78,6 +87,7 @@ const weaponLabel = (row: EquipmentRow): string => `${row.name}${row.techBase ==
 
 function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalog: Catalog; storage: InfantryStorage }) {
   const room = useEraRoom();
+  const headingRef = useRef<HTMLHeadingElement>(null);
   const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
   const level = record.rulesLevel ?? DEFAULT_LEVEL;
 
@@ -103,7 +113,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
   const towing = FIELD_GUN_RULES.motives.includes(platoon.motive?.id ?? "foot");
   const heavy = useMemo(() => catalog.offered(record.editionId, { techBase: record.techBase, year: record.year, level }), [catalog, record.editionId, record.techBase, record.year, level]);
   const gunsOffered = withCurrent(heavy.filter((r) => FIELD_GUN_ID.test(r.id)), record.fieldGun.weapon);
-  const artilleryOffered = withCurrent(heavy.filter((r) => FIELD_ARTILLERY_ID.test(r.id)), record.fieldArtillery);
+  const artilleryOffered = withCurrent(fieldArtilleryOffered(catalog, { editionId: record.editionId, techBase: record.techBase, year: record.year, level }), record.fieldArtillery);
   const showGuns = optionOffered(level, record.year, {}, record.fieldGun.weapon !== null || record.fieldArtillery !== null) && (towing || record.fieldGun.weapon !== null || record.fieldArtillery !== null);
   const showMedics = optionOffered(level, record.year, {}, record.paramedics > 0 || record.tagTroops > 0);
   const showXct = optionOffered(level, record.year, XCT, record.xct !== null);
@@ -136,7 +146,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
           <Link className="bt-back" to={CLASSIC_HOME}>
             <span aria-hidden="true">&larr; </span>Your 'Mechs and platoons
           </Link>
-          <h1 tabIndex={-1}>{title || "Unnamed platoon"}</h1>
+          <h1 ref={headingRef} tabIndex={-1}>{title || "Unnamed platoon"}</h1>
           <p className="bt-hint">Conventional infantry, built under TechManual.</p>
         </div>
         <div className="bt-actions">
@@ -145,6 +155,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
           <button type="button" className="bt-button bt-button--secondary" disabled={!canUndo} onClick={undo}>Undo</button>
           <button type="button" className="bt-button bt-button--secondary" disabled={!canRedo} onClick={redo}>Redo</button>
           <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadInfantry(record); setStatus("Export started."); }}>Export</button>
+          <CopyAction name={title || "this platoon"} record={record} family="infantry" dirty={dirty} make={(target) => copyInfantryToEdition(record, target)} save={(r) => storage.save(r)} hrefOf={editorHref} setStatus={setStatus} />
         </div>
       </header>
       <div className="bt-editor__status">
@@ -153,6 +164,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
         <div role="alert" className="bt-problem">{problem}</div>
       </div>
       {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+      <CopyNotes headingRef={headingRef} />
 
       <div className="bt-editor__side">
         <section className="bt-panel bt-findings" aria-labelledby="inf-rules-heading">
@@ -187,7 +199,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
             <li>{`Movement ${String(platoon.mp)} ${platoon.mpType}${platoon.moveOrShoot ? ", move or fire" : ""}`}</li>
             <li>{`Damage ${String(platoon.totalDamage)} at full strength, ${num(platoon.perTrooper)} a trooper`}</li>
             <li>{`Weight ${num(platoon.weight)} tons`}</li>
-            <li>{bv.bv === undefined ? "Battle Value: not worked out yet." : `Battle Value ${String(bv.bv)}`}</li>
+            <li>{bv.bv === undefined ? `${bvSpelled(record.editionId, "infantry")}: not worked out yet.` : `${bvLabel(record.editionId, "infantry")} ${String(bv.bv)}`}</li>
             <li>{`Cost ${money(cost.total)} C-bills`}</li>
           </ul>
           <InfantryDiagram kind={motiveOf(record.motive)?.mechanized ? "mechanized" : record.motive} locations={platoon.lines.map((n, i) => ({ code: lineCode(i, platoon.lines.length), name: platoon.lines.length === 1 ? "Platoon" : `Sub-platoon ${String(i + 1)}`, armor: n }))} use="armor" />

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { weightClassOf } from "../../data/battlearmor";
+import { suitEntryOf } from "../../rules/listed-units";
 import { officialLabel } from "../../rules/official";
 import { officialState } from "../../rules/battlearmor/checks";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
@@ -68,11 +69,12 @@ export function SavedBattleArmor() {
           }
           const name = `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed battle armor";
           const cls = weightClassOf(record.weightClass);
+          const suit = suitEntryOf(record)?.suit;
           return (
             <li key={entry.id} className="bt-row">
               <span className="bt-row__text">
                 <strong>{name}</strong>
-                {` ${cls?.label ?? record.weightClass} ${record.body}, ${String(record.troopers)} troopers`}
+                {suit ? ` ${suit.name}, ${String(record.troopers)} troopers` : ` ${cls?.label ?? record.weightClass} ${record.body}, ${String(record.troopers)} troopers`}
                 <span className="bt-row__credit">{officialLabel(officialState(record)).badge}</span>
               </span>
               <span className="bt-row__actions">
