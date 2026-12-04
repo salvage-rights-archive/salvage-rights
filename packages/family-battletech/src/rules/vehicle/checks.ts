@@ -24,7 +24,7 @@ import { enginePossible, engineKnown, equipmentOffered, armorPossible, partInBoo
 import { levelThreeFindings } from "./level-three";
 import { omniFindings, omniWeights } from "./omni";
 import {
-  SMALL_BIN, ammoIdOf, amplifierTons, armorLimit, armorLocations, armorPointsFor, assignedArmor, baseRating, baseSlots, engineRating, engineSlots, engineWeight, energyHeat, flankMP, freeHeatSinks, isFusion, itemFacts, motiveRowOf,
+  SMALL_BIN, ammoIdOf, amplifierTons, armorLimit, armorLocations, armorPointsFor, armorTypesWorn, assignedArmor, patchworkActive, baseRating, baseSlots, engineRating, engineSlots, engineWeight, energyHeat, flankMP, freeHeatSinks, isFusion, itemFacts, motiveRowOf,
   levelThreeOf, mountLocations, rowOf, slotTally, suspensionFactor, vehicleLocationName, vehicleTally,
 } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
@@ -149,17 +149,20 @@ const armorCheck: VehicleCheck = {
     const out: Finding[] = [];
     const type = record.armor.type;
     const edition = bookOf(record);
-    const name = own(ARMOR.types, type) ? ARMOR.types[type]?.name : type;
-    if (edition && !partInBook("armor", type, record)) {
-      // Master Rules, Revised: standard and ferro-fibrous armor (p. 128); "Vehicles cannot mount stealth armor" (p. 147).
-      if (type === "stealth") out.push(finding("armor", "error", `Vehicles cannot wear stealth armor in ${edition.book.name}.`, { where: { field: "armor.type" }, cite: ARMOR_CITE, rule: "armor-stealth" }));
-      else out.push(finding("armor", "error", `${name ?? quoted(type)} armor is not in ${edition.book.name}, so a vehicle built under that book may not wear it.`, { where: { field: "armor.type" }, cite: ARMOR_CITE }));
-    } else if (!VEHICLE_ARMOR.some((a) => a.id === type)) {
-      out.push(finding("armor", "error", `${quoted(type)} is not armor a combat vehicle may wear.`, { where: { field: "armor.type" }, cite: ARMOR_CITE }));
-    } else if (!armorPossible(type, record)) {
-      const side = own(ARMOR.types, type) ? ARMOR.types[type]?.techBase : undefined;
-      if (edition && (side === "inner-sphere" || side === "clan")) out.push(finding("armor", "error", `${name ?? type} armor is ${sideName(side)} technology; this is ${record.techBase === "clan" ? "a" : "an"} ${sideName(record.techBase)} vehicle.`, { where: { field: "armor.type" }, cite: constructionCite(edition.book) }));
-      else out.push(finding("armor", "warning", `${name ?? type} armor is not available to this unit's tech base, year or rules level.`, { where: { field: "armor.type" }, cite: ARMOR_CITE }));
+    // Every armor type the vehicle wears is held to the book: its own, or with patchwork armor each location's (Maximum Tech p. 75).
+    for (const worn of armorTypesWorn(record)) {
+      const name = own(ARMOR.types, worn) ? ARMOR.types[worn]?.name : worn;
+      if (edition && !partInBook("armor", worn, record)) {
+        // Master Rules, Revised: standard and ferro-fibrous armor (p. 128); "Vehicles cannot mount stealth armor" (p. 147).
+        if (worn === "stealth") out.push(finding("armor", "error", `Vehicles cannot wear stealth armor in ${edition.book.name}.`, { where: { field: "armor.type" }, cite: ARMOR_CITE, rule: "armor-stealth" }));
+        else out.push(finding("armor", "error", `${name ?? quoted(worn)} armor is not in ${edition.book.name}, so a vehicle built under that book may not wear it.`, { where: { field: "armor.type" }, cite: ARMOR_CITE }));
+      } else if (!VEHICLE_ARMOR.some((a) => a.id === worn)) {
+        out.push(finding("armor", "error", `${quoted(worn)} is not armor a combat vehicle may wear.`, { where: { field: "armor.type" }, cite: ARMOR_CITE }));
+      } else if (!armorPossible(worn, record)) {
+        const side = own(ARMOR.types, worn) ? ARMOR.types[worn]?.techBase : undefined;
+        if (edition && (side === "inner-sphere" || side === "clan")) out.push(finding("armor", "error", `${name ?? worn} armor is ${sideName(side)} technology; this is ${record.techBase === "clan" ? "a" : "an"} ${sideName(record.techBase)} vehicle.`, { where: { field: "armor.type" }, cite: constructionCite(edition.book) }));
+        else out.push(finding("armor", "warning", `${name ?? worn} armor is not available to this unit's tech base, year or rules level.`, { where: { field: "armor.type" }, cite: ARMOR_CITE }));
+      }
     }
     // Hardened armor may not be carried by VTOL, WiGE or hover vehicles (TO:AUE p. 92).
     // Hardened, vehicular stealth and modular armor are of later books: under the edition the armor type check above says the book lacks them, and the rules about them are not said.
@@ -174,8 +177,9 @@ const armorCheck: VehicleCheck = {
       if (modular.some((m) => m.location === "rot")) out.push(finding("armor", "error", "Modular armor may not be mounted on a rotor.", { where: { field: "mounts" }, cite: MODULAR_ARMOR.armorCite }));
       if (type === VEHICULAR_STEALTH.id) out.push(finding("armor", "note", "Modular armor stops stealth armor working.", { where: { field: "armor.type" }, cite: MODULAR_ARMOR.cite }));
     }
-    if (record.armor.tons < 0 || !Number.isInteger(tidy(record.armor.tons * 2))) out.push(finding("armor", "error", "Armor comes in lots of a half ton or a whole ton.", { where: { field: "armor.tons" }, cite: ARMOR_CITE }));
-    const available = armorPointsFor(type, record.armor.tons, record.editionId);
+    const patchwork = patchworkActive(record);
+    if (!patchwork && (record.armor.tons < 0 || !Number.isInteger(tidy(record.armor.tons * 2)))) out.push(finding("armor", "error", "Armor comes in lots of a half ton or a whole ton.", { where: { field: "armor.tons" }, cite: ARMOR_CITE }));
+    const available = patchwork ? null : armorPointsFor(type, record.armor.tons, record.editionId);
     const assigned = assignedArmor(record);
     // Master Rules, Revised p. 128 states no total cap: the sheet's boxes are no limit, and only a VTOL's rotor is held to 2 points (below).
     const max = armorLimit(record) ?? Infinity;

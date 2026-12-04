@@ -11,7 +11,7 @@ import { omniLinkOf } from "../../rules/omni-core";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import { turretFiguresOf } from "../../rules/vehicle/omni";
 import {
-  amplifierTons, armorLimit, armorLocations, armorPointsFor, armorTonsFor, assignedArmor, baseRating, crewOf, playMovement, energyHeat, engineRating, engineSlots, engineWeight, freeHeatSinks, isFusion, itemFacts, motiveRowOf, mountLocations, slotTally, structurePoints, structureTons, suspensionFactor,
+  amplifierTons, armorLimit, armorTonsOf, armorTypeAt, patchworkActive, armorLocations, armorPointsFor, armorTonsFor, assignedArmor, baseRating, crewOf, playMovement, energyHeat, engineRating, engineSlots, engineWeight, freeHeatSinks, isFusion, itemFacts, motiveRowOf, mountLocations, slotTally, structurePoints, structureTons, suspensionFactor,
   vehicleLocationName,
 } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
@@ -248,7 +248,9 @@ export function EnginePanel({ record, onEdit, fixed = false }: PartProps) {
 export function ArmorPanel({ record, onEdit, selected, onSelect, fixed = false }: PartProps & { selected?: string; onSelect: (code: string) => void }) {
   const here = armorLocations(record);
   // The record's edition decides how tons round to points and whether a total is capped (Master Rules, Revised p. 128: to the nearest point, and no cap but a rotor's 2).
-  const available = armorPointsFor(record.armor.type, record.armor.tons, record.editionId);
+  // Patchwork armor (Maximum Tech p. 75) weighs each location by its own type, so the tons follow the points and are not typed in.
+  const patchwork = patchworkActive(record);
+  const available = patchwork ? null : armorPointsFor(record.armor.type, record.armor.tons, record.editionId);
   const assigned = assignedArmor(record);
   const extra = Object.entries(record.armor.points).filter(([loc, n]) => !here.includes(loc) && n !== 0).map(([loc]) => loc);
   const max = armorLimit(record);
@@ -267,10 +269,10 @@ export function ArmorPanel({ record, onEdit, selected, onSelect, fixed = false }
         <NumberField
           id="field-armor-tons"
           label="Armor tons"
-          value={record.armor.tons}
+          value={patchwork ? (armorTonsOf(record) ?? record.armor.tons) : record.armor.tons}
           min={0}
-          disabled={fixed}
-          hint="In lots of half a ton."
+          disabled={fixed || patchwork}
+          hint={patchwork ? "Patchwork armor: worked from the points of each location, in lots of half a ton, at its own type." : "In lots of half a ton."}
           onValid={(v) => { onEdit((d) => void (d.armor.tons = v ?? d.armor.tons), "armor-tons"); }}
         />
         {[...here, ...extra].map((loc) => (
@@ -289,6 +291,7 @@ export function ArmorPanel({ record, onEdit, selected, onSelect, fixed = false }
       <Readout
         lines={[
           available === null ? undefined : `${plural(record.armor.tons, "ton")} give ${plural(available, "armor point")}; ${plural(assigned, "point")} assigned${max === null ? "" : `; the most this vehicle may mount is ${String(max)}`}.`,
+          patchwork ? `Armor by location: ${armorLocations(record).map((loc) => `${vehicleLocationName(loc)} ${armorTypeAt(record, loc)}`).join(", ")}.` : undefined,
           available !== null && assigned < available ? `Armor tons for the points assigned: ${num(armorTonsFor(record.armor.type, assigned, record.editionId) ?? 0)}.` : undefined,
         ]}
       />

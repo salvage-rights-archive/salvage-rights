@@ -7,7 +7,7 @@ import type { Catalog } from "../catalog";
 import type { Finding } from "../checks";
 import { levelRow } from "../levels";
 import { stemOf, tidy } from "../walk";
-import { engineRating, heldIn, itemFacts, levelThreeOf, mountLocations, rowOf, turretOptions } from "./vehicle";
+import { armorLocations, engineRating, heldIn, itemFacts, levelThreeOf, mountLocations, rowOf, turretOptions, vehicleLocationName } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 
 const num = (x: number): string => String(tidy(x));
@@ -51,7 +51,9 @@ export function levelThreeFindings(record: VehicleRecord, catalog: Catalog): Fin
   if (record.levelThree?.reinforced === true) needs("Reinforced structure", "structure:reinforced", "part", { field: "levelThree" });
   if (record.levelThree?.patchwork !== undefined) {
     needs("Patchwork armor", "option:patchwork", "part", { field: "levelThree" });
-    for (const type of record.levelThree.patchwork) {
+    const here = armorLocations(record);
+    for (const [loc, type] of Object.entries(record.levelThree.patchwork)) {
+      if (!here.includes(loc)) say("warning", `${vehicleLocationName(loc)} is given ${type} armor, but this vehicle has no such location.`, book.armorPage, { field: "levelThree" });
       if (!book.armor.includes(type)) say("error", `${type} armor is not one a vehicle may wear in a patchwork; the Combined Armor Table gives it no vehicle slots.`, book.armorPage, { field: "levelThree" });
       else needs(`${type} armor`, `armor:${type}`, "part", { field: "levelThree" });
     }
