@@ -4080,3 +4080,112 @@ rather than a threat, with a first-class cadet leading four machines that are no
 20. Can death root crush a sealed 'Mech — `06-` §8 (carried).
 
 21. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+## 86. Chapter 110 (Britta Lange), checked
+
+**What the chapter adds.** The name of the squad that hunted Arc, and the correction that reframes ch. 108's brief:
+the hour was a ceiling, not a pass mark — "No one makes the hour… The point isn't to make the hour, it's to see how
+you respond when you're getting hit from all sides." It also prices the first disciplinary offence of the year's
+second half, gives Lange and Aorangi bodies and histories rather than call signs, and turns the quarantine from a
+rumour into a ward with an airlock, ending on C'rise feeling something on sub-level two.
+
+**Where each claim sits.**
+
+1. **Hunter Squad** (`12-` §3, stub filled out). The designation, the four names, the authority Lange holds for the
+   day, and the caution that it is not a standing formation.
+
+2. **The test's purpose** (`12-` §6, appended to the qualification row). Both statements — Lange's and Libby's — with
+   the one-hour task left as the brief it was, so the row now says what ch. 108 could not: nobody is meant to reach
+   the hour.
+
+3. **Fortin's demerits** (the `12-` §6 conduct row; `08-`, corrected). Two hundred, recommended by the cadet commanding
+   the test and approved by the instructor, with the reason stated in the sentence.
+
+4. **The people** (`22-`). Lange's appearance and her offer of tips at Pinnacle; Aorangi's tattoo and her technical
+   verdict; Nadarajah's verdict; Fortin's class and her record; Varnell on the desk; Milla's family; Tremblay's first
+   name; Cassie's confidence and her hospital history; Arc's qualification, the retrovirus and the popcorn.
+
+5. **The retrovirus as an object** (`07-` §4). Held in the infirmary's containment and releasable on a note, which is
+   a physical detail the merit-price passages never gave.
+
+6. **The ward** (`11-` §3, new row; `11-` §10, updated). Negative pressure, filters, airlock, alarms, an anteroom with
+   a communication system, and the ordinary front of the building.
+
+7. **The comms limit** (`19-` §5, new row). No live feed from beyond the academy net; a data pack once the pilot is
+   back in range.
+
+**What the sweep checked and corrected.**
+
+1. **`08-rpg.md` said ch. 78 was the only priced sentence for demerits.** Ch. 110 prices a second — two hundred for
+   breaking formation — so the paragraph now names both and treats 250 as the high end of the band rather than the
+   only figure. This is a correction to our own document, and it is why the chapter's demerits went into `08-` at all.
+
+2. **The hour is a clarification, not a contradiction.** Ch. 108 sets the task as surviving an hour; ch. 110 says
+   nobody makes it and that surviving was never the point. Both are true of the same event, and `12-` §6 now carries
+   the brief and the disclosure side by side rather than choosing one.
+
+3. **Fortin's class is now the prose's, not the list's.** Ch. 110's narration says "Cadet Second Class Fortin", which
+   agrees with the cast list and with a cadet a year ahead of Arc; the docs no longer rest the class on the list
+   alone.
+
+4. **Lange's hair is a cost of the lace.** "Three years of post-surgery growth" reads against ch. 17's shaved head
+   before implantation. Recorded in her cast row as the second account of that cost, not as a new fact about her.
+
+5. **The cast list's "thought" for "though" survives another chapter** — "Pilots a Kestrel, normally, thought not in
+   this scene" — and is again not adopted. The same list's "three - four - of you" in the prose is the corpsman
+   noticing Jessica, which is how the guard is written throughout, not a typo.
+
+6. **Tremblay's first name is Bill.** The cast row carried the surname only, from the water run; the hangar scene
+   names him, and the row now does too.
+
+7. **C'rise's line is not a diagnosis.** "There's something down here" is recorded as what she says, with the open
+   question filed in `11-` §10; no document reads it as the answer to Milla's illness.
+
+8. **Cassie's test is confirmed for the Thursday.** Ch. 108's calendar gives her Thursday, and ch. 110's "tomorrow
+   for the princess" agrees, so the two are not counted as separate scheduling statements.
+
+**Open, and where it now lives.**
+
+1. What C'rise senses on infirmary sub-level two — `11-` §10 (new).
+
+2. What Milla Cieszyński caught, with the ward now described — `11-` §10 (carried, updated).
+
+3. Whether Britta Lange is an imperial spy — `11-` §10 (carried, updated).
+
+4. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+5. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+6. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+7. Whether Cui Jia stays — `12-` §8 (carried, advanced).
+
+8. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+9. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+10. Whose navy fields a Riptide — `06-` §8 (carried).
+
+11. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+12. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+13. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+14. How many Culverin pilots exist — `07-` §9 (carried).
+
+15. Why Amity Vogel went back to K2-155d — `11-` §10 (carried).
+
+16. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+17. Who flies Lady Ren, and for whom — `12-` §8 (carried).
+
+18. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+19. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+20. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+21. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+22. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).

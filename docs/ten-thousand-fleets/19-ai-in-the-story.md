@@ -137,6 +137,7 @@ is worth roughly a career-ending fine), and kept out of any claim of canon.
 | **Ask to count** | Iceni posts the semester's results into Arc's vision while he is in the shower, then answers his "I have to tell someone" with "Am I not someone?" | 52 |
 | **Talk among themselves** | Lyra, at the end of a night with both hosts asleep: "I've only had Iceni to talk to all night—which I suppose is better than nothing." Cassie decides not to ask what two AIs discuss when nobody is listening Ch. 107 is the practice rather than the theory: Iceni knows the girls in Tycho Hall are checking Sloane over "every morning and every night in the shower" because "Lyra let me know" — one AI passing a report to another, and the second passing it to a human | 53, 107 |
 | **Be certain** | Advice is framed as "working hypothesis" and "doubtful" (ch. 135), and as an offer declined on the host's behalf — Arc wonders whether Iceni could fix Diane's lens display for him, and she answers "I could… But she's just looking at repair records" (ch. 108) | 108, 135 |
+| **Not send a live feed from beyond the academy net** | Ch. 110: Arc wants Lyra's feed of Cassie's test and Iceni refuses — she "would be too far in the jungle, without access to the academy net" — offering a **data pack** instead "as soon as they get back within range" | 110 |
 
 Two edges worth noting for scenario design. **Host safety overrides orders** — ch. 45: "The immediate physical
 safety of my host is a higher priority than following academy regulations," with precedents treating an AI that
