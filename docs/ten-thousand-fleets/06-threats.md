@@ -205,6 +205,7 @@ The story's horror, and the one enemy that cannot be fought with guns.
 - It **survived an orbital bombardment** (ch. 132).
 - It was reaching for a mind it did not understand and **killed by accident**; the bacteria that poisoned the cadets
   was its attempt to make the next contact survivable (ch. 130).
+- **The bacteria are shadow matter (ch. 115).** Doctor Beckford's diagnosis at the officers' club: instruments do detect the infection, but only as "an impression… a footprint in mud", because the organism is made of **mirror matter**, or shadow matter, "detectable only by its effect on the world around, and not in and of itself" — "a form of life utterly invisible and undetectable to any instruments". The connection to the entity is ch. 130's, not this chapter's.
 - It is **invisible to sensors** until a psycher finds it; the story's whole detection plot is a fourth mind with no
   body to shoot (ch. 116, 121).
 

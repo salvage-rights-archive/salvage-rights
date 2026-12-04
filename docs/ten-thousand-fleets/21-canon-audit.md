@@ -4411,3 +4411,208 @@ is the second half, run against four hunters including two instructors.
 21. Can death root crush a sealed 'Mech — `06-` §8 (carried).
 
 22. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+## 91. Chapter 115 (Donovan Beckford), checked
+
+**What the chapter adds.** The infection gets its diagnosis, and the diagnosis is not a bacterium at all: Beckford
+reads the electron-microscope image as a footprint and calls the organism **shadow matter**, life "detectable only by
+its effect on the world around". The chapter also opens the setting's one piece of deep history — Castor II's purge of
+a mirror-life weapons group, a moon, a gate and a system taken off the maps — and puts Catalina Marlowe, the
+commandant's wife, on the page for the first time. It is otherwise the quiet chapter after the qualification: Targe
+Squad scored, Vee handed homework, and the princess taken to the officers' club as the commandant's guest.
+
+**Where each claim sits.**
+
+1. **Shadow matter** (`06-` §3, new bullet). Beckford's diagnosis, the "footprint in mud" image, and the phrasing
+   "mirror matter, or shadow matter". Recorded as his conclusion, with the entity connection left where ch. 130 puts
+   it rather than imported into this chapter.
+
+2. **Reverse chirality** (`06-` §3, same bullet). Left-handed amino acids, the Church of the Progenitors' argument,
+   and the right-handed bioweapon Beckford and Seung describe.
+
+3. **Castor II's purge** (`11-` §4, new row; `11-` §10, new open item). Cassie's classified summary: three hundred
+   years, a terrorist group, a nuked moon, rocks from orbit, a blown gate, a system off the maps.
+
+4. **Targe Squad's score** (`12-` §3). Kekoa's "first group in seven years" and the hundred merits each, plus Vee's
+   Friday assignment.
+
+5. **The officers' club** (`12-` §6). The exception for underclassmen, the hour and the private chamber.
+
+6. **Beckford** (`22-`, new row), and **Catalina**, **Isla**, **Sloane**, **Cal** and **Jessica** (`22-`, appended).
+   The doctor's appearance and manner, the wife's first scene, Isla's title, the tailored uniform, the plus-one
+   complaint.
+
+**What the sweep checked and corrected.**
+
+1. **Isla is called "Doctor" where the cast had her a resident.** `22-` records her as "a medical **resident**, not
+   yet a doctor" from ch. 86; ch. 115 introduces "Doctors Beckford and Emonstone" and has her offer to help with
+   Seung's surgeries. The row now carries both as a split — completed residency or courtesy title, no page decides.
+
+2. **Targe Squad's row was a stub.** It had 115 in its chapters cell from the first build and one line of
+   description; ch. 115 supplies the assessment, the merits and Vee's assignment, so the row is filled rather than
+   duplicated.
+
+3. **Madine's rank is now a third "Rear Admiral".** `22-` already records the ch. 48 "Vice Admiral" against ch. 50's
+   "Rear Admiral"; ch. 115 has Cassie call him "Rear Admiral Farragut Madine" at the table. The row notes the third
+   instance and keeps the split.
+
+4. **The officers' club row had only the guest rule.** Ch. 115 is the commandant overriding it from above, which is
+   a different mechanism from a cadet's invitation and is recorded as such.
+
+5. **Nothing in the chapter answers Milla, the fourth mind or Brantly.** The temptation is to read Beckford's
+   shadow-matter diagnosis as the answer to all three; the chapter itself stops at "I'll want to speak to her", so
+   the existing open questions stay open and only the history question is added.
+
+**Open, and where it now lives.**
+
+1. What was the mirror-life group, and which system did the fleet erase — `11-` §10 (new).
+
+2. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+3. What the fourth mind on infirmary sub-level two was — `11-` §10 (carried).
+
+4. What became of Daniel Brantly — `11-` §10 (carried).
+
+5. What Milla Cieszyński caught, with the rash spreading across her face — `11-` §10 (carried).
+
+6. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+## 92. Chapter 116 (Shadow Life), checked
+
+**What the chapter adds.** The first mechanism anyone offers for the K2-155d patients: **shadow life**, matter out of
+phase with ordinary matter and interacting with it only through gravity and the weak nuclear force. It is a working
+hypothesis offered over dinner, not a finding, and the chapter is careful about that — Isla attacks it, Marlowe tests
+it, and Beckford says it remains a hypothesis until there is data. What the chapter does settle is the instrument: a
+gravitic sensor stripped from the academy's decommissioned teaching ship *Honor*, which is also where the second
+teaching ship, the *Ollie*, is named. It adds the commandant's quarantine threshold and a cast of dinner guests, and it
+spells its own commandant's surname "Marlow" throughout.
+
+**Where each claim sits.**
+
+1. **Shadow life and the fourth mind** (`11-` §10, new bullet). The two interaction channels, "a step to the left", the
+   sensor's sensitivity, and every reason the chapter gives for doubt, recorded as a hypothesis with the modal intact.
+
+2. **The gravitic sensor** (`07-` §2, new row). Where it would come from, what it would have to resolve, and why a
+   human-sized mass is easier than a bacterium.
+
+3. **The gravity weapon** (`07-` §2, Grav-generator row). Cassie's proposal, Isla's objection, Marlowe's answer and
+   Iceni's joke, recorded as a proposal.
+
+4. **The teaching ships** (`12-` §5). The *Honor* row now carries the sensor plan and the reason the suite is current;
+   the *Ollie* has a row of her own.
+
+5. **The quarantine** (`11-` §3, `11-` §10). The threshold at one more patient, and the reason Marlowe will not ship
+   the patients out.
+
+6. **The dinner and the walk** (`22-`). Beckford's new row, and the new facts in Marlowe's, Catalina's, Cassie's,
+   Jessica's, Sloane's, Cal's and Isla's.
+
+**What the sweep checked and corrected.**
+
+1. **The chapter's surname is "Marlow", and the docs do not adopt it.** The capture uses "Catalina Marlow" and
+   "Commandant Marlow" four times and "Marlowe" nowhere; every other chapter, the cast and the setting spell it
+   *Marlowe*. Recorded in Catalina's cast row, the log and here as a spelling split — not silently corrected in the
+   body, and not propagated.
+
+2. **Shadow life is not recorded as the answer.** `11-` §10 keeps the fourth-mind question open and files the theory
+   under it with "as a hypothesis only"; no document says the patients have shadow life, because the chapter's own
+   expert will not.
+
+3. **The Honor is not newly a teaching ship.** Ch. 60 already made her "a decommissioned cruiser which had been given
+   to the academy for precisely this purpose"; ch. 116 adds the *Ollie* and the reason the sensors are worth having.
+   The row is extended, not rewritten, and the new ship gets her own row rather than being folded into the older one.
+
+4. **The gravity weapon does not become equipment.** Cassie proposes it, Isla and Marlowe reject it in the room, and
+   the equipment doc records it as a proposal in the existing Grav-generator row; nothing is statted.
+
+5. **Jessica's "inverted into shadow matter" is Arc's idea, not the narrator's.** The log and the open bullet attribute
+   the restatement, so a reader cannot mistake a dinner-table guess for canon.
+
+6. **Noticed, and left for its own chapter.** `07-` §2's Plasma shield row is missing the space before its delimiter
+   after ch. 112's appended sentence ("…missile volley.| statted"). It is ch. 112's row and this pass does not touch
+   another chapter's text; the fix is a single space.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth mind on infirmary sub-level two was — `11-` §10 (carried; ch. 116's shadow-life theory is filed
+   under it, untested).
+
+3. What became of Daniel Brantly — `11-` §10 (carried, updated with the inversion hypothesis).
+
+4. What Milla Cieszyński caught, with the rash creeping toward her face — `11-` §10 (carried, updated).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+7. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+8. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+9. Whether Cui Jia stays — `12-` §8 (carried).
+
+10. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+11. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+12. Whose navy fields a Riptide — `06-` §8 (carried).
+
+13. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+14. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+15. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+16. How many Culverin pilots exist — `07-` §9 (carried).
+
+17. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+18. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+19. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+20. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+21. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+22. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+23. Whether Marlowe carries out the campus quarantine, and what would trigger it — `11-` §10 (new).
+
+24. What the *Ollie* is, and what her full name and class are — `11-` §10 (new).
