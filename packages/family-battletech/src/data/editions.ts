@@ -172,6 +172,11 @@ export const BOOKS: Record<string, BookDates> = {
   "TechManual Battle Value v4.1": { printing: "v4.1 replacement pages", printed: "2021-06-06", errata: "v8.0 (the TechManual's)", errataDated: "2024-08-22" },
   "Tactical Operations: Advanced Units and Equipment": { printing: "corrected seventh printing", printed: "2024-06", approx: true, errata: "v7.0", errataDated: "2023-09-23" },
   "Interstellar Operations: Alternate Eras": { printing: "third corrected printing", printed: "2023-01", approx: true, errata: "v3.01", errataDated: "2023-01-17" },
+  // Read for the Master Rules work: the corrected sixth printing is dated by its library copy (2022-10), the 3058 Upgrade by its CGL copyright year (2011).
+  "Tactical Operations: Advanced Rules": { printing: "corrected sixth printing", printed: "2022-10", approx: true },
+  "Technical Readout: 3058 Upgrade": { printing: "CGL corrected second printing", printed: "2011-01", approx: true },
+  // The credits page (printed p. 4) reads "Version 1.0 (May 2005), based on the 1st printing (2005) published by FanPro LLC". It is not in PUBLISHERS: a row there would change existing cite strings.
+  "Maximum Tech, Revised": { printing: "FanPro 35013, PDF version 1.0", printed: "2005-05" },
   "BattleTech Core Rulebook": { printing: "first printing", printed: "2026-05", approx: true, errata: "v0.1", errataDated: "2026-08-10" },
   "Campaign Operations": { printing: "corrected fourth printing", printed: "2023-01", approx: true, errata: "v5.0", errataDated: "2024-08-22" },
   "Quick-Strike: Introductory 'Mech Cards": { printing: "2012 cards", printed: "2012-01", approx: true },
