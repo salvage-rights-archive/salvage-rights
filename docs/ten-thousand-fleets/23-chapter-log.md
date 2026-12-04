@@ -4412,37 +4412,21 @@ club (`12-` §6); Tarquin Radecki's reach and the Lipień seat (`22-` §3).
 **Missing, now added.**
 
 | Item | What the chapter says | Where it went |
-
 | --- | --- | --- |
-
 | **Jessica's rank** | Special agent, taken as her price for heading the detail | `22-` §2, `11-` §5 |
-
 | **The briefing room** | Sandhurst's old war room, ten chairs, lock, swept and jammed | `12-` §6 |
-
 | **The detail's kit** | Kitchens, 'Mech monitors, a geostationary stealth commsat | `12-` §4, `22-` §2 |
-
 | **The principal's calendar** | Three years, six destinations, the *Honorius* tour | `22-` §2 |
-
 | **The priority order** | The princess first, Sandhurst at discretion | `12-` §4, `22-` §2 |
-
 | **Cuevas's file** | Full name, age, the genetic work, the sealed warrant | `22-` §3 |
-
 | **The leak** | Two thousand credits, and the Palacio de las Orquídeas maid | `22-` §3 |
-
 | **The bomb** | A device on a 'Mech battery, *The Sad Clown*, 29 August | `22-` §2, `11-` §3 |
-
 | **Rimas's arrest** | Picked up out of Luyten's Star, en route to Terra | `22-` §2 |
-
 | **Rimas's first name** | Benjamin, where ch. 76 has Benny | `22-` §2 |
-
 | **The quarantine** | Seung collects Milla; the order filed and approved | `22-` §2, `11-` §10 |
-
 | **Biodine's 2837 dig** | A previous expedition, deaths, a settlement | `11-` §2, `22-` §1 |
-
 | **Daniel Brantly** | Vogel's husband, lost on K2-155d | `22-` §1 |
-
 | **Vogel's doctorate** | Xenobiology, Yale on Terra | `22-` §1 |
-
 | **Aegis at work** | Covering a lapse, predicting Cassie, arguing for kit | `19-` §6 |
 
 **Open, filed where the docs keep them.** What Milla caught — now quarantined and still unnamed (`11-` §10);
@@ -4521,39 +4505,22 @@ and logistics (`species/leshii.md` §7).
 **Missing, now added.**
 
 | Item | What the chapter says | Where it went |
-
 | --- | --- | --- |
-
 | **Broadleaf IZ** | The complex, its housing, the bay bridge, the relays | `11-` §3, `09-` §2 |
-
 | **The IZ's location** | Across the bay from Coastside, on San Teodoro's coast | `11-` §3 |
-
 | **Medisynth Pharmaceuticals** | A pharmaceutical house with bioprospecting teams | `09-` §2 |
-
 | **The lost team's paperwork** | A filed route, rescue services, then Libby | `09-` §2, `12-` §3 |
-
 | **Squad composition and tactics** | Kievit as Salamander Actual, the triangle, C'rise in the middle | `12-` §3 |
-
 | **The extract plan** | First aid, Sakers on a signal, high ground | `12-` §3 |
-
 | **Sakers cannot enter the Snarl** | Crushed by the death root, unarmoured, no blades | `06-` §2, `12-` §3 |
-
 | **C'rise's ranges** | Ten or twenty metres; one to two hundred klicks with the crystals | `species/leshii.md` §3, `22-` §2 |
-
 | **The comms plan** | C'rise to Rain to Libby, an EMP-proof network | `12-` §3, `species/leshii.md` §3 |
-
 | **Skuld modelling LeShaii 'Mechs** | Kievit's request, Arc's "when we get back" | `20-` §3 |
-
 | **The Snarl defined** | The centre of the death-root spread, locally | `06-` §2 |
-
 | **Kievit's idioms** | "Klicks" corrected from kilometres; two tents | `22-` §2 |
-
 | **The ration trial** | Trial menu twenty-seven, for LeShaii troops in fleet | `species/leshii.md` §7 |
-
 | **Zombie-fly bedding** | Kevlar layer against ovipositors, on the equator | `13-` (Fauna) |
-
 | **Talon named** | Sensor processing beside Iceni and Lyra | `19-` §6 |
-
 | **The mole rats** | Arc's worry about the look of sleeping beside Cassie | `12-` §3, `12-` §8 |
 
 **Open, filed where the docs keep them.** Whether first-years are with Salamander Squad (`12-` §8); whether
@@ -4656,27 +4623,16 @@ spread (`06-` §2).
 **Missing, now added.**
 
 | Item | What the chapter says | Where it went |
-
 | --- | --- | --- |
-
 | **The colony in the field** | Root walls thirty or forty metres high, the closed canopy, the scarlet flowers | `06-` §2, `13-` |
-
 | **How it hunts** | An ambush predator's timing, a recoil from the blade, fifty metres lashing back | `06-` §2, `13-` |
-
 | **Whether it can crush a 'Mech** | Officially no; the overgrown hulk is a story with no report behind it | `06-` §2, `06-` §8 |
-
 | **Fire and its price** | Ignition, smoke for twenty or thirty klicks, toxic air and the oxygen clock | `06-` §2, `13-` |
-
 | **The flame gun's endurance** | A 750-litre tank emptied in a single engagement | `07-` §2 |
-
 | **The drop pack's fuel** | 72% and yellow after the ravines, against 91% on the chassis battery | `07-` §2 |
-
 | **Tecuatl's voice** | First on the page: the open channel, the coordinates, the trapped trucks | `22-` §3 |
-
 | **The extraction** | Three trucks, one 'Mech each, one on the flame gun, Cassie carrying one out | `12-` §3 |
-
 | **The AIs conferring** | Four AIs hold their own conversation and brief their pilots | `19-` §4 |
-
 | **The scenario frame** | The §7 extraction gains its method, and the index its chapter | `06-` §7, `06-` §9 |
 
 **Open, filed where the docs keep them.** Whether death root can crush a sealed 'Mech (`06-` §8, new): the
@@ -4771,29 +4727,17 @@ around it (`11-` §10); C'rise's telepathy as an EMP-proof network already citin
 **Missing, now added.**
 
 | Item | What the chapter says | Where it went |
-
 | --- | --- | --- |
-
 | **The Muster platoon** | Four squads, sixteen machines, the squads named and the lift counted | `12-` §3 |
-
 | **Threat condition Alpha** | The alert, the klaxon, the tablet notice, and who commands in her absence | `12-` §6 |
-
 | **Acting command** | Kekoa holds the academy; Libby is XO of the mission | `11-` §5 |
-
 | **Lizzie** | Vee's AI, named as the one sending the notes | `19-` §6 |
-
 | **Whisper's log** | The telepathic message recorded, quoted and defended | `19-` §4 |
-
 | **The relay's cost** | A human reached at range, through pain, with coordinates as light | `species/leshii.md` §3 |
-
 | **Feathers at night** | Vee sleeping without a nightshirt; a hug is feathers and skin | `species/torean.md` |
-
 | **Opting out of custom** | Whisper on Rain and her people's mating practices | `species/alukan.md` |
-
 | **The Tyro's height** | Fourteen metres in ch. 101 against sixteen in ch. 24 | `02-` |
-
 | **The Revenant Wolf's mass** | "Nearly double" a Tyro, beside the sheet's sixty tonnes | `07-` §2 |
-
 | **Milla's absence** | Three days, the MPs, and no return | `11-` §10, `22-` §2 |
 
 **Open, filed where the docs keep them.** The platoon's unnamed pilots: ch. 101 names eleven of the sixteen,
@@ -4880,31 +4824,18 @@ and unit twelve (`12-` §3); the Medisynth team and its grav-trucks (`12-` §3);
 **Missing, now added.**
 
 | Item | What the chapter says | Where it went |
-
 | --- | --- | --- |
-
 | **The fear effect, priced** | Every tendril limp, the roots recoiling, half a kilometre, then worse than before | `06-` §2, `species/leshii.md` §3 |
-
 | **The herding** | 68 per cent of attacks from the left, read as a steer | `06-` §2 |
-
 | **The rock** | Roots squeezing a crevice until the cliff comes down | `06-` §2 |
-
 | **Awareness** | "Just as aware as a tree cat or a cornibus" | `06-` §2, `06-` §7 |
-
 | **The 1,200 rounds** | A hundred three-round bursts from each gun, dry by full light | `07-` §2 |
-
 | **Medisynth's livery** | The blue rod-of-Asclepius mark on all three trucks | `09-` §2 |
-
 | **The carry out** | Single file, blades alternating, Arc's one-armed truck | `12-` §3 |
-
 | **"Salamander Prime"** | A second form of address for the squad leader | `12-` §3 |
-
 | **Iceni's arithmetic** | Attack rates counted by side under fire | `19-` §4 |
-
 | **The spike** | Adrenaline and cortisol talked down by a voice | `19-` §4 |
-
 | **Meditation that worked** | Cassie's shielding lessons paying in a firefight | `species/leshii.md` §3 |
-
 | **Sixteen metres again** | A plate knocked off a Tyro "from sixteen meters up" | `02-` |
 
 **Open, filed where the docs keep them.** Whether the colony feels fear or only answers a stimulus (`06-`
@@ -5005,45 +4936,25 @@ packs and Sakers (`07-` §2); Marlowe as commandant (`22-`); Seung and the corps
 **Missing, now added.**
 
 | Item | What the chapter says | Where it went |
-
 | --- | --- | --- |
-
 | **The force chart, completed** | Company level, where infantry, grav-tanks and Sakers first mix, and wings in space | `12-` §1 |
-
 | **The Muster platoon, counted** | Full-strength is sixteen; no marines; thrusters or drop packs; a Culverin on a bluff | `12-` §3 |
-
 | **"Bad News Sandhurst"** | Kievit's proposal, the first call sign offered to Arc | `12-` §3 |
-
 | **The rhizome and the fig** | Bamboo-like spread and epiphyte climbing, which is why it cannot be eradicated | `06-` §2, `13-` |
-
 | **Mature colonies** | The ones that hunt; the juveniles nearer the city do not | `06-` §2, `13-` |
-
 | **The root node** | The extraction as a wound — "ripped out one of its eyes" | `06-` §2, `13-` |
-
 | **Sixteen against four** | The relief's work on the organism that ran a squad off | `06-` §2 |
-
 | **Sentience, officially** | A re-evaluation with a LeShaii consultant, and a ban asked for | `06-` §2, `11-` §4 |
-
 | **The Culverin's thirty klicks** | Fire support at the distance promised Doctor Seung, not a firing position | `07-` §9 |
-
 | **The Culverin's mass again** | "As much as two training mechs" | `02-` |
-
 | **Passive reading** | The legal line in the field, and Marlowe using C'rise as a detector | `species/leshii.md` §3 |
-
 | **The instinct** | C'rise's own account of the wave, and her apology for it | `species/leshii.md` §3 |
-
 | **The confession** | The root node, the samples, "still a plant" | `22-` |
-
 | **Marlowe in the field** | Cammo, the pistol, "God come down to earth", the bluff | `22-` |
-
 | **Arc's mech-envy** | Lady Ren and the Zuran silk dress | `22-`, `12-` §8 |
-
 | **De Ligne's bluff** | Named as the pilot who would fire on the trucks | `22-` |
-
 | **Seung's saw** | Three grav-trucks opened because the doors would not | `22-` |
-
 | **Townshend's rank** | "Admiral" once, "Rear Admiral" twice, in one chapter | `22-` |
-
 | **Bioprospecting policy** | Emergency authority, quarantine, and the ban | `11-` §4 |
 
 **Open, filed where the docs keep them.** Whether death root is sentient and whether the ban holds (`06-`
@@ -5099,6 +5010,7 @@ evening of Tuesday 25 August, a week outside the city.
 **Where it went.**
 
 | Item | What the chapter says | Where it went |
+| --- | --- | --- |
 | **The march home, sized** | "Twenty-mechs", "seven hundred tons", four line squads plus a scouting squad, one ninety-minute watch each | `12-` §1 |
 | **The scouting squad** | Taiwo, Fortin and Lynstan-Hanigata, three Outriders thirty klicks out, two hours' warning | `12-` §3 |
 | **Gamma handed over** | Arc takes the squad from Taiwo, with Cal Madine, John Rixey and Sloane Emonstone-Granville | `12-` §3 |
@@ -5174,6 +5086,7 @@ between saving your life and letting this entire system fall, I would save you. 
 **Where it went.**
 
 | Item | What the chapter says | Where it went |
+| --- | --- | --- |
 | **The Culverin's railgun** | Tungsten sabot at twenty kilometres, nuclear warheads, and the spotter and curvature that limit it | `07-` §2, §9 |
 | **The five hours, from the cadet's side** | Sixteen hours of pod time missed, and the next chassis a Leviathan | `12-` §6 |
 | **The Radecki deal** | Resign and exile to Proxima, charges dropped, both Radeckis under house arrest | `11-` §4 |
@@ -5240,6 +5153,7 @@ empty bunk upstairs and holds the door instead.
 **Where it went.**
 
 | Item | What the chapter says | Where it went |
+| --- | --- | --- |
 | **The Karelia scenario** | Fjellner's four 'Mechs stolen, four squads, carrier-standard kit, composition due | `12-` §6 |
 | **The reading behind it** | Irya Länsman on Karelia's defence during the re-unification | `11-` §2 |
 | **The fall of sim time** | Third class chooses by the second semester; mornings, then patrols | `12-` §6 |
@@ -5278,3 +5192,95 @@ Tacticalis tournament a year before Arc, 2rd class Cadet. Torean. Sim Queen.", "
 same time.", "Not so clever about naming made-up humans.", "Third class cadet. Has not yet learned to be properly
 paranoid. Trying to help her boyfriend." — the last of which also contradicts the prose's **fourth class**, so the
 annotation is neither adopted nor corrected into the prose.
+
+## Chapter 107 — Deep Strike
+
+27 August to 7 September 2848, Academy Hill, Vidako, from the long table in Tycho Hall's dining hall to the catwalk
+over the simulator pods. Ch. 106 ended at the door with four first-years and a promise of dinner; this is the dinner,
+and then the fortnight in which the year takes its shape.
+
+**The dinner.** Arc is nearly last through the serving line himself, having herded "the cluster of mole rats" over
+from their own hall, and the table has room because Milla Cieszyński's quarantine leaves only forty-eight of the
+year in Tycho. **Cui Jia** gives the reason she would not give at the steps: her parents have a husband picked out
+for her, and her family is hardline about cybernetics — "My grandfather died fighting the Singularity" — and she took
+neural lace in the hope that it would make her unacceptable to him, and fleet to get off-world until they gave up.
+She had the scores for Luna and wonders why she did not go. Vee tells her to wash out now rather than later; Rain
+pats her hand and tells Vee that is not helping; **C'rise** stands behind her, puts her hands to either side of her
+temples and says **"Kush, kush"**, and the cadet's breathing steadies. The table's answers to what gets them up are
+the chapter's cast list in miniature — a fast Kestrel, the pilot's ambition, the friends, the algae farm, the
+matriarchs — and Arc's is Vijay Iyer's advice, to do the next thing and not worry about the one after. **"One more
+day, then,"** Jia says. **"I can always quit tomorrow."** She does not.
+
+**The fortnight.** Arc's Torean is the term's grind: vocabulary and grammar, tonal shifts he cannot hear, and Iceni
+refusing to translate for him because then he would not be fluent — with her own EMP fragility offered as the
+closing argument. Cassie's is **Law for the Junior Officer**, done on a tablet propped on her knee. DeVault's
+practicum is the opposite of work — holo tanks, Skuld's scenarios, pirates, Singularity control ships and the Na'xir
+— and Kievit's Tacticalis table, set up in her room by the first weekend of September, turns the first match of the
+year into a party. Arc brings the only two figures he owns, the **Blood Hawk** and the **Revenant Wolf**, and fills
+out the rest from her collection; she builds the nastiest Na'xir swarm the new models allow and declares **Deep
+Strike** rules, holding a unit of heavy infantry off the table to place it later, "right in the middle of Arc's
+formation". Pika explains the rule to Vee, who objects that it is not fair, and Kievit's answer is that it is not
+meant to be.
+
+**The quarantine.** Lucy Dwyer goes into quarantine mid-game, and Cassie's conclusion is "It is contagious, then."
+The academy's answer is the wash a cadet gets after neural lace, loaded into the women's shower dispensers; Arc asks
+whether the men's will get it too, and gets no answer. Jessica uses the news to reopen the argument about pulling
+Cassie off Vidako, and Cassie refuses: someone from home will be here before the end of the month, and there will be
+no decisions until they have been heard.
+
+**The split.** Lieutenant Commander Libby finalises the approvals for the zero-g and ground tracks on **7 September**,
+a Wednesday, and reads the assignments out on the catwalk after calling time ten minutes early. C'rise to the Pulsar;
+Cal, Sloane, Rixey, Pika and Vee to zero-g; Jessica, Rain and Ana Va'ai to ground. Arc's name is not read at all, and
+Libby keeps him behind to ask what in hell this is about testing out for two different models of mech.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Cui Jia's reasons** | Arranged husband, cybernetics, the Singularity, Luna | `22-` |
+| **"One more day"** | She stays; the washout is deferred, not cancelled | `22-`, `12-` §8 |
+| **The first-years' table** | Four mole rats, their reasons, and the round of answers | `22-` |
+| **"Kush, kush"** | A LeShaii mother's phrase, and C'rise's hands | `22-`, `species/leshii.md` |
+| **The DeVault transfer** | Offered at the start of his first year, never considered | `22-` |
+| **Law for the Junior Officer** | The third-year course Cassie is taking | `12-` §6 |
+| **The practicum's menu** | Pirates, control ships, Na'xir, Commander Frost | `20-` §3 |
+| **The Tacticalis table** | Painted figures, plastic poles, the party | `20-` §5 |
+| **Deep Strike as a rule** | Held aside, placed on a later turn | `20-` §5, `01-` §6 |
+| **Organic lens laser cannons** | The Imperium's name for the heavy's armament | `06-` §1 |
+| **Two sunsets** | "The first sunset of the day" | `11-` §2 |
+| **The imports at dinner** | Elua'pu from the rings; engineered tuna | `13-` |
+| **The quarantine spreading** | Lucy Dwyer, Teagan Culligan, Sloane's room | `11-` §10 |
+| **Cassie's refusal** | Not Terra; someone from home by month's end | `11-` §10, `22-` |
+| **The split of 7 September** | Tracks, names and machines | `12-` §6, new row |
+| **Arc passed over** | "Sabran-Solaris" to "Sixkiller" | `12-` §8 |
+| **Two models, one cadet** | Libby's question, and no machines named | `12-` §8 |
+| **The cost of a court martial** | Vee's twenty years of repayment | `12-` §6 |
+| **Forty-eight in Tycho Hall** | The year's count with Milla away | `12-` §6 |
+| **Va'ai on the ground track** | And the Culverin simulation | `22-` |
+| **Karissa again** | The spelling ch. 107 uses | `11-` §10 |
+
+**Matched already, and left alone.** The binary's second sunset and the colour it casts (`04-` §4, ch. 71); Tycho
+Hall's dining hall inside the dormitory, with the chow line and the long tables (`12-` §6, ch. 65); Milla's
+quarantine and the room she shares with Lucy Dwyer and Sloane (`11-` §10, chs 98, 101, 105); the ch. 67 penalty and
+Khan's expulsion (`12-` §6); the five-model battery and its twenty-five hours (`12-` §6, ch. 96); DeVault's
+practicum and Skuld's scenarios (`20-` §3, chs 54, 79); the Tacticalis tournament and Kievit's table (`20-` §5, chs
+54, 94); the imperial guard's reach into academy systems (`22-`, chs 48, 66); the LeShaii phrase Cassie heard at the
+refugee camp (`species/leshii.md` §6, ch. 88); Cui Jia's top marks on the imperial exam (`22-`, ch. 91); Alu'kan
+hair splicing and Pod Au (`species/alukan.md` §7, ch. 89); Va'ai's Culverin and the fire-support read (`22-`, ch.
+62).
+
+**Open, filed where the docs keep them.** Whether Cui Jia stays — advanced, not settled (`12-` §8, updated). Which
+two models Arc is testing out for, and whether Libby sanctions the arrangement (`12-` §8, new). Which track Arc
+takes (`12-` §8, new). What Milla caught, now that it appears to pass between people (`11-` §10, updated). Who Terra
+sends, and whether Cassie goes (`11-` §10, new). Whether the Karelia scenario is fiction throughout (`12-` §8,
+carried). What a 'Mech-scale warhead costs (`07-` §9, carried). Whose navy fields a Riptide (`06-` §8, carried).
+
+**Not added.** The author's note (the welcome to Author Azraeil, C0daCreator, Dominion and "sweaty bastard", Patreon
+at chapter 126, the Discord, the mech-stat link, and the personal note about a family funeral), the advertisement,
+the page furniture, and the dramatis personae's annotations — "Was waiting for this. AI: Iceni", "Pot, kettle, Vee.",
+"May not have the best reason for joining the military…", "Shamelessly networking.", "Harbinger of ill news. AI:
+Aegis", "Pass the cheetos.", "Has been given way too many headaches by Arc and Cassie.", "Really having a hard time
+comprehending where Cui Jia is coming from, here.", "Pod Au. Alu'kan fourth class cadet. Very punk.", "Sympathetic.",
+"About ready to twist Vee's ear off. Success. AI: Whisper", "Who needs anti-anxiety meds!", "A big fan of hazing mole
+rats for her own amusement. Also old Terran movies." — the list also gives **Rain** as a fourth class and Kievit as
+"2rd class", against the prose and every earlier chapter.

@@ -73,7 +73,7 @@ between years of practice and none.
 | Accommodate a custom machine and fudged physics | a Culverin given a Kestrel's missile load and "unlimited ammunition"; "while it's useful for a simulation to obey the laws of physics, it isn't strictly speaking necessary" | 48 |
 | Test a loadout before touching the hangar | "a lot less time consuming to test out a different weapons loadout in a sim… before ever picking a wrench up" | 48 |
 | Oppose cadets with cadets, or with scripted enemies | "Pairs or teams of cadets were set against simulated opponents, or even against each other" | 62 |
-| Throw any threat the Imperium might meet | New combat data from the **LeShaii front** arrives "seemingly every week or two", and DeVault and Skuld run the class against **Singularity mechs, xenobeasts, pirates with jury-rigged guns on out-of-date mechs, and a rebellious duke's personal guard** — the duke left deliberately vague, his machines painted in colours matching no existing noble family Ch. 99 is Kievit asking for the next thing to be modelled — "We need to see if Skuld can start modelling LeShaii mechs in our sims" — on the reasoning that a telepathic comms net is "like an entire comm network that isn't vulnerable to EMPs", with Arc's "When we get back" as the only answer the chapter gives. | 79, 99 |
+| Throw any threat the Imperium might meet | New combat data from the **LeShaii front** arrives "seemingly every week or two", and DeVault and Skuld run the class against **Singularity mechs, xenobeasts, pirates with jury-rigged guns on out-of-date mechs, and a rebellious duke's personal guard** — the duke left deliberately vague, his machines painted in colours matching no existing noble family Ch. 99 is Kievit asking for the next thing to be modelled — "We need to see if Skuld can start modelling LeShaii mechs in our sims" — on the reasoning that a telepathic comms net is "like an entire comm network that isn't vulnerable to EMPs", with Arc's "When we get back" as the only answer the chapter gives. Ch. 107 fills in the menu for the year's practicum: pirates, **Singularity remote mechs and control ships**, the Na'xir again, and one scenario whose answer is "an entire squad of Culverins loaded with ground to air missile defense systems" against a fictional **Commander Frost** nuking cities — every run ending in a debrief where the class says what worked and what did not, with Arc and Kievit usually at the top and not always | 79, 99, 107 |
 | Score a scenario by the civilians saved, not the units kept | The applied-tactics final (ch. 80) converts the percentage of New Toledo's population evacuated straight into the grade — 6,700 people to the point, 435,500 for the lowest pass — and awards nothing for the city or the force. Arc spends every mech and two hundred and fifty soldiers to reach 92 per cent, and the exam calls it a 92 | 80 |
 | Referee the rules | Skuld refuses a loadout change that would give an unfair advantage; grants it once the default scenario is beaten | 56 |
 | End itself on a condition | "The simulation has determined that we are taking on water… Simulation ending" | 73 |
@@ -118,6 +118,20 @@ circle — Kievit Red Crest sets a map table up in a study room and loans armies
 and with Christina Fortin out of the practicum she reckons Arc is her only competition "besides Skuld and DeVault".
 The academy will not let an AI run the game for them: her request to hook Skuld into the holoprojectors was turned
 down. For a table, that is the useful shape — a public game with a ranking, played in rooms, refereed by people.
+
+**The table itself, as ch. 107 shows it.** This is the only chapter in the sweep with a game played on the page, and
+it separates the two instruments cleanly: DeVault's practicum runs in **holo tanks**, and Kievit's is painted
+figures on a map table. Arc brings the two miniatures he owns — **Beecher Red Crest's Blood Hawk** and
+**Commandant Marlowe's Revenant Wolf** — and fills the rest of his force from her collection of **Pronghorn**
+marines, while she builds "the nastiest Na'xir swarm she could" out of the newly released models. Two details
+matter for a table. Fliers stand on "short poles of clear plastic, holding them up about two inches off their
+bases", which is an exact and cheap answer to altitude. And the swarm's air arrives under a rule called **Deep
+Strike**: the unit is held off the table and placed on a later turn, "probably right in the middle of Arc's
+formation", which Kievit does not deny — "These things drop down out of the sky in like giant seed pods or
+something. I'm going to be as brutal with it as I can be." Vee's objection is that this is not fair, and the answer
+is that it is not meant to be. The game is also the social occasion ch. 94 implies: the RA's room, snacks from the
+commissary or take-out from down in The Valley, friends around the table, and Natalie's judgement that two
+tournament winners head to head "could probably post this somewhere and get about a billion views."
 
 ## 6. How our play compares
 
