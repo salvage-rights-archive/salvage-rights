@@ -149,6 +149,17 @@ it from fetus to adolescent without tumours. That is "the sort of thing that duk
 on their children in the womb", and the academy does not buy it because it costs more and helps no cadet fight.
 Arc works that out on the page and decides not to tell Cassie, which `11-` §10 files as an open question.
 
+**The second round, both at once (ch. 144).** By 27 October, Arc has taken the **Hyper Efficient
+Brain Flush** and the **Comprehensive G-Force Adaptation** together. Doctor Janet Astruc, the emperor's personal
+geneticist, agreed to proceed with both treatments at once during the nearly three months Arc is spending on
+Auctoritas Station, after enough injections to numb both arms; he then spent most of a week horribly sick, with the
+fever breaking at 03:42. The Brain Flush is meant to tune his sleep-cycle so that he can get by on as little as
+**three standard hours of sleep in a night**. The g-work is the modification ch. 88 said could not be done during the
+school year, and the docs still carry no new g tolerance figure for him. Cassie supplies the contrast: her own
+modifications were made in the embryo, where everything "grows the right way the first time", while Arc's cells must
+die and be replaced, so the muscle work in his arms and legs will hurt and the blood-vessel reinforcement will go
+unfelt because those places lack the right nerves.
+
 **G-force tolerance.** Derived from Fitness, never stored: `3.5 + 0.4 × Fitness`, capped at 9 g. Fitness 3 — the
 human baseline — is 4.7 g, which is Arc's measured figure (ch. 6); Fitness 5 is Cassie's 5.5 g (ch. 7); the ceiling
 is the 9 g a veteran pilot can pull beyond grav-field compensation (ch. 7). **More than 5 g** clears the space-based

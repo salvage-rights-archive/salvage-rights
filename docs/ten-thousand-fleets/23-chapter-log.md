@@ -8171,3 +8171,67 @@ remains at 44. #27 is carried: Lynn is still a cadet and not Cassie's fourth. #4
 the state of Milla's and Lucy's minds remain open. #12 and #13 are unchanged.
 
 **Not added.** The capture is body-only: no author's note, cast list, advertisement or reading-progress prompt.
+
+## Chapter 144 — Calico Pierce
+
+**The treatment.** Imperial Palace, Auctoritas Station, Terra, 27 October 2848. Arc wakes at 03:42 with the fever
+broken after nearly a week of illness. Doctor Janet Astruc, the emperor's personal geneticist, had agreed to give him
+two retroviruses at once during his nearly three months on Auctoritas: the **Hyper Efficient Brain Flush**, meant to
+cut his sleep to as little as three standard hours, and the **Comprehensive G-Force Adaptation** that ch. 88 said
+could not be done during the school year. Iceni has monitored him through it and says the initial side-effects have
+run their course; Arc showers, shaves a week of stubble, and returns to Cassie's bed. Cassie explains why her own
+modifications were easier — hers were made in the embryo, while Arc's cells must die and be replaced, so the muscle
+work will hurt and the blood-vessel reinforcement will go unfelt. Breakfast arrives on a grav-field cart after they
+miss breakfast with her parents.
+
+**The broadcast.** Jessica sends Cassie a Breaking Tournament News segment. The **Interstellar Dueling Federation**'s
+top two ranked pilots are Estefanía Sandoval, the number-one challenger, who left fleet a year and a half ago as a
+lieutenant, moved from a third-generation Leviathan to an older Black Harrier, and is 5-0; and Calico Pierce, the
+three-year champion with ten duels behind him. Autenrieth-Fujita has put up a purse over thirty million credits,
+fourth-generation parts and an entire fourth-generation mech; the tournament will use nine arenas, each a different
+environment. Kirste Fjellner has publicly committed, with footage of her win over Darius Ascania, and Pierce says she
+will need something other than a Riptide. Sandoval dismisses Broadleaf Arms and Kotetsu Sonics as test pilots who
+have not fought a real battle in years.
+
+**The insult.** Sandoval calls the invitation to Cassie and Arc a publicity stunt, says Cassie has barely a year at
+the academy and has never been in a real fight, and reduces the Vidako battle to "a couple of cadets" against "some
+new predator". Cassie calls her a "fucking bitch" and threatens to feed Sandoval her own mech parts through a tube. Arc
+reminds her that the emperor may not send them at all. Pierce is kinder about Arc — talent, a win while out-massed by
+twenty-five tons, the eyes of the empire on him — but says Lady Ren was not a stock Janissary and did the heavy
+lifting, that no one will bring a stock machine, and that Arc loses by round two.
+
+**The next invitation.** Cassie proposes that she beat Sandoval while Arc beats Pierce and they meet in the final. Arc
+thinks the emperor is more likely to send Commandant Marlowe or Beecher Red Crest; Cassie answers that both are on
+active duty and cannot be pulled off the front for exhibition matches. They accept Astra Labs' invitation to Luna,
+where the company has pieces of a prototype for whatever model will replace the Kestrel.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The two retroviruses** | Brain Flush and G-Force Adaptation together; a week ill | `08-`, `11-`, `19-`, `22-` |
+| **Doctor Astruc** | The emperor's personal geneticist proceeds with both | `22-` |
+| **The IDF broadcast** | Sandoval and Pierce; nine arenas; purse and prizes | `09-`, `11-`, `22-` |
+| **The Shamballa field** | Fjellner committed; Broadleaf and Kotetsu test pilots | `09-`, `11-`, `22-` |
+| **The insult and the reply** | Cassie's invitation called a stunt; Cassie's threat | `22-` |
+| **Pierce on Arc** | Talent, but Lady Ren was not stock; loses by round two | `11-`, `22-` |
+| **Radecki's trial** | Not concluded; verdict expected by the end of the year | `11-`, `22-` |
+| **Astra Labs on Luna** | Prototype pieces for the Kestrel's replacement | `09-`, `22-` |
+
+**Matched already, and left alone.** `11-` already had Shamballa and the Erinyes tournament from chs 136–141; the
+ch. 144 broadcast adds the IDF framing, the nine arenas and the purse. `11-` already had the palace suite from ch. 137;
+the convalescence is new. `09-` already had Astra Labs, Autenrieth-Fujita, Broadleaf Arms and Kotetsu Sonics; each row
+now carries the ch. 144 appearance. `19-` already had Iceni; the medical monitoring is new. `22-` already had Arc,
+Cassie, Marlowe, Beecher, Jessica, Fjellner, Ascania and Ogden; the sweep adds their detail and three new rows for
+Astruc, Pierce and Sandoval.
+
+**Open, filed where the docs keep them.** No whole item closes. #13 is carried and advanced: Calico Pierce says
+Fjellner will need something other than a Riptide for a nine-environment tournament, which is an environment argument
+rather than a navy one. #27 is carried; #4 and #33 are carried; #12 is unchanged. The list remains at 44.
+
+**New questions, unnumbered.** What model Astra Labs is building to replace the Kestrel; what g tolerance Arc's
+adaptation actually buys him, since the chapter gives no new sheet; and whether Arc and Cassie accept the Shamballa
+invitation at all.
+
+**Not added.** The capture is body-only: no author's note, cast list, advertisement, reading-progress prompt or
+interstitial.
