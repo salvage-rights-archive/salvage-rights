@@ -5769,7 +5769,7 @@ not handle was a flamethrower to the face."
 been in water, and Kekoa using every day to try out squad leaders — **seven** water runs, a leatherback hunt for fresh
 meat, recovery of supply drops stashed across the lake, and an escort for a simulated Saker crash. Arc puts **Cui Jia**
 forward, Cassie puts **Indira Katari**, and Kekoa says he will watch them both. Every test is debriefed with the whole
-squad at dinner: "You're all going to be officers."
+squad at dinner: "You're all going to be officers," Kekoa tells them.
 
 **The mole rats.** The week puts names to more of them. **Kai Agatsuma**, from Nightside City on Mikaboshi, is up
 before anyone else for pushups, squats and stretches. **Eira Kyffin**, from Terra, has the kind of charisma that makes
@@ -6134,7 +6134,7 @@ eleven-twenty-seven** goes out on the count. Vee: "I can't wait to get in one." 
 **The bet.** Arc stays behind to ask why Chel has no catapults. "Because you didn't have the experience to use a
 catapult," Goddard says. "I watched your match, Sandhurst." The real adjustment, she tells him, is "getting used to the
 fact you don't have feet" — a zero-g machine is closer to a personal spaceship than a ground-pounder. Then she calls him
-back: "You won me a hundred credits, cadet." She knew Radecki when he came through as a cadet, and says so now that he
+back: "You won me a hundred credits, cadet," she says. She knew Radecki when he came through as a cadet, and says so now that he
 has been "drummed out of fleet": "he was an ass when I met him." She smiles, tells Arc not to get lost, and dismisses
 him: "Tomorrow, you get to fly."
 
@@ -6362,7 +6362,8 @@ won't be with you, so it'll probably be fine." Cassie's grin at the mention of h
 adorable enough that the empress has noticed it.
 
 **The guard moves.** Jessica walks Cassie to the south end of campus and watches *Lady Ren* leave, then turns on an
-earpiece: "Celestial has left San Teodoro. Team Redoubt, proceed to fallback point." Eshika Kana answers for the
+earpiece: "Celestial has left San Teodoro," she says, and then: "Team Redoubt, proceed to fallback point."
+Eshika Kana answers for the
 contingency team and leaves. The detail is no longer subtle: after New Toledo and the full detail, Jessica has brought
 exosuits, sidearms, drones and enough equipment to go to war. The suit is the **Aachen Bionics armoured exosuit,
 version 5.3**, made on Terra exclusively for the imperial guard: contoured braces on powered systems that let her
@@ -6484,7 +6485,7 @@ order to kill him.
 
 **The shot.** Ana anchors the Culverin — extendable rods punch into the ground, and the claws in its feet fold back
 into walking position afterwards — while Rain and Karisa pull back half a kilometre with the targeting data. Six
-hatches open above and behind the shoulders: "Fox two." The plumes are nearly as long as the **twenty-eight-metre**
+hatches open above and behind the shoulders: "Fox two," Ana calls. The plumes are nearly as long as the **twenty-eight-metre**
 machine is tall, the six tracking missiles cross **thirty kilometres** in moments, and the last thing Old Crook
 Tooth does is lift his head and roar at them. "Definitely got him," Karisa reports; the tide pools will take a while
 to recover. Cassie would rather all four of them come home with working machines than save a few crabs.
@@ -6524,7 +6525,8 @@ answer is no: all surface traffic has been on hold since the explosion was detec
 "Celestial out."
 
 **What comes next.** Cassie tells the squad they stay the night and meet half her detail in the morning. Ana asks
-what Libby will say; "Doesn't matter… Right now, when it comes to me, their authority trumps his." Rain is on her
+what Libby will say. "Doesn't matter," Cassie says. "Right now, when it comes to me, their authority trumps his."
+Rain is on her
 feet at once — "Don't tell me we're just running away" — and then says the thing that matters: "We have friends who
 might be dead right now. We can't just walk away." Cassie promises they are not: they will "consolidate forces, as
 Arc would say", find out what is happening, and then "hit back".
@@ -6543,7 +6545,7 @@ Arc would say", find out what is happening, and then "hit back".
 | **Jessica's file** | The package, the Honor's grav-sensor blueprint, the recording | `22-` |
 | **The hidden detail** | Eshika, the grav-truck, the override, the supplies | `12-` §4, `22-` |
 | **The elevator** | Surface traffic on hold since the explosion | `11-` §3 |
-| **Cassie in command** | First squad command; "consolidate forces… then hit back" | `22-` |
+| **Cassie in command** | First squad command; "consolidate forces" and "hit back" | `22-` |
 | **Rain's refusal** | "We can't just walk away" | `22-` |
 | **The date** | 9 October; the *Reel Deal* lost just under 48 hours before | log only |
 

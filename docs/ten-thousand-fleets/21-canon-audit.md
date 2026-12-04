@@ -4998,7 +4998,7 @@ lift up on 1 October, while ch. 119's first morning is 5 October.
    connecting the peninsula, the island and the outlying districts. The row records the wider count and says the chapter
    does not state whether its five include the two; neither count is overwritten.
 
-7. **The missiles are Arc's inference.** "I couldn't imagine those being loaded with anything but nuclear warheads" is
+7. **The missiles are Arc's inference.** "Arc couldn't imagine those being loaded with anything but nuclear warheads" is
    his thought while reading a file that does not say so; `11-` §3 marks it as his reading and `11-` §10 files the
    question.
 
