@@ -78,6 +78,7 @@ between years of practice and none.
 | Referee the rules | Skuld refuses a loadout change that would give an unfair advantage; grants it once the default scenario is beaten | 56 |
 | End itself on a condition | "The simulation has determined that we are taking on water… Simulation ending" | 73 |
 | Zero-g, low-g and drop scenarios | Chel at "just under one sixth of a g"; simulated air drops with detachable thruster packs | 48, 58 |
+| Adjudicate a live test in training mode | Ch. 109: paint shells and low-power lasers, a plasma accelerator "completely simulated", damage scored as systems shutting down — "one of his four shoulder-mounted lasers grayed out" — a defeated machine switching off "until the end of the test", and the feed edited twice, the green paint first and then the simulated wreck | 109 |
 
 ## 4. What a simulation cannot do
 
