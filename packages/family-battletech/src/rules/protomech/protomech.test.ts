@@ -3,7 +3,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { PROTO_MAX_ARMOR_FACTOR, PROTO_STRUCTURE } from "../../data/protomech";
 import { loadCatalog } from "../catalog";
 import type { Catalog } from "../catalog";
-import { ammoKg, armorPoints, engineKg, engineRating, structurePoints, tally } from "./build";
+import { takesPiercing, ammoKg, armorPoints, engineKg, engineRating, structurePoints, tally } from "./build";
 import { checkProto } from "./checks";
 import { offeredEquipment } from "./offered";
 import { protoBattleValue, protoCost } from "./rating";
@@ -159,6 +159,30 @@ describe("the ProtoMech-only items", () => {
     expect(bv.lines.map((l) => [l.bv, l.ammoBv])).toEqual([[120, 10.5], [15, 1.8], [8, 0]]);
     expect(bv.unvalued).toEqual([]);
     expect(protoCost(record, catalog).lines.find((l) => l.label === "Streak LRM 7")?.cost).toBe(105_000);
+  });
+
+  it("takes the boosted Running MP into the Speed Factor with no extra 1 (owner's ruling of 2026-12-03: match Mordel and MegaMekLab)", () => {
+    const plain = newProtoRecord({ tons: 5, walk: 4, year: 3090 });
+    const boosted = { ...plain, booster: true, rulesLevel: "experimental" as const };
+    expect(protoBattleValue(plain, catalog).offensive.speed).toBe(6); // 4 x 1.5
+    expect(protoBattleValue(boosted, catalog).offensive.speed).toBe(8); // twice the Walking MP, nothing added
+  });
+
+  it("weighs chemical laser ammunition by the exact shot and rounds once, not each shot (owner's ruling of 2026-12-03, TO:AUE p. 131)", () => {
+    const chem = (id: string, shots: number) => ammoKg(mount("a", id, "t", { shots }));
+    expect([chem("chemical-laser-medium-clan", 3), chem("chemical-laser-small-clan", 6), chem("chemical-laser-large-clan", 2)]).toEqual([100, 100, 200]);
+  });
+
+  it("weighs an armor-piercing round for a ProtoMech autocannon twice (a ton holds half as many shots, TW p. 140; the Proto-AC may use it, TO:AUE p. 98), and counts that weight in the ammunition Battle Value", () => {
+    const ac4 = (extra: Partial<ProtoMount>) => mount("a", "protomech-ac-4-clan", "mg", { shots: 10, ...extra });
+    expect([ammoKg(ac4({})), ammoKg(ac4({ apShots: 4 })), ammoKg(ac4({ apShots: 10 }))]).toEqual([500, 700, 1000]);
+    // Only the Proto-AC takes the round here: an Ultra AC/5 is not a standard or light autocannon.
+    expect(ammoKg(mount("u", "ultra-ac-5-clan", "mg", { shots: 10, apShots: 10 }))).toBe(500);
+    const unit = (extra: Partial<ProtoMount>) => ({ ...record({ tons: 14, mounts: [ac4(extra)] }), mainGun: true });
+    const bv = (extra: Partial<ProtoMount>) => protoBattleValue(unit(extra), catalog).offensive.ammunition;
+    expect([bv({}), bv({ apShots: 10 })]).toEqual([3, 6]);
+    // The editor offers the count only for the weapons that may use the round.
+    expect([takesPiercing(ac4({})), takesPiercing(mount("u", "ultra-ac-5-clan", "mg")), takesPiercing(mount("s", "srm-2-clan", "t", { tubes: 2 }))]).toEqual([true, false, false]);
   });
 
   it("weighs the magnetic clamp by the tonnage of the ProtoMech and holds it to the torso; the quad melee system is not offered to a biped", () => {

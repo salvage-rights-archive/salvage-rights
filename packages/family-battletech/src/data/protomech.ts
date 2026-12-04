@@ -234,12 +234,15 @@ export const PROTO_AMMO_KG: Sourced & { rows: Record<string, number> } = {
     "protomech-ac-8-clan": 100,
     // The heavy flamer is not on the p. 88 table either: 1,000 kg over its 10 shots a ton (TO:AUE p. 218).
     "heavy-flamer-clan": 100,
-    // Chemical lasers on a ProtoMech: ammunition by the shot, 1,000 kg over the shots a ton carries (60, 30 and 10), rounded up (TO:AUE p. 131).
-    "chemical-laser-small-clan": 17,
-    "chemical-laser-medium-clan": 34,
+    // Chemical lasers on a ProtoMech: ammunition by the shot, 1,000 kg over the shots a ton carries (60, 30 and 10) (TO:AUE p. 131). The book says to round each shot up to the kilogram; the owner ruled on
+    // 2026-12-03 to match Mordel and MegaMekLab, which sum the exact weights and round once per mount (ammoKg), so the shot weights are kept exact.
+    "chemical-laser-small-clan": 1000 / 60,
+    "chemical-laser-medium-clan": 1000 / 30,
     "chemical-laser-large-clan": 100,
   },
 };
+/** The ProtoMech autocannons, the only ProtoMech weapons that fire an armor-piercing round (TO:AUE p. 98; TW p. 140 limits the round to standard and light autocannons). */
+export const PROTO_AC_ROWS: string[] = ["protomech-ac-2-clan", "protomech-ac-4-clan", "protomech-ac-8-clan"];
 /** Catalog ids a ProtoMech may not mount although the catalog lists others of their kind: ATMs, MMLs, MRMs, rockets and one-shot launchers (TechManual p. 231 as amended by errata v8.0).
  * The catalog's own `units` list decides everything else. */
 export const PROTO_EXCLUDED = /^(atm|mml|mrm|rocket)/;

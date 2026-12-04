@@ -210,6 +210,15 @@ describe("fromMordel", () => {
     expect(loaded.record.mounts.filter((m) => m.equipmentId === "case-clan").map((m) => m.location)).toEqual(["LT"]);
   });
 
+  it("puts the unit flag's Clan CASE in the torsos that hold ammunition when other locations hold some too, and where the ammunition is when no torso does (TM p.210: CASE in torsos only)", () => {
+    const flag = { mixed_tech: true, fire_control: { artemis: false, apollo: false, clan_case: true } };
+    const bin = (id: number, where: string) => entry(id, "Machine Gun (Ammo 200)", where);
+    const both = imported(mordelWith(mordelBiped(), { ...flag, equipment: [bin(1, "LT"), bin(2, "RA"), bin(3, "RT"), bin(4, "LA")] }));
+    expect(both.record.mounts.filter((m) => m.equipmentId === "case-clan").map((m) => m.location).sort()).toEqual(["LT", "RT"]);
+    const limbs = imported(mordelWith(mordelBiped(), { ...flag, equipment: [bin(1, "RA"), bin(2, "LL")] }));
+    expect(limbs.record.mounts.filter((m) => m.equipmentId === "case-clan").map((m) => m.location).sort()).toEqual(["LL", "RA"]);
+  });
+
   it.each<[string, string | null, string | null]>([
     ["LRM 10 (Ammo 12)", "ammo-lrm-10-is", null],
     ["Machine Gun (Ammo 200)", "ammo-machine-gun-is", null],
@@ -362,6 +371,50 @@ describe("fromMordel: IndustrialMechs (unit type im)", () => {
     expect(unitCost(record, catalog).lines.find((l) => l.label === "Partial Wing")?.cost).toBe(175_000);
   });
 
+  it("assigns the items Mordel marks as turret-facing to their torso's shoulder turret, so the turret weighs a tenth of them and is priced", () => {
+    const { record } = imported(
+      withEquipment([entry(1, "Shoulder Turret", "RT"), entry(2, "AC/10", "RT", { slots: 7, facing: "Turret" }), entry(3, "Medium Laser", "RT"), entry(4, "Medium Laser", "LT", { facing: "Turret" })]),
+    );
+    const turret = mountOf(record, "Shoulder Turret");
+    expect(mountOf(record, "AC/10")?.linkedTo).toBe(turret?.id);
+    expect(mountOf(record, "Medium Laser", 0)?.linkedTo).toBeUndefined();
+    expect(mountOf(record, "Medium Laser", 1)?.linkedTo).toBeUndefined(); // no turret in its torso
+    expect(facts(record, turret)).toMatchObject({ tons: 1.5, slots: 1 }); // 12 tons held
+    expect(unitCost(record, catalog).lines.find((l) => l.label === "Shoulder Turret")?.cost).toBe(15_000);
+  });
+
+  it("assigns a turret-facing item in the head to the head turret, whose mechanism sits in the center torso", () => {
+    const { record } = imported(withEquipment([entry(1, "Head Turret", "CT"), entry(2, "Large Laser", "H", { slots: 2, facing: "Turret" })]));
+    expect(mountOf(record, "Large Laser")?.linkedTo).toBe(mountOf(record, "Head Turret")?.id);
+    expect(facts(record, mountOf(record, "Head Turret"))).toMatchObject({ tons: 0.5 });
+  });
+
+  it("turns Mordel's armored flag on an item into an armored component linked to it: half a ton and 150,000 a slot of the item, in the item's own tech base", () => {
+    const { record } = imported(
+      withEquipment([entry(1, "Gauss Rifle", "RT", { slots: 6, armored: true, technology: "Clan" }), entry(2, "Medium Laser", "LT", { armored: false })]),
+    );
+    const gauss = mountOf(record, "Gauss Rifle");
+    const armor = record.mounts.filter((m) => m.equipmentId === "armored-component-clan");
+    expect(armor).toHaveLength(1);
+    expect(armor[0]).toMatchObject({ linkedTo: gauss?.id, location: "RT" });
+    expect(record.mounts.filter((m) => m.equipmentId?.startsWith("armored-component"))).toHaveLength(1);
+    expect(facts(record, armor[0])).toMatchObject({ tons: 3, slots: 0 });
+    expect(unitCost(record, catalog).lines.find((l) => l.label === "Armored Component")?.cost).toBe(6 * 150_000);
+  });
+
+  it("reads Mordel's plain Actuator Enhancement System in a leg as the leg one (700 x tons), and in an arm as the arm one (500 x tons)", () => {
+    const { record } = imported(withEquipment([entry(1, "Actuator Enhancement System", "LL", { slots: 2 }), entry(2, "Actuator Enhancement System", "RL", { slots: 2 }), entry(3, "Actuator Enhancement System", "LA", { slots: 2 })]));
+    expect(record.mounts.filter((m) => m.name === "Actuator Enhancement System").map((m) => [m.location, m.equipmentId])).toEqual([["LL", "aes-leg-is"], ["RL", "aes-leg-is"], ["LA", "aes-arm-is"]]);
+    expect(unitCost(record, catalog).lines.filter((l) => l.label.startsWith("Actuator Enhancement")).map((l) => l.cost)).toEqual([700 * 50, 700 * 50, 500 * 50]);
+  });
+
+  it("knows Mordel's RISC Super-Cooled Myomer: no note about an unknown myomer, and the musculature priced at 10,000 a ton", () => {
+    const { record, notes } = imported(mordelWith(mordelBiped(), { myomer: { type: "RISC Super-Cooled Myomer", technology: "Inner Sphere" } }));
+    expect(record.chassis.myomer).toBe("super-cooled");
+    expect(notes.join(" ")).not.toMatch(/myomer .* is not one this tool knows/);
+    expect(unitCost(record, catalog).lines.find((l) => l.label.startsWith("Musculature"))?.cost).toBe(10_000 * 50);
+  });
+
   it("takes the hand actuator out of an arm that carries a tool that replaces it, and both lower arm and hand for a pile driver", () => {
     const { record, notes } = imported(industrial([entry(1, "Backhoe", "LA", { slots: 6 }), entry(2, "Heavy Duty Pile-Driver", "RA", { slots: 8 })]));
     expect(record.arms).toEqual({ LA: { lowerArm: true, hand: false }, RA: { lowerArm: false, hand: false } });
@@ -492,6 +545,19 @@ describe("Mordel's words for the superheavy, Primitive and QuadVee parts", () =>
     expect(imported(mordelWith(mordelBiped(), { gyro: part("Superheavy", "Inner Sphere"), cockpit: part("Superheavy", "Inner Sphere") })).record.chassis).toMatchObject({ gyro: "superheavy", cockpit: "superheavy" });
   });
 
+  it("lays the ammunition bins of one weapon on a superheavy 'Mech two to a slot, as the book lets them share (IO:AE p.157), so four bins fill two slots", () => {
+    const bins = [1, 2, 3, 4].map((i) => entry(i, "AC/10 Ammo", "LT"));
+    const { record } = imported(mordelWith(mordelBiped(), { tons: 150, gyro: part("Superheavy", "Inner Sphere"), cockpit: part("Superheavy", "Inner Sphere"), equipment: bins }));
+    const slots = record.mounts.filter((m) => m.name === "AC/10 Ammo").map((m) => m.slot);
+    expect(slots[0]).toBe(slots[1]);
+    expect(slots[2]).toBe(slots[3]);
+    expect(slots[0]).not.toBe(slots[2]);
+    expect(layout(record, catalog.factsOf).conflicts).toEqual([]);
+    // a standard 'Mech gives each bin its own slot
+    const standard = imported(mordelWith(mordelBiped(), { equipment: bins })).record;
+    expect(new Set(standard.mounts.filter((m) => m.name === "AC/10 Ammo").map((m) => m.slot)).size).toBe(4);
+  });
+
   it("reads a Land-Air 'Mech's configuration and leaves out its landing gear and avionics, which the layout fixes", () => {
     const lam = imported(mordelWith(mordelBiped(), { configuration: "Land-Air (Standard)", equipment: [entry(1, "Landing Gear", "CT"), entry(2, "Avionics", "H"), entry(3, "Medium Laser", "RA")] })).record;
     expect([lam.configuration, lam.mounts.map((m) => m.name)]).toEqual(["lam", ["Medium Laser"]]);
@@ -515,5 +581,33 @@ describe("Mordel's words for the superheavy, Primitive and QuadVee parts", () =>
     const { record } = imported(withEquipment(list, { movement: { walk: 4, run: 6, jump: 1, mechanical_jump_booster: 5 } }));
     expect(record.mounts.map((m) => m.equipmentId)).toEqual(["srm-6-ios-is", "prototype-improved-jump-jet-is", "primitive-prototype-ac-10-is", "ammo-primitive-prototype-ac-10-is", "mechanical-jump-booster-is"]);
     expect(record.mounts[4]?.amount).toBe(5);
+  });
+});
+
+describe("canon designs whose printed sheet leaves arm actuators out", () => {
+  const named = (name: string, extra: Record<string, unknown> = {}) => mordelWith(withEquipment([entry(1, "Medium Laser", "RA")]), { name, canon: true, ...extra });
+  it.each<[string, MechRecord["arms"]]>([
+    ["Mackie MSK-5S", { LA: { lowerArm: false, hand: false }, RA: { lowerArm: false, hand: false } }],
+    ["Mackie MSK-6S", { LA: { lowerArm: false, hand: false }, RA: { lowerArm: false, hand: false } }],
+    ["Wasp WSP-1", { RA: { lowerArm: true, hand: false } }],
+    ["Ostwar OWR-2M", { LA: { lowerArm: true, hand: false }, RA: { lowerArm: true, hand: false } }],
+    ["Helepolis HEP-1H", { RA: { lowerArm: false, hand: false } }],
+    ["Icarus ICR-1X", { LA: { lowerArm: true, hand: false } }],
+    ["Crossbow CRS-X", { LA: { lowerArm: true, hand: false }, RA: { lowerArm: true, hand: false } }],
+    ["BattleAxe BKX-1X", { LA: { lowerArm: true, hand: false }, RA: { lowerArm: true, hand: false } }],
+  ])("reads %s from the table when the Mordel record is silent, and says so", (name, arms) => {
+    const { record, notes } = imported(named(name));
+    expect(record.arms).toEqual(arms);
+    expect(notes.some((n) => /printed record sheet/.test(n))).toBe(true);
+  });
+  it("leaves a unit the table does not name, or one Mordel does not mark canon, alone", () => {
+    expect(imported(named("Wasp WSP-1A")).record.arms).toBeUndefined();
+    expect(imported(named("Wasp WSP-1", { canon: false })).record.arms).toBeUndefined();
+  });
+  it("lets the unit's own .mtf file win over the table", () => {
+    const full = { arms: { LA: { lowerArm: true, hand: true }, RA: { lowerArm: true, hand: true } }, legsMissing: {} };
+    const result = fromMordel(named("Mackie MSK-5S"), catalog, "total-warfare", NOW, () => `rec-${++counter}`, "bm", full);
+    if (!result.ok) throw new Error(result.message);
+    expect(result.record.arms).toBeUndefined();
   });
 });

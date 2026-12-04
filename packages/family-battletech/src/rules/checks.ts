@@ -375,7 +375,7 @@ function heatSinkCheck({ record, catalog }: CheckInput): Finding[] {
       const barred = [a.type, b.type].map((t) => (own(HEAT_SINKS.types, t) ? HEAT_SINKS.types[t] : undefined)).find((t) => t?.cite !== undefined);
       const doubles = [a.type, b.type].every((t) => HEAT_SINK_RULES.mixable.includes(t)) && a.type !== b.type;
       const why = a.type === b.type ? "are listed twice; give the sinks of one type a single count" : doubles ? "may be mixed only on a mixed technology 'Mech" : "may be mixed only on a FrankenMech or at Fan-made rules or higher";
-      out.push(finding("heat-sinks", "error", `${partName(HEAT_SINKS, a.type)} and ${partName(HEAT_SINKS, b.type)} heat sinks ${why}; the standard rules allow one type.`, { where, cite: barred?.cite ?? cite }));
+      out.push(finding("heat-sinks", "error", `${partName(HEAT_SINKS, a.type)} and ${partName(HEAT_SINKS, b.type)} heat sinks ${why}; the standard rules allow one type.`, { where, cite: barred?.rulesCite ?? barred?.cite ?? cite }));
     });
   });
   const allowed = groups.map((g) => g.type);
@@ -392,7 +392,7 @@ function heatSinkCheck({ record, catalog }: CheckInput): Finding[] {
   const rating = engineRatingOf(record);
   if (isPositive(rating)) {
     // An OmniMech's engine holds only the base's sinks critical-free: every sink a configuration adds takes slots (TechManual p.54).
-    const held = Math.min(record.omni ? record.omni.baseHeatSinks : count, count, Math.floor(rating / HEAT_SINK_RULES.ratingPerHeldSink));
+    const held = (own(HEAT_SINKS.types, type) ? HEAT_SINKS.types[type]?.notInEngine : undefined) ? 0 : Math.min(record.omni ? record.omni.baseHeatSinks : count, count, Math.floor(rating / HEAT_SINK_RULES.ratingPerHeldSink));
     const placed = sinks.reduce((n, m) => n + sinksOf(m), 0);
     if (placed + held !== count + extraCount) {
       const podSinks = record.omni ? sinks.filter((m) => m.pod).length : 0;

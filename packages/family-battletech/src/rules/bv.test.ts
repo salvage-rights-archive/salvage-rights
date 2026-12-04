@@ -327,6 +327,15 @@ describe("Tactical Operations equipment", () => {
     expect(bv.defensive.explosiveAmmo).toBe(4); // the pair is a Gauss weapon for the defensive rating: 3 + 1 slots
   });
 
+  it("a Clan ER PPC with a capacitor is worth 548 and runs 5 hotter, as the Inner Sphere pairs do, and says the figure is not printed (owner 2026-12-03)", () => {
+    const ppc = m("er-ppc-clan", "RA");
+    const bv = battleValue(biped([ppc, m("ppc-capacitor-is", "RA", { linkedTo: ppc.id })]), catalog);
+    expect(bv.offensive.weapons[0]).toMatchObject({ unmodifiedBv: 548, heat: 20 });
+    expect(bv.offensive.weapons[0]?.notes.join(" ")).toMatch(/not printed/);
+    expect(bv.unvalued).toEqual([]);
+    expect(bv.defensive.explosiveAmmo).toBe(3); // 2 slots of Clan ER PPC and 1 of capacitor
+  });
+
   it("a laser insulator takes 1 off its laser's heat, and coolant pods add heat capacity but cost defensive points", () => {
     const laser = m("er-large-laser-is", "RA");
     expect(battleValue(biped([laser, m("laser-insulator-is", "RA", { linkedTo: laser.id })]), catalog).offensive.weapons[0]?.heat).toBe(11);
@@ -384,6 +393,32 @@ describe("Dark Age, signature and enhancement rules (TO:AUE pp. 192-194, IO:AE p
     expect([heat("null-signature-system-is"), heat("chameleon-lps-is"), heat("null-signature-system-is", "chameleon-lps-is")]).toEqual([10, 6, 16]);
   });
 
+  it("an armored component adds 5 percent of the protected item's BV for each of its slots to the defensive rating, or 5 a slot for an item with no BV (TO:AUE p.192, table note J p.195)", () => {
+    const gauss = m("gauss-rifle-is", "RT");
+    const armored = biped([gauss, m("armored-component-is", "RT", { linkedTo: gauss.id })]);
+    expect(battleValue(armored, catalog).defensive.equipment - battleValue(biped([gauss]), catalog).defensive.equipment).toBe(0.05 * 320 * 7);
+    const bare = m("ac-2-is", "LT"); // 1 slot... a weapon with a BV of its own
+    const bareArmored = biped([bare, m("armored-component-is", "LT", { linkedTo: bare.id })]);
+    const slots = catalog.factsOf(bare, biped([bare]))?.slots ?? 0;
+    const bvOf = battleValue(biped([bare]), catalog).offensive.weapons[0]?.unmodifiedBv ?? 0;
+    expect(battleValue(bareArmored, catalog).defensive.equipment).toBeCloseTo(0.05 * bvOf * slots, 5);
+    const jets = m("jump-jet-is", "LL"); // no BV of its own: 5 points a slot
+    expect(battleValue(biped([jets, m("armored-component-is", "LL", { linkedTo: jets.id })]), catalog).defensive.equipment).toBe(5);
+  });
+
+  it("an armored component linked to no item stands for that many slots of a fixed part (its amount), 5 defensive points each", () => {
+    const base = battleValue(biped([]), catalog).defensive.equipment;
+    expect(battleValue(biped([m("armored-component-is", "CT", { amount: 3 })]), catalog).defensive.equipment - base).toBe(15);
+    expect(battleValue(biped([m("armored-component-is", "HD")]), catalog).defensive.equipment - base).toBe(5);
+  });
+
+  it("an armored component on the gyro takes 5 percent of the gyro's own BV a slot, as the gyro is counted in the defensive rating", () => {
+    const plain = battleValue(biped([]), catalog).defensive;
+    const armored = battleValue(biped([m("armored-component-is", "CT", { amount: 4, armors: "gyro" })]), catalog).defensive;
+    expect(plain.gyro).toBeGreaterThan(0);
+    expect(armored.equipment - plain.equipment).toBeCloseTo(4 * 0.05 * plain.gyro, 6);
+  });
+
   it("HarJel II and III multiply the armor BV of their location and cost a defensive point a slot", () => {
     const rows: [string, number, number][] = [["harjel-ii-clan", 202, 1], ["harjel-iii-clan", 204, 2]]; // the left arm's 8 points x 2.5 x 0.1 or 0.2 on 200
     for (const [id, armor, slots] of rows) {
@@ -427,6 +462,18 @@ describe("Dark Age, signature and enhancement rules (TO:AUE pp. 192-194, IO:AE p
   it("a lance is 1 damage per 5 tons rounded up, doubled by Triple-Strength Myomer, times 1", () => {
     expect(battleValue(biped([m("lance-is", "RA")]), catalog).offensive.equipment).toBe(10);
     expect(battleValue(biped([m("lance-is", "RA"), m("tsm-is", "LT")]), catalog).offensive.equipment).toBe(20);
+  });
+
+  it("talons are worth only the damage they add to one kick (1.5 times the kick, after Triple-Strength Myomer), counted once however many legs carry them", () => {
+    const legs = (extra: Mount[] = [], patch: Partial<MechRecord> = {}) => biped([m("talons-clan", "LL"), m("talons-clan", "RL"), ...extra], patch);
+    // 50 tons: kick 10, with talons 15, so 5; with Triple-Strength Myomer kick 20, with talons 30, so 10.
+    expect(battleValue(legs(), catalog).offensive.equipment).toBe(5);
+    expect(battleValue(legs([m("tsm-is", "LT")]), catalog).offensive.equipment).toBe(10);
+    // 75 tons: kick 15, with talons 22.5 rounded up to 23, so 8. 100 tons: 20, 30, so 10, and 20 with Triple-Strength Myomer.
+    expect(battleValue(legs([], { tons: 75 }), catalog).offensive.equipment).toBe(8);
+    expect(battleValue(legs([], { tons: 100 }), catalog).offensive.equipment).toBe(10);
+    expect(battleValue(legs([m("tsm-is", "LT")], { tons: 100 }), catalog).offensive.equipment).toBe(20);
+    expect(battleValue(legs(), catalog).unvalued).toEqual([]);
   });
 
   it("the bulldozer and the aquatic survival system are defensive equipment", () => {

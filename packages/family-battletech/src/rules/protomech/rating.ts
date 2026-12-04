@@ -9,7 +9,7 @@ import { ammoBinPrice, priceOf, roundUpCents } from "../cost";
 import { ammoIdOf } from "../vehicle-shared";
 import { protoBookOf } from "./edition";
 import { chosenMunition, dispenserBv } from "../munitions";
-import { armorPoints, ammoKg, artemisHosts, engineKg, engineRating, launcherOf, mountName, plainRun, rowOf, runMP, structurePoints, tubesOf } from "./build";
+import { armorPoints, ammoKg, artemisHosts, engineKg, engineRating, launcherOf, mountName, rowOf, runMP, structurePoints, tubesOf } from "./build";
 import { isGlider, isQuad } from "./config";
 import { armorTypeOf, cockpitCost, cockpitOf, jumpMP, jumpSystemOf, wingKg } from "./options";
 import type { ProtoMount, ProtoRecord } from "./record";
@@ -131,7 +131,9 @@ export function protoBattleValue(record: ProtoRecord, catalog: Catalog): ProtoBv
   const armorWeapon = armorPoints(record) > 0 ? (armorTypeOf(record)?.bvAsWeapon ?? 0) : 0;
   if (armorWeapon > 0) lines.push({ mountId: "", name: armorTypeOf(record)?.label ?? "Armor", bv: armorWeapon, counted: armorWeapon, ammoBv: 0 });
   const weaponBv = lines.reduce((sum, line) => sum + line.counted, 0) + ammunition;
-  const speed = plainRun(record.walk) + Math.ceil(jumping / 2) + (record.booster && !glider ? 1 : 0);
+  // The Speed Factor takes Running MP plus half the Jumping MP, and the book adds 1 for a Myomer Booster (TechManual BV section, ProtoMech Step 2). Owner's ruling of
+  // 2026-12-03, while the forum question on it is unanswered: match Mordel and MegaMekLab, which use the boosted Running MP (twice the Walking MP) and add no 1.
+  const speed = running + Math.ceil(jumping / 2);
   const sf = speedFactor(speed);
   const offensive = { weapons: weaponBv, ammunition, speed, speedFactor: sf, rating: weaponBv * sf };
 

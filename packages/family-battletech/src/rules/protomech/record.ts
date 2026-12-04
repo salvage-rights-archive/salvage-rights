@@ -21,6 +21,8 @@ export interface ProtoMount {
   tubes?: number;
   /** Ammunition carried for it, in shots (a launcher's shot is one volley). */
   shots?: number;
+  /** Of `shots`, how many are armor-piercing rounds (a ProtoMech autocannon only): each weighs twice a standard round (TW p. 140, TO:AUE p. 98). */
+  apShots?: number;
 }
 
 export interface ProtoRecord {
@@ -112,7 +114,7 @@ const str = (v: unknown, fallback: string) => (isString(v) ? v : fallback);
 const num = (v: unknown, fallback: number) => (isNumber(v) ? v : fallback);
 const unknownKeys = (v: Record<string, unknown>, known: readonly string[]): Record<string, unknown> => Object.fromEntries(Object.entries(v).filter(([k]) => !known.includes(k)));
 
-const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "rear", "tubes", "shots"] as const;
+const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "rear", "tubes", "shots", "apShots"] as const;
 function mountOf(v: Record<string, unknown>, index: number): ProtoMount {
   const mount: ProtoMount = {
     ...unknownKeys(v, MOUNT_KEYS),
@@ -124,6 +126,7 @@ function mountOf(v: Record<string, unknown>, index: number): ProtoMount {
   if (v.rear === true) mount.rear = true;
   if (isNumber(v.tubes)) mount.tubes = v.tubes;
   if (isNumber(v.shots)) mount.shots = v.shots;
+  if (isNumber(v.apShots)) mount.apShots = v.apShots;
   return mount;
 }
 

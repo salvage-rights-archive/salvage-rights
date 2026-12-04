@@ -34,11 +34,15 @@ export const frankenMechOffered = (record: Pick<MechRecord, "frankenmech" | "rul
   isFrankenMech(record) ||
   (record.omni === undefined && record.unitType !== "omnimech" && record.rulesLevel !== undefined && levelAtLeast(record.rulesLevel, FRANKENMECH.rulesLevel) && inGame(undefined, rulesetOf(record.editionId), record.rulesLevel) && partListed("option", "frankenmech", rulesetOf(record.editionId))); // a Classic option: in another game only where it lifts its lists, and not in an older edition whose book lacks it
 
+const PROTOTYPE_DOUBLES = ["double-prototype", "double-recovered"];
+
 /** Whether two heat sink types may share a 'Mech. An Inner Sphere double with a Clan double: on a mixed technology record (that is itself an
  * Advanced option, so the level check asks for Advanced). Any other pairing: only on a FrankenMech, or at Fan-made level or higher (owner's
  * rulings of 2026-11-25). The same type twice is no mix. The standard rule is one type per 'Mech (TechManual p.53). */
 export function heatSinkMixAllowed(record: Pick<MechRecord, "frankenmech" | "techBase" | "rulesLevel">, mainType: string, extraType: string): boolean {
   if (mainType === extraType) return false;
+  // A prototype double may be combined with single sinks, marked apart on the sheet (IO:AE p.65; the recovered kind has the same rules, p.97).
+  if (PROTOTYPE_DOUBLES.includes(mainType) ? extraType === "single" : mainType === "single" && PROTOTYPE_DOUBLES.includes(extraType)) return true;
   const [first, second] = HEAT_SINK_RULES.mixable;
   const anyMix = isFrankenMech(record) || (record.rulesLevel !== undefined && levelAtLeast(record.rulesLevel, "fan-made"));
   if ((mainType === first && extraType === second) || (mainType === second && extraType === first)) return record.techBase === "mixed" || anyMix;

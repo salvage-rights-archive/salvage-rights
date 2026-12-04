@@ -18,6 +18,7 @@ import {
   GYRO_COST,
   HEAT_SINK_COST,
   INDUSTRIAL_COST,
+  JUMP_BOOSTER_COST,
   JUMP_JET_COST,
   LIFE_SUPPORT_COST,
   MASC_COST,
@@ -290,10 +291,13 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
 
   // Internal structure (a tripod's costs more)
   const heavySuper = superheavyOf(record) !== undefined;
-  const heavyPrice = heavySuper ? own(SUPERHEAVY_COST.structurePerTon, chassis.structure) : undefined;
+  // The superheavy table prints one row for a type; a Clan type it has no row of its own for takes that row, as on a standard 'Mech.
+  const heavyOwn = heavySuper ? own(SUPERHEAVY_COST.structurePerTon, chassis.structure) : undefined;
+  const heavyShared = heavySuper && heavyOwn === undefined && chassis.structure.endsWith("-clan") ? own(SUPERHEAVY_COST.structurePerTon, chassis.structure.slice(0, -"-clan".length)) : undefined;
+  const heavyPrice = heavyOwn ?? heavyShared;
   // A configuration the book does not list has no structure factor of its own to price by.
   const structureListed = !unlisted("structure", chassis.structure) && (configListed || configCost?.structureFactor === undefined);
-  const structure = !structureListed ? undefined : heavySuper ? (heavyPrice === undefined ? undefined : { perTon: heavyPrice, cite: SUPERHEAVY_COST.cite }) : own(STRUCTURE_COST.rows, chassis.structure);
+  const structure = !structureListed ? undefined : heavySuper ? (heavyPrice === undefined ? undefined : { perTon: heavyPrice, cite: SUPERHEAVY_COST.cite, assumed: heavyShared !== undefined }) : own(STRUCTURE_COST.rows, chassis.structure);
   if (structure && tonsKnown) {
     const factor = special?.structureFactor ?? 1;
     if (structure.assumed) assume(`Internal structure "${chassis.structure}"`);
@@ -370,8 +374,10 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   }
 
   // Armor
-  // A Primitive IndustrialMech's commercial armor is bought at the primitive armor price, the table's "Primitive 'Mech/Industrial Armor" (IO:AE printed pp.181, 215).
-  const armor = unlisted("armor", chassis.armorType) ? undefined : own(ARMOR_COST.rows, primitiveRulesOf(record) !== undefined ? "primitive" : chassis.armorType);
+  // A Primitive BattleMech's armor is bought at the table's "Primitive 'Mech/Industrial Armor" price (IO:AE printed pp.181, 215). A Primitive IndustrialMech mounts
+  // Commercial armor (printed p.118: BAR 5, 1.5 times the points), which is the TechManual's Commercial armor and keeps its price of 3,000 a ton (TechManual p.278);
+  // the primitive row carries the rating and dates of the TechManual's Industrial armor, not Commercial's. Mordel's author reads it the same way (2026-12-02).
+  const armor = unlisted("armor", chassis.armorType) ? undefined : own(ARMOR_COST.rows, primitiveRulesOf(record) !== undefined && chassis.armorType !== "commercial" ? "primitive" : chassis.armorType);
   const armorTons = weightLine(record, catalog, "Armor");
   if (patchworkActive(record)) {
     // Patchwork armor is priced a type at a time, on the tons of the locations that wear it (each rounded up to the half ton, TO:AUE p.189).
@@ -395,6 +401,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   const masc = mascOf(record, items);
   if (masc.named && masc.mounts.length === 0) skip(`Myomer "${chassis.myomer}"`, "MASC is named but not mounted, so its weight and price are not known");
   const jets = new Map<string, Mount[]>();
+  const boosters: Mount[] = [];
   const pricedOnce = new Set<string>();
   for (const { mount, row, tons: mountTons } of items) {
     // Under an edition with its own list a row the book does not offer is priced by no rule below, special-cased or not (its ammunition is never bought for the cost).
@@ -447,6 +454,10 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       const kind = row.id.startsWith("improved-") ? "improved" : stemOf(row.id) === "jump-jet" ? "standard" : stemOf(row.id) === "prototype-improved-jump-jet" ? "prototype improved" : undefined;
       if (kind === undefined) skip(mount.name, "no jump jet price for this kind in the cost tables", row.id);
       else jets.set(kind, [...(jets.get(kind) ?? []), mount]);
+      continue;
+    }
+    if (stemOf(row.id) === "mechanical-jump-booster") {
+      boosters.push(mount); // priced once for the set, after the walk
       continue;
     }
     if (stemOf(row.id) === "masc") {
@@ -511,6 +522,12 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     // Under Master Rules, Revised the book says the automatic CASE costs no weight or slots (p. 136) and prints no price of its own: the table's CASE price is our reading.
     const how = (cost: number) => (edition ? `${money(cost)} (the book prints no separate price for automatic CASE; the table's CASE price is used, our reading)` : money(cost));
     if (price && typeof price.price === "number") for (const loc of explosiveLocations(items)) add(equipment, `CASE (${loc})`, price.price, how(price.price), price);
+  }
+  if (boosters.length > 0) {
+    // The set is bought once, at the Jumping MP the player chose (the same on every leg).
+    const mp = Math.max(...boosters.map((b) => b.amount ?? catalog.byId(b.equipmentId ?? "")?.amount?.min ?? 1));
+    if (tonsKnown) add(equipment, "Mechanical jump boosters", JUMP_BOOSTER_COST.perTonMpSquared * tons * mp * mp, `${money(JUMP_BOOSTER_COST.perTonMpSquared)} x ${tons} x ${mp}^2`, JUMP_BOOSTER_COST);
+    else skip("Mechanical jump boosters", "the tonnage is not a positive number");
   }
   const amplifiers = weightLine(record, catalog, "Power amplifiers");
   if (amplifiers !== null && amplifiers > 0) add(equipment, "Power amplifiers", INDUSTRIAL_COST.amplifierPerTon * amplifiers, `${money(INDUSTRIAL_COST.amplifierPerTon)} x ${amplifiers}`, INDUSTRIAL_COST, chassis.engine.type === "ice-low-tech" && edition?.cost.levelThree !== undefined ? { book: edition.cost.levelThree.book, page: edition.cost.levelThree.pages["amplifier"] ?? edition.cost.levelThree.pricePage } : undefined);

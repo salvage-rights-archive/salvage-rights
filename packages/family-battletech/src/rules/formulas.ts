@@ -130,10 +130,10 @@ export const FORMULAS: Record<string, Formula> = {
     return Math.round((held + ceilHalf((mount.amount ?? 0) / 16)) * 1000) / 1000;
   },
   // Armored component (TO:AUE p. 95, Armored Components): half a ton for every slot of the component it armors, at least half a ton. The component is the
-  // mount it is linked to; with none linked the item is the minimum.
+  // mount it is linked to; one linked to no item stands for that many slots of a fixed part (engine, gyro, cockpit, an actuator), its `amount`, at least one.
   "armored-component-tons": (_row, record, catalog, mount) => {
     const armored = record.mounts.find((m) => m.id === mount?.linkedTo);
-    const slots = armored ? (catalog.factsOf(armored, record)?.slots ?? 0) : 0;
+    const slots = armored ? (catalog.factsOf(armored, record)?.slots ?? 0) : Math.max(1, mount?.amount ?? 1);
     return Math.max(0.5, slots * 0.5);
   },
   // Dumper (TechManual p. 243): 5 percent of the cargo it is assigned to, up to the half ton. The cargo is the mount it is linked to.
@@ -158,6 +158,13 @@ export const FORMULAS: Record<string, Formula> = {
 export function physicalDamage(kind: "hatchet" | "sword" | "blade" | "claws" | "mace" | "lance", tons: number): number {
   const up = (divisor: number) => Math.ceil(tons / divisor - 1e-9);
   return kind === "hatchet" || kind === "lance" ? up(5) : kind === "sword" ? up(10) + 1 : kind === "claws" ? up(7) : kind === "mace" ? up(4) : up(10);
+}
+
+/** What Talons add to one kick (TO:AUE printed p.103): the kick is the unit's tonnage over 5 rounded up, doubled by Triple-Strength Myomer, and the Talons make it 1.5
+ * times that, rounded to the nearest whole number with .5 up. The kick without them is the part that is not Talons', so the figure is the difference. */
+export function talonsAddedDamage(tons: number, tsm: boolean): number {
+  const kick = Math.ceil(tons / 5 - 1e-9) * (tsm ? 2 : 1);
+  return Math.floor(kick * 1.5 + 0.5 + 1e-9) - kick;
 }
 
 /** The value of a formula for a mount; undefined when the name is not a formula. */

@@ -72,6 +72,8 @@ export interface Mount {
   linkedTo?: string;
   /** The id of the hand-held weapon (Maximum Tech pp. 79-80) that holds this item: it is carried in the weapon, so it has no location and no slot of the 'Mech, and weighs and costs inside the weapon. */
   heldIn?: string;
+  /** On an armored component linked to no item: the fixed part its slots armor (as the file names it: Gyro, Fusion Engine, Cockpit, Hip), for the Battle Value of the part. */
+  armors?: string;
   /** The size the player chose for an item sold by size (a jump pack's tons, a mechanical jump booster's Jumping MP): see `EquipmentRow.amount`. */
   amount?: number;
   /** The item fires to the rear. Only torso, leg and head mounts may (TechManual p.57; see `canFireRear`); the Battle Value rules, the sheet and both importers read it. */
@@ -308,6 +310,7 @@ export function structureSlotsOf(record: Pick<MechRecord, "tons" | "chassis">): 
 /** Heat sinks that cost no tonnage: ten with a fusion engine, and for an IndustrialMech what its engine type gives (TechManual p.71). */
 export function freeHeatSinks(record: Pick<MechRecord, "unitType" | "chassis">): number {
   if (own(ENGINE_TYPES.types, record.chassis.engine.type)?.iceMech === true) return 0; // an internal combustion 'Mech adds all its heat sinks (Maximum Tech p. 64)
+  if (own(HEAT_SINKS.types, record.chassis.heatSinks.type)?.notInEngine) return 0; // a prototype double cannot sit in an engine (IO:AE p.65)
   const free = industrialRulesOf(record)?.freeHeatSinks;
   return free === undefined ? HEAT_SINK_RULES.freeWithEngine : (own(free, record.chassis.engine.type) ?? HEAT_SINK_RULES.freeWithEngine);
 }

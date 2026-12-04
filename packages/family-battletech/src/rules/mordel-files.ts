@@ -6,7 +6,7 @@
 import { ERAS } from "../data/editions";
 import type { Catalog } from "./catalog";
 import { fromMordel } from "./mordel";
-import { armActuators, FIXED_LINES, hasShoulder, readMtf, SECTION_NAMES } from "./mtf";
+import { armActuators, FIXED_LINES, hasShoulder, parseMtfActuators, plainLine, readMtf, SECTION_NAMES } from "./mtf";
 import { LOCATION_NAMES } from "./mech";
 import type { LocationCode, MechRecord, MordelSource } from "./mech";
 import { newAsUnit, parseDamage, parseMove, parseSpecials } from "./as-unit";
@@ -81,6 +81,8 @@ interface Item {
   slots: number;
   tech: "inner-sphere" | "clan";
   rear?: true;
+  /** The line is marked armored: the item comes with an armored component. */
+  armored?: true;
   /** The file's line and the slots the equipment table gives the item, when the run in this location is shorter than that. */
   short?: { line: string; size: number };
   /** Shared by the two runs of one split weapon. */
@@ -143,7 +145,7 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
     let i = 0;
     while (i < lines.length) {
       const line = lines[i] ?? "";
-      const lower = line.toLowerCase();
+      const lower = plainLine(line).toLowerCase();
       if (lower === "-empty-" || FIXED_LINES.has(lower)) {
         i += 1;
         continue;
@@ -161,15 +163,17 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
       let run = 1;
       while (lines[i + run] === line) run += 1;
       // A rear-firing item's line ends in "(R)"; the rest of the line is its name.
-      const rear = /\s*\(R\)$/i.test(line);
-      const found = find(rear ? line.replace(/\s*\(R\)$/i, "") : line);
+      const armored = /\(armored\)\s*$/i.test(line);
+      const unarmored = plainLine(line);
+      const rear = /\s*\(R\)$/i.test(unarmored);
+      const found = find(rear ? unarmored.replace(/\s*\(R\)$/i, "") : unarmored);
       const each = found.row && typeof found.row.slots === "number" && found.row.slots > 0 ? found.row.slots : undefined;
       const size = each ?? run;
       const name = found.row?.name ?? found.name ?? line;
       if (!found.row) unmatched.add(line);
       for (let taken = 0; taken < run; taken += size) {
         const length = Math.min(size, run - taken);
-        items.push({ name, location, slot: i + taken, slots: length, tech: found.tech, ...(rear ? { rear: true as const } : {}), ...(length < size ? { short: { line, size } } : {}) });
+        items.push({ name, location, slot: i + taken, slots: length, tech: found.tech, ...(rear ? { rear: true as const } : {}), ...(armored ? { armored: true as const } : {}), ...(length < size ? { short: { line, size } } : {}) });
       }
       i += run;
     }
@@ -212,11 +216,11 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
     else if (front) armorEntries.set(front, { ...armorEntries.get(front), front: n });
   }
   const center = file.slots.get("CT") ?? [];
-  const gyroLines = center.filter((l) => /gyro/i.test(l));
+  const gyroLines = center.map(plainLine).filter((l) => /gyro/i.test(l));
   const gyroNamed = key("gyro") ?? gyroLines.map((l) => l.replace(/gyro/i, "").trim()).find((s) => s !== "");
   const gyroByCount: Record<number, string> = { 2: "Compact", 4: "Standard", 6: "XL" };
   const gyro = gyroNamed ?? gyroByCount[gyroLines.length];
-  const cockpitLine = key("cockpit") ?? [...(file.slots.get("HD") ?? []), ...center].find((l) => /cockpit/i.test(l));
+  const cockpitLine = key("cockpit") ?? [...(file.slots.get("HD") ?? []), ...center].map(plainLine).find((l) => /cockpit/i.test(l));
   const cockpit = cockpitLine ? cockpitLine.replace(/cockpit/i, "").trim() || "Standard" : undefined;
   const sinks = /^(\d+)\s*(.*)$/.exec(key("heat sinks") ?? "");
   const sinkKind = pick(sinks?.[2]);
@@ -253,11 +257,11 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
       myomer: key("myomer") ? { type: key("myomer") } : null,
       heat_sinks: sinks ? { type: sinkKind?.type || "Single", technology: sinkKind?.technology ?? null, count: Number(sinks[1]) } : null,
       locations: [...armorEntries].map(([code, a]) => ({ code, armor: a.front ?? 0, rear_armor: a.rear ?? 0 })),
-      equipment: items.map((item) => ({ name: item.name, location: item.location, technology: item.tech === "clan" ? "Clan" : "Inner Sphere", slots: item.slots, id: item.pair ?? null, facing: item.rear ? "Rear" : "Front" })),
+      equipment: items.map((item) => ({ name: item.name, location: item.location, technology: item.tech === "clan" ? "Clan" : "Inner Sphere", slots: item.slots, id: item.pair ?? null, facing: item.rear ? "Rear" : "Front", armored: item.armored === true })),
       fluff,
     },
   };
-  const result = fromMordel(response, catalog, editionId, now, newId, industrial ? "im" : "bm");
+  const result = fromMordel(response, catalog, editionId, now, newId, industrial ? "im" : "bm", { arms: {}, legsMissing: {}, armored: parseMtfActuators(text)?.armored ?? [] });
   if (!result.ok) return { ok: false, message: result.message };
   const record = result.record;
   let kept = [...result.notes];

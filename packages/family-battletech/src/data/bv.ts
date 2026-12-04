@@ -277,12 +277,15 @@ export const ARTEMIS_IDS: Record<string, number> = { "artemis-iv-is": 1.2, "arte
 /** PPC capacitors (TO:AUE pp. 194, 222): the BV of the PPC and its capacitor together replaces the PPC's, and the capacitor adds
  * 5 to its heat. The pair rows carry the double dagger (treat as a Gauss weapon for the Defensive Battle Rating), so every slot
  * of the pair costs 1 point where it is exposed. */
-export const CAPACITOR: Sourced & { ids: string[]; heat: number; bv: Record<string, number> } = {
+export const CAPACITOR: Sourced & { ids: string[]; heat: number; bv: Record<string, number>; notPrinted: string[] } = {
   cite: { book: TO, page: 194 },
   checked: "page",
   ids: ["ppc-capacitor-is"],
   heat: 5,
-  bv: { "heavy-ppc-is": 370, "ppc-is": 264, "light-ppc-is": 132, "snub-nose-ppc-is": 252, "er-ppc-is": 343 },
+  bv: { "heavy-ppc-is": 370, "ppc-is": 264, "light-ppc-is": 132, "snub-nose-ppc-is": 252, "er-ppc-is": 343, "er-ppc-clan": 548 },
+  // The table prints the Inner Sphere pairs only. 548 for a Clan ER PPC with a capacitor is the figure Mordel and MegaMekLab share; Mordel's author does not recall
+  // where it came from (his reply, 2026-12-03). No book prints it; the owner ruled on 2026-12-03 to match them.
+  notPrinted: ["er-ppc-clan"],
 };
 /** Items the TO:AUE addendum gives no BV, whose rules do something else (p. 194): a laser insulator takes 1 off its laser's heat; coolant pods add to heat sink capacity and cost 1 defensive point a slot. */
 export const LASER_INSULATOR_IDS = ["laser-insulator-is", "laser-insulator-clan"];
@@ -298,13 +301,11 @@ export const UNFIXED: Record<string, string> = {
   ...Object.fromEntries(["is", "clan"].map((side) => [`bomb-arrow-iv-homing-${side}`, "the Aerospace BV Addendum (TO:AUE p. 197) prints a figure for the non-homing air-launched Arrow IV missile but none for the homing one"])),
   ...Object.fromEntries(["is", "clan"].map((side) => [`bomb-thunder-fascam-${side}`, "its BV is seven 20-point minefields of the mine type named before play (TO:AUE p. 197), which the row does not fix"])),
   ...Object.fromEntries(["light-scc", "medium-scc", "heavy-scc", "scl-1", "scl-2", "scl-3"].map((n) => [`${n}-clan`, "the Clan capital Battle Value table prints no sub-capital cannon or laser line (TO:AUE p. 196)"])),
-  ...Object.fromEntries(["light-plasma-rifle-is", "ammo-light-plasma-rifle-is"].map((id) => [id, "only the Core Rulebook lists it (printed p. 248), with no Battle Value, and no unit we can read carries it to work the figure from"])),
   "dropshuttle-bay-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   "docking-collar-pre-boom-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   "docking-collar-post-boom-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   // Items whose BV is a modifier or a figure that depends on the unit, which the BV rules here do not compute (TO:AUE pp.192-197).
   "blue-shield-is": "it adds 0.2 to the armor type modifier and counts as a Gauss weapon for the defensive rating (TO:AUE pp.192, 194)",
-  "talons-clan": "its BV is the kick damage after Triple-Strength Myomer times 1 (TO:AUE p.197), and the pair of Talons with their 1.5 on kicks (p.102) leaves the figure unclear",
   "ram-plate-clan": "the scenario rule that introduces it prints no Battle Value (Operational Turning Points: Hanseatic Crusade p. 30)",
   "jump-pack-is": "it adds Jumping MP from the pack weight and the unit weight, not computed here (TO:AUE p.192)",
   "jump-pack-clan": "it adds Jumping MP from the pack weight and the unit weight, not computed here (TO:AUE p.192)",
@@ -440,6 +441,8 @@ export const BV_RULE_ITEMS: {
   aes: Sourced & { armIds: string[]; legIds: string[]; weaponFactor: number; tonnageFactor: number };
   /** A unit with a drone operating system multiplies the BV of all its weapons (not ammunition) by 0.8, and its final BV by 0.95. */
   drone: Sourced & { ids: string[]; weaponFactor: number; finalFactor: number };
+  /** An armored component adds to the defensive rating a share of the protected item's BV for each slot it armors, or a flat figure a slot for an item with no BV (printed p.192, table note J on p.195). */
+  armoredComponent: Sourced & { ids: string[]; share: number; noBvPerSlot: number };
 } = {
   signature: {
     cite: { book: TO, page: 193 },
@@ -456,6 +459,7 @@ export const BV_RULE_ITEMS: {
   harjel: { cite: { book: IO, page: 185 }, checked: "page", multipliers: { "harjel-ii-clan": 1.1, "harjel-iii-clan": 1.2 }, perSlot: 1 },
   aes: { cite: { book: TO, page: 192 }, checked: "page", armIds: ["aes-arm-is", "aes-arm-clan"], legIds: ["aes-leg-is", "aes-leg-clan"], weaponFactor: 1.25, tonnageFactor: 0.1 },
   drone: { cite: { book: TO, page: 193 }, checked: "page", ids: ["drone-operating-system-is", "drone-operating-system-clan"], weaponFactor: 0.8, finalFactor: 0.95 },
+  armoredComponent: { cite: { book: TO, page: 192 }, checked: "page", ids: ["armored-component-is", "armored-component-clan"], share: 0.05, noBvPerSlot: 5 },
 };
 /** Rows that add to Heat Efficiency (RISC emergency coolant system: +4, IO:AE p. 190). */
 export const HEAT_EFFICIENCY_BONUS: Record<string, number> = { "risc-emergency-coolant-system-is": 4 };
@@ -463,7 +467,7 @@ export const HEAT_EFFICIENCY_BONUS: Record<string, number> = { "risc-emergency-c
  * capacity by 1.4 instead and its example gives both results; the table's reading is the one mordel.net and MegaMekLab use, and it is followed until an errata settles it. */
 export const RADICAL_HEAT_SINK: Sourced & { id: string; perSink: number } = { cite: { book: IO, page: 190 }, checked: "page", id: "radical-heat-sink-is", perSink: 0.4 };
 /** Physical weapons: BV is the weapon's damage times the factor (the table's footnote ** says damage after TSM). Damage by 'Mech tonnage: Total Warfare p. 146, TechManual pp. 220, 236, 237. */
-export const PHYSICAL_BV: Sourced & { rows: Record<string, { factor: number; damage: "hatchet" | "sword" | "blade" | "claws" | "mace" | "lance" | number; fixed?: true }> } = {
+export const PHYSICAL_BV: Sourced & { rows: Record<string, { factor: number; damage: "hatchet" | "sword" | "blade" | "claws" | "mace" | "lance" | "talons" | number; fixed?: true; once?: true }> } = {
   cite: { book: TM, page: 317 },
   checked: "page",
   rows: {
@@ -481,6 +485,11 @@ export const PHYSICAL_BV: Sourced & { rows: Record<string, { factor: number; dam
     // Lance: the unit's tonnage over 5, rounded up (TO:AUE p.102), times 1 on the table's line "(Dmg x 1)*", whose footnote takes the damage after every
     // modification such as TSM (p.195), so TSM doubles it as it does the others. A live 80-ton Lance IndustrialMech (Mordel, im 356) reproduces it exactly.
     "lance-is": { factor: 1, damage: "lance" },
+    // Talons: the table line is "(Kick Dmg x 1)*", whose footnote takes the final damage after every modification such as TSM (TO:AUE p.197). The Talons multiply a
+    // kick's damage by 1.5, rounded to the nearest whole number with .5 up, and a kick that Triple-Strength Myomer has doubled is the one they multiply (p.103). A
+    // 'Mech has no Battle Value for the plain kick, so the item is worth the damage it adds to one kick, not the whole kick; the legs' pairs are one item, counted once
+    // (the entry says all legs carry them and the weight is one share for the set). Mordel's author reads it the same way: 10 on a 100-ton 'Mech, 20 with TSM (his reply, 2026-12-02).
+    "talons-clan": { factor: 1, damage: "talons", once: true },
   },
 };
 
@@ -739,13 +748,12 @@ export const WEAPON_BV: BvGroup[] = [
     rows: [["light-blazer-gothic", 148]],
   },
   {
-    // no printed BV/cost; inferred from Mordel unit totals, owner 2026-11-26.
-    // The heavy plasma rifle (catalog row flagged `bvInferred`): no book we hold prints its Battle Value. 296 with ammunition at 36 is the pair that,
-    // run through this table's method, reproduces Mordel's figure for the Atlas AS7-Ln (unit 99519, 2,386); of the pairs that land there it is the one
-    // in the 8-to-1 weapon-to-ammunition ratio the plasma rifle (210, 26) and the other weapons keep. The light plasma rifle has no unit to work from.
-    cite: { book: "BattleTech Core Rulebook", page: 248 },
-    checked: "text",
-    rows: [["heavy-plasma-rifle-is", 296, 36, { inert: true }]],
+    // Core Rulebook Errata v0.1 (compiled 10 August 2026), Battle Value Update, printed p. 1 (read against the page image): the plasma rifles that debut in
+    // the Core Rulebook print their weapon and per-ton ammunition figures as 96/12 for the light and 278/35 for the heavy. The 296/36 pair held here before
+    // was worked out from Mordel's Atlas AS7-Ln before any book printed it. Mordel's author says a later errata (0.2) changes the heavy's figure again; we do not hold it.
+    cite: { book: "BattleTech Core Rulebook Errata v0.1", page: 1 },
+    checked: "page",
+    rows: [["light-plasma-rifle-is", 96, 12, { inert: true }], ["heavy-plasma-rifle-is", 278, 35, { inert: true }]],
   },
 ];
 /** "Other Equipment" and the physical and industrial items: BV added in full, never sorted by heat. */
