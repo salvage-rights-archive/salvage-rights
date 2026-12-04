@@ -2,6 +2,8 @@
 // p. 77 (coolant pod), p. 78 (grenade launcher) and p. 65 (utility equipment). Every figure is compared, "no heat" included: a dash in the Heat column is asserted as no heat, not skipped.
 import { beforeAll, describe, expect, it } from "vitest";
 import { loadCatalog } from "../../rules/catalog";
+import { ammoPriceOf } from "../../rules/cost";
+import { listedLevel, MASTER_RULES_REVISED } from "../rulesets";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { bipedRecord, mount } from "../../rules/fixtures";
 import { layout } from "../../rules/mech";
@@ -69,5 +71,31 @@ describe("the combine of a utility 'Mech (p. 65: 5 tons, 4 criticals in each arm
     const placed = layout(record, catalog.factsOf);
     const used = (loc: "LA" | "RA") => placed.slots[loc]?.filter((s) => s !== null && s !== undefined).length ?? 0;
     expect([used("LA") >= 4, used("RA") >= 4]).toEqual([true, true]);
+  });
+});
+
+describe("the items Maximum Tech lists that the catalog holds (review 9 T4)", () => {
+  const listed = (id: string) => listedLevel("equipment", id, MASTER_RULES_REVISED);
+  const MAXIMUM = "Maximum Tech, Revised";
+  // [id, page] as the book gives each: the mechanical jump boosters and the improved single-shot launchers p. 81, the caseless and tracer rounds pp. 76-77, the heat-seeking and smoke missiles p. 82, the Narc bola pods p. 83.
+  const ITEMS: readonly (readonly [string, number])[] = [
+    ["mechanical-jump-booster-is", 81], ["lrm-10-ios-is", 81], ["srm-4-ios-is", 81],
+    ["ammo-caseless-ac-is", 76], ["ammo-caseless-ac-clan", 76], ["ammo-tracer-ac-is", 77], ["ammo-tracer-ac-clan", 77],
+    ["ammo-heat-seeking-lrm-is", 82], ["ammo-heat-seeking-srm-is", 82], ["ammo-smoke-lrm-is", 82], ["ammo-smoke-srm-is", 82],
+    ["ammo-heat-seeking-lrm-clan", 82], ["ammo-smoke-srm-clan", 82], ["ammo-bola-narc-pods-is", 83],
+  ];
+  it("are on Maximum Tech's list at Level Three, on the page of their rule, and offered from Level Three only", () => {
+    for (const [id, page] of ITEMS) expect([id, listed(id)]).toEqual([id, { level: "experimental", book: MAXIMUM, page }]);
+  });
+  it("are priced as the Weapon and Equipment Prices print them (p. 87): caseless and tracer 1.5 times the standard round, heat-seeking 2, smoke 1.5, bola pods 2,000 a ton", () => {
+    const price = (id: string) => ammoPriceOf(seen(id), MR)?.price;
+    expect([price("ammo-caseless-ac-is"), price("ammo-tracer-ac-is"), price("ammo-heat-seeking-lrm-is"), price("ammo-smoke-srm-is"), price("ammo-bola-narc-pods-is")]).toEqual([{ times: 1.5 }, { times: 1.5 }, { times: 2 }, { times: 1.5 }, { perTon: 2_000 }]);
+    expect(ammoPriceOf(seen("ammo-caseless-ac-is"), MR)?.cite).toEqual({ book: MAXIMUM, page: 87 });
+  });
+  it("hold twice the rounds a ton of caseless ammunition (p. 76)", () => {
+    expect((seen("ammo-caseless-ac-is").shotsFactor)).toBe(2);
+  });
+  it("weigh a launcher's weight less half a ton as an improved single-shot launcher (p. 81)", () => {
+    expect([seen("lrm-10-ios-is").tons, seen("lrm-10-is").tons]).toEqual([(seen("lrm-10-is").tons as number) - 0.5, seen("lrm-10-is").tons]);
   });
 });

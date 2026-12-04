@@ -273,7 +273,9 @@ describe("the book's price list", () => {
       ["srm-6-os-is", 40_000], ["srm-2-os-clan", 5_000], ["lrm-20-os-is", 125_000], ["lrm-5-os-clan", 15_000], ["mrm-10-os-is", 25_000], ["narc-missile-beacon-os-is", 50_000], ["narc-missile-beacon-os-clan", 50_000],
     ];
     for (const [id, price] of HALF) expect([id, priceOf(row(id), EDITION)]).toEqual([id, { price, cite: { book: BOOK, page: 151 }, checked: "page" }]);
-    expect(priceOf(row("lrm-10-ios-is"), EDITION)).toBeUndefined();
+    // The improved single-shot launcher is a Level Three item (Maximum Tech p. 81: half a ton lighter, "at no additional cost"): the launcher's own price, not a fraction of it (review 9, T4).
+    expect(priceOf(row("lrm-10-ios-is"), EDITION)?.price).toBe(priceOf(row("lrm-10-is"), EDITION)?.price);
+    expect(priceOf(row("lrm-10-ios-is"), EDITION)?.cite).toEqual({ book: "Maximum Tech, Revised", page: 81 });
     const cost = unitCost(handMech(EDITION, { mounts: [named("SRM 6 (OS)", mount("o", "srm-6-os-is", "RT", null))] }), catalog);
     expect(cost.unpriced).toEqual([]);
     expect(cost.lines.find((l) => l.label === "SRM 6 (OS)")?.cost).toBe(40_000);

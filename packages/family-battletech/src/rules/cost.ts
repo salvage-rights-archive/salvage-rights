@@ -131,6 +131,12 @@ export function priceOf(row: EquipmentRow, editionId?: string): { price: Price; 
   const edition = editionLookup(editionId);
   if (!edition) return currentPriceOf(row, editionId);
   if (row.kind === "ammunition" || !editionListed(row, editionId, edition.cost.unpriced)) return undefined;
+  // An improved single-shot launcher costs what its launcher does: Maximum Tech's is half a ton lighter "at no additional cost in weight, space or C-bills" (p. 81).
+  if (row.oneShot?.improved === true && levelThreeCite(row, editionId) !== undefined) {
+    const launcher = priceOf({ id: row.oneShot.of } as EquipmentRow, editionId);
+    const listed = listedLevel("equipment", row.id, rulesetOf(editionId));
+    return launcher && listed && { price: launcher.price, cite: { book: listed.book, page: listed.page }, checked: "page" };
+  }
   for (const key of [row.id, stemOf(row.id)]) {
     // The book that lists the row prices it: the Master Rules table for its own rows, Maximum Tech's for the Level Three rows it prices differently.
     const level3 = levelThreeCite(row, editionId) !== undefined ? own(edition.cost.levelThree?.prices ?? {}, key) : undefined;
