@@ -255,6 +255,7 @@ export function protoCost(record: ProtoRecord, catalog: Catalog): ProtoCost {
   const multiplier = 1 + tons / C.tonsDivisor;
   const result: ProtoCost = { total: roundUpCents((structural + equipment) * multiplier), structural, equipment, multiplier, lines, unpriced };
   const rules = rulesetOf(record.editionId).rules;
-  if (book !== undefined && rules !== undefined) result.book = { name: book.name, tablePage: rules.cost.tables.protomech, pricePage: rules.cost.pricePage };
+  const tablePage = rules?.cost.tables.protomech;
+  if (book !== undefined && rules !== undefined && tablePage !== undefined) result.book = { name: book.name, tablePage, pricePage: rules.cost.pricePage };
   return result;
 }

@@ -262,8 +262,8 @@ const equipmentCheck: VehicleCheck = {
             out.push(finding("equipment", "error", `${name} is ${sideName(row.techBase)} equipment, which ${record.techBase === "clan" ? "a" : "an"} ${sideName(record.techBase)} vehicle may not use.`, { where: at, cite: constructionCite(edition.book) }));
           }
           // The heavy Gauss rifle (p. 138): a conventional vehicle takes it in the front or the rear, and only a fusion engine powers it.
-          if (edition.rules.heavyGauss.stems.includes(stemOf(row.id))) {
-            const gauss = edition.rules.heavyGauss;
+          const gauss = edition.rules.heavyGauss;
+          if (gauss !== undefined && gauss.stems.includes(stemOf(row.id))) {
             if (m.location !== "body" && !gauss.places.includes(m.location)) out.push(finding("equipment", "error", "The heavy Gauss rifle goes in the front or the rear of a vehicle, not a side or the turret.", { where: at, cite: { book: edition.book.book, page: gauss.page } }));
             if (!isFusion(record.engine.type)) out.push(finding("equipment", "error", "A heavy Gauss rifle needs a fusion engine; this vehicle's engine is internal combustion.", { where: at, cite: { book: edition.book.book, page: gauss.page } }));
           }
