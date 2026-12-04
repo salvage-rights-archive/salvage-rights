@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest";
 import {
+  ARMOUR_TYPES,
+  EQUIPMENT,
+  WEAPONS,
   armourTypesFor,
   canCarryWeapon,
   weaponSectionsFor,
@@ -44,5 +47,25 @@ describe("gear by unit class", () => {
     expect(armourIds("spacecraft")).toContain("warship");
     expect(canCarryWeapon("mech", "naval-laser")).toBe(false);
     expect(canCarryWeapon("spacecraft", "naval-laser")).toBe(true);
+  });
+});
+
+describe("catalogue ids", () => {
+  it("keeps every weapon, armour type and equipment id unique", () => {
+    for (const [label, entries] of [
+      ["weapons", WEAPONS],
+      ["armour", ARMOUR_TYPES],
+      ["equipment", EQUIPMENT],
+    ] as const) {
+      const ids = entries.map((entry) => entry.id);
+      expect({ label, ids: [...new Set(ids)] }).toEqual({ label, ids });
+    }
+  });
+
+  it("gives each unit class a unique equipment list", () => {
+    for (const unitClass of ["mech", "infantry", "spacecraft"] as const) {
+      const ids = weaponIds(unitClass);
+      expect({ unitClass, ids: [...new Set(ids)] }).toEqual({ unitClass, ids });
+    }
   });
 });
