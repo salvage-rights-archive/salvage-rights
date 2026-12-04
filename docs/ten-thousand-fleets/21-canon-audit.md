@@ -6672,3 +6672,166 @@ Ana's railgun hit.
 43. What happened to Marlowe, Rain, Abioye Taiwo, Vijay Iyer and Charlotte Sixkiller after the scream dropped their machines — `11-` §10 (carried).
 
 44. Who received the transmitter's encoded gravity-pulse, and what did it trigger? — ch. 129 has the signal sent before the tower is destroyed; no recipient or reply is shown — `11-` §10 (new).
+
+## 106. Chapter 130 (Resonance), checked
+
+**What the chapter adds.** C'rise's side of Mount Tlāloqueh: the Kestrels' pass destroys the two Tyros, she climbs to
+face the alien mind, receives its history, survives its memory-cages, puts the summit to sleep with the Pulsar's
+crystals and kills the mind with the psi-rifle. The chapter gives the entity's dead home world, the first human
+landing and Vogel's husband, the bacteria's purpose, the beacon's function, and Cassie's waking. It also gives the
+K2-155d ruins a second account of their end.
+
+**Where each claim sits.**
+
+1. **The summit and the Tyros** (`06-`; `22-`). C'rise watches six blue bars dismantle the two damaged Tyros, then
+   climbs through the broken mechs and the dead cornibus to the mechanism.
+
+2. **The entity's history** (`06-` §3; `11-` §10). A high-gravity species, a black idol with a frilled head, an
+   enemy fleet's mass drivers and nuclear warheads, and the entity left alone.
+
+3. **The first human landing** (`11-`; `22-`). A young Amity Vogel and her husband; the entity's first clumsy
+   psychic contact kills him.
+
+4. **The bacteria** (`06-` §3). Designed to prepare a human mind and bridge the gap so the next contact can be
+   controlled.
+
+5. **Vogel's return and the beacon** (`06-`; `11-`). A decade later the entity whispers to Vogel in her lost
+   husband's face and voice and instructs her to build a beacon to call its kind.
+
+6. **The signal** (`06-`; `11-`). The beacon sends its pulse before the Kestrels destroy it; no reply is shown.
+
+7. **The psionic duel** (`06-`; `22-`). Fear through the crystals, the memory-cages, the sacred syllable and the
+   wave that puts the summit to sleep.
+
+8. **The kill** (`07-`; `06-`). The purple psi-rifle beam carries psionic force as much as light, the mind vanishes,
+   and the grav-field drops the fifty-ton Pulsar.
+
+9. **The aftermath** (`22-`). Goddard takes command, orders recovery and asks for Sakers; Cassie wakes in Lady Ren
+   and asks whether they won.
+
+10. **The K2-155d split** (`11-` §2). The entity's enemy-fleet memory against ch. 93's reading that the inhabitants
+    nuked themselves into extinction.
+
+**What the sweep checked and corrected.**
+
+1. **`11-` §2's K2-155d row called the civilization's end a self-nuclear extinction.** Ch. 130's memory shows a fleet
+   of many warships breaking the continents and boiling the seas with mass drivers and nuclear warheads. The row now
+   carries both accounts as a split and notes that ch. 130 does not name the world.
+
+2. **`06-` §3 called the entity "the one enemy that cannot be fought with guns" and gave it a win condition that is
+   not "destroy the target".** Ch. 130 kills it with C'rise's psi-rifle. The section now says ordinary guns cannot
+   touch it and that the psychic win condition is the exception.
+
+3. **`07-` §2's psionic-rifle row said the beam stuns sentients rather than burning armour.** Ch. 130 has the same
+   weapon kill a disembodied mind; the row now distinguishes the stun from the lethal psionic force.
+
+4. **`22-`'s Vogel row said she built a transmitter "for the pirates".** Ch. 130 shows the beacon is the entity's,
+   calling its own kind. The phrase is corrected to the alien entity.
+
+5. **`06-` §3 had ch. 130 fragments but no history or death.** The section now has the origin, the first landing, the
+   bacteria, the beacon and the psi-rifle kill in one place.
+
+6. **`11-` §2's Mount Tlāloqueh row stopped at the ch. 129 strafing run.** It now carries C'rise's climb, the
+   history, the wave and the kill, and the summit's aftermath.
+
+7. **The cast rows stopped at ch. 129.** C'rise, Cassie, Goddard, Arc, Vee and Vogel now carry ch. 130.
+
+8. **Vogel's motive and Daniel Brantly were still open on her account alone.** `11-` §10 now carries the entity's
+   memory of the first landing and the husband's death, with C'rise's reading marked and Vogel's knowledge still open.
+
+9. **The open list still asked who Vogel was contacting and what the transmitter was for.** Ch. 130 answers both: the
+   contact is the entity's species, and the transmitter is its beacon. Those items are replaced by the signal's
+   receipt and the fleet it may have called.
+
+10. **The carried list still had 44 items.** Five answered or superseded questions are removed and five new ones are
+    added: the enemy species, the black ship, the beacon's receipt, the entity's species and the K2-155d split.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10 (carried, advanced).
+
+3. What became of Daniel Brantly — ch. 130's memory shows the first human landing and the entity's clumsy first contact killing Vogel's husband, then its later use of his face and voice; C'rise's reading is marked — `11-` §10 (carried, advanced).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (carried).
+
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
+
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
+
+27. Whether Lynn Clarke becomes Cassie's fourth — `12-` §8 (carried from §96).
+
+28. The full extent of Jessica Morrow's and Chief Jastrow's injuries — ch. 128 confirms Doctor Seung was killed, Jessica is in hospital and Jastrow has lost an arm — `11-` §10 (carried, advanced).
+
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
+
+30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 130 shows the entity's grav-field lifting a Pulsar, but still leaves the infirmary weapon unstated — `11-` §10 (carried, advanced).
+
+31. The callsigns of Badger Two and Three — `12-` §8 (carried).
+
+32. What Commandant Marlowe's plan for the alien mind is — ch. 130 has Goddard in command by default and no plan stated — `11-` §10 (carried).
+
+33. Whether the cornibus on Mount Tlāloqueh is being controlled, and by what — ch. 128 has Marlowe kill it; ch. 130 finds it dead, no controller shown — `11-` §10 (carried).
+
+34. What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and whether the two cadets can be saved — ch. 130's psionic wave soothes the summit but does not name them or their recovery — `11-` §10 (carried, advanced).
+
+35. Whether Amity Vogel was directing the work of her own will — ch. 130 has the entity whisper to her in her husband's face and voice and instruct her, but does not settle her agency — `11-` §10 (carried, advanced).
+
+36. Whether Milla and Lucy were taken alive on Mount Tlāloqueh — ch. 129 destroys both Tyros; ch. 130 leaves both machines broken and neither pilot named awake — `11-` §10 (carried, advanced).
+
+37. Whether the cordon on Mount Tlāloqueh had eight 'Mechs or seven, and who the third Outrider was — ch. 129 has Goddard call it "two full squads of mechs down there now", which reads as eight by the four-machine standard, while the named machines still come to seven — `12-` §8 (carried, advanced).
+
+38. Did the pilot Ana Va'ai hit survive, and did either stolen-Tyro pilot eject? — ch. 129 has the railgun spin the Tyro and tear an arm off, and one ejection seat is seen — `11-` §10 (new).
+
+39. What happened to Marlowe, Rain, Abioye Taiwo, Vijay Iyer and Charlotte Sixkiller after the scream dropped their machines — ch. 130 has Cassie wake and Goddard take command, but names no other survivor — `11-` §10 (carried, advanced).
+
+40. Who destroyed the entity's species — the fleet of many warships and the cylindrical-tank aliens C'rise does not recognize — and why? — `06-` §3; `11-` §10 (new).
+
+41. What was the black, crown-topped ship, and how did a mind without a body leave its dead world? — `06-` §3 (new).
+
+42. Did the beacon's signal reach the entity's own kind, and are the hundreds of ships in its memory or vision coming to Vidako? — `06-` §3 (new).
+
+43. What is the entity's species, and did any of its kind survive the bombardment? — `06-` §3 (new).
+
+44. Are the dead of K2-155d the entity's species, and which account of their end is right — ch. 93's self-nuclear war or ch. 130's enemy fleet? — `11-` §2 and §10 (new).
