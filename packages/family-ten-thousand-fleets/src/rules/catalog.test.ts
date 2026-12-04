@@ -5,6 +5,7 @@ import {
   WEAPONS,
   armourTypesFor,
   canCarryWeapon,
+  weaponById,
   weaponSectionsFor,
 } from "./catalog";
 import type { UnitClass } from "./types";
@@ -60,6 +61,13 @@ describe("catalogue ids", () => {
       const ids = entries.map((entry) => entry.id);
       expect({ label, ids: [...new Set(ids)] }).toEqual({ label, ids });
     }
+  });
+
+  it("keeps the CO-4 at its canon ground range", () => {
+    const co4 = weaponById("co-4-laser-rifle");
+    expect(co4?.name).toBe("CO-4 Laser Rifle");
+    expect(co4?.mass).toBe(4);
+    expect(co4?.rangeKm.ground).toBe(12);
   });
 
   it("gives each unit class a unique equipment list", () => {
