@@ -6511,3 +6511,164 @@ back up. It confirms Nara Seung's death, repeats the seven-'Mech count, and leav
 43. Did Ana Va'ai's railgun shot hit the Tyro, and does it kill the pilot? Her reticle is over the centre torso and the chapter ends on the trigger — `11-` §10 (new).
 
 44. What happened to Marlowe, Rain, Abioye Taiwo, Vijay Iyer and Charlotte Sixkiller after the scream dropped their machines — `11-` §10 (new).
+
+## 105. Chapter 129 (Strafing Run), checked
+
+**What the chapter adds.** Arc, Vee and Goddard take three Kestrels down from low orbit, strafe the summit at
+14.9 kilometres, destroy both stolen Tyros and the transmitter, kill Amity Vogel, and splash down in the lake.
+The transmitter gets its encoded gravity-pulse out before it is destroyed; C'rise is still fighting the mind when
+the wing leaves. The chapter also gives the Kestrel's atmospheric limits and heavy-laser numbers, and confirms
+Ana's railgun hit.
+
+**Where each claim sits.**
+
+1. **The three-Kestrel descent** (`12-`; `22-`). Goddard, Arc and Vee leave the von Kármán line; Pika stays on
+   Leviathan patrol with a dozen ICBMs ready and does not fire.
+
+2. **Atmospheric limits** (`07-` §2). Seven or eight minutes at full burn, 1,600 C outside against 21 C in the
+   cockpit, a 300 km/h floor and a 288 km/h splashdown.
+
+3. **Heavy lasers** (`07-` §2). 8.5 tons each, double a rifle's power, and a firing pass at 14.9 km.
+
+4. **Ana's railgun** (`22-`; `11-`). The shot spins the rising Tyro and tears an arm off; Iceni reads the Culverin
+   as outside the mind's range.
+
+5. **Both Tyros destroyed** (`22-`; `11-`). Arc and Vee take one, Goddard the other; one ejection seat and parachute
+   are seen, and neither pilot is confirmed alive.
+
+6. **The gravity-pulse** (`06-`; `11-`). "Communications signal sent"; Iceni calls it an encoded gravity-pulse and has no record of anything like it she can access. The tower is destroyed before anyone replies.
+
+7. **Vogel's death** (`11-`; `22-`; `06-`). Nothing is left where she stood; Arc recognizes her as the first person
+   he has ever killed.
+
+8. **C'rise still fighting** (`22-`; `11-`). She tells Arc not to get close, asks for the Tyros and machinery, and
+   refuses extraction: "When I win, she'll be safe. If I lose, there's nothing you can do anyway."
+
+9. **Splashdown** (`12-`; `22-`). The Kestrels touch the lake at 288 km/h; Arc settles half-submerged near the east
+   end and climbs out.
+
+10. **The two-squad count** (`12-` §8). Goddard's "two full squads of mechs down there now" against the seven named
+    machines.
+
+**What the sweep checked and corrected.**
+
+1. **The Kestrel atmosphere row said ch. 123 gave "the only limits the capture gives".** That is no longer true.
+   Ch. 129 gives seven or eight minutes at full burn, a 300 km/h floor and a 288 km/h splashdown, against ch. 123's
+   five minutes and 260 km/h. `07-` §2 now records both and calls the difference a split.
+
+2. **The Kestrel's heavy lasers had no mass or power figure.** `07-` §2 now carries ch. 129's 8.5 tons each and
+   double a rifle's power draw, beside the existing ch. 120 description.
+
+3. **Ana's shot was left on the trigger.** Ch. 129 shows the railgun spin the Tyro and tear an arm off. `22-` and
+   `11-` now record the hit and leave only the pilot's survival open.
+
+4. **The transmitter was an open question with no activation.** Ch. 129 has it send an encoded gravity-pulse, then
+   be destroyed. `06-`, `11-` and the log now record the signal, and the recipient is a narrower open question.
+
+5. **Vogel's fate was open.** Ch. 129 kills her in the strafing pass. `11-`, `22-` and `06-` now record it, with
+   Arc's first kill noted as his own reaction.
+
+6. **Goshawk Wing stopped at ch. 126.** `12-` §3 now carries the ch. 129 strike: three Kestrels, Pika's ICBM
+   patrol, the 14.9 km firing pass, the two Tyros and the transmitter, and the lake landing.
+
+7. **Arc, Vee, Pika, Goddard, Ana, Milla, Lucy, C'rise and Cassie had no ch. 129.** Their cast rows now carry it,
+   and Pika's ICBM patrol is stated as the chapter gives it.
+
+8. **The count split gained a third reading.** Ch. 129's "two full squads of mechs" reads as eight by the
+   four-machine standard; `12-` §8 keeps it beside ch. 127's eight and chs 127–128's seven.
+
+9. **The ch. 128 bullets in `11-` §10 contained literal `\n\n` escapes instead of paragraph breaks.** The escapes
+   are replaced with real breaks; the wording is unchanged.
+
+10. **The Kestrel's atmospheric entry was not in the AI file.** `19-` now records Iceni plotting the 142.86-second
+    descent, taking the thrusters, identifying the railgun fire and reporting the gravity-pulse.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10 (carried, advanced).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (carried).
+
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
+
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
+
+27. Whether Lynn Clarke becomes Cassie's fourth — `12-` §8 (carried from §96).
+
+28. The full extent of Jessica Morrow's and Chief Jastrow's injuries — ch. 128 confirms Doctor Seung was killed, Jessica is in hospital and Jastrow has lost an arm — `11-` §10 (carried, advanced).
+
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
+
+30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 129 has Iceni relay Lyra's gravity-shielding hypothesis, but still names no attacker — `11-` §10 (carried, advanced).
+
+31. The callsigns of Badger Two and Three — `12-` §8 (carried).
+
+32. Who Vogel is trying to contact from the mountain, and whether there is a dissident cell or infiltrators on Vidako — ch. 129 has the transmitter send an encoded gravity-pulse before it is destroyed, with no recipient shown — `11-` §10 (carried, advanced).
+
+33. What the transmitter on Mount Tlāloqueh is for, why it draws more power than reaching a ship in orbit needs, and what the encoded gravity-pulse said — ch. 129 has the signal sent before the tower is destroyed — `11-` §10 (carried, advanced).
+
+34. What Commandant Marlowe's plan for the alien mind is — `11-` §10 (carried).
+
+35. Whether the cornibus on Mount Tlāloqueh is being controlled, and by what — ch. 128 has Marlowe kill it; no controller is shown — `11-` §10 (carried).
+
+36. What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and whether the two cadets can be saved — `11-` §10 (carried).
+
+37. Whether Amity Vogel was directing the work of her own will, and who or what she expected the transmitter to reach — ch. 129 kills her in the strafing run before any answer — `11-` §10 (carried).
+
+38. Whether C'rise's pushback breaks the psychic attack — ch. 129 has Arc's wing leave before the fight is decided; C'rise says "When I win, she'll be safe. If I lose, there's nothing you can do anyway." — `11-` §10 (carried, advanced).
+
+39. Whether the chorus of screams was the alien mind, and whether Milla Cieszyński and Lucy Dwyer were in control of themselves — ch. 128 calls it a "cold, dark, hateful mind" but does not identify it — `11-` §10 (carried, advanced).
+
+40. Whether Milla and Lucy were taken alive on Mount Tlāloqueh — ch. 129 destroys both Tyros and sees one ejection seat, but confirms neither pilot — `11-` §10 (carried, advanced).
+
+41. Whether the cordon on Mount Tlāloqueh had eight 'Mechs or seven, and who the third Outrider was — ch. 129 has Goddard call it "two full squads of mechs down there now", which reads as eight by the four-machine standard, while the named machines still come to seven — `12-` §8 (carried, advanced).
+
+42. Did the pilot Ana Va'ai hit survive, and did either stolen-Tyro pilot eject? — ch. 129 has the railgun spin the Tyro and tear an arm off, and one ejection seat is seen — `11-` §10 (new).
+
+43. What happened to Marlowe, Rain, Abioye Taiwo, Vijay Iyer and Charlotte Sixkiller after the scream dropped their machines — `11-` §10 (carried).
+
+44. Who received the transmitter's encoded gravity-pulse, and what did it trigger? — ch. 129 has the signal sent before the tower is destroyed; no recipient or reply is shown — `11-` §10 (new).
