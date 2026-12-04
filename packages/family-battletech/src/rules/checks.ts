@@ -1767,6 +1767,14 @@ function optionFindings(record: MechRecord, layout: Layout, catalog: Catalog, ru
     else if (iceEngine) out.push(finding("level-three", "error", `${m.name} is not for a BattleMech with an internal combustion engine.`, { where: { mountId: m.id }, cite: at(o.utility.page) }));
   }
   if (utility) out.push(finding("level-three", "note", `Utility 'Mech: the critical hit table is read with ${String(o.utility.criticalTableAdds)} added, a result of 13 counting as 12; on a 14 the head or a limb is blown off, and 4 critical hit locations are rolled.`, { cite: at(o.utility.page) }));
+  // A hand-held weapon is carried by the rules for BattleMech lifting capabilities (p. 79; Master Rules p. 77): it may weigh up to a tenth of the 'Mech's tonnage.
+  for (const m of record.mounts) {
+    if (m.equipmentId === null || stemOf(m.equipmentId) !== o.handHeld.stem) continue;
+    const weighs = catalog.factsOf(m, record)?.tons;
+    const most = record.tons * o.handHeld.liftShare;
+    const ownBook = rulesetOf(record.editionId).rules?.book;
+    if (weighs !== undefined && ownBook !== undefined && weighs > most) out.push(finding("level-three", "error", `A 'Mech lifts at most ${num(most)} t (a tenth of its tonnage); the hand-held weapon weighs ${num(weighs)} t.`, { where: { mountId: m.id }, cite: { book: ownBook, page: o.handHeld.liftPage } }));
+  }
   // The armless 'Mech (p. 62): no arm armor or equipment.
   if (record.levelThree?.armless === true) {
     for (const arm of ["LA", "RA"] as const) {

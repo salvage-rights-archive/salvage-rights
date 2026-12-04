@@ -4,6 +4,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { listedLevel, MASTER_RULES_REVISED } from "../data/rulesets";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
+import { bv1Entry } from "../data/bv1";
 import { battleValue1 } from "./bv1";
 import { runChecks } from "./checks";
 import { unitCost } from "./cost";
@@ -59,7 +60,7 @@ describe("hand-held weapons (pp. 79-80)", () => {
     expect(errors(two).length).toBe(1);
   });
   it("hold weapons, ammunition, single heat sinks, Artemis and TAG only, front arc only, and are not linked to a targeting computer", () => {
-    const ecm = withHeld([...held("medium-laser-is", 3), { ...mount("x", "guardian-ecm-suite-is", null, null), heldIn: "hh" }]);
+    const ecm = withHeld([...held("medium-laser-is", 3), { ...mount("x", "guardian-ecm-suite-is", null, null), heldIn: "hh" }], { tons: 100 }); // a 100-ton Mech lifts 10 t: the held ECM is the one error (review 9 added the lifting limit)
     expect(errors(ecm).length).toBe(1);
     const tag = withHeld([...held("medium-laser-is", 3), { ...mount("x", "tag-is", null, null), heldIn: "hh" }]);
     expect(errors(tag)).toEqual([]);
@@ -124,5 +125,32 @@ describe("fractional accounting (p. 57)", () => {
     // Without the option, or with no round count, the bin is the row's ton.
     expect(catalog.factsOf(bin(12), three())?.tons).toBe(1);
     expect(catalog.factsOf(bin(undefined), fractional())?.tons).toBe(1);
+  });
+});
+
+describe("a hand-held weapon's limits (pp. 79-80, Master Rules p. 77, review 9 T7)", () => {
+  it("is limited to what the 'Mech may lift, a tenth of its tonnage, citing the Master Rules book's page", () => {
+    // A medium laser with its 3 sinks weighs 4 t: allowed in a 50-ton 'Mech (5 t), not in a 30-ton one (3 t).
+    expect(errors(withHeld(held("medium-laser-is", 3), { tons: 50 })).filter((f) => /lift/.test(f.message))).toEqual([]);
+    const heavy = errors(withHeld(held("medium-laser-is", 3), { tons: 30 })).filter((f) => /lift/.test(f.message));
+    expect(heavy.map((f) => f.cite)).toEqual([{ book: "BattleTech Master Rules, Revised Edition", page: 77 }]);
+  });
+  it("says a held weapon with no Battle Value figure is not valued, not that it adds nothing", () => {
+    const record = withHeld([
+      { ...mount("hh", "hand-held-weapon-is", "LA", 5), name: "Hand-Held Weapon" },
+      { ...mount("w", "machine-gun-is", null, null), name: "Held MG", heldIn: "hh" },
+      { ...mount("x", catalog.all().find((r) => r.kind === "weapon" && r.techBase === "inner-sphere" && r.units?.includes("mech") === true && bv1Entry(r.id) === undefined)?.id ?? "", null, null), name: "Held unvalued", heldIn: "hh" },
+    ], { tons: 100 });
+    const result = battleValue1(record, catalog);
+    expect(result.unvalued.map((u) => u.name)).toEqual(expect.arrayContaining(["Held unvalued"]));
+    expect(result.complete).toBe(false);
+  });
+});
+
+describe("a Clan 'Mech's hand-held weapon (p. 79, review 9 T6)", () => {
+  it("holds Clan single heat sinks and draws no tech base finding for them", () => {
+    const clan = held("er-medium-laser-clan", 5).map((m) => ({ ...m, techBase: "clan" as const, equipmentId: m.equipmentId === "heat-sink-is" ? "heat-sink-clan" : m.equipmentId === "hand-held-weapon-is" ? "hand-held-weapon-clan" : m.equipmentId }));
+    const record = withHeld(clan, { techBase: "clan", tons: 100 });
+    expect(runChecks(record, catalog).filter((f) => f.level === "error" && /tech|Inner Sphere|Clan/i.test(f.message))).toEqual([]);
   });
 });

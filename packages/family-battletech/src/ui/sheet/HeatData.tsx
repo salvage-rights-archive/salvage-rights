@@ -44,6 +44,11 @@ export function HeatData({ rect, facts }: { rect: Rect; facts: SheetFacts }) {
       <text x={x + 24} y={tableTop + ROW * HEAT_EFFECTS.rows.length + 22} fontSize={18} fill={INK} {...squeeze(HEAT_NOTE, 18, rect.w - 48)}>
         {HEAT_NOTE}
       </text>
+      {facts.engineHeatNote !== undefined && (
+        <text x={x + 24} y={tableTop + ROW * HEAT_EFFECTS.rows.length + 44} fontSize={16} fill={INK} {...squeeze(facts.engineHeatNote, 16, rect.w - 48)}>
+          {facts.engineHeatNote}
+        </text>
+      )}
       {Array.from({ length: drawn }, (_, index) => (
         <circle
           key={index}
