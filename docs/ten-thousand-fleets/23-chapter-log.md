@@ -6928,3 +6928,79 @@ drop pod), the advertisement, the page furniture, and the dramatis personae's an
 expanding the mech program, at the beginning of this chapter.", "Mind like a steel trap!", "Feeling left out.",
 "...it appears this is, in fact, a field trip, and your friends will be coming along.", and "Has a broken
 volume."
+
+## Chapter 127 — Fire on the Mountain
+
+10 October 2848, the base camp and slopes of Mount Tlāloqueh. Badger Squad's hunt for the escaped patients becomes a
+full assault: one grav-truck, eight 'Mechs and as many pilots, and a dozen imperial guards, with a dedicated satellite
+overhead and C'rise's Pulsar and three Kestrels launching from Pinnacle Station. Chs 125 and 127 head the day
+10 October 2848; ch. 126 heads the same assault 11 October, and both dates are recorded.
+
+**The camp.** Eshika Kana argues that the princess has no business at the front; Cassie answers that she pilots a
+front-line Janissary and one of the best machines on the mountain, and refuses the suggestion that she loan it out. The
+guard gives way and settles for holding the camp and running recovery — and is told to put every guard but four into
+pulling pilots out of wrecked machines and giving first aid. Cassie's own account of the plan is the chapter's measure
+of her: the guard's duty is to her, and she spends it on the squad.
+
+**The cordon.** Marlowe's brief is a waypoint for each machine, half an hour to reach it, then one simultaneous ascent
+in a cordon; anyone who lags halts the whole line, weapons are free, and the enemy machines are to be disabled rather
+than destroyed where practical because she wants prisoners. The chapter calls the camp "eight mechs and as many
+pilots", then has Marlowe keep "all seven mechs" together; the named machines — three Outriders, two Janissaries, Ana
+Va'ai's Culverin and the Revenant Wolf — come to seven, and both counts are recorded. The three Outriders take the
+farthest waypoints, Cassie's Janissary takes a nearer one and vaults a gorge on its thrusters, Vijay Iyer's Janissary
+has no thrusters and an enormous alloy war club to carry, and Rain's Outrider meets a cliff she has to jump. Ana Va'ai
+waits on a hill with her railguns.
+
+**The drop.** C'rise's Pulsar comes down in its drop pod, and two laser beams from the summit burn the heat shielding
+away before she is out of it. She falls the last twelve kilometres in about fifty seconds, gets her rifle out of the
+breaking pod, and fires back; a third beam — hers — stabs down at the mountain. Goddard's "Descending" calls the
+descent from orbit, and Marlowe orders the cordon forward.
+
+**The summit.** Cassie's shot at the Tyro lining up on C'rise bends in flight and scorches granite instead. Lyra has no
+sensor for it and only a suspicion: gravity can bend light at a singularity's event horizon, and Beckford's grav sensor
+was meant to find something that does exactly this. Cassie throws the rifle away and draws both plasma blades. C'rise's
+leg thruster is shot off and she crashes downslope; on the far side a cornibus takes an Outrider's leg off before the
+Revenant Wolf bears it to the ground. Cassie cuts Milla's rifle in half, then cuts into the Tyro's thigh rather than the
+cockpit because she will not kill a cadet if she can help it; the training machine's armour is built around its pilot,
+not its combat endurance, and the leg gives way under thirty-five tons. Milla screams — perhaps in answer — and then a
+chorus of screams tears through Cassie's mind and her link to Lady Ren breaks.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Mount Tlāloqueh** | Base camp, gorge, cordon ascent, bare rock summit, 10 October | `11-` §3 |
+| **The assault force** | One grav-truck, eight 'Mechs and pilots, a dozen guards | `12-` §3 |
+| **Marlowe's cordon** | Waypoints, half an hour, simultaneous ascent, halt on lag, prisoners | `12-` §3, §6 |
+| **The Pinnacle launch** | C'rise's Pulsar and three Kestrels — Goddard, Arc, Vee | `12-` §3; `22-` |
+| **The drop pod** | Heat shielding burned away, twelve-kilometre fall, fifty seconds | `07-` §2 |
+| **The bent laser** | CO-4 beam bends right, scorches granite; Lyra's gravity suspicion | `07-` §2; `06-` §3 |
+| **The AstraLabs thrusters** | Fourth-generation fit closes faster than an Outrider or drop pack | `07-` §2 |
+| **The plasma blades** | Two drawn; rifle cut in half, Tyro thigh cut | `07-` §2 |
+| **Training Tyro armour** | Concentrated around the cockpit, not combat endurance | `07-` §2 |
+| **Milla and Lucy** | Two stolen Tyros, 20 mm autocannons, Milla disabled | `22-` |
+| **The cornibus** | Takes an Outrider's leg; Revenant Wolf brings it down | `13-` |
+| **Jessica and Jastrow** | Jessica in hospital; Jastrow lost an arm | `22-`; `11-` §3, §10 |
+| **The psychic scream** | Chorus of screams; link to Lady Ren breaks | `06-` §3; `11-` §10 |
+
+**Matched already, and left alone.** Marlowe's Revenant Wolf and its plasma blade and claws (`07-` §2, chs 80, 101,
+112); Cassie's Lady Ren with two plasma blades and twenty-eight missiles (`07-` §2, `12-` §7, chs 61, 112); the Tyro's
+thirty-five tons and twenty-millimetre shoulder mounts (`12-` §7, `07-` §2, chs 37, 73); the Pulsar's fifty tons
+(`12-` §7); the cornibus's bite and its habit of taking an arm (`13-`, chs 11, 12, 37, 39); Eshika's authority to
+override local command (`12-` §4, ch. 122); Jessica's dedicated satellite and the channels it carries (`22-`, ch. 98);
+Badger Squad's composition (`12-` §3, ch. 122); the Pulsar's catapult launch from Pinnacle (`12-` §5, §6, ch. 121);
+the AstraLabs fourth-generation thrusters (`07-` §2, ch. 108); the CO-4 and its palm interface (`07-` §2, ch. 37).
+
+**Open, filed where the docs keep them.** Whether the bent laser was the same gravity effect as the infirmary attack
+(`11-` §10, new). Whether Milla and Lucy were in control of themselves, what the scream was, and whether either was
+taken alive (`11-` §10, new). Whether C'rise survived the crash downslope (`11-` §10, advanced). Whether the cordon had
+eight 'Mechs or seven, and who the third Outrider was (`12-` §8, new). Whether Doctor Seung survived (`11-` §10,
+carried). The Pulsar's flying-boom adapter, C'rise's place in the programme and Clarke as Cassie's fourth (`12-` §8,
+carried). The callsigns of Badger Two and Three (`12-` §8, carried).
+
+**Not added.** The author's note (the welcome to Itzak Fehr and Yumi, chapter 147 on Patreon, the twenty-chapter lead,
+the Discord, the mech-stat link, the note that the drop pod may change, and the wrap of volume three), the
+advertisement, the page furniture, and the dramatis personae's annotations — "Idle thoughts on expanding the mech
+program, at the beginning of this chapter. Appears this chapter on the comms! AI: Iceni", "Not doing so hot at the
+end, here. AI: Lyra", "Her mech doesn't have a broken leg :) AI: Amarok", "Does not, at a fundamental level, grok what
+it means to be a mech pilot.", "Has not actually met Cassie yet."

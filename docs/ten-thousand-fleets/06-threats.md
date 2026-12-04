@@ -215,6 +215,8 @@ The story's horror, and the one enemy that cannot be fought with guns. Ch. 124 i
 
 - **Ch. 125 is the first operational reading of it.** Marlowe's briefing calls the thing "an entity of unknown origin" with "the ability to manipulate gravity", alongside "some sort of probably engineered mirror-bacteria", and says Doctors Beckford and Emonstone theorize that "the infection is being used to control our two cadets." That is the first stated purpose for the bacteria in the capture — control rather than accident — and it is recorded as the doctors' theory, not as a finding.
 
+- **Ch. 127 is its first attack on the assault:** a chorus of screams through Cassie's mind that breaks her connection to *Lady Ren*. Cassie's laser also bends in flight, and Lyra's suspicion is **gravity lensing** — "gravity can bend light, as at the event horizon of a singularity" — based on "what we've been told about the escape from the infirmary", but she has no sensor to confirm it and says nothing like it should be possible here "without destroying the entire planet".
+
 For the table this is not a unit. It is a scenario: a mind in a place, with a psychic attack, a gravity effect, and
 a win condition that is not "destroy the target".
 
