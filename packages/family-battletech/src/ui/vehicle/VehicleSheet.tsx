@@ -144,7 +144,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
     ["Cruising MP", String(move.cruise)],
     ["Flank MP", `${String(move.flank)}${move.boosted === undefined ? "" : ` (${String(move.boosted.flank)} boosted)`}`],
     ["Engine", `${own(ENGINE_TYPES.types, record.engine.type) ? (ENGINE_TYPES.types[record.engine.type]?.name ?? record.engine.type) : record.engine.type}${rating === null ? "" : `, rating ${String(rating)}`}`],
-    ["Armor", patchworkActive(record) ? `Patchwork: ${Object.entries(armorTonsByType(record)).map(([type, t]) => `${own(ARMOR.types, type) ? (ARMOR.types[type]?.name ?? type) : type} ${String(t ?? 0)} tons`).join(", ")}` : `${armorName}, ${String(record.armor.tons)} tons`],
+    ["Armor", patchworkActive(record) ? `Patchwork: ${Object.entries(armorTonsByType(record)).map(([type, t]) => `${own(ARMOR.types, type) ? (ARMOR.types[type]?.name ?? type) : type} ${String(t ?? 0)} ${t === 1 ? "ton" : "tons"}`).join(", ")}` : `${armorName}, ${String(record.armor.tons)} tons`],
     ["Structure", `${String(structurePoints(record))} points a location`],
     ["Heat sinks", String(sinks)],
     ["Crew", String(crewOf(record))],
