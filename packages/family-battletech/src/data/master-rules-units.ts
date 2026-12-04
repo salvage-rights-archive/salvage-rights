@@ -416,3 +416,15 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
     pages: [72, 73],
   },
 };
+
+/** The fixed entries of an edition as keys of its parts list: each suit (`suit:<id>`) on the first page of its entry, and each fixed platoon (`platoon:<id>`) on the page of the Infantry Units Table. Level Three platoons are listed by the second book. */
+export function unitListing(units: EditionUnits): [key: string, page: number][] {
+  return [
+    ...units.suits.entries.map((suit): [string, number] => {
+      const page = suit.pages[0];
+      if (page === undefined) throw new Error(`suit ${suit.id} has no page`);
+      return [`suit:${suit.id}`, page];
+    }),
+    ...units.platoons.entries.map((platoon): [string, number] => [`platoon:${platoon.id}`, units.platoons.unitsPage]),
+  ];
+}

@@ -179,6 +179,8 @@ export interface EditionRules {
   name: string;
   /** Where the book has a 'Mech built from its own list, each base keeping to its own equipment (the page a "not listed" finding cites). */
   constructionPage: number;
+  /** The weights a BattleMech may have, where the edition prints a range of its own (Fourth Edition and Rules of Warfare). Absent: the BattleMech range of the construction rules (`MECH_TYPES`). */
+  tonnage?: { min: number; max: number; step: number; page: number };
   /** false: the book marks no levels and nothing asks for one (a thing it lists is allowed, whatever level the record carries). "by-list": a record has a level, and the level of a thing is the one the
    * book that lists it gives (`Ruleset.equipment` and `Ruleset.parts`): the Master Rules book is Level Two (p. 6) and Maximum Tech, Revised is Level Three (its p. 6). */
   levels: false | "by-list";

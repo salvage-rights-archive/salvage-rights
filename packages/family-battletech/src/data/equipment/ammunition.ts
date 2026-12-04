@@ -668,21 +668,4 @@ export const AMMUNITION: EquipmentGroup[] = [
       { id: "ammo-long-tom-artillery-clan", name: "Long Tom Artillery Ammo", techBase: "clan" },
     ],
   },
-  // Rounds only BattleTech Master Rules, Revised Edition prints (read against its page images), hidden from every other edition (`onlyEditions`). The book prints no dates:
-  // each row takes the span of its nearest row (the incendiary autocannon round the flechette round's, the Clan precision
-  // round the Clan armor-piercing round's, the Flare LRM the incendiary LRM's, the Clan Narc explosive pod the Clan Narc beacon's, the Clan Swarm-I round the Inner Sphere Swarm-I round's: its entry, p. 143, names no maker or tech base and no erratum limits it) and is marked inferred. Each has the shape of that
-  // nearest row: the Narc pods carry six, and the missile and autocannon rounds carry the launcher's own shots (`feeds`)
-  // or, for the autocannon rounds, none of their own, as the rows beside them do: the shots they print on a sheet come from the standard autocannon on the unit, by the row's edition override (`feeds: ["ac"]`, half for armor-piercing and precision, p. 133), which the other editions do not have. Only standard launchers take a Flare round (p. 141), so it feeds the LRM alone.
-  {
-    defaults: { kind: "ammunition", cite: { book: "BattleTech Master Rules, Revised Edition", page: 133 }, checked: "page", onlyEditions: ["master-rules-revised"], tons: 1, slots: 1, yearsInferred: true },
-    items: [
-      { id: "ammo-incendiary-ac-is", name: "Incendiary Autocannon Ammo", techBase: "inner-sphere", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3055 }] },
-      { id: "ammo-incendiary-ac-clan", name: "Incendiary Autocannon Ammo", techBase: "clan", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3105 }] },
-      { id: "ammo-precision-clan", name: "Precision Autocannon Ammo", techBase: "clan", editions: { "master-rules-revised": { feeds: ["ac"], shotsFactor: 0.5 } }, availability: [{ from: 3105 }] },
-      { id: "ammo-flare-lrm-is", name: "Flare LRM Ammo", techBase: "inner-sphere", feeds: ["lrm"], availability: [{ from: 2342 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 141 } },
-      { id: "ammo-flare-lrm-clan", name: "Flare LRM Ammo", techBase: "clan", feeds: ["lrm"], availability: [{ from: 2825 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 141 } },
-      { id: "ammo-swarm-i-clan", name: "Swarm-I LRM Ammo", techBase: "clan", feeds: ["lrm"], availability: [{ from: 3057 }], units: ["mech", "industrialmech", "vehicle"], cite: { book: "BattleTech Master Rules, Revised Edition", page: 143 } },
-      { id: "ammo-narc-explosive-clan", name: "Narc Missile Beacon (Explosive) Ammo", aliases: ["Narc Explosive Ammo"], techBase: "clan", shotsPerTon: 6, availability: [{ from: 2828 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 146 } },
-    ],
-  },
 ];

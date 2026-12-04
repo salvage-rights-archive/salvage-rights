@@ -51,3 +51,52 @@ const ROWS: readonly (readonly [key: string, book: string, page: number])[] = [
 
 /** What the current editions print of keys older editions list where the catalog holds no current row or part for them (our reading 3), each with the current book and page; and the suits Total Warfare p. 270 names. */
 export const CURRENT_EDITION_PRINTS: ReadonlyMap<string, ListedBy> = new Map(ROWS.map(([key, book, page]) => [key, { level: "standard", book, page }]));
+
+export type ApocryphalKind = "equipment" | "part" | "option" | "unit" | "unitType" | "weight";
+/** A thing an older edition lists and a newer one lacks: the key, what it is, the edition whose list gives it, and the book and page of that list at Licensed non-canon. */
+export interface Apocryphal {
+  key: string;
+  kind: ApocryphalKind;
+  from: string;
+  listed: ListedBy;
+}
+export interface WalkStep {
+  edition: string;
+  /** `BOOKS[play book].printed`: the order of the walk and the date test. */
+  printed: string;
+  /** Every key it lists: equipment ids, "kind:key" parts, "suit:" and "platoon:" entries, "weight:N", "unitType:id". */
+  listed: ReadonlyMap<string, ListedBy>;
+  /** For an edition without lists (the current ones): whether it prints a key an older edition lists. */
+  prints?: (key: string) => boolean;
+}
+
+/** What a key stands for: a bare id is equipment; `option:` and `unit-option:` an option; `suit:` and `platoon:` a fixed unit entry; `weight:` a BattleMech weight; `unitType:` a unit type; any other `kind:key` a part. */
+export const kindOf = (key: string): ApocryphalKind => {
+  if (!key.includes(":")) return "equipment";
+  const kind = key.split(":")[0];
+  if (kind === "option" || kind === "unit-option") return "option";
+  if (kind === "suit" || kind === "platoon") return "unit";
+  if (kind === "weight") return "weight";
+  if (kind === "unitType") return "unitType";
+  return "part";
+};
+
+/** Keys older steps list and this one neither lists nor prints, each from the newest older step that lists it in a book printed before this edition's book, at Licensed non-canon. Throws on an edition the walk
+ * does not name, and on a book with no printed date (the date decides, so a guess would hide a wrong answer). The steps are read newest first, by `printed`. */
+export function apocryphalWalk(walk: readonly WalkStep[], editionId: string, printed: (book: string) => string | undefined): ReadonlyMap<string, Apocryphal> {
+  const steps = [...walk].sort((a, b) => (a.printed < b.printed ? 1 : a.printed > b.printed ? -1 : 0));
+  const at = steps.findIndex((step) => step.edition === editionId);
+  const mine = steps[at];
+  if (mine === undefined) throw new Error(`${editionId}: not a step of the walk`);
+  const out = new Map<string, Apocryphal>();
+  for (const older of steps.slice(at + 1)) {
+    for (const [key, by] of older.listed) {
+      if (out.has(key) || mine.listed.has(key) || mine.prints?.(key) === true) continue;
+      const date = printed(by.book);
+      if (date === undefined) throw new Error(`${key}: ${by.book} has no printed date, so the walk cannot place it against ${mine.edition}`);
+      if (date >= mine.printed) continue;
+      out.set(key, { key, kind: kindOf(key), from: older.edition, listed: { level: "licensed-noncanon", book: by.book, page: by.page } });
+    }
+  }
+  return out;
+}
