@@ -110,6 +110,34 @@ Two consequences worth knowing:
   `16-first-person.md` (`four bursts` of rifle fire taking a Tyro's front from 5 to 1 is now forty) and the
   squad-weapons note in `07-equipment.md`.
 
+## Author notes from Discord (June–October 2026)
+
+The `#royal-road-discussion` channel was captured on 4 December 2026: 2,961 posts from 26 authors, 1 June to
+3 October. The author posted 138 times. These are **commentary, not chapter canon**. Where a note settles a design
+point it is also wired into the reference and marked **External note (Discord, date)**; the quotations are his
+Discord text, not story prose.
+
+| Date | Author's note | Where wired |
+| --- | --- | --- |
+| 2 June | Four-legged 'Mechs are possible, but "would have increased tendency to causing problems with body dysmorphia" | `12-` |
+| 3 June | The AS-3 Leviathan is "if the Kestrel is a fighter, this is a bomber… a zero-g fire support/ship killer", the largest 'Mech, playing the Culverin's role in space | `12-` |
+| 10 June | "about seven villains", all but one already mentioned | `06-` |
+| 22 June | Arc and Teo "had been playing for years"; a discarded alternate chapter one opened on them playing when news of his sister's ship arrived | `22-` |
+| 26 June | Chassis code: a role letter (A/D/F/R/T/S/Y) plus generation; the R-2 Skiritai was replaced by the R-3 Outrider; the first generation was built during the Singularity War, the second after it | `12-` |
+| 26 June | The Singularity and the Imperium split sixty years ago and share the history before that | `12-` |
+| 26 June | A full battery runs "240 hours, theoretically, or 10 imperial standard days" on an infinite plane | `07-` |
+| 26 June and 9 September | Singularity combat cybernetics; an AI could "take over a security guard's body and pilot it after they lost consciousness" | `19-`; `06-` |
+| 3 July | "only C'rise gets newtype visions!" | `05-` |
+| 18 August | Imperial call signs follow the USAF pattern — after mission qualification and three months on station; the author has not fixed whether the story will use them | `05-` |
+| 19 August | He wants a scene using Vidakan wildlife against an enemy | `13-` |
+| 28 August | Toreans have a cloaca; males have penises, "like some species of duck"; possibly progenitor DNA manipulation | `species/torean.md` |
+| 8 September | Only the emperor may hold an unaltered Solaris name; two generations of his descendants may hyphenate; once the name is gone the line is ineligible for election unless someone in it is elected | `11-` |
+| 11 September | Quad 'Mechs: "there's a lot to be said for quad mechs… I think it would be fun to have one at some point" | `12-` |
+| 21 September | He should adjust Milla's line and may need to state total marine numbers; "recruiting an additional half a million marines" implies several million already in service | Recorded here only |
+
+**Not treated as setting:** the writing-process posts (Patreon lead, chapter schedules, naming worries, reader
+replies), the personal posts, and the design suggestions from readers in the separate `Mech Designs` thread.
+
 ## Still outstanding
 
 1. **AP and AV values.** He has them: "I've got the publicly available mech files and they have everything but

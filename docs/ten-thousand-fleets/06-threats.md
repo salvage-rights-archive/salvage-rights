@@ -217,12 +217,20 @@ The story's horror, and the one enemy that cannot be fought with guns. Ch. 124 i
 
 - **Ch. 127 is its first attack on the assault:** a chorus of screams through Cassie's mind that breaks her connection to *Lady Ren*. Cassie's laser also bends in flight, and Lyra's suspicion is **gravity lensing** — "gravity can bend light, as at the event horizon of a singularity" — based on "what we've been told about the escape from the infirmary", but she has no sensor to confirm it and says nothing like it should be possible here "without destroying the entire planet".
 
+- **Ch. 128 is the attack from inside six minds:** Marlowe, Rain, Abioye, Vijay and Charlotte all go down, the chapter calls the thing a "cold, dark, hateful mind", and C'rise alone pushes back against the "million mines screaming out at once" and stands her Pulsar up. It also says the menace "had already killed Nara Seung".
+
+**External note (Discord, 10 June 2026):** the author counted "about seven villains" at that point, all but one already mentioned; the chapter list still supplies the identities.
+
 For the table this is not a unit. It is a scenario: a mind in a place, with a psychic attack, a gravity effect, and
 a win condition that is not "destroy the target".
 
 ## 4. The Singularity and the pirates
 
 ### 4.1 The Singularity
+
+**External note (Discord, 26 June and 9 September 2026):** the author puts the Singularity–Imperium split at
+sixty years ago and says an AI there could "take over a security guard's body and pilot it after they lost
+consciousness". That is his design note for Singularity combat cybernetics, not a scene in the serial.
 
 An AI-heavy corporate polity across the border, independent for about sixty years, with no war against the Imperium
 in that time (ch. 136, 139). It is not a nation with a army so much as a set of megacorporations that each keep a
