@@ -2033,7 +2033,7 @@ Tuesday 11 February, Cassie's side of the same day ch. 72 spends on a sea cliff.
 **Judgement calls.**
 
 1. **The four officials are not a court martial panel.** Ch. 63's panel is eight officers behind a divider; ch. 78's preliminary hearing is the commandant, an instructor, a doctor and the superintendent at a table. Both are recorded as what they are, and the smaller body is not read as a change to the court martial.
-2. **"The circumstances are notes" is a sentence, not a tariff.** The docs record the commandant's words, the figures she imposes and the open question of whether they are standard, rather than deriving a penalty table from one case.
+2. **"The circumstances are notes" is a sentence, not a tariff.** The docs record the commandant's words, the figures she imposes and the open question of whether they are standard, rather than deriving a penalty table from one case. **External note (Discord, 16 September 2026):** the author answered a reader's suggestion that the intended word was "noted" with "Oh yeah should be noted". The docs keep the capture's "notes"; the confirmation is recorded here, not substituted into the quotation.
 3. **The walking tours are the working tour under another name.** Ch. 65's merit-earning extra duty is the same practice; `12-` says so and gives ch. 78's hours rather than inventing a separate system.
 4. **The dropped charge is a dismissal, not a precedent.** Townshend's reasoning is quoted and the institutional consequence recorded (Vogel, the write-up, the course); nothing is generalised into a rule about cadet medicine.
 5. **The survival course is an order, not a fact.** `12-` and its open list say no chapter shows it running.
@@ -3014,7 +3014,7 @@ from the New Toledo row and the IZ given its own entry.
 
 2. **The range figures are a split, not a correction.** Ch. 73 has a thousandfold factor turn five or six
 metres into five kilometres; ch. 99 has ten or twenty metres become one or two hundred klicks. Both stay,
-and `species/leshii.md` §3 now says so explicitly rather than choosing one.
+and `species/leshii.md` §3 now says so explicitly rather than choosing one. **External note (Discord, 29 September and 3 October 2026):** the author acknowledged the arithmetic — 10–20 m × 1,000 is 10–20 km, not 100–200 km — with "I might have messed up" and "it's definitely something I may adjust". No revised chapter exists, and the ch. 99 figure stays as printed.
 
 3. **"Klicks" is recorded as Kievit's idiom.** She corrects C'rise's "kilometers" and says "We call them
 klicks while we're running around out here"; the docs keep kilometres in the figures and the aside in the
@@ -6166,3 +6166,184 @@ thousand metres. It ends with Milla Cieszyński shooting the pod apart at twelve
 40. Whether C'rise survives the fall from twelve kilometres, and what the two Tyros do next — `11-` §10 (new).
 
 41. Who flies the second Tyro beside Milla — `11-` §10 (new).
+
+## 103. Chapter 127 (Fire on the Mountain), checked
+
+**What the chapter adds.** The assault on Mount Tlāloqueh: Badger Squad in Marlowe's cordon, C'rise's drop pod shot
+out of the sky, a laser that bends in flight, Milla Cieszyński's Tyro disabled rather than killed, and a chorus of
+screams that breaks Cassie's link to *Lady Ren*. It also gives the day's second date reading and a cordon count that
+does not agree with itself.
+
+**Where each claim sits.**
+
+1. **Mount Tlāloqueh** (`11-` §3). The base camp, the gorge, the slopes and the bare rock summit, dated 10 October.
+
+2. **The assault force** (`12-` §3). One grav-truck, eight 'Mechs and as many pilots, a dozen imperial guards, and
+   Badger Squad's place in it.
+
+3. **Marlowe's cordon** (`12-` §3, §6). Waypoints, half an hour, one simultaneous ascent, a halt on any lag, weapons
+   free, prisoners where practical, and the Revenant Wolf on the summit.
+
+4. **The Pinnacle launch** (`12-` §3; `22-`). C'rise's Pulsar and three Kestrels — Goddard, Arc and Vee — with
+   Goddard's "Descending" on the command channel.
+
+5. **The drop pod** (`07-` §2). The heat shielding burned away, the twelve-kilometre fall, the roughly fifty seconds,
+   and C'rise firing back with her rifle.
+
+6. **The bent laser** (`07-` §2; `06-` §3; `19-`). The CO-4 beam bending right and scorching granite, and Lyra's
+   gravity-lensing suspicion with no sensor to confirm it.
+
+7. **The fight at the summit** (`07-` §2; `13-`; `22-`). The plasma blades, the training Tyro's armour, the cornibus
+   taking an Outrider's leg, the Revenant Wolf bearing it down, and Milla's machine falling.
+
+8. **The psychic attack** (`06-` §3; `11-` §10). The chorus of screams and the broken link to Lady Ren.
+
+9. **The aftermath** (`11-` §3; `22-`). Jessica in hospital, Jastrow's lost arm, the two stolen Tyros, and the third
+   Outrider left unnamed.
+
+**What the sweep checked and corrected.**
+
+1. **Mount Tlāloqueh already had a row.** The pre-126 draft of this script would have inserted a second site row. The
+   existing `11-` §3 row now carries the ch. 127 assault as well, and the duplicate insertion is gone.
+
+2. **The atmospheric drop pod already had a row from ch. 126.** The same draft would have added a second "Pulsar drop
+   pod" row beside it. Ch. 127's shoot-down is appended to the existing row instead.
+
+3. **The hangar-forty-nine question is answered.** `12-` §8 carried it from ch. 118; ch. 127 has the Pulsar scheduled
+   for a catapult, so the bullet now records the answer.
+
+4. **The ch. 121 survival question is advanced.** `11-` §10 and the cast rows had Jessica, Seung and Jastrow
+   unaccounted for after the gravity wave; ch. 127 reports Jessica in hospital and Jastrow's arm lost, so the bullet
+   records both and leaves Seung open.
+
+5. **Badger Squad had no Mount Tlāloqueh operation.** `12-` §3's row stopped at the coastal hunt of ch. 122; the
+   assault, Ana's hill position and the two stolen Tyros are now appended.
+
+6. **The cornibus row had no ch. 127.** `13-` now records the animal taking an Outrider's leg off and the Revenant
+   Wolf bringing it down.
+
+7. **The CO-4 row had ch. 127 in its chapter cell without the bend.** The beam bending right and scorching granite is
+   now in `07-` §2.
+
+8. **The AstraLabs row had ch. 127 in its chapter cell without the fight.** The fourth-generation thrusters closing on
+   Milla's Tyro are now in `07-` §2.
+
+9. **The plasma blade row had no ch. 127.** Cassie drawing both blades, cutting the rifle and then the Tyro's thigh is
+   now in `07-` §2.
+
+10. **The war club row had no ch. 127.** Iyer carrying it up the slope without thrusters is now in `07-` §2.
+
+11. **`07-` had no Tyro training-armour row.** The chapter's explanation — armour concentrated on the pilot, not
+    combat endurance — is added as its own row.
+
+12. **`06-` §3 had no ch. 127 attack.** The psychic scream and the bent laser are added as a bullet under the entity,
+    with Lyra's suspicion marked as a suspicion.
+
+13. **`19-`'s Lyra row had no ch. 127.** The gravity-lensing analysis is appended.
+
+14. **The date is a split, not a single day.** Chs 125 and 127 both head their scenes **10 October 2848**; ch. 126 heads
+    its morning **11 October 2848**. Both readings stand, and the log gives ch. 127's date while recording the
+    ch. 126 reading. The first draft of this audit had called the date uncontradicted; that was wrong.
+
+15. **The cordon's count is a split.** Ch. 127 says "eight mechs and as many pilots" and then has Marlowe keep "all
+    seven mechs" together; the named machines come to seven. `12-` §8 records both rather than choosing.
+
+16. **The third Outrider is not named.** The cordon has "the three Outriders", and only Rain is named; `12-` §8
+    records the gap rather than inventing a pilot.
+
+17. **Lucy Dwyer is the second Tyro by elimination.** Cassie first cannot tell which Tyro is hers — "Which was Milla,
+    and which Lucy?" — and identifies the one that shoots C'rise as Milla; the other is therefore Lucy's, but the
+    narration never labels that machine. The cast row marks the identification as an inference.
+
+18. **Section 102 carried two questions the next two chapters had answered.** Its item 32 (whether C'rise is sent down
+    and Arc escorts her) was answered by ch. 126; its item 41 (who flies the second Tyro beside Milla) is answered by
+    ch. 127's elimination. Both are removed, and the carried list is 42 items after the new questions.
+
+19. **The Discord confirmations are recorded as external notes.** §54 now carries the author's "Oh yeah should be
+    noted" for ch. 78, and §75 carries the range acknowledgement for ch. 99. Neither note changes the quoted canon.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10 (carried, advanced).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (carried).
+
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
+
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
+
+27. Whether Lynn Clarke becomes Cassie's fourth — `12-` §8 (carried from §96).
+
+28. What became of Doctor Seung, and the full extent of Jessica Morrow's and Chief Jastrow's injuries — ch. 127 reports Jessica in hospital and Jastrow's arm lost; Seung is still unaccounted for — `11-` §10 (carried, advanced).
+
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
+
+30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 127's bent laser points Lyra at gravity lensing, but no sensor confirms it and no attacker is named — `11-` §10 (carried, advanced).
+
+31. The callsigns of Badger Two and Three — `12-` §8 (carried).
+
+32. Whether a Kestrel can hold atmosphere long enough to be useful — Vee's 260 km/h floor against Natalie's five minutes — `07-` §9 (new).
+
+33. Who Vogel is trying to contact from the mountain, and whether there is a dissident cell or infiltrators on Vidako — `11-` §10 (new).
+
+34. What the transmitter on Mount Tlāloqueh is for, and why it draws more power than reaching a ship in orbit needs, with a grav-truck generator hooked into it — `11-` §10 (new).
+
+35. What Commandant Marlowe's plan for the alien mind is — `11-` §10 (new).
+
+36. Whether the cornibus on Mount Tlāloqueh is being controlled, and by what — `11-` §10 (new).
+
+37. What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and whether the two cadets can be saved — `11-` §10 (new).
+
+38. Whether Amity Vogel is directing the work of her own will, and who or what she expects the transmitter to reach — `11-` §10 (new).
+
+39. Whether **C'rise** survives the crash downslope after the drop-pod shoot-down — ch. 127 has her alive and firing back as she falls, then crashing; nothing after the crash is shown — `11-` §10 (carried, advanced).
+
+40. Whether the chorus of screams was the alien mind, and whether **Milla Cieszyński** and **Lucy Dwyer** were in control of themselves — `11-` §10 (new).
+
+41. Whether **Milla** and **Lucy** were taken alive on Mount Tlāloqueh — `11-` §10 (new).
+
+42. Whether the cordon on Mount Tlāloqueh had **eight 'Mechs** or **seven**, and who the third Outrider was — `12-` §8 (new).
