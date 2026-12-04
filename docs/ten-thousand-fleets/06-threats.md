@@ -213,6 +213,8 @@ The story's horror, and the one enemy that cannot be fought with guns. Ch. 124 i
   corridor, with a head Jessica reads as a **Protoceratops**'s. Emonstone asks whether it just looked at the
   sensor, and then the gravity wave comes and wrecks the infirmary. The detection plot is therefore a fourth mind that turns out to have a body (chs 116, 121). Ch. 123's official briefing ties the wave to the grav-sensor test and shows the three patients floating out of the rubble, but the fleet has no weapon that matches the footage.
 
+- **Ch. 125 is the first operational reading of it.** Marlowe's briefing calls the thing "an entity of unknown origin" with "the ability to manipulate gravity", alongside "some sort of probably engineered mirror-bacteria", and says Doctors Beckford and Emonstone theorize that "the infection is being used to control our two cadets." That is the first stated purpose for the bacteria in the capture — control rather than accident — and it is recorded as the doctors' theory, not as a finding.
+
 For the table this is not a unit. It is a scenario: a mind in a place, with a psychic attack, a gravity effect, and
 a win condition that is not "destroy the target".
 
