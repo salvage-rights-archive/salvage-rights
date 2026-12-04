@@ -5671,3 +5671,168 @@ backup plans. AI: Iceni", "Knows of one more alien race, and can't say it out lo
 herself. AI: Amarok", "Losing badly.", "An Alu'kan officer serving as part of the academy staff. Recruited for an
 all-star squad, here.", "Has chosen the largest mech he could.", "Camo, here we come. AI: Whisper", "Needs to meet
 more alien races!", "Might need to paint her Kestrel red. To make it go faster."
+
+## Chapter 115 — Donovan Beckford
+
+27 September 2848, Academy Hill and the officers' club. Targe Squad's morning is over — the mole rats dismissed, the
+mechs already being hosed down by the tech crews — and Kekoa keeps the four of them at attention to say the thing
+Marlowe approves on the spot: they are "the first group in seven years without at least one upperclassman on escort
+duty", and they will have "an additional hundred merits for each of them". Marlowe then has business of her own. The
+medical specialist Cassie asked for has arrived; **Doctor Beckford** and **Lady Emonstone** dine at the officers'
+club at 0700; underclassmen are not normally permitted and the commandant is making an exception; Cassie may bring a
+plus one, Jessica is invited as head of her security detail, and Vee is sent to the mess hall with homework — an
+analysis of Targe Squad's force composition and of the convoy's logistics, due the Friday after.
+
+**Dressing for it.** Cassie's first fear is Arc's uniform, which Iceni, relayed through Lyra, believes is in suitable
+condition although it lives in the back of a closet and the boys occasionally knock things off the hangers. In the
+second-floor room Arc shares with Pika and Cal it is **Sloane** who opens the door, in dress uniform, there to vet
+Cal: Cassie had his whites tailored in the city in his first year and adjusted again once he began filling out, and
+Sloane wants the address. The walk down is the first time Cassie has gone through that door on Arc's arm rather than
+as Fletcher Radecki's guest, and the memory of how badly she wanted to believe him is still live enough that Lyra
+answers it — "The dishonesty of others is not your fault." Inside, Brill and Void Skimmer are arguing physics over a
+table, and Abioye Taiwo raises his glass as they pass.
+
+**The table.** A private chamber at the back, panelled in polished wood: Marlowe at the head in her dress uniform with
+a captain's insignia and enough ribbons "to sink a ship", Seung on her left, and on her right **Catalina Marlowe**,
+the commandant's wife, introduced to the cadets for the first time. The guests are Doctor Donovan Beckford — tall,
+broad, black hair cropped close — and Doctor Isla Emonstone, Sloane's cousin, who greets Cassie with "Your brother
+has told me a lot about you" and mentions that she was on Auctoritas Station when the emperor had the Chel duel
+footage projected for an audience.
+
+**The diagnosis.** Seung admits the year has her overwhelmed. Beckford's first clue is "the utter failure of standard
+instruments in detecting any bacteria at all", and his answer is stranger than Arc's camouflage guess: the instruments
+do detect it, but the organism "looks different than any other bacteria we've ever seen" — an electron-microscope
+image shows only "an impression… a footprint in mud". He had wondered about **reverse chirality**, and explains it:
+all known life uses **left-handed amino acids**, which is one of the Church of the Progenitors' arguments, and a
+right-handed ecosystem would be a biological disaster — "that's why people occasionally talk about manufacturing
+bioweapons from the ground up using right-handed amino acids." Cassie says it is not talk. About three hundred years
+ago, in the reign of **Emperor Castor the Second**, a terrorist group did it; the fleet "nuked their moon", wiped
+every settlement it could find, flung rocks from orbit until it was certain nothing survived, blew the gate and took
+the system off the maps. The table goes quiet; Catalina has never heard of it. Seung objects that a mirror-chirality
+bacterium would still be physically present, and Beckford agrees — which is why his answer is not chirality but
+**mirror matter**, or shadow matter: "detectable only by its effect on the world around, and not in and of itself",
+"a form of life utterly invisible and undetectable to any instruments." He asks to speak to C'rise himself.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Targe Squad's score** | First group in seven years without an upperclassman; a hundred merits each | `12-` §3 |
+| **Vee's homework** | Force composition and convoy logistics, due Friday | `12-` §3 |
+| **The club's exception** | 0700, underclassmen barred, a private chamber | `12-` §6 |
+| **Beckford** | The specialist Cassie asked for; four days on world | `22-` |
+| **Shadow-matter bacteria** | A footprint, not an organism; undetectable by instruments | `06-` §3 |
+| **Reverse chirality** | Left-handed life, the Church's argument, right-handed bioweapons | `06-` §3 |
+| **Castor II's purge** | A terrorist group, a moon, a gate, a system off the maps | `11-` §4, §10 |
+| **Catalina on the page** | The commandant's wife at the table | `22-` |
+| **Isla as "Doctor"** | Addressed as a doctor, offering surgery | `22-` (split) |
+| **Madine's rank** | "Rear Admiral" again | `22-` (split, carried) |
+
+**Matched already, and left alone.** The officers' club and the invitation rule (`12-` §6, chs. 24, 30); Targe Squad
+and the force-composition exercise (`12-` §3, chs. 113–114); the merit economy and the hundred-merit awards (`08-`,
+chs. 22, 35); the Emonstones and the Proxima Virginis duchy (`11-` §4, ch. 86); C'rise's psychic anomaly as the
+medical lead (`11-` §10, chs. 109–112); Arc's duel and the footage (`11-` §4, ch. 86); the Church of the Progenitors
+as a body that funds xeno-archeology (`11-` §1, ch. 51).
+
+**Open, filed where the docs keep them.** What was the mirror-life group, and which system did the fleet erase
+(`11-` §10, new). What the fourth mind was (`11-` §10, carried). What became of Daniel Brantly (`11-` §10, carried).
+What Milla caught (`11-` §10, carried). Whether Britta Lange is a spy (`11-` §10, carried). Who the Jendai are
+(`11-` §10, carried). How many hunters there were (`12-` §8, carried). Whether Cui Jia stays (`12-` §8, carried).
+
+**Not added.** The author's note (the welcome to expodential LoL, Patreon at chapter 135, the Discord, the mech-stat
+link and "Crazy physics!", and the flu-shot and covid-booster paragraph), the featured-story advertisement for
+*Foundation Layer*, the page furniture, and the dramatis personae's annotations — "Not that messy! Really! AI:
+Iceni", "Someday will quietly have Arc's entire wardrobe tailored without telling him.", "Somewhat recontextualized
+in the presence of her wife! AI: Amarok", "+1.", "Not often in attendance at academy functions.", "Enjoys holding a
+dinner party spell bound to his genius.", "Winning points with her future sister-in-law, hopefully.", "Doomed to be
+single. AI: Aegis", "Can be generous when cadets perform well!", "Somewhat sensitive to the fact that she needs help
+in this crisis.", "Going to have to be the personable one in her relationship.", "Droopy feathers should be an
+emoji."
+
+## Chapter 116 — Shadow Life
+
+27 September 2848, Academy Hill, Vidako. A working dinner at the commandant's house, with **Doctor Donovan Beckford**
+flown in at Isla Emonstone's insistence, and the three patients under the infirmary the subject nobody at the table is
+supposed to raise.
+
+**The theory.** Beckford explains **shadow life**: shadow matter interacts with ordinary matter in exactly two ways —
+it has gravity and feels gravity, and it takes part in the weak nuclear force — and in every other way "it might as
+well not exist at all". A block of it could sit beside his chair and his hand would pass through it, "a step to the
+left". The test would be a **gravitic sensor** calibrated "to a very fine degree of sensitivity", "fine enough to
+detect microscopic fluctuations". Isla's question is the obvious one — if the bacteria are shadow life, how do they
+produce a rash at all? — and Beckford's answer is that "it remains a hypothesis" until there is data. Marlowe asks the
+two harder questions: no instrument can measure the gravity of a bacterium, and how would anyone affect the thing?
+Arc's answer is scale rather than physics: "Don't look for the bacteria. Look for something the size of a human
+body" — "sounds kind of like a ghost" — and "the sensors wouldn't have to be quite as sensitive to find Daniel
+Brantly." Cassie takes it further: would a shadow mind still think, and would a LeShaii still be able to feel it?
+Beckford will not promise either. If it did not kill them instantly, there is no guarantee of breathable atmosphere or
+"even a recognizable planet" on the other side.
+
+**The plan.** Marlowe is the one who makes it practical. Gravitic technology is "still very new", and a decade ago no
+expedition would have carried a sensor that could do this, so the academy would "pull a sensor system out of the
+*Honor* and then adjust it". Cal Madine is surprised a decommissioned ship has anything sensitive enough, and Marlowe
+explains the teaching fleet: "The Honor and the Ollie are decommissioned, but they're teaching ships… we keep [the
+sensors] updated, because we want students practicing on current tech." Beckford calls the search "my working
+hypothesis" and agrees it is "worth pursuing".
+
+**The alternatives.** Doctor Seung would send C'rise down again "and sweep for the missing mind"; Marlowe will not put
+more cadets in danger and says LeShaii specialists would take weeks to arrive. Cassie proposes a gravity weapon from
+the Culverins' grav-field generators — "throw some kind of... gravity wave at the bacteria and scrape it all off" —
+and Isla is appalled that she suggested "throwing together an experimental weapon using technology that is still in
+development, and then shooting it at three innocent people". Marlowe agrees it is not realistic: Jastrow is "a
+technician, not a weapons engineer", and he would be working with student crews. Arc privately thinks Jastrow and
+Natalie could kludge something together anyway; Iceni's verdict is "With our luck they'd build some kind of
+gravity-bomb." Sloane asks why they are not simply shipped somewhere else, "Like Luna, or something"; Marlowe has
+considered it, and rejected it — she will not put "a bacterial infection we don't understand on a ship with a whole
+crew of potential new host bodies and then send them all straight to the heart of the imperium". She has gone further
+in private: "I've considered quarantining the entire campus. If this spreads to one more patient, that could still
+happen."
+
+**The dinner.** Marlowe closes the working part of the evening and Beckford apologises for talking shop. Isla makes him
+admit he is grateful she badgered him into coming, and Jessica extracts the commandant's assurance that she will "still
+be cut in on all reports as the head of the princess's security detail". Marlowe asks Isla whether an imperial wedding
+is coming before her residency ends; Isla, in her first year, says there is "no way" they wait that long. Cassie points
+out that finishing medical school at twenty-two and still ending up with her brother suggests the brains and the
+judgement do not always travel together, and the table laughs.
+
+**The walk back.** Arc notices, in hindsight, how deliberately the conversation was steered away from the quarantined:
+Catalina's next gallery opening, the Emonstone cousins' childhood on **Proxima Virginis**, the Zurah silk scarves. On
+the path across campus Isla gives her account of the duel — "basically your father's excuse to thumb his nose at
+everyone who was dumb enough to line up with Senator Radecki", corrected by Cal to "Former Senator Radecki" — and
+warns Arc that the court will want to show him off: "They're going to eat you alive." She has leave arranged for Orion
+and may travel home with them. Her last request is to consult C'rise: the LeShaii have records going back many years,
+and may have met something like this before, even if C'rise does not know it — though Cassie warns that "There's a lot
+of LeShaii fleeing the front, right now. People are scattered across a hundred light years." Arc says C'rise would try,
+and that she has something else he wants ready: "A mech that can strike right at someone's mind", the Pulsar whose
+emotional wave forced the Snarl back.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Shadow life** | Gravity and the weak force only; "a step to the left" | `11-` §10 |
+| **The gravitic sensor** | Calibrated to microscopic fluctuations; from the *Honor* | `07-` §2 |
+| **The gravity weapon** | Cassie's proposal from the Culverins' generators | `07-` §2 |
+| **Brantly's mechanism** | Jessica's restatement of Arc's idea: inverted into shadow matter | `11-` §10 |
+| **The teaching ships** | The *Honor* and the *Ollie*, sensors kept current | `12-` §5 |
+| **The quarantine** | Considered; triggered by one more patient | `11-` §3, §10 |
+| **The rash** | Creeping toward their faces | `11-` §10 |
+| **The dinner party** | Beckford, Isla, Catalina, Cal, Sloane, Jessica | `22-` |
+| **The surname** | "Marlow" in this chapter only | `22-`, recorded as a split |
+
+**Matched already, and left alone.** Beckford as the specialist Isla brought in (`22-`, ch. 115); the infirmary, its
+six isolation rooms and the negative-pressure quarantine (`11-` §3, chs 110–111); C'rise's fourth mind (`11-` §10,
+ch. 111); the Jendai (`11-` §10, ch. 112); the Pulsar and the Snarl (`07-` §1, `species/leshii.md`, chs 100–112);
+Marlowe's *Revenant Wolf* (`07-` §2, ch. 80); Cal's Proxima Centauri and his admiral father (`22-`, ch. 48); Sloane's
+Emonstone cadet house (`22-`, ch. 60); Isla and Orion (`22-`, ch. 86); the silk scarves from Zurah (`22-`, ch. 85).
+
+**Open, filed where the docs keep them.** Whether shadow life explains the patients and the fourth mind (`11-` §10,
+carried, hypothesis only). What became of Daniel Brantly (`11-` §10, carried, updated). Whether Marlowe quarantines the
+campus (`11-` §10, new). What the *Ollie* is (`11-` §10, new). What Milla caught (`11-` §10, carried, updated).
+
+**Not added.** The author's note (the new Patreon subscribers, chapter 136 on Patreon, the Discord, the mech-stat link,
+the dinner-party note and the aching arm), the advertisement, the page furniture, and the dramatis personae's
+annotations — "Like all young officers, is occasionally visited by the good idea fairy", "Just shoot them with gravity
+waves! What could go wrong?", "Quietly has found a source for R&D summaries", "May have memorized ship blueprints.
+Allegedly.", "Showed up for a Star Trek casting session and ended up here instead.", "Telling embarrassing stories about
+her cousin", "Still has half a mind to evacuate Cassie", "Now has to share her infirmary", "Suitably embarrassed."
