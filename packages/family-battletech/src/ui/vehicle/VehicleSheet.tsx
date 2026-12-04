@@ -14,7 +14,7 @@ import { vehicleOfficialState } from "../../rules/vehicle/checks";
 import { vehicleCost } from "../../rules/vehicle/cost";
 import { omniLinkOf } from "../../rules/omni-core";
 import { spaceOfBase } from "../../rules/vehicle/omni";
-import { armorLocations, crewOf, engineRating, itemFacts, levelThreeOf, motiveRowOf, playMovement, rowOf, structurePoints, turretOptions, vehicleLocationName, vehicleTally } from "../../rules/vehicle/vehicle";
+import { armorLocations, armorTonsByType, crewOf, engineRating, itemFacts, levelThreeOf, patchworkActive, motiveRowOf, playMovement, rowOf, structurePoints, turretOptions, vehicleLocationName, vehicleTally } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { own } from "../../rules/walk";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
@@ -144,7 +144,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
     ["Cruising MP", String(move.cruise)],
     ["Flank MP", `${String(move.flank)}${move.boosted === undefined ? "" : ` (${String(move.boosted.flank)} boosted)`}`],
     ["Engine", `${own(ENGINE_TYPES.types, record.engine.type) ? (ENGINE_TYPES.types[record.engine.type]?.name ?? record.engine.type) : record.engine.type}${rating === null ? "" : `, rating ${String(rating)}`}`],
-    ["Armor", `${armorName}, ${String(record.armor.tons)} tons`],
+    ["Armor", patchworkActive(record) ? `Patchwork: ${Object.entries(armorTonsByType(record)).map(([type, t]) => `${own(ARMOR.types, type) ? (ARMOR.types[type]?.name ?? type) : type} ${String(t ?? 0)} tons`).join(", ")}` : `${armorName}, ${String(record.armor.tons)} tons`],
     ["Structure", `${String(structurePoints(record))} points a location`],
     ["Heat sinks", String(sinks)],
     ["Crew", String(crewOf(record))],

@@ -12,7 +12,7 @@ import type { BookPage } from "../../data/vehicle";
 import { ammoBinPrice, perTonCost, priceOf, roundUpCents } from "../cost";
 import type { Catalog } from "../catalog";
 import { partInBook } from "./availability";
-import { amplifierTons, extraTurretTons, sponsonTons, engineRating, freeHeatSinks, isFusion, itemFacts, liftTons, motiveRowOf, rowOf, structureTons, controlTons, turretTons } from "./vehicle";
+import { amplifierTons, armorTonsByType, extraTurretTons, patchworkActive, sponsonTons, engineRating, freeHeatSinks, isFusion, itemFacts, liftTons, motiveRowOf, rowOf, structureTons, controlTons, turretTons } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 import { own } from "../walk";
 
@@ -62,11 +62,16 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
   const paid = Math.max(0, record.heatSinks.count - (isFusion(record.engine.type) ? freeHeatSinks(record) : 0));
   if (paid > 0) add("Heat sinks", VEHICLE_COST.heatSinkEach * paid, `${money(VEHICLE_COST.heatSinkEach)} x ${String(paid)}`);
   // The advanced armor types are priced per ton as the 'Mech table prices them (TO:AUE p. 217, IO:AE p. 215).
-  const armorEach = own(VEHICLE_COST.armorPerTon, record.armor.type) ? VEHICLE_COST.armorPerTon[record.armor.type] : own(ARMOR_COST.rows, record.armor.type)?.perTon;
-  if (record.armor.tons > 0) {
-    if (edition && !partInBook("armor", record.armor.type, record)) unpriced.push({ name: `${record.armor.type} armor`, why: `${edition.book.book} does not list it` });
-    else if (armorEach === undefined) unpriced.push({ name: `${record.armor.type} armor`, why: "the cost table has no such armor" });
-    else add("Armor", armorEach * record.armor.tons, `${money(armorEach)} x ${String(record.armor.tons)} t`);
+  // Patchwork armor is priced by location: each type's tons at that type's price (Maximum Tech p. 75; the weight is worked per location, `armorTonsByType`).
+  const patchy = patchworkActive(record);
+  for (const [type, typeTons] of Object.entries(armorTonsByType(record))) {
+    const armorEach = own(VEHICLE_COST.armorPerTon, type) ? VEHICLE_COST.armorPerTon[type] : own(ARMOR_COST.rows, type)?.perTon;
+    if (typeTons === null) unpriced.push({ name: `${type} armor`, why: "its weight is not known" });
+    else if (typeTons > 0) {
+      if (edition && !partInBook("armor", type, record)) unpriced.push({ name: `${type} armor`, why: `${edition.book.book} does not list it` });
+      else if (armorEach === undefined) unpriced.push({ name: `${type} armor`, why: "the cost table has no such armor" });
+      else add(patchy ? `Armor (${type})` : "Armor", armorEach * typeTons, `${money(armorEach)} x ${String(typeTons)} t`);
+    }
   }
   const turret = turretTons(record, catalog);
   if (turret > 0) add("Turret", VEHICLE_COST.turretPerTon * turret, `${money(VEHICLE_COST.turretPerTon)} x ${String(turret)} t`);
