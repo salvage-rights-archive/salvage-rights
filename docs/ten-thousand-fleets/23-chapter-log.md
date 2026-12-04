@@ -6671,6 +6671,91 @@ be in the thick of things.", "Impromptu briefing, commence!", "Source of intel!"
 capacity to get into trouble - not truly.", "Our favorite Vidako-based reporter! Managed not to go down with the
 Radeckis.", "On deck.", "Shooting Arc down :)", "Not at all eager to do some risky flying!", and "Talking head."
 
+## Chapter 124 — Mount Tlāloqueh
+
+10 October 2848, the jungle southeast of San Teodoro and then the foothills and mountains. Badger Squad reaches the
+imperial guard camp on a creek, and the chapter's first news is about Jessica: an encrypted transmission from Lynn
+Clarke at Our Lady of Mercy reports a fractured skull and a concussion, stable, and Clarke there with a sprained
+ankle after pulling rank to get even that much. Cassie dissociates; Lyra detects "oscillations in your posteromedial
+cortex" and names it, and Cassie breathes the way C'rise taught her.
+
+**The camp.** Eshika Kana meets them in a black skinsuit meant to go under powered armour, braid, flechette pistol on
+her hip, with a dozen guards around the tents: two sentries, a drone controller in a camp chair, a woman with freckles
+and a headset at a tablet. The camp sits on a creek upstream of the estuaries to avoid the zombie flies, with a grav-
+truck, half a dozen netted tents, a fire pit dug days before, and an inner perimeter of interlocked fencing whose
+automated stakes drill into the earth — enough, Cassie thinks, to discourage a tree cat, "maybe. Certainly not a
+cornibus." Nearly a dozen people have been brought to Our Lady of Mercy from the wrecked infirmary; the last came
+out of the second subbasement forty minutes ago.
+
+**The flashback.** July, just under a month before the academy: the Maldives, wet sand after a monsoon shower, and
+Wik Void Skimmer walking Jessica Morrow down the paved path in a black suit and dress shoes entirely unsuited to the
+weather. Cassie, in a blue bikini and sunglasses, asks whether anyone will believe she is eighteen; Wik answers that
+she is only four years older and that most people "see what they expect to see." Jessica is a University of Tarsus
+criminology graduate accepted into the imperial guard, has spent two months training to be unobtrusive, and is
+committing to a decade — four years at the academy and a first tour — including neural lace. Her reason is family
+tradition: parents who met in fleet, an older brother in the marines, a grandfather and great-uncle who fought the
+Singularity, great-uncle Billy killed at Hyperborea and buried in an empty casket. "It's where I can do the most
+good," she says; keeping a princess alive could keep millions safe. Cassie tells her she never intends to become
+empress. Jessica did not bring a bathing suit.
+
+**The orders.** Marlowe comes through the guard's comm watch: the satellites lost the stolen mechs heading for the
+mountains west of the city, the academy is still digging machines out of the wreckage, and a second squad will follow
+when one is ready. Until then Badger Squad is her eyes: "I need eyes on Vogel and those two stolen mechs," follow
+the trail, do not engage, keep the Culverin back, pull back far enough to report — and if they "so much as sneeze in
+your direction," return fire. Cassie promises to move in thirty minutes and takes forty-five, topping all four
+machines to full batteries and Lady Ren and both Outriders to full thruster fuel from the guard's truck, with rations
+and water in the cockpits and half a dozen guards riding in the back of the grav-truck.
+
+**The pursuit.** Karisa plots a route that will not bog the truck; Rain and Karisa go ahead as scouts with hourly
+calls, and Cassie escorts the Culverin and the grav-truck. By noon the scouts reach the last known position — torn
+ground and broken branches enough to follow for now — and the squad camps at the edge of the foothills that night.
+Over the tablet, Karisa has Cassie add a topographical layer, and the winding trail becomes a line around ravines and
+up to the highest named point on it: **Mount Tlāloqueh**, three thousand metres, the highest in the local range.
+Cassie's reading is that the elevation gives the stolen machines a view, the best sensor range they can get and a
+better chance of a comm signal; Eshika asks whether they are contacting a dissident cell or infiltrators, and Cassie
+says she does not know enough to guess. Rain is sent back toward the city to raise a signal and call it in. She is
+not back by dawn, and the squad moves anyway: Karisa leads up the mountain, Ana escorts the supplies with orders to
+"bring the thunder" if an artillery strike is called, and Cassie follows at best speed.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Jessica's condition** | Fractured skull and concussion, stable at Our Lady of Mercy | `22-`, `11-` §3 |
+| **Lynn Clarke** | Encrypted transmission; sprained ankle; pulled rank to learn that much | `22-`, `11-` §3 |
+| **The guard camp** | Creek upstream of the estuaries; a dozen guards; netted tents and fencing | `12-` §4, `11-` §3 |
+| **Jessica's recruitment** | Maldives, July; Tarsus criminology; neural lace; a decade of service | `22-`, `11-` §3 |
+| **Wik Void Skimmer** | The introduction, the Panama hat, "most people see what they expect to see" | `22-` |
+| **Marlowe's orders** | Follow the stolen Tyros, do not engage, keep the Culverin back | `12-` §3 |
+| **The resupply** | Full batteries and fuel from the guard's grav-truck in forty-five minutes | `12-` §3 |
+| **The pursuit** | Karisa and Rain ahead, Cassie with the Culverin and truck, hourly calls | `12-` §3, `22-` |
+| **Mount Tlāloqueh** | Three thousand metres, highest in the local range, inferred destination | `11-` §3, `06-` §3 |
+| **Vogel named** | "Vogel and those two stolen mechs"; Cassie means to stop her contacting anyone | `22-`, `11-` §10 |
+| **The direction split** | Camp southeast of the city; Marlowe puts the heading west of it | `11-` §3, this entry |
+| **Lyra and dissociation** | Posteromedial cortex oscillations, named and talked down | `19-` |
+| **The skinsuit and pistol** | Eshika's black underlayer and flechette pistol | `07-` §1 |
+
+**Matched already, and left alone.** Badger Squad's composition and Cassie's command (`12-` §3, `22-`, ch. 122);
+Eshika's pre-positioned grav-truck, supplies and override (`12-` §4, `22-`, ch. 122); Our Lady of Mercy as the
+city end of the medical chain (`11-` §3, chs. 104, 122); Jessica's contingency file and the guard's arrangements
+(`22-`, ch. 122); Marlowe as commandant and Libby acting in her absence (`22-`, `12-`, ch. 122); the imperial guard's
+composition and authority (`12-`, chs. 98, 111, 121, 122); the Aachen Bionics exosuit and Aegis (`07-` §1, `19-`,
+ch. 121); neural lace as the guard's price of entry (`19-`, ch. 92); the Culverin's slowness and anchors (`07-` §2,
+`12-` §3, ch. 122); tree cats, zombie flies and the estuaries (`13-`, chs. 7, 39, 70); the two Outriders in
+Cassie's squad (`12-` §3, ch. 122).
+
+**Open, filed where the docs keep them.** What Vogel wants at Mount Tlāloqueh and who she is trying to contact
+(`11-` §10, new); whether Jessica recovers, and what became of Doctor Seung and Chief Jastrow (`11-` §10,
+advanced); Vogel's identification as the third escapee is already settled by ch. 123, and ch. 124's orders name her again. The full carried list is in
+`21-canon-audit.md` §100.
+
+**Not added.** The author's note (welcome to Patreon subscribers bradley foster and Jason Klein, Ten Thousand Fleets
+up to chapter 144 on Patreon, the Discord, the mech-stat link, election day and the note that this chapter's flashback
+was a deliberate change of pace), the advertisement for *Time Loop Saves Lives*, the page furniture, and the dramatis
+personae's annotations — "Asserting authority. AI: Lyra", "Using the tools she has available to her. AI:
+Amarok", "Enjoys being given a job to do.", "Bearer of updates!", "Had not, in fact, brought a bathing suit.",
+"Noticing patterns.", "Messenger. AI: Whisper", "Very fashionable in his human hat."
+
 ## Chapter 126 — Insertion
 
 11 October 2848, Pinnacle Station over Vidako and then the drop toward the mountain. The morning of Commandant

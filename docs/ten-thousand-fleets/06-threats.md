@@ -199,7 +199,7 @@ trying to rescue".
 
 ## 3. The entity under Mount Tlāloqueh
 
-The story's horror, and the one enemy that cannot be fought with guns.
+The story's horror, and the one enemy that cannot be fought with guns. Ch. 124 is where the name enters the pursuit: **Mount Tlāloqueh**, three thousand metres and the highest point in the local range, is the destination Cassie infers for Vogel and the two stolen Tyros; the chapter puts no entity on the page.
 
 - It is **old** — the mind C'rise touches feels like a teacher, steady and experienced, not a beast (ch. 130).
 - It has **gravity technology** far beyond the Imperium's, enough to hold a mech off the ground and drop it
