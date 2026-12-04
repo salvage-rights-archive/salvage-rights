@@ -135,6 +135,10 @@ Discord text, not story prose.
 | 11 September | Quad 'Mechs: "there's a lot to be said for quad mechs… I think it would be fun to have one at some point" | `12-` |
 | 21 September | He should adjust Milla's line and may need to state total marine numbers; "recruiting an additional half a million marines" implies several million already in service | Recorded here only |
 
+**Ace designation, reported 4 December 2026.** The author's Discord answer defines an ace as **five confirmed
+enemy 'Mech kills**. The capture uses the title but never states the threshold; the definition is wired into
+`07-` §10 and `21-` §69.
+
 **Not treated as setting:** the writing-process posts (Patreon lead, chapter schedules, naming worries, reader
 replies), the personal posts, and the design suggestions from readers in the separate `Mech Designs` thread.
 

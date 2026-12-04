@@ -7411,3 +7411,59 @@ dramatis personae's annotations — "Could have a fish mech!", "Not a fan of hos
 :shudder:", "Needed a hug.", "Herding mechs.", "Alive! Feeling a bit down, but will indeed return with next volume
 :)", "Mourning a friend.", "Surprise hugs!", "FOMO.", "Crab Thief.", "Helping out.", "Has a particular weakness for
 massive outpourings of grief.", and "Occasionally utters words of surprising wisdom."
+
+## Chapter 133 — The Spur Wing
+
+**Academy Hill, 14 October.** More than half the students have already left Vidako by the time Marlowe calls the
+academy to assembly on Wednesday morning. The core-world ships went first — Sloane to Proxima Virginis, Ana Va'ai to
+Proxima Centauri — then ships for Morena, Teegarden's Star and Karelia; the outworlders, the Zuran cadets among them,
+are still waiting. Arc's suitcase is packed for Terra, but he lines up on the wet black grass instead.
+
+**The medal.** Libby, Kekoa and Goddard stand with Marlowe as she calls Red Crest, Cassie, Arc and C'rise forward.
+Libby reads the citation: on **21 August 2848**, as a squad in the jungle outside San Teodoro, they tracked the missing
+civilian expedition into the **Snarl**, fought a colony of **death root** and brought the scientists and their vehicles
+out alive. Marlowe, authorized by the admiralty, presents the **bronze pulsar** in the Imperium's name; Red Crest, who
+commanded that day, goes first. Marlowe promises another ceremony in January for those who carried the academy through
+the assault.
+
+**The departure.** A Saker takes them to Pinnacle Station with Beckford, Emonstone, Natalie, Bill Tremblay and Diane
+Jensen; Kana has sent two agents to bring **Jessica** and **Lynn Clarke** from Our Lady of Mercy. Jessica is in a
+wheelchair, her scalp covered by blonde fuzz that leaves the silver tracery visible; Lynn has a sprained ankle. At the
+spaceport the cameras find them, and the imperial guards close ranks. At gate B-24, four marines with flechette rifles
+stand around **Monica Yarborough**, unchanged in her charcoal suit and severe bun.
+
+**The *Spur Wing*.** The courier is tiny beside the *Proximan Princess*. Cassie and Arc are given the captain's
+quarters; Marlowe gets a stateroom; the tech crew gets bunks. Yarborough explains that the head of Cassie's security
+detail raised questions on **27 September**, that the *Spur Wing* was prepped within twenty-four hours once the alien
+theory was credible, and that she decided to take all the key players back for a briefing with the **director of
+intelligence**. She offers Cassie about forty-eight hours of recovery at Auctoritas and asks whether Arc needs a guest
+room; Cassie says he will stay with her. The ship detaches from Pinnacle and heads for Terra.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The bronze pulsar** | Red Crest, Cassie, Arc and C'rise; citation for the 21 August Snarl rescue | `11-`; `22-` |
+| **The departures** | More than half the students gone; core worlds first; outworlders wait | `11-`; `22-` |
+| **The *Spur Wing*** | Imperial Intelligence courier; captain's quarters; four mechs | `11-`; `22-` |
+| **Yarborough** | At gate B-24; 27 September report; 48 hours; director's briefing | `11-`; `22-` |
+| **Jessica and Lynn** | Wheelchair, shaved scalp, sprained ankle; both on the flight | `11-`; `22-` |
+| **The retrovirus** | Isla returns Arc's case from infirmary cold storage | `22-` |
+| **The four mechs** | Natalie, Bill and Diane along to make Lady Ren, the Kestrel, the Revenant Wolf and the Pulsar fit | `22-` |
+| **The ace definition** | Five confirmed enemy 'Mech kills, from the author's Discord answer | `07-`; `21-` |
+
+**Matched already, and left alone.** Pinnacle Station and the space elevator (`11-`, chs 92, 131); Jessica's fractured
+skull (`11-`, ch. 124); Yarborough (`22-`, chs 69, 73–74); the retrovirus (`22-`, ch. 88); the four machines (`12-`,
+chs 108, 131); the January return (`11-`, ch. 131); the black spade as an ace's mark (`07-`, chs 79, 80, 93; the
+five-kill definition is external).
+
+**Open, filed where the docs keep them.** Who captains the *Spur Wing*, and whether Cassie's family meets her at
+Auctoritas (`11-` §10, narrowed)? The full extent of Jessica's and Jastrow's injuries (`11-` §10; `22-`, advanced)?
+Whether Lynn Clarke becomes Cassie's fourth (`12-` §8, advanced)? What Imperial Intelligence wants and who Wik is
+(`11-` §10, advanced)? What the remote work means for qualifications (`11-` §10; `12-` §8, advanced)?
+
+**Not added.** The author's note (Patreon chapter 153, twenty chapters ahead, the Discord, the mech-stat link, the close
+of volume three and the start of volume four), the advertisement, the reading-progress prompt, and the dramatis
+personae's annotations — "About to meet the family!", "Having a sleepover!", "This kind of thing is much more
+pleasant.", "100% chose not to go get an irritable Jessica herself.", "Survived in one piece!", "Designated loud-guy and
+box-carrier.", "No one's really surprised to see you here, are they?", and "Dragged along for the voyage!"
