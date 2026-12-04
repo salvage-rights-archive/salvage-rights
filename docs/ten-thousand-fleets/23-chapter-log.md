@@ -7334,3 +7334,80 @@ thoughts on expanding the mech program, at the beginning of this chapter.", "Usi
 "Already planning her mid-season upgrades.", "Must institute the bane of all educators - remote schooling.
 :shudder:", "Does not understand freedom of the press. At all.", "100% laughing, and doesn't even feel bad about
 it.", "Not a swimmer.", and "As Vee said, stuffed entirely full of sh*t. It's a living!"
+
+## Chapter 132 — Vigil
+
+**Our Lady of Mercy, 12 October.** Cassie goes to Jessica's room with Arc, nervous in a way she is not
+used to in hospitals: her public visits have always been planned, performative, and easy to walk away from. Jessica
+is propped in bed, her head bandaged, fumbling with the controls because the bed cannot interface with neural lace.
+She has a headache, blurry vision, vertigo, nausea and uncharacteristic crying, and calls it "classic concussion
+symptoms" on top of the **fractured skull** at the back of her head. She asks whether they killed the thing; Cassie
+says C'rise did, and Arc adds the peak, the cornibus and the stolen Tyros. Jessica apologises for failing Cassie;
+Cassie refuses it and says she will tell her father what Jessica's investigation did.
+
+**The transfer.** Jessica says Eshika has told her Cassie is being shipped back to Terra in a couple of days.
+Cassie says it is as soon as a ship gets here, and there will be a memorial first. Jessica declares she will go with
+her, and threatens to have Kana and a crew of guards extract her at gunpoint if the hospital will not release her.
+Cassie says she will ask for a **patient transfer to Auctoritas** instead. Jessica falls asleep before they leave.
+
+**The run and the hangars.** Cassie and Arc leave under a **borrowed bedsheet**, running from the elevator to the
+helipad past the cameras and drones; the guards have brought fresh uniforms from Tycho Hall. At the academy, half
+the hangar bays are in some state of collapse under yellow caution tape. Kana has **Lady Ren** and Arc's **Kestrel**
+in intact hangars with their tech crews. Arc's **Janissary** is buried under twenty tons of concrete, roofing and
+beams, a gantry took half its sensors, and it might be functional by January. The Kestrel is being pumped out and
+scrubbed of lake-weed and mud. Kana wants to take it, the Revenant Wolf and the Pulsar on the courier ship, with
+Marlowe's approval, and lists the dangers: the Na'xir front, pirate attacks, the alien beacon, and the Singularity.
+
+**Dinner.** Pika has made it back to his usual place now that the elevator is running, and barely touches his food;
+he wishes he had done more in the fight. Cassie points out that she spent the end of it unconscious while C'rise
+killed the thing. Rain says the important thing is that they all survived, then steals a piece of crab from Pika's
+plate until he starts eating. Arc tells Pika that a Leviathan will not always be in the same fight; Vee says some of
+them will be in orbit and some on the ground, and that no one expects Rain's Outrider to claw up a warship. Pika
+grumbles that the semester is shot after less than two months back.
+
+**The memorial.** Cadets walk to the centre of campus under Chel and silver clouds. Natalie, Dan Moore, Bill and
+Diane join Cassie's group; Bill and Diane are holding hands. Natalie says **Delroy Watson** is dead, found about ten
+hours after the attack while crews cleared a hangar to reach a Janissary, and that at least a dozen people were flown
+to hospital; Diane puts the injured at **nineteen at last count**. The green before Montalban Hall is lit by
+hundreds of candles. Ruth DeVault gives Cassie one; Neil DeVault hugs Arc and then Cassie. Kekoa and Goddard stand
+together; Libby is beside **Chief Jastrow**, his left sleeve pinned back, his face pale and bruised.
+
+**The eulogy.** Marlowe speaks on crutches, with Townshend on one side and Catalina on the other. She names
+**Delroy Watson**, killed in a collapsing hangar; **Doctor Nara Seung**, who treated the cadets; and **Technician
+Third Class Aviz**, killed in the infirmary collapse. She asks the crowd to remember them in their prayers, whatever
+their faith, and leads a moment of silence. C'rise, standing with her friends, feels the grief as "a great pool of
+deep, dark water" and leans into Cassie to stay.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Jessica's room** | Fractured skull, headache, blurry vision, vertigo, nausea; she insists on Terra | `11-`; `22-` |
+| **The transfer** | Cassie plans a patient transfer to Auctoritas; Jessica threatens an armed extraction | `11-`; `22-` |
+| **The hospital run** | Bedsheet, drones, fresh uniforms, damaged hangars | `11-`; `22-` |
+| **Arc's machines** | Lady Ren and the Kestrel intact; Janissary buried; Kestrel being cleaned | `22-` |
+| **Kana's warning** | Na'xir front, pirates, the beacon and the Singularity | `11-`; `22-` |
+| **Dinner** | Pika's FOMO, Rain steals crab, Vee on separate fights | `22-` |
+| **Delroy Watson** | Killed in the hangar collapse, found ten hours later | `11-`; `22-` |
+| **The casualties** | At least a dozen hospitalized; Diane says nineteen injured at last count | `11-`; `22-` |
+| **The eulogy** | Watson, Seung and Aviz named; Marlowe on crutches; moment of silence | `22-` |
+| **C'rise at the memorial** | Grief as a deep, dark pool; she leans on Cassie | `22-` |
+
+**Matched already, and left alone.** Our Lady of Mercy as the hospital (`11-`, chs 104, 122, 124, 131); the Kestrel
+and Janissary as academy machines (`12-`, chs 37, 108); Marlowe's broken leg and crutches (`22-`, chs 123, 125, 131);
+the academy term already ended (`12-` §8, ch. 131); Seung's death (`22-`, ch. 128); the memorial's location is new but
+the campus geography is established.
+
+**Open, filed where the docs keep them.** What happened to Charlotte Sixkiller, the last of the five named survivors
+(`11-` §10, narrowed)? How badly are Jessica Morrow and Chief Jastrow hurt, and will Jessica be fit to travel (`11-`
+§10; `22-`, advanced)? Can Milla's and Lucy's minds be freed (`11-` §10, carried)? Which account of K2-155d's end is
+right (`11-` §2 and §10, carried)? Did the beacon's signal reach anyone (`06-` §3, carried)? What does Imperial
+Intelligence want at Auctoritas, and who is Wik (`11-` §10, carried)? What does the early semester and remote work
+mean for qualifications (`11-` §10; `12-` §8, carried)?
+
+**Not added.** The author's note (Patreon chapter 152, twenty chapters ahead, the Discord, the mech-stat link, the
+close of volume three, volume four, and the Barnes & Noble signing moved to the new year), the advertisement, and the
+dramatis personae's annotations — "Could have a fish mech!", "Not a fan of hospitals.", "Stuck giving the euology.
+:shudder:", "Needed a hug.", "Herding mechs.", "Alive! Feeling a bit down, but will indeed return with next volume
+:)", "Mourning a friend.", "Surprise hugs!", "FOMO.", "Crab Thief.", "Helping out.", "Has a particular weakness for
+massive outpourings of grief.", and "Occasionally utters words of surprising wisdom."
