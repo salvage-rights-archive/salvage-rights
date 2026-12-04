@@ -2,7 +2,7 @@
 // differ; every figure it shares is read from the base and every cite is mapped to the page of its own book. Pure functions over plain data: nothing here reads the catalog or a ruleset at run time.
 import type { RulesLevel } from "./chassis";
 import type { EditionRules } from "./master-rules";
-import type { ListedBy } from "./rulesets";
+import type { ListedBy, Ruleset } from "./rulesets";
 
 export type DeepPartial<T> = { [K in keyof T]?: NonNullable<T[K]> extends readonly unknown[] ? T[K] : NonNullable<T[K]> extends object ? DeepPartial<NonNullable<T[K]>> : T[K] };
 
@@ -226,4 +226,39 @@ export function repeatsBase(base: EditionRules, patch: DeepPartial<EditionRules>
   };
   visit(base, patch as Plain, "");
   return found;
+}
+
+/** A ruleset declared against another: `base` is the ruleset of the edition `diff.base` names. Lists, rules, the ladder and the words of each level are derived from it; the base edition, the page map and the
+ * rest of the ruleset are carried. A level the new ladder lacks has no label or text; a text citing another book than the one of the base is an error. */
+export function deriveRuleset(base: Ruleset, diff: EditionDiff): Ruleset {
+  if (base.rules === undefined) throw new Error(`${diff.base}: the base has no rules to derive from`);
+  const baseBook = base.rules.book;
+  const levels = diff.ruleset?.levels === undefined ? [...base.levels] : [...diff.ruleset.levels];
+  const mapCite = (cite: { book: string; page: number }, what: string): { book: string; page: number } | undefined => {
+    if (cite.book !== baseBook) throw new Error(`${what}: cites ${cite.book}, not ${baseBook}; drop the level or give it a text of its own`);
+    const page = mapPage(diff.pages, cite.page, { key: what });
+    if (page === undefined) throw new Error(`${what}: base page ${String(cite.page)} has no page in the map of ${diff.book}`);
+    return page === "absent" ? undefined : { book: diff.book, page };
+  };
+  const levelText: NonNullable<Ruleset["levelText"]> = {};
+  for (const level of levels) {
+    const text = base.levelText?.[level];
+    const cite = text === undefined ? undefined : mapCite(text.cite, `levelText.${level}`);
+    if (text !== undefined && cite !== undefined) levelText[level] = { description: text.description, cite };
+  }
+  const levelLabels = Object.fromEntries(Object.entries(base.levelLabels ?? {}).filter(([level]) => levels.includes(level as RulesLevel)));
+  const listCite = base.listCite === undefined || base.listCite.book !== baseBook ? undefined : mapCite(base.listCite, "listCite");
+  return {
+    ...base,
+    edition: diff.edition,
+    base: diff.base,
+    pageMap: diff.pages,
+    levels,
+    levelLabels,
+    levelText,
+    listCite,
+    equipment: deriveList(base.equipment ?? new Map(), diff.equipment, diff, baseBook, "standard"),
+    parts: deriveList(base.parts ?? new Map(), diff.parts, diff, baseBook, "standard"),
+    rules: deriveRules(base.rules, diff),
+  };
 }

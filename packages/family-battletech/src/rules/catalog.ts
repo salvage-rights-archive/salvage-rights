@@ -5,11 +5,11 @@
 import { isStarLeagueTech } from "../data/chassis";
 import type { RulesLevel, Span } from "../data/chassis";
 import { AMMO_GROUPS, AMMO_OTHER_GROUP, EQUIPMENT_GROUPS, GROUP_ORDER, OTHER_GROUP } from "../data/equipment/groups";
-import { inGame, lendsStarLeague, reachesListed, rowOffered, rulesetOf } from "../data/rulesets";
+import { inGame, lendsStarLeague, lineage, onlyEditionsAllow, reachesListed, rowOffered, rulesetOf } from "../data/rulesets";
 import type { GameId } from "../data/rulesets";
 import type { UnitId } from "../data/units";
 import { DEFAULT_UNITS } from "../data/units";
-import { MASTER_RULES_REVISED_ROWS } from "../data/equipment/master-rules";
+import { ROW_CHANGES_BY_EDITION } from "../data/equipment/master-rules";
 import { SHEET_ALIASES, sheetNameVariants } from "../data/equipment/names";
 import { PHYSICAL_BV } from "../data/bv";
 import { FORMULAS, physicalDamage, resolveFormula } from "./formulas";
@@ -264,10 +264,14 @@ export type EditionChanges = Record<string, Record<string, EditionRowChange>>;
 
 /** The row as one edition sees it: its own values, that edition's overrides on top, the edition's own table of unit changes, then its game's overlay. */
 function seenIn(row: EquipmentRow, editionId: string, overlays: Overlays, changes: EditionChanges): EquipmentRow {
-  const override = row.editions && Object.hasOwn(row.editions, editionId) ? row.editions[editionId] : undefined;
+  // An edition declared against another reads the overrides and the table of unit changes of its base where it has none of its own.
+  const chain = lineage(editionId);
+  const overrideAt = row.editions === undefined ? undefined : chain.find((id) => Object.hasOwn(row.editions ?? {}, id));
+  const override = overrideAt === undefined ? undefined : row.editions?.[overrideAt];
   const overlay = overlays[rulesetOf(editionId).game];
   const ours = overlay && Object.hasOwn(overlay, row.id) ? overlay[row.id] : undefined;
-  const table = Object.hasOwn(changes, editionId) ? changes[editionId] : undefined;
+  const tableAt = chain.find((id) => Object.hasOwn(changes, id));
+  const table = tableAt === undefined ? undefined : changes[tableAt];
   const change = table && Object.hasOwn(table, row.id) ? table[row.id] : undefined;
   const changed: Partial<EquipmentRow> = {};
   if (change) {
@@ -360,7 +364,7 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}, cha
       for (const spelling of [name, ...sheetNameVariants(name)]) {
         const key = `${techBase}|${normalize(spelling)}`;
         const found = names.get(key) ?? aliases.get(key);
-        if (found && (found.onlyEditions === undefined || (editionId !== undefined && found.onlyEditions.includes(editionId)))) return found;
+        if (found && onlyEditionsAllow(found.onlyEditions, editionId)) return found;
       }
       return undefined;
     },
@@ -389,7 +393,7 @@ export function loadCatalog(): Promise<Catalog> {
       import("../data/equipment/gothic"),
       import("../data/equipment/maximum-tech"),
     ]);
-    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS]), { gothic: gothic.GOTHIC_OVERLAY }, { "master-rules-revised": { ...MASTER_RULES_REVISED_ROWS, ...maximumTech.MAXIMUM_TECH_REVISED_ROW_CHANGES } });
+    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
   })().catch((error: unknown) => {
     loading = undefined; // let a later call try again
     throw error;
