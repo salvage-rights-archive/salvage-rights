@@ -18,7 +18,7 @@ off — see §12. All modules are **on by default**.
 | Item | What the story says | Status | Chapter |
 | --- | --- | --- | --- |
 | BA-50 flechette rifle | Standard marine and Imperial Guard long arm; fires bursts; a sidearm-scale threat to unarmoured torso | statted as `flechette-rifle`; also the weapon cadets carry at the shoulder on punishment marches, in full uniform, round the centre of campus (ch. 79) | 55, 79, 133, 139 |
-| Imperial Guard exosuit | Full-body suit worn by the guard on ceremonial and close-protection duty | statted as `guard-exosuit` (kit) | 111, 121, 135 |
+| Imperial Guard exosuit | Full-body suit worn by the guard on ceremonial and close-protection duty Ch. 111 is the suit geared for a fight rather than a ceremony: **contoured braces** supporting the legs, arms and lower back, hooked into **powered systems** that move with a soldier's natural gait and magnify the strength the muscles bring to bear, with a **black helmet whose visor doubles as a computer screen**. The weapons carried with it on that duty are handguns and cut-down rifles "meant for use in tight quarters", not the cadets' full-length flechette rifles.| statted as `guard-exosuit` (kit) | 111, 121, 135 |
 | Laser rifle | Line-infantry and mech-scale rifle; Na'xir fliers carry a yellow version | statted as `light-laser` / `infantry-rifle` proxies | 56, 127, 130 |
 | Psionic rifle | LeShaii weapon using resonating crystals; the beam stuns sentients rather than burning armour | statted as `psi-rifle` | 112 |
 | Combat knife, bayonet | Fixed bayonets on Na'xir rifles; cadet blades in the duel | statted as `combat-knife` (AP 1, melee) | 55, 84 |

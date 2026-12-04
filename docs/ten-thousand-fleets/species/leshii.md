@@ -36,7 +36,10 @@ warfare, and refugee politics comes through them.
   peoples have had generations to share (ch. 117).
 - **No neural lace scars.** C'rise has no incisions on her scalp because the surgery has never been attempted on
   her people (ch. 27, 30). This is not a prohibition, just an unknown: nobody knows what lace would do to a
-  psychic brain.
+  psychic brain. Ch. 111 is C'rise's own reasoning, and it is not about the surgery's risk to her mind but
+  about what it might cut: she envies her friends the AI that will never leave them, and then remembers that
+  the imperial surgeons "are only starting to learn about her people", and that a blade or a machine might
+  sever her from the **Mentality** — "Her father was right: it wasn't worth the risk."
 - **Clothing.** Traditional robes appear at the refugee camp, mixed with donated human clothes (ch. 88). In private
   a LeShaii will build a nest of pillows and blankets on the floor rather than use a bed (ch. 131).
 

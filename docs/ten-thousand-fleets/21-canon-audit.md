@@ -4189,3 +4189,118 @@ rumour into a ward with an airlock, ending on C'rise feeling something on sub-le
 21. Can death root crush a sealed 'Mech — `06-` §8 (carried).
 
 22. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+## 87. Chapter 111 (The Ghost), checked
+
+**What the chapter adds.** The ward from the inside, and the answer to the question ch. 110 left in an elevator: there
+was a mind down there, it was not human, and it was gone by the time anyone went to look. It also closes the oldest
+open question in the Vogel thread — why she went back to K2-155d — with her own account rather than an inference, and
+it puts a name and a claim to the ghost: **Daniel Brantly**, dead ten years, whom she says "changed". Around that it
+deploys the Imperial Guard as a fighting unit for the first time, gives Cassie a code name, and makes the LeShaii
+language problem the chapter's own subject.
+
+**Where each claim sits.**
+
+1. **The four minds** (`11-` §10, narrowed; `22-`). Three patients known to Seung, four minds felt, three human and
+   one not, with C'rise unable to say whether it is Na'xir. The open item now asks what the mind was rather than
+   whether there was one.
+
+2. **Vogel's return trip** (`11-` §10, answered). Her account is quoted in full and set against Jessica's flat "dead
+   for a decade", with the motive recorded and the truth left open. `22-` carries the same material from her side.
+
+3. **Daniel Brantly** (`22-`; `11-` §10, new open). What she says of him, and the contradiction, kept side by side.
+   The cast row that already held him as the dead husband now holds the claim as well.
+
+4. **The guard** (`12-` §4; `07-` §1). The detail: exosuits with powered braces and visored helmets, handguns and
+   cut-down rifles, six down and four on the entrances, all of them women by the emperor's concession. The code-name
+   practice goes with the guard rather than with Cassie alone.
+
+5. **The corridor** (`11-` §3). Six rooms, the three patients' positions, the speakers and the double-layered
+   windows.
+
+6. **Milla's rash** (`11-` §10, updated). Spread up the side of her face in "strangely thin, geometric lines" that
+   read as fractals, with both cadets in a barely suppressed panic. Still no organism, still no diagnosis.
+
+7. **C'rise's lace** (`species/leshii.md` §2). Her own reason for refusing the surgery is not the risk to her mind
+   but the risk of being cut off from the **Mentality**, which no earlier chapter states.
+
+**What the sweep checked and corrected.**
+
+1. **The LeShaii, Alu'kan and Torean language material was already right.** `species/leshii.md` §6, `species/alukan.md`
+   and `species/torean.md` all cite ch. 111 from the first build, and the sweep checked each claim against the
+   chapter: *Vel'Va'Sin* for the quick idle thoughts, *Marath Va'Sin* for the slow deep ones, Ole'Alu's tides, fish
+   schools and returning echoes, and the Torean word for the grief of a home world no living Torean has seen. All
+   three stand unchanged; only the lace note needed adding.
+
+2. **A question is closed, and its replacement filed.** "Did Amity Vogel go back to K2-155d?" has been carried since
+   ch. 98 and was widened in ch. 105. Ch. 111 has her answer it, so the bullet now records the answer and stops
+   asking; "what became of Daniel Brantly" takes its place, because that is what is actually unresolved.
+
+3. **The three patients are not a miscount.** Seung says three patients; C'rise says four minds. The chapter is
+   explicit that the fourth is not a patient — and explicitly not "an animal that somehow got into the walls" — so the
+   docs record both counts and the difference between them rather than treating one as an error.
+
+4. **The guard detail's composition is a concession, not a rule.** The narrator says every guard in the elevator is a
+   woman because Cassie's father made that concession to her comfort. The docs record it as that, and do not turn it
+   into the Guard's establishment.
+
+5. **The code names are the guard's, and only Cassie's is given.** "Celestial" is hers; the chapter gives Arc none, and
+   the cast list's aside that he may one day have one is not adopted. The guards themselves are addressed as "agent",
+   which `12-` §4 now says.
+
+6. **Vogel's name is not resolved into Brantly or out of it.** Ch. 98's list had her as "Amity Vogel Brantly", ch. 105's
+   as "Doctor Amity Vogel, formerly Brantly", and her husband is "Daniel Brantly" throughout. Both names stay as the
+   capture gives them and are not merged.
+
+7. **The cast list's annotations are not record.** "Loves her ghost husband… Totally and completely sane", "In over
+   her head", "Running into language difficulties" and the rest are authorial asides; the prose's own evidence is what
+   the rows carry.
+
+8. **The ghost is not a diagnosis.** No document connects Vogel's account to Milla's rash or to the quarantine. The
+   chapter does not, and the temptation to make the mystery one mystery is exactly what the docs are for resisting.
+
+**Open, and where it now lives.**
+
+1. What the fourth mind on infirmary sub-level two was — `11-` §10 (carried, narrowed).
+
+2. What became of Daniel Brantly — `11-` §10 (new).
+
+3. What Milla Cieszyński caught, with the rash spreading across her face — `11-` §10 (carried, updated).
+
+4. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+5. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+6. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+7. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+8. Whether Cui Jia stays — `12-` §8 (carried, advanced).
+
+9. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+10. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+11. Whose navy fields a Riptide — `06-` §8 (carried).
+
+12. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+13. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+14. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+15. How many Culverin pilots exist — `07-` §9 (carried).
+
+16. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+17. Who flies Lady Ren, and for whom — `12-` §8 (carried).
+
+18. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+19. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+20. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+21. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+22. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
