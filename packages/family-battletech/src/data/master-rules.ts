@@ -86,6 +86,8 @@ export interface EditionVehicleLevelThree {
   /** The armor types of the Combined Armor Table (p. 75) a vehicle may wear besides the book's own; hardened armor has "-" for vehicle slots there, so it is not one. `ARMOR.types` ids. */
   armor: string[];
   armorPage: number;
+  /** Reinforced structure (p. 62): the structure weighs this many times the standard, and costs by that weight (p. 88). */
+  reinforced: { weight: number; page: number };
   /** The turret options (pp. 65-66): the motive types sponsons are for (tracked, wheeled and VTOL: structure bars the naval vessel and the hovercraft), and the one that has a chin turret. */
   turrets: { sponsonMotives: string[]; chinMotives: string[]; page: number; sponsonPage: number; chinPage: number; costPage: number; sponsonPerTon: number };
   /** The page that says a location holds one special item (p. 67). */
@@ -378,6 +380,7 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
       enginePage: 58,
       armor: ["light-ferro-fibrous", "heavy-ferro-fibrous", "laser-reflective", "laser-reflective-clan", "reactive", "reactive-clan"],
       armorPage: 75,
+      reinforced: { weight: 2, page: 62 },
       // A pair of sponsons is priced 4,000 a ton of the pair on the Expanded Vehicle Costs Table (p. 88).
       turrets: { sponsonMotives: ["tracked", "wheeled", "vtol"], chinMotives: ["vtol"], page: 65, sponsonPage: 66, chinPage: 66, costPage: 88, sponsonPerTon: 4_000 },
       occupancyPage: 67,

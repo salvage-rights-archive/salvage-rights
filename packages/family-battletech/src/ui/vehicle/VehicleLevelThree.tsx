@@ -39,13 +39,24 @@ export function vehicleLevelThreeChoices(record: VehicleRecord): { turrets: (typ
   };
 }
 
+/** Whether reinforced structure and patchwork armor are offered: the edition has the book, and the vehicle reaches the levels of the lists that hold them (or already uses them). */
+export function vehicleStructureChoices(record: VehicleRecord): { reinforced: boolean; patchwork: string[] } {
+  const book = levelThreeOf(record);
+  if (book === undefined) return { reinforced: false, patchwork: [] };
+  const ruleset = rulesetOf(record.editionId);
+  const reaches = (key: string) => reachesListed("part", key, ruleset, record.rulesLevel);
+  const armors = reaches("option:patchwork") ? book.armor.filter((a) => reaches(`armor:${a}`)) : [];
+  return { reinforced: record.levelThree?.reinforced === true || reaches("structure:reinforced"), patchwork: armors.length > 0 || record.levelThree?.patchwork !== undefined ? book.armor : [] };
+}
+
 export default function VehicleLevelThree({ record, onEdit, fixed = false }: { record: VehicleRecord; onEdit: VehicleOnEdit; fixed?: boolean }) {
   const { turrets, rotors } = vehicleLevelThreeChoices(record);
-  if (turrets.length === 0 && !rotors) return null;
+  const structure = vehicleStructureChoices(record);
+  if (turrets.length === 0 && !rotors && !structure.reinforced && structure.patchwork.length === 0) return null;
   const ruleset = rulesetOf(record.editionId);
   const held = turretOptions(record);
-  const cite = (option: string) => {
-    const by = listedLevel("part", `option:${option}`, ruleset);
+  const cite = (option: string, kind: "option" | "part" = "option") => {
+    const by = listedLevel("part", kind === "part" ? option : `option:${option}`, ruleset);
     return by === undefined ? "" : ` (${by.book}, p. ${String(by.page)})`;
   };
   const change = (edit: (l3: VehicleLevelThree) => void, field: string) =>
@@ -81,6 +92,49 @@ export default function VehicleLevelThree({ record, onEdit, fixed = false }: { r
             {`${c.label}${cite(c.option)}: ${c.note}`}
           </label>
         ))}
+        {structure.reinforced && (
+          <label className="bt-check bt-grid__wide" htmlFor="field-l3-reinforced">
+            <input
+              id="field-l3-reinforced"
+              type="checkbox"
+              checked={record.levelThree?.reinforced === true}
+              disabled={fixed}
+              onChange={(event) => {
+                const on = event.target.checked;
+                change((l3) => {
+                  if (on) l3.reinforced = true;
+                  else delete l3.reinforced;
+                }, "levelThree.reinforced");
+              }}
+            />
+            {`Reinforced structure${cite("structure:reinforced", "part")}: weighs twice the standard and takes twice the damage before it is destroyed.`}
+          </label>
+        )}
+        {structure.patchwork.length > 0 && (
+          <fieldset className="bt-grid__wide">
+            <legend>{`Patchwork armor, besides the vehicle's own${cite("patchwork")}: it loses the slots of the armor that needs most`}</legend>
+            {structure.patchwork.filter((a) => a !== record.armor.type).map((type) => (
+              <label key={type} className="bt-check" htmlFor={`field-l3-patch-${type}`}>
+                <input
+                  id={`field-l3-patch-${type}`}
+                  type="checkbox"
+                  checked={record.levelThree?.patchwork?.includes(type) === true}
+                  disabled={fixed}
+                  onChange={(event) => {
+                    const on = event.target.checked;
+                    change((l3) => {
+                      const next = (l3.patchwork ?? []).filter((t) => t !== type);
+                      if (on) next.push(type);
+                      if (next.length > 0) l3.patchwork = next;
+                      else delete l3.patchwork;
+                    }, "levelThree.patchwork");
+                  }}
+                />
+                {type}
+              </label>
+            ))}
+          </fieldset>
+        )}
         {rotors && (
           <SelectField
             id="field-rotors"

@@ -5,7 +5,8 @@ import { loadCatalog } from "../catalog";
 import type { Catalog } from "../catalog";
 import { vehicleBattleValue1, vehicleSpeedMP } from "./bv1";
 import { checkVehicle } from "./checks";
-import { armorLocations, newVehicleRecord, playMovement, sponsonTons } from "./vehicle";
+import { armorLocations, armorSlots, newVehicleRecord, playMovement, sponsonTons, structureTons } from "./vehicle";
+import { vehicleCost } from "./cost";
 import type { VehicleRecord } from "./vehicle";
 
 const MR = "master-rules-revised";
@@ -143,5 +144,31 @@ describe("the enhanced satellite uplink is carried by 'Mechs and vehicles (p. 59
   it("is a Mech's item still, and Clan technology may carry it as well", () => {
     expect(catalog.rowFor("enhanced-satellite-uplink-clan", MR)?.units).toEqual(expect.arrayContaining(["mech", "vehicle"]));
     expect(catalog.rowFor("variable-range-targeting-is", MR)?.units).toEqual(["mech"]);
+  });
+});
+
+describe("a vehicle's reinforced structure and patchwork armor (Maximum Tech pp. 62, 75, 88; review 9 T11)", () => {
+  const withThree = (levelThree: NonNullable<VehicleRecord["levelThree"]>, patch: Partial<VehicleRecord> = {}, level: VehicleRecord["rulesLevel"] = "experimental") => ({ ...vehicle("tracked", 3, [], { tons: 50, ...patch }, level), levelThree });
+  it("weighs a reinforced structure twice the standard (5 t becomes 10 t) and prices it by that weight, 10,000 a ton (p. 88)", () => {
+    expect(structureTons(withThree({}))).toBe(5);
+    expect(structureTons(withThree({ reinforced: true }))).toBe(10);
+    expect(vehicleCost(withThree({ reinforced: true }), catalog).lines.find((l) => l.label === "Internal structure")?.cost).toBe(100_000);
+    expect(vehicleCost(withThree({}), catalog).lines.find((l) => l.label === "Internal structure")?.cost).toBe(50_000);
+  });
+  it("is Level Three's: below it the structure weighs as standard and the level check names the option, citing p. 62", () => {
+    const low = withThree({ reinforced: true }, {}, "standard");
+    expect(structureTons(low)).toBe(5);
+    expect(checkVehicle(low, catalog).filter((f) => f.level === "error" && /needs Level Three/.test(f.message)).map((f) => f.cite)).toEqual([{ book: MAXIMUM, page: 62 }]);
+  });
+  it("takes the most item slots of any armor it wears for the whole vehicle: laser-reflective (1) with reactive (2) loses 2 (p. 75)", () => {
+    const one = withThree({}, { armor: { type: "laser-reflective", tons: 3, points: { f: 10, l: 10, r: 10, b: 10 } } });
+    const patchy = withThree({ patchwork: ["reactive"] }, { armor: { type: "laser-reflective", tons: 3, points: { f: 10, l: 10, r: 10, b: 10 } } });
+    expect([armorSlots(one), armorSlots(patchy)]).toEqual([1, 2]);
+  });
+  it("is Level Three's, lists each armor it uses, and asks Level Three of the option (p. 75)", () => {
+    const low = withThree({ patchwork: ["reactive"] }, { armor: { type: "laser-reflective", tons: 3, points: { f: 10, l: 10, r: 10, b: 10 } } }, "standard");
+    expect(checkVehicle(low, catalog).filter((f) => f.level === "error" && /needs Level Three/.test(f.message)).length).toBeGreaterThanOrEqual(2);
+    const bad = withThree({ patchwork: ["hardened"] });
+    expect(checkVehicle(bad, catalog).some((f) => f.level === "error" && /hardened|Hardened/.test(f.message))).toBe(true);
   });
 });

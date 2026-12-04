@@ -47,6 +47,15 @@ export function levelThreeFindings(record: VehicleRecord, catalog: Catalog): Fin
   }
   needs("This engine", `engine:${book.engines[record.engine.type]?.listedAs ?? record.engine.type}`, "part", { field: "engine" });
   needs("This armor", `armor:${record.armor.type}`, "part", { field: "armor.type" });
+  // Reinforced structure (p. 62) and patchwork armor (p. 75): options of Level Three, the patchwork's armors of the Combined Armor Table (a vehicle has no hardened armor there).
+  if (record.levelThree?.reinforced === true) needs("Reinforced structure", "structure:reinforced", "part", { field: "levelThree" });
+  if (record.levelThree?.patchwork !== undefined) {
+    needs("Patchwork armor", "option:patchwork", "part", { field: "levelThree" });
+    for (const type of record.levelThree.patchwork) {
+      if (!book.armor.includes(type)) say("error", `${type} armor is not one a vehicle may wear in a patchwork; the Combined Armor Table gives it no vehicle slots.`, book.armorPage, { field: "levelThree" });
+      else needs(`${type} armor`, `armor:${type}`, "part", { field: "levelThree" });
+    }
+  }
 
   // ---- Large engines are rated above 400 (p. 58) -------------------------------------------------------------------------------------------
   const engine = book.engines[record.engine.type];

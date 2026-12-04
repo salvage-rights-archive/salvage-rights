@@ -41,7 +41,7 @@ const byId = async (id: string) =>
     return found as HTMLInputElement;
   });
 const optionTexts = (select: HTMLElement) => [...(select as HTMLSelectElement).options].map((o) => o.text);
-const options = () => [...(screen.queryByRole("heading", { name: "Level Three construction options" })?.closest("section")?.querySelectorAll("input[type=checkbox]") ?? [])].map((box) => (box as HTMLInputElement).labels?.[0]?.textContent?.split(" (")[0] ?? "");
+const options = () => [...(screen.queryByRole("heading", { name: "Level Three construction options" })?.closest("section")?.querySelectorAll("input[type=checkbox]:not([id=field-l3-reinforced]):not([id^=field-l3-patch-])") ?? [])].map((box) => (box as HTMLInputElement).labels?.[0]?.textContent?.split(" (")[0] ?? "");
 
 describe("the Level Three options of a vehicle", () => {
   it("are not on a Level Two vehicle", async () => {
@@ -150,5 +150,24 @@ describe("an OmniVehicle's Level Three panel (review 9 T13)", () => {
     const { vehicleLevelThreeChoices } = await import("./VehicleLevelThree");
     const omni = unit({ turret: true, omni: { chassisId: "c", configurationId: "base", isBase: true, baseMountIds: [] } as never });
     expect(vehicleLevelThreeChoices(omni).turrets.map((t) => t.id)).toEqual(["second", "sponsons"]);
+  });
+});
+
+describe("reinforced structure and patchwork armor in the vehicle panel (review 9 T11)", () => {
+  it("offers them at Level Three, sets the record's choice, and shows nothing of them at Level Two", async () => {
+    const user = userEvent.setup();
+    await save(unit({ turret: true }));
+    openEditor("t1");
+    await byId("field-turret");
+    await user.click(await byId("field-l3-reinforced"));
+    await user.click(await byId("field-l3-patch-reactive"));
+    await waitFor(() => {
+      expect([(document.getElementById("field-l3-reinforced") as HTMLInputElement).checked, (document.getElementById("field-l3-patch-reactive") as HTMLInputElement).checked]).toEqual([true, true]);
+    });
+    cleanup();
+    await save(unit({ turret: true }, "standard"));
+    openEditor("t1");
+    await byId("field-turret");
+    expect(document.getElementById("field-l3-reinforced")).toBeNull();
   });
 });

@@ -72,6 +72,10 @@ export interface VehicleRecord {
 export interface VehicleLevelThree {
   turrets?: { second?: true; sponsons?: true; chin?: true };
   rotors?: "dual" | "co-axial";
+  /** Reinforced internal structure (Maximum Tech p. 62). */
+  reinforced?: true;
+  /** Patchwork armor (p. 75): the other armor types the vehicle wears in places besides its own `armor.type`; it loses the slots of the one that takes most. */
+  patchwork?: string[];
 }
 
 // ---- Locations ----------------------------------------------------------------------------------------------------------------
@@ -194,6 +198,11 @@ function levelThreeOfRecord(value: unknown): VehicleLevelThree | undefined {
     if (Object.keys(turrets).length > 0) out.turrets = turrets;
   }
   if (value.rotors === "dual" || value.rotors === "co-axial") out.rotors = value.rotors;
+  if (value.reinforced === true) out.reinforced = true;
+  if (Array.isArray(value.patchwork)) {
+    const types = value.patchwork.filter((t): t is string => typeof t === "string");
+    if (types.length > 0) out.patchwork = types;
+  }
   return Object.keys(out).length === 0 ? undefined : out;
 }
 
@@ -267,7 +276,12 @@ const levelThreeEngine = (record: Partial<Pick<VehicleRecord, "editionId">> & Pi
 export const motiveRowOf = (record: Pick<VehicleRecord, "motive">): MotiveRow | undefined => motiveOf(record.motive);
 
 /** Internal structure weight: a tenth of the tons, up to the half ton (TechManual p. 98). */
-export const structureTons = (record: Pick<VehicleRecord, "tons">): number => ceilHalf(record.tons * VEHICLE_RULES.structure.share);
+export const structureTons = (record: Pick<VehicleRecord, "tons"> & Partial<Pick<VehicleRecord, "editionId" | "rulesLevel" | "levelThree">>): number => {
+  // Reinforced structure weighs twice the standard (Maximum Tech p. 62), at Level Three.
+  const book = record.editionId === undefined ? undefined : levelThreeOf({ editionId: record.editionId });
+  const reinforced = book !== undefined && record.editionId !== undefined && record.levelThree?.reinforced === true && atLevelThree(rulesetOf(record.editionId), record.rulesLevel);
+  return ceilHalf(record.tons * VEHICLE_RULES.structure.share * (reinforced ? (book?.reinforced.weight ?? 1) : 1));
+};
 
 /** Structure points in each location, the turret and rotor included: a tenth of the tons, up to the whole point (p. 98). */
 export const structurePoints = (record: Pick<VehicleRecord, "tons">): number => Math.ceil(tidy(record.tons * VEHICLE_RULES.structure.share));
@@ -391,7 +405,11 @@ export const maxArmorPoints = (record: Pick<VehicleRecord, "tons">): number => M
 export const armorLimit = (record: Pick<VehicleRecord, "tons" | "editionId">): number | null => (vehicleRulesOf(record)?.armorCap === false ? null : maxArmorPoints(record));
 
 /** Slots the armor type costs; 0 for a type the table does not list. */
-export const armorSlots = (record: Pick<VehicleRecord, "armor">): number => VEHICLE_ARMOR.find((a) => a.id === record.armor.type)?.slots ?? 0;
+/** The item slots the armor takes; a patchwork vehicle takes those of the armor that needs the most for the whole vehicle (Maximum Tech p. 75). */
+export const armorSlots = (record: Pick<VehicleRecord, "armor"> & Partial<Pick<VehicleRecord, "editionId" | "rulesLevel" | "levelThree">>): number => {
+  const types = [record.armor.type, ...(record.editionId !== undefined && levelThreeOf({ editionId: record.editionId }) !== undefined && atLevelThree(rulesetOf(record.editionId), record.rulesLevel) ? (record.levelThree?.patchwork ?? []) : [])];
+  return Math.max(0, ...types.map((t) => VEHICLE_ARMOR.find((a) => a.id === t)?.slots ?? 0));
+};
 
 /** The points assigned to the locations the vehicle has. */
 export const assignedArmor = (record: Pick<VehicleRecord, "motive" | "turret" | "armor">): number => armorLocations(record).reduce((sum, loc) => sum + (record.armor.points[loc] ?? 0), 0);
