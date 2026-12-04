@@ -107,7 +107,11 @@ hundred.
 - **Collective trauma.** Enough traumatised LeShaii together can produce a psychic event that acts like a weapon —
   a nightmare born of a fleeing population that broke an invading army (ch. 117). It needs many LeShaii and a
   species that is already psychic (ch. 112). This is also why LeShaii refugees are dispersed across the Imperium
-  rather than housed together (ch. 88, 117). Ch. 88 is the demonstration: 20,000 survivors in a camp built for 12,000,
+  rather than housed together (ch. 88, 117). Ch. 117 is the event from the fleet's side: an **outlying Na'xir
+  hive on Bian** was lost in September 2848 because "all their soldiers went crazy and started committing
+  suicide", a nightmare born of fleeing LeShaii that broke on the swarm with "about as much devastation - and
+  as much subtlety - as a nuclear warhead". Whether that was one trained mind, a camp's worth of untrained ones,
+  or an accident of numbers is not stated. Ch. 88 is the demonstration: 20,000 survivors in a camp built for 12,000,
   and **gestalt night-terrors spreading for blocks in every direction**, because trauma slips the discipline LeShaii
   children are trained in from an early age — one child's nightmare can infect a dozen or two dozen sleepers. An'cet's
   word for the fix is the species' own: spread people out, into stability, family and counselling. The camp's children

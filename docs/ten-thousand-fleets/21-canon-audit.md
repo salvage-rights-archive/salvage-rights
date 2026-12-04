@@ -4616,3 +4616,116 @@ spells its own commandant's surname "Marlow" throughout.
 23. Whether Marlowe carries out the campus quarantine, and what would trigger it — `11-` §10 (new).
 
 24. What the *Ollie* is, and what her full name and class are — `11-` §10 (new).
+
+## 93. Chapter 117 (Into the Black), checked
+
+**What the chapter adds.** The testing season as a system rather than a single run: six sites, four hunters, a
+morning-of reveal, training loads and damage that nobody pretends is avoidable. It gives the war its first Na'xir
+defeat at LeShaii hands — an outlying hive on **Bian** destroyed by a psychic nightmare — states the constitutional
+limit that keeps a prince from superseding a duke, sends the zero-g cadets to Pinnacle Station for a week under
+**Lieutenant Goddard**, and confirms from outside the duel that **Marlowe beat Cassie** in the jungle.
+
+**Where each claim sits.**
+
+1. **The testing season** (`12-` §6, new row; `12-` §8, two open bullets updated). Sites, secrecy, four
+   hunters, training loads, Libby's fairness doctrine, and the two outstanding runs.
+
+2. **Hunter volunteers** (`12-` §3, Hunter Squad row). Qualified cadets may join the hunter squads for the rest of
+   the tests, under an upperclassman, for the same merits.
+
+3. **The hive on Bian** (`06-` §2, new paragraph; `11-` §1, Bian row; `species/leshii.md`). Libby's account
+   and Arc's, with the dispersal policy it explains.
+
+4. **In Loco Imperatoris** (`11-` §4). Cassie's "Explicitly not" and the reason for the exclusion, appended to a row
+   that had only chs 13 and 52.
+
+5. **The Pinnacle week** (`12-` §6, new row; `11-` §3, Pinnacle Station row; `22-`, Goddard and Arc). The
+   course, the instructor, the twenty-hundred lift, the Pulsar shipped ahead, and the station's gravity against Chel's
+   three-quarters.
+
+6. **The two runs** (`07-` §2, missile pods and claws; `22-`, Ana and Rain). Twenty-seven MIRVs and one hundred
+   and eight impacts; the decapitation before the computers scored it.
+
+7. **The Riptide** (`06-` §8, item 8). Cal Madine's "only carriers that pack a Riptide are under Alu'kan captains",
+   set against the *Galerius* carrying them at Bian (ch. 56).
+
+8. **The Honor's gravitic sensors** (`12-` §4, Honorius row). Marlowe's plan, Townshend's working lunch, and
+   C'rise's summons as the resident telepathy expert.
+
+9. **The duel's result** (`12-` §6, second Janissary test row). Ch. 117 says Marlowe "beat you out in the jungle".
+
+**What the sweep checked and corrected.**
+
+1. **The ch. 112 duel now has an outcome.** The row recorded the chapter stopping mid-duel; ch. 117 has Arc tease
+   Cassie about losing to Marlowe, so the result is recorded from the later chapter rather than left hanging.
+
+2. **Ch. 108's five hunters against ch. 117's four.** Ch. 117's narration says "four pilots required for each test",
+   which supports ch. 109's four-machine squad and leaves the earlier five unexplained. The open bullet now carries
+   the third data point; no reading is adopted.
+
+3. **The Riptide question has a split, not an answer.** `12-` §4 lists Riptides aboard Wai's flagship at Bian;
+   Cal Madine says only Alu'kan-captained carriers pack them. Both are recorded, and Cal's is marked as a cadet's
+   claim rather than doctrine.
+
+4. **Libby has two cast rows.** `22-` carries the instructor twice, under the same bolded name and with overlapping
+   material (lines 19 and 22). Merging them is a bigger edit than this chapter's pass, so it is noted here and left;
+   no text was changed in either row.
+
+5. **The claws row already cited ch. 117** from the initial build. The sweep verified the citation against the
+   capture — the phrase is "before the computers had scored an elimination" — and added the scene rather than
+   leaving the bare number.
+
+6. **The date holds.** The chapter is stamped 1 October 2848 and its own narrative runs across the last week of
+   September and the Sunday evening of the 1st; "last month" for the Bian hive is September 2848, and nothing in the
+   text dates it earlier. Recorded, not corrected.
+
+7. **No chapter piece of apparatus leaked into the body.** The Patreon and Discord blocks, the advertisement, and all
+   nine dramatis-personae annotations are listed in the log's **Not added.** paragraph.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth mind on infirmary sub-level two was — `11-` §10 (carried).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (new).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried; ch. 117's four-per-test added).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried; Culverin 366 added).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried; Cal's Alu'kan-carrier rule and the *Galerius* recorded).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
