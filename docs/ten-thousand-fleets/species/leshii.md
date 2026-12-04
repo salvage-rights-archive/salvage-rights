@@ -131,7 +131,7 @@ hundred.
 - **The Pulsar.** C'rise's machine: about four metres taller than a Tyro, digitigrade, hunched forward like a
   predatory bird (ch. 73). It is built for either the ground or zero-g track (ch. 105). Its cockpit screen is a
   slice of resonating crystal, its cushions are woven from pak'eth fur, and its interior light is redder than
-  humans prefer, close to Shaii'veth's scarlet sun (ch. 126).
+  humans prefer, close to Shaii'veth's scarlet sun (ch. 126). Ch. 126 counts **two hundred and thirty individual crystals** in the hull, each a point of power she reaches for as she connects, and gives the whole machine's hum as "like the change in pressure before an oncoming storm".
 - **Crystals in the hull.** Crystals embedded in the mech pulse with light when C'rise uses her abilities (ch. 100).
 - **A single machine.** A LeShaii pilot's problem is never choosing a mech for the mission; she will fly one
   machine whatever the track (ch. 105). That is a fleet logistics fact worth remembering: LeShaii pilots do not

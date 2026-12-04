@@ -5567,3 +5567,295 @@ the chapter contradicts it, and the cast row is unchanged on that point.
 33. Whether Commandant Marlowe and Doctor Emonstone are among the dead or injured — `11-` §10 (new).
 
 34. The callsigns of Badger Two and Three — `12-` §8 (new).
+
+## 99. Chapter 123 (The View From Above), checked
+
+**What the chapter adds.** The academy attack from outside the academy: the fleet's official timeline, the first
+footage of the three quarantined patients coming out of the rubble, and the confirmation that the third escapee is
+**Doctor Amity Vogel**. It also puts **Commander Kershaw** on the page as Pinnacle's commander, gives Marlowe a
+broken leg and her command back, and closes Arc out of the operation he wants — refused a place on C'rise's
+escort because he is not Kestrel-qualified. Two technical limits come with it: no personal grav devices, and a
+Kestrel's atmospheric flight priced at a speed floor and about five minutes of fuel.
+
+**Where each claim sits.**
+
+1. **The attack** (`11-` §3). 10:17 imperial standard time, the modified grav-sensor from the *ISS Honorius*,
+   Rear Admiral Townshend's approval, the wave out of the lowest subbasement, and the three patients floating out
+   of the rubble in hospital gowns with the rash to their temples.
+
+2. **The escape** (`11-` §3). Two Tyros with rifles, the gate at the end of the access road, every hangar within
+   reach shot up, the burning Janissary and the wrecked Saker, and the jungle.
+
+3. **Marlowe** (`22-`, and `11-` §10 part-answered). At the site, a broken leg treated there, checked for shock,
+   Libby in charge while the medics worked, command resumed.
+
+4. **Kershaw's briefing** (`11-` §3, `22-`). Two cadets AWOL, three targets, no other threat in-system, the closed
+   elevator, marines in the concourse, the unchanged patrol schedule, and one warning before a ship is grounded by
+   force.
+
+5. **The broadcast** (`22-`, Cuevas and Belval). The single municipal traffic camera, the slowed loop, no fire,
+   smoke or flash, and the retired commander ruling out missile, railgun and plasma accelerator.
+
+6. **Personal grav devices** (`07-` §2). None without a fairly large battery, and none for civilian use.
+
+7. **The Kestrel in atmosphere** (`07-` §2, `12-` §6). Vee's two-hundred-and-sixty-kilometre-an-hour floor against
+   Natalie's "like five minutes" of fuel and the gravity well.
+
+8. **C'rise** (`12-` §8, `22-`, `06-` §3). Townshend's question about hurting the mind, her "Maybe" and the need
+   to be on the surface, and the ghost she names to Arc at the briefing.
+
+9. **The cast** (`19-` §2, `22-`). Indira's AI Shiva, Nadarajah's line, Kershaw's naval-academy head, Goddard's
+   refusal, and the wing outside the mess.
+
+10. **The date** (`23-`, log). 9 October 2848, the morning after the attack.
+
+**What the sweep checked and corrected.**
+
+1. **The third escapee was still open after ch. 122.** `11-` §10 carried "who the third quarantine escapee is"
+   as new; ch. 123's footage names **Vogel** by showing her floating out with Dwyer and Cieszyński, and Kershaw's
+   briefing calls the fugitives three targets. The bullet is now marked settled and the fact sits in `11-` §3.
+
+2. **Marlowe's fate was carried as an open casualty question.** `11-` §10 asked whether Marlowe and Emonstone were
+   dead or injured; ch. 123 answers Marlowe — broken leg, treated on site, command resumed — and leaves Emonstone
+   unaccounted for. The bullet is rewritten to ask only after Emonstone, and Marlowe's injury goes into `22-`.
+
+3. **The infirmary row had only Libby's account.** `11-` §3 said the attack was "as Libby reports it" in ch. 122;
+   ch. 123 supplies the official time, the sensor's provenance and approval, the security footage and the escape
+   route. Appended to the same row, not written over the earlier account.
+
+4. **Pinnacle's row had no briefing room.** `11-` §3 described the station's mess and chain of command but not the
+   all-cadets address. Ch. 123's briefing, the scrounged flatscreen and the standing orders are added, and
+   Kershaw's row in `22-` gets the same scene rather than a second entry.
+
+5. **Cuevas was filed only as the Chel reporter.** `22-`'s row covered chs 81 and 98; ch. 123 puts her back on
+   Vidako covering the bombing, and **Belval** had no row at all. Cuevas is extended and Belval is added.
+
+6. **Nadarajah had no row despite four chapters of appearances.** He is named in Hunter Squad, the qualification's
+   verdict and Screamer Wing, and ch. 123 gives him a speaking line. A row is added, with the class split — third
+   class in ch. 91, second in ch. 110, "the third year" in ch. 119, and the ch. 123 cast list saying third — kept
+   open rather than resolved.
+
+7. **Indira's AI was unnamed.** The AI document's first-boot section named Iceni but not Shiva, though ch. 123 has
+   Shiva carrying the text link to the academy. Added to `19-` §2 and to Indira's row.
+
+8. **The entity's threat entry stopped at ch. 121.** `06-` §3 recorded the grav sensor and the wave but not the
+   fleet's public account; ch. 123 adds the official attribution and the absence of any matching weapon.
+
+9. **The Kestrel's atmosphere limit was unrecorded.** No doc gave a speed floor or an endurance for atmospheric
+   flight; Vee's figure and Natalie's objection are added to `07-` §2 as the pilots' exchange, not as a rule, and
+   `12-` §6 points at it from the course.
+
+10. **No contradiction in the patrol arithmetic.** Kershaw's "full squad on patrol" and "at least four fully
+    functional mechs" match Badger Squad's four machines in `12-` §3; the three targets match the three escapees;
+    the 9 October date matches ch. 122.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10 (carried, advanced).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (carried).
+
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
+
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
+
+27. Whether Lynn Clarke becomes Cassie's fourth — `12-` §8 (carried from §96).
+
+28. Whether Jessica Morrow survived, and what became of Doctor Seung and Chief Jastrow — Jessica is shown alive in ch. 122; Seung and Jastrow remain unaccounted — `11-` §10 (carried, advanced).
+
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
+
+30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 123's broadcast rules out the known weapons and the fleet has no match, but names neither attacker nor device — `11-` §10 (carried, advanced).
+
+31. Where Dwyer and Milla went with the two Tyros, and what they intend — `11-` §10 (carried).
+
+32. Whether Doctor Emonstone is among the dead or injured — Marlowe's broken leg is answered in ch. 123; Emonstone is not — `11-` §10 (carried, part-answered).
+
+33. The callsigns of Badger Two and Three — `12-` §8 (carried).
+
+34. Whether C'rise is sent down to the surface, and whether Arc escorts her — `12-` §8 (new).
+
+35. Whether a Kestrel can hold atmosphere long enough to be useful — Vee's 260 km/h floor against Natalie's five minutes — `07-` §9 (new).
+
+## 102. Chapter 126 (Insertion), checked
+
+**What the chapter adds.** The insertion itself: C'rise is the asset Marlowe calls down to the mountain, and she
+gets Arc and Vee put into her escort by arguing that LeShaii familiarity is an operational parameter rather than a
+preference. It gives the Pulsar's cockpit from the inside — pak'eth fur, a resonating-crystal screen, redder light
+and two hundred and thirty crystals — and the atmospheric drop pod, carried by three Kestrels and released at a
+thousand metres. It ends with Milla Cieszyński shooting the pod apart at twelve kilometres.
+
+**Where each claim sits.**
+
+1. **Kershaw's order** (`11-` §3, `22-` Kershaw). The office, the 09:00 assault on four hostile targets, the
+   communications satellite, and the order to swap Lange and Red Crest for Sandhurst and Nightjar.
+
+2. **The insertion wing** (`12-` §3, Goshawk Wing). Goddard leading, Arc and Vee in the Kestrels, C'rise in the pod,
+   Pika left on station patrol as air cover.
+
+3. **The Pulsar's cockpit** (`species/leshii.md` §4). Pak'eth-fur cushions, the crystal screen, the ruddier light,
+   the two hundred and thirty crystals, and the joining as a willing mind rather than a lace.
+
+4. **The drop pod** (`07-` §2, new row). The ablative panels, the hand and foot fittings, the six clamps, the lack
+   of cameras, the thousand-metre release, and the hit at twelve kilometres.
+
+5. **The AI-flown descent** (`19-` §4, new row). Goddard's "Let your AIs follow mine"; the cadets have not trained
+   for it manually.
+
+6. **Arc's reading** (`22-` Arc). The cordon-and-close-combat prediction, the anti-ballistic missile load, and the
+   promise to keep C'rise covered.
+
+7. **Milla's shot** (`22-` Milla). The cerulean laser, the two Tyros below, and C'rise's identification — recorded
+   as her inference.
+
+8. **The date** (`23-`, log). 11 October 2848, the morning of the assault; ch. 122's 9 October stands.
+
+**What the sweep checked and corrected.**
+
+1. **The species file already had the Pulsar's fittings, and the chapter confirms them.** `species/leshii.md` §4
+   carried the pak'eth cushions, the crystal screen, the redder light and the scarlet sun of Shaii'veth from the
+   original build, all with ch. 126 citations. They match the chapter; the only addition is the count — **two
+   hundred and thirty individual crystals**.
+
+2. **Kershaw's row knew the interview but not what it decided.** `22-` carried him as "Officer who interviews
+   C'rise", with ch. 126 already in the chapters cell. The row now records his office, his "test-case" answer and
+   the order that changes the wing.
+
+3. **The insertion wing is not the training wing.** `12-` §3's Goshawk Wing row describes the four-machine training
+   formation. Ch. 126 flies it differently for the mission — Goddard leading, Pika left behind, C'rise in a pod —
+   and the row now says so without treating the mission as a permanent establishment.
+
+4. **The drop pod is not the low-altitude drop pack.** `07-` §2 already had the pack, which is thrusters bolted to a
+   machine. The pod is a carried ablative shield, and it gets its own row so the two are not conflated.
+
+5. **C'rise's identification of Milla is an inference.** The narration gives C'rise's thought — "Milla, C'rise
+   thought. No one else was going to make a shot like that" — and never names the shooter in its own voice. The
+   cast row records it as hers, and the second Tyro's pilot stays open.
+
+6. **"Kestel" is the capture's typo once**, in "a Kestel wouldn't have to"; the docs keep **Kestrel** and no rule
+   is built on it.
+
+7. **The date does not contradict ch. 122.** Ch. 122 is 9 October and ends with Cassie told to hold; ch. 126 is
+   11 October, the morning of the assault Marlowe has spent the interval preparing.
+
+**Open, and where it now lives.**
+
+**Provisional base:** section 101 had not been written when this pass ran, so the list below carries section 99's list plus this chapter's additions; the new questions from chapters 123–125 are to be merged when their sections land.
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10 (carried, advanced).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (carried).
+
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
+
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
+
+27. Whether Lynn Clarke becomes Cassie's fourth — `12-` §8 (carried from §96).
+
+28. Whether Jessica Morrow survived, and what became of Doctor Seung and Chief Jastrow — Jessica is shown alive in ch. 122; Seung and Jastrow remain unaccounted — `11-` §10 (carried, advanced).
+
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
+
+30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 123's broadcast rules out the known weapons and the fleet has no match, but names neither attacker nor device — `11-` §10 (carried, advanced).
+
+31. Where Dwyer and Milla went with the two Tyros, and what they intend — ch. 126 has them on the mountain, firing on C'rise's drop pod; whether they meant to kill her, and who flies the second Tyro, are not said — `11-` §10 (carried, advanced).
+
+32. Whether Doctor Emonstone is among the dead or injured — Marlowe's broken leg is answered in ch. 123; Emonstone is not — `11-` §10 (carried, part-answered).
+
+33. The callsigns of Badger Two and Three — `12-` §8 (carried).
+
+34. Whether C'rise is sent down to the surface, and whether Arc escorts her — `12-` §8 (new).
+
+35. Whether a Kestrel can hold atmosphere long enough to be useful — Vee's 260 km/h floor against Natalie's five minutes — `07-` §9 (new).
+
+36. Whether C'rise survives the fall from twelve kilometres, and what the two Tyros do next — `11-` §10 (new).
+
+37. Who flies the second Tyro beside Milla — `11-` §10 (new).
