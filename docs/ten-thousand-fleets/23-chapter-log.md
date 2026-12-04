@@ -7540,7 +7540,7 @@ on humanity's homeworld than Arc has."
 gate. Cassie sits at the captain's desk, seven inches of hair and a cadet's cap to manage, while Arc polishes both
 their shoes. **Isla Emonstone** arrives with a makeup case and a thermochromic dress; she has been minding **Lucy
 Dwyer** and **Milla Cieszyński**, both in medically induced comas, and says the *Spur Wing* was never set up to keep
-patients under that long. The infection is bacterial, Donovan has a theory about taking it off the planet, and he is
+patients under that long. Cassie calls the infection bacterial, Donovan has a theory about taking it off the planet, and he is
 packing them for transport off the ship.
 
 **The departure list.** Cassie, Arc and Isla go first, with C'rise, Commandant Marlowe and the imperial guard. Jessica,
@@ -7569,7 +7569,7 @@ manner aside, leans forward, and tells Arc it is high time they got to know one 
 | Item | What the chapter says | Where it went |
 | --- | --- | --- |
 | **The homecoming** | *Spur Wing* docks at Auctoritas, 18 October; three and a half days from Mars | `11-`; `23-` |
-| **The patients** | Lucy Dwyer and Milla Cieszyński in medically induced comas; bacterial infection; transfer off the ship | `22-` |
+| **The patients** | Lucy Dwyer and Milla Cieszyński in medically induced comas; Cassie calls the infection bacterial; being prepared for transport off the ship | `22-` |
 | **The departure** | Cassie, Arc, Isla, C'rise, Marlowe and the guard detail; Natalie, Diane and Bill in the second wave | `22-` |
 | **The reception** | Forty guards, four Janissaries, the emperor and empress, loyalists and family | `11-`; `22-` |
 | **The absent houses** | Al-Jahalins, Cardonas, Kataris and Taiwos send no one | `11-` |

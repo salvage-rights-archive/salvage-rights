@@ -7571,7 +7571,7 @@ called to dress whites for the cameras.
 
 **What the chapter adds.** The *Spur Wing* is docked at **Auctoritas Station** on 18 October, three and a half days
 after the Mars gate. Cassie dresses in the captain's cabin with **Isla Emonstone**'s help and admits she has avoided
-the medical bay, where **Lucy Dwyer** and **Milla Cieszyński** are in medically induced comas with a bacterial
+the medical bay, where **Lucy Dwyer** and **Milla Cieszyński** are in medically induced comas with what Cassie calls a bacterial
 infection; Donovan is packing them for transfer off the ship. Cassie, Arc, Isla, C'rise, Marlowe and the guard detail leave
 through the airlock into a media cordon: forty imperial guards in exosuits with flechette rifles, four Janissary
 mechs, and the emperor and empress waiting with a reception committee of loyalists and family. Arc walks out on
@@ -7599,7 +7599,7 @@ know one another.
 
 7. **The detail** (`22-`). Jessica and Lynn in front, Eshika and Kaia behind, and Jessica's bandages off.
 
-8. **The patients** (`22-`). Lucy and Milla in medically induced comas, the bacterial infection, and the transfer.
+8. **The patients** (`22-`). Lucy and Milla in medically induced comas, what Cassie calls the bacterial infection, and the preparation for transfer.
 
 9. **The court rows** (`22-`). Altair, Cordelia, Wik, Nakagami, Dorotea, Célestin and An'cet updated; Graham Emonstone
    and U'ilani added.
@@ -7625,8 +7625,8 @@ know one another.
 6. **`22-` stopped at ch. 134 for the returning cast.** Cassie, Arc, Marlowe, Isla, C'rise, Jessica, Lynn, Eshika,
    Kaia, Altair, Cordelia, An'cet, Dorotea, Wik, Nakagami, Célestin and Yarborough now carry ch. 135.
 
-7. **`22-`'s patient rows stopped at ch. 131.** Lucy and Milla now carry the comas, the bacterial infection and the
-   transfer off the *Spur Wing*.
+7. **`22-`'s patient rows stopped at ch. 131.** Lucy and Milla now carry the comas, what Cassie calls the bacterial infection and the
+   preparation for transport off the *Spur Wing*.
 
 8. **`22-` had a stray `Isla` row calling her "Cassie's makeup artist."** The prose has Isla Emonstone helping with
    makeup; the row is not in the capture and is removed.
@@ -7648,7 +7648,7 @@ know one another.
    contact killing Vogel's husband, then its later use of his face and voice; C'rise's reading is marked — `11-` §10
    (carried, advanced).
 
-4. What Milla Cieszyński caught, with the rash across her face — ch. 135 calls it a **bacterial infection** and has her and Lucy Dwyer in medically induced comas on the *Spur Wing*, being transferred off the ship; the cause remains open — `11-` §10 (carried, advanced).
+4. What Milla Cieszyński caught, with the rash across her face — ch. 135 has her and Lucy Dwyer in medically induced comas on the *Spur Wing*, being prepared for transport off the ship; Cassie calls it a **bacterial infection**, and the cause remains open — `11-` §10 (carried, advanced).
 
 5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
 
@@ -7709,7 +7709,7 @@ know one another.
 32. Whether the cornibus on Mount Tlāloqueh is being controlled, and by what — ch. 128 has Marlowe kill it; ch. 130
     finds it dead, no controller shown — `11-` §10 (carried).
 
-33. What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and whether their minds can be freed — ch. 131 confirms both are alive and in custody; ch. 135 has them in medically induced comas while a bacterial infection is treated and being transferred off the *Spur Wing*; Marlowe says only "They're being seen to" — `11-` §10 (carried, advanced).
+33. What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and whether their minds can be freed — ch. 131 confirms both are alive and in custody; ch. 135 has them in medically induced comas while what Cassie calls a bacterial infection is treated, and they are being prepared for transport off the *Spur Wing*; Marlowe says only "They're being seen to" — `11-` §10 (carried, advanced).
 
 34. Whether Amity Vogel was directing the work of her own will — ch. 130 has the entity whisper to her in her
     husband's face and voice and instruct her; ch. 131 confirms she did not survive, but does not settle her agency —
