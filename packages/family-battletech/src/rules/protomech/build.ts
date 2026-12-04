@@ -2,7 +2,7 @@
 // the weight of every mounted item and its ammunition, and the weight tally. Every figure is read from data/protomech.ts; this file only does the
 // arithmetic. Kilograms throughout. Pure functions; nothing here throws, and a record that does not fit the tables (a weight the book has no row for,
 // an item we do not know) gives undefined or null for that figure and a note in `unknown`, never a guess.
-import { PROTO_AMMO_KG, PROTO_BANDED_KG, PROTO_CODES, PROTO_CONFIGS, PROTO_LAUNCHER_SIZES, PROTO_LAUNCHERS, PROTO_PARTS, PROTO_STRUCTURE } from "../../data/protomech";
+import { PROTO_AC_ROWS, PROTO_AMMO_KG, PROTO_BANDED_KG, PROTO_CODES, PROTO_CONFIGS, PROTO_LAUNCHER_SIZES, PROTO_LAUNCHERS, PROTO_PARTS, PROTO_STRUCTURE } from "../../data/protomech";
 import { ARTEMIS } from "../../data/bv1";
 import type { ProtoLauncher, ProtoLocation, ProtoStructureRow } from "../../data/protomech";
 import { groupOf } from "../catalog";
@@ -135,6 +135,9 @@ export function mountKg(mount: ProtoMount, catalog: Catalog, record: Pick<ProtoR
   return typeof tons === "number" ? Math.round(tons * 1000) : undefined;
 }
 
+/** Whether a mount may carry armor-piercing rounds: only a ProtoMech autocannon (TO:AUE p. 98; TW p. 140 limits the round to standard and light autocannons), and not under an edition whose own ProtoMech book prints none. */
+export const takesPiercing = (mount: Pick<ProtoMount, "equipmentId">, editionId?: string): boolean => protoBookOf(editionId) === undefined && mount.equipmentId !== null && PROTO_AC_ROWS.includes(mount.equipmentId);
+
 /** What `ammoKg` and `usesAmmo` need to read the edition's ProtoMech book: the record's edition, and the catalog for a weapon the book's table does not list. Without it, TechManual's table. */
 export interface AmmoContext {
   editionId?: string;
@@ -163,7 +166,10 @@ export function ammoKg(mount: ProtoMount, ctx?: AmmoContext): number {
     return per === undefined ? 0 : Math.ceil(tidy(shots * tubesOf(mount) * per));
   }
   const per = kgPerShot(mount, ctx);
-  return per === undefined ? 0 : Math.ceil(tidy(shots * per));
+  // An armor-piercing round for a ProtoMech autocannon weighs twice a standard one (a ton holds half as many shots, TW p. 140; the Proto-AC may use it, TO:AUE p. 98).
+  // An edition with a ProtoMech book of its own (Master Rules, Revised) prints no such round, so none is counted there.
+  const piercing = takesPiercing(mount, ctx?.editionId) ? Math.min(shots, Math.max(0, mount.apShots ?? 0)) : 0;
+  return per === undefined ? 0 : Math.ceil(tidy((shots + piercing) * per));
 }
 
 /** Whether an item takes ammunition (so the editor asks for shots): launchers and the weapons the Ammunition Weight Table lists (under an edition's own book, those whose ammunition the catalog has too). */

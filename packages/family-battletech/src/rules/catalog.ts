@@ -67,6 +67,8 @@ export interface EquipmentRow {
   tonsInferred?: true;
   /** True when the item's Battle Value (data/bv.ts) is not printed in any book and was worked out from the published designs that carry it. */
   bvInferred?: true;
+  /** True when the item's price (data/cost.ts) is not printed in any book and matches only Mordel (the heavy plasma rifle). */
+  costInferred?: true;
   /** The games that offer the item (data/rulesets.ts); absent means Classic only. */
   games?: GameId[];
   /** A row no current book prints: only a record of a named edition may have it. Hidden wherever the record's edition is not named, never matched by an import name,
@@ -290,6 +292,8 @@ export const ammoFamily = (id: string): string => id.replace(MUNITION_WORDS, "")
 export function heatSinkTypeOf(row: Pick<EquipmentRow, "id" | "techBase">): string {
   if (row.id.startsWith("compact")) return "compact";
   if (row.id.startsWith("laser")) return "laser";
+  if (row.id.startsWith("double-heat-sink-prototype")) return "double-prototype";
+  if (row.id.startsWith("double-heat-sink-recovered")) return "double-recovered";
   return row.id.startsWith("double") ? (row.techBase === "clan" ? "double-clan" : "double") : "single";
 }
 
@@ -462,7 +466,7 @@ export function inventoryLines(record: MechRecord, catalog: Catalog): InventoryL
       });
       const damageOf = (r: EquipmentRow | undefined) => {
         const physical = r && Object.hasOwn(PHYSICAL_BV.rows, r.id) ? PHYSICAL_BV.rows[r.id]?.damage : undefined;
-        return physical === undefined ? (r?.damage ?? DASH) : String(typeof physical === "number" ? physical : physicalDamage(physical, record.tons));
+        return physical === undefined || physical === "talons" ? (r?.damage ?? DASH) : String(typeof physical === "number" ? physical : physicalDamage(physical, record.tons));
       };
       const modes = row?.modes;
       // A physical weapon that makes no heat (a hatchet, a sword) prints a dash, as the published sheets do; a gun's 0 stays 0.

@@ -22,14 +22,14 @@ const LEVELS = ["introductory", "standard", "advanced", "experimental", "license
 // Per edition: count and hash of the inner-sphere offer, then of the clan offer, at every level below Unlimited and at Unlimited (Gothic lifts its list there).
 type Offer = [number, string, number, string];
 const OFFERED: Record<string, { below: Offer; unlimited: Offer }> = {
-  "total-warfare": { below: [518, "e8db32a9ace1ab62", 633, "5eb4a40d1617c108"], unlimited: [518, "e8db32a9ace1ab62", 633, "5eb4a40d1617c108"] },
-  "bcr-tm": { below: [518, "e8db32a9ace1ab62", 633, "5eb4a40d1617c108"], unlimited: [518, "e8db32a9ace1ab62", 633, "5eb4a40d1617c108"] },
-  gothic: { below: [40, "482b97a0fa19b535", 31, "e4886b0e8d762ed5"], unlimited: [519, "cd07ffa1697c90ce", 633, "5eb4a40d1617c108"] },
+  "total-warfare": { below: [520, "7b682c7cedd9deda", 634, "eae9fa8d3eea56fa"], unlimited: [520, "7b682c7cedd9deda", 634, "eae9fa8d3eea56fa"] },
+  "bcr-tm": { below: [520, "7b682c7cedd9deda", 634, "eae9fa8d3eea56fa"], unlimited: [520, "7b682c7cedd9deda", 634, "eae9fa8d3eea56fa"] },
+  gothic: { below: [40, "482b97a0fa19b535", 31, "e4886b0e8d762ed5"], unlimited: [521, "ce827bba8f32c065", 634, "eae9fa8d3eea56fa"] },
 };
 const ITEMS: Record<string, [number, string, number, string]> = {
-  "total-warfare": [1608, "cde259fbc66947fd", 6432, "1f4710ef12d885c5"],
-  "bcr-tm": [1608, "cde259fbc66947fd", 6432, "1f4710ef12d885c5"],
-  gothic: [1608, "4476c60d8a848b0f", 6432, "bf5801823ebe816f"],
+  "total-warfare": [1610, "ef9f367e91835195", 6440, "f44ac4ae080d89a5"],
+  "bcr-tm": [1610, "ef9f367e91835195", 6440, "f44ac4ae080d89a5"],
+  gothic: [1610, "9fb325c25cf79f4d", 6440, "5166dc052f21f547"],
 };
 
 describe("Master Rules, Revised at Level Two, as it was before the edition had levels", () => {
@@ -44,7 +44,7 @@ describe("Master Rules, Revised at Level Two, as it was before the edition had l
     }
     expect(seen).toEqual([
       "offered inner-sphere 154 ebf02432f633bd56",
-      "available inner-sphere 916 af2686a9a01ad0c9 155",
+      "available inner-sphere 918 cb9f4ebb77379a62 155",
       "offered clan 123 d0b9b1094a1dbef4",
       "available clan 692 b224e51a348be104 124",
     ]);

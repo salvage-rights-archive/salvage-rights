@@ -65,10 +65,12 @@ export const OTHER: EquipmentGroup[] = [
       // Heat sinks (Inner Sphere)
       { id: "heat-sink-is", games: ["classic", "gothic"], name: "Heat Sink", aliases: ["Single Heat Sink", "Standard Heat Sink"], slots: 1, availability: [{ from: 2022 }] },
       { id: "double-heat-sink-is", name: "Double Heat Sink", aliases: ["Double Heat Sinks"], slots: 3, availability: [{ from: 2567, to: 2865 }, { from: 3040 }], prototypeYear: 2559 },
-      // Prototype double heat sink (IO:AE printed p. 211 construction data, p. 210 play table, entry p. 65; the Late Succession Wars table, pp. 213 and 212,
-      // prints it again, 3022P, 30,000 C-bills, after the extinction): the same weight and slots as a production double (3 slots, 2 heat each, tons counted from the
-      // chassis), Experimental, never mounted inside an engine; 18,000 C-bills at 2559P (p. 211) and 30,000 at 3022P (p. 213). NOT a row yet: a heat sink is a chassis type, whose cost
-      // and capacity the record cannot carry for the prototype, so a row would be offered in the mount picker with no price. Add the chassis type, then the row (spans 2559-2566 and 3022-3039).
+      // The prototype double heat sinks (IO:AE printed p. 65 rules, p. 211 and p. 213 construction data): the same weight and slots as a production double (3 slots,
+      // 2 heat each, tons counted from the chassis), Experimental, never mounted inside an engine. The Age of War kind (2559, 18,000 C-bills, p. 211) stands to 2566, the
+      // year production begins; the Late Succession Wars kind (3022, 30,000, p. 213; rules p. 97, identical to the first) to 3039. Their chassis types, `double-prototype`
+      // and `double-recovered`, carry the price (data/cost.ts).
+      { id: "double-heat-sink-prototype-is", name: "Double Heat Sink (Prototype)", aliases: ["Prototype Double Heat Sink"], slots: 3, rulesLevel: "experimental", availability: [{ from: 2559, to: 2566 }], cite: { book: "Interstellar Operations: Alternate Eras", page: 65 } },
+      { id: "double-heat-sink-recovered-is", name: "Double Heat Sink (Recovered Prototype)", slots: 3, rulesLevel: "experimental", availability: [{ from: 3022, to: 3039 }], cite: { book: "Interstellar Operations: Alternate Eras", page: 97 } },
     ],
   },
   {
@@ -361,8 +363,8 @@ export const OTHER: EquipmentGroup[] = [
       { id: "space-mine-dispenser-is", name: "Mine Dispenser (Space)", techBase: "inner-sphere", tons: 10, slots: 1, heat: 0, damage: "Special", availability: [{ from: 2200 }], yearsInferred: true, units: ["aero", "smallcraft", "dropship", "ship"], by: { vehicle: { slots: 1, note: "Large support vehicle only" } } },
       { id: "space-mine-dispenser-clan", name: "Mine Dispenser (Space)", techBase: "clan", tons: 10, slots: 1, heat: 0, damage: "Special", availability: [{ from: 2200 }], yearsInferred: true, units: ["aero", "smallcraft", "dropship", "ship"], by: { vehicle: { slots: 1, note: "Large support vehicle only" } } },
       // The VTOL jet booster weighs a tenth of the vehicle engine weight (itemFacts) and costs 10,000 for each point of engine rating; VTOLs only (the vehicle check).
-      { id: "vtol-jet-booster-is", pod: false, podCite: { book: TO, page: 162 }, name: "VTOL Jet Booster", techBase: "inner-sphere", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 3009 }], rulesLevel: "experimental", units: ["vehicle"], playCite: { book: TO, page: 162 } },
-      { id: "vtol-jet-booster-clan", pod: false, podCite: { book: TO, page: 162 }, name: "VTOL Jet Booster", techBase: "clan", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 2839 }], rulesLevel: "experimental", units: ["vehicle"], playCite: { book: TO, page: 162 } },
+      { id: "vtol-jet-booster-is", pod: false, podCite: { book: TO, page: 162 }, name: "VTOL Jet Booster", techBase: "inner-sphere", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 3009 }], rulesLevel: "experimental", units: ["vehicle"], cite: { book: TO, page: 223 }, playCite: { book: TO, page: 162 } },
+      { id: "vtol-jet-booster-clan", pod: false, podCite: { book: TO, page: 162 }, name: "VTOL Jet Booster", techBase: "clan", tons: "vtol-booster-tons", slots: 1, availability: [{ from: 2839 }], rulesLevel: "experimental", units: ["vehicle"], cite: { book: TO, page: 223 }, playCite: { book: TO, page: 162 } },
     ],
   },
   {
@@ -561,8 +563,8 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
-    // Heat sinks of the advanced types (TO:AUE pp.128-129, table p.217). Weight is counted with the chassis heat sinks, as for the rows above.
-    defaults: { kind: "heat-sink", cite: { book: TO, page: 217 }, checked: "page", tons: 0 },
+    // Heat sinks of the advanced types (TO:AUE pp.128-129, table p.219). Weight is counted with the chassis heat sinks, as for the rows above.
+    defaults: { kind: "heat-sink", cite: { book: TO, page: 219 }, checked: "page", tons: 0 },
     items: [
       { id: "compact-heat-sink-is", editions: { "master-rules-revised": { tons: 1.5 } }, name: "Compact Heat Sink", aliases: ["Compact Heat Sinks", "2 Compact Heat Sinks"], techBase: "inner-sphere", slots: 1, availability: [{ from: 3079 }], prototypeYear: 3058, rulesLevel: "experimental" },
       { id: "laser-heat-sink-clan", editions: { "master-rules-revised": { tons: 1 } }, name: "Laser Heat Sink", aliases: ["Laser Heat Sinks"], techBase: "clan", slots: 2, availability: [{ from: 3051 }], prototypeYear: 3040, rulesLevel: "advanced" },
