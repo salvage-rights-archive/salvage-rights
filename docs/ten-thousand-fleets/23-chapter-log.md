@@ -7467,3 +7467,69 @@ of volume three and the start of volume four), the advertisement, the reading-pr
 personae's annotations — "About to meet the family!", "Having a sleepover!", "This kind of thing is much more
 pleasant.", "100% chose not to go get an irritable Jessica herself.", "Survived in one piece!", "Designated loud-guy and
 box-carrier.", "No one's really surprised to see you here, are they?", and "Dragged along for the voyage!"
+
+## Chapter 134 — In System
+
+**The Mars gate, 15 October.** Arc wakes to the smell of rotten eggs at the **Mars L2** point and waits out the gate
+vertigo in Cassie's hair. Captain **Lewry** comes over the intercom: the *Spur Wing* has exited the gate, will burn at
+one standard gravity for just over three and a half days, flip at halfway to decelerate, and is dropping its grav
+field, so the only gravity from now on is the burn.
+
+**The gate and the home fleet.** Cassie explains why the gate is at Mars: the first emperor, **Maximilian**, had it
+towed from Terra after the system was his, so no fleet can drop on Terra within hours. The approach is covered by two
+weapons platforms with nukes, rail guns and naval-grade lasers, plus a standing carrier group in Mars orbit.
+
+**The cargo bay.** The four mechs are crammed into a hold barely thirty-five metres across, with the Kestrel on its
+back and the Revenant Wolf, Pulsar and Lady Ren standing around it like soldiers at a fallen comrade. There is no
+launch catapult; Cassie's answer to a sudden fight is to open the doors and jump a mech out. Natalie, Bill and Diane
+take over the bay, and Natalie's verdict is "Esto es un desmadre."
+
+**Three days of repairs.** Lady Ren and the Revenant Wolf came through the summit best. The Kestrel needs its ablative
+tiles replaced after atmospheric entry and the lake crash, and the Pulsar is worst off: half a dozen resonating
+crystals in its structure are cracked. C'rise says she will talk to her father about replacing them at Auctoritas and
+tells the techs to fit fresh batteries and leave it at that. Jessica, Lynn Clarke and Marlowe join the work; the
+galley food is poor and the showers are cloth-and-soap.
+
+**The tablet duel.** Cassie insists on watching **Kirste Fjellner** fight **Darius Ascania** on a Karelian glacier.
+Ascania's Culverin is outmassed by a hundred and twenty tons and has to lock its claws into the ice to use its rail
+guns; Fjellner takes her Riptide off the ice and into the sea, then pounds him with subsurface missiles. Cassie reads
+it as Cressida's message after Arc's duel; Arc answers that the question should be whether Cassie can beat Fjellner,
+and the answer is yes.
+
+**Terra and Auctoritas.** The planet is a blue-white ball with green patches under a yellow sun, and Diane explains
+why it looks different from Vidako's red light. Cassie distinguishes "Earth" for the planet from "Terra" for the
+planet and station together. Auctoritas is nothing like Pinnacle: a centre ring five kilometres in radius, just under
+thirty-two square kilometres of living area — about the borough of Manhattan — with parks and a monorail, and a top
+ring of naval lasers, missile tubes and anti-missile systems. Iceni names the Home Fleet carrier **Galba**, the
+cruisers **Temperance** and **Tenacity**, and the destroyers **Verina**, **Fabia** and **Euphrosyne**.
+
+**Dress whites.** Jessica, her head still bandaged but steadier on her feet, comes to the galley to tell Arc and Cassie
+to get into their dress whites. Their picture is going to be blasted across the imperium.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The Mars gate** | Gate at Mars L2; 3.5 days at 1 g; first emperor moved it; platforms and carrier group | `11-` |
+| **The cargo bay** | Four mechs, no catapult, thirty-five metres | `22-` |
+| **The repairs** | Kestrel tiles, Pulsar crystals, C'rise's father | `22-` |
+| **Fjellner–Ascania** | Karelia glacier, Riptide into the sea, Cressida's message | `11-`; `22-` |
+| **Auctoritas** | Five-kilometre ring, Manhattan-sized living area, Home Fleet | `11-` |
+| **Captain Lewry** | Named on the *Spur Wing* intercom | `22-` |
+| **The Bronze Pulsar** | Awards table entry; author note fixes bronze for silver | `11-`; `21-` |
+
+**Matched already, and left alone.** Terra and Auctoritas (`11-`, chs 18, 25, 64); Karelia (`11-`, ch. 106); the
+Fjellner house (`22-`, chs 135–136); the four machines (`12-`, chs 108, 131); the Kestrel's lake crash and the Pulsar's
+damage (`22-`, chs 128–131); the imperial family's security (`22-`, chs 21, 50).
+
+**Open, filed where the docs keep them.** Whether Cassie's family meets her at Auctoritas (`11-` §10, narrowed; the
+captain is now named Lewry)? The full extent of Jessica's and Jastrow's injuries (`11-` §10; `22-`, advanced)? Whether
+Lynn Clarke becomes Cassie's fourth (`12-` §8, advanced)? What Imperial Intelligence wants and who Wik is (`11-` §10,
+carried)? What the remote work means for qualifications (`11-` §10; `12-` §8, carried)?
+
+**Not added.** The author's note (Patreon chapter 154, the Discord, the mech-stat link, volume four, and Thanksgiving),
+except that its bronze-pulsar correction is recorded in `11-` and `21-`; the advertisement, the reading-progress
+prompt, and the dramatis personae's annotations — "Super nervous.", "Hands appropriately dirtied.", "Just happy to
+be taking this trip with his girlfriend.", "Very organized.", "Bringing everyone down!", "Summarily kicked out of
+his cabin.", "Drafting her friends into service for the duration of the voyage.", and "Ironically, has spent more time
+on humanity's homeworld than Arc has."
