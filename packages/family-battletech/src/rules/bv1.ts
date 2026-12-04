@@ -380,7 +380,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
       zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own: it is counted in the defensive and speed figures (p. ${String(NO_BV_OF_THEIR_OWN.page)})` });
     }
     else if (TAG_ARROW.tagIds.includes(row.id)) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own; with Arrow IV and homing missiles it adds ${String(TAG_ARROW.points)} to the final BV (p. ${String(TAG_ARROW.page)})` });
-    else if (levelThree && stem === L3.jumpPack.stem) continue; // valued on the final figure, below
+    else if (levelThree && (stem === L3.jumpPack.stem || stem === L3.handHeld.stem)) continue; // valued on the final figure, below
     // The uplink and the command console add to the side, not the unit (pp. 91, 93): a note beside the figure, as the TAG and Arrow IV note is, never a part of it.
     else if (stem === L3.sideBonus.uplinkStem) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own; its side adds ${String(L3.sideBonus.uplink)}, once for the side, not in this figure (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.mech)})` });
     else if (stem === L3.sideBonus.consoleStem) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `its side adds ${String(L3.sideBonus.commandConsole)}, not in this figure, and an uplink's does not stack with it on a mobile HQ (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.mech)}); its own ${String(L3.cockpits.commandConsole)} is in the defensive figure` });
@@ -429,8 +429,16 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     for (const held of record.mounts.filter((m) => m.heldIn === host.id)) {
       const heldRow = held.equipmentId === null ? undefined : catalog.rowFor(held.equipmentId, record.editionId);
       if (!heldRow) continue;
-      if (heldRow.kind === "weapon") points += bv1Entry(heldRow.id)?.bv ?? 0;
-      else if (heldRow.kind === "ammunition") points += (bv1AmmoEntry(heldRow.id)?.ammoBv ?? 0) * binTons(catalog.factsOf(held, record)?.tons);
+      // What it holds with no figure in the tables is left out of the total and said so, not counted as nothing (the single heat sinks and Artemis and TAG have none to give).
+      if (heldRow.kind === "weapon") {
+        const figure = bv1Entry(heldRow.id)?.bv;
+        if (figure === undefined && !L3.handHeld.noFigureStems.includes(stemOf(heldRow.id))) unvalued.push({ mountId: held.id, name: held.name, why: WHY_NONE });
+        points += figure ?? 0;
+      } else if (heldRow.kind === "ammunition") {
+        const figure = bv1AmmoEntry(heldRow.id)?.ammoBv;
+        if (figure === undefined) unvalued.push({ mountId: held.id, name: held.name, why: WHY_NONE });
+        points += (figure ?? 0) * binTons(catalog.factsOf(held, record)?.tons);
+      }
     }
     points += (host.amount ?? 0) * DEFENSIVE.armorFactor;
     additions.push({ label: `Hand-held weapon: what it holds and its armor times ${String(DEFENSIVE.armorFactor)} (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.mechMore)})`, points });

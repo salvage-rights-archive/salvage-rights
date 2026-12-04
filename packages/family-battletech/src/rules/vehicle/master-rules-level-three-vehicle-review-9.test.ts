@@ -5,7 +5,7 @@ import { loadCatalog } from "../catalog";
 import type { Catalog } from "../catalog";
 import { vehicleBattleValue1, vehicleSpeedMP } from "./bv1";
 import { checkVehicle } from "./checks";
-import { armorLocations, newVehicleRecord, playMovement } from "./vehicle";
+import { armorLocations, newVehicleRecord, playMovement, sponsonTons } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 
 const MR = "master-rules-revised";
@@ -103,5 +103,27 @@ describe("the Coolant Truck 135-K (printed 114 in Maximum Tech's unit table, p. 
   });
   it("does not mark the Level Two figure incomplete for an item only Level Three values", () => {
     expect(bv(truck("standard")).unvalued).toEqual([]);
+  });
+});
+
+describe("a vehicle's armor slots under Maximum Tech's armors name Maximum Tech (p. 75, review 9 T31)", () => {
+  const crowded = (armorType: string): VehicleRecord => {
+    const r = vehicle("tracked", 3, Array.from({ length: 12 }, () => ["f", "machine-gun-is"] as Spec));
+    r.armor = { type: armorType, tons: 3, points: { f: 10, l: 10, r: 10, b: 10 } };
+    return r;
+  };
+  const slotFinding = (r: VehicleRecord) => checkVehicle(r, catalog).find((f) => f.check === "equipment" && /slots/.test(f.message));
+  it("cites Maximum Tech p. 75 when the armor is one of the Combined Armor Table's, and the Master Rules book's own page when it is not", () => {
+    expect(slotFinding(crowded("heavy-ferro-fibrous"))?.cite).toEqual({ book: MAXIMUM, page: 75 });
+    expect(slotFinding(crowded("standard"))?.cite?.book).toContain("Master Rules");
+  });
+});
+
+describe("a pair of sponsons weighs a tenth of the contents of both, weapons and other equipment (p. 66, review 9 T22)", () => {
+  it("counts the equipment as well as the weapons, as the equal-weight check does: 11 t held makes 1.5 t, not the 1 t of 8 t of weapons", () => {
+    const side = (location: string): Spec[] => [[location, "medium-laser-is"], [location, "medium-laser-is"], [location, "medium-laser-is"], [location, "medium-laser-is"], [location, "guardian-ecm-suite-is"]];
+    const record = vehicle("tracked", 3, [...side("sl"), ...side("sr")], { levelThree: { turrets: { sponsons: true } } });
+    expect(sponsonTons(record, catalog)).toBe(1.5);
+    expect(checkVehicle(record, catalog).filter((f) => /same weight/.test(f.message))).toEqual([]);
   });
 });

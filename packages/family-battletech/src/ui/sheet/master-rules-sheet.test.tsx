@@ -144,3 +144,20 @@ describe("the Battle Value of a Level Three 'Mech says what the book's unit tabl
     expect(low.container.querySelector("[data-testid=sheet-bv-note]")).toBeNull();
   });
 });
+
+describe("the heat data box says how a hot engine runs (Maximum Tech p. 58, T33)", () => {
+  const xxl = (editionId: string): MechRecord => {
+    const record = under(editionId, [], { rulesLevel: editionId === EDITION ? "experimental" : "standard" });
+    return { ...record, chassis: { ...record.chassis, engine: { type: "xxl", rating: 200 } } };
+  };
+  it("prints the engine's heat note under Master Rules, Revised, on the drawing and in the text version, and leaves a current edition's sheet as it was", () => {
+    const { container } = render(<RecordSheet record={xxl(EDITION)} catalog={catalog} />);
+    const drawn = [...container.querySelectorAll("svg.bt-sheet text")].map((t) => t.textContent ?? "").join(" ");
+    expect(drawn).toContain("2 heat standing, 4 walking, 6 running");
+    const text = within(container.querySelector<HTMLElement>(".bt-sheet-text") as HTMLElement);
+    expect(text.getByText("Engine heat").nextElementSibling?.textContent).toContain("6 running");
+    cleanup();
+    const current = render(<RecordSheet record={xxl("total-warfare")} catalog={catalog} />);
+    expect([...current.container.querySelectorAll("svg.bt-sheet text")].map((t) => t.textContent ?? "").join(" ")).not.toContain("6 running");
+  });
+});
