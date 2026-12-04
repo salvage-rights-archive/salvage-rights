@@ -8015,16 +8015,16 @@ and a notebook of ideas kept since Arc's duel. He calls Marlowe "Captain Amelia 
 Marlowe. He says the shop is authorized to put all four machines into fighting shape and has taken delivery of the
 two wrapped machines.
 
-**The refits.** Marlowe's Revenant Wolf gets Astra Labs' new metallic-hydrogen thrusters and Centauran Optics
+**The refits.** The plan gives Marlowe's Revenant Wolf Astra Labs' new metallic-hydrogen thrusters and Centauran Optics
 prototype ultrashort pulse lasers in place of its torso CO-4s; the pulses come at femtosecond intervals, beating the
-plasma haze and improving armour penetration at a heavy power cost. Lady Ren is repaired and its quad L-27s swapped
+plasma haze and improving armour penetration at a heavy power cost. Lady Ren is to be repaired and its quad L-27s swapped
 for the new lasers; Cassie's request for digitigrade legs is deferred to simulations because of the balance change,
 the relearning, and the dysmorphia risk. C'rise's Pulsar is the first Sänger has examined; her father's engineers
 will replace the damaged crystals, and Sänger can upgrade the thrusters, add ablative armour for atmospheric entry
 without a drop pod, leave the psi-resonating rifle alone, and fit small shoulder or back missile packs. Jessica's
-RD-3 gets four drone docks at the cost of its shoulder hardpoints, with charging stations, adaptive camouflage,
+RD-3 is to get four drone docks at the cost of its shoulder hardpoints, with charging stations, adaptive camouflage,
 .50-calibre flechette guns and an upgraded pulse rifle; Cassie suggests plasma blades on its hips and Jessica
-declines. Lynn's Culverin is the hardest build: missile capacity traded for electronic countermeasures, an Outrider
+declines. Lynn's Culverin is the hardest build: its missile capacity is to be traded for electronic countermeasures, an Outrider
 sensor suite, drone docks and upgraded computer cores, with four tons of EMP-hardened electronics and two tons of
 cooling; the drones can drill into a terminal remotely. Marlowe refuses to let Lynn pilot it until she qualifies.
 

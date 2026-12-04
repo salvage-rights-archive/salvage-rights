@@ -433,7 +433,7 @@ sheet's, armour *points* are ours because the sheets give a type, not a rating.
 | --- | --- | --- | --- |
 | T-3 Tyro | 35 t | 2× 20 mm revolving autocannons, 2× L-27, CO-4 handheld | `t3-tyro` |
 | T-3 Tyro (training) | 35 t | hardpoints empty (ch. 24) | `t3-tyro-training` |
-| R-3 Outrider | 40 t | 2× 20 mm, 2× L-27, CO-4; adaptive camouflage; thrusters 94 km/h — "depending on terrain" (ch. 39) — and the scout hands targeting data to the squad Ch. 121 names the **RD-3 variant**, which carries half a dozen drone docks: "They don't usually keep them here at the academy, but you can get them on a carrier." Jessica wants one; the academy's Outriders do not carry the docks standard. Ch. 142 fits Jessica's RD-3 with four drones by giving up the shoulder hardpoints. | `outrider` |
+| R-3 Outrider | 40 t | 2× 20 mm, 2× L-27, CO-4; adaptive camouflage; thrusters 94 km/h — "depending on terrain" (ch. 39) — and the scout hands targeting data to the squad Ch. 121 names the **RD-3 variant**, which carries half a dozen drone docks: "They don't usually keep them here at the academy, but you can get them on a carrier." Jessica wants one; the academy's Outriders do not carry the docks standard. Ch. 142 plans to fit Jessica's RD-3 with four drones, giving up the shoulder hardpoints. | `outrider` |
 | LeShaii Pulsar | 50 t | psionic interface, 10 g, seven tonnes of fuel | `pulsar` |
 | F-3 Janissary | 55 t | plasma accelerator, 4× L-27, flamethrower, war club | `f3-janissary` |
 | F-3 Janissary (autocannon) | 55 t | 4× 20 mm revolving, war club, plasma blade (ch. 16) | `f3-janissary-autocannon` |

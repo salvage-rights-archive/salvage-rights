@@ -8768,15 +8768,15 @@ Singularity's claimed fourth-generation production match what it can actually bu
 - **The Guard establishment.** One squad of Janissaries and one wing of Kestrels, not counting Jessica and Lynn.
   Only one or two neural-lace guards come from each graduating class, sometimes none, and pulling a trained pilot
   from Terra costs more capability than sending one cadet to be trained.
-- **Centauran Optics.** Prototype ultrashort pulse lasers replace the Revenant Wolf's torso CO-4s and Lady Ren's
-  quad L-27s: femtosecond pulses strike before the plasma haze forms, improving armour penetration at a heavy
+- **Centauran Optics.** Prototype ultrashort pulse lasers are offered as replacements for the Revenant Wolf's torso
+  CO-4s and Lady Ren's quad L-27s: femtosecond pulses strike before the plasma haze forms, improving armour penetration at a heavy
   power cost.
-- **Astra Labs.** The fourth-generation metallic-hydrogen thrusters already fitted to Lady Ren are extended to the
+- **Astra Labs.** The fourth-generation metallic-hydrogen thrusters already fitted to Lady Ren are offered for the
   Revenant Wolf and C'rise's Pulsar.
-- **The other refits.** Jessica's RD-3 mounts four drones by giving up its shoulder hardpoints, with charging
-  stations, adaptive camouflage, .50-calibre flechette guns and an upgraded pulse rifle. Lynn's Culverin trades
+- **The other refits.** Jessica's RD-3 is planned to mount four drones by giving up its shoulder hardpoints, with charging
+  stations, adaptive camouflage, .50-calibre flechette guns and an upgraded pulse rifle. Lynn's Culverin is planned to trade
   missile capacity for ECM, an Outrider sensor suite, drone docks and upgraded cores, with four tons of EMP-hardened
-  electronics and two tons of cooling; Marlowe will not let her pilot it until qualified. C'rise's Pulsar gets
+  electronics and two tons of cooling; Marlowe will not let her pilot it until qualified. C'rise's Pulsar is offered
   thrusters, ablative armour, optional missile packs and new crystals, while the psi-resonating rifle is left alone.
   Cassie's digitigrade legs are deferred pending simulations because of balance, relearning and dysmorphia risk.
 - **Arc's Kestrel.** Arc asks for a hand, landing capability, atmospheric combat and a machine that can duel; Sänger
