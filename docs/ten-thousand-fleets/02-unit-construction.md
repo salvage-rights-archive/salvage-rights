@@ -56,7 +56,7 @@ entries differ by class; the order does not.
 | Heavy | 60–75 t | 20–26 m | 22% + 1% per km/h of walk | mass ÷ 7 |
 | Assault | 80–100 t | 24–30 m | 22% + 1% per km/h of walk | mass ÷ 7 |
 
-The workbook's 35-tonne Tyro, 70-tonne Culverin, and 80-tonne Kestrel fit these bands. Chassis mass
+The workbook's 35-tonne Tyro, 70-tonne Culverin, and 80-tonne Kestrel fit these bands. Ch. 122 puts the 70-tonne Culverin at **twenty-eight metres**, two over the heavy band's ceiling; the band is ours and the canon figure is recorded beside it rather than bending the table. Chassis mass
 includes structure, myomer, cockpit framing, and the walking engine. A zero-G chassis is 30–35% of
 mass because it has no legs or ground drivetrain; the saved mass goes into thrusters and fuel.
 

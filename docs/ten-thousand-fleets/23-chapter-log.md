@@ -6358,3 +6358,113 @@ death.", "First class cadet at the academy. Pilots a Kestrel. Driving instructor
 appear in the chapter), "Made a thing.", "Enjoys holding a dinner party spell bound to his genius.", "Not in position
 to help.", "Somewhat sensitive to the fact that she needs help in this crisis.", "Heading up the contingency team.",
 "Exit stage left.", "Tagged in.", "Shorn of all hair. Miserable.", and "Falling."
+
+## Chapter 122 — Old Crook Tooth
+
+9 October 2848, the coast southeast of San Teodoro and then a camp inland. Cassie's first patrol as a squad leader,
+and the chapter opens with her watching her two Outriders pull back from a cove where a very old spiked terror has
+been living off fishing boats. **Badger Squad** is Cassie in *Lady Ren* as **Badger Actual**, Rain and **Karisa
+Lynstan-Hanigata** in Outriders, and **Ana Va'ai** in her Culverin as **Badger Four** — the last seat filled four
+days earlier, because Jessica swapped herself out of the patrol and put Karisa in her place.
+
+**The squad.** Cassie had been "pissed for a couple of reasons": the swap manoeuvred her out of harm's way and left
+her bodyguard behind, and both were things an imperial princess learns to accept. What she was not used to was giving
+orders to an older cadet, and she offered Karisa the lead the moment they met on the tarmac — "You have more
+experience, you're my superior." Karisa refused on the grounds that Cassie had planned the patrol and built the
+squad: "Just consider me a replacement pilot, and don't worry about me." She then shoved a purring shadow-rabbit at
+Cassie, "an entirely unfair tactic". The arrangement turns out to be a personal coach: Cassie takes first watch and
+Karisa second, and every handover comes with the day's questions — what she was happy with, what had not worked,
+what she could do better.
+
+**The target.** **Old Crook-Tooth**, as the fishing crews out of San Teodoro named him, is a spiked terror of
+**thirty-five tons** who has decided that water is easier than walking: he floats almost entirely submerged in a
+sheltered cove ringed by piled rock, probably left from the Alu'ka mass lifting. He has also learned that fishing
+boats are easier than leatherbacks. The first boat lost all **twenty-three** fishermen to life rafts with bruises,
+plus the boat and over **a million credits** of Vidakan dark water crab. The second was the **twenty-seven**-man
+*Reel Deal*, hold full of red sail, which came too close **just under forty-eight imperial standard hours** before
+the chapter: the terror swam out, lurked below the surface, and went through the hull "punching a hold straight
+through the ship's hull with one claw". She went down with all hands, and two hours later Cassie's squad had the
+order to kill him.
+
+**The shot.** Ana anchors the Culverin — extendable rods punch into the ground, and the claws in its feet fold back
+into walking position afterwards — while Rain and Karisa pull back half a kilometre with the targeting data. Six
+hatches open above and behind the shoulders: "Fox two." The plumes are nearly as long as the **twenty-eight-metre**
+machine is tall, the six tracking missiles cross **thirty kilometres** in moments, and the last thing Old Crook
+Tooth does is lift his head and roar at them. "Definitely got him," Karisa reports; the tide pools will take a while
+to recover. Cassie would rather all four of them come home with working machines than save a few crabs.
+
+**The news.** It is too late to fly back, so the squad camps on the coast and Cassie calls Academy control. Lyra
+picks up emergency traffic from San Teodoro first: something has happened at the academy, and **Our Lady of Mercy**
+is sending medical response teams. Libby comes on with the order not to approach: something attacked the infirmary,
+"drilled a hole right down from the top of the building to the bottom using some kind of gravity weapon", with at
+least **one dead** and more injured. **Three people have escaped quarantine**, and **Lucy Dwyer** and **Milla
+Cieszyński** took two Tyros, knocked the southern gate down and stomped through the city into the jungle. The
+machines are hostile and the squad is weapons free, but Libby will not have them hunting yet: hole up, send
+coordinates, "No heroics." Asked about Commandant Marlowe and Doctor Emonstone, he can say only that the building
+practically fell on them, that mechs are clearing the wreckage, and that it will be hours before everyone is
+accounted for. "Until then, I'm in command."
+
+**The camp.** Fettuccine and spinach from a pouch, Rain pressed against Cassie's side with Flopsy in her lap, Karisa
+folding her empty packet smaller and smaller, and one Outrider left monitoring the fragmented emergency traffic.
+From it Ana works out that only **eight** people were moved to Our Lady of Mercy — far fewer than should have been in
+the infirmary during the day, which means the building had been cleared out before the attack.
+
+**The file.** Jessica left Cassie a recording to open if something went wrong: a package of every file they had
+accumulated, from Doctor Seung's medical records to everything on K2-155d, including a modified blueprint of the
+grav-sensor "they tore out of the Honor" so a duplicate can be made. She has Clarke, Kaia and others from the detail
+with her. What she has told nobody, including Marlowe, is that **Eshika Kana** left San Teodoro with a grav-truck of
+supplies and **half of Cassie's security detail** at about the time Cassie left; they are waiting on an encrypted
+channel whose code and coordinates are in Lyra's hands. If everything goes to hell, Cassie is to rendezvous with them
+regardless of other orders: "That is not up for debate." The recording ends with the thing Jessica does not say
+often — that she is proud of her, and that Cassie will make "one hell of an officer".
+
+**The guard.** Eshika answers as "Princess Cascada, this is Eshika Kana", and has been waiting since contact was
+lost with Special Agent Morrow. She wants the squad at the rendezvous at first light; when Cassie points out that
+Libby ordered her to stay, Eshika invokes the guard's authority — "In instances of a direct threat to the life of a
+member of the imperial family, I am authorized to override local military command" — and says she will have the
+argument with Libby herself. The truck carries charged batteries, an extra plasma blade hilt and half a ton of
+thruster fuel. The one question Cassie asks is whether people are still coming down the orbital elevator, and the
+answer is no: all surface traffic has been on hold since the explosion was detected, so Arc is safe on Pinnacle.
+"Celestial out."
+
+**What comes next.** Cassie tells the squad they stay the night and meet half her detail in the morning. Ana asks
+what Libby will say; "Doesn't matter… Right now, when it comes to me, their authority trumps his." Rain is on her
+feet at once — "Don't tell me we're just running away" — and then says the thing that matters: "We have friends who
+might be dead right now. We can't just walk away." Cassie promises they are not: they will "consolidate forces, as
+Arc would say", find out what is happening, and then "hit back".
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Badger Squad** | Cassie as Badger Actual, Rain and Karisa scouting, Ana as Badger Four | `12-` §3 |
+| **Karisa's swap** | Jessica's last-minute replacement, refusing the lead, the nightly coaching | `22-` |
+| **Old Crook Tooth** | A 35-ton spiked terror, the cove, the two boats, the 48 hours | `13-` |
+| **The six missiles** | Fox two, thirty kilometres, the 28 m Culverin and its anchors | `07-` §2 |
+| **The infirmary attack** | Gravity weapon, one dead, three escapees, two stolen Tyros | `11-` §3 |
+| **The southern gate** | Knocked down by the stolen Tyros | `11-` §3 |
+| **Our Lady of Mercy** | Medical response teams; eight casualties counted | `11-` §3 |
+| **Jessica's file** | The package, the Honor's grav-sensor blueprint, the recording | `22-` |
+| **The hidden detail** | Eshika, the grav-truck, the override, the supplies | `12-` §4, `22-` |
+| **The elevator** | Surface traffic on hold since the explosion | `11-` §3 |
+| **Cassie in command** | First squad command; "consolidate forces… then hit back" | `22-` |
+| **Rain's refusal** | "We can't just walk away" | `22-` |
+| **The date** | 9 October; the *Reel Deal* lost just under 48 hours before | log only |
+
+**Matched already, and left alone.** The spiked terror as Vidako's apex predator (`13-`, chs 11, 12, 37, 39); the
+Culverin's seventy tonnes and railgun (`07-` §2, ch. 105); Rain's Outrider and adaptive camouflage (`12-` §7, ch. 117);
+the quarantine and its three patients (`11-` §3, chs 110–111); Our Lady of Mercy as the city end of the medical chain
+(`11-` §3, ch. 104); the *Honor*'s gravitic sensor and the plan to strip it (`12-` §5, chs 116–117); the guard's code
+name for Cassie (`12-` §4, ch. 111); Libby's authority and Marlowe's command (`22-`, chs 101–103).
+
+**Open, filed where the docs keep them.** Who attacked the infirmary, and what the gravity weapon was (`11-` §10,
+new). Who the third quarantine escapee is (`11-` §10, new). Where Dwyer and Milla went with the two Tyros (`11-` §10,
+new). Whether Marlowe and Doctor Emonstone are among the casualties (`11-` §10, new). The callsigns of Badger Two and
+Three (`12-` §8, new). The carried list is in `21-canon-audit.md` §98.
+
+**Not added.** The author's note (the welcome to Eric, Lycantinu and Evernigh, chapter 142 on Patreon and the
+twenty-chapter lead, the Discord, the mech-stat link, and the note on Patrick Stewart's death), the advertisement for
+*Aetheris*, the page furniture, and the dramatis personae's annotations — "First time as squad leader! AI: Lyra",
+"Much happier in a Culverin, thank you.", "Pulling rank.", "Appearing in this chapter as a recording.", "Has
+seniority, not using it.", "Instructor in charge of the actual skill of piloting a mech, and god-king of the
+simulator pods. Acting commander of the academy in this scene.", and "But the tide pools!".
