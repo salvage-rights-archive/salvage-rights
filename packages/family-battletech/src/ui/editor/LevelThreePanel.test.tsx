@@ -140,3 +140,16 @@ describe("a hand-held weapon of several weapons, armor, Artemis and TAG (pp. 79-
     expect(removed.mounts.some((m) => m.equipmentId === "artemis-iv-is")).toBe(false);
   });
 });
+
+describe("a level lowered below Level Three (review 9 T36)", () => {
+  it("hides the panel of a record that holds no option, and shows every option the lowered record holds, each checked, so the rules check can name them", () => {
+    const { container } = render(<LevelThreePanel record={three({ rulesLevel: "standard" })} catalog={catalog} onEdit={vi.fn()} />);
+    expect(container.firstChild).toBeNull();
+    cleanup();
+    const lowered = three({ rulesLevel: "standard", levelThree: { utility: true, armless: true, armored: { engine: true } } });
+    render(<LevelThreePanel record={lowered} catalog={catalog} onEdit={vi.fn()} />);
+    const checked = screen.getAllByRole("checkbox").filter((box) => (box as HTMLInputElement).checked).map((box) => (box as HTMLInputElement).labels?.[0]?.textContent?.split(" (")[0]);
+    expect(checked).toEqual(["Utility 'Mech", "Armless 'Mech", "Armored engine"]);
+    expect(lowered.levelThree).toEqual({ utility: true, armless: true, armored: { engine: true } });
+  });
+});

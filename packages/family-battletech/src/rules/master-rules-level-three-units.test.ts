@@ -247,3 +247,17 @@ describe("a squad's share is the platoon's figure over the squads the book's pla
     expect([entry("jump-lrm").squads, entry("foot-lrm").squads]).toEqual([{ "inner-sphere": 3, clan: 5 }, { "inner-sphere": 4, clan: 5 }]);
   });
 });
+
+describe("a field gun in the anti-'Mech trained column (p. 93: a dash; unsettled point 2 of review 9)", () => {
+  // Our reading of p. 93: the Level 3 Infantry Battle Values Table prints a dash for field guns in the anti-'Mech trained column, where the other equipment prints +1, so a platoon trained against 'Mechs adds nothing for its field guns.
+  // The book bars nothing there (p. 38), so the check is silent and the figure says so.
+  const guns = (antiMech: boolean) => listedInfantryBv1({ ...platoon("motorized-rifle", { antiMech, fieldGun: { weapon: "ac-5-is", count: 2 } }, { options: ["field-gun"] }) }, U);
+  it("adds the guns' weapon figures to an ordinary platoon and nothing to a platoon trained against 'Mechs, and says why", () => {
+    const plain = listedInfantryBv1(platoon("motorized-rifle", { antiMech: false }), U);
+    expect((guns(false).bv ?? 0) - (plain.bv ?? 0)).toBeGreaterThan(0);
+    const trained = guns(true);
+    const trainedPlain = listedInfantryBv1(platoon("motorized-rifle", { antiMech: true }), U);
+    expect(trained.bv).toBe(trainedPlain.bv);
+    expect(trained.notes.join(" ")).toContain("p. 93");
+  });
+});

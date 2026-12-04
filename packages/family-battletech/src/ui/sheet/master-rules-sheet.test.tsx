@@ -161,3 +161,13 @@ describe("the heat data box says how a hot engine runs (Maximum Tech p. 58, T33)
     expect([...current.container.querySelectorAll("svg.bt-sheet text")].map((t) => t.textContent ?? "").join(" ")).not.toContain("6 running");
   });
 });
+
+describe("a jump pack's Jumping MP on the sheet (p. 81, unsettled point 4 of review 9)", () => {
+  // The pack gives Jumping MP by its weight against the 'Mech's, never more than the Walking MP (p. 81: a 4-ton pack is 8 MP to a 10-55 ton 'Mech, so 4 t is 8 half-tons; a 50-ton 'Mech walking 4 gets 4).
+  it("prints the pack's MP beside the jets', and the Level Two sheet prints none", () => {
+    const withPack = (rulesLevel: "standard" | "experimental"): MechRecord => ({ ...under(EDITION, [], { rulesLevel }), mounts: [{ ...mount("p", "jump-pack-is", "CT", 5), amount: 4 }] });
+    const facts = sheetFacts(withPack("experimental"), catalog);
+    expect(facts.jump).toBe("0 (4 with the jump pack)");
+    expect(sheetFacts(withPack("standard"), catalog).jump).not.toContain("jump pack");
+  });
+});

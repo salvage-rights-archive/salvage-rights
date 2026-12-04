@@ -191,3 +191,12 @@ describe("a Level Three 'Mech lowered to Level Two (review 9, T15)", () => {
     expect(said.every((f) => f.cite?.book === MAX)).toBe(true);
   });
 });
+
+describe("Licensed non-canon under Master Rules, Revised is safe where nothing is apocryphal yet (unsettled point 5 of review 9)", () => {
+  it("offers what Level Three offers, and checks a unit at that level without a finding of its own", () => {
+    const ids = (level: "experimental" | "licensed-noncanon") => catalog.offered(MR, { techBase: "inner-sphere", year: null, level }).map((r) => r.id).sort();
+    expect(ids("licensed-noncanon")).toEqual(ids("experimental"));
+    const record = bipedRecord({ editionId: MR, year: null, techBase: "inner-sphere", rulesLevel: "licensed-noncanon" });
+    expect(runChecks(record, catalog).filter((f) => f.level === "error" && /level/i.test(f.message))).toEqual([]);
+  });
+});

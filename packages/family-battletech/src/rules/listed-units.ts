@@ -240,7 +240,9 @@ export function listedInfantryBv1(record: InfantryRecord, units: EditionUnits): 
   for (const o of carriedOf(record, units, entry?.motive ?? "foot")) {
     if (o.bv === "field-gun") {
       const gun = record.fieldGun.weapon === null ? undefined : bv1Entry(record.fieldGun.weapon);
-      if (gun !== undefined && record.fieldGun.count > 0) additions.push({ label: `Field guns: ${String(record.fieldGun.count)} at ${String(gun.bv)}, no ammunition`, points: gun.bv * record.fieldGun.count });
+      // The table prints a dash for field guns in the anti-'Mech trained column (p. 93): nothing is added there (our reading; the book bars nothing, p. 38).
+      if (record.antiMech && record.fieldGun.count > 0) notes.push("Field guns add nothing to a platoon trained against 'Mechs: the table prints a dash in that column (our reading of p. 93).");
+      else if (gun !== undefined && record.fieldGun.count > 0) additions.push({ label: `Field guns: ${String(record.fieldGun.count)} at ${String(gun.bv)}, no ammunition`, points: gun.bv * record.fieldGun.count });
     } else if ("plus" in o.bv) additions.push({ label: o.name, points: o.bv.plus });
     else additions.push({ label: `${o.name}: ${String(narcCount(record))} at ${String(o.bv.perLauncher)}`, points: o.bv.perLauncher * narcCount(record) });
   }

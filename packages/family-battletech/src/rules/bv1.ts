@@ -94,6 +94,16 @@ export function levelThreeNote(levelTwo: number, pages: Iterable<number>): strin
   return `At Level Two this unit is ${levelTwo.toLocaleString("en-US")}. The book's unit tables leave Level Three adjustments out, so the figure printed for a published unit is the Level Two one (${BV1_LEVEL_THREE.book}, p. ${String(BV1_LEVEL_THREE.pages.levels)}${where}).`;
 }
 
+/** The Jumping MP a jump pack gives (Maximum Tech p. 81): its weight over the weight of a jet for the 'Mech's class, never more than the Walking MP. Zero below Level Three, where the item has no rule. Shown on the sheet; the Battle Value adds it x 5 to the final figure (p. 92), not as jets. */
+export function jumpPackMP(record: MechRecord, catalog: Catalog): number {
+  if (!atLevelThree(record)) return 0;
+  const walk = walkMP(record) ?? 0;
+  return equipmentItems(record, catalog).items.filter((i) => stemOf(i.row.id) === BV1_LEVEL_THREE.jumpPack.stem).reduce((sum, pack) => {
+    const perJet = BV1_LEVEL_THREE.jumpPack.tonsPerJet.find((band) => record.tons <= band.upTo)?.tons ?? 2;
+    return sum + Math.min(Math.floor((pack.tons ?? 0) / perJet + 1e-9), walk);
+  }, 0);
+}
+
 /** The ammunition BV a ton of a special round at Level Three (Maximum Tech p. 91): the round's multiplier on the figure of the weapon it feeds (`weaponIds` are the unit's weapons; `hasTag` whether the unit carries a
  * TAG, which the Semi-Guided round's x 6 needs), the LB-X cluster round at 0.75 of its weapon's, the Narc pods at their flat figure. Undefined for a round the table does not name, which the base tables value as before;
  * a string for a round whose weapon the unit does not settle (the reason it is left unvalued). */
