@@ -6835,3 +6835,193 @@ K2-155d ruins a second account of their end.
 43. What is the entity's species, and did any of its kind survive the bombardment? — `06-` §3 (new).
 
 44. Are the dead of K2-155d the entity's species, and which account of their end is right — ch. 93's self-nuclear war or ch. 130's enemy fleet? — `11-` §2 and §10 (new).
+
+## 107. Chapter 131 (Our Lady of Mercy), checked
+
+**What the chapter adds.** The night after the summit: the three Kestrel pilots wait at the lake while Vee's sunken
+machine settles, Arc swims her to shore, and a Saker takes them to Our Lady of Mercy because the infirmary is
+wrecked. The next morning the cadets are gathered in the seventh-floor west wing; Cuevas and Belval report from a
+drone over the summit; Marlowe confirms both missing cadets are in custody, Vogel is dead and the entity is
+destroyed, ends the first semester early, and orders Arc, Cassie and C'rise to Auctoritas Station for an Imperial
+Intelligence debrief. Jessica Morrow wakes and asks for Cassie.
+
+**Where each claim sits.**
+
+1. **The lake wait and Vee's rescue** (`11-`; `12-`; `22-`). Thirteen metres of water, thirty-metre Kestrels,
+   supplies and two BA-50s; Vee panics, Arc swims her ashore, Goddard laughs and shares pound cake.
+
+2. **Our Lady of Mercy and room 742** (`11-`; `19-`; `22-`). The infirmary is wrecked, so the pilots are flown
+   downtown; Cassie is in room 742 for neurology tests, Iceni reaches the planetary net and Lyra, and Cassie tells
+   Arc "It hurt. A lot."
+
+3. **The waiting room and the press** (`11-`; `22-`). Cuevas and Belval narrate drone footage of the summit;
+   Cassie defends a free press and C'rise compares it with LeShaii mind-touching.
+
+4. **Both missing cadets** (`06-`; `11-`; `22-`). Marlowe confirms both are "safely in custody, and being seen to";
+   the cast rows for Milla Cieszyński and Lucy Dwyer now say they are alive.
+
+5. **The minds** (`11-`; `22-`). C'rise asks whether they have been freed; Marlowe repeats only "They're being seen
+   to." The question narrows from survival to control.
+
+6. **Vogel and the entity** (`06-`; `11-`; `22-`). Vogel "did not survive the engagement"; the entity "brought back
+   from K2-155d" was destroyed "so far as any of the Honor's grav-sensors can tell."
+
+7. **The semester** (`11-`; `12-`). Townshend ends the first semester early; current marks stand if the remote work
+   is completed; the break is more than two months; cadets return in January "as normal" if nothing changes.
+
+8. **The Auctoritas orders** (`11-`; `22-`). Arc, Cassie and C'rise are ordered to report to Auctoritas Station with
+   Marlowe, Beckford and Emonstone for an Imperial Intelligence debrief; a ship is coming from Terra.
+
+9. **Cassie's mech** (`22-`). She wants Lady Ren repaired and given digitigrade legs like Marlowe's Revenant Wolf and
+   C'rise's Pulsar.
+
+10. **Jessica Morrow** (`22-`). The guard relays that Special Agent Morrow is awake and asking for Cassie.
+
+**What the sweep checked and corrected.**
+
+1. **`11-` §2's K2-155d row said the chapter did not name the world.** Ch. 131 has Marlowe name K2-155d outright.
+   The row now records the identification as on the page, not an inference, and the open item is corrected the same
+   way.
+
+2. **`06-` §3 cited an orbital bombardment to ch. 132.** The line is Arc's in ch. 130, before the entity's death;
+   the citation is corrected to ch. 130 and the section now carries ch. 131's destruction report.
+
+3. **The open list still asked whether Milla and Lucy were taken alive.** Ch. 131 answers it: both are in custody.
+   The item is removed, and `22-`'s two cast rows now say they are alive.
+
+4. **The open list still asked what Marlowe's plan for the alien mind was.** Ch. 131 has the operation concluded and
+   the entity destroyed with no plan stated. The item is removed as moot, and `11-` §10 marks it so.
+
+5. **The surviving-cadet item still named Marlowe and Vijay.** Ch. 131 has Marlowe on crutches and Vijay offering
+   her a seat; the item is narrowed to Rain, Abioye and Charlotte.
+
+6. **Jessica Morrow's injury item stopped at "in hospital".** Ch. 131 has her awake and asking for Cassie. `22-` and
+   `11-` §10 now record the advance without claiming she is fully recovered.
+
+7. **The Terra item was still open at "who sends".** Ch. 131 has a ship from Terra ordered to collect the witnesses
+   for Auctoritas; the item is advanced, with the ship and officers still unnamed.
+
+8. **The K2-155d end-account item treated identity and end as one question.** Ch. 131 closes the identity; the
+   self-nuclear versus enemy-fleet split remains. The item is narrowed to the end account.
+
+9. **The carried list still had 44 items.** Two are closed (Milla/Lucy alive; Marlowe's plan moot) and two are added
+   (the Auctoritas debrief and "Wik"; the early semester and remote work). The list remains at 44.
+
+10. **The chapter's cast and settings were not in the docs.** `22-` now carries Marlowe, Arc, Cassie, C'rise,
+    Goddard, Vee, Milla, Lucy, Jessica and Vijay; `11-` carries Our Lady of Mercy, the academy infirmary, Mount
+    Tlāloqueh and K2-155d; `12-` carries the early end of term; `19-` carries Iceni and Lyra at the hospital.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on
+   a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10
+   (carried, advanced).
+
+3. What became of Daniel Brantly — ch. 130's memory shows the first human landing and the entity's clumsy first
+   contact killing Vogel's husband, then its later use of his face and voice; C'rise's reading is marked — `11-` §10
+   (carried, advanced).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie's family meets her at Auctoritas — ch. 131 has a ship from Terra ordered to
+    collect Arc, Cassie, C'rise, Marlowe, Beckford and Emonstone for debrief at Auctoritas Station; Cassie leaves
+    Vidako, but the ship, its officers and any family meeting are unnamed — `11-` §10 (carried, advanced).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8
+    (carried).
+
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
+
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
+
+27. Whether Lynn Clarke becomes Cassie's fourth — `12-` §8 (carried from §96).
+
+28. The full extent of Jessica Morrow's and Chief Jastrow's injuries — ch. 131 has Jessica awake and asking for
+    Cassie; Jastrow has lost an arm — `11-` §10 (carried, advanced).
+
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
+
+30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 131 confirms the entity was brought
+    back from K2-155d and destroyed, but still leaves the infirmary weapon unstated — `11-` §10 (carried, advanced).
+
+31. The callsigns of Badger Two and Three — `12-` §8 (carried).
+
+32. Whether the cornibus on Mount Tlāloqueh is being controlled, and by what — ch. 128 has Marlowe kill it; ch. 130
+    finds it dead, no controller shown — `11-` §10 (carried).
+
+33. What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and whether their minds can be freed — ch.
+    131 confirms both are alive and in custody; Marlowe says only "They're being seen to" — `11-` §10 (carried,
+    advanced).
+
+34. Whether Amity Vogel was directing the work of her own will — ch. 130 has the entity whisper to her in her
+    husband's face and voice and instruct her; ch. 131 confirms she did not survive, but does not settle her agency —
+    `11-` §10 (carried, advanced).
+
+35. Whether the cordon on Mount Tlāloqueh had eight 'Mechs or seven, and who the third Outrider was — ch. 129 has
+    Goddard call it "two full squads of mechs down there now", which reads as eight by the four-machine standard,
+    while the named machines still come to seven — `12-` §8 (carried, advanced).
+
+36. Did the pilot Ana Va'ai hit survive, and did either stolen-Tyro pilot eject? — ch. 129 has the railgun spin the
+    Tyro and tear an arm off, and one ejection seat is seen — `11-` §10 (new).
+
+37. What happened to Rain, Abioye Taiwo and Charlotte Sixkiller after the scream dropped their machines — ch. 131
+    confirms Marlowe and Vijay alive, but does not name those three — `11-` §10 (carried, advanced).
+
+38. Who destroyed the entity's species — the fleet of many warships and the cylindrical-tank aliens C'rise does not
+    recognize — and why? — `06-` §3; `11-` §10 (new).
+
+39. What was the black, crown-topped ship, and how did a mind without a body leave its dead world? — `06-` §3 (new).
+
+40. Did the beacon's signal reach the entity's own kind, and are the hundreds of ships in its memory or vision coming
+    to Vidako? — `06-` §3 (new).
+
+41. What is the entity's species, and did any of its kind survive the bombardment? — ch. 131 reports this entity
+    destroyed; any others remain open — `06-` §3 (new).
+
+42. Which account of K2-155d's end is right — ch. 93's self-nuclear war or ch. 130's enemy fleet — now that ch. 131
+    names K2-155d? — `11-` §2 and §10 (new).
+
+43. What does Imperial Intelligence want from the first-contact witnesses at Auctoritas Station, and who is "Wik"? —
+    ch. 131 ends with the orders and the name, no debrief — `11-` §10 (new).
+
+44. What does the early end of the first semester and the remote work mean for the cadets' qualifications and the
+    January return? — ch. 131 sets the terms, but not how the remote work will run or what happens if the academy is
+    not ready — `11-` §10; `12-` §8 (new).
