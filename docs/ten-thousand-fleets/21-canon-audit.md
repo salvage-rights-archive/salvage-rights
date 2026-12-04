@@ -5721,6 +5721,158 @@ Kestrel's atmospheric flight priced at a speed floor and about five minutes of f
 
 35. Whether a Kestrel can hold atmosphere long enough to be useful — Vee's 260 km/h floor against Natalie's five minutes — `07-` §9 (new).
 
+## 100. Chapter 124 (Mount Tlāloqueh), checked
+
+**What the chapter adds.** Badger Squad's first field operation under Marlowe's orders: the imperial guard camp on a
+creek, the resupply, the pursuit of Vogel and the two stolen Tyros, and the inference that fixes their destination at
+Mount Tlāloqueh. It is also where Jessica's fate stops being an open question — a fractured skull and a
+concussion, stable at Our Lady of Mercy — and where her recruitment is shown for the first time: the Maldives,
+Wik Void Skimmer, the University of Tarsus and a decade of service. Cassie's dissociation, named and talked down by
+Lyra, is the chapter's quiet character beat.
+
+**Where each claim sits.**
+
+1. **The camp** (`12-` §4, `11-` §3). The creek upstream of the estuaries, the netted tents, the fencing,
+   the drone controller, the comms watch and the dozen guards.
+
+2. **Jessica and Clarke** (`22-`, `11-` §3). Fractured skull, concussion, stable; Clarke's sprained ankle and the
+   rank she pulled for the news.
+
+3. **The Maldives flashback** (`11-` §3, `22-`). July, the wet sand, Wik's introduction, Tarsus criminology,
+   the "baby face," neural lace and the decade.
+
+4. **Jessica's family** (`22-`). Parents who met in fleet, the marine brother, the grandfather and great-uncle from
+   the Singularity, and Billy at Hyperborea.
+
+5. **Marlowe's orders** (`12-` §3). Follow the trail, do not engage, keep the Culverin back, report before
+   closing, return fire if fired on.
+
+6. **The resupply and pursuit** (`12-` §3, `22-`). Forty-five minutes to full batteries and fuel; Karisa and Rain
+   ahead, Cassie with the Culverin and grav-truck, hourly calls, Rain sent back for a signal.
+
+7. **Mount Tlāloqueh** (`11-` §3, `06-` §3). Three thousand metres, the highest point in the local
+   range, one of the few named peaks, and Cassie's reading of why the stolen machines would go there.
+
+8. **Vogel named** (`22-`, `11-` §10). Marlowe's "Vogel and those two stolen mechs," and Cassie's intent to stop
+   her contacting anyone.
+
+9. **The AI** (`19-`). Lyra's posteromedial-cortex reading and the word "dissociating."
+
+10. **The equipment and the date** (`07-` §1, `23-`). Eshika's black skinsuit and flechette pistol; 10 October
+    2848, the day after ch. 122.
+
+**What the sweep checked and corrected.**
+
+1. **The third escapee was already settled by ch. 123.** `11-` §10 records the security footage of **Vogel** floating out of the rubble with Dwyer and Cieszyński, and ch. 124's pursuit orders name "Vogel and those two stolen Tyros" again. The chapter does not say in as many words that she left quarantine with them, and nothing here reopens the identification.
+
+2. **Our Lady of Mercy was credited with the guard's wounded from this chapter.** The row said "the imperial guard's
+   wounded from the attack are taken to it in the same week (ch. 124)." Ch. 124 has nearly a dozen injured brought
+   from the wrecked infirmary, Jessica among them, and does not say they are guards; the row now records what the
+   chapter says and leaves the guard's own wounded to ch. 131.
+
+3. **Jessica's row stopped at "nothing says whether she survives."** Ch. 121's row ended there and ch. 122's added
+   only the recording. Ch. 124 supplies the injury and the hospital, so the row now carries the fractured skull,
+   concussion and stable condition, and Clarke's sprained ankle.
+
+4. **The chapter's two bearings do not agree.** It opens in the jungle **southeast of San Teodoro** but has Marlowe
+   put the stolen mechs' heading as "the mountains to the west of the city." Both are recorded in `11-` §3 and
+   the log; neither is treated as the correction of the other.
+
+5. **"A sprained angle" is the capture's typo for "ankle."** The docs use the ankle and the log records the reading
+   rather than quoting the error into the body.
+
+6. **`12-`'s Badger Squad row cited ch. 124 without any of its content.** The row now carries the guard camp, the
+   resupply and the pursuit orders, and the callsign note records that ch. 124 also uses only Badger Actual and
+   Badger Four.
+
+7. **`19-`'s "Monitor the host's body" row had no dissociation example.** Lyra's cortex reading and Cassie's
+   breathing are added.
+
+8. **`07-` had the guard exosuit and Jessica's pistol without the field dress.** Ch. 124's black skinsuit underlayer
+   and Eshika's flechette pistol are appended to the two rows.
+
+9. **`22-`'s Wik row lacked the recruitment scene.** The Maldives, the Panama hat and "most people see what they
+   expect to see" are added.
+
+10. **Mount Tlāloqueh had no setting row** even though the entity in `06-` §3 is the one later chapters put there. `11-` §3 now records the mountain's height, its place in the range, the inferred destination
+    and the bearing split, and `06-` §3 notes that ch. 124 puts no entity on the page.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10 (carried, advanced).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (carried).
+
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
+
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
+
+27. Whether Lynn Clarke becomes Cassie's fourth — `12-` §8 (carried from §96).
+
+28. Whether Jessica Morrow survived, and what became of Doctor Seung and Chief Jastrow — Jessica is shown alive in ch. 122; Seung and Jastrow remain unaccounted — `11-` §10 (carried, advanced).
+
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
+
+30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 123's broadcast rules out the known weapons and the fleet has no match, but names neither attacker nor device — `11-` §10 (carried, advanced).
+
+31. Where Dwyer and Milla went with the two Tyros, and what they intend — ch. 124 has Badger Squad following their trail towards Mount Tlāloqueh under Marlowe's orders, with **Vogel** named as the third fugitive — `11-` §10 (carried, advanced).
+
+32. Whether Doctor Emonstone is among the dead or injured — Marlowe's broken leg is answered in ch. 123; Emonstone is not — `11-` §10 (carried, part-answered).
+
+33. The callsigns of Badger Two and Three — `12-` §8 (carried).
+
+34. Whether C'rise is sent down to the surface, and whether Arc escorts her — `12-` §8 (new).
+
+35. Whether a Kestrel can hold atmosphere long enough to be useful — Vee's 260 km/h floor against Natalie's five minutes — `07-` §9 (new).
+
+36. Why Vogel is taking the stolen Tyros to Mount Tlāloqueh, and what she expects to find there — `11-` §10 (new).
+
+37. Who Vogel is trying to contact from the mountain, and whether there is a dissident cell or infiltrators on Vidako — `11-` §10 (new).
+
 ## 102. Chapter 126 (Insertion), checked
 
 **What the chapter adds.** The insertion itself: C'rise is the asset Marlowe calls down to the mountain, and she
