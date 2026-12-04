@@ -6152,3 +6152,209 @@ the Discord, the mech-stat link and the research note on pilot meals and South A
 advertisement for *Stillore: Shard and Canvas*, the page furniture, and the dramatis personae's annotations — "Idle
 thoughts on expanding the mech program... Maybe someday he'll get to put them into action...", "Sempai!", and
 "Eats the bacon and twists the knife."
+
+## Chapter 120 — The Wing
+
+5 October 2848, Pinnacle Station, Vidako, and the station's simulator hall. On the night of the first flight,
+Arc calls Cassie from his bunk; three days later he flies the Kestrel himself and is given a wing of his own.
+
+**The call.** The day's flying was two hours in low orbit — "really exciting, and really beautiful, and really
+strange, and then really boring after a while" — with the nukes left out of the racks and the actual piloting
+still to come: Thursday and Friday in the dual cockpit, with Britta holding an override code. Cassie tells him
+she is the best pilot in their year and maybe the school, that she would be lost in a Kestrel but would take a
+Janissary against any upperclassman, and that she "almost had" Marlowe on her qualification. She is out the next
+night with **Jessica**, **Rain** and **Ana Va'ai**, whose Culverin "fills your squad out good."
+
+**The instructor.** Lieutenant Goddard's syllabus starts with fuel: "You always, always need to be aware of how
+much fuel you have left," said after Vee burns every drop zipping across Chel's surface. Pika answers "You
+wouldn't fly a shuttle like this" with "Yes, she would." The physics is flat and unsentimental — 250 kilometres
+an hour off the catapult and no friction to stop you — so the week is refuelling next: matching a moving
+carrier's course so its **boom officers** can run a flying boom, "a telescoping, rigid tube", into a Kestrel's
+tanks. It is finicky, exacting flying, and they crash, break booms and spray fuel into vacuum more often than
+they succeed; when it works it doubles time on station. Catapult launches, landings, paired dogfights and
+atmospheric entry follow.
+
+**The wing.** The four of them are ad-hoc: Arc and Vee in Kestrels, Pika learning a Leviathan, C'rise in the
+Pulsar. The Kestrels are 80 t, outmass every land 'Mech but a Riptide, carry heavier weapons at longer range than
+a Janissary, and are protected by **ablative tiles** rather than the reinforced silicon nitride ceramic of the
+land machines — better against re-entry heat, worse against weapons.
+
+**The Pulsar's seat.** C'rise's machine cannot use the boom without an adapter Natalie's techs kludge together,
+and cannot give up its control system at all: "The crystals are seeded all through the body of the mech. Without
+them, I wouldn't be able to control a Kestrel anyway." Goddard asks about moving her into a training Kestrel and
+drops it. Nadarajah flies with C'rise behind him in a spare ejection seat bolted in by the techs — Natalie's
+"Todo está perfecto" against his "If this breaks my neck…" — and the first day is a slow launch under the
+Pulsar's own power, the catapult only on Friday.
+
+**The mess hall.** C'rise considers switching programmes: "I could do patrols with Cassie and Rain. They need a
+fourth person, anyway." Arc says that fourth will be **Lynn Clarke** by the end of the year — the imperial guard
+sent a second person to get neural lace so Cassie has two bodyguards in the jungle, and he bets the fleet keeps
+the three together for a first tour — and Pika objects that Clarke is a year behind. Vee's answer is the list of
+what C'rise brings. Arc's is the wing: "This is our wing, for the next two and a half years."
+
+**Thursday.** Arc and Britta through the airlock to six techs; **Bachman**, her crew chief, reports the override
+ready on the front seat. Arc straps in, Iceni connects — "after three days of awkwardness, it felt right" — and
+the Kestrel's shape is the strangest yet: no hands, two built-in heavy lasers each massing more than any of its
+four limbs, legs and upper arms "more suggestions than anything else", wings with no human equivalent, and Vee's
+feathers suddenly enviable. The catapult, the checks, and then "This is Kestrel unit one-twin. All systems are go
+for launch." He flies spirals and spins in vacuum, and when he turns to the other three machines Goddard cuts
+into the net: "Amend that, Sandhurst. As of this moment, you are **Goshawk Actual**." "Goshawk Wing, form up."
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The wing and its name** | Goshawk Actual, four machines, two and a half years | `12-` §3 |
+| **The training syllabus** | Fuel, boom refuelling, launches, dogfights, re-entry | `12-` §6 |
+| **The flying boom** | A rigid telescoping tube, doubling endurance | `07-` §2 |
+| **The Kestrel from inside** | No hands, heavy lasers, vectoring legs, ablative tiles | `07-` §2 |
+| **The Pinnacle sim hall** | A wing of pods and one catwalk terminal | `11-` §3 |
+| **Cassie's patrol** | Jessica, Rain and Ana Va'ai's Culverin | `22-` |
+| **Arc's first Kestrel flight** | Britta's override, Iceni, unit one-twin | `22-` |
+| **C'rise's second seat** | Crystals through the chassis, Nadarajah in front | `22-` |
+| **Goddard's correction** | "Amend that, Sandhurst" | `22-` |
+| **Bachman** | Britta's crew chief, override on the front seat | `22-` (new row) |
+| **The adapter's approval chain** | Marlowe, then Townshend; the *Honor*; second lift | `12-` §8 |
+| **C'rise's offer to switch** | Patrols with Cassie and Rain | `12-` §8 |
+| **Clarke as Cassie's fourth** | Arc's prediction, Pika's objection | `12-` §8 |
+
+**Matched already, and left alone.** Wing as four machines (`12-` §3, ch. 103); the Kestrel at 80 t and two
+heavy lasers (`12-` §7, `07-`); the integrated heavy lasers and the sacrificed hands (`07-`, ch. 1); the Pulsar
+at 50 t with crystals grown through the armour (`22-`, ch. 73); the zero-g course and Lieutenant Goddard (`12-`
+§6, ch. 117); Natalie's tech crew (`22-`); Britta Lange as the Kestrel instructor (`22-`, ch. 117); Ana Va'ai's
+Culverin and its unit number (`22-`, `12-` §8, ch. 117); the *Honor* (`12-` §5); the imperial guard's second
+neural lace (`22-`, ch. 113).
+
+**Open, filed where the docs keep them.** Whether the Pulsar's boom adapter passes (`12-` §8, new). Whether
+C'rise stays in the pilot programme (`12-` §8, new). Whether Lynn Clarke becomes Cassie's fourth (`12-` §8,
+new). The Olly/Ollie spelling and Nadarajah's class (`12-` §8, carried). What the psychic event on Bian did
+(`11-` §10, carried). Whether Britta Lange is a spy (`11-` §10, carried). How a 'Mech's unit number is assigned,
+now with "unit one-twin" beside Culverin 366 (`12-` §8, carried).
+
+**Not added.** The author's note (the new Patreon subscribers, chapter 140 on Patreon, the Discord, the mech-stat
+link, and the Smithsonian note on catapult speeds), the *Verdant: Runewyld* advertisement, the page furniture, and
+the dramatis personae's annotations — "Idle thoughts on expanding the mech program, at the beginning of this
+chapter. Has his squad.", "Pointing out that comparison is the thief of joy, or something.", "Driving
+instructor.", "Drew the short straw.", "Totally safe. 100%", "Still having mech doubts.", "The mother of
+invention.", "Has been punished by the universe with the existence of Vee.", "Wouldn't fly a shuttle like that?
+Try have flown a shuttle like that."
+
+## Chapter 121 — The Fourth Body
+
+5 October 2848, Academy Hill: the grounded *ISS Olybrius*, the campus, and a laboratory on the infirmary's second
+sub-basement. The day before Cassie's patrol leaves, and the third attempt at the gravity-sensor test later that week.
+
+**The substitution.** Jessica finds Karisa Lynstan-Hanigata coming back from the grounded shell of the *ISS
+Olybrius* — "The Olly" — which had been, in life, an eight-thousand-ton frigate capable of delivering sixty marines
+and forty-eight missiles, and is now a classroom with only one functioning reactor and her entire armament stripped.
+She asks Karisa to take her spot in Cassie's patrol when it leaves tomorrow: Libby has already signed off, Karisa
+flies the right machine, and out of Jessica's available options she is the one she mostly trusts. Karisa works out
+the rest — Jessica wants an Outrider with the squad even if it is not hers — and asks why Jessica is not going. "I
+want both her and the boyfriend off campus this week," Jessica says, and when Karisa's voice rises: "If that's what
+it has to be, then yes. This is a request from the imperial guard. Go with her and watch her back for me, please. I
+need to stay here." Karisa agrees on one condition: "But I'm bringing Flopsy. Cassie better not give me a problem
+about it." Jessica expects Cassie to consider it a selling point.
+
+**Cassie's anger.** The next morning Cassie catches her before breakfast is over: "The fuck do you mean you're not
+coming?" Her objections are that a squad leader should choose her own replacement and that Jessica had time to talk
+to Karisa but not to her. Jessica answers that she was not certain Beckford would be ready until yesterday, that she
+went to Marlowe, that she has no other imperial guard to send, and that a sealed file is going to Lyra — if anything
+goes wrong, Cassie and Lyra are to open it and do what it says. Cassie wants to be there for the gravity-sensor test
+and wants C'rise there too; Jessica refuses both. The infirmary will have marines and part of the detail, C'rise is
+safe on Pinnacle, and Cassie will be safe in the jungle — "Relatively safe," she corrects herself. "But Sandhurst
+won't be with you, so it'll probably be fine." Cassie's grin at the mention of her boyfriend is, in Jessica's reading,
+adorable enough that the empress has noticed it.
+
+**The guard moves.** Jessica walks Cassie to the south end of campus and watches *Lady Ren* leave, then turns on an
+earpiece: "Celestial has left San Teodoro. Team Redoubt, proceed to fallback point." Eshika Kana answers for the
+contingency team and leaves. The detail is no longer subtle: after New Toledo and the full detail, Jessica has brought
+exosuits, sidearms, drones and enough equipment to go to war. The suit is the **Aachen Bionics armoured exosuit,
+version 5.3**, made on Terra exclusively for the imperial guard: contoured braces on powered systems that let her
+lift ninety kilograms as easily as ten and deadlift nearly nine hundred on her best day, ceramic plates over a
+shock-absorbing gel, a helmet and visor rated to fifty-calibre, and an interface for Aegis fitted over the months
+between semesters. Aegis reports the battery at ninety-nine percent, hooked into her **flechette pistol** and able to
+adjust the force of the powered systems; it thinks it could jump her onto a single-storey roof without breaking bones,
+and asks why she has not found a way to get rid of Doctor Emonstone as well. Jessica's answer is that Isla has no
+security until she and Orion are married, and no authority over her at all — "But if I can keep her safe, I will."
+
+**The people at the door.** Kaia is waiting with Lynn Clarke and two other imperial guards, and half a dozen fully
+armoured marines. Lynn's braids and hairfalls are gone, leaving a pale, raw, still-healing scalp with silver lines
+under the light of the binary stars; she says it looks like ass and hurts, and that she would be upset if it had not
+come with "my new best friend in the entire world". When Jessica starts to say "Lynn", the other guard objects —
+"Nil" — and Jessica manages not to slap her healing scalp: "Agent Clarke. With me." Kaia is in charge outside;
+Jessica and Clarke take the elevator down.
+
+**The test.** In a laboratory on the second sub-basement, Doctor Beckford and Isla Emonstone, an engineer from the
+crew of the *Honor* and Chief Jastrow have first torn apart and then reassembled an entire grav-sensor system, with
+parts still swept aside. Doctor Seung and Commandant Marlowe are there, and Rear Admiral Townshend has approved the
+test on condition that the infirmary be clear of every other patient: Seung has released the last first-years from
+recovery and sent the corpsmen and the battlefield-medicine cadets home, and the admiral has lent marines from the
+*Honor* in addition to Technician Third Class Aviz.
+
+The first attempt kills every light in the laboratory. Aviz and Jastrow spend the next day wiring the sensor into the
+academy's main power instead of the infirmary's, which means a trench a hundred yards long through the grass in the
+middle of campus; Seung's laboratories cannot handle ship-grade sensors. The second attempt cannot get fine enough
+resolution, and another day of adjustments follows, with Jessica, the marines and the guards ready to fight each
+time. The third attempt is Friday morning. The power holds, Aviz runs the scan, and the screen gives numbers: "Three
+moving targets, massing between sixty and seventy kilograms each... And there's a fourth massing about ninety
+kilograms." The image is a monochromatic blur rather than a picture: Dwyer and Cieszyński on one side of the
+corridor, and two more on the other, one larger and one smaller, standing close together. Aviz drags the angle around
+until one source fills the screen. "That's a head, isn't it?" Lynn asks. "But the top..." Jessica, a dinosaur kid,
+says it first: it reminds her of a **Protoceratops skull** — almost human around the jaw, but with openings in the
+bone frill like a frame, the way some ceratopsians are built. No alien life form on record fits it. Marlowe says the
+academy now has evidence of an unidentified alien life form infiltrating the campus and starts to initiate security
+protocol. Then Emonstone asks: "Did it just look at the sensor?"
+
+**The wave.** The lights flicker, Aviz slaps the sensor, and every instinct Jessica has says to get out. She grabs
+Isla by the upper arm. "Gravity wave!" Aviz shouts, and the laboratory floor erupts: pipes, wiring, support beams and
+insulation spray up, a piece of twisted metal spears Aviz through the chest and out his back, and the floor beneath
+Doctor Seung collapses and takes her down with a shriek. The wave tears a shaft from the third subbasement through
+every floor of the infirmary and out of the roof; rubble comes down, and Jessica shoves a screaming Isla into a
+corner and covers her with her own body, thinking that she should have put the damned helmet on. Doctor Vogel, Lucy
+Dwyer and Milla Cieszyński rise up through the wreckage as if lifted by an invisible hand, with chunks of rubble
+floating around them; the red geometric rash on Dwyer and Cieszyński has reached their foreheads. Jessica catches a
+glimpse of Jastrow half buried and not moving. Kaia's voice cracks in her earpiece — "Agent Morrow, come in!" — and
+then an attention, a focus like a great weight, settles on her. She draws the flechette pistol and fires in one
+motion at Amity Vogel's head; the dart veers aside at the last moment and ricochets off the wall. Then a pain like her
+skull being torn open drives her to the floor, she tastes blood, her vision blurs, and she knows nothing more.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The Olly** | *ISS Olybrius*, 8,000 t frigate, 60 marines, 48 missiles, one reactor, stripped, a classroom | `12-` §5, §6 |
+| **The substitution** | Karisa takes Jessica's place, Libby's approval, Flopsy | `12-` §3, `22-` |
+| **Cassie's patrol** | Leaves 6 October with Cassie as squad leader | `12-` §3 |
+| **Team Redoubt** | Eshika Kana's contingency team, fallback point | `12-` §4, `22-` |
+| **The code name** | "Celestial" again, on the guard net | `12-` §4 |
+| **The Aachen suit** | v5.3, powered lift, .50-cal visor, Aegis interface | `07-` §1, `19-` |
+| **The flechette pistol** | .50 dart, Aegis-linked, deflected from Vogel's head | `07-` §1 |
+| **The grav sensor** | Ship-grade array, main power, 100-yard trench, four masses | `07-` §1, `11-` §10 |
+| **The fourth body** | About 90 kg, ceratopsian skull, gravity wave, looks at the sensor | `11-` §10, `06-` §3 |
+| **The patients** | Lifted through the wreckage, rash to the foreheads | `11-` §3, §10, `22-` |
+| **The casualties** | Aviz dead; Seung falling; Jastrow buried; Jessica down | `11-` §3, `22-` |
+| **Kievit as RA** | Jessica's new Residential Advisor | `22-` |
+| **Lynn's head** | Braids gone, "Nil", "Agent Clarke" | `22-` |
+| **The RD-3** | Outrider variant with six drone docks, carrier-only | `12-` §7 |
+| **The Olly's class** | Full name settles the Ollie/Olly spelling | `12-` §5, §8 |
+
+**Matched already, and left alone.** Flopsy and Karisa's first class (`22-`, chs 3, 35, 94); the guard exosuit and
+its contoured braces (`07-` §1, ch. 111); the flechette pistol's stat line (`07-` §7.1, already citing ch. 121);
+the *Ollie* as the second teaching ship (`12-` §5, chs 116, 119); Jessica's code name **Celestial** and the guard
+net (`12-` §4, ch. 111); the quarantine corridor and its three patients (`11-` §3, §10, chs 110–111); Aegis as
+Jessica's AI (`19-`, chs 81, 98); Marlowe's Amarok and Cassie's Lyra (`11-` §7, `19-`); the shadow-life hypothesis
+(`11-` §10, ch. 116); Pinnacle as C'rise's safe posting (`11-` §3, ch. 119); the *Honor*'s marines (`12-` §5).
+
+**Open, filed where the docs keep them.** What the fourth body is, and whether it is the fourth mind (`11-` §10,
+advanced). Where the three patients and the fourth body went after the gravity wave (`11-` §10, new). Whether Jessica
+survived, and what became of Seung and Jastrow (`11-` §10, new). Whether the sensor test confirms shadow life (`11-`
+§10, new). The carried list is in `21-canon-audit.md` §97.
+
+**Not added.** The author's note (the Patreon lead at chapter 141, the Discord, the mech-stat link, and "Jessica
+chapter! Could also be titled 'shit hits the fan.'"), the advertisement for the culinary progression fantasy, the
+page furniture, and the dramatis personae's annotations — "Shuffled off to relative safety in the jungle. AI: Lyra",
+"Did not, it turns out, take quite enough precautions. AI: Amarok", "Appeared in precisely one chapter before his
+death.", "First class cadet at the academy. Pilots a Kestrel. Driving instructor." (for Britta Lange, who does not
+appear in the chapter), "Made a thing.", "Enjoys holding a dinner party spell bound to his genius.", "Not in position
+to help.", "Somewhat sensitive to the fact that she needs help in this crisis.", "Heading up the contingency team.",
+"Exit stage left.", "Tagged in.", "Shorn of all hair. Miserable.", and "Falling."

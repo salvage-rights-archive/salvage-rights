@@ -5052,3 +5052,235 @@ spelling and Nadarajah's class.
 24. Whether the academy's second teaching ship is the **Ollie** (ch. 116) or the **Olly** (ch. 119) — `12-` §8 (new).
 
 25. Whether **Nadarajah** is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (new).
+
+## 96. Chapter 120 (The Wing), checked
+
+**What the chapter adds.** The wing as a working unit rather than a plan: four machines, a name given on the spot,
+and a training syllabus behind it. It is also the first chapter to put Arc in a Kestrel, the first to price the
+Pulsar's incompatibility with imperial equipment in a concrete piece of hardware — the refuelling adapter — and the
+first to say out loud that C'rise is the test case for every LeShaii pilot after her.
+
+**Where each claim sits.**
+
+1. **The wing** (`12-` §3, Screamer Wing and Goshawk Wing rows). Composition, call signs, the ad-hoc arrangement
+   and the two and a half years Arc gives it.
+
+2. **The syllabus** (`12-` §6, the Pinnacle zero-g course row). Two hours a day, the simulator hall, fuel
+   discipline, boom refuelling, launches, landings, dogfights and re-entry.
+
+3. **The flying boom** (`07-` §2, new row). The tube, the boom officers, the training failure rate, the doubling of
+   endurance, and the approval chain for the Pulsar adapter.
+
+4. **The Kestrel** (`07-` §2, prose). No hands, the mass of the lasers, the vectoring limbs, the wings and the
+   ablative tiles against the land 'Mechs' ceramic.
+
+5. **The cast** (`22-`). Arc's first flight, Cassie's claim and her patrol, C'rise's seat and her offer, the wing's
+   other two pilots, Goddard's teaching and correction, Nadarajah's ride, Ana Va'ai's Culverin, and Bachman's row.
+
+6. **The questions** (`12-` §8). The adapter's test, C'rise's programme, and Clarke as Cassie's fourth.
+
+**What the sweep checked and corrected.**
+
+1. **Goddard was recorded as a man.** `22-`'s row said "the first time the docs see him", and ch. 120's narration is
+   "she" throughout — the instructor, the terminal on the catwalk, the correction on the net. Corrected to "her"
+   and the chapter's teaching added.
+
+2. **The two wing names are not interchangeable.** Arc's first call is "Screamer Wing" and Goddard corrects it to
+   "Goshawk Actual" in the same breath; the rows now say which is his and which he relieved, rather than leaving
+   two names with no owner.
+
+3. **"Unit one-twin" is a third numbering form.** `12-` §8 carried the unit-number question with unit 1056, unit
+   seventeen, unit twelve and Culverin 366; the chapter's spoken call sign is added as a data point without a rule,
+   not as a system.
+
+4. **The Pulsar cannot simply be replaced.** Ch. 120 has C'rise explain why the control system cannot move to a
+   training Kestrel — the crystals are seeded through the chassis — which is stronger than the general "not
+   designed for imperial technology" note, and is recorded in her row rather than as an open question.
+
+5. **The cast list's annotations are not narration.** "Drew the short straw" is the dramatis personae's joke about
+   Nadarajah; the fact recorded is the bolted-in spare seat and his line about his neck.
+
+6. **The date is the chapter's opening night.** Ch. 120 is headed 5 October 2848 and opens that night, with the
+   patrol "tomorrow night"; the log dates the call to the evening of the first flight and the Thursday flight to
+   three days later, and records no contradiction.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth mind on infirmary sub-level two was — `11-` §10 (carried).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried; ch. 117's four-per-test added).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried; Culverin 366 and "unit one-twin" added).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried; Cal's Alu'kan-carrier rule and the *Galerius* recorded).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether the academy's second teaching ship is the **Ollie** (ch. 116) or the **Olly** (ch. 119) — `12-` §8 (carried).
+
+25. Whether **Nadarajah** is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (carried).
+
+26. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (new).
+
+27. Whether C'rise stays in the pilot programme — `12-` §8 (new).
+
+28. Whether Lynn Clarke becomes Cassie's fourth — `12-` §8 (new).
+
+## 97. Chapter 121 (The Fourth Body), checked
+
+**What the chapter adds.** The gravity-sensor test and the fourth body it finds: a mass of about ninety kilograms
+with a ceratopsian skull, invisible to the eye, which notices the scan and answers with a gravity wave that opens the
+infirmary from the third subbasement to the roof. It also puts Jessica's guard work on the page — the substitution
+that sends Karisa out with Cassie, the Aachen Bionics suit, Team Redoubt — and kills Technician Aviz.
+
+**Where each claim sits.**
+
+1. **The Olly** (`12-` §5, §6). Full name *ISS Olybrius*, eight thousand tons, sixty marines and forty-eight
+   missiles, one working reactor, stripped armament, a classroom.
+
+2. **The substitution and Cassie's patrol** (`12-` §3, `22-` Karisa and Jessica). Libby's approval, Flopsy, the
+   sealed file for Lyra, and the reason both Cassie and Arc are sent off campus.
+
+3. **Team Redoubt** (`12-` §4, `22-` Eshika and Kaia). "Celestial has left San Teodoro", the fallback point, and
+   the guards and marines outside the infirmary.
+
+4. **The suit and the pistol** (`07-` §1, `19-` Aegis). Aachen Bionics v5.3, the powered lift, the visor rating,
+   the Aegis interface, and the flechette dart that veers off Vogel's head.
+
+5. **The grav sensor** (`07-` §1, `11-` §10). The ship-grade array, the main-power trench, the coarse resolution,
+   and the four masses on the third attempt.
+
+6. **The fourth body** (`06-` §3, `11-` §10). Ninety kilograms, the ceratopsian skull, the attention that settles on
+   Jessica, and the gravity wave.
+
+7. **The patients and casualties** (`11-` §3, `22-` Vogel, Dwyer, Cieszyński, Seung, Jastrow, Aviz). The three
+   lifted through the wreckage, the rash to the foreheads, and the dead and missing in the laboratory.
+
+8. **Cast** (`22-`). Kievit as the new Residential Advisor, Lynn's shaved head and "Nil", Vijay and Abioye leaving
+   the Olly, and Isla in the laboratory.
+
+**What the sweep checked and corrected.**
+
+1. **`06-` §3 said the entity was "invisible to sensors".** Ch. 121's grav sensor detects a mass of about ninety
+   kilograms, and the chapter is named for the body; the line now says it is invisible to the eye and ordinary
+   sensors, and that a gravitic sensor finds it and is noticed in turn.
+
+2. **`11-` §10 said the *Ollie* had no full name or class.** Ch. 121 gives the *ISS Olybrius*, an eight-thousand-ton
+   frigate; the open bullet is removed, `12-` §5 and §6 carry the particulars, and `12-` §8's spelling question is
+   removed as settled.
+
+3. **`07-` §1's Guard exosuit row had only ch. 111's suited detail.** Ch. 121 names the Aachen Bionics v5.3 and its
+   numbers, appended without restating the ch. 111 text.
+
+4. **`12-` §3 had no record of Cassie's October patrol.** A new row distinguishes it from Targe Squad: Cassie leads,
+   Karisa replaces Jessica, and Arc is explicitly not with her.
+
+5. **`19-`'s Aegis row was a bare voice.** The suit interface, the diagnostics, the pistol link and the force
+   adjustment are now in it.
+
+6. **`22-` had no rows for Eshika Kana or Kaia Hallik** despite `12-` §4 naming them since ch. 98. Both are added,
+   with Technician Aviz.
+
+7. **The date is not a contradiction.** Ch. 121 is headed 5 October 2848, the same day as ch. 119; its sensor test
+   runs to Friday, and Cassie's patrol leaves the next day. It is a different patrol from ch. 113's Targe march —
+   Arc is at Pinnacle and explicitly not with her — so the 14 September date of that march stands.
+
+8. **The fourth body's identity is not stated.** The scan's shape invites the fourth mind of ch. 111 and Vogel's
+   account of her husband; the docs record the mass, the skull and the company, and decide none of it.
+
+9. **The chapter's own dramatis personae lists Britta Lange**, who does not appear in the chapter. It is apparatus,
+   so it is named in the log's **Not added.** paragraph rather than added to the body.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms with a ceratopsian skull, seen on a grav sensor and
+   able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10 (carried, advanced).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8
+    (carried).
+
+25. Where the three patients and the fourth body went after the gravity wave — `11-` §10 (new).
+
+26. Whether Jessica Morrow survived, and what became of Doctor Seung and Chief Jastrow — `11-` §10 (new).
+
+27. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (new).
