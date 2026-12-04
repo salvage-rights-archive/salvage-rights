@@ -5284,3 +5284,146 @@ that sends Karisa out with Cassie, the Aachen Bionics suit, Team Redoubt — and
 26. Whether Jessica Morrow survived, and what became of Doctor Seung and Chief Jastrow — `11-` §10 (new).
 
 27. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (new).
+
+## 98. Chapter 122 (Old Crook Tooth), checked
+
+**What the chapter adds.** Cassie's first squad command, and the shape of Badger Squad: **Badger Actual** in *Lady
+Ren*, two Outriders scouting, and Ana Va'ai's Culverin as **Badger Four**. It gives the squad's quarry a biography —
+**Old Crook Tooth**, a thirty-five-ton spiked terror who floats in a coastal cove and has taken two fishing boats —
+and the clean missile kill that ends him. It is also the chapter in which the academy infirmary is attacked with a
+gravity weapon, three quarantined patients escape, and **Lucy Dwyer** and **Milla Cieszyński** take two Tyros into
+the jungle. Jessica's recorded contingency file, the hidden guard detail under **Eshika Kana**, and the princess's
+decision to consolidate and hit back close it. Three wording splits are recorded: Karisa's hyphen, "two sons" for
+the two suns, and the Culverin's height against our own chassis band.
+
+**Where each claim sits.**
+
+1. **Badger Squad** (`12-` §3). Cassie as Badger Actual, Rain and Karisa in Outriders, Ana as Badger Four, Karisa's
+last-minute swap for Jessica, her refusal of the lead, and the nightly coaching.
+
+2. **Old Crook Tooth** (`13-`, the named-beast row rewritten). Thirty-five tons, the sheltered cove and its rock, the
+first boat's twenty-three fishermen and million credits of crab, the twenty-seven-man *Reel Deal* and its red sail,
+and the "just under forty-eight imperial standard hours" between the sinking and the order.
+
+3. **The kill** (`07-` §2, missile pods and Culverin rows). Six hatches, "Fox two", six tracking missiles across
+thirty kilometres, the machine's twenty-eight metres, and the anchors and foot claws retracting.
+
+4. **The attack** (`11-` §3, Academy infirmary). The gravity weapon drilled top to bottom, one dead and more injured,
+three escapees, the two stolen Tyros, and the southern gate.
+
+5. **Our Lady of Mercy** (`11-` §3). Medical response teams, and Ana's count of eight casualties from the traffic.
+
+6. **The guard** (`12-` §4; `22-`, Eshika Kana). The pre-positioned grav-truck and half the detail, the override of
+local command, and the batteries, blade hilt and fuel.
+
+7. **Jessica's file** (`22-`, Jessica Morrow). The package from Seung's records to K2-155d, the modified blueprint of
+the *Honor*'s grav-sensor, and the recording.
+
+8. **The cast** (`22-`). Cassie, Karisa, Ana, Rain, Libby, Milla, Dwyer and Isla.
+
+9. **The stars** (`11-` §2, Vidako). "Vidako's two sons" and **K'in**, the only star name in the capture.
+
+10. **The date** (`23-`, log). 9 October 2848, with the *Reel Deal* lost just under forty-eight hours earlier.
+
+**What the sweep checked and corrected.**
+
+1. **Ana Va'ai flies a Culverin, not a Janissary.** `13-`'s Old Crook Tooth row said "two Outriders spotting for Ana
+Va'ai's Janissary"; ch. 117 puts her in Culverin unit three sixty-six and ch. 122 has the six missiles come from the
+Culverin's racks. Corrected in the row.
+
+2. **Badger Squad was filed as Ana's.** `12-` §3 read "Ana Va'ai's patrol squad; slow-machine jokes". Ch. 122 puts
+Cassie in command as Badger Actual and Ana fourth; the row is replaced with the chapter's account, and the
+slow-machine note is kept as Cassie's own remark that a Culverin is "frustratingly slow".
+
+3. **Old Crook Tooth's ground was an estuary.** `13-` gave "Estuary"; the chapter puts him in a sheltered cove on the
+coast southeast of San Teodoro, ringed by piled rock. The row now says **Coastal cove**.
+
+4. **Lucy Dwyer was only a casualty.** `22-` said she was "injured in the academy attack". Ch. 122 has her out of
+quarantine, into a stolen Tyro, through the southern gate and into the jungle; the row is extended and the hostility
+recorded.
+
+5. **The heavy chassis band is two metres short of canon.** `02-` §2.1 gives heavy 'Mechs 20–26 m; ch. 122 puts the
+70-tonne Culverin at twenty-eight. The band is our construction, so the table stays and the canon height is recorded
+in `07-` §2 and beside the band, rather than bending the table to one data point.
+
+6. **Two Libby rows.** `22-cast.md` carries two Lieutenant Commander Libby entries with the same name and overlapping
+careers. Ch. 122 is added to the fuller second row only; the duplication is noticed and left for a later pass rather
+than merged here.
+
+7. **Karisa's hyphen is the chapter's own inconsistency.** The narration writes "Karisa Lynstan Hanigata" once; the
+chapter's cast list and every earlier chapter keep the hyphen. The docs keep **Lynstan-Hanigata** and the variant is
+recorded here.
+
+8. **"Two sons" is the chapter's spelling.** The line is "Vidako's two sons, as they dipped down toward the western
+horizon"; the docs record the spelling and the star name **K'in** without normalising the phrase to "suns".
+
+9. **The dead are not named.** Ch. 122 has "at least one dead" and no name. The cast row for Doctor Seung already
+records her killed in the attack from a later chapter; the log and this section say only what ch. 122 says and do
+not put her name in its mouth.
+
+10. **Jessica is "Special Agent Morrow" to the guard.** Eshika's line matches the rank ch. 98 gives her; nothing in
+the chapter contradicts it, and the cast row is unchanged on that point.
+
+11. **The Eshika row arrived twice.** Ch. 121's sweep added an Eshika Kana row while this chapter's script was being prepared, and ch. 122's insert made a second. The two are merged into one row carrying 98, 111, 121 and 122, rather than leaving the cast list with two entries for the same guard.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth mind on infirmary sub-level two was — `11-` §10 (carried).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (new).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried; ch. 117's four-per-test added).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried; Culverin 366 added).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried; Cal's Alu'kan-carrier rule and the *Galerius* recorded).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether the academy's second teaching ship is the **Ollie** (ch. 116) or the **Olly** (ch. 119) — `12-` §8 (new).
+
+25. Whether **Nadarajah** is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (new).
+
+26. Who attacked the academy infirmary, and what the gravity weapon was — `11-` §10 (new).
+
+27. Who the third quarantine escapee is — `11-` §10 (new).
+
+28. Where Dwyer and Milla went with the two Tyros, and what they intend — `11-` §10 (new).
+
+29. Whether Commandant Marlowe and Doctor Emonstone are among the dead or injured — `11-` §10 (new).
+
+30. The callsigns of Badger Two and Three — `12-` §8 (new).
