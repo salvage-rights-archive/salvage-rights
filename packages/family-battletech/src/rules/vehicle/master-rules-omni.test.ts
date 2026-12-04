@@ -181,3 +181,19 @@ describe("the stand-in note and the chassis", () => {
     expect(brokenBy(vehicleOmni, chassis, bigger, catalog).map((b) => b.id)).toEqual([chassis.primaryId]);
   });
 });
+
+describe("an OmniVehicle's Level Three construction options are its chassis' (Maximum Tech pp. 65-66, review 9 T13)", () => {
+  const withOptions = (): VehicleRecord => {
+    const chassis = chassisOf(MR);
+    const prime = vehicleOmni.resolve(chassis, chassis.primaryId) as VehicleRecord;
+    return { ...prime, rulesLevel: "experimental", levelThree: { turrets: { second: true } } };
+  };
+  it("are kept on the base when the base is edited, and are on every configuration read from it", () => {
+    const chassis = chassisOf(MR);
+    const base = vehicleOmni.resolve(chassis, BASE) as VehicleRecord;
+    const edited = vehicleOmni.applyBaseEdit(chassis, { ...base, rulesLevel: "experimental", levelThree: { turrets: { second: true } } });
+    expect(edited.base.levelThree).toEqual({ turrets: { second: true } });
+    expect((vehicleOmni.resolve(edited, edited.primaryId) as VehicleRecord).levelThree).toEqual({ turrets: { second: true } });
+    expect(withOptions().levelThree).toEqual({ turrets: { second: true } });
+  });
+});

@@ -144,3 +144,11 @@ describe("the editor shows the movement the Level Three equipment gives and the 
     expect(page).toMatch(/At Level Two this unit is \d+/);
   });
 });
+
+describe("an OmniVehicle's Level Three panel (review 9 T13)", () => {
+  it("is offered on an Omni record, as on any, so the chassis' turrets and rotors can be chosen", async () => {
+    const { vehicleLevelThreeChoices } = await import("./VehicleLevelThree");
+    const omni = unit({ turret: true, omni: { chassisId: "c", configurationId: "base", isBase: true, baseMountIds: [] } as never });
+    expect(vehicleLevelThreeChoices(omni).turrets.map((t) => t.id)).toEqual(["second", "sponsons"]);
+  });
+});
