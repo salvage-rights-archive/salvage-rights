@@ -29,6 +29,9 @@ export const levelThreeChoices = (record: MechRecord): typeof CHOICES[number][] 
   return CHOICES.filter((c) => isSet(record, c.id) || (partOffered("option", c.option, record.editionId, record.rulesLevel) && reachesListed("part", `option:${c.option}`, ruleset, record.rulesLevel)));
 };
 
+/** What a hand-held weapon may hold besides weapons, ammunition and single heat sinks: Artemis and TAG (p. 79). */
+const HELD_EXTRAS = [{ stem: "artemis-iv", label: "Artemis IV" }, { stem: "tag", label: "TAG" }] as const;
+
 const SUFFIX = (record: MechRecord) => (record.techBase === "clan" ? "clan" : "is");
 
 /** The weapons a hand-held weapon may be built from: the catalog's weapons for a 'Mech that the edition offers at the record's level, of the record's tech base, with a weight of their own. */
@@ -38,24 +41,27 @@ const handHeldWeapons = (record: MechRecord, catalog: Catalog): EquipmentRow[] =
 };
 
 /** The mounts of a hand-held weapon built from `weapon`: the host in a hand-bearing arm, the weapon, its ammunition where the catalog has a bin for it, and a single heat sink for each point of its heat (pp. 79-80). */
-export function handHeldMounts(record: MechRecord, catalog: Catalog, weapon: EquipmentRow): Mount[] {
-  const id = crypto.randomUUID();
+export function handHeldMounts(record: MechRecord, catalog: Catalog, weapon: EquipmentRow, hostId?: string): Mount[] {
+  const id = hostId ?? crypto.randomUUID();
   const arm = record.arms?.LA?.hand === false ? "RA" : "LA";
   const base = { techBase: record.techBase === "clan" ? ("clan" as const) : ("inner-sphere" as const), location: null, slot: null, heldIn: id };
   const ammo = catalog.byId(`ammo-${weapon.id}`);
   const stem = weapon.id.replace(/-(is|clan)$/, "");
   const bin = catalog.byId(`ammo-${stem}-${SUFFIX(record)}`) ?? ammo;
-  const sink = catalog.byId("heat-sink-is");
+  // Single heat sinks only (p. 79), of the 'Mech's own tech base.
+  const sinkId = `heat-sink-${SUFFIX(record)}`;
+  const sink = catalog.byId(sinkId);
   return [
-    { id, equipmentId: `hand-held-weapon-${SUFFIX(record)}`, name: "Hand-Held Weapon", techBase: base.techBase, location: arm, slot: 0 },
+    ...(hostId === undefined ? [{ id, equipmentId: `hand-held-weapon-${SUFFIX(record)}`, name: "Hand-Held Weapon", techBase: base.techBase, location: arm as "LA" | "RA", slot: 0 }] : []),
     { id: crypto.randomUUID(), equipmentId: weapon.id, name: weapon.name, ...base },
     ...(bin ? [{ id: crypto.randomUUID(), equipmentId: bin.id, name: bin.name, ...base }] : []),
-    ...Array.from({ length: Math.max(0, weapon.heat ?? 0) }, () => ({ id: crypto.randomUUID(), equipmentId: "heat-sink-is", name: sink?.name ?? "Heat Sink", ...base })),
+    ...Array.from({ length: Math.max(0, weapon.heat ?? 0) }, () => ({ id: crypto.randomUUID(), equipmentId: sinkId, name: sink?.name ?? "Heat Sink", ...base })),
   ];
 }
 
 export default function LevelThreePanel({ record, catalog, onEdit, readOnly = false }: { record: MechRecord; catalog: Catalog; onEdit: OnEdit; readOnly?: boolean }) {
   const [weaponId, setWeaponId] = useState("");
+  const [moreId, setMoreId] = useState("");
   const choices = levelThreeChoices(record);
   const ruleset = rulesetOf(record.editionId);
   const handId = `hand-held-weapon-${SUFFIX(record)}`;
@@ -128,6 +134,72 @@ export default function LevelThreePanel({ record, catalog, onEdit, readOnly = fa
                 </button>
               </div>
             ) : (
+              <>
+              <div className="bt-row">
+                <label htmlFor="field-hand-held-more">Another weapon</label>
+                <select id="field-hand-held-more" value={moreId} disabled={readOnly} onChange={(event) => { setMoreId(event.target.value); }}>
+                  <option value="">Choose a weapon</option>
+                  {weapons.map((w) => (
+                    <option key={w.id} value={w.id}>{w.name}</option>
+                  ))}
+                </select>
+                <button
+                  type="button"
+                  className="bt-button"
+                  disabled={readOnly || moreId === ""}
+                  onClick={() => {
+                    const weapon = catalog.byId(moreId);
+                    if (weapon === undefined) return;
+                    onEdit((d) => {
+                      d.mounts.push(...handHeldMounts(d, catalog, weapon, host.id));
+                    }, "handHeld");
+                  }}
+                >
+                  Add to the hand-held weapon
+                </button>
+              </div>
+              <div className="bt-row">
+                <label htmlFor="field-hand-held-armor">Armor points on it</label>
+                <input
+                  id="field-hand-held-armor"
+                  type="number"
+                  min={0}
+                  value={host.amount ?? 0}
+                  disabled={readOnly}
+                  onChange={(event) => {
+                    const points = Math.max(0, Math.floor(Number(event.target.value) || 0));
+                    onEdit((d) => {
+                      const hostMount = d.mounts.find((m) => m.id === host.id);
+                      if (hostMount) hostMount.amount = points;
+                    }, "handHeld");
+                  }}
+                />
+              </div>
+              {HELD_EXTRAS.map((extra) => {
+                const rowId = `${extra.stem}-${SUFFIX(record)}`;
+                const present = record.mounts.find((m) => m.heldIn === host.id && m.equipmentId === rowId);
+                return (
+                  <label key={extra.stem} className="bt-check bt-grid__wide" htmlFor={`field-hand-held-${extra.stem}`}>
+                    <input
+                      id={`field-hand-held-${extra.stem}`}
+                      type="checkbox"
+                      checked={present !== undefined}
+                      disabled={readOnly || (present === undefined && catalog.byId(rowId) === undefined)}
+                      onChange={(event) => {
+                        const on = event.target.checked;
+                        onEdit((d) => {
+                          if (!on) d.mounts = d.mounts.filter((m) => !(m.heldIn === host.id && m.equipmentId === rowId));
+                          else {
+                            const row = catalog.byId(rowId);
+                            if (row) d.mounts.push({ id: crypto.randomUUID(), equipmentId: row.id, name: row.name, techBase: record.techBase === "clan" ? "clan" : "inner-sphere", location: null, slot: null, heldIn: host.id });
+                          }
+                        }, "handHeld");
+                      }}
+                    />
+                    {extra.label}
+                  </label>
+                );
+              })}
               <button
                 type="button"
                 className="bt-button"
@@ -140,6 +212,7 @@ export default function LevelThreePanel({ record, catalog, onEdit, readOnly = fa
               >
                 Remove hand-held weapon
               </button>
+              </>
             )}
           </div>
         )}

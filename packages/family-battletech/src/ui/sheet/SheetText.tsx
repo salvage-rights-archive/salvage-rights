@@ -24,6 +24,7 @@ export default function SheetText({ facts, record, marks = [], heading = "The re
     ...(facts.year === undefined ? [] : [["Year", facts.year] as [string, string]]),
     ...(facts.gothic ? ([["Frayed MechWarrior", "check box"], ...(facts.gothic.handler ? [["Handler", "check box"]] : []), ...(facts.gothic.searchlight ? [["Searchlight", "check box"]] : [])] as [string, string][]) : []),
     ["Heat sinks", facts.heatSinks.summary],
+    ...(facts.engineHeatNote === undefined ? [] : [["Engine heat", facts.engineHeatNote] as [string, string]]),
     [facts.bvLabel, `${facts.battleValue} (${facts.battleValueFrom})`],
     ...(facts.battleValueNote === undefined ? [] : [["Battle Value note", facts.battleValueNote.full] as [string, string]]),
     ...marks,

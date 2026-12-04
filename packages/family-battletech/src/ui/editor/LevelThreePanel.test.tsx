@@ -85,3 +85,58 @@ describe("fractional accounting and the hand-held weapon", () => {
     expect(after.mounts).toEqual([]);
   });
 });
+
+describe("a hand-held weapon of several weapons, armor, Artemis and TAG (pp. 79-80, review 9 T6 and T7)", () => {
+  const built = (record: MechRecord, weapon: string) => {
+    const onEdit = vi.fn();
+    render(<LevelThreePanel record={record} catalog={catalog} onEdit={onEdit} />);
+    fireEvent.change(screen.getByLabelText("Hand-held weapon"), { target: { value: weapon } });
+    fireEvent.click(screen.getByRole("button", { name: "Add hand-held weapon" }));
+    const draft = structuredClone(record);
+    (onEdit.mock.calls[0]?.[0] as (d: MechRecord) => void)(draft);
+    cleanup();
+    return draft;
+  };
+  const edit = (record: MechRecord, act: () => void) => {
+    const onEdit = vi.fn();
+    render(<LevelThreePanel record={record} catalog={catalog} onEdit={onEdit} />);
+    act();
+    const draft = structuredClone(record);
+    (onEdit.mock.calls[0]?.[0] as (d: MechRecord) => void)(draft);
+    cleanup();
+    return draft;
+  };
+  it("holds the single heat sink of the record's own tech base: a Clan 'Mech's weapon gets Clan sinks", () => {
+    const clan = built(three({ techBase: "clan", mounts: [] }), "er-medium-laser-clan");
+    expect(clan.mounts.filter((m) => m.heldIn !== undefined).map((m) => m.equipmentId)).toEqual(["er-medium-laser-clan", ...Array<string>(5).fill("heat-sink-clan")]);
+  });
+  it("adds another weapon to the one it holds: ten medium lasers are one hand-held weapon (p. 79)", () => {
+    const one = built(three({ mounts: [] }), "medium-laser-is");
+    const two = edit(one, () => {
+      fireEvent.change(screen.getByLabelText("Another weapon"), { target: { value: "small-laser-is" } });
+      fireEvent.click(screen.getByRole("button", { name: "Add to the hand-held weapon" }));
+    });
+    const host = two.mounts.find((m) => m.equipmentId === "hand-held-weapon-is");
+    expect(two.mounts.filter((m) => m.heldIn === host?.id).map((m) => m.equipmentId)).toEqual(["medium-laser-is", "heat-sink-is", "heat-sink-is", "heat-sink-is", "small-laser-is", "heat-sink-is"]);
+  });
+  it("takes an armor amount (standard armor, p. 79)", () => {
+    const one = built(three({ mounts: [] }), "medium-laser-is");
+    const armored = edit(one, () => {
+      fireEvent.change(screen.getByLabelText("Armor points on it"), { target: { value: "12" } });
+    });
+    expect(armored.mounts.find((m) => m.equipmentId === "hand-held-weapon-is")?.amount).toBe(12);
+  });
+  it("may carry Artemis IV and TAG, and no other equipment (p. 79), and drops them again", () => {
+    const one = built(three({ mounts: [] }), "lrm-10-is");
+    const withArtemis = edit(one, () => {
+      fireEvent.click(screen.getByLabelText("Artemis IV"));
+    });
+    const host = withArtemis.mounts.find((m) => m.equipmentId === "hand-held-weapon-is");
+    expect(withArtemis.mounts.filter((m) => m.heldIn === host?.id).map((m) => m.equipmentId)).toContain("artemis-iv-is");
+    expect(screen.queryByLabelText("ECM")).toBeNull();
+    const removed = edit(withArtemis, () => {
+      fireEvent.click(screen.getByLabelText("Artemis IV"));
+    });
+    expect(removed.mounts.some((m) => m.equipmentId === "artemis-iv-is")).toBe(false);
+  });
+});

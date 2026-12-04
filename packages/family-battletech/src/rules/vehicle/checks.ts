@@ -50,6 +50,11 @@ export interface VehicleCheck {
   run(input: { record: VehicleRecord; catalog: Catalog }): Finding[];
 }
 
+/** The armor slots of the Combined Armor Table (Maximum Tech p. 75) where the vehicle wears one of its armors: the slot finding then names that book (review 9, T31). */
+const threeArmor = (record: VehicleRecord): { book: string; page: number } | undefined => {
+  const three = levelThreeOf(record);
+  return three !== undefined && three.armor.includes(record.armor.type) ? { book: three.book, page: three.armorPage } : undefined;
+};
 const typeCheck: VehicleCheck = {
   id: "type",
   run({ record }) {
@@ -232,7 +237,7 @@ const equipmentCheck: VehicleCheck = {
     const slots = slotTally(record, catalog);
     if (slots.used > slots.available) {
       const why = slots.lost.map((l) => `${plural(l.slots, "slot")} to the ${l.label}`).join(" and ");
-      out.push(finding("equipment", "error", `The items use ${plural(slots.used, "slot")}, but the vehicle has ${slots.available} (${baseSlots(record)} for its weight${why === "" ? "" : `, less ${why}`}).`, { where: { field: "mounts" }, cite: tm(98) }));
+      out.push(finding("equipment", "error", `The items use ${plural(slots.used, "slot")}, but the vehicle has ${slots.available} (${baseSlots(record)} for its weight${why === "" ? "" : `, less ${why}`}).`, { where: { field: "mounts" }, cite: threeArmor(record) ?? tm(98) }));
     }
     const edition = bookOf(record);
     for (const m of record.mounts) {

@@ -507,9 +507,9 @@ export function extraTurretTons(record: VehicleRecord, catalog: Catalog, place: 
   return armorLocations(record).includes(place) ? ceilHalf(heldIn(record, catalog, [place]) * VEHICLE_RULES.turret.share) : 0;
 }
 
-/** A pair of sponsons' weight (p. 66): a tenth of the contents of both, up to the half ton. Zero without sponsons. */
+/** A pair of sponsons' weight (p. 66): a tenth of the contents of both, weapons and other equipment (the check that the two hold the same counts the same), up to the half ton. Zero without sponsons. */
 export function sponsonTons(record: VehicleRecord, catalog: Catalog): number {
-  return turretOptions(record).sponsons === true ? ceilHalf(heldIn(record, catalog, ["sl", "sr"]) * VEHICLE_RULES.turret.share) : 0;
+  return turretOptions(record).sponsons === true ? ceilHalf(heldIn(record, catalog, ["sl", "sr"], true) * VEHICLE_RULES.turret.share) : 0;
 }
 
 /** Power amplifiers: an ICE engine's weight share of the energy weapons, up to the half ton (p. 107). */
