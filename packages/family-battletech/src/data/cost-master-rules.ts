@@ -88,6 +88,9 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
     units: { page: 88, jumpPage: 89, optionsPage: 89, platoons: { "foot-lrm": 1_400_000, "motorized-lrm": 2_240_000, "jump-lrm": 2_800_000, "motorized-engineers": 3_000_000 } },
     // Its ammunition prices a ton (p. 87), by catalog id without its tech base ending.
     ammo: {
+      // The rounds Maximum Tech prices as a multiple of the standard round (p. 87): caseless and tracer 1.5, heat-seeking 2, smoke 1.5; the Narc bola pods 2,000 a ton.
+      "ammo-caseless-ac": { times: 1.5 }, "ammo-tracer-ac": { times: 1.5 }, "ammo-heat-seeking-lrm": { times: 2 }, "ammo-heat-seeking-srm": { times: 2 },
+      "ammo-smoke-lrm": { times: 1.5 }, "ammo-smoke-srm": { times: 1.5 }, "ammo-bola-narc-pods": { perTon: 2_000 },
       "ammo-heavy-flamer": { perTon: 2_000 }, "ammo-light-ac-2": { perTon: 2_000 }, "ammo-light-ac-5": { perTon: 5_000 },
       "ammo-long-tom-cannon": { perTon: 20_000 }, "ammo-sniper-cannon": { perTon: 15_000 }, "ammo-thumper-cannon": { perTon: 10_000 },
       "ammo-streak-lrm-5": { perTon: 60_000 }, "ammo-streak-lrm-10": { perTon: 60_000 }, "ammo-streak-lrm-15": { perTon: 60_000 }, "ammo-streak-lrm-20": { perTon: 60_000 },

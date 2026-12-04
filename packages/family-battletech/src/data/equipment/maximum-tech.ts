@@ -77,6 +77,13 @@ export const MAXIMUM_TECH_REVISED_ROW_CHANGES: Record<string, EditionRowChange> 
 export const MAXIMUM_TECH_REVISED_LIST: readonly (readonly [id: string, page: number])[] = [
   // The improved jump jets: twice the weight, two slots a point, jump heat halved (p. 81).
   ...page(81, ["improved-jump-jet-is", "improved-jump-jet-clan"]),
+  // The mechanical jump boosters (p. 81), the only jump a low-tech internal combustion 'Mech may have (p. 64), and the improved single-shot launchers (p. 81): half a ton lighter than the launcher, at no extra cost.
+  ...page(81, ["mechanical-jump-booster-is", ...["lrm-5", "lrm-10", "lrm-15", "lrm-20", "srm-2", "srm-4", "srm-6"].flatMap((l) => [`${l}-ios-is`, `${l}-ios-clan`])]),
+  // The autocannon rounds (pp. 76-77) and the missile and Narc rounds (pp. 82-83) the book prices on p. 87.
+  ...page(76, ["ammo-caseless-ac-is", "ammo-caseless-ac-clan"]),
+  ...page(77, ["ammo-tracer-ac-is", "ammo-tracer-ac-clan"]),
+  ...page(82, ["ammo-heat-seeking-lrm-is", "ammo-heat-seeking-srm-is", "ammo-heat-seeking-lrm-clan", "ammo-heat-seeking-srm-clan", "ammo-smoke-lrm-is", "ammo-smoke-srm-is", "ammo-smoke-lrm-clan", "ammo-smoke-srm-clan"]),
+  ...page(83, ["ammo-bola-narc-pods-is"]),
   // The targeting and tracking systems and the uplink (p. 59), and the command console, which is Inner Sphere only (p. 59: the Clans do not use it).
   ...page(59, [...SYSTEM_IDS, "cockpit-command-console-is"]),
   // Component armor: half a ton a slot, a ton for the cockpit (p. 62), priced 150,000 a slot (p. 87).
