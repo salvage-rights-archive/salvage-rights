@@ -5165,7 +5165,7 @@ first to say out loud that C'rise is the test case for every LeShaii pilot after
 ## 97. Chapter 121 (The Fourth Body), checked
 
 **What the chapter adds.** The gravity-sensor test and the fourth body it finds: a mass of about ninety kilograms
-with a ceratopsian skull, invisible to the eye, which notices the scan and answers with a gravity wave that opens the
+whose head Jessica reads as a Protoceratops's, invisible to the eye, which notices the scan and answers with a gravity wave that opens the
 infirmary from the third subbasement to the roof. It also puts Jessica's guard work on the page — the substitution
 that sends Karisa out with Cassie, the Aachen Bionics suit, Team Redoubt — and kills Technician Aviz.
 
@@ -5186,7 +5186,7 @@ that sends Karisa out with Cassie, the Aachen Bionics suit, Team Redoubt — and
 5. **The grav sensor** (`07-` §1, `11-` §10). The ship-grade array, the main-power trench, the coarse resolution,
    and the four masses on the third attempt.
 
-6. **The fourth body** (`06-` §3, `11-` §10). Ninety kilograms, the ceratopsian skull, the attention that settles on
+6. **The fourth body** (`06-` §3, `11-` §10). Ninety kilograms, the skull Jessica reads as a Protoceratops's, the attention that settles on
    Jessica, and the gravity wave.
 
 7. **The patients and casualties** (`11-` §3, `22-` Vogel, Dwyer, Cieszyński, Seung, Jastrow, Aviz). The three
@@ -5231,7 +5231,7 @@ that sends Karisa out with Cassie, the Aachen Bionics suit, Team Redoubt — and
 
 1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
 
-2. What the fourth body is — a mass of about ninety kilograms with a ceratopsian skull, seen on a grav sensor and
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on a grav sensor and
    able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10 (carried, advanced).
 
 3. What became of Daniel Brantly — `11-` §10 (carried).

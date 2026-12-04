@@ -208,8 +208,10 @@ The story's horror, and the one enemy that cannot be fought with guns.
 - It was reaching for a mind it did not understand and **killed by accident**; the bacteria that poisoned the cadets
   was its attempt to make the next contact survivable (ch. 130).
 - **The bacteria are shadow matter (ch. 115).** Doctor Beckford's diagnosis at the officers' club: instruments do detect the infection, but only as "an impression… a footprint in mud", because the organism is made of **mirror matter**, or shadow matter, "detectable only by its effect on the world around, and not in and of itself" — "a form of life utterly invisible and undetectable to any instruments". The connection to the entity is ch. 130's, not this chapter's.
-- It is **invisible to sensors** until a psycher finds it; the story's whole detection plot is a fourth mind with no
-  body to shoot (ch. 116, 121).
+- It is **invisible to the eye and to ordinary sensors**, and ch. 121 finds it with a ship's **gravitic sensor**:
+  a mass of about **ninety kilograms**, the larger of two masses standing close together in the quarantine
+  corridor, with a head Jessica reads as a **Protoceratops**'s. Emonstone asks whether it just looked at the
+  sensor, and then the gravity wave comes and wrecks the infirmary. The detection plot is therefore a fourth mind that turns out to have a body (chs 116, 121).
 
 For the table this is not a unit. It is a scenario: a mind in a place, with a psychic attack, a gravity effect, and
 a win condition that is not "destroy the target".
