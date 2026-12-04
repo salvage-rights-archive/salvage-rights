@@ -5284,3 +5284,79 @@ comprehending where Cui Jia is coming from, here.", "Pod Au. Alu'kan fourth clas
 "About ready to twist Vee's ear off. Success. AI: Whisper", "Who needs anti-anxiety meds!", "A big fan of hazing mole
 rats for her own amusement. Also old Terran movies." — the list also gives **Rain** as a fourth class and Kievit as
 "2rd class", against the prose and every earlier chapter.
+
+## Chapter 108 — The Hunters
+
+7 September 2848, Academy Hill, Vidako — the same day as the split, and the scene ch. 107 broke off. Libby asks
+his question and gets an answer he did not expect: Arc wants the **zero-g track** and a **Kestrel**, and a
+**Janissary** as well for jungle patrols, on the argument that the duel year gave him nearly as much time in one as
+in a Tyro. Libby's own memory of the duel is the lever — "the footage of you whipping Radecki halfway to the Kuiper
+belt and back" — and he grants it provisionally, with the rule he is breaking stated plainly: the academy wants
+cadets "well-trained, competent, and reliable with one model of mech, not a jack-of-all-trades, master of none". He
+is sure about one half of it — "I don't think you're anywhere near ready to qualify on a Kestrel, yet" — and when
+Arc asks whether Cassie will be scheduled before the lake march he is told not to think he is "enough of a big deal
+to question me", and then told anyway: **Kekoa marches the cadets out on Monday 14 September**; no tests over a
+weekend, because the work falls on civilians as well as staff; Arc on **Wednesday**, Cassie **Thursday**, Jessica
+**Friday**.
+
+**The machine.** The evening is spent in the hangars at the south end of campus. **Lady Ren** is back and better than
+new — complete armour overhaul, half the power cabling replaced, a rebuilt torso, a new circuit board, the whole hip
+assembly pulled out, which Diane calls "the mech of Theseus" — and carrying **Astra Labs fourth-generation vectoring
+thrusters** on metallic hydrogen: lighter, denser, more powerful, and not going onto the fleet's Kestrels because
+refitting them is too expensive and the fuel production is not there yet. **Unit seventeen** goes back to Natalie's
+crew, and Arc's goodbye is quiet: Iceni's "the first one we really used together", and his hope that whoever gets her
+next "keeps them alive, too".
+
+**The replacement.** A stock **Janissary** comes out of two years' storage, already in Vidakan jungle camo, and
+Natalie talks Arc through it: **unit 1056**, "all the Janissaries are tens, 'cause J is the tenth letter of the
+Imperial Standard alphabet", one charged battery rather than six, no ammunition, and only a connection check and a
+walk into the hangar. Fifty-five tons stand up, and it feels to Arc "like piloting an older, well-used and less
+powerful version of Lady Ren" — a comparison he knows is unfair to a machine that has carried a decade of cadets.
+His loadout for the test is two **plasma blades** in place of the club, a **30 mm seven-barrelled rotary**, fuel for
+the Thermic Labs flamethrower on the right arm, and the **low-altitude drop pack** Cassie asks for on his behalf.
+
+**The test.** Wednesday morning, and Libby's brief is nothing like the Tyro's three waypoints: southwest into the
+jungle to a designated waypoint, with **five upperclassmen** woken early to hunt him, every weapon in training mode
+— low-power lasers, paint shells for autocannon, a plasma accelerator "entirely simulated" by the machines' AIs,
+damage taken as the computers shut systems down — and one task: **survive for one hour**. The chapter ends on the
+brief, and the hunt is ch. 109's business.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The two-model approval** | Provisional, Janissary first, Kestrel after | `12-` §6 |
+| **The Janissary test** | Jungle waypoint, five hunters, one hour, training mode | `12-` §6 |
+| **The calendar** | Kekoa's 14 September march; no weekend tests; Wed/Thu/Fri | `12-` §6 |
+| **Arc's track** | Zero-g, with a Kestrel test-out | `12-` §6, §8 |
+| **Lady Ren's refit** | Armour, cabling, torso, board, hips | `22-` |
+| **Astra's thrusters** | Metallic hydrogen, and why not the Kestrels | `07-` §2, `22-` |
+| **Unit seventeen's retirement** | Iceni's goodbye, and Arc's | `22-`, `19-` §4 |
+| **Unit 1056** | Tens for Janissaries; one battery; 15 per cent | `12-` §6, `22-`, §8 |
+| **The loadout** | Two blades, 30 mm rotary, flamethrower, drop pack | `07-` §9 |
+| **Diane Jensen** | Surname, rank, and the Theseus line | `22-` |
+| **Dan Moore** | Moore's first name | `22-` |
+| **Jastrow's storage** | Forty or fifty 'Mechs, and no room | `22-` |
+| **The Thermic Labs gun** | On a Janissary's right arm | `09-` |
+
+**Matched already, and left alone.** Hangar 417 and Cassie's Janissary, its refit and its packing plastic (`12-` §6,
+chs. 21, 60, 61); the Janissary at fifty-five tonnes and six batteries (`12-` §6, `07-` §2, ch. 40); the Tyro
+qualification's three waypoints and its queue (`12-` §6, chs. 36–38, 58, 69); the Broadleaf 30 mm rotary as the
+Tyro's gun (`07-` §2, `09-`); the Thermic Labs flamethrower and its 750-litre tank (`07-`, `09-`, chs. 55, 60, 97);
+Astra Labs and the Luna facility (`09-`, chs. 127, 140); the imperial guard's habit of being where Cassie is
+without being seen (`22-`, chs. 98, 104); Lieutenant Kekoa's Hard Burn march (`12-` §6, chs. 8–11); the drop pack as
+a pilot's habit (`07-` §2, ch. 62).
+
+**Open, filed where the docs keep them.** How a 'Mech's **unit number** is assigned, now that the Janissaries have a
+rule and the Tyros do not (`12-` §8, new). Which two models Arc is testing out for and which track he takes are
+**answered** and no longer open — they are in `12-` §6 (`12-` §8, cleared). Whether the Janissary's autocannon is the
+20 mm revolving mount or the 30 mm seven-barrel rotary (`07-` §9, new split). Whether Cui Jia stays (`12-` §8,
+carried). What Milla caught (`11-` §10, carried). Who Terra sends, and whether Cassie goes (`11-` §10, carried).
+
+**Not added.** The author's note (the welcome to FaMa_Tarapax, Nicholas Tie, Mistfate, Sully and Edward Covell,
+Patreon at chapter 128, the Discord, the mech-stat link, the holiday, and the high-school MechWarrior story about an
+Awesome kept in a hot hangar so its Triple Strength Myomer stayed active), the featured-story advertisement, the page
+furniture, and the dramatis personae's annotations — "Moving on from training mechs.", "Showing off her ride.",
+"Second year tech student. New student leader of Cassie's tech crew. Knows a bit of Greek mythology too, it turns
+out.", "Bribable with alcohol.", "Acquiring chronic health problems from the stress induced by his students.",
+"Student-leader of Arc's tech crew. Stalking her friends online all summer." 

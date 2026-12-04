@@ -3855,3 +3855,114 @@ chapter ends before anyone says which.
 19. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
 
 20. Whether Cassie's room moved — `12-` §8 (carried).
+
+## 84. Chapter 108 (The Hunters), checked
+
+**What the chapter adds.** The second test-out, and the first time an instructor is shown negotiating an exception
+rather than refusing one. It closes the two questions ch. 107 left hanging — Arc has chosen the **zero-g track** and a
+**Kestrel**, and is approved for a **Janissary** as well — and it gives the qualification of a line machine a shape of
+its own, nothing like the Tyro trial: not three waypoints and a hit rate but **an hour of being hunted by five
+upperclassmen**, weapons in training mode and damage taken as systems shut down. It also prices the setting's refit
+economy in one exchange: prototype thrusters go to whatever comes off the line next, not to the fleet's existing
+Kestrels, because the refit is too expensive and the fuel production is too small.
+
+**Where each claim sits.**
+
+1. **The test** (`12-` §6, new row). The brief, the five hunters, the training-mode rules and the one-hour clock. The
+   chapter stops at the brief; the row says so rather than implying an outcome.
+
+2. **The calendar** (`12-` §6, new row). Kekoa's **14 September** march, Libby's refusal to test at weekends and the
+   reason for it, and the three consecutive slots. The date matters because it is the deadline the lake escort has to
+   be qualified by, and because it is the first fixed date after the track split.
+
+3. **Arc's track and the two models** (`12-` §6 tracks row; `12-` §8 cleared). The answers are recorded where the
+   procedure lives, and the two ch. 107 bullets are **removed** from the open list rather than left to rot — a list
+   that keeps answered questions stops being a list of open ones.
+
+4. **Lady Ren and the thrusters** (`07-` §2, `22-`). The refit is cast material and the thrusters are equipment: the
+   Astra row gains metallic hydrogen, the weight-and-volume argument and the reason the fleet is not refitted, which is
+   also the reason a princess has them at all.
+
+5. **The Janissary's loadout** (`07-` §9, new gap). Two plasma blades, the 30 mm seven-barrel rotary, the arm
+   flamethrower and the drop pack; and the calibre question the chapter raises, filed rather than decided.
+
+6. **Unit numbers** (`12-` §8, new). Natalie's positional rule for the Janissaries, set against unit seventeen and
+   unit twelve, neither of which follows it.
+
+7. **The cast** (`22-`). Diane's surname and rank, Moore's first name, Jastrow's storage arithmetic and his scotch,
+   Natalie's naming rule, Libby's proviso and his warning, and the goodbye to unit seventeen, which also goes to
+   `19-` §4 because it is the AI doing the remembering.
+
+**What the sweep checked and corrected.**
+
+1. **`19-ai-in-the-story.md` cited the wrong chapter.** Its "Be certain" row gave ch. 135 for "I could… but she's just
+   looking at repair records", and that sentence appears **once** in the whole capture, at ch. 108 — Arc wondering
+   whether Iceni could fix Diane's lens display for him. The row now carries the line in its own sentence with ch.
+   108, and leaves "working hypothesis" and "doubtful" with ch. 135, where they belong.
+
+2. **Diane's surname is the cast list's.** The prose calls her Diane throughout; the chapter's own list gives
+   **Jensen**. That is the same class of evidence as Kievit's kinship (ch. 94), so the surname is adopted with the
+   attribution stated, and her rank — second-year tech student — comes from the same list and agrees with the prose's
+   account of her promotion.
+
+3. **The Janissary's autocannon is recorded as a split.** Ch. 108 has a **30 mm seven-barrelled rotary** fitted where
+   the stat line gives **4 × 20 mm revolving**. Both are real mounts in this setting — the 30 mm rotary is the Tyro's
+   gun — so the docs keep both and merge neither, and the question of which is standard is filed in `07-` §9.
+
+4. **Ch. 107's two questions are closed, not carried.** They are answered on the page, so they leave `12-` §8; the
+   log and this section record where the answers went, which is the traceability the list would otherwise lose.
+
+5. **The two chapters are one day.** Ch. 107 and ch. 108 both carry **7 September 2848**: the first ends with Libby
+   keeping Arc behind, the second opens on the question he asks. Nothing is counted twice, and the split's catwalk
+   scene is not re-recorded.
+
+6. **The Janissary's height is inside the model.** Ch. 108 calls unit 1056 a "twenty-two-meter machine", and `02-`'s
+   medium band is **16–22 m** for 40–55 tonnes, so the tallest medium sits at the top of its range and nothing is
+   restatted.
+
+7. **The cast list's character notes are not record.** "Bribable with alcohol", "Stalking her friends online all
+   summer", "Acquiring chronic health problems from the stress induced by his students" and "Knows a bit of Greek
+   mythology too, it turns out" are authorial asides. The last of them at least points at a line the prose does have,
+   which is where the Theseus joke is recorded.
+
+**Open, and where it now lives.**
+
+1. How a 'Mech's unit number is assigned — `12-` §8 (new).
+
+2. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (new).
+
+3. Whether Cui Jia stays — `12-` §8 (carried, advanced).
+
+4. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+5. What Milla Cieszyński caught, now that it appears contagious — `11-` §10 (carried, updated).
+
+6. Who Terra sends, and whether Cassie leaves — `11-` §10 (new in ch. 107, carried).
+
+7. Whose navy fields a Riptide — `06-` §8 (carried).
+
+8. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+9. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+10. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+11. How many Culverin pilots exist — `07-` §9 (carried).
+
+12. Why Amity Vogel went back to K2-155d — `11-` §10 (carried).
+
+13. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+14. Who flies Lady Ren, and for whom — `12-` §8 (carried).
+
+15. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+16. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+17. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+18. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+19. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+20. Whether Cassie's room moved — `12-` §8 (carried).
