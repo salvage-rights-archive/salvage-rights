@@ -8756,3 +8756,170 @@ Singularity's claimed fourth-generation production match what it can actually bu
 43. What does Imperial Intelligence want from the first-contact witnesses at Auctoritas Station, and who is "Wik"? — ch. 133 has Yarborough say she is taking them for a briefing with the director of intelligence; ch. 135 puts **Director Void Skimmer** at the reception; ch. 139 puts him in the emperor's war council, taking responsibility for the intelligence failure and suggesting egg samples, but still gives no witness briefing — `11-` §10 (carried, advanced).
 
 44. What does the early end of the first semester and the remote work mean for the cadets' qualifications? — ch. 131 sets the terms; ch. 133 confirms the January return and a second ceremony, but not how the remote work or qualifications will run — `11-` §10; `12-` §8 (carried, advanced).
+
+## 118. Chapter 142 — Jan Sänger
+
+**What the chapter adds.**
+
+- **The Guard bay.** The Imperial Palace's third subbasement holds a bay more than a hundred metres long and half
+  as high, with a mezzanine airlock, wall cradles of catwalk, cranes, gantries and ammunition lifts, a central
+  corridor wide enough for a Culverin and a catapult at the far end. The first basement is medical; the second is
+  Guard barracks and training space.
+- **The Guard establishment.** One squad of Janissaries and one wing of Kestrels, not counting Jessica and Lynn.
+  Only one or two neural-lace guards come from each graduating class, sometimes none, and pulling a trained pilot
+  from Terra costs more capability than sending one cadet to be trained.
+- **Centauran Optics.** Prototype ultrashort pulse lasers replace the Revenant Wolf's torso CO-4s and Lady Ren's
+  quad L-27s: femtosecond pulses strike before the plasma haze forms, improving armour penetration at a heavy
+  power cost.
+- **Astra Labs.** The fourth-generation metallic-hydrogen thrusters already fitted to Lady Ren are extended to the
+  Revenant Wolf and C'rise's Pulsar.
+- **The other refits.** Jessica's RD-3 mounts four drones by giving up its shoulder hardpoints, with charging
+  stations, adaptive camouflage, .50-calibre flechette guns and an upgraded pulse rifle. Lynn's Culverin trades
+  missile capacity for ECM, an Outrider sensor suite, drone docks and upgraded cores, with four tons of EMP-hardened
+  electronics and two tons of cooling; Marlowe will not let her pilot it until qualified. C'rise's Pulsar gets
+  thrusters, ablative armour, optional missile packs and new crystals, while the psi-resonating rifle is left alone.
+  Cassie's digitigrade legs are deferred pending simulations because of balance, relearning and dysmorphia risk.
+- **Arc's Kestrel.** Arc asks for a hand, landing capability, atmospheric combat and a machine that can duel; Sänger
+  shows the Blood Hawk, Beecher Red Crest's machine, as the closest starting point, while warning that Red Crest's
+  style will not fit him exactly.
+- **Milla and Lucy.** Jessica says they were moved quietly to the palace medical basement once the crowds left the
+  Spur Wing. Cassie plans to visit and to use Arc's retrovirus while they are on Terra.
+- **The Raab slip.** Sänger starts to call Marlowe "Captain Amelia Raab" and corrects himself to Marlowe. The docs
+  already carry Amelia Raab Marlowe, so this confirms the name rather than introducing a new identity.
+
+**Where it went.**
+
+| Item | Where it went |
+| --- | --- |
+| The Guard bay and sub-basements | `11-` |
+| The Guard's mech establishment | `12-` |
+| Sänger and the refit plan | `22-` |
+| Centauran pulse lasers | `07-`, `09-` |
+| Astra Labs thruster extension | `07-`, `09-` |
+| Jessica's RD-3 and Lynn's Culverin | `12-`, `22-` |
+| C'rise's Pulsar and Cassie's legs | `22-` |
+| Arc's Kestrel and the Blood Hawk | `07-`, `22-` |
+| Milla and Lucy's move | `22-` |
+
+**Matched already, and left alone.** `07-` already had the CO-4, L-27, Astra Labs thrusters, Revenant Wolf and
+Kestrel limits; the sweep added the prototype pulse laser and the Blood Hawk. `09-` already had Centauran Optics
+and Astra Labs; their rows now carry the ch. 142 applications. `11-` already had the Imperial Palace; the Guard bay
+is a new row. `12-` already had the Imperial Guard and RD-3 variant; both now carry the ch. 142 detail. `22-` already
+had Marlowe, Jessica, Lynn, C'rise, Sänger, Beecher, Milla, Lucy, Arc and Cassie; the sweep added their detail and
+expanded Sänger's row.
+
+**Open, filed where the docs keep them.** No whole item closes. #27 is carried: Lynn is being fitted with a
+Culverin, but Marlowe still treats her as a cadet and will not let her pilot it until qualified, so she is not
+Cassie's fourth. #4 and #33 are carried: Milla and Lucy are now confirmed in the palace medical basement, but the
+cause and the state of their minds remain open. #12 and #13 are unchanged. The list remains at 44.
+
+**New questions, unnumbered.** Whether Cassie's digitigrade legs survive the simulations; what the Blood Hawk's
+actual loadout is; and what Sänger meant by "we" when he described the Kestrel's original design.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on
+   a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10
+   (carried, advanced).
+
+3. What became of Daniel Brantly — ch. 130's memory shows the first human landing and the entity's clumsy first
+   contact killing Vogel's husband, then its later use of his face and voice; C'rise's reading is marked — `11-` §10
+   (carried, advanced).
+
+4. What Milla Cieszyński caught, with the rash across her face — ch. 135 has her and Lucy Dwyer in medically induced comas on the *Spur Wing*, being prepared for transport off the ship; Cassie calls it a **bacterial infection**, and the cause remains open — `11-` §10 (carried, advanced).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Why were the uncommitted houses absent from Cassie's homecoming — ch. 135's reception is family and loyalists only; ch. 136 puts **Raul Cardona** in Cressida's sitting room watching the homecoming, so at least the Cardonas are with the rival court. Ch. 140 puts **Mirha Al-Jahalin** in the throne-room crowd, so the Al-Jahalins were represented, while the Kataris and Taiwos remain unexplained — `11-` §10 (carried, advanced).
+
+13. Whose navy fields a Riptide — ch. 136 confirms **Kirste Fjellner** is heir to Karelia and commands her father's ducal guard. Ch. 140 has Fjellner say she qualified with a Riptide while serving under Admiral Wai, so the Alu'kan-only rule is not absolute; Cal Madine's Alu'kan-carrier rule and the *Galerius* remain a split — `06-` §8 (carried, advanced).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8
+    (carried).
+
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
+
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
+
+27. Whether Lynn Clarke becomes Cassie's fourth — ch. 135 puts her in front with Jessica as Cassie's escort at the reception, still not joining the detail — `12-` §8 (carried, advanced).
+
+28. The full extent of Jessica Morrow's and Chief Jastrow's injuries — ch. 132 gives Jessica's headache, blurry vision, vertigo and nausea; ch. 133 has her in a wheelchair with her scalp shaved; ch. 134 has her head still bandaged but steadier on her feet; ch. 135 has the bandages off, in front with Lynn, and relieved to be back among the main body; Jastrow's left sleeve is pinned at the memorial — `11-` §10 (carried, advanced).
+
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
+
+30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 131 confirms the entity was brought
+    back from K2-155d and destroyed, but still leaves the infirmary weapon unstated — `11-` §10 (carried, advanced).
+
+31. The callsigns of Badger Two and Three — `12-` §8 (carried).
+
+32. Whether the cornibus on Mount Tlāloqueh is being controlled, and by what — ch. 128 has Marlowe kill it; ch. 130
+    finds it dead, no controller shown — `11-` §10 (carried).
+
+33. What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and whether their minds can be freed — ch. 131 confirms both are alive and in custody; ch. 135 has them in medically induced comas while what Cassie calls a bacterial infection is treated, and they are being prepared for transport off the *Spur Wing*; Marlowe says only "They're being seen to" — `11-` §10 (carried, advanced).
+
+34. Whether Amity Vogel was directing the work of her own will — ch. 130 has the entity whisper to her in her
+    husband's face and voice and instruct her; ch. 131 confirms she did not survive, but does not settle her agency —
+    `11-` §10 (carried, advanced).
+
+35. Whether the cordon on Mount Tlāloqueh had eight 'Mechs or seven, and who the third Outrider was — ch. 129 has
+    Goddard call it "two full squads of mechs down there now", which reads as eight by the four-machine standard,
+    while the named machines still come to seven — `12-` §8 (carried, advanced).
+
+36. Did the pilot Ana Va'ai hit survive, and did either stolen-Tyro pilot eject? — ch. 129 has the railgun spin the
+    Tyro and tear an arm off, and one ejection seat is seen — `11-` §10 (new).
+
+37. What happened to Charlotte Sixkiller after the scream dropped her machine — ch. 132 has Rain Makani and Abioye
+    Taiwo at the memorial, leaving Charlotte the only one of the five named in ch. 128 still unnamed — `11-` §10
+    (carried, advanced).
+
+38. Who destroyed the entity's species — the fleet of many warships and the cylindrical-tank aliens C'rise does not
+    recognize — and why? — `06-` §3; `11-` §10 (new).
+
+39. What was the black, crown-topped ship, and how did a mind without a body leave its dead world? — `06-` §3 (new).
+
+40. Did the beacon's signal reach the entity's own kind, and are the hundreds of ships in its memory or vision coming
+    to Vidako? — `06-` §3 (new).
+
+41. What is the entity's species, and did any of its kind survive the bombardment? — ch. 131 reports this entity
+    destroyed; any others remain open — `06-` §3 (new).
+
+42. Which account of K2-155d's end is right — ch. 93's self-nuclear war or ch. 130's enemy fleet — now that ch. 131
+    names K2-155d? — `11-` §2 and §10 (new).
+
+43. What does Imperial Intelligence want from the first-contact witnesses at Auctoritas Station, and who is "Wik"? — ch. 133 has Yarborough say she is taking them for a briefing with the director of intelligence; ch. 135 puts **Director Void Skimmer** at the reception; ch. 139 puts him in the emperor's war council, taking responsibility for the intelligence failure and suggesting egg samples, but still gives no witness briefing — `11-` §10 (carried, advanced).
+
+44. What does the early end of the first semester and the remote work mean for the cadets' qualifications? — ch. 131 sets the terms; ch. 133 confirms the January return and a second ceremony, but not how the remote work or qualifications will run — `11-` §10; `12-` §8 (carried, advanced).
