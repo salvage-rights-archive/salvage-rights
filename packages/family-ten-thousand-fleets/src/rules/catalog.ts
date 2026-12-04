@@ -463,17 +463,6 @@ export const WEAPONS: readonly Weapon[] = [
 
   // Mech gear the story and workbook name but the catalogue lacked.
   {
-    id: "co-4-laser-rifle",
-    domain: "ground",
-    name: "CO-4 Laser Rifle",
-    ap: 5,
-    damage: 2,
-    mass: 4,
-    rangeKm: { ground: 12 },
-    battery: 2,
-    traits: ["energy"],
-  },
-  {
     // Workbook, F-3 Janissary: "CrCoNi Alloy War-Club — Weight: 5 tons". Ours said 3 t, which undercharged the
     // standard machine by two tonnes.
     id: "war-club",
