@@ -3,7 +3,7 @@
 // know (an unknown part or an unmatched mount simply asks nothing of the level).
 import { INTRODUCTORY_PARTS, ARMOR, FRANKENMECH, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINK_RULES, HEAT_SINKS, MIXED_TECHNOLOGY, PATCHWORK_ARMOR, RULES_LEVELS, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { PartFacts, RulesLevel, RulesLevelRow, Span } from "../data/chassis";
-import { CLASSIC, inGame, listed, listsOpen, rulesetOf } from "../data/rulesets";
+import { CLASSIC, buildsUnitType, fanMadeOpen, inGame, listed, listedLevel, listsOpen, partListed, partOffered, rowListed, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive, superheavyOf } from "./mech";
@@ -32,13 +32,17 @@ export const isFrankenMech = (record: Pick<MechRecord, "frankenmech">): boolean 
  * cannot be one, p.213). A record that already is one keeps the option shown. Hide, do not mark. */
 export const frankenMechOffered = (record: Pick<MechRecord, "frankenmech" | "rulesLevel" | "unitType" | "omni"> & { editionId?: string }): boolean =>
   isFrankenMech(record) ||
-  (record.omni === undefined && record.unitType !== "omnimech" && record.rulesLevel !== undefined && levelAtLeast(record.rulesLevel, FRANKENMECH.rulesLevel) && inGame(undefined, rulesetOf(record.editionId), record.rulesLevel)); // a Classic option: in another game only where it lifts its lists
+  (record.omni === undefined && record.unitType !== "omnimech" && record.rulesLevel !== undefined && levelAtLeast(record.rulesLevel, FRANKENMECH.rulesLevel) && inGame(undefined, rulesetOf(record.editionId), record.rulesLevel) && partListed("option", "frankenmech", rulesetOf(record.editionId))); // a Classic option: in another game only where it lifts its lists, and not in an older edition whose book lacks it
+
+const PROTOTYPE_DOUBLES = ["double-prototype", "double-recovered"];
 
 /** Whether two heat sink types may share a 'Mech. An Inner Sphere double with a Clan double: on a mixed technology record (that is itself an
  * Advanced option, so the level check asks for Advanced). Any other pairing: only on a FrankenMech, or at Fan-made level or higher (owner's
  * rulings of 2026-11-25). The same type twice is no mix. The standard rule is one type per 'Mech (TechManual p.53). */
 export function heatSinkMixAllowed(record: Pick<MechRecord, "frankenmech" | "techBase" | "rulesLevel">, mainType: string, extraType: string): boolean {
   if (mainType === extraType) return false;
+  // A prototype double may be combined with single sinks, marked apart on the sheet (IO:AE p.65; the recovered kind has the same rules, p.97).
+  if (PROTOTYPE_DOUBLES.includes(mainType) ? extraType === "single" : mainType === "single" && PROTOTYPE_DOUBLES.includes(extraType)) return true;
   const [first, second] = HEAT_SINK_RULES.mixable;
   const anyMix = isFrankenMech(record) || (record.rulesLevel !== undefined && levelAtLeast(record.rulesLevel, "fan-made"));
   if ((mainType === first && extraType === second) || (mainType === second && extraType === first)) return record.techBase === "mixed" || anyMix;
@@ -64,7 +68,10 @@ export function patchworkOffered(record: Pick<MechRecord, "patchwork" | "chassis
   if (patchworkActive(record)) return true;
   if (record.omni !== undefined || record.unitType === "omnimech" || record.rulesLevel === undefined) return false;
   const phase = patchworkPhase(record);
-  return phase !== null && levelAtLeast(record.rulesLevel, levelIn(PATCHWORK_ARMOR.rulesLevel, phase)) && inGame(undefined, rulesetOf(record.editionId), record.rulesLevel);
+  const ruleset = rulesetOf(record.editionId);
+  // Where the edition gives levels by list, the level the option needs is the one of the list that names it (Maximum Tech p. 75: Level Three).
+  const needed = ruleset.rules?.levels === "by-list" ? listedPartLevel("option", "patchwork", ruleset) : levelIn(PATCHWORK_ARMOR.rulesLevel, phase);
+  return phase !== null && levelAtLeast(record.rulesLevel, needed) && inGame(undefined, ruleset, record.rulesLevel) && partOffered("option", "patchwork", record.editionId, record.rulesLevel);
 }
 
 /** The tech bases a unit at `level` and in `when` may choose, the ones that do not fit hidden: at Introductory only Inner Sphere (3025
@@ -75,10 +82,12 @@ export function techBaseChoices(level: RulesLevel | undefined, current: string, 
   const all: [string, string][] = [["inner-sphere", "Inner Sphere"], ["clan", "Clan"], ["mixed", "Mixed"]];
   const at = level ?? DEFAULT_LEVEL;
   const phase = mixedPhase(when);
-  const mixedFits = phase !== null && levelAtLeast(at, levelIn(MIXED_TECHNOLOGY.rulesLevel, phase));
+  // Where the edition gives levels by list, the level Mixed technology needs is the one the list that names it gives (Maximum Tech p. 57: Level Three).
+  const mixedLevel = (): RulesLevel => (rulesetOf(when.editionId).rules?.levels === "by-list" ? listedPartLevel("techBase", "mixed", rulesetOf(when.editionId)) : levelIn(MIXED_TECHNOLOGY.rulesLevel, phase));
+  const mixedFits = phase !== null && levelAtLeast(at, mixedLevel());
   const clanFits = levelAtLeast(at, DEFAULT_LEVEL) && clanInTime(when);
   const ruleset = rulesetOf(when.editionId);
-  const offered = (value: string) => listsOpen(ruleset, at) || ruleset.techBases.some((base) => base === value);
+  const offered = (value: string) => listsOpen(ruleset, at) || techBaseOffered(ruleset, value, at);
   // A year in two eras (an Inner Sphere era and a Clan sub-era): the era picked decides the base, a Clan era offering Clan and an Inner Sphere
   // era Inner Sphere, and Mixed by its own dates in both.
   const inYear = erasOfYear(when.year, ruleset);
@@ -102,7 +111,8 @@ export function techBaseChoices(level: RulesLevel | undefined, current: string, 
 export function levelRow(level: RulesLevel, ruleset: Ruleset = CLASSIC): RulesLevelRow {
   const row = RULES_LEVELS[rank(level)] ?? RULES_LEVELS[rank(DEFAULT_LEVEL)] as RulesLevelRow;
   const label = ruleset.levelLabels?.[row.id];
-  return label === undefined ? row : { ...row, label };
+  const text = ruleset.levelText?.[row.id];
+  return label === undefined && text === undefined ? row : { ...row, ...(label === undefined ? {} : { label }), ...(text === undefined ? {} : text) };
 }
 
 /** What a thing asks of the level in a game: its own level when the game lists it; where it does not, at least the level from which the
@@ -112,6 +122,15 @@ function asListed(item: LevelItem, member: boolean, ruleset: Ruleset): LevelItem
   if (member || ruleset.openAt === undefined || levelAtLeast(item.level, ruleset.openAt)) return item;
   return { ...item, level: ruleset.openAt, ...(ruleset.listCite ? { cite: ruleset.listCite } : {}) };
 }
+
+/** A level's name as a sentence uses it with the word level after it: "Standard level", but "Level Two" and "Level Three" are named as they stand. */
+export const levelWords = (label: string): string => (label.startsWith("Level ") ? label : `${label} level`);
+
+/** The book and printed page of the list that offers an item to an edition that gives its levels by list, as the cite of its level; nothing where the edition does not or no list names it. */
+const citeOfList = (kind: "equipment" | "part", key: string, ruleset: Ruleset): { book: string; page: number } | undefined => {
+  const found = ruleset.rules?.levels === "by-list" ? listedLevel(kind, key, ruleset) : undefined;
+  return found === undefined ? undefined : { book: found.book, page: found.page };
+};
 
 /** The level a table row states for itself; a row that says nothing is Standard. */
 export function levelOf(row: { rulesLevel?: RulesLevel }): RulesLevel {
@@ -126,6 +145,7 @@ export function levelOf(row: { rulesLevel?: RulesLevel }): RulesLevel {
  * fielded that the book gives no date for (its `availability` is the book's, so none is guessed). The 3025 cut-off is Total Warfare p.275; applying it to the TechManual dates is our inference (see INTRODUCTORY_PARTS in data/chassis.ts).
  */
 export function equipmentLevel(row: EquipmentRow): RulesLevel {
+  if (row.levelListed === true) return levelOf(row); // an edition that gives levels by list has set it: the list that offers the row, not the table the book it comes from prints
   const stated = levelOf(row);
   if (stated !== DEFAULT_LEVEL) return stated;
   const inSale = row.techBase === "inner-sphere" && row.availability.some((s) => s.from <= INTRODUCTORY_YEAR && (s.to === undefined || s.to >= INTRODUCTORY_YEAR));
@@ -140,6 +160,8 @@ export function levelIn(level: RulesLevel, phase: Phase | null, prototypeLevel?:
 
 /** One thing a 'Mech uses that asks something of the rules level. */
 export interface LevelItem {
+  /** Set where the edition keeps its levels by list and no list names the thing: the availability check says so already, so the level check leaves it out. */
+  unlisted?: true;
   what: "equipment" | "configuration" | "structure" | "armor" | "engine" | "gyro" | "cockpit" | "heat sink" | "tech base" | "type" | "option";
   name: string;
   level: RulesLevel;
@@ -154,9 +176,14 @@ const firstFrom = (spans: Span[] | undefined): number | undefined => (spans === 
 /** What a phase adds to a level item: the level in that phase and, in the prototype phase, the dates. */
 const inPhase = (level: RulesLevel, phase: Phase | null, prototype: number | undefined, spans: Span[] | undefined, prototypeLevel?: RulesLevel) =>
   phase === "prototype" ? { level: levelIn(level, phase, prototypeLevel), prototype: datesText(prototype, firstFrom(spans)) } : { level };
+/** The level the lists of an edition that gives its levels by list put a part or option at (`kind:key`): the level of the book that lists it, and where none does the level its lists open at. */
+export const listedPartLevel = (kind: string, key: string, ruleset: Ruleset): RulesLevel => listedLevel("part", `${kind}:${key}`, ruleset)?.level ?? ruleset.openAt ?? DEFAULT_LEVEL;
+
 /** A part's level: the level its row states when above Standard (hardened armor is Advanced, say), else Introductory for the
  * 3025 parts, else Standard. */
-export const partLevel = (table: keyof typeof INTRODUCTORY_PARTS, key: string, row?: { rulesLevel?: RulesLevel }): RulesLevel => {
+export const partLevel = (table: keyof typeof INTRODUCTORY_PARTS, key: string, row?: { rulesLevel?: RulesLevel }, ruleset?: Ruleset): RulesLevel => {
+  // An edition that gives levels by list asks the list: the level of the book that lists the part, and where none does the level its lists open at.
+  if (ruleset?.rules?.levels === "by-list" && ruleset.parts !== undefined) return listedPartLevel(table, key, ruleset);
   const stated = row ? levelOf(row) : DEFAULT_LEVEL;
   if (stated !== DEFAULT_LEVEL) return stated;
   return INTRODUCTORY_PARTS[table].includes(key) ? "introductory" : DEFAULT_LEVEL;
@@ -170,7 +197,7 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   const window = windowOf(record);
   // The record's game: what it does not list asks for the level at which the game lifts its lists (Gothic: Unlimited).
   const ruleset = rulesetOf(record.editionId);
-  const typeListed = ruleset.unitTypes.includes(type.id);
+  const typeListed = buildsUnitType(record.editionId, type.id);
   // The dates come with the phase: a prototype asks for Experimental rules, whatever level its book prints it at (IO:AE printed p.27).
   const typePhase = rowPhase(type, record.techBase, window);
   // A BattleMech is the unit the lowest level is built on, so only the other types ask something of the level, and a BattleMech only as a prototype.
@@ -187,29 +214,40 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   }
   const config = configurationOf(record.configuration);
   if (config) {
-    const level = config.rulesLevel === DEFAULT_LEVEL ? partLevel("configuration", record.configuration) : config.rulesLevel;
-    const phase = rowPhase(config, record.techBase, window);
+    // An edition that gives levels by list asks its list for the body, and an unlisted body is for the configuration check to say (not a second error in another game's levels).
+    const byList = ruleset.rules?.levels === "by-list";
+    const level = byList ? listedPartLevel("configuration", record.configuration, ruleset) : config.rulesLevel === DEFAULT_LEVEL ? partLevel("configuration", record.configuration) : config.rulesLevel;
+    const bodyUnlisted = byList && listedLevel("part", `configuration:${record.configuration}`, ruleset) === undefined ? { unlisted: true as const } : {};
+    const phase = byList ? null : rowPhase(config, record.techBase, window);
     const prototype = record.techBase === "clan" ? (config.clanPrototypeYear ?? config.prototypeYear) : config.prototypeYear;
-    items.push(asListed({ what: "configuration", name: config.name, ...inPhase(level, phase, prototype, record.techBase === "clan" ? (config.clanAvailability ?? config.availability) : config.availability), cite: config.levelCite, where: { field: "configuration" } }, listed(config.games, ruleset), ruleset));
+    items.push(asListed({ what: "configuration", name: config.name, ...inPhase(level, phase, prototype, record.techBase === "clan" ? (config.clanAvailability ?? config.availability) : config.availability), cite: byList ? (citeOfList("part", `configuration:${record.configuration}`, ruleset) ?? config.levelCite) : config.levelCite, where: { field: "configuration" }, ...bodyUnlisted }, listed(config.games, ruleset), ruleset));
   }
-  const baseListed = ruleset.techBases.includes(record.techBase);
-  if (record.techBase === "clan") items.push(asListed({ what: "tech base", name: "Clan technology", level: DEFAULT_LEVEL, where: { field: "techBase" } }, baseListed, ruleset));
+  const baseListed = techBaseOffered(ruleset, record.techBase);
+  // Where levels come by list and the edition has no rules for a base, the unit-type check says so already.
+  const baseUnlisted = ruleset.rules?.levels === "by-list" && !baseListed ? { unlisted: true as const } : {};
+  if (record.techBase === "clan") items.push(asListed({ what: "tech base", name: "Clan technology", level: DEFAULT_LEVEL, where: { field: "techBase" }, ...baseUnlisted }, baseListed, ruleset));
   if (record.techBase === "mixed") {
     // Mixed technology is an Advanced option (TO:AUE p.189), Experimental in its prototype years; the book's dates carry a "~", so they print with one.
     const phase = mixedPhase(record);
     const dates = `Prototype ~${MIXED_TECHNOLOGY.clanPrototypeYear}, production ~${MIXED_TECHNOLOGY.availability[0]?.from ?? ""}`;
-    items.push(asListed({ what: "tech base", name: "Mixed technology", level: levelIn(MIXED_TECHNOLOGY.rulesLevel, phase), ...(phase === "prototype" ? { prototype: dates } : {}), cite: MIXED_TECHNOLOGY.cite, where: { field: "techBase" } }, baseListed, ruleset));
+    items.push(asListed({ what: "tech base", name: "Mixed technology", level: ruleset.rules?.levels === "by-list" ? listedPartLevel("techBase", "mixed", ruleset) : levelIn(MIXED_TECHNOLOGY.rulesLevel, phase), ...(phase === "prototype" ? { prototype: dates } : {}), cite: citeOfList("part", "techBase:mixed", ruleset) ?? MIXED_TECHNOLOGY.cite, where: { field: "techBase" }, ...baseUnlisted }, baseListed, ruleset));
   }
   /** A part's level item: its level, raised to the prototype's while the record's time is in the part's prototype phase, and to the game's
    * open level where the game does not list it. */
-  const partItem = (what: LevelItem["what"], part: PartFacts & { name: string }, level: RulesLevel, cite: LevelItem["cite"], field: string): LevelItem => {
+  const partItem = (what: LevelItem["what"], part: PartFacts & { name: string }, level: RulesLevel, cite: LevelItem["cite"], field: string, unlisted = false): LevelItem => {
     const spans = partSpans(part, record.techBase);
     const prototype = partPrototype(part, record.techBase);
-    return asListed({ what, name: part.name, ...inPhase(level, phaseIn(spans, prototype, window), prototype, spans, part.prototypeLevel), cite, where: { field } }, listed(part.games, ruleset), ruleset);
+    return asListed({ what, name: part.name, ...inPhase(level, phaseIn(spans, prototype, window), prototype, spans, part.prototypeLevel), cite, where: { field }, ...(unlisted ? { unlisted: true as const } : {}) }, listed(part.games, ruleset), ruleset);
+  };
+  /** Where the edition keeps its levels by list: the book and page of the list that offers the part, as the cite of its level. */
+  const by = (kind: string, key: string): { book: string; page: number } | undefined => {
+    if (ruleset.rules?.levels !== "by-list") return undefined;
+    const found = listedLevel("part", `${kind}:${key}`, ruleset);
+    return found === undefined ? undefined : { book: found.book, page: found.page };
   };
   const part = (what: LevelItem["what"], table: { cite: { book: string; page: number }; types: Record<string, PartFacts & { name: string }> }, key: string, field: string, kind: keyof typeof INTRODUCTORY_PARTS) => {
     const row = own(table.types, key) ? table.types[key] : undefined;
-    if (row) items.push(partItem(what, row, partLevel(kind, key, row), table.cite, field));
+    if (row) items.push(partItem(what, row, partLevel(kind, key, row, ruleset), by(kind, key) ?? table.cite, field, ruleset.rules?.levels === "by-list" && !partListed(kind, key, ruleset)));
   };
   part("engine", ENGINE_TYPES, chassis.engine.type, "chassis.engine", "engine");
   part("gyro", GYROS, chassis.gyro, "chassis.gyro", "gyro");
@@ -218,8 +256,21 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   if (patchworkActive(record)) {
     // Patchwork armor is an Advanced option (TO:AUE p.189), Experimental before its production year (IO:AE p.45); each type it brings has its own level.
     const phase = patchworkPhase(record);
-    items.push(asListed({ what: "option", name: "Patchwork armor", level: levelIn(PATCHWORK_ARMOR.rulesLevel, phase), ...(phase === "prototype" ? { prototype: `Production ${String(PATCHWORK_ARMOR.availability[0]?.from ?? "")}` } : {}), cite: PATCHWORK_ARMOR.cite, where: { field: "patchwork" } }, listed(undefined, ruleset), ruleset));
+    const byList = ruleset.rules?.levels === "by-list";
+    items.push(asListed({ what: "option", name: "Patchwork armor", level: byList ? listedPartLevel("option", "patchwork", ruleset) : levelIn(PATCHWORK_ARMOR.rulesLevel, phase), ...(phase === "prototype" ? { prototype: `Production ${String(PATCHWORK_ARMOR.availability[0]?.from ?? "")}` } : {}), cite: citeOfList("part", "option:patchwork", ruleset) ?? PATCHWORK_ARMOR.cite, where: { field: "patchwork" }, ...(byList && !partListed("option", "patchwork", ruleset) ? { unlisted: true as const } : {}) }, listed(undefined, ruleset) && partListed("option", "patchwork", ruleset), ruleset));
     for (const type of armorTypesUsed(record)) if (type !== chassis.armorType) part("armor", ARMOR, type, "patchwork", "armor");
+  }
+  // The Level Three construction options of Maximum Tech (pp. 62-65), each the level of the book that lists it.
+  const options = ruleset.rules?.levelThree?.options;
+  if (options !== undefined) {
+    const used: [key: string, name: string, field: string][] = [];
+    if (type.id === "mech" && options.veryLight.tons.includes(record.tons)) used.push(["very-light", "Very light 'Mech", "tons"]);
+    if (record.levelThree?.utility === true) used.push(["utility", "Utility 'Mech", "levelThree"]);
+    if (record.levelThree?.armless === true) used.push(["armless", "Armless 'Mech", "levelThree"]);
+    if (record.levelThree?.limits === true) used.push(["limits", "Critical space limits", "levelThree"]);
+    if (record.levelThree?.fractional === true) used.push(["fractional", "Fractional accounting", "levelThree"]);
+    if (record.levelThree?.armored?.engine === true || record.levelThree?.armored?.cockpit === true) used.push(["armored", "Armored components", "levelThree"]);
+    for (const [key, name, field] of used) items.push(asListed({ what: "option", name, level: listedPartLevel("option", key, ruleset), cite: citeOfList("part", `option:${key}`, ruleset), where: { field } }, partListed("option", key, ruleset), ruleset));
   }
   part("heat sink", HEAT_SINKS, chassis.heatSinks.type, "chassis.heatSinks", "heatSink");
   for (const group of chassis.heatSinks.extra ?? []) part("heat sink", HEAT_SINKS, group.type, "chassis.heatSinks", "heatSink");
@@ -227,8 +278,8 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   if (cockpit) {
     // A cockpit that belongs to a body type takes that body type's level (the tripod's is Advanced with the tripod).
     const owner = cockpit.only === undefined ? undefined : configurationOf(cockpit.only);
-    const level = owner && owner.rulesLevel !== DEFAULT_LEVEL ? owner.rulesLevel : partLevel("cockpit", chassis.cockpit, cockpit);
-    items.push(partItem("cockpit", cockpit, level, cockpit.cite ?? COCKPITS.cite, "chassis.cockpit"));
+    const level = owner && owner.rulesLevel !== DEFAULT_LEVEL ? owner.rulesLevel : partLevel("cockpit", chassis.cockpit, cockpit, ruleset);
+    items.push(partItem("cockpit", cockpit, level, by("cockpit", chassis.cockpit) ?? cockpit.cite ?? COCKPITS.cite, "chassis.cockpit", ruleset.rules?.levels === "by-list" && !partListed("cockpit", chassis.cockpit, ruleset)));
   }
   const seen = new Set<string>();
   for (const mount of record.mounts) {
@@ -236,7 +287,7 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
     const row = catalog.rowFor(mount.equipmentId, record.editionId);
     if (!row) continue;
     seen.add(row.id);
-    items.push(asListed({ what: "equipment", name: row.name, ...inPhase(equipmentLevel(row), phaseIn(row.availability, row.prototypeYear, window), row.prototypeYear, row.availability, row.prototypeLevel), cite: row.levelCite ?? row.cite, where: { mountId: mount.id } }, listed(row.games, ruleset), ruleset));
+    items.push(asListed({ what: "equipment", name: row.name, ...inPhase(equipmentLevel(row), phaseIn(row.availability, row.prototypeYear, window), row.prototypeYear, row.availability, row.prototypeLevel), cite: row.levelCite ?? row.cite, where: { mountId: mount.id }, ...(ruleset.rules?.levels === "by-list" && !rowListed(row.id, ruleset) ? { unlisted: true as const } : {}) }, (listed(row.games, ruleset) && rowListed(row.id, ruleset)) || fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel), ruleset));
   }
   return items;
 }

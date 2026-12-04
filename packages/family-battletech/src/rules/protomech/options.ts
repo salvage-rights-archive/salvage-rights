@@ -5,6 +5,7 @@ import { PROTO_ARMOR_TYPES, PROTO_COCKPITS, PROTO_CONFIGS, PROTO_JUMP_SYSTEMS, P
 import type { ProtoArmorType, ProtoCockpit, ProtoDates, ProtoJumpSystem } from "../../data/protomech";
 import type { RulesLevel } from "../../data/chassis";
 import { levelAtLeast, levelIn } from "../levels";
+import { partListed, rulesetOf } from "../../data/rulesets";
 import { own } from "../walk";
 import { configOf, isGlider, isUltra } from "./config";
 import { plainRun } from "./movement";
@@ -71,13 +72,16 @@ export function optionOffered(record: ProtoRecord, level: RulesLevel, dates?: Pr
   return phase !== null && levelAtLeast(levelOfRecord(record), levelIn(level, phase));
 }
 
+/** Whether the record's edition has the option: always, unless the edition lists its own parts (data/chassis.ts PARTS_IN_EDITION). */
+const inBook = (record: ProtoRecord, id: string): boolean => partListed("protomech", id, rulesetOf(record.editionId));
+
 export interface OptionChoice {
   id: string;
   label: string;
 }
 const offered = <T extends { label: string; level: RulesLevel; dates?: ProtoDates }>(table: Record<string, T>, record: ProtoRecord, current: string): OptionChoice[] =>
   Object.entries(table)
-    .filter(([id, option]) => id === current || optionOffered(record, option.level, option.dates))
+    .filter(([id, option]) => id === current || (inBook(record, id) && optionOffered(record, option.level, option.dates)))
     .map(([id, option]) => ({ id, label: option.label }));
 
 /** The cockpits, armor types and jump systems to offer: those the rules level and time allow, and the one the record already has. */
@@ -85,13 +89,13 @@ export const cockpitChoices = (record: ProtoRecord): OptionChoice[] =>
   offered(PROTO_COCKPITS, record, record.cockpit ?? "standard").filter((c) => c.id !== "interface" || record.cockpit === "interface" || record.techBase === "clan"); // the interface is for Clan ProtoMechs (IO:AE p. 96)
 export const armorChoices = (record: ProtoRecord): OptionChoice[] => offered(PROTO_ARMOR_TYPES, record, record.armorType ?? "standard");
 export const jumpChoices = (record: ProtoRecord): OptionChoice[] => offered(PROTO_JUMP_SYSTEMS, record, record.jumpType ?? "standard");
-export const wingOffered = (record: ProtoRecord): boolean => record.partialWing === true || (!isGlider(record) && optionOffered(record, PROTO_WING.level, PROTO_WING.dates));
+export const wingOffered = (record: ProtoRecord): boolean => record.partialWing === true || (!isGlider(record) && inBook(record, "partial-wing") && optionOffered(record, PROTO_WING.level, PROTO_WING.dates));
 
 /** The chassis to offer: a biped always, the others when the rules level and time allow (hide, do not mark), and the one the record already has. */
 export const configChoices = (record: ProtoRecord): OptionChoice[] => offered(PROTO_CONFIGS, record, record.configuration ?? "biped").filter((c) => c.id === (record.configuration ?? "biped") || record.tons >= (own(PROTO_CONFIGS, c.id)?.minTons ?? 0));
 /** The weights to offer: the TechManual weights, and the Ultraheavy ones when the rules level and time allow them or the unit already weighs that much. */
 export function tonnageChoices(record: ProtoRecord): number[] {
-  const top = isUltra(record) || optionOffered(record, PROTO_ULTRA.level, PROTO_ULTRA.dates) ? PROTO_WEIGHT.max : PROTO_WEIGHT.standardMax;
+  const top = isUltra(record) || (inBook(record, "ultraheavy") && optionOffered(record, PROTO_ULTRA.level, PROTO_ULTRA.dates)) ? PROTO_WEIGHT.max : PROTO_WEIGHT.standardMax;
   return Array.from({ length: top - PROTO_WEIGHT.min + 1 }, (_, i) => PROTO_WEIGHT.min + i);
 }
 

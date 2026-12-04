@@ -10,11 +10,11 @@
 // prototype year and a production year has three times (rules/time.ts): from production it is available as its book prints it;
 // from its prototype year to the year before production it is a prototype, available only at Experimental level and above (or
 // the level its `prototypeLevel` names, where the books print it lower); before its prototype year it does not exist.
-import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, isStarLeagueTech, MECH_TYPES, MYOMER, SHEET, STRUCTURE_TYPES } from "../data/chassis";
+import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, isStarLeagueTech, MECH_TYPES, MYOMER, partIn, SHEET, STRUCTURE_TYPES } from "../data/chassis";
 import type { ConfigurationRow, MechType, MechTypeRow, PartFacts, PartUnit, RulesLevel, Span } from "../data/chassis";
 import { CLAN_SUB_ERAS } from "../data/editions";
 import type { EraRow } from "../data/editions";
-import { inGame, listsOpen, rulesetOf } from "../data/rulesets";
+import { asksLevels, buildsUnitType, inGame, lendsStarLeague, listsOpen, partOffered, readLevel, rowOffered, rulesetOf } from "../data/rulesets";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { mountableOn } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -22,6 +22,7 @@ import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, partLevel } from 
 import { SUPERHEAVY } from "../data/chassis";
 import { industrialRulesOf, mechTypeOf, primitiveRulesOf, requiredCockpit, superheavyOf } from "./mech";
 import type { MechRecord } from "./mech";
+import { mechOmni } from "./omni";
 import { datesText, eraOfRecord, eraOfYear, erasOfYear, partPrototype, partSpans, phaseIn, rowPhase, windowOf } from "./time";
 import { marked } from "./time";
 import type { Outside, Phase, When, Window } from "./time";
@@ -103,7 +104,8 @@ export function setEra(draft: When, id: string): void {
 // `editionId` names the game whose lists, levels and dates apply (data/rulesets.ts); a subject without one is Classic.
 type Subject = Pick<MechRecord, "techBase" | "year" | "era" | "rulesLevel" | "unitType" | "frankenmech"> & { tons?: number; configuration?: string; chassis?: Pick<MechRecord["chassis"], "structure">; editionId?: string };
 // `everything`, where a function takes it, lifts the tech base and time limits (the picker's "Show everything") and never the rules level.
-const recordLevel = (record: Pick<Subject, "rulesLevel">): RulesLevel => record.rulesLevel ?? DEFAULT_LEVEL;
+// A record below its edition's ladder (saved before the edition gave levels) is read at the ladder's first level.
+const recordLevel = (record: Pick<Subject, "rulesLevel" | "editionId">): RulesLevel => readLevel(record.rulesLevel ?? DEFAULT_LEVEL, rulesetOf(record.editionId));
 
 /** What decides an item by tech base and time, gathered once so that "is it available" and "why would it be hidden" read the same facts. */
 export interface Fit {
@@ -115,18 +117,22 @@ export interface Fit {
   window: Window | null;
 }
 
+/** Whether the record's level reaches `level`; always, where the record's edition marks no levels (a thing it lists is allowed). */
+const levelAsked = (record: Pick<Subject, "rulesLevel" | "editionId">, level: RulesLevel): boolean => !asksLevels(rulesetOf(record.editionId)) || levelAtLeast(recordLevel(record), level);
+
 /** Unlimited lifts the tech base and time limits for everything (the level itself is no limit there), as the picker's "Show everything" does. */
 const lifted = (record: Subject, everything: boolean): boolean => everything || recordLevel(record) === "unlimited";
 
 /** Whether a fit passes the tech base and time limits at the record's level (a prototype needs the level its phase asks for). */
 function fitsTime(fit: Fit, record: Subject, level: RulesLevel, prototypeLevel?: RulesLevel): boolean {
   if (!fit.base || fit.capped) return false;
-  return fit.phase === "production" || (fit.phase === "prototype" && levelAtLeast(recordLevel(record), levelIn(level, fit.phase, prototypeLevel)));
+  // An edition whose book marks no levels has no level for a prototype to need either.
+  return fit.phase === "production" || (fit.phase === "prototype" && (!asksLevels(rulesetOf(record.editionId)) || levelAtLeast(recordLevel(record), levelIn(level, fit.phase, prototypeLevel))));
 }
 
 /** The one place that says why a fit would be hidden at the lowest level that otherwise allows the item. Only a record at Unlimited has anything
  * offered because of the level (below Unlimited the item is simply hidden), and a prototype is normal there (it is offered from Experimental). */
-export function outsideOf(fit: Fit, record: Pick<Subject, "rulesLevel">): Outside | undefined {
+export function outsideOf(fit: Fit, record: Pick<Subject, "rulesLevel" | "editionId">): Outside | undefined {
   if (recordLevel(record) !== "unlimited") return undefined;
   if (!fit.base) return "other tech base";
   if (fit.capped) return "not yet introduced";
@@ -136,14 +142,14 @@ export function outsideOf(fit: Fit, record: Pick<Subject, "rulesLevel">): Outsid
 }
 
 /** True when a part or row printed for `base` can be used by a record of `techBase`; no base printed, or "both", fits any. */
-export function baseFits(base: "inner-sphere" | "clan" | "both" | undefined, techBase: MechRecord["techBase"], spans?: Span[]): boolean {
-  return base === undefined || base === "both" || techBase === "mixed" || base === techBase || (techBase === "clan" && isStarLeagueTech(base, spans)); // Star League technology is a Clan record's own too (STAR_LEAGUE_TECH)
+export function baseFits(base: "inner-sphere" | "clan" | "both" | undefined, techBase: MechRecord["techBase"], spans?: Span[], editionId?: string): boolean {
+  return base === undefined || base === "both" || techBase === "mixed" || base === techBase || (techBase === "clan" && lendsStarLeague(rulesetOf(editionId)) && isStarLeagueTech(base, spans)); // Star League technology is a Clan record's own too (STAR_LEAGUE_TECH), unless the edition's book keeps each base to its own
 }
 
 /** The spans a record reads an item's dates by. A Clan record takes Star League technology as its own, so the Inner Sphere extinctions of the Succession
  * Wars do not hide it (the owner's ruling: that is why it was LosTech): from its first year it stays available. Anything else keeps its own spans. */
-export function ownSpans(record: Pick<MechRecord, "techBase">, base: "inner-sphere" | "clan" | "both" | undefined, spans: Span[] | undefined): Span[] | undefined {
-  return record.techBase === "clan" && spans !== undefined && isStarLeagueTech(base, spans) ? [{ from: Math.min(...spans.map((s) => s.from)) }] : spans;
+export function ownSpans(record: Pick<MechRecord, "techBase"> & { editionId?: string }, base: "inner-sphere" | "clan" | "both" | undefined, spans: Span[] | undefined): Span[] | undefined {
+  return record.techBase === "clan" && spans !== undefined && lendsStarLeague(rulesetOf(record.editionId)) && isStarLeagueTech(base, spans) ? [{ from: Math.min(...spans.map((s) => s.from)) }] : spans;
 }
 
 /** Whether the era the record names limits its tech base to items introduced by a date (Clan Post-Reaving: 3085 for Clan, 3049 for Inner Sphere) and this item
@@ -175,7 +181,7 @@ export function equipmentBarredFor(row: EquipmentRow, record: Subject): boolean 
 
 function equipmentFit(row: EquipmentRow, record: Subject & Pick<MechRecord, "editionId">, catalog: Catalog): Fit {
   const spans = (catalog.rowFor(row.id, record.editionId) ?? row).availability;
-  return { base: baseFits(row.techBase, record.techBase, spans), capped: pastEraCap(record, spans), phase: equipmentPhase(row, record, catalog), spans: ownSpans(record, row.techBase, spans), window: windowOf(record) };
+  return { base: baseFits(row.techBase, record.techBase, spans, record.editionId), capped: pastEraCap(record, spans), phase: equipmentPhase(row, record, catalog), spans: ownSpans(record, row.techBase, spans), window: windowOf(record) };
 }
 
 /** The row's level when everything but tech base and time offers it to the record (the unit, game and level), else undefined. */
@@ -183,9 +189,10 @@ function equipmentOffered(row: EquipmentRow, record: Subject & Pick<MechRecord, 
   if (!mountableOn(row, mechTypeOf(record).unit)) return undefined;
   if (equipmentBarredFor(row, record)) return undefined; // the unit's own rules bar it: hidden, never marked (the Picker keeps the item a mount already is) // a row whose `units` leaves out the unit's type is never offered to it, not even with Show everything
   if (CLAN_CASE_IDS.includes(row.id) && !clanCaseAllowed(record)) return undefined; // Clan CASE is for a Clan structure (TM p.210); hidden, never marked, even with Show everything
-  if (!inGame(row.games, rulesetOf(record.editionId), record.rulesLevel)) return undefined; // another game's row: hidden, never marked, even with Show everything
+  if (!inGame(row.games, rulesetOf(record.editionId), record.rulesLevel, row.rulesLevel)) return undefined; // another game's row: hidden, never marked, even with Show everything (a Fan-made row goes to every game)
+  if (!rowOffered(row, record.editionId, record.rulesLevel)) return undefined; // not in the edition's book (and its lists not lifted at the level), or a row only another edition prints: hidden the same way
   const level = equipmentLevel(catalog.rowFor(row.id, record.editionId) ?? row);
-  return levelAtLeast(recordLevel(record), level) ? level : undefined;
+  return levelAsked(record, level) ? level : undefined;
 }
 
 export function equipmentAvailable(row: EquipmentRow, record: Subject & Pick<MechRecord, "editionId">, catalog: Catalog, everything = false): boolean {
@@ -211,7 +218,7 @@ const PART_TABLES: Record<PartKind, { types: Record<string, PartRow> }> = {
   myomer: MYOMER,
 };
 
-const partRow = (kind: PartKind, key: string): PartRow | undefined => (Object.hasOwn(PART_TABLES[kind].types, key) ? PART_TABLES[kind].types[key] : undefined);
+const partRow = (kind: PartKind, key: string, editionId?: string): PartRow | undefined => (Object.hasOwn(PART_TABLES[kind].types, key) ? partIn(PART_TABLES[kind].types[key] as PartRow, editionId) : undefined);
 
 /** A chassis part's phase for a record: production, prototype or neither. A part with no dates printed is always in production. */
 export function partPhase(part: PartFacts, record: Pick<Subject, "techBase" | "year" | "era" | "editionId">): Phase | null {
@@ -219,26 +226,26 @@ export function partPhase(part: PartFacts, record: Pick<Subject, "techBase" | "y
 }
 
 function partFit(part: PartRow, record: Subject): Fit {
-  return { base: baseFits(part.techBase, record.techBase, partSpans(part, "inner-sphere")), capped: pastEraCap(record, partSpans(part, record.techBase)), phase: partPhase(part, record), spans: partSpans(part, record.techBase), window: windowOf(record) };
+  return { base: baseFits(part.techBase, record.techBase, partSpans(part, "inner-sphere"), record.editionId), capped: pastEraCap(record, partSpans(part, record.techBase)), phase: partPhase(part, record), spans: partSpans(part, record.techBase), window: windowOf(record) };
 }
 
 /** A chassis part by table and key. A key the table does not have is available (we know nothing against it). `everything` and Unlimited lift the tech base and time limits. */
 export function partAvailable(kind: PartKind, key: string, record: Subject, everything = false, unit: PartUnit = "mech"): boolean {
-  const part = partRow(kind, key);
+  const part = partRow(kind, key, record.editionId);
   if (!part) return true;
-  const level = partOffered(kind, key, record, unit);
+  const level = partLevelOffered(kind, key, record, unit);
   return level !== undefined && (lifted(record, everything) || fitsTime(partFit(part, record), record, level, part.prototypeLevel));
 }
 
 /** Why a chassis part offered to a record at Unlimited would normally be hidden; none for anything normally available or not offered. */
 export function partOutside(kind: PartKind, key: string, record: Subject, unit: PartUnit = "mech"): Outside | undefined {
-  const part = partRow(kind, key);
-  return part && partOffered(kind, key, record, unit) !== undefined ? outsideOf(partFit(part, record), record) : undefined;
+  const part = partRow(kind, key, record.editionId);
+  return part && partLevelOffered(kind, key, record, unit) !== undefined ? outsideOf(partFit(part, record), record) : undefined;
 }
 
 /** The part's level when everything but tech base and time offers it to the record, else undefined. */
-function partOffered(kind: PartKind, key: string, record: Subject, unit: PartUnit): RulesLevel | undefined {
-  const part = partRow(kind, key);
+function partLevelOffered(kind: PartKind, key: string, record: Subject, unit: PartUnit): RulesLevel | undefined {
+  const part = partRow(kind, key, record.editionId);
   if (!part) return undefined;
   if (part.units !== undefined && !part.units.includes(unit)) return undefined; // a part printed for other units only, never offered here even with Show everything
   // The type decides first: an IndustrialMech takes the parts its rules name, and any other 'Mech none printed for IndustrialMechs.
@@ -262,8 +269,9 @@ function partOffered(kind: PartKind, key: string, record: Subject, unit: PartUni
     if (kind === "cockpit" && key !== requiredCockpit({ tons: record.tons ?? 0, configuration: record.configuration ?? "biped", unitType: record.unitType })) return undefined;
   }
   if (!inGame(part.games, rulesetOf(record.editionId), record.rulesLevel)) return undefined; // another game's part: hidden, even with Show everything
-  const level = partLevel(kind, key, part);
-  if (!levelAtLeast(recordLevel(record), level)) return undefined;
+  if (!partOffered(kind, key, record.editionId, record.rulesLevel)) return undefined; // not in the edition's book (and its lists not lifted at the level), or a part only another edition prints: hidden the same way
+  const level = partLevel(kind, key, part, rulesetOf(record.editionId));
+  if (!levelAsked(record, level)) return undefined;
   if (part.only !== undefined && part.only !== record.configuration) return undefined;
   return level;
 }
@@ -276,7 +284,7 @@ export function configurationPhase(key: string, record: Pick<Subject, "techBase"
   if (!row) return "production";
   // The biped and quad of a Primitive 'Mech are the type's own and have its years (IO:AE printed p.44, "Primitive BattleMechs (Biped and Quad)"), not the standard body's.
   if (primitiveRulesOf(record)?.configurations.includes(key)) return "production";
-  return baseFits(row.techBase, record.techBase, row.availability) ? rowPhase({ ...row, availability: ownSpans(record, row.techBase, row.availability) ?? row.availability }, record.techBase, windowOf(record)) : null;
+  return baseFits(row.techBase, record.techBase, row.availability, record.editionId) ? rowPhase({ ...row, availability: ownSpans(record, row.techBase, row.availability) ?? row.availability }, record.techBase, windowOf(record)) : null;
 }
 
 /** A body configuration's tech base and years against the record (not its level, which the level check reports); its prototype years count. */
@@ -286,7 +294,7 @@ export function configurationInTime(key: string, record: Pick<Subject, "techBase
 
 function configurationFit(row: ConfigurationRow, key: string, record: Subject): Fit {
   const primitive = primitiveRulesOf(record)?.configurations.includes(key) === true; // a Primitive 'Mech's own bodies carry its years, not the standard body's
-  return { base: primitive || baseFits(row.techBase, record.techBase, row.availability), capped: false, phase: configurationPhase(key, record), spans: ownSpans(record, row.techBase, row.availability), window: windowOf(record) };
+  return { base: primitive || baseFits(row.techBase, record.techBase, row.availability, record.editionId), capped: false, phase: configurationPhase(key, record), spans: ownSpans(record, row.techBase, row.availability), window: windowOf(record) };
 }
 
 /** The body type's level when everything but tech base and time offers it to the record, else undefined. */
@@ -296,11 +304,11 @@ function configurationOffered(key: string, record: Subject): RulesLevel | undefi
   const industrial = industrialRulesOf(record);
   if (industrial && !industrial.configurations.includes(key)) return undefined;
   // An OmniMech takes the bodies the books allow: not a Land-Air 'Mech (IO:AE p.108); the tripod's tech base is its own row's.
-  const omni = mechTypeOf(record).omni;
-  if (omni && !omni.bodies.includes(key)) return undefined;
+  if (mechTypeOf(record).omni && !mechOmni.allowed({ ...record, configuration: key } as MechRecord).ok) return undefined;
   if (!inGame(row.games, rulesetOf(record.editionId), record.rulesLevel)) return undefined; // another game's body type: hidden, even with Show everything
-  const level = partLevel("configuration", key, row);
-  return levelAtLeast(recordLevel(record), level) ? level : undefined;
+  if (!partOffered("configuration", key, record.editionId, record.rulesLevel)) return undefined; // not in the edition's book (and its lists not lifted at the level)
+  const level = partLevel("configuration", key, row, rulesetOf(record.editionId));
+  return levelAsked(record, level) ? level : undefined;
 }
 
 /** A body configuration (biped, quad, tripod, LAM...). `everything` lifts the tech base and years, never the level; Unlimited lifts them too. */
@@ -363,8 +371,8 @@ export function typeAvailable(id: MechType, record: Subject, everything = false)
   const row = MECH_TYPES.find((r) => r.id === id);
   if (!row) return false;
   const ruleset = rulesetOf(record.editionId);
-  if (!ruleset.unitTypes.includes(id) && !listsOpen(ruleset, record.rulesLevel)) return false;
-  if (!levelAtLeast(recordLevel(record), row.rulesLevel)) return false;
+  if (!buildsUnitType(record.editionId, id) && !listsOpen(ruleset, record.rulesLevel)) return false;
+  if (!levelAsked(record, row.rulesLevel)) return false;
   if (row.industrial && !row.industrial.techBases.some((base) => base === record.techBase)) return false;
   return lifted(record, everything) || fitsTime(typeFit(row, record), record, row.rulesLevel);
 }

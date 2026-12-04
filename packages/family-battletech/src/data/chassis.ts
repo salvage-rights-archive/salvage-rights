@@ -16,7 +16,7 @@ import type { UnitId } from "./units";
 const WITH_GOTHIC: GameId[] = ["classic", "gothic"];
 
 export interface Cite {
-  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook";
+  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised";
   page: number;
 }
 export type Checked = "page" | "text";
@@ -62,13 +62,30 @@ export interface PartFacts {
   rulesCite?: Cite;
   industrial?: true;
   primitive?: true;
+  /** An internal combustion engine of a BattleMech (Maximum Tech p. 64): no Clan use, no jump jets, power amplifiers, no free heat sinks. */
+  iceMech?: true;
   /** The kinds of unit the part is for, where it is not for BattleMechs (vehicular stealth armor: combat vehicles and fighters). Absent: a BattleMech's part. */
   units?: PartUnit[];
   cite?: Cite;
   checked?: Checked;
   /** The games that offer the part (data/rulesets.ts); absent means Classic only. */
   games?: GameId[];
+  /** A part no current book prints: only a record of a named edition may have it (as `onlyEditions` on an equipment row). Absent: every edition the game and its list allow. */
+  onlyEditions?: string[];
+  /** What an edition's book prints differently for the part: only the fields that differ (a test fails on a field that repeats the part). */
+  editions?: Record<string, PartOverlay>;
 }
+
+/** The figures of a part an edition's book may print differently: its tech base, and for a cockpit the head slots of its sensors and life support. */
+export interface PartOverlay {
+  techBase?: "inner-sphere" | "clan" | "both";
+  sensors?: number[];
+  lifeSupport?: number[];
+}
+
+/** The part as an edition sees it: its own figures with that edition's overlay on top. */
+export const partIn = <T extends PartFacts>(part: T, editionId: string | undefined): T =>
+  editionId !== undefined && part.editions !== undefined && Object.hasOwn(part.editions, editionId) ? { ...part, ...part.editions[editionId] } : part;
 
 // ---------------------------------------------------------------------------------------------------------------
 // Internal structure points by tonnage (printed p.47). Quads use the legs column for all four legs. The weight of the
@@ -344,6 +361,31 @@ export interface EngineType extends PartFacts {
   side: number;
 }
 const P214: Cite = { book: "TechManual", page: 214 };
+/**
+ * The Large Fusion Engine Table (Maximum Tech, Revised printed p. 58, read against the page image): the tons of a large engine for the ratings above 400, up to 500. The extralight and XXL kinds weigh a half and a third of it
+ * (the Combined Engines Table, same page), to the half ton, and a large internal combustion engine twice it.
+ */
+export const LARGE_ENGINE_WEIGHTS: Record<number, number> = {
+  405: 56.5, 410: 61, 415: 66.5, 420: 72.5, 425: 79.5, 430: 87.5, 435: 97, 440: 107.5, 445: 119.5, 450: 133.5,
+  455: 150, 460: 168.5, 465: 190, 470: 214.5, 475: 243, 480: 275.5, 485: 313, 490: 356, 495: 405.5, 500: 462.5,
+};
+const largeWeights = (factor: number): Record<number, number> =>
+  Object.fromEntries(Object.entries(LARGE_ENGINE_WEIGHTS).map(([rating, tons]) => [Number(rating), Math.ceil(Math.round(tons * factor * 2 * 1e6) / 1e6) / 2]));
+const LARGE_ENGINE = (name: string, factor: number, side: number, techBase: "inner-sphere" | "clan" | "both", rules?: string): EngineType => ({
+  name,
+  label: name.replace(/ \(.*\)$/, "") + " Engine",
+  weightFactor: factor,
+  weightTable: largeWeights(factor),
+  ct: 8,
+  side,
+  techBase,
+  onlyEditions: ["master-rules-revised"],
+  cite: { book: "Maximum Tech, Revised", page: 58 },
+  checked: "page",
+  ...(rules === undefined ? {} : { rules, rulesCite: { book: "Maximum Tech, Revised", page: 58 } }),
+});
+const XXL_HEAT = "Runs hotter: 2 heat standing, 4 walking, 6 running, and jumping heat is doubled (at least 6).";
+
 export const ENGINE_TYPES: Sourced & { types: Record<string, EngineType> } = {
   cite: { book: "TechManual", page: 50 },
   checked: "page",
@@ -353,6 +395,8 @@ export const ENGINE_TYPES: Sourced & { types: Record<string, EngineType> } = {
     "xl-clan": { name: "XL Fusion (Clan)", label: "XL Fusion Engine", weightFactor: 0.5, factorCite: P214, factorChecked: "text", ct: 6, side: 2, techBase: "clan", availability: [{ from: 2827 }], prototypeYear: 2824, availabilityCite: UTA(38) },
     light: { name: "Light Fusion", label: "Light Fusion Engine", weightFactor: 0.75, factorCite: P214, factorChecked: "text", ct: 6, side: 2, techBase: "inner-sphere", availability: [{ from: 3062 }], prototypeYear: 3055, availabilityCite: UTA(38) },
     compact: {
+      // The Combined Engines Table (Maximum Tech p. 58) prints the compact engine's row with no Inner Sphere or Clan label, so the edition opens it to both (our reading of p. 58).
+      editions: { "master-rules-revised": { techBase: "both" } },
       name: "Compact Fusion",
       label: "Compact Fusion Engine",
       weightFactor: 1.5,
@@ -403,6 +447,15 @@ export const ENGINE_TYPES: Sourced & { types: Record<string, EngineType> } = {
       rules: "Runs hotter: 2 heat standing, 4 walking, 6 running, and jumping heat is doubled (at least 6).",
       rulesCite: { book: TO, page: 121 },
     },
+    // The large engines of Maximum Tech, Revised (p. 58): ratings above 400, 2 more slots in the center torso, a 5-ton gyro. No current book's table has them under these rules, so they are the edition's alone.
+    large: LARGE_ENGINE("Large Fusion", 1, 0, "both"),
+    "large-xl": LARGE_ENGINE("Large XL Fusion", 0.5, 3, "inner-sphere"),
+    "large-xl-clan": LARGE_ENGINE("Large XL Fusion (Clan)", 0.5, 2, "clan"),
+    "large-xxl": LARGE_ENGINE("Large XXL Fusion", 1 / 3, 6, "inner-sphere", XXL_HEAT),
+    "large-xxl-clan": LARGE_ENGINE("Large XXL Fusion (Clan)", 1 / 3, 4, "clan", XXL_HEAT),
+    "large-ice": { ...LARGE_ENGINE("Large Internal Combustion", 2, 0, "both"), iceMech: true },
+    // The low-tech internal combustion engine of a BattleMech (Maximum Tech p. 64): twice the weight of the fusion engine of its rating, no extralight kind, no Clan use, no free heat sinks. Its own row, apart from the IndustrialMech engine of the same name.
+    "ice-low-tech": { iceMech: true, name: "Internal Combustion (low-tech)", label: "I.C.E. Engine", weightFactor: 2, ct: 6, side: 0, techBase: "inner-sphere", onlyEditions: ["master-rules-revised"], cite: { book: "Maximum Tech, Revised", page: 64 }, checked: "page" },
     // Age of War extralight engine: mounted as an Inner Sphere XL (Interstellar Operations: Alternate Eras printed p.66).
     "prototype-xl": {
       name: "XL Fusion (Prototype)",
@@ -443,9 +496,10 @@ export const GYROS: Sourced & { types: Record<string, GyroType> } = {
   checked: "page",
   types: {
     standard: { name: "Standard", label: "Gyro", multiplier: 1.0, slots: 4, availability: [{ from: 2350 }], prototypeYear: 2300, availabilityCite: UTA(42), games: WITH_GOTHIC },
-    compact: { name: "Compact", label: "Compact Gyro", multiplier: 1.5, slots: 2, techBase: "inner-sphere", availability: [{ from: 3068 }], prototypeYear: 3055, availabilityCite: UTA(42) },
-    "heavy-duty": { name: "Heavy-Duty", label: "Heavy Duty Gyro", multiplier: 2.0, slots: 4, techBase: "inner-sphere", availability: [{ from: 3067 }], prototypeYear: 3055, availabilityCite: UTA(42) },
-    xl: { name: "XL", label: "XL Gyro", multiplier: 0.5, slots: 6, techBase: "inner-sphere", availability: [{ from: 3067 }], prototypeYear: 3055, availabilityCite: UTA(42) },
+    // Maximum Tech (p. 62) bars no tech base from the three special gyros, so the edition opens them to both.
+    compact: { editions: { "master-rules-revised": { techBase: "both" } }, name: "Compact", label: "Compact Gyro", multiplier: 1.5, slots: 2, techBase: "inner-sphere", availability: [{ from: 3068 }], prototypeYear: 3055, availabilityCite: UTA(42) },
+    "heavy-duty": { editions: { "master-rules-revised": { techBase: "both" } }, name: "Heavy-Duty", label: "Heavy Duty Gyro", multiplier: 2.0, slots: 4, techBase: "inner-sphere", availability: [{ from: 3067 }], prototypeYear: 3055, availabilityCite: UTA(42) },
+    xl: { editions: { "master-rules-revised": { techBase: "both" } }, name: "XL", label: "XL Gyro", multiplier: 0.5, slots: 6, techBase: "inner-sphere", availability: [{ from: 3067 }], prototypeYear: 3055, availabilityCite: UTA(42) },
     // No gyro: only a BattleMech with an interface cockpit may be built without one, and its gyro slots are then empty (Interstellar Operations:
     // Alternate Eras, rules printed p.110). It weighs nothing, takes no slots and is dated and levelled as the interface cockpit is.
     none: { name: "None", label: "No Gyro", multiplier: 0, slots: 0, techBase: "both", rulesLevel: "experimental", introduced: { is: 3078, clan: 3083, prototype: ["is", "clan"] }, cite: { book: IO, page: 110 }, checked: "page", rules: "Only a 'Mech with an interface cockpit may go without a gyro." },
@@ -483,7 +537,8 @@ export const COCKPITS: Sourced & { types: Record<string, CockpitType> } = {
   types: {
     standard: { name: "Standard", tons: 3, cockpit: [3], sensors: [2, 5], lifeSupport: [1, 6], availability: [{ from: 2470 }], prototypeYear: 2468, availabilityCite: UTA(33), games: WITH_GOTHIC },
     // The Small Cockpit row prints 3067 (Federated Suns) for the Inner Sphere and "Clan Intro: 3080".
-    small: { name: "Small", tons: 2, cockpit: [3], sensors: [2, 4], lifeSupport: [1], techBase: "both", introduced: { is: 3067, clan: 3080 }, prototypeYear: { is: 3060 }, availabilityCite: UTA(33) },
+    // Maximum Tech (p. 61) frees head slot 6 alone: the sensors stay where the standard cockpit has them, so slot 4 stays free as it is there.
+    small: { editions: { "master-rules-revised": { sensors: [2, 5] } }, name: "Small", tons: 2, cockpit: [3], sensors: [2, 4], lifeSupport: [1], techBase: "both", introduced: { is: 3067, clan: 3080 }, prototypeYear: { is: 3060 }, availabilityCite: UTA(33) },
     // The tripod's special cockpit weighs 4 tons up to 100 tons and takes the same slots as the standard one (Interstellar
     // Operations: Alternate Eras, Tripod 'Mech Construction Rules, printed p.159); a superheavy tripod's is the 5-ton one below.
     tripod: { name: "Tripod", tons: 4, only: "tripod", tonnage: { min: 10, max: 100 }, cite: IO_TRIPOD_CONSTRUCTION, cockpit: [3], sensors: [2, 5], lifeSupport: [1, 6] },
@@ -606,13 +661,15 @@ export interface HeatSinkType extends PartFacts {
   tonsEach?: number;
   /** Sinks one mounted item stands for where it is not one (compact sinks go two to a slot). */
   perMount?: number;
+  /** The sink cannot be mounted in an engine, so the engine provides no free sinks of it (the prototype doubles, IO:AE p.65). */
+  notInEngine?: true;
 }
 export const HEAT_SINK_RULES: Sourced & {
   freeWithEngine: number;
   tonsEach: number;
   ratingPerHeldSink: number; // read by the checks (Task 3), not by layout or weights
   /** The two types a mixed technology record may carry together (the owner's ruling of 2026-11-25 under TO:AUE p.189; the standard rule of
-   * TechManual p.53 is one type per 'Mech). Compact and laser sinks keep their own "may not be mixed" rule (TO:AUE p.217). */
+   * TechManual p.53 is one type per 'Mech). Compact and laser sinks keep their own "may not be mixed" rule (TO:AUE p.128). */
   mixable: [string, string];
 } = {
   cite: { book: "TechManual", page: 53 },
@@ -629,10 +686,14 @@ export const HEAT_SINKS: Sourced & { types: Record<string, HeatSinkType> } = {
     single: { name: "Single", slots: 1, games: WITH_GOTHIC },
     double: { name: "Double", slots: 3, techBase: "inner-sphere", availability: [{ from: 2567, to: 2865 }, { from: 3040 }], prototypeYear: 2559, availabilityCite: UTA(36) },
     "double-clan": { name: "Double (Clan)", slots: 2, techBase: "clan", availability: [{ from: 2827 }], prototypeYear: 2825, availabilityCite: UTA(36) },
-    // Tactical Operations: Advanced Units and Equipment: compact sinks (rules p.128, table p.217) weigh 1.5 tons and go two to a slot; laser
-    // sinks (p.129) are Clan doubles in every way (weight, capacity and space) but may not be mixed with standard doubles.
-    compact: { name: "Compact", slots: 1, tonsEach: 1.5, perMount: 2, techBase: "inner-sphere", rulesLevel: "experimental", introduced: { is: 3079 }, prototypeYear: 3058, cite: { book: TO, page: 217 }, checked: "page", rules: "Two sinks fit in each critical slot. May not be mixed with another heat sink type." },
-    laser: { name: "Laser (Clan)", slots: 2, techBase: "clan", rulesLevel: "advanced", introduced: { clan: 3051 }, prototypeYear: 3040, cite: { book: TO, page: 217 }, checked: "page", rules: "Works as a Clan double heat sink. May not be mixed with standard double heat sinks." },
+    // The prototype doubles (IO:AE printed p.65, the Age of War kind, 2559 to 2566; p.97, the Late Succession Wars kind, 3022 to 3039, "identical" rules): the production
+    // double's weight, slots and heat, never mounted in an engine, and they may share a 'Mech with single sinks (levels.ts, heatSinkMixAllowed).
+    "double-prototype": { name: "Double (Prototype)", slots: 3, techBase: "inner-sphere", rulesLevel: "experimental", availability: [{ from: 2559, to: 2566 }], notInEngine: true, cite: { book: IO, page: 65 }, checked: "page" },
+    "double-recovered": { name: "Double (Recovered Prototype)", slots: 3, techBase: "inner-sphere", rulesLevel: "experimental", availability: [{ from: 3022, to: 3039 }], notInEngine: true, cite: { book: IO, page: 97 }, checked: "page" },
+    // Tactical Operations: Advanced Units and Equipment: compact sinks (rules p.128, table p.219) weigh 1.5 tons and go two to a slot; laser
+    // sinks (p.128) are Clan doubles in every way (weight, capacity and space) but may not be mixed with standard doubles.
+    compact: { name: "Compact", slots: 1, tonsEach: 1.5, perMount: 2, techBase: "inner-sphere", rulesLevel: "experimental", introduced: { is: 3079 }, prototypeYear: 3058, cite: { book: TO, page: 219 }, rulesCite: { book: TO, page: 128 }, checked: "page", rules: "Two sinks fit in each critical slot. May not be mixed with another heat sink type." },
+    laser: { name: "Laser (Clan)", slots: 2, techBase: "clan", rulesLevel: "advanced", introduced: { clan: 3051 }, prototypeYear: 3040, cite: { book: TO, page: 219 }, rulesCite: { book: TO, page: 128 }, checked: "page", rules: "Works as a Clan double heat sink. May not be mixed with standard double heat sinks." },
   },
 };
 
@@ -937,7 +998,10 @@ export const PATCHWORK_ARMOR: {
   addendumCite: Cite;
   checked: Checked;
   slots: Record<string, number>;
+  /** The slots an edition's book prints differently, by edition: Maximum Tech (p. 75) gives Ferro-Fibrous 3, Heavy Ferro-Fibrous 4 and Reactive 3 for an Inner Sphere 'Mech. */
+  editions?: Record<string, Record<string, number>>;
 } = {
+  editions: { "master-rules-revised": { "ferro-fibrous": 3, "heavy-ferro-fibrous": 4, reactive: 3 } },
   rulesLevel: "advanced",
   availability: [{ from: 3075 }],
   prototypeYear: 0,
@@ -1503,7 +1567,77 @@ export const SUPERHEAVY: SuperheavyRules = {
   datesCite: { book: IO, page: 153 },
 };
 
+/** The chassis part tables by the kind a list names them with (`engine:xl`): the one place a part is found by kind and key. */
+export const PART_TABLES: Record<"engine" | "gyro" | "cockpit" | "structure" | "armor" | "heatSink" | "myomer", { types: Record<string, PartFacts & { name: string; only?: string }> }> = {
+  engine: ENGINE_TYPES,
+  gyro: GYROS,
+  cockpit: COCKPITS,
+  structure: STRUCTURE_TYPES,
+  armor: ARMOR,
+  heatSink: HEAT_SINKS,
+  myomer: MYOMER,
+};
+/** A part's facts by the kind and key a list names it with; undefined for a kind with no table here (a body type, an option) or a key it lacks. */
+export const partFacts = (kind: string, key: string): (PartFacts & { name: string }) | undefined =>
+  Object.hasOwn(PART_TABLES, kind) && Object.hasOwn(PART_TABLES[kind as keyof typeof PART_TABLES].types, key) ? PART_TABLES[kind as keyof typeof PART_TABLES].types[key] : undefined;
+
 const TM_P = (page: number): Cite => ({ book: "TechManual", page });
+/** The chassis parts and body types an older edition's book has, as `kind:key` with the printed page that gives each; an edition with no
+ * entry has every part. BattleTech Master Rules, Revised Edition: one cockpit and one gyro (pp. 116, 118), standard, Light and XL engines
+ * (pp. 117-118), standard and endo steel structure (p. 116), standard, ferro-fibrous and stealth armor (p. 119), single and double heat
+ * sinks (p. 118), MASC and triple-strength myomer (pp. 122-123), and the biped and four-legged bodies (pp. 82, 115). Read against the pages. */
+export const PARTS_IN_EDITION: Record<string, readonly (readonly [part: string, page: number])[]> = {
+  "master-rules-revised": [
+    ["engine:standard", 117], ["engine:light", 118], ["engine:xl", 118], ["engine:xl-clan", 118],
+    ["gyro:standard", 118],
+    ["cockpit:standard", 116],
+    ["structure:standard", 116], ["structure:endo-steel", 116], ["structure:endo-steel-clan", 116],
+    ["armor:standard", 119], ["armor:ferro-fibrous", 119], ["armor:ferro-fibrous-clan", 119], ["armor:stealth", 119],
+    ["heatSink:single", 118], ["heatSink:double", 118], ["heatSink:double-clan", 118],
+    ["myomer:standard", 115], ["myomer:masc", 122], ["myomer:masc-clan", 123], ["myomer:tsm", 122],
+    ["configuration:biped", 115], ["configuration:quad", 82],
+    // A ProtoMech has the one cockpit, armor and jump jet of its construction rules and may not be four-legged (pp. 82, 124-126).
+    ["protomech:standard", 124], ["protomech:biped", 124],
+  ],
+};
+
+/** The chassis parts and options Maximum Tech, Revised (FanPro 35013) lists as Level Three, by `kind:key` with the printed page that gives each (read against the page images and, for pp. 59-63, the extract text,
+ * audit A section 3): the compact and XXL engines (pp. 57-58), the torso-mounted cockpit (p. 61), reinforced and composite structure (p. 62), the armors of the Combined Armor Table (p. 75), the compact and
+ * laser heat sinks (p. 80), and Mixed technology (p. 57). Items it describes with figures that differ from the table above are overlays and join the list in the same pass. */
+export const PARTS_IN_BOOK: Record<string, readonly (readonly [part: string, page: number])[]> = {
+  "Maximum Tech, Revised": [
+    ["engine:compact", 58], ["engine:xxl", 58], ["engine:xxl-clan", 58],
+    ["engine:large", 58], ["engine:large-xl", 58], ["engine:large-xl-clan", 58], ["engine:large-xxl", 58], ["engine:large-xxl-clan", 58],
+    ["cockpit:torso-mounted", 61],
+    ["structure:reinforced", 62], ["structure:composite", 62],
+    ["armor:hardened", 75], ["armor:light-ferro-fibrous", 75], ["armor:heavy-ferro-fibrous", 75],
+    ["armor:laser-reflective", 75], ["armor:laser-reflective-clan", 75], ["armor:reactive", 75], ["armor:reactive-clan", 75],
+    ["heatSink:compact", 80], ["heatSink:laser", 80],
+    ["techBase:mixed", 57],
+    ["cockpit:small", 61],
+    ["gyro:compact", 62], ["gyro:heavy-duty", 62], ["gyro:xl", 62],
+    ["option:patchwork", 75],
+    // The construction options of pp. 62-65: the low-tech internal combustion engine, very light 10 and 15 ton 'Mechs, utility 'Mechs, armless 'Mechs, the critical space limits and armored components.
+    ["engine:ice-low-tech", 64], ["option:very-light", 64], ["option:utility", 64], ["option:armless", 62], ["option:limits", 63], ["option:armored", 62], ["option:fractional", 57],
+    // The vehicle options of pp. 65-66: a second turret, sponson turrets, the VTOL chin turret and dual or co-axial rotors.
+    ["option:second-turret", 65], ["option:sponsons", 66], ["option:chin-turret", 66], ["option:rotors", 66],
+    // The infantry types and special equipment of pp. 38-42 (Level Three): the LRM platoons on the table of p. 40, the engineers p. 41, each piece of equipment on its entry's page.
+    ["platoon:foot-lrm", 40], ["platoon:motorized-lrm", 40], ["platoon:jump-lrm", 40], ["platoon:motorized-engineers", 41],
+    ["unit-option:ecm", 38], ["unit-option:camo", 38], ["unit-option:field-gun", 38], ["unit-option:heavy-armor", 39], ["unit-option:narc", 40], ["unit-option:tag", 40], ["unit-option:paratroops", 40], ["unit-option:submersible", 42],
+  ],
+};
+
+/**
+ * Omni Technology, one row for every Omni unit (TechManual p.292 prints 3052 / 2854 as the introduction dates). Construction Options (IO:AE p.45,
+ * read against the page image): prototype ~2854 (Clan Coyote, Clan Star Adder), production 2856 (Clan Coyote), common 2864, "IS Intro: 3052"
+ * (Draconis Combine); the Inner Sphere prints no earlier prototype. Production is the gate; the Clan prototype year opens it at Experimental level.
+ */
+export const OMNI_TECHNOLOGY: { availability: Span[]; clanAvailability: Span[]; clanPrototypeYear: number } = {
+  availability: [{ from: 3052 }],
+  clanAvailability: [{ from: 2856 }],
+  clanPrototypeYear: 2854,
+};
+
 export const MECH_TYPES: MechTypeRow[] = [
   {
     id: "mech",
@@ -1593,12 +1727,9 @@ export const MECH_TYPES: MechTypeRow[] = [
     cite: TM_P(19),
     availabilityCite: { book: IO_AE, page: 45 },
     checked: "page",
-    // Omni Technology, Construction Options (IO:AE p.45, page): prototype ~2854 (Clan Coyote, Clan Star Adder), production 2856 (Clan Coyote),
-    // common 2864, "IS Intro: 3052" (Draconis Combine); the Inner Sphere prints no earlier prototype. TechManual p.292 prints 3052 / 2854 as the
-    // introduction dates. Production is the gate; the Clan prototype year opens it at Experimental level.
-    availability: [{ from: 3052 }],
-    clanAvailability: [{ from: 2856 }],
-    clanPrototypeYear: 2854,
+    availability: OMNI_TECHNOLOGY.availability,
+    clanAvailability: OMNI_TECHNOLOGY.clanAvailability,
+    clanPrototypeYear: OMNI_TECHNOLOGY.clanPrototypeYear,
     tonnage: { min: 20, max: 100, step: 5, cite: TM_P(46) },
     superheavy: true,
     omni: {

@@ -1,0 +1,191 @@
+// What the current editions, and Master Rules, Revised at Level Two, say of a fixed set of sample units and parts, as checksums taken from commit a516340 (the last commit before
+// Maximum Tech, Revised became Level Three): the part overlays and row figures each edition offers, and for a sample unit of every family the findings its rules check gives (check,
+// severity, cite and field), its cost lines and its Battle Value. The sibling test (current-editions-golden.test.ts) holds what is offered at each level; this one holds what the
+// offered things say and what the sample units come to. The samples come from fixtures other tests use, and the test reads no edition id outside its own table of editions.
+// Set GOLDEN_DUMP to a file path to write every line the checksums are taken over, to diff two trees.
+import { createHash } from "node:crypto";
+import { writeFileSync } from "node:fs";
+import { beforeAll, describe, expect, it } from "vitest";
+import * as chassis from "../data/chassis";
+const { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, MYOMER, STRUCTURE_TYPES } = chassis;
+// partIn is the edition overlay of a part, which did not exist when the checksums were taken: then a part was its own figures.
+const partIn = <T extends PartFacts>(part: T, edition: string): T => ("partIn" in chassis ? chassis.partIn(part, edition) : part);
+import type { PartFacts } from "../data/chassis";
+import { listedUnits, rulesetOf } from "../data/rulesets";
+import { newListedBattleArmor, newListedInfantry } from "./listed-units";
+import { loadCatalog } from "./catalog";
+import type { Catalog } from "./catalog";
+import { priceOf, unitCost } from "./cost";
+import { runChecks } from "./checks";
+import { battleValueOf } from "./battle-value";
+import { bipedRecord, gladiator, lamRecord, quadRecord, tripodRecord } from "./fixtures";
+import { resolveConfiguration } from "./omni";
+import { newVehicleRecord } from "./vehicle/vehicle";
+import type { MotiveId, VehicleRecord } from "./vehicle/vehicle";
+import { checkVehicle } from "./vehicle/checks";
+import { vehicleCost } from "./vehicle/cost";
+import { vehicleBattleValue } from "./vehicle/battle-value";
+import { newProtoRecord } from "./protomech/record";
+import type { ProtoMount, ProtoRecord } from "./protomech/record";
+import { checkProto } from "./protomech/checks";
+import { protoBattleValueFor } from "./protomech/battle-value";
+import { protoCost } from "./protomech/rating";
+import { newAeroRecord } from "./aero";
+import { checkAero } from "./aero-checks";
+import { aeroBattleValue, aeroCost } from "./aero-bv";
+import { newInfantryRecord, infantryBv, infantryCost } from "./infantry/platoon";
+import { checkInfantry } from "./infantry/checks";
+import { newBaRecord } from "./battlearmor/record";
+import type { BaRecord } from "./battlearmor/record";
+import { checkBa } from "./battlearmor/checks";
+import { battleValue as baBattleValue, unitCost as baCost } from "./battlearmor/bv";
+
+let catalog: Catalog;
+beforeAll(async () => {
+  catalog = await loadCatalog();
+});
+
+const hash = (lines: string[]) => createHash("sha256").update(lines.join("\n")).digest("hex").slice(0, 16);
+/** JSON with the keys sorted, so a checksum does not move with the order a table lists its fields in. */
+const stable = (value: unknown): string => JSON.stringify(value, (_key, v: unknown) => (v !== null && typeof v === "object" && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort(([a], [b]) => a.localeCompare(b))) : v));
+
+// The editions the checksums hold: the two current ones and Master Rules, Revised at Level Two (the level its units had before the edition had a ladder).
+const EDITIONS: { id: string; level?: "standard" }[] = [{ id: "total-warfare" }, { id: "bcr-tm" }, { id: "master-rules-revised", level: "standard" }];
+// Fields left out of a row: what an edition lists adds the level fields (the sibling test holds each row level), and the table of editions overlays is data, not a figure the row shows.
+const LISTING_FIELDS = ["rulesLevel", "levelCite", "levelListed", "editions"];
+
+// The chassis part tables. A part only one edition prints (onlyEditions) was not one the current editions had, and its own test holds it.
+const PART_TABLES: Record<string, Record<string, PartFacts>> = { engine: ENGINE_TYPES.types, gyro: GYROS.types, cockpit: COCKPITS.types, structure: STRUCTURE_TYPES.types, armor: ARMOR.types, heatSink: HEAT_SINKS.types, myomer: MYOMER.types };
+/** Whether an edition's list puts the key at or below the level the golden holds. The list was a set of keys when the golden was taken and is a map of key to the level and book that list it now. An edition with no list has the whole table; one with a list has what its own book lists at Level Two. */
+const listedAtLevelTwo = (list: ReadonlySet<string> | ReadonlyMap<string, { level: string }> | undefined, key: string): boolean =>
+  list === undefined || (list.has(key) && (!(list instanceof Map) || (list.get(key)?.level ?? "standard") === "standard"));
+function partLines(edition: string): string[] {
+  const lines: string[] = [];
+  for (const [kind, types] of Object.entries(PART_TABLES)) for (const [key, part] of Object.entries(types)) if (part.onlyEditions === undefined && listedAtLevelTwo(rulesetOf(edition).parts, `${kind}:${key}`)) lines.push(`${kind}:${key} ${stable({ ...partIn(part, edition), editions: undefined })}`);
+  return lines;
+}
+function rowLines(edition: string): string[] {
+  const lines: string[] = [];
+  for (const row of catalog.all().filter((r) => r.onlyEditions === undefined && listedAtLevelTwo(rulesetOf(edition).equipment, r.id))) {
+    const seen = { ...(catalog.rowFor(row.id, edition) ?? row) } as Record<string, unknown>;
+    for (const field of LISTING_FIELDS) delete seen[field];
+    lines.push(`${row.id} ${stable(seen)} ${stable(priceOf(row, edition)?.price ?? null)}`);
+  }
+  return lines;
+}
+
+// ---- Sample units ---------------------------------------------------------------------------------------------------------------
+
+const vehicle = (motive: MotiveId, tons: number, cruise: number, mounts: [string, string, number?][], over: Partial<VehicleRecord> = {}): VehicleRecord => ({
+  ...newVehicleRecord({ id: `v-${motive}-${String(tons)}`, year: 3060, motive, tons, cruise }),
+  armor: { type: "standard", tons: 2, points: { f: 12, l: 10, r: 10, b: 8 } },
+  heatSinks: { count: 10 },
+  ...over,
+  mounts: mounts.map(([location, equipmentId, amount], i) => ({ id: `m${String(i)}`, equipmentId, name: equipmentId, location, ...(amount === undefined ? {} : { amount }) })),
+});
+const proto = (): ProtoRecord => {
+  const record = newProtoRecord({ chassis: "Delphyne", model: "2", tons: 9, walk: 5, year: 3070 });
+  record.jump = 5;
+  record.heatSinks = 2;
+  record.armor = { hd: 6, t: 16, la: 4, ra: 4, lg: 10, mg: 0 };
+  const pm = (id: string, equipmentId: string, location: string, extra: Partial<ProtoMount> = {}): ProtoMount => ({ id, equipmentId, name: id, location, ...extra });
+  record.mounts = [pm("a", "er-micro-laser-clan", "la"), pm("b", "er-micro-laser-clan", "ra"), pm("c", "srm-2-clan", "t", { tubes: 3, shots: 10 }), pm("d", "srm-2-clan", "t", { tubes: 3, shots: 10 })];
+  return record;
+};
+const suit = (): BaRecord => {
+  const baMount = (id: string, location = "body", shots?: number) => ({ id: `m-${id}-${location}`, equipmentId: id, name: id, location, ...(shots === undefined ? {} : { shots }) });
+  return {
+    ...newBaRecord({ id: "g", weightClass: "medium", year: 3070, troopers: 4 }),
+    ground: 2,
+    armor: { type: "stealth-standard", points: 9 },
+    mounts: [baMount("ba-srm-4-is", "body", 7), baMount("ba-small-laser-is", "body")],
+  };
+};
+
+type Digest = { findings: string[]; cost: string; bv: string };
+type Cited = { check: string; level: string; cite?: string | { book: string; page: number }; where?: { field?: string; location?: string; mountId?: string; arc?: string } };
+const findingLine = (f: Cited) =>
+  `${f.check}|${f.level}|${f.cite === undefined ? "-" : typeof f.cite === "string" ? f.cite : `${f.cite.book}, p. ${String(f.cite.page)}`}|${f.where?.field ?? f.where?.location ?? f.where?.mountId ?? f.where?.arc ?? "-"}`;
+const costFigures = (c: { total: number; lines?: { label: string; cost: number }[] }) => `${String(c.total)} ${stable((c.lines ?? []).map((l) => [l.label, l.cost]))}`;
+
+function mechDigest(record: ReturnType<typeof bipedRecord>): Digest {
+  return {
+    findings: runChecks(record, catalog).map(findingLine),
+    cost: costFigures(unitCost(record, catalog)),
+    bv: String(battleValueOf(record, catalog).total),
+  };
+}
+
+function samples(edition: string, level: "standard" | undefined): Record<string, Digest> {
+  const at = level === undefined ? {} : { rulesLevel: level };
+  const mech = (name: string, record: ReturnType<typeof bipedRecord>) => [name, mechDigest({ ...record, editionId: edition, ...at })] as const;
+  const omni = resolveConfiguration(gladiator(), "prime");
+  const vehicles: [string, VehicleRecord][] = [
+    ["tracked", vehicle("tracked", 50, 3, [["f", "medium-laser-is"], ["t", "ac-10-is"], ["body", "ammo-ac-10-is", 2]], { turret: true })],
+    ["wheeled", vehicle("wheeled", 20, 6, [["f", "medium-laser-is"], ["l", "machine-gun-is"]])],
+    ["vtol", vehicle("vtol", 20, 6, [["f", "small-laser-is"]], { armor: { type: "standard", tons: 2, points: { f: 10, l: 8, r: 8, b: 6, rot: 2 } } })],
+    ["hover-clan", vehicle("hover", 30, 8, [["f", "er-medium-laser-clan"], ["l", "srm-4-clan"], ["body", "ammo-srm-4-clan", 1]], { techBase: "clan" })],
+  ];
+  const out: Record<string, Digest> = Object.fromEntries([
+    mech("biped", bipedRecord()),
+    mech("quad", quadRecord()),
+    mech("tripod", tripodRecord()),
+    mech("lam", lamRecord()),
+    ...(omni === undefined ? [] : [mech("omni-prime", omni)]),
+  ]);
+  for (const [name, base] of vehicles) {
+    const record: VehicleRecord = { ...base, editionId: edition, ...at };
+    out[`vehicle-${name}`] = {
+      findings: checkVehicle(record, catalog).map(findingLine),
+      cost: costFigures(vehicleCost(record, catalog)),
+      bv: String(vehicleBattleValue(record, catalog).total),
+    };
+  }
+  const p = { ...proto(), editionId: edition, ...at };
+  out.protomech = { findings: checkProto(p, catalog).map(findingLine), cost: costFigures(protoCost(p, catalog)), bv: String(protoBattleValueFor(p, catalog).total) };
+  const f = { ...newAeroRecord({ id: "f", unitType: "aerospace-fighter", tons: 50, safeThrust: 5, year: 3060 }, "tw-tm-so"), mounts: [{ id: "a", equipmentId: "medium-laser-is", name: "ML", arc: "NO" }] };
+  out.fighter = { findings: checkAero(f, catalog).map(findingLine), cost: costFigures(aeroCost(f, catalog) ?? { total: -1 }), bv: String(aeroBattleValue(f, catalog)?.total ?? -1) };
+  const inf = { ...newInfantryRecord({ editionId: edition, motive: "motorized", year: 3060 }, "i"), primary: "inf-auto-rifle-is", ...at };
+  out.infantry = { findings: checkInfantry(inf, catalog).map(findingLine), cost: costFigures({ total: infantryCost(inf, catalog).total }), bv: String(infantryBv(inf, catalog).bv ?? -1) };
+  const ba = { ...suit(), editionId: edition, ...at };
+  out["battle-armor"] = { findings: checkBa(ba, catalog).map(findingLine), cost: costFigures(baCost(ba, catalog)), bv: String(baBattleValue(ba, catalog).total) };
+  // An edition whose book lists its platoons and suits (Master Rules, Revised) builds those: the first types of each list, for each tech base and kind of platoon.
+  const units = listedUnits(rulesetOf(edition));
+  if (units) {
+    for (const [i, entry] of units.platoons.entries.slice(0, 3).entries()) {
+      const record = { ...newListedInfantry(edition, entry, entry.motive === "jump" ? "clan" : "inner-sphere", i === 1), ...at };
+      out[`listed-platoon-${String(i)}`] = { findings: checkInfantry(record, catalog).map(findingLine), cost: costFigures({ total: infantryCost(record, catalog).total }), bv: String(infantryBv(record, catalog).bv ?? -1) };
+    }
+    for (const [i, entry] of units.suits.entries.slice(0, 3).entries()) {
+      const record = { ...newListedBattleArmor(edition, entry, undefined), ...at };
+      out[`listed-suit-${String(i)}`] = { findings: checkBa(record, catalog).map(findingLine), cost: costFigures(baCost(record, catalog)), bv: String(baBattleValue(record, catalog).total) };
+    }
+  }
+  return out;
+}
+
+// Per edition: [count, checksum] of the part lines, the row lines, and the sample lines (every unit's findings, cost and Battle Value).
+type Golden = Record<string, { parts: [number, string]; rows: [number, string]; units: [number, string] }>;
+const GOLDEN: Golden = {
+  "total-warfare": { parts: [75, "54005272940d9df2"], rows: [1603, "69b717b6f13d79d8"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [75, "54005272940d9df2"], rows: [1603, "229fc4a3fdacee3c"], units: [73, "c731d92fc77fa095"] },
+  // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
+  // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
+  // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.
+  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "8aaae74faff6d129"], units: [88, "e91849d9325a4347"] },
+};
+
+describe("the part overlays, row figures and sample units of the current editions and of Master Rules, Revised at Level Two", () => {
+  for (const { id, level } of EDITIONS) {
+    it(`${id}: parts, rows and a sample unit of every family`, () => {
+      const parts = partLines(id);
+      const rows = rowLines(id);
+      const units = Object.entries(samples(id, level)).flatMap(([name, d]) => [`${name} cost ${d.cost}`, `${name} bv ${d.bv}`, ...d.findings.map((f) => `${name} ${f}`)]);
+      if (process.env.GOLDEN_DUMP) writeFileSync(`${process.env.GOLDEN_DUMP}.${id}.txt`, [`# parts`, ...parts, `# rows`, ...rows, `# units`, ...units].join("\n"));
+      expect({ parts: [parts.length, hash(parts)], rows: [rows.length, hash(rows)], units: [units.length, hash(units)] }).toEqual(GOLDEN[id]);
+    });
+  }
+  it("builds every sample unit", () => {
+    for (const { id, level } of EDITIONS) expect(Object.keys(samples(id, level)).length).toBeGreaterThanOrEqual(13);
+  });
+});

@@ -183,7 +183,8 @@ describe("the conversion tables", () => {
     // Every armor, structure and engine type of our tables is mapped or deliberately left to a finding.
     const unmapped = Object.keys(ARMOR.types).filter((id) => ARMOR.types[id]?.units === undefined).filter((id) => !ARMOR_RULES.some((r) => r.armorType === id));
     expect(unmapped).toEqual([]);
-    expect(Object.keys(ENGINE_TYPES.types).filter((id) => !ENGINE_MAPPING.some((m) => m.engineType === id))).toEqual([]);
+    // An engine only Master Rules, Revised prints (Maximum Tech's large engines) is never converted: a unit of that edition is copied to a current one first.
+    expect(Object.keys(ENGINE_TYPES.types).filter((id) => ENGINE_TYPES.types[id]?.onlyEditions === undefined).filter((id) => !ENGINE_MAPPING.some((m) => m.engineType === id))).toEqual([]);
     expect(Object.keys(STRUCTURE_TYPES.types).length).toBeGreaterThan(0);
   });
 });
@@ -234,6 +235,15 @@ describe("weapon damage by range (ASC pp. 99-110, errata v1.6)", () => {
     const lrm20 = [item("lrm-20-is"), item("ammo-lrm-20-is")];
     expect(sums(mech(60, 4, [...lrm20, item("ammo-heat-seeking-lrm-is")]))).not.toBeNull();
     expect(sums(mech(60, 4, [...lrm20, item("ammo-smoke-lrm-is")]))).toBeNull();
+  });
+
+  it("a Clan special munition feeds the Clan launcher as the Inner Sphere one does, so a ton of Swarm beside one ton of LRM 15 ammunition leaves the ammunition rule undecided", () => {
+    // 8 shots of LRM 15 ammunition are under the 10 the rule asks; a ton of Swarm could add 8 more, so how it is shared decides, and the book does not say.
+    const clan = (...bins: string[]) => mech(60, 4, [item("lrm-15-clan"), ...bins.map((id) => item(id))], {}, { techBase: "clan" });
+    const standard = damage(clan("ammo-lrm-15-clan"));
+    expect([standard.value === null, standard.working.some((w) => w.detail.includes("too few shots"))]).toEqual([false, true]);
+    const swarm = damage(clan("ammo-lrm-15-clan", "ammo-swarm-clan"));
+    expect([swarm.value, swarm.findings.map((f) => f.code)]).toEqual([null, ["special-ammunition"]]);
   });
 
   it("a weapon the book or our catalog cannot place is a finding and no value; artillery and melee items are left to their abilities", () => {

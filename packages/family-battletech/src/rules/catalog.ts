@@ -5,10 +5,11 @@
 import { isStarLeagueTech } from "../data/chassis";
 import type { RulesLevel, Span } from "../data/chassis";
 import { AMMO_GROUPS, AMMO_OTHER_GROUP, EQUIPMENT_GROUPS, GROUP_ORDER, OTHER_GROUP } from "../data/equipment/groups";
-import { inGame, rulesetOf } from "../data/rulesets";
+import { inGame, lendsStarLeague, lineage, onlyEditionsAllow, reachesListed, rowOffered, rulesetOf } from "../data/rulesets";
 import type { GameId } from "../data/rulesets";
 import type { UnitId } from "../data/units";
 import { DEFAULT_UNITS } from "../data/units";
+import { MASTER_RULES_REVISED_ONLY_ROWS, ROW_CHANGES_BY_EDITION } from "../data/equipment/master-rules";
 import { SHEET_ALIASES, sheetNameVariants } from "../data/equipment/names";
 import { PHYSICAL_BV } from "../data/bv";
 import { FORMULAS, physicalDamage, resolveFormula } from "./formulas";
@@ -66,12 +67,19 @@ export interface EquipmentRow {
   tonsInferred?: true;
   /** True when the item's Battle Value (data/bv.ts) is not printed in any book and was worked out from the published designs that carry it. */
   bvInferred?: true;
+  /** True when the item's price (data/cost.ts) is not printed in any book and matches only Mordel (the heavy plasma rifle). */
+  costInferred?: true;
   /** The games that offer the item (data/rulesets.ts); absent means Classic only. */
   games?: GameId[];
+  /** A row no current book prints: only a record of a named edition may have it. Hidden wherever the record's edition is not named, never matched by an import name,
+   * and an availability error on a record of any other edition (see `rowOffered`). Absent: every edition the game and its list allow. */
+  onlyEditions?: string[];
   /** The page that gives the item's rules level, where it is not `cite` (a game's overlay sets it), and whether that level is our
    * inference rather than printed. */
   levelCite?: { book: string; page: number };
   levelInferred?: true;
+  /** Set on the row an edition that gives levels by list sees: `rulesLevel` is then the level of the list that offers it (Unlimited where none does), not the table level of the book the row comes from. */
+  levelListed?: true;
   /** The 'Mech carries exactly this many of the item, each one a separate mount of `slots` slots, placed anywhere or, where
    * `locations` names exactly that many, one in each. `perMechQuad` is the count on a quad where it differs (talons: a slot pair on each of four legs). */
   perMech?: number;
@@ -90,6 +98,8 @@ export interface EquipmentRow {
   standardFrom?: number;
   /** Ammunition only, for the families that come in two bin sizes: the shots one bin carries (what Mordel prints). */
   shots?: number;
+  /** Heat the sheet prints as a roll ("2D6") where the book gives one; `heat` then holds the figure the Battle Value heat count uses. */
+  heatRoll?: string;
   /** Play statistics, as the book prints them for one weapon. `heat` is per firing (per shot for the rotary and ultra
    * autocannons); `damage` is the text the record sheet shows ("5", "1/Msl", "25/20/10", "Special"); `type` is the
    * weapons table's Type column; `range` is minimum, short, medium and long in hexes (minimum 0 where the table prints a
@@ -98,6 +108,9 @@ export interface EquipmentRow {
   damage?: string;
   type?: string;
   range?: [min: number, short: number, medium: number, long: number];
+  /** Artillery whose book prints its longest range in mapsheets (Master Rules, Revised pp. 122-123: "20 Maps"), a whole number above zero. The row has no range bands; the sheet prints
+   * this where they would be. Only the rows of an edition that prints it carry it, so no other edition's sheet changes. */
+  mapsheets?: number;
   /** Battle armor missile launchers and Narc only: the kilograms one shot of ammunition weighs (TechManual printed pp.347-348, Weight Per Shot). A suit carries the shots it is given, one slot for each four. */
   ammoKgPerShot?: number;
   /** Ammunition only: the shots one ton carries (the Ammo per Ton column of the weapons table). */
@@ -105,7 +118,7 @@ export interface EquipmentRow {
   /** Special munitions only: the launcher families the munition fits. A ton of it carries the shots a ton of that launcher's standard
    * ammunition does (Total Warfare p. 140: all of the slot's shots go to the special munition, except the half-count ones, which are
    * autocannon rounds), so it has no `shotsPerTon` of its own; see `ammoLines`. */
-  feeds?: ("lrm" | "srm" | "mml" | "atm")[];
+  feeds?: ("lrm" | "srm" | "mml" | "atm" | "ac")[];
   /** Special munitions only: the share of the launcher's standard shots a ton carries, where the alternative munitions tables of TO:AUE (pp. 226-229) print an Ammo (per Ton) multiplier of x0.5. Absent: x1. */
   shotsFactor?: number;
   /** A multi-mode launcher (MML) only: what each mode fires, as its own line under the weapon on the record sheet. `range` is as above. */
@@ -118,13 +131,16 @@ export interface EquipmentRow {
   playCite?: { book: string; page: number };
   /** Conventional infantry weapons only: the per-trooper figures (see InfantryStats). */
   infantry?: InfantryStats;
+  /** A one-shot missile launcher (data/equipment/one-shot.ts): `of` is the launcher it is the one-shot form of, and `improved` marks the improved
+   * one-shot kind. Its weight, price and Battle Value follow from that launcher's. */
+  oneShot?: { of: string; improved?: true };
   /** A non-missile direct-fire or pulse weapon: its weight counts toward a targeting computer (TechManual p. 238). */
   directFire?: true;
   /** A munition the player chooses for an item rather than mounts: the stems (ids without `-is` or `-clan`) of the items it may be chosen for, a mine
    * type for a mine dispenser, a grenade type for a vehicular grenade launcher (TO:AUE pp. 137, 175-179). The row is never offered as equipment; see rules/munitions.ts. */
   choiceFor?: string[];
   /** What differs under another edition: construction values, or play figures where the edition's play book prints them differently (the Core Rulebook's Type column). Shared values stay in the row. */
-  editions?: Record<string, Partial<Pick<EquipmentRow, "tons" | "slots" | "availability" | "locations" | "locationsQuad" | "type" | "heat" | "damage" | "range" | "shotsPerTon">>>;
+  editions?: Record<string, Partial<Pick<EquipmentRow, "tons" | "slots" | "availability" | "locations" | "locationsQuad" | "type" | "heat" | "heatRoll" | "damage" | "range" | "mapsheets" | "shotsPerTon" | "feeds" | "shotsFactor" | "pod" | "podCite">>>;
   /** False for an item an OmniMech cannot carry in a pod: it may only be fixed equipment of the base (or, for MASC and the like, part of the
    * base chassis). Absent means it may be pod-mounted. `podCite` is the page that says so. */
   pod?: false;
@@ -201,6 +217,7 @@ export function expand(groups: EquipmentGroup[]): EquipmentRow[] {
           if (printed.some((n, i) => i > 0 && n < (printed[i - 1] ?? 0))) bad("range is not short <= medium <= long");
         }
       }
+      if (row.mapsheets !== undefined && !(Number.isInteger(row.mapsheets) && row.mapsheets > 0)) bad("mapsheets is not a whole number above zero");
       if (row.shotsPerTon !== undefined && !(Number.isInteger(row.shotsPerTon) && row.shotsPerTon > 0)) bad("shotsPerTon is not a whole number above zero");
       if (row.feeds !== undefined && row.shotsPerTon !== undefined) bad("a special munition takes its launcher's shots, so it has no shotsPerTon");
       rows.push(row);
@@ -214,8 +231,9 @@ export interface Catalog {
   byId(id: string): EquipmentRow | undefined;
   /** The row as the edition sees it: its own values with that edition's overrides applied, then its game's overlay. */
   rowFor(id: string, editionId: string): EquipmentRow | undefined;
-  /** Exact name, then alias, within the tech base; case, spacing, hyphens, slashes and periods are ignored. */
-  match(name: string, techBase: TechBase): EquipmentRow | undefined;
+  /** Exact name, then alias, within the tech base; case, spacing, hyphens, slashes and periods are ignored. A row only some editions print (`onlyEditions`) matches
+   * only when `editionId` is one of them; without an edition it never does. */
+  match(name: string, techBase: TechBase, editionId?: string): EquipmentRow | undefined;
   /** The rows an edition offers a unit of the type (a BattleMech when no `unit` is given) in a tech base and year: those on its game's
    * list, or every row where `level` reaches the level at which the game lifts its list. */
   offered(editionId: string, want: { techBase: TechBase | "mixed"; year: number | null; unit?: UnitId; level?: RulesLevel }): EquipmentRow[];
@@ -232,12 +250,41 @@ export interface Catalog {
 export type GameOverlay = Record<string, Partial<Omit<EquipmentRow, "id" | "games">>>;
 export type Overlays = Partial<Record<GameId, GameOverlay>>;
 
-/** The row as one edition sees it: its own values, that edition's overrides on top, then its game's overlay. */
-function seenIn(row: EquipmentRow, editionId: string, overlays: Overlays): EquipmentRow {
-  const override = row.editions && Object.hasOwn(row.editions, editionId) ? row.editions[editionId] : undefined;
+/** What one edition's book changes about which unit types a catalog row is for and what it counts as there, kept in one table for the edition (data/equipment/master-rules.ts) rather than on each row:
+ * unit types it adds or takes away, and `by` values for a unit type (merged over the row's own). */
+export interface EditionRowChange {
+  addUnits?: UnitId[];
+  removeUnits?: UnitId[];
+  by?: EquipmentRow["by"];
+  /** The size the edition lets an item sold by size be chosen in, in place of the row's own (cargo space in tenths of a ton, Master Rules, Revised p. 127). */
+  amount?: EquipmentRow["amount"];
+}
+/** An edition's changes, by catalog id. */
+export type EditionChanges = Record<string, Record<string, EditionRowChange>>;
+
+/** The row as one edition sees it: its own values, that edition's overrides on top, the edition's own table of unit changes, then its game's overlay. */
+function seenIn(row: EquipmentRow, editionId: string, overlays: Overlays, changes: EditionChanges): EquipmentRow {
+  // An edition declared against another reads the overrides and the table of unit changes of its base where it has none of its own.
+  const chain = lineage(editionId);
+  const overrideAt = row.editions === undefined ? undefined : chain.find((id) => Object.hasOwn(row.editions ?? {}, id));
+  const override = overrideAt === undefined ? undefined : row.editions?.[overrideAt];
   const overlay = overlays[rulesetOf(editionId).game];
   const ours = overlay && Object.hasOwn(overlay, row.id) ? overlay[row.id] : undefined;
-  return override || ours ? { ...row, ...override, ...ours } : row;
+  const tableAt = chain.find((id) => Object.hasOwn(changes, id));
+  const table = tableAt === undefined ? undefined : changes[tableAt];
+  const change = table && Object.hasOwn(table, row.id) ? table[row.id] : undefined;
+  const changed: Partial<EquipmentRow> = {};
+  if (change) {
+    const units = [...(row.units ?? DEFAULT_UNITS), ...(change.addUnits ?? [])].filter((unit, i, all) => all.indexOf(unit) === i && !(change.removeUnits ?? []).includes(unit));
+    changed.units = units;
+    if (change.amount) changed.amount = change.amount;
+    if (change.by) changed.by = Object.fromEntries([...new Set([...Object.keys(row.by ?? {}), ...Object.keys(change.by)])].map((unit) => [unit, { ...(row.by as Record<string, object> | undefined)?.[unit], ...(change.by as Record<string, object>)[unit] }]));
+  }
+  // An edition whose levels come from its lists (data/rulesets.ts) sees each row at the level of the list that offers it, and at the level its lists open at where none does.
+  const ruleset = rulesetOf(editionId);
+  const by = ruleset.rules?.levels === "by-list" && ruleset.equipment !== undefined ? ruleset.equipment.get(row.id) : undefined;
+  const listed: Partial<EquipmentRow> = ruleset.rules?.levels !== "by-list" || ruleset.equipment === undefined ? {} : by ? { rulesLevel: by.level, levelCite: { book: by.book, page: by.page }, levelListed: true } : { rulesLevel: row.rulesLevel === "fan-made" ? "fan-made" : (ruleset.openAt ?? row.rulesLevel), levelListed: true }; // a Fan-made row keeps its level in every edition (ruling 13)
+  return override || ours || change || ruleset.rules?.levels === "by-list" ? { ...row, ...override, ...changed, ...ours, ...listed } : row;
 }
 
 /** The weapon a round of ammunition is for, whatever its type: the row id without the munition words, so that a superheavy 'Mech's cell may hold two kinds of one weapon's
@@ -249,16 +296,19 @@ export const ammoFamily = (id: string): string => id.replace(MUNITION_WORDS, "")
 export function heatSinkTypeOf(row: Pick<EquipmentRow, "id" | "techBase">): string {
   if (row.id.startsWith("compact")) return "compact";
   if (row.id.startsWith("laser")) return "laser";
+  if (row.id.startsWith("double-heat-sink-prototype")) return "double-prototype";
+  if (row.id.startsWith("double-heat-sink-recovered")) return "double-recovered";
   return row.id.startsWith("double") ? (row.techBase === "clan" ? "double-clan" : "double") : "single";
 }
 
 const normalize = (name: string) => name.toLowerCase().replace(/[\s\-/.]/g, "");
 
-export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}): Catalog {
-  const inEdition = (row: EquipmentRow, editionId: string) => seenIn(row, editionId, overlays);
+export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}, changes: EditionChanges = {}): Catalog {
+  const inEdition = (row: EquipmentRow, editionId: string) => seenIn(row, editionId, overlays, changes);
   const byId = new Map(rows.map((r) => [r.id, r]));
   const names = new Map<string, EquipmentRow>();
   const aliases = new Map<string, EquipmentRow>();
+  // Every row claims its name, a row only an older edition prints included, so that no two share one; `match` leaves such a row out unless the caller's edition prints it.
   for (const r of rows) {
     const key = `${r.techBase}|${normalize(r.name)}`;
     const claimed = names.get(key);
@@ -287,6 +337,10 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}): Ca
     const base = mount.equipmentId === null ? undefined : byId.get(mount.equipmentId);
     if (!base) return undefined;
     const row = inEdition(base, record.editionId);
+    // Fractional accounting (Maximum Tech p. 57) counts ammunition by the whole round, a bin of any size taking one slot: the mount's `amount` is its rounds.
+    if (record.levelThree?.fractional === true && row.kind === "ammunition" && row.shotsPerTon !== undefined && mount.amount !== undefined && mount.amount >= 0) {
+      return { tons: Math.round((Math.floor(mount.amount) / row.shotsPerTon) * 100) / 100, slots: 1 } satisfies MountFacts;
+    }
     const whole = resolve(row.tons, row, record, mount);
     const count = mountsRequired(row, record.configuration);
     const tons = whole !== undefined && row.splitWeight && count !== undefined && count > 1 ? whole / count : whole;
@@ -306,18 +360,18 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}): Ca
       const row = byId.get(id);
       return row && inEdition(row, editionId);
     },
-    match: (name, techBase) => {
+    match: (name, techBase, editionId) => {
       for (const spelling of [name, ...sheetNameVariants(name)]) {
         const key = `${techBase}|${normalize(spelling)}`;
         const found = names.get(key) ?? aliases.get(key);
-        if (found) return found;
+        if (found && onlyEditionsAllow(found.onlyEditions, editionId)) return found;
       }
       return undefined;
     },
     offered: (editionId, { techBase, year, unit = "mech", level }) => {
       const ruleset = rulesetOf(editionId);
       return rows
-        .filter((r) => inGame(r.games, ruleset, level) && mountableOn(r, unit) && (techBase === "mixed" || r.techBase === techBase || (techBase === "clan" && isStarLeagueTech(r.techBase, r.availability))) && available(r, editionId, year))
+        .filter((r) => inGame(r.games, ruleset, level, r.rulesLevel) && rowOffered(r, editionId, level) && reachesListed("equipment", r.id, ruleset, level) && mountableOn(inEdition(r, editionId), unit) && (techBase === "mixed" || r.techBase === techBase || (techBase === "clan" && lendsStarLeague(ruleset) && isStarLeagueTech(r.techBase, r.availability))) && available(r, editionId, year))
         .map((r) => inEdition(r, editionId));
     },
     available,
@@ -332,13 +386,14 @@ let loading: Promise<Catalog> | undefined;
 /** The real table, loaded on first use so it is not part of a page's first load; expanded once and cached. */
 export function loadCatalog(): Promise<Catalog> {
   loading ??= (async () => {
-    const [weapons, ammunition, other, gothic] = await Promise.all([
+    const [weapons, ammunition, other, gothic, maximumTech] = await Promise.all([
       import("../data/equipment/weapons"),
       import("../data/equipment/ammunition"),
       import("../data/equipment/other"),
       import("../data/equipment/gothic"),
+      import("../data/equipment/maximum-tech"),
     ]);
-    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT]), { gothic: gothic.GOTHIC_OVERLAY });
+    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...MASTER_RULES_REVISED_ONLY_ROWS, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
   })().catch((error: unknown) => {
     loading = undefined; // let a later call try again
     throw error;
@@ -359,11 +414,16 @@ export interface InventoryLine {
   short: string;
   medium: string;
   long: string;
+  /** Artillery that has no range bands: its longest range in mapsheets, printed where the bands would be (`mapsheetsText`). The four band figures are "" then. */
+  mapsheets?: number;
   /** True for a line under the weapon above it: one mode of a multi-mode launcher, which has only a name, damage and ranges. */
   sub?: true;
 }
 
 const DASH = "—";
+
+/** The longest range of artillery as the sheet prints it, in the place of the range bands. */
+export const mapsheetsText = (mapsheets: number): string => `Max ${String(mapsheets)} ${mapsheets === 1 ? "mapsheet" : "mapsheets"}`;
 const BIPED_ORDER: LocationCode[] = ["HD", "CT", "LT", "RT", "LA", "RA", "LL", "RL", "CL"];
 const QUAD_ORDER: LocationCode[] = ["HD", "CT", "LT", "RT", "FLL", "FRL", "RLL", "RRL"];
 
@@ -410,16 +470,18 @@ export function inventoryLines(record: MechRecord, catalog: Catalog): InventoryL
       });
       const damageOf = (r: EquipmentRow | undefined) => {
         const physical = r && Object.hasOwn(PHYSICAL_BV.rows, r.id) ? PHYSICAL_BV.rows[r.id]?.damage : undefined;
-        return physical === undefined ? (r?.damage ?? DASH) : String(typeof physical === "number" ? physical : physicalDamage(physical, record.tons));
+        return physical === undefined || physical === "talons" ? (r?.damage ?? DASH) : String(typeof physical === "number" ? physical : physicalDamage(physical, record.tons));
       };
       const modes = row?.modes;
       // A physical weapon that makes no heat (a hatchet, a sword) prints a dash, as the published sheets do; a gun's 0 stays 0.
       const physical = row !== undefined && Object.hasOwn(PHYSICAL_BV.rows, row.id);
-      const heat = row?.heat === undefined || (physical && row.heat === 0) ? DASH : String(row.heat);
+      const heat = row?.heatRoll !== undefined ? row.heatRoll : row?.heat === undefined || (physical && row.heat === 0) ? DASH : String(row.heat);
       // A multi-mode launcher prints its name and heat, then one line per mode with that mode's damage and ranges.
       const first: InventoryLine = modes
         ? { qty, name, location: location ?? DASH, heat, damage: "", min: "", short: "", medium: "", long: "" }
-        : { qty, name, location: location ?? DASH, heat, damage: damageOf(row), ...bands(row?.range) };
+        : row?.mapsheets !== undefined
+          ? { qty, name, location: location ?? DASH, heat, damage: damageOf(row), min: "", short: "", medium: "", long: "", mapsheets: row.mapsheets }
+          : { qty, name, location: location ?? DASH, heat, damage: damageOf(row), ...bands(row?.range) };
       return [first, ...(modes ?? []).map((m): InventoryLine => ({ qty: 0, name: m.name, location: "", heat: "", damage: m.damage, ...bands(m.range), sub: true }))];
     });
 }
@@ -434,7 +496,7 @@ export interface AmmoLine {
 }
 
 /** A special munition's name in the sheet's short form: without "Ammo" and the launcher family word. */
-const shortMunition = (name: string) => name.replace(/ Ammo$/, "").replace(/ (Missile|LRM|SRM|ATM)$/, "").replace("-Capable", "-capable");
+const shortMunition = (name: string) => name.replace(/ Ammo$/, "").replace(/ (Missile|LRM|SRM|ATM|Autocannon)$/, "").replace("-Capable", "-capable");
 
 /** One entry per distinct ammunition item, shots summed over its bins: a row's `shotsPerTon` times the bin's tons, or its
  * own `shots` where that is what the row carries (a half-ton bin row holds its own count). A special munition carries the shots
@@ -444,7 +506,7 @@ const shortMunition = (name: string) => name.replace(/ Ammo$/, "").replace(/ (Mi
 export function ammoLines(record: MechRecord, catalog: Catalog): AmmoLine[] {
   const totals = new Map<string, AmmoLine & { tons: number }>();
   for (const mount of record.mounts) {
-    const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
+    const row = mount.equipmentId === null ? undefined : catalog.rowFor(mount.equipmentId, record.editionId);
     if (row?.kind !== "ammunition") continue;
     const tons = typeof row.tons === "number" ? row.tons : 1;
     const perBin = row.shots ?? (row.shotsPerTon === undefined ? undefined : row.shotsPerTon * tons);
@@ -454,29 +516,36 @@ export function ammoLines(record: MechRecord, catalog: Catalog): AmmoLine[] {
     totals.set(row.id, entry);
   }
   return [...totals.entries()].map(([id, { tons, ...line }]): AmmoLine => {
-    const feeds = catalog.byId(id)?.feeds;
+    const seen = catalog.rowFor(id, record.editionId);
+    const feeds = seen?.feeds;
     if (!feeds) return line;
-    const choices = launcherShots(record, catalog, feeds).map((c) => ({ launcher: c.launcher, shots: c.perTon * tons * (catalog.byId(id)?.shotsFactor ?? 1) }));
+    const choices = launcherShots(record, catalog, feeds).map((c) => ({ launcher: c.launcher, shots: shotsOf(c.perTon, tons, seen?.shotsFactor ?? 1, feeds) }));
     const distinct = new Set(choices.map((c) => c.shots));
     if (distinct.size === 0) return line;
     return { ...line, shots: distinct.size === 1 ? (choices[0]?.shots ?? null) : null, choices, short: shortMunition(line.name) };
   });
 }
 
+/** The shots a bin of a special munition carries: the launcher's standard shots a ton, times the munition's factor, times the tons. A round for a standard autocannon (Master Rules,
+ * Revised p. 133: armor-piercing and precision carry half "rounded down") counts whole shots a ton; the missile rounds keep the figure as it was. */
+const shotsOf = (perTon: number, tons: number, factor: number, feeds: readonly string[]): number => (feeds.includes("ac") ? Math.floor(perTon * factor) * tons : perTon * tons * factor);
+
 /** The standard ammunition of each launcher on the unit that a special munition of these families fits: the launcher's name and its
  * shots per ton. A multi-mode launcher gives one entry for each mode. */
 function launcherShots(record: MechRecord, catalog: Catalog, feeds: NonNullable<EquipmentRow["feeds"]>): { launcher: string; perTon: number }[] {
   const found = new Map<string, { launcher: string; perTon: number }>();
   for (const mount of record.mounts) {
-    const match = /^(lrm|srm|mml|atm)-(\d+)-(is|clan)$/.exec(mount.equipmentId ?? "");
-    const family = match?.[1] as "lrm" | "srm" | "mml" | "atm" | undefined;
+    const match = /^(lrm|srm|mml|atm|ac)-(\d+)-(is|clan)$/.exec(mount.equipmentId ?? "");
+    const family = match?.[1] as "lrm" | "srm" | "mml" | "atm" | "ac" | undefined;
     if (!match || !family || !feeds.includes(family)) continue;
     const size = match[2] ?? "";
     const side = match[3] ?? "";
     for (const mode of family === "mml" ? ["lrm", "srm"] : [family]) {
       const ammoId = family === "mml" ? `ammo-mml-${size}-${mode}-${side}` : `ammo-${family}-${size}-${side}`;
-      const perTon = catalog.byId(ammoId)?.shotsPerTon;
-      if (perTon !== undefined) found.set(ammoId, { launcher: family === "mml" ? `MML ${size} ${mode.toUpperCase()}` : `${family.toUpperCase()} ${size}`, perTon });
+      const perTon = catalog.rowFor(ammoId, record.editionId)?.shotsPerTon;
+      // A standard autocannon is named as the sheet names it in its inventory, `Autocannon/10`.
+      const launcher = family === "mml" ? `MML ${size} ${mode.toUpperCase()}` : family === "ac" ? (catalog.byId(mount.equipmentId ?? "")?.name ?? `AC/${size}`) : `${family.toUpperCase()} ${size}`;
+      if (perTon !== undefined) found.set(ammoId, { launcher, perTon });
     }
   }
   return [...found.values()];
@@ -488,13 +557,13 @@ function launcherShots(record: MechRecord, catalog: Catalog, feeds: NonNullable<
 export function ammoSlotLabels(record: MechRecord, catalog: Catalog): Map<string, string> {
   const labels = new Map<string, string>();
   for (const mount of record.mounts) {
-    const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
+    const row = mount.equipmentId === null ? undefined : catalog.rowFor(mount.equipmentId, record.editionId);
     if (row?.kind !== "ammunition") continue;
     const slots = Math.max(1, catalog.factsOf(mount, record)?.slots ?? mount.slots ?? 1);
     const tons = typeof row.tons === "number" ? row.tons : 1;
     const launchers = row.feeds ? launcherShots(record, catalog, row.feeds) : [];
     const only = launchers.length === 1 ? launchers[0] : undefined;
-    const shots = only ? only.perTon * tons * (row.shotsFactor ?? 1) : (row.shots ?? (row.shotsPerTon === undefined ? undefined : row.shotsPerTon * tons));
+    const shots = only ? shotsOf(only.perTon, tons, row.shotsFactor ?? 1, row.feeds ?? []) : (row.shots ?? (row.shotsPerTon === undefined ? undefined : row.shotsPerTon * tons));
     const inner = only ? `${only.launcher} ${shortMunition(row.name)}` : row.name.replace(/ Ammo\b/, "");
     const known = shots !== undefined && (!row.feeds || only !== undefined);
     labels.set(mount.id, known ? `Ammo (${inner}) ${String(Math.round((shots / slots) * 100) / 100)}` : `Ammo (${inner})`);

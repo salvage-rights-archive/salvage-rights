@@ -7,7 +7,11 @@ import { ARMOR, HEAT_SINK_RULES, MYOMER, STRUCTURE_TYPES } from "../data/chassis
 import type { MechType } from "../data/chassis";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { setYear } from "./availability";
+import { explosiveLocations } from "./case";
+import { stemOf } from "./walk";
+import type { Item } from "./walk";
 import { levelAtLeast, lowestLevelFor } from "./levels";
+import { canonSheetActuators } from "./canon-actuators";
 import type { MtfActuators } from "./mtf";
 import { ARM_FULL, armorSpread, armsOf, configurationOf, layout, locationName, mountParts, partMountBase, slotsTaken, splitOf } from "./mech";
 import type { LocationCode, MechRecord, Mount, TechBase } from "./mech";
@@ -150,6 +154,9 @@ const MYOMER_WORDS: Record<string, Words> = {
   industrialtriplestrength: { is: "industrial-tsm" },
   industrialtriplestrengthmyomer: { is: "industrial-tsm" },
   primitive: { is: "standard" },
+  riscsupercooledmyomer: { is: "super-cooled" },
+  supercooledmyomer: { is: "super-cooled" },
+  supercooled: { is: "super-cooled" },
   superheavy: { is: "standard" }, // a superheavy 'Mech's own myomer, which is plain (IO:AE p.157)
 };
 const HEAT_SINK_WORDS: Record<string, Words> = {
@@ -199,6 +206,16 @@ const own = <T>(table: Record<string, T>, key: string): T | undefined => (Object
 // ---------------------------------------------------------------------------------------------------------------
 // The importer
 // ---------------------------------------------------------------------------------------------------------------
+/** Mordel's tags for the fluid in a flamer, fluid gun or sprayer bin, and the catalog name of that fluid's ammunition. */
+const FLUID_TAGS: [RegExp, string][] = [
+  [/inferno/i, "Inferno Fuel Ammo (Flamer/Fluid Gun)"],
+  [/corrosive/i, "Corrosive Ammo (Fluid Gun/Sprayer)"],
+  [/oil/i, "Oil Slick Ammo (Fluid Gun/Sprayer)"],
+  [/retard/i, "Flame-Retardant Foam Ammo (Fluid Gun/Sprayer)"],
+  [/coolant/i, "Coolant Ammo (Flamer/Fluid Gun/Sprayer)"],
+  [/paint|obscurant/i, "Paint/Obscurant Ammo (Fluid Gun/Sprayer)"],
+];
+
 /** `requested` is the unit type asked for (bm or im), used when the response does not say its own. */
 export function fromMordel(response: unknown, catalog: Catalog, editionId: string, now: string, newId: () => string, requested = "bm", mtf?: MtfActuators): MordelImport {
   try {
@@ -375,6 +392,10 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     // A multiple-missile launcher's tag may carry the munition after a slash ("[SRM / Artemis IV]"): the part before it names the bin.
     const tag = bin[3]?.split("/")[0]?.trim();
     const stems = [bin[3] ? `${bin[1]} ${bin[3]}` : undefined, tag && tag !== bin[3] ? `${bin[1]} ${tag}` : undefined, bin[1]].filter((x): x is string => x !== undefined);
+    // A flamer, fluid gun or sprayer bin tagged with its fluid is that fluid's row (every fluid but Water is explosive, so the tag matters to the Battle Value).
+    const fluid = bin[3] && /flamer|fluid gun|sprayer/i.test(bin[1] ?? "") ? FLUID_TAGS.find(([pattern]) => pattern.test(bin[3] ?? ""))?.[1] : undefined;
+    const fluidRow = fluid ? catalog.match(fluid, tech) : undefined;
+    if (fluidRow) return { row: fluidRow };
     // The tagged stem first: "LB 20-X AC (Ammo 5) [Cluster]" is the cluster bin, not the standard one (the live Barghest BGS-1T, bm 823).
     for (const stem of stems) {
       const bins = [catalog.match(`${stem} Ammo`, tech), catalog.match(`${stem} Ammo (Half Ton)`, tech)].filter((r): r is EquipmentRow => r !== undefined);
@@ -394,6 +415,7 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
   /** The slots Mordel gave each mount's entry, so a second entry for the same item (a split weapon) can be joined to it. */
   const partSlots = new Map<string, number>();
   const links: { mountId: string; target: number }[] = [];
+  const turretFaced: string[] = [];
   const list = unit["equipment"];
   if (list !== undefined && list !== null && !Array.isArray(list)) wrong("equipment list");
   (Array.isArray(list) ? list : []).forEach((item, index) => {
@@ -452,6 +474,8 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
         note(`Mordel calls ${name} ${tech === "clan" ? "Clan" : "Inner Sphere"}, and the books print it for ${other === "clan" ? "Clan" : "Inner Sphere"} technology only; it was read as that.`);
       }
     }
+    // Mordel names the arm and the leg Actuator Enhancement System alike; the table's plain name is the arm one, so in a leg it is the leg one.
+    if (row?.id.startsWith("aes-arm") && loc !== undefined && /^(LL|RL|FLL|FRL|RLL|RRL)$/.test(loc)) row = catalog.byId(row.id.replace("aes-arm", "aes-leg")) ?? row;
     if (!row) note(why ?? `${name} is not in our equipment table.`);
     const mount: Mount = { id: `mount-${index + 1}`, equipmentId: row?.id ?? null, name, techBase: mountTech, location: loc ?? null, slot: null };
     // An item that is not in the table keeps the slots Mordel gave it; one with no id and no location takes none.
@@ -460,7 +484,12 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     const stack = sect(entry["stacks"], `${name} stacks`);
     const steps = num(stack?.["count"], `${name} stack count`);
     if (row?.amount && steps !== undefined && steps > 0) mount.amount = steps * row.amount.step;
-    if (str(entry["facing"], `${name} facing`)?.toLowerCase() === "rear") mount.rear = true;
+    // A Mechanical Jump Booster's size is the Jumping MP it gives, which Mordel keeps with the movement figures.
+    const boosterMP = num(sect(unit["movement"], "movement")?.["mechanical_jump_booster"], "mechanical jump booster movement");
+    if (row?.amount && stemOf(row.id) === "mechanical-jump-booster" && boosterMP !== undefined && boosterMP > 0) mount.amount = boosterMP;
+    const facing = str(entry["facing"], `${name} facing`)?.toLowerCase();
+    if (facing === "rear") mount.rear = true;
+    if (facing === "turret") turretFaced.push(mount.id);
     if (!row && theirSlots !== undefined && theirSlots >= 0) mount.slots = theirSlots;
     else if (!row && slotless) mount.slots = 0;
     mounts.push(mount);
@@ -468,6 +497,13 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     const fixedFlag = entry["fixed"];
     if (typeof fixedFlag === "boolean") fixedFlags.set(mount.id, fixedFlag);
     else if (fixedFlag !== undefined && fixedFlag !== null) wrong(`${name} fixed flag`);
+    // An item Mordel flags as armored is the item plus an armored component linked to it (TO:AUE p.95: half a ton a slot; the book bars it on ammunition bins).
+    const armoredRow = entry["armored"] === true && row && row.kind !== "ammunition" ? catalog.byId(`armored-component-${mountTech === "clan" ? "clan" : "is"}`) : undefined;
+    if (armoredRow) {
+      const armor: Mount = { id: `${mount.id}-armored`, equipmentId: armoredRow.id, name: armoredRow.name, techBase: mountTech, location: mount.location, slot: null, linkedTo: mount.id };
+      mounts.push(armor);
+      if (typeof fixedFlag === "boolean") fixedFlags.set(armor.id, fixedFlag);
+    }
     if (theirId !== undefined) idToMount.set(theirId, mount.id);
     if (theirSlots !== undefined) partSlots.set(mount.id, theirSlots);
     const target = num(entry["associated_id"], `${name} associated_id`);
@@ -478,6 +514,18 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     const mount = mounts.find((m) => m.id === mountId);
     if (mount && to && to !== mountId) mount.linkedTo = to;
     else note(`${mount?.name ?? "An item"} is associated with item ${target}, which is not in the equipment list.`);
+  }
+  // Mordel marks what is mounted in a BattleMech turret with the facing "Turret", and not which turret. A shoulder or quad turret holds the items of its own
+  // torso (TO:AUE printed p.159); a head turret holds the items placed in the head. The turret weighs a tenth of what is assigned to it (printed pp.159, 223).
+  for (const id of turretFaced) {
+    const mount = mounts.find((m) => m.id === id);
+    if (!mount || mount.linkedTo !== undefined) continue;
+    const turret = mounts.find((t) => {
+      const kind = /^battlemech-turret-(shoulder|quad|head)-/.exec(t.equipmentId ?? "")?.[1];
+      return mount.location === "HD" ? kind === "head" : (kind === "shoulder" || kind === "quad") && t.location === mount.location;
+    });
+    if (turret) mount.linkedTo = turret.id;
+    else note(`${mount.name} is marked as turret-mounted, but there is no turret in its location for it, so it is not counted in a turret's weight.`);
   }
 
   // A unit whose jump jets are in the movement and the jump jet section but not in the equipment list (the live Tyson TYS1, bm 25466): the jets are added,
@@ -523,7 +571,8 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
 
   if (advancedFireControl) {
     if (chassis.cockpit === "industrial") chassis.cockpit = "industrial-afc";
-    else note("The unit lists Advanced Fire Control, which only an industrial cockpit has; it was left out.");
+    else if (mordelType === "im") chassis.fireControl = true;
+    else note("The unit lists Advanced Fire Control, which only an IndustrialMech has; it was left out.");
   }
 
   // Parts named only in the chassis that the catalog stands for with mounts (Triple-Strength Myomer)
@@ -544,8 +593,18 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     const caseRow = catalog.byId("case-clan");
     if (!caseRow) note("The unit has Clan CASE, which is not in our equipment table.");
     else {
-      mounts.push({ id: "case-1", equipmentId: caseRow.id, name: caseRow.name, techBase: "clan", location: null, slot: null });
-      note("Mordel does not say which locations Clan CASE protects; one CASE is added unplaced.");
+      // Mordel's flag covers the whole unit: a CASE goes in every location that holds ammunition or explosive equipment, as the design tool it comes from fits it.
+      // Where torsos hold ammunition the CASE goes in them alone, as an Inner Sphere unit's CASE must (TechManual p.210: torsos only); with none in a torso it goes where the ammunition is.
+      const everywhere = explosiveLocations(mounts.flatMap((mount) => { const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId); return row ? [{ mount, row }] : []; }) as Item[]);
+      const inTorsos = everywhere.filter((location) => location === "CT" || location === "LT" || location === "RT");
+      const held = inTorsos.length > 0 ? inTorsos : everywhere;
+      if (held.length === 0) {
+        mounts.push({ id: "case-1", equipmentId: caseRow.id, name: caseRow.name, techBase: "clan", location: null, slot: null });
+        note("Mordel does not say which locations Clan CASE protects; one CASE is added unplaced.");
+      } else {
+        held.forEach((location, i) => mounts.push({ id: `case-${String(i + 1)}`, equipmentId: caseRow.id, name: caseRow.name, techBase: "clan", location, slot: null }));
+        note("Mordel does not say which locations Clan CASE protects; one is placed in each torso that holds ammunition or explosive equipment (or in each location that does, if no torso does).");
+      }
     }
   }
 
@@ -595,7 +654,8 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
     if (era !== undefined) values.era = era;
   }
 
-  placeMounts(record, catalog, note, mtf);
+  // The unit's own file wins; with none, and Mordel's record silent, a canon unit's printed sheet (canon-actuators.ts) says.
+  placeMounts(record, catalog, note, mtf ?? canonSheetActuators(unit["name"], unit["canon"]));
   if (record.year !== null) setYear(record, record.year); // the era follows the year where one era holds it; a year in two is left for the player to pick
   record.rulesLevel = lowestLevelFor(record, catalog);
   // Mordel's own `canon` flag is the one thing that makes an import OFFICIAL: a unit it marks canon is the publisher's design, and the
@@ -636,7 +696,9 @@ function inferArms(record: MechRecord, catalog: Catalog, note: (text: string) =>
         note(
           given.handDropped
             ? `The unit's .mtf file lists a hand actuator but no lower arm actuator in the ${where}. The books allow no hand without a lower arm, so both were left out.`
-            : `The unit's .mtf file leaves out the ${given.lowerArm ? "hand" : "lower arm and hand"} actuator${given.lowerArm ? "" : "s"} of the ${where}.`,
+            : mtf?.sheet
+              ? `The printed record sheet (${mtf.sheet.book}, PDF p. ${String(mtf.sheet.page)}) leaves out the ${given.lowerArm ? "hand" : "lower arm and hand"} actuator${given.lowerArm ? "" : "s"} of the ${where}; Mordel's record does not say.`
+              : `The unit's .mtf file leaves out the ${given.lowerArm ? "hand" : "lower arm and hand"} actuator${given.lowerArm ? "" : "s"} of the ${where}.`,
         );
       }
       continue;
@@ -673,6 +735,14 @@ function inferArms(record: MechRecord, catalog: Catalog, note: (text: string) =>
  * does not fit stays unplaced. */
 function placeMounts(record: MechRecord, catalog: Catalog, note: (text: string) => void, mtf?: MtfActuators) {
   inferArms(record, catalog, note, mtf);
+  // The slots the unit's file marks armored (engine, gyro, cockpit, actuators): Mordel's record does not carry them. Each part is one armored component
+  // standing for its slots there, in the chassis' tech base (TO:AUE p.95: half a ton a slot; p.217: 150,000 a slot; p.192: 5 defensive points a slot).
+  for (const { location, part, slots } of mtf?.armored ?? []) {
+    const row = catalog.byId(`armored-component-${record.techBase === "clan" ? "clan" : "is"}`);
+    if (!row) continue;
+    record.mounts.push({ id: `armored-${String(record.mounts.length + 1)}`, equipmentId: row.id, name: `${row.name} (${part})`, techBase: record.techBase === "clan" ? "clan" : "inner-sphere", location, slot: null, amount: slots, armors: part });
+    note(`The unit's .mtf file marks ${String(slots)} ${part.toLowerCase()} slot${slots === 1 ? "" : "s"} in the ${locationName(location)} as armored, which Mordel's record does not say.`);
+  }
   for (const [code, missing] of Object.entries(mtf?.legsMissing ?? {})) {
     note(`The unit's .mtf file leaves out the ${missing.join(", ").toLowerCase()} of the ${locationName(code as LocationCode)}. We keep every leg actuator, so our cost runs a little above the file's.`);
   }
@@ -684,10 +754,19 @@ function placeMounts(record: MechRecord, catalog: Catalog, note: (text: string) 
   const free = new Map<LocationCode, boolean[]>();
   for (const loc of empty.locations) free.set(loc, (empty.slots[loc] ?? []).map((cell) => cell.kind === "empty"));
 
+  // A superheavy cell holds several heat sinks, or bins of one weapon family (IO:AE p.157): a later one joins the open cell of its kind in its location.
+  const shared: { location: LocationCode; key: string; slot: number; held: number; capacity: number }[] = [];
   for (const mount of record.mounts) {
     if (mount.part || !mount.location) continue;
     const taken = slotsTaken(mount, record, catalog.factsOf);
     if (taken <= 0) continue;
+    const pack = taken === 1 ? catalog.factsOf(mount, record)?.pack : undefined;
+    const open = pack && shared.find((p) => p.location === mount.location && p.key === pack.key && p.held < p.capacity);
+    if (open) {
+      mount.slot = open.slot;
+      open.held += 1;
+      continue;
+    }
     // Each part (two for a split weapon) takes the first free run of its size in its location; if one part finds none, neither is placed.
     const claimed: { cells: boolean[]; first: number; count: number }[] = [];
     for (const part of mountParts(mount, taken)) {
@@ -706,6 +785,7 @@ function placeMounts(record: MechRecord, catalog: Catalog, note: (text: string) 
     if (claimed.length === (split && split.slots < taken ? 2 : 1)) {
       mount.slot = claimed[0]?.first ?? null;
       if (split && claimed[1]) mount.split = { ...split, slot: claimed[1].first };
+      if (pack && mount.slot !== null) shared.push({ location: mount.location, key: pack.key, slot: mount.slot, held: 1, capacity: pack.capacity });
     } else {
       for (const { cells, first, count } of claimed) cells.fill(true, first, first + count);
     }

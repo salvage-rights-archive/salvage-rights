@@ -3,10 +3,11 @@
 // inventory. Pure: it reads nothing but its props. The sheet is paper: white, with black ink. The type never goes under 20 units.
 import { PROTO_GLIDER, PROTO_LOCATION_NAMES } from "../../data/protomech";
 import type { Catalog } from "../../rules/catalog";
-import { armorPoints, locationsOf, mountName, plainRun, rowOf, runMP, structurePoints, structureRow } from "../../rules/protomech/build";
+import { armorPoints, locationsOf, mountName, plainRun, rowOf, runMP, structurePoints, structureRow, takesPiercing } from "../../rules/protomech/build";
 import { isGlider, speedLabels } from "../../rules/protomech/config";
 import { jumpMP, jumpSystemOf, optionSummary, wingBonus } from "../../rules/protomech/options";
-import { protoBattleValue, protoCost } from "../../rules/protomech/rating";
+import { protoBattleValueFor } from "../../rules/protomech/battle-value";
+import { protoCost } from "../../rules/protomech/rating";
 import { protoOfficialState } from "../../rules/protomech/official";
 import { officialLabel } from "../../rules/official";
 import { protoTitle } from "../../rules/protomech/record";
@@ -15,6 +16,11 @@ import Frame from "../sheet/Frame";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import { INK, squeeze } from "../sheet/text";
 import ProtoDiagram from "./ProtoDiagram";
+import { bvLabel } from "../../data/editions";
+import { rulesetOf } from "../../data/rulesets";
+import { editionLine } from "../sheet/facts";
+import { protoBookOf } from "../../rules/protomech/edition";
+import { protoSheetBook } from "./book";
 
 export const SHEET_WIDTH = 1700;
 export const SHEET_HEIGHT = 2200;
@@ -24,7 +30,7 @@ const BLOCK_HEIGHT = 376;
 const BLOCK_GAP = 8;
 
 /** The weapons inventory lines of one ProtoMech, as the sheet prints them. */
-export function inventoryOf(record: ProtoRecord, catalog: Catalog): { location: string; name: string; damage: string; range: string; ammo: string }[] {
+export function inventoryOf(record: ProtoRecord, catalog: Catalog): { location: string; name: string; damage: string; range: string; ammo: string; piercing: string }[] {
   const order = ["t", "la", "ra", "mg"];
   const rank = (code: string) => (order.includes(code) ? order.indexOf(code) : order.length);
   return [...record.mounts]
@@ -39,13 +45,14 @@ export function inventoryOf(record: ProtoRecord, catalog: Catalog): { location: 
         damage: row?.damage ?? "",
         range: range === undefined ? "" : `${String(range[1])}/${String(range[2])}/${String(range[3])}`,
         ammo: mount.shots !== undefined && mount.shots > 0 ? String(mount.shots) : "",
+        piercing: takesPiercing(mount, record.editionId) && mount.shots !== undefined && mount.shots > 0 && (mount.apShots ?? 0) > 0 ? String(Math.min(mount.shots, mount.apShots ?? 0)) : "",
       };
     });
 }
 
 /** The facts of one block, in the sheet's words. */
 export function protoFacts(record: ProtoRecord, catalog: Catalog) {
-  const bv = protoBattleValue(record, catalog);
+  const bv = protoBattleValueFor(record, catalog);
   const row = structureRow(record);
   const locations = locationsOf(record).map((code) => ({ code, name: PROTO_LOCATION_NAMES[code] ?? code, armor: record.armor[code] ?? 0, structure: row?.structure[code] }));
   return {
@@ -71,7 +78,7 @@ export function protoFacts(record: ProtoRecord, catalog: Catalog) {
   };
 }
 
-function Block({ record, catalog, index, y }: { record: ProtoRecord; catalog: Catalog; index: number; y: number }) {
+function Block({ record, catalog, index, y, edition }: { record: ProtoRecord; catalog: Catalog; index: number; y: number; edition: boolean }) {
   const facts = protoFacts(record, catalog);
   const x = 30;
   const rect = { x, y, w: SHEET_WIDTH - 60, h: BLOCK_HEIGHT };
@@ -81,7 +88,7 @@ function Block({ record, catalog, index, y }: { record: ProtoRecord; catalog: Ca
     [facts.runLabel, facts.run],
     [facts.jumpLabel, facts.jump],
     ["Heat sinks", facts.heatSinks],
-    ["Battle Value", facts.bv],
+    [bvLabel(record.editionId, "protomech"), facts.bv],
   ];
   const inventoryX = x + 1000;
   return (
@@ -89,10 +96,15 @@ function Block({ record, catalog, index, y }: { record: ProtoRecord; catalog: Ca
       <text x={x + 24} y={y + 62} fontSize={34} fontWeight={700} fill={INK} {...squeeze(facts.title, 34, 370, true)}>
         {facts.title}
       </text>
+      {edition && (
+        <text x={x + 24} y={y + 88} fontSize={20} fill={INK} {...squeeze(editionLine(record.editionId, rulesetOf(record.editionId)), 20, 340)}>
+          {editionLine(record.editionId, rulesetOf(record.editionId))}
+        </text>
+      )}
       {lines.map(([label, value], i) => (
         <g key={label}>
-          <text x={x + 24} y={y + 108 + i * 38} fontSize={24} fill={INK}>{`${label}:`}</text>
-          <text x={x + 220} y={y + 108 + i * 38} fontSize={24} fontWeight={700} fill={INK} data-testid={label === "Battle Value" ? `sheet-bv-${String(index)}` : undefined}>
+          <text x={x + 24} y={y + 118 + i * 36} fontSize={24} fill={INK}>{`${label}:`}</text>
+          <text x={x + 220} y={y + 118 + i * 36} fontSize={24} fontWeight={700} fill={INK} data-testid={label === bvLabel(record.editionId, "protomech") ? `sheet-bv-${String(index)}` : undefined}>
             {value}
           </text>
         </g>
@@ -116,7 +128,7 @@ function Block({ record, catalog, index, y }: { record: ProtoRecord; catalog: Ca
           <text x={inventoryX + 150} y={y + 104 + i * 32} fontSize={22} fill={INK} {...squeeze(line.name, 22, 240)}>{line.name}</text>
           <text x={inventoryX + 400} y={y + 104 + i * 32} fontSize={22} fill={INK} {...squeeze(line.damage, 22, 64)}>{line.damage}</text>
           <text x={inventoryX + 470} y={y + 104 + i * 32} fontSize={22} fill={INK}>{line.range}</text>
-          <text x={inventoryX + 570} y={y + 104 + i * 32} fontSize={22} fill={INK}>{line.ammo}</text>
+          <text x={inventoryX + 570} y={y + 104 + i * 32} fontSize={22} fill={INK} {...squeeze(line.piercing === "" ? line.ammo : `${line.ammo} (${line.piercing}AP)`, 22, 66)}>{line.piercing === "" ? line.ammo : `${line.ammo} (${line.piercing}AP)`}</text>
         </g>
       ))}
       <ProtoDiagram locations={facts.locations} use="structure" body={facts.body} frame={{ x: inventoryX + 330, y: y + 196, w: 290, h: 176 }} />
@@ -129,16 +141,20 @@ function Block({ record, catalog, index, y }: { record: ProtoRecord; catalog: Ca
 export default function ProtoSheet({ records, catalog }: { records: ProtoRecord[]; catalog: Catalog }) {
   const point = records.slice(0, POINT_SIZE);
   const names = point.map((r) => protoTitle(r) || "Unnamed ProtoMech");
+  // Under an edition with a ProtoMech book of its own the sheet names that book where TechManual stood, and each block names its edition when the Point holds more than one kind.
+  const books = [...new Set(point.map((r) => protoSheetBook(r.editionId)))];
+  const named = point.some((r) => protoBookOf(r.editionId) !== undefined);
+  const headline = books.length === 1 && books[0] !== undefined ? `Built and played under ${books[0]}` : named ? "ProtoMechs of more than one edition: each block names its own" : "Built under TechManual construction, played under Total Warfare";
   return (
     <>
       <svg className="bt-sheet" viewBox={`0 0 ${String(SHEET_WIDTH)} ${String(SHEET_HEIGHT)}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label={`ProtoMech Point record sheet: ${names.join(", ")}`}>
         <rect width={SHEET_WIDTH} height={SHEET_HEIGHT} fill="#fff" />
         <text className="bt-sheet__head" x={40} y={100} fontSize={80} fill={INK}>PROTOMECH POINT</text>
         <text x={42} y={150} fontSize={30} fontWeight={700} fill={INK}>{`${String(point.length)} ${point.length === 1 ? "ProtoMech" : "ProtoMechs"}`}</text>
-        <text x={42} y={190} fontSize={22} fill={INK}>Built under TechManual construction, played under Total Warfare</text>
+        <text x={42} y={190} fontSize={22} fill={INK}>{headline}</text>
         <text className="bt-sheet__head" x={1670} y={100} fontSize={24} textAnchor="end" letterSpacing={3} fill={INK}>SALVAGE RIGHTS</text>
         {point.map((record, i) => (
-          <Block key={`${record.id}-${String(i)}`} record={record} catalog={catalog} index={i} y={BLOCK_TOP + i * (BLOCK_HEIGHT + BLOCK_GAP)} />
+          <Block key={`${record.id}-${String(i)}`} record={record} catalog={catalog} index={i} y={BLOCK_TOP + i * (BLOCK_HEIGHT + BLOCK_GAP)} edition={named && books.length !== 1} />
         ))}
         <text x={SHEET_WIDTH / 2} y={2194} fontSize={20} textAnchor="middle" fill={INK} {...squeeze(TRADEMARK_LINE, 20, 1640)}>{TRADEMARK_LINE}</text>
       </svg>
@@ -150,7 +166,7 @@ export default function ProtoSheet({ records, catalog }: { records: ProtoRecord[
             <div key={`${record.id}-${String(i)}`}>
               <h3>{`${String(i + 1)}. ${facts.title}`}</h3>
               <dl>
-                {[["Tonnage", facts.tons], [facts.walkLabel, facts.walk], [facts.runLabel, facts.run], [facts.jumpLabel, facts.jump], ["Heat sinks", facts.heatSinks], ["Battle Value", facts.bv], ["Cost", `${facts.cost} C-bills`], ...(facts.options === "" ? [] : [["Options", facts.options]]), ["Armor", facts.locations.map((l) => `${l.name} ${String(l.armor)}`).join(", ")], ["Internal structure", facts.locations.map((l) => `${l.name} ${String(l.structure ?? 0)}`).join(", ")], ["Marked", facts.official.badge]].map(([term, value]) => (
+                {[["Tonnage", facts.tons], [facts.walkLabel, facts.walk], [facts.runLabel, facts.run], [facts.jumpLabel, facts.jump], ["Heat sinks", facts.heatSinks], [bvLabel(record.editionId, "protomech"), facts.bv], ["Cost", `${facts.cost} C-bills`], ...(protoBookOf(record.editionId) === undefined ? [] : [["Rules edition", editionLine(record.editionId, rulesetOf(record.editionId))]]), ...(facts.options === "" ? [] : [["Options", facts.options]]), ["Armor", facts.locations.map((l) => `${l.name} ${String(l.armor)}`).join(", ")], ["Internal structure", facts.locations.map((l) => `${l.name} ${String(l.structure ?? 0)}`).join(", ")], ["Marked", facts.official.badge]].map(([term, value]) => (
                   <div key={term}>
                     <dt>{term}</dt>
                     <dd>{value}</dd>
@@ -159,7 +175,7 @@ export default function ProtoSheet({ records, catalog }: { records: ProtoRecord[
               </dl>
               <ul>
                 {facts.inventory.map((line, j) => (
-                  <li key={j}>{`${line.location}: ${line.name}, damage ${line.damage}, range ${line.range}${line.ammo === "" ? "" : `, ${line.ammo} shots`}`}</li>
+                  <li key={j}>{`${line.location}: ${line.name}, damage ${line.damage}, range ${line.range}${line.ammo === "" ? "" : `, ${line.ammo} shots${line.piercing === "" ? "" : ` (${line.piercing} armor-piercing)`}`}`}</li>
                 ))}
               </ul>
             </div>

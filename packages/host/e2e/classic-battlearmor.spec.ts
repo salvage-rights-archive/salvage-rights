@@ -38,7 +38,7 @@ test("build a battle armor suit at 320 px, save it, find it on the home page and
   const { editor } = await buildSuit(page, "Scan Suit");
   // The rules check and the Battle Value are beside the unit.
   await expect(page.getByRole("heading", { name: "Rules check" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Battle Value and cost" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "BV2 (Battle Value 2) and cost" })).toBeVisible();
   await page.goto(`${DEV}${HOME}`);
   await expectPage(page.getByRole("link", { name: "Open Scan Suit" })).toBeVisible();
   await page.getByRole("link", { name: "Record sheet for Scan Suit" }).click();

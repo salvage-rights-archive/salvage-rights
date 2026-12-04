@@ -171,6 +171,24 @@ describe("Import from Mordel", () => {
     expect(state.notes).toContainEqual(expect.stringMatching(/\.mtf file for this unit could not be read/));
   });
 
+  it("reads the .mtf file of an OmniMech too, and its arms come from it", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).setKey("abc123");
+    const plain = mordelBiped() as { unit: object };
+    const omni = { ...plain, unit: { ...plain.unit, omni: true, omni_base_id: null, files: { megamek: "https://www.mordel.net/api/v1/units/bm/9/files/megamek" } } };
+    const mtfText = ["Left Arm:", "Shoulder", "Upper Arm Actuator", "", "Right Arm:", "Shoulder", "Upper Arm Actuator", "Lower Arm Actuator", "", ""].join("\n");
+    const file = vi.fn(() => Promise.resolve<MordelResult<string>>({ ok: true, value: mtfText }));
+    renderImport(fakeClient({ unit: () => Promise.resolve({ ok: true, value: omni }), file }));
+    await user.type(await screen.findByLabelText("Unit number or address"), "9");
+    await user.click(screen.getByRole("button", { name: "Import" }));
+    await screen.findByTestId("where");
+    expect(file).toHaveBeenCalledWith("https://www.mordel.net/api/v1/units/bm/9/files/megamek");
+    const state = JSON.parse(screen.getByTestId("state").textContent) as { notes: string[] };
+    expect(state.notes.join(" ")).not.toMatch(/not read for OmniMechs/);
+    const saved = (await (await openFamilyStorage()).list())[0];
+    expect(saved?.chassis?.configurations[0]?.arms).toEqual({ LA: { lowerArm: false, hand: false }, RA: { lowerArm: true, hand: false } });
+  });
+
   it("imports a ProtoMech into the ProtoMech store and opens the ProtoMech editor with the import notes", async () => {
     const user = userEvent.setup();
     await (await openFamilyStorage()).setKey("abc123");
@@ -188,6 +206,48 @@ describe("Import from Mordel", () => {
     expect(await (await openFamilyStorage()).list()).toHaveLength(0);
     const state = JSON.parse(screen.getByTestId("state").textContent) as { notes: string[] };
     expect(state.notes).toContain("Frobnicator 9000 is not in our equipment table.");
+  });
+
+  describe("with Master Rules, Revised stored as the edition", () => {
+    const PROTO = { status: "OK", unit: { unit_type_short: "pm", id: 14, name_parts: { name: "Centaur", model: "1" }, tech_base: "Clan", year: 3070, tons: 4, configuration: "Biped", movement: { walk: 4, run: 6, jump: 0 }, locations: [{ code: "H", armor: 3 }], equipment: [] } };
+    const start = async (value: unknown, reference: string) => {
+      const user = userEvent.setup();
+      const storage = await openFamilyStorage();
+      await storage.setKey("abc123");
+      await storage.setEdition("master-rules-revised");
+      renderImport(fakeClient({ unit: () => Promise.resolve<MordelResult<unknown>>({ ok: true, value }) }));
+      await user.type(await screen.findByLabelText("Unit number or address"), reference);
+      await user.click(screen.getByRole("button", { name: "Import" }));
+      await screen.findByTestId("where");
+      return { storage, state: JSON.parse(screen.getByTestId("state").textContent) as { notes: string[] } };
+    };
+
+    it("imports a 'Mech with no year, no era and the lowest level of the edition's ladder that takes what it carries, and says so", async () => {
+      const { storage, state } = await start(mordelOdd(), "474");
+      const [entry] = await storage.list();
+      expect(entry?.record).toMatchObject({ editionId: "master-rules-revised", year: null, rulesLevel: "standard" });
+      expect(entry?.record?.era).toBeUndefined();
+      // Plan 9: the edition has levels of its own, so the import is told the level it was set to, in the edition's words.
+      expect(state.notes.some((note) => note.startsWith("Rules level set to Level Two"))).toBe(true);
+    });
+
+    it("imports a ProtoMech under the edition, with no year, no era and the lowest level of the ladder that takes it, and says so", async () => {
+      const { storage, state } = await start(PROTO, "pm 14");
+      const [entry] = await (await openProtoStorage()).list();
+      expect(entry?.record).toMatchObject({ editionId: "master-rules-revised", year: null, rulesLevel: "standard" });
+      expect(entry?.record?.era).toBeUndefined();
+      expect(state.notes.some((note) => note.startsWith("Rules level set to Level Two"))).toBe(true);
+      expect(state.notes.some((note) => note.includes("does not build"))).toBe(false);
+      expect(await storage.getEdition()).toBe("master-rules-revised");
+    });
+
+    it("says the same for an IndustrialMech", async () => {
+      const industrial = { ...(mordelOdd() as { unit: object }), unit: { ...(mordelOdd() as { unit: object }).unit, unit_type_short: "im" } };
+      const { storage, state } = await start(industrial, "im 5");
+      const [entry] = await storage.list();
+      expect(entry?.record?.editionId).toBe("total-warfare");
+      expect(state.notes).toContain("Master Rules, Revised does not build IndustrialMechs, so this one is imported under Total Warfare / TechManual.");
+    });
   });
 
   it("lists My designs with designer, and says so when there are none", async () => {

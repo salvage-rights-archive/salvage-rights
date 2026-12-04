@@ -10,6 +10,7 @@ import { svEditorHref, svSheetHref } from "./routes";
 import { openSvStorage } from "./storage";
 import type { SvEntry, SvStorage } from "./storage";
 import { SvOfficialBadge } from "./SvOfficial";
+import { bvHint, bvLabel } from "../../data/editions";
 
 export default function SvShelf() {
   const [storage, setStorage] = useState<SvStorage>();
@@ -58,6 +59,7 @@ export default function SvShelf() {
   return (
     <section className="bt-section" aria-labelledby="bt-support-vehicles">
       <h2 id="bt-support-vehicles">Your Support Vehicles</h2>
+      {entries.some((entry) => entry.record) && <p className="bt-hint">{bvHint(entries.map((entry) => entry.record?.editionId), "support-vehicle")}</p>}
       <div role="status">{status}</div>
       {problem !== "" && (
         <p role="alert" className="bt-problem">
@@ -74,7 +76,7 @@ export default function SvShelf() {
                 <strong>{name}</strong>
                 {record ? (
                   <>
-                    <span className="bt-row__credit">{`${svMotiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, Battle Value ${svBv(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
+                    <span className="bt-row__credit">{`${svMotiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, ${bvLabel(record.editionId, "support-vehicle")} ${svBv(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
                     <span className="bt-row__credit">
                       <SvOfficialBadge record={record} />
                     </span>

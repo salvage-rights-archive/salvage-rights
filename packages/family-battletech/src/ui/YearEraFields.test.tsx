@@ -37,6 +37,18 @@ describe("the Year and Era pair in a unit editor's Identity panel", () => {
     }
   });
 
+  it("shows neither under an edition whose book names no eras, and both under the current ones", () => {
+    const noop = () => undefined;
+    const old = render(<VehicleIdentity record={vehicle({ editionId: "master-rules-revised" })} onEdit={noop} />);
+    expect(old.container.querySelector(".bt-yearera")).toBeNull();
+    expect(screen.queryByLabelText("Year")).toBeNull();
+    expect(screen.queryByLabelText("Era")).toBeNull();
+    old.unmount();
+    render(<VehicleIdentity record={vehicle({ editionId: "total-warfare" })} onEdit={noop} />);
+    expect(screen.getByLabelText("Year")).toBeTruthy();
+    expect(screen.getByLabelText("Era")).toBeTruthy();
+  });
+
   it("takes the era from the year by the tech base, and a changed tech base picks again", async () => {
     const user = userEvent.setup();
     render(<Vehicle start={vehicle()} />);

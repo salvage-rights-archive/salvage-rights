@@ -2,16 +2,22 @@ import "fake-indexeddb/auto";
 import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
-import { MemoryRouter } from "react-router";
+import { MemoryRouter, Route, Routes, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { openStore } from "@salvage-rights/shared";
 import { bipedRecord, gladiator } from "../rules/fixtures";
+import { splitRecord } from "../rules/omni";
 import HomePage from "./HomePage";
 import { AERO_HOME } from "./aero/routes";
 import { openAeroStorage } from "./aero/storage";
 import { openFamilyStorage, toMechFile } from "./storage";
 
-const control = vi.hoisted(() => ({ persistent: true, failSave: false, opening: null as Promise<void> | null }));
+const control = vi.hoisted(() => ({ persistent: true, failSave: false, failCatalog: false, opening: null as Promise<void> | null }));
+
+vi.mock("../rules/catalog", async (importOriginal) => {
+  const original = await importOriginal<typeof import("../rules/catalog")>();
+  return { ...original, loadCatalog: () => (control.failCatalog ? Promise.reject(new Error("offline")) : original.loadCatalog()) };
+});
 
 vi.mock("./storage", async (importOriginal) => {
   const original = await importOriginal<typeof import("./storage")>();
@@ -34,6 +40,7 @@ beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();
   control.persistent = true;
   control.failSave = false;
+  control.failCatalog = false;
   control.opening = null;
 });
 afterEach(() => {
@@ -66,10 +73,11 @@ describe("Classic BattleTech home", () => {
     const select = await screen.findByLabelText<HTMLSelectElement>("Edition");
     expect(select.value).toBe("total-warfare");
     expect(screen.getByText(/^Play: Total Warfare \(Catalyst Game Labs\), corrected eleventh printing\. Construction: TechManual \(Catalyst Game Labs\),/)).toBeTruthy();
+    expect(screen.getByText(/^The two current editions build from the TechManual;/)).toBeTruthy();
     expect(await screen.findByText("No 'Mechs saved yet.")).toBeTruthy();
     expect(screen.getByRole("link", { name: "Import from Mordel" }).getAttribute("href")).toBe("/battletech/classic/import");
     expect(await rawEdition()).toBeUndefined();
-    expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual"]);
+    expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules, Revised"]);
     await user.selectOptions(select, "bcr-tm");
     expect(screen.getByText(/^Play: BattleTech Core Rulebook \(Catalyst Game Labs\), 2026, first printing, errata v0\.1 \(10 August 2026\)\. Construction: TechManual/)).toBeTruthy();
     await waitFor(async () => {
@@ -256,6 +264,32 @@ describe("Classic BattleTech home", () => {
     expect(document.activeElement).toBe(screen.getByRole("heading", { name: "Your 'Mechs" }));
   });
 
+  it("spells Battle Value 2 out once above the saved list, and only when a 'Mech is saved", async () => {
+    renderHome();
+    expect(await screen.findByText("No 'Mechs saved yet.")).toBeTruthy();
+    expect(screen.queryByText("BV2 is Battle Value 2, the TechManual system.")).toBeNull();
+    cleanup();
+    await (await openFamilyStorage()).save(saved("a", "TW-1"));
+    renderHome();
+    expect(await screen.findByText("Test Walker TW-1")).toBeTruthy();
+    expect(screen.getAllByText("BV2 is Battle Value 2, the TechManual system.")).toHaveLength(1);
+  });
+
+  it("says \"at least\" in a configuration's list line whose Battle Value leaves an item out, and not in one that is whole", async () => {
+    const user = userEvent.setup();
+    const odd = { id: "odd", equipmentId: "no-such-item", name: "Frobnicator", techBase: "clan" as const, location: "CT" as const, slot: null };
+    const chassis = gladiator();
+    await (await openFamilyStorage()).saveOmni({ ...chassis, configurations: chassis.configurations.map((c) => (c.id === "a" ? { ...c, mounts: [...c.mounts, odd] } : c)) });
+    renderHome();
+    await user.click(await screen.findByRole("button", { name: "Configurations of Gladiator" }));
+    const list = await screen.findByRole("list", { name: "Configurations of Gladiator" });
+    const lineOf = (title: string) => within(list).getByText(title).closest("li")?.textContent ?? "";
+    await waitFor(() => {
+      expect(lineOf("Gladiator Prime")).toMatch(/BV2 [\d,]+, [\d,.]+ C-bills/);
+    });
+    expect(lineOf("Gladiator A")).toMatch(/BV2 at least [\d,]+, [\d,.]+ C-bills/);
+  });
+
   it("lists a saved OmniMech once, opens its configurations with their figures, and builds one from the form", async () => {
     const user = userEvent.setup();
     await (await openFamilyStorage()).saveOmni(gladiator());
@@ -265,7 +299,7 @@ describe("Classic BattleTech home", () => {
     await user.click(screen.getByRole("button", { name: "Configurations of Gladiator" }));
     const list = await screen.findByRole("list", { name: "Configurations of Gladiator" });
     await waitFor(() => {
-      expect(within(list).getAllByText(/Battle Value [\d,]+, [\d,.]+ C-bills/)).toHaveLength(2);
+      expect(within(list).getAllByText(/BV2 [\d,]+, [\d,.]+ C-bills/)).toHaveLength(2);
     });
     expect(within(list).getByRole("link", { name: "Open Gladiator A" }).getAttribute("href")).toBe("/battletech/classic/editor?id=gladiator&c=a");
     const form = screen.getByRole("form", { name: "Build a new one" });
@@ -378,6 +412,25 @@ describe("Classic BattleTech home", () => {
     expect(new Set(ids).size).toBe(2);
   });
 
+  it("imports a 'Mech file saved under Master Rules, Revised with no year, no era and a level its ladder has, whatever the file carries", async () => {
+    const user = userEvent.setup();
+    const storage = await openFamilyStorage();
+    renderHome();
+    const input = await screen.findByLabelText<HTMLInputElement>("Import a file");
+    await waitFor(() => {
+      expect(input.disabled).toBe(false);
+    }, { timeout: 10_000 });
+    const record = saved("m", "MR-1", { editionId: "master-rules-revised", year: 3025, era: "star-league", rulesLevel: "advanced" });
+    await user.upload(input, new File([JSON.stringify(toMechFile(record))], "x.json", { type: "application/json" }));
+    await waitFor(() => {
+      expect(screen.getByRole("status").textContent).toBe("'Mech imported.");
+    });
+    const [entry] = await storage.list();
+    // The file said Advanced, which the edition's ladder lacks (Level Two, Level Three, then the levels above the books), so it reads as the next one up, Level Three.
+    expect(entry?.record).toMatchObject({ editionId: "master-rules-revised", year: null, rulesLevel: "experimental" });
+    expect(entry?.record?.era).toBeUndefined();
+  });
+
   it("exports the record as a file named from its name", async () => {
     const user = userEvent.setup();
     await (await openFamilyStorage()).save(bipedRecord({ id: "a", name: { chassis: "Test Walker", model: "TW-1/b" } }));
@@ -411,5 +464,210 @@ describe("Classic BattleTech home", () => {
     await waitFor(() => {
       expect(screen.getByRole("alert").textContent).toBe("We could not save that on this device.");
     });
+  });
+});
+
+describe("Classic BattleTech home under Master Rules, Revised", () => {
+  const pickEdition = async (user: ReturnType<typeof userEvent.setup>) => {
+    renderHome();
+    await user.selectOptions(await screen.findByLabelText("Edition"), "master-rules-revised");
+    return screen.findByRole("form", { name: "Build a new one" });
+  };
+  const optionTexts = (select: HTMLElement) => [...(select as HTMLSelectElement).options].map((o) => o.text);
+
+  it("offers only the BattleMech, the OmniMech, the seven vehicle types, the ProtoMech, battle armor and infantry, Inner Sphere and Clan, weights 20 to 100, the edition's own levels, and no year or era", async () => {
+    const user = userEvent.setup();
+    const form = await pickEdition(user);
+    const type = within(form).getByLabelText<HTMLSelectElement>("Type");
+    expect(optionTexts(type)).toEqual(["BattleMech", "OmniMech", "Tracked", "Wheeled", "Hover", "VTOL", "Naval (displacement hull)", "Naval (hydrofoil)", "Naval (submarine)", "ProtoMech", "Battle armor", "Conventional infantry"]);
+    expect(type.querySelectorAll("optgroup")).toHaveLength(4); // the vehicles, the ProtoMech, battle armor and infantry, each in a group of its own
+    expect(optionTexts(within(form).getByLabelText("Tech base"))).toEqual(["Inner Sphere", "Clan"]);
+    const tons = optionTexts(within(form).getByLabelText("Tonnage"));
+    expect([tons[0], tons.at(-1), tons.length]).toEqual(["20 tons", "100 tons", 17]);
+    expect(optionTexts(within(form).getByLabelText("Configuration"))).toEqual(["Biped", "Quad"]);
+    for (const label of ["Year", "Era"]) expect(within(form).queryByLabelText(label), label).toBeNull();
+    expect(optionTexts(within(form).getByLabelText("Rules level"))).toEqual(["Level Two", "Level Three", "Licensed non-canon", "Fan-made", "Unlimited"]);
+    expect(within(form).queryByText(/year/i)).toBeNull();
+    // The current editions keep every one of them.
+    await user.selectOptions(screen.getByLabelText("Edition"), "total-warfare");
+    for (const label of ["Rules level", "Year", "Era"]) expect(within(form).getByLabelText(label), label).toBeTruthy();
+    expect(within(form).getByLabelText("Type").querySelectorAll("optgroup").length).toBeGreaterThan(0);
+  });
+
+  it("cites the book under Type, not TechManual: construction p. 115 for a BattleMech and p. 129 for an OmniMech", async () => {
+    const user = userEvent.setup();
+    const form = await pickEdition(user);
+    const type = within(form).getByLabelText<HTMLSelectElement>("Type");
+    const note = () => document.getElementById(type.getAttribute("aria-describedby") ?? "")?.textContent ?? "";
+    expect(note()).toMatch(/BattleTech Master Rules, Revised Edition \(FanPro\), p\. 115\.$/);
+    expect(note()).not.toContain("TechManual");
+    await user.selectOptions(type, "omnimech");
+    expect(note()).toMatch(/BattleTech Master Rules, Revised Edition \(FanPro\), p\. 129\.$/);
+    await user.selectOptions(screen.getByLabelText("Edition"), "total-warfare");
+    await user.selectOptions(within(form).getByLabelText("Type"), "mech");
+    expect(note()).toMatch(/TechManual \(Catalyst Game Labs\), p\. 44\.$/);
+  });
+
+  it("starts a 'Mech with the edition at Level Two, no year and no era, whatever level the form held before", async () => {
+    const user = userEvent.setup();
+    renderHome();
+    const form = await screen.findByRole("form", { name: "Build a new one" });
+    await user.selectOptions(within(form).getByLabelText("Rules level"), "experimental");
+    await user.selectOptions(screen.getByLabelText("Edition"), "master-rules-revised");
+    await user.type(within(form).getByLabelText("Name"), "Digger");
+    await user.selectOptions(within(form).getByLabelText("Tech base"), "clan");
+    await user.selectOptions(within(form).getByLabelText("Tonnage"), "50");
+    expect(within(form).getByRole<HTMLButtonElement>("button", { name: "Start building" }).disabled).toBe(false);
+    await user.click(within(form).getByRole("button", { name: "Start building" }));
+    await waitFor(async () => {
+      const [entry] = await (await openFamilyStorage()).list();
+      expect(entry?.record).toMatchObject({ editionId: "master-rules-revised", rulesLevel: "standard", techBase: "clan", tons: 50, year: null, name: { chassis: "Digger" } });
+      expect(entry?.record?.era).toBeUndefined();
+    });
+  });
+
+  it("starts an OmniMech chassis under the edition the same way", async () => {
+    const user = userEvent.setup();
+    const form = await pickEdition(user);
+    await user.selectOptions(within(form).getByLabelText("Type"), "omnimech");
+    await user.type(within(form).getByLabelText("Name"), "Pod");
+    await user.click(within(form).getByRole("button", { name: "Start building" }));
+    await waitFor(async () => {
+      const [entry] = await (await openFamilyStorage()).list();
+      expect(entry?.chassis).toMatchObject({ editionId: "master-rules-revised", rulesLevel: "standard", year: null });
+      expect(entry?.chassis?.era).toBeUndefined();
+    });
+  });
+
+  it("keeps the edition picked after a reload and still offers the form as the edition has it", async () => {
+    const user = userEvent.setup();
+    await pickEdition(user);
+    await waitFor(async () => {
+      expect(await rawEdition()).toBe("master-rules-revised");
+    });
+    cleanup();
+    renderHome();
+    await waitFor(() => {
+      expect(screen.getByLabelText<HTMLSelectElement>("Edition").value).toBe("master-rules-revised");
+    });
+    expect(optionTexts(screen.getByLabelText("Rules level"))).toEqual(["Level Two", "Level Three", "Licensed non-canon", "Fan-made", "Unlimited"]);
+    expect(screen.getByText("Play and construction: BattleTech Master Rules, Revised Edition (FanPro), FanPro 35000, errata 1 October 2004.")).toBeTruthy();
+    expect(screen.queryByText(/Construction: BattleTech Master Rules/)).toBeNull();
+    expect(screen.queryByText(/Both editions build from the TechManual/)).toBeNull();
+  });
+});
+
+describe("Classic BattleTech home: copy to another edition", () => {
+  const unit = (id: string, patch: Partial<ReturnType<typeof bipedRecord>> = {}) =>
+    saved(id, "TW-1", { editionId: "total-warfare", mounts: [{ id: "m", equipmentId: "light-ppc-is", name: "Light PPC", techBase: "inner-sphere", location: "RA", slot: 0 }], ...patch });
+
+  it("opens a labelled dialog with focus on the edition list, offers the other editions, names what the edition lacks, and closes on Escape with focus back on the button", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).save(unit("a"));
+    renderHome();
+    const button = await screen.findByRole("button", { name: "Copy to another edition: Test Walker TW-1" });
+    await user.click(button);
+    const dialog = await screen.findByRole("dialog", { name: "Copy Test Walker TW-1 to another edition" });
+    const select = within(dialog).getByLabelText<HTMLSelectElement>("Copy to");
+    expect(document.activeElement).toBe(select);
+    expect([...select.options].map((o) => o.text)).toEqual(["Core Rulebook (BCR) / TechManual", "Master Rules, Revised"]);
+    expect(within(dialog).getByText("Core Rulebook (BCR) / TechManual has everything this unit uses. The rules check may still find rules that book sets differently.")).toBeTruthy();
+    await user.selectOptions(select, "master-rules-revised");
+    const lacks = within(dialog).getByRole("list", { name: "What Master Rules, Revised does not have" });
+    expect(within(lacks).getByText("Light PPC")).toBeTruthy();
+    expect(within(lacks).getAllByRole("listitem").find((li) => li.textContent?.startsWith("Light PPC"))?.textContent).toBe("Light PPC");
+    await user.keyboard("{Escape}");
+    expect(screen.queryByRole("dialog")).toBeNull();
+    expect(document.activeElement).toBe(button);
+    expect(await (await openFamilyStorage()).list()).toHaveLength(1);
+  });
+
+  it("tells the player when the equipment list cannot be loaded, and opens no dialog", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).save(unit("a"));
+    renderHome();
+    const button = await screen.findByRole("button", { name: "Copy to another edition: Test Walker TW-1" });
+    control.failCatalog = true;
+    await user.click(button);
+    expect((await screen.findByRole("alert")).textContent).toBe("We could not load the equipment list, so the copy cannot be made. Try again.");
+    expect(screen.queryByRole("dialog")).toBeNull();
+    control.failCatalog = false;
+    await user.click(button);
+    expect(await screen.findByRole("dialog")).toBeTruthy();
+  });
+
+  it("tells the player when the copy cannot be saved, saves nothing and leaves the original", async () => {
+    const user = userEvent.setup();
+    const storage = await openFamilyStorage();
+    await storage.save(unit("a"));
+    renderHome();
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition: Test Walker TW-1" }));
+    const dialog = await screen.findByRole("dialog");
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    control.failSave = true;
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    expect((await screen.findByRole("alert")).textContent).toBe("We could not save that on this device.");
+    expect(await storage.list()).toHaveLength(1);
+  });
+
+  it("makes the copy under the chosen edition on confirm, keeping what the edition lacks, and leaves the original alone", async () => {
+    const user = userEvent.setup();
+    const storage = await openFamilyStorage();
+    await storage.save(unit("a"));
+    renderHome();
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition: Test Walker TW-1" }));
+    const dialog = await screen.findByRole("dialog");
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    await waitFor(async () => {
+      expect(await storage.list()).toHaveLength(2);
+    });
+    const records = (await storage.list()).flatMap((e) => (e.record ? [e.record] : []));
+    const copy = records.find((r) => r.id !== "a");
+    // The Light PPC is on no list of the edition, so the copy is at the level its lists open at.
+    expect(copy).toMatchObject({ editionId: "master-rules-revised", rulesLevel: "unlimited", year: null, name: { model: "TW-1 (copy)" } });
+    expect(copy?.mounts.map((m) => m.equipmentId)).toEqual(["light-ppc-is"]);
+    expect(records.find((r) => r.id === "a")?.editionId).toBe("total-warfare");
+  });
+
+  it("opens the copy's editor with notes that say it is a copy and what the edition lacks, as an import does", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).save(unit("a"));
+    const Probe = () => <output aria-label="state">{JSON.stringify(useLocation().state)}</output>;
+    render(
+      <MemoryRouter initialEntries={["/battletech/classic/home"]}>
+        <Routes>
+          <Route path="/battletech/classic/home" element={<HomePage />} />
+          <Route path="*" element={<Probe />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition: Test Walker TW-1" }));
+    const dialog = await screen.findByRole("dialog");
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    const state = JSON.parse((await screen.findByLabelText("state")).textContent ?? "null") as { notes: string[]; notesTitle: string; copied: boolean };
+    expect(state.copied).toBe(true);
+    expect(state.notesTitle).toBe("Copy notes");
+    expect(state.notes[0]).toBe("Copied from Total Warfare / TechManual.");
+    expect(state.notes.some((n) => n.startsWith("Not in Master Rules, Revised: Light PPC."))).toBe(true);
+  });
+
+  it("is offered for an OmniMech chassis too, and copies it with its configurations", async () => {
+    const user = userEvent.setup();
+    const storage = await openFamilyStorage();
+    const chassis = splitRecord({ ...unit("o"), unitType: "omnimech" }, [], () => "cfg-1");
+    await storage.saveOmni(chassis);
+    renderHome();
+    await user.click(await screen.findByRole("button", { name: "Copy to another edition: Test Walker" }));
+    const dialog = await screen.findByRole("dialog");
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), "master-rules-revised");
+    await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
+    await waitFor(async () => {
+      expect(await storage.list()).toHaveLength(2);
+    });
+    const copy = (await storage.list()).flatMap((e) => (e.chassis ? [e.chassis] : [])).find((c) => c.id !== "o");
+    expect(copy).toMatchObject({ editionId: "master-rules-revised", primaryId: "cfg-1" });
+    expect(copy?.configurations).toHaveLength(1);
   });
 });

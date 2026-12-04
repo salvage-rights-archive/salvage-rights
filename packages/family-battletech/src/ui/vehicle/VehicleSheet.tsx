@@ -1,22 +1,31 @@
 // The printable record sheet of a Combat Vehicle, one SVG of 1700 by 2200 units (Letter proportions, the Classic sheet's own): the vehicle data, the armor and
 // structure diagrams, the weapons and equipment inventory, the ammunition and the notes. Our own drawing, with no logos or art; the arrangement of blocks
 // follows the publisher's. The type never goes under 20 units. Pure: it reads nothing but its props. The sheet is paper: white, with black ink.
-import { ARMOR } from "../../data/chassis";
-import { bookName } from "../../data/editions";
+import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
+import { bookName, bvLabel } from "../../data/editions";
+import { asksLevels, atLevelThree, listedLevel, namesEras, rulesetOf } from "../../data/rulesets";
+import { DEFAULT_LEVEL, levelRow } from "../../rules/levels";
+import { mapsheetsText } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { chosenMunition, nameWithMunition } from "../../rules/munitions";
 import { officialLabel } from "../../rules/official";
-import { vehicleBv } from "../../rules/vehicle/bv";
+import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
 import { vehicleOfficialState } from "../../rules/vehicle/checks";
 import { vehicleCost } from "../../rules/vehicle/cost";
-import { armorLocations, crewOf, engineRating, flankMP, itemFacts, motiveRowOf, rowOf, structurePoints, vehicleLocationName, vehicleTally } from "../../rules/vehicle/vehicle";
+import { omniLinkOf } from "../../rules/omni-core";
+import { spaceOfBase } from "../../rules/vehicle/omni";
+import { armorLocations, armorTonsByType, crewOf, engineRating, itemFacts, levelThreeOf, patchworkActive, motiveRowOf, playMovement, rowOf, structurePoints, turretOptions, vehicleLocationName, vehicleTally } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { own } from "../../rules/walk";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
+import { FIXED_SHADE } from "../sheet/CriticalTable";
+import { editionLine } from "../sheet/facts";
+import { vehicleBookOf } from "./book";
 import Frame from "../sheet/Frame";
 import type { Rect } from "../sheet/Frame";
 import { INK, squeeze, wrap } from "../sheet/text";
 import VehicleDiagram from "./VehicleDiagram";
+import { dollCodes } from "./edit";
 
 export const SHEET_WIDTH = 1700;
 export const SHEET_HEIGHT = 2200;
@@ -34,17 +43,27 @@ export interface InventoryRow {
   heat: string;
   damage: string;
   range: [string, string, string, string];
+  /** An item of an OmniVehicle that the base holds (shaded: our own aid, as on the 'Mech sheet). */
+  fixed: boolean;
+  /** Artillery the book gives its longest range in mapsheets (Master Rules, Revised pp. 122-123): printed across the four range columns, which are dashes here. */
+  mapsheets?: number;
 }
 
 const dash = (n: number | undefined): string => (n === undefined || n === 0 ? "-" : String(n));
+/** The four range columns run from Min (x 1235) to the end of Long (x 1650): the mapsheet reach is centred on them. */
+const MAPSHEETS_AT = (1235 + 1650) / 2;
+const MAPSHEETS_WIDTH = 1650 - 1235;
 
 /** The weapons and equipment inventory, like items in a place together; ammunition is listed apart (`ammoLines`). */
 export function inventoryRows(record: VehicleRecord, catalog: Catalog): InventoryRow[] {
   const rows = new Map<string, InventoryRow & { count: number }>();
+  const link = omniLinkOf(record.omni);
   for (const m of record.mounts) {
     const facts = itemFacts(m, record, catalog);
     if (facts.ammo) continue;
-    const key = `${m.equipmentId ?? m.name}|${m.location}|${chosenMunition(rowOf(m, record, catalog), m.munition, catalog, record.editionId)?.id ?? ""}`;
+    // On a chassis the base's items are fixed, and so is everything on the base's own sheet.
+    const fixed = link !== undefined && (link.isBase === true || link.baseMountIds.includes(m.id));
+    const key = `${m.equipmentId ?? m.name}|${m.location}|${fixed ? "fixed" : "pod"}|${chosenMunition(rowOf(m, record, catalog), m.munition, catalog, record.editionId)?.id ?? ""}`;
     const found = rows.get(key);
     if (found) {
       found.count += 1;
@@ -55,12 +74,14 @@ export function inventoryRows(record: VehicleRecord, catalog: Catalog): Inventor
     const range = row?.by?.vehicle?.range ?? row?.range;
     rows.set(key, {
       count: 1,
+      fixed,
       qty: "1",
       name: nameWithMunition(m.name || row?.name || "Item", row, m.munition, catalog, record.editionId),
       location: vehicleLocationName(m.location),
       heat: facts.weapon || facts.heat > 0 ? String(facts.heat) : "-",
       damage: row?.by?.vehicle?.damage ?? row?.damage ?? "-",
-      range: [dash(range?.[0]), dash(range?.[1]), dash(range?.[2]), dash(range?.[3])],
+      range: row?.mapsheets === undefined ? [dash(range?.[0]), dash(range?.[1]), dash(range?.[2]), dash(range?.[3])] : ["", "", "", ""],
+      ...(row?.mapsheets === undefined ? {} : { mapsheets: row.mapsheets }),
     });
   }
   return [...rows.values()];
@@ -76,8 +97,18 @@ export function ammoLines(record: VehicleRecord, catalog: Catalog): string[] {
   });
 }
 
+/** TechManual p. 20: an OmniVehicle on the ground may carry mechanized battle armor with no loss; airborne and naval ones gain nothing from being Omni. Our reading: the sheet type "ground" (tracked, wheeled, hover, WiGE) is ground-based, since the page names only airships, fixed-wing, naval and VTOL vehicles as gaining nothing. */
+const MECHANIZED_BA_NOTE = "A ground OmniVehicle may carry a squad of mechanized battle armor with no loss in performance (TechManual p. 20).";
+
 export function sheetTitle(record: VehicleRecord): string {
   return `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed vehicle";
+}
+
+/** What Level Three adds to the type line: a second turret, sponsons, a chin turret and the rotor arrangement (Maximum Tech pp. 65-66). */
+function levelThreeTypeText(record: VehicleRecord): string {
+  const turrets = turretOptions(record);
+  const parts = [turrets.second === true ? "a second turret" : "", turrets.sponsons === true ? "sponson turrets" : "", turrets.chin === true ? "a chin turret" : "", record.levelThree?.rotors === "dual" ? "dual rotors" : record.levelThree?.rotors === "co-axial" ? "co-axial rotors" : ""].filter((p) => p !== "");
+  return parts.length === 0 ? "" : `${record.turret ? " and " : ", with "}${parts.join(", ")}`;
 }
 
 const TECH = { "inner-sphere": "Inner Sphere", clan: "Clan", mixed: "Mixed" } as const;
@@ -87,29 +118,42 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
   const nameSize = Math.min(84, Math.floor(1020 / (Math.max(name.length, 1) * 0.62)));
   const motive = motiveRowOf(record);
   const rating = engineRating(record);
-  const bv = vehicleBv(record, catalog);
+  const bv = vehicleBattleValue(record, catalog);
+  const move = playMovement(record);
   const cost = vehicleCost(record, catalog);
   const tally = vehicleTally(record, catalog);
   const official = officialLabel(vehicleOfficialState(record));
   const mark = official.badge === "OFFICIAL" ? `OFFICIAL: ${official.detail}` : official.badge;
   const armorName = own(ARMOR.types, record.armor.type) ? (ARMOR.types[record.armor.type]?.name ?? record.armor.type) : record.armor.type;
   const sinks = Math.max(0, record.heatSinks.count);
+  // Under an edition with a vehicle book of its own the sheet names the edition where a year would go (the book dates nothing) and says it was built from that book.
+  const ruleset = rulesetOf(record.editionId);
+  const book = vehicleBookOf(record.editionId);
+  const link = omniLinkOf(record.omni);
+  const onBase = link?.isBase === true;
+  // The base is not a unit and has no Battle Value: where it would go the sheet says what the base leaves for pods, the body and the turret apart (TechManual p. 109).
+  const space = onBase ? spaceOfBase(record, catalog) : undefined;
+  const bvRow: [string, string] = space === undefined ? [bvLabel(record.editionId, "vehicle"), bv.total.toLocaleString("en-US")] : ["Pod space", `${String(space.tons)} tons${space.turretTons === undefined ? "" : ` (turret ${String(space.turretTons)} tons)`}, ${String(space.items)} items`];
   const data: [string, string][] = [
-    ["Type", `${motive?.label ?? record.motive}${record.turret ? ", with a turret" : ""}`],
+    ["Type", `${motive?.label ?? record.motive}${record.turret ? ", with a turret" : ""}${levelThreeTypeText(record)}`],
     ["Tonnage", `${String(record.tons)} tons`],
     ["Tech base", TECH[record.techBase]],
-    ["Year", record.year === null ? "not set" : String(record.year)],
-    ["Cruising MP", String(record.cruise)],
-    ["Flank MP", String(flankMP(record))],
-    ["Engine", `${record.engine.type}${rating === null ? "" : `, rating ${String(rating)}`}`],
-    ["Armor", `${armorName}, ${String(record.armor.tons)} tons`],
+    namesEras(ruleset) ? ["Year", record.year === null ? "not set" : String(record.year)] : ["Rules edition", editionLine(record.editionId, ruleset)],
+    // An edition that gives its levels by list (Level Two and Level Three) prints the unit's level beside its edition, as the 'Mech sheet does.
+    ...(asksLevels(ruleset) && !namesEras(ruleset) ? [["Rules level", levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label] as [string, string]] : []),
+    ["Cruising MP", String(move.cruise)],
+    ["Flank MP", `${String(move.flank)}${move.boosted === undefined ? "" : ` (${String(move.boosted.flank)} boosted)`}`],
+    ["Engine", `${own(ENGINE_TYPES.types, record.engine.type) ? (ENGINE_TYPES.types[record.engine.type]?.name ?? record.engine.type) : record.engine.type}${rating === null ? "" : `, rating ${String(rating)}`}`],
+    ["Armor", patchworkActive(record) ? `Patchwork: ${Object.entries(armorTonsByType(record)).map(([type, t]) => `${own(ARMOR.types, type) ? (ARMOR.types[type]?.name ?? type) : type} ${String(t ?? 0)} ${t === 1 ? "ton" : "tons"}`).join(", ")}` : `${armorName}, ${String(record.armor.tons)} tons`],
     ["Structure", `${String(structurePoints(record))} points a location`],
     ["Heat sinks", String(sinks)],
     ["Crew", String(crewOf(record))],
     ["Weight used", `${String(tally.total)} of ${String(record.tons)} tons`],
-    ["Battle Value", bv.total.toLocaleString("en-US")],
+    bvRow,
     ["Cost", `${cost.total.toLocaleString("en-US")} C-bills`],
   ];
+  // The data frame holds fourteen rows at 50 units; one more (the edition's level) takes them closer.
+  const rowGap = data.length > 14 ? 46 : 50;
   const rows = inventoryRows(record, catalog);
   const ammo = ammoLines(record, catalog);
   const locations = armorLocations(record).map((code) => ({ code, name: vehicleLocationName(code), armor: record.armor.points[code] ?? 0, structure: structurePoints(record) }));
@@ -124,7 +168,14 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
     { x: 1435, w: 110, label: "Medium" },
     { x: 1550, w: 100, label: "Long" },
   ];
-  const noteText = [record.notes["notes"], `Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Built from ${bookName("TechManual")} (Combat Vehicle construction).`].filter((t): t is string => t !== undefined && t !== "");
+  const ground = motive?.sheet === "ground";
+  // The mechanized battle armor rule is TechManual's (p. 20); the book of an older edition has none.
+  const omniNotes = link === undefined ? [] : [...(ground && book === undefined ? [MECHANIZED_BA_NOTE] : [])];
+  // A Level Three vehicle (or one that carries an item Maximum Tech lists) is built from that book too, and the book's name goes with the Master Rules book's.
+  const three = levelThreeOf(record);
+  const usesThree = three !== undefined && (atLevelThree(ruleset, record.rulesLevel) || record.mounts.some((m) => m.equipmentId !== null && listedLevel("equipment", m.equipmentId, ruleset)?.book === three.book));
+  const builtFrom = book === undefined ? bookName("TechManual") : usesThree && three !== undefined ? `${book.name} and ${three.book}` : book.name;
+  const noteText = [record.notes["notes"], ...omniNotes, ...move.notes, ...(bv.levelThreeNote === undefined ? [] : [bv.levelThreeNote]), `Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Built from ${builtFrom}: combat vehicle construction.`].filter((t): t is string => t !== undefined && t !== "");
   return (
     <>
       <svg className="bt-sheet" viewBox={`0 0 ${String(SHEET_WIDTH)} ${String(SHEET_HEIGHT)}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label={`${name} record sheet`}>
@@ -145,10 +196,10 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
         <Frame rect={RECTS.data} title="VEHICLE DATA">
           {data.map(([label, value], i) => (
             <g key={label}>
-              <text x={RECTS.data.x + 30} y={RECTS.data.y + 80 + i * 50} fontSize={30} fontWeight={700} fill={INK}>
+              <text x={RECTS.data.x + 30} y={RECTS.data.y + 80 + i * rowGap} fontSize={30} fontWeight={700} fill={INK}>
                 {label}
               </text>
-              <text x={RECTS.data.x + 290} y={RECTS.data.y + 80 + i * 50} fontSize={30} fill={INK} {...squeeze(value, 30, RECTS.data.w - 320)}>
+              <text x={RECTS.data.x + 290} y={RECTS.data.y + 80 + i * rowGap} fontSize={30} fill={INK} {...squeeze(value, 30, RECTS.data.w - 320)}>
                 {value}
               </text>
             </g>
@@ -156,7 +207,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
         </Frame>
 
         <Frame rect={RECTS.armor} title="ARMOR AND STRUCTURE">
-          <VehicleDiagram locations={locations} use="armor" motive={record.motive} ink={INK} label={`${name} armor points`} rect={{ x: RECTS.armor.x + 20, y: RECTS.armor.y + 40, w: RECTS.armor.w - 40, h: RECTS.armor.h - 60 }} />
+          <VehicleDiagram locations={locations} use="armor" motive={record.motive} codes={dollCodes(record)} ink={INK} label={`${name} armor points`} rect={{ x: RECTS.armor.x + 20, y: RECTS.armor.y + 40, w: RECTS.armor.w - 40, h: RECTS.armor.h - 60 }} />
         </Frame>
 
         <Frame rect={RECTS.inventory} title="WEAPONS AND EQUIPMENT INVENTORY">
@@ -168,13 +219,25 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
           <line x1={50} x2={1650} y1={RECTS.inventory.y + 92} y2={RECTS.inventory.y + 92} stroke={INK} strokeWidth={2} />
           {rows.slice(0, 14).map((row, i) => {
             const y = RECTS.inventory.y + 130 + i * 38;
-            const cells = [row.qty, row.name, row.location, row.heat, row.damage, ...row.range];
-            return cells.map((cell, ci) => (
+            // Artillery with a range in mapsheets prints it once, centred across the four range columns (as the 'Mech sheet does).
+            const cells = row.mapsheets === undefined ? [row.qty, row.name, row.location, row.heat, row.damage, ...row.range] : [row.qty, row.name, row.location, row.heat, row.damage];
+            const shade = row.fixed ? <rect key={`shade-${String(i)}`} data-fixed="" x={40} y={y - 28} width={1620} height={36} fill={FIXED_SHADE} /> : null;
+            const reach = row.mapsheets === undefined ? null : mapsheetsText(row.mapsheets);
+            return [shade, ...cells.map((cell, ci) => (
               <text key={`${String(i)}-${String(ci)}`} x={(columns[ci]?.x ?? 0)} y={y} fontSize={26} fill={INK} {...squeeze(cell, 26, columns[ci]?.w ?? 100)}>
                 {cell}
               </text>
-            ));
+            )), reach === null ? null : (
+              <text key={`${String(i)}-mapsheets`} x={MAPSHEETS_AT} y={y} fontSize={26} textAnchor="middle" fill={INK} {...squeeze(reach, 26, MAPSHEETS_WIDTH)}>
+                {reach}
+              </text>
+            )];
           })}
+          {link !== undefined && (
+            <text x={50} y={RECTS.inventory.y + 745} fontSize={22} fill={INK}>
+              Shaded lines are fixed in the base (our own aid, not on the published sheet).
+            </text>
+          )}
           {rows.length > 14 && (
             <text x={50} y={RECTS.inventory.y + 130 + 14 * 38} fontSize={22} fill={INK}>{`and ${String(rows.length - 14)} more lines, listed in the text copy`}</text>
           )}
@@ -189,8 +252,8 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
         </Frame>
 
         <Frame rect={RECTS.notes} title="NOTES">
-          {noteText.flatMap((t) => wrap(t, 24, 1560)).slice(0, 5).map((line, i) => (
-            <text key={`${String(i)}-${line}`} x={50} y={RECTS.notes.y + 70 + i * 30} fontSize={24} fill={INK}>
+          {noteText.flatMap((t) => wrap(t, 24, 1560)).slice(0, 7).map((line, i) => (
+            <text key={`${String(i)}-${line}`} x={50} y={RECTS.notes.y + 62 + i * 28} fontSize={24} fill={INK}>
               {line}
             </text>
           ))}
@@ -233,14 +296,15 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
                 <td>{row.location}</td>
                 <td>{row.heat}</td>
                 <td>{row.damage}</td>
-                {row.range.map((r, ri) => (
-                  <td key={ri}>{r}</td>
-                ))}
+                {row.mapsheets === undefined ? row.range.map((r, ri) => <td key={ri}>{r}</td>) : <td colSpan={4}>{mapsheetsText(row.mapsheets)}</td>}
               </tr>
             ))}
           </tbody>
         </table>
         <p>{`Ammo: ${ammo.length === 0 ? "none" : ammo.join("; ")}`}</p>
+        {[...omniNotes, ...move.notes, ...(bv.levelThreeNote === undefined ? [] : [bv.levelThreeNote])].map((note) => (
+          <p key={note}>{note}</p>
+        ))}
         <h3>Armor and structure points</h3>
         <ul>
           {locations.map((l) => (

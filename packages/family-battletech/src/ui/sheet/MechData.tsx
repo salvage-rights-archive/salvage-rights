@@ -1,4 +1,5 @@
 // The 'Mech data block: type and movement, the weapons and equipment inventory, the ammunition and the Battle Value.
+import { mapsheetsText } from "../../rules/catalog";
 import type { InventoryLine } from "../../rules/catalog";
 import Frame from "./Frame";
 import type { Rect } from "./Frame";
@@ -31,6 +32,9 @@ const COLUMNS = {
   med: { at: 570, anchor: "middle" as const },
   lng: { at: 616, anchor: "middle" as const },
 };
+/** Artillery that has no range bands prints its longest range in mapsheets across the four band columns: centred on them, as wide as they are. */
+const MAPSHEETS_AT = (COLUMNS.min.at + COLUMNS.lng.at) / 2;
+const MAPSHEETS_WIDTH = COLUMNS.lng.at - COLUMNS.min.at + 22;
 const HEADINGS: [keyof typeof COLUMNS, string][] = [
   ["qty", "Qty"],
   ["type", "Type"],
@@ -79,6 +83,11 @@ function Inventory({ x, top, bottom, lines }: { x: number; top: number; bottom: 
             {!line.sub && cell("loc", line.location)}
             {line.heat !== "" && cell("ht", line.heat)}
             {line.damage !== "" && cell("dmg", line.damage)}
+            {line.mapsheets !== undefined && (
+              <text x={x + MAPSHEETS_AT} y={baseline(index)} fontSize={step.size} textAnchor="middle" fill={INK} {...squeeze(mapsheetsText(line.mapsheets), step.size, MAPSHEETS_WIDTH)}>
+                {mapsheetsText(line.mapsheets)}
+              </text>
+            )}
             {line.min !== "" && cell("min", line.min)}
             {line.short !== "" && cell("sht", line.short)}
             {line.medium !== "" && cell("med", line.medium)}
@@ -103,6 +112,8 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
       <tspan {...squeeze(value, size, max)}>{value}</tspan>
     </text>
   );
+  // An edition that marks no rules level has no line for it, and what is below moves up into its place.
+  const up = facts.level === undefined && !facts.frankenmech ? 26 : 0;
   const ammo = facts.ammo ? wrap(`Ammo: ${facts.ammo}`, 22, 590) : [];
   const ammoTop = y + rect.h - 84 - ammo.length * 26;
   return (
@@ -123,20 +134,20 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
       {pair("Tech Base:", facts.techBase, x + 330, y + 188, 25, 160)}
       {facts.year !== undefined && pair("Year:", facts.year, x + 330, y + 220, 25, 160)}
       {pair("Rules edition:", facts.edition, x + 24, y + 254, 24, 400)}
-      {pair("Rules level:", facts.level, x + 24, y + 280, 24, facts.frankenmech ? 290 : 400)}
+      {facts.level !== undefined && pair("Rules level:", facts.level, x + 24, y + 280, 24, facts.frankenmech ? 290 : 400)}
       {facts.frankenmech && (
         <text x={x + rect.w - 24} y={y + 280} fontSize={24} fontWeight={700} fontStyle="italic" textAnchor="end" fill={INK} {...squeeze("FrankenMech: donor parts", 24, 200)}>
           FrankenMech: donor parts
         </text>
       )}
-      <line x1={x + 12} x2={x + rect.w - 12} y1={y + 292} y2={y + 292} stroke={INK} strokeWidth={2} />
-      <text x={x + 24} y={y + 322} fontSize={26} fontWeight={700} fill={INK}>
+      <line x1={x + 12} x2={x + rect.w - 12} y1={y + 292 - up} y2={y + 292 - up} stroke={INK} strokeWidth={2} />
+      <text x={x + 24} y={y + 322 - up} fontSize={26} fontWeight={700} fill={INK}>
         Weapons &amp; Equipment Inventory
       </text>
-      <text x={x + rect.w - 24} y={y + 322} fontSize={MIN_SIZE} textAnchor="end" fill={INK}>
+      <text x={x + rect.w - 24} y={y + 322 - up} fontSize={MIN_SIZE} textAnchor="end" fill={INK}>
         (hexes)
       </text>
-      <Inventory x={x} top={y + 372} bottom={ammoTop - 22} lines={facts.inventory} />
+      <Inventory x={x} top={y + 372 - up} bottom={ammoTop - 22} lines={facts.inventory} />
       {ammo.map((line, index) => (
         <text key={index} x={x + 24} y={ammoTop + index * 26} fontSize={22} fill={INK}>
           {line}
@@ -144,10 +155,15 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
       ))}
       <line x1={x + 12} x2={x + rect.w - 12} y1={y + rect.h - 66} y2={y + rect.h - 66} stroke={INK} strokeWidth={2} />
       <text x={x + 24} y={y + rect.h - 22} fontSize={32} fill={INK}>
-        <tspan fontWeight={700}>BV:</tspan>
+        <tspan fontWeight={700}>{`${facts.bvLabel}:`}</tspan>
         {` ${facts.battleValue} `}
         <tspan fontSize={MIN_SIZE}>{`(${facts.battleValueFrom})`}</tspan>
       </text>
+      {facts.battleValueNote !== undefined && (
+        <text x={x + rect.w - 24} y={y + rect.h - 22} fontSize={MIN_SIZE} fontStyle="italic" textAnchor="end" fill={INK} data-testid="sheet-bv-note" {...squeeze(`${facts.battleValueNote.short} (the book's tables)`, MIN_SIZE, 250)}>
+          {`${facts.battleValueNote.short} (the book's tables)`}
+        </text>
+      )}
       {facts.gothic?.searchlight === true && (
         <g data-searchlight="">
           <text x={x + rect.w - 188} y={y + rect.h - 24} fontSize={22} fontWeight={700} fill={INK}>

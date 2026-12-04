@@ -8,12 +8,15 @@ import { LEVEL_ORDER, levelAtLeast, levelIn, levelRow } from "../levels";
 import type { RulesLevel } from "../../data/chassis";
 import type { Catalog } from "../catalog";
 import { own, tidy } from "../walk";
-import { engineKg, engineRating, energyHeat, holdsAt, launcherOf, limitOf, locationsOf, mountName, plainRun, rowOf, structureRow, tally, usesAmmo } from "./build";
+import { artemisHosts, artemisServes, engineKg, engineRating, energyHeat, holdsAt, isArtemis, launcherOf, limitOf, locationsOf, mountName, plainRun, rowOf, structureRow, tally, usesAmmo } from "./build";
 import { configOf, isGlider, isQuad, isUltra } from "./config";
 import { armorTypeOf, cockpitOf, jumpReach, jumpSystemOf, usedOptions } from "./options";
-import { configAllows, datesPhase, itemAvailable, itemLevel, itemPhase, levelOfRecord, protoMountable } from "./offered";
+import { configAllows, datesPhase, itemAvailable, itemLevel, itemPhase, levelOfRecord, protoListed, protoMountable } from "./offered";
 import type { ProtoRecord } from "./record";
 import { eraNeedsPick } from "../time";
+import { rulesetOf } from "../../data/rulesets";
+import { artemisByClass } from "../checks";
+import { bookCite, protoBookOf, protoWeights } from "./edition";
 
 export interface ProtoFinding {
   check: string;
@@ -55,6 +58,22 @@ type Check = (record: ProtoRecord, catalog: Catalog, out: Out) => void;
 
 /** The unit's type, weight and tech base, and whether ProtoMechs exist at the record's level and time. */
 const typeCheck: Check = (record, _catalog, out) => {
+  const book = protoBookOf(record.editionId);
+  // Under an edition with a ProtoMech book of its own (Master Rules, Revised, p. 124) the weights are the book's 2 to 9 tons, the unit is Clan and a biped, and the book names no level, year or era.
+  if (book !== undefined) {
+    const { min, max } = protoWeights(record.editionId);
+    const cite = bookCite(record, "chassis", "");
+    if (!Number.isInteger(record.tons) || record.tons < min || record.tons > max) {
+      out.push({ check: "weight", level: "error", message: `A ProtoMech weighs ${String(min)} to ${String(max)} tons in steps of ${String(PROTO_WEIGHT.step)}; this one is ${num(record.tons)}.`, where: { field: "tons" }, cite });
+    }
+    if (record.configuration !== undefined && record.configuration !== "biped") {
+      out.push({ check: "configuration", level: "error", message: `${book.short} builds the biped ProtoMech alone, and this unit's chassis is ${configOf(record)?.label ?? `"${record.configuration}"`}.`, where: { field: "configuration" }, cite });
+    }
+    if (record.techBase !== "clan") {
+      out.push({ check: "tech-base", level: "error", message: `ProtoMechs are built with Clan technology only; this unit says "${record.techBase}".`, where: { field: "techBase" }, cite });
+    }
+    return;
+  }
   const { min, max, step } = PROTO_WEIGHT;
   const cite = page(PROTO_WEIGHT.cite);
   if (!Number.isInteger(record.tons) || record.tons < min || record.tons > max) {
@@ -85,10 +104,11 @@ const typeCheck: Check = (record, _catalog, out) => {
 
 /** Engine rating, speed and jump (TechManual pp. 83-84). */
 const movementCheck: Check = (record, _catalog, out) => {
+  const book = protoBookOf(record.editionId);
   const rating = engineRating(record);
   const expanded = page(PROTO_LIMITS.expanded.cite);
   const walkOk = Number.isInteger(record.walk) && record.walk >= 1;
-  const slow = walkOk && ((isQuad(record) && plainRun(record.walk) < PROTO_PARTS.minQuadRun) || (isGlider(record) && plainRun(record.walk) < PROTO_PARTS.minGliderFlank));
+  const slow = book === undefined && walkOk && ((isQuad(record) && plainRun(record.walk) < PROTO_PARTS.minQuadRun) || (isGlider(record) && plainRun(record.walk) < PROTO_PARTS.minGliderFlank));
   if (slow) {
     out.push(
       isGlider(record)
@@ -96,14 +116,14 @@ const movementCheck: Check = (record, _catalog, out) => {
         : { check: "engine", level: "error", message: `A quad ProtoMech needs a Running MP of at least ${String(PROTO_PARTS.minQuadRun)}; ${String(record.walk)} Walking MP runs at ${String(plainRun(record.walk))}.`, where: { field: "walk" }, cite: expanded },
     );
   } else if (rating === null) {
-    out.push({ check: "engine", level: "error", message: "The Walking MP must be a whole number of at least 1.", where: { field: "walk" }, cite: TM(PROTO_PART_PAGES.engine) });
+    out.push({ check: "engine", level: "error", message: "The Walking MP must be a whole number of at least 1.", where: { field: "walk" }, cite: bookCite(record, "engine", TM(PROTO_PART_PAGES.engine)) });
   } else if (rating > PROTO_PARTS.engineMaxRating) {
-    out.push({ check: "engine", level: "error", message: `At ${String(record.walk)} Walking MP the engine rating is ${String(rating)}; a ProtoMech engine is rated 400 at most.`, where: { field: "walk" }, cite: TM(PROTO_PART_PAGES.engine) });
+    out.push({ check: "engine", level: "error", message: `At ${String(record.walk)} Walking MP the engine rating is ${String(rating)}; a ProtoMech engine is rated 400 at most.`, where: { field: "walk" }, cite: bookCite(record, "engine", TM(PROTO_PART_PAGES.engine)) });
   } else if (engineKg(record) === null) {
-    out.push({ check: "engine", level: "warning", message: `We have no weight for a standard fusion engine of rating ${String(Math.ceil(rating / 5) * 5)}.`, where: { field: "walk" }, cite: TM(PROTO_PART_PAGES.engine) });
+    out.push({ check: "engine", level: "warning", message: `We have no weight for a standard fusion engine of rating ${String(Math.ceil(rating / 5) * 5)}.`, where: { field: "walk" }, cite: bookCite(record, "engine", TM(PROTO_PART_PAGES.engine)) });
   }
   if (!Number.isInteger(record.jump) || record.jump < 0) {
-    out.push({ check: "jump", level: "error", message: "The Jumping MP must be a whole number, 0 or more.", where: { field: "jump" }, cite: TM(PROTO_PART_PAGES.jumpJets) });
+    out.push({ check: "jump", level: "error", message: "The Jumping MP must be a whole number, 0 or more.", where: { field: "jump" }, cite: bookCite(record, "jump", TM(PROTO_PART_PAGES.jumpJets)) });
   } else if (record.jump > jumpReach(record) && !isGlider(record)) {
     const system = jumpSystemOf(record);
     const extended = system?.reach === "run";
@@ -112,7 +132,7 @@ const movementCheck: Check = (record, _catalog, out) => {
       level: "error",
       message: extended ? `Jumping MP (${String(record.jump)}) may not be more than Running MP (${String(jumpReach(record))}), which is the most extended jump jets reach.` : `${system?.unit ?? "Jumping MP"} (${String(record.jump)}) may not be more than Walking MP (${String(record.walk)}).`,
       where: { field: "jump" },
-      cite: extended && system ? page(system.cite) : TM(PROTO_PART_PAGES.jumpJets),
+      cite: extended && system ? page(system.cite) : bookCite(record, "jump", TM(PROTO_PART_PAGES.jumpJets)),
     });
   }
 };
@@ -120,7 +140,7 @@ const movementCheck: Check = (record, _catalog, out) => {
 /** Armor points against each location's limit (TechManual p. 82), and where armor may be. */
 const armorCheck: Check = (record, _catalog, out) => {
   const row = structureRow(record);
-  const cite = expandedRules(record) ? page(PROTO_STRUCTURE.cite) : TM(PROTO_PART_PAGES.structure);
+  const cite = bookCite(record, "armor", expandedRules(record) ? page(PROTO_STRUCTURE.cite) : TM(PROTO_PART_PAGES.structure));
   const has = locationsOf(record);
   for (const [code, points] of Object.entries(record.armor)) {
     if (points === 0) continue;
@@ -133,11 +153,50 @@ const armorCheck: Check = (record, _catalog, out) => {
   if (!row && Number.isFinite(record.tons)) out.push({ check: "armor", level: "note", message: `We have no structure and armor row for ${num(record.tons)} tons, so armor limits are not checked.`, where: { field: "tons" }, cite });
 };
 
+/** The Artemis IV under the edition that gives a ProtoMech one (Master Rules, Revised p. 125, described p. 131): each serves a launcher in its own location, of a standard size and not a Streak SRM, and every
+ * standard launcher of a class (the LRMs, the SRMs) has one or none does. The size reading is ours (p. 131 says "standard missile launchers", p. 126 that a ProtoMech's launchers are built by the tube but may be of a
+ * standard size). */
+function artemisCheck(record: ProtoRecord, out: Out): void {
+  const rules = rulesetOf(record.editionId).rules;
+  if (rules === undefined || !record.mounts.some(isArtemis)) return;
+  const cite = `${rules.book}, p. ${String(rules.artemis.page)}`;
+  const hosts = artemisHosts(record.mounts);
+  for (const mount of record.mounts.filter(isArtemis)) {
+    if (!hosts.has(mount.id)) {
+      const name = mountName(mount) || "An Artemis IV";
+      out.push({ check: "artemis", level: "error", message: `${name} serves no launcher: it goes in the same location as the LRM or SRM launcher it controls, and that launcher is of a standard size (a Streak SRM cannot have one), with an Artemis IV of its own.`, where: { mountId: mount.id, location: mount.location }, cite });
+    }
+  }
+  const armed = new Set([...hosts.values()].map((m) => m.id));
+  const launchers = record.mounts.filter(artemisServes).map((m) => ({ id: m.id, name: mountName(m), equipmentId: m.equipmentId, place: ` in the ${nameOf(m.location).toLowerCase()}` }));
+  for (const { launcher, message } of artemisByClass(rules, launchers, armed)) {
+    const mount = record.mounts.find((m) => m.id === launcher.id);
+    out.push({ check: "artemis", level: "error", message, where: { mountId: launcher.id, location: mount?.location }, cite });
+  }
+}
+
+/** Why an item of the edition's Clan tables (pp. 122-123), which p. 125 gives a ProtoMech unless it names it, is still not mounted as an item, in our own words and with the page that says so. Our reading of pp. 124-126:
+ * the weight (no ProtoMech is over the 9 tons of p. 124, so a heavier piece cannot be carried even as the main gun), the launchers a ProtoMech builds by the tube (p. 126), the ammunition bin each weapon needs (p. 126), the
+ * heat sinks assigned to the energy weapons (p. 126), the jump jets set by the jump MP (p. 125), and the one-shot launchers, which the book describes apart from the tables p. 125 hands over. */
+export function unmountedReason(row: { id: string; kind: string; tons: unknown }, editionId: string): { why: string; page: "chassis" | "launchers" | "ammo" | "heat" | "jump" | "equipment" } | undefined {
+  const most = protoWeights(editionId).max;
+  if (row.kind === "ammunition") return { why: "ammunition goes in the bin of the weapon that fires it, not in a location", page: "ammo" };
+  if (row.kind === "heat-sink") return { why: "heat sinks are assigned to the energy weapons when the ProtoMech is built, not mounted as items", page: "heat" };
+  if (row.kind === "jump-jet") return { why: "jump jets are set by the jump MP, not mounted as items", page: "jump" };
+  if (/^(lrm|srm|streak-srm)-\d+-clan$/.test(row.id)) return { why: "a ProtoMech builds its missile launchers by the tube, so choose the launcher and give it tubes", page: "launchers" };
+  if (row.id.startsWith("cargo-")) return { why: "a cargo space is a vehicle fitting, not Clan 'Mech equipment of the tables the book gives a ProtoMech", page: "equipment" };
+  if (/-(os|ios)-(is|clan)$/.test(row.id)) return { why: "the book describes one-shot launchers apart from the Clan tables it gives a ProtoMech", page: "equipment" };
+  if (typeof row.tons === "number" && row.tons > most) return { why: `it weighs ${num(row.tons)} tons and no ProtoMech is over ${String(most)} tons`, page: "chassis" };
+  return undefined;
+}
+
 /** Items by location: what each may hold, rear facing, launcher size, and what the unit can carry at all (TechManual pp. 87-89). */
 const mountsCheck: Check = (record, catalog, out) => {
-  const limitCite = expandedRules(record) ? page(PROTO_LIMITS.expanded.cite) : page(PROTO_LIMITS.cite);
+  const book = protoBookOf(record.editionId);
+  const limitCite = bookCite(record, "locations", expandedRules(record) ? page(PROTO_LIMITS.expanded.cite) : page(PROTO_LIMITS.cite));
+  const ammoCtx = { editionId: record.editionId, catalog };
   const armorType = armorTypeOf(record);
-  const torsoCite = [limitCite, armorType && armorType.torsoItems > 0 ? page(armorType.cite) : undefined, record.partialWing === true ? page(PROTO_WING.cite) : undefined].filter((c) => c !== undefined).join("; ");
+  const torsoCite = book !== undefined ? limitCite : [limitCite, armorType && armorType.torsoItems > 0 ? page(armorType.cite) : undefined, record.partialWing === true ? page(PROTO_WING.cite) : undefined].filter((c) => c !== undefined).join("; ");
   for (const mount of record.mounts) {
     const name = mountName(mount) || "An item";
     const where = { mountId: mount.id, location: mount.location };
@@ -146,13 +205,26 @@ const mountsCheck: Check = (record, catalog, out) => {
       out.push({ check: "item", level: "warning", message: `${name} is not in our equipment table, so its weight and rules are not checked.`, where });
       continue;
     }
-    if (!protoMountable(row)) out.push({ check: "item", level: "error", message: `${name} cannot be mounted on a ProtoMech.`, where, cite: TM(87) });
+    if (!protoMountable(row)) {
+      // The book names what it keeps from a ProtoMech and the page that says so (the Artemis IV is not among them, and is offered: p. 125 gives a ProtoMech the rest of the Clan BattleMech equipment of pp. 122-123).
+      // A row not named that is still not offered is one a ProtoMech has another way (the launchers by the tube, heat sinks, jump jets), a one-shot launcher, or a Clan 'Mech item of 12 tons or more (the heavy artillery,
+      // the largest autocannon), whose weight no ProtoMech holds.
+      const barred = book?.rules.barred.find((b) => b.stems.some((stem) => row.id === `${stem}-clan` || row.id === `${stem}-is`));
+      // Under the edition an item the book does not name is kept off by another thing it says, and the finding gives that reason and its page (our reading of pp. 124-126, in `unmountedReason`).
+      const reason = barred === undefined && book !== undefined ? unmountedReason(row, record.editionId) : undefined;
+      const message = barred !== undefined ? `${name} cannot be mounted on a ProtoMech: ${book?.short ?? "the book"} keeps ${barred.what} from it.` : reason !== undefined ? `${name} cannot be mounted on a ProtoMech: ${reason.why}.` : `${name} cannot be mounted on a ProtoMech.`;
+      out.push({ check: "item", level: "error", message, where, cite: bookCite(record, barred?.page ?? reason?.page ?? "locations", TM(87)) });
+    }
     else if (!configAllows(row, record)) {
       const rule = mount.equipmentId === null ? undefined : own(PROTO_PLACEMENT.configs, mount.equipmentId);
       out.push({ check: "item", level: "error", message: rule?.only ? `${name} is for a quad ProtoMech only.` : rule?.not ? `${name} may not be mounted on a quad or a glider ProtoMech.` : `${name} goes on an arm, and a quad has none.`, where, cite: page(own(PROTO_PLACEMENT.cites, mount.equipmentId ?? "") ?? PROTO_PLACEMENT.cite) });
-    } else if (!itemAvailable(row, record, catalog)) {
+    } else if (book !== undefined && !itemAvailable(row, record, catalog)) {
+      // Under the book each tech base keeps to its own equipment (p. 115, and a ProtoMech is Clan, p. 124): an item the book does not list or an Inner Sphere one is an error, not a date.
+      const listed = protoListed(row, record);
+      out.push({ check: "item", level: "error", message: listed ? `${name} is not Clan technology, and a ProtoMech is built with Clan technology only.` : `${name} is not in the equipment tables of ${book.short}.`, where, cite: bookCite(record, listed ? "chassis" : "equipment", "") });
+    } else if (book === undefined && !itemAvailable(row, record, catalog)) {
       const phase = itemPhase(row, record, catalog);
-      const needed = levelRow(itemLevel(row, record, catalog)).label;
+      const needed = levelRow(itemLevel(row, record, catalog), rulesetOf(record.editionId)).label;
       out.push({
         check: "item",
         level: "warning",
@@ -163,16 +235,18 @@ const mountsCheck: Check = (record, catalog, out) => {
     const only = mount.equipmentId === null ? undefined : own(PROTO_PLACEMENT.only, mount.equipmentId);
     if (only && !only.includes(mount.location)) out.push({ check: "location", level: "error", message: `${name} goes in ${only.map(nameOf).join(" or ")}, not in ${nameOf(mount.location)}.`, where, cite: page(own(PROTO_PLACEMENT.cites, mount.equipmentId ?? "") ?? PROTO_PLACEMENT.cite) });
     if (!Object.hasOwn(PROTO_LIMITS.rows, mount.location)) out.push({ check: "location", level: "error", message: `${name} is in "${mount.location}", which is not a ProtoMech location.`, where, cite: limitCite });
-    if (mount.rear === true && !PROTO_REAR_LOCATIONS.includes(mount.location)) out.push({ check: "rear", level: "error", message: `${name} faces the rear, which only a torso weapon may.`, where, cite: TM(80) });
+    if (mount.rear === true && !PROTO_REAR_LOCATIONS.includes(mount.location)) out.push({ check: "rear", level: "error", message: `${name} faces the rear, which only a torso weapon may.`, where, cite: bookCite(record, "rear", TM(80)) });
     const launch = launcherOf(mount);
     if (launch) {
       if (mount.tubes !== undefined && (!Number.isInteger(mount.tubes) || mount.tubes < 1 || mount.tubes > launch.launcher.maxTubes)) {
-        out.push({ check: "tubes", level: "error", message: `A ProtoMech ${launch.launcher.label} launcher has 1 to ${String(launch.launcher.maxTubes)} tubes; this one has ${num(mount.tubes)}.`, where, cite: TM(89) });
+        out.push({ check: "tubes", level: "error", message: `A ProtoMech ${launch.launcher.label} launcher has 1 to ${String(launch.launcher.maxTubes)} tubes; this one has ${num(mount.tubes)}.`, where, cite: bookCite(record, "launchers", TM(89)) });
       }
     }
-    if (usesAmmo(mount) && (mount.shots === undefined || mount.shots <= 0)) out.push({ check: "ammo", level: "warning", message: `${name} has no ammunition.`, where, cite: TM(88) });
-    if (!usesAmmo(mount) && mount.shots !== undefined && mount.shots > 0) out.push({ check: "ammo", level: "note", message: `${name} takes no ammunition, so its ${num(mount.shots)} shots weigh nothing.`, where });
+    // Under the edition's book a weapon that uses ammunition must have a bin (p. 126), so none is an error; under TechManual it is a warning.
+    if (usesAmmo(mount, ammoCtx) && (mount.shots === undefined || mount.shots <= 0)) out.push({ check: "ammo", level: book === undefined ? "warning" : "error", message: `${name} has no ammunition.`, where, cite: bookCite(record, "ammo", TM(88)) });
+    if (!usesAmmo(mount, ammoCtx) && mount.shots !== undefined && mount.shots > 0) out.push({ check: "ammo", level: "note", message: `${name} takes no ammunition, so its ${num(mount.shots)} shots weigh nothing.`, where });
   }
+  if (book !== undefined) artemisCheck(record, out);
   for (const id of PROTO_PLACEMENT.one) {
     const held = record.mounts.filter((m) => m.equipmentId === id);
     const first = held[0];
@@ -182,7 +256,7 @@ const mountsCheck: Check = (record, catalog, out) => {
   for (const code of [...PROTO_CODES, ...new Set(record.mounts.map((m) => m.location).filter((c) => !known.has(c)))]) {
     const limit = limitOf(record, code);
     if (!limit) continue;
-    const placeCite = code === "t" ? torsoCite : limitCite;
+    const placeCite = code === "t" ? torsoCite : code === "mg" ? bookCite(record, "mainGun", limitCite) : limitCite;
     const held = holdsAt(record, catalog, code);
     if (held.items === 0) continue;
     const where = { location: code };
@@ -193,23 +267,24 @@ const mountsCheck: Check = (record, catalog, out) => {
     if (held.items > limit.items) {
       out.push({ check: "location", level: "error", message: limit.items === 0 ? `${nameOf(code)} may hold no weapons or equipment; it has ${String(held.items)}.` : `${nameOf(code)} may hold ${String(limit.items)} ${limit.items === 1 ? "item" : "items"}; it has ${String(held.items)}.`, where, cite: placeCite });
     }
-    if (limit.kg !== null && limit.items > 0 && held.kg > limit.kg) out.push({ check: "location", level: "error", message: `${nameOf(code)} may hold ${kg(limit.kg)} of equipment; it has ${kg(held.kg)}.`, where, cite: placeCite });
+    if (limit.kg !== null && limit.items > 0 && held.kg > limit.kg) out.push({ check: "location", level: "error", message: `${nameOf(code)} may hold ${kg(limit.kg)} of equipment; it has ${kg(held.kg)}.`, where, cite: code === "t" ? bookCite(record, "torsoWeight", placeCite) : placeCite });
   }
 };
 
 /** The heat sinks the energy weapons need (TechManual p. 86). */
 const heatCheck: Check = (record, catalog, out) => {
   const heat = energyHeat(record, catalog);
-  if (record.heatSinks < heat) out.push({ check: "heat", level: "error", message: `The energy weapons make ${String(heat)} heat and the unit has ${String(record.heatSinks)} heat sinks; a ProtoMech needs a sink for each point.`, where: { field: "heatSinks" }, cite: TM(PROTO_PART_PAGES.heatSinks) });
-  else if (record.heatSinks > heat) out.push({ check: "heat", level: "note", message: `${String(record.heatSinks - heat)} heat ${record.heatSinks - heat === 1 ? "sink does" : "sinks do"} nothing: ${String(heat)} are needed.`, where: { field: "heatSinks" }, cite: TM(PROTO_PART_PAGES.heatSinks) });
-  if (!Number.isInteger(record.heatSinks) || record.heatSinks < 0) out.push({ check: "heat", level: "error", message: "The heat sinks must be a whole number, 0 or more.", where: { field: "heatSinks" }, cite: TM(PROTO_PART_PAGES.heatSinks) });
+  if (record.heatSinks < heat) out.push({ check: "heat", level: "error", message: `The energy weapons make ${String(heat)} heat and the unit has ${String(record.heatSinks)} heat sinks; a ProtoMech needs a sink for each point.`, where: { field: "heatSinks" }, cite: bookCite(record, "heat", TM(PROTO_PART_PAGES.heatSinks)) });
+  else if (record.heatSinks > heat) out.push({ check: "heat", level: "note", message: `${String(record.heatSinks - heat)} heat ${record.heatSinks - heat === 1 ? "sink does" : "sinks do"} nothing: ${String(heat)} are needed.`, where: { field: "heatSinks" }, cite: bookCite(record, "heat", TM(PROTO_PART_PAGES.heatSinks)) });
+  if (!Number.isInteger(record.heatSinks) || record.heatSinks < 0) out.push({ check: "heat", level: "error", message: "The heat sinks must be a whole number, 0 or more.", where: { field: "heatSinks" }, cite: bookCite(record, "heat", TM(PROTO_PART_PAGES.heatSinks)) });
 };
 
 /** Weight against the tonnage (TechManual pp. 80, 87): over is an error, under is wasted weight. */
 const weightCheck: Check = (record, catalog, out) => {
   const t = tally(record, catalog);
   const limit = record.tons * 1000;
-  if (t.total > limit) out.push({ check: "weight", level: "error", message: `The parts and equipment weigh ${kg(t.total)}, which is ${kg(t.total - limit)} over the ${kg(limit)} of a ${num(record.tons)} ton ProtoMech.`, cite: TM(80) });
+  if (t.total > limit) out.push({ check: "weight", level: "error", message: `The parts and equipment weigh ${kg(t.total)}, which is ${kg(t.total - limit)} over the ${kg(limit)} of a ${num(record.tons)} ton ProtoMech.`, cite: bookCite(record, "weight", TM(80)) });
+  else if (t.total < limit && protoBookOf(record.editionId) !== undefined) out.push({ check: "weight", level: "error", message: `${kg(limit - t.total)} of the ${kg(limit)} is not used: the book has a unit's parts weigh what the unit weighs, and builds a ProtoMech like a BattleMech.`, cite: bookCite(record, "weight", "") });
   else if (t.total < limit) out.push({ check: "weight", level: "note", message: `${kg(limit - t.total)} of the ${kg(limit)} is not used; unspent weight is wasted.`, cite: TM(87) });
   if (t.unknown.length > 0) out.push({ check: "weight", level: "warning", message: `We could not weigh: ${t.unknown.join(", ")}.` });
 };
@@ -217,6 +292,26 @@ const weightCheck: Check = (record, catalog, out) => {
 /** The parts with dates or a rules level of their own at the record's time and level: the Myomer Booster (about 3066 to 3068) and every option the unit uses (cockpit, armor type,
  * jump system, partial wing). An option we do not know is reported, not refused. */
 const partsCheck: Check = (record, _catalog, out) => {
+  const book = protoBookOf(record.editionId);
+  if (book !== undefined) {
+    // The book builds one cockpit, standard armor and jump jets, and a ProtoMech that runs at 1.5 times its Walking MP (pp. 125): the options of later books are not in it. No date or level applies.
+    const jump = jumpSystemOf(record);
+    const absent: [boolean, string, string, "engine" | "jump" | "cockpit" | "armor"][] = [
+      [record.booster, "The Myomer Booster", "booster", "engine"],
+      [record.partialWing === true, PROTO_WING.label, "partialWing", "jump"],
+      [record.jumpType !== undefined && record.jumpType !== "standard" && jump !== undefined, jump?.label ?? "", "jumpType", "jump"],
+      [record.cockpit !== undefined && record.cockpit !== "standard" && cockpitOf(record) !== undefined, cockpitOf(record)?.label ?? "", "cockpit", "cockpit"],
+      [record.armorType !== undefined && record.armorType !== "standard" && armorTypeOf(record) !== undefined, armorTypeOf(record)?.label ?? "", "armorType", "armor"],
+    ];
+    for (const [present, label, field, at] of absent) if (present) out.push({ check: "part", level: "error", message: `${label} is not in ${book.short}, which builds the one cockpit, jump jet and armor of its construction rules.`, where: { field }, cite: bookCite(record, at, "") });
+    const unknownIds: [string | undefined, boolean, string, string][] = [
+      [record.cockpit, cockpitOf(record) === undefined, "cockpit", "cockpit"],
+      [record.armorType, armorTypeOf(record) === undefined, "armor type", "armorType"],
+      [record.jumpType, jumpSystemOf(record) === undefined, "jump system", "jumpType"],
+    ];
+    for (const [id, missing, label, field] of unknownIds) if (missing) out.push({ check: "part", level: "warning", message: `This unit names a ${label} ("${String(id)}") we do not know, so its weight, cost and rules are not checked.`, where: { field } });
+    return;
+  }
   const level = levelOfRecord(record);
   const parts: { label: string; field: string; dates?: ProtoDates; level: RulesLevel }[] = [...usedOptions(record), ...(record.booster ? [{ label: "The Myomer Booster", field: "booster", dates: PROTO_DATES.booster, level: "standard" as RulesLevel }] : [])];
   for (const part of parts) {

@@ -18,7 +18,9 @@ function load(equipment: unknown[]) {
 
 describe("heavy plasma rifle (Core Rulebook printed pp. 189, 248)", () => {
   it("holds the book's figures, and Mordel's names reach the weapon and its ammunition", () => {
-    expect(catalog.byId("heavy-plasma-rifle-is")).toMatchObject({ tons: 9, slots: 3, heat: 12, damage: "12", range: [0, 4, 8, 12], type: "AI, DE, H", bvInferred: true });
+    // The Battle Value is printed (the errata's Battle Value Update), so only the price carries the inferred mark.
+    expect(catalog.byId("heavy-plasma-rifle-is")).toMatchObject({ tons: 9, slots: 3, heat: 12, damage: "12", range: [0, 4, 8, 12], type: "AI, DE, H", costInferred: true });
+    expect(catalog.byId("heavy-plasma-rifle-is")?.bvInferred).toBeUndefined();
     expect(catalog.match("Heavy Plasma Rifle", "inner-sphere")?.id).toBe("heavy-plasma-rifle-is");
     expect(catalog.byId("ammo-heavy-plasma-rifle-is")?.shotsPerTon).toBe(8);
   });
@@ -31,6 +33,20 @@ describe("heavy plasma rifle (Core Rulebook printed pp. 189, 248)", () => {
     const priced = unitCost(withRifle, catalog);
     expect(priced.unpriced).toEqual([]);
     expect(priced.lines.some((l) => l.cost === 320_000)).toBe(true);
+  });
+});
+
+describe("plasma rifle Battle Values (Core Rulebook Errata v0.1, Battle Value Update, printed p. 1)", () => {
+  const offense = (name: string, ammo: string) => {
+    const record = load([entry(1, name, "RA", 3), entry(2, ammo, "LT", 1)]);
+    const bv = battleValue(record, catalog);
+    return { weapon: bv.offensive.weapons.map((w) => w.unmodifiedBv), ammunition: bv.offensive.ammunition, unvalued: bv.unvalued.map((u) => u.name) };
+  };
+  it("values the heavy plasma rifle at 278 and a ton of its ammunition at 35", () => {
+    expect(offense("Heavy Plasma Rifle", "Heavy Plasma Rifle (Ammo 8)")).toEqual({ weapon: [278], ammunition: 35, unvalued: [] });
+  });
+  it("values the light plasma rifle at 96 and a ton of its ammunition at 12", () => {
+    expect(offense("Light Plasma Rifle", "Light Plasma Rifle (Ammo 20)")).toEqual({ weapon: [96], ammunition: 12, unvalued: [] });
   });
 });
 
