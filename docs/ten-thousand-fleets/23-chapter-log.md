@@ -7590,3 +7590,53 @@ questions all advance; the remote-work item carries. The open list remains at 44
 reading-progress prompt; its line that this is the first of four sections is recorded here. The cast annotations
 ("Panicking.", "Home.", "The shotgun is figurative.", "Looking like she's ready to hide a body.") are left with the
 dramatis personae.
+
+## Chapter 136 — Cressida Xingxi Xiao-Solaris
+
+**The Xiao estate, 18 October.** Cressida watches Cassie's homecoming on a holo-projection sunk into the circular
+sitting-room pit of the Xiao estate, with **Hataki Ashitomi-Solaris** at her right, **Raul Cardona** lounging at her
+left, Senator **Amélie Lipień** rigid past him, and **Kirste Fjellner** leaning into the image. Her parents, Prince
+**Caelum Themis Solaris** and Duchess **Xiao Kai Li**, are at Luyen's Star; Eris and Fumiyo are still out.
+
+**The faction.** Cressida's plan is to let her uncle and his children keep making mistakes, then present a broad
+coalition of the disaffected: the Montalbans and their space elevator, Ishaan Katari and his silk, anyone with a
+grievance. Lipień is on a leash over the Radecki plot; the impeachment is reaching its conclusion, and Lipień expects
+to be senior senator from Proxima if the votes hold. Kirste is the unsheathed blade, eager to fight Arc and certain
+she could take both cadets at once.
+
+**The sisters.** Eris and Fumiyo stumble in drunk at morning, reeking of alcohol, sweat and perfume. Cressida freezes
+Eris's accounts; Hataki has already done the same to Fumiyo. Eris storms off to bed, and Fumiyo is sent to a guest
+room to clean up.
+
+**The visitor.** Quan announces **Andrietta Steytler**, Regional Director of **Autenrieth-Fujita Corporation**, a
+Singularity mega-corp. Her cybernetic eyes are rings of black, silver and white, and she carries a paper envelope:
+an invitation to a mech tournament on **Shambala**, where the merged Autenrieth-Fujita and **Livingston-Baylies**
+will debut the **DF-4 Erinyes**, a fourth-generation prototype. Cressida is offered a tournament slot for any pilot
+she chooses, and Steytler hints the new machines are open to purchase negotiations. Kirste is practically bouncing.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Cressida's court** | Hataki, Raul, Lipień and Kirste at the Xiao estate; the coalition plan | `11-`; `22-` |
+| **The Radecki impeachment** | Reaching its conclusion; Lipień expects the senior Proxima seat | `11-` |
+| **The sisters** | Eris and Fumiyo drunk; accounts frozen | `22-` |
+| **The Erinyes invitation** | DF-4 fourth-generation prototype debut on Shambala; a slot for any pilot | `09-`; `22-` |
+| **Shambala** | Ch. 136 spelling of Shamballa | `11-`; `10-` |
+| **The Xiao estate** | Cressida's POV and the family suite | `11-` |
+
+**Matched already, and left alone.** Cressida (`22-`, chs 13, 25, 30); the Xiao claim (`11-`, chs 13, 77, 105); the
+Radecki impeachment (`11-`, chs 86, 105); the Erinyes and Autenrieth-Fujita (`06-`, `09-`, chs 19, 59); Shamballa
+(`11-`, chs 19, 42, 59); Fjellner and the Karelia guard (`11-`, `12-`, `22-`, chs 106, 134).
+
+**Open, filed where the docs keep them.** No whole item closes. The absent-houses item advances: Raul Cardona is in
+Cressida's camp, so at least the Cardonas are accounted for, while the Al-Jahalins, Kataris and Taiwos remain
+unexplained. The Riptide item advances: Kirste is Karelia's heir and commands the ducal guard, but Cal Madine's
+Alu'kan-carrier rule and the *Galerius* still conflict. The list remains at 44.
+
+**Not added.** The author's note (Patreon chapter 156, Lord Panda, the Discord, the mech-stat link, the Bridgerton
+recommendation), the advertisement and the reading-progress prompt; the note that this is the first Cressida POV and
+that Arc returns tomorrow is recorded here. The cast annotations ("A piece on the board.", "Has plans. Many plans.
+And minions, as well.", "Sleeps all day, parties all night.", "Still hungover.", "Saddled with a headache-inducing
+little sister.", "Butler extraordinaire. Knows where the bodies are buried.", "Would 100% marry Cressida. For
+reasons.") are left with the dramatis personae.

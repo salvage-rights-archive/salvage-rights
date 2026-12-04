@@ -101,7 +101,7 @@ its own invitations to the two cadets, **Astra Labs** hosts Cassie's thruster te
 a **Kotetsu Sonics** junior executive works the room. For the catalogue that is confirmation that a house name
 can appear as a social actor, not only as a parts label.
 
-Chapter 19 is titled **Shamballa**, and ch. 140 names it again as a coming competition — the next arc's venue.
+Chapter 19 is titled **Shamballa**; ch. 136 spells it **Shambala** in Steytler's tournament invitation, and ch. 140 names it again as a coming competition — the next arc's venue. Ch. 136 also spells **Luyten's Star** as **Luyen's Star**; the setting reference keeps the established spelling and records the variant.
 Ducal house names arrive with ch. 140 as well: **Van Itter** of Tau Ceti and **Fjellner** of Karelia, both
 of them political rather than industrial, which is the line the manufacturers note draws between houses and
 megacorps. (Ch. 136 spells the Fjellner heir 'Kirste', ch. 140 spells her 'Kirske' — the setting reference
