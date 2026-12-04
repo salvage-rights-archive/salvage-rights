@@ -55,6 +55,13 @@ describe("the platoon sheet at Level Three", () => {
     const heavy = render(<ListedInfantrySheet record={platoon("foot-rifle", {}, { options: ["heavy-armor"] })} catalog={catalog} />);
     expect(heavy.container.querySelectorAll("[data-armor-box]")).toHaveLength(28);
   });
+  it("says what heavy armor does on its sheet: two boxes a trooper, +1 to the platoon's own to-hit numbers (not to those against it), and no swarm or leg attacks (p. 39, review 9 T10)", () => {
+    const facts = listedInfantryFacts(platoon("foot-rifle", {}, { options: ["heavy-armor"] }), catalog).join(" | ");
+    expect(facts).toContain("two boxes");
+    expect(facts).toMatch(/adds 1 to the platoon's own to-hit numbers/);
+    expect(facts).not.toMatch(/against the platoon/);
+    expect(facts).toMatch(/no swarm or leg attacks/);
+  });
   it("keeps a Level Two platoon's facts as they were: no level line", () => {
     const facts = listedInfantryFacts(platoon("foot-rifle", { rulesLevel: "standard" }), catalog).join(" | ");
     expect(facts).not.toContain("Maximum Tech");

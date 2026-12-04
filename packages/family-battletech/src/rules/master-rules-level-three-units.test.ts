@@ -14,7 +14,7 @@ import { copyBattleArmorToEdition, copyInfantryToEdition } from "./listed-copy";
 import { newInfantryRecord, withDefaults as infantryWithDefaults } from "./infantry/platoon";
 import type { InfantryRecord } from "./infantry/platoon";
 import {
-  listedInfantryCost, listedSuitCost, newListedBattleArmor, newListedInfantry, optionsOffered, platoonDamage, platoonEntriesOffered, platoonEntryOf, platoonName, suitEntryOf,
+  listedInfantryBv1, listedInfantryCost, listedSuitCost, newListedBattleArmor, newListedInfantry, optionsOffered, platoonDamage, platoonEntriesOffered, platoonEntryOf, platoonName, suitEntryOf,
 } from "./listed-units";
 
 const MR = "master-rules-revised";
@@ -229,5 +229,21 @@ describe("the pages a platoon's or suit's price comes from (T41 of review 9)", (
     const squad = { ...newListedBattleArmor(MR, suit, suit.options[0]), rulesLevel: "experimental" as const, listed: { entry: suit.id, option: suit.options[0]!.id, options: ["submersible"] } };
     const found = listedSuitCost(squad, U, MASTER_RULES_REVISED_COST);
     expect([found.cite.page, found.optionCite]).toEqual([150, { book: MAXIMUM, page: 89 }]);
+  });
+});
+
+describe("a squad's share is the platoon's figure over the squads the book's platoon has (p. 93, review 9 T9)", () => {
+  const share = (id: string, techBase: "inner-sphere" | "clan" = "inner-sphere") => {
+    const record = { ...newListedInfantry(MR, entry(id), techBase, false), rulesLevel: "experimental" as const, listed: { entry: id } };
+    return listedInfantryBv1(record, U).perSquad;
+  };
+  it("divides a jump LRM platoon (87) by its 3 squads of 7, not by TechManual's 4: 29", () => {
+    expect(share("jump-lrm")).toEqual({ squads: 3, bv: 29 });
+  });
+  it("divides a foot (56) or motorized (75) one by 4: 14 and 19", () => {
+    expect([share("foot-lrm")?.bv, share("motorized-lrm")?.bv]).toEqual([14, 19]);
+  });
+  it("holds the squad count on the entry, a Clan platoon's of 25 as 5 squads of 5 (our reading of p. 61, which prints the troopers and no squads)", () => {
+    expect([entry("jump-lrm").squads, entry("foot-lrm").squads]).toEqual([{ "inner-sphere": 3, clan: 5 }, { "inner-sphere": 4, clan: 5 }]);
   });
 });

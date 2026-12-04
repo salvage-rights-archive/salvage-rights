@@ -313,6 +313,8 @@ export const BV1_LEVEL_THREE = {
     typeModifier: { "amphibious-equipment": 0.1, "dune-buggy-equipment": 0.05, "snowmobile-equipment": 0.05 } as Record<string, number>,
     jumpStem: "vehicle-jump-jets",
     hq: { stem: "mobile-hq", field: 100, mobile: 200 },
+    /** The satellite uplink a vehicle may carry (p. 59) is worth 200 to its side, once, and is no part of the vehicle's figure (p. 91). */
+    uplink: { stem: "enhanced-satellite-uplink", side: 200 },
     /** Level Three items of a vehicle that carry no rule of their own: no significant effect (p. 90). CASE II, the coolant pod and the compact and laser heat sinks are for 'Mechs alone (pp. 77, 80), so a vehicle carries none of them. */
     noEffect: ["mash-core-unit", "mash-added-theater", "drone-carrier-package", "drone-remote-equipment", "drone-sensor-equipment"],
     /** The supercharger and the VTOL jet booster, which "apply to all types of units" (pp. 90-91): the defensive movement factor takes the greatest movement with them and the speed total gains 1, as for MASC. */

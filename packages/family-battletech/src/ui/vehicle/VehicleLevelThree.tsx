@@ -23,7 +23,8 @@ const ROTORS: readonly { value: "" | "dual" | "co-axial"; label: string }[] = [
 /** The turret choices a vehicle may make here, and whether it may choose a rotor arrangement. */
 export function vehicleLevelThreeChoices(record: VehicleRecord): { turrets: (typeof TURRETS)[number][]; rotors: boolean } {
   const book = levelThreeOf(record);
-  if (book === undefined || record.omni !== undefined) return { turrets: [], rotors: false };
+  // An OmniVehicle's turrets and rotors are its chassis': offered on the base, locked on a configuration (the panel's `fixed`).
+  if (book === undefined) return { turrets: [], rotors: false };
   const ruleset = rulesetOf(record.editionId);
   const held = turretOptions(record);
   const offered = (option: string) => partOffered("option", option, record.editionId, record.rulesLevel) && reachesListed("part", `option:${option}`, ruleset, record.rulesLevel);

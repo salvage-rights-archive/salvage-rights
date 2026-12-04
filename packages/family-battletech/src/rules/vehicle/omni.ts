@@ -28,6 +28,8 @@ const tm = (page: number) => ({ book: "TechManual", page });
 export type VehicleBase = Pick<VehicleRecord, "motive" | "cruise" | "engine" | "turret" | "armor" | "heatSinks" | "mounts"> & {
   /** The turret's fixed weight (p. 108); absent where the base has no turret. */
   turretTons?: number;
+  /** The Level Three construction options (Maximum Tech pp. 65-66): turrets and rotors are the chassis', so they are fixed with the base. */
+  levelThree?: VehicleRecord["levelThree"];
 };
 
 /** Only what a pod changes: its items, and the heat sinks it adds beyond the base's (p. 104). */
@@ -65,6 +67,7 @@ function build(chassis: VehicleChassis, configuration: VehicleConfiguration | un
     notes: definedNotes(overlay.notes),
   };
   if (base.turretTons !== undefined) record.turretTons = base.turretTons;
+  if (base.levelThree !== undefined) record.levelThree = structuredClone(base.levelThree);
   if (chassis.era !== undefined) record.era = chassis.era;
   if (overlay.rulesLevel !== undefined) record.rulesLevel = overlay.rulesLevel;
   if (overlay.picture) record.picture = overlay.picture;
@@ -114,6 +117,8 @@ function applyBaseEdit(chassis: VehicleChassis, edited: VehicleRecord): VehicleC
   };
   if (edited.turretTons !== undefined && edited.turret) next.base.turretTons = edited.turretTons;
   else delete next.base.turretTons;
+  if (edited.levelThree !== undefined) next.base.levelThree = structuredClone(edited.levelThree);
+  else delete next.base.levelThree;
   writeIdentity(next, edited);
   return next;
 }
@@ -143,6 +148,7 @@ function split(record: VehicleRecord, fixedMountIds: readonly string[], newId: (
       heatSinks: structuredClone(record.heatSinks),
       mounts: record.mounts.filter((m) => fixed.has(m.id)).map(stripPod),
       ...(weight === undefined ? {} : { turretTons: weight }),
+      ...(record.levelThree === undefined ? {} : { levelThree: structuredClone(record.levelThree) }),
     },
     configurations: [prime],
     primaryId: prime.id,
@@ -255,8 +261,8 @@ const isNumber = (v: unknown): v is number => typeof v === "number" && Number.is
 /** What a vehicle tells the shared reading of a stored chassis (rules/omni-core.ts `readChassis`): its lenient record reader and the fields of its base and its configurations. */
 const READING: ChassisReading<VehicleBase, VehicleConfiguration, VehicleRecord> = {
   asRecord: (v) => withDefaults({ ...v, schema: 1, id: "" }, "") as VehicleRecord,
-  baseKeys: ["motive", "cruise", "engine", "turret", "turretTons", "armor", "heatSinks", "mounts"],
-  base: (read, stored) => ({ motive: read.motive, cruise: read.cruise, engine: read.engine, turret: read.turret, armor: read.armor, heatSinks: read.heatSinks, mounts: read.mounts, ...(isNumber(stored.turretTons) ? { turretTons: stored.turretTons } : {}) }),
+  baseKeys: ["motive", "cruise", "engine", "turret", "turretTons", "armor", "heatSinks", "mounts", "levelThree"],
+  base: (read, stored) => ({ motive: read.motive, cruise: read.cruise, engine: read.engine, turret: read.turret, armor: read.armor, heatSinks: read.heatSinks, mounts: read.mounts, ...(isNumber(stored.turretTons) ? { turretTons: stored.turretTons } : {}), ...(read.levelThree === undefined ? {} : { levelThree: read.levelThree }) }),
   configurationExtraKeys: ["heatSinks"],
   configuration: (stored, into) => {
     if (isNumber(stored.heatSinks)) into.heatSinks = stored.heatSinks;

@@ -127,3 +127,21 @@ describe("a pair of sponsons weighs a tenth of the contents of both, weapons and
     expect(checkVehicle(record, catalog).filter((f) => /same weight/.test(f.message))).toEqual([]);
   });
 });
+
+describe("the enhanced satellite uplink is carried by 'Mechs and vehicles (p. 59, review 9 T14)", () => {
+  it("is one item slot of a vehicle, offered to it, and draws no error there", () => {
+    const record = vehicle("tracked", 3, [["body", "enhanced-satellite-uplink-is"]]);
+    expect(catalog.rowFor("enhanced-satellite-uplink-is", MR)?.units).toEqual(expect.arrayContaining(["mech", "vehicle"]));
+    expect(checkVehicle(record, catalog).filter((f) => f.level === "error" && f.where?.mountId === "m0")).toEqual([]);
+  });
+  it("is counted by its side, not the vehicle, as the mobile HQ is: a note names the 200, and the figure is the bare vehicle's", () => {
+    const plain = bv(vehicle("tracked", 3));
+    const linked = bv(vehicle("tracked", 3, [["body", "enhanced-satellite-uplink-is"]]));
+    expect(linked.total).toBe(plain.total);
+    expect((linked.noBv ?? []).join(" ")).toMatch(/its side adds 200.*p\. 91/);
+  });
+  it("is a Mech's item still, and Clan technology may carry it as well", () => {
+    expect(catalog.rowFor("enhanced-satellite-uplink-clan", MR)?.units).toEqual(expect.arrayContaining(["mech", "vehicle"]));
+    expect(catalog.rowFor("variable-range-targeting-is", MR)?.units).toEqual(["mech"]);
+  });
+});

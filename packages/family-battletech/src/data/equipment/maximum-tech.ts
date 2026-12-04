@@ -13,19 +13,21 @@ const EDITION = "master-rules-revised";
 /** The targeting and tracking systems and the satellite uplink of Maximum Tech, Revised (pp. 58-59), as catalog rows of Master Rules, Revised alone: no current book prints them. Each is a row for both tech bases (the book bars neither).
  * The long-range, short-range, anti-aircraft and Multi-Trac systems take no weight or space (p. 58), the variable-range system and Multi-Trac II half a ton and a slot in the head (p. 59), and the book gives the uplink neither
  * (p. 59), which the rows read as none. The book prints no year, so the availability is a placeholder that a game without dates never reads. */
-const SYSTEMS: readonly { stem: string; name: string; page: number; tons?: number; slots?: number }[] = [
+const SYSTEMS: readonly { stem: string; name: string; page: number; tons?: number; slots?: number; vehicle?: true }[] = [
   { stem: "long-range-targeting", name: "Long-Range Targeting System", page: 59 },
   { stem: "short-range-targeting", name: "Short-Range Targeting System", page: 59 },
   { stem: "variable-range-targeting", name: "Variable-Range Targeting System", page: 59, tons: 0.5, slots: 1 },
   { stem: "anti-aircraft-targeting", name: "Anti-Aircraft Targeting System", page: 59 },
   { stem: "multi-trac", name: "Multi-Trac Targeting System", page: 59 },
   { stem: "multi-trac-ii", name: "Multi-Trac II Targeting System", page: 59, tons: 0.5, slots: 1 },
-  { stem: "enhanced-satellite-uplink", name: "Enhanced Satellite Uplink", page: 59 },
+  // The uplink is "carried by such 'Mechs and vehicles" (p. 59); the targeting systems are a 'Mech's (p. 58: a 'Mech can mount only one).
+  { stem: "enhanced-satellite-uplink", name: "Enhanced Satellite Uplink", page: 59, vehicle: true },
 ];
 export const MAXIMUM_TECH_REVISED_ROWS: EquipmentGroup[] = (["inner-sphere", "clan"] as const).flatMap((techBase) => [
   {
     defaults: { kind: "other", techBase, cite: { book: BOOK, page: 59 }, checked: "page", onlyEditions: [EDITION], units: ["mech"], availability: [{ from: 2100 }] },
-    items: SYSTEMS.map(({ stem, name, page, tons, slots }) => ({
+    items: SYSTEMS.map(({ stem, name, page, tons, slots, vehicle }) => ({
+      ...(vehicle === true ? { units: ["mech" as const, "vehicle" as const], by: { vehicle: { slots: 1 } } } : {}),
       id: `${stem}-${techBase === "clan" ? "clan" : "is"}`,
       name,
       tons: tons ?? 0,

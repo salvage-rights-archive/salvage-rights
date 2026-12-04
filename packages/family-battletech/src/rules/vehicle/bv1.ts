@@ -114,7 +114,7 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
     }
     if (ARTEMIS.ids.includes(row.id) || C3.ids.includes(row.id) || TARGETING_COMPUTER.ids.includes(row.id)) continue; // valued with the weapons they serve
     // Below Level Three these are items the book's tables print no rule for: they count nothing, and the level check names each (the unit is valued as the book's unit tables value it).
-    const threeStem = stem === L3.crew.stem || stem === L3.mastMount.stem || stem === L3.jumpStem || stem === L3.hq.stem || Object.hasOwn(L3.baseDefensive, stem) || Object.hasOwn(L3.bridge, stem) || Object.hasOwn(L3.typeModifier, stem) || L3.noEffect.includes(stem) || Object.hasOwn(L3.counted, stem);
+    const threeStem = stem === L3.crew.stem || stem === L3.mastMount.stem || stem === L3.jumpStem || stem === L3.hq.stem || stem === L3.uplink.stem || Object.hasOwn(L3.baseDefensive, stem) || Object.hasOwn(L3.bridge, stem) || Object.hasOwn(L3.typeModifier, stem) || L3.noEffect.includes(stem) || Object.hasOwn(L3.counted, stem);
     if (!levelThree && threeStem) {
       noBv.push(`${named(mount, row)} (counts nothing below Level Three, where Maximum Tech's rule for it applies: ${BV1_LEVEL_THREE.book} p. ${String(L3.page)})`);
       continue;
@@ -143,6 +143,10 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
         continue;
       }
       if (stem === L3.jumpStem) continue; // its jump MP is in the speed factor
+      if (stem === L3.uplink.stem) {
+        noBv.push(`${named(mount, row)} (no BV of its own; its side adds ${String(L3.uplink.side)}, once for the side, not in this figure, ${BV1_LEVEL_THREE.book} p. ${String(BV1_LEVEL_THREE.pages.mech)})`);
+        continue;
+      }
       if (stem === L3.hq.stem) {
         const side = mobileHqBonus(record) >= 2 ? L3.hq.mobile : L3.hq.field;
         noBv.push(`${named(mount, row)} (no BV of its own; its side adds ${String(side)}, once for the side and shared with an uplink, not in this figure, ${cite})`);
