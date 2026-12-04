@@ -29,7 +29,7 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
-import { buildsUnitType, fanMadeOpen, lendsStarLeague, listed, listedBooks, listedPage, listsOpen, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
+import { buildsUnitType, fanMadeOpen, lendsStarLeague, listed, listedBooks, listedPage, listsOpen, onlyEditionsAllow, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
 import { editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
@@ -900,7 +900,7 @@ function partsCheck({ record, catalog }: CheckInput): Finding[] {
     const where = { field };
     const cite = part.cite ?? table.cite;
     // A part only some editions print (Maximum Tech's large engines): a record of any other edition may not carry it.
-    if (part.onlyEditions !== undefined && !part.onlyEditions.includes(record.editionId)) {
+    if (part.onlyEditions !== undefined && !onlyEditionsAllow(part.onlyEditions, record.editionId)) {
       const books = part.onlyEditions.map((id) => rulesetOf(id).rules?.name ?? id).join(" or ");
       out.push(finding("parts", "error", `${part.name} ${what} is printed only in ${books}; a 'Mech under ${editionName(record.editionId)} may not carry it.`, { where, cite }));
     }

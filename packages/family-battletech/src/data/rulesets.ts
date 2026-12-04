@@ -7,12 +7,13 @@
 import { PARTS_IN_BOOK, PARTS_IN_EDITION, RULES_LEVELS, partFacts } from "./chassis";
 import type { RulesLevel } from "./chassis";
 import { ALL_EDITIONS, DEFAULT_EDITION, ERAS, SUB_ERAS } from "./editions";
-import type { EraRow } from "./editions";
+import type { Edition, EraRow } from "./editions";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
 import { MAXIMUM_TECH_REVISED_LIST, MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS } from "./equipment/maximum-tech";
 import { MASTER_RULES_REVISED_RULES } from "./master-rules";
 import type { EditionRules } from "./master-rules";
 import type { EditionUnits } from "./master-rules-units";
+import type { PageMap } from "./edition-diff";
 
 /** Which list of which book offers a row or part, at what rules level, on which printed page. */
 export interface ListedBy {
@@ -36,6 +37,10 @@ export interface Ruleset {
   game: GameId;
   /** The one edition these answers are for, where an edition of a game has its own (the older Classic editions). Absent: the game's. */
   edition?: string;
+  /** The edition this one is declared against (data/edition-diff.ts `deriveRuleset`): its rows, overlays, `onlyEditions` names and page map are read through this one. Absent: no base. */
+  base?: string;
+  /** The page map this edition was derived with, kept so a base page can be chained down the lineage (`bookPage`). */
+  pageMap?: PageMap;
   /** The game's name as screens and findings show it. */
   name: string;
   /** Era table for selectors, `setEra`, `setYear`, `eraOfYear`. */
@@ -149,6 +154,40 @@ export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOT
 /** The editions that answer for themselves, not as their game does. */
 const EDITION_RULESETS: Record<string, Ruleset> = { "master-rules-revised": MASTER_RULES_REVISED };
 
+/** The edition and each base it is declared against, newest first: `[id]` for an edition with no base, `[]` for none. */
+export function lineage(editionId: string | undefined): string[] {
+  const out: string[] = [];
+  for (let id = editionId; id !== undefined && !out.includes(id); id = rulesetOf(id).base) out.push(id);
+  return out;
+}
+
+/** Whether a list of editions a thing is limited to (`onlyEditions`) allows this edition: no list allows every edition, else the edition or one it is declared against must be named. */
+export const onlyEditionsAllow = (only: readonly string[] | undefined, editionId: string | undefined): boolean =>
+  only === undefined || lineage(editionId).some((id) => only.includes(id));
+
+/** The page a page of the oldest edition of the lineage is printed on in the book of `editionId`: each edition's page map applied from the root down. undefined where a step has no entry or the book lacks the page. */
+export function bookPage(editionId: string | undefined, rootPage: number): number | undefined {
+  let page: number | undefined = rootPage;
+  for (const id of lineage(editionId).reverse()) {
+    const map = rulesetOf(id).pageMap;
+    if (map === undefined) continue;
+    const next: number | "absent" | undefined = page === undefined ? undefined : map.map[page];
+    page = typeof next === "number" ? next : undefined;
+  }
+  return page;
+}
+
+/** Adds an edition and its ruleset for a test; returns the undo, which may be called again harmlessly. */
+export function registerEditionForTest(edition: Edition, ruleset: Ruleset): () => void {
+  ALL_EDITIONS.push(edition);
+  EDITION_RULESETS[edition.id] = ruleset;
+  return () => {
+    const at = ALL_EDITIONS.indexOf(edition);
+    if (at >= 0) ALL_EDITIONS.splice(at, 1);
+    if (EDITION_RULESETS[edition.id] === ruleset) delete EDITION_RULESETS[edition.id];
+  };
+}
+
 /** The ruleset of the game an edition belongs to; an edition id the tool does not know, or none, is Classic. */
 export function rulesetOf(editionId: string | undefined): Ruleset {
   if (editionId !== undefined && Object.hasOwn(EDITION_RULESETS, editionId)) return EDITION_RULESETS[editionId] ?? CLASSIC;
@@ -195,7 +234,7 @@ export const listedLevel = (kind: "equipment" | "part", key: string, ruleset: Ru
  * Every place that offers or accepts catalog rows asks this, not `rowListed` alone. */
 export const rowOffered = (row: { id: string; onlyEditions?: readonly string[]; rulesLevel?: RulesLevel }, editionId: string | undefined, level?: RulesLevel): boolean => {
   const ruleset = rulesetOf(editionId);
-  return (rowListed(row.id, ruleset) || listsOpen(ruleset, level) || fanMadeOpen(row.rulesLevel, ruleset, level)) && (row.onlyEditions === undefined || (editionId !== undefined && row.onlyEditions.includes(editionId)));
+  return (rowListed(row.id, ruleset) || listsOpen(ruleset, level) || fanMadeOpen(row.rulesLevel, ruleset, level)) && onlyEditionsAllow(row.onlyEditions, editionId);
 };
 
 /** Whether a Clan 'Mech takes Star League Inner Sphere technology as its own: yes, unless the edition's book keeps each base to its own equipment (Master Rules, Revised p. 115). */
@@ -273,7 +312,7 @@ export function techBaseOffered(ruleset: Ruleset, techBase: string, level?: Rule
 export const partOffered = (kind: string, key: string, editionId: string | undefined, level?: RulesLevel): boolean => {
   const ruleset = rulesetOf(editionId);
   const only = partFacts(kind, key)?.onlyEditions;
-  return (partListed(kind, key, ruleset) || listsOpen(ruleset, level)) && (only === undefined || (editionId !== undefined && only.includes(editionId)));
+  return (partListed(kind, key, ruleset) || listsOpen(ruleset, level)) && onlyEditionsAllow(only, editionId);
 };
 
 /** Whether a row may be offered in the game to a unit at `level`: it is on the game's list, or the lists are open at that level. */
