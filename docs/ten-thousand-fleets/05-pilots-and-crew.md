@@ -20,6 +20,11 @@ The academy's own assessment sheet is the model for the numbers behind those rat
 **Strength** as percentiles, **G-Force Tolerance (Head to Toe)** in g, then **Genetic Modifications** and
 **Qualifications** in plain text. Percentiles are of the cadet cohort, not of humanity.
 
+**External note (Discord, 18 August 2026):** the author's working rule for imperial call signs is the USAF
+pattern — after mission qualification and three months at the first duty assignment. He has not fixed whether
+the serial will use them, because the cast already carries too many identifiers; this is a design note, not a
+chapter statement.
+
 The optional role-playing layer adds **skills** and **edges** on top. It never replaces the base figures, so a table
 that ignores the RPG and a table that uses it read the same Gunnery and Piloting numbers off the same sheet.
 
@@ -72,6 +77,9 @@ may put a captured pilot in the wrong cockpit, and the table should be able to w
 ## 3. Psychics and cybernetics
 
 These are mutually exclusive, because the setting's psychics do not take AI cybernetics.
+
+**External note (Discord, 3 July 2026):** the author says "only C'rise gets newtype visions!" — a limit on
+the psychic plot, not a general pilot power.
 
 - **A psychic** has **one power per game**, chosen from the power list. A power is a table action with a stated
   effect, not a points buy. Provisional powers: Telekinesis, Foresight, Mindlink.

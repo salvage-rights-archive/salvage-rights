@@ -153,15 +153,16 @@ mechanism that blinds an AI to classified material can be used on it without war
 | --- | --- | --- |
 | Iceni | Arcturus "Arc" Sandhurst | 20 |
 | Lyra | Cassie (Cascada Vega Sabran-Solaris) | 21 |
-| Amarok | Commandant Amelia Raab Marlowe | 101 |
+| Amarok | Commandant Amelia Raab Marlowe; ch. 128 has it in the Revenant Wolf as she kills the cornibus and is dropped by the scream | 101, 128 |
 | Aegis | Jessica Morrow, Imperial Guard and first named on the page in ch. 81, where Cassie hears it as Aegis records the Radecki meeting at Jessica's command — two copies of the conversation, one per AI Ch. 98 gives it a working voice beside her: it supplies the fact she has forgotten ("That is correct", "covering for Jessica's lapse in memory"), predicts her principal ("Cassie is going to hate you for this answer"), and argues the detail should have been issued better kit — "every member of this detail would have been given neural lace and an artificial intelligence before we even got to the system" — with the promise to Clarke that she will have "someone to talk to when Clarke gets through Hard Burn". Ch. 121 is Aegis in the armour: it runs diagnostics on the **Aachen Bionics v5.3** exosuit (battery at ninety-nine percent), is hooked into Jessica's flechette pistol and can adjust the force of her powered systems, and calculates that it could jump her onto a single-storey roof without breaking bones. It also asks why she has not found a way to get rid of Doctor Emonstone too, and Jessica's private answer is that Isla has no security until she and Orion are married.| 81, 121, 98 |
 | Egeria | Ogden Autenrieth-Fujita the Second | 19 |
 | Skuld | The academy (Fleet-built, third and youngest training AI; siblings at Luna and Morena) Ch. 94 has Kievit Red Crest refused permission to hook Skuld into a study room's holoprojectors for extra games — "Artificial Intelligences like Skuld aren't a toy, Red Crest" — in Professor DeVault's voice Ch. 106 is her running the Karelian brief: a grey-white world floating above her cupped hands, and a grin that "looked practically sadistic" once the cadets learn they are each getting a platoon. | 54, 94, 106 |
 | Praetorian | Fletcher Radecki | 77 |
-| Whisper | Rain — reads her the adoption paperwork over her own ocular nerve, offering summary or detail, and is the calm voice through the panic: "It's a trauma response. Don't let yourself spiral. Just breathe." | 89 |
+| Whisper | Rain — reads her the adoption paperwork over her own ocular nerve, offering summary or detail, and is the calm voice through the panic: "It's a trauma response. Don't let yourself spiral. Just breathe." Ch. 128 has Whisper with her in the summit fight against a Tyro. | 89, 128 |
 | Lizzie | Vee Nightjar — named only as the AI that sends the notes, "I'm having Lizzie send notes to both Marlowe and Libby" (ch. 101), which is the first indication that Vee has a named AI of her own beside Rain's Whisper and Cassie's Lyra | 101 |
 | Talon | Kievit Red Crest Ch. 99 is the first chapter to name it, and gives it the sensor work: the 'Mechs' optical sensors "combined with the data-processing abilities of Iceni, Lyra, and Talon - Kievit's artificial intelligence" turn a blazed trail into painted lines on the map. | 135, 99 |
 | Mafui'e | Ana Va'ai, "his cadet" — a male voice on the sim channel, who asks for simple terrain because she still has trouble over rough ground | 62 |
+| Ọya | Abioye Taiwo — steadies his one-legged Outrider after the cornibus tears a leg off in ch. 128 | 128 |
 | Sync | Christina Fortin | 66 |
 | Juno | The AI that knows where Jessica Morrow is: Lyra asks, and tells Cassie that "Juno informs me that Jessica is close enough to intervene". Whether Juno is Jessica's own AI or a second Imperial Guard system beside **Aegis** (ch. 121) is not stated | 38 |
 
@@ -181,6 +182,10 @@ That is why Ward 1 exists: he asks for subjects who can be trained, with high re
 ability to learn quickly, and "the less their memories are intact, the better" — which is also the less the Imperium can
 use against Autenrieth-Fujita. For a game it is the cleanest statement of what a mech AI's autonomy costs somebody: not
 a licence fee, but people with their names deleted.
+
+**External note (Discord, 26 June and 9 September 2026):** the author's Singularity design includes combat
+cybernetics and an AI that can "take over a security guard's body and pilot it after they lost consciousness".
+The Imperium's own rule — an AI rides with a human — is unaffected; this is the Singularity's darker version.
 
 ## 7. Legal and social standing
 

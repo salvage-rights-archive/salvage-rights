@@ -48,6 +48,9 @@ Bird-descended, not mammalian, and the story is precise about what that changes:
 - **Water.** Toreans swim badly and hate it. Wet feathers are miserable, and a people raised on ark-ships would not
   spend drinking water thrashing in it (ch. 15, 131).
 - **Blushing.** They can blush, visibly (ch. 47).
+- **External note (Discord, 28 August 2026):** the author says Toreans have a cloaca and that males have penises,
+  "like some species of duck", possibly from progenitor DNA manipulation. This is his design note, not chapter
+  text; the body section otherwise keeps only what the serial shows.
 
 ## 3. Voice, language and names
 

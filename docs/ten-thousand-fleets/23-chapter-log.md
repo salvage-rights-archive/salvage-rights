@@ -7004,3 +7004,79 @@ advertisement, the page furniture, and the dramatis personae's annotations — "
 program, at the beginning of this chapter. Appears this chapter on the comms! AI: Iceni", "Not doing so hot at the
 end, here. AI: Lyra", "Her mech doesn't have a broken leg :) AI: Amarok", "Does not, at a fundamental level, grok what
 it means to be a mech pilot.", "Has not actually met Cassie yet."
+
+## Chapter 128 — A Symphony of Screams
+
+10 October 2848, Mount Tlāloqueh, the same assault from six points of view. It opens with Commandant Marlowe on the summit: she kills the cornibus, and then a psychic scream drops
+every 'Mech in the cordon; it ends with C'rise standing her Pulsar back up. Chs 125, 127 and 128 all head
+the day 10 October 2848; ch. 126 heads its morning 11 October, and both readings stand.
+
+**Marlowe and the cornibus.** Amelia Raab reaches the summit in time to see the cornibus take Abioye Taiwo's
+Outrider by the leg, lift the forty-ton machine off the ground and shake the leg off. She kills it the way the
+chapter opens: a shoulder tackle, the Revenant Wolf's claws into its guts and seven or eight metres of intestine
+pulled out, then a plasma blade through the side of its skull. The chapter says everything she had kept
+locked up since she said 'I do' to Catalina was back. Then a blade of glass goes through her eyes and into
+her brain, a thousand voices rise, and the Revenant Wolf falls.
+
+**Rain.** She feels C'rise's panic as she falls and chooses not to burn her fuel to catch her, because both machines
+would go down instead of one. The chapter gives the reason in her childhood: a mother who said she loved her and
+locked her in a closet, men at night, no father, no real food. She fires her CO-5, waits for Karisa to flank, and
+takes a Tyro with both ultrasonic claws — the right through its head, the left through its torso — before the
+screams drive her hands to her ears and the Outrider crashes.
+
+**Abioye.** The cornibus throws his Outrider off the summit; it slides fifty metres down and stops against a ridge.
+He bites his tongue, gets the machine up on its one leg and its thrusters, calls on Ọya to keep it straight, and
+lines up on Vogel's machine — then the scream takes him.
+
+**Vijay and Charlotte.** The two slow Janissaries are the last up the mountain. Vijay sees an Outrider tumble past,
+orders Charlotte onto the Tyros, and takes Vogel's machine himself. His four light lasers curve away from it; he
+raises the five-ton war club, glimpses Vogel punching buttons at the machinery, and the scream drops him before the blow lands. Charlotte
+is in the second Janissary with her plasma accelerator.
+
+**Ana.** She watches from a nameless peak a thousand metres below the summit, her Culverin anchored in granite.
+Every one of the seven 'Mechs that ran up the mountain collapses at once; the two stolen Tyros lever themselves
+upright. Ana puts her reticle over a Tyro's centre torso, directly over the cockpit, and fires. The chapter ends
+before the shot lands.
+
+**C'rise.** She hits the ground hard after a thruster is shot off, stops against a granite ridge, and feels the
+"million mines screaming out at once". Most LeShaii would be crushed, she thinks; her father could not have stood
+up to it. She is Shaii'eth, she has carried her people's future since she was old enough to remember, and she
+pushes back against the cold, dark, hateful mind. Then she stands her Pulsar up.
+
+The chapter also says the alien menace "had already killed Nara Seung", and it calls the cordon "all seven mechs"
+and "every one of the seven mechs" even as the camp description in ch. 127 says eight; both readings remain.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Six points of view** | Marlowe, Rain, Abioye, Vijay, Ana and C'rise | `23-` |
+| **Marlowe kills the cornibus** | Shoulder tackle, claws, plasma blade through the skull | `13-`; `07-`; `22-` |
+| **Rain's fight** | CO-5, ultrasonic claws, a Tyro's head and torso, the scream | `07-`; `22-` |
+| **Abioye's fall** | Leg torn off, forty-ton machine thrown fifty metres, one-legged thruster hop, Ọya | `19-`; `22-` |
+| **Vijay and Charlotte** | Two slow Janissaries, war club raised, lasers bent away, scream | `07-`; `22-`; `12-` |
+| **Ana's shot** | Reticle over a Tyro's cockpit, trigger squeezed, result unseen | `22-`; `12-` |
+| **C'rise stands** | Shaii'eth, the million-mind scream, the Pulsar back up | `22-`; `11-` |
+| **Seung's death** | "had already killed Nara Seung" | `11-`; `22-` |
+| **The seven-mech count** | "all seven mechs" and "every one of the seven mechs" | `12-` §8 |
+| **Amarok, Whisper and Ọya** | Named AIs in the summit fight | `19-` |
+
+**Matched already, and left alone.** The Revenant Wolf's claws and plasma blades (`07-` §2, chs 80, 101, 112);
+Rain's Outrider and ultrasonic claws (`07-` §2, `12-` §7, ch. 117); the Janissary's five-ton war club (`07-` §2,
+ch. 125); the Culverin's railgun and its spotter limit (`07-` §2, ch. 105); the Pulsar's fifty tonnes (`12-` §7);
+Abioye's Outrider and Ọya (`19-`, ch. 121); Marlowe's full name and Catalina (`22-`, ch. 80); Charlotte Sixkiller's
+Janissary (`12-` §3, ch. 125); the Tyro's thirty-five tons (`12-` §7).
+
+**Open, filed where the docs keep them.** Did Ana's shot hit the Tyro, and does it kill the pilot (`11-` §10, new)?
+What happened to Marlowe, Rain, Abioye, Vijay and Charlotte after the scream, and does C'rise's pushback break the
+attack (`11-` §10, new)? Whether Milla and Lucy were in control and whether either was taken alive (`11-` §10,
+carried). What the scream was and whether it was the alien mind (`11-` §10, carried). Whether the cordon had eight
+'Mechs or seven, and who the third Outrider was (`12-` §8, carried). The full extent of Jessica Morrow's and Chief
+Jastrow's injuries (`11-` §10, carried).
+
+**Not added.** The author's note (chapter 148 on Patreon, the twenty-chapter lead, the Discord, the mech-stat link,
+the note that he rewrote the drop-pod sequence, and the pleasure of writing the quick cuts), the advertisement, and
+the dramatis personae's annotations — "Having a bit of a William Munny moment here, until she gets dropped. AI:
+Amarok", "Does not have pleasant childhood memories. At all. AI: Whisper", "Not having the best day. AI: Oya",
+"Just out of range.", "Making a big boom.", "100% was about to smush a human with that club.", "Having a big damn
+hero moment."

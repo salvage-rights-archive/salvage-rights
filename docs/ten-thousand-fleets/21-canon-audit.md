@@ -6347,3 +6347,167 @@ does not agree with itself.
 41. Whether **Milla** and **Lucy** were taken alive on Mount Tlāloqueh — `11-` §10 (new).
 
 42. Whether the cordon on Mount Tlāloqueh had **eight 'Mechs** or **seven**, and who the third Outrider was — `12-` §8 (new).
+
+## 104. Chapter 128 (A Symphony of Screams), checked
+
+**What the chapter adds.** The same summit fight from six points of view: Marlowe kills the cornibus and is dropped
+by the scream, Rain tears a Tyro apart with her claws, Abioye loses an Outrider leg and gets the machine airborne
+again, Vijay's war club never lands, Ana fires on a Tyro cockpit, and C'rise survives the crash and stands her Pulsar
+back up. It confirms Nara Seung's death, repeats the seven-'Mech count, and leaves the battle unfinished.
+
+**Where each claim sits.**
+
+1. **The six points of view** (`23-`). Marlowe, Rain, Abioye, Vijay, Ana and C'rise, in that order.
+
+2. **Marlowe and the cornibus** (`13-`; `07-`; `22-`). The forty-ton Outrider lifted by the leg, the claws and
+   intestines, the plasma blade through the skull, and the scream that drops the Revenant Wolf.
+
+3. **Rain's fight** (`07-`; `22-`). Her CO-5, Karisa's flank, both ultrasonic claws through a Tyro, and the
+   childhood the chapter gives as her reason for not burning fuel after C'rise.
+
+4. **Abioye's fall** (`19-`; `22-`). The leg torn off, the fifty-metre tumble, the one-legged thruster hop, Ọya, and
+   the scream.
+
+5. **Vijay and Charlotte** (`07-`; `22-`; `12-`). The two slow Janissaries, the four light lasers curving away, the
+   five-ton club raised, and the scream.
+
+6. **Ana's shot** (`22-`; `12-`). The nameless peak a thousand metres below the summit, the seven machines down, the
+   two Tyros up, the reticle on a cockpit and the trigger squeezed.
+
+7. **C'rise stands** (`22-`; `11-`). The crash, the million-mind scream, Shaii'eth, and the Pulsar standing.
+
+8. **Seung's death** (`11-`; `22-`). The line that the menace "had already killed Nara Seung".
+
+9. **The seven-'Mech count** (`12-` §8). "all seven mechs" and "every one of the seven mechs" against ch. 127's
+   camp description of eight.
+
+10. **The named AIs** (`19-`). Amarok with Marlowe, Whisper with Rain, and Ọya with Abioye.
+
+**What the sweep checked and corrected.**
+
+1. **C'rise's survival was open in §103 and is answered.** Ch. 128 has her stand her Pulsar up; the open item is
+   removed and the setting bullet records the answer.
+
+2. **Nara Seung's death is confirmed.** Ch. 128 says the menace "had already killed Nara Seung". The ch. 121 survival
+   bullet now gives her as dead, and the cast row gains the chapter.
+
+3. **The seven-vs-eight split is advanced, not resolved.** Ch. 128 uses seven for the machines on the move while
+   ch. 127's camp still says eight; `12-` §8 records both, and the third Outrider remains unnamed.
+
+4. **Abioye's row had no ch. 128.** The leg loss, the fifty-metre fall, the one-legged thruster hop and Ọya are now
+   in `22-`, and Ọya is added to the named-AI table in `19-`.
+
+5. **Rain's row had no ch. 128.** The combined Pika/Rain/Vee row now carries the CO-5, the claws, the scream and the
+   childhood detail; Whisper's AI row gains the chapter.
+
+6. **Charlotte Sixkiller's row had no ch. 128.** She is now in the second Janissary with Vijay, swinging her plasma
+   accelerator onto the Tyros.
+
+7. **Marlowe's row had no ch. 128.** The cornibus kill and the scream are appended, and the chapter's "Ameila
+   Marlowe" typo is recorded rather than adopted.
+
+8. **The war-club and plasma-blade rows had 128 in their chapter cells without the chapter's use.** Vijay's raised
+   club and Marlowe's blade through the cornibus skull are now in `07-` §2.
+
+9. **The cornibus row had no ch. 128.** The summit animal's death is appended to `13-`.
+
+10. **The entity bullet had no ch. 128.** The six-mind attack, the "cold, dark, hateful mind" and C'rise's pushback
+    are appended to `06-` §3.
+
+11. **The Discord author notes are now in the materials.** `canon-intake.md` records the concrete notes with dates
+    and provenance, and the substantive notes are wired inline across `05-`, `06-`, `07-`, `11-`, `12-`, `13-`,
+    `19-`, `22-` and `species/torean.md`. They are marked as Discord commentary, not chapter text.
+
+12. **The audit's carried list is 44 items.** Section 103's list is carried except C'rise's survival, which is
+    removed as answered, and three questions are added: whether Ana's shot lands, what happened to the five dropped
+    pilots, and whether C'rise's pushback breaks the attack.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10 (carried, advanced).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (carried).
+
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
+
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
+
+27. Whether Lynn Clarke becomes Cassie's fourth — `12-` §8 (carried from §96).
+
+28. The full extent of Jessica Morrow's and Chief Jastrow's injuries — ch. 128 confirms Doctor Seung was killed, Jessica is in hospital and Jastrow has lost an arm — `11-` §10 (carried, advanced).
+
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
+
+30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 128 has Vijay's lasers bend away from Vogel's machine, confirming the effect but not the attacker — `11-` §10 (carried, advanced).
+
+31. The callsigns of Badger Two and Three — `12-` §8 (carried).
+
+32. Whether a Kestrel can hold atmosphere long enough to be useful — Vee's 260 km/h floor against Natalie's five minutes — `07-` §9 (carried).
+
+33. Who Vogel is trying to contact from the mountain, and whether there is a dissident cell or infiltrators on Vidako — `11-` §10 (carried).
+
+34. What the transmitter on Mount Tlāloqueh is for, and why it draws more power than reaching a ship in orbit needs, with a grav-truck generator hooked into it — `11-` §10 (carried).
+
+35. What Commandant Marlowe's plan for the alien mind is — `11-` §10 (carried).
+
+36. Whether the cornibus on Mount Tlāloqueh is being controlled, and by what — ch. 128 has Marlowe kill it; no controller is shown — `11-` §10 (carried).
+
+37. What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and whether the two cadets can be saved — `11-` §10 (carried).
+
+38. Whether Amity Vogel is directing the work of her own will, and who or what she expects the transmitter to reach — `11-` §10 (carried).
+
+39. Whether C'rise's pushback breaks the psychic attack — ch. 128 ends with her Pulsar standing, and the other machines still down — `11-` §10 (new).
+
+40. Whether the chorus of screams was the alien mind, and whether Milla Cieszyński and Lucy Dwyer were in control of themselves — ch. 128 calls it a "cold, dark, hateful mind" but does not identify it — `11-` §10 (carried, advanced).
+
+41. Whether Milla and Lucy were taken alive on Mount Tlāloqueh — ch. 128 ends with the two Tyros upright and Ana firing — `11-` §10 (carried, advanced).
+
+42. Whether the cordon on Mount Tlāloqueh had eight 'Mechs or seven, and who the third Outrider was — ch. 128 repeats seven for the machines on the move; ch. 127's camp description still says eight — `12-` §8 (carried, advanced).
+
+43. Did Ana Va'ai's railgun shot hit the Tyro, and does it kill the pilot? Her reticle is over the centre torso and the chapter ends on the trigger — `11-` §10 (new).
+
+44. What happened to Marlowe, Rain, Abioye Taiwo, Vijay Iyer and Charlotte Sixkiller after the scream dropped their machines — `11-` §10 (new).
