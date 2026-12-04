@@ -42,6 +42,15 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: Boolean(process.env["CI"]),
   reporter: "list",
+  use: {
+    // Without these a missing element is waited for until the test's own limit (up to 4 minutes), with no word on what was missing.
+    // A click, fill or check that finds nothing now fails in 30 seconds naming the locator, and a page that does not load in 60.
+    actionTimeout: 30_000,
+    navigationTimeout: 60_000,
+    // Kept for a failure only (and never on a retry-less pass), so the next flaky run leaves its own evidence.
+    trace: "retain-on-failure",
+    screenshot: "only-on-failure",
+  },
   projects: [
     { name: "chromium", use: { ...devices["Desktop Chrome"] } },
     // One retry: Firefox now and then crashes its page ("Page crashed") during an axe scan of the editor when all
