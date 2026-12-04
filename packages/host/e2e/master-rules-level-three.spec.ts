@@ -166,7 +166,7 @@ test("build a Level Three LRM platoon with ECM suits; see its figures with Maxim
   await expect(figures).toContainText("Cost 1,400,000 C-bills (Maximum Tech, Revised, p. 88)");
   await expect(figures).toContainText("BV1 56 (Maximum Tech, Revised, p. 93)");
   await page.getByLabel(/^ECM suits/).check();
-  await expect(figures).toContainText("Cost 2,800,000 C-bills (Maximum Tech, Revised, p. 89)");
+  await expect(figures).toContainText("Cost 2,800,000 C-bills (Maximum Tech, Revised, pp. 88, 89)");
   await expect(figures).toContainText("BV1 57 (Maximum Tech, Revised, p. 93)");
   await page.getByRole("button", { name: "Save", exact: true }).click();
   await expect(page.getByText("Saved.")).toBeVisible();
