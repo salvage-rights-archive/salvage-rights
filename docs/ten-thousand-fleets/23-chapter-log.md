@@ -5836,3 +5836,103 @@ annotations — "Like all young officers, is occasionally visited by the good id
 waves! What could go wrong?", "Quietly has found a source for R&D summaries", "May have memorized ship blueprints.
 Allegedly.", "Showed up for a Star Trek casting session and ended up here instead.", "Telling embarrassing stories about
 her cousin", "Still has half a mind to evacuate Cassie", "Now has to share her infirmary", "Suitably embarrassed."
+
+## Chapter 117 — Into the Black
+
+1 October 2848, Academy Hill on Vidako, and then the roof of Tycho Hall and the tarmac. The last week of September
+emptied the campus: **Kievit Red Crest** had gone to Pinnacle Station, **Sophie Aorangi** had taken a squad of Arc's
+contemporaries — Zoya Al-Hamra, Ryan McCarthy, Charlotte Sixkiller among them — out on an extended patrol, and the
+mole rats in the infirmary had done the rest, now that **Doctor Beckford** and **Isla Emonstone** had arrived to take the
+quarantine off Doctor Seung's staff. No marching columns, no obstacle courses; the ranges kept only a handful of
+upperclassmen chasing badges.
+
+**The season.** The mech ranges and hangars made up for it. Third-class testing ran long enough that every day one of
+Arc's classmates went out the south gate and down the access road through San Teodoro's outskirts — an Outrider, a
+Janissary, "most rarely a Culverin" — and the best of the younger years were qualifying for Tyros at the same time.
+Four pilots hunt each test, the weapons are all in training mode — "dummy missiles, powered down lasers, and
+paint-shells loaded into the autocannons" — and damage happens anyway. Two runs stand out. **Ana Va'ai**, who took
+Cassie's advice and found a Culverin to her liking, fired twenty-seven dummy MIRVs that split into four for **one
+hundred and eight impacts** on a rock-formation waypoint, set off a miniature avalanche, and made Libby bring a second
+squad out to dig the hunters free; she had swapped the heavy missiles for twice as many short-range, half-weight ones,
+and she is now the pilot of **Culverin unit three sixty-six**. **Rain** used her Outrider's adaptive camouflage to
+counter-ambush her hunters and tore the head off a Janissary with her Kotetsu claws "before the computers had scored an
+elimination", then ran her battery down on a second hit-and-run and came home carrying the head.
+
+**The brief.** On the first of October Libby ended the sim ten minutes early and took the second years up on the
+catwalk. The gist always gets out — "after the first dozen or so cadets, someone always talks" — and the academy
+rotates through **half a dozen testing sites**, revealing the day's only that morning, so planning is pointless.
+**Teagan Culligan** asked whether it was fair that a scout mech should face a Culverin; Libby's answer was that "the
+battlefield is not fair", and his proof was a hive: the swarm lost "an entire outlying hive on Bian last month, because
+all their soldiers went crazy and started committing suicide", a psychic nightmare "born out of the collective trauma of
+LeShaii fleeing the advancing horde" that broke with "about as much devastation - and as much subtlety - as a nuclear
+warhead". It had only just reached Vidako, and it is part of why LeShaii refugees are being split across the imperium
+rather than camped together. C'rise did not look pleased; Arc could not read her. Libby's other order was a privilege:
+anyone already qualified for a line mech may volunteer for the hunter squads for the rest of the tests, under an
+upperclassman, for the same merits.
+
+**The split.** Prospective Kestrel and Leviathan pilots stayed behind — a dozen of them, Arc, Pika, Vee and C'rise
+among them, with Cal, Sloane and John Rixey. Pinnacle Station, Sunday evening, the whole week, tech crews included,
+under **Lieutenant Goddard**, with classwork still owed; a Saker to the spaceport at **twenty-hundred sharp**, or
+Libby will have their asses in a sling. C'rise's Pulsar ships into orbit over the weekend. On the path afterwards Vee
+was triumphant — "An entire year stuck on the ground in stompy, poundy mechs" — and Pika admitted he still wondered
+about a Culverin and then a Riptide; **Cal** answered that "the only carriers that pack a Riptide are under Alu'kan
+captains", and Arc asked who would watch his back two klicks under an ocean. Then a Pronghorn stopped beside them:
+**Rear Admiral Townshend**, who knew Madine, hoped Arc was keeping his nose clean, and wanted C'rise — "by default, our
+resident expert on all things telepathic" — in the room while he and Marlowe went over the plan to pull **gravitic
+sensors off the Honor**. Arc sent her a thought and hoped it carried.
+
+**The roof.** That evening Cassie took blankets and pillows up onto Tycho Hall to watch the last light on Vidako's two
+suns. Sloane was going up after all — daily checkups, and if she were going to be infected it would have happened by
+now — though Beckford could still say no. Cassie had asked C'rise about the sensor plan and been told she could not
+say. The princess hat would get her briefed and cost her the chain of command. And no, she could not take command in an
+emergency the way a duke can: "Explicitly not. That was deliberate. No one wanted a random prince trying to go over a
+duke's head." Arc's worry was orbit while she was on the ground; hers was that she has an imperial detail of which one
+guard can pilot, and "the best damned mech on the planet". "Probably second best," Arc said — Marlowe's Revenant Wolf,
+and Marlowe "beat you out in the jungle". Cassie's answer was thirty years of experience; Arc's was that she is not
+"much over forty". She threatened to withdraw "something nice", he apologised, and the chapter leaves them there.
+
+**The departure.** Sunday evening, one last meal, the suitcase dragged to the south end of Academy Hill, and the Saker
+sitting on the tarmac with its rotors turning. Vee, Pika, C'rise, Natalie and the tech crew, Cal, Sloane, John, and the
+techs who would spend the week learning Kestrels and Leviathans. Luggage in the safety netting, harnesses buckled, and
+Arc looked up at the elevator lights stretching from the spaceport off San Teodoro's coast to Pinnacle Station.
+"Here I come," he promised Phoebe, and the hatch closed.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The testing season** | Six sites, four hunters, morning-of reveal, training loads | `12-` §6 |
+| **Hunter volunteers** | Qualified cadets may join the hunter squads for merits | `12-` §3 |
+| **The hive on Bian** | A psychic nightmare destroyed an outlying hive | `06-` §2, `11-` §1, `species/leshii.md` |
+| **The refugee policy** | Dispersal across the imperium, not camps | `species/leshii.md` |
+| **In Loco Imperatoris** | A prince may not supersede a duke, deliberately | `11-` §4 |
+| **The Pinnacle week** | Goddard, tech crews, twenty-hundred Saker | `12-` §6, `11-` §3, `22-` |
+| **The Honor's sensors** | Marlowe's plan, and C'rise as the telepathy expert | `12-` §4 |
+| **Ana Va'ai's volley** | Twenty-seven MIRVs, one hundred and eight impacts | `07-` §2, `22-` |
+| **Culverin unit 366** | A unit number without a rule | `12-` §8 |
+| **Rain's decapitation** | Claws before the computers scored it | `07-` §2, `22-` |
+| **Riptides and Alu'kan carriers** | Cal's rule of thumb | `06-` §8 |
+| **Marlowe's win** | "She beat you out in the jungle" | `12-` §6 |
+| **Marlowe's age** | Arc's guess, "not much over forty" | `22-` |
+
+**Matched already, and left alone.** The infirmary and the mole rats (`11-` §3, chs 111–112); Beckford and Isla
+Emonstone's quarantine work (`11-`, ch. 115); the south gate and the testing course (`12-` §6, chs 37, 76, 108);
+the Culverin as Ana Va'ai's fire-support machine (`22-`, chs 62, 107); Kotetsu claws as an Outrider aftermarket fit
+(`07-` §2, `09-`); the space elevator and Pinnacle Station (`11-` §3, chs 1, 85, 92); the Honorius as the
+first class's ship (`12-` §4); Marlowe's Revenant Wolf (`07-` §2, chs 80, 112); Libby's qualification
+machinery (`12-` §6, chs 58, 108).
+
+**Open, filed where the docs keep them.** Who the Jendai are (`11-` §10, carried). What the fourth mind was
+(`11-` §10, carried). What became of Brantly (`11-` §10, carried). What Milla caught (`11-` §10, carried).
+Whether Britta Lange is a spy (`11-` §10, carried). What the psychic event on Bian actually did (`11-` §10, new).
+How many hunters there were, now with ch. 117's four-per-test against ch. 108's five (`12-` §8, carried). How unit
+numbers are assigned, now with Culverin 366 (`12-` §8, carried). Whose navy fields the Riptide, now with Cal's
+Alu'kan-carrier rule against the *Galerius* (`06-` §8, carried).
+
+**Not added.** The author's note (the welcome to Talberts, Justin Mojica and Rintu DUGUID, Patreon at chapter 136, the
+Discord, the mech-stat link, and the warship-art note), the advertisement for *Find Me a Loyal Husband*, the page
+furniture, and the dramatis personae's annotations — "Like all young officers, is occasionally visited by the good idea
+fairy. AI: Iceni", "\"Something nice\" was not safe for royal road. or work. AI: Lyra", "\"Get in the car, kid.\"",
+"...and also which ships carry which mechs... dude's a walking Jane's guide.", "Being physically affectionate, in his
+own way.", "\"Life isn't fair!\" could be his motto.", "Still having mech doubts.", "Dodging vehicles.", "Ready to
+fly."

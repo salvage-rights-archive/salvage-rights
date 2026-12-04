@@ -51,6 +51,8 @@ front of them, and calls feeding bodies in "just going to get us a lot of dead m
 Ch. 94 shows the same shortage from the other end: this year's fourth years are held at the academy "until
 after winter break", so the campus is packed with cadets the fleet cannot use yet.
 
+**The hive on Bian, September 2848 (ch. 117).** Libby's answer to a cadet who calls the qualification tests unfair is a hive the swarm lost "last month": "all their soldiers went crazy and started committing suicide". Arc's understanding, from the news that had only just reached Vidako, is that it was "some kind of psychic nightmare, born out of the collective trauma of LeShaii fleeing the advancing horde", which broke on the arachnids "with about as much devastation - and as much subtlety - as a nuclear warhead", and that it is "part of the reason LeShaii refugees were being broken up across the imperium, rather than concentrated in one place". It is the first Na'xir defeat in the sweep credited to a psychic weapon rather than to fleet action, and Libby uses it to make the point that the battlefield is not fair.
+
 **What they are is never stated.** The cadets guess at the biology and nothing corrects the guess: ch. 106 has
 Cassie ask whether the Na'xir "even migrate", on her own description of them as "some kind of reptile, aren't
 they - not birds?", set against Arc's joke about "dozens of those things marching through the jungle in
@@ -408,7 +410,10 @@ must be recorded and carried back).
    removed, and nothing says whether it is Imperium, Singularity, pirate or alien. **Partly answered** in ch. 106:
    there a Riptide is one of the four 'Mechs in a core-world duke's personal guard, on a world whose equatorial
    seas matter — which points at imperial service, but the guard belongs to a training scenario rather than to a
-   reported order of battle, so the question is narrowed and not closed.
+   reported order of battle, so the question is narrowed and not closed. Ch. 117 adds a cadet's rule of thumb and
+   a split against the fleet: Cal Madine says "the only carriers that pack a Riptide are under Alu'kan captains",
+   which would limit the machine to Alu'kan-crewed hulls, while `12-` §4 lists Riptides aboard the *Galerius*,
+   Rear Admiral Wai's flagship at Bian (ch. 56). Cal's line is a cadet's and is recorded as one.
 9. **Does the minefield in the Deeps exist by the time of the duel** (ch. 77)? Two dozen dual-activation mines are
    ordered, shipped through Astra Resources and assigned to Kitree Red Crest to lay weeks ahead; no chapter shows
    them laid, found, or the ground swept before the fight.
