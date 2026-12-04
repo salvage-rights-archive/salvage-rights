@@ -2,7 +2,7 @@
 // p. 77 (coolant pod), p. 78 (grenade launcher) and p. 65 (utility equipment). Every figure is compared, "no heat" included: a dash in the Heat column is asserted as no heat, not skipped.
 import { beforeAll, describe, expect, it } from "vitest";
 import { loadCatalog } from "../../rules/catalog";
-import { ammoPriceOf } from "../../rules/cost";
+import { ammoBinPrice, ammoPriceOf } from "../../rules/cost";
 import { listedLevel, MASTER_RULES_REVISED } from "../rulesets";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { bipedRecord, mount } from "../../rules/fixtures";
@@ -97,5 +97,42 @@ describe("the items Maximum Tech lists that the catalog holds (review 9 T4)", ()
   });
   it("weigh a launcher's weight less half a ton as an improved single-shot launcher (p. 81)", () => {
     expect([seen("lrm-10-ios-is").tons, seen("lrm-10-is").tons]).toEqual([(seen("lrm-10-is").tons as number) - 0.5, seen("lrm-10-is").tons]);
+  });
+});
+
+describe("inferno flamer fuel and Artemis V ammunition (Maximum Tech pp. 75, 78, 85, 87; review 9 T4 leftovers)", () => {
+  const MAXIMUM = "Maximum Tech, Revised";
+  const FUEL = ["ammo-inferno-fuel-vehicle-flamer-is", "ammo-inferno-fuel-vehicle-flamer-clan", "ammo-inferno-fuel-heavy-flamer-is", "ammo-inferno-fuel-heavy-flamer-clan"] as const;
+  it("are on Maximum Tech's list at Level Three: the fuel on p. 78, the Artemis V rounds on p. 75 (the Clans' system)", () => {
+    for (const id of FUEL) expect([id, listedLevel("equipment", id, MASTER_RULES_REVISED)]).toEqual([id, { level: "experimental", book: MAXIMUM, page: 78 }]);
+    expect(listedLevel("equipment", "ammo-artemis-v-capable-clan", MASTER_RULES_REVISED)).toEqual({ level: "experimental", book: MAXIMUM, page: 75 });
+  });
+  it("are rows of this edition alone: no current book prints them", () => {
+    for (const id of [...FUEL, "ammo-artemis-v-capable-clan"]) expect([id, seen(id).onlyEditions]).toEqual([id, [MR]]);
+  });
+  it("are a ton in a slot, the vehicle flamer's fuel at the shots of its standard fuel and the heavy flamer's at the shots of its own (p. 85 prints 10), as our reading of pp. 78 and 87 (they print no shots for the fuel)", () => {
+    expect([seen("ammo-inferno-fuel-vehicle-flamer-is").shotsPerTon, seen("ammo-vehicle-flamer-is").shotsPerTon]).toEqual([20, 20]);
+    expect([seen("ammo-inferno-fuel-heavy-flamer-is").shotsPerTon, seen("ammo-heavy-flamer-is").shotsPerTon]).toEqual([10, 10]);
+    for (const id of [...FUEL, "ammo-artemis-v-capable-clan"]) expect([id, seen(id).tons, seen(id).slots]).toEqual([id, 1, 1]);
+  });
+  it("say in the row's note that the shots are our reading, with the page", () => {
+    for (const id of [...FUEL, "ammo-artemis-v-capable-clan"]) {
+      const note = seen(id).by?.mech?.note ?? "";
+      expect([id, /our reading/.test(note), /p\. (75|78)/.test(note)]).toEqual([id, true, true]);
+    }
+  });
+  it("load into the vehicle and heavy flamers as the book says (not the energy flamer), and the Artemis V rounds into LRM and SRM launchers", () => {
+    expect(seen("ammo-artemis-v-capable-clan").feeds).toEqual(["lrm", "srm"]);
+    expect(seen("ammo-artemis-v-capable-clan").shotsPerTon).toBeUndefined();
+    for (const id of FUEL) expect([id, seen(id).units]).toEqual([id, ["mech", "industrialmech", "vehicle"]]);
+  });
+  it("are priced as p. 87 prints: the fuel twice the standard (2,000 a ton for the vehicle flamer's, 4,000 for the heavy flamer's, whose fuel is 2,000), the Artemis V rounds 5 times normal", () => {
+    const price = (id: string) => ammoPriceOf(seen(id), MR)?.price;
+    expect([price("ammo-inferno-fuel-vehicle-flamer-is"), price("ammo-inferno-fuel-heavy-flamer-clan"), price("ammo-artemis-v-capable-clan")]).toEqual([{ perTon: 2_000 }, { perTon: 4_000 }, { times: 5 }]);
+    expect(ammoPriceOf(seen("ammo-heavy-flamer-is"), MR)?.price).toEqual({ perTon: 2_000 });
+  });
+  it("cost five times the LRM 10 round a ton of Artemis V rounds is bought for: 5 x 30,000 = 150,000 (p. 87)", () => {
+    const bin = ammoBinPrice(seen("ammo-artemis-v-capable-clan"), 1, MR, [{ row: seen("lrm-10-clan") }], catalog);
+    expect(typeof bin === "string" ? bin : bin.cost).toBe(150_000);
   });
 });

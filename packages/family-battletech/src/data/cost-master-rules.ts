@@ -91,6 +91,8 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
       // The rounds Maximum Tech prices as a multiple of the standard round (p. 87): caseless and tracer 1.5, heat-seeking 2, smoke 1.5; the Narc bola pods 2,000 a ton.
       "ammo-caseless-ac": { times: 1.5 }, "ammo-tracer-ac": { times: 1.5 }, "ammo-heat-seeking-lrm": { times: 2 }, "ammo-heat-seeking-srm": { times: 2 },
       "ammo-smoke-lrm": { times: 1.5 }, "ammo-smoke-srm": { times: 1.5 }, "ammo-bola-narc-pods": { perTon: 2_000 },
+      // Inferno fuel is 2 x normal (p. 87, p. 78): twice the vehicle flamer's 1,000 a ton and twice the heavy flamer's 2,000; the Artemis V's rounds 5 x normal.
+      "ammo-inferno-fuel-vehicle-flamer": { perTon: 2_000 }, "ammo-inferno-fuel-heavy-flamer": { perTon: 4_000 }, "ammo-artemis-v-capable": { times: 5 },
       "ammo-heavy-flamer": { perTon: 2_000 }, "ammo-light-ac-2": { perTon: 2_000 }, "ammo-light-ac-5": { perTon: 5_000 },
       "ammo-long-tom-cannon": { perTon: 20_000 }, "ammo-sniper-cannon": { perTon: 15_000 }, "ammo-thumper-cannon": { perTon: 10_000 },
       "ammo-streak-lrm-5": { perTon: 60_000 }, "ammo-streak-lrm-10": { perTon: 60_000 }, "ammo-streak-lrm-15": { perTon: 60_000 }, "ammo-streak-lrm-20": { perTon: 60_000 },

@@ -375,10 +375,13 @@ for (const [key, entry] of BY_KEY) {
   AMMO.set(`ammo-${stem}${m?.[2] ?? ""}`, { ammoBv: entry.ammoBv, pages: entry.pages });
 }
 /** Ammunition that is another round for a weapon whose table figure it shares: Arrow IV has two basic missile types, standard and homing (pp. 131-132), and the tables print one ammunition figure. */
-const AMMO_OF_THE_SAME_WEAPON: Record<string, string> = { "ammo-arrow-iv-homing": "ammo-arrow-iv" };
+/** Inferno fuel (Maximum Tech p. 78): the Level Three Battle Value tables print no figure for it, and a rule not addressed has no significant impact on BV (p. 90), so a ton is worth a ton of the standard fuel of its flamer
+ * (our reading; the heavy flamer's is 3 a ton, p. 90). */
+const INFERNO_FUEL_OF: Record<string, string> = { "ammo-inferno-fuel-vehicle-flamer": "ammo-vehicle-flamer", "ammo-inferno-fuel-heavy-flamer": "ammo-heavy-flamer" };
+const AMMO_OF_THE_SAME_WEAPON: Record<string, string> = { "ammo-arrow-iv-homing": "ammo-arrow-iv", ...INFERNO_FUEL_OF };
 /** Artemis-capable missile ammunition is an ordinary missile for every game purpose but price (p. 131), and note B (pp. 157-158) keeps only the ammunition out of the Artemis IV x1.2: it is worth
  * what the ammunition of the launcher it feeds is, which only the record knows (rules/bv1.ts). */
-export const ARTEMIS_AMMO = { stem: "ammo-artemis-capable", page: 131 };
+export const ARTEMIS_AMMO = { stem: "ammo-artemis-capable", page: 131, /** Maximum Tech p. 75: the Artemis V follows the Artemis IV rules, so its rounds count as the Artemis-capable round does. */ levelThreeStems: ["ammo-artemis-v-capable"] as readonly string[] };
 /** The ammunition entry of a catalog ammunition row, or undefined when the tables print no figure for it. */
 export function bv1AmmoEntry(id: string): Bv1AmmoEntry | undefined {
   const base = /-(is|clan)$/.exec(id)?.[0] ?? "";
@@ -475,3 +478,6 @@ export const BV1_UNITS: { page: number; scalePage: number; skillColumn: number; 
     sloth: { bv: 109 },
   },
 };
+
+/** Whether a stem is Artemis-capable missile ammunition for the Battle Value: the Artemis IV round, and at Level Three the Artemis V round. */
+export const isArtemisAmmo = (stem: string, levelThree: boolean): boolean => stem === ARTEMIS_AMMO.stem || (levelThree && ARTEMIS_AMMO.levelThreeStems.includes(stem));

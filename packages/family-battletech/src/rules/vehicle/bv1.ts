@@ -22,6 +22,7 @@ import {
   bv1Entry,
   launcherOfOneShot,
   ARTEMIS_AMMO,
+  isArtemisAmmo,
   BV1_BOOK,
   BV1_LEVEL_THREE,
   BV1_PAGES,
@@ -112,7 +113,7 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
       else weapons.push({ mountId: mount.id, name: named(mount, row), id: row.id, location: mount.location, table: figure, bv: figure, rear: mount.location === "b" });
       continue;
     }
-    if (ARTEMIS.ids.includes(row.id) || C3.ids.includes(row.id) || TARGETING_COMPUTER.ids.includes(row.id)) continue; // valued with the weapons they serve
+    if (ARTEMIS.ids.includes(row.id) || (levelThree && BV1_LEVEL_THREE.artemisV.ids.includes(row.id)) || C3.ids.includes(row.id) || TARGETING_COMPUTER.ids.includes(row.id)) continue; // valued with the weapons they serve
     // Below Level Three these are items the book's tables print no rule for: they count nothing, and the level check names each (the unit is valued as the book's unit tables value it).
     const threeStem = stem === L3.crew.stem || stem === L3.mastMount.stem || stem === L3.jumpStem || stem === L3.hq.stem || stem === L3.uplink.stem || Object.hasOwn(L3.baseDefensive, stem) || Object.hasOwn(L3.bridge, stem) || Object.hasOwn(L3.typeModifier, stem) || L3.noEffect.includes(stem) || Object.hasOwn(L3.counted, stem);
     if (!levelThree && threeStem) {
@@ -193,7 +194,7 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
     const base = stemOf(row.id).replace(/-half$/, "");
     if (DEFENSIVE_AMMO_STEMS.includes(base)) defensiveEquipment += (entry?.ammoBv ?? 0) * tons; // the anti-missile system's rounds are defensive with it (p. 154); no cap is printed (our reading of p. 152)
     else if (entry) ammunition += entry.ammoBv * tons;
-    else if (base === ARTEMIS_AMMO.stem) {
+    else if (isArtemisAmmo(base, levelThree)) {
       const figure = artemisAmmoBv(row.feeds ?? [], weapons.map((w) => w.id), "vehicle");
       if (typeof figure === "number") ammunition += figure * tons;
       else unvalued.push(`${named(mount, row)} (${figure})`);
@@ -202,12 +203,12 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
   // Artemis IV raises the BV of the launcher it serves, not its ammunition: one system to a launcher of the same location (our reading of p. 131: a vehicle's mount has no link to its launcher).
   const served = new Set<W>();
   for (const { mount, facts } of itemList) {
-    if (facts.row === undefined || !ARTEMIS.ids.includes(facts.row.id)) continue;
+    if (facts.row === undefined || !(ARTEMIS.ids.includes(facts.row.id) || (levelThree && BV1_LEVEL_THREE.artemisV.ids.includes(facts.row.id)))) continue;
     const host = weapons.find((w) => !served.has(w) && ARTEMIS.launchers.test(w.id) && w.location === mount.location);
     if (host === undefined) unvalued.push(`${named(mount, facts.row)} (not on a launcher it can serve, so its bonus is not counted)`);
     else {
       served.add(host);
-      host.bv = host.table * ARTEMIS.factor;
+      host.bv = host.table * (BV1_LEVEL_THREE.artemisV.ids.includes(facts.row.id) ? BV1_LEVEL_THREE.artemisV.factor : ARTEMIS.factor); // the Artemis V is 30 percent (Maximum Tech p. 90), the Artemis IV 20
     }
   }
 
