@@ -5502,7 +5502,7 @@ the chapter contradicts it, and the cast row is unchanged on that point.
 
 1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
 
-2. What the fourth mind on infirmary sub-level two was — `11-` §10 (carried).
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10 (carried, advanced).
 
 3. What became of Daniel Brantly — `11-` §10 (carried).
 
@@ -5510,11 +5510,11 @@ the chapter contradicts it, and the cast row is unchanged on that point.
 
 5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
 
-6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (new).
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
 
-7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried; ch. 117's four-per-test added).
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
 
-8. How a 'Mech's unit number is assigned — `12-` §8 (carried; Culverin 366 added).
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
 
 9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
 
@@ -5524,7 +5524,7 @@ the chapter contradicts it, and the cast row is unchanged on that point.
 
 12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
 
-13. Whose navy fields a Riptide — `06-` §8 (carried; Cal's Alu'kan-carrier rule and the *Galerius* recorded).
+13. Whose navy fields a Riptide — `06-` §8 (carried).
 
 14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
 
@@ -5546,16 +5546,24 @@ the chapter contradicts it, and the cast row is unchanged on that point.
 
 23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
 
-24. Whether the academy's second teaching ship is the **Ollie** (ch. 116) or the **Olly** (ch. 119) — `12-` §8 (new).
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (carried).
 
-25. Whether **Nadarajah** is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (new).
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
 
-26. Who attacked the academy infirmary, and what the gravity weapon was — `11-` §10 (new).
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
 
-27. Who the third quarantine escapee is — `11-` §10 (new).
+27. Whether Lynn Clarke becomes Cassie's fourth — `12-` §8 (carried from §96).
 
-28. Where Dwyer and Milla went with the two Tyros, and what they intend — `11-` §10 (new).
+28. Whether Jessica Morrow survived, and what became of Doctor Seung and Chief Jastrow — Jessica is shown alive in ch. 122; Seung and Jastrow remain unaccounted — `11-` §10 (carried, advanced).
 
-29. Whether Commandant Marlowe and Doctor Emonstone are among the dead or injured — `11-` §10 (new).
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
 
-30. The callsigns of Badger Two and Three — `12-` §8 (new).
+30. Who the third quarantine escapee is — `11-` §10 (new).
+
+31. Who attacked the academy infirmary, and what the gravity weapon was — `11-` §10 (new).
+
+32. Where Dwyer and Milla went with the two Tyros, and what they intend — `11-` §10 (new).
+
+33. Whether Commandant Marlowe and Doctor Emonstone are among the dead or injured — `11-` §10 (new).
+
+34. The callsigns of Badger Two and Three — `12-` §8 (new).
