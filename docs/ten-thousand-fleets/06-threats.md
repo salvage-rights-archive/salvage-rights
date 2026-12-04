@@ -204,7 +204,7 @@ The story's horror, and the one enemy that ordinary guns cannot touch. Ch. 124 i
 - It is **old** — the mind C'rise touches feels like a teacher, steady and experienced, not a beast (ch. 130).
 - It has **gravity technology** far beyond the Imperium's, enough to hold a mech off the ground and drop it
   (ch. 130).
-- It **survived an orbital bombardment** (ch. 132).
+- It **survived an orbital bombardment** of its home world, as Arc says in ch. 130; ch. 131 reports it destroyed "so far as any of the Honor's grav-sensors can tell."
 - It was reaching for a mind it did not understand and **killed by accident**; the bacteria that poisoned the cadets
   was its attempt to make the next contact survivable (ch. 130).
 - **The bacteria are shadow matter (ch. 115).** Doctor Beckford's diagnosis at the officers' club: instruments do detect the infection, but only as "an impression… a footprint in mud", because the organism is made of **mirror matter**, or shadow matter, "detectable only by its effect on the world around, and not in and of itself" — "a form of life utterly invisible and undetectable to any instruments". The connection to the entity is ch. 130's, not this chapter's.
@@ -222,6 +222,8 @@ The story's horror, and the one enemy that ordinary guns cannot touch. Ch. 124 i
 - **Ch. 129 is the fight from orbit:** Iceni passes Lyra's working hypothesis that something is manipulating gravity to bend light around a kind of shield, and the transmitter sends an encoded gravity-pulse before the Kestrel wing destroys it. Vogel is killed in the same pass; no recipient or reply is shown.
 
 - **Ch. 130 is the mind's own history, and its death.** C'rise climbs the summit while the Kestrels' six blue bars dismantle the two Tyros, and the mind turns its full attention on her. Its memories show a high-gravity species in dark stone cities, worshipping a black idol with a great frilled head, until a fleet of many warships broke the continents and boiled the seas with mass drivers and nuclear warheads, leaving the entity alone. A human ship lands: a young Amity Vogel, clasping hands with her husband, and the entity's first clumsy attempt to touch a human mind kills him. It devises the bacteria to bridge the gap, and a decade later whispers to Vogel in her lost husband's face and voice, setting her to build a beacon to call its kind. The beacon sends its pulse before the Kestrels destroy it. C'rise survives the memory-cages, pushes her fear through the Pulsar's crystals, exhales the sacred syllable, and the psionic wave puts the summit to sleep; she then kills the mind with the psi-rifle. The grav-field drops her fifty-ton machine, and the summit is left with a scorch mark, a slagged beacon, a dead cornibus, two broken Tyros and no Vogel. C'rise opens Lady Ren to find Cassie awake.
+
+- **Ch. 131 is the confirmation after the battle:** Marlowe tells the cadets that both missing cadets are "safely in custody, and being seen to"; that Doctor Vogel "did not survive the engagement"; and that "the alien entity brought back from K2-155d was destroyed, as well," "so far as any of the Honor's grav-sensors can tell." C'rise asks whether their minds were freed, and Marlowe repeats only "They're being seen to."
 
 **External note (Discord, 10 June 2026):** the author counted "about seven villains" at that point, all but one already mentioned; the chapter list still supplies the identities.
 

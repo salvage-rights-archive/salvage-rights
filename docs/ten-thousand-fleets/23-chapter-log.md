@@ -7244,3 +7244,93 @@ Veterans Day, and the three falling-action chapters before volume four), the adv
 personae's annotations — "Idle thoughts on expanding the mech program, at the beginning of this chapter. Making a
 cameo in this chapter.", "100% recovered first due to her meditation practice w/ C'rise.", "Has boom stick.",
 "In command by default."
+
+## Chapter 131 — Our Lady of Mercy
+
+**Jungle southeast of San Teodoro, 11 October.** Arc, Vee and Lieutenant Goddard wait on the shore of the lake
+after the strafing run. The lake's lowest point is about **thirteen metres**, from their water-rescue training the
+year before. Only Vee's Kestrel sank completely, at the angle it came down; the other two, **thirty metres from
+vestigial feet to missile racks**, lodge nearly upright in the mud. The pilots pull emergency supplies, water,
+flares, communications gear and two **BA-50** flechette rifles out of the open cockpits.
+
+**The rescue.** Arc and Goddard do the swimming. Vee perches on a shrinking strip of shoulder armour as her machine
+settles, then panics when the water reaches her boots. She says she has not swum since Hard Burn and refuses to
+jump; Arc promises to get her to shore, she jumps, and he swims her in on his back while she trembles. Goddard
+watches the whole thing with a BA-50 across her arm and finally laughs. She gives Vee pound cake from the rations
+and says she is used to water after five years married to a human man. They build a fire, light half a dozen
+flares when the Saker comes, and are flown to **Our Lady of Mercy** because the academy infirmary is wrecked. The
+corpsmen put all three on stretchers for the flight.
+
+**The hospital.** Arc asks Iceni whether it has the planetary net; it does, and is already talking to Lyra. Cassie
+is in **room 742** on the seventh floor, where neurology is running tests. She tells Arc she is fine, that no one is
+sure how psychers interact with neural lace, and that the attack "hurt. A lot." Arc submits to blood pressure,
+heart rate and X-rays until twenty-three hundred, then sleeps badly. The cadets are put together in one wing, the
+seventh-floor west wing, by ten the next morning.
+
+**The waiting room.** Arc and Cassie share a padded bench; Vee sits to his right, C'rise has made a nest on the
+floor, and Karisa sits with Flopsy in her lap. The flatscreen shows Rebecca Cuevas beside drone footage of the
+scarred summit: about half the mechs still there, the cornibus carcass untouched, a cloud of zombie flies whenever
+workers approach. Cuevas asks retired Commander Belval whether the operation is connected to the infirmary
+explosion; he says there is no confirmation and asks what kind of enemy brought the commandant out of
+semi-retirement. Vee calls them full of shit. Cassie defends a free press as how the Imperium holds its leaders
+accountable; C'rise says a LeShaii leader's dishonesty would be obvious because her people touch minds every day.
+
+**Marlowe's briefing.** The commandant comes in on crutches, one leg in a cast, both she and Goddard in hospital
+gowns. She congratulates the cadets on a successful operation and confirms that **both missing cadets are now
+safely in custody, and being seen to**. C'rise asks whether their minds have been freed; Marlowe repeats, "They're
+being seen to." She confirms that **Doctor Vogel did not survive the engagement**, and that "the alien entity
+brought back from **K2-155d** was destroyed," so far as any of the *Honor*'s grav-sensors can tell. The doctors at
+Mercy do not know how to treat the psychic trauma; the cadets are the first fleet personnel to suffer it.
+
+**The semester.** Because the infirmary is destroyed, the hangars and vehicles badly damaged and the wounded
+numerous, Townshend concludes the **first semester early**. Current marks stand as final grades if the cadets
+complete the remote work their professors assign. The break is more than two months, enough time to repair the
+academy and fill vacant staff posts; cadets are due back **in January as normal** if nothing changes, and passage
+home is being arranged now that the orbital elevator is open.
+
+**The orders.** Arc says he meant to go to Terra with Cassie. Marlowe clears the room of everyone but Cassie, Arc
+and C'rise, and tells them **Imperial Intelligence** wants first-hand testimony: the first-contact situation went
+hostile, and a ship is coming from Terra to collect the three of them, Marlowe, and Doctors Beckford and Emonstone.
+They are under orders to report to **Auctoritas Station** for debrief. Cassie mutters that this is not how she meant
+to introduce Arc to her parents. There will be a memorial on campus that evening, and Marlowe promises a rooftop
+Saker to avoid the cameras. Cassie wants Lady Ren repaired and given digitigrade legs like Marlowe's and C'rise's
+Pulsar. Arc asks whether they will have to deal with Yarborough again; Cassie says, "Hopefully we can skip right to
+Wik."
+
+**Jessica.** Before they leave, the guard listens to her earpiece and tells Cassie that **Special Agent Morrow is
+awake — and asking for her**.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The lake wait** | Thirteen metres of water, thirty-metre Kestrels, supplies and two BA-50s | `11-`; `12-`; `22-` |
+| **Vee's rescue** | She panics, Arc swims her ashore, Goddard laughs and shares pound cake | `22-` |
+| **Our Lady of Mercy** | The infirmary is wrecked, so the pilots go downtown; cadets share the seventh floor | `11-`; `22-` |
+| **Cassie in 742** | Neurology tests, Iceni and Lyra on the planetary net, "It hurt. A lot." | `11-`; `19-`; `22-` |
+| **The press** | Cuevas and Belval on the summit footage; Cassie and C'rise argue free speech | `11-`; `22-` |
+| **Both cadets alive** | Marlowe: both missing cadets safely in custody and being seen to | `06-`; `11-`; `22-` |
+| **Vogel and the entity** | Vogel did not survive; the entity from K2-155d destroyed, as far as grav-sensors tell | `06-`; `11-`; `22-` |
+| **The semester** | Ends early; marks stand with remote work; return in January; elevator open | `11-`; `12-` |
+| **Auctoritas orders** | Arc, Cassie and C'rise to report with Marlowe, Beckford and Emonstone | `11-`; `22-` |
+| **Jessica awake** | Special Agent Morrow is awake and asking for Cassie | `22-` |
+
+**Matched already, and left alone.** Our Lady of Mercy as the city hospital (`11-` §2, chs 104, 110, 122, 124);
+the Kestrel's atmosphere limits and the lake landing (`07-`, `12-`, chs 123, 129); Marlowe's broken leg and cast
+(`22-`, chs 123, 125); the entity's gravity and the psi-rifle kill (`06-` §3, chs 130); C'rise's Pulsar and the
+Auctoritas chain (`22-`, chs 117–119); the academy's December term (`12-` §8, chs 36, 48, 52, 54).
+
+**Open, filed where the docs keep them.** Can Milla's and Lucy's minds be freed, and what was the red tracery (`11-`
+§10, advanced)? What happened to Rain, Abioye Taiwo and Charlotte Sixkiller (`11-` §10, advanced)? How badly are
+Jessica Morrow and Chief Jastrow hurt (`11-` §10, advanced)? Which account of K2-155d's end is right, now that ch.
+131 names the world (`11-` §2 and §10, carried)? Did any of the entity's kind survive (`06-` §3, carried)? Did the
+beacon's signal reach anyone (`06-` §3, carried)? What does Imperial Intelligence want at Auctoritas, and who is
+Wik (`11-` §10, new)? What does the early semester and remote work mean for the cadets' qualifications (`11-` §10;
+`12-` §8, new)?
+
+**Not added.** The author's note (Patreon chapter 151, twenty chapters ahead, the Discord, the mech-stat link and
+the Insertion orbital-mechanics adjustment), the advertisement, and the dramatis personae's annotations — "Idle
+thoughts on expanding the mech program, at the beginning of this chapter.", "Using his water-rescue training!",
+"Already planning her mid-season upgrades.", "Must institute the bane of all educators - remote schooling.
+:shudder:", "Does not understand freedom of the press. At all.", "100% laughing, and doesn't even feel bad about
+it.", "Not a swimmer.", and "As Vee said, stuffed entirely full of sh*t. It's a living!"
