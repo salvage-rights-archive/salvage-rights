@@ -4412,6 +4412,108 @@ is the second half, run against four hunters including two instructors.
 
 22. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
 
+## 89. Chapter 113 (Targe Actual), checked
+
+**What the chapter adds.** The second year on the other side of its own first year: the class of '49 escorting the new
+intake's Hard Burn march, with **Targe Squad** named and given its call signs, the march's numbers on the page for the
+first time, and the camp standard the second years are expected to enforce. It also puts **Vee and Natalie** on the
+page as a couple, gives Jessica's Outrider its foliage-penetrating radar, and sets Arc's rule for the cornibus family
+that shares the jungle with the column.
+
+**Where each claim sits.**
+
+1. **Targe Squad** (`12-` §3). Arc as Targe Actual, Cassie as Two in *Lady Ren*, Vee as Three in a Tyro, Jessica as
+   Four in an Outrider, and the orders Arc gives each of them.
+
+2. **The march and the camp** (`12-` §6, new row). The convoy's numbers, the pace on the road, the tent layout and
+   the duty split, recorded as the academy's standard rather than as a one-off.
+
+3. **The radar** (`07-` §2, new row). Jessica's upgrade and the sensor net she wants built from it.
+
+4. **The cornibus family** (`13-`, spiked terror row). A mother and two young, eleven kilometres out, and the
+   five-kilometre rule that keeps them out of the exercise.
+
+5. **The cast** (`22-`). Arc, Cassie, Vee, Jessica, Kekoa, Natalie, Soares, Cui Jia, Nane, Indira and Lynn Clarke, one
+   sentence each.
+
+6. **The loadout** (`07-` §2). The cockpit check confirms what the equipment record already carries: twelve hundred
+   rounds for the 30 mm rotary, both blades, a full flamethrower and drop pack, and a 99% battery.
+
+**What the sweep checked and corrected.**
+
+1. **Targe Squad's row had 115's material before it had 113's.** It carried the score, the merits and Vee's
+   assignment but described the squad only as "the commandant's force-composition exercise". Ch. 113 is what the
+   row was missing: the command structure, the four machines, the convoy and the roles, now written in and cited.
+
+2. **The class numbers are the march's, not the intake's.** `12-` §6 counts **sixty-two** pilot cadets entering,
+   fifteen to twenty percent washing out through Hard Burn and **fifty-one** reaching the jungle expedition. Ch. 113
+   has **fifty-six** on 14 September, four weeks in, which is the same curve rather than a contradiction; the new
+   row carries the march's figure and §6 keeps its own.
+
+3. **The technical programme's size is not the march's.** `12-` §6 says the technical programme is "three or four
+   times the size of the pilot course"; the march puts **127** tech students against **56** pilot cadets. The road's
+   numbers are not the programme's, and neither figure is rewritten.
+
+4. **Lynn Clarke is in Hard Burn, not through it.** Ch. 112 plans the ground squad around her "once she's through
+   Hard Burn and qualified on a Tyro"; ch. 113 has her marching with the intake on 14 September. Both stand, and her
+   row says which chapter shows which.
+
+5. **Vee and Natalie are on the page for the first time.** Nothing earlier has it; ch. 113 has Cassie's aside, the
+   seat at the fire and the cast list's own line. Recorded in both rows, not filed as an open question.
+
+6. **"Cadet Third Class Sandhurst" is his rank now, not then.** Cassie uses it in a story about his first patrol,
+   when he was a fourth class. The log keeps the story without dating his rank by it.
+
+7. **The cornibus family is not an encounter.** It stays eleven kilometres off the line of march and nothing in the
+   chapter fights it; `13-` records the sighting and the rule, and no engagement is added to the species row.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth mind on infirmary sub-level two was — `11-` §10 (carried).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash spreading across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+7. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+8. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+9. Whether Cui Jia stays — `12-` §8 (carried, advanced: she is still on the march on 14 September, four weeks into
+   Hard Burn).
+
+10. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+11. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+12. Whose navy fields a Riptide — `06-` §8 (carried).
+
+13. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+14. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+15. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+16. How many Culverin pilots exist — `07-` §9 (carried).
+
+17. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+18. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+19. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+20. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+21. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+22. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
 ## 91. Chapter 115 (Donovan Beckford), checked
 
 **What the chapter adds.** The infection gets its diagnosis, and the diagnosis is not a bacterium at all: Beckford
@@ -4729,3 +4831,117 @@ limit that keeps a prince from superseding a duke, sends the zero-g cadets to Pi
 22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
 
 23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+## 95. Chapter 119 (Flight Time), checked
+
+**What the chapter adds.** The zero-g course's first flight, from the back seat, and the machine it is flown in: a
+two-person Kestrel trainer with an ejection pod that costs four batteries, thin rear armour and a second seat under
+the mech's shoulders. It also puts a name and a shape to the wing Arc flies with — **Screamer Wing**, four Kestrels
+in a 'v' under Lange's **Screamer Actual** — gives Pinnacle's hangar and mess-hall routine, and fills in the
+*Honorius*'s particulars and the last two years' rotation. Two splits are recorded: the second teaching ship's
+spelling and Nadarajah's class.
+
+**Where each claim sits.**
+
+1. **The trainer** (`07-` §2, new row, and the ejection-seat row extended). The pod's size, shape and angle, the
+   second seat, the battery trade and the thin rear armour, the **one-twin** designation, the flight of trainers
+   and the two hours on eight tons of fuel.
+
+2. **Screamer Wing** (`12-` §3). The stub is replaced with the wing as flown: four machines, the 'v', the callsign,
+   Nadarajah, formation flying and the bird.
+
+3. **Hangar fourteen and the catapult** (`12-` §6, new row). True zero-g, the hanging frame, the gray paint, the
+   three techs, the airlocks and the 250 km/h launch.
+
+4. **The course pipeline** (`12-` §6, the Pinnacle course row extended). Three ride-alongs, two in the hot seat,
+   Goddard's sims, the week at San Teodoro and the Friday solo.
+
+5. **Pinnacle from the inside** (`11-` §3). The mess-hall rule, the traffic, the absence of pirates, the view.
+
+6. **The Honorius** (`12-` §5). Tonnage, reactors, small-craft capacity, missiles, rail guns, lasers, anti-missile
+   turrets, the third-year tour and the final year's rotation.
+
+7. **Iceni** (`19-` §4, two rows). The blue line on the floor, and the copied sensor feed that lets Arc feel the
+   flight without controlling it.
+
+8. **Cast** (`22-`). Arc, Natalie, Nadarajah and Lange.
+
+**What the sweep checked and corrected.**
+
+1. **The two-person pod was a ch. 135 flash-forward, and ch. 119 is the fitting in service.** `07-` §2 carried the
+   capsule only from ch. 135 and called it "the only capsule the story shows"; the new row describes it from the
+   inside in ch. 119 and the ejection-seat row now cites both, without contradicting the earlier text.
+
+2. **The Screamer Wing row was a stub from the initial build.** `12-` §3 carried "The wing Arc relieves at
+   Pinnacle" with the chapters already attached; it is replaced with the chapter's account rather than duplicated.
+
+3. **The Olly is a spelling split, not the Ollie renamed.** `12-` §5's *Ollie* row gains ch. 119's *Olly* and the
+   open list carries the question; neither spelling is normalised.
+
+4. **Nadarajah's class is now three readings.** Ch. 91 calls him a **third class**, ch. 110 a **second class** and
+   ch. 119 "the third year from Zurah V". `22-` records all three and `12-` §8 files the question; no doc picks
+   one.
+
+5. **The date is the chapter's header, not its first morning.** Ch. 119 is headed 5 October 2848 and opens "the
+   morning after arriving", while ch. 117 put the lift up on Sunday 1 October. The log states both and the audit
+   records the gap as a date note rather than a correction to the capture.
+
+6. **"A full flight" is four machines on the page.** The chapter says the station keeps "a full flight of the
+   two-person models" and shows four Kestrels in the 'v'; the wing row records the four observed and does not
+   define a flight's establishment strength.
+
+7. **The Honorius's class is left as the docs had it.** Ch. 119 calls her a decommissioned **cruiser** in Arc's
+   narration, and ch. 135 a carrier; the existing row keeps the hull's long history and adds the particulars
+   without choosing between the two descriptions.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth mind on infirmary sub-level two was — `11-` §10 (carried).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (new).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried; ch. 117's four-per-test added).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried; Culverin 366 added).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried; Cal's Alu'kan-carrier rule and the *Galerius* recorded).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether the academy's second teaching ship is the **Ollie** (ch. 116) or the **Olly** (ch. 119) — `12-` §8 (new).
+
+25. Whether **Nadarajah** is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (new).
