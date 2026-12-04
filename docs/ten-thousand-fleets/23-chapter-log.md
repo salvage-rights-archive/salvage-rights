@@ -6330,7 +6330,7 @@ skull being torn open drives her to the floor, she tastes blood, her vision blur
 | **The Aachen suit** | v5.3, powered lift, .50-cal visor, Aegis interface | `07-` §1, `19-` |
 | **The flechette pistol** | .50 dart, Aegis-linked, deflected from Vogel's head | `07-` §1 |
 | **The grav sensor** | Ship-grade array, main power, 100-yard trench, four masses | `07-` §1, `11-` §10 |
-| **The fourth body** | About 90 kg, ceratopsian skull, gravity wave, looks at the sensor | `11-` §10, `06-` §3 |
+| **The fourth body** | About 90 kg, a skull Jessica reads as a Protoceratops's, a gravity wave | `11-` §10, `06-` §3 |
 | **The patients** | Lifted through the wreckage, rash to the foreheads | `11-` §3, §10, `22-` |
 | **The casualties** | Aviz dead; Seung falling; Jastrow buried; Jessica down | `11-` §3, `22-` |
 | **Kievit as RA** | Jessica's new Residential Advisor | `22-` |
