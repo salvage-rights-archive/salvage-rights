@@ -5672,6 +5672,83 @@ herself. AI: Amarok", "Losing badly.", "An Alu'kan officer serving as part of th
 all-star squad, here.", "Has chosen the largest mech he could.", "Camo, here we come. AI: Whisper", "Needs to meet
 more alien races!", "Might need to paint her Kestrel red. To make it go faster."
 
+## Chapter 113 — Targe Actual
+
+14 September 2848, the tarmac at Academy Hill and then the jungle sixty kilometres southwest. The new intake's Hard
+Burn march, seen from the other side for the first time: Arc and Cassie waiting by their 'Mechs while fifty-six pilot
+cadets and a hundred and twenty-seven technical students stand in ranks with bulging packs and BA-50s, eyes shifting
+toward the two of them. "Did we look as absolutely ragged as they do?" Cassie asks, leaning against *Lady Ren*'s
+armoured foot; Arc, who remembers being jealous of everyone who needed only a few hours' sleep, says he looked worse.
+
+**The intake.** The Zurans have survived the first four weeks — Indira Katari, Cui Jia and Marco Soares — and Nane is
+there in her black-and-white hair, and Lynn Clarke, whose guard training makes her presence no surprise. The techs come
+out with them: Chief Jastrow, Natalie Ramírez, Bill Tremblay and Diane Jensen, who has taken over Cassie's crew.
+Natalie rides in a grav-truck and stays at base camp — "No zombie flies, no enorme cornibus, just bossing around baby
+grease-monkeys" — and will not let a pack of mole rats open Arc's machine without her. Cassie's aside is the chapter's
+quiet news: Vee is coming, and Arc, looking between a flushed Natalie and an oblivious Vee, realizes he has entirely
+missed something. The cast list is less delicate: Vee has "quietly acquired a girlfriend".
+
+**Targe Squad.** Kekoa gives the speech Arc remembers from his own march ("Does he give the same speech every single
+year?" — "Just about"), then names the formation: "For the purposes of this operation, you are now Targe Squad.
+Sandhurst, you're Targe Actual, and you have command." Arc's orders are the whole brief: protect the convoy, with
+Jessica four kilometres out or at comm range, whichever is nearer, holding her camouflage until it is needed; Vee
+halfway between the scout and the column; Cassie breaking the path up front; Arc at the rear. The four machines are
+Arc's Janissary (unit 1056, 99% battery, twelve hundred rounds for the 30 mm rotary, both blades, a full flamethrower
+and drop pack), Cassie's *Lady Ren*, Vee's Tyro and Jessica's Outrider.
+
+**The march.** Sixty kilometres southwest at the pace of loaded cadets — "just over five kilometers an hour" on the
+paved roads — against "over eleven" for a Culverin at a walk and a full day's march on minimal battery. Arc spends it
+in the cockpit, which makes the march he remembers as misery almost monotonous. Jessica, on a private channel, admits
+she would have suggested the expedition herself: the further Cassie is from the infirmary, the better. Her new
+foliage-penetrating radar is "very nice", and she wants it on a drone and an entire sensor net; Arc sends her to
+Cassie for what the fleet already has. The one contact is a cornibus mother and two young eleven kilometres
+west-northwest, off the line of march and left alone; Arc's rule for the cadets is five kilometres, or anything that
+swings ahead of them.
+
+**The camp.** Arc inspects forty-six tents at four cadets each, enforcing three metres between them and ten metres of
+clearance for the grav-trucks, and loses the standard twice — a tent that sways, a pole dropped on a cadet's head.
+Iceni asks whether his year was this bad; Arc says probably worse, and remembers Van Camp scowling through his latrine
+duty. Vee draws the latrines, Jessica the sentries, Cassie the first-year techs with Jastrow, and the upperclassmen
+and instructors camp apart in their own Officers Country. Over stew, Arc decides to walk the fires because Vijay came
+to check on them the year before — "the least we can do to sort of pass it on" — and Cassie comes with him, Jessica
+trailing in the dark. At the Zurans' fire Soares is hiding a blister and is ordered to the field infirmary ("This is
+not optional, Cadet"); Indira asks whether a cornibus can really wreck a 'Mech, and Cassie takes the question as her
+cue: "It is my right as your girlfriend to tell embarrassing stories." Arc fetches two camp chairs and hopes she does
+not exaggerate.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Targe Squad** | Arc commands; Cassie, Vee and Jessica as Two to Four | `12-` §3 |
+| **The march** | 56 pilot cadets, 127 tech students, 60 km southwest | `12-` §6 |
+| **The camp** | 46 tents, 3 m and 10 m, Officers Country | `12-` §6 |
+| **The Outrider's radar** | Jessica's foliage-penetrating set and the sensor net | `07-` §2 |
+| **The cornibus family** | A mother and two young, 11 km out, left alone | `13-` |
+| **Vee and Natalie** | On the page at last | `22-` |
+| **The blister** | Soares ordered to the infirmary | `22-` |
+| **The intake at the fires** | Nane, Indira, Cui Jia, Lynn Clarke | `22-` |
+| **Targe Actual** | Arc in command of the march he walked | `22-` |
+| **The loadout** | 1,200 rounds, blades, flamethrower, drop pack | `07-` §2, already |
+
+**Matched already, and left alone.** Hard Burn's wash-out rate and the class's numbers (`12-` §6, chs 4, 11, 12, 17);
+Lynn Clarke midway through Hard Burn (`22-`, `12-`, ch. 112); the cornibus engagement rule (`13-`, ch. 40); Natalie's
+zombie-fly sting (`22-`, chs 36, 40); Jastrow's hangars and crews (`22-`, chs 61, 108); "mole rats" for the first
+years (`12-` §6).
+
+**Open, filed where the docs keep them.** Who the Jendai are (`11-` §10, carried). What the fourth mind was (`11-`
+§10, carried). What became of Daniel Brantly (`11-` §10, carried). Whether Cui Jia stays (`12-` §8, carried,
+advanced: still on the march on 14 September). Whether Britta Lange is a spy (`11-` §10, carried). How many hunters
+there were (`12-` §8, carried).
+
+**Not added.** The author's note (the new Patreon subscribers, chapter 133 on Patreon, the Discord, the mech-stat
+link, the note that this chapter mirrors the first volume, and the wrap of volume three), the advertisement, the page
+furniture, and the dramatis personae's annotations — "Socially oblivious. AI: Iceni", "Cackles in glee as she gets
+her revenge. AI: Lyra", "Tattletale.", "Definitely not walking.", "Getting the good gossip.", "Subtle like a
+brick. AI: Aegis", "This march is basically routine for him, at this point.", "Should have brought more clean
+socks.", "Would prefer not to encounter the giant lizards.", "Determined not to get stung by a zombie fly this
+time.", "Quietly acquired a girlfriend."
+
 ## Chapter 115 — Donovan Beckford
 
 27 September 2848, Academy Hill and the officers' club. Targe Squad's morning is over — the mole rats dismissed, the
@@ -5936,3 +6013,77 @@ fairy. AI: Iceni", "\"Something nice\" was not safe for royal road. or work. AI:
 "...and also which ships carry which mechs... dude's a walking Jane's guide.", "Being physically affectionate, in his
 own way.", "\"Life isn't fair!\" could be his motto.", "Still having mech doubts.", "Dodging vehicles.", "Ready to
 fly."
+
+## Chapter 119 — Flight Time
+
+5 October 2848, Pinnacle Station over Vidako. The morning after the party's arrival, Arc follows a glowing blue line
+Iceni draws on the corridor floor to the mess hall, where the cook divides the queue by trade: techs may take
+anything, and pilots only what carries a **green sticker** — "Nothing heavy, nothing greasy" before a first flight.
+Natalie loads a plate with bacon, sausage and eggs and tells them she has never been so glad not to be an officer;
+Pika asks whether the creamed crab eggs will still be there when they get back.
+
+**The machine.** Hangar fourteen is kept in **true zero-g**, the grav-generators set to exclude it, and the Kestrel
+hangs from the ceiling so the frame carries no weight. It is painted in cool grays rather than matte black because
+half its job is to be seen on patrol. Britta Lange is waiting with a borrowed machine — **Kestrel unit one-twin**, a
+**two-person trainer** — and explains the trade: an ejection pod nearly three times the volume of the original,
+shaped like an elongated egg and set at an angle, a second seat under the mech's shoulders reached by narrow metal
+steps, four batteries pulled and the rest turned on their sides, and thin armour at the back of the torso. Arc's crew
+and hers double-check everything, because it is not her normal machine.
+
+**The launch.** The bay opens on a short passage to the catapult, with an airlock at either end. Strapped in the back
+with the sensor feed copied into his lace, Arc can see and feel everything and move nothing — "a prisoner, helpless
+in someone else's body" — and then the catapult throws them at **two hundred and fifty kilometres an hour** in about
+a second. Lange brings them round to look down on the station: the docks, the ships, the elevator running down to
+Vidako, "Best view in the system". The wing forms up as **Screamer Wing** — four Kestrels in a flying 'v', Lange as
+**Screamer Actual**, Nadarajah among the pilots — and the name turns out to be a Terran bird farmers used to guard
+their flocks, loud enough that she had to look it up.
+
+**The patrol.** Two hours, and by the end Arc understands why she warned him it would get boring: three ships are
+docked and a fourth is still inbound through the gate, and the only real danger in the system is the kind of pirate
+"truly stupid or suicidal" enough to try it against Chel, Pinnacle and dozens of zero-g mechs. He has one moment of
+panic anyway, because of Phoebe. From orbit Vidako is a giant mudball under pale yellow cloud, Chel is gray and
+brilliant, and the **ISS Honorius** — the *Honor* — is a white dagger at the military docks: over eleven thousand
+tons, twin fusion reactors, two Kestrels or shuttles at a time, eighty-eight missiles, twin rail guns, four naval
+lasers and six automated anti-missile turrets. The third year gets the tour; the last year runs a week on Pinnacle, a
+week planet side and a week aboard.
+
+**What comes next.** Three ride-alongs watching, then two in the hot seat with Lange behind him, simulator time each
+afternoon under Lieutenant Goddard, a week back at San Teodoro for classes, and then — if everything goes well — a
+mech of his own as part of a wing on the Friday. Lange's own list is shorter and further out: an asteroid, a meteor
+out of the Kuiper belt, the ice planet, all of it before she ships out to fight the Na'xir. Arc thinks about Bhaskar
+and Ireti, and does not know whether they are alive.
+
+**The date.** The chapter is headed **5 October 2848** and opens "the morning after arriving"; ch. 117 put the
+party's lift up on Sunday **1 October**. Both are recorded and neither is treated as a correction.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The two-person trainer** | Egg pod, second seat, four batteries, thin rear armour | `07-` §2 |
+| **Screamer Wing** | Four Kestrels, Lange as Screamer Actual, Nadarajah | `12-` §3 |
+| **Hangar fourteen** | True zero-g, gray paint, catapult at 250 km/h | `12-` §6 |
+| **The course pipeline** | Three ride-alongs, two hot-seat, sims, Friday solo | `12-` §6 |
+| **Pinnacle life** | Green-sticker mess rule, the view, the traffic | `11-` §3 |
+| **The Honorius** | 11,000 t, reactors, 88 missiles, tour and rotations | `12-` §5 |
+| **The Olly** | The second teaching ship spelled differently | `12-` §5, §8 |
+| **Iceni's route and feed** | Blue line on the floor; sensor feed without control | `19-` §4 |
+| **Lange as instructor** | Screamer Actual, the paper bag, the list | `22-` |
+| **Nadarajah** | In the wing, "third year" | `22-` |
+| **Arc and Natalie** | First flight; the bacon | `22-` |
+
+**Matched already, and left alone.** Pinnacle Station, the elevator and the Kestrel flyby (`11-` §3, chs. 85, 92);
+zero-g hangars and the reason machines hang rather than stand (`12-` §6, ch. 81); the Kestrel's fit, 32 SRMs and
+chaff (`07-` §2, `12-` §7); the *Honorius* as the academy's decommissioned cruiser (`12-` §5, chs. 37, 44, 60); the
+*Ollie* as the second teaching ship (`12-` §5, ch. 116); Goddard as the zero-g instructor (`12-` §6, ch. 117);
+Lange's posting to Pinnacle (`22-`, ch. 110); Nadarajah on the *Proximan Princess* (`22-`, ch. 91); the skinsuit's
+shape-memory coils and mating collar (`07-` §2, ch. 82).
+
+**Open, filed where the docs keep them.** The Olly/Ollie spelling (`12-` §8, new). Nadarajah's class (`12-` §8, new).
+The carried list is in `21-canon-audit.md` §95.
+
+**Not added.** The author's note (the welcome to Jordan Dean, Henry Keegan and Ladon Moore, chapter 139 on Patreon,
+the Discord, the mech-stat link and the research note on pilot meals and South American guard birds), the
+advertisement for *Stillore: Shard and Canvas*, the page furniture, and the dramatis personae's annotations — "Idle
+thoughts on expanding the mech program... Maybe someday he'll get to put them into action...", "Sempai!", and
+"Eats the bacon and twists the knife."
