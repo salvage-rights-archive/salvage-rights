@@ -7991,3 +7991,88 @@ Singularity's claimed fourth-generation production match what it can actually bu
 numbered list.
 
 **Not added.** The capture is body-only: no author's note, cast list, advertisement or reading-progress prompt.
+
+## Chapter 142 — Jan Sänger
+
+**The bay.** Arc, Cassie and C'rise take an elevator to the Imperial Guard mech bay in the palace's third subbasement,
+with Jessica and a mixed escort. The car needs Cassie's thumbprint, her eye and Lyra's interface before it moves.
+Cassie explains the levels above: the first basement holds medical facilities, including an emergency surgical suite,
+gene therapy and organ growth from a blood sample; the second holds Guard barracks, kitchens, armouries, shooting
+ranges and a pool for water-rescue training. Jessica says the Guard has one mech squad and one wing, not counting
+Lynn and herself, and recruits only one or two neural-lace guards from each graduating class, sometimes none.
+
+**The bay itself.** The airlock opens onto a mezzanine halfway up a space more than a hundred metres long and half
+as high. The machines stand backed into wall cradles of catwalk, cranes, gantries and ammunition lifts rather than
+individual hangars. Four black Janissaries with purple and gold trim and a wing of Kestrels in the same colours are
+present; Lady Ren, Arc's Kestrel, C'rise's Pulsar and the Revenant Wolf are grouped near the airwalk, with a central
+corridor wide enough for a Culverin and a catapult at the far end. Two flat-bed grav-trucks carry plastic-wrapped
+mechs: an RD-3 Outrider variant for Jessica and a Culverin for Lynn. Natalie, Bill, Diane, Marlowe and the tech crews
+are waiting below.
+
+**Sänger.** Doctor Jan Sänger, head engineer for the Imperial Guard mech program and one of Lady Ren's designers,
+greets Cassie like a favourite uncle. He has white hair rising in wings from the sides of his head, a strong grip,
+and a notebook of ideas kept since Arc's duel. He calls Marlowe "Captain Amelia Raab" and corrects himself to
+Marlowe. He says the shop is authorized to put all four machines into fighting shape and has taken delivery of the
+two wrapped machines.
+
+**The refits.** Marlowe's Revenant Wolf gets Astra Labs' new metallic-hydrogen thrusters and Centauran Optics
+prototype ultrashort pulse lasers in place of its torso CO-4s; the pulses come at femtosecond intervals, beating the
+plasma haze and improving armour penetration at a heavy power cost. Lady Ren is repaired and its quad L-27s swapped
+for the new lasers; Cassie's request for digitigrade legs is deferred to simulations because of the balance change,
+the relearning, and the dysmorphia risk. C'rise's Pulsar is the first Sänger has examined; her father's engineers
+will replace the damaged crystals, and Sänger can upgrade the thrusters, add ablative armour for atmospheric entry
+without a drop pod, leave the psi-resonating rifle alone, and fit small shoulder or back missile packs. Jessica's
+RD-3 gets four drone docks at the cost of its shoulder hardpoints, with charging stations, adaptive camouflage,
+.50-calibre flechette guns and an upgraded pulse rifle; Cassie suggests plasma blades on its hips and Jessica
+declines. Lynn's Culverin is the hardest build: missile capacity traded for electronic countermeasures, an Outrider
+sensor suite, drone docks and upgraded computer cores, with four tons of EMP-hardened electronics and two tons of
+cooling; the drones can drill into a terminal remotely. Marlowe refuses to let Lynn pilot it until she qualifies.
+
+**Arc's Kestrel.** Sänger notes Arc has used a Tyro, a Janissary and a Kestrel, flew Lady Ren in a duel, and trained on an old Tagma. Arc asks for a machine
+that can carry the right loadout, keep up with his wing, threaten a ship, fight in atmosphere, duel another mech,
+and still have a hand and the ability to land and fight afterward. Cassie adds swords. Sänger says the Kestrel's
+limbs are vestigial — arms as weapon mounts, legs as thruster mounts — and shows the Blood Hawk, Beecher Red Crest's
+machine, as the closest starting point, warning that Red Crest's style will not fit Arc exactly. The other refits
+begin; Arc sits down with Sänger to work out the Kestrel.
+
+**Milla and Lucy.** Cassie says the two cadets were moved quietly from the Spur Wing to the palace medical basement
+once the crowds left, before the mechs were shipped. She promises a visit later that day or the next, and says Arc
+can finally use the retrovirus and recover before they return to Vidako.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The Guard bay** | Palace third subbasement, mezzanine, wall cradles, catapult | `11-`, `12-` |
+| **Guard establishment** | One Janissary squad, one Kestrel wing, few neural-lace recruits | `12-` |
+| **Sänger** | Head engineer, Lady Ren designer, refit plan | `22-` |
+| **Pulse lasers** | Centauran Optics prototype, femtosecond pulses, power cost | `07-`, `09-` |
+| **Thrusters** | Astra Labs metallic hydrogen for Revenant Wolf and Pulsar | `07-`, `09-` |
+| **Cassie's legs** | Digitigrade request deferred pending simulations | `22-` |
+| **C'rise's Pulsar** | Crystals, thrusters, ablative armour, missile packs | `22-` |
+| **Jessica's RD-3** | Four drones, shoulder hardpoints traded away | `12-`, `22-` |
+| **Lynn's Culverin** | ECM, sensors, drones, EMP-hardened electronics | `22-` |
+| **Arc's Kestrel** | Hand, landing, Blood Hawk starting point | `07-`, `22-` |
+| **Milla and Lucy** | Moved to the palace medical basement | `22-` |
+
+**Matched already, and left alone.** `07-` already had the CO-4, L-27, Astra Labs thrusters, Revenant Wolf and
+Kestrel limits; the sweep added the prototype pulse laser and the Blood Hawk. `09-` already had Centauran Optics
+and Astra Labs; their rows now carry the ch. 142 applications. `11-` already had the Imperial Palace; the Guard bay
+is a new row. `12-` already had the Imperial Guard and RD-3 variant; both now carry the ch. 142 detail. `22-` already
+had Marlowe, Jessica, Lynn, C'rise, Sänger, Beecher, Milla, Lucy, Arc and Cassie; the sweep added their detail and
+expanded Sänger's row.
+
+**The Raab slip.** Ch. 142 has Sänger start to call Marlowe "Captain Amelia Raab" and correct himself. The docs
+already carry **Amelia Raab Marlowe** from ch. 80 and the later material, so this is a confirmation of the name, not
+a new identity; the cast row records the slip.
+
+**Open, filed where the docs keep them.** No whole item closes. #27 is carried: Lynn is being fitted with a
+Culverin, but Marlowe still treats her as a cadet and will not let her pilot it until qualified, so she is not
+Cassie's fourth. #4 and #33 are carried: Milla and Lucy are now confirmed in the palace medical basement, but the
+cause and the state of their minds remain open. #12 and #13 are unchanged. The list remains at 44.
+
+**New questions, unnumbered.** Whether Cassie's digitigrade legs survive the simulations; what the Blood Hawk's
+actual loadout is; and what Sänger meant by "we" when he described the Kestrel's original design. None is added to
+the numbered list.
+
+**Not added.** The capture is body-only: no author's note, cast list, advertisement or reading-progress prompt.
