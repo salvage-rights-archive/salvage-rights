@@ -5873,6 +5873,155 @@ Lyra, is the chapter's quiet character beat.
 
 37. Who Vogel is trying to contact from the mountain, and whether there is a dissident cell or infiltrators on Vidako — `11-` §10 (new).
 
+## 101. Chapter 125 (Intel), checked
+
+**What the chapter adds.** The summit of Mount Tlāloqueh, and the purpose of the escape: not flight but
+construction. Cassie's Badger Squad finds **Amity Vogel**, **Lucy Dwyer** and **Milla Cieszyński** building a
+transmitter from looted machinery and a grav-truck generator, the two cadets silent and marked with red fractal
+tracery; the next morning **Commandant Marlowe** arrives with Taiwo, Iyer and Sixkiller and a broken leg, and
+briefs a ground assault that must take the three alive. It closes three open fates — the third escapee, the
+destination of the stolen Tyros, and Marlowe and Emonstone — and advances a fourth, Chief Jastrow's.
+
+**Where each claim sits.**
+
+1. **Mount Tlāloqueh** (`11-` §3, new row). Three thousand metres, the summit's bare rock and black grass, no
+death root, no zombie flies, and the clearing under a hundred metres across.
+
+2. **Badger Squad at the summit** (`12-` §3). Cassie's refusal to withdraw, Karisa's camo crawl and optical feed,
+the twelve-kilometre CO-4 range, and the camp moved thirty-five metres behind ten metres of rock.
+
+3. **The three escapees** (`11-` §3, `22-`). Vogel directing Dwyer and Cieszyński, the looted clothing, the
+fractal traceries, and the silence of the two cadets.
+
+4. **The transmitter** (`06-` §3, `11-` §3). A comm tower drawing more power than orbit needs, fed from both
+Tyros, with a grav-truck generator Lyra cannot account for.
+
+5. **The cornibus** (`13-`). An adult lying belly-up in the sun, indifferent to the women around it.
+
+6. **Jastrow** (`11-` §3, `22-`). The pinned arm, the amputation, the hospital, the cloned replacement and the
+months of therapy.
+
+7. **The relief squad** (`12-` §3, new row; `22-`). Taiwo, Iyer and Sixkiller in an Outrider and two Janissaries,
+Marlowe in the Revenant Wolf, and the overnight march.
+
+8. **Marlowe's plan** (`12-` §3). The cordon, the coordinated ascent, rail guns only, the three women taken alive,
+and "I have a plan for that" for the alien mind.
+
+9. **The entity** (`06-` §3). Unknown origin, gravity manipulation, probably engineered mirror-bacteria, and the
+doctors' theory that the infection is being used to control the two cadets.
+
+10. **The date** (`23-`, log). 10 October 2848, with the relief arriving the next morning.
+
+**What the sweep checked and corrected.**
+
+1. **`11-` had no Mount Tlāloqueh row** although `06-` §3 is titled "The entity under Mount Tlāloqueh" and the
+chapter is the first close look at the mountain. A row is added with the height, the summit's ground, the absence
+of death root and zombie flies, and the clearing.
+
+2. **Jastrow's row stopped at ch. 121**, half buried and not moving. Ch. 125 is the outcome: his arm was pinned
+for hours and had to be amputated, and he is in hospital facing a cloned replacement and months of therapy. The
+row is advanced, not rewritten.
+
+3. **Marlowe's row stopped with the building coming down around her.** Ch. 125 confirms she survived, with a
+broken leg in a fresh cast, and puts her in the field again. The row is advanced.
+
+4. **Emonstone's fate was left open by ch. 123.** Ch. 125 has Marlowe cite "Doctors Beckford and Emonstone" as the
+source of the control theory, so she survived and is well enough to consult. The row records it.
+
+5. **`13-`'s cornibus row had no summit animal.** The belly-up indifference is added as the chapter's own
+observation, with the chapter's note that it is contrary to every other encounter; the docs do not call it a
+taming.
+
+6. **Abioye Taiwo's rank is a split.** The row and ch. 57 have **Cadet Second Class** and "almost four years" at
+the academy; ch. 125's dramatis personae heads him **First class cadet**. Both readings are recorded and neither
+is adopted.
+
+7. **`07-`'s CO-4 row had no ch. 125 range corroboration.** Karisa's "twelve-klick range" is added to the row,
+which already carried the weapon's twelve-kilometre figure from ch. 129.
+
+8. **No document was found to contradict ch. 125.** The three fates it answers were open by design, and the
+pass records the answers rather than treating the earlier gaps as errors.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10 (carried, advanced).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8 (carried).
+
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
+
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
+
+27. Whether Lynn Clarke becomes Cassie's fourth — `12-` §8 (carried from §96).
+
+28. Whether Jessica Morrow survived, and what became of Doctor Seung and Chief Jastrow — Jessica is shown alive in ch. 122; Seung and Jastrow remain unaccounted — `11-` §10 (carried, advanced).
+
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
+
+30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 123's broadcast rules out the known weapons and the fleet has no match, but names neither attacker nor device — `11-` §10 (carried, advanced).
+
+31. The callsigns of Badger Two and Three — `12-` §8 (carried).
+
+32. Whether C'rise is sent down to the surface, and whether Arc escorts her — `12-` §8 (new).
+
+33. Whether a Kestrel can hold atmosphere long enough to be useful — Vee's 260 km/h floor against Natalie's five minutes — `07-` §9 (new).
+
+34. Who Vogel is trying to contact from the mountain, and whether there is a dissident cell or infiltrators on Vidako — `11-` §10 (new).
+
+35. What the transmitter on Mount Tlāloqueh is for, and why it draws more power than reaching a ship in orbit needs, with a grav-truck generator hooked into it — `11-` §10 (new).
+
+36. What Commandant Marlowe's plan for the alien mind is — `11-` §10 (new).
+
+37. Whether the cornibus on Mount Tlāloqueh is being controlled, and by what — `11-` §10 (new).
+
+38. What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and whether the two cadets can be saved — `11-` §10 (new).
+
+39. Whether Amity Vogel is directing the work of her own will, and who or what she expects the transmitter to reach — `11-` §10 (new).
+
 ## 102. Chapter 126 (Insertion), checked
 
 **What the chapter adds.** The insertion itself: C'rise is the asset Marlowe calls down to the mountain, and she
@@ -5936,8 +6085,6 @@ thousand metres. It ends with Milla Cieszyński shooting the pod apart at twelve
 
 **Open, and where it now lives.**
 
-**Provisional base:** section 101 had not been written when this pass ran, so the list below carries section 99's list plus this chapter's additions; the new questions from chapters 123–125 are to be merged when their sections land.
-
 1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
 
 2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10 (carried, advanced).
@@ -5998,16 +6145,24 @@ thousand metres. It ends with Milla Cieszyński shooting the pod apart at twelve
 
 30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 123's broadcast rules out the known weapons and the fleet has no match, but names neither attacker nor device — `11-` §10 (carried, advanced).
 
-31. Where Dwyer and Milla went with the two Tyros, and what they intend — ch. 126 has them on the mountain, firing on C'rise's drop pod; whether they meant to kill her, and who flies the second Tyro, are not said — `11-` §10 (carried, advanced).
+31. The callsigns of Badger Two and Three — `12-` §8 (carried).
 
-32. Whether Doctor Emonstone is among the dead or injured — Marlowe's broken leg is answered in ch. 123; Emonstone is not — `11-` §10 (carried, part-answered).
+32. Whether C'rise is sent down to the surface, and whether Arc escorts her — `12-` §8 (new).
 
-33. The callsigns of Badger Two and Three — `12-` §8 (carried).
+33. Whether a Kestrel can hold atmosphere long enough to be useful — Vee's 260 km/h floor against Natalie's five minutes — `07-` §9 (new).
 
-34. Whether C'rise is sent down to the surface, and whether Arc escorts her — `12-` §8 (new).
+34. Who Vogel is trying to contact from the mountain, and whether there is a dissident cell or infiltrators on Vidako — `11-` §10 (new).
 
-35. Whether a Kestrel can hold atmosphere long enough to be useful — Vee's 260 km/h floor against Natalie's five minutes — `07-` §9 (new).
+35. What the transmitter on Mount Tlāloqueh is for, and why it draws more power than reaching a ship in orbit needs, with a grav-truck generator hooked into it — `11-` §10 (new).
 
-36. Whether C'rise survives the fall from twelve kilometres, and what the two Tyros do next — `11-` §10 (new).
+36. What Commandant Marlowe's plan for the alien mind is — `11-` §10 (new).
 
-37. Who flies the second Tyro beside Milla — `11-` §10 (new).
+37. Whether the cornibus on Mount Tlāloqueh is being controlled, and by what — `11-` §10 (new).
+
+38. What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and whether the two cadets can be saved — `11-` §10 (new).
+
+39. Whether Amity Vogel is directing the work of her own will, and who or what she expects the transmitter to reach — `11-` §10 (new).
+
+40. Whether C'rise survives the fall from twelve kilometres, and what the two Tyros do next — `11-` §10 (new).
+
+41. Who flies the second Tyro beside Milla — `11-` §10 (new).

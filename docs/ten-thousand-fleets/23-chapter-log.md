@@ -6756,6 +6756,98 @@ personae's annotations — "Asserting authority. AI: Lyra", "Using the tools she
 Amarok", "Enjoys being given a job to do.", "Bearer of updates!", "Had not, in fact, brought a bathing suit.",
 "Noticing patterns.", "Messenger. AI: Whisper", "Very fashionable in his human hat."
 
+## Chapter 125 — Intel
+
+10 October 2848, the jungle on the lower slopes of Mount Tlāloqueh and then its summit. The day after the hunt for
+Old Crook Tooth, Cassie's Badger Squad is climbing southeast of San Teodoro, and Cassie spends the afternoon
+resolving to have *Lady Ren* retrofitted with **digitigrade legs**: the machine can theoretically touch thirty
+kilometres an hour on open flat ground, but across ravines, trees and ridges she is lucky to make a third of
+Karisa's Outrider. The gap leaves her alone with too much time to worry about Jessica, the academy and Arc, and
+with the choice of whether to keep climbing.
+
+**The climb.** The jungle thins as the ground rises, the canopy breaking into patches of open sky and the ridges
+turning to bare stone. Ana and the grav-truck catch up as the foliage clears enough for comms, and Rain comes
+through from twenty-five or thirty kilometres back: she has orders from Marlowe, a relief squad is coming, and
+something about a satellite that Ana could not hear. Cassie also has cornibus tracks on her optical sensors, which
+Lyra confirms against her records, and she turns away from the obvious route between two shoulders of rock rather
+than risk an ambush or a cliff brought down on her. She does not light the thrusters — a fifty-five-ton war
+machine flying through the air is the most obvious thing on any world — and tells Ana to find a camp and wait for
+Rain there.
+
+**The summit.** Cassie leaves Karisa to crawl the last ridge under adaptive camouflage and stream her optical feed
+back, then kneels *Lady Ren* against the cliff and gives the feed her whole attention. At three thousand metres the
+stunted trees are gone: the summit is half bare rock, half black grass and small brown shrubs with the occasional
+flash of red. **Death root does not grow that high**, and the cool wind keeps the zombie flies away. The camp is a
+rough clearing just under a hundred metres across: **two Tyros** on either side of a fire pit, and an adult
+cornibus lying belly-up in the sun, eyes lidded, paying the three women no attention at all — "It might as well
+have been a pet, a guard dog dozing while its masters went about their business." Power cables run from both Tyros
+to the highest point of the summit, and a jumble of looted machinery is piled there, including the generator from
+a grav-truck. Lyra reads it as **a transmitter, a comm tower**, drawing more power than anyone should need to
+reach a ship in orbit, with the grav-truck generator hooked in for a reason she cannot identify.
+
+**The three.** Amity Vogel is directing the work. Lucy Dwyer and Milla Cieszyński are with her, in mismatched
+looted clothing after the better part of two days in the jungle, and both their faces are half-covered in **dark red fractal
+traceries** that no longer look like a rash: angular patterns across cheeks and brows, curling around the eyes and
+into the hairline. Neither woman speaks in the whole time Karisa films them; Vogel gives the orders. Karisa gets
+the close shots, then warns that the two stolen CO-4s have a twelve-kilometre range. Cassie answers that they will
+not waste battery charge on a shot unless forced, and has the camp moved thirty-five metres so at least ten metres
+of rock sit between it and the summit. Rain arrives, and all four pilots of Badger Squad are together again.
+
+**Jastrow.** Over rations Rain gives the rest of Marlowe's message: a full squad is coming, though she wanted
+more and too many machines were damaged; tech crews are pulling replacements from storage, but "without Chief
+Jastrow—". His arm was pinned for hours before they could get him out of the rubble, and they had to amputate. He
+is in hospital. Karisa expects a cloned replacement and months of physical therapy, and does not think he will be
+back in the hangars until next year. Cassie promises to make sure he gets one and to take him to Terra herself at
+the semester break, and then thinks of Jessica, and of Isla, with no word on either.
+
+**The relief.** The squad from the academy marched through the night, and the guards pick up its transmission
+while the camp is still eating breakfast. Four machines arrive: **Abioye Taiwo** in an Outrider, **Vijay Iyer**
+and **Charlotte Sixkiller** in Janissaries, and the **Revenant Wolf**. Marlowe has one leg of her jumpsuit cut
+away around a **fresh cast**; Taiwo helps her down the rope ladder, Iyer carries her to a folding chair, and Taiwo
+climbs back for her crutch. Two Janissaries rather than another scout or a Culverin tell Cassie they are preparing
+for a frontal assault. Seven cadets and Eshika Kana gather round the commandant's map.
+
+**The plan.** Marlowe's brief is a cordon and a coordinated ascent. The targets are hostile and wanted alive: an
+**entity of unknown origin** with "the ability to manipulate gravity", and "some sort of probably engineered
+mirror-bacteria" which Doctors Beckford and Emonstone theorize is being used to control the two cadets. That rules
+out a nuclear strike from orbit, kinetic rounds and a missile strike from Ana's Culverin — "it's rail guns only
+for this." They will surround the peak, disable the stolen machines, destroy whatever is being built, and take
+everyone involved captive. Cassie asks about the alien mind, and Marlowe grins: "I have a plan for that."
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Mount Tlāloqueh** | Three thousand metres, no death root, no zombie flies, a summit clearing | `11-` §3, new row |
+| **Badger at the summit** | Karisa's camo feed, the camp moved thirty-five metres | `12-` §3 |
+| **The three escapees** | Vogel directing Dwyer and Cieszyński, building a transmitter | `11-` §3, `22-` |
+| **The transmitter** | A comm tower, Tyro power, a looted grav-truck generator | `11-` §3, `06-` §3 |
+| **The cornibus** | Belly-up, indifferent, "It might as well have been a pet" | `13-` |
+| **The CO-4 range** | Twelve kilometres, and Cassie's answer to it | `07-` §2 |
+| **Jastrow** | Arm amputated, hospital, cloned replacement, next year | `11-` §3, `22-` |
+| **The relief squad** | Taiwo, Iyer, Sixkiller and Marlowe, marched overnight | `12-` §3, `22-` |
+| **Marlowe's plan** | Cordon, coordinated ascent, rail guns only, taken alive | `12-` §3 |
+| **The entity** | Unknown origin, gravity manipulation, mirror-bacteria, control theory | `06-` §3 |
+| **The date** | 10 October; the relief arrives the next morning | log only |
+
+**Matched already, and left alone.** Mount Tlāloqueh as the entity's site (`06-` §3, chs 130, 132); the cornibus
+as Vidako's apex predator (`13-`, chs 11, 12, 37, 39, 112–114, 122); the quarantine trio and their escape (`11-`
+§3, chs 110–111, 121–122); Jastrow's hangars and storage problem (`22-`, chs 61, 108, 121); the Revenant Wolf's
+frame (`07-` §2, chs 80, 101, 112); Taiwo, Iyer and Sixkiller as pilots (`22-`, earlier chapters); Lyra reading a
+sensor suite (`19-`, chs 86, 111, 119).
+
+**Open, filed where the docs keep them.** What the transmitter is for, and why it needs more power than orbit
+(`11-` §10, new). What Marlowe's plan for the alien mind is (`11-` §10, new). Whether the summit cornibus is
+being controlled (`11-` §10, new). What the fractal tracery is, and whether the two cadets can be saved (`11-`
+§10, new). Whether Vogel is acting of her own will (`11-` §10, new). The carried list is in `21-canon-audit.md`
+§101.
+
+**Not added.** The author's note (chapter 145 on Patreon and the twenty-chapter lead, the Discord, the mech-stat
+link, "Tomorrow's a C'rise POV", and the apology that the mountain adventure will not finish before the weekend),
+the advertisement, the page furniture, and the dramatis personae's annotations — "Asserting authority. AI: Lyra",
+"Would actually prefer to nuke the mountain.", "Tough as [Censored]. AI: Amarok", "Relay in this particular comm
+chain.", "Being a forward scout is stressful.", and "Bearer of bad news. AI: Whisper".
+
 ## Chapter 126 — Insertion
 
 11 October 2848, Pinnacle Station over Vidako and then the drop toward the mountain. The morning of Commandant
