@@ -5429,3 +5429,91 @@ annotations — "Officially cleared to pilot Janissaries, now. AI: Iceni", "Pilo
 this scene", "Did not, in fact, get satisfaction in this chapter", "Pilots a Kestrel, though again, not in this
 scene. 100% correct it would have been more fun with Vijay instead of Christina", "Did not fall!" — nor the list's
 "thought" for "though", or the doubled hyphen after Aorangi's name.
+
+## Chapter 110 — Britta Lange
+
+9 September 2848, Academy Hill — the afternoon of the test, and the chapter that names the squad and gives the test
+its point. Arc drops out of unit 1056 to Natalie complaining that he has run into every tree in the jungle and that
+the paint job will have to be redone; he wants the weapons confirmed back to live fire before the lake, "I don't want
+to point a plasma accelerator at a cornibus and have nothing come out of the barrel", and Natalie promises the
+firing-range check, agrees to a drop pack — "You and your girlfriend" — and sets Moore and Tremblay to swapping
+batteries.
+
+**On the tarmac.** Christina Fortin stands at attention in front of Britta Lange while Libby watches. Lange, "her
+commander for this test", recommends demerits, and Libby approves two hundred without hesitation: "Cadet Second Class
+Fortin, you broke formation and threw your squad's plan entirely out within the first few seconds of the engagement.
+If those had been live weapons, you'd have paid for your stupidity with your life." Neither Lange nor Aorangi will
+take her on a patrol. Libby will discuss it with Marlowe and tells the cadets that, as far as they are concerned,
+that is the end of it.
+
+**The verdict, and the point.** Libby asks what that was, coming down off the cliff, and Arc explains he needed the
+rifle gone. Aorangi admits she "just about thought I was gonna shit my pants", Nadarajah that he "never even got near
+him", and both pass him; Lange says she would have been disappointed if he had not, then corrects the premise of the
+whole exercise: "No one makes the hour, Sandhurst. The point isn't to make the hour, it's to see how you respond when
+you're getting hit from all sides." Libby puts it plainer — "We wanted to see you fight under pressure. You're not
+actually meant to win" — and Arc, who made the hour anyway, is qualified on the Janissary and cleared to take his
+machine out "with the mole rats when they leave for the lake". Lange's advice is to practise the plasma accelerator he
+never had on Chel, and to look her up at Pinnacle Station when he comes for the Kestrel; Libby calls this "the easy
+test" and asks whether any of them will get up early "tomorrow for the princess".
+
+**The infirmary.** Lunch, Professor Void Skimmer's Torean grammar lecture, and a notification: Seung has pushed Arc's
+genetic treatment back a third time. Over dinner Cassie offers to walk down with him because she wants to see Milla,
+and asks C'rise along; C'rise agrees to "only what I find without going to look". Cassie's own test is tomorrow and
+she is not worried — "I could qualify on a Janissary in my sleep… I'm not even going to bother trying to break a
+record this time" — because nobody has told her the Janissary test is a hunt. Iceni admits to hinting to Lyra and to
+keeping the rest back, cannot send a live feed from beyond the academy net, and promises a data pack when Cassie is
+back in range. Arc wants popcorn for it.
+
+At the infirmary the front is ordinary: no MPs, no barriers, Corpsman Varnell at the desk. Cassie talks her way past
+"you're not immediate family" with the ward's own construction — negative pressure, filters, an airlock, an anteroom
+with a communication system — and with the fact that hospitals are where she has been going with her mother since she
+was thirteen. Seung, grey with exhaustion, gives Arc nothing on the treatment except permission to take the retrovirus
+into San Teodoro if he likes, "though it isn't their specialty", and a note at the front desk "to pull the virus from
+containment"; tells Cassie that a message has gone to Milla's family and that "her grandfather may make the trip", and
+that classwork is going to both patients' tablets; and agrees to walk the four of them down to the quarantine corridor
+only because Jessica threatens to make it an official request through Marlowe. C'rise's condition is "anything
+relevant" — "People have a right to a certain level of privacy" — and she keeps it. The elevator opens on sub-level
+two, and she sways: "There's something down here."
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Hunter Squad** | The name, and the squad as a body with a verdict | `12-` §3 |
+| **The test's purpose** | Pressure, not victory; "No one makes the hour" | `12-` §6 |
+| **The qualification** | Passed; the lake march with the mole rats | `12-` §6, `22-` |
+| **Fortin's demerits** | Two hundred, on Lange's recommendation | `12-` §6, `08-` |
+| **Fortin's class** | "Cadet Second Class Fortin" in the prose | `22-` |
+| **Lange out of the cockpit** | Hair, piercings, Pinnacle, the offer of tips | `22-` |
+| **Aorangi's tattoo** | Lips to chin, and the verdict on Arc's jets | `22-` |
+| **Nadarajah's verdict** | "I never even got near him" | `22-` |
+| **The retrovirus** | Held in containment; Seung's note | `07-` §4, `11-` §3 |
+| **Milla's family** | Morena, a message home, a grandfather | `22-`, `11-` §10 |
+| **The quarantine ward** | Negative pressure, airlock, anteroom | `11-` §3, new row |
+| **C'rise on sub-level two** | "There's something down here" | `11-` §10, new |
+| **The comms limit** | No live feed beyond the academy net | `19-` §5 |
+| **Tremblay's first name** | Bill | `22-` |
+| **Cassie's test tomorrow** | "The easy test", Thursday | `12-` §6 |
+
+**Matched already, and left alone.** The demerit band and the merits economy (`12-` §6, `08-`, chs. 9, 26, 78); the
+ch. 78 finding on Fortin's record (`12-` §6, `22-`); Milla's quarantine and Lucy Dwyer's (`11-` §10, chs. 98–107);
+Our Lady of Mercy as the city end of the academy's medical chain (`11-` §3, ch. 104); Void Skimmer as the only Torean
+on the faculty, teaching the Torean course (`12-` §6, ch. 97); Iceni and Lyra's private channel (`19-` §4, chs. 29,
+38); Jessica's reach into academy systems and her rank as a third class (`22-`, chs. 92, 98); the neural-lace surgery
+and the head shaved for it (`07-` §4, ch. 17); the Janissary's plasma accelerator as a weapon with no safe practice
+mode (`07-` §2, chs. 55, 109).
+
+**Open, filed where the docs keep them.** What C'rise feels on infirmary sub-level two (`11-` §10, new). What Milla
+caught, with the ward now described (`11-` §10, carried, updated). Whether Britta Lange is a spy, with her own
+chapter now on the page (`11-` §10, carried). How many hunters there were (`12-` §8, carried). Whether Cui Jia stays
+(`12-` §8, carried). Who Terra sends, and whether Cassie goes (`11-` §10, carried).
+
+**Not added.** The author's note (new Patreon subscribers Nathaniel Cenerini, Irae Writing and SiriB, Patreon at
+chapter 130, the Discord, the mech-stat link, and the note about volume three's falling action), the advertisement,
+the page furniture, and the dramatis personae's annotations — "LOL you're gonna run this test for Cassie? ::eats
+popcorn:: AI: Iceni", "Being very cunning. AI: Lyra", "Pilots a Kestrel, normally, thought not in this scene. Heading
+up to Pinnacle.", "'How's that working out for you?' - Britta", "::Poofs into view:: AI: Aegis", "Loves handing out
+demerits.", "Vote given.", "Much put upon.", "About to be spending her time repainting a mech.", "Immune to broken
+bones (according to him).", "Long suffering. Success. AI: Whisper", "Source of intelligence.", "Not a Christina fan.",
+"Currently manning a desk.", "Decidedly not going to the infirmary." — nor the list's repeated "thought" for
+"though".
