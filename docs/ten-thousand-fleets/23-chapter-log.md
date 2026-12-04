@@ -5517,3 +5517,78 @@ demerits.", "Vote given.", "Much put upon.", "About to be spending her time repa
 bones (according to him).", "Long suffering. Success. AI: Whisper", "Source of intelligence.", "Not a Christina fan.",
 "Currently manning a desk.", "Decidedly not going to the infirmary." — nor the list's repeated "thought" for
 "though".
+
+## Chapter 111 — The Ghost
+
+9 September 2848, the infirmary's sub-level two — the moment ch. 110 stopped on, told from inside C'rise. The
+elevator she wanted to flee, the two friends whose minds she shelters behind — Cassie's "steady core of stubborn
+determination and confidence, like a great column of stone", and Arc's day-to-day jumble wrapped round a grief that
+has shrunk but never gone — Jessica as "a tightly coiled spring of aggression", and Doctor Seung's exhaustion as a fog
+that C'rise's words blow away. The chapter wears its own difficulty openly: Imperial Standard has no vocabulary for
+what Shaii'en separates into **Vel'Va'Sin**, the quick idle thoughts, and **Marath Va'Sin**, the slow deep fears and
+griefs, so every explanation is translation and "failed just as often as it succeeded".
+
+**The fourth mind.** Seung counts **three patients** — Cieszyński, Dwyer, and **Doctor Vogel**, who "doesn't actually
+seem to be infected" and whom Seung cannot hold much longer "despite what Marlowe wants". C'rise counts **four
+minds**: three human and familiar from a year of proximity, and one "different… Not human", slippery, "only half
+present", thinking in words and images she has never met — animal minds, by contrast, are shallow, a few emotions
+round a bundle of instincts. She cannot say whether it is Na'xir, having never felt one of their minds. Jessica calls
+in a team and the commandant and refuses to open the door until backup is there.
+
+**The guard deployed.** What comes is the Imperial Guard as a fighting detail rather than a discreet one: armoured
+exosuits with contoured braces hooked into powered systems, black helmets whose visors double as screens, handguns
+and cut-down rifles instead of the cadets' flechette rifles, and every one of them a woman — a concession the emperor
+made to Cassie's comfort. Marlowe arrives with two MPs the guards leave outside, is "not best pleased" with Seung for
+not making the request official, and takes C'rise, Morrow, Seung and two guards down. Arc and Cassie are sent back to
+the dorm under escort, which is how Arc learns that the guard net calls her **"Celestial"**. C'rise promises her
+friends a report by thought — "I'll tell you what happens when I get back" — and Marlowe's instruction is to stay at
+her side and answer only her.
+
+**The corridor.** Six isolation rooms, half occupied: Milla in the first on the right beside the elevator, Lucy Dwyer
+in the last on the same side with an empty room between them, Vogel in the middle on the left with her lights off and
+a half smile. The rash has spread up the side of Milla's face in "strangely thin, geometric lines" that remind C'rise
+of fractals, and both cadets are afraid with a "barely suppressed panic". The mind is gone. Vogel knows: "It was my
+husband, of course… Daniel was here. He comes to talk to me at night, to keep me company when I'm alone." Jessica
+answers that Daniel Brantly has "been dead for a decade now"; Vogel says he "didn't die, he just… changed", that this
+is why she went back to K2-155d, "to find him", and that he is "not weighed down by a physical body anymore" and "not
+going to hurt anyone". Seung puts the two infected students in front of her; Vogel shrugs, turns her back and
+disappears into the dark. One of the guards mutters that she is "absolutely crazy… Talking to ghosts", and C'rise,
+certain of what she felt, is just as certain the mind was not human.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The four minds** | Three patients, four minds, one not human | `11-` §10, `22-` |
+| **The third patient** | Vogel in quarantine, and not infected | `11-` §10, `22-` |
+| **Why Vogel went back** | "To find him"; he "changed" | `11-` §10, `22-` |
+| **Daniel Brantly** | Present at night, without a body | `22-`, `11-` §10 |
+| **The guard detail** | Exosuits, weapons, all women | `12-` §4, `07-` §1 |
+| **The code name** | "Celestial", on the guard net | `12-` §4, `22-` |
+| **The corridor** | Six rooms, who is in which | `11-` §3 |
+| **Milla's rash** | Up the side of her face, fractal lines | `11-` §10 |
+| **The hand cannon** | Fifty-calibre flechette, one ammunition | `12-` §4, `07-` §1 |
+| **C'rise's language** | Vel'Va'Sin and Marath Va'Sin | `species/leshii.md` §6 |
+| **The lace she will not take** | A blade might sever her from the Mentality | `species/leshii.md` §2 |
+
+**Matched already, and left alone.** The LeShaii words and the languages-without-translation argument
+(`species/leshii.md` §6, `species/alukan.md`, `species/torean.md`, all already citing ch. 111 from the first build);
+Milla's quarantine and Dwyer's (`11-` §10, chs. 98–110); the infirmary's sub-level two and its airlock
+(`11-` §3, ch. 110); Jessica as Cassie's bodyguard and a third class (`22-`, chs. 92, 98); Marlowe's AI **Amarok**
+(`11-` §7, `19-` §6, ch. 101); the guard's own AI **Aegis** (`12-` §4); Cassie's mind-quieting lessons with C'rise
+(`species/leshii.md`, ch. 107); the Na'xir as the one enemy whose minds C'rise has not met (`06-` §1).
+
+**Open, filed where the docs keep them.** What the fourth mind was, now that the sensing is answered and the thing is
+not (`11-` §10, narrowed). What became of Daniel Brantly (`11-` §10, new). What Milla caught, with the rash now
+spreading across her face (`11-` §10, carried). Whether Britta Lange is a spy (`11-` §10, carried). How many hunters
+there were (`12-` §8, carried). Whether Cui Jia stays (`12-` §8, carried).
+
+**Not added.** The author's note (the welcome to Jessica Horvath Williams, Patreon at chapter 131, the Discord, the
+mech-stat link, and the design note about languages being more granular where their speakers need them — the Inuit
+snow example and the wish for the LeShaii to have more words than "thought" or "feeling"), the advertisement, the
+page furniture, and the dramatis personae's annotations — "Never, ever, going to forget his girlfriend's codename.
+Not yet considering that he may one day have one, also. AI: Iceni", "Has embarrassing code-name. AI: Lyra", "Wife of
+Catalina, Captain and Commandant of the academy, Ace pilot of the Revenant Wolf. Not best pleased with Doctor Seung.
+AI: Amarok", "Loves her ghost husband. Will do anything for her ghost husband. Totally and completely sane.",
+"Immediately calls in reinforcements. AI: Aegis", "Currently in quarantine and quite frightened.", "In over her
+head.", "Running into language difficulties."
