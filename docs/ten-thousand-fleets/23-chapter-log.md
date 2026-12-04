@@ -6859,7 +6859,7 @@ front of it and Lieutenant **Tero Goddard** standing at his shoulder.
 surface, and the asset is C'rise and her Pulsar. A communications satellite has been moved into geosynchronous orbit
 to support the assault. Goddard explains the delivery — a **drop pod**, "a bulb of ablative shielding" with bolts
 the pilot can blow once she is low enough to take over on thrusters, and a low-altitude drop she has already
-practised. "We have a few around for training exercises." C'rise is to come down on the mountain, link up with
+practised; the station keeps a few pods around for training. C'rise is to come down on the mountain, link up with
 Marlowe's two squads and support the assault under her command, with Goddard leading an escort of two more pilots
 and an ad-hoc wing.
 
