@@ -21,7 +21,6 @@ import {
   bv1AmmoEntry,
   bv1Entry,
   launcherOfOneShot,
-  ARTEMIS_AMMO,
   isArtemisAmmo,
   BV1_BOOK,
   BV1_LEVEL_THREE,
