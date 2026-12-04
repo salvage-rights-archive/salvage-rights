@@ -8076,3 +8076,98 @@ actual loadout is; and what Sänger meant by "we" when he described the Kestrel'
 the numbered list.
 
 **Not added.** The capture is body-only: no author's note, cast list, advertisement or reading-progress prompt.
+
+## Chapter 143 — Franken-Mech
+
+**The Franken-Kestrel.** Sänger tells Arc that Cassie's leg request is a problem: a stock Kestrel is eighty tons,
+outmassing every ground machine short of a Riptide, and the closest production base is a Culverin. Natalie notes the
+Culverin is ten tons lighter; Sänger says the frame tolerances can take the load, and Culverin parts should be
+sufficient. He shows a proposed microgravity landing claw — bare, unarmoured, usable on Chel but not on a terraformed
+world — and says it is the least change. Culverin legs would change the flight profile and cost fuel, though the new
+thrusters should compensate enough to avoid losing performance. Natalie proposes stripping the Culverin legs to
+structure and artificial muscles, with new fuel lines, shaving a couple of tons from each; Arc chooses that over the
+claws.
+
+**The arms.** Sänger offers a tested Blood Hawk armature for two plasma blades; Arc refuses to learn a new fighting
+style. He keeps the left arm's integrated naval laser and asks for a right hand that can hold a handheld rail gun,
+with the recoil handled by thrusters and Iceni. Sänger says the right arm has no built-in weapon yet. Arc rejects the
+flamethrower for zero-g and doubts light lasers or smaller autocannons are worth the mass. Natalie suggests a plasma
+shield; Sänger warns it needs trace atmosphere, and notes the anti-missile turret behind the head. Arc chooses the
+shield and says Iceni can toggle it off in vacuum. The schematic looks like a Frankenstein-mech; Sänger promises the
+armour redesign will pull it together after the muscles, electronics and fuel lines.
+
+**Authorization.** Arc asks whether an academy mech can be changed this far. Sänger says the emperor personally sent
+him a message to get Arc's mech into fighting shape: if it is possible under the Imperium's physics, they will make
+it happen; if not, they will kludge something together.
+
+**The debriefing.** That afternoon Arc is directed to a room on the Imperial Guard subbasement level that looks like
+a therapist's office: muted colours, carpet, potted plants, a small fountain and deep cushioned chairs. Wik Void
+Skimmer, Monica Yarborough, Commander Seifert and a steel-gray-haired rear admiral, Bastari, are waiting. Wik says
+Bastari represents fleet and Seifert the Guard, but this is an intelligence debriefing run by Wik and Yarborough.
+
+**The memory pull.** Wik asks Arc and Iceni to consent to pulling relevant records. Yarborough names the arrival at
+Academy Hill and the conversation with Milla on 13 August, the infirmary visit on 9 September, and everything from
+the catapult launch off Pinnacle Station to the jungle landing on 11 October. Iceni is flattered to be consulted
+after being told it could not testify at a court martial; Arc agrees. Bastari asks for the Kestrel's flight logs;
+Seifert says they were pulled when the mechs were moved and will be copied to her.
+
+**The questions.** Yarborough asks when Arc first suspected the K2-155d expedition was a threat. He says not the
+first day — he was jealous of Milla's merits and sorry she was stuck moving crates. Wik says the materials are
+confiscated and some carvings are interesting. Yarborough shows Arc a weathered carving of a roughly humanoid figure
+with two legs, two arms, a symmetrical body and a head extending into a frill. Arc has never seen it; Wik calls the
+identification with what C'rise killed a best guess, refuses to give a name, and says the incident is classified.
+Bastari objects to raising Arc's clearance.
+
+**The descent.** Arc traces his suspicion to the spreading infection and Lucy's infirmary stay, then Jessica's update
+after the patrol. Bastari tells him a student's job is to learn and report, not to have prevented it. Wik asks how
+the descent was decided. Arc says C'rise's drop pod was hit, Goddard denied the first request, the four waited in
+geostationary orbit with a video feed and Pika's firing solution, and after seeing lasers bend he requested again.
+Goddard agreed after his argument that the cost was only fuel if they were wrong. Seifert says he was right; Arc says
+he is glad they got everyone through, and Yarborough answers, "Everyone except Amity Vogel." Arc says he considered
+her an enemy combatant by then.
+
+**The beacon.** Wik asks what happened after the communications blackout. Arc describes the entity's psychic attack,
+C'rise as the only voice on the ground, passing her request to Goddard, disabling the stolen Tyros on the first pass
+and coming around for Vogel's beacon. Wik asks why they fired on the beacon when the signal was already sent and
+Vogel was beside it. Arc says he did not make the call but agreed with it, and recalls Goddard saying, "Fuck that. No
+one gets to send a response." Bastari smiles and says it is the first time she has heard that detail. Wik says he
+would have preferred the beacon left running and Vogel taken alive for questioning; Bastari defends the pilots and
+Goddard's authority.
+
+**The question and the order.** Arc asks whether the entity was the last of its kind and whether more are waiting to
+answer the signal. Wik says the matter is above Arc's clearance, that analysts will study the signal and watch for a
+response, that the artifacts are being studied, and that K2-155d is under quarantine with no further expeditions.
+Iceni notes he did not answer; Arc agrees but does not push. Wik orders the agreed memory files transferred to
+Yarborough's tablet and designates the events on and around Mount Tlāloqueh on 10 October, and what led up to them,
+as restricted: Arc may not discuss them with anyone who was not present without authorization, on pain of
+disciplinary and legal action including expulsion. Arc acknowledges and is dismissed.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **The Franken-Kestrel** | Culverin legs, right hand, rail gun, plasma shield | `07-`, `22-` |
+| **The leg problem** | Stock Kestrel 80 t; Culverin base; stripped legs | `07-`, `22-` |
+| **The arms** | Left naval laser, right hand, Blood Hawk alternative | `07-`, `22-` |
+| **Authorization** | The emperor personally ordered Arc's mech refit | `22-` |
+| **The debriefing** | Wik, Yarborough, Seifert, Bastari; Iceni memory pull | `19-`, `22-` |
+| **The carving** | Frilled humanoid; identification a best guess | `11-`, `22-` |
+| **The descent and beacon** | Goddard's calls, Vogel, the beacon strike | `22-` |
+| **The restriction** | Mount Tlāloqueh events restricted; K2-155d quarantined | `06-`, `11-`, `22-` |
+
+**Matched already, and left alone.** `11-` already had K2-155d, the Guard mech bay and the palace sub-basements;
+the quarantine and debriefing room are new. `06-` already had the entity from K2-155d; it now carries the quarantine.
+`07-` already had the Kestrel, Culverin, rail gun and plasma shield; the Franken-Kestrel is a new planned row.
+`19-` already had Iceni; it now carries the memory consent and transfer. `22-` already had Wik, Yarborough,
+Seifert, Sänger, Natalie and Arc; the sweep added their detail and a Bastari row.
+
+**The interstitial.** The capture contains a Royal Road anti-piracy line in the middle of the page ("RoyalRoad is
+the place where this author publishes the chapter, while this copy was not permitted. Reading there supports the
+writer."). It is page chrome, not story text, and is not added.
+
+**Open, filed where the docs keep them.** #43 closes: the debriefing itemizes what Intelligence wants from Arc and
+names **Wik** as Director Void Skimmer. Its number is refilled with the carved humanoid's identity so the list
+remains at 44. #27 is carried: Lynn is still a cadet and not Cassie's fourth. #4 and #33 are carried: the cause and
+the state of Milla's and Lucy's minds remain open. #12 and #13 are unchanged.
+
+**Not added.** The capture is body-only: no author's note, cast list, advertisement or reading-progress prompt.
