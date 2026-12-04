@@ -11,6 +11,7 @@ import { changedSinceImport } from "../../rules/mordel";
 import { levelOfRecord, levelRow } from "../../rules/levels";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import type { GameId } from "../../data/rulesets";
+import { jumpPackMP } from "../../rules/bv1";
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import { armorTypeAt, layout as buildLayout, locationName, mechTypeOf, patchworkActive, structurePoints, totalHeatSinks, walkMP, weights } from "../../rules/mech";
 import { configurationLevel } from "../../rules/omni";
@@ -175,7 +176,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     run: moved === null ? DASH : String(moved.run),
     walkBest: moved !== null && walkMost > moved.walk ? String(walkMost) : undefined,
     runBest: moved !== null && runMost > moved.run ? String(runMost) : undefined,
-    jump: penalty.noJump ? "0" : taken(jumpJets, jumpJets > 0 ? penalty.jump : 0),
+    jump: `${penalty.noJump ? "0" : taken(jumpJets, jumpJets > 0 ? penalty.jump : 0)}${jumpPackMP(record, catalog) > 0 ? ` (${String(jumpPackMP(record, catalog))} with the jump pack)` : ""}`,
     movementNote: [...(moved === null || record.configuration !== "quadvee" ? [] : [quadveeVehicleMode(record, moved.walk, moved.run)]), ...penalty.short].join("; ") || undefined,
     tons: String(record.tons),
     frankenmech: record.frankenmech !== undefined,
