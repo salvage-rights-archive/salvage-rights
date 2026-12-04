@@ -79,7 +79,7 @@ that a correction upstream is a one-line change here, never a rewrite.
 | Libby | The voice of academy procedure — and in ch. 58 the voice of the queue: over forty qualification runs to get through, one a day, and no slot for a princess before 18 March, because "You won't find any special treatment here, cadet" | 58, 72, 96 |
 | Rain Makani | Alu'kan fourth-class cadet, Cassie's roommate | 101 |
 | Britta Lange | Name chapter; readers use it for the survival-minded cadet | 110 |
-| Lady Ren | Marlowe's machine and the yardstick for a heavy duel | 112 |
+| Lady Ren | Read as Marlowe's machine and the yardstick for a heavy duel — **a reader's slip**: ch. 112 has Cassie piloting her own refit, and Marlowe in the Revenant Wolf | 112 |
 | Ogden | The book's least-liked antagonist; readers want him replaced | 42 |
 | Duke and Duchess Montalban | Hosts on Vidako; political operators | 38 |
 | Altair Janus Solaris | Emperor of the Imperium Stellaris, first named here | 140 |
