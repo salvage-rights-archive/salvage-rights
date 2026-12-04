@@ -9,7 +9,7 @@ import { inGame, lendsStarLeague, lineage, onlyEditionsAllow, reachesListed, row
 import type { GameId } from "../data/rulesets";
 import type { UnitId } from "../data/units";
 import { DEFAULT_UNITS } from "../data/units";
-import { ROW_CHANGES_BY_EDITION } from "../data/equipment/master-rules";
+import { MASTER_RULES_REVISED_ONLY_ROWS, ROW_CHANGES_BY_EDITION } from "../data/equipment/master-rules";
 import { SHEET_ALIASES, sheetNameVariants } from "../data/equipment/names";
 import { PHYSICAL_BV } from "../data/bv";
 import { FORMULAS, physicalDamage, resolveFormula } from "./formulas";
@@ -393,7 +393,7 @@ export function loadCatalog(): Promise<Catalog> {
       import("../data/equipment/gothic"),
       import("../data/equipment/maximum-tech"),
     ]);
-    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
+    return createCatalog(expand([...weapons.WEAPONS, ...ammunition.AMMUNITION, ...MASTER_RULES_REVISED_ONLY_ROWS, ...other.OTHER, ...gothic.GOTHIC_EQUIPMENT, ...maximumTech.MAXIMUM_TECH_REVISED_ROWS]), { gothic: gothic.GOTHIC_OVERLAY }, ROW_CHANGES_BY_EDITION);
   })().catch((error: unknown) => {
     loading = undefined; // let a later call try again
     throw error;

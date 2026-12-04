@@ -5,7 +5,7 @@
 // munitions (pp. 76-77, 131, 133, 141-146), the single-shot launchers (p. 140) and the rounds no current book prints (the Flare
 // LRM, incendiary and Clan precision autocannon, Clan Narc explosive and Clan Swarm-I rounds), whose rows carry `onlyEditions`. Plain data.
 
-import type { EditionChanges, EditionRowChange } from "../../rules/catalog";
+import type { EditionChanges, EditionRowChange, EquipmentGroup } from "../../rules/catalog";
 import { MAXIMUM_TECH_REVISED_ROW_CHANGES } from "./maximum-tech";
 
 const page = (printed: number, ids: string[]): [id: string, page: number][] => ids.map((id) => [id, printed]);
@@ -131,6 +131,27 @@ export const MASTER_RULES_REVISED_ROWS: Record<string, EditionRowChange> = {
   // Any tonnage may be set aside (p. 127 allows any, p. 135 states no lot) and power amplifiers come in tenths (p. 128), so a vehicle reaches its exact tonnage only in steps of a tenth (our reading).
   "cargo-standard-is": { removeUnits: ["mech", "industrialmech"], amount: CARGO_SIZE }, "cargo-standard-clan": { removeUnits: ["mech", "industrialmech"], amount: CARGO_SIZE },
 };
+
+/** The rounds only this edition prints, moved from the ammunition table with the rows unchanged. The catalog expands them straight after the ammunition, so its order is as it was. */
+export const MASTER_RULES_REVISED_ONLY_ROWS: EquipmentGroup[] = [
+  // Rounds only BattleTech Master Rules, Revised Edition prints (read against its page images), hidden from every other edition (`onlyEditions`). The book prints no dates:
+  // each row takes the span of its nearest row (the incendiary autocannon round the flechette round's, the Clan precision
+  // round the Clan armor-piercing round's, the Flare LRM the incendiary LRM's, the Clan Narc explosive pod the Clan Narc beacon's, the Clan Swarm-I round the Inner Sphere Swarm-I round's: its entry, p. 143, names no maker or tech base and no erratum limits it) and is marked inferred. Each has the shape of that
+  // nearest row: the Narc pods carry six, and the missile and autocannon rounds carry the launcher's own shots (`feeds`)
+  // or, for the autocannon rounds, none of their own, as the rows beside them do: the shots they print on a sheet come from the standard autocannon on the unit, by the row's edition override (`feeds: ["ac"]`, half for armor-piercing and precision, p. 133), which the other editions do not have. Only standard launchers take a Flare round (p. 141), so it feeds the LRM alone.
+  {
+    defaults: { kind: "ammunition", cite: { book: "BattleTech Master Rules, Revised Edition", page: 133 }, checked: "page", onlyEditions: ["master-rules-revised"], tons: 1, slots: 1, yearsInferred: true },
+    items: [
+      { id: "ammo-incendiary-ac-is", name: "Incendiary Autocannon Ammo", techBase: "inner-sphere", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3055 }] },
+      { id: "ammo-incendiary-ac-clan", name: "Incendiary Autocannon Ammo", techBase: "clan", editions: { "master-rules-revised": { feeds: ["ac"] } }, availability: [{ from: 3105 }] },
+      { id: "ammo-precision-clan", name: "Precision Autocannon Ammo", techBase: "clan", editions: { "master-rules-revised": { feeds: ["ac"], shotsFactor: 0.5 } }, availability: [{ from: 3105 }] },
+      { id: "ammo-flare-lrm-is", name: "Flare LRM Ammo", techBase: "inner-sphere", feeds: ["lrm"], availability: [{ from: 2342 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 141 } },
+      { id: "ammo-flare-lrm-clan", name: "Flare LRM Ammo", techBase: "clan", feeds: ["lrm"], availability: [{ from: 2825 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 141 } },
+      { id: "ammo-swarm-i-clan", name: "Swarm-I LRM Ammo", techBase: "clan", feeds: ["lrm"], availability: [{ from: 3057 }], units: ["mech", "industrialmech", "vehicle"], cite: { book: "BattleTech Master Rules, Revised Edition", page: 143 } },
+      { id: "ammo-narc-explosive-clan", name: "Narc Missile Beacon (Explosive) Ammo", aliases: ["Narc Explosive Ammo"], techBase: "clan", shotsPerTon: 6, availability: [{ from: 2828 }], cite: { book: "BattleTech Master Rules, Revised Edition", page: 146 } },
+    ],
+  },
+];
 
 /** The tables of row changes by edition id, for the catalog: Master Rules, Revised, with the Maximum Tech rows it adds. An edition declared against it reads this table through its lineage. */
 export const ROW_CHANGES_BY_EDITION: EditionChanges = { "master-rules-revised": { ...MASTER_RULES_REVISED_ROWS, ...MAXIMUM_TECH_REVISED_ROW_CHANGES } };

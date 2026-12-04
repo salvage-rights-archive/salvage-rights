@@ -4,14 +4,17 @@
 // caller that passes no edition gets Classic's answer. No equipment lives here: which catalog rows, chassis parts and body types
 // a game offers is the `games` field on those rows (absent means Classic only), and the few Gothic values that differ from a
 // catalog row are the sparse overlay in data/equipment/gothic.ts (gothic-design s.2, s.2.1). Plain data and small lookups.
-import { PARTS_IN_BOOK, PARTS_IN_EDITION, RULES_LEVELS, partFacts } from "./chassis";
+import { MECH_TYPES, PARTS_IN_BOOK, PARTS_IN_EDITION, RULES_LEVELS, partFacts } from "./chassis";
 import type { RulesLevel } from "./chassis";
-import { ALL_EDITIONS, DEFAULT_EDITION, ERAS, SUB_ERAS } from "./editions";
+import { CURRENT_EDITION_PRINTS, apocryphalWalk, kindOf } from "./apocryphal";
+import type { Apocryphal, WalkStep } from "./apocryphal";
+import { ALL_EDITIONS, BOOKS, DEFAULT_EDITION, EDITIONS, ERAS, LEGACY_EDITIONS, SUB_ERAS } from "./editions";
 import type { Edition, EraRow } from "./editions";
-import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
-import { MAXIMUM_TECH_REVISED_LIST, MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS } from "./equipment/maximum-tech";
+import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_ONLY_ROWS, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
+import { MAXIMUM_TECH_REVISED_LIST, MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS, MAXIMUM_TECH_REVISED_ROWS } from "./equipment/maximum-tech";
 import { MASTER_RULES_REVISED_RULES } from "./master-rules";
 import type { EditionRules } from "./master-rules";
+import { unitListing } from "./master-rules-units";
 import type { EditionUnits } from "./master-rules-units";
 import type { PageMap } from "./edition-diff";
 
@@ -71,6 +74,8 @@ export interface Ruleset {
   openAt?: RulesLevel;
   /** Where an older edition builds differently from TechManual, and how (data/master-rules.ts). Absent: the existing rules, unchanged. */
   rules?: EditionRules;
+  /** What an older edition lists and this one lacks (data/apocryphal.ts `apocryphalWalk`), each at Licensed non-canon with the older book and page. Absent: none. Nothing offers these yet. */
+  apocrypha?: ReadonlyMap<string, Apocryphal>;
 }
 
 /** What a row with no `games` field belongs to. */
@@ -124,7 +129,7 @@ export const GOTHIC: Ruleset = {
 const MAXIMUM_TECH = "Maximum Tech, Revised";
 /** Everything the Master Rules book lists, at its Level Two (printed p. 6: none of its rules is Level Three). */
 const REVISED_EQUIPMENT = listing(MASTER_RULES_REVISED_RULES.book, "standard", [...MASTER_RULES_REVISED_LIST, ...MASTER_RULES_REVISED_VEHICLE_LIST]);
-const REVISED_PARTS = listing(MASTER_RULES_REVISED_RULES.book, "standard", PARTS_IN_EDITION["master-rules-revised"] ?? []);
+const REVISED_PARTS = listing(MASTER_RULES_REVISED_RULES.book, "standard", [...(PARTS_IN_EDITION["master-rules-revised"] ?? []), ...(MASTER_RULES_REVISED_RULES.units === undefined ? [] : unitListing(MASTER_RULES_REVISED_RULES.units))]);
 // Maximum Tech's Level Three lists join them (a key the Master Rules book lists keeps that lower listing). The items it lists but prints no weight for are cited to the book their catalog row comes from.
 listing(MAXIMUM_TECH, "experimental", MAXIMUM_TECH_REVISED_LIST, REVISED_EQUIPMENT);
 for (const { id, book, page } of MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS) if (!REVISED_EQUIPMENT.has(id)) REVISED_EQUIPMENT.set(id, { level: "experimental", book, page, weightFrom: true });
@@ -228,7 +233,11 @@ export const rowListed = (id: string, ruleset: Ruleset): boolean => ruleset.equi
 export const listedPage = (id: string, ruleset: Ruleset): number | undefined => ruleset.equipment?.get(id)?.page;
 
 /** The list that offers an equipment row (by catalog id) or a part (`kind:key`) to the ruleset's edition: its level, book and printed page. Undefined where the edition keeps no list or does not list it. */
-export const listedLevel = (kind: "equipment" | "part", key: string, ruleset: Ruleset): ListedBy | undefined => (kind === "equipment" ? ruleset.equipment : ruleset.parts)?.get(key);
+export const listedLevel = (kind: "equipment" | "part", key: string, ruleset: Ruleset): ListedBy | undefined => {
+  const list = kind === "equipment" ? ruleset.equipment : ruleset.parts;
+  // An edition that keeps lists reaches what an older edition lists and it lacks at Licensed non-canon, with the older book and page.
+  return list?.get(key) ?? (list === undefined ? undefined : ruleset.apocrypha?.get(key)?.listed);
+};
 
 /** Whether a record of the edition may have the catalog row at all: the edition lists it, and a row only some editions print (`onlyEditions`) names this one.
  * Every place that offers or accepts catalog rows asks this, not `rowListed` alone. */
@@ -317,3 +326,83 @@ export const partOffered = (kind: string, key: string, editionId: string | undef
 
 /** Whether a row may be offered in the game to a unit at `level`: it is on the game's list, or the lists are open at that level. */
 export const inGame = (games: readonly GameId[] | undefined, ruleset: Ruleset, level: RulesLevel | undefined, rowLevel?: RulesLevel): boolean => listed(games, ruleset) || listsOpen(ruleset, level) || fanMadeOpen(rowLevel, ruleset, level);
+
+// What each edition lacks that an older one had (plan 1998, task 4): the walk of data/apocryphal.ts over the current editions and each older edition, newest first. Gothic is another game and is not in it.
+const NO_APOCRYPHA: ReadonlyMap<string, Apocryphal> = new Map();
+/** What an edition lacks that an older edition lists, or nothing. */
+export const apocryphalIn = (editionId: string | undefined): ReadonlyMap<string, Apocryphal> => rulesetOf(editionId).apocrypha ?? NO_APOCRYPHA;
+/** The apocryphal entry for a key, where a unit at `level` reaches it (Licensed non-canon or above). */
+export const apocryphalAt = (key: string, editionId: string | undefined, level: RulesLevel | undefined): Apocryphal | undefined =>
+  level !== undefined && rank(level) >= rank("licensed-noncanon") ? apocryphalIn(editionId).get(key) : undefined;
+
+/** A BattleMech's weights in the edition, as `weight:N`: the range the book prints (`EditionRules.tonnage`, else the BattleMech range of MECH_TYPES) at the first level of the ladder, on the construction page, and Level Three's
+ * very light tonnages where the edition lists them (Maximum Tech p. 64) at its level. */
+export function mechWeights(ruleset: Ruleset): ReadonlyMap<string, ListedBy> {
+  const out = new Map<string, ListedBy>();
+  const rules = ruleset.rules;
+  if (rules === undefined) return out;
+  const mech = MECH_TYPES.find((row) => row.id === "mech")?.tonnage;
+  const range = rules.tonnage ?? (mech === undefined ? undefined : { min: mech.min, max: mech.max, step: mech.step, page: rules.constructionPage });
+  const level = ruleset.levels[0] ?? "standard";
+  if (range !== undefined) for (let tons = range.min; tons <= range.max; tons += range.step) out.set(`weight:${String(tons)}`, { level, book: rules.book, page: range.page });
+  const three = rules.levelThree;
+  if (three !== undefined) for (const tons of three.options.veryLight.tons) out.set(`weight:${String(tons)}`, { level: three.level, book: three.book, page: three.options.veryLight.page });
+  return out;
+}
+
+/** The ids of the catalog rows only some editions print: the rounds of the Master Rules book and Maximum Tech rows that name an edition. Read from the data, not the lazy catalog. */
+const EDITION_ONLY_IDS: ReadonlySet<string> = new Set(
+  [...MASTER_RULES_REVISED_ONLY_ROWS, ...MAXIMUM_TECH_REVISED_ROWS].flatMap((group) => group.items.filter((item) => (item.onlyEditions ?? group.defaults.onlyEditions) !== undefined).map((item) => item.id)),
+);
+
+/** Whether the current books print a key an older edition lists: a catalog row or part not limited to an older edition, a weight of 20 to 100 tons in fives, a unit type, and any key `CURRENT_EDITION_PRINTS` names. */
+const currentBooksPrint = (key: string): boolean => {
+  if (CURRENT_EDITION_PRINTS.has(key)) return true;
+  switch (kindOf(key)) {
+    case "equipment":
+      return !EDITION_ONLY_IDS.has(key);
+    case "weight": {
+      const tons = Number(key.slice("weight:".length));
+      return tons >= 20 && tons <= 100 && tons % 5 === 0;
+    }
+    case "unitType":
+      return true;
+    case "part": {
+      const [kind = "", name = ""] = key.split(":");
+      if (kind === "configuration" || kind === "protomech" || kind === "techBase") return true;
+      const facts = partFacts(kind, name);
+      return facts !== undefined && facts.onlyEditions === undefined;
+    }
+    default:
+      return false; // options, suits and platoons: only what CURRENT_EDITION_PRINTS names
+  }
+};
+
+const printedOf = (book: string): string | undefined => (Object.hasOwn(BOOKS, book) ? BOOKS[book]?.printed : undefined);
+const playBookDate = (editionId: string, books: readonly { role: string; title: string }[]): string => {
+  const title = books.find((book) => book.role === "play")?.title;
+  const printed = title === undefined ? undefined : printedOf(title);
+  if (printed === undefined) throw new Error(`${editionId}: its play book has no printed date in BOOKS`);
+  return printed;
+};
+
+/** The steps of the walk, newest first: the current editions (they list nothing and print what the catalog holds) and each older edition that keeps lists of its own, with everything it lists (the `option:very-light` key stands
+ * for the weights, which are keys of their own). */
+const APOCRYPHAL_STEPS: readonly WalkStep[] = [
+  ...EDITIONS.map((edition): WalkStep => ({ edition: edition.id, printed: playBookDate(edition.id, edition.books), listed: new Map(), prints: currentBooksPrint })),
+  ...LEGACY_EDITIONS.flatMap((edition): WalkStep[] => {
+    const ruleset = EDITION_RULESETS[edition.id];
+    if (ruleset === undefined) return [];
+    const listed = new Map<string, ListedBy>([...(ruleset.equipment ?? []), ...(ruleset.parts ?? []), ...mechWeights(ruleset)]);
+    listed.delete("option:very-light");
+    for (const unit of edition.unitTypes) {
+      const page = ruleset.rules?.typePages[unit.id];
+      if (unit.ready && page !== undefined && ruleset.rules !== undefined) listed.set(`unitType:${unit.id}`, { level: ruleset.levels[0] ?? "standard", book: ruleset.rules.book, page });
+    }
+    return [{ edition: edition.id, printed: playBookDate(edition.id, edition.books), listed }];
+  }),
+];
+/** The walk as data, so a test can run it for any edition. */
+export const APOCRYPHAL_WALK: readonly WalkStep[] = APOCRYPHAL_STEPS;
+CLASSIC.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, DEFAULT_EDITION, printedOf);
+MASTER_RULES_REVISED.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-revised", printedOf);

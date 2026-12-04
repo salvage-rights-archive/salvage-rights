@@ -65,7 +65,8 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
   const gunCurrent = record.fieldGun.weapon === null || gunRows.some((r) => r.id === record.fieldGun.weapon) ? undefined : catalog.byId(record.fieldGun.weapon);
   const here = (id: string): string => {
     const by = listedLevel("part", id, ruleset);
-    return by === undefined ? page(units.platoons.unitsPage) : `${by.book}, ${page(by.page)}`;
+    // A platoon of the edition's own book is cited by page alone, as the other figures are; a Level Three platoon names its book.
+    return by === undefined ? page(units.platoons.unitsPage) : by.book === ruleset.rules?.book ? page(by.page) : `${by.book}, ${page(by.page)}`;
   };
   const troopers = entry === undefined ? undefined : startingTroopers(entry, record.techBase);
   const label = bvLabel(record.editionId, "infantry");
