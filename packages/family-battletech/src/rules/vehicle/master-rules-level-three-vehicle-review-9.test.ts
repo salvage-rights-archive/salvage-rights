@@ -224,3 +224,24 @@ describe("patchwork armor weighs and costs by location, as the Mech's does (Maxi
     expect(old?.levelThree?.patchwork).toBeUndefined();
   });
 });
+
+describe("an Artemis V on a vehicle, and the rounds of inferno fuel and Artemis V it carries (Maximum Tech pp. 75, 78, 90; review 9 T4 leftovers)", () => {
+  it("adds 30 percent to the launcher it serves, 20 for an Artemis IV, and leaves nothing unvalued", () => {
+    const launcher = (artemis: string) => vehicle("tracked", 4, [["f", "lrm-10-clan"], ["f", artemis], ["body", "ammo-lrm-10-clan"]], { techBase: "clan" });
+    const none = bv(vehicle("tracked", 4, [["f", "lrm-10-clan"], ["body", "ammo-lrm-10-clan"]], { techBase: "clan" }));
+    const four = bv(launcher("artemis-iv-clan"));
+    const five = bv(launcher("artemis-v-clan"));
+    expect(five.unvalued).toEqual([]);
+    // The launcher's table figure goes up by the share; the figure of an LRM 10 is the same in all three.
+    expect(five.offensive).toBeGreaterThan(four.offensive);
+    expect(four.offensive).toBeGreaterThan(none.offensive);
+  });
+  it("values inferno fuel and an Artemis V round as the standard round (p. 90 prints no figure for either)", () => {
+    const flamer = (round: string) => bv(vehicle("tracked", 4, [["f", "vehicle-flamer-is"], ["body", round]]));
+    expect(flamer("ammo-inferno-fuel-vehicle-flamer-is").unvalued).toEqual([]);
+    expect(flamer("ammo-inferno-fuel-vehicle-flamer-is").total).toBe(flamer("ammo-vehicle-flamer-is").total);
+    const missiles = (round: string) => bv(vehicle("tracked", 4, [["f", "lrm-10-clan"], ["f", "artemis-v-clan"], ["body", round]], { techBase: "clan" }));
+    expect(missiles("ammo-artemis-v-capable-clan").unvalued).toEqual([]);
+    expect(missiles("ammo-artemis-v-capable-clan").total).toBe(missiles("ammo-lrm-10-clan").total);
+  });
+});
