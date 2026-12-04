@@ -39,7 +39,7 @@ export interface EditionVehicleRules {
   /** The single heat sink is no item of a vehicle: its sinks are the Heat sinks field's count (p. 128; p. 138 bars only the double heat sink from a vehicle). Catalog id stems. */
   heatSinkField: { stems: string[]; page: number };
   /** Heavy Gauss rifle (p. 138): a conventional vehicle takes it in the front or the rear alone, and only a fusion engine may power it. */
-  heavyGauss: { stems: string[]; places: string[]; page: number };
+  heavyGauss?: { stems: string[]; places: string[]; page: number };
   /** OmniVehicles. The book applies the OmniMech pod rules to them (p. 129) and lets any of its seven types be one (p. 127). */
   omni: {
     /** The page of the Omni rules: pods, and a turret designed for a maximum tonnage whose weight is fixed (p. 129). */
