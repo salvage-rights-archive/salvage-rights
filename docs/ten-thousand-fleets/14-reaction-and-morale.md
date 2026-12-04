@@ -41,6 +41,7 @@ veteran +1, elite +2.
 | Pressure            | Value |
 | ------------------- | ----- |
 | Suppression weapon  | its damage |
+| --- | --- |
 | First casualty      | 0 |
 | Half the group down | +2 |
 | A bad turn          | +1 |

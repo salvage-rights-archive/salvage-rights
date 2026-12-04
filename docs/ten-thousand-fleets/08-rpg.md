@@ -97,6 +97,12 @@ ours.
 | Rank       | Experience | What it means                                      |
 | ---------- | ---------- | -------------------------------------------------- |
 | Cadet      | 0          | Four years at the Imperial Mech Academy on Vidako; the space-based track opens only to cadets who can pull more than 5 g without passing out (ch. 6) |
+| Ensign     | 20         | A first billet, a lance that is not a simulator    |
+| Lieutenant | 50         | A lance of your own, and the names that go with it |
+| Captain    | 100        | A ship, a crew, and a captain's responsibility     |
+| Commander  | 170        | A squadron, and orders that outlive the day        |
+| Commodore  | 260        | A task force, and the politics that come with it   |
+| Admiral    | 380        | Fleets. The war, seen whole                        |
 
 **Demerits, in canon numbers.** Ch. 78 is the only priced sentence in the capture: **two hundred and fifty demerits** for each of two charges (absence without leave, and leaving a sentry post), with the rest of the semester's passes gone and **five hours of walking tours** per charge. That sits inside ch. 26's fifty-to-four-hundred band for fighting, so the scale is at least consistent front to back; a table should treat 250 as the high end of a career-damaging offence rather than the maximum. Ch. 80 gives the aftermath in the same currency: Arc's balance goes from **657** to **157** — five hundred gone over the two charges, all of Thursday afternoon spent marching off the last of the punishment on the green at the centre of campus, and the genetic retrovirus treatment he wanted pushed back to the winter break of his second year at the earliest.
 
@@ -154,12 +160,6 @@ with the year-end requirement being five. The slope between the three canon figu
 Processing Speed **99.9th** (asterisked in the display, unexplained), Hand Eye Coordination 66th, Reflexes 50th, Spatial
 Intelligence 92nd, Strength 48th, G-Force Tolerance 4.9, genetic modifications none, qualification T-3 Tyro. It is a good
 check on the model: the cadet who wins a strategy tournament and cannot yet take five g. **Ch. 81 reprints the same sheet six months on, on Seung's tablet, and it has moved:** Strength **49th** and **G-Force Tolerance 5.1**, the gain she attributes to the **centrifuge training**, which is now over the **five-g** threshold she set for the duel; cognitive processing is "still ticking up, more than six months after the neural lace was installed", where she expected the number to have stabilised. So canon gives a cadet sheet twice, and the second one is the progression the model's slope is trying to describe. **Ch. 87 gives a third, at nineteen and away from the academy, explicitly flagged as an estimate** — derived from heart rate, run times, muscle mass and "the fact that your mother had to purchase you new shirts": cardiac 55th, cognition 99.9th, hand-eye 67th, reflexes 50th, spatial 92nd, strength 51st, and **g-force tolerance 5.4**. Three canon sheets, then, and a slope that runs upward across eleven months.
-| Ensign     | 20         | A first billet, a lance that is not a simulator    |
-| Lieutenant | 50         | A lance of your own, and the names that go with it |
-| Captain    | 100        | A ship, a crew, and a captain's responsibility     |
-| Commander  | 170        | A squadron, and orders that outlive the day        |
-| Commodore  | 260        | A task force, and the politics that come with it   |
-| Admiral    | 380        | Fleets. The war, seen whole                        |
 
 **The enlisted side.** Ch. 57 supplies the rung below the officer ladder, in Natalie's own words: a cadet graduates as an **Ensign**, "That's O-1", while a tech student graduates as an **E-3 on a maintenance crew**. That gap is why she calls the cadet tables "officer country" and says she sticks "out like a sore thumb" eating there, and it is the clearest statement in the serial of what the tech track costs its students in rank.
 
