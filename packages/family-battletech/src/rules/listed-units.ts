@@ -69,7 +69,10 @@ export const GUNNERY = { min: 0, max: SKILL_MULTIPLIER.rows.length - 1, page: SK
 
 /** A new platoon of a book type. Every construction field keeps its default: nothing under the edition reads them. */
 export function newListedInfantry(editionId: string, entry: PlatoonEntry, techBase: InfantryTechBase, antiMech: boolean): InfantryRecord {
-  return { ...newInfantryRecord({ editionId, techBase, motive: entry.motive }), antiMech, listed: { entry: entry.id } };
+  const record = newInfantryRecord({ editionId, techBase, motive: entry.motive });
+  // The squads are the entry's own (p. 93), not TechManual's generic formation.
+  const squads = entry.squads[techBase];
+  return { ...record, squads, perSquad: Math.ceil(entry.troopers[techBase] / squads), antiMech, listed: { entry: entry.id } };
 }
 
 /** A new suit unit of a book suit, with the troopers of the suit's full Point or squad. A suit with one weapon set has it chosen; any other waits for the player's choice. */
@@ -247,7 +250,7 @@ export function listedInfantryBv1(record: InfantryRecord, units: EditionUnits): 
   return {
     bv: total, base, troopers, standard: troopers, skill, cites, notes,
     ...(additions.length > 0 ? { additions } : {}),
-    ...(levelThree && record.squads > 0 ? { perSquad: { squads: record.squads, bv: Math.ceil(total / record.squads - 1e-9) } } : {}),
+    ...(levelThree && entry !== undefined ? { perSquad: { squads: entry.squads[record.techBase], bv: Math.ceil(total / entry.squads[record.techBase] - 1e-9) } } : {}),
   };
 }
 

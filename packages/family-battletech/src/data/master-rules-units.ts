@@ -21,6 +21,9 @@ export interface PlatoonEntry {
   mp: { ground: number; jump?: number };
   /** The troopers a platoon of the type starts with, by tech base (p. 61): the Clan platoon is 25 in every row. */
   troopers: { "inner-sphere": number; clan: number };
+  /** The squads a platoon of the type is divided into, by tech base (Maximum Tech p. 93 divides a platoon's Battle Value by them; p. 40 gives a Narc launcher to each squad, up to four for foot and motorized platoons and three for a jump platoon). The Master
+   * Rules book's table prints the troopers and no squads (p. 61): 28 in four squads of 7 and 21 in three of 7 are the book's, and a Clan platoon of 25 as 5 squads of 5 is our reading. */
+  squads: { "inner-sphere": number; clan: number };
 }
 
 /** What the sheet draws boxes for: the salvos or shots a weapon has (a salvo box is crossed off when it is fired), once for each of `count` weapons, and for each trooper present when `perTrooper`. */
@@ -161,6 +164,7 @@ const platoon = (motive: PlatoonMotive, weapon: PlatoonWeapon | "lrm"): PlatoonE
   weapon,
   mp: motive === "foot" ? { ground: 1 } : motive === "motorized" ? { ground: slow(weapon) ? 2 : 3 } : { ground: 1, jump: slow(weapon) ? 2 : 3 },
   troopers: { "inner-sphere": motive === "jump" ? 21 : 28, clan: 25 },
+  squads: { "inner-sphere": motive === "jump" ? 3 : 4, clan: 5 },
 });
 
 const standardRange = [-2, 0, 2, 4, null, null, null] as const;

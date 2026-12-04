@@ -61,7 +61,7 @@ export function listedInfantryFacts(record: InfantryRecord, catalog: Catalog): s
     ...(bv.notes ?? []),
     // The level the unit is built at and the special equipment of Maximum Tech it carries (pp. 38-42), where the edition has levels.
     ...(asksLevels(ruleset) && three !== undefined ? [`Rules level: ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label}.${held.length === 0 ? "" : ` Special equipment: ${held.map((o) => (o.id === "narc" ? `${o.name} (${String(record.listed?.narc ?? 1)})` : o.id === "field-gun" ? `${o.name} (${String(record.fieldGun.count)})` : o.name)).join(", ")}.`}`] : []),
-    ...(held.some((o) => o.id === "heavy-armor") ? [`Heavy armor: each trooper has two boxes; cross off both for one trooper (p. ${String(held.find((o) => o.id === "heavy-armor")?.page ?? 0)}), and the armor adds 1 to the to-hit number against the platoon.`] : []),
+    ...(held.some((o) => o.id === "heavy-armor") ? [`Heavy armor: each trooper has two boxes; cross off both for one trooper (p. ${String(held.find((o) => o.id === "heavy-armor")?.page ?? 0)}), and the armor adds 1 to the platoon's own to-hit numbers; it makes no swarm or leg attacks.`] : []),
     ...(listedBv.perSquad === undefined ? [] : [`A squad is worth ${String(listedBv.perSquad.bv)}: the platoon's figure over its ${String(listedBv.perSquad.squads)} squads, up (${three?.book ?? ""}, p. ${String(BV1_LEVEL_THREE.units.page)}).`]),
   ];
 }
