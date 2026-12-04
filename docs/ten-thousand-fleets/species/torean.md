@@ -124,7 +124,7 @@ Named characters and what they demonstrate:
 | Kitree (ch. 30) / Kievit (ch. 54) Red Crest | Ace pilot and tournament winner, hostile to outsiders, later expelled for the duel (chs. 30, 107). The serial gives the given name two ways — **Kitree** when she greets Cassie as "a mole rat" at the club, **Kievit** when DeVault names the tournament winner from the year before Arc, **Kieva** in the ch. 56 author's note — and at ch. 56 she calls Arc "mole-rat" too — and nothing on the page settles whether that is one cadet or two; `22-cast.md` keeps a separate row under each spelling |
 | Beecher Red Crest | Celebrated ace; his mech is recognised across the academy (ch. 4, 97) |
 | Zee Void Skimmer | Professor of astronautics, then Director of Imperial Intelligence (ch. 30, 135) |
-| Tero Goddard | Lieutenant, married to a human; the counter-example to the Torean dislike of water (ch. 118, 131) |
+| Tero Goddard | Lieutenant, married to a human; the counter-example to the Torean dislike of water (ch. 118, 131) Ch. 118 gives her the post and the manner: **Lieutenant Tero Goddard**, the zero-g instructor at Pinnacle Station, white-feathered with large dark eyes, who disposes of the human name in her first breath — "My husband is human, I'll get that out of the way up front" — and runs the cadets' week as a test of whether they can fly without feet. |
 
 A character remarks in passing that Torean women are exceptional pilots, and nobody contradicts her (ch. 89).
 Whether that is a cultural reputation or a biological one is left open.

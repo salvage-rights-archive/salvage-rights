@@ -6079,6 +6079,102 @@ fairy. AI: Iceni", "\"Something nice\" was not safe for royal road. or work. AI:
 own way.", "\"Life isn't fair!\" could be his motto.", "Still having mech doubts.", "Dodging vehicles.", "Ready to
 fly."
 
+## Chapter 118 — Tero Goddard
+
+4 October 2848, the elevator up from San Teodoro and then Pinnacle Station's fleet ring. Arc rides with **a dozen pilots
+and a full forty-eight techs**, "each in groups of three with their own crew heads", and the car is theirs alone.
+**Neto**, the red sun, comes back over the horizon as they climb, and the city below reads as "a spiderweb of lights"
+with **five bridges** joining the peninsula, the island and the outlying districts.
+
+**The file on the way up.** Arc reads the briefing each of them was sent and finds Pinnacle described as a fortress
+first: **three stacked rings** — cargo nearest Vidako, the concourse and its long docks in the middle, the fleet's ring
+on top — the top ring sheathed in **six meters** of ship-grade armour with a boron nitride coat and hydrogel radiation
+shielding. **Eight batteries of four 120 mm guns** sit around it like the markings of a clock, each with its own
+ammunition elevator, and between them they can fire **three-hundred and eighty-four** armour-piercing shells of nearly
+twenty kilograms for three hours. **Four naval-grade lasers**, each over twenty metres long, can punch warship armour at
+**one light second**; two racks of a dozen long-range missiles each are assumed nuclear, though "nothing in the material
+said it outright". Arc's own conclusion is that a stationary station is easy for a professional opponent to kill at
+range, and that Pinnacle only works with Chel, the *Honorius* and wings of Kestrels and Leviathans. The layout is
+dedicated elevator access that bypasses the civilian concourse: cadet quarters, hangars, mess, and a checkpoint through
+to the concourse.
+
+**C'rise's hangar.** Her Pulsar is moved to **hangar forty-nine**, "attached to catapult four", and she is not sure the
+deck's fittings will match a machine with the Wolf's digitigrade legs: "Everything's going to be designed for
+Kestrels… they don't even really have feet." Arc's answer is to borrow Natalie. The LeShaii, C'rise says, have no
+carriers of their own — "We don't really… have that sort of thing" — and only started building 'Mechs about twenty
+years ago, after seeing the Imperium and the Singularity use them. Without an AI to guide her, the station's
+forty-five-minute tour is overwhelming.
+
+**The arrival.** The top ring is silent. Instead of a concourse smelling of restaurants, the cadets step into something
+"more like a utilitarian loading dock", where a single officer waits at parade rest and calls them to attention. She is
+a **Torean**, pure white feathers and large dark eyes, and she disposes of the obvious question first: "I am Lieutenant
+Tero Goddard. Yes, that is a human name, and yes, I am Torean. My husband is human, I'll get that out of the way up
+front." For the next week, she says, they are under her command, whatever Seung and Libby cleared them for — she will
+decide whether they can pilot in space.
+
+**The station.** Forty-five minutes of tour: the mess, the pilot and tech berths, the command deck, the four hangar
+wings, the infirmary, the gym, the weapons lockers and the reactor chambers. The corridors are tight and lined with
+grips — "If the gravity ever goes out, these belts will activate", and you let one pull you to the next junction — over
+**three reactors**, each in its own armoured chamber, with emergency batteries behind them. Goddard's answer to a total
+power loss is "Then we're pretty well fucked", after which a pilot pushes off. The facility is under **Commander
+Kershaw**, with **Lieutenant Commander Dyre** as XO, and neither is academy staff: Kershaw reports to **Rear Admiral
+Townshend**, and the cadets are detached to that command. Gravity throughout is imperial standard, one earth gravity.
+
+**The catapults.** From an observation deck above one of the four launch catapults, Goddard explains the system: a
+**hundred-meter** electromagnetic run between two **stators** whose dozens of segments light in sequence, "generating
+an attractive magnetic force at the front, and a repulsive force at the rear", taking a 'Mech to **two hundred and fifty
+kilometers an hour in a single second** — up to **14 Gs** if a body could take it — and launching one every
+**forty-five seconds**. Asked why not simply open a hangar, the cadets supply the answers and earn merits for them:
+Natalie the fuel (ten merits), Cal the speed of forming a wing, an unnamed tech cadet that a rocket burn would wreck the
+hangar, and Arc that an opening hatch invites a sniper. The demonstration is a black Kestrel in the **'B' loadout** —
+long-range missiles in the racks, eighty tonnes, cradled at the shoulders between the stators — and **unit
+eleven-twenty-seven** goes out on the count. Vee: "I can't wait to get in one." Tomorrow the pilots ride along in one of
+**four two-seat training Kestrels**, split into three groups, with simulator pods when they are not flying.
+
+**The bet.** Arc stays behind to ask why Chel has no catapults. "Because you didn't have the experience to use a
+catapult," Goddard says. "I watched your match, Sandhurst." The real adjustment, she tells him, is "getting used to the
+fact you don't have feet" — a zero-g machine is closer to a personal spaceship than a ground-pounder. Then she calls him
+back: "You won me a hundred credits, cadet." She knew Radecki when he came through as a cadet, and says so now that he
+has been "drummed out of fleet": "he was an ass when I met him." She smiles, tells Arc not to get lost, and dismisses
+him: "Tomorrow, you get to fly."
+
+**The date.** The chapter is headed **4 October 2848** and is the arrival itself, with ch. 119's first morning headed
+**5 October**; ch. 117 put the party's lift up on Sunday **1 October**. The three are recorded as they stand — 118 and
+119 agree with each other, and 117's date does not line up with either — and none is treated as a correction.
+
+**Where it went.**
+
+| Item | What the chapter says | Where it went |
+| --- | --- | --- |
+| **Pinnacle's defences** | Three rings, six metres of armour, 32 guns, four lasers, 24 missiles | `11-` §3 |
+| **The catapults** | 100 m, 250 km/h in a second, 45-second cycle | `12-` §6, `07-` §2 |
+| **The station's routine** | Tour, grips, three reactors, one gravity | `12-` §6 |
+| **The command chain** | Kershaw, Dyre, Townshend, detached cadets | `12-` §6, `22-` |
+| **Lieutenant Goddard** | Torean, human husband, the bet, the doctrine | `22-`, `species/torean.md` |
+| **C'rise's hangar** | Forty-nine, catapult four, the fittings doubt | `22-`, `12-` §8 |
+| **The Kestrel launch** | B loadout, eighty tonnes, unit 1127 | `12-` §6, `12-` §8 |
+| **The city from above** | Five bridges, the IZ, the spaceport | `11-` §3 |
+| **The week's party** | A dozen pilots, forty-eight techs | `12-` §6 |
+
+**Matched already, and left alone.** Pinnacle Station and its elevator (`11-` §3, chs 1, 2, 92, 117); the zero-g course
+and its terms (`12-` §6, ch. 117); the Kestrel's eighty tonnes and its B loadout (`12-` §7 roster); the *Honorius* as
+the mobile half of Vidako's defence (`12-` §5, ch. 116); Goddard's existence as Pinnacle's instructor (`22-`, ch. 117);
+Kershaw's name in the cast (`22-`, ch. 126); Torean plumage (`species/torean.md`); imperial standard gravity (`12-` §6,
+ch. 78).
+
+**Open, filed where the docs keep them.** Whether Pinnacle's long-range racks are nuclear (`11-` §10, new — Arc's
+assumption, not the file's). Whether hangar forty-nine can launch the Pulsar at all (`12-` §8, new). How unit numbers
+are assigned, now with a Kestrel 1127 (`12-` §8, carried). The full carried list is in `21-canon-audit.md` §94.
+
+**Not added.** The author's note (the Patreon welcome to Bernardo Santos, Conor and Mstran, the chapter-138 lead, the
+Discord, the mech-stat link, the note that Tero Goddard exists to give the book a healthy cross-species relationship,
+the Patreon correction that made Pinnacle's guns something other than ballistic so as not to disturb its geosynchronous
+orbit, and the pirate-site threads), the *Specters of War* advertisement, the page furniture, and the dramatis
+personae's annotations — "Idle thoughts on expanding the mech program, at the beginning of this chapter. Maybe someday
+he'll get to put them into action...", "Thinking tactically.", "Practical! Fuel is expensive :)", "Doing her job by
+finding all the ways fleet isn't ready for LeShaii mechs.", "Always, always has questions.", "Definitely from the Void
+Skimmer fleet.", "Feeling a need for speed."
+
 ## Chapter 119 — Flight Time
 
 5 October 2848, Pinnacle Station over Vidako. The morning after the party's arrival, Arc follows a glowing blue line

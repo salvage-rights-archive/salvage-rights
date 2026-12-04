@@ -4939,6 +4939,132 @@ limit that keeps a prince from superseding a duke, sends the zero-g cadets to Pi
 
 23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
 
+## 94. Chapter 118 (Tero Goddard), checked
+
+**What the chapter adds.** Pinnacle Station as a fortress and a working base rather than an arrival point: its three
+rings, six metres of armour, eight 120 mm batteries, four ship-killer lasers and two racks of long-range missiles; its
+command chain and the fact that academy cadets are detached to it; the electromagnetic catapults and why they exist;
+and the officer who runs the week, **Lieutenant Tero Goddard**, a Torean with a human husband who watched Arc's duel and
+bet on him. It also gives C'rise's Pulsar a home — hangar forty-nine, catapult four — and her doubts about launching a
+LeShaii machine from a Kestrel deck. One date split is recorded: the chapter is headed 4 October where ch. 117 put the
+lift up on 1 October, while ch. 119's first morning is 5 October.
+
+**Where each claim sits.**
+
+1. **Pinnacle's defences** (`11-` §3, new row). The rings, the armour layering, the batteries and their ammunition, the
+   lasers, the missiles, and Arc's reading of the station's strategic weakness.
+
+2. **The catapults** (`12-` §6, new row; `07-` §2, new row). The hundred-metre run, the stators, the acceleration, the
+   cycle, the reasons, the training Kestrels.
+
+3. **Station life and command** (`12-` §6, new row; `12-` §6, zero-g course row). The tour, the grips, three reactors,
+   Kershaw, Dyre, Townshend, the detachment, and the party's size.
+
+4. **Goddard** (`22-`, `species/torean.md`). Name, species, marriage, the bet, the match, Radecki, the "no feet"
+   doctrine.
+
+5. **C'rise's hangar** (`22-`; `12-` §8, new open). Hangar forty-nine, catapult four, the fittings doubt, the LeShaii
+   having no carriers and only twenty years of 'Mech building.
+
+6. **The Kestrel** (`12-` §8, unit-number bullet; `12-` §6, catapult row). Eighty tonnes, the 'B' loadout's racks
+   carrying long-range missiles only, and unit eleven-twenty-seven.
+
+7. **The city from above** (`11-` §3, San Teodoro row). Five bridges and the north-shore districts, recorded against
+   the two river bridges the row already had.
+
+**What the sweep checked and corrected.**
+
+1. **Goddard is a woman; `22-` originally said "him".** Ch. 120's pass had already changed the pronoun to "her",
+   and ch. 118 now supplies the name, the species and the marriage in the same row: the chapter calls her "the woman",
+   gives her a husband, and has her speak in her own voice. `species/torean.md` already had her married to a human, so
+   only the detail needed adding. The row's missing full stop after "Pinnacle Station" is fixed in passing.
+
+2. **Kershaw was a name with no post.** `22-` carried "Officer who interviews C'rise | 126"; ch. 118 makes him
+   Pinnacle's commanding officer, with Dyre as XO and Townshend above him. The row now carries both chapters and the
+   command.
+
+3. **Dyre was on the unplaced list.** `22-` §7 named "**Commander Dyre** (118)" among people the pass could not place.
+   Ch. 118 gives him the post, so he has a row and the unplaced paragraph no longer lists him.
+
+4. **The 120 mm guns are not the Revenant Wolf's 127 mm.** The chapter calls the batteries "roughly equivalent" to the
+   commandant's weapons; `11-` records the 120 mm figure and the equivalence rather than copying the Wolf's calibre, and
+   no attempt is made to stat a fixed defence from a briefing file.
+
+5. **The B loadout is a rack fit, not a new machine.** The roster already has an FS-3 Kestrel B with two heavy lasers
+   and eight LRMs; ch. 118 says the black Kestrel's *racks* carried only long-range missiles. The two are compatible and
+   the doc says "racks" rather than removing the lasers.
+
+6. **Five bridges against two.** `11-` §3 described two bridges over the river and The Pylons; ch. 118 sees five
+   connecting the peninsula, the island and the outlying districts. The row records the wider count and says the chapter
+   does not state whether its five include the two; neither count is overwritten.
+
+7. **The missiles are Arc's inference.** "I couldn't imagine those being loaded with anything but nuclear warheads" is
+   his thought while reading a file that does not say so; `11-` §3 marks it as his reading and `11-` §10 files the
+   question.
+
+8. **The date is the chapter's header, not a correction.** Ch. 118 is headed 4 October 2848 and is the arrival itself;
+   ch. 119 heads its first morning 5 October and agrees with it, while ch. 117 put the lift up on Sunday 1 October. The
+   log records all three and no doc chooses between them.
+
+9. **The party is twelve pilots and forty-eight techs.** The chapter does not say "three per pilot" — twelve pilots and
+   three each would be thirty-six — so the row quotes its own phrase, "each in groups of three with their own crew
+   heads", and leaves the establishment arithmetic alone.
+
+10. **The unit-number bullet is in `12-` §8, not `11-`.** The Kestrel's 1127 is recorded in the formations doc beside
+    Culverin 366 and the Janissary tens, which is where the unit-number question lives.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth mind on infirmary sub-level two was — `11-` §10 (carried).
+
+3. What became of Daniel Brantly — `11-` §10 (carried).
+
+4. What Milla Cieszyński caught, with the rash across her face — `11-` §10 (carried).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried; ch. 117's four-per-test added).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried; Culverin 366 and Kestrel 1127 added).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Who Terra sends, and whether Cassie leaves — `11-` §10 (carried).
+
+13. Whose navy fields a Riptide — `06-` §8 (carried).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Pinnacle's long-range missile racks are nuclear — `11-` §10 (new).
+
+25. Whether hangar forty-nine can launch the Pulsar at all — `12-` §8 (new).
+
 ## 95. Chapter 119 (Flight Time), checked
 
 **What the chapter adds.** The zero-g course's first flight, from the back seat, and the machine it is flown in: a
