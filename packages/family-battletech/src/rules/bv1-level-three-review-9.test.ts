@@ -161,3 +161,29 @@ describe("the book's unit tables print Level Two figures, and a Level Three figu
     expect(bv(base({ mounts: [at("long-range-targeting-is", "HD")] })).levelThreeNote).toBeUndefined();
   });
 });
+
+describe("inferno fuel and Artemis V rounds count as the standard round does (pp. 90-91; review 9 T4 leftovers)", () => {
+  // The Level Three table of special ammunition (p. 91) has no row for either, and a rule not addressed has no significant impact on BV (p. 90): each is worth the ammunition BV of the standard round of its weapon.
+  const unvalued = (result: ReturnType<typeof bv>) => result.unvalued.map((u) => u.name);
+  it("values a ton of the heavy flamer's inferno fuel as the standard fuel, 3 a ton (p. 90), and leaves nothing unvalued", () => {
+    const standard = bv(base({ mounts: [at("heavy-flamer-is", "RA"), at("ammo-heavy-flamer-is", "RT")] }));
+    const inferno = bv(base({ mounts: [at("heavy-flamer-is", "RA"), at("ammo-inferno-fuel-heavy-flamer-is", "RT")] }));
+    expect(unvalued(inferno)).toEqual([]);
+    expect(inferno.total).toBe(standard.total);
+  });
+  it("values a ton of the vehicle flamer's inferno fuel as its standard fuel", () => {
+    const standard = bv(base({ mounts: [at("vehicle-flamer-is", "RA"), at("ammo-vehicle-flamer-is", "RT")] }));
+    const inferno = bv(base({ mounts: [at("vehicle-flamer-is", "RA"), at("ammo-inferno-fuel-vehicle-flamer-is", "RT")] }));
+    expect(unvalued(inferno)).toEqual([]);
+    expect(inferno.total).toBe(standard.total);
+  });
+  it("values the Artemis V's round as the ammunition of the launcher it feeds, as the Artemis-capable round is (note B, pp. 157-158), and the Artemis V adds its 30 percent to the launcher only", () => {
+    const mounts = (round: string) => [at("lrm-10-clan", "RA"), at("artemis-v-clan", "RA", 3), at(round, "RT")];
+    const plain = bv(base({ techBase: "clan", mounts: [at("lrm-10-clan", "RA"), at("artemis-v-clan", "RA", 3), at("ammo-lrm-10-clan", "RT")] }));
+    const capable = bv(base({ techBase: "clan", mounts: mounts("ammo-artemis-v-capable-clan") }));
+    expect(unvalued(capable)).toEqual([]);
+    expect(unvalued(plain)).toEqual([]);
+    expect(unvalued(capable).some((name) => /ammo/.test(name))).toBe(false);
+    expect(capable.total).toBe(plain.total);
+  });
+});

@@ -5,6 +5,7 @@
 import {
   ARTEMIS,
   ARTEMIS_AMMO,
+  isArtemisAmmo,
   BV1_BOOK,
   BV1_LEVEL_THREE,
   BV1_LEVEL_THREE_ROWS,
@@ -356,7 +357,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     }
     const entry = bv1AmmoEntry(row.id);
     if (entry) ammunition += entry.ammoBv * binTons(tons);
-    else if (stemOf(row.id).replace(/-half$/, "") === ARTEMIS_AMMO.stem) {
+    else if (isArtemisAmmo(stemOf(row.id).replace(/-half$/, ""), levelThree)) {
       const figure = artemisAmmoBv(row.feeds ?? [], weapons.map((w) => w.item.row.id));
       if (typeof figure === "number") ammunition += figure * binTons(tons);
       else unvalued.push({ mountId: mount.id, name: mount.name, why: figure });
@@ -380,7 +381,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     const stem = stemOf(row.id);
     const physical = own(PHYSICAL.rows, stem);
     if (physical) equipment += (Math.ceil(record.tons / physical.tonsPerPoint - 1e-9) + physical.bonus) * physical.factor;
-    else if (ARTEMIS.ids.includes(row.id) || C3.ids.includes(row.id) || TARGETING_COMPUTER.ids.includes(row.id)) continue; // valued above and below
+    else if (ARTEMIS.ids.includes(row.id) || (levelThree && L3.artemisV.ids.includes(row.id)) || C3.ids.includes(row.id) || TARGETING_COMPUTER.ids.includes(row.id)) continue; // valued above and below
     else if (NO_BV_OF_THEIR_OWN.stems.includes(stem)) {
       // A myomer is mounted once for each of its slots (rules/walk.ts): the line is said once for the item.
       if (row.perMech !== undefined) {

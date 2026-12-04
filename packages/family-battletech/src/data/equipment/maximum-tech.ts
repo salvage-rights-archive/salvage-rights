@@ -23,7 +23,10 @@ const SYSTEMS: readonly { stem: string; name: string; page: number; tons?: numbe
   // The uplink is "carried by such 'Mechs and vehicles" (p. 59); the targeting systems are a 'Mech's (p. 58: a 'Mech can mount only one).
   { stem: "enhanced-satellite-uplink", name: "Enhanced Satellite Uplink", page: 59, vehicle: true },
 ];
-export const MAXIMUM_TECH_REVISED_ROWS: EquipmentGroup[] = (["inner-sphere", "clan"] as const).flatMap((techBase) => [
+const INFERNO_NOTE_TEXT = "Shots a ton: those of the standard fuel of the same flamer, our reading of Maximum Tech p. 78 (it prints none).";
+const INFERNO_NOTE = { mech: { note: INFERNO_NOTE_TEXT }, vehicle: { note: INFERNO_NOTE_TEXT } };
+const ARTEMIS_V_NOTE = "Shots a ton: those of the standard round of the launcher it feeds, our reading of Maximum Tech p. 75 (the Artemis V follows the Artemis IV rules; no page prints shots for its rounds).";
+export const MAXIMUM_TECH_REVISED_ROWS: EquipmentGroup[] =(["inner-sphere", "clan"] as const).flatMap((techBase) => [
   {
     defaults: { kind: "other", techBase, cite: { book: BOOK, page: 59 }, checked: "page", onlyEditions: [EDITION], units: ["mech"], availability: [{ from: 2100 }] },
     items: SYSTEMS.map(({ stem, name, page, tons, slots, vehicle }) => ({
@@ -63,6 +66,19 @@ export const MAXIMUM_TECH_REVISED_ROWS: EquipmentGroup[] = (["inner-sphere", "cl
     defaults: { kind: "other", techBase, cite: { book: BOOK, page: 65 }, checked: "page", onlyEditions: [EDITION], units: ["mech"], availability: [{ from: 2100 }] },
     items: [{ id: `cargo-bay-${techBase === "clan" ? "clan" : "is"}`, name: "Utility 'Mech Cargo", tons: "chosen-tons", slots: "ceil-amount", amount: { unit: "tons", min: 0.5, step: 0.5 } }],
   },
+  {
+    // Inferno fuel (p. 78) is for the vehicle flamer and the heavy flamer, not the energy flamer, and costs twice the standard fuel (p. 87); the Artemis V's rounds (p. 87: 5 x normal) are the Clans' (p. 75), for standard SRM and LRM
+    // launchers, and the Artemis V follows the Artemis IV rules (p. 75). No page prints the shots a ton of either: they are the shots of the standard round each replaces, our reading of pp. 75 and 78 (the heavy flamer's
+    // standard 10 is on p. 85). A bin is a ton in a slot. The book prints no year.
+    defaults: { kind: "ammunition", techBase, cite: { book: BOOK, page: 78 }, checked: "page", onlyEditions: [EDITION], units: ["mech", "industrialmech", "vehicle"], availability: [{ from: 2100 }], tons: 1, slots: 1 },
+    items: [
+      { id: `ammo-inferno-fuel-vehicle-flamer-${techBase === "clan" ? "clan" : "is"}`, name: "Inferno Fuel Ammo (Vehicle Flamer)", shotsPerTon: 20, by: INFERNO_NOTE },
+      { id: `ammo-inferno-fuel-heavy-flamer-${techBase === "clan" ? "clan" : "is"}`, name: "Inferno Fuel Ammo (Heavy Flamer)", shotsPerTon: 10, by: INFERNO_NOTE },
+      ...(techBase === "clan"
+        ? [{ id: "ammo-artemis-v-capable-clan", name: "Artemis V-Capable Missile Ammo", feeds: ["lrm" as const, "srm" as const], cite: { book: BOOK, page: 75 }, by: { mech: { note: ARTEMIS_V_NOTE }, vehicle: { note: ARTEMIS_V_NOTE } } }]
+        : []),
+    ],
+  },
 ]);
 
 /** The ids of those rows, by stem, for the list. */
@@ -84,6 +100,9 @@ export const MAXIMUM_TECH_REVISED_LIST: readonly (readonly [id: string, page: nu
   ...page(77, ["ammo-tracer-ac-is", "ammo-tracer-ac-clan"]),
   ...page(82, ["ammo-heat-seeking-lrm-is", "ammo-heat-seeking-srm-is", "ammo-heat-seeking-lrm-clan", "ammo-heat-seeking-srm-clan", "ammo-smoke-lrm-is", "ammo-smoke-srm-is", "ammo-smoke-lrm-clan", "ammo-smoke-srm-clan"]),
   ...page(83, ["ammo-bola-narc-pods-is"]),
+  // Inferno fuel for the vehicle and heavy flamers (p. 78) and the Artemis V's rounds (p. 75), priced on p. 87.
+  ...page(78, ["ammo-inferno-fuel-vehicle-flamer-is", "ammo-inferno-fuel-vehicle-flamer-clan", "ammo-inferno-fuel-heavy-flamer-is", "ammo-inferno-fuel-heavy-flamer-clan"]),
+  ...page(75, ["ammo-artemis-v-capable-clan"]),
   // The targeting and tracking systems and the uplink (p. 59), and the command console, which is Inner Sphere only (p. 59: the Clans do not use it).
   ...page(59, [...SYSTEM_IDS, "cockpit-command-console-is"]),
   // Component armor: half a ton a slot, a ton for the cockpit (p. 62), priced 150,000 a slot (p. 87).
