@@ -13,7 +13,7 @@ import type { Edition, EraRow } from "./editions";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_ONLY_ROWS, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
 import { MAXIMUM_TECH_REVISED_LIST, MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS, MAXIMUM_TECH_REVISED_ROWS } from "./equipment/maximum-tech";
 import { MASTER_RULES_REVISED_RULES } from "./master-rules";
-import type { EditionRules } from "./master-rules";
+import type { EditionLevelThree, EditionRules } from "./master-rules";
 import { unitListing } from "./master-rules-units";
 import type { EditionUnits } from "./master-rules-units";
 import type { PageMap } from "./edition-diff";
@@ -236,7 +236,7 @@ export const listedPage = (id: string, ruleset: Ruleset): number | undefined => 
 export const listedLevel = (kind: "equipment" | "part", key: string, ruleset: Ruleset): ListedBy | undefined => {
   const list = kind === "equipment" ? ruleset.equipment : ruleset.parts;
   // An edition that keeps lists reaches what an older edition lists and it lacks at Licensed non-canon, with the older book and page.
-  return list?.get(key) ?? (list === undefined ? undefined : ruleset.apocrypha?.get(key)?.listed);
+  return list?.get(key) ?? ruleset.apocrypha?.get(key)?.listed;
 };
 
 /** Whether a record of the edition may have the catalog row at all: the edition lists it, and a row only some editions print (`onlyEditions`) names this one.
@@ -299,10 +299,45 @@ export const partListed = (kind: string, key: string, ruleset: Ruleset): boolean
 export const listedBooks = (ruleset: Ruleset): ReadonlySet<string> =>
   new Set([...(ruleset.equipment?.values() ?? []), ...(ruleset.parts?.values() ?? [])].filter((by) => by.weightFrom !== true).map((by) => by.book));
 
-/** Whether a unit at `level` is built under Maximum Tech's rules as well as the Master Rules book's: the edition has the book (`EditionRules.levelThree`), and the level is the one its list puts its items at, or above. Read from the ruleset, not through
- * any part the list happens to hold. */
-export const atLevelThree = (ruleset: Ruleset, level: RulesLevel | undefined): boolean =>
-  ruleset.rules?.levelThree !== undefined && level !== undefined && rank(readLevel(level, ruleset)) >= rank(ruleset.rules.levelThree.level);
+/** The Level Three rules a record builds by (plan 1998, task 8): its edition's own at that level and above; for an edition with none, the part of the older book's rules the walk's `option:` and `engine:` keys reach at `level`, the older book's cite on each. Only the three dropped keys are held: the armless 'Mech, the additional crew and the low-tech internal combustion engine. */
+function synthesizedLevelThree(ruleset: Ruleset): EditionLevelThree | undefined {
+  const apo = ruleset.apocrypha;
+  if (apo === undefined) return undefined;
+  const dropped = [...apo.keys()].filter((key) => key === "option:armless" || key === "engine:ice-low-tech" || key.startsWith("additional-crew"));
+  if (dropped.length === 0) return undefined;
+  const sourceKey = dropped.find((key) => key === "option:armless") ?? dropped.find((key) => key === "engine:ice-low-tech") ?? dropped[0];
+  const source = sourceKey === undefined ? undefined : apo.get(sourceKey);
+  const three = source === undefined ? undefined : rulesetOf(source.from).rules?.levelThree;
+  if (three === undefined) return undefined;
+  const listed = (key: string) => apo.get(key)?.listed;
+  const armless = listed("option:armless");
+  const ice = listed("engine:ice-low-tech");
+  return {
+    ...three,
+    level: "licensed-noncanon",
+    book: armless?.book ?? ice?.book ?? three.book,
+    options: {
+      ...three.options,
+      veryLight: { ...three.options.veryLight, tons: [] },
+      armless: { page: armless?.page ?? three.options.armless.page },
+      ice: { ...three.options.ice, page: ice?.page ?? three.options.ice.page },
+    },
+    apocryphal: dropped,
+  };
+}
+
+/** The Level Three rules an edition has at any level: its own, or the older book's three dropped keys (see `levelThreeFor`). For the level items, which must name an option's level even when the record is below it. */
+export const levelThreeRules = (ruleset: Ruleset): EditionLevelThree | undefined => ruleset.rules?.levelThree ?? synthesizedLevelThree(ruleset);
+
+/** The Level Three rules a record of `level` builds by: `levelThreeRules` only where its level reaches the book's list, so a record below Licensed non-canon gets none and the level check names what it asks for. */
+export function levelThreeFor(ruleset: Ruleset, level: RulesLevel | undefined): EditionLevelThree | undefined {
+  if (level === undefined) return undefined;
+  const rules = levelThreeRules(ruleset);
+  return rules !== undefined && rank(readLevel(level, ruleset)) >= rank(rules.level) ? rules : undefined;
+}
+
+/** Whether a unit at `level` is built under Maximum Tech's rules as well as the Master Rules book's: the edition has the book (`EditionRules.levelThree`), or an older book's keys the walk reaches at that level. */
+export const atLevelThree = (ruleset: Ruleset, level: RulesLevel | undefined): boolean => levelThreeFor(ruleset, level) !== undefined;
 
 /** Whether a unit at `level` reaches the level of the list that offers an equipment row (`equipment`) or a part (`kind:key`), for an edition that gives levels by list; always where it does not, or no level is asked. */
 export const reachesListed = (kind: "equipment" | "part", key: string, ruleset: Ruleset, level: RulesLevel | undefined): boolean => {
