@@ -50,7 +50,7 @@ carried and the row says so. Nothing here overrides a document — it is the loo
 | Frigate | 8,000 t | The *Olybrius* | 121 |
 | Assault shuttle | 100 t | Ours, not the capture's | ours |
 | Imperium | 23 systems | The emperor's briefing counts them | 18 |
-| Zurah V's distance | 301 parsecs from the core worlds | The atlas puts the system on Kepler-62, 981.32 ly out | 87 |
+| Zurah V's distance | 301 parsecs from the core worlds | The atlas prints 982 ly and puts the system on Kepler-62 at 981.32 ly | 87 |
 | Vidako | 720 ly | The canon post's figure wins over Gaia's parallax | canon post |
 
 ## 4. The tournament
