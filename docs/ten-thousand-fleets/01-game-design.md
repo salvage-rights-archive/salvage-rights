@@ -238,6 +238,18 @@ group per side.
    surviving forces.
 5. **Fleet Action** — carrier group against carrier group; teaches vectors, lock, point defence,
    and capital damage.
+6. **Arena Circuit** — one 'Mech a side, a ladder of duels, and a different arena each round;
+   teaches the single-machine fight across terrain, gravity and atmosphere.
+
+**The arena circuit, as ch. 144 gives it.** The Interstellar Dueling Federation's championship is the
+canon form of that sixth scenario: fights "across nine different arenas and dueling grounds, each a
+different environment", a total purse of "over thirty million credits", and fourth-generation parts
+plus "the entire fourth generation mech" as prizes. It is a ranked, one-on-one circuit played in
+public — Estefanía Sandoval is the number-one challenger at 5-0 and Calico Pierce has held the title
+for three years — and the machines are not stock: "no one, and I mean no one, is going to be bringing a
+stock mech." A table can run it in an evening: three rounds, one 'Mech each, a different arena and a
+different problem in each, the same pilot carried through. Our Academy Duel is the training version of
+the format; the circuit is what the training is for.
 
 **Victory.** Objectives first, attrition second. Every scenario lists two or three objective cards
 and a turn limit; destroying the enemy is a means, not the win condition.
@@ -248,6 +260,12 @@ Each unit gets a **Requisition value** from construction: base tonnage, plus wea
 multiplied by a quality factor for crew skill and technology. Scenario budgets are stated in
 Requisition points. The first playtest target is a 150-point duel, a 600-point skirmish, a 2,000-point company, and a
 6,000-point fleet action.
+
+**Generations are a quality step.** Ch. 142 fits prototype ultrashort pulse lasers and
+metallic-hydrogen thrusters in the Imperial Guard's bay, and ch. 144 puts **fourth-generation parts**
+and an entire fourth-generation machine up as a tournament prize, so the setting counts generations of
+equipment without ever printing a table of them. The quality factor above is where that belongs: a
+generation is a multiplier on the same catalogue, not a second list of weapons.
 
 The formula and the cost tables live in [`02-unit-construction.md`](02-unit-construction.md). The
 number is a guide, not a tournament equality guarantee; the plan is to publish it as a beta and

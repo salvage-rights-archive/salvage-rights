@@ -64,7 +64,7 @@ distances are real.
 | TOI-715 | TOI-715 | 140 ly | TOI-715 I | Yoruba dukes; system unnamed |
 | Aristan | K2-3 | 143 ly | Aristan III | Kazak |
 | K2-72 | K2-72 | 217 ly | K2-72 IV | system unnamed |
-| Carmine | Kepler-1649 | 303 ly | Carmine II | the Singularity's seat; Shamballa |
+| Carmine | Kepler-1649 | 303 ly | Carmine II | the Singularity's seat; Shamballa, and the venue of the tournament chs 136–144 describe |
 | Vidako | Kepler-296 | 720 ly | Vidako IV, V | binary; academy |
 | Hyperborea | Kepler-186 | 579 ly | Hyperborea V | |
 | Ranarsalr | Kepler-1652 | 822 ly | Ranarsalr I | RHI |
@@ -190,4 +190,9 @@ reads these numbers yet; they are a contract, not a rule.
 - **The naval game itself.** No squadrons, no movement, no interception.
 - **Real phone hardware.** Verified at 390 px in a desktop browser, not on a handset.
 - **Search across the infodex.** The filter is by polity only.
+- **The tournament's nine arenas are not on the map.** Ch. 144 fixes the count — fights "across nine different
+  arenas and dueling grounds, each a different environment" — but names none of them, so they cannot be given
+  coordinates. Shamballa is charted as the venue; the arena list waits on the chapters.
+- **K2-155d is not charted.** The expedition's world, where the entity came from and which ch. 143 places under
+  quarantine, is named but has no entry in the sky data, so it has no system card.
 - **Height on the plate.** The map is a top-down projection; `z` is reported in text, never drawn.
