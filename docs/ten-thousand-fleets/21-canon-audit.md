@@ -1148,7 +1148,7 @@ Lyra, is the chapter's quiet character beat.
 
 **What the sweep checked and corrected.**
 
-1. **The third escapee was already settled by ch. 123.** `11-` §10 records the security footage of **Vogel** floating out of the rubble with Dwyer and Cieszyński, and ch. 124's pursuit orders name "Vogel and those two stolen Tyros" again. The chapter does not say in as many words that she left quarantine with them, and nothing here reopens the identification.
+1. **The third escapee was already settled by ch. 123.** `11-` §10 records the security footage of **Vogel** floating out of the rubble with Dwyer and Cieszyński, and ch. 124's pursuit orders name "Vogel and those two stolen mechs" again. The chapter does not say in as many words that she left quarantine with them, and nothing here reopens the identification.
 
 2. **Our Lady of Mercy was credited with the guard's wounded from this chapter.** The row said "the imperial guard's
    wounded from the attack are taken to it in the same week (ch. 124)." Ch. 124 has nearly a dozen injured brought

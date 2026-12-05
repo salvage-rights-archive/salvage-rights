@@ -43,7 +43,7 @@ Bird-descended, not mammalian, and the story is precise about what that changes:
   are credited with superhuman reflexes and spatial awareness, which is why they are feared as pilots (ch. 73, 89).
 - **Feathers regrow.** Neural lace surgery means working around the crest; the follicles have to be protected, and
   feathers come back faster than human hair (ch. 17). Plucking is a real anxiety (ch. 17, 20). Ch. 54 is the regrowth on the page: Vee's new crest comes in as **pin feathers** — every one "a sort
-  of thin, stiff, waxy tube with just a bit of color buried beneath the surface", "almost like quills" — and they
+  of thin, stiff, waxy tube with just a bit of color buried beneath the surface", "almost looked like quills" — and they
   "itch so bad, I can't stand it", which is why she is short with everyone at dinner.
 - **Water.** Toreans swim badly and hate it. Wet feathers are miserable, and a people raised on ark-ships would not
   spend drinking water thrashing in it (ch. 15, 131).
