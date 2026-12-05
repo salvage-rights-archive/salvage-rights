@@ -3883,7 +3883,7 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 | Item | What the chapter says | Where it went |
 | --- | --- | --- |
 | **White Sands** | The city, the tended reef, the silica beach | `11-` §3 |
-| **The ringworld's setting** | Yellow sun, three million worlds of water, the rims | `11-` §2, `species/alukan.md` §5 |
+| **The ringworld's setting** | Yellow sun, three million worlds of water, the rims | `11-` §2, `species/alukan.md` §5, `17-` |
 | **Adoption as law** | A senator's approval, a countersignature, consent outstanding | `species/alukan.md` §4, `22-cast.md` |
 | **The Star Walkers** | Spliced hair, fleet service, the matriarchs' argument | `species/alukan.md` §4, `11-` §8 |
 | **Nane** | Pod Au, fourth class, her case to Senator Eleka | `22-cast.md`, `species/alukan.md` §7 |
@@ -3970,6 +3970,7 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 | **The gate up close** | A hundred-metre square, vectoring thrusters, the transit's cost | `18-`, `11-` §8 |
 | **Grav-generators** | What a hull without one tells you | `07-` |
 | **The war in August 2848** | Tau Ceti, Hav'eth, the *Carinus*, Shaii'veth and three carriers | `06-` §1 |
+| **Shaii'veth polity** | The home world that still stands, and LeShaii rather than Na'xir | `17-` |
 | **Indira Katari** | The duke's daughter, the summer's tutoring, the deal | `22-` |
 | **Marco Soares and Cui Jia** | Two fourth-class cadets, one of them a mystery | `22-`, `12-` §8 |
 | **Mrs. Adaway** | A stranger's thanks, and what the uniform means | `22-` |
@@ -4048,7 +4049,7 @@ Patreon lead, the convention schedule, and Jessica wanting a team for Cassie's s
 | --- | --- | --- |
 | **K2-155d** | The world, the gravity, the dead cities and the fungi | `11-` §2 |
 | **The dead civilisation** | Thirteen thousand years old, non-human, nuclear | `11-` §10, `06-` §8 |
-| **The Na'xir origin** | The fleet does not know where they come from | `11-` §10, `06-` §8 |
+| **The Na'xir origin** | The fleet does not know where they come from | `11-` §10, `06-` §8, `17-` |
 | **The marine buildup** | Half a million more, six weeks each, a retrovirus as bounty | `06-` §1, `12-` §1 |
 | **The class of forty-five** | Forty-eight less three, and half a carrier complement | `12-` §1, `22-` |
 | **The buy-out offer** | Ducal-guard contracts bought back to fleet | `11-` §10 |

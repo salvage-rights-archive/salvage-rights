@@ -98,11 +98,11 @@ Chapters 1–24 predate the per-chapter routing tables — their entries are wri
 | 86 | Political Theater | 07-equipment.md, 11-setting-reference.md, 12-units-and-formations.md, 17-atlas.md |
 | 87 | Silk City | 08-rpg.md, 11-setting-reference.md, 12-units-and-formations.md, 13-flora-and-fauna.md, 17-atlas.md, 19-ai-in-the-story.md |
 | 88 | Macapá | 06-threats.md, 07-equipment.md, 08-rpg.md, 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md, species/human.md, species/leshii.md |
-| 89 | Stellar Abyss | 04-terrain-and-maps.md, 06-threats.md, 11-setting-reference.md, 12-units-and-formations.md, 13-flora-and-fauna.md, 14-reaction-and-morale.md, 19-ai-in-the-story.md, 22-cast.md, species/alukan.md, species/human.md |
+| 89 | Stellar Abyss | 04-terrain-and-maps.md, 06-threats.md, 11-setting-reference.md, 12-units-and-formations.md, 13-flora-and-fauna.md, 14-reaction-and-morale.md, 17-atlas.md, 19-ai-in-the-story.md, 22-cast.md, species/alukan.md, species/human.md |
 | 90 | The Loop | 06-threats.md, 08-rpg.md, 11-setting-reference.md, 12-units-and-formations.md, 13-flora-and-fauna.md, 17-atlas.md, 19-ai-in-the-story.md, 22-cast.md, species/alukan.md |
-| 91 | The Proximan Princess | 06-threats.md, 07-equipment.md, 11-setting-reference.md, 12-units-and-formations.md, 18-fleet-combat.md, 19-ai-in-the-story.md, 22-cast.md, species/alukan.md, species/leshii.md |
+| 91 | The Proximan Princess | 06-threats.md, 07-equipment.md, 11-setting-reference.md, 12-units-and-formations.md, 17-atlas.md, 18-fleet-combat.md, 19-ai-in-the-story.md, 22-cast.md, species/alukan.md, species/leshii.md |
 | 92 | Reunion | 04-terrain-and-maps.md, 07-equipment.md, 08-rpg.md, 11-setting-reference.md, 12-units-and-formations.md, 19-ai-in-the-story.md, 22-cast.md |
-| 93 | Dead Worlds | 06-threats.md, 07-equipment.md, 08-rpg.md, 11-setting-reference.md, 12-units-and-formations.md, 13-flora-and-fauna.md, 21-canon-audit.md, 22-cast.md, species/alukan.md |
+| 93 | Dead Worlds | 06-threats.md, 07-equipment.md, 08-rpg.md, 11-setting-reference.md, 12-units-and-formations.md, 13-flora-and-fauna.md, 17-atlas.md, 21-canon-audit.md, 22-cast.md, species/alukan.md |
 | 94 | Planning for the Future | 06-threats.md, 07-equipment.md, 08-rpg.md, 11-setting-reference.md, 12-units-and-formations.md, 19-ai-in-the-story.md, 20-simulations-and-play.md, 22-cast.md, species/human.md |
 | 95 | Rules of Engagement | 06-threats.md, 07-equipment.md, 11-setting-reference.md, 12-units-and-formations.md, 19-ai-in-the-story.md, 22-cast.md |
 | 96 | Back in the Saddle | 02-unit-construction.md, 07-equipment.md, 11-setting-reference.md, 12-units-and-formations.md, 13-flora-and-fauna.md, 19-ai-in-the-story.md, 20-simulations-and-play.md, 22-cast.md, species/leshii.md |
@@ -177,7 +177,7 @@ Chapters 1–24 predate the per-chapter routing tables — their entries are wri
 | `21-canon-audit.md` | 10 |
 | `species/torean.md` | 10 |
 | `01-game-design.md` | 7 |
-| `17-atlas.md` | 7 |
+| `17-atlas.md` | 10 |
 | `10-commentary.md` | 5 |
 | `05-pilots-and-crew.md` | 2 |
 | `14-reaction-and-morale.md` | 1 |
