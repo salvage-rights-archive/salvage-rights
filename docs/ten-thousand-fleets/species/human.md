@@ -126,7 +126,7 @@ uses left-handed amino acids, so a genuinely alien ecosystem would be evidence f
 of Toree and the Chorus of Alu (ch. 132). Religion is background in the story, not a mechanic; it is useful for
 naming chaplains, burial customs and colony colour.
 
-Ch. 36 gives the Redeemer its standing, and it is deliberately vague: Arc is "not certain what proportion of imperial
+Ch. 36 gives the Redeemer its standing, and it is deliberately vague: Arc "wasn't certain what proportion of imperial
 citizens actually followed the Church of Christ the Universal Redeemer: certainly not a majority, but perhaps a
 plurality". It also ties the academic calendar to it — a first term that ends in **December** and a break after —
 through universities on Terra that kept the same tradition "since the 19th century, or earlier".

@@ -139,7 +139,7 @@ Proposal, not canon:
 - **Air and spacecraft, not ground.** The pilot table already limits Toreans to mech, air and spacecraft. Their
   mechs read as light and fast rather than heavy — a Torean machine should reward movement, not armour.
 - **A reflex edge.** One re-roll or one extra hex of movement per game, tied to the "light on her feet" and
-  "superhuman spatial awareness" passages, is the smallest faithful expression.
+  "super-human reflexes and spacial awareness" passages, is the smallest faithful expression.
 - **A water penalty.** Any scenario with deep water, flooding or a water landing puts a Torean pilot at a
   disadvantage. That is a terrain rule, not a new subsystem, and the story hands it over ready-made.
 - **Crest as morale readout.** A visible token that shows a unit's nerve — flared for confident, drooped for
@@ -157,10 +157,10 @@ Proposal, not canon:
   readings fit the text, and the story never states it outright. That the ark-fleets are the whole Torean
   population; the text says three fleets are in the Imperium, not that no Toreans live elsewhere.
 - **Open questions for David:** What was the home world called, and when was it lost? How many ark-ships are in a
-  fleet? What does the Covenant of Toree actually require of a believer (**partly answered**: ch. 135 names it a
+  fleet? What does the Covenant of Toree actually require of a believer (**partly answered**: ch. 132 names it a
   faith — "cleave to the Covenant of Toree" — beside the Progenitors, the Chorus of Alu and Christ the Universal
   Redeemer; its requirements are unstated)? Does the Black Raptor Fleet still exist, and would it be hostile
-  (**partly answered**: ch. 135's Void Skimmer confirms **four** ark-fleets and says a Black Raptor is unlikely to
+  (**partly answered**: ch. 97's Void Skimmer confirms **four** ark-fleets and says a Black Raptor is unlikely to
   be met but "if you do I recommend you flee", which settles the name and the danger and not the fleet's survival)?
 
 **Settled from the capture since this list was written.** **Toreans are not psychic.** Ch. 88 has Cassie call the
