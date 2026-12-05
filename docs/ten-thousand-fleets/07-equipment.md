@@ -423,9 +423,9 @@ not proof.
 ## 11. Chapter index
 
 Personnel: 37, 55, 56, 84, 100–104, 111–113, 121, 124, 127–130, 133, 135, 139. Mech: 28, 31, 36, 55, 61, 73, 76,
-84, 95, 100, 112–118, 127–129. Ships: 18, 19, 23, 36, 93, 123, 131–139. Body work: 7, 17, 20, 27, 29, 64, 76, 89,
+84, 95, 100, 112–118, 127–129, 142–143. Ships: 18, 19, 23, 36, 93, 123, 131–139. Body work: 7, 17, 20, 27, 29, 64, 76, 89,
 138. Drugs: 72, 79, 86, 136, 138. Makers: 19, 23, 36, 42, 59, 61, 64, 73, 76, 84, 85, 95, 99–101, 108, 117, 127,
-129, 136; workbook.
+129, 136, 142; workbook.
 
 **Priced from the workbook.** These parts now carry sheet weights: `plasma-blade` 0.5 t, `war-club` 5 t,
 `flamethrower` 1 t at 170 m, `ultrasonic-claws` 0.5 t each, `co-4-laser-rifle` 4 t, `anti-missile` 0.5 t. Added from

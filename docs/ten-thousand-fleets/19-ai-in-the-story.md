@@ -1,6 +1,6 @@
 # 18 · AI and neural lace, as the story has it
 
-Every claim here is drawn from the captured serial, chapters 1–140 (the capture in
+Every claim here is drawn from the captured serial, chapters 1–144 (the capture in
 `salvage-rights-archive/10KF/story/`), and carries its chapter. Where the story is silent, this file says so
 rather than inventing an answer. The 287 passages it rests on were extracted by keyword and read in full.
 

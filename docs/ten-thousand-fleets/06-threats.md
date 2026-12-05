@@ -489,4 +489,4 @@ must be recorded and carried back).
 ## 9. Chapter index
 
 Na'xir: 18, 55, 56, 93, 95, 99, 107, 112, 117, 139. Death root and the Snarl: 100, 102, 103, 128, 130. The entity: 116,
-121, 129, 130, 132. Singularity and pirates: 19, 22, 42, 65, 90, 139. Black Raptor: 45, 97.
+121, 129, 130, 132, 143. Singularity and pirates: 19, 22, 42, 65, 90, 139, 141. Black Raptor: 45, 97.
