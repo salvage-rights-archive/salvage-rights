@@ -157,8 +157,14 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
       <text x={x + 24} y={y + rect.h - 22} fontSize={32} fill={INK}>
         <tspan fontWeight={700}>{`${facts.bvLabel}:`}</tspan>
         {` ${facts.battleValue} `}
+        {facts.battleValueDerived !== undefined && <tspan fontSize={MIN_SIZE}>{`(derived: ${facts.battleValueDerived}) `}</tspan>}
         <tspan fontSize={MIN_SIZE}>{`(${facts.battleValueFrom})`}</tspan>
       </text>
+      {facts.battleValueBeside !== undefined && (
+        <text x={x + rect.w - 24} y={y + rect.h - 40} fontSize={MIN_SIZE} textAnchor="end" fill={INK} data-testid="sheet-bv-beside">
+          {facts.battleValueBeside}
+        </text>
+      )}
       {facts.battleValueNote !== undefined && (
         <text x={x + rect.w - 24} y={y + rect.h - 22} fontSize={MIN_SIZE} fontStyle="italic" textAnchor="end" fill={INK} data-testid="sheet-bv-note" {...squeeze(`${facts.battleValueNote.short} (the book's tables)`, MIN_SIZE, 250)}>
           {`${facts.battleValueNote.short} (the book's tables)`}

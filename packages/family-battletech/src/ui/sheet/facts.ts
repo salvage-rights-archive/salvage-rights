@@ -6,6 +6,7 @@ import { SHEET_HEAT_SINKS, TECH_BASE_NAMES } from "../../data/sheet";
 import { ammoLines, ammoSlotLabels, inventoryLines } from "../../rules/catalog";
 import type { Catalog, InventoryLine } from "../../rules/catalog";
 import { battleValueOf } from "../../rules/battle-value";
+import { bv1Beside } from "../../rules/bv-both";
 import { BV_METHOD } from "../../data/bv";
 import { changedSinceImport } from "../../rules/mordel";
 import { levelOfRecord, levelRow } from "../../rules/levels";
@@ -74,6 +75,10 @@ export interface SheetFacts {
   /** What the sheet calls the figure: BV2 or BV1, by the record's edition. */
   bvLabel: "BV1" | "BV2";
   battleValue: string;
+  /** The BV1 an older edition works on the fitted record, when it carries one of that edition's items (plan 1998, task 5). */
+  battleValueBeside?: string;
+  /** The items whose BV2 is derived from the older book's rule rather than printed. */
+  battleValueDerived?: string;
   /** Where the Battle Value came from: Mordel gave it, or we worked it out with the default pilot (Gunnery 4, Piloting 5). */
   battleValueFrom: string;
   /** Under an edition with its own book, how the engine runs where its rules say it makes heat of its own (the extra-extralight engine, Maximum Tech p. 58), with the page. */
@@ -166,6 +171,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   const enginePart = Object.hasOwn(ENGINE_TYPES.types, record.chassis.engine.type) ? ENGINE_TYPES.types[record.chassis.engine.type] : undefined;
   const engineHeat = ruleset.rules === undefined || enginePart?.rules === undefined ? undefined : `${enginePart.rules}${enginePart.rulesCite === undefined ? "" : ` (${enginePart.rulesCite.book}, p. ${String(enginePart.rulesCite.page)})`}`;
   const computed = imported === undefined && !isBase ? battleValueOf(record, catalog) : undefined;
+  const beside = computed === undefined ? undefined : bv1Beside(record, catalog);
   // An OmniMech configuration prints the level of its contents, never below Standard; the base prints its pod space where a Battle Value would go.
   const total = isBase ? weights(record, catalog.factsOf).total : null;
   return {
@@ -189,6 +195,8 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     ammo,
     battleValue: isBase ? DASH : imported !== undefined ? imported.toLocaleString("en-US") : `${computed?.complete === false ? "at least " : ""}${(computed?.total ?? 0).toLocaleString("en-US")}`,
     battleValueFrom: isBase ? (total === null ? "the base has none" : `the base has none; pod space ${String(Math.round((record.tons - total) * 1000) / 1000)} tons`) : imported !== undefined ? (record.source?.kind === "book" ? "as printed on the sheet" : "mordel.net") : "calculated, pilot 4/5",
+    ...(beside === undefined ? {} : { battleValueBeside: `BV1 ${beside.atLeast ? "at least " : ""}${beside.total.toLocaleString("en-US")} (${beside.book})` }),
+    ...(computed?.derivedItems === undefined || computed.derivedItems.length === 0 ? {} : { battleValueDerived: computed.derivedItems.join(", ") }),
     ...(computed?.levelThreeNote === undefined || computed.levelTwoTotal === undefined ? {} : { battleValueNote: { full: computed.levelThreeNote, short: `At Level Two ${computed.levelTwoTotal.toLocaleString("en-US")}` } }),
     ...(engineHeat === undefined ? {} : { engineHeatNote: engineHeat }),
     heatSinks: {

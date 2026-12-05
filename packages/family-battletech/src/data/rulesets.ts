@@ -243,6 +243,8 @@ export const listedLevel = (kind: "equipment" | "part", key: string, ruleset: Ru
  * Every place that offers or accepts catalog rows asks this, not `rowListed` alone. */
 export const rowOffered = (row: { id: string; onlyEditions?: readonly string[]; rulesLevel?: RulesLevel }, editionId: string | undefined, level?: RulesLevel): boolean => {
   const ruleset = rulesetOf(editionId);
+  // What an older edition listed and this one dropped is offered at Licensed non-canon (plan 1998, task 5), cited to the older book: the row's own `onlyEditions` names that older edition, so the apocryphal offer stands before it.
+  if (apocryphalAt(row.id, editionId, level) !== undefined) return true;
   return (rowListed(row.id, ruleset) || listsOpen(ruleset, level) || fanMadeOpen(row.rulesLevel, ruleset, level)) && onlyEditionsAllow(row.onlyEditions, editionId);
 };
 
@@ -321,6 +323,8 @@ export function techBaseOffered(ruleset: Ruleset, techBase: string, level?: Rule
 export const partOffered = (kind: string, key: string, editionId: string | undefined, level?: RulesLevel): boolean => {
   const ruleset = rulesetOf(editionId);
   const only = partFacts(kind, key)?.onlyEditions;
+  // The part twin of the apocryphal offer: an older book's option, body or engine, at Licensed non-canon.
+  if (apocryphalAt(`${kind}:${key}`, editionId, level) !== undefined) return true;
   return (partListed(kind, key, ruleset) || listsOpen(ruleset, level)) && onlyEditionsAllow(only, editionId);
 };
 

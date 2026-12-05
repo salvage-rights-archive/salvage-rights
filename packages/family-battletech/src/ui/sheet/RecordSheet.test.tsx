@@ -4,7 +4,7 @@ import { gothicBoxMechs } from "../../data/gothic-units";
 import { battleValueOf } from "../../rules/battle-value";
 import { battleValue } from "../../rules/bv";
 import { loadCatalog } from "../../rules/catalog";
-import { makeClean, mordelBiped, mordelQuad, mordelWith, tripodRecord } from "../../rules/fixtures";
+import { bipedRecord, makeClean, mordelBiped, mordelQuad, mordelWith, mount, tripodRecord } from "../../rules/fixtures";
 import { markOfficial } from "../../rules/official";
 import { fromMordel } from "../../rules/mordel";
 import { editRecord } from "../../rules/mech";
@@ -255,6 +255,32 @@ describe("Printed sheet conventions", () => {
   });
 });
 
+
+describe("The Battle Value on a sheet carrying an older edition's item (plan 1998, task 5)", () => {
+  const lrm = (ammo: string): MechRecord => bipedRecord({
+    editionId: "total-warfare",
+    techBase: "clan",
+    year: null,
+    rulesLevel: "licensed-noncanon",
+    mounts: [mount("lrm", "lrm-5-clan", "RT", 0), mount("ammo", ammo, "LT", 0)],
+  });
+  it("prints the BV2 with the items valued by the older rule, and the older edition's BV1 beside it", async () => {
+    const catalog = await loadCatalog();
+    const record = lrm("ammo-swarm-i-clan");
+    const facts = sheetFacts(record, catalog);
+    expect(facts.battleValueDerived).toBe("Swarm-I LRM Ammo");
+    expect(facts.battleValueBeside).toMatch(/^BV1 [\d,]+ \(Master Rules, Revised\)$/);
+    const { lines } = await drawn(record);
+    expect(lines).toContain(`BV2: ${facts.battleValue} (derived: Swarm-I LRM Ammo) (${facts.battleValueFrom})`);
+    expect(lines).toContain(facts.battleValueBeside);
+  });
+  it("prints the BV2 alone on a record with no older item", async () => {
+    const catalog = await loadCatalog();
+    const facts = sheetFacts(lrm("ammo-lrm-5-clan"), catalog);
+    expect(facts.battleValueDerived).toBeUndefined();
+    expect(facts.battleValueBeside).toBeUndefined();
+  });
+});
 
 describe("The Battle Value on the sheet under Master Rules, Revised", () => {
   it("carries the BV1 figure and label for a 'Mech, and BV2's under the current edition", async () => {

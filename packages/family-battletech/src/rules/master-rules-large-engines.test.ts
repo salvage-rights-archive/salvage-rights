@@ -4,6 +4,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { ENGINE_TYPES } from "../data/chassis";
 import { listedLevel, MASTER_RULES_REVISED } from "../data/rulesets";
 import { equipmentAvailable, partAvailable } from "./availability";
+import { apocryphalAt } from "../data/rulesets";
 import { loadCatalog } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { runChecks } from "./checks";
@@ -72,7 +73,11 @@ describe("the targeting and tracking systems and the uplink (pp. 58-59)", () => 
       const base = row(id).techBase;
       expect([id, equipmentAvailable(row(id), three({ techBase: base }), catalog)]).toEqual([id, true]);
       expect([id, equipmentAvailable(row(id), three({ techBase: base, rulesLevel: "standard" }), catalog)]).toEqual([id, false]);
-      expect([id, equipmentAvailable(row(id), bipedRecord({ editionId: TW, techBase: base, year: 3140, rulesLevel: "unlimited" }), catalog)]).toEqual([id, false]);
+      // The current book dropped the system; at Licensed non-canon it is offered again from the older book (plan 1998, task 5). The uplink is not among
+      // the items Total Warfare dropped (it is not in the apocrypha), so it stays hidden.
+      const dropped = apocryphalAt(id, TW, "unlimited") !== undefined;
+      expect([id, equipmentAvailable(row(id), bipedRecord({ editionId: TW, techBase: base, year: 3140, rulesLevel: "unlimited" }), catalog)]).toEqual([id, dropped]);
+      expect([id, equipmentAvailable(row(id), bipedRecord({ editionId: TW, techBase: base, year: 3140, rulesLevel: "experimental" }), catalog)]).toEqual([id, false]);
       expect(listedLevel("equipment", id, MASTER_RULES_REVISED)?.level).toBe("experimental");
     }
     expect(catalog.byId("variable-range-targeting-is")?.onlyEditions).toEqual([MR]);

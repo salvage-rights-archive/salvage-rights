@@ -5,7 +5,7 @@ import { battleValueOf } from "../../rules/battle-value";
 import { battleValue } from "../../rules/bv";
 import { loadCatalog } from "../../rules/catalog";
 import { unitCost } from "../../rules/cost";
-import { mordelBiped, mount } from "../../rules/fixtures";
+import { bipedRecord as fixtureBiped, mordelBiped, mount } from "../../rules/fixtures";
 import { editRecord, setMyomer } from "../../rules/mech";
 import type { MechRecord } from "../../rules/mech";
 import { fromMordel } from "../../rules/mordel";
@@ -25,6 +25,32 @@ const panel = async (record: MechRecord) => {
   return { catalog, region: screen.getByRole("region", { name: "BV2 (Battle Value 2) and cost" }) };
 };
 const grouped = (n: number) => n.toLocaleString("en-US", { maximumFractionDigits: 2 });
+
+describe("An older edition's item in the panel", () => {
+  const lrm = (ammo: string): MechRecord => fixtureBiped({
+    editionId: "total-warfare",
+    techBase: "clan",
+    year: null,
+    rulesLevel: "licensed-noncanon",
+    mounts: [mount("lrm", "lrm-5-clan", "RT", 0), mount("ammo", ammo, "LT", 0)],
+  });
+  it("shows the BV1 of the older edition beside the derived BV2, on the record that carries the item", async () => {
+    const { catalog, region } = await panel(lrm("ammo-swarm-i-clan"));
+    const beside = within(region).getByTestId("bv1-beside").textContent ?? "";
+    expect(beside).toMatch(/^BV1 [\d,]+ \(Master Rules, Revised\)$/);
+    expect(sheetNumber(beside)).toBeGreaterThan(0);
+    expect(within(region).getByTestId("bv-derived").textContent).toContain("Swarm-I LRM Ammo");
+    expect(catalog.rowFor("ammo-swarm-i-clan", "total-warfare")?.rulesLevel).toBe("licensed-noncanon");
+  });
+  it("shows the BV2 alone on a record with no older item", async () => {
+    const { region } = await panel(lrm("ammo-lrm-5-clan"));
+    expect(within(region).getByTestId("bv-total").textContent).not.toBe("");
+    expect(within(region).queryByTestId("bv1-beside")).toBeNull();
+    expect(within(region).queryByTestId("bv-derived")).toBeNull();
+  });
+});
+
+const sheetNumber = (text: string) => Number(/\d[\d,]*/.exec(text)?.[0].replaceAll(",", "") ?? NaN);
 
 describe("The Battle Value and cost panel", () => {
   it("shows the engines' Battle Value and cost with separators, and cites the book", async () => {

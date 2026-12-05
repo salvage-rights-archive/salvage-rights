@@ -4,7 +4,7 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_ROWS, MASTER_RULES_REVISED_VEHICLE_LIST } from "../../data/equipment/master-rules";
 import { MASTER_RULES_REVISED_RULES } from "../../data/master-rules";
-import { rulesetOf } from "../../data/rulesets";
+import { apocryphalIn, rulesetOf } from "../../data/rulesets";
 import { loadCatalog } from "../catalog";
 import type { Catalog } from "../catalog";
 import type { Finding } from "../checks";
@@ -539,7 +539,8 @@ describe("the edition's table of row changes", () => {
   it("shows the changed row to Master Rules, Revised alone: every other edition reads the catalog row as it is", () => {
     for (const id of Object.keys(MASTER_RULES_REVISED_ROWS)) {
       const base = catalog.byId(id);
-      for (const edition of [TW, "bcr-tm", "gothic"]) expect(catalog.rowFor(id, edition)?.units, `${id} under ${edition}`).toEqual(base?.units);
+      // The rows a later edition dropped read as the older book printed them, not as the base (plan 1998, task 5).
+      for (const edition of [TW, "bcr-tm", "gothic"]) if (!apocryphalIn(edition).has(id)) expect(catalog.rowFor(id, edition)?.units, `${id} under ${edition}`).toEqual(base?.units);
       expect(catalog.rowFor(id, MR)?.units, id).not.toEqual(base?.units);
     }
   });
