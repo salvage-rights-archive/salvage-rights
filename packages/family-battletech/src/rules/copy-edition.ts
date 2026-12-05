@@ -6,7 +6,7 @@
 import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, MYOMER, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import { DEFAULT_EDITION, EDITIONS, offeredEditions, editionName } from "../data/editions";
 import type { Edition } from "../data/editions";
-import { asksLevels, buildsUnitType, familyOffered, lendsStarLeague, levelReread, namesEras, onlyEditionsAllow, partListed, rowOffered, rulesetOf, techBaseOffered } from "../data/rulesets";
+import { apocryphalIn, asksLevels, buildsUnitType, familyOffered, lendsStarLeague, levelReread, namesEras, onlyEditionsAllow, partListed, rowOffered, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import { copyName, fitToEdition, unclaim } from "./edition-fit";
@@ -77,11 +77,12 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
   }
   // The weight: the target's book may stop short of this one's heaviest 'Mechs (the superheavy band has no place in a book with its own rules).
   const limits = type.tonnage;
-  const weighsIn = (rules: Ruleset["rules"]) =>
+  const weighsIn = (rules: Ruleset["rules"], editionId: string) =>
     (record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0) ||
+    apocryphalIn(editionId).has(`weight:${String(record.tons)}`) ||
     (type.superheavy === true && rules === undefined && record.tons >= SUPERHEAVY.minTons && record.tons <= SUPERHEAVY.maxTons && record.tons % SUPERHEAVY.step === 0);
   // Only a weight the source allows is listed: a weight neither allows is the source's own finding, not a difference between the books.
-  if (weighsIn(rulesetOf(record.editionId).rules) && !weighsIn(target.rules)) add(`${record.tons} tons`, `${name} builds ${type.label}s of ${limits.min} to ${limits.max} tons.`);
+  if (weighsIn(rulesetOf(record.editionId).rules, record.editionId) && !weighsIn(target.rules, targetEditionId)) add(`${record.tons} tons`, `${name} builds ${type.label}s of ${limits.min} to ${limits.max} tons.`);
   // The body and the options.
   const body = configurationOf(record.configuration);
   if (body && !partListed("configuration", record.configuration, target)) add(`${body.name} body`);
