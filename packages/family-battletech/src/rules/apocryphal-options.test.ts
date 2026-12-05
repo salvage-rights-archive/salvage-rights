@@ -13,7 +13,7 @@ import { copyToEdition } from "./copy-edition";
 import { unitCost } from "./cost";
 import { bipedRecord, mount } from "./fixtures";
 import { levelItems } from "./levels";
-import { engineTons, maxArmor, structurePoints } from "./mech";
+import { engineTons, layout, maxArmor, structurePoints } from "./mech";
 import type { MechRecord } from "./mech";
 import { hephaestusPrime, mountOf } from "./vehicle/fixtures";
 import { vehicleCost } from "./vehicle/cost";
@@ -51,10 +51,16 @@ describe("an armless 'Mech the current books dropped", () => {
   it("has no error at Licensed non-canon and the book's structure, with a level item citing p. 62", () => {
     expect(errors(armless(), "level-three")).toEqual([]);
     expect(Object.keys(structurePoints(armless())).sort()).toEqual(["CT", "HD", "LL", "LT", "RL", "RT"]);
+    expect(layout(armless(), catalog.factsOf).locations).not.toContain("LA");
+    expect(layout(armless(), catalog.factsOf).locations).not.toContain("RA");
     const revised: MechRecord = { ...armless(), editionId: MR, rulesLevel: "experimental" };
     expect(maxArmor(armless())).toEqual(maxArmor(revised));
     const item = levelItems(armless(), catalog).find((i) => i.what === "option" && /Armless/.test(i.name));
     expect([item?.level, item?.cite]).toEqual(["licensed-noncanon", { book: MT, page: 62 }]);
+  });
+  it("does not call an armor plate with no points armor when the arms are gone", () => {
+    const plates: MechRecord = { ...bare, levelThree: { armless: true }, armor: { ...bare.armor, LA: { front: 0 }, RA: { front: 0 } }, mounts: [] };
+    expect(errors(plates, "armor")).toEqual([]);
   });
   it("is an error below Licensed non-canon, naming the level that reaches it", () => {
     const found = runChecks(armless("experimental"), catalog).filter((f) => f.level === "error" && /Licensed non-canon/.test(f.message));

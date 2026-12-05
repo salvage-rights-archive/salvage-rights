@@ -51,6 +51,16 @@ describe("the panel", () => {
     clear(e);
     expect(e.levelThree).toBeUndefined();
   });
+  it("takes the arm armor with the arms when the armless option is chosen (Maximum Tech p. 62)", () => {
+    const onEdit = vi.fn();
+    render(<LevelThreePanel record={three()} catalog={catalog} onEdit={onEdit} />);
+    fireEvent.click(screen.getByLabelText(/Armless 'Mech/));
+    const d = three();
+    (onEdit.mock.calls[0]?.[0] as (d: MechRecord) => void)(d);
+    expect(d.levelThree).toEqual({ armless: true });
+    expect(d.armor.LA).toBeUndefined();
+    expect(d.armor.RA).toBeUndefined();
+  });
   it("draws nothing where no option is offered", () => {
     const { container } = render(<LevelThreePanel record={three({ rulesLevel: "standard" })} catalog={catalog} onEdit={vi.fn()} />);
     expect(container.firstChild).toBeNull();

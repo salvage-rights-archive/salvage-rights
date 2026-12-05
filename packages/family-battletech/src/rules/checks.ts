@@ -291,8 +291,9 @@ function armorCheck({ record, layout, catalog }: CheckInput): Finding[] {
     if (bad.length > 0 || !known) continue;
     const limit = max[loc];
     if (limit === undefined) {
-      // A configuration with no fixed layout is reported by the unsupported check; only the locations we know are checked.
-      if (layout.supported) {
+      // A configuration with no fixed layout is reported by the unsupported check; only the locations we know are checked. A plate with
+      // no points is no armor, and an armless 'Mech keeps none (Maximum Tech p. 62): only a location holding some points is reported.
+      if (layout.supported && a.front + (a.rear ?? 0) > 0) {
         out.push(finding("armor", "error", `This ${record.configuration} has no ${locationName(loc)}, but armor is set there.`, { where, cite: tm(54) }));
       }
       continue;
