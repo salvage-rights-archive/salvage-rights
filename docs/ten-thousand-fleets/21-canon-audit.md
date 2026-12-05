@@ -4,7 +4,7 @@ The working half of the audit, kept apart from the archive so a sweep edits a fi
 lines rather than nine. **Sections 1–90, with the method note and the first eighty chapter checks, are in
 [`21a-canon-audit-sections-1-90.md`](21a-canon-audit-sections-1-90.md).** Section numbers are unchanged in
 both files and nothing was renumbered: if a document cites §88, read it there; if it cites §120, read it
-here. New sections continue from §121 in this file.
+here. New sections are numbered from §121 in this file.
 
 ## 91. Chapter 115 (Donovan Beckford), checked
 
@@ -4009,19 +4009,25 @@ the Autenrieth-Fujita invitation.
   row records the possible match without merging them. The **Interstellar Dueling Federation** is named here for
   the first time.
 
-**Where it went.**
+**Where each claim sits.**
 
-| Item | Where it went |
-| --- | --- |
-| The invitation and its security | `12-`, `22-` |
-| The tournament terms and prizes | `06-`, `09-`, `11-` |
-| Ogden and Evelyn's marriage | `09-`, `11-`, `22-` |
-| Cressida and Fjellner | `22-` |
-| The *Tarnhelm* and Seifert | `12-`, `22-` |
-| The dinner and The Jungle | `11-`, `22-` |
-| The strategy session and Sänger | `22-` |
+1. **The invitation and its security** — `12-`, `22-`.
 
-**Matched already, and left alone.** `11-` already had the Singularity, Shamballa and Lee Ascania; the sweep added
+2. **The tournament terms and prizes** — `06-`, `09-`, `11-`.
+
+3. **Ogden and Evelyn's marriage** — `09-`, `11-`, `22-`.
+
+4. **Cressida and Fjellner** — `22-`.
+
+5. **The *Tarnhelm* and Seifert** — `12-`, `22-`.
+
+6. **The dinner and The Jungle** — `11-`, `22-`.
+
+7. **The strategy session and Sänger** — `22-`.
+
+**What the sweep checked and corrected.**
+
+1. **No document was proved wrong by the chapter; the sweep added the following.** `11-` already had the Singularity, Shamballa and Lee Ascania; the sweep added
 the five-system estimate, the tournament terms and the unplaced Uncle Archibald. `09-` already had
 Autenrieth-Fujita and Livingston-Baylies; it now carries the ch. 141 marriage announcement. `12-` already had the
 Imperial Guard; it now carries Seifert and the *Tarnhelm*. `22-` already had Steytler, Cressida, Eris, Fumiyo,
@@ -4034,7 +4040,6 @@ unchanged. The list remains at 44.
 
 **New question, unnumbered.** Is Uncle Archibald the same man as Colonel Archibald Lee Ascania, and does the
 Singularity's claimed fourth-generation production match what it can actually build?
-
 
 **Open, and where it now lives.**
 
@@ -4174,21 +4179,29 @@ Singularity's claimed fourth-generation production match what it can actually bu
 - **The Raab slip.** Sänger starts to call Marlowe "Captain Amelia Raab" and corrects himself to Marlowe. The docs
   already carry Amelia Raab Marlowe, so this confirms the name rather than introducing a new identity.
 
-**Where it went.**
+**Where each claim sits.**
 
-| Item | Where it went |
-| --- | --- |
-| The Guard bay and sub-basements | `11-` |
-| The Guard's mech establishment | `12-` |
-| Sänger and the refit plan | `22-` |
-| Centauran pulse lasers | `07-`, `09-` |
-| Astra Labs thruster extension | `07-`, `09-` |
-| Jessica's RD-3 and Lynn's Culverin | `12-`, `22-` |
-| C'rise's Pulsar and Cassie's legs | `22-` |
-| Arc's Kestrel and the Blood Hawk | `07-`, `22-` |
-| Milla and Lucy's move | `22-` |
+1. **The Guard bay and sub-basements** — `11-`.
 
-**Matched already, and left alone.** `07-` already had the CO-4, L-27, Astra Labs thrusters, Revenant Wolf and
+2. **The Guard's mech establishment** — `12-`.
+
+3. **Sänger and the refit plan** — `22-`.
+
+4. **Centauran pulse lasers** — `07-`, `09-`.
+
+5. **Astra Labs thruster extension** — `07-`, `09-`.
+
+6. **Jessica's RD-3 and Lynn's Culverin** — `12-`, `22-`.
+
+7. **C'rise's Pulsar and Cassie's legs** — `22-`.
+
+8. **Arc's Kestrel and the Blood Hawk** — `07-`, `22-`.
+
+9. **Milla and Lucy's move** — `22-`.
+
+**What the sweep checked and corrected.**
+
+1. **No document was proved wrong by the chapter; the sweep added the following.** `07-` already had the CO-4, L-27, Astra Labs thrusters, Revenant Wolf and
 Kestrel limits; the sweep added the prototype pulse laser and the Blood Hawk. `09-` already had Centauran Optics
 and Astra Labs; their rows now carry the ch. 142 applications. `11-` already had the Imperial Palace; the Guard bay
 is a new row. `12-` already had the Imperial Guard and RD-3 variant; both now carry the ch. 142 detail. `22-` already
@@ -4202,6 +4215,114 @@ cause and the state of their minds remain open. #12 and #13 are unchanged. The l
 
 **New questions, unnumbered.** Whether Cassie's digitigrade legs survive the simulations; what the Blood Hawk's
 actual loadout is; and what Sänger meant by "we" when he described the Kestrel's original design.
+
+**Open, and where it now lives.**
+
+1. Who the Jendai are, and whether the mind on sub-level two was one — `11-` §10 (carried).
+
+2. What the fourth body is — a mass of about ninety kilograms whose head Jessica reads as a Protoceratops's, seen on
+   a grav sensor and able to throw a gravity wave — and whether it is the fourth mind C'rise counted — `11-` §10
+   (carried, advanced).
+
+3. What became of Daniel Brantly — ch. 130's memory shows the first human landing and the entity's clumsy first
+   contact killing Vogel's husband, then its later use of his face and voice; C'rise's reading is marked — `11-` §10
+   (carried, advanced).
+
+4. What Milla Cieszyński caught, with the rash across her face — ch. 135 has her and Lucy Dwyer in medically induced comas on the *Spur Wing*, being prepared for transport off the ship; Cassie calls it a **bacterial infection**, and the cause remains open — `11-` §10 (carried, advanced).
+
+5. Whether Britta Lange is an imperial spy — `11-` §10 (carried).
+
+6. What the psychic event on Bian did, and whether it was organised, accidental or repeatable — `11-` §10 (carried).
+
+7. How many cadets hunted Arc on the Janissary qualification — `12-` §8 (carried).
+
+8. How a 'Mech's unit number is assigned — `12-` §8 (carried).
+
+9. Whether the Janissary's autocannon is the 20 mm revolving mount or the 30 mm rotary — `07-` §9 (carried).
+
+10. Whether Cui Jia stays — `12-` §8 (carried).
+
+11. Whether the Karelia scenario is fiction throughout — `12-` §8 (carried).
+
+12. Why were the uncommitted houses absent from Cassie's homecoming — ch. 135's reception is family and loyalists only; ch. 136 puts **Raul Cardona** in Cressida's sitting room watching the homecoming, so at least the Cardonas are with the rival court. Ch. 140 puts **Mirha Al-Jahalin** in the throne-room crowd, so the Al-Jahalins were represented, while the Kataris and Taiwos remain unexplained — `11-` §10 (carried, advanced).
+
+13. Whose navy fields a Riptide — ch. 136 confirms **Kirste Fjellner** is heir to Karelia and commands her father's ducal guard. Ch. 140 has Fjellner say she qualified with a Riptide while serving under Admiral Wai, so the Alu'kan-only rule is not absolute; Cal Madine's Alu'kan-carrier rule and the *Galerius* remain a split — `06-` §8 (carried, advanced).
+
+14. Is the Culverin's railgun the 127 mm gun or a second mount — `07-` §9 (carried).
+
+15. When de Ligne joined the Muster platoon, and who cleared her to fly — `12-` §8 (carried).
+
+16. What the three-Outrider scouting squad was called — `12-` §8 (carried).
+
+17. How many Culverin pilots exist — `07-` §9 (carried).
+
+18. Is death root sentient, and does the ban hold — `06-` §8 (carried).
+
+19. The Muster platoon's unnamed pilots — `12-` §8 (carried).
+
+20. Whether first-years are with Salamander Squad — `12-` §8 (carried).
+
+21. Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' — `07-` §9 (carried).
+
+22. Can death root crush a sealed 'Mech — `06-` §8 (carried).
+
+23. Whether the Harriers is the Black Raptor Fleet — `12-` §8 (carried).
+
+24. Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) or "the third year" (ch. 119) — `12-` §8
+    (carried).
+
+25. Whether the Pulsar's flying-boom adapter passes its test — `12-` §8 (carried from §96).
+
+26. Whether C'rise stays in the pilot programme — `12-` §8 (carried from §96).
+
+27. Whether Lynn Clarke becomes Cassie's fourth — ch. 135 puts her in front with Jessica as Cassie's escort at the reception, still not joining the detail — `12-` §8 (carried, advanced).
+
+28. The full extent of Jessica Morrow's and Chief Jastrow's injuries — ch. 132 gives Jessica's headache, blurry vision, vertigo and nausea; ch. 133 has her in a wheelchair with her scalp shaved; ch. 134 has her head still bandaged but steadier on her feet; ch. 135 has the bandages off, in front with Lynn, and relieved to be back among the main body; Jastrow's left sleeve is pinned at the memorial — `11-` §10 (carried, advanced).
+
+29. Whether the sensor test confirmed shadow life, or only found a mass — `11-` §10 (carried).
+
+30. Who attacked the academy infirmary, and what the gravity weapon was — ch. 131 confirms the entity was brought
+    back from K2-155d and destroyed, but still leaves the infirmary weapon unstated — `11-` §10 (carried, advanced).
+
+31. The callsigns of Badger Two and Three — `12-` §8 (carried).
+
+32. Whether the cornibus on Mount Tlāloqueh is being controlled, and by what — ch. 128 has Marlowe kill it; ch. 130
+    finds it dead, no controller shown — `11-` §10 (carried).
+
+33. What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and whether their minds can be freed — ch. 131 confirms both are alive and in custody; ch. 135 has them in medically induced comas while what Cassie calls a bacterial infection is treated, and they are being prepared for transport off the *Spur Wing*; Marlowe says only "They're being seen to" — `11-` §10 (carried, advanced).
+
+34. Whether Amity Vogel was directing the work of her own will — ch. 130 has the entity whisper to her in her
+    husband's face and voice and instruct her; ch. 131 confirms she did not survive, but does not settle her agency —
+    `11-` §10 (carried, advanced).
+
+35. Whether the cordon on Mount Tlāloqueh had eight 'Mechs or seven, and who the third Outrider was — ch. 129 has
+    Goddard call it "two full squads of mechs down there now", which reads as eight by the four-machine standard,
+    while the named machines still come to seven — `12-` §8 (carried, advanced).
+
+36. Did the pilot Ana Va'ai hit survive, and did either stolen-Tyro pilot eject? — ch. 129 has the railgun spin the
+    Tyro and tear an arm off, and one ejection seat is seen — `11-` §10 (new).
+
+37. What happened to Charlotte Sixkiller after the scream dropped her machine — ch. 132 has Rain Makani and Abioye
+    Taiwo at the memorial, leaving Charlotte the only one of the five named in ch. 128 still unnamed — `11-` §10
+    (carried, advanced).
+
+38. Who destroyed the entity's species — the fleet of many warships and the cylindrical-tank aliens C'rise does not
+    recognize — and why? — `06-` §3; `11-` §10 (new).
+
+39. What was the black, crown-topped ship, and how did a mind without a body leave its dead world? — `06-` §3 (new).
+
+40. Did the beacon's signal reach the entity's own kind, and are the hundreds of ships in its memory or vision coming
+    to Vidako? — `06-` §3 (new).
+
+41. What is the entity's species, and did any of its kind survive the bombardment? — ch. 131 reports this entity
+    destroyed; any others remain open — `06-` §3 (new).
+
+42. Which account of K2-155d's end is right — ch. 93's self-nuclear war or ch. 130's enemy fleet — now that ch. 131
+    names K2-155d? — `11-` §2 and §10 (new).
+
+43. What does Imperial Intelligence want from the first-contact witnesses at Auctoritas Station, and who is "Wik"? — ch. 133 has Yarborough say she is taking them for a briefing with the director of intelligence; ch. 135 puts **Director Void Skimmer** at the reception; ch. 139 puts him in the emperor's war council, taking responsibility for the intelligence failure and suggesting egg samples, but still gives no witness briefing — `11-` §10 (carried, advanced).
+
+44. What does the early end of the first semester and the remote work mean for the cadets' qualifications? — ch. 131 sets the terms; ch. 133 confirms the January return and a second ceremony, but not how the remote work or qualifications will run — `11-` §10; `12-` §8 (carried, advanced).
 
 ## 119. Chapter 143 — Franken-Mech
 
@@ -4235,19 +4356,27 @@ actual loadout is; and what Sänger meant by "we" when he described the Kestrel'
 - **The open-list closure.** #43 closes: Intelligence's wants are itemized and Wik is identified as Director Void
   Skimmer. The number is refilled with the carved humanoid's identity.
 
-**Where it went.**
+**Where each claim sits.**
 
-| Item | Where it went |
-| --- | --- |
-| The Franken-Kestrel plan | `07-`, `22-` |
-| The leg and arm choices | `07-`, `22-` |
-| The emperor's authorization | `22-` |
-| The debriefing and memory pull | `19-`, `22-` |
-| The carving | `11-`, `22-` |
-| The descent and beacon | `22-` |
-| The restriction and quarantine | `06-`, `11-`, `22-` |
+1. **The Franken-Kestrel plan** — `07-`, `22-`.
 
-**Matched already, and left alone.** `11-` already had K2-155d, the Guard mech bay and the palace sub-basements;
+2. **The leg and arm choices** — `07-`, `22-`.
+
+3. **The emperor's authorization** — `22-`.
+
+4. **The debriefing and memory pull** — `19-`, `22-`.
+
+5. **The carving** — `11-`, `22-`.
+
+6. **The descent and beacon** — `22-`.
+
+7. **The restriction and quarantine** — `06-`, `11-`, `22-`.
+
+**What the sweep checked and corrected.**
+
+1. **The chapter 142 refit sentences were changed from completed work to planned or offered work** in `07-`, `09-`, `12-`, `21-`, `22-` and `23-` before this chapter was swept.
+
+2. **No other document was proved wrong by the chapter; the sweep added the following.** `11-` already had K2-155d, the Guard mech bay and the palace sub-basements;
 the quarantine and debriefing room are new. `06-` already had the entity from K2-155d; it now carries the quarantine.
 `07-` already had the Kestrel, Culverin, rail gun and plasma shield; the Franken-Kestrel is a new planned row.
 `19-` already had Iceni; it now carries the memory consent and transfer. `22-` already had Wik, Yarborough,
@@ -4255,9 +4384,6 @@ Seifert, Sänger, Natalie and Arc; the sweep added their detail and a Bastari ro
 
 **The interstitial.** The capture contains a Royal Road anti-piracy line in the middle of the page. It is page
 chrome, not story text, and is not added.
-
-**What the sweep checked and corrected.** The chapter 142 refit sentences were changed from completed work to
-planned or offered work in `07-`, `09-`, `12-`, `21-`, `22-` and `23-` before this chapter was swept.
 
 **Open, filed where the docs keep them.** #43 closes and is refilled with the carved humanoid's identity; the list
 remains at 44. #27 is carried: Lynn is still a cadet and not Cassie's fourth. #4 and #33 are carried: the cause and
@@ -4457,10 +4583,10 @@ oldest has been open for more than a hundred.
 | 3 | What became of Daniel Brantly | ch. 130 | 14 chapters |
 | 4 | What Milla Cieszyński caught, with the rash across her face | ch. 135 | 9 chapters |
 | 5 | Whether Britta Lange is an imperial spy | ch. 77 | 67 chapters |
-| 6 | What the psychic event on Bian did, and whether it was organised, | ch. 114 | 30 chapters |
+| 6 | What the psychic event on Bian did, and whether it was organised… | ch. 114 | 30 chapters |
 | 7 | How many cadets hunted Arc on the Janissary qualification | ch. 109 | 35 chapters |
 | 8 | How a 'Mech's unit number is assigned | ch. 108 | 36 chapters |
-| 9 | Whether the Janissary's autocannon is the 20 mm revolving mount or the | ch. 108 | 36 chapters |
+| 9 | Whether the Janissary's autocannon is the 20 mm revolving mount or… | ch. 108 | 36 chapters |
 | 10 | Whether Cui Jia stays | ch. 36 | 108 chapters |
 | 11 | Whether the Karelia scenario is fiction throughout | ch. 106 | 38 chapters |
 | 12 | Why were the uncommitted houses absent from Cassie's homecoming | ch. 140 | 4 chapters |
@@ -4472,10 +4598,10 @@ oldest has been open for more than a hundred.
 | 18 | Is death root sentient, and does the ban hold | ch. 103 | 41 chapters |
 | 19 | The Muster platoon's unnamed pilots | ch. 101 | 43 chapters |
 | 20 | Whether first-years are with Salamander Squad | ch. 36 | 108 chapters |
-| 21 | Whether the unchassised Medisynth vehicle is Medisynth Pharmaceuticals' | ch. 100 | 44 chapters |
+| 21 | Whether the unchassised Medisynth vehicle is Medisynth… | ch. 100 | 44 chapters |
 | 22 | Can death root crush a sealed 'Mech | ch. 100 | 44 chapters |
 | 23 | Whether the Harriers is the Black Raptor Fleet | ch. 45 | 99 chapters |
-| 24 | Whether Nadarajah is a third class (ch. 91), a second class (ch. 110) | ch. 109 | 35 chapters |
+| 24 | Whether Nadarajah is a third class (ch. 91), a second class (ch.… | ch. 109 | 35 chapters |
 | 25 | Whether the Pulsar's flying-boom adapter passes its test | ch. 120 | 24 chapters |
 | 26 | Whether C'rise stays in the pilot programme | ch. 120 | 24 chapters |
 | 27 | Whether Lynn Clarke becomes Cassie's fourth | ch. 135 | 9 chapters |
@@ -4483,19 +4609,19 @@ oldest has been open for more than a hundred.
 | 29 | Whether the sensor test confirmed shadow life, or only found a mass | ch. 121 | 23 chapters |
 | 30 | Who attacked the academy infirmary, and what the gravity weapon was | ch. 131 | 13 chapters |
 | 31 | The callsigns of Badger Two and Three | ch. 122 | 22 chapters |
-| 32 | Whether the cornibus on Mount Tlāloqueh is being controlled, and by what | ch. 130 | 14 chapters |
-| 33 | What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is, and | ch. 135 | 9 chapters |
+| 32 | Whether the cornibus on Mount Tlāloqueh is being controlled, and by… | ch. 130 | 14 chapters |
+| 33 | What the red fractal tracery on Lucy Dwyer and Milla Cieszyński is… | ch. 135 | 9 chapters |
 | 34 | Whether Amity Vogel was directing the work of her own will | ch. 130 | 14 chapters |
-| 35 | Whether the cordon on Mount Tlāloqueh had eight 'Mechs or seven, and | ch. 129 | 15 chapters |
-| 36 | Did the pilot Ana Va'ai hit survive, and did either stolen-Tyro pilot | ch. 129 | 15 chapters |
-| 37 | What happened to Charlotte Sixkiller after the scream dropped her | ch. 132 | 12 chapters |
+| 35 | Whether the cordon on Mount Tlāloqueh had eight 'Mechs or seven… | ch. 129 | 15 chapters |
+| 36 | Did the pilot Ana Va'ai hit survive, and did either stolen-Tyro… | ch. 129 | 15 chapters |
+| 37 | What happened to Charlotte Sixkiller after the scream dropped her… | ch. 132 | 12 chapters |
 | 38 | Who destroyed the entity's species | ch. 130 | 14 chapters |
-| 39 | What was the black, crown-topped ship, and how did a mind without a | ch. 130 | 14 chapters |
-| 40 | Did the beacon's signal reach the entity's own kind, and are the | ch. 130 | 14 chapters |
-| 41 | What is the entity's species, and did any of its kind survive the | ch. 131 | 13 chapters |
+| 39 | What was the black, crown-topped ship, and how did a mind without a… | ch. 130 | 14 chapters |
+| 40 | Did the beacon's signal reach the entity's own kind, and are the… | ch. 130 | 14 chapters |
+| 41 | What is the entity's species, and did any of its kind survive the… | ch. 131 | 13 chapters |
 | 42 | Which account of K2-155d's end is right | ch. 130 | 14 chapters |
 | 43 | What was the carved humanoid with the frill | ch. 143 | 1 chapters |
-| 44 | What does the early end of the first semester and the remote work mean | ch. 133 | 11 chapters |
+| 44 | What does the early end of the first semester and the remote work… | ch. 133 | 11 chapters |
 
 Median age: 23 chapters; oldest: 108.
 

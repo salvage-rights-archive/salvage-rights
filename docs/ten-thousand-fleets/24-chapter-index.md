@@ -1,41 +1,41 @@
 # 24 · Chapter index — where each chapter went
 
-A reading aid, generated from the **Where it went.** table of every chapter entry in
+A reading aid, generated from the routing table of every chapter entry in
 [`23-chapter-log.md`](23-chapter-log.md). It answers one question: for a given chapter, which
 documents did the sweep touch. It is not canon and it is not a summary; the log entry is the
 record, and this page is the reverse index into it.
 
-Chapters 1–24 predate the per-chapter routing tables — their entries are written as a single
-**Stated.** paragraph — so they show no destinations rather than a guessed list.
+Chapters 1–26 record their destinations under **Missing, now added.** rather than **Where it
+went.**; this index reads both, so every chapter shows the documents its entry names.
 
 | Ch. | Title | Documents |
 | --- | --- | --- |
-| 1 | Pinnacle Station | 12-units-and-formations.md |
-| 2 | Vidako | — |
-| 3 | Cassie | — |
-| 4 | Convocation | — |
-| 5 | The Adversity | species/alukan.md |
-| 6 | Doctor Nara Seung | — |
-| 7 | They Also Serve | — |
-| 8 | Hard Burn | — |
-| 9 | Merits and Demerits | — |
-| 10 | Washout | 12-units-and-formations.md |
-| 11 | Xenobiology | — |
-| 12 | Targets | — |
-| 13 | The Long March | — |
-| 14 | Contact | — |
-| 15 | The Lake | — |
-| 16 | Predator | — |
-| 17 | Out of the Jungle | — |
-| 18 | The Swarm | — |
-| 19 | Shamballa | — |
-| 20 | Iceni | — |
-| 21 | Intelligence | — |
-| 22 | Professor DeVault | — |
-| 23 | Calculated Audacity | 20-simulations-and-play.md |
-| 24 | Pods | — |
-| 25 | Calle Infierno | — |
-| 26 | The Pylons | — |
+| 1 | Pinnacle Station | 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
+| 2 | Vidako | 11-setting-reference.md |
+| 3 | Cassie | 07-equipment.md, 12-units-and-formations.md, 13-flora-and-fauna.md |
+| 4 | Convocation | 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
+| 5 | The Adversity | 12-units-and-formations.md, 22-cast.md, species/alukan.md |
+| 6 | Doctor Nara Seung | 08-rpg.md, 22-cast.md |
+| 7 | They Also Serve | 21-canon-audit.md |
+| 8 | Hard Burn | 22-cast.md |
+| 9 | Merits and Demerits | 08-rpg.md, 12-units-and-formations.md |
+| 10 | Washout | 22-cast.md |
+| 11 | Xenobiology | 13-flora-and-fauna.md, 17-atlas.md |
+| 12 | Targets | 12-units-and-formations.md, 13-flora-and-fauna.md |
+| 13 | The Long March | 07-equipment.md, 11-setting-reference.md, 22-cast.md |
+| 14 | Contact | 12-units-and-formations.md, 22-cast.md |
+| 15 | The Lake | 22-cast.md |
+| 16 | Predator | 13-flora-and-fauna.md, 22-cast.md |
+| 17 | Out of the Jungle | 07-equipment.md, 12-units-and-formations.md |
+| 18 | The Swarm | 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
+| 19 | Shamballa | 06-threats.md, 22-cast.md |
+| 20 | Iceni | 21-canon-audit.md, 22-cast.md |
+| 21 | Intelligence | 12-units-and-formations.md, 22-cast.md |
+| 22 | Professor DeVault | 08-rpg.md, 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
+| 23 | Calculated Audacity | 08-rpg.md, 11-setting-reference.md, 20-simulations-and-play.md, 21-canon-audit.md |
+| 24 | Pods | 02-unit-construction.md, 12-units-and-formations.md, 20-simulations-and-play.md |
+| 25 | Calle Infierno | 12-units-and-formations.md, 13-flora-and-fauna.md, 22-cast.md |
+| 26 | The Pylons | 07-equipment.md, 12-units-and-formations.md, 22-cast.md |
 | 27 | By the Time the Leaves Hit the Ground | 07-equipment.md, 08-rpg.md, species/human.md |
 | 28 | Jessica Morrow | species/leshii.md |
 | 29 | Mole Rats | species/human.md |
@@ -159,29 +159,30 @@ Chapters 1–24 predate the per-chapter routing tables — their entries are wri
 
 | Document | Chapters that touch it |
 | --- | --- |
-| `12-units-and-formations.md` | 110 |
-| `11-setting-reference.md` | 95 |
-| `07-equipment.md` | 81 |
+| `12-units-and-formations.md` | 122 |
+| `11-setting-reference.md` | 102 |
+| `07-equipment.md` | 85 |
+| `22-cast.md` | 73 |
 | `19-ai-in-the-story.md` | 58 |
-| `22-cast.md` | 56 |
-| `06-threats.md` | 43 |
-| `13-flora-and-fauna.md` | 36 |
-| `08-rpg.md` | 21 |
-| `species/leshii.md` | 21 |
+| `06-threats.md` | 44 |
+| `13-flora-and-fauna.md` | 41 |
+| `08-rpg.md` | 25 |
+| `02-unit-construction.md` | 21 |
 | `09-manufacturers.md` | 21 |
-| `02-unit-construction.md` | 20 |
+| `species/leshii.md` | 21 |
 | `04-terrain-and-maps.md` | 18 |
-| `20-simulations-and-play.md` | 17 |
+| `20-simulations-and-play.md` | 18 |
+| `21-canon-audit.md` | 13 |
 | `species/alukan.md` | 12 |
+| `17-atlas.md` | 11 |
 | `species/human.md` | 11 |
-| `21-canon-audit.md` | 10 |
 | `species/torean.md` | 10 |
 | `01-game-design.md` | 7 |
-| `17-atlas.md` | 10 |
 | `10-commentary.md` | 5 |
 | `05-pilots-and-crew.md` | 2 |
 | `14-reaction-and-morale.md` | 1 |
 | `15-videogame-plan.md` | 1 |
 | `18-fleet-combat.md` | 1 |
 
-122 chapters carry a routing table; 22 show none.
+All 144 chapters carry a routing table; chapters 1–26 title it
+**Missing, now added.**
