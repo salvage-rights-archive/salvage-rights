@@ -67,15 +67,25 @@ describe("the items only the book prints", () => {
       expect([id, row?.onlyEditions, row?.cite, row?.checked, pageOf(id)]).toEqual([id, [EDITION], { book: BOOK, page }, "page", page]);
     }
   });
-  it("are hidden under every current edition and Gothic, at every level, and offered to a record of their base under the edition", () => {
+  it("are hidden under every current edition and Gothic below Licensed non-canon, offered again at and above it (plan 1998, task 5), and offered to a record of their base under the edition", () => {
     for (const [id] of ONLY) {
       const row = catalog.byId(id)!;
-      for (const level of ["introductory", "standard", "advanced", "experimental", "unlimited"] as const) {
+      for (const level of ["introductory", "standard", "advanced", "experimental"] as const) {
         for (const editionId of ["total-warfare", "bcr-tm", "gothic", "classic"]) {
           const record = under(editionId, row.techBase, { rulesLevel: level });
           expect([id, editionId, level, equipmentAvailable(row, record, catalog, true)]).toEqual([id, editionId, level, false]);
           expect(catalog.offered(editionId, { techBase: row.techBase, year: null, level }).map((r: EquipmentRow) => r.id)).not.toContain(id);
         }
+      }
+      // The book dropped them; at Licensed non-canon the current editions offer what it printed, cited to its page. Gothic and Classic have no older book to read.
+      for (const level of ["licensed-noncanon", "fan-made", "unlimited"] as const) {
+        // "classic" is the generic catalog with no edition of its own, so it reads the older book too.
+        for (const editionId of ["total-warfare", "bcr-tm", "classic"]) {
+          const record = under(editionId, row.techBase, { rulesLevel: level });
+          expect([id, editionId, level, equipmentAvailable(row, record, catalog, true)]).toEqual([id, editionId, level, true]);
+          expect(catalog.offered(editionId, { techBase: row.techBase, year: null, level }).map((r: EquipmentRow) => r.id)).toContain(id);
+        }
+        expect([id, "gothic", catalog.offered("gothic", { techBase: row.techBase, year: null, level }).map((r: EquipmentRow) => r.id).includes(id)]).toEqual([id, "gothic", false]);
       }
       expect([id, equipmentAvailable(row, under(EDITION, row.techBase), catalog)]).toEqual([id, true]);
       expect([id, catalog.offered(EDITION, { techBase: row.techBase, year: null }).map((r: EquipmentRow) => r.id).includes(id)]).toEqual([id, true]);
