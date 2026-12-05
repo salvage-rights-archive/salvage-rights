@@ -7621,7 +7621,7 @@ she chooses, and Steytler hints the new machines are open to purchase negotiatio
 | **Cressida's court** | Hataki, Raul, Lipień and Kirste at the Xiao estate; the coalition plan | `11-`; `22-` |
 | **The Radecki impeachment** | Reaching its conclusion; Lipień expects the senior Proxima seat | `11-` |
 | **The sisters** | Eris and Fumiyo drunk; accounts frozen | `22-` |
-| **The Erinyes invitation** | DF-4 fourth-generation prototype debut on Shambala; a slot for any pilot | `09-`; `22-` |
+| **The Erinyes invitation** | DF-4 fourth-generation prototype debut on Shambala; a slot for any pilot | `09-`; `17-`; `22-` |
 | **Shambala** | Ch. 136 spelling of Shamballa | `11-`; `10-` |
 | **The Xiao estate** | Cressida's POV and the family suite | `11-` |
 
@@ -7810,7 +7810,7 @@ Sabran-Solaris, escorted by Cadet Third Class Arcturus Sandhurst. They step into
 | --- | --- | --- |
 | **Hive ships** | Mass, spinal cannon, drop pods, eggs, hatching and terraforming | `06-`, `11-` |
 | **The arithmetic** | 5,000 every 43 days, ten at Hav'eth, marine and pilot expansion | `11-`, `12-` |
-| **The strategy** | Three holding worlds, one clean sweep, then the next | `23-` |
+| **The strategy** | Three holding worlds, one clean sweep, then the next | `06-` |
 | **Biological warfare** | Larval diseases, egg samples, the conventions objection | `22-` |
 | **Altair and Wik** | Unpreparedness, intelligence failure, clearances | `22-` |
 | **An'cet** | The ships are not the Na'xir's invention | `22-` |
@@ -8046,8 +8046,8 @@ can finally use the retrovirus and recover before they return to Vidako.
 | **The Guard bay** | Palace third subbasement, mezzanine, wall cradles, catapult | `11-`, `12-` |
 | **Guard establishment** | One Janissary squad, one Kestrel wing, few neural-lace recruits | `12-` |
 | **Sänger** | Head engineer, Lady Ren designer, refit plan | `22-` |
-| **Pulse lasers** | Centauran Optics prototype, femtosecond pulses, power cost | `07-`, `09-` |
-| **Thrusters** | Astra Labs metallic hydrogen for Revenant Wolf and Pulsar | `07-`, `09-` |
+| **Pulse lasers** | Centauran Optics prototype, femtosecond pulses, power cost | `01-`, `07-`, `09-` |
+| **Thrusters** | Astra Labs metallic hydrogen for Revenant Wolf and Pulsar | `01-`, `07-`, `09-` |
 | **Cassie's legs** | Digitigrade request deferred pending simulations | `22-` |
 | **C'rise's Pulsar** | Crystals, thrusters, ablative armour, missile packs | `22-` |
 | **Jessica's RD-3** | Four drones, shoulder hardpoints traded away | `12-`, `22-` |
@@ -8153,7 +8153,7 @@ disciplinary and legal action including expulsion. Arc acknowledges and is dismi
 | **The debriefing** | Wik, Yarborough, Seifert, Bastari; Iceni memory pull | `19-`, `22-` |
 | **The carving** | Frilled humanoid; identification a best guess | `11-`, `22-` |
 | **The descent and beacon** | Goddard's calls, Vogel, the beacon strike | `22-` |
-| **The restriction** | Mount Tlāloqueh events restricted; K2-155d quarantined | `06-`, `11-`, `22-` |
+| **The restriction** | Mount Tlāloqueh events restricted; K2-155d quarantined | `06-`, `11-`, `17-`, `22-` |
 
 **Matched already, and left alone.** `11-` already had K2-155d, the Guard mech bay and the palace sub-basements;
 the quarantine and debriefing room are new. `06-` already had the entity from K2-155d; it now carries the quarantine.
@@ -8211,7 +8211,7 @@ where the company has pieces of a prototype for whatever model will replace the 
 | --- | --- | --- |
 | **The two retroviruses** | Brain Flush and G-Force Adaptation together; a week ill | `08-`, `11-`, `19-`, `22-` |
 | **Doctor Astruc** | The emperor's personal geneticist proceeds with both | `22-` |
-| **The IDF broadcast** | Sandoval and Pierce; nine arenas; purse and prizes | `09-`, `11-`, `22-` |
+| **The IDF broadcast** | Sandoval and Pierce; nine arenas; purse and prizes | `01-`, `09-`, `11-`, `15-`, `17-`, `22-` |
 | **The Shamballa field** | Fjellner committed; Broadleaf and Kotetsu test pilots | `09-`, `11-`, `22-` |
 | **The insult and the reply** | Cassie's invitation called a stunt; Cassie's threat | `22-` |
 | **Pierce on Arc** | Talent, but Lady Ren was not stock; loses by round two | `11-`, `22-` |

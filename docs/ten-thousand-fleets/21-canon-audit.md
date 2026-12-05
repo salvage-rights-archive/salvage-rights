@@ -3646,8 +3646,10 @@ throne-room reception.
 
 **Where each claim sits.**
 
-1. **The hive-ship table** (`06-`). Already carried ch. 139: mass, spinal cannon, landing, drop pods, Hav'eth,
-   growth, terraforming and disease weakness.
+1. **The hive-ship table and the strategy** (`06-`). The table already carried mass, spinal cannon, landing,
+   drop pods, Hav'eth, growth, terraforming and disease weakness; the plan Arc lays out — hold three
+   worlds, wipe the fourth, then move on — is new, and it is filed beside the swarm's section rather than
+   left in the log.
 
 2. **The equipment rows** (`07-`). Already carried the spinal cannon, destroyer, drop pod and hive ship.
 

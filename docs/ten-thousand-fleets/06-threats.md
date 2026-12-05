@@ -27,6 +27,12 @@ which they expected to be quick and clean" (ch. 42).
 Na'xir out (ch. 89) — said on a beach on Stellar Abyss by a cadet who has fought them once, and treated by nobody
 as a plan. Useful as a campaign clock; not arithmetic the tables should assume.
 
+**The plan Arc lays out (ch. 139).** Before Jack can ask for one, Arc sets out the shape the war has to
+take: hold three of the four threatened worlds with stalling forces, concentrate on the fourth, wipe it,
+then move to the next — accepting the cost on the held worlds while the new pilots train for the push to
+the Na'xir home world. It is a cadet's reading of the arithmetic (5,000 warriors per incubation chamber
+every forty-three days), not a fleet plan.
+
 **Where the war stands in mid-August 2848, as a liner's news screens put it** (ch. 91). A massive fleet build-up at
 **Tau Ceti**, with the settled opinion that the emperor will not let an imperial world fall — a sentiment that does not
 extend to the three LeShaii worlds, imperial since the fourth people joined. The first attempt to destroy the hive on

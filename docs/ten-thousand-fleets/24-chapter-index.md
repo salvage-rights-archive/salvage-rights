@@ -145,15 +145,15 @@ Chapters 1–24 predate the per-chapter routing tables — their entries are wri
 | 133 | The Spur Wing | 07-equipment.md, 11-setting-reference.md, 12-units-and-formations.md, 21-canon-audit.md, 22-cast.md |
 | 134 | In System | 11-setting-reference.md, 12-units-and-formations.md, 21-canon-audit.md, 22-cast.md |
 | 135 | Homecoming | 11-setting-reference.md, 22-cast.md |
-| 136 | Cressida Xingxi Xiao-Solaris | 06-threats.md, 09-manufacturers.md, 10-commentary.md, 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
+| 136 | Cressida Xingxi Xiao-Solaris | 06-threats.md, 09-manufacturers.md, 10-commentary.md, 11-setting-reference.md, 12-units-and-formations.md, 17-atlas.md, 22-cast.md |
 | 137 | Imperium | 11-setting-reference.md, 22-cast.md |
 | 138 | Cognac | 07-equipment.md, 11-setting-reference.md, 12-units-and-formations.md, 13-flora-and-fauna.md, 22-cast.md |
 | 139 | Hive Ships | 01-game-design.md, 02-unit-construction.md, 06-threats.md, 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
 | 140 | Before the Throne | 09-manufacturers.md, 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
 | 141 | Invitations | 06-threats.md, 09-manufacturers.md, 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
-| 142 | Jan Sänger | 07-equipment.md, 09-manufacturers.md, 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
-| 143 | Franken-Mech | 06-threats.md, 07-equipment.md, 11-setting-reference.md, 19-ai-in-the-story.md, 22-cast.md |
-| 144 | Calico Pierce | 08-rpg.md, 09-manufacturers.md, 11-setting-reference.md, 19-ai-in-the-story.md, 22-cast.md |
+| 142 | Jan Sänger | 01-game-design.md, 07-equipment.md, 09-manufacturers.md, 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
+| 143 | Franken-Mech | 06-threats.md, 07-equipment.md, 11-setting-reference.md, 17-atlas.md, 19-ai-in-the-story.md, 22-cast.md |
+| 144 | Calico Pierce | 01-game-design.md, 08-rpg.md, 09-manufacturers.md, 11-setting-reference.md, 15-videogame-plan.md, 17-atlas.md, 19-ai-in-the-story.md, 22-cast.md |
 
 ## Documents by chapter count
 
@@ -176,11 +176,12 @@ Chapters 1–24 predate the per-chapter routing tables — their entries are wri
 | `species/human.md` | 11 |
 | `21-canon-audit.md` | 10 |
 | `species/torean.md` | 10 |
-| `01-game-design.md` | 5 |
+| `01-game-design.md` | 7 |
+| `17-atlas.md` | 7 |
 | `10-commentary.md` | 5 |
-| `17-atlas.md` | 4 |
 | `05-pilots-and-crew.md` | 2 |
 | `14-reaction-and-morale.md` | 1 |
+| `15-videogame-plan.md` | 1 |
 | `18-fleet-combat.md` | 1 |
 
 122 chapters carry a routing table; 22 show none.
