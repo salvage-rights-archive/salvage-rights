@@ -156,6 +156,19 @@ export function copyBattleArmorToEdition(record: BaRecord, targetEditionId: stri
       if (built.maxKg === undefined || built.totalKg <= built.maxKg) break;
     }
     lacks.push(...motionLacks);
+    // What the current-rules readout prints and the edition's own entry does not (Technical Readout: 3058 Upgrade): its class, armor, manipulators and the items it fits.
+    const current = suit.current;
+    if (current?.weightClass !== undefined) copy.weightClass = current.weightClass;
+    if (current?.armorType !== undefined) copy.armor = { ...copy.armor, type: current.armorType };
+    if (current?.manipulators !== undefined) copy.manipulators = { ...current.manipulators };
+    for (const id of current?.mounts ?? []) {
+      const row = catalog.rowFor(id, targetEditionId) ?? catalog.byId(id);
+      if (row === undefined) {
+        lacks.push({ what: id, why: "No current row stands for it." });
+        continue;
+      }
+      copy.mounts.push({ id: `copy-${String(copy.mounts.length + 1)}`, equipmentId: row.id, name: row.name.replace(/ \(Battle Armor\)$/, ""), location: "body" });
+    }
     // What the copy cannot carry of the entry: its stealth or mimetic armor, and each special rule.
     if (suit.stealth === "mimetic") lacks.push({ what: "Mimetic armor", why: `${suit.name} armor changes the target movement modifier with the hexes it moved (p. ${String(suit.pages[0] ?? 71)}); the copy has standard armor.` });
     else if (suit.stealth !== undefined) lacks.push({ what: "Stealth armor", why: `${suit.name} armor adds to the to-hit number: ${stealthWords(suit.stealth)} (p. ${String(suit.pages[0] ?? 0)}). The copy has standard armor.` });
@@ -173,6 +186,8 @@ export function copyBattleArmorToEdition(record: BaRecord, targetEditionId: stri
   unclaim(copy);
   fitToEdition(copy);
   atFirstLevel(copy, targetEditionId);
+  // A readout rating the suit Experimental (the Infiltrator Mk. I's prototype stealth, TRO 3058 Upgrade p. 15) keeps that level.
+  if (found?.suit.current?.rulesLevel !== undefined) copy.rulesLevel = found.suit.current.rulesLevel;
   // The checks of a current edition read a suit with no rules level as Standard, so the year they ask for is asked of the copy too.
   lacks.push(...datingLacks(record, targetEditionId), ...yearLack({ ...copy, rulesLevel: copy.rulesLevel ?? "standard" }, targetEditionId));
   // Whatever the target's own checks still raise on the copy, the dialog names: the weight a suit has over its class, a weapon that does not fit a location.
