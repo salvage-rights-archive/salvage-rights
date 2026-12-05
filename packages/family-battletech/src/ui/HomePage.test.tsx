@@ -85,6 +85,27 @@ describe("Classic BattleTech home", () => {
     });
   });
 
+  it("offers all three newer Classic editions in the Edition select, and each pick is selected and shows its books", async () => {
+    const user = userEvent.setup();
+    renderHome();
+    const select = await screen.findByLabelText<HTMLSelectElement>("Edition");
+    expect(within(select).getAllByRole<HTMLOptionElement>("option").map((o) => [o.value, o.textContent])).toEqual([
+      ["total-warfare", "Total Warfare / TechManual"],
+      ["bcr-tm", "Core Rulebook (BCR) / TechManual"],
+      ["master-rules-revised", "Master Rules, Revised"],
+    ]);
+    const books: [string, RegExp][] = [
+      ["total-warfare", /^Play: Total Warfare/],
+      ["bcr-tm", /^Play: BattleTech Core Rulebook/],
+      ["master-rules-revised", /^Play and construction: BattleTech Master Rules, Revised Edition/],
+    ];
+    for (const [id, line] of books) {
+      await user.selectOptions(select, id);
+      expect(select.value).toBe(id);
+      expect(await screen.findByText(line)).toBeTruthy();
+    }
+  });
+
   it("keeps and stores an edition chosen while storage is still opening", async () => {
     let open = (): void => undefined;
     control.opening = new Promise<void>((resolve) => (open = resolve));
