@@ -158,7 +158,11 @@ fever breaking at 03:42. The Brain Flush is meant to tune his sleep-cycle so tha
 school year, and the docs still carry no new g tolerance figure for him. Cassie supplies the contrast: her own
 modifications were made in the embryo, where everything "grows the right way the first time", while Arc's cells must
 die and be replaced, so the muscle work in his arms and legs will hurt and the blood-vessel reinforcement will go
-unfelt because those places lack the right nerves.
+unfelt because those places lack the right nerves. At a table the Brain Flush is an implant with a narrative
+effect rather than a characteristic change — the character needs **three standard hours of sleep** a night —
+because the capture prints no new sheet for either treatment. The g-work is the same problem from the other
+side: the sheet derives g tolerance from Fitness, so the adaptation is a Fitness increase the story has not
+yet quantified.
 
 **G-force tolerance.** Derived from Fitness, never stored: `3.5 + 0.4 × Fitness`, capped at 9 g. Fitness 3 — the
 human baseline — is 4.7 g, which is Arc's measured figure (ch. 6); Fitness 5 is Cassie's 5.5 g (ch. 7); the ceiling
@@ -201,6 +205,14 @@ ours.
    offer of a pardon for a convoy.
 3. **The Sins of the First Emperors** — a lost fleet, a dead world with a machine still running, and a
    hearing before a Senate whose throne is empty by design.
+
+**A fourth frame, from ch. 144.** The Interstellar Dueling Federation's circuit is available as a campaign
+arc without inventing anything: a ranked ladder of one-on-one duels fought "across nine different arenas
+and dueling grounds, each a different environment", a purse of "over thirty million credits" and
+fourth-generation prizes. At the RPG's scale the duels themselves are the open question — `rules/` resolves
+a fight between people, not between 'Mechs — so the arc is written as the run-up: the invitation, the
+qualifying bout, the rival's camp, the arena draw. The personal fight rules already cover what happens when
+two pilots meet outside their machines.
 
 A scene is one of two things:
 
@@ -302,3 +314,6 @@ they survive a reload and never leave the machine.
 3. **Wounds and recovery.** How long a wound lasts, and what a corpsman can do about it in a scene.
 4. **The tone of the campaign.** The arcs are ours; David may want them replaced with the serial's own
    plot once he has read them, and they are a data edit if so.
+5. **'Mech-scale duels.** The arena circuit ch. 144 describes is fought machine against machine, and nothing
+   in `rules/` resolves that at the RPG's scale; a duel is currently a scene check or a handover to
+   Tacticalis.

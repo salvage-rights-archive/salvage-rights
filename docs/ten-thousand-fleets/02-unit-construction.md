@@ -45,6 +45,18 @@ entries differ by class; the order does not.
 8. **Validate.** Check mass, slots, power draw, speed, and transport capacity.
 9. **Cost and record sheet.** Compute Requisition value and fill the record sheet.
 
+**Generation is a quality step (chs 142–144).** Step 1 asks for a generation, and the capture prices
+both ends of the scale without printing a table: ch. 142 fits prototype ultrashort pulse lasers and
+metallic-hydrogen thrusters in the Imperial Guard's bay, and ch. 144 offers **fourth-generation parts**
+and an entire fourth-generation machine as a tournament prize. The number therefore stays a quality
+multiplier on the same catalogue rather than a second list of weapons, which is how the Requisition
+formula already treats technology.
+
+**Refit systems are in the equipment catalogue.** The systems chs 142–143 add — drone docks,
+EMP-hardened electronics, ablative entry armour, the microgravity landing claw — are recorded in
+`07-equipment.md` rather than duplicated in the support table below, which stays the build sequence's
+short list.
+
 ## 2. 'Mechs (ground and zero-G)
 
 ### 2.1 Chassis

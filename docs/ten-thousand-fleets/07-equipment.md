@@ -449,6 +449,16 @@ Systems that are bolted on rather than fired now cost tonnage like weapons do. T
 Cassie's Janissary carries the shield and spends the two tonnes: **48.1 t of 55**. The Asura carries one too, as does
 the workbook's refit sheet.
 
+Four systems arrive in chs 142–143 with no mass figure, so they are recorded here and left unpriced until
+the workbook or a playtest settles them:
+
+| Item | Effect | Source |
+| --- | --- | --- |
+| Drone dock | Mounts a drone where a weapon hardpoint was — four on an RD-3, paid for with its shoulder mounts. Each port doubles as a charging station, because a drone's battery is smaller than a 'Mech's, and the drones carry adaptive camouflage armour | ch. 142 |
+| EMP-hardened electronics | Four tonnes of electronics hardened against electromagnetic pulse, plus two tonnes of cooling, in the Culverin refit that trades missile capacity for ECM, sensors, drone docks and new cores | ch. 142 |
+| Ablative entry armour | Lets a machine make an atmospheric entry without a drop pod | ch. 142 |
+| Microgravity landing claw | A three-toed foot claw, entirely unarmoured and bare-bones: enough on a low-gravity world such as Chel, not on a terraformed one | ch. 143 |
+
 ## 12. Optional modules — the inclusion ruling
 
 Ruling, 1 December 2026: **when in doubt, include it.** A mechanic that is written can be switched off; one that was

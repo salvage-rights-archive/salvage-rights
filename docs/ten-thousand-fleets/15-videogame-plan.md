@@ -129,6 +129,10 @@ more marketable. Prototype both in greybox before choosing.
   destroyed state. Modular parts are the only way a small team affords variants.
 - **Maps:** one 2 × 2 km map at first: ridge country, a station yard, or the Snarl's edge. Terrain from the
   tabletop's terrain data; the art is new.
+- **Arena set:** the environment list ch. 144 gives the Interstellar Dueling Federation — fights "across nine
+  different arenas and dueling grounds, each a different environment" — as the second map family and the versus
+  mode's content. One arena per map, one 'Mech each, and the tabletop's terrain and gravity rules decide the
+  difference between them.
 - **Weapons and VFX:** lasers, autocannon, missiles, PPC-equivalent, machine guns; muzzle, impact, smoke,
   sparks, cockpit hits.
 - **Audio:** cockpit hum, footfalls by tonnage, weapon reports, alarms, comms chatter, a short score. No
@@ -157,8 +161,10 @@ first release is 9–15 months with two to four people and contracted art.
 
 Not in the first release. If co-op comes, it is server-authoritative with the rules core running on the
 server; the client sends input, not results. A versus mode is a separate design and a separate balance
-pass. VR is a later experiment, not a launch requirement: the cockpit suits it, but comfort and performance
-budgets are different.
+pass. Ch. 144 gives that mode its canon shape — a ranked, one-on-one circuit across nine environments, with a
+purse and fourth-generation prizes — which is a content and rules question rather than a networking one, and
+the second thing to prototype after the engine gate. VR is a later experiment, not a launch requirement: the
+cockpit suits it, but comfort and performance budgets are different.
 
 ## 9. What "linked to this one" means
 
