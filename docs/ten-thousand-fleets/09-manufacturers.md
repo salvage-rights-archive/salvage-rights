@@ -1,6 +1,6 @@
 # Ten Thousand Fleets — manufacturers and makers
 
-Status: **reference, 2026-11-30**. Every company named in the captured chapters up to 140, plus the entries in
+Status: **reference, 2026-11-30**. Every company named in the captured chapters up to 144, plus the entries in
 David's mech workbook, what each one builds, and where it shows up in this package. Internal reference: see
 [`species/README.md`](species/README.md) for handling and licensing. Nothing here may be copied to the public
 site beyond the factory names already used in the catalogue.

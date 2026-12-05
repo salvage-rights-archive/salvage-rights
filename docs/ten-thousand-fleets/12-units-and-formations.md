@@ -1,6 +1,6 @@
 # Ten Thousand Fleets — units, formations and order of battle
 
-Status: **reference, 2026-11-30**. Every named formation in the captured story to ch. 140, with the chapter that
+Status: **reference, 2026-11-30**. Every named formation in the captured story to ch. 144, with the chapter that
 names it. Advertising copy in the page captures has been excluded and is listed in §8. Companion to
 `11-setting-reference.md` (worlds, houses, honours) and `06-threats.md` (enemy formations).
 

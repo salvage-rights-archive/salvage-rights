@@ -21,7 +21,7 @@ Not in the Discord history. The 10,000 Fleets material the setting owner has rel
 The Discord has no pinned canon, no canon channel, and no rulebook. Every channel in the category has now been
 opened and counted — 10, 8, 11, 10 and 2 messages, plus 10 in `#general` — so the whole server holds roughly
 forty messages, most of them social. Nothing there is authoritative except the author's own replies, and those
-are fragments. The serial itself (Royal Road, to chapter 143) is the canon; the Discord is commentary on it.
+are fragments. The serial itself (Royal Road, to chapter 144) is the canon; the Discord is commentary on it.
 
 This was checked twice, a day apart, with the page confirmed visible and focused (`document.hidden: false`,
 `hasFocus: true`) as well as in the background, so the counts are the server's content and not a loading

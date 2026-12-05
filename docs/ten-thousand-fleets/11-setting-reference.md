@@ -1,6 +1,6 @@
 # Ten Thousand Fleets — setting reference: worlds, powers, houses and honours
 
-Status: **reference, 2026-11-30**. Lists built from the captured story (chs. 1–140) and the comments, with the
+Status: **reference, 2026-11-30**. Lists built from the captured story (chs. 1–144) and the comments, with the
 chapter or range that supports each entry. Every name here appears in the fiction; advertising copy that
 slipped into the page captures has been excluded and is called out in §10.
 
