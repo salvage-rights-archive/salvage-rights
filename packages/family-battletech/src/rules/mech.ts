@@ -392,7 +392,9 @@ export function bodyOf(name: string): string {
 
 /** The arm actuator settings that count: a body without arms (a quad) has none, whatever a saved record still holds. An unknown body
  * keeps what it has. */
-export function armsOf(record: Pick<MechRecord, "configuration" | "arms">): MechRecord["arms"] {
+export function armsOf(record: Pick<MechRecord, "configuration" | "arms"> & { levelThree?: MechRecord["levelThree"] }): MechRecord["arms"] {
+  // An armless 'Mech has no arm actuators to set (Maximum Tech p. 62).
+  if (record.levelThree?.armless === true) return undefined;
   const config = configurationOf(record.configuration);
   return config && !("LA" in config.size) ? undefined : record.arms;
 }
@@ -574,7 +576,9 @@ export function layout(record: MechRecord, factsOf: FactsOf): Layout {
   const config = configurationOf(record.configuration);
   if (!config) return { supported: false, locations: [], slots: {}, unplaced: [], conflicts: [], overflow: [], partSlots };
 
-  const locations = Object.keys(config.size) as LocationCode[];
+  // An armless 'Mech has no arm locations: it has no slots there, and an item placed there is left unplaced (Maximum Tech p. 62).
+  const armless = record.levelThree?.armless === true;
+  const locations = (Object.keys(config.size) as LocationCode[]).filter((loc) => !(armless && (loc === "LA" || loc === "RA")));
   const labels = fixedLabels(record, config);
   const slots: Partial<Record<LocationCode, SlotCell[]>> = {};
   for (const loc of locations) {

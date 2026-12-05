@@ -1215,7 +1215,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
                 </div>
               ))}
             </div>
-            {!inBase && (bodyOf(record.configuration) === "biped" || bodyOf(record.configuration) === "tripod") &&
+            {!inBase && record.levelThree?.armless !== true && (bodyOf(record.configuration) === "biped" || bodyOf(record.configuration) === "tripod") &&
               (["LA", "RA"] as const).map((arm) => {
                 const has = { ...ARM_FULL, ...record.arms?.[arm] };
                 const arms = locationName(arm);
