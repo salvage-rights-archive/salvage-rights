@@ -46,7 +46,7 @@ That single line explains most of their design: colouring, pod structure, swimmi
   to spend years on space stations or ships, or on dry human worlds." Rain has had dry patches all her life and
   loses them within days of arriving on Stellar Abyss — "I haven't had a dry patch since we arrived" (ch. 89).
   Rain also wonders, watching Iolana stand straight, whether she would be that tall "if she'd gotten proper food
-  to eat when I was a child" (ch. 89).
+  to eat when she was a child" (ch. 89).
 - **Waking.** An Alu'kan comes awake instantly, with none of the grogginess humans show even with a brain-flush
   modification (ch. 76).
 - **Fighting.** Unarmed combat is a core academy skill and Alu'kan size makes them the daunting pairing; Rain,
@@ -102,9 +102,10 @@ That single line explains most of their design: colouring, pod structure, swimmi
 
 **The Migration of Hunters.** An Alu'kan man who has grown too old to stay with his pod, and too quarrelsome to keep
 peace in it, is put on a list by the **Council of Matriarchs** and sent out for a term of imperial service — the
-fleet, in practice — "to get it out of his system". Pika's mother expects that a term of service will make him ready
-to settle down and make a good mate (ch. 5). The Council of Matriarchs is the body that keeps the list, which makes
-it the nearest thing the species has to a government as far as the academy is concerned.
+fleet, in practice. Pika's own account is that the Council "put my name on the list to get it out of my system",
+and his mother expects that a term of service will make him ready to settle down and make a good mate (ch. 5).
+The Council of Matriarchs is the body that keeps the list, which makes it the nearest thing the species has to a
+government as far as the academy is concerned.
 
 ## 5. The ringworlds
 
@@ -182,7 +183,7 @@ Proposal, not canon:
   only Stellar Abyss is shown. That "Alu" is the original home world rather than another ringworld.
 - **Open questions for David:** Is Alu a planet, a ringworld, or a founding myth? How many Alu'kan live on the
   ringworlds versus off them? What does the Chorus of Alu teach, and how does it differ from the Church of the
-  Progenitors (**partly answered**: ch. 135 names it in the fleet memorial — "sing with the Chorus of Alu" — beside
+  Progenitors (**partly answered**: ch. 132 names it in the fleet memorial — "sing with the Chorus of Alu" — beside
   the Progenitors, the Covenant of Toree and Christ the Universal Redeemer, so it is a faith and not a custom; what
   it teaches is still unstated)? Does an Alu'kan need a custom cockpit for every mech class?
 
