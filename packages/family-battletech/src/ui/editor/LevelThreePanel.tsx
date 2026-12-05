@@ -101,8 +101,14 @@ export default function LevelThreePanel({ record, catalog, onEdit, readOnly = fa
                     else delete armored[c.id === "armored-engine" ? "engine" : "cockpit"];
                     if (Object.keys(armored).length === 0) delete l3.armored;
                     else l3.armored = armored;
-                  } else if (on) l3[c.id] = true;
-                  else delete l3[c.id];
+                  } else if (on) {
+                    l3[c.id] = true;
+                    // The option allows no arm structure or armor: the arm plates go with the arms (Maximum Tech p. 62).
+                    if (c.id === "armless") {
+                      delete d.armor.LA;
+                      delete d.armor.RA;
+                    }
+                  } else delete l3[c.id];
                   if (Object.keys(l3).length === 0) delete d.levelThree;
                   else d.levelThree = l3;
                 }, `levelThree.${c.id}`);
