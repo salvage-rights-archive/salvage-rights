@@ -14,7 +14,7 @@ import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, isStarLeagueTech, MEC
 import type { ConfigurationRow, MechType, MechTypeRow, PartFacts, PartUnit, RulesLevel, Span } from "../data/chassis";
 import { CLAN_SUB_ERAS } from "../data/editions";
 import type { EraRow } from "../data/editions";
-import { asksLevels, buildsUnitType, inGame, lendsStarLeague, listsOpen, partOffered, readLevel, rowOffered, rulesetOf } from "../data/rulesets";
+import { apocryphalIn, asksLevels, buildsUnitType, inGame, lendsStarLeague, listsOpen, partOffered, readLevel, rowOffered, rulesetOf } from "../data/rulesets";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { mountableOn } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -161,6 +161,9 @@ export function pastEraCap(record: When & Pick<MechRecord, "techBase">, spans: S
 
 /** An equipment row's phase for a record: production, prototype or neither (read through the record's edition). */
 export function equipmentPhase(row: EquipmentRow, record: Subject & Pick<MechRecord, "editionId">, catalog: Catalog): Phase | null {
+  // An item from an edition whose book prints no dates has no date limit in the edition that dropped it (our reading 1 of plan 1998).
+  const apo = apocryphalIn(record.editionId).get(row.id);
+  if (apo !== undefined && !rulesetOf(apo.from).dated) return "production";
   const adjusted = catalog.rowFor(row.id, record.editionId) ?? row;
   return phaseIn(ownSpans(record, row.techBase, adjusted.availability), row.prototypeYear, windowOf(record));
 }
