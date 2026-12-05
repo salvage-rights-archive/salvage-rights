@@ -153,3 +153,22 @@ public groups or pages.
 The comment capture is reader-written and David's replies are his. Neither is licensed for reuse. This file
 summarises and cites; it does not reproduce comment threads or story prose. The archive copy stays private
 and the package stays proprietary under `LICENSE`.
+
+## 10. The spelling register
+
+Every split the sweep has recorded, in one place. The rule is always the same: the preferred spelling
+is the one the documents use, the variant is kept because a chapter prints it, and no variant is
+silently normalised.
+
+| Preferred | Variant | Where it appears | Recorded in |
+| --- | --- | --- | --- |
+| Shamballa | Shambala | Ch. 136's invitation | this file; `11-` |
+| Marlowe | Marlow | Chs 95, 132 | `22-` |
+| Amelia Raab Marlowe | Ameila Marlowe | Ch. 128 | `22-` |
+| Kirste Fjellner | Kirske | Ch. 140 | `22-` |
+| Carel van Itter | Corel | Ch. 141 | `22-` |
+| Rashmi Nayar | Navar | Ch. 20's cast list | `22-` |
+| An'cet, senator | An'cet, ambassador | Before and after ch. 86 | `22-` |
+| Salamander Actual | Salamander Prime | Ch. 102, once | `12-` |
+| Xaveria Marin | Colonel Xaveria Mar | A truncated reference, now settled | `22-` |
+| Luyten's Star | Luyen's Star | Recorded split | this file |

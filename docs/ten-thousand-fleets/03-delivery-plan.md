@@ -280,3 +280,19 @@ writing. A future open licence is David's decision; no answer is needed now.
 No app routes, no game data, no manifest changes, no art, no print files, and no public
 announcement. Those begin only after the permission and canon questions are settled. This folder is
 the whole deliverable for now.
+
+## 11. What is built, what is designed, what is canon only
+
+The documents mix three states, and a reader should be able to tell them apart at a glance. **Built**
+means code and tests carry it; **designed** means a plan with figures but no implementation; **canon**
+means the story says it and nothing here implements it.
+
+| Product | Built | Designed | Canon only |
+| --- | --- | --- | --- |
+| Tacticalis (tabletop) | Rules, construction, Play page, debrief, terrain and morale (`RULES.md`, `src/rules/`) | The Arena Circuit scenario and the nine-environment ladder (`01-`) | The nine arenas themselves, the purse and the IDF ranking |
+| Videogame | The first-person spike and the hand-off contract (`16-`) | Engine choice, camera, content list, the arena map family (`15-`) | The tournament as a broadcast sport |
+| Atlas | The map, the system and body charts, the infodex (`17-`) | The naval layer, and search across the infodex | K2-155d, the nine arenas |
+| RPG | Creation, sheets, three arcs, the bestiary, the codex (`08-`) | The fourth arc frame from ch. 144, and 'Mech-scale duels | The IDF circuit's actual bouts |
+
+A feature that moves between columns should move its document note with it. The drift test in
+`src/docs-drift.test.ts` covers the equipment catalogue only, not this table.

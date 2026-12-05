@@ -228,7 +228,9 @@ Proposal, not canon:
 **Settled from the capture since this list was written.** Not a question on this list, but fixed by ch. 135: Void
 Skimmer counts **four** Torean ark-fleets, which is the figure the species doc uses. And ch. 74's jammer is the
 one piece of technology shown to beat a LeShaii mind, at the cost of a nosebleed to the psychic (ch. 75) — recorded
-in `05-pilots-and-crew.md` §3 rather than here.
+in `05-pilots-and-crew.md` §3 rather than here. Ch. 139 has An'cet say the hive ships are not the Na'xir's own
+invention, "if the ancestors' texts can be believed", which is a Na'xir question more than a LeShaii one and is
+carried in `11-`; it does not change anything on this page.
 
 ## 10. Chapter index
 
