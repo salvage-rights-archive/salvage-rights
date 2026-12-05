@@ -170,6 +170,8 @@ export interface EditionLevelThree {
     /** Armored components (p. 62): half a ton a slot, a ton for the cockpit, never ammunition, and a Gauss rifle so armored may not also be under CASE. */
     armored: { stem: string; ammunition: false; gaussStems: readonly string[]; caseStems: readonly string[]; page: number };
   };
+  /** For an edition with no Level Three rules of its own (a current edition at Licensed non-canon): the older book's keys the walk reaches, which are all its Level Three holds (plan 1998, task 8). Absent: the edition's own rules. */
+  apocryphal?: readonly string[];
 }
 
 export interface EditionRules {

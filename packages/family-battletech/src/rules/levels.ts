@@ -3,7 +3,7 @@
 // know (an unknown part or an unmatched mount simply asks nothing of the level).
 import { INTRODUCTORY_PARTS, ARMOR, FRANKENMECH, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINK_RULES, HEAT_SINKS, MIXED_TECHNOLOGY, PATCHWORK_ARMOR, RULES_LEVELS, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { PartFacts, RulesLevel, RulesLevelRow, Span } from "../data/chassis";
-import { CLASSIC, apocryphalIn, buildsUnitType, fanMadeOpen, inGame, listed, listedLevel, listsOpen, partListed, partOffered, rowListed, rulesetOf, techBaseOffered } from "../data/rulesets";
+import { CLASSIC, apocryphalIn, buildsUnitType, fanMadeOpen, inGame, levelThreeRules, listed, listedLevel, listsOpen, partListed, partOffered, rowListed, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive, superheavyOf } from "./mech";
@@ -128,7 +128,8 @@ export const levelWords = (label: string): string => (label.startsWith("Level ")
 
 /** The book and printed page of the list that offers an item to an edition that gives its levels by list, as the cite of its level; nothing where the edition does not or no list names it. */
 const citeOfList = (kind: "equipment" | "part", key: string, ruleset: Ruleset): { book: string; page: number } | undefined => {
-  const found = ruleset.rules?.levels === "by-list" ? listedLevel(kind, key, ruleset) : undefined;
+  // A list the edition keeps, or the older book's list the walk reaches at Licensed non-canon (plan 1998, task 8): the option's page is cited either way.
+  const found = listedLevel(kind, key, ruleset);
   return found === undefined ? undefined : { book: found.book, page: found.page };
 };
 
@@ -264,7 +265,7 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   const apoWeight = type.id === "mech" ? apocryphalIn(record.editionId).get(`weight:${String(record.tons)}`) : undefined;
   if (apoWeight !== undefined) items.push({ what: "option", name: `${String(record.tons)}-ton BattleMech`, level: "licensed-noncanon", cite: { book: apoWeight.listed.book, page: apoWeight.listed.page }, where: { field: "tons" } });
   // The Level Three construction options of Maximum Tech (pp. 62-65), each the level of the book that lists it.
-  const options = ruleset.rules?.levelThree?.options;
+  const options = levelThreeRules(ruleset)?.options;
   if (options !== undefined) {
     const used: [key: string, name: string, field: string][] = [];
     if (type.id === "mech" && options.veryLight.tons.includes(record.tons)) used.push(["very-light", "Very light 'Mech", "tons"]);

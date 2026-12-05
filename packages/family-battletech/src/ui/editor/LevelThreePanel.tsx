@@ -1,7 +1,7 @@
 // The construction options Maximum Tech, Revised offers at Level Three under Master Rules, Revised (pp. 57, 62-65, 79-80): a utility 'Mech, an armless 'Mech, the critical space limits, fractional accounting, armored
 // components of the engine and the cockpit, and the hand-held weapon. Each is one `option:*` part, or one catalog row, of the edition's list; a choice shows only to a 'Mech whose level reaches the book that lists
 // it (or that already uses it). Very light 'Mechs are a weight, and the low-tech internal combustion engine an engine, so the weight and engine pickers offer those.
-import { listedLevel, partOffered, reachesListed, rowOffered, rulesetOf } from "../../data/rulesets";
+import { levelThreeFor, listedLevel, partOffered, reachesListed, rowOffered, rulesetOf } from "../../data/rulesets";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import type { MechRecord, Mount } from "../../rules/mech";
 import type { OnEdit } from "../EditorPage";
@@ -23,10 +23,14 @@ const isSet = (record: MechRecord, id: Choice): boolean => {
 };
 
 /** The choices a 'Mech may make here: the edition keeps construction options, and the unit reaches the level of the list that holds each (or already has it, so that it stays visible and the checks speak). */
+/** Whether the edition's Level Three holds a key: every option for its own book, and only the walked keys (`apocryphal`) for a current edition's older-book ones. */
+const holds = (rules: ReturnType<typeof levelThreeFor>, key: string): boolean => rules !== undefined && (rules.apocryphal === undefined || rules.apocryphal.includes(key));
+
 export const levelThreeChoices = (record: MechRecord): typeof CHOICES[number][] => {
   const ruleset = rulesetOf(record.editionId);
-  if (ruleset.rules?.levelThree?.options === undefined || record.unitType === "omnimech" || record.omni !== undefined) return [];
-  return CHOICES.filter((c) => isSet(record, c.id) || (partOffered("option", c.option, record.editionId, record.rulesLevel) && reachesListed("part", `option:${c.option}`, ruleset, record.rulesLevel)));
+  if (record.unitType === "omnimech" || record.omni !== undefined) return [];
+  const offered = levelThreeFor(ruleset, record.rulesLevel);
+  return CHOICES.filter((c) => isSet(record, c.id) || (holds(offered, `option:${c.option}`) && partOffered("option", c.option, record.editionId, record.rulesLevel) && reachesListed("part", `option:${c.option}`, ruleset, record.rulesLevel)));
 };
 
 /** What a hand-held weapon may hold besides weapons, ammunition and single heat sinks: Artemis and TAG (p. 79). */
@@ -66,7 +70,8 @@ export default function LevelThreePanel({ record, catalog, onEdit, readOnly = fa
   const ruleset = rulesetOf(record.editionId);
   const handId = `hand-held-weapon-${SUFFIX(record)}`;
   const handRow = catalog.byId(handId);
-  const handOffered = ruleset.rules?.levelThree?.options !== undefined && handRow !== undefined && record.unitType !== "omnimech" && record.omni === undefined && rowOffered(handRow, record.editionId, record.rulesLevel) && reachesListed("equipment", handId, ruleset, record.rulesLevel);
+  const handRules = levelThreeFor(ruleset, record.rulesLevel);
+  const handOffered = handRules?.options !== undefined && holds(handRules, handId) && handRow !== undefined && record.unitType !== "omnimech" && record.omni === undefined && rowOffered(handRow, record.editionId, record.rulesLevel) && reachesListed("equipment", handId, ruleset, record.rulesLevel);
   const host = record.mounts.find((m) => m.equipmentId === handId);
   if (choices.length === 0 && !handOffered) return null;
   const cite = (option: string) => {
@@ -77,7 +82,7 @@ export default function LevelThreePanel({ record, catalog, onEdit, readOnly = fa
   const weapons = handOffered ? handHeldWeapons(record, catalog) : [];
   return (
     <details className="bt-patchwork" open={choices.some((c) => isSet(record, c.id)) || host !== undefined || undefined}>
-      <summary>Level Three construction options</summary>
+      <summary>{ruleset.rules?.levelThree === undefined ? "From an earlier book: construction options" : "Level Three construction options"}</summary>
       <div className="bt-grid">
         {choices.map((c) => (
           <label key={c.id} className="bt-check bt-grid__wide" htmlFor={`field-l3-${c.id}`}>

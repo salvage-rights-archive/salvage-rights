@@ -21,6 +21,13 @@ describe("the choices", () => {
     expect(levelThreeChoices(bipedRecord({ editionId: "total-warfare", year: 3140, rulesLevel: "experimental" }))).toEqual([]);
     expect(levelThreeChoices(three({ unitType: "omnimech" }))).toEqual([]);
   });
+  it("offers a current edition only the armless 'Mech at Licensed non-canon, under the older book's heading", () => {
+    const tw = bipedRecord({ editionId: "total-warfare", year: 3140, rulesLevel: "licensed-noncanon" });
+    expect(levelThreeChoices(tw).map((c) => c.id)).toEqual(["armless"]);
+    render(<LevelThreePanel record={tw} catalog={catalog} onEdit={vi.fn()} />);
+    expect(screen.getByText("From an earlier book: construction options")).toBeTruthy();
+    expect(screen.getByLabelText(/Armless 'Mech \(Maximum Tech, Revised, p\. 62\)/)).toBeTruthy();
+  });
   it("keep an option the record already uses visible at a lower level, so the checks can speak of it", () => {
     expect(levelThreeChoices(three({ rulesLevel: "standard", levelThree: { armless: true } })).map((c) => c.id)).toEqual(["armless"]);
   });
