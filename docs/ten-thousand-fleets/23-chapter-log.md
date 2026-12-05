@@ -290,6 +290,9 @@ machine every counter, cockpit and critical test builds on, and its ammunition i
 not "always", the academy has reason to teach ammunition discipline, and rewriting the suite to chase a soft point
 would be the tail wagging the dog. Reverted, with the canon wording recorded in the data comment instead.
 
+**Not added.** The comment box at the foot of the page, with its word count and the
+"Powered by Tiny" footer, is page furniture and not story text.
+
 ---
 
 ## Chapter 10 — Washout
@@ -408,6 +411,9 @@ after the armistice; chapter 13 makes Caelum the older brother who **lost** the 
 true in the simple reading. We record both and assert neither, and the question is added to `21-canon-audit.md` §3
 for David rather than a guess being written into the setting.
 
+**Not added.** The comment box at the foot of the page, with its word count and the
+"Powered by Tiny" footer, is page furniture and not story text.
+
 ---
 
 ## Chapter 14 — Contact
@@ -502,6 +508,9 @@ bestiary entry, Ramírez, Rixey.
 canon 55 t and failed the mass-budget test. The clean fix was the canon one: chapter 16 shows four autocannons and
 the club, so the plasma accelerator — which no chapter gives — came out, and the machine now matches the book and
 its mass at the same time. 383 tests green afterwards.
+
+**Not added.** The comment box at the foot of the page, with its word count and the
+"Powered by Tiny" footer, is page furniture and not story text.
 
 ---
 
@@ -1088,6 +1097,9 @@ the merit economy, Torean/Alu'kan/LeShaii body plans, the twin suns over Academy
 **Open.** Ch. 30's cast list makes the professor **Zee**, which rules him out as Wik and Meecha but does not close the
 question of whether the intelligence director and the professor are the same person. Logged in `21-canon-audit.md` §3.
 
+**Not added.** The comment box at the foot of the page, with its word count and the
+"Powered by Tiny" footer, is page furniture and not story text.
+
 ---
 
 ## Chapter 31 — Shells and Batteries
@@ -1128,6 +1140,9 @@ weapons, the Pronghorn, the Saker, New Toledo as capital, death root, the jungle
 
 **Corrected in passing.** `07-equipment.md` still claimed the Pronghorn had "no chassis yet" and the shield generator
 was "still fluff" — both were stale after the workbook pass and the equipment slot. Fixed.
+
+**Not added.** The comment box at the foot of the page, with its word count and the
+"Powered by Tiny" footer, is page furniture and not story text.
 
 ---
 
@@ -1184,6 +1199,9 @@ colours documented in `12-units-and-formations.md`.
 
 **Open.** What "Pinnacle must move" means — the station, the elevator or a firm — is not stated. Esteban Montalban is
 named only as a relation here; ch. 33 settles that he is the duke's **brother**. Logged in `21-canon-audit.md` §3.
+
+**Not added.** The comment box at the foot of the page, with its word count and the
+"Powered by Tiny" footer, is page furniture and not story text.
 
 ---
 
