@@ -61,8 +61,12 @@ infantry, ground vehicles, air vehicles, warships, and other spacecraft.
 | [`19-ai-in-the-story.md`](19-ai-in-the-story.md)           | Neural lace and AI as the serial has them: what is installed, when, what it costs (nothing stated), what an AI can and cannot do, named AIs, and the gaps David alone can close — all with chapter citations |
 | [`20-simulations-and-play.md`](20-simulations-and-play.md) | The academy simulator scenes, what a simulation can and cannot do, Tacticalis as canon, and a feature-by-feature comparison with what `PlayPage` actually does |
 | [`21-canon-audit.md`](21-canon-audit.md)                   | The 1 December audit: what the app gets right, what was wrong and is fixed, what is still open, what is missing, and every inference marked provisional pending David's approval |
+| [`21a-canon-audit-sections-1-90.md`](21a-canon-audit-sections-1-90.md) | The archive half of the audit: sections 1–90, with the method note and the first eighty chapter checks, kept apart from the live half so a sweep edits half the file |
 | [`22-cast.md`](22-cast.md)                                 | Who is who: every named character in the capture, grouped by faculty, cadets, Imperium, Singularity and Vidako, with the chapters that name them |
 | [`23-chapter-log.md`](23-chapter-log.md)                   | The chapter-by-chapter reading: what each chapter states, what already matched, what was missing, and what was changed |
+| [`24-chapter-index.md`](24-chapter-index.md) | Where each chapter went: a generated reverse index of the log's routing tables, chapter by chapter, with the documents counted by use |
+| [`25-timeline.md`](25-timeline.md) | The dated spine: every date the capture states, with the chapter that states it, and where the dates are thin |
+| [`26-numbers.md`](26-numbers.md) | The figures ledger: the tonnages, ranges, merits and fleet sizes the documents build on, with alternatives and citations |
 | [`18-fleet-combat.md`](18-fleet-combat.md)                 | The fleet layer: the capital rules in code, the section board, the point-defence judgement, and what is deliberately absent                                                                |
 | [`HANDOFF.md`](HANDOFF.md)                                 | Session handoff: state, file map, verification, licensing, and the next cloud-session steps                                                                                                 |
 
