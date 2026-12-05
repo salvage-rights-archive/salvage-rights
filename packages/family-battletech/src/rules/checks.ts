@@ -29,7 +29,7 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
-import { buildsUnitType, fanMadeOpen, lendsStarLeague, listed, listedBooks, listedPage, listsOpen, onlyEditionsAllow, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
+import { apocryphalAt, buildsUnitType, fanMadeOpen, lendsStarLeague, listed, listedBooks, listedPage, listsOpen, onlyEditionsAllow, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
 import { editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
@@ -135,7 +135,9 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
   // Maximum Tech's very light 'Mechs (p. 64): 10 and 15 tons, a Level Three option of a BattleMech.
   // The level check says a very light 'Mech needs Level Three (one finding, not two), so the weight check accepts the tonnage at any level.
   const veryLight = type.id === "mech" && rules?.levelThree?.options.veryLight.tons.includes(record.tons) === true;
-  const standard = (record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0) || veryLight;
+  // A weight an older book allowed (Maximum Tech p. 64, plan 1998 task 6) is taken at the level the walk offers it at, Licensed non-canon and above.
+  const apoWeight = type.id === "mech" && apocryphalAt(`weight:${String(record.tons)}`, record.editionId, record.rulesLevel) !== undefined;
+  const standard = (record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0) || veryLight || apoWeight;
   // The edition's book has no superheavy band: its 'Mechs weigh 20 to 100 tons (pp. 115-116).
   const superheavy = type.superheavy === true && rules === undefined;
   const heavy = superheavy && record.tons >= SUPERHEAVY.minTons && record.tons <= SUPERHEAVY.maxTons && record.tons % SUPERHEAVY.step === 0;
