@@ -31,7 +31,7 @@ import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
 import { apocryphalAt, buildsUnitType, fanMadeOpen, lendsStarLeague, levelThreeFor, levelThreeRules, listed, listedBooks, listedPage, listsOpen, onlyEditionsAllow, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
-import { editionName, RETIRED_ERA_IDS } from "../data/editions";
+import { ALL_EDITIONS, editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { ammoFamily, heatSinkTypeOf, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
 import { heatSinkMixAllowed, levelAtLeast, levelIn, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase } from "./levels";
@@ -601,7 +601,14 @@ function availabilityCheck({ record, catalog }: CheckInput): Finding[] {
     }
     // An edition with its own book builds from that book's list alone, and the book keeps each base to its own equipment. An item of another game is already refused above.
     if (edition && !otherGame && !rowListed(row.id, ruleset) && !listsOpen(ruleset, record.rulesLevel) && !fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel)) {
-      out.push(finding("availability", "error", notListed(mount.name, edition), { where, cite: constructionCite(edition) }));
+      // A row the book deliberately does not list for this base names its reason (the 1998 Inner Sphere targeting computer is Clan only).
+      const why = edition.unlistedWhy?.[stemOf(row.id)];
+      out.push(
+        finding("availability", "error", why === undefined ? notListed(mount.name, edition) : `${mount.name} is ${why.why}; a 'Mech built under ${edition.name} may not use it.`, {
+          where,
+          cite: why === undefined ? constructionCite(edition) : { book: edition.book, page: why.page },
+        }),
+      );
     }
     // An item only an older edition's book prints: a record of any other edition, current or Gothic, may not carry it.
     if (row.onlyEditions && !rowOffered(row, record.editionId, record.rulesLevel)) {
@@ -1006,7 +1013,10 @@ function unitTypeCheck({ record, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
   const add = (message: string, cite: { book: string; page: number }, where?: Finding["where"]) => out.push(finding("unit-type", "error", message, { where, cite }));
   const ruleset = rulesetOf(record.editionId);
-  if (ruleset.rules && !buildsUnitType(record.editionId, type.id)) {
+  // An edition no type of which is ready yet is not offered (the 1998 book in Task 9): its derived rules are checked without the
+  // "no rules yet" finding, which would otherwise keep every other check from being read.
+  const offered = ALL_EDITIONS.find((edition) => edition.id === record.editionId)?.unitTypes.some((unit) => unit.ready) ?? false;
+  if (ruleset.rules && offered && !buildsUnitType(record.editionId, type.id)) {
     add(`${ruleset.rules.name} has no ${type.label} rules; build this unit under a current edition.`, constructionCite(ruleset.rules), { field: "unitType" });
   }
   if (ruleset.rules && !techBaseOffered(ruleset, record.techBase)) {

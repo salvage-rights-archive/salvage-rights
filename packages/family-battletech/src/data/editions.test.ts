@@ -66,7 +66,10 @@ describe("the Master Rules, Revised edition", () => {
   it("is offered once a unit type is ready, which is the BattleMech, the OmniMech, the combat vehicle, the ProtoMech, infantry and battle armor and nothing else, after the current editions", () => {
     expect(EDITIONS.map((e) => e.id)).toEqual(["total-warfare", "bcr-tm"]);
     expect(offeredEditions().map((e) => e.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised"]);
-    expect(LEGACY_EDITIONS.map((e) => [e.id, e.unitTypes.filter((u) => u.ready).map((u) => u.id)])).toEqual([["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"]]]);
+    expect(LEGACY_EDITIONS.map((e) => [e.id, e.unitTypes.filter((u) => u.ready).map((u) => u.id)])).toEqual([
+      ["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"]],
+      ["master-rules-1998", []],
+    ]);
   });
   it("reads its own ruleset: Inner Sphere and Clan, no Mixed technology, no dates, and Classic stays as it was", () => {
     const ruleset = rulesetOf("master-rules-revised");

@@ -198,7 +198,8 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   const window = windowOf(record);
   // The record's game: what it does not list asks for the level at which the game lifts its lists (Gothic: Unlimited).
   const ruleset = rulesetOf(record.editionId);
-  const typeListed = buildsUnitType(record.editionId, type.id);
+  // A type whose rules carry a `typePages` entry is listed by the book even before the edition is offered (the 1998 'Mech in Task 9).
+  const typeListed = buildsUnitType(record.editionId, type.id) || ruleset.rules?.typePages[type.id] !== undefined;
   // The dates come with the phase: a prototype asks for Experimental rules, whatever level its book prints it at (IO:AE printed p.27).
   const typePhase = rowPhase(type, record.techBase, window);
   // A BattleMech is the unit the lowest level is built on, so only the other types ask something of the level, and a BattleMech only as a prototype.

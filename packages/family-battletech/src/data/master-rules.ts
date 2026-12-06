@@ -204,6 +204,9 @@ export interface EditionRules {
   bladePages: Record<string, number>;
   /** Equipment a unit may carry only one of, by catalog id stem (ECM p. 136, TAG p. 147, targeting computer p. 148); `what` is how a finding names them. */
   onePerUnit: { what: string; stems: string[]; page: number }[];
+  /** Why the book does not list an item, by catalog id stem, with the page that says so. A finding for a mount of such an item names
+   * this reason instead of the plain "not in the book" words (the Inner Sphere targeting computer is Clan only, p. 134). */
+  unlistedWhy?: Record<string, { why: string; page: number }>;
   /** The page where the book starts the rules of a unit type (the note under Type): BattleMech construction p. 115, OmniMechs p. 129. A type the book has no page for is not listed. */
   typePages: Record<string, number>;
   /** The book's own printed page for the rule a finding rests on, by the finding's `rule` where it has one and else its check id, for a finding whose cite names another book.
