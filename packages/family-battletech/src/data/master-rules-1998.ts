@@ -101,9 +101,9 @@ export const MASTER_RULES_1998: EditionDiff = {
       122: 116,
       123: 117,
       126: 118,
-      127: 119,
+      127: 118,
       128: 119,
-      129: 121,
+      129: 120,
       130: 122,
       131: 123,
       132: 124,
@@ -135,10 +135,12 @@ export const MASTER_RULES_1998: EditionDiff = {
       158: 144,
       159: 145,
       160: 146,
-      // The play rules read for this task: damage transfer p. 35, and physical weapons pp. 40-41.
+      // The play rules read for this task: damage transfer p. 35, physical weapons pp. 40-41, and the VTOL combat rule the vehicle Battle Value's jumping bonus rests on
+      // (Revised p. 59, the 1998 p. 57: "Use the target movement modifier for jumping to resolve attacks against VTOLs that expend MP in a turn").
       35: 35,
       40: 40,
       41: 41,
+      59: 57,
     },
     byKey: {
       // The rows whose 1998 table page is not the page the map gives their Revised page (audit A §4; audit B page map).
@@ -203,13 +205,21 @@ export const MASTER_RULES_1998: EditionDiff = {
       "checkPages.omni-pod-forbidden": 121,
       "typePages.omnimech": 120,
       "omni.page": 120,
+      // The vehicle construction chapter's second page (1998 p. 119) prints "The total weight ... may not exceed or fall short of this amount" and the engine and armor
+      // steps; its third (p. 120) prints the heat sinks, the turrets and the Omni rules (read for this task, index 127-129). Revised's heat sink and turret rules sit on
+      // p. 128 beside the engine's, and its "may not exceed or fall short" on p. 127 with the Vehicle Table, so those rules map to a page of their own here.
+      "vehicle.checkPages.weight": 119,
+      "vehicle.checkPages.heat": 120,
+      "vehicle.checkPages.turret": 120,
+      "vehicle.checkPages.type-vtol-turret": 120,
+      "vehicle.heatSinkField.page": 120,
     },
   },
   equipment: { minus: [...MINUS] },
   parts: { minus: ["engine:light", "armor:stealth", "protomech:standard", "protomech:biped"] },
   unitTypes: { minus: ["protomech"] },
-  // Task 10 builds the 'Mech and the OmniMech, which offers the edition; the other three come in Tasks 11 and 12.
-  notReady: ["vehicle", "infantry", "battlearmor"],
+  // Task 10 builds the 'Mech and the OmniMech and Task 11 the vehicles; the infantry and battle armor come in Task 12.
+  notReady: ["infantry", "battlearmor"],
   ruleset: { levels: ["standard", "licensed-noncanon", "fan-made", "unlimited"] },
   rules: {
     // The Inner Sphere table has no targeting computer row; the text says the computer is Clan only (audit A difference 9,
@@ -217,10 +227,13 @@ export const MASTER_RULES_1998: EditionDiff = {
     unlistedWhy: { "targeting-computer": { why: "Clan units only", page: 148 } },
     // The book prints no price for the cargo rows or the Clan FASCAM round (audit C 4.4).
     cost: { unpriced: ["cargo-standard-is", "cargo-standard-clan", "ammo-thunder-fascam-artillery-clan"] },
+    // A vehicle's engines (p. 119): internal combustion, or the standard, Inner Sphere XL or Clan XL fusion engine; the XL engine weighs half the shielded weight. The
+    // Light engine is not in the book at all (audit C difference 1; `parts.minus` takes the part), and the book gives a vehicle no Maximum Tech engines.
+    vehicle: { engines: ["ice", "standard", "xl", "xl-clan"] },
   },
-  // The 1998 book has no Maximum Tech Level Three, no ProtoMechs, no vehicle construction and no fixed infantry or suit
-  // entries. Vehicles and units arrive in Tasks 11 and 12; the Level Three material never does.
-  drop: ["levelThree", "protomech", "cost.levelThree", "cost.tables.protomech", "vehicle", "units"],
+  // The 1998 book has no Maximum Tech Level Three, no ProtoMechs and no fixed infantry or suit entries. Its construction chapter has no Level Three vehicle material
+  // and no heavy Gauss rifle rule, and the infantry and battle armor entries arrive in Task 12; the Level Three material never does.
+  drop: ["levelThree", "protomech", "cost.levelThree", "cost.tables.protomech", "vehicle.levelThree", "vehicle.heavyGauss", "vehicle.engineShare.light", "units"],
   // The Inner Sphere BV1 table has no targeting-computer row and its note A does not pair a C3 master (audit C differences 24
   // and 26): the C3 master is not a TAG stand-in under 1998.
   bv1: { tagMinus: ["c3-computer-master-is"] },

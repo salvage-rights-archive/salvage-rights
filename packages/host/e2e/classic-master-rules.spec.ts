@@ -313,7 +313,7 @@ test("copy a tank to Total Warfare and back, from the saved list and from the ed
   await row.getByRole("button", { name: "Copy to another edition: Relay Tank" }).click();
   const dialog = page.getByRole("dialog", { name: /^Copy Relay Tank to another edition$/ });
   await expect(dialog.getByLabel("Copy to")).toBeFocused();
-  await expect(dialog.getByLabel("Copy to").locator("option")).toHaveText(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual"]);
+  await expect(dialog.getByLabel("Copy to").locator("option")).toHaveText(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules (1998)"]);
   await dialog.getByLabel("Copy to").selectOption("total-warfare");
   await expect(dialog.getByRole("list", { name: "What Total Warfare / TechManual does not have" })).toContainText("A year");
   const results = await new AxeBuilder({ page }).analyze();
