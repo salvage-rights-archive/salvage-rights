@@ -8,6 +8,7 @@ import { unitCost } from "./cost";
 import { battleValue1 } from "./bv1";
 import { checkBa } from "./battlearmor/checks";
 import type { BaRecord } from "./battlearmor/record";
+import { bipedRecord, mount } from "./fixtures";
 import { checkInfantry } from "./infantry/checks";
 import type { InfantryRecord } from "./infantry/platoon";
 import { listedInfantryBv1, listedInfantryCost, listedSuitBv1, listedSuitCost, newListedBattleArmor, newListedInfantry } from "./listed-units";
@@ -139,5 +140,22 @@ describe("the 1998 cites", () => {
     // Note D's C3 line, note A's, and every step that names a page are the book's own (audit C 5.2).
     for (const addition of bv.additions ?? []) expect(pagesIn(addition.label).every((page) => page >= 139 && page <= 145), addition.label).toBe(true);
     expect(bv.cite?.book).toBe("BattleTech Master Rules");
+  });
+
+  it("allows Maximum Tech's own 1999 pages for a Level Three unit, and never a cite of either Revised book", () => {
+    // The Inner Sphere targeting computer the 1999 printing adds as Level Three (p. 84 rule, p. 85 table, no price on p. 87).
+    const record: MechRecord = {
+      ...bipedRecord({ editionId: MASTER_RULES_1998, techBase: "inner-sphere", year: null, rulesLevel: "experimental", tons: 50, mounts: [] }),
+      mounts: [mount("ml", "medium-laser-is", "LA", 0), mount("tc", "targeting-computer-is", "RT", 1)],
+    };
+    const { text, books, pages } = citesOf(record);
+    expect(text).not.toContain("Revised");
+    expect(books).toContain("BattleTech Master Rules");
+    // The computer is unpriced on the 1999 price list, and the cost says so on its page (Maximum Tech, p. 87).
+    expect(text).toContain("Maximum Tech");
+    expect(pages).toContain(87);
+    // The 1999 book prints 118 pages: every page named is one of the two books' (its own run 6-118).
+    for (const page of pages) expect(page).toBeGreaterThanOrEqual(6);
+    for (const page of pages) expect(page).toBeLessThanOrEqual(148);
   });
 });

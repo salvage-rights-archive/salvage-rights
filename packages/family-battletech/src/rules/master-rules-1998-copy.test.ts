@@ -52,21 +52,22 @@ describe("a 'Mech copied into Master Rules (1998)", () => {
     expect(copyState(TW, MR98, copy.lacks).notes).toContain("Not in Master Rules (1998): Light Fusion engine.");
   });
 
-  it("names the Inner Sphere targeting computer with the book's own reason, that it prints the item for Clan units only (p. 134)", () => {
+  it("keeps the Inner Sphere targeting computer, which Maximum Tech (1999) offers at Level Three (p. 85)", () => {
     const source = plain(TW);
     source.mounts.push(mount("tc", "targeting-computer-is", "LT", 0));
     const copy = copyToEdition(source, MR98, catalog);
-    expect(copy.lacks.find((lack) => lack.what.toLowerCase().includes("targeting computer"))?.why).toBe("Clan units only (p. 134).");
+    expect(copy.lacks.find((lack) => lack.what.toLowerCase().includes("targeting computer"))).toBeUndefined();
+    expect(copy.record.rulesLevel).toBe("experimental");
   });
 
-  it("asks for Unlimited for an XXL engine, which came long after the book, from Total Warfare and from Revised's Level Three alike", () => {
+  it("asks for Level Three for an XXL engine, which Maximum Tech (1999) lists there, from Total Warfare and from Revised's Level Three alike", () => {
     const tw = plain(TW);
     tw.chassis = { ...tw.chassis, engine: { type: "xxl", rating: 250 } };
-    expect(copyToEdition(tw, MR98, catalog).record.rulesLevel).toBe("unlimited");
-    // Level Three of the Master Rules books is the ladder's Advanced, `advanced`.
+    expect(copyToEdition(tw, MR98, catalog).record.rulesLevel).toBe("experimental");
+    // Level Three of the Master Rules books is the ladder's Level Three, `experimental`.
     const revised = plain(MR, { rulesLevel: "advanced" });
     revised.chassis = { ...revised.chassis, engine: { type: "xxl", rating: 250 } };
-    expect(copyToEdition(revised, MR98, catalog).record.rulesLevel).toBe("unlimited");
+    expect(copyToEdition(revised, MR98, catalog).record.rulesLevel).toBe("experimental");
   });
 
   it("is at Level Two for the Clan Swarm-I ammunition, which the book's lists hold, where a row of a later book would ask for Unlimited", () => {

@@ -224,6 +224,18 @@ describe("infantry and battle armor as a unit of the edition", () => {
     expect(copyTargets(MR, "infantry").map((e) => e.id)).toContain(EDITION);
   });
 
+  it("cites the 1998 page of the Battle Value scaling rule for a Clan platoon, not the Revised book's p. 156", () => {
+    const entry = units().platoons.entries.find((e) => e.id === "foot-rifle");
+    if (entry === undefined) throw new Error("the 1998 book lists no foot rifle platoon");
+    const clan = newListedInfantry(EDITION, entry, "clan", false);
+    const bv = listedInfantryBv1(clan, units());
+    // The 1998 book prints the infantry Battle Value system on pp. 139-145, the scaling rule on p. 143 (its page map); Revised's p. 156 is not its page.
+    expect(bv.notes[0]).toContain("(our reading of p. 143");
+    expect(bv.notes[0]).not.toContain("156");
+    // The screens read the same page for the troopers' scaling hint.
+    expect(listedPages(rulesetOf(EDITION))?.bvScale).toBe(143);
+  });
+
   it("declares no entry that repeats the Revised book's", () => {
     // An overlay holds only what the 1998 book puts elsewhere (the Achileus's, Kanazuchi's and Infiltrator's pages, the standard suit's note).
     const overlays = DIFF.unitOverlays ?? {};

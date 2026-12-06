@@ -1,11 +1,23 @@
-// BattleTech Master Rules (FASA 1707, 1998), declared as the differences from Master Rules, Revised (plan 1998, task 9).
-// The 1998 book is the Level Two rules book: it has no ProtoMechs, no Light engine or stealth armor, and no Maximum Tech
-// Level Three. Its page numbers are printed pages, read against the page images; every page of the declaration is a base
-// page that deriveRules maps to the 1998 book. Nothing here quotes the book.
-import type { EditionDiff } from "./edition-diff";
+// BattleTech Master Rules (FASA 1707, 1998), declared as the differences from Master Rules, Revised (plan 1998, task 9), with FASA's
+// Maximum Tech (1700, Revised 1999 Edition) as its Level Three book (task 13b). The 1998 book is the Level Two rules book: it has no
+// ProtoMechs, no Light engine or stealth armor, and none of Maximum Tech's material of its own. Its page numbers are printed pages, read
+// against the page images; every page of the declaration is a base page that deriveRules maps to the 1998 book, and every page of the
+// Level Three declaration a page of the 1999 book. Nothing here quotes either book.
+import { MASTER_RULES_REVISED_COST } from "./cost-master-rules";
+import type { EditionDiff, PageMap } from "./edition-diff";
+
+/** The 1999 printing numbers every page as the Revised companion does (maximum-tech-1999-audit.md section 0: construction 57-71, equipment
+ * 72-86, costs 87-89, Level Three Battle Value 90-93, master tables 94-118), so its page map is the identity; it is declared page by page so
+ * that a page the 1999 book does not print cannot pass unmapped. */
+const PAGE_FOR_PAGE: PageMap = { map: Object.fromEntries(Array.from({ length: 118 }, (_, i) => [i + 1, i + 1])) };
+
+/** The rows the 1999 price list prints no price for: the Revised companion's, and the Inner Sphere targeting computer it adds at Level Three
+ * (the 1999 book has no price row for it, maximum-tech-1999-audit.md 3.1, 4 and 6.1). */
+const LEVEL_THREE_UNPRICED = [...(MASTER_RULES_REVISED_COST.levelThree?.unpriced ?? []), "targeting-computer-is"];
 
 /** The 42 catalog rows the 1998 Weapons and Equipment Tables do not print: 13 Inner Sphere, 10 Clan, 8 autocannon
- * munitions, 4 Thunder variants, 4 iNarc pods and 3 Arrow IV rounds (audit A §4, audit B differences 6, 12 and 13). */
+ * munitions, 4 Thunder variants, 4 iNarc pods and 3 Arrow IV rounds (audit A §4, audit B differences 6, 12 and 13). One of the 13,
+ * the Inner Sphere targeting computer, the edition lists at Level Three (Maximum Tech, 1999 p. 85): the book's Level Two tables have no row for it. */
 const MINUS = [
   // Inner Sphere (audit A difference 7; audit B differences 1, 4, 5, 7 and 11).
   "heavy-gauss-rifle-is",
@@ -284,20 +296,41 @@ export const MASTER_RULES_1998: EditionDiff = {
       ],
     },
   },
-  ruleset: { levels: ["standard", "licensed-noncanon", "fan-made", "unlimited"] },
+  // Level Two and Level Three, then the three the walk reaches (the book's Level Two and Maximum Tech's Level Three, p. 6 of each).
+  ruleset: { levels: ["standard", "experimental", "licensed-noncanon", "fan-made", "unlimited"] },
   rules: {
-    // The Inner Sphere table has no targeting computer row; the text says the computer is Clan only (audit A difference 9,
-    // audit B difference 1). This is a base page (Revised p. 148), which deriveRules maps to 1998 p. 134.
-    unlistedWhy: { "targeting-computer": { why: "Clan units only", page: 148 } },
     // The book prints no price for the cargo rows or the Clan FASCAM round (audit C 4.4).
     cost: { unpriced: ["cargo-standard-is", "cargo-standard-clan", "ammo-thunder-fascam-artillery-clan"] },
     // A vehicle's engines (p. 119): internal combustion, or the standard, Inner Sphere XL or Clan XL fusion engine; the XL engine weighs half the shielded weight. The
     // Light engine is not in the book at all (audit C difference 1; `parts.minus` takes the part), and the book gives a vehicle no Maximum Tech engines.
     vehicle: { engines: ["ice", "standard", "xl", "xl-clan"] },
   },
-  // The 1998 book has no Maximum Tech Level Three, no ProtoMechs and no Maximum Tech platoons or special equipment for its infantry and battle armor. Its construction
-  // chapter has no Level Three vehicle material and no heavy Gauss rifle rule; the Level Three material never comes.
-  drop: ["levelThree", "protomech", "cost.levelThree", "cost.tables.protomech", "vehicle.levelThree", "vehicle.heavyGauss", "vehicle.engineShare.light", "units.levelThree"],
+  // FASA's Maximum Tech (1700, 1999) is the edition's Level Three book: the Revised companion's rules, rows and parts under this printing's title,
+  // its pages the same, with the three things the 1999 printing adds (maximum-tech-1999-audit.md 6.1): the Inner Sphere targeting computer at Level
+  // Three (rule p. 84, table row p. 85), the armor-piercing and flechette rounds the 1998 Master Rules have not (pp. 76-77), and their prices (p. 87).
+  levelThree: {
+    book: "Maximum Tech",
+    printing: "FASA 1700",
+    pages: PAGE_FOR_PAGE,
+    equipment: {
+      plus: [
+        ["targeting-computer-is", 85],
+        ["ammo-armor-piercing-is", 76],
+        ["ammo-armor-piercing-clan", 76],
+        ["ammo-flechette-is", 77],
+        ["ammo-flechette-clan", 77],
+      ],
+    },
+    cost: {
+      // The rounds' prices as the 1999 price list prints them (p. 87); the 1998 Master Rules have neither munition, so under this edition the rounds,
+      // their prices and their Battle Value multipliers are Maximum Tech's. The computer has no price row there.
+      ammo: { "ammo-armor-piercing": { times: 4 }, "ammo-flechette": { times: 1.5 } },
+      unpriced: LEVEL_THREE_UNPRICED,
+    },
+  },
+  // The 1998 book has no ProtoMechs and no Maximum Tech platoons or special equipment for its infantry and battle armor. Its construction chapter has no
+  // heavy Gauss rifle rule and no Light engine (the vehicle Level Three material comes, since the book has Maximum Tech).
+  drop: ["protomech", "cost.tables.protomech", "vehicle.heavyGauss", "vehicle.engineShare.light", "units.levelThree"],
   // The Inner Sphere BV1 table has no targeting-computer row and its note A does not pair a C3 master (audit C differences 24
   // and 26): the C3 master is not a TAG stand-in under 1998.
   bv1: { tagMinus: ["c3-computer-master-is"] },
