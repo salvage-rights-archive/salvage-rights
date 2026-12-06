@@ -1,5 +1,6 @@
-// BattleTech Master Rules (1998) as Master Rules, Revised with differences (plan 1998, task 9). The edition exists and reads
-// its own pages, rows and ladder, but is not offered: no unit type is ready until Task 10.
+// BattleTech Master Rules (1998) as Master Rules, Revised with differences (plan 1998, task 9). The edition reads its own pages, rows
+// and ladder, and it is offered: every family the tool builds under it is ready (the 'Mech and the OmniMech in Task 10, the vehicle in
+// Task 11, infantry and battle armor in Task 12).
 import { describe, expect, it } from "vitest";
 import { BOOKS, offeredEditions, playCites } from "./editions";
 import { repeatsBase } from "./edition-diff";
