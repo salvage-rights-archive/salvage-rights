@@ -78,6 +78,8 @@ export interface Ruleset {
   rules?: EditionRules;
   /** What an older edition lists and this one lacks (data/apocryphal.ts `apocryphalWalk`), each at Licensed non-canon with the older book and page. Absent: none. Nothing offers these yet. */
   apocrypha?: ReadonlyMap<string, Apocryphal>;
+  /** What this edition's book leaves out of the BV1 tables' note A (`data/bv1.ts` `bv1Book`). Absent: Revised's own note, carried whole. */
+  bv1?: { tagMinus?: readonly string[] };
 }
 
 /** What a row with no `games` field belongs to. */

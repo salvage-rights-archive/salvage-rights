@@ -193,7 +193,9 @@ export function ammoBinPrice(
 ): { cost: number; how: string; cite: BookPage; checked: Checked } | string {
   const found = ammoPriceOf(row, editionId);
   const edition = rulesetOf(editionId).rules;
-  if (found === undefined) return `${words.book ?? edition?.name ?? "the edition"} prints no price for it`;
+  // A round the book lists but its price list leaves out (the 1998 Clan FASCAM round) is cited to that list, which is where the reader sees the gap.
+  const pricePage = edition !== undefined && edition.cost.unpriced.includes(row.id) ? ` (p. ${String(edition.cost.pricePage)})` : "";
+  if (found === undefined) return `${words.book ?? edition?.name ?? "the edition"} prints no price for it${pricePage}`;
   const tons = binTons ?? row.tons;
   if (typeof tons !== "number") return "its weight could not be worked out";
   if ("perTon" in found.price) return { cost: found.price.perTon * tons, how: `${money(found.price.perTon)} x ${String(tons)} t`, cite: found.cite, checked: found.checked };
@@ -509,7 +511,9 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       // An item of an older edition the current book dropped names the older book, which is where its price would be (plan 1998, task 5).
       const apo = apocryphalIn(record.editionId).get(row.id);
       const book = apo === undefined ? undefined : (rulesetOf(apo.from).rules?.name ?? apo.listed.book);
-      skip(mount.name, edition ? `${edition.name} prints no price for it` : book === undefined ? "the cost tables print no price for it" : `${book} prints no price for it`, row.id);
+      // A row the edition's list holds but its price list leaves out (the 1998 book's Clan FASCAM round) is cited to that price list, which is where the reader sees the gap.
+      const pricePage = edition !== undefined && edition.cost.unpriced.includes(row.id) ? ` (p. ${String(edition.cost.pricePage)})` : "";
+      skip(mount.name, edition ? `${edition.name} prints no price for it${pricePage}` : book === undefined ? "the cost tables print no price for it" : `${book} prints no price for it`, row.id);
       continue;
     }
     if (typeof found.price === "number") add(equipment, mount.name, found.price, money(found.price), found);

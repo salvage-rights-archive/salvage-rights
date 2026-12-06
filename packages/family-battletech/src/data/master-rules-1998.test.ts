@@ -95,9 +95,10 @@ describe("the 1998 edition as Revised with differences", () => {
     expect(pages).toEqual(expect.arrayContaining([109, 110, 112, 120, 134]));
   });
 
-  it("does not build ProtoMechs and is not offered yet", () => {
+  it("does not build ProtoMechs and is offered once its 'Mech rules are ready", () => {
     expect(buildsUnitType(EDITION, "protomech")).toBe(false);
-    expect(offeredEditions().map((edition) => edition.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised"]);
+    expect(buildsUnitType(EDITION, "mech")).toBe(true);
+    expect(offeredEditions().map((edition) => edition.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised", "master-rules-1998"]);
   });
 
   it("leaves the older walks as they were", () => {
