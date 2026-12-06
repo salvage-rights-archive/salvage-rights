@@ -8,14 +8,16 @@ import { MECH_TYPES, PARTS_IN_BOOK, PARTS_IN_EDITION, RULES_LEVELS, partFacts } 
 import type { RulesLevel } from "./chassis";
 import { CURRENT_EDITION_PRINTS, apocryphalWalk, kindOf } from "./apocryphal";
 import type { Apocryphal, WalkStep } from "./apocryphal";
-import { ALL_EDITIONS, BOOKS, DEFAULT_EDITION, EDITIONS, ERAS, LEGACY_EDITIONS, SUB_ERAS } from "./editions";
+import { ALL_EDITIONS, BOOKS, DEFAULT_EDITION, EDITIONS, ERAS, LEGACY_EDITIONS, SUB_ERAS, registerPlayPageMapper } from "./editions";
 import type { Edition, EraRow } from "./editions";
+import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_ONLY_ROWS, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
 import { MAXIMUM_TECH_REVISED_LIST, MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS, MAXIMUM_TECH_REVISED_ROWS } from "./equipment/maximum-tech";
 import { MASTER_RULES_REVISED_RULES } from "./master-rules";
 import type { EditionLevelThree, EditionRules } from "./master-rules";
 import { unitListing } from "./master-rules-units";
 import type { EditionUnits } from "./master-rules-units";
+import { deriveRuleset } from "./edition-diff";
 import type { PageMap } from "./edition-diff";
 
 /** Which list of which book offers a row or part, at what rules level, on which printed page. */
@@ -155,9 +157,13 @@ export const MASTER_RULES_REVISED: Ruleset = {
   rules: MASTER_RULES_REVISED_RULES,
 };
 
+/** BattleTech Master Rules (1998): Master Rules, Revised with the differences of data/master-rules-1998.ts. The edition is not
+ * offered while none of its unit types is ready (Task 10 builds the 'Mech and the OmniMech). */
+export const MASTER_RULES_1998: Ruleset = deriveRuleset(MASTER_RULES_REVISED, MASTER_RULES_1998_DIFF);
+
 export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOTHIC };
 /** The editions that answer for themselves, not as their game does. */
-const EDITION_RULESETS: Record<string, Ruleset> = { "master-rules-revised": MASTER_RULES_REVISED };
+const EDITION_RULESETS: Record<string, Ruleset> = { "master-rules-revised": MASTER_RULES_REVISED, "master-rules-1998": MASTER_RULES_1998 };
 
 /** The edition and each base it is declared against, newest first: `[id]` for an edition with no base, `[]` for none. */
 export function lineage(editionId: string | undefined): string[] {
@@ -170,17 +176,20 @@ export function lineage(editionId: string | undefined): string[] {
 export const onlyEditionsAllow = (only: readonly string[] | undefined, editionId: string | undefined): boolean =>
   only === undefined || lineage(editionId).some((id) => only.includes(id));
 
-/** The page a page of the oldest edition of the lineage is printed on in the book of `editionId`: each edition's page map applied from the root down. undefined where a step has no entry or the book lacks the page. */
-export function bookPage(editionId: string | undefined, rootPage: number): number | undefined {
+/** The page a page of the oldest edition of the lineage is printed on in the book of `editionId`: each edition's page map applied from the root down, with the optional data key's `byKey` entry at a step that has one. undefined where a step has no entry or the book lacks the page. */
+export function bookPage(editionId: string | undefined, rootPage: number, key?: string): number | undefined {
   let page: number | undefined = rootPage;
   for (const id of lineage(editionId).reverse()) {
     const map = rulesetOf(id).pageMap;
     if (map === undefined) continue;
-    const next: number | "absent" | undefined = page === undefined ? undefined : map.map[page];
+    const own = key === undefined ? undefined : map.byKey?.[key];
+    const next: number | "absent" | undefined = page === undefined ? undefined : own ?? map.map[page];
     page = typeof next === "number" ? next : undefined;
   }
   return page;
 }
+// The play citations live in data/editions.ts beside PLAY_RULES; they read pages through this one mapper.
+registerPlayPageMapper((editionId, page, key) => bookPage(editionId, page, key));
 
 /** Adds an edition and its ruleset for a test; returns the undo, which may be called again harmlessly. */
 export function registerEditionForTest(edition: Edition, ruleset: Ruleset): () => void {
@@ -282,8 +291,8 @@ export const namesEras = (ruleset: Ruleset): boolean => ruleset.eras.length > 0;
 export const listedUnits = (ruleset: Ruleset): EditionUnits | undefined => ruleset.rules?.units;
 
 /** Whether an edition builds a unit type (a 'Mech type, or a family such as vehicle, protomech, aero or infantry): the one answer for every reader (the new-unit form, the unit-type check, the type
- * choices, a type's level and the copy to another edition). An edition that keeps a list of its own (`Edition.ownUnitTypes`) builds what that list marks ready; any other builds every family the
- * tool has, and so does an edition the tool does not know (it reads as Classic). */
+ * choices, a type's level and the copy to another edition). An edition that keeps a list of its own (`Edition.ownUnitTypes`) builds what that list marks ready; any other edition builds every
+ * family the tool has, and so does an edition the tool does not know (it reads as Classic). */
 export function buildsUnitType(editionId: string | undefined, unitType: string): boolean {
   const edition = ALL_EDITIONS.find((e) => e.id === editionId) ?? ALL_EDITIONS.find((e) => e.id === DEFAULT_EDITION);
   return edition?.ownUnitTypes !== true || edition.unitTypes.some((u) => u.id === unitType && u.ready);
@@ -445,3 +454,4 @@ const APOCRYPHAL_STEPS: readonly WalkStep[] = [
 export const APOCRYPHAL_WALK: readonly WalkStep[] = APOCRYPHAL_STEPS;
 CLASSIC.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, DEFAULT_EDITION, printedOf);
 MASTER_RULES_REVISED.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-revised", printedOf);
+MASTER_RULES_1998.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-1998", printedOf);
