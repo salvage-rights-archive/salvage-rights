@@ -379,7 +379,10 @@ function fieldGunFindings(record: InfantryRecord, entry: PlatoonEntry, catalog: 
 export function listedPages(ruleset: Ruleset): { cost: number; bv: number; bvScale: number; suitsFrom: number; suitsTo: number; antiMech: readonly number[] } | undefined {
   const units = listedUnits(ruleset);
   if (!units) return undefined;
-  return { cost: ruleset.rules?.cost.units?.page ?? 0, bv: BV1_UNITS.page, bvScale: BV1_UNITS.scalePage, suitsFrom: units.suits.tablesPage, suitsTo: units.suits.lastPage, antiMech: units.antiMech.pages };
+  // The Battle Value pages as the edition's own book prints them, as `bvCites` reads them: the 1998 book's Infantry Battle Values is p. 142.
+  const book = bv1Book(ruleset.edition);
+  const at = (basePage: number) => book.page(basePage) ?? basePage;
+  return { cost: ruleset.rules?.cost.units?.page ?? 0, bv: at(BV1_UNITS.page), bvScale: at(BV1_UNITS.scalePage), suitsFrom: units.suits.tablesPage, suitsTo: units.suits.lastPage, antiMech: units.antiMech.pages };
 }
 
 const WEAPON_WORDS: Record<PlatoonWeapon | "lrm", string> = { rifle: "rifles", "machine-gun": "machine guns", flamer: "flamers", laser: "portable lasers", srm: "SRMs", lrm: "LRMs" };

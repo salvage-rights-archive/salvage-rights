@@ -26,6 +26,19 @@ function equipmentLacks(options: readonly string[] | undefined, editionId: strin
   });
 }
 
+/** What a copy between two editions that both list their units carries of the special equipment: the pieces both books list; each one only the source book has is a lack, with its name and why it is left off. */
+function carriedEquipment(options: readonly string[] | undefined, sourceEditionId: string, targetEditionId: string): { options: string[]; lacks: Lack[] } {
+  const source = listedUnits(rulesetOf(sourceEditionId))?.levelThree;
+  const target = listedUnits(rulesetOf(targetEditionId))?.levelThree;
+  const options_: string[] = [];
+  const lacks: Lack[] = [];
+  for (const id of options ?? []) {
+    if (target?.options.some((o) => o.id === id) === true) options_.push(id);
+    else lacks.push({ what: source?.options.find((o) => o.id === id)?.name ?? id, why: `${rulesetOf(targetEditionId).rules?.name ?? "The edition"} lists no such special equipment, so it is left off.` });
+  }
+  return { options: options_, lacks };
+}
+
 export interface InfantryCopy {
   record: InfantryRecord;
   lacks: Lack[];
@@ -57,9 +70,16 @@ export function copyInfantryToEdition(record: InfantryRecord, targetEditionId: s
   const copy: InfantryRecord = { ...structuredClone(record), id: crypto.randomUUID(), editionId: targetEditionId, name: { ...record.name, model: copyName(record.name.model) } };
   const lacks: Lack[] = [];
   const entry = platoonEntryOf(record);
-  const targetListed = listedUnits(rulesetOf(targetEditionId)) !== undefined;
+  const targetUnits = listedUnits(rulesetOf(targetEditionId));
+  const targetListed = targetUnits !== undefined;
   delete copy.listed;
-  if (entry !== undefined && !targetListed) {
+  const kept = entry === undefined ? undefined : targetUnits?.platoons.entries.find((each) => each.id === entry.id);
+  if (kept !== undefined) {
+    // The target's book prints the same platoon: the copy names it, with the special equipment both books list.
+    const carried = carriedEquipment(record.listed?.options, record.editionId, targetEditionId);
+    copy.listed = { entry: kept.id, ...(carried.options.length > 0 ? { options: carried.options } : {}) };
+    lacks.push(...carried.lacks);
+  } else if (entry !== undefined && !targetListed) {
     // Out of the edition: the type's motive, the standard size of its tech base's affiliation, no weapon (no rulebook ties the book's weapon to a TechManual row). Everything else the platoon was built with is reset.
     resetFrom(copy, newInfantryRecord({ editionId: targetEditionId, techBase: record.techBase, motive: entry.motive }, copy.id), INFANTRY_BUILD);
     delete copy.sneakSystems;
@@ -107,9 +127,21 @@ export function copyBattleArmorToEdition(record: BaRecord, targetEditionId: stri
   const copy: BaRecord = { ...structuredClone(record), id: crypto.randomUUID(), editionId: targetEditionId, name: { ...record.name, model: copyName(record.name.model) } };
   const lacks: Lack[] = [];
   const found = suitEntryOf(record);
-  const targetListed = listedUnits(rulesetOf(targetEditionId)) !== undefined;
+  const targetUnits = listedUnits(rulesetOf(targetEditionId));
+  const targetListed = targetUnits !== undefined;
+  const targetSuit = found === undefined ? undefined : targetUnits?.suits.entries.find((each) => each.id === found.suit.id);
   delete copy.listed;
-  if (found !== undefined && !targetListed) {
+  if (found !== undefined && targetSuit !== undefined) {
+    // The target's book prints the same suit: the copy names it and the weapon set it chose where the target prints that set too.
+    const chosen = found.option !== undefined && targetSuit.options.some((o) => o.id === found.option?.id) ? found.option : targetSuit.options.length === 1 ? targetSuit.options[0] : undefined;
+    const carried = carriedEquipment(record.listed?.options, record.editionId, targetEditionId);
+    copy.listed = { entry: targetSuit.id, ...(chosen === undefined ? {} : { option: chosen.id }), ...(carried.options.length > 0 ? { options: carried.options } : {}) };
+    lacks.push(...carried.lacks);
+  } else if (found !== undefined && targetListed) {
+    // The target lists named suits and not this one: the copy keeps the suit it names, which a book that does not print it has only at Unlimited, and the dialog says so (plan 1998, task 13).
+    copy.listed = { entry: found.suit.id, ...(found.option === undefined ? {} : { option: found.option.id }) };
+    lacks.push({ what: found.suit.name, why: `${rulesetOf(targetEditionId).rules?.name ?? "The edition"} lists its own suits and not this one; choose one of them in the editor.` });
+  } else if (found !== undefined && !targetListed) {
     const { suit, option } = found;
     const move = suit.move === undefined ? { jump: 3, ground: 1 } : suit.move;
     // Every construction field is set from a fresh record, so nothing of an earlier build in the current rules is left; the identity, the skills, the troopers present and the notes stay.
@@ -186,6 +218,8 @@ export function copyBattleArmorToEdition(record: BaRecord, targetEditionId: stri
   unclaim(copy);
   fitToEdition(copy);
   atFirstLevel(copy, targetEditionId);
+  // A suit the target's book does not print is a key its list has only at Unlimited, so the copy asks for that level and the check names the suit.
+  if (found !== undefined && targetListed && targetSuit === undefined) copy.rulesLevel = "unlimited";
   // A readout rating the suit Experimental (the Infiltrator Mk. I's prototype stealth, TRO 3058 Upgrade p. 15) keeps that level.
   if (found?.suit.current?.rulesLevel !== undefined) copy.rulesLevel = found.suit.current.rulesLevel;
   // The checks of a current edition read a suit with no rules level as Standard, so the year they ask for is asked of the copy too.

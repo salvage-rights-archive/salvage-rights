@@ -4,7 +4,7 @@ import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { mordelBiped, mordelOdd } from "../rules/fixtures";
+import { mordelBiped, mordelOdd, mordelWith } from "../rules/fixtures";
 import ImportPage from "./ImportPage";
 import type { MordelClient, MordelFailure, MordelResult } from "./mordel-client";
 import { openProtoStorage } from "./protomech/storage";
@@ -247,6 +247,28 @@ describe("Import from Mordel", () => {
       const [entry] = await storage.list();
       expect(entry?.record?.editionId).toBe("total-warfare");
       expect(state.notes).toContain("Master Rules, Revised does not build IndustrialMechs, so this one is imported under Total Warfare / TechManual.");
+    });
+  });
+
+  describe("with Master Rules (1998) stored as the edition", () => {
+    it("keeps a Rotary AC/5 the book does not list mounted, sets the unit at Unlimited, and says what the edition lacks of it", async () => {
+      const list = [...(mordelBiped() as { unit: { equipment: unknown[] } }).unit.equipment];
+      list.push({ id: 20, name: "Rotary AC/5", location: "RT", technology: "Inner Sphere", slots: 6, associated_id: null });
+      const response = mordelWith(mordelBiped(), { equipment: list });
+      const user = userEvent.setup();
+      const storage = await openFamilyStorage();
+      await storage.setKey("abc123");
+      await storage.setEdition("master-rules-1998");
+      renderImport(fakeClient({ unit: () => Promise.resolve<MordelResult<unknown>>({ ok: true, value: response }) }));
+      await user.type(await screen.findByLabelText("Unit number or address"), "474");
+      await user.click(screen.getByRole("button", { name: "Import" }));
+      await screen.findByTestId("where");
+      const state = JSON.parse(screen.getByTestId("state").textContent) as { notes: string[] };
+      const [entry] = await storage.list();
+      expect(entry?.record).toMatchObject({ editionId: "master-rules-1998", rulesLevel: "unlimited", year: null });
+      expect(entry?.record?.mounts.some((m) => m.equipmentId === "rotary-ac-5-is")).toBe(true);
+      expect(state.notes).toContain("Rules level set to Unlimited, the lowest level that accepts everything this design uses.");
+      expect(state.notes).toContain("Not in Master Rules (1998): Rotary AC/5.");
     });
   });
 
