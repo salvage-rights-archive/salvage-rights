@@ -511,8 +511,12 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       // An item of an older edition the current book dropped names the older book, which is where its price would be (plan 1998, task 5).
       const apo = apocryphalIn(record.editionId).get(row.id);
       const book = apo === undefined ? undefined : (rulesetOf(apo.from).rules?.name ?? apo.listed.book);
-      // A row the edition's list holds but its price list leaves out (the 1998 book's Clan FASCAM round) is cited to that price list, which is where the reader sees the gap.
-      const pricePage = edition !== undefined && edition.cost.unpriced.includes(row.id) ? ` (p. ${String(edition.cost.pricePage)})` : "";
+      // A row the edition's list holds but its price list leaves out (the 1998 book's Clan FASCAM round) is cited to that price list, which is where the reader sees the gap;
+      // a Level Three row its second book prints no price for, to that book's price list (the 1999 book's targeting computer, p. 87).
+      const three = rulesetOf(record.editionId).rules?.cost.levelThree;
+      const pricePage = three !== undefined && three.unpriced.includes(row.id)
+        ? ` (${three.book}, p. ${String(three.pricePage)})`
+        : edition !== undefined && edition.cost.unpriced.includes(row.id) ? ` (p. ${String(edition.cost.pricePage)})` : "";
       skip(mount.name, edition ? `${edition.name} prints no price for it${pricePage}` : book === undefined ? "the cost tables print no price for it" : `${book} prints no price for it`, row.id);
       continue;
     }
