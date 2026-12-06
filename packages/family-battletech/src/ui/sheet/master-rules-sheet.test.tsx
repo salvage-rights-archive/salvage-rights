@@ -150,6 +150,15 @@ describe("the heat data box says how a hot engine runs (Maximum Tech p. 58, T33)
     const record = under(editionId, [], { rulesLevel: editionId === EDITION ? "experimental" : "standard" });
     return { ...record, chassis: { ...record.chassis, engine: { type: "xxl", rating: 200 } } };
   };
+  it("names the edition's own second book under Master Rules (1998): Maximum Tech p. 58, never the Revised companion", () => {
+    const record = xxl("master-rules-1998");
+    const large = { ...record, chassis: { ...record.chassis, engine: { type: "large-xxl", rating: 450 } } };
+    const note = sheetFacts(large, catalog).engineHeatNote ?? "";
+    expect([note.includes("Maximum Tech, p. 58"), note.includes("Revised")]).toEqual([true, false]);
+    // The engine the second book does not own keeps its own row's cite.
+    expect(sheetFacts(record, catalog).engineHeatNote).toContain("Tactical Operations: Advanced Units and Equipment, p. 121");
+  });
+
   it("prints the engine's heat note under Master Rules, Revised, on the drawing and in the text version, and leaves a current edition's sheet as it was", () => {
     const { container } = render(<RecordSheet record={xxl(EDITION)} catalog={catalog} />);
     const drawn = [...container.querySelectorAll("svg.bt-sheet text")].map((t) => t.textContent ?? "").join(" ");

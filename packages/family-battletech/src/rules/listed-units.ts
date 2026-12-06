@@ -1,9 +1,7 @@
 // Infantry and battle armor under an edition whose book offers fixed entries instead of construction (BattleTech Master Rules, Revised Edition, printed pp. 61-73, 150, 155): which entry a record
 // names, what an entry deals, costs and is worth, and the check of the choice. The records keep their one shape; they carry the choice in `listed` and every reader here, the screens, the sheets,
 // the cost and the Battle Value read the entry, never the construction fields (which are filled only when the unit is copied to an edition that builds: rules/copy-edition.ts).
-import {   BV1_LEVEL_THREE,
-  BV1_UNITS,
-  bv1LevelThreeBook, SKILL_MULTIPLIER, TAG_ARROW, bv1Book } from "../data/bv1";
+import { BV1_LEVEL_THREE, BV1_UNITS, bv1Book, bv1LevelThreeBook, SKILL_MULTIPLIER, TAG_ARROW } from "../data/bv1";
 import { bv1Entry } from "../data/bv1";
 import type { EditionCost } from "../data/cost-master-rules";
 import { listedLevel, listedUnits, reachesListed, rulesetOf } from "../data/rulesets";
@@ -282,7 +280,14 @@ export function listedSuitBv1(record: BaRecord, units: EditionUnits): ListedBv {
   // Submersible battle armor adds 1, with the infantry equipment's figures (Maximum Tech p. 93): our reading is that it is added to the figure scaled to the troopers present, before the skill multiplier.
   const wet = carriedOf(record, units, "suit").reduce((sum, o) => sum + (typeof o.bv === "object" && "plus" in o.bv ? o.bv.plus : 0), 0);
   const additions = wet > 0 ? [{ label: "Submersible", points: wet }] : undefined;
-  return { ...empty, bv: roundHalfUp(((row.bv / suit.troopers) * record.troopers + wet) * skill), base: row.bv, notes, ...(additions === undefined ? {} : { additions }),     ...(wet > 0 ? { cites: [...empty.cites, { book: bv1LevelThreeBook(record.editionId), page: BV1_LEVEL_THREE.units.page }] } : {}) };
+  return {
+    ...empty,
+    bv: roundHalfUp(((row.bv / suit.troopers) * record.troopers + wet) * skill),
+    base: row.bv,
+    notes,
+    ...(additions === undefined ? {} : { additions }),
+    ...(wet > 0 ? { cites: [...empty.cites, { book: bv1LevelThreeBook(record.editionId), page: BV1_LEVEL_THREE.units.page }] } : {}),
+  };
 }
 
 /** The check of a listed unit's choices: an entry the edition lists, and for a suit its tech base, its troopers and its weapon set; for a unit at Level Three, the types and special equipment of Maximum Tech and the level that
