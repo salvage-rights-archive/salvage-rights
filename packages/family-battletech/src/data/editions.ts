@@ -1,6 +1,8 @@
 // The editions the tool knows. An edition names the books it follows: which one the play rules come from and which one the
 // construction rules and equipment tables come from. Plain data; nothing here runs.
 import { MECH_TYPES } from "./chassis";
+import type { EditionDiff } from "./edition-diff";
+import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
 import type { GameId } from "./rulesets";
 
 export interface Edition {
@@ -9,6 +11,8 @@ export interface Edition {
   game: GameId;
   name: string;
   books: { role: "play" | "construction"; title: string; printing: string; errata?: string }[];
+  /** The edition this one is declared against (data/edition-diff.ts), when it has one: its play pages are mapped through that edition. */
+  base?: string;
   unitTypes: { id: string; name: string; ready: boolean }[];
   /** Set where `unitTypes` is the whole answer to "does this edition build it": an older edition or a game whose books build a few families. Absent: the edition builds every family the tool has,
    * ready or not, and `unitTypes` only names the 'Mech types and families the new-unit form lists. */
@@ -16,6 +20,27 @@ export interface Edition {
   /** Set once the edition's own Battle Value system is built: the ids of the unit types whose figure it works out, which is called "BV1". Any other unit type under the edition,
    * and every unit type under an edition without it, shows the TechManual's figure, "BV2". */
   battleValue?: readonly string[];
+}
+
+/** An edition declared as another with differences (data/edition-diff.ts): the base's books become this book, the unit types it
+ * names are dropped, and the types it builds stay not ready until the rules are. One book is both the play and the construction
+ * book, as Master Rules is. */
+export function deriveEdition(base: Edition, diff: EditionDiff): Edition {
+  const dropped = new Set(diff.unitTypes?.minus ?? []);
+  const notReady = new Set(diff.notReady ?? []);
+  const unitTypes = base.unitTypes.filter((unit) => !dropped.has(unit.id)).map((unit) => ({ ...unit, ready: !notReady.has(unit.id) }));
+  const ready = new Set(unitTypes.filter((unit) => unit.ready).map((unit) => unit.id));
+  return {
+    id: diff.edition,
+    game: base.game,
+    base: diff.base,
+    name: diff.name,
+    books: (["play", "construction"] as const).map((role) => ({ role, title: diff.book, printing: diff.printing, ...(diff.errata === undefined ? {} : { errata: diff.errata }) })),
+    unitTypes,
+    ownUnitTypes: true,
+    // A Battle Value system is built one unit type at a time: an edition names the types whose figure it works out and no others.
+    ...(base.battleValue === undefined || ready.size === 0 ? {} : { battleValue: base.battleValue.filter((id) => ready.has(id)) }),
+  };
 }
 
 // The 'Mech types (BattleMech, IndustrialMech, OmniMech) come from MECH_TYPES in data/chassis.ts, which also holds their rules; the
@@ -69,21 +94,20 @@ export const GOTHIC_EDITIONS: Edition[] = [
 // marked ready when its rules are built for this edition, and an edition is offered once one is (`offeredEditions`). Built so far: the
 // BattleMech and the OmniMech, the combat vehicle and the ProtoMech (each with its own construction, cost and Battle Value 1, and its screens).
 const MASTER_RULES_REVISED_BOOK = "BattleTech Master Rules, Revised Edition";
-export const LEGACY_EDITIONS: Edition[] = [
-  {
-    id: "master-rules-revised",
-    game: "classic",
-    name: "Master Rules, Revised",
-    books: (["play", "construction"] as const).map((role) => ({ role, title: MASTER_RULES_REVISED_BOOK, printing: "FanPro 35000", errata: "1 October 2004" })),
-    battleValue: ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"],
-    unitTypes: [
-      ...UNIT_TYPES.filter((u) => ["mech", "omnimech", "vehicle", "protomech", "infantry"].includes(u.id)).map((u) => ({ ...u, ready: u.id === "mech" || u.id === "omnimech" || u.id === "vehicle" || u.id === "protomech" || u.id === "infantry" })),
-      // Battle armor is a unit type of this edition alone (its book lists the suits, pp. 63-71); the shared list is as it was.
-      { id: "battlearmor", name: "Battle armor", ready: true },
-    ],
-    ownUnitTypes: true,
-  },
-];
+const MASTER_RULES_REVISED_EDITION: Edition = {
+  id: "master-rules-revised",
+  game: "classic",
+  name: "Master Rules, Revised",
+  books: (["play", "construction"] as const).map((role) => ({ role, title: MASTER_RULES_REVISED_BOOK, printing: "FanPro 35000", errata: "1 October 2004" })),
+  battleValue: ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"],
+  unitTypes: [
+    ...UNIT_TYPES.filter((u) => ["mech", "omnimech", "vehicle", "protomech", "infantry"].includes(u.id)).map((u) => ({ ...u, ready: u.id === "mech" || u.id === "omnimech" || u.id === "vehicle" || u.id === "protomech" || u.id === "infantry" })),
+    // Battle armor is a unit type of this edition alone (its book lists the suits, pp. 63-71); the shared list is as it was.
+    { id: "battlearmor", name: "Battle armor", ready: true },
+  ],
+  ownUnitTypes: true,
+};
+export const LEGACY_EDITIONS: Edition[] = [MASTER_RULES_REVISED_EDITION, deriveEdition(MASTER_RULES_REVISED_EDITION, MASTER_RULES_1998_DIFF)];
 /** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready. */
 export const offeredEditions = (): Edition[] => [...EDITIONS, ...LEGACY_EDITIONS.filter((e) => e.unitTypes.some((u) => u.ready))];
 /** Every edition of every game, for lookups by id. */
@@ -146,12 +170,44 @@ export const PLAY_RULES: { id: string; what: string; pages: Record<string, strin
   { id: "damage-transfer", what: "damage transfer", pages: { "total-warfare": "123", "bcr-tm": "89", "master-rules-revised": "35" } },
 ];
 
+/** Maps a page of the edition's base book to this edition's book, by the page map of the lineage. Set by data/rulesets.ts once
+ * `bookPage` is defined, so this module does not import it at run time (the two modules would then load each other). */
+type PlayPageMapper = (editionId: string, page: number, key?: string) => number | undefined;
+let mapPlayPage: PlayPageMapper | undefined;
+export function registerPlayPageMapper(mapper: PlayPageMapper): void {
+  mapPlayPage = mapper;
+}
+
+/** A play rule's page in an edition: its own entry, or its base edition's page carried down the page map. A range maps both ends;
+ * a page the book lacks (`play:stealth-armor`) maps to nothing and the rule is left out. */
+function playPage(editionId: string, rule: (typeof PLAY_RULES)[number]): string | undefined {
+  const own = rule.pages[editionId];
+  if (own !== undefined) return own;
+  const edition = ALL_EDITIONS.find((e) => e.id === editionId);
+  if (edition?.base === undefined || mapPlayPage === undefined) return undefined;
+  const base = playPage(edition.base, rule);
+  if (base === undefined) return undefined;
+  const one = (part: string): number | undefined => {
+    const page = Number(part);
+    return Number.isInteger(page) ? mapPlayPage?.(edition.id, page, `play:${rule.id}`) : undefined;
+  };
+  const [first, last] = base.split("-");
+  const mappedFirst = first === undefined ? undefined : one(first);
+  if (mappedFirst === undefined) return undefined;
+  if (last === undefined) return String(mappedFirst);
+  const mappedLast = one(last);
+  return mappedLast === undefined ? undefined : `${String(mappedFirst)}-${String(mappedLast)}`;
+}
+
 /** A citation line for the edition's play book: its title and each play rule's page, as `Core Rulebook: movement heat p. 102; ...`. */
 export function playCites(id: string): string {
   const edition = ALL_EDITIONS.find((e) => e.id === currentEditionId(id));
   const play = edition?.books.find((b) => b.role === "play");
   if (!edition || !play) return "";
-  const parts = PLAY_RULES.flatMap((rule) => (rule.pages[edition.id] === undefined ? [] : [`${rule.what} p. ${rule.pages[edition.id] ?? ""}`]));
+  const parts = PLAY_RULES.flatMap((rule) => {
+    const page = playPage(edition.id, rule);
+    return page === undefined ? [] : [`${rule.what} p. ${page}`];
+  });
   return parts.length === 0 ? `${bookName(play.title)}.` : `${bookName(play.title)}: ${parts.join("; ")}.`;
 }
 
@@ -191,6 +247,8 @@ export const BOOKS: Record<string, BookDates> = {
   "Strategic Operations: Advanced Aerospace Rules": { printing: "third printing", printed: "2021-01", approx: true, errata: "v5.0", errataDated: "2024-11-15" },
   // The Revised Edition prints only a year, so the month is a placeholder; its errata sheet is dated 10/01/2004, read as 1 October.
   "BattleTech Master Rules, Revised Edition": { printing: "FanPro 35000", printed: "2004-01", approx: true, errata: "1 October 2004", errataDated: "2004-10-01" },
+  // The 1998 book prints Copyright 1998 and no month; FASA's errata for its printings is dated 1 October 2000 (plan Q16).
+  "BattleTech Master Rules": { printing: "FASA 1707", printed: "1998-01", approx: true, errata: "FASA printings, 1 October 2000", errataDated: "2000-10-01" },
   // A scenario book: it prints only its copyright year (2020), so the month is a placeholder. Cited for the Ram Plate alone.
   "Operational Turning Points: Hanseatic Crusade": { printing: "CGL 35TP025", printed: "2020-01", approx: true },
   // BattleTech: Gothic, dated from the library copies' creation dates (rulebook and sheets 2025-11-29, Primer 2025-03-24). Gothic values
@@ -228,6 +286,7 @@ const PUBLISHERS: Record<string, string> = {
   "BattleTech Quick-Start Rules": "Catalyst Game Labs",
   "Alpha Strike Companion": "Catalyst Game Labs",
   "BattleTech Master Rules, Revised Edition": "FanPro",
+  "BattleTech Master Rules": "FASA",
   AeroTech: "FASA",
   BattleSpace: "FASA",
   "AeroTech 2": "FASA",

@@ -197,8 +197,10 @@ export function deriveRules(base: EditionRules, diff: EditionDiff): EditionRules
   }
   // Highest index first, so an earlier removal does not move a later one.
   for (const { parent, index } of removals.sort((a, b) => b.index - a.index)) parent.splice(index, 1);
-  walkValue(root, "", { diff, baseBook: base.book, settled });
+  // The patch's own page numbers are base pages too (the 1998 targeting computer's reason cites Revised p. 148), so merge it
+  // before the walk maps every page key.
   if (diff.rules !== undefined) merge(root, diff.rules as Plain);
+  walkValue(root, "", { diff, baseBook: base.book, settled });
   root.book = diff.book;
   root.name = diff.name;
   return root as unknown as EditionRules;
