@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ALL_EDITIONS, EDITIONS, LEGACY_EDITIONS, bookName, bvHint, bvLabel, bvSpelled, editionName, latestDate, offeredEditions } from "./editions";
+import { ALL_EDITIONS, BOOKS, EDITIONS, LEGACY_EDITIONS, bookName, bvHint, bvLabel, bvSpelled, editionName, latestDate, offeredEditions } from "./editions";
 import { CLASSIC, rulesetOf } from "./rulesets";
 
 describe("bvLabel", () => {
@@ -8,7 +8,11 @@ describe("bvLabel", () => {
   });
   it("calls a figure BV1 only for a unit type whose own Battle Value is built, so no BV2 figure is ever shown as BV1", () => {
     const built = ALL_EDITIONS.filter((e) => e.battleValue !== undefined).map((e) => [e.id, e.battleValue]);
-    expect(built).toEqual([["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"]]]);
+    expect(built).toEqual([
+      ["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"]],
+      // The 1998 book's own system, built for the two families whose rules it has so far (plan 1998, task 10).
+      ["master-rules-1998", ["mech", "omnimech"]],
+    ]);
     for (const edition of ALL_EDITIONS) {
       for (const unit of edition.unitTypes) expect(bvLabel(edition.id, unit.id), `${edition.id} ${unit.id}`).toBe(edition.battleValue?.includes(unit.id) ? "BV1" : "BV2");
     }
@@ -65,11 +69,14 @@ describe("the Master Rules, Revised edition", () => {
   });
   it("is offered once a unit type is ready, which is the BattleMech, the OmniMech, the combat vehicle, the ProtoMech, infantry and battle armor and nothing else, after the current editions", () => {
     expect(EDITIONS.map((e) => e.id)).toEqual(["total-warfare", "bcr-tm"]);
-    expect(offeredEditions().map((e) => e.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised"]);
+    expect(offeredEditions().map((e) => e.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised", "master-rules-1998"]);
     expect(LEGACY_EDITIONS.map((e) => [e.id, e.unitTypes.filter((u) => u.ready).map((u) => u.id)])).toEqual([
       ["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"]],
-      ["master-rules-1998", []],
+      ["master-rules-1998", ["mech", "omnimech"]],
     ]);
+    // The older editions follow the newer by their books' dates, newest first, not by the order of the list.
+    const dates = offeredEditions().slice(2).map((e) => BOOKS[e.books[0]?.title ?? ""]?.printed ?? "");
+    expect(dates).toEqual([...dates].sort((a, b) => b.localeCompare(a)));
   });
   it("reads its own ruleset: Inner Sphere and Clan, no Mixed technology, no dates, and Classic stays as it was", () => {
     const ruleset = rulesetOf("master-rules-revised");

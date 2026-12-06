@@ -208,7 +208,8 @@ export const MASTER_RULES_1998: EditionDiff = {
   equipment: { minus: [...MINUS] },
   parts: { minus: ["engine:light", "armor:stealth", "protomech:standard", "protomech:biped"] },
   unitTypes: { minus: ["protomech"] },
-  notReady: ["mech", "omnimech", "vehicle", "infantry", "battlearmor"],
+  // Task 10 builds the 'Mech and the OmniMech, which offers the edition; the other three come in Tasks 11 and 12.
+  notReady: ["vehicle", "infantry", "battlearmor"],
   ruleset: { levels: ["standard", "licensed-noncanon", "fan-made", "unlimited"] },
   rules: {
     // The Inner Sphere table has no targeting computer row; the text says the computer is Clan only (audit A difference 9,

@@ -108,8 +108,12 @@ const MASTER_RULES_REVISED_EDITION: Edition = {
   ownUnitTypes: true,
 };
 export const LEGACY_EDITIONS: Edition[] = [MASTER_RULES_REVISED_EDITION, deriveEdition(MASTER_RULES_REVISED_EDITION, MASTER_RULES_1998_DIFF)];
-/** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready. */
-export const offeredEditions = (): Edition[] => [...EDITIONS, ...LEGACY_EDITIONS.filter((e) => e.unitTypes.some((u) => u.ready))];
+/** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready, the older ones by the publication of their book,
+ * newest first (the `BOOKS` dates, so the picker's order follows the books and not the order of the list here). */
+export const offeredEditions = (): Edition[] => {
+  const date = (edition: Edition) => latestDate(edition.books[0]?.title ?? "") ?? "";
+  return [...EDITIONS, ...LEGACY_EDITIONS.filter((e) => e.unitTypes.some((u) => u.ready)).sort((a, b) => date(b).localeCompare(date(a)))];
+};
 /** Every edition of every game, for lookups by id. */
 export const ALL_EDITIONS: Edition[] = [...EDITIONS, ...LEGACY_EDITIONS, ...GOTHIC_EDITIONS];
 
