@@ -262,5 +262,7 @@ export function deriveRuleset(base: Ruleset, diff: EditionDiff): Ruleset {
     equipment: deriveList(base.equipment ?? new Map(), diff.equipment, diff, baseBook, "standard"),
     parts: deriveList(base.parts ?? new Map(), diff.parts, diff, baseBook, "standard"),
     rules: deriveRules(base.rules, diff),
+    // What the older book leaves out of the BV1 note A (data/bv1.ts `bv1Book`); a later derivation still reads the newest declaration's list.
+    bv1: diff.bv1 === undefined ? base.bv1 : { ...base.bv1, ...diff.bv1 },
   };
 }
