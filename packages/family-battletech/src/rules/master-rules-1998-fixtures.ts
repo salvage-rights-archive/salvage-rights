@@ -1,9 +1,36 @@
-// The 'Mechs the Master Rules (1998) cost and Battle Value tests work: the Wyvern record sheet of the book's construction chapter (printed p. 114), the Goshawk of its
-// Battle Value example (p. 145) and the Wasp of its cost chapter (p. 136), each built under the edition unless a test says otherwise.
+// The units the Master Rules (1998) cost and Battle Value tests work: the Wyvern record sheet of the book's construction chapter (printed p. 114), the Goshawk of its
+// Battle Value example (p. 145), the Wasp of its cost chapter (p. 136) and the Vedette of its vehicle chapter's record-sheet example (p. 120), each built under the
+// edition unless a test says otherwise.
 import { bipedRecord, mount } from "./fixtures";
 import type { MechRecord } from "./mech";
+import { newVehicleRecord } from "./vehicle/vehicle";
+import type { VehicleMount, VehicleRecord } from "./vehicle/vehicle";
 
 export const MASTER_RULES_1998 = "master-rules-1998";
+
+/** The Vedette of the vehicle chapter's record sheet (printed p. 120): 50 tons, Cruising 5, an ICE 250 (25 t), control 2.5 t, structure 5.0 t, 6 tons of armor (96
+ * points, 20/18/18/20/20), an AC/5 with a ton of its rounds in the turret and a machine gun with its 200-round ton in the front. The turret is 10 percent of the AC/5,
+ * up to the half ton by the rule (1.0 t); the sheet's own 0.8 is a slip that leaves the design half a ton short, and is not followed here. */
+export function vedette(patch: Partial<VehicleRecord> = {}): VehicleRecord {
+  const mountOf = (id: string, equipmentId: string, location: string): VehicleMount => ({ id, equipmentId, name: equipmentId, location });
+  const base = newVehicleRecord({ id: "vedette-1998", editionId: MASTER_RULES_1998, motive: "tracked", tons: 50, cruise: 5, year: null, rulesLevel: "standard" });
+  return {
+    ...base,
+    name: { chassis: "Vedette", model: "Medium Tank" },
+    engine: { type: "ice" },
+    // An internal combustion engine gives no heat sinks, and the vehicle has none to feed (the sheet's Heat Sinks: 0).
+    heatSinks: { count: 0 },
+    turret: true,
+    armor: { type: "standard", tons: 6, points: { f: 20, l: 18, r: 18, b: 20, t: 20 } },
+    mounts: [
+      mountOf("ac5", "ac-5-is", "t"),
+      mountOf("ac5-ammo", "ammo-ac-5-is", "body"),
+      mountOf("mg", "machine-gun-is", "f"),
+      mountOf("mg-ammo", "ammo-machine-gun-is", "body"),
+    ],
+    ...patch,
+  };
+}
 
 /** The Wyvern WVE-5N of p. 114: 45 tons, a 180 standard engine, endo steel, twelve single heat sinks, 9.5 tons of armor, the LRM 10, large laser, SRM 6 and two
  * small lasers with their ammunition and two CASE. Every structure slot is placed, so the slot check sees the sheet. */
