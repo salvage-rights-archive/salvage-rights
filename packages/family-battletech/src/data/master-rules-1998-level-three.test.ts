@@ -43,7 +43,7 @@ describe("the 1998 ladder with Maximum Tech (1999)", () => {
     expect(ruleset().levels).toEqual(["standard", "experimental", "licensed-noncanon", "fan-made", "unlimited"]);
     expect(ruleset().levelLabels?.experimental).toBe("Level Three");
     expect(ruleset().levelText?.experimental).toEqual({
-      description: MASTER_RULES_REVISED_RULES.levelThree === undefined ? "" : "Adds the optional rules and equipment, for play beyond the tournament game.",
+      description: "Adds the optional rules and equipment, for play beyond the tournament game.",
       cite: { book: MAXIMUM, page: 6 },
     });
   });
@@ -54,7 +54,21 @@ describe("the 1998 ladder with Maximum Tech (1999)", () => {
     expect([levelThree().largeEngines.page, levelThree().options.armored.page, levelThree().options.handHeld.page]).toEqual([58, 62, 79]);
     const base = MASTER_RULES_REVISED_RULES.levelThree;
     if (base === undefined) throw new Error("Revised has no Level Three");
-    expect(repeatsBase(base, DIFF.levelThree?.rules ?? {})).toEqual([]);
+    // The rules are Revised's own, carried; every page, cite and rename aside, the two books' Level Three rules are one text.
+    expect(DIFF.levelThree?.rules).toBeUndefined();
+    const { book: renamed, ...carried } = levelThree();
+    const { book: revised, ...original } = base;
+    expect(renamed).toBe(MAXIMUM);
+    expect(revised).toBe(MAXIMUM_REVISED);
+    expect(carried).toEqual(original);
+    // What the declaration does patch (the two prices and the unpriced computer) differs from Revised, or it would be a repeat of the base book.
+    const costThree = MASTER_RULES_REVISED_RULES.cost.levelThree;
+    if (costThree === undefined) throw new Error("Revised has no Level Three costs");
+    expect(DIFF.levelThree?.cost).toBeDefined();
+    expect(repeatsBase(costThree, DIFF.levelThree?.cost ?? {})).toEqual([]);
+    const vehicleThree = MASTER_RULES_REVISED_RULES.vehicle?.levelThree;
+    if (vehicleThree === undefined) throw new Error("Revised has no Level Three vehicle rules");
+    expect(repeatsBase(vehicleThree, DIFF.levelThree?.vehicle ?? {})).toEqual([]);
   });
 
   it("carries the 1999 book's Level Three rows, each at Level Three and cited to it", () => {
