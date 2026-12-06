@@ -77,17 +77,23 @@ export const MASTER_RULES_1998: EditionDiff = {
       61: 59,
       62: 60,
       63: 61,
-      // The battle armor entries: Revised pp.64-71 are 1998 pp.61-67, with the last two sharing p.67 (audit A §1;
-      // Task 12 reads each entry's page again and records it).
-      64: 61,
-      65: 62,
+      // The infantry and battle armor chapter (read for this task, index 63-72): Revised's pp.61-62 are the 1998 book's pp.59-60 (the Infantry Units Table
+      // and the range and damage tables), Revised p.63 its tables of p.61, and Revised's suit entries pp.64-71 the 1998 book's pp.62-66. The entries whose
+      // 1998 page the map cannot give (it shares one page for several Revised pages) are the unit overlays below.
+      64: 62,
+      65: 63,
       66: 63,
-      67: 64,
-      68: 65,
-      69: 66,
-      70: 67,
-      71: 67,
+      67: 63,
+      68: 63,
+      69: 64,
+      70: 65,
+      71: 66,
+      // The anti-'Mech rules: the leg and swarm tables on p.67, the Swarm Hit Location Table on p.68 (read for this task).
       72: 67,
+      73: 68,
+      // The Infiltrator's four-shot limit: the Revised book's Rules Changes (p.161) drop it, and the 1998 book's own chapter of changes (pp.146-148) is a
+      // different chapter about another book, which says nothing of it. The note citing that page has no page here, so it goes with it.
+      161: "absent",
       76: 71,
       77: 71,
       82: 75,
@@ -177,6 +183,11 @@ export const MASTER_RULES_1998: EditionDiff = {
       "cargo-standard-clan": 125,
       "ammo-narc-capable-is": 133,
       "ammo-narc-capable-clan": 133,
+      // The suits whose entry starts on another page than the map gives their Revised page (read for this task): the Achileus on p.65, the Kanazuchi on
+      // p.64 and the Infiltrator on p.66. The map's own is an entry's first page, and an entry spanning two pages is cited at its first one.
+      "suit:achileus": 65,
+      "suit:kanazuchi": 64,
+      "suit:infiltrator-stealth": 66,
       // The data pages the BV1 system cites (plan Task 9 step 1; audit B; audit C §5).
       "bv1.MOVEMENT_HEAT": 47,
       "bv1.INERT_AMMO": 128,
@@ -213,13 +224,66 @@ export const MASTER_RULES_1998: EditionDiff = {
       "vehicle.checkPages.turret": 120,
       "vehicle.checkPages.type-vtol-turret": 120,
       "vehicle.heatSinkField.page": 120,
+      // The nine suits the Revised book adds have no price row in the 1998 book's Infantry Costs Table (p.137), so they have none here either.
+      "cost.units.suits.sylph": "absent",
+      "cost.units.suits.undine": "absent",
+      "cost.units.suits.cavalier": "absent",
+      "cost.units.suits.fa-shih": "absent",
+      "cost.units.suits.fenrir": "absent",
+      "cost.units.suits.gray-death-standard": "absent",
+      "cost.units.suits.infiltrator-mk-ii": "absent",
+      "cost.units.suits.raiden": "absent",
+      "cost.units.suits.purifier": "absent",
     },
   },
   equipment: { minus: [...MINUS] },
-  parts: { minus: ["engine:light", "armor:stealth", "protomech:standard", "protomech:biped"] },
+  // The 1998 book prints 11 battle armor entries where Revised prints 20: the Sylph, Undine, Cavalier, Fa Shih, Fenrir, Gray Death Standard, Infiltrator Mk. II,
+  // Raiden and Purifier are the later book's, and its text names the Raiden and the Gray Death Legion's standard suit as examples of the one standard suit it
+  // prints (audit-gaps Q13). An entry whose part the list drops goes with it (data/edition-diff.ts).
+  parts: {
+    minus: [
+      "engine:light",
+      "armor:stealth",
+      "protomech:standard",
+      "protomech:biped",
+      "suit:sylph",
+      "suit:undine",
+      "suit:cavalier",
+      "suit:fa-shih",
+      "suit:fenrir",
+      "suit:gray-death-standard",
+      "suit:infiltrator-mk-ii",
+      "suit:raiden",
+      "suit:purifier",
+    ],
+  },
   unitTypes: { minus: ["protomech"] },
-  // Task 10 builds the 'Mech and the OmniMech and Task 11 the vehicles; the infantry and battle armor come in Task 12.
-  notReady: ["infantry", "battlearmor"],
+  // The entries the 1998 book prints on another page than the map gives them, and the one note it words differently (read for this task, pp.59-68).
+  unitOverlays: {
+    // pp.65-66: the suit and its armor rules, where Revised prints them on p.67.
+    achileus: {
+      pages: [65, 66],
+      notes: [{ text: "Stealth armor adds 4 to the to-hit number at medium range and 7 at long range, 1 at short range; Beagle and Clan probes cannot find it. No SRM launcher.", page: 66 }],
+    },
+    // p.64, with its armor rules on p.65.
+    kanazuchi: { pages: [64, 65] },
+    // p.66, and the three notes of its entry there: the fourth, about the four-shot limit, is the Revised book's and has no page in this one.
+    "infiltrator-stealth": {
+      pages: [66],
+      notes: [
+        { text: "2 MP, no jump. Stealth armor adds 3 to the to-hit number at medium range and 6 at long range; Beagle and Clan probes cannot find it.", page: 66 },
+        { text: "The auto grenade launcher plays as a machine gun that does 1 point a hit; against unarmored infantry each hit does 1D6.", page: 66 },
+        { text: "No leg or swarm attack and no riding an OmniMech.", page: 66 },
+      ],
+    },
+    // p.63 names the Draconis Combine's Raiden and the Gray Death Legion's standard-issue power armor, where Revised's p.67 names the Raiden and the
+    // Cavalier (reading 9: both are played as this one standard suit, and the book prices and values one "Standard" row).
+    "standard-is": {
+      notes: [
+        { text: "One anti-'Mech weapon a trooper and no heavy SRM launcher. The Draconis Combine's Raiden and the Gray Death Legion's standard-issue power armor are named as examples.", page: 63 },
+      ],
+    },
+  },
   ruleset: { levels: ["standard", "licensed-noncanon", "fan-made", "unlimited"] },
   rules: {
     // The Inner Sphere table has no targeting computer row; the text says the computer is Clan only (audit A difference 9,
@@ -231,9 +295,9 @@ export const MASTER_RULES_1998: EditionDiff = {
     // Light engine is not in the book at all (audit C difference 1; `parts.minus` takes the part), and the book gives a vehicle no Maximum Tech engines.
     vehicle: { engines: ["ice", "standard", "xl", "xl-clan"] },
   },
-  // The 1998 book has no Maximum Tech Level Three, no ProtoMechs and no fixed infantry or suit entries. Its construction chapter has no Level Three vehicle material
-  // and no heavy Gauss rifle rule, and the infantry and battle armor entries arrive in Task 12; the Level Three material never does.
-  drop: ["levelThree", "protomech", "cost.levelThree", "cost.tables.protomech", "vehicle.levelThree", "vehicle.heavyGauss", "vehicle.engineShare.light", "units"],
+  // The 1998 book has no Maximum Tech Level Three, no ProtoMechs and no Maximum Tech platoons or special equipment for its infantry and battle armor. Its construction
+  // chapter has no Level Three vehicle material and no heavy Gauss rifle rule; the Level Three material never comes.
+  drop: ["levelThree", "protomech", "cost.levelThree", "cost.tables.protomech", "vehicle.levelThree", "vehicle.heavyGauss", "vehicle.engineShare.light", "units.levelThree"],
   // The Inner Sphere BV1 table has no targeting-computer row and its note A does not pair a C3 master (audit C differences 24
   // and 26): the C3 master is not a TAG stand-in under 1998.
   bv1: { tagMinus: ["c3-computer-master-is"] },

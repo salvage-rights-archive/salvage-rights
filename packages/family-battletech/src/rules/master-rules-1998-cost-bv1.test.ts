@@ -112,6 +112,8 @@ describe("price and BV1 under the 1998 book", () => {
     expect(bvLabel(EDITION, "mech")).toBe("BV1");
     expect(bvLabel(EDITION, "omnimech")).toBe("BV1");
     expect(bvLabel(EDITION, "vehicle")).toBe("BV1"); // Task 11 builds the vehicle's too
+    expect(bvLabel(EDITION, "infantry")).toBe("BV1"); // Task 12 builds infantry and battle armor
+    expect(bvLabel(EDITION, "battlearmor")).toBe("BV1");
     const offered = offeredEditions();
     expect(offered.map((edition) => edition.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised", "master-rules-1998"]);
     // The older editions follow their books' dates, newest first, as the picker shows them.

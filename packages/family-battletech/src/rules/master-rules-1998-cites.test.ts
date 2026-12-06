@@ -1,16 +1,22 @@
-// The cites sweep of a 'Mech and a vehicle under BattleTech Master Rules (1998): no figure, cost line, finding or Battle Value step names the Revised book or Maximum
-// Tech, and every printed page it names is a page of the 1998 book (plan 1998, tasks 10 and 11, and rule 2 of the plan's tests).
+// The cites sweep of a 'Mech, a vehicle, a platoon and a suit under BattleTech Master Rules (1998): no figure, cost line, finding or Battle Value step names the
+// Revised book or Maximum Tech, and every printed page it names is a page of the 1998 book (plan 1998, tasks 10-12, and rule 2 of the plan's tests).
 import { beforeAll, describe, expect, it } from "vitest";
-import { battleValue1 } from "./bv1";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 import { runChecks } from "./checks";
 import { unitCost } from "./cost";
-import { goshawk, vedette, wyvern } from "./master-rules-1998-fixtures";
+import { battleValue1 } from "./bv1";
+import { checkBa } from "./battlearmor/checks";
+import type { BaRecord } from "./battlearmor/record";
+import { checkInfantry } from "./infantry/checks";
+import type { InfantryRecord } from "./infantry/platoon";
+import { listedInfantryBv1, listedInfantryCost, listedSuitBv1, listedSuitCost, newListedBattleArmor, newListedInfantry } from "./listed-units";
+import { MASTER_RULES_1998, goshawk, vedette, wyvern } from "./master-rules-1998-fixtures";
 import type { MechRecord } from "./mech";
 import { vehicleBattleValue1 } from "./vehicle/bv1";
 import { checkVehicle } from "./vehicle/checks";
 import { vehicleCost } from "./vehicle/cost";
+import { listedUnits, rulesetOf } from "../data/rulesets";
 import type { VehicleRecord } from "./vehicle/vehicle";
 
 let catalog: Catalog;
@@ -56,6 +62,26 @@ function vehicleCitesOf(record: VehicleRecord): { text: string; books: string[];
   return { text, books, pages };
 }
 
+/** A platoon's or a suit's findings, cost and Battle Value as a reader sees them, with the books and pages they name (the 'Mech sweep's shape). */
+function listedCitesOf(record: InfantryRecord | BaRecord): { text: string; books: string[]; pages: number[] } {
+  const ruleset = rulesetOf(record.editionId);
+  const units = listedUnits(ruleset);
+  if (units === undefined || ruleset.rules === undefined) throw new Error("the edition lists no entries");
+  const platoon = "kind" in record;
+  const findings = platoon ? checkInfantry(record, catalog) : checkBa(record, catalog);
+  const cost = platoon ? listedInfantryCost(record, units, ruleset.rules.cost, catalog) : listedSuitCost(record, units, ruleset.rules.cost);
+  const bv = platoon ? listedInfantryBv1(record, units) : listedSuitBv1(record, units);
+  const text = JSON.stringify({ findings, cost, bv });
+  const books = [cost.cite.book, ...(cost.optionCite === undefined ? [] : [cost.optionCite.book]), ...bv.cites.map((cite) => cite.book)];
+  const pages = [
+    cost.cite.page,
+    ...(cost.optionCite === undefined ? [] : [cost.optionCite.page]),
+    ...bv.cites.map((cite) => cite.page),
+    ...pagesIn(text),
+  ];
+  return { text, books, pages };
+}
+
 describe("the 1998 cites", () => {
   for (const [name, record] of [
     ["the Wyvern", wyvern()],
@@ -82,6 +108,27 @@ describe("the 1998 cites", () => {
     expect(pages.length).toBeGreaterThan(0);
     for (const page of pages) expect(page, `page ${String(page)} of the Vedette`).toBeGreaterThanOrEqual(6);
     for (const page of pages) expect(page, `page ${String(page)} of the Vedette`).toBeLessThanOrEqual(148);
+  });
+
+  it("names the 1998 book alone for a foot rifle platoon and an Elemental Point, and only pages it prints", () => {
+    const units = listedUnits(rulesetOf(MASTER_RULES_1998));
+    if (units === undefined) throw new Error("the 1998 edition lists no entries");
+    const foot = units.platoons.entries.find((entry) => entry.id === "foot-rifle");
+    const elemental = units.suits.entries.find((entry) => entry.id === "elemental");
+    if (foot === undefined || elemental === undefined) throw new Error("the book has no foot rifle platoon or Elemental");
+    for (const [name, record] of [
+      ["a foot rifle platoon", newListedInfantry(MASTER_RULES_1998, foot, "inner-sphere", false)],
+      ["an Elemental Point", newListedBattleArmor(MASTER_RULES_1998, elemental, elemental.options.find((o) => o.id === "small-laser"))],
+    ] as const) {
+      const { text, books, pages } = listedCitesOf(record);
+      expect(text).not.toContain("Revised");
+      expect(text).not.toContain("Maximum Tech");
+      expect(text).toContain("BattleTech Master Rules");
+      for (const book of books) expect(book, `a cite of ${name}`).toBe("BattleTech Master Rules");
+      expect(pages.length).toBeGreaterThan(0);
+      for (const page of pages) expect(page, `page ${String(page)} of ${name}`).toBeGreaterThanOrEqual(6);
+      for (const page of pages) expect(page, `page ${String(page)} of ${name}`).toBeLessThanOrEqual(148);
+    }
   });
 
   it("cites the 1998 costs table and price list, and its own Battle Value pages", () => {
