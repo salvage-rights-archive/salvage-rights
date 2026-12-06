@@ -77,13 +77,13 @@ describe("one flag moves every reader", () => {
 describe("where a unit may be copied", () => {
   it("offers only the editions that build the unit's family", () => {
     const ids = (from: string, family: string) => copyTargets(from, family).map((e) => e.id);
-    // Master Rules (1998) builds the 'Mech and the OmniMech too (plan 1998, task 10), and no vehicle yet (task 11).
+    // Master Rules (1998) builds the 'Mech and the OmniMech too (plan 1998, task 10) and the vehicle too (task 11).
     expect(ids(TW, "mech")).toEqual(["bcr-tm", MR, "master-rules-1998"]);
     expect(ids(TW, "omnimech")).toEqual(["bcr-tm", MR, "master-rules-1998"]);
     expect(ids(MR, "mech")).toEqual([TW, "bcr-tm", "master-rules-1998"]);
     expect(ids("master-rules-1998", "mech")).toEqual([TW, "bcr-tm", MR]);
-    expect(ids(TW, "vehicle")).toEqual(["bcr-tm", MR]);
-    expect(ids(MR, "vehicle")).toEqual([TW, "bcr-tm"]);
+    expect(ids(TW, "vehicle")).toEqual(["bcr-tm", MR, "master-rules-1998"]);
+    expect(ids(MR, "vehicle")).toEqual([TW, "bcr-tm", "master-rules-1998"]);
   });
 });
 
