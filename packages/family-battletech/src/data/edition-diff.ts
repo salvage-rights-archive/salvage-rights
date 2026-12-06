@@ -2,6 +2,7 @@
 // differ; every figure it shares is read from the base and every cite is mapped to the page of its own book. Pure functions over plain data: nothing here reads the catalog or a ruleset at run time.
 import type { RulesLevel } from "./chassis";
 import type { EditionRules } from "./master-rules";
+import type { PlatoonEntry, SuitEntry } from "./master-rules-units";
 import type { ListedBy, Ruleset } from "./rulesets";
 
 export type DeepPartial<T> = { [K in keyof T]?: NonNullable<T[K]> extends readonly unknown[] ? T[K] : NonNullable<T[K]> extends object ? DeepPartial<NonNullable<T[K]>> : T[K] };
@@ -40,6 +41,9 @@ export interface EditionDiff {
   /** The ruleset's own fields that differ (its ladder). */
   ruleset?: { levels?: readonly RulesLevel[] };
   rules?: DeepPartial<EditionRules>;
+  /** The fixed infantry and battle armor entries this edition prints on another page than the map gives them, by entry id, each holding only what differs.
+   * Merged after the pages are mapped, so an entry's pages here are the pages of this edition's book. */
+  unitOverlays?: Readonly<Record<string, Partial<SuitEntry | PlatoonEntry>>>;
   /** Dotted paths of base subtrees this edition does not have ("levelThree", "protomech", "cost.levelThree"). */
   drop?: readonly string[];
   bv1?: { tagMinus?: readonly string[] };
@@ -172,6 +176,36 @@ function merge(target: Plain, patch: Plain): void {
   }
 }
 
+/** The fixed entries (units) an edition lists: each is a part of the edition's list (`suit:id`, `platoon:id`), so an entry whose part `parts.minus` takes
+ * out is not in this edition's book. */
+function dropUnitEntries(root: Plain, minus: readonly string[]): void {
+  const units = root.units;
+  if (!isPlain(units) || minus.length === 0) return;
+  const gone = new Set(minus);
+  for (const [list, prefix] of [["suits", "suit:"], ["platoons", "platoon:"]] as const) {
+    const block = units[list];
+    if (!isPlain(block) || !Array.isArray(block.entries)) continue;
+    block.entries = block.entries.filter((entry: unknown) => !(isPlain(entry) && typeof entry.id === "string" && gone.has(`${prefix}${entry.id}`)));
+  }
+}
+
+/** `diff.unitOverlays` merged into the entries it names (the pages and notes this edition's book prints differently). Throws on an entry the edition has none of. */
+function applyUnitOverlays(root: Plain, overlays: Readonly<Record<string, Partial<SuitEntry | PlatoonEntry>>> | undefined): void {
+  if (overlays === undefined) return;
+  const units = root.units;
+  if (!isPlain(units)) throw new Error("unitOverlays: the edition lists no fixed entries (units) to overlay");
+  const entries: Plain[] = [];
+  for (const list of ["suits", "platoons"]) {
+    const block = units[list];
+    if (isPlain(block) && Array.isArray(block.entries)) entries.push(...block.entries.filter(isPlain));
+  }
+  for (const [id, patch] of Object.entries(overlays)) {
+    const entry = entries.find((candidate) => candidate.id === id);
+    if (entry === undefined) throw new Error(`unitOverlays: no entry "${id}" in ${String(root.book)}`);
+    merge(entry, patch as Plain);
+  }
+}
+
 /** The edition's rules from the base's: `diff.drop` taken out, every page field mapped (a number under a key `page`, `*Page`, `pages`, `*Pages` or `tables`, and the `{ book, page }` of the base book), `byPath` applied
  * ("absent" removes the key or the array item), then `diff.rules` deep-merged (arrays replace). `book` and `name` come from the diff. Throws on a page with no map entry, a `byPath` or `drop` that resolves to nothing,
  * and a remaining subtree of another book (Maximum Tech's `levelThree`). */
@@ -201,6 +235,8 @@ export function deriveRules(base: EditionRules, diff: EditionDiff): EditionRules
   // before the walk maps every page key.
   if (diff.rules !== undefined) merge(root, diff.rules as Plain);
   walkValue(root, "", { diff, baseBook: base.book, settled });
+  dropUnitEntries(root, diff.parts?.minus ?? []);
+  applyUnitOverlays(root, diff.unitOverlays);
   root.book = diff.book;
   root.name = diff.name;
   return root as unknown as EditionRules;

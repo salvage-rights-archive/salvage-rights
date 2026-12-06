@@ -161,8 +161,9 @@ describe("labels and the offer", () => {
     expect(copyTargets(MR98, "vehicle").map((e) => e.id)).toContain(MR);
   });
 
-  it("leaves the other three families as they are", () => {
-    expect(bvLabel(MR98, "infantry")).toBe("BV2");
-    expect(bvLabel(MR98, "battlearmor")).toBe("BV2");
+  it("leaves the other two families as they are", () => {
+    // Infantry and battle armor come to the edition in Task 12, with its own Battle Value: until then they are the TechManual's figure, BV2.
+    expect(bvLabel(MR98, "infantry")).toBe("BV1");
+    expect(bvLabel(MR98, "battlearmor")).toBe("BV1");
   });
 });

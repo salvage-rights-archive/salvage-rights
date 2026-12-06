@@ -10,8 +10,8 @@ describe("bvLabel", () => {
     const built = ALL_EDITIONS.filter((e) => e.battleValue !== undefined).map((e) => [e.id, e.battleValue]);
     expect(built).toEqual([
       ["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"]],
-      // The 1998 book's own system, built for the three families whose rules it has so far (plan 1998, tasks 10 and 11).
-      ["master-rules-1998", ["mech", "omnimech", "vehicle"]],
+      // The 1998 book's own system, built for every family the tool builds under the edition (plan 1998, tasks 10-12).
+      ["master-rules-1998", ["mech", "omnimech", "vehicle", "infantry", "battlearmor"]],
     ]);
     for (const edition of ALL_EDITIONS) {
       for (const unit of edition.unitTypes) expect(bvLabel(edition.id, unit.id), `${edition.id} ${unit.id}`).toBe(edition.battleValue?.includes(unit.id) ? "BV1" : "BV2");
@@ -72,7 +72,7 @@ describe("the Master Rules, Revised edition", () => {
     expect(offeredEditions().map((e) => e.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised", "master-rules-1998"]);
     expect(LEGACY_EDITIONS.map((e) => [e.id, e.unitTypes.filter((u) => u.ready).map((u) => u.id)])).toEqual([
       ["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"]],
-      ["master-rules-1998", ["mech", "omnimech", "vehicle"]],
+      ["master-rules-1998", ["mech", "omnimech", "vehicle", "infantry", "battlearmor"]],
     ]);
     // The older editions follow the newer by their books' dates, newest first, not by the order of the list.
     const dates = offeredEditions().slice(2).map((e) => BOOKS[e.books[0]?.title ?? ""]?.printed ?? "");
