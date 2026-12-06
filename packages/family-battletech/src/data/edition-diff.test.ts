@@ -128,6 +128,31 @@ describe("an edition declared against another", () => {
       expect(out.vehicle?.motives).toEqual(MASTER_RULES_REVISED_RULES.vehicle?.motives);
       expect(out.cost.unpriced).toEqual(["x"]);
     });
+    it("takes out a fixed entry whose part the edition's list drops (plan 1998, task 12)", () => {
+      const out = deriveRules(MASTER_RULES_REVISED_RULES, diff({ drop: NO_SUBTREE_OF_ANOTHER_BOOK, parts: { minus: ["suit:sylph", "platoon:foot-rifle"] } }));
+      const suits = out.units?.suits.entries.map((entry) => entry.id) ?? [];
+      expect(suits).not.toContain("sylph");
+      expect(suits).toContain("gnome");
+      expect(suits).toHaveLength((MASTER_RULES_REVISED_RULES.units?.suits.entries.length ?? 0) - 1);
+      expect(out.units?.platoons.entries.map((entry) => entry.id)).not.toContain("foot-rifle");
+      expect(out.units?.platoons.entries).toHaveLength((MASTER_RULES_REVISED_RULES.units?.platoons.entries.length ?? 0) - 1);
+      // A part of the list that is no entry is no entry's business.
+      expect(deriveRules(MASTER_RULES_REVISED_RULES, diff({ drop: NO_SUBTREE_OF_ANOTHER_BOOK, parts: { minus: ["engine:light"] } })).units?.suits.entries).toHaveLength(MASTER_RULES_REVISED_RULES.units?.suits.entries.length ?? 0);
+    });
+    it("merges a unit overlay after the pages are mapped, so its own pages are the edition's", () => {
+      const out = deriveRules(MASTER_RULES_REVISED_RULES, diff({ drop: NO_SUBTREE_OF_ANOTHER_BOOK, unitOverlays: { gnome: { pages: [62], armor: 15 } } }));
+      const gnome = out.units?.suits.entries.find((entry) => entry.id === "gnome");
+      expect(gnome?.pages).toEqual([62]);
+      expect(gnome?.armor).toBe(15);
+      // Every other field of the entry stays as the base has it, and the other entries are untouched.
+      expect([gnome?.name, gnome?.techBase]).toEqual(["Gnome", "clan"]);
+      expect(out.units?.suits.entries.find((entry) => entry.id === "salamander")?.pages.every((page) => page > 7000)).toBe(true);
+    });
+    it("an overlay for an entry the edition has none of throws, naming it", () => {
+      expect(() => deriveRules(MASTER_RULES_REVISED_RULES, diff({ drop: NO_SUBTREE_OF_ANOTHER_BOOK, unitOverlays: { "no-such-suit": { armor: 1 } } }))).toThrow(/no-such-suit/);
+      // An entry this edition's own list drops is one it has none of either.
+      expect(() => deriveRules(MASTER_RULES_REVISED_RULES, diff({ drop: NO_SUBTREE_OF_ANOTHER_BOOK, parts: { minus: ["suit:sylph"] }, unitOverlays: { sylph: { armor: 1 } } }))).toThrow(/sylph/);
+    });
     it("sets book and name from the diff", () => {
       const out = deriveRules(MASTER_RULES_REVISED_RULES, diff({ drop: NO_SUBTREE_OF_ANOTHER_BOOK }));
       expect([out.book, out.name]).toEqual([BOOK, "Fixture"]);

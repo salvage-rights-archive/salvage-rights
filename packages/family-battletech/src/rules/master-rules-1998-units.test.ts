@@ -16,7 +16,7 @@ import { copyTargets } from "./copy-edition";
 import { checkInfantry } from "./infantry/checks";
 import { infantryBv, infantryCost } from "./infantry/platoon";
 import type { InfantryRecord } from "./infantry/platoon";
-import { listedInfantryBv1, listedSuitBv1, newListedBattleArmor, newListedInfantry, platoonEntriesOffered, platoonEntryOf, platoonMoveText, suitEntryOf } from "./listed-units";
+import { listedInfantryBv1, listedPages, listedSuitBv1, newListedBattleArmor, newListedInfantry, platoonEntriesOffered, platoonEntryOf, platoonMoveText, suitEntryOf } from "./listed-units";
 import { MASTER_RULES_1998 } from "./master-rules-1998-fixtures";
 
 const EDITION = MASTER_RULES_1998;
@@ -79,6 +79,10 @@ describe("the platoons the 1998 book prints (p. 137, p. 142)", () => {
       { book: BOOK, page: 142 },
       { book: BOOK, page: 144 },
     ]);
+  });
+
+  it("gives the screens the book's own Battle Value page, 142, not Revised's 155", () => {
+    expect(listedPages(rulesetOf(EDITION))).toMatchObject({ cost: 137, bv: 142, antiMech: [67, 68] });
   });
 
   it("records a jump platoon's jump MP, and the book's foot figure of 1", () => {
