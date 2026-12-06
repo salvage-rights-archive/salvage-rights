@@ -25,6 +25,7 @@ import {
   isArtemisAmmo,
   BV1_LEVEL_THREE,
   BV1_PAGES,
+  bv1LevelThreeBook,
 } from "../../data/bv1";
 import { rulesetOf } from "../../data/rulesets";
 import { artemisAmmoBv, atLevelThree, levelThreeNote, movementModifier, skillMultiplier1, specialAmmoBv, speedFactor1 } from "../bv1";
@@ -68,6 +69,8 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
   // The edition's own book for every cite the figure carries, and no figure for an item its book dropped (plan 1998, task 10).
   const book = bv1Book(record.editionId);
   const page = (basePage: number, key?: string) => book.page(basePage, key) ?? basePage;
+  // The Level Three book as this edition names it (Maximum Tech, 1999 under the 1998 edition).
+  const threeBook = bv1LevelThreeBook(record.editionId);
   const WHY_NONE = `the tables of ${book.book} (pp. ${String(page(BV1_PAGES.tables))}-${String(page(158))}) print no BV1 figure for it`;
 
   // ---- Movement (pp. 33, 59, 153-154) ------------------------------------------------------------------------------------------
@@ -118,11 +121,11 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
     // Below Level Three these are items the book's tables print no rule for: they count nothing, and the level check names each (the unit is valued as the book's unit tables value it).
     const threeStem = stem === L3.crew.stem || stem === L3.mastMount.stem || stem === L3.jumpStem || stem === L3.hq.stem || stem === L3.uplink.stem || Object.hasOwn(L3.baseDefensive, stem) || Object.hasOwn(L3.bridge, stem) || Object.hasOwn(L3.typeModifier, stem) || L3.noEffect.includes(stem) || Object.hasOwn(L3.counted, stem);
     if (!levelThree && threeStem) {
-      noBv.push(`${named(mount, row)} (counts nothing below Level Three, where Maximum Tech's rule for it applies: ${BV1_LEVEL_THREE.book} p. ${String(L3.page)})`);
+      noBv.push(`${named(mount, row)} (counts nothing below Level Three, where Maximum Tech's rule for it applies: ${threeBook} p. ${String(L3.page)})`);
       continue;
     }
     if (levelThree) {
-      const cite = `${BV1_LEVEL_THREE.book} p. ${String(L3.page)}`;
+      const cite = `${threeBook} p. ${String(L3.page)}`;
       if (threeStem) pagesUsed.add(L3.page);
       if (stem === L3.crew.stem) {
         baseWeaponAdd += L3.crew.baseWeapon;
@@ -146,7 +149,7 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
       }
       if (stem === L3.jumpStem) continue; // its jump MP is in the speed factor
       if (stem === L3.uplink.stem) {
-        noBv.push(`${named(mount, row)} (no BV of its own; its side adds ${String(L3.uplink.side)}, once for the side, not in this figure, ${BV1_LEVEL_THREE.book} p. ${String(BV1_LEVEL_THREE.pages.mech)})`);
+        noBv.push(`${named(mount, row)} (no BV of its own; its side adds ${String(L3.uplink.side)}, once for the side, not in this figure, ${threeBook} p. ${String(BV1_LEVEL_THREE.pages.mech)})`);
         continue;
       }
       if (stem === L3.hq.stem) {
@@ -155,11 +158,11 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
         continue;
       }
       if (Object.hasOwn(L3.counted, stem)) {
-        noBv.push(`${named(mount, row)} (no BV of its own; counted in the ${L3.counted[stem]?.in ?? ""}, ${BV1_LEVEL_THREE.book} p. ${String(L3.counted[stem]?.page ?? 0)})`);
+        noBv.push(`${named(mount, row)} (no BV of its own; counted in the ${L3.counted[stem]?.in ?? ""}, ${threeBook} p. ${String(L3.counted[stem]?.page ?? 0)})`);
         continue;
       }
       if (L3.noEffect.includes(stem)) {
-        noBv.push(`${named(mount, row)} (no significant effect on Battle Value: ${BV1_LEVEL_THREE.book} p. ${String(BV1_LEVEL_THREE.pages.general)} gives it no figure)`);
+        noBv.push(`${named(mount, row)} (no significant effect on Battle Value: ${threeBook} p. ${String(BV1_LEVEL_THREE.pages.general)} gives it no figure)`);
         continue;
       }
     }
@@ -236,10 +239,10 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
     { label: "Armor factor", value: tidy(armor), note: `${String(assignedArmor(record))} x ${String(VEHICLE_DEFENSIVE.armorFactor)}` },
     { label: "Half the structure points", value: tidy(structure), note: `${String(structurePoints(record) * armorLocations(record).length)} / 2` },
     { label: "Defensive equipment", value: tidy(defensiveEquipment) },
-    ...(baseDefensiveAdd > 0 ? [{ label: "Level Three additions to the base rating", value: baseDefensiveAdd, note: `${BV1_LEVEL_THREE.book} p. ${String(L3.page)}` }] : []),
-    { label: "Vehicle type modifier", value: typeModifier, note: typeModifierAdd > 0 ? `${String(tidy(modifier ?? 1))} and ${String(typeModifierAdd)} for its motive equipment, ${BV1_LEVEL_THREE.book} p. ${String(L3.page)}` : undefined },
+    ...(baseDefensiveAdd > 0 ? [{ label: "Level Three additions to the base rating", value: baseDefensiveAdd, note: `${threeBook} p. ${String(L3.page)}` }] : []),
+    { label: "Vehicle type modifier", value: typeModifier, note: typeModifierAdd > 0 ? `${String(tidy(modifier ?? 1))} and ${String(typeModifierAdd)} for its motive equipment, ${threeBook} p. ${String(L3.page)}` : undefined },
     { label: "Defensive movement factor", value: factor, note: `${move.boosted === undefined ? "" : "boosted "}flank ${String(flank)} MP, Target Movement Modifier +${String(targetModifier)}${vtol ? ` (a VTOL's, with the jumping bonus, p. ${String(page(VEHICLE_VTOL.page))})` : ""}` },
-    ...(bridgeAdd > 0 ? [{ label: "Bridge, after the factors", value: bridgeAdd, note: `${BV1_LEVEL_THREE.book} p. ${String(L3.page)}` }] : []),
+    ...(bridgeAdd > 0 ? [{ label: "Bridge, after the factors", value: bridgeAdd, note: `${threeBook} p. ${String(L3.page)}` }] : []),
     { label: "Defensive Battle Rating", value: tidy(defensive) },
   );
 
@@ -274,7 +277,7 @@ export function vehicleBattleValue1(record: VehicleRecord, catalog: Catalog, pil
   const levelTwo = levelThree && record.editionId !== undefined ? vehicleBattleValue1({ ...record, rulesLevel: rulesetOf(record.editionId).levels[0] ?? "standard" }, catalog, pilot).total : total;
   return {
     total,
-    ...(levelTwo === total ? {} : { levelThreeNote: levelThreeNote(levelTwo, pagesUsed) }),
+    ...(levelTwo === total ? {} : { levelThreeNote: levelThreeNote(levelTwo, pagesUsed, threeBook) }),
     defensive: tidy(defensive),
     offensive: tidy(offensive),
     skillMultiplier: multiplier,

@@ -47,9 +47,9 @@ async function start(page: Page, name: string, type: string, fill: (form: Return
   return `${url.pathname.replace(/^\/salvage-rights/, "")}${url.search}`;
 }
 
-/** The edition's own four levels, in its own words: the book's Level Two and the three our walk reaches. */
+/** The edition's own levels, in its own words: the book's Level Two, Maximum Tech (1999)'s Level Three, and the three our walk reaches. */
 async function expectLevels(page: Page) {
-  await expect(page.getByLabel("Rules level").locator("option")).toHaveText(["Level Two", "Licensed non-canon", "Fan-made", "Unlimited"]);
+  await expect(page.getByLabel("Rules level").locator("option")).toHaveText(["Level Two", "Level Three", "Licensed non-canon", "Fan-made", "Unlimited"]);
 }
 
 test("build a 'Mech under Master Rules (1998), see its pages and levels, and copy it to Revised and back", async ({ page }, testInfo) => {
@@ -123,6 +123,10 @@ test("build a tank, a foot rifle platoon and an Elemental Point under the editio
   // The book's foot rifle platoon as the 1998 printing gives it: 600,000 C-bills on p. 137 and 23 Battle Value on p. 142.
   await expect(platoon).toContainText("Cost 600,000 C-bills (p. 137)");
   await expect(platoon).toContainText("BV1 23 (p. 142)");
+  // A Clan platoon's unscaled figure is the 1998 book's rule, on its own p. 143 (Revised's p. 156 is not its page).
+  await page.getByLabel("Tech base").selectOption({ label: "Clan" });
+  await expect(platoon).toContainText("our reading of p. 143");
+  await expect(platoon).not.toContainText("p. 156");
   await page.screenshot({ path: testInfo.outputPath("1998-platoon-editor-1280.png"), fullPage: true });
 
   await start(page, "1998 Point", "Battle armor", async (form) => {
@@ -135,6 +139,39 @@ test("build a tank, a foot rifle platoon and an Elemental Point under the editio
   const suit = page.getByRole("region", { name: "Suit figures" });
   await expect(suit).toContainText("3,500,000 C-bills");
   await page.screenshot({ path: testInfo.outputPath("1998-elemental-editor-1280.png"), fullPage: true });
+});
+
+test("build a Level Three 'Mech with the 1999 book's targeting computer, unpriced on its price list", async ({ page }) => {
+  test.setTimeout(180_000);
+  const form = await pickEdition(page);
+  await form.getByLabel("Name").fill("1998 Computer");
+  await form.getByLabel("Tonnage").selectOption("50");
+  // Maximum Tech (1999) is the edition's Level Three book, in the 1998 screen's own level list.
+  await form.getByLabel("Rules level").selectOption("experimental");
+  await form.getByRole("button", { name: "Start building" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "1998 Computer" })).toBeVisible();
+  await expect(page.getByLabel("Rules level")).toHaveValue("experimental");
+
+  await page.getByRole("button", { name: "Add equipment" }).click();
+  const dialog = page.getByRole("dialog");
+  await dialog.getByLabel("Search by name").fill("Medium Laser");
+  await dialog.getByRole("button", { name: /^Medium Laser/ }).first().click();
+  await expect(page.locator(".bt-tray").getByRole("button", { name: "Actions for Medium Laser" })).toBeVisible();
+  // The picker closes once an item is added; the computer is a second visit. It is Level Three's, so it is on offer at the level chosen.
+  await page.keyboard.press("Escape");
+  await page.getByRole("button", { name: "Add equipment" }).click();
+  await dialog.getByLabel("Search by name").fill("Targeting Computer");
+  await dialog.getByRole("button", { name: /^Targeting Computer/ }).first().click();
+  await expect(page.locator(".bt-tray").getByRole("button", { name: "Actions for Targeting Computer" })).toBeVisible();
+  await page.keyboard.press("Escape");
+
+  // The cost is the 1998 book's elsewhere; the computer is the one thing that book prices nothing of, on the 1999 list.
+  const calc = page.getByRole("region", { name: "BV1 (Battle Value 1) and cost" });
+  await expect(calc).toContainText("Incomplete: 1 item has no price");
+  await calc.getByText("items with no price").click();
+  await expect(calc).toContainText("Maximum Tech, p. 87");
+  const findings = page.getByRole("region", { name: "Rules check" });
+  await expect(findings).not.toContainText("Revised");
 });
 
 test("the edition's home, editor and sheet have no axe violations in either theme and do not scroll sideways at 320 px", async ({ page }, testInfo) => {

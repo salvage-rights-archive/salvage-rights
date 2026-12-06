@@ -363,6 +363,10 @@ export const BV1_LEVEL_THREE_ROWS: readonly Bv1Row[] = [
   ["streak-lrm-5-clan", 87, 11, 17], ["streak-lrm-10-clan", 173, 22, 35], ["streak-lrm-15-clan", 260, 32, 52], ["streak-lrm-20-clan", 346, 43, 69], ["angel-ecm-clan", 100],
 ];
 
+/** The Level Three book as the edition names it: Maximum Tech (1999) under the 1998 edition, Maximum Tech, Revised otherwise. Its pages are the
+ * ones declared above (`BV1_LEVEL_THREE.pages`): the audit found the 1999 printing numbers them alike. */
+export const bv1LevelThreeBook = (editionId: string | undefined): string => rulesetOf(editionId).rules?.levelThree?.book ?? BV1_LEVEL_THREE.book;
+
 /** A catalog row's table entry. */
 export interface Bv1Entry {
   bv: number;

@@ -32,6 +32,7 @@ import {
   bv1AmmoEntry,
   bv1Book,
   bv1Entry,
+  bv1LevelThreeBook,
   launcherOfOneShot,
 } from "../data/bv1";
 import { atLevelThree as atLevelThreeOf, rulesetOf } from "../data/rulesets";
@@ -90,10 +91,10 @@ export function atLevelThree(record: { editionId: string; rulesLevel?: RulesLeve
 
 /** The note beside a Level Three figure that a Level Three rule changes: what the unit comes to at Level Two, which is what Maximum Tech's unit tables print for a unit already published (p. 6: the tables list "the battle values of all previously
  * published 'Mechs and vehicles", and the worked examples show them reached by the Level Two method), and the pages of the rules that move this figure. Our words. */
-export function levelThreeNote(levelTwo: number, pages: Iterable<number>): string {
+export function levelThreeNote(levelTwo: number, pages: Iterable<number>, book: string = BV1_LEVEL_THREE.book): string {
   const listed = [...new Set(pages)].sort((a, b) => a - b);
   const where = listed.length === 0 ? "" : `; the rules that change this figure are on ${listed.length === 1 ? "p." : "pp."} ${listed.join(", ")}`;
-  return `At Level Two this unit is ${levelTwo.toLocaleString("en-US")}. The book's unit tables leave Level Three adjustments out, so the figure printed for a published unit is the Level Two one (${BV1_LEVEL_THREE.book}, p. ${String(BV1_LEVEL_THREE.pages.levels)}${where}).`;
+  return `At Level Two this unit is ${levelTwo.toLocaleString("en-US")}. The book's unit tables leave Level Three adjustments out, so the figure printed for a published unit is the Level Two one (${book}, p. ${String(BV1_LEVEL_THREE.pages.levels)}${where}).`;
 }
 
 /** The Jumping MP a jump pack gives (Maximum Tech p. 81): its weight over the weight of a jet for the 'Mech's class, never more than the Walking MP. Zero below Level Three, where the item has no rule. Shown on the sheet; the Battle Value adds it x 5 to the final figure (p. 92), not as jets. */
@@ -163,6 +164,8 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   const clan = record.techBase === "clan";
   const stealth = chassis.armorType === "stealth";
   const levelThree = atLevelThree(record);
+  // The Level Three book as this edition names it (Maximum Tech, 1999 under the 1998 edition), so no note names the Revised companion.
+  const threeBook = bv1LevelThreeBook(record.editionId);
   let specialAmmoUsed = false;
   /** Whether the unit carries one of the Level Three items, at a level that has its rule. */
   const hasThree = (ids: string[]) => levelThree && has(ids);
@@ -371,7 +374,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     const semi = items.find((i) => i.row.kind === "ammunition" && BV1_LEVEL_THREE.ammo.rounds.some((r) => r.tag === true && r.stem === stemOf(i.row.id).replace(/-half$/, "")));
     if (semi !== undefined) {
       const withTag = battleValue1(record, catalog, pilot, { assumeTag: true }).total;
-      zeroByRule.push({ mountId: semi.mount.id, name: semi.mount.name, why: `counted at 1 here; it counts ${String(BV1_LEVEL_THREE.ammo.rounds.find((r) => r.tag === true)?.factor ?? 6)} with a TAG-equipped unit on the same side, which makes this unit's Battle Value ${String(withTag)} (${BV1_LEVEL_THREE.book} p. ${String(BV1_LEVEL_THREE.ammo.page)})` });
+      zeroByRule.push({ mountId: semi.mount.id, name: semi.mount.name, why: `counted at 1 here; it counts ${String(BV1_LEVEL_THREE.ammo.rounds.find((r) => r.tag === true)?.factor ?? 6)} with a TAG-equipped unit on the same side, which makes this unit's Battle Value ${String(withTag)} (${threeBook} p. ${String(BV1_LEVEL_THREE.ammo.page)})` });
     }
   }
 
@@ -396,10 +399,10 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
     else if (book.tagIds.includes(row.id)) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own; with Arrow IV and homing missiles it adds ${String(TAG_ARROW.points)} to the final BV (p. ${String(page(TAG_ARROW.page))})` });
     else if (levelThree && (stem === L3.jumpPack.stem || stem === L3.handHeld.stem)) continue; // valued on the final figure, below
     // The uplink and the command console add to the side, not the unit (pp. 91, 93): a note beside the figure, as the TAG and Arrow IV note is, never a part of it.
-    else if (stem === L3.sideBonus.uplinkStem) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own; its side adds ${String(L3.sideBonus.uplink)}, once for the side, not in this figure (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.mech)})` });
-    else if (stem === L3.sideBonus.consoleStem) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `its side adds ${String(L3.sideBonus.commandConsole)}, not in this figure, and an uplink's does not stack with it on a mobile HQ (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.mech)}); its own ${String(L3.cockpits.commandConsole)} is in the defensive figure` });
-    else if (levelThree && own(L3.counted, stem)) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own; counted in the ${L3.counted[stem]?.in ?? ""} (${BV1_LEVEL_THREE.book} p. ${String(L3.counted[stem]?.page ?? 0)})` });
-    else if (L3.noRule.includes(stem)) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no significant effect on Battle Value (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.general)})` });
+    else if (stem === L3.sideBonus.uplinkStem) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own; its side adds ${String(L3.sideBonus.uplink)}, once for the side, not in this figure (${threeBook} p. ${String(L3.pages.mech)})` });
+    else if (stem === L3.sideBonus.consoleStem) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `its side adds ${String(L3.sideBonus.commandConsole)}, not in this figure, and an uplink's does not stack with it on a mobile HQ (${threeBook} p. ${String(L3.pages.mech)}); its own ${String(L3.cockpits.commandConsole)} is in the defensive figure` });
+    else if (levelThree && own(L3.counted, stem)) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no BV of its own; counted in the ${L3.counted[stem]?.in ?? ""} (${threeBook} p. ${String(L3.counted[stem]?.page ?? 0)})` });
+    else if (L3.noRule.includes(stem)) zeroByRule.push({ mountId: mount.id, name: mount.name, why: `no significant effect on Battle Value (${threeBook} p. ${String(L3.pages.general)})` });
     else {
       const entry = bv1Entry(row.id, record.editionId);
       if (entry) equipment += entry.bv;
@@ -435,7 +438,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   for (const pack of items.filter((i) => levelThree && stemOf(i.row.id) === L3.jumpPack.stem)) {
     const perJet = L3.jumpPack.tonsPerJet.find((band) => record.tons <= band.upTo)?.tons ?? 2;
     const packMp = Math.min(Math.floor((pack.tons ?? 0) / perJet + 1e-9), walk);
-    additions.push({ label: `Jump pack: ${String(packMp)} MP x ${String(L3.jumpPack.perMp)} (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.mechMore)})`, points: packMp * L3.jumpPack.perMp });
+    additions.push({ label: `Jump pack: ${String(packMp)} MP x ${String(L3.jumpPack.perMp)} (${threeBook} p. ${String(L3.pages.mechMore)})`, points: packMp * L3.jumpPack.perMp });
   }
   // A hand-held weapon: the BV of the weapons and ammunition it holds plus the armor it mounts times 2, added straight onto the final BV (Maximum Tech p. 92).
   for (const host of record.mounts.filter((m) => levelThree && m.equipmentId !== null && stemOf(m.equipmentId) === L3.handHeld.stem)) {
@@ -455,7 +458,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
       }
     }
     points += (host.amount ?? 0) * DEFENSIVE.armorFactor;
-    additions.push({ label: `Hand-held weapon: what it holds and its armor times ${String(DEFENSIVE.armorFactor)} (${BV1_LEVEL_THREE.book} p. ${String(L3.pages.mechMore)})`, points });
+    additions.push({ label: `Hand-held weapon: what it holds and its armor times ${String(DEFENSIVE.armorFactor)} (${threeBook} p. ${String(L3.pages.mechMore)})`, points });
   }
   const sum = defensiveRating + offensiveRating + additions.reduce((s, a) => s + a.points, 0);
   const baseBv = roundHalfUp(sum);
@@ -482,7 +485,7 @@ export function battleValue1(record: MechRecord, catalog: Catalog, pilot: PilotS
   const levelTwo = levelThree && options.levelTwo !== true ? battleValue1({ ...record, rulesLevel: rulesetOf(record.editionId).levels[0] ?? "standard" }, catalog, pilot, { levelTwo: true }).total : total;
   return {
     total,
-    ...(levelTwo === total ? {} : { levelThreeNote: levelThreeNote(levelTwo, pagesUsed), levelTwoTotal: levelTwo }),
+    ...(levelTwo === total ? {} : { levelThreeNote: levelThreeNote(levelTwo, pagesUsed, threeBook), levelTwoTotal: levelTwo }),
     baseBv,
     pilot,
     skillMultiplier: multiplier,

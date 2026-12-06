@@ -42,9 +42,13 @@ describe("the 1998 edition as Revised with differences", () => {
   it("drops the 42 rows the 1998 tables do not print", () => {
     const equipment = rulesetOf(EDITION).equipment;
     if (equipment === undefined) throw new Error("the 1998 edition keeps no list");
-    const baseCount = [...(MASTER_RULES_REVISED.equipment ?? new Map()).values()].filter((entry) => entry.book === MASTER_RULES_REVISED_RULES.book).length;
-    expect(equipment.size).toBe(baseCount - 42);
-    for (const id of MASTER_RULES_1998_DIFF.equipment?.minus ?? []) expect(equipment.has(id), id).toBe(false);
+    const baseRow = [...(MASTER_RULES_REVISED.equipment ?? new Map()).values()].filter((entry) => entry.book === MASTER_RULES_REVISED_RULES.book);
+    // Its Level Two rows are the Master Rules book's own, 42 fewer; its Level Three rows are Maximum Tech (1999)'s (task 13b).
+    expect([...equipment.values()].filter((entry) => entry.level === "standard")).toHaveLength(baseRow.length - 42);
+    // Except the Inner Sphere targeting computer, which the 1999 book lists at Level Three (task 13b).
+    const reListed = new Set((MASTER_RULES_1998_DIFF.levelThree?.equipment?.plus ?? []).map(([id]) => id));
+    for (const id of MASTER_RULES_1998_DIFF.equipment?.minus ?? []) if (!reListed.has(id)) expect(equipment.has(id), id).toBe(false);
+    expect(equipment.get("targeting-computer-is")).toEqual({ level: "experimental", book: "Maximum Tech", page: 85 });
     // The kept rows of the same groups are still there.
     for (const id of ["lrm-10-is", "medium-laser-is", "case-is", "ammo-inferno-is"]) expect(equipment.has(id), id).toBe(true);
   });
@@ -69,10 +73,10 @@ describe("the 1998 edition as Revised with differences", () => {
     for (const [printed, ids] of kept) {
       for (const id of ids) expect(page(id), id).toEqual({ level: "standard", book: BOOK, page: printed });
     }
-    // No entry names another book.
-    expect([...equipment.values()].every((entry) => entry.book === BOOK)).toBe(true);
-    expect(equipment.has("x-pulse-laser-large-is")).toBe(false);
-    expect(equipment.has("improved-jump-jet-is")).toBe(false);
+    // Every Level Two entry names the 1998 book; the Level Three entries name Maximum Tech (1999).
+    expect([...equipment.values()].filter((entry) => entry.level === "standard").every((entry) => entry.book === BOOK)).toBe(true);
+    expect(equipment.get("x-pulse-laser-large-is")).toEqual({ level: "experimental", book: "Maximum Tech", page: 85 });
+    expect(equipment.get("improved-jump-jet-is")).toEqual({ level: "experimental", book: "Maximum Tech", page: 81 });
   });
 
   it("drops the Light engine and stealth armor, keeps the XL engine, ferro-fibrous armor and the quad", () => {

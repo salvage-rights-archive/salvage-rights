@@ -86,11 +86,11 @@ describe("a 'Mech under the 1998 book", () => {
     expect(found?.cite).toEqual({ book: BOOK, page: 110 });
   });
 
-  it("refuses an Inner Sphere targeting computer as Clan only, at p. 134", () => {
-    const record = under({ mounts: [...under().mounts, mount("tc", "targeting-computer-is", "RT", null)] });
-    const found = runChecks(record, catalog).find((finding) => finding.check === "availability" && finding.where?.mountId === "tc");
-    expect(found?.message).toContain("Clan units only");
-    expect(found?.cite).toEqual({ book: BOOK, page: 134 });
+  it("offers the Inner Sphere targeting computer at Level Three, which a Level Two unit does not reach (1999 p. 85)", () => {
+    const record = under({ mounts: [...under().mounts, mount("tc", "targeting-computer-is", "RT", 11)] });
+    const found = runChecks(record, catalog).find((finding) => finding.level === "error" && finding.where?.mountId === "tc" && /needs Level Three/.test(finding.message));
+    expect(found?.message).toContain("needs Level Three");
+    expect(found?.cite).toEqual({ book: "Maximum Tech", page: 85 });
   });
 
   it("offers the Light engine only above the edition's lists", () => {
