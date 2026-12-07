@@ -2,6 +2,7 @@
 // construction rules and equipment tables come from. Plain data; nothing here runs.
 import { MECH_TYPES } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
+import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
 import type { GameId } from "./rulesets";
 
@@ -27,8 +28,11 @@ export interface Edition {
  * book, as Master Rules is. */
 export function deriveEdition(base: Edition, diff: EditionDiff): Edition {
   const dropped = new Set(diff.unitTypes?.minus ?? []);
+  const kept = diff.unitTypes?.only === undefined ? undefined : new Set(diff.unitTypes.only);
   const notReady = new Set(diff.notReady ?? []);
-  const unitTypes = base.unitTypes.filter((unit) => !dropped.has(unit.id)).map((unit) => ({ ...unit, ready: !notReady.has(unit.id) }));
+  const unitTypes = base.unitTypes
+    .filter((unit) => !dropped.has(unit.id) && (kept === undefined || kept.has(unit.id)))
+    .map((unit) => ({ ...unit, ready: !notReady.has(unit.id) }));
   const ready = new Set(unitTypes.filter((unit) => unit.ready).map((unit) => unit.id));
   return {
     id: diff.edition,
@@ -107,7 +111,8 @@ const MASTER_RULES_REVISED_EDITION: Edition = {
   ],
   ownUnitTypes: true,
 };
-export const LEGACY_EDITIONS: Edition[] = [MASTER_RULES_REVISED_EDITION, deriveEdition(MASTER_RULES_REVISED_EDITION, MASTER_RULES_1998_DIFF)];
+const MASTER_RULES_1998_EDITION = deriveEdition(MASTER_RULES_REVISED_EDITION, MASTER_RULES_1998_DIFF);
+export const LEGACY_EDITIONS: Edition[] = [MASTER_RULES_REVISED_EDITION, MASTER_RULES_1998_EDITION, deriveEdition(MASTER_RULES_1998_EDITION, FOURTH_EDITION_DIFF)];
 /** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready, the older ones by the publication of their book,
  * newest first (the `BOOKS` dates, so the picker's order follows the books and not the order of the list here). */
 export const offeredEditions = (): Edition[] => {
@@ -253,6 +258,8 @@ export const BOOKS: Record<string, BookDates> = {
   "BattleTech Master Rules, Revised Edition": { printing: "FanPro 35000", printed: "2004-01", approx: true, errata: "1 October 2004", errataDated: "2004-10-01" },
   // The 1998 book prints Copyright 1998 and no month; FASA's errata for its printings is dated 1 October 2000 (plan Q16).
   "BattleTech Master Rules": { printing: "FASA 1707", printed: "1998-01", approx: true, errata: "FASA printings, 1 October 2000", errataDated: "2000-10-01" },
+  // The Fourth Edition prints FASA 1604 and its copyright year 1996, with no month.
+  "BattleTech (Fourth Edition)": { printing: "FASA 1604, 1996", printed: "1996-01", approx: true },
   // A scenario book: it prints only its copyright year (2020), so the month is a placeholder. Cited for the Ram Plate alone.
   "Operational Turning Points: Hanseatic Crusade": { printing: "CGL 35TP025", printed: "2020-01", approx: true },
   // BattleTech: Gothic, dated from the library copies' creation dates (rulebook and sheets 2025-11-29, Primer 2025-03-24). Gothic values
