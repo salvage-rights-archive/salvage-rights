@@ -4,7 +4,7 @@
 import { describe, expect, it } from "vitest";
 import { LEGACY_EDITIONS } from "./editions";
 import type { Edition } from "./editions";
-import { listedLevel, rowOffered, rulesetOf } from "./rulesets";
+import { asksLevels, listedLevel, rowOffered, rulesetOf } from "./rulesets";
 
 const EDITION = "fourth-edition";
 const BOOK = "BattleTech (Fourth Edition)";
@@ -44,6 +44,11 @@ describe("the Fourth Edition", () => {
   it("has the book's ladder: Level One, then the switches above it", () => {
     expect(ruleset().levels).toEqual(["standard", "licensed-noncanon", "fan-made", "unlimited"]);
     expect(ruleset().levelLabels?.standard).toBe("Level One");
+  });
+
+  it("marks no item with a level: the book names the game Level One and nothing else (r.p4, audit 10)", () => {
+    expect(ruleset().rules?.levels).toBe(false);
+    expect(asksLevels(ruleset())).toBe(false);
   });
 
   it("lists the twenty table rows at the table's page", () => {

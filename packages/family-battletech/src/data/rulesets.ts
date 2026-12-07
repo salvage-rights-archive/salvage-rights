@@ -456,7 +456,23 @@ const APOCRYPHAL_STEPS: readonly WalkStep[] = [
 ];
 /** The walk as data, so a test can run it for any edition. */
 export const APOCRYPHAL_WALK: readonly WalkStep[] = APOCRYPHAL_STEPS;
+/** What the Fourth Edition's book builds and the 1998 book and Revised do not at their own first level: its 10- and 15-ton 'Mechs (r.p40). Their
+ * Level Three lists the same two weights as Maximum Tech's very light 'Mechs (p. 64), so the walk never marks them apocryphal; each is offered at
+ * Licensed non-canon with the 4th's page instead (owner ruling 12). */
+function withFourthEditionWeights(ruleset: Ruleset, walked: ReadonlyMap<string, Apocryphal>): ReadonlyMap<string, Apocryphal> {
+  const out = new Map(walked);
+  const four = FOURTH_EDITION.rules;
+  const range = four?.tonnage;
+  const own = ruleset.rules?.tonnage ?? MECH_TYPES.find((row) => row.id === "mech")?.tonnage;
+  if (four === undefined || range === undefined || own === undefined) return out;
+  for (let tons = range.min; tons < own.min; tons += range.step) {
+    const key = `weight:${String(tons)}`;
+    out.set(key, { key, kind: "weight", from: "fourth-edition", listed: { level: "licensed-noncanon", book: four.book, page: range.page } });
+  }
+  return out;
+}
+
 CLASSIC.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, DEFAULT_EDITION, printedOf);
-MASTER_RULES_REVISED.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-revised", printedOf);
-MASTER_RULES_1998.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-1998", printedOf);
+MASTER_RULES_REVISED.apocrypha = withFourthEditionWeights(MASTER_RULES_REVISED, apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-revised", printedOf));
+MASTER_RULES_1998.apocrypha = withFourthEditionWeights(MASTER_RULES_1998, apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-1998", printedOf));
 FOURTH_EDITION.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "fourth-edition", printedOf);

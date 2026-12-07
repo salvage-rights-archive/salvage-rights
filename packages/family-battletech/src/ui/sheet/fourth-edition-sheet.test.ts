@@ -74,6 +74,12 @@ describe("the Fourth Edition's heat scale and engine makers", () => {
     expect(container.textContent).toContain("Engine: GM 150");
   });
 
+  it("prints no Rules level: the book names the game's level and marks no item with one (r.p4)", () => {
+    expect(sheetFacts(commando(), catalog).level).toBeUndefined();
+    const { container } = render(createElement(RecordSheet, { record: commando(), catalog }));
+    expect(container.textContent).not.toContain("Rules level");
+  });
+
   it("prints the box design's own year where the sheet carries it", () => {
     expect(sheetFacts(commando(), catalog).year).toBe("2463");
     const { container } = render(createElement(RecordSheet, { record: commando(), catalog }));

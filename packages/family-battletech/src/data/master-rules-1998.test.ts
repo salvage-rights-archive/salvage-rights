@@ -103,16 +103,14 @@ describe("the 1998 edition as Revised with differences", () => {
   it("does not build ProtoMechs and is offered once its 'Mech rules are ready", () => {
     expect(buildsUnitType(EDITION, "protomech")).toBe(false);
     expect(buildsUnitType(EDITION, "mech")).toBe(true);
-    expect(offeredEditions().map((edition) => edition.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised", "master-rules-1998"]);
+    expect(offeredEditions().map((edition) => edition.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised", "master-rules-1998", "fourth-edition"]);
   });
 
-  it("leaves the older walks as they were", () => {
+  it("leaves the older walks as they were, but for the Fourth Edition's two weights", () => {
     // The three FASA errata emptied Revised's walk: the Long Tom in the split list (p. 114), "and smoke" (p. 130), and the
-    // infantry LRM rows (p. 142).
-    expect(apocryphalIn("master-rules-revised").size).toBe(0);
-    // The 10- and 15-ton weights the Fourth Edition builds are the 1998 book's own already, from Maximum Tech's very light 'Mechs (its
-    // Level Three option, p. 64), so the walk adds nothing here; plan fourth-edition task 7 tests the level they are offered at.
-    expect(apocryphalIn(EDITION).size).toBe(0);
+    // infantry LRM rows (p. 142). What each gains is the Fourth Edition's 10- and 15-ton 'Mechs (r.p40), at Licensed non-canon (ruling 12).
+    expect(apocryphalIn("master-rules-revised").size).toBe(2);
+    expect(apocryphalIn(EDITION).size).toBe(2);
     expect(apocryphalIn("total-warfare").size).toBe(28);
   });
 

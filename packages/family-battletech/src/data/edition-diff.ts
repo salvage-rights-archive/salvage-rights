@@ -45,6 +45,8 @@ export interface EditionDiff {
   noBattleValue?: true;
   /** The ruleset's own fields that differ (its ladder, and what an edition calls a level). */
   ruleset?: { levels?: readonly RulesLevel[]; levelLabels?: Partial<Record<RulesLevel, string>> };
+  /** The tech bases the book builds, where it builds fewer than its base's: the Fourth Edition's 3025 technology is Inner Sphere alone (r.p4). */
+  techBases?: readonly Ruleset["techBases"][number][];
   rules?: DeepPartial<EditionRules>;
   /** The fixed infantry and battle armor entries this edition prints on another page than the map gives them, by entry id, each holding only what differs.
    * Merged after the pages are mapped, so an entry's pages here are the pages of this edition's book. */
@@ -360,6 +362,7 @@ export function deriveRuleset(base: Ruleset, diff: EditionDiff): Ruleset {
     levels,
     levelLabels,
     levelText,
+    ...(diff.techBases === undefined ? {} : { techBases: [...diff.techBases] }),
     listCite,
     equipment,
     parts,
