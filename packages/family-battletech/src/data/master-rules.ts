@@ -7,6 +7,7 @@ import type { EditionCost } from "./cost-master-rules";
 import { MASTER_RULES_REVISED_UNITS } from "./master-rules-units";
 import type { EditionUnits } from "./master-rules-units";
 import type { RulesLevel } from "./chassis";
+import type { TechBase } from "../rules/mech";
 import type { SheetHeat } from "./sheet";
 
 /** How the book builds a combat vehicle where it differs from TechManual (pp. 126-129, and the Equipment chapter's "Vehicles" paragraphs). The vehicle code reads this through
@@ -246,7 +247,14 @@ export interface EditionRules {
   /** The fixed infantry and battle armor entries the book offers in place of construction (data/master-rules-units.ts). Absent: those families are built. */
   units?: EditionUnits;
   /** What the book says of Omni units: the page of its rules, and whether it asks for a Primary and at least one Alternate (TechManual p. 20 does; this book does not). Absent: TechManual's. */
-  omni?: { page: number; alternateRequired: boolean };
+  omni?: {
+    page: number;
+    alternateRequired: boolean;
+    /** The tech bases the book builds Omnis for, where it builds them for fewer than all: the Rules of Warfare ties the Omni choice to Clan
+     * technology (p. 99), and `techBasePage` is that page. Absent: any base, as the current books and 1998 have it. */
+    techBases?: TechBase[];
+    techBasePage?: number;
+  };
   /** The ready-made designs the edition's own box prints on record sheets, as figures a screen sorts and shows: the Fourth Edition's
 twenty-four 'Mechs (plan fourth-edition, task 3). Absent: the edition's box prints none. */
   readyMade?: readonly ReadyMadeDesign[];

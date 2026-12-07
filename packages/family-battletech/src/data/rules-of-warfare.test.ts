@@ -101,7 +101,7 @@ describe("the Rules of Warfare edition", () => {
     expect(edition().noBattleValue).toBe(true);
     expect(edition().unitTypes.map((row) => [row.id, row.ready])).toEqual([
       ["mech", true],
-      ["omnimech", false],
+      ["omnimech", true],
       ["vehicle", false],
       ["infantry", false],
       ["battlearmor", false],
