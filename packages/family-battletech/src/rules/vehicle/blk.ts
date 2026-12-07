@@ -5,7 +5,8 @@
 // note and left for the rules check.
 import { VEHICULAR_STEALTH } from "../../data/chassis";
 import type { Catalog, EquipmentRow } from "../catalog";
-import { artemisAmmoLine, megamekRow, spellings } from "../megamek/names";
+import { megamekRow, spellings } from "../megamek/names";
+import { standardAmmoOf } from "../megamek/munitions";
 import type { TechBase } from "../mech";
 import { fromMordelVehicle } from "./mordel";
 import type { VehicleMordelImport } from "./mordel";
@@ -15,7 +16,9 @@ type Json = Record<string, unknown>;
 
 /** MegaMek's engine codes in a .blk file (0, 1 and 2 checked against the API: fusion, internal combustion, XL), as Mordel's words. */
 const ENGINE_CODES: Record<string, string> = { "0": "Fusion", "1": "Internal Combustion", "2": "XL", "3": "XXL", "4": "Light", "5": "Compact", "6": "Fuel Cell", "7": "Fission" };
-/** MegaMek's armor codes (1 and 6 checked against the API: Ferro-Fibrous, Heavy Ferro-Fibrous), as Mordel's words. */
+/** MegaMek's armor codes (its EquipmentType T_ARMOR_ numbers; 1 and 6 checked against the API: Ferro-Fibrous, Heavy Ferro-Fibrous), as Mordel's
+ * words. 22 is the vehicles' stealth armor (TO:AUE p. 92), not the 'Mech kind (8). 43 to 51 are a support vehicle's armor by its barrier rating,
+ * which a combat vehicle does not wear: left unknown, so the note says so. */
 const ARMOR_CODES: Record<string, string> = {
   "0": "Standard",
   "1": "Ferro-Fibrous",
@@ -25,9 +28,17 @@ const ARMOR_CODES: Record<string, string> = {
   "5": "Light Ferro-Fibrous",
   "6": "Heavy Ferro-Fibrous",
   "8": "Stealth",
+  "9": "Ferro-Fibrous Prototype",
   "10": "Commercial",
   "14": "Industrial",
   "15": "Heavy Industrial",
+  "16": "Ferro-Lamellor",
+  "17": "Primitive",
+  "22": "Vehicular Stealth",
+  "23": "Anti-Penetrative Ablation",
+  "24": "Heat-Dissipating",
+  "25": "Impact-Resistant",
+  "26": "Ballistic-Reinforced",
 };
 /** MegaMek tech levels that are Clan ones (TechConstants: the even codes from 2 up). */
 const CLAN_TECH_CODES = new Set(["2", "4", "6", "8"]);
@@ -130,41 +141,40 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
   // Equipment, each line resolved to a row the API's names reach: an ammunition line becomes a bin of so many shots, as Mordel lists it.
   const omni = /^(1|true)$/i.test(one("omni") ?? "");
   const equipment: Json[] = [];
-  const look = (line: string): { row?: EquipmentRow; spelling?: string } => {
-    const { names, tech } = spellings(line);
+  // MegaMek's names for the item (the hand-kept table, our spellings, its own equipment list), as the 'Mech reader reads them: the line's own tech
+  // base where it names one, else the unit's first and then the other.
+  const look = (line: string): EquipmentRow | undefined => {
+    const { tech } = spellings(line);
     const order: TechBase[] = tech ? [tech] : mixed ? ["inner-sphere", "clan"] : [unitTech, unitTech === "clan" ? "inner-sphere" : "clan"];
-    for (const t of order) for (const name of names) {
-      const row = catalog.match(name, t);
-      if (row) return { row, spelling: name };
+    const year = number("year");
+    for (const t of order) {
+      const row = megamekRow(line, t, catalog, year ?? null);
+      if (row) return row;
     }
-    for (const t of tech ? [tech] : order) {
-      const row = megamekRow(line, t, catalog);
-      if (row) return { row, spelling: row.name };
-    }
-    return {};
+    return undefined;
   };
   const add = (line: string, location: string, extra: Json = {}) => {
-    const [itemName = "", ...flags] = line.split(":");
+    const [rawName = "", ...flags] = line.split(":");
+    // "(ST)" after the name: the item is in a sponson turret on that side (TO:AUE p. 160).
+    const sponson = /\(ST\)\s*$/i.test(rawName.trim());
+    const itemName = rawName.trim().replace(/\s*\(ST\)$/i, "");
     const pod = flags.some((f) => /^omni$/i.test(f));
     const sizeAt = flags.findIndex((f) => /^size$/i.test(f));
     const size = sizeAt >= 0 ? Number(flags[sizeAt + 1]) : undefined;
     const fixed = omni ? { fixed: !pod } : {};
-    const { row, spelling } = look(itemName.trim());
+    const marks = sponson ? { sponson_turret: true } : {};
+    // MegaMek lists a vehicle's stealth armor as an item as well ("IS Vehicular Stealth"); here it is the armor, read from its code.
+    if (/^(IS|CL|Clan)?\s*Vehicular\s*Stealth$/i.test(itemName) && armorCode === "22") return;
+    const row = look(itemName);
     if (!row) {
-      equipment.push({ name: itemName.trim(), location, technology: techWord(unitTech), ...fixed, ...extra });
+      equipment.push({ name: itemName, location, technology: techWord(unitTech), ...fixed, ...marks, ...extra });
       return;
     }
     const technology = row.techBase === "clan" ? "Clan" : "Inner Sphere";
-    if (row.kind === "ammunition" && spelling) {
-      if (artemisAmmoLine(itemName) && row.feeds === undefined) notes.push(`${itemName.trim()} is read as the launcher's standard ammunition. Check the ammunition.`);
-      // The bin as Mordel's API lists it: the stem and the shots of one bin of its row.
-      const stem = spelling.replace(/\s+Ammo(?:\s*\(Half Ton\))?$/i, "");
-      const shots = typeof row.shots === "number" ? row.shots : (row.shotsPerTon ?? 1);
-      equipment.push({ name: `${stem} (Ammo ${String(shots)})`, location, technology, ...fixed });
-      return;
-    }
+    // A special munition's bin is loaded as the standard ammunition of the launcher its line names (rules/megamek/munitions.ts).
+    const standard = row.kind === "ammunition" ? standardAmmoOf(itemName, row, catalog) : undefined;
     const steps = size !== undefined && Number.isFinite(size) && size > 0 && row.amount ? { stacks: { count: size / row.amount.step } } : {};
-    equipment.push({ name: row.name, location, technology, ...fixed, ...steps, ...extra });
+    equipment.push({ name: row.name, row_id: row.id, location, technology, ...fixed, ...marks, ...steps, ...(standard ? { loaded_as: standard.id } : {}), ...extra });
   };
   for (const [tag, code] of SECTIONS) for (const line of blocks.get(tag) ?? []) add(line, code);
   // Troop space is an infantry compartment of so many tons; other transporters are named as the file names them.

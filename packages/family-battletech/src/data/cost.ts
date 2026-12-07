@@ -621,10 +621,21 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     prices: { turret: { perWeight: 5_000 } },
   },
   {
-    // Tactical Operations: Advanced Units and Equipment, Construction Data table (printed p. 219): 5,000 + (10,000 x item tonnage).
+    // Tactical Operations: Advanced Units and Equipment, Construction Data table (printed p. 219): the drone operating system 5,000 + (10,000 x item tonnage), the
+    // drone carrier control system and the amphibious chassis 10,000 x item tonnage, the escape pod 10,000; the flotation hull's price is the vehicle's final cost
+    // x 1.25 (data/vehicle.ts VEHICLE_CHASSIS_COST), so the item itself is 0.
     cite: { book: TO, page: 219 },
     checked: "page",
-    prices: { "drone-operating-system": { base: 5_000, perWeight: 10_000 } },
+    prices: {
+      "drone-operating-system": { base: 5_000, perWeight: 10_000 }, "drone-carrier-control-system": { perWeight: 10_000 },
+      "limited-amphibious": { perWeight: 10_000 }, "fully-amphibious": { perWeight: 10_000 }, "flotation-hull": 0, "combat-vehicle-escape-pod": 10_000,
+    },
+  },
+  {
+    // Interstellar Operations: Alternate Eras, construction data (printed p. 215): the smart robotic control system 5,000 + (10,000 x item tonnage).
+    cite: { book: "Interstellar Operations: Alternate Eras", page: 215 },
+    checked: "page",
+    prices: { "smart-robotic-control-system": { base: 5_000, perWeight: 10_000 } },
   },
   {
     // TechManual pp.298-301 (Conventional Infantry Weapons: the weapon's price; the clip's price is in the row's `infantry.clip`)

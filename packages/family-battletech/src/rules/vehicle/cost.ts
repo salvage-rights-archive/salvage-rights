@@ -7,14 +7,14 @@
 // does not print.
 import { ARMOR_COST, ENGINE_COST } from "../../data/cost";
 import { rowOffered, rulesetOf } from "../../data/rulesets";
-import { COST_FORMULA_CITE, VEHICLE_COST } from "../../data/vehicle";
+import { COST_FORMULA_CITE, VEHICLE_CHASSIS_COST, VEHICLE_COST } from "../../data/vehicle";
 import type { BookPage } from "../../data/vehicle";
 import { ammoBinPrice, perTonCost, priceOf, roundUpCents } from "../cost";
 import type { Catalog } from "../catalog";
 import { partInBook } from "./availability";
 import { amplifierTons, armorTonsByType, extraTurretTons, patchworkActive, sponsonTons, engineRating, freeHeatSinks, isFusion, itemFacts, liftTons, motiveRowOf, rowOf, structureTons, controlTons, turretTons } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
-import { own } from "../walk";
+import { own, stemOf } from "../walk";
 
 export interface VehicleCostLine {
   label: string;
@@ -121,8 +121,11 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
   }
   // p. 150 prints no OmniVehicle factor, so under the book a vehicle marked Omni costs as any other (the edition's `omni.costFactor`).
   const omni = edition ? edition.rules.omni.costFactor && (options.omni ?? record.omni !== undefined) : (options.omni ?? record.omni !== undefined);
-  const multiplier = (omni ? VEHICLE_COST.omniFactor : 1) * (1 + record.tons / (motive?.costDivisor ?? 100));
+  // A chassis modification that multiplies the final cost (the flotation hull, TO:AUE p. 219), once however many mounts name it.
+  const chassisStems = new Set(record.mounts.map((m) => stemOf(m.equipmentId ?? "")).filter((s) => own(VEHICLE_CHASSIS_COST.factor, s)));
+  const chassis = [...chassisStems].reduce((f, s) => f * (VEHICLE_CHASSIS_COST.factor[s] ?? 1), 1);
+  const multiplier = (omni ? VEHICLE_COST.omniFactor : 1) * (1 + record.tons / (motive?.costDivisor ?? 100)) * chassis;
   const total = roundUpCents(lines.reduce((sum, l) => sum + l.cost, 0) * multiplier);
-  lines.push({ label: "Final cost multiplier", cost: 0, how: `${omni ? "1.25 x " : ""}(1 + ${String(record.tons)} / ${String(motive?.costDivisor ?? 100)})`, cite: edition ? cite : COST_FORMULA_CITE });
+  lines.push({ label: "Final cost multiplier", cost: 0, how: `${omni ? "1.25 x " : ""}(1 + ${String(record.tons)} / ${String(motive?.costDivisor ?? 100)})${chassis === 1 ? "" : ` x ${String(chassis)} (${[...chassisStems].join(", ")})`}`, cite: edition ? cite : COST_FORMULA_CITE });
   return { total, lines, multiplier, unpriced };
 }

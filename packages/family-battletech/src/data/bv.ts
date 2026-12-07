@@ -302,6 +302,8 @@ export const UNFIXED: Record<string, string> = {
   ...Object.fromEntries(["is", "clan"].map((side) => [`bomb-thunder-fascam-${side}`, "its BV is seven 20-point minefields of the mine type named before play (TO:AUE p. 197), which the row does not fix"])),
   ...Object.fromEntries(["light-scc", "medium-scc", "heavy-scc", "scl-1", "scl-2", "scl-3"].map((n) => [`${n}-clan`, "the Clan capital Battle Value table prints no sub-capital cannon or laser line (TO:AUE p. 196)"])),
   "chain-drape-is": "PseudoTech Expansion Pack: UrbanFest (p. 16), licensed but not canon, prints no Battle Value for it",
+  ...Object.fromEntries(["is", "clan"].map((side) => [`smart-robotic-control-system-${side}`, "no Battle Value table prints a line for the smart robotic control system (IO:AE pp. 189-191)"])),
+  ...Object.fromEntries(["srt-2-os-is","srt-2-os-clan","srt-4-os-is","srt-4-os-clan","srt-6-os-is","srt-6-os-clan","lrt-5-os-is","lrt-5-os-clan","lrt-10-os-is","lrt-10-os-clan","lrt-15-os-is","lrt-15-os-clan","lrt-20-os-is","lrt-20-os-clan"].map((id) => [id, "a one-shot torpedo launcher, which the book does not list (TechManual p. 342; owner ruling 2026-12-07): no table prints its Battle Value"])),
   "dropshuttle-bay-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   "docking-collar-pre-boom-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   "docking-collar-post-boom-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
