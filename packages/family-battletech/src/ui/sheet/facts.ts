@@ -187,8 +187,8 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   const makers = ruleset.rules?.engineMakers;
   const maker = makers === undefined ? undefined : makers[record.chassis.engine.rating];
   const engine = maker === undefined ? undefined : `${maker} ${String(record.chassis.engine.rating)}`;
-  // A design of the box carries the year its sheet prints beside "Technology Base", a field of the design and not a date the record's (ruling 29).
-  const design = record.year === null ? ruleset.rules?.readyMade?.find((row) => row.id === record.id) : undefined;
+  // A design of the box carries the year its sheet prints beside "Technology Base", a figure of the design and not a date of the record's (ruling 29).
+  const printedYear = record.printedYear ?? (record.year === null ? undefined : record.year);
   const computed = figureLabel === undefined || imported !== undefined || isBase ? undefined : battleValueOf(record, catalog);
   const beside = computed === undefined ? undefined : bv1Beside(record, catalog);
   // An OmniMech configuration prints the level of its contents, never below Standard; the base prints its pod space where a Battle Value would go.
@@ -209,7 +209,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     edition: editionLine(record.editionId, ruleset),
     ...(figureLabel === undefined ? {} : { bvLabel: figureLabel }),
     level: asksLevels(ruleset) ? levelRow(record.omni ? configurationLevel(record, catalog) : levelOfRecord(record, catalog), ruleset).label : undefined,
-    year: record.year === null ? (design === undefined ? undefined : String(design.year)) : String(record.year),
+    year: printedYear === undefined ? undefined : String(printedYear),
     ...(engine === undefined ? {} : { engine }),
     inventory: gothic && options.dazzle === true ? withDazzle(inventoryLines(record, catalog)) : inventoryLines(record, catalog),
     ammo,

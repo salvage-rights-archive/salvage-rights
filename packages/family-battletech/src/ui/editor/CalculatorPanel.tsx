@@ -188,10 +188,10 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const incompleteCost = cost.unpriced.length > 0;
   const bvText = bv === undefined ? "" : `${incompleteBv ? "at least " : ""}${number(bv.total)}`;
   const costText = `${incompleteCost ? "at least " : ""}${cbills(cost.total)}`;
-  const ruleset = rulesetOf(record.editionId);
-  // Where the cost comes from: the edition's own cost tables where its book has them (Master Rules, Revised), the book it borrows them from (the Fourth
-  // Edition's are the 1998 Master Rules'), TechManual's otherwise.
+    const ruleset = rulesetOf(record.editionId);
   const own = ruleset.rules;
+  // A book that prints no balance figure says how it balances forces instead, on the page its data names (the Fourth Edition's agreed tonnage, r.p38).
+  const balance = own?.balance;
   const priced = costRulesOf(record.editionId);
   const costCite = priced ? `${bookName(priced.book)}, pp. ${String(priced.cost.tables.mech)}-${String(priced.cost.pricePage)}` : `${bookName("TechManual")}, p. 285, errata v8.0`;
   // A record carrying an older edition's item shows that edition's BV1 beside the BV2 (plan 1998, task 5).
@@ -251,11 +251,13 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
 
       {name === undefined && (
         <p className="bt-hint" data-testid="balance-note">
-          {`The book prints no Battle Value: it balances forces by agreed tonnage only (${bookName(own?.book ?? "BattleTech (Fourth Edition)")}, p. 38), and the sides may not match exactly.`}
+          {balance === undefined || own === undefined
+            ? "The book prints no Battle Value."
+            : `The book prints no Battle Value: it balances forces by agreed tonnage only (${bookName(own.book)}, p. ${String(balance.page)}), and the sides may not match exactly.`}
         </p>
       )}
 
-      {bv !== undefined && name !== undefined && (
+      {name !== undefined && bv !== undefined && (
       <>
       <h3>{name}</h3>
       {isBase ? (

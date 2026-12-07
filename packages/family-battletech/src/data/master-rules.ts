@@ -190,6 +190,8 @@ export interface EditionRules {
   /** The manufacturer the book's engine table prints beside each rating (Fourth Edition, Fusion Engine Table, r.p41), by rating; a table with no
    * manufacturer column has none (owner ruling 27, 2026-12-03). */
   engineMakers?: Record<number, string>;
+  /** The book's only way of balancing forces, where it has no Battle Value (Fourth Edition p. 38: an agreed tonnage limit): what a screen says in place of a figure, and the page. Absent: the book has a balance figure. */
+  balance?: { kind: "tonnage"; page: number };
   /** false: the book marks no levels and nothing asks for one (a thing it lists is allowed, whatever level the record carries). "by-list": a record has a level, and the level of a thing is the one the
    * book that lists it gives (`Ruleset.equipment` and `Ruleset.parts`): the Master Rules book is Level Two (p. 6) and Maximum Tech, Revised is Level Three (its p. 6). */
   levels: false | "by-list";
