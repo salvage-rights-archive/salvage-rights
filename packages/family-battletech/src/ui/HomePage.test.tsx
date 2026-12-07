@@ -77,7 +77,7 @@ describe("Classic BattleTech home", () => {
     expect(await screen.findByText("No 'Mechs saved yet.")).toBeTruthy();
     expect(screen.getByRole("link", { name: "Import from Mordel" }).getAttribute("href")).toBe("/battletech/classic/import");
     expect(await rawEdition()).toBeUndefined();
-    expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)"]);
+    expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)", "BattleTech (Fourth Edition)"]);
     await user.selectOptions(select, "bcr-tm");
     expect(screen.getByText(/^Play: BattleTech Core Rulebook \(Catalyst Game Labs\), 2026, first printing, errata v0\.1 \(10 August 2026\)\. Construction: TechManual/)).toBeTruthy();
     await waitFor(async () => {
@@ -94,12 +94,14 @@ describe("Classic BattleTech home", () => {
       ["bcr-tm", "Core Rulebook (BCR) / TechManual"],
       ["master-rules-revised", "Master Rules, Revised"],
       ["master-rules-1998", "Master Rules (1998)"],
+      ["fourth-edition", "BattleTech (Fourth Edition)"],
     ]);
     const books: [string, RegExp][] = [
       ["total-warfare", /^Play: Total Warfare/],
       ["bcr-tm", /^Play: BattleTech Core Rulebook/],
       ["master-rules-revised", /^Play and construction: BattleTech Master Rules, Revised Edition/],
       ["master-rules-1998", /^Play and construction: BattleTech Master Rules \(FASA\)/],
+      ["fourth-edition", /^Play and construction: BattleTech \(Fourth Edition\), FASA 1604, 1996\./],
     ];
     for (const [id, line] of books) {
       await user.selectOptions(select, id);
@@ -603,7 +605,7 @@ describe("Classic BattleTech home: copy to another edition", () => {
     const dialog = await screen.findByRole("dialog", { name: "Copy Test Walker TW-1 to another edition" });
     const select = within(dialog).getByLabelText<HTMLSelectElement>("Copy to");
     expect(document.activeElement).toBe(select);
-    expect([...select.options].map((o) => o.text)).toEqual(["Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)"]);
+    expect([...select.options].map((o) => o.text)).toEqual(["Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)", "BattleTech (Fourth Edition)"]);
     expect(within(dialog).getByText("Core Rulebook (BCR) / TechManual has everything this unit uses. The rules check may still find rules that book sets differently.")).toBeTruthy();
     await user.selectOptions(select, "master-rules-revised");
     const lacks = within(dialog).getByRole("list", { name: "What Master Rules, Revised does not have" });

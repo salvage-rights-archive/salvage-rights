@@ -65,13 +65,16 @@ export const FOURTH_EDITION: EditionDiff = {
       ["configuration:biped", 40],
     ],
   },
-  // The book builds the BattleMech alone: no OmniMech, vehicle, ProtoMech, infantry or battle armor, whatever the base lists. Its BattleMech
-  // rules are not built yet, so the edition is not offered until they are (the slices after this one mark it ready).
+  // The book builds the BattleMech alone: no OmniMech, vehicle, ProtoMech, infantry or battle armor, whatever the base lists.
   unitTypes: { only: ["mech"] },
-  notReady: ["mech"],
+  // Level One's technology is the Inner Sphere's of 3025 (r.p4): the Clans and mixed bases came later than this book.
+  techBases: ["inner-sphere"],
   // Level One, then the three the walk reaches (the book's p. 6 and the game's own ladder).
   ruleset: { levels: ["standard", "licensed-noncanon", "fan-made", "unlimited"], levelLabels: { standard: "Level One" } },
   rules: {
+    // The book names the game's levels (r.p4: Level One is "the basic game of this book") and marks no item with one, so nothing is tested for a
+    // level; its sheet therefore prints none. The selector still offers the ladder above, whose first step is the book's "Level One" (ruling 25).
+    levels: false,
     // Step 1 of the construction chapter prints the tonnage: 10 to 100 tons in 5-ton steps (r.p40). The structure table already holds the 10
     // and 15 rows (r.p40); this is the range that lets a BattleMech use them.
     tonnage: { min: 10, max: 100, step: 5, page: 40 },
