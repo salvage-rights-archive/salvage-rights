@@ -27,7 +27,10 @@ describe("The Abomination units page", () => {
     await user.click(screen.getByRole("button", { name: "Add Tyrant" }));
     const form = within(await screen.findByRole("form", { name: "Abomination unit" }));
     expect(form.getByText(/3 creatures of 26 pips/)).toBeTruthy();
-    expect(form.getByText(/2 SRM 5 \(one shot\)/).textContent).toContain("2 Small Laser");
+    // The weapon names come from the catalog, loaded apart from the page: wait for them rather than read the raw ids the page prints until then.
+    await waitFor(() => {
+      expect(form.getByText(/2 SRM 5 \(one shot\)/).textContent).toContain("2 Small Laser");
+    }, { timeout: 5000 });
     expect((screen.getByLabelText("Gunnery") as HTMLInputElement).value).toBe("4");
     expect((screen.getByLabelText("AniMelee") as HTMLInputElement).value).toBe("4");
   });
