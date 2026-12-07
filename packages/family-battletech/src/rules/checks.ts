@@ -1561,7 +1561,7 @@ function splitCheck({ record, catalog }: CheckInput): Finding[] {
     const row = rowOf(catalog, record, mount);
     if (taken < SPLIT_MIN_SLOTS) {
       out.push(finding("split", "error", `${mount.name} takes ${num(taken)} slots; only a ranged weapon of ${SPLIT_MIN_SLOTS} or more slots may be split between two locations.`, { where, cite: tm(57) }));
-    } else if (row && row.splittable !== true) {
+    } else if (row && row.splittable !== true && !(rulesetOf(record.editionId).rules?.splitExtra ?? []).includes(stemOf(row.id))) {
       const autocannon = AUTOCANNON.test(row.id);
       out.push(
         finding("split", "error", `${mount.name} may not be split between locations${autocannon ? "; among autocannons only the AC/20, LB 20-X AC and Ultra AC/20 may" : ""}.`, {
@@ -1921,7 +1921,9 @@ export function runChecks(record: MechRecord, catalog: Catalog): Finding[] {
       out.push(finding(check.id, "note", `The ${check.id} check could not be completed for this record.`));
     }
   }
-  const cited = citeToEdition(out, record.editionId);
+  // A rule the edition's book does not print: its findings are dropped, while the same check's other rules still run (design 2.5).
+  const rulesOff = rulesetOf(record.editionId).rules?.rulesOff ?? [];
+  const cited = citeToEdition(out.filter((finding) => finding.rule === undefined || !rulesOff.includes(finding.rule)), record.editionId);
   // Unlimited: the check still says everything, but nothing it finds blocks the sheet.
   if (record.rulesLevel === "unlimited") return cited.map((f) => (f.level === "error" ? { ...f, level: "warning" as const } : f));
   return cited;
