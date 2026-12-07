@@ -28,6 +28,9 @@ export const FOURTH_EDITION: EditionDiff = {
   name: "BattleTech (Fourth Edition)",
   book: "BattleTech (Fourth Edition)",
   printing: "FASA 1604, 1996",
+  // The book prints no Battle Value, Combat Value, point cost or other balance figure: forces are balanced by an agreed tonnage limit (r.p38, audit 7). No
+  // figure stands in for one (owner rulings 16 and 22).
+  noBattleValue: true,
   // The book has none of the 1998 book's pages: every page this edition uses is given by path, and nothing is mapped page for page.
   pages: {
     map: {},

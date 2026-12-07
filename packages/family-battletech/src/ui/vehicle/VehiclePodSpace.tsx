@@ -2,7 +2,7 @@
 // slots and the turret's load against what the base leaves), and the rows of the side-by-side table. The base's own pod space is said where its Battle Value would be (the
 // figures panel), since the base is not a unit and has none.
 import { useId, useMemo } from "react";
-import { bvLabel, bvSpelled } from "../../data/editions";
+import { bvSpelled, bvWord } from "../../data/editions";
 import type { Catalog } from "../../rules/catalog";
 import { BASE } from "../../rules/omni-core";
 import { omniWeights, turretLoad, vehicleOmni, vehiclePodSpace } from "../../rules/vehicle/omni";
@@ -36,7 +36,7 @@ const atLeast = (incomplete: boolean, x: number) => `${incomplete ? "at least " 
 
 /** The vehicle's rows of the side-by-side table: Battle Value, cost, pod tons, items in pods and the turret's load. */
 export const VEHICLE_COMPARE: readonly CompareColumn<VehicleRecord, VehicleChassis>[] = [
-  { label: (e) => bvLabel(e, "vehicle"), value: (record, catalog) => { const bv = vehicleBattleValue(record, catalog); return atLeast(!bv.complete, bv.total); } },
+  { label: (e) => bvWord(e, "vehicle"), value: (record, catalog) => { const bv = vehicleBattleValue(record, catalog); return atLeast(!bv.complete, bv.total); } },
   { label: "Cost (C-bills)", short: "cost", value: (record, catalog) => { const cost = vehicleCost(record, catalog); return atLeast(cost.unpriced.length > 0, cost.total); } },
   {
     label: "Pod tons used",
@@ -60,7 +60,7 @@ export const VEHICLE_COMPARE: readonly CompareColumn<VehicleRecord, VehicleChass
 /** The line under the vehicle table: whose Battle Value it is, and the Omni factor in the cost (where the edition's book prints none, that is said instead). */
 export const vehicleCompareNote = (editionId: string): string => {
   const book = vehicleBookOf(editionId);
-  return `${bvSpelled(editionId, "vehicle")} is for a Gunnery 4, Piloting 5 crew. ${book === undefined || book.omniCostFactor ? "Cost includes the Omni factor of 1.25." : `Cost has no Omni factor: the book prints none (p. ${String(book.costPage)}).`}`;
+  return `${bvSpelled(editionId, "vehicle") ?? "Battle Value"} is for a Gunnery 4, Piloting 5 crew. ${book === undefined || book.omniCostFactor ? "Cost includes the Omni factor of 1.25." : `Cost has no Omni factor: the book prints none (p. ${String(book.costPage)}).`}`;
 };
 
 /** What a configuration's pods use of the pod space the base leaves; nothing on the base itself (the figures panel says its pod space). */

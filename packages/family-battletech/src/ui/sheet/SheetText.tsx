@@ -25,7 +25,7 @@ export default function SheetText({ facts, record, marks = [], heading = "The re
     ...(facts.gothic ? ([["Frayed MechWarrior", "check box"], ...(facts.gothic.handler ? [["Handler", "check box"]] : []), ...(facts.gothic.searchlight ? [["Searchlight", "check box"]] : [])] as [string, string][]) : []),
     ["Heat sinks", facts.heatSinks.summary],
     ...(facts.engineHeatNote === undefined ? [] : [["Engine heat", facts.engineHeatNote] as [string, string]]),
-    [facts.bvLabel, `${facts.battleValue}${facts.battleValueDerived === undefined ? "" : ` (derived: ${facts.battleValueDerived})`} (${facts.battleValueFrom})`],
+    ...(facts.bvLabel === undefined || facts.battleValue === undefined ? [] : [[facts.bvLabel, `${facts.battleValue}${facts.battleValueDerived === undefined ? "" : ` (derived: ${facts.battleValueDerived})`} (${facts.battleValueFrom ?? ""})`] as [string, string]]),
     ...(facts.battleValueBeside === undefined ? [] : [["Battle Value, older edition", facts.battleValueBeside] as [string, string]]),
     ...(facts.battleValueNote === undefined ? [] : [["Battle Value note", facts.battleValueNote.full] as [string, string]]),
     ...marks,

@@ -298,6 +298,16 @@ describe("Classic BattleTech home", () => {
     expect(screen.getAllByText("BV2 is Battle Value 2, the TechManual system.")).toHaveLength(1);
   });
 
+  it("lists a Fourth Edition 'Mech with no Battle Value figure and no label hint, since that book prints none", async () => {
+    await (await openFamilyStorage()).save(saved("a", "4E-1", { editionId: "fourth-edition" }));
+    renderHome();
+    const row = (await screen.findByText("Test Walker 4E-1")).closest("li");
+    if (!row) throw new Error("no row");
+    expect(row.textContent).toMatch(/50 tons/);
+    expect(row.textContent).not.toMatch(/BV\d|Battle Value/);
+    expect(screen.queryByText(/is Battle Value \d/)).toBeNull();
+  });
+
   it("says \"at least\" in a configuration's list line whose Battle Value leaves an item out, and not in one that is whole", async () => {
     const user = userEvent.setup();
     const odd = { id: "odd", equipmentId: "no-such-item", name: "Frobnicator", techBase: "clan" as const, location: "CT" as const, slot: null };

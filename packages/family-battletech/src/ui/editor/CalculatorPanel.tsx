@@ -178,13 +178,15 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const isBase = record.omni?.isBase === true;
   // Typing in an armor box changes the record on every key; the figures follow at low priority so the box never waits for them.
   const deferred = useDeferredValue(record);
-  const bv = useMemo(() => battleValueOf(deferred, catalog, pilot), [deferred, catalog, pilot]);
+  // A book that prints no Battle Value at all (the Fourth Edition) answers no label: no figure is worked out for it, and none stands in its place.
+  const name = bvLabel(record.editionId, mechTypeOf(record).id);
+  const bv = useMemo(() => (name === undefined ? undefined : battleValueOf(deferred, catalog, pilot)), [deferred, catalog, pilot, name]);
   const cost = useMemo(() => unitCost(deferred, catalog, { omni }), [deferred, catalog, omni]);
   const { box, scrolls } = useScrolls();
 
-  const incompleteBv = bv.unvalued.length > 0;
+  const incompleteBv = bv !== undefined && bv.unvalued.length > 0;
   const incompleteCost = cost.unpriced.length > 0;
-  const bvText = `${incompleteBv ? "at least " : ""}${number(bv.total)}`;
+  const bvText = bv === undefined ? "" : `${incompleteBv ? "at least " : ""}${number(bv.total)}`;
   const costText = `${incompleteCost ? "at least " : ""}${cbills(cost.total)}`;
   const ruleset = rulesetOf(record.editionId);
   // Where the cost comes from: the edition's own cost tables where its book has them (Master Rules, Revised), the book it borrows them from (the Fourth
@@ -192,11 +194,10 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const own = ruleset.rules;
   const priced = costRulesOf(record.editionId);
   const costCite = priced ? `${bookName(priced.book)}, pp. ${String(priced.cost.tables.mech)}-${String(priced.cost.pricePage)}` : `${bookName("TechManual")}, p. 285, errata v8.0`;
-  const name = bvLabel(record.editionId, mechTypeOf(record).id);
   // A record carrying an older edition's item shows that edition's BV1 beside the BV2 (plan 1998, task 5).
   const beside = useMemo(() => (name === "BV2" ? bv1Beside(deferred, catalog) : undefined), [deferred, catalog, name]);
   const besideText = beside === undefined ? undefined : `BV1 ${beside.atLeast ? "at least " : ""}${number(beside.total)} (${beside.book})`;
-  const derivedText = (bv.derivedItems ?? []).length === 0 ? undefined : (bv.derivedItems ?? []).join(", ");
+  const derivedText = bv === undefined || (bv.derivedItems ?? []).length === 0 ? undefined : (bv.derivedItems ?? []).join(", ");
   const spelled = bvSpelled(record.editionId, mechTypeOf(record).id);
   const sourceBv = record.source?.values.battleValue;
   // A source's figure (mordel.net, a printed sheet) is always BV2: it is never compared with a BV1 figure, only noted as the source's.
@@ -206,7 +207,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const inferredBv = deferred.mounts.some((m) => (m.equipmentId ? catalog.byId(m.equipmentId)?.bvInferred : false));
 
   // A status line that is read out once the figures have settled for a moment, not on every key.
-  const summary = !ruleset.cost ? `${name} ${bvText}.` : isBase ? `Cost of the base ${costText}.` : `${name} ${bvText}. Cost ${costText}.`;
+  const summary = bv === undefined ? `Cost ${costText}.` : !ruleset.cost ? `${name} ${bvText}.` : isBase ? `Cost of the base ${costText}.` : `${name} ${bvText}. Cost ${costText}.`;
   const [announced, setAnnounced] = useState("");
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -220,11 +221,12 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const ids = { gunnery: useId(), piloting: useId(), omni: useId(), omniHint: useId() };
   return (
     <section ref={box} className="bt-panel bt-calc" aria-labelledby="bt-calc-heading" tabIndex={scrolls ? 0 : undefined}>
-      <h2 id="bt-calc-heading">{ruleset.cost ? `${spelled} and cost` : `${spelled}`}</h2>
+      <h2 id="bt-calc-heading">{name === undefined ? "Cost" : ruleset.cost ? `${spelled ?? name} and cost` : `${spelled ?? name}`}</h2>
       <p className="sr-visually-hidden" role="status">
         {announced}
       </p>
 
+      {bv !== undefined && (
       <div className="bt-calc__pilot">
         {(["gunnery", "piloting"] as const).map((skill) => (
           <div key={skill} className="bt-field">
@@ -245,7 +247,16 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
           </div>
         ))}
       </div>
+      )}
 
+      {name === undefined && (
+        <p className="bt-hint" data-testid="balance-note">
+          {`The book prints no Battle Value: it balances forces by agreed tonnage only (${bookName(own?.book ?? "BattleTech (Fourth Edition)")}, p. 38), and the sides may not match exactly.`}
+        </p>
+      )}
+
+      {bv !== undefined && name !== undefined && (
+      <>
       <h3>{name}</h3>
       {isBase ? (
         <p className="bt-hint">
@@ -301,6 +312,8 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
       <Disclosure label={`${name} breakdown`}>
         <BvBreakdown bv={bv} name={name} />
       </Disclosure>
+      </>
+      )}
       </>
       )}
 
@@ -369,7 +382,18 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
       )}
 
       <p className="bt-calc__cite">
-        {`${name}: ${bv.cite ? `${bookName(bv.cite.book)}, pp. ${String(bv.cite.firstPage)}-${String(bv.cite.lastPage)}.` : `${bookName("TechManual")}, Battle Value v4.1 (replaces pp. 302-314), tables pp. 315-317.`} ${ruleset.cost ? `Cost: ${costCite}. ` : ""}Pilot skill${ruleset.cost && record.omni === undefined ? " and the OmniMech choice" : ""} ${ruleset.cost && record.omni === undefined ? "are" : "is"} not saved with the 'Mech. Play rules it counts, from the play book of this 'Mech's edition: ${playCites(record.editionId)}`}
+        {[
+          bv === undefined || name === undefined
+            ? undefined
+            : `${name}: ${bv.cite ? `${bookName(bv.cite.book)}, pp. ${String(bv.cite.firstPage)}-${String(bv.cite.lastPage)}.` : `${bookName("TechManual")}, Battle Value v4.1 (replaces pp. 302-314), tables pp. 315-317.`}`,
+          ruleset.cost ? `Cost: ${costCite}.` : undefined,
+          bv === undefined
+            ? undefined
+            : `Pilot skill${ruleset.cost && record.omni === undefined ? " and the OmniMech choice" : ""} ${ruleset.cost && record.omni === undefined ? "are" : "is"} not saved with the 'Mech.`,
+          `Play rules it counts, from the play book of this 'Mech's edition: ${playCites(record.editionId)}`,
+        ]
+          .filter((part): part is string => part !== undefined)
+          .join(" ")}
       </p>
     </section>
   );

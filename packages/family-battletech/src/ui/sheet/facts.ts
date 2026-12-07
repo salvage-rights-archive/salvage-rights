@@ -72,15 +72,16 @@ export interface SheetFacts {
   inventory: InventoryLine[];
   /** `(LRM 5) 24, (AC/10) 10`, or "" when there is no ammunition. */
   ammo: string;
-  /** What the sheet calls the figure: BV2 or BV1, by the record's edition. */
-  bvLabel: "BV1" | "BV2";
-  battleValue: string;
+  /** What the sheet calls the figure: BV2 or BV1, by the record's edition. Absent where the book prints no Battle Value (the Fourth Edition), and the sheet
+   * prints no line: no label, no figure and no stand-in for one. */
+  bvLabel?: "BV1" | "BV2";
+  battleValue?: string;
   /** The BV1 an older edition works on the fitted record, when it carries one of that edition's items (plan 1998, task 5). */
   battleValueBeside?: string;
   /** The items whose BV2 is derived from the older book's rule rather than printed. */
   battleValueDerived?: string;
   /** Where the Battle Value came from: Mordel gave it, or we worked it out with the default pilot (Gunnery 4, Piloting 5). */
-  battleValueFrom: string;
+  battleValueFrom?: string;
   /** Under an edition with its own book, how the engine runs where its rules say it makes heat of its own (the extra-extralight engine, Maximum Tech p. 58), with the page. */
   engineHeatNote?: string;
   /** Under an edition with Level Three rules, when one changes the figure: why the book's unit tables print another (Level Two's), and the short form for the sheet's own line. */
@@ -163,9 +164,11 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   const layout = safeLayout(record, catalog);
   const structure = structurePoints(record);
   const codes = layout.supported ? layout.locations : (Object.keys(record.armor) as LocationCode[]);
+  // A book that prints no Battle Value of any kind (the Fourth Edition) has no label and no figure: the sheet prints no line, and nothing stands in for one.
+  const figureLabel = bvLabel(record.editionId, mechTypeOf(record).id);
   // A box design keeps its printed value only until it is changed; after that the figure is ours. mordel.net imports always keep theirs.
   // A source's figure (mordel.net, a printed sheet) is always BV2: under a BV1 label it is not the unit's figure, so the sheet prints ours.
-  const printed = bvLabel(record.editionId, mechTypeOf(record).id) === "BV1" ? undefined : record.source?.values.battleValue;
+  const printed = figureLabel === "BV2" ? record.source?.values.battleValue : undefined;
   const imported = record.source?.kind === "book" && changedSinceImport(record).size > 0 ? undefined : printed;
   const isBase = record.omni?.isBase === true;
   const enginePart = Object.hasOwn(ENGINE_TYPES.types, record.chassis.engine.type) ? ENGINE_TYPES.types[record.chassis.engine.type] : undefined;
@@ -178,7 +181,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
       ? { book: levelThree.book, page: levelThree.largeEngines.page }
       : enginePart?.rulesCite;
   const engineHeat = ruleset.rules === undefined || enginePart?.rules === undefined ? undefined : `${enginePart.rules}${heatCite === undefined ? "" : ` (${heatCite.book}, p. ${String(heatCite.page)})`}`;
-  const computed = imported === undefined && !isBase ? battleValueOf(record, catalog) : undefined;
+  const computed = figureLabel === undefined || imported !== undefined || isBase ? undefined : battleValueOf(record, catalog);
   const beside = computed === undefined ? undefined : bv1Beside(record, catalog);
   // An OmniMech configuration prints the level of its contents, never below Standard; the base prints its pod space where a Battle Value would go.
   const total = isBase ? weights(record, catalog.factsOf).total : null;
@@ -196,13 +199,15 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     frankenmech: record.frankenmech !== undefined,
     techBase: Object.hasOwn(TECH_BASE_NAMES, record.techBase) ? (TECH_BASE_NAMES[record.techBase] ?? record.techBase) : record.techBase,
     edition: editionLine(record.editionId, ruleset),
-    bvLabel: bvLabel(record.editionId, mechTypeOf(record).id),
+    ...(figureLabel === undefined ? {} : { bvLabel: figureLabel }),
     level: asksLevels(ruleset) ? levelRow(record.omni ? configurationLevel(record, catalog) : levelOfRecord(record, catalog), ruleset).label : undefined,
     year: record.year === null ? undefined : String(record.year),
     inventory: gothic && options.dazzle === true ? withDazzle(inventoryLines(record, catalog)) : inventoryLines(record, catalog),
     ammo,
-    battleValue: isBase ? DASH : imported !== undefined ? imported.toLocaleString("en-US") : `${computed?.complete === false ? "at least " : ""}${(computed?.total ?? 0).toLocaleString("en-US")}`,
-    battleValueFrom: isBase ? (total === null ? "the base has none" : `the base has none; pod space ${String(Math.round((record.tons - total) * 1000) / 1000)} tons`) : imported !== undefined ? (record.source?.kind === "book" ? "as printed on the sheet" : "mordel.net") : "calculated, pilot 4/5",
+    ...(figureLabel === undefined ? {} : {
+      battleValue: isBase ? DASH : imported !== undefined ? imported.toLocaleString("en-US") : `${computed?.complete === false ? "at least " : ""}${(computed?.total ?? 0).toLocaleString("en-US")}`,
+      battleValueFrom: isBase ? (total === null ? "the base has none" : `the base has none; pod space ${String(Math.round((record.tons - total) * 1000) / 1000)} tons`) : imported !== undefined ? (record.source?.kind === "book" ? "as printed on the sheet" : "mordel.net") : "calculated, pilot 4/5",
+    }),
     ...(beside === undefined ? {} : { battleValueBeside: `BV1 ${beside.atLeast ? "at least " : ""}${beside.total.toLocaleString("en-US")} (${beside.book})` }),
     ...(computed?.derivedItems === undefined || computed.derivedItems.length === 0 ? {} : { battleValueDerived: computed.derivedItems.join(", ") }),
     ...(computed?.levelThreeNote === undefined || computed.levelTwoTotal === undefined ? {} : { battleValueNote: { full: computed.levelThreeNote, short: `At Level Two ${computed.levelTwoTotal.toLocaleString("en-US")}` } }),

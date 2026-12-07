@@ -41,6 +41,8 @@ export interface EditionDiff {
   levelThree?: CompanionDiff;
   /** Unit types declared but not built yet (ready: false); the field goes once it is empty. */
   notReady?: readonly string[];
+  /** Set where the book prints no Battle Value of any kind (BattleTech, Fourth Edition, 1996): the edition answers no label and shows no figure, whatever its base's system. */
+  noBattleValue?: true;
   /** The ruleset's own fields that differ (its ladder, and what an edition calls a level). */
   ruleset?: { levels?: readonly RulesLevel[]; levelLabels?: Partial<Record<RulesLevel, string>> };
   rules?: DeepPartial<EditionRules>;
