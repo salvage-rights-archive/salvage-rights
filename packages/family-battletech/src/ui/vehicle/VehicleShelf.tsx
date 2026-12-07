@@ -8,7 +8,7 @@ import type { Catalog } from "../../rules/catalog";
 import { copyState, copyTargets, fitToEdition, lackNotes } from "../../rules/copy-edition";
 import type { Lack } from "../../rules/copy-edition";
 import { duplicateChassis } from "../../rules/omni-core";
-import { copyVehicleChassisToEdition, copyVehicleToEdition, vehicleLacks } from "../../rules/vehicle/copy";
+import { copyVehicleChassisToEdition, copyVehicleToEdition, vehicleChassisImportLacks, vehicleLacks } from "../../rules/vehicle/copy";
 import CopyEdition from "../editor/CopyEdition";
 import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
 import { vehicleCost } from "../../rules/vehicle/cost";
@@ -140,10 +140,14 @@ export default function VehicleShelf() {
   /**
    * What the edition a vehicle file landed in lacks of it, said after the import's own words: the vehicle read as a current-rules design (Total Warfare's lists, dates and levels) against that edition, each note once (plan 1998, task 13). A catalog that cannot be loaded leaves the words as they were, since the file is saved already.
    */
-  const importStatus = async (said: string, record: VehicleRecord): Promise<string> => {
+  const importStatus = async (said: string, unit: { kind: "record"; record: VehicleRecord } | { kind: "chassis"; chassis: VehicleChassis }): Promise<string> => {
     const at = catalog ?? await loadCatalog().catch(() => undefined);
     if (at === undefined) return said;
-    const lacks = lackNotes(record.editionId, vehicleLacks({ ...record, editionId: DEFAULT_EDITION }, record.editionId, at));
+    // An OmniVehicle chassis says it for its base and every configuration, each lack once.
+    const lacks =
+      unit.kind === "chassis"
+        ? lackNotes(unit.chassis.editionId, vehicleChassisImportLacks(unit.chassis, at))
+        : lackNotes(unit.record.editionId, vehicleLacks({ ...unit.record, editionId: DEFAULT_EDITION }, unit.record.editionId, at));
     return lacks.length === 0 ? said : `${said} ${lacks.join(" ")}`;
   };
 
@@ -176,11 +180,11 @@ export default function VehicleShelf() {
             if ("chassis" in result) {
               const chassis = fitToEdition(taken.has(result.chassis.id) ? { ...result.chassis, id: crypto.randomUUID() } : result.chassis);
               await storage.saveChassis(chassis);
-              setStatus("OmniVehicle imported.");
+              setStatus(await importStatus("OmniVehicle imported.", { kind: "chassis", chassis }));
             } else {
               const record = fitToEdition(taken.has(result.record.id) ? { ...result.record, id: crypto.randomUUID() } : result.record);
               await storage.save(record);
-              setStatus(await importStatus("Vehicle imported.", record));
+              setStatus(await importStatus("Vehicle imported.", { kind: "record", record }));
             }
             setEntries(await storage.list());
           } catch {

@@ -7,8 +7,10 @@ import { MemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { loadCatalog } from "../../rules/catalog";
 import { bipedRecord } from "../../rules/fixtures";
-import { hephaestusChassis, hephaestusPrime } from "../../rules/vehicle/fixtures";
+import { HEPHAESTUS_FIXED, hephaestusChassis, hephaestusPrime, mountOf } from "../../rules/vehicle/fixtures";
+import { vehicleOmni } from "../../rules/vehicle/omni";
 import { newVehicleRecord } from "../../rules/vehicle/vehicle";
+import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { toMechFile } from "../storage";
 import VehicleShelf from "./VehicleShelf";
 import { openVehicleStorage, toVehicleFile } from "./storage";
@@ -77,6 +79,27 @@ describe("the vehicle shelf's Import a vehicle file", () => {
     await waitFor(async () => expect(await ids()).toEqual(["mr"]));
     const saved = (await (await openVehicleStorage()).get("mr"))?.record;
     expect([saved?.year, saved?.rulesLevel]).toEqual([null, "experimental"]);
+  });
+
+  // A Rotary AC/5 is on no list of Master Rules (1998): both a plain vehicle and an OmniVehicle chassis imported under that edition say so (plan 1998, task 13).
+  const withRotary = (): VehicleRecord => ({ ...hephaestusPrime(), editionId: "master-rules-1998", mounts: [...hephaestusPrime().mounts, mountOf("rac", "rotary-ac-5-is", "t")] });
+
+  it("says what Master Rules (1998) lacks of a plain vehicle it imports", async () => {
+    const user = userEvent.setup();
+    shelf();
+    await user.upload(await input(), file(toVehicleFile(withRotary())));
+    await waitFor(async () => expect(await ids()).toEqual(["heph"]));
+    expect((await screen.findByRole("status")).textContent).toMatch(/^Vehicle imported\. .*Not in Master Rules \(1998\): Rotary AC\/5\./);
+  });
+
+  it("says what Master Rules (1998) lacks of an OmniVehicle chassis it imports, from its configurations, each lack once", async () => {
+    const user = userEvent.setup();
+    shelf();
+    await user.upload(await input(), file(toVehicleFile(vehicleOmni.split(withRotary(), HEPHAESTUS_FIXED, () => "prime", catalog))));
+    await waitFor(async () => expect(await ids()).toEqual(["heph"]));
+    const status = (await screen.findByRole("status")).textContent ?? "";
+    expect(status).toMatch(/^OmniVehicle imported\. .*Not in Master Rules \(1998\): Rotary AC\/5\./);
+    expect(status.split("Rotary AC/5").length - 1).toBe(1);
   });
 
   it("says plainly what it cannot read, and saves nothing", async () => {

@@ -55,7 +55,8 @@ async function expectLevels(page: Page) {
 test("build a 'Mech under Master Rules (1998), see its pages and levels, and copy it to Revised and back", async ({ page }, testInfo) => {
   test.setTimeout(180_000);
   const form = await pickEdition(page);
-  await expect(page.getByLabel("Edition", { exact: true }).locator("option")).toContainText([NAME]);
+  // Both older editions are offered by name in the Edition selector, Revised beside 1998.
+  await expect(page.getByLabel("Edition", { exact: true }).locator("option")).toContainText(["Master Rules, Revised", NAME]);
   await expect(form.getByLabel("Type", { exact: true }).locator("option")).toContainText(["BattleMech", "Battle armor", "Conventional infantry"]);
   for (const label of ["Year", "Era"]) await expect(form.getByLabel(label)).toHaveCount(0);
   // Nothing is built before the edition is picked: the form's own level control is the edition's.
@@ -191,24 +192,57 @@ test("the edition's home, editor and sheet have no axe violations in either them
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("1998 Scan record sheet");
   const sheetUrl = new URL(page.url());
   const sheetPath = `${sheetUrl.pathname.replace(/^\/salvage-rights/, "")}${sheetUrl.search}`;
+  // HOME carries the origin already; the scan list takes paths, as the editor and sheet paths are.
+  await scanEverywhere(page, testInfo, "mech", [`${CLASSIC}/home`, editorPath, sheetPath]);
+});
 
-  for (const theme of ["Light", "Dark"] as const) {
-    await chooseTheme(page, theme);
-    for (const path of [HOME, editorPath, sheetPath]) {
-      await page.goto(`${DEV}${path}`);
-      await scan(page, theme, path);
+/** Scans each path with axe in both themes at 1280 px and again at 320 px, where it must also not scroll sideways (plan 1998, task 13). */
+async function scanEverywhere(page: Page, testInfo: { outputPath: (name: string) => string }, label: string, paths: readonly string[]) {
+  for (const width of [1280, 320] as const) {
+    await page.setViewportSize({ width, height: width === 320 ? 700 : 900 });
+    for (const theme of ["Light", "Dark"] as const) {
+      await chooseTheme(page, theme);
+      for (const path of paths) {
+        await page.goto(`${DEV}${path}`);
+        await scan(page, theme, `${path} at ${String(width)} px`);
+        if (width === 320) await noSidewaysScroll(page, path);
+      }
+      await page.screenshot({ path: testInfo.outputPath(`1998-${label}-${String(width)}-${theme.toLowerCase()}.png`), fullPage: true });
     }
-    await page.goto(`${DEV}${HOME}`);
-    await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
-    await page.screenshot({ path: testInfo.outputPath(`1998-home-1280-${theme.toLowerCase()}.png`), fullPage: true });
   }
+  await page.setViewportSize({ width: 1280, height: 900 });
+}
 
-  await chooseTheme(page, "Light");
-  await page.setViewportSize({ width: 320, height: 700 });
-  for (const path of [HOME, editorPath, sheetPath]) {
-    await page.goto(`${DEV}${path}`);
-    await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
-    await noSidewaysScroll(page, path);
-  }
-  await page.screenshot({ path: testInfo.outputPath("1998-editor-320-light.png"), fullPage: true });
+test("the edition's tank, platoon and battle armor screens and their sheets have no axe violations in either theme, at 1280 and at 320 px", async ({ page }, testInfo) => {
+  test.setTimeout(300_000);
+  const tankEditor = await start(page, "1998 Scan Tank", "Tracked", async (form) => {
+    await form.getByLabel("Tonnage").fill("40");
+  });
+  await page.getByLabel("Armor tons").fill("5");
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  const tankSheet = tankEditor.replace("vehicle-editor", "vehicle-sheet");
+
+  const platoonEditor = await start(page, "1998 Scan Rifles", "Conventional infantry", async (form) => {
+    await form.getByLabel("Platoon type").selectOption({ label: "Foot platoon, rifles" });
+  });
+  const pid = new URL(page.url()).searchParams.get("id") ?? "";
+
+  const suitEditor = await start(page, "1998 Scan Point", "Battle armor", async (form) => {
+    await form.getByLabel("Tech base").selectOption({ label: "Clan" });
+    await form.getByLabel("Suit", { exact: true }).selectOption({ label: "Elemental" });
+  });
+  await page.getByLabel("Weapon set").selectOption({ label: "Small laser" });
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByText("Saved.")).toBeVisible();
+  const bid = new URL(page.url()).searchParams.get("id") ?? "";
+
+  await scanEverywhere(page, testInfo, "units", [
+    tankEditor,
+    tankSheet,
+    platoonEditor,
+    `${CLASSIC}/infantry-sheet?id=${encodeURIComponent(pid)}`,
+    suitEditor,
+    `${CLASSIC}/battlearmor-sheet?id=${encodeURIComponent(bid)}`,
+  ]);
 });
