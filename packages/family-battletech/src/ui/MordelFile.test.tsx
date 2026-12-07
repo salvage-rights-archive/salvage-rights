@@ -68,8 +68,11 @@ describe("Importing a Mordel file on the Classic home", () => {
     renderClassic();
     await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(omni, "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: /Test Strider/ })).toBeTruthy();
+    // The chassis is saved as the editor opens; wait for the store, as the test above does.
+    await waitFor(async () => {
+      expect(await (await openFamilyStorage()).list()).toHaveLength(1);
+    });
     const saved = await (await openFamilyStorage()).list();
-    expect(saved).toHaveLength(1);
     expect(saved[0]?.chassis).toBeDefined();
     const made: string[] = [];
     const create = vi.spyOn(URL, "createObjectURL").mockImplementation((blob) => {

@@ -1190,6 +1190,13 @@ a.bt-button {
   &__detail {
     color: var(--sr-ink-muted);
   }
+
+  // Other names, whole line under the facts: what the record sheets and other tools call the item.
+  &__names {
+    flex-basis: 100%;
+    color: var(--sr-ink-muted);
+    font-size: 0.9em;
+  }
 }
 
 // ---------------------------------------------------------------------------------------------------------------

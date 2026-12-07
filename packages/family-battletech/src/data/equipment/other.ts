@@ -57,6 +57,7 @@ import type { EquipmentGroup } from "../../rules/catalog";
 
 const IO = "Interstellar Operations: Alternate Eras";
 const TO = "Tactical Operations: Advanced Units and Equipment";
+const URBANFEST = "PseudoTech Expansion Pack: UrbanFest";
 
 export const OTHER: EquipmentGroup[] = [
   {
@@ -94,6 +95,17 @@ export const OTHER: EquipmentGroup[] = [
       // Jumping MP up to the Running MP; 2 heat a hex jumped, at least 6 (data/bv.ts). Introduced 3022 (Federated Suns); the improved jump jet is
       // its standard production (3069). The page prints no price, so it is priced as the standard jet it is built as (data/cost.ts).
       { id: "prototype-improved-jump-jet-is", name: "Prototype Improved Jump Jet", aliases: ["Prototype Improved Jump Jets", "Improved (Prototype) Jump Jet", "Improved Jump Jet (Prototype)", "IJJ-P"], tons: "jump-jet", slots: 1, availability: [{ from: 3022 }], locations: ["CT", "LT", "RT", "LL", "RL", "FLL", "FRL", "RLL", "RRL"] },
+    ],
+  },
+  {
+    defaults: { kind: "jump-jet", techBase: "inner-sphere", cite: { book: IO, page: 211 }, playCite: { book: IO, page: 210 }, checked: "text", rulesLevel: "experimental" },
+    items: [
+      // Primitive prototype jump jets (entry printed p. 114): the Terran Hegemony's first jets, 2464, before standard production in 2471. Same mass, slots and
+      // mounting rules as standard jump jets, the same heat, and a landing after a jump takes a Piloting Skill Roll at +3. A Primitive 'Mech built after 2470
+      // may still mount them (p. 117), so they have no end date. Table (pp. 210-211, read from the text extract): type PE, heat x1, Experimental, C/F-X-X,
+      // 2464P, cost "TT x 200 x (Jump)^2" for all the jets together (p. 211's note), weight as standard, 1 slot on a 'Mech. The cost is the standard jets'
+      // formula, so they are priced as standard jets are (rules/cost.ts).
+      { id: "primitive-prototype-jump-jet-is", name: "Primitive Prototype Jump Jet", aliases: ["Primitive Prototype Jump Jets", "Prototype Jump Jet", "Prototype Jump Jets"], tons: "jump-jet", slots: 1, availability: [{ from: 2464 }], locations: ["CT", "LT", "RT", "LL", "RL", "FLL", "FRL", "RLL", "RRL"] },
     ],
   },
   {
@@ -510,6 +522,15 @@ export const OTHER: EquipmentGroup[] = [
       { id: "partial-wing-is", pod: false, podCite: { book: TO, page: 104 }, name: "Partial Wing", aliases: ["Partial Wing (IS)", "Partial Wing ('Mech)"], tons: "partial-wing-is", slots: 4, availability: [{ from: 3074 }], locations: ["LT", "RT"], perMech: 2, splitWeight: true },
       // UMU (p. 107): placed and weighed as jump jets
       { id: "umu-is", name: "UMU", aliases: ["UMUs", "Underwater Maneuvering Unit"], tons: "jump-jet", slots: 1, availability: [{ from: 3066 }], locations: ["CT", "LT", "RT", "LL", "RL", "FLL", "FRL", "RLL", "RRL"], checked: "page" },
+    ],
+  },
+  {
+    // PseudoTech Expansion Pack: UrbanFest (p. 16), licensed but not canon: a tenth of the 'Mech rounded up to the half ton, three slots in each side
+    // torso. Each torso's group faces the front or the rear (the mount's `rear`): both front an apron, both rear a cape, one of each a poncho. The
+    // book prints no price, Battle Value or dates; the year is that of the earliest design that carries it (3140), so it is marked inferred.
+    defaults: { kind: "other", techBase: "inner-sphere", cite: { book: URBANFEST, page: 16 }, checked: "page", rulesLevel: "licensed-noncanon", yearsInferred: true },
+    items: [
+      { id: "chain-drape-is", name: "Chain Drape", aliases: ["Chain Drape (Cape)", "Chain Drape (Apron)", "Chain Drape (Poncho)"], tons: "chain-drape", slots: 3, availability: [{ from: 3140 }], locations: ["LT", "RT"], perMech: 2, splitWeight: true, rearOnlyOn: { quad: true, cockpits: ["torso-mounted", "vrpp"] } },
     ],
   },
   {

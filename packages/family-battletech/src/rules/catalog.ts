@@ -87,6 +87,8 @@ export interface EquipmentRow {
   /** The fixed-count mounts are parts of one item: its weight (a number or a formula) is the whole item's, shared equally between the
    * mounts, and it is priced once. Absent: each mount is a whole item (an actuator enhancement on each leg). */
   splitWeight?: true;
+  /** The bodies on which every mount of the item must face the rear: a four-legged 'Mech, and the cockpits named (chassis cockpit ids). */
+  rearOnlyOn?: { quad?: true; cockpits?: string[] };
   /** The unit types that may mount the item (data/units.ts); absent means a BattleMech and an IndustrialMech. */
   units?: UnitId[];
   /** What differs for another unit type where the book prints a separate column (weight, slots, heat, damage, range). */
@@ -514,6 +516,8 @@ const shortMunition = (name: string) => name.replace(/ Ammo$/, "").replace(/ (Mi
  * too when the row has no figure. Items come in the order of their first bin. */
 export function ammoLines(record: MechRecord, catalog: Catalog): AmmoLine[] {
   const totals = new Map<string, AmmoLine & { tons: number }>();
+  // The standard ammunition each special munition's bins are loaded as (`Mount.loadedAs`), where every bin of it says.
+  const loaded = new Map<string, Set<string | undefined>>();
   for (const mount of record.mounts) {
     const row = mount.equipmentId === null ? undefined : catalog.rowFor(mount.equipmentId, record.editionId);
     if (row?.kind !== "ammunition") continue;
@@ -523,11 +527,15 @@ export function ammoLines(record: MechRecord, catalog: Catalog): AmmoLine[] {
     entry.tons += tons;
     if (perBin !== undefined) entry.shots = (entry.shots ?? 0) + perBin;
     totals.set(row.id, entry);
+    loaded.set(row.id, (loaded.get(row.id) ?? new Set()).add(mount.loadedAs));
   }
   return [...totals.entries()].map(([id, { tons, ...line }]): AmmoLine => {
     const seen = catalog.rowFor(id, record.editionId);
     const feeds = seen?.feeds;
     if (!feeds) return line;
+    const as = [...(loaded.get(id) ?? [])];
+    const standard = as.length === 1 && as[0] !== undefined ? catalog.rowFor(as[0], record.editionId) : undefined;
+    if (standard?.shotsPerTon !== undefined) return { ...line, shots: shotsOf(standard.shotsPerTon, tons, seen?.shotsFactor ?? 1, feeds), short: shortMunition(line.name) };
     const choices = launcherShots(record, catalog, feeds).map((c) => ({ launcher: c.launcher, shots: shotsOf(c.perTon, tons, seen?.shotsFactor ?? 1, feeds) }));
     const distinct = new Set(choices.map((c) => c.shots));
     if (distinct.size === 0) return line;

@@ -671,12 +671,13 @@ export default function HomePage() {
           const catalog = await loadCatalog();
           const result = fromMtf(text, catalog, edition, new Date().toISOString(), () => crypto.randomUUID());
           if (!result.ok) message = result.message;
-          else if (result.fixedIds !== undefined && storage) {
+          else if (result.fixedIds !== undefined) {
             // An OmniMech file that marks its pods comes in as a chassis: the base and the file's configuration, saved and opened in the editor.
+            // The store is opened here if the page has not opened it yet, so a file chosen at once is not read as a plain 'Mech.
             const omni = importOmniSingle(result.record, catalog, () => crypto.randomUUID(), "A unit file holds one configuration.", result.fixedIds);
             const chassis = fitToEdition(omni.chassis);
             try {
-              await storage.saveOmni(chassis);
+              await (storage ?? (await openFamilyStorage())).saveOmni(chassis);
               void navigate(`/battletech/classic/editor?id=${encodeURIComponent(chassis.id)}`, { state: { notes: [...lackNotes(chassis.editionId, omniImportLacks(chassis, catalog)), ...omni.notes, ...result.notes] } });
             } catch {
               message = STORAGE_WRITE_FAILED;

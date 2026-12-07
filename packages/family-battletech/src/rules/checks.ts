@@ -37,7 +37,7 @@ import { ammoFamily, heatSinkTypeOf, locationsFor, mountableOn, mountsRequired, 
 import { heatSinkMixAllowed, levelAtLeast, levelIn, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase } from "./levels";
 import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDates, superheavyPhase } from "./time";
 import type { Catalog, EquipmentRow } from "./catalog";
-import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
+import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
 import { locationName, type Layout, type LocationCode, type MechRecord, type Mount } from "./mech";
 import { mechOmni } from "./omni";
 import { mountedShields, missingActuators, shieldStats } from "./shields";
@@ -520,6 +520,13 @@ function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
       }
     }
     if (!row || !mount.location) continue;
+    // An item that must face the rear on some bodies (a chain drape on a four-legged 'Mech or with a torso-mounted cockpit is a cape).
+    const rearOnly = row.rearOnlyOn;
+    if (rearOnly && !mount.rear) {
+      const four = rearOnly.quad === true && (configurationOf(record.configuration)?.name === "Quad" || record.configuration === "quad");
+      const cockpit = rearOnly.cockpits?.includes(record.chassis.cockpit) === true;
+      if (four || cockpit) out.push(finding("placement", "error", `${mount.name} must face the rear on ${four ? "a four-legged 'Mech" : `a 'Mech with the ${partName(COCKPITS, record.chassis.cockpit)} cockpit`}.`, { where, cite: row.cite }));
+    }
     // A superheavy 'Mech may mount the Heavy Gauss rifle in an arm (IO:AE printed p.157).
     const allowed = superheavyOf(record) && /^heavy-gauss-rifle-/.test(row.id) ? undefined : locationsFor(row, record.configuration);
     // Both parts of a split weapon must be in places the item may go (the heavy Gauss rifle's torsos, p.219).
@@ -1567,8 +1574,12 @@ function splitCheck({ record, catalog }: CheckInput): Finding[] {
       out.push(finding("split", "error", `${mount.name} may not be split on an IndustrialMech; only the AC/20, Ultra AC/20, LB 20-X AC and heavy Gauss rifle may.`, { where, cite: tm(74) }));
     }
     const isLeg = (loc: LocationCode | null) => loc !== null && !["HD", "CT", "LT", "RT", "LA", "RA"].includes(loc);
-    const leg = [mount.location, split.location].find(isLeg);
-    if (leg) {
+    const more = spreadOf(mount);
+    const leg = [mount.location, split.location, ...more.map((p) => p.location)].find(isLeg);
+    if (more.length > 0) {
+      const places = [mount.location, split.location, ...more.map((p) => p.location)].flatMap((loc) => (loc ? [locationName(loc)] : []));
+      out.push(finding("split", "error", `${mount.name} is laid over ${num(places.length)} locations (${places.join(", ")}); a split weapon lies in two adjacent locations.`, { where, cite: tm(57) }));
+    } else if (leg) {
       out.push(finding("split", "error", `${mount.name} is split into the ${locationName(leg)}; a split weapon may not go in a leg.`, { where, cite: tm(57) }));
     } else if (!canSplitBetween(mount.location, split.location)) {
       const first = mount.location ? `the ${locationName(mount.location)}` : "no location";
