@@ -7,7 +7,7 @@
 // omni, omni_base_id, canon, sources, battle_value, cost, fluff.
 import { bvLabel } from "../../data/editions";
 import { rulesetOf } from "../../data/rulesets";
-import { VEHICLE_ARMOR, VEHICLE_ENGINES } from "../../data/vehicle";
+import { LARGE_VEHICLE_ENGINE, VEHICLE_ARMOR, VEHICLE_ENGINES, VEHICLE_RULES } from "../../data/vehicle";
 import type { MotiveId } from "../../data/vehicle";
 import { setYear } from "../availability";
 import type { Catalog, EquipmentRow } from "../catalog";
@@ -21,7 +21,7 @@ import { vehicleLowestLevel } from "./copy";
 import { vehicleCost } from "./cost";
 import { vehicleOmni } from "./omni";
 import type { VehicleChassis, VehicleConfiguration } from "./omni";
-import { armorLocations, armorTonsFor, engineRating, newVehicleRecord } from "./vehicle";
+import { NO_ENGINE, TURRET_ITEMS, armorLocations, armorTonsFor, baseRating, engineRating, levelThreeOf, newVehicleRecord, vehicleRulesOf } from "./vehicle";
 import type { VehicleMount, VehicleRecord } from "./vehicle";
 
 export type VehicleMordelImport = { ok: true; record: VehicleRecord; notes: string[]; fixedIds?: string[] } | { ok: false; message: string };
@@ -30,7 +30,7 @@ type Json = Record<string, unknown>;
 const isObject = (x: unknown): x is Json => typeof x === "object" && x !== null && !Array.isArray(x);
 
 /** Mordel's location codes for a combat vehicle and ours (`BD` is the body, which holds what has no arc). */
-const LOCATIONS: Record<string, string> = { FR: "f", LS: "l", RS: "r", RR: "b", TU: "t", RO: "rot", BD: "body" };
+const LOCATIONS: Record<string, string> = { FR: "f", LS: "l", RS: "r", RR: "b", TU: "t", RO: "rot", BD: "body", FRRS: "fr", FRLS: "fl", RRRS: "br", RRLS: "bl" };
 
 /** Mordel's configuration words for a combat vehicle, with case and punctuation removed, and our motive types. */
 const MOTIVES: Record<string, MotiveId> = {
@@ -132,6 +132,8 @@ function convert(response: unknown, catalog: Catalog, editionId: string, _now: s
       note(`Mordel gave no ${label}; the standard one is used.`);
       return undefined;
     }
+    // No engine: a trailer's (TechManual p. 99); the rules check reports it on anything else.
+    if (kind === "engine" && raw.toLowerCase() === "none") return NO_ENGINE;
     const tech = techOf(part?.["technology"], `${label} technology`);
     const id = mordelPartId(kind, raw, tech === undefined ? unitClan : tech === "clan");
     if (id === undefined) {
@@ -144,6 +146,10 @@ function convert(response: unknown, catalog: Catalog, editionId: string, _now: s
   const engine = sect(unit["engine"], "engine");
   const engineType = partOf("engine", "engine", VEHICLE_ENGINES);
   if (engineType !== undefined) record.engine = { type: engineType };
+  // MegaMek writes a large engine as its smaller kind with a rating over 400 (TO:AUE p. 120): the large twin, where the edition has one.
+  const twin = own(LARGE_VEHICLE_ENGINE.twins, record.engine.type);
+  const raw = baseRating(record);
+  if (twin !== undefined && raw !== null && raw > VEHICLE_RULES.engine.max && (vehicleRulesOf(record) === undefined || Object.hasOwn(levelThreeOf(record)?.engines ?? {}, twin))) record.engine = { type: twin };
   const armorPart = sect(unit["armor"], "armor");
   const armorType = partOf("armor", "armor", VEHICLE_ARMOR);
   if (armorType !== undefined) record.armor.type = armorType;
@@ -156,7 +162,12 @@ function convert(response: unknown, catalog: Catalog, editionId: string, _now: s
   // The turret
   const turretWord = (str(unit["turret_config"], "turret configuration") ?? "none").toLowerCase();
   record.turret = turretWord !== "none" && record.motive !== "vtol";
-  if (turretWord !== "none" && turretWord !== "single") note(`Mordel gives the turret as "${turretWord}"; this tool builds one turret here, so everything Mordel puts in a turret is in the one turret. The rules check reports what does not fit.`);
+  // A dual turret's second turret ("TU2") and a VTOL's chin turret ("TU" on a VTOL) are locations of their own (TO:AUE pp. 159-160); the turret items that give
+  // them are added after the equipment.
+  const dual = turretWord === "dual" && record.turret;
+  const chin = turretWord !== "none" && record.motive === "vtol";
+  if (turretWord !== "none" && !["single", "dual", "chin"].includes(turretWord)) note(`Mordel gives the turret as "${turretWord}"; this tool builds one turret here, so everything Mordel puts in a turret is in the one turret. The rules check reports what does not fit.`);
+  const turretPlace = (code: string): string => (code === "TU2" && dual ? "t2" : chin ? "ch" : "t");
 
   // Armor by location
   for (const loc of Object.keys(record.armor.points)) delete record.armor.points[loc];
@@ -165,7 +176,7 @@ function convert(response: unknown, catalog: Catalog, editionId: string, _now: s
     for (const item of locations) {
       const entry = sect(item, "location entry");
       const code = str(entry?.["code"], "location code")?.toUpperCase();
-      const loc = code === undefined ? undefined : (own(LOCATIONS, code) ?? (code.startsWith("TU") ? "t" : undefined));
+      const loc = code === undefined ? undefined : code.startsWith("TU") ? turretPlace(code) : own(LOCATIONS, code);
       if (!entry || !loc) {
         if (entry) note(`A location${code ? ` called "${code}"` : ""} is not one a combat vehicle has here and was skipped.`);
         continue;
@@ -187,6 +198,7 @@ function convert(response: unknown, catalog: Catalog, editionId: string, _now: s
   if (list !== undefined && list !== null && !Array.isArray(list)) wrong("equipment list");
   const fixedFlags = new Map<string, boolean>();
   let entries = 0;
+  let sponsons = false;
   /** Ammunition bins of one row in one place are one mount of so many tons. */
   const bins = new Map<string, VehicleMount>();
   (Array.isArray(list) ? list : []).forEach((item, index) => {
@@ -198,10 +210,15 @@ function convert(response: unknown, catalog: Catalog, editionId: string, _now: s
     }
     entries += 1;
     const code = str(entry["location"], `${name} location`)?.toUpperCase();
-    const loc = code === undefined ? "body" : (own(LOCATIONS, code) ?? (code.startsWith("TU") ? "t" : code.toLowerCase()));
+    const sponson = entry["sponson_turret"] === true;
+    const placed = code === undefined ? "body" : code.startsWith("TU") ? turretPlace(code) : (own(LOCATIONS, code) ?? code.toLowerCase());
+    // An item in a sponson turret is in the sponson on its side (TO:AUE p. 160).
+    // A super-heavy vehicle's corner facings are on its left or right side.
+    const loc = sponson && ["l", "fl", "bl"].includes(placed) ? "sl" : sponson && ["r", "fr", "br"].includes(placed) ? "sr" : placed;
+    if (sponson) sponsons = true;
+    if (sponson && loc === placed) note(`${name} is in a sponson turret, but not on a side; it is kept where Mordel puts it.`);
     if (code !== undefined && loc === code.toLowerCase()) note(`${name} is in "${code}", a location this tool does not know; it is left there for the rules check to report.`);
     if (loc === "t" && !record.turret) note(`${name} is in a turret, and the vehicle has none here; the rules check reports it.`);
-    if (entry["sponson_turret"] === true) note(`${name} is in a sponson turret; this tool keeps it on its side, where the rules check reads it.`);
     const tech: TechBase = techOf(entry["technology"], `${name} technology`) ?? (unitClan ? "clan" : "inner-sphere");
     // A file reader that has found the row already (rules/vehicle/blk.ts) gives its id, and an ammunition bin's tons.
     const givenId = typeof entry["row_id"] === "string" ? entry["row_id"] : undefined;
@@ -211,7 +228,8 @@ function convert(response: unknown, catalog: Catalog, editionId: string, _now: s
       let row = looked.row;
       // A half-ton row (the machine gun's) holds its shots in half a ton; a vehicle keeps the full-ton row and says the tons (TM p. 107).
       const half = /-half(-|$)/.test(row.id) ? catalog.byId(row.id.replace(/-half(?=-|$)/, "")) : undefined;
-      const tonsOf = givenTons ?? (half !== undefined ? 0.5 : 1);
+      // A file's bin is a ton; a round that weighs more than a ton (a cruise missile, 25 tons, TO:AUE p. 601 table) is one round a line.
+      const tonsOf = givenTons ?? (half !== undefined ? 0.5 : Math.max(1, row.tonsPerShot ?? 1));
       if (half !== undefined) row = half;
       const fixedFlag = entry["fixed"];
       const loadedAs = typeof entry["loaded_as"] === "string" ? entry["loaded_as"] : undefined;
@@ -265,6 +283,22 @@ function convert(response: unknown, catalog: Catalog, editionId: string, _now: s
     if (typeof fixedFlag === "boolean") fixedFlags.set(mount.id, fixedFlag);
     else if (fixedFlag !== undefined && fixedFlag !== null) wrong(`${name} fixed flag`);
   });
+  // The extra turrets: under Level Three they are options of the vehicle; under the current rules the turret item, in the body and part of an OmniVehicle's base.
+  const extra = { second: dual, sponsons, chin };
+  if (levelThreeOf(record) !== undefined) {
+    const turrets = { ...(dual ? { second: true as const } : {}), ...(sponsons ? { sponsons: true as const } : {}), ...(chin ? { chin: true as const } : {}) };
+    if (Object.keys(turrets).length > 0) record.levelThree = { ...record.levelThree, turrets };
+  } else {
+    for (const [key, stem] of Object.entries(TURRET_ITEMS) as [keyof typeof TURRET_ITEMS, string][]) {
+      // MegaMek's file may list the turret item itself (a sponson turret line): one is enough.
+      if (!extra[key] || record.mounts.some((m) => stemOf(m.equipmentId ?? "") === stem)) continue;
+      const row = catalog.byId(`${stem}-${unitClan ? "clan" : "is"}`) ?? catalog.byId(`${stem}-is`);
+      if (!row) continue;
+      const mount: VehicleMount = { id: `mount-${stem}`, equipmentId: row.id, name: row.name, location: "body" };
+      record.mounts.push(mount);
+      if (fixedFlags.size > 0) fixedFlags.set(mount.id, true);
+    }
+  }
   if (bins.size > 0) note("Mordel lists ammunition as bins of so many shots; each is read as that share of a ton of its row's ammunition, and the bins of one kind in one place are one bin here. Check the ammunition.");
 
   // The engine rating Mordel gives against ours

@@ -12,7 +12,7 @@ import type { BookPage } from "../../data/vehicle";
 import { ammoBinPrice, perTonCost, priceOf, roundUpCents } from "../cost";
 import type { Catalog } from "../catalog";
 import { partInBook } from "./availability";
-import { amplifierTons, armorTonsByType, extraTurretTons, patchworkActive, sponsonTons, engineRating, freeHeatSinks, isFusion, itemFacts, liftTons, motiveRowOf, rowOf, structureTons, controlTons, turretTons } from "./vehicle";
+import { amplifierTons, armorTonsByType, extraTurretTons, patchworkActive, sponsonTons, engineRating, freeHeatSinks, itemFacts, vehicleEngineOf, liftTons, motiveRowOf, rowOf, structureTons, controlTons, turretTons } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 import { own, stemOf } from "../walk";
 
@@ -54,12 +54,14 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
   // The engines of Maximum Tech, Revised's Combined Engines Table (p. 58) are priced from the one engine cost table.
   const level3 = edition?.rules.levelThree;
   const level3Engine = level3 !== undefined && own(level3.engines, record.engine.type) !== undefined && partInBook("engines", record.engine.type, record);
-  const perRating = own(VEHICLE_COST.engine, record.engine.type) ? VEHICLE_COST.engine[record.engine.type] : level3Engine ? own(ENGINE_COST.rows, record.engine.type)?.perRating : undefined;
+  // The advanced engines of TO:AUE (pp. 119-120) are priced from the one engine cost table too (p. 219).
+  const advanced = vehicleEngineOf(record.engine.type)?.cite !== undefined;
+  const perRating = own(VEHICLE_COST.engine, record.engine.type) ? VEHICLE_COST.engine[record.engine.type] : level3Engine || advanced ? own(ENGINE_COST.rows, record.engine.type)?.perRating : undefined;
   if (edition && !edition.rules.engines.includes(record.engine.type) && !level3Engine) unpriced.push({ name: "the engine", why: `${edition.book.book} does not list it` });
   else if (rating === null || perRating === undefined) unpriced.push({ name: "the engine", why: perRating === undefined ? "the cost table has no such engine" : "its rating is not known" });
   else add("Engine", (perRating * rating * record.tons) / VEHICLE_COST.engineDivisor, `${money(perRating)} x ${String(rating)} x ${String(record.tons)} / ${String(VEHICLE_COST.engineDivisor)}`);
   // Heat sinks: a fusion engine's first ten are free; with any other engine every sink is paid for.
-  const paid = Math.max(0, record.heatSinks.count - (isFusion(record.engine.type) ? freeHeatSinks(record) : 0));
+  const paid = Math.max(0, record.heatSinks.count - freeHeatSinks(record));
   if (paid > 0) add("Heat sinks", VEHICLE_COST.heatSinkEach * paid, `${money(VEHICLE_COST.heatSinkEach)} x ${String(paid)}`);
   // The advanced armor types are priced per ton as the 'Mech table prices them (TO:AUE p. 217, IO:AE p. 215).
   // Patchwork armor is priced by location: each type's tons at that type's price (Maximum Tech p. 75; the weight is worked per location, `armorTonsByType`).
@@ -114,7 +116,10 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
     else if ("perTon" in found.price) add(row.name, perTonCost(found.price.perTon, facts.tons ?? 0), `${money(found.price.perTon)} x ${String(Math.ceil(facts.tons ?? 0))} t`, at);
     else if ("perWeight" in found.price) add(row.name, found.price.perWeight * (facts.tons ?? 0) + (found.price.base ?? 0), `${money(found.price.perWeight)} x ${String(facts.tons ?? 0)} t`, at);
     else if ("perUnitTon" in found.price) add(row.name, found.price.perUnitTon * record.tons, `${money(found.price.perUnitTon)} x ${String(record.tons)}`, at);
-    else if ("perUnitTonSquared" in found.price) add(row.name, found.price.perUnitTonSquared * record.tons * record.tons, `${money(found.price.perUnitTonSquared)} x ${String(record.tons)} x ${String(record.tons)}`, at);
+    else if ("perUnitTonAmountSquared" in found.price) {
+      const n = m.amount ?? row.amount?.min ?? 0;
+      add(row.name, found.price.perUnitTonAmountSquared * record.tons * n * n, `${money(found.price.perUnitTonAmountSquared)} x ${String(record.tons)} x ${String(n)} x ${String(n)}`, at);
+    } else if ("perUnitTonSquared" in found.price) add(row.name, found.price.perUnitTonSquared * record.tons * record.tons, `${money(found.price.perUnitTonSquared)} x ${String(record.tons)} x ${String(record.tons)}`, at);
     else if ("perRating" in found.price) add(row.name, found.price.perRating * (engineRating(record) ?? 0), `${money(found.price.perRating)} x ${String(engineRating(record) ?? 0)}`, at);
     else if ("perAmount" in found.price) add(row.name, found.price.perAmount * (m.amount ?? row.amount?.min ?? 0), `${money(found.price.perAmount)} x ${String(m.amount ?? row.amount?.min ?? 0)}`, at);
     else unpriced.push({ name: row.name, why: "its price depends on the 'Mech's engine" });

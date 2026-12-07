@@ -118,6 +118,7 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
+    // A combat vehicle may mount the Machine Gun Array and Artemis IV: the table's CV column prints 1 for the array and for each "launcher + Artemis IV" line (TechManual pp. 342-343, read against the page images).
     defaults: { kind: "other", techBase: "inner-sphere", cite: { book: "TechManual", page: 342 }, checked: "page" },
     items: [
       // Electronics, CASE and fire control (Inner Sphere)
@@ -127,10 +128,10 @@ export const OTHER: EquipmentGroup[] = [
       { id: "c3-computer-slave-is", name: "C3 Computer (Slave)", tons: 1, slots: 1, heat: 0, availability: [{ from: 3050 }], prototypeYear: 3039, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { note: "Support vehicle: 1* slots" } } },
       { id: "improved-c3-computer-is", name: "Improved C3 Computer", aliases: ["C3i"], tons: 2.5, slots: 2, heat: 0, availability: [{ from: 3062 }], prototypeYear: 3052, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1, note: "Support vehicle: 1* slots" } } },
       { id: "guardian-ecm-suite-is", name: "Guardian ECM Suite", aliases: ["ECM Suite (Guardian)"], tons: 1.5, slots: 2, type: "E", heat: 0, range: [0, 0, 0, 6], availability: [{ from: 2597, to: 2845 }, { from: 3045 }], prototypeYear: 2595, units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft"], by: { vehicle: { slots: 1, note: "Support vehicle: 2 slots" }, aero: { slots: 1 }, smallcraft: { slots: 1 } } },
-      { id: "machine-gun-array-is", name: "Machine Gun Array", aliases: ["Machine Gun Array Module", "Light Machine Gun Array Module", "Heavy Machine Gun Array Module"], tons: 0.5, slots: 1, availability: [{ from: 3068 }], prototypeYear: 3066, needs: "machine-gun" },
+      { id: "machine-gun-array-is", name: "Machine Gun Array", aliases: ["Machine Gun Array Module", "Light Machine Gun Array Module", "Heavy Machine Gun Array Module"], tons: 0.5, slots: 1, availability: [{ from: 3068 }], prototypeYear: 3066, needs: "machine-gun", units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
       { id: "tag-is", bayClass: "Laser", name: "TAG", tons: 1, slots: 1, type: "E", heat: 0, range: [0, 5, 9, 15], availability: [{ from: 2600, to: 2835 }, { from: 3044 }], prototypeYear: 2593, units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship"] },
       // Artemis IV (Inner Sphere); weight and slots are derived, see the file header
-      { id: "artemis-iv-is", name: "Artemis IV", aliases: ["Artemis IV FCS", "Artemis IV Fire-Control System"], tons: 1, slots: 1, availability: [{ from: 2598, to: 2855 }, { from: 3035 }], prototypeYear: 2592, needs: "launcher", checked: "text" },
+      { id: "artemis-iv-is", name: "Artemis IV", aliases: ["Artemis IV FCS", "Artemis IV Fire-Control System"], tons: 1, slots: 1, availability: [{ from: 2598, to: 2855 }, { from: 3035 }], prototypeYear: 2592, needs: "launcher", checked: "text", units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 0 } } },
     ],
   },
   {
@@ -146,10 +147,11 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
+    // The targeting computer's CV column prints 1 (TechManual pp. 342-343); a support vehicle needs advanced fire control for one (p. 238), not a combat vehicle.
     defaults: { kind: "other", techBase: "inner-sphere", cite: { book: "TechManual", page: 238 }, checked: "page" },
     items: [
       // Targeting Computer (Inner Sphere): weight and slots from the direct-fire weapons mounted
-      { id: "targeting-computer-is", name: "Targeting Computer", tons: "targeting-computer-is", slots: "targeting-computer-is", heat: 0, availability: [{ from: 3062 }], prototypeYear: 3052 },
+      { id: "targeting-computer-is", name: "Targeting Computer", tons: "targeting-computer-is", slots: "targeting-computer-is", heat: 0, availability: [{ from: 3062 }], prototypeYear: 3052, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
     ],
   },
   {
@@ -225,7 +227,7 @@ export const OTHER: EquipmentGroup[] = [
       { id: "active-probe-clan", name: "Active Probe", tons: 1, slots: 1, type: "E", heat: 0, range: [0, 0, 0, 5], availability: [{ from: 2832 }], prototypeYear: 2830, units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft"] },
       { id: "light-active-probe-clan", name: "Light Active Probe", tons: 0.5, slots: 1, type: "E", heat: 0, range: [0, 0, 0, 3], availability: [{ from: 2900 }], prototypeYear: 2890, units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft", "dropship"], by: { dropship: { slots: 0 } } },
       { id: "ecm-suite-clan", name: "ECM Suite", tons: 1, slots: 1, type: "E", heat: 0, range: [0, 0, 0, 6], availability: [{ from: 2832 }], prototypeYear: 2830, units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft"] },
-      { id: "machine-gun-array-clan", name: "Machine Gun Array", aliases: ["Machine Gun Array Module", "Light Machine Gun Array Module", "Heavy Machine Gun Array Module"], tons: 0.25, slots: 1, availability: [{ from: 3069 }], needs: "machine-gun" },
+      { id: "machine-gun-array-clan", name: "Machine Gun Array", aliases: ["Machine Gun Array Module", "Light Machine Gun Array Module", "Heavy Machine Gun Array Module"], tons: 0.25, slots: 1, availability: [{ from: 3069 }], needs: "machine-gun", units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
       { id: "light-tag-clan", name: "Light TAG", tons: 0.5, slots: 1, type: "E", heat: 0, range: [0, 3, 6, 9], availability: [{ from: 3054 }], prototypeYear: 3051, units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft", "dropship"] },
     ],
   },
@@ -235,14 +237,15 @@ export const OTHER: EquipmentGroup[] = [
       // Electronics, CASE and fire control (Clan)
       { id: "tag-clan", bayClass: "Laser", name: "TAG", tons: 1, slots: 1, type: "E", heat: 0, range: [0, 5, 9, 15], availability: [{ from: 2830 }], prototypeYear: 2828, yearsInferred: false, units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft", "dropship"] },
       // Artemis IV (Clan); weight and slots are derived, see the file header
-      { id: "artemis-iv-clan", name: "Artemis IV", aliases: ["Artemis IV FCS", "Artemis IV Fire-Control System"], tons: 1, slots: 1, availability: [{ from: 2818 }], prototypeYear: 2816, yearsInferred: false, needs: "launcher", checked: "text" },
+      { id: "artemis-iv-clan", name: "Artemis IV", aliases: ["Artemis IV FCS", "Artemis IV Fire-Control System"], tons: 1, slots: 1, availability: [{ from: 2818 }], prototypeYear: 2816, yearsInferred: false, needs: "launcher", checked: "text", units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 0 } } },
     ],
   },
   {
+    // CASE is barred only from ProtoMechs, small craft and DropShips, and a unit with a Clan internal structure has it built in (TechManual p. 210): a Clan vehicle may list it.
     defaults: { kind: "other", techBase: "clan", cite: { book: "TechManual", page: 58 }, checked: "page" },
     items: [
       // Clan CASE: comes free in tonnage and critical space (p. 58, the Gladiator Prime example; p. 210 says weightless); the Clan table lists none
-      { id: "case-clan", name: "CASE", tons: 0, slots: 0, availability: [{ from: 2825 }], prototypeYear: 2824 },
+      { id: "case-clan", name: "CASE", tons: 0, slots: 0, availability: [{ from: 2825 }], prototypeYear: 2824, units: ["mech", "industrialmech", "vehicle"] },
     ],
   },
   {
@@ -256,7 +259,7 @@ export const OTHER: EquipmentGroup[] = [
     defaults: { kind: "other", techBase: "clan", cite: { book: "TechManual", page: 238 }, checked: "page" },
     items: [
       // Targeting Computer (Clan): weight and slots from the direct-fire weapons mounted
-      { id: "targeting-computer-clan", name: "Targeting Computer", tons: "targeting-computer-clan", slots: "targeting-computer-clan", heat: 0, availability: [{ from: 2860 }], prototypeYear: 2850 },
+      { id: "targeting-computer-clan", name: "Targeting Computer", tons: "targeting-computer-clan", slots: "targeting-computer-clan", heat: 0, availability: [{ from: 2860 }], prototypeYear: 2850, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
     ],
   },
   {
@@ -1410,6 +1413,17 @@ export const OTHER: EquipmentGroup[] = [
       { id: "armored-chassis-clan", name: "Armored Chassis Modification", aliases: ["Armored Chassis"], techBase: "clan" },
       { id: "advanced-fire-control-is", name: "Advanced Fire Control", techBase: "inner-sphere", cite: { book: "TechManual", page: 217 } },
       { id: "advanced-fire-control-clan", name: "Advanced Fire Control", techBase: "clan", cite: { book: "TechManual", page: 217 } },
+    ],
+  },
+  {
+    // Vehicular jump jets (TO:AUE rules pp. 160-161, construction data p. 223, read against the page images): Experimental, combat and support vehicles, either tech base
+    // (E/E-X-F). Each jet weighs what a 'Mech's jump jet of the vehicle's weight does (TechManual p. 51, formula `vehicle-jump-tons`) and all of them take one slot, in the
+    // body (p. 160); a jet is a Jump MP. Introduced 2650; extinct in the Inner Sphere 2840, kept by the Clans (p. 161). Price 200 x tons x Jump MP squared (p. 223 note, data/cost.ts).
+    // Hover, wheeled, tracked and WiGE vehicles only, no more jets than Cruise MP, no heat sinks for them, no sponsons with them (p. 160): the vehicle check's. MegaMek writes a line a jet.
+    defaults: { kind: "other", cite: { book: TO, page: 160 }, checked: "page", tons: "vehicle-jump-tons", slots: 1, amount: { unit: "jets", min: 1, step: 1 }, rulesLevel: "experimental", units: ["vehicle"] },
+    items: [
+      { id: "vehicular-jump-jets-is", name: "Vehicular Jump Jets", aliases: ["VehicleJumpJet", "Vehicle Jump Jet", "Vehicular Jump Jet"], techBase: "inner-sphere", availability: [{ from: 2650, to: 2840 }] },
+      { id: "vehicular-jump-jets-clan", name: "Vehicular Jump Jets", aliases: ["VehicleJumpJet", "Vehicle Jump Jet", "Vehicular Jump Jet"], techBase: "clan", availability: [{ from: 2650 }] },
     ],
   },
   {

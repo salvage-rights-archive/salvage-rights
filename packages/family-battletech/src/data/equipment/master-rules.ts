@@ -99,8 +99,6 @@ export const MASTER_RULES_REVISED_VEHICLE_LIST: readonly (readonly [id: string, 
 
 const CARGO_SIZE = { unit: "tons", min: 0.1, step: 0.1 };
 const ADD_VEHICLE: EditionRowChange = { addUnits: ["vehicle"] };
-/** An item that counts as one item of a vehicle's item limit whatever the 'Mech table's slots are (p. 126: each weapon and each piece of special equipment is one item). */
-const ONE_ITEM: EditionRowChange = { addUnits: ["vehicle"], by: { vehicle: { slots: 1 } } };
 
 /** What the book's Equipment chapter says of vehicles, against what the catalog rows say (the rows are the 'Mech list as the current books print it, and some are for vehicles in a current book too).
  * The chapter's items "can be used in BattleMechs and vehicles" except where it says otherwise (p. 130), so a listed row a catalog row leaves off the vehicle list is added here unless the chapter gives
@@ -110,16 +108,10 @@ const ONE_ITEM: EditionRowChange = { addUnits: ["vehicle"], by: { vehicle: { slo
  * sword, MASC and triple-strength myomer are the BattleMech's alone (pp. 118, 138, 147, 145, 148), and a vehicle carries no heat sink as an item (p. 126), so those rows are left off the vehicle list
  * (`EditionVehicleRules.mechOnly` names each with its page). A round of ammunition is a vehicle's wherever its launcher is. */
 export const MASTER_RULES_REVISED_ROWS: Record<string, EditionRowChange> = {
-  // Artillery (p. 131) and its rounds.
-  "thumper-artillery-is": ONE_ITEM, "thumper-artillery-clan": ONE_ITEM, "sniper-artillery-is": ONE_ITEM, "sniper-artillery-clan": ONE_ITEM,
-  "ammo-thumper-artillery-is": ADD_VEHICLE, "ammo-thumper-artillery-clan": ADD_VEHICLE, "ammo-sniper-artillery-is": ADD_VEHICLE, "ammo-sniper-artillery-clan": ADD_VEHICLE,
-  "ammo-arrow-iv-is": ADD_VEHICLE, "ammo-arrow-iv-clan": ADD_VEHICLE, "ammo-arrow-iv-homing-is": ADD_VEHICLE, "ammo-arrow-iv-homing-clan": ADD_VEHICLE,
-  // Artemis IV (p. 131) and the targeting computer (p. 148).
+  // The artillery (p. 131) and its rounds, the Artemis IV as no item of its own (p. 131), the targeting computer as one item (p. 148) and the Clan CASE (p. 136) are a vehicle's in the catalog rows
+  // already, with those item counts (TechManual pp. 98 and 342-343 give them the same), so the book changes nothing there.
   // A ProtoMech has all the Clan equipment of pp. 122-123 but what pp. 125-126 name, and p. 125 does not name the Artemis IV, so the Clan one is a ProtoMech's too (its weight and the item it counts as are the 'Mech row's).
-  "artemis-iv-is": { addUnits: ["vehicle"], by: { vehicle: { slots: 0 } } }, "artemis-iv-clan": { addUnits: ["vehicle", "protomech"], by: { vehicle: { slots: 0 } } },
-  "targeting-computer-is": ONE_ITEM, "targeting-computer-clan": ONE_ITEM,
-  // CASE (p. 136): automatic in a Clan unit.
-  "case-clan": ADD_VEHICLE,
+  "artemis-iv-clan": { addUnits: ["protomech"] },
   // Special munitions of the chapter (pp. 133, 141-146), which go where their launcher does.
   "ammo-armor-piercing-is": ADD_VEHICLE, "ammo-flechette-is": ADD_VEHICLE, "ammo-incendiary-ac-is": ADD_VEHICLE, "ammo-incendiary-ac-clan": ADD_VEHICLE,
   "ammo-precision-is": ADD_VEHICLE, "ammo-precision-clan": ADD_VEHICLE, "ammo-flare-lrm-is": ADD_VEHICLE, "ammo-flare-lrm-clan": ADD_VEHICLE,

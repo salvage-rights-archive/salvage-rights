@@ -437,9 +437,10 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
 
   // Explosive ammunition and Gauss weapons: points per critical slot, by where the slot is.
   // A Clan 'Mech with an XXL engine loses points for explosive slots as an Inner Sphere XL does, and so does an Inner Sphere XXL (TO:AUE p. 193).
-  const xxl = chassis.engine.type === "xxl" || chassis.engine.type === "xxl-clan";
+  // A large engine counts as its kind (TO:AUE p. 120: large engines play as their smaller equivalents).
+  const xxl = ["xxl", "xxl-clan", "large-xxl", "large-xxl-clan"].includes(chassis.engine.type);
   const clanMech = !xxl && clanStructure(record); // automatic CASE comes with a Clan internal structure, not a Clan engine (TM p.210); an explicit Clan CASE elsewhere protects only its own location
-  const xlInnerSphere = chassis.engine.type === "xl" || xxl;
+  const xlInnerSphere = chassis.engine.type === "xl" || chassis.engine.type === "large-xl" || xxl;
   const caseAt = (loc: LocationCode | null): number | undefined => {
     const found = items.filter((i) => i.mount.location === loc && own(CASE_ROWS, i.row.id) !== undefined);
     return found.length === 0 ? undefined : Math.max(...found.map((i) => CASE_ROWS[i.row.id] ?? 0));
