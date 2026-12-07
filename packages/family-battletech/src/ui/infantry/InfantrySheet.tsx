@@ -9,7 +9,7 @@ import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import { INK } from "../sheet/text";
 import FigureDiagram from "../doll/figure-diagram";
 import InfantryDoll, { fitInfantryDoll, infantryLayout } from "../doll/infantry-doll";
-import { bvLabel } from "../../data/editions";
+import { bvWord } from "../../data/editions";
 
 const DOLL = { Doll: InfantryDoll, layout: infantryLayout, fit: fitInfantryDoll };
 
@@ -39,7 +39,7 @@ export function sheetFacts(record: InfantryRecord, catalog: Catalog): string[] {
     ...(p.beast ? [`Mounts: ${String(p.creatures)} ${p.beast.name} (${p.beast.size}), ${String(p.beast.weight)} t each; terrain: ${p.beast.prohibited}`] : []),
     ...(p.fieldGun && p.fieldGuns > 0 ? [`Field guns: ${String(p.fieldGuns)} x ${p.fieldGun.name}, ${String(p.gunCrew)} troopers each, 1 ton of ammunition a gun`] : []),
     ...(p.fieldArtillery ? [`Field artillery: ${p.fieldArtillery.name}, 1 ton of ammunition; the platoon moves 1 MP`] : []),
-    `Weight ${num(p.weight)} tons; cost ${cost.total.toLocaleString("en-US")} C-bills; ${bvLabel(record.editionId, "infantry")} ${bv.bv === undefined ? "not worked out" : String(bv.bv)}`,
+    `Weight ${num(p.weight)} tons; cost ${cost.total.toLocaleString("en-US")} C-bills; ${bvWord(record.editionId, "infantry")} ${bv.bv === undefined ? "not worked out" : String(bv.bv)}`,
   ];
 }
 
@@ -61,7 +61,7 @@ export default function InfantrySheet({ record, catalog }: { record: InfantryRec
       <text className="bt-sheet__head" x={40} y={90} fontSize={64} fill={INK}>{title}</text>
       <text x={40} y={140} fontSize={30} fill={INK}>{facts[0]}</text>
       <text x={40} y={185} fontSize={28} fill={INK}>{`Primary: ${p.primary?.name ?? "none"}${p.secondary ? ` | Secondary: ${p.secondary.name} x${String(record.secondary.perSquad)} a squad` : ""}${p.armor ? ` | Armor: ${p.armor.name}` : ""}`}</text>
-      <text x={40} y={230} fontSize={28} fill={INK}>{`${String(p.troopers)} troopers, ${num(p.weight)} tons, ${infantryCost(record, catalog).total.toLocaleString("en-US")} C-bills, ${bvLabel(record.editionId, "infantry")} ${String(infantryBv(record, catalog).bv ?? "not worked out")}`}</text>
+      <text x={40} y={230} fontSize={28} fill={INK}>{`${String(p.troopers)} troopers, ${num(p.weight)} tons, ${infantryCost(record, catalog).total.toLocaleString("en-US")} C-bills, ${bvWord(record.editionId, "infantry")} ${String(infantryBv(record, catalog).bv ?? "not worked out")}`}</text>
       <text x={40} y={275} fontSize={28} fill={INK}>{p.specials.length > 0 ? `Special: ${p.specials.join("; ")}` : "Special: none"}</text>
 
       {lines.map((count, li) => {

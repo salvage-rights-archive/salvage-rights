@@ -3,7 +3,7 @@
 import { useMemo, useRef } from "react";
 import { Link } from "react-router";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
-import { bvLabel } from "../../data/editions";
+import { bvWord } from "../../data/editions";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { battleValue, unitCost } from "../../rules/battlearmor/bv";
 import { checkBa } from "../../rules/battlearmor/checks";
@@ -50,7 +50,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
   // Hide, do not mark: the suits of the unit's tech base are offered (a Clan unit is offered only Clan suits), and a suit the record already holds stays.
   const suitsOf = (base: string) => units.suits.entries.filter((s) => s.techBase === base || s.id === record.listed?.entry);
   const groups = [{ label: record.techBase === "clan" ? "Clan suits" : "Inner Sphere suits", options: suitsOf(record.techBase).map((s) => ({ value: s.id, label: s.name })) }];
-  const label = bvLabel(record.editionId, "battlearmor");
+  const label = bvWord(record.editionId, "battlearmor");
   const bvCite = listedBv?.cites.some((c) => c.book === units.levelThree?.book) === true ? `${units.levelThree?.book ?? ""}, ${page(BV1_LEVEL_THREE.units.page)}` : page(pages.bv);
   const costCite = cost.cite === undefined ? page(pages.cost) : costCiteText(cost.cite, cost.optionCite, ruleset.rules?.book);
   // The special equipment of Level Three a suit may have (submersible, Maximum Tech p. 42) from the level that lists it; what the record already holds stays.

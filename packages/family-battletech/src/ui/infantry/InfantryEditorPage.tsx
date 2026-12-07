@@ -29,7 +29,7 @@ import { downloadInfantry, openInfantryStorage } from "./storage";
 import type { InfantryStorage } from "./storage";
 import "../aero/aero.scss";
 import "./infantry.scss";
-import { bvLabel, bvSpelled } from "../../data/editions";
+import { bvSpelled, bvWord } from "../../data/editions";
 
 type Loaded =
   | { state: "loading" }
@@ -199,7 +199,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
             <li>{`Movement ${String(platoon.mp)} ${platoon.mpType}${platoon.moveOrShoot ? ", move or fire" : ""}`}</li>
             <li>{`Damage ${String(platoon.totalDamage)} at full strength, ${num(platoon.perTrooper)} a trooper`}</li>
             <li>{`Weight ${num(platoon.weight)} tons`}</li>
-            <li>{bv.bv === undefined ? `${bvSpelled(record.editionId, "infantry")}: not worked out yet.` : `${bvLabel(record.editionId, "infantry")} ${String(bv.bv)}`}</li>
+            <li>{bv.bv === undefined ? `${bvSpelled(record.editionId, "infantry") ?? bvWord(record.editionId, "infantry")}: not worked out yet.` : `${bvWord(record.editionId, "infantry")} ${String(bv.bv)}`}</li>
             <li>{`Cost ${money(cost.total)} C-bills`}</li>
           </ul>
           <InfantryDiagram kind={motiveOf(record.motive)?.mechanized ? "mechanized" : record.motive} locations={platoon.lines.map((n, i) => ({ code: lineCode(i, platoon.lines.length), name: platoon.lines.length === 1 ? "Platoon" : `Sub-platoon ${String(i + 1)}`, armor: n }))} use="armor" />
