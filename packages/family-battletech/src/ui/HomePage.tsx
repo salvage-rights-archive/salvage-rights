@@ -67,6 +67,7 @@ import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadL
 import type { FamilyStorage, SavedEntry } from "./storage";
 import emptyBay from "../artwork/empty-bay.jpg";
 import GamePicture from "./GamePicture";
+import ReadyMadeList from "./fourth-edition/ReadyMadeList";
 
 const CATALOG_FAILED = "We could not load the equipment list, so the copy cannot be made. Try again.";
 const MAX_IMPORT_BYTES = 1024 * 1024;
@@ -220,6 +221,18 @@ export default function HomePage() {
   }, [entries]);
 
   const reload = (s: FamilyStorage) => attempt(STORAGE_READ_FAILED, async () => void setEntries(classicOnly(await s.list())));
+
+  // The box's ready-made 'Mechs become records only with the catalog: it loads when the form is set to that edition.
+  useEffect(() => {
+    if (rulesetOf(edition).rules?.readyMade === undefined || catalog !== undefined) return;
+    void loadCatalog().then(setCatalog, () => setProblem("We could not load the equipment list, so the box's 'Mechs cannot be listed. Try again."));
+  }, [edition, catalog]);
+
+  /** Takes one of the box's ready-made 'Mechs into the player's 'Mechs: a design of this edition, under an id of its own. */
+  const addReadyMade = async (record: MechRecord) => {
+    if (!storage) return;
+    if ((await attempt(STORAGE_WRITE_FAILED, () => storage.save(record))) && (await reload(storage))) say(`Added ${record.name.chassis} to your 'Mechs.`);
+  };
 
   const current = ALL_EDITIONS.find((e) => e.id === edition);
   // One book that serves both roles (Master Rules, Revised) is named once, as the book for play and construction.
@@ -929,6 +942,8 @@ export default function HomePage() {
 
       <section className="bt-section" aria-labelledby="bt-add">
         <h2 id="bt-add">Add a 'Mech</h2>
+        {/* The box prints twenty-four sheets of its own: they are offered under that edition alone. */}
+        {ruleset.rules?.readyMade !== undefined && catalog !== undefined && <ReadyMadeList catalog={catalog} onAdd={(record) => void addReadyMade(record)} />}
         <form
           className="bt-new"
           aria-labelledby="bt-new-heading"
