@@ -228,6 +228,27 @@ export interface EditionRules {
   units?: EditionUnits;
   /** What the book says of Omni units: the page of its rules, and whether it asks for a Primary and at least one Alternate (TechManual p. 20 does; this book does not). Absent: TechManual's. */
   omni?: { page: number; alternateRequired: boolean };
+  /** The ready-made designs the edition's own box prints on record sheets, as figures a screen sorts and shows: the Fourth Edition's
+twenty-four 'Mechs (plan fourth-edition, task 3). Absent: the edition's box prints none. */
+  readyMade?: readonly ReadyMadeDesign[];
+}
+
+/** A design the edition's box prints on a record sheet, recorded as figures only: nothing of the sheet's text or art.
+ * The printed year is the sheet's "Technology Base". It sorts the list and is never a date the availability check reads (owner ruling 29);
+ * the printed price is the C-bill total under the sheet's critical hit table (owner ruling 28). */
+export interface ReadyMadeDesign {
+  /** The record id the design is offered under (data/fourth-edition-ready-made.ts `readyMadeId`). */
+  id: string;
+  /** As the sheet titles it, model and chassis. */
+  name: string;
+  /** The name variants the summary cards and scenarios print, where they differ. */
+  aliases?: readonly string[];
+  /** The page of the box's sheets PDF (the sheets print no number). */
+  sheet: number;
+  year: number;
+  cost: number;
+  /** What the sheet prints where the app holds the table's figure instead, in our words. */
+  slips?: readonly string[];
 }
 
 export const MASTER_RULES_REVISED_RULES: EditionRules = {

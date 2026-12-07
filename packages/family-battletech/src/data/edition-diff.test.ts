@@ -119,6 +119,12 @@ describe("an edition declared against another", () => {
       const out = deriveRules(MASTER_RULES_REVISED_RULES, diff({ drop: NO_SUBTREE_OF_ANOTHER_BOOK, pages: { map: shifted(), byPath: { "munitionFills.0": "absent", "munitionFills.2": "absent" } } }));
       expect(out.munitionFills.map((fill) => fill.ammo[0])).toEqual(["ammo-narc-explosive", "ammo-thunder-fascam-artillery"]);
     });
+    it("sets a byPath on a rule field the patch itself adds: the patch is merged before the paths are applied (plan fourth-edition, task 2)", () => {
+      const out = deriveRules(MASTER_RULES_REVISED_RULES, diff({ drop: NO_SUBTREE_OF_ANOTHER_BOOK, rules: { tonnage: { min: 10, max: 100, step: 5, page: 116 } }, pages: { map: shifted(), byPath: { "tonnage.page": 40 } } }));
+      // The field the base has no `tonnage` for is the patch's; its page is the path's, not the base page the patch wrote.
+      expect(out.tonnage).toEqual({ min: 10, max: 100, step: 5, page: 40 });
+      expect(() => deriveRules(MASTER_RULES_REVISED_RULES, diff({ drop: NO_SUBTREE_OF_ANOTHER_BOOK, pages: { map: shifted(), byPath: { "tonnage.page": 40 } } }))).toThrow(/tonnage\.page/);
+    });
     it("a byPath that resolves to nothing throws", () => {
       expect(() => deriveRules(MASTER_RULES_REVISED_RULES, diff({ drop: NO_SUBTREE_OF_ANOTHER_BOOK, pages: { map: shifted(), byPath: { "checkPages.no-such-check": 5 } } }))).toThrow(/checkPages\.no-such-check/);
     });
