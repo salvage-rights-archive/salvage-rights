@@ -136,6 +136,25 @@ export const MASTER_RULES_REVISED_COST: EditionCost = {
   unpriced: ["ammo-er-atm-clan", "ammo-he-atm-clan", "cargo-standard-is", "cargo-standard-clan"],
 };
 
+/**
+ * BattleTech Compendium: The Rules of Warfare (FASA 1691, third printing September 1995): its costs are the 1998 book's figures on every row both print, so this object carries only
+ * what differs, read on the page images (audit C s.3): the pages (mech 123, infantry 123, vehicle 124, price list 124, no ProtoMech table), the infantry list where the book prints
+ * two battle armor rows and no named suits, and the rows it lists but prints no price for. Its Level Three is optional and Maximum Tech's prices are not printed here, so no
+ * companion table is carried. The cost table has no "borrowed" source: the book prints its own.
+ */
+export const RULES_OF_WARFARE_COST: EditionCost = {
+  tables: { mech: 123, vehicle: 124, infantry: 123 },
+  pricePage: 124,
+  // The infantry table (p. 123): the twelve platoon rows equal the 1998 book's (inherited), and the book prints two battle armor rows, the Clan Point at 3,500,000
+  // (the 1998 Standard's figure) and the Inner Sphere Unit at 3,000,000, a figure of its own (C row 4, owner ruling 34). It names no suits.
+  units: { page: 123, platoons: MASTER_RULES_REVISED_UNIT_COST.platoons, suits: { elemental: 3_500_000, "standard-is": 3_000_000 }, antiMechTimes: 5 },
+  // Rows the book lists and prints no price for (audit C s.3.5): the vehicle flamer's ammunition (the table prints 20 shots a ton and the price list has no ammo for it,
+  // owner ruling 35) and the Clan Arrow IV's FASCAM round (design s.4 item 5). Cargo is tonnage set aside, as in the 1998 book, and has no row either.
+  unpriced: ["ammo-vehicle-flamer-is", "ammo-vehicle-flamer-clan", "ammo-thunder-fascam-artillery-clan", "cargo-standard-is", "cargo-standard-clan"],
+  prices: {},
+  ammo: {},
+};
+
 /** What the edition prices a ton of ammunition at, by catalog id without its tech base ending (a half-ton bin under its ton's key): its own table first, then the current munition
  * prices, which the book's list prints equal for the Arrow IV and Long Tom rounds. */
 export function editionAmmoPrice(cost: EditionCost, key: string): AmmoPrice | undefined {
