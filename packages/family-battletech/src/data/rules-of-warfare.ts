@@ -83,6 +83,12 @@ const CHECK_PAGES = {
   artemis: 113,
   myomer: 119,
   "one-per-unit": 120,
+  // The OmniMech rules (pp. 106-107): what a pod may not hold, the arm actuators an arm weapon costs, the pod space and a pod's jump jets.
+  "omni-pod-forbidden": 107,
+  "omni-arm-actuators": 107,
+  "omni-pod-space": 106,
+  "omni-overweight": 106,
+  "placement-jump-omni": 106,
 } as const;
 
 /**
@@ -130,6 +136,8 @@ export const RULES_OF_WARFARE: EditionDiff = {
       "artemis.page": 113,
       "bladePages.hatchet": 117,
       "onePerUnit.0.page": 120,
+      "omni.page": 106,
+      "omni.techBasePage": 99,
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
     },
   },
@@ -137,10 +145,10 @@ export const RULES_OF_WARFARE: EditionDiff = {
   // Its construction chapter prints these twenty parts and no other (design 2.3): the Light engine, stealth armor and ProtoMech parts the
   // 1998 book already lacks stay out.
   parts: { only: [], plus: PARTS_IN_EDITION["rules-of-warfare"] ?? [] },
-  // It builds BattleMechs, OmniMechs, vehicles, infantry and battle armor; only the BattleMech's rules are built yet, so the edition is
-  // offered for the 'Mech alone and the other four wait for their slices (plan tasks 3, 6, 7).
+  // It builds BattleMechs, OmniMechs, vehicles, infantry and battle armor; the BattleMech and the Clan OmniMech are built (plan tasks 2-3),
+  // the other three wait for their slices (tasks 6 and 7).
   unitTypes: { only: ["mech", "omnimech", "vehicle", "infantry", "battlearmor"] },
-  notReady: ["omnimech", "vehicle", "infantry", "battlearmor"],
+  notReady: ["vehicle", "infantry", "battlearmor"],
   // Level Two, then the switches above it: the book says all its rules are Level Two and marks no item with a level (p. 7, ruling 11).
   ruleset: { levels: ["standard", "licensed-noncanon", "fan-made", "unlimited"], levelLabels: { standard: "Level Two" } },
   rules: {
@@ -172,6 +180,9 @@ export const RULES_OF_WARFARE: EditionDiff = {
     onePerUnit: [{ what: "TAG", stems: ["tag"], page: 120 }],
     // The book's own page for each finding (design 2.5).
     checkPages: CHECK_PAGES,
+    // The Omni choice sits in the sentence about Clan technology (p. 99), and "Outfitting an OmniMech" is pp. 106-107; the readout asks for a
+    // Primary alone (CT s.14.2).
+    omni: { page: 106, alternateRequired: false, techBases: ["clan"], techBasePage: 99 },
     // The Fusion Engine Table prints a manufacturer beside every rating (p. 103, audit A s.7); its one weight column is the standard one.
     engineMakers: ENGINE_MAKERS,
   },
