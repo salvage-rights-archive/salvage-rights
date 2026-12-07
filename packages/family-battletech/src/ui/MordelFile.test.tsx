@@ -4,7 +4,8 @@ import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, RouterProvider, Routes, createMemoryRouter, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { BLK, CRAWLER, STRIDER } from "../rules/mordel-files.fixtures";
+import { BLK, CRAWLER, STRIDER, TANK_BLK } from "../rules/mordel-files.fixtures";
+import { openVehicleStorage } from "./vehicle/storage";
 import EditorPage from "./EditorPage";
 import HomePage from "./HomePage";
 import { openFamilyStorage } from "./storage";
@@ -18,12 +19,25 @@ afterEach(cleanup);
 
 const file = (text: string, name: string) => new File([text], name, { type: "text/plain" });
 
+/** Stands in for the vehicle editor: where the page went, and the notes it was sent. */
+function Where() {
+  const location = useLocation();
+  const state = location.state as { notes?: string[] } | null;
+  return (
+    <>
+      <p data-testid="where">{location.pathname + location.search}</p>
+      <p data-testid="notes">{(state?.notes ?? []).join(" | ")}</p>
+    </>
+  );
+}
+
 function renderClassic() {
   const router = createMemoryRouter(
     [
       { path: "/battletech/classic/home", element: <HomePage /> },
       { path: "/battletech/classic/editor", element: <EditorPage /> },
       { path: "/battletech/alpha-strike/home", element: <p>Alpha Strike home</p> },
+      { path: "/battletech/classic/vehicle-editor", element: <Where /> },
     ],
     { initialEntries: ["/battletech/classic/home"] },
   );
@@ -48,13 +62,36 @@ describe("Importing a Mordel file on the Classic home", () => {
     });
   });
 
-  it("says plainly that a vehicle file cannot be built in Classic and offers the Alpha Strike route", async () => {
+  it("saves a vehicle file in the vehicle store and opens the vehicle editor with the import notes", async () => {
     const user = userEvent.setup();
     renderClassic();
-    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(BLK, "Test_Crawler.blk.txt"));
-    expect(await screen.findByText(/no vehicle builder yet/)).toBeTruthy();
-    await user.click(screen.getByRole("link", { name: "Go to the Alpha Strike home" }));
-    expect(await screen.findByText("Alpha Strike home")).toBeTruthy();
+    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(TANK_BLK, "Test_Roller_TR-2.blk"));
+    const where = await screen.findByTestId("where");
+    const saved = await (await openVehicleStorage()).list();
+    expect(saved).toHaveLength(1);
+    expect(where.textContent).toBe(`/battletech/classic/vehicle-editor?id=${saved[0]?.id ?? ""}`);
+    expect(saved[0]?.record).toMatchObject({ tons: 30, motive: "wheeled", name: { chassis: "Test Roller", model: "TR-2" } });
+    expect(screen.getByTestId("notes").textContent).toContain("Frobnicator 9000 is not in our equipment table.");
+    expect(await (await openFamilyStorage()).list()).toEqual([]);
+  });
+
+  it("opens an OmniVehicle's file as a chassis whose configuration holds the items the file marks as pods", async () => {
+    const user = userEvent.setup();
+    renderClassic();
+    const omni = TANK_BLK.replace("Medium Laser\n", "Medium Laser:OMNI\n").replace("<source>", "<omni>\n1\n</omni>\n\n<source>");
+    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(omni, "Test_Roller_TR-2.blk"));
+    const where = await screen.findByTestId("where");
+    const id = where.textContent.split("id=")[1] ?? "";
+    const chassis = await (await openVehicleStorage()).getChassis(id);
+    expect(chassis?.configurations[0]?.mounts.map((m) => m.name)).toEqual(["Medium Laser"]);
+  });
+
+  it("refuses a file of a kind it does not build, with a plain message", async () => {
+    const user = userEvent.setup();
+    renderClassic();
+    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(TANK_BLK.replace("<UnitType>\nTank", "<UnitType>\nSupportTank"), "x.blk"));
+    expect(await screen.findByText(/support vehicle/)).toBeTruthy();
+    expect(await (await openVehicleStorage()).list()).toEqual([]);
   });
 });
 

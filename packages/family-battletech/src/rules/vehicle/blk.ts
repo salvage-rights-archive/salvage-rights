@@ -1,0 +1,211 @@
+// Reading the vehicle file (.blk) a member downloads from a mordel.net unit page: MegaMek's block format, one <Tag> ... </Tag> block per
+// fact. The blocks are turned into the shape of Mordel's own API answer for a combat vehicle and read by `fromMordelVehicle`, so a file and
+// the API give the same record and the same notes. The tags and codes read were checked on 2026-12-06 against the files of cv 1, 40, 70, 148,
+// 222, 317, 704 and 1147 and the API's answer for the same units. Nothing here throws whatever it is given; what it cannot read is said in a
+// note and left for the rules check.
+import { VEHICULAR_STEALTH } from "../../data/chassis";
+import type { Catalog, EquipmentRow } from "../catalog";
+import { artemisAmmoLine, spellings } from "../mordel-files";
+import type { TechBase } from "../mech";
+import { fromMordelVehicle } from "./mordel";
+import type { VehicleMordelImport } from "./mordel";
+import { energyHeat, freeHeatSinks } from "./vehicle";
+
+type Json = Record<string, unknown>;
+
+/** MegaMek's engine codes in a .blk file (0, 1 and 2 checked against the API: fusion, internal combustion, XL), as Mordel's words. */
+const ENGINE_CODES: Record<string, string> = { "0": "Fusion", "1": "Internal Combustion", "2": "XL", "3": "XXL", "4": "Light", "5": "Compact", "6": "Fuel Cell", "7": "Fission" };
+/** MegaMek's armor codes (1 and 6 checked against the API: Ferro-Fibrous, Heavy Ferro-Fibrous), as Mordel's words. */
+const ARMOR_CODES: Record<string, string> = {
+  "0": "Standard",
+  "1": "Ferro-Fibrous",
+  "2": "Reactive",
+  "3": "Laser-Reflective",
+  "4": "Hardened",
+  "5": "Light Ferro-Fibrous",
+  "6": "Heavy Ferro-Fibrous",
+  "8": "Stealth",
+  "10": "Commercial",
+  "14": "Industrial",
+  "15": "Heavy Industrial",
+};
+/** MegaMek tech levels that are Clan ones (TechConstants: the even codes from 2 up). */
+const CLAN_TECH_CODES = new Set(["2", "4", "6", "8"]);
+/** The equipment blocks and Mordel's location codes for them. */
+const SECTIONS: [string, string][] = [
+  ["front equipment", "FR"],
+  ["right equipment", "RS"],
+  ["left equipment", "LS"],
+  ["rear equipment", "RR"],
+  ["turret equipment", "TU"],
+  ["front turret equipment", "TU"],
+  ["rear turret equipment", "TU2"],
+  ["rotor equipment", "RO"],
+  ["body equipment", "BD"],
+];
+
+/** Every <Tag> block, by its tag in lower case, as its lines (trimmed, the empty ones dropped). */
+function readBlocks(text: string): Map<string, string[]> {
+  const blocks = new Map<string, string[]>();
+  let open: string | undefined;
+  let lines: string[] = [];
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (line.startsWith("#") && open === undefined) continue;
+    const close = /^<\/(.+)>$/.exec(line);
+    if (close && open !== undefined && close[1]?.toLowerCase() === open) {
+      blocks.set(open, lines);
+      open = undefined;
+      continue;
+    }
+    const start = /^<([^/>][^>]*)>$/.exec(line);
+    if (start && open === undefined) {
+      open = (start[1] ?? "").toLowerCase();
+      lines = [];
+      continue;
+    }
+    if (open !== undefined && line !== "") lines.push(line);
+  }
+  return blocks;
+}
+
+/** Splits "Behemoth BHM-10" into the chassis and a model code at its end, as the Alpha Strike text reader does. */
+function splitName(full: string): { name: string; model: string } {
+  const words = full.trim().split(/\s+/);
+  const last = words.at(-1) ?? "";
+  if (words.length > 1 && /^[A-Za-z0-9]+(?:-[A-Za-z0-9]+)+[A-Za-z]?$/.test(last) && /\d/.test(last)) return { name: words.slice(0, -1).join(" "), model: last };
+  return { name: full.trim(), model: "" };
+}
+
+const techWord = (t: TechBase) => (t === "clan" ? "Clan" : "Inner Sphere");
+
+/**
+ * Turns the text of a .blk vehicle file into a vehicle record, unsaved, with notes for the player. Only a combat vehicle (MegaMek's Tank and
+ * VTOL) is read; anything else gets a plain message.
+ */
+export function fromBlk(text: string, catalog: Catalog, editionId: string, now: string, newId: () => string): VehicleMordelImport {
+  try {
+    return convertBlk(text, catalog, editionId, now, newId);
+  } catch {
+    return { ok: false, message: "We could not read that file as a Mordel vehicle (.blk) file." };
+  }
+}
+
+function convertBlk(text: string, catalog: Catalog, editionId: string, now: string, newId: () => string): VehicleMordelImport {
+  const blocks = readBlocks(text);
+  const one = (tag: string) => blocks.get(tag)?.[0];
+  const unitType = one("unittype") ?? "";
+  if (!/^(tank|vtol|largesupporttank|supporttank|supportvtol)$/i.test(unitType)) {
+    return { ok: false, message: unitType ? `This file holds a ${unitType} unit, and only a combat vehicle can be opened here.` : "That file names no unit type, so it is not a Mordel vehicle file we can read." };
+  }
+  if (/support/i.test(unitType)) return { ok: false, message: "This file holds a support vehicle. Support vehicles are built on their own page and cannot be read from a file yet." };
+  const notes: string[] = [];
+
+  const typeWord = one("type") ?? "";
+  const mixed = /mixed/i.test(typeWord);
+  const unitTech: TechBase = /^clan/i.test(typeWord) ? "clan" : "inner-sphere";
+  const fullName = [one("name") ?? "", one("model") ?? ""].join(" ").trim();
+  const nameParts = one("model") ? { name: one("name") ?? "", model: one("model") ?? "" } : splitName(fullName);
+  const number = (tag: string) => {
+    const n = Number(one(tag));
+    return one(tag) !== undefined && Number.isFinite(n) ? n : undefined;
+  };
+
+  // The engine and armor come as MegaMek's codes; a code we do not know goes through as written and is noted.
+  const engineCode = one("engine_type") ?? "0";
+  const clanEngine = /^true$/i.test(one("clan_engine") ?? "");
+  const armorCode = one("armor_type") ?? "0";
+  const armorTech = one("armor_tech");
+  const armorClan = armorTech === undefined ? unitTech === "clan" && !mixed : CLAN_TECH_CODES.has(armorTech);
+
+  // Armor: front, right, left, rear, then the turret (a VTOL's rotor) where there is one.
+  const motion = one("motion_type") ?? "";
+  const vtol = /vtol/i.test(motion) || /vtol/i.test(unitType);
+  const armor = (blocks.get("armor") ?? []).map(Number);
+  const armorCodes = ["FR", "RS", "LS", "RR", vtol ? "RO" : "TU", "TU2"];
+  const locations = armor.flatMap((points, i) => (Number.isFinite(points) && armorCodes[i] ? [{ code: armorCodes[i], armor: points }] : []));
+  const turretFile = !vtol && (blocks.has("turret equipment") || blocks.has("front turret equipment") || armor.length > 4);
+  const dual = !vtol && (blocks.has("rear turret equipment") || armor.length > 5);
+
+  // Equipment, each line resolved to a row the API's names reach: an ammunition line becomes a bin of so many shots, as Mordel lists it.
+  const omni = /^(1|true)$/i.test(one("omni") ?? "");
+  const equipment: Json[] = [];
+  const look = (line: string): { row?: EquipmentRow; spelling?: string } => {
+    const { names, tech } = spellings(line);
+    const order: TechBase[] = tech ? [tech] : mixed ? ["inner-sphere", "clan"] : [unitTech, unitTech === "clan" ? "inner-sphere" : "clan"];
+    for (const t of order) for (const name of names) {
+      const row = catalog.match(name, t);
+      if (row) return { row, spelling: name };
+    }
+    return {};
+  };
+  const add = (line: string, location: string, extra: Json = {}) => {
+    const [itemName = "", ...flags] = line.split(":");
+    const pod = flags.some((f) => /^omni$/i.test(f));
+    const sizeAt = flags.findIndex((f) => /^size$/i.test(f));
+    const size = sizeAt >= 0 ? Number(flags[sizeAt + 1]) : undefined;
+    const fixed = omni ? { fixed: !pod } : {};
+    const { row, spelling } = look(itemName.trim());
+    if (!row) {
+      equipment.push({ name: itemName.trim(), location, technology: techWord(unitTech), ...fixed, ...extra });
+      return;
+    }
+    const technology = row.techBase === "clan" ? "Clan" : "Inner Sphere";
+    if (row.kind === "ammunition" && spelling) {
+      if (artemisAmmoLine(itemName)) notes.push(`${itemName.trim()} is read as the launcher's standard ammunition. Check the ammunition.`);
+      // The bin as Mordel's API lists it: the stem and the shots of one bin of its row.
+      const stem = spelling.replace(/\s+Ammo(?:\s*\(Half Ton\))?$/i, "");
+      const shots = typeof row.shots === "number" ? row.shots : (row.shotsPerTon ?? 1);
+      equipment.push({ name: `${stem} (Ammo ${String(shots)})`, location, technology, ...fixed });
+      return;
+    }
+    const steps = size !== undefined && Number.isFinite(size) && size > 0 && row.amount ? { stacks: { count: size / row.amount.step } } : {};
+    equipment.push({ name: row.name, location, technology, ...fixed, ...steps, ...extra });
+  };
+  for (const [tag, code] of SECTIONS) for (const line of blocks.get(tag) ?? []) add(line, code);
+  // Troop space is an infantry compartment of so many tons; other transporters are named as the file names them.
+  for (const line of blocks.get("transporters") ?? []) {
+    const troops = /^troopspace:\s*([\d.]+)/i.exec(line);
+    if (troops) {
+      const compartment = catalog.match("Infantry Compartment", unitTech);
+      const tons = Number(troops[1]);
+      // Troop space is the chassis's own on an OmniVehicle (the file has no pod mark for it).
+      if (compartment?.amount && Number.isFinite(tons) && tons > 0) equipment.push({ name: compartment.name, location: "BD", technology: techWord(unitTech), stacks: { count: tons / compartment.amount.step }, ...(omni ? { fixed: true } : {}) });
+      continue;
+    }
+    const what = line.split(/\s+-\s+|:/)[0]?.trim() ?? line;
+    notes.push(`The file lists ${what} as a transporter, which this tool does not read from a file; it is left out.`);
+  }
+
+  const response = {
+    status: "OK",
+    unit: {
+      unit_type_short: "cv",
+      name: fullName,
+      name_parts: nameParts,
+      tech_base: mixed ? "Mixed" : techWord(unitTech),
+      year: number("year"),
+      tons: number("tonnage"),
+      configuration: motion,
+      turret_config: dual ? "Dual" : turretFile ? "Single" : "None",
+      omni,
+      movement: { cruise: number("cruisemp") },
+      engine: { type: ENGINE_CODES[engineCode] ?? `engine code ${engineCode}`, technology: clanEngine ? "Clan" : "Inner Sphere" },
+      armor: { type: ARMOR_CODES[armorCode] ?? `armor code ${armorCode}`, technology: armorClan ? "Clan" : "Inner Sphere" },
+      heat_sinks: { count: 0 },
+      locations,
+      equipment,
+    },
+  };
+  const made = fromMordelVehicle(response, catalog, editionId, now, newId);
+  if (!made.ok) return made;
+  // A .blk file gives no heat sink count: a vehicle has what its energy weapons (and stealth armor) need, and a fusion engine's free ones at
+  // the least, as Mordel's API counts them for the same units.
+  const record = made.record;
+  const stealthHeat = record.armor.type === VEHICULAR_STEALTH.id ? VEHICULAR_STEALTH.heat : 0;
+  record.heatSinks = { count: Math.max(freeHeatSinks(record), energyHeat(record, catalog) + stealthHeat) };
+  record.notes["source"] = "Imported from a mordel.net vehicle file (.blk).";
+  // The API's own wording about its answer does not fit a file: the heat sinks were set just above, and the file's bins are tons, not shots.
+  const kept = made.notes.filter((n) => !/^Mordel gave no heat sink count|^Mordel lists ammunition as bins/.test(n));
+  return { ...made, record, notes: [...new Set([...notes, ...kept])] };
+}

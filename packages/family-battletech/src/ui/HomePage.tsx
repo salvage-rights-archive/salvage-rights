@@ -18,7 +18,11 @@ import type { AeroType } from "../data/aero";
 import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
-import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition, importLacks, lackNotes, omniImportLacks } from "../rules/copy-edition";
+import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition, importEdition, importLacks, lackNotes, omniImportLacks } from "../rules/copy-edition";
+import { DEFAULT_LEVEL } from "../rules/levels";
+import { fromBlk } from "../rules/vehicle/blk";
+import { vehicleChassisImportLacks, vehicleImportLacks } from "../rules/vehicle/copy";
+import { importVehicleOmniSingle } from "../rules/vehicle/mordel";
 import type { Lack } from "../rules/copy-edition";
 import { newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
 import { duplicateChassis } from "../rules/omni-core";
@@ -627,9 +631,41 @@ export default function HomePage() {
       try {
         const text = await chosen.text();
         const kind = fileKind(text, chosen.name);
-        if (kind !== "mtf") {
+        if (kind === "blk") {
+          // A vehicle file: saved in the vehicle store (the vehicle editor opens saved vehicles only) and opened there with the import notes.
+          // An OmniVehicle's file is one configuration, so it comes in as a chassis rebuilt from the items the file marks as pods.
+          const catalog = await loadCatalog();
+          const place = importEdition(edition, "vehicle");
+          const newId = () => crypto.randomUUID();
+          const result = fromBlk(text, catalog, place.editionId, new Date().toISOString(), newId);
+          if (!result.ok) message = result.message;
+          else {
+            const vehicles = await openVehicleStorage();
+            const levelNote = (rulesLevel: RulesLevel | undefined, editionId: string) =>
+              asksLevels(rulesetOf(editionId)) ? [`Rules level set to ${levelRow(rulesLevel ?? DEFAULT_LEVEL, rulesetOf(editionId)).label}, the lowest level that accepts everything this design uses.`] : [];
+            const placed = place.note ? [place.note] : [];
+            const saved = async (write: () => Promise<void>) =>
+              write().then(
+                () => true,
+                () => {
+                  message = STORAGE_WRITE_FAILED;
+                  return false;
+                },
+              );
+            if (result.fixedIds !== undefined) {
+              const omni = importVehicleOmniSingle(result.record, catalog, newId, "A vehicle file holds one configuration.", result.fixedIds);
+              const chassis = fitToEdition(omni.chassis);
+              if (await saved(() => vehicles.saveChassis(chassis)))
+                void navigate(vehicleEditorHref(chassis.id), { state: { notes: [...placed, ...levelNote(chassis.rulesLevel, chassis.editionId), ...lackNotes(chassis.editionId, vehicleChassisImportLacks(chassis, catalog)), ...omni.notes, ...result.notes] } });
+            } else {
+              const record = fitToEdition(result.record);
+              if (await saved(() => vehicles.save(record)))
+                void navigate(vehicleEditorHref(record.id), { state: { notes: [...placed, ...levelNote(record.rulesLevel, record.editionId), ...lackNotes(record.editionId, vehicleImportLacks(record, catalog)), ...result.notes] } });
+            }
+          }
+        } else if (kind !== "mtf") {
           message = wrongFileMessage(kind, "mtf");
-          setOfferAs(kind === "blk" || kind === "as-conversion");
+          setOfferAs(kind === "as-conversion");
         } else {
           const catalog = await loadCatalog();
           const result = fromMtf(text, catalog, edition, new Date().toISOString(), () => crypto.randomUUID());
@@ -1266,7 +1302,7 @@ export default function HomePage() {
             }}
           />
           <p id="bt-mordel-file-hint" className="bt-hint">
-            The 'Mech file (.mtf) from a mordel.net unit page. It opens in the editor for you to review and is saved only when you save it. No key is needed.
+            The 'Mech file (.mtf) or vehicle file (.blk) from a mordel.net unit page. A 'Mech opens in the editor for you to review and is saved only when you save it; a vehicle is saved and opens in the vehicle editor. No key is needed.
           </p>
         </div>
         <div className="bt-field">

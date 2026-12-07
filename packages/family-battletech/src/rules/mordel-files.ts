@@ -30,7 +30,7 @@ export function wrongFileMessage(kind: FileKind, wanted: "mtf" | "as-conversion"
   switch (kind) {
     case "blk":
       return wanted === "mtf"
-        ? "This is a vehicle file (.blk). Classic BattleTech has no vehicle builder yet, so we cannot open it here. Download the unit's Alpha Strike Conversion text from its mordel.net page and import that on the Alpha Strike home instead."
+        ? "This is a vehicle file (.blk). Import it with \"Import a file from Mordel\" on the Classic BattleTech home, which opens it in the vehicle editor."
         : "This is a vehicle file (.blk), which holds no Alpha Strike values. Download the unit's Alpha Strike Conversion text from its mordel.net page and import that here.";
     case "mtf":
       return `This is a 'Mech file (.mtf). Use ${wanted === "mtf" ? here : "the import on the Classic BattleTech home"} for it.`;
@@ -65,13 +65,32 @@ const ARMOR_FRONT: LocationCode[] = ["HD", "CT", "LT", "RT", "LA", "RA", "LL", "
 const tidy = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
 const techWord = (s: string): "Clan" | "Inner Sphere" | undefined => (/\bclan\b|\bcl\b/i.test(s) ? "Clan" : /\binner sphere\b|\bis\b/i.test(s) ? "Inner Sphere" : undefined);
 
-/** Spellings of an item's line to try against the equipment table, with the tech base a prefix (IS, CL or Clan) names. */
-function spellings(line: string): { names: string[]; tech?: "inner-sphere" | "clan" } {
+/** Spellings of an item's line to try against the equipment table, with the tech base a prefix (IS, CL or Clan) names. MegaMek's names for
+ * ammunition ("IS Ammo AC/10", "IS Gauss Ammo", "IS Machine Gun Ammo - Half"), which the .mtf and .blk files use, come last, in the table's
+ * order ("AC/10 Ammo", "Gauss Rifle Ammo", "Machine Gun Ammo (Half Ton)"). Shared by the 'Mech and the vehicle file readers. */
+export function spellings(line: string): { names: string[]; tech?: "inner-sphere" | "clan" } {
   const prefixed = /^(IS|CL|Clan)\s*(?=[A-Z0-9(])(.+)$/.exec(line);
   const tech = prefixed ? ((prefixed[1] ?? "").toLowerCase() === "is" ? ("inner-sphere" as const) : ("clan" as const)) : undefined;
   const rest = prefixed ? (prefixed[2] ?? line) : line;
   const spaced = rest.replace(/([a-z0-9])([A-Z])/g, "$1 $2").replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2");
-  return { names: [...new Set([line, rest, spaced])], tech };
+  return { names: [...new Set([line, rest, spaced, ...ammoSpellings(rest)])], tech };
+}
+
+/** True for a MegaMek ammunition line for Artemis-capable missiles, which the readers take as the launcher's standard ammunition. */
+export const artemisAmmoLine = (line: string): boolean => /\bammo\b/i.test(line) && /artemis(?:\s*v)?-?capable/i.test(line);
+
+function ammoSpellings(rest: string): string[] {
+  if (!/\bammo\b/i.test(rest)) return [];
+  const half = /\s*-\s*half$/i.test(rest);
+  const stem = rest
+    .replace(/\s*-\s*half$/i, "")
+    .replace(/\s*artemis(?:\s*v)?-?capable/i, "")
+    .replace(/^ammo\s+|\s+ammo$/i, "")
+    .replace(/([A-Za-z])-(\d)/g, "$1 $2")
+    .trim();
+  if (!stem) return [];
+  const tail = half ? " Ammo (Half Ton)" : " Ammo";
+  return [`${stem}${tail}`, `${stem} Rifle${tail}`];
 }
 
 interface Item {
