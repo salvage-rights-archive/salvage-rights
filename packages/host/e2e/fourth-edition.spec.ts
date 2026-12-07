@@ -1,6 +1,6 @@
 // Task 8 in the browser: the Fourth Edition box's twenty-four ready-made 'Mechs, on the Classic home under that edition alone. The Commando
 // is taken into Your 'Mechs as a design of the edition, OFFICIAL with its sheet named, copied out to the 1998 book and back; the home is
-// scanned with axe at 320 px in both themes. Screenshots go to renders-pending\fourth-edition.
+// scanned with axe at 320 px in both themes. Screenshots are Playwright's own, under `test-results`.
 import AxeBuilder from "@axe-core/playwright";
 import type { Page } from "@playwright/test";
 import { CLASSIC, DEV, expect, expectPage, test } from "./fixtures";
@@ -30,11 +30,13 @@ test("the box's ready-made 'Mechs are listed under the Fourth Edition alone; one
   test.setTimeout(240_000);
   await page.goto(HOME);
   await expectPage(page.getByRole("heading", { level: 1 })).toHaveText("Classic BattleTech");
-  // The page opens on Total Warfare and is settled (the empty list is drawn), and the box's sheets are none of that edition's.
+  // The page opens on Total Warfare and is settled (the empty list is drawn), and the box's sheets are none of that edition's: the list only mounts once the
+  // catalog has loaded, so it is the settled form, after a design of the 4th has shown it, that proves it absent here.
+  const edition = page.getByLabel("Edition", { exact: true });
   await expectPage(page.getByText("No 'Mechs saved yet.")).toBeVisible();
+  await expect(edition).toHaveValue("total-warfare");
   await expect(page.locator(".bt-ready")).toHaveCount(0);
 
-  const edition = page.getByLabel("Edition", { exact: true });
   await edition.selectOption("fourth-edition");
   const ready = page.locator(".bt-ready");
   await expectPage(ready.getByRole("heading", { level: 3, name: /ready-made 'Mechs/ })).toBeVisible();

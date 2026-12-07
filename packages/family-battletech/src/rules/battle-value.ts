@@ -13,5 +13,13 @@ import type { MechRecord } from "./mech";
 export const figureText = (bv: BvResult): string => `${bv.unvalued.length > 0 ? "at least " : ""}${bv.total.toLocaleString("en-US")}`;
 
 export function battleValueOf(record: MechRecord, catalog: Catalog, pilot?: PilotSkills): BvResult {
-  return bvLabel(record.editionId, mechTypeOf(record).id) === "BV1" ? battleValue1(record, catalog, pilot) : battleValue(record, catalog, pilot);
+  const label = bvLabel(record.editionId, mechTypeOf(record).id);
+  // No figure of any kind is worked out for a book that prints none (the Fourth Edition, owner rulings 16 and 22): a screen hides the slot, and a caller that
+  // forgot to ask `bvLabel` (or `hasBattleValue`) gets this error instead of a figure the book does not print.
+  if (label === undefined) throw new Error(`No Battle Value: ${record.name.chassis} ${record.name.model} is a design of an edition whose book prints none; ask bvLabel or hasBattleValue before working one out.`);
+  return label === "BV1" ? battleValue1(record, catalog, pilot) : battleValue(record, catalog, pilot);
 }
+
+/** Whether a 'Mech of this edition has a Battle Value at all: false where its book prints none of any kind (the Fourth Edition, owner rulings 16 and 22), so a
+ * screen asks this once instead of each caller remembering to read `bvLabel` first. */
+export const hasBattleValue = (editionId: string | undefined): boolean => bvLabel(editionId, "mech") !== undefined;
