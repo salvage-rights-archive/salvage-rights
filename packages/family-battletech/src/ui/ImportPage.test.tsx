@@ -241,6 +241,12 @@ describe("Import from Mordel", () => {
       expect(await storage.getEdition()).toBe("master-rules-revised");
     });
 
+    it("says what the edition lacks of an imported ProtoMech: Master Rules, Revised builds 2 to 9 tons, so a 12-ton one is named", async () => {
+      const heavy = { ...PROTO, unit: { ...PROTO.unit, tons: 12 } };
+      const { state } = await start(heavy, "pm 14");
+      expect(state.notes.some((note) => note.startsWith("Not in Master Rules, Revised: 12 tons"))).toBe(true);
+    });
+
     it("says the same for an IndustrialMech", async () => {
       const industrial = { ...(mordelOdd() as { unit: object }), unit: { ...(mordelOdd() as { unit: object }).unit, unit_type_short: "im" } };
       const { storage, state } = await start(industrial, "im 5");
@@ -269,6 +275,25 @@ describe("Import from Mordel", () => {
       expect(entry?.record?.mounts.some((m) => m.equipmentId === "rotary-ac-5-is")).toBe(true);
       expect(state.notes).toContain("Rules level set to Unlimited, the lowest level that accepts everything this design uses.");
       expect(state.notes).toContain("Not in Master Rules (1998): Rotary AC/5.");
+    });
+
+    it("says what the edition lacks of an imported OmniMech chassis, each lack once", async () => {
+      const list = [...(mordelBiped() as { unit: { equipment: unknown[] } }).unit.equipment];
+      list.push({ id: 20, name: "Rotary AC/5", location: "RT", technology: "Inner Sphere", slots: 6, associated_id: null });
+      const plain = mordelWith(mordelBiped(), { equipment: list }) as { unit: object };
+      const omni = { ...plain, unit: { ...plain.unit, omni: true, omni_base_id: null } };
+      const user = userEvent.setup();
+      const storage = await openFamilyStorage();
+      await storage.setKey("abc123");
+      await storage.setEdition("master-rules-1998");
+      renderImport(fakeClient({ unit: () => Promise.resolve<MordelResult<unknown>>({ ok: true, value: omni }) }));
+      await user.type(await screen.findByLabelText("Unit number or address"), "474");
+      await user.click(screen.getByRole("button", { name: "Import" }));
+      await screen.findByTestId("where");
+      const state = JSON.parse(screen.getByTestId("state").textContent) as { notes: string[] };
+      const [entry] = await storage.list();
+      expect(entry?.chassis?.editionId).toBe("master-rules-1998");
+      expect(state.notes.filter((note) => note === "Not in Master Rules (1998): Rotary AC/5.")).toHaveLength(1);
     });
   });
 

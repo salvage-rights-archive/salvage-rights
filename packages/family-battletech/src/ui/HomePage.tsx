@@ -18,7 +18,7 @@ import type { AeroType } from "../data/aero";
 import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
-import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition } from "../rules/copy-edition";
+import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition, importLacks, lackNotes, omniImportLacks } from "../rules/copy-edition";
 import type { Lack } from "../rules/copy-edition";
 import { newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
 import { duplicateChassis } from "../rules/omni-core";
@@ -77,6 +77,8 @@ const TONNAGES = Object.keys(INTERNAL_STRUCTURE.rows).map(Number);
 const MAX_RATING = Math.max(...Object.keys(ENGINE_WEIGHTS.rows).map(Number));
 
 const nameOf = (record: MechRecord) => `${record.name.chassis} ${record.name.model}`.trim();
+/** An import's status with what the edition lacks of the designs after it, when it lacks anything. */
+const withLacks = (said: string, lacks: readonly string[]): string => (lacks.length === 0 ? said : `${said} ${lacks.join(" ")}`);
 const plural = (n: number, word: string) => `${String(n)} ${word}${n === 1 ? "" : "s"}`;
 
 /** The configurations of one saved chassis, each with its Battle Value and cost, Primary first. */
@@ -556,6 +558,8 @@ export default function HomePage() {
         const library = fromLibraryFile(parsed);
         if (!library.ok) message = library.message;
         else {
+          // What each design's edition lacks of it, named by design, as a single import says it (plan 1998, task 13).
+          const lacking: string[] = [];
           const done = await attempt(STORAGE_WRITE_FAILED, async () => {
             const catalog = await loadCatalog();
             const used = new Set((await storage.list()).map((e) => e.id));
@@ -564,28 +568,44 @@ export default function HomePage() {
               used.add(next);
               return next;
             };
-            for (const record of library.mechs) await storage.save(fitToEdition({ ...withLevel(record, catalog), id: idFor(record.id) }));
-            for (const chassis of library.omnis) await storage.saveOmni(fitToEdition({ ...chassis, id: idFor(chassis.id) }));
+            for (const record of library.mechs) {
+              const fitted = fitToEdition({ ...withLevel(record, catalog), id: idFor(record.id) });
+              await storage.save(fitted);
+              const notes = lackNotes(fitted.editionId, importLacks(fitted, catalog));
+              if (notes.length > 0) lacking.push(`${nameOf(fitted) || "Unnamed 'Mech"}: ${notes.join(" ")}`);
+            }
+            for (const chassis of library.omnis) {
+              const fitted = fitToEdition({ ...chassis, id: idFor(chassis.id) });
+              await storage.saveOmni(fitted);
+              const notes = lackNotes(fitted.editionId, omniImportLacks(fitted, catalog));
+              if (notes.length > 0) lacking.push(`${fitted.name.chassis.trim() || "Unnamed OmniMech"}: ${notes.join(" ")}`);
+            }
           });
-          if (done && (await reload(storage))) say(`${plural(library.mechs.length + library.omnis.length, "design")} imported.`);
+          if (done && (await reload(storage))) say(withLacks(`${plural(library.mechs.length + library.omnis.length, "design")} imported.`, lacking));
         }
       } else if (!message) {
         const result = kindOf === "omni" ? fromOmniFile(parsed) : fromMechFile(parsed);
         if (!result.ok) {
           message = result.message;
         } else if ("chassis" in result) {
+          let lacking: string[] = [];
           const done = await attempt(STORAGE_WRITE_FAILED, async () => {
             const taken = (await storage.list()).some((e) => e.id === result.chassis.id);
-            await storage.saveOmni(fitToEdition(taken ? { ...result.chassis, id: crypto.randomUUID() } : result.chassis));
+            const chassis = fitToEdition(taken ? { ...result.chassis, id: crypto.randomUUID() } : result.chassis);
+            await storage.saveOmni(chassis);
+            lacking = lackNotes(chassis.editionId, omniImportLacks(chassis, await loadCatalog()));
           });
-          if (done && (await reload(storage))) say("OmniMech imported.");
+          if (done && (await reload(storage))) say(withLacks("OmniMech imported.", lacking));
         } else {
+          let lacking: string[] = [];
           const done = await attempt(STORAGE_WRITE_FAILED, async () => {
             const taken = (await storage.list()).some((e) => e.id === result.record.id);
-            const record = fitToEdition(withLevel(result.record, await loadCatalog()));
+            const catalog = await loadCatalog();
+            const record = fitToEdition(withLevel(result.record, catalog));
             await storage.save(taken ? { ...record, id: crypto.randomUUID() } : record);
+            lacking = lackNotes(record.editionId, importLacks(record, catalog));
           });
-          if (done && (await reload(storage))) say("'Mech imported.");
+          if (done && (await reload(storage))) say(withLacks("'Mech imported.", lacking));
         }
       }
     }
@@ -611,9 +631,14 @@ export default function HomePage() {
           message = wrongFileMessage(kind, "mtf");
           setOfferAs(kind === "blk" || kind === "as-conversion");
         } else {
-          const result = fromMtf(text, await loadCatalog(), edition, new Date().toISOString(), () => crypto.randomUUID());
+          const catalog = await loadCatalog();
+          const result = fromMtf(text, catalog, edition, new Date().toISOString(), () => crypto.randomUUID());
           if (!result.ok) message = result.message;
-          else void navigate("/battletech/classic/editor", { state: { draft: fitToEdition(result.record), notes: result.notes } });
+          else {
+            // The draft opens with what the edition it is read into lacks of it, as the Mordel import page says it (plan 1998, task 13).
+            const draft = fitToEdition(result.record);
+            void navigate("/battletech/classic/editor", { state: { draft, notes: [...lackNotes(draft.editionId, importLacks(draft, catalog)), ...result.notes] } });
+          }
         }
       } catch {
         message = "We could not read that file.";

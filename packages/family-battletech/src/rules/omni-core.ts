@@ -561,3 +561,30 @@ export function copyChassisToEdition<R extends { id: string; editionId: string }
   }
   return { chassis: copy, lacks };
 }
+
+/**
+ * What the edition an imported chassis lands in lacks of it, as an import of a single unit says it: the base and every configuration read as a
+ * design of the current rules (`currentEditionId`: their lists, dates and levels) against the chassis's own edition, each lack once. A chassis
+ * under the current rules lacks nothing.
+ */
+export function chassisImportLacks<R extends { id: string; editionId: string }, Ch extends AnyChassis, L = string>(
+  family: OmniFamily<R, Ch, L>,
+  chassis: Ch,
+  catalog: Catalog,
+  currentEditionId: string,
+): L[] {
+  if (chassis.editionId === currentEditionId) return [];
+  const asCurrent: Ch = { ...chassis, editionId: currentEditionId };
+  const lacks: L[] = [];
+  const seen = new Set<string>();
+  for (const record of [family.resolve(asCurrent, BASE), ...primaryFirst(asCurrent).map((c) => family.resolve(asCurrent, c.id))]) {
+    if (!record) continue;
+    for (const lack of family.lacksOf(record, chassis.editionId, catalog)) {
+      const key = JSON.stringify(lack);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      lacks.push(lack);
+    }
+  }
+  return lacks;
+}
