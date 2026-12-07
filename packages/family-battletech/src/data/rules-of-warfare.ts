@@ -8,6 +8,7 @@ import { RULES_OF_WARFARE_COST } from "./cost-master-rules";
 import type { EditionDiff } from "./edition-diff";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
 import { ENGINE_MAKERS } from "./sheet";
+import type { SheetHeat } from "./sheet";
 
 /** The table rows the book does not print: 17 Inner Sphere and 9 Clan (audit A 5.1 and 5.2, audit B 2). Every other 1998 row is one of its 90. */
 const ROWS_REMOVED = [
@@ -52,6 +53,34 @@ const TEXT_PAGES: Readonly<Record<string, number>> = {
   "ammo-arrow-iv-homing-is": 113, "ammo-arrow-iv-homing-clan": 113,
   "jump-jet-is": 101, "jump-jet-clan": 101,
   "cargo-standard-is": 115, "cargo-standard-clan": 115,
+};
+
+/** The heat scale its record sheets print (pp. 153-154) and the text explains (pp. 53-55): boxes 00 to 30 with no Overflow box above the top, and
+ * its own wording for each level that has an effect (audit C s.7). The thresholds equal the 1998 book's; the wording and the absent Overflow
+ * box are this book's. */
+const HEAT: SheetHeat = {
+  cite: { book: "BattleTech Compendium: The Rules of Warfare", page: 53 },
+  top: 30,
+  overflow: false,
+  rows: [
+    { level: 30, effect: "Shutdown" },
+    { level: 28, effect: "Ammo Explosion avoid 8+" },
+    { level: 26, effect: "Shutdown avoid 10+" },
+    { level: 25, effect: "-5 Movement Points" },
+    { level: 24, effect: "+4 Modifier to Fire" },
+    { level: 23, effect: "Ammo Explosion avoid 6+" },
+    { level: 22, effect: "Shutdown avoid 8+" },
+    { level: 20, effect: "-4 Movement Points" },
+    { level: 19, effect: "Ammo Explosion avoid 4+" },
+    { level: 18, effect: "Shutdown avoid 6+" },
+    { level: 17, effect: "+3 Modifier to Fire" },
+    { level: 15, effect: "-3 Movement Points" },
+    { level: 14, effect: "Shutdown avoid 4+" },
+    { level: 13, effect: "+2 Modifier to fire" },
+    { level: 10, effect: "-2 Movement Points" },
+    { level: 8, effect: "+1 Modifier to Fire" },
+    { level: 5, effect: "-1 Movement Points" },
+  ],
 };
 
 /** A row's page: its own text page where it has one, else the page its table starts on (the Clan table pp. 104-105, the Inner Sphere pp. 105-106). */
@@ -133,6 +162,8 @@ export const RULES_OF_WARFARE: EditionDiff = {
       "typePages.omnimech": 106,
       // The pages of the rules task 2 reads (design 2.5); a page record under a check the walk does not map cannot pass, which is why each is named here.
       "tonnage.page": 99,
+      // Step 12 ("Complete the Record Sheet") is the page that sends the player to the sheet where the Combat Value and Cost lines are printed.
+      "balance.page": 102,
       "underweight.page": 100,
       "minimumAmmo.page": 101,
       "munitionFills.0.page": 113,
@@ -168,6 +199,10 @@ export const RULES_OF_WARFARE: EditionDiff = {
     armorRounding: "nearest",
     // The construction chapter's step 1 prints the tonnage: 10 to 100 tons in 5-ton steps, the structure table holding the 10 and 15 rows (p. 99).
     tonnage: { min: 10, max: 100, step: 5, page: 99 },
+    // The book prints a Combat Value on its record sheets and no Battle Value anywhere: the value is typed and never worked out (design s.5).
+    balance: { kind: "combat-value", page: 102 },
+    // Its own heat scale: boxes to 30, no Overflow box (pp. 53-55 and the sheets, audit C s.7).
+    heat: HEAT,
     // The book says the total "may not exceed" the tonnage and nothing of falling short (p. 100, rulings 30 and 32).
     underweight: { level: "note", page: 100 },
     // The book has no rear-mounting or firing-arc rule: an arm mount fires forward here, and no finding is made (audit B s.6).

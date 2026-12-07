@@ -161,6 +161,9 @@ export interface MechRecord {
   gothic?: { searchlight?: boolean };
   /** Whether the player marked this design as published by the game's publisher (rules/official.ts). Absent reads as not official. */
   official?: OfficialMark;
+  /** The figure the player types on a sheet that prints a Combat Value in place of a Battle Value (the Rules of Warfare: its p. 102 sends the
+   * player to the sheet, and the book prints no method). Only the edition whose `balance` is the Combat Value line reads it; it is never worked out. */
+  combatValue?: number;
   tons: number;
   configuration: string; // "biped" | "quad" | "tripod" | the source's own word
   chassis: {

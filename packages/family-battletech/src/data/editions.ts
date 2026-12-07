@@ -190,20 +190,22 @@ export function bvHint(editionIds: readonly (string | undefined)[], unitType?: s
  * reader to it is on p. 30), its physical weapons are the hatchet and the sword (p. 41), and its damage transfer is the
  * "Transferring Damage" rule (p. 35). */
 export const PLAY_RULES: { id: string; what: string; pages: Record<string, string>; differs?: string }[] = [
-  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252", "master-rules-revised": "121-123", "fourth-edition": "45" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
-  { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102", "master-rules-revised": "47", "fourth-edition": "12 and 32" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
-  { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103", "master-rules-revised": "47-48", "fourth-edition": "32-33" } },
-  { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68", "master-rules-revised": "33", "fourth-edition": "22" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
+  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252", "master-rules-revised": "121-123", "fourth-edition": "45", "rules-of-warfare": "104-106" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
+  { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102", "master-rules-revised": "47", "fourth-edition": "12 and 32", "rules-of-warfare": "53" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
+  { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103", "master-rules-revised": "47-48", "fourth-edition": "32-33", "rules-of-warfare": "53-55" } },
+  { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68", "master-rules-revised": "33", "fourth-edition": "22", "rules-of-warfare": "37" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
   // The Fourth Edition's own play tables: no other edition's book is read for these, so each is given by its own book's page and prints under no other edition.
-  { id: "consciousness", what: "consciousness rolls", pages: { "fourth-edition": "10" } },
+  { id: "consciousness", what: "consciousness rolls", pages: { "fourth-edition": "10", "rules-of-warfare": "17" } },
   { id: "hit-location", what: "hit location", pages: { "fourth-edition": "23" } },
   { id: "missile-hits", what: "missile hits", pages: { "fourth-edition": "21" } },
   { id: "piloting", what: "piloting skill rolls", pages: { "fourth-edition": "14" } },
-  { id: "masc", what: "MASC", pages: { "total-warfare": "137", "bcr-tm": "204", "master-rules-revised": "145" }, differs: "speed equal (twice Walking MP); failure follows Escalating Failure (Core Rulebook p. 180), not Total Warfare's leg criticals" },
-  { id: "tsm", what: "triple-strength myomer", pages: { "total-warfare": "143", "bcr-tm": "205", "master-rules-revised": "148" } },
+  { id: "masc", what: "MASC", pages: { "total-warfare": "137", "bcr-tm": "204", "master-rules-revised": "145", "rules-of-warfare": "119" }, differs: "speed equal (twice Walking MP); failure follows Escalating Failure (Core Rulebook p. 180), not Total Warfare's leg criticals" },
+  { id: "tsm", what: "triple-strength myomer", pages: { "total-warfare": "143", "bcr-tm": "205", "master-rules-revised": "148", "rules-of-warfare": "121-122" } },
   { id: "stealth-armor", what: "stealth armor", pages: { "total-warfare": "142", "bcr-tm": "202", "master-rules-revised": "147" } },
-  { id: "physical-weapons", what: "physical weapons", pages: { "total-warfare": "146", "bcr-tm": "81", "master-rules-revised": "41" } },
+  { id: "physical-weapons", what: "physical weapons", pages: { "total-warfare": "146", "bcr-tm": "81", "master-rules-revised": "41", "rules-of-warfare": "117" } },
   { id: "damage-transfer", what: "damage transfer", pages: { "total-warfare": "123", "bcr-tm": "89", "master-rules-revised": "35" } },
+  // The Rules of Warfare prints average skills and a Random MechWarrior Skills Table of its own (pp. 15-17): no other book here has the row.
+  { id: "skills", what: "MechWarrior skills", pages: { "rules-of-warfare": "15-17" } },
 ];
 
 /** Maps a page of the edition's base book to this edition's book, by the page map of the lineage. Set by data/rulesets.ts once
