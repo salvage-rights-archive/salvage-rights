@@ -80,7 +80,7 @@ describe("the Master Rules, Revised edition", () => {
       // The Fourth Edition builds the BattleMech alone, and that one is built (tasks 6 and 7): its sheet, its play pages and its copy.
       ["fourth-edition", ["mech"]],
       // The Rules of Warfare builds the BattleMech and the Clan OmniMech; its other three families wait for their slices.
-      ["rules-of-warfare", ["mech", "omnimech"]],
+      ["rules-of-warfare", ["mech", "omnimech", "vehicle"]],
     ]);
     // The older editions follow the newer by their books' dates, newest first, not by the order of the list.
     const dates = offeredEditions().slice(2).map((e) => BOOKS[e.books[0]?.title ?? ""]?.printed ?? "");
