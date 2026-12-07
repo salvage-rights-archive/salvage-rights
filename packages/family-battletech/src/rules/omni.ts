@@ -324,13 +324,25 @@ export const brokenBy = (before: OmniChassis, after: OmniChassis, catalog: Catal
  * Whether a 'Mech may be built Omni: not an IndustrialMech (TechManual p.64), and only a body the books allow, so not a Land-Air 'Mech (IO:AE p.108); a body this
  * tool does not know is refused too. The Configuration list, Make Omni and the `omni-unit-type` check all read this. It takes the unit's rules level too, though nothing reads it yet: a custom OmniLAM (a body offered at Fan-made and up) will, so that one answer can say so.
  */
-export function mechAllowed(record: Pick<MechRecord, "unitType" | "configuration" | "rulesLevel">): Allowed {
+export function mechAllowed(record: Pick<MechRecord, "unitType" | "configuration" | "rulesLevel"> & Partial<Pick<MechRecord, "techBase" | "editionId">>): Allowed {
   if (mechTypeOf(record).industrial) return { ok: false, why: "An IndustrialMech cannot be built as an OmniMech", cite: tm(64) };
-  const rules = mechTypeOf({ unitType: "omnimech" }).omni;
-  if (!rules || rules.bodies.includes(record.configuration)) return { ok: true };
+  // A book that builds Omnis for one tech base only: the Rules of Warfare puts the Omni choice inside its sentence about Clan technology (p. 99).
+  // A caller that names no edition or tech base (a body question alone) skips this rule.
+  const rules = record.editionId === undefined ? undefined : rulesetOf(record.editionId).rules;
+  const bases = record.techBase === undefined ? undefined : rules?.omni?.techBases;
+  const base = record.techBase;
+  if (rules !== undefined && bases !== undefined && base !== undefined && base !== "mixed" && !bases.includes(base)) {
+    return {
+      ok: false,
+      why: `Only a ${bases.map((base) => (base === "clan" ? "Clan" : "Inner Sphere")).join(" or ")} 'Mech can be built as an OmniMech in ${rules.book}`,
+      cite: { book: rules.book, page: rules.omni?.techBasePage ?? rules.omni?.page ?? 1 },
+    };
+  }
+  const body_rules = mechTypeOf({ unitType: "omnimech" }).omni;
+  if (!body_rules || body_rules.bodies.includes(record.configuration)) return { ok: true };
   const body = configurationOf(record.configuration);
   const name = body ? `${/^[AEIOU]/i.test(body.name) ? "An" : "A"} ${body.name}` : `A ${record.configuration} 'Mech`;
-  return { ok: false, why: `${name} cannot be built as an OmniMech`, cite: Object.hasOwn(LAM.conversionPercent, record.configuration) ? LAM.cite : rules.bodyCite };
+  return { ok: false, why: `${name} cannot be built as an OmniMech`, cite: Object.hasOwn(LAM.conversionPercent, record.configuration) ? LAM.cite : body_rules.bodyCite };
 }
 
 export const mechOmni: OmniFamily<MechRecord, OmniChassis, Lack> = {
