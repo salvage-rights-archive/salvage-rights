@@ -107,8 +107,8 @@ describe("mordel client", () => {
         ],
       },
     });
-    expect(String(fetchMock.mock.calls[0]?.[0])).toBe(`${MORDEL_BASE}/units?owner=me&type=bm&limit=1000`);
-    expect(String(fetchMock.mock.calls[1]?.[0])).toBe(`${MORDEL_BASE}/units?owner=me&type=bm&limit=1000&cursor=a%20b%26c`);
+    expect(String(fetchMock.mock.calls[0]?.[0])).toBe(`${MORDEL_BASE}/units?owner=me&type=bm,cv,im,pm&limit=1000`);
+    expect(String(fetchMock.mock.calls[1]?.[0])).toBe(`${MORDEL_BASE}/units?owner=me&type=bm,cv,im,pm&limit=1000&cursor=a%20b%26c`);
   });
 
   it("myUnits stops after 20 pages and says it was cut short", async () => {

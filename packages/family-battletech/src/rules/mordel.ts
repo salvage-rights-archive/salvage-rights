@@ -216,6 +216,46 @@ const FLUID_TAGS: [RegExp, string][] = [
   [/paint|obscurant/i, "Paint/Obscurant Ammo (Fluid Gun/Sprayer)"],
 ];
 
+/** Catalog row for a name Mordel gives an item: exactly, else "<weapon> (Ammo <shots>)" as the bin of that weapon with that many shots. A
+ * trailing "[LRM]" or "[SRM]" (a multiple-missile launcher's bin) names the ammunition; any other tag ("[Water]") is dropped. Shared by the
+ * 'Mech and the vehicle importers. `shots` is the bin's shot count where the name is a bin. */
+export function findMordelRow(name: string, tech: TechBase, catalog: Catalog): { row?: EquipmentRow; why?: string; shots?: number } {
+  const direct = catalog.match(name, tech);
+  if (direct) return { row: direct };
+  const bin = /^(.*\S)\s*\(Ammo\s+(\d+)\)(?:\s*\[([^\]]+)\])?$/i.exec(name);
+  if (!bin) {
+    // Mordel files some items under their kind first ("Compartment, Infantry"); the table names them the other way round ("Infantry Compartment").
+    const comma = /^([^,]+),\s*([^,]+)$/.exec(name.trim());
+    const turned = comma ? catalog.match(`${comma[2] ?? ""} ${comma[1] ?? ""}`, tech) : undefined;
+    return turned ? { row: turned } : {};
+  }
+  const shots = Number(bin[2]);
+  // A multiple-missile launcher's tag may carry the munition after a slash ("[SRM / Artemis IV]"): the part before it names the bin.
+  const tag = bin[3]?.split("/")[0]?.trim();
+  const stems = [bin[3] ? `${bin[1]} ${bin[3]}` : undefined, tag && tag !== bin[3] ? `${bin[1]} ${tag}` : undefined, bin[1]].filter((x): x is string => x !== undefined);
+  // A flamer, fluid gun or sprayer bin tagged with its fluid is that fluid's row (every fluid but Water is explosive, so the tag matters to the Battle Value).
+  const fluid = bin[3] && /flamer|fluid gun|sprayer/i.test(bin[1] ?? "") ? FLUID_TAGS.find(([pattern]) => pattern.test(bin[3] ?? ""))?.[1] : undefined;
+  const fluidRow = fluid ? catalog.match(fluid, tech) : undefined;
+  if (fluidRow) return { row: fluidRow, shots };
+  // The tagged stem first: "LB 20-X AC (Ammo 5) [Cluster]" is the cluster bin, not the standard one (the live Barghest BGS-1T, bm 823).
+  for (const stem of stems) {
+    const bins = [catalog.match(`${stem} Ammo`, tech), catalog.match(`${stem} Ammo (Half Ton)`, tech)].filter((r): r is EquipmentRow => r !== undefined);
+    if (bins.length === 0) continue;
+    const only = bins.length === 1 ? bins[0] : undefined;
+    const row = only && only.shots === undefined ? only : bins.find((r) => r.shots === shots);
+    return row ? { row, shots } : { why: `${name} is an ammunition bin of a size this tool does not recognise (${shots} shots), so it is not matched.`, shots };
+  }
+  return { shots };
+}
+
+/** A part word as Mordel spells it ("XL", "Ferro-Fibrous", "Internal Combustion") to our id: the Clan id where the part's `technology`, or the
+ * unit's own base, says Clan. Undefined for a word the table does not know. Shared by the 'Mech and the vehicle importers. */
+export function mordelPartId(kind: "engine" | "armor", word: string, clan: boolean): string | undefined {
+  const words = own(kind === "engine" ? ENGINE_WORDS : ARMOR_WORDS, word.toLowerCase().replace(/[^a-z0-9]/g, ""));
+  if (!words) return undefined;
+  return clan && words.clan !== undefined ? words.clan : words.is;
+}
+
 /** `requested` is the unit type asked for (bm or im), used when the response does not say its own. */
 export function fromMordel(response: unknown, catalog: Catalog, editionId: string, now: string, newId: () => string, requested = "bm", mtf?: MtfActuators): MordelImport {
   try {
@@ -381,31 +421,7 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
   const armorType = own(ARMOR.types, chassis.armorType);
   if (armorType) partMounts("armor", armorType.name, armorType.slots, partMountBase(armorType, techBase));
 
-  /** Catalog row for a name: exactly, else "<weapon> (Ammo <shots>)" as the bin of that weapon with that many shots. A trailing
-   * "[LRM]" or "[SRM]" (a multiple-missile launcher's bin) names the ammunition; any other tag ("[Water]") is dropped. */
-  const find = (name: string, tech: TechBase): { row?: EquipmentRow; why?: string } => {
-    const direct = catalog.match(name, tech);
-    if (direct) return { row: direct };
-    const bin = /^(.*\S)\s*\(Ammo\s+(\d+)\)(?:\s*\[([^\]]+)\])?$/i.exec(name);
-    if (!bin) return {};
-    const shots = Number(bin[2]);
-    // A multiple-missile launcher's tag may carry the munition after a slash ("[SRM / Artemis IV]"): the part before it names the bin.
-    const tag = bin[3]?.split("/")[0]?.trim();
-    const stems = [bin[3] ? `${bin[1]} ${bin[3]}` : undefined, tag && tag !== bin[3] ? `${bin[1]} ${tag}` : undefined, bin[1]].filter((x): x is string => x !== undefined);
-    // A flamer, fluid gun or sprayer bin tagged with its fluid is that fluid's row (every fluid but Water is explosive, so the tag matters to the Battle Value).
-    const fluid = bin[3] && /flamer|fluid gun|sprayer/i.test(bin[1] ?? "") ? FLUID_TAGS.find(([pattern]) => pattern.test(bin[3] ?? ""))?.[1] : undefined;
-    const fluidRow = fluid ? catalog.match(fluid, tech) : undefined;
-    if (fluidRow) return { row: fluidRow };
-    // The tagged stem first: "LB 20-X AC (Ammo 5) [Cluster]" is the cluster bin, not the standard one (the live Barghest BGS-1T, bm 823).
-    for (const stem of stems) {
-      const bins = [catalog.match(`${stem} Ammo`, tech), catalog.match(`${stem} Ammo (Half Ton)`, tech)].filter((r): r is EquipmentRow => r !== undefined);
-      if (bins.length === 0) continue;
-      const only = bins.length === 1 ? bins[0] : undefined;
-      const row = only && only.shots === undefined ? only : bins.find((r) => r.shots === shots);
-      return row ? { row } : { why: `${name} is an ammunition bin of a size this tool does not recognise (${shots} shots), so it is not matched.` };
-    }
-    return {};
-  };
+  const find = (name: string, tech: TechBase) => findMordelRow(name, tech, catalog);
 
   // Mordel lists an industrial cockpit's Advanced Fire Control as an item with no location and no slots; here it is the cockpit's variant.
   let advancedFireControl = false;

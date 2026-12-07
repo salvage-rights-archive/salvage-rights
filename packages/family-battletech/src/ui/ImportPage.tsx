@@ -12,6 +12,12 @@ import type { OmniImport } from "../rules/mordel";
 import { megamekLink, parseMtfActuators } from "../rules/mtf";
 import type { MtfActuators } from "../rules/mtf";
 import { fromMordelProto } from "../rules/protomech/mordel";
+import { vehicleChassisImportLacks, vehicleImportLacks } from "../rules/vehicle/copy";
+import { fromMordelVehicle, importVehicleOmniSet, importVehicleOmniSingle } from "../rules/vehicle/mordel";
+import type { VehicleOmniImport } from "../rules/vehicle/mordel";
+import type { VehicleRecord } from "../rules/vehicle/vehicle";
+import { vehicleEditorHref } from "./vehicle/routes";
+import { openVehicleStorage } from "./vehicle/storage";
 import { editorHref } from "./protomech/routes";
 import { openProtoStorage } from "./protomech/storage";
 import type { MechRecord } from "../rules/mech";
@@ -24,6 +30,9 @@ export interface ImportPageProps {
   /** How a client is made from a key. Tests pass their own; the page uses the real one. */
   makeClient?: (key: string, onWait?: () => void) => MordelClient;
 }
+
+/** What "My designs" calls each kind of unit mordel.net serves. */
+const KIND_NAMES: Record<string, string> = { bm: "BattleMech", im: "IndustrialMech", pm: "ProtoMech", cv: "Combat vehicle" };
 
 /** Most variants one import fetches: the API allows 120 requests a minute. */
 const MAX_VARIANTS = 12;
@@ -134,8 +143,8 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
       if (!storage || !storedKey) return;
       setProblem("");
       setStatus("");
-      if (unitType !== "pm" && !Object.hasOwn(UNIT_TYPE_OF, unitType)) {
-        setProblem("Only BattleMechs, IndustrialMechs and ProtoMechs can be imported so far.");
+      if (unitType !== "pm" && unitType !== "cv" && !Object.hasOwn(UNIT_TYPE_OF, unitType)) {
+        setProblem("mordel.net offers BattleMechs, IndustrialMechs, ProtoMechs and combat vehicles; this unit is none of them.");
         return;
       }
       setBusy(true);
@@ -165,6 +174,73 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
           if (!(await attempt(STORAGE_WRITE_FAILED, () => protoStorage.save(proto)))) return;
           // What the edition it lands in lacks of it follows the level, as for a 'Mech.
           void navigate(editorHref(proto.id), { state: { notes: [...(place.note ? [place.note] : []), ...(asksLevels(rulesetOf(proto.editionId)) ? [`Rules level set to ${levelRow(proto.rulesLevel ?? DEFAULT_LEVEL, rulesetOf(proto.editionId)).label}, the lowest level that accepts everything this design uses.`] : []), ...lackNotes(proto.editionId, protoImportLacks(proto, catalog)), ...made.notes] } });
+          return;
+        }
+        if (unitType === "cv") {
+          // A combat vehicle is its own kind of record, kept in the vehicle store and opened in the vehicle editor; an OmniVehicle comes in as a
+          // chassis, its base and each variant it lists, as an OmniMech does.
+          const place = importEdition(stored, "vehicle");
+          const made = fromMordelVehicle(fetched.value, catalog, place.editionId, now, newId);
+          if (!made.ok) {
+            setProblem(made.message);
+            return;
+          }
+          const vehicles = await openVehicleStorage();
+          const levelNote = (rulesLevel: VehicleRecord["rulesLevel"], editionId: string) =>
+            asksLevels(rulesetOf(editionId)) ? [`Rules level set to ${levelRow(rulesLevel ?? DEFAULT_LEVEL, rulesetOf(editionId)).label}, the lowest level that accepts everything this design uses.`] : [];
+          const vehicleFacts = omniFacts(fetched.value);
+          if (vehicleFacts.omni) {
+            const client = makeClient(storedKey, waiting);
+            const convert = (value: unknown) => {
+              const r = fromMordelVehicle(value, catalog, place.editionId, now, newId);
+              return r.ok ? r : undefined;
+            };
+            const baseId = vehicleFacts.isBase ? (vehicleFacts.id ?? id) : vehicleFacts.baseId;
+            let baseValue: unknown = vehicleFacts.isBase ? fetched.value : undefined;
+            if (baseValue === undefined && baseId !== null) {
+              setStatus("Loading the base chassis…");
+              const got = await client.unit("cv", baseId);
+              if (got.ok) baseValue = got.value;
+            }
+            const base = baseValue === undefined ? undefined : convert(baseValue);
+            let omni: VehicleOmniImport;
+            if (!base) {
+              omni = importVehicleOmniSingle(made.record, catalog, newId, baseId === null ? "This variant names no base (its base may be another member's private unit)." : "The base chassis could not be loaded.", made.fixedIds);
+            } else {
+              const listed = omniFacts(baseValue).variantIds;
+              const wanted = [...new Set([...(vehicleFacts.isBase ? [] : [id]), ...listed])].slice(0, MAX_VARIANTS);
+              const variants: VehicleRecord[] = [];
+              const missed: string[] = [];
+              let at = 0;
+              for (const variantId of wanted) {
+                at += 1;
+                let value: unknown;
+                if (variantId === id && !vehicleFacts.isBase) value = fetched.value;
+                else {
+                  setStatus(`Loading configuration ${String(at)} of ${String(wanted.length)}…`);
+                  const got = await client.unit("cv", variantId);
+                  if (got.ok) value = got.value;
+                }
+                const converted = value === undefined ? undefined : convert(value);
+                if (converted) variants.push(converted.record);
+                else missed.push(String(variantId));
+              }
+              omni = importVehicleOmniSet(base.record, variants, catalog, newId);
+              if (missed.length > 0) omni.notes.push(`These variants could not be loaded and were left out: ${missed.join(", ")}.`);
+              if (listed.length + (vehicleFacts.isBase ? 0 : 1) > MAX_VARIANTS) omni.notes.push(`Only the first ${String(MAX_VARIANTS)} variants were imported.`);
+              omni.notes.push(...base.notes);
+            }
+            setStatus("");
+            const chassis = fitToEdition(omni.chassis);
+            if (!(await attempt(STORAGE_WRITE_FAILED, () => vehicles.saveChassis(chassis)))) return;
+            const notes = [...(place.note ? [place.note] : []), ...levelNote(chassis.rulesLevel, chassis.editionId), ...lackNotes(chassis.editionId, vehicleChassisImportLacks(chassis, catalog)), ...omni.notes];
+            void navigate(vehicleEditorHref(chassis.id), { state: { notes } });
+            return;
+          }
+          const record = fitToEdition(made.record);
+          if (!(await attempt(STORAGE_WRITE_FAILED, () => vehicles.save(record)))) return;
+          const notes = [...(place.note ? [place.note] : []), ...levelNote(record.rulesLevel, record.editionId), ...lackNotes(record.editionId, vehicleImportLacks(record, catalog)), ...made.notes];
+          void navigate(vehicleEditorHref(record.id), { state: { notes } });
           return;
         }
         const facts = omniFacts(fetched.value);
@@ -379,7 +455,8 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
       {storedKey && (
         <>
           <section className="bt-section" aria-labelledby="bt-unit">
-            <h2 id="bt-unit">Import a 'Mech or ProtoMech</h2>
+            <h2 id="bt-unit">Import a 'Mech, ProtoMech or vehicle</h2>
+            <p className="bt-hint">A number alone is a BattleMech. Put the kind first for anything else: im 12 for an IndustrialMech, pm 14 for a ProtoMech, cv 40 for a combat vehicle. A mordel.net address says its own kind.</p>
             <form onSubmit={submit}>
               <div className="bt-field">
                 <label htmlFor="bt-ref">Unit number or address</label>
@@ -408,7 +485,7 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
                 {designs.rows.map((row) => (
                   <li key={`${row.unitType}-${row.id}`} className="bt-row">
                     <span className="bt-row__text">
-                      <strong>{row.name}</strong> {row.tons} tons, designed by {row.designer || "an unnamed designer"}
+                      <strong>{row.name}</strong> {`${KIND_NAMES[row.unitType] ?? row.unitType}, ${String(row.tons)} tons`}, designed by {row.designer || "an unnamed designer"}
                     </span>
                     <button
                       type="button"

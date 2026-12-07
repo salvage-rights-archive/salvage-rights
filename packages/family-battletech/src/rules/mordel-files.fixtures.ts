@@ -78,6 +78,94 @@ Test Crawler
 </Name>
 `;
 
+/** A made-up 30-ton wheeled tank in the shape of a mordel.net vehicle file (read live on 2026-12-06 from cv 1, 40, 70, 148, 222, 317, 704 and
+ * 1147); no canon unit's data. MegaMek's names: an SRM 2 with a ton of ammunition, a turret machine gun with half a ton, troop space. */
+export const TANK_BLK = `#Saved from Mordel.Net Code Release 2.26.30 on 6-Dec-2026
+<BlockVersion>
+1
+</BlockVersion>
+
+<UnitType>
+Tank
+</UnitType>
+
+<Name>
+Test Roller TR-2
+</Name>
+
+<Model>
+
+</Model>
+
+<year>
+3025
+</year>
+
+<type>
+IS Level 1
+</type>
+
+<motion_type>
+Wheeled
+</motion_type>
+
+<cruiseMP>
+5
+</cruiseMP>
+
+<engine_type>
+1
+</engine_type>
+
+<clan_engine>
+false
+</clan_engine>
+
+<armor>
+20
+14
+14
+10
+12
+</armor>
+
+<Body Equipment>
+IS Ammo SRM-2
+IS Machine Gun Ammo - Half
+</Body Equipment>
+
+<Front Equipment>
+SRM 2
+Medium Laser
+</Front Equipment>
+
+<Right Equipment>
+</Right Equipment>
+
+<Left Equipment>
+</Left Equipment>
+
+<Rear Equipment>
+</Rear Equipment>
+
+<Turret Equipment>
+ISMG
+Frobnicator 9000
+</Turret Equipment>
+
+<transporters>
+troopspace:1.0
+</transporters>
+
+<source>
+Custom Mordel.Net Units
+</source>
+
+<tonnage>
+30.0
+</tonnage>
+`;
+
 export const CRAWLER = `                 Alpha Strike Conversion
 
 Name/Model:         "Test" Crawler

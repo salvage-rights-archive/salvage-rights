@@ -8,6 +8,7 @@ import { mordelBiped, mordelOdd, mordelWith } from "../rules/fixtures";
 import ImportPage from "./ImportPage";
 import type { MordelClient, MordelFailure, MordelResult } from "./mordel-client";
 import { openProtoStorage } from "./protomech/storage";
+import { openVehicleStorage } from "./vehicle/storage";
 import { openFamilyStorage } from "./storage";
 
 const control = vi.hoisted(() => ({ failSetKey: false }));
@@ -132,16 +133,16 @@ describe("Import from Mordel", () => {
     expect(await (await openFamilyStorage()).getKey()).toBeUndefined();
   });
 
-  it("imports unit 474, saves it and opens the editor with the import notes; a cv reference is refused", async () => {
+  it("imports unit 474, saves it and opens the editor with the import notes; a kind Mordel does not serve is refused", async () => {
     const user = userEvent.setup();
     await (await openFamilyStorage()).setKey("abc123");
     const unit = vi.fn(() => Promise.resolve<MordelResult<unknown>>({ ok: true, value: mordelOdd() }));
     renderImport(fakeClient({ unit }));
     const box = await screen.findByLabelText("Unit number or address");
-    await user.type(box, "cv 12");
+    await user.type(box, "ba 12");
     await user.click(screen.getByRole("button", { name: "Import" }));
     await waitFor(() => {
-      expect(screen.getByRole("alert").textContent).toBe("Only BattleMechs, IndustrialMechs and ProtoMechs can be imported so far.");
+      expect(screen.getByRole("alert").textContent).toBe("mordel.net offers BattleMechs, IndustrialMechs, ProtoMechs and combat vehicles; this unit is none of them.");
     });
     expect(unit).not.toHaveBeenCalled();
 
@@ -206,6 +207,79 @@ describe("Import from Mordel", () => {
     expect(await (await openFamilyStorage()).list()).toHaveLength(0);
     const state = JSON.parse(screen.getByTestId("state").textContent) as { notes: string[] };
     expect(state.notes).toContain("Frobnicator 9000 is not in our equipment table.");
+  });
+
+  describe("combat vehicles", () => {
+    // A made-up 40-ton tracked tank in the shape Mordel's API gives; no canon unit's data.
+    const item = (id: number, name: string, location: string, fixed = false) => ({ id, name, location, technology: "Inner Sphere", stacks: null, fixed, sponson_turret: false });
+    const tank = (id: number, extra: Record<string, unknown> = {}, equipment = [item(1, "Medium Laser", "FR"), item(2, "Frobnicator 9000", "BD")]) => ({
+      status: "OK",
+      unit: {
+        unit_type_short: "cv", id, name: "Test Roller TR-1", name_parts: { name: "Test Roller", model: "TR-1" }, designer: "Somebody", canon: false,
+        tech_base: "Inner Sphere", year: 3050, tons: 40, configuration: "Tracked", turret_config: "Single", omni: false, omni_base_id: null, omni_variants: [],
+        movement: { cruise: 4, flank: 6 }, engine: { type: "Fusion", technology: "Inner Sphere", rating: 160, tons: 6 },
+        armor: { type: "Standard", technology: "Inner Sphere", points: 80, tons: 5 }, heat_sinks: { count: 10, type: "Single" },
+        locations: ["FR", "LS", "RS", "RR", "TU"].map((code) => ({ code, armor: 16 })),
+        equipment,
+        ...extra,
+      },
+    });
+
+    it("imports a vehicle into the vehicle store and opens the vehicle editor with the import notes", async () => {
+      const user = userEvent.setup();
+      await (await openFamilyStorage()).setKey("abc123");
+      const unit = vi.fn(() => Promise.resolve<MordelResult<unknown>>({ ok: true, value: tank(40) }));
+      renderImport(fakeClient({ unit }));
+      await user.type(await screen.findByLabelText("Unit number or address"), "cv 40");
+      await user.click(screen.getByRole("button", { name: "Import" }));
+      const where = await screen.findByTestId("where");
+      expect(unit).toHaveBeenCalledWith("cv", 40);
+      const saved = await (await openVehicleStorage()).list();
+      expect(saved).toHaveLength(1);
+      expect(where.textContent).toBe(`/battletech/classic/vehicle-editor?id=${saved[0]?.id ?? ""}`);
+      expect(saved[0]?.record).toMatchObject({ tons: 40, motive: "tracked", name: { chassis: "Test Roller", model: "TR-1" } });
+      expect(await (await openFamilyStorage()).list()).toHaveLength(0);
+      const state = JSON.parse(screen.getByTestId("state").textContent) as { notes: string[] };
+      expect(state.notes.join(" ")).toMatch(/Frobnicator 9000/);
+    });
+
+    it("lists a member's vehicles in My designs with their kind, and imports one from there as a vehicle", async () => {
+      const user = userEvent.setup();
+      await (await openFamilyStorage()).setKey("abc123");
+      const rows = [
+        { unitType: "bm", id: 474, name: "Test Walker TW-1", tons: 50, year: 3050, designer: "Somebody" },
+        { unitType: "cv", id: 40, name: "Test Roller TR-1", tons: 40, year: 3050, designer: "Somebody" },
+      ];
+      const unit = vi.fn(() => Promise.resolve<MordelResult<unknown>>({ ok: true, value: tank(40) }));
+      renderImport(fakeClient({ unit, myUnits: () => Promise.resolve({ ok: true, value: { rows, truncated: false } }) }));
+      const item = (await screen.findByText(/Test Roller TR-1/)).closest("li");
+      if (!item) throw new Error("no row");
+      expect(within(item).getByText(/Combat vehicle, 40 tons/)).toBeTruthy();
+      expect(screen.getByText(/BattleMech, 50 tons/)).toBeTruthy();
+      await user.click(within(item).getByRole("button", { name: "Import Test Roller TR-1" }));
+      expect((await screen.findByTestId("where")).textContent).toMatch(/^\/battletech\/classic\/vehicle-editor\?id=/);
+      expect(unit).toHaveBeenCalledWith("cv", 40);
+    });
+
+    it("imports an OmniVehicle as one chassis: the base and each variant it lists", async () => {
+      const user = userEvent.setup();
+      await (await openFamilyStorage()).setKey("abc123");
+      const base = tank(70, { omni: true, omni_variants: [71] }, [item(1, "Medium Laser", "FR", true)]);
+      const variant = tank(71, { omni: true, omni_base_id: 70, name_parts: { name: "Test Roller", model: "TR-1 A" } }, [item(1, "Medium Laser", "FR", true), item(2, "Small Laser", "TU")]);
+      const unit = vi.fn((_type: string, id: number) => Promise.resolve<MordelResult<unknown>>({ ok: true, value: id === 70 ? base : variant }));
+      renderImport(fakeClient({ unit }));
+      await user.type(await screen.findByLabelText("Unit number or address"), "cv 71");
+      await user.click(screen.getByRole("button", { name: "Import" }));
+      const where = await screen.findByTestId("where");
+      expect(unit).toHaveBeenCalledWith("cv", 70);
+      const saved = await (await openVehicleStorage()).list();
+      expect(saved).toHaveLength(1);
+      const id = saved[0]?.id ?? "";
+      expect(where.textContent).toBe(`/battletech/classic/vehicle-editor?id=${id}`);
+      const chassis = await (await openVehicleStorage()).getChassis(id);
+      // The base's laser is fixed; the variant's own small laser is its pod.
+      expect(chassis?.configurations.map((c) => c.mounts.map((m) => m.name))).toEqual([["Small Laser"]]);
+    });
   });
 
   describe("with Master Rules, Revised stored as the edition", () => {
