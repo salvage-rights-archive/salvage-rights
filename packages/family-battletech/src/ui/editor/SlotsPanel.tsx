@@ -133,7 +133,10 @@ export default function SlotsPanel({
       if (!target) return;
       target.location = location;
       target.slot = slot;
-      if (location === null) delete target.split;
+      if (location === null) {
+        delete target.split;
+        delete target.spread;
+      }
       if (!mountCanFireRear(target)) delete target.rear;
     });
   };
@@ -158,6 +161,7 @@ export default function SlotsPanel({
       if (!loc) {
         edit((target) => {
           delete target.split;
+          delete target.spread;
         }, `split-${mount.id}`);
         return;
       }
@@ -167,6 +171,7 @@ export default function SlotsPanel({
       const at = cells.findIndex((_, i) => cells.slice(i, i + slots).length === slots && cells.slice(i, i + slots).every((c) => c.kind === "empty" || c.mountId === mount.id));
       edit((target) => {
         target.split = { location: loc, slot: Math.max(0, at), slots };
+        delete target.spread;
         if (!mountCanFireRear(target)) delete target.rear;
       }, `split-${mount.id}`);
     };

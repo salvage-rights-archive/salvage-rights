@@ -64,9 +64,12 @@ function partLines(edition: string): string[] {
   for (const [kind, types] of Object.entries(PART_TABLES)) for (const [key, part] of Object.entries(types)) if (part.onlyEditions === undefined && listedAtLevelTwo(rulesetOf(edition).parts, `${kind}:${key}`)) lines.push(`${kind}:${key} ${stable({ ...partIn(part, edition), editions: undefined })}`);
   return lines;
 }
+// Rows added after the checksums were taken, each held by a test of its own: the chain drape (megamek/mtf-write.test.ts) and the current rules'
+// Artemis V-capable rounds, which were a Master Rules, Revised row alone (artemis-v-ammo.test.ts).
+const ADDED_SINCE = new Set(["chain-drape-is", "ammo-artemis-v-capable-clan"]);
 function rowLines(edition: string): string[] {
   const lines: string[] = [];
-  for (const row of catalog.all().filter((r) => r.onlyEditions === undefined && listedAtLevelTwo(rulesetOf(edition).equipment, r.id))) {
+  for (const row of catalog.all().filter((r) => !ADDED_SINCE.has(r.id) && r.onlyEditions === undefined && listedAtLevelTwo(rulesetOf(edition).equipment, r.id))) {
     const seen = { ...(catalog.rowFor(row.id, edition) ?? row) } as Record<string, unknown>;
     for (const field of LISTING_FIELDS) delete seen[field];
     lines.push(`${row.id} ${stable(seen)} ${stable(priceOf(row, edition)?.price ?? null)}`);
@@ -167,8 +170,8 @@ function samples(edition: string, level: "standard" | undefined): Record<string,
 // Per edition: [count, checksum] of the part lines, the row lines, and the sample lines (every unit's findings, cost and Battle Value).
 type Golden = Record<string, { parts: [number, string]; rows: [number, string]; units: [number, string] }>;
 const GOLDEN: Golden = {
-  "total-warfare": { parts: [75, "54005272940d9df2"], rows: [1603, "fb6561c383154bb4"], units: [73, "c731d92fc77fa095"] },
-  "bcr-tm": { parts: [75, "54005272940d9df2"], rows: [1603, "b75c1c5e3b07e8b0"], units: [73, "c731d92fc77fa095"] },
+  "total-warfare": { parts: [75, "54005272940d9df2"], rows: [1604, "eccff4a0d006234d"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [75, "54005272940d9df2"], rows: [1604, "ffb545fcf3092f03"], units: [73, "c731d92fc77fa095"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.

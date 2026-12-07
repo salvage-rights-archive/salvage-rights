@@ -693,7 +693,7 @@ export const MUNITION_PRICE: Sourced & { rows: Record<string, { perTon: number }
     "ammo-copperhead-long-tom": { times: 1.5 }, "ammo-copperhead-sniper": { times: 1.5 }, "ammo-copperhead-thumper": { times: 1.5 },
     "ammo-thunder-fascam-artillery": { times: 1.5 }, "ammo-arrow-iv-illumination": { times: 0.5 }, "ammo-illumination-artillery": { times: 0.5 },
     "ammo-arrow-iv-smoke": { times: 0.5 }, "ammo-smoke-artillery": { times: 0.5 }, "ammo-arrow-iv-laser-inhibiting": { times: 4 }, "ammo-inferno-iv": { times: 1 },
-    "ammo-thunder-active-iv": { times: 3 }, "ammo-thunder-vibrabomb-iv": { times: 2 },
+    "ammo-thunder-active-iv": { times: 3 }, "ammo-thunder-vibrabomb-iv": { times: 2 }, "ammo-artemis-v-capable": { times: 5 },
     // Fuel-air shells (IO:AE printed p. 217, Additional Alternate Era Weapons and Equipment, Thermobaric Weapons): three times the standard shell of the weapon.
     "ammo-fuel-air-arrow-iv": { times: 3 }, "ammo-fuel-air-thumper": { times: 3 }, "ammo-fuel-air-sniper": { times: 3 }, "ammo-fuel-air-long-tom": { times: 3 },
     "ammo-fuel-air-thumper-cannon": { times: 3 }, "ammo-fuel-air-sniper-cannon": { times: 3 }, "ammo-fuel-air-long-tom-cannon": { times: 3 },

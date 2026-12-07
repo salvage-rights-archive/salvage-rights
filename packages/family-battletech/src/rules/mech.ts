@@ -76,6 +76,9 @@ export interface Mount {
   armors?: string;
   /** The size the player chose for an item sold by size (a jump pack's tons, a mechanical jump booster's Jumping MP): see `EquipmentRow.amount`. */
   amount?: number;
+  /** A special munition's bin (a row with `feeds`): the standard ammunition row it is loaded as, whose shots a ton it carries (Total Warfare
+   * p. 140), where a file names the launcher ("IS Ammo LRM-15 Artemis-capable" is loaded as LRM 15 ammunition). Absent: the unit's launchers say. */
+  loadedAs?: string;
   /** The item fires to the rear. Only torso, leg and head mounts may (TechManual p.57; see `canFireRear`); the Battle Value rules, the sheet and both importers read it. */
   rear?: true;
   /** Set only on a resolved OmniMech configuration (rules/omni.ts): the mount is a pod item, not fixed equipment of the base. */
@@ -84,12 +87,29 @@ export interface Mount {
    * the rest in `location` from the mount's own `slot`. Absent on every other mount, and on every record saved before splits existed.
    * `splitOf` reads it; the split check says whether the item may split and where. */
   split?: { location: LocationCode; slot: number; slots: number };
+  /** The parts past the `split` of an item laid over more than two locations, as MegaMek lets its largest items lie (a Thumper artillery
+   * piece's 15 slots over both side torsos and the center torso). The book allows two (TechManual p.57) and the split check says so; the
+   * record keeps what the file says. Read only beside a well-formed `split`. */
+  spread?: { location: LocationCode; slot: number; slots: number }[];
 }
 
 /** A mount's second part, when its `split` is well formed: a location code, a first slot and a whole number of slots of at least one.
  * Anything else reads as no split, so a damaged record lays out as an unsplit one. */
 export function splitOf(mount: Mount): Mount["split"] {
-  const split: unknown = mount.split;
+  return partOf(mount.split);
+}
+
+/** A mount's parts past its split (`spread`), the well-formed ones; none without a well-formed split. */
+export function spreadOf(mount: Mount): NonNullable<Mount["spread"]> {
+  const spread: unknown = mount.spread;
+  if (!splitOf(mount) || !Array.isArray(spread)) return [];
+  return spread.flatMap((p: unknown) => {
+    const part = partOf(p);
+    return part ? [part] : [];
+  });
+}
+
+function partOf(split: unknown): Mount["split"] {
   if (typeof split !== "object" || split === null) return undefined;
   const { location, slot, slots } = split as Record<string, unknown>;
   const whole = (n: unknown): n is number => typeof n === "number" && Number.isInteger(n);
@@ -102,10 +122,13 @@ export function splitOf(mount: Mount): Mount["split"] {
  * leaves at least one slot in its own location. `taken` is the mount's whole count (`slotsTaken`). */
 export function mountParts(mount: Mount, taken: number): { location: LocationCode | null; slot: number | null; count: number }[] {
   const split = splitOf(mount);
-  if (!split || split.slots >= taken) return [{ location: mount.location, slot: mount.slot, count: taken }];
+  const more = spreadOf(mount);
+  const away = (split?.slots ?? 0) + more.reduce((sum, p) => sum + p.slots, 0);
+  if (!split || away >= taken) return [{ location: mount.location, slot: mount.slot, count: taken }];
   return [
-    { location: mount.location, slot: mount.slot, count: taken - split.slots },
+    { location: mount.location, slot: mount.slot, count: taken - away },
     { location: split.location, slot: split.slot, count: split.slots },
+    ...more.map((p) => ({ location: p.location, slot: p.slot, count: p.slots })),
   ];
 }
 
@@ -153,8 +176,9 @@ export interface MechRecord {
   unitType?: MechType;
   /** Present only on a FrankenMech (Campaign Operations p.213; FRANKENMECH in data/chassis.ts), a 'Mech built from donor parts. `tons` is the
    * center torso donor's tonnage. `donors` gives the tonnage of the donor 'Mech each other location came from; a location not listed came from
-   * a 'Mech of the record's own tonnage. */
-  frankenmech?: { donors?: Partial<Record<LocationCode, number>> };
+   * a 'Mech of the record's own tonnage. `structures` gives the structure type a location kept from its donor where it is not the chassis' own:
+   * the hybrid internal structure, each location keeping its donor's structure and that structure's slots (Campaign Operations p.213). */
+  frankenmech?: { donors?: Partial<Record<LocationCode, number>>; structures?: Partial<Record<LocationCode, string>> };
   /** Present only on a configuration resolved from an OmniMech chassis (rules/omni.ts); absent on every other record. */
   omni?: OmniLink;
   /** What only a BattleTech: Gothic 'Mech has. searchlight: the one searchlight any 'Mech may mount (rulebook p. 90); it has no weight and no slot. */
@@ -461,7 +485,7 @@ function frankenStructureTons(record: MechRecord): number | null {
   const share = FRANKENMECH.structureShare;
   let sum = 0;
   for (const loc of Object.keys(structurePoints(record)) as LocationCode[]) {
-    const donor = structureTons(record.chassis.structure, donorTons(record, loc));
+    const donor = structureTons(record.frankenmech?.structures?.[loc] ?? record.chassis.structure, donorTons(record, loc));
     if (donor === null) return null;
     sum += donor * (loc === "HD" || loc === "CT" || loc === "LT" || loc === "RT" ? share[loc] : share.limb);
   }
@@ -558,7 +582,10 @@ export function layout(record: MechRecord, factsOf: FactsOf): Layout {
   const partSlots: Layout["partSlots"] = [];
   const structure = own(STRUCTURE_TYPES.types, record.chassis.structure);
   if (structure) {
-    partSlots.push({ part: "structure", needed: structureSlotsOf(record), present: record.mounts.filter((m) => m.part === "structure").length });
+    const present = record.mounts.filter((m) => m.part === "structure").length;
+    // A FrankenMech's hybrid structure keeps the slots its donors had (Campaign Operations p.213), so what it has is what it needs.
+    const hybrid = Object.keys(record.frankenmech?.structures ?? {}).length > 0;
+    partSlots.push({ part: "structure", needed: hybrid ? present : structureSlotsOf(record), present });
   }
   const armor = own(ARMOR.types, record.chassis.armorType);
   if (patchworkActive(record)) {
@@ -600,8 +627,13 @@ export function layout(record: MechRecord, factsOf: FactsOf): Layout {
     const pack = taken === 1 ? factsOf(mount, record)?.pack : undefined;
     for (const { location, slot: first, count, cells } of parts) {
       if (!location || !cells || first === null) continue;
+      // An item's slots need not touch: one that starts in a free slot steps over a fixed part's slot (a torso cockpit's head sensors). One
+      // placed on a fixed part (a shield over the actuators) takes the slots in a row and clashes where it lands.
+      const stepOver = cells[first]?.kind === "empty";
+      let index = first - 1;
       for (let i = 0; i < count; i++) {
-        const index = first + i;
+        index += 1;
+        while (stepOver && i > 0 && cells[index]?.kind === "fixed") index += 1;
         const cell = cells[index];
         if (!cell) {
           overflow.push({ location, mountId: mount.id });

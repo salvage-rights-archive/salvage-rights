@@ -107,8 +107,9 @@ describe("inferno flamer fuel and Artemis V ammunition (Maximum Tech pp. 75, 78,
     for (const id of FUEL) expect([id, listedLevel("equipment", id, MASTER_RULES_REVISED)]).toEqual([id, { level: "experimental", book: MAXIMUM, page: 78 }]);
     expect(listedLevel("equipment", "ammo-artemis-v-capable-clan", MASTER_RULES_REVISED)).toEqual({ level: "experimental", book: MAXIMUM, page: 75 });
   });
-  it("are rows of this edition alone: no current book prints them", () => {
-    for (const id of [...FUEL, "ammo-artemis-v-capable-clan"]) expect([id, seen(id).onlyEditions]).toEqual([id, [MR]]);
+  it("are rows of this edition alone, but for the Artemis V rounds, which TO:AUE prints too (p. 227) and the catalog keeps as one row", () => {
+    for (const id of FUEL) expect([id, seen(id).onlyEditions]).toEqual([id, [MR]]);
+    expect(seen("ammo-artemis-v-capable-clan").onlyEditions).toBeUndefined();
   });
   it("are a ton in a slot, the vehicle flamer's fuel at the shots of its standard fuel and the heavy flamer's at the shots of its own (p. 85 prints 10), as our reading of pp. 78 and 87 (they print no shots for the fuel)", () => {
     expect([seen("ammo-inferno-fuel-vehicle-flamer-is").shotsPerTon, seen("ammo-vehicle-flamer-is").shotsPerTon]).toEqual([20, 20]);
@@ -116,7 +117,7 @@ describe("inferno flamer fuel and Artemis V ammunition (Maximum Tech pp. 75, 78,
     for (const id of [...FUEL, "ammo-artemis-v-capable-clan"]) expect([id, seen(id).tons, seen(id).slots]).toEqual([id, 1, 1]);
   });
   it("say in the row's note that the shots are our reading, with the page", () => {
-    for (const id of [...FUEL, "ammo-artemis-v-capable-clan"]) {
+    for (const id of FUEL) {
       const note = seen(id).by?.mech?.note ?? "";
       expect([id, /our reading/.test(note), /p\. (75|78)/.test(note)]).toEqual([id, true, true]);
     }

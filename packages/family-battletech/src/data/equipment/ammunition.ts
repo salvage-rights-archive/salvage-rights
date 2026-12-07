@@ -518,6 +518,9 @@ export const AMMUNITION: EquipmentGroup[] = [
     defaults: { kind: "ammunition", techBase: "clan", cite: { book: TO, page: 227 }, playCite: { book: TO, page: 226 }, checked: "page", tons: 1, slots: 1, rulesLevel: "advanced", units: ["mech", "industrialmech", "vehicle"] },
     items: [
       { id: "ammo-anti-radiation-srm-clan", feeds: ["srm", "mml"], name: "Anti-Radiation SRM Ammo", availability: [{ from: 3057 }], rulesLevel: "experimental" },
+      // Artemis V-capable rounds (rules p. 95: standard LRM and SRM launchers, and their torpedo forms): Clan, F/X-X-F, prototype 3061 and no production year printed, weight
+      // and shots x1, price x5. Also on Maximum Tech's Level Three list (p. 75), which the Master Rules, Revised offers it from.
+      { id: "ammo-artemis-v-capable-clan", feeds: ["lrm", "srm"], name: "Artemis V-Capable Missile Ammo", aliases: ["Artemis V Capable Ammo"], availability: [{ from: 3061 }], rulesLevel: "experimental", playCite: { book: TO, page: 95 } },
       { id: "ammo-anti-radiation-lrm-clan", feeds: ["lrm", "mml"], name: "Anti-Radiation LRM Ammo", availability: [{ from: 3057 }], rulesLevel: "experimental" },
       { id: "ammo-follow-the-leader-lrm-clan", feeds: ["lrm", "mml"], shotsFactor: 0.5, name: "Follow-the-Leader LRM Ammo", availability: [{ from: 2755 }], rulesLevel: "experimental" },
       { id: "ammo-heat-seeking-srm-clan", feeds: ["srm", "mml"], shotsFactor: 0.5, name: "Heat-Seeking SRM Ammo", availability: [{ from: 2370 }] },

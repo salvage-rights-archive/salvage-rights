@@ -25,7 +25,6 @@ const SYSTEMS: readonly { stem: string; name: string; page: number; tons?: numbe
 ];
 const INFERNO_NOTE_TEXT = "Shots a ton: those of the standard fuel of the same flamer, our reading of Maximum Tech p. 78 (it prints none).";
 const INFERNO_NOTE = { mech: { note: INFERNO_NOTE_TEXT }, vehicle: { note: INFERNO_NOTE_TEXT } };
-const ARTEMIS_V_NOTE = "Shots a ton: those of the standard round of the launcher it feeds, our reading of Maximum Tech p. 75 (the Artemis V follows the Artemis IV rules; no page prints shots for its rounds).";
 export const MAXIMUM_TECH_REVISED_ROWS: EquipmentGroup[] =(["inner-sphere", "clan"] as const).flatMap((techBase) => [
   {
     defaults: { kind: "other", techBase, cite: { book: BOOK, page: 59 }, checked: "page", onlyEditions: [EDITION], units: ["mech"], availability: [{ from: 2100 }] },
@@ -67,16 +66,13 @@ export const MAXIMUM_TECH_REVISED_ROWS: EquipmentGroup[] =(["inner-sphere", "cla
     items: [{ id: `cargo-bay-${techBase === "clan" ? "clan" : "is"}`, name: "Utility 'Mech Cargo", tons: "chosen-tons", slots: "ceil-amount", amount: { unit: "tons", min: 0.5, step: 0.5 } }],
   },
   {
-    // Inferno fuel (p. 78) is for the vehicle flamer and the heavy flamer, not the energy flamer, and costs twice the standard fuel (p. 87); the Artemis V's rounds (p. 87: 5 x normal) are the Clans' (p. 75), for standard SRM and LRM
-    // launchers, and the Artemis V follows the Artemis IV rules (p. 75). No page prints the shots a ton of either: they are the shots of the standard round each replaces, our reading of pp. 75 and 78 (the heavy flamer's
-    // standard 10 is on p. 85). A bin is a ton in a slot. The book prints no year.
+    // Inferno fuel (p. 78) is for the vehicle flamer and the heavy flamer, not the energy flamer, and costs twice the standard fuel (p. 87). No page prints the shots a ton:
+    // they are the shots of the standard fuel each replaces, our reading of p. 78 (the heavy flamer's standard 10 is on p. 85). A bin is a ton in a slot. The book prints no year.
+    // The Artemis V's rounds (p. 75, 5 x normal on p. 87) are the catalog's own row (ammunition.ts, from TO:AUE), which this edition lists on p. 75.
     defaults: { kind: "ammunition", techBase, cite: { book: BOOK, page: 78 }, checked: "page", onlyEditions: [EDITION], units: ["mech", "industrialmech", "vehicle"], availability: [{ from: 2100 }], tons: 1, slots: 1 },
     items: [
       { id: `ammo-inferno-fuel-vehicle-flamer-${techBase === "clan" ? "clan" : "is"}`, name: "Inferno Fuel Ammo (Vehicle Flamer)", shotsPerTon: 20, by: INFERNO_NOTE },
       { id: `ammo-inferno-fuel-heavy-flamer-${techBase === "clan" ? "clan" : "is"}`, name: "Inferno Fuel Ammo (Heavy Flamer)", shotsPerTon: 10, by: INFERNO_NOTE },
-      ...(techBase === "clan"
-        ? [{ id: "ammo-artemis-v-capable-clan", name: "Artemis V-Capable Missile Ammo", feeds: ["lrm" as const, "srm" as const], cite: { book: BOOK, page: 75 }, by: { mech: { note: ARTEMIS_V_NOTE }, vehicle: { note: ARTEMIS_V_NOTE } } }]
-        : []),
     ],
   },
 ]);

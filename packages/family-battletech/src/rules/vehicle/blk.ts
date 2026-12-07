@@ -156,7 +156,7 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
     }
     const technology = row.techBase === "clan" ? "Clan" : "Inner Sphere";
     if (row.kind === "ammunition" && spelling) {
-      if (artemisAmmoLine(itemName)) notes.push(`${itemName.trim()} is read as the launcher's standard ammunition. Check the ammunition.`);
+      if (artemisAmmoLine(itemName) && row.feeds === undefined) notes.push(`${itemName.trim()} is read as the launcher's standard ammunition. Check the ammunition.`);
       // The bin as Mordel's API lists it: the stem and the shots of one bin of its row.
       const stem = spelling.replace(/\s+Ammo(?:\s*\(Half Ton\))?$/i, "");
       const shots = typeof row.shots === "number" ? row.shots : (row.shotsPerTon ?? 1);

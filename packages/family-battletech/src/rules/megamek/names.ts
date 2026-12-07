@@ -2,6 +2,7 @@
 // spellings (the IS/CL prefix, CamelCase split, MegaMek's ammo wording); a name that still matches nothing is looked up in the table
 // generated from MegaMek's equipment list (data/megamek-names.ts).
 import { MEGAMEK_ALIASES, MEGAMEK_INTERNAL } from "../../data/megamek-names";
+import { altRow, altWritten } from "../alt-names";
 import type { Catalog, EquipmentRow } from "../catalog";
 import type { TechBase } from "../mech";
 
@@ -16,7 +17,8 @@ export function spellings(raw: string): { names: string[]; tech?: "inner-sphere"
   const tech = prefixed ? ((prefixed[1] ?? "").toLowerCase() === "is" ? ("inner-sphere" as const) : ("clan" as const)) : tagged ? ("clan" as const) : undefined;
   const rest = prefixed ? (prefixed[2] ?? line) : line;
   const spaced = rest.replace(/([a-z0-9])([A-Z])/g, "$1 $2").replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2");
-  return { names: [...new Set([line, rest, spaced, ...munitionSpellings(rest), ...ammoSpellings(rest)])], tech };
+  // CamelCase names run "Ammo" into the name ("ImprovedLRM20Ammo"): the spaced form is read for ammunition too.
+  return { names: [...new Set([line, rest, spaced, ...munitionSpellings(rest), ...munitionSpellings(spaced), ...ammoSpellings(rest), ...ammoSpellings(spaced)])], tech };
 }
 
 /** A special munition's bin as the table names it: one row a munition for every launcher it feeds ("Ammo LRM-20 Artemis-capable" is
@@ -40,6 +42,8 @@ function ammoSpellings(rest: string): string[] {
     .replace(/\s*-\s*(half|full)$/i, "")
     .replace(/\s*artemis(?:\s*v)?-?capable/i, "")
     .replace(/^ammo\s+|\s+ammo$/i, "")
+    // MegaMek spells the torpedoes out ("LRTorpedo-15"); the table names them LRT and SRT.
+    .replace(/\b([LS])R\s*Torpedo/i, (_m, size: string) => `${size.toUpperCase()}RT`)
     .replace(/([A-Za-z])-(\d)/g, "$1 $2")
     .trim();
   if (!stem) return [];
@@ -56,16 +60,24 @@ export function matchSpelling(line: string, tech: TechBase, catalog: Catalog): E
   return undefined;
 }
 
-/** The row a MegaMek line names in one tech base: its spellings, then MegaMek's own names for the item. */
-export function megamekRow(line: string, tech: TechBase, catalog: Catalog): EquipmentRow | undefined {
+/** The row a MegaMek line names in one tech base: the hand-kept table of MegaMek's names (data/alt-names.ts, checked against its files, so it
+ * comes first), its spellings, then MegaMek's own equipment list. `year` is the unit's, for a name that covers two of our rows by date. */
+export function megamekRow(line: string, tech: TechBase, catalog: Catalog, year?: number | null): EquipmentRow | undefined {
+  for (const name of spellings(line).names) {
+    const kept = altRow("megamek", name, tech, catalog, year);
+    if (kept) return kept;
+  }
   const spelled = matchSpelling(line, tech, catalog);
   if (spelled) return spelled;
   const id = MEGAMEK_ALIASES[`${tech}|${line.trim()}`];
   return id === undefined ? undefined : catalog.byId(id);
 }
 
-/** The name MegaMek writes for a row: its internal name where the table has one. A row MegaMek has no name for is written as our own
- * name after an "IS " or "CL " prefix, which our reader reads back; MegaMek will not know it whatever it is called. */
+/** The name MegaMek writes for a row: its internal name where the generated table has one, else its id in the hand-kept table (data/alt-names.ts)
+ * after the tech prefix (run in, "ISAES", where the id has no spaces). A row MegaMek has no name for is written as our own name after an "IS " or
+ * "CL " prefix, which our reader reads back; MegaMek will not know it whatever it is called. */
 export function megamekName(row: EquipmentRow): string {
-  return MEGAMEK_INTERNAL[row.id] ?? `${row.techBase === "clan" ? "CL" : "IS"} ${row.name}`;
+  const prefix = row.techBase === "clan" ? "CL" : "IS";
+  const kept = altWritten("megamek", row);
+  return MEGAMEK_INTERNAL[row.id] ?? (kept ? `${prefix}${/\s/.test(kept) ? " " : ""}${kept}` : `${prefix} ${row.name}`);
 }

@@ -301,6 +301,7 @@ export const UNFIXED: Record<string, string> = {
   ...Object.fromEntries(["is", "clan"].map((side) => [`bomb-arrow-iv-homing-${side}`, "the Aerospace BV Addendum (TO:AUE p. 197) prints a figure for the non-homing air-launched Arrow IV missile but none for the homing one"])),
   ...Object.fromEntries(["is", "clan"].map((side) => [`bomb-thunder-fascam-${side}`, "its BV is seven 20-point minefields of the mine type named before play (TO:AUE p. 197), which the row does not fix"])),
   ...Object.fromEntries(["light-scc", "medium-scc", "heavy-scc", "scl-1", "scl-2", "scl-3"].map((n) => [`${n}-clan`, "the Clan capital Battle Value table prints no sub-capital cannon or laser line (TO:AUE p. 196)"])),
+  "chain-drape-is": "PseudoTech Expansion Pack: UrbanFest (p. 16), licensed but not canon, prints no Battle Value for it",
   "dropshuttle-bay-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   "docking-collar-pre-boom-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   "docking-collar-post-boom-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
@@ -402,11 +403,13 @@ export const MINEFIELD_BV: Sourced & { dispenser: { shots: number; pointsPerShot
 /** Munitions the Battle Value rules give no figure of their own: a bin of one counts as a bin of the standard ammunition of the launcher it feeds.
  * Artemis-capable ammunition is standard ammunition: the Artemis IV increase of 20 percent is on the launcher and "does not apply to the launcher's
  * ammunition" (v4.1 printed p. 303; note B of the BV table, p. 317). The Technical Manual's ammunition table prints ER and HE ATM ammunition at
- * the standard ammunition's weight and shots (x 1, printed p. 345) and its BV table has no line for either, so the ATM's own ammunition figure is used. */
+ * the standard ammunition's weight and shots (x 1, printed p. 345) and its BV table has no line for either, so the ATM's own ammunition figure is used.
+ * Artemis V-capable rounds: the Artemis V works "as with the Artemis IV" (TO:AUE printed p. 95) and its BV line (p. 197, note J) raises only the launcher, so its rounds count
+ * as the Artemis IV-capable rounds do (our reading). */
 export const LAUNCHER_MUNITIONS: Sourced & { stems: string[] } = {
   cite: { book: TM, page: 303 },
   checked: "page",
-  stems: ["ammo-artemis-capable", "ammo-er-atm", "ammo-he-atm"],
+  stems: ["ammo-artemis-capable", "ammo-artemis-v-capable", "ammo-er-atm", "ammo-he-atm"],
 };
 /** Equipment introduced in TechManual or in Tactical Operations: Advanced Units and Equipment that is in none of their BV tables counts as 0 (TO:AUE printed p. 192). */
 export const UNLISTED_IS_ZERO: Sourced & { books: string[] } = { cite: { book: TO, page: 192 }, checked: "page", books: [TM, TO] };

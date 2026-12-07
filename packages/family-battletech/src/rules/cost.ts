@@ -462,7 +462,8 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       continue;
     }
     if (row.kind === "jump-jet") {
-      const kind = row.id.startsWith("improved-") ? "improved" : stemOf(row.id) === "jump-jet" ? "standard" : stemOf(row.id) === "prototype-improved-jump-jet" ? "prototype improved" : undefined;
+      // Primitive prototype jets cost "TT x 200 x (Jump)^2" (IO:AE p. 211), which is the standard jets' price, so they are priced with them.
+      const kind = row.id.startsWith("improved-") ? "improved" : stemOf(row.id) === "jump-jet" || stemOf(row.id) === "primitive-prototype-jump-jet" ? "standard" : stemOf(row.id) === "prototype-improved-jump-jet" ? "prototype improved" : undefined;
       if (kind === undefined) skip(mount.name, "no jump jet price for this kind in the cost tables", row.id);
       else jets.set(kind, [...(jets.get(kind) ?? []), mount]);
       continue;
