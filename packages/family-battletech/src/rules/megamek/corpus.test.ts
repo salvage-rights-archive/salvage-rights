@@ -9,6 +9,7 @@ import type { MechRecord } from "../mech";
 import { fromMtf } from "../mordel-files";
 import { MEGAMEK_ALIASES, MEGAMEK_INTERNAL } from "../../data/megamek-names";
 import { toMtf } from "./mtf-write";
+import { fromBlk } from "../vehicle/blk";
 
 const root = process.env["MM_DATA"];
 
@@ -152,5 +153,48 @@ describe.runIf(root !== undefined)("the MegaMek unit files", () => {
       ...top(unmatched),
     ];
     if (report) writeFileSync(report, lines.join("\n"));
+  }, 600_000);
+
+  // Combat vehicles (MegaMek's Tank and VTOL) in data/mekfiles/vehicles; the support vehicles there are another family's.
+  it("combat vehicle files (.blk)", async () => {
+    const catalog = await loadCatalog();
+    const files = filesUnder(join(root ?? "", "data", "mekfiles", "vehicles"), ".blk").filter((file) => /<UnitType>\s*(Tank|VTOL)\s*<\/UnitType>/i.test(readFileSync(file, "utf8")));
+    let ok = 0;
+    let mounts = 0;
+    let missed = 0;
+    const failed = new Map<string, number>();
+    const unmatched = new Map<string, number>();
+    const notes = new Map<string, number>();
+    for (const file of files) {
+      const made = fromBlk(readFileSync(file, "utf8"), catalog, "total-warfare", "2026-12-07T00:00:00.000Z", () => "id");
+      if (!made.ok) {
+        failed.set(made.message, (failed.get(made.message) ?? 0) + 1);
+        continue;
+      }
+      ok += 1;
+      // A note's own words, its numbers and quoted names taken out, so like notes count together.
+      for (const n of made.notes) {
+        const kind = n.replace(/\d+(\.\d+)?/g, "N");
+        notes.set(kind, (notes.get(kind) ?? 0) + 1);
+      }
+      for (const m of made.record.mounts) {
+        mounts += 1;
+        if (m.equipmentId === null) {
+          missed += 1;
+          unmatched.set(m.name, (unmatched.get(m.name) ?? 0) + 1);
+        }
+      }
+    }
+    const top = (m: Map<string, number>) => [...m].sort((a, b) => b[1] - a[1]).map(([k, v]) => `  ${String(v)}  ${k}`);
+    const lines = [
+      `blk: ${String(ok)} of ${String(files.length)} read; ${String(missed)} of ${String(mounts)} mounts unmatched (${((100 * missed) / Math.max(1, mounts)).toFixed(2)}%)`,
+      "failures:",
+      ...top(failed),
+      `unmatched names (${String(unmatched.size)}):`,
+      ...top(unmatched),
+      "notes, by kind:",
+      ...top(notes).slice(0, 80),
+    ];
+    if (report) writeFileSync(`${report}.blk.txt`, lines.join("\n"));
   }, 600_000);
 });

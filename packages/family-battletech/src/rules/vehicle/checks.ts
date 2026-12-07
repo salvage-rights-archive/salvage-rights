@@ -76,6 +76,23 @@ const typeCheck: VehicleCheck = {
     if (!edition && record.mounts.some((m) => (m.equipmentId ?? "").startsWith("reusable-vdc-")) && (!["tracked", "wheeled", "hover", "wige"].includes(record.motive) || record.tons > 100)) out.push(finding("type", "error", "A drop chute is for wheeled, tracked, hover and WiGE vehicles of 100 tons or less.", { where: { field: "mounts" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 160 } }));
     // The VTOL jet booster is for VTOLs only (TO:AUE p. 162: it doubles a VTOL's cruising speed for flanking).
     if (!edition && record.motive !== "vtol" && record.mounts.some((m) => (m.equipmentId ?? "").startsWith("vtol-jet-booster-"))) out.push(finding("type", "error", "A VTOL jet booster is for VTOLs only.", { where: { field: "mounts" }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 162 } }));
+    // Chassis modifications (TO:AUE p. 114): the flotation hull for hover, WiGE and VTOL vehicles, the amphibious options for tracked and wheeled ones. A trailer
+    // hitch is for a tracked or wheeled vehicle, in its front or rear (TechManual p. 98). The escape pod: at most one, in the rear (TO:AUE p. 120).
+    const toa = (page: number) => ({ book: "Tactical Operations: Advanced Units and Equipment", page });
+    const named = (stem: string) => record.mounts.filter((m) => (m.equipmentId ?? "").startsWith(`${stem}-`));
+    if (!edition && named("flotation-hull").length > 0 && !["hover", "wige", "vtol"].includes(record.motive)) out.push(finding("type", "error", "A flotation hull is for hover, WiGE and VTOL vehicles.", { where: { field: "mounts" }, cite: toa(114) }));
+    if (!edition && named("limited-amphibious").length + named("fully-amphibious").length > 0 && !["tracked", "wheeled"].includes(record.motive)) out.push(finding("type", "error", "The amphibious options are for tracked and wheeled vehicles.", { where: { field: "mounts" }, cite: toa(114) }));
+    const hitches = named("trailer-hitch");
+    if (hitches.length > 0 && !["tracked", "wheeled"].includes(record.motive)) out.push(finding("type", "error", "A trailer hitch is for tracked and wheeled vehicles.", { where: { field: "mounts" }, cite: tm(98) }));
+    if (hitches.some((m) => m.location !== "f" && m.location !== "b")) out.push(finding("equipment", "error", "A trailer hitch goes in the front or the rear.", { where: { field: "mounts" }, cite: tm(98) }));
+    // A support vehicle's chassis modification or fire control on a combat vehicle (MegaMek's files carry some; TechManual pp. 122, 217).
+    for (const stem of ["off-road-chassis", "armored-chassis", "advanced-fire-control"]) {
+      const found = named(stem)[0];
+      if (found) out.push(finding("equipment", "error", `${found.name || stem} belongs to a support vehicle; a combat vehicle has no rule for it.`, { where: { field: "mounts" }, cite: tm(stem === "advanced-fire-control" ? 217 : 122) }));
+    }
+    const pods = named("combat-vehicle-escape-pod");
+    if (!edition && pods.length > 1) out.push(finding("equipment", "error", "A vehicle may carry one escape pod.", { where: { field: "mounts" }, cite: toa(120) }));
+    if (!edition && pods.some((m) => m.location !== "b")) out.push(finding("equipment", "error", "The escape pod goes in the rear.", { where: { field: "mounts" }, cite: toa(120) }));
     return out;
   },
 };

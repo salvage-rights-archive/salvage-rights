@@ -17,7 +17,7 @@ const words = (list: string): RegExp => new RegExp(`(^|-)(${list})(-|$)`);
 export const EQUIPMENT_GROUPS: GroupRule[] = [
   { id: "infantry", label: "Conventional infantry weapons", match: words("inf") },
   { id: "mech-turret", label: "BattleMech turrets", match: words("battlemech-turret-shoulder|battlemech-turret-head|battlemech-turret-quad") },
-  { id: "vehicle", label: "Vehicle equipment", match: words("turret|mast-mount|vtol-jet-booster|mobile-field-base|minesweeper|additional-crew|amphibious-equipment|dune-buggy-equipment|snowmobile-equipment|coolant-system|vehicle-jump-jets|mobile-hq|drone-carrier-package|drone-remote-equipment|drone-sensor-equipment") },
+  { id: "vehicle", label: "Vehicle equipment", match: words("turret|mast-mount|flotation-hull|limited-amphibious|fully-amphibious|drone-carrier-control-system|combat-vehicle-escape-pod|trailer-hitch|smart-robotic-control-system|off-road-chassis|armored-chassis|advanced-fire-control|vtol-jet-booster|mobile-field-base|minesweeper|additional-crew|amphibious-equipment|dune-buggy-equipment|snowmobile-equipment|coolant-system|vehicle-jump-jets|mobile-hq|drone-carrier-package|drone-remote-equipment|drone-sensor-equipment") },
   { id: "capital", label: "Capital weapons", match: words("nac|nl|n-ppc|n-gauss|mass-driver|killer-whale|killer-whale-t|white-shark|white-shark-t|barracuda|barracuda-t|ar-10-launcher|kraken-t|screen-launcher|light-scc|medium-scc|heavy-scc|scl-1|scl-2|scl-3|piranha|stingray|swordfish|manta-ray") },
   { id: "battlearmor", label: "Battle armor equipment", match: words("ba") },
   { id: "artillery", label: "Artillery", match: words("arrow-iv|thumper|sniper|long-tom|cruise-missile-50|cruise-missile-70|cruise-missile-90|cruise-missile-120") },

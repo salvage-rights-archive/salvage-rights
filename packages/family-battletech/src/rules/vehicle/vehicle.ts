@@ -29,6 +29,8 @@ export interface VehicleMount {
   location: string;
   /** The tons of an ammunition bin, or the size the player chose for an item sold by size. */
   amount?: number;
+  /** A special munition's bin: the standard ammunition row it is loaded as (as `Mount.loadedAs` on a 'Mech, rules/mech.ts). */
+  loadedAs?: string;
   /** The munition chosen for a mine dispenser or a grenade launcher: a catalog row id (rules/munitions.ts). Absent reads as the default type. */
   munition?: string;
   /** True for an item a configuration of an OmniVehicle carries as a pod; set only when a configuration is resolved (rules/vehicle/omni.ts). */

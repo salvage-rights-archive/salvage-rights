@@ -155,6 +155,12 @@ export const OMNI_VEHICLE_FIGURES = {
 export const VEHICLE_BV2_NO_BV = { cite: { book: BV, page: 308 }, stems: ["cargo-standard"] };
 
 /** BV (v4.1 replacement pages, "Calculating Vehicle BV"). */
+/** Combat vehicle chassis modifications that change the whole vehicle (TO:AUE): the flotation hull multiplies its final cost by 1.25 (Construction Data, printed
+ * p. 219, "1.25xTC"); the flotation hull and limited amphibious add 0.1 to the unit type modifier and fully amphibious 0.2 (BV tables, printed p. 193). Keyed by
+ * catalog id stem. */
+export const VEHICLE_CHASSIS_COST = { cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 219 }, factor: { "flotation-hull": 1.25 } as Record<string, number> };
+export const VEHICLE_CHASSIS_BV = { cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 193 }, add: { "flotation-hull": 0.1, "limited-amphibious": 0.1, "fully-amphibious": 0.2 } as Record<string, number> };
+
 export const VEHICLE_BV = {
   cite: { book: BV, page: 302 },
   armorFactor: 2.5,
