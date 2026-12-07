@@ -15,7 +15,7 @@ import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive } from "./
 import type { MechRecord } from "./mech";
 import { mechOmni, resolveAll, resolveBase } from "./omni";
 import type { OmniChassis } from "./omni";
-import { copyChassisToEdition as copyChassisCore } from "./omni-core";
+import { chassisImportLacks, copyChassisToEdition as copyChassisCore } from "./omni-core";
 import { own } from "./walk";
 
 // The three pieces every family's copy shares live in rules/edition-fit.ts; they are exported from here too, for the callers that always took them from this module.
@@ -169,6 +169,11 @@ export function copyState(sourceEditionId: string, targetEditionId: string, lack
 /** What the edition an imported unit lands in lacks of it, as the copy says it: the unit read as a current-rules design (Total Warfare's lists, dates and levels) against the edition it landed in. */
 export function importLacks(record: MechRecord, catalog: Catalog): Lack[] {
   return lacksOf({ ...record, editionId: DEFAULT_EDITION }, record.editionId, catalog);
+}
+
+/** The same for an imported OmniMech chassis: its base and every configuration, each lack once. */
+export function omniImportLacks(chassis: OmniChassis, catalog: Catalog): Lack[] {
+  return chassisImportLacks(mechOmni, chassis, catalog, DEFAULT_EDITION);
 }
 
 /** The edition a unit of one family ("protomech", "industrialmech", "omnimech"...) is imported or made under: the stored edition, or, where that edition does not build the family, the

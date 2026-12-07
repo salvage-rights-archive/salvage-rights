@@ -4,7 +4,8 @@ import { Link, useNavigate } from "react-router";
 import { editionName } from "../data/editions";
 import { asksLevels, rulesetOf } from "../data/rulesets";
 import { loadCatalog } from "../rules/catalog";
-import { fitToEdition, importEdition, importLacks, lackNotes } from "../rules/copy-edition";
+import { fitToEdition, importEdition, importLacks, lackNotes, omniImportLacks } from "../rules/copy-edition";
+import { protoImportLacks } from "../rules/protomech/copy";
 import { DEFAULT_LEVEL, levelRow } from "../rules/levels";
 import { UNIT_TYPE_OF, fromMordel, importOmniSet, importOmniSingle, omniFacts, parseMordelRef } from "../rules/mordel";
 import type { OmniImport } from "../rules/mordel";
@@ -162,7 +163,8 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
           const proto = fitToEdition(made.record);
           const protoStorage = await openProtoStorage();
           if (!(await attempt(STORAGE_WRITE_FAILED, () => protoStorage.save(proto)))) return;
-          void navigate(editorHref(proto.id), { state: { notes: [...(place.note ? [place.note] : []), ...(asksLevels(rulesetOf(proto.editionId)) ? [`Rules level set to ${levelRow(proto.rulesLevel ?? DEFAULT_LEVEL, rulesetOf(proto.editionId)).label}, the lowest level that accepts everything this design uses.`] : []), ...made.notes] } });
+          // What the edition it lands in lacks of it follows the level, as for a 'Mech.
+          void navigate(editorHref(proto.id), { state: { notes: [...(place.note ? [place.note] : []), ...(asksLevels(rulesetOf(proto.editionId)) ? [`Rules level set to ${levelRow(proto.rulesLevel ?? DEFAULT_LEVEL, rulesetOf(proto.editionId)).label}, the lowest level that accepts everything this design uses.`] : []), ...lackNotes(proto.editionId, protoImportLacks(proto, catalog)), ...made.notes] } });
           return;
         }
         const facts = omniFacts(fetched.value);
@@ -247,6 +249,8 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
           if (place.note) made.notes.unshift(place.note);
           const chassis = fitToEdition(made.chassis);
           if (!(await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni(chassis)))) return;
+          // What the edition lacks of the base and its configurations, after the note that says where the chassis landed (plan 1998, task 13).
+          made.notes.splice(place.note ? 1 : 0, 0, ...lackNotes(chassis.editionId, omniImportLacks(chassis, catalog)));
           void navigate(`/battletech/classic/editor?id=${encodeURIComponent(chassis.id)}`, { state: { notes: made.notes } });
           return;
         }

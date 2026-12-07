@@ -89,6 +89,21 @@ describe("Importing a Mordel Alpha Strike conversion", () => {
   });
 });
 
+describe("Importing a Mordel file under Master Rules (1998)", () => {
+  it("opens the draft with what the edition lacks of it, as the Mordel import page says it (plan 1998, task 13)", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).setEdition("master-rules-1998");
+    renderClassic();
+    await waitFor(() => {
+      expect(screen.getByLabelText<HTMLSelectElement>("Edition").value).toBe("master-rules-1998");
+    });
+    // The Strider with its autocannon made a Rotary AC/5, which no list of the 1998 book holds.
+    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(STRIDER.replaceAll("AC/5", "Rotary AC/5"), "Test_Strider_TS-1.mtf"));
+    expect(await screen.findByRole("heading", { level: 1, name: "Test Strider TS-1" })).toBeTruthy();
+    expect(await screen.findByText("Not in Master Rules (1998): Rotary AC/5.")).toBeTruthy();
+  });
+});
+
 describe("Importing a Mordel file under Master Rules, Revised", () => {
   it("keeps the stored edition, and saves the 'Mech with no year, no era and level Standard", async () => {
     const user = userEvent.setup();
