@@ -87,7 +87,8 @@ describe("the derived Battle Value 2 of an earlier book's item", () => {
     const record = lrm("total-warfare", "ammo-swarm-i-clan");
     const standard = lrm("total-warfare", "ammo-lrm-5-clan");
     const bv = battleValueOf(record, catalog);
-    expect(bv.total).toBe(battleValueOf(standard, catalog).total);
+    // Swarm-I carries the Alternative Munitions Table's 0.2 on top (TO:AUE p. 198; owner ruling 2026-12-07, as Mordel does).
+    expect(bv.offensive.ammunition).toBeCloseTo(battleValueOf(standard, catalog).offensive.ammunition * 1.2);
     expect(bv.unvalued).toEqual([]);
     expect(bv.derivedItems).toContain("Swarm-I LRM Ammo");
     const line = bv.derived?.find((entry) => entry.name === "Swarm-I LRM Ammo");
