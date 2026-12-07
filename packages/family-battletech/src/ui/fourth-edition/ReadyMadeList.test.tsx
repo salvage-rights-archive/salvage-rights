@@ -1,0 +1,61 @@
+// The Fourth Edition box's ready-made 'Mechs on the home screen (plan `fourth-edition-plan.md`, task 8): the twenty-four sheets the box prints,
+// each OFFICIAL as it marks them (owner ruling 15), grouped under the year each sheet prints (ruling 29), taken into the player's 'Mechs as a
+// design of this edition. Figures from `edition-4th-1996-audit.md`, section 8.
+import { render, within } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { beforeAll, describe, expect, it, vi } from "vitest";
+import { rulesetOf } from "../../data/rulesets";
+import { loadCatalog } from "../../rules/catalog";
+import type { Catalog } from "../../rules/catalog";
+import type { MechRecord } from "../../rules/mech";
+import ReadyMadeList from "./ReadyMadeList";
+
+let catalog: Catalog;
+beforeAll(async () => {
+  catalog = await loadCatalog();
+});
+const designs = () => rulesetOf("fourth-edition").rules?.readyMade ?? [];
+
+describe("the box's ready-made 'Mechs", () => {
+  it("lists the twenty-four, each OFFICIAL, grouped under the year its sheet prints", () => {
+    const view = render(<ReadyMadeList catalog={catalog} onAdd={() => undefined} />);
+    const years = [...new Set(designs().map((design) => design.year))].sort((a, b) => a - b);
+    expect(within(view.container).getAllByRole("heading", { level: 4 }).map((heading) => Number(heading.textContent))).toEqual(years);
+    const rows = within(view.container).getAllByRole("listitem");
+    expect(rows).toHaveLength(24);
+    for (const row of rows) expect(row.textContent, row.textContent ?? "").toContain("OFFICIAL");
+    // The sheets name a design model first, as they title it.
+    expect(rows.some((row) => row.textContent?.includes("COM-2D Commando"))).toBe(true);
+  });
+
+  it("is offered under this edition alone", () => {
+    expect(designs()).toHaveLength(24);
+    expect(rulesetOf("master-rules-1998").rules?.readyMade).toBeUndefined();
+    expect(rulesetOf("master-rules-revised").rules?.readyMade).toBeUndefined();
+  });
+
+  it("gives every row a name of its own, so the twenty-four are told apart", () => {
+    const view = render(<ReadyMadeList catalog={catalog} onAdd={() => undefined} />);
+    const names = within(view.container)
+      .getAllByRole("button", { name: /^Add / })
+      .map((button) => button.textContent?.trim() ?? "");
+    expect(names).toHaveLength(24);
+    expect(new Set(names).size).toBe(24);
+  });
+
+  it("takes one into the player's 'Mechs as a design of this edition, under an id of its own", async () => {
+    const user = userEvent.setup();
+    const add = vi.fn<(record: MechRecord) => void>();
+    const view = render(<ReadyMadeList catalog={catalog} onAdd={add} />);
+    const [addButton] = within(view.container).getAllByRole("button", { name: "Add COM-2D Commando" });
+    if (addButton === undefined) throw new Error("the Commando has no Add button");
+    await user.click(addButton);
+    expect(add).toHaveBeenCalledTimes(1);
+    const record = add.mock.calls[0]?.[0];
+    expect([record?.editionId, record?.name.model, record?.name.chassis, record?.tons]).toEqual(["fourth-edition", "COM-2D", "Commando", 25]);
+    expect(record?.official?.status).toBe("official");
+    // The mark names the box and the sheet, as the source note does (ruling 15).
+    expect(record?.official?.book).toBe("FASA 1604 box, sheet S 2");
+    expect(designs().map((design) => design.id)).not.toContain(record?.id);
+  });
+});

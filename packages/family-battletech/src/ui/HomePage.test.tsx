@@ -310,6 +310,24 @@ describe("Classic BattleTech home", () => {
     expect(screen.queryByText(/is Battle Value \d/)).toBeNull();
   });
 
+  it("takes one of the box's ready-made 'Mechs into Your 'Mechs as a design of this edition, under an id of its own", async () => {
+    const user = userEvent.setup();
+    renderHome();
+    const select = await screen.findByLabelText<HTMLSelectElement>("Edition");
+    await user.selectOptions(select, "fourth-edition");
+    await user.click(await screen.findByRole("button", { name: "Add COM-2D Commando" }, { timeout: 5000 }));
+    expect((await screen.findByRole("status")).textContent).toBe("Added Commando to your 'Mechs.");
+    const mine = screen.getByRole("region", { name: "Your 'Mechs" });
+    const row = (await within(mine).findByText("Commando COM-2D")).closest("li");
+    expect(row?.textContent).toMatch(/25 tons/);
+    expect(row?.textContent).toMatch(/OFFICIAL/);
+    expect(row?.textContent).toMatch(/Built under BattleTech \(Fourth Edition\)/);
+    const [entry] = await (await openFamilyStorage()).list();
+    expect(entry?.record).toMatchObject({ editionId: "fourth-edition", name: { chassis: "Commando", model: "COM-2D" }, tons: 25 });
+    // The design is offered under the id its sheet gives it: the record keeps an id of its own, so the list can be taken twice and each copy edited apart.
+    expect(entry?.record?.id).not.toBe("fourth-edition-box-com-2d");
+  });
+
   it("says \"at least\" in a configuration's list line whose Battle Value leaves an item out, and not in one that is whole", async () => {
     const user = userEvent.setup();
     const odd = { id: "odd", equipmentId: "no-such-item", name: "Frobnicator", techBase: "clan" as const, location: "CT" as const, slot: null };
