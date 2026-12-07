@@ -52,6 +52,16 @@ describe("a 'Mech under the Fourth Edition book", () => {
     }
   });
 
+  it("cites a finding to the book's own page, and leaves the cite off a check the book has no rule for (design 2.3)", () => {
+    expect(weightErrors(shell(105))[0]?.cite).toEqual({ book: BOOK, page: 40 });
+    // Armor past twice a location's boxes (r.p44, read with the armor rules of r.p43) cites the armor page.
+    const overloaded = shell(30, { armor: { ...shell(30).armor, CT: { front: 20, rear: 10 } } });
+    const armor = errors(overloaded).filter((finding) => finding.check === "armor");
+    expect(armor.map((finding) => finding.cite)).toEqual([{ book: BOOK, page: 43 }]);
+    // The book lists no endo steel (audit 5): its check has no page, so a finding from it would print none.
+    expect(rulesetOf(EDITION).rules?.checkPages?.["slots-structure"]).toBeUndefined();
+  });
+
   it("gives an under-weight 'Mech a note, not an error: the book sets no least weight for the parts (pp. 40, rulings 30 and 32)", () => {
     const record = shell(30);
     const total = weights(record, catalog.factsOf).total;

@@ -943,7 +943,7 @@ export default function HomePage() {
       <section className="bt-section" aria-labelledby="bt-add">
         <h2 id="bt-add">Add a 'Mech</h2>
         {/* The box prints twenty-four sheets of its own: they are offered under that edition alone. */}
-        {ruleset.rules?.readyMade !== undefined && catalog !== undefined && <ReadyMadeList catalog={catalog} onAdd={(record) => void addReadyMade(record)} />}
+        {ruleset.rules?.readyMade !== undefined && catalog !== undefined && <ReadyMadeList ruleset={ruleset} catalog={catalog} onAdd={(record) => void addReadyMade(record)} />}
         <form
           className="bt-new"
           aria-labelledby="bt-new-heading"

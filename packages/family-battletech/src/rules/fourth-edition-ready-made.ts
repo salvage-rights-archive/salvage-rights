@@ -37,8 +37,9 @@ export function readyMadeMech(spec: (typeof FOURTH_EDITION_READY_MADE)[number], 
     name: { chassis: spec.chassis, model: spec.model },
     techBase: "inner-sphere",
     // The sheet's year is its "Technology Base", a field to sort by and not a date the availability check reads (ruling 29): the
-    // design carries it in the edition's list, and the record is dated by nothing.
+    // record is dated by nothing, and carries the printed year on its own so a sheet of a design the player has taken still shows it.
     year: null,
+    printedYear: spec.year,
     rulesLevel: "standard",
     tons: spec.tons,
     configuration: "biped",
@@ -64,4 +65,11 @@ export function readyMadeMech(spec: (typeof FOURTH_EDITION_READY_MADE)[number], 
 /** The box's twenty-four designs, in the sheets' order. */
 export function fourthEditionReadyMechs(catalog: Catalog): MechRecord[] {
   return FOURTH_EDITION_READY_MADE.map((spec) => readyMadeMech(spec, catalog));
+}
+
+/** One design of the edition's list as a record, found by the id the list offers (never by a place in the list). */
+export function readyMadeOf(designId: string, catalog: Catalog): MechRecord {
+  const spec = FOURTH_EDITION_READY_MADE.find((one) => readyMadeId(one) === designId);
+  if (spec === undefined) throw new Error(`${designId}: not one of the box's ready-made 'Mechs`);
+  return readyMadeMech(spec, catalog);
 }

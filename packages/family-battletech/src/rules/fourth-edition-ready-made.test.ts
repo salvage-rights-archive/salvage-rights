@@ -14,6 +14,8 @@ import type { MechRecord } from "./mech";
 import { weights } from "./mech";
 
 const EDITION = "fourth-edition";
+/** The engine-held sinks audit 3.4 reads from three sheets (rating / 25, down), pinned by name. */
+const HELD_IN_ENGINE: Readonly<Record<string, number>> = { "COM-2D": 6, "PNT-9R": 5, "AS7-D": 12 };
 /** What the box's sheets are called when a record cites them, and what a mark names for one sheet. */
 const SHEETS = "FASA 1604 box record sheets";
 const sheetNote = (sheet: number) => `FASA 1604 box, sheet S ${String(sheet)}`;
@@ -112,8 +114,12 @@ describe("the Fourth Edition box's ready-made 'Mechs", () => {
       const walk = card.engine / card.tons;
       expect([card.model, Number.isInteger(walk), walk * card.tons], card.model).toEqual([card.model, true, card.engine]);
       expect([card.model, mech.chassis.engine.rating, mech.chassis.heatSinks.count], card.model).toEqual([card.model, card.engine, card.sinks]);
-      // The engine holds a sink for each 25 rating, down, and no more than the chassis has (audit 3.4).
-      expect([card.model, Math.min(card.sinks, Math.floor(card.engine / 25))], card.model).toEqual([card.model, Math.min(card.sinks, Math.floor(card.engine / 25))]);
+      // The engine holds a sink for each 25 rating, down, and no more than the chassis has (r.p43, audit 3.4); every other sink is placed in a slot.
+      const held = Math.min(card.sinks, Math.floor(card.engine / 25));
+      const placed = mech.mounts.filter((mount) => mount.equipmentId === "heat-sink-is").length;
+      expect([card.model, held, placed, held + placed], card.model).toEqual([card.model, held, card.sinks - held, card.sinks]);
+      // The audit's own examples: the Commando 150 holds 6, the Panther 140 holds 5, the Atlas 300 holds 12.
+      expect([card.model, held], card.model).toEqual([card.model, HELD_IN_ENGINE[card.model] ?? held]);
     }
   });
 

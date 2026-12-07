@@ -80,8 +80,10 @@ describe("the Fourth Edition's heat scale and engine makers", () => {
     expect(container.textContent).not.toContain("Rules level");
   });
 
-  it("prints the box design's own year where the sheet carries it", () => {
+  it("prints the box design's own year where the sheet carries it, on a design the player has taken too", () => {
     expect(sheetFacts(commando(), catalog).year).toBe("2463");
+    // Taken into the player's 'Mechs the design gets an id of its own; the year it prints must still show (the figure rides on the record).
+    expect(sheetFacts({ ...commando(), id: "8f6d1c2e-taken" }, catalog).year).toBe("2463");
     const { container } = render(createElement(RecordSheet, { record: commando(), catalog }));
     expect(container.textContent).toContain("Year: 2463");
   });

@@ -142,6 +142,9 @@ export interface MechRecord {
   name: { chassis: string; model: string };
   techBase: TechBase | "mixed";
   year: number | null;
+  /** The year a book's record sheet prints beside "Technology Base", where the edition's box prints one (the Fourth Edition, S2-S29). A figure to sort and
+   * show, never a date: `year` stays null, so no availability or era rule reads it (owner ruling 29). */
+  printedYear?: number;
   /** The era the unit belongs to (an id from `ERAS` in data/editions.ts). It and `year` are kept consistent by `setYear` and `setEra`
    * (rules/availability.ts); with a year, the era is the one that holds it. Absent on records saved before eras were offered. */
   era?: string;

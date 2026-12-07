@@ -51,6 +51,30 @@ describe("the Fourth Edition", () => {
     expect(asksLevels(ruleset())).toBe(false);
   });
 
+  it("cites each check to its own page, and leaves off a check whose rule the book does not print (design 2.3)", () => {
+    const pages = ruleset().rules?.checkPages;
+    expect(pages).toMatchObject({
+      weight: 40,
+      armor: 43,
+      engine: 40,
+      "heat-sinks": 43,
+      jump: 43,
+      "placement-jump": 43,
+      "placement-rear": 18,
+      split: 44,
+      "minimum-ammo": 43,
+      slots: 44,
+      configuration: 40,
+      "unit-type": 40,
+    });
+    // No endo steel, ferro-fibrous or stealth armor (audit 5) and no OmniMech (audit 2): those checks have no page to cite.
+    for (const key of ["slots-structure", "slots-armor", "slots-stealth", "omni-pod-space", "omni-heat-sink-slots"]) expect([key, pages?.[key]], key).toEqual([key, undefined]);
+  });
+
+  it("balances forces by an agreed tonnage limit, at the page that says so (r.p38, ruling 22)", () => {
+    expect(ruleset().rules?.balance).toEqual({ kind: "tonnage", page: 38 });
+  });
+
   it("lists the twenty table rows at the table's page", () => {
     for (const id of ROWS) expect([id, listedLevel("equipment", id, ruleset())], id).toEqual([id, { level: "standard", book: BOOK, page: 45 }]);
   });
