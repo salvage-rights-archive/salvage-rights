@@ -188,6 +188,14 @@ export const ADVANCED_BV_MODIFIERS: { armor: Record<string, ModifierRow>; struct
   engine: {
     xxl: row(0.25, TO_ENGINE_MODIFIERS),
     "xxl-clan": row(0.5, TO_ENGINE_MODIFIERS),
+    large: row(1, TO_ENGINE_MODIFIERS),
+    "large-light": row(0.75, TO_ENGINE_MODIFIERS),
+    "large-xl": row(0.5, TO_ENGINE_MODIFIERS),
+    "large-xl-clan": row(0.75, TO_ENGINE_MODIFIERS),
+    "large-xxl": row(0.25, TO_ENGINE_MODIFIERS),
+    "large-xxl-clan": row(0.5, TO_ENGINE_MODIFIERS),
+    // The table has no large internal combustion engine; it counts as the internal combustion engine it is (1.0, TechManual p. 315).
+    "large-ice": row(1, { book: TM, page: 315 }, "internal combustion"),
     "prototype-xl": row(0.5, { book: TM, page: 315 }, "Inner Sphere XL"),
   },
 };

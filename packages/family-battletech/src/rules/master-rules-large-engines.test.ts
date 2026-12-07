@@ -1,5 +1,5 @@
 // Maximum Tech, Revised: the large engines (p. 58), the targeting and tracking systems and the satellite uplink (pp. 58-59), and the command console (p. 59), as Level Three parts and items of Master Rules, Revised
-// (plan 9, task 5). The figures are audit A's, read against the page images: the Large Fusion Engine Table of p. 58 and its Combined Engines Table. Nothing here is offered under a current edition.
+// (plan 9, task 5). The figures are audit A's, read against the page images: the Large Fusion Engine Table of p. 58 and its Combined Engines Table. The large engines are offered under a current edition too, from TO:AUE (p. 120), at the Experimental level.
 import { beforeAll, describe, expect, it } from "vitest";
 import { ENGINE_TYPES } from "../data/chassis";
 import { listedLevel, MASTER_RULES_REVISED } from "../data/rulesets";
@@ -45,18 +45,20 @@ describe("the large engines (p. 58)", () => {
     expect([weightLine(record, catalog, "Engine"), weightLine(record, catalog, "Gyro")]).toEqual([275.5, 5]);
     expect(runChecks(record, catalog).filter((f) => f.check === "engine" && f.level === "error")).toEqual([]);
   });
-  it("are offered from Level Three to a unit of their tech base, listed on p. 58, and in no current edition", () => {
+  it("are offered from Level Three to a unit of their tech base, listed on p. 58, and under a current edition at the Experimental level (TO:AUE p. 120)", () => {
     const kinds: [string, "inner-sphere" | "clan"][] = [["large", "inner-sphere"], ["large-xl", "inner-sphere"], ["large-xl-clan", "clan"], ["large-xxl", "inner-sphere"], ["large-xxl-clan", "clan"]];
     for (const [key, base] of kinds) {
       expect([key, listedLevel("part", `engine:${key}`, MASTER_RULES_REVISED)]).toEqual([key, { level: "experimental", book: MAXIMUM, page: 58 }]);
       expect([key, partAvailable("engine", key, three({ techBase: base }))]).toEqual([key, true]);
       expect([key, partAvailable("engine", key, three({ techBase: base, rulesLevel: "standard" }))]).toEqual([key, false]);
-      expect([key, partAvailable("engine", key, bipedRecord({ editionId: TW, techBase: base, year: 3140, rulesLevel: "unlimited" }))]).toEqual([key, false]);
+      expect([key, partAvailable("engine", key, bipedRecord({ editionId: TW, techBase: base, year: 3140, rulesLevel: "experimental" }))]).toEqual([key, true]);
+      expect([key, partAvailable("engine", key, bipedRecord({ editionId: TW, techBase: base, year: 3140, rulesLevel: "advanced" }))]).toEqual([key, false]);
     }
   });
-  it("are an error under a current edition and for a rating the table does not hold", () => {
-    const current = { ...withEngine("large", 480), editionId: TW, year: 3140 };
-    expect(runChecks(current, catalog).some((f) => f.check === "parts" && f.level === "error" && /Maximum Tech|printed only|only/.test(f.message))).toBe(true);
+  it("are an error under a current edition below the Experimental level, and for a rating the table does not hold", () => {
+    const current = { ...withEngine("large", 480), editionId: TW, year: 3140, rulesLevel: "advanced" as const };
+    expect(runChecks(current, catalog).some((f) => f.check === "level" && f.level === "error" && /Experimental/.test(f.message))).toBe(true);
+    expect(runChecks({ ...current, rulesLevel: "experimental" }, catalog).filter((f) => (f.check === "level" || f.check === "parts") && f.level === "error")).toEqual([]);
     const low = runChecks(withEngine("large", 300), catalog).filter((f) => f.check === "level-three" && f.level === "error");
     expect(low.map((f) => f.cite)).toEqual([{ book: MAXIMUM, page: 58 }]);
     const standardAtHigh = runChecks(withEngine("standard", 480), catalog).filter((f) => f.check === "engine" && f.level === "error");

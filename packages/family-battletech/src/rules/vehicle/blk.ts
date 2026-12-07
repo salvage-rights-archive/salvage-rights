@@ -16,7 +16,7 @@ import { own } from "../walk";
 type Json = Record<string, unknown>;
 
 /** MegaMek's engine codes in a .blk file (0, 1 and 2 checked against the API: fusion, internal combustion, XL), as Mordel's words. */
-const ENGINE_CODES: Record<string, string> = { "0": "Fusion", "1": "Internal Combustion", "2": "XL", "3": "XXL", "4": "Light", "5": "Compact", "6": "Fuel Cell", "7": "Fission" };
+const ENGINE_CODES: Record<string, string> = { "0": "Fusion", "1": "Internal Combustion", "2": "XL", "3": "XXL", "4": "Light", "5": "Compact", "6": "Fuel Cell", "7": "Fission", "8": "None" };
 /** MegaMek's armor codes (its EquipmentType T_ARMOR_ numbers; 1 and 6 checked against the API: Ferro-Fibrous, Heavy Ferro-Fibrous), as Mordel's
  * words. 22 is the vehicles' stealth armor (TO:AUE p. 92), not the 'Mech kind (8). 43 to 51 are a support vehicle's armor by its barrier rating,
  * which a combat vehicle does not wear: left unknown, so the note says so. */
@@ -50,12 +50,19 @@ const ARMOR_CODES: Record<string, string> = {
 };
 /** MegaMek tech levels that are Clan ones (TechConstants: the even codes from 2 up). */
 const CLAN_TECH_CODES = new Set(["2", "4", "6", "8"]);
+/** The armor tech levels of a vehicle file that are Clan ones: 2, 6, 8 and 10 (TW, Advanced, Experimental, Unofficial), the only ones Clan vehicle files carry. */
+const CLAN_ARMOR_LEVELS = new Set(["2", "6", "8", "10"]);
 /** The equipment blocks and Mordel's location codes for them. */
 const SECTIONS: [string, string][] = [
   ["front equipment", "FR"],
   ["right equipment", "RS"],
   ["left equipment", "LS"],
   ["rear equipment", "RR"],
+  // A super-heavy vehicle's facings (TO:AUE p. 190).
+  ["front right equipment", "FRRS"],
+  ["front left equipment", "FRLS"],
+  ["rear right equipment", "RRRS"],
+  ["rear left equipment", "RRLS"],
   ["turret equipment", "TU"],
   ["front turret equipment", "TU"],
   ["rear turret equipment", "TU2"],
@@ -135,16 +142,29 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
   const clanEngine = /^true$/i.test(one("clan_engine") ?? "");
   const armorCode = one("armor_type") ?? "0";
   const armorTech = one("armor_tech");
-  const armorClan = armorTech === undefined ? unitTech === "clan" && !mixed : CLAN_TECH_CODES.has(armorTech);
+  // A vehicle file gives the armor's tech level instead (armor_tech_level): the Clan levels are 2, 6, 8 and 10, as every Clan vehicle file in mm-data has (our reading of the data); -1 or none is the unit's own.
+  const armorLevel = one("armor_tech_level");
+  const armorClan = armorTech !== undefined ? CLAN_TECH_CODES.has(armorTech) : armorLevel !== undefined && armorLevel !== "-1" ? CLAN_ARMOR_LEVELS.has(armorLevel) : unitTech === "clan" && !mixed;
 
   // Armor: front, right, left, rear, then the turret (a VTOL's rotor) where there is one.
   const motion = one("motion_type") ?? "";
   const vtol = /vtol/i.test(motion) || /vtol/i.test(unitType);
   const armor = (blocks.get("armor") ?? []).map(Number);
-  const armorCodes = ["FR", "RS", "LS", "RR", vtol ? "RO" : "TU", "TU2"];
+  // A super-heavy vehicle (not a VTOL) has six facings before its turrets (TO:AUE p. 190); MegaMek writes the four corner blocks for one.
+  const superHeavy = !vtol && ["front right equipment", "front left equipment", "rear right equipment", "rear left equipment"].some((b) => blocks.has(b));
+  const sides = superHeavy ? 6 : 4;
+  const turretFile = !vtol && (blocks.has("turret equipment") || blocks.has("front turret equipment") || armor.length > sides);
+  const dual = !vtol && (blocks.has("rear turret equipment") || armor.length > sides + 1);
+  // A VTOL's sixth armor value and its turret block are its chin turret (TO:AUE p. 160).
+  const chin = vtol && (blocks.has("turret equipment") || armor.length > 5);
+  // MegaMek's own order: a dual turret's rear turret comes before its front one, in the armor list and in the blocks. Our first turret ("TU") is the front one, the
+  // second ("TU2") the rear (TO:AUE p. 159).
+  // A super-heavy vehicle's facings in MegaMek's order: front, front-right, front-left, rear-right, rear-left, rear.
+  const facings = superHeavy ? ["FR", "FRRS", "FRLS", "RRRS", "RRLS", "RR"] : ["FR", "RS", "LS", "RR"];
+  const armorCodes = vtol ? ["FR", "RS", "LS", "RR", "RO", "TU"] : dual ? [...facings, "TU2", "TU"] : [...facings, "TU"];
   const locations = armor.flatMap((points, i) => (Number.isFinite(points) && armorCodes[i] ? [{ code: armorCodes[i], armor: points }] : []));
-  const turretFile = !vtol && (blocks.has("turret equipment") || blocks.has("front turret equipment") || armor.length > 4);
-  const dual = !vtol && (blocks.has("rear turret equipment") || armor.length > 5);
+  // More armor values than the vehicle has locations: say so rather than drop them unseen.
+  if (armor.length > armorCodes.length) notes.push(`The file gives ${String(armor.length)} armor values, more than the vehicle's ${String(armorCodes.length)} locations; the rest are left out. Check the armor.`);
 
   // Equipment, each line resolved to a row the API's names reach: an ammunition line becomes a bin of so many shots, as Mordel lists it.
   const omni = /^(1|true)$/i.test(one("omni") ?? "");
@@ -185,6 +205,19 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
     equipment.push({ name: row.name, row_id: row.id, location, technology, ...fixed, ...marks, ...steps, ...(standard ? { loaded_as: standard.id } : {}), ...extra });
   };
   for (const [tag, code] of SECTIONS) for (const line of blocks.get(tag) ?? []) add(line, code);
+  // MegaMek writes a line for each vehicular jump jet; the book makes them one item of so many jets, in one slot (TO:AUE p. 160). Pods and fixed jets stay apart.
+  const jets = new Map<string, { entry: Record<string, unknown>; count: number }>();
+  for (let i = equipment.length - 1; i >= 0; i -= 1) {
+    const entry = equipment[i] as Record<string, unknown>;
+    const id = typeof entry["row_id"] === "string" ? entry["row_id"] : "";
+    if (!id.startsWith("vehicular-jump-jets-")) continue;
+    const key = `${id}|${String(entry["fixed"])}`;
+    const held = jets.get(key);
+    if (held) held.count += 1;
+    else jets.set(key, { entry, count: 1 });
+    equipment.splice(i, 1);
+  }
+  for (const { entry, count } of jets.values()) equipment.push({ ...entry, location: "BD", stacks: { count } });
   // Transporters. Troop space is an infantry compartment of so many tons; a cargo bay line gives the cargo it holds, which is its weight times the bay's
   // capacity factor (TechManual p. 239: standard 1, liquid 0.91, insulated 0.87), so the bay weighs the capacity over the factor. A line ending ":omni" is a
   // pod on an OmniVehicle; any other is the chassis's own. Battle armor handles are how MegaMek lets an OmniVehicle carry battle armor, which every
@@ -219,7 +252,7 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
       year: number("year"),
       tons: number("tonnage"),
       configuration: motion,
-      turret_config: dual ? "Dual" : turretFile ? "Single" : "None",
+      turret_config: chin ? "Chin" : dual ? "Dual" : turretFile ? "Single" : "None",
       omni,
       movement: { cruise: number("cruisemp") },
       engine: { type: ENGINE_CODES[engineCode] ?? `engine code ${engineCode}`, technology: clanEngine ? "Clan" : "Inner Sphere" },
@@ -236,6 +269,15 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
   const record = made.record;
   const stealthHeat = record.armor.type === VEHICULAR_STEALTH.id ? VEHICULAR_STEALTH.heat : 0;
   record.heatSinks = { count: Math.max(freeHeatSinks(record), energyHeat(record, catalog) + stealthHeat) };
+  // An OmniVehicle's turrets have the fixed weights of its base (TechManual p. 108): MegaMek writes the rear turret's (its first) as baseChassisTurretWeight and the front one's as
+  // baseChassisTurret2Weight; a single turret is the first. Our first turret is the front one of a dual pair (t), the rear one the second (t2).
+  const fixedTurret = Number(one("basechassisturretweight") ?? "NaN");
+  const fixedTurret2 = Number(one("basechassisturret2weight") ?? "NaN");
+  // A file that is not an OmniVehicle's may carry the figures too (MegaMek keeps them from an edit); there the turret weighs what it holds, so they are left out.
+  if (omni && dual) {
+    if (Number.isFinite(fixedTurret2)) record.turretTons = fixedTurret2;
+    if (Number.isFinite(fixedTurret)) record.turret2Tons = fixedTurret;
+  } else if (omni && Number.isFinite(fixedTurret) && record.turret) record.turretTons = fixedTurret;
   record.notes["source"] = "Imported from a mordel.net vehicle file (.blk).";
   // The API's own wording about its answer does not fit a file: the heat sinks were set just above, and the file's bins are tons, not shots.
   const kept = made.notes.filter((n) => !/^Mordel gave no heat sink count|^Mordel lists ammunition as bins/.test(n));

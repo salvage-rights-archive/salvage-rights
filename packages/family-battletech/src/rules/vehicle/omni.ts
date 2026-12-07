@@ -18,7 +18,7 @@ import { tidy } from "../walk";
 import type { Lack } from "../copy-edition";
 import { checkVehicle } from "./checks";
 import { vehicleLacks } from "./copy";
-import { itemFacts, newVehicleRecord, rowOf, slotTally, turretTons, vehicleTally, withDefaults } from "./vehicle";
+import { armorLocations, extraTurretTons, itemFacts, newVehicleRecord, rowOf, slotTally, turretTons, vehicleTally, withDefaults } from "./vehicle";
 import type { NewVehicleFields, VehicleMount, VehicleRecord } from "./vehicle";
 
 const FIGURES = OMNI_VEHICLE_FIGURES;
@@ -28,6 +28,8 @@ const tm = (page: number) => ({ book: "TechManual", page });
 export type VehicleBase = Pick<VehicleRecord, "motive" | "cruise" | "engine" | "turret" | "armor" | "heatSinks" | "mounts"> & {
   /** The turret's fixed weight (p. 108); absent where the base has no turret. */
   turretTons?: number;
+  /** The second (dual) turret's fixed weight; absent where the base has none. */
+  turret2Tons?: number;
   /** The Level Three construction options (Maximum Tech pp. 65-66): turrets and rotors are the chassis', so they are fixed with the base. */
   levelThree?: VehicleRecord["levelThree"];
 };
@@ -67,6 +69,7 @@ function build(chassis: VehicleChassis, configuration: VehicleConfiguration | un
     notes: definedNotes(overlay.notes),
   };
   if (base.turretTons !== undefined) record.turretTons = base.turretTons;
+  if (base.turret2Tons !== undefined) record.turret2Tons = base.turret2Tons;
   if (base.levelThree !== undefined) record.levelThree = structuredClone(base.levelThree);
   if (chassis.era !== undefined) record.era = chassis.era;
   if (overlay.rulesLevel !== undefined) record.rulesLevel = overlay.rulesLevel;
@@ -117,6 +120,8 @@ function applyBaseEdit(chassis: VehicleChassis, edited: VehicleRecord): VehicleC
   };
   if (edited.turretTons !== undefined && edited.turret) next.base.turretTons = edited.turretTons;
   else delete next.base.turretTons;
+  if (edited.turret2Tons !== undefined) next.base.turret2Tons = edited.turret2Tons;
+  else delete next.base.turret2Tons;
   if (edited.levelThree !== undefined) next.base.levelThree = structuredClone(edited.levelThree);
   else delete next.base.levelThree;
   writeIdentity(next, edited);
@@ -136,6 +141,7 @@ function split(record: VehicleRecord, fixedMountIds: readonly string[], newId: (
   if (model !== "" && model.toLowerCase() !== "prime") prime.name = model;
   const turret = record.turret && record.motive !== "vtol";
   const weight = !turret ? undefined : (record.turretTons ?? (catalog ? turretTons(record, catalog) : undefined));
+  const weight2 = !armorLocations(record).includes("t2") ? undefined : (record.turret2Tons ?? (catalog ? extraTurretTons(record, catalog, "t2") : undefined));
   const chassis: VehicleChassis = {
     ...identityOf(record),
     schema: 1,
@@ -148,6 +154,7 @@ function split(record: VehicleRecord, fixedMountIds: readonly string[], newId: (
       heatSinks: structuredClone(record.heatSinks),
       mounts: record.mounts.filter((m) => fixed.has(m.id)).map(stripPod),
       ...(weight === undefined ? {} : { turretTons: weight }),
+      ...(weight2 === undefined ? {} : { turret2Tons: weight2 }),
       ...(record.levelThree === undefined ? {} : { levelThree: structuredClone(record.levelThree) }),
     },
     configurations: [prime],
@@ -261,8 +268,8 @@ const isNumber = (v: unknown): v is number => typeof v === "number" && Number.is
 /** What a vehicle tells the shared reading of a stored chassis (rules/omni-core.ts `readChassis`): its lenient record reader and the fields of its base and its configurations. */
 const READING: ChassisReading<VehicleBase, VehicleConfiguration, VehicleRecord> = {
   asRecord: (v) => withDefaults({ ...v, schema: 1, id: "" }, "") as VehicleRecord,
-  baseKeys: ["motive", "cruise", "engine", "turret", "turretTons", "armor", "heatSinks", "mounts", "levelThree"],
-  base: (read, stored) => ({ motive: read.motive, cruise: read.cruise, engine: read.engine, turret: read.turret, armor: read.armor, heatSinks: read.heatSinks, mounts: read.mounts, ...(isNumber(stored.turretTons) ? { turretTons: stored.turretTons } : {}), ...(read.levelThree === undefined ? {} : { levelThree: read.levelThree }) }),
+  baseKeys: ["motive", "cruise", "engine", "turret", "turretTons", "turret2Tons", "armor", "heatSinks", "mounts", "levelThree"],
+  base: (read, stored) => ({ motive: read.motive, cruise: read.cruise, engine: read.engine, turret: read.turret, armor: read.armor, heatSinks: read.heatSinks, mounts: read.mounts, ...(isNumber(stored.turretTons) ? { turretTons: stored.turretTons } : {}), ...(isNumber(stored.turret2Tons) ? { turret2Tons: stored.turret2Tons } : {}), ...(read.levelThree === undefined ? {} : { levelThree: read.levelThree }) }),
   configurationExtraKeys: ["heatSinks"],
   configuration: (stored, into) => {
     if (isNumber(stored.heatSinks)) into.heatSinks = stored.heatSinks;

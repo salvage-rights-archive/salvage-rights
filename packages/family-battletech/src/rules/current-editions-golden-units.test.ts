@@ -174,12 +174,15 @@ function samples(edition: string, level: "standard" | undefined): Record<string,
 // Per edition: [count, checksum] of the part lines, the row lines, and the sample lines (every unit's findings, cost and Battle Value).
 type Golden = Record<string, { parts: [number, string]; rows: [number, string]; units: [number, string] }>;
 const GOLDEN: Golden = {
-  "total-warfare": { parts: [75, "54005272940d9df2"], rows: [1604, "eccff4a0d006234d"], units: [73, "c731d92fc77fa095"] },
-  "bcr-tm": { parts: [75, "54005272940d9df2"], rows: [1604, "ffb545fcf3092f03"], units: [73, "c731d92fc77fa095"] },
+  "total-warfare": { parts: [82, "406e4f3dbba60be2"], rows: [1606, "b830c4ecc1c9ae5a"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [82, "406e4f3dbba60be2"], rows: [1606, "ea7b33b0290129f2"], units: [73, "c731d92fc77fa095"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.
-  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "e42a2c46105258c4"], units: [88, "e91849d9325a4347"] },
+  // Parts and rows retaken on 2026-12-07 against the HEAD worktree's lines (GOLDEN_DUMP, diffed): the large engines and the vehicle facts of the fission and fuel cell engines (TO:AUE pp. 119-120), the vehicular
+  // jump jets (p. 160), the rows a combat vehicle may now mount with their one item slot (none for the Artemis IV; TechManual pp. 98, 342-343, TO:AUE p. 217, IO:AE p. 215), and the ammunition rows that take
+  // their weapon's units (`withAmmoUnits`). Every sample unit's line is as it was.
+  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "04902b34696b69e0"], units: [88, "e91849d9325a4347"] },
 };
 
 describe("the part overlays, row figures and sample units of the current editions and of Master Rules, Revised at Level Two", () => {

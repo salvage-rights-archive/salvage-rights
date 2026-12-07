@@ -3,7 +3,7 @@
 // `Finding` shape, so the same panel shows them. Messages are our own words and state the numbers.
 import { ARMOR, ENGINE_TYPES, MODULAR_ARMOR, VEHICULAR_STEALTH } from "../../data/chassis";
 import { crowdedModular, hasStealthEcm, modularItems, modularPoints } from "../advanced-armor";
-import { VEHICLE_ARMOR, VEHICLE_CLASS_DATES, VEHICLE_ENGINES, VEHICLE_RULES, ENGINE_SLOTS_CITE, ARMOR_CITE, MOTIVE_CITE, SUSPENSION_CITE } from "../../data/vehicle";
+import { LARGE_VEHICLE_ENGINE, SUPER_HEAVY, VEHICLE_ARMOR, VEHICLE_CLASS_DATES, VEHICLE_ENGINES, VEHICLE_RULES, ENGINE_SLOTS_CITE, ARMOR_CITE, MOTIVE_CITE, SUSPENSION_CITE } from "../../data/vehicle";
 import { rulesetOf, rowOffered } from "../../data/rulesets";
 import type { EditionRules } from "../../data/master-rules";
 import type { Catalog, EquipmentRow } from "../catalog";
@@ -24,8 +24,8 @@ import { enginePossible, engineKnown, equipmentOffered, armorPossible, partInBoo
 import { levelThreeFindings } from "./level-three";
 import { omniFindings, omniWeights } from "./omni";
 import {
-  SMALL_BIN, ammoIdOf, amplifierTons, armorLimit, armorLocations, armorPointsFor, armorTypesWorn, assignedArmor, patchworkActive, baseRating, baseSlots, engineRating, engineSlots, engineWeight, energyHeat, flankMP, freeHeatSinks, isFusion, itemFacts, motiveRowOf,
-  levelThreeOf, mountLocations, rowOf, slotTally, suspensionFactor, vehicleLocationName, vehicleTally,
+  SMALL_BIN, ammoIdOf, amplifierTons, armorLimit, armorLocations, armorPointsFor, armorTypesWorn, assignedArmor, patchworkActive, baseRating, baseSlots, engineRating, engineSlots, engineWeight, energyHeat, flankMP, freeHeatSinks, isFusion, itemFacts, motiveRowOf, topRating,
+  levelThreeOf, mountLocations, rowOf, slotTally, suspensionFactor, vehicleLocationName, vehicleTally, isTrailer, unpowered, NO_ENGINE, TRAILER_CITE,
 } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 
@@ -67,7 +67,12 @@ const typeCheck: VehicleCheck = {
     // The book's Vehicle Table has seven types and no WiGE (p. 127).
     if (edition && !edition.rules.motives.includes(row.id)) out.push(finding("type", "error", `${edition.book.name} builds no ${row.label} vehicle: its Vehicle Table has the tracked, wheeled, hover, hydrofoil, displacement hull, submarine and VTOL types.`, { where: { field: "motive" }, cite: MOTIVE_CITE }));
     if (!Number.isInteger(record.tons) || record.tons < 1) out.push(finding("type", "error", `A vehicle weighs a whole number of tons from 1; this one is ${num(record.tons)}.`, { where: { field: "tons" }, cite: tm(98) }));
-    else if (record.tons > row.maxTons) out.push(finding("type", "error", `A ${row.label} vehicle weighs at most ${tons(row.maxTons)}; this one is ${tons(record.tons)}.`, { where: { field: "tons" }, cite: MOTIVE_CITE }));
+    else if (record.tons > row.maxTons) {
+      // Heavier than the motive type's limit: a super-heavy vehicle, where the current rules allow one (TO:AUE p. 190, Advanced); else over the limit.
+      const heavy = edition ? undefined : SUPER_HEAVY.motives[row.id];
+      if (heavy === undefined || record.tons > heavy.maxTons) out.push(finding("type", "error", `A ${row.label} vehicle weighs at most ${tons(heavy?.maxTons ?? row.maxTons)}${heavy ? " as a super-heavy vehicle" : ""}; this one is ${tons(record.tons)}.`, { where: { field: "tons" }, cite: heavy ? SUPER_HEAVY.cite : MOTIVE_CITE }));
+      else if (!levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, SUPER_HEAVY.level)) out.push(finding("level", "warning", `A ${row.label} vehicle over ${tons(row.maxTons)} is super-heavy, which needs Advanced rules.`, { where: { field: "tons" }, cite: SUPER_HEAVY.cite }));
+    }
     if (record.turret && record.motive === "vtol") out.push(finding("type", "error", "A VTOL may not carry a turret.", { where: { field: "turret" }, cite: tm(98), rule: "type-vtol-turret" }));
     // Armored motive systems are for tracked, wheeled, hover, hydrofoil, naval and WiGE vehicles only; of the types built here that leaves out the VTOL (TO:AUE p. 95).
     // The book has none of the three Tactical Operations rules that follow (nor the items): under it the equipment check says the item is not in the book, and that is all.
@@ -89,6 +94,17 @@ const typeCheck: VehicleCheck = {
     for (const stem of ["off-road-chassis", "armored-chassis", "advanced-fire-control"]) {
       const found = named(stem)[0];
       if (found) out.push(finding("equipment", "error", `${found.name || stem} belongs to a support vehicle; a combat vehicle has no rule for it.`, { where: { field: "mounts" }, cite: tm(stem === "advanced-fire-control" ? 217 : 122) }));
+    }
+    // The turret items (TO:AUE pp. 159-160): a dual turret is a second turret for a ground or naval vehicle that has a first; a chin turret is a VTOL's; sponsons
+    // are for ground, naval, VTOL and WiGE vehicles, and not with vehicular jump jets (p. 161).
+    if (!edition && named("dual-turret").length > 0) {
+      if (record.motive === "vtol" || record.motive === "wige") out.push(finding("type", "error", "A dual turret is for ground and naval vehicles, not a VTOL or WiGE.", { where: { field: "mounts" }, cite: toa(159) }));
+      else if (!record.turret) out.push(finding("type", "error", "A dual turret's second turret goes with a first: the vehicle has none.", { where: { field: "mounts" }, cite: toa(159) }));
+    }
+    if (!edition && named("vtol-chin-turret").length > 0 && record.motive !== "vtol") out.push(finding("type", "error", "A chin turret is a VTOL's.", { where: { field: "mounts" }, cite: toa(160) }));
+    if (!edition && named("sponson-turret").length > 0 && named("vehicle-jump-jets").length > 0) out.push(finding("type", "error", "A vehicle with vehicular jump jets may not mount sponson turrets.", { where: { field: "mounts" }, cite: toa(161) }));
+    for (const stem of ["dual-turret", "sponson-turret", "vtol-chin-turret"]) {
+      if (!edition && named(stem).length > 1) out.push(finding("equipment", "error", `${named(stem)[0]?.name || stem} is mounted more than once; a vehicle has one.`, { where: { field: "mounts" }, cite: toa(stem === "dual-turret" ? 159 : 160) }));
     }
     const pods = named("combat-vehicle-escape-pod");
     if (!edition && pods.length > 1) out.push(finding("equipment", "error", "A vehicle may carry one escape pod.", { where: { field: "mounts" }, cite: toa(120) }));
@@ -126,6 +142,12 @@ const engineCheck: VehicleCheck = {
     const known = engineKnown(type, record);
     const edition = bookOf(record);
     const name = own(ENGINE_TYPES.types, type) ? ENGINE_TYPES.types[type]?.name : type;
+    // A trailer with no Cruising MP needs no engine (TechManual p. 99).
+    if (unpowered(record)) return [];
+    if (type === NO_ENGINE) {
+      out.push(finding("engine", "error", "Only a trailer has no engine: a tracked or wheeled vehicle with a trailer hitch and a Cruising MP of 0.", { where: { field: "engine" }, cite: TRAILER_CITE }));
+      return out;
+    }
     if (!known) {
       out.push(finding("engine", "error", `A vehicle uses an internal combustion or a fusion engine; ${quoted(type)} is neither.`, { where: { field: "engine" }, cite: tm(101) }));
     } else if (edition && !partInBook("engines", type, record)) {
@@ -136,6 +158,8 @@ const engineCheck: VehicleCheck = {
       if (edition && side !== undefined && side !== "both") out.push(finding("engine", "error", `The ${name ?? type} engine is ${sideName(side)} technology; this is ${record.techBase === "clan" ? "a" : "an"} ${sideName(record.techBase)} vehicle.`, { where: { field: "engine" }, cite: constructionCite(edition.book) }));
       else out.push(finding("engine", "warning", `The ${name ?? type} engine is not available to this unit's tech base, year or rules level.`, { where: { field: "engine" }, cite: tm(101) }));
     }
+    // A trailer that lists an engine has it at the least rating: the speed checks do not apply (TechManual p. 99).
+    if (isTrailer(record)) return out;
     if (!Number.isFinite(record.cruise) || record.cruise < 1 || !Number.isInteger(record.cruise)) {
       out.push(finding("engine", "error", "Cruising MP is a whole number of 1 or more.", { where: { field: "cruise" }, cite: tm(100) }));
       return out;
@@ -150,8 +174,10 @@ const engineCheck: VehicleCheck = {
     const rating = engineRating(record);
     if (base !== null && rating !== null) {
       if (base < VEHICLE_RULES.engine.min) out.push(finding("engine", "note", `The formula gives a rating of ${num(base)}; the least a vehicle may have is ${VEHICLE_RULES.engine.min}, so the engine is rated ${VEHICLE_RULES.engine.min}.`, { where: { field: "cruise" }, cite: tm(100), rule: "engine-table" }));
-      const top = levelThreeOf(record)?.engines[type]?.large === true ? (levelThreeOf(record)?.largeMaxRating ?? VEHICLE_RULES.engine.max) : VEHICLE_RULES.engine.max;
-      if (base > top) out.push(finding("engine", "error", `The speed asked for needs an engine rated ${num(Math.ceil(base / 5) * 5)}; no ${top === VEHICLE_RULES.engine.max ? "vehicle" : "large"} engine is rated above ${top}.`, { where: { field: "cruise" }, cite: tm(100), rule: "engine-table" }));
+      const top = topRating(record);
+      const twin = own(LARGE_VEHICLE_ENGINE.twins, type);
+      const hint = top === VEHICLE_RULES.engine.max && twin !== undefined && !edition ? ` A large engine (${ENGINE_TYPES.types[twin]?.name ?? twin}, Experimental) is rated up to ${String(LARGE_VEHICLE_ENGINE.maxRating)}.` : "";
+      if (base > top) out.push(finding("engine", "error", `The speed asked for needs an engine rated ${num(Math.ceil(base / 5) * 5)}; no ${top === VEHICLE_RULES.engine.max ? "vehicle" : "large"} engine is rated above ${top}.${hint}`, { where: { field: "cruise" }, cite: top === VEHICLE_RULES.engine.max ? tm(100) : LARGE_VEHICLE_ENGINE.cite, rule: "engine-table" }));
     }
     if (rating !== null && engineWeight(record) === null) out.push(finding("engine", "warning", `The Master Engine Table has no ${type} engine of rating ${rating}, so its weight is not known.`, { where: { field: "engine" }, cite: tm(101), rule: "engine-table" }));
     const lost = engineSlots(record);
@@ -224,7 +250,7 @@ const heatCheck: VehicleCheck = {
     const sinks = record.heatSinks.count;
     if (!Number.isInteger(sinks) || sinks < 0) out.push(finding("heat", "error", "The number of heat sinks is a whole number of 0 or more.", { where: { field: "heatSinks" }, cite: tm(104) }));
     else if (sinks < heat) out.push(finding("heat", "error", `Firing every energy weapon at once${stealthHeat > 0 ? " with the stealth armor running (10 heat)" : ""} makes ${plural(heat, "point")} of heat, and the unit has ${plural(sinks, "heat sink")}.`, { where: { field: "heatSinks" }, cite: tm(104) }));
-    if (isFusion(record.engine.type) && Number.isInteger(sinks) && sinks < freeHeatSinks(record)) out.push(finding("heat", "note", `A fusion engine gives ${freeHeatSinks(record)} heat sinks at no weight; the unit has only ${sinks}.`, { where: { field: "heatSinks" }, cite: tm(104) }));
+    if (freeHeatSinks(record) > 0 && Number.isInteger(sinks) && sinks < freeHeatSinks(record)) out.push(finding("heat", "note", `${isFusion(record.engine.type) ? "A fusion engine" : "The engine"} gives ${freeHeatSinks(record)} heat sinks at no weight; the unit has only ${sinks}.`, { where: { field: "heatSinks" }, cite: tm(104) }));
     if (bookOf(record)) {
       // Master Rules, Revised p. 128: the number of heat sinks "must be equal to" the heat the energy weapons make in a turn, and a fusion engine's ten come with it. Fewer is the error above; more is wasted
       // weight, said as a note (our reading: the book states the number, not what to say of a surplus).
@@ -235,7 +261,7 @@ const heatCheck: VehicleCheck = {
       }
     } else if (heat === 0 && sinks > freeHeatSinks(record)) out.push(finding("heat", "note", "The unit carries no energy weapon, so it needs no heat sinks beyond the free ones.", { where: { field: "heatSinks" }, cite: tm(104) }));
     const amps = amplifierTons(record, catalog);
-    if (amps > 0) out.push(finding("heat", "note", `The internal combustion engine needs power amplifiers for the energy weapons: ${tons(amps)}, in the weight and taking no slot.`, { where: { field: "engine" }, cite: tm(107) }));
+    if (amps > 0) out.push(finding("heat", "note", `The ${record.engine.type === "fuel-cell" ? "fuel cell" : "internal combustion"} engine needs power amplifiers for the energy weapons: ${tons(amps)}, in the weight and taking no slot.`, { where: { field: "engine" }, cite: tm(107) }));
     return out;
   },
 };
@@ -282,7 +308,7 @@ const equipmentCheck: VehicleCheck = {
           const gauss = edition.rules.heavyGauss;
           if (gauss !== undefined && gauss.stems.includes(stemOf(row.id))) {
             if (m.location !== "body" && !gauss.places.includes(m.location)) out.push(finding("equipment", "error", "The heavy Gauss rifle goes in the front or the rear of a vehicle, not a side or the turret.", { where: at, cite: { book: edition.book.book, page: gauss.page } }));
-            if (!isFusion(record.engine.type)) out.push(finding("equipment", "error", "A heavy Gauss rifle needs a fusion engine; this vehicle's engine is internal combustion.", { where: at, cite: { book: edition.book.book, page: gauss.page } }));
+            if (!isFusion(record.engine.type)) out.push(finding("equipment", "error", "A heavy Gauss rifle needs a fusion engine; this vehicle's is not one.", { where: at, cite: { book: edition.book.book, page: gauss.page } }));
           }
         } else if (!mountableOn(row, "vehicle")) out.push(finding("equipment", "error", `${row.name} is not printed for vehicles.`, { where: at, cite: row.cite }));
         else if (!equipmentOffered(row, record, catalog)) out.push(finding("equipment", "warning", `${row.name} ${unavailableReason(row, record, catalog)}.`, { where: at, cite: row.cite }));

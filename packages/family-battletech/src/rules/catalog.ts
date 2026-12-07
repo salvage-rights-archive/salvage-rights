@@ -309,7 +309,21 @@ export function heatSinkTypeOf(row: Pick<EquipmentRow, "id" | "techBase">): stri
 
 const normalize = (name: string) => name.toLowerCase().replace(/[\s\-/.]/g, "");
 
-export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}, changes: EditionChanges = {}): Catalog {
+/**
+ * Ammunition goes where its weapon goes: the construction tables print the unit columns (TechManual p. 341 on, the CV column of each; TO:AUE pp. 217-227; IO:AE pp. 211-215) on the weapon's line,
+ * not on its ammunition's. An ammunition row that names no units of its own takes its weapon's (the row id less "ammo-" and the munition words); one whose weapon is not in the catalog keeps the default.
+ */
+export function withAmmoUnits(rows: readonly EquipmentRow[]): EquipmentRow[] {
+  const ids = new Map(rows.map((r) => [r.id, r]));
+  return rows.map((r) => {
+    if (r.kind !== "ammunition" || r.units !== undefined || !r.id.startsWith("ammo-")) return r;
+    const weapon = ids.get(r.id.slice("ammo-".length)) ?? ids.get(ammoFamily(r.id).slice("ammo-".length));
+    return weapon?.units === undefined || weapon.kind === "ammunition" ? r : { ...r, units: [...weapon.units] };
+  });
+}
+
+export function createCatalog(given: EquipmentRow[], overlays: Overlays = {}, changes: EditionChanges = {}): Catalog {
+  const rows = withAmmoUnits(given);
   const inEdition = (row: EquipmentRow, editionId: string) => seenIn(row, editionId, overlays, changes);
   const byId = new Map(rows.map((r) => [r.id, r]));
   const names = new Map<string, EquipmentRow>();

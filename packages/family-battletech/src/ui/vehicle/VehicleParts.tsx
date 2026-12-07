@@ -3,7 +3,7 @@
 // rules/vehicle and is shown as a sentence in the panel's own words.
 import { UNLIMITED_NOTE } from "../../rules/time";
 import { useState } from "react";
-import { MOTIVE_CITE } from "../../data/vehicle";
+import { MOTIVE_CITE, SUPER_HEAVY } from "../../data/vehicle";
 import { bookName } from "../../data/editions";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { DEFAULT_LEVEL, techBaseChoices } from "../../rules/levels";
@@ -138,6 +138,8 @@ export function IdentityPanel({ record, onEdit, fixed = false }: PartProps) {
   const motiveCite = book === undefined ? `${bookName(MOTIVE_CITE.book)}, p. ${String(MOTIVE_CITE.page)}` : `${book.name}, p. ${String(book.typePage)}`;
   const link = omniLinkOf(record.omni);
   const onChassis = link !== undefined;
+  // The super-heavy limit of the motive type, where the current rules give one (TO:AUE p. 190).
+  const heavyTons = row && book === undefined ? SUPER_HEAVY.motives[row.id]?.maxTons : undefined;
   return (
     <section className="bt-panel" aria-labelledby="vehicle-identity">
       <h2 id="vehicle-identity">Identity</h2>
@@ -149,7 +151,7 @@ export function IdentityPanel({ record, onEdit, fixed = false }: PartProps) {
           label="Type"
           value={record.motive}
           options={motiveChoices(record).map(([value, label]) => ({ value, label }))}
-          hint={row ? `Combat vehicle, ${row.label}, up to ${String(row.maxTons)} tons. ${motiveCite}.` : undefined}
+          hint={row ? `Combat vehicle, ${row.label}, up to ${String(row.maxTons)} tons${heavyTons === undefined ? "" : `, or ${String(heavyTons)} as a super-heavy vehicle (Advanced, TO:AUE p. 190)`}. ${motiveCite}.` : undefined}
           className="bt-level"
           disabled={fixed}
           onChange={(v) => {
@@ -173,7 +175,7 @@ export function IdentityPanel({ record, onEdit, fixed = false }: PartProps) {
           disabled={fixed}
           onChange={(v) => { onEdit((d) => { d.techBase = v === "clan" || v === "mixed" ? v : "inner-sphere"; eraFollowsBase(d); }); }}
         />
-        <NumberField id="field-tons" label="Tons" value={record.tons} min={1} disabled={fixed} hint={row ? `Whole tons, 1 to ${String(row.maxTons)}.` : undefined} onValid={(v) => { onEdit((d) => void (d.tons = v ?? d.tons), "tons"); }} />
+        <NumberField id="field-tons" label="Tons" value={record.tons} min={1} disabled={fixed} hint={row ? `Whole tons, 1 to ${String(row.maxTons)}${heavyTons === undefined ? "" : `; ${String(row.maxTons + 1)} to ${String(heavyTons)} is super-heavy${row.id === "vtol" ? "" : ", with six armor facings"}`}.` : undefined} onValid={(v) => { onEdit((d) => { d.tons = v ?? d.tons; syncArmorLocations(d); }, "tons"); }} />
         {record.motive !== "vtol" && (
           <label className="bt-check bt-grid__wide" htmlFor="field-turret">
             <input
@@ -224,8 +226,8 @@ export function EnginePanel({ record, onEdit, fixed = false }: PartProps) {
               const was = d.engine.type;
               d.engine.type = v;
               // A fusion engine's ten free sinks come and go with it; the player's own extra sinks stay.
-              if (was !== "ice" && v === "ice") d.heatSinks.count = Math.max(0, d.heatSinks.count - freeHeatSinks({ engine: { type: was } }));
-              if (was === "ice" && v !== "ice") d.heatSinks.count += freeHeatSinks({ engine: { type: v } });
+              // The free sinks come and go with the engine (10 fusion, 5 fission, 1 fuel cell, none internal combustion).
+              d.heatSinks.count = Math.max(0, d.heatSinks.count - freeHeatSinks({ engine: { type: was } }) + freeHeatSinks({ engine: { type: v } }));
             });
           }}
         />
@@ -317,7 +319,7 @@ export function HeatPanel({ record, catalog, onEdit }: PartProps & { catalog: Ca
     <section className="bt-panel" aria-labelledby="vehicle-heat">
       <h2 id="vehicle-heat">Heat sinks</h2>
       <div className="bt-grid">
-        <NumberField id="field-heatSinks" label="Heat sinks" value={record.heatSinks.count} min={pods ? link.baseHeatSinks : 0} hint={pods ? `The base has ${String(link.baseHeatSinks)}; every sink above that is a pod, a ton each and no item slot.` : isFusion(record.engine.type) ? `The fusion engine gives ${String(free)} at no weight.` : "An internal combustion engine gives none: each costs a ton."} onValid={(v) => { onEdit((d) => void (d.heatSinks.count = v ?? 0), "heatSinks"); }} />
+        <NumberField id="field-heatSinks" label="Heat sinks" value={record.heatSinks.count} min={pods ? link.baseHeatSinks : 0} hint={pods ? `The base has ${String(link.baseHeatSinks)}; every sink above that is a pod, a ton each and no item slot.` : free > 0 ? `The ${isFusion(record.engine.type) ? "fusion " : ""}engine gives ${String(free)} at no weight.` : "This engine gives none: each costs a ton."} onValid={(v) => { onEdit((d) => void (d.heatSinks.count = v ?? 0), "heatSinks"); }} />
       </div>
       <Readout lines={[`Energy weapons fired together make ${plural(heat, "point")} of heat.`, amps > 0 ? `Power amplifiers: ${plural(amps, "ton")}.` : undefined]} />
     </section>
@@ -345,6 +347,8 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
           d.mounts[d.mounts.indexOf(at)] = { ...next, id: at.id };
         }
       } else d.mounts.push(mountFor(d, row, defaultPlace(d, row), catalog));
+      // A turret item (a dual or chin turret) brings a location with armor of its own.
+      syncArmorLocations(d);
     });
   };
   return (
@@ -402,7 +406,7 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
                     <SizeField mount={m} size={size} onSet={(v) => { onEdit((d) => void (d.mounts.find((x) => x.id === m.id)!.amount = v), `amount-${m.id}`); }} />
                   )}
                   <button type="button" className="bt-button bt-button--secondary" aria-label={`Replace ${m.name || "item"}`} onClick={() => { setPicking({ replace: m.id }); }}>Replace</button>
-                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Remove ${m.name || "item"}`} onClick={() => { onEdit((d) => void (d.mounts = d.mounts.filter((x) => x.id !== m.id))); }}>Remove</button>
+                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Remove ${m.name || "item"}`} onClick={() => { onEdit((d) => { d.mounts = d.mounts.filter((x) => x.id !== m.id); syncArmorLocations(d); }); }}>Remove</button>
                 </span>
               </li>
             );

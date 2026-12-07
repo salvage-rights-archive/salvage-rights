@@ -23,6 +23,8 @@ const ADDED_SINCE = new Set([
   "chain-drape-is", "ammo-artemis-v-capable-clan",
   "flotation-hull-is", "flotation-hull-clan", "limited-amphibious-is", "limited-amphibious-clan", "fully-amphibious-is", "fully-amphibious-clan", "drone-carrier-control-system-is", "drone-carrier-control-system-clan", "combat-vehicle-escape-pod-is", "trailer-hitch-is", "trailer-hitch-clan",
   "smart-robotic-control-system-is", "smart-robotic-control-system-clan", "off-road-chassis-is", "off-road-chassis-clan", "armored-chassis-is", "armored-chassis-clan", "advanced-fire-control-is", "advanced-fire-control-clan", "srt-2-os-is", "srt-2-os-clan", "srt-4-os-is", "srt-4-os-clan", "srt-6-os-is", "srt-6-os-clan", "lrt-5-os-is", "lrt-5-os-clan", "lrt-10-os-is", "lrt-10-os-clan", "lrt-15-os-is", "lrt-15-os-clan", "lrt-20-os-is", "lrt-20-os-clan",
+  // The vehicular jump jets (TO:AUE p. 160), held by rules/vehicle/heavy-engines-and-jump-jets.test.ts.
+  "vehicular-jump-jets-is", "vehicular-jump-jets-clan",
 ]);
 const baseline = (edition?: string) => catalog.all().filter((r) => !ADDED_SINCE.has(r.id) && !MAXIMUM_TECH_REVISED_ROWS.some((group) => group.items.some((item) => item.id === r.id)) && (edition === undefined || !apocryphalIn(edition).has(r.id)));
 const hash = (lines: string[]) => createHash("sha256").update(lines.join("\n")).digest("hex").slice(0, 16);

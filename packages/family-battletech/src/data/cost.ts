@@ -149,15 +149,17 @@ export const ENGINE_COST: Sourced & { divisor: number; rows: Record<string, { pe
     xxl: { perRating: 100_000, cite: { book: TO, page: 219 } },
     "xxl-clan": { perRating: 100_000, cite: { book: TO, page: 219 } },
     "prototype-xl": { perRating: 100_000, cite: { book: IO, page: 211 } },
-    // The large engines of Maximum Tech, Revised (Combined Engines Table, printed p. 58): twice the cost of the smaller ones, cumulative for the extralight and XXL kinds; only that edition has them.
-    large: { perRating: 10_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
-    "large-xl": { perRating: 40_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
-    "large-xl-clan": { perRating: 40_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
-    "large-xxl": { perRating: 200_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
-    "large-xxl-clan": { perRating: 200_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
-    "large-ice": { perRating: 2_500, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    // The large engines, TO:AUE p. 219 (read against the page image): twice the cost of the smaller kind. Maximum Tech, Revised (Combined Engines Table, printed p. 58) prints the same figures,
+    // less the large light engine.
+    large: { perRating: 10_000, cite: { book: TO, page: 219 } },
+    "large-light": { perRating: 30_000, cite: { book: TO, page: 219 } },
+    "large-xl": { perRating: 40_000, cite: { book: TO, page: 219 } },
+    "large-xl-clan": { perRating: 40_000, cite: { book: TO, page: 219 } },
+    "large-xxl": { perRating: 200_000, cite: { book: TO, page: 219 } },
+    "large-xxl-clan": { perRating: 200_000, cite: { book: TO, page: 219 } },
+    "large-ice": { perRating: 2_500, cite: { book: TO, page: 219 } },
     "ice-low-tech": { perRating: 1_250, cite: { book: "Maximum Tech, Revised", page: 58 } },
-    // Non-fusion engines, printed p.278 (a BattleMech may not use them; an IndustrialMech may)
+    // Non-fusion engines, printed p.278 (a BattleMech may not use them; an IndustrialMech may). TO:AUE p. 219 prices the combat vehicle fuel cell and fission engines the same.
     ice: { perRating: 1_250 },
     "fuel-cell": { perRating: 3_500 },
     fission: { perRating: 7_500 },
@@ -274,7 +276,7 @@ export const CONFIGURATION_COST: Record<string, { structureFactor?: number; conv
 // (printed p.282). A catalog row with no key here is reported as unpriced, never guessed.
 // ---------------------------------------------------------------------------------------------------------------
 /** C-bills each; or per whole ton of the item's weight; or per ton of the 'Mech (the book's "xTT" formulas: spikes are 50 x tonnage). */
-export type Price = number | { perAmount: number } | { perTon: number } | { perUnitTon: number } | { perUnitTonSquared: number } | { perRating: number } | { perWeight: number; base?: number };
+export type Price = number | { perAmount: number } | { perTon: number } | { perUnitTon: number } | { perUnitTonSquared: number } | { perUnitTonAmountSquared: number } | { perRating: number } | { perWeight: number; base?: number };
 // `perWeight` is C-bills for each ton of the item's own weight, not rounded to whole tons (a turret: 5,000 x the turret's tonnage), plus `base` where the table prints one (the drone operating system).
 interface PriceGroup extends Sourced {
   prices: Record<string, Price>;
@@ -630,6 +632,12 @@ export const EQUIPMENT_COST: PriceGroup[] = [
       "drone-operating-system": { base: 5_000, perWeight: 10_000 }, "drone-carrier-control-system": { perWeight: 10_000 },
       "limited-amphibious": { perWeight: 10_000 }, "fully-amphibious": { perWeight: 10_000 }, "flotation-hull": 0, "combat-vehicle-escape-pod": 10_000,
     },
+  },
+  {
+    // The vehicular jump jets: 200 x the unit's tons x the Jump MP squared (TO:AUE printed p. 223, the note to the Construction Data table); a jet is a Jump MP.
+    cite: { book: TO, page: 223 },
+    checked: "page",
+    prices: { "vehicular-jump-jets": { perUnitTonAmountSquared: 200 } },
   },
   {
     // Interstellar Operations: Alternate Eras, construction data (printed p. 215): the smart robotic control system 5,000 + (10,000 x item tonnage).

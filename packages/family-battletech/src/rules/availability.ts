@@ -221,7 +221,19 @@ const PART_TABLES: Record<PartKind, { types: Record<string, PartRow> }> = {
   myomer: MYOMER,
 };
 
-const partRow = (kind: PartKind, key: string, editionId?: string): PartRow | undefined => (Object.hasOwn(PART_TABLES[kind].types, key) ? partIn(PART_TABLES[kind].types[key] as PartRow, editionId) : undefined);
+const partRow = (kind: PartKind, key: string, editionId?: string, unit: PartUnit = "mech"): PartRow | undefined => {
+  if (!Object.hasOwn(PART_TABLES[kind].types, key)) return undefined;
+  const row = partIn(PART_TABLES[kind].types[key] as PartRow, editionId);
+  return unit === "vehicle" ? vehiclePart(row) : row;
+};
+
+/** A part as a combat vehicle has it: the row with its `vehicle` fields on top, and the IndustrialMech-only mark dropped where a book prints it for vehicles. */
+export const vehiclePart = <T extends PartFacts>(row: T): T => {
+  if (row.vehicle === undefined) return row;
+  const rest: PartFacts = { ...row, ...row.vehicle };
+  delete rest.industrial;
+  return rest as T;
+};
 
 /** A chassis part's phase for a record: production, prototype or neither. A part with no dates printed is always in production. */
 export function partPhase(part: PartFacts, record: Pick<Subject, "techBase" | "year" | "era" | "editionId">): Phase | null {
@@ -234,7 +246,7 @@ function partFit(part: PartRow, record: Subject): Fit {
 
 /** A chassis part by table and key. A key the table does not have is available (we know nothing against it). `everything` and Unlimited lift the tech base and time limits. */
 export function partAvailable(kind: PartKind, key: string, record: Subject, everything = false, unit: PartUnit = "mech"): boolean {
-  const part = partRow(kind, key, record.editionId);
+  const part = partRow(kind, key, record.editionId, unit);
   if (!part) return true;
   const level = partLevelOffered(kind, key, record, unit);
   return level !== undefined && (lifted(record, everything) || fitsTime(partFit(part, record), record, level, part.prototypeLevel));
@@ -242,13 +254,13 @@ export function partAvailable(kind: PartKind, key: string, record: Subject, ever
 
 /** Why a chassis part offered to a record at Unlimited would normally be hidden; none for anything normally available or not offered. */
 export function partOutside(kind: PartKind, key: string, record: Subject, unit: PartUnit = "mech"): Outside | undefined {
-  const part = partRow(kind, key, record.editionId);
+  const part = partRow(kind, key, record.editionId, unit);
   return part && partLevelOffered(kind, key, record, unit) !== undefined ? outsideOf(partFit(part, record), record) : undefined;
 }
 
 /** The part's level when everything but tech base and time offers it to the record, else undefined. */
 function partLevelOffered(kind: PartKind, key: string, record: Subject, unit: PartUnit): RulesLevel | undefined {
-  const part = partRow(kind, key, record.editionId);
+  const part = partRow(kind, key, record.editionId, unit);
   if (!part) return undefined;
   if (part.units !== undefined && !part.units.includes(unit)) return undefined; // a part printed for other units only, never offered here even with Show everything
   // The type decides first: an IndustrialMech takes the parts its rules name, and any other 'Mech none printed for IndustrialMechs.
