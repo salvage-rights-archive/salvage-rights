@@ -79,6 +79,9 @@ export const FOURTH_EDITION: EditionDiff = {
     minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 43 },
     // The book lists no item a unit may carry only one of: the ECM suite, TAG and the targeting computer are all absent (audit 5).
     onePerUnit: [],
+    // The rulebook prints no cost table and no C-bill figure (audit 6), so the edition's prices are the 1998 Master Rules' tables, cited to that book and
+    // labelled as borrowed on the panel (owner ruling 21). The box's sheets print one total each, kept beside ours (ruling 28).
+    costBorrowed: { edition: "master-rules-1998", note: "BattleTech (Fourth Edition) prints no cost table; priced by the Master Rules (FASA 1707) tables." },
     // What the book has no rules for: the checks of the parts and rules it lacks would only find nothing.
     checksOff: ["era", "shields", "lam", "superheavy", "primitive", "quadvee", "frankenmech", "artemis"],
     // The box's twenty-four record sheets (S2-S14, S19-S29), figures only, each with its printed Technology Base year and price

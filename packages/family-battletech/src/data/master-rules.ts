@@ -218,6 +218,10 @@ export interface EditionRules {
   checksOff: string[];
   /** Its cost tables (pp. 149-151): their pages, and the prices that differ from the current ones (data/cost-master-rules.ts). */
   cost: EditionCost;
+  /** The edition whose cost tables price this one's units, where its own book prints none: the Fourth Edition prints one price on each of its box's
+   * record sheets and no table at all, so it borrows the 1998 Master Rules' (FASA 1707), cites them, and says so on the panel (owner ruling 21).
+   * `note` is the sentence the panel prints. Absent: the edition's own tables, or none. */
+  costBorrowed?: { edition: string; note: string };
   /** What its second book, Maximum Tech, adds at Level Three. Absent: nothing. */
   levelThree?: EditionLevelThree;
   /** How it builds a combat vehicle. Absent: the vehicle rules as they are. */

@@ -8,7 +8,7 @@ import type { Catalog } from "../../rules/catalog";
 import { battleValueOf } from "../../rules/battle-value";
 import { bv1Beside } from "../../rules/bv-both";
 import type { BvResult } from "../../rules/bv";
-import { unitCost } from "../../rules/cost";
+import { costRulesOf, unitCost } from "../../rules/cost";
 import type { UnitCost } from "../../rules/cost";
 import { changedSinceImport } from "../../rules/mordel";
 import { industrialRulesOf, mechTypeOf } from "../../rules/mech";
@@ -187,9 +187,11 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const bvText = `${incompleteBv ? "at least " : ""}${number(bv.total)}`;
   const costText = `${incompleteCost ? "at least " : ""}${cbills(cost.total)}`;
   const ruleset = rulesetOf(record.editionId);
-  // Where the cost comes from: the edition's own cost tables where its book has them (Master Rules, Revised), TechManual's otherwise.
+  // Where the cost comes from: the edition's own cost tables where its book has them (Master Rules, Revised), the book it borrows them from (the Fourth
+  // Edition's are the 1998 Master Rules'), TechManual's otherwise.
   const own = ruleset.rules;
-  const costCite = own ? `${bookName(own.book)}, pp. ${String(own.cost.tables.mech)}-${String(own.cost.pricePage)}` : `${bookName("TechManual")}, p. 285, errata v8.0`;
+  const priced = costRulesOf(record.editionId);
+  const costCite = priced ? `${bookName(priced.book)}, pp. ${String(priced.cost.tables.mech)}-${String(priced.cost.pricePage)}` : `${bookName("TechManual")}, p. 285, errata v8.0`;
   const name = bvLabel(record.editionId, mechTypeOf(record).id);
   // A record carrying an older edition's item shows that edition's BV1 beside the BV2 (plan 1998, task 5).
   const beside = useMemo(() => (name === "BV2" ? bv1Beside(deferred, catalog) : undefined), [deferred, catalog, name]);
@@ -308,10 +310,23 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
       <p className="bt-calc__figure" data-testid="cost-total">
         {costText}
       </p>
+      {cost.borrowed !== undefined && (
+        <p className="bt-hint" data-testid="cost-borrowed">
+          {cost.borrowed.note}
+        </p>
+      )}
+      {cost.printed !== undefined && (
+        <p className="bt-hint" data-testid="cost-printed">
+          {`The sheet prints ${cbills(cost.printed.cost)}.`}
+          {cost.printed.gap === 0
+            ? ""
+            : ` ${cbills(Math.abs(cost.printed.gap))} ${cost.printed.gap > 0 ? "less" : "more"} than this total.`}
+        </p>
+      )}
       {record.omni !== undefined ? (
         <p className="bt-hint">
-          {own
-            ? `OmniMech: a quarter of the structural, weapon and equipment cost is added before the final multiplier, the base and any pods together (${bookName(own.book)}, p. ${String(own.cost.tables.mech)}).`
+          {priced
+            ? `OmniMech: a quarter of the structural, weapon and equipment cost is added before the final multiplier, the base and any pods together (${bookName(priced.book)}, p. ${String(priced.cost.tables.mech)}).`
             : "OmniMech: cost x 1.25 on the whole sum, the base and any pods together (TechManual p. 285)."}
         </p>
       ) : industrialRulesOf(deferred) === undefined && (
@@ -320,15 +335,15 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
         <input
           id={ids.omni}
           type="checkbox"
-          aria-describedby={own ? ids.omniHint : undefined}
+          aria-describedby={priced ? ids.omniHint : undefined}
           checked={omniChoice}
           onChange={(event) => {
             setOmni(event.target.checked);
           }}
         />
-        {own ? "OmniMech" : "OmniMech (cost x 1.25)"}
+        {priced ? "OmniMech" : "OmniMech (cost x 1.25)"}
       </label>
-      {own && (
+      {priced && (
         <p id={ids.omniHint} className="bt-hint">
           The conversion adds a quarter before the final multiplier
         </p>
