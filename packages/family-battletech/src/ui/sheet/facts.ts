@@ -8,7 +8,6 @@ import type { Catalog, InventoryLine } from "../../rules/catalog";
 import { battleValueOf } from "../../rules/battle-value";
 import { bv1Beside } from "../../rules/bv-both";
 import { BV_METHOD } from "../../data/bv";
-import { BV1_LEVEL_THREE, bv1LevelThreeBook } from "../../data/bv1";
 import { changedSinceImport } from "../../rules/mordel";
 import { levelOfRecord, levelRow } from "../../rules/levels";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
@@ -170,12 +169,13 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   const imported = record.source?.kind === "book" && changedSinceImport(record).size > 0 ? undefined : printed;
   const isBase = record.omni?.isBase === true;
   const enginePart = Object.hasOwn(ENGINE_TYPES.types, record.chassis.engine.type) ? ENGINE_TYPES.types[record.chassis.engine.type] : undefined;
-  // A large engine's heat rule is the edition's second book's (Maximum Tech p. 58 in 1998): the sheet names this edition's Level Three book and engine
-  // page, never the title of the edition it derives from. An engine the second book does not own keeps its own part's cite (the XXL's, Tactical Operations p. 121).
+  // A large engine's heat rule is the edition's second book's (Maximum Tech p. 58 in 1998): the note names this edition's Level Three book and the
+  // engine page its rules carry, never the title of the edition it derives from. An engine the second book does not own keeps its own cite (the
+  // plain XXL's, Tactical Operations p. 121).
   const levelThree = ruleset.rules?.levelThree;
   const heatCite =
-    enginePart?.rulesCite !== undefined && levelThree !== undefined && levelThree.largeEngines.types.includes(record.chassis.engine.type)
-      ? { book: bv1LevelThreeBook(record.editionId), page: BV1_LEVEL_THREE.movementHeat.enginePage }
+    levelThree !== undefined && levelThree.largeEngines.types.includes(record.chassis.engine.type)
+      ? { book: levelThree.book, page: levelThree.largeEngines.page }
       : enginePart?.rulesCite;
   const engineHeat = ruleset.rules === undefined || enginePart?.rules === undefined ? undefined : `${enginePart.rules}${heatCite === undefined ? "" : ` (${heatCite.book}, p. ${String(heatCite.page)})`}`;
   const computed = imported === undefined && !isBase ? battleValueOf(record, catalog) : undefined;
