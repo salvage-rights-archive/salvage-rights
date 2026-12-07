@@ -55,6 +55,19 @@ describe("fromBlk", () => {
     expect(made.fixedIds).toHaveLength(made.record.mounts.length - 1);
   });
 
+  it("reads cargo bays at the weight that holds their cargo, a pod mark on a transporter, and an OmniVehicle's battle armor handles as no item", () => {
+    const bays = TANK_BLK.replace("troopspace:1.0\n", "cargobay:3.0:1:1::-1:0\ninsulatedcargobay:4.35:1:2::-1:0\n");
+    const made = ok(bays);
+    expect(where(made)).toEqual(expect.arrayContaining(["cargo-standard-is@body 3", "cargo-insulated-is@body 5"])); // 4.35 / 0.87 (TM p. 239)
+    const omni = TANK_BLK.replace("<source>", "<omni>\n1\n</omni>\n\n<source>").replace("troopspace:1.0\n", "troopspace:2.0:omni\nBattleArmorHandles - troopers:-1\n");
+    const pods = ok(omni);
+    const compartment = pods.record.mounts.find((m) => m.equipmentId === "compartment-infantry-is");
+    expect(compartment?.amount).toBe(2);
+    expect(pods.fixedIds).not.toContain(compartment?.id);
+    expect(pods.notes.join(" ")).not.toMatch(/BattleArmorHandles/);
+    expect(ok(TANK_BLK.replace("troopspace:1.0\n", "BattleArmorHandles - troopers:-1\n")).notes.join(" ")).toMatch(/BattleArmorHandles/);
+  });
+
   it("refuses a file that is not a combat vehicle, and throws nothing for a damaged one", () => {
     const mech = read(TANK_BLK.replace("<UnitType>\nTank", "<UnitType>\nMech"));
     expect(mech.ok).toBe(false);

@@ -11,6 +11,7 @@ import type { TechBase } from "../mech";
 import { fromMordelVehicle } from "./mordel";
 import type { VehicleMordelImport } from "./mordel";
 import { energyHeat, freeHeatSinks } from "./vehicle";
+import { own } from "../walk";
 
 type Json = Record<string, unknown>;
 
@@ -19,6 +20,13 @@ const ENGINE_CODES: Record<string, string> = { "0": "Fusion", "1": "Internal Com
 /** MegaMek's armor codes (its EquipmentType T_ARMOR_ numbers; 1 and 6 checked against the API: Ferro-Fibrous, Heavy Ferro-Fibrous), as Mordel's
  * words. 22 is the vehicles' stealth armor (TO:AUE p. 92), not the 'Mech kind (8). 43 to 51 are a support vehicle's armor by its barrier rating,
  * which a combat vehicle does not wear: left unknown, so the note says so. */
+/** MegaMek's cargo bay transporters: our row, and the cargo a ton of bay holds (TechManual p. 239). */
+const CARGO_BAYS: Record<string, { row: string; factor: number }> = {
+  cargobay: { row: "Cargo, Standard", factor: 1 },
+  liquidcargobay: { row: "Cargo, Liquid", factor: 0.91 },
+  insulatedcargobay: { row: "Cargo, Insulated", factor: 0.87 },
+};
+
 const ARMOR_CODES: Record<string, string> = {
   "0": "Standard",
   "1": "Ferro-Fibrous",
@@ -177,16 +185,26 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
     equipment.push({ name: row.name, row_id: row.id, location, technology, ...fixed, ...marks, ...steps, ...(standard ? { loaded_as: standard.id } : {}), ...extra });
   };
   for (const [tag, code] of SECTIONS) for (const line of blocks.get(tag) ?? []) add(line, code);
-  // Troop space is an infantry compartment of so many tons; other transporters are named as the file names them.
+  // Transporters. Troop space is an infantry compartment of so many tons; a cargo bay line gives the cargo it holds, which is its weight times the bay's
+  // capacity factor (TechManual p. 239: standard 1, liquid 0.91, insulated 0.87), so the bay weighs the capacity over the factor. A line ending ":omni" is a
+  // pod on an OmniVehicle; any other is the chassis's own. Battle armor handles are how MegaMek lets an OmniVehicle carry battle armor, which every
+  // OmniVehicle may (no item of its own); on any other vehicle the file's handles are noted.
   for (const line of blocks.get("transporters") ?? []) {
-    const troops = /^troopspace:\s*([\d.]+)/i.exec(line);
-    if (troops) {
-      const compartment = catalog.match("Infantry Compartment", unitTech);
-      const tons = Number(troops[1]);
-      // Troop space is the chassis's own on an OmniVehicle (the file has no pod mark for it).
-      if (compartment?.amount && Number.isFinite(tons) && tons > 0) equipment.push({ name: compartment.name, location: "BD", technology: techWord(unitTech), stacks: { count: tons / compartment.amount.step }, ...(omni ? { fixed: true } : {}) });
-      continue;
-    }
+    const fields = line.split(":").map((f) => f.trim());
+    const kind = (fields[0] ?? "").toLowerCase();
+    const pod = /^omni$/i.test(fields[fields.length - 1] ?? "");
+    const fixedMark = omni ? { fixed: !pod } : {};
+    const size = Number(fields[1]);
+    const stacked = (rowName: string, tons: number) => {
+      const row = catalog.match(rowName, unitTech);
+      if (!row?.amount || !Number.isFinite(tons) || tons <= 0) return false;
+      equipment.push({ name: row.name, row_id: row.id, location: "BD", technology: techWord(unitTech), stacks: { count: tons / row.amount.step }, ...fixedMark });
+      return true;
+    };
+    if (kind === "troopspace" && stacked("Infantry Compartment", size)) continue;
+    const bay = own(CARGO_BAYS, kind) ? CARGO_BAYS[kind] : undefined;
+    if (bay && stacked(bay.row, Math.round((size / bay.factor) * 2) / 2)) continue;
+    if (/^battlearmorhandles\b/i.test(kind) && omni) continue;
     const what = line.split(/\s+-\s+|:/)[0]?.trim() ?? line;
     notes.push(`The file lists ${what} as a transporter, which this tool does not read from a file; it is left out.`);
   }
