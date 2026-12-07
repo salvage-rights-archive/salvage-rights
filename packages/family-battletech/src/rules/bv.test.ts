@@ -486,9 +486,9 @@ describe("items an IndustrialMech check against mordel.net turned up", () => {
   it("counts a fluid gun ammunition as inert (it carries water unless told otherwise) but an extended fuel tank slots as explosive", () => {
     const water = battleValue(biped([m("fluid-gun-is", "RA"), m("ammo-fluid-gun-is", "RT")]), catalog);
     expect(water.defensive.explosiveAmmo).toBe(0);
-    // A named fluid is worth the gun's own ammunition and, unless it is Water, is explosive (TO:AUE pp. 173-175, 227).
+    // A named fluid is worth the gun's own ammunition and, unless it is Water, is explosive (TO:AUE pp. 173-175, 227); Inferno Fuel adds its 2.0 (p. 198), so 3 + 1.
     const fuel = battleValue(biped([m("fluid-gun-is", "RA"), m("ammo-flamer-inferno-fuel-is", "RT"), m("ammo-flamer-water-is", "RT")]), catalog);
-    expect([fuel.defensive.explosiveAmmo, fuel.offensive.ammunition, fuel.unvalued]).toEqual([15, 2, []]);
+    expect([fuel.defensive.explosiveAmmo, fuel.offensive.ammunition, fuel.unvalued]).toEqual([15, 4, []]);
     const tank = battleValue(biped([m("extended-fuel-tank-is", "CT")]), catalog);
     expect(tank.defensive.explosiveAmmo).toBeGreaterThan(0);
     expect(tank.defensive.explosiveAmmo % 15).toBe(0);

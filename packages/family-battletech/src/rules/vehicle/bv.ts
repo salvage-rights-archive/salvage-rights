@@ -6,7 +6,7 @@ import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, LAUNC
 import { AIRBORNE_MOTIVES, VEHICLE_BV, VEHICLE_BV2_NO_BV, VEHICLE_CHASSIS_BV, motiveOf } from "../../data/vehicle";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { apocryphalIn } from "../../data/rulesets";
-import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, launcherAmmo, munitionAmmoEntry, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
+import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, launcherAmmo, munitionAmmoEntry, munitionModifier, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
 import type { DerivedBv } from "../bv";
 import { bvWithMunition, chosenMunition, grenadeExtraBv } from "../munitions";
 import type { PilotSkills } from "../bv";
@@ -110,7 +110,7 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
         if (entry === undefined) unvalued.push(row.name);
         continue;
       }
-      const value = entry.ammoBv * (facts.tons ?? 0);
+      const value = entry.ammoBv * (facts.tons ?? 0) * (1 + munitionModifier(row, m.name, record.editionId)); // with the Alternative Munitions Table's extra (TO:AUE p. 198)
       if (entry.options.defensiveAmmo) defensiveAmmo += value;
       else ammoBins.push({ weapon: entry.id, bv: value });
       if (apo !== undefined) {
