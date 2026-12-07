@@ -1,0 +1,71 @@
+// MegaMek's names for items, as its unit files (.mtf, .blk) write them, to our catalog rows and back. A line is first read by its own
+// spellings (the IS/CL prefix, CamelCase split, MegaMek's ammo wording); a name that still matches nothing is looked up in the table
+// generated from MegaMek's equipment list (data/megamek-names.ts).
+import { MEGAMEK_ALIASES, MEGAMEK_INTERNAL } from "../../data/megamek-names";
+import type { Catalog, EquipmentRow } from "../catalog";
+import type { TechBase } from "../mech";
+
+/** Spellings of an item's line to try against the equipment table, with the tech base a prefix (IS, CL or Clan) names. MegaMek's names for
+ * ammunition ("IS Ammo AC/10", "IS Gauss Ammo", "IS Machine Gun Ammo - Half") come last, in the table's order ("AC/10 Ammo",
+ * "Gauss Rifle Ammo", "Machine Gun Ammo (Half Ton)"). */
+export function spellings(raw: string): { names: string[]; tech?: "inner-sphere" | "clan" } {
+  // A size MegaMek writes after the name (":SIZE:1.0") and a "(Clan)" tag inside an ammunition name are not part of the name.
+  const tagged = /\s*\(Clan\)/i.test(raw);
+  const line = raw.replace(/:SIZE:[\d.]+/i, "").replace(/\s*\(Clan\)/i, "").trim();
+  const prefixed = /^(IS|CL|Clan)\s*(?=[A-Z0-9(])(.+)$/.exec(line);
+  const tech = prefixed ? ((prefixed[1] ?? "").toLowerCase() === "is" ? ("inner-sphere" as const) : ("clan" as const)) : tagged ? ("clan" as const) : undefined;
+  const rest = prefixed ? (prefixed[2] ?? line) : line;
+  const spaced = rest.replace(/([a-z0-9])([A-Z])/g, "$1 $2").replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2");
+  return { names: [...new Set([line, rest, spaced, ...munitionSpellings(rest), ...ammoSpellings(rest)])], tech };
+}
+
+/** A special munition's bin as the table names it: one row a munition for every launcher it feeds ("Ammo LRM-20 Artemis-capable" is
+ * Artemis-Capable Missile Ammo, "Ammo ATM-6 ER" is ER ATM Ammo); the launchers on the unit give it its shots. */
+function munitionSpellings(rest: string): string[] {
+  if (!/\bammo\b/i.test(rest)) return [];
+  if (/artemis\s*v-?capable/i.test(rest)) return ["Artemis V-Capable Missile Ammo"];
+  if (/artemis-?capable/i.test(rest)) return ["Artemis-Capable Missile Ammo"];
+  if (/narc-?capable/i.test(rest)) return ["Narc-Capable Missile Ammo"];
+  const atm = /\bi?ATM-?\d+\s+(ER|HE)\b/i.exec(rest);
+  return atm ? [`${(atm[1] ?? "").toUpperCase()} ATM Ammo`] : [];
+}
+
+/** True for a MegaMek ammunition line for Artemis-capable missiles, which the readers take as the launcher's standard ammunition. */
+export const artemisAmmoLine = (line: string): boolean => /\bammo\b/i.test(line) && /artemis(?:\s*v)?-?capable/i.test(line);
+
+function ammoSpellings(rest: string): string[] {
+  if (!/\bammo\b/i.test(rest)) return [];
+  const half = /\s*-\s*half$/i.test(rest);
+  const stem = rest
+    .replace(/\s*-\s*(half|full)$/i, "")
+    .replace(/\s*artemis(?:\s*v)?-?capable/i, "")
+    .replace(/^ammo\s+|\s+ammo$/i, "")
+    .replace(/([A-Za-z])-(\d)/g, "$1 $2")
+    .trim();
+  if (!stem) return [];
+  const tail = half ? " Ammo (Half Ton)" : " Ammo";
+  return [`${stem}${tail}`, `${stem} Rifle${tail}`];
+}
+
+/** The row a line names in one tech base by its spellings alone, without the generated table. */
+export function matchSpelling(line: string, tech: TechBase, catalog: Catalog): EquipmentRow | undefined {
+  for (const name of spellings(line).names) {
+    const row = catalog.match(name, tech);
+    if (row) return row;
+  }
+  return undefined;
+}
+
+/** The row a MegaMek line names in one tech base: its spellings, then MegaMek's own names for the item. */
+export function megamekRow(line: string, tech: TechBase, catalog: Catalog): EquipmentRow | undefined {
+  const spelled = matchSpelling(line, tech, catalog);
+  if (spelled) return spelled;
+  const id = MEGAMEK_ALIASES[`${tech}|${line.trim()}`];
+  return id === undefined ? undefined : catalog.byId(id);
+}
+
+/** The name MegaMek writes for a row: its internal name where the table has one. A row MegaMek has no name for is written as our own
+ * name after an "IS " or "CL " prefix, which our reader reads back; MegaMek will not know it whatever it is called. */
+export function megamekName(row: EquipmentRow): string {
+  return MEGAMEK_INTERNAL[row.id] ?? `${row.techBase === "clan" ? "CL" : "IS"} ${row.name}`;
+}

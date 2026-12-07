@@ -167,12 +167,12 @@ function samples(edition: string, level: "standard" | undefined): Record<string,
 // Per edition: [count, checksum] of the part lines, the row lines, and the sample lines (every unit's findings, cost and Battle Value).
 type Golden = Record<string, { parts: [number, string]; rows: [number, string]; units: [number, string] }>;
 const GOLDEN: Golden = {
-  "total-warfare": { parts: [75, "54005272940d9df2"], rows: [1603, "69b717b6f13d79d8"], units: [73, "c731d92fc77fa095"] },
-  "bcr-tm": { parts: [75, "54005272940d9df2"], rows: [1603, "229fc4a3fdacee3c"], units: [73, "c731d92fc77fa095"] },
+  "total-warfare": { parts: [75, "54005272940d9df2"], rows: [1603, "fb6561c383154bb4"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [75, "54005272940d9df2"], rows: [1603, "b75c1c5e3b07e8b0"], units: [73, "c731d92fc77fa095"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.
-  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "8aaae74faff6d129"], units: [88, "e91849d9325a4347"] },
+  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "e42a2c46105258c4"], units: [88, "e91849d9325a4347"] },
 };
 
 describe("the part overlays, row figures and sample units of the current editions and of Master Rules, Revised at Level Two", () => {

@@ -51,7 +51,8 @@ import { standardCompliance } from "../rules/official";
 import SlotsPanel from "./editor/SlotsPanel";
 import { mordelPicture, readPicture } from "./picture";
 import RecordBoundary from "./RecordBoundary";
-import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadMech, downloadOmni, isMechRecord, openFamilyStorage } from "./storage";
+import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadMech, downloadOmni, downloadText, isMechRecord, openFamilyStorage } from "./storage";
+import { toMtf } from "../rules/megamek/mtf-write";
 import type { FamilyStorage } from "./storage";
 import { useGothicTheme } from "./gothic/theme";
 
@@ -913,6 +914,20 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
               }}
             >
               Export this configuration
+            </button>
+          )}
+          {/* The configuration on screen as a MegaMekLab file; an OmniMech configuration marks its pods. MegaMekLab builds no Gothic units. */}
+          {!gothic && (
+            <button
+              type="button"
+              className="bt-button bt-button--secondary"
+              onClick={() => {
+                const file = toMtf(record, catalog);
+                downloadText(file.fileName, file.text);
+                setStatus("Download for MegaMekLab started.");
+              }}
+            >
+              Download for MegaMekLab (.mtf)
             </button>
           )}
           {/* Copies what is saved, so it waits for Save: the copy opens in its own editor. Gothic has one edition, so it has nowhere to copy to. */}
