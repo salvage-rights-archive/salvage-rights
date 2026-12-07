@@ -12,7 +12,7 @@ import { mountableOn } from "../catalog";
 import { copyName, datingLacks, fitToEdition, targetName, unclaim, yearLack } from "../copy-edition";
 import type { Lack } from "../copy-edition";
 import { levelAtLeast } from "../levels";
-import { BASE, copyChassisToEdition } from "../omni-core";
+import { BASE, chassisImportLacks, copyChassisToEdition } from "../omni-core";
 import { own } from "../walk";
 import { armorPossible, enginePossible, equipmentOffered, partInBook } from "./availability";
 import { vehicleAllowed, vehicleOmni } from "./omni";
@@ -32,20 +32,12 @@ export interface VehicleChassisCopy {
 /** What the edition an imported OmniVehicle chassis lands in lacks of it, as `vehicleLacks` says it for a plain vehicle import: the base and each configuration read as a current-rules design
  * (Total Warfare's lists, dates and levels) against the chassis's edition, each lack once. */
 export function vehicleChassisImportLacks(chassis: VehicleChassis, catalog: Catalog): Lack[] {
-  const asCurrent: VehicleChassis = { ...chassis, editionId: DEFAULT_EDITION };
-  const out: Lack[] = [];
-  const seen = new Set<string>();
-  for (const id of [BASE, ...chassis.configurations.map((c) => c.id)]) {
-    const record = vehicleOmni.resolve(asCurrent, id);
-    if (record === undefined) continue;
-    for (const lack of vehicleLacks(record, chassis.editionId, catalog)) {
-      const key = JSON.stringify(lack);
-      if (seen.has(key)) continue;
-      seen.add(key);
-      out.push(lack);
-    }
-  }
-  return out;
+  return chassisImportLacks(vehicleOmni, chassis, catalog, DEFAULT_EDITION);
+}
+
+/** What the edition an imported plain vehicle lands in lacks of it: the vehicle read as a current-rules design against that edition. */
+export function vehicleImportLacks(record: VehicleRecord, catalog: Catalog): Lack[] {
+  return record.editionId === DEFAULT_EDITION ? [] : vehicleLacks({ ...record, editionId: DEFAULT_EDITION }, record.editionId, catalog);
 }
 
 /** What `record` (a plain vehicle, or a configuration or base resolved from a chassis) carries that `targetEditionId` does not have: its motive type, tech base, Omni build, engine, armor and items. */

@@ -8,7 +8,7 @@ import type { Catalog } from "../../rules/catalog";
 import { copyState, copyTargets, fitToEdition, lackNotes } from "../../rules/copy-edition";
 import type { Lack } from "../../rules/copy-edition";
 import { duplicateChassis } from "../../rules/omni-core";
-import { copyVehicleChassisToEdition, copyVehicleToEdition, vehicleChassisImportLacks, vehicleLacks } from "../../rules/vehicle/copy";
+import { copyVehicleChassisToEdition, copyVehicleToEdition, vehicleChassisImportLacks, vehicleImportLacks } from "../../rules/vehicle/copy";
 import CopyEdition from "../editor/CopyEdition";
 import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
 import { vehicleCost } from "../../rules/vehicle/cost";
@@ -22,7 +22,7 @@ import { VEHICLE_EDITOR, VEHICLE_SHEET, vehicleEditorHref, vehicleSheetHref } fr
 import { fromVehicleFile, openVehicleStorage } from "./storage";
 import type { VehicleEntry, VehicleStorage } from "./storage";
 import { VehicleOfficialBadge } from "./VehicleOfficial";
-import { DEFAULT_EDITION, bvHint, bvLabel, editionName } from "../../data/editions";
+import { bvHint, bvLabel, editionName } from "../../data/editions";
 import { vehicleBookOf } from "./book";
 import { COPY_FAILED, makeVehicleCopy } from "./edit";
 import type { MadeCopy } from "./edit";
@@ -147,7 +147,7 @@ export default function VehicleShelf() {
     const lacks =
       unit.kind === "chassis"
         ? lackNotes(unit.chassis.editionId, vehicleChassisImportLacks(unit.chassis, at))
-        : lackNotes(unit.record.editionId, vehicleLacks({ ...unit.record, editionId: DEFAULT_EDITION }, unit.record.editionId, at));
+        : lackNotes(unit.record.editionId, vehicleImportLacks(unit.record, at));
     return lacks.length === 0 ? said : `${said} ${lacks.join(" ")}`;
   };
 
