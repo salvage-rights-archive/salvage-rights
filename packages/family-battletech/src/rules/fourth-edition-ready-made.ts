@@ -10,7 +10,7 @@ import type { Place } from "../data/fourth-edition-ready-made";
 import { markOfficial } from "./official";
 
 /** One record from one sheet's figures: a standard biped of the edition, its printed price in `source`, OFFICIAL with the sheet named. */
-export function readyMadeMech(spec: (typeof FOURTH_EDITION_READY_MADE)[number], catalog: Catalog): MechRecord {
+function readyMadeMech(spec: (typeof FOURTH_EDITION_READY_MADE)[number], catalog: Catalog): MechRecord {
   const mounts: Mount[] = [];
   const made = new Map<string, number>();
   for (const [location, places] of Object.entries(spec.mounts) as [Mount["location"], readonly Place[]][]) {
@@ -37,9 +37,8 @@ export function readyMadeMech(spec: (typeof FOURTH_EDITION_READY_MADE)[number], 
     name: { chassis: spec.chassis, model: spec.model },
     techBase: "inner-sphere",
     // The sheet's year is its "Technology Base", a field to sort by and not a date the availability check reads (ruling 29): the
-    // record is dated by nothing, and carries the printed year on its own so a sheet of a design the player has taken still shows it.
+    // record is dated by nothing, and the sheet finds the year in the edition's list by the sheet this record cites.
     year: null,
-    printedYear: spec.year,
     rulesLevel: "standard",
     tons: spec.tons,
     configuration: "biped",

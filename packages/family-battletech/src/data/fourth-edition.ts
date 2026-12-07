@@ -43,6 +43,10 @@ const CHECK_PAGES = {
   "unit-type": 40,
 } as const;
 
+/** The one balance method the book prints: each side agrees a tonnage limit (r.p38). A screen says so where a Battle Value would go, and no figure is shown
+ * (owner rulings 16 and 22). */
+const BALANCE = { kind: "tonnage", page: 38 } as const;
+
 export const FOURTH_EDITION: EditionDiff = {
   edition: "fourth-edition",
   base: "master-rules-1998",
@@ -62,7 +66,7 @@ export const FOURTH_EDITION: EditionDiff = {
       "underweight.page": 40,
       "minimumAmmo.page": 43,
       // The two figures the patch writes in this book's pages: the balance page (r.p38) and the pages of the checks it cites (design 2.3).
-      "balance.page": 38,
+      "balance.page": BALANCE.page,
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
     },
     // The base describes its Level Two on its p. 6; this book's words for Level One have not been read, and a wrong cite is worse than none.
@@ -115,9 +119,7 @@ export const FOURTH_EDITION: EditionDiff = {
     // The book says the total "may not exceed" the tonnage and nothing of falling short (r.p40, step 1): unused tonnage is a note, not an error
     // (owner rulings 30 and 32).
     underweight: { level: "note", page: 40 },
-    // The one balance method the book prints: each side agrees a tonnage limit (r.p38, audit 7). A screen says so where a Battle Value would go, and the
-    // figure itself is never shown (owner rulings 16 and 22).
-    balance: { kind: "tonnage", page: 38 },
+    balance: BALANCE,
     // A ton of ammunition for each missile launcher or ballistic class, half a ton for a machine gun (r.p43, audit 3.5); the same figures
     // as the base's, on this book's page.
     minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 43 },
