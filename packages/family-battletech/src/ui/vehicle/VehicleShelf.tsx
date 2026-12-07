@@ -5,10 +5,10 @@ import type { ChangeEvent } from "react";
 import { Link, useNavigate } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
-import { copyState, copyTargets, fitToEdition } from "../../rules/copy-edition";
+import { copyState, copyTargets, fitToEdition, lackNotes } from "../../rules/copy-edition";
 import type { Lack } from "../../rules/copy-edition";
 import { duplicateChassis } from "../../rules/omni-core";
-import { copyVehicleChassisToEdition, copyVehicleToEdition } from "../../rules/vehicle/copy";
+import { copyVehicleChassisToEdition, copyVehicleToEdition, vehicleLacks } from "../../rules/vehicle/copy";
 import CopyEdition from "../editor/CopyEdition";
 import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
 import { vehicleCost } from "../../rules/vehicle/cost";
@@ -22,7 +22,7 @@ import { VEHICLE_EDITOR, VEHICLE_SHEET, vehicleEditorHref, vehicleSheetHref } fr
 import { fromVehicleFile, openVehicleStorage } from "./storage";
 import type { VehicleEntry, VehicleStorage } from "./storage";
 import { VehicleOfficialBadge } from "./VehicleOfficial";
-import { bvHint, bvLabel, editionName } from "../../data/editions";
+import { DEFAULT_EDITION, bvHint, bvLabel, editionName } from "../../data/editions";
 import { vehicleBookOf } from "./book";
 import { COPY_FAILED, makeVehicleCopy } from "./edit";
 import type { MadeCopy } from "./edit";
@@ -138,6 +138,16 @@ export default function VehicleShelf() {
   };
 
   /**
+   * What the edition a vehicle file landed in lacks of it, said after the import's own words: the vehicle read as a current-rules design (Total Warfare's lists, dates and levels) against that edition, each note once (plan 1998, task 13). A catalog that cannot be loaded leaves the words as they were, since the file is saved already.
+   */
+  const importStatus = async (said: string, record: VehicleRecord): Promise<string> => {
+    const at = catalog ?? await loadCatalog().catch(() => undefined);
+    if (at === undefined) return said;
+    const lacks = lackNotes(record.editionId, vehicleLacks({ ...record, editionId: DEFAULT_EDITION }, record.editionId, at));
+    return lacks.length === 0 ? said : `${said} ${lacks.join(" ")}`;
+  };
+
+  /**
    * Reads a vehicle file, a plain vehicle or an OmniVehicle chassis as Export makes them, and saves it fitted to its own edition (no year, era or level where the edition has none), as a 'Mech import is.
    * A design whose id is already saved is added as a new one. A file that is too large, not JSON, another game's or not a vehicle is refused with a message, and nothing is saved.
    */
@@ -164,11 +174,13 @@ export default function VehicleShelf() {
           try {
             const taken = new Set((await storage.list()).map((e) => e.id));
             if ("chassis" in result) {
-              await storage.saveChassis(fitToEdition(taken.has(result.chassis.id) ? { ...result.chassis, id: crypto.randomUUID() } : result.chassis));
+              const chassis = fitToEdition(taken.has(result.chassis.id) ? { ...result.chassis, id: crypto.randomUUID() } : result.chassis);
+              await storage.saveChassis(chassis);
               setStatus("OmniVehicle imported.");
             } else {
-              await storage.save(fitToEdition(taken.has(result.record.id) ? { ...result.record, id: crypto.randomUUID() } : result.record));
-              setStatus("Vehicle imported.");
+              const record = fitToEdition(taken.has(result.record.id) ? { ...result.record, id: crypto.randomUUID() } : result.record);
+              await storage.save(record);
+              setStatus(await importStatus("Vehicle imported.", record));
             }
             setEntries(await storage.list());
           } catch {

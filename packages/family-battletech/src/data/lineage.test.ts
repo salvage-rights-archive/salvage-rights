@@ -62,9 +62,11 @@ describe("a derived edition reads its base", () => {
     expect(catalog.match("Swarm-I LRM Ammo", "clan", "total-warfare")).toBeUndefined();
   });
 
-  it("the base's table of unit changes serves the derived edition", () => {
+  it("the base's table of unit changes serves the derived edition, and the older book's row where a current edition dropped it", () => {
     expect(catalog.rowFor("ammo-flare-lrm-is", FIXTURE)?.units).toContain("vehicle");
-    expect(catalog.rowFor("ammo-flare-lrm-is", "total-warfare")?.units ?? []).not.toContain("vehicle");
+    // Total Warfare dropped the flare round; what it shows is the older book's row, offered only at Licensed non-canon (plan 1998, task 5).
+    expect(catalog.rowFor("ammo-flare-lrm-is", "total-warfare")?.units).toContain("vehicle");
+    expect(rowOffered({ id: "ammo-flare-lrm-is", onlyEditions: catalog.byId("ammo-flare-lrm-is")?.onlyEditions }, "total-warfare", "experimental")).toBe(false);
   });
 
   it("what the diff minus takes out is not offered", () => {

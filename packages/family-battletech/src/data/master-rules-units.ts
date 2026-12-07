@@ -116,6 +116,15 @@ export interface SuitEntry {
   uncarried?: readonly { what: string; page: number }[];
   /** Where the suit's rules are. */
   pages: readonly number[];
+  /** What a current-rules readout prints that the edition's own entry does not: Technical Readout: 3058 Upgrade for the four suits it prints for the current rules. Read only when the suit is copied out of the edition (rules/listed-copy.ts). */
+  current?: {
+    weightClass?: "light" | "medium" | "heavy" | "assault";
+    armorType?: string;
+    manipulators?: { la: string; ra: string };
+    rulesLevel?: "experimental";
+    /** Catalog rows the readout fits and the edition's entry does not name. */
+    mounts?: readonly string[];
+  };
 }
 
 export interface EditionUnits {
@@ -282,6 +291,8 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
       }),
       suit({
         id: "cavalier", name: "Cavalier", techBase: "inner-sphere", armor: 9, pages: [67, 150], options: STANDARD_IS_OPTIONS,
+        // TRO 3058 Upgrade p. 19: right arm Battle Claw, left arm none; medium class, 1 Ground and 3 Jump MP (the standard row the edition's own entry leaves to the book).
+        current: { manipulators: { la: "none", ra: "battle-claw" } },
         // Our reading of p. 67: the Cavalier is named as an example of the standard suit, and the book gives it a price and no rules or Battle Value of its own.
         notes: [{ text: "Played as the standard Inner Sphere suit (our reading of p. 67); the book prints no Battle Value for it.", page: 67 }],
       }),
@@ -314,6 +325,8 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
       }),
       suit({
         id: "gray-death-light-scout", name: "Gray Death Light Scout", techBase: "inner-sphere", uncarried: [{ what: "Attacks as unarmored infantry", page: 68 }, { what: "Communications and probe sensors", page: 69 }], armor: 4, move: { jump: 4 }, pages: [68, 69],
+        // TRO 3058 Upgrade p. 13: both arms Armored Gloves, an Active Probe and a Jump Booster (the booster carrying its fourth jump MP), 1 Ground and 4 Jump.
+        current: { manipulators: { la: "armored-glove", ra: "armored-glove" }, mounts: ["ba-active-probe-is", "ba-jump-booster-is"] },
         // The scout carries any standard infantry weapon and attacks as unarmored infantry, one attack with one damage figure from the troopers left (p. 68). The entry prints no damage per trooper, so the figure
         // is read from the Standard Infantry Damage Table of p. 62 by the weapon's column (the book's rule for the platoon weapons; our reading for the scout). The book prints one Battle Value for rifle and flamer and one for laser and SRM.
         options: [
@@ -335,6 +348,8 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
       }),
       suit({
         id: "infiltrator-stealth", name: "Infiltrator Stealth", techBase: "inner-sphere", uncarried: [{ what: "Grenade hits of 1D6 against infantry", page: 69 }], armor: 5, move: { ground: 2 }, antiMech: false, stealth: [null, 3, 6], pages: [69, 161],
+        // TRO 3058 Upgrade p. 15: left arm Basic Manipulator, right arm none, Prototype Stealth armor, 2 Ground MP (the Mk. I of the readout).
+        current: { manipulators: { la: "basic", ra: "none" }, armorType: "stealth-prototype", rulesLevel: "experimental" },
         options: [{ id: "standard", name: "Auto grenade launcher", weapons: [{ name: "Auto grenade launcher (played as a machine gun)", damage: "1 a hit", page: 69 }] }],
         notes: [
           { text: "2 MP, no jump. Stealth armor adds 3 to the to-hit number at medium range and 6 at long range; Beagle and Clan probes cannot find it.", page: 69 },
@@ -395,6 +410,8 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
       }),
       suit({
         id: "sloth", name: "Sloth", techBase: "inner-sphere", uncarried: [{ what: "Lasers or mines in a phase, not both", page: 71 }], armor: 5, move: { ground: 3 }, quad: true, antiMech: false, pages: [71],
+        // TRO 3058 Upgrade p. 35: Heavy class, 3 Ground MP, two Small Lasers and a Pop-Up Mine (an OS launcher of one mine).
+        current: { weightClass: "heavy", mounts: ["ba-pop-up-mine-is"] },
         options: [{ id: "standard", name: "Two small lasers and a magnetic mine launcher", weapons: [{ row: "small-laser-is", count: 2 }, { name: "Magnetic mine launcher (1 mine a trooper)", damage: "4 a mine", shots: 1, perTrooper: true, page: 71 }] }],
         notes: [
           { text: "Four-legged, 3 MP, no jump. Fires its lasers or its mines in a phase, not both. No leg or swarm attack and no riding an OmniMech.", page: 71 },

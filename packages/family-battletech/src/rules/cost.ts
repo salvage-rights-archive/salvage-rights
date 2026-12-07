@@ -34,7 +34,7 @@ import {
 import type { Price } from "../data/cost";
 import { editionAmmoPrice } from "../data/cost-master-rules";
 import type { AmmoPrice, EditionCost } from "../data/cost-master-rules";
-import { listedLevel, partListed, rowOffered, rulesetOf } from "../data/rulesets";
+import { apocryphalIn, listedLevel, partListed, rowOffered, rulesetOf } from "../data/rulesets";
 import { ONE_SHOT } from "../data/equipment/one-shot";
 import { ammoIdOf } from "./vehicle-shared";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -129,6 +129,9 @@ function levelThreeCite(row: EquipmentRow, editionId: string | undefined): BookP
 /** The price of a catalog row, for a record of the edition: the current price, or under an edition with its own cost tables (Master Rules, Revised) that book's. A row such
  * an edition does not offer, lists with no price, or prices as ammunition has none here: never the current price borrowed. */
 export function priceOf(row: EquipmentRow, editionId?: string): { price: Price; cite: BookPage; checked: Checked } | undefined {
+  // An item the edition dropped is priced by the book that lists it, cited there (plan 1998, task 5).
+  const apo = editionId === undefined ? undefined : apocryphalIn(editionId).get(row.id);
+  if (apo !== undefined) return priceOf(row, apo.from);
   const edition = editionLookup(editionId);
   if (!edition) return currentPriceOf(row, editionId);
   if (row.kind === "ammunition" || !editionListed(row, editionId, edition.cost.unpriced)) return undefined;
@@ -152,6 +155,9 @@ export function priceOf(row: EquipmentRow, editionId?: string): { price: Price; 
 /** The price of a catalog row of ammunition under an edition with its own cost tables: C-bills a ton, or a multiple of the standard round the book prints. Nothing under any
  * other edition (a current book prices no ammunition for a unit's cost, TechManual p. 282) and nothing for a row the edition does not offer or prints no price for. */
 export function ammoPriceOf(row: EquipmentRow, editionId: string | undefined): { price: AmmoPrice; cite: BookPage; checked: Checked } | undefined {
+  // An item the edition dropped is priced by the book that lists it, cited there (plan 1998, task 5).
+  const apo = editionId === undefined ? undefined : apocryphalIn(editionId).get(row.id);
+  if (apo !== undefined) return ammoPriceOf(row, apo.from);
   const edition = editionLookup(editionId);
   if (!edition || row.kind !== "ammunition" || !editionListed(row, editionId, edition.cost.unpriced)) return undefined;
   // A half-ton bin has the price of its ton.
@@ -187,7 +193,9 @@ export function ammoBinPrice(
 ): { cost: number; how: string; cite: BookPage; checked: Checked } | string {
   const found = ammoPriceOf(row, editionId);
   const edition = rulesetOf(editionId).rules;
-  if (found === undefined) return `${words.book ?? edition?.name ?? "the edition"} prints no price for it`;
+  // A round the book lists but its price list leaves out (the 1998 Clan FASCAM round) is cited to that list, which is where the reader sees the gap.
+  const pricePage = edition !== undefined && edition.cost.unpriced.includes(row.id) ? ` (p. ${String(edition.cost.pricePage)})` : "";
+  if (found === undefined) return `${words.book ?? edition?.name ?? "the edition"} prints no price for it${pricePage}`;
   const tons = binTons ?? row.tons;
   if (typeof tons !== "number") return "its weight could not be worked out";
   if ("perTon" in found.price) return { cost: found.price.perTon * tons, how: `${money(found.price.perTon)} x ${String(tons)} t`, cite: found.cite, checked: found.checked };
@@ -237,6 +245,9 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   // An edition with its own cost tables cites its book for every line: the Costs Table for the structural lines, the price list for the equipment.
   const ruleset = rulesetOf(record.editionId);
   const edition = ruleset.rules;
+  // An item the edition dropped is priced by the older book's tables (plan 1998, task 5): its sensor package takes that book's Sensors row.
+  const apoSource = [...apocryphalIn(record.editionId).values()].find((entry) => record.mounts.some((mount) => mount.equipmentId === entry.key));
+  const costEdition = edition ?? (apoSource === undefined ? undefined : rulesetOf(apoSource.from).rules);
   // A part or item the edition lists from a second book (Maximum Tech, Revised: Level Three) is cited to that book's cost table, which prints its price.
   const levelThree = (kind: string, key: string): BookPage | undefined => {
     const l3 = edition?.cost.levelThree;
@@ -274,9 +285,9 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   add(structural, "Life support", LIFE_SUPPORT_COST.cost, money(LIFE_SUPPORT_COST.cost), LIFE_SUPPORT_COST);
   if (tonsKnown) {
     // Under the edition with Level Three the variable-range and Multi-Trac II systems are sensor packages priced by the 'Mech's tonnage in place of the standard sensors (Maximum Tech p. 87).
-    const sensorPrices = edition?.cost.levelThree?.sensors ?? {};
+    const sensorPrices = costEdition?.cost.levelThree?.sensors ?? {};
     const sensorSystem = items.find(({ row }) => own(sensorPrices, stemOf(row.id)));
-    const sensorBook = edition?.cost.levelThree === undefined ? undefined : { book: edition.cost.levelThree.book, page: edition.cost.levelThree.pages.sensors ?? edition.cost.levelThree.pricePage };
+    const sensorBook = costEdition?.cost.levelThree === undefined ? undefined : { book: costEdition.cost.levelThree.book, page: costEdition.cost.levelThree.pages.sensors ?? costEdition.cost.levelThree.pricePage };
     if (sensorSystem !== undefined && sensorBook !== undefined) add(structural, "Sensors", (sensorPrices[stemOf(sensorSystem.row.id)] ?? 0) * tons, `${money(sensorPrices[stemOf(sensorSystem.row.id)] ?? 0)} x ${tons}`, { cite: sensorBook, checked: "page" }, sensorBook);
     else add(structural, "Sensors", SENSORS_COST.perTon * tons, `${money(SENSORS_COST.perTon)} x ${tons}`, SENSORS_COST);
     const tsm = tsmOf(record, items);
@@ -497,7 +508,16 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     }
     const found = priceOf(row, record.editionId);
     if (!found) {
-      skip(mount.name, edition ? `${edition.name} prints no price for it` : "the cost tables print no price for it", row.id);
+      // An item of an older edition the current book dropped names the older book, which is where its price would be (plan 1998, task 5).
+      const apo = apocryphalIn(record.editionId).get(row.id);
+      const book = apo === undefined ? undefined : (rulesetOf(apo.from).rules?.name ?? apo.listed.book);
+      // A row the edition's list holds but its price list leaves out (the 1998 book's Clan FASCAM round) is cited to that price list, which is where the reader sees the gap;
+      // a Level Three row its second book prints no price for, to that book's price list (the 1999 book's targeting computer, p. 87).
+      const three = rulesetOf(record.editionId).rules?.cost.levelThree;
+      const pricePage = three !== undefined && three.unpriced.includes(row.id)
+        ? ` (${three.book}, p. ${String(three.pricePage)})`
+        : edition !== undefined && edition.cost.unpriced.includes(row.id) ? ` (p. ${String(edition.cost.pricePage)})` : "";
+      skip(mount.name, edition ? `${edition.name} prints no price for it${pricePage}` : book === undefined ? "the cost tables print no price for it" : `${book} prints no price for it`, row.id);
       continue;
     }
     if (typeof found.price === "number") add(equipment, mount.name, found.price, money(found.price), found);

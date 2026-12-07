@@ -5,6 +5,10 @@
 //
 // Weapon and equipment rows are [key, item BV, ammunition BV a ton, single-shot BV]. A key is a catalog id without its tech base ending
 // (`-is`, `-clan`) where the Inner Sphere and Clan tables print the same figures, and the full id where they differ.
+//
+// An older edition declared against this one reads its own book's figures (plan 1998, task 10): `bv1Book` gives its title, its pages through the lineage's page map, and the TAG ids its note A
+// prints, and `bv1Entry`/`bv1AmmoEntry` print no figure for an item that edition's book dropped, however high the level that offers it again.
+import { bookPage, rulesetOf } from "./rulesets";
 
 export const BV1_BOOK = "BattleTech Master Rules, Revised Edition";
 /** The pages of the system: the method pp. 152-154, the tables pp. 156-158, the skill multipliers p. 158, the worked example p. 159. */
@@ -114,6 +118,26 @@ export const TAG_ARROW = {
   arrowStem: "arrow-iv",
   homingAmmoStem: "ammo-arrow-iv-homing",
 };
+/** The book a BV1 figure is cited from: this one, or, for an edition declared against it, that edition's book, its pages mapped down the lineage and the TAG ids its note A prints. */
+export interface Bv1Book {
+  book: string;
+  /** The page of this book that prints a base page (a Revised page), or undefined where it prints nothing there. */
+  page: (basePage: number, key?: string) => number | undefined;
+  /** The ids that stand with Arrow IV and homing missiles for the 200 (note A): the C3 master is an Inner Sphere stand-in here, and the 1998 note A does not print it. */
+  tagIds: readonly string[];
+}
+/** The BV1 book an edition reads: Revised's own figures and pages, or those of the older book it is declared against. */
+export function bv1Book(editionId: string | undefined): Bv1Book {
+  const derived = editionId === undefined ? undefined : rulesetOf(editionId);
+  if (derived === undefined || derived.base === undefined) return { book: BV1_BOOK, page: (basePage) => basePage, tagIds: TAG_ARROW.tagIds };
+  const minus = new Set(derived.bv1?.tagMinus ?? []);
+  return {
+    book: derived.rules?.book ?? BV1_BOOK,
+    page: (basePage, key) => bookPage(derived.edition ?? editionId, basePage, key),
+    tagIds: TAG_ARROW.tagIds.filter((id) => !minus.has(id)),
+  };
+}
+
 /** Items the tables give no BV of their own, though the defensive rules use them (note C, p. 157-158). */
 export const NO_BV_OF_THEIR_OWN = { page: 157, stems: ["case", "masc", "tsm"] };
 /** Equipment the book counts as defensive (p. 152): anti-missile systems with their ammunition, anti-personnel pods and ECM suites. Everything else is offensive. */
@@ -339,6 +363,10 @@ export const BV1_LEVEL_THREE_ROWS: readonly Bv1Row[] = [
   ["streak-lrm-5-clan", 87, 11, 17], ["streak-lrm-10-clan", 173, 22, 35], ["streak-lrm-15-clan", 260, 32, 52], ["streak-lrm-20-clan", 346, 43, 69], ["angel-ecm-clan", 100],
 ];
 
+/** The Level Three book as the edition names it: Maximum Tech (1999) under the 1998 edition, Maximum Tech, Revised otherwise. Its pages are the
+ * ones declared above (`BV1_LEVEL_THREE.pages`): the audit found the 1999 printing numbers them alike. */
+export const bv1LevelThreeBook = (editionId: string | undefined): string => rulesetOf(editionId).rules?.levelThree?.book ?? BV1_LEVEL_THREE.book;
+
 /** A catalog row's table entry. */
 export interface Bv1Entry {
   bv: number;
@@ -353,9 +381,18 @@ for (const group of BV1_ROWS) for (const [key, bv, ammoBv, oneShotBv] of group.r
 // Maximum Tech's rows (p. 90) join them by full id; their page is that book's, not the Master Rules book's.
 for (const [key, bv, ammoBv, oneShotBv] of BV1_LEVEL_THREE_ROWS) BY_KEY.set(key, { bv, ammoBv, oneShotBv, pages: [BV1_LEVEL_THREE.pages.rows] });
 
+/** Whether an edition's book prints a row of the weapon and equipment tables: every row under this book, and under an edition declared against it only what its own book lists, so an
+ * item it dropped has no figure even where a higher level offers it again. */
+function printedIn(id: string, editionId: string | undefined): boolean {
+  if (editionId === undefined) return true;
+  const ruleset = rulesetOf(editionId);
+  const listed = ruleset.equipment;
+  return ruleset.base === undefined || listed === undefined || listed.has(id) || listed.has(stemOf(id));
+}
+
 /** The table entry of a weapon or equipment row: its full id, else the id without its tech base ending; a single-shot row ("lrm-5-os-is") is its launcher's entry. */
-export function bv1Entry(id: string): Bv1Entry | undefined {
-  return BY_KEY.get(id) ?? BY_KEY.get(stemOf(id));
+export function bv1Entry(id: string, editionId?: string): Bv1Entry | undefined {
+  return printedIn(id, editionId) ? (BY_KEY.get(id) ?? BY_KEY.get(stemOf(id))) : undefined;
 }
 /** The launcher a single-shot row is the one-shot form of ("lrm-5-os-is" is "lrm-5-is"), or undefined for any other row. */
 export const launcherOfOneShot = (id: string): string | undefined => (/-os-(is|clan)$/.test(id) ? id.replace("-os-", "-") : undefined);
@@ -383,7 +420,8 @@ const AMMO_OF_THE_SAME_WEAPON: Record<string, string> = { "ammo-arrow-iv-homing"
  * what the ammunition of the launcher it feeds is, which only the record knows (rules/bv1.ts). */
 export const ARTEMIS_AMMO = { stem: "ammo-artemis-capable", page: 131, /** Maximum Tech p. 75: the Artemis V follows the Artemis IV rules, so its rounds count as the Artemis-capable round does. */ levelThreeStems: ["ammo-artemis-v-capable"] as readonly string[] };
 /** The ammunition entry of a catalog ammunition row, or undefined when the tables print no figure for it. */
-export function bv1AmmoEntry(id: string): Bv1AmmoEntry | undefined {
+export function bv1AmmoEntry(id: string, editionId?: string): Bv1AmmoEntry | undefined {
+  if (!printedIn(id, editionId)) return undefined;
   const base = /-(is|clan)$/.exec(id)?.[0] ?? "";
   const named = stemOf(id).replace(/-(half|cluster)$/, "");
   const stem = AMMO_OF_THE_SAME_WEAPON[named] ?? named;

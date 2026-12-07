@@ -8,6 +8,7 @@ import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 import { MAXIMUM_TECH_REVISED_ROWS } from "../data/equipment/maximum-tech";
 import { bipedRecord, mount } from "./fixtures";
+import { apocryphalIn } from "../data/rulesets";
 import { levelItems, lowestLevelFor } from "./levels";
 
 let catalog: Catalog;
@@ -15,7 +16,8 @@ beforeAll(async () => {
   catalog = await loadCatalog();
 });
 // The rows the catalog held when the checksums were taken: the rows Maximum Tech adds for Master Rules, Revised alone are new, and a test of their own holds them (master-rules-large-engines.test.ts).
-const baseline = () => catalog.all().filter((r) => !MAXIMUM_TECH_REVISED_ROWS.some((group) => group.items.some((item) => item.id === r.id)));
+// An edition's apocryphal rows (an older book's items it dropped, plan 1998 task 5) are pinned in that task's own test and left out here.
+const baseline = (edition?: string) => catalog.all().filter((r) => !MAXIMUM_TECH_REVISED_ROWS.some((group) => group.items.some((item) => item.id === r.id)) && (edition === undefined || !apocryphalIn(edition).has(r.id)));
 const hash = (lines: string[]) => createHash("sha256").update(lines.join("\n")).digest("hex").slice(0, 16);
 
 const LEVELS = ["introductory", "standard", "advanced", "experimental", "licensed-noncanon", "fan-made", "unlimited"] as const;
@@ -27,8 +29,8 @@ const OFFERED: Record<string, { below: Offer; unlimited: Offer }> = {
   gothic: { below: [40, "482b97a0fa19b535", 31, "e4886b0e8d762ed5"], unlimited: [521, "ce827bba8f32c065", 634, "eae9fa8d3eea56fa"] },
 };
 const ITEMS: Record<string, [number, string, number, string]> = {
-  "total-warfare": [1610, "ef9f367e91835195", 6440, "f44ac4ae080d89a5"],
-  "bcr-tm": [1610, "ef9f367e91835195", 6440, "f44ac4ae080d89a5"],
+  "total-warfare": [1603, "4b89f375c4c4f970", 6412, "8f66349637a94720"],
+  "bcr-tm": [1603, "4b89f375c4c4f970", 6412, "8f66349637a94720"],
   gothic: [1610, "9fb325c25cf79f4d", 6440, "5166dc052f21f547"],
 };
 
@@ -56,7 +58,7 @@ describe("the current editions and Gothic, as they were before Master Rules, Rev
     it(`${edition}: the rows offered at every level and tech base`, () => {
       for (const level of LEVELS) {
         for (const [i, techBase] of (["inner-sphere", "clan"] as const).entries()) {
-          const ids = catalog.offered(edition, { techBase, year: null, level }).map((r) => r.id).sort();
+          const ids = catalog.offered(edition, { techBase, year: null, level }).map((r) => r.id).filter((id) => !apocryphalIn(edition).has(id)).sort();
           const want = OFFERED[edition]![level === "unlimited" ? "unlimited" : "below"];
           expect([level, techBase, ids.length, hash(ids)]).toEqual([level, techBase, want[i * 2], want[i * 2 + 1]]);
         }
@@ -65,7 +67,7 @@ describe("the current editions and Gothic, as they were before Master Rules, Rev
     it(`${edition}: the level items, lowest level and availability of a 'Mech mounting each row`, () => {
       const items: string[] = [];
       const lowest: string[] = [];
-      for (const row of baseline()) {
+      for (const row of baseline(edition)) {
         const record = bipedRecord({ editionId: edition, techBase: row.techBase, year: null, rulesLevel: "unlimited", mounts: [mount("m", row.id, "RT", 0)] });
         items.push(`${row.id} ${levelItems(record, catalog).map((i) => `${i.what}:${i.name}:${i.level}`).join(",")}`);
         lowest.push(`${row.id} ${lowestLevelFor(record, catalog)}`);

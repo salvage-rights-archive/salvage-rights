@@ -10,6 +10,7 @@ import type { Finding } from "../../rules/checks";
 import { BASE, applyEditToDoc, isChassis, omniLinkOf, omniMarkRefused, primaryOf } from "../../rules/omni-core";
 import { checkVehicle } from "../../rules/vehicle/checks";
 import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
+import { bv1BesideVehicle } from "../../rules/bv-both";
 import { vehicleCost } from "../../rules/vehicle/cost";
 import { vehicleChassisFindings, vehicleOmni, vehiclePodSpace, vehiclePodSpaceText } from "../../rules/vehicle/omni";
 import type { VehicleChassis } from "../../rules/vehicle/omni";
@@ -391,6 +392,8 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
 /** Battle Value and cost, with the steps. The base of an OmniVehicle (`chassis`) is not a unit and has no Battle Value: its pod space is said where the Battle Value would be, and its cost. */
 function FiguresPanel({ record, catalog, chassis }: { record: VehicleRecord; catalog: Catalog; chassis?: VehicleChassis | undefined }) {
   const bv = useMemo(() => (chassis ? undefined : vehicleBattleValue(record, catalog)), [record, catalog, chassis]);
+  // A vehicle carrying an older edition's item shows that edition's BV1 beside the BV2 (plan 1998, task 5).
+  const beside = useMemo(() => (chassis ? undefined : bv1BesideVehicle(record, catalog)), [record, catalog, chassis]);
   const cost = useMemo(() => vehicleCost(record, catalog), [record, catalog]);
   const space = useMemo(() => (chassis ? vehiclePodSpace(chassis, catalog) : undefined), [chassis, catalog]);
   const [open, setOpen] = useState(false);
@@ -403,6 +406,8 @@ function FiguresPanel({ record, catalog, chassis }: { record: VehicleRecord; cat
         {space !== undefined ? <strong>{vehiclePodSpaceText(space)}</strong> : <strong>{`${bvLabel(record.editionId, "vehicle")} ${(bv?.total ?? 0).toLocaleString("en-US")}`}</strong>}
         {`${space !== undefined ? ". Cost of the base " : ", "}${cost.total.toLocaleString("en-US")} C-bills`}
       </p>
+      {beside !== undefined && <p className="bt-hint" data-testid="vehicle-bv1-beside">{`BV1 ${beside.atLeast ? "at least " : ""}${beside.total.toLocaleString("en-US")} (${beside.book})`}</p>}
+      {(bv?.derivedItems ?? []).length > 0 && <p className="bt-hint" data-testid="vehicle-bv-derived">{`Valued as: ${(bv?.derivedItems ?? []).join(", ")}.`}</p>}
       {space !== undefined && <p className="bt-hint">{`The base has no ${bvLabel(record.editionId, "vehicle")}: it is not a legal unit until a configuration fills its pods (${book === undefined ? "TechManual p. 95" : pageOf(book, book.omniPage)}).`}</p>}
       {figureNotes(bv, cost, bvLabel(record.editionId, "vehicle"), book !== undefined).map((note) => (
         <p key={note} className="bt-hint">{note}</p>

@@ -25,7 +25,7 @@ import {
   SUPERHEAVY,
 } from "../data/chassis";
 import type { ArmorType, ConfigurationRow, IndustrialRules, MechType, MechTypeRow, PrimitiveRules, RulesLevel, StructureRow, SuperheavyRules } from "../data/chassis";
-import { rulesetOf } from "../data/rulesets";
+import { levelThreeFor, rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import type { OmniLinkCore } from "./omni-core";
 
@@ -392,7 +392,9 @@ export function bodyOf(name: string): string {
 
 /** The arm actuator settings that count: a body without arms (a quad) has none, whatever a saved record still holds. An unknown body
  * keeps what it has. */
-export function armsOf(record: Pick<MechRecord, "configuration" | "arms">): MechRecord["arms"] {
+export function armsOf(record: Pick<MechRecord, "configuration" | "arms"> & { levelThree?: MechRecord["levelThree"] }): MechRecord["arms"] {
+  // An armless 'Mech has no arm actuators to set (Maximum Tech p. 62).
+  if (record.levelThree?.armless === true) return undefined;
   const config = configurationOf(record.configuration);
   return config && !("LA" in config.size) ? undefined : record.arms;
 }
@@ -574,7 +576,9 @@ export function layout(record: MechRecord, factsOf: FactsOf): Layout {
   const config = configurationOf(record.configuration);
   if (!config) return { supported: false, locations: [], slots: {}, unplaced: [], conflicts: [], overflow: [], partSlots };
 
-  const locations = Object.keys(config.size) as LocationCode[];
+  // An armless 'Mech has no arm locations: it has no slots there, and an item placed there is left unplaced (Maximum Tech p. 62).
+  const armless = record.levelThree?.armless === true;
+  const locations = (Object.keys(config.size) as LocationCode[]).filter((loc) => !(armless && (loc === "LA" || loc === "RA")));
   const labels = fixedLabels(record, config);
   const slots: Partial<Record<LocationCode, SlotCell[]>> = {};
   for (const loc of locations) {
@@ -637,7 +641,7 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
   const { chassis } = record;
   const lines: WeightLine[] = [];
 
-  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration, record.levelThree?.utility === true ? rulesetOf(record.editionId).rules?.levelThree?.options.utility.structureShare : undefined, record.levelThree?.fractional === true) });
+  lines.push({ label: "Structure", tons: record.frankenmech ? frankenStructureTons(record) : structureTons(chassis.structure, record.tons, record.configuration, record.levelThree?.utility === true ? levelThreeFor(rulesetOf(record.editionId), record.rulesLevel)?.options.utility.structureShare : undefined, record.levelThree?.fractional === true) });
   const conversion = conversionTons(record);
   if (conversion !== null) lines.push({ label: "Conversion equipment", tons: conversion });
   lines.push({ label: "Engine", tons: engineTons(chassis.engine.type, engineRatingOf(record), record.levelThree?.fractional === true) });
@@ -684,7 +688,7 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
     lines.push({ label: "Power amplifiers", tons: ceilHalf(energyTons * amplifier.share) });
   }
   // A low-tech internal combustion 'Mech carries a ton of power amplifiers for each 10 tons of energy weapons, or part of 10 (Maximum Tech p. 64).
-  if (own(ENGINE_TYPES.types, chassis.engine.type)?.iceMech === true && energyTons > 0) lines.push({ label: "Power amplifiers", tons: Math.ceil(energyTons / (rulesetOf(record.editionId).rules?.levelThree?.options.ice.amplifierEvery ?? 10)) });
+  if (own(ENGINE_TYPES.types, chassis.engine.type)?.iceMech === true && energyTons > 0) lines.push({ label: "Power amplifiers", tons: Math.ceil(energyTons / (levelThreeFor(rulesetOf(record.editionId), record.rulesLevel)?.options.ice.amplifierEvery ?? 10)) });
   // Armored components of the engine and the cockpit (Maximum Tech p. 62): half a ton for each slot, the cockpit a ton.
   const armored = armoredParts(record);
   if (armored.engine) lines.push({ label: "Armored engine", tons: armored.engine.slots * 0.5 });

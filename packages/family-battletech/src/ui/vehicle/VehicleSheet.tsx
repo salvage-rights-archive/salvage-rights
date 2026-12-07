@@ -10,6 +10,7 @@ import type { Catalog } from "../../rules/catalog";
 import { chosenMunition, nameWithMunition } from "../../rules/munitions";
 import { officialLabel } from "../../rules/official";
 import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
+import { bv1BesideVehicle } from "../../rules/bv-both";
 import { vehicleOfficialState } from "../../rules/vehicle/checks";
 import { vehicleCost } from "../../rules/vehicle/cost";
 import { omniLinkOf } from "../../rules/omni-core";
@@ -133,7 +134,10 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
   const onBase = link?.isBase === true;
   // The base is not a unit and has no Battle Value: where it would go the sheet says what the base leaves for pods, the body and the turret apart (TechManual p. 109).
   const space = onBase ? spaceOfBase(record, catalog) : undefined;
-  const bvRow: [string, string] = space === undefined ? [bvLabel(record.editionId, "vehicle"), bv.total.toLocaleString("en-US")] : ["Pod space", `${String(space.tons)} tons${space.turretTons === undefined ? "" : ` (turret ${String(space.turretTons)} tons)`}, ${String(space.items)} items`];
+  const derived = (bv.derivedItems ?? []).join(", ");
+  const bvRow: [string, string] = space === undefined ? [bvLabel(record.editionId, "vehicle"), `${bv.total.toLocaleString("en-US")}${derived === "" ? "" : ` (derived: ${derived})`}`] : ["Pod space", `${String(space.tons)} tons${space.turretTons === undefined ? "" : ` (turret ${String(space.turretTons)} tons)`}, ${String(space.items)} items`];
+  // A vehicle carrying an older edition's item prints that edition's BV1 beside the BV2 (plan 1998, task 5).
+  const beside = space === undefined ? bv1BesideVehicle(record, catalog) : undefined;
   const data: [string, string][] = [
     ["Type", `${motive?.label ?? record.motive}${record.turret ? ", with a turret" : ""}${levelThreeTypeText(record)}`],
     ["Tonnage", `${String(record.tons)} tons`],
@@ -150,6 +154,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
     ["Crew", String(crewOf(record))],
     ["Weight used", `${String(tally.total)} of ${String(record.tons)} tons`],
     bvRow,
+    ...(beside === undefined ? [] : [["BV1", `${beside.atLeast ? "at least " : ""}${beside.total.toLocaleString("en-US")} (${beside.book})`] as [string, string]]),
     ["Cost", `${cost.total.toLocaleString("en-US")} C-bills`],
   ];
   // The data frame holds fourteen rows at 50 units; one more (the edition's level) takes them closer.

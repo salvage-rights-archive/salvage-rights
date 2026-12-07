@@ -1,7 +1,7 @@
 // Infantry and battle armor under an edition whose book offers fixed entries instead of construction (BattleTech Master Rules, Revised Edition, printed pp. 61-73, 150, 155): which entry a record
 // names, what an entry deals, costs and is worth, and the check of the choice. The records keep their one shape; they carry the choice in `listed` and every reader here, the screens, the sheets,
 // the cost and the Battle Value read the entry, never the construction fields (which are filled only when the unit is copied to an edition that builds: rules/copy-edition.ts).
-import { BV1_LEVEL_THREE, BV1_UNITS, SKILL_MULTIPLIER, TAG_ARROW } from "../data/bv1";
+import { BV1_LEVEL_THREE, BV1_UNITS, bv1Book, bv1LevelThreeBook, SKILL_MULTIPLIER, TAG_ARROW } from "../data/bv1";
 import { bv1Entry } from "../data/bv1";
 import type { EditionCost } from "../data/cost-master-rules";
 import { listedLevel, listedUnits, reachesListed, rulesetOf } from "../data/rulesets";
@@ -217,29 +217,35 @@ export function listedSuitCost(record: BaRecord, units: EditionUnits, cost: Edit
 }
 
 const skillOf = (gunnery: number): number => skillMultiplier1({ gunnery, piloting: BV1_UNITS.skillColumn });
-const bvCites = (book: string): { book: string; page: number }[] => [{ book, page: BV1_UNITS.page }, { book, page: 158 }];
+/** The pages a listed unit's Battle Value is printed on, in the edition's own book: the Infantry Battle Values table and the skill multipliers table (plan 1998, task 10). */
+const bvCites = (editionId: string | undefined): { book: string; page: number }[] => {
+  const cited = bv1Book(editionId);
+  const at = (basePage: number) => ({ book: cited.book, page: cited.page(basePage) ?? basePage });
+  return [at(BV1_UNITS.page), at(SKILL_MULTIPLIER.page)];
+};
 
 /** A platoon's Battle Value 1: the printed figure for its type and training (Maximum Tech's table for a Level Three type), with the special equipment's additions (p. 93: added to the platoon's figure before the skill), times the
  * skill multiplier at the record's Gunnery (the Piloting column is 5 for infantry, p. 158), rounded once. */
 export function listedInfantryBv1(record: InfantryRecord, units: EditionUnits): ListedBv {
   const ruleset = rulesetOf(record.editionId);
-  const book = ruleset.rules?.book ?? "";
   const entry = record.listed === undefined ? undefined : platoonEntriesOf(units).find((e) => e.id === record.listed?.entry);
   const isLevelThree = entry !== undefined && !units.platoons.entries.includes(entry);
   const row = entry === undefined ? undefined : isLevelThree ? BV1_LEVEL_THREE.units.platoons[entry.id] : BV1_UNITS.platoons[entry.id];
   const base = row === undefined ? undefined : record.antiMech ? row.antiMech : row.bv;
   const troopers = entry === undefined ? 0 : entry.troopers[record.techBase];
   const skill = skillOf(record.skills.gunnery);
-  // Our reading of p. 156: the book scales only a battle armor Point or squad to the troopers present (its example is a Clan Point), so the 25-man Clan platoon of p. 61 is valued at the printed figure, unscaled.
-  const notes = record.techBase === "clan" && base !== undefined ? ["A Clan platoon of 25 is valued at the printed figure, unscaled (our reading of p. 156, which scales only a battle armor Point or squad)."] : [];
-  const cites = isLevelThree || (record.listed?.options?.length ?? 0) > 0 ? [...bvCites(book), { book: BV1_LEVEL_THREE.book, page: BV1_LEVEL_THREE.units.page }] : bvCites(book);
+  // Our reading of p. 156 (the 1998 book's p. 143): the book scales only a battle armor Point or squad to the troopers present (its example is a Clan Point),
+  // so the 25-man Clan platoon of p. 61 is valued at the printed figure, unscaled. The page is the edition's own.
+  const scalePage = bv1Book(record.editionId).page(BV1_UNITS.scalePage) ?? BV1_UNITS.scalePage;
+  const notes = record.techBase === "clan" && base !== undefined ? [`A Clan platoon of 25 is valued at the printed figure, unscaled (our reading of p. ${String(scalePage)}, which scales only a battle armor Point or squad).`] : [];
+  const cites = isLevelThree || (record.listed?.options?.length ?? 0) > 0 ? [...bvCites(record.editionId), { book: bv1LevelThreeBook(record.editionId), page: BV1_LEVEL_THREE.units.page }] : bvCites(record.editionId);
   const unvalued = entry !== undefined && base === undefined && record.antiMech && row !== undefined ? `the book prints no anti-'Mech trained figure for the ${platoonName(entry)}` : undefined;
   if (base === undefined) return { bv: undefined, base, troopers, standard: troopers, skill, cites, notes, ...(unvalued === undefined ? {} : { unvalued }) };
   // The special equipment (Maximum Tech p. 93): +1 each for camo suits, ECM suits, Narc launchers (a launcher), paratroops, submersible units and TAG, +14 for heavy armor, and a field gun's weapon at its own figure.
   const additions: { label: string; points: number }[] = [];
   for (const o of carriedOf(record, units, entry?.motive ?? "foot")) {
     if (o.bv === "field-gun") {
-      const gun = record.fieldGun.weapon === null ? undefined : bv1Entry(record.fieldGun.weapon);
+      const gun = record.fieldGun.weapon === null ? undefined : bv1Entry(record.fieldGun.weapon, record.editionId);
       // The table prints a dash for field guns in the anti-'Mech trained column (p. 93): nothing is added there (our reading; the book bars nothing, p. 38).
       if (record.antiMech && record.fieldGun.count > 0) notes.push("Field guns add nothing to a platoon trained against 'Mechs: the table prints a dash in that column (our reading of p. 93).");
       else if (gun !== undefined && record.fieldGun.count > 0) additions.push({ label: `Field guns: ${String(record.fieldGun.count)} at ${String(gun.bv)}, no ammunition`, points: gun.bv * record.fieldGun.count });
@@ -258,10 +264,9 @@ export function listedInfantryBv1(record: InfantryRecord, units: EditionUnits): 
 
 /** A suit unit's Battle Value 1: the printed figure for its suit and weapon set, scaled in proportion to the troopers present (p. 156), times the skill multiplier, rounded once (p. 152). */
 export function listedSuitBv1(record: BaRecord, units: EditionUnits): ListedBv {
-  const book = rulesetOf(record.editionId).rules?.book ?? "";
   const suit = record.listed === undefined ? undefined : units.suits.entries.find((e) => e.id === record.listed?.entry);
   const skill = skillOf(record.skills.gunnery);
-  const empty = { bv: undefined, base: undefined, troopers: record.troopers, standard: suit?.troopers ?? 0, skill, cites: bvCites(book), notes: [] as string[] };
+  const empty = { bv: undefined, base: undefined, troopers: record.troopers, standard: suit?.troopers ?? 0, skill, cites: bvCites(record.editionId), notes: [] as string[] };
   if (suit === undefined) return empty;
   const option = suit.options.find((o) => o.id === record.listed?.option) ?? (suit.options.length === 1 ? suit.options[0] : undefined);
   if (option === undefined) return { ...empty, unvalued: `choose a weapon set for the ${suit.name}` };
@@ -270,11 +275,19 @@ export function listedSuitBv1(record: BaRecord, units: EditionUnits): ListedBv {
   if (row?.bv === undefined) return { ...empty, unvalued: `the book prints no Battle Value for the ${suit.name}` };
   // Note A of pp. 157 and 158 adds 200 to the final Battle Value of any battlefield unit with a TAG whose fighting group has an Arrow IV with homing missiles. It depends on the rest of the force, which a record does not
   // hold, so it is a note, as for a ProtoMech, and not part of the figure. The pages do not leave battle armor out: our reading is that a suit with a TAG counts.
-  const notes = option.tag === true ? [`Carries a TAG: ${String(TAG_ARROW.points)} is added to its final Battle Value when it or its fighting group has an Arrow IV with homing missiles (our reading of pp. ${String(TAG_ARROW.page)} and ${String(TAG_ARROW.lightTagPage)}, which do not leave battle armor out). The figure above does not include it.`] : [];
+  const tagBook = bv1Book(record.editionId);
+  const notes = option.tag === true ? [`Carries a TAG: ${String(TAG_ARROW.points)} is added to its final Battle Value when it or its fighting group has an Arrow IV with homing missiles (our reading of pp. ${String(tagBook.page(TAG_ARROW.page) ?? TAG_ARROW.page)} and ${String(tagBook.page(TAG_ARROW.lightTagPage) ?? TAG_ARROW.lightTagPage)}, which do not leave battle armor out). The figure above does not include it.`] : [];
   // Submersible battle armor adds 1, with the infantry equipment's figures (Maximum Tech p. 93): our reading is that it is added to the figure scaled to the troopers present, before the skill multiplier.
   const wet = carriedOf(record, units, "suit").reduce((sum, o) => sum + (typeof o.bv === "object" && "plus" in o.bv ? o.bv.plus : 0), 0);
   const additions = wet > 0 ? [{ label: "Submersible", points: wet }] : undefined;
-  return { ...empty, bv: roundHalfUp(((row.bv / suit.troopers) * record.troopers + wet) * skill), base: row.bv, notes, ...(additions === undefined ? {} : { additions }), ...(wet > 0 ? { cites: [...empty.cites, { book: BV1_LEVEL_THREE.book, page: BV1_LEVEL_THREE.units.page }] } : {}) };
+  return {
+    ...empty,
+    bv: roundHalfUp(((row.bv / suit.troopers) * record.troopers + wet) * skill),
+    base: row.bv,
+    notes,
+    ...(additions === undefined ? {} : { additions }),
+    ...(wet > 0 ? { cites: [...empty.cites, { book: bv1LevelThreeBook(record.editionId), page: BV1_LEVEL_THREE.units.page }] } : {}),
+  };
 }
 
 /** The check of a listed unit's choices: an entry the edition lists, and for a suit its tech base, its troopers and its weapon set; for a unit at Level Three, the types and special equipment of Maximum Tech and the level that
@@ -375,7 +388,10 @@ function fieldGunFindings(record: InfantryRecord, entry: PlatoonEntry, catalog: 
 export function listedPages(ruleset: Ruleset): { cost: number; bv: number; bvScale: number; suitsFrom: number; suitsTo: number; antiMech: readonly number[] } | undefined {
   const units = listedUnits(ruleset);
   if (!units) return undefined;
-  return { cost: ruleset.rules?.cost.units?.page ?? 0, bv: BV1_UNITS.page, bvScale: BV1_UNITS.scalePage, suitsFrom: units.suits.tablesPage, suitsTo: units.suits.lastPage, antiMech: units.antiMech.pages };
+  // The Battle Value pages as the edition's own book prints them, as `bvCites` reads them: the 1998 book's Infantry Battle Values is p. 142.
+  const book = bv1Book(ruleset.edition);
+  const at = (basePage: number) => book.page(basePage) ?? basePage;
+  return { cost: ruleset.rules?.cost.units?.page ?? 0, bv: at(BV1_UNITS.page), bvScale: at(BV1_UNITS.scalePage), suitsFrom: units.suits.tablesPage, suitsTo: units.suits.lastPage, antiMech: units.antiMech.pages };
 }
 
 const WEAPON_WORDS: Record<PlatoonWeapon | "lrm", string> = { rifle: "rifles", "machine-gun": "machine guns", flamer: "flamers", laser: "portable lasers", srm: "SRMs", lrm: "LRMs" };

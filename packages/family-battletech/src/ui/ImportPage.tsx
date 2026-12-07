@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router";
 import { editionName } from "../data/editions";
 import { asksLevels, rulesetOf } from "../data/rulesets";
 import { loadCatalog } from "../rules/catalog";
-import { fitToEdition, importEdition } from "../rules/copy-edition";
+import { fitToEdition, importEdition, importLacks, lackNotes } from "../rules/copy-edition";
 import { DEFAULT_LEVEL, levelRow } from "../rules/levels";
 import { UNIT_TYPE_OF, fromMordel, importOmniSet, importOmniSingle, omniFacts, parseMordelRef } from "../rules/mordel";
 import type { OmniImport } from "../rules/mordel";
@@ -252,8 +252,9 @@ export default function ImportPage({ makeClient = defaultMakeClient }: ImportPag
         }
         const record = fitToEdition(result.record);
         if (!(await attempt(STORAGE_WRITE_FAILED, () => storage.save(record)))) return;
+        // Third, what the edition the unit lands in lacks of it, as a copy says it (plan 1998, task 13).
         void navigate(`/battletech/classic/editor?id=${encodeURIComponent(result.record.id)}`, {
-          state: { notes: [...(asksLevels(rulesetOf(record.editionId)) ? [`Rules level set to ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, rulesetOf(record.editionId)).label}, the lowest level that accepts everything this design uses.`] : []), ...result.notes] },
+          state: { notes: [...(asksLevels(rulesetOf(record.editionId)) ? [`Rules level set to ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, rulesetOf(record.editionId)).label}, the lowest level that accepts everything this design uses.`] : []), ...lackNotes(record.editionId, importLacks(record, catalog)), ...result.notes] },
         });
       } catch {
         setStatus("");
