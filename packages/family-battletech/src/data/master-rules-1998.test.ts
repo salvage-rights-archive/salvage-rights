@@ -110,6 +110,8 @@ describe("the 1998 edition as Revised with differences", () => {
     // The three FASA errata emptied Revised's walk: the Long Tom in the split list (p. 114), "and smoke" (p. 130), and the
     // infantry LRM rows (p. 142).
     expect(apocryphalIn("master-rules-revised").size).toBe(0);
+    // The 10- and 15-ton weights the Fourth Edition builds are the 1998 book's own already, from Maximum Tech's very light 'Mechs (its
+    // Level Three option, p. 64), so the walk adds nothing here; plan fourth-edition task 7 tests the level they are offered at.
     expect(apocryphalIn(EDITION).size).toBe(0);
     expect(apocryphalIn("total-warfare").size).toBe(28);
   });
