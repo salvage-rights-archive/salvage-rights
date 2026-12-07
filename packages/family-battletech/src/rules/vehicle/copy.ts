@@ -94,6 +94,9 @@ export function vehicleLacks(record: VehicleRecord, targetEditionId: string, cat
 }
 
 /** The lowest level of the target's ladder that takes everything the vehicle carries: its motive type, engine, armor and items. The last level where none does. */
+export function vehicleLowestLevel(record: VehicleRecord, catalog: Catalog): RulesLevel {
+  return lowestLevelFor(record, catalog);
+}
 function lowestLevelFor(record: VehicleRecord, catalog: Catalog): RulesLevel {
   const ladder = rulesetOf(record.editionId).levels;
   const motive = motiveOf(record.motive);
