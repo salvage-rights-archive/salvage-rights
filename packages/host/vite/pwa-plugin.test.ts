@@ -42,6 +42,35 @@ describe("serviceWorkerSource", () => {
   });
 });
 
+describe("the worker's fetch handler", () => {
+  it("answers a load the network fails with a network error, never a rejection", async () => {
+    // A page that navigates away cancels its own loads; Firefox reports the rejected handler as the worker's error, so the promise
+    // handed to respondWith must resolve to a network error instead.
+    type FetchEvent = { request: { method: string; url: string; mode: string }; respondWith: (answer: Promise<Response>) => void };
+    const listeners = new Map<string, (event: FetchEvent) => void>();
+    const worker = {
+      addEventListener: (type: string, listener: (event: FetchEvent) => void) => listeners.set(type, listener),
+      location: { origin: "https://example.test" },
+      clients: { claim: () => Promise.resolve() },
+      skipWaiting: () => Promise.resolve(),
+    };
+    const caches = { open: () => Promise.resolve({ match: () => Promise.resolve(undefined) }) };
+    const failedNetwork = () => Promise.reject(new TypeError("NetworkError when attempting to fetch resource."));
+    // The names the worker global gives a service worker are passed in, so the test stands in for them.
+    const build = new Function("self", "caches", "fetch", "Response", serviceWorkerSource("abc123", "/salvage-rights/", []));
+    build(worker, caches, failedNetwork, Response);
+    let answer: Promise<Response> | undefined;
+    listeners.get("fetch")?.({
+      request: { method: "GET", url: "https://example.test/salvage-rights/assets/x.png", mode: "no-cors" },
+      respondWith: (promise) => {
+        answer = promise;
+      },
+    });
+    expect(answer).toBeDefined();
+    expect((await answer)?.type).toBe("error");
+  });
+});
+
 describe("manifestJson", () => {
   it("puts the start page, scope and icons under the base path and has a maskable icon", () => {
     const manifest = JSON.parse(
