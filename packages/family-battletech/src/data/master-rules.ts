@@ -190,8 +190,9 @@ export interface EditionRules {
   starLeagueLending: false;
   /** Armor points come from tons by rounding to the nearest point (p. 119), not down. */
   armorRounding: "nearest";
-  /** A 'Mech's weight "may not fall short" of its tonnage: unused tonnage is an error (the page that says so). */
-  underweight: { level: "error"; page: number };
+  /** Unused tonnage: an error where the book says a 'Mech's weight "may not fall short" of its tonnage (the page that says so), a note where it
+   * sets no least weight for the parts and says only that the total may not exceed the tonnage (Fourth Edition p. 40). */
+  underweight: { level: "error" | "note"; page: number };
   /** The least ammunition a weapon that uses some must carry: a ton, half a ton for a machine gun (p. 120). */
   minimumAmmo: { tons: number; machineGunTons: number; page: number };
   /** Special munitions that name no launcher family (`feeds` does that for the missile rounds): the weapons each may stand in for, by catalog id stem, and the page. The check counts

@@ -77,12 +77,21 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
   }
   // The weight: the target's book may stop short of this one's heaviest 'Mechs (the superheavy band has no place in a book with its own rules).
   const limits = type.tonnage;
-  const weighsIn = (rules: Ruleset["rules"], editionId: string) =>
-    (record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0) ||
-    apocryphalIn(editionId).has(`weight:${String(record.tons)}`) ||
-    (type.superheavy === true && rules === undefined && record.tons >= SUPERHEAVY.minTons && record.tons <= SUPERHEAVY.maxTons && record.tons % SUPERHEAVY.step === 0);
+  // The weights a book builds: its own range where it prints one (the Fourth Edition's 10 to 100 tons, p. 40), else the 'Mech type's.
+  const rangeOf = (rules: Ruleset["rules"]) => rules?.tonnage ?? limits;
+  const weighsIn = (rules: Ruleset["rules"], editionId: string) => {
+    const range = rangeOf(rules);
+    return (
+      (record.tons >= range.min && record.tons <= range.max && record.tons % range.step === 0) ||
+      apocryphalIn(editionId).has(`weight:${String(record.tons)}`) ||
+      (type.superheavy === true && rules === undefined && record.tons >= SUPERHEAVY.minTons && record.tons <= SUPERHEAVY.maxTons && record.tons % SUPERHEAVY.step === 0)
+    );
+  };
   // Only a weight the source allows is listed: a weight neither allows is the source's own finding, not a difference between the books.
-  if (weighsIn(rulesetOf(record.editionId).rules, record.editionId) && !weighsIn(target.rules, targetEditionId)) add(`${record.tons} tons`, `${name} builds ${type.label}s of ${limits.min} to ${limits.max} tons.`);
+  if (weighsIn(rulesetOf(record.editionId).rules, record.editionId) && !weighsIn(target.rules, targetEditionId)) {
+    const range = rangeOf(target.rules);
+    add(`${record.tons} tons`, `${name} builds ${type.label}s of ${range.min} to ${range.max} tons.`);
+  }
   // The body and the options.
   const body = configurationOf(record.configuration);
   if (body && !partListed("configuration", record.configuration, target)) add(`${body.name} body`);

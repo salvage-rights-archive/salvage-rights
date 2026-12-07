@@ -245,8 +245,8 @@ function applyUnitOverlays(root: Plain, overlays: Readonly<Record<string, Partia
   }
 }
 
-/** The edition's rules from the base's: `diff.drop` taken out, every page field mapped (a number under a key `page`, `*Page`, `pages`, `*Pages` or `tables`, and the `{ book, page }` of the base book), `byPath` applied
- * ("absent" removes the key or the array item), then `diff.rules` deep-merged (arrays replace), and the second book carried where the diff declares one. `book` and `name` come from the diff. Throws on a page with
+/** The edition's rules from the base's: `diff.drop` taken out, `diff.rules` deep-merged (arrays replace), every page field mapped (a number under a key `page`, `*Page`, `pages`, `*Pages` or `tables`, and the
+ * `{ book, page }` of the base book), `byPath` applied ("absent" removes the key or the array item), and the second book carried where the diff declares one. `book` and `name` come from the diff. Throws on a page with
  * no map entry, a `byPath` or `drop` that resolves to nothing, and a remaining subtree of another book (Maximum Tech's `levelThree` without a `levelThree` companion declaration). */
 export function deriveRules(base: EditionRules, diff: EditionDiff): EditionRules {
   const root = clone(base) as unknown as Plain;
@@ -257,6 +257,10 @@ export function deriveRules(base: EditionRules, diff: EditionDiff): EditionRules
   }
   const settled = new Map<object, Set<string>>();
   const removals: { parent: unknown[]; index: number }[] = [];
+  // The patch is merged before `byPath` is applied, so a path may name a subtree the patch adds (a rule field the base has not, such as the
+  // Fourth Edition's tonnage). The patch's own page numbers are base pages too (a reason or a cite it writes in the base book's pages), so it
+  // is merged before the walk maps every page key.
+  if (diff.rules !== undefined) merge(root, diff.rules as Plain);
   for (const [path, page] of Object.entries(diff.pages?.byPath ?? {})) {
     const { parent, key } = locate(root, path, "byPath");
     if (page === "absent") {
@@ -270,9 +274,6 @@ export function deriveRules(base: EditionRules, diff: EditionDiff): EditionRules
   }
   // Highest index first, so an earlier removal does not move a later one.
   for (const { parent, index } of removals.sort((a, b) => b.index - a.index)) parent.splice(index, 1);
-  // The patch's own page numbers are base pages too (a reason or a cite it writes in the base book's pages), so merge it before
-  // the walk maps every page key.
-  if (diff.rules !== undefined) merge(root, diff.rules as Plain);
   applyCompanion(root, base, diff, settled);
   walkValue(root, "", { diff, baseBook: base.book, settled });
   dropUnitEntries(root, diff.parts?.minus ?? []);
