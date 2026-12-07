@@ -18,7 +18,7 @@ const title = (id: string) =>
     .join(" ");
 
 /** Our part ids to the words MegaMek writes; an id not listed is written as its title-cased words. */
-const ENGINE: Record<string, string> = { standard: "Fusion", xl: "XL", "xl-clan": "XL", light: "Light", compact: "Compact", xxl: "XXL", "xxl-clan": "XXL", ice: "ICE", "fuel-cell": "Fuel Cell", fission: "Fission", large: "Large Fusion", "large-xl": "Large XL", "large-xl-clan": "Large XL", "large-xxl": "Large XXL", "large-xxl-clan": "Large XXL", "large-ice": "Large ICE" };
+const ENGINE: Record<string, string> = { standard: "Fusion", xl: "XL", "xl-clan": "XL", light: "Light", compact: "Compact", xxl: "XXL", "xxl-clan": "XXL", ice: "ICE", "fuel-cell": "Fuel Cell", fission: "Fission", large: "Large Fusion", "large-xl": "Large XL", "large-xl-clan": "Large XL", "large-xxl": "Large XXL", "large-xxl-clan": "Large XXL", "large-ice": "Large ICE", "large-light": "Large Light" };
 const GYRO: Record<string, string> = { standard: "Standard Gyro", compact: "Compact Gyro", "heavy-duty": "Heavy Duty Gyro", xl: "XL Gyro", superheavy: "Superheavy Gyro", none: "None" };
 const COCKPIT: Record<string, string> = {
   standard: "Standard Cockpit",

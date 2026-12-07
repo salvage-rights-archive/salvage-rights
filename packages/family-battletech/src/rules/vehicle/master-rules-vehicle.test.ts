@@ -504,9 +504,9 @@ describe("the rows a vehicle may mount under the edition", () => {
     const tank = under({ motive: "tracked", tons: 30, cruise: 3 }, [["f", "lrm-10-os-is"]]);
     expect(said(tank, "equipment")).toEqual([]);
     expect(tank.mounts.map((m) => itemFacts(m, tank, catalog).tons)).toEqual([5.5]); // an LRM-10 is 5 tons, a one-shot half a ton more (p. 140)
-    // Under Total Warfare the Thumper, Artemis, targeting computer and A-pods stay as the catalog has them.
+    // Under Total Warfare the Thumper (Advanced), Artemis, targeting computer and A-pods are a vehicle's as the catalog has them (TechManual pp. 342-343, TO:AUE p. 217).
     const base = (id: string) => equipmentOffered(catalog.byId(id)!, build(TW, { motive: "tracked", tons: 30, cruise: 3, year: 3070 }), catalog);
-    expect([base("thumper-artillery-is"), base("artemis-iv-is"), base("targeting-computer-is"), base("a-pods-is")]).toEqual([false, false, false, true]);
+    expect([base("thumper-artillery-is"), base("artemis-iv-is"), base("targeting-computer-is"), base("a-pods-is")]).toEqual([false, true, true, true]);
   });
   it("hold only rows the book lists, each listed row either allowed on a vehicle or named a 'Mech-only row with its page", () => {
     const mechOnly = new Set(MASTER_RULES_REVISED_RULES.vehicle?.mechOnly.flatMap((entry) => entry.stems) ?? []);

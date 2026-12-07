@@ -163,10 +163,12 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
     derived.push({ name: apoTargeting.name, points: 0, working: `${apoTargeting.name}: x${factor} on its direct-fire weapons (Maximum Tech, Revised p. 91)`, cites: [{ book: apoEntry?.listed.book ?? apoTargeting.cite?.book ?? "", page: apoEntry?.listed.page ?? apoTargeting.cite?.page ?? 0 }, { book: BV1_LEVEL_THREE.book, page: BV1_LEVEL_THREE.pages.mech }] });
     derivedItems.push(apoTargeting.name);
   }
-  // Rear-firing weapons count half; where the forward-arc ones are worth less, they are halved instead. The turret is in no arc.
+  // Rear-firing weapons count half; where the forward-arc ones are worth less, they are halved instead. A turret (the second and the chin turret as well) is in no
+  // arc; a sponson's weapons are side-mounted ones (TO:AUE p. 160).
+  const turreted = (w: { location: string }) => w.location === "t" || w.location === "t2" || w.location === "ch";
   const rear = weapons.filter((w) => w.location === "b").reduce((s, w) => s + w.bv, 0);
-  const forward = weapons.filter((w) => w.location !== "b" && w.location !== "t").reduce((s, w) => s + w.bv, 0);
-  const halved = forward < rear ? (w: { location: string }) => w.location !== "b" && w.location !== "t" : (w: { location: string }) => w.location === "b";
+  const forward = weapons.filter((w) => w.location !== "b" && !turreted(w)).reduce((s, w) => s + w.bv, 0);
+  const halved = forward < rear ? (w: { location: string }) => w.location !== "b" && !turreted(w) : (w: { location: string }) => w.location === "b";
   let weaponBv = 0;
   const unmodifiedByModel = new Map<string, number>();
   for (const w of weapons) {

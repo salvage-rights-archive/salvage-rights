@@ -82,6 +82,8 @@ const ENGINE_WORDS: Record<string, Words> = {
   // The large engines (ratings above 400): MegaMek writes "Large XXL (Clan) Engine".
   large: { is: "large" },
   largefusion: { is: "large" },
+  largelight: { is: "large-light" },
+  largelightfusion: { is: "large-light" },
   largexl: { is: "large-xl", clan: "large-xl-clan" },
   largexxl: { is: "large-xxl", clan: "large-xxl-clan" },
   largeice: { is: "large-ice" },
