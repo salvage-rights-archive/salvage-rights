@@ -86,8 +86,8 @@ export const AMMUNITION: EquipmentGroup[] = [
       { id: "ammo-streak-srm-6-is", name: "Streak SRM 6 Ammo", aliases: ["Streak-6 Ammo"], shotsPerTon: 15, availability: [{ from: 3058 }], prototypeYear: 3055, units: ["mech", "industrialmech", "vehicle"] },
       // Anti-missile and Narc ammunition (Inner Sphere); the Narc rows use the launcher lines of the p. 291-292 table, which match the p. 296 ammunition lines
       { id: "ammo-ams-is", name: "Anti-Missile System Ammo", aliases: ["AMS Ammo"], shotsPerTon: 12, availability: [{ from: 2617, to: 2796 }, { from: 3040 }], prototypeYear: 2613, units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-narc-missile-beacon-is", name: "Narc Missile Beacon Ammo", aliases: ["Narc Ammo"], shotsPerTon: 6, availability: [{ from: 2587, to: 2795 }, { from: 3035 }], prototypeYear: 2580, units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-improved-narc-launcher-is", name: "Improved Narc Launcher Ammo", aliases: ["iNarc Ammo"], shotsPerTon: 4, availability: [{ from: 3062 }], prototypeYear: 3054, units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-narc-missile-beacon-is", name: "Narc Missile Beacon Ammo", aliases: ["Narc Ammo", "Narc Pods"], shotsPerTon: 6, availability: [{ from: 2587, to: 2795 }, { from: 3035 }], prototypeYear: 2580, units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-improved-narc-launcher-is", name: "Improved Narc Launcher Ammo", aliases: ["iNarc Ammo", "iNarc Pods"], shotsPerTon: 4, availability: [{ from: 3062 }], prototypeYear: 3054, units: ["mech", "industrialmech", "vehicle"] },
       // Special munitions (Inner Sphere)
       { id: "ammo-artemis-capable-is", feeds: ["lrm", "srm", "mml"], name: "Artemis-Capable Missile Ammo", availability: [{ from: 2598, to: 2855 }, { from: 3035 }], units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-narc-capable-is", feeds: ["lrm", "srm", "mml"], name: "Narc-Capable Missile Ammo", availability: [{ from: 2597, to: 2795 }, { from: 3035 }], units: ["mech", "industrialmech", "vehicle"] },
@@ -173,7 +173,7 @@ export const AMMUNITION: EquipmentGroup[] = [
       { id: "ammo-srm-6-clan", name: "SRM 6 Ammo", shotsPerTon: 15, availability: [{ from: 2824 }], prototypeYear: 2820, units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-streak-srm-2-clan", name: "Streak SRM 2 Ammo", aliases: ["Streak-2 Ammo"], shotsPerTon: 50, availability: [{ from: 2822 }], prototypeYear: 2819, units: ["mech", "industrialmech", "vehicle"] },
       // Anti-missile and Narc ammunition (Clan); the Narc rows use the launcher lines of the p. 291-292 table, which match the p. 296 ammunition lines
-      { id: "ammo-narc-missile-beacon-clan", name: "Narc Missile Beacon Ammo", aliases: ["Narc Ammo"], shotsPerTon: 6, availability: [{ from: 2828 }], prototypeYear: 2820, units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-narc-missile-beacon-clan", name: "Narc Missile Beacon Ammo", aliases: ["Narc Ammo", "Narc Pods"], shotsPerTon: 6, availability: [{ from: 2828 }], prototypeYear: 2820, units: ["mech", "industrialmech", "vehicle"] },
       // Special munitions (Clan)
       { id: "ammo-artemis-capable-clan", feeds: ["lrm", "srm", "mml"], name: "Artemis-Capable Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-narc-capable-clan", feeds: ["lrm", "srm", "mml"], name: "Narc-Capable Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },

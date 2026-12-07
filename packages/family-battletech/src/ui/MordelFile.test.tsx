@@ -3,7 +3,7 @@ import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, RouterProvider, Routes, createMemoryRouter, useLocation } from "react-router";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { BLK, CRAWLER, STRIDER, TANK_BLK } from "../rules/mordel-files.fixtures";
 import { openVehicleStorage } from "./vehicle/storage";
 import EditorPage from "./EditorPage";
@@ -60,6 +60,28 @@ describe("Importing a Mordel file on the Classic home", () => {
     await waitFor(() => {
       expect(screen.queryByText(/is not saved yet/)).toBeNull();
     });
+  });
+
+  it("opens an OmniMek file that marks its pods as a saved chassis, and the editor offers it back as a MegaMekLab file", async () => {
+    const user = userEvent.setup();
+    const omni = STRIDER.replace("Config:Biped", "Config:Biped OmniMek").replace("Left Arm:\nShoulder\nUpper Arm Actuator\nLower Arm Actuator\nMedium Laser", "Left Arm:\nShoulder\nUpper Arm Actuator\nLower Arm Actuator\nMedium Laser (OMNIPOD)");
+    renderClassic();
+    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(omni, "Test_Strider_TS-1.mtf"));
+    expect(await screen.findByRole("heading", { level: 1, name: /Test Strider/ })).toBeTruthy();
+    const saved = await (await openFamilyStorage()).list();
+    expect(saved).toHaveLength(1);
+    expect(saved[0]?.chassis).toBeDefined();
+    const made: string[] = [];
+    const create = vi.spyOn(URL, "createObjectURL").mockImplementation((blob) => {
+      void (blob as Blob).text().then((t) => made.push(t));
+      return "blob:x";
+    });
+    await user.click(screen.getByRole("button", { name: "Download for MegaMekLab (.mtf)" }));
+    await waitFor(() => {
+      expect(made.join("")).toMatch(/^Config:Biped OmniMek$/m);
+    });
+    expect(made.join("")).toMatch(/\(OMNIPOD\)/);
+    create.mockRestore();
   });
 
   it("saves a vehicle file in the vehicle store and opens the vehicle editor with the import notes", async () => {

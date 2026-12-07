@@ -133,6 +133,7 @@ const ARMOR_WORDS: Record<string, Words> = {
   hardened: { is: "hardened" },
   ferrolamellor: { is: "ferro-lamellor" },
   laserreflective: { is: "laser-reflective", clan: "laser-reflective-clan" },
+  reflective: { is: "laser-reflective", clan: "laser-reflective-clan" }, // MegaMek's name for it
   reactive: { is: "reactive", clan: "reactive-clan" },
   antipenetrativeablation: { is: "anti-penetrative-ablation" },
   ballisticreinforced: { is: "ballistic-reinforced" },
