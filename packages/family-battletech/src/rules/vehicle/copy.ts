@@ -4,6 +4,7 @@
 // armor lists, `vehicleAllowed`), so the dialog can tell the player what the check will say before the copy is made.
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
+import { DEFAULT_EDITION } from "../../data/editions";
 import { asksLevels, lendsStarLeague, levelReread, onlyEditionsAllow, rowOffered, rulesetOf } from "../../data/rulesets";
 import { motiveOf } from "../../data/vehicle";
 import type { Catalog } from "../catalog";
@@ -26,6 +27,25 @@ export interface VehicleCopy {
 export interface VehicleChassisCopy {
   chassis: VehicleChassis;
   lacks: Lack[];
+}
+
+/** What the edition an imported OmniVehicle chassis lands in lacks of it, as `vehicleLacks` says it for a plain vehicle import: the base and each configuration read as a current-rules design
+ * (Total Warfare's lists, dates and levels) against the chassis's edition, each lack once. */
+export function vehicleChassisImportLacks(chassis: VehicleChassis, catalog: Catalog): Lack[] {
+  const asCurrent: VehicleChassis = { ...chassis, editionId: DEFAULT_EDITION };
+  const out: Lack[] = [];
+  const seen = new Set<string>();
+  for (const id of [BASE, ...chassis.configurations.map((c) => c.id)]) {
+    const record = vehicleOmni.resolve(asCurrent, id);
+    if (record === undefined) continue;
+    for (const lack of vehicleLacks(record, chassis.editionId, catalog)) {
+      const key = JSON.stringify(lack);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push(lack);
+    }
+  }
+  return out;
 }
 
 /** What `record` (a plain vehicle, or a configuration or base resolved from a chassis) carries that `targetEditionId` does not have: its motive type, tech base, Omni build, engine, armor and items. */

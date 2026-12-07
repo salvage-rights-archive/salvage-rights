@@ -22,10 +22,10 @@ const isSet = (record: MechRecord, id: Choice): boolean => {
   return id === "armored-engine" ? l3?.armored?.engine === true : id === "armored-cockpit" ? l3?.armored?.cockpit === true : l3?.[id] === true;
 };
 
-/** The choices a 'Mech may make here: the edition keeps construction options, and the unit reaches the level of the list that holds each (or already has it, so that it stays visible and the checks speak). */
 /** Whether the edition's Level Three holds a key: every option for its own book, and only the walked keys (`apocryphal`) for a current edition's older-book ones. */
 const holds = (rules: ReturnType<typeof levelThreeFor>, key: string): boolean => rules !== undefined && (rules.apocryphal === undefined || rules.apocryphal.includes(key));
 
+/** The choices a 'Mech may make here: the edition keeps construction options, and the unit reaches the level of the list that holds each (or already has it, so that it stays visible and the checks speak). */
 export const levelThreeChoices = (record: MechRecord): typeof CHOICES[number][] => {
   const ruleset = rulesetOf(record.editionId);
   if (record.unitType === "omnimech" || record.omni !== undefined) return [];
