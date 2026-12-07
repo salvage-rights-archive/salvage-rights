@@ -330,14 +330,14 @@ describe("the shelf and the copy to another edition", () => {
     renderShelf();
     await user.click(await screen.findByRole("button", { name: "Copy to another edition: Anvil A1" }));
     const dialog = await screen.findByRole("dialog", { name: "Copy Anvil A1 to another edition" });
-    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules (1998)"]);
+    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules (1998)", "Rules of Warfare (1995)"]);
     await user.keyboard("{Escape}");
     cleanup();
     await save(tank({ id: "t3", name: { chassis: "Bolt", model: "B1" } }, TW));
     renderShelf();
     await user.click(await screen.findByRole("button", { name: "Copy to another edition: Bolt B1" }));
     const second = await screen.findByRole("dialog", { name: "Copy Bolt B1 to another edition" });
-    expect(optionTexts(within(second).getByLabelText("Copy to"))).toEqual(["Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)"]);
+    expect(optionTexts(within(second).getByLabelText("Copy to"))).toEqual(["Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)", "Rules of Warfare (1995)"]);
     expect(within(second).getByText(/Core Rulebook \(BCR\) \/ TechManual has everything this unit uses/)).toBeTruthy();
     await user.keyboard("{Escape}");
     expect(screen.queryByRole("dialog")).toBeNull();

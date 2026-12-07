@@ -455,7 +455,9 @@ const APOCRYPHAL_STEPS: readonly WalkStep[] = [
     const listed = new Map<string, ListedBy>([...(ruleset.equipment ?? []), ...(ruleset.parts ?? []), ...mechWeights(ruleset)]);
     listed.delete("option:very-light");
     for (const unit of edition.unitTypes) {
-      const page = ruleset.rules?.typePages[unit.id];
+      // A family whose page sits in its own rules (a vehicle's construction chapter, `vehicle.checkPages.type`) is listed too: the 1998 book
+      // builds vehicles, so their type is no apocryphal addition to it.
+      const page = ruleset.rules?.typePages[unit.id] ?? (unit.id === "vehicle" ? ruleset.rules?.vehicle?.checkPages.type : undefined);
       if (unit.ready && page !== undefined && ruleset.rules !== undefined) listed.set(`unitType:${unit.id}`, { level: ruleset.levels[0] ?? "standard", book: ruleset.rules.book, page });
     }
     return [{ edition: edition.id, printed: playBookDate(edition.id, edition.books), listed }];

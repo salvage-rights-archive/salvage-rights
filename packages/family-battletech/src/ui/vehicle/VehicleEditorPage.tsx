@@ -408,7 +408,7 @@ function FiguresPanel({ record, catalog, chassis }: { record: VehicleRecord; cat
       </p>
       {beside !== undefined && <p className="bt-hint" data-testid="vehicle-bv1-beside">{`BV1 ${beside.atLeast ? "at least " : ""}${beside.total.toLocaleString("en-US")} (${beside.book})`}</p>}
       {(bv?.derivedItems ?? []).length > 0 && <p className="bt-hint" data-testid="vehicle-bv-derived">{`Valued as: ${(bv?.derivedItems ?? []).join(", ")}.`}</p>}
-      {space !== undefined && <p className="bt-hint">{`The base has no ${bvWord(record.editionId, "vehicle")}: it is not a legal unit until a configuration fills its pods (${book === undefined ? "TechManual p. 95" : pageOf(book, book.omniPage)}).`}</p>}
+      {space !== undefined && <p className="bt-hint">{`The base has no ${bvWord(record.editionId, "vehicle")}: it is not a legal unit until a configuration fills its pods (${book === undefined ? "TechManual p. 95" : pageOf(book, book.omniPage ?? book.typePage)}).`}</p>}
       {figureNotes(bv, cost, bvWord(record.editionId, "vehicle"), book !== undefined).map((note) => (
         <p key={note} className="bt-hint">{note}</p>
       ))}

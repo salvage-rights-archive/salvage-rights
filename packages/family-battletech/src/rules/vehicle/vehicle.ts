@@ -517,7 +517,9 @@ export function itemFacts(mount: VehicleMount, record: VehicleRecord, catalog: C
   // the Master Rules book (p. 126): our reading. The special additions have their own counts (pp. 67-71).
   const level3 = levelThreeOf(record);
   const oneItem = level3 !== undefined && row.levelCite?.book === level3.book && typeof by?.slots !== "number" && !ammo && !level3.additions.some((a) => a.stems.includes(stemOf(row.id)));
-  const slots = typeof by?.slots === "number" ? by.slots : oneItem ? 1 : typeof row.slots === "number" ? row.slots : 1;
+  // A book that gives a vehicle's Artemis IV an item of its own (the Rules of Warfare, owner ruling 33) overrides the catalog's "not a separate item".
+  const artemisItem = vehicleRulesOf(record)?.artemisAsItem === true && /^artemis-iv-/.test(row.id);
+  const slots = artemisItem ? 1 : typeof by?.slots === "number" ? by.slots : oneItem ? 1 : typeof row.slots === "number" ? row.slots : 1;
   const weapon = row.kind === "weapon";
   const ballistic = vehicleRulesOf(record)?.ballistic.includes(stemOf(row.id)) === true; // the vehicle flamer, in a book that counts it ballistic (Master Rules, Revised p. 137)
   return { row, tons, slots, heat: by?.heat ?? row.heat ?? 0, energy: row.heavyEnergy === true || (weapon && !ballistic && groupOf(row).id === "energy"), ammo, weapon };

@@ -9,11 +9,11 @@ export interface VehicleBook {
   name: string;
   /** The page of the Vehicle Table and the choice of type (the page a finding about the type cites). */
   typePage: number;
-  /** The page of the OmniVehicle rules. */
-  omniPage: number;
+  /** The page of the OmniVehicle rules, where the book has them (the Rules of Warfare has none). */
+  omniPage?: number;
   /** The page of the cost table, and whether an OmniVehicle's cost has a factor. */
   costPage: number;
-  omniCostFactor: boolean;
+  omniCostFactor?: boolean;
 }
 
 /** The vehicle book of the edition, or undefined where the edition builds vehicles under TechManual. */
@@ -21,7 +21,12 @@ export function vehicleBookOf(editionId: string): VehicleBook | undefined {
   const rules = rulesetOf(editionId).rules;
   const vehicle = rules?.vehicle;
   if (rules === undefined || vehicle === undefined) return undefined;
-  return { name: bookName(rules.book), typePage: vehicle.checkPages["type"] ?? vehicle.omni.page, omniPage: vehicle.omni.page, costPage: rules.cost.tables.vehicle, omniCostFactor: vehicle.omni.costFactor };
+  return {
+    name: bookName(rules.book),
+    typePage: vehicle.checkPages["type"] ?? vehicle.omni?.page ?? rules.constructionPage,
+    ...(vehicle.omni === undefined ? {} : { omniPage: vehicle.omni.page, omniCostFactor: vehicle.omni.costFactor }),
+    costPage: rules.cost.tables.vehicle,
+  };
 }
 
 /** "The book, p. 127": a page of the book as the screens print a cite. */

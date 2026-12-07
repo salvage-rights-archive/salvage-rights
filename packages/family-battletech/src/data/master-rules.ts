@@ -35,6 +35,9 @@ export interface EditionVehicleRules {
   ammoLot: { tons: number; machineGunTons: number; page: number };
   /** All the ammunition for one class of weapon counts as one item, however many bins or tons (p. 126). */
   ammoItems: "per-class";
+  /** Set where the book gives a vehicle's Artemis IV an item of its own: the Rules of Warfare, whose pages print no "not a separate item"
+   * sentence (owner ruling 33). Absent: the 1998 book's reading, that it is not a separate item (p. 126), which the catalog's `by.vehicle` carries. */
+  artemisAsItem?: true;
   /** Catalog id stems (no `-is` or `-clan`) the book gives a BattleMech alone, with the page that says so: a vehicle may not mount them (the Equipment chapter says its items are for BattleMechs
    * and vehicles "except where otherwise indicated", p. 130). */
   mechOnly: { what: string; stems: string[]; page: number }[];
@@ -42,8 +45,9 @@ export interface EditionVehicleRules {
   heatSinkField: { stems: string[]; page: number };
   /** Heavy Gauss rifle (p. 138): a conventional vehicle takes it in the front or the rear alone, and only a fusion engine may power it. */
   heavyGauss?: { stems: string[]; places: string[]; page: number };
-  /** OmniVehicles. The book applies the OmniMech pod rules to them (p. 129) and lets any of its seven types be one (p. 127). */
-  omni: {
+  /** OmniVehicles. The book applies the OmniMech pod rules to them (p. 129) and lets any of its seven types be one (p. 127). Absent: the book
+   * has no OmniVehicle rules, and a vehicle is built as a standard one (the Rules of Warfare, audit A s.1). */
+  omni?: {
     /** The page of the Omni rules: pods, and a turret designed for a maximum tonnage whose weight is fixed (p. 129). */
     page: number;
     /** What a turret of a fixed weight holds, as a multiple of that weight: the book's example is a 2-ton turret with up to 20 tons of equipment in it (p. 129). */

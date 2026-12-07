@@ -95,6 +95,25 @@ const BY_KEY: Readonly<Record<string, number>> = {
 /** The book's own page for each finding (design 2.5): tonnage and the engine pp. 99-100, the structure table p. 100, the jump jets and heat
  * sinks p. 101, the critical-slot step, the split list and armor allocation p. 102, the engine table p. 103, MASC p. 119, TAG p. 120, TSM
  * pp. 121-122 and the munitions pp. 113-114. A rule the book does not print has no page here, so its findings keep no cite. */
+/** The book's own page for each vehicle finding (the vehicle steps, pp. 107-109; audit A s.4, audit B s.6): the table and the type p. 108, the weight
+ * and engine steps p. 107, the items, armor, sinks, turret and minimum ammunition p. 109, the XL engine table p. 122 and Artemis p. 113. No OmniVehicle
+ * page: the book has none. */
+const VEHICLE_PAGES = {
+  type: 108,
+  "type-vtol-turret": 108,
+  weight: 107,
+  equipment: 109,
+  "equipment-ammo": 109,
+  "equipment-place": 109,
+  engine: 107,
+  "engine-table": 122,
+  armor: 109,
+  heat: 109,
+  turret: 109,
+  "minimum-ammo": 109,
+  artemis: 113,
+} as const;
+
 const CHECK_PAGES = {
   weight: 99,
   engine: 99,
@@ -160,6 +179,8 @@ export const RULES_OF_WARFARE: EditionDiff = {
       constructionPage: 99,
       "typePages.mech": 99,
       "typePages.omnimech": 106,
+      // The key is added by the patch above and settled here, so the walk does not look for it in the (empty) page map.
+      "typePages.vehicle": 107,
       // The pages of the rules task 2 reads (design 2.5); a page record under a check the walk does not map cannot pass, which is why each is named here.
       "tonnage.page": 99,
       // Step 12 ("Complete the Record Sheet") is the page that sends the player to the sheet where the Combat Value and Cost lines are printed.
@@ -178,6 +199,16 @@ export const RULES_OF_WARFARE: EditionDiff = {
       "omni.page": 106,
       "omni.techBasePage": 99,
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
+      // The vehicle rules' own pages (design 2.4), settled one by one so the walk does not look for them in the (empty) page map.
+      "vehicle.ammoLot.page": 109,
+      "vehicle.heatSinkField.page": 109,
+      "vehicle.mechOnly.0.page": 101,
+      "vehicle.mechOnly.1.page": 112,
+      "vehicle.mechOnly.2.page": 117,
+      "vehicle.mechOnly.3.page": 117,
+      "vehicle.mechOnly.4.page": 119,
+      "vehicle.mechOnly.5.page": 121,
+      ...Object.fromEntries(Object.entries(VEHICLE_PAGES).map(([key, page]) => [`vehicle.checkPages.${key}`, page])),
     },
   },
   equipment: { minus: [...ROWS_REMOVED, ...AMMO_REMOVED, ...MUNITIONS_REMOVED, ...ONESHOT_REMOVED] },
@@ -187,12 +218,14 @@ export const RULES_OF_WARFARE: EditionDiff = {
   // It builds BattleMechs, OmniMechs, vehicles, infantry and battle armor; the BattleMech and the Clan OmniMech are built (plan tasks 2-3),
   // the other three wait for their slices (tasks 6 and 7).
   unitTypes: { only: ["mech", "omnimech", "vehicle", "infantry", "battlearmor"] },
-  notReady: ["vehicle", "infantry", "battlearmor"],
+  notReady: ["infantry", "battlearmor"],
   // Level Two, then the switches above it: the book says all its rules are Level Two and marks no item with a level (p. 7, ruling 11).
   ruleset: { levels: ["standard", "licensed-noncanon", "fan-made", "unlimited"], levelLabels: { standard: "Level Two" } },
   rules: {
     // Nothing is tested for a level: the book names Level Two once for the whole book (p. 7), as the Fourth Edition does.
     levels: false,
+    // The vehicle construction chapter starts at p. 107 (the Vehicle Table is p. 108); the 'Mech's own page is set by path above.
+    typePages: { vehicle: 107 },
     // Each base keeps to its own table (p. 99, two tables pp. 104-106).
     starLeagueLending: false,
     // Ferro-fibrous armor rounds to the nearest point, a half down (p. 116); at half-ton lots no total lands on a half point (design 2.1).
@@ -228,6 +261,39 @@ export const RULES_OF_WARFARE: EditionDiff = {
     omni: { page: 106, alternateRequired: false, techBases: ["clan"], techBasePage: 99 },
     // Its own cost tables (pp. 123-124), equal to the 1998 book's rows: the pages, the two battle armor rows and the two rounds it prints no price for (audit C s.3).
     cost: RULES_OF_WARFARE_COST,
+    // Vehicles from the Vehicle Table (p. 108) and its steps (pp. 107-109), whose figures equal the 1998 book's: seven motive types (no WiGE), ICE
+    // and fusion with the standard and both XL engines and no Light one (p. 122), standard and ferro-fibrous armor (ferro: IS 2 items, Clan 1, p. 116),
+    // the vehicle flamer counted ballistic with its 20 shots (p. 105's table), the ammunition by the ton and machine gun ammunition by the half ton
+    // (p. 109), and no OmniVehicle rules at all (audit A s.1, rows 6, 11, 13-16; audit B s.6).
+    vehicle: {
+      motives: ["tracked", "wheeled", "hover", "hydrofoil", "naval", "submarine", "vtol"],
+      engines: ["ice", "standard", "xl", "xl-clan"],
+      armor: ["standard", "ferro-fibrous", "ferro-fibrous-clan"],
+      engineShare: { xl: 0.5, "xl-clan": 0.5 },
+      amplifierStep: 0.1,
+      armorCap: false,
+      ballistic: ["vehicle-flamer"],
+      turretCounts: "weapons",
+      ammoItems: "per-class",
+      // The book prints no "Artemis is not a separate item" sentence: a vehicle's Artemis IV is one item (owner ruling 33).
+      artemisAsItem: true,
+      ammoLot: { tons: 1, machineGunTons: 0.5, page: 109 },
+      // The items the book gives a BattleMech alone (jump jets p. 101, A-pods pp. 112-113, double sinks and the hatchet p. 117, MASC p. 119, TSM
+      // pp. 121-122); the sword is not printed here at all.
+      mechOnly: [
+        { what: "jump jets", stems: ["jump-jet"], page: 101 },
+        { what: "A-pods", stems: ["a-pods"], page: 112 },
+        { what: "double heat sinks", stems: ["double-heat-sink"], page: 117 },
+        { what: "the hatchet", stems: ["hatchet"], page: 117 },
+        { what: "MASC", stems: ["masc"], page: 119 },
+        { what: "triple-strength myomer", stems: ["tsm"], page: 121 },
+      ],
+      heatSinkField: { stems: ["heat-sink"], page: 109 },
+      // The vehicle steps' own pages (VEHICLE_PAGES above).
+      checkPages: VEHICLE_PAGES,
+      // The book dates nothing and names no rules level for a vehicle, and has no OmniVehicle rules to check.
+      checksOff: ["time", "omni"],
+    },
     // The Fusion Engine Table prints a manufacturer beside every rating (p. 103, audit A s.7); its one weight column is the standard one.
     engineMakers: ENGINE_MAKERS,
   },
