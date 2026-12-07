@@ -62,7 +62,34 @@ const BY_KEY: Readonly<Record<string, number>> = {
   ...Object.fromEntries(PARTS_IN_EDITION["rules-of-warfare"] ?? []),
 };
 
-/** The rules the book prints not yet declared (plan tasks 2-9): what they cite keeps no page until the slice that reads it gives one. */
+/** The book's own page for each finding (design 2.5): tonnage and the engine pp. 99-100, the structure table p. 100, the jump jets and heat
+ * sinks p. 101, the critical-slot step, the split list and armor allocation p. 102, the engine table p. 103, MASC p. 119, TAG p. 120, TSM
+ * pp. 121-122 and the munitions pp. 113-114. A rule the book does not print has no page here, so its findings keep no cite. */
+const CHECK_PAGES = {
+  weight: 99,
+  engine: 99,
+  "engine-rating": 99,
+  "tech-base": 99,
+  "unit-type": 99,
+  configuration: 99,
+  "heat-sinks": 101,
+  jump: 101,
+  "placement-jump": 101,
+  "minimum-ammo": 101,
+  ammunition: 101,
+  armor: 102,
+  slots: 102,
+  split: 102,
+  artemis: 113,
+  myomer: 119,
+  "one-per-unit": 120,
+} as const;
+
+/**
+ * The base subtrees this book's diff takes over or leaves out. Each of the first seven is dropped so that the patch's own subtree replaces
+ * it (a drop comes before the merge), and their pages are then given by `byPath`; the last five are the rules its later slices read (plan
+ * tasks 3-9), which keep no page until the slice that reads them supplies one.
+ */
 const NOT_YET = [
   "underweight",
   "minimumAmmo",
@@ -91,7 +118,20 @@ export const RULES_OF_WARFARE: EditionDiff = {
   pages: {
     map: {},
     byKey: { ...BY_KEY, "levelText.standard": "absent" },
-    byPath: { constructionPage: 99, "typePages.mech": 99, "typePages.omnimech": 106 },
+    byPath: {
+      constructionPage: 99,
+      "typePages.mech": 99,
+      "typePages.omnimech": 106,
+      // The pages of the rules task 2 reads (design 2.5); a page record under a check the walk does not map cannot pass, which is why each is named here.
+      "tonnage.page": 99,
+      "underweight.page": 100,
+      "minimumAmmo.page": 101,
+      "munitionFills.0.page": 113,
+      "artemis.page": 113,
+      "bladePages.hatchet": 117,
+      "onePerUnit.0.page": 120,
+      ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
+    },
   },
   equipment: { minus: [...ROWS_REMOVED, ...AMMO_REMOVED, ...MUNITIONS_REMOVED, ...ONESHOT_REMOVED] },
   // Its construction chapter prints these twenty parts and no other (design 2.3): the Light engine, stealth armor and ProtoMech parts the
@@ -110,6 +150,28 @@ export const RULES_OF_WARFARE: EditionDiff = {
     starLeagueLending: false,
     // Ferro-fibrous armor rounds to the nearest point, a half down (p. 116); at half-ton lots no total lands on a half point (design 2.1).
     armorRounding: "nearest",
+    // The construction chapter's step 1 prints the tonnage: 10 to 100 tons in 5-ton steps, the structure table holding the 10 and 15 rows (p. 99).
+    tonnage: { min: 10, max: 100, step: 5, page: 99 },
+    // The book says the total "may not exceed" the tonnage and nothing of falling short (p. 100, rulings 30 and 32).
+    underweight: { level: "note", page: 100 },
+    // The book has no rear-mounting or firing-arc rule: an arm mount fires forward here, and no finding is made (audit B s.6).
+    rulesOff: ["placement-rear"],
+    // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun, none for a one-shot launcher (p. 101).
+    minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 101 },
+    // The one special round the book prints: the Clan Arrow IV's FASCAM round (p. 113, audit B D5). Every other special round of the
+    // 1998 book is absent, so its fill is not carried.
+    munitionFills: [{ ammo: ["ammo-thunder-fascam-artillery"], fills: ["arrow-iv"], page: 113 }],
+    // Artemis IV is all-or-none by launcher class, and a head Artemis may serve a centre torso launcher (pp. 113-114, audit B D3).
+    artemis: { perClass: true, headServesCenterTorso: true, page: 113 },
+    // The split list (p. 102) names the Long Tom beside the AC/20-type, Arrow IV, Thumper and Sniper; the 1998 list does not.
+    splitExtra: ["long-tom-artillery"],
+    // A hatchet needs the hand actuator, takes a ton per 15 tons of the 'Mech and is Inner Sphere only; the book has no sword (p. 117).
+    bladeNeeds: "hand",
+    bladePages: { hatchet: 117 },
+    // One TAG to a unit (p. 120); the book prints no such sentence for the ECM suite or the targeting computer (audit B D6, D13).
+    onePerUnit: [{ what: "TAG", stems: ["tag"], page: 120 }],
+    // The book's own page for each finding (design 2.5).
+    checkPages: CHECK_PAGES,
     // The Fusion Engine Table prints a manufacturer beside every rating (p. 103, audit A s.7); its one weight column is the standard one.
     engineMakers: ENGINE_MAKERS,
   },

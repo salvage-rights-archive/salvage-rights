@@ -225,6 +225,12 @@ export interface EditionRules {
   checkPages: Record<string, number>;
   /** Check ids that do not apply: what they check is not in the book. */
   checksOff: string[];
+  /** Rules a check itself respects and this book does not print, by the finding's `rule` (the rear-mounting rule, which the Rules of Warfare
+   * has none of: its arms fire forward, audit B s.6). A finding carrying one of these is not reported; the check's other rules still run. */
+  rulesOff?: string[];
+  /** Items the book lets split between two locations beside the catalog rows that say `splittable`, by catalog id stem: the Rules of Warfare
+   * p. 102 names the Long Tom among the artillery that may split, where the 1998 book's list (p. 120) does not. */
+  splitExtra?: string[];
   /** Its cost tables (pp. 149-151): their pages, and the prices that differ from the current ones (data/cost-master-rules.ts). */
   cost: EditionCost;
   /** The edition whose cost tables price this one's units, where its own book prints none: the Fourth Edition prints one price on each of its box's
