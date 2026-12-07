@@ -4,6 +4,7 @@
 // Value of any kind. Nothing here quotes the book; every page is a printed page read against the page images (rules-of-warfare-audit-A.md
 // sections 5 and 7, -B.md sections 2 and 5, -C.md).
 import { PARTS_IN_EDITION } from "./chassis";
+import { RULES_OF_WARFARE_COST } from "./cost-master-rules";
 import type { EditionDiff } from "./edition-diff";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
 import { ENGINE_MAKERS } from "./sheet";
@@ -104,7 +105,9 @@ const NOT_YET = [
   "bladePages",
   "onePerUnit",
   "checkPages",
-  "cost",
+  // Its own cost tables replace the 1998 book's: no Maximum Tech prices, and the suits it prints are two rows (the 1998 base has no ProtoMech table to drop).
+  "cost.levelThree",
+  "cost.units.suits",
   "levelThree",
   "vehicle",
   "units",
@@ -136,6 +139,11 @@ export const RULES_OF_WARFARE: EditionDiff = {
       "artemis.page": 113,
       "bladePages.hatchet": 117,
       "onePerUnit.0.page": 120,
+      "cost.tables.mech": 123,
+      "cost.tables.infantry": 123,
+      "cost.tables.vehicle": 124,
+      "cost.pricePage": 124,
+      "cost.units.page": 123,
       "omni.page": 106,
       "omni.techBasePage": 99,
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
@@ -183,6 +191,8 @@ export const RULES_OF_WARFARE: EditionDiff = {
     // The Omni choice sits in the sentence about Clan technology (p. 99), and "Outfitting an OmniMech" is pp. 106-107; the readout asks for a
     // Primary alone (CT s.14.2).
     omni: { page: 106, alternateRequired: false, techBases: ["clan"], techBasePage: 99 },
+    // Its own cost tables (pp. 123-124), equal to the 1998 book's rows: the pages, the two battle armor rows and the two rounds it prints no price for (audit C s.3).
+    cost: RULES_OF_WARFARE_COST,
     // The Fusion Engine Table prints a manufacturer beside every rating (p. 103, audit A s.7); its one weight column is the standard one.
     engineMakers: ENGINE_MAKERS,
   },
