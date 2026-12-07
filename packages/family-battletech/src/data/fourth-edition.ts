@@ -30,7 +30,7 @@ export const FOURTH_EDITION: EditionDiff = {
   // The book has none of the 1998 book's pages: every page this edition uses is given by path, and nothing is mapped page for page.
   pages: {
     map: {},
-    byPath: { constructionPage: 40, "typePages.mech": 40 },
+    byPath: { constructionPage: 40, "typePages.mech": 40, "tonnage.page": 40, "underweight.page": 40 },
     // The base describes its Level Two on its p. 6; this book's words for Level One have not been read, and a wrong cite is worse than none.
     byKey: { "levelText.standard": "absent" },
   },
@@ -66,11 +66,18 @@ export const FOURTH_EDITION: EditionDiff = {
   notReady: ["mech"],
   // Level One, then the three the walk reaches (the book's p. 6 and the game's own ladder).
   ruleset: { levels: ["standard", "licensed-noncanon", "fan-made", "unlimited"], levelLabels: { standard: "Level One" } },
+  rules: {
+    // Step 1 of the construction chapter prints the tonnage: 10 to 100 tons in 5-ton steps (r.p40). The structure table already holds the 10
+    // and 15 rows (r.p40); this is the range that lets a BattleMech use them.
+    tonnage: { min: 10, max: 100, step: 5, page: 40 },
+    // The book says the total "may not exceed" the tonnage and nothing of falling short (r.p40, step 1): unused tonnage is a note, not an error
+    // (owner rulings 30 and 32).
+    underweight: { level: "note", page: 40 },
+  },
   // The base's Level Two and Level Three material, its prices, its type and check pages and its construction figures are not this book's:
   // the tasks that read them (2-8) add each with its own page, and none of the base's pages is carried over.
   drop: [
     "typePages.omnimech",
-    "underweight",
     "minimumAmmo",
     "munitionFills",
     "artemis",
