@@ -23,6 +23,7 @@ import { DEFAULT_LEVEL } from "../rules/levels";
 import { fromBlk } from "../rules/vehicle/blk";
 import { vehicleChassisImportLacks, vehicleImportLacks } from "../rules/vehicle/copy";
 import { importVehicleOmniSingle } from "../rules/vehicle/mordel";
+import { importOmniSingle } from "../rules/mordel";
 import type { Lack } from "../rules/copy-edition";
 import { newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
 import { duplicateChassis } from "../rules/omni-core";
@@ -670,7 +671,17 @@ export default function HomePage() {
           const catalog = await loadCatalog();
           const result = fromMtf(text, catalog, edition, new Date().toISOString(), () => crypto.randomUUID());
           if (!result.ok) message = result.message;
-          else {
+          else if (result.fixedIds !== undefined && storage) {
+            // An OmniMech file that marks its pods comes in as a chassis: the base and the file's configuration, saved and opened in the editor.
+            const omni = importOmniSingle(result.record, catalog, () => crypto.randomUUID(), "A unit file holds one configuration.", result.fixedIds);
+            const chassis = fitToEdition(omni.chassis);
+            try {
+              await storage.saveOmni(chassis);
+              void navigate(`/battletech/classic/editor?id=${encodeURIComponent(chassis.id)}`, { state: { notes: [...lackNotes(chassis.editionId, omniImportLacks(chassis, catalog)), ...omni.notes, ...result.notes] } });
+            } catch {
+              message = STORAGE_WRITE_FAILED;
+            }
+          } else {
             // The draft opens with what the edition it is read into lacks of it, as the Mordel import page says it (plan 1998, task 13).
             const draft = fitToEdition(result.record);
             void navigate("/battletech/classic/editor", { state: { draft, notes: [...lackNotes(draft.editionId, importLacks(draft, catalog)), ...result.notes] } });
@@ -1302,7 +1313,7 @@ export default function HomePage() {
             }}
           />
           <p id="bt-mordel-file-hint" className="bt-hint">
-            The 'Mech file (.mtf) or vehicle file (.blk) from a mordel.net unit page. A 'Mech opens in the editor for you to review and is saved only when you save it; a vehicle is saved and opens in the vehicle editor. No key is needed.
+            A MegaMekLab file: the 'Mech file (.mtf) or vehicle file (.blk) MegaMekLab saves, or one from a mordel.net unit page. A 'Mech opens in the editor for you to review and is saved only when you save it; a vehicle is saved and opens in the vehicle editor. No key is needed.
           </p>
         </div>
         <div className="bt-field">

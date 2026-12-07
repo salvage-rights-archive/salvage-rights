@@ -57,8 +57,10 @@ export function readMtf(text: string): MtfLines {
   return out;
 }
 
-/** A slot line with the armored mark taken off ("Hand Actuator (armored)" is a hand actuator, armored). */
-export const plainLine = (line: string): string => line.replace(/\s*\(armored\)\s*$/i, "");
+/** A slot line without the marks MegaMek puts after the item: "(armored)" and an OmniMech's "(OMNIPOD)", in either order. */
+export const plainLine = (line: string): string => line.replace(/(\s*\((?:armored|omnipod)\))+\s*$/i, "");
+/** True for a slot line MegaMek marks as an OmniMech's pod. */
+export const podLine = (line: string): boolean => /\(omnipod\)/i.test(line);
 
 export interface ArmActuators {
   lowerArm: boolean;

@@ -5,7 +5,7 @@
 // note and left for the rules check.
 import { VEHICULAR_STEALTH } from "../../data/chassis";
 import type { Catalog, EquipmentRow } from "../catalog";
-import { artemisAmmoLine, spellings } from "../mordel-files";
+import { artemisAmmoLine, megamekRow, spellings } from "../megamek/names";
 import type { TechBase } from "../mech";
 import { fromMordelVehicle } from "./mordel";
 import type { VehicleMordelImport } from "./mordel";
@@ -136,6 +136,10 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
     for (const t of order) for (const name of names) {
       const row = catalog.match(name, t);
       if (row) return { row, spelling: name };
+    }
+    for (const t of tech ? [tech] : order) {
+      const row = megamekRow(line, t, catalog);
+      if (row) return { row, spelling: row.name };
     }
     return {};
   };
