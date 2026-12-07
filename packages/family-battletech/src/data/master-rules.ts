@@ -7,6 +7,7 @@ import type { EditionCost } from "./cost-master-rules";
 import { MASTER_RULES_REVISED_UNITS } from "./master-rules-units";
 import type { EditionUnits } from "./master-rules-units";
 import type { RulesLevel } from "./chassis";
+import type { SheetHeat } from "./sheet";
 
 /** How the book builds a combat vehicle where it differs from TechManual (pp. 126-129, and the Equipment chapter's "Vehicles" paragraphs). The vehicle code reads this through
  * `rulesetOf(record.editionId).rules?.vehicle`; a ruleset with none keeps the current code. Each "our reading" is stated where the figure is used (rules/vehicle/vehicle.ts). */
@@ -183,6 +184,12 @@ export interface EditionRules {
   constructionPage: number;
   /** The weights a BattleMech may have, where the edition prints a range of its own (Fourth Edition and Rules of Warfare). Absent: the BattleMech range of the construction rules (`MECH_TYPES`). */
   tonnage?: { min: number; max: number; step: number; page: number };
+  /** The book's own heat scale, where it prints one (Fourth Edition, r.p32): the sheet prints its rows and stops where the book does, with no Overflow box.
+   * Absent: the current editions' (`SHEET_HEAT`, data/sheet.ts). */
+  heat?: SheetHeat;
+  /** The manufacturer the book's engine table prints beside each rating (Fourth Edition, Fusion Engine Table, r.p41), by rating; a table with no
+   * manufacturer column has none (owner ruling 27, 2026-12-03). */
+  engineMakers?: Record<number, string>;
   /** false: the book marks no levels and nothing asks for one (a thing it lists is allowed, whatever level the record carries). "by-list": a record has a level, and the level of a thing is the one the
    * book that lists it gives (`Ruleset.equipment` and `Ruleset.parts`): the Master Rules book is Level Two (p. 6) and Maximum Tech, Revised is Level Three (its p. 6). */
   levels: false | "by-list";

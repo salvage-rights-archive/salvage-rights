@@ -69,6 +69,8 @@ export interface SheetFacts {
   /** The rules level, or none where the edition's book marks no levels: the sheet prints no level line then. */
   level: string | undefined;
   year: string | undefined;
+  /** The manufacturer and rating the book's engine table prints, `GM 150`; absent where its table has no manufacturer column (the Fourth Edition's does, r.p41). */
+  engine?: string;
   inventory: InventoryLine[];
   /** `(LRM 5) 24, (AC/10) 10`, or "" when there is no ammunition. */
   ammo: string;
@@ -181,6 +183,12 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
       ? { book: levelThree.book, page: levelThree.largeEngines.page }
       : enginePart?.rulesCite;
   const engineHeat = ruleset.rules === undefined || enginePart?.rules === undefined ? undefined : `${enginePart.rules}${heatCite === undefined ? "" : ` (${heatCite.book}, p. ${String(heatCite.page)})`}`;
+  // The manufacturer the book's engine table prints beside the rating (Fourth Edition r.p41); a table with no such column has none.
+  const makers = ruleset.rules?.engineMakers;
+  const maker = makers === undefined ? undefined : makers[record.chassis.engine.rating];
+  const engine = maker === undefined ? undefined : `${maker} ${String(record.chassis.engine.rating)}`;
+  // A design of the box carries the year its sheet prints beside "Technology Base", a field of the design and not a date the record's (ruling 29).
+  const design = record.year === null ? ruleset.rules?.readyMade?.find((row) => row.id === record.id) : undefined;
   const computed = figureLabel === undefined || imported !== undefined || isBase ? undefined : battleValueOf(record, catalog);
   const beside = computed === undefined ? undefined : bv1Beside(record, catalog);
   // An OmniMech configuration prints the level of its contents, never below Standard; the base prints its pod space where a Battle Value would go.
@@ -201,7 +209,8 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     edition: editionLine(record.editionId, ruleset),
     ...(figureLabel === undefined ? {} : { bvLabel: figureLabel }),
     level: asksLevels(ruleset) ? levelRow(record.omni ? configurationLevel(record, catalog) : levelOfRecord(record, catalog), ruleset).label : undefined,
-    year: record.year === null ? undefined : String(record.year),
+    year: record.year === null ? (design === undefined ? undefined : String(design.year)) : String(record.year),
+    ...(engine === undefined ? {} : { engine }),
     inventory: gothic && options.dazzle === true ? withDazzle(inventoryLines(record, catalog)) : inventoryLines(record, catalog),
     ammo,
     ...(figureLabel === undefined ? {} : {

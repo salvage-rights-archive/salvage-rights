@@ -4,6 +4,7 @@
 // its launcher rows. Nothing here quotes the book; every page is a printed page read against the page images (edition-4th-1996-audit.md).
 import type { EditionDiff } from "./edition-diff";
 import { FOURTH_EDITION_READY_MADE_LIST } from "./fourth-edition-ready-made";
+import { ENGINE_MAKERS, HEAT_EFFECTS } from "./sheet";
 
 /** The Weapons and Equipment Table's rows, r.p45. */
 const ROWS = [
@@ -74,6 +75,11 @@ export const FOURTH_EDITION: EditionDiff = {
     // Step 1 of the construction chapter prints the tonnage: 10 to 100 tons in 5-ton steps (r.p40). The structure table already holds the 10
     // and 15 rows (r.p40); this is the range that lets a BattleMech use them.
     tonnage: { min: 10, max: 100, step: 5, page: 40 },
+    // The Fusion Engine Table prints a manufacturer beside every rating (r.p41), a column the Master Rules tables do not have (audit 3.2; owner ruling 27).
+    engineMakers: ENGINE_MAKERS,
+    // Its heat scale stops at 30 and prints no box above it (r.p32, audit 9.5), so the sheet draws none: the book has no heat above 30. Its thresholds
+    // are the scale's own, equal to every edition's table (audit 9.5), so the effects are not repeated here.
+    heat: { cite: { book: "BattleTech (Fourth Edition)", page: 32 }, top: 30, overflow: false, rows: HEAT_EFFECTS.rows },
     // The book says the total "may not exceed" the tonnage and nothing of falling short (r.p40, step 1): unused tonnage is a note, not an error
     // (owner rulings 30 and 32).
     underweight: { level: "note", page: 40 },

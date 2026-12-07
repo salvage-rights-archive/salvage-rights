@@ -118,7 +118,15 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
   const ammoTop = y + rect.h - 84 - ammo.length * 26;
   return (
     <Frame rect={rect} title="'MECH DATA">
-      {pair("Type:", facts.title, x + 24, y + 74, 28, 480)}
+      {/* The type keeps its line's room shorter where the engine maker takes the far end of it (Fourth Edition r.p41): the longest maker and rating,
+          "Engine: Core Tek 400", is 260 units at this size, so 320 leaves the two apart. */}
+      {pair("Type:", facts.title, x + 24, y + 74, 28, facts.engine === undefined ? 480 : 320)}
+      {facts.engine !== undefined && (
+        <text x={x + rect.w - 24} y={y + 74} fontSize={24} textAnchor="end" fill={INK} data-engine="" {...squeeze(`Engine: ${facts.engine}`, 24, 200)}>
+          <tspan fontWeight={700}>Engine: </tspan>
+          {facts.engine}
+        </text>
+      )}
       <text x={x + 24} y={y + 122} fontSize={24} fontWeight={700} fill={INK}>
         Movement Points:
       </text>

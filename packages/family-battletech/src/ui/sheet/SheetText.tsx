@@ -22,6 +22,7 @@ export default function SheetText({ facts, record, marks = [], heading = "The re
     ...(facts.level === undefined ? [] : [["Rules level", facts.level] as [string, string]]),
     ...(facts.frankenmech ? [["Build", "FrankenMech, built from donor parts"] as [string, string]] : []),
     ...(facts.year === undefined ? [] : [["Year", facts.year] as [string, string]]),
+    ...(facts.engine === undefined ? [] : [["Engine", facts.engine] as [string, string]]),
     ...(facts.gothic ? ([["Frayed MechWarrior", "check box"], ...(facts.gothic.handler ? [["Handler", "check box"]] : []), ...(facts.gothic.searchlight ? [["Searchlight", "check box"]] : [])] as [string, string][]) : []),
     ["Heat sinks", facts.heatSinks.summary],
     ...(facts.engineHeatNote === undefined ? [] : [["Engine heat", facts.engineHeatNote] as [string, string]]),
