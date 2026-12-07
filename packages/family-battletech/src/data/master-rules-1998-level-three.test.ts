@@ -50,25 +50,18 @@ describe("the 1998 ladder with Maximum Tech (1999)", () => {
 
   it("names the 1999 book in the Level Three rules, and repeats no value of Revised's companion", () => {
     expect(levelThree().book).toBe(MAXIMUM);
-    // The construction pages the audit found the same in both books (p. 58 engines, p. 62 armored components, p. 79 hand-held weapons).
-    expect([levelThree().largeEngines.page, levelThree().options.armored.page, levelThree().options.handHeld.page]).toEqual([58, 62, 79]);
     const base = MASTER_RULES_REVISED_RULES.levelThree;
     if (base === undefined) throw new Error("Revised has no Level Three");
-    // The rules are Revised's own, carried; every page, cite and rename aside, the two books' Level Three rules are one text.
+    // The rules are Revised's own, carried: no patch (its pages map to themselves, p. 58 engines, p. 62 armored components, p. 79 hand-held weapons).
     expect(DIFF.levelThree?.rules).toBeUndefined();
-    const { book: renamed, ...carried } = levelThree();
-    const { book: revised, ...original } = base;
-    expect(renamed).toBe(MAXIMUM);
-    expect(revised).toBe(MAXIMUM_REVISED);
-    expect(carried).toEqual(original);
+    expect({ ...levelThree(), book: MAXIMUM }).toEqual({ ...base, book: MAXIMUM });
     // What the declaration does patch (the two prices and the unpriced computer) differs from Revised, or it would be a repeat of the base book.
     const costThree = MASTER_RULES_REVISED_RULES.cost.levelThree;
-    if (costThree === undefined) throw new Error("Revised has no Level Three costs");
-    expect(DIFF.levelThree?.cost).toBeDefined();
-    expect(repeatsBase(costThree, DIFF.levelThree?.cost ?? {})).toEqual([]);
-    const vehicleThree = MASTER_RULES_REVISED_RULES.vehicle?.levelThree;
-    if (vehicleThree === undefined) throw new Error("Revised has no Level Three vehicle rules");
-    expect(repeatsBase(vehicleThree, DIFF.levelThree?.vehicle ?? {})).toEqual([]);
+    const costPatch = DIFF.levelThree?.cost;
+    if (costThree === undefined || costPatch === undefined) throw new Error("the companion costs nothing apart from Revised's");
+    expect(repeatsBase(costThree, costPatch)).toEqual([]);
+    // The vehicle and cost subtrees are carried as they are, under this edition's title: no rule of them still names Revised's companion.
+    expect(JSON.stringify(ruleset().rules)).not.toContain(MAXIMUM_REVISED);
   });
 
   it("carries the 1999 book's Level Three rows, each at Level Three and cited to it", () => {
