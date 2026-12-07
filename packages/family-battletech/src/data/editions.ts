@@ -4,6 +4,7 @@ import { MECH_TYPES } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
+import { RULES_OF_WARFARE as RULES_OF_WARFARE_DIFF } from "./rules-of-warfare";
 import type { GameId } from "./rulesets";
 
 export interface Edition {
@@ -117,7 +118,15 @@ const MASTER_RULES_REVISED_EDITION: Edition = {
   ownUnitTypes: true,
 };
 const MASTER_RULES_1998_EDITION = deriveEdition(MASTER_RULES_REVISED_EDITION, MASTER_RULES_1998_DIFF);
-export const LEGACY_EDITIONS: Edition[] = [MASTER_RULES_REVISED_EDITION, MASTER_RULES_1998_EDITION, deriveEdition(MASTER_RULES_1998_EDITION, FOURTH_EDITION_DIFF)];
+// Newest first: the 1998 book, the Fourth Edition (1996) and the Compendium (1995). The Rules of Warfare builds the BattleMech alone so far, so its
+// other unit types wait for their slices (plan rules-of-warfare).
+export const LEGACY_EDITIONS: Edition[] = [
+  MASTER_RULES_REVISED_EDITION,
+  MASTER_RULES_1998_EDITION,
+  deriveEdition(MASTER_RULES_1998_EDITION, FOURTH_EDITION_DIFF),
+  // The picker names the Compendium by its short title (owner ruling 37); a finding still cites the book's full title.
+  { ...deriveEdition(MASTER_RULES_1998_EDITION, RULES_OF_WARFARE_DIFF), name: "Rules of Warfare (1995)" },
+];
 /** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready, the older ones by the publication of their book,
  * newest first (the `BOOKS` dates, so the picker's order follows the books and not the order of the list here). */
 export const offeredEditions = (): Edition[] => {
@@ -278,6 +287,10 @@ export const BOOKS: Record<string, BookDates> = {
   "BattleTech Master Rules": { printing: "FASA 1707", printed: "1998-01", approx: true, errata: "FASA printings, 1 October 2000", errataDated: "2000-10-01" },
   // The Fourth Edition prints FASA 1604 and its copyright year 1996, with no month.
   "BattleTech (Fourth Edition)": { printing: "FASA 1604, 1996", printed: "1996-01", approx: true },
+  // The Compendium's third printing is dated September 1995 on its credits page; CityTech, Second Edition prints only its year, so its date
+  // is the library copy's (1994-01) and the Compendium is the newer of the two books.
+  "BattleTech Compendium: The Rules of Warfare": { printing: "FASA 1691, third printing September 1995", printed: "1995-09" },
+  "CityTech, Second Edition": { printing: "FASA 1608, corrected second printing", printed: "1994-01", approx: true },
   // A scenario book: it prints only its copyright year (2020), so the month is a placeholder. Cited for the Ram Plate alone.
   "Operational Turning Points: Hanseatic Crusade": { printing: "CGL 35TP025", printed: "2020-01", approx: true },
   // BattleTech: Gothic, dated from the library copies' creation dates (rulebook and sheets 2025-11-29, Primer 2025-03-24). Gothic values

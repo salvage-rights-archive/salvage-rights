@@ -12,6 +12,7 @@ import { ALL_EDITIONS, BOOKS, DEFAULT_EDITION, EDITIONS, ERAS, LEGACY_EDITIONS, 
 import type { Edition, EraRow } from "./editions";
 import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
+import { RULES_OF_WARFARE as RULES_OF_WARFARE_DIFF } from "./rules-of-warfare";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_ONLY_ROWS, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
 import { MAXIMUM_TECH_REVISED_LIST, MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS, MAXIMUM_TECH_REVISED_ROWS } from "./equipment/maximum-tech";
 import { MASTER_RULES_REVISED_RULES } from "./master-rules";
@@ -164,10 +165,16 @@ export const MASTER_RULES_REVISED: Ruleset = {
  * offered while none of its unit types is ready (Task 10 builds the 'Mech and the OmniMech). */
 export const MASTER_RULES_1998: Ruleset = deriveRuleset(MASTER_RULES_REVISED, MASTER_RULES_1998_DIFF);
 export const FOURTH_EDITION: Ruleset = deriveRuleset(MASTER_RULES_1998, FOURTH_EDITION_DIFF);
+export const RULES_OF_WARFARE: Ruleset = deriveRuleset(MASTER_RULES_1998, RULES_OF_WARFARE_DIFF);
 
 export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOTHIC };
 /** The editions that answer for themselves, not as their game does. */
-const EDITION_RULESETS: Record<string, Ruleset> = { "master-rules-revised": MASTER_RULES_REVISED, "master-rules-1998": MASTER_RULES_1998, "fourth-edition": FOURTH_EDITION };
+const EDITION_RULESETS: Record<string, Ruleset> = {
+  "master-rules-revised": MASTER_RULES_REVISED,
+  "master-rules-1998": MASTER_RULES_1998,
+  "fourth-edition": FOURTH_EDITION,
+  "rules-of-warfare": RULES_OF_WARFARE,
+};
 
 /** The edition and each base it is declared against, newest first: `[id]` for an edition with no base, `[]` for none. */
 export function lineage(editionId: string | undefined): string[] {
