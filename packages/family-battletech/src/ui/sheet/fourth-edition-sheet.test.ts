@@ -9,6 +9,7 @@ import { ENGINE_MAKERS } from "../../data/sheet";
 import { rulesetOf } from "../../data/rulesets";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
+import { copyToEdition } from "../../rules/copy-edition";
 import { fourthEditionReadyMechs } from "../../rules/fourth-edition-ready-made";
 import RecordSheet from "./RecordSheet";
 import { sheetFacts } from "./facts";
@@ -80,10 +81,12 @@ describe("the Fourth Edition's heat scale and engine makers", () => {
     expect(container.textContent).not.toContain("Rules level");
   });
 
-  it("prints the box design's own year where the sheet carries it, on a design the player has taken too", () => {
+  it("prints the box design's own year where its sheet carries it, and none for a design copied out of the box", () => {
     expect(sheetFacts(commando(), catalog).year).toBe("2463");
-    // Taken into the player's 'Mechs the design gets an id of its own; the year it prints must still show (the figure rides on the record).
+    // Taken into the player's 'Mechs under an id of its own, the record still cites its sheet, so the year still shows.
     expect(sheetFacts({ ...commando(), id: "8f6d1c2e-taken" }, catalog).year).toBe("2463");
+    // Copied to the 1998 book the design is that book's, which prints no box year: the edition's list has no such sheet.
+    expect(sheetFacts(copyToEdition(commando(), "master-rules-1998", catalog).record, catalog).year).toBeUndefined();
     const { container } = render(createElement(RecordSheet, { record: commando(), catalog }));
     expect(container.textContent).toContain("Year: 2463");
   });

@@ -187,8 +187,11 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   const makers = ruleset.rules?.engineMakers;
   const maker = makers === undefined ? undefined : makers[record.chassis.engine.rating];
   const engine = maker === undefined ? undefined : `${maker} ${String(record.chassis.engine.rating)}`;
-  // A design of the box carries the year its sheet prints beside "Technology Base", a figure of the design and not a date of the record's (ruling 29).
-  const printedYear = record.printedYear ?? (record.year === null ? undefined : record.year);
+  // A design of the box carries the year its sheet prints beside "Technology Base" (ruling 29). The record cites the sheet it came from, so the edition's own
+  // list names the year; a copy into another edition finds no such design there and prints none. It is not the record's date: `year` alone decides that.
+  const sheet = record.source?.kind === "book" ? record.source.cite.page : undefined;
+  const design = sheet === undefined ? undefined : ruleset.rules?.readyMade?.find((row) => row.sheet === sheet);
+  const printedYear = record.year === null ? design?.year : record.year;
   const computed = figureLabel === undefined || imported !== undefined || isBase ? undefined : battleValueOf(record, catalog);
   const beside = computed === undefined ? undefined : bv1Beside(record, catalog);
   // An OmniMech configuration prints the level of its contents, never below Standard; the base prints its pod space where a Battle Value would go.
