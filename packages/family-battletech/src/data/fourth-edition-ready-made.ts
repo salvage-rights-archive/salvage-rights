@@ -235,8 +235,8 @@ export const FOURTH_EDITION_READY_MADE: readonly ReadyMadeSpec[] = [
     // S20: the laser in the left torso fires to the rear, as the sheet's "(R)" prints it.
     sheet: 20, chassis: "Dragon", model: "DRG-1N", tons: 60, engine: 300, heatSinks: 10, year: 2754, cost: 4_293_501,
     armor: { HD: { front: 9 }, CT: { front: 27, rear: 12 }, LT: { front: 16, rear: 8 }, RT: { front: 16, rear: 8 }, LA: { front: 14 }, RA: { front: 14 }, LL: { front: 18 }, RL: { front: 18 } },
-    // The autocannon fills the right arm's fourth to seventh slots, where the hand would be.
-    arms: { RA: { lowerArm: true, hand: false } },
+    // Both arms print a weapon in their fourth slot (the laser left, the autocannon right), so neither has a hand.
+    arms: { LA: { lowerArm: true, hand: false }, RA: { lowerArm: true, hand: false } },
     mounts: {
       LA: [["medium-laser-is", 4]],
       LT: [["medium-laser-is", 0, 1, true], ["ammo-lrm-10-is", 1, 2]],
