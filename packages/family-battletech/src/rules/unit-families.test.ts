@@ -43,8 +43,8 @@ describe("which families an edition builds", () => {
       expect(copyTargets("bcr-tm", family).map((e) => e.id), family).toEqual([TW]);
     }
     // Battle armor is a unit type of Master Rules, Revised too (its book lists the suits), so it may be copied there.
-    expect(copyTargets(TW, "battlearmor").map((e) => e.id)).toEqual(["bcr-tm", MR]);
-    expect(copyTargets("bcr-tm", "battlearmor").map((e) => e.id)).toEqual([TW, MR]);
+    expect(copyTargets(TW, "battlearmor").map((e) => e.id)).toEqual(["bcr-tm", MR, "master-rules-1998"]);
+    expect(copyTargets("bcr-tm", "battlearmor").map((e) => e.id)).toEqual([TW, MR, "master-rules-1998"]);
   });
   it("has no second list on the ruleset", () => {
     expect(Object.keys(rulesetOf(MR))).not.toContain("unitTypes");
@@ -60,9 +60,10 @@ describe("one flag moves every reader", () => {
     if (omni) omni.ready = true;
   });
   it("the new-unit form and the copy list follow a family's flag", () => {
-    expect([familyOffered(MR, "infantry"), copyTargets(TW, "infantry").map((e) => e.id)]).toEqual([true, ["bcr-tm", MR]]);
+    expect([familyOffered(MR, "infantry"), copyTargets(TW, "infantry").map((e) => e.id)]).toEqual([true, ["bcr-tm", MR, "master-rules-1998"]]);
     infantry!.ready = false;
-    expect([familyOffered(MR, "infantry"), copyTargets(TW, "infantry").map((e) => e.id)]).toEqual([false, ["bcr-tm"]]);
+    // Master Rules (1998) declares its own readiness when it is derived from this edition's (diff.notReady), so the flip made here is Master Rules, Revised's alone.
+    expect([familyOffered(MR, "infantry"), copyTargets(TW, "infantry").map((e) => e.id)]).toEqual([false, ["bcr-tm", "master-rules-1998"]]);
   });
   it("the unit-type check, the type choice and the copy's list of what is missing follow an OmniMech's flag", () => {
     const record = bipedRecord({ editionId: MR, unitType: "omnimech", techBase: "inner-sphere", year: null, rulesLevel: "standard" });
@@ -77,11 +78,13 @@ describe("one flag moves every reader", () => {
 describe("where a unit may be copied", () => {
   it("offers only the editions that build the unit's family", () => {
     const ids = (from: string, family: string) => copyTargets(from, family).map((e) => e.id);
-    expect(ids(TW, "mech")).toEqual(["bcr-tm", MR]);
-    expect(ids(TW, "omnimech")).toEqual(["bcr-tm", MR]);
-    expect(ids(MR, "mech")).toEqual([TW, "bcr-tm"]);
-    expect(ids(TW, "vehicle")).toEqual(["bcr-tm", MR]);
-    expect(ids(MR, "vehicle")).toEqual([TW, "bcr-tm"]);
+    // Master Rules (1998) builds the 'Mech and the OmniMech too (plan 1998, task 10), the vehicle too (task 11) and infantry and battle armor too (task 12).
+    expect(ids(TW, "mech")).toEqual(["bcr-tm", MR, "master-rules-1998"]);
+    expect(ids(TW, "omnimech")).toEqual(["bcr-tm", MR, "master-rules-1998"]);
+    expect(ids(MR, "mech")).toEqual([TW, "bcr-tm", "master-rules-1998"]);
+    expect(ids("master-rules-1998", "mech")).toEqual([TW, "bcr-tm", MR]);
+    expect(ids(TW, "vehicle")).toEqual(["bcr-tm", MR, "master-rules-1998"]);
+    expect(ids(MR, "vehicle")).toEqual([TW, "bcr-tm", "master-rules-1998"]);
   });
 });
 

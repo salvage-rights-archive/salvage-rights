@@ -484,7 +484,7 @@ export const dollUnitFromRecord = (record: MechRecord, shields: IDollShields = {
     const max = maxArmor(record), structure = structurePoints(record);
     return {
         layoutId,
-        variant: { armless: false, superheavy: record.tons > 100, ...(record.configuration === "quadvee" ? { pods: record.mounts.some((m) => m.equipmentId === "wheels-clan") ? ("wheels" as const) : ("tracks" as const) } : {}), ...(Object.hasOwn(LAM_VARIANT, record.configuration) ? { lam: LAM_VARIANT[record.configuration] } : {}),
+        variant: { armless: record.levelThree?.armless === true, superheavy: record.tons > 100, ...(record.configuration === "quadvee" ? { pods: record.mounts.some((m) => m.equipmentId === "wheels-clan") ? ("wheels" as const) : ("tracks" as const) } : {}), ...(Object.hasOwn(LAM_VARIANT, record.configuration) ? { lam: LAM_VARIANT[record.configuration] } : {}),
             ...(shields.left || shields.right ? { shields: { left: Boolean(shields.left), right: Boolean(shields.right) } } : {}),
         },
         armor: (loc) => {

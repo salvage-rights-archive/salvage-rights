@@ -21,6 +21,13 @@ describe("the choices", () => {
     expect(levelThreeChoices(bipedRecord({ editionId: "total-warfare", year: 3140, rulesLevel: "experimental" }))).toEqual([]);
     expect(levelThreeChoices(three({ unitType: "omnimech" }))).toEqual([]);
   });
+  it("offers a current edition only the armless 'Mech at Licensed non-canon, under the older book's heading", () => {
+    const tw = bipedRecord({ editionId: "total-warfare", year: 3140, rulesLevel: "licensed-noncanon" });
+    expect(levelThreeChoices(tw).map((c) => c.id)).toEqual(["armless"]);
+    render(<LevelThreePanel record={tw} catalog={catalog} onEdit={vi.fn()} />);
+    expect(screen.getByText("From an earlier book: construction options")).toBeTruthy();
+    expect(screen.getByLabelText(/Armless 'Mech \(Maximum Tech, Revised, p\. 62\)/)).toBeTruthy();
+  });
   it("keep an option the record already uses visible at a lower level, so the checks can speak of it", () => {
     expect(levelThreeChoices(three({ rulesLevel: "standard", levelThree: { armless: true } })).map((c) => c.id)).toEqual(["armless"]);
   });
@@ -43,6 +50,16 @@ describe("the panel", () => {
     const e = three({ levelThree: { utility: true } });
     clear(e);
     expect(e.levelThree).toBeUndefined();
+  });
+  it("takes the arm armor with the arms when the armless option is chosen (Maximum Tech p. 62)", () => {
+    const onEdit = vi.fn();
+    render(<LevelThreePanel record={three()} catalog={catalog} onEdit={onEdit} />);
+    fireEvent.click(screen.getByLabelText(/Armless 'Mech/));
+    const d = three();
+    (onEdit.mock.calls[0]?.[0] as (d: MechRecord) => void)(d);
+    expect(d.levelThree).toEqual({ armless: true });
+    expect(d.armor.LA).toBeUndefined();
+    expect(d.armor.RA).toBeUndefined();
   });
   it("draws nothing where no option is offered", () => {
     const { container } = render(<LevelThreePanel record={three({ rulesLevel: "standard" })} catalog={catalog} onEdit={vi.fn()} />);

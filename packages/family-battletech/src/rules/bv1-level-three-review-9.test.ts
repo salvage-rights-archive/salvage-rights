@@ -78,7 +78,8 @@ describe("one rule for the level of a 'Mech: Level Three rules apply at Level Th
   });
   it("reads the level from the ruleset: Level Three is the level of Maximum Tech's list, and is not read through a stand-in part", () => {
     expect(["standard", "experimental", "licensed-noncanon", "fan-made", "unlimited"].map((level) => atLevelThree({ editionId: MR, rulesLevel: level as MechRecord["rulesLevel"] }))).toEqual([false, true, true, true, true]);
-    expect([atLevelThree({ editionId: MR }), atLevelThree({ editionId: "total-warfare", rulesLevel: "unlimited" }), atLevelThree({ editionId: "gothic", rulesLevel: "unlimited" })]).toEqual([false, false, false]);
+    // A current edition reaches the older book's three dropped options at Licensed non-canon (plan 1998, task 8); Gothic has no such walk.
+    expect([atLevelThree({ editionId: MR }), atLevelThree({ editionId: "total-warfare", rulesLevel: "experimental" }), atLevelThree({ editionId: "total-warfare", rulesLevel: "licensed-noncanon" }), atLevelThree({ editionId: "gothic", rulesLevel: "unlimited" })]).toEqual([false, false, true, false]);
     expect(atLevel(MASTER_RULES_REVISED, "experimental")).toBe(true);
     expect(atLevel(MASTER_RULES_REVISED, "standard")).toBe(false);
   });

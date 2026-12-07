@@ -2,9 +2,12 @@
 // Type Modifiers, Defensive Factors and Speed Factor tables (printed pp. 315-316) and the item values in data/bv.ts, which the 'Mech method
 // shares. Nothing here throws: an item the book prints no BV for is left out of the total and listed in `unvalued`, and `complete` says so.
 import { VEHICULAR_STEALTH } from "../../data/chassis";
-import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, TARGET_MODIFIER, TARGETING_COMPUTER_IDS } from "../../data/bv";
+import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, LAUNCHER_MUNITIONS, TARGET_MODIFIER, TARGETING_COMPUTER_IDS } from "../../data/bv";
 import { AIRBORNE_MOTIVES, VEHICLE_BV, VEHICLE_BV2_NO_BV, motiveOf } from "../../data/vehicle";
-import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, munitionAmmoEntry, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
+import { BV1_LEVEL_THREE } from "../../data/bv1";
+import { apocryphalIn } from "../../data/rulesets";
+import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, launcherAmmo, munitionAmmoEntry, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
+import type { DerivedBv } from "../bv";
 import { bvWithMunition, chosenMunition, grenadeExtraBv } from "../munitions";
 import type { PilotSkills } from "../bv";
 import { isModularArmor, modularPoints } from "../advanced-armor";
@@ -33,6 +36,9 @@ export interface VehicleBvResult {
   noBv?: string[];
   /** Battle Value 1 under an edition with Level Three rules, when one of them changes the figure: the Level Two figure and why it is the one the book's unit tables print. */
   levelThreeNote?: string;
+  /** The items valued by an older edition's rule rather than a printed figure (plan 1998, task 5), with the working and cites. */
+  derived?: DerivedBv[];
+  derivedItems?: string[];
 }
 
 /** Target Movement Modifier for the hexes moved at flank (Total Warfare p. 117), and 1 more for a VTOL or WiGE (Total Warfare pp. 55 and 117; TechManual p. 316 note). A vehicle with
@@ -50,6 +56,9 @@ export const defensiveFactor = (record: Pick<VehicleRecord, "cruise" | "motive">
 export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotSkills = { gunnery: 4, piloting: 5 }): VehicleBvResult {
   const lines: VehicleBvLine[] = [];
   const unvalued: string[] = [];
+  const derived: DerivedBv[] = [];
+  const derivedItems: string[] = [];
+  const apocrypha = apocryphalIn(record.editionId);
   const motive = motiveOf(record.motive);
   // Defensive Battle Rating.
   const armor = assignedArmor(record) + modularPoints(record.mounts); // modular armor adds its points at the armor modifier of the armor beside it (TO:AUE p. 192)
@@ -90,7 +99,13 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
         else ammoBins.push({ weapon: special.id, bv: (special.ammoBv ?? 0) * (facts.tons ?? 0) });
         continue;
       }
-      const entry = ammoBvEntryOf(row.id);
+      const apo = apocrypha.get(row.id);
+      // An older book's round is valued as a ton of the standard ammunition of the launcher it fits (plan 1998, task 5).
+      const entry = ammoBvEntryOf(row.id) ?? (apo === undefined || row.feeds === undefined ? undefined : launcherAmmo(row, launcherRows.map((launcher) => ({ row: launcher }))));
+      if (typeof entry === "string") {
+        unvalued.push(entry);
+        continue;
+      }
       if (entry?.ammoBv === undefined) {
         if (entry === undefined) unvalued.push(row.name);
         continue;
@@ -98,6 +113,10 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
       const value = entry.ammoBv * (facts.tons ?? 0);
       if (entry.options.defensiveAmmo) defensiveAmmo += value;
       else ammoBins.push({ weapon: entry.id, bv: value });
+      if (apo !== undefined) {
+        derived.push({ name: row.name, points: value, working: `valued as a ton of the standard ammunition of the ${catalog.byId(entry.id)?.name ?? entry.id}`, cites: [{ book: apo.listed.book, page: apo.listed.page }, LAUNCHER_MUNITIONS.cite] });
+        derivedItems.push(row.name);
+      }
       continue;
     }
     if (isModularArmor(row.id)) continue; // its points are in the armor total; it has no Battle Value of its own
@@ -135,6 +154,15 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
     }
   }
   if (targetingComputer) for (const w of weapons) if (w.direct) w.bv *= VEHICLE_BV.targetingComputer;
+  // An older edition's targeting system (Maximum Tech, Revised p. 91): its share applies to the direct-fire weapons it links.
+  const apoTargeting = record.mounts.map((m) => rowOf(m, record, catalog)).find((row) => row !== undefined && apocrypha.has(row.id) && BV1_LEVEL_THREE.variableRange.ids.includes(row.id));
+  if (apoTargeting !== undefined) {
+    const apoEntry = apocrypha.get(apoTargeting.id);
+    const factor = 1 + BV1_LEVEL_THREE.variableRange.share;
+    for (const w of weapons) if (w.direct) w.bv *= factor;
+    derived.push({ name: apoTargeting.name, points: 0, working: `${apoTargeting.name}: x${factor} on its direct-fire weapons (Maximum Tech, Revised p. 91)`, cites: [{ book: apoEntry?.listed.book ?? apoTargeting.cite?.book ?? "", page: apoEntry?.listed.page ?? apoTargeting.cite?.page ?? 0 }, { book: BV1_LEVEL_THREE.book, page: BV1_LEVEL_THREE.pages.mech }] });
+    derivedItems.push(apoTargeting.name);
+  }
   // Rear-firing weapons count half; where the forward-arc ones are worth less, they are halved instead. The turret is in no arc.
   const rear = weapons.filter((w) => w.location === "b").reduce((s, w) => s + w.bv, 0);
   const forward = weapons.filter((w) => w.location !== "b" && w.location !== "t").reduce((s, w) => s + w.bv, 0);
@@ -182,5 +210,5 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
   // Incendiary grenades add half the launcher's BV to the unit's base BV, before the skill multiplier (TO:AUE p. 198: a doubtful reading, the book names one-shot weapons).
   if (grenades > 0) lines.push({ label: "Incendiary grenades", value: tidy(grenades), note: "half each launcher's BV, added to the base BV (a doubtful reading of TO:AUE p. 198)" });
   const total = roundHalfUp((defensive + offensive + grenades) * multiplier);
-  return { total, defensive: tidy(defensive), offensive: tidy(offensive), skillMultiplier: multiplier, lines, unvalued, complete: unvalued.length === 0 };
+  return { total, defensive: tidy(defensive), offensive: tidy(offensive), skillMultiplier: multiplier, lines, unvalued, complete: unvalued.length === 0, ...(derivedItems.length === 0 ? {} : { derived, derivedItems }) };
 }

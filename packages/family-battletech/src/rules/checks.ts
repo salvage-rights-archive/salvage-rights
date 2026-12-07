@@ -29,9 +29,9 @@ import {
 } from "../data/chassis";
 import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
-import { buildsUnitType, fanMadeOpen, lendsStarLeague, listed, listedBooks, listedPage, listsOpen, onlyEditionsAllow, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
+import { apocryphalAt, buildsUnitType, fanMadeOpen, lendsStarLeague, levelThreeFor, levelThreeRules, listed, listedBooks, listedPage, listsOpen, onlyEditionsAllow, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
-import { editionName, RETIRED_ERA_IDS } from "../data/editions";
+import { ALL_EDITIONS, editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { ammoFamily, heatSinkTypeOf, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
 import { heatSinkMixAllowed, levelAtLeast, levelIn, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase } from "./levels";
@@ -134,8 +134,10 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
   const rules = rulesetOf(record.editionId).rules;
   // Maximum Tech's very light 'Mechs (p. 64): 10 and 15 tons, a Level Three option of a BattleMech.
   // The level check says a very light 'Mech needs Level Three (one finding, not two), so the weight check accepts the tonnage at any level.
-  const veryLight = type.id === "mech" && rules?.levelThree?.options.veryLight.tons.includes(record.tons) === true;
-  const standard = (record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0) || veryLight;
+  const veryLight = type.id === "mech" && levelThreeRules(rulesetOf(record.editionId))?.options.veryLight.tons.includes(record.tons) === true;
+  // A weight an older book allowed (Maximum Tech p. 64, plan 1998 task 6) is taken at the level the walk offers it at, Licensed non-canon and above.
+  const apoWeight = type.id === "mech" && apocryphalAt(`weight:${String(record.tons)}`, record.editionId, record.rulesLevel) !== undefined;
+  const standard = (record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0) || veryLight || apoWeight;
   // The edition's book has no superheavy band: its 'Mechs weigh 20 to 100 tons (pp. 115-116).
   const superheavy = type.superheavy === true && rules === undefined;
   const heavy = superheavy && record.tons >= SUPERHEAVY.minTons && record.tons <= SUPERHEAVY.maxTons && record.tons % SUPERHEAVY.step === 0;
@@ -289,8 +291,9 @@ function armorCheck({ record, layout, catalog }: CheckInput): Finding[] {
     if (bad.length > 0 || !known) continue;
     const limit = max[loc];
     if (limit === undefined) {
-      // A configuration with no fixed layout is reported by the unsupported check; only the locations we know are checked.
-      if (layout.supported) {
+      // A configuration with no fixed layout is reported by the unsupported check; only the locations we know are checked. A plate with
+      // no points is no armor, and an armless 'Mech keeps none (Maximum Tech p. 62): only a location holding some points is reported.
+      if (layout.supported && a.front + (a.rear ?? 0) > 0) {
         out.push(finding("armor", "error", `This ${record.configuration} has no ${locationName(loc)}, but armor is set there.`, { where, cite: tm(54) }));
       }
       continue;
@@ -598,7 +601,14 @@ function availabilityCheck({ record, catalog }: CheckInput): Finding[] {
     }
     // An edition with its own book builds from that book's list alone, and the book keeps each base to its own equipment. An item of another game is already refused above.
     if (edition && !otherGame && !rowListed(row.id, ruleset) && !listsOpen(ruleset, record.rulesLevel) && !fanMadeOpen(row.rulesLevel, ruleset, record.rulesLevel)) {
-      out.push(finding("availability", "error", notListed(mount.name, edition), { where, cite: constructionCite(edition) }));
+      // A row the book deliberately does not list for this base names its reason (the 1998 Inner Sphere targeting computer is Clan only).
+      const why = edition.unlistedWhy?.[stemOf(row.id)];
+      out.push(
+        finding("availability", "error", why === undefined ? notListed(mount.name, edition) : `${mount.name} is ${why.why}; a 'Mech built under ${edition.name} may not use it.`, {
+          where,
+          cite: why === undefined ? constructionCite(edition) : { book: edition.book, page: why.page },
+        }),
+      );
     }
     // An item only an older edition's book prints: a record of any other edition, current or Gothic, may not carry it.
     if (row.onlyEditions && !rowOffered(row, record.editionId, record.rulesLevel)) {
@@ -1003,7 +1013,10 @@ function unitTypeCheck({ record, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
   const add = (message: string, cite: { book: string; page: number }, where?: Finding["where"]) => out.push(finding("unit-type", "error", message, { where, cite }));
   const ruleset = rulesetOf(record.editionId);
-  if (ruleset.rules && !buildsUnitType(record.editionId, type.id)) {
+  // An edition no type of which is ready yet is not offered (the 1998 book in Task 9): its derived rules are checked without the
+  // "no rules yet" finding, which would otherwise keep every other check from being read.
+  const offered = ALL_EDITIONS.find((edition) => edition.id === record.editionId)?.unitTypes.some((unit) => unit.ready) ?? false;
+  if (ruleset.rules && offered && !buildsUnitType(record.editionId, type.id)) {
     add(`${ruleset.rules.name} has no ${type.label} rules; build this unit under a current edition.`, constructionCite(ruleset.rules), { field: "unitType" });
   }
   if (ruleset.rules && !techBaseOffered(ruleset, record.techBase)) {
@@ -1839,7 +1852,7 @@ function optionFindings(record: MechRecord, layout: Layout, catalog: Catalog, ru
 
 /** What Maximum Tech, Revised keeps from OmniMechs (p. 75): hardened and reactive armor. An OmniMech is the unit type `omnimech` or a record with the Omni mark; the armor types are the chassis' and every patchwork one. */
 function levelThreeCheck({ record, layout, catalog }: CheckInput): Finding[] {
-  const rules = rulesetOf(record.editionId).rules?.levelThree;
+  const rules = levelThreeFor(rulesetOf(record.editionId), record.rulesLevel);
   if (rules === undefined) return [];
   const out: Finding[] = [];
   const book = rules.book;

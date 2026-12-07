@@ -6,7 +6,7 @@
 import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, MYOMER, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import { DEFAULT_EDITION, EDITIONS, offeredEditions, editionName } from "../data/editions";
 import type { Edition } from "../data/editions";
-import { asksLevels, buildsUnitType, familyOffered, lendsStarLeague, levelReread, namesEras, onlyEditionsAllow, partListed, rowOffered, rulesetOf, techBaseOffered } from "../data/rulesets";
+import { apocryphalIn, asksLevels, buildsUnitType, familyOffered, lendsStarLeague, levelReread, namesEras, onlyEditionsAllow, partListed, rowOffered, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import { copyName, fitToEdition, unclaim } from "./edition-fit";
@@ -77,11 +77,12 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
   }
   // The weight: the target's book may stop short of this one's heaviest 'Mechs (the superheavy band has no place in a book with its own rules).
   const limits = type.tonnage;
-  const weighsIn = (rules: Ruleset["rules"]) =>
+  const weighsIn = (rules: Ruleset["rules"], editionId: string) =>
     (record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0) ||
+    apocryphalIn(editionId).has(`weight:${String(record.tons)}`) ||
     (type.superheavy === true && rules === undefined && record.tons >= SUPERHEAVY.minTons && record.tons <= SUPERHEAVY.maxTons && record.tons % SUPERHEAVY.step === 0);
   // Only a weight the source allows is listed: a weight neither allows is the source's own finding, not a difference between the books.
-  if (weighsIn(rulesetOf(record.editionId).rules) && !weighsIn(target.rules)) add(`${record.tons} tons`, `${name} builds ${type.label}s of ${limits.min} to ${limits.max} tons.`);
+  if (weighsIn(rulesetOf(record.editionId).rules, record.editionId) && !weighsIn(target.rules, targetEditionId)) add(`${record.tons} tons`, `${name} builds ${type.label}s of ${limits.min} to ${limits.max} tons.`);
   // The body and the options.
   const body = configurationOf(record.configuration);
   if (body && !partListed("configuration", record.configuration, target)) add(`${body.name} body`);
@@ -113,7 +114,9 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
     const row = catalog.byId(mount.equipmentId);
     if (!row) continue;
     if (!rowOffered(row, targetEditionId)) {
-      add(row.name, row.onlyEditions !== undefined && !onlyEditionsAllow(row.onlyEditions, targetEditionId) ? `Only ${row.onlyEditions.map(targetName).join(" or ")} prints it.` : undefined);
+      // The book may print the item and keep it from the unit (the 1998 book's Clan-only targeting computer, p. 134).
+      const unlisted = target.rules?.unlistedWhy?.[row.id.replace(/-(is|clan)$/, "")];
+      add(row.name, unlisted !== undefined ? `${unlisted.why} (p. ${String(unlisted.page)}).` : row.onlyEditions !== undefined && !onlyEditionsAllow(row.onlyEditions, targetEditionId) ? `Only ${row.onlyEditions.map(targetName).join(" or ")} prints it.` : undefined);
     } else if (lendingEnds && row.techBase === "inner-sphere") {
       add(row.name, "No Inner Sphere equipment for a Clan 'Mech.");
     }
@@ -154,10 +157,18 @@ export function copyChassisToEdition(chassis: OmniChassis, targetEditionId: stri
   return { chassis: copy, lacks };
 }
 
+/** What a copy or an import says of what the edition lacks, in its own words: "Not in <edition>: <what>." with the reason beside it where there is one. */
+export const lackNotes = (targetEditionId: string, lacks: readonly Lack[]): string[] => lacks.map((lack) => `Not in ${editionName(targetEditionId)}: ${lack.what}.${lack.why === undefined ? "" : ` ${lack.why}`}`);
+
 /** What the new editor is told when it opens a copy, in the shape the import page uses for its notes: that it is a copy, from which edition, and each thing the target lacks or the copy leaves off. */
 export function copyState(sourceEditionId: string, targetEditionId: string, lacks: Lack[]): { notes: string[]; notesTitle: string; copied: true } {
-  const notes = [`Copied from ${editionName(sourceEditionId)}.`, ...lacks.map((lack) => `Not in ${editionName(targetEditionId)}: ${lack.what}.${lack.why === undefined ? "" : ` ${lack.why}`}`)];
+  const notes = [`Copied from ${editionName(sourceEditionId)}.`, ...lackNotes(targetEditionId, lacks)];
   return { notes, notesTitle: "Copy notes", copied: true };
+}
+
+/** What the edition an imported unit lands in lacks of it, as the copy says it: the unit read as a current-rules design (Total Warfare's lists, dates and levels) against the edition it landed in. */
+export function importLacks(record: MechRecord, catalog: Catalog): Lack[] {
+  return lacksOf({ ...record, editionId: DEFAULT_EDITION }, record.editionId, catalog);
 }
 
 /** The edition a unit of one family ("protomech", "industrialmech", "omnimech"...) is imported or made under: the stored edition, or, where that edition does not build the family, the

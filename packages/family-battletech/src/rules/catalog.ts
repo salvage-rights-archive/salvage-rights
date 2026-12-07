@@ -5,7 +5,7 @@
 import { isStarLeagueTech } from "../data/chassis";
 import type { RulesLevel, Span } from "../data/chassis";
 import { AMMO_GROUPS, AMMO_OTHER_GROUP, EQUIPMENT_GROUPS, GROUP_ORDER, OTHER_GROUP } from "../data/equipment/groups";
-import { inGame, lendsStarLeague, lineage, onlyEditionsAllow, reachesListed, rowOffered, rulesetOf } from "../data/rulesets";
+import { apocryphalIn, inGame, lendsStarLeague, lineage, onlyEditionsAllow, reachesListed, rowOffered, rulesetOf } from "../data/rulesets";
 import type { GameId } from "../data/rulesets";
 import type { UnitId } from "../data/units";
 import { DEFAULT_UNITS } from "../data/units";
@@ -264,8 +264,10 @@ export type EditionChanges = Record<string, Record<string, EditionRowChange>>;
 
 /** The row as one edition sees it: its own values, that edition's overrides on top, the edition's own table of unit changes, then its game's overlay. */
 function seenIn(row: EquipmentRow, editionId: string, overlays: Overlays, changes: EditionChanges): EquipmentRow {
+  // An older book's item this edition dropped: it is read as the source edition reads it, at Licensed non-canon, cited to the source's list (plan 1998, task 5).
+  const apo = apocryphalIn(editionId).get(row.id);
   // An edition declared against another reads the overrides and the table of unit changes of its base where it has none of its own.
-  const chain = lineage(editionId);
+  const chain = lineage(apo?.from ?? editionId);
   const overrideAt = row.editions === undefined ? undefined : chain.find((id) => Object.hasOwn(row.editions ?? {}, id));
   const override = overrideAt === undefined ? undefined : row.editions?.[overrideAt];
   const overlay = overlays[rulesetOf(editionId).game];
@@ -283,8 +285,10 @@ function seenIn(row: EquipmentRow, editionId: string, overlays: Overlays, change
   // An edition whose levels come from its lists (data/rulesets.ts) sees each row at the level of the list that offers it, and at the level its lists open at where none does.
   const ruleset = rulesetOf(editionId);
   const by = ruleset.rules?.levels === "by-list" && ruleset.equipment !== undefined ? ruleset.equipment.get(row.id) : undefined;
-  const listed: Partial<EquipmentRow> = ruleset.rules?.levels !== "by-list" || ruleset.equipment === undefined ? {} : by ? { rulesLevel: by.level, levelCite: { book: by.book, page: by.page }, levelListed: true } : { rulesLevel: row.rulesLevel === "fan-made" ? "fan-made" : (ruleset.openAt ?? row.rulesLevel), levelListed: true }; // a Fan-made row keeps its level in every edition (ruling 13)
-  return override || ours || change || ruleset.rules?.levels === "by-list" ? { ...row, ...override, ...changed, ...ours, ...listed } : row;
+  const listed: Partial<EquipmentRow> = apo !== undefined
+    ? { rulesLevel: "licensed-noncanon", levelCite: { book: apo.listed.book, page: apo.listed.page }, levelListed: true }
+    : ruleset.rules?.levels !== "by-list" || ruleset.equipment === undefined ? {} : by ? { rulesLevel: by.level, levelCite: { book: by.book, page: by.page }, levelListed: true } : { rulesLevel: row.rulesLevel === "fan-made" ? "fan-made" : (ruleset.openAt ?? row.rulesLevel), levelListed: true }; // a Fan-made row keeps its level in every edition (ruling 13)
+  return override || ours || change || apo !== undefined || ruleset.rules?.levels === "by-list" ? { ...row, ...override, ...changed, ...ours, ...listed } : row;
 }
 
 /** The weapon a round of ammunition is for, whatever its type: the row id without the munition words, so that a superheavy 'Mech's cell may hold two kinds of one weapon's
@@ -324,8 +328,13 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}, cha
     }
   }
 
+  // An item from an edition whose book prints no dates has no date limit in the edition that dropped it (our reading 1 of plan 1998).
+  const undatedApocryphal = (row: EquipmentRow, editionId: string): boolean => {
+    const apo = apocryphalIn(editionId).get(row.id);
+    return apo !== undefined && !rulesetOf(apo.from).dated;
+  };
   const availableBetween: Catalog["availableBetween"] = (row, editionId, from, to) =>
-    !rulesetOf(editionId).dated || inEdition(row, editionId).availability.some((s) => s.from <= to && (s.to === undefined || s.to >= from));
+    undatedApocryphal(row, editionId) || !rulesetOf(editionId).dated || inEdition(row, editionId).availability.some((s) => s.from <= to && (s.to === undefined || s.to >= from));
   const available: Catalog["available"] = (row, editionId, year) => year === null || availableBetween(row, editionId, year, year);
 
   const resolve = (value: number | string, row: EquipmentRow, record: MechRecord, mount: Mount): number | undefined => {

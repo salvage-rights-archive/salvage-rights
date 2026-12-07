@@ -8,14 +8,16 @@ import { MECH_TYPES, PARTS_IN_BOOK, PARTS_IN_EDITION, RULES_LEVELS, partFacts } 
 import type { RulesLevel } from "./chassis";
 import { CURRENT_EDITION_PRINTS, apocryphalWalk, kindOf } from "./apocryphal";
 import type { Apocryphal, WalkStep } from "./apocryphal";
-import { ALL_EDITIONS, BOOKS, DEFAULT_EDITION, EDITIONS, ERAS, LEGACY_EDITIONS, SUB_ERAS } from "./editions";
+import { ALL_EDITIONS, BOOKS, DEFAULT_EDITION, EDITIONS, ERAS, LEGACY_EDITIONS, SUB_ERAS, registerPlayPageMapper } from "./editions";
 import type { Edition, EraRow } from "./editions";
+import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_ONLY_ROWS, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
 import { MAXIMUM_TECH_REVISED_LIST, MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS, MAXIMUM_TECH_REVISED_ROWS } from "./equipment/maximum-tech";
 import { MASTER_RULES_REVISED_RULES } from "./master-rules";
-import type { EditionRules } from "./master-rules";
+import type { EditionLevelThree, EditionRules } from "./master-rules";
 import { unitListing } from "./master-rules-units";
 import type { EditionUnits } from "./master-rules-units";
+import { deriveRuleset } from "./edition-diff";
 import type { PageMap } from "./edition-diff";
 
 /** Which list of which book offers a row or part, at what rules level, on which printed page. */
@@ -76,6 +78,8 @@ export interface Ruleset {
   rules?: EditionRules;
   /** What an older edition lists and this one lacks (data/apocryphal.ts `apocryphalWalk`), each at Licensed non-canon with the older book and page. Absent: none. Nothing offers these yet. */
   apocrypha?: ReadonlyMap<string, Apocryphal>;
+  /** What this edition's book leaves out of the BV1 tables' note A (`data/bv1.ts` `bv1Book`). Absent: Revised's own note, carried whole. */
+  bv1?: { tagMinus?: readonly string[] };
 }
 
 /** What a row with no `games` field belongs to. */
@@ -155,9 +159,13 @@ export const MASTER_RULES_REVISED: Ruleset = {
   rules: MASTER_RULES_REVISED_RULES,
 };
 
+/** BattleTech Master Rules (1998): Master Rules, Revised with the differences of data/master-rules-1998.ts. The edition is not
+ * offered while none of its unit types is ready (Task 10 builds the 'Mech and the OmniMech). */
+export const MASTER_RULES_1998: Ruleset = deriveRuleset(MASTER_RULES_REVISED, MASTER_RULES_1998_DIFF);
+
 export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOTHIC };
 /** The editions that answer for themselves, not as their game does. */
-const EDITION_RULESETS: Record<string, Ruleset> = { "master-rules-revised": MASTER_RULES_REVISED };
+const EDITION_RULESETS: Record<string, Ruleset> = { "master-rules-revised": MASTER_RULES_REVISED, "master-rules-1998": MASTER_RULES_1998 };
 
 /** The edition and each base it is declared against, newest first: `[id]` for an edition with no base, `[]` for none. */
 export function lineage(editionId: string | undefined): string[] {
@@ -170,17 +178,20 @@ export function lineage(editionId: string | undefined): string[] {
 export const onlyEditionsAllow = (only: readonly string[] | undefined, editionId: string | undefined): boolean =>
   only === undefined || lineage(editionId).some((id) => only.includes(id));
 
-/** The page a page of the oldest edition of the lineage is printed on in the book of `editionId`: each edition's page map applied from the root down. undefined where a step has no entry or the book lacks the page. */
-export function bookPage(editionId: string | undefined, rootPage: number): number | undefined {
+/** The page a page of the oldest edition of the lineage is printed on in the book of `editionId`: each edition's page map applied from the root down, with the optional data key's `byKey` entry at a step that has one. undefined where a step has no entry or the book lacks the page. */
+export function bookPage(editionId: string | undefined, rootPage: number, key?: string): number | undefined {
   let page: number | undefined = rootPage;
   for (const id of lineage(editionId).reverse()) {
     const map = rulesetOf(id).pageMap;
     if (map === undefined) continue;
-    const next: number | "absent" | undefined = page === undefined ? undefined : map.map[page];
+    const own = key === undefined ? undefined : map.byKey?.[key];
+    const next: number | "absent" | undefined = page === undefined ? undefined : own ?? map.map[page];
     page = typeof next === "number" ? next : undefined;
   }
   return page;
 }
+// The play citations live in data/editions.ts beside PLAY_RULES; they read pages through this one mapper.
+registerPlayPageMapper((editionId, page, key) => bookPage(editionId, page, key));
 
 /** Adds an edition and its ruleset for a test; returns the undo, which may be called again harmlessly. */
 export function registerEditionForTest(edition: Edition, ruleset: Ruleset): () => void {
@@ -236,13 +247,15 @@ export const listedPage = (id: string, ruleset: Ruleset): number | undefined => 
 export const listedLevel = (kind: "equipment" | "part", key: string, ruleset: Ruleset): ListedBy | undefined => {
   const list = kind === "equipment" ? ruleset.equipment : ruleset.parts;
   // An edition that keeps lists reaches what an older edition lists and it lacks at Licensed non-canon, with the older book and page.
-  return list?.get(key) ?? (list === undefined ? undefined : ruleset.apocrypha?.get(key)?.listed);
+  return list?.get(key) ?? ruleset.apocrypha?.get(key)?.listed;
 };
 
 /** Whether a record of the edition may have the catalog row at all: the edition lists it, and a row only some editions print (`onlyEditions`) names this one.
  * Every place that offers or accepts catalog rows asks this, not `rowListed` alone. */
 export const rowOffered = (row: { id: string; onlyEditions?: readonly string[]; rulesLevel?: RulesLevel }, editionId: string | undefined, level?: RulesLevel): boolean => {
   const ruleset = rulesetOf(editionId);
+  // What an older edition listed and this one dropped is offered at Licensed non-canon (plan 1998, task 5), cited to the older book: the row's own `onlyEditions` names that older edition, so the apocryphal offer stands before it.
+  if (apocryphalAt(row.id, editionId, level) !== undefined) return true;
   return (rowListed(row.id, ruleset) || listsOpen(ruleset, level) || fanMadeOpen(row.rulesLevel, ruleset, level)) && onlyEditionsAllow(row.onlyEditions, editionId);
 };
 
@@ -280,8 +293,8 @@ export const namesEras = (ruleset: Ruleset): boolean => ruleset.eras.length > 0;
 export const listedUnits = (ruleset: Ruleset): EditionUnits | undefined => ruleset.rules?.units;
 
 /** Whether an edition builds a unit type (a 'Mech type, or a family such as vehicle, protomech, aero or infantry): the one answer for every reader (the new-unit form, the unit-type check, the type
- * choices, a type's level and the copy to another edition). An edition that keeps a list of its own (`Edition.ownUnitTypes`) builds what that list marks ready; any other builds every family the
- * tool has, and so does an edition the tool does not know (it reads as Classic). */
+ * choices, a type's level and the copy to another edition). An edition that keeps a list of its own (`Edition.ownUnitTypes`) builds what that list marks ready; any other edition builds every
+ * family the tool has, and so does an edition the tool does not know (it reads as Classic). */
 export function buildsUnitType(editionId: string | undefined, unitType: string): boolean {
   const edition = ALL_EDITIONS.find((e) => e.id === editionId) ?? ALL_EDITIONS.find((e) => e.id === DEFAULT_EDITION);
   return edition?.ownUnitTypes !== true || edition.unitTypes.some((u) => u.id === unitType && u.ready);
@@ -297,10 +310,45 @@ export const partListed = (kind: string, key: string, ruleset: Ruleset): boolean
 export const listedBooks = (ruleset: Ruleset): ReadonlySet<string> =>
   new Set([...(ruleset.equipment?.values() ?? []), ...(ruleset.parts?.values() ?? [])].filter((by) => by.weightFrom !== true).map((by) => by.book));
 
-/** Whether a unit at `level` is built under Maximum Tech's rules as well as the Master Rules book's: the edition has the book (`EditionRules.levelThree`), and the level is the one its list puts its items at, or above. Read from the ruleset, not through
- * any part the list happens to hold. */
-export const atLevelThree = (ruleset: Ruleset, level: RulesLevel | undefined): boolean =>
-  ruleset.rules?.levelThree !== undefined && level !== undefined && rank(readLevel(level, ruleset)) >= rank(ruleset.rules.levelThree.level);
+/** The Level Three rules a record builds by (plan 1998, task 8): its edition's own at that level and above; for an edition with none, the part of the older book's rules the walk's `option:` and `engine:` keys reach at `level`, the older book's cite on each. Only the three dropped keys are held: the armless 'Mech, the additional crew and the low-tech internal combustion engine. */
+function synthesizedLevelThree(ruleset: Ruleset): EditionLevelThree | undefined {
+  const apo = ruleset.apocrypha;
+  if (apo === undefined) return undefined;
+  const dropped = [...apo.keys()].filter((key) => key === "option:armless" || key === "engine:ice-low-tech" || key.startsWith("additional-crew"));
+  if (dropped.length === 0) return undefined;
+  const sourceKey = dropped.find((key) => key === "option:armless") ?? dropped.find((key) => key === "engine:ice-low-tech") ?? dropped[0];
+  const source = sourceKey === undefined ? undefined : apo.get(sourceKey);
+  const three = source === undefined ? undefined : rulesetOf(source.from).rules?.levelThree;
+  if (three === undefined) return undefined;
+  const listed = (key: string) => apo.get(key)?.listed;
+  const armless = listed("option:armless");
+  const ice = listed("engine:ice-low-tech");
+  return {
+    ...three,
+    level: "licensed-noncanon",
+    book: armless?.book ?? ice?.book ?? three.book,
+    options: {
+      ...three.options,
+      veryLight: { ...three.options.veryLight, tons: [] },
+      armless: { page: armless?.page ?? three.options.armless.page },
+      ice: { ...three.options.ice, page: ice?.page ?? three.options.ice.page },
+    },
+    apocryphal: dropped,
+  };
+}
+
+/** The Level Three rules an edition has at any level: its own, or the older book's three dropped keys (see `levelThreeFor`). For the level items, which must name an option's level even when the record is below it. */
+export const levelThreeRules = (ruleset: Ruleset): EditionLevelThree | undefined => ruleset.rules?.levelThree ?? synthesizedLevelThree(ruleset);
+
+/** The Level Three rules a record of `level` builds by: `levelThreeRules` only where its level reaches the book's list, so a record below Licensed non-canon gets none and the level check names what it asks for. */
+export function levelThreeFor(ruleset: Ruleset, level: RulesLevel | undefined): EditionLevelThree | undefined {
+  if (level === undefined) return undefined;
+  const rules = levelThreeRules(ruleset);
+  return rules !== undefined && rank(readLevel(level, ruleset)) >= rank(rules.level) ? rules : undefined;
+}
+
+/** Whether a unit at `level` is built under Maximum Tech's rules as well as the Master Rules book's: the edition has the book (`EditionRules.levelThree`), or an older book's keys the walk reaches at that level. */
+export const atLevelThree = (ruleset: Ruleset, level: RulesLevel | undefined): boolean => levelThreeFor(ruleset, level) !== undefined;
 
 /** Whether a unit at `level` reaches the level of the list that offers an equipment row (`equipment`) or a part (`kind:key`), for an edition that gives levels by list; always where it does not, or no level is asked. */
 export const reachesListed = (kind: "equipment" | "part", key: string, ruleset: Ruleset, level: RulesLevel | undefined): boolean => {
@@ -321,6 +369,8 @@ export function techBaseOffered(ruleset: Ruleset, techBase: string, level?: Rule
 export const partOffered = (kind: string, key: string, editionId: string | undefined, level?: RulesLevel): boolean => {
   const ruleset = rulesetOf(editionId);
   const only = partFacts(kind, key)?.onlyEditions;
+  // The part twin of the apocryphal offer: an older book's option, body or engine, at Licensed non-canon.
+  if (apocryphalAt(`${kind}:${key}`, editionId, level) !== undefined) return true;
   return (partListed(kind, key, ruleset) || listsOpen(ruleset, level)) && onlyEditionsAllow(only, editionId);
 };
 
@@ -406,3 +456,4 @@ const APOCRYPHAL_STEPS: readonly WalkStep[] = [
 export const APOCRYPHAL_WALK: readonly WalkStep[] = APOCRYPHAL_STEPS;
 CLASSIC.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, DEFAULT_EDITION, printedOf);
 MASTER_RULES_REVISED.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-revised", printedOf);
+MASTER_RULES_1998.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-1998", printedOf);
