@@ -1,5 +1,5 @@
 // The heat data block (heat sinks, and the effects of each heat level) and the heat scale down the sheet's right edge.
-import { HEAT_EFFECTS, HEAT_SCALE_TOP } from "../../data/sheet";
+import type { SheetHeat } from "../../data/sheet";
 import Frame from "./Frame";
 import type { Rect } from "./Frame";
 import type { SheetFacts } from "./facts";
@@ -12,7 +12,7 @@ const COLUMN = 10;
 /** Most heat sink circles drawn, however many the record says (a slip of the keys must not hang the page); the printed line keeps the true count. */
 export const MAX_SINKS_DRAWN = 100;
 
-export function HeatData({ rect, facts }: { rect: Rect; facts: SheetFacts }) {
+export function HeatData({ rect, facts, heat }: { rect: Rect; facts: SheetFacts; heat: SheetHeat }) {
   const { x, y } = rect;
   const sinks = facts.heatSinks;
   const drawn = Math.min(sinks.count, MAX_SINKS_DRAWN);
@@ -30,7 +30,7 @@ export function HeatData({ rect, facts }: { rect: Rect; facts: SheetFacts }) {
       <text x={x + 150} y={tableTop - 12} fontSize={20} fontWeight={700} fill={INK}>
         Effects
       </text>
-      {HEAT_EFFECTS.rows.map((row, index) => (
+      {heat.rows.map((row, index) => (
         <g key={row.level} data-heat={row.level}>
           <text x={x + 100} y={tableTop + ROW * index + 12} fontSize={21} textAnchor="end" fill={INK}>
             {row.level}
@@ -41,11 +41,11 @@ export function HeatData({ rect, facts }: { rect: Rect; facts: SheetFacts }) {
         </g>
       ))}
       {/* What the asterisk on the heading stands for: the scale down the sheet's edge stars each level the table lists. */}
-      <text x={x + 24} y={tableTop + ROW * HEAT_EFFECTS.rows.length + 22} fontSize={18} fill={INK} {...squeeze(HEAT_NOTE, 18, rect.w - 48)}>
+      <text x={x + 24} y={tableTop + ROW * heat.rows.length + 22} fontSize={18} fill={INK} {...squeeze(HEAT_NOTE, 18, rect.w - 48)}>
         {HEAT_NOTE}
       </text>
       {facts.engineHeatNote !== undefined && (
-        <text x={x + 24} y={tableTop + ROW * HEAT_EFFECTS.rows.length + 44} fontSize={16} fill={INK} {...squeeze(facts.engineHeatNote, 16, rect.w - 48)}>
+        <text x={x + 24} y={tableTop + ROW * heat.rows.length + 44} fontSize={16} fill={INK} {...squeeze(facts.engineHeatNote, 16, rect.w - 48)}>
           {facts.engineHeatNote}
         </text>
       )}
@@ -64,11 +64,13 @@ export function HeatData({ rect, facts }: { rect: Rect; facts: SheetFacts }) {
   );
 }
 
-/** The heat scale: an Overflow box over the boxes 30 to 0, with an asterisk on each level that has an effect. */
-export function HeatScale({ rect }: { rect: Rect }) {
-  const effects = new Set(HEAT_EFFECTS.rows.map((row) => row.level));
-  const boxes = HEAT_SCALE_TOP + 1;
-  const pitch = (rect.h - 96) / boxes;
+/** The heat scale: the boxes from the top level to 0, with an asterisk on each level that has an effect, and an Overflow box above them where the book's
+ * scale has one (the Fourth Edition's stops at 30, r.p32, and draws none). */
+export function HeatScale({ rect, heat }: { rect: Rect; heat: SheetHeat }) {
+  const effects = new Set(heat.rows.map((row) => row.level));
+  const boxes = heat.top + 1;
+  const boxesTop = heat.overflow ? rect.y + 96 : rect.y + 56;
+  const pitch = (rect.h - (boxesTop - rect.y)) / boxes;
   return (
     <g data-heat-scale="">
       <text x={rect.x + rect.w / 2} y={rect.y + 20} fontSize={20} fontWeight={700} textAnchor="middle" fill={INK}>
@@ -77,13 +79,17 @@ export function HeatScale({ rect }: { rect: Rect }) {
       <text x={rect.x + rect.w / 2} y={rect.y + 44} fontSize={20} fontWeight={700} textAnchor="middle" fill={INK}>
         Scale
       </text>
-      <rect x={rect.x} y={rect.y + 56} width={rect.w} height={34} fill="#fff" stroke={INK} strokeWidth={2} />
-      <text x={rect.x + rect.w / 2} y={rect.y + 79} fontSize={20} textAnchor="middle" fill={INK} textLength={rect.w - 8} lengthAdjust="spacingAndGlyphs">
-        Overflow
-      </text>
+      {heat.overflow && (
+        <>
+          <rect x={rect.x} y={rect.y + 56} width={rect.w} height={34} fill="#fff" stroke={INK} strokeWidth={2} />
+          <text x={rect.x + rect.w / 2} y={rect.y + 79} fontSize={20} textAnchor="middle" fill={INK} textLength={rect.w - 8} lengthAdjust="spacingAndGlyphs">
+            Overflow
+          </text>
+        </>
+      )}
       {Array.from({ length: boxes }, (_, index) => {
-        const level = HEAT_SCALE_TOP - index;
-        const top = rect.y + 96 + index * pitch;
+        const level = heat.top - index;
+        const top = boxesTop + index * pitch;
         return (
           <g key={level} data-level={level}>
             <rect x={rect.x} y={top} width={rect.w} height={pitch} fill="#fff" stroke={INK} strokeWidth={2} />
