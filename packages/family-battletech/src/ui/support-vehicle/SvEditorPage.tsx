@@ -21,7 +21,7 @@ import { SV_HOME, svSheetHref } from "./routes";
 import { downloadSv, openSvStorage } from "./storage";
 import type { SvStorage } from "./storage";
 import "../vehicle/vehicle.scss";
-import { bvLabel, bvSpelled } from "../../data/editions";
+import { bvSpelled, bvWord } from "../../data/editions";
 
 type Loaded =
   | { state: "loading" }
@@ -221,9 +221,9 @@ function FiguresPanel({ record, catalog }: { record: SupportVehicleRecord; catal
   const [open, setOpen] = useState(false);
   return (
     <section className="bt-panel" aria-labelledby="sv-figures">
-      <h2 id="sv-figures">{`${bvSpelled(record.editionId, "support-vehicle")} and cost`}</h2>
+      <h2 id="sv-figures">{`${bvSpelled(record.editionId, "support-vehicle") ?? bvWord(record.editionId, "support-vehicle")} and cost`}</h2>
       <p>
-        <strong>{`${bvLabel(record.editionId, "support-vehicle")} ${bv.total.toLocaleString("en-US")}`}</strong>
+        <strong>{`${bvWord(record.editionId, "support-vehicle")} ${bv.total.toLocaleString("en-US")}`}</strong>
         {`, ${cost.total.toLocaleString("en-US")} C-bills`}
       </p>
       {!bv.complete && <p className="bt-hint">{`Not counted, no printed Battle Value: ${bv.unvalued.join(", ")}.`}</p>}

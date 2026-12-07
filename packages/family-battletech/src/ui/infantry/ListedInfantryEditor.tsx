@@ -3,7 +3,7 @@
 // the book has none of them. The page holds the record's history, as the construction editor does, and every figure is the entry's.
 import { useMemo, useRef } from "react";
 import { Link } from "react-router";
-import { bvLabel } from "../../data/editions";
+import { bvWord } from "../../data/editions";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { FIELD_GUN_ID } from "../../data/infantry-tables";
 import { listedLevel, listedUnits, rulesetOf } from "../../data/rulesets";
@@ -69,7 +69,7 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
     return by === undefined ? page(units.platoons.unitsPage) : by.book === ruleset.rules?.book ? page(by.page) : `${by.book}, ${page(by.page)}`;
   };
   const troopers = entry === undefined ? undefined : startingTroopers(entry, record.techBase);
-  const label = bvLabel(record.editionId, "infantry");
+  const label = bvWord(record.editionId, "infantry");
   const bvLevelThree = listedBv?.cites.some((c) => c.book === three?.book) === true;
   const bvCite = bvLevelThree ? `${three?.book ?? ""}, ${page(BV1_LEVEL_THREE.units.page)}` : page(pages.bv);
   const costCite = cost.cite === undefined ? page(pages.cost) : costCiteText(cost.cite, cost.optionCite, ruleset.rules?.book);
