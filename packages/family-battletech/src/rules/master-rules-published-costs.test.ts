@@ -75,3 +75,74 @@ describe("the published costs of 3025 'Mechs, Maximum Tech's table against ours"
     expect(9_682_000 - cost(atlas)).toBeCloseTo(56_000, 2);
   });
 });
+
+// The 42 'Mech cost cells on which FASA's Maximum Tech (1999) and Maximum Tech, Revised print different figures (maximum-tech-1999-audit.md 5.1, every
+// cell read on the page images of pp. 106-107). The Revised column is displaced by one row from the names for most of its run, which is how the two
+// columns came to differ; the 1999 figures fit their tonnage and technology and the Revised ones do not, so neither is taken as ours until a record
+// sheet settles it (the audit's open point 1). Our own builds for these 'Mechs are not in the tests: the table records both printings side by side.
+const COST_CELLS_1999_AGAINST_REVISED: readonly (readonly [mech: string, maximumTech: number, revised: number])[] = [
+  ["Hermes II HER-5S", 3_456_180, 3_205_160],
+  ["Hermes III HER-4K", 3_200_680, 3_456_180],
+  ["Highlander HGN-733", 8_307_180, 8_423_460],
+  ["Huron Warrior HUR-WO-R4L", 8_279_001, 8_110_001],
+  ["Huron Warrior HUR-WO-R4M", 8_264_001, 8_279_001],
+  ["Hussar HSR-200-D", 2_790_840, 8_264_001],
+  ["Hussar HSR-300-D", 2_563_340, 2_790_840],
+  ["Imp IMP-2E", 9_420_000, 2_563_340],
+  ["Imp IMP-3E", 22_330_000, 9_420_000],
+  ["Jackal JA-KL-1532", 4_567_940, 22_330_000],
+  ["JagerMech JM6-A", 5_514_576, 4_567_940],
+  ["JagerMech JM6-DD", 11_393_526, 5_562_426],
+  ["JagerMech JM6-S", 5_232_426, 11_393_526],
+  ["Javelin JVN-10F", 2_361_840, 5_248_926],
+  ["Javelin JVN-10N", 2_400_840, 2_361_840],
+  ["Javelin JVN-10P", 2_370_940, 2_400_840],
+  ["Jenner IIC", 7_454_025, 2_370_940],
+  ["Jenner JR7-D", 3_198_376, 7_454_025],
+  ["Jenner JR7-F", 3_121_426, 3_198_376],
+  ["Jenner JR7-K", 3_306_376, 3_121_426],
+  ["Katana CRK-5003-2", 7_737_625, 3_306_376],
+  ["King Crab KGC-000", 10_202_000, 7_737_625],
+  ["King Crab KGC-0000", 9_582_000, 10_202_000],
+  ["King Crab KGC-001", 22_948_000, 9_582_000],
+  ["Kingfisher A", 13_439_533, 22_948_000],
+  ["Kingfisher B", 13_924_033, 13_439_533],
+  ["Kingfisher C", 13_193_125, 13_924_033],
+  ["Kingfisher D", 13_265_563, 13_193_125],
+  ["Kingfisher PRIME", 13_017_970, 13_265_563],
+  ["Kintaro KTO-18", 4_699_808, 13_017_970],
+  ["Kintaro KTO-19", 4_749_408, 4_699_808],
+  ["Kintaro KTO-20", 4_921_458, 4_749_408],
+  ["Kodiak", 29_927_334, 4_921_458],
+  ["Komodo KIM-2", 7_740_390, 29_927_334],
+  ["Koshi A (Mist Lynx)", 4_796_355, 7_740_390],
+  ["Koshi B (Mist Lynx)", 4_892_059, 4_796_355],
+  ["Koshi C (Mist Lynx)", 5_199_480, 4_892_059],
+  ["Koshi D (Mist Lynx)", 4_616_668, 5_199_480],
+  ["Koshi PRIME (Mist Lynx)", 4_684_637, 4_616_668],
+  ["Kraken (Bane)", 22_509_000, 4_684_637],
+  ["Lancelot LNC25-01", 13_025_600, 22_509_000],
+  ["Lancelot LNC25-02", 4_769_600, 13_025_600],
+];
+
+describe("the 42 'Mech cost cells Maximum Tech's 1999 printing and the Revised one print differently", () => {
+  it("pins all 42, each figure of the 1999 book beside the Revised book's", () => {
+    expect(COST_CELLS_1999_AGAINST_REVISED.length).toBe(42);
+    expect(new Set(COST_CELLS_1999_AGAINST_REVISED.map(([mech]) => mech)).size).toBe(42);
+    for (const [mech, maximumTech, revised] of COST_CELLS_1999_AGAINST_REVISED) {
+      expect(maximumTech, mech).toBeGreaterThan(0);
+      expect(maximumTech, mech).not.toBe(revised);
+    }
+  });
+
+  it("keeps the five cells only the 1999 printing has, and the five only the Revised one has", () => {
+    const maximumTech = new Set(COST_CELLS_1999_AGAINST_REVISED.map(([, cost]) => cost));
+    const revised = new Set(COST_CELLS_1999_AGAINST_REVISED.map(([, , cost]) => cost));
+    // The audit's five: 3,200,680; 4,769,600; 5,232,426; 5,514,576; 8,307,180 here, and 3,205,160; 5,248,926; 5,562,426; 8,423,460 and a second 8,110,001 there.
+    for (const cell of [3_200_680, 4_769_600, 5_232_426, 5_514_576, 8_307_180]) expect(maximumTech.has(cell), String(cell)).toBe(true);
+    for (const cell of [3_205_160, 5_248_926, 5_562_426, 8_423_460]) expect(maximumTech.has(cell), String(cell)).toBe(false);
+    for (const cell of [3_205_160, 5_248_926, 5_562_426, 8_423_460]) expect(revised.has(cell), String(cell)).toBe(true);
+    // The second 8,110,001 the audit notes is the Huron Warrior's repeat of the Hunchback IIC cost, a row outside these 42.
+    expect(revised.has(8_110_001)).toBe(true);
+  });
+});

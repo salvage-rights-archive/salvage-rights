@@ -315,6 +315,7 @@ describe("arm actuator settings", () => {
     expect(armsOf(quadRecord({ arms }))).toBeUndefined();
     expect(armsOf(lamRecord({ arms }))).toEqual(arms);
     expect(armsOf(bipedRecord({ configuration: "hexapod", arms }))).toEqual(arms); // a body we do not know: nothing is dropped
+    expect(armsOf(bipedRecord({ arms, levelThree: { armless: true } }))).toBeUndefined(); // an armless 'Mech buys none (Maximum Tech p. 62)
   });
 });
 

@@ -170,6 +170,8 @@ export interface EditionLevelThree {
     /** Armored components (p. 62): half a ton a slot, a ton for the cockpit, never ammunition, and a Gauss rifle so armored may not also be under CASE. */
     armored: { stem: string; ammunition: false; gaussStems: readonly string[]; caseStems: readonly string[]; page: number };
   };
+  /** For an edition with no Level Three rules of its own (a current edition at Licensed non-canon): the older book's keys the walk reaches, which are all its Level Three holds (plan 1998, task 8). Absent: the edition's own rules. */
+  apocryphal?: readonly string[];
 }
 
 export interface EditionRules {
@@ -202,6 +204,9 @@ export interface EditionRules {
   bladePages: Record<string, number>;
   /** Equipment a unit may carry only one of, by catalog id stem (ECM p. 136, TAG p. 147, targeting computer p. 148); `what` is how a finding names them. */
   onePerUnit: { what: string; stems: string[]; page: number }[];
+  /** Why the book does not list an item, by catalog id stem, with the page that says so. A finding for a mount of such an item names
+   * this reason instead of the plain "not in the book" words (the Inner Sphere targeting computer is Clan only, p. 134). */
+  unlistedWhy?: Record<string, { why: string; page: number }>;
   /** The page where the book starts the rules of a unit type (the note under Type): BattleMech construction p. 115, OmniMechs p. 129. A type the book has no page for is not listed. */
   typePages: Record<string, number>;
   /** The book's own printed page for the rule a finding rests on, by the finding's `rule` where it has one and else its check id, for a finding whose cite names another book.

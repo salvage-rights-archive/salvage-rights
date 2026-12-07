@@ -252,6 +252,9 @@ describe("where a unit may be copied", () => {
     expect(ids(TW)).not.toContain(TW);
     expect(ids(MR)).toContain(TW);
     expect(ids(MR)).not.toContain(MR);
+    // The 1998 book builds the 'Mech, so a 'Mech may be copied to and from it (plan 1998, task 10).
+    expect(ids(TW)).toContain("master-rules-1998");
+    expect(ids("master-rules-1998")).toContain(MR);
   });
 });
 

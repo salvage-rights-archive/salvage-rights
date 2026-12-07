@@ -6,6 +6,7 @@ import { bookName, bvLabel, bvSpelled, playCites } from "../../data/editions";
 import { rulesetOf } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
 import { battleValueOf } from "../../rules/battle-value";
+import { bv1Beside } from "../../rules/bv-both";
 import type { BvResult } from "../../rules/bv";
 import { unitCost } from "../../rules/cost";
 import type { UnitCost } from "../../rules/cost";
@@ -190,6 +191,10 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
   const own = ruleset.rules;
   const costCite = own ? `${bookName(own.book)}, pp. ${String(own.cost.tables.mech)}-${String(own.cost.pricePage)}` : `${bookName("TechManual")}, p. 285, errata v8.0`;
   const name = bvLabel(record.editionId, mechTypeOf(record).id);
+  // A record carrying an older edition's item shows that edition's BV1 beside the BV2 (plan 1998, task 5).
+  const beside = useMemo(() => (name === "BV2" ? bv1Beside(deferred, catalog) : undefined), [deferred, catalog, name]);
+  const besideText = beside === undefined ? undefined : `BV1 ${beside.atLeast ? "at least " : ""}${number(beside.total)} (${beside.book})`;
+  const derivedText = (bv.derivedItems ?? []).length === 0 ? undefined : (bv.derivedItems ?? []).join(", ");
   const spelled = bvSpelled(record.editionId, mechTypeOf(record).id);
   const sourceBv = record.source?.values.battleValue;
   // A source's figure (mordel.net, a printed sheet) is always BV2: it is never compared with a BV1 figure, only noted as the source's.
@@ -251,6 +256,8 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
       <p className="bt-calc__figure" data-testid="bv-total">
         {bvText}
       </p>
+      {besideText !== undefined && <p className="bt-calc__beside" data-testid="bv1-beside">{besideText}</p>}
+      {derivedText !== undefined && <p className="bt-hint" data-testid="bv-derived">{`Valued as: ${derivedText}.`}</p>}
       {printedBook && compared !== undefined && (
         <p className="bt-calc__printed" data-testid="bv-printed">{changedBook ? `The sheet printed ${number(compared)} before the changes; the figure above is calculated, pilot 4/5.` : `As printed on the sheet: ${number(compared)}`}</p>
       )}

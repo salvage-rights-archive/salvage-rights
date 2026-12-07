@@ -45,7 +45,9 @@ import {
   PROTOTYPE_IMPROVED_JUMP_JET,
   WEAPON_BV,
 } from "../data/bv";
+import { BV1_LEVEL_THREE } from "../data/bv1";
 import { oneShotId } from "../data/equipment/one-shot";
+import { apocryphalIn } from "../data/rulesets";
 import type { BvGroup, BvOptions } from "../data/bv";
 import { clanStructure } from "./case";
 import { physicalDamage, talonsAddedDamage } from "./formulas";
@@ -74,6 +76,15 @@ export interface WeaponLine {
   /** How it entered the Weapon Battle Rating: "full", "half" (past Heat Efficiency), "no heat", or (Battle Value 1 only) "rear half": a rear-firing weapon counted at half. */
   counted: "full" | "half" | "no heat" | "rear half";
   notes: string[];
+  /** Set where the item is one an older edition lists and this one dropped: the rule its BV2 is worked by (our reading 2 of plan 1998). */
+  derived?: DerivedBv;
+}
+/** A figure no current book prints for an item the current edition dropped, worked by a current rule and marked as derived. */
+export interface DerivedBv {
+  name: string;
+  points: number;
+  working: string;
+  cites: { book: string; page: number }[];
 }
 export interface BvResult {
   /** Final Battle Value with the pilot's skills applied, rounded. */
@@ -125,6 +136,9 @@ export interface BvResult {
   };
   modifiers: { smallCockpit: boolean; torsoCockpit: boolean; tsm: boolean; industrialTsm: boolean; noFireControl: boolean };
   unvalued: Unvalued[];
+  /** Items of the record that an older edition lists and this one dropped, each valued by a derived rule (plan 1998, reading 2). */
+  derivedItems?: string[];
+  derived?: DerivedBv[];
   /** Items counted as 0 because the books say equipment in none of their BV tables counts as 0 (TO:AUE p. 192); under Battle Value 1, the items the tables mark as having no BV of their own. */
   zeroByRule: Unvalued[];
   /** Battle Value 1 under an edition with Level Three rules, when one of them changes the figure: what the unit comes to at Level Two, and why that is the figure the book's unit tables print (Maximum Tech, Revised p. 6). */
@@ -183,7 +197,7 @@ export function ammoBvEntryOf(id: string): { id: string; ammoBv?: number; option
 /** The launcher ammunition a munition counts as: the ammunition entry of the missile launcher on the unit that the munition feeds. A reason, in
  * place of an entry, when the unit has no such launcher or has launchers whose ammunition is worth different amounts (so which one the bin
  * is for is not known). Launchers with the same ammunition BV give the same figure whichever is meant; the first one holds the bin. */
-function launcherAmmo(row: EquipmentRow, items: { row: EquipmentRow }[]): Entry | string {
+export function launcherAmmo(row: EquipmentRow, items: { row: EquipmentRow }[]): Entry | string {
   const found = new Map<string, Entry>();
   for (const { row: launcher } of items) {
     const family = /^(lrm|srm|mml|atm)-\d+-(is|clan)$/.exec(launcher.id)?.[1] as "lrm" | "srm" | "mml" | "atm" | undefined;
@@ -281,6 +295,10 @@ const CASE_II_IDS =["case-ii-is", "case-ii-clan"];
 export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSkills = { gunnery: 4, piloting: 5 }): BvResult {
   const unvalued: Unvalued[] = [];
   const zeroByRule: Unvalued[] = [];
+  // An older edition's items, which this one dropped (plan 1998, task 5): each is valued by a current rule and marked derived.
+  const apocrypha = apocryphalIn(record.editionId);
+  const derived: DerivedBv[] = [];
+  const derivedItems: string[] = [];
   /** An item with no table line: 0 by the books' rule if it is equipment from TechManual or Tactical Operations, else reported
    * as unvalued. Ammunition is never 0 by that rule: a special munition carries its launcher's ammunition BV (TO:AUE p. 198). */
   const unlisted = (item: { mount: Mount; row: EquipmentRow }, why: string) => {
@@ -526,6 +544,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
     rearHalf: boolean;
     mod: number;
     notes: string[];
+    derived?: DerivedBv;
   }
   const weapons: W[] = [];
   for (const item of items) {
@@ -596,6 +615,9 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
     } else note(mount, mount.name, "not linked to a launcher, so its bonus is not counted");
   }
   const tc = has(TARGETING_COMPUTER_IDS);
+  // An older edition's targeting system (Maximum Tech, Revised p. 91): its share applies to the direct-fire weapons it links, as the targeting computer's does.
+  const apoTargeting = items.find(({ row }) => apocrypha.has(row.id) && BV1_LEVEL_THREE.variableRange.ids.includes(row.id));
+  const apoTargetingEntry = apoTargeting === undefined ? undefined : apocrypha.get(apoTargeting.row.id);
   // The Actuator Enhancement System: x1.25 on the weapons in its arm, physical weapons included, ammunition not (TO:AUE p. 192).
   const aes = BV_RULE_ITEMS.aes;
   const drone = has(BV_RULE_ITEMS.drone.ids);
@@ -614,6 +636,13 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       w.mod *= BV_METHOD.targetingComputer;
       w.notes.push("targeting computer: x1.25");
     }
+    if (apoTargeting !== undefined && apoTargetingEntry !== undefined && w.item.row.directFire) {
+      const factor = 1 + BV1_LEVEL_THREE.variableRange.share;
+      w.mod *= factor;
+      w.notes.push(`${apoTargeting.row.name}: x${factor}`);
+      w.derived = { name: apoTargeting.row.name, points: 0, working: `${apoTargeting.row.name}: x${factor} on its direct-fire weapons (Maximum Tech, Revised p. 91)`, cites: [{ book: apoTargetingEntry.listed.book, page: apoTargetingEntry.listed.page }, { book: BV1_LEVEL_THREE.book, page: BV1_LEVEL_THREE.pages.mech }] };
+      derivedItems.push(apoTargeting.row.name);
+    }
     if (w.rearHalf) w.mod *= BV_METHOD.halved;
   }
 
@@ -624,14 +653,14 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const hot = weapons.filter((w) => w.heat > 0).sort((a, b) => b.mod - a.mod || a.heat - b.heat);
   for (const w of weapons.filter((x) => x.heat === 0)) {
     weaponRating += w.mod;
-    lines.set(w.item.mount.id, { mountId: w.item.mount.id, name: w.item.mount.name, unmodifiedBv: w.bv, modifiedBv: w.mod, heat: w.heat, counted: "no heat", notes: w.notes });
+    lines.set(w.item.mount.id, { mountId: w.item.mount.id, name: w.item.mount.name, unmodifiedBv: w.bv, modifiedBv: w.mod, heat: w.heat, counted: "no heat", notes: w.notes, ...(w.derived === undefined ? {} : { derived: w.derived }) });
   }
   let running = 0;
   let exceeded = false;
   for (const w of hot) {
     const half = totalHeat > heatEfficiency && exceeded;
     weaponRating += half ? w.mod * BV_METHOD.halved : w.mod;
-    lines.set(w.item.mount.id, { mountId: w.item.mount.id, name: w.item.mount.name, unmodifiedBv: w.bv, modifiedBv: w.mod, heat: w.heat, counted: half ? "half" : "full", notes: w.notes });
+    lines.set(w.item.mount.id, { mountId: w.item.mount.id, name: w.item.mount.name, unmodifiedBv: w.bv, modifiedBv: w.mod, heat: w.heat, counted: half ? "half" : "full", notes: w.notes, ...(w.derived === undefined ? {} : { derived: w.derived }) });
     if (totalHeat > heatEfficiency && !exceeded) {
       running += w.heat;
       if (running >= heatEfficiency) exceeded = true; // this weapon is still at full value
@@ -644,7 +673,8 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   const ammoBv = new Map<string, number>();
   for (const { mount, row, tons } of items) {
     if (row.kind !== "ammunition" || defensiveMunitionBv(row) !== undefined) continue;
-    const resolved = AMMO.get(row.id) ?? (LAUNCHER_MUNITIONS.stems.includes(stemOf(row.id)) ? launcherAmmo(row, items) : (deadFireAmmo(row, items) ?? factoredAmmo(row, items)));
+    const apo = apocrypha.get(row.id);
+    const resolved = AMMO.get(row.id) ?? (apo !== undefined && row.feeds !== undefined ? launcherAmmo(row, items) : (LAUNCHER_MUNITIONS.stems.includes(stemOf(row.id)) ? launcherAmmo(row, items) : (deadFireAmmo(row, items) ?? factoredAmmo(row, items))));
     const entry = typeof resolved === "string" ? undefined : resolved;
     if (!entry) {
       unlisted({ mount, row }, typeof resolved === "string" ? resolved : "ammunition whose BV the books do not print");
@@ -652,7 +682,13 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
     }
     if (entry.options.defensiveAmmo) continue;
     // BV per ton, taken in proportion for a bin of other than a ton (the book prints the full-ton rule for 'Mechs only).
-    ammoBv.set(entry.id, (ammoBv.get(entry.id) ?? 0) + (entry.ammoBv ?? 0) * binTons(tons));
+    const points = (entry.ammoBv ?? 0) * binTons(tons);
+    ammoBv.set(entry.id, (ammoBv.get(entry.id) ?? 0) + points);
+    if (apo !== undefined) {
+      const launcher = catalog.byId(entry.id)?.name ?? entry.id;
+      derived.push({ name: row.name, points, working: `valued as a ton of the standard ammunition of the ${launcher}`, cites: [{ book: apo.listed.book, page: apo.listed.page }, LAUNCHER_MUNITIONS.cite] });
+      derivedItems.push(row.name);
+    }
   }
   let ammunition = 0;
   for (const [id, bv] of ammoBv) ammunition += WEAPONS.has(id) ? Math.min(bv, modelBv.get(id) ?? 0) : bv;
@@ -677,9 +713,15 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
     } else if (MACHINE_GUN_ARRAY_IDS.includes(row.id)) {
       const guns = weapons.filter((w) => /machine-gun-(is|clan)$/.test(w.item.row.id) && w.item.mount.location === mount.location);
       equipment += BV_METHOD.machineGunArray * guns.reduce((s, w) => s + w.bv, 0);
-    } else if (entry && !entry.options.defensive) equipment += entry.bv * (row.kind === "weapon" && aesArms.has(mount.location) ? aes.weaponFactor : 1);
+    }     else if (entry && !entry.options.defensive) equipment += entry.bv * (row.kind === "weapon" && aesArms.has(mount.location) ? aes.weaponFactor : 1);
     else if (mine !== undefined) equipment += mine;
-    else if (!entry && !LAM_BV.fuelSlotIds.includes(row.id) && own(CASE_ROWS, row.id) === undefined) unlisted({ mount, row }, "the books print no Battle Value for it");
+    else if (apoTargeting?.row.id === row.id) continue; // counted on the weapons it links, above
+    else if (apocrypha.has(row.id) && BV1_LEVEL_THREE.noRule.some((stem) => stemOf(row.id) === stem)) {
+      // Maximum Tech's chapter gives these no Battle Value effect of their own (p. 90).
+      derived.push({ name: row.name, points: 0, working: "no significant effect on Battle Value (Maximum Tech, Revised p. 90)", cites: [{ book: BV1_LEVEL_THREE.book, page: BV1_LEVEL_THREE.pages.general }] });
+      derivedItems.push(row.name);
+      continue;
+    } else if (!entry && !LAM_BV.fuelSlotIds.includes(row.id) && own(CASE_ROWS, row.id) === undefined) unlisted({ mount, row }, "the books print no Battle Value for it");
   }
 
   // Industrial TSM counts the tonnage 1.15 times (v4.1, Calculate Weapon Battle Rating, step 8); it is not TSM for movement or physical damage.
@@ -741,6 +783,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
     },
     modifiers: { smallCockpit, torsoCockpit, tsm, industrialTsm, noFireControl },
     unvalued,
+    ...(derivedItems.length === 0 ? {} : { derivedItems, derived }),
     zeroByRule,
   };
 }

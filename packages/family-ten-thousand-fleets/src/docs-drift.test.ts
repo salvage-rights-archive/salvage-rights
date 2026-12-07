@@ -25,7 +25,7 @@ const equipmentDoc = resolve(
 );
 
 const statted = (text: string): string[] =>
-  [...text.matchAll(/statted as `([a-z0-9-]+)`/g)].map((match) => match[1]);
+  [...text.matchAll(/statted as `([a-z0-9-]+)`/g)].map((match) => match[1] ?? "");
 
 describe("docs drift: equipment", () => {
   const text = readFileSync(equipmentDoc, "utf8");
