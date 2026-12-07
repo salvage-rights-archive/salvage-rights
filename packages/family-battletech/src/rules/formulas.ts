@@ -76,6 +76,7 @@ const SCALED: Record<string, Scaled> = {
   "fuel-tank-tons": { of: "engine", divide: 10, round: "ceil-half" },
   // Booby trap (p. 108): a tenth of the 'Mech, up to the half ton.
   "booby-trap": { of: "tons", divide: 10, round: "ceil-half" },
+  "chain-drape": { of: "tons", divide: 10, round: "ceil-half" },
   // Drone operating system (TO:AUE p. 118): a tenth of the unit, up to the half ton, plus the half-ton sensor system the rules require with it, counted as part of the item.
   "drone-os-tons": { of: "tons", divide: 10, round: "ceil-half", add: 0.5 },
   // Supercharger (p. 156): a tenth of the engine's weight, up to the half ton.
@@ -105,14 +106,15 @@ export const FORMULAS: Record<string, Formula> = {
   // A fuel tank takes a slot for each ton of its weight, or part of one (TechManual p. 244).
   "fuel-tank-slots": (row, record, catalog, mount) => Math.ceil(FORMULAS["fuel-tank-tons"]?.(row, record, catalog, mount) ?? 0),
   // Turret (TechManual p. 98, Combat Vehicle construction): a tenth of the weight of everything mounted in it, up to the half ton. What is
-  // mounted in a turret is every mount whose `linkedTo` is the turret mount's id; a turret inside a turret is not counted.
+  // mounted in a turret is every mount whose `linkedTo` is the turret mount's id; a turret inside a turret is not counted, nor the armored
+  // component that armors the turret itself (it is linked to the turret too, and is weighed from the turret's slots, not held in it).
   "turret-tons": (_row, record, catalog, mount) => {
     if (!mount) return 0;
     let held = 0;
     for (const other of record.mounts) {
       if (other.linkedTo !== mount.id || other.id === mount.id) continue;
       const row = other.equipmentId === null ? undefined : catalog.byId(other.equipmentId);
-      if (row?.tons === "turret-tons") continue;
+      if (row?.tons === "turret-tons" || row?.tons === "armored-component-tons") continue;
       held += catalog.factsOf(other, record)?.tons ?? 0;
     }
     return ceilHalf(held / 10) || 0; // an empty turret is 0, not -0

@@ -3,8 +3,11 @@
 // structure and armor slots and the items named as MegaMek names them. A resolved OmniMech configuration marks its pods "(OMNIPOD)".
 // What reads it back is `fromMtf` (rules/mordel-files.ts); the corpus test checks that a file read, written and read again is the same.
 import type { Catalog } from "../catalog";
-import { LOCATION_NAMES, layout, walkMP } from "../mech";
+import { ARMOR as ARMOR_TYPES, STRUCTURE_TYPES } from "../../data/chassis";
+import { LOCATION_NAMES, armorTypeAt, donorTons, layout, patchworkActive, walkMP } from "../mech";
 import type { LocationCode, MechRecord, Mount } from "../mech";
+import { altNameFacing } from "../alt-names";
+import { loadedAsOf, munitionName } from "./munitions";
 import { megamekName } from "./names";
 
 const title = (id: string) =>
@@ -15,7 +18,7 @@ const title = (id: string) =>
     .join(" ");
 
 /** Our part ids to the words MegaMek writes; an id not listed is written as its title-cased words. */
-const ENGINE: Record<string, string> = { standard: "Fusion", xl: "XL", "xl-clan": "XL", light: "Light", compact: "Compact", xxl: "XXL", "xxl-clan": "XXL", ice: "ICE", "fuel-cell": "Fuel Cell", fission: "Fission" };
+const ENGINE: Record<string, string> = { standard: "Fusion", xl: "XL", "xl-clan": "XL", light: "Light", compact: "Compact", xxl: "XXL", "xxl-clan": "XXL", ice: "ICE", "fuel-cell": "Fuel Cell", fission: "Fission", large: "Large Fusion", "large-xl": "Large XL", "large-xl-clan": "Large XL", "large-xxl": "Large XXL", "large-xxl-clan": "Large XXL", "large-ice": "Large ICE" };
 const GYRO: Record<string, string> = { standard: "Standard Gyro", compact: "Compact Gyro", "heavy-duty": "Heavy Duty Gyro", xl: "XL Gyro", superheavy: "Superheavy Gyro", none: "None" };
 const COCKPIT: Record<string, string> = {
   standard: "Standard Cockpit",
@@ -33,7 +36,7 @@ const COCKPIT: Record<string, string> = {
   interface: "Interface Cockpit",
   "interface-clan": "Interface Cockpit",
 };
-const STRUCTURE: Record<string, string> = { standard: "Standard", "endo-steel": "Endo Steel", "endo-steel-clan": "Endo Steel", composite: "Composite", "endo-composite": "Endo-Composite", "endo-composite-clan": "Endo-Composite", reinforced: "Reinforced", industrial: "Industrial" };
+const STRUCTURE: Record<string, string> = { standard: "Standard", "endo-steel": "Endo Steel", "endo-steel-clan": "Endo Steel", composite: "Composite", "endo-composite": "Endo-Composite", "endo-composite-clan": "Endo-Composite", reinforced: "Reinforced", industrial: "Industrial", "prototype-endo-steel": "Endo Steel Prototype" };
 const ARMOR: Record<string, string> = {
   standard: "Standard",
   "ferro-fibrous": "Ferro-Fibrous",
@@ -54,6 +57,7 @@ const ARMOR: Record<string, string> = {
   commercial: "Commercial",
   primitive: "Primitive",
   industrial: "Industrial",
+  "prototype-ferro-fibrous": "Ferro-Fibrous Prototype",
 };
 const MYOMER: Record<string, string> = { tsm: "Triple-Strength", "industrial-tsm": "Industrial Triple-Strength", "super-cooled": "Super-Cooled" };
 const HEAT_SINKS: Record<string, string> = { single: "Single", double: "IS Double", "double-clan": "Clan Double", compact: "Compact", laser: "Laser" };
@@ -62,6 +66,13 @@ const LEVEL: Record<string, number> = { introductory: 1, standard: 2, advanced: 
 
 const word = (table: Record<string, string>, id: string) => (Object.hasOwn(table, id) ? (table[id] ?? title(id)) : title(id));
 const clanPart = (id: string, record: MechRecord) => id.endsWith("-clan") || (record.techBase === "clan" && !id.endsWith("-is"));
+/** Armor MegaMek has under one tech base only, where the books give it both (MegaMek's heat-dissipating armor is the Inner Sphere's). */
+const MEGAMEK_ARMOR_BASE: Record<string, "inner-sphere" | "clan"> = { "heat-dissipating": "inner-sphere" };
+/** Whether an armor type is written as the Clans': its one tech base where it has one (Clan ferro-lamellor on an Inner Sphere 'Mech), else the unit's. */
+const clanArmor = (type: string, record: MechRecord): boolean => {
+  const base = MEGAMEK_ARMOR_BASE[type] ?? ARMOR_TYPES.types[type]?.techBase;
+  return base === "clan" ? true : base === "inner-sphere" ? false : clanPart(type, record);
+};
 
 /** The order MegaMek writes the locations in, for each body. */
 const ORDER: Record<string, LocationCode[]> = {
@@ -96,17 +107,34 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   put("chassis", record.name.chassis);
   put("model", record.name.model);
   lines.push("");
-  put("Config", `${word(CONFIG, record.configuration)}${omni ? " OmniMek" : ""}`);
+  put("Config", `${word(CONFIG, record.configuration)}${omni ? " OmniMek" : record.frankenmech ? " FrankenMek" : ""}`);
   put("techbase", record.techBase === "mixed" ? "Mixed (IS Chassis)" : clan ? "Clan" : "Inner Sphere");
   if (record.year !== null) put("era", record.year);
   put("rules level", LEVEL[record.rulesLevel ?? "standard"] ?? 2);
   lines.push("");
   put("mass", record.tons);
   put("engine", `${String(ch.engine.rating)} ${word(ENGINE, ch.engine.type)}${engineClan ? " (Clan) Engine" : " Engine(IS)"}`);
-  put("structure", `${clanPart(ch.structure, record) && ch.structure !== "standard" ? "Clan" : clan ? "Clan" : "IS"} ${word(STRUCTURE, ch.structure)}`);
+  const structureWords = (type: string, clanType: boolean) => `${clanType ? "Clan" : "IS"} ${word(STRUCTURE, type)}`;
+  const chassisClan = (type: string) => (clanPart(type, record) && type !== "standard") || clan;
+  // A FrankenMech's hybrid structure: "structure:Hybrid", then each location's type and its donor's tons (Campaign Operations p.213).
+  const hybrid = Object.keys(record.frankenmech?.structures ?? {}).length > 0;
+  if (hybrid) {
+    put("structure", "Hybrid");
+    for (const loc of locations) {
+      const type = record.frankenmech?.structures?.[loc] ?? ch.structure;
+      put(`${loc} structure`, `${type === "standard" ? "Standard" : structureWords(type, chassisClan(type))}:${String(donorTons(record, loc))}`);
+    }
+  } else {
+    // Standard structure is the same on either tech base: written bare unless the record names its base.
+    put("structure", ch.structure === "standard" && ch.structureTech === undefined ? "Standard" : structureWords(ch.structure, chassisClan(ch.structure)));
+    // A FrankenMech of one structure type still gives each location its donor's tons.
+    if (record.frankenmech) for (const loc of locations) put(`${loc} structure`, donorTons(record, loc));
+  }
   put("myomer", MYOMER[ch.myomer] ?? "Standard");
   put("gyro", word(GYRO, ch.gyro));
-  put("cockpit", word(COCKPIT, ch.cockpit));
+  // A standard cockpit with a Cockpit Command Console in the head is MegaMek's "Command Console" cockpit.
+  const console_ = ch.cockpit === "standard" ? record.mounts.find((m) => m.location === "HD" && m.equipmentId?.startsWith("cockpit-command-console")) : undefined;
+  put("cockpit", console_ ? "Command Console" : word(COCKPIT, ch.cockpit));
   lines.push("");
   put("heat sinks", `${String(ch.heatSinks.count)} ${word(HEAT_SINKS, ch.heatSinks.type)}`);
   if (omni && record.omni) put("base chassis heat sinks", record.omni.baseHeatSinks);
@@ -114,8 +142,15 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   put("walk mp", walkMP(record) ?? 0);
   put("jump mp", jump);
   lines.push("");
-  put("armor", `${word(ARMOR, ch.armorType)}(${clanPart(ch.armorType, record) ? "Clan" : "Inner Sphere"})`);
-  for (const loc of locations) put(`${loc} armor`, record.armor[loc]?.front ?? 0);
+  const armorWords = (type: string) => `${word(ARMOR, type)}(${clanArmor(type, record) ? "Clan" : "Inner Sphere"})`;
+  // Patchwork armor: "armor:Patchwork", then each location's type before its points (Tactical Operations: AUE p.189).
+  const patchwork = patchworkActive(record);
+  put("armor", patchwork ? "Patchwork" : armorWords(ch.armorType));
+  for (const loc of locations) {
+    const type = armorTypeAt(record, loc);
+    const points = record.armor[loc]?.front ?? 0;
+    put(`${loc} armor`, patchwork ? `${clanArmor(type, record) ? "Clan" : "IS"} ${armorWords(type)}:${String(points)}` : points);
+  }
   for (const loc of ["LT", "RT", "CT"] as const) put(`${REAR_KEYS[loc] ?? loc} armor`, record.armor[loc]?.rear ?? 0);
   lines.push("");
 
@@ -130,20 +165,54 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   const armoredIds = new Set(record.mounts.flatMap((m) => (m.equipmentId?.startsWith("armored-component") && m.linkedTo !== undefined ? [m.linkedTo] : [])));
   const itemLine = (m: Mount): string => {
     const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
+    if (m.part === "structure" && hybrid) {
+      // A hybrid structure's slot keeps its donor's type, which the mount's name gives.
+      const type = Object.keys(STRUCTURE_TYPES.types).find((id) => STRUCTURE_TYPES.types[id]?.name === m.name) ?? ch.structure;
+      return structureWords(type, m.techBase === "clan");
+    }
     if (m.part) {
       const type = m.part === "structure" ? ch.structure : ((m.armorFor ?? m.location) === null ? ch.armorType : (record.patchwork?.[m.armorFor ?? m.location ?? "CT"] ?? ch.armorType));
       const words = m.part === "structure" ? word(STRUCTURE, type) : word(ARMOR, type);
+      if (m.part === "armor" && type !== "standard") return `${clanArmor(type, record) ? "Clan" : "IS"} ${words}`;
       return `${clanPart(type, record) && type !== "standard" ? "Clan" : clan ? "Clan" : "IS"} ${words}`;
     }
-    return `${row ? megamekName(row) : m.name}${m.rear ? " (R)" : ""}${pods.has(m.id) ? " (OMNIPOD)" : ""}${armoredIds.has(m.id) ? " (ARMORED)" : ""}`;
+    // The Command Console is the second "Cockpit" line of MegaMek's "Command Console" cockpit.
+    if (m === console_) return "Cockpit";
+    const turret = m.linkedTo !== undefined && (mounts.get(m.linkedTo)?.equipmentId?.startsWith("battlemech-turret-") ?? false) && !m.equipmentId?.startsWith("armored-component");
+    const size = m.amount !== undefined && row?.amount !== undefined ? `:SIZE:${Number.isInteger(m.amount) ? m.amount.toFixed(1) : String(m.amount)}` : "";
+    // An item MegaMek names by the way its parts face (the chain drape's cape, apron or poncho) takes that name, which says the facing for it.
+    const facing = row ? altNameFacing("megamek", row.id, record.mounts.flatMap((x) => (x.equipmentId === row.id && x.rear && x.location !== null ? [x.location] : []))) : undefined;
+    // A special munition's bin is named by the launcher it is loaded for ("IS Ammo LRM-15 Artemis-capable"): MegaMek has an item for each.
+    const standard = row?.kind === "ammunition" ? loadedAsOf(m, row, record, catalog) : undefined;
+    const munition = row && standard ? munitionName(row, standard) : undefined;
+    return `${facing ?? munition ?? (row ? megamekName(row) : m.name)}${m.rear && facing === undefined ? " (R)" : ""}${turret ? " (T)" : ""}${pods.has(m.id) ? " (OMNIPOD)" : ""}${size}${armoredIds.has(m.id) ? " (ARMORED)" : ""}`;
   };
+  // Armored slots of the fixed parts (engine, gyro, cockpit, actuators): an armored component linked to no item stands for that many slots of the part
+  // its `armors` names, in its location. MegaMek marks each such slot's line "(ARMORED)"; the first slots of the part get the marks.
+  const armoredFixed = new Map<string, number>();
+  for (const m of record.mounts) {
+    if (!m.equipmentId?.startsWith("armored-component") || m.linkedTo !== undefined || m.armors === undefined || m.location === null) continue;
+    const key = `${m.location}|${m.armors.toLowerCase()}`;
+    armoredFixed.set(key, (armoredFixed.get(key) ?? 0) + Math.max(1, m.amount ?? 1));
+  }
   for (const loc of locations) {
     lines.push(`${LOCATION_NAMES[loc]}:`);
     for (const cell of placed.slots[loc] ?? []) {
-      if (cell.kind === "fixed") lines.push(fixedLine(cell.label));
-      else if (cell.kind === "mount" && cell.mountId !== undefined) {
+      if (cell.kind === "fixed") {
+        const line = fixedLine(cell.label);
+        const key = `${loc}|${line.toLowerCase()}`;
+        const left = armoredFixed.get(key) ?? 0;
+        if (left > 0) armoredFixed.set(key, left - 1);
+        lines.push(left > 0 ? `${line} (ARMORED)` : line);
+      } else if (cell.kind === "mount" && cell.mountId !== undefined) {
         const m = mounts.get(cell.mountId);
-        lines.push(m ? itemLine(m) : "-Empty-");
+        // The Command Console's line is a "Cockpit" line too: an armored cockpit slot the fixed cockpit had no room for is its.
+        const consoleKey = `${loc}|cockpit`;
+        const consoleArmored = m !== undefined && m === console_ && (armoredFixed.get(consoleKey) ?? 0) > 0;
+        if (consoleArmored) armoredFixed.set(consoleKey, (armoredFixed.get(consoleKey) ?? 0) - 1);
+        // A superheavy's cell holding two items is one line, "A|B".
+        const held = (cell.packed?.mountIds ?? []).flatMap((id) => (id === m?.id ? [] : [mounts.get(id) ?? []].flat()));
+        lines.push(m ? [`${itemLine(m)}${consoleArmored ? " (ARMORED)" : ""}`, ...held.map(itemLine)].join("|") : "-Empty-");
       } else lines.push("-Empty-");
     }
     lines.push("");

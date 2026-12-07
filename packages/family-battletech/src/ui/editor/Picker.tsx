@@ -2,7 +2,10 @@
 // is what rules/availability.ts says the record may use (rules level, tech base, era or year); the items are sorted into groups
 // (data/equipment/groups.ts), each a disclosure button over its list, so no one list runs on.
 import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { altNamesOf } from "../../rules/alt-names";
+import type { RowAltName } from "../../rules/alt-names";
 import { equipmentAvailable, equipmentOutside, equipmentPhase, marked } from "../../rules/availability";
+import { SHEET_ALIASES } from "../../data/equipment/names";
 import { groupOf, groupRank, podMountable } from "../../rules/catalog";
 import type { Catalog, EquipmentRow, GroupKey } from "../../rules/catalog";
 import { DEFAULT_LEVEL, equipmentLevel, levelRow, levelWords } from "../../rules/levels";
@@ -15,6 +18,18 @@ import { gothicNotes } from "./gothicNotes";
 const TECH_BASE_NAMES = { "inner-sphere": "Inner Sphere", clan: "Clan" };
 const plural = (n: number, word: string) => `${String(n)} ${word}${n === 1 ? "" : "s"}`;
 const OPEN_AT_FIRST = 2; // how many groups start open when nothing has been searched
+
+/** Every other name a row goes by (rules/alt-names.ts), worked out once a row: the catalog's rows do not change while the page is open. */
+const otherNames = new Map<string, RowAltName[]>();
+function namesOf(row: EquipmentRow): RowAltName[] {
+  const key = `${row.id}|${row.name}`;
+  let names = otherNames.get(key);
+  if (!names) {
+    names = altNamesOf(row, Object.hasOwn(SHEET_ALIASES, row.id) ? (SHEET_ALIASES[row.id] ?? []) : []);
+    otherNames.set(key, names);
+  }
+  return names;
+}
 
 interface Group extends GroupKey {
   rows: EquipmentRow[];
@@ -58,7 +73,8 @@ export default function Picker({
   // answer so the detail line does not ask again for every row it draws.
   const { groups, availability } = useMemo<{ groups: Group[]; availability: Map<string, boolean> }>(() => {
     const needle = query.trim().toLowerCase();
-    const named = (row: EquipmentRow) => needle === "" || [row.name, ...row.aliases].some((name) => name.toLowerCase().includes(needle));
+    // A search finds an item by any name it goes by: a record sheet's, or the one another tool writes in its files.
+    const named = (row: EquipmentRow) => needle === "" || [row.name, ...row.aliases, ...namesOf(row).map((n) => n.name)].some((name) => name.toLowerCase().includes(needle));
     const byGroup = new Map<string, Group>();
     const availability = new Map<string, boolean>();
     for (const base of catalog.all()) {
@@ -76,6 +92,13 @@ export default function Picker({
     for (const group of byGroup.values()) group.rows.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }) || a.techBase.localeCompare(b.techBase));
     return { groups: [...byGroup.values()].sort((a, b) => groupRank(a.id) - groupRank(b.id)), availability };
   }, [catalog, record, ruleset, everything, query, current, podOnly]);
+
+  /** "Also called ...; Record sheets: ...; MegaMek and MegaMekLab: ...": each source's names together, or nothing when the item has no other. */
+  const namesLine = (row: EquipmentRow) => {
+    const bySource = new Map<string, string[]>();
+    for (const n of namesOf(row)) bySource.set(n.sourceName, [...(bySource.get(n.sourceName) ?? []), n.name]);
+    return [...bySource].map(([source, names]) => `${source}: ${names.join(", ")}`).join("; ");
+  };
 
   const total = groups.reduce((sum, group) => sum + group.rows.length, 0);
   const isOpen = (group: Group, index: number) => toggled[group.id] ?? (query.trim() !== "" || index < OPEN_AT_FIRST);
@@ -172,6 +195,7 @@ export default function Picker({
                           >
                             <strong>{marked(row.name, equipmentOutside(row, record, catalog))}</strong>
                             <span className="bt-picker__detail">{factsLine(row, availability.get(row.id) ?? false)}</span>
+                            {namesLine(row) && <span className="bt-picker__names">{namesLine(row)}</span>}
                           </button>
                         </li>
                       ))}

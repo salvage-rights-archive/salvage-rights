@@ -455,6 +455,18 @@ describe("The equipment picker", () => {
     expect(cell?.textContent).toMatch(/^5/);
     expect(document.activeElement?.getAttribute("aria-label")).toBe("Replace Light Machine Gun");
   });
+
+  it("finds an item by the name another tool writes for it, and says whose name each other name is", async () => {
+    await saved(mordelBiped());
+    const user = userEvent.setup();
+    await open("imported-1");
+    await openActions(user, "Left Arm");
+    await user.click(within(slotList("Left Arm")).getByRole("button", { name: "Replace Medium Laser" }));
+    const dialog = screen.getByRole("dialog", { name: "Replace Medium Laser" });
+    await user.type(within(dialog).getByLabelText("Search by name"), "IS Auto Cannon/5");
+    const ac = within(dialog).getByRole("button", { name: /^Autocannon\/5 / });
+    expect(ac.textContent).toContain("MegaMek and MegaMekLab: IS Auto Cannon/5");
+  });
 });
 
 describe("The armor panel", () => {

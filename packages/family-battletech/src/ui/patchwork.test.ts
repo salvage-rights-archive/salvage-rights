@@ -8,7 +8,7 @@ import { bipedRecord } from "../rules/fixtures";
 import { editRecord, weights } from "../rules/mech";
 import type { MechRecord } from "../rules/mech";
 import { movementPenalty } from "../rules/walk";
-import { setPartType, setPatchwork } from "./EditorPage";
+import { setPartType, setPatchwork } from "../rules/part-mounts";
 
 let catalog: Catalog;
 beforeAll(async () => {

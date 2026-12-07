@@ -1,28 +1,43 @@
 // The MegaMek unit files (mm-data's data/mekfiles) read by our readers: how many read, what they leave unmatched, and whether what we write
 // reads back the same. Runs only where MM_DATA names a local copy of mm-data (the files are not ours to ship, so the test carries none);
-// MM_REPORT names the file the tally is written to.
+// MM_REPORT names the file the tally is written to; MM_EXAMPLES how many differences of each kind it shows (12).
 import { readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, it } from "vitest";
 import { loadCatalog } from "../catalog";
 import type { MechRecord } from "../mech";
 import { fromMtf } from "../mordel-files";
+import { MEGAMEK_ALIASES, MEGAMEK_INTERNAL } from "../../data/megamek-names";
 import { toMtf } from "./mtf-write";
 
 const root = process.env["MM_DATA"];
 
-/** What a round trip must keep: identity, chassis, armor, and each mount by row, place, facing and size. */
+/** What a round trip must keep: identity, chassis, armor, and each mount by row, place, facing, size and the ammunition a munition is loaded as. */
 const shape = (r: MechRecord) => ({
   name: `${r.name.chassis} | ${r.name.model}`,
   basics: `${String(r.tons)} ${r.techBase} ${r.configuration} ${String(r.year)} ${String(r.rulesLevel)} ${String(r.unitType)}`,
   chassis: JSON.stringify(r.chassis),
   armor: JSON.stringify(Object.entries(r.armor).sort()),
+  parts: JSON.stringify({ patchwork: r.patchwork, frankenmech: r.frankenmech }),
   mounts: r.mounts
-    .map((m) => `${m.part ?? m.equipmentId ?? `?${m.name}`}@${String(m.location)}:${String(m.slot)}${m.rear ? "R" : ""}${m.amount === undefined ? "" : `x${String(m.amount)}`}${m.split ? `+${m.split.location}:${String(m.split.slot)}` : ""}`)
+    .map((m) => {
+      const turret = r.mounts.find((t) => t.id === m.linkedTo)?.equipmentId?.startsWith("battlemech-turret-") ? "T" : "";
+      return `${m.part ?? m.equipmentId ?? `?${m.name}`}@${String(m.location)}:${String(m.slot)}${m.rear ? "R" : ""}${turret}${m.amount === undefined ? "" : `x${String(m.amount)}`}${m.loadedAs === undefined ? "" : ` as ${m.loadedAs}`}${m.split ? `+${m.split.location}:${String(m.split.slot)}` : ""}`;
+    })
     .sort()
     .join(", "),
 });
 const report = process.env["MM_REPORT"];
+
+/** A file's slot lines, marks and sizes taken off, in lower case: the item names it writes. A "key:value" line is not one, nor a line of the weapons
+ * list ("Medium Laser, Left Arm"). */
+const slotNames = (text: string): string[] =>
+  text
+    .split(/\r?\n/)
+    .flatMap((raw) => raw.split("|"))
+    .map((raw) => raw.replace(/\s*\((?:R|T|OMNIPOD|ARMORED)\)/gi, "").replace(/:SIZE:[\d.]+/i, "").trim())
+    .filter((line) => line !== "" && !line.includes(":") && !/,\s*(left|right|center|front|rear|head)\b/i.test(line))
+    .map((line) => line.toLowerCase());
 
 function filesUnder(dir: string, ext: string): string[] {
   return readdirSync(dir).flatMap((name) => {
@@ -46,6 +61,16 @@ describe.runIf(root !== undefined)("the MegaMek unit files", () => {
     const diffs = new Map<string, number>();
     const examples = new Map<string, string[]>();
     let same = 0;
+    // The names MegaMek knows: every slot line of its own files, and every name of its equipment list. A name we write that is none of these is one
+    // MegaMek may not read.
+    const known = new Set([...Object.keys(MEGAMEK_ALIASES).map((k) => k.slice(k.indexOf("|") + 1).toLowerCase()), ...Object.values(MEGAMEK_INTERNAL).map((n) => n.toLowerCase())]);
+    const texts = files.map((file) => readFileSync(file, "utf8"));
+    for (const text of texts) for (const n of slotNames(text)) known.add(n);
+    const strangers = new Map<string, number>();
+    let munitions = 0;
+    let loadedAs = 0;
+    const unloaded = new Map<string, number>();
+    let writtenLines = 0;
     for (const file of files) {
       const text = readFileSync(file, "utf8");
       const made = fromMtf(text, catalog, "total-warfare", "2026-12-06T00:00:00.000Z", () => "id");
@@ -57,6 +82,10 @@ describe.runIf(root !== undefined)("the MegaMek unit files", () => {
       for (const n of made.notes) if (/is not one this tool knows|is not one a/.test(n)) partNotes.set(n, (partNotes.get(n) ?? 0) + 1);
       // Written and read back, the record is the same. MM_DUMP names a file whose rewrite is saved beside the report, to compare by eye.
       const written = toMtf(made.record, catalog).text;
+      for (const n of slotNames(written)) {
+        writtenLines += 1;
+        if (!known.has(n)) strangers.set(n, (strangers.get(n) ?? 0) + 1);
+      }
       if (report && process.env["MM_DUMP"] && file.endsWith(process.env["MM_DUMP"])) writeFileSync(`${report}.dump.mtf`, written);
       const again = fromMtf(written, catalog, "total-warfare", "2026-12-06T00:00:00.000Z", () => "id");
       if (!again.ok) diffs.set(`rewrite failed: ${again.message}`, (diffs.get(`rewrite failed: ${again.message}`) ?? 0) + 1);
@@ -68,8 +97,21 @@ describe.runIf(root !== undefined)("the MegaMek unit files", () => {
         for (const k of differs) {
           diffs.set(k, (diffs.get(k) ?? 0) + 1);
           // For the mounts, only what one side has and the other lacks.
-          const shown = (x: string, y: string) => (k === "mounts" ? x.split(", ").filter((t) => !y.split(", ").includes(t)).join(", ") : x);
-          if ((examples.get(k)?.length ?? 0) < 12) examples.set(k, [...(examples.get(k) ?? []), `${file.split(/[\\/]/).pop() ?? ""}: ${shown(a[k], b[k])}  ->  ${shown(b[k], a[k])}`]);
+          // Counted, so one copy more or less of a mount shows.
+          const shown = (x: string, y: string) => {
+            if (k !== "mounts") return x;
+            const left = y.split(", ");
+            return x
+              .split(", ")
+              .filter((t) => {
+                const at = left.indexOf(t);
+                if (at < 0) return true;
+                left.splice(at, 1);
+                return false;
+              })
+              .join(", ");
+          };
+          if ((examples.get(k)?.length ?? 0) < Number(process.env["MM_EXAMPLES"] ?? 12)) examples.set(k, [...(examples.get(k) ?? []), `${file.split(/[\\/]/).pop() ?? ""}: ${shown(a[k], b[k])}  ->  ${shown(b[k], a[k])}`]);
         }
       }
       if (/^config:.*omni/im.test(text)) {
@@ -79,6 +121,13 @@ describe.runIf(root !== undefined)("the MegaMek unit files", () => {
       for (const m of made.record.mounts) {
         if (m.part) continue;
         mounts += 1;
+        // A special munition (a bin with no shots of its own) should be loaded as the standard ammunition of the launcher its line names.
+        const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
+        if (row?.kind === "ammunition" && row.shotsPerTon === undefined && row.shots === undefined) {
+          munitions += 1;
+          if (m.loadedAs !== undefined) loadedAs += 1;
+          else unloaded.set(row.id, (unloaded.get(row.id) ?? 0) + 1);
+        }
         if (m.equipmentId === null) {
           missed += 1;
           unmatched.set(m.name, (unmatched.get(m.name) ?? 0) + 1);
@@ -88,6 +137,10 @@ describe.runIf(root !== undefined)("the MegaMek unit files", () => {
     const top = (m: Map<string, number>) => [...m].sort((a, b) => b[1] - a[1]).map(([k, v]) => `  ${String(v)}  ${k}`);
     const lines = [
       `mtf: ${String(ok)} of ${String(files.length)} read; ${String(missed)} of ${String(mounts)} mounts unmatched (${((100 * missed) / Math.max(1, mounts)).toFixed(2)}%); OmniMechs ${String(omniSplit)} of ${String(omni)} split into base and pods`,
+      `names written that MegaMek does not know: ${String([...strangers.values()].reduce((a, b) => a + b, 0))} of ${String(writtenLines)} slot lines (${String(strangers.size)} names)`,
+      ...top(strangers).slice(0, 40),
+      `special munition bins loaded as their launcher's ammunition: ${String(loadedAs)} of ${String(munitions)}; not loaded, by row:`,
+      ...top(unloaded),
       `round trip: ${String(same)} of ${String(ok)} the same after writing and reading back; fields that differ:`,
       ...top(diffs),
       ...[...examples].flatMap(([k, v]) => [`  e.g. ${k}:`, ...v.map((x) => `    ${x}`)]),

@@ -57,10 +57,32 @@ export function readMtf(text: string): MtfLines {
   return out;
 }
 
-/** A slot line without the marks MegaMek puts after the item: "(armored)" and an OmniMech's "(OMNIPOD)", in either order. */
-export const plainLine = (line: string): string => line.replace(/(\s*\((?:armored|omnipod)\))+\s*$/i, "");
+/** A slot line without the marks MegaMek puts after the item: "(armored)" and an OmniMech's "(OMNIPOD)", in any order and place. */
+export const plainLine = (line: string): string => line.replace(/\s*\((?:armored|omnipod)\)/gi, "").trim();
 /** True for a slot line MegaMek marks as an OmniMech's pod. */
 export const podLine = (line: string): boolean => /\(omnipod\)/i.test(line);
+
+/** What a slot line says beside the item's name: rear-facing "(R)", turret-mounted "(T)", a pod "(OMNIPOD)", armored "(ARMORED)", and the size
+ * of an item sold by size (":SIZE:1.5", in tons or the item's own unit). MegaMek writes them in more than one order, so each is taken
+ * wherever it stands. */
+export interface LineMarks {
+  name: string;
+  rear: boolean;
+  turret: boolean;
+  pod: boolean;
+  armored: boolean;
+  size?: number;
+}
+export function lineMarks(line: string): LineMarks {
+  const size = /:SIZE:([\d.]+)/i.exec(line);
+  const has = (mark: string) => new RegExp(`\\(${mark}\\)`, "i").test(line);
+  const name = line
+    .replace(/:SIZE:[\d.]+/i, "")
+    .replace(/\s*\((?:R|T|OMNIPOD|ARMORED)\)/gi, "")
+    .trim();
+  const amount = size ? Number(size[1]) : undefined;
+  return { name, rear: has("R"), turret: has("T"), pod: has("OMNIPOD"), armored: has("ARMORED"), ...(amount !== undefined && Number.isFinite(amount) && amount > 0 ? { size: amount } : {}) };
+}
 
 export interface ArmActuators {
   lowerArm: boolean;
@@ -107,7 +129,7 @@ export function parseMtfActuators(text: string): MtfActuators | undefined {
   for (const [code, lines] of slots) {
     for (const line of lines) {
       const part = plainLine(line);
-      if (part === line || !FIXED_LINES.has(part.toLowerCase())) continue;
+      if (!/\(armored\)/i.test(line) || !FIXED_LINES.has(part.toLowerCase())) continue;
       const seen = out.armored?.find((a) => a.location === code && a.part === part);
       if (seen) seen.slots += 1;
       else out.armored?.push({ location: code, part, slots: 1 });

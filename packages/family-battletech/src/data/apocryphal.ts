@@ -25,7 +25,6 @@ const ROWS: readonly (readonly [key: string, book: string, page: number])[] = [
   ...both("cargo-bay", TM, 64), // IndustrialMech cargo, pp. 64-76
   ...both("vehicle-jump-jets", TO_AUE, 160),
   ...both("ammo-inferno-fuel-vehicle-flamer", TO_AUE, 174), ...both("ammo-inferno-fuel-heavy-flamer", TO_AUE, 174),
-  ["ammo-artemis-v-capable-clan", TO_AUE, 95], // the price is on p. 227
   // Chassis parts and construction options.
   ["engine:large", TO_AUE, 119], ["engine:large-xl", TO_AUE, 119], ["engine:large-xl-clan", TO_AUE, 119], ["engine:large-xxl", TO_AUE, 119], ["engine:large-xxl-clan", TO_AUE, 119], // pp. 119-120
   ["option:utility", TM, 64],

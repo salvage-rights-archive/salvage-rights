@@ -13,7 +13,7 @@ import type { Item } from "./walk";
 import { levelAtLeast, lowestLevelFor } from "./levels";
 import { canonSheetActuators } from "./canon-actuators";
 import type { MtfActuators } from "./mtf";
-import { ARM_FULL, armorSpread, armsOf, configurationOf, layout, locationName, mountParts, partMountBase, slotsTaken, splitOf } from "./mech";
+import { ARM_FULL, armorSpread, armsOf, configurationOf, layout, locationName, mountParts, partMountBase, slotsTaken, splitOf, spreadOf } from "./mech";
 import type { LocationCode, MechRecord, Mount, TechBase } from "./mech";
 import { canon, designKey } from "./official";
 import { defaultFixedMounts, resolveBase, resolveConfiguration, splitRecord } from "./omni";
@@ -79,6 +79,13 @@ const ENGINE_WORDS: Record<string, Words> = {
   primitiveinternalcombustion: { is: "ice" },
   primitivefuelcell: { is: "fuel-cell" },
   primitivefission: { is: "fission" },
+  // The large engines (ratings above 400): MegaMek writes "Large XXL (Clan) Engine".
+  large: { is: "large" },
+  largefusion: { is: "large" },
+  largexl: { is: "large-xl", clan: "large-xl-clan" },
+  largexxl: { is: "large-xxl", clan: "large-xxl-clan" },
+  largeice: { is: "large-ice" },
+  largeinternalcombustion: { is: "large-ice" },
 };
 const GYRO_WORDS: Record<string, Words> = {
   standard: { is: "standard" },
@@ -123,6 +130,8 @@ const STRUCTURE_WORDS: Record<string, Words> = {
   industrial: { is: "industrial" },
   primitive: { is: "standard" }, // a primitive 'Mech's structure is the standard kind (IO:AE p.117)
   primitiveindustrial: { is: "industrial" },
+  endosteelprototype: { is: "prototype-endo-steel" }, // MegaMek's name for the Age of War kind (IO:AE p.66)
+  prototypeendosteel: { is: "prototype-endo-steel" },
 };
 const ARMOR_WORDS: Record<string, Words> = {
   standard: { is: "standard" },
@@ -144,6 +153,8 @@ const ARMOR_WORDS: Record<string, Words> = {
   primitivecommercial: { is: "commercial" },
   industrial: { is: "industrial" },
   heavyindustrial: { is: "standard" }, // the IndustrialMech chapter's name for standard armor (TechManual p.72)
+  ferrofibrousprototype: { is: "prototype-ferro-fibrous" }, // MegaMek's name for the Age of War kind (IO:AE p.66)
+  prototypeferrofibrous: { is: "prototype-ferro-fibrous" },
 };
 const MYOMER_WORDS: Record<string, Words> = {
   standard: { is: "standard" },
@@ -251,8 +262,8 @@ export function findMordelRow(name: string, tech: TechBase, catalog: Catalog): {
 
 /** A part word as Mordel spells it ("XL", "Ferro-Fibrous", "Internal Combustion") to our id: the Clan id where the part's `technology`, or the
  * unit's own base, says Clan. Undefined for a word the table does not know. Shared by the 'Mech and the vehicle importers. */
-export function mordelPartId(kind: "engine" | "armor", word: string, clan: boolean): string | undefined {
-  const words = own(kind === "engine" ? ENGINE_WORDS : ARMOR_WORDS, word.toLowerCase().replace(/[^a-z0-9]/g, ""));
+export function mordelPartId(kind: "engine" | "armor" | "structure", word: string, clan: boolean): string | undefined {
+  const words = own(kind === "engine" ? ENGINE_WORDS : kind === "structure" ? STRUCTURE_WORDS : ARMOR_WORDS, word.toLowerCase().replace(/[^a-z0-9]/g, ""));
   if (!words) return undefined;
   return clan && words.clan !== undefined ? words.clan : words.is;
 }
@@ -431,6 +442,8 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
   const idToMount = new Map<number, string>();
   /** The slots Mordel gave each mount's entry, so a second entry for the same item (a split weapon) can be joined to it. */
   const partSlots = new Map<string, number>();
+  /** The note a split item's parts gave against the table's count, by mount, to take back if a third part makes it whole. */
+  const splitNotes = new Map<string, string>();
   const links: { mountId: string; target: number }[] = [];
   const turretFaced: string[] = [];
   const list = unit["equipment"];
@@ -472,7 +485,28 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
       if (joined.equipmentId === null) joined.slots = before + theirSlots;
       const row = joined.equipmentId === null ? undefined : catalog.byId(joined.equipmentId);
       if (row && typeof row.slots === "number" && row.slots !== before + theirSlots) {
-        note(`${name} is split ${before} and ${theirSlots} slots between the ${locationName(main)} and the ${locationName(other)}, where the equipment table says it takes ${row.slots}.`);
+        const text = `${name} is split ${before} and ${theirSlots} slots between the ${locationName(main)} and the ${locationName(other)}, where the equipment table says it takes ${row.slots}.`;
+        note(text);
+        splitNotes.set(joined.id, text);
+      }
+      return;
+    }
+    // A third run of the same item in a third location (MegaMek lays its largest items, a Thumper artillery piece, over three): a part past the split.
+    const thirdPlace = joined?.split !== undefined && loc !== undefined && loc !== joined.location && loc !== joined.split.location && !(joined.spread ?? []).some((p) => p.location === loc);
+    if (joined && thirdPlace && loc && joinedRow?.perMech === undefined && joined.name === name && theirSlots !== undefined && theirSlots > 0) {
+      const before = partSlots.get(joined.id) ?? 1;
+      joined.spread = [...(joined.spread ?? []), { location: loc, slot: 0, slots: theirSlots }];
+      partSlots.set(joined.id, before + theirSlots);
+      if (joined.equipmentId === null) joined.slots = before + theirSlots;
+      // The two-part note no longer holds; the whole item is weighed against the table again.
+      const said = splitNotes.get(joined.id);
+      if (said !== undefined) notes.splice(notes.indexOf(said), 1);
+      splitNotes.delete(joined.id);
+      const row = joined.equipmentId === null ? undefined : catalog.byId(joined.equipmentId);
+      if (row && typeof row.slots === "number" && row.slots !== before + theirSlots) {
+        const text = `${name} is laid over ${2 + (joined.spread?.length ?? 0)} locations in ${before + theirSlots} slots, where the equipment table says it takes ${row.slots}.`;
+        note(text);
+        splitNotes.set(joined.id, text);
       }
       return;
     }
@@ -799,9 +833,11 @@ function placeMounts(record: MechRecord, catalog: Catalog, note: (text: string) 
       claimed.push({ cells, first, count: part.count });
     }
     const split = splitOf(mount);
-    if (claimed.length === (split && split.slots < taken ? 2 : 1)) {
+    if (claimed.length === mountParts(mount, taken).length) {
       mount.slot = claimed[0]?.first ?? null;
       if (split && claimed[1]) mount.split = { ...split, slot: claimed[1].first };
+      const more = spreadOf(mount);
+      if (more.length > 0) mount.spread = more.map((p, k) => ({ ...p, slot: claimed[k + 2]?.first ?? p.slot }));
       if (pack && mount.slot !== null) shared.push({ location: mount.location, key: pack.key, slot: mount.slot, held: 1, capacity: pack.capacity });
     } else {
       for (const { cells, first, count } of claimed) cells.fill(true, first, first + count);
