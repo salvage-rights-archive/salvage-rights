@@ -26,6 +26,7 @@ import {
   LAM_BV,
   LASER_INSULATOR_IDS,
   LAUNCHER_MUNITIONS,
+  MUNITION_BV_MODIFIER,
   MACHINE_GUN_ARRAY_IDS,
   PHYSICAL_BV,
   RADICAL_HEAT_SINK,
@@ -245,6 +246,23 @@ function factoredAmmo(row: EquipmentRow, items: { row: EquipmentRow }[]): Entry 
   if (launchers.length === 0) return "a munition with no launcher on the unit that fires it, so its BV is not known";
   if (new Set(launchers.map((e) => e.ammoBv)).size > 1) return "a munition that fits launchers whose ammunition is worth different amounts, so which it is for is not known";
   return launchers[0] as Entry;
+}
+
+/** The Alternative Munitions Table's modifier for a bin (MUNITION_BV_MODIFIER, TO:AUE p. 198): from the munition row the bin is, or from the munition word a Mordel file tags a standard
+ * bin with ("[Tandem Charge]"). 0 for any other bin, and for a munition the edition's own book prints with no surcharge (the Core Rulebook's, errata v0.2 p. 1). */
+export function munitionModifier(row: Pick<EquipmentRow, "id">, mountName: string, editionId: string): number {
+  const exempt = own(MUNITION_BV_MODIFIER.noSurcharge, editionId) ?? [];
+  const stem = stemOf(row.id);
+  const byRow = own(MUNITION_BV_MODIFIER.rows, stem);
+  if (byRow !== undefined) return exempt.includes(stem) ? 0 : byRow.modifier;
+  const tag = /\[([^\]]+)\]\s*$/.exec(mountName)?.[1]?.toLowerCase().replace(/[^a-z]/g, "");
+  if (tag === undefined) return 0;
+  for (const [key, rule] of Object.entries(MUNITION_BV_MODIFIER.rows)) {
+    // A tag on more than one row (the SRM and LRM kinds) carries the same modifier on each; the mortar's armor-piercing shell is the one tag limited to its ammunition.
+    if (rule.tag !== tag || (rule.launcher !== undefined && !row.id.includes(rule.launcher))) continue;
+    return exempt.includes(key) ? 0 : rule.modifier;
+  }
+  return 0;
 }
 
 /** The ammunition BV of a munition the Battle Value tables give by a rule (Dead-Fire by launcher size, the factored munitions), for the other unit kinds: the entry carrying that figure, a reason
@@ -682,8 +700,8 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       continue;
     }
     if (entry.options.defensiveAmmo) continue;
-    // BV per ton, taken in proportion for a bin of other than a ton (the book prints the full-ton rule for 'Mechs only).
-    const points = (entry.ammoBv ?? 0) * binTons(tons);
+    // BV per ton, taken in proportion for a bin of other than a ton (the book prints the full-ton rule for 'Mechs only), with the Alternative Munitions Table's extra (TO:AUE p. 198).
+    const points = (entry.ammoBv ?? 0) * binTons(tons) * (1 + munitionModifier(row, mount.name, record.editionId));
     ammoBv.set(entry.id, (ammoBv.get(entry.id) ?? 0) + points);
     if (apo !== undefined) {
       const launcher = catalog.byId(entry.id)?.name ?? entry.id;

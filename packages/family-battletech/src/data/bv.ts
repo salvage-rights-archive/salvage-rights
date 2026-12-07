@@ -351,6 +351,35 @@ export const SPECIAL_MUNITIONS: Sourced & { stems: string[]; why: string } = {
   ],
   why: "a special munition: its BV comes from its launcher's ammunition BV (TO:AUE p. 198), the row does not say which launcher, and the book does not say how its modifier is applied",
 };
+/** The Alternative Munitions Table (TO:AUE printed p. 198): a modifier "applied to each ton of ammunition to find the additional base BV value for the ammunition". The page sits under
+ * the force-building rules and says the base BV is raised "before any other modifiers"; owner ruling 2026-12-07, to match Mordel (whose author follows MegaMekLab): the extra is added
+ * to the bin's own ammunition BV, so a bin is worth (1 + modifier) times its launcher's ammunition BV, inside the Offensive Battle Rating. `tag` matches the munition word a Mordel
+ * file puts on a standard bin ("SRM 6 (Ammo 7) [Tandem Charge]"); `launcher` limits a tag to its ammunition (the mortar's armor-piercing shell, not an autocannon's). Thunder/FASCAM
+ * (mine points per ton) is left out. The Core Rulebook prints Acid and Caseless, and its errata v0.2 (p. 1) says no alternate ammunition in that book has a BV surcharge, so under
+ * that edition those two add nothing. */
+export const MUNITION_BV_MODIFIER: Sourced & { rows: Record<string, { modifier: number; tag: string; launcher?: string }>; noSurcharge: Record<string, string[]>; noSurchargeCite: BvCite } = {
+  cite: { book: TO, page: 198 },
+  checked: "page",
+  rows: {
+    "ammo-caseless-ac": { modifier: 1, tag: "caseless" },
+    "ammo-tracer-ac": { modifier: 0.25, tag: "tracer" },
+    "ammo-flamer-corrosive": { modifier: 2, tag: "corrosive" },
+    "ammo-flamer-inferno-fuel": { modifier: 2, tag: "infernofuel" },
+    "ammo-acid-srm": { modifier: 1, tag: "acid" },
+    "ammo-anti-radiation-srm": { modifier: 0.3, tag: "antiradiation" },
+    "ammo-anti-radiation-lrm": { modifier: 0.3, tag: "antiradiation" },
+    "ammo-follow-the-leader-lrm": { modifier: 0.5, tag: "followtheleader" },
+    "ammo-heat-seeking-srm": { modifier: 0.5, tag: "heatseeking" },
+    "ammo-heat-seeking-lrm": { modifier: 0.5, tag: "heatseeking" },
+    "ammo-magnetic-pulse-srm": { modifier: 1, tag: "magneticpulse" },
+    "ammo-magnetic-pulse-lrm": { modifier: 1, tag: "magneticpulse" },
+    "ammo-swarm-i": { modifier: 0.2, tag: "swarmi" },
+    "ammo-tandem-charge-srm": { modifier: 1, tag: "tandemcharge" },
+    "ammo-mortar-armor-piercing-shaped-charge": { modifier: 0.2, tag: "armorpiercing", launcher: "mortar" },
+  },
+  noSurcharge: { "bcr-tm": ["ammo-acid-srm", "ammo-caseless-ac"] },
+  noSurchargeCite: { book: "BattleTech Core Rulebook Errata v0.2", page: 1 },
+};
 /** Dead-Fire ammunition: BV a ton by the size of the launcher that fires it (IO:AE printed p. 190, the Alternate Era Weapons and Equipment Battle Value Table, which errata
  * v3.01 repeats). The row is one per launcher family, so the size comes from the launcher on the unit that the bin feeds. An MML has a figure for each of its two ammunition
  * modes, the table's SRM line and LRM line. The errata prints unlabelled pairs ("8/9"); they are read SRM then LRM, the order of the printed table's lines, which
@@ -386,8 +415,8 @@ export const FACTORED_MUNITIONS: Sourced & { rows: Record<string, { launcher: st
   },
 };
 /** Flamer, fluid gun and sprayer fluids: a bin of one counts as a bin of the standard ammunition of the weapon it serves (the ammunition table gives each "x1", TO:AUE printed
- * p. 227). Every fluid but Water can explode when its bin takes a critical hit (pp. 173-175), so only Water is left out of the explosive ammunition count. The Alternative
- * Munitions Table's modifiers for Corrosive and Inferno Fuel (p. 198) are not applied here: that table adds to a unit's base BV when a force is built. */
+ * p. 227). Every fluid but Water can explode when its bin takes a critical hit (pp. 173-175), so only Water is left out of the explosive ammunition count. Corrosive and
+ * Inferno Fuel add the Alternative Munitions Table's 2.0 on top (MUNITION_BV_MODIFIER, p. 198). */
 export const FLUID_MUNITIONS: Sourced & { stems: string[]; launcher: string; inert: string[] } = {
   cite: { book: TO, page: 227 },
   checked: "page",
@@ -761,12 +790,12 @@ export const WEAPON_BV: BvGroup[] = [
     rows: [["light-blazer-gothic", 148]],
   },
   {
-    // Core Rulebook Errata v0.1 (compiled 10 August 2026), Battle Value Update, printed p. 1 (read against the page image): the plasma rifles that debut in
-    // the Core Rulebook print their weapon and per-ton ammunition figures as 96/12 for the light and 278/35 for the heavy. The 296/36 pair held here before
-    // was worked out from Mordel's Atlas AS7-Ln before any book printed it. Mordel's author says a later errata (0.2) changes the heavy's figure again; we do not hold it.
-    cite: { book: "BattleTech Core Rulebook Errata v0.1", page: 1 },
+    // Core Rulebook Errata v0.2 (compiled 3 November 2026), Battle Value Update, printed p. 1 (read against the page image): the plasma rifles that debut in the
+    // Core Rulebook are 112/14 for the light and 246/31 for the heavy (weapon and per-ton ammunition), replacing v0.1's 96/12 and 278/35. The 296/36 pair held
+    // before v0.1 was worked out from Mordel's Atlas AS7-Ln before any book printed it.
+    cite: { book: "BattleTech Core Rulebook Errata v0.2", page: 1 },
     checked: "page",
-    rows: [["light-plasma-rifle-is", 96, 12, { inert: true }], ["heavy-plasma-rifle-is", 278, 35, { inert: true }]],
+    rows: [["light-plasma-rifle-is", 112, 14, { inert: true }], ["heavy-plasma-rifle-is", 246, 31, { inert: true }]],
   },
 ];
 /** "Other Equipment" and the physical and industrial items: BV added in full, never sorted by heat. */
