@@ -10,6 +10,7 @@ import { CURRENT_EDITION_PRINTS, apocryphalWalk, kindOf } from "./apocryphal";
 import type { Apocryphal, WalkStep } from "./apocryphal";
 import { ALL_EDITIONS, BOOKS, DEFAULT_EDITION, EDITIONS, ERAS, LEGACY_EDITIONS, SUB_ERAS, registerPlayPageMapper } from "./editions";
 import type { Edition, EraRow } from "./editions";
+import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_ONLY_ROWS, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
 import { MAXIMUM_TECH_REVISED_LIST, MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS, MAXIMUM_TECH_REVISED_ROWS } from "./equipment/maximum-tech";
@@ -162,10 +163,11 @@ export const MASTER_RULES_REVISED: Ruleset = {
 /** BattleTech Master Rules (1998): Master Rules, Revised with the differences of data/master-rules-1998.ts. The edition is not
  * offered while none of its unit types is ready (Task 10 builds the 'Mech and the OmniMech). */
 export const MASTER_RULES_1998: Ruleset = deriveRuleset(MASTER_RULES_REVISED, MASTER_RULES_1998_DIFF);
+export const FOURTH_EDITION: Ruleset = deriveRuleset(MASTER_RULES_1998, FOURTH_EDITION_DIFF);
 
 export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOTHIC };
 /** The editions that answer for themselves, not as their game does. */
-const EDITION_RULESETS: Record<string, Ruleset> = { "master-rules-revised": MASTER_RULES_REVISED, "master-rules-1998": MASTER_RULES_1998 };
+const EDITION_RULESETS: Record<string, Ruleset> = { "master-rules-revised": MASTER_RULES_REVISED, "master-rules-1998": MASTER_RULES_1998, "fourth-edition": FOURTH_EDITION };
 
 /** The edition and each base it is declared against, newest first: `[id]` for an edition with no base, `[]` for none. */
 export function lineage(editionId: string | undefined): string[] {
@@ -457,3 +459,4 @@ export const APOCRYPHAL_WALK: readonly WalkStep[] = APOCRYPHAL_STEPS;
 CLASSIC.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, DEFAULT_EDITION, printedOf);
 MASTER_RULES_REVISED.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-revised", printedOf);
 MASTER_RULES_1998.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-1998", printedOf);
+FOURTH_EDITION.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "fourth-edition", printedOf);
