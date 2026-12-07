@@ -8,6 +8,7 @@ import type { Catalog, InventoryLine } from "../../rules/catalog";
 import { battleValueOf } from "../../rules/battle-value";
 import { bv1Beside } from "../../rules/bv-both";
 import { BV_METHOD } from "../../data/bv";
+import { unitCost } from "../../rules/cost";
 import { changedSinceImport } from "../../rules/mordel";
 import { levelOfRecord, levelRow } from "../../rules/levels";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
@@ -84,6 +85,10 @@ export interface SheetFacts {
   battleValueDerived?: string;
   /** Where the Battle Value came from: Mordel gave it, or we worked it out with the default pilot (Gunnery 4, Piloting 5). */
   battleValueFrom?: string;
+  /** The line the book prints in place of a Battle Value, where it has one (the Rules of Warfare: its record sheet's Combat Value, and the Cost
+   * line under it). `value` is the figure the player typed, empty until one is: nothing is worked out for it. Absent where the book prints a
+   * Battle Value, or no figure at all. */
+  combat?: { label: string; value: string; cost: string };
   /** Under an edition with its own book, how the engine runs where its rules say it makes heat of its own (the extra-extralight engine, Maximum Tech p. 58), with the page. */
   engineHeatNote?: string;
   /** Under an edition with Level Three rules, when one changes the figure: why the book's unit tables print another (Level Two's), and the short form for the sheet's own line. */
@@ -193,6 +198,20 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   const design = sheet === undefined ? undefined : ruleset.rules?.readyMade?.find((row) => row.sheet === sheet);
   const printedYear = record.year === null ? design?.year : record.year;
   const computed = figureLabel === undefined || imported !== undefined || isBase ? undefined : battleValueOf(record, catalog);
+  // A book with a Combat Value on its sheet and no Battle Value (the Rules of Warfare): the typed figure, blank until one is, and the price
+  // on the Cost line under it. Nothing is worked out for the Combat Value: the book prints no method (design s.5).
+  const balance = ruleset.rules?.balance;
+  const combat =
+    balance?.kind !== "combat-value"
+      ? undefined
+      : (() => {
+          const price = unitCost(record, catalog);
+          return {
+            label: "Combat Value",
+            value: record.combatValue === undefined ? "" : String(record.combatValue),
+            cost: `${price.unpriced.length > 0 ? "at least " : ""}${price.total.toLocaleString("en-US")}`,
+          };
+        })();
   const beside = computed === undefined ? undefined : bv1Beside(record, catalog);
   // An OmniMech configuration prints the level of its contents, never below Standard; the base prints its pod space where a Battle Value would go.
   const total = isBase ? weights(record, catalog.factsOf).total : null;
@@ -220,6 +239,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
       battleValue: isBase ? DASH : imported !== undefined ? imported.toLocaleString("en-US") : `${computed?.complete === false ? "at least " : ""}${(computed?.total ?? 0).toLocaleString("en-US")}`,
       battleValueFrom: isBase ? (total === null ? "the base has none" : `the base has none; pod space ${String(Math.round((record.tons - total) * 1000) / 1000)} tons`) : imported !== undefined ? (record.source?.kind === "book" ? "as printed on the sheet" : "mordel.net") : "calculated, pilot 4/5",
     }),
+    ...(combat === undefined ? {} : { combat }),
     ...(beside === undefined ? {} : { battleValueBeside: `BV1 ${beside.atLeast ? "at least " : ""}${beside.total.toLocaleString("en-US")} (${beside.book})` }),
     ...(computed?.derivedItems === undefined || computed.derivedItems.length === 0 ? {} : { battleValueDerived: computed.derivedItems.join(", ") }),
     ...(computed?.levelThreeNote === undefined || computed.levelTwoTotal === undefined ? {} : { battleValueNote: { full: computed.levelThreeNote, short: `At Level Two ${computed.levelTwoTotal.toLocaleString("en-US")}` } }),

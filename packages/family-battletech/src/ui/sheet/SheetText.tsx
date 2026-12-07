@@ -27,6 +27,10 @@ export default function SheetText({ facts, record, marks = [], heading = "The re
     ["Heat sinks", facts.heatSinks.summary],
     ...(facts.engineHeatNote === undefined ? [] : [["Engine heat", facts.engineHeatNote] as [string, string]]),
     ...(facts.bvLabel === undefined || facts.battleValue === undefined ? [] : [[facts.bvLabel, `${facts.battleValue}${facts.battleValueDerived === undefined ? "" : ` (derived: ${facts.battleValueDerived})`} (${facts.battleValueFrom ?? ""})`] as [string, string]]),
+    ...(facts.combat === undefined ? [] : [
+      [facts.combat.label, facts.combat.value === "" ? "no figure typed" : facts.combat.value] as [string, string],
+      ["Cost", `${facts.combat.cost} C-bills`] as [string, string],
+    ]),
     ...(facts.battleValueBeside === undefined ? [] : [["Battle Value, older edition", facts.battleValueBeside] as [string, string]]),
     ...(facts.battleValueNote === undefined ? [] : [["Battle Value note", facts.battleValueNote.full] as [string, string]]),
     ...marks,

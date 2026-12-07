@@ -8,6 +8,7 @@ import { fitDoll } from "../doll/box";
 import MechDoll from "../doll/mech-doll";
 import Frame from "./Frame";
 import type { Rect } from "./Frame";
+import type { SheetFacts } from "./facts";
 import { FAINT, INK, squeeze, wrap } from "./text";
 
 const PITCH = 24;
@@ -69,7 +70,7 @@ function Location({ code, layout, labels, fixed, x, y, width }: { code: Location
 /** The height a location takes: its name and its groups of six slots. */
 const heightOf = (code: LocationCode, layout: Layout) => 40 + Math.max(1, Math.ceil((layout.slots[code]?.length ?? 0) / 6)) * (6 * PITCH + 12) + 6;
 
-export default function CriticalTable({ rect, record, layout, labels, fixed }: { rect: Rect; record: MechRecord; layout: Layout; labels: ReadonlyMap<string, string>; fixed: ReadonlySet<string> }) {
+export default function CriticalTable({ rect, record, layout, labels, fixed, combat }: { rect: Rect; record: MechRecord; layout: Layout; labels: ReadonlyMap<string, string>; fixed: ReadonlySet<string>; combat?: SheetFacts["combat"] }) {
   const body = bodyOf(record.configuration);
   const columns = Object.hasOwn(SHEET_COLUMNS, body) ? SHEET_COLUMNS[body] : undefined;
   if (!layout.supported || !columns) {
@@ -101,7 +102,9 @@ export default function CriticalTable({ rect, record, layout, labels, fixed }: {
   const hitsTop = middleEnd + 6;
   const unit = dollUnitFromRecord(record);
   const hitBoxes = criticalBoxes(record.chassis.gyro);
-  const diagramTop = hitsTop + hitBoxes.length * 34 + 14;
+  // A book whose sheet carries a Combat Value and a Cost line puts them under the hit boxes (the Rules of Warfare, audit C s.7).
+  const linesTop = hitsTop + hitBoxes.length * 34 + 4;
+  const diagramTop = linesTop + (combat === undefined ? 10 : 76);
   const diagramRoom = { width: width - 40, height: rect.y + rect.h - 40 - diagramTop };
   const fit = unit ? fitDoll(unit, "transfer", diagramRoom.width, diagramRoom.height) : undefined;
   const middleX = columnX(1);
@@ -120,6 +123,18 @@ export default function CriticalTable({ rect, record, layout, labels, fixed }: {
           ))}
         </g>
       ))}
+      {combat !== undefined && (
+        <g data-combat-value="">
+          <text x={middleX + 20} y={linesTop + 26} fontSize={22} fill={INK} {...squeeze(`${combat.label}: ${combat.value}`, 22, width - 40)}>
+            <tspan data-combat-figure="" fontWeight={700}>{`${combat.label}: `}</tspan>
+            {combat.value}
+          </text>
+          <text x={middleX + 20} y={linesTop + 58} fontSize={22} fill={INK} {...squeeze(`Cost: ${combat.cost}`, 22, width - 40)}>
+            <tspan fontWeight={700}>Cost: </tspan>
+            {combat.cost}
+          </text>
+        </g>
+      )}
       {unit && fit && (
         <g data-diagram="transfer">
           <g transform={`translate(${String(middleX + width / 2 - fit.box.width / 2)} ${String(diagramTop)})`}>
