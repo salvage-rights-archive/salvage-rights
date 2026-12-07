@@ -38,7 +38,7 @@ import type { MadeCopy, VehicleOnEdit } from "./edit";
 import { downloadVehicle, openVehicleStorage } from "./storage";
 import type { VehicleStorage } from "./storage";
 import "./vehicle.scss";
-import { bvLabel, bvSpelled, editionName } from "../../data/editions";
+import { bvSpelled, bvWord, editionName } from "../../data/editions";
 import { vehicleBookOf, figureNotes, pageOf } from "./book";
 
 /** What the editor holds: a plain vehicle, or an OmniVehicle chassis whose selected configuration (or base) is shown as a record. */
@@ -401,15 +401,15 @@ function FiguresPanel({ record, catalog, chassis }: { record: VehicleRecord; cat
   const book = vehicleBookOf(record.editionId);
   return (
     <section className="bt-panel" aria-labelledby="vehicle-figures">
-      <h2 id="vehicle-figures">{chassis ? "Pod space and cost" : `${bvSpelled(record.editionId, "vehicle")} and cost`}</h2>
+      <h2 id="vehicle-figures">{chassis ? "Pod space and cost" : `${bvSpelled(record.editionId, "vehicle") ?? "Battle Value"} and cost`}</h2>
       <p>
-        {space !== undefined ? <strong>{vehiclePodSpaceText(space)}</strong> : <strong>{`${bvLabel(record.editionId, "vehicle")} ${(bv?.total ?? 0).toLocaleString("en-US")}`}</strong>}
+        {space !== undefined ? <strong>{vehiclePodSpaceText(space)}</strong> : <strong>{`${bvWord(record.editionId, "vehicle")} ${(bv?.total ?? 0).toLocaleString("en-US")}`}</strong>}
         {`${space !== undefined ? ". Cost of the base " : ", "}${cost.total.toLocaleString("en-US")} C-bills`}
       </p>
       {beside !== undefined && <p className="bt-hint" data-testid="vehicle-bv1-beside">{`BV1 ${beside.atLeast ? "at least " : ""}${beside.total.toLocaleString("en-US")} (${beside.book})`}</p>}
       {(bv?.derivedItems ?? []).length > 0 && <p className="bt-hint" data-testid="vehicle-bv-derived">{`Valued as: ${(bv?.derivedItems ?? []).join(", ")}.`}</p>}
-      {space !== undefined && <p className="bt-hint">{`The base has no ${bvLabel(record.editionId, "vehicle")}: it is not a legal unit until a configuration fills its pods (${book === undefined ? "TechManual p. 95" : pageOf(book, book.omniPage)}).`}</p>}
-      {figureNotes(bv, cost, bvLabel(record.editionId, "vehicle"), book !== undefined).map((note) => (
+      {space !== undefined && <p className="bt-hint">{`The base has no ${bvWord(record.editionId, "vehicle")}: it is not a legal unit until a configuration fills its pods (${book === undefined ? "TechManual p. 95" : pageOf(book, book.omniPage)}).`}</p>}
+      {figureNotes(bv, cost, bvWord(record.editionId, "vehicle"), book !== undefined).map((note) => (
         <p key={note} className="bt-hint">{note}</p>
       ))}
       <button type="button" className="bt-weight__toggle" aria-expanded={open} aria-controls="vehicle-figure-lines" onClick={() => { setOpen(!open); }}>
