@@ -41,8 +41,8 @@ export interface EditionDiff {
   levelThree?: CompanionDiff;
   /** Unit types declared but not built yet (ready: false); the field goes once it is empty. */
   notReady?: readonly string[];
-  /** The ruleset's own fields that differ (its ladder). */
-  ruleset?: { levels?: readonly RulesLevel[] };
+  /** The ruleset's own fields that differ (its ladder, and what an edition calls a level). */
+  ruleset?: { levels?: readonly RulesLevel[]; levelLabels?: Partial<Record<RulesLevel, string>> };
   rules?: DeepPartial<EditionRules>;
   /** The fixed infantry and battle armor entries this edition prints on another page than the map gives them, by entry id, each holding only what differs.
    * Merged after the pages are mapped, so an entry's pages here are the pages of this edition's book. */
@@ -332,7 +332,10 @@ export function deriveRuleset(base: Ruleset, diff: EditionDiff): Ruleset {
     const cite = text === undefined ? undefined : mapCite(text.cite, `levelText.${level}`);
     if (text !== undefined && cite !== undefined) levelText[level] = { description: text.description, cite };
   }
-  const levelLabels = Object.fromEntries(Object.entries(base.levelLabels ?? {}).filter(([level]) => levels.includes(level as RulesLevel)));
+  const levelLabels: NonNullable<Ruleset["levelLabels"]> = {
+    ...Object.fromEntries(Object.entries(base.levelLabels ?? {}).filter(([level]) => levels.includes(level as RulesLevel))),
+    ...diff.ruleset?.levelLabels,
+  };
   const listCite = base.listCite === undefined || base.listCite.book !== baseBook ? undefined : mapCite(base.listCite, "listCite");
   const equipment = deriveList(base.equipment ?? new Map(), diff.equipment, diff, baseBook, "standard");
   const parts = deriveList(base.parts ?? new Map(), diff.parts, diff, baseBook, "standard");

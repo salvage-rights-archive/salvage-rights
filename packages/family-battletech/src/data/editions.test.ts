@@ -73,6 +73,8 @@ describe("the Master Rules, Revised edition", () => {
     expect(LEGACY_EDITIONS.map((e) => [e.id, e.unitTypes.filter((u) => u.ready).map((u) => u.id)])).toEqual([
       ["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"]],
       ["master-rules-1998", ["mech", "omnimech", "vehicle", "infantry", "battlearmor"]],
+      // The Fourth Edition builds the BattleMech alone, and none of its rules are built yet: it is not offered until they are.
+      ["fourth-edition", []],
     ]);
     // The older editions follow the newer by their books' dates, newest first, not by the order of the list.
     const dates = offeredEditions().slice(2).map((e) => BOOKS[e.books[0]?.title ?? ""]?.printed ?? "");
