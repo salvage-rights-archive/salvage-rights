@@ -203,8 +203,30 @@ function convert(response: unknown, catalog: Catalog, editionId: string, _now: s
     if (loc === "t" && !record.turret) note(`${name} is in a turret, and the vehicle has none here; the rules check reports it.`);
     if (entry["sponson_turret"] === true) note(`${name} is in a sponson turret; this tool keeps it on its side, where the rules check reads it.`);
     const tech: TechBase = techOf(entry["technology"], `${name} technology`) ?? (unitClan ? "clan" : "inner-sphere");
-    let looked = findMordelRow(name, tech, catalog);
-    if (!looked.row && !/\(Ammo\s+\d+\)/i.test(name)) {
+    // A file reader that has found the row already (rules/vehicle/blk.ts) gives its id, and an ammunition bin's tons.
+    const givenId = typeof entry["row_id"] === "string" ? entry["row_id"] : undefined;
+    const givenTons = num(entry["tons"], `${name} tons`);
+    let looked: ReturnType<typeof findMordelRow> = givenId !== undefined ? { row: catalog.byId(givenId) } : findMordelRow(name, tech, catalog);
+    if (givenId !== undefined && looked.row?.kind === "ammunition") {
+      let row = looked.row;
+      // A half-ton row (the machine gun's) holds its shots in half a ton; a vehicle keeps the full-ton row and says the tons (TM p. 107).
+      const half = /-half(-|$)/.test(row.id) ? catalog.byId(row.id.replace(/-half(?=-|$)/, "")) : undefined;
+      const tonsOf = givenTons ?? (half !== undefined ? 0.5 : 1);
+      if (half !== undefined) row = half;
+      const fixedFlag = entry["fixed"];
+      const loadedAs = typeof entry["loaded_as"] === "string" ? entry["loaded_as"] : undefined;
+      const key = `${row.id}|${loc}|${fixedFlag === true ? "fixed" : "pod"}|${loadedAs ?? ""}`;
+      const held = bins.get(key);
+      if (held) held.amount = Math.round(((held.amount ?? 0) + tonsOf) * 1000) / 1000;
+      else {
+        const mount: VehicleMount = { id: `mount-${String(index + 1)}`, equipmentId: row.id, name: row.name, location: loc, amount: tonsOf, ...(loadedAs ? { loadedAs } : {}) };
+        bins.set(key, mount);
+        record.mounts.push(mount);
+        if (typeof fixedFlag === "boolean") fixedFlags.set(mount.id, fixedFlag);
+      }
+      return;
+    }
+    if (!looked.row && givenId === undefined && !/\(Ammo\s+\d+\)/i.test(name)) {
       const other: TechBase = tech === "clan" ? "inner-sphere" : "clan";
       const found = findMordelRow(name, other, catalog);
       if (found.row) {

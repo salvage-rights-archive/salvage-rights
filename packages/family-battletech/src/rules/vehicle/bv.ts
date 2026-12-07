@@ -3,7 +3,7 @@
 // shares. Nothing here throws: an item the book prints no BV for is left out of the total and listed in `unvalued`, and `complete` says so.
 import { VEHICULAR_STEALTH } from "../../data/chassis";
 import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, LAUNCHER_MUNITIONS, TARGET_MODIFIER, TARGETING_COMPUTER_IDS } from "../../data/bv";
-import { AIRBORNE_MOTIVES, VEHICLE_BV, VEHICLE_BV2_NO_BV, motiveOf } from "../../data/vehicle";
+import { AIRBORNE_MOTIVES, VEHICLE_BV, VEHICLE_BV2_NO_BV, VEHICLE_CHASSIS_BV, motiveOf } from "../../data/vehicle";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { apocryphalIn } from "../../data/rulesets";
 import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, launcherAmmo, munitionAmmoEntry, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
@@ -186,7 +186,9 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
   // The armor type modifier (TM p. 315; TO:AUE p. 192 extends it to every unit but infantry); a type the tables do not list counts 1.
   const armorModifier = own(ARMOR_BV_MODIFIER.values, record.armor.type) ?? own(ADVANCED_BV_MODIFIERS.armor, record.armor.type)?.value ?? 1;
   const defensiveBase = armor * VEHICLE_BV.armorFactor * armorModifier + structure * VEHICLE_BV.structureFactor + defensiveEquipment + defensiveAmmoCounted;
-  const typeModifier = motive?.bvModifier ?? 1;
+  // The chassis modifications add to the unit type modifier (TO:AUE p. 193), each once.
+  const chassisAdd = [...new Set(record.mounts.map((m) => stemOf(m.equipmentId ?? "")))].reduce((sum, s) => sum + (own(VEHICLE_CHASSIS_BV.add, s) ? (VEHICLE_CHASSIS_BV.add[s] ?? 0) : 0), 0);
+  const typeModifier = tidy((motive?.bvModifier ?? 1) + chassisAdd);
   const factor = defensiveFactor(record);
   const defensive = defensiveBase * typeModifier * factor;
   lines.push(

@@ -69,6 +69,7 @@ const SCALED: Record<string, Scaled> = {
   "jump-booster": { of: "tons", times: 0.05, round: "ceil-half", perAmount: true },
   // Tracks and environmental sealing (TechManual pp. 213, 249): a tenth of the unit, up to the half ton. Extended fuel tank (p. 244): a tenth of the engine.
   "tenth-tons": { of: "tons", divide: 10, round: "ceil-half" },
+  "limited-amphibious-tons": { of: "tons", divide: 25, round: "ceil-half" },
   // A QuadVee's wheels: 15 percent of the unit, rounded up to the half ton (IO:AE printed p.128).
   "wheels-tons": { of: "tons", times: 0.15, round: "ceil-half" },
   // IndustrialMech environmental sealing (TechManual printed p.70, Enviro-Sealing table): 10 percent, rounded up to the full ton.
@@ -150,6 +151,9 @@ export const FORMULAS: Record<string, Formula> = {
   "vehicle-jump-tons": (row, record, catalog, mount) => jumpJet(row, record, catalog, mount) * Math.max(1, mount?.amount ?? row.amount?.min ?? 1),
   // The drone carrier's sensor package (p. 71): 2 tons and half a ton for each drone it controls.
   "drone-carrier-tons": (row, _record, _catalog, mount) => 2 + 0.5 * Math.max(1, mount?.amount ?? row.amount?.min ?? 1),
+  // The smart robotic control system (IO:AE pp. 134-135): nothing on a unit under 10 tons; else a share of its tonnage by unit type (5 percent for 'Mechs,
+  // vehicles, fighters and small craft), up to the half ton.
+  "srcs-tons": (_row, record) => (record.tons < 10 ? 0 : ceilHalf(record.tons * 0.05)),
   // AES slots (TO:AUE p. 90): one per weight class of the 'Mech.
   "aes-slots": (_row, record) => weightClass(record.tons),
 };

@@ -136,6 +136,7 @@ const STRUCTURE_WORDS: Record<string, Words> = {
 const ARMOR_WORDS: Record<string, Words> = {
   standard: { is: "standard" },
   stealth: { is: "stealth" },
+  vehicularstealth: { is: "vehicular-stealth" },
   lightferrofibrous: { is: "light-ferro-fibrous" },
   ferrofibrous: { is: "ferro-fibrous", clan: "ferro-fibrous-clan" },
   heavyferrofibrous: { is: "heavy-ferro-fibrous" },

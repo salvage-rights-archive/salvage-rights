@@ -1345,6 +1345,74 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
+    // Combat vehicle chassis modifications (TO:AUE printed p. 219 construction data, p. 218 play table, rules pp. 114-115): no slot ("0*"), type PE, B/B-B-B,
+    // 2470 for both tech bases, Advanced. The flotation hull weighs nothing and multiplies the vehicle's final cost by 1.25 (data/vehicle.ts VEHICLE_CHASSIS_COST);
+    // limited amphibious weighs the vehicle's tonnage over 25 and fully amphibious over 10, each up to the half ton, at 10,000 a ton. Which motive types may
+    // carry each is the vehicle check's (rules/vehicle/checks.ts).
+    defaults: { kind: "other", cite: { book: TO, page: 219 }, playCite: { book: TO, page: 218 }, checked: "page", slots: 0, type: "PE", availability: [{ from: 2470 }], rulesLevel: "advanced", units: ["vehicle"] },
+    items: [
+      { id: "flotation-hull-is", name: "Flotation Hull", techBase: "inner-sphere", tons: 0 },
+      { id: "flotation-hull-clan", name: "Flotation Hull", techBase: "clan", tons: 0 },
+      { id: "limited-amphibious-is", name: "Limited Amphibious", techBase: "inner-sphere", tons: "limited-amphibious-tons" },
+      { id: "limited-amphibious-clan", name: "Limited Amphibious", techBase: "clan", tons: "limited-amphibious-tons" },
+      { id: "fully-amphibious-is", name: "Fully Amphibious", techBase: "inner-sphere", tons: "tenth-tons" },
+      { id: "fully-amphibious-clan", name: "Fully Amphibious", techBase: "clan", tons: "tenth-tons" },
+    ],
+  },
+  {
+    // The drone carrier control system (TO:AUE printed p. 219 construction data, p. 218 play table, rules pp. 116-117): 2 tons and half a ton for each drone it
+    // controls, one slot on a combat or support vehicle and none on the larger craft, C/E-F-F, "ES" for both tech bases (written as 2200), Advanced, 10,000 a ton.
+    defaults: { kind: "other", cite: { book: TO, page: 219 }, playCite: { book: TO, page: 117 }, checked: "page", tons: "drone-carrier-tons", slots: 1, type: "E", availability: [{ from: 2200 }], yearsInferred: true, rulesLevel: "advanced", amount: { unit: "drones", min: 1, step: 1 }, units: ["vehicle", "smallcraft", "dropship", "ship", "building"], by: { smallcraft: { slots: 0 }, dropship: { slots: 0 }, ship: { slots: 0 }, building: { slots: 0 } } },
+    items: [
+      { id: "drone-carrier-control-system-is", name: "Drone Carrier Control System", techBase: "inner-sphere" },
+      { id: "drone-carrier-control-system-clan", name: "Drone Carrier Control System", techBase: "clan" },
+    ],
+  },
+  {
+    // The combat vehicle escape pod (TO:AUE printed p. 219 construction data, p. 218 play table, rules pp. 120-121): Inner Sphere, D/X-X-E, 4 tons, one slot,
+    // 10,000 C-bills, one-shot, at most one and in the rear (p. 120), Experimental. The table prints a prototype year only (3038P); production is 3079 by
+    // Interstellar Operations: Alternate Eras' Universal Technology Advancement Table (printed p. 34).
+    defaults: { kind: "other", cite: { book: TO, page: 219 }, playCite: { book: TO, page: 121 }, checked: "page", rulesLevel: "experimental", units: ["vehicle"] },
+    items: [
+      { id: "combat-vehicle-escape-pod-is", name: "Combat Vehicle Escape Pod", aliases: ["CVEP"], techBase: "inner-sphere", tons: 4, slots: 1, type: "PE, OS", availability: [{ from: 3079 }], prototypeYear: 3038 },
+    ],
+  },
+  {
+    // The trailer hitch (TechManual p. 98): a tracked or wheeled combat vehicle built as a tractor or a trailer has a hitch in its front, its rear or both, at no
+    // weight and one slot each. The book prints no price and no date: the vehicles' own date is taken (1950, as the turret's).
+    defaults: { kind: "other", cite: { book: "TechManual", page: 98 }, checked: "page", tons: 0, slots: 1, availability: [{ from: 1950 }], yearsInferred: true, units: ["vehicle"] },
+    items: [
+      { id: "trailer-hitch-is", name: "Trailer Hitch", aliases: ["Hitch"], techBase: "inner-sphere" },
+      { id: "trailer-hitch-clan", name: "Trailer Hitch", aliases: ["Hitch"], techBase: "clan" },
+    ],
+  },
+  {
+    // The smart robotic control system (IO:AE printed p. 215 construction data; rules pp. 134-135, read against the page images): Advanced, C/E-X-F, no slot,
+    // 5,000 + 10,000 x its weight; it weighs 5 percent of a 'Mech's, combat vehicle's or fighter's tonnage, up to the half ton, and nothing under 10 tons
+    // (the Smart Robotic Control Systems Table, p. 135). Dates: the table's Latest Intro Date, 3067 (Inner Sphere) and "ES" (Clan, written as 2200). The
+    // "Improved" form (2 percent more, p. 135) has no row yet. Its game rules (robotic units, pp. 128-153) are not played here.
+    defaults: { kind: "other", cite: { book: IO, page: 215 }, playCite: { book: IO, page: 134 }, checked: "page", tons: "srcs-tons", slots: 0, rulesLevel: "advanced", units: ["mech", "industrialmech", "vehicle", "aero"] },
+    items: [
+      { id: "smart-robotic-control-system-is", name: "Smart Robotic Control System", aliases: ["SRCS"], techBase: "inner-sphere", availability: [{ from: 3067 }] },
+      { id: "smart-robotic-control-system-clan", name: "Smart Robotic Control System", aliases: ["SRCS"], techBase: "clan", availability: [{ from: 2200 }], yearsInferred: true },
+    ],
+  },
+  {
+    // Support vehicle chassis modifications and fire control as MegaMek's combat vehicle files list them (owner ruling, 2026-12-07: keep them on the vehicle and let
+    // the check report them). Under the book they are a support vehicle's (TechManual p. 122, Chassis Modifications Table; fire control p. 217), where they change
+    // the chassis weight and cost rather than weigh anything of their own; a combat vehicle has no rule for them, so here they weigh nothing, have no slot and no
+    // price, and the vehicle check reports them. Dates: the support vehicles' own (1950, inferred, as the turret's).
+    defaults: { kind: "other", cite: { book: "TechManual", page: 122 }, checked: "page", tons: 0, slots: 0, availability: [{ from: 1950 }], yearsInferred: true, units: ["vehicle"] },
+    items: [
+      { id: "off-road-chassis-is", name: "Off-Road Chassis Modification", aliases: ["Off-Road"], techBase: "inner-sphere" },
+      { id: "off-road-chassis-clan", name: "Off-Road Chassis Modification", aliases: ["Off-Road"], techBase: "clan" },
+      { id: "armored-chassis-is", name: "Armored Chassis Modification", aliases: ["Armored Chassis"], techBase: "inner-sphere" },
+      { id: "armored-chassis-clan", name: "Armored Chassis Modification", aliases: ["Armored Chassis"], techBase: "clan" },
+      { id: "advanced-fire-control-is", name: "Advanced Fire Control", techBase: "inner-sphere", cite: { book: "TechManual", page: 217 } },
+      { id: "advanced-fire-control-clan", name: "Advanced Fire Control", techBase: "clan", cite: { book: "TechManual", page: 217 } },
+    ],
+  },
+  {
     // Reusable vehicular drop chutes (TO:AUE printed p. 223 construction data, p. 222 play table, rules pp. 160-161, read against the page images; book panel
     // ruling). A chute that is not reusable adds no tonnage and no slot to the unit (p. 160: it rides as strapped-on cargo), so it has no row. A reusable one is mounted
     // equipment: the chosen chute's own weight (2, 2 or 2.2 tons) plus half a ton, up to the half ton, so 2.5, 2.5 and 3 tons, and twice its price (2,000, 6,000 and
