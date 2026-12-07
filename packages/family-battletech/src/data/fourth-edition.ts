@@ -3,6 +3,7 @@
 // standard engine, gyro, cockpit, structure, armor, single heat sink, myomer and biped body, and its p.46 the one-shot launchers made from
 // its launcher rows. Nothing here quotes the book; every page is a printed page read against the page images (edition-4th-1996-audit.md).
 import type { EditionDiff } from "./edition-diff";
+import { FOURTH_EDITION_READY_MADE_LIST } from "./fourth-edition-ready-made";
 
 /** The Weapons and Equipment Table's rows, r.p45. */
 const ROWS = [
@@ -30,7 +31,7 @@ export const FOURTH_EDITION: EditionDiff = {
   // The book has none of the 1998 book's pages: every page this edition uses is given by path, and nothing is mapped page for page.
   pages: {
     map: {},
-    byPath: { constructionPage: 40, "typePages.mech": 40, "tonnage.page": 40, "underweight.page": 40 },
+    byPath: { constructionPage: 40, "typePages.mech": 40, "tonnage.page": 40, "underweight.page": 40, "minimumAmmo.page": 43 },
     // The base describes its Level Two on its p. 6; this book's words for Level One have not been read, and a wrong cite is worse than none.
     byKey: { "levelText.standard": "absent" },
   },
@@ -73,6 +74,16 @@ export const FOURTH_EDITION: EditionDiff = {
     // The book says the total "may not exceed" the tonnage and nothing of falling short (r.p40, step 1): unused tonnage is a note, not an error
     // (owner rulings 30 and 32).
     underweight: { level: "note", page: 40 },
+    // A ton of ammunition for each missile launcher or ballistic class, half a ton for a machine gun (r.p43, audit 3.5); the same figures
+    // as the base's, on this book's page.
+    minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 43 },
+    // The book lists no item a unit may carry only one of: the ECM suite, TAG and the targeting computer are all absent (audit 5).
+    onePerUnit: [],
+    // What the book has no rules for: the checks of the parts and rules it lacks would only find nothing.
+    checksOff: ["era", "shields", "lam", "superheavy", "primitive", "quadvee", "frankenmech", "artemis"],
+    // The box's twenty-four record sheets (S2-S14, S19-S29), figures only, each with its printed Technology Base year and price
+    // (audit 8; owner rulings 15, 28, 29). The sheets print no page number, so the page field of each is its S page and is never mapped.
+    readyMade: FOURTH_EDITION_READY_MADE_LIST,
   },
   // The base's Level Two and Level Three material, its prices, its type and check pages and its construction figures are not this book's:
   // the tasks that read them (2-8) add each with its own page, and none of the base's pages is carried over.
