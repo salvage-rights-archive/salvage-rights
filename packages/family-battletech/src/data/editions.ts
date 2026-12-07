@@ -21,6 +21,9 @@ export interface Edition {
   /** Set once the edition's own Battle Value system is built: the ids of the unit types whose figure it works out, which is called "BV1". Any other unit type under the edition,
    * and every unit type under an edition without it, shows the TechManual's figure, "BV2". */
   battleValue?: readonly string[];
+  /** Set where the book prints no Battle Value of any kind (BattleTech, Fourth Edition, 1996, which balances a battle by agreed tonnage): the edition answers no label
+   * at all, and no screen prints a figure or a stand-in for one under it. */
+  noBattleValue?: true;
 }
 
 /** An edition declared as another with differences (data/edition-diff.ts): the base's books become this book, the unit types it
@@ -42,8 +45,10 @@ export function deriveEdition(base: Edition, diff: EditionDiff): Edition {
     books: (["play", "construction"] as const).map((role) => ({ role, title: diff.book, printing: diff.printing, ...(diff.errata === undefined ? {} : { errata: diff.errata }) })),
     unitTypes,
     ownUnitTypes: true,
-    // A Battle Value system is built one unit type at a time: an edition names the types whose figure it works out and no others.
-    ...(base.battleValue === undefined || ready.size === 0 ? {} : { battleValue: base.battleValue.filter((id) => ready.has(id)) }),
+    // A Battle Value system is built one unit type at a time: an edition names the types whose figure it works out and no others. A book that prints no figure
+    // at all (the Fourth Edition) has no system, whatever its base's.
+    ...(diff.noBattleValue === true || base.battleValue === undefined || ready.size === 0 ? {} : { battleValue: base.battleValue.filter((id) => ready.has(id)) }),
+    ...(diff.noBattleValue === true ? { noBattleValue: true as const } : {}),
   };
 }
 
@@ -140,23 +145,31 @@ export function editionName(id: string): string {
 
 /** What a unit's Battle Value is called: "BV1" for a unit type the edition's own system is built for (`Edition.battleValue`), "BV2" (the TechManual system) for every
  * other unit type and under any other edition, including an id the tool does not know. A caller that names no unit type gets "BV1" only when every unit type the
- * edition lists is built. */
-export function bvLabel(editionId: string | undefined, unitType?: string): "BV1" | "BV2" {
+ * edition lists is built. Nothing at all where the book prints no Battle Value (`Edition.noBattleValue`, the Fourth Edition): no label, and no fallback to BV2, since
+ * a figure under that edition would be a stand-in for one it does not print. */
+export function bvLabel(editionId: string | undefined, unitType?: string): "BV1" | "BV2" | undefined {
   const edition = ALL_EDITIONS.find((e) => e.id === editionId);
+  if (edition?.noBattleValue === true) return undefined;
   const built = edition?.battleValue;
   if (!edition || !built) return "BV2";
   return (unitType === undefined ? edition.unitTypes.every((u) => built.includes(u.id)) : built.includes(unitType)) ? "BV1" : "BV2";
 }
 
-/** The label spelled out, for the first use on a page: `BV2 (Battle Value 2)`. */
-export function bvSpelled(editionId: string | undefined, unitType?: string): string {
+/** The label spelled out, for the first use on a page: `BV2 (Battle Value 2)`; nothing where the book prints no Battle Value. */
+export function bvSpelled(editionId: string | undefined, unitType?: string): string | undefined {
   const label = bvLabel(editionId, unitType);
-  return `${label} (Battle Value ${label.slice(2)})`;
+  return label === undefined ? undefined : `${label} (Battle Value ${label.slice(2)})`;
 }
 
-/** One hint line for a list of saved units of one type that show the bare label: each label the units use, said once in plain words. */
+/** What a screen that always prints a figure calls it, for the unit families a book without Battle Value never builds: the label, or the words "Battle Value". */
+export function bvWord(editionId: string | undefined, unitType?: string): string {
+  return bvLabel(editionId, unitType) ?? "Battle Value";
+}
+
+/** One hint line for a list of saved units of one type that show the bare label: each label the units use, said once in plain words. An edition that prints
+ * no label contributes nothing; a list of only such units has no hint at all. */
 export function bvHint(editionIds: readonly (string | undefined)[], unitType?: string): string {
-  const labels = [...new Set(editionIds.map((id) => bvLabel(id, unitType)))].sort();
+  const labels = [...new Set(editionIds.map((id) => bvLabel(id, unitType)).filter((label): label is "BV1" | "BV2" => label !== undefined))].sort();
   return labels.map((label) => `${label} is Battle Value ${label.slice(2)}, ${label === "BV2" ? "the TechManual system" : "the system of this edition's own book"}.`).join(" ");
 }
 

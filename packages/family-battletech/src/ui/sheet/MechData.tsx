@@ -154,12 +154,15 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
         </text>
       ))}
       <line x1={x + 12} x2={x + rect.w - 12} y1={y + rect.h - 66} y2={y + rect.h - 66} stroke={INK} strokeWidth={2} />
-      <text x={x + 24} y={y + rect.h - 22} fontSize={32} fill={INK}>
-        <tspan fontWeight={700}>{`${facts.bvLabel}:`}</tspan>
-        {` ${facts.battleValue} `}
-        {facts.battleValueDerived !== undefined && <tspan fontSize={MIN_SIZE}>{`(derived: ${facts.battleValueDerived}) `}</tspan>}
-        <tspan fontSize={MIN_SIZE}>{`(${facts.battleValueFrom})`}</tspan>
-      </text>
+      {/* A book that prints no Battle Value (the Fourth Edition) leaves the line out: no label, no figure, no stand-in. */}
+      {facts.bvLabel !== undefined && facts.battleValue !== undefined && (
+        <text x={x + 24} y={y + rect.h - 22} fontSize={32} fill={INK}>
+          <tspan fontWeight={700}>{`${facts.bvLabel}:`}</tspan>
+          {` ${facts.battleValue} `}
+          {facts.battleValueDerived !== undefined && <tspan fontSize={MIN_SIZE}>{`(derived: ${facts.battleValueDerived}) `}</tspan>}
+          <tspan fontSize={MIN_SIZE}>{`(${facts.battleValueFrom ?? ""})`}</tspan>
+        </text>
+      )}
       {facts.battleValueBeside !== undefined && (
         <text x={x + rect.w - 24} y={y + rect.h - 40} fontSize={MIN_SIZE} textAnchor="end" fill={INK} data-testid="sheet-bv-beside">
           {facts.battleValueBeside}

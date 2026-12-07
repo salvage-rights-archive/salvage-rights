@@ -90,7 +90,11 @@ function Configurations({ chassis, catalog }: { chassis: OmniChassis; catalog: C
       detail={(id) => {
         const record = records.get(id);
         if (!record) return null;
-        const figures = catalog ? `${bvLabel(record.editionId, mechTypeOf(record).id)} ${figureText(battleValueOf(record, catalog))}, ${unitCost(record, catalog).total.toLocaleString("en-US")} C-bills` : "Working out the figures.";
+        // An edition that prints no Battle Value (the Fourth Edition) shows the cost alone: no label and no figure.
+        const label = bvLabel(record.editionId, mechTypeOf(record).id);
+        const figures = catalog
+          ? [label === undefined ? undefined : `${label} ${figureText(battleValueOf(record, catalog))}`, `${unitCost(record, catalog).total.toLocaleString("en-US")} C-bills`].filter((part): part is string => part !== undefined).join(", ")
+          : "Working out the figures.";
         return (
           <>
             <span className="bt-row__credit">
@@ -226,6 +230,8 @@ export default function HomePage() {
     playBook && buildBook && bookText(playBook) === bookText(buildBook)
       ? `Play and construction: ${bookText(playBook)}`
       : [playBook && `Play: ${bookText(playBook)}`, buildBook && `Construction: ${bookText(buildBook)}`].filter(Boolean).join(" ");
+  // The hint under the saved list names each label the units show; a list of an edition that prints none (the Fourth Edition) has no hint.
+  const savedHint = bvHint(entries.map((entry) => entry.record?.editionId ?? entry.chassis?.editionId), "mech");
 
   const chooseEdition = async (id: string) => {
     chosenEdition.current = id;
@@ -685,7 +691,7 @@ export default function HomePage() {
         <h2 id="bt-saved" ref={headingRef} tabIndex={-1}>
           Your 'Mechs
         </h2>
-        {entries.length > 0 && <p className="bt-hint">{bvHint(entries.map((entry) => entry.record?.editionId ?? entry.chassis?.editionId), "mech")}</p>}
+        {entries.length > 0 && savedHint !== "" && <p className="bt-hint">{savedHint}</p>}
         {storage && entries.length === 0 ? (
           <div className="bt-empty">
             {/* Decorative: the line below says what the empty bay means. Terms: ../artwork/NOTICE.md. */}
