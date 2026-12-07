@@ -68,7 +68,9 @@ describe("the box's ready-made 'Mechs", () => {
     const button = within(view.container).getByRole("button", { name: "Add AS7-D Atlas" });
     await user.click(button);
     const record = add.mock.calls[0]?.[0];
-    // The Atlas is the box's last sheet (S29): its own tonnage, mark and year, whatever place its row holds.
-    expect([record?.name.chassis, record?.name.model, record?.tons, record?.official?.book, record?.printedYear]).toEqual(["Atlas", "AS7-D", 100, "FASA 1604 box, sheet S 29", 2751]);
+    // The Atlas is the box's last sheet (S29): its own tonnage and mark, whatever place its row holds.
+    expect([record?.name.chassis, record?.name.model, record?.tons, record?.official?.book]).toEqual(["Atlas", "AS7-D", 100, "FASA 1604 box, sheet S 29"]);
+    // The box's year is the design's, not the record's date: the sheet reads it from the list by the sheet the record cites (ruling 29).
+    expect(record?.year).toBeNull();
   });
 });
