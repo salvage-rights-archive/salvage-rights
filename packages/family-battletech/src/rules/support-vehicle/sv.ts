@@ -9,7 +9,7 @@ import {
   SV_SLOTS, SV_SPEED, SV_STRUCTURE, SV_WEIGHTS, SV_WEIGHT_RULES, TECH_MULTIPLIER, svEngineOf, svModOf, svMotiveOf,
 } from "../../data/support-vehicle";
 import type { SvMotive, SvMotiveId, SvSize, SvWeightRow, TechRating } from "../../data/support-vehicle";
-import { groupOf } from "../catalog";
+import { needsEnergy } from "../catalog";
 import type { Catalog, EquipmentRow } from "../catalog";
 import type { MechRecord, Mount, OfficialMark, TechBase } from "../mech";
 import { own, roundHalfUp, tidy } from "../walk";
@@ -500,7 +500,7 @@ export function itemFacts(mount: SvMount, record: SupportVehicleRecord, catalog:
   else tons = catalog.factsOf(pseudoMount(mount, row), pseudoRecord(record, row, catalog))?.tons ?? null;
   const slots = svSlotsOf(row) ?? 1;
   const weapon = row.kind === "weapon" || infantry;
-  return { row, tons, slots, qty, heat: by?.heat ?? row.heat ?? 0, energy: row.heavyEnergy === true || (row.kind === "weapon" && groupOf(row).id === "energy"), ammo, weapon, infantry };
+  return { row, tons, slots, qty, heat: by?.heat ?? row.heat ?? 0, energy: needsEnergy(row), ammo, weapon, infantry };
 }
 
 /** Items that need no gunner: point defense and the like (p. 133: only items that need a Gunnery roll and reach beyond 1 hex). */
