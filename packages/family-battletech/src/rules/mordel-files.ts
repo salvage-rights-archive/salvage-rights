@@ -242,7 +242,10 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
       // What the line says beside the name: rear "(R)", turret "(T)", pod "(OMNIPOD)", armored "(ARMORED)", a size ":SIZE:n".
       const marks = lineMarks(line);
       const found = find(marks.name);
-      const each = found.row && typeof found.row.slots === "number" && found.row.slots > 0 ? slotsFor({ tons }, found.row.slots) : undefined;
+      // An item sold by size takes a slot a ton: eight lines of one-ton cargo are eight bays, not one. A line with no size is a one-ton item.
+      const bySize = found.row?.slots === "ceil-amount" && found.row.amount ? (marks.size ?? 1) : undefined;
+      const slotsEach = bySize !== undefined ? Math.max(1, Math.ceil(bySize)) : typeof found.row?.slots === "number" ? found.row.slots : 0;
+      const each = slotsEach > 0 ? slotsFor({ tons }, slotsEach) : undefined;
       const name = found.row?.name ?? found.name ?? marks.name;
       if (!found.row) unmatched.add(marks.name);
       // An item's slots need not touch: one cut short by a fixed part's line (a torso cockpit's head sensors) goes on past it.
@@ -274,8 +277,8 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
           ...(marks.turret ? { turret: true as const } : {}),
           ...(marks.armored ? { armored: true as const } : {}),
           ...(marks.pod ? { pod: true as const } : {}),
-          ...(marks.size !== undefined ? { size: marks.size } : {}),
-            ...loadedAs(found.row, marks.name),
+          ...((marks.size ?? bySize) !== undefined ? { size: marks.size ?? bySize } : {}),
+          ...loadedAs(found.row, marks.name),
           ...(length < size ? { short: { line, size } } : {}),
         });
       }
@@ -351,7 +354,13 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
   const fluff: Json = {};
   for (const k of ["overview", "capabilities", "deployment", "variants", "notables"]) if (key(k)) fluff[k] = key(k);
   const designer = DESIGNER_KEYS.map(key).find((v) => v !== undefined) ?? UNNAMED_MEMBER;
-  const industrial = /industrial/i.test(cockpit ?? "");
+  // MegaMek makes an IndustrialMech of industrial structure whatever the cockpit: a standard cockpit there (or none named) is one with advanced
+  // fire control (TechManual p.69).
+  const industrialStructure = /^industrial$/i.test(structure?.type ?? "") && tons <= 100;
+  const industrial = industrialStructure || /industrial/i.test(cockpit ?? "");
+  const cockpitRead = industrialStructure && /^standard$/i.test(cockpit ?? "Standard") ? "Industrial AFC" : cockpit;
+  // A Land-Air 'Mech's kind is on its own line; Mordel spells the two kinds in the configuration (IO:AE p.108).
+  const lamKind = key("lam");
   const response: Json = {
     status: "OK",
     unit: {
@@ -364,13 +373,13 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
       tech_base: mixed ? "Mixed" : (unitTech ?? null),
       mixed_tech: mixed,
       // MegaMek writes "Biped OmniMek" now, "Biped Omnimech" before, and "Biped FrankenMek" for a FrankenMech (read below).
-      configuration: (key("config") ?? "").replace(/\s*(?:omni|franken)\s*me(?:c?h|k)\s*$/i, "").trim(),
+      configuration: lamKind && /^lam\b/i.test(key("config") ?? "") ? `Land-Air (${lamKind})` : (key("config") ?? "").replace(/\s*(?:omni|franken)\s*me(?:c?h|k)\s*$/i, "").trim(),
       rules_level: Number.isInteger(rulesNumber) && rulesNumber >= 1 && rulesNumber <= 4 ? LEVEL_NAMES[rulesNumber - 1] : (key("rules level") ?? null),
       era: era ?? null,
       // A Clan engine is written "XL (Clan) Engine": the tag inside the name is its tech base.
       engine: { type: engine[2]?.replace(/\s*engine$/i, "").replace(/\s*\(clan\)/i, "").trim(), rating: Number(engine[1]), technology: /\(clan\)/i.test(engine[2] ?? "") ? "Clan" : (engineTech ?? null) },
       gyro: gyro ? { type: gyro } : null,
-      cockpit: cockpit ? { type: cockpit } : null,
+      cockpit: cockpitRead ? { type: cockpitRead } : null,
       structure: part(structure) ?? null,
       armor: part(armorHeader) ?? null,
       myomer: key("myomer") ? { type: key("myomer") } : null,
@@ -383,6 +392,8 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
   const result = fromMordel(response, catalog, editionId, now, newId, industrial ? "im" : "bm", { arms: {}, legsMissing: {}, armored: parseMtfActuators(text)?.armored ?? [] });
   if (!result.ok) return { ok: false, message: result.message };
   const record = result.record;
+  const chassisBase = mixed ? /\(\s*(clan|is|inner sphere)\s+chassis\s*\)/i.exec(techText)?.[1]?.toLowerCase() : undefined;
+  if (chassisBase) record.chassis.base = chassisBase === "clan" ? "clan" : "inner-sphere";
   let kept = [...result.notes];
   // The file's own arm actuators, before the layout below is read: a missing hand frees its cell.
   if ((record.configuration === "biped" || record.configuration === "tripod") && hasActuators("LA") && hasActuators("RA")) {
@@ -439,6 +450,12 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
   if (commandConsole) {
     const row = megamekRow("Command Console", record.techBase === "clan" ? "clan" : "inner-sphere", catalog);
     if (row) record.mounts.push({ id: "command-console-1", equipmentId: row.id, name: row.name, techBase: row.techBase === "clan" ? "clan" : "inner-sphere", location: "HD", slot: consoleLine >= 0 ? ourSlot("HD", consoleLine) : null });
+  }
+  // What a header line names and no slot line does: the ejection system and the heat sink override kit take no slot (TO:AUE p.219; IO p.87).
+  for (const [line, location] of [[key("ejection"), "HD"], [key("heat sink kit"), null]] as const) {
+    const row = line ? megamekRow(line, record.techBase === "clan" ? "clan" : "inner-sphere", catalog) : undefined;
+    if (!row || record.mounts.some((m) => m.equipmentId === row.id)) continue;
+    record.mounts.push({ id: `header-${row.id}`, equipmentId: row.id, name: row.name, techBase: row.techBase === "clan" ? "clan" : "inner-sphere", location, slot: null });
   }
   // Patchwork armor: each location wears the type its line names; the slots of each type sit in their own location (TO:AUE p.189).
   const placedParts = new Set<"structure" | "armor">();

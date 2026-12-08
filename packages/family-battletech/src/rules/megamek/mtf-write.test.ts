@@ -261,3 +261,81 @@ describe("MegaMek's spellings", () => {
     if (laser) expect(megamekName(laser)).toBe("ISERMediumLaser");
   });
 });
+
+describe("what MegaMekLab read differently from the file it came from", () => {
+  const cargo = (r: MechRecord) => r.mounts.filter((m) => m.equipmentId?.startsWith("cargo-")).map((m) => `${String(m.equipmentId)}@${String(m.location)}:${String(m.slot)}x${String(m.amount)}`).sort();
+
+  it("reads each line of one-ton cargo as its own ton, and a bigger bay's lines as one bay", () => {
+    const text = frame({ lists: { ...plainBody, LT: ["Cargo:SIZE:1.0", "Cargo:SIZE:1.0", "Cargo:SIZE:1.0"], RT: ["Cargo:SIZE:2.5", "Cargo:SIZE:2.5", "Cargo:SIZE:2.5", "Liquid Storage", "Liquid Storage"] } });
+    const { first, again } = roundTrip(text);
+    expect(cargo(first)).toEqual(["cargo-liquid-is@RT:3x1", "cargo-liquid-is@RT:4x1", "cargo-standard-is@LT:0x1", "cargo-standard-is@LT:1x1", "cargo-standard-is@LT:2x1", "cargo-standard-is@RT:0x2.5"]);
+    expect(cargo(again)).toEqual(cargo(first));
+  });
+
+  it("keeps a mixed 'Mech's chassis base, and takes a Clan internal structure to mean a Clan chassis where the record has none", () => {
+    for (const base of ["Clan", "IS"]) {
+      const { first, written } = roundTrip(frame({ lists: plainBody }).replace("TechBase:Inner Sphere", `TechBase:Mixed (${base} Chassis)`));
+      expect(first.techBase).toBe("mixed");
+      expect(written).toContain(`techbase:Mixed (${base} Chassis)\n`);
+    }
+    const built = read(frame({ lists: plainBody })).record;
+    built.techBase = "mixed";
+    expect(toMtf(built, catalog).text).toContain("techbase:Mixed (IS Chassis)\n");
+    built.chassis.structureTech = "clan";
+    expect(toMtf(built, catalog).text).toContain("techbase:Mixed (Clan Chassis)\n");
+  });
+
+  it("writes an IndustrialMech's standard armor by the book's name for it, Heavy Industrial", () => {
+    const { first, written, again } = roundTrip(frame({ cockpit: "Industrial Cockpit", structure: "IS Industrial", lists: plainBody }));
+    expect(first.chassis.armorType).toBe("standard");
+    expect(written).toMatch(/^armor:Heavy Industrial\(Inner Sphere\)$/m);
+    expect(again.chassis.armorType).toBe("standard");
+  });
+
+  it("names a machine gun array by the machine guns it fires", () => {
+    for (const [gun, array] of [["light-machine-gun-is", "ISLMGA"], ["machine-gun-is", "ISMGA"], ["heavy-machine-gun-is", "ISHMGA"]] as const) {
+      const { written } = roundTrip(frame({ lists: { ...plainBody, LT: [name(gun), name(gun), "ISMGA"] } }));
+      expect(written).toContain(`Left Torso:\n${name(gun)}\n${name(gun)}\n${array}\n`);
+    }
+  });
+});
+
+describe("the header lines that say more than the slot lists", () => {
+  const ids = (r: MechRecord) => r.mounts.flatMap((m) => (m.equipmentId ? [`${m.equipmentId}@${String(m.location)}`] : []));
+
+  it("reads industrial structure with no industrial cockpit as an IndustrialMech with advanced fire control, written as MegaMek's standard cockpit", () => {
+    for (const cockpit of [undefined, "Standard Cockpit"]) {
+      const { first, written, again } = roundTrip(frame({ ...(cockpit ? { cockpit } : {}), structure: "IS Industrial", lists: plainBody }));
+      expect([first.unitType, first.chassis.cockpit]).toEqual(["industrialmech", "industrial-afc"]);
+      expect(written).toMatch(/^cockpit:Standard Cockpit$/m);
+      expect([again.unitType, again.chassis.cockpit]).toEqual(["industrialmech", "industrial-afc"]);
+    }
+  });
+
+  it("keeps the ejection system and the heat sink override kit, which take no slot", () => {
+    const { first, written, again } = roundTrip(frame({ extra: "ejection:Full Head Ejection System\nheat sink kit:RISC Heat Sink Override Kit\n", lists: plainBody }));
+    const wanted = ["full-head-ejection-system-is@HD", "risc-heat-sink-override-kit-is@null"];
+    expect(ids(first)).toEqual(expect.arrayContaining(wanted));
+    expect(written).toMatch(/^ejection:Full Head Ejection System$/m);
+    expect(written).toMatch(/^heat sink kit:RISC Heat Sink Override Kit$/m);
+    expect(ids(again)).toEqual(expect.arrayContaining(wanted));
+  });
+
+  it("keeps a Land-Air 'Mech's kind", () => {
+    for (const [kind, id] of [["Standard", "lam"], ["Bimodal", "bimodal-lam"]] as const) {
+      const { first, written, again } = roundTrip(frame({ config: "LAM", extra: `lam:${kind}\n`, lists: plainBody }));
+      expect(first.configuration).toBe(id);
+      expect(written).toContain(`lam:${kind}\n`);
+      expect(again.configuration).toBe(id);
+    }
+  });
+
+  it("says whether a QuadVee runs on tracks or wheels", () => {
+    for (const [line, motive] of [["QuadVee Wheels", "Wheel"], ["Tracks", "Track"]] as const) {
+      const legs = [...LEG, "Conversion Gear", line];
+      const quad = ["Front Left Leg", "Front Right Leg", "Rear Left Leg", "Rear Right Leg"].map((leg) => `${leg}:\n${legs.join("\n")}\n`).join("\n");
+      const text = `${frame({ config: "QuadVee", lists: { CT: CENTER, HD: HEAD } })}\n${quad}`;
+      expect(roundTrip(text).written).toContain(`motive:${motive}\n`);
+    }
+  });
+});

@@ -6,7 +6,7 @@
 import { ARMOR, VEHICULAR_STEALTH } from "../../data/chassis";
 import { LARGE_VEHICLE_ENGINE } from "../../data/vehicle";
 import type { Catalog, EquipmentRow } from "../catalog";
-import { megamekName, megamekRow, spellings } from "../megamek/names";
+import { machineGunArrayName, megamekName, megamekRow, spellings } from "../megamek/names";
 import { loadedAsOf, munitionName, standardAmmoOf } from "../megamek/munitions";
 import { MEGAMEK_LEVELS, NO_YEAR, commonWarnings } from "../megamek/export-notes";
 import type { TechBase } from "../mech";
@@ -442,7 +442,10 @@ export function toBlk(record: VehicleRecord, catalog: Catalog): { fileName: stri
       if (half && left >= 0.5) list?.push(`${megamekName(half)}${marks}`);
     } else if (stem === "vehicular-jump-jets") {
       for (let i = 0; i < (m.amount ?? 1); i += 1) list?.push(`${megamekName(row)}${marks}`);
-    } else list?.push(`${megamekName(row)}${marks}${row.amount && m.amount !== undefined ? `:SIZE:${decimal(m.amount)}` : ""}`);
+    } else if (stem === "environmental-sealing") {
+      // MegaMek's vehicle item is the chassis modification; its "Environmental Sealing" is another item.
+      list?.push(`Environmental Sealed Chassis${marks}`);
+    } else list?.push(`${machineGunArrayName(m, record.mounts) ?? megamekName(row)}${marks}${row.amount && m.amount !== undefined ? `:SIZE:${decimal(m.amount)}` : ""}`);
   }
   // MegaMek lists a vehicle's stealth armor as an item as well.
   if (armorType === "vehicular-stealth") lines.get("body")?.push("IS Vehicular Stealth");

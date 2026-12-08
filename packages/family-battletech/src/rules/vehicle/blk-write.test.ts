@@ -167,3 +167,24 @@ describe("toBlk", () => {
     expect(shape(again(record))).toEqual(shape(record));
   });
 });
+
+describe("what MegaMekLab read differently from the file it came from", () => {
+  it("writes a vehicle's environmental sealing as the chassis modification", () => {
+    const record = tank({ mounts: [mount("environmental-sealing-is", "body")] });
+    expect(block(written(record), "Body Equipment")).toEqual(["Environmental Sealed Chassis"]);
+    expect(again(record).mounts.map((m) => m.equipmentId)).toEqual(["environmental-sealing-is"]);
+  });
+
+  it("names two arrays in one turret each by its own size of gun", () => {
+    const guns = (id: string) => [mount(id, "t"), mount(id, "t")];
+    const record = tank({ mounts: [...guns("light-machine-gun-is"), mount("machine-gun-array-is", "t"), ...guns("machine-gun-is"), mount("machine-gun-array-is", "t")] });
+    expect(block(written(record), "Turret Equipment")?.filter((line) => line.endsWith("MGA"))).toEqual(["ISLMGA", "ISMGA"]);
+  });
+
+  it("names a machine gun array by the machine guns it fires", () => {
+    for (const [gun, array] of [["light-machine-gun-clan", "CLLMGA"], ["machine-gun-clan", "CLMGA"], ["heavy-machine-gun-clan", "CLHMGA"]] as const) {
+      const record = tank({ techBase: "clan", mounts: [mount(gun, "f"), mount(gun, "f"), mount("machine-gun-array-clan", "f")] });
+      expect(block(written(record), "Front Equipment")?.at(-1)).toBe(array);
+    }
+  });
+});
