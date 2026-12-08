@@ -1,6 +1,7 @@
 // The rules check for Combat Vehicles: what is illegal or does not add up, each finding with the printed page it rests on. Findings are advice,
 // never refusals: nothing is removed from a record and nothing throws on one this version does not understand. They share the 'Mech check's
 // `Finding` shape, so the same panel shows them. Messages are our own words and state the numbers.
+import { quirkFindings, vehicleQuirkSubject } from "../quirk-checks";
 import { ARMOR, ENGINE_TYPES, MODULAR_ARMOR, VEHICULAR_STEALTH } from "../../data/chassis";
 import { crowdedModular, hasStealthEcm, modularItems, modularPoints } from "../advanced-armor";
 import { LARGE_VEHICLE_ENGINE, SUPER_HEAVY, VEHICLE_ARMOR, VEHICLE_CLASS_DATES, VEHICLE_ENGINES, VEHICLE_RULES, ENGINE_SLOTS_CITE, ARMOR_CITE, MOTIVE_CITE, SUSPENSION_CITE } from "../../data/vehicle";
@@ -471,7 +472,8 @@ const minimumAmmoCheck: VehicleCheck = {
   },
 };
 
-export const VEHICLE_CHECKS: VehicleCheck[] = [typeCheck, weightCheck, engineCheck, armorCheck, heatCheck, equipmentCheck, turretCheck, timeCheck, officialCheck];
+const quirkCheck: VehicleCheck = { id: "quirks", run: ({ record, catalog }) => quirkFindings(vehicleQuirkSubject(record, catalog)) };
+export const VEHICLE_CHECKS: VehicleCheck[] = [typeCheck, weightCheck, engineCheck, armorCheck, heatCheck, equipmentCheck, turretCheck, timeCheck, officialCheck, quirkCheck];
 /** The checks of an edition's own vehicle rules, run after the table above and each returning nothing where the edition has none. */
 const levelThreeCheck: VehicleCheck = { id: "level-three", run: ({ record, catalog }) => levelThreeFindings(record, catalog) };
 export const EDITION_VEHICLE_CHECKS: VehicleCheck[] = [omniCheck, artemisCheck, minimumAmmoCheck, levelThreeCheck];

@@ -11,6 +11,37 @@ export interface UnitQuirk {
   detail?: string;
 }
 
+/** A quirk a player made up. Its definition travels with each unit that uses it; quirks and mount.quirks name it as any code. */
+export interface CustomQuirk {
+  /** Starts "custom_". */
+  id: string;
+  name: string;
+  kind: "positive" | "negative";
+  scope: "unit" | "weapon";
+  points?: number;
+  effect: string;
+}
+
+/** Hardware a quirk rests on, read off the unit: a weapon (its catalog id matching `weapon`) in one of `in`, `count` of them; jump jets; or an arm without a hand. */
+export interface QuirkNeed {
+  text: string;
+  weapon?: string;
+  in?: string[];
+  count?: number;
+  jump?: true;
+  noHands?: true;
+}
+
+/** A quirk published under licence outside the rules: the models it was written for, or the equipment it belongs to. */
+export interface Apocryphal {
+  designs?: { chassis: string; model: string }[];
+  needs?: QuirkNeed;
+  /** It belongs to a targeting and tracking system, whatever unit mounts it. */
+  equipment?: true;
+  /** Which designs the 3025 readout gives the system to. */
+  carriedBy?: string;
+}
+
 export interface QuirkRow {
   id: string;
   name: string;
@@ -38,6 +69,7 @@ export interface QuirkRow {
   once?: string;
   /** With `once`: charged once for each weapon type rather than once a unit. */
   aType?: true;
+  apocryphal?: Apocryphal;
 }
 
 const BMM = "BattleMech Manual";

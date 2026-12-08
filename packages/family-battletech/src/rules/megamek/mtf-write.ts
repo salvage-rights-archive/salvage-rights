@@ -246,5 +246,5 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   }
   const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "unit"}.mtf`;
   const text = `${lines.join("\n").replace(/\n{3,}/g, "\n\n")}\n`;
-  return { fileName, text, warnings: [...commonWarnings(record.year, record.mounts, catalog, text), ...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []))] };
+  return { fileName, text, warnings: [...commonWarnings(record.year, record.mounts, catalog, text), ...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks)] };
 }
