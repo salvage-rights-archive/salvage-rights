@@ -72,7 +72,21 @@ const CHECK_PAGES = {
   armor: 113,
   slots: 113,
   split: 113,
+  // The torso, head, arm and leg may fire rearward (p. 23); the body is chosen with the technology base (p. 111).
   "placement-rear": 23,
+  "tech-base": 111,
+  // Artemis IV's all-launchers rule (p. 118), CASE (pp. 118-119), MASC with TSM (p. 120) and TSM's six slots (p. 122).
+  artemis: 118,
+  "placement-case": 118,
+  myomer: 120,
+  "placement-tsm": 122,
+  // The OmniMech's pod rules (pp. 122-123): what a pod may not hold, the actuators of an arm that carries a heavy weapon, and the Clan-only
+  // choice at the technology-base step (p. 111).
+  "omni-unit-type": 111,
+  "omni-pod-forbidden": 123,
+  "omni-arm-actuators": 123,
+  "omni-overweight": 122,
+  "omni-pod-space": 122,
 } as const;
 
 export const COMPENDIUM_1990: EditionDiff = {
@@ -90,6 +104,13 @@ export const COMPENDIUM_1990: EditionDiff = {
     byPath: {
       constructionPage: 111,
       "typePages.mech": 111,
+      "typePages.omnimech": 122,
+      // The OmniMech chapter (pp. 122-123), and the technology-base step that ties it to Clan technology (p. 111).
+      "omni.page": 122,
+      "omni.techBasePage": 111,
+      "artemis.page": 118,
+      "unlistedWhy.targeting-computer.page": 121,
+      "unlistedWhy.a-pods.page": 117,
       "tonnage.page": 111,
       "underweight.page": 111,
       "minimumAmmo.page": 112,
@@ -124,9 +145,10 @@ export const COMPENDIUM_1990: EditionDiff = {
     only: [],
     plus: [...(PARTS_IN_EDITION["compendium-1990"] ?? [])],
   },
-  // The book builds the BattleMech first; the OmniMech, vehicles, infantry and battle armor, and the LAM join it with their own tasks
-  // (plan tasks 2-5). An offered family without its rules would break the editor, so only the 'Mech is offered here.
+  // The book builds the BattleMech and the Clan OmniMech (pp. 111, 122-123); vehicles, infantry and battle armor, and the LAM join them with
+  // their own tasks (plan tasks 3-5).
   unitTypes: { only: ["mech"] },
+  newUnitTypes: [{ id: "omnimech", name: "OmniMech" }],
   // Two technology bases and no third: Inner Sphere and Clan (pp. 111, 123, 125, 126).
   techBases: ["inner-sphere", "clan"],
   // The book prints no level word at all, so the ladder's first rung is the app's own name rather than a borrowed level.
@@ -138,6 +160,24 @@ export const COMPENDIUM_1990: EditionDiff = {
     // tonnage is a note (p. 111).
     tonnage: { min: 10, max: 100, step: 5, page: 111 },
     underweight: { level: "note", page: 111 },
+    // The OmniMech body and pods (pp. 122-123), and the Clan-only choice at the technology-base step (p. 111).
+    typePages: { omnimech: 122 },
+    omni: { page: 122, alternateRequired: false, techBases: ["clan"], techBasePage: 111 },
+    // Artemis IV is all or none for each class of launcher; the book's own page prints no head-serves-center-torso exception (p. 118).
+    artemis: { perClass: true, headServesCenterTorso: false, page: 118 },
+    // An arm may fire to the rear (p. 23), where the standard rule keeps the arm's own arc.
+    rearArms: true,
+    // The AC/20-type, the Arrow IV and the three artillery pieces may split; no other row may (p. 113). The catalog's own `splittable` rows are
+    // read against the book rather than trusted.
+    splitOnly: ["ac-20", "lb-20-x-ac", "ultra-ac-20", "arrow-iv", "long-tom-artillery", "sniper-artillery", "thumper-artillery"],
+    // A targeting computer is Clan technology only (p. 121) and A-pods are Clan only (p. 117): the Inner Sphere rows are not in the book.
+    unlistedWhy: {
+      "targeting-computer": { why: "Clan technology only", page: 121 },
+      "a-pods": { why: "Clan technology only", page: 117 },
+    },
+    // The checks the book has no rules for: no level, no era, no stealth or patchwork, no superheavy or primitive 'Mech, no quadvee or
+    // FrankenMech, no AES, UMU or shields, no automatic Clan CASE (its CASE is an item, pp. 118-119), no pairing, and the LAM until task 5.
+    checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "stealth", "aes", "umu", "clan-case", "pairing"],
     // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun (pp. 112-113).
     minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 112 },
     // The sheet's heat scale runs 0 to 30 with no box above it (p. 140); its thresholds equal every edition's, so the effects are the

@@ -55,9 +55,10 @@ export function locationName(code: string): string {
 
 export type TechBase = "inner-sphere" | "clan";
 
-/** Torso, head and leg mounts may be set to fire to the rear; an arm weapon takes the arc of its arm (TechManual p.57). */
-export function canFireRear(location: LocationCode | null): boolean {
-  return location !== null && location !== "LA" && location !== "RA";
+/** Torso, head and leg mounts may be set to fire to the rear; an arm weapon takes the arc of its arm (TechManual p.57), unless the
+ * edition's book lets an arm fire rearward (The BattleTech Compendium p. 23). */
+export function canFireRear(location: LocationCode | null, rules?: EditionRules): boolean {
+  return location !== null && (rules?.rearArms === true || (location !== "LA" && location !== "RA"));
 }
 
 export interface Mount {
@@ -135,8 +136,10 @@ export function arcLocation(mount: Mount): LocationCode | null {
   return split && (mount.location === "LA" || mount.location === "RA") && split.location !== "LA" && split.location !== "RA" ? split.location : mount.location;
 }
 
-/** Whether a mount may be set to fire to the rear: every location it lies in must allow it (`canFireRear`), so a weapon split into an arm may not. */
-export const mountCanFireRear = (mount: Mount): boolean => canFireRear(mount.location) && canFireRear(splitOf(mount)?.location ?? mount.location);
+/** Whether a mount may be set to fire to the rear: every location it lies in must allow it (`canFireRear`, with the edition's rules where
+ * an arm may fire rearward), so a weapon split into an arm may not where the arm alone may not. */
+export const mountCanFireRear = (mount: Mount, rules?: EditionRules): boolean =>
+  canFireRear(mount.location, rules) && canFireRear(splitOf(mount)?.location ?? mount.location, rules);
 
 /** What a resolved OmniMech configuration remembers of its chassis, so cost, Battle Value, the checks and the sheet read it as any 'Mech. */
 export interface OmniLink extends OmniLinkCore {

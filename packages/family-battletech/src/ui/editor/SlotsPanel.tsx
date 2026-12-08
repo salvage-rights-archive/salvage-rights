@@ -135,7 +135,7 @@ export default function SlotsPanel({
       target.location = location;
       target.slot = slot;
       if (location === null) delete target.split;
-      if (!mountCanFireRear(target)) delete target.rear;
+      if (!mountCanFireRear(target, rulesetOf(record.editionId).rules)) delete target.rear;
     });
   };
 
@@ -169,7 +169,7 @@ export default function SlotsPanel({
       const at = cells.findIndex((_, i) => cells.slice(i, i + slots).length === slots && cells.slice(i, i + slots).every((c) => c.kind === "empty" || c.mountId === mount.id));
       edit((target) => {
         target.split = { location: loc, slot: Math.max(0, at), slots };
-        if (!mountCanFireRear(target)) delete target.rear;
+        if (!mountCanFireRear(target, rulesetOf(record.editionId).rules)) delete target.rear;
       }, `split-${mount.id}`);
     };
     return (
@@ -352,7 +352,7 @@ export default function SlotsPanel({
                 >
                   Replace
                 </button>
-                {mountCanFireRear(mount) && catalog.byId(mount.equipmentId ?? "")?.kind === "weapon" && (
+                {mountCanFireRear(mount, rulesetOf(record.editionId).rules) && catalog.byId(mount.equipmentId ?? "")?.kind === "weapon" && (
                   <button
                     type="button"
                     id={`rear-${mount.id}`}

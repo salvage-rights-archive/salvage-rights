@@ -82,7 +82,7 @@ const ABSENT = [
   "er-medium-laser-is", "er-small-laser-is", "heavy-gauss-rifle-is", "light-gauss-rifle-is",
   "lb-2-x-ac-is", "lb-5-x-ac-is", "lb-20-x-ac-is", "ultra-ac-2-is", "ultra-ac-10-is", "ultra-ac-20-is",
   "rotary-ac-2-is", "mrm-10-is", "rocket-launcher-10-is", "streak-srm-4-is", "streak-srm-6-is",
-  "sword-is", "improved-c3-computer-is", "improved-narc-launcher-is",
+  "sword-is", "improved-c3-computer-is", "improved-narc-launcher-is", "a-pods-is",
   "er-micro-laser-clan", "heavy-large-laser-clan", "heavy-medium-laser-clan", "micro-pulse-laser-clan",
   "heavy-machine-gun-clan", "light-machine-gun-clan", "atm-6-clan", "light-tag-clan", "light-active-probe-clan",
   "ammo-armor-piercing-is", "ammo-precision-is", "ammo-flechette-is", "ammo-swarm-i-is", "ammo-narc-explosive-is",
@@ -122,8 +122,8 @@ describe("The BattleTech Compendium (1990)", () => {
     expect(offeredEditions().map((row) => row.id)).toContain(EDITION);
     expect(edition().ownUnitTypes).toBe(true);
     expect(edition().noBattleValue).toBe(true);
-    // The book builds the BattleMech now; the other families join with their own tasks (plan tasks 2-5).
-    expect(edition().unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true]]);
+    // The book builds the BattleMech and the Clan OmniMech now; the other families join with their own tasks (plan tasks 3-5).
+    expect(edition().unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true], ["omnimech", true]]);
   });
 
   it("dates its book, and the Third Edition is the newer of the two", () => {
