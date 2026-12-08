@@ -156,6 +156,8 @@ export default function HomePage() {
   const [infantryType, setInfantryType] = useState<string>();
   /** Bumped when a battle armor unit is saved or deleted, so the list of them reads again. */
   const [baListed, setBaListed] = useState(0);
+  /** Bumped when a ready-made vehicle is added, so the vehicle shelf (which lists once on mount) lists again. */
+  const [vehiclesListed, setVehiclesListed] = useState(0);
   /** The year typed in the build form, as text; empty or not a year means no year, and nothing is hidden by time. */
   const [yearText, setYearText] = useState("");
   /** The era the player picked (it filled the year); empty leaves the era to the year and the tech base. */
@@ -233,13 +235,16 @@ export default function HomePage() {
   const addReadyMade = async (made: MechRecord | VehicleRecord | OmniChassis) => {
     if ("body" in made) {
       if (!storage) return;
-      if (await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni(made))) say(`Added ${made.name.chassis} to your OmniMechs.`);
+      if ((await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni(made))) && (await reload(storage))) say(`Added ${made.name.chassis} to your OmniMechs.`);
       return;
     }
     if ("motive" in made) {
       const vehicles = await openVehicleStorage().catch(() => undefined);
       if (!vehicles) return;
-      if (await attempt(STORAGE_WRITE_FAILED, () => vehicles.save(made))) say(`Added ${made.name.chassis} to your vehicles.`);
+      if (await attempt(STORAGE_WRITE_FAILED, () => vehicles.save(made))) {
+        setVehiclesListed((n) => n + 1);
+        say(`Added ${made.name.chassis} to your vehicles.`);
+      }
       return;
     }
     if (!storage) return;
@@ -948,7 +953,7 @@ export default function HomePage() {
       </section>
 
       <ProtoSavedUnits />
-      <VehicleShelf />
+      <VehicleShelf key={`vehicles-${vehiclesListed}`} />
       <SvShelf />
       <SavedBattleArmor key={baListed} />
 
