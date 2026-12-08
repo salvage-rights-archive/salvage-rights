@@ -208,7 +208,7 @@ export const PLAY_RULES: { id: string; what: string; pages: Record<string, strin
   { id: "tsm", what: "triple-strength myomer", pages: { "total-warfare": "143", "bcr-tm": "205", "master-rules-revised": "148", "rules-of-warfare": "121-122" } },
   { id: "stealth-armor", what: "stealth armor", pages: { "total-warfare": "142", "bcr-tm": "202", "master-rules-revised": "147" } },
   { id: "physical-weapons", what: "physical weapons", pages: { "total-warfare": "146", "bcr-tm": "81", "master-rules-revised": "41", "rules-of-warfare": "117" } },
-  { id: "damage-transfer", what: "damage transfer", pages: { "total-warfare": "123", "bcr-tm": "89", "master-rules-revised": "35" } },
+  { id: "damage-transfer", what: "damage transfer", pages: { "total-warfare": "123", "bcr-tm": "89", "master-rules-revised": "35", "rules-of-warfare": "41" } },
   // The Rules of Warfare prints average skills and a Random MechWarrior Skills Table of its own (pp. 15-17): no other book here has the row.
   { id: "skills", what: "MechWarrior skills", pages: { "rules-of-warfare": "15-17" } },
 ];

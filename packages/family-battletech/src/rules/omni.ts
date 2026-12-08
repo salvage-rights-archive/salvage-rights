@@ -330,19 +330,18 @@ export function mechAllowed(record: Pick<MechRecord, "unitType" | "configuration
   // A caller that names no edition or tech base (a body question alone) skips this rule.
   const rules = record.editionId === undefined ? undefined : rulesetOf(record.editionId).rules;
   const bases = record.techBase === undefined ? undefined : rules?.omni?.techBases;
-  const base = record.techBase;
-  if (rules !== undefined && bases !== undefined && base !== undefined && base !== "mixed" && !bases.includes(base)) {
+  if (rules !== undefined && bases !== undefined && record.techBase !== undefined && record.techBase !== "mixed" && !bases.includes(record.techBase)) {
     return {
       ok: false,
       why: `Only a ${bases.map((base) => (base === "clan" ? "Clan" : "Inner Sphere")).join(" or ")} 'Mech can be built as an OmniMech in ${rules.book}`,
       cite: { book: rules.book, page: rules.omni?.techBasePage ?? rules.omni?.page ?? 1 },
     };
   }
-  const body_rules = mechTypeOf({ unitType: "omnimech" }).omni;
-  if (!body_rules || body_rules.bodies.includes(record.configuration)) return { ok: true };
+  const bodies = mechTypeOf({ unitType: "omnimech" }).omni;
+  if (!bodies || bodies.bodies.includes(record.configuration)) return { ok: true };
   const body = configurationOf(record.configuration);
   const name = body ? `${/^[AEIOU]/i.test(body.name) ? "An" : "A"} ${body.name}` : `A ${record.configuration} 'Mech`;
-  return { ok: false, why: `${name} cannot be built as an OmniMech`, cite: Object.hasOwn(LAM.conversionPercent, record.configuration) ? LAM.cite : body_rules.bodyCite };
+  return { ok: false, why: `${name} cannot be built as an OmniMech`, cite: Object.hasOwn(LAM.conversionPercent, record.configuration) ? LAM.cite : bodies.bodyCite };
 }
 
 export const mechOmni: OmniFamily<MechRecord, OmniChassis, Lack> = {

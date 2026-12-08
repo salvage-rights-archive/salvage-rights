@@ -1921,9 +1921,7 @@ export function runChecks(record: MechRecord, catalog: Catalog): Finding[] {
       out.push(finding(check.id, "note", `The ${check.id} check could not be completed for this record.`));
     }
   }
-  // A rule the edition's book does not print: its findings are dropped, while the same check's other rules still run (design 2.5).
-  const rulesOff = rulesetOf(record.editionId).rules?.rulesOff ?? [];
-  const cited = citeToEdition(out.filter((finding) => finding.rule === undefined || !rulesOff.includes(finding.rule)), record.editionId);
+  const cited = citeToEdition(out, record.editionId);
   // Unlimited: the check still says everything, but nothing it finds blocks the sheet.
   if (record.rulesLevel === "unlimited") return cited.map((f) => (f.level === "error" ? { ...f, level: "warning" as const } : f));
   return cited;

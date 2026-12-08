@@ -60,6 +60,20 @@ describe("the simplified fighter's builder", () => {
     expect(sheet().textContent).toContain("may mount 10 tons of weapons and equipment");
   });
 
+  it("takes one weapon's ton of ammunition with it, and leaves the other weapon's", async () => {
+    const user = userEvent.setup();
+    open();
+    await user.type(await screen.findByLabelText("Name"), "Sabre");
+    await addItem(user, "LRM 10", "LRM 10");
+    await addItem(user, "LRM 10", "LRM 10");
+    expect(screen.getByText("The list weighs 12 tons.")).toBeTruthy();
+    await user.click(screen.getAllByRole("button", { name: "Remove LRM 10" })[0] as HTMLElement);
+    // One launcher and its ton of ammunition are left, and nothing is out of place.
+    expect(sheet().textContent).toContain("LRM 10 Ammo");
+    expect(screen.getByText("The list weighs 6 tons.")).toBeTruthy();
+    expect(sheet().querySelectorAll(".sf-sheet__finding")).toHaveLength(0);
+  });
+
   it("saves a fighter and lists it under the page's saved fighters", async () => {
     const user = userEvent.setup();
     open();

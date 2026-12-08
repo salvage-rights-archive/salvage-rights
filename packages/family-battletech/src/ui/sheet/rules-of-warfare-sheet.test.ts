@@ -114,8 +114,10 @@ describe("the Rules of Warfare's play pages", () => {
   it("cites the pages of its own book, and leaves off the rules it does not print", () => {
     expect(playCites(ROW)).toBe(
       `${BOOK}: weapon figures p. 104-106; movement heat p. 53; heat effects p. 53-55; target movement modifier p. 37; ` +
-        "consciousness rolls p. 17; MASC p. 119; triple-strength myomer p. 121-122; physical weapons p. 117; MechWarrior skills p. 15-17.",
+        "consciousness rolls p. 17; MASC p. 119; triple-strength myomer p. 121-122; physical weapons p. 117; damage transfer p. 41; " +
+        "MechWarrior skills p. 15-17.",
     );
-    expect(playCites(ROW)).not.toMatch(/stealth|damage transfer/i);
+    // It prints no stealth armor; its damage transfer is "Transferring Damage" on p. 41, and its diagram on p. 9.
+    expect(playCites(ROW)).not.toMatch(/stealth/i);
   });
 });

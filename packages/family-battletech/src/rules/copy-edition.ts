@@ -84,10 +84,6 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
   if (target.rules?.balance?.kind === "combat-value" && bvLabel(record.editionId, type.id) !== undefined) {
     add("Battle Value", `The copy is not valued; ${name} prints a Combat Value on its sheet and no method for it.`);
   }
-  // A rear-mounted weapon's flag goes where the book has no rear mounting: its arms fire forward (the Rules of Warfare, audit B s.6).
-  if ((target.rules?.rulesOff ?? []).includes("placement-rear") && record.mounts.some((mount) => mount.rear === true)) {
-    add("Rear-mounted weapon", `The copy fires it forward; ${name} has no rear mounting.`);
-  }
   // The weight: the target's book may stop short of this one's heaviest 'Mechs (the superheavy band has no place in a book with its own rules).
   const limits = type.tonnage;
   // The weights a book builds: its own range where it prints one (the Fourth Edition's 10 to 100 tons, p. 40), else the 'Mech type's.

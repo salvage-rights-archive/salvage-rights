@@ -63,9 +63,8 @@ describe("a 'Mech under the Rules of Warfare", () => {
       slots: 102, split: 102, "minimum-ammo": 101, configuration: 99, "unit-type": 99, "tech-base": 99,
       myomer: 119, artemis: 113, "one-per-unit": 120, "placement-jump": 101, ammunition: 101,
     });
-    // The book has no rear-mounting or firing-arc rule (audit B s.6, the same as CityTech), so the rule is switched off and has no page.
-    expect(rulesetOf(EDITION).rules?.rulesOff).toEqual(["placement-rear"]);
-    expect(pages["placement-rear"]).toBeUndefined();
+    // The book prints the firing arcs, rear mounts among them, in its Combat chapter (p. 33).
+    expect(pages["placement-rear"]).toBe(33);
   });
 
   it("prints the Internal Structure Table's nineteen rows, the 10 and 15 ton ones on p. 100", () => {
@@ -136,14 +135,17 @@ describe("a 'Mech under the Rules of Warfare", () => {
     );
   });
 
-  it("switches the rear-mounting rule off, while an arm mount still takes its arm's arc (audit B s.6)", () => {
+  it("keeps the firing arcs: an arm weapon cannot fire rearward, and a torso or leg one can (p. 33)", () => {
     const rear: Mount = { ...mount("rear", "machine-gun-is", "LA", 1), rear: true };
     const record = shell(30, { mounts: [rear] });
     expect(mountCanFireRear(rear)).toBe(false);
-    expect(findings(record).filter((finding) => finding.message.includes("fire to the rear"))).toEqual([]);
-    // A torso mount may still fire rearward, as the game's own arcs say.
-    const torso: Mount = { ...mount("torso", "machine-gun-is", "LT", 1), rear: true };
-    expect(findings(shell(30, { mounts: [torso] })).filter((f) => f.message.includes("fire to the rear"))).toEqual([]);
+    const refused = findings(record).filter((finding) => finding.message.includes("fire to the rear"));
+    expect(refused.map((finding) => finding.cite)).toEqual([{ book: BOOK, page: 33 }]);
+    // The book lets a rear torso, a leg and the head fire into the rear arc (p. 33).
+    for (const location of ["LT", "RT", "LL", "HD"] as const) {
+      const torso: Mount = { ...mount("rear", "machine-gun-is", location, 1), rear: true };
+      expect([location, findings(shell(30, { mounts: [torso] })).filter((f) => f.message.includes("fire to the rear"))]).toEqual([location, []]);
+    }
   });
 
   it("lets an AC/20-type, Arrow IV and the artillery split, and no Gauss rifle (p. 102)", () => {
