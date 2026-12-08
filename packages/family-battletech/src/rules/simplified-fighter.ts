@@ -6,7 +6,8 @@
 // `rules-of-warfare-audit-A.md` s.9, read on the page images.
 import type { RulesLevel } from "../data/chassis";
 import { buildsUnitType, rowOffered, rulesetOf } from "../data/rulesets";
-import type { Catalog } from "./catalog";
+import { mountableOn } from "./catalog";
+import type { Catalog, EquipmentRow } from "./catalog";
 
 /** The three weight classes the book prints, as its own words: it names no other. */
 export type FighterClassId = "light" | "medium" | "heavy";
@@ -104,11 +105,71 @@ export function fighterTons(record: SimplifiedFighterRecord, catalog: Catalog): 
 }
 
 /** The ammunition row the book pairs with a weapon, if it uses any (the catalog keeps its bins as `ammo-` and the weapon's id). */
-const ammoOf = (mount: FighterMount, catalog: Catalog): string | undefined => {
-  const id = `ammo-${mount.equipmentId}`;
+const ammoOf = (equipmentId: string, catalog: Catalog): string | undefined => {
+  const id = `ammo-${equipmentId}`;
   const row = catalog.byId(id);
   return row === undefined ? undefined : id;
 };
+
+/**
+ * The ton of ammunition a weapon brings with it, by the catalog's row of it (p. 70: a ton for every weapon that uses any), or undefined for one
+ * that uses none. The builder adds it with the weapon, so a fighter is never saved without it.
+ */
+export function fighterAmmoTon(equipmentId: string, catalog: Catalog): string | undefined {
+  return ammoOf(equipmentId, catalog);
+}
+
+/**
+ * The rows a fighter's builder offers (p. 70: "any row of the pp. 104-106 tables"): the weapons and equipment the book's tables print, weighed,
+ * and none of the parts the system does not assign (its heat sinks, control components and other such items). Ammunition is not one of them: a ton
+ * of it comes with each weapon that uses any. An edition with no fighter system offers nothing.
+ */
+export function fighterItemsOffered(catalog: Catalog, editionId: string | undefined): EquipmentRow[] {
+  const rules = rulesetOf(editionId).rules?.fighter;
+  if (rules === undefined) return [];
+  const unassigned = (id: string) => rules.noParts.some((part) => part.stems.some((stem) => id.includes(stem)));
+  return catalog
+    .all()
+    .filter((row) => (row.kind === "weapon" || row.kind === "other") && mountableOn(row, "mech") && !unassigned(row.id) && rowOffered(row, editionId))
+    .map((row) => (editionId === undefined ? row : catalog.rowFor(row.id, editionId)) ?? row)
+    .sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
+}
+
+/** The three classes the book prints, as ids, for reading a saved fighter back. */
+const CLASS_IDS: readonly FighterClassId[] = ["light", "medium", "heavy"];
+
+const isMount = (value: unknown): value is FighterMount => {
+  if (typeof value !== "object" || value === null) return false;
+  const mount = value as Record<string, unknown>;
+  return typeof mount.id === "string" && typeof mount.equipmentId === "string";
+};
+
+/**
+ * A saved fighter read back leniently, as the other unit types are: one from another version keeps the keys this one does not know, a record
+ * without an id takes the key's, and anything that is not a fighter (another unit type, or a class the book does not print) is reported as none.
+ * What the book makes of the list is the rules check's business, not this reader's.
+ */
+export function fighterWithDefaults(value: unknown, fallbackId: string): SimplifiedFighterRecord | undefined {
+  if (typeof value !== "object" || value === null || Array.isArray(value)) return undefined;
+  const row = value as Record<string, unknown>;
+  const classId = CLASS_IDS.find((id) => id === row.classId);
+  if (row.unitType !== "fighter" || classId === undefined) return undefined;
+  const record = { ...row } as unknown as SimplifiedFighterRecord;
+  record.id = typeof row.id === "string" && row.id !== "" ? row.id : fallbackId;
+  record.unitType = "fighter";
+  record.chassis = typeof row.chassis === "string" ? row.chassis : "";
+  record.model = typeof row.model === "string" ? row.model : "";
+  record.classId = classId;
+  record.mounts = (Array.isArray(row.mounts) ? row.mounts : []).filter(isMount).map((mount) => ({
+    ...mount,
+    name: typeof mount.name === "string" ? mount.name : mount.equipmentId,
+    techBase: mount.techBase === "clan" ? "clan" : "inner-sphere",
+  }));
+  record.bombs = typeof row.bombs === "number" && Number.isFinite(row.bombs) && row.bombs >= 0 ? row.bombs : 0;
+  if (typeof row.editionId !== "string") delete record.editionId;
+  if (typeof row.rulesLevel !== "string") delete record.rulesLevel;
+  return record;
+}
 
 /**
  * What the system asks of a fighter (p. 70): that it weigh no more than its class allows, carry no more than the class's bombs, mount only
@@ -165,7 +226,7 @@ export function checkSimplifiedFighter(record: SimplifiedFighterRecord, catalog:
       });
       continue;
     }
-    const ammo = ammoOf(mount, catalog);
+    const ammo = ammoOf(mount.equipmentId, catalog);
     if (ammo !== undefined && !record.mounts.some((other) => other.equipmentId === ammo)) {
       out.push({
         check: "simplified-fighter-ammo",

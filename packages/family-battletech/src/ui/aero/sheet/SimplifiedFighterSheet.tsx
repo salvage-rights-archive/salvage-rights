@@ -2,9 +2,9 @@
 // task 9). The sheet prints only what the pages print: the classes' figures and the construction's terms from p. 70, the attack to-hit numbers
 // of pp. 73 and 75, and the return fire and control figures of p. 75. The system has no engine, thrust, structure or movement, so the sheet has
 // no block for them, and no heat: every fighter fires all its weapons each attack (p. 70).
-import type { Catalog } from "../../rules/catalog";
-import { fighterClassOf, fighterTons } from "../../rules/simplified-fighter";
-import type { SimplifiedFighterFinding, SimplifiedFighterRecord } from "../../rules/simplified-fighter";
+import type { Catalog } from "../../../rules/catalog";
+import { fighterClassOf, fighterTons } from "../../../rules/simplified-fighter";
+import type { SimplifiedFighterFinding, SimplifiedFighterRecord } from "../../../rules/simplified-fighter";
 import "./simplified-fighter-sheet.scss";
 
 const pips = (count: number): number[] => Array.from({ length: count }, (_, index) => index);
