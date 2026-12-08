@@ -1,17 +1,21 @@
-// Reading the vehicle file (.blk) a member downloads from a mordel.net unit page: MegaMek's block format, one <Tag> ... </Tag> block per
-// fact. The blocks are turned into the shape of Mordel's own API answer for a combat vehicle and read by `fromMordelVehicle`, so a file and
+// Reading and writing the vehicle file (.blk) of MegaMek, MegaMekLab and a mordel.net unit page: MegaMek's block format, one <Tag> ... </Tag>
+// block per fact. `toBlk` writes what `fromBlk` reads (the corpus test checks that a file read, written and read again is the same). The blocks are turned into the shape of Mordel's own API answer for a combat vehicle and read by `fromMordelVehicle`, so a file and
 // the API give the same record and the same notes. The tags and codes read were checked on 2026-12-06 against the files of cv 1, 40, 70, 148,
 // 222, 317, 704 and 1147 and the API's answer for the same units. Nothing here throws whatever it is given; what it cannot read is said in a
 // note and left for the rules check.
-import { VEHICULAR_STEALTH } from "../../data/chassis";
+import { ARMOR, VEHICULAR_STEALTH } from "../../data/chassis";
+import { LARGE_VEHICLE_ENGINE } from "../../data/vehicle";
 import type { Catalog, EquipmentRow } from "../catalog";
-import { megamekRow, spellings } from "../megamek/names";
-import { standardAmmoOf } from "../megamek/munitions";
+import { megamekName, megamekRow, spellings } from "../megamek/names";
+import { loadedAsOf, munitionName, standardAmmoOf } from "../megamek/munitions";
+import { MEGAMEK_LEVELS, NO_YEAR, commonWarnings } from "../megamek/export-notes";
 import type { TechBase } from "../mech";
+import { vehicleLowestLevel } from "./copy";
 import { fromMordelVehicle } from "./mordel";
 import type { VehicleMordelImport } from "./mordel";
-import { energyHeat, freeHeatSinks } from "./vehicle";
-import { own } from "../walk";
+import { TURRET_ITEMS, armorLocations, energyHeat, freeHeatSinks, turretOptions } from "./vehicle";
+import type { VehicleMount, VehicleRecord } from "./vehicle";
+import { own, stemOf } from "../walk";
 
 type Json = Record<string, unknown>;
 
@@ -139,7 +143,8 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
 
   // The engine and armor come as MegaMek's codes; a code we do not know goes through as written and is noted.
   const engineCode = one("engine_type") ?? "0";
-  const clanEngine = /^true$/i.test(one("clan_engine") ?? "");
+  // Without a clan_engine block the engine is the unit's own base's, as MegaMek's loader has it.
+  const clanEngine = one("clan_engine") !== undefined ? /^true$/i.test(one("clan_engine") ?? "") : /^clan|clan chassis/i.test(typeWord);
   const armorCode = one("armor_type") ?? "0";
   const armorTech = one("armor_tech");
   // A vehicle file gives the armor's tech level instead (armor_tech_level): the Clan levels are 2, 6, 8 and 10, as every Clan vehicle file in mm-data has (our reading of the data); -1 or none is the unit's own.
@@ -282,4 +287,179 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
   // The API's own wording about its answer does not fit a file: the heat sinks were set just above, and the file's bins are tons, not shots.
   const kept = made.notes.filter((n) => !/^Mordel gave no heat sink count|^Mordel lists ammunition as bins/.test(n));
   return { ...made, record, notes: [...new Set([...notes, ...kept])] };
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Writing
+// ---------------------------------------------------------------------------------------------------------------
+
+/** MegaMek's motion_type words. */
+const MOTION_WORDS: Record<string, string> = { tracked: "Tracked", wheeled: "Wheeled", hover: "Hover", vtol: "VTOL", wige: "WiGE", naval: "Naval", hydrofoil: "Hydrofoil", submarine: "Submarine" };
+/** Our engine ids (a large engine as its smaller kind, whose rating says it is large) to MegaMek's codes: `ENGINE_CODES` turned round. */
+const ENGINE_NUMBERS: Record<string, number> = { standard: 0, ice: 1, xl: 2, "xl-clan": 2, xxl: 3, "xxl-clan": 3, light: 4, compact: 5, "fuel-cell": 6, fission: 7, none: 8 };
+/** Our armor ids to MegaMek's codes: `ARMOR_CODES` turned round. */
+const ARMOR_NUMBERS: Record<string, number> = {
+  standard: 0,
+  "ferro-fibrous": 1,
+  "ferro-fibrous-clan": 1,
+  reactive: 2,
+  "reactive-clan": 2,
+  "laser-reflective": 3,
+  "laser-reflective-clan": 3,
+  hardened: 4,
+  "light-ferro-fibrous": 5,
+  "heavy-ferro-fibrous": 6,
+  stealth: 8,
+  "prototype-ferro-fibrous": 9,
+  commercial: 10,
+  industrial: 14,
+  "ferro-lamellor": 16,
+  primitive: 17,
+  "vehicular-stealth": 22,
+  "anti-penetrative-ablation": 23,
+  "heat-dissipating": 24,
+  "impact-resistant": 25,
+  "ballistic-reinforced": 26,
+};
+/** The side blocks in MegaMek's order, and the location of ours each holds. */
+const SIDE_BLOCKS: [string, string][] = [
+  ["Front Equipment", "f"],
+  ["Right Equipment", "r"],
+  ["Left Equipment", "l"],
+  ["Rear Equipment", "b"],
+];
+const SUPER_HEAVY_BLOCKS: [string, string][] = [
+  ["Front Equipment", "f"],
+  ["Front Right Equipment", "fr"],
+  ["Front Left Equipment", "fl"],
+  ["Rear Right Equipment", "br"],
+  ["Rear Left Equipment", "bl"],
+  ["Rear Equipment", "b"],
+];
+
+const decimal = (n: number) => (Number.isInteger(n) ? n.toFixed(1) : String(Math.round(n * 1000) / 1000));
+
+/** The turret blocks: a VTOL's turret block is its chin turret; a dual turret's rear turret (our second) comes before its front one. */
+function turretBlocks(vtol: boolean, turret: boolean, dual: boolean, chin: boolean): [string, string][] {
+  if (vtol) return chin ? [["Turret Equipment", "ch"]] : [];
+  if (!turret) return [];
+  return dual
+    ? [
+        ["Rear Turret Equipment", "t2"],
+        ["Front Turret Equipment", "t"],
+      ]
+    : [["Turret Equipment", "t"]];
+}
+
+/** A vehicle record (a resolved OmniVehicle configuration too) as the text of a MegaMek .blk file, and the name for it. */
+export function toBlk(record: VehicleRecord, catalog: Catalog): { fileName: string; text: string; warnings: string[] } {
+  const warnings: string[] = [];
+  const blocks: string[] = ["#Written by Salvage Rights"];
+  const put = (tag: string, ...lines: (string | number)[]) => blocks.push([`<${tag}>`, ...lines.map(String), `</${tag}>`].join("\n"));
+  const vtol = record.motive === "vtol";
+  const omni = record.omni !== undefined;
+  const options = turretOptions(record);
+  const turret = record.turret && !vtol;
+  const dual = turret && options.second === true;
+  const chin = vtol && options.chin === true;
+  const superHeavy = armorLocations(record).includes("fl");
+  const clan = record.techBase === "clan";
+
+  put("BlockVersion", 1);
+  put("UnitType", vtol ? "VTOL" : "Tank");
+  put("Name", record.name.chassis);
+  put("Model", record.name.model);
+  put("year", record.year ?? NO_YEAR);
+  const level = MEGAMEK_LEVELS[record.rulesLevel ?? "standard"] ?? 2;
+  // A mixed unit's chassis base is not on the record: a Clan engine is taken to mean a Clan chassis.
+  const mixedLevel = level >= 4 ? " Experimental" : level === 3 ? " Advanced" : "";
+  put("type", record.techBase === "mixed" ? `Mixed (${record.engine.type.endsWith("-clan") ? "Clan" : "IS"} Chassis)${mixedLevel}` : clan ? `Clan Level ${String(Math.max(2, level))}` : `IS Level ${String(level)}`);
+  put("motion_type", own(MOTION_WORDS, record.motive) ?? record.motive);
+
+  // Transporters: an infantry compartment is troop space of so many tons, a cargo bay the cargo it holds (its tons times the bay's factor, TM p. 239).
+  const transporters: string[] = [];
+  const carried = new Set<VehicleMount>();
+  let bays = 0;
+  for (const m of record.mounts) {
+    const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
+    if (!row || m.amount === undefined) continue;
+    const pod = omni && m.pod ? ":omni" : "";
+    const bay = Object.entries(CARGO_BAYS).find(([, b]) => b.row === row.name);
+    if (row.name === "Infantry Compartment") transporters.push(`troopspace:${decimal(m.amount)}${pod}`);
+    else if (bay) transporters.push(`${bay[0]}:${decimal(Math.round(m.amount * bay[1].factor * 100) / 100)}:1:${String((bays += 1))}::-1:0${pod}`);
+    else continue;
+    carried.add(m);
+  }
+  if (omni) transporters.push("BattleArmorHandles - troopers:-1");
+  if (transporters.length > 0) put("transporters", ...transporters);
+
+  put("cruiseMP", record.cruise);
+  // MegaMek writes a large engine as its smaller kind (TO:AUE p. 120); an engine we have no code for is a fusion one.
+  const engine = Object.entries(LARGE_VEHICLE_ENGINE.twins).find(([, large]) => large === record.engine.type)?.[0] ?? record.engine.type;
+  if (own(ENGINE_NUMBERS, engine) === undefined) warnings.push(`A vehicle file has no code for the engine "${engine}", so it is written as a fusion engine.`);
+  put("engine_type", own(ENGINE_NUMBERS, engine) ?? 0);
+  const sized = /^(xl|xxl)/.test(engine);
+  put("clan_engine", String(engine.endsWith("-clan") || (!sized && clan)));
+
+  const armorType = record.armor.type;
+  const armorBase = ARMOR.types[armorType]?.techBase;
+  const clanArmor = armorType.endsWith("-clan") || armorBase === "clan" || (armorBase !== "inner-sphere" && clan);
+  if (own(ARMOR_NUMBERS, armorType) === undefined) warnings.push(`A vehicle file has no code for the armor "${armorType}", so it is written as standard armor.`);
+  if (record.levelThree?.patchwork || record.levelThree?.rotors || record.levelThree?.reinforced) warnings.push("The Level Three construction options (patchwork armor, reinforced structure, extra rotors) are not written to the file.");
+  put("armor_type", own(ARMOR_NUMBERS, armorType) ?? 0);
+  put("armor_tech_level", clanArmor ? 2 : 1);
+  if (omni) put("omni", 1);
+
+  const sides = superHeavy ? SUPER_HEAVY_BLOCKS : SIDE_BLOCKS;
+  const turrets = turretBlocks(vtol, turret, dual, chin);
+  const armorOrder = [...sides.map(([, loc]) => loc), ...(vtol ? ["rot"] : []), ...turrets.map(([, loc]) => loc)];
+  put("armor", ...armorOrder.map((loc) => record.armor.points[loc] ?? 0));
+
+  const places: [string, string][] = [["Body Equipment", "body"], ...sides, ...turrets, ...((vtol ? [["Rotor Equipment", "rot"]] : []) as [string, string][])];
+  const lines = new Map(places.map(([, loc]) => [loc, [] as string[]]));
+  // A sponson's items are on its side, marked "(ST)"; a super-heavy vehicle's sides are its front corners.
+  const sponsons: Record<string, string> = { sl: superHeavy ? "fl" : "l", sr: superHeavy ? "fr" : "r" };
+  for (const m of record.mounts) {
+    if (carried.has(m)) continue;
+    const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
+    const stem = stemOf(m.equipmentId ?? "");
+    // The dual and chin turrets are said by the blocks themselves; MegaMek has no item for them.
+    if (stem === TURRET_ITEMS.second || stem === TURRET_ITEMS.chin) continue;
+    const sponson = own(sponsons, m.location);
+    const list = lines.get(sponson ?? m.location) ?? lines.get("body");
+    const marks = `${sponson === undefined ? "" : "(ST)"}${omni && m.pod ? ":OMNI" : ""}`;
+    if (!row) list?.push(`${m.name}${marks}`);
+    else if (row.kind === "ammunition") {
+      // A line a ton (a round heavier than a ton, a line a round), and a half-ton line where the row has a half-ton twin.
+      const each = Math.max(1, row.tonsPerShot ?? 1);
+      const tons = m.amount ?? each;
+      const half = catalog.byId(row.id.replace(/-(is|clan)$/, "-half-$1"));
+      const standard = loadedAsOf(m, row, record, catalog);
+      const name = (standard ? munitionName(row, standard) : undefined) ?? megamekName(row);
+      const whole = half ? Math.floor(tons / each) : Math.max(1, Math.round(tons / each));
+      const left = tons - whole * each;
+      if (left !== 0 && !(half && left === 0.5)) warnings.push(`${String(tons)} tons of ${row.name} cannot be written exactly: a vehicle file counts whole bins.`);
+      for (let i = 0; i < whole; i += 1) list?.push(`${name}${marks}`);
+      if (half && left >= 0.5) list?.push(`${megamekName(half)}${marks}`);
+    } else if (stem === "vehicular-jump-jets") {
+      for (let i = 0; i < (m.amount ?? 1); i += 1) list?.push(`${megamekName(row)}${marks}`);
+    } else list?.push(`${megamekName(row)}${marks}${row.amount && m.amount !== undefined ? `:SIZE:${decimal(m.amount)}` : ""}`);
+  }
+  // MegaMek lists a vehicle's stealth armor as an item as well.
+  if (armorType === "vehicular-stealth") lines.get("body")?.push("IS Vehicular Stealth");
+  for (const [tag, loc] of places) put(tag, ...(lines.get(loc) ?? []));
+
+  put("tonnage", decimal(record.tons));
+  if (omni) {
+    // The fixed turret weights (TechManual p. 108): the rear turret's first where there are two.
+    const [first, second] = dual ? [record.turret2Tons, record.turretTons] : [record.turretTons, undefined];
+    if (first !== undefined) put("baseChassisTurretWeight", first);
+    if (second !== undefined) put("baseChassisTurret2Weight", second);
+  }
+  const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "unit"}.blk`;
+  const text = `${blocks.join("\n\n")}\n`;
+  // Items said by the blocks themselves (the dual and chin turrets, and what went to the transporters) are not lines to name.
+  const named = record.mounts.filter((m) => !carried.has(m) && stemOf(m.equipmentId ?? "") !== TURRET_ITEMS.second && stemOf(m.equipmentId ?? "") !== TURRET_ITEMS.chin);
+  warnings.push(...commonWarnings([record.rulesLevel, vehicleLowestLevel(record, catalog)], record.year, named, catalog, text));
+  return { fileName, text, warnings };
 }

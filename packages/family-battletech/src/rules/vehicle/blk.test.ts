@@ -46,6 +46,12 @@ describe("fromBlk", () => {
     expect(record.armor.points["rot"]).toBe(2);
   });
 
+  it("reads a Clan vehicle's engine as a Clan one where the file has no clan_engine block, as MegaMek does", () => {
+    const clan = TANK_BLK.replace("IS Level 1", "Clan Level 2").replace("<engine_type>\n1", "<engine_type>\n2");
+    expect(ok(clan.replace("<clan_engine>\nfalse\n</clan_engine>\n", "")).record.engine.type).toBe("xl-clan");
+    expect(ok(clan).record.engine.type).toBe("xl");
+  });
+
   it("reads an OmniVehicle file's pods: every item not marked :OMNI is the base's", () => {
     const omni = TANK_BLK.replace("Medium Laser\n", "Medium Laser:OMNI\n").replace("<source>", "<omni>\n1\n</omni>\n\n<source>");
     const made = ok(omni);

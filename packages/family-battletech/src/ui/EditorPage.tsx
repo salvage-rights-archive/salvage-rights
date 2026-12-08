@@ -51,6 +51,7 @@ import SlotsPanel from "./editor/SlotsPanel";
 import { mordelPicture, readPicture } from "./picture";
 import RecordBoundary from "./RecordBoundary";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadMech, downloadOmni, downloadText, isMechRecord, openFamilyStorage } from "./storage";
+import { conversionAlert } from "../rules/megamek/export-notes";
 import { toMtf } from "../rules/megamek/mtf-write";
 import { setPartType, syncArmorMounts } from "../rules/part-mounts";
 import type { FamilyStorage } from "./storage";
@@ -822,6 +823,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
                 const file = toMtf(record, catalog);
                 downloadText(file.fileName, file.text);
                 setStatus("Download for MegaMekLab started.");
+                setProblem(conversionAlert(file.warnings));
               }}
             >
               Download for MegaMekLab (.mtf)
