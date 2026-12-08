@@ -311,7 +311,7 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     { what: "TAG", stems: ["tag", "light-tag"], page: 147 },
     { what: "targeting computer", stems: ["targeting-computer"], page: 148 },
   ],
-  typePages: { mech: 115, omnimech: 129 },
+  typePages: { mech: 115, omnimech: 129, vehicle: 127 },
   omni: { page: 129, alternateRequired: false },
   checkPages: {
     // The total weight "may not exceed or fall short" of the tonnage (p. 116); an OmniMech's pods may not weigh more than its pod space (p. 129).

@@ -35,7 +35,14 @@ export interface EditionCost {
     /** The platoon types Maximum Tech adds, by entry id: the Expanded Infantry Costs Table (pp. 88-89) and the engineer platoon (p. 41). */
     units?: { page: number; jumpPage: number; optionsPage: number; platoons: Record<string, number> } };
   /** The infantry and battle armor price list (p. 150): fixed prices by platoon type and suit. */
-  units?: { page: number; platoons: Record<`${PlatoonMotive}:${PlatoonPriceRow}`, number>; suits: Record<string, number>; antiMechTimes: number };
+  units?: {
+    page: number;
+    platoons: Record<`${PlatoonMotive}:${PlatoonPriceRow}`, number>;
+    suits: Record<string, number>;
+    antiMechTimes: number;
+    /** Set where the book prices a battle armor unit, not each trooper: the Rules of Warfare's 3,000,000 is the unit's, whether it holds one soldier or five (p. 69, ruling 34). Absent: the price is for the book's fixed Point or squad and scales to the troopers present (p. 150). */
+    suitPricePerUnit?: true;
+  };
 }
 
 /** The infantry and battle armor price list of the edition (p. 150): the platoon prices by motive and cost row, the anti-'Mech training multiplier, and each suit's price for a standard Point of five or squad of four.
@@ -147,7 +154,7 @@ export const RULES_OF_WARFARE_COST: EditionCost = {
   pricePage: 124,
   // The infantry table (p. 123): the twelve platoon rows equal the 1998 book's (inherited), and the book prints two battle armor rows, the Clan Point at 3,500,000
   // (the 1998 Standard's figure) and the Inner Sphere Unit at 3,000,000, a figure of its own (C row 4, owner ruling 34). It names no suits.
-  units: { page: 123, platoons: MASTER_RULES_REVISED_UNIT_COST.platoons, suits: { elemental: 3_500_000, "standard-is": 3_000_000 }, antiMechTimes: 5 },
+  units: { page: 123, platoons: MASTER_RULES_REVISED_UNIT_COST.platoons, suits: { elemental: 3_500_000, "standard-is": 3_000_000 }, antiMechTimes: 5, suitPricePerUnit: true },
   // Rows the book lists and prints no price for (audit C s.3.5): the vehicle flamer's ammunition (the table prints 20 shots a ton and the price list has no ammo for it,
   // owner ruling 35) and the Clan Arrow IV's FASCAM round (design s.4 item 5). Cargo is tonnage set aside, as in the 1998 book, and has no row either.
   unpriced: ["ammo-vehicle-flamer-is", "ammo-vehicle-flamer-clan", "ammo-thunder-fascam-artillery-clan", "cargo-standard-is", "cargo-standard-clan"],

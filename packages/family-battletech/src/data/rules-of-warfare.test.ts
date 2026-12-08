@@ -103,8 +103,8 @@ describe("the Rules of Warfare edition", () => {
       ["mech", true],
       ["omnimech", true],
       ["vehicle", true],
-      ["infantry", false],
-      ["battlearmor", false],
+      ["infantry", true],
+      ["battlearmor", true],
     ]);
   });
 

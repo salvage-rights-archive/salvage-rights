@@ -140,6 +140,12 @@ export interface EditionUnits {
     range: Record<PlatoonWeapon, readonly (number | null)[]>;
     /** The damage and range tables. */
     tablesPage: number;
+    /** Where the damage by the men left is printed, where it is not on `tablesPage` (the Rules of Warfare prints it on its Infantry Record Sheet, p. 158). */
+    damagePage?: number;
+    /** Where the to-hit numbers by range are printed, where they are not on `tablesPage` (the Rules of Warfare, p. 67). */
+    rangePage?: number;
+    /** The troopers a Clan platoon starts with, where the book prints a Clan column (p. 61: 25): the sheet marks where it starts. Absent where the book prints one column of men (the Rules of Warfare, p. 66). */
+    clanStart?: number;
   };
   suits: {
     entries: readonly SuitEntry[];
@@ -155,9 +161,12 @@ export interface EditionUnits {
   antiMech: {
     /** Base to-hit by the troopers left, from the most troopers that give it; null is no attack. The book prints no modifier for a prone or immobile 'Mech on a leg attack (p. 72), so none is stored. */
     leg: { platoon: readonly (readonly [fromTroopers: number, toHit: number | null])[]; suit: readonly (readonly [fromTroopers: number, toHit: number | null])[] };
-    swarm: { platoon: readonly (readonly [number, number | null])[]; suit: readonly (readonly [number, number | null])[]; proneOrImmobile: number };
+    swarm: { platoon: readonly (readonly [number, number | null])[]; suit: readonly (readonly [number, number | null])[]; proneOrImmobile?: number };
     /** The Swarm Hit Location Table, 2D6 rows 2 to 12 (p. 73). */
     swarmHits: readonly string[];
+    /** The modifier against a prone or immobile 'Mech on a swarm attack (p. 73). Absent where the edition's rules pages are not read yet. */
+    proneOrImmobile?: number;
+    /** Where the leg and swarm tables are printed: the rules pages, or the record sheets where the book prints them there. */
     pages: readonly number[];
   };
 }
@@ -221,6 +230,7 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
   platoons: {
     entries: MOTIVES.flatMap((motive) => WEAPONS.map((weapon) => platoon(motive, weapon))),
     unitsPage: 61,
+    clanStart: 25,
     damage: {
       rifle: [4, 8, 12, 16, 20, 24, 28],
       "mg-flamer": [4, 7, 10, 13, 16, 19, 22, 25, 27, 28],
