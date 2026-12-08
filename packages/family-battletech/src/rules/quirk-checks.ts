@@ -1,6 +1,7 @@
 // What the rules check says of a unit's design quirks. Quirks are optional rules, so nothing here is ever an error: a warning where a
 // book forbids the choice, a note where positive quirks outweigh negative ones. The restrictions are those the quirk entries state
 // (BattleMech Manual pp. 82-89; Campaign Operations pp. 225-235).
+import { PHYSICAL_BV } from "../data/bv";
 import { RULES_LEVELS } from "../data/chassis";
 import type { RulesLevel } from "../data/chassis";
 import type { CustomQuirk, QuirkNeed, QuirkRow, QuirkUnit, UnitQuirk } from "../data/quirks";
@@ -30,7 +31,7 @@ export interface QuirkSubject {
   custom?: CustomQuirk[];
   rulesLevel?: RulesLevel;
   name?: { chassis: string; model: string };
-  mounts: { id: string; name: string; equipmentId: string | null; quirks?: string[]; location?: string | null; pod?: boolean; weapon?: QuirkWeapon }[];
+  mounts: { id: string; name: string; equipmentId: string | null; quirks?: string[]; location?: string | null; pod?: boolean; weapon?: QuirkWeapon; notWeapon?: true }[];
   facts: { tons: number; clan: boolean; walk?: number; jump?: number; cockpit?: string; engine?: string; motive?: string; quad?: boolean; omni?: boolean; arms?: Partial<Record<"LA" | "RA", { lowerArm: boolean; hand: boolean }>> };
 }
 
@@ -59,6 +60,12 @@ function weaponOf(equipmentId: string | null, catalog: Catalog): QuirkWeapon | u
   return { energy: needsEnergy(row) || /^vehicle-flamer-/.test(row.id), missile: /(^|, )M(,|$)/.test(row.type ?? ""), ...weaponDamage(row) };
 }
 
+/** Known equipment that does no damage and has no range, so no weapon quirk can mean anything on it. */
+function notWeaponOf(equipmentId: string | null, catalog: Catalog): { notWeapon?: true } {
+  const row = equipmentId === null ? undefined : catalog.byId(equipmentId);
+  return row && row.kind !== "weapon" && row.range === undefined && row.damage === undefined && !Object.hasOwn(PHYSICAL_BV.rows, row.id) ? { notWeapon: true } : {};
+}
+
 export function mechQuirkSubject(record: MechRecord, catalog: Catalog): QuirkSubject {
   const walk = walkMP(record) ?? undefined;
   const jump = record.mounts.filter((m) => m.equipmentId !== null && catalog.byId(m.equipmentId)?.kind === "jump-jet").length;
@@ -70,7 +77,7 @@ export function mechQuirkSubject(record: MechRecord, catalog: Catalog): QuirkSub
     custom: record.customQuirks,
     rulesLevel: record.rulesLevel,
     name: record.name,
-    mounts: record.mounts.map((m) => ({ id: m.id, name: m.name, equipmentId: m.equipmentId, quirks: m.quirks, location: m.location, pod: m.pod, weapon: weaponOf(m.equipmentId, catalog) })),
+    mounts: record.mounts.map((m) => ({ id: m.id, name: m.name, equipmentId: m.equipmentId, quirks: m.quirks, location: m.location, pod: m.pod, weapon: weaponOf(m.equipmentId, catalog), ...notWeaponOf(m.equipmentId, catalog) })),
     facts: {
       tons: record.tons,
       clan: record.techBase === "clan" || record.chassis.base === "clan",
@@ -93,7 +100,7 @@ export function vehicleQuirkSubject(record: VehicleRecord, catalog: Catalog): Qu
     custom: record.customQuirks,
     rulesLevel: record.rulesLevel,
     name: record.name,
-    mounts: record.mounts.map((m) => ({ id: m.id, name: m.name, equipmentId: m.equipmentId, quirks: m.quirks, location: m.location, pod: m.pod, weapon: weaponOf(m.equipmentId, catalog) })),
+    mounts: record.mounts.map((m) => ({ id: m.id, name: m.name, equipmentId: m.equipmentId, quirks: m.quirks, location: m.location, pod: m.pod, weapon: weaponOf(m.equipmentId, catalog), ...notWeaponOf(m.equipmentId, catalog) })),
     facts: { tons: record.tons, clan: record.techBase === "clan", engine: record.engine.type, motive: record.motive, omni: record.omni !== undefined },
   };
 }
@@ -212,6 +219,7 @@ export function quirkFindings(subject: QuirkSubject): Finding[] {
       const test = Object.hasOwn(RESTRICTIONS, id) ? RESTRICTIONS[id] : undefined;
       if (test && test[0](subject, has)) say("warning", test[1], { where, cite });
     } else if (mount) {
+      if (mount.notWeapon) say("warning", `${row.name} is a weapon quirk; ${mount.name} is not a weapon.`, { where, cite });
       if (id === "em_interference" && mount.weapon?.energy !== true) say("warning", `${row.name} is for an energy weapon; ${mount.name} is not one.`, { where, cite });
       if (NEEDS_AMMUNITION.has(id) && (mount.weapon === undefined || mount.weapon.energy)) say("warning", `${row.name} is for a weapon that uses ammunition; ${mount.name} is not one.`, { where, cite });
       if (id === "jettison_capable" && mount.pod === true) say("warning", "A pod-mounted weapon cannot be jettison-capable.", { where, cite });
