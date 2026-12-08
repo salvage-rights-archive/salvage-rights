@@ -9,6 +9,8 @@ import type { Catalog, EquipmentRow } from "../catalog";
 import { machineGunArrayName, megamekName, megamekRow, spellings } from "../megamek/names";
 import { loadedAsOf, munitionName, standardAmmoOf } from "../megamek/munitions";
 import { MEGAMEK_LEVELS, NO_YEAR, commonWarnings } from "../megamek/export-notes";
+import { noSuchWeaponNote, quirkWarnings, unitQuirkOf, unitQuirkWords, weaponQuirkOf, weaponQuirkWords, written } from "../megamek/quirks";
+import type { WeaponQuirkLine } from "../megamek/quirks";
 import type { TechBase } from "../mech";
 import { fromMordelVehicle } from "./mordel";
 import type { VehicleMordelImport } from "./mordel";
@@ -97,6 +99,34 @@ function readBlocks(text: string): Map<string, string[]> {
   }
   return blocks;
 }
+
+/** MegaMek's location abbreviations as its <weaponQuirks> lines use them (a vehicle with two turrets names them front and rear; a
+ * VTOL's turret is its chin turret), each with its equipment block and our location. */
+function quirkPlaces(vtol: boolean, dual: boolean): [abbr: string, block: string, location: string][] {
+  const turrets: [string, string, string][] = vtol
+    ? [["TU", "turret equipment", "ch"], ["RO", "rotor equipment", "rot"]]
+    : dual
+      ? [["FT", "front turret equipment", "t"], ["RT", "rear turret equipment", "t2"]]
+      : [["TU", "turret equipment", "t"]];
+  return [
+    ["BD", "body equipment", "body"],
+    ["FR", "front equipment", "f"],
+    ["RS", "right equipment", "r"],
+    ["LS", "left equipment", "l"],
+    ["RR", "rear equipment", "b"],
+    ["FRRS", "front right equipment", "fr"],
+    ["FRLS", "front left equipment", "fl"],
+    ["RRRS", "rear right equipment", "br"],
+    ["RRLS", "rear left equipment", "bl"],
+    ...turrets,
+  ];
+}
+
+/** A sponson's items are listed on its side, marked "(ST)"; a super-heavy vehicle's sides are its front corners. */
+const sponsonSides = (superHeavy: boolean): Record<string, string> => ({ sl: superHeavy ? "fl" : "l", sr: superHeavy ? "fr" : "r" });
+
+/** An equipment line's item name, its sponson mark, size and pod flags taken off. */
+const lineName = (line: string): string => (line.split(":")[0] ?? "").trim().replace(/\s*\(ST\)$/i, "").toLowerCase();
 
 /** Splits "Behemoth BHM-10" into the chassis and a model code at its end, as the Alpha Strike text reader does. */
 function splitName(full: string): { name: string; model: string } {
@@ -282,6 +312,23 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
     if (Number.isFinite(fixedTurret2)) record.turretTons = fixedTurret2;
     if (Number.isFinite(fixedTurret)) record.turret2Tons = fixedTurret;
   } else if (omni && Number.isFinite(fixedTurret) && record.turret) record.turretTons = fixedTurret;
+  // Design quirks. A weapon's goes to the mount of that weapon in the location the line names; where there are several, the place
+  // among the location's lines says which.
+  const unitQuirks = (blocks.get("quirks") ?? []).flatMap((line) => unitQuirkOf(line) ?? []);
+  if (unitQuirks.length > 0) record.quirks = unitQuirks;
+  const places = quirkPlaces(vtol, dual);
+  const sides_ = sponsonSides(superHeavy);
+  for (const q of (blocks.get("weaponquirks") ?? []).flatMap((line) => weaponQuirkOf(line) ?? [])) {
+    const place = places.find(([abbr]) => abbr === q.location.toUpperCase());
+    const lines = place ? (blocks.get(place[1]) ?? []) : [];
+    const wanted = q.weapon.toLowerCase();
+    const row = look(q.weapon);
+    const there = record.mounts.filter((m) => place !== undefined && (own(sides_, m.location) ?? m.location) === place[2] && ((row !== undefined && m.equipmentId === row.id) || m.name.toLowerCase() === wanted));
+    const before = lineName(lines[q.slot] ?? "") === wanted ? lines.slice(0, q.slot).filter((line) => lineName(line) === wanted).length : 0;
+    const mount = lines.some((line) => lineName(line) === wanted) ? (there[before] ?? there[0]) : undefined;
+    if (mount) mount.quirks = [...(mount.quirks ?? []), q.id];
+    else notes.push(noSuchWeaponNote(q));
+  }
   record.notes["source"] = "Imported from a mordel.net vehicle file (.blk).";
   // The API's own wording about its answer does not fit a file: the heat sinks were set just above, and the file's bins are tons, not shots.
   const kept = made.notes.filter((n) => !/^Mordel gave no heat sink count|^Mordel lists ammunition as bins/.test(n));
@@ -416,8 +463,9 @@ export function toBlk(record: VehicleRecord, catalog: Catalog): { fileName: stri
 
   const places: [string, string][] = [["Body Equipment", "body"], ...sides, ...turrets, ...((vtol ? [["Rotor Equipment", "rot"]] : []) as [string, string][])];
   const lines = new Map(places.map(([, loc]) => [loc, [] as string[]]));
-  // A sponson's items are on its side, marked "(ST)"; a super-heavy vehicle's sides are its front corners.
-  const sponsons: Record<string, string> = { sl: superHeavy ? "fl" : "l", sr: superHeavy ? "fr" : "r" };
+  const sponsons = sponsonSides(superHeavy);
+  const abbrs = quirkPlaces(vtol, dual);
+  const weaponQuirks: WeaponQuirkLine[] = [];
   for (const m of record.mounts) {
     if (carried.has(m)) continue;
     const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
@@ -426,6 +474,9 @@ export function toBlk(record: VehicleRecord, catalog: Catalog): { fileName: stri
     if (stem === TURRET_ITEMS.second || stem === TURRET_ITEMS.chin) continue;
     const sponson = own(sponsons, m.location);
     const list = lines.get(sponson ?? m.location) ?? lines.get("body");
+    const at = list?.length ?? 0;
+    const listed = lines.has(sponson ?? m.location) ? (sponson ?? m.location) : "body";
+    const abbr = abbrs.find(([, , loc]) => loc === listed)?.[0];
     const marks = `${sponson === undefined ? "" : "(ST)"}${omni && m.pod ? ":OMNI" : ""}`;
     if (!row) list?.push(`${m.name}${marks}`);
     else if (row.kind === "ammunition") {
@@ -446,6 +497,12 @@ export function toBlk(record: VehicleRecord, catalog: Catalog): { fileName: stri
       // MegaMek's vehicle item is the chassis modification; its "Environmental Sealing" is another item.
       list?.push(`Environmental Sealed Chassis${marks}`);
     } else list?.push(`${machineGunArrayName(m, record.mounts) ?? megamekName(row)}${marks}${row.amount && m.amount !== undefined ? `:SIZE:${decimal(m.amount)}` : ""}`);
+    // A weapon's quirks name its place among the location's lines and the name written there.
+    const first = list?.[at];
+    if (first !== undefined && abbr !== undefined) {
+      const weapon = (first.split(":")[0] ?? "").replace(/\(ST\)$/i, "");
+      for (const id of m.quirks ?? []) if (written(id, "weapon")) weaponQuirks.push({ id, location: abbr, slot: at, weapon });
+    }
   }
   // MegaMek lists a vehicle's stealth armor as an item as well.
   if (armorType === "vehicular-stealth") lines.get("body")?.push("IS Vehicular Stealth");
@@ -458,10 +515,14 @@ export function toBlk(record: VehicleRecord, catalog: Catalog): { fileName: stri
     if (first !== undefined) put("baseChassisTurretWeight", first);
     if (second !== undefined) put("baseChassisTurret2Weight", second);
   }
+  const unitQuirks = (record.quirks ?? []).filter((q) => written(q.id, "unit"));
+  if (unitQuirks.length > 0) put("quirks", ...unitQuirks.map(unitQuirkWords));
+  if (weaponQuirks.length > 0) put("weaponQuirks", ...weaponQuirks.map(weaponQuirkWords));
   const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "unit"}.blk`;
   const text = `${blocks.join("\n\n")}\n`;
   // Items said by the blocks themselves (the dual and chin turrets, and what went to the transporters) are not lines to name.
   const named = record.mounts.filter((m) => !carried.has(m) && stemOf(m.equipmentId ?? "") !== TURRET_ITEMS.second && stemOf(m.equipmentId ?? "") !== TURRET_ITEMS.chin);
   warnings.push(...commonWarnings(record.year, named, catalog, text));
+  warnings.push(...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? [])));
   return { fileName, text, warnings };
 }

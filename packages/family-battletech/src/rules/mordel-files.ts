@@ -3,6 +3,7 @@
 // lines); nothing here comes from any other tool. The 'Mech file is turned into the same shape Mordel's API sends and handed to `fromMordel`,
 // so the equipment matching, the notes and the rules level are the API import's, then each item is put in the slot the file gives it.
 // Nothing throws on text it does not understand: the answer is a plain message instead.
+import { noSuchWeaponNote, readQuirkLines } from "./megamek/quirks";
 import { STRUCTURE_TYPES } from "../data/chassis";
 import { ERAS } from "../data/editions";
 import type { Catalog } from "./catalog";
@@ -576,12 +577,29 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
   if (omni && pods.size === 0) notes.push("This OmniMech's file marks none of its items as pods, so all of them are the base's, as MegaMek reads it. Use the editor to move items into pods.");
   if (unmatched.size > 0 && !kept.some((n) => /not in our equipment table/.test(n))) kept.push(`${[...unmatched].join(", ")} ${unmatched.size === 1 ? "is" : "are"} not in our equipment table.`);
 
+  // Design quirks: read from the lines themselves, since `readMtf` keeps one value a key. A weapon's go to the mount whose slots cover
+  // the one the line names, when the file has that weapon there.
+  const quirkLines = readQuirkLines(text);
+  if (quirkLines.unit.length > 0) record.quirks = quirkLines.unit;
+  if (quirkLines.weapon.length > 0) {
+    const placedNow = layout(record, catalog.factsOf);
+    for (const q of quirkLines.weapon) {
+      const loc = q.location.toUpperCase() as LocationCode;
+      const line = plainLine(file.slots.get(loc)?.[q.slot] ?? "").toLowerCase();
+      const cell = placedNow.slots[loc]?.[ourSlot(loc, q.slot)];
+      const mount = cell?.kind === "mount" ? record.mounts.find((m) => m.id === cell.mountId) : undefined;
+      const named = megamekRow(q.weapon, mount?.techBase ?? "inner-sphere", catalog);
+      if (mount && (line === q.weapon.toLowerCase() || (named !== undefined && named.id === mount.equipmentId))) mount.quirks = [...(mount.quirks ?? []), q.id];
+      else notes.push(noSuchWeaponNote(q));
+    }
+  }
+
   const designerNamed = designer !== UNNAMED_MEMBER;
   if (record.source?.kind === "mordel") {
     const source: MordelSource = { ...record.source, unitType: industrial ? "im" : "bm", id: 0, designer, original: { file: "mtf", text } };
     record.source = source;
-    const { name, notes: fluffNotes, tons: t, year: y, techBase, configuration, chassis, armor, arms, mounts } = structuredClone(record);
-    source.baseline = { name, notes: fluffNotes, tons: t, year: y, techBase, configuration, chassis, armor, arms, mounts };
+    const { name, notes: fluffNotes, tons: t, year: y, techBase, configuration, chassis, armor, arms, mounts, quirks } = structuredClone(record);
+    source.baseline = { name, notes: fluffNotes, tons: t, year: y, techBase, configuration, chassis, armor, arms, mounts, ...(quirks ? { quirks } : {}) };
   }
   return {
     ok: true,

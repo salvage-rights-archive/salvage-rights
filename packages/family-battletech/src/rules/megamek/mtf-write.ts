@@ -2,10 +2,11 @@
 // 2026-12-06 against the 4,295 files of mm-data); each location's lines are the record's own slot layout, with the fixed parts, the
 // structure and armor slots and the items named as MegaMek names them. A resolved OmniMech configuration marks its pods "(OMNIPOD)".
 // What reads it back is `fromMtf` (rules/mordel-files.ts); the corpus test checks that a file read, written and read again is the same.
+import { quirkWarnings, unitQuirkWords, weaponQuirkWords, written } from "./quirks";
 import type { Catalog } from "../catalog";
 import { ARMOR as ARMOR_TYPES, STRUCTURE_TYPES } from "../../data/chassis";
 import { clanStructure } from "../case";
-import { LOCATION_NAMES, armorTypeAt, donorTons, industrialRulesOf, layout, patchworkActive, walkMP } from "../mech";
+import { LOCATION_NAMES, arcLocation, armorTypeAt, donorTons, industrialRulesOf, layout, patchworkActive, splitOf, walkMP } from "../mech";
 import type { LocationCode, MechRecord, Mount } from "../mech";
 import { altNameFacing } from "../alt-names";
 import { MEGAMEK_LEVELS, NO_YEAR, commonWarnings } from "./export-notes";
@@ -116,6 +117,16 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   put("techbase", record.techBase === "mixed" ? `Mixed (${base === "clan" ? "Clan" : "IS"} Chassis)` : clan ? "Clan" : "Inner Sphere");
   put("era", record.year ?? NO_YEAR);
   put("rules level", MEGAMEK_LEVELS[record.rulesLevel ?? "standard"] ?? 2);
+  lines.push("");
+  for (const q of record.quirks ?? []) if (written(q.id, "unit")) put("quirk", unitQuirkWords(q));
+  for (const m of record.mounts) {
+    if (m.location === null || m.slot === null) continue;
+    const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
+    // A split weapon is named by one of its parts, as MegaMek does: the torso of an arm and torso, the side torso of the two torsos.
+    const split = splitOf(m);
+    const part = split && (arcLocation(m) === split.location || m.location === "CT") ? split : { location: m.location, slot: m.slot };
+    for (const id of m.quirks ?? []) if (written(id, "weapon")) put("weaponquirk", weaponQuirkWords({ id, location: part.location, slot: part.slot, weapon: row ? megamekName(row) : m.name }));
+  }
   lines.push("");
   put("mass", record.tons);
   put("engine", `${String(ch.engine.rating)} ${word(ENGINE, ch.engine.type)}${engineClan ? " (Clan) Engine" : " Engine(IS)"}`);
@@ -235,5 +246,5 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   }
   const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "unit"}.mtf`;
   const text = `${lines.join("\n").replace(/\n{3,}/g, "\n\n")}\n`;
-  return { fileName, text, warnings: commonWarnings(record.year, record.mounts, catalog, text) };
+  return { fileName, text, warnings: [...commonWarnings(record.year, record.mounts, catalog, text), ...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []))] };
 }

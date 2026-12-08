@@ -9,6 +9,10 @@ import type { MechRecord } from "../mech";
 import { fromMtf } from "../mordel-files";
 import { MEGAMEK_ALIASES, MEGAMEK_INTERNAL } from "../../data/megamek-names";
 import { toMtf } from "./mtf-write";
+import { quirkRow } from "../quirks";
+import { readQuirkLines, unitQuirkOf, weaponQuirkOf } from "./quirks";
+import type { WeaponQuirkLine } from "./quirks";
+import type { UnitQuirk } from "../../data/quirks";
 import { fromBlk, toBlk } from "../vehicle/blk";
 import { importVehicleOmniSingle } from "../vehicle/mordel";
 import type { VehicleMordelImport } from "../vehicle/mordel";
@@ -25,6 +29,7 @@ const shape = (r: MechRecord) => ({
   chassis: JSON.stringify(r.chassis),
   armor: JSON.stringify(Object.entries(r.armor).sort()),
   parts: JSON.stringify({ patchwork: r.patchwork, frankenmech: r.frankenmech }),
+  quirks: JSON.stringify([r.quirks ?? [], r.mounts.flatMap((m) => (m.quirks ?? []).map((q) => `${q}@${String(m.location)}:${String(m.slot)}`)).sort()]),
   mounts: r.mounts
     .map((m) => {
       const turret = r.mounts.find((t) => t.id === m.linkedTo)?.equipmentId?.startsWith("battlemech-turret-") ? "T" : "";
@@ -51,6 +56,7 @@ const vehicleShape = (r: VehicleRecord) => ({
   basics: `${r.motive} ${String(r.tons)} ${String(r.cruise)} ${r.techBase} ${String(r.year)} ${String(r.rulesLevel)}`,
   parts: `${r.engine.type} ${r.armor.type} turret ${String(r.turret)} ${String(r.turretTons)} ${String(r.turret2Tons)} sinks ${String(r.heatSinks.count)}`,
   armor: JSON.stringify(Object.entries(r.armor.points).sort()),
+  quirks: JSON.stringify([r.quirks ?? [], r.mounts.flatMap((m) => (m.quirks ?? []).map((q) => `${q}@${m.location}:${m.equipmentId ?? m.name}`)).sort()]),
   mounts: r.mounts
     .map((m) => `${m.equipmentId ?? `?${m.name}`}@${m.location}${m.amount === undefined ? "" : `x${String(m.amount)}`}${m.loadedAs === undefined ? "" : ` as ${m.loadedAs}`}${m.pod ? " pod" : ""}`)
     .sort()
@@ -79,6 +85,47 @@ function filesUnder(dir: string, ext: string): string[] {
   });
 }
 
+/** The quirks a file names: unit quirks whole; weapon quirks by code and location, since a slot or a spelling may be written another way. */
+const quirkWords = (q: { unit: UnitQuirk[]; weapon: WeaponQuirkLine[] }): string[] => [...q.unit.map((u) => `${u.id}:${u.detail ?? ""}`), ...q.weapon.map((w) => `${w.id}@${w.location.toUpperCase()}`)];
+const blkQuirks = (text: string) => {
+  const block = (tag: string) => (new RegExp(`^<${tag}>\\r?\\n([\\s\\S]*?)^</${tag}>`, "im").exec(text)?.[1] ?? "").split(/\r?\n/).filter((l) => l.trim() !== "");
+  return { unit: block("quirks").flatMap((l) => unitQuirkOf(l) ?? []), weapon: block("weaponQuirks").flatMap((l) => weaponQuirkOf(l) ?? []) };
+};
+
+/** Tallies the quirks of one file: how many it names, which are lost on the rewrite (said or not said by the import) and which codes the table lacks. */
+function quirkTally() {
+  const tally = { files: 0, named: 0, noted: 0, lost: new Map<string, number>(), unknown: new Map<string, number>() };
+  return {
+    add(file: string, original: { unit: UnitQuirk[]; weapon: WeaponQuirkLine[] }, back: { unit: UnitQuirk[]; weapon: WeaponQuirkLine[] }, notes: readonly string[]) {
+      const had = quirkWords(original);
+      if (had.length === 0) return;
+      tally.files += 1;
+      tally.named += had.length;
+      const left = quirkWords(back);
+      let missing = 0;
+      const gone: string[] = [];
+      for (const word of had) {
+        const at = left.indexOf(word);
+        if (at >= 0) left.splice(at, 1);
+        else {
+          missing += 1;
+          gone.push(word);
+        }
+      }
+      const said = notes.filter((n) => n.startsWith("A weapon quirk (")).length;
+      tally.noted += Math.min(missing, said);
+      if (missing > said) for (const word of gone) tally.lost.set(`${word} (${file.split(/[\\/]/).pop() ?? ""})`, 1);
+      for (const u of original.unit) if (!quirkRow(u.id, "unit")) tally.unknown.set(`unit ${u.id}`, (tally.unknown.get(`unit ${u.id}`) ?? 0) + 1);
+      for (const w of original.weapon) if (!quirkRow(w.id, "weapon")) tally.unknown.set(`weapon ${w.id}`, (tally.unknown.get(`weapon ${w.id}`) ?? 0) + 1);
+    },
+    lines: (): string[] => [
+      `quirks: ${String(tally.named)} in ${String(tally.files)} files; ${String(tally.noted)} left out with a note; ${String(tally.lost.size)} lost without one; codes not in the table: ${String(tally.unknown.size)}`,
+      ...[...tally.lost.keys()].slice(0, 30).map((k) => `  lost ${k}`),
+      ...[...tally.unknown].map(([k, v]) => `  unknown ${String(v)}  ${k}`),
+    ],
+  };
+}
+
 describe.runIf(root !== undefined)("the MegaMek unit files", () => {
   it("'Mech files (.mtf)", async () => {
     const catalog = await loadCatalog();
@@ -104,6 +151,7 @@ describe.runIf(root !== undefined)("the MegaMek unit files", () => {
     let loadedAs = 0;
     const unloaded = new Map<string, number>();
     let writtenLines = 0;
+    const quirks = quirkTally();
     for (const file of files) {
       const text = readFileSync(file, "utf8");
       const made = fromMtf(text, catalog, "total-warfare", "2026-12-06T00:00:00.000Z", () => "id");
@@ -120,6 +168,7 @@ describe.runIf(root !== undefined)("the MegaMek unit files", () => {
         if (!known.has(n)) strangers.set(n, (strangers.get(n) ?? 0) + 1);
       }
       if (report && process.env["MM_DUMP"] && file.endsWith(process.env["MM_DUMP"])) writeFileSync(`${report}.dump.mtf`, written);
+      quirks.add(file, readQuirkLines(text), readQuirkLines(written), made.notes);
       const again = fromMtf(written, catalog, "total-warfare", "2026-12-06T00:00:00.000Z", () => "id");
       if (!again.ok) diffs.set(`rewrite failed: ${again.message}`, (diffs.get(`rewrite failed: ${again.message}`) ?? 0) + 1);
       else {
@@ -174,6 +223,7 @@ describe.runIf(root !== undefined)("the MegaMek unit files", () => {
       ...top(strangers).slice(0, 40),
       `special munition bins loaded as their launcher's ammunition: ${String(loadedAs)} of ${String(munitions)}; not loaded, by row:`,
       ...top(unloaded),
+      ...quirks.lines(),
       `round trip: ${String(same)} of ${String(ok)} the same after writing and reading back; fields that differ:`,
       ...top(diffs),
       ...[...examples].flatMap(([k, v]) => [`  e.g. ${k}:`, ...v.map((x) => `    ${x}`)]),
@@ -205,6 +255,7 @@ describe.runIf(root !== undefined)("the MegaMek unit files", () => {
     const examples = new Map<string, string[]>();
     let writtenLines = 0;
     let same = 0;
+    const quirks = quirkTally();
     for (const [at, file] of files.entries()) {
       const made = read(texts[at] ?? "");
       if (!made.ok) {
@@ -219,6 +270,7 @@ describe.runIf(root !== undefined)("the MegaMek unit files", () => {
         if (!known.has(n)) strangers.set(n, (strangers.get(n) ?? 0) + 1);
       }
       if (report && process.env["MM_DUMP"] && file.endsWith(process.env["MM_DUMP"])) writeFileSync(`${report}.dump.blk`, written);
+      quirks.add(file, blkQuirks(texts[at] ?? ""), blkQuirks(written), made.notes);
       const back = read(written);
       if (!back.ok) diffs.set(`rewrite failed: ${back.message}`, (diffs.get(`rewrite failed: ${back.message}`) ?? 0) + 1);
       else {
@@ -263,6 +315,7 @@ describe.runIf(root !== undefined)("the MegaMek unit files", () => {
       `blk: ${String(ok)} of ${String(files.length)} read; ${String(missed)} of ${String(mounts)} mounts unmatched (${((100 * missed) / Math.max(1, mounts)).toFixed(2)}%)`,
       `names written that MegaMek does not know: ${String([...strangers.values()].reduce((a, b) => a + b, 0))} of ${String(writtenLines)} lines (${String(strangers.size)} names)`,
       ...top(strangers).slice(0, 60),
+      ...quirks.lines(),
       `round trip: ${String(same)} of ${String(ok)} the same after writing and reading back; fields that differ:`,
       ...top(diffs),
       ...[...examples].flatMap(([k, v]) => [`  e.g. ${k}:`, ...v.map((x) => `    ${x}`)]),
