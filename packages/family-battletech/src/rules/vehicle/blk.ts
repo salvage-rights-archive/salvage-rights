@@ -10,7 +10,6 @@ import { megamekName, megamekRow, spellings } from "../megamek/names";
 import { loadedAsOf, munitionName, standardAmmoOf } from "../megamek/munitions";
 import { MEGAMEK_LEVELS, NO_YEAR, commonWarnings } from "../megamek/export-notes";
 import type { TechBase } from "../mech";
-import { vehicleLowestLevel } from "./copy";
 import { fromMordelVehicle } from "./mordel";
 import type { VehicleMordelImport } from "./mordel";
 import { TURRET_ITEMS, armorLocations, energyHeat, freeHeatSinks, turretOptions } from "./vehicle";
@@ -460,6 +459,6 @@ export function toBlk(record: VehicleRecord, catalog: Catalog): { fileName: stri
   const text = `${blocks.join("\n\n")}\n`;
   // Items said by the blocks themselves (the dual and chin turrets, and what went to the transporters) are not lines to name.
   const named = record.mounts.filter((m) => !carried.has(m) && stemOf(m.equipmentId ?? "") !== TURRET_ITEMS.second && stemOf(m.equipmentId ?? "") !== TURRET_ITEMS.chin);
-  warnings.push(...commonWarnings([record.rulesLevel, vehicleLowestLevel(record, catalog)], record.year, named, catalog, text));
+  warnings.push(...commonWarnings(record.year, named, catalog, text));
   return { fileName, text, warnings };
 }
