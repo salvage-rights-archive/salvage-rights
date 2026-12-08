@@ -9,6 +9,7 @@ import { mapsheetsText } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { chosenMunition, nameWithMunition } from "../../rules/munitions";
 import { officialLabel } from "../../rules/official";
+import { quirkedHeat } from "../../rules/quirks";
 import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
 import { bv1BesideVehicle } from "../../rules/bv-both";
 import { vehicleOfficialState } from "../../rules/vehicle/checks";
@@ -23,6 +24,9 @@ import { FIXED_SHADE } from "../sheet/CriticalTable";
 import { editionLine } from "../sheet/facts";
 import { vehicleBookOf } from "./book";
 import Frame from "../sheet/Frame";
+import QuirkPage, { QuirkLine } from "../sheet/QuirkPage";
+import { HEAT_KEY, sheetQuirks } from "../sheet/quirks";
+import type { SheetQuirks } from "../sheet/quirks";
 import type { Rect } from "../sheet/Frame";
 import { INK, squeeze, wrap } from "../sheet/text";
 import VehicleDiagram from "./VehicleDiagram";
@@ -30,6 +34,8 @@ import { dollCodes } from "./edit";
 
 export const SHEET_WIDTH = 1700;
 export const SHEET_HEIGHT = 2200;
+/** The strip between the subtitle and the frames' tabs. */
+const QUIRK_ROOM = { x: 42, one: 200, two: [192, 209] as [number, number], widths: [1620, 1620] as [number, number] };
 const RECTS = {
   data: { x: 30, y: 235, w: 800, h: 780 },
   armor: { x: 860, y: 235, w: 810, h: 780 },
@@ -56,7 +62,7 @@ const MAPSHEETS_AT = (1235 + 1650) / 2;
 const MAPSHEETS_WIDTH = 1650 - 1235;
 
 /** The weapons and equipment inventory, like items in a place together; ammunition is listed apart (`ammoLines`). */
-export function inventoryRows(record: VehicleRecord, catalog: Catalog): InventoryRow[] {
+export function inventoryRows(record: VehicleRecord, catalog: Catalog, quirksInPlay = false): InventoryRow[] {
   const rows = new Map<string, InventoryRow & { count: number }>();
   const link = omniLinkOf(record.omni);
   for (const m of record.mounts) {
@@ -64,7 +70,10 @@ export function inventoryRows(record: VehicleRecord, catalog: Catalog): Inventor
     if (facts.ammo) continue;
     // On a chassis the base's items are fixed, and so is everything on the base's own sheet.
     const fixed = link !== undefined && (link.isBase === true || link.baseMountIds.includes(m.id));
-    const key = `${m.equipmentId ?? m.name}|${m.location}|${fixed ? "fixed" : "pod"}|${chosenMunition(rowOf(m, record, catalog), m.munition, catalog, record.editionId)?.id ?? ""}`;
+    const printed = facts.weapon || facts.heat > 0 ? String(facts.heat) : "-";
+    // With quirks in play a weapon whose heat a quirk changes is a line of its own.
+    const heat = quirksInPlay ? quirkedHeat(printed, m.quirks) : printed;
+    const key = `${m.equipmentId ?? m.name}|${m.location}|${fixed ? "fixed" : "pod"}|${chosenMunition(rowOf(m, record, catalog), m.munition, catalog, record.editionId)?.id ?? ""}|${heat}`;
     const found = rows.get(key);
     if (found) {
       found.count += 1;
@@ -79,7 +88,7 @@ export function inventoryRows(record: VehicleRecord, catalog: Catalog): Inventor
       qty: "1",
       name: nameWithMunition(m.name || row?.name || "Item", row, m.munition, catalog, record.editionId),
       location: vehicleLocationName(m.location),
-      heat: facts.weapon || facts.heat > 0 ? String(facts.heat) : "-",
+      heat,
       damage: row?.by?.vehicle?.damage ?? row?.damage ?? "-",
       range: row?.mapsheets === undefined ? [dash(range?.[0]), dash(range?.[1]), dash(range?.[2]), dash(range?.[3])] : ["", "", "", ""],
       ...(row?.mapsheets === undefined ? {} : { mapsheets: row.mapsheets }),
@@ -112,9 +121,15 @@ function levelThreeTypeText(record: VehicleRecord): string {
   return parts.length === 0 ? "" : `${record.turret ? " and " : ", with "}${parts.join(", ")}`;
 }
 
+/** The vehicle's quirks as its sheet words them, a weapon's with its name and location. */
+export function vehicleSheetQuirks(record: VehicleRecord): SheetQuirks | undefined {
+  return sheetQuirks(record, (m) => `${m.name}, ${vehicleLocationName(m.location)}`);
+}
+
 const TECH = { "inner-sphere": "Inner Sphere", clan: "Clan", mixed: "Mixed" } as const;
 
-export default function VehicleSheet({ record, catalog, textHeading }: { record: VehicleRecord; catalog: Catalog; textHeading?: string }) {
+/** `quirksInPlay` marks the heat a quirk changes and adds the page of quirk effects. */
+export default function VehicleSheet({ record, catalog, textHeading, quirksInPlay = false }: { record: VehicleRecord; catalog: Catalog; textHeading?: string; quirksInPlay?: boolean }) {
   const name = sheetTitle(record);
   const nameSize = Math.min(84, Math.floor(1020 / (Math.max(name.length, 1) * 0.62)));
   const motive = motiveRowOf(record);
@@ -159,7 +174,9 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
   ];
   // The data frame holds fourteen rows at 50 units; one more (the edition's level) takes them closer.
   const rowGap = data.length > 14 ? 46 : 50;
-  const rows = inventoryRows(record, catalog);
+  const rows = inventoryRows(record, catalog, quirksInPlay);
+  const quirks = vehicleSheetQuirks(record);
+  const adjusted = rows.some((row) => row.heat.endsWith("*"));
   const ammo = ammoLines(record, catalog);
   const locations = armorLocations(record).map((code) => ({ code, name: vehicleLocationName(code), armor: record.armor.points[code] ?? 0, structure: structurePoints(record) }));
   const columns = [
@@ -197,6 +214,8 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
         <text x={1670} y={142} fontSize={26} fontWeight={700} textAnchor="end" fill={INK} data-official={official.badge === "OFFICIAL"} {...squeeze(mark, 26, 600, true)}>
           {mark}
         </text>
+
+        {quirks && <QuirkLine line={quirks.line} room={QUIRK_ROOM} />}
 
         <Frame rect={RECTS.data} title="VEHICLE DATA">
           {data.map(([label, value], i) => (
@@ -243,6 +262,11 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
               Shaded lines are fixed in the base (our own aid, not on the published sheet).
             </text>
           )}
+          {adjusted && (
+            <text x={1650} y={RECTS.inventory.y + 745} fontSize={22} textAnchor="end" fill={INK}>
+              {HEAT_KEY}
+            </text>
+          )}
           {rows.length > 14 && (
             <text x={50} y={RECTS.inventory.y + 130 + 14 * 38} fontSize={22} fill={INK}>{`and ${String(rows.length - 14)} more lines, listed in the text copy`}</text>
           )}
@@ -281,6 +305,12 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
             <dt>Official</dt>
             <dd>{official.detail ? `${official.badge}, ${official.detail}` : official.badge}</dd>
           </div>
+          {quirks && (
+            <div>
+              <dt>Quirks</dt>
+              <dd>{quirks.line}</dd>
+            </div>
+          )}
         </dl>
         <table>
           <caption>Weapons and equipment inventory</caption>
@@ -306,6 +336,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
             ))}
           </tbody>
         </table>
+        {adjusted && <p>{HEAT_KEY}</p>}
         <p>{`Ammo: ${ammo.length === 0 ? "none" : ammo.join("; ")}`}</p>
         {[...omniNotes, ...move.notes, ...(bv.levelThreeNote === undefined ? [] : [bv.levelThreeNote])].map((note) => (
           <p key={note}>{note}</p>
@@ -317,6 +348,7 @@ export default function VehicleSheet({ record, catalog, textHeading }: { record:
           ))}
         </ul>
       </section>
+      {quirksInPlay && quirks && <QuirkPage title={name} quirks={quirks} adjusted={adjusted} />}
     </>
   );
 }
