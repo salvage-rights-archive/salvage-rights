@@ -5,6 +5,7 @@
 // equal to TechManual's, so the figures are the same. What changes is what is priced: a part or item the book does not list is unpriced and never taken at a TechManual figure, the ammunition carried is
 // bought at the price list's price a ton (the list's weapon prices are "unloaded", and Maximum Tech, Revised prints costs that include the rounds), and there is no OmniVehicle factor, which p. 150
 // does not print.
+import { quirksOffered, reputationFactor } from "../quirks";
 import { ARMOR_COST, ENGINE_COST } from "../../data/cost";
 import { rowOffered, rulesetOf } from "../../data/rulesets";
 import { COST_FORMULA_CITE, VEHICLE_CHASSIS_COST, VEHICLE_COST } from "../../data/vehicle";
@@ -130,7 +131,11 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
   const chassisStems = new Set(record.mounts.map((m) => stemOf(m.equipmentId ?? "")).filter((s) => own(VEHICLE_CHASSIS_COST.factor, s)));
   const chassis = [...chassisStems].reduce((f, s) => f * (VEHICLE_CHASSIS_COST.factor[s] ?? 1), 1);
   const multiplier = (omni ? VEHICLE_COST.omniFactor : 1) * (1 + record.tons / (motive?.costDivisor ?? 100)) * chassis;
-  const total = roundUpCents(lines.reduce((sum, l) => sum + l.cost, 0) * multiplier);
+  // Good Reputation: 10% more C-bills a level, not on Clan machines (BattleMech Manual p. 84; Campaign Operations p. 226). Known
+  // differences from MegaMek, kept: it charges 25% at level 2 where the book gives 20%, and it prices the quirk on 'Mechs only.
+  const reputation = quirksOffered(record.editionId) ? reputationFactor(record.quirks, record.techBase === "clan") : 1;
+  const total = roundUpCents(lines.reduce((sum, l) => sum + l.cost, 0) * multiplier * reputation);
   lines.push({ label: "Final cost multiplier", cost: 0, how: `${omni ? "1.25 x " : ""}(1 + ${String(record.tons)} / ${String(motive?.costDivisor ?? 100)})${chassis === 1 ? "" : ` x ${String(chassis)} (${[...chassisStems].join(", ")})`}`, cite: edition ? cite : COST_FORMULA_CITE });
+  if (reputation !== 1) add("Good Reputation", 0, `x ${String(reputation)}`, { book: "Campaign Operations", page: 226 });
   return { total, lines, multiplier, unpriced };
 }

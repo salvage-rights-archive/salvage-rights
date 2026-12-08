@@ -4,6 +4,7 @@
 // took from the Inner Sphere entry is listed in `notes`. The figures are in data/cost.ts. Under an edition with its own cost tables
 // (Master Rules, Revised, printed pp. 149-151) the edition's list and parts gate every price, its page cites replace TechManual's,
 // and the OmniMech's quarter is its own "OmniMech conversion" line on p. 149 where the current books multiply the whole sum by 1.25.
+import { quirksOffered, reputationFactor } from "./quirks";
 import { ENGINE_TYPES } from "../data/chassis";
 import type { Cite, Checked } from "../data/chassis";
 import type { BookPage } from "../data/vehicle";
@@ -584,10 +585,14 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   // An IndustrialMech: the tonnage is divided by 400 and there is no Omni factor (printed p.285).
   const multiplier = tonsKnown ? (industrial ? finalMultiplier(tons, false, INDUSTRIAL_COST.tonsDivisor) : finalMultiplier(tons, omni && omniShare === undefined)) : 1;
   if (!tonsKnown) skip("Final multiplier", "the tonnage is not a positive number");
-  const total = roundUpCents((structuralTotal + equipmentTotal + conversion) * multiplier);
+  // Good Reputation: 10% more C-bills a level, not on Clan machines (BattleMech Manual p. 84; Campaign Operations p. 226). Known
+  // differences from MegaMek, kept: it charges 25% at level 2 where the book gives 20%, and it prices the quirk on 'Mechs only.
+  const reputation = quirksOffered(record.editionId) ? reputationFactor(record.quirks, record.techBase === "clan" || record.chassis.base === "clan") : 1;
+  const reputationLines: CostLine[] = reputation === 1 ? [] : [{ label: "Good Reputation", cost: 0, how: `x ${String(reputation)}`, cite: { book: "BattleMech Manual", page: 84 }, checked: "text" }];
+  const total = roundUpCents((structuralTotal + equipmentTotal + conversion) * multiplier * reputation);
   return {
     total,
-    lines: [...structural, ...equipment, ...conversionLines],
+    lines: [...structural, ...equipment, ...conversionLines, ...reputationLines],
     structural: structuralTotal,
     equipment: equipmentTotal,
     conversion,

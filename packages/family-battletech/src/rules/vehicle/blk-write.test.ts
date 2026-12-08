@@ -188,3 +188,47 @@ describe("what MegaMekLab read differently from the file it came from", () => {
     }
   });
 });
+
+describe("design quirks in a .blk file", () => {
+  const quirked = () =>
+    tank({
+      quirks: [{ id: "easy_maintain" }, { id: "obsolete", detail: "2950" }, { id: "not_a_real_quirk" }],
+      mounts: [mount("medium-laser-is", "t"), mount("medium-laser-is", "t", { quirks: ["accurate", "mod_weapons"] }), mount("ac-5-is", "f", { quirks: ["static_feed"] })],
+    });
+  const weaponsOf = (r: VehicleRecord) => r.mounts.map((m) => `${String(m.equipmentId)}@${m.location}:${(m.quirks ?? []).join("+")}`).sort();
+
+  it("writes both blocks, naming the location, the place in it and the weapon", () => {
+    const text = written(quirked());
+    expect(block(text, "quirks")).toEqual(["easy_maintain", "obsolete:2950", "not_a_real_quirk"]);
+    const lines = block(text, "weaponQuirks") ?? [];
+    expect(lines).toHaveLength(3);
+    expect(lines.some((l) => l.startsWith("accurate:TU:1:"))).toBe(true);
+    expect(lines.some((l) => l.startsWith("static_feed:FR:0:"))).toBe(true);
+  });
+
+  it("reads them back onto the same weapons", () => {
+    const back = again(quirked());
+    expect(back.quirks).toEqual(quirked().quirks);
+    expect(weaponsOf(back)).toEqual(["ac-5-is@f:static_feed", "medium-laser-is@t:", "medium-laser-is@t:accurate+mod_weapons"]);
+  });
+
+  it("names a dual turret's turrets as MegaMek does", () => {
+    const record = tank({ levelThree: { turrets: { second: true } }, editionId: "master-rules-revised", mounts: [mount("medium-laser-is", "t", { quirks: ["accurate"] }), mount("medium-laser-is", "t2", { quirks: ["inaccurate"] })] });
+    const lines = block(toBlk(record, catalog).text, "weaponQuirks") ?? [];
+    expect(lines.map((l) => l.split(":").slice(0, 2).join(":")).sort()).toEqual(["accurate:FT", "inaccurate:RT"]);
+    expect(weaponsOf(read(toBlk(record, catalog).text).record).filter((w) => !w.startsWith("dual-turret"))).toEqual(["medium-laser-is@t2:inaccurate", "medium-laser-is@t:accurate"]);
+  });
+
+  it("leaves out, and says so, a weapon quirk that names no weapon of the file", () => {
+    const text = `${written(tank({ mounts: [mount("ac-5-is", "f")] }))}\n<weaponQuirks>\naccurate:RR:0:PPC\n</weaponQuirks>\n`;
+    const made = read(text);
+    expect(made.record.mounts.some((m) => m.quirks)).toBe(false);
+    expect(made.notes).toContain("A weapon quirk (accurate) names PPC in RR slot 0, where the file has no such weapon; it is left out.");
+  });
+
+  it("writes nothing for a quirk MegaMek has no code for, and warns", () => {
+    const { text, warnings } = toBlk(tank({ quirks: [{ id: "slow_traverse" }] }), catalog);
+    expect(text).not.toContain("slow_traverse");
+    expect(warnings).toContain("Slow Traverse has no MegaMek code, so it is not in the file.");
+  });
+});

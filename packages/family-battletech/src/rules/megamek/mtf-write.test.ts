@@ -339,3 +339,45 @@ describe("the header lines that say more than the slot lists", () => {
     }
   });
 });
+
+describe("design quirks in a .mtf file", () => {
+  const laser = name("medium-laser-is");
+  const lines = ["quirk:easy_maintain", "quirk:obsolete:2950", "quirk:directional_torso_mount:RT", "quirk:not_a_real_quirk", `weaponquirk:imp_cooling:RA:4:${laser}`];
+  const file = (more: string[]) => frame({ extra: `${more.join("\n")}\n`, lists: { ...plainBody, RA: [...ARM, laser] } });
+
+  it("reads unit and weapon quirks, unknown codes included, and writes them back as they came", () => {
+    const { first, written, again } = roundTrip(file(lines));
+    expect(first.quirks).toEqual([{ id: "easy_maintain" }, { id: "obsolete", detail: "2950" }, { id: "directional_torso_mount", detail: "RT" }, { id: "not_a_real_quirk" }]);
+    const mount = first.mounts.find((m) => m.equipmentId === "medium-laser-is");
+    expect(mount?.quirks).toEqual(["imp_cooling"]);
+    for (const line of lines) expect(written.split("\n")).toContain(line);
+    expect(written.indexOf("quirk:easy_maintain")).toBeLessThan(written.indexOf("\nmass:"));
+    expect(again.quirks).toEqual(first.quirks);
+    expect(again.mounts.find((m) => m.equipmentId === "medium-laser-is")?.quirks).toEqual(["imp_cooling"]);
+    expect(first.source?.baseline?.quirks).toEqual(first.quirks);
+  });
+
+  it("leaves out, and says so, a weapon quirk that names no weapon of the file", () => {
+    const made = read(file([`weaponquirk:imp_cooling:RA:6:${laser}`, `weaponquirk:accurate:RA:4:Autocannon/20`]));
+    expect(made.record.mounts.some((m) => m.quirks)).toBe(false);
+    expect(made.notes).toContain(`A weapon quirk (imp_cooling) names ${laser} in RA slot 6, where the file has no such weapon; it is left out.`);
+    expect(made.notes).toContain("A weapon quirk (accurate) names Autocannon/20 in RA slot 4, where the file has no such weapon; it is left out.");
+  });
+
+  it("names a split weapon by the part whose firing arc it uses, as MegaMek does", () => {
+    const record = read(file([])).record;
+    const mount = record.mounts.find((m) => m.equipmentId === "medium-laser-is");
+    if (!mount) throw new Error("no laser");
+    mount.quirks = ["accurate"];
+    mount.split = { location: "RT", slot: 3, slots: 1 };
+    expect(toMtf(record, catalog).text).toMatch(/^weaponquirk:accurate:RT:3:/m);
+  });
+
+  it("writes no line for a quirk MegaMek has no code for, and warns", () => {
+    const record = read(file([])).record;
+    record.quirks = [{ id: "slow_traverse" }];
+    const { text, warnings } = toMtf(record, catalog);
+    expect(text).not.toContain("slow_traverse");
+    expect(warnings).toContain("Slow Traverse has no MegaMek code, so it is not in the file.");
+  });
+});

@@ -2,6 +2,7 @@
 // A 'Mech is plain data; there is no class. None of these functions throws on a record they do not understand: a key
 // that is not in a chassis table, a configuration with no fixed layout or a mount the catalog does not know gives
 // the best answer available, with null (or supported: false) where it cannot know.
+import type { UnitQuirk } from "../data/quirks";
 import {
   ARMOR,
   COCKPITS,
@@ -79,6 +80,8 @@ export interface Mount {
   /** A special munition's bin (a row with `feeds`): the standard ammunition row it is loaded as, whose shots a ton it carries (Total Warfare
    * p. 140), where a file names the launcher ("IS Ammo LRM-15 Artemis-capable" is loaded as LRM 15 ammunition). Absent: the unit's launchers say. */
   loadedAs?: string;
+  /** Design quirks of this weapon, by code (data/quirks.ts), so they move, copy and go with it. Absent: none. */
+  quirks?: string[];
   /** The item fires to the rear. Only torso, leg and head mounts may (TechManual p.57; see `canFireRear`); the Battle Value rules, the sheet and both importers read it. */
   rear?: true;
   /** Set only on a resolved OmniMech configuration (rules/omni.ts): the mount is a pod item, not fixed equipment of the base. */
@@ -215,6 +218,8 @@ export interface MechRecord {
    * engine and the cockpit (p. 62). Absent: none. Only an edition that lists them reads it; a very light or low-tech 'Mech is known by its tonnage and its engine. */
   levelThree?: { utility?: boolean; armless?: boolean; limits?: boolean; fractional?: boolean; armored?: { engine?: boolean; cockpit?: boolean } };
   mounts: Mount[];
+  /** Design quirks of the whole unit (data/quirks.ts). A code this version does not know is kept. Absent: none. */
+  quirks?: UnitQuirk[];
   notes: { overview?: string; capabilities?: string; deployment?: string; variants?: string; notables?: string };
   /** Mordel's picture of the unit, as imported. */
   imageUrl?: string;
@@ -224,7 +229,7 @@ export interface MechRecord {
 }
 
 /** What an importer or a book's data produced, kept so that "changed since" compares with it and not with a newer importer. */
-export type SourceBaseline = Pick<MechRecord, "name" | "notes" | "tons" | "year" | "techBase" | "configuration" | "chassis" | "armor" | "arms" | "patchwork" | "mounts">;
+export type SourceBaseline = Pick<MechRecord, "name" | "notes" | "tons" | "year" | "techBase" | "configuration" | "chassis" | "armor" | "arms" | "patchwork" | "mounts" | "quirks">;
 
 /** A design imported from mordel.net. */
 export interface MordelSource {
