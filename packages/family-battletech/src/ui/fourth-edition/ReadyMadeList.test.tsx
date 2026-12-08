@@ -77,6 +77,40 @@ describe("the box's ready-made 'Mechs", () => {
   });
 });
 
+describe("the Third Edition box's ready-made 'Mechs", () => {
+  const row = () => rulesetOf("third-edition");
+  const designs = () => row().rules?.readyMade ?? [];
+
+  it("lists the fourteen sheets, each OFFICIAL and named with the sheet it is printed on", () => {
+    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={() => undefined} />);
+    const rows = within(view.container).getAllByRole("listitem");
+    expect(rows).toHaveLength(14);
+    for (const item of rows) expect(item.textContent, item.textContent ?? "").toContain("OFFICIAL");
+    // The sheets print no page number: the row names its place in the booklet, and the years are the sheets' Technology Base (ruling 29).
+    expect(rows.some((item) => item.textContent?.includes("LCT-1V Locust, sheet 1"))).toBe(true);
+    const years = [...new Set(designs().map((design) => design.year).filter((year): year is number => year !== undefined))].sort((a, b) => a - b);
+    expect(within(view.container).getAllByRole("heading", { level: 4 }).map((heading) => Number(heading.textContent))).toEqual(years);
+  });
+
+  it("takes one as a design of this edition, marked OFFICIAL on the sheet that prints it", async () => {
+    const user = userEvent.setup();
+    const add = vi.fn<(made: ReadyMadeUnit) => void>();
+    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={add} />);
+    await user.click(within(view.container).getByRole("button", { name: "Add LCT-1V Locust" }));
+    const made = add.mock.calls[0]?.[0] as MechRecord | undefined;
+    expect([made?.editionId, made?.name.model, made?.tons, made?.official?.book, made?.official?.page]).toEqual([
+      "third-edition",
+      "LCT-1V",
+      20,
+      "BattleTech, Third Edition, record sheet",
+      1,
+    ]);
+    // The printed year is the sheet's, not the design's date (ruling 29).
+    expect(made?.year).toBeNull();
+    expect(designs().map((design) => design.id)).not.toContain(made?.id);
+  });
+});
+
 describe("the Rules of Warfare's ready-made units", () => {
   const row = () => rulesetOf("rules-of-warfare");
   it("lists the nineteen designs of its two books under each book's name", () => {
