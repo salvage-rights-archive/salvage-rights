@@ -105,6 +105,8 @@ describe("the Rules of Warfare edition", () => {
       ["vehicle", true],
       ["infantry", true],
       ["battlearmor", true],
+      // Its own one-page fighter system (p. 70), a family no other book of ours builds (task 9).
+      ["fighter", true],
     ]);
   });
 
@@ -189,7 +191,9 @@ describe("the Rules of Warfare edition", () => {
       expect([editionId, apocryphalAt("weight:5", editionId, "licensed-noncanon")]).toEqual([editionId, undefined]);
     }
     // Nothing of this book becomes apocryphal anywhere it is only missing: it prints a part of what the 1998 book prints, and no item of its own.
-    for (const [key, entry] of apocryphalIn("master-rules-1998")) expect([key, entry.from]).not.toEqual([key, EDITION]);
+    // The one thing it has that the 1998 book drops is its own fighter system, a unit type (p. 70, task 9).
+    for (const [key, entry] of apocryphalIn("master-rules-1998")) if (key !== "unitType:fighter") expect([key, entry.from]).not.toEqual([key, EDITION]);
+    expect(apocryphalAt("unitType:fighter", "master-rules-1998", "licensed-noncanon")).toMatchObject({ from: EDITION, listed: { level: "licensed-noncanon", book: BOOK, page: 70 } });
     // The Fourth Edition (1996), the next newer book, never put this book's parts in its box, so it borrows them at Licensed non-canon (4th design s.7).
     expect(apocryphalAt("engine:xl", "fourth-edition", "licensed-noncanon")).toMatchObject({ from: EDITION, listed: { level: "licensed-noncanon", book: BOOK, page: 122 } });
     expect(mechWeights(ruleset()).has("weight:5")).toBe(false);
