@@ -80,9 +80,15 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
   if (type.id === "omnimech" && record.techBase === "inner-sphere" && omniBases !== undefined && !omniBases.includes("inner-sphere")) {
     add("Inner Sphere OmniMech", `Only a Clan 'Mech can be built as an OmniMech (${name}, p. ${String(target.rules?.omni?.techBasePage ?? target.rules?.omni?.page ?? 0)}).`);
   }
-  // A book that prints a Combat Value on its sheet and no Battle Value does not carry one (the Rules of Warfare, design s.5).
-  if (target.rules?.balance?.kind === "combat-value" && bvLabel(record.editionId, type.id) !== undefined) {
-    add("Battle Value", `The copy is not valued; ${name} prints a Combat Value on its sheet and no method for it.`);
+  // A book that prints no Battle Value of any kind does not carry one: a Combat Value line on its sheet with no method (the Rules of Warfare), or
+  // nothing at all where it balances nothing (the Fourth and Third Editions, design s.8).
+  if (bvLabel(targetEditionId, type.id) === undefined && bvLabel(record.editionId, type.id) !== undefined) {
+    add(
+      "Battle Value",
+      target.rules?.balance?.kind === "combat-value"
+        ? `The copy is not valued; ${name} prints a Combat Value on its sheet and no method for it.`
+        : `The copy is not valued; ${name} prints no Battle Value.`,
+    );
   }
   // The weight: the target's book may stop short of this one's heaviest 'Mechs (the superheavy band has no place in a book with its own rules).
   const limits = type.tonnage;

@@ -5,7 +5,7 @@
 // (edition-3rd-1992-audit.md sections 3, 5, 7 and 9).
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
-import { ENGINE_MAKERS } from "./sheet";
+import { ENGINE_MAKERS, HEAT_EFFECTS } from "./sheet";
 
 /** The seventeen rows of the Inner Sphere Weapons Table, p. 44 (audit s. 5). Every figure equals the 1998 catalog row's. */
 const ROWS = [
@@ -102,6 +102,9 @@ export const THIRD_EDITION: EditionDiff = {
     underweight: { level: "note", page: 42 },
     // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun (p. 43).
     minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 43 },
+    // The heat scale runs 0 to 30 and the book prints no box above it (its p. 4 sheet, the effects of pp. 20-22), so the sheet draws none. Its
+    // thresholds are the scale's own, equal to every edition's table (audit s. 8), so the effects are not repeated here.
+    heat: { cite: { book: "BattleTech (Third Edition)", page: 20 }, top: 30, overflow: false, rows: HEAT_EFFECTS.rows },
     // The book lists no item a unit may carry only one of: ECM, TAG and the targeting computer are all absent (audit s. 5).
     onePerUnit: [],
     // Only the AC/20 may split between two locations (p. 43), whatever the catalog marks: no Arrow IV, Gauss rifle or artillery does.
@@ -119,11 +122,9 @@ export const THIRD_EDITION: EditionDiff = {
     // beside ours (rule 28).
     costBorrowed: { edition: "master-rules-1998", note: "BattleTech (Third Edition) prints no cost table; priced by the Master Rules (FASA 1707) tables." },
   },
-  // The base's material this box does not have: the Compendium's heat scale (its own pages arrive with the sheet), its balance method and
-  // its Combat Value, its second book, its vehicles, fixed infantry, OmniMechs, fighter, ready-made units, cost tables, check pages and
-  // type pages. Each slice adds back what it reads.
+  // The base's material this box does not have: its balance method and its Combat Value, its second book, its vehicles, fixed infantry,
+  // OmniMechs, fighter, ready-made units, cost tables, check pages and type pages. Each slice adds back what it reads.
   drop: [
-    "heat",
     "balance",
     "munitionFills",
     "artemis",
