@@ -147,7 +147,12 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
       <text x={x + rect.w - 24} y={y + 322 - up} fontSize={MIN_SIZE} textAnchor="end" fill={INK}>
         (hexes)
       </text>
-      <Inventory x={x} top={y + 372 - up} bottom={ammoTop - 22} lines={facts.inventory} />
+      <Inventory x={x} top={y + 372 - up} bottom={ammoTop - 22 - (facts.heatKey === undefined ? 0 : 24)} lines={facts.inventory} />
+      {facts.heatKey !== undefined && (
+        <text x={x + 24} y={ammoTop - 28} fontSize={MIN_SIZE} fontStyle="italic" fill={INK}>
+          {facts.heatKey}
+        </text>
+      )}
       {ammo.map((line, index) => (
         <text key={index} x={x + 24} y={ammoTop + index * 26} fontSize={22} fill={INK}>
           {line}

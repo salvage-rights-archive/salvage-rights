@@ -28,6 +28,7 @@ export default function SheetText({ facts, record, marks = [], heading = "The re
     [facts.bvLabel, `${facts.battleValue}${facts.battleValueDerived === undefined ? "" : ` (derived: ${facts.battleValueDerived})`} (${facts.battleValueFrom})`],
     ...(facts.battleValueBeside === undefined ? [] : [["Battle Value, older edition", facts.battleValueBeside] as [string, string]]),
     ...(facts.battleValueNote === undefined ? [] : [["Battle Value note", facts.battleValueNote.full] as [string, string]]),
+    ...(facts.quirks === undefined ? [] : [["Quirks", facts.quirks.line] as [string, string]]),
     ...marks,
   ];
   const slots = facts.layout.supported ? facts.layout.locations : [];
@@ -75,6 +76,7 @@ export default function SheetText({ facts, record, marks = [], heading = "The re
           ))}
         </tbody>
       </table>
+      {facts.heatKey !== undefined && <p>{facts.heatKey}</p>}
       {facts.ammo && <p>{`Ammo: ${facts.ammo}`}</p>}
       <h3>Armor points</h3>
       <ul>

@@ -10,7 +10,9 @@ import type { OmniChassis } from "../rules/omni";
 import { baseOf, gameBase, gameOfPath, RULESETS, rulesetOf } from "../data/rulesets";
 import RecordBoundary from "./RecordBoundary";
 import RecordSheet from "./sheet/RecordSheet";
-import { sheetTitle } from "./sheet/facts";
+import { printHint, QuirksInPlayBox } from "./sheet/QuirkPage";
+import { useQuirksInPlay } from "./sheet/quirks";
+import { mechSheetQuirks, sheetTitle } from "./sheet/facts";
 import { STORAGE_READ_FAILED, openFamilyStorage } from "./storage";
 import { useGothicTheme } from "./gothic/theme";
 
@@ -93,6 +95,8 @@ function Sheet({ record, catalog, chassis }: { record: MechRecord; catalog: Cata
   const gothic = rulesetOf(record.editionId).game === "gothic";
   useGothicTheme(gothic);
   const [dazzle, setDazzle] = useState(false);
+  const [inPlay, setInPlay] = useQuirksInPlay();
+  const quirked = mechSheetQuirks(record, catalog) !== undefined;
   const errors = useMemo(() => runChecks(record, catalog).filter((f) => f.level === "error").length, [record, catalog]);
   return (
     <div className="sr-page bt-sheetpage">
@@ -115,7 +119,8 @@ function Sheet({ record, catalog, chassis }: { record: MechRecord; catalog: Cata
             Print
           </button>
         </div>
-        <p className="bt-hint">Prints on one page, Letter or A4. In the print dialog, turn off headers and footers.</p>
+        <p className="bt-hint">{printHint(quirked && inPlay)}</p>
+        {quirked && <QuirksInPlayBox on={inPlay} onChange={setInPlay} />}
         {chassis && (
           <nav aria-label="Configurations" className="bt-actions">
             {[...chassis.configurations.map((c) => ({ id: c.id, label: configurationTitle(c) })), { id: BASE, label: "Base" }].map((c) => (
@@ -144,7 +149,7 @@ function Sheet({ record, catalog, chassis }: { record: MechRecord; catalog: Cata
         )}
         {errors > 0 && <p role="status">{`This 'Mech has ${String(errors)} rules ${errors === 1 ? "error" : "errors"}. The sheet shows it as saved.`}</p>}
       </div>
-      <RecordSheet record={record} catalog={catalog} dazzle={gothic && dazzle} />
+      <RecordSheet record={record} catalog={catalog} dazzle={gothic && dazzle} quirksInPlay={quirked && inPlay} />
     </div>
   );
 }

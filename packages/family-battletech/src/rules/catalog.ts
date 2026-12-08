@@ -468,8 +468,8 @@ function locationRank(record: MechRecord, location: LocationCode | null): number
  * by name; unplaced mounts come last with location "—". Mounts of other kinds appear only when their row has a range
  * or a damage. A figure the row lacks, and every figure of an unmatched mount, prints as an em dash; a range band of 0
  * (the book's dash) also prints as one. */
-export function inventoryLines(record: MechRecord, catalog: Catalog): InventoryLine[] {
-  const groups = new Map<string, { qty: number; name: string; location: LocationCode | null; second?: LocationCode; rear: boolean; row: EquipmentRow | undefined }>();
+export function inventoryLines(record: MechRecord, catalog: Catalog, heatOf?: (mount: MechRecord["mounts"][number], printed: string) => string): InventoryLine[] {
+  const groups = new Map<string, { qty: number; name: string; location: LocationCode | null; second?: LocationCode; rear: boolean; row: EquipmentRow | undefined; heat: string }>();
   for (const mount of record.mounts) {
     if (mount.part) continue;
     const row = mount.equipmentId === null ? undefined : catalog.rowFor(mount.equipmentId, record.editionId);
@@ -481,14 +481,19 @@ export function inventoryLines(record: MechRecord, catalog: Catalog): InventoryL
     const split = splitOf(mount)?.location;
     const pair = split === undefined || split === mount.location ? undefined : [mount.location, split].sort((a, b) => locationRank(record, a) - locationRank(record, b));
     const [location, second] = pair ? [pair[0] ?? null, pair[1] ?? undefined] : [mount.location, undefined];
-    const key = `${location ?? "-"}${second ? `/${second}` : ""}${rear ? "(R)" : ""}|${mount.equipmentId ?? `?${mount.name}`}`;
+    // A physical weapon that makes no heat (a hatchet, a sword) prints a dash, as the published sheets do; a gun's 0 stays 0.
+    const physical = row !== undefined && Object.hasOwn(PHYSICAL_BV.rows, row.id);
+    const printed = row?.heatRoll !== undefined ? row.heatRoll : row?.heat === undefined || (physical && row.heat === 0) ? DASH : String(row.heat);
+    // `heatOf` is the sheet's own change to one weapon's figure; weapons whose figures then differ are lines of their own.
+    const heat = heatOf?.(mount, printed) ?? printed;
+    const key = `${location ?? "-"}${second ? `/${second}` : ""}${rear ? "(R)" : ""}|${mount.equipmentId ?? `?${mount.name}`}|${heat}`;
     const group = groups.get(key);
     if (group) group.qty += 1;
-    else groups.set(key, { qty: 1, name: row?.name ?? mount.name, location, ...(second ? { second } : {}), rear, row });
+    else groups.set(key, { qty: 1, name: row?.name ?? mount.name, location, ...(second ? { second } : {}), rear, row, heat });
   }
   return [...groups.values()]
     .sort((a, b) => locationRank(record, a.location) - locationRank(record, b.location) || Number(a.rear) - Number(b.rear) || a.name.localeCompare(b.name))
-    .flatMap(({ qty, name, location: inner, second, rear, row }): InventoryLine[] => {
+    .flatMap(({ qty, name, location: inner, second, rear, row, heat }): InventoryLine[] => {
       const where = inner !== null && second ? `${inner}/${second}` : inner;
       const location = where !== null && rear ? `${where}(R)` : where;
       const bands = (range: EquipmentRow["range"]) => ({
@@ -502,9 +507,6 @@ export function inventoryLines(record: MechRecord, catalog: Catalog): InventoryL
         return physical === undefined || physical === "talons" ? (r?.damage ?? DASH) : String(typeof physical === "number" ? physical : physicalDamage(physical, record.tons));
       };
       const modes = row?.modes;
-      // A physical weapon that makes no heat (a hatchet, a sword) prints a dash, as the published sheets do; a gun's 0 stays 0.
-      const physical = row !== undefined && Object.hasOwn(PHYSICAL_BV.rows, row.id);
-      const heat = row?.heatRoll !== undefined ? row.heatRoll : row?.heat === undefined || (physical && row.heat === 0) ? DASH : String(row.heat);
       // A multi-mode launcher prints its name and heat, then one line per mode with that mode's damage and ranges.
       const first: InventoryLine = modes
         ? { qty, name, location: location ?? DASH, heat, damage: "", min: "", short: "", medium: "", long: "" }

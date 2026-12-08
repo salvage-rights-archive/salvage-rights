@@ -1248,6 +1248,51 @@ a.bt-button {
 // shell.scss) takes away its header, navigation, footer and page padding.
 // A named page for the record sheet pages (Classic, AeroTech and Gothic), so the margin stays theirs and no other game's print rule
 // changes it.
+// The page of quirk effects that "Quirks in play" adds after a sheet: paper, as the sheet is.
+.bt-quirkpage {
+  margin-top: 1rem;
+  padding: 1.5rem;
+  background: #fff;
+  color: #000;
+  border: 1px solid #000;
+
+  h2,
+  h3,
+  p {
+    color: #000;
+  }
+
+  h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.25rem;
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  p {
+    margin: 0.15rem 0;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin-bottom: 0.6rem;
+    break-inside: avoid;
+  }
+
+  &__source {
+    font-size: 0.8rem;
+    font-style: italic;
+  }
+}
+
 @page bt-sheet {
   margin: 0.35in;
 }
@@ -1260,6 +1305,13 @@ a.bt-button {
   .bt-sheetpage__bar,
   .bt-sheet-text {
     display: none;
+  }
+
+  .bt-quirkpage {
+    break-before: page;
+    border: 0;
+    margin: 0;
+    padding: 0;
   }
 
   .bt-sheet {
