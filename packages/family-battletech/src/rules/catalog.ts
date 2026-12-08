@@ -228,6 +228,10 @@ export function expand(groups: EquipmentGroup[]): EquipmentRow[] {
   return rows;
 }
 
+/** Whether an item draws on a unit's power as a heavy energy weapon does, wanting power amplifiers from an engine that is not fusion or fission (and, on a unit with no heat
+ * scale, heat sinks): the energy weapons, save the vehicle flamer, which fires as one in play and needs neither (TechManual p. 218). */
+export const needsEnergy = (row: EquipmentRow): boolean => !/^vehicle-flamer-(is|clan)$/.test(row.id) && (row.heavyEnergy === true || (row.kind === "weapon" && groupOf(row).id === "energy"));
+
 export interface Catalog {
   all(): EquipmentRow[];
   byId(id: string): EquipmentRow | undefined;
@@ -375,7 +379,7 @@ export function createCatalog(given: EquipmentRow[], overlays: Overlays = {}, ch
     const capacity = !superheavyOf(record) ? undefined : row.kind === "heat-sink" ? (SUPERHEAVY.heatSinksPerCell[heatSinkTypeOf(row)] ?? 1) : row.kind === "ammunition" ? SUPERHEAVY.ammoPerCell : undefined;
     const pack = capacity !== undefined && capacity > 1 ? { pack: { key: row.kind === "ammunition" ? ammoFamily(row.id) : row.id, capacity } } : {};
     // An energy weapon is what an IndustrialMech's power amplifiers are a share of (the picker's Energy weapons group).
-    return row.heavyEnergy || (row.kind === "weapon" && groupOf(row).id === "energy") ? ({ tons, slots, energy: true, ...pack } satisfies MountFacts) : ({ tons, slots, ...pack } satisfies MountFacts);
+    return needsEnergy(row) ? ({ tons, slots, energy: true, ...pack } satisfies MountFacts) : ({ tons, slots, ...pack } satisfies MountFacts);
   };
 
   const catalog: Catalog = {
