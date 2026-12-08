@@ -1,11 +1,12 @@
 import { beforeAll, describe, expect, it } from "vitest";
+import { APOCRYPHAL } from "../data/quirks-apocryphal";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 import { runChecks } from "./checks";
 import { bipedRecord } from "./fixtures";
 import type { MechRecord, Mount } from "./mech";
 import { quirkRow } from "./quirks";
-import { markVehicleOfficial, vehicleOfficialState } from "./vehicle/checks";
+import { checkVehicle, markVehicleOfficial, vehicleOfficialState } from "./vehicle/checks";
 import { hephaestusPrime } from "./vehicle/fixtures";
 
 let catalog: Catalog;
@@ -42,5 +43,21 @@ describe("found in the review of the quirk work", () => {
     const rebuilt = quirkRow("apo_rebuilt_cockpit", "unit");
     expect(rebuilt?.apocryphal?.designs?.map((d) => d.chassis)).toEqual(["Assassin"]);
     expect(rebuilt?.effect).toMatch(/ejection/);
+  });
+
+  // The owner's ruling where the magazine's table and its article differ.
+  it("gives the Tek Tru-Trak -2 and no second figure", () => {
+    const effect = quirkRow("apo_tts_tek_tru_trak", "unit")?.effect;
+    expect(effect).toMatch(/^-2 to hit/);
+    expect(effect).not.toContain("-1");
+  });
+
+  // The owner's ruling: a targeting system is equipment, whatever unit carries it. A design trait stays the design's.
+  it("lets any kind of unit take a magazine targeting system, and only a 'Mech a design trait", () => {
+    for (const row of APOCRYPHAL) expect(row.units, row.id).toEqual(row.apocryphal?.equipment ? ["mech", "industrialmech", "vehicle"] : ["mech"]);
+    const tank = hephaestusPrime();
+    tank.rulesLevel = "licensed-noncanon";
+    tank.quirks = [{ id: "apo_tts_sloane_220" }];
+    expect(checkVehicle(tank, catalog).filter((f) => f.check === "quirks" && f.level === "warning")).toEqual([]);
   });
 });
