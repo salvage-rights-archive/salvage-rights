@@ -95,9 +95,6 @@ const BY_KEY: Readonly<Record<string, number>> = {
   ...Object.fromEntries(PARTS_IN_EDITION["rules-of-warfare"] ?? []),
 };
 
-/** The book's own page for each finding (design 2.5): tonnage and the engine pp. 99-100, the structure table p. 100, the jump jets and heat
- * sinks p. 101, the critical-slot step, the split list and armor allocation p. 102, the engine table p. 103, MASC p. 119, TAG p. 120, TSM
- * pp. 121-122 and the munitions pp. 113-114. A rule the book does not print has no page here, so its findings keep no cite. */
 /** The book's own page for each vehicle finding (the vehicle steps, pp. 107-109; audit A s.4, audit B s.6): the table and the type p. 108, the weight
  * and engine steps p. 107, the items, armor, sinks, turret and minimum ammunition p. 109, the XL engine table p. 122 and Artemis p. 113. No OmniVehicle
  * page: the book has none. */
@@ -230,6 +227,9 @@ const CHECK_PAGES = {
   artemis: 113,
   myomer: 119,
   "one-per-unit": 120,
+  // The firing arcs (Combat, p. 33): the forward torso, legs and head fire forward, an arm fires into its own side arc, and the rear torso,
+  // the rear of the legs and the head fire into the rear arc, so an arm weapon cannot be mounted to fire rearward.
+  "placement-rear": 33,
   // The OmniMech rules (pp. 106-107): what a pod may not hold, the arm actuators an arm weapon costs, the pod space and a pod's jump jets.
   "omni-pod-forbidden": 107,
   "omni-arm-actuators": 107,
@@ -346,8 +346,6 @@ export const RULES_OF_WARFARE: EditionDiff = {
     heat: HEAT,
     // The book says the total "may not exceed" the tonnage and nothing of falling short (p. 100, rulings 30 and 32).
     underweight: { level: "note", page: 100 },
-    // The book has no rear-mounting or firing-arc rule: an arm mount fires forward here, and no finding is made (audit B s.6).
-    rulesOff: ["placement-rear"],
     // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun, none for a one-shot launcher (p. 101).
     minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 101 },
     // The one special round the book prints: the Clan Arrow IV's FASCAM round (p. 113, audit B D5). Every other special round of the
