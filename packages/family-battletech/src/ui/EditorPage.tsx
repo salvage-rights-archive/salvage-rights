@@ -1,6 +1,9 @@
 // The 'Mech editor: one saved record, edited in place, with the rules check beside it. The page holds the record's history
 // (for Undo and Redo), derives everything else from the current record, and hands each panel what it shows and an
 // `onEdit(change)` callback. Every edit goes through `editRecord`.
+import { mechQuirkSubject, quirkTotals, quirkWeapons } from "../rules/quirk-checks";
+import { defineQuirk } from "../rules/quirks";
+import QuirksPanel from "./editor/QuirksPanel";
 import { editionName } from "../data/editions";
 import { asksLevels, baseOf, gameBase, gameOfPath, listsOpen, namesEras, RULESETS, rulesetOf } from "../data/rulesets";
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
@@ -387,7 +390,7 @@ const safeLayout = (record: MechRecord, catalog: Catalog): Layout => {
 
 /** The ids a finding may name a field by: the identity and chassis fields, and the armor fields drawn. */
 function fieldTargets(armorLocations: string[]): Set<string> {
-  const paths = ["name", "unitType", "frankenmech", "rulesLevel", "tons", "year", "era", "techBase", "configuration", ...CHASSIS_FIELDS.filter((f) => f.kind === "select").map((f) => f.path), ...armorLocations.map((l) => `armor.${l}`)];
+  const paths = ["quirks", "name", "unitType", "frankenmech", "rulesLevel", "tons", "year", "era", "techBase", "configuration", ...CHASSIS_FIELDS.filter((f) => f.kind === "select").map((f) => f.path), ...armorLocations.map((l) => `armor.${l}`)];
   return new Set(paths);
 }
 
@@ -671,6 +674,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
 
   const armorLocations = layout.supported ? layout.locations : Object.keys(record.armor);
   const fields = fieldTargets(armorLocations);
+  const quirkSubject = mechQuirkSubject(record, catalog);
   const targetOf = (where: Finding["where"]) => targetFor(where, record, fields);
   // Choosing a finding first ends move mode (the mounts' own elements are not on the page then), then moves focus.
   const focusTarget = (id: string) => {
@@ -1157,6 +1161,33 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
           </section>
 
           {!gothic && <OfficialPanel key={record.id} record={record} onEdit={edit} />}
+
+          <QuirksPanel
+            unit={quirkSubject.unit}
+            editionId={record.editionId}
+            quirks={record.quirks ?? []}
+            weapons={quirkWeapons(quirkSubject, (code) => locationName(code as LocationCode), fixedHere ? new Set(record.omni?.baseMountIds) : undefined)}
+            totals={quirkTotals(quirkSubject)}
+            custom={record.customQuirks}
+            rulesLevel={record.rulesLevel}
+            name={record.name}
+            onUnit={(next, define) => {
+              edit((d) => {
+                defineQuirk(d, define);
+                if (next.length === 0) delete d.quirks;
+                else d.quirks = next;
+              }, "quirks");
+            }}
+            onWeapon={(mountId, next, define) => {
+              edit((d) => {
+                defineQuirk(d, define);
+                const mount = d.mounts.find((m) => m.id === mountId);
+                if (!mount) return;
+                if (next.length === 0) delete mount.quirks;
+                else mount.quirks = next;
+              });
+            }}
+          />
 
           <section className="bt-panel">
             <details className="bt-notes">
