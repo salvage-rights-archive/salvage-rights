@@ -394,11 +394,11 @@ const timeCheck: VehicleCheck = {
 };
 
 const OFFICIAL_ID = "official";
-/** The design as the OFFICIAL mark sees it: everything but the name, the notes, the picture, the mark and the rules level. */
+/** The design as the OFFICIAL mark sees it: everything but the name, the notes, the picture, the mark, the rules level and the design quirks. */
 export function vehicleDesignKey(record: VehicleRecord): string {
   const design: Record<string, unknown> = { ...record };
-  for (const key of ["name", "notes", "picture", "official", "rulesLevel", "id"]) delete design[key];
-  design.mounts = record.mounts.map((m) => canon({ ...m, id: undefined })).sort();
+  for (const key of ["name", "notes", "picture", "official", "rulesLevel", "id", "quirks", "customQuirks"]) delete design[key];
+  design.mounts = record.mounts.map((m) => canon({ ...m, id: undefined, quirks: undefined })).sort();
   return canon(design);
 }
 /** Marks a vehicle OFFICIAL in the named book, keeping the design as it is now. Does nothing without a book. */

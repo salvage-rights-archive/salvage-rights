@@ -122,6 +122,8 @@ export default function SlotsPanel({
       target.name = row.name;
       target.techBase = row.techBase;
       delete target.slots;
+      // A quirk is the replaced weapon's own, not its place's.
+      delete target.quirks;
     });
   };
 
