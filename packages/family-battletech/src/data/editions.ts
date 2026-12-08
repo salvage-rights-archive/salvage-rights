@@ -5,6 +5,7 @@ import type { EditionDiff } from "./edition-diff";
 import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
 import { RULES_OF_WARFARE as RULES_OF_WARFARE_DIFF } from "./rules-of-warfare";
+import { THIRD_EDITION as THIRD_EDITION_DIFF } from "./third-edition";
 import type { GameId } from "./rulesets";
 
 export interface Edition {
@@ -124,12 +125,15 @@ const MASTER_RULES_REVISED_EDITION: Edition = {
 const MASTER_RULES_1998_EDITION = deriveEdition(MASTER_RULES_REVISED_EDITION, MASTER_RULES_1998_DIFF);
 // Newest first: the 1998 book, the Fourth Edition (1996) and the Compendium (1995). The Rules of Warfare builds the BattleMech alone so far, so its
 // other unit types wait for their slices (plan rules-of-warfare).
+// The picker names the Compendium by its short title (owner ruling 37); a finding still cites the book's full title.
+const RULES_OF_WARFARE_EDITION: Edition = { ...deriveEdition(MASTER_RULES_1998_EDITION, RULES_OF_WARFARE_DIFF), name: "Rules of Warfare (1995)" };
 export const LEGACY_EDITIONS: Edition[] = [
   MASTER_RULES_REVISED_EDITION,
   MASTER_RULES_1998_EDITION,
   deriveEdition(MASTER_RULES_1998_EDITION, FOURTH_EDITION_DIFF),
-  // The picker names the Compendium by its short title (owner ruling 37); a finding still cites the book's full title.
-  { ...deriveEdition(MASTER_RULES_1998_EDITION, RULES_OF_WARFARE_DIFF), name: "Rules of Warfare (1995)" },
+  RULES_OF_WARFARE_EDITION,
+  // BattleTech, Third Edition (1992): the Compendium's next older neighbour, one book for play and construction (plan third-edition).
+  deriveEdition(RULES_OF_WARFARE_EDITION, THIRD_EDITION_DIFF),
 ];
 /** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready, the newest rules first and then
  * down by the publication of their books (the `BOOKS` dates, so the picker's order follows the books and not the order of the list here).
@@ -294,6 +298,8 @@ export const BOOKS: Record<string, BookDates> = {
   "BattleTech Master Rules": { printing: "FASA 1707", printed: "1998-01", approx: true, errata: "FASA printings, 1 October 2000", errataDated: "2000-10-01" },
   // The Fourth Edition prints FASA 1604 and its copyright year 1996, with no month.
   "BattleTech (Fourth Edition)": { printing: "FASA 1604, 1996", printed: "1996-01", approx: true },
+  // The Third Edition prints only its copyright year (1992) on its title page; the month is a placeholder.
+  "BattleTech (Third Edition)": { printing: "FASA 1604, 1992", printed: "1992-01", approx: true },
   // The Compendium's third printing is dated September 1995 on its credits page; CityTech, Second Edition prints only its year, so its date
   // is the library copy's (1994-01) and the Compendium is the newer of the two books.
   "BattleTech Compendium: The Rules of Warfare": { printing: "FASA 1691, third printing September 1995", printed: "1995-09" },
@@ -336,6 +342,7 @@ const PUBLISHERS: Record<string, string> = {
   "Alpha Strike Companion": "Catalyst Game Labs",
   "BattleTech Master Rules, Revised Edition": "FanPro",
   "BattleTech Master Rules": "FASA",
+  "BattleTech (Third Edition)": "FASA",
   AeroTech: "FASA",
   BattleSpace: "FASA",
   "AeroTech 2": "FASA",
