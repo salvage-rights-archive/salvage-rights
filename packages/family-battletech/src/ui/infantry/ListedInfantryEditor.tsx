@@ -112,7 +112,7 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
               <li>{platoonName(entry)}</li>
               <li>{`${String(troopers)} troopers (${record.techBase === "clan" ? "Clan" : "Inner Sphere"} platoon, ${here(`platoon:${entry.id}`)})`}</li>
               <li>{`Movement ${platoonMoveText(entry)} (${here(`platoon:${entry.id}`)})`}</li>
-              <li>{`Damage ${String(platoonDamage(units, entry, troopers ?? 0))} at full strength (${page(units.platoons.tablesPage)})`}</li>
+              <li>{`Damage ${String(platoonDamage(units, entry, troopers ?? 0))} at full strength (${page(units.platoons.damagePage ?? units.platoons.tablesPage)})`}</li>
               {entry.weapon === "lrm" && three !== undefined && (
                 <li>{`Range modifiers by hex, 0 to ${String(three.lrmRange.length - 1)}: ${three.lrmRange.map((n) => (n > 0 ? `+${String(n)}` : String(n))).join(", ")} (${here(`platoon:${entry.id}`)})`}</li>
               )}

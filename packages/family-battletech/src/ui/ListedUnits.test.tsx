@@ -290,7 +290,7 @@ describe("copy to another edition", () => {
     await saveInfantry(platoonUnit("jump-laser", { techBase: "clan" }));
     openInfantry("i1");
     const dialog = await openCopy(user);
-    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules (1998)"]);
+    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules (1998)", "Rules of Warfare (1995)"]);
     expect(within(dialog).getByText(/^Portable laser/)).toBeTruthy();
     expect(within(dialog).getByText(/25 troopers/)).toBeTruthy();
     // This copy leaves things off, so the dialog does not promise to keep every part and item.
