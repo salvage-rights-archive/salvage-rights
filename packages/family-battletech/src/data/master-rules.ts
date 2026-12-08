@@ -214,8 +214,8 @@ export interface EditionRules {
   /** Special munitions that name no launcher family (`feeds` does that for the missile rounds): the weapons each may stand in for, by catalog id stem, and the page. The check counts
    * a weapon's own standard bins first, then shares these out, a ton to one kind of weapon at most. */
   munitionFills: { ammo: string[]; fills: string[]; page: number }[];
-  /** Artemis IV links launchers by class, and a head Artemis may serve a center torso launcher (p. 131). */
-  artemis: { perClass: true; headServesCenterTorso: true; page: number };
+  /** Artemis IV links launchers by class, and where the book allows it a head Artemis may serve a center torso launcher (p. 131). */
+  artemis: { perClass: true; headServesCenterTorso: boolean; page: number };
   /** A hatchet or sword needs the hand actuator only, and the page each is on (pp. 138, 147). */
   bladeNeeds: "hand";
   bladePages: Record<string, number>;
@@ -238,6 +238,8 @@ export interface EditionRules {
   /** The only items the book lets split between two locations, by catalog id stem, where it allows fewer than the catalog marks
    * (BattleTech, Third Edition p. 43: the AC/20 alone). Absent: every row the catalog marks `splittable`, plus `splitExtra`. */
   splitOnly?: string[];
+  /** A rear mount may sit in an arm too, beside the torso, head and leg (The BattleTech Compendium p. 23); absent: the arm keeps its own arc. */
+  rearArms?: true;
   /** Its cost tables (pp. 149-151): their pages, and the prices that differ from the current ones (data/cost-master-rules.ts). */
   cost: EditionCost;
   /** The edition whose cost tables price this one's units, where its own book prints none: the Fourth Edition prints one price on each of its box's
