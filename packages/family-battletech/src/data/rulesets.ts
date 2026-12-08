@@ -10,6 +10,7 @@ import { CURRENT_EDITION_PRINTS, apocryphalWalk, kindOf } from "./apocryphal";
 import type { Apocryphal, WalkStep } from "./apocryphal";
 import { ALL_EDITIONS, BOOKS, DEFAULT_EDITION, EDITIONS, ERAS, LEGACY_EDITIONS, SUB_ERAS, registerPlayPageMapper } from "./editions";
 import type { Edition, EraRow } from "./editions";
+import { COMPENDIUM_1990 as COMPENDIUM_1990_DIFF } from "./compendium-1990";
 import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
 import { RULES_OF_WARFARE as RULES_OF_WARFARE_DIFF } from "./rules-of-warfare";
@@ -169,6 +170,8 @@ export const FOURTH_EDITION: Ruleset = deriveRuleset(MASTER_RULES_1998, FOURTH_E
 export const RULES_OF_WARFARE: Ruleset = deriveRuleset(MASTER_RULES_1998, RULES_OF_WARFARE_DIFF);
 /** BattleTech, Third Edition (1992): the Rules of Warfare's next older neighbour, declared as its differences (plan third-edition). */
 export const THIRD_EDITION: Ruleset = deriveRuleset(RULES_OF_WARFARE, THIRD_EDITION_DIFF);
+/** The BattleTech Compendium (FASA 1640, 1990): the Third Edition's next older neighbour (plan compendium-1990). */
+export const COMPENDIUM_1990: Ruleset = deriveRuleset(THIRD_EDITION, COMPENDIUM_1990_DIFF);
 
 export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOTHIC };
 /** The editions that answer for themselves, not as their game does. */
@@ -178,6 +181,7 @@ const EDITION_RULESETS: Record<string, Ruleset> = {
   "fourth-edition": FOURTH_EDITION,
   "rules-of-warfare": RULES_OF_WARFARE,
   "third-edition": THIRD_EDITION,
+  "compendium-1990": COMPENDIUM_1990,
 };
 
 /** The edition and each base it is declared against, newest first: `[id]` for an edition with no base, `[]` for none. */

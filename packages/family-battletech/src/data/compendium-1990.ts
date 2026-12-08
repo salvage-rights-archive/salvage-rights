@@ -1,0 +1,155 @@
+// The BattleTech Compendium (FASA 1640, Corrected Second Printing 1990), declared as the differences from the Third Edition (plan
+// compendium-1990, task 1). The book gathers the rules of BattleTech, CityTech and AeroTech in one volume: 'Mechs of 10 to 100 tons in
+// two technology bases, the Clan table and the advanced equipment of its pp. 117-122, and one procedure for play and construction. It
+// prints no Battle Value, no level and no introduction date. Nothing here quotes the book; every page is a printed page read against the
+// page images (edition-compendium-1990-audit.md sections 3, 5, 7 and 9).
+import { PARTS_IN_EDITION } from "./chassis";
+import type { EditionDiff } from "./edition-diff";
+
+const BOOK = "The BattleTech Compendium";
+
+/** Rows of the Inner Sphere Weapons and Equipment Table, p. 116. Every figure equals the 1998 catalog row's (audit s. 5). */
+const IS_ROWS = [
+  // The standard weapons: lasers, PPC, flamer, autocannon, machine gun, missiles.
+  "flamer-is", "large-laser-is", "medium-laser-is", "small-laser-is", "ppc-is",
+  "ac-2-is", "ac-5-is", "ac-10-is", "ac-20-is", "machine-gun-is",
+  "lrm-5-is", "lrm-10-is", "lrm-15-is", "lrm-20-is", "srm-2-is", "srm-4-is", "srm-6-is", "vehicle-flamer-is",
+  // The advanced equipment: extended-range, pulse, Gauss, LB-X, Ultra, Streak, Narc, artillery, probes, C3 and the rest (pp. 116-122).
+  "er-large-laser-is", "er-ppc-is", "large-pulse-laser-is", "medium-pulse-laser-is", "small-pulse-laser-is",
+  "ams-is", "gauss-rifle-is", "lb-10-x-ac-is", "ultra-ac-5-is", "narc-missile-beacon-is", "streak-srm-2-is",
+  "arrow-iv-is", "tag-is", "long-tom-artillery-is", "sniper-artillery-is", "thumper-artillery-is",
+  "artemis-iv-is", "beagle-active-probe-is", "case-is", "c3-computer-master-is", "c3-computer-slave-is",
+  "double-heat-sink-is", "guardian-ecm-suite-is", "masc-is",
+] as const;
+/** Rows of the Clan Weapons and Equipment Table, p. 115: the standard weapons in their Clan form and the Clan advanced equipment. */
+const CLAN_ROWS = [
+  "er-large-laser-clan", "er-medium-laser-clan", "er-small-laser-clan", "flamer-clan", "er-ppc-clan",
+  "large-pulse-laser-clan", "medium-pulse-laser-clan", "small-pulse-laser-clan", "vehicle-flamer-clan",
+  "ams-clan", "gauss-rifle-clan", "lb-2-x-ac-clan", "lb-5-x-ac-clan", "lb-10-x-ac-clan", "lb-20-x-ac-clan",
+  "machine-gun-clan", "ultra-ac-2-clan", "ultra-ac-5-clan", "ultra-ac-10-clan", "ultra-ac-20-clan",
+  "lrm-5-clan", "lrm-10-clan", "lrm-15-clan", "lrm-20-clan", "narc-missile-beacon-clan",
+  "srm-2-clan", "srm-4-clan", "srm-6-clan", "streak-srm-2-clan", "streak-srm-4-clan", "streak-srm-6-clan",
+  "arrow-iv-clan", "tag-clan", "long-tom-artillery-clan", "sniper-artillery-clan", "thumper-artillery-clan",
+  "active-probe-clan", "a-pods-clan", "artemis-iv-clan", "case-clan", "double-heat-sink-clan",
+  "ecm-suite-clan", "masc-clan", "targeting-computer-clan",
+] as const;
+/** The bins the two tables give each weapon with an Ammo Per Ton figure (pp. 115-116). */
+const IS_AMMO = [
+  "ammo-ac-2-is", "ammo-ac-5-is", "ammo-ac-10-is", "ammo-ac-20-is",
+  "ammo-machine-gun-is", "ammo-machine-gun-half-is",
+  "ammo-lrm-5-is", "ammo-lrm-10-is", "ammo-lrm-15-is", "ammo-lrm-20-is",
+  "ammo-srm-2-is", "ammo-srm-4-is", "ammo-srm-6-is", "ammo-vehicle-flamer-is",
+  "ammo-ams-is", "ammo-gauss-rifle-is", "ammo-lb-10-x-is", "ammo-lb-10-x-cluster-is",
+  "ammo-ultra-ac-5-is", "ammo-streak-srm-2-is", "ammo-narc-missile-beacon-is",
+  "ammo-arrow-iv-is", "ammo-long-tom-artillery-is", "ammo-sniper-artillery-is", "ammo-thumper-artillery-is",
+] as const;
+const CLAN_AMMO = [
+  "ammo-ams-clan", "ammo-vehicle-flamer-clan", "ammo-gauss-rifle-clan",
+  "ammo-lb-2-x-clan", "ammo-lb-2-x-cluster-clan", "ammo-lb-5-x-clan", "ammo-lb-5-x-cluster-clan",
+  "ammo-lb-10-x-clan", "ammo-lb-10-x-cluster-clan", "ammo-lb-20-x-clan", "ammo-lb-20-x-cluster-clan",
+  "ammo-machine-gun-clan", "ammo-machine-gun-half-clan",
+  "ammo-ultra-ac-2-clan", "ammo-ultra-ac-5-clan", "ammo-ultra-ac-10-clan", "ammo-ultra-ac-20-clan",
+  "ammo-lrm-5-clan", "ammo-lrm-10-clan", "ammo-lrm-15-clan", "ammo-lrm-20-clan",
+  "ammo-narc-missile-beacon-clan", "ammo-srm-2-clan", "ammo-srm-4-clan", "ammo-srm-6-clan",
+  "ammo-streak-srm-2-clan", "ammo-streak-srm-4-clan", "ammo-streak-srm-6-clan",
+  "ammo-arrow-iv-clan", "ammo-long-tom-artillery-clan", "ammo-sniper-artillery-clan", "ammo-thumper-artillery-clan",
+] as const;
+
+const rowsAt = (page: number, ids: readonly string[]): (readonly [string, number])[] => ids.map((id) => [id, page] as const);
+
+/** The book's page for each finding (design 2.4): the construction procedure pp. 111-113, and the rear mounts of p. 23. */
+const CHECK_PAGES = {
+  weight: 111,
+  engine: 111,
+  "engine-rating": 111,
+  "unit-type": 111,
+  configuration: 111,
+  "heat-sinks": 112,
+  jump: 112,
+  "placement-jump": 112,
+  "minimum-ammo": 112,
+  ammunition: 112,
+  armor: 113,
+  slots: 113,
+  split: 113,
+  "placement-rear": 23,
+} as const;
+
+export const COMPENDIUM_1990: EditionDiff = {
+  edition: "compendium-1990",
+  base: "third-edition",
+  name: BOOK,
+  book: BOOK,
+  printing: "FASA 1640, Corrected Second Printing, 1990",
+  // No Battle Value, Combat Value or other balance figure of any kind (audit s. 7): no label and no stand-in.
+  noBattleValue: true,
+  // The book shares no page numbering with the Third Edition, so nothing is mapped page for page: every page is given by path, and its
+  // own word for the standard level (which it does not print) is not cited from the base's.
+  pages: {
+    map: {},
+    byPath: {
+      constructionPage: 111,
+      "typePages.mech": 111,
+      "tonnage.page": 111,
+      "underweight.page": 111,
+      "minimumAmmo.page": 112,
+      ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
+    },
+  },
+  // The two tables of pp. 115-116, the bins they give, and the four construction items the book gives outside its tables: the single
+  // heat sink and jump jet (p. 112), triple-strength myomer (p. 122) and the hatchet (p. 31). Its special munitions are the text's (s. 5).
+  equipment: {
+    only: [],
+    plus: [
+      ...rowsAt(116, [...IS_ROWS, ...IS_AMMO]),
+      ...rowsAt(115, [...CLAN_ROWS, ...CLAN_AMMO]),
+      // Its construction items, which its tables do not hold: the single heat sink and jump jet for both bases (p. 112), triple-strength
+      // myomer's rules (p. 122) and the hatchet (pp. 31, 128).
+      ...rowsAt(112, ["heat-sink-is", "heat-sink-clan", "jump-jet-is", "jump-jet-clan"]),
+      ...rowsAt(122, ["tsm-is"]),
+      ...rowsAt(31, ["hatchet-is"]),
+      // The special rounds the book's rules chapter describes: Inferno (p. 60), Swarm and Thunder (p. 121), the Artemis- and Narc-capable
+      // rounds (pp. 118, 120), and the Arrow IV homing round and the Clan FASCAM round (p. 117).
+      ...rowsAt(60, ["ammo-inferno-is", "ammo-inferno-clan"]),
+      ...rowsAt(121, ["ammo-swarm-is", "ammo-swarm-clan", "ammo-thunder-is", "ammo-thunder-clan"]),
+      ...rowsAt(118, ["ammo-artemis-capable-is", "ammo-artemis-capable-clan"]),
+      ...rowsAt(120, ["ammo-narc-capable-is", "ammo-narc-capable-clan"]),
+      ...rowsAt(117, ["ammo-arrow-iv-homing-is", "ammo-arrow-iv-homing-clan", "ammo-thunder-fascam-artillery-clan"]),
+    ],
+  },
+  // The construction chapter's parts: the standard and XL engines (pp. 111, 122), gyro and cockpit, standard and endo steel structure
+  // (pp. 112, 119), standard and ferro-fibrous armor (p. 119), single and double heat sinks (pp. 112, 119), standard, MASC and
+  // triple-strength myomer (pp. 120, 122), and the biped and four-legged bodies (pp. 111, 56). It has no Light or compact engine.
+  parts: {
+    only: [],
+    plus: [...(PARTS_IN_EDITION["compendium-1990"] ?? [])],
+  },
+  // The book builds the BattleMech first; the OmniMech, vehicles, infantry and battle armor, and the LAM join it with their own tasks
+  // (plan tasks 2-5). An offered family without its rules would break the editor, so only the 'Mech is offered here.
+  unitTypes: { only: ["mech"] },
+  // Two technology bases and no third: Inner Sphere and Clan (pp. 111, 123, 125, 126).
+  techBases: ["inner-sphere", "clan"],
+  // The book prints no level word at all, so the ladder's first rung is the app's own name rather than a borrowed level.
+  ruleset: { levels: ["standard", "licensed-noncanon", "fan-made", "unlimited"], levelLabels: { standard: "Standard" } },
+  rules: {
+    // Nothing is tested for a level: the book marks none (audit s. 9).
+    levels: false,
+    // 10 to 100 tons in 5-ton steps (p. 111); the total "may not exceed" the tonnage and nothing is said of falling short, so unused
+    // tonnage is a note (p. 111).
+    tonnage: { min: 10, max: 100, step: 5, page: 111 },
+    underweight: { level: "note", page: 111 },
+    // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun (pp. 112-113).
+    minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 112 },
+    // The sheet's heat scale runs 0 to 30 with no box above it (p. 140); its thresholds equal every edition's, so the effects are the
+    // base's rows and only the cite is this book's.
+    heat: { cite: { book: BOOK, page: 140 } },
+    // The Fusion Engines Table prints a manufacturer beside every rating (p. 114), a column like the Third Edition's, with the same makers
+    // (audit s. 3), so the base's table is carried.
+    // The book prints its own cost tables (pp. 128-131), which task 6 builds; until then the panel says so and prices by the 1998 tables.
+    costBorrowed: { edition: "master-rules-1998", note: "Data tables of The BattleTech Compendium (pp. 128-131) are not built yet; priced by the Master Rules (FASA 1707) tables." },
+    // The page of each finding, on this book's own pages (design 2.4).
+    checkPages: CHECK_PAGES,
+  },
+  // The base's material this book does not have: its ready-made sheets (fourteen, of the Third Edition) and its borrowed price note.
+  drop: ["readyMade"],
+};
