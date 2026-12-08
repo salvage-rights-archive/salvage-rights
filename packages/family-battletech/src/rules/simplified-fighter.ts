@@ -87,9 +87,13 @@ export function newSimplifiedFighter(
   };
 }
 
+/** The catalog row an item's id names: the edition's own row first, then the catalog's (an item the edition does not price or weigh keeps the base's). */
+export const catalogRow = (catalog: Catalog, editionId: string | undefined, equipmentId: string): EquipmentRow | undefined =>
+  (editionId === undefined ? undefined : catalog.rowFor(equipmentId, editionId)) ?? catalog.byId(equipmentId);
+
 /** A mount's own weight, where the book prints it as a figure; a formula (a hand-held weapon, say) is not one the system may weigh, so `undefined`. */
 function mountTons(mount: FighterMount, record: SimplifiedFighterRecord, catalog: Catalog): number | undefined {
-  const row = (record.editionId === undefined ? undefined : catalog.rowFor(mount.equipmentId, record.editionId)) ?? catalog.byId(mount.equipmentId);
+  const row = catalogRow(catalog, record.editionId, mount.equipmentId);
   return typeof row?.tons === "number" ? row.tons : undefined;
 }
 
@@ -199,7 +203,7 @@ export function checkSimplifiedFighter(record: SimplifiedFighterRecord, catalog:
   }
 
   for (const mount of record.mounts) {
-    const item = (record.editionId === undefined ? undefined : catalog.rowFor(mount.equipmentId, record.editionId)) ?? catalog.byId(mount.equipmentId);
+    const item = catalogRow(catalog, record.editionId, mount.equipmentId);
     if (item === undefined || !rowOffered(item, record.editionId, record.rulesLevel)) {
       out.push({
         check: "simplified-fighter-unlisted",

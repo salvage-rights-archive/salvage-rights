@@ -8,6 +8,7 @@ import { AERO_FIGHTER_EDITIONS } from "../../../data/aero-fighter-editions";
 import { loadCatalog } from "../../../rules/catalog";
 import type { Catalog, EquipmentRow } from "../../../rules/catalog";
 import {
+  catalogRow,
   checkSimplifiedFighter,
   fighterAmmoTon,
   fighterClassOf,
@@ -15,7 +16,7 @@ import {
   fighterTons,
   newSimplifiedFighter,
 } from "../../../rules/simplified-fighter";
-import type { SimplifiedFighterRecord } from "../../../rules/simplified-fighter";
+import type { FighterMount, SimplifiedFighterRecord } from "../../../rules/simplified-fighter";
 import { LeaveGuard } from "../../editor/LeaveConfirm";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../../storage";
 import { AERO_HOME, fighterHref } from "../routes";
@@ -90,23 +91,31 @@ export default function FighterPage() {
     setDraft((now) => (now === undefined ? now : { ...now, ...change }));
   };
 
+  /** A row of the picker as a mount: no location and no arc, because every weapon of the system fires forward (p. 70). */
+  const mountOf = (row: EquipmentRow): FighterMount => ({ id: crypto.randomUUID(), equipmentId: row.id, name: row.name, techBase: row.techBase });
+
   const add = (row: EquipmentRow) => {
-    if (draft === undefined || catalog === undefined || edition === undefined) return;
-    const mounts = [...draft.mounts, { id: crypto.randomUUID(), equipmentId: row.id, name: row.name, techBase: row.techBase }];
+    if (catalog === undefined || edition === undefined) return;
     // p. 70: a ton of ammunition comes with every weapon that uses any.
     const ammo = fighterAmmoTon(row.id, catalog);
-    const ammoRow = ammo === undefined ? undefined : (catalog.rowFor(ammo, edition.id) ?? catalog.byId(ammo));
-    if (ammoRow !== undefined) mounts.push({ id: crypto.randomUUID(), equipmentId: ammoRow.id, name: ammoRow.name, techBase: ammoRow.techBase });
-    setDraft({ ...draft, mounts });
+    const ammoRow = ammo === undefined ? undefined : catalogRow(catalog, edition.id, ammo);
+    setDraft((now) => (now === undefined ? now : { ...now, mounts: [...now.mounts, mountOf(row), ...(ammoRow === undefined ? [] : [mountOf(ammoRow)])] }));
     setPicking(false);
     setQuery("");
   };
 
   const remove = (mountId: string) => {
-    if (draft === undefined || catalog === undefined) return;
-    const mount = draft.mounts.find((row) => row.id === mountId);
-    const ammo = mount === undefined ? undefined : fighterAmmoTon(mount.equipmentId, catalog);
-    setDraft({ ...draft, mounts: draft.mounts.filter((row) => row.id !== mountId && !(ammo !== undefined && row.equipmentId === ammo)) });
+    if (catalog === undefined) return;
+    setDraft((now) => {
+      if (now === undefined) return now;
+      const mount = now.mounts.find((row) => row.id === mountId);
+      const ammo = mount === undefined ? undefined : fighterAmmoTon(mount.equipmentId, catalog);
+      const mounts = now.mounts.filter((row) => row.id !== mountId);
+      // A ton of ammunition came with that weapon and one goes with it: of two launchers, the other keeps its own bin.
+      const bin = ammo === undefined ? -1 : mounts.findIndex((row) => row.equipmentId === ammo);
+      if (bin !== -1) mounts.splice(bin, 1);
+      return { ...now, mounts };
+    });
   };
 
   const save = async () => {

@@ -42,11 +42,10 @@ describe("the Rules of Warfare's balance line", () => {
 describe("a 'Mech copied into the Rules of Warfare", () => {
   it("names each thing the book lacks once", () => {
     const source = mech(TW, { year: 3050, rulesLevel: "experimental" });
-    source.mounts = [mount("s", "sword-is", "RA", 0), { ...mount("ml", "medium-laser-is", "LT", 0), rear: true }];
+    source.mounts = [mount("s", "sword-is", "RA", 0), mount("ml", "medium-laser-is", "LT", 0)];
     const copy = copyToEdition(source, ROW, catalog);
     const named = whats(copy.lacks);
     expect(named).toContain("Sword");
-    expect(named).toContain("Rear-mounted weapon");
     expect(named).toContain("Year");
     expect(named).toContain(`${levelRow("experimental").label} level`);
     expect(named).toContain("Battle Value");
@@ -56,11 +55,12 @@ describe("a 'Mech copied into the Rules of Warfare", () => {
     expect(copy.record.combatValue).toBeUndefined();
   });
 
-  it("says the rear flag goes, that the book has no rear mounting", () => {
+  it("keeps a rear-mounted torso weapon, the book printing the firing arcs and the rear one (p. 33)", () => {
     const source = mech(TW, {});
     source.mounts = [{ ...mount("ml", "medium-laser-is", "LT", 0), rear: true }];
     const copy = copyToEdition(source, ROW, catalog);
-    expect(whyOf(copy.lacks, "Rear-mounted weapon") ?? "").toContain("rear mounting");
+    expect(copy.record.mounts[0]?.rear).toBe(true);
+    expect(whyOf(copy.lacks, "Rear-mounted weapon")).toBeUndefined();
   });
 
   it("names Mixed technology and an Inner Sphere OmniMech, the book building Omnis for Clan 'Mechs only (p. 99)", () => {
