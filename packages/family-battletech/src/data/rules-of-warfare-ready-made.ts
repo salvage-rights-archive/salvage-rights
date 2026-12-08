@@ -115,7 +115,7 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
     ],
     slips: [
       "The sheet prints armor factor 160 and a torso structure of 16; the printed location values add to 156 armor (built here) and a 50-ton torso has 12 structure, so the printed factors are the slip and the locations are kept.",
-      "Its fourteen double heat sinks are the sheet's; the four the pods add (one in each side torso and each arm) weigh nothing in our figures, so the build comes to 46 tons against 50 and the underweight note shows (rulings 15 and 30).",
+      "The box's own addition counts its four pod-mounted double heat sinks twice, in the fixed line and again in the pod space (31.5 + 2.5 jets + 16 = 50). Counted once, as a heat sink of the 'Mech is, the parts weigh 46, so the preset stands four tons under its 50-ton chassis and the underweight note shows (rulings 15 and 30).",
     ],
   },
   {
@@ -132,7 +132,7 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
     slips: [
       "Pod space 27.5 tons: the fixed 47.5 tons leave 27.5 and the pods add to 27.5, so the printed 28 is a slip (the same as the Compendium's p. 132).",
       "The Compendium's page prints no CASE rows; the box's sheet prints CASE in each side torso at no weight, which is kept here.",
-      "Its two pod-mounted double heat sinks weigh nothing in our figures, so the build comes to 73 tons against 75 and the underweight note shows (rulings 15 and 30).",
+      "Its two pod-mounted double heat sinks are counted twice by the book's own addition, in the fixed 47.5 tons and again in the 27.5 tons of pods, so the parts weigh 73 rather than the chassis's 75 and the underweight note shows (rulings 15 and 30).",
     ],
   },
   {
@@ -145,7 +145,7 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
       ["ammo-ultra-ac-5-clan", "LA"], ["case-clan", "LA"], ["lrm-10-clan", "LT"], ["ammo-lrm-10-clan", "LT"], ["double-heat-sink-clan", "LT", 3], ["case-clan", "LT"],
       ["er-large-laser-clan", "RA", 2], ["medium-pulse-laser-clan", "RA", 2], ["ultra-ac-5-clan", "RA"], ["ammo-ultra-ac-5-clan", "RA"], ["case-clan", "RA"], ["double-heat-sink-clan", "RT", 3],
     ],
-    slips: ["Its seven pod-mounted double heat sinks weigh nothing in our figures, so the build comes to 93.5 tons against 100 and the underweight note shows (rulings 15 and 30)."],
+    slips: ["Its seven pod-mounted double heat sinks are counted twice by the book's own addition, in the fixed 49.5 tons and again in the 50.5 tons of pods, so the parts weigh 93 rather than the chassis's 100 and the underweight note shows (rulings 15 and 30)."],
   },
   // ---- CityTech, Inner Sphere vehicles (s.14.3, pp. 84-87) ---------------------------------------------------------------------------
   {
@@ -192,6 +192,7 @@ export const RULES_OF_WARFARE_READY_MADE: readonly ReadyMadeSpec[] = [
       ["ac-10-is", "RA"], ["ammo-ac-10-is", "RT"], ["lrm-5-is", "LA"], ["er-large-laser-is", "CT"], ["machine-gun-is", "RT"], ["machine-gun-is", "LT"],
       ["ammo-machine-gun-is", "RT"], ["case-is", "RT"], ["lrm-5-is", "LT"], ["ammo-lrm-5-is", "LT"], ["case-is", "LT"],
     ],
+    slips: ["Its 161 armor points are 9 tons on the page; at this tool's ferro-fibrous rate they round to 9.5, so the preset runs half a ton over its 55 and the over-weight note shows (rulings 15 and 30)."],
   },
   {
     id: idOf("AXM-2N"), family: "mech", book: ROW, page: 127, chassis: "Axman", model: "AXM-2N", techBase: "inner-sphere",
