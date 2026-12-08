@@ -77,11 +77,16 @@ describe("the ready-made units of the edition's two books", () => {
       expect(mech.chassis.engine.rating, card.name).toBe(card.engine);
       expect(mech.chassis.heatSinks.count, card.name).toBe(card.sinks);
       expect(armorOf(mech), card.name).toBe(card.armor);
-      // Every design but the four its notes name adds up to its tonnage: the Uller and the Thor within half a ton, the Black Hawk to 46 of
-      // its 50 with the slip recording its pod sinks, and the Condor 0.3 short (all notes, never errors: rulings 15 and 30).
-      const podSinks = card.name === "Black Hawk" ? 4 : card.name === "Mad Cat" ? 2 : card.name === "Daishi" ? 7 : 0;
-      expect(Math.abs((weights(mech, catalog.factsOf).total ?? 0) - card.tons), card.name).toBeLessThanOrEqual(podSinks + 0.5);
-      if (podSinks > 0) expect(design(card.name).slips?.join(" "), card.name).toMatch(/weigh nothing/);
+      // A pod-mounted double heat sink is a heat sink of the 'Mech: counted in the chassis's sink total, it weighs once there and
+      // nothing again in the pods. Three printed pages add theirs twice (in the fixed line and again in the pod space), so their
+      // parts weigh exactly that many tons light of the chassis and the slip says so. The other designs weigh what they print.
+      const podSinks: Record<string, number> = { "Black Hawk": 4, "Mad Cat": 2, Daishi: 7 };
+      // The Bushwacker's 161 armor points are 9.5 tons at this tool's ferro-fibrous rate where the page prints 9, and the Thor's own page
+      // adds to 69.5 against its 70: each half-ton slip is named on the design.
+      const armorRounding: Record<string, number> = { "BSW-X1": 0.5, Thor: -0.5 };
+      expect(weights(mech, catalog.factsOf).total, card.name).toBe(card.tons - (podSinks[card.name] ?? 0) + (armorRounding[card.name] ?? 0));
+      if (podSinks[card.name] !== undefined) expect(design(card.name).slips?.join(" "), card.name).toMatch(/twice/);
+      if (armorRounding[card.name] !== undefined) expect(design(card.name).slips?.join(" "), card.name).toMatch(/half a ton|half-ton|half ton/);
     }
   });
 
