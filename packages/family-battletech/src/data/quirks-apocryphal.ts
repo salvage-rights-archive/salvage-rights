@@ -39,7 +39,8 @@ const D = {
 const row = (id: string, name: string, kind: QuirkRow["kind"], book: string, page: number, effect: string, apocryphal: Apocryphal): QuirkRow => ({ id: `apo_${id}`, name, kind, scope: "unit", points: {}, units: ["mech"], cite: { book, page }, effect, noFile: true, apocryphal });
 const good = (id: string, name: string, page: number, designs: Design[], effect: string, needs?: QuirkNeed) => row(id, name, "positive", EARLY, page, effect, { designs, ...(needs ? { needs } : {}) });
 const bad = (id: string, name: string, page: number, designs: Design[], effect: string, needs?: QuirkNeed) => row(id, name, "negative", EARLY, page, effect, { designs, ...(needs ? { needs } : {}) });
-const system = (id: string, name: string, kind: QuirkRow["kind"], page: number, effect: string, carriedBy?: string) => row(`tts_${id}`, `Targeting system: ${name}`, kind, LOST, page, effect, { equipment: true, ...(carriedBy ? { carriedBy } : {}) });
+// A targeting system is equipment: any kind of unit that carries it has the quirk.
+const system = (id: string, name: string, kind: QuirkRow["kind"], page: number, effect: string, carriedBy?: string): QuirkRow => ({ ...row(`tts_${id}`, `Targeting system: ${name}`, kind, LOST, page, effect, { equipment: true, ...(carriedBy ? { carriedBy } : {}) }), units: ["mech", "industrialmech", "vehicle"] });
 
 const ARM_WEAPONS: QuirkNeed = { text: "a weapon in an arm", weapon: "", in: ["LA", "RA"] };
 const JUMP_JETS: QuirkNeed = { text: "jump jets", jump: true };
@@ -102,7 +103,7 @@ export const APOCRYPHAL: QuirkRow[] = [
   system("standus_20", "Standus 20", "negative", 62, "Each turn, on 4+, it shows targets, identifications or missile warnings that are not there. Nothing corrects it."),
   system("sync_tracker", "Sync Tracker (39-42071)", "negative", 62, "+1 to all weapon fire, though anti-missile targeting is built in. A line of sight range finder in its place removes the +1 but raises upkeep to 17 support points and breaks down more.", "Valkyrie"),
   system("targo_7", "Targo 7/Vid Cam 17", "positive", 62, "Every weapon's ranges reach 5 hexes farther."),
-  system("tek_tru_trak", "Tek Tru-Trak", "positive", 62, "-2 to hit by the system table. The quirks article gives the Phoenix Hawk's -1, with working sensors and an unhurt pilot.", "Phoenix Hawk"),
+  system("tek_tru_trak", "Tek Tru-Trak", "positive", 62, "-2 to hit, from the system itself.", "Phoenix Hawk"),
   system("tharhes_ares_80", "TharHes Ares-80", "positive", 62, "Aerospace and anti-missile targeting built in."),
   system("tharhes_star_shark", "TharHes Star Shark", "positive", 62, "Takes three targets at the modifier for one.", "Commando"),
   system("trss_2l3", "TRSS.2L3", "positive", 62, "Scans out to several kilometres.", "Ostscout, Ostsol"),

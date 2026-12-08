@@ -153,8 +153,9 @@ describe("Apocryphal quirks in the panel", () => {
     expect(within(panel()).getByText("Apocryphal quirks are Licensed non-canon level.")).toBeTruthy();
   });
 
-  it("are not offered to a vehicle", () => {
+  it("offer a vehicle the targeting systems and none of the design traits", () => {
     show({ unit: "vehicle", rulesLevel: "unlimited" });
-    expect(within(panel()).queryByRole("group", { name: /^Apocryphal/ })).toBeNull();
+    expect(within(panel()).getByRole("group", { name: "Apocryphal: targeting systems" })).toBeTruthy();
+    expect(within(panel()).queryByRole("group", { name: /^Apocryphal: (written|other)/ })).toBeNull();
   });
 });
