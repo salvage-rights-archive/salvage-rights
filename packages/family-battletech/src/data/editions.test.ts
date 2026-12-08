@@ -71,9 +71,9 @@ describe("the Master Rules, Revised edition", () => {
     expect(bookName("BattleTech Master Rules, Revised Edition")).toBe("BattleTech Master Rules, Revised Edition (FanPro)");
     expect(latestDate("BattleTech Master Rules, Revised Edition")).toBe("2004-10-01");
   });
-  it("is offered once a unit type is ready, which is the BattleMech, the OmniMech, the combat vehicle, the ProtoMech, infantry and battle armor and nothing else, after the current editions", () => {
+  it("is offered once a unit type is ready, which is the BattleMech, the OmniMech, the combat vehicle, the ProtoMech, infantry and battle armor and nothing else, the newest rules first", () => {
     expect(EDITIONS.map((e) => e.id)).toEqual(["total-warfare", "bcr-tm"]);
-    expect(offeredEditions().map((e) => e.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised", "master-rules-1998", "fourth-edition", "rules-of-warfare"]);
+    expect(offeredEditions().map((e) => e.id)).toEqual(["bcr-tm", "total-warfare", "master-rules-revised", "master-rules-1998", "fourth-edition", "rules-of-warfare"]);
     expect(LEGACY_EDITIONS.map((e) => [e.id, e.unitTypes.filter((u) => u.ready).map((u) => u.id)])).toEqual([
       ["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"]],
       ["master-rules-1998", ["mech", "omnimech", "vehicle", "infantry", "battlearmor"]],
@@ -82,8 +82,8 @@ describe("the Master Rules, Revised edition", () => {
       // The Rules of Warfare builds the BattleMech and the Clan OmniMech, and lists its fifteen platoon types and two battle armor units (tasks 6 and 7).
       ["rules-of-warfare", ["mech", "omnimech", "vehicle", "infantry", "battlearmor"]],
     ]);
-    // The older editions follow the newer by their books' dates, newest first, not by the order of the list.
-    const dates = offeredEditions().slice(2).map((e) => BOOKS[e.books[0]?.title ?? ""]?.printed ?? "");
+    // The picker runs newest first down to oldest by its books' dates, the newest errata of a book counting as its date.
+    const dates = offeredEditions().map((e) => latestDate(e.books[0]?.title ?? "") ?? "");
     expect(dates).toEqual([...dates].sort((a, b) => b.localeCompare(a)));
   });
   it("reads its own ruleset: Inner Sphere and Clan, no Mixed technology, no dates, and Classic stays as it was", () => {

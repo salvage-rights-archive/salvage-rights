@@ -80,7 +80,7 @@ export const EDITIONS: Edition[] = [
     id: "bcr-tm",
     game: "classic",
     name: "Core Rulebook (BCR) / TechManual",
-    books: [{ role: "play", title: "BattleTech Core Rulebook", printing: "2026, first printing", errata: "v0.1 (10 August 2026)" }, TECHMANUAL],
+    books: [{ role: "play", title: "BattleTech Core Rulebook", printing: "2026, first printing", errata: "v0.2 (3 November 2026)" }, TECHMANUAL],
     unitTypes: UNIT_TYPES,
   },
 ];
@@ -127,11 +127,12 @@ export const LEGACY_EDITIONS: Edition[] = [
   // The picker names the Compendium by its short title (owner ruling 37); a finding still cites the book's full title.
   { ...deriveEdition(MASTER_RULES_1998_EDITION, RULES_OF_WARFARE_DIFF), name: "Rules of Warfare (1995)" },
 ];
-/** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready, the older ones by the publication of their book,
- * newest first (the `BOOKS` dates, so the picker's order follows the books and not the order of the list here). */
+/** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready, the newest rules first and then
+ * down by the publication of their books (the `BOOKS` dates, so the picker's order follows the books and not the order of the list here).
+ * The Core Rulebook is the newer play book, so it comes before Total Warfare. */
 export const offeredEditions = (): Edition[] => {
   const date = (edition: Edition) => latestDate(edition.books[0]?.title ?? "") ?? "";
-  return [...EDITIONS, ...LEGACY_EDITIONS.filter((e) => e.unitTypes.some((u) => u.ready)).sort((a, b) => date(b).localeCompare(date(a)))];
+  return [...EDITIONS, ...LEGACY_EDITIONS.filter((e) => e.unitTypes.some((u) => u.ready))].sort((a, b) => date(b).localeCompare(date(a)));
 };
 /** Every edition of every game, for lookups by id. */
 export const ALL_EDITIONS: Edition[] = [...EDITIONS, ...LEGACY_EDITIONS, ...GOTHIC_EDITIONS];
@@ -271,7 +272,7 @@ export const BOOKS: Record<string, BookDates> = {
   "Technical Readout: 3058 Upgrade": { printing: "CGL corrected second printing", printed: "2011-01", approx: true },
   // The credits page (printed p. 4) reads "Version 1.0 (May 2005), based on the 1st printing (2005) published by FanPro LLC". It is not in PUBLISHERS: a row there would change existing cite strings.
   "Maximum Tech, Revised": { printing: "FanPro 35013, PDF version 1.0", printed: "2005-05" },
-  "BattleTech Core Rulebook": { printing: "first printing", printed: "2026-05", approx: true, errata: "v0.1", errataDated: "2026-08-10" },
+  "BattleTech Core Rulebook": { printing: "first printing", printed: "2026-05", approx: true, errata: "v0.2", errataDated: "2026-11-03" },
   "Campaign Operations": { printing: "corrected fourth printing", printed: "2023-01", approx: true, errata: "v5.0", errataDated: "2024-08-22" },
   "Quick-Strike: Introductory 'Mech Cards": { printing: "2012 cards", printed: "2012-01", approx: true },
   "BattleTech Quick-Start Rules": { printing: "2021 rules", printed: "2021-01", approx: true },
