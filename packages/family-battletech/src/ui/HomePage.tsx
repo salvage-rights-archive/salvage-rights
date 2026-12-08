@@ -45,6 +45,7 @@ import { openProtoStorage } from "./protomech/storage";
 import { MOTIVES } from "../data/vehicle";
 import { newVehicleChassis, vehicleAllowed } from "../rules/vehicle/omni";
 import { newVehicleRecord } from "../rules/vehicle/vehicle";
+import type { VehicleRecord } from "../rules/vehicle/vehicle";
 import { startTons as vehicleStartTons } from "./vehicle/edit";
 import { vehicleEditorHref } from "./vehicle/routes";
 import { openVehicleStorage } from "./vehicle/storage";
@@ -228,10 +229,21 @@ export default function HomePage() {
     void loadCatalog().then(setCatalog, () => setProblem("We could not load the equipment list, so the box's 'Mechs cannot be listed. Try again."));
   }, [edition, catalog]);
 
-  /** Takes one of the box's ready-made 'Mechs into the player's 'Mechs: a design of this edition, under an id of its own. */
-  const addReadyMade = async (record: MechRecord) => {
+  /** Takes one of the edition's ready-made units into the player's units: a design of this edition, under an id of its own. */
+  const addReadyMade = async (made: MechRecord | VehicleRecord | OmniChassis) => {
+    if ("body" in made) {
+      if (!storage) return;
+      if (await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni(made))) say(`Added ${made.name.chassis} to your OmniMechs.`);
+      return;
+    }
+    if ("motive" in made) {
+      const vehicles = await openVehicleStorage().catch(() => undefined);
+      if (!vehicles) return;
+      if (await attempt(STORAGE_WRITE_FAILED, () => vehicles.save(made))) say(`Added ${made.name.chassis} to your vehicles.`);
+      return;
+    }
     if (!storage) return;
-    if ((await attempt(STORAGE_WRITE_FAILED, () => storage.save(record))) && (await reload(storage))) say(`Added ${record.name.chassis} to your 'Mechs.`);
+    if ((await attempt(STORAGE_WRITE_FAILED, () => storage.save(made))) && (await reload(storage))) say(`Added ${made.name.chassis} to your 'Mechs.`);
   };
 
   const current = ALL_EDITIONS.find((e) => e.id === edition);
