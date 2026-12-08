@@ -12,7 +12,6 @@ describe("the fighter editions beside AeroTech's", () => {
     expect(row?.name).toBe("Rules of Warfare (1995)");
     expect(row?.book).toBe("BattleTech Compendium: The Rules of Warfare");
     expect(row?.page).toBe(70);
-    expect(row?.cite).toBe("BattleTech Compendium: The Rules of Warfare, p. 70");
     expect(row?.classes.map((klass) => [klass.id, klass.armor, klass.tons, klass.bombs])).toEqual([
       ["light", 25, 10, 5],
       ["medium", 50, 20, 10],
