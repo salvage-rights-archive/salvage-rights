@@ -25,7 +25,8 @@ const specOf = (designId: string): ReadyMadeSpec => {
   return spec;
 };
 
-/** A place as a mount: the catalog's name and slots, at the next free slot of its location. */
+/** A place as a mount: the catalog's name and slots, at the next free slot of its location. A pod's heat sink is a heat sink of the 'Mech:
+ * it is counted in the chassis's sink total, so it weighs once there and nothing again as pod equipment. */
 function place(places: readonly ReadyPlace[], spec: ReadyMadeSpec, catalog: Catalog, pods: boolean): Mount[] {
   const next = new Map<string, number>();
   const made = new Map<string, number>();
