@@ -2,7 +2,7 @@
 // 1992 box is the Basic and Advanced game: one kind of 'Mech, 10 to 100 tons, 3025 Inner Sphere technology, the seventeen rows of its
 // Inner Sphere Weapons Table (p. 44) and a construction chapter of pp. 42-44. It prints no Battle Value, no cost table, no levels and no
 // unit but the BattleMech. Nothing here quotes the book; every page is a printed page read against the page images
-// (edition-3rd-1992-audit.md sections 3, 5, 7 and 9).
+// (edition-3rd-1992-audit.md sections 3, 5, 7, 8, 9 and 10).
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 import { ENGINE_MAKERS, HEAT_EFFECTS } from "./sheet";
