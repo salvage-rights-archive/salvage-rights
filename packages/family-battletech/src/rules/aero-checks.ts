@@ -16,7 +16,7 @@ import type { AeroRecord } from "./aero";
 import { baseFits, ownSpans, partAvailable, partPhase, pastEraCap } from "./availability";
 import type { Catalog } from "./catalog";
 import { VESSEL_CHECKS } from "./aero-vessel-checks";
-import { DEFAULT_LEVEL, LEVEL_ORDER, equipmentLevel, levelAtLeast, levelIn, levelRow, mixedPhase, partLevel, patchworkPhase } from "./levels";
+import { DEFAULT_LEVEL, LEVEL_ORDER, equipmentLevel, levelAtLeast, levelIn, levelRow, mixedPhase, partLevel, partLevelCite, patchworkPhase } from "./levels";
 import { canon, officialLabel } from "./official";
 import type { OfficialState } from "./official";
 import { yearEraFindings } from "./checks";
@@ -414,14 +414,14 @@ export function aeroLevelItems(record: AeroRecord, catalog: Catalog): AeroLevelI
     const level = partLevel(kind, key, facts);
     items.push({ what, name, level: levelIn(level, phase, facts.prototypeLevel), ...(phase === "prototype" ? { prototype: datesText(prototype, spans?.[0]?.from) } : {}), cite, where: { field } });
   };
-  if (own(ENGINE_TYPES.types, record.engine.type)) part("engine", ENGINE_TYPES.types[record.engine.type]?.name ?? record.engine.type, ENGINE_TYPES.types[record.engine.type] ?? {}, record.engine.type, "engine", bookPage(ENGINE_TYPES.cite), "engine");
+  if (own(ENGINE_TYPES.types, record.engine.type)) part("engine", ENGINE_TYPES.types[record.engine.type]?.name ?? record.engine.type, ENGINE_TYPES.types[record.engine.type] ?? {}, record.engine.type, "engine", bookPage(partLevelCite(ENGINE_TYPES.types[record.engine.type], ENGINE_TYPES.cite)), "engine");
   const armorType = FIGHTER_ARMOR_TYPES.find((t) => t.id === record.armor.type);
-  if (armorType && own(ARMOR.types, armorType.like)) part("armor", armorType.name, ARMOR.types[armorType.like] ?? {}, armorType.like, "armor", bookPage(ARMOR.types[armorType.like]?.cite ?? ARMOR.cite), "armor.type");
+  if (armorType && own(ARMOR.types, armorType.like)) part("armor", armorType.name, ARMOR.types[armorType.like] ?? {}, armorType.like, "armor", bookPage(partLevelCite(ARMOR.types[armorType.like], ARMOR.cite)), "armor.type");
   if (fighterPatchworkActive(record)) {
     // Patchwork armor is an Advanced option (TO:AUE p. 189), Experimental before its production year (IO:AE p. 45); each type it brings has its own level.
     const phase = patchworkPhase(record);
     items.push({ what: "option", name: "Patchwork armor", level: levelIn(PATCHWORK_ARMOR.rulesLevel, phase), ...(phase === "prototype" ? { prototype: `Production ${String(PATCHWORK_ARMOR.availability[0]?.from ?? "")}` } : {}), cite: bookPage(PATCHWORK_ARMOR.cite), where: { field: "armor.patchwork" } });
-    for (const type of patchworkTypesUsed(record)) if (type.id !== record.armor.type && own(ARMOR.types, type.like)) part("armor", type.name, ARMOR.types[type.like] ?? {}, type.like, "armor", bookPage(ARMOR.cite), "armor.patchwork");
+    for (const type of patchworkTypesUsed(record)) if (type.id !== record.armor.type && own(ARMOR.types, type.like)) part("armor", type.name, ARMOR.types[type.like] ?? {}, type.like, "armor", bookPage(partLevelCite(ARMOR.types[type.like], ARMOR.cite)), "armor.patchwork");
   }
   const seen = new Set<string>();
   for (const mount of record.mounts) {

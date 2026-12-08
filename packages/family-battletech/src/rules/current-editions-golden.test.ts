@@ -37,9 +37,10 @@ const OFFERED: Record<string, { below: Offer; unlimited: Offer }> = {
   "bcr-tm": { below: [521, "6fd6708d5462ebcb", 635, "1f60ef85b2bb43ba"], unlimited: [521, "6fd6708d5462ebcb", 635, "1f60ef85b2bb43ba"] },
   gothic: { below: [40, "482b97a0fa19b535", 31, "e4886b0e8d762ed5"], unlimited: [522, "c6e8125a912f57f6", 635, "1f60ef85b2bb43ba"] },
 };
+// Total Warfare and BCR retaken on 2026-12-07 (lines diffed): the Remote Drone Command Console is Advanced, not Experimental (IO:AE p. 84), and nothing else moved.
 const ITEMS: Record<string, [number, string, number, string]> = {
-  "total-warfare": [1604, "b1f14915b93796e2", 6416, "c79ed60085634b3e"],
-  "bcr-tm": [1604, "b1f14915b93796e2", 6416, "c79ed60085634b3e"],
+  "total-warfare": [1604, "587061fac431b684", 6416, "a2f39a304d905b00"],
+  "bcr-tm": [1604, "587061fac431b684", 6416, "a2f39a304d905b00"],
   gothic: [1611, "e4ba321b832039cf", 6444, "ca31ab2688382304"],
 };
 
