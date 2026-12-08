@@ -6,7 +6,6 @@
 import { MUNITION_WORDS } from "../../data/alt-names";
 import { MEGAMEK_ALIASES, MEGAMEK_INTERNAL } from "../../data/megamek-names";
 import type { Catalog, EquipmentRow } from "../catalog";
-import type { MechRecord, Mount } from "../mech";
 import { megamekName } from "./names";
 
 /** The launcher families a MegaMek ammunition name can name, the stem of their standard ammunition rows (`ammo-<stem>-<size>-<is|clan>`), and the words
@@ -56,7 +55,7 @@ export function standardAmmoOf(line: string, row: EquipmentRow, catalog: Catalog
 
 /** The standard ammunition a bin of a special munition is loaded as: its own `loadedAs`, else the one standard ammunition of the launchers on the unit it
  * fits (none or several: undefined). */
-export function loadedAsOf(mount: Mount, row: EquipmentRow, record: MechRecord, catalog: Catalog): EquipmentRow | undefined {
+export function loadedAsOf(mount: { loadedAs?: string }, row: EquipmentRow, record: { mounts: readonly { equipmentId: string | null }[] }, catalog: Catalog): EquipmentRow | undefined {
   if (mount.loadedAs !== undefined) return catalog.byId(mount.loadedAs);
   const feeds: readonly string[] | undefined = row.feeds;
   if (!feeds) return undefined;

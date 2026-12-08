@@ -31,6 +31,8 @@ export interface AltName {
   /** A name written for the row but not read as it: the tool's one item stands for two of our rows, told apart another way (MegaMek's one AES item
    * is the arm or the leg one by its location, rules/mordel.ts). */
   writeOnly?: true;
+  /** Written as it stands, with no tech prefix: the tool's one item for both tech bases, as its files write it. */
+  bare?: true;
 }
 
 /** A special munition a tool names by the launcher's ammunition and a word after it ("IS Ammo LRM-15 Artemis-capable", "Clan Ammo ATM-12 ER"): one
@@ -79,19 +81,20 @@ export const ALT_NAMES: Record<AltSource, AltName[]> = {
     { name: "Dumper (Right)", id: "dumper" },
     { name: "Fluid Suction System (Light - Mech)", id: "light-fluid-suction-system" },
     // Vehicle equipment (TO:AUE pp. 160, 162).
-    { name: "SponsonTurret", id: "sponson-turret" },
+    { name: "SponsonTurret", id: "sponson-turret", bare: true },
     { name: "MastMount", id: "vtol-mast-mount" },
     { name: "ISMastMount", id: "vtol-mast-mount" },
-    { name: "Hitch", id: "trailer-hitch" },
+    { name: "Hitch", id: "trailer-hitch", bare: true },
     { name: "FlotationHull", id: "flotation-hull" },
     { name: "LimitedAmphibiousChassis", id: "limited-amphibious" },
     { name: "FullyAmphibiousChassis", id: "fully-amphibious" },
     { name: "DroneCarrierControlSystem", id: "drone-carrier-control-system" },
     { name: "CombatVehicleEscapePod", id: "combat-vehicle-escape-pod" },
-    { name: "SmartRoboticControlSystem", id: "smart-robotic-control-system" },
+    { name: "SmartRoboticControlSystem", id: "smart-robotic-control-system", bare: true },
     { name: "OffRoadChassis", id: "off-road-chassis" },
-    { name: "Armored Chassis", id: "armored-chassis" },
-    { name: "Advanced Fire Control", id: "advanced-fire-control" },
+    { name: "Armored Chassis", id: "armored-chassis", bare: true },
+    { name: "Advanced Fire Control", id: "advanced-fire-control", bare: true },
+    { name: "VehicleJumpJet", id: "vehicular-jump-jets", writeOnly: true, bare: true, note: "one line a jet; read by its spelling" },
     { name: "SRT2OS", id: "srt-2-os" },
     { name: "SRT4OS", id: "srt-4-os" },
     { name: "SRT6OS", id: "srt-6-os" },
