@@ -487,7 +487,7 @@ function placementCheck({ record, layout, catalog }: CheckInput): Finding[] {
     const row = rowOf(catalog, record, mount);
     const rule = hostRule(row);
     const where = { location: mount.location ?? undefined, mountId: mount.id };
-    if (mount.rear && !mountCanFireRear(mount)) {
+    if (mount.rear && !mountCanFireRear(mount, edition)) {
       out.push(finding("placement", "error", `${mount.name} is set to fire to the rear, but an arm weapon takes the firing arc of its arm; only torso, leg and head mounts may fire rearward.`, { where, cite: tm(57), rule: "placement-rear" }));
     }
     if (mount.linkedTo !== undefined) {

@@ -82,7 +82,7 @@ describe("where a unit may be copied", () => {
     const ids = (from: string, family: string) => copyTargets(from, family).map((e) => e.id);
     // Master Rules (1998) builds the 'Mech and the OmniMech too (plan 1998, task 10), the vehicle too (task 11) and infantry and battle armor too (task 12).
     expect(ids(TW, "mech")).toEqual(["bcr-tm", MR, "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition", "compendium-1990"]);
-    expect(ids(TW, "omnimech")).toEqual(["bcr-tm", MR, "master-rules-1998", "rules-of-warfare"]);
+    expect(ids(TW, "omnimech")).toEqual(["bcr-tm", MR, "master-rules-1998", "rules-of-warfare", "compendium-1990"]);
     expect(ids(MR, "mech")).toEqual(["bcr-tm", TW, "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition", "compendium-1990"]);
     expect(ids("master-rules-1998", "mech")).toEqual(["bcr-tm", TW, MR, "fourth-edition", "rules-of-warfare", "third-edition", "compendium-1990"]);
     expect(ids(TW, "vehicle")).toEqual(["bcr-tm", MR, "master-rules-1998", "rules-of-warfare"]);
