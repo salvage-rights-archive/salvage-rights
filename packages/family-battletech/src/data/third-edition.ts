@@ -104,8 +104,9 @@ export const THIRD_EDITION: EditionDiff = {
     minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 43 },
     // The book lists no item a unit may carry only one of: ECM, TAG and the targeting computer are all absent (audit s. 5).
     onePerUnit: [],
-    // Only the AC/20 may split between two locations (p. 43); the base's Long Tom is not this book's.
+    // Only the AC/20 may split between two locations (p. 43), whatever the catalog marks: no Arrow IV, Gauss rifle or artillery does.
     splitExtra: [],
+    splitOnly: ["ac-20"],
     // What the book has no rules for. `level` is here because it marks no item with one; `omni`, `myomer`, `artemis`, `clan-case`,
     // `pairing` and the rest test parts the book does not list (design 2.1).
     checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "omni", "artemis", "myomer", "stealth", "aes", "umu", "clan-case", "pairing"],
@@ -118,7 +119,7 @@ export const THIRD_EDITION: EditionDiff = {
     // beside ours (rule 28).
     costBorrowed: { edition: "master-rules-1998", note: "BattleTech (Third Edition) prints no cost table; priced by the Master Rules (FASA 1707) tables." },
   },
-  // The base's material this box does not have: the Compedium's heat scale (its own pages arrive with the sheet), its balance method and
+  // The base's material this box does not have: the Compendium's heat scale (its own pages arrive with the sheet), its balance method and
   // its Combat Value, its second book, its vehicles, fixed infantry, OmniMechs, fighter, ready-made units, cost tables, check pages and
   // type pages. Each slice adds back what it reads.
   drop: [

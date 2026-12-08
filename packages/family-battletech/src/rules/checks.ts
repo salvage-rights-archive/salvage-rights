@@ -37,7 +37,7 @@ import { ammoFamily, heatSinkTypeOf, locationsFor, mountableOn, mountsRequired, 
 import { heatSinkMixAllowed, levelAtLeast, levelIn, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase } from "./levels";
 import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDates, superheavyPhase } from "./time";
 import type { Catalog, EquipmentRow } from "./catalog";
-import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
+import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
 import { locationName, type Layout, type LocationCode, type MechRecord, type Mount } from "./mech";
 import { mechOmni } from "./omni";
 import { mountedShields, missingActuators, shieldStats } from "./shields";
@@ -1559,9 +1559,10 @@ function splitCheck({ record, catalog }: CheckInput): Finding[] {
       continue;
     }
     const row = rowOf(catalog, record, mount);
+    const maySplit = row !== undefined && maySplitRow(row, rulesetOf(record.editionId).rules);
     if (taken < SPLIT_MIN_SLOTS) {
       out.push(finding("split", "error", `${mount.name} takes ${num(taken)} slots; only a ranged weapon of ${SPLIT_MIN_SLOTS} or more slots may be split between two locations.`, { where, cite: tm(57) }));
-    } else if (row && row.splittable !== true && !(rulesetOf(record.editionId).rules?.splitExtra ?? []).includes(stemOf(row.id))) {
+    } else if (row && !maySplit) {
       const autocannon = AUTOCANNON.test(row.id);
       out.push(
         finding("split", "error", `${mount.name} may not be split between locations${autocannon ? "; among autocannons only the AC/20, LB 20-X AC and Ultra AC/20 may" : ""}.`, {
