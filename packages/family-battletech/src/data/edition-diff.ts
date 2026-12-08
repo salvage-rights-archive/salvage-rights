@@ -37,6 +37,9 @@ export interface EditionDiff {
   equipment?: ListDiff;
   parts?: ListDiff;
   unitTypes?: ListDiff;
+  /** Unit types the edition builds that its base does not list at all, by id and the name the new-unit form shows: the Rules of Warfare's own
+   * one-page fighter (p. 70), where the base's books have no such family. */
+  newUnitTypes?: readonly { id: string; name: string }[];
   /** The edition's second book, the one its Level Three material comes from (Maximum Tech, 1999 against Maximum Tech, Revised): declared
    * against the base's second book, whose pages, rows, parts and rules it carries under its own title. Absent: the edition has no second book. */
   levelThree?: CompanionDiff;

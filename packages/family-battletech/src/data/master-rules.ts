@@ -261,9 +261,27 @@ export interface EditionRules {
     techBases?: TechBase[];
     techBasePage?: number;
   };
+  /** How the book builds its simplified fighter, where it prints such a system (Rules of Warfare p. 70): three weight classes, every weapon
+   * forward, a ton of ammunition a weapon, and no heat sinks or control components. Absent: the edition has no such system. */
+  fighter?: EditionFighterRules;
   /** The ready-made designs the edition's own box prints on record sheets, as figures a screen sorts and shows: the Fourth Edition's
 twenty-four 'Mechs (plan fourth-edition, task 3). Absent: the edition's box prints none. */
   readyMade?: readonly ReadyMadeDesign[];
+}
+
+/** A one-page fighter system, as the Rules of Warfare prints it (p. 70): a weight class fixes the armor, the item tons and the bombs, and
+ * nothing else is assigned. Read on the page images (rules-of-warfare-audit-A.md s.9). */
+export interface EditionFighterRules {
+  /** The page the classes and their figures are printed on. */
+  page: number;
+  /** Light, Medium and Heavy: the fuselage's armor points, the tons of weapons and equipment each may mount, and its bombs. */
+  classes: readonly { id: "light" | "medium" | "heavy"; name: string; armor: number; tons: number; bombs: number }[];
+  /** Every weapon fires forward and takes no location (p. 70). */
+  forward: true;
+  /** The tons of ammunition every weapon that uses any must carry (p. 70). */
+  ammoTons: number;
+  /** Items the system does not assign, by catalog id stem: its heat sinks, control components "and other such items" (p. 70). */
+  noParts: readonly { what: string; stems: readonly string[] }[];
 }
 
 /** A design the edition's box prints on a record sheet, recorded as figures only: nothing of the sheet's text or art.
