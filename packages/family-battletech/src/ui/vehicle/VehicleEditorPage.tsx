@@ -26,7 +26,9 @@ import LeaveConfirm from "../editor/LeaveConfirm";
 import { BaseBreaks, CompareView, ConfigurationBar, OMNI_PANEL_ID, omniTabId } from "../editor/OmniBar";
 import type { OnChassis } from "../editor/OmniBar";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
-import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
+import { conversionAlert } from "../../rules/megamek/export-notes";
+import { toBlk } from "../../rules/vehicle/blk";
+import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadText } from "../storage";
 import VehicleBoundary from "./VehicleBoundary";
 import VehicleOfficialPanel, { VehicleOfficialBadge } from "./VehicleOfficial";
 import { ArmorPanel, EnginePanel, EquipmentPanel, HeatPanel, IdentityPanel, locationFieldId, mountDomId } from "./VehicleParts";
@@ -272,6 +274,19 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
             }}
           >
             Export
+          </button>
+          {/* The vehicle on screen as a MegaMekLab file; an OmniVehicle configuration marks its pods. */}
+          <button
+            type="button"
+            className="bt-button bt-button--secondary"
+            onClick={() => {
+              const file = toBlk(record, catalog);
+              downloadText(file.fileName, file.text);
+              setStatus("Download for MegaMekLab started.");
+              setAlert(conversionAlert(file.warnings));
+            }}
+          >
+            Download for MegaMekLab (.blk)
           </button>
           {offered && (
             <button type="button" className="bt-button bt-button--secondary" onClick={() => { void makeOmni(); }}>

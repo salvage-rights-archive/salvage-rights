@@ -7,6 +7,8 @@ import { ARMOR as ARMOR_TYPES, STRUCTURE_TYPES } from "../../data/chassis";
 import { LOCATION_NAMES, armorTypeAt, donorTons, layout, patchworkActive, walkMP } from "../mech";
 import type { LocationCode, MechRecord, Mount } from "../mech";
 import { altNameFacing } from "../alt-names";
+import { lowestLevelFor } from "../levels";
+import { MEGAMEK_LEVELS, NO_YEAR, commonWarnings } from "./export-notes";
 import { loadedAsOf, munitionName } from "./munitions";
 import { megamekName } from "./names";
 
@@ -62,7 +64,6 @@ const ARMOR: Record<string, string> = {
 const MYOMER: Record<string, string> = { tsm: "Triple-Strength", "industrial-tsm": "Industrial Triple-Strength", "super-cooled": "Super-Cooled" };
 const HEAT_SINKS: Record<string, string> = { single: "Single", double: "IS Double", "double-clan": "Clan Double", compact: "Compact", laser: "Laser" };
 const CONFIG: Record<string, string> = { biped: "Biped", quad: "Quad", tripod: "Tripod", lam: "LAM", "bimodal-lam": "LAM", quadvee: "QuadVee" };
-const LEVEL: Record<string, number> = { introductory: 1, standard: 2, advanced: 3, experimental: 4, unofficial: 5 };
 
 const word = (table: Record<string, string>, id: string) => (Object.hasOwn(table, id) ? (table[id] ?? title(id)) : title(id));
 const clanPart = (id: string, record: MechRecord) => id.endsWith("-clan") || (record.techBase === "clan" && !id.endsWith("-is"));
@@ -91,7 +92,7 @@ function fixedLine(label: string): string {
   return label;
 }
 
-export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string; text: string } {
+export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string; text: string; warnings: string[] } {
   const body = ORDER[record.configuration] ? record.configuration : /quad/.test(record.configuration) ? "quad" : "biped";
   const locations = ORDER[body] ?? [];
   const omni = record.omni !== undefined;
@@ -109,8 +110,8 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   lines.push("");
   put("Config", `${word(CONFIG, record.configuration)}${omni ? " OmniMek" : record.frankenmech ? " FrankenMek" : ""}`);
   put("techbase", record.techBase === "mixed" ? "Mixed (IS Chassis)" : clan ? "Clan" : "Inner Sphere");
-  if (record.year !== null) put("era", record.year);
-  put("rules level", LEVEL[record.rulesLevel ?? "standard"] ?? 2);
+  put("era", record.year ?? NO_YEAR);
+  put("rules level", MEGAMEK_LEVELS[record.rulesLevel ?? "standard"] ?? 2);
   lines.push("");
   put("mass", record.tons);
   put("engine", `${String(ch.engine.rating)} ${word(ENGINE, ch.engine.type)}${engineClan ? " (Clan) Engine" : " Engine(IS)"}`);
@@ -223,5 +224,6 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
     if (text?.trim()) put(key, text.replace(/\s*\n\s*/g, " "));
   }
   const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "unit"}.mtf`;
-  return { fileName, text: `${lines.join("\n").replace(/\n{3,}/g, "\n\n")}\n` };
+  const text = `${lines.join("\n").replace(/\n{3,}/g, "\n\n")}\n`;
+  return { fileName, text, warnings: commonWarnings([record.rulesLevel, lowestLevelFor(record, catalog)], record.year, record.mounts, catalog, text) };
 }

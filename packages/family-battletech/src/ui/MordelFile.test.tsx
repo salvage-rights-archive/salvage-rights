@@ -87,6 +87,18 @@ describe("Importing a Mordel file on the Classic home", () => {
     create.mockRestore();
   });
 
+  it("alerts the player when a 'Mech downloaded for MegaMekLab will not convert cleanly", async () => {
+    const user = userEvent.setup();
+    renderClassic();
+    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(STRIDER, "Test_Strider_TS-1.mtf"));
+    expect(await screen.findByRole("heading", { level: 1, name: /Test Strider/ })).toBeTruthy();
+    await user.selectOptions(screen.getByLabelText("Rules level"), "experimental");
+    const create = vi.spyOn(URL, "createObjectURL").mockImplementation(() => "blob:x");
+    await user.click(screen.getByRole("button", { name: "Download for MegaMekLab (.mtf)" }));
+    expect(screen.getByText(/^This unit does not convert cleanly\./).textContent).toMatch(/rules level 3 \(Advanced\)/);
+    create.mockRestore();
+  });
+
   it("saves a vehicle file in the vehicle store and opens the vehicle editor with the import notes", async () => {
     const user = userEvent.setup();
     renderClassic();

@@ -73,11 +73,15 @@ export function megamekRow(line: string, tech: TechBase, catalog: Catalog, year?
   return id === undefined ? undefined : catalog.byId(id);
 }
 
+/** Whether we have a name of MegaMek's own for a row (`megamekName` falls back to ours where we have none). */
+export const megamekKnows = (row: EquipmentRow): boolean => MEGAMEK_INTERNAL[row.id] !== undefined || altWritten("megamek", row) !== undefined;
+
 /** The name MegaMek writes for a row: its internal name where the generated table has one, else its id in the hand-kept table (data/alt-names.ts)
  * after the tech prefix (run in, "ISAES", where the id has no spaces). A row MegaMek has no name for is written as our own name after an "IS " or
  * "CL " prefix, which our reader reads back; MegaMek will not know it whatever it is called. */
 export function megamekName(row: EquipmentRow): string {
   const prefix = row.techBase === "clan" ? "CL" : "IS";
   const kept = altWritten("megamek", row);
-  return MEGAMEK_INTERNAL[row.id] ?? (kept ? `${prefix}${/\s/.test(kept) ? " " : ""}${kept}` : `${prefix} ${row.name}`);
+  const keptName = kept === undefined ? undefined : kept.bare ? kept.name : `${prefix}${/\s/.test(kept.name) ? " " : ""}${kept.name}`;
+  return MEGAMEK_INTERNAL[row.id] ?? keptName ?? `${prefix} ${row.name}`;
 }

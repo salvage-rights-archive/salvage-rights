@@ -49,9 +49,9 @@ export function altNameFacing(source: AltSource, rowId: string, rear: readonly L
 }
 
 /** The tool's id for a row from the hand-kept table, for writing: the first plain entry naming the row (not one told apart by facing). */
-export function altWritten(source: AltSource, row: EquipmentRow): string | undefined {
+export function altWritten(source: AltSource, row: EquipmentRow): AltName | undefined {
   const stem = row.id.replace(/-(is|clan)$/, "");
-  return ALT_NAMES[source].find((entry) => (entry.id === row.id || entry.id === stem) && (entry.kind ?? "id") === "id" && entry.rear === undefined)?.name;
+  return ALT_NAMES[source].find((entry) => (entry.id === row.id || entry.id === stem) && (entry.kind ?? "id") === "id" && entry.rear === undefined);
 }
 
 /** One other name a row goes by, and whose it is. */
