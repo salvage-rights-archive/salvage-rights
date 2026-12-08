@@ -15,7 +15,8 @@ import {
   fighterTons,
   newSimplifiedFighter,
 } from "../../../rules/simplified-fighter";
-import type { FighterClassId, SimplifiedFighterRecord } from "../../../rules/simplified-fighter";
+import type { SimplifiedFighterRecord } from "../../../rules/simplified-fighter";
+import { LeaveGuard } from "../../editor/LeaveConfirm";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../../storage";
 import { AERO_HOME, fighterHref } from "../routes";
 import SimplifiedFighterSheet from "../sheet/SimplifiedFighterSheet";
@@ -35,9 +36,10 @@ export default function FighterPage() {
   const [storage, setStorage] = useState<FighterStorage>();
   const [entries, setEntries] = useState<FighterEntry[]>([]);
   const [catalog, setCatalog] = useState<Catalog>();
-  const [draft, setDraft] = useState<SimplifiedFighterRecord | undefined>(() =>
-    edition === undefined ? undefined : newSimplifiedFighter({ id: crypto.randomUUID(), chassis: "", classId: "light" }, edition.id),
-  );
+  /** The fighter in the form: a new, blank one, or a saved one opened. */
+  const [draft, setDraft] = useState<SimplifiedFighterRecord>();
+  /** The draft as it was opened or last saved, so only real edits count as unsaved work. */
+  const [opened, setOpened] = useState<string>();
   const [picking, setPicking] = useState(false);
   const [query, setQuery] = useState("");
   const [status, setStatus] = useState("");
@@ -54,12 +56,15 @@ export default function FighterPage() {
         setStorage(store);
         setCatalog(loaded);
         setEntries(await store.list());
+        let record = newSimplifiedFighter({ id: crypto.randomUUID(), chassis: "", classId: "light" }, edition.id);
         if (id !== "") {
           const entry = await store.get(id);
           if (!live) return;
-          if (entry?.record) setDraft(entry.record);
-          else setProblem(entry?.unreadable ?? "That fighter is not saved on this device.");
+          if (entry?.record === undefined) setProblem(entry?.unreadable ?? "That fighter is not saved on this device.");
+          else record = entry.record;
         }
+        setDraft(record);
+        setOpened(JSON.stringify(record));
         setLoading(false);
       } catch {
         if (live) {
@@ -73,6 +78,8 @@ export default function FighterPage() {
     };
   }, [edition, id]);
 
+  /** Unsaved work: the draft has changed since it was opened or last saved. */
+  const dirty = draft !== undefined && JSON.stringify(draft) !== opened;
   const findings = useMemo(() => (draft && catalog ? checkSimplifiedFighter(draft, catalog) : []), [draft, catalog]);
   const tons = draft && catalog ? fighterTons(draft, catalog) : null;
   const items = useMemo(() => (catalog && edition ? fighterItemsOffered(catalog, edition.id) : []), [catalog, edition]);
@@ -106,6 +113,7 @@ export default function FighterPage() {
     if (storage === undefined || draft === undefined) return;
     try {
       await storage.save(draft);
+      setOpened(JSON.stringify(draft));
       setProblem("");
       setStatus("Saved.");
       setEntries(await storage.list());
@@ -160,9 +168,9 @@ export default function FighterPage() {
   }
 
   const klass = fighterClassOf(draft);
-  const classIds = edition.classes.map((row) => row.id as FighterClassId);
   return (
     <div className="sr-page">
+      <LeaveGuard dirty={dirty} />
       <h1>{nameOf(draft)}</h1>
       <p className="bt-hint">
         {`${edition.book}, p. ${String(edition.page)}. `}
@@ -190,7 +198,7 @@ export default function FighterPage() {
               id="fighter-class"
               value={draft.classId}
               onChange={(event) => {
-                const classId = classIds.find((row) => row === event.target.value);
+                const classId = edition.classes.find((row) => row.id === event.target.value)?.id;
                 if (classId !== undefined) edit({ classId });
               }}
             >
