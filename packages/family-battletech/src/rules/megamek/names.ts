@@ -73,6 +73,27 @@ export function megamekRow(line: string, tech: TechBase, catalog: Catalog, year?
   return id === undefined ? undefined : catalog.byId(id);
 }
 
+/** MegaMek has an array item for each size of machine gun (ISLMGA, ISMGA, ISHMGA, CL...), where we have one row: its name by the gun the array is
+ * linked to, else by the guns in its location (the second array there takes the second size of gun). Undefined for any other mount. */
+export function machineGunArrayName(array: ArrayMount, mounts: readonly ArrayMount[]): string | undefined {
+  const found = /^machine-gun-array-(is|clan)$/.exec(array.equipmentId ?? "");
+  if (!found) return undefined;
+  const guns = mounts.filter((m) => /^(?:(?:light|heavy)-)?machine-gun-(?:is|clan)$/.test(m.equipmentId ?? ""));
+  const sizeOf = (m: ArrayMount | undefined) => /^(light|heavy)-/.exec(m?.equipmentId ?? "")?.[1];
+  const linked = guns.find((m) => m.id === array.linkedTo || m.linkedTo === array.id);
+  const sizes = [...new Set(guns.filter((m) => m.location === array.location).map(sizeOf))];
+  const arrays = mounts.filter((m) => m.equipmentId === array.equipmentId && m.location === array.location);
+  const size = linked ? sizeOf(linked) : sizes[arrays.findIndex((m) => m.id === array.id) % Math.max(1, sizes.length)];
+  return `${found[1] === "clan" ? "CL" : "IS"}${size === "light" ? "L" : size === "heavy" ? "H" : ""}MGA`;
+}
+
+interface ArrayMount {
+  id: string;
+  equipmentId: string | null;
+  location: string | null;
+  linkedTo?: string;
+}
+
 /** Whether we have a name of MegaMek's own for a row (`megamekName` falls back to ours where we have none). */
 export const megamekKnows = (row: EquipmentRow): boolean => MEGAMEK_INTERNAL[row.id] !== undefined || altWritten("megamek", row) !== undefined;
 

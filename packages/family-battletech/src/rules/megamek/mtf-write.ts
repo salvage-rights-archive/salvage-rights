@@ -4,12 +4,13 @@
 // What reads it back is `fromMtf` (rules/mordel-files.ts); the corpus test checks that a file read, written and read again is the same.
 import type { Catalog } from "../catalog";
 import { ARMOR as ARMOR_TYPES, STRUCTURE_TYPES } from "../../data/chassis";
-import { LOCATION_NAMES, armorTypeAt, donorTons, layout, patchworkActive, walkMP } from "../mech";
+import { clanStructure } from "../case";
+import { LOCATION_NAMES, armorTypeAt, donorTons, industrialRulesOf, layout, patchworkActive, walkMP } from "../mech";
 import type { LocationCode, MechRecord, Mount } from "../mech";
 import { altNameFacing } from "../alt-names";
 import { MEGAMEK_LEVELS, NO_YEAR, commonWarnings } from "./export-notes";
 import { loadedAsOf, munitionName } from "./munitions";
-import { megamekName } from "./names";
+import { machineGunArrayName, megamekName } from "./names";
 
 const title = (id: string) =>
   id
@@ -27,6 +28,8 @@ const COCKPIT: Record<string, string> = {
   "torso-mounted": "Torso-Mounted Cockpit",
   vrpp: "Virtual Reality Piloting Pod",
   industrial: "Industrial Cockpit",
+  // MegaMek has no name for an industrial cockpit with advanced fire control: on industrial structure a standard cockpit is one.
+  "industrial-afc": "Standard Cockpit",
   primitive: "Primitive Cockpit",
   "primitive-industrial": "Primitive Industrial Cockpit",
   superheavy: "Superheavy Cockpit",
@@ -108,7 +111,9 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   put("model", record.name.model);
   lines.push("");
   put("Config", `${word(CONFIG, record.configuration)}${omni ? " OmniMek" : record.frankenmech ? " FrankenMek" : ""}`);
-  put("techbase", record.techBase === "mixed" ? "Mixed (IS Chassis)" : clan ? "Clan" : "Inner Sphere");
+  // A mixed unit with no chassis base on record (built here) has its internal structure's: MegaMek gives automatic Clan CASE by it.
+  const base = ch.base ?? (clanStructure(record) ? "clan" : "inner-sphere");
+  put("techbase", record.techBase === "mixed" ? `Mixed (${base === "clan" ? "Clan" : "IS"} Chassis)` : clan ? "Clan" : "Inner Sphere");
   put("era", record.year ?? NO_YEAR);
   put("rules level", MEGAMEK_LEVELS[record.rulesLevel ?? "standard"] ?? 2);
   lines.push("");
@@ -133,8 +138,13 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   put("myomer", MYOMER[ch.myomer] ?? "Standard");
   put("gyro", word(GYRO, ch.gyro));
   // A standard cockpit with a Cockpit Command Console in the head is MegaMek's "Command Console" cockpit.
-  const console_ = ch.cockpit === "standard" ? record.mounts.find((m) => m.location === "HD" && m.equipmentId?.startsWith("cockpit-command-console")) : undefined;
+  const console_ = ch.cockpit === "standard" || ch.cockpit === "industrial-afc" ? record.mounts.find((m) => m.location === "HD" && m.equipmentId?.startsWith("cockpit-command-console")) : undefined;
   put("cockpit", console_ ? "Command Console" : word(COCKPIT, ch.cockpit));
+  const holds = (stem: RegExp) => record.mounts.some((m) => stem.test(m.equipmentId ?? ""));
+  if (holds(/^full-head-ejection-system-/)) put("ejection", "Full Head Ejection System");
+  if (holds(/^risc-heat-sink-override-kit-/)) put("heat sink kit", "RISC Heat Sink Override Kit");
+  if (record.configuration === "lam" || record.configuration === "bimodal-lam") put("lam", record.configuration === "lam" ? "Standard" : "Bimodal");
+  if (record.configuration === "quadvee") put("motive", holds(/^wheels-/) ? "Wheel" : "Track");
   lines.push("");
   put("heat sinks", `${String(ch.heatSinks.count)} ${word(HEAT_SINKS, ch.heatSinks.type)}`);
   if (omni && record.omni) put("base chassis heat sinks", record.omni.baseHeatSinks);
@@ -142,7 +152,8 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   put("walk mp", walkMP(record) ?? 0);
   put("jump mp", jump);
   lines.push("");
-  const armorWords = (type: string) => `${word(ARMOR, type)}(${clanArmor(type, record) ? "Clan" : "Inner Sphere"})`;
+  // An IndustrialMech's book calls the standard armor "Heavy Industrial" (TechManual p.72), and MegaMek lists it by that name.
+  const armorWords = (type: string) => `${industrialRulesOf(record)?.armorNames[type] ?? word(ARMOR, type)}(${clanArmor(type, record) ? "Clan" : "Inner Sphere"})`;
   // Patchwork armor: "armor:Patchwork", then each location's type before its points (Tactical Operations: AUE p.189).
   const patchwork = patchworkActive(record);
   put("armor", patchwork ? "Patchwork" : armorWords(ch.armorType));
@@ -185,7 +196,7 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
     // A special munition's bin is named by the launcher it is loaded for ("IS Ammo LRM-15 Artemis-capable"): MegaMek has an item for each.
     const standard = row?.kind === "ammunition" ? loadedAsOf(m, row, record, catalog) : undefined;
     const munition = row && standard ? munitionName(row, standard) : undefined;
-    return `${facing ?? munition ?? (row ? megamekName(row) : m.name)}${m.rear && facing === undefined ? " (R)" : ""}${turret ? " (T)" : ""}${pods.has(m.id) ? " (OMNIPOD)" : ""}${size}${armoredIds.has(m.id) ? " (ARMORED)" : ""}`;
+    return `${facing ?? munition ?? machineGunArrayName(m, record.mounts) ?? (row ? megamekName(row) : m.name)}${m.rear && facing === undefined ? " (R)" : ""}${turret ? " (T)" : ""}${pods.has(m.id) ? " (OMNIPOD)" : ""}${size}${armoredIds.has(m.id) ? " (ARMORED)" : ""}`;
   };
   // Armored slots of the fixed parts (engine, gyro, cockpit, actuators): an armored component linked to no item stands for that many slots of the part
   // its `armors` names, in its location. MegaMek marks each such slot's line "(ARMORED)"; the first slots of the part get the marks.
