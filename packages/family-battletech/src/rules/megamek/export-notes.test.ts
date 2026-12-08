@@ -34,11 +34,10 @@ describe("the warnings of a download for MegaMekLab", () => {
     expect(toMtf({ ...strider(), year: 3050 }, catalog).warnings).toEqual([]);
   });
 
-  it("warns above rules level 3 (Advanced), which MegaMek's files do not go past", () => {
-    expect(blk({ rulesLevel: "advanced" })).toBe("");
-    for (const rulesLevel of ["experimental", "licensed-noncanon", "fan-made", "unlimited"] as const) {
-      expect(blk({ rulesLevel })).toMatch(/rules level 3 \(Advanced\)/);
-      expect(toMtf({ ...strider(), year: 3050, rulesLevel }, catalog).warnings.join(" ")).toMatch(/rules level 3 \(Advanced\)/);
+  it("has no warning for any rules level: MegaMek's files go up to 5, and every level of ours is written within that", () => {
+    for (const rulesLevel of ["advanced", "experimental", "licensed-noncanon", "fan-made", "unlimited"] as const) {
+      expect(blk({ rulesLevel })).toBe("");
+      expect(toMtf({ ...strider(), year: 3050, rulesLevel }, catalog).warnings).toEqual([]);
     }
   });
 
