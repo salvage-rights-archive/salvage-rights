@@ -92,10 +92,10 @@ describe("Importing a Mordel file on the Classic home", () => {
     renderClassic();
     await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(STRIDER, "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: /Test Strider/ })).toBeTruthy();
-    await user.selectOptions(screen.getByLabelText("Rules level"), "experimental");
+    await user.clear(screen.getByLabelText("Year"));
     const create = vi.spyOn(URL, "createObjectURL").mockImplementation(() => "blob:x");
     await user.click(screen.getByRole("button", { name: "Download for MegaMekLab (.mtf)" }));
-    expect(screen.getByText(/^This unit does not convert cleanly\./).textContent).toMatch(/rules level 3 \(Advanced\)/);
+    expect(screen.getByText(/^This unit does not convert cleanly\./).textContent).toMatch(/the file says 3150/);
     create.mockRestore();
   });
 

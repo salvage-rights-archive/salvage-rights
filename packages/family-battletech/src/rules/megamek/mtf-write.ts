@@ -7,7 +7,6 @@ import { ARMOR as ARMOR_TYPES, STRUCTURE_TYPES } from "../../data/chassis";
 import { LOCATION_NAMES, armorTypeAt, donorTons, layout, patchworkActive, walkMP } from "../mech";
 import type { LocationCode, MechRecord, Mount } from "../mech";
 import { altNameFacing } from "../alt-names";
-import { lowestLevelFor } from "../levels";
 import { MEGAMEK_LEVELS, NO_YEAR, commonWarnings } from "./export-notes";
 import { loadedAsOf, munitionName } from "./munitions";
 import { megamekName } from "./names";
@@ -225,5 +224,5 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   }
   const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "unit"}.mtf`;
   const text = `${lines.join("\n").replace(/\n{3,}/g, "\n\n")}\n`;
-  return { fileName, text, warnings: commonWarnings([record.rulesLevel, lowestLevelFor(record, catalog)], record.year, record.mounts, catalog, text) };
+  return { fileName, text, warnings: commonWarnings(record.year, record.mounts, catalog, text) };
 }

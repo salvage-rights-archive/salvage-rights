@@ -47,9 +47,9 @@ describe("Download for MegaMekLab (.blk)", () => {
   });
 
   it("alerts the player to a vehicle that will not convert cleanly, and still downloads it", async () => {
-    await (await openVehicleStorage()).save({ ...hephaestusPrime(), rulesLevel: "experimental" });
+    await (await openVehicleStorage()).save({ ...hephaestusPrime(), year: null });
     expect(await download("heph")).toMatch(/<UnitType>/);
-    expect(screen.getByRole("alert").textContent).toMatch(/^This unit does not convert cleanly\. .*rules level 3 \(Advanced\)/);
+    expect(screen.getByRole("alert").textContent).toMatch(/^This unit does not convert cleanly\. .*the file says 3150/);
   });
 
   it("marks an OmniVehicle's configuration on screen as an Omni file with its pods", async () => {
