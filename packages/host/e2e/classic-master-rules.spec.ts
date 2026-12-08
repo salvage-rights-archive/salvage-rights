@@ -36,7 +36,7 @@ async function buildUnderTheEdition(page: Page, name: string) {
 
 test("pick Master Rules, Revised, see a form with the edition's own rules levels and no year or era, and build a 50-ton 'Mech with BV1 and the book's cost cite", async ({ page }) => {
   await page.goto(HOME);
-  await expect(page.getByLabel("Edition", { exact: true }).locator("option")).toHaveText(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)"]);
+  await expect(page.getByLabel("Edition", { exact: true }).locator("option")).toHaveText(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules, Revised", "Master Rules (1998)"]);
   await page.getByLabel("Edition", { exact: true }).selectOption("master-rules-revised");
   const form = page.getByRole("form", { name: "Build a new one" });
   await expect(page.getByText("Play and construction: BattleTech Master Rules, Revised Edition (FanPro), FanPro 35000, errata 1 October 2004.")).toBeVisible();
@@ -136,7 +136,7 @@ test("copy a unit to Total Warfare and back, from the editor and from the saved 
   const dialog = page.getByRole("dialog", { name: /^Copy Relay to another edition$/ });
   await expect(dialog).toBeVisible();
   await expect(dialog.getByLabel("Copy to")).toBeFocused();
-  await expect(dialog.getByLabel("Copy to").locator("option")).toHaveText(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules (1998)"]);
+  await expect(dialog.getByLabel("Copy to").locator("option")).toHaveText(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules (1998)"]);
   await expect(dialog).toContainText("has everything this unit uses");
   const results = await new AxeBuilder({ page }).analyze();
   expect(results.violations, "the copy dialog").toEqual([]);
@@ -313,7 +313,7 @@ test("copy a tank to Total Warfare and back, from the saved list and from the ed
   await row.getByRole("button", { name: "Copy to another edition: Relay Tank" }).click();
   const dialog = page.getByRole("dialog", { name: /^Copy Relay Tank to another edition$/ });
   await expect(dialog.getByLabel("Copy to")).toBeFocused();
-  await expect(dialog.getByLabel("Copy to").locator("option")).toHaveText(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules (1998)"]);
+  await expect(dialog.getByLabel("Copy to").locator("option")).toHaveText(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules (1998)"]);
   await dialog.getByLabel("Copy to").selectOption("total-warfare");
   await expect(dialog.getByRole("list", { name: "What Total Warfare / TechManual does not have" })).toContainText("A year");
   const results = await new AxeBuilder({ page }).analyze();
@@ -434,7 +434,7 @@ test("copy a ProtoMech to Total Warfare and back, from the saved list and from t
   await row.getByRole("button", { name: "Copy to another edition: Relay Proto" }).click();
   const dialog = page.getByRole("dialog", { name: /^Copy Relay Proto to another edition$/ });
   await expect(dialog.getByLabel("Copy to")).toBeFocused();
-  await expect(dialog.getByLabel("Copy to").locator("option")).toHaveText(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual"]);
+  await expect(dialog.getByLabel("Copy to").locator("option")).toHaveText(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual"]);
   await dialog.getByLabel("Copy to").selectOption("total-warfare");
   await expect(dialog.getByRole("list", { name: "What Total Warfare / TechManual does not have" })).toContainText("A year");
   const results = await new AxeBuilder({ page }).analyze();

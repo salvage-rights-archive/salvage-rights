@@ -36,17 +36,17 @@ describe("heavy plasma rifle (Core Rulebook printed pp. 189, 248)", () => {
   });
 });
 
-describe("plasma rifle Battle Values (Core Rulebook Errata v0.1, Battle Value Update, printed p. 1)", () => {
+describe("plasma rifle Battle Values (Core Rulebook Errata v0.2, 3 November 2026, Battle Value Update, printed p. 1)", () => {
   const offense = (name: string, ammo: string) => {
     const record = load([entry(1, name, "RA", 3), entry(2, ammo, "LT", 1)]);
     const bv = battleValue(record, catalog);
     return { weapon: bv.offensive.weapons.map((w) => w.unmodifiedBv), ammunition: bv.offensive.ammunition, unvalued: bv.unvalued.map((u) => u.name) };
   };
-  it("values the heavy plasma rifle at 278 and a ton of its ammunition at 35", () => {
-    expect(offense("Heavy Plasma Rifle", "Heavy Plasma Rifle (Ammo 8)")).toEqual({ weapon: [278], ammunition: 35, unvalued: [] });
+  it("values the heavy plasma rifle at 246 and a ton of its ammunition at 31", () => {
+    expect(offense("Heavy Plasma Rifle", "Heavy Plasma Rifle (Ammo 8)")).toEqual({ weapon: [246], ammunition: 31, unvalued: [] });
   });
-  it("values the light plasma rifle at 96 and a ton of its ammunition at 12", () => {
-    expect(offense("Light Plasma Rifle", "Light Plasma Rifle (Ammo 20)")).toEqual({ weapon: [96], ammunition: 12, unvalued: [] });
+  it("values the light plasma rifle at 112 and a ton of its ammunition at 14", () => {
+    expect(offense("Light Plasma Rifle", "Light Plasma Rifle (Ammo 20)")).toEqual({ weapon: [112], ammunition: 14, unvalued: [] });
   });
 });
 

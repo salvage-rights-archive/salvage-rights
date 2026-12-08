@@ -330,7 +330,7 @@ describe("the shelf and the copy to another edition", () => {
     renderShelf();
     await user.click(await screen.findByRole("button", { name: "Copy to another edition: Anvil A1" }));
     const dialog = await screen.findByRole("dialog", { name: "Copy Anvil A1 to another edition" });
-    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules (1998)", "Rules of Warfare (1995)"]);
+    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules (1998)", "Rules of Warfare (1995)"]);
     await user.keyboard("{Escape}");
     cleanup();
     await save(tank({ id: "t3", name: { chassis: "Bolt", model: "B1" } }, TW));

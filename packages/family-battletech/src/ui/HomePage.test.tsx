@@ -77,9 +77,9 @@ describe("Classic BattleTech home", () => {
     expect(await screen.findByText("No 'Mechs saved yet.")).toBeTruthy();
     expect(screen.getByRole("link", { name: "Import from Mordel" }).getAttribute("href")).toBe("/battletech/classic/import");
     expect(await rawEdition()).toBeUndefined();
-          expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)", "BattleTech (Fourth Edition)", "Rules of Warfare (1995)"]);
+          expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules, Revised", "Master Rules (1998)", "BattleTech (Fourth Edition)", "Rules of Warfare (1995)"]);
     await user.selectOptions(select, "bcr-tm");
-    expect(screen.getByText(/^Play: BattleTech Core Rulebook \(Catalyst Game Labs\), 2026, first printing, errata v0\.1 \(10 August 2026\)\. Construction: TechManual/)).toBeTruthy();
+    expect(screen.getByText(/^Play: BattleTech Core Rulebook \(Catalyst Game Labs\), 2026, first printing, errata v0\.2 \(3 November 2026\)\. Construction: TechManual/)).toBeTruthy();
     await waitFor(async () => {
       expect(await rawEdition()).toBe("bcr-tm");
     });
@@ -90,8 +90,8 @@ describe("Classic BattleTech home", () => {
     renderHome();
     const select = await screen.findByLabelText<HTMLSelectElement>("Edition");
     expect(within(select).getAllByRole<HTMLOptionElement>("option").map((o) => [o.value, o.textContent])).toEqual([
-      ["total-warfare", "Total Warfare / TechManual"],
       ["bcr-tm", "Core Rulebook (BCR) / TechManual"],
+      ["total-warfare", "Total Warfare / TechManual"],
       ["master-rules-revised", "Master Rules, Revised"],
       ["master-rules-1998", "Master Rules (1998)"],
       ["fourth-edition", "BattleTech (Fourth Edition)"],

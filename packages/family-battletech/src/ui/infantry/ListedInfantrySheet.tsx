@@ -2,7 +2,7 @@
 // drawing in the arrangement of the book's Infantry Record Sheet, 1700 by 2200 units like the other Classic sheets. One strip of 28 boxes with the damage the platoon deals at each number of troopers
 // left (p. 62), the book's two marks for where a Clan platoon and an Inner Sphere jump platoon start, the boxes beyond the platoon's own count crossed out, the whole range row (the book's printed
 // sheet truncates it), the leg and swarm tables and the swarm hit location table. Pure: it reads nothing but its props. Paper: white, black ink.
-import { bvWord } from "../../data/editions";
+import { bvLabel } from "../../data/editions";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { asksLevels, listedLevel, listedUnits, rulesetOf } from "../../data/rulesets";
 import { DEFAULT_LEVEL, levelRow } from "../../rules/levels";
@@ -47,6 +47,8 @@ export function listedInfantryFacts(record: InfantryRecord, catalog: Catalog): s
   const ruleset = rulesetOf(record.editionId);
   const pages = listedPages(ruleset);
   const listedBv = listedInfantryBv1(record, units);
+  // This book prints no Battle Value of any kind, so the line is left out and no stand-in stands in for one (design s.5).
+  const bvName = bvLabel(record.editionId, "infantry");
   const three = units.levelThree;
   const held = three === undefined ? [] : three.options.filter((o) => record.listed?.options?.includes(o.id) === true && o.for.includes(entry.motive));
   // Where a price or a Battle Value comes from Maximum Tech (a Level Three type or special equipment) its page is that book's, else the Master Rules book's.
@@ -57,7 +59,7 @@ export function listedInfantryFacts(record: InfantryRecord, catalog: Catalog): s
     `${String(troopers)} troopers; movement ${platoonMoveText(entry)}`,
     `Damage ${String(platoonDamage(units, entry, troopers))} at full strength; Gunnery ${String(record.skills.gunnery)}; ${record.antiMech ? "trained against 'Mechs" : "not trained against 'Mechs"}`,
     `Range modifiers by hex from 0: ${row.map((m, hex) => `${String(hex)} ${m === null ? "out" : signed(m)}`).join(", ")}`,
-    `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (${costAt})`}; ${bvWord(record.editionId, "infantry")} ${bv.bv === undefined ? "not printed" : `${String(bv.bv)} (${bvAt})`}`,
+    `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (${costAt})`}${bvName === undefined ? "" : `; ${bvName} ${bv.bv === undefined ? "not printed" : `${String(bv.bv)} (${bvAt})`}`}`,
     ...(bv.notes ?? []),
     // The level the unit is built at and the special equipment of Maximum Tech it carries (pp. 38-42), where the edition has levels.
     ...(asksLevels(ruleset) && three !== undefined ? [`Rules level: ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label}.${held.length === 0 ? "" : ` Special equipment: ${held.map((o) => (o.id === "narc" ? `${o.name} (${String(record.listed?.narc ?? 1)})` : o.id === "field-gun" ? `${o.name} (${String(record.fieldGun.count)})` : o.name)).join(", ")}.`}`] : []),
