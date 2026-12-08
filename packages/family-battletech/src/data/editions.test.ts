@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ALL_EDITIONS, BOOKS, EDITIONS, LEGACY_EDITIONS, bookName, bvHint, bvLabel, bvSpelled, editionName, latestDate, offeredEditions } from "./editions";
+import { ALL_EDITIONS, EDITIONS, LEGACY_EDITIONS, bookName, bvHint, bvLabel, bvSpelled, editionName, latestDate, offeredEditions } from "./editions";
 import { CLASSIC, rulesetOf } from "./rulesets";
 
 describe("bvLabel", () => {

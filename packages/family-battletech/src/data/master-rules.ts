@@ -276,10 +276,19 @@ export interface ReadyMadeDesign {
   name: string;
   /** The name variants the summary cards and scenarios print, where they differ. */
   aliases?: readonly string[];
-  /** The page of the box's sheets PDF (the sheets print no number). */
+  /** The page of the design (the box's sheets PDF, which prints no number, or the design's printed page). */
   sheet: number;
-  year: number;
-  cost: number;
+  /** The year the design prints beside its technology base: a field to sort by, never a date the availability check reads (ruling 29).
+   * Absent where the book prints no year (the Rules of Warfare's pages). */
+  year?: number;
+  /** The C-bill total the design's sheet prints. Absent: the book prints no price. */
+  cost?: number;
+  /** What the design is (default the Fourth Edition's 'Mechs). */
+  family?: "mech" | "omni" | "vehicle";
+  /** The book the design is printed in (default the Fourth Edition's box). */
+  book?: string;
+  /** The other printing of the same design, where a second book prints it too. */
+  also?: { book: string; sheet: number };
   /** What the sheet prints where the app holds the table's figure instead, in our words. */
   slips?: readonly string[];
 }
