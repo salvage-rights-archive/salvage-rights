@@ -110,3 +110,11 @@ export function writtenFor(row: QuirkRow, name: { chassis: string; model: string
   const model = name?.model.trim().toUpperCase() ?? "";
   return designs.some((d) => chassis === d.chassis.toLowerCase() || model.startsWith(d.model.slice(0, d.model.indexOf("-") + 1)));
 }
+
+/** A weapon's printed heat with its quirks' fixed changes (never lowered under 1), marked "*". Unchanged where no quirk changes
+ * heat, where the figure is not a plain number, and where a weapon that makes none would have it lowered. */
+export function quirkedHeat(heat: string, quirks: readonly string[] | undefined): string {
+  const change = (quirks ?? []).reduce((sum, id) => sum + (quirkRow(id, "weapon")?.heat ?? 0), 0);
+  if (change === 0 || !/^\d+$/.test(heat) || (change < 0 && Number(heat) === 0)) return heat;
+  return `${String(change > 0 ? Number(heat) + change : Math.max(1, Number(heat) + change))}*`;
+}

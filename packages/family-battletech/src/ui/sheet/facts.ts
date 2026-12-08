@@ -18,6 +18,9 @@ import { armorTypeAt, layout as buildLayout, locationName, mechTypeOf, patchwork
 import { configurationLevel } from "../../rules/omni";
 import { equipmentItems, heatSinkCapacity, mascOf, movementPenalty, penalisedMovement, tsmOf } from "../../rules/walk";
 import type { Layout, LocationCode, MechRecord } from "../../rules/mech";
+import { quirkedHeat } from "../../rules/quirks";
+import { HEAT_KEY, sheetQuirks } from "./quirks";
+import type { SheetQuirks } from "./quirks";
 
 export const DASH = "—";
 
@@ -50,6 +53,10 @@ export interface GothicFacts {
 }
 
 export interface SheetFacts {
+  /** The unit's design quirks, where it has any. */
+  quirks?: SheetQuirks;
+  /** Set where a heat figure of the inventory is a quirk's, saying what its mark means. */
+  heatKey?: string;
   game: GameId;
   gothic: GothicFacts | undefined;
   title: string;
@@ -128,7 +135,9 @@ export function editionLine(editionId: string, ruleset: ReturnType<typeof rulese
   return printing === undefined ? editionName(editionId) : `${editionName(editionId)} (${printing})`;
 }
 
-export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazzle?: boolean } = {}): SheetFacts {
+export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazzle?: boolean; quirksInPlay?: boolean } = {}): SheetFacts {
+  const quirks = mechSheetQuirks(record, catalog);
+  const lines = inventoryLines(record, catalog, options.quirksInPlay ? (mount, printed) => quirkedHeat(printed, mount.quirks) : undefined);
   const ruleset = rulesetOf(record.editionId);
   const gothic = ruleset.game === "gothic";
   const walk = walkMP(record);
@@ -199,7 +208,9 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     bvLabel: bvLabel(record.editionId, mechTypeOf(record).id),
     level: asksLevels(ruleset) ? levelRow(record.omni ? configurationLevel(record, catalog) : levelOfRecord(record, catalog), ruleset).label : undefined,
     year: record.year === null ? undefined : String(record.year),
-    inventory: gothic && options.dazzle === true ? withDazzle(inventoryLines(record, catalog)) : inventoryLines(record, catalog),
+    inventory: gothic && options.dazzle === true ? withDazzle(lines) : lines,
+    ...(quirks === undefined ? {} : { quirks }),
+    ...(lines.some((line) => line.heat.endsWith("*")) ? { heatKey: HEAT_KEY } : {}),
     ammo,
     battleValue: isBase ? DASH : imported !== undefined ? imported.toLocaleString("en-US") : `${computed?.complete === false ? "at least " : ""}${(computed?.total ?? 0).toLocaleString("en-US")}`,
     battleValueFrom: isBase ? (total === null ? "the base has none" : `the base has none; pod space ${String(Math.round((record.tons - total) * 1000) / 1000)} tons`) : imported !== undefined ? (record.source?.kind === "book" ? "as printed on the sheet" : "mordel.net") : "calculated, pilot 4/5",
@@ -236,3 +247,11 @@ function quadveeVehicleMode(record: MechRecord, walk: number, run: number): stri
 
 /** A movement figure with its best case in brackets, `8 [10]`, when the myomer gives one. */
 export const bracketed = (value: string, best: string | undefined) => (best === undefined ? value : `${value} [${best}]`);
+
+/** The 'Mech's quirks as its sheet words them, a weapon's with its name and location code. */
+export function mechSheetQuirks(record: MechRecord, catalog: Catalog): SheetQuirks | undefined {
+  return sheetQuirks(record, (mount) => {
+    const name = (mount.equipmentId === null ? undefined : catalog.rowFor(mount.equipmentId, record.editionId)?.name) ?? mount.name;
+    return mount.location === null ? name : `${name}, ${mount.location}`;
+  });
+}
