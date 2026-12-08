@@ -382,5 +382,7 @@ export const FOURTH_EDITION_READY_MADE_LIST: readonly ReadyMadeDesign[] = FOURTH
   sheet: spec.sheet,
   year: spec.year,
   cost: spec.cost,
+  // The box's book of sheets, so a record's cite is read as the design's own and no other edition's sheet of the same number is (facts.ts).
+  book: FOURTH_EDITION_SHEETS,
   slips: spec.slips,
 }));

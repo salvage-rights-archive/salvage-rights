@@ -11,8 +11,10 @@ import { rulesetOf } from "../../data/rulesets";
 import { CONSCIOUSNESS, HEAT_EFFECTS } from "../../data/sheet";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
+import { copyToEdition } from "../../rules/copy-edition";
 import { bipedRecord, mount } from "../../rules/fixtures";
 import type { MechRecord } from "../../rules/mech";
+import { readyMadeOf } from "../../rules/third-edition-ready-made";
 import RecordSheet from "./RecordSheet";
 import { sheetFacts } from "./facts";
 
@@ -98,6 +100,17 @@ describe("the Third Edition's sheet", () => {
     // The box's single sinks are the line the sheet prints, and the heat data block names them.
     expect(container.textContent).toContain("Single Heat Sinks: 10 (10)");
     expect(container.textContent).not.toContain("Year:");
+  });
+});
+
+describe("the year a design's sheet prints", () => {
+  it("prints its own sheet's year, and no year for another book's sheet of the same number", () => {
+    // The box's sheets print a year beside Technology Base (audit s. 10): the list names it by the sheet the record cites.
+    const locust = readyMadeOf("third-edition-sheet-lct-1v", catalog);
+    expect([sheetFacts(locust, catalog).year, locust.year]).toEqual(["2499", null]);
+    // The Fourth Edition numbers its sheets 2 to 29, so a copy keeps its own cite and finds no design of that book there: no year is printed.
+    const copy = copyToEdition(locust, "fourth-edition", catalog).record;
+    expect([copy.editionId, sheetFacts(copy, catalog).year]).toEqual(["fourth-edition", undefined]);
   });
 });
 
