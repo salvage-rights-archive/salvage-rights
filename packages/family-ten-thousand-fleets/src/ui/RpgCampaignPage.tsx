@@ -56,6 +56,9 @@ export default function RpgCampaignPage() {
     missionsOf(ARCS[0]?.id ?? "")[0]?.id ?? "",
   );
   const [saveProblem, setSaveProblem] = useState("");
+  // Whose saved run has been read. Until it is this character's, a new run must not be started: the read would
+  // arrive afterwards and clear it, and the new run would be written over a saved one not yet seen.
+  const [readFor, setReadFor] = useState<string>();
 
   const chosenId = params.get("id") ?? characters[0]?.id;
   const saved = characters.find((entry) => entry.id === chosenId);
@@ -65,9 +68,12 @@ export default function RpgCampaignPage() {
     let live = true;
     void (async () => {
       if (storage === undefined || character === undefined) return;
-      const found = await storage.getCampaign(character.id);
+      const found = await storage
+        .getCampaign(character.id)
+        .catch(() => undefined);
       if (!live) return;
       setCampaign(found);
+      setReadFor(character.id);
       setLast(undefined);
     })();
     return () => {
@@ -267,7 +273,7 @@ export default function RpgCampaignPage() {
               type="button"
               className="tkf-button"
               onClick={begin}
-              disabled={storage === undefined}
+              disabled={storage === undefined || readFor !== character.id}
             >
               Start{" "}
               {ARCS.find((arc) => arc.id === pendingArc)?.name ??

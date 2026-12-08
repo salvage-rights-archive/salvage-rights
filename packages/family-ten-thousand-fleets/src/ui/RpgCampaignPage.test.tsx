@@ -3,13 +3,33 @@ import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter } from "react-router";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { createCharacter } from "../data/rpg";
 import RpgCampaignPage from "./RpgCampaignPage";
 import { openTkfStorage } from "./storage";
 
+// Holds back the read of the saved run, as a slow device does, until a test lets it go.
+const held = vi.hoisted(() => ({ read: Promise.resolve() }));
+vi.mock("./storage", async (original) => {
+  const real = await original<typeof import("./storage")>();
+  return {
+    ...real,
+    openTkfStorage: async () => {
+      const storage = await real.openTkfStorage();
+      return {
+        ...storage,
+        getCampaign: async (id: string) => {
+          await held.read;
+          return storage.getCampaign(id);
+        },
+      };
+    },
+  };
+});
+
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();
+  held.read = Promise.resolve();
 });
 
 afterEach(cleanup);
@@ -34,9 +54,13 @@ describe("the campaign page", () => {
       </MemoryRouter>,
     );
 
-    await user.click(
-      await screen.findByRole("button", { name: "Start Hard Burn" }),
-    );
+    const start = await screen.findByRole("button", {
+      name: "Start Hard Burn",
+    });
+    await waitFor(() => {
+      expect(start.hasAttribute("disabled")).toBe(false);
+    });
+    await user.click(start);
 
     expect(
       await screen.findByRole("heading", { name: "The drop" }),
@@ -62,6 +86,37 @@ describe("the campaign page", () => {
       const state = await storage.getCampaign("hero");
       expect(state?.sceneIndex).toBe(2);
       expect(state?.log).toHaveLength(2);
+    });
+  });
+
+  it("does not offer to start a run until it has read the saved one", async () => {
+    let letGo = (): void => undefined;
+    held.read = new Promise<void>((resolve) => {
+      letGo = resolve;
+    });
+    const storage = await openTkfStorage();
+    await storage.saveCharacter(
+      createCharacter({
+        id: "hero",
+        name: "Vee",
+        raceId: "human",
+        backgroundId: "cadet",
+        xp: 0,
+      }),
+    );
+    render(
+      <MemoryRouter initialEntries={["/?id=hero"]}>
+        <RpgCampaignPage />
+      </MemoryRouter>,
+    );
+
+    const start = await screen.findByRole("button", {
+      name: "Start Hard Burn",
+    });
+    expect(start.hasAttribute("disabled")).toBe(true);
+    letGo();
+    await waitFor(() => {
+      expect(start.hasAttribute("disabled")).toBe(false);
     });
   });
 });
