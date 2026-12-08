@@ -235,6 +235,9 @@ export interface EditionRules {
   /** Items the book lets split between two locations beside the catalog rows that say `splittable`, by catalog id stem: the Rules of Warfare
    * p. 102 names the Long Tom among the artillery that may split, where the 1998 book's list (p. 120) does not. */
   splitExtra?: string[];
+  /** The only items the book lets split between two locations, by catalog id stem, where it allows fewer than the catalog marks
+   * (BattleTech, Third Edition p. 43: the AC/20 alone). Absent: every row the catalog marks `splittable`, plus `splitExtra`. */
+  splitOnly?: string[];
   /** Its cost tables (pp. 149-151): their pages, and the prices that differ from the current ones (data/cost-master-rules.ts). */
   cost: EditionCost;
   /** The edition whose cost tables price this one's units, where its own book prints none: the Fourth Edition prints one price on each of its box's

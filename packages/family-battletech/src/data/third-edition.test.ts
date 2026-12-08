@@ -97,6 +97,16 @@ describe("the Third Edition edition", () => {
     for (const id of ABSENT) expect([id, rowOffered({ id }, EDITION)], id).toEqual([id, false]);
   });
 
+  it("offers nothing of the Compendium's lists beyond its own rows and parts", () => {
+    // The whole of both lists, not a sample: every key the next newer book lists is offered here only when it is one of this book's.
+    const mine = ruleset().equipment ?? new Map();
+    const rows = new Set<string>([...ROWS, ...AMMO, ...BESIDE_THE_TABLE.map(([id]) => id)]);
+    for (const id of rulesetOf("rules-of-warfare").equipment?.keys() ?? []) expect([id, mine.has(id)], id).toEqual([id, rows.has(id)]);
+    const myParts = ruleset().parts ?? new Map();
+    const parts = new Set(PARTS.map(([key]) => key));
+    for (const key of rulesetOf("rules-of-warfare").parts?.keys() ?? []) expect([key, myParts.has(key)], key).toEqual([key, parts.has(key)]);
+  });
+
   it("offers the eight chassis parts its construction chapter prints, and nothing later", () => {
     expect(PARTS).toHaveLength(8);
     for (const [key, page] of PARTS) expect([key, part(key)], key).toEqual([key, { level: "standard", book: BOOK, page }]);
