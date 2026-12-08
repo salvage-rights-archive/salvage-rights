@@ -523,6 +523,6 @@ export function toBlk(record: VehicleRecord, catalog: Catalog): { fileName: stri
   // Items said by the blocks themselves (the dual and chin turrets, and what went to the transporters) are not lines to name.
   const named = record.mounts.filter((m) => !carried.has(m) && stemOf(m.equipmentId ?? "") !== TURRET_ITEMS.second && stemOf(m.equipmentId ?? "") !== TURRET_ITEMS.chin);
   warnings.push(...commonWarnings(record.year, named, catalog, text));
-  warnings.push(...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? [])));
+  warnings.push(...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks));
   return { fileName, text, warnings };
 }

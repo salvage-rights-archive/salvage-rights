@@ -1,16 +1,24 @@
 // What the rest of the tool asks about design quirks. The two scopes share some codes, so every lookup takes the scope.
+import type { RulesLevel } from "../data/chassis";
 import { QUIRKS } from "../data/quirks";
-import type { QuirkRow, QuirkUnit, UnitQuirk } from "../data/quirks";
+import { APOCRYPHAL } from "../data/quirks-apocryphal";
+import { levelAtLeast } from "./levels";
+import type { CustomQuirk, QuirkRow, QuirkUnit, UnitQuirk } from "../data/quirks";
 import { rulesetOf } from "../data/rulesets";
 
-export { isUnitQuirks, isWeaponQuirks } from "./quirk-shape";
+export { isCustomQuirk, isCustomQuirks, isUnitQuirks, isWeaponQuirks } from "./quirk-shape";
 
 export type QuirkScope = "unit" | "weapon";
 
-const BY_KEY = new Map(QUIRKS.map((q) => [`${q.scope}|${q.id}`, q]));
+const BY_KEY = new Map([...QUIRKS, ...APOCRYPHAL].map((q) => [`${q.scope}|${q.id}`, q]));
 
 export function quirkRow(id: string, scope: QuirkScope): QuirkRow | undefined {
   return BY_KEY.get(`${scope}|${id}`);
+}
+
+/** The quirk a code on a unit means: the unit's own definition for a custom one, else the table's row. */
+export function quirkOf(id: string, scope: QuirkScope, custom: readonly CustomQuirk[] | undefined): QuirkRow | CustomQuirk | undefined {
+  return custom?.find((q) => q.id === id && q.scope === scope) ?? quirkRow(id, scope);
 }
 
 /** Quirks belong to the current Classic rules: an older edition builds from its own books, and Gothic has none. */
@@ -35,12 +43,16 @@ function cost(row: QuirkRow, unit: QuirkUnit, damage: number | undefined): numbe
 }
 
 /** Positive and negative points, apart. A code the table does not know counts for nothing. */
-export function quirkPoints(ids: readonly QuirkEntry[], unit: QuirkUnit): { positive: number; negative: number } {
+export function quirkPoints(ids: readonly QuirkEntry[], unit: QuirkUnit, custom?: readonly CustomQuirk[]): { positive: number; negative: number } {
   const totals = { positive: 0, negative: 0 };
   const charged = new Set<string>();
   for (const entry of ids) {
-    const row = quirkRow(entry.id, entry.scope);
+    const row = quirkOf(entry.id, entry.scope, custom);
     if (row === undefined) continue;
+    if (!("units" in row)) {
+      totals[row.kind] += row.points ?? 0;
+      continue;
+    }
     if (row.once !== undefined) {
       const key = row.aType ? `${row.once}|${entry.weapon ?? ""}` : row.once;
       if (charged.has(key)) continue;
@@ -56,4 +68,45 @@ export function reputationFactor(quirks: readonly UnitQuirk[] | undefined, clan:
   if (clan || quirks === undefined) return 1;
   if (quirks.some((q) => q.id === "good_rep_2")) return 1.2;
   return quirks.some((q) => q.id === "good_rep_1") ? 1.1 : 1;
+}
+
+interface Carrier {
+  customQuirks?: CustomQuirk[] | undefined;
+  quirks?: UnitQuirk[] | undefined;
+  mounts?: { quirks?: string[] | undefined }[];
+  base?: { mounts: { quirks?: string[] | undefined }[] };
+  configurations?: { mounts: { quirks?: string[] | undefined }[] }[];
+}
+
+/** A unit or chassis without the definitions nothing on it names any more. The same object where there is nothing to drop. */
+export function pruneCustomQuirks<T>(doc: T): T {
+  const unit = doc as T & Carrier;
+  if (!unit.customQuirks) return doc;
+  const lists = [unit.mounts, unit.base?.mounts, ...(unit.configurations ?? []).map((c) => c.mounts)];
+  const used = new Set([...(unit.quirks ?? []).map((q) => q.id), ...lists.flatMap((list) => (list ?? []).flatMap((m) => m.quirks ?? []))]);
+  const kept = unit.customQuirks.filter((q) => used.has(q.id));
+  if (kept.length === unit.customQuirks.length && kept.length > 0) return doc;
+  const out = { ...unit };
+  if (kept.length > 0) out.customQuirks = kept;
+  else delete out.customQuirks;
+  return out;
+}
+
+/** Puts a custom definition on a unit that does not carry it yet. */
+export function defineQuirk(unit: { customQuirks?: CustomQuirk[] }, define: CustomQuirk | undefined): void {
+  if (define && !unit.customQuirks?.some((q) => q.id === define.id)) unit.customQuirks = [...(unit.customQuirks ?? []), { ...define }];
+}
+
+/** Apocryphal quirks are Licensed non-canon level. */
+export function apocryphalOffered(level: RulesLevel | undefined): boolean {
+  return level !== undefined && levelAtLeast(level, "licensed-noncanon");
+}
+
+/** Whether a unit is one of the designs an apocryphal quirk names, by its chassis name or its model code. A system's quirk fits any unit. */
+export function writtenFor(row: QuirkRow, name: { chassis: string; model: string } | undefined): boolean {
+  const designs = row.apocryphal?.designs;
+  if (!designs) return true;
+  const chassis = name?.chassis.trim().toLowerCase() ?? "";
+  const model = name?.model.trim().toUpperCase() ?? "";
+  return designs.some((d) => chassis === d.chassis.toLowerCase() || model.startsWith(d.model.slice(0, d.model.indexOf("-") + 1)));
 }

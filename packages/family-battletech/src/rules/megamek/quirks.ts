@@ -1,8 +1,8 @@
 // Design quirks in MegaMek's unit files. A .mtf has one "quirk:<code>[:detail]" line a unit quirk and one
 // "weaponquirk:<code>:<location>:<slot>:<weapon>" line a weapon quirk; a .blk has the same words, without the keys, in its <quirks> and
 // <weaponQuirks> blocks. The codes are MegaMek's and are the ids of data/quirks.ts; one not in the table is kept as it came.
-import type { UnitQuirk } from "../../data/quirks";
-import { quirkRow } from "../quirks";
+import type { CustomQuirk, UnitQuirk } from "../../data/quirks";
+import { quirkOf, quirkRow } from "../quirks";
 import type { QuirkScope } from "../quirks";
 
 export interface WeaponQuirkLine {
@@ -50,10 +50,10 @@ export const weaponQuirkWords = (q: WeaponQuirkLine): string => `${q.id}:${q.loc
 export const noSuchWeaponNote = (q: WeaponQuirkLine): string => `A weapon quirk (${q.id}) names ${q.weapon} in ${q.location} slot ${String(q.slot)}, where the file has no such weapon; it is left out.`;
 
 /** Whether a quirk can go into a MegaMek file; an unknown code goes back as it came. */
-export const written = (id: string, scope: QuirkScope): boolean => quirkRow(id, scope)?.noFile !== true;
+export const written = (id: string, scope: QuirkScope): boolean => !id.startsWith("custom_") && quirkRow(id, scope)?.noFile !== true;
 
 /** One warning for each quirk the file has to go without. */
-export function quirkWarnings(unit: readonly UnitQuirk[], weapon: readonly string[]): string[] {
+export function quirkWarnings(unit: readonly UnitQuirk[], weapon: readonly string[], custom?: readonly CustomQuirk[]): string[] {
   const left = [...unit.map((q) => ({ id: q.id, scope: "unit" as const })), ...weapon.map((id) => ({ id, scope: "weapon" as const }))].filter((q) => !written(q.id, q.scope));
-  return [...new Set(left.map((q) => `${quirkRow(q.id, q.scope)?.name ?? q.id} has no MegaMek code, so it is not in the file.`))];
+  return [...new Set(left.map((q) => `${quirkOf(q.id, q.scope, custom)?.name ?? q.id} has no MegaMek code, so it is not in the file.`))];
 }

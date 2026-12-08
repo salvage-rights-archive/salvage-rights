@@ -2,6 +2,7 @@
 // (for Undo and Redo) lives here, everything else is derived from the current record, and each panel gets what it shows and an `onEdit(change)` callback.
 // What is saved may also be an OmniVehicle chassis: the page then holds the chassis, shows the base or one configuration as an ordinary vehicle, and writes
 // each edit back into the base or that configuration (rules/omni-core.ts `applyEditToDoc`), with the tabs, comparison and breakage readout the 'Mech editor shares.
+import VehicleQuirks from "./VehicleQuirks";
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
@@ -123,6 +124,7 @@ export function targetFor(where: Finding["where"], record: VehicleRecord): strin
   if (field === "armor.tons" || field === "armor.points") return "field-armor-tons";
   if (field.startsWith("armor.points.")) return locationFieldId(field.slice("armor.points.".length));
   if (field === "mounts") return "vehicle-equipment";
+  if (field === "quirks") return "field-quirks";
   return undefined;
 }
 
@@ -371,6 +373,7 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
           <VehicleLevelThree record={record} onEdit={onEdit} fixed={fixedHere} />
           <HeatPanel record={record} catalog={catalog} onEdit={onEdit} />
           <VehicleOfficialPanel key={record.id} record={record} onEdit={onEdit} />
+          <VehicleQuirks record={record} catalog={catalog} onEdit={onEdit} fixed={fixedHere} />
         </div>
         <ArmorPanel
           record={record}

@@ -1,6 +1,6 @@
 // What the family keeps on the device: the Mordel key, the chosen edition and the saved 'Mechs. One store, three kinds
 // of key. Nothing here logs, and a stored 'Mech that cannot be read is reported, never thrown or dropped.
-import { isUnitQuirks, isWeaponQuirks } from "../rules/quirk-shape";
+import { isCustomQuirk, isCustomQuirks, isUnitQuirks, isWeaponQuirks } from "../rules/quirk-shape";
 import { openStore } from "@salvage-rights/shared";
 import type { Store } from "@salvage-rights/shared";
 import { DEFAULT_EDITION, currentEditionId, offeredEditions } from "../data/editions";
@@ -263,10 +263,16 @@ export function migrated<T extends { editionId: string }>(record: T): T {
 
 /** A weapon's quirks that are not a list of codes are left off it: the weapon and the unit are still read. */
 function readableQuirks<T>(unit: T): T {
-  const { mounts, base, configurations } = unit as { mounts?: { quirks?: unknown }[]; base?: { mounts?: { quirks?: unknown }[] }; configurations?: { mounts?: { quirks?: unknown }[] }[] };
+  const { customQuirks, mounts, base, configurations } = unit as { customQuirks?: unknown; mounts?: { quirks?: unknown }[]; base?: { mounts?: { quirks?: unknown }[] }; configurations?: { mounts?: { quirks?: unknown }[] }[] };
   const lists = [mounts, base?.mounts, ...(configurations ?? []).map((c) => c.mounts)];
-  if (lists.every((list) => (list ?? []).every((m) => isWeaponQuirks(m.quirks)))) return unit;
+  if (isCustomQuirks(customQuirks) && lists.every((list) => (list ?? []).every((m) => isWeaponQuirks(m.quirks)))) return unit;
   const copy = structuredClone(unit);
+  if (!isCustomQuirks(customQuirks)) {
+    const kept = Array.isArray(customQuirks) ? customQuirks.filter(isCustomQuirk) : [];
+    const target = copy as { customQuirks?: unknown };
+    if (kept.length > 0) target.customQuirks = kept;
+    else delete target.customQuirks;
+  }
   const into = copy as typeof unit & { mounts?: { quirks?: unknown }[]; base?: { mounts?: { quirks?: unknown }[] }; configurations?: { mounts?: { quirks?: unknown }[] }[] };
   for (const list of [into.mounts, into.base?.mounts, ...(into.configurations ?? []).map((c) => c.mounts)]) for (const m of list ?? []) if (!isWeaponQuirks(m.quirks)) delete m.quirks;
   return copy;

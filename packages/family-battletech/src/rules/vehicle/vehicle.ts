@@ -2,8 +2,8 @@
 // arithmetic on the figures in data/vehicle.ts. One record serves every motive type. A record is plain data; nothing here throws on a record it
 // does not understand: a motive type, engine, armor type or location it does not know is kept as it is, and keys this version does not know are
 // kept too, so a record written by a later version survives a round trip through this one.
-import type { UnitQuirk } from "../../data/quirks";
-import { isUnitQuirks, isWeaponQuirks } from "../quirk-shape";
+import type { CustomQuirk, UnitQuirk } from "../../data/quirks";
+import { isCustomQuirk, isUnitQuirks, isWeaponQuirks } from "../quirk-shape";
 import { ARMOR, ENGINE_WEIGHTS, LARGE_ENGINE_WEIGHTS } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
 import { LASER_INSULATOR_IDS } from "../../data/bv";
@@ -71,6 +71,8 @@ export interface VehicleRecord {
   mounts: VehicleMount[];
   /** Design quirks of the whole unit (data/quirks.ts). Absent: none. */
   quirks?: UnitQuirk[];
+  /** The definitions of the custom quirks this unit uses. Absent: none. */
+  customQuirks?: CustomQuirk[];
   official?: OfficialMark;
   omni?: unknown;
   /** What Maximum Tech, Revised (Level Three) adds to the vehicle, under the edition that has it (data/master-rules.ts `EditionVehicleLevelThree`): the turret options and the VTOL's rotor arrangement. The special additions are mounts. */
@@ -214,7 +216,7 @@ function mountOf(v: Record<string, unknown>, index: number): VehicleMount {
   return mount;
 }
 
-const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "cruise", "engine", "turret", "turretTons", "turret2Tons", "armor", "heatSinks", "mounts", "official", "omni", "levelThree", "notes", "picture", "quirks"] as const;
+const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "cruise", "engine", "turret", "turretTons", "turret2Tons", "armor", "heatSinks", "mounts", "official", "omni", "levelThree", "notes", "picture", "quirks", "customQuirks"] as const;
 
 /** The Level Three choices of a stored record: only the shapes this version writes; anything else is dropped. */
 function levelThreeOfRecord(value: unknown): VehicleLevelThree | undefined {
@@ -285,6 +287,8 @@ export function withDefaults(value: unknown, fallbackId = ""): VehicleRecord | u
   if (isNumber(v.turretTons)) record.turretTons = v.turretTons;
   if (isNumber(v.turret2Tons)) record.turret2Tons = v.turret2Tons;
   if (v.quirks !== undefined && isUnitQuirks(v.quirks)) record.quirks = structuredClone(v.quirks as UnitQuirk[]);
+  const custom = Array.isArray(v.customQuirks) ? v.customQuirks.filter(isCustomQuirk) : [];
+  if (custom.length > 0) record.customQuirks = structuredClone(custom as CustomQuirk[]);
   const official = officialOf(v.official);
   if (official) record.official = official;
   if (isObject(v.picture) && isString(v.picture.dataUrl)) record.picture = { dataUrl: v.picture.dataUrl };

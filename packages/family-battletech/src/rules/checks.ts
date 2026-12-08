@@ -4,6 +4,7 @@
 // our own words and state the numbers. `where.field` uses the record's own paths: tons, year, techBase, configuration,
 // chassis.engine, chassis.gyro, chassis.cockpit, chassis.structure, chassis.armorType, chassis.myomer,
 // chassis.heatSinks and armor.<location code>.
+import { mechQuirkSubject, quirkFindings } from "./quirk-checks";
 import {
   ARMOR,
   COCKPITS,
@@ -1766,6 +1767,7 @@ export const CHECKS: Check[] = [
   { id: "umu", editions: "all", run: umuCheck },
   { id: "clan-case", editions: "all", run: clanCaseCheck },
   { id: "split", editions: "all", run: splitCheck },
+  { id: "quirks", editions: "all", run: ({ record, catalog }) => quirkFindings(mechQuirkSubject(record, catalog)) },
 ];
 
 /** The Level Three construction options of a 'Mech (Maximum Tech pp. 62-65): the low-tech internal combustion engine, the utility 'Mech's cargo and critical hit table, the armless 'Mech, the critical space limits, the turrets and armored components. */

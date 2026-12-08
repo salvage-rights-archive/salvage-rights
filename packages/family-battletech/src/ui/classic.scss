@@ -1453,3 +1453,68 @@ a.bt-button {
     margin-top: var(--sr-space-1);
   }
 }
+
+// Design quirks: chosen ones with their Remove button beside them, the lists to choose from, and one row a weapon.
+.bt-quirks__chosen,
+.bt-quirks__weapons {
+  margin: var(--sr-space-2) 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: var(--sr-space-2) 0;
+    border-top: var(--sr-border) solid var(--sr-line);
+  }
+
+  select {
+    min-height: 44px;
+    max-width: 100%;
+    display: block;
+  }
+}
+
+.bt-quirks__chosen li,
+.bt-quirks__carried {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sr-space-2);
+}
+
+.bt-quirks__search,
+.bt-quirks__detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sr-space-1);
+
+  input {
+    min-height: 44px;
+  }
+}
+
+.bt-quirks__list {
+  margin: var(--sr-space-2) 0 0;
+  max-height: 20rem;
+  overflow-y: auto;
+  border: var(--sr-border) solid var(--sr-field-line);
+  border-radius: var(--sr-radius);
+
+  .bt-check input {
+    flex: none;
+  }
+}
+
+.bt-quirks__create {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sr-space-1);
+  margin: var(--sr-space-2) 0 0;
+  border: var(--sr-border) solid var(--sr-field-line);
+  border-radius: var(--sr-radius);
+
+  input,
+  select,
+  textarea {
+    min-height: 44px;
+  }
+}
