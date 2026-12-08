@@ -1,7 +1,8 @@
 // The ready-made units an edition's own book prints, on the home screen under that edition: the Fourth Edition box's twenty-four 'Mechs,
-// grouped under the year each sheet prints (ruling 29), and the Rules of Warfare's 'Mechs, OmniMechs and vehicles of its Technical Readout
-// and CityTech, grouped under the book that prints them. Each row is OFFICIAL as printed (owner ruling 15) and taken into the player's units as
-// a design of this edition. The list is the edition's own (`rules.readyMade`), so no other edition offers it.
+// grouped under the year each sheet prints (ruling 29), the Third Edition box's fourteen, grouped the same way, and the Rules of Warfare's
+// 'Mechs, OmniMechs and vehicles of its Technical Readout and CityTech, grouped under the book that prints them. Each row is OFFICIAL as
+// printed (owner ruling 15) and taken into the player's units as a design of this edition. The list is the edition's own
+// (`rules.readyMade`), so no other edition offers it.
 import type { ReadyMadeDesign } from "../../data/master-rules";
 import type { Ruleset } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
@@ -9,6 +10,7 @@ import { readyMadeOf as fourthEditionReadyMadeOf } from "../../rules/fourth-edit
 import type { MechRecord } from "../../rules/mech";
 import type { OmniChassis } from "../../rules/omni";
 import { readyMadeOf as rulesOfWarfareReadyMadeOf } from "../../rules/rules-of-warfare-ready-made";
+import { readyMadeOf as thirdEditionReadyMadeOf } from "../../rules/third-edition-ready-made";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 
 export type ReadyMadeUnit = MechRecord | VehicleRecord | OmniChassis;
@@ -24,22 +26,31 @@ const groupsOf = (designs: readonly ReadyMadeDesign[]): { key: string; label: st
   return [...new Set(designs.map((design) => design.book ?? ""))].map((book) => ({ key: `book-${book}`, label: book, designs: designs.filter((design) => (design.book ?? "") === book) }));
 };
 
+/** The sheets of the boxes that print a year beside their Technology Base: the Fourth Edition's and the Third Edition's, neither numbering its sheets. */
+const BOXES: Readonly<Record<string, { word: string; sheet: (sheet: number) => string }>> = {
+  "fourth-edition": { word: "twenty-four", sheet: (sheet) => `sheet S ${String(sheet)}` },
+  "third-edition": { word: "fourteen", sheet: (sheet) => `sheet ${String(sheet)}` },
+};
+
 export default function ReadyMadeList({ ruleset, catalog, onAdd }: { ruleset: Ruleset; catalog: Catalog; onAdd: (made: ReadyMadeUnit) => void }) {
   const designs = ruleset.rules?.readyMade ?? [];
   const groups = groupsOf(designs);
-  const byBook = designs.some((design) => design.book !== undefined);
+  const edition = ruleset.edition ?? "";
+  const box = BOXES[edition];
+  const byBook = box === undefined;
   // Each record is built from the design its row shows, found by id, so a row can never take another sheet's figures.
   const take = (id: string) => {
-    const made = byBook ? rulesOfWarfareReadyMadeOf(id, catalog) : fourthEditionReadyMadeOf(id, catalog);
+    const made = edition === "third-edition" ? thirdEditionReadyMadeOf(id, catalog) : byBook ? rulesOfWarfareReadyMadeOf(id, catalog) : fourthEditionReadyMadeOf(id, catalog);
     onAdd({ ...made, id: crypto.randomUUID() });
   };
+  const where = (design: ReadyMadeDesign) => (box === undefined ? `p. ${String(design.sheet)}` : box.sheet(design.sheet));
   return (
     <div className="bt-ready">
       <h3 id="bt-ready-heading">{byBook ? "The book\u2019s ready-made units" : "The box\u2019s ready-made 'Mechs"}</h3>
       <p className="bt-hint">
         {byBook
           ? "The designs the edition\u2019s own books print, each OFFICIAL as printed, grouped under the book it is printed in. One taken is a design of this edition: open it, change it, or copy it to another edition."
-          : "The twenty-four record sheets the box prints, grouped by the year each sheet gives as its Technology Base. One taken is a design of this edition: open it, change it, or copy it to another edition."}
+          : `The ${box?.word ?? ""} record sheets the box prints, grouped by the year each sheet gives as its Technology Base. One taken is a design of this edition: open it, change it, or copy it to another edition.`}
       </p>
       {groups.map((group) => (
         <section key={group.key} aria-labelledby={`bt-ready-${group.key}`}>
@@ -48,7 +59,7 @@ export default function ReadyMadeList({ ruleset, catalog, onAdd }: { ruleset: Ru
             {group.designs.map((design) => (
               <li key={design.id}>
                 <span className="bt-row__text">
-                  <strong>{design.name}</strong>, {byBook ? `p. ${String(design.sheet)}` : `sheet S ${String(design.sheet)}`}, OFFICIAL
+                  <strong>{design.name}</strong>, {where(design)}, OFFICIAL
                 </span>
                 <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
                   Add {design.name}

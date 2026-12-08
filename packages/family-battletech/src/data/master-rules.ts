@@ -264,8 +264,9 @@ export interface EditionRules {
   /** How the book builds its simplified fighter, where it prints such a system (Rules of Warfare p. 70): three weight classes, every weapon
    * forward, a ton of ammunition a weapon, and no heat sinks or control components. Absent: the edition has no such system. */
   fighter?: EditionFighterRules;
-  /** The ready-made designs the edition's own box prints on record sheets, as figures a screen sorts and shows: the Fourth Edition's
-twenty-four 'Mechs (plan fourth-edition, task 3). Absent: the edition's box prints none. */
+  /** The ready-made designs the edition's own book prints, as figures a screen sorts and shows: the Fourth Edition's twenty-four 'Mechs
+   * (plan fourth-edition, task 3), the Third Edition's fourteen (plan third-edition, task 5) and the Rules of Warfare's nineteen. Absent:
+   * the edition prints none. */
   readyMade?: readonly ReadyMadeDesign[];
 }
 

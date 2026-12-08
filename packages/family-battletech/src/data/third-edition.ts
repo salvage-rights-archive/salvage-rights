@@ -6,6 +6,7 @@
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 import { ENGINE_MAKERS, HEAT_EFFECTS } from "./sheet";
+import { THIRD_EDITION_READY_MADE_LIST } from "./third-edition-ready-made";
 
 /** The seventeen rows of the Inner Sphere Weapons Table, p. 44 (audit s. 5). Every figure equals the 1998 catalog row's. */
 const ROWS = [
@@ -60,6 +61,9 @@ export const THIRD_EDITION: EditionDiff = {
     byPath: {
       constructionPage: 42,
       "typePages.mech": 42,
+      // The booklet's sheets carry their own place in the booklet, and the list names the book of sheets each comes from: the walk leaves the
+      // ready-made list as it is.
+      readyMade: "own",
       "tonnage.page": 42,
       "underweight.page": 42,
       "minimumAmmo.page": 43,
@@ -121,6 +125,10 @@ export const THIRD_EDITION: EditionDiff = {
     // cited to that book and labelled as borrowed on the panel (owner ruling 21). The box's fourteen sheets print one total each, kept
     // beside ours (rule 28).
     costBorrowed: { edition: "master-rules-1998", note: "BattleTech (Third Edition) prints no cost table; priced by the Master Rules (FASA 1707) tables." },
+    // The booklet's fourteen pre-printed record sheets, figures only, each with its printed Technology Base year and printed cost
+    // (audit s. 10; owner rulings 15, 28, 29). The sheets print no page number, so the page field of each is its place in the booklet and is
+    // never mapped.
+    readyMade: THIRD_EDITION_READY_MADE_LIST,
   },
   // The base's material this box does not have: its balance method and its Combat Value, its second book, its vehicles, fixed infantry,
   // OmniMechs, fighter, ready-made units, cost tables, check pages and type pages. Each slice adds back what it reads.
@@ -138,6 +146,5 @@ export const THIRD_EDITION: EditionDiff = {
     "units",
     "omni",
     "fighter",
-    "readyMade",
   ],
 };

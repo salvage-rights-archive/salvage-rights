@@ -203,7 +203,7 @@ export const PLAY_RULES: { id: string; what: string; pages: Record<string, strin
   { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102", "master-rules-revised": "47", "fourth-edition": "12 and 32", "third-edition": "20", "rules-of-warfare": "53" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
   { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103", "master-rules-revised": "47-48", "fourth-edition": "32-33", "third-edition": "20-22", "rules-of-warfare": "53-55" } },
   { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68", "master-rules-revised": "33", "fourth-edition": "22", "third-edition": "16", "rules-of-warfare": "37" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
-  // The Fourth Edition's own play tables: no other edition's book is read for these, so each is given by its own book's page and prints under no other edition.
+  // A play table read on each edition's own book: each edition is given its own book's page and prints under no other edition (the Fourth Edition's, the Third Edition's and the Rules of Warfare's consciousness rolls).
   { id: "consciousness", what: "consciousness rolls", pages: { "fourth-edition": "10", "third-edition": "23", "rules-of-warfare": "17" } },
   { id: "hit-location", what: "hit location", pages: { "fourth-edition": "23" } },
   { id: "missile-hits", what: "missile hits", pages: { "fourth-edition": "21" } },
