@@ -5,12 +5,13 @@ import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { AERO_EDITIONS } from "../../data/aero";
+import { AERO_FIGHTER_EDITIONS } from "../../data/aero-fighter-editions";
 import { newAeroRecord } from "../../rules/aero";
 import type { AeroRecord } from "../../rules/aero";
 import AeroEditorPage from "./AeroEditorPage";
 import AeroHomePage from "./AeroHomePage";
 import AeroSheetPage from "./AeroSheetPage";
-import { AERO_EDITOR, AERO_HOME, AERO_SHEET } from "./routes";
+import { AERO_EDITOR, AERO_FIGHTER, AERO_HOME, AERO_SHEET } from "./routes";
 import { openAeroStorage } from "./storage";
 
 beforeEach(() => {
@@ -42,9 +43,14 @@ describe("AeroTech pages", () => {
     const router = createMemoryRouter([{ path: AERO_HOME, element: <AeroHomePage /> }], { initialEntries: [AERO_HOME] });
     render(<RouterProvider router={router} />);
     const cards = await screen.findAllByRole("heading", { level: 3 });
-    expect(cards.map((h) => h.textContent)).toEqual(AERO_EDITIONS.map((e) => e.name));
+    expect(cards.map((h) => h.textContent)).toEqual([...AERO_EDITIONS.map((e) => e.name), ...AERO_FIGHTER_EDITIONS.map((e) => e.name)]);
     expect(screen.getAllByText("Default edition")).toHaveLength(1);
-    expect(cards.at(-1)?.parentElement?.textContent).toContain("Default edition");
+    expect(cards[AERO_EDITIONS.length - 1]?.parentElement?.textContent).toContain("Default edition");
+    // The Rules of Warfare's fighter has its own card in the same section, and its own builder page.
+    const fighter = cards.at(-1)?.parentElement;
+    expect(fighter?.textContent).toContain("Fighter (simplified)");
+    expect(fighter?.textContent).toContain("Light 25 / Medium 50 / Heavy 75 armor");
+    expect(within(fighter as HTMLElement).getByRole("link", { name: "Build a simplified fighter" }).getAttribute("href")).toBe(AERO_FIGHTER);
     expect((screen.getByLabelText("Edition") as HTMLSelectElement).value).toBe("tw-tm-so");
     // The file input waits for storage.
     await waitFor(() => { expect((screen.getByLabelText("Import a file") as HTMLInputElement).disabled).toBe(false); });

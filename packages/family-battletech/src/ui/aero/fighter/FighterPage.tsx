@@ -1,0 +1,332 @@
+// The simplified fighter's builder, under AeroTech: the Rules of Warfare's one-page system (pp. 70-75, plan rules-of-warfare task 9). A fighter is
+// named, given one of the book's three classes, and fitted with rows its own tables print — every weapon fires forward and takes no location, a ton
+// of ammunition goes with each weapon that uses any, and the system assigns no heat sinks or control components. The page prints the class's
+// one-page sheet and the system's findings as the list changes, and keeps the fighter on the device.
+import { useEffect, useMemo, useState } from "react";
+import { Link, useSearchParams } from "react-router";
+import { AERO_FIGHTER_EDITIONS } from "../../../data/aero-fighter-editions";
+import { loadCatalog } from "../../../rules/catalog";
+import type { Catalog, EquipmentRow } from "../../../rules/catalog";
+import {
+  checkSimplifiedFighter,
+  fighterAmmoTon,
+  fighterClassOf,
+  fighterItemsOffered,
+  fighterTons,
+  newSimplifiedFighter,
+} from "../../../rules/simplified-fighter";
+import type { FighterClassId, SimplifiedFighterRecord } from "../../../rules/simplified-fighter";
+import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../../storage";
+import { AERO_HOME, fighterHref } from "../routes";
+import SimplifiedFighterSheet from "../sheet/SimplifiedFighterSheet";
+import { openFighterStorage } from "./storage";
+import type { FighterEntry, FighterStorage } from "./storage";
+import "../aero.scss";
+
+/** How many items the picker lists at once, until a search narrows them. */
+const SHOWN = 40;
+
+const nameOf = (record: SimplifiedFighterRecord): string => [record.chassis, record.model].filter((part) => part !== "").join(" ").trim() || "Unnamed fighter";
+
+export default function FighterPage() {
+  const [params] = useSearchParams();
+  const id = params.get("id") ?? "";
+  const edition = AERO_FIGHTER_EDITIONS[0];
+  const [storage, setStorage] = useState<FighterStorage>();
+  const [entries, setEntries] = useState<FighterEntry[]>([]);
+  const [catalog, setCatalog] = useState<Catalog>();
+  const [draft, setDraft] = useState<SimplifiedFighterRecord | undefined>(() =>
+    edition === undefined ? undefined : newSimplifiedFighter({ id: crypto.randomUUID(), chassis: "", classId: "light" }, edition.id),
+  );
+  const [picking, setPicking] = useState(false);
+  const [query, setQuery] = useState("");
+  const [status, setStatus] = useState("");
+  const [problem, setProblem] = useState("");
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    if (edition === undefined) return;
+    let live = true;
+    void (async () => {
+      try {
+        const [store, loaded] = await Promise.all([openFighterStorage(), loadCatalog()]);
+        if (!live) return;
+        setStorage(store);
+        setCatalog(loaded);
+        setEntries(await store.list());
+        if (id !== "") {
+          const entry = await store.get(id);
+          if (!live) return;
+          if (entry?.record) setDraft(entry.record);
+          else setProblem(entry?.unreadable ?? "That fighter is not saved on this device.");
+        }
+        setLoading(false);
+      } catch {
+        if (live) {
+          setProblem(STORAGE_READ_FAILED);
+          setLoading(false);
+        }
+      }
+    })();
+    return () => {
+      live = false;
+    };
+  }, [edition, id]);
+
+  const findings = useMemo(() => (draft && catalog ? checkSimplifiedFighter(draft, catalog) : []), [draft, catalog]);
+  const tons = draft && catalog ? fighterTons(draft, catalog) : null;
+  const items = useMemo(() => (catalog && edition ? fighterItemsOffered(catalog, edition.id) : []), [catalog, edition]);
+  const needle = query.trim().toLowerCase();
+  const matches = items.filter((row) => needle === "" || row.name.toLowerCase().includes(needle));
+
+  const edit = (change: Partial<SimplifiedFighterRecord>) => {
+    setDraft((now) => (now === undefined ? now : { ...now, ...change }));
+  };
+
+  const add = (row: EquipmentRow) => {
+    if (draft === undefined || catalog === undefined || edition === undefined) return;
+    const mounts = [...draft.mounts, { id: crypto.randomUUID(), equipmentId: row.id, name: row.name, techBase: row.techBase }];
+    // p. 70: a ton of ammunition comes with every weapon that uses any.
+    const ammo = fighterAmmoTon(row.id, catalog);
+    const ammoRow = ammo === undefined ? undefined : (catalog.rowFor(ammo, edition.id) ?? catalog.byId(ammo));
+    if (ammoRow !== undefined) mounts.push({ id: crypto.randomUUID(), equipmentId: ammoRow.id, name: ammoRow.name, techBase: ammoRow.techBase });
+    setDraft({ ...draft, mounts });
+    setPicking(false);
+    setQuery("");
+  };
+
+  const remove = (mountId: string) => {
+    if (draft === undefined || catalog === undefined) return;
+    const mount = draft.mounts.find((row) => row.id === mountId);
+    const ammo = mount === undefined ? undefined : fighterAmmoTon(mount.equipmentId, catalog);
+    setDraft({ ...draft, mounts: draft.mounts.filter((row) => row.id !== mountId && !(ammo !== undefined && row.equipmentId === ammo)) });
+  };
+
+  const save = async () => {
+    if (storage === undefined || draft === undefined) return;
+    try {
+      await storage.save(draft);
+      setProblem("");
+      setStatus("Saved.");
+      setEntries(await storage.list());
+    } catch {
+      setStatus("");
+      setProblem(STORAGE_WRITE_FAILED);
+    }
+  };
+
+  const forget = async (entry: FighterEntry) => {
+    if (storage === undefined) return;
+    try {
+      await storage.remove(entry.id);
+      setProblem("");
+      setStatus("Deleted.");
+      setEntries(await storage.list());
+    } catch {
+      setStatus("");
+      setProblem(STORAGE_WRITE_FAILED);
+    }
+  };
+
+  if (edition === undefined) {
+    return (
+      <div className="sr-page">
+        <h1>Simplified fighter</h1>
+        <p>No book in this app builds a simplified fighter.</p>
+        <p>
+          <Link className="sr-action" to={AERO_HOME}>
+            Back to AeroTech
+          </Link>
+        </p>
+      </div>
+    );
+  }
+  // No heading while loading: the frame names the page after the first heading it finds, which should be the fighter's.
+  if (loading) return <div className="sr-page" role="status">Loading.</div>;
+  if (draft === undefined || catalog === undefined) {
+    return (
+      <div className="sr-page">
+        <h1>Simplified fighter</h1>
+        <p role="alert" className="bt-problem">
+          {problem}
+        </p>
+        <p>
+          <Link className="sr-action" to={AERO_HOME}>
+            Back to AeroTech
+          </Link>
+        </p>
+      </div>
+    );
+  }
+
+  const klass = fighterClassOf(draft);
+  const classIds = edition.classes.map((row) => row.id as FighterClassId);
+  return (
+    <div className="sr-page">
+      <h1>{nameOf(draft)}</h1>
+      <p className="bt-hint">
+        {`${edition.book}, p. ${String(edition.page)}. `}
+        <Link to={AERO_HOME}>Back to AeroTech</Link>
+      </p>
+      <div role="status">{status}</div>
+      <div role="alert" className="bt-problem">
+        {problem}
+      </div>
+
+      <section className="bt-section" aria-labelledby="fighter-form">
+        <h2 id="fighter-form">The fighter</h2>
+        <div className="bt-grid">
+          <div className="bt-field">
+            <label htmlFor="fighter-name">Name</label>
+            <input id="fighter-name" value={draft.chassis} onChange={(event) => { edit({ chassis: event.target.value }); }} />
+          </div>
+          <div className="bt-field">
+            <label htmlFor="fighter-model">Model</label>
+            <input id="fighter-model" value={draft.model} onChange={(event) => { edit({ model: event.target.value }); }} />
+          </div>
+          <div className="bt-field">
+            <label htmlFor="fighter-class">Class</label>
+            <select
+              id="fighter-class"
+              value={draft.classId}
+              onChange={(event) => {
+                const classId = classIds.find((row) => row === event.target.value);
+                if (classId !== undefined) edit({ classId });
+              }}
+            >
+              {edition.classes.map((row) => (
+                <option key={row.id} value={row.id}>
+                  {row.name}
+                </option>
+              ))}
+            </select>
+          </div>
+          <div className="bt-field">
+            <label htmlFor="fighter-bombs">Bombs</label>
+            <input
+              id="fighter-bombs"
+              type="number"
+              min={0}
+              value={draft.bombs}
+              onChange={(event) => {
+                const bombs = Number(event.target.value);
+                edit({ bombs: Number.isFinite(bombs) && bombs >= 0 ? bombs : 0 });
+              }}
+            />
+          </div>
+        </div>
+      </section>
+
+      <section className="bt-section" aria-labelledby="fighter-items">
+        <h2 id="fighter-items">Weapons and equipment</h2>
+        <p className="bt-hint">
+          {klass === undefined
+            ? "The book prints no such class."
+            : `${klass.name} fighter: up to ${String(klass.tons)} tons of weapons and equipment and ${String(klass.bombs)} bombs, every weapon forward and no location (p. 70).`}
+        </p>
+        {draft.mounts.length === 0 ? (
+          <p>No items yet.</p>
+        ) : (
+          <ul className="bt-list">
+            {draft.mounts.map((mount) => {
+              const row = catalog.byId(mount.equipmentId);
+              return (
+                <li key={mount.id} className="bt-row">
+                  <span className="bt-row__text">
+                    <strong>{row?.name ?? mount.name}</strong>
+                    <span className="bt-row__credit">{typeof row?.tons === "number" ? `${String(row.tons)} tons` : "weight not known"}</span>
+                  </span>
+                  <span className="bt-row__actions">
+                    <button type="button" className="bt-button bt-button--secondary" aria-label={`Remove ${row?.name ?? mount.name}`} onClick={() => { remove(mount.id); }}>
+                      Remove
+                    </button>
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+        <p className="bt-hint">{tons === null ? "The list's weight is not settled." : `The list weighs ${String(tons)} tons.`}</p>
+        <button type="button" className="bt-button bt-button--secondary" onClick={() => { setPicking(true); }}>
+          Add an item
+        </button>
+        {picking && (
+          <section className="bt-panel" role="region" aria-label="Add an item">
+            <div className="bt-field">
+              <label htmlFor="fighter-search">Search items</label>
+              <input id="fighter-search" type="search" value={query} onChange={(event) => { setQuery(event.target.value); }} />
+            </div>
+            {matches.length === 0 ? (
+              <p>No item matches.</p>
+            ) : (
+              <>
+                {matches.length > SHOWN && <p className="bt-hint">{`Showing the first ${String(SHOWN)} of ${String(matches.length)} items; search narrows them.`}</p>}
+                <ul className="bt-list">
+                  {matches.slice(0, SHOWN).map((row) => (
+                    <li key={row.id}>
+                      <button
+                        type="button"
+                        className="bt-button bt-button--secondary"
+                        onClick={() => {
+                          add(row);
+                        }}
+                      >
+                        {row.name}
+                      </button>{" "}
+                      <span className="bt-hint">{`${row.techBase === "clan" ? "Clan" : "Inner Sphere"}${typeof row.tons === "number" ? `, ${String(row.tons)} tons` : ""}`}</span>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+            <p>
+              <button type="button" className="bt-button bt-button--secondary" onClick={() => { setPicking(false); setQuery(""); }}>
+                Done
+              </button>
+            </p>
+          </section>
+        )}
+      </section>
+
+      <section className="bt-section" aria-labelledby="fighter-sheet">
+        <h2 id="fighter-sheet">Record sheet</h2>
+        <SimplifiedFighterSheet record={draft} catalog={catalog} findings={findings} />
+        <p>
+          <button type="button" className="bt-button" onClick={() => { void save(); }}>
+            Save
+          </button>
+        </p>
+      </section>
+
+      <section className="bt-section" role="region" aria-label="Saved fighters">
+        <h2>Saved fighters</h2>
+        {storage !== undefined && !storage.persistent && <p className="bt-warning">This browser is not letting us save. Your fighters last until you close this tab.</p>}
+        {entries.length === 0 ? (
+          <p>No fighters saved yet.</p>
+        ) : (
+          <ul className="bt-list">
+            {entries.map((entry) => (
+              <li key={entry.id} className="bt-row">
+                {entry.record === undefined ? (
+                  <span className="bt-row__text">{entry.unreadable}</span>
+                ) : (
+                  <>
+                    <span className="bt-row__text">
+                      <Link to={fighterHref(entry.id)}>{nameOf(entry.record)}</Link>
+                      <span className="bt-row__credit">{`${fighterClassOf(entry.record)?.name ?? ""} fighter`}</span>
+                    </span>
+                    <span className="bt-row__actions">
+                      <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${nameOf(entry.record)}`} onClick={() => { void forget(entry); }}>
+                        Delete
+                      </button>
+                    </span>
+                  </>
+                )}
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+    </div>
+  );
+}

@@ -2,9 +2,9 @@
 // points, the items with their tons and the play figures of pp. 73 and 75, and nothing of an engine, thrust or heat, which the system has none of.
 import { render, within } from "@testing-library/react";
 import { beforeAll, describe, expect, it } from "vitest";
-import type { Catalog } from "../../rules/catalog";
-import { loadCatalog } from "../../rules/catalog";
-import { checkSimplifiedFighter, newSimplifiedFighter } from "../../rules/simplified-fighter";
+import type { Catalog } from "../../../rules/catalog";
+import { loadCatalog } from "../../../rules/catalog";
+import { checkSimplifiedFighter, newSimplifiedFighter } from "../../../rules/simplified-fighter";
 import SimplifiedFighterSheet from "./SimplifiedFighterSheet";
 
 const EDITION = "rules-of-warfare";
