@@ -7,6 +7,7 @@ import { PARTS_IN_EDITION } from "./chassis";
 import { unitListing } from "./master-rules-units";
 import type { EditionUnits, PlatoonEntry, PlatoonWeapon, SuitOption } from "./master-rules-units";
 import { RULES_OF_WARFARE_COST } from "./cost-master-rules";
+import { RULES_OF_WARFARE_READY_MADE_LIST } from "./rules-of-warfare-ready-made";
 import type { EditionDiff } from "./edition-diff";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
 import { ENGINE_MAKERS } from "./sheet";
@@ -278,6 +279,8 @@ export const RULES_OF_WARFARE: EditionDiff = {
       "typePages.omnimech": 106,
       // The key is added by the patch above and settled here, so the walk does not look for it in the (empty) page map.
       "typePages.vehicle": 107,
+      // The ready-made units carry their own book and page in every row, so the walk leaves the list as it is.
+      readyMade: "own",
       // The pages of the rules task 2 reads (design 2.5); a page record under a check the walk does not map cannot pass, which is why each is named here.
       "tonnage.page": 99,
       // Step 12 ("Complete the Record Sheet") is the page that sends the player to the sheet where the Combat Value and Cost lines are printed.
@@ -395,6 +398,8 @@ export const RULES_OF_WARFARE: EditionDiff = {
     },
     // Infantry and battle armor are the book's fixed entries, not built (pp. 66-69): fifteen platoon types and two battle armor units.
     units: RULES_OF_WARFARE_UNITS,
+    // The ready-made units its Technical Readout (pp. 125-132) and CityTech (pp. 74-87) print: nineteen designs, OFFICIAL as printed (ruling 15).
+    readyMade: RULES_OF_WARFARE_READY_MADE_LIST,
     // The Fusion Engine Table prints a manufacturer beside every rating (p. 103, audit A s.7); its one weight column is the standard one.
     engineMakers: ENGINE_MAKERS,
   },
