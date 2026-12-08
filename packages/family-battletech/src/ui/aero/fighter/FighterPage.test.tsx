@@ -1,13 +1,13 @@
 // The simplified fighter's builder under AeroTech (Rules of Warfare pp. 70-75, plan rules-of-warfare task 9): a fighter is a name and one of the
 // book's three classes, a list of the rows its tables print (a ton of ammunition with each weapon that uses any) and its bombs; the page shows
-// the one-page sheet and the system's findings as they change, and keeps a saved fighter on the device.
+// the one-page sheet and the system's findings as they change, keeps a saved fighter on the device, and asks before leaving unsaved work.
 import "fake-indexeddb/auto";
 import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { AERO_FIGHTER } from "../routes";
+import { AERO_FIGHTER, AERO_HOME } from "../routes";
 import FighterPage from "./FighterPage";
 
 beforeEach(() => {
@@ -16,7 +16,13 @@ beforeEach(() => {
 afterEach(cleanup);
 
 function open() {
-  const router = createMemoryRouter([{ path: AERO_FIGHTER, element: <FighterPage /> }], { initialEntries: [AERO_FIGHTER] });
+  const router = createMemoryRouter(
+    [
+      { path: AERO_FIGHTER, element: <FighterPage /> },
+      { path: AERO_HOME, element: <h1>AeroTech home</h1> },
+    ],
+    { initialEntries: [AERO_FIGHTER] },
+  );
   render(<RouterProvider router={router} />);
   return router;
 }
@@ -63,5 +69,24 @@ describe("the simplified fighter's builder", () => {
     await waitFor(() => { expect(status.textContent).toBe("Saved."); });
     const list = await screen.findByRole("region", { name: "Saved fighters" });
     expect(within(list).getByRole("link", { name: /Sabre/ })).toBeTruthy();
+  });
+
+  it("asks before leaving with unsaved changes, and an untouched or a saved fighter leaves without a question", async () => {
+    const user = userEvent.setup();
+    const router = open();
+    await screen.findByLabelText("Name");
+    // Nothing is lost by leaving the blank fighter the page starts.
+    void router.navigate(AERO_HOME);
+    expect(await screen.findByRole("heading", { name: "AeroTech home" })).toBeTruthy();
+    void router.navigate(AERO_FIGHTER);
+    await user.type(await screen.findByLabelText("Name"), "Sabre");
+    void router.navigate(AERO_HOME);
+    const dialog = await screen.findByRole("alertdialog", { name: "You have unsaved changes." });
+    await user.click(within(dialog).getByRole("button", { name: "Stay" }));
+    expect(screen.queryByRole("alertdialog")).toBeNull();
+    await user.click(screen.getByRole("button", { name: "Save" }));
+    await waitFor(() => { expect(screen.getByRole("status").textContent).toBe("Saved."); });
+    void router.navigate(AERO_HOME);
+    expect(await screen.findByRole("heading", { name: "AeroTech home" })).toBeTruthy();
   });
 });

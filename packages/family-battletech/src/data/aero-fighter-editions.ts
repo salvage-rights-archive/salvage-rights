@@ -12,8 +12,6 @@ export interface AeroFighterEdition {
   book: string;
   /** The page its classes and their figures are printed on. */
   page: number;
-  /** The book and page as the builder and a finding cite them. */
-  cite: string;
   /** Light, Medium and Heavy: the fuselage's armor points, the tons of weapons and equipment, and the bombs. */
   classes: readonly { id: "light" | "medium" | "heavy"; name: string; armor: number; tons: number; bombs: number }[];
 }
@@ -32,7 +30,6 @@ export const AERO_FIGHTER_EDITIONS: readonly AeroFighterEdition[] = CARDS.flatMa
       name: card.name,
       book,
       page: fighter.page,
-      cite: `${book}, p. ${String(fighter.page)}`,
       classes: fighter.classes,
     },
   ];

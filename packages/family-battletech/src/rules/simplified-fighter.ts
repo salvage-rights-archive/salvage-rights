@@ -104,19 +104,14 @@ export function fighterTons(record: SimplifiedFighterRecord, catalog: Catalog): 
   return Math.round(total * 2) / 2;
 }
 
-/** The ammunition row the book pairs with a weapon, if it uses any (the catalog keeps its bins as `ammo-` and the weapon's id). */
-const ammoOf = (equipmentId: string, catalog: Catalog): string | undefined => {
-  const id = `ammo-${equipmentId}`;
-  const row = catalog.byId(id);
-  return row === undefined ? undefined : id;
-};
-
 /**
  * The ton of ammunition a weapon brings with it, by the catalog's row of it (p. 70: a ton for every weapon that uses any), or undefined for one
- * that uses none. The builder adds it with the weapon, so a fighter is never saved without it.
+ * that uses none: the catalog keeps its bins as `ammo-` and the weapon's id. The builder adds it with the weapon, so a fighter is never saved
+ * without it.
  */
 export function fighterAmmoTon(equipmentId: string, catalog: Catalog): string | undefined {
-  return ammoOf(equipmentId, catalog);
+  const id = `ammo-${equipmentId}`;
+  return catalog.byId(id) === undefined ? undefined : id;
 }
 
 /**
@@ -226,7 +221,7 @@ export function checkSimplifiedFighter(record: SimplifiedFighterRecord, catalog:
       });
       continue;
     }
-    const ammo = ammoOf(mount.equipmentId, catalog);
+    const ammo = fighterAmmoTon(mount.equipmentId, catalog);
     if (ammo !== undefined && !record.mounts.some((other) => other.equipmentId === ammo)) {
       out.push({
         check: "simplified-fighter-ammo",
