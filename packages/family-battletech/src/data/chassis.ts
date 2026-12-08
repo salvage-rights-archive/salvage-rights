@@ -60,6 +60,8 @@ export interface PartFacts {
   availabilityCite?: Cite;
   rules?: string;
   rulesCite?: Cite;
+  /** The page that prints the part's rules level, where it is neither `rulesCite` nor `cite` (levels.ts `partLevelCite`). */
+  levelCite?: Cite;
   industrial?: true;
   primitive?: true;
   /** An internal combustion engine of a BattleMech (Maximum Tech p. 64): no Clan use, no jump jets, power amplifiers, no free heat sinks. */
@@ -386,7 +388,7 @@ const LARGE_ENGINE = (name: string, factor: number, side: number, techBase: "inn
   ct: 8,
   side,
   techBase,
-  rulesLevel: "experimental",
+  levelCite: { book: TO, page: 119 }, rulesLevel: "experimental",
   introduced: { ...prototype, prototype: Object.keys(prototype) as ("is" | "clan")[] },
   cite: { book: TO, page: 120 },
   checked: "page",
@@ -704,7 +706,7 @@ export const HEAT_SINKS: Sourced & { types: Record<string, HeatSinkType> } = {
     // Tactical Operations: Advanced Units and Equipment: compact sinks (rules p.128, table p.219) weigh 1.5 tons and go two to a slot; laser
     // sinks (p.128) are Clan doubles in every way (weight, capacity and space) but may not be mixed with standard doubles.
     compact: { name: "Compact", slots: 1, tonsEach: 1.5, perMount: 2, techBase: "inner-sphere", rulesLevel: "experimental", introduced: { is: 3079 }, prototypeYear: 3058, cite: { book: TO, page: 219 }, rulesCite: { book: TO, page: 128 }, checked: "page", rules: "Two sinks fit in each critical slot. May not be mixed with another heat sink type." },
-    laser: { name: "Laser (Clan)", slots: 2, techBase: "clan", rulesLevel: "advanced", introduced: { clan: 3051 }, prototypeYear: 3040, cite: { book: TO, page: 219 }, rulesCite: { book: TO, page: 128 }, checked: "page", rules: "Works as a Clan double heat sink. May not be mixed with standard double heat sinks." },
+    laser: { name: "Laser (Clan)", slots: 2, techBase: "clan", rulesLevel: "advanced", introduced: { clan: 3051 }, prototypeYear: 3040, cite: { book: TO, page: 219 }, rulesCite: { book: TO, page: 128 }, levelCite: { book: TO, page: 129 }, checked: "page", rules: "Works as a Clan double heat sink. May not be mixed with standard double heat sinks." },
   },
 };
 
