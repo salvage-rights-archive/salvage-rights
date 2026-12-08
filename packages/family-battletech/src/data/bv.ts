@@ -748,12 +748,12 @@ export const WEAPON_BV: BvGroup[] = [
     rows: [["light-blazer-gothic", 148]],
   },
   {
-    // Core Rulebook Errata v0.1 (compiled 10 August 2026), Battle Value Update, printed p. 1 (read against the page image): the plasma rifles that debut in
-    // the Core Rulebook print their weapon and per-ton ammunition figures as 96/12 for the light and 278/35 for the heavy. The 296/36 pair held here before
-    // was worked out from Mordel's Atlas AS7-Ln before any book printed it. Mordel's author says a later errata (0.2) changes the heavy's figure again; we do not hold it.
-    cite: { book: "BattleTech Core Rulebook Errata v0.1", page: 1 },
+    // Core Rulebook Errata v0.2 (3 November 2026), Battle Value Update, printed p. 1 (read against the page image): the plasma rifles that debut in
+    // the Core Rulebook print their weapon and per-ton ammunition figures as 112/14 for the light and 246/31 for the heavy, which replace the
+    // v0.1 pair of 96/12 and 278/35. The 296/36 pair held here before was worked out from Mordel's Atlas AS7-Ln before any book printed it.
+    cite: { book: "BattleTech Core Rulebook Errata v0.2", page: 1 },
     checked: "page",
-    rows: [["light-plasma-rifle-is", 96, 12, { inert: true }], ["heavy-plasma-rifle-is", 278, 35, { inert: true }]],
+    rows: [["light-plasma-rifle-is", 112, 14, { inert: true }], ["heavy-plasma-rifle-is", 246, 31, { inert: true }]],
   },
 ];
 /** "Other Equipment" and the physical and industrial items: BV added in full, never sorted by heat. */
