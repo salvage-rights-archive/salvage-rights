@@ -194,8 +194,10 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   const engine = maker === undefined ? undefined : `${maker} ${String(record.chassis.engine.rating)}`;
   // A design of the box carries the year its sheet prints beside "Technology Base" (ruling 29). The record cites the sheet it came from, so the edition's own
   // list names the year; a copy into another edition finds no such design there and prints none. It is not the record's date: `year` alone decides that.
-  const sheet = record.source?.kind === "book" ? record.source.cite.page : undefined;
-  const design = sheet === undefined ? undefined : ruleset.rules?.readyMade?.find((row) => row.sheet === sheet);
+  // The sheet **and** its book are read: two editions can number their sheets alike (the Third Edition's 1 to 14 and the Fourth Edition's 2 to 29), so a
+  // copy keeps its own cite and no other book's year is printed for it.
+  const cite = record.source?.kind === "book" ? record.source.cite : undefined;
+  const design = cite?.page === undefined ? undefined : ruleset.rules?.readyMade?.find((row) => row.sheet === cite.page && row.book === cite.book);
   const printedYear = record.year === null ? design?.year : record.year;
   const computed = figureLabel === undefined || imported !== undefined || isBase ? undefined : battleValueOf(record, catalog);
   // A book with a Combat Value on its sheet and no Battle Value (the Rules of Warfare): the typed figure, blank until one is, and the price

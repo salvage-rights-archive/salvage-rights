@@ -11,6 +11,7 @@ import { THIRD_EDITION_SHEET } from "../data/third-edition-ready-made";
 import type { Catalog } from "./catalog";
 import { loadCatalog } from "./catalog";
 import { runChecks } from "./checks";
+import { unitCost } from "./cost";
 import type { MechRecord } from "./mech";
 import { weights } from "./mech";
 import { officialState } from "./official";
@@ -197,15 +198,21 @@ describe("the Third Edition's fourteen ready-made 'Mechs", () => {
       const design = rulesetOf(EDITION).rules?.readyMade?.find((row) => row.name.includes(card.model));
       if (design === undefined) throw new Error(`${card.model} is not in the edition's list`);
       const residual = RESIDUALS[card.model];
+      const ours = unitCost(mechOf(card.model), catalog).total;
       if (residual === undefined) {
         expect([card.model, design.slips], card.model).toEqual([card.model, undefined]);
+        // The ten the audit reproduces: the app's own total is the sheet's figure, to the C-bill (a third of a C-bill on three of them).
+        expect([card.model, Math.abs(ours - card.cost) <= 2], card.model).toEqual([card.model, true]);
         continue;
       }
-      // The sheet's own total is kept, and the note says in our words that our arithmetic comes out another way.
+      // The sheet's own total is kept, and the note says in our words that our arithmetic comes out another way, by the audit's figure before
+      // its tonnage multiplier (the app's own total stands well apart from the sheet's, as the audit's check does).
       expect([card.model, design.cost, mechOf(card.model).source?.values.cost], card.model).toEqual([card.model, card.cost, card.cost]);
       const said = (design.slips ?? []).join(" ");
       expect([card.model, said.includes(card.cost.toLocaleString("en-US"))], card.model).toEqual([card.model, true]);
       expect([card.model, said.includes(Math.abs(residual).toLocaleString("en-US"))], card.model).toEqual([card.model, true]);
+      expect([card.model, said.includes("before the tonnage multiplier")], card.model).toEqual([card.model, true]);
+      expect([card.model, Math.abs(ours - card.cost) > 1_000], card.model).toEqual([card.model, true]);
     }
     // The four the audit reads: the Crusader, Thunderbolt, Warhammer and Battlemaster (audit s. 6 and s. 12).
     expect(Object.keys(RESIDUALS)).toEqual(["CRD-3R", "TDR-5S", "WHM-6R", "BLR-1G"]);

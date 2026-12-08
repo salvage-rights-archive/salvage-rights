@@ -9,7 +9,7 @@
 // - **Ammunition sits with its weapon** where that location has room, otherwise in the centre torso (the audit records the rounds printed,
 //   not which bin holds them). The heat sinks the engine does not hold are placed by the same builder: the audit counts them and gives no place.
 // - **The four costs the Master Rules formulas do not reproduce keep the sheet's figure**, and `slips` says in our words how ours comes out
-//   (audit s. 6 and s. 12); the other ten reproduce to within 1 C-bill.
+//   (audit s. 6 and s. 12); the other ten reproduce to within 2 C-bills.
 import type { MechRecord } from "../rules/mech";
 import type { ReadyMadeDesign } from "./master-rules";
 
@@ -107,7 +107,7 @@ export const THIRD_EDITION_READY_MADE: readonly ReadyMadeSpec[] = [
       ["medium-laser-is", "LA"], ["medium-laser-is", "RA"], ["machine-gun-is", "LA"], ["machine-gun-is", "RA"],
       ["ammo-lrm-15-is", "RA", 2], ["ammo-srm-6-is", "CT"], ["ammo-machine-gun-is", "LA"],
     ],
-    slips: ["The sheet prints 5,547,411 C-bills; the borrowed Master Rules figures come to 84,000 more with this equipment, so the sheet's own total is kept (audit s. 6 and s. 12)."],
+    slips: ["The sheet prints 5,547,411 C-bills; the audit's check of the borrowed Master Rules formulas comes out 84,000 higher before the tonnage multiplier, so the sheet's own total is kept (audit s. 6 and s. 12)."],
   },
   {
     // Large laser in the right arm, LRM 15 in the right torso, three mediums and an SRM 2 in the left, two machine guns in the left arm.
@@ -117,7 +117,7 @@ export const THIRD_EDITION_READY_MADE: readonly ReadyMadeSpec[] = [
       ["large-laser-is", "RA"], ["lrm-15-is", "RT"], ["medium-laser-is", "LT", 3], ["srm-2-is", "RT"], ["machine-gun-is", "LA", 2],
       ["ammo-lrm-15-is", "RT", 2], ["ammo-srm-2-is", "RT"], ["ammo-machine-gun-is", "LA"],
     ],
-    slips: ["The sheet prints 5,446,761 C-bills; the borrowed Master Rules figures come to 20,000 less with this equipment, so the sheet's own total is kept (audit s. 6 and s. 12)."],
+    slips: ["The sheet prints 5,446,761 C-bills; the audit's check of the borrowed Master Rules formulas comes out 20,000 lower before the tonnage multiplier, so the sheet's own total is kept (audit s. 6 and s. 12)."],
   },
   {
     // An LRM 20 in each side torso with four tons of rounds, a laser in each arm, two in the center torso firing to the rear.
@@ -135,7 +135,7 @@ export const THIRD_EDITION_READY_MADE: readonly ReadyMadeSpec[] = [
       ["small-laser-is", "LT"], ["small-laser-is", "RT"], ["machine-gun-is", "LT"], ["machine-gun-is", "RT"],
       ["ammo-srm-6-is", "RT"], ["ammo-machine-gun-is", "LT"],
     ],
-    slips: ["The sheet prints 6,026,784 C-bills; the borrowed Master Rules figures come to 26,000 more with this equipment, so the sheet's own total is kept (audit s. 6 and s. 12)."],
+    slips: ["The sheet prints 6,026,784 C-bills; the audit's check of the borrowed Master Rules formulas comes out 26,000 higher before the tonnage multiplier, so the sheet's own total is kept (audit s. 6 and s. 12)."],
   },
   {
     // A PPC and a medium laser in each arm, the autocannon 5 in the right torso; no hand.
@@ -152,7 +152,7 @@ export const THIRD_EDITION_READY_MADE: readonly ReadyMadeSpec[] = [
       ["ppc-is", "RA"], ["medium-laser-is", "LT", 2], ["medium-laser-is", "LT", 1, true], ["medium-laser-is", "RT", 2], ["medium-laser-is", "RT", 1, true],
       ["machine-gun-is", "LA", 2], ["srm-6-is", "LT"], ["ammo-machine-gun-is", "LA"], ["ammo-srm-6-is", "LT", 2],
     ],
-    slips: ["The sheet prints 8,549,344 C-bills; the borrowed Master Rules figures come to 26,000 less with this equipment, so the sheet's own total is kept (audit s. 6 and s. 12)."],
+    slips: ["The sheet prints 8,549,344 C-bills; the audit's check of the borrowed Master Rules formulas comes out 26,000 lower before the tonnage multiplier, so the sheet's own total is kept (audit s. 6 and s. 12)."],
   },
 ];
 
