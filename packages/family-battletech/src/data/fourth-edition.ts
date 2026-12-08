@@ -62,6 +62,8 @@ export const FOURTH_EDITION: EditionDiff = {
     byPath: {
       constructionPage: 40,
       "typePages.mech": 40,
+      // The book builds the BattleMech alone (its box has no vehicle chapter): its base's vehicle type page is not one of its pages.
+      "typePages.vehicle": "absent",
       "tonnage.page": 40,
       "underweight.page": 40,
       "minimumAmmo.page": 43,

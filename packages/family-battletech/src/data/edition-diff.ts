@@ -21,8 +21,9 @@ export interface PageMap {
   map: Readonly<Record<number, number | "absent">>;
   /** A list key ("srm-6-is", "suit:sloth") or a data key ("bv1.INERT_AMMO", "play:damage-transfer"): its own page where the map's would be wrong. */
   byKey?: Readonly<Record<string, number | "absent">>;
-  /** A dotted path in EditionRules ("vehicle.checkPages.type", "munitionFills.2"): its own page, or "absent" to take the key (or the array item) out. */
-  byPath?: Readonly<Record<string, number | "absent">>;
+  /** A dotted path in EditionRules ("vehicle.checkPages.type", "munitionFills.2"): its own page, "absent" to take the key (or the array item) out, or "own"
+   * for a subtree whose pages are this book's own rather than the base's carried over (an edition's fixed units, printed on its own pages). */
+  byPath?: Readonly<Record<string, number | "absent" | "own">>;
 }
 
 export interface EditionDiff {
@@ -78,7 +79,11 @@ const has = (record: object | undefined, key: string | number): boolean => recor
  * the page is its own (an edition with no base to map from). */
 export function mapPage(pages: PageMap | undefined, basePage: number, at?: { key?: string; path?: string }): number | "absent" | undefined {
   if (pages === undefined) return basePage;
-  if (at?.path !== undefined && has(pages.byPath, at.path)) return pages.byPath?.[at.path];
+  if (at?.path !== undefined && has(pages.byPath, at.path)) {
+    const page = pages.byPath?.[at.path];
+    // "own" names a subtree the walk leaves alone; it is no page answer for one number inside it.
+    if (page !== "own") return page;
+  }
   if (at?.key !== undefined && has(pages.byKey, at.key)) return pages.byKey?.[at.key];
   return has(pages.map, basePage) ? pages.map[basePage] : undefined;
 }
@@ -270,6 +275,11 @@ export function deriveRules(base: EditionRules, diff: EditionDiff): EditionRules
     if (page === "absent") {
       if (Array.isArray(parent)) removals.push({ parent, index: Number(key) });
       else delete parent[key];
+    } else if (page === "own") {
+      // A subtree whose pages are this book's own, not the base's pages carried over (an edition's fixed units): the walk leaves it as it is.
+      const value = Array.isArray(parent) ? parent[Number(key)] : parent[key];
+      if (typeof value !== "object" || value === null) throw new Error(`byPath "${path}": "own" names a subtree, and this is not one`);
+      settled.set(parent, (settled.get(parent) ?? new Set<string>()).add(key));
     } else {
       if (Array.isArray(parent)) throw new Error(`byPath "${path}": a page cannot be set on an array item; map the item's own page field`);
       parent[key] = page;

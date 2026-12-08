@@ -98,12 +98,12 @@ export default function ListedInfantrySheet({ record, catalog }: { record: Infan
       <text x={40} y={185} fontSize={28} fill={INK}>{facts[1]}</text>
       <text x={40} y={230} fontSize={28} fill={INK}>{facts[2]}</text>
       <text x={40} y={275} fontSize={28} fill={INK}>{facts[4]}</text>
-      <text x={40} y={320} fontSize={24} fill={INK}>{`${ruleset.rules?.name ?? ""}: the platoon types are on p. ${String(units.platoons.unitsPage)}, the damage and range tables on p. ${String(units.platoons.tablesPage)}.`}</text>
+      <text x={40} y={320} fontSize={24} fill={INK}>{`${ruleset.rules?.name ?? ""}: the platoon types are on p. ${String(units.platoons.unitsPage)}, the damage table on p. ${String(units.platoons.damagePage ?? units.platoons.tablesPage)}, the to-hit numbers on p. ${String(units.platoons.rangePage ?? units.platoons.tablesPage)}.`}</text>
       {facts.length > 5 && <WrappedText x={40} y={356} size={22} max={1620} lineHeight={26} text={facts.slice(5).join(" ")} />}
 
       <text x={x0} y={stripTop - 62} fontSize={28} fontWeight={700} fill={INK}>Troopers left, and the damage the platoon deals</text>
       {/* The two marks the book's sheet prints: where a Clan platoon starts and where an Inner Sphere jump platoon starts. */}
-      {[[25, "Clan platoons start here"], [21, "IS jump platoons start here"]].map(([count, text]) => {
+      {[[units.platoons.clanStart, "Clan platoons start here"], [21, "IS jump platoons start here"]].filter(([count]) => count !== undefined).map(([count, text]) => {
         const cx = x0 + (Number(count) - 1) * BOX_W + BOX_W / 2;
         return (
           <g key={String(count)} data-mark={String(count)}>

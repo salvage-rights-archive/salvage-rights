@@ -4,6 +4,8 @@
 // Value of any kind. Nothing here quotes the book; every page is a printed page read against the page images (rules-of-warfare-audit-A.md
 // sections 5 and 7, -B.md sections 2 and 5, -C.md).
 import { PARTS_IN_EDITION } from "./chassis";
+import { unitListing } from "./master-rules-units";
+import type { EditionUnits, PlatoonEntry, PlatoonWeapon, SuitOption } from "./master-rules-units";
 import { RULES_OF_WARFARE_COST } from "./cost-master-rules";
 import type { EditionDiff } from "./edition-diff";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
@@ -114,6 +116,101 @@ const VEHICLE_PAGES = {
   artemis: 113,
 } as const;
 
+/** The fifteen platoon types of the Infantry Units Table (p. 66): three motives by five weapons, with the table's MP and one column of men (28
+ * foot and motorized, 21 jump). The book prints no Clan column and no squads, so a Clan platoon has the same men as an Inner Sphere one and a
+ * platoon is one unit (our reading of the one column, p. 66). */
+const PLATOON_WEAPONS: readonly PlatoonWeapon[] = ["rifle", "machine-gun", "flamer", "laser", "srm"];
+const rowPlatoon = (motive: PlatoonEntry["motive"], weapon: PlatoonWeapon): PlatoonEntry => {
+  const slow = weapon === "laser" || weapon === "srm";
+  const men = motive === "jump" ? 21 : 28;
+  return {
+    id: `${motive}-${weapon}`,
+    motive,
+    weapon,
+    mp: motive === "foot" ? { ground: 1 } : motive === "motorized" ? { ground: slow ? 2 : 3 } : { ground: 1, jump: slow ? 2 : 3 },
+    troopers: { "inner-sphere": men, clan: men },
+    squads: { "inner-sphere": 1, clan: 1 },
+  };
+};
+
+/** The anti-'Mech weapons every battle armor trooper may carry, one type for the whole unit (pp. 66, 69). */
+const SUIT_WEAPONS: readonly SuitOption[] = [
+  { id: "small-laser", name: "Small laser", weapons: [{ row: "small-laser-is" }] },
+  { id: "flamer", name: "Flamer", weapons: [{ row: "flamer-is" }] },
+  { id: "machine-gun", name: "Machine gun", weapons: [{ row: "machine-gun-is" }] },
+];
+
+/** The book builds neither family: infantry and battle armor are fixed entries, fifteen platoon types and two units (pp. 66-69, 123; audit A
+ * s.1, audit C s.3.4). The rules text sends the player to the record sheets for the tables: the damage by the men left and the to-hit numbers
+ * (Infantry Record Sheet, p. 158; the to-hit numbers also p. 67), and the battle armor attack and missile tables (p. 69 and the Battle Armor
+ * Record Form, p. 157). The anti-'Mech rules themselves are pp. 75-77, which no audit has read, so no prone or immobile modifier is stored. */
+const RULES_OF_WARFARE_UNITS: EditionUnits = {
+  platoons: {
+    entries: (["foot", "motorized", "jump"] as const).flatMap((motive) => PLATOON_WEAPONS.map((weapon) => rowPlatoon(motive, weapon))),
+    unitsPage: 66,
+    damage: {
+      rifle: [5, 9, 13, 17, 21, 25, 28],
+      "mg-flamer": [4, 8, 10, 13, 16, 19, 22, 25, 27, 28],
+      "laser-srm": [3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 28],
+    },
+    range: {
+      rifle: [-2, 0, 2, null, null, null, null],
+      "machine-gun": [-2, 0, 2, 4, null, null, null],
+      flamer: [-1, 0, 2, null, null, null, null],
+      laser: [-2, 0, 2, 4, null, null, null],
+      srm: [-1, 0, 0, 2, 2, 4, 4],
+    },
+    tablesPage: 158,
+    damagePage: 158,
+    rangePage: 67,
+  },
+  suits: {
+    entries: [
+      {
+        id: "elemental",
+        name: "Clan battle armor Point",
+        techBase: "clan",
+        troopers: 5,
+        armor: 10,
+        antiMech: true,
+        pages: [66, 69],
+        options: SUIT_WEAPONS.map((o) => ({ ...o, weapons: [{ row: "srm-2-clan", shots: 2 }, ...o.weapons] })),
+        notes: [
+          { text: "Every trooper carries an SRM-2 with four missiles, enough for two salvos of two, and the Point's one anti-'Mech weapon is the same for all five (p. 66).", page: 66 },
+          { text: "The small laser is a standard Inner Sphere model, not an ER or pulse laser (p. 68).", page: 68 },
+        ],
+      },
+      {
+        id: "standard-is",
+        name: "Inner Sphere battle suit unit",
+        techBase: "inner-sphere",
+        troopers: 5,
+        armor: 9,
+        antiMech: true,
+        pages: [69],
+        // The book prints the standard suit an "SRM" option and no launcher size (it bars only the heavy launchers, p. 69), so it is played as the SRM 2 of p. 66, in two-shot salvos: our reading, as in the 1998 book.
+        options: [...SUIT_WEAPONS, { id: "srm", name: "SRM", weapons: [{ row: "srm-2-is", shots: 2 }] }],
+        notes: [
+          { text: "One anti-'Mech weapon a trooper and no heavy SRM launchers (p. 69).", page: 69 },
+          { text: "A unit holds anywhere from one to five soldiers, not a fixed squad (p. 69): this record is the full five, and the price is the unit's, not a trooper's (owner ruling 34).", page: 69 },
+        ],
+      },
+    ],
+    // The Battle Armor Direct Fire Table and the Battle Armor Missiles Table (p. 69; the point 2 to 12 by one to five active troopers).
+    attack: [[1, 1, 1, 1, 1], [1, 1, 1, 2, 2], [1, 1, 2, 2, 2], [1, 1, 2, 2, 3], [1, 1, 2, 2, 3], [1, 2, 2, 3, 3], [1, 2, 2, 3, 4], [1, 2, 3, 3, 4], [1, 2, 3, 4, 4], [1, 2, 3, 4, 5], [1, 2, 3, 4, 5]],
+    missiles: [[1, 1, 2, 2, 3], [1, 2, 2, 3, 3], [1, 2, 3, 3, 4], [1, 2, 3, 4, 6], [1, 2, 4, 4, 6], [1, 3, 4, 5, 6], [2, 3, 4, 5, 6], [2, 3, 5, 6, 8], [2, 3, 5, 7, 8], [2, 4, 6, 8, 10], [2, 4, 6, 8, 10]],
+    tablesPage: 69,
+    lastPage: 69,
+  },
+  antiMech: {
+    // The two record forms print the tables: the platoon's on the Infantry Record Sheet (p. 158), the suit's on the Battle Armor Record Form (p. 157).
+    leg: { platoon: [[22, 4], [16, 7], [10, 10], [5, 12], [1, null]], suit: [[4, 4], [3, 7], [2, 10], [1, 12]] },
+    swarm: { platoon: [[22, 7], [16, 10], [1, null]], suit: [[4, 7], [1, 10]] },
+    swarmHits: ["HD", "CT (rear)", "RT (rear)", "RT", "RA", "CT", "LA", "LT", "LT (rear)", "CT (rear)", "HD"],
+    pages: [158, 157],
+  },
+};
+
 const CHECK_PAGES = {
   weight: 99,
   engine: 99,
@@ -209,16 +306,18 @@ export const RULES_OF_WARFARE: EditionDiff = {
       "vehicle.mechOnly.4.page": 119,
       "vehicle.mechOnly.5.page": 121,
       ...Object.fromEntries(Object.entries(VEHICLE_PAGES).map(([key, page]) => [`vehicle.checkPages.${key}`, page])),
+      // The fixed units' pages are printed on its own pages (pp. 66-69, 123, 157-158), not carried over from the base's: the walk leaves them as they are.
+      units: "own",
     },
   },
   equipment: { minus: [...ROWS_REMOVED, ...AMMO_REMOVED, ...MUNITIONS_REMOVED, ...ONESHOT_REMOVED] },
   // Its construction chapter prints these twenty parts and no other (design 2.3): the Light engine, stealth armor and ProtoMech parts the
-  // 1998 book already lacks stay out.
-  parts: { only: [], plus: PARTS_IN_EDITION["rules-of-warfare"] ?? [] },
-  // It builds BattleMechs, OmniMechs, vehicles, infantry and battle armor; the BattleMech and the Clan OmniMech are built (plan tasks 2-3),
-  // the other three wait for their slices (tasks 6 and 7).
+  // 1998 book already lacks stay out. Its fixed units are parts of its list too (unitListing): two battle armor units, not the 1998 book's
+  // twenty suits, and the fifteen platoon types on p. 66.
+  parts: { only: [], plus: [...(PARTS_IN_EDITION["rules-of-warfare"] ?? []), ...unitListing(RULES_OF_WARFARE_UNITS)] },
+  // It builds BattleMechs, OmniMechs, vehicles, infantry and battle armor; the 'Mech and the Clan OmniMech are built (plan tasks 2-3), the
+  // vehicles (task 6) and the two fixed families (task 7) follow.
   unitTypes: { only: ["mech", "omnimech", "vehicle", "infantry", "battlearmor"] },
-  notReady: ["infantry", "battlearmor"],
   // Level Two, then the switches above it: the book says all its rules are Level Two and marks no item with a level (p. 7, ruling 11).
   ruleset: { levels: ["standard", "licensed-noncanon", "fan-made", "unlimited"], levelLabels: { standard: "Level Two" } },
   rules: {
@@ -294,6 +393,8 @@ export const RULES_OF_WARFARE: EditionDiff = {
       // The book dates nothing and names no rules level for a vehicle, and has no OmniVehicle rules to check.
       checksOff: ["time", "omni"],
     },
+    // Infantry and battle armor are the book's fixed entries, not built (pp. 66-69): fifteen platoon types and two battle armor units.
+    units: RULES_OF_WARFARE_UNITS,
     // The Fusion Engine Table prints a manufacturer beside every rating (p. 103, audit A s.7); its one weight column is the standard one.
     engineMakers: ENGINE_MAKERS,
   },
