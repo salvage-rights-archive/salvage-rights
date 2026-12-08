@@ -72,6 +72,7 @@ function build(chassis: VehicleChassis, configuration: VehicleConfiguration | un
   if (base.turret2Tons !== undefined) record.turret2Tons = base.turret2Tons;
   if (base.levelThree !== undefined) record.levelThree = structuredClone(base.levelThree);
   if (chassis.era !== undefined) record.era = chassis.era;
+  if (chassis.quirks) record.quirks = structuredClone(chassis.quirks);
   if (overlay.rulesLevel !== undefined) record.rulesLevel = overlay.rulesLevel;
   if (overlay.picture) record.picture = overlay.picture;
   if (overlay.official) record.official = overlay.official;

@@ -6,6 +6,8 @@
 //
 // What the core loads: the shared copy helpers (rules/edition-fit.ts), the Omni technology row and the date helpers. It does not load the 'Mech's copy, Omni or check modules;
 // the 'Mech's types are imported for their shapes only.
+import type { UnitQuirk } from "../data/quirks";
+import { isUnitQuirks } from "./quirk-shape";
 import { OMNI_TECHNOLOGY } from "../data/chassis";
 import type { RulesLevel } from "../data/chassis";
 import { namesEras, rulesetOf } from "../data/rulesets";
@@ -88,6 +90,8 @@ export interface ChassisCore<B, C extends ConfigurationCore<unknown>> {
   source?: NonNullable<MechRecord["source"]>;
   /** The OFFICIAL mark of the base chassis (rules/official.ts); each configuration has its own. */
   official?: MechRecord["official"];
+  /** Design quirks of the whole unit, shared by every configuration; a pod weapon's own are on its mount. */
+  quirks?: UnitQuirk[];
 }
 export type AnyChassis = ChassisCore<unknown, ConfigurationCore<unknown>>;
 
@@ -358,8 +362,9 @@ export interface IdentitySource {
   notes: OmniNotes;
   picture?: OmniPicture | undefined;
   official?: MechRecord["official"] | undefined;
+  quirks?: UnitQuirk[] | undefined;
 }
-type Identity = Pick<AnyChassis, "id" | "editionId" | "name" | "techBase" | "year" | "tons" | "notes"> & Partial<Pick<AnyChassis, "era" | "rulesLevel" | "picture">>;
+type Identity = Pick<AnyChassis, "id" | "editionId" | "name" | "techBase" | "year" | "tons" | "notes"> & Partial<Pick<AnyChassis, "era" | "rulesLevel" | "picture" | "quirks">>;
 
 /** The identity of a chassis made from a record: id, edition, chassis name, tech base, year, tonnage and notes, and the era, level and picture where the record has them. (The OFFICIAL mark stays with the record.) */
 export function identityOf(record: IdentitySource): Identity {
@@ -374,6 +379,7 @@ export function identityOf(record: IdentitySource): Identity {
     ...(record.era === undefined ? {} : { era: record.era }),
     ...(record.rulesLevel === undefined ? {} : { rulesLevel: record.rulesLevel }),
     ...(record.picture ? { picture: structuredClone(record.picture) } : {}),
+    ...(record.quirks ? { quirks: structuredClone(record.quirks) } : {}),
   };
 }
 
@@ -392,6 +398,8 @@ export function writeIdentity(next: AnyChassis, edited: IdentitySource): void {
   else delete next.picture;
   if (edited.official) next.official = structuredClone(edited.official);
   else delete next.official;
+  if (edited.quirks) next.quirks = structuredClone(edited.quirks);
+  else delete next.quirks;
 }
 
 /**
@@ -422,7 +430,7 @@ const isString = (v: unknown): v is string => typeof v === "string";
 const isNumber = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
 const unknownKeys = (v: Record<string, unknown>, known: readonly string[]): Record<string, unknown> => Object.fromEntries(Object.entries(v).filter(([k]) => !known.includes(k)));
 
-const CHASSIS_KEYS = ["schema", "id", "editionId", "name", "techBase", "year", "era", "rulesLevel", "tons", "base", "configurations", "primaryId", "notes", "imageUrl", "picture", "source", "official"] as const;
+const CHASSIS_KEYS = ["schema", "id", "editionId", "name", "techBase", "year", "era", "rulesLevel", "tons", "base", "configurations", "primaryId", "notes", "imageUrl", "picture", "source", "official", "quirks"] as const;
 const CONFIGURATION_KEYS = ["id", "code", "name", "year", "rulesLevel", "mounts", "notes", "imageUrl", "picture", "source", "official"] as const;
 
 /** The record a family reads out of a plain object: the fields the shared reading takes from it. */
@@ -493,6 +501,7 @@ export function readChassis<B extends { mounts: unknown[] }, C extends Configura
   if (isString(v.rulesLevel)) chassis.rulesLevel = v.rulesLevel as RulesLevel;
   if (top.picture) chassis.picture = top.picture;
   if (top.official) chassis.official = top.official;
+  if (v.quirks !== undefined && isUnitQuirks(v.quirks)) chassis.quirks = structuredClone(v.quirks as UnitQuirk[]);
   return chassis;
 }
 

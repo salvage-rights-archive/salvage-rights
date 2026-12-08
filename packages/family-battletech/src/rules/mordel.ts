@@ -908,6 +908,7 @@ export function changedSinceImport(record: MechRecord): Set<string> {
     differ(`patchwork.${loc}`, record.patchwork?.[loc as LocationCode], was.patchwork?.[loc as LocationCode]);
   }
   for (const arm of ["LA", "RA"] as const) differ(`arms.${arm}`, armsOf(record)?.[arm] ?? ARM_FULL, armsOf(was)?.[arm] ?? ARM_FULL);
+  differ("quirks", record.quirks ?? [], was.quirks ?? []);
   const now = new Map(record.mounts.map((m) => [m.id, m]));
   for (const m of was.mounts) {
     const here = now.get(m.id);

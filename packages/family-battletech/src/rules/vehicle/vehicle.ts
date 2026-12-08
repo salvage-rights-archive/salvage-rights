@@ -2,6 +2,8 @@
 // arithmetic on the figures in data/vehicle.ts. One record serves every motive type. A record is plain data; nothing here throws on a record it
 // does not understand: a motive type, engine, armor type or location it does not know is kept as it is, and keys this version does not know are
 // kept too, so a record written by a later version survives a round trip through this one.
+import type { UnitQuirk } from "../../data/quirks";
+import { isUnitQuirks, isWeaponQuirks } from "../quirk-shape";
 import { ARMOR, ENGINE_WEIGHTS, LARGE_ENGINE_WEIGHTS } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
 import { LASER_INSULATOR_IDS } from "../../data/bv";
@@ -34,6 +36,8 @@ export interface VehicleMount {
   loadedAs?: string;
   /** The munition chosen for a mine dispenser or a grenade launcher: a catalog row id (rules/munitions.ts). Absent reads as the default type. */
   munition?: string;
+  /** Design quirks of this weapon, by code (data/quirks.ts). Absent: none. */
+  quirks?: string[];
   /** True for an item a configuration of an OmniVehicle carries as a pod; set only when a configuration is resolved (rules/vehicle/omni.ts). */
   pod?: true;
 }
@@ -65,6 +69,8 @@ export interface VehicleRecord {
   /** The heat sinks on the unit, all of them: those the engine gives free are the first ten of a fusion engine. */
   heatSinks: { count: number };
   mounts: VehicleMount[];
+  /** Design quirks of the whole unit (data/quirks.ts). Absent: none. */
+  quirks?: UnitQuirk[];
   official?: OfficialMark;
   omni?: unknown;
   /** What Maximum Tech, Revised (Level Three) adds to the vehicle, under the edition that has it (data/master-rules.ts `EditionVehicleLevelThree`): the turret options and the VTOL's rotor arrangement. The special additions are mounts. */
@@ -198,16 +204,17 @@ function part<T>(v: unknown, known: readonly (keyof T & string)[], fill: (o: Rec
   return { ...unknownKeys(o, known), ...fill(o) };
 }
 
-const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "amount", "munition", "pod"] as const;
+const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "amount", "munition", "pod", "quirks"] as const;
 function mountOf(v: Record<string, unknown>, index: number): VehicleMount {
   const mount: VehicleMount = { ...unknownKeys(v, MOUNT_KEYS), id: str(v.id, `mount-${String(index + 1)}`), equipmentId: isString(v.equipmentId) ? v.equipmentId : null, name: str(v.name, ""), location: str(v.location, "body") };
   if (isNumber(v.amount)) mount.amount = v.amount;
   if (isString(v.munition)) mount.munition = v.munition;
   if (v.pod === true) mount.pod = true;
+  if (isWeaponQuirks(v.quirks) && v.quirks !== undefined) mount.quirks = [...(v.quirks as string[])];
   return mount;
 }
 
-const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "cruise", "engine", "turret", "turretTons", "turret2Tons", "armor", "heatSinks", "mounts", "official", "omni", "levelThree", "notes", "picture"] as const;
+const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "cruise", "engine", "turret", "turretTons", "turret2Tons", "armor", "heatSinks", "mounts", "official", "omni", "levelThree", "notes", "picture", "quirks"] as const;
 
 /** The Level Three choices of a stored record: only the shapes this version writes; anything else is dropped. */
 function levelThreeOfRecord(value: unknown): VehicleLevelThree | undefined {
@@ -277,6 +284,7 @@ export function withDefaults(value: unknown, fallbackId = ""): VehicleRecord | u
   if (levelThree !== undefined) record.levelThree = levelThree;
   if (isNumber(v.turretTons)) record.turretTons = v.turretTons;
   if (isNumber(v.turret2Tons)) record.turret2Tons = v.turret2Tons;
+  if (v.quirks !== undefined && isUnitQuirks(v.quirks)) record.quirks = structuredClone(v.quirks as UnitQuirk[]);
   const official = officialOf(v.official);
   if (official) record.official = official;
   if (isObject(v.picture) && isString(v.picture.dataUrl)) record.picture = { dataUrl: v.picture.dataUrl };
