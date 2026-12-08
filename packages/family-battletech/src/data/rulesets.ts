@@ -425,7 +425,9 @@ const currentBooksPrint = (key: string): boolean => {
       return tons >= 20 && tons <= 100 && tons % 5 === 0;
     }
     case "unitType":
-      return true;
+      // The families the current editions' tool builds. A key naming any other family is one the current books dropped, so the walk offers it
+      // at Licensed non-canon with the older book's page (owner ruling 12): the Rules of Warfare's one-page fighter is one such.
+      return CURRENT_FAMILIES.includes(key.slice("unitType:".length));
     case "part": {
       const [kind = "", name = ""] = key.split(":");
       if (kind === "configuration" || kind === "protomech" || kind === "techBase") return true;
@@ -436,6 +438,12 @@ const currentBooksPrint = (key: string): boolean => {
       return false; // options, suits and platoons: only what CURRENT_EDITION_PRINTS names
   }
 };
+
+/** Every unit family the tool builds under the current editions (rules/unit-families.test.ts): a book that lists a family outside these prints no such
+ * type, and the walk marks it apocryphal for the current editions. */
+const CURRENT_FAMILIES: readonly string[] = [
+  "mech", "omnimech", "industrialmech", "primitive-mech", "vehicle", "support-vehicle", "aero", "small-craft", "protomech", "battlearmor", "infantry",
+];
 
 const printedOf = (book: string): string | undefined => (Object.hasOwn(BOOKS, book) ? BOOKS[book]?.printed : undefined);
 const playBookDate = (editionId: string, books: readonly { role: string; title: string }[]): string => {

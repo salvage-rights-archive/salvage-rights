@@ -1,0 +1,194 @@
+// BattleTech Compendium: The Rules of Warfare (FASA 1691, third printing September 1995): the simplified fighter system of pp. 70-75
+// (plan rules-of-warfare, task 9). The book builds a fighter from a weight class and a list of its own weapons and equipment (p. 70): Light,
+// Medium and Heavy carry 25, 50 and 75 points of fuselage armor, up to 10, 20 and 30 tons of items, and 5, 10 and 15 bombs; every weapon fires
+// forward and takes no location; a ton of ammunition goes with every weapon that uses any; and the system asks for no heat sinks, control
+// components or other such items. It prints no engine, thrust, structure or movement figure, so none is kept. The figures are recorded in
+// `rules-of-warfare-audit-A.md` s.9, read on the page images.
+import type { RulesLevel } from "../data/chassis";
+import { buildsUnitType, rowOffered, rulesetOf } from "../data/rulesets";
+import type { Catalog } from "./catalog";
+
+/** The three weight classes the book prints, as its own words: it names no other. */
+export type FighterClassId = "light" | "medium" | "heavy";
+
+/** The book's figures for one class (p. 70): the fuselage's armor points, the tons of weapons and equipment it may mount, and its bombs. */
+export interface FighterClass {
+  id: FighterClassId;
+  name: string;
+  armor: number;
+  tons: number;
+  bombs: number;
+}
+
+/** One weapon or piece of equipment the fighter carries. It takes no location and no arc: every weapon the system mounts fires forward (p. 70). */
+export interface FighterMount {
+  id: string;
+  equipmentId: string;
+  name: string;
+  techBase: "inner-sphere" | "clan";
+}
+
+export interface SimplifiedFighterRecord {
+  id: string;
+  unitType: "fighter";
+  chassis: string;
+  model: string;
+  classId: FighterClassId;
+  editionId?: string;
+  rulesLevel?: RulesLevel;
+  mounts: FighterMount[];
+  /** The bombs carried, each a unit of the class's allowance (p. 70); of what kind is the scenario's business (p. 73). */
+  bombs: number;
+}
+
+export interface SimplifiedFighterFinding {
+  check: string;
+  level: "error" | "warning" | "note";
+  message: string;
+  where?: { mountId?: string };
+  cite?: { book: string; page: number };
+}
+
+/** What the edition's book says of the system, or nothing where it has none (data/master-rules.ts `EditionRules.fighter`). */
+const fighterRules = (editionId: string | undefined) => rulesetOf(editionId).rules?.fighter;
+
+/** The class a fighter is built in, with the book's figures for it. */
+export function fighterClassOf(record: SimplifiedFighterRecord): FighterClass | undefined {
+  return fighterRules(record.editionId)?.classes.find((row) => row.id === record.classId);
+}
+
+/** A new fighter of the edition, its items unnamed until the catalog names them. */
+export function newSimplifiedFighter(
+  fields: {
+    id: string;
+    chassis: string;
+    model?: string;
+    classId: FighterClassId;
+    bombs?: number;
+    mounts?: readonly { equipmentId: string; name?: string; techBase?: "inner-sphere" | "clan" }[];
+  },
+  editionId?: string,
+): SimplifiedFighterRecord {
+  return {
+    id: fields.id,
+    unitType: "fighter",
+    chassis: fields.chassis,
+    model: fields.model ?? "",
+    classId: fields.classId,
+    editionId,
+    mounts: (fields.mounts ?? []).map((mount, index) => ({
+      id: `${fields.id}-${String(index + 1)}`,
+      equipmentId: mount.equipmentId,
+      name: mount.name ?? mount.equipmentId,
+      techBase: mount.techBase ?? "inner-sphere",
+    })),
+    bombs: fields.bombs ?? 0,
+  };
+}
+
+/** A mount's own weight, where the book prints it as a figure; a formula (a hand-held weapon, say) is not one the system may weigh, so `undefined`. */
+function mountTons(mount: FighterMount, record: SimplifiedFighterRecord, catalog: Catalog): number | undefined {
+  const row = (record.editionId === undefined ? undefined : catalog.rowFor(mount.equipmentId, record.editionId)) ?? catalog.byId(mount.equipmentId);
+  return typeof row?.tons === "number" ? row.tons : undefined;
+}
+
+/** The tons of weapons and equipment the fighter carries, to the half ton: null where one mount has no printed weight. */
+export function fighterTons(record: SimplifiedFighterRecord, catalog: Catalog): number | null {
+  let total = 0;
+  for (const mount of record.mounts) {
+    const tons = mountTons(mount, record, catalog);
+    if (tons === undefined) return null;
+    total += tons;
+  }
+  return Math.round(total * 2) / 2;
+}
+
+/** The ammunition row the book pairs with a weapon, if it uses any (the catalog keeps its bins as `ammo-` and the weapon's id). */
+const ammoOf = (mount: FighterMount, catalog: Catalog): string | undefined => {
+  const id = `ammo-${mount.equipmentId}`;
+  const row = catalog.byId(id);
+  return row === undefined ? undefined : id;
+};
+
+/**
+ * What the system asks of a fighter (p. 70): that it weigh no more than its class allows, carry no more than the class's bombs, mount only
+ * rows the book prints, keep a ton of ammunition with each weapon that uses any, and carry no heat sinks or control components. Nothing is
+ * said of a fighter light of its class: the book sets no least weight for the parts.
+ */
+export function checkSimplifiedFighter(record: SimplifiedFighterRecord, catalog: Catalog): SimplifiedFighterFinding[] {
+  const rules = fighterRules(record.editionId);
+  const row = fighterClassOf(record);
+  if (rules === undefined || row === undefined) return [];
+  const book = rulesetOf(record.editionId).rules?.book ?? "";
+  const page = rules.page;
+  const out: SimplifiedFighterFinding[] = [];
+
+  const tons = fighterTons(record, catalog);
+  if (tons !== null && tons > row.tons) {
+    out.push({
+      check: "simplified-fighter-weight",
+      level: "error",
+      message: `A ${row.name} fighter may mount ${String(row.tons)} tons of weapons and equipment, and these add to ${String(tons)}.`,
+      cite: { book, page },
+    });
+  }
+
+  if (record.bombs > row.bombs) {
+    out.push({
+      check: "simplified-fighter-bombs",
+      level: "error",
+      message: `A ${row.name} fighter may carry ${String(row.bombs)} bombs, and this one carries ${String(record.bombs)}.`,
+      cite: { book, page },
+    });
+  }
+
+  for (const mount of record.mounts) {
+    const item = (record.editionId === undefined ? undefined : catalog.rowFor(mount.equipmentId, record.editionId)) ?? catalog.byId(mount.equipmentId);
+    if (item === undefined || !rowOffered(item, record.editionId, record.rulesLevel)) {
+      out.push({
+        check: "simplified-fighter-unlisted",
+        level: "error",
+        message: `The book's tables do not list ${mount.name}, so a fighter of this book does not mount it.`,
+        where: { mountId: mount.id },
+        cite: { book, page },
+      });
+      continue;
+    }
+    const part = rules.noParts.find((entry) => entry.stems.some((stem) => item.id.includes(stem)));
+    if (part !== undefined) {
+      out.push({
+        check: "simplified-fighter-part",
+        level: "error",
+        message: `The system assigns no ${part.what}: every fighter may fire all its weapons each attack without them. ${mount.name} comes off.`,
+        where: { mountId: mount.id },
+        cite: { book, page },
+      });
+      continue;
+    }
+    const ammo = ammoOf(mount, catalog);
+    if (ammo !== undefined && !record.mounts.some((other) => other.equipmentId === ammo)) {
+      out.push({
+        check: "simplified-fighter-ammo",
+        level: "error",
+        message: `${mount.name} uses ammunition, and a fighter must carry a ton of it for each such weapon.`,
+        where: { mountId: mount.id },
+        cite: { book, page },
+      });
+    }
+  }
+
+  return out;
+}
+
+/**
+ * Where the system is offered: under the edition whose book prints it, at its own page; under a later book, at Licensed non-canon with this
+ * book's page (owner ruling 12: what an older book lists and a newer one drops stays offered at that level). Nothing: the edition has neither.
+ */
+export function fighterOffered(editionId: string | undefined): { level: RulesLevel; book: string; page: number } | undefined {
+  const ruleset = rulesetOf(editionId);
+  const own = ruleset.rules?.fighter;
+  if (own !== undefined && buildsUnitType(editionId, "fighter")) {
+    return { level: ruleset.levels[0] ?? "standard", book: ruleset.rules?.book ?? "", page: own.page };
+  }
+  return ruleset.apocrypha?.get("unitType:fighter")?.listed;
+}

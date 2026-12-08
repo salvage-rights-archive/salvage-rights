@@ -1,0 +1,99 @@
+// The simplified fighter's sheet (Rules of Warfare p. 70): the class line, the armor boxes, the items and the play figures. Plain blocks, as the
+// other sheets are; nothing here prints book text.
+.sf-sheet {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+
+  &__head {
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 0.5rem;
+  }
+
+  &__name {
+    margin: 0;
+    font-size: 1.1rem;
+  }
+
+  &__class,
+  &__cite {
+    margin: 0.25rem 0 0;
+    font-size: 0.85rem;
+  }
+
+  &__armor h4,
+  &__play dt {
+    margin: 0;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  &__pips {
+    display: grid;
+    grid-template-columns: repeat(15, minmax(0, 1fr));
+    gap: 2px;
+    margin: 0.35rem 0 0.25rem;
+    padding: 0;
+    list-style: none;
+
+    li {
+      aspect-ratio: 1;
+      border: 1px solid currentColor;
+      border-radius: 1px;
+    }
+  }
+
+  &__items {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+
+    caption {
+      text-align: left;
+      font-size: 0.85rem;
+      padding-bottom: 0.25rem;
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 0.15rem 0.35rem;
+      border-bottom: 1px solid currentColor;
+    }
+
+    td:last-child,
+    th:last-child {
+      text-align: right;
+    }
+  }
+
+  &__bombs {
+    margin: 0;
+    font-weight: 600;
+  }
+
+  &__play {
+    margin: 0;
+    display: grid;
+    gap: 0.3rem;
+    font-size: 0.85rem;
+
+    dd {
+      margin: 0;
+    }
+  }
+
+  &__findings {
+    margin: 0;
+    padding-left: 1.1rem;
+    font-size: 0.85rem;
+  }
+
+  &__finding--error {
+    font-weight: 600;
+  }
+}

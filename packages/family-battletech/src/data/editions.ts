@@ -34,9 +34,13 @@ export function deriveEdition(base: Edition, diff: EditionDiff): Edition {
   const dropped = new Set(diff.unitTypes?.minus ?? []);
   const kept = diff.unitTypes?.only === undefined ? undefined : new Set(diff.unitTypes.only);
   const notReady = new Set(diff.notReady ?? []);
-  const unitTypes = base.unitTypes
-    .filter((unit) => !dropped.has(unit.id) && (kept === undefined || kept.has(unit.id)))
-    .map((unit) => ({ ...unit, ready: !notReady.has(unit.id) }));
+  const unitTypes = [
+    ...base.unitTypes
+      .filter((unit) => !dropped.has(unit.id) && (kept === undefined || kept.has(unit.id)))
+      .map((unit) => ({ ...unit, ready: !notReady.has(unit.id) })),
+    // A family the base has none of, which this book builds: the Rules of Warfare's own fighter system (p. 70).
+    ...(diff.newUnitTypes ?? []).map(({ id, name }) => ({ id, name, ready: !notReady.has(id) })),
+  ];
   const ready = new Set(unitTypes.filter((unit) => unit.ready).map((unit) => unit.id));
   return {
     id: diff.edition,

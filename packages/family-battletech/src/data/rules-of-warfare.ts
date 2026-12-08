@@ -279,6 +279,9 @@ export const RULES_OF_WARFARE: EditionDiff = {
       "typePages.omnimech": 106,
       // The key is added by the patch above and settled here, so the walk does not look for it in the (empty) page map.
       "typePages.vehicle": 107,
+      // The one-page fighter system's own page (p. 70), and its classes' page, which no base book maps.
+      "typePages.fighter": 70,
+      "fighter.page": 70,
       // The ready-made units carry their own book and page in every row, so the walk leaves the list as it is.
       readyMade: "own",
       // The pages of the rules task 2 reads (design 2.5); a page record under a check the walk does not map cannot pass, which is why each is named here.
@@ -321,13 +324,16 @@ export const RULES_OF_WARFARE: EditionDiff = {
   // It builds BattleMechs, OmniMechs, vehicles, infantry and battle armor; the 'Mech and the Clan OmniMech are built (plan tasks 2-3), the
   // vehicles (task 6) and the two fixed families (task 7) follow.
   unitTypes: { only: ["mech", "omnimech", "vehicle", "infantry", "battlearmor"] },
+  // Its own one-page fighter system (p. 70), a family no other book of ours builds: the later books build fighters by full rules or not at all,
+  // so the walk offers this type at Licensed non-canon with this book's page (owner ruling 12).
+  newUnitTypes: [{ id: "fighter", name: "Fighter (simplified)" }],
   // Level Two, then the switches above it: the book says all its rules are Level Two and marks no item with a level (p. 7, ruling 11).
   ruleset: { levels: ["standard", "licensed-noncanon", "fan-made", "unlimited"], levelLabels: { standard: "Level Two" } },
   rules: {
     // Nothing is tested for a level: the book names Level Two once for the whole book (p. 7), as the Fourth Edition does.
     levels: false,
     // The vehicle construction chapter starts at p. 107 (the Vehicle Table is p. 108); the 'Mech's own page is set by path above.
-    typePages: { vehicle: 107 },
+    typePages: { vehicle: 107, fighter: 70 },
     // Each base keeps to its own table (p. 99, two tables pp. 104-106).
     starLeagueLending: false,
     // Ferro-fibrous armor rounds to the nearest point, a half down (p. 116); at half-ton lots no total lands on a half point (design 2.1).
@@ -400,6 +406,26 @@ export const RULES_OF_WARFARE: EditionDiff = {
     units: RULES_OF_WARFARE_UNITS,
     // The ready-made units its Technical Readout (pp. 125-132) and CityTech (pp. 74-87) print: nineteen designs, OFFICIAL as printed (ruling 15).
     readyMade: RULES_OF_WARFARE_READY_MADE_LIST,
+    // Its one-page fighter system (pp. 70-75, read on the page images 2026-12-08, audit A s.9): three weight classes with their fuselage armor,
+    // tons and bombs; every weapon forward; a ton of ammunition for each weapon that uses any; and no heat sinks or control components. The book
+    // prints no thrust, structure or movement figure for the system, so none is kept.
+    fighter: {
+      page: 70,
+      classes: [
+        { id: "light", name: "Light", armor: 25, tons: 10, bombs: 5 },
+        { id: "medium", name: "Medium", armor: 50, tons: 20, bombs: 10 },
+        { id: "heavy", name: "Heavy", armor: 75, tons: 30, bombs: 15 },
+      ],
+      forward: true,
+      ammoTons: 1,
+      noParts: [
+        { what: "heat sinks", stems: ["heat-sink"] },
+        { what: "control components", stems: ["cockpit", "gyro", "control"] },
+        { what: "a targeting computer", stems: ["targeting-computer"] },
+        { what: "an ECM suite", stems: ["guardian-ecm", "ecm-suite"] },
+        { what: "a Beagle active probe", stems: ["beagle"] },
+      ],
+    },
     // The Fusion Engine Table prints a manufacturer beside every rating (p. 103, audit A s.7); its one weight column is the standard one.
     engineMakers: ENGINE_MAKERS,
   },

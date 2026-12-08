@@ -79,8 +79,9 @@ describe("the Master Rules, Revised edition", () => {
       ["master-rules-1998", ["mech", "omnimech", "vehicle", "infantry", "battlearmor"]],
       // The Fourth Edition builds the BattleMech alone, and that one is built (tasks 6 and 7): its sheet, its play pages and its copy.
       ["fourth-edition", ["mech"]],
-      // The Rules of Warfare builds the BattleMech and the Clan OmniMech, and lists its fifteen platoon types and two battle armor units (tasks 6 and 7).
-      ["rules-of-warfare", ["mech", "omnimech", "vehicle", "infantry", "battlearmor"]],
+      // The Rules of Warfare builds the BattleMech and the Clan OmniMech, lists its fifteen platoon types and two battle armor units (tasks 6 and 7),
+      // and prints its own one-page fighter system (p. 70, task 9).
+      ["rules-of-warfare", ["mech", "omnimech", "vehicle", "infantry", "battlearmor", "fighter"]],
     ]);
     // The picker runs newest first down to oldest by its books' dates, the newest errata of a book counting as its date.
     const dates = offeredEditions().map((e) => latestDate(e.books[0]?.title ?? "") ?? "");

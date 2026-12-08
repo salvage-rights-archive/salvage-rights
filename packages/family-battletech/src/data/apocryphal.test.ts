@@ -89,12 +89,15 @@ const FROM_REVISED: Record<string, [string, number]> = {
 };
 
 describe("what each edition lacks that an older one had", () => {
-  it("Master Rules, Revised gains the Fourth Edition's two weights and nothing else (Task 9 adds the errata note)", () => {
-    expect([...apocryphalIn("master-rules-revised").keys()]).toEqual(["weight:10", "weight:15"]);
+  it("Master Rules, Revised gains the Fourth Edition's two weights and the Rules of Warfare's fighter, and nothing else (Task 9 adds the errata note)", () => {
+    // The fighter is the Rules of Warfare's own one-page system (p. 70), a unit type the later books build by other rules or not at all.
+    expect([...apocryphalIn("master-rules-revised").keys()].sort()).toEqual(["unitType:fighter", "weight:10", "weight:15"]);
+    expect(apocryphalIn("master-rules-revised").get("unitType:fighter")?.from).toBe("rules-of-warfare");
   });
-  it("Total Warfare gains what Master Rules, Revised and Maximum Tech list and no current book prints", () => {
+  it("Total Warfare gains what Master Rules, Revised and Maximum Tech list and no current book prints, and the older books' own fighter", () => {
     const got = apocryphalIn("total-warfare");
-    expect([...got.keys()].sort()).toEqual(Object.keys(FROM_REVISED).sort());
+    expect([...got.keys()].sort()).toEqual([...Object.keys(FROM_REVISED), "unitType:fighter"].sort());
+    expect(got.get("unitType:fighter")).toMatchObject({ from: "rules-of-warfare", listed: { level: "licensed-noncanon", book: "BattleTech Compendium: The Rules of Warfare", page: 70 } });
     for (const [key, [book, page]] of Object.entries(FROM_REVISED)) {
       const entry = got.get(key);
       expect([key, entry?.from, entry?.listed]).toEqual([key, "master-rules-revised", { level: "licensed-noncanon", book, page }]);
