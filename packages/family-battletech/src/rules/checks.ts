@@ -1254,7 +1254,7 @@ export function ammoShortfalls(rules: EditionRules, weapons: AmmoWeapon[], bins:
   const least = (kind: Kind) => (kind.machineGun ? rules.minimumAmmo.machineGunTons : rules.minimumAmmo.tons);
   const fits = (bin: EquipmentRow, kind: Kind) =>
     (kind.missiles !== undefined && (bin.feeds as readonly string[] | undefined)?.includes(kind.missiles) === true) ||
-    rules.munitionFills.some((fill) => fill.ammo.includes(stemOf(bin.id)) && fill.fills.includes(kind.weapon));
+    (rules.munitionFills ?? []).some((fill) => fill.ammo.includes(stemOf(bin.id)) && fill.fills.includes(kind.weapon));
   const short = [...kinds.values()].filter((kind) => kind.carried < least(kind));
   // The most kinds that the spare bins can bring up to the least, the earlier kinds first where several choices cover as many.
   const used = spare.map(() => false);

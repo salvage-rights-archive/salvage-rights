@@ -159,7 +159,7 @@ export function copyBattleArmorToEdition(record: BaRecord, targetEditionId: stri
     if (chosen === undefined) lacks.push({ what: "A weapon set", why: `The book gives the ${suit.name} several weapon sets and none is chosen.` });
     else {
       let placed = 0;
-      for (const line of suitWeaponLines(suit, chosen, catalog, record.editionId)) {
+      for (const line of suitWeaponLines(suit, chosen, catalog, record.editionId, record.troopers, record.techBase)) {
         const row = weaponRow(catalog, targetEditionId, line.name, techBase);
         if (!row) {
           lacks.push({ what: line.name, why: "No current battle armor row stands for it, so it is left off." });

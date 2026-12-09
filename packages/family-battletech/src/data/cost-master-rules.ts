@@ -199,8 +199,9 @@ export const COMPENDIUM_1990_COST: EditionCost = {
     "ammo-swarm": { times: 2 }, "ammo-thunder": { times: 2 }, "ammo-artemis-capable": { times: 2 }, "ammo-narc-capable": { times: 2 },
     "ammo-inferno": { perTon: 13_500 },
   },
-  // The rounds the book lists and prints no price for: the vehicle flamer's (the tables give it 20 shots a ton, and the price list has no ammunition row for it).
-  unpriced: ["ammo-vehicle-flamer-is", "ammo-vehicle-flamer-clan"],
+  // The rounds the book lists and prints no price for: the vehicle flamer's (the tables give it 20 shots a ton, and the price list has no ammunition row
+  // for it) and the Clan Arrow IV's FASCAM round (p. 117; the list prices no FASCAM round).
+  unpriced: ["ammo-vehicle-flamer-is", "ammo-vehicle-flamer-clan", "ammo-thunder-fascam-artillery-clan"],
   // The infantry table (p. 130): the twelve platoon rows equal the 1998 book's (inherited), one BattleArmor row at 3,500,000 that the book gives both technology
   // bases (pp. 44-46), and anti-'Mech training at five times. The row prices the book's point, which is the unit the edition fixes, so a unit of fewer soldiers
   // scales from it. The installation (p. 130) and fighter (p. 131) tables are not carried: the tool has no installation unit type, and AeroTech is a game of its own.

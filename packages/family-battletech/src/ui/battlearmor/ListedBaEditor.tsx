@@ -60,7 +60,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
   const three = units.levelThree;
   const held = record.listed?.options ?? [];
   const shownOptions = three === undefined ? [] : three.options.filter((o) => optionsOffered(units, ruleset, record.rulesLevel, "suit").some((x) => x.id === o.id) || held.includes(o.id));
-  const lines = suit === undefined ? [] : suitWeaponLines(suit, option, catalog, record.editionId, record.troopers);
+  const lines = suit === undefined ? [] : suitWeaponLines(suit, option, catalog, record.editionId, record.troopers, record.techBase);
 
   return (
     <div className="sr-page bt-editor" onBlur={endGroup}>
