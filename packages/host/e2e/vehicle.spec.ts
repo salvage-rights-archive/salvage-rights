@@ -174,7 +174,7 @@ test("builds the Hephaestus as an OmniVehicle: a base and a Prime by hand, compa
   await expect(page.getByText(/The base has no BV2/)).toBeVisible();
   // The Prime: two medium pulse lasers and a TAG in the turret, an ECM suite in the body.
   await tabs.getByRole("tab", { name: /^Prime/ }).click();
-  for (const [search, name, place] of [["medium pulse laser", /^Medium Pulse Laser/, "Turret"], ["medium pulse laser", /^Medium Pulse Laser/, "Turret"], ["tag", /^TAG/, "Turret"], ["ecm suite", /^ECM Suite/, "Body"]] as const) {
+  for (const [search, name, place] of [["medium pulse laser", /^Medium Pulse Laser/, "Turret"], ["medium pulse laser", /^Medium Pulse Laser/, "Turret"], ["tag", /^TAG(?! \(Infantry\))/, "Turret"], ["ecm suite", /^ECM Suite/, "Body"]] as const) {
     await page.getByRole("button", { name: "Add equipment" }).click();
     await page.getByLabel("Search by name").fill(search);
     await page.getByRole("button", { name }).first().click();
