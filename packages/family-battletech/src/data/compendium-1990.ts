@@ -5,6 +5,7 @@
 // page images (edition-compendium-1990-audit.md sections 3, 5, 7 and 9).
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
+import type { EditionLamMode } from "./master-rules";
 import { COMPENDIUM_1990_UNITS } from "./compendium-1990-units";
 import { unitListing } from "./master-rules-units";
 
@@ -112,6 +113,54 @@ const VEHICLE_PAGES = {
   artemis: 118,
 } as const;
 
+/** The Land-Air 'Mech's modes and the figures the book prints for them (pp. 104-105), read on the page images of the Corrected Second Printing
+ * and kept in our own words. Play text: the tool builds the conversion equipment and its cost (p. 128), not a mode switch, so no rule reads these. */
+const LAM_MODES: EditionLamMode[] = [
+  {
+    mode: "BattleMech",
+    figures: [["movement and combat", "as an ordinary BattleMech's"]],
+    page: 104,
+  },
+  {
+    mode: "AirMech",
+    figures: [
+      ["walking", "one-third of the BattleMech's Walking rate, rounded up"],
+      ["running", "figured from that Walking rate"],
+      ["jumping", "three times the BattleMech's Jump rate"],
+      ["heat", "none from jumping or flying"],
+      ["launching and landing", "2 MP each; a landing also needs a Piloting Skill roll"],
+      ["landing roll", "-4 when no leg damage modifies it"],
+      ["flight", "at least 6 hexes each turn, or land that turn; no backward flight"],
+      ["flying height", "1 level above the ground it began over"],
+      ["firing at a flying AirMech", "as a jumping BattleMech; a -1 modifier against ground-attacking fighters"],
+      ["side torso loss", "no more flight, and a jump at its normal range; a crash as a VTOL if lost in flight"],
+      ["crash skid", "one-half the distance moved, at one-half normal falling damage for each hex"],
+    ],
+    page: 104,
+  },
+  {
+    mode: "Fighter",
+    figures: [
+      ["Thrust and OverThrust", "equal to the Walking and Running rates"],
+      ["fuel", "30 points at the start"],
+      ["structural integrity", "tonnage divided by 10, minus 1, or the Thrust rating, whichever is greater"],
+      ["bombs", "none"],
+      ["damage locations", "cockpit Head, nose Arms, wings Side Torsos, fuselage Center Torso, engine Legs"],
+    ],
+    page: 105,
+  },
+  {
+    mode: "Conversion",
+    figures: [
+      ["time", "one full turn; the LAM may move and attack with the restrictions below"],
+      ["movement", "half a BattleMech's rate to AirMech, half an AirMech's to BattleMech, an AirMech's to fighter, a fighter's to AirMech"],
+      ["combat", "+3 to hit into or out of AirMech mode; no fire into or out of fighter mode"],
+      ["critical hits", "a gyro or hip hit bars BattleMech and AirMech conversion; a shoulder or upper arm actuator, AirMech to fighter; an upper or lower leg actuator, every conversion"],
+    ],
+    page: 104,
+  },
+];
+
 export const COMPENDIUM_1990: EditionDiff = {
   edition: "compendium-1990",
   base: "third-edition",
@@ -147,9 +196,13 @@ export const COMPENDIUM_1990: EditionDiff = {
       ...Object.fromEntries(Object.entries(VEHICLE_PAGES).map(([key, page]) => [`vehicle.checkPages.${key}`, page])),
       // The fixed units' pages are this book's own (pp. 44-48, 144-145), not carried over from the base's, which has no units at all.
       units: "own",
-      // The Land-Air 'Mech's own page (p. 105) and the page that prices its conversion equipment (p. 128).
+      // The Land-Air 'Mech's own page (p. 105), the page that prices its conversion equipment (p. 128), and the pages of its modes (pp. 104-105).
       "lam.page": 105,
       "lam.costPage": 128,
+      "lam.modes.0.page": 104,
+      "lam.modes.1.page": 104,
+      "lam.modes.2.page": 105,
+      "lam.modes.3.page": 104,
       "tonnage.page": 111,
       "underweight.page": 111,
       "minimumAmmo.page": 112,
@@ -211,8 +264,9 @@ export const COMPENDIUM_1990: EditionDiff = {
     omni: { page: 122, alternateRequired: false, techBases: ["clan"], techBasePage: 111 },
     // The Land-Air 'Mech (p. 105): 10 percent of the tonnage rounded up to the half ton, at most 55 tons, no OmniMech, and nothing else added to
     // the BattleMech rules (no jump-jet minimum, no equipment or slot list); the conversion costs 75 percent of the weapons and structure (p. 128).
-    // Its three modes (pp. 104-105) are play text the tool does not model; only the conversion equipment and the cost are built.
-    lam: { page: 105, costPage: 128, maxTons: 55, conversionPercent: 10, rounding: "half-ton", costFactor: 0.75, plain: true },
+    // Its three modes (pp. 104-105) are play text the tool does not model: `modes` keeps their figures, and only the conversion equipment and
+    // its cost are built.
+    lam: { page: 105, costPage: 128, maxTons: 55, conversionPercent: 10, rounding: "half-ton", costFactor: 0.75, plain: true, modes: LAM_MODES },
     // Artemis IV is all or none for each class of launcher; the book's own page prints no head-serves-center-torso exception (p. 118).
     artemis: { perClass: true, headServesCenterTorso: false, page: 118 },
     // An arm may fire to the rear (p. 23), where the standard rule keeps the arm's own arc.
@@ -257,7 +311,8 @@ export const COMPENDIUM_1990: EditionDiff = {
       checksOff: ["time", "omni"],
     },
     // The checks the book has no rules for: no level, no era, no stealth or patchwork, no superheavy or primitive 'Mech, no quadvee or
-    // FrankenMech, no AES, UMU or shields, no automatic Clan CASE (its CASE is an item, pp. 118-119), no pairing, and the LAM until task 5.
+    // FrankenMech, no AES, UMU or shields, no automatic Clan CASE (its CASE is an item, pp. 118-119), and no pairing. Its Land-Air 'Mech has
+    // rules of its own (p. 105), so that check is on.
     checksOff: ["era", "level", "shields", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "stealth", "aes", "umu", "clan-case", "pairing"],
     // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun (pp. 112-113).
     minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 112 },
