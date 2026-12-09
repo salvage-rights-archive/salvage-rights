@@ -5,9 +5,9 @@
 // page images (edition-compendium-1990-audit.md sections 3, 5, 7 and 9).
 import { PARTS_IN_EDITION } from "./chassis";
 import { COMPENDIUM_1990_COST } from "./cost-master-rules";
-import type { SheetHeat } from "./sheet";
 import type { EditionDiff } from "./edition-diff";
 import type { EditionLamMode } from "./master-rules";
+import type { SheetHeat } from "./sheet";
 import { COMPENDIUM_1990_UNITS } from "./compendium-1990-units";
 import { unitListing } from "./master-rules-units";
 
@@ -97,7 +97,8 @@ const CHECK_PAGES = {
 } as const;
 
 /** The heat scale its record sheet prints (p. 140) and its text explains (p. 35, read on the page images): boxes 00 to 30 with no Overflow box
- * above the top, each level that has an effect in the sheet's own wording. The thresholds equal every edition's table (audit s. 8). */
+ * above the top, each level that has an effect in the sheet's own wording. The thresholds equal every edition's table (audit s. 8). Level 8 takes the
+ * text's "+1" (p. 35): the sheet prints "-1" there, a print slip, since heat never helps a shot. */
 const HEAT: SheetHeat = {
   cite: { book: BOOK, page: 140 },
   top: 30,
