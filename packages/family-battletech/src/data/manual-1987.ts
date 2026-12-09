@@ -93,6 +93,9 @@ export const MANUAL_1987: EditionDiff = {
       "units.antiMech": "own",
       "tonnage.page": 78,
       "minimumAmmo.page": 79,
+      // The LAM: the 10 percent of p. 78 beside the BattleMech steps, priced on p. 84.
+      "lam.page": 78,
+      "lam.costPage": 84,
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
     },
   },
@@ -136,9 +139,13 @@ export const MANUAL_1987: EditionDiff = {
     // The fifteen platoon types of the Infantry Units Table (p. 36), its to-hit numbers by range (p. 37), the damage by the men left on the
     // record form (p. 93) and the Anti-'Mech Attack Table (p. 47). The book lists no battle armor.
     units: MANUAL_1987_UNITS,
+    // The Land-Air 'Mech: 10 percent of the tonnage in conversion equipment (p. 78), which the chart of p. 84 prices at 75 percent of the weapons
+    // and structure. The book prints no tonnage cap of its own, no minimum jump jets and no restriction of its own on engines, gyros, slots or the
+    // actuators: its LAM adds that one line to the BattleMech rules. The modes of pp. 74-75 are play text the tool does not model.
+    lam: { page: 78, costPage: 84, conversionPercent: 10, rounding: "half-ton", costFactor: 0.75, plain: true },
     // The checks the book has no rules for: no level, era, shields, superheavy or primitive 'Mech, quadvee, patchwork, FrankenMech, OmniMech,
-    // Artemis, myomer choice, stealth, AES, UMU, Clan CASE or pairing. The LAM's own rules come with task 5, so its check waits.
-    checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "omni", "artemis", "myomer", "stealth", "aes", "umu", "clan-case", "pairing"],
+    // Artemis, myomer choice, stealth, AES, UMU, Clan CASE or pairing.
+    checksOff: ["era", "level", "shields", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "omni", "artemis", "myomer", "stealth", "aes", "umu", "clan-case", "pairing"],
     // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun (p. 79).
     minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 79 },
     // The seven vehicles of the Vehicle Table (pp. 80-81) and its steps: ICE or fusion and no XL or Light engine, standard armor alone, the

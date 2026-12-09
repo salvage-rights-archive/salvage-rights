@@ -203,7 +203,9 @@ export interface EditionLam {
   page: number;
   /** The page that prices the conversion equipment (p. 128). */
   costPage: number;
-  maxTons: number;
+  /** The most it may weigh, where the book sets a cap of its own (The BattleTech Compendium, 55 tons). Absent: the BattleMech range holds it
+   * (The BattleTech Manual p. 78 prints no cap, audit s. 5). */
+  maxTons?: number;
   conversionPercent: number;
   /** Conversion equipment rounds up to the next half ton (p. 105); IO:AE rounds up to a whole ton. */
   rounding: "half-ton";
