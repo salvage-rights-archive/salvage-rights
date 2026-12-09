@@ -242,13 +242,14 @@ const equipmentCheck: VehicleCheck = {
   id: "equipment",
   run({ record, catalog }) {
     const out: Finding[] = [];
+    const edition = bookOf(record);
     const places = mountLocations(record);
     const slots = slotTally(record, catalog);
-    if (slots.used > slots.available) {
+    // The book may set no limit on the items a vehicle carries (The BattleTech Compendium, audit s. 4.2): the slot count is then our editor's alone.
+    if (edition?.rules.itemLimit !== false && slots.used > slots.available) {
       const why = slots.lost.map((l) => `${plural(l.slots, "slot")} to the ${l.label}`).join(" and ");
       out.push(finding("equipment", "error", `The items use ${plural(slots.used, "slot")}, but the vehicle has ${slots.available} (${baseSlots(record)} for its weight${why === "" ? "" : `, less ${why}`}).`, { where: { field: "mounts" }, cite: threeArmor(record) ?? tm(98) }));
     }
-    const edition = bookOf(record);
     for (const m of record.mounts) {
       const row = rowOf(m, record, catalog);
       const name = m.name || "an unnamed item";

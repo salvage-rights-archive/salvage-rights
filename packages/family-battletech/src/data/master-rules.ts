@@ -43,6 +43,9 @@ export interface EditionVehicleRules {
   mechOnly: { what: string; stems: string[]; page: number }[];
   /** The single heat sink is no item of a vehicle: its sinks are the Heat sinks field's count (p. 128; p. 138 bars only the double heat sink from a vehicle). Catalog id stems. */
   heatSinkField: { stems: string[]; page: number };
+  /** The book sets no limit on the items a vehicle may carry and no item slots (The BattleTech Compendium pp. 123-125, audit s. 4.2); absent: the item
+   * slots of the standard rules. The slot count the app lays out is then its editor's alone and no check compares against it. */
+  itemLimit?: false;
   /** Heavy Gauss rifle (p. 138): a conventional vehicle takes it in the front or the rear alone, and only a fusion engine may power it. */
   heavyGauss?: { stems: string[]; places: string[]; page: number };
   /** OmniVehicles. The book applies the OmniMech pod rules to them (p. 129) and lets any of its seven types be one (p. 127). Absent: the book

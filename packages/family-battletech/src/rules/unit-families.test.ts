@@ -85,8 +85,8 @@ describe("where a unit may be copied", () => {
     expect(ids(TW, "omnimech")).toEqual(["bcr-tm", MR, "master-rules-1998", "rules-of-warfare", "compendium-1990"]);
     expect(ids(MR, "mech")).toEqual(["bcr-tm", TW, "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition", "compendium-1990"]);
     expect(ids("master-rules-1998", "mech")).toEqual(["bcr-tm", TW, MR, "fourth-edition", "rules-of-warfare", "third-edition", "compendium-1990"]);
-    expect(ids(TW, "vehicle")).toEqual(["bcr-tm", MR, "master-rules-1998", "rules-of-warfare"]);
-    expect(ids(MR, "vehicle")).toEqual(["bcr-tm", TW, "master-rules-1998", "rules-of-warfare"]);
+    expect(ids(TW, "vehicle")).toEqual(["bcr-tm", MR, "master-rules-1998", "rules-of-warfare", "compendium-1990"]);
+    expect(ids(MR, "vehicle")).toEqual(["bcr-tm", TW, "master-rules-1998", "rules-of-warfare", "compendium-1990"]);
   });
 });
 
