@@ -4,7 +4,7 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { INFANTRY_WEAPON_BV } from "../data/infantry-bv";
 import { armorKitOf } from "../data/infantry-tables";
-import { loadCatalog } from "./catalog";
+import { loadCatalog, mountableOn } from "./catalog";
 import type { Catalog } from "./catalog";
 import { priceOf } from "./cost";
 import { CARGO_BAYS } from "./megamek/blocks";
@@ -99,7 +99,8 @@ describe("the infantry weapons and kit the catalog gains", () => {
   });
 
   it("holds the infantry TAG with its printed weight, price and ranges", () => {
-    expect(catalog.byId("inf-tag-is")).toMatchObject({ tons: 0.02, range: [0, 3, 6, 9], availability: [{ from: 2610, to: 2770 }, { from: 3051 }], units: ["vehicle"] });
+    expect(catalog.byId("inf-tag-is")).toMatchObject({ tons: 0.02, range: [0, 3, 6, 9], availability: [{ from: 2610, to: 2770 }, { from: 3051 }], units: ["vehicle", "infantry"] });
+    for (const unit of ["mech", "battlearmor", "protomech"] as const) expect(mountableOn(catalog.byId("inf-tag-is")!, unit)).toBe(false);
     expect(catalog.byId("inf-tag-clan")).toMatchObject({ tons: 0.02, availability: [{ from: 2610 }] });
     expect(price("inf-tag-is")).toEqual(40_000);
   });
