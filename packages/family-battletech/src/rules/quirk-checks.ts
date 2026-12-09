@@ -137,7 +137,7 @@ const RESTRICTIONS: Record<string, Test> = {
   barrel_fists_ra: barrel("RA", "Barrel Fist (right arm)"),
   battle_fists_la: fists("LA", "Battlefists (left hand)"),
   battle_fists_ra: fists("RA", "Battlefists (right hand)"),
-  gas_hog: [groundFusion, "Gas Hog cannot be taken by a fusion or fission powered ground unit."],
+  gas_hog: [groundFusion, "Gas Hog cannot be taken by a fusion or fission powered ground or naval unit."],
   fragile_fuel: [(s) => !/ice/.test(s.facts.engine ?? ""), "Fragile Fuel Tank is for vehicles with a combustion engine."],
   low_arms: [(s) => s.facts.quad === true || !armed(s, false), "Low-Mounted Arms needs a weapon in an arm."],
   // An OmniMech's arms may be empty in one configuration and armed in the next (errata).

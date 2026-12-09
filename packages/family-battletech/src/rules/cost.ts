@@ -39,6 +39,7 @@ import type { EditionRules } from "../data/master-rules";
 import { apocryphalIn, listedLevel, partListed, rowOffered, rulesetOf } from "../data/rulesets";
 import { ONE_SHOT } from "../data/equipment/one-shot";
 import { ammoIdOf } from "./vehicle-shared";
+import { launcherFamily } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { CLAN_CASE_IDS, clanStructure, explosiveLocations } from "./case";
 import { armoredParts, armorTypeAt, armorTypesUsed, armsOf, configurationOf, engineRatingOf, industrialRulesOf, patchworkActive, patchworkTons, primitiveRulesOf, superheavyOf } from "./mech";
@@ -218,7 +219,8 @@ export function ammoBinPrice(
   if ("perTon" in found.price) return { cost: found.price.perTon * tons, how: `${money(found.price.perTon)} x ${String(tons)} t`, cite: found.cite, checked: found.checked };
   const standard = new Set<number>();
   for (const { row: weapon } of items) {
-    const family = /^([a-z]+)-\d+/.exec(weapon.id)?.[1];
+    // An iATM takes the ATM's ER and HE rounds (IO:AE p. 59), priced against its own standard bin.
+    const family = launcherFamily(weapon.id)?.feed ?? /^([a-z]+)-\d+/.exec(weapon.id)?.[1];
     if (family === undefined || !(row.feeds as readonly string[] | undefined)?.includes(family)) continue;
     const standardBin = catalog.rowFor(ammoIdOf(weapon.id), editionId ?? "");
     const bin = standardBin === undefined ? undefined : ammoPriceOf(standardBin, editionId)?.price;

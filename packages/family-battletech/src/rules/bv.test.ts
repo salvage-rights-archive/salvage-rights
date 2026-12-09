@@ -197,6 +197,12 @@ describe("the method's rules", () => {
     expect(two.unvalued.map((u) => u.name)).toEqual(["ammo-er-atm-clan"]);
   });
 
+  it("ER and HE ATM ammunition in an iATM is worth the iATM's own ammunition (IO:AE pp. 59, 190)", () => {
+    const bv = battleValue(biped([m("improved-atm-6-clan", "RA"), m("ammo-er-atm-clan", "RT"), m("ammo-he-atm-clan", "RT")]), catalog);
+    expect(bv.complete).toBe(true);
+    expect(bv.offensive.ammunition).toBe(78); // two tons at 39
+  });
+
   it("Dead-Fire ammunition is worth the figure of its launcher's size (an MML by mode), and is reported when two sizes could take it or none can", () => {
     const sizes: [string, string, number][] = [
       ["lrm-5-is", "lrm", 9], ["lrm-10-is", "lrm", 17], ["lrm-15-is", "lrm", 26], ["lrm-20-is", "lrm", 35],

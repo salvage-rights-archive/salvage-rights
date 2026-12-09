@@ -567,21 +567,29 @@ export function ammoLines(record: MechRecord, catalog: Catalog): AmmoLine[] {
  * Revised p. 133: armor-piercing and precision carry half "rounded down") counts whole shots a ton; the missile rounds keep the figure as it was. */
 const shotsOf = (perTon: number, tons: number, factor: number, feeds: readonly string[]): number => (feeds.includes("ac") ? Math.floor(perTon * factor) * tons : perTon * tons * factor);
 
+type Feed = NonNullable<EquipmentRow["feeds"]>[number];
+/** A launcher a special munition can feed: the family its `feeds` names, the stem of its standard ammunition rows (`ammo-<stem>-<size>-<side>`)
+ * and its size. The iATM fires the ATM's ER and HE rounds (IO:AE p. 59) and has standard ammunition of its own. */
+export function launcherFamily(id: string): { feed: Feed; stem: string; size: string; side: string } | undefined {
+  const match = /^(lrm|srm|mml|atm|ac|improved-atm)-(\d+)-(is|clan)$/.exec(id);
+  if (!match) return undefined;
+  const stem = match[1] ?? "";
+  return { feed: (stem === "improved-atm" ? "atm" : stem) as Feed, stem, size: match[2] ?? "", side: match[3] ?? "" };
+}
+
 /** The standard ammunition of each launcher on the unit that a special munition of these families fits: the launcher's name and its
  * shots per ton. A multi-mode launcher gives one entry for each mode. */
 function launcherShots(record: MechRecord, catalog: Catalog, feeds: NonNullable<EquipmentRow["feeds"]>): { launcher: string; perTon: number }[] {
   const found = new Map<string, { launcher: string; perTon: number }>();
   for (const mount of record.mounts) {
-    const match = /^(lrm|srm|mml|atm|ac)-(\d+)-(is|clan)$/.exec(mount.equipmentId ?? "");
-    const family = match?.[1] as "lrm" | "srm" | "mml" | "atm" | "ac" | undefined;
-    if (!match || !family || !feeds.includes(family)) continue;
-    const size = match[2] ?? "";
-    const side = match[3] ?? "";
+    const parts = launcherFamily(mount.equipmentId ?? "");
+    if (!parts || !feeds.includes(parts.feed)) continue;
+    const { feed: family, stem, size, side } = parts;
     for (const mode of family === "mml" ? ["lrm", "srm"] : [family]) {
-      const ammoId = family === "mml" ? `ammo-mml-${size}-${mode}-${side}` : `ammo-${family}-${size}-${side}`;
+      const ammoId = family === "mml" ? `ammo-mml-${size}-${mode}-${side}` : `ammo-${stem}-${size}-${side}`;
       const perTon = catalog.rowFor(ammoId, record.editionId)?.shotsPerTon;
-      // A standard autocannon is named as the sheet names it in its inventory, `Autocannon/10`.
-      const launcher = family === "mml" ? `MML ${size} ${mode.toUpperCase()}` : family === "ac" ? (catalog.byId(mount.equipmentId ?? "")?.name ?? `AC/${size}`) : `${family.toUpperCase()} ${size}`;
+      // A standard autocannon is named as the sheet names it in its inventory, `Autocannon/10`; an iATM by its own name.
+      const launcher = family === "mml" ? `MML ${size} ${mode.toUpperCase()}` : family === "ac" || stem !== family ? (catalog.byId(mount.equipmentId ?? "")?.name ?? `${stem} ${size}`) : `${family.toUpperCase()} ${size}`;
       if (perTon !== undefined) found.set(ammoId, { launcher, perTon });
     }
   }
