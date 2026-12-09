@@ -8,7 +8,7 @@ import type { ArmorKit, Beast, Formation, Motive, Specialization, XctRow } from 
 import type { RulesLevel } from "../../data/chassis";
 import { bvEntryOf, skillMultiplier, speedFactor } from "../bv";
 import type { Catalog, EquipmentRow } from "../catalog";
-import { priceOf, roundUpCents } from "../cost";
+import { costRulesOf, priceOf, roundUpCents } from "../cost";
 import { levelAtLeast } from "../levels";
 import { listedInfantryBv1, listedInfantryCost } from "../listed-units";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
@@ -401,8 +401,10 @@ export function infantryCost(record: InfantryRecord, catalog: Catalog): Infantry
   // An edition whose book lists fixed platoon types prices the type from its table (p. 150), whatever the construction fields say.
   const ruleset = rulesetOf(record.editionId);
   const units = listedUnits(ruleset);
-  if (units && ruleset.rules) {
-    const listed = listedInfantryCost(record, units, ruleset.rules.cost, catalog);
+  // What prices it: the edition's own tables, or the book it borrows them from (the Compendium's are the 1998 Master Rules' until task 6).
+  const pricing = costRulesOf(record.editionId)?.cost;
+  if (units && pricing !== undefined) {
+    const listed = listedInfantryCost(record, units, pricing, catalog);
     return { total: listed.total ?? 0, perTrooper: 0, notes: listed.lines.map((l) => l.what), unpriced: listed.total === undefined ? (listed.unpriced.length > 0 ? listed.unpriced : ["the platoon type"]) : [], cite: listed.cite, ...(listed.optionCite === undefined ? {} : { optionCite: listed.optionCite }) };
   }
   const p = platoonOf(record, catalog);

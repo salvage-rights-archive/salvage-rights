@@ -19,6 +19,7 @@ import { VEHICLE_EDITOR } from "./routes";
 import { openVehicleStorage } from "./storage";
 
 const MR = "master-rules-revised";
+const COMPENDIUM = "compendium-1990";
 const TW = "total-warfare";
 const BOOK = "BattleTech Master Rules, Revised Edition (FanPro)";
 
@@ -234,6 +235,16 @@ describe("the vehicle editor under the edition", () => {
     openEditor("t1");
     const panel = (await screen.findByRole("heading", { name: "Weapons and equipment" })).closest("section") as HTMLElement;
     expect(panel.textContent).toContain("All the ammunition for one kind of weapon counts as one item");
+    expect(panel.textContent).toContain("Ammunition is sold by the ton, machine gun ammunition by the half ton.");
+  });
+
+  it("says the Compendium sets no item limit, so it reads no count out", async () => {
+    await save(tank({}, COMPENDIUM));
+    openEditor("t1");
+    const panel = (await screen.findByRole("heading", { name: "Weapons and equipment" })).closest("section") as HTMLElement;
+    expect(panel.textContent).toContain("This book sets no limit on the number of items a vehicle carries");
+    expect(panel.textContent).not.toContain("counts as one item");
+    expect(panel.textContent).not.toContain("item slots used");
     expect(panel.textContent).toContain("Ammunition is sold by the ton, machine gun ammunition by the half ton.");
   });
 

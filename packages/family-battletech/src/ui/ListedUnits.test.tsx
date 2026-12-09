@@ -8,6 +8,7 @@ import { MemoryRouter, RouterProvider, createMemoryRouter, useLocation } from "r
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { MASTER_RULES_REVISED_UNITS as U } from "../data/master-rules-units";
 import { listedUnits, rulesetOf } from "../data/rulesets";
+import { costRulesOf } from "../rules/cost";
 import { loadCatalog } from "../rules/catalog";
 import { listedInfantryFacts } from "./infantry/ListedInfantrySheet";
 import { listedBaFacts } from "./battlearmor/ListedBaSheet";
@@ -304,6 +305,39 @@ describe("the shelves", () => {
   });
 });
 
+describe("under The BattleTech Compendium", () => {
+  const C = "compendium-1990";
+  const cu = () => listedUnits(rulesetOf(C))!;
+  const borrowed = () => costRulesOf(C)!;
+  const cite = () => `${borrowed().book}, p. ${String(borrowed().cost.units!.page)}`;
+
+  it("opens a platoon under the book, priced by the tables it borrows until its own are built", async () => {
+    const foot = { ...newListedInfantry(C, cu().platoons.entries[0]!, "inner-sphere", true), id: "ci1", name: { chassis: "Foot", model: "Rifles" } };
+    await saveInfantry(foot);
+    openInfantry("ci1");
+    await byId("field-listed");
+    expect(cite()).not.toContain("Compendium");
+    expect(figures("Platoon figures")).toEqual([
+      "Foot platoon, rifles",
+      "28 troopers (Inner Sphere platoon, p. 44)",
+      "Movement 1 Ground (p. 44)",
+      "Damage 7 at full strength (p. 144)",
+      `Cost 3,000,000 C-bills (${cite()})`,
+    ]);
+  });
+
+  it("opens its one BattleArmor point, with no Battle Value and its price in the borrowed tables", async () => {
+    const entry = cu().suits.entries[0]!;
+    const point = { ...newListedBattleArmor(C, entry, entry.options[0]), id: "cb1", name: { chassis: "BattleArmor", model: "Point" } };
+    await saveBa(point);
+    openBa("cb1");
+    await byId("field-listed");
+    const lines = figures("Suit figures");
+    expect(lines).toContain(`Cost 3,500,000 C-bills (${cite()})`);
+    expect(lines.some((line) => line?.includes("BV1"))).toBe(false);
+  });
+});
+
 describe("copy to another edition", () => {
   const openCopy = async (user: ReturnType<typeof userEvent.setup>) => {
     await user.click(await screen.findByRole("button", { name: "Copy to another edition" }));
@@ -314,7 +348,7 @@ describe("copy to another edition", () => {
     await saveInfantry(platoonUnit("jump-laser", { techBase: "clan" }));
     openInfantry("i1");
     const dialog = await openCopy(user);
-    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules (1998)", "Rules of Warfare (1995)"]);
+    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules (1998)", "Rules of Warfare (1995)", "The BattleTech Compendium"]);
     expect(within(dialog).getByText(/^Portable laser/)).toBeTruthy();
     expect(within(dialog).getByText(/25 troopers/)).toBeTruthy();
     // This copy leaves things off, so the dialog does not promise to keep every part and item.

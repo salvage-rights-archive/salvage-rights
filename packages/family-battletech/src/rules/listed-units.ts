@@ -10,7 +10,7 @@ import type { RulesLevel } from "../data/chassis";
 import type { DamageColumn, EditionUnits, PlatoonEntry, PlatoonMotive, PlatoonPriceRow, PlatoonWeapon, SuitEntry, SuitOption, UnitOption } from "../data/master-rules-units";
 import { FIELD_GUN_ID } from "../data/infantry-tables";
 import type { Catalog } from "./catalog";
-import { ammoPriceOf, priceOf } from "./cost";
+import { ammoPriceOf, costRulesOf, priceOf } from "./cost";
 import { newBaRecord } from "./battlearmor/record";
 import type { BaRecord } from "./battlearmor/record";
 import { skillMultiplier1 } from "./bv1";
@@ -138,7 +138,9 @@ const narcCount = (record: InfantryRecord): number => Math.max(0, Math.floor(rec
 export function listedInfantryCost(record: InfantryRecord, units: EditionUnits, cost: EditionCost, catalog?: Catalog): ListedCost {
   const prices = cost.units;
   const level3 = cost.levelThree;
-  const book = rulesetOf(record.editionId).rules?.book ?? "";
+  // The book that prints the price: the edition's own, or the one it borrows its cost tables from (the Compendium's are the 1998 Master Rules'
+  // until its own tables are built), as the 'Mech and vehicle costs read theirs.
+  const book = costRulesOf(record.editionId)?.book ?? rulesetOf(record.editionId).rules?.book ?? "";
   const entry = record.listed === undefined ? undefined : platoonEntriesOf(units).find((e) => e.id === record.listed?.entry);
   const isLevelThree = entry !== undefined && !units.platoons.entries.includes(entry);
   const price = entry === undefined ? undefined : isLevelThree ? level3?.units?.platoons[entry.id] : prices?.platoons[`${entry.motive}:${priceRowOf(entry.weapon)}`];
@@ -197,7 +199,7 @@ function fieldGunCost(record: InfantryRecord, catalog: Catalog | undefined): num
  * submersible unit (Maximum Tech p. 42: "can be applied to battle armor"). */
 export function listedSuitCost(record: BaRecord, units: EditionUnits, cost: EditionCost): ListedCost {
   const prices = cost.units;
-  const book = rulesetOf(record.editionId).rules?.book ?? "";
+  const book = costRulesOf(record.editionId)?.book ?? rulesetOf(record.editionId).rules?.book ?? "";
   const suit = record.listed === undefined ? undefined : units.suits.entries.find((e) => e.id === record.listed?.entry);
   const options = carriedOf(record, units, "suit");
   const cite = { book, page: prices?.page ?? 150 };
@@ -393,7 +395,9 @@ export function listedPages(ruleset: Ruleset): { cost: number; bv: number; bvSca
   // The Battle Value pages as the edition's own book prints them, as `bvCites` reads them: the 1998 book's Infantry Battle Values is p. 142.
   const book = bv1Book(ruleset.edition);
   const at = (basePage: number) => book.page(basePage) ?? basePage;
-  return { cost: ruleset.rules?.cost.units?.page ?? 0, bv: at(BV1_UNITS.page), bvScale: at(BV1_UNITS.scalePage), suitsFrom: units.suits.tablesPage, suitsTo: units.suits.lastPage, antiMech: units.antiMech.pages };
+  // The price's page: the edition's own cost table, or the book it borrows its tables from (the Compendium's are the 1998 Master Rules').
+  const pricing = costRulesOf(ruleset.edition);
+  return { cost: pricing?.cost.units?.page ?? 0, bv: at(BV1_UNITS.page), bvScale: at(BV1_UNITS.scalePage), suitsFrom: units.suits.tablesPage, suitsTo: units.suits.lastPage, antiMech: units.antiMech.pages };
 }
 
 const WEAPON_WORDS: Record<PlatoonWeapon | "lrm", string> = { rifle: "rifles", "machine-gun": "machine guns", flamer: "flamers", laser: "portable lasers", srm: "SRMs", lrm: "LRMs" };
