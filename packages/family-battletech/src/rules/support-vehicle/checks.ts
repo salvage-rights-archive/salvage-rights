@@ -17,7 +17,7 @@ import { svQuirkFindings } from "./quirks";
 import { fittingProblems } from "../vehicle-fittings";
 import {
   AMMO_MIN_TONS, AMMO_SMALL_MIN_TONS, SMALL_BIN, ammoIdOf, amplifierTons, armoredOnlyBar, armorCell, armorLocations, armorSlots, armorTons, assignedArmor, baseSlots, canHaveTurret, crewTally, energyHeat, engineMinimumNote, engineMultiplier, engineTons,
-  flankMP, fuelPercent, fuelPoints, isAir, isMaglevTrailer, isSmall, itemFacts, largeOnly, maxArmorPoints, maxTonsOf, minRatingOf, mountLocations, needsFuel, rangeKm, rowOf, seatsAboard, sizeOf, slotTally, svSlotsOf,
+  flankMP, flatCarSpareTons, fuelPercent, fuelPoints, isAir, isFlatCar, isMaglevTrailer, isSmall, itemFacts, largeOnly, maxArmorPoints, maxTonsOf, minRatingOf, mountLocations, needsFuel, rangeKm, rowOf, seatsAboard, sizeOf, slotTally, svSlotsOf,
   structureTons, svLocationName, svMotiveRowOf, svTally, weightRowOf,
 } from "./sv";
 import type { SupportVehicleRecord } from "./sv";
@@ -93,7 +93,29 @@ const weightCheck: SvCheck = {
     const out: Finding[] = [];
     if (tally.unknown.length > 0) out.push(finding("weight", "warning", `We could not weigh ${tally.unknown.join(", ")}, so the total leaves them out.`, { where: { field: "mounts" } }));
     if (tally.total > record.tons) out.push(finding("weight", "error", `The parts weigh ${tons(tally.total)}, which is ${tons(tally.total - record.tons)} over the unit's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: SV_PAGES.weights }));
-    else if (tally.total < record.tons) out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: they may be cargo space where the unit has a slot to spare, or are wasted.`, { where: { field: "tons" }, cite: SV_PAGES.weights }));
+    else if (tally.total < record.tons && !isFlatCar(record)) out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: they may be cargo space where the unit has a slot to spare, or are wasted.`, { where: { field: "tons" }, cite: SV_PAGES.weights }));
+    return out;
+  },
+};
+
+// A flat car (TO:AUE p. 63): no engine, no armor, no environmental sealing, its cargo carried outside (no bay doors, p. 72), its unused weight off the load.
+const flatCarCheck: SvCheck = {
+  id: "flat-car",
+  run({ record, catalog }) {
+    if (record.flatCar !== true) return [];
+    const at = { where: { field: "flatCar" }, cite: RAIL_PAGES.flatCar };
+    if (!isFlatCar(record)) return [finding("flat-car", "note", "Only a rail car is built as a flat car here, so the flat car setting is kept but counts for nothing.", at)];
+    const out: Finding[] = [];
+    const error = (message: string) => out.push(finding("flat-car", "error", message, at));
+    // A MagLev trailer is always powered (p. 62), so the two rules leave no MagLev flat car.
+    if (record.engine.type === "maglev") error("A flat car is a rail car with no engine, and a MagLev trailer must be built as a powered railcar, so it cannot be a flat car.");
+    else if (record.engine.type !== "none") error("A flat car is a rail car with no engine.");
+    if (assignedArmor(record) > 0 || record.structure.mods.includes("armored")) error("A flat car may not be armored.");
+    if (record.structure.mods.includes("environmental-sealing")) error("A flat car may not have environmental sealing.");
+    const others = record.mounts.filter((m) => !m.equipmentId?.startsWith("cargo-")).map((m) => m.name || "an unnamed item");
+    if (record.turret) others.push("a turret");
+    if (others.length > 0) out.push(finding("flat-car", "warning", `A flat car is a car without engines or other components; besides cargo space this one carries ${[...new Set(others)].join(", ")}.`, at));
+    out.push(finding("flat-car", "note", `A flat car carries its cargo outside, with no bay doors needed. Its ${num(flatCarSpareTons(record, catalog))} unused tons come off the weight of the cargo or units it carries, down to nothing.`, at));
     return out;
   },
 };
@@ -349,7 +371,7 @@ const officialCheck: SvCheck = {
 export const speedText = (record: Pick<SupportVehicleRecord, "cruise" | "motive">): string => (isAir(record) ? `Safe Thrust ${num(record.cruise)}, Maximum Thrust ${num(flankMP(record))}` : `${num(record.cruise)} cruising, ${num(flankMP(record))} flank`);
 
 const quirkCheck: SvCheck = { id: "quirks", run: ({ record, catalog }) => svQuirkFindings(record, catalog) };
-export const SV_CHECKS: SvCheck[] = [typeCheck, chassisCheck, weightCheck, engineCheck, fuelCheck, armorCheck, heatCheck, equipmentCheck, crewCheck, timeCheck, officialCheck, quirkCheck];
+export const SV_CHECKS: SvCheck[] = [typeCheck, chassisCheck, flatCarCheck, weightCheck, engineCheck, fuelCheck, armorCheck, heatCheck, equipmentCheck, crewCheck, timeCheck, officialCheck, quirkCheck];
 
 /** Every finding for the unit. Never throws: a check that fails on a record it does not understand gives a note. */
 export function checkSv(record: SupportVehicleRecord, catalog: Catalog): Finding[] {

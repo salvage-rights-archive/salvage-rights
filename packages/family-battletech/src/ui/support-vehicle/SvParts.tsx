@@ -6,7 +6,7 @@ import { useState } from "react";
 import { useEraRoom } from "../eraChoice";
 import { bookName } from "../../data/editions";
 import type { TechRating } from "../../data/support-vehicle";
-import { SV_PAGES, SV_FIRE_CONTROL, TECH_LEVEL_TEXT, TECH_RATINGS, svEngineOf, svMotiveOf } from "../../data/support-vehicle";
+import { RAIL_PAGES, SV_PAGES, SV_FIRE_CONTROL, TECH_LEVEL_TEXT, TECH_RATINGS, svEngineOf, svMotiveOf } from "../../data/support-vehicle";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { DEFAULT_LEVEL, techBaseChoices } from "../../rules/levels";
 import { chosenMunition, munitionShort, reloadCost } from "../../rules/munitions";
@@ -126,6 +126,12 @@ export function ChassisPanel({ record, onEdit }: PartProps) {
           <label className="bt-check bt-grid__wide" htmlFor="field-turret">
             <input id="field-turret" type="checkbox" checked={record.turret} onChange={(event) => { onEdit((d) => { d.turret = event.target.checked; syncArmorLocations(d); }); }} />
             Turret (one, in its own location)
+          </label>
+        )}
+        {record.motive === "rail" && (record.engine.type === "none" || record.flatCar === true) && (
+          <label className="bt-check bt-grid__wide" htmlFor="field-flatCar">
+            <input id="field-flatCar" type="checkbox" checked={record.flatCar === true} onChange={(event) => { onEdit((d) => { if (event.target.checked) d.flatCar = true; else delete d.flatCar; }); }} />
+            {`Flat car (cargo carried outside; no armor or environmental sealing). ${bookName(RAIL_PAGES.flatCar.book)}, p. ${String(RAIL_PAGES.flatCar.page)}.`}
           </label>
         )}
       </div>

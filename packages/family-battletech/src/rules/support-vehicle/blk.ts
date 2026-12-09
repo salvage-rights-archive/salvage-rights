@@ -14,7 +14,7 @@ import { noSuchWeaponNote, quirkWarnings, unitQuirkOf, unitQuirkWords, weaponQui
 import type { WeaponQuirkLine } from "../megamek/quirks";
 import { defaultMunitionId } from "../munitions";
 import { own, tidy } from "../walk";
-import { armorLocations, canHaveTurret, ceilLot, energyHeat, fuelPointKg, fuelPoints, needsFuel, onLargeSheet } from "./sv";
+import { armorLocations, canHaveTurret, ceilLot, energyHeat, fuelPointKg, fuelPoints, isFlatCar, needsFuel, onLargeSheet } from "./sv";
 import type { SupportVehicleRecord, SvMount } from "./sv";
 
 export type SvImport = { ok: true; record: SupportVehicleRecord; notes: string[] } | { ok: false; message: string };
@@ -573,6 +573,7 @@ export function toSvBlk(record: SupportVehicleRecord, catalog: Catalog): { fileN
   if (weaponQuirks.length > 0) put("weaponQuirks", ...weaponQuirks.map(weaponQuirkWords));
 
   const text = `${blocks.join("\n\n")}\n`;
+  if (isFlatCar(record)) warnings.push("A MegaMek file has no way to say a unit is a flat car, so it is written as an ordinary rail trailer.");
   if (record.extraCrew > 0) warnings.push("The file holds no extra crew, so they are not in it.");
   const heat = energyHeat(record, catalog);
   if (!air && record.heatSinks.count !== heat) warnings.push(`The file holds no count of heat sinks: MegaMek gives the unit the ${String(heat)} its energy weapons need.`);
