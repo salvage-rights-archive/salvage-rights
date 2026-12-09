@@ -597,7 +597,9 @@ export function itemFacts(mount: VehicleMount, record: VehicleRecord, catalog: C
   const oneItem = level3 !== undefined && row.levelCite?.book === level3.book && typeof by?.slots !== "number" && !ammo && !level3.additions.some((a) => a.stems.includes(stemOf(row.id)));
   // The current rules count the whole MASH as one item, the core unit's (TechManual p. 228).
   const addedTheater = level3 === undefined && vehicleRulesOf(record) === undefined && row.id.startsWith("mash-added-theater-");
-  const slots = addedTheater ? 0 : typeof by?.slots === "number" ? by.slots : oneItem ? 1 : typeof row.slots === "number" ? row.slots : 1;
+  // A book that gives a vehicle's Artemis IV an item of its own (the Rules of Warfare, owner ruling 33) overrides the catalog's "not a separate item".
+  const artemisItem = vehicleRulesOf(record)?.artemisAsItem === true && /^artemis-iv-/.test(row.id);
+  const slots = addedTheater ? 0 : artemisItem ? 1 : typeof by?.slots === "number" ? by.slots : oneItem ? 1 : typeof row.slots === "number" ? row.slots : 1;
   const weapon = row.kind === "weapon";
   const ballistic = vehicleRulesOf(record)?.ballistic.includes(stemOf(row.id)) === true; // the vehicle flamer, in a book that counts it ballistic (Master Rules, Revised p. 137)
   return { row, tons, slots, heat: by?.heat ?? row.heat ?? 0, energy: row.heavyEnergy === true || (weapon && !ballistic && groupOf(row).id === "energy"), ammo, weapon };

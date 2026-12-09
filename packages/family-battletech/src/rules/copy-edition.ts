@@ -4,7 +4,7 @@
 // `lacks` says all of it beforehand, from the same answers the checks use (the ruleset's lists and tech bases, `rowOffered`,
 // `partListed`), so the screen can tell the player what the check will say before the copy is made.
 import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, MYOMER, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
-import { DEFAULT_EDITION, EDITIONS, offeredEditions, editionName } from "../data/editions";
+import { DEFAULT_EDITION, EDITIONS, bvLabel, offeredEditions, editionName } from "../data/editions";
 import type { Edition } from "../data/editions";
 import { apocryphalAt, asksLevels, buildsUnitType, familyOffered, lendsStarLeague, levelReread, namesEras, onLadder, onlyEditionsAllow, partListed, rowOffered, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
@@ -74,6 +74,21 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
   if (!techBaseOffered(target, record.techBase)) {
     const label = record.techBase === "mixed" ? "Mixed technology" : record.techBase;
     add(label, `Builds ${target.techBases.map((b) => (b === "clan" ? "Clan" : "Inner Sphere")).join(" or ")} only.`);
+  }
+  // An OmniMech's tech base: a book that builds Omnis for Clan 'Mechs alone refuses an Inner Sphere one (the Rules of Warfare p. 99).
+  const omniBases = target.rules?.omni?.techBases;
+  if (type.id === "omnimech" && record.techBase === "inner-sphere" && omniBases !== undefined && !omniBases.includes("inner-sphere")) {
+    add("Inner Sphere OmniMech", `Only a Clan 'Mech can be built as an OmniMech (${name}, p. ${String(target.rules?.omni?.techBasePage ?? target.rules?.omni?.page ?? 0)}).`);
+  }
+  // A book that prints no Battle Value of any kind does not carry one: a Combat Value line on its sheet with no method (the Rules of Warfare), or
+  // nothing at all where it balances nothing (the Fourth and Third Editions, design s.8).
+  if (bvLabel(targetEditionId, type.id) === undefined && bvLabel(record.editionId, type.id) !== undefined) {
+    add(
+      "Battle Value",
+      target.rules?.balance?.kind === "combat-value"
+        ? `The copy is not valued; ${name} prints a Combat Value on its sheet and no method for it.`
+        : `The copy is not valued; ${name} prints no Battle Value.`,
+    );
   }
   // The weight: the target's book may stop short of this one's heaviest 'Mechs (the superheavy band has no place in a book with its own rules).
   const limits = type.tonnage;
@@ -155,7 +170,13 @@ export function copyToEdition(record: MechRecord, targetEditionId: string, catal
   if (asksLevels(target) && (levelReread(source, target) || copy.rulesLevel === undefined)) {
     copy.rulesLevel = asksLevels(source) ? lowestLevelFor(copy, catalog) : onLadder(copy.rulesLevel ?? source.levels[0] ?? "standard", target);
   }
-  return { record: copy, lacks: [...lacksOf(record, targetEditionId, catalog), ...yearLack(copy, targetEditionId)] };
+  // The typed Combat Value is the source book's own line: the copy leaves it off and says so (design s.5 and s.8).
+  const dropped: Lack[] = [];
+  if (record.combatValue !== undefined && target.rules?.balance?.kind !== "combat-value") {
+    delete copy.combatValue;
+    dropped.push({ what: "Combat Value", why: `The copy leaves it off; ${targetName(targetEditionId)} prints none.` });
+  }
+  return { record: copy, lacks: [...dropped, ...lacksOf(record, targetEditionId, catalog), ...yearLack(copy, targetEditionId)] };
 }
 
 /** The same for an OmniMech: the whole chassis with every configuration, as Duplicate copies it. `lacks` is what the base or any configuration lacks, each once. */

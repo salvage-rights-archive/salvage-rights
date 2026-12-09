@@ -62,9 +62,13 @@ export const FOURTH_EDITION: EditionDiff = {
     byPath: {
       constructionPage: 40,
       "typePages.mech": 40,
+      // The book builds the BattleMech alone (its box has no vehicle chapter): its base's vehicle type page is not one of its pages.
+      "typePages.vehicle": "absent",
       "tonnage.page": 40,
       "underweight.page": 40,
       "minimumAmmo.page": 43,
+      // The box's sheets carry their own place in the box and name the book of sheets each comes from: the walk leaves the list as it is.
+      readyMade: "own",
       // The two figures the patch writes in this book's pages: the balance page (r.p38) and the pages of the checks it cites (design 2.3).
       "balance.page": BALANCE.page,
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),

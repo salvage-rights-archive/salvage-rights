@@ -186,7 +186,9 @@ function defaultFixed(record: VehicleRecord, catalog: Catalog): string[] {
 export function vehicleAllowed(record: Pick<VehicleRecord, "motive" | "editionId">): Allowed {
   if (motiveOf(record.motive) === undefined) return { ok: false, why: "Only a combat vehicle can be built as an OmniVehicle here; this motive type is not one", cite: tm(FIGURES.pages.allowed) };
   const book = rulesetOf(record.editionId).rules;
-  if (book?.vehicle !== undefined && !book.vehicle.motives.includes(record.motive)) return { ok: false, why: `${book.name} does not build this type of vehicle, so it has no OmniVehicle of it`, cite: { book: book.book, page: book.vehicle.checkPages["type"] ?? book.vehicle.omni.page } };
+  // A book with vehicle rules and no OmniVehicle rules (the Rules of Warfare) builds every vehicle as a standard one.
+  if (book?.vehicle !== undefined && book.vehicle.omni === undefined) return { ok: false, why: `${book.name} has no OmniVehicle rules; a vehicle is built as a standard one`, cite: { book: book.book, page: book.vehicle.checkPages["type"] ?? 0 } };
+  if (book?.vehicle !== undefined && !book.vehicle.motives.includes(record.motive)) return { ok: false, why: `${book.name} does not build this type of vehicle, so it has no OmniVehicle of it`, cite: { book: book.book, page: book.vehicle.checkPages["type"] ?? book.vehicle.omni?.page ?? 0 } };
   return { ok: true };
 }
 
@@ -311,7 +313,7 @@ export function omniFindings(record: VehicleRecord, catalog: Catalog): Finding[]
     return out;
   }
   if (link === undefined) {
-    const factor = rulesetOf(record.editionId).rules?.vehicle?.omni.costFactor ?? true;
+    const factor = rulesetOf(record.editionId).rules?.vehicle?.omni?.costFactor ?? true;
     out.push(finding("omni-detached", "note", `This vehicle is marked Omni but is not on a chassis, so it has no base and no pods. Make Omni splits it into a base and a Prime${factor ? "; its cost keeps the Omni factor either way" : ""}.`, { where: { field: "omni" }, cite: tm(FIGURES.pages.base) }));
     return out;
   }
