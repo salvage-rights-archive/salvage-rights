@@ -91,8 +91,6 @@ describe("BattleTech, Second Edition (1985)", () => {
   it("lists the Weapons Table's rows and their bins, each at the sheet's own index", () => {
     expect(ROWS).toHaveLength(14);
     for (const [id, page] of [...ROWS, ...AMMO]) expect([id, listed(id)], id).toEqual([id, { level: "standard", book: BOOK, page }]);
-    // The LRM 15 is 3 slots here, as the table prints it (the 1987 Manual prints 2).
-    expect(listed("lrm-15-is")).toBeDefined();
   });
 
   it("offers nothing of the later books' lists: an advanced item, the three larger autocannon, the artillery, the vehicle flamer, a Clan row", () => {
@@ -118,8 +116,8 @@ describe("BattleTech, Second Edition (1985)", () => {
   it("builds 'Mechs of 10 to 100 tons in one technology base, with no under-weight rule", () => {
     expect(ruleset().rules?.tonnage).toEqual({ min: 10, max: 100, step: 5, page: 37 });
     expect(ruleset().rules?.underweight).toBeUndefined();
-    // A ton of ammunition for each weapon, half a ton for a machine gun (p. 39).
-    expect(ruleset().rules?.minimumAmmo).toEqual({ tons: 1, machineGunTons: 0.5, page: 39 });
+    // A ton of ammunition for each weapon, and a whole ton for a machine gun, whose ton holds 200 shots (p. 39): the book prints no half-ton lot.
+    expect(ruleset().rules?.minimumAmmo).toEqual({ tons: 1, machineGunTons: 1, perWeapon: true, page: 39 });
     expect(ruleset().techBases).toEqual(["inner-sphere"]);
     // Neither book prints a Land-Air 'Mech, an OmniMech, battle armor or a Clan row.
     expect(ruleset().rules?.lam).toBeUndefined();

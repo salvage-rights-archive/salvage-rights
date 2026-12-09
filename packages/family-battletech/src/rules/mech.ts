@@ -347,7 +347,13 @@ export const superheavyOf = (record: Pick<MechRecord, "tons">): SuperheavyRules 
 /** The share of a standard slot count a superheavy 'Mech's cell holds, rounded up; a standard 'Mech's count is its own. */
 export const slotsFor = (record: Pick<MechRecord, "tons">, standard: number): number => (superheavyOf(record) ? Math.ceil(Math.round(standard * SUPERHEAVY.slotFactor * 1e6) / 1e6) : standard);
 /** The structure points of a tonnage: TechManual's table, or the superheavy one above 100 tons. */
-export const structureRowOf = (tons: number): StructureRow | undefined => own(INTERNAL_STRUCTURE.rows, tons) ?? (tons > SUPERHEAVY.standardMaxTons ? own(SUPERHEAVY.structure.rows, tons) : undefined);
+/** The Internal Structure row for a tonnage: the shared table, with the edition's own rows over it where its book prints any (BattleTech, Second
+ * Edition's 60 and 65 ton legs, p. 38). */
+export const structureRowOf = (tons: number, editionId?: string): StructureRow | undefined => {
+  const base = own(INTERNAL_STRUCTURE.rows, tons) ?? (tons > SUPERHEAVY.standardMaxTons ? own(SUPERHEAVY.structure.rows, tons) : undefined);
+  const mine = editionId === undefined ? undefined : own(rulesetOf(editionId).rules?.structure?.rows ?? {}, tons);
+  return base === undefined || mine === undefined ? base : { ...base, ...mine };
+};
 /** The critical slots a structure type takes on this 'Mech: the superheavy table's where it prints one (endo steel 7, endo composite 4), else the type's own. */
 export function structureSlotsOf(record: Pick<MechRecord, "tons" | "chassis">): number {
   const type = own(STRUCTURE_TYPES.types, record.chassis.structure);
@@ -767,7 +773,7 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
 // ---------------------------------------------------------------------------------------------------------------
 
 export function structurePoints(record: MechRecord): Partial<Record<LocationCode, number>> {
-  const row = structureRowOf(record.tons);
+  const row = structureRowOf(record.tons, record.editionId);
   if (!row) return {};
   // An armless 'Mech has no arm structure or armor (Maximum Tech p. 62).
   const armless = record.levelThree?.armless === true;
@@ -907,8 +913,10 @@ export function newRecord(options: NewMechOptions, editionId: string, id: string
   for (const loc of Object.keys(structurePoints(record)) as LocationCode[]) {
     record.armor[loc] = ["CT", "LT", "RT"].includes(loc) ? { front: 0, rear: 0 } : { front: 0 };
   }
-  // The heat sinks the engine cannot hold wait unplaced, for the builder to give each a slot.
-  const held = Math.floor(engineRatingOf(record) / HEAT_SINK_RULES.ratingPerHeldSink);
+  // The heat sinks the engine cannot hold wait unplaced, for the builder to give each a slot. A book that prints a count instead of the rating / 25
+  // rule holds that many of its free sinks (the Second Edition's engine holds all ten, p. 39).
+  const engineHolds = rulesetOf(record.editionId).rules?.sinksInEngine;
+  const held = engineHolds === undefined ? Math.floor(engineRatingOf(record) / HEAT_SINK_RULES.ratingPerHeldSink) : Math.min(record.chassis.heatSinks.count, engineHolds);
   for (let n = 1; n <= HEAT_SINK_RULES.freeWithEngine - held; n += 1) {
     record.mounts.push({
       id: `heat-sink-${n}`,
