@@ -36,7 +36,6 @@ const ABSENT = [
   "arrow-iv-is", "tag-is", "artemis-iv-is", "beagle-active-probe-is", "case-is", "c3-computer-master-is",
   "double-heat-sink-is", "guardian-ecm-suite-is", "masc-is", "tsm-is", "hatchet-is", "sword-is",
   "er-large-laser-clan", "lrm-5-clan", "targeting-computer-clan",
-  "ac-2-is", "ac-10-is", "ac-20-is",
   "long-tom-artillery-is", "sniper-artillery-is", "thumper-artillery-is",
   "vehicle-flamer-is", "ammo-vehicle-flamer-is", "ammo-inferno-is",
   "ammo-swarm-is", "ammo-thunder-is", "ammo-arrow-iv-homing-is",
@@ -66,12 +65,13 @@ describe("BattleTech, Second Edition (1985)", () => {
     expect(edition().books.map((row) => [row.role, row.title, row.printing])).toEqual([
       ["play", BOOK, PRINTING],
       ["construction", BOOK, PRINTING],
+      ["companion", "CityTech", "FASA 1608, 1986"],
     ]);
     expect(offeredEditions().map((row) => row.id)).toContain(EDITION);
     expect(edition().ownUnitTypes).toBe(true);
     expect(edition().noBattleValue).toBe(true);
-    // The 1985 book builds the 'Mech alone; CityTech's vehicles and infantry join with their own tasks (plan tasks 3-4).
-    expect(edition().unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true]]);
+    // The 1985 book builds the 'Mech, CityTech its vehicles; its infantry join with their own task (plan task 4).
+    expect(edition().unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true], ["vehicle", true]]);
   });
 
   it("dates its book, and the 1987 Manual is the newer of the two", () => {
@@ -93,7 +93,7 @@ describe("BattleTech, Second Edition (1985)", () => {
     for (const [id, page] of [...ROWS, ...AMMO]) expect([id, listed(id)], id).toEqual([id, { level: "standard", book: BOOK, page }]);
   });
 
-  it("offers nothing of the later books' lists: an advanced item, the three larger autocannon, the artillery, the vehicle flamer, a Clan row", () => {
+  it("offers nothing of the later books' lists: an advanced item, the artillery, the vehicle flamer, a Clan row", () => {
     for (const id of ABSENT) expect([id, rowOffered({ id }, EDITION)], id).toEqual([id, false]);
   });
 
