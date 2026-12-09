@@ -2,7 +2,7 @@
 import { describe, expect, it } from "vitest";
 import { CURRENT_EDITION_PRINTS, apocryphalWalk, kindOf } from "./apocryphal";
 import type { WalkStep } from "./apocryphal";
-import { BOOKS } from "./editions";
+import { BOOKS, LEGACY_EDITIONS } from "./editions";
 import { MASTER_RULES_REVISED_UNITS } from "./master-rules-units";
 import { APOCRYPHAL_WALK, MASTER_RULES_REVISED, apocryphalAt, apocryphalIn, mechWeights, rulesetOf } from "./rulesets";
 import type { ListedBy } from "./rulesets";
@@ -127,6 +127,10 @@ describe("what each edition lacks that an older one had", () => {
     expect(parts?.get("suit:sloth")).toEqual({ level: "standard", book: MR, page: 71 });
     expect(parts?.get("platoon:foot-rifle")).toEqual({ level: "standard", book: MR, page: MASTER_RULES_REVISED_UNITS.platoons.unitsPage });
     expect(parts?.get("platoon:motorized-engineers")?.book).toBe(MT);
+  });
+  it("every older edition has its walk worked out, so a key it lacks and an older book lists is reached there too", () => {
+    // An edition left out would answer an empty map, and a test that reads its walk would pass on nothing.
+    for (const edition of LEGACY_EDITIONS) expect(rulesetOf(edition.id).apocrypha, edition.id).toBeDefined();
   });
   it("every book any step lists is dated", () => {
     for (const edition of ["total-warfare", "bcr-tm", "master-rules-revised"]) {

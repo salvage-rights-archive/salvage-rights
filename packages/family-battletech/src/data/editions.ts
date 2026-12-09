@@ -33,6 +33,8 @@ export interface Edition {
  * names are dropped, and the types it builds stay not ready until the rules are. One book is both the play and the construction
  * book, as Master Rules is. */
 export function deriveEdition(base: Edition, diff: EditionDiff): Edition {
+  // The same guard as `deriveRuleset`'s: the edition and its ruleset are derived in two places, and both must take the base the diff names.
+  if (base.id !== diff.base) throw new Error(`${diff.edition} is declared against ${diff.base}, not ${base.id}`);
   const dropped = new Set(diff.unitTypes?.minus ?? []);
   const kept = diff.unitTypes?.only === undefined ? undefined : new Set(diff.unitTypes.only);
   const notReady = new Set(diff.notReady ?? []);

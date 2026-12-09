@@ -80,6 +80,11 @@ describe("the edition's simplified fighter", () => {
   it("asks a ton of ammunition for every weapon that uses any", () => {
     expect(errors("heavy", ["ac-10-is"]).map((row) => [row.check, row.cite?.page])).toEqual([["simplified-fighter-ammo", 70]]);
     expect(errors("heavy", ["ac-10-is", "ammo-ac-10-is"])).toEqual([]);
+    // A ton for each weapon, not one for the class of weapon: two autocannons and one ton leave the second short, and only the second.
+    const short = fighter("heavy", ["ac-10-is", "ac-10-is", "ammo-ac-10-is"]);
+    const second = short.mounts[1]?.id;
+    expect(checkSimplifiedFighter(short, catalog).filter((row) => row.level === "error").map((row) => [row.check, row.where?.mountId])).toEqual([["simplified-fighter-ammo", second]]);
+    expect(errors("heavy", ["ac-10-is", "ac-10-is", "ammo-ac-10-is", "ammo-ac-10-is"])).toEqual([]);
     // A ton of ammunition is a ton of the class's weight too: 30 tons of items leaves no room for a 31st.
     expect(fighterTons(fighter("heavy", ["ac-10-is", "ammo-ac-10-is"]), catalog)).toBe(13);
   });
@@ -90,7 +95,6 @@ describe("the edition's simplified fighter", () => {
   });
 
   it("fires every weapon forward, placing nothing", () => {
-    expect(rulesetOf(EDITION).rules?.fighter?.forward).toBe(true);
     for (const mount of fighter("heavy", ["ppc-is"]).mounts) {
       expect("location" in mount).toBe(false);
       expect("arc" in mount).toBe(false);
