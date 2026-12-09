@@ -4,6 +4,7 @@
 // prints no Battle Value, no level and no introduction date. Nothing here quotes the book; every page is a printed page read against the
 // page images (edition-compendium-1990-audit.md sections 3, 5, 7 and 9).
 import { PARTS_IN_EDITION } from "./chassis";
+import { COMPENDIUM_1990_COST } from "./cost-master-rules";
 import type { EditionDiff } from "./edition-diff";
 import type { EditionLamMode } from "./master-rules";
 import { COMPENDIUM_1990_UNITS } from "./compendium-1990-units";
@@ -194,6 +195,8 @@ export const COMPENDIUM_1990: EditionDiff = {
       "vehicle.mechOnly.4.page": 120,
       "vehicle.mechOnly.5.page": 122,
       ...Object.fromEntries(Object.entries(VEHICLE_PAGES).map(([key, page]) => [`vehicle.checkPages.${key}`, page])),
+      // The cost tables' pages are this book's own (pp. 128-131), not carried over from the base's, which prints none.
+      cost: "own",
       // The fixed units' pages are this book's own (pp. 44-48, 144-145), not carried over from the base's, which has no units at all.
       units: "own",
       // The Land-Air 'Mech's own page (p. 105), the page that prices its conversion equipment (p. 128), and the pages of its modes (pp. 104-105).
@@ -324,11 +327,11 @@ export const COMPENDIUM_1990: EditionDiff = {
     heat: { cite: { book: BOOK, page: 140 } },
     // The Fusion Engines Table prints a manufacturer beside every rating (p. 114), a column like the Third Edition's, with the same makers
     // (audit s. 3), so the base's table is carried.
-    // The book prints its own cost tables (pp. 128-131), which task 6 builds; until then the panel says so and prices by the 1998 tables.
-    costBorrowed: { edition: "master-rules-1998", note: "Data tables of The BattleTech Compendium (pp. 128-131) are not built yet; priced by the Master Rules (FASA 1707) tables." },
+    // The book's own cost tables (pp. 128-131): its BattleMech table, its vehicle and infantry tables and its price list, borrowing no other book's.
+    cost: COMPENDIUM_1990_COST,
     // The page of each finding, on this book's own pages (design 2.4).
     checkPages: CHECK_PAGES,
   },
   // The base's material this book does not have: its ready-made sheets (fourteen, of the Third Edition) and its borrowed price note.
-  drop: ["readyMade"],
+  drop: ["readyMade", "costBorrowed"],
 };
