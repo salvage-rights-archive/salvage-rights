@@ -136,7 +136,7 @@ export function unitCost(record: BaRecord, catalog: Catalog): BaCost {
   // An edition whose book lists fixed suits prices the suit from its table (p. 150).
   const ruleset = rulesetOf(record.editionId);
   const units = listedUnits(ruleset);
-  // What prices it: the edition's own tables, or the book it borrows them from (the Compendium's are the 1998 Master Rules' until task 6).
+  // What prices it: the edition's own tables, or the book it borrows them from (the Third Edition's are the 1998 Master Rules').
   const pricing = costRulesOf(record.editionId)?.cost;
   if (units && pricing !== undefined) {
     const listed = listedSuitCost(record, units, pricing);

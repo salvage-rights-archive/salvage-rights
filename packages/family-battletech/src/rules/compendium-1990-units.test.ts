@@ -155,14 +155,14 @@ describe("the prices (p. 130, audit s. 6)", () => {
     const plain = newListedInfantry(EDITION, platoon("foot-rifle"), "inner-sphere", false);
     const cost = listedInfantryCost(plain, units(), costRulesOf(EDITION)!.cost);
     expect(cost.total).toBe(600_000);
-    // Until task 6 builds the book's own cost tables, the price and its page are the borrowed 1998 tables', not a page of this book's.
-    expect(cost.cite).toEqual({ book: costRulesOf(EDITION)!.book, page: prices().page });
+    // The book's own infantry table prices it, on its own page (p. 130).
+    expect(cost.cite).toEqual({ book: "The BattleTech Compendium", page: 130 });
     const trained = newListedInfantry(EDITION, platoon("foot-rifle"), "inner-sphere", true);
     expect(listedInfantryCost(trained, units(), costRulesOf(EDITION)!.cost).total).toBe(3_000_000);
     const point = newListedBattleArmor(EDITION, suit("elemental"), suit("elemental").options[0]);
     const suitCost = listedSuitCost(point, units(), costRulesOf(EDITION)!.cost);
     expect(suitCost.total).toBe(3_500_000);
-    expect(suitCost.cite).toEqual({ book: costRulesOf(EDITION)!.book, page: prices().page });
+    expect(suitCost.cite).toEqual({ book: "The BattleTech Compendium", page: 130 });
   });
 });
 
