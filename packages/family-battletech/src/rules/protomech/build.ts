@@ -182,8 +182,9 @@ export function usesAmmo(mount: Pick<ProtoMount, "equipmentId">, ctx?: AmmoConte
   return kgPerShot(mount, ctx) !== undefined;
 }
 
-/** An energy weapon, for the heat sinks it needs: the Energy group, and plasma weapons, which a ProtoMech treats as energy weapons (errata v8.0, p. 235). */
-export const isEnergy = (row: EquipmentRow): boolean => row.kind === "weapon" && (groupOf(row).id === "energy" || row.id.startsWith("plasma-"));
+/** An energy weapon, for the heat sinks it needs: the Energy group, and plasma weapons, which a ProtoMech treats as energy weapons (errata v8.0, p. 235). Not the
+ * chemical lasers: a unit with no heat scale, which a ProtoMech is (TechManual p. 86), treats them as ballistic weapons and needs no sinks for them (TO:AUE p. 131). */
+export const isEnergy = (row: EquipmentRow): boolean => row.kind === "weapon" && !row.id.startsWith("chemical-laser-") && (groupOf(row).id === "energy" || row.id.startsWith("plasma-"));
 
 /** The heat the unit's energy weapons make when all fire: the heat sinks it needs (p. 86). Items we cannot find count nothing (the check reports them). */
 export function energyHeat(record: ProtoRecord, catalog: Catalog): number {

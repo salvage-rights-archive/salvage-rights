@@ -160,6 +160,11 @@ describe("special equipment: who may have it (pp. 38-42)", () => {
     expect(errors(platoon("motorized-rifle", { fieldGun: { weapon: "ac-5-is", count: 3 } }, { options: ["field-gun"] }))).toEqual([]);
     expect(errors(platoon("motorized-rifle", { fieldGun: { weapon: "ac-5-is", count: 4 } }, { options: ["field-gun"] })).length).toBe(1);
   });
+  it("finds a rifle cannon wrong as a field gun, and a Gauss rifle right (p. 38: an autocannon or Gauss rifle)", () => {
+    const towed = (weapon: string) => errors(platoon("motorized-rifle", { fieldGun: { weapon, count: 1 } }, { options: ["field-gun"] })).map((f) => f.message);
+    for (const weapon of ["light-rifle-is", "medium-rifle-is", "heavy-rifle-is"]) expect([weapon, towed(weapon)]).toEqual([weapon, [expect.stringContaining("cannot be towed as a field gun")]]);
+    expect(towed("gauss-rifle-is")).toEqual([]);
+  });
   it("needs Level Three for any of it", () => {
     const low = errors({ ...platoon("foot-rifle", {}, { options: ["ecm"] }), rulesLevel: "standard" });
     expect(low.length).toBe(1);

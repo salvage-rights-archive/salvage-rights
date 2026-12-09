@@ -3,9 +3,11 @@
 // offers. A record is plain data; there is no class. Nothing here throws on a record it does not understand: a unit type, arc or
 // armor location the edition does not know is kept as it is, and keys this version does not know are kept too, so a record
 // written by a later version survives a round trip through this one.
+import { controlSystemTons } from "../data/control-systems";
 import { ENGINE_TYPES, RULES_LEVELS } from "../data/chassis";
+import type { CustomQuirk, UnitQuirk } from "../data/quirks";
 import type { RulesLevel } from "../data/chassis";
-import { AERO_LOCATION_NAMES, DEFAULT_AERO_EDITION, FIGHTER_ARMOR_TYPES, FIGHTER_FIGURES, aeroFigures, aeroTypesFor, fighterArmorPointsPerTon, fighterArmorTypes, fighterPatchworkPointsPerTon, fighterPatchworkTypes, figureOf, kindFigureOf } from "../data/aero";
+import { SMALL_AEROSPACE_COCKPIT, AERO_LOCATION_NAMES, DEFAULT_AERO_EDITION, FIGHTER_ARMOR_TYPES, FIGHTER_FIGURES, aeroFigures, aeroTypesFor, fighterArmorPointsPerTon, fighterArmorTypes, fighterPatchworkPointsPerTon, fighterPatchworkTypes, figureOf, kindFigureOf } from "../data/aero";
 import type { AeroShape, AeroType, FighterKind } from "../data/aero";
 import { CRAFT_FIGURES, craftArmorPointsPerTon, craftBayFigure } from "../data/aero";
 import type { CraftKind, CraftRound, CraftUse } from "../data/aero";
@@ -39,6 +41,54 @@ export interface AeroMount {
   amount?: number;
   /** Set only on a resolved OmniFighter configuration: this item is one of the configuration's pods, not fixed equipment of the base (rules/aero-omni.ts). */
   pod?: true;
+  /** Ammunition we have no catalog row for (capital ammunition in a file): counted as ammunition, not as a weapon, and weighed as unknown. */
+  ammunition?: true;
+  /** The shots in a bin, where a file counts them (large craft); `amount` stays the tons. */
+  shots?: number;
+  /** The standard ammunition row a special munition's bin stands for (its launcher's). */
+  loadedAs?: string;
+  /** Weapon design quirks, as ids of data/quirks.ts. */
+  quirks?: string[];
+  /** A transporter line of a MegaMek file that stands for this item (a DropShuttle bay), written back as it was. */
+  transporter?: string;
+}
+
+/**
+ * What a MegaMek .blk file says that the record has no other place for (rules/aero-blk.ts): kept so that a file read and written again says the same.
+ * Nothing in the construction rules reads it.
+ */
+export interface AeroMegaMek {
+  chassisClan?: boolean;
+  cockpitType?: number;
+  vstol?: boolean;
+  omni?: boolean;
+  engineCode?: number;
+  clanEngine?: boolean;
+  /** The heat sinks the file counts, where they are fewer than those the engine gives free. */
+  heatSinks?: number;
+  podHeatSinks?: number;
+  /** Weapon quirk lines on a whole weapon bay, as the file has them. */
+  bayQuirks?: string[];
+  armorCode?: number;
+  armorTechLevel?: number;
+  armorTechRating?: number;
+  /** Equipment lines that name the armor itself. */
+  armorLines?: { arc: string; line: string }[];
+  /** The per-location armor blocks of a patchwork fighter, by tag. */
+  patchwork?: Record<string, string>;
+  structureType?: number;
+  originalBuildYear?: number;
+  collarType?: number;
+  /** officers, gunners, passengers, marines, battlearmor, otherpassenger, other_crew. */
+  counts?: Record<string, number>;
+  kfCore?: number;
+  jumpRange?: number;
+  sail?: number;
+  gravDecks?: number[];
+  quarterLines?: { keyword: string; people: number; rest: string[] }[];
+  /** Transporter lines we have no field for (repair facilities, unknown ones), written back as they were. */
+  transporters?: string[];
+  manualBv?: number;
 }
 
 export interface AeroBay {
@@ -46,6 +96,14 @@ export interface AeroBay {
   kind: string;
   capacity: number;
   doors: number;
+  /** MegaMek's bay number. */
+  number?: number;
+  /** A bay with an Advanced Robotic Transport System. */
+  arts?: true;
+  /** An OmniUnit's pod-mounted transporter. */
+  pod?: true;
+  /** A cargo bay's cargo where it is not dry goods ("liquid", "insulated", "refrigerated", "livestock"). */
+  cargo?: string;
 }
 
 export interface AeroRecord {
@@ -79,6 +137,8 @@ export interface AeroRecord {
   armor: { type: string; tons: number; points: Record<string, number>; patchwork?: Record<string, string> };
   /** `count` is the heat sinks added beyond those the engine gives free; the free ones are derived per edition. */
   heatSinks: { type: string; count: number };
+  /** A fighter's cockpit where it is not the standard one: "small" (SMALL_AEROSPACE_COCKPIT). Absent for the standard cockpit. */
+  cockpit?: string;
   mounts: AeroMount[];
   bays?: AeroBay[];
   quarters?: Record<string, number>;
@@ -89,6 +149,11 @@ export interface AeroRecord {
   fighterUnit?: { fighters: string[] };
   omni?: unknown;
   official?: OfficialMark;
+  /** Design quirks (data/quirks.ts). */
+  quirks?: UnitQuirk[];
+  /** The definitions of the custom quirks the unit uses. */
+  customQuirks?: CustomQuirk[];
+  megamek?: AeroMegaMek;
   notes: Record<string, string>;
   picture?: { dataUrl: string };
 }
@@ -226,7 +291,7 @@ function officialOf(v: unknown): OfficialMark | undefined {
 
 const RECORD_KEYS = [
   "schema", "id", "editionId", "name", "unitType", "shape", "use", "techBase", "year", "era", "rulesLevel", "tons", "thrust", "engine", "si", "fuelTons",
-  "armor", "heatSinks", "mounts", "bays", "quarters", "systems", "crew", "towing", "fighterUnit", "omni", "official", "notes", "picture",
+  "armor", "heatSinks", "cockpit", "mounts", "bays", "quarters", "systems", "crew", "towing", "fighterUnit", "omni", "official", "notes", "picture",
 ] as const;
 
 /**
@@ -266,6 +331,7 @@ export function withDefaults(value: unknown, fallbackId = ""): AeroRecord | unde
   if (isObject(v.systems)) record.systems = numbers(v.systems);
   if (isNumber(v.crew)) record.crew = v.crew;
   if (v.towing === true) record.towing = true;
+  if (isString(v.cockpit)) record.cockpit = v.cockpit;
   if (isObject(v.fighterUnit)) {
     const fighters = Array.isArray(v.fighterUnit.fighters) ? v.fighterUnit.fighters.filter(isString) : [];
     record.fighterUnit = { ...unknownKeys(v.fighterUnit, ["fighters"]), fighters };
@@ -328,11 +394,16 @@ export function fuelPoints(record: AeroRecord): number | null {
   return perTon === undefined ? null : tidy(record.fuelTons * perTon);
 }
 
-/** Cockpit and controls in tons: 3 for an aerospace fighter, a tenth of the tons (rounded up to a half ton) for a conventional one. */
+/** Whether the unit's small cockpit counts: an aerospace fighter in an edition that has one. */
+export function smallCockpit(record: AeroRecord): boolean {
+  return record.cockpit === SMALL_AEROSPACE_COCKPIT.id && fighterKind(record) === "aerospace" && SMALL_AEROSPACE_COCKPIT.editions.includes(record.editionId);
+}
+
+/** Cockpit and controls in tons: 3 for an aerospace fighter (2 with a small cockpit), a tenth of the tons (rounded up to a half ton) for a conventional one. */
 export function controlTons(record: AeroRecord): number | null {
   const kind = fighterKind(record);
   const figure = kind && kindFigureOf(FIGHTER_FIGURES.controls, kind, record.editionId);
-  return figure === undefined ? null : kind === "aerospace" ? figure : ceilHalf(record.tons * figure);
+  return figure === undefined ? null : smallCockpit(record) ? SMALL_AEROSPACE_COCKPIT.tons : kind === "aerospace" ? figure : ceilHalf(record.tons * figure);
 }
 
 /** Whole armor points a weight of armor gives the fighter, by the edition's rounding. null for an armor type or edition the tables lack. */
@@ -413,7 +484,7 @@ export function fighterArmor(record: AeroRecord): FighterArmor {
 export function energyWeaponHeat(record: AeroRecord, catalog: Catalog): number {
   return tidy(
     record.mounts.reduce((sum, mount) => {
-      const facts = mount.equipmentId === null ? undefined : mountFacts(mount, record.editionId, catalog);
+      const facts = mount.equipmentId === null ? undefined : mountFacts(mount, record, catalog);
       return sum + (facts?.energy && mount.equipmentId !== null ? (aeroWeaponFigures(catalog, mount.equipmentId, record.editionId)?.heat ?? 0) : 0);
     }, 0),
   );
@@ -441,7 +512,7 @@ export function hardpoints(record: AeroRecord): number | undefined {
   return divisor === undefined || fighterKind(record) === undefined ? undefined : Math.floor(tidy(record.tons / divisor));
 }
 
-const isAmmoMount = (mount: AeroMount, catalog?: Catalog): boolean => (mount.equipmentId !== null && catalog?.byId(mount.equipmentId)?.kind === "ammunition") || (mount.equipmentId ?? "").startsWith("ammo-");
+const isAmmoMount = (mount: AeroMount, catalog?: Catalog): boolean => mount.ammunition === true || (mount.equipmentId !== null && catalog?.byId(mount.equipmentId)?.kind === "ammunition") || (mount.equipmentId ?? "").startsWith("ammo-");
 
 export interface FighterArc {
   arc: string;
@@ -464,7 +535,7 @@ export function fighterArcs(record: AeroRecord, catalog?: Catalog): FighterArc[]
     const inArc = record.mounts.filter((m) => m.arc === arc);
     // The limit is on weapons: ammunition counts only where the edition says (AeroTech), and what the edition names as taking no slot (CASE) never does.
     const counted = inArc.filter((m) => (arms.countsAmmo === true || !isAmmoMount(m, catalog)) && !(arms.noSlot ?? []).includes(stemOf(m.equipmentId ?? "")));
-    const weaponTons = tidy(inArc.filter((m) => !isAmmoMount(m, catalog)).reduce((sum, m) => sum + (mountFacts(m, record.editionId, catalog)?.tons ?? 0), 0));
+    const weaponTons = tidy(inArc.filter((m) => !isAmmoMount(m, catalog)).reduce((sum, m) => sum + (mountFacts(m, record, catalog)?.tons ?? 0), 0));
     return { arc, items: counted.length, limit: arms.items - (patchwork ? patchworkSlotsAt(record, arc) : lost.includes(arc) ? 1 : 0), weaponTons, ...(arc === "AF" && arms.aftTons !== undefined ? { tonsLimit: arms.aftTons } : {}) };
   });
 }
@@ -486,12 +557,21 @@ interface MountFacts {
   energy: boolean;
 }
 /** The weight of one mount: an ammunition mount is `amount` tons (a ton when unset), anything else its figure in the edition, else the catalog's. undefined when the item is not in the catalog or has no weight. */
-function mountFacts(mount: AeroMount, editionId: string, catalog?: Catalog): MountFacts | undefined {
+function mountFacts(mount: AeroMount, record: AeroRecord, catalog?: Catalog): MountFacts | undefined {
   const row = mount.equipmentId === null ? undefined : catalog?.byId(mount.equipmentId);
   if (!catalog || !row || mount.equipmentId === null) return undefined;
   if (row.kind === "ammunition") return { tons: mount.amount ?? 1, ammunition: true, energy: false };
-  const tons = (aeroWeaponFigures(catalog, mount.equipmentId, editionId) ?? aeroCatalogFigures(catalog, mount.equipmentId))?.tons;
+  const tons = aeroItemTons(row.id, record, catalog);
   return tons === undefined ? undefined : { tons, ammunition: false, energy: row.heavyEnergy === true || (row.kind === "weapon" && groupOf(row).id === "energy") };
+}
+
+/** The tons of an item that is not ammunition on this unit: the edition's weapon table, else the catalog row's figure, and for a control system the share of
+ * the unit's tonnage its table gives the unit type. Undefined where no figure is known. */
+export function aeroItemTons(id: string, record: Pick<AeroRecord, "editionId" | "unitType" | "tons">, catalog: Catalog): number | undefined {
+  const figure = (aeroWeaponFigures(catalog, id, record.editionId) ?? aeroCatalogFigures(catalog, id))?.tons;
+  if (figure !== undefined) return figure;
+  const formula = catalog.byId(id)?.tons;
+  return typeof formula === "string" ? controlSystemTons(formula, record.tons, record.unitType) : undefined;
 }
 
 export interface FighterTally {
@@ -512,7 +592,7 @@ export function fighterTally(record: AeroRecord, catalog?: Catalog): FighterTall
   let ammunition = 0;
   let energy = 0;
   for (const m of record.mounts) {
-    const facts = mountFacts(m, record.editionId, catalog);
+    const facts = mountFacts(m, record, catalog);
     if (!facts) {
       unknown.push(m.id);
       continue;
@@ -536,11 +616,12 @@ export function fighterTally(record: AeroRecord, catalog?: Catalog): FighterTall
   return { lines, total, remaining: tidy(record.tons - total), unknown };
 }
 
-/** The parts of the record the record's edition does not offer a fighter, kept in the record: "engine", "armor" or "heat-sinks". Empty for a unit that is not a fighter. */
-export function fighterPartsNotOffered(record: AeroRecord): ("engine" | "armor" | "heat-sinks")[] {
+/** The parts of the record the record's edition does not offer a fighter, kept in the record: "engine", "armor", "heat-sinks" or "cockpit". Empty for a unit that is not a fighter. */
+export function fighterPartsNotOffered(record: AeroRecord): ("engine" | "armor" | "heat-sinks" | "cockpit")[] {
   const kind = fighterKind(record);
   if (!kind) return [];
-  const out: ("engine" | "armor" | "heat-sinks")[] = [];
+  const out: ("engine" | "armor" | "heat-sinks" | "cockpit")[] = [];
+  if (record.cockpit !== undefined && record.cockpit !== "standard" && !smallCockpit(record)) out.push("cockpit");
   if (!kindFigureOf(FIGHTER_FIGURES.engineTypes, kind, record.editionId)?.includes(record.engine.type)) out.push("engine");
   if (!fighterArmorTypes(record.editionId).some((t) => t.id === record.armor.type)) out.push("armor");
   const sinks = kindFigureOf(FIGHTER_FIGURES.heatSinkTypes, kind, record.editionId);
@@ -727,7 +808,7 @@ function arcsOf(record: AeroRecord, catalog: Catalog | undefined, limit: number,
   const weapons = craftWeapons(record, catalog);
   return locationsOf(record).arcs.map((arc) => {
     const inArc = weapons.filter((w) => w.mount.arc === arc);
-    const weaponTons = tidy(inArc.reduce((sum, w) => sum + (mountFacts(w.mount, record.editionId, catalog)?.tons ?? 0), 0));
+    const weaponTons = tidy(inArc.reduce((sum, w) => sum + (mountFacts(w.mount, record, catalog)?.tons ?? 0), 0));
     return { arc, weapons: inArc.length, limit, weaponTons, fireControlTons: fireControl(inArc.length, weaponTons) };
   });
 }
@@ -965,7 +1046,7 @@ export function craftTally(record: AeroRecord, catalog?: Catalog): CraftTally {
   let weapons = 0;
   let ammunition = 0;
   for (const m of record.mounts) {
-    const facts = mountFacts(m, record.editionId, catalog);
+    const facts = mountFacts(m, record, catalog);
     if (!facts) unknown.push(m.id);
     else if (facts.ammunition) ammunition += facts.tons;
     else weapons += facts.tons;
@@ -1290,7 +1371,7 @@ export function capitalTally(record: AeroRecord, catalog?: Catalog): CraftTally 
   let weapons = 0;
   let ammunition = 0;
   for (const m of record.mounts) {
-    const facts = mountFacts(m, record.editionId, catalog);
+    const facts = mountFacts(m, record, catalog);
     if (!facts) unknown.push(m.id);
     else if (facts.ammunition) ammunition += facts.tons;
     else weapons += facts.tons;

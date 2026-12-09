@@ -1,7 +1,7 @@
 // The rules check for Support Vehicles: what is illegal or does not add up, each finding with the printed page it rests on. Findings are advice, never refusals:
 // nothing is removed from a record and nothing throws on one this version does not understand. They share the 'Mech check's `Finding` shape, so the same panel
 // shows them. Messages are our own words and state the numbers.
-import { SV_PAGES, SV_ROTOR_MAX, SV_WEIGHT_RULES, ULTRA_LIGHT_BAR, svEngineOf, svModOf } from "../../data/support-vehicle";
+import { RAIL_PAGES, RAIL_PAGE_FOR, SV_PAGES, SV_ROTOR_MAX, SV_WEIGHT_RULES, ULTRA_LIGHT_BAR, svEngineOf, svModOf } from "../../data/support-vehicle";
 import type { SvMod } from "../../data/support-vehicle";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { mountableOn } from "../catalog";
@@ -13,9 +13,11 @@ import { canon, officialLabel } from "../official";
 import type { OfficialState } from "../official";
 import { own, tidy } from "../walk";
 import { barPossible, enginePossible, equipmentOffered, lightMedium, modFits } from "./availability";
+import { svQuirkFindings } from "./quirks";
+import { fittingProblems } from "../vehicle-fittings";
 import {
-  AMMO_MIN_TONS, AMMO_SMALL_MIN_TONS, SMALL_BIN, ammoIdOf, amplifierTons, armoredOnlyBar, armorCell, armorLocations, armorSlots, armorTons, assignedArmor, baseSlots, canHaveTurret, crewTally, energyHeat, engineMinimumNote, engineTons,
-  flankMP, fuelPercent, fuelPoints, isAir, isSmall, itemFacts, largeOnly, maxArmorPoints, maxTonsOf, minRatingOf, mountLocations, needsFuel, rangeKm, rowOf, seatsAboard, sizeOf, slotTally, svSlotsOf,
+  AMMO_MIN_TONS, AMMO_SMALL_MIN_TONS, SMALL_BIN, ammoIdOf, amplifierTons, armoredOnlyBar, armorCell, armorLocations, armorSlots, armorTons, assignedArmor, baseSlots, canHaveTurret, crewTally, energyHeat, engineMinimumNote, engineMultiplier, engineTons,
+  flankMP, fuelPercent, fuelPoints, isAir, isMaglevTrailer, isSmall, itemFacts, largeOnly, maxArmorPoints, maxTonsOf, minRatingOf, mountLocations, needsFuel, rangeKm, rowOf, seatsAboard, sizeOf, slotTally, svSlotsOf,
   structureTons, svLocationName, svMotiveRowOf, svTally, weightRowOf,
 } from "./sv";
 import type { SupportVehicleRecord } from "./sv";
@@ -42,6 +44,7 @@ const typeCheck: SvCheck = {
     else if (record.tons > max) out.push(finding("type", "error", `A ${row.label} Support Vehicle${max < row.maxTons ? " with the hydrofoil modification" : ""} weighs at most ${tons(max)}; this one is ${tons(record.tons)}.`, { where: { field: "tons" }, cite: SV_PAGES.motives }));
     else if (isSmall(record) ? !Number.isInteger(tidy(record.tons * 1000)) : !Number.isInteger(tidy(record.tons * 2))) out.push(finding("type", "error", isSmall(record) ? "A Small Support Vehicle is weighed to the kilogram." : "A Support Vehicle of 5 tons or more is weighed in half tons.", { where: { field: "tons" }, cite: SV_PAGES.weights }));
     else if (weightRowOf(record) === undefined) out.push(finding("type", "warning", `The Master Support Vehicle Weight Table has no ${row.label} row for ${tons(record.tons)}.`, { where: { field: "tons" }, cite: SV_PAGES.weights }));
+    if (!levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, row.level)) out.push(finding("type", "warning", `A ${row.label} Support Vehicle needs ${levelRow(row.level).label} rules.`, { where: { field: "rulesLevel" }, cite: row.cite ?? SV_PAGES.motives }));
     // The turret flag is kept when the choice is hidden (a switch to a VTOL and back); it does nothing while the unit cannot carry one.
     if (record.turret && !canHaveTurret(record)) out.push(finding("type", "note", `A ${record.motive === "vtol" ? "VTOL" : row.air ? row.label.toLowerCase() : "convertible"} Support Vehicle carries no turret, so the turret setting is kept but counts for nothing.`, { where: { field: "turret" }, cite: SV_PAGES.structure }));
     return out;
@@ -76,7 +79,7 @@ const chassisCheck: SvCheck = {
       if (problem !== undefined) out.push(finding("chassis", "error", problem, { where: { field: "structure.mods" }, cite: SV_PAGES.modifications }));
     }
     const chassis = structureTons(record);
-    if (chassis !== null && record.structure.mods.includes("trailer") && record.engine.type !== "none") out.push(finding("chassis", "note", "A trailer needs no engine or controls unless it must move without a tractor; choose no engine to build it without.", { where: { field: "engine" }, cite: SV_PAGES.engine }));
+    if (chassis !== null && record.structure.mods.includes("trailer") && record.engine.type !== "none" && !isMaglevTrailer(record)) out.push(finding("chassis", "note", "A trailer needs no engine or controls unless it must move without a tractor; choose no engine to build it without.", { where: { field: "engine" }, cite: SV_PAGES.engine }));
     if (record.structure.mods.includes("ultra-light") && record.armor.bar > ULTRA_LIGHT_BAR) out.push(finding("armor", "error", `An ultra-light chassis may not carry armor better than BAR ${String(ULTRA_LIGHT_BAR)}.`, { where: { field: "armor.bar" }, cite: SV_PAGES.modifications }));
     if (record.structure.mods.includes("omni")) out.push(finding("chassis", "note", "The Omni modification is recorded and costed, but this editor does not split a unit into a base configuration and pods: build each configuration as its own unit.", { where: { field: "structure.mods" }, cite: SV_PAGES.modifications }));
     return out;
@@ -114,9 +117,15 @@ const engineCheck: SvCheck = {
       out.push(finding("engine", "error", `An engine's Tech Rating is a letter from A to F; ${quoted(record.engine.rating)} is not one.`, { where: { field: "engine.rating" }, cite: SV_PAGES.engine }));
       return out;
     }
-    if (engine.multiplier["ABCDEF".indexOf(record.engine.rating)] === null) out.push(finding("engine", "error", `There is no ${engine.label.toLowerCase()} engine at Tech Rating ${record.engine.rating}.`, { where: { field: "engine.rating" }, cite: SV_PAGES.engine }));
+    if (engineMultiplier(record) === null) out.push(finding("engine", "error", `There is no ${engine.label.toLowerCase()} engine at Tech Rating ${record.engine.rating}.`, { where: { field: "engine.rating" }, cite: SV_PAGES.engine }));
+    // The External engine draws its power through the rails and needs the pickup, which a MagLev engine may not use (TO:AUE pp. 59, 62).
+    const pickup = record.structure.mods.includes("external-power-pickup");
+    if (type === "external" && !pickup) out.push(finding("engine", "error", "An External engine draws its power through the rails and needs the External power pickup chassis modification.", { where: { field: "structure.mods" }, cite: RAIL_PAGES.engine }));
+    if (type === "maglev" && pickup) out.push(finding("engine", "error", "The External power pickup may not be used with a MagLev engine.", { where: { field: "structure.mods" }, cite: RAIL_PAGES.modifications }));
     const air = isAir(record);
-    if (!Number.isFinite(record.cruise) || record.cruise <= 0) {
+    // A MagLev trailer is powered at a movement factor of 4 whatever its cruising MP (TO:AUE p. 62).
+    const poweredCar = isMaglevTrailer(record) && record.cruise === 0;
+    if (!poweredCar && (!Number.isFinite(record.cruise) || record.cruise <= 0)) {
       out.push(finding("engine", "error", air ? "Safe Thrust must be more than 0." : "Cruising MP is a whole number of 1 or more.", { where: { field: "cruise" }, cite: SV_PAGES.engine }));
       return out;
     }
@@ -163,7 +172,9 @@ const armorCheck: SvCheck = {
   run({ record }) {
     const out: Finding[] = [];
     const { bar, rating } = record.armor;
-    const cell = armorCell(bar, rating);
+    const cell = armorCell(bar, rating, record.motive);
+    // On a rail unit the armor's Tech Rating may not be above the chassis's (TO:AUE p. 68).
+    if (record.motive === "rail" && /^[A-F]$/.test(rating) && /^[A-F]$/.test(record.structure.rating) && rating > record.structure.rating) out.push(finding("armor", "error", `The armor's Tech Rating (${rating}) may not be above the chassis's (${record.structure.rating}) on a rail unit.`, { where: { field: "armor.rating" }, cite: RAIL_PAGES.armorRules }));
     if (!/^[A-F]$/.test(rating) || !Number.isInteger(bar) || bar < 2 || bar > 10) out.push(finding("armor", "error", `Support Vehicle armor is BAR 2 to 10 at Tech Rating A to F; BAR ${num(bar)} at ${quoted(rating)} is not in the table.`, { where: { field: "armor.bar" }, cite: SV_PAGES.armor }));
     else if (cell === undefined) out.push(finding("armor", "error", `There is no BAR ${String(bar)} armor at Tech Rating ${rating}.`, { where: { field: "armor.bar" }, cite: SV_PAGES.armor }));
     else if (armoredOnlyBar(record) && !record.structure.mods.includes("armored")) out.push(finding("armor", "error", `BAR ${String(bar)} armor at Tech Rating ${rating} needs the Armored chassis modification.`, { where: { field: "armor.bar" }, cite: SV_PAGES.armor }));
@@ -261,6 +272,7 @@ const equipmentCheck: SvCheck = {
       if (own(BAD_PLACE, m.location)) out.push(finding("equipment", "error", `${name}: ${BAD_PLACE[m.location]}`, { where: at, cite: { book: "TechManual", page: 136 } }));
       else if (!places.includes(m.location)) out.push(finding("equipment", "error", m.location === "t" ? `${name} is in the turret, and the unit has none.` : `${name} is in ${quoted(m.location)}, which this unit does not have.`, { where: at, cite: { book: "TechManual", page: 136 } }));
     }
+    for (const p of fittingProblems({ support: true, motive: record.motive, tons: record.tons, mounts: record.mounts })) out.push(finding("equipment", "error", p.message, { where: { field: "mounts" }, cite: p.cite }));
     const weapons = new Set<string>();
     const ammo = new Set<string>();
     for (const m of record.mounts) {
@@ -306,11 +318,11 @@ const timeCheck: SvCheck = {
 };
 
 const OFFICIAL_ID = "official";
-/** The design as the OFFICIAL mark sees it: everything but the name, the notes, the picture, the mark and the rules level. */
+/** The design as the OFFICIAL mark sees it: everything but the name, the notes, the picture, the mark, the rules level and the design quirks. */
 export function svDesignKey(record: SupportVehicleRecord): string {
   const design: Record<string, unknown> = { ...record };
-  for (const key of ["name", "notes", "picture", "official", "rulesLevel", "id"]) delete design[key];
-  design.mounts = record.mounts.map((m) => canon({ ...m, id: undefined })).sort();
+  for (const key of ["name", "notes", "picture", "official", "rulesLevel", "id", "quirks", "customQuirks"]) delete design[key];
+  design.mounts = record.mounts.map((m) => canon({ ...m, id: undefined, quirks: undefined })).sort();
   return canon(design);
 }
 export function markSvOfficial(draft: SupportVehicleRecord, book: string, page?: number | null): void {
@@ -336,13 +348,16 @@ const officialCheck: SvCheck = {
 /** Cruising and flank MP, or Safe and Maximum Thrust, so the panel and the sheet say it from one place. */
 export const speedText = (record: Pick<SupportVehicleRecord, "cruise" | "motive">): string => (isAir(record) ? `Safe Thrust ${num(record.cruise)}, Maximum Thrust ${num(flankMP(record))}` : `${num(record.cruise)} cruising, ${num(flankMP(record))} flank`);
 
-export const SV_CHECKS: SvCheck[] = [typeCheck, chassisCheck, weightCheck, engineCheck, fuelCheck, armorCheck, heatCheck, equipmentCheck, crewCheck, timeCheck, officialCheck];
+const quirkCheck: SvCheck = { id: "quirks", run: ({ record, catalog }) => svQuirkFindings(record, catalog) };
+export const SV_CHECKS: SvCheck[] = [typeCheck, chassisCheck, weightCheck, engineCheck, fuelCheck, armorCheck, heatCheck, equipmentCheck, crewCheck, timeCheck, officialCheck, quirkCheck];
 
 /** Every finding for the unit. Never throws: a check that fails on a record it does not understand gives a note. */
 export function checkSv(record: SupportVehicleRecord, catalog: Catalog): Finding[] {
+  // A rail unit's rules are Tactical Operations' (pp. 55-69): its findings cite those pages in place of TechManual's.
+  const railCite = (f: Finding): Finding => (record.motive === "rail" && f.cite !== undefined && RAIL_PAGE_FOR.has(f.cite) ? { ...f, cite: RAIL_PAGE_FOR.get(f.cite) } : f);
   return SV_CHECKS.flatMap((check) => {
     try {
-      return check.run({ record, catalog });
+      return check.run({ record, catalog }).map(railCite);
     } catch {
       return [finding(check.id, "note", `The ${check.id} check could not read this unit.`)];
     }

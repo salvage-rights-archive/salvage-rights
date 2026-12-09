@@ -7,7 +7,9 @@ import { ARMOR_KITS, BEASTS, FIELD_GUN_ID, FIELD_GUN_RULES, FORMATIONS, MOTIVES,
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { DEFAULT_LEVEL, levelAtLeast, techBaseChoices } from "../../rules/levels";
+import { toInfantryBlk } from "../../rules/infantry/blk";
 import { checkInfantry } from "../../rules/infantry/checks";
+import { conversionAlert } from "../../rules/megamek/export-notes";
 import type { InfantryFinding } from "../../rules/infantry/checks";
 import { beastSize, fieldArtilleryOffered, infantryBv, infantryCost, lineCode, offered as optionOffered, platoonOf, standardSize } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
@@ -17,7 +19,7 @@ import { copyInfantryToEdition } from "../../rules/listed-copy";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
 import LevelSelect from "../editor/LevelSelect";
-import { STORAGE_READ_FAILED } from "../storage";
+import { STORAGE_READ_FAILED, downloadText } from "../storage";
 import { NumberField, SelectField, TextField } from "../aero/fields";
 import { YearEraFields, eraFollowsBase } from "../YearEraFields";
 import { useEraRoom } from "../eraChoice";
@@ -90,6 +92,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
   const headingRef = useRef<HTMLHeadingElement>(null);
   const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
   const level = record.rulesLevel ?? DEFAULT_LEVEL;
+  const [alert, setAlert] = useState("");
 
   const platoon = useMemo(() => platoonOf(record, catalog), [record, catalog]);
   const findings = useMemo(() => checkInfantry(record, catalog), [record, catalog]);
@@ -155,13 +158,26 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
           <button type="button" className="bt-button bt-button--secondary" disabled={!canUndo} onClick={undo}>Undo</button>
           <button type="button" className="bt-button bt-button--secondary" disabled={!canRedo} onClick={redo}>Redo</button>
           <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadInfantry(record); setStatus("Export started."); }}>Export</button>
+          {/* The unit on screen as a MegaMekLab file. */}
+          <button
+            type="button"
+            className="bt-button bt-button--secondary"
+            onClick={() => {
+              const file = toInfantryBlk(record, catalog);
+              downloadText(file.fileName, file.text);
+              setStatus("Download for MegaMekLab started.");
+              setAlert(conversionAlert(file.warnings));
+            }}
+          >
+            Download for MegaMekLab (.blk)
+          </button>
           <CopyAction name={title || "this platoon"} record={record} family="infantry" dirty={dirty} make={(target) => copyInfantryToEdition(record, target)} save={(r) => storage.save(r)} hrefOf={editorHref} setStatus={setStatus} />
         </div>
       </header>
       <div className="bt-editor__status">
         <DraftOffer draft={draft} />
         <div role="status">{justSaved && !dirty ? "Saved." : status}</div>
-        <div role="alert" className="bt-problem">{problem}</div>
+        <div role="alert" className="bt-problem">{problem || alert}</div>
       </div>
       {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
       <CopyNotes headingRef={headingRef} />

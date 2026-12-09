@@ -3,7 +3,8 @@
 // 'Mech rows cite the BattleMech Manual (seventh printing), the rest Campaign Operations (with errata v5.0), which also decides
 // what a vehicle may take. Points were read from the headings and table page images, not from extracted tables.
 
-export type QuirkUnit = "mech" | "industrialmech" | "vehicle";
+/** "vehicle" takes in ground, naval and VTOL Support Vehicles (Campaign Operations p. 228); "fixed-wing" and "airship" are Support Vehicles only. */
+export type QuirkUnit = "mech" | "industrialmech" | "vehicle" | "fixed-wing" | "airship";
 
 /** A quirk of the unit as a whole. `detail` is what some codes carry in a file: a location, or the year production ended. */
 export interface UnitQuirk {
@@ -51,6 +52,8 @@ export interface QuirkRow {
   points: Partial<Record<QuirkUnit, number>>;
   units: QuirkUnit[];
   cite: { book: string; page: number };
+  /** In the vehicle column, but a book keeps it from Support Vehicles: where it says so. */
+  combatOnly?: { book: string; page: number };
   effect: string;
   /** A fixed change to one weapon's heat (the result is never below 1). */
   heat?: number;
@@ -85,8 +88,25 @@ const UNITS: Record<Who, QuirkUnit[]> = {
   "": [],
 };
 
+// The fighter column of Campaign Operations' quirk tables (pp. 228 and 232), for the Support Vehicles its footnotes name: the positive
+// table names fixed-wing units and airships, the negative one fixed-wing units only. Un-streamlined is left off both, since neither flies
+// anywhere but in an atmosphere. What an airship may take of the negative column is our own choice, by what each quirk does.
+const FIGHTER_UNIT = new Set(
+  ("atmo_flyer combat_computer easy_maintain easy_pilot fast_reload good_rep_1 good_rep_2 imp_com imp_life_support imp_target_short imp_target_med imp_target_long internal_bomb rugged_1 rugged_2 rumble_seat ubiquitous_is ubiquitous_clan " +
+    "atmo_instability bad_rep_is bad_rep_clan cramped_cockpit difficult_eject difficult_maintain em_inter_whole fragile_fuel gas_hog hard_pilot illegal_design no_eject non_standard obsolete poor_life_support poor_performance poor_target_short poor_target_med poor_target_long poor_work prototype ramshackle sensor_ghosts weak_undercarriage").split(" "),
+);
+const FIGHTER_WEAPON = new Set("accurate fast_reload imp_cooling mod_weapons ammo_feed_problems em_interference inaccurate no_cooling non_functional poor_cooling".split(" "));
+// Not an airship's: it is flown from a crewed gondola, not a cockpit; it has no escape system to lack; it does not track heat (so no life
+// support heat and no jacket faults); and it moors rather than lands on gear.
+const NOT_AIRSHIP = new Set("cramped_cockpit no_eject poor_life_support weak_undercarriage no_cooling poor_cooling".split(" "));
+
+function airUnits(scope: "unit" | "weapon", id: string): QuirkUnit[] {
+  if (!(scope === "unit" ? FIGHTER_UNIT : FIGHTER_WEAPON).has(id)) return [];
+  return NOT_AIRSHIP.has(id) ? ["fixed-wing"] : ["fixed-wing", "airship"];
+}
+
 function row(scope: "unit" | "weapon", kind: "positive" | "negative", id: string, name: string, points: number, who: Who, book: string, page: number, effect: string, more: More = {}): QuirkRow {
-  const units = more.units ?? UNITS[who];
+  const units = [...(more.units ?? UNITS[who]), ...airUnits(scope, id)];
   return { ...more, id, name, kind, scope, units, points: Object.fromEntries(units.map((u) => [u, points])), cite: { book, page }, effect };
 }
 
@@ -100,6 +120,7 @@ const IMPROVED = ["imp_target_short", "imp_target_med", "imp_target_long"];
 const REPUTATION = ["good_rep_1", "good_rep_2"];
 const RUGGED = ["rugged_1", "rugged_2"];
 const HEADS = [1, 2, 3, 4, 5].map((n) => `weak_head_${n}`);
+const COMBAT_TABLE = { book: CO, page: 228 };
 const others = (all: readonly string[], id: string) => all.filter((other) => other !== id);
 
 const POSITIVE: QuirkRow[] = [
@@ -138,16 +159,16 @@ const POSITIVE: QuirkRow[] = [
   plus("multi_trac", "Multi-Trac", 2, "M", BMM, 85, "No secondary-target modifier for targets in the front and arm arcs."),
   plus("nimble_jumper", "Nimble Jumper", 3, "M", BMM, 85, "A jump may stray one hex from the direct path; both sides then take +1 more."),
   plus("overhead_arms", "Overhead Arms", 2, "M", BMM, 85, "Arm weapons fire from one level higher while standing; +2 to hit with punches and arm physical weapons.", { excludes: ["low_arms"] }),
-  plus("power_reverse", "Power Reverse", 3, "V", CO, 229, "Tracked or wheeled: may use Flank MP in reverse, at +1 on any Driving roll."),
+  plus("power_reverse", "Power Reverse", 3, "V", CO, 229, "Tracked or wheeled: may use Flank MP in reverse, at +1 on any Driving roll.", { combatOnly: COMBAT_TABLE }),
   plus("pro_actuator", "Protected Actuators", 1, "M", BMM, 85, "+1 to infantry's Leg and Swarm attack rolls."),
   plus("reinforced_legs", "Reinforced Legs", 1, "M", BMM, 85, "A successful Death From Above does half damage to its own legs, rounded up."),
   plus("rugged_1", "Rugged (1)", 1, "MV", BMM, 85, "Goes twice as long between maintenance.", { excludes: others(RUGGED, "rugged_1") }),
   plus("rugged_2", "Rugged (2)", 2, "MV", BMM, 85, "Goes three times as long between maintenance.", { excludes: others(RUGGED, "rugged_2") }),
   plus("rumble_seat", "Rumble Seat", 0, "V", CO, 230, "One extra seat for a passenger who has no controls.", { excludes: ["cramped_cockpit"] }),
-  plus("scout_bike", "Scout Bike", 2, "V", CO, 230, "Hover or wheeled, up to 10 tons: may enter Light Woods."),
-  plus("searchlight", "Searchlight", 0, "MV", BMM, 86, "Carries a mounted searchlight; a torso hit destroys it on 7+.", { units: ["mech", "vehicle"] }),
+  plus("scout_bike", "Scout Bike", 2, "V", CO, 230, "Hover or wheeled, up to 10 tons: may enter Light Woods.", { combatOnly: COMBAT_TABLE }),
+  plus("searchlight", "Searchlight", 0, "MV", BMM, 86, "Carries a mounted searchlight; a torso hit destroys it on 7+.", { units: ["mech", "vehicle"], combatOnly: COMBAT_TABLE }),
   plus("stable", "Stable", 2, "M", BMM, 86, "-1 to Piloting rolls caused by physical attacks."),
-  plus("trailer_hitch", "Trailer Hitch", 1, "V", "Strategic Operations", 196, "Tracked or wheeled: tows another unit that also has a hitch."),
+  plus("trailer_hitch", "Trailer Hitch", 1, "V", "Strategic Operations", 196, "Tracked or wheeled: tows another unit that also has a hitch.", { combatOnly: { book: "Strategic Operations", page: 196 } }),
   plus("ubiquitous_is", "Ubiquitous (Inner Sphere)", 1, "MV", BMM, 86, "-2 to find parts in the Inner Sphere."),
   plus("ubiquitous_clan", "Ubiquitous (Clans)", 1, "MV", BMM, 86, "-2 to find parts among the Clans."),
   plus("variable_range_targeting", "Variable Range Targeting", 1, "M", BMM, 86, "Each turn favors long or short range: -1 to hit there, +1 at the other.", { perDamage: 5, noDamagePoints: 1, excludes: IMPROVED }),

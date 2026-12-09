@@ -306,11 +306,17 @@ const TORPEDO_UNFIXED: Record<string, string> = Object.fromEntries(
 );
 export const UNFIXED: Record<string, string> = {
   ...TORPEDO_UNFIXED,
+  // Later books' infantry items (the Striker carbine's printed figure is in data/infantry-bv.ts, with the other infantry weapons').
+  ...Object.fromEntries(["inf-tag-is", "inf-tag-clan", "inf-gauss-rifle-gungnir-heavy-support-is", "inf-support-ppc-snub-nose-is", "inf-wire-guided-missile-launcher-is", "inf-wire-guided-missile-launcher-clan"].map((id) => [id, "A Time of War and its Companion print no Battle Value for it"])),
+  "inf-rifle-striker-carbine-is": "an infantry weapon: its Battle Value a trooper (Handbook: House Liao p. 147) is with the infantry weapons', not a unit item's",
   ...Object.fromEntries(["is", "clan"].map((side) => [`bomb-arrow-iv-homing-${side}`, "the Aerospace BV Addendum (TO:AUE p. 197) prints a figure for the non-homing air-launched Arrow IV missile but none for the homing one"])),
   ...Object.fromEntries(["is", "clan"].map((side) => [`bomb-thunder-fascam-${side}`, "its BV is seven 20-point minefields of the mine type named before play (TO:AUE p. 197), which the row does not fix"])),
   ...Object.fromEntries(["light-scc", "medium-scc", "heavy-scc", "scl-1", "scl-2", "scl-3"].map((n) => [`${n}-clan`, "the Clan capital Battle Value table prints no sub-capital cannon or laser line (TO:AUE p. 196)"])),
+  ...Object.fromEntries(["light-scc", "medium-scc", "heavy-scc"].map((n) => [`ammo-${n}-clan`, "the Clan capital Battle Value table prints no sub-capital cannon line, so none for its ammunition (TO:AUE p. 196)"])),
   "chain-drape-is": "PseudoTech Expansion Pack: UrbanFest (p. 16), licensed but not canon, prints no Battle Value for it",
-  ...Object.fromEntries(["is", "clan"].map((side) => [`smart-robotic-control-system-${side}`, "no Battle Value table prints a line for the smart robotic control system (IO:AE pp. 189-191)"])),
+  // Control systems that multiply the unit's final value (data/control-systems.ts), which only the aerospace Battle Value applies so far.
+  ...Object.fromEntries(["smart-robotic-control-system-is", "smart-robotic-control-system-clan", "improved-smart-robotic-control-system-is", "improved-smart-robotic-control-system-clan", "improved-shielded-aerospace-srcs-is", "improved-shielded-aerospace-srcs-clan", "caspar-ii-control-system-is", "improved-caspar-ii-control-system-is"].map((id) => [id, "no value of its own: it multiplies the unit's final Battle Value (IO:AE p. 190), which only the aerospace pages work out so far"])),
+  ...Object.fromEntries(["sds-drone-control-system-is", "improved-sds-drone-control-system-is"].map((id) => [id, "the table prints no value and no multiplier for the SDS (Caspar) control system (IO:AE p. 190)"])),
   ...Object.fromEntries(["srt-2-os-is","srt-2-os-clan","srt-4-os-is","srt-4-os-clan","srt-6-os-is","srt-6-os-clan","lrt-5-os-is","lrt-5-os-clan","lrt-10-os-is","lrt-10-os-clan","lrt-15-os-is","lrt-15-os-clan","lrt-20-os-is","lrt-20-os-clan"].map((id) => [id, "a one-shot torpedo launcher, which the book does not list (TechManual p. 342; owner ruling 2026-12-07): no table prints its Battle Value"])),
   "dropshuttle-bay-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
   "docking-collar-pre-boom-is": "a large-craft item: neither Alternate Eras Battle Value table (IO:AE pp. 189-191) prints a line for it",
@@ -549,6 +555,8 @@ export interface BvOptions {
   /** Counts as a Gauss weapon of this many critical slots, not its own (the hyper-velocity ACs, table note Q). */
   gaussSlots?: number;
   defensive?: true;
+  /** The ammunition figure is for each shot, not each ton (capital and sub-capital missiles and the screen): a bin is worth it once for every `tonsPerShot` tons. */
+  perShot?: true;
   /** The ammunition's BV is defensive too (the anti-missile system's), counted up to the BV of the systems themselves. */
   defensiveAmmo?: true;
   /** The item has no BV of its own but works on others (CASE, MASC, TAG, ...); listed so it is not reported as unvalued. */
@@ -726,15 +734,17 @@ export const WEAPON_BV: BvGroup[] = [
   },
   {
     // TechManual, Aerospace Weapons and Equipment BV Table, printed p. 318 (read against the page image). The ammunition figures of the capital missiles
-    // are per missile, not per ton; the catalog has no capital missile ammunition rows yet, so they are kept for when it does. The bombs print an
+    // are per missile, not per ton (`perShot`); an AR10 missile is worth what the missile is, and its bins are named on the missile's line. The bombs print an
     // ammunition figure only ("—" for the item): a bomb is one item, so its figure is the item's here. The screen launcher is defensive (the dagger).
     cite: { book: TM, page: 318 },
     checked: "page",
     rows: [
-      ["killer-whale-is", 769, 96], ["white-shark-is", 577, 72], ["barracuda-is", 522, 65], ["ar-10-launcher-is", 961],
-      ["killer-whale-clan", 769, 96], ["white-shark-clan", 577, 72], ["barracuda-clan", 522, 65], ["ar-10-launcher-clan", 961],
-      ["kraken-t-is", 2306, 288], ["killer-whale-t-is", 923, 115], ["white-shark-t-is", 692, 86], ["barracuda-t-is", 461, 58],
-      ["screen-launcher-is", 160, 20, { defensive: true, defensiveAmmo: true }],
+      ...(["is", "clan"] as const).flatMap((tech): BvRow[] => [
+        ...([["killer-whale", 769, 96], ["white-shark", 577, 72], ["barracuda", 522, 65]] as const).map(([n, bv, ammo]): BvRow => [`${n}-${tech}`, bv, ammo, { perShot: true, ammo: [`ammo-${n}-${tech}`, `ammo-ar-10-${n}-${tech}`] }]),
+        [`ar-10-launcher-${tech}`, 961],
+      ]),
+      ["kraken-t-is", 2306, 288, { perShot: true }], ["killer-whale-t-is", 923, 115, { perShot: true }], ["white-shark-t-is", 692, 86, { perShot: true }], ["barracuda-t-is", 461, 58, { perShot: true }],
+      ["screen-launcher-is", 160, 20, { defensive: true, defensiveAmmo: true, perShot: true }],
       ["bomb-high-explosive-is", 12], ["bomb-cluster-is", 13], ["bomb-laser-guided-is", 20], ["bomb-inferno-is", 16],
       ["bomb-high-explosive-clan", 12], ["bomb-cluster-clan", 13], ["bomb-laser-guided-clan", 20], ["bomb-inferno-clan", 16],
     ],
@@ -762,7 +772,7 @@ export const WEAPON_BV: BvGroup[] = [
   {
     // Tactical Operations: Advanced Units and Equipment, Inner Sphere and Clan Capital Scale Weapons and Equipment BV Tables [Addendum], printed p. 196
     // (read against the page image of the corrected seventh printing). Both tables print the same figures for the weapons both have; the mass drivers
-    // are Inner Sphere only. The catalog has no naval ammunition rows yet, so the ammunition figures wait for them.
+    // are Inner Sphere only. The ammunition figures are a ton's, but for the sub-capital missiles', which the table marks as a shot's.
     cite: { book: TO, page: 196 },
     checked: "page",
     rows: [
@@ -775,7 +785,7 @@ export const WEAPON_BV: BvGroup[] = [
       // The sub-capital weapons (printed p. 196; the missiles ammunition figure is per shot); the cruise missiles and minesweeper are on p. 195
       ["light-scc-is", 379, 47], ["medium-scc-is", 708, 89], ["heavy-scc-is", 991, 124],
       ["scl-1-is", 237], ["scl-2-is", 354], ["scl-3-is", 531],
-      ...(["is", "clan"] as const).flatMap((tech): BvRow[] => [[`piranha-${tech}`, 589, 71], [`stingray-${tech}`, 496, 62], [`swordfish-${tech}`, 317, 40], [`manta-ray-${tech}`, 396, 50], [`minesweeper-${tech}`, 30, undefined, { defensive: true }]]),
+      ...(["is", "clan"] as const).flatMap((tech): BvRow[] => [[`piranha-${tech}`, 589, 71, { perShot: true }], [`stingray-${tech}`, 496, 62, { perShot: true }], [`swordfish-${tech}`, 317, 40, { perShot: true }], [`manta-ray-${tech}`, 396, 50, { perShot: true }], [`minesweeper-${tech}`, 30, undefined, { defensive: true }]]),
       ["cruise-missile-50-is", 601, 75], ["cruise-missile-70-is", 1031, 129], ["cruise-missile-90-is", 1530, 191], ["cruise-missile-120-is", 2281, 285],
       ["light-mass-driver-is", 7056, 882], ["medium-mass-driver-is", 11760, 1470], ["heavy-mass-driver-is", 16464, 2058],
     ],
@@ -858,7 +868,7 @@ export const EQUIPMENT_BV: BvGroup[] = [
       // Printed p. 190: no BV of their own; they enable BV skill modifiers the editor does not apply (the neurohelmet: -1 Piloting, p. 189)
       ["damage-interrupt-circuit-is", 0], ["direct-neural-interface-modification-is", 0], ["enhanced-imaging-interface-clan", 0],
       ["battlemech-neural-interface-unit-is", 0], ["battlemech-neural-interface-unit-clan", 0],
-      ["sldf-sds-jammer-system-is", 0], ["wob-super-jump-drive-is", 0], ["dragons-breath-launch-system-is", 1076],
+      ["sldf-sds-jammer-system-is", 0], ["sds-self-destruct-system-is", 0], ["wob-super-jump-drive-is", 0], ["dragons-breath-launch-system-is", 1076],
       ["sldf-advanced-neurohelmet-mech-is", 0, undefined, { none: true }], ["sldf-advanced-neurohelmet-fighter-is", 0, undefined, { none: true }],
     ],
   },
@@ -904,9 +914,27 @@ export const EQUIPMENT_BV: BvGroup[] = [
  * name (lasers, pulse lasers, machine guns, the Heavy lasers) take the line of the same name in the 'Mech weapon list on the same
  * page; the v4.1 worked examples do the same (a Small Laser at 9, an ER Small Laser at 17, an SRM 4 at 39 with 5 for its ammunition).
  * The Clan Bomb Rack takes the only Bomb Rack line (11), which the Clan table prints under Other Equipment, not under Battle Armor.
- * Rows with the `defensive` mark are the improved sensors, active probes and ECM: 1 point each in the suit's defensive rating.
+ * Rows with the `defensive` mark add their figure to the suit's defensive rating (1 for improved sensors, active probes and ECM).
+ * None printed: the anti-personnel weapon mount and mission equipment have no line. A weapon in an anti-personnel mount takes the infantry
+ * weapon's figure (data/infantry-bv.ts). The one-shot figures are the second figure of the launcher's line, after the slash.
  */
 export const BATTLE_ARMOR_BV: BvGroup[] = [
+  {
+    cite: { book: TM, page: 317 },
+    checked: "page",
+    rows: [["ba-srm-1-os-is", 3], ["ba-srm-2-os-is", 4], ["ba-srm-3-os-is", 6], ["ba-srm-4-os-is", 8], ["ba-srm-5-os-is", 9], ["ba-srm-6-os-is", 12], ["ba-lrm-2-os-is", 4]],
+  },
+  {
+    cite: { book: TM, page: 318 },
+    checked: "page",
+    rows: [["ba-srm-1-os-clan", 3], ["ba-srm-2-os-clan", 4], ["ba-srm-3-os-clan", 6], ["ba-srm-5-os-clan", 9], ["ba-lrm-2-os-clan", 5], ["ba-lrm-5-os-clan", 11], ["ba-advanced-srm-2-os-clan", 6], ["ba-advanced-srm-4-os-clan", 12]],
+  },
+  {
+    // IO:AE p. 190, "RISC Advanced PDS (Battlesuit)": a Defensive Battle Rating figure.
+    cite: { book: IO, page: 190 },
+    checked: "page",
+    rows: [["ba-apds-is", 7, undefined, { defensive: true }]],
+  },
   {
     // TO:AUE Inner Sphere and Clan Weapons and Equipment BV Tables [Addendum], printed pp. 195-196 (read against the page images): the BA tube artillery is 27 with 4 for its ammunition,
     // the BA LB-X autocannon 20. The mine dispenser is a minefield of its mine type (rules/munitions.ts); the boosters and drop chutes print no line.

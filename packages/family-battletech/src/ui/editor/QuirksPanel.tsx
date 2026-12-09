@@ -23,6 +23,8 @@ export interface QuirksPanelProps {
   name?: { chassis: string; model: string };
   /** The unit's own custom definitions. */
   custom?: CustomQuirk[];
+  /** Narrows the book quirks offered, where a kind of unit takes only some of its column. */
+  offers?: (row: QuirkRow) => boolean;
   /** `define`: the custom definition the unit must now carry. */
   onUnit: (next: UnitQuirk[], define?: CustomQuirk) => void;
   onWeapon: (mountId: string, next: string[], define?: CustomQuirk) => void;
@@ -46,25 +48,37 @@ const apocryphalLabel = (row: QuirkRow) => {
 
 const describe = (row: QuirkRow | CustomQuirk, unit: QuirkUnit): string => ("units" in row && row.apocryphal ? apocryphalLabel(row) : "units" in row ? `${row.name} (${worth(row, unit)}, ${row.cite.book} p. ${String(row.cite.page)})` : `${row.name} (Custom, ${customWorth(row)})`);
 
-export default function QuirksPanel({ unit, editionId, quirks, weapons, totals, readOnly = false, custom = [], rulesLevel, name, onUnit, onWeapon }: QuirksPanelProps) {
+export default function QuirksPanel({ unit, editionId, quirks, weapons, totals, readOnly = false, custom = [], rulesLevel, name, offers = () => true, onUnit, onWeapon }: QuirksPanelProps) {
   const [search, setSearch] = useState("");
   const [device, setDevice] = useState<CustomQuirk[]>([]);
   // Opened once; a quirk made before it is open waits for it.
   const [opened] = useState<Promise<QuirkStorage>>(openQuirkStorage);
   useEffect(() => {
     let gone = false;
-    void opened.then(async (storage) => {
-      const kept = await storage.list();
-      if (!gone) setDevice(kept);
-    });
+    void opened
+      .then(async (storage) => {
+        const kept = await storage.list();
+        if (!gone) setDevice(kept);
+      })
+      // A store that cannot be read leaves the list empty; saving to it says what is wrong.
+      .catch(() => undefined);
     return () => {
       gone = true;
     };
   }, [opened]);
-  const keep = async (change: (storage: QuirkStorage) => Promise<void>) => {
-    const storage = await opened;
-    await change(storage);
-    setDevice(await storage.list());
+  const [problem, setProblem] = useState("");
+  /** False, with `failed` shown, where the device store did not take the change. */
+  const keep = async (change: (storage: QuirkStorage) => Promise<void>, failed: string): Promise<boolean> => {
+    setProblem("");
+    try {
+      const storage = await opened;
+      await change(storage);
+      setDevice(await storage.list());
+      return true;
+    } catch {
+      setProblem(failed);
+      return false;
+    }
   };
   const offered = quirksOffered(editionId);
   const carried = quirks.length > 0 || weapons.some((w) => w.quirks.length > 0);
@@ -72,8 +86,8 @@ export default function QuirksPanel({ unit, editionId, quirks, weapons, totals, 
   const wanted = search.trim().toLowerCase();
   // The unit's own definitions and the device's, each once; the unit's copy is the one it uses.
   const made = [...custom, ...device.filter((q) => !custom.some((own) => own.id === q.id))];
-  const choices = [...offerable(unit, "unit"), ...made.filter((q) => q.scope === "unit")].filter((row) => wanted === "" || row.name.toLowerCase().includes(wanted));
-  const weaponChoices = [...offerable(unit, "weapon"), ...made.filter((q) => q.scope === "weapon")];
+  const choices = [...offerable(unit, "unit").filter(offers), ...made.filter((q) => q.scope === "unit")].filter((row) => wanted === "" || row.name.toLowerCase().includes(wanted));
+  const weaponChoices = [...offerable(unit, "weapon").filter(offers), ...made.filter((q) => q.scope === "weapon")];
   const apocryphal = APOCRYPHAL.filter((row) => row.units.includes(unit) && (wanted === "" || apocryphalLabel(row).toLowerCase().includes(wanted)));
   const apocryphalGroups: [string, QuirkRow[]][] = [
     ["Apocryphal: written for this design", apocryphal.filter((row) => row.apocryphal?.designs !== undefined && writtenFor(row, name))],
@@ -154,13 +168,18 @@ export default function QuirksPanel({ unit, editionId, quirks, weapons, totals, 
                 </fieldset>
               ))
             : apocryphal.length > 0 && <p className="bt-hint">Apocryphal quirks are Licensed non-canon level.</p>}
-          <CustomQuirkForm onCreate={(quirk) => { void keep((storage) => storage.save(quirk)); }} />
+          <CustomQuirkForm onCreate={(quirk) => keep((storage) => storage.save(quirk), "This device could not save the quirk.")} />
+          {problem !== "" && (
+            <p role="alert" className="bt-problem">
+              {problem}
+            </p>
+          )}
           {device.length > 0 && (
             <ul className="bt-quirks__weapons">
               {device.map((quirk) => (
                 <li key={quirk.id} className="bt-quirks__carried">
                   <span>{describe(quirk, unit)}</span>
-                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${quirk.name} from this device`} onClick={() => { void keep((storage) => storage.remove(quirk.id)); }}>
+                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${quirk.name} from this device`} onClick={() => { void keep((storage) => storage.remove(quirk.id), "This device could not delete the quirk."); }}>
                     Delete
                   </button>
                 </li>

@@ -11,7 +11,7 @@ import type { PilotSkills } from "../bv";
 import type { Catalog } from "../catalog";
 import { bvWithMunition, chosenMunition } from "../munitions";
 import { stemOf, tidy, roundHalfUp } from "../walk";
-import { armorLocations, assignedArmor, isAir, itemFacts, playFlank, rowOf, structuralIntegrity, structurePoints } from "./sv";
+import { armorLocations, assignedArmor, hasNoEngine, isAir, itemFacts, playCruise, playFlank, rowOf, structuralIntegrity, structurePoints } from "./sv";
 import type { SupportVehicleRecord } from "./sv";
 
 export interface SvBvLine {
@@ -161,12 +161,15 @@ export function svBv(record: SupportVehicleRecord, catalog: Catalog, pilot: Pilo
   );
   // Offensive: the weapons, their ammunition and the equipment, and (for a ground or naval unit) the tons over 2; times the speed factor of the flank MP (Maximum Thrust for an air unit).
   const weaponRating = weaponBv + ammoBv + otherEquipment + (air ? 0 : record.tons / SV_BV.tonsDivisor);
-  const speed = speedFactor(Math.ceil(playFlank(record)));
+  // A rail unit uses its Cruising MP, not its flank, for the speed factor (TO:AUE p. 190); a trailer with no engine still counts 1 (BV v4.1).
+  const rail = record.motive === "rail";
+  const speedMp = rail ? (hasNoEngine(record) ? 1 : playCruise(record)) : playFlank(record);
+  const speed = speedFactor(Math.ceil(speedMp));
   const offensive = weaponRating * speed;
   lines.push(
     { label: "Weapons, ammunition and equipment", value: tidy(weaponBv + ammoBv + otherEquipment), note: `heavy weapons and their ammunition x ${String(fireControl)} for ${record.fireControl} fire control` },
     ...(air ? [] : [{ label: "Tons over 2", value: record.tons / SV_BV.tonsDivisor }]),
-    { label: "Speed factor", value: speed },
+    { label: "Speed factor", value: speed, ...(rail ? { note: `cruising ${String(speedMp)} MP (a rail unit)` } : {}) },
     { label: "Offensive Battle Rating", value: tidy(offensive) },
   );
   const multiplier = skillMultiplier(pilot);

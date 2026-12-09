@@ -312,3 +312,12 @@ describe("reading a chassis from storage", () => {
     expect(omniLinkOf(back.omni)).toMatchObject({ code: "Prime" });
   });
 });
+
+describe("design quirks of an OmniFighter chassis", () => {
+  it("every resolved configuration and the base carry them, so a configuration written to a file keeps them", () => {
+    const chassis: FighterChassis = { ...sabutai(), quirks: [{ id: "combat_computer" }] as NonNullable<FighterChassis["quirks"]> };
+    for (const id of [BASE, chassis.primaryId]) expect(fighterOmni.resolve(chassis, id)?.quirks).toEqual(chassis.quirks);
+    expect(primeOf(chassis).quirks).not.toBe(chassis.quirks);
+    expect("quirks" in primeOf(sabutai())).toBe(false);
+  });
+});

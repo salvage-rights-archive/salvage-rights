@@ -22,7 +22,7 @@ export const SHEET_WIDTH = 1700;
 export const SHEET_HEIGHT = 2200;
 
 /** A quirked unit's subtitle sits higher, leaving the strip over the frames' tabs to the quirks; the first of two lines stops short of the credit at the right. */
-const QUIRK_ROOM = { x: 42, one: 189, two: [173, 189] as [number, number], widths: [750, 1040] as [number, number] };
+const QUIRK_ROOM = { x: 42, one: 189, two: [167, 189] as [number, number], widths: [750, 1040] as [number, number] };
 
 /** A QuadVee's crew is two warriors, so the warrior block is taller and the picture shorter. */
 const QUADVEE_RECTS = { warrior: { x: 700, y: 215, w: 390, h: 470 }, picture: { x: 700, y: 705, w: 390, h: 405 } };
@@ -44,7 +44,7 @@ export const TRADEMARK_LINE =
 /** `quirksInPlay` marks the heat a quirk changes and adds the page of quirk effects. `dazzle` (Gothic only) adds the Dazzle Mode lines under each laser. `pilot` (the force page) fills in the Warrior Data; without it they stay blank. */
 export default function RecordSheet({ record, catalog, checkedOn, dazzle = false, quirksInPlay = false, pilot, textHeading }: { record: MechRecord; catalog: Catalog; checkedOn?: string; dazzle?: boolean; quirksInPlay?: boolean; pilot?: SheetPilot; textHeading?: string }) {
   const facts = sheetFacts(record, catalog, { dazzle, quirksInPlay });
-  const subtitle = facts.quirks ? 150 : 170;
+  const subtitle = facts.quirks ? 148 : 170;
   const name = facts.title;
   const nameSize = Math.min(84, Math.floor(1020 / (Math.max(name.length, 1) * 0.62)));
   const official = officialLabel(officialState(record));

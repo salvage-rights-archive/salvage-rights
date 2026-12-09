@@ -7,11 +7,11 @@
 import { ARMOR, ENGINE_TYPES, MIXED_TECHNOLOGY, MODULAR_ARMOR, PATCHWORK_ARMOR, VEHICULAR_STEALTH } from "../data/chassis";
 import { crowdedModular, hasStealthEcm, modularItems, modularPoints } from "./advanced-armor";
 import type { RulesLevel } from "../data/chassis";
-import { CAPITAL_FIGURES, CAPITAL_SYSTEMS, CRAFT_FIGURES, DEFAULT_AERO_EDITION, capitalSystemFigure, FIGHTER_ARMOR_TYPES, FIGHTER_FIGURES, fighterPatchworkTypes, aeroEditionName, aeroTypesFor, figureOf, kindFigureOf, omniFighterCite } from "../data/aero";
+import { CAPITAL_FIGURES, CAPITAL_SYSTEMS, CRAFT_FIGURES, DEFAULT_AERO_EDITION, capitalSystemFigure, FIGHTER_ARMOR_TYPES, FIGHTER_FIGURES, SMALL_AEROSPACE_COCKPIT, fighterPatchworkTypes, aeroEditionName, aeroTypesFor, figureOf, kindFigureOf, omniFighterCite } from "../data/aero";
 import type { AeroArmorType, AeroTypeRow, FigureGroup, FighterKind, FighterPatchworkType, OmniFighterTopic } from "../data/aero";
 import { fighterLinkOf, omniFindings, omniWeights } from "./aero-omni";
 import { AERO_WEAPON_EDITIONS, aeroWeaponOffered } from "../data/aero-weapons";
-import { armorTypeAt, capitalKind, fighterArcs, fighterArmor, fighterArmorLimit, fighterArmorTons, fighterPatchworkActive, energyWeaponHeat, fighterHeat, fighterKind, fighterPartsNotOffered, fighterTally, engineRating, fuelPoints, locationsOf, subCompact, vessel, wingsMatch, aeroLocationName } from "./aero";
+import { armorTypeAt, capitalKind, fighterArcs, fighterArmor, fighterArmorLimit, fighterArmorTons, fighterPatchworkActive, energyWeaponHeat, fighterHeat, fighterKind, fighterPartsNotOffered, fighterTally, engineRating, fuelPoints, locationsOf, smallCockpit, subCompact, vessel, wingsMatch, aeroLocationName } from "./aero";
 import type { AeroRecord } from "./aero";
 import { baseFits, ownSpans, partAvailable, partPhase, pastEraCap } from "./availability";
 import type { Catalog } from "./catalog";
@@ -128,6 +128,7 @@ const engineCheck: AeroCheck = {
     if (notOffered.includes("engine")) out.push({ check: "engine", level: "warning", message: `${edition} does not offer a "${record.engine.type}" engine to a ${KIND_NAMES[kind]} fighter.`, where: { field: "engine" }, ...withCite(kindPageOf(FIGHTER_FIGURES.engineTypes, kind, record.editionId)) });
     if (notOffered.includes("armor")) out.push({ check: "engine", level: "warning", message: `${edition} does not offer "${record.armor.type}" armor to a fighter.`, where: { field: "armor.type" }, ...withCite(pageOf(FIGHTER_FIGURES.armorBasePoints, record.editionId)) });
     if (notOffered.includes("heat-sinks")) out.push({ check: "engine", level: "warning", message: `${edition} does not offer ${record.heatSinks.type} heat sinks to a ${KIND_NAMES[kind]} fighter.`, where: { field: "heatSinks" }, ...withCite(kindPageOf(FIGHTER_FIGURES.heatSinkTypes, kind, record.editionId)) });
+    if (notOffered.includes("cockpit")) out.push({ check: "engine", level: "warning", message: record.cockpit === SMALL_AEROSPACE_COCKPIT.id ? `${edition} does not offer a small cockpit to this ${KIND_NAMES[kind]} fighter; it is counted as a standard one.` : `We do not know the cockpit "${record.cockpit ?? ""}"; it is counted as a standard one.`, where: { field: "cockpit" }, ...withCite(bookPage(SMALL_AEROSPACE_COCKPIT.cite)) });
     return out;
   },
 };
@@ -295,6 +296,20 @@ export function fighterPatchworkOffered(record: AeroRecord): boolean {
   return phase !== null && levelAtLeast(record.rulesLevel, levelIn(PATCHWORK_ARMOR.rulesLevel, phase));
 }
 
+/** The small cockpit's phase in the unit's time: prototype, production or (null) not yet made. */
+const cockpitPhase = (record: Pick<AeroRecord, "era" | "year">): Phase | null => phaseIn(SMALL_AEROSPACE_COCKPIT.availability, SMALL_AEROSPACE_COCKPIT.prototypeYear, windowOf({ era: record.era, year: record.year }));
+
+/** Whether the editor offers the small cockpit: an Inner Sphere or mixed aerospace fighter in the current rules whose time and level allow it. A record that already has
+ * one keeps it shown. Hide, do not mark. */
+export function fighterCockpitOffered(record: AeroRecord): boolean {
+  if (fighterKind(record) !== "aerospace" || !SMALL_AEROSPACE_COCKPIT.editions.includes(record.editionId)) return false;
+  if (record.cockpit !== undefined) return true;
+  if (record.techBase === "clan") return false;
+  const phase = cockpitPhase(record);
+  if (phase === null && windowOf({ era: record.era, year: record.year }) !== null) return false;
+  return record.rulesLevel === undefined || levelAtLeast(record.rulesLevel, levelIn(SMALL_AEROSPACE_COCKPIT.rulesLevel, phase));
+}
+
 const PATCHWORK_CITE = bookPage(PATCHWORK_ARMOR.cite);
 /** Patchwork armor the unit cannot have: choices a record holds under an edition or unit type without the option, a location the unit lacks, a type the option does not list for a fighter.
  * (The weapon slots the types take are counted in the arcs check; tons and points by location are worked out, not set.) */
@@ -359,6 +374,10 @@ const datesCheck: AeroCheck = {
         out.push({ check: "dates", level: "warning", message: `${row.name} was introduced after ${String(cap)}, the latest date ${era.name} allows its technology.`, where: { mountId: mount.id }, ...withCite(era.cite && bookPage(era.cite)) });
       }
     }
+    if (smallCockpit(record)) {
+      if (record.techBase === "clan") out.push({ check: "dates", level: "warning", message: "The small cockpit is Inner Sphere equipment on a Clan unit.", where: { field: "cockpit" }, cite: bookPage(SMALL_AEROSPACE_COCKPIT.tableCite) });
+      else say("Small cockpit", cockpitPhase(record), { field: "cockpit" }, bookPage(SMALL_AEROSPACE_COCKPIT.datesCite));
+    }
     const engine = own(ENGINE_TYPES.types, record.engine.type) ? ENGINE_TYPES.types[record.engine.type] : undefined;
     if (engine) say(engine.name, partPhase(engine, { ...when, techBase: record.techBase }), { field: "engine" }, bookPage(ENGINE_TYPES.cite));
     const armorType = FIGHTER_ARMOR_TYPES.find((t) => t.id === record.armor.type);
@@ -406,6 +425,10 @@ export function aeroLevelItems(record: AeroRecord, catalog: Catalog): AeroLevelI
       cite: bookPage(MIXED_TECHNOLOGY.cite),
       where: { field: "techBase" },
     });
+  }
+  if (smallCockpit(record)) {
+    const phase = cockpitPhase(record);
+    items.push({ what: "option", name: SMALL_AEROSPACE_COCKPIT.name, level: levelIn(SMALL_AEROSPACE_COCKPIT.rulesLevel, phase), ...(phase === "prototype" ? { prototype: datesText(SMALL_AEROSPACE_COCKPIT.prototypeYear, SMALL_AEROSPACE_COCKPIT.availability[0]?.from) } : {}), cite: bookPage(SMALL_AEROSPACE_COCKPIT.cite), where: { field: "cockpit" } });
   }
   const part = (what: "engine" | "armor", name: string, facts: Parameters<typeof partSpans>[0] & { rulesLevel?: RulesLevel }, key: string, kind: "engine" | "armor", cite: string, field: string) => {
     const spans = partSpans(facts, record.techBase);
