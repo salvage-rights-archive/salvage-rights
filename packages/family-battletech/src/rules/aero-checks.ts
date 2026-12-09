@@ -6,6 +6,7 @@
 // its cite. Older editions predate the seven rules levels and show none.
 import { ARMOR, ENGINE_TYPES, MIXED_TECHNOLOGY, MODULAR_ARMOR, PATCHWORK_ARMOR, VEHICULAR_STEALTH } from "../data/chassis";
 import { crowdedModular, hasStealthEcm, modularItems, modularPoints } from "./advanced-armor";
+import { TACTICAL_COMPUTER_IDS } from "../data/control-systems";
 import type { RulesLevel } from "../data/chassis";
 import { CAPITAL_FIGURES, CAPITAL_SYSTEMS, CRAFT_FIGURES, DEFAULT_AERO_EDITION, capitalSystemFigure, FIGHTER_ARMOR_TYPES, FIGHTER_FIGURES, SMALL_AEROSPACE_COCKPIT, fighterPatchworkTypes, aeroEditionName, aeroTypesFor, figureOf, kindFigureOf, omniFighterCite } from "../data/aero";
 import type { AeroArmorType, AeroTypeRow, FigureGroup, FighterKind, FighterPatchworkType, OmniFighterTopic } from "../data/aero";
@@ -268,6 +269,10 @@ const equipmentCheck: AeroCheck = {
       if (row.kind === "weapon" && hasTable(record.editionId) && !aeroWeaponOffered(record.editionId, mount.equipmentId)) {
         out.push({ check: "equipment", level: "warning", message: `${row.name} is not in ${edition}'s weapon list; it stays on the unit.`, where: { mountId: mount.id } });
       }
+      // IO:AE's rules text lists DropShips for both tactical computers, its construction table (p. 215) marks them NA; the owner follows the text.
+      if (record.unitType === "dropship" && TACTICAL_COMPUTER_IDS.includes(row.id)) {
+        out.push({ check: "equipment", level: "note", message: `${row.name} is on a DropShip because the book's rules text allows it; its construction table (p. 215) does not. We follow the text.`, where: { mountId: mount.id }, cite: bookPage(row.playCite ?? row.cite) });
+      }
       const techPage = TECH_BASE_PAGES[record.editionId];
       // AeroTech 2 lets capital weapons serve both tech bases (p. 46).
       const bothBases = record.editionId === AT2_EDITION && row.bayClass?.startsWith("Capital") === true;
@@ -296,15 +301,17 @@ export function fighterPatchworkOffered(record: AeroRecord): boolean {
   return phase !== null && levelAtLeast(record.rulesLevel, levelIn(PATCHWORK_ARMOR.rulesLevel, phase));
 }
 
-/** The small cockpit's phase in the unit's time: prototype, production or (null) not yet made. */
-const cockpitPhase = (record: Pick<AeroRecord, "era" | "year">): Phase | null => phaseIn(SMALL_AEROSPACE_COCKPIT.availability, SMALL_AEROSPACE_COCKPIT.prototypeYear, windowOf({ era: record.era, year: record.year }));
+/** The small cockpit's phase in the unit's time: prototype, production or (null) not yet made. A Clan unit reads the Clan dates; a mixed one the earlier, Inner Sphere ones. */
+const cockpitPhase = (record: Pick<AeroRecord, "era" | "year" | "techBase">): Phase | null => {
+  const clan = record.techBase === "clan";
+  return phaseIn(clan ? SMALL_AEROSPACE_COCKPIT.clanAvailability : SMALL_AEROSPACE_COCKPIT.availability, clan ? undefined : SMALL_AEROSPACE_COCKPIT.prototypeYear, windowOf({ era: record.era, year: record.year }));
+};
 
-/** Whether the editor offers the small cockpit: an Inner Sphere or mixed aerospace fighter in the current rules whose time and level allow it. A record that already has
+/** Whether the editor offers the small cockpit: an aerospace fighter in the current rules whose time and level allow it. A record that already has
  * one keeps it shown. Hide, do not mark. */
 export function fighterCockpitOffered(record: AeroRecord): boolean {
   if (fighterKind(record) !== "aerospace" || !SMALL_AEROSPACE_COCKPIT.editions.includes(record.editionId)) return false;
   if (record.cockpit !== undefined) return true;
-  if (record.techBase === "clan") return false;
   const phase = cockpitPhase(record);
   if (phase === null && windowOf({ era: record.era, year: record.year }) !== null) return false;
   return record.rulesLevel === undefined || levelAtLeast(record.rulesLevel, levelIn(SMALL_AEROSPACE_COCKPIT.rulesLevel, phase));
@@ -374,10 +381,7 @@ const datesCheck: AeroCheck = {
         out.push({ check: "dates", level: "warning", message: `${row.name} was introduced after ${String(cap)}, the latest date ${era.name} allows its technology.`, where: { mountId: mount.id }, ...withCite(era.cite && bookPage(era.cite)) });
       }
     }
-    if (smallCockpit(record)) {
-      if (record.techBase === "clan") out.push({ check: "dates", level: "warning", message: "The small cockpit is Inner Sphere equipment on a Clan unit.", where: { field: "cockpit" }, cite: bookPage(SMALL_AEROSPACE_COCKPIT.tableCite) });
-      else say("Small cockpit", cockpitPhase(record), { field: "cockpit" }, bookPage(SMALL_AEROSPACE_COCKPIT.datesCite));
-    }
+    if (smallCockpit(record)) say("Small cockpit", cockpitPhase(record), { field: "cockpit" }, bookPage(SMALL_AEROSPACE_COCKPIT.datesCite));
     const engine = own(ENGINE_TYPES.types, record.engine.type) ? ENGINE_TYPES.types[record.engine.type] : undefined;
     if (engine) say(engine.name, partPhase(engine, { ...when, techBase: record.techBase }), { field: "engine" }, bookPage(ENGINE_TYPES.cite));
     const armorType = FIGHTER_ARMOR_TYPES.find((t) => t.id === record.armor.type);

@@ -1465,6 +1465,17 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
+    // The tactical computers that direct drones (Interstellar Operations: Alternate Eras: rules pp. 139-141, construction table p. 215, read against
+    // the page images): Inner Sphere, Experimental, no critical slot. Their weight takes the number of drones directed (the mount's amount). The rules
+    // text gives them to DropShips, WarShips and space stations; the table marks DropShips NA, and the text is followed. The table prints "IS/Clan"
+    // for the autonomous one but no Clan date, and the text says Inner Sphere. The crew they ask for is not counted.
+    defaults: { kind: "other", techBase: "inner-sphere", cite: { book: IO, page: 215 }, checked: "page", slots: 0, rulesLevel: "experimental", units: ["dropship", "ship"] },
+    items: [
+      { id: "autonomous-tactical-analysis-computer-is", name: "Autonomous Tactical Analysis Computer (ATAC)", aliases: ["ATAC"], availability: [{ from: 2705, to: 2780 }], tons: "atac-tons", amount: { unit: "drones", min: 0, step: 1 }, playCite: { book: IO, page: 139 } },
+      { id: "direct-tactical-analysis-control-system-is", name: "Direct Tactical Analysis Control (DTAC) System", aliases: ["DTAC"], availability: [{ from: 3072, to: 3078 }, { from: 3082 }], tons: "dtac-tons", amount: { unit: "drones", min: 0, step: 1 }, playCite: { book: IO, page: 140 } },
+    ],
+  },
+  {
     // Support vehicle chassis modifications and fire control as MegaMek's combat vehicle files list them (owner ruling, 2026-12-07: keep them on the vehicle and let
     // the check report them). Under the book they are a support vehicle's (TechManual p. 122, Chassis Modifications Table; fire control p. 217), where they change
     // the chassis weight and cost rather than weigh anything of their own; a combat vehicle has no rule for them, so here they weigh nothing, have no slot and no
