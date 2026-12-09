@@ -1,10 +1,11 @@
 import "fake-indexeddb/auto";
-import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { loadCatalog } from "../../rules/catalog";
 import { BASE } from "../../rules/omni-core";
+import { quirkOf } from "../../rules/quirks";
 import { hephaestusChassis, hephaestusPrime } from "../../rules/vehicle/fixtures";
 import { newVehicleChassis, vehicleOmni } from "../../rules/vehicle/omni";
 import VehicleSheet from "./VehicleSheet";
@@ -106,5 +107,75 @@ describe("the sheet page for a saved chassis", () => {
     await (await openVehicleStorage()).save({ ...vehicleOmni.resolve(chassis(), "prime")!, id: "plain", omni: undefined });
     open("?id=plain");
     await waitFor(() => expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Hephaestus Prime record sheet"));
+  });
+});
+
+describe("design quirks on the vehicle sheet", () => {
+  const quirked = () => {
+    const record = hephaestusPrime();
+    record.quirks = [{ id: "easy_maintain" }];
+    const laser = record.mounts.find((m) => m.id === "l1");
+    if (laser) laser.quirks = ["imp_cooling"];
+    return record;
+  };
+  const cells = () => {
+    const table = screen.getByRole("table", { name: "Weapons and equipment inventory" });
+    return within(table).getAllByRole("row").slice(1).map((row) => within(row).getAllByRole("cell").map((c) => c.textContent));
+  };
+
+  it("names them under the subtitle and in the text copy, and changes nothing while quirks in play is off", () => {
+    const { container } = render(<VehicleSheet record={quirked()} catalog={catalog} />);
+    const line = "Easy to Maintain; Improved Cooling Jacket (medium-pulse-laser-clan, Turret)";
+    expect([...container.querySelectorAll("svg [data-quirks] text")].map((t) => t.textContent)).toEqual([`Quirks: ${line}`]);
+    expect(text("Quirks")).toBe(line);
+    expect(cells().filter((c) => c[1] === "medium-pulse-laser-clan").map((c) => [c[0], c[3]])).toEqual([["2", "4"]]);
+    expect(container.querySelector(".bt-quirkpage")).toBeNull();
+  });
+
+  it("shows the quirked weapon apart with its adjusted heat, the key and the effects page while it is on", () => {
+    const { container } = render(<VehicleSheet record={quirked()} catalog={catalog} quirksInPlay />);
+    expect(cells().filter((c) => c[1] === "medium-pulse-laser-clan").map((c) => [c[0], c[3]])).toEqual([["1", "3*"], ["1", "4"]]);
+    expect([...container.querySelectorAll("svg text")].map((t) => t.textContent)).toContain("* adjusted for a quirk");
+    expect(container.querySelector(".bt-quirkpage")?.textContent).toContain(quirkOf("imp_cooling", "weapon", undefined)?.effect);
+  });
+
+  // The frames' tabs start 213 units down.
+  it("keeps two quirk lines apart and clear of the frame tabs, raising the subtitle to make the room", () => {
+    const record = quirked();
+    record.quirks = ["easy_maintain", "easy_pilot", "imp_com", "stable", "imp_sensors", "cramped_cockpit", "bad_rep_is", "difficult_maintain", "poor_life_support", "prototype"].map((id) => ({ id }));
+    const { container } = render(<VehicleSheet record={record} catalog={catalog} />);
+    expect([...container.querySelectorAll("svg [data-quirks] text")].map((t) => t.getAttribute("y"))).toEqual(["187", "209"]);
+    const subtitle = () => screen.getByText(/^Combat vehicle record sheet \(/).getAttribute("y");
+    expect(subtitle()).toBe("164");
+    cleanup();
+    render(<VehicleSheet record={hephaestusPrime()} catalog={catalog} />);
+    expect(subtitle()).toBe("170");
+  });
+
+  it("offers quirks in play on the page only for a unit that has quirks, off at first and remembered", async () => {
+    localStorage.clear();
+    const store = await openVehicleStorage();
+    await store.save(quirked());
+    const open = () => {
+      const router = createMemoryRouter([{ path: VEHICLE_SHEET, element: <VehicleSheetPage /> }], { initialEntries: [`${VEHICLE_SHEET}?id=heph`] });
+      return render(<RouterProvider router={router} />);
+    };
+    const first = open();
+    const box = await screen.findByRole("checkbox", { name: "Quirks in play" });
+    expect((box as HTMLInputElement).checked).toBe(false);
+    expect(first.container.textContent).toContain("Prints on one page");
+    fireEvent.click(box);
+    expect(first.container.querySelector(".bt-quirkpage")).toBeTruthy();
+    expect(first.container.textContent).toContain("Prints on two or more pages");
+    expect(localStorage.getItem("bt-quirks-in-play")).toBe("on");
+    cleanup();
+    open();
+    expect(((await screen.findByRole("checkbox", { name: "Quirks in play" })) as HTMLInputElement).checked).toBe(true);
+    cleanup();
+    await store.save(hephaestusPrime());
+    open();
+    await screen.findByRole("heading", { level: 1 });
+    expect(screen.queryByRole("checkbox", { name: "Quirks in play" })).toBeNull();
+    localStorage.clear();
   });
 });

@@ -3,7 +3,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { PROTO_MAX_ARMOR_FACTOR, PROTO_STRUCTURE } from "../../data/protomech";
 import { loadCatalog } from "../catalog";
 import type { Catalog } from "../catalog";
-import { takesPiercing, ammoKg, armorPoints, engineKg, engineRating, structurePoints, tally } from "./build";
+import { takesPiercing, ammoKg, armorPoints, energyHeat, engineKg, engineRating, structurePoints, tally } from "./build";
 import { checkProto } from "./checks";
 import { offeredEquipment } from "./offered";
 import { protoBattleValue, protoCost } from "./rating";
@@ -190,5 +190,14 @@ describe("the ProtoMech-only items", () => {
     expect([kgAt(5), kgAt(8), kgAt(10)]).toEqual([250, 500, 1000]);
     expect(findings(record({ mounts: [mount("c", "magnetic-clamp-system-clan", "la")] }))).toEqual(["c"]);
     expect(offeredEquipment(record(), catalog).map((r) => r.id)).not.toContain("protomech-quad-melee-weapon-system-clan");
+  });
+});
+
+describe("chemical lasers on a ProtoMech (TO:AUE p. 131; TechManual p. 86)", () => {
+  it("need no heat sinks, as on any unit with no heat scale, while the other lasers still do", () => {
+    const unit = { ...newProtoRecord({ tons: 7, walk: 4, year: 3090 }), mounts: [mount("a", "chemical-laser-medium-clan", "t", { shots: 10 }), mount("b", "er-micro-laser-clan", "la")] };
+    const lone = { ...unit, mounts: unit.mounts.slice(0, 1) };
+    expect([energyHeat(lone, catalog), energyHeat(unit, catalog) > 0]).toEqual([0, true]);
+    expect(checkProto({ ...lone, heatSinks: 0 }, catalog).filter((f) => f.check === "heat")).toEqual([]);
   });
 });

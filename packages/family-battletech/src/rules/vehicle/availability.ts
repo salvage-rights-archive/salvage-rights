@@ -3,7 +3,7 @@
 // reach is not listed, and a record already using one keeps it listed (the rules check reports it).
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import { MOTIVES, VEHICLE_ARMOR, VEHICLE_ENGINES } from "../../data/vehicle";
-import { equipmentAvailable, partAvailable, partPhase, datedLabel } from "../availability";
+import { equipmentAvailable, partAvailable, partPhase, datedLabel, vehiclePart } from "../availability";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { mountableOn } from "../catalog";
 import { DEFAULT_LEVEL, levelAtLeast } from "../levels";
@@ -57,7 +57,7 @@ export const engineKnown = (key: string, record: Pick<VehicleRecord, "editionId"
 export function enginePossible(key: string, record: VehicleRecord, everything = false): boolean {
   if (!engineKnown(key, record) || !partInBook("engines", key, record)) return false;
   // The large internal combustion engine has no part of its own in the edition list: it is offered where the large engine is (Maximum Tech p. 58, the same table).
-  return key === "ice" || partAvailable("engine", vehicleRulesOf(record)?.levelThree?.engines[key]?.listedAs ?? key, subjectOf(record), everything);
+  return key === "ice" || partAvailable("engine", vehicleRulesOf(record)?.levelThree?.engines[key]?.listedAs ?? key, subjectOf(record), everything, "vehicle");
 }
 export function armorPossible(key: string, record: VehicleRecord, everything = false): boolean {
   if (!VEHICLE_ARMOR.some((a) => a.id === key) || !partInBook("armor", key, record)) return false;
@@ -71,7 +71,8 @@ const partLabel = (record: VehicleRecord, name: string, dated: () => string): st
 export function engineChoices(record: VehicleRecord): [string, string][] {
   const ids = [...VEHICLE_ENGINES.map((e) => e.id), ...Object.keys(vehicleRulesOf(record)?.levelThree?.engines ?? {})];
   return ids.flatMap((id): [string, string][] => {
-    const row = own(ENGINE_TYPES.types, id) ? ENGINE_TYPES.types[id] : undefined;
+    const table = own(ENGINE_TYPES.types, id) ? ENGINE_TYPES.types[id] : undefined;
+    const row = table === undefined ? undefined : vehiclePart(table);
     if (!row || !(enginePossible(id, record) || id === record.engine.type)) return [];
     const phase = id === "ice" ? "production" : partPhase(row, record);
     return [[id, id === "ice" ? row.name : partLabel(record, row.name, () => datedLabel(row.name, partPrototype(row, record.techBase), partSpans(row, record.techBase)?.[0]?.from, phase))]];

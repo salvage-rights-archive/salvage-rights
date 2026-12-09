@@ -318,6 +318,10 @@ export const BOOKS: Record<string, BookDates> = {
   "CityTech, Second Edition": { printing: "FASA 1608, corrected second printing", printed: "1994-01", approx: true },
   // A scenario book: it prints only its copyright year (2020), so the month is a placeholder. Cited for the Ram Plate alone.
   "Operational Turning Points: Hanseatic Crusade": { printing: "CGL 35TP025", printed: "2020-01", approx: true },
+  // The role-playing books and the house handbook, cited for infantry weapons, the infantry TAG and the SLDF armor kit. The month is a placeholder.
+  "A Time of War": { printing: "corrected second printing", printed: "2015-01", approx: true, errata: "v4.0", errataDated: "2024-11-17" },
+  "A Time of War Companion": { printing: "first and only printing", printed: "2012-01", approx: true, errata: "v1.1", errataDated: "2021-06-06" },
+  "Handbook: House Liao": { printing: "2011 printing", printed: "2011-01", approx: true },
   // BattleTech: Gothic, dated from the library copies' creation dates (rulebook and sheets 2025-11-29, Primer 2025-03-24). Gothic values
   // apply only inside Gothic, so these dates never decide a conflict with a Classic book (conflict 33).
   "BattleTech: Gothic": { printing: "2025 box set rulebook", printed: "2025-11", approx: true },
@@ -363,6 +367,9 @@ const PUBLISHERS: Record<string, string> = {
   "AeroTech 2: Record Sheets": "FanPro",
   "Strategic Operations: Advanced Aerospace Rules": "Catalyst Game Labs",
   "Operational Turning Points: Hanseatic Crusade": "Catalyst Game Labs",
+  "A Time of War": "Catalyst Game Labs",
+  "A Time of War Companion": "Catalyst Game Labs",
+  "Handbook: House Liao": "Catalyst Game Labs",
   "BattleTech: Gothic": "Catalyst Game Labs",
   // The sheets print no page numbers: a cite to them gives the PDF page index (index 0 is the cover).
   "BattleTech: Gothic Deluxe Record Sheets": "Catalyst Game Labs",

@@ -5,6 +5,7 @@
 // (Master Rules, Revised pp. 149-151; The BattleTech Compendium pp. 128-131) the edition's list and parts gate every price, its page cites replace TechManual's,
 // and the OmniMech's quarter is its own "OmniMech conversion" line (Master Rules, Revised p. 149; The BattleTech Compendium p. 128) where the
 // current books multiply the whole sum by 1.25.
+import { quirksOffered, reputationFactor } from "./quirks";
 import { ENGINE_TYPES, LAM } from "../data/chassis";
 import type { Cite, Checked } from "../data/chassis";
 import type { BookPage } from "../data/vehicle";
@@ -489,7 +490,8 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
       continue;
     }
     if (row.kind === "jump-jet") {
-      const kind = row.id.startsWith("improved-") ? "improved" : stemOf(row.id) === "jump-jet" ? "standard" : stemOf(row.id) === "prototype-improved-jump-jet" ? "prototype improved" : undefined;
+      // Primitive prototype jets cost "TT x 200 x (Jump)^2" (IO:AE p. 211), which is the standard jets' price, so they are priced with them.
+      const kind = row.id.startsWith("improved-") ? "improved" : stemOf(row.id) === "jump-jet" || stemOf(row.id) === "primitive-prototype-jump-jet" ? "standard" : stemOf(row.id) === "prototype-improved-jump-jet" ? "prototype improved" : undefined;
       if (kind === undefined) skip(mount.name, "no jump jet price for this kind in the cost tables", row.id);
       else jets.set(kind, [...(jets.get(kind) ?? []), mount]);
       continue;
@@ -556,6 +558,9 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     else if ("perWeight" in found.price) {
       if (itemTons === undefined) skip(mount.name, "its weight could not be worked out", row.id);
       else add(equipment, mount.name, found.price.perWeight * itemTons + (found.price.base ?? 0), `${found.price.base ? `${money(found.price.base)} + ` : ""}${money(found.price.perWeight)} x ${itemTons} tons`, found);
+    } else if ("perUnitTonAmountSquared" in found.price) {
+      const n = mount.amount ?? row.amount?.min ?? 0;
+      add(equipment, mount.name, found.price.perUnitTonAmountSquared * (tonsKnown ? tons : 0) * n * n, `${money(found.price.perUnitTonAmountSquared)} x ${tons} x ${n} x ${n}`, found);
     } else if ("perUnitTonSquared" in found.price) {
       add(equipment, mount.name, found.price.perUnitTonSquared * (tonsKnown ? tons * tons : 0), `${money(found.price.perUnitTonSquared)} x ${tons} x ${tons}`, found);
     } else {
@@ -607,12 +612,16 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   // An IndustrialMech: the tonnage is divided by 400 and there is no Omni factor (printed p.285).
   const multiplier = tonsKnown ? (industrial ? finalMultiplier(tons, false, INDUSTRIAL_COST.tonsDivisor) : finalMultiplier(tons, omni && omniShare === undefined)) : 1;
   if (!tonsKnown) skip("Final multiplier", "the tonnage is not a positive number");
-  const total = roundUpCents((structuralTotal + equipmentTotal + conversion) * multiplier);
+  // Good Reputation: 10% more C-bills a level, not on Clan machines (BattleMech Manual p. 84; Campaign Operations p. 226). Known
+  // differences from MegaMek, kept: it charges 25% at level 2 where the book gives 20%, and it prices the quirk on 'Mechs only.
+  const reputation = quirksOffered(record.editionId) ? reputationFactor(record.quirks, record.techBase === "clan" || record.chassis.base === "clan") : 1;
+  const reputationLines: CostLine[] = reputation === 1 ? [] : [{ label: "Good Reputation", cost: 0, how: `x ${String(reputation)}`, cite: { book: "BattleMech Manual", page: 84 }, checked: "text" }];
+  const total = roundUpCents((structuralTotal + equipmentTotal + conversion) * multiplier * reputation);
   // The box's own sheet prints one total where the edition's book prints none: kept beside ours, with the gap (owner rulings 21 and 28).
   const printed = record.source?.kind === "book" ? record.source.values.cost : undefined;
   return {
     total,
-    lines: [...structural, ...equipment, ...conversionLines],
+    lines: [...structural, ...equipment, ...conversionLines, ...reputationLines],
     structural: structuralTotal,
     equipment: equipmentTotal,
     conversion,

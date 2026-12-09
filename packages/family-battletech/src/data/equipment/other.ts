@@ -57,6 +57,7 @@ import type { EquipmentGroup } from "../../rules/catalog";
 
 const IO = "Interstellar Operations: Alternate Eras";
 const TO = "Tactical Operations: Advanced Units and Equipment";
+const URBANFEST = "PseudoTech Expansion Pack: UrbanFest";
 
 export const OTHER: EquipmentGroup[] = [
   {
@@ -97,6 +98,17 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
+    defaults: { kind: "jump-jet", techBase: "inner-sphere", cite: { book: IO, page: 211 }, playCite: { book: IO, page: 210 }, checked: "text", rulesLevel: "experimental" },
+    items: [
+      // Primitive prototype jump jets (entry printed p. 114): the Terran Hegemony's first jets, 2464, before standard production in 2471. Same mass, slots and
+      // mounting rules as standard jump jets, the same heat, and a landing after a jump takes a Piloting Skill Roll at +3. A Primitive 'Mech built after 2470
+      // may still mount them (p. 117), so they have no end date. Table (pp. 210-211, read from the text extract): type PE, heat x1, Experimental, C/F-X-X,
+      // 2464P, cost "TT x 200 x (Jump)^2" for all the jets together (p. 211's note), weight as standard, 1 slot on a 'Mech. The cost is the standard jets'
+      // formula, so they are priced as standard jets are (rules/cost.ts).
+      { id: "primitive-prototype-jump-jet-is", name: "Primitive Prototype Jump Jet", aliases: ["Primitive Prototype Jump Jets", "Prototype Jump Jet", "Prototype Jump Jets"], tons: "jump-jet", slots: 1, availability: [{ from: 2464 }], locations: ["CT", "LT", "RT", "LL", "RL", "FLL", "FRL", "RLL", "RRL"] },
+    ],
+  },
+  {
     defaults: { kind: "other", techBase: "clan", cite: { book: "Operational Turning Points: Hanseatic Crusade", page: 30 }, checked: "page", rulesLevel: "experimental", levelInferred: true, yearsInferred: true },
     items: [
       // Ram plate: a four-legged 'Mech with a reinforced structure only (not checked yet), a ton for every 10 tons of the 'Mech and one slot in each
@@ -106,19 +118,21 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
+    // A combat vehicle may mount the Machine Gun Array and Artemis IV: the table's CV column prints 1 for the array and for each "launcher + Artemis IV" line (TechManual pp. 342-343, read against the page images).
     defaults: { kind: "other", techBase: "inner-sphere", cite: { book: "TechManual", page: 342 }, checked: "page" },
     items: [
       // Electronics, CASE and fire control (Inner Sphere)
-      { id: "beagle-active-probe-is", name: "Beagle Active Probe", aliases: ["Active Probe (Beagle)"], tons: 1.5, slots: 2, type: "E", editions: { "bcr-tm": { slots: 1 } }, heat: 0, range: [0, 0, 0, 4], availability: [{ from: 2576, to: 2835 }, { from: 3045 }], prototypeYear: 2560, units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft"], by: { vehicle: { slots: 1, note: "Support vehicle: 2 slots" }, aero: { slots: 1 }, smallcraft: { slots: 1 } } },
+      // The Core Rulebook's table prints 1 slot (p. 250); errata v0.2 does not change it, but the CGL errata thread reports it as 2, as TechManual has it. Owner ruling 2026-12-07: 2 under every edition, as Mordel does.
+      { id: "beagle-active-probe-is", name: "Beagle Active Probe", aliases: ["Active Probe (Beagle)"], tons: 1.5, slots: 2, type: "E", heat: 0, range: [0, 0, 0, 4], availability: [{ from: 2576, to: 2835 }, { from: 3045 }], prototypeYear: 2560, units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft"], by: { vehicle: { slots: 1, note: "Support vehicle: 2 slots" }, aero: { slots: 1 }, smallcraft: { slots: 1 } } },
       { id: "case-is", name: "CASE", tons: 0.5, slots: 1, heat: 0, availability: [{ from: 2476, to: 2840 }, { from: 3036 }], prototypeYear: 2452, locations: ["CT", "LT", "RT"], units: ["mech", "industrialmech", "vehicle", "aero"], by: { aero: { slots: 0 } } },
       { id: "c3-computer-master-is", name: "C3 Computer (Master)", tons: 5, slots: 5, heat: 0, availability: [{ from: 3050 }], prototypeYear: 3039, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1, note: "Support vehicle: 1* slots" } } },
       { id: "c3-computer-slave-is", name: "C3 Computer (Slave)", tons: 1, slots: 1, heat: 0, availability: [{ from: 3050 }], prototypeYear: 3039, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { note: "Support vehicle: 1* slots" } } },
       { id: "improved-c3-computer-is", name: "Improved C3 Computer", aliases: ["C3i"], tons: 2.5, slots: 2, heat: 0, availability: [{ from: 3062 }], prototypeYear: 3052, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1, note: "Support vehicle: 1* slots" } } },
       { id: "guardian-ecm-suite-is", name: "Guardian ECM Suite", aliases: ["ECM Suite (Guardian)"], tons: 1.5, slots: 2, type: "E", heat: 0, range: [0, 0, 0, 6], availability: [{ from: 2597, to: 2845 }, { from: 3045 }], prototypeYear: 2595, units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft"], by: { vehicle: { slots: 1, note: "Support vehicle: 2 slots" }, aero: { slots: 1 }, smallcraft: { slots: 1 } } },
-      { id: "machine-gun-array-is", name: "Machine Gun Array", aliases: ["Machine Gun Array Module", "Light Machine Gun Array Module", "Heavy Machine Gun Array Module"], tons: 0.5, slots: 1, availability: [{ from: 3068 }], prototypeYear: 3066, needs: "machine-gun" },
+      { id: "machine-gun-array-is", name: "Machine Gun Array", aliases: ["Machine Gun Array Module", "Light Machine Gun Array Module", "Heavy Machine Gun Array Module"], tons: 0.5, slots: 1, availability: [{ from: 3068 }], prototypeYear: 3066, needs: "machine-gun", units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
       { id: "tag-is", bayClass: "Laser", name: "TAG", tons: 1, slots: 1, type: "E", heat: 0, range: [0, 5, 9, 15], availability: [{ from: 2600, to: 2835 }, { from: 3044 }], prototypeYear: 2593, units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship"] },
       // Artemis IV (Inner Sphere); weight and slots are derived, see the file header
-      { id: "artemis-iv-is", name: "Artemis IV", aliases: ["Artemis IV FCS", "Artemis IV Fire-Control System"], tons: 1, slots: 1, availability: [{ from: 2598, to: 2855 }, { from: 3035 }], prototypeYear: 2592, needs: "launcher", checked: "text" },
+      { id: "artemis-iv-is", name: "Artemis IV", aliases: ["Artemis IV FCS", "Artemis IV Fire-Control System"], tons: 1, slots: 1, availability: [{ from: 2598, to: 2855 }, { from: 3035 }], prototypeYear: 2592, needs: "launcher", checked: "text", units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 0 } } },
     ],
   },
   {
@@ -134,10 +148,11 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
+    // The targeting computer's CV column prints 1 (TechManual pp. 342-343); a support vehicle needs advanced fire control for one (p. 238), not a combat vehicle.
     defaults: { kind: "other", techBase: "inner-sphere", cite: { book: "TechManual", page: 238 }, checked: "page" },
     items: [
       // Targeting Computer (Inner Sphere): weight and slots from the direct-fire weapons mounted
-      { id: "targeting-computer-is", name: "Targeting Computer", tons: "targeting-computer-is", slots: "targeting-computer-is", heat: 0, availability: [{ from: 3062 }], prototypeYear: 3052 },
+      { id: "targeting-computer-is", name: "Targeting Computer", tons: "targeting-computer-is", slots: "targeting-computer-is", heat: 0, availability: [{ from: 3062 }], prototypeYear: 3052, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
     ],
   },
   {
@@ -175,7 +190,7 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       // Industrial equipment a BattleMech may mount (Inner Sphere)
       { id: "salvage-arm-is", name: "Salvage Arm", tons: 3, slots: 2, heat: 0, availability: [{ from: 2415 }], prototypeYear: 2400, locations: ["LA", "RA"], armRemoves: "hand", locationsQuad: [] },
-      { id: "sprayer-is", name: "Sprayer", tons: 0.5, slots: 1, heat: 0, range: [0, 0, 0, 1], availability: [{ from: 2300 }], needs: "liquid-cargo" },
+      { id: "sprayer-is", name: "Sprayer", aliases: ["Mech Sprayer"], tons: 0.5, slots: 1, heat: 0, range: [0, 0, 0, 1], availability: [{ from: 2300 }], needs: "liquid-cargo" },
       { id: "light-fluid-suction-system-is", name: "Light Fluid Suction System", tons: 0.5, slots: 1, heat: 0, availability: [{ from: 1950 }], needs: "liquid-cargo" },
       { id: "remote-sensor-dispenser-is", name: "Remote Sensor Dispenser", tons: 0.5, slots: 1, heat: 0, range: [0, 0, 0, 0], availability: [{ from: 2200 }], units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship"], by: { dropship: { slots: 0 } } },
       { id: "lift-hoist-is", name: "Lift Hoist", tons: 3, slots: 3, heat: 0, availability: [{ from: 1950 }], locations: ["LA", "RA", "CT", "LT", "RT"], units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
@@ -213,7 +228,7 @@ export const OTHER: EquipmentGroup[] = [
       { id: "active-probe-clan", name: "Active Probe", tons: 1, slots: 1, type: "E", heat: 0, range: [0, 0, 0, 5], availability: [{ from: 2832 }], prototypeYear: 2830, units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft"] },
       { id: "light-active-probe-clan", name: "Light Active Probe", tons: 0.5, slots: 1, type: "E", heat: 0, range: [0, 0, 0, 3], availability: [{ from: 2900 }], prototypeYear: 2890, units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft", "dropship"], by: { dropship: { slots: 0 } } },
       { id: "ecm-suite-clan", name: "ECM Suite", tons: 1, slots: 1, type: "E", heat: 0, range: [0, 0, 0, 6], availability: [{ from: 2832 }], prototypeYear: 2830, units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft"] },
-      { id: "machine-gun-array-clan", name: "Machine Gun Array", aliases: ["Machine Gun Array Module", "Light Machine Gun Array Module", "Heavy Machine Gun Array Module"], tons: 0.25, slots: 1, availability: [{ from: 3069 }], needs: "machine-gun" },
+      { id: "machine-gun-array-clan", name: "Machine Gun Array", aliases: ["Machine Gun Array Module", "Light Machine Gun Array Module", "Heavy Machine Gun Array Module"], tons: 0.25, slots: 1, availability: [{ from: 3069 }], needs: "machine-gun", units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
       { id: "light-tag-clan", name: "Light TAG", tons: 0.5, slots: 1, type: "E", heat: 0, range: [0, 3, 6, 9], availability: [{ from: 3054 }], prototypeYear: 3051, units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft", "dropship"] },
     ],
   },
@@ -223,14 +238,15 @@ export const OTHER: EquipmentGroup[] = [
       // Electronics, CASE and fire control (Clan)
       { id: "tag-clan", bayClass: "Laser", name: "TAG", tons: 1, slots: 1, type: "E", heat: 0, range: [0, 5, 9, 15], availability: [{ from: 2830 }], prototypeYear: 2828, yearsInferred: false, units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft", "dropship"] },
       // Artemis IV (Clan); weight and slots are derived, see the file header
-      { id: "artemis-iv-clan", name: "Artemis IV", aliases: ["Artemis IV FCS", "Artemis IV Fire-Control System"], tons: 1, slots: 1, availability: [{ from: 2818 }], prototypeYear: 2816, yearsInferred: false, needs: "launcher", checked: "text" },
+      { id: "artemis-iv-clan", name: "Artemis IV", aliases: ["Artemis IV FCS", "Artemis IV Fire-Control System"], tons: 1, slots: 1, availability: [{ from: 2818 }], prototypeYear: 2816, yearsInferred: false, needs: "launcher", checked: "text", units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 0 } } },
     ],
   },
   {
+    // CASE is barred only from ProtoMechs, small craft and DropShips, and a unit with a Clan internal structure has it built in (TechManual p. 210): a Clan vehicle may list it.
     defaults: { kind: "other", techBase: "clan", cite: { book: "TechManual", page: 58 }, checked: "page" },
     items: [
       // Clan CASE: comes free in tonnage and critical space (p. 58, the Gladiator Prime example; p. 210 says weightless); the Clan table lists none
-      { id: "case-clan", name: "CASE", tons: 0, slots: 0, availability: [{ from: 2825 }], prototypeYear: 2824 },
+      { id: "case-clan", name: "CASE", tons: 0, slots: 0, availability: [{ from: 2825 }], prototypeYear: 2824, units: ["mech", "industrialmech", "vehicle"] },
     ],
   },
   {
@@ -244,7 +260,7 @@ export const OTHER: EquipmentGroup[] = [
     defaults: { kind: "other", techBase: "clan", cite: { book: "TechManual", page: 238 }, checked: "page" },
     items: [
       // Targeting Computer (Clan): weight and slots from the direct-fire weapons mounted
-      { id: "targeting-computer-clan", name: "Targeting Computer", tons: "targeting-computer-clan", slots: "targeting-computer-clan", heat: 0, availability: [{ from: 2860 }], prototypeYear: 2850 },
+      { id: "targeting-computer-clan", name: "Targeting Computer", tons: "targeting-computer-clan", slots: "targeting-computer-clan", heat: 0, availability: [{ from: 2860 }], prototypeYear: 2850, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
     ],
   },
   {
@@ -274,7 +290,7 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       // Industrial equipment a BattleMech may mount (Clan)
       { id: "salvage-arm-clan", name: "Salvage Arm", tons: 3, slots: 2, heat: 0, availability: [{ from: 2415 }], locations: ["LA", "RA"], armRemoves: "hand", locationsQuad: [] },
-      { id: "sprayer-clan", name: "Sprayer", tons: 0.5, slots: 1, heat: 0, range: [0, 0, 0, 1], availability: [{ from: 2300 }], needs: "liquid-cargo" },
+      { id: "sprayer-clan", name: "Sprayer", aliases: ["Mech Sprayer"], tons: 0.5, slots: 1, heat: 0, range: [0, 0, 0, 1], availability: [{ from: 2300 }], needs: "liquid-cargo" },
       { id: "light-fluid-suction-system-clan", name: "Light Fluid Suction System", tons: 0.5, slots: 1, heat: 0, availability: [{ from: 1950 }], needs: "liquid-cargo" },
       { id: "remote-sensor-dispenser-clan", name: "Remote Sensor Dispenser", tons: 0.5, slots: 1, heat: 0, range: [0, 0, 0, 0], availability: [{ from: 2200 }], units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship"], by: { dropship: { slots: 0 } } },
       { id: "lift-hoist-clan", name: "Lift Hoist", tons: 3, slots: 3, heat: 0, availability: [{ from: 1950 }], locations: ["LA", "RA", "CT", "LT", "RT"], units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
@@ -423,7 +439,7 @@ export const OTHER: EquipmentGroup[] = [
     defaults: { kind: "other", techBase: "clan", cite: { book: TO, page: 217 }, playCite: { book: TO, page: 216 }, checked: "page" },
     items: [
       // Electronics and other equipment, pp. 216-217
-      { id: "watchdog-cews-clan", name: "Watchdog CEWS", tons: 1.5, slots: 2, type: "E", heat: 0, damage: "0", range: [0, 0, 0, 3], availability: [{ from: 3080 }], prototypeYear: 3059, rulesLevel: "experimental", units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft", "dropship", "building"], by: { vehicle: { slots: 1, note: "Support vehicle: 2 slots" }, protomech: { slots: 1 }, aero: { slots: 1 }, smallcraft: { slots: 1 }, dropship: { slots: 0 }, building: { slots: 1 } } },
+      { id: "watchdog-cews-clan", name: "Watchdog CEWS", aliases: ["Watchdog ECM Suite"], tons: 1.5, slots: 2, type: "E", heat: 0, damage: "0", range: [0, 0, 0, 3], availability: [{ from: 3080 }], prototypeYear: 3059, rulesLevel: "experimental", units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft", "dropship", "building"], by: { vehicle: { slots: 1, note: "Support vehicle: 2 slots" }, protomech: { slots: 1 }, aero: { slots: 1 }, smallcraft: { slots: 1 }, dropship: { slots: 0 }, building: { slots: 1 } } },
       { id: "angel-ecm-clan", editions: { "master-rules-revised": { tons: 1.5 } }, name: "Angel ECM", tons: 2, slots: 2, type: "E", heat: 0, damage: "0", range: [0, 0, 0, 6], availability: [{ from: 3058 }], rulesLevel: "experimental", units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft", "dropship", "building"], by: { vehicle: { slots: 1, note: "Support vehicle: 2 slots" }, protomech: { slots: 1 }, aero: { slots: 1 }, smallcraft: { slots: 1 }, dropship: { slots: 0 }, building: { slots: 1 } } },
       { id: "artemis-v-clan", name: "Artemis V FCS", aliases: ["Artemis V"], tons: 1.5, slots: 2, type: "T", heat: 0, damage: "0", availability: [{ from: 3085 }], prototypeYear: 3061, rulesLevel: "experimental", needs: "launcher", units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "ship", "building"], by: { vehicle: { note: "Support vehicle: +2** slots" } } },
       { id: "case-ii-clan", name: "CASE II", tons: 0.5, slots: 1, type: "PE", availability: [{ from: 3082 }], prototypeYear: 3062, rulesLevel: "experimental", units: ["mech", "industrialmech", "aero"], by: { aero: { slots: 0 } } },
@@ -513,6 +529,15 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
+    // PseudoTech Expansion Pack: UrbanFest (p. 16), licensed but not canon: a tenth of the 'Mech rounded up to the half ton, three slots in each side
+    // torso. Each torso's group faces the front or the rear (the mount's `rear`): both front an apron, both rear a cape, one of each a poncho. The
+    // book prints no price, Battle Value or dates; the year is that of the earliest design that carries it (3140), so it is marked inferred.
+    defaults: { kind: "other", techBase: "inner-sphere", cite: { book: URBANFEST, page: 16 }, checked: "page", rulesLevel: "licensed-noncanon", yearsInferred: true },
+    items: [
+      { id: "chain-drape-is", name: "Chain Drape", aliases: ["Chain Drape (Cape)", "Chain Drape (Apron)", "Chain Drape (Poncho)"], tons: "chain-drape", slots: 3, availability: [{ from: 3140 }], locations: ["LT", "RT"], perMech: 2, splitWeight: true, rearOnlyOn: { quad: true, cockpits: ["torso-mounted", "vrpp"] } },
+    ],
+  },
+  {
     defaults: { kind: "other", techBase: "clan", cite: { book: TO, page: 217 }, checked: "page", rulesLevel: "experimental" },
     items: [
       { id: "aes-arm-clan", pod: false, podCite: { book: TO, page: 90 }, name: "Actuator Enhancement System (Arm)", aliases: ["AES", "Actuator Enhancement System", "AES (Arm)"], tons: "aes-tons", slots: "aes-slots", availability: [{ from: 3108 }], prototypeYear: 3070, locations: ["LA", "RA"], locationsQuad: [] },
@@ -585,7 +610,8 @@ export const OTHER: EquipmentGroup[] = [
     defaults: { kind: "other", techBase: "inner-sphere", cite: { book: "TechManual", page: 344 }, checked: "page" },
     items: [
       { id: "searchlight-is", name: "Searchlight", aliases: ["Searchlight (Mounted)", "Searchlight, Mounted", "Mounted Searchlight"], tons: 0.5, slots: 1, heat: 0, range: [0, 0, 0, 170], availability: [{ from: 1950 }], units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship"], by: { aero: { slots: 0 }, smallcraft: { slots: 0 }, dropship: { slots: 0 } } },
-      { id: "ejection-seat-is", name: "Ejection Seat", tons: 0.5, slots: 1, availability: [{ from: 2445 }], prototypeYear: 2430, locations: ["HD"], units: ["industrialmech", "vehicle"], by: { vehicle: { tons: 0.1, slots: 0, note: "Support vehicle" } } },
+      { id: "searchlight-handheld-is", name: "Searchlight (Handheld)", aliases: ["Searchlight, Handheld"], tons: 0.005, slots: 0, heat: 0, range: [0, 0, 0, 9], availability: [{ from: 1950 }], cite: { book: "TechManual", page: 237 }, units: ["mech", "industrialmech", "protomech", "vehicle", "aero", "smallcraft", "dropship"], by: { vehicle: { slots: 0 } } },
+      { id: "ejection-seat-is", name: "Ejection Seat", aliases: ["Ejection Seat (Industrial Mech)"], tons: 0.5, slots: 1, availability: [{ from: 2445 }], prototypeYear: 2430, locations: ["HD"], units: ["industrialmech", "vehicle"], by: { vehicle: { tons: 0.1, slots: 0, note: "Support vehicle" } } },
       { id: "extended-fuel-tank-is", name: "Extended Fuel Tank", aliases: ["Fuel Tank", "Extended Fuel Tanks"], tons: "fuel-tank-tons", slots: "fuel-tank-slots", availability: [{ from: 2300 }], locations: ["CT", "LT", "RT"], units: ["industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
       { id: "communications-equipment-is", name: "Communications Equipment", aliases: ["CommsGear", "Comm. Equipment"], tons: "chosen-tons", slots: "ceil-amount", availability: [{ from: 1950 }], amount: { unit: "tons", min: 1, max: 15, step: 1 }, units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship"], by: { vehicle: { slots: 1 }, aero: { slots: 0 }, smallcraft: { slots: 0 }, dropship: { slots: 0 } } },
       { id: "cargo-standard-is", name: "Cargo, Standard", aliases: ["Cargo", "Cargo Bay"], tons: "chosen-tons", slots: "ceil-amount", availability: [{ from: 1950 }], amount: { unit: "tons", min: 0.5, step: 0.5 }, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
@@ -602,7 +628,8 @@ export const OTHER: EquipmentGroup[] = [
     defaults: { kind: "other", techBase: "clan", cite: { book: "TechManual", page: 344 }, checked: "page", yearsInferred: true },
     items: [
       { id: "searchlight-clan", name: "Searchlight", aliases: ["Searchlight (Mounted)", "Searchlight, Mounted", "Mounted Searchlight"], tons: 0.5, slots: 1, heat: 0, range: [0, 0, 0, 170], availability: [{ from: 1950 }], units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship"], by: { aero: { slots: 0 }, smallcraft: { slots: 0 }, dropship: { slots: 0 } } },
-      { id: "ejection-seat-clan", name: "Ejection Seat", tons: 0.5, slots: 1, availability: [{ from: 2445 }], locations: ["HD"], units: ["industrialmech", "vehicle"], by: { vehicle: { tons: 0.1, slots: 0, note: "Support vehicle" } } },
+      { id: "searchlight-handheld-clan", name: "Searchlight (Handheld)", aliases: ["Searchlight, Handheld"], tons: 0.005, slots: 0, heat: 0, range: [0, 0, 0, 9], availability: [{ from: 1950 }], cite: { book: "TechManual", page: 237 }, units: ["mech", "industrialmech", "protomech", "vehicle", "aero", "smallcraft", "dropship"], by: { vehicle: { slots: 0 } } },
+      { id: "ejection-seat-clan", name: "Ejection Seat", aliases: ["Ejection Seat (Industrial Mech)"], tons: 0.5, slots: 1, availability: [{ from: 2445 }], locations: ["HD"], units: ["industrialmech", "vehicle"], by: { vehicle: { tons: 0.1, slots: 0, note: "Support vehicle" } } },
       { id: "extended-fuel-tank-clan", name: "Extended Fuel Tank", aliases: ["Fuel Tank", "Extended Fuel Tanks"], tons: "fuel-tank-tons", slots: "fuel-tank-slots", availability: [{ from: 2300 }], locations: ["CT", "LT", "RT"], units: ["industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
       { id: "communications-equipment-clan", name: "Communications Equipment", aliases: ["CommsGear", "Comm. Equipment"], tons: "chosen-tons", slots: "ceil-amount", availability: [{ from: 1950 }], amount: { unit: "tons", min: 1, max: 15, step: 1 }, units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship"], by: { vehicle: { slots: 1 }, aero: { slots: 0 }, smallcraft: { slots: 0 }, dropship: { slots: 0 } } },
       { id: "cargo-standard-clan", name: "Cargo, Standard", aliases: ["Cargo", "Cargo Bay"], tons: "chosen-tons", slots: "ceil-amount", availability: [{ from: 1950 }], amount: { unit: "tons", min: 0.5, step: 0.5 }, units: ["mech", "industrialmech", "vehicle"], by: { vehicle: { slots: 1 } } },
@@ -628,7 +655,7 @@ export const OTHER: EquipmentGroup[] = [
       { id: "super-cooled-myomer-is", pod: false, podCite: { book: IO, page: 88 }, name: "Super-Cooled Myomer", aliases: ["RISC Super-Cooled Myomer"], tons: 0, slots: 1, availability: [{ from: 3132 }], rulesLevel: "experimental", perMech: 6, splitWeight: true, locations: ["LA", "RA", "LL", "RL", "LT", "RT"], locationsQuad: ["FLL", "FRL", "RLL", "RRL", "LT", "RT"] },
       { id: "risc-heat-sink-override-kit-is", name: "RISC Heat Sink Override Kit", aliases: ["Heat Sink Override Kit"], tons: 0, slots: 0, availability: [{ from: 3134 }], rulesLevel: "experimental" },
       { id: "risc-laser-pulse-module-is", name: "RISC Laser Pulse Module", aliases: ["RISC Laser Module", "Laser Pulse Module"], tons: 1, slots: 1, availability: [{ from: 3137 }], rulesLevel: "experimental", needs: "laser", units: ["mech", "industrialmech", "vehicle", "protomech", "aero", "smallcraft", "dropship", "ship", "building"], by: { vehicle: { slots: 0, note: "Support vehicle: +1* slots" }, protomech: { slots: 0 }, aero: { slots: 0 }, smallcraft: { slots: 0 }, dropship: { slots: 0 }, ship: { slots: 0 }, building: { slots: 0 } } },
-      { id: "remote-drone-command-console-is", name: "Remote Drone Command Console", aliases: ["Remote Drone"], tons: 2, slots: 1, availability: [{ from: 3140 }], prototypeYear: 3125, rulesLevel: "experimental", units: ["mech", "industrialmech", "aero"] },
+      { id: "remote-drone-command-console-is", name: "Remote Drone Command Console", aliases: ["Remote Drone"], tons: 2, slots: 1, availability: [{ from: 3140 }], prototypeYear: 3125, rulesLevel: "advanced", units: ["mech", "industrialmech", "aero"] },
     ],
   },
   {
@@ -705,7 +732,7 @@ export const OTHER: EquipmentGroup[] = [
     // Inner Sphere battle armor weapons and equipment (TechManual, Inner Sphere Battle Armor Equipment Table printed pp. 346-347: weight in
     // kilograms written as tons, space slots, damage, range; dates and cost from the Additional Battle Armor tables printed pp. 296-297; all read
     // against the page images). Years are the Inner Sphere's; the Clan column belongs to the Clan rows. Missile launchers are one row per tube
-    // count, priced per tube; the bracketed [slot] and [weight] figures of one-shot launchers are not kept. Damage that the table marks ** (a
+    // count, priced per tube; the bracketed [slot] and [weight] figures of one-shot launchers are rows of their own below. Damage that the table marks ** (a
     // special weapon rule) is the number printed. Rows are named with "(Battle Armor)" where a 'Mech item has the same name. Not added: ammunition
     // per shot, modular mounts, mission equipment, parafoil, partial wing, power pack, remote sensor dispenser, searchlight, shotgun microphone, space
     // operations adaptation, squad support weapon mount and light TAG (variable or on pp. 298), and the detachable missile pack (a modifier).
@@ -898,6 +925,43 @@ export const OTHER: EquipmentGroup[] = [
       { id: "ba-drop-chute-stealth-clan", techBase: "clan", name: "Drop Chute, Stealth (Battle Armor)", kind: "other", tons: 0.225, slots: 0, availability: [{ from: 2880 }], rulesLevel: "advanced", playCite: { book: TO, page: 224 }, levelCite: { book: TO, page: 161 } },
       { id: "ba-drop-chute-reusable-is", techBase: "inner-sphere", name: "Drop Chute, Reusable (Battle Armor)", kind: "other", tons: 0.05, slots: 1, availability: [{ from: 3053 }], rulesLevel: "advanced", playCite: { book: TO, page: 224 }, levelCite: { book: TO, page: 161 } },
       { id: "ba-drop-chute-reusable-clan", techBase: "clan", name: "Drop Chute, Reusable (Battle Armor)", kind: "other", tons: 0.05, slots: 1, availability: [{ from: 2876 }], rulesLevel: "advanced", playCite: { book: TO, page: 224 }, levelCite: { book: TO, page: 161 } },
+    ],
+  },
+  {
+    // Battle armor one-shot launchers: the bracketed weight and slot figures of the two battle armor equipment tables (TechManual printed pp. 347-348),
+    // read against the page images; the dates and combat figures are the launcher's, and the price half of it (p. 297, "One-Shot"). Only the sizes that
+    // are in use are rows; the tables also print bracketed figures for the other LRM and SRM sizes and for the MRMs.
+    defaults: { kind: "weapon", checked: "page", units: ["battlearmor"] },
+    items: [
+      { id: "ba-srm-1-os-is", techBase: "inner-sphere", name: "SRM 1 (OS) (Battle Armor)", tons: 0.05, slots: 2, availability: [{ from: 3050 }], kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-1-is" }, cite: { book: "TechManual", page: 347 } },
+      { id: "ba-srm-2-os-is", techBase: "inner-sphere", name: "SRM 2 (OS) (Battle Armor)", tons: 0.075, slots: 2, availability: [{ from: 3050 }], kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-2-is" }, cite: { book: "TechManual", page: 347 } },
+      { id: "ba-srm-3-os-is", techBase: "inner-sphere", name: "SRM 3 (OS) (Battle Armor)", tons: 0.125, slots: 2, availability: [{ from: 3050 }], kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-3-is" }, cite: { book: "TechManual", page: 347 } },
+      { id: "ba-srm-4-os-is", techBase: "inner-sphere", name: "SRM 4 (OS) (Battle Armor)", tons: 0.15, slots: 3, availability: [{ from: 3050 }], kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-4-is" }, cite: { book: "TechManual", page: 347 } },
+      { id: "ba-srm-5-os-is", techBase: "inner-sphere", name: "SRM 5 (OS) (Battle Armor)", tons: 0.175, slots: 3, availability: [{ from: 3050 }], kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-5-is" }, cite: { book: "TechManual", page: 347 } },
+      { id: "ba-srm-6-os-is", techBase: "inner-sphere", name: "SRM 6 (OS) (Battle Armor)", tons: 0.2, slots: 4, availability: [{ from: 3050 }], kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-6-is" }, cite: { book: "TechManual", page: 347 } },
+      { id: "ba-lrm-2-os-is", techBase: "inner-sphere", name: "LRM 2 (OS) (Battle Armor)", tons: 0.08, slots: 3, availability: [{ from: 3057 }], prototypeYear: 3055, kind: "weapon", damage: "1/Msl", range: [6, 7, 14, 21], oneShot: { of: "ba-lrm-2-is" }, cite: { book: "TechManual", page: 347 } },
+      { id: "ba-srm-1-os-clan", techBase: "clan", name: "SRM 1 (OS) (Battle Armor)", tons: 0.02, slots: 2, availability: [{ from: 2868 }], prototypeYear: 2865, kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-1-clan" }, cite: { book: "TechManual", page: 348 } },
+      { id: "ba-srm-2-os-clan", techBase: "clan", name: "SRM 2 (OS) (Battle Armor)", tons: 0.04, slots: 2, availability: [{ from: 2868 }], prototypeYear: 2865, kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-2-clan" }, cite: { book: "TechManual", page: 348 } },
+      { id: "ba-srm-3-os-clan", techBase: "clan", name: "SRM 3 (OS) (Battle Armor)", tons: 0.06, slots: 2, availability: [{ from: 2868 }], prototypeYear: 2865, kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-3-clan" }, cite: { book: "TechManual", page: 348 } },
+      { id: "ba-srm-5-os-clan", techBase: "clan", name: "SRM 5 (OS) (Battle Armor)", tons: 0.1, slots: 3, availability: [{ from: 2868 }], prototypeYear: 2865, kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-5-clan" }, cite: { book: "TechManual", page: 348 } },
+      { id: "ba-lrm-2-os-clan", techBase: "clan", name: "LRM 2 (OS) (Battle Armor)", tons: 0.05, slots: 2, availability: [{ from: 3060 }], prototypeYear: 3058, kind: "weapon", damage: "1/Msl", range: [0, 7, 14, 21], oneShot: { of: "ba-lrm-2-clan" }, cite: { book: "TechManual", page: 348 } },
+      { id: "ba-lrm-5-os-clan", techBase: "clan", name: "LRM 5 (OS) (Battle Armor)", tons: 0.125, slots: 4, availability: [{ from: 3060 }], prototypeYear: 3058, kind: "weapon", damage: "1/Msl", range: [0, 7, 14, 21], oneShot: { of: "ba-lrm-5-clan" }, cite: { book: "TechManual", page: 348 } },
+      { id: "ba-advanced-srm-2-os-clan", techBase: "clan", name: "Advanced SRM 2 (OS) (Battle Armor)", tons: 0.07, slots: 3, availability: [{ from: 3056 }], prototypeYear: 3052, kind: "weapon", damage: "2/Msl", range: [0, 4, 8, 12], oneShot: { of: "ba-advanced-srm-2-clan" }, cite: { book: "TechManual", page: 348 } },
+      { id: "ba-advanced-srm-4-os-clan", techBase: "clan", name: "Advanced SRM 4 (OS) (Battle Armor)", tons: 0.135, slots: 4, availability: [{ from: 3056 }], prototypeYear: 3052, kind: "weapon", damage: "2/Msl", range: [0, 4, 8, 12], oneShot: { of: "ba-advanced-srm-4-clan" }, cite: { book: "TechManual", page: 348 } },
+    ],
+  },
+  {
+    // Anti-personnel weapon mount (TechManual printed p. 262: 5 kg, one slot; tables pp. 347-348; price and years p. 297) and mission equipment storage
+    // (p. 262: one slot, any weight, one to a suit; price 0 and "PS" years p. 297, 1950 here, inferred for the Clans). Mission equipment weighs what the
+    // mount's `size` says in kilograms, so `tons` is 0. The advanced point defense system's battle armor version (Interstellar Operations: Alternate Eras
+    // printed pp. 85-86 rules: 350 kg, two slots, extra magazines of six shots at 15 kg; p. 215 price and tech base; p. 56 prototype 3132, production 3134).
+    defaults: { kind: "other", checked: "page", units: ["battlearmor"], cite: { book: "TechManual", page: 262 } },
+    items: [
+      { id: "ba-ap-mount-is", techBase: "inner-sphere", name: "Anti-Personnel Weapon Mount (Battle Armor)", tons: 0.005, slots: 1, availability: [{ from: 3050 }] },
+      { id: "ba-ap-mount-clan", techBase: "clan", name: "Anti-Personnel Weapon Mount (Battle Armor)", tons: 0.005, slots: 1, availability: [{ from: 2868 }] },
+      { id: "ba-mission-equipment-is", techBase: "inner-sphere", name: "Mission Equipment (Battle Armor)", tons: 0, slots: 1, availability: [{ from: 1950 }] },
+      { id: "ba-mission-equipment-clan", techBase: "clan", name: "Mission Equipment (Battle Armor)", tons: 0, slots: 1, availability: [{ from: 1950 }], yearsInferred: true },
+      { id: "ba-apds-is", techBase: "inner-sphere", name: "Advanced Point Defense System (Battle Armor)", kind: "weapon", tons: 0.35, slots: 2, type: "PD", damage: "0", range: [0, 0, 0, 3], availability: [{ from: 3134 }], prototypeYear: 3132, rulesLevel: "advanced", cite: { book: IO, page: 215 }, playCite: { book: IO, page: 85 } },
     ],
   },
   // Conventional infantry weapons (TechManual, Conventional Infantry Weapons Table printed pp. 349-352, read against the page images;
@@ -1324,6 +1388,109 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
+    // Combat vehicle chassis modifications (TO:AUE printed p. 219 construction data, p. 218 play table, rules pp. 114-115): no slot ("0*"), type PE, B/B-B-B,
+    // 2470 for both tech bases, Advanced. The flotation hull weighs nothing and multiplies the vehicle's final cost by 1.25 (data/vehicle.ts VEHICLE_CHASSIS_COST);
+    // limited amphibious weighs the vehicle's tonnage over 25 and fully amphibious over 10, each up to the half ton, at 10,000 a ton. Which motive types may
+    // carry each is the vehicle check's (rules/vehicle/checks.ts).
+    defaults: { kind: "other", cite: { book: TO, page: 219 }, playCite: { book: TO, page: 218 }, checked: "page", slots: 0, type: "PE", availability: [{ from: 2470 }], rulesLevel: "advanced", units: ["vehicle"] },
+    items: [
+      { id: "flotation-hull-is", name: "Flotation Hull", techBase: "inner-sphere", tons: 0 },
+      { id: "flotation-hull-clan", name: "Flotation Hull", techBase: "clan", tons: 0 },
+      { id: "limited-amphibious-is", name: "Limited Amphibious", techBase: "inner-sphere", tons: "limited-amphibious-tons" },
+      { id: "limited-amphibious-clan", name: "Limited Amphibious", techBase: "clan", tons: "limited-amphibious-tons" },
+      { id: "fully-amphibious-is", name: "Fully Amphibious", techBase: "inner-sphere", tons: "tenth-tons" },
+      { id: "fully-amphibious-clan", name: "Fully Amphibious", techBase: "clan", tons: "tenth-tons" },
+    ],
+  },
+  {
+    // The drone carrier control system (TO:AUE printed p. 219 construction data, p. 218 play table, rules pp. 116-117): 2 tons and half a ton for each drone it
+    // controls, one slot on a combat or support vehicle and none on the larger craft, C/E-F-F, "ES" for both tech bases (written as 2200), Advanced, 10,000 a ton.
+    defaults: { kind: "other", cite: { book: TO, page: 219 }, playCite: { book: TO, page: 117 }, checked: "page", tons: "drone-carrier-tons", slots: 1, type: "E", availability: [{ from: 2200 }], yearsInferred: true, rulesLevel: "advanced", amount: { unit: "drones", min: 1, step: 1 }, units: ["vehicle", "smallcraft", "dropship", "ship", "building"], by: { smallcraft: { slots: 0 }, dropship: { slots: 0 }, ship: { slots: 0 }, building: { slots: 0 } } },
+    items: [
+      { id: "drone-carrier-control-system-is", name: "Drone Carrier Control System", techBase: "inner-sphere" },
+      { id: "drone-carrier-control-system-clan", name: "Drone Carrier Control System", techBase: "clan" },
+    ],
+  },
+  {
+    // The combat vehicle escape pod (TO:AUE printed p. 219 construction data, p. 218 play table, rules pp. 120-121): Inner Sphere, D/X-X-E, 4 tons, one slot,
+    // 10,000 C-bills, one-shot, at most one and in the rear (p. 120), Experimental. The table prints a prototype year only (3038P); production is 3079 by
+    // Interstellar Operations: Alternate Eras' Universal Technology Advancement Table (printed p. 34).
+    defaults: { kind: "other", cite: { book: TO, page: 219 }, playCite: { book: TO, page: 121 }, checked: "page", rulesLevel: "experimental", units: ["vehicle"] },
+    items: [
+      { id: "combat-vehicle-escape-pod-is", name: "Combat Vehicle Escape Pod", aliases: ["CVEP"], techBase: "inner-sphere", tons: 4, slots: 1, type: "PE, OS", availability: [{ from: 3079 }], prototypeYear: 3038 },
+    ],
+  },
+  {
+    // The trailer hitch (TechManual p. 98): a tracked or wheeled combat vehicle built as a tractor or a trailer has a hitch in its front, its rear or both, at no
+    // weight and one slot each. The book prints no price and no date: the vehicles' own date is taken (1950, as the turret's).
+    defaults: { kind: "other", cite: { book: "TechManual", page: 98 }, checked: "page", tons: 0, slots: 1, availability: [{ from: 1950 }], yearsInferred: true, units: ["vehicle"] },
+    items: [
+      { id: "trailer-hitch-is", name: "Trailer Hitch", aliases: ["Hitch"], techBase: "inner-sphere" },
+      { id: "trailer-hitch-clan", name: "Trailer Hitch", aliases: ["Hitch"], techBase: "clan" },
+    ],
+  },
+  {
+    // The smart robotic control system (IO:AE printed p. 215 construction data; rules pp. 134-135, read against the page images): Advanced, C/E-X-F, no slot,
+    // 5,000 + 10,000 x its weight; it weighs 5 percent of a 'Mech's, combat vehicle's or fighter's tonnage, up to the half ton, and nothing under 10 tons
+    // (the Smart Robotic Control Systems Table, p. 135). Dates: the table's Latest Intro Date, 3067 (Inner Sphere) and "ES" (Clan, written as 2200). The
+    // Its game rules (robotic units, pp. 128-153) are not played here.
+    defaults: { kind: "other", cite: { book: IO, page: 215 }, playCite: { book: IO, page: 134 }, checked: "page", tons: "srcs-tons", slots: 0, rulesLevel: "advanced", units: ["mech", "industrialmech", "vehicle", "aero", "smallcraft", "dropship", "ship"] },
+    items: [
+      { id: "smart-robotic-control-system-is", name: "Smart Robotic Control System", aliases: ["SRCS"], techBase: "inner-sphere", availability: [{ from: 3067 }] },
+      { id: "smart-robotic-control-system-clan", name: "Smart Robotic Control System", aliases: ["SRCS"], techBase: "clan", availability: [{ from: 2200 }], yearsInferred: true },
+    ],
+  },
+  {
+    // The improved smart robotic control systems (IO:AE rules pp. 134-136, tables p. 135, construction data p. 215, dates p. 34; read against the page images): the plain
+    // system with 2 percent more, and the shielded aerospace one with 1 percent more. Shielded dates: the Terran Hegemony's 2755 to its loss (2780; Clans about 2850), and
+    // the Word of Blake's recovery of 3077 (the construction table's latest introduction date is 3089).
+    defaults: { kind: "other", cite: { book: IO, page: 215 }, playCite: { book: IO, page: 135 }, checked: "page", slots: 0 },
+    items: [
+      { id: "improved-smart-robotic-control-system-is", name: "Improved Smart Robotic Control System", aliases: ["Improved SRCS"], techBase: "inner-sphere", availability: [{ from: 3067 }], tons: "improved-srcs-tons", rulesLevel: "advanced", units: ["mech", "vehicle", "aero", "smallcraft", "dropship", "ship"] },
+      { id: "improved-smart-robotic-control-system-clan", name: "Improved Smart Robotic Control System", aliases: ["Improved SRCS"], techBase: "clan", availability: [{ from: 2200 }], yearsInferred: true, tons: "improved-srcs-tons", rulesLevel: "advanced", units: ["mech", "vehicle", "aero", "smallcraft", "dropship", "ship"] },
+      { id: "improved-shielded-aerospace-srcs-is", name: "Improved Shielded Aerospace SRCS", aliases: ["Improved Shielded SRCS"], techBase: "inner-sphere", availability: [{ from: 2755, to: 2780 }, { from: 3077 }], tons: "improved-shielded-srcs-tons", rulesLevel: "experimental", units: ["aero", "smallcraft", "ship"] },
+      { id: "improved-shielded-aerospace-srcs-clan", name: "Improved Shielded Aerospace SRCS", aliases: ["Improved Shielded SRCS"], techBase: "clan", availability: [{ from: 2755, to: 2850 }], tons: "improved-shielded-srcs-tons", rulesLevel: "experimental", units: ["aero", "smallcraft", "ship"] },
+    ],
+  },
+  {
+    // The drone control systems and the self-destruct system of the Space Defense System (IO:AE rules pp. 136-139 and 141-142, construction data p. 215, dates p. 34; read
+    // against the page images): Inner Sphere, Experimental, for small craft, DropShips, WarShips and space stations. Their crew quarters are entered as quarters.
+    defaults: { kind: "other", techBase: "inner-sphere", cite: { book: IO, page: 215 }, checked: "page", slots: 0, rulesLevel: "experimental", units: ["smallcraft", "dropship", "ship"] },
+    items: [
+      { id: "sds-drone-control-system-is", name: "SDS (Caspar) Drone Control System", aliases: ["Caspar Drone Control System"], availability: [{ from: 2695, to: 2780 }], tons: "sds-control-tons", playCite: { book: IO, page: 136 } },
+      { id: "improved-sds-drone-control-system-is", name: "Improved SDS (Caspar) Drone Control System", aliases: ["Improved Caspar Drone Control System"], availability: [{ from: 2695, to: 2780 }], tons: "improved-sds-control-tons", playCite: { book: IO, page: 137 } },
+      { id: "caspar-ii-control-system-is", name: "Caspar II Advanced Smart Robotic Control System", aliases: ["Caspar II"], availability: [{ from: 3064, to: 3078 }, { from: 3082 }], tons: "caspar-ii-tons", playCite: { book: IO, page: 138 } },
+      { id: "improved-caspar-ii-control-system-is", name: "Improved Caspar II Advanced Smart Robotic Control System", aliases: ["Improved Caspar II"], availability: [{ from: 3064, to: 3078 }, { from: 3082 }], tons: "improved-caspar-ii-tons", playCite: { book: IO, page: 139 } },
+      { id: "sds-self-destruct-system-is", name: "SDS Self-Destruct System", aliases: ["SDS Self-Destruct"], availability: [{ from: 2695, to: 2780 }], tons: "sds-self-destruct-tons", playCite: { book: IO, page: 141 } },
+    ],
+  },
+  {
+    // Support vehicle chassis modifications and fire control as MegaMek's combat vehicle files list them (owner ruling, 2026-12-07: keep them on the vehicle and let
+    // the check report them). Under the book they are a support vehicle's (TechManual p. 122, Chassis Modifications Table; fire control p. 217), where they change
+    // the chassis weight and cost rather than weigh anything of their own; a combat vehicle has no rule for them, so here they weigh nothing, have no slot and no
+    // price, and the vehicle check reports them. Dates: the support vehicles' own (1950, inferred, as the turret's).
+    defaults: { kind: "other", cite: { book: "TechManual", page: 122 }, checked: "page", tons: 0, slots: 0, availability: [{ from: 1950 }], yearsInferred: true, units: ["vehicle"] },
+    items: [
+      { id: "off-road-chassis-is", name: "Off-Road Chassis Modification", aliases: ["Off-Road"], techBase: "inner-sphere" },
+      { id: "off-road-chassis-clan", name: "Off-Road Chassis Modification", aliases: ["Off-Road"], techBase: "clan" },
+      { id: "armored-chassis-is", name: "Armored Chassis Modification", aliases: ["Armored Chassis"], techBase: "inner-sphere" },
+      { id: "armored-chassis-clan", name: "Armored Chassis Modification", aliases: ["Armored Chassis"], techBase: "clan" },
+      { id: "advanced-fire-control-is", name: "Advanced Fire Control", techBase: "inner-sphere", cite: { book: "TechManual", page: 217 } },
+      { id: "advanced-fire-control-clan", name: "Advanced Fire Control", techBase: "clan", cite: { book: "TechManual", page: 217 } },
+    ],
+  },
+  {
+    // Vehicular jump jets (TO:AUE rules pp. 160-161, construction data p. 223, read against the page images): Experimental, combat and support vehicles, either tech base
+    // (E/E-X-F). Each jet weighs what a 'Mech's jump jet of the vehicle's weight does (TechManual p. 51, formula `vehicle-jump-tons`) and all of them take one slot, in the
+    // body (p. 160); a jet is a Jump MP. Introduced 2650; extinct in the Inner Sphere 2840, kept by the Clans (p. 161). Price 200 x tons x Jump MP squared (p. 223 note, data/cost.ts).
+    // Hover, wheeled, tracked and WiGE vehicles only, no more jets than Cruise MP, no heat sinks for them, no sponsons with them (p. 160): the vehicle check's. MegaMek writes a line a jet.
+    defaults: { kind: "other", cite: { book: TO, page: 160 }, checked: "page", tons: "vehicle-jump-tons", slots: 1, amount: { unit: "jets", min: 1, step: 1 }, rulesLevel: "experimental", units: ["vehicle"] },
+    items: [
+      { id: "vehicular-jump-jets-is", name: "Vehicular Jump Jets", aliases: ["VehicleJumpJet", "Vehicle Jump Jet", "Vehicular Jump Jet"], techBase: "inner-sphere", availability: [{ from: 2650, to: 2840 }] },
+      { id: "vehicular-jump-jets-clan", name: "Vehicular Jump Jets", aliases: ["VehicleJumpJet", "Vehicle Jump Jet", "Vehicular Jump Jet"], techBase: "clan", availability: [{ from: 2650 }] },
+    ],
+  },
+  {
     // Reusable vehicular drop chutes (TO:AUE printed p. 223 construction data, p. 222 play table, rules pp. 160-161, read against the page images; book panel
     // ruling). A chute that is not reusable adds no tonnage and no slot to the unit (p. 160: it rides as strapped-on cargo), so it has no row. A reusable one is mounted
     // equipment: the chosen chute's own weight (2, 2 or 2.2 tons) plus half a ton, up to the half ton, so 2.5, 2.5 and 3 tons, and twice its price (2,000, 6,000 and
@@ -1382,6 +1549,51 @@ export const OTHER: EquipmentGroup[] = [
             : [row("bay-battle-armor-4", "Transport Bay, Battle Armor (4 Troopers)", 8, 3050), row("bay-battle-armor-6", "Transport Bay, Battle Armor (6 Troopers)", 12, 3050)]),
         ];
       }),
+    ],
+  },
+  // Vehicle fittings (Industrial Equipment table, TechManual printed p. 344; cost, availability and dates pp. 292-293; entries pp. 216-217, 245 and 247; all read
+  // against the page images). The books print one date for both tech bases, so the Clan rows are marked inferred. The limits are rules/vehicle-fittings.ts.
+  // The external stores hardpoint (Support Vehicle column only; fixed-wing ones, p. 217) and the vehicle manipulator (CV and SV columns; the table's "ES"
+  // date is taken, though p. 245 says circa 2000). The refueling drogue and the standard fluid suction system need liquid or refrigerated cargo (p. 247); the
+  // suction system's 'Mech column prints a slot but p. 247 bars BattleMechs, so it is an IndustrialMech's.
+  ...(["inner-sphere", "clan"] as const).map((techBase): EquipmentGroup => {
+    const suffix = techBase === "clan" ? "clan" : "is";
+    const inferred = techBase === "clan" ? { yearsInferred: true as const } : {};
+    return {
+      defaults: { kind: "other", techBase, cite: { book: "TechManual", page: 344 }, checked: "page", slots: 1, ...inferred },
+      items: [
+        { id: `external-stores-hardpoint-${suffix}`, name: "External Stores Hardpoint", aliases: ["Bomb Hardpoint"], tons: 0.2, availability: [{ from: 1950 }], units: ["vehicle"] },
+        { id: `manipulator-${suffix}`, name: "Manipulator (Vehicle)", tons: 0.01, availability: [{ from: 2200 }], units: ["vehicle"] },
+        { id: `refueling-drogue-${suffix}`, name: "Refueling Drogue", tons: 1, availability: [{ from: 1950 }], needs: "liquid-cargo", units: ["vehicle", "aero", "smallcraft"] },
+        { id: `fluid-suction-system-${suffix}`, name: "Fluid Suction System", tons: 1, availability: [{ from: 1950 }], needs: "liquid-cargo", units: ["industrialmech", "vehicle", "aero", "smallcraft"] },
+        // Refrigerated and livestock cargo (p. 239): Support and combat vehicle bays chosen by weight; what they hold is the factor in rules/megamek/blocks.ts.
+        { id: `cargo-refrigerated-${suffix}`, name: "Cargo, Refrigerated", aliases: ["Refrigerated Cargo"], tons: "chosen-tons", availability: [{ from: 1950 }], amount: { unit: "tons", min: 0.5, step: 0.5 }, units: ["vehicle"], cite: { book: "TechManual", page: 239 } },
+        { id: `cargo-livestock-${suffix}`, name: "Cargo, Livestock", aliases: ["Livestock Cargo"], tons: "chosen-tons", availability: [{ from: 1950 }], amount: { unit: "tons", min: 0.5, step: 0.5 }, units: ["vehicle"], cite: { book: "TechManual", page: 239 } },
+      ],
+    };
+  }),
+  // The infantry TAG (A Time of War p. 275: 20 kg, 40,000, the man-portable light TAG; TO:AUE p. 153: ranges 3/6/9; dates IO:AE p. 51-52). MegaMek's Support
+  // Vehicle files mount it. It fits Support Vehicles (as a light weapon, TM p. 136) and conventional infantry (TAG troops, TO:AUE p. 153). No book prints it a
+  // line of the infantry weapons table (no base range, damage or Battle Value), so it is not an infantry weapon row: a platoon's TAG troops are a count of
+  // their own, and battle armor cannot hold it (an anti-personnel mount or armored glove takes only infantry-table weapons, TM pp. 170, 262, 271). No 'Mech
+  // mounts it. Extinct 2770, back 3051; the Clan row takes the first year, marked inferred.
+  {
+    defaults: { kind: "other", cite: { book: "A Time of War", page: 275 }, playCite: { book: TO, page: 153 }, checked: "page", tons: 0.02, slots: 1, range: [0, 3, 6, 9], units: ["vehicle", "infantry"] },
+    items: [
+      { id: "inf-tag-is", name: "TAG (Infantry)", techBase: "inner-sphere", availability: [{ from: 2610, to: 2770 }, { from: 3051 }], prototypeYear: 2598 },
+      { id: "inf-tag-clan", name: "TAG (Infantry)", techBase: "clan", availability: [{ from: 2610 }], yearsInferred: true },
+    ],
+  },
+  // Infantry weapons later books add (read against the page images): the Striker carbine (Handbook: House Liao p. 147; introduced 3066, p. 146), and from A
+  // Time of War Companion's construction addendum (p. 195; prices pp. 174 and 176) the Gungnir, the snub-nose support PPC and the wire-guided missile launcher.
+  // Their dates are IO:AE's (pp. 51-52). Only the carbine has a printed Battle Value.
+  {
+    defaults: { kind: "weapon", techBase: "inner-sphere", cite: { book: "A Time of War Companion", page: 195 }, checked: "page", slots: 0, units: ["infantry"] },
+    items: [
+      { id: "inf-rifle-striker-carbine-is", name: "Rifle (Striker Carbine)", aliases: ["Striker Carbine"], tons: 0.003, availability: [{ from: 3066 }], cite: { book: "Handbook: House Liao", page: 147 }, infantry: { rating: "D", size: "Small", mode: "Standard", damageType: "B", baseRange: 1, damage: 0.29, ammoKg: 0.34, shots: "60/2", crew: "1", clip: 8 } },
+      { id: "inf-gauss-rifle-gungnir-heavy-support-is", name: "Gauss Rifle (Gungnir Heavy Support)", tons: 0.06, availability: [{ from: 3080 }], prototypeYear: 3074, infantry: { rating: "E", size: "Medium", mode: "Support", damageType: "B", baseRange: 3, damage: 1.23, ammoKg: 20, shots: "10", crew: "3", clip: 50 } },
+      { id: "inf-support-ppc-snub-nose-is", name: "Support PPC (Snub-Nose)", tons: 1.6, availability: [{ from: 3082 }], prototypeYear: 3075, infantry: { rating: "E", size: "Medium", mode: "Support", damageType: "E", baseRange: 5, damage: 1.58, ammoKg: 25, shots: "150", crew: "3", clip: "cells" } },
+      ...(["inner-sphere", "clan"] as const).map((techBase) => ({ id: `inf-wire-guided-missile-launcher-${techBase === "clan" ? "clan" : "is"}`, name: "Wire-Guided Missile Launcher", techBase, tons: 0.095, availability: [{ from: 2200 }], ...(techBase === "clan" ? { yearsInferred: true as const } : {}), infantry: { rating: "C", size: "Medium" as const, mode: "Support" as const, damageType: "M" as const, baseRange: 2, damage: 1.08, ammoKg: 22, shots: "1", crew: "4", clip: 2500 } })),
     ],
   },
 ];

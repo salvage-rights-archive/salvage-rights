@@ -3,7 +3,7 @@
 // holds it, and then it stays listed and the rules check reports it. Every derived figure comes from rules/aero.ts and is left out where
 // the edition prints none.
 import { ENGINE_TYPES } from "../../data/chassis";
-import { CAPITAL_ARMOR_TYPES, CAPITAL_FIGURES, CRAFT_FIGURES, DEFAULT_AERO_EDITION, FIGHTER_FIGURES, aeroEditionName, aeroTypesFor, fighterArmorTypes, fighterPatchworkTypes, figureOf, kindFigureOf } from "../../data/aero";
+import { CAPITAL_ARMOR_TYPES, CAPITAL_FIGURES, CRAFT_FIGURES, DEFAULT_AERO_EDITION, FIGHTER_FIGURES, SMALL_AEROSPACE_COCKPIT, aeroEditionName, aeroTypesFor, fighterArmorTypes, fighterPatchworkTypes, figureOf, kindFigureOf } from "../../data/aero";
 import { ERAS, SUB_ERAS } from "../../data/editions";
 import { eraChoice, eraList, useEraRoom } from "../eraChoice";
 import { eraCaptionText } from "../eraCaption";
@@ -32,7 +32,7 @@ import {
   vessel,
 } from "../../rules/aero";
 import type { AeroRecord } from "../../rules/aero";
-import { aeroLowestLevel, fighterArmorOffered, fighterPatchworkOffered } from "../../rules/aero-checks";
+import { aeroLowestLevel, fighterArmorOffered, fighterCockpitOffered, fighterPatchworkOffered } from "../../rules/aero-checks";
 import { fighterLinkOf } from "../../rules/aero-omni";
 import type { Catalog } from "../../rules/catalog";
 import { DEFAULT_LEVEL, levelAtLeast, levelRow } from "../../rules/levels";
@@ -285,6 +285,26 @@ export function EnginePanel({ record, onEdit, fixed = false }: PartProps) {
             disabled={fixed}
             onChange={(v) => {
               onEdit((d) => void (d.engine.type = v));
+            }}
+          />
+        )}
+        {fighterCockpitOffered(record) && (
+          <SelectField
+            id="field-cockpit"
+            label="Cockpit"
+            value={record.cockpit ?? "standard"}
+            options={[
+              { value: "standard", label: "Standard" },
+              { value: SMALL_AEROSPACE_COCKPIT.id, label: SMALL_AEROSPACE_COCKPIT.name },
+              ...(record.cockpit !== undefined && record.cockpit !== "standard" && record.cockpit !== SMALL_AEROSPACE_COCKPIT.id ? [{ value: record.cockpit, label: record.cockpit }] : []),
+            ]}
+            hint={record.cockpit === SMALL_AEROSPACE_COCKPIT.id ? "+1 to Piloting rolls; Battle Value 5 percent less." : undefined}
+            disabled={fixed}
+            onChange={(v) => {
+              onEdit((d) => {
+                if (v === "standard") delete d.cockpit;
+                else d.cockpit = v;
+              });
             }}
           />
         )}

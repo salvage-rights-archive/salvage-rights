@@ -154,7 +154,8 @@ export function ammoLines(record: AeroRecord, catalog: Catalog): string[] {
   return record.mounts.filter((m) => isAmmo(m, catalog)).map((m) => {
     const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
     const tons = m.amount ?? 1;
-    const perTon = row?.shotsPerTon ?? row?.shots;
+    // Capital ammunition gives the tons of a shot instead of the shots of a ton.
+    const perTon = row?.shotsPerTon ?? row?.shots ?? (row?.tonsPerShot === undefined ? undefined : 1 / row.tonsPerShot);
     return `${m.name} (${m.arc}): ${String(tons)} t${perTon === undefined ? "" : `, ${String(Math.round(tons * perTon * 100) / 100)} shots`}`;
   });
 }

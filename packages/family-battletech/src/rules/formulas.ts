@@ -2,6 +2,7 @@
 // `slots` (a string); `resolveFormula` evaluates it. Most are one line of the SCALED table: a share of the unit's tonnage
 // (or of its engine's weight, or of a size the player chose), a rounding rule and optional extras, so a new ratio item is
 // a table entry, not a function. The few that read other mounts or a printed band are plain functions. Pure; nothing throws.
+import { CONTROL_SYSTEM_WEIGHTS, controlSystemTons } from "../data/control-systems";
 import { bodyOf, engineRatingOf, engineTons } from "./mech";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { HEAT_SINK_RULES } from "../data/chassis";
@@ -69,6 +70,7 @@ const SCALED: Record<string, Scaled> = {
   "jump-booster": { of: "tons", times: 0.05, round: "ceil-half", perAmount: true },
   // Tracks and environmental sealing (TechManual pp. 213, 249): a tenth of the unit, up to the half ton. Extended fuel tank (p. 244): a tenth of the engine.
   "tenth-tons": { of: "tons", divide: 10, round: "ceil-half" },
+  "limited-amphibious-tons": { of: "tons", divide: 25, round: "ceil-half" },
   // A QuadVee's wheels: 15 percent of the unit, rounded up to the half ton (IO:AE printed p.128).
   "wheels-tons": { of: "tons", times: 0.15, round: "ceil-half" },
   // IndustrialMech environmental sealing (TechManual printed p.70, Enviro-Sealing table): 10 percent, rounded up to the full ton.
@@ -76,6 +78,7 @@ const SCALED: Record<string, Scaled> = {
   "fuel-tank-tons": { of: "engine", divide: 10, round: "ceil-half" },
   // Booby trap (p. 108): a tenth of the 'Mech, up to the half ton.
   "booby-trap": { of: "tons", divide: 10, round: "ceil-half" },
+  "chain-drape": { of: "tons", divide: 10, round: "ceil-half" },
   // Drone operating system (TO:AUE p. 118): a tenth of the unit, up to the half ton, plus the half-ton sensor system the rules require with it, counted as part of the item.
   "drone-os-tons": { of: "tons", divide: 10, round: "ceil-half", add: 0.5 },
   // Supercharger (p. 156): a tenth of the engine's weight, up to the half ton.
@@ -105,14 +108,15 @@ export const FORMULAS: Record<string, Formula> = {
   // A fuel tank takes a slot for each ton of its weight, or part of one (TechManual p. 244).
   "fuel-tank-slots": (row, record, catalog, mount) => Math.ceil(FORMULAS["fuel-tank-tons"]?.(row, record, catalog, mount) ?? 0),
   // Turret (TechManual p. 98, Combat Vehicle construction): a tenth of the weight of everything mounted in it, up to the half ton. What is
-  // mounted in a turret is every mount whose `linkedTo` is the turret mount's id; a turret inside a turret is not counted.
+  // mounted in a turret is every mount whose `linkedTo` is the turret mount's id; a turret inside a turret is not counted, nor the armored
+  // component that armors the turret itself (it is linked to the turret too, and is weighed from the turret's slots, not held in it).
   "turret-tons": (_row, record, catalog, mount) => {
     if (!mount) return 0;
     let held = 0;
     for (const other of record.mounts) {
       if (other.linkedTo !== mount.id || other.id === mount.id) continue;
       const row = other.equipmentId === null ? undefined : catalog.byId(other.equipmentId);
-      if (row?.tons === "turret-tons") continue;
+      if (row?.tons === "turret-tons" || row?.tons === "armored-component-tons") continue;
       held += catalog.factsOf(other, record)?.tons ?? 0;
     }
     return ceilHalf(held / 10) || 0; // an empty turret is 0, not -0
@@ -148,6 +152,10 @@ export const FORMULAS: Record<string, Formula> = {
   "vehicle-jump-tons": (row, record, catalog, mount) => jumpJet(row, record, catalog, mount) * Math.max(1, mount?.amount ?? row.amount?.min ?? 1),
   // The drone carrier's sensor package (p. 71): 2 tons and half a ton for each drone it controls.
   "drone-carrier-tons": (row, _record, _catalog, mount) => 2 + 0.5 * Math.max(1, mount?.amount ?? row.amount?.min ?? 1),
+  // The smart robotic control system (IO:AE pp. 134-135): nothing on a unit under 10 tons; else a share of its tonnage by unit type (5 percent for 'Mechs,
+  // vehicles, fighters and small craft), up to the half ton.
+  // The other control systems read the same tables (data/control-systems.ts), by the unit type where the record has one.
+  ...Object.fromEntries(Object.keys(CONTROL_SYSTEM_WEIGHTS).map((name): [string, Formula] => [name, (_row, record) => controlSystemTons(name, record.tons, (record as { unitType?: string }).unitType) ?? 0])),
   // AES slots (TO:AUE p. 90): one per weight class of the 'Mech.
   "aes-slots": (_row, record) => weightClass(record.tons),
 };

@@ -64,9 +64,26 @@ function partLines(edition: string): string[] {
   for (const [kind, types] of Object.entries(PART_TABLES)) for (const [key, part] of Object.entries(types)) if (part.onlyEditions === undefined && listedAtLevelTwo(rulesetOf(edition).parts, `${kind}:${key}`)) lines.push(`${kind}:${key} ${stable({ ...partIn(part, edition), editions: undefined })}`);
   return lines;
 }
+// Rows added after the checksums were taken, each held by a test of its own: the chain drape (megamek/mtf-write.test.ts) and the current rules'
+// Artemis V-capable rounds, which were a Master Rules, Revised row alone (artemis-v-ammo.test.ts).
+const ADDED_SINCE = new Set([
+  // Battle armor: one-shot launchers, anti-personnel mount, mission equipment, advanced PDS (rules/battlearmor/equipment.test.ts).
+  "ba-srm-1-os-is", "ba-srm-2-os-is", "ba-srm-3-os-is", "ba-srm-4-os-is", "ba-srm-5-os-is", "ba-srm-6-os-is", "ba-lrm-2-os-is", "ba-srm-1-os-clan", "ba-srm-2-os-clan", "ba-srm-3-os-clan", "ba-srm-5-os-clan", "ba-lrm-2-os-clan", "ba-lrm-5-os-clan", "ba-advanced-srm-2-os-clan", "ba-advanced-srm-4-os-clan", "ba-ap-mount-is", "ba-ap-mount-clan", "ba-mission-equipment-is", "ba-mission-equipment-clan", "ba-apds-is",
+  // The hand-held searchlight (TM p. 237), held by rules/support-vehicle/blk.test.ts.
+  "searchlight-handheld-is", "searchlight-handheld-clan",
+  "chain-drape-is", "ammo-artemis-v-capable-clan",
+  "flotation-hull-is", "flotation-hull-clan", "limited-amphibious-is", "limited-amphibious-clan", "fully-amphibious-is", "fully-amphibious-clan", "drone-carrier-control-system-is", "drone-carrier-control-system-clan", "combat-vehicle-escape-pod-is", "trailer-hitch-is", "trailer-hitch-clan",
+  "smart-robotic-control-system-is", "smart-robotic-control-system-clan", "off-road-chassis-is", "off-road-chassis-clan", "armored-chassis-is", "armored-chassis-clan", "advanced-fire-control-is", "advanced-fire-control-clan", "srt-2-os-is", "srt-2-os-clan", "srt-4-os-is", "srt-4-os-clan", "srt-6-os-is", "srt-6-os-clan", "lrt-5-os-is", "lrt-5-os-clan", "lrt-10-os-is", "lrt-10-os-clan", "lrt-15-os-is", "lrt-15-os-clan", "lrt-20-os-is", "lrt-20-os-clan",
+  // Vehicle fittings, cargo kinds, the infantry TAG and later books' infantry weapons, held by rules/vehicle-fittings.test.ts.
+  "external-stores-hardpoint-is", "external-stores-hardpoint-clan", "manipulator-is", "manipulator-clan", "refueling-drogue-is", "refueling-drogue-clan", "fluid-suction-system-is", "fluid-suction-system-clan", "cargo-refrigerated-is", "cargo-refrigerated-clan", "cargo-livestock-is", "cargo-livestock-clan", "inf-tag-is", "inf-tag-clan", "inf-wire-guided-missile-launcher-is", "inf-wire-guided-missile-launcher-clan", "inf-rifle-striker-carbine-is", "inf-gauss-rifle-gungnir-heavy-support-is", "inf-support-ppc-snub-nose-is",
+  // Capital, sub-capital, mass driver and screen reloads (TO:AUE pp. 220-223, TM pp. 342-343), held by rules/aero-capital-ammo.test.ts.
+  "ammo-nac-10-is", "ammo-nac-10-clan", "ammo-nac-20-is", "ammo-nac-20-clan", "ammo-nac-25-is", "ammo-nac-25-clan", "ammo-nac-30-is", "ammo-nac-30-clan", "ammo-nac-35-is", "ammo-nac-35-clan", "ammo-nac-40-is", "ammo-nac-40-clan", "ammo-light-n-gauss-is", "ammo-light-n-gauss-clan", "ammo-medium-n-gauss-is", "ammo-medium-n-gauss-clan", "ammo-heavy-n-gauss-is", "ammo-heavy-n-gauss-clan", "ammo-light-scc-is", "ammo-light-scc-clan", "ammo-medium-scc-is", "ammo-medium-scc-clan", "ammo-heavy-scc-is", "ammo-heavy-scc-clan", "ammo-piranha-is", "ammo-piranha-clan", "ammo-stingray-is", "ammo-stingray-clan", "ammo-swordfish-is", "ammo-swordfish-clan", "ammo-manta-ray-is", "ammo-manta-ray-clan", "ammo-killer-whale-is", "ammo-killer-whale-clan", "ammo-white-shark-is", "ammo-white-shark-clan", "ammo-barracuda-is", "ammo-barracuda-clan", "ammo-ar-10-killer-whale-is", "ammo-ar-10-killer-whale-clan", "ammo-ar-10-white-shark-is", "ammo-ar-10-white-shark-clan", "ammo-ar-10-barracuda-is", "ammo-ar-10-barracuda-clan", "ammo-light-mass-driver-is", "ammo-medium-mass-driver-is", "ammo-heavy-mass-driver-is", "ammo-kraken-t-is", "ammo-killer-whale-t-is", "ammo-white-shark-t-is", "ammo-barracuda-t-is", "ammo-screen-launcher-is",
+  // Robotic and drone control systems (IO:AE pp. 134-142), held by rules/aero-control-systems.test.ts.
+  "improved-smart-robotic-control-system-is", "improved-smart-robotic-control-system-clan", "improved-shielded-aerospace-srcs-is", "improved-shielded-aerospace-srcs-clan", "sds-drone-control-system-is", "improved-sds-drone-control-system-is", "caspar-ii-control-system-is", "improved-caspar-ii-control-system-is", "sds-self-destruct-system-is",
+]);
 function rowLines(edition: string): string[] {
   const lines: string[] = [];
-  for (const row of catalog.all().filter((r) => r.onlyEditions === undefined && listedAtLevelTwo(rulesetOf(edition).equipment, r.id))) {
+  for (const row of catalog.all().filter((r) => !ADDED_SINCE.has(r.id) && r.onlyEditions === undefined && listedAtLevelTwo(rulesetOf(edition).equipment, r.id))) {
     const seen = { ...(catalog.rowFor(row.id, edition) ?? row) } as Record<string, unknown>;
     for (const field of LISTING_FIELDS) delete seen[field];
     lines.push(`${row.id} ${stable(seen)} ${stable(priceOf(row, edition)?.price ?? null)}`);
@@ -167,12 +184,16 @@ function samples(edition: string, level: "standard" | undefined): Record<string,
 // Per edition: [count, checksum] of the part lines, the row lines, and the sample lines (every unit's findings, cost and Battle Value).
 type Golden = Record<string, { parts: [number, string]; rows: [number, string]; units: [number, string] }>;
 const GOLDEN: Golden = {
-  "total-warfare": { parts: [75, "54005272940d9df2"], rows: [1603, "69b717b6f13d79d8"], units: [73, "c731d92fc77fa095"] },
-  "bcr-tm": { parts: [75, "54005272940d9df2"], rows: [1603, "229fc4a3fdacee3c"], units: [73, "c731d92fc77fa095"] },
+  "total-warfare": { parts: [82, "3ae01a5d6df1b95a"], rows: [1606, "b830c4ecc1c9ae5a"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1606, "fcabb5688dbf85bc"], units: [73, "c731d92fc77fa095"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.
-  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "8aaae74faff6d129"], units: [88, "e91849d9325a4347"] },
+  // Parts and rows retaken on 2026-12-07 against the HEAD worktree's lines (GOLDEN_DUMP, diffed): the large engines and the vehicle facts of the fission and fuel cell engines (TO:AUE pp. 119-120), the vehicular
+  // Parts retaken again the same day (lines diffed): the large engines and the laser heat sinks gained the page that prints their level, and nothing else moved.
+  // jump jets (p. 160), the rows a combat vehicle may now mount with their one item slot (none for the Artemis IV; TechManual pp. 98, 342-343, TO:AUE p. 217, IO:AE p. 215), and the ammunition rows that take
+  // their weapon's units (`withAmmoUnits`). Every sample unit's line is as it was. Later the same day the Core Rulebook rows again: the Beagle probe at 2 slots (owner ruling, as Mordel).
+  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "04902b34696b69e0"], units: [88, "e91849d9325a4347"] },
 };
 
 describe("the part overlays, row figures and sample units of the current editions and of Master Rules, Revised at Level Two", () => {

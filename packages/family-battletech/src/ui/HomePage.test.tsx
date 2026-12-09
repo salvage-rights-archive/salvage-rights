@@ -5,12 +5,12 @@ import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { openStore } from "@salvage-rights/shared";
-import { bipedRecord, gladiator } from "../rules/fixtures";
+import { bipedRecord, gladiator, mount } from "../rules/fixtures";
 import { splitRecord } from "../rules/omni";
 import HomePage from "./HomePage";
 import { AERO_HOME } from "./aero/routes";
 import { openAeroStorage } from "./aero/storage";
-import { openFamilyStorage, toMechFile } from "./storage";
+import { openFamilyStorage, toLibraryFile, toMechFile, toOmniFile } from "./storage";
 
 const control = vi.hoisted(() => ({ persistent: true, failSave: false, failCatalog: false, opening: null as Promise<void> | null }));
 
@@ -320,7 +320,8 @@ describe("Classic BattleTech home", () => {
     const select = await screen.findByLabelText<HTMLSelectElement>("Edition");
     await user.selectOptions(select, "fourth-edition");
     await user.click(await screen.findByRole("button", { name: "Add COM-2D Commando" }, { timeout: 5000 }));
-    expect((await screen.findByRole("status")).textContent).toBe("Added Commando to your 'Mechs.");
+    const status = await screen.findByRole("status");
+    await waitFor(() => expect(status.textContent).toBe("Added Commando to your 'Mechs."));
     const mine = screen.getByRole("region", { name: "Your 'Mechs" });
     const row = (await within(mine).findByText("Commando COM-2D")).closest("li");
     expect(row?.textContent).toMatch(/25 tons/);
@@ -467,6 +468,47 @@ describe("Classic BattleTech home", () => {
     expect(screen.getByRole("alert").textContent).toBe("");
     const ids = (await storage.list()).map((e) => e.id);
     expect(new Set(ids).size).toBe(2);
+  });
+
+  describe("says what Master Rules (1998) lacks of what a file brings in, as the Mordel import does (plan 1998, task 13)", () => {
+    /** A 1998 'Mech carrying a Rotary AC/5, which no list of that edition holds. */
+    const rotary = (id: string, model: string) => {
+      const record = saved(id, model, { editionId: "master-rules-1998", year: null });
+      return { ...record, mounts: [...record.mounts, mount(`${id}-rac`, "rotary-ac-5-is", "RT", null)] };
+    };
+    const upload = async (value: unknown) => {
+      const user = userEvent.setup();
+      renderHome();
+      const input = await screen.findByLabelText<HTMLInputElement>("Import a file");
+      await waitFor(() => {
+        expect(input.disabled).toBe(false);
+      }, { timeout: 10_000 });
+      await user.upload(input, new File([JSON.stringify(value)], "x.json", { type: "application/json" }));
+    };
+    const LACK = "Not in Master Rules (1998): Rotary AC/5.";
+
+    it("a 'Mech file", async () => {
+      await upload(toMechFile(rotary("r", "RAC-1")));
+      await waitFor(() => {
+        expect(screen.getByRole("status").textContent).toBe(`'Mech imported. ${LACK}`);
+      });
+    });
+
+    it("an OmniMech file, each lack once", async () => {
+      await upload(toOmniFile(splitRecord(rotary("o", "RAC-O"), [], () => "prime")));
+      await waitFor(() => {
+        expect(screen.getByRole("status").textContent).toBe(`OmniMech imported. ${LACK}`);
+      });
+    });
+
+    it("a library file, naming each design that lacks something and leaving out the ones that lack nothing", async () => {
+      const plain = saved("p", "TW-1");
+      await upload(toLibraryFile([{ id: "r", kind: "mech", game: "classic", record: rotary("r", "RAC-1") }, { id: "p", kind: "mech", game: "classic", record: plain }]));
+      await waitFor(() => {
+        expect(screen.getByRole("status").textContent).toMatch(/^2 designs imported\. .*RAC-1: Not in Master Rules \(1998\): Rotary AC\/5\.$/);
+      });
+      expect(screen.getByRole("status").textContent).not.toMatch(/TW-1:/);
+    });
   });
 
   it("imports a 'Mech file saved under Master Rules, Revised with no year, no era and a level its ladder has, whatever the file carries", async () => {

@@ -326,7 +326,7 @@ test("pick an era and a tech base in the editor and see the picker's groups and 
   // An early era leaves out the groups that did not exist yet, and a closed group opens and closes by keyboard.
   await page.getByLabel("Tech base").selectOption("inner-sphere");
   await page.getByLabel("Year").fill(""); // a chosen era fills the year with the middle of its range
-  await page.getByLabel("Era").selectOption("age-of-war");
+  await page.getByLabel("Era", { exact: true }).selectOption("age-of-war");
   await open();
   const early = await fullTotal();
   expect(early).toBeLessThan(isTotal);

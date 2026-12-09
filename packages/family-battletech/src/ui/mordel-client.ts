@@ -159,7 +159,8 @@ export function createMordelClient(options: {
       const rows: MordelListRow[] = [];
       let cursor: string | null = null;
       for (let page = 0; page < MAX_PAGES; page++) {
-        const query: string = "/units?owner=me&type=bm&limit=1000" + (cursor ? `&cursor=${encodeURIComponent(cursor)}` : "");
+        // Every type mordel.net serves (bm, cv, im, pm; checked live 2026-12-06), so a member's vehicles and ProtoMechs are listed with their 'Mechs.
+        const query: string = "/units?owner=me&type=bm,cv,im,pm&limit=1000" + (cursor ? `&cursor=${encodeURIComponent(cursor)}` : "");
         const result: MordelResult<unknown> = await get(query);
         if (!result.ok) return result;
         const body = result.value;

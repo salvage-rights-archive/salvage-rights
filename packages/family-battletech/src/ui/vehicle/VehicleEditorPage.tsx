@@ -2,6 +2,7 @@
 // (for Undo and Redo) lives here, everything else is derived from the current record, and each panel gets what it shows and an `onEdit(change)` callback.
 // What is saved may also be an OmniVehicle chassis: the page then holds the chassis, shows the base or one configuration as an ordinary vehicle, and writes
 // each edit back into the base or that configuration (rules/omni-core.ts `applyEditToDoc`), with the tabs, comparison and breakage readout the 'Mech editor shares.
+import VehicleQuirks from "./VehicleQuirks";
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
@@ -26,7 +27,9 @@ import LeaveConfirm from "../editor/LeaveConfirm";
 import { BaseBreaks, CompareView, ConfigurationBar, OMNI_PANEL_ID, omniTabId } from "../editor/OmniBar";
 import type { OnChassis } from "../editor/OmniBar";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
-import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
+import { conversionAlert } from "../../rules/megamek/export-notes";
+import { toBlk } from "../../rules/vehicle/blk";
+import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadText } from "../storage";
 import VehicleBoundary from "./VehicleBoundary";
 import VehicleOfficialPanel, { VehicleOfficialBadge } from "./VehicleOfficial";
 import { ArmorPanel, EnginePanel, EquipmentPanel, HeatPanel, IdentityPanel, locationFieldId, mountDomId } from "./VehicleParts";
@@ -121,6 +124,7 @@ export function targetFor(where: Finding["where"], record: VehicleRecord): strin
   if (field === "armor.tons" || field === "armor.points") return "field-armor-tons";
   if (field.startsWith("armor.points.")) return locationFieldId(field.slice("armor.points.".length));
   if (field === "mounts") return "vehicle-equipment";
+  if (field === "quirks") return "field-quirks";
   return undefined;
 }
 
@@ -273,6 +277,19 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
           >
             Export
           </button>
+          {/* The vehicle on screen as a MegaMekLab file; an OmniVehicle configuration marks its pods. */}
+          <button
+            type="button"
+            className="bt-button bt-button--secondary"
+            onClick={() => {
+              const file = toBlk(record, catalog);
+              downloadText(file.fileName, file.text);
+              setStatus("Download for MegaMekLab started.");
+              setAlert(conversionAlert(file.warnings));
+            }}
+          >
+            Download for MegaMekLab (.blk)
+          </button>
           {offered && (
             <button type="button" className="bt-button bt-button--secondary" onClick={() => { void makeOmni(); }}>
               Make Omni
@@ -356,6 +373,7 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
           <VehicleLevelThree record={record} onEdit={onEdit} fixed={fixedHere} />
           <HeatPanel record={record} catalog={catalog} onEdit={onEdit} />
           <VehicleOfficialPanel key={record.id} record={record} onEdit={onEdit} />
+          <VehicleQuirks record={record} catalog={catalog} onEdit={onEdit} fixed={fixedHere} />
         </div>
         <ArmorPanel
           record={record}

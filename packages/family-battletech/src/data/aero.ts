@@ -424,6 +424,28 @@ export interface OmniFighterFigure {
   stepPages: boolean;
 }
 
+/**
+ * The Small Aerospace Cockpit: aerospace fighters only, in place of the standard one, with +1 to Piloting rolls (rules Tactical Operations: AUE
+ * pp. 112-113; weight and cost p. 219; Battle Value p. 198). Dates from the IO:AE universal table (p. 33), which also gives a Clan introduction
+ * of 3080 where the TO:AUE table says the Clans have none: only the Inner Sphere one is built. All read against the page images.
+ */
+export const SMALL_AEROSPACE_COCKPIT = {
+  id: "small",
+  name: "Small cockpit",
+  editions: ["tw-tm-so"] as readonly string[],
+  tons: 2,
+  cost: 175_000,
+  bvMultiplier: 0.95,
+  pilotingModifier: 1,
+  rulesLevel: "advanced" as const,
+  availability: [{ from: 3070 }],
+  prototypeYear: 3065,
+  cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 112 },
+  tableCite: { book: "Tactical Operations: Advanced Units and Equipment", page: 219 },
+  bvCite: { book: "Tactical Operations: Advanced Units and Equipment", page: 198 },
+  datesCite: { book: "Interstellar Operations: Alternate Eras", page: 33 },
+};
+
 export const FIGHTER_FIGURES: FighterFigures = {
   /** Engine Rating = tons x (Safe Thrust - offset). */
   ratingOffset: {

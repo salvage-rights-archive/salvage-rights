@@ -2,6 +2,9 @@
 // automatically in all locations that store ammunition or explosive equipment"; priced 50,000 on p.292; the Battle Value footnote
 // on p.303 assumes it for a Clan 'Mech). Owner ruling 2026-11-25: Clan CASE belongs only to a Clan internal structure, where it is
 // automatic, or to a FrankenMech on Clan parts. An engine alone grants nothing. Pure functions over the record; they never throw.
+// A known difference, kept (owner, 2026-12-08): Mordel and MegaMekLab give automatic CASE by the chassis's tech base, so an Inner Sphere
+// chassis with Clan endo steel has none there and has it here. TechManual errata v8.0 (p. 18 of the errata) replaced "Units built using
+// Clan technology" with "Units built with a Clan internal structure", which is the rule below.
 import { STRUCTURE_TYPES } from "../data/chassis";
 import { COOLANT_POD_IDS, EQUIPMENT_BV, WEAPON_BV } from "../data/bv";
 import type { Item } from "./walk";

@@ -43,6 +43,13 @@ describe("a 'Mech file from Mordel", () => {
     expect(notes.join(" ")).not.toMatch(/armored\)/);
   });
 
+  it("reads MegaMek's names for ammunition (IS Ammo AC/5, a half-ton machine gun bin) as the table's rows", () => {
+    const { record: r, notes } = record(STRIDER.replace("AC/5 Ammo", "IS Ammo AC/5").replace("Center Torso:\n", "Center Torso:\nIS Machine Gun Ammo - Half\n"));
+    expect(r.mounts.find((m) => m.location === "RT" && m.slot === 6)?.equipmentId).toBe("ammo-ac-5-is");
+    expect(r.mounts.some((m) => m.equipmentId === "ammo-machine-gun-half-is")).toBe(true);
+    expect(notes.join(" ")).not.toMatch(/IS Ammo|Ammo - Half/);
+  });
+
   it("reads a slot line ending in (R) as the same item firing to the rear", () => {
     const { record: r, notes } = record(STRIDER.replace("Left Torso:\nHeat Sink\nHeat Sink", "Left Torso:\nHeat Sink\nMedium Laser (R)"));
     expect(r.mounts.find((m) => m.location === "LT" && m.slot === 1)).toMatchObject({ name: "Medium Laser", equipmentId: "medium-laser-is", rear: true });
@@ -109,7 +116,8 @@ describe("telling the files apart", () => {
     expect(fileKind(STRIDER)).toBe("mtf");
     expect(fileKind(CRAWLER)).toBe("as-conversion");
     expect(fileKind("hello")).toBe("unknown");
-    expect(wrongFileMessage("blk", "mtf")).toMatch(/no vehicle builder yet.*Alpha Strike home/);
+    expect(wrongFileMessage("blk", "mtf")).toMatch(/^This is a unit file \(\.blk\).*opens it in its editor/);
+    expect(wrongFileMessage("blk", "as-conversion")).toMatch(/^This is a unit file \(\.blk\), which holds no Alpha Strike values/);
     expect(wrongFileMessage("mtf", "as-conversion")).toMatch(/Classic BattleTech home/);
     expect(wrongFileMessage("pdf", "mtf")).toMatch(/cannot read PDFs/);
   });

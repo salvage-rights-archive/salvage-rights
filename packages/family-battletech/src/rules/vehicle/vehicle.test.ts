@@ -59,7 +59,7 @@ describe("the rules check", () => {
   const sound = { motive: "tracked" as const, tons: 20, cruise: 5, armor: { type: "standard", tons: 2, points: { f: 12, l: 8, r: 8, b: 4 } } };
   it.each([
     ["weight over the vehicle's tons", build({ ...sound, tons: 10, armor: { type: "standard", tons: 8, points: {} } }), "weight:error"],
-    ["over the motive type's top weight", build({ motive: "vtol", tons: 40, cruise: 3 }), "type:error"],
+    ["over the motive type's top weight, super-heavy included (TO:AUE p. 190)", build({ motive: "vtol", tons: 70, cruise: 3 }), "type:error"],
     ["a VTOL turret", build({ ...sound, motive: "vtol", turret: true, tons: 20 }), "type:error"],
     ["an armored motive system on a VTOL (TO:AUE p. 95)", build({ ...sound, motive: "vtol", tons: 20 }, [["body", "armored-motive-system-is"]]), "type:error"],
     ["a reusable drop chute on a VTOL (TO:AUE p. 160)", build({ ...sound, motive: "vtol", tons: 20 }, [["body", "reusable-vdc-standard-is"]]), "type:error"],

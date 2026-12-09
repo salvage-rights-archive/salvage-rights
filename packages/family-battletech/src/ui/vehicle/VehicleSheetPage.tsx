@@ -8,7 +8,9 @@ import { vehicleOmni } from "../../rules/vehicle/omni";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { checkVehicle } from "../../rules/vehicle/checks";
 import VehicleBoundary from "./VehicleBoundary";
-import VehicleSheet, { sheetTitle } from "./VehicleSheet";
+import VehicleSheet, { sheetTitle, vehicleSheetQuirks } from "./VehicleSheet";
+import { printHint, QuirksInPlayBox } from "../sheet/QuirkPage";
+import { useQuirksInPlay } from "../sheet/quirks";
 import { VEHICLE_HOME, vehicleEditorHref } from "./routes";
 import { openVehicleStorage } from "./storage";
 import { STORAGE_READ_FAILED } from "../storage";
@@ -85,6 +87,8 @@ function SheetLoader({ id }: { id: string }) {
 
 function Sheet({ record, catalog, savedId, configuration }: { record: VehicleRecord; catalog: Catalog; savedId: string; configuration?: string | undefined }) {
   const errors = useMemo(() => checkVehicle(record, catalog).filter((f) => f.level === "error").length, [record, catalog]);
+  const [inPlay, setInPlay] = useQuirksInPlay();
+  const quirked = vehicleSheetQuirks(record) !== undefined;
   return (
     <div className="sr-page bt-sheetpage">
       <div className="bt-sheetpage__bar">
@@ -106,10 +110,11 @@ function Sheet({ record, catalog, savedId, configuration }: { record: VehicleRec
             Print
           </button>
         </div>
-        <p className="bt-hint">Prints on one page, Letter or A4. In the print dialog, turn off headers and footers.</p>
+        <p className="bt-hint">{printHint(quirked && inPlay)}</p>
+        {quirked && <QuirksInPlayBox on={inPlay} onChange={setInPlay} />}
         {errors > 0 && <p role="status">{`This vehicle has ${String(errors)} rules ${errors === 1 ? "error" : "errors"}. The sheet shows it as saved.`}</p>}
       </div>
-      <VehicleSheet record={record} catalog={catalog} />
+      <VehicleSheet record={record} catalog={catalog} quirksInPlay={quirked && inPlay} />
     </div>
   );
 }

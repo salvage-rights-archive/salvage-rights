@@ -1,16 +1,17 @@
 // Battle Value and C-bill cost of an aerospace unit, edition by edition (figures in data/aero-bv.ts, data/bv.ts and data/cost.ts). AeroTech (1986)
 // and BattleSpace print neither, so both functions give null there. Nothing here throws: an item no table values or prices is left out and listed,
 // and the total then says "at least". Where the book leaves a choice to the table (two sides that tie), the breakdown notes the one we took.
+import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../data/control-systems";
 import { AERO_BAY_PRICES, DROPSHIP_COLLAR_BY_YEAR, AERO_BV_METHOD, AERO_BV_OVERLAYS, AERO_CAPITAL_COST, AERO_COST, AERO_PRICE_OVERLAYS, AT2_BV_RULES, STATION_MULTIPLIERS, STATION_MULTIPLIER_CITE, TM_AERO_BV_RULES } from "../data/aero-bv";
 import type { AeroBvMethod, AeroCostFigures, CapitalCostFigures } from "../data/aero-bv";
-import { CAPITAL_FIGURES, CAPITAL_SYSTEMS, craftBaysFor, capitalSystemFigure, fighterArmorTypes, fighterPatchworkTypes, figureOf } from "../data/aero";
+import { SMALL_AEROSPACE_COCKPIT, CAPITAL_FIGURES, CAPITAL_SYSTEMS, craftBaysFor, capitalSystemFigure, fighterArmorTypes, fighterPatchworkTypes, figureOf } from "../data/aero";
 import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, HEAT_MULTIPLIER } from "../data/bv";
 import { VEHICULAR_STEALTH } from "../data/chassis";
 import { modularPoints } from "./advanced-armor";
 import type { BvOptions } from "../data/bv";
 import { ARMOR_COST, ENGINE_COST } from "../data/cost";
 import { aeroCatalogFigures, aeroWeaponFigures } from "../data/aero-weapons";
-import { armorTypeAt, artemisLinked, capitalKind, capitalSystems, engineRating, fighterHeat, fighterKind, fighterPatchworkActive, fighterSI, fighterTally, collarTotal, jumpSail, kfDrive, locationsOf, maxThrust, patchworkTonsAt, stationKeeping, subCompact, vessel } from "./aero";
+import { aeroItemTons, smallCockpit, armorTypeAt, artemisLinked, capitalKind, capitalSystems, engineRating, fighterHeat, fighterKind, fighterPatchworkActive, fighterSI, fighterTally, collarTotal, jumpSail, kfDrive, locationsOf, maxThrust, patchworkTonsAt, stationKeeping, subCompact, vessel } from "./aero";
 import type { AeroMount, AeroRecord } from "./aero";
 import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, munitionAmmoEntry, retroStreakCap, speedFactor } from "./bv";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -155,16 +156,21 @@ function partsOf(record: AeroRecord, catalog: Catalog): Parts {
         continue;
       }
       const entry = ammoBvEntryOf(id);
-      const weaponId = entry?.id;
-      const value = weaponId === undefined ? undefined : itemBv(weaponId, record.editionId, catalog);
+      const missile = entry?.id;
+      const value = missile === undefined ? undefined : itemBv(missile, record.editionId, catalog);
+      // An AR10 round is worth its missile's figure and is held to the AR10 launchers that fire it.
+      const weaponId = missile !== undefined && id.startsWith("ammo-ar-10-") ? `ar-10-launcher-${row.techBase === "clan" ? "clan" : "is"}` : missile;
       if (weaponId === undefined || value === undefined || typeof value === "string" || value.ammoBv === undefined) {
         parts.unvalued.push({ mountId: mount.id, name, why: typeof value === "string" ? value : "no printed Battle Value for this ammunition" });
         continue;
       }
       const tons = mount.amount ?? 1;
-      parts.ammo.push({ mount, weaponId, bv: value.ammoBv * tons, explosive: value.options.inert !== true, defensive: value.options.defensiveAmmo === true, tons });
+      const counted = value.options.perShot === true && row.tonsPerShot !== undefined ? tidy(tons / row.tonsPerShot) : tons;
+      parts.ammo.push({ mount, weaponId, bv: value.ammoBv * counted, explosive: value.options.inert !== true, defensive: value.options.defensiveAmmo === true, tons });
       continue;
     }
+    // A control system with a multiplier has no value of its own: it is applied to the finished total.
+    if (Object.hasOwn(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(id))) continue;
     const value = itemBv(id, record.editionId, catalog);
     if (typeof value === "string") {
       if (row.kind === "weapon") parts.unvalued.push({ mountId: mount.id, name, why: value });
@@ -433,8 +439,13 @@ function tmBv(record: AeroRecord, catalog: Catalog, method: AeroBvMethod, frame:
   const thrust = kind === "jumpship" || kind === "space-station" ? TM_AERO_BV_RULES.capitalThrust[kind] : (frame.max ?? 0);
   const factor = speedFactor(Math.ceil(thrust));
   const offRating = tidy(weaponRating * factor);
+  const cockpit = smallCockpit(record) ? SMALL_AEROSPACE_COCKPIT.bvMultiplier : 1;
+  if (cockpit !== 1) notes.push("Small cockpit: the whole Battle Value is 5 percent less (Tactical Operations: AUE p. 198).");
+  // One control system drives a unit; the multiplier is the lowest of those it carries.
+  const drone = record.mounts.reduce((least, m) => Math.min(least, (m.equipmentId === null ? undefined : own(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(m.equipmentId))) ?? 1), 1);
+  if (drone !== 1) notes.push(`Robotic or drone control system: the whole Battle Value is multiplied by ${String(drone)} (Interstellar Operations: Alternate Eras p. 190).`);
   return {
-    total: roundHalfUp(defRating + offRating),
+    total: roundHalfUp(tidy((defRating + offRating) * cockpit * drone)),
     defensive: { lines, subtotal, modifier, rating: defRating },
     offensive: { weapons, lines: offLines, weaponRating, thrust, speedFactor: factor, rating: offRating },
     divisor: 1,
@@ -507,7 +518,8 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
   const t = record.tons;
   const heatSinks = fighter ? fighterHeat(record).total : (v?.heat?.total ?? 0);
   if (fighter === "aerospace") {
-    add("Cockpit", costs.cockpit, n(costs.cockpit));
+    const cockpit = smallCockpit(record) ? SMALL_AEROSPACE_COCKPIT.cost : costs.cockpit;
+    add(smallCockpit(record) ? "Cockpit (small)" : "Cockpit", cockpit, n(cockpit));
     add("Life support", costs.lifeSupport, n(costs.lifeSupport));
     add("Sensors", costs.sensorsPerTon * t, `${n(costs.sensorsPerTon)} x ${n(t)}`);
   } else if (fighter === "conventional") {
@@ -600,7 +612,7 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
       unpriced.push({ id: row.id, name, why: "AeroTech 2 takes this from the BattleTech Master Rules (1998) price table, which we have not read yet" });
       continue;
     }
-    const tons = (aeroWeaponFigures(catalog, mount.equipmentId, record.editionId) ?? aeroCatalogFigures(catalog, row.id))?.tons ?? 0;
+    const tons = aeroItemTons(row.id, record, catalog) ?? 0;
     let price = weaponPriceOf(row, record.editionId, tons);
     if (price !== undefined && ARTEMIS.test(mount.equipmentId)) {
       const artemis = catalog.byId(`artemis-iv-${row.techBase === "clan" ? "clan" : "is"}`);

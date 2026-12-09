@@ -368,10 +368,12 @@ const withShields = (layout: IDollLayout, shields: NonNullable<IDollVariant["shi
 export const applyVariant = (layout: IDollLayout, variant: IDollVariant): IDollLayout => {
     let out = layout;
     if (variant.arms) out = withArms(out, variant.arms);
-    // An armless body carries no shield.
-    if (variant.shields && !(variant.armless && layout.id === "biped")) out = withShields(out, variant.shields);
+    // An armless body carries no shield. The editor offers the armless option to a biped and a tripod, which share the arm and torso drawings,
+    // so both take the shoulder cap.
+    const armless = variant.armless && (layout.id === "biped" || layout.id === "tripod");
+    if (variant.shields && !armless) out = withShields(out, variant.shields);
     if (variant.superheavy && (layout.id === "biped" || layout.id === "tripod")) out = superheavy(out);
-    if (variant.armless && layout.id === "biped") out = withParts(out, swapped({ arm: "arm-cap" }));
+    if (armless) out = withParts(out, swapped({ arm: "arm-cap" }));
     if (variant.lam && layout.id === "biped") out = landAir(out, variant.lam);
     if (variant.pods) out = withPods(out, variant.pods);
     return out;

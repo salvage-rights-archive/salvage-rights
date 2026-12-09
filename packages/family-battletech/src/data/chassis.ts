@@ -16,7 +16,7 @@ import type { UnitId } from "./units";
 const WITH_GOTHIC: GameId[] = ["classic", "gothic"];
 
 export interface Cite {
-  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised";
+  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised" | "A Time of War" | "A Time of War Companion" | "Handbook: House Liao";
   page: number;
 }
 export type Checked = "page" | "text";
@@ -60,6 +60,8 @@ export interface PartFacts {
   availabilityCite?: Cite;
   rules?: string;
   rulesCite?: Cite;
+  /** The page that prints the part's rules level, where it is neither `rulesCite` nor `cite` (levels.ts `partLevelCite`). */
+  levelCite?: Cite;
   industrial?: true;
   primitive?: true;
   /** An internal combustion engine of a BattleMech (Maximum Tech p. 64): no Clan use, no jump jets, power amplifiers, no free heat sinks. */
@@ -74,6 +76,8 @@ export interface PartFacts {
   onlyEditions?: string[];
   /** What an edition's book prints differently for the part: only the fields that differ (a test fails on a field that repeats the part). */
   editions?: Record<string, PartOverlay>;
+  /** The part as a combat vehicle has it, where a book prints it apart for vehicles (TO:AUE's CV-Fission and CV-Fuel Cell engines): these fields in place of the row's, and the IndustrialMech-only mark does not apply. */
+  vehicle?: Pick<PartFacts, "techBase" | "rulesLevel" | "introduced" | "cite" | "checked">;
 }
 
 /** The figures of a part an edition's book may print differently: its tech base, and for a cockpit the head slots of its sensors and life support. */
@@ -371,7 +375,12 @@ export const LARGE_ENGINE_WEIGHTS: Record<number, number> = {
 };
 const largeWeights = (factor: number): Record<number, number> =>
   Object.fromEntries(Object.entries(LARGE_ENGINE_WEIGHTS).map(([rating, tons]) => [Number(rating), Math.ceil(Math.round(tons * factor * 2 * 1e6) / 1e6) / 2]));
-const LARGE_ENGINE = (name: string, factor: number, side: number, techBase: "inner-sphere" | "clan" | "both", rules?: string): EngineType => ({
+/**
+ * A large engine under the current rules (TO:AUE pp. 119-120, read against the page images): Experimental, rated 405 to 500 from the Large Engine Weight Table (whose standard column is
+ * Maximum Tech's, above), 2 more center torso slots and the side torso slots of its kind (Advanced Engine Master Table, p. 120). The cost table (p. 219) prints only prototype years,
+ * by tech base. Maximum Tech, Revised (p. 58) printed the same engines for its Level Three, less the large light engine; that edition reads them from its own pages (EDITION_PAGES).
+ */
+const LARGE_ENGINE = (name: string, factor: number, side: number, techBase: "inner-sphere" | "clan" | "both", prototype: { is?: number; clan?: number }, rules?: string): EngineType => ({
   name,
   label: name.replace(/ \(.*\)$/, "") + " Engine",
   weightFactor: factor,
@@ -379,10 +388,11 @@ const LARGE_ENGINE = (name: string, factor: number, side: number, techBase: "inn
   ct: 8,
   side,
   techBase,
-  onlyEditions: ["master-rules-revised"],
-  cite: { book: "Maximum Tech, Revised", page: 58 },
+  levelCite: { book: TO, page: 119 }, rulesLevel: "experimental",
+  introduced: { ...prototype, prototype: Object.keys(prototype) as ("is" | "clan")[] },
+  cite: { book: TO, page: 120 },
   checked: "page",
-  ...(rules === undefined ? {} : { rules, rulesCite: { book: "Maximum Tech, Revised", page: 58 } }),
+  ...(rules === undefined ? {} : { rules, rulesCite: { book: TO, page: 121 } }),
 });
 const XXL_HEAT = "Runs hotter: 2 heat standing, 4 walking, 6 running, and jumping heat is doubled (at least 6).";
 
@@ -447,13 +457,14 @@ export const ENGINE_TYPES: Sourced & { types: Record<string, EngineType> } = {
       rules: "Runs hotter: 2 heat standing, 4 walking, 6 running, and jumping heat is doubled (at least 6).",
       rulesCite: { book: TO, page: 121 },
     },
-    // The large engines of Maximum Tech, Revised (p. 58): ratings above 400, 2 more slots in the center torso, a 5-ton gyro. No current book's table has them under these rules, so they are the edition's alone.
-    large: LARGE_ENGINE("Large Fusion", 1, 0, "both"),
-    "large-xl": LARGE_ENGINE("Large XL Fusion", 0.5, 3, "inner-sphere"),
-    "large-xl-clan": LARGE_ENGINE("Large XL Fusion (Clan)", 0.5, 2, "clan"),
-    "large-xxl": LARGE_ENGINE("Large XXL Fusion", 1 / 3, 6, "inner-sphere", XXL_HEAT),
-    "large-xxl-clan": LARGE_ENGINE("Large XXL Fusion (Clan)", 1 / 3, 4, "clan", XXL_HEAT),
-    "large-ice": { ...LARGE_ENGINE("Large Internal Combustion", 2, 0, "both"), iceMech: true },
+    // The large engines (TO:AUE pp. 119-120; Maximum Tech, Revised p. 58 for that edition): ratings above 400, 2 more slots in the center torso. Prototype years from the cost table (p. 219).
+    large: LARGE_ENGINE("Large Fusion", 1, 0, "both", { is: 2630, clan: 2630 }),
+    "large-light": LARGE_ENGINE("Large Light Fusion", 0.75, 2, "inner-sphere", { is: 3065 }),
+    "large-xl": LARGE_ENGINE("Large XL Fusion", 0.5, 3, "inner-sphere", { is: 3045 }),
+    "large-xl-clan": LARGE_ENGINE("Large XL Fusion (Clan)", 0.5, 2, "clan", { clan: 2840 }),
+    "large-xxl": LARGE_ENGINE("Large XXL Fusion", 1 / 3, 6, "inner-sphere", { is: 3057 }, XXL_HEAT),
+    "large-xxl-clan": LARGE_ENGINE("Large XXL Fusion (Clan)", 1 / 3, 4, "clan", { clan: 2970 }, XXL_HEAT),
+    "large-ice": { ...LARGE_ENGINE("Large Internal Combustion", 2, 0, "both", { is: 2630, clan: 2630 }), iceMech: true },
     // The low-tech internal combustion engine of a BattleMech (Maximum Tech p. 64): twice the weight of the fusion engine of its rating, no extralight kind, no Clan use, no free heat sinks. Its own row, apart from the IndustrialMech engine of the same name.
     "ice-low-tech": { iceMech: true, name: "Internal Combustion (low-tech)", label: "I.C.E. Engine", weightFactor: 2, ct: 6, side: 0, techBase: "inner-sphere", onlyEditions: ["master-rules-revised"], cite: { book: "Maximum Tech, Revised", page: 64 }, checked: "page" },
     // Age of War extralight engine: mounted as an Inner Sphere XL (Interstellar Operations: Alternate Eras printed p.66).
@@ -474,8 +485,10 @@ export const ENGINE_TYPES: Sourced & { types: Record<string, EngineType> } = {
     // Non-fusion engines (TechManual, Master Engine Table printed p.49; IndustrialMech construction printed p.68): weight by rating,
     // the same six slots in the center torso as a standard engine, either tech base. Printed for IndustrialMechs, not BattleMechs.
     ice: { name: "Internal Combustion", label: "I.C.E. Engine", weightFactor: 1, weightTable: ICE_WEIGHTS, ct: 6, side: 0, techBase: "both", industrial: true, introduced: { is: 1950, clan: 1950 }, cite: { book: "TechManual", page: 49 }, checked: "page", rules: "Burns fuel: an IndustrialMech's ICE has a base range of 600 kilometers (20,000 Walking MP)." },
-    "fuel-cell": { name: "Fuel Cell", label: "Fuel Cell Engine", weightFactor: 1, weightTable: FUEL_CELL_WEIGHTS, ct: 6, side: 0, techBase: "both", industrial: true, introduced: { is: 1950, clan: 1950 }, cite: { book: "TechManual", page: 49 }, checked: "page", rules: "An IndustrialMech's fuel cell has a base range of 450 kilometers (15,000 Walking MP)." },
-    fission: { name: "Fission", label: "Fission Engine", weightFactor: 1, weightTable: FISSION_WEIGHTS, ct: 6, side: 0, techBase: "both", industrial: true, introduced: { is: 1960, clan: 1960 }, cite: { book: "TechManual", page: 49 }, checked: "page" },
+    // On a combat vehicle (`vehicle`): the CV-Fuel Cell and CV-Fission of TO:AUE (rules boxes p. 119, cost table p. 219, read against the page images), Advanced; the fission engine is Inner Sphere from 2470,
+    // the fuel cell either base from Early Spaceflight (the table's "ES", no year: the TechManual one stands).
+    "fuel-cell": { name: "Fuel Cell", label: "Fuel Cell Engine", weightFactor: 1, weightTable: FUEL_CELL_WEIGHTS, ct: 6, side: 0, techBase: "both", industrial: true, introduced: { is: 1950, clan: 1950 }, cite: { book: "TechManual", page: 49 }, checked: "page", rules: "An IndustrialMech's fuel cell has a base range of 450 kilometers (15,000 Walking MP).", vehicle: { rulesLevel: "advanced", cite: { book: TO, page: 119 }, checked: "page" } },
+    fission: { name: "Fission", label: "Fission Engine", weightFactor: 1, weightTable: FISSION_WEIGHTS, ct: 6, side: 0, techBase: "both", industrial: true, introduced: { is: 1960, clan: 1960 }, cite: { book: "TechManual", page: 49 }, checked: "page", vehicle: { techBase: "inner-sphere", rulesLevel: "advanced", introduced: { is: 2470 }, cite: { book: TO, page: 119 }, checked: "page" } },
   },
 };
 
@@ -693,7 +706,7 @@ export const HEAT_SINKS: Sourced & { types: Record<string, HeatSinkType> } = {
     // Tactical Operations: Advanced Units and Equipment: compact sinks (rules p.128, table p.219) weigh 1.5 tons and go two to a slot; laser
     // sinks (p.128) are Clan doubles in every way (weight, capacity and space) but may not be mixed with standard doubles.
     compact: { name: "Compact", slots: 1, tonsEach: 1.5, perMount: 2, techBase: "inner-sphere", rulesLevel: "experimental", introduced: { is: 3079 }, prototypeYear: 3058, cite: { book: TO, page: 219 }, rulesCite: { book: TO, page: 128 }, checked: "page", rules: "Two sinks fit in each critical slot. May not be mixed with another heat sink type." },
-    laser: { name: "Laser (Clan)", slots: 2, techBase: "clan", rulesLevel: "advanced", introduced: { clan: 3051 }, prototypeYear: 3040, cite: { book: TO, page: 219 }, rulesCite: { book: TO, page: 128 }, checked: "page", rules: "Works as a Clan double heat sink. May not be mixed with standard double heat sinks." },
+    laser: { name: "Laser (Clan)", slots: 2, techBase: "clan", rulesLevel: "advanced", introduced: { clan: 3051 }, prototypeYear: 3040, cite: { book: TO, page: 219 }, rulesCite: { book: TO, page: 128 }, levelCite: { book: TO, page: 129 }, checked: "page", rules: "Works as a Clan double heat sink. May not be mixed with standard double heat sinks." },
   },
 };
 

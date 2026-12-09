@@ -11,6 +11,7 @@ import { isStarLeagueTech } from "../../data/chassis";
 import { ownSpans, pastEraCap } from "../availability";
 import { phaseIn, rowPhase, windowOf } from "../time";
 import type { Phase, When } from "../time";
+import { fitsApMount, fitsArmoredGlove, isApMount } from "./construct";
 import type { BaRecord, BaTechBase } from "./record";
 
 export type BaSubject = Pick<BaRecord, "techBase" | "year" | "era" | "rulesLevel" | "editionId">;
@@ -68,6 +69,20 @@ export function itemOffered(row: EquipmentRow, record: BaSubject, catalog: Catal
   if (pastEraCap(record, seen.availability)) return false;
   const phase = itemPhase(row, record, catalog);
   return phase === "production" || (phase === "prototype" && levelAtLeast(levelOf(record), levelIn(level, phase, row.prototypeLevel)));
+}
+
+/** The infantry weapons offered as anti-personnel weapons: those the suit's mounts or armored gloves can hold, of its tech base, in time and at its level. Nothing without a mount or a glove. */
+export function apWeaponChoices(catalog: Catalog, record: BaSubject & Pick<BaRecord, "mounts" | "manipulators">): EquipmentRow[] {
+  const mount = record.mounts.some((m) => isApMount(m.equipmentId === null ? undefined : catalog.byId(m.equipmentId)));
+  const glove = [record.manipulators.la, record.manipulators.ra].includes("armored-glove");
+  if (!mount && !glove) return [];
+  return catalog.all().filter((row) => {
+    if (!((mount && fitsApMount(row)) || (glove && fitsArmoredGlove(row)))) return false;
+    const seen = catalog.rowFor(row.id, record.editionId) ?? row;
+    if (!(row.techBase === record.techBase || (record.techBase === "clan" && isStarLeagueTech(row.techBase, seen.availability)))) return false;
+    const phase = itemPhase(row, record, catalog);
+    return phase !== null && levelAtLeast(levelOf(record), levelIn(equipmentLevel(seen), phase, row.prototypeLevel));
+  });
 }
 
 /** The catalog items offered to a suit. */

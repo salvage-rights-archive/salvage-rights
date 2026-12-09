@@ -127,11 +127,13 @@ export interface ManipulatorRow extends Dated {
   /** Cost per arm in C-bills. */
   cost: number;
   cite: Cite;
+  /** The cargo lifter: `kg` and `cost` are for each half ton of lifting capacity, rounded up (printed pp. 166 and 281). */
+  perHalfTon?: true;
 }
 const MANIP_DATES = (page: number) => ({ datesCite: { book: IO, page } });
 const CLAW = { ...MANIP_DATES(45), availability: [{ from: 3050 }], clanAvailability: [{ from: 2868 }], clanPrototypeYear: 2865 };
 
-/** The manipulators (printed p. 166) with their costs (p. 281). The modular equipment adaptor and the cargo lifter (weighed and priced per half ton of capacity, pp. 166 and 281) are later pieces. */
+/** The manipulators (printed p. 166) with their costs (p. 281). The modular equipment adaptor is not a manipulator (it holds one): see `MODULAR_ADAPTOR`. */
 export const MANIPULATORS: ManipulatorRow[] = [
   { id: "none", label: "None", kg: 0, group: "none", pairs: false, cost: 0, availability: [{ from: 1950 }], datesCite: { book: TM, page: 166 }, cite: { book: TM, page: 166 } },
   { id: "armored-glove", label: "Armored glove", kg: 0, group: "glove", pairs: false, cost: 2_500, availability: [{ from: 2200 }], ...MANIP_DATES(45), cite: { book: TM, page: 166 } },
@@ -160,7 +162,22 @@ export const MANIPULATORS: ManipulatorRow[] = [
   },
   { id: "industrial-drill", label: "Industrial drill", kg: 30, group: "tool", pairs: false, cost: 2_500, availability: [{ from: 2200 }], ...MANIP_DATES(45), cite: { book: TM, page: 166 } },
   { id: "salvage-arm", label: "Salvage arm", kg: 30, group: "tool", pairs: false, cost: 50_000, availability: [{ from: 2415 }], prototypeYear: 2410, ...MANIP_DATES(45), cite: { book: TM, page: 166 } },
+  // Prototype "ES", production about 2110 (IO:AE printed p. 45).
+  { id: "cargo-lifter", label: "Cargo lifter", kg: 30, perHalfTon: true, group: "tool", pairs: true, cost: 500, availability: [{ from: 2110 }], ...MANIP_DATES(45), cite: { book: TM, page: 166 } },
 ];
+
+/** The modular equipment adaptor (printed p. 166, price p. 281; IO:AE printed p. 46): it sits in an arm beside the manipulator it holds, 10 kg and two of that arm's slots. */
+export const MODULAR_ADAPTOR: Dated & { label: string; kg: number; slots: number; cost: number; cite: Cite } = {
+  label: "Modular equipment adaptor", kg: 10, slots: 2, cost: 10_000, availability: [{ from: 3058 }], prototypeYear: 3052, clanAvailability: [{ from: 3061 }], ...MANIP_DATES(46), cite: { book: TM, page: 166 },
+};
+
+/** How many half tons a cargo lifter of this capacity (tons) is charged for: rounded up, at least one. */
+const halfTons = (tons: number | undefined): number => Math.max(1, Math.ceil((tons ?? 0) * 2));
+export const manipulatorKg = (row: ManipulatorRow, size?: number): number => row.kg * (row.perHalfTon ? halfTons(size) : 1);
+export const manipulatorCost = (row: ManipulatorRow, size?: number): number => row.cost * (row.perHalfTon ? halfTons(size) : 1);
+
+/** Extra magazines of the battle armor advanced point defense system (IO:AE printed p. 86; price p. 215): no slot of their own (TechManual p. 171). */
+export const APDS_MAGAZINE = { shots: 6, kg: 15, cost: 500, cite: { book: IO, page: 86 } as Cite };
 
 export interface ArmorRow extends Dated {
   id: string;

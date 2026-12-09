@@ -212,6 +212,14 @@ export const ENGINE_MAPPING: EngineMapping[] = [
   { engineType: "prototype-xl", tech: "inner-sphere", kind: "xl", note: "played as an Inner Sphere XL engine", cite: T, checked: "page" },
   { engineType: "xxl", tech: "inner-sphere", kind: "xxl", cite: T, checked: "page" },
   { engineType: "xxl-clan", tech: "clan", kind: "xxl", cite: T, checked: "page" },
+  // A large engine converts as its smaller kind: TO:AUE p. 119 has it play as its smaller equivalent (our reading for the conversion).
+  { engineType: "large", tech: "any", kind: "standard", note: "a large engine, read as its smaller kind", cite: T, checked: "page" },
+  { engineType: "large-ice", tech: "any", kind: "standard", note: "a large engine, read as its smaller kind", cite: T, checked: "page" },
+  { engineType: "large-light", tech: "inner-sphere", kind: "light", note: "a large engine, read as its smaller kind", cite: T, checked: "page" },
+  { engineType: "large-xl", tech: "inner-sphere", kind: "xl", note: "a large engine, read as its smaller kind", cite: T, checked: "page" },
+  { engineType: "large-xl-clan", tech: "clan", kind: "xl", note: "a large engine, read as its smaller kind", cite: T, checked: "page" },
+  { engineType: "large-xxl", tech: "inner-sphere", kind: "xxl", note: "a large engine, read as its smaller kind", cite: T, checked: "page" },
+  { engineType: "large-xxl-clan", tech: "clan", kind: "xxl", note: "a large engine, read as its smaller kind", cite: T, checked: "page" },
 ];
 
 /** Special structure types: the table value is multiplied, then rounded up (p. 99). Every other structure type leaves it as it is. */
@@ -813,7 +821,7 @@ export const MOVEMENT_HEAT = {
   xxlJumpMin: 6,
   /** Improved jump jets halve the jumping heat, rounding up, to at least 3 (also for the XXL case). */
   improvedMin: 3,
-  xxlEngines: ["xxl", "xxl-clan"],
+  xxlEngines: ["xxl", "xxl-clan", "large-xxl", "large-xxl-clan"],
   improvedJumpJets: ["improved-jump-jet"],
 };
 

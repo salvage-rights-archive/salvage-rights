@@ -8,7 +8,7 @@ import type { BookPage } from "./vehicle";
 const TM = "TechManual";
 const BV = "TechManual Battle Value v4.1";
 
-export type SvMotiveId = "airship" | "fixed-wing" | "hover" | "naval" | "tracked" | "vtol" | "wheeled" | "wige";
+export type SvMotiveId = "airship" | "fixed-wing" | "hover" | "naval" | "rail" | "tracked" | "vtol" | "wheeled" | "wige";
 export type SvSize = "small" | "medium" | "large";
 export type TechRating = "A" | "B" | "C" | "D" | "E" | "F";
 export const TECH_RATINGS: TechRating[] = ["A", "B", "C", "D", "E", "F"];
@@ -31,6 +31,37 @@ export const SV_PAGES = {
   unitTypeModifiers: { book: TM, page: 316 },
 } as const satisfies Record<string, BookPage>;
 
+// ---- Rail Support Vehicles ------------------------------------------------------------------------------------------------------------
+// Tactical Operations: Advanced Units and Equipment (corrected fourth printing; the corrected seventh prints the same tables) builds rail units, conventional
+// and MagLev, with the Support Vehicle rules and its own "Advanced Support Vehicle" tables, each read against the page image. A rail unit is Advanced rules.
+// Where the book's table for advanced Support Vehicles prints a figure of its own (the armor weights, Steam at Tech E, environmental sealing's least rating),
+// a rail unit takes it; everything the book does not print again is TechManual's.
+
+const AUE = "Tactical Operations: Advanced Units and Equipment";
+export const RAIL_PAGES = {
+  types: { book: AUE, page: 55 },
+  space: { book: AUE, page: 56 },
+  weights: { book: AUE, page: 57 },
+  modifications: { book: AUE, page: 59 },
+  structure: { book: AUE, page: 60 },
+  engine: { book: AUE, page: 62 },
+  fuel: { book: AUE, page: 64 },
+  crew: { book: AUE, page: 66 },
+  armorRules: { book: AUE, page: 68 },
+  armor: { book: AUE, page: 69 },
+  cost: { book: AUE, page: 229 },
+  bv: { book: AUE, page: 190 },
+} as const satisfies Record<string, BookPage>;
+/** TechManual's pages and the rail pages that stand for them on a rail unit. */
+export const RAIL_PAGE_FOR = new Map<BookPage, BookPage>([
+  [SV_PAGES.motives, RAIL_PAGES.types], [SV_PAGES.weights, RAIL_PAGES.weights], [SV_PAGES.structure, RAIL_PAGES.structure], [SV_PAGES.modifications, RAIL_PAGES.modifications],
+  [SV_PAGES.engine, RAIL_PAGES.engine], [SV_PAGES.fuel, RAIL_PAGES.fuel], [SV_PAGES.crew, RAIL_PAGES.crew], [SV_PAGES.space, RAIL_PAGES.space], [SV_PAGES.armor, RAIL_PAGES.armor],
+  [SV_PAGES.cost, RAIL_PAGES.cost], [SV_PAGES.finalCost, RAIL_PAGES.cost], [SV_PAGES.bv, RAIL_PAGES.bv], [SV_PAGES.unitTypeModifiers, RAIL_PAGES.bv],
+]);
+/** Rail rules: the movement factor is 4 + (Cruising MP - 2) squared, and a MagLev trailer is powered at a movement factor of 4 (p. 62); a unit over 300 tons has
+ * 35 item slots and 1 for every 100 tons, down (pp. 56-57); the Offensive Battle Rating uses the Cruising MP, not the flank (p. 190). */
+export const RAIL = { cruiseOffset: 2, maglevTrailerFactor: 4, largeSlots: { over: 300, base: 35, perTons: 100 } };
+
 export interface SvMotive {
   id: SvMotiveId;
   label: string;
@@ -46,7 +77,10 @@ export interface SvMotive {
   restricted: string;
   /** The tonnage above which the ground record sheet changes to the Large one (Hover, Tracked, Wheeled, WiGE). */
   hasLargeSheet: boolean;
-  level: "standard";
+  /** The rules level the motive type needs (a rail unit is Advanced: Tactical Operations). */
+  level: "standard" | "advanced";
+  /** The page the motive type's limits are printed on, where it is not TechManual's p. 119. */
+  cite?: BookPage;
 }
 
 export const SV_MOTIVES: SvMotive[] = [
@@ -54,6 +88,8 @@ export const SV_MOTIVES: SvMotive[] = [
   { id: "fixed-wing", label: "Fixed-wing", maxTons: 200, sheet: "fighter", air: true, costDivisor: 50, bvModifier: 1.0, restricted: "Woods, hills and structures at the unit's altitude", hasLargeSheet: false, level: "standard" },
   { id: "hover", label: "Hover", maxTons: 100, sheet: "ground", air: false, costDivisor: 50, bvModifier: 0.7, restricted: "Light and heavy woods", hasLargeSheet: true, level: "standard" },
   { id: "naval", label: "Naval", maxTons: 300, sheet: "naval", air: false, costDivisor: 100_000, bvModifier: 0.6, restricted: "All but water of depth 1 or more", hasLargeSheet: false, level: "standard" },
+  // TO:AUE p. 55 (types and record sheets: Ground, Large Ground over 300 tons), p. 229 (1 + tons / 250), p. 190 (unit type modifier 0.6).
+  { id: "rail", label: "Rail", maxTons: 600, sheet: "ground", air: false, costDivisor: 250, bvModifier: 0.6, restricted: "All but rail hexes (MagLev rails for a MagLev unit)", hasLargeSheet: true, level: "advanced", cite: RAIL_PAGES.types },
   { id: "tracked", label: "Tracked", maxTons: 200, sheet: "ground", air: false, costDivisor: 100, bvModifier: 0.9, restricted: "Heavy woods, water of depth 1 or more", hasLargeSheet: true, level: "standard" },
   { id: "vtol", label: "VTOL", maxTons: 60, sheet: "vtol", air: false, costDivisor: 30, bvModifier: 0.7, restricted: "Woods, hills and structures at the unit's altitude", hasLargeSheet: false, level: "standard" },
   { id: "wheeled", label: "Wheeled", maxTons: 160, sheet: "ground", air: false, costDivisor: 200, bvModifier: 0.8, restricted: "Rough, rubble, woods, water of depth 1 or more", hasLargeSheet: true, level: "standard" },
@@ -87,6 +123,10 @@ export const SV_WEIGHTS: SvWeightRow[] = [
   { motive: "hover", size: "large", min: 50.5, max: 100, minRating: "C", availability: "B-C-B", chassis: 0.3, engine: 0.008 },
   { motive: "naval", size: "small", min: 0.1, max: 4.999, minRating: "A", availability: "C-D-C", chassis: 0.12, engine: 0.004 },
   { motive: "naval", size: "medium", min: 5, max: 300, minRating: "A", availability: "C-D-C", chassis: 0.15, engine: 0.007 },
+  // TO:AUE p. 57, Advanced Support Vehicle Weight Table.
+  { motive: "rail", size: "small", min: 0.1, max: 4.999, minRating: "A", availability: "C-C-C", chassis: 0.15, engine: 0.003 },
+  { motive: "rail", size: "medium", min: 5, max: 300, minRating: "A", availability: "C-C-C", chassis: 0.2, engine: 0.004 },
+  { motive: "rail", size: "large", min: 300.5, max: 600, minRating: "A", availability: "C-D-D", chassis: 0.3, engine: 0.005 },
   { motive: "tracked", size: "small", min: 0.1, max: 4.999, minRating: "B", availability: "B-C-B", chassis: 0.13, engine: 0.006 },
   { motive: "tracked", size: "medium", min: 5, max: 100, minRating: "B", availability: "B-C-B", chassis: 0.15, engine: 0.013 },
   { motive: "tracked", size: "large", min: 100.5, max: 200, minRating: "B", availability: "C-D-C", chassis: 0.25, engine: 0.025 },
@@ -116,7 +156,7 @@ export const TECH_LEVEL_TEXT: Record<TechRating, string> = {
 };
 
 export type SvModId =
-  | "amphibious" | "armored" | "bicycle" | "convertible" | "dune-buggy" | "environmental-sealing" | "hydrofoil" | "monocycle" | "off-road" | "omni" | "prop"
+  | "amphibious" | "armored" | "bicycle" | "convertible" | "dune-buggy" | "environmental-sealing" | "external-power-pickup" | "hydrofoil" | "monocycle" | "off-road" | "omni" | "prop"
   | "snowmobile" | "stol" | "submersible" | "tractor" | "trailer" | "ultra-light" | "vstol";
 
 export interface SvMod {
@@ -139,15 +179,19 @@ export interface SvMod {
   small?: true;
   /** Mods it may not be combined with. */
   excludes?: SvModId[];
+  /** A least structural Tech Rating a motive type's own table prints in place of `minRating` (rail: TO:AUE p. 59). */
+  minRatingOn?: Partial<Record<SvMotiveId, TechRating>>;
 }
 
 export const SV_MODS: SvMod[] = [
-  { id: "amphibious", label: "Amphibious", minRating: "C", multiplier: 1.75, costMultiplier: 1.25, costRating: "C", costAvailability: "C-D-C", effect: "May cross or land on water of any depth, afloat on its surface.", only: "Not for hover or naval units.", motives: ["airship", "fixed-wing", "tracked", "vtol", "wheeled", "wige"] },
-  { id: "armored", label: "Armored", minRating: "A", multiplier: 1.5, costMultiplier: 2.0, costRating: "A", costAvailability: "C-E-D", effect: "May mount the heavier armor marked with an asterisk in the armor table.", only: "Not for airships.", motives: ["fixed-wing", "hover", "naval", "tracked", "vtol", "wheeled", "wige"], excludes: ["ultra-light"] },
+  { id: "amphibious", label: "Amphibious", minRating: "C", multiplier: 1.75, costMultiplier: 1.25, costRating: "C", costAvailability: "C-D-C", effect: "May cross or land on water of any depth, afloat on its surface.", only: "Not for hover or naval units.", motives: ["airship", "fixed-wing", "rail", "tracked", "vtol", "wheeled", "wige"] },
+  { id: "armored", label: "Armored", minRating: "A", multiplier: 1.5, costMultiplier: 2.0, costRating: "A", costAvailability: "C-E-D", effect: "May mount the heavier armor marked with an asterisk in the armor table.", only: "Not for airships.", motives: ["fixed-wing", "hover", "naval", "rail", "tracked", "vtol", "wheeled", "wige"], excludes: ["ultra-light"] },
   { id: "bicycle", label: "Bicycle", minRating: "A", multiplier: 0.75, costMultiplier: 0.75, costRating: "A", costAvailability: "A-A-A", effect: "May enter light woods where it could not.", only: "Small wheeled and small hover units only.", motives: ["wheeled", "hover"], small: true, excludes: ["monocycle"] },
   { id: "convertible", label: "Convertible", minRating: "A", multiplier: 1.1, costMultiplier: 1.1, costRating: "A", costAvailability: "A-A-A", effect: "No turret; a hit to the turret location with the top open kills the crew.", only: "Wheeled, tracked and hover units only.", motives: ["wheeled", "tracked", "hover"] },
   { id: "dune-buggy", label: "Dune buggy", minRating: "B", multiplier: 1.5, costMultiplier: 1.25, costRating: "B", costAvailability: "C-D-C", effect: "Moves normally only on sand; elsewhere 1 less Cruising MP and no flank speed (not tracked in standard play).", only: "Wheeled units only.", motives: ["wheeled"], excludes: ["snowmobile", "amphibious", "off-road"] },
-  { id: "environmental-sealing", label: "Environmental sealing", minRating: "B", multiplier: 2.0, costMultiplier: 1.75, costRating: "C", costAvailability: "B-D-C", effect: "A fission, fusion or electric unit may work in vacuum or under water unless breached.", only: "No restriction." },
+  { id: "environmental-sealing", label: "Environmental sealing", minRating: "B", multiplier: 2.0, costMultiplier: 1.75, costRating: "C", costAvailability: "B-D-C", effect: "A fission, fusion or electric unit may work in vacuum or under water unless breached.", only: "No restriction.", minRatingOn: { rail: "C" } },
+  // TO:AUE p. 59 (B/C-C-C, x1.1; not with a MagLev engine) and p. 229 (cost x1.1).
+  { id: "external-power-pickup", label: "External power pickup", minRating: "B", multiplier: 1.1, costMultiplier: 1.1, costRating: "B", costAvailability: "C-C-C", effect: "Draws electricity through the rails in place of an engine's own power (the External engine needs it).", only: "Rail units only, and not with a MagLev engine.", motives: ["rail"] },
   { id: "hydrofoil", label: "Hydrofoil", minRating: "B", multiplier: 1.7, costMultiplier: 1.1, costRating: "B", costAvailability: "C-D-C", effect: "Operates as a hydrofoil: Cruising MP x 1.25.", only: "Naval units up to 100 tons only.", motives: ["naval"] },
   { id: "monocycle", label: "Monocycle", minRating: "B", multiplier: 0.5, costMultiplier: 1.3, costRating: "B", costAvailability: "D-D-D", effect: "May enter light woods where it could not.", only: "Small wheeled and small hover units only.", motives: ["wheeled", "hover"], small: true, excludes: ["bicycle"] },
   { id: "off-road", label: "Off-road", minRating: "B", multiplier: 1.5, costMultiplier: 1.2, costRating: "B", costAvailability: "B-C-B", effect: "Moves normally on and off paved ground; still immobile in forbidden terrain.", only: "Wheeled units only.", motives: ["wheeled"] },
@@ -156,8 +200,8 @@ export const SV_MODS: SvMod[] = [
   { id: "snowmobile", label: "Snowmobile", minRating: "B", multiplier: 1.75, costMultiplier: 1.3, costRating: "B", costAvailability: "D-E-D", effect: "Moves normally only on snow and ice; elsewhere 1 less Cruising MP and no flank speed (not tracked in standard play).", only: "Wheeled and tracked units only.", motives: ["wheeled", "tracked"], excludes: ["dune-buggy", "amphibious", "off-road"] },
   { id: "stol", label: "STOL", minRating: "C", multiplier: 1.5, costMultiplier: 1.5, costRating: "C", costAvailability: "B-C-B", effect: "Lands and takes off in 10 hexes (300 meters) of runway.", only: "Fixed-wing units only.", motives: ["fixed-wing"] },
   { id: "submersible", label: "Submersible", minRating: "B", multiplier: 1.8, costMultiplier: 3.5, costRating: "B", costAvailability: "C-D-C", effect: "May operate as a submarine.", only: "Naval units only.", motives: ["naval"] },
-  { id: "tractor", label: "Tractor", minRating: "A", multiplier: 1.2, costMultiplier: 1.1, costRating: "A", costAvailability: "A-A-A", effect: "Tows other units of its kind: ground units up to its own mass, naval units up to five times it.", only: "Wheeled, tracked and naval units only.", motives: ["wheeled", "tracked", "naval"] },
-  { id: "trailer", label: "Trailer", minRating: "A", multiplier: 0.8, costMultiplier: 0.75, costRating: "A", costAvailability: "A-A-A", effect: "Needs no engine or controls; a tractor draws it.", only: "Wheeled and tracked units only.", motives: ["wheeled", "tracked"] },
+  { id: "tractor", label: "Tractor", minRating: "A", multiplier: 1.2, costMultiplier: 1.1, costRating: "A", costAvailability: "A-A-A", effect: "Tows other units of its kind: ground units up to its own mass, naval units up to five times it.", only: "Wheeled, tracked, rail and naval units only.", motives: ["wheeled", "tracked", "naval", "rail"] },
+  { id: "trailer", label: "Trailer", minRating: "A", multiplier: 0.8, costMultiplier: 0.75, costRating: "A", costAvailability: "A-A-A", effect: "Needs no engine or controls; a tractor draws it.", only: "Wheeled, tracked and rail units only.", motives: ["wheeled", "tracked", "rail"] },
   { id: "ultra-light", label: "Ultra-light", minRating: "D", multiplier: 0.5, costMultiplier: 1.5, costRating: "D", costAvailability: "C-E-D", effect: "Armor no better than BAR 5.", only: "Small units only.", small: true, excludes: ["armored"] },
   { id: "vstol", label: "VSTOL", minRating: "C", multiplier: 2.0, costMultiplier: 2.0, costRating: "C", costAvailability: "C-D-C", effect: "Works as an STOL or takes off and lands straight up and down.", only: "Fixed-wing units only.", motives: ["fixed-wing"] },
 ];
@@ -165,7 +209,7 @@ export const svModOf = (id: string): SvMod | undefined => SV_MODS.find((m) => m.
 
 // ---- Engines ------------------------------------------------------------------------------------------------------------------------
 
-export type SvEngineId = "steam" | "ice" | "battery" | "fuel-cell" | "solar" | "fission" | "fusion";
+export type SvEngineId = "steam" | "ice" | "external" | "battery" | "fuel-cell" | "solar" | "maglev" | "fission" | "fusion";
 export interface SvEngine {
   id: SvEngineId;
   label: string;
@@ -179,13 +223,21 @@ export interface SvEngine {
   costMultiplier: number;
   costRating: TechRating;
   costAvailability: string;
+  /** The only motive types that may take it (TO:AUE p. 62: the External and MagLev engines are for rail units); absent for any. */
+  motives?: SvMotiveId[];
+  /** The multipliers a rail unit uses where TO:AUE's table (p. 62) prints others than TechManual's. */
+  railMultiplier?: (number | null)[];
 }
 export const SV_ENGINES: SvEngine[] = [
-  { id: "steam", label: "Steam", multiplier: [4.0, 3.5, 3.0, 2.8, 2.6, 2.5], fuelPercent: 3, electric: false, costMultiplier: 0.8, costRating: "A", costAvailability: "A-A-A" },
+  { id: "steam", label: "Steam", multiplier: [4.0, 3.5, 3.0, 2.8, 2.6, 2.5], fuelPercent: 3, electric: false, costMultiplier: 0.8, costRating: "A", costAvailability: "A-A-A", railMultiplier: [4.0, 3.5, 3.0, 2.8, 2.8, 2.5] },
   { id: "ice", label: "Internal combustion", multiplier: [null, 3.0, 2.0, 1.5, 1.3, 1.0], fuelPercent: 1, electric: false, costMultiplier: 1.0, costRating: "B", costAvailability: "A-A-A" },
+  // TO:AUE p. 62 (multipliers, no fuel, C-C-C; needs the external power pickup) and p. 229 (cost x1). Electric.
+  { id: "external", label: "Electric (external)", multiplier: [null, 1.4, 1.0, 0.8, 0.7, 0.6], fuelPercent: null, electric: true, costMultiplier: 1.0, costRating: "B", costAvailability: "C-C-C", motives: ["rail"] },
   { id: "battery", label: "Electric (battery)", multiplier: [null, null, 1.5, 1.2, 1.0, 0.8], fuelPercent: 5, electric: true, costMultiplier: 1.2, costRating: "C", costAvailability: "A-B-A" },
   { id: "fuel-cell", label: "Electric (fuel cell)", multiplier: [null, null, 1.2, 1.0, 0.9, 0.7], fuelPercent: 1.5, electric: true, costMultiplier: 1.4, costRating: "C", costAvailability: "B-C-C" },
   { id: "solar", label: "Electric (solar)", multiplier: [null, null, 5.0, 4.5, 4.0, 3.5], fuelPercent: null, electric: true, costMultiplier: 1.6, costRating: "C", costAvailability: "C-D-C" },
+  // TO:AUE p. 62 (multipliers, no fuel, D-F-E) and p. 229 (cost x2.5). Not one of the electric engines.
+  { id: "maglev", label: "MagLev", multiplier: [null, null, 0.8, 0.7, 0.6, 0.5], fuelPercent: null, electric: false, costMultiplier: 2.5, costRating: "C", costAvailability: "D-F-E", motives: ["rail"] },
   { id: "fission", label: "Fission", multiplier: [null, null, 1.75, 1.5, 1.4, 1.3], fuelPercent: null, electric: false, costMultiplier: 3.0, costRating: "C", costAvailability: "E-E-D" },
   { id: "fusion", label: "Fusion", multiplier: [null, null, 1.5, 1.0, 0.75, 0.5], fuelPercent: null, electric: false, costMultiplier: 2.0, costRating: "C", costAvailability: "C-E-D" },
 ];
@@ -195,7 +247,7 @@ export const ALTERNATE_FUEL_PERCENT = 1.25;
 
 /** Engine types a motive type cannot take (p. 127): steam only on ground wheeled, tracked, airship and naval; solar not on hover or VTOL; electric on a fixed-wing only with the prop modification. */
 export const ENGINE_BARRED: Record<SvMotiveId, SvEngineId[]> = {
-  wheeled: [], tracked: [], airship: [], naval: [],
+  wheeled: [], tracked: [], airship: [], naval: [], rail: [],
   hover: ["steam", "solar"], vtol: ["steam", "solar"], "fixed-wing": ["steam"], wige: ["steam"],
 };
 
@@ -222,7 +274,7 @@ export const SV_AIRSHIP_SI = { share: 0.02, min: 1 };
 export const SV_SPEED = { flank: 1.5, airshipStep: 0.25, airshipMaxSafe: 2 };
 
 /** Maximum armor factor, by motive type: a base of 4 and a share per ton, down (p. 134, errata for WiGE). */
-export const SV_ARMOR_MAX: Record<SvMotiveId, number> = { airship: 0.334, naval: 0.334, wige: 0.5, "fixed-wing": 1, hover: 1, vtol: 1, tracked: 2, wheeled: 2 };
+export const SV_ARMOR_MAX: Record<SvMotiveId, number> = { airship: 0.334, naval: 0.334, wige: 0.5, rail: 0.5, "fixed-wing": 1, hover: 1, vtol: 1, tracked: 2, wheeled: 2 };
 export const SV_ARMOR_BASE = 4;
 export const SV_ROTOR_MAX = 2;
 export const BARS = [2, 3, 4, 5, 6, 7, 8, 9, 10] as const;
@@ -237,6 +289,19 @@ export const SV_ARMOR_KG: Record<number, ({ kg: number; armoredOnly?: true } | n
   8: [null, null, null, { kg: 51, armoredOnly: true }, { kg: 45 }, { kg: 42 }],
   9: [null, null, null, { kg: 57, armoredOnly: true }, { kg: 51, armoredOnly: true }, { kg: 47 }],
   10: [null, null, null, { kg: 63, armoredOnly: true }, { kg: 56, armoredOnly: true }, { kg: 52, armoredOnly: true }],
+};
+/** Rail units: TO:AUE p. 69, Advanced Support Vehicle Armor Weights. Where TechManual's table has a figure this one prints the same kilograms; it prints more
+ * cells (BAR 4 to 8 at A, 6 to 10 at B, 8 to 10 at C) and no asterisk at BAR 3 A and BAR 5 B. No armor of these takes item slots. */
+export const RAIL_ARMOR_KG: Record<number, ({ kg: number; armoredOnly?: true } | null)[]> = {
+  2: [{ kg: 40 }, { kg: 25 }, { kg: 16 }, { kg: 13 }, { kg: 12 }, { kg: 11 }],
+  3: [{ kg: 60 }, { kg: 38 }, { kg: 24 }, { kg: 19 }, { kg: 17 }, { kg: 16 }],
+  4: [{ kg: 80 }, { kg: 50 }, { kg: 32 }, { kg: 26 }, { kg: 23 }, { kg: 21 }],
+  5: [{ kg: 100, armoredOnly: true }, { kg: 63 }, { kg: 40 }, { kg: 32 }, { kg: 28 }, { kg: 26 }],
+  6: [{ kg: 130, armoredOnly: true }, { kg: 75, armoredOnly: true }, { kg: 48 }, { kg: 38 }, { kg: 34 }, { kg: 32 }],
+  7: [{ kg: 180, armoredOnly: true }, { kg: 88, armoredOnly: true }, { kg: 56, armoredOnly: true }, { kg: 45 }, { kg: 40 }, { kg: 37 }],
+  8: [{ kg: 230, armoredOnly: true }, { kg: 120, armoredOnly: true }, { kg: 64, armoredOnly: true }, { kg: 51, armoredOnly: true }, { kg: 45 }, { kg: 42 }],
+  9: [null, { kg: 180, armoredOnly: true }, { kg: 100, armoredOnly: true }, { kg: 57, armoredOnly: true }, { kg: 51, armoredOnly: true }, { kg: 47 }],
+  10: [null, { kg: 250, armoredOnly: true }, { kg: 150, armoredOnly: true }, { kg: 63, armoredOnly: true }, { kg: 56, armoredOnly: true }, { kg: 52, armoredOnly: true }],
 };
 /** At Tech Rating E and F, BAR 10 armor takes the slots of Inner Sphere and Clan ferro-fibrous armor (2 and 1) (errata v8.0 to p. 134). */
 export const SV_BAR10_SLOTS: Partial<Record<TechRating, number>> = { E: 2, F: 1 };

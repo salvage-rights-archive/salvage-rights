@@ -7,6 +7,7 @@ import type { RulesLevel } from "../../data/chassis";
 import { SQUAD } from "../../data/battlearmor";
 import type { BaLocation, Body, MotiveKind, WeightClassId } from "../../data/battlearmor";
 import { DEFAULT_EDITION } from "../../data/editions";
+import type { UnitQuirk } from "../../data/quirks";
 import type { OfficialMark } from "../mech";
 
 export type BaTechBase = "inner-sphere" | "clan";
@@ -23,6 +24,18 @@ export interface BaMount {
   munition?: string;
   /** The weapon is carried in a detachable weapon pack (TO:AUE p. 99): weighed at three quarters, taking one slot, and 18,000 more. */
   pack?: true;
+  /** A squad support weapon: one trooper's, shared by the squad (kept from a MegaMek file). */
+  squadSupport?: true;
+  /** An anti-personnel weapon (an infantry weapon's row) in an anti-personnel mount or an armored glove: it weighs nothing and takes no slot (TechManual p. 271). */
+  apm?: true;
+  /** The size chosen for an item sold by size: mission equipment's kilograms. */
+  size?: number;
+  /** Set when only this trooper (from 1) carries the item. */
+  trooper?: number;
+  /** Weapon quirks (data/quirks.ts ids), kept from a MegaMek file. */
+  quirks?: string[];
+  /** The slots of an item broken up among locations (the myomer booster, TO:AUE p. 99), by location; `location` is the first of them. */
+  spread?: Partial<Record<BaLocation, number>>;
 }
 
 export interface BaRecord {
@@ -45,10 +58,11 @@ export interface BaRecord {
   ground: number;
   /** The non-ground motive system and its MP (jump boosters add to jump MP through their mounts). */
   motive: { kind: "none" | MotiveKind | (string & {}); mp: number };
-  /** The manipulator in each arm (a MANIPULATORS id); a quad has none. */
-  manipulators: { la: string; ra: string };
+  /** The manipulator in each arm (a MANIPULATORS id); a quad has none. `laSize` and `raSize` are a cargo lifter's capacity in tons, and `laAdaptor` and `raAdaptor` say the arm holds a modular equipment adaptor. */
+  manipulators: { la: string; ra: string; laSize?: number; raSize?: number; laAdaptor?: true; raAdaptor?: true };
   /** Armor points per trooper, not counting the trooper's own point. `slots` says where the armor's weapon slots are taken, by location; absent means all in the body. */
-  armor: { type: string; points: number; slots?: Partial<Record<BaLocation, number>> };
+  /** `techBase` is set only where the armor's technology is not the suit's (mixed technology); its weight and dates are then that base's. */
+  armor: { type: string; points: number; slots?: Partial<Record<BaLocation, number>>; techBase?: BaTechBase };
   mounts: BaMount[];
   /** The squad's skills as the record sheet prints them. */
   skills: { gunnery: number; antiMech: number };
@@ -58,6 +72,15 @@ export interface BaRecord {
   /** `options` are the special equipment of Level Three that suits may have (`UnitOption.id`, Maximum Tech p. 42: submersible). */
   listed?: { entry: string; option?: string; options?: string[] };
   picture?: { dataUrl: string };
+  /** The suit is built with mixed technology; `techBase` is its chassis. */
+  mixed?: true;
+  /** A quad suit's turret and its slots (items in it have the location "tu"). Kept from a MegaMek file; the construction rules here do not count it. */
+  turret?: { kind: string; slots: number };
+  /** An industrial exoskeleton, and a Clan one without HarJel. Kept from a MegaMek file; not counted here. */
+  exoskeleton?: true;
+  clanExoWithoutHarJel?: true;
+  /** Design quirks, kept from a MegaMek file. */
+  quirks?: UnitQuirk[];
 }
 
 export interface NewBaFields {
@@ -118,7 +141,7 @@ function part<T>(v: unknown, known: readonly (keyof T & string)[], fill: (o: Rec
   return { ...unknownKeys(o, known), ...fill(o) };
 }
 
-const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "shots", "munition", "pack"] as const;
+const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "shots", "munition", "pack", "squadSupport", "apm", "size", "trooper", "quirks", "spread"] as const;
 function mountOf(v: Record<string, unknown>, index: number): BaMount {
   const mount: BaMount = {
     ...unknownKeys(v, MOUNT_KEYS),
@@ -130,6 +153,12 @@ function mountOf(v: Record<string, unknown>, index: number): BaMount {
   if (isNumber(v.shots)) mount.shots = v.shots;
   if (isString(v.munition)) mount.munition = v.munition;
   if (v.pack === true) mount.pack = true;
+  if (v.squadSupport === true) mount.squadSupport = true;
+  if (v.apm === true) mount.apm = true;
+  if (isNumber(v.size)) mount.size = v.size;
+  if (isNumber(v.trooper)) mount.trooper = v.trooper;
+  if (Array.isArray(v.quirks)) mount.quirks = v.quirks.filter(isString);
+  if (isObject(v.spread)) mount.spread = Object.fromEntries(Object.entries(v.spread).filter(([, n]) => isNumber(n))) as NonNullable<BaMount["spread"]>;
   return mount;
 }
 
@@ -142,7 +171,7 @@ function officialOf(v: unknown): OfficialMark | undefined {
   return mark;
 }
 
-const RECORD_KEYS = ["schema", "id", "editionId", "name", "unitType", "techBase", "year", "era", "rulesLevel", "weightClass", "body", "troopers", "ground", "motive", "manipulators", "armor", "mounts", "skills", "official", "notes", "listed", "picture"] as const;
+const RECORD_KEYS = ["schema", "id", "editionId", "name", "unitType", "techBase", "year", "era", "rulesLevel", "weightClass", "body", "troopers", "ground", "motive", "manipulators", "armor", "mounts", "skills", "official", "notes", "listed", "picture", "mixed", "turret", "exoskeleton", "clanExoWithoutHarJel", "quirks"] as const;
 
 /**
  * Reads a record from storage, a file or an import. Every field this version knows is filled with its default where it is missing or not of
@@ -168,13 +197,25 @@ export function withDefaults(value: unknown, fallbackId = ""): BaRecord | undefi
     troopers: num(v.troopers, 4),
     ground: num(v.ground, 1),
     motive: part<BaRecord["motive"]>(v.motive, ["kind", "mp"], (o) => ({ kind: str(o.kind, "none"), mp: num(o.mp, 0) })),
-    manipulators: part<BaRecord["manipulators"]>(v.manipulators, ["la", "ra"], (o) => ({ la: str(o.la, "none"), ra: str(o.ra, "none") })),
-    armor: part<BaRecord["armor"]>(v.armor, ["type", "points", "slots"], (o) => ({ type: str(o.type, "standard"), points: num(o.points, 0), ...(slots ? { slots } : {}) })),
+    manipulators: part<BaRecord["manipulators"]>(v.manipulators, ["la", "ra", "laSize", "raSize", "laAdaptor", "raAdaptor"], (o) => ({
+      la: str(o.la, "none"),
+      ra: str(o.ra, "none"),
+      ...(isNumber(o.laSize) ? { laSize: o.laSize } : {}),
+      ...(isNumber(o.raSize) ? { raSize: o.raSize } : {}),
+      ...(o.laAdaptor === true ? { laAdaptor: true as const } : {}),
+      ...(o.raAdaptor === true ? { raAdaptor: true as const } : {}),
+    })),
+    armor: part<BaRecord["armor"]>(v.armor, ["type", "points", "slots", "techBase"], (o) => ({ type: str(o.type, "standard"), points: num(o.points, 0), ...(slots ? { slots } : {}), ...(o.techBase === "clan" || o.techBase === "inner-sphere" ? { techBase: o.techBase } : {}) })),
     mounts: Array.isArray(v.mounts) ? v.mounts.filter(isObject).map(mountOf) : [],
     skills: part<BaRecord["skills"]>(v.skills, ["gunnery", "antiMech"], (o) => ({ gunnery: num(o.gunnery, 4), antiMech: num(o.antiMech, 5) })),
     notes: isObject(v.notes) ? (Object.fromEntries(Object.entries(v.notes).filter(([, n]) => isString(n))) as Record<string, string>) : {},
   };
   if (isString(v.era)) record.era = v.era;
+  if (v.mixed === true) record.mixed = true;
+  if (isObject(v.turret) && isString(v.turret.kind)) record.turret = { kind: v.turret.kind, slots: num(v.turret.slots, 0) };
+  if (v.exoskeleton === true) record.exoskeleton = true;
+  if (v.clanExoWithoutHarJel === true) record.clanExoWithoutHarJel = true;
+  if (Array.isArray(v.quirks)) record.quirks = v.quirks.filter((q): q is UnitQuirk => isObject(q) && isString(q.id));
   if (RULES_LEVELS.some((l) => l.id === v.rulesLevel)) record.rulesLevel = v.rulesLevel as RulesLevel;
   if (isObject(v.listed) && isString(v.listed.entry)) record.listed = { entry: v.listed.entry, ...(isString(v.listed.option) ? { option: v.listed.option } : {}), ...(Array.isArray(v.listed.options) && v.listed.options.some(isString) ? { options: v.listed.options.filter(isString) } : {}) };
   const official = officialOf(v.official);

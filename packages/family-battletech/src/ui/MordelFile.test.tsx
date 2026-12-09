@@ -3,8 +3,9 @@ import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, RouterProvider, Routes, createMemoryRouter, useLocation } from "react-router";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { BLK, CRAWLER, STRIDER } from "../rules/mordel-files.fixtures";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { BLK, CRAWLER, STRIDER, TANK_BLK } from "../rules/mordel-files.fixtures";
+import { openVehicleStorage } from "./vehicle/storage";
 import EditorPage from "./EditorPage";
 import HomePage from "./HomePage";
 import { openFamilyStorage } from "./storage";
@@ -18,12 +19,25 @@ afterEach(cleanup);
 
 const file = (text: string, name: string) => new File([text], name, { type: "text/plain" });
 
+/** Stands in for the vehicle editor: where the page went, and the notes it was sent. */
+function Where() {
+  const location = useLocation();
+  const state = location.state as { notes?: string[] } | null;
+  return (
+    <>
+      <p data-testid="where">{location.pathname + location.search}</p>
+      <p data-testid="notes">{(state?.notes ?? []).join(" | ")}</p>
+    </>
+  );
+}
+
 function renderClassic() {
   const router = createMemoryRouter(
     [
       { path: "/battletech/classic/home", element: <HomePage /> },
       { path: "/battletech/classic/editor", element: <EditorPage /> },
       { path: "/battletech/alpha-strike/home", element: <p>Alpha Strike home</p> },
+      { path: "/battletech/classic/vehicle-editor", element: <Where /> },
     ],
     { initialEntries: ["/battletech/classic/home"] },
   );
@@ -34,7 +48,7 @@ describe("Importing a Mordel file on the Classic home", () => {
   it("opens a 'Mech file in the editor unsaved, credits the unnamed member, and keeps it only when Save is pressed", async () => {
     const user = userEvent.setup();
     renderClassic();
-    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(STRIDER, "Test_Strider_TS-1.mtf"));
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(STRIDER, "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: "Test Strider TS-1" })).toBeTruthy();
     expect(screen.getByText("This 'Mech is not saved yet. Review it, then press Save.")).toBeTruthy();
     expect(screen.getByText("Designed by a mordel.net member on mordel.net")).toBeTruthy();
@@ -48,13 +62,73 @@ describe("Importing a Mordel file on the Classic home", () => {
     });
   });
 
-  it("says plainly that a vehicle file cannot be built in Classic and offers the Alpha Strike route", async () => {
+  it("opens an OmniMek file that marks its pods as a saved chassis, and the editor offers it back as a MegaMekLab file", async () => {
+    const user = userEvent.setup();
+    const omni = STRIDER.replace("Config:Biped", "Config:Biped OmniMek").replace("Left Arm:\nShoulder\nUpper Arm Actuator\nLower Arm Actuator\nMedium Laser", "Left Arm:\nShoulder\nUpper Arm Actuator\nLower Arm Actuator\nMedium Laser (OMNIPOD)");
+    renderClassic();
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(omni, "Test_Strider_TS-1.mtf"));
+    expect(await screen.findByRole("heading", { level: 1, name: /Test Strider/ })).toBeTruthy();
+    // The chassis is saved as the editor opens; wait for the store, as the test above does.
+    await waitFor(async () => {
+      expect(await (await openFamilyStorage()).list()).toHaveLength(1);
+    });
+    const saved = await (await openFamilyStorage()).list();
+    expect(saved[0]?.chassis).toBeDefined();
+    const made: string[] = [];
+    const create = vi.spyOn(URL, "createObjectURL").mockImplementation((blob) => {
+      void (blob as Blob).text().then((t) => made.push(t));
+      return "blob:x";
+    });
+    await user.click(screen.getByRole("button", { name: "Download for MegaMekLab (.mtf)" }));
+    await waitFor(() => {
+      expect(made.join("")).toMatch(/^Config:Biped OmniMek$/m);
+    });
+    expect(made.join("")).toMatch(/\(OMNIPOD\)/);
+    create.mockRestore();
+  });
+
+  it("alerts the player when a 'Mech downloaded for MegaMekLab will not convert cleanly", async () => {
     const user = userEvent.setup();
     renderClassic();
-    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(BLK, "Test_Crawler.blk.txt"));
-    expect(await screen.findByText(/no vehicle builder yet/)).toBeTruthy();
-    await user.click(screen.getByRole("link", { name: "Go to the Alpha Strike home" }));
-    expect(await screen.findByText("Alpha Strike home")).toBeTruthy();
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(STRIDER, "Test_Strider_TS-1.mtf"));
+    expect(await screen.findByRole("heading", { level: 1, name: /Test Strider/ })).toBeTruthy();
+    await user.clear(screen.getByLabelText("Year"));
+    const create = vi.spyOn(URL, "createObjectURL").mockImplementation(() => "blob:x");
+    await user.click(screen.getByRole("button", { name: "Download for MegaMekLab (.mtf)" }));
+    expect(screen.getByText(/^This unit does not convert cleanly\./).textContent).toMatch(/the file says 3150/);
+    create.mockRestore();
+  });
+
+  it("saves a vehicle file in the vehicle store and opens the vehicle editor with the import notes", async () => {
+    const user = userEvent.setup();
+    renderClassic();
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(TANK_BLK, "Test_Roller_TR-2.blk"));
+    const where = await screen.findByTestId("where");
+    const saved = await (await openVehicleStorage()).list();
+    expect(saved).toHaveLength(1);
+    expect(where.textContent).toBe(`/battletech/classic/vehicle-editor?id=${saved[0]?.id ?? ""}`);
+    expect(saved[0]?.record).toMatchObject({ tons: 30, motive: "wheeled", name: { chassis: "Test Roller", model: "TR-2" } });
+    expect(screen.getByTestId("notes").textContent).toContain("Frobnicator 9000 is not in our equipment table.");
+    expect(await (await openFamilyStorage()).list()).toEqual([]);
+  });
+
+  it("opens an OmniVehicle's file as a chassis whose configuration holds the items the file marks as pods", async () => {
+    const user = userEvent.setup();
+    renderClassic();
+    const omni = TANK_BLK.replace("Medium Laser\n", "Medium Laser:OMNI\n").replace("<source>", "<omni>\n1\n</omni>\n\n<source>");
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(omni, "Test_Roller_TR-2.blk"));
+    const where = await screen.findByTestId("where");
+    const id = where.textContent.split("id=")[1] ?? "";
+    const chassis = await (await openVehicleStorage()).getChassis(id);
+    expect(chassis?.configurations[0]?.mounts.map((m) => m.name)).toEqual(["Medium Laser"]);
+  });
+
+  it("refuses a file of a kind it does not build, with a plain message", async () => {
+    const user = userEvent.setup();
+    renderClassic();
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(TANK_BLK.replace("<UnitType>\nTank", "<UnitType>\nFrobship"), "x.blk"));
+    expect(await screen.findByText(/This file holds a Frobship unit/)).toBeTruthy();
+    expect(await (await openVehicleStorage()).list()).toEqual([]);
   });
 });
 
@@ -89,6 +163,21 @@ describe("Importing a Mordel Alpha Strike conversion", () => {
   });
 });
 
+describe("Importing a Mordel file under Master Rules (1998)", () => {
+  it("opens the draft with what the edition lacks of it, as the Mordel import page says it (plan 1998, task 13)", async () => {
+    const user = userEvent.setup();
+    await (await openFamilyStorage()).setEdition("master-rules-1998");
+    renderClassic();
+    await waitFor(() => {
+      expect(screen.getByLabelText<HTMLSelectElement>("Edition").value).toBe("master-rules-1998");
+    });
+    // The Strider with its autocannon made a Rotary AC/5, which no list of the 1998 book holds.
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(STRIDER.replaceAll("AC/5", "Rotary AC/5"), "Test_Strider_TS-1.mtf"));
+    expect(await screen.findByRole("heading", { level: 1, name: "Test Strider TS-1" })).toBeTruthy();
+    expect(await screen.findByText("Not in Master Rules (1998): Rotary AC/5.")).toBeTruthy();
+  });
+});
+
 describe("Importing a Mordel file under Master Rules, Revised", () => {
   it("keeps the stored edition, and saves the 'Mech with no year, no era and level Standard", async () => {
     const user = userEvent.setup();
@@ -98,7 +187,7 @@ describe("Importing a Mordel file under Master Rules, Revised", () => {
     await waitFor(() => {
       expect(screen.getByLabelText<HTMLSelectElement>("Edition").value).toBe("master-rules-revised");
     });
-    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(STRIDER, "Test_Strider_TS-1.mtf"));
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(STRIDER, "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: "Test Strider TS-1" })).toBeTruthy();
     expect((screen.getByLabelText("Rules level") as HTMLSelectElement).value).toBe("standard"); // the edition has Level Two and Level Three now
     await user.click(screen.getByRole("button", { name: "Save" }));

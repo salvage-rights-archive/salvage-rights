@@ -243,6 +243,10 @@ describe("fitting a unit to its own edition", () => {
     expect(importEdition(MR, "protomech")).toEqual({ editionId: MR });
     expect(importEdition(MR, "industrialmech").note).toContain("IndustrialMechs");
   });
+  it("names the family in the note as a reader would, not by its id", () => {
+    const words = (family: string) => /does not build (.*), so this one/.exec(importEdition("compendium-1990", family).note ?? importEdition("third-edition", family).note ?? "")?.[1];
+    expect(["vehicle", "support-vehicle", "lam", "quadvee"].map(words)).toEqual(["combat vehicles", "Support Vehicles", "Land-Air 'Mechs", "QuadVees"]);
+  });
 });
 
 describe("where a unit may be copied", () => {

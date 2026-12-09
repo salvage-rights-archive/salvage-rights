@@ -82,6 +82,28 @@ describe("The Gothic force page", () => {
     expect(texts.some((t) => t.includes("PXH-1T") && t.includes("Pilot 2"))).toBe(true);
   });
 
+  it("offers Quirks in play on the sheets when a 'Mech in the force has a design quirk, and adds its page of quirk effects", async () => {
+    localStorage.removeItem("bt-quirks-in-play");
+    await seed();
+    const box = gothicBoxMechs(await loadCatalog());
+    await (await openFamilyStorage()).save({ ...(box.find((r) => r.name.model === "PXH-1T") ?? box[0]!), id: "mech-1", quirks: [{ id: "rugged_1" }] });
+    const { user } = await show(userEvent.setup());
+    await user.click(screen.getByRole("button", { name: "Print all sheets" }));
+    await screen.findByRole("heading", { level: 1, name: "Test Lance record sheets" });
+    expect(screen.queryByRole("region", { name: /quirks in play$/ })).toBeNull();
+    await user.click(screen.getByLabelText("Quirks in play"));
+    expect(screen.getAllByRole("region", { name: /quirks in play$/ })).toHaveLength(1);
+    localStorage.removeItem("bt-quirks-in-play");
+  });
+
+  it("does not offer Quirks in play when no 'Mech in the force has a quirk", async () => {
+    await seed();
+    const { user } = await show(userEvent.setup());
+    await user.click(screen.getByRole("button", { name: "Print all sheets" }));
+    await screen.findByRole("heading", { level: 1, name: "Test Lance record sheets" });
+    expect(screen.queryByLabelText("Quirks in play")).toBeNull();
+  });
+
   it("keeps a saved force across a reload", async () => {
     await seed();
     const { user } = await show(userEvent.setup());

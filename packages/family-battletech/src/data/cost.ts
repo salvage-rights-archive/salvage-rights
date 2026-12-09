@@ -149,15 +149,17 @@ export const ENGINE_COST: Sourced & { divisor: number; rows: Record<string, { pe
     xxl: { perRating: 100_000, cite: { book: TO, page: 219 } },
     "xxl-clan": { perRating: 100_000, cite: { book: TO, page: 219 } },
     "prototype-xl": { perRating: 100_000, cite: { book: IO, page: 211 } },
-    // The large engines of Maximum Tech, Revised (Combined Engines Table, printed p. 58): twice the cost of the smaller ones, cumulative for the extralight and XXL kinds; only that edition has them.
-    large: { perRating: 10_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
-    "large-xl": { perRating: 40_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
-    "large-xl-clan": { perRating: 40_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
-    "large-xxl": { perRating: 200_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
-    "large-xxl-clan": { perRating: 200_000, cite: { book: "Maximum Tech, Revised", page: 58 } },
-    "large-ice": { perRating: 2_500, cite: { book: "Maximum Tech, Revised", page: 58 } },
+    // The large engines, TO:AUE p. 219 (read against the page image): twice the cost of the smaller kind. Maximum Tech, Revised (Combined Engines Table, printed p. 58) prints the same figures,
+    // less the large light engine.
+    large: { perRating: 10_000, cite: { book: TO, page: 219 } },
+    "large-light": { perRating: 30_000, cite: { book: TO, page: 219 } },
+    "large-xl": { perRating: 40_000, cite: { book: TO, page: 219 } },
+    "large-xl-clan": { perRating: 40_000, cite: { book: TO, page: 219 } },
+    "large-xxl": { perRating: 200_000, cite: { book: TO, page: 219 } },
+    "large-xxl-clan": { perRating: 200_000, cite: { book: TO, page: 219 } },
+    "large-ice": { perRating: 2_500, cite: { book: TO, page: 219 } },
     "ice-low-tech": { perRating: 1_250, cite: { book: "Maximum Tech, Revised", page: 58 } },
-    // Non-fusion engines, printed p.278 (a BattleMech may not use them; an IndustrialMech may)
+    // Non-fusion engines, printed p.278 (a BattleMech may not use them; an IndustrialMech may). TO:AUE p. 219 prices the combat vehicle fuel cell and fission engines the same.
     ice: { perRating: 1_250 },
     "fuel-cell": { perRating: 3_500 },
     fission: { perRating: 7_500 },
@@ -274,7 +276,7 @@ export const CONFIGURATION_COST: Record<string, { structureFactor?: number; conv
 // (printed p.282). A catalog row with no key here is reported as unpriced, never guessed.
 // ---------------------------------------------------------------------------------------------------------------
 /** C-bills each; or per whole ton of the item's weight; or per ton of the 'Mech (the book's "xTT" formulas: spikes are 50 x tonnage). */
-export type Price = number | { perAmount: number } | { perTon: number } | { perUnitTon: number } | { perUnitTonSquared: number } | { perRating: number } | { perWeight: number; base?: number };
+export type Price = number | { perAmount: number } | { perTon: number } | { perUnitTon: number } | { perUnitTonSquared: number } | { perUnitTonAmountSquared: number } | { perRating: number } | { perWeight: number; base?: number };
 // `perWeight` is C-bills for each ton of the item's own weight, not rounded to whole tons (a turret: 5,000 x the turret's tonnage), plus `base` where the table prints one (the drone operating system).
 interface PriceGroup extends Sourced {
   prices: Record<string, Price>;
@@ -563,8 +565,10 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     cite: { book: TM, page: 292 },
     checked: "page",
     prices: {
-      "searchlight": 2_000, "ejection-seat": 25_000, "extended-fuel-tank": { perTon: 500 }, "communications-equipment": { perTon: 10_000 },
-      "cargo-standard": 0, "cargo-liquid": { perTon: 100 }, "cargo-insulated": { perTon: 250 },
+      "searchlight": 2_000, "searchlight-handheld": 500, "ejection-seat": 25_000, "extended-fuel-tank": { perTon: 500 }, "communications-equipment": { perTon: 10_000 },
+      "cargo-standard": 0, "cargo-liquid": { perTon: 100 }, "cargo-insulated": { perTon: 250 }, "cargo-refrigerated": { perTon: 200 }, "cargo-livestock": { perTon: 2_500 },
+      // The external stores hardpoint's price is not charged to a fighter, which carries them free (p. 294 note).
+      "external-stores-hardpoint": 5_000, "manipulator": 7_500, "refueling-drogue": 25_000, "fluid-suction-system": 25_000,
       "ladder": { perAmount: 5 }, "cargo-container": 0, "dumper": 5_000, "paramedic-equipment": 7_500,
     },
   },
@@ -589,6 +593,18 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     cite: { book: TM, page: 297 },
     checked: "page",
     prices: { "ba-ap-gauss-rifle": 10000, "ba-bearhunter-superheavy-ac": 11250, "ba-er-micro-laser": 10000, "ba-micro-pulse-laser": 12500, "ba-heavy-small-laser": 20000, "ba-heavy-medium-laser": 100000, "ba-bomb-rack": 30000, "ba-advanced-srm-1": 15000, "ba-advanced-srm-2": 30000, "ba-advanced-srm-3": 45000, "ba-advanced-srm-4": 60000, "ba-advanced-srm-5": 75000, "ba-advanced-srm-6": 90000 },
+  },
+  {
+    // TechManual p.297: the anti-personnel weapon mount and mission equipment (printed as 0). A battle armor one-shot launcher takes half its launcher's price (rules/cost.ts).
+    cite: { book: TM, page: 297 },
+    checked: "page",
+    prices: { "ba-ap-mount": 500, "ba-mission-equipment": 0 },
+  },
+  {
+    // IO:AE p.215: the battle armor advanced point defense system; its magazine's price (500) is not kept, like other ammunition (TechManual p.282).
+    cite: { book: IO, page: 215 },
+    checked: "page",
+    prices: { "ba-apds": 50_000 },
   },
   {
     // TechManual p.298 (Additional Battle Armor Weapons and Equipment, continued): the fixed-weight items; one price for both tech bases
@@ -621,10 +637,60 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     prices: { turret: { perWeight: 5_000 } },
   },
   {
-    // Tactical Operations: Advanced Units and Equipment, Construction Data table (printed p. 219): 5,000 + (10,000 x item tonnage).
+    // Tactical Operations: Advanced Units and Equipment, Construction Data table (printed p. 219): the drone operating system 5,000 + (10,000 x item tonnage), the
+    // drone carrier control system and the amphibious chassis 10,000 x item tonnage, the escape pod 10,000; the flotation hull's price is the vehicle's final cost
+    // x 1.25 (data/vehicle.ts VEHICLE_CHASSIS_COST), so the item itself is 0.
     cite: { book: TO, page: 219 },
     checked: "page",
-    prices: { "drone-operating-system": { base: 5_000, perWeight: 10_000 } },
+    prices: {
+      "drone-operating-system": { base: 5_000, perWeight: 10_000 }, "drone-carrier-control-system": { perWeight: 10_000 },
+      "limited-amphibious": { perWeight: 10_000 }, "fully-amphibious": { perWeight: 10_000 }, "flotation-hull": 0, "combat-vehicle-escape-pod": 10_000,
+    },
+  },
+  {
+    // The vehicular jump jets: 200 x the unit's tons x the Jump MP squared (TO:AUE printed p. 223, the note to the Construction Data table); a jet is a Jump MP.
+    cite: { book: TO, page: 223 },
+    checked: "page",
+    prices: { "vehicular-jump-jets": { perUnitTonAmountSquared: 200 } },
+  },
+  {
+    // Interstellar Operations: Alternate Eras, construction data (printed p. 215): the smart robotic control system 5,000 + (10,000 x item tonnage).
+    cite: { book: "Interstellar Operations: Alternate Eras", page: 215 },
+    checked: "page",
+    prices: {
+      "smart-robotic-control-system": { base: 5_000, perWeight: 10_000 },
+      // The improved form is priced on its larger weight; the shielded aerospace, SDS and Caspar II rows and the self-destruct system have their own lines.
+      "improved-smart-robotic-control-system": { base: 5_000, perWeight: 10_000 },
+      "improved-shielded-aerospace-srcs": { base: 6_250, perWeight: 12_500 },
+      "sds-drone-control-system": { base: 500_000, perWeight: 50_000 },
+      "improved-sds-drone-control-system": { base: 500_000, perWeight: 50_000 },
+      "caspar-ii-control-system": { base: 50_000, perWeight: 20_000 },
+      "improved-caspar-ii-control-system": { base: 50_000, perWeight: 20_000 },
+      "sds-self-destruct-system": 1_000_000,
+    },
+  },
+  {
+    // A Time of War p.275 (Support Energy Weapons: the man-portable light TAG)
+    cite: { book: "A Time of War", page: 275 },
+    checked: "page",
+    prices: { "inf-tag": 40_000 },
+  },
+  {
+    // Handbook: House Liao p.147 (Capellan Confederation Equipment Table)
+    cite: { book: "Handbook: House Liao", page: 147 },
+    checked: "page",
+    prices: { "inf-rifle-striker-carbine": 875 },
+  },
+  {
+    // A Time of War Companion p.174 (Archaic and Vintage Weapons) and p.176 (Advanced Personal Weapons)
+    cite: { book: "A Time of War Companion", page: 176 },
+    checked: "page",
+    prices: { "inf-gauss-rifle-gungnir-heavy-support": 15_000, "inf-support-ppc-snub-nose": 60_000 },
+  },
+  {
+    cite: { book: "A Time of War Companion", page: 174 },
+    checked: "page",
+    prices: { "inf-wire-guided-missile-launcher": 800_000 },
   },
   {
     // TechManual pp.298-301 (Conventional Infantry Weapons: the weapon's price; the clip's price is in the row's `infantry.clip`)
@@ -693,12 +759,46 @@ export const MUNITION_PRICE: Sourced & { rows: Record<string, { perTon: number }
     "ammo-copperhead-long-tom": { times: 1.5 }, "ammo-copperhead-sniper": { times: 1.5 }, "ammo-copperhead-thumper": { times: 1.5 },
     "ammo-thunder-fascam-artillery": { times: 1.5 }, "ammo-arrow-iv-illumination": { times: 0.5 }, "ammo-illumination-artillery": { times: 0.5 },
     "ammo-arrow-iv-smoke": { times: 0.5 }, "ammo-smoke-artillery": { times: 0.5 }, "ammo-arrow-iv-laser-inhibiting": { times: 4 }, "ammo-inferno-iv": { times: 1 },
-    "ammo-thunder-active-iv": { times: 3 }, "ammo-thunder-vibrabomb-iv": { times: 2 },
+    "ammo-thunder-active-iv": { times: 3 }, "ammo-thunder-vibrabomb-iv": { times: 2 }, "ammo-artemis-v-capable": { times: 5 },
     // Fuel-air shells (IO:AE printed p. 217, Additional Alternate Era Weapons and Equipment, Thermobaric Weapons): three times the standard shell of the weapon.
     "ammo-fuel-air-arrow-iv": { times: 3 }, "ammo-fuel-air-thumper": { times: 3 }, "ammo-fuel-air-sniper": { times: 3 }, "ammo-fuel-air-long-tom": { times: 3 },
     "ammo-fuel-air-thumper-cannon": { times: 3 }, "ammo-fuel-air-sniper-cannon": { times: 3 }, "ammo-fuel-air-long-tom-cannon": { times: 3 },
   },
 };
+
+/**
+ * Capital, sub-capital and screen ammunition: what a reload costs, in C-bills, read against the page images. Ammunition is not added to a unit's cost (TechManual p. 282).
+ * `per` is what the figure is for. TO:AUE's construction tables (printed pp. 221 and 223) price a ton of ammunition (the note under p. 223), the sub-capital missiles
+ * with the rest. TechManual's Heavy Weapon Ammunition table (printed p. 296) prints two figures, a ton's and a shot's, and for the capital missiles and the screen
+ * only the shot's ("NA / 20,000"), so those are a missile each; an AR10 missile costs what the missile does ("As Missile"). Keys are the catalog ids' stems.
+ */
+export const CAPITAL_AMMO_PRICE: (Sourced & { per: "ton" | "shot"; prices: Record<string, number> })[] = [
+  {
+    cite: { book: TO, page: 221 },
+    checked: "page",
+    per: "ton",
+    prices: {
+      "ammo-nac-10": 30_000, "ammo-nac-20": 60_000, "ammo-nac-25": 75_000, "ammo-nac-30": 90_000, "ammo-nac-35": 105_000, "ammo-nac-40": 120_000,
+      "ammo-light-n-gauss": 45_000, "ammo-medium-n-gauss": 75_000, "ammo-heavy-n-gauss": 90_000,
+      "ammo-light-mass-driver": 150_000, "ammo-medium-mass-driver": 300_000, "ammo-heavy-mass-driver": 600_000,
+    },
+  },
+  {
+    cite: { book: TO, page: 223 },
+    checked: "page",
+    per: "ton",
+    prices: { "ammo-light-scc": 10_000, "ammo-medium-scc": 18_000, "ammo-heavy-scc": 25_000, "ammo-piranha": 15_000, "ammo-stingray": 19_000, "ammo-swordfish": 25_000, "ammo-manta-ray": 30_000 },
+  },
+  {
+    cite: { book: TM, page: 296 },
+    checked: "page",
+    per: "shot",
+    prices: {
+      "ammo-killer-whale": 20_000, "ammo-white-shark": 14_000, "ammo-barracuda": 8_000, "ammo-ar-10-killer-whale": 20_000, "ammo-ar-10-white-shark": 14_000, "ammo-ar-10-barracuda": 8_000,
+      "ammo-kraken-t": 55_000, "ammo-killer-whale-t": 17_000, "ammo-white-shark-t": 12_000, "ammo-barracuda-t": 7_000, "ammo-screen-launcher": 10_000,
+    },
+  },
+];
 
 /**
  * Mine types (TO:AUE printed p. 227, Heavy Weapons Ammunition Construction Data, Mines; read against the page image): C-bills for each 5 points of minefield. A mine dispenser

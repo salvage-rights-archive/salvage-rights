@@ -3,7 +3,7 @@
 // Point with its type, skills, movement, weapons, the four capability boxes, a row for each trooper with its own point then its armor points, and the
 // armor line), with the Leg Attacks and Swarm Attacks tables beside it. No logo or art. Pure: it reads nothing but its props; the sheet is paper.
 import { armorTypeOf, unitWord, weightClassOf } from "../../data/battlearmor";
-import { build, figuresOf, locationName, shotsOf, carriesShots } from "../../rules/battlearmor/construct";
+import { build, figuresOf, isApWeapon, locationName, shotsOf, carriesShots } from "../../rules/battlearmor/construct";
 import { officialState } from "../../rules/battlearmor/checks";
 import { battleValue } from "../../rules/battlearmor/bv";
 import type { BaRecord } from "../../rules/battlearmor/record";
@@ -40,7 +40,9 @@ export function linesOf(record: BaRecord, catalog: Catalog): { weapons: Line[]; 
     const { row } = figures;
     const name = nameWithMunition(row.name.replace(/ \(Battle Armor\)$/, ""), row, mount.munition, catalog, record.editionId);
     const where = locationName(mount.location);
-    if (row.kind === "weapon") {
+    if (isApWeapon(mount, row)) {
+      items.push(`${name} (anti-personnel)${mount.location === "" ? "" : `, ${where}`}`);
+    } else if (row.kind === "weapon") {
       const label = carriesShots(row) ? `${name} (${String(shotsOf(mount))} shots), ${where}` : `${name}, ${where}`;
       weapons.push({ label, damage: row.damage ?? "-", range: (row.range ?? [0, 0, 0, 0]).map(dash) });
     } else items.push(`${name}, ${where}`);

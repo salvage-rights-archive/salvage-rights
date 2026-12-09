@@ -87,6 +87,8 @@ export interface EquipmentRow {
   /** The fixed-count mounts are parts of one item: its weight (a number or a formula) is the whole item's, shared equally between the
    * mounts, and it is priced once. Absent: each mount is a whole item (an actuator enhancement on each leg). */
   splitWeight?: true;
+  /** The bodies on which every mount of the item must face the rear: a four-legged 'Mech, and the cockpits named (chassis cockpit ids). */
+  rearOnlyOn?: { quad?: true; cockpits?: string[] };
   /** The unit types that may mount the item (data/units.ts); absent means a BattleMech and an IndustrialMech. */
   units?: UnitId[];
   /** What differs for another unit type where the book prints a separate column (weight, slots, heat, damage, range). */
@@ -226,6 +228,10 @@ export function expand(groups: EquipmentGroup[]): EquipmentRow[] {
   return rows;
 }
 
+/** Whether an item draws on a unit's power as a heavy energy weapon does, wanting power amplifiers from an engine that is not fusion or fission (and, on a unit with no heat
+ * scale, heat sinks): the energy weapons, save the vehicle flamer, which fires as one in play and needs neither (TechManual p. 218). */
+export const needsEnergy = (row: EquipmentRow): boolean => !/^vehicle-flamer-(is|clan)$/.test(row.id) && (row.heavyEnergy === true || (row.kind === "weapon" && groupOf(row).id === "energy"));
+
 export interface Catalog {
   all(): EquipmentRow[];
   byId(id: string): EquipmentRow | undefined;
@@ -307,7 +313,21 @@ export function heatSinkTypeOf(row: Pick<EquipmentRow, "id" | "techBase">): stri
 
 const normalize = (name: string) => name.toLowerCase().replace(/[\s\-/.]/g, "");
 
-export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}, changes: EditionChanges = {}): Catalog {
+/**
+ * Ammunition goes where its weapon goes: the construction tables print the unit columns (TechManual p. 341 on, the CV column of each; TO:AUE pp. 217-227; IO:AE pp. 211-215) on the weapon's line,
+ * not on its ammunition's. An ammunition row that names no units of its own takes its weapon's (the row id less "ammo-" and the munition words); one whose weapon is not in the catalog keeps the default.
+ */
+export function withAmmoUnits(rows: readonly EquipmentRow[]): EquipmentRow[] {
+  const ids = new Map(rows.map((r) => [r.id, r]));
+  return rows.map((r) => {
+    if (r.kind !== "ammunition" || r.units !== undefined || !r.id.startsWith("ammo-")) return r;
+    const weapon = ids.get(r.id.slice("ammo-".length)) ?? ids.get(ammoFamily(r.id).slice("ammo-".length));
+    return weapon?.units === undefined || weapon.kind === "ammunition" ? r : { ...r, units: [...weapon.units] };
+  });
+}
+
+export function createCatalog(given: EquipmentRow[], overlays: Overlays = {}, changes: EditionChanges = {}): Catalog {
+  const rows = withAmmoUnits(given);
   const inEdition = (row: EquipmentRow, editionId: string) => seenIn(row, editionId, overlays, changes);
   const byId = new Map(rows.map((r) => [r.id, r]));
   const names = new Map<string, EquipmentRow>();
@@ -359,7 +379,7 @@ export function createCatalog(rows: EquipmentRow[], overlays: Overlays = {}, cha
     const capacity = !superheavyOf(record) ? undefined : row.kind === "heat-sink" ? (SUPERHEAVY.heatSinksPerCell[heatSinkTypeOf(row)] ?? 1) : row.kind === "ammunition" ? SUPERHEAVY.ammoPerCell : undefined;
     const pack = capacity !== undefined && capacity > 1 ? { pack: { key: row.kind === "ammunition" ? ammoFamily(row.id) : row.id, capacity } } : {};
     // An energy weapon is what an IndustrialMech's power amplifiers are a share of (the picker's Energy weapons group).
-    return row.heavyEnergy || (row.kind === "weapon" && groupOf(row).id === "energy") ? ({ tons, slots, energy: true, ...pack } satisfies MountFacts) : ({ tons, slots, ...pack } satisfies MountFacts);
+    return needsEnergy(row) ? ({ tons, slots, energy: true, ...pack } satisfies MountFacts) : ({ tons, slots, ...pack } satisfies MountFacts);
   };
 
   const catalog: Catalog = {
@@ -448,8 +468,8 @@ function locationRank(record: MechRecord, location: LocationCode | null): number
  * by name; unplaced mounts come last with location "—". Mounts of other kinds appear only when their row has a range
  * or a damage. A figure the row lacks, and every figure of an unmatched mount, prints as an em dash; a range band of 0
  * (the book's dash) also prints as one. */
-export function inventoryLines(record: MechRecord, catalog: Catalog): InventoryLine[] {
-  const groups = new Map<string, { qty: number; name: string; location: LocationCode | null; second?: LocationCode; rear: boolean; row: EquipmentRow | undefined }>();
+export function inventoryLines(record: MechRecord, catalog: Catalog, heatOf?: (mount: MechRecord["mounts"][number], printed: string) => string): InventoryLine[] {
+  const groups = new Map<string, { qty: number; name: string; location: LocationCode | null; second?: LocationCode; rear: boolean; row: EquipmentRow | undefined; heat: string }>();
   for (const mount of record.mounts) {
     if (mount.part) continue;
     const row = mount.equipmentId === null ? undefined : catalog.rowFor(mount.equipmentId, record.editionId);
@@ -461,14 +481,19 @@ export function inventoryLines(record: MechRecord, catalog: Catalog): InventoryL
     const split = splitOf(mount)?.location;
     const pair = split === undefined || split === mount.location ? undefined : [mount.location, split].sort((a, b) => locationRank(record, a) - locationRank(record, b));
     const [location, second] = pair ? [pair[0] ?? null, pair[1] ?? undefined] : [mount.location, undefined];
-    const key = `${location ?? "-"}${second ? `/${second}` : ""}${rear ? "(R)" : ""}|${mount.equipmentId ?? `?${mount.name}`}`;
+    // A physical weapon that makes no heat (a hatchet, a sword) prints a dash, as the published sheets do; a gun's 0 stays 0.
+    const physical = row !== undefined && Object.hasOwn(PHYSICAL_BV.rows, row.id);
+    const printed = row?.heatRoll !== undefined ? row.heatRoll : row?.heat === undefined || (physical && row.heat === 0) ? DASH : String(row.heat);
+    // `heatOf` is the sheet's own change to one weapon's figure; weapons whose figures then differ are lines of their own.
+    const heat = heatOf?.(mount, printed) ?? printed;
+    const key = `${location ?? "-"}${second ? `/${second}` : ""}${rear ? "(R)" : ""}|${mount.equipmentId ?? `?${mount.name}`}|${heat}`;
     const group = groups.get(key);
     if (group) group.qty += 1;
-    else groups.set(key, { qty: 1, name: row?.name ?? mount.name, location, ...(second ? { second } : {}), rear, row });
+    else groups.set(key, { qty: 1, name: row?.name ?? mount.name, location, ...(second ? { second } : {}), rear, row, heat });
   }
   return [...groups.values()]
     .sort((a, b) => locationRank(record, a.location) - locationRank(record, b.location) || Number(a.rear) - Number(b.rear) || a.name.localeCompare(b.name))
-    .flatMap(({ qty, name, location: inner, second, rear, row }): InventoryLine[] => {
+    .flatMap(({ qty, name, location: inner, second, rear, row, heat }): InventoryLine[] => {
       const where = inner !== null && second ? `${inner}/${second}` : inner;
       const location = where !== null && rear ? `${where}(R)` : where;
       const bands = (range: EquipmentRow["range"]) => ({
@@ -482,9 +507,6 @@ export function inventoryLines(record: MechRecord, catalog: Catalog): InventoryL
         return physical === undefined || physical === "talons" ? (r?.damage ?? DASH) : String(typeof physical === "number" ? physical : physicalDamage(physical, record.tons));
       };
       const modes = row?.modes;
-      // A physical weapon that makes no heat (a hatchet, a sword) prints a dash, as the published sheets do; a gun's 0 stays 0.
-      const physical = row !== undefined && Object.hasOwn(PHYSICAL_BV.rows, row.id);
-      const heat = row?.heatRoll !== undefined ? row.heatRoll : row?.heat === undefined || (physical && row.heat === 0) ? DASH : String(row.heat);
       // A multi-mode launcher prints its name and heat, then one line per mode with that mode's damage and ranges.
       const first: InventoryLine = modes
         ? { qty, name, location: location ?? DASH, heat, damage: "", min: "", short: "", medium: "", long: "" }
@@ -514,6 +536,8 @@ const shortMunition = (name: string) => name.replace(/ Ammo$/, "").replace(/ (Mi
  * too when the row has no figure. Items come in the order of their first bin. */
 export function ammoLines(record: MechRecord, catalog: Catalog): AmmoLine[] {
   const totals = new Map<string, AmmoLine & { tons: number }>();
+  // The standard ammunition each special munition's bins are loaded as (`Mount.loadedAs`), where every bin of it says.
+  const loaded = new Map<string, Set<string | undefined>>();
   for (const mount of record.mounts) {
     const row = mount.equipmentId === null ? undefined : catalog.rowFor(mount.equipmentId, record.editionId);
     if (row?.kind !== "ammunition") continue;
@@ -523,11 +547,15 @@ export function ammoLines(record: MechRecord, catalog: Catalog): AmmoLine[] {
     entry.tons += tons;
     if (perBin !== undefined) entry.shots = (entry.shots ?? 0) + perBin;
     totals.set(row.id, entry);
+    loaded.set(row.id, (loaded.get(row.id) ?? new Set()).add(mount.loadedAs));
   }
   return [...totals.entries()].map(([id, { tons, ...line }]): AmmoLine => {
     const seen = catalog.rowFor(id, record.editionId);
     const feeds = seen?.feeds;
     if (!feeds) return line;
+    const as = [...(loaded.get(id) ?? [])];
+    const standard = as.length === 1 && as[0] !== undefined ? catalog.rowFor(as[0], record.editionId) : undefined;
+    if (standard?.shotsPerTon !== undefined) return { ...line, shots: shotsOf(standard.shotsPerTon, tons, seen?.shotsFactor ?? 1, feeds), short: shortMunition(line.name) };
     const choices = launcherShots(record, catalog, feeds).map((c) => ({ launcher: c.launcher, shots: shotsOf(c.perTon, tons, seen?.shotsFactor ?? 1, feeds) }));
     const distinct = new Set(choices.map((c) => c.shots));
     if (distinct.size === 0) return line;

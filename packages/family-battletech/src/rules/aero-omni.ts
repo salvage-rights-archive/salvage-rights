@@ -27,7 +27,7 @@ import type { AeroFinding } from "./aero-checks";
 import { tidy } from "./walk";
 
 /** Everything fixed (TechManual p. 181): the engine and its Thrust, the fuel, the armor, the heat sinks and any fixed weapons. No pod equipment; the base is not a legal unit. The tonnage is the chassis'. */
-export type FighterBase = Pick<AeroRecord, "unitType" | "thrust" | "engine" | "fuelTons" | "armor" | "heatSinks" | "mounts">;
+export type FighterBase = Pick<AeroRecord, "unitType" | "thrust" | "engine" | "fuelTons" | "armor" | "heatSinks" | "mounts" | "cockpit">;
 
 /** Only what a pod changes: its items, the heat sinks it adds beyond the base's (of the base's type, p. 193) and the fuel it adds (p. 186). */
 export interface FighterConfiguration extends ConfigurationCore<AeroMount> {
@@ -83,7 +83,10 @@ function build(chassis: FighterChassis, configuration: FighterConfiguration | un
     omni: link,
     notes: definedNotes(overlay.notes),
   };
+  if (base.cockpit !== undefined) record.cockpit = base.cockpit;
   if (chassis.era !== undefined) record.era = chassis.era;
+  if (chassis.quirks) record.quirks = structuredClone(chassis.quirks);
+  if (chassis.customQuirks) record.customQuirks = structuredClone(chassis.customQuirks);
   if (overlay.rulesLevel !== undefined) record.rulesLevel = overlay.rulesLevel;
   if (overlay.picture) record.picture = overlay.picture;
   if (overlay.official) record.official = overlay.official;
@@ -133,6 +136,8 @@ function applyBaseEdit(chassis: FighterChassis, edited: AeroRecord): FighterChas
     heatSinks: structuredClone(edited.heatSinks),
     mounts: fixedMountsAfter(chassis, edited.mounts),
   };
+  if (edited.cockpit === undefined) delete next.base.cockpit;
+  else next.base.cockpit = edited.cockpit;
   writeIdentity(next, edited);
   return next;
 }
@@ -158,6 +163,7 @@ function split(record: AeroRecord, fixedMountIds: readonly string[], newId: () =
       armor: structuredClone(record.armor),
       heatSinks: structuredClone(record.heatSinks),
       mounts: record.mounts.filter((m) => fixed.has(m.id)).map(stripPod),
+      ...(record.cockpit === undefined ? {} : { cockpit: record.cockpit }),
     },
     configurations: [prime],
     primaryId: prime.id,
@@ -272,8 +278,8 @@ const isNumber = (v: unknown): v is number => typeof v === "number" && Number.is
 /** What a fighter tells the shared reading of a stored chassis (rules/omni-core.ts `readChassis`): its lenient record reader and the fields of its base and its configurations. */
 const READING: ChassisReading<FighterBase, FighterConfiguration, AeroRecord> = {
   asRecord: (v) => withDefaults({ ...v, schema: 1, id: "" }, "") as AeroRecord,
-  baseKeys: ["unitType", "thrust", "engine", "fuelTons", "armor", "heatSinks", "mounts"],
-  base: (read) => ({ unitType: read.unitType, thrust: read.thrust, engine: read.engine, fuelTons: read.fuelTons, armor: read.armor, heatSinks: read.heatSinks, mounts: read.mounts }),
+  baseKeys: ["unitType", "thrust", "engine", "fuelTons", "armor", "heatSinks", "mounts", "cockpit"],
+  base: (read) => ({ unitType: read.unitType, thrust: read.thrust, engine: read.engine, fuelTons: read.fuelTons, armor: read.armor, heatSinks: read.heatSinks, mounts: read.mounts, ...(read.cockpit === undefined ? {} : { cockpit: read.cockpit }) }),
   configurationExtraKeys: ["heatSinks", "fuelTons"],
   configuration: (stored, into) => {
     if (isNumber(stored.heatSinks)) into.heatSinks = stored.heatSinks;

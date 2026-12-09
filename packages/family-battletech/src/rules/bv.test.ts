@@ -446,6 +446,15 @@ describe("Dark Age, signature and enhancement rules (TO:AUE pp. 192-194, IO:AE p
     expect(battleValue(biped([m("risc-heat-sink-override-kit-is", "CT")]), catalog).baseBv).toBe(480);
   });
 
+  it("a smart robotic control system has no value of its own and multiplies the whole BV by 0.85 (IO:AE p. 190)", () => {
+    const bv = battleValue(biped([m("smart-robotic-control-system-is", "CT")]), catalog);
+    expect(plain.baseBv).toBe(475);
+    expect(bv.baseBv).toBe(404);
+    expect(bv.complete).toBe(true);
+    expect(bv.modifiers.controlSystem).toBe(0.85);
+    expect(plain.modifiers.controlSystem).toBeUndefined();
+  });
+
   it("an Actuator Enhancement System makes the weapons in its arm worth a quarter more and adds a tenth of the tonnage for each limb", () => {
     const bv = battleValue(biped([m("er-ppc-is", "RA"), m("er-ppc-is", "LA"), m("aes-arm-is", "RA"), m("aes-leg-is", "LL")]), catalog);
     expect(bv.offensive.weapons.map((w) => w.modifiedBv).sort((a, b) => a - b)).toEqual([229, 286.25]);
@@ -486,9 +495,9 @@ describe("items an IndustrialMech check against mordel.net turned up", () => {
   it("counts a fluid gun ammunition as inert (it carries water unless told otherwise) but an extended fuel tank slots as explosive", () => {
     const water = battleValue(biped([m("fluid-gun-is", "RA"), m("ammo-fluid-gun-is", "RT")]), catalog);
     expect(water.defensive.explosiveAmmo).toBe(0);
-    // A named fluid is worth the gun's own ammunition and, unless it is Water, is explosive (TO:AUE pp. 173-175, 227).
+    // A named fluid is worth the gun's own ammunition and, unless it is Water, is explosive (TO:AUE pp. 173-175, 227); Inferno Fuel adds its 2.0 (p. 198), so 3 + 1.
     const fuel = battleValue(biped([m("fluid-gun-is", "RA"), m("ammo-flamer-inferno-fuel-is", "RT"), m("ammo-flamer-water-is", "RT")]), catalog);
-    expect([fuel.defensive.explosiveAmmo, fuel.offensive.ammunition, fuel.unvalued]).toEqual([15, 2, []]);
+    expect([fuel.defensive.explosiveAmmo, fuel.offensive.ammunition, fuel.unvalued]).toEqual([15, 4, []]);
     const tank = battleValue(biped([m("extended-fuel-tank-is", "CT")]), catalog);
     expect(tank.defensive.explosiveAmmo).toBeGreaterThan(0);
     expect(tank.defensive.explosiveAmmo % 15).toBe(0);

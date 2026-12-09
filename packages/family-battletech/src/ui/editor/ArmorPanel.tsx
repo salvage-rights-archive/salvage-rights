@@ -14,7 +14,8 @@ import { PAPER } from "../doll/pen";
 import { STRUCTURE_SCALE, dollUnitFromRecord, recordCodeOf } from "../doll/layouts";
 import type { DollUse } from "../doll/layouts";
 import { shieldPoints } from "../../rules/shields";
-import { NumberField, SelectField, fieldId, setPatchwork } from "../EditorPage";
+import { NumberField, SelectField, fieldId } from "../EditorPage";
+import { setPatchwork } from "../../rules/part-mounts";
 import type { OnEdit } from "../EditorPage";
 
 /** Where the rule for patchwork armor is printed for the record's edition: the book that lists it (Maximum Tech p. 75 under Master Rules, Revised), else Tactical Operations. */

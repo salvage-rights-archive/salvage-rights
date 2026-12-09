@@ -161,3 +161,27 @@ describe("battle armor year and era", () => {
     expect(build(clan, catalog).lines.find((l) => l.label.startsWith("Stealth (basic)"))?.kg).toBe(60);
   });
 });
+
+describe("armor of the other tech base on a mixed suit (TO:AUE p. 189; TechManual p. 169)", () => {
+  const suit = (type: string): BaRecord => ({ ...newBaRecord({ weightClass: "medium", year: 3140 }), mixed: true, armor: { type, points: 9, techBase: "clan" } });
+  const armorKg = (record: BaRecord) => build(record, catalog).lines.find((l) => l.label.includes("armor"))?.kg;
+
+  it("weighs what its own tech base prints, not the chassis's", () => {
+    expect([armorKg(suit("standard")), armorKg(suit("stealth-basic"))]).toEqual([9 * 25, 9 * 30]);
+  });
+
+  it("is built and dated by its own tech base", () => {
+    expect(checkBa(suit("fire-resistant"), catalog).filter((f) => (f.check === "armor" || f.check === "dates") && f.level === "error")).toEqual([]);
+    expect(armorKg(suit("fire-resistant"))).toBe(9 * 30);
+  });
+});
+
+describe("the myomer booster's slots (TO:AUE p. 99)", () => {
+  it("may be broken up among the locations, still one booster of one weight", () => {
+    const record: BaRecord = { ...newBaRecord({ weightClass: "pal", techBase: "clan", year: 3085 }), mounts: [{ ...mount("ba-myomer-booster-clan"), spread: { body: 1, la: 1, ra: 1 } }] };
+    const b = build(record, catalog);
+    expect(b.lines.filter((l) => l.label === "Myomer Booster").map((l) => l.kg)).toEqual([250]);
+    expect([b.slots.body?.items, b.slots.la?.items, b.slots.ra?.items]).toEqual([1, 1, 1]);
+    expect(withDefaults(record)).toEqual(record);
+  });
+});
