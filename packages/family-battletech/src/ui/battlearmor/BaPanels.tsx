@@ -361,6 +361,12 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
           </div>
         );
       })}
+      {build(record, catalog).capabilities.swarm && (
+        <label className="bt-check" htmlFor="ba-swarm-all">
+          <input id="ba-swarm-all" type="checkbox" checked={record.swarmAllDirectFire === true} onChange={(e) => { const on = e.target.checked; onEdit((d) => { if (on) d.swarmAllDirectFire = true; else delete d.swarmAllDirectFire; }); }} />
+          Swarm bonus in Battle Value counts every direct-fire weapon (BV v4.1 p. 310), not only those in the arms (Total Warfare p. 223)
+        </label>
+      )}
     </section>
   );
 }
