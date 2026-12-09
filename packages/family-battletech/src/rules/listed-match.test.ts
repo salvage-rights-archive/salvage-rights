@@ -2,6 +2,7 @@
 import { describe, expect, it } from "vitest";
 import { newBaRecord } from "./battlearmor/record";
 import type { BaRecord } from "./battlearmor/record";
+import { listedArmOf } from "../data/listed-weapons";
 import { loadCatalog } from "./catalog";
 import { newInfantryRecord } from "./infantry/platoon";
 import type { InfantryRecord } from "./infantry/platoon";
@@ -89,9 +90,64 @@ describe("matchListedPlatoon", () => {
     expect(found?.record.rulesLevel).not.toBe("standard");
   });
 
-  it("offers nothing for a movement or weapon the book has no platoon for", () => {
+  it("counts any other weapon as the nearest listed type, and says so", () => {
+    const found = matchListedPlatoon(platoon({ primary: "inf-submachine-gun-is" }), REVISED, catalog);
+    expect(found?.record.listed?.entry).toBe("foot-rifle");
+    expect(found?.matched).toEqual(["Movement: foot.", "Troopers: 28."]);
+    expect(found?.differs).toEqual(["Weapon: the book lists no Submachine Gun platoon. It is counted as the nearest listed type, the rifle platoon."]);
+  });
+
+  it.each([
+    ["inf-gauss-rifle-thunderstroke-ii-is", "foot-rifle"],
+    ["inf-blade-sword-is", "foot-rifle"],
+    ["inf-laser-pistol-is", "foot-rifle"],
+    ["inf-pistol-flamer-is", "foot-flamer"],
+    ["inf-needler-support-firedrake-is", "foot-flamer"],
+    ["inf-grenade-launcher-automatic-is", "foot-machine-gun"],
+    ["inf-autocannon-semi-portable-is", "foot-machine-gun"],
+    ["inf-gauss-cannon-grand-mauler-is", "foot-srm"],
+    ["inf-recoilless-rifle-medium-is", "foot-srm"],
+    ["inf-mrm-launcher-is", "foot-srm"],
+    ["inf-plasma-rifle-man-portable-is", "foot-laser"],
+    ["inf-particle-cannon-support-is", "foot-laser"],
+  ])("counts %s as %s", (weapon, entry) => {
+    expect(matchListedPlatoon(platoon({ secondary: { weapon, perSquad: 2 } }), REVISED, catalog)?.record.listed?.entry).toBe(entry);
+  });
+
+  it("has a listed type for every infantry weapon in the catalog", () => {
+    const rows = catalog.all().filter((row) => row.infantry);
+    expect(rows.length).toBeGreaterThan(250);
+    expect(rows.filter((row) => listedArmOf(row.id) === undefined).map((row) => row.id)).toEqual([]);
+  });
+
+  it("matches combat engineers to the engineer platoon, and says what still differs", () => {
+    const found = matchListedPlatoon(platoon({ motive: "tracked", squads: 2, primary: "inf-submachine-gun-is", specializations: ["combat-engineers", "paratroops"] }), REVISED, catalog);
+    expect(found?.name).toBe("Combat engineer platoon");
+    expect(found?.record.listed?.entry).toBe("motorized-engineers");
+    expect(found?.record.rulesLevel).not.toBe("standard");
+    expect(found?.matched).toEqual(["Combat engineers."]);
+    expect(found?.differs).toEqual([
+      "Movement: the file's platoon is tracked; the book's combat engineers are motorized.",
+      "Weapon: the file's Submachine Gun; the book's combat engineers fight as rifle infantry.",
+      "Troopers: the file has 14; the book's platoon has 28.",
+      "Other specialties: Paratroops.",
+    ]);
+  });
+
+  it("matches a motorized rifle engineer platoon whole", () => {
+    const found = matchListedPlatoon(platoon({ motive: "motorized", specializations: ["combat-engineers"] }), REVISED, catalog);
+    expect(found?.matched).toEqual(["Combat engineers.", "Movement: motorized.", "Weapon: Auto-Rifle, a rifle.", "Troopers: 28."]);
+    expect(found?.differs).toEqual([]);
+  });
+
+  it("matches engineers to an ordinary type where the edition prints no engineer platoon", () => {
+    const found = matchListedPlatoon(platoon({ specializations: ["combat-engineers"] }), "master-rules-1998", catalog);
+    expect(found?.record.listed?.entry).toBe("foot-rifle");
+    expect(found?.differs).toContain("Specialties.");
+  });
+
+  it("offers nothing for a movement the book has no platoon for, or no weapon", () => {
     expect(matchListedPlatoon(platoon({ motive: "hover" }), REVISED, catalog)).toBeUndefined();
-    expect(matchListedPlatoon(platoon({ primary: "inf-submachine-gun-is" }), REVISED, catalog)).toBeUndefined();
     expect(matchListedPlatoon(platoon({ primary: null }), REVISED, catalog)).toBeUndefined();
     expect(matchListedPlatoon(platoon({ secondary: { weapon: null, perSquad: 2 } }), REVISED, catalog)).toBeUndefined();
     expect(matchListedPlatoon(platoon(), "total-warfare", catalog)).toBeUndefined();
