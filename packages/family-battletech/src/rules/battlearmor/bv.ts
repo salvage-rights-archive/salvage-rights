@@ -63,7 +63,7 @@ export function battleValue(record: BaRecord, catalog: Catalog): BaBv {
   }
   const count = troopersOf(record);
   // No printed rule values a squad whose troopers carry different things (TechManual p. 172 expects them alike but for the squad support weapon).
-  // Our reading: each suit is rated with its own load and the ratings are averaged before the squad size step.
+  // Each suit is rated with its own load and the ratings are averaged before the squad size step (the owner confirmed this 2026-12-09).
   const mixed = hasOwnLoads(record);
   const suits = mixed ? Array.from({ length: count }, (_, i) => suitValue(suitOf(record, i + 1), catalog)) : [suitValue(record, catalog)];
   const mean = (of: (s: SuitValue) => number): number => suits.reduce((sum, s) => sum + of(s), 0) / suits.length;
@@ -125,6 +125,8 @@ function suitValue(record: BaRecord, catalog: Catalog): SuitValue {
   const defensiveRating = defensive * factor;
   // Step 2: offensive rating.
   let direct = 0;
+  // The direct-fire weapons in the arms: the ones a swarming trooper fires (Total Warfare p. 223).
+  let inArms = 0;
   let missile = 0;
   let other = 0;
   for (const { mount, row, entry } of mounts) {
@@ -144,11 +146,14 @@ function suitValue(record: BaRecord, catalog: Catalog): SuitValue {
     if (MISSILE.test(row.id)) {
       missile += entry.bv * share;
       if (carriesShots(row) && entry.ammoBv !== undefined) missile += ((shotsOf(mount) * (row.ammoKgPerShot ?? 0)) / 1000) * entry.ammoBv * share;
-    } else if (row.kind === "weapon") direct += entry.bv * share;
-    else other += entry.bv * share;
+    } else if (row.kind === "weapon") {
+      direct += entry.bv * share;
+      if (mount.location === "la" || mount.location === "ra") inArms += entry.bv * share;
+    } else other += entry.bv * share;
   }
   const claws = record.body === "humanoid" ? (SWARM_CLAW_BV[record.manipulators.la] ?? 0) + (SWARM_CLAW_BV[record.manipulators.ra] ?? 0) : 0;
-  const antiMech = b.capabilities.swarm ? direct + claws : 0;
+  // The Battle Value text counts all direct-fire weapons (v4.1 p. 310); a design may choose that.
+  const antiMech = b.capabilities.swarm ? (record.swarmAllDirectFire ? direct : inArms) + claws : 0;
   const weaponRating = direct + missile + antiMech + other;
   const speed = speedFactor(Math.max(ground, b.moves.jump, b.moves.vtol, b.moves.umu));
   const grenades = mounts.reduce((sum, m) => sum + (m.entry && /^ba-(heavy|micro)-grenade-launcher-/.test(m.row.id) ? grenadeExtraBv(chosenMunition(m.row, m.mount.munition, catalog, record.editionId), m.entry.bv) * shareOf(m.mount) : 0), 0);

@@ -22,6 +22,24 @@ const editing = (record: BaRecord): BaOnEdit => (change) => {
 };
 const options = (select: HTMLElement) => [...select.querySelectorAll("option")].map((o) => o.textContent);
 
+describe("the Swarm bonus choice", () => {
+  const claws = { weightClass: "medium", manipulators: { la: "battle-claw", ra: "battle-claw" } };
+
+  it("is off until ticked, and saved with the design", () => {
+    const record = suit([laser()], claws);
+    render(<EquipmentPanel record={record} catalog={catalog} onEdit={editing(record)} />);
+    const box = screen.getByLabelText(/every direct-fire weapon/) as HTMLInputElement;
+    expect(box.checked).toBe(false);
+    fireEvent.click(box);
+    expect(record.swarmAllDirectFire).toBe(true);
+  });
+
+  it("is not offered to a suit that cannot swarm", () => {
+    render(<EquipmentPanel record={suit([laser()], { body: "quad" })} catalog={catalog} onEdit={() => undefined} />);
+    expect(screen.queryByLabelText(/every direct-fire weapon/)).toBeNull();
+  });
+});
+
 describe("carried by", () => {
   it("offers every trooper, each trooper and the squad support mount", () => {
     render(<EquipmentPanel record={suit([laser()])} catalog={catalog} onEdit={() => undefined} />);

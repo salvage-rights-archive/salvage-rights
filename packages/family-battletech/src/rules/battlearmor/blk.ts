@@ -180,6 +180,8 @@ const IS_ARMOR_TECH = [0, 1, 3, 5, 7, 9, 11];
 const CLAN_ARMOR_TECH = [2, 6, 8, 10, 12];
 
 const PACK = "ISDetachableWeaponPack";
+/** What MegaMek's own files list trooper by trooper even where every suit has it, and reads differently from the squad's list: mine dispensers, Compact Narcs and Tasers. */
+const BY_TROOPER = /^ba-(mine-dispenser|compact-narc|taser)(-|$)/;
 const CLASSES = ["pal", "light", "medium", "heavy", "assault"];
 const MOTION: Record<string, string> = { none: "Leg", jump: "Jump", vtol: "VTOL", umu: "UMU" };
 const MOTIVE_ITEMS: Record<string, string> = { jump: "BAJumpJet", vtol: "BAVTOL", umu: "BAUMU" };
@@ -451,12 +453,38 @@ function convert(text: string, catalog: Catalog, editionId: string, newId: () =>
       if (!at) notes.push(`A weapon quirk (${q.id}) names ${q.weapon} in ${q.location} slot ${String(q.slot)}, but that slot does not hold it; it went to the first ${q.weapon} in ${q.location}. Check it.`);
     }
   }
+  foldByTrooper(record);
   if (unitQuirks.length > 0 || record.mounts.some((m) => m.quirks)) notes.push("The file's design quirks are kept and written back, but the battle armor pages do not show them yet.");
 
   const unknown = [...new Set(record.mounts.filter((m) => m.equipmentId === null).map((m) => m.name))];
   if (unknown.length > 0) notes.push(`Not in our equipment table: ${unknown.join(", ")}.`);
   record.notes = { source: "Imported from a MegaMek battle armor file (.blk)." };
   return { ok: true, record, notes };
+}
+
+/** Where the troopers' lists differ in something else, an item written trooper by trooper that every one of them has is still every suit's. */
+function foldByTrooper(record: BaRecord): void {
+  const count = Math.max(0, Math.min(6, Math.floor(record.troopers)));
+  const same = new Map<string, BaMount[]>();
+  for (const m of record.mounts) {
+    if (m.trooper === undefined || !BY_TROOPER.test(m.equipmentId ?? "")) continue;
+    const key = JSON.stringify({ ...m, id: "", trooper: 0 });
+    same.set(key, [...(same.get(key) ?? []), m]);
+  }
+  const gone = new Set<BaMount>();
+  for (const mounts of same.values()) {
+    const by = Array.from({ length: count }, (_, i) => mounts.filter((m) => m.trooper === i + 1));
+    const every = Math.min(...by.map((list) => list.length));
+    for (let n = 0; count > 0 && n < every; n += 1) {
+      by.forEach((list, i) => {
+        const mount = list[n];
+        if (!mount) return;
+        if (i === 0) delete mount.trooper;
+        else gone.add(mount);
+      });
+    }
+  }
+  if (gone.size > 0) record.mounts = record.mounts.filter((m) => !gone.has(m));
 }
 
 // ---- Writing ------------------------------------------------------------------------------------------------------------------
@@ -483,17 +511,17 @@ export function toBaBlk(record: BaRecord, catalog: Catalog): { fileName: string;
   const weaponQuirks: WeaponQuirkLine[] = [];
   const unnamed = new Set<string>();
   const squadWord = clan ? "Point" : "Squad";
+  const count = Math.min(6, Math.max(0, Math.floor(record.troopers)));
+  const everyTrooper = Array.from({ length: count }, (_, i) => i + 1);
   for (const m of record.mounts) {
     if (m.location === "slotless") {
       slotless.push(m.name);
       continue;
     }
     const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
-    let list = squad;
-    if (m.trooper !== undefined) {
-      list = troopers.get(m.trooper) ?? [];
-      troopers.set(m.trooper, list);
-    }
+    // The lists the item goes in: the squad's, one trooper's, or every trooper's in turn.
+    const carriers: (number | undefined)[] = m.trooper !== undefined ? [m.trooper] : count > 0 && !m.squadSupport && BY_TROOPER.test(m.equipmentId ?? "") ? everyTrooper : [undefined];
+    const lines: string[] = [];
     const place = own(PLACES, m.location);
     if (place === undefined && m.location !== "") warnings.push(`${m.name} is in "${m.location}", a place the file does not have, so it is written with no place.`);
     const where = place === undefined ? "" : `:${place}`;
@@ -512,27 +540,41 @@ export function toBaBlk(record: BaRecord, catalog: Catalog): { fileName: string;
     } else unnamed.add(m.name);
 
     // An item we have no row for goes back under its own words; one with shots is ammunition.
+    /** Adds the item's lines to its lists, with its weapon quirks at the item's own line (`at`, counted within `lines`). */
+    const add = (at?: number) => {
+      for (const trooper of carriers) {
+        let list = squad;
+        if (trooper !== undefined) {
+          list = troopers.get(trooper) ?? [];
+          troopers.set(trooper, list);
+        }
+        const quirkPlace = trooper === undefined ? squadWord : `Trooper ${String(trooper)}`;
+        if (at !== undefined) for (const id of m.quirks ?? []) if (written(id, "weapon")) weaponQuirks.push({ id, location: quirkPlace, slot: list.length + at, weapon: name });
+        list.push(...lines);
+      }
+    };
     if (!row && m.shots !== undefined) {
-      list.push(`${name}${marks}${m.pack ? ":DWP" : ""}${where}:Shots${String(m.shots)}#`);
+      lines.push(`${name}${marks}${m.pack ? ":DWP" : ""}${where}:Shots${String(m.shots)}#`);
+      add();
       continue;
     }
-    if (m.pack) list.push(`${PACK}${where}`);
-    const at = list.length;
+    if (m.pack) lines.push(`${PACK}${where}`);
+    const at = lines.length;
     // An item broken up among locations is listed once for each of its slots.
     if (m.spread) {
-      for (const [location, count] of Object.entries(m.spread)) {
+      for (const [location, slots] of Object.entries(m.spread)) {
         const there = own(PLACES, location);
-        for (let i = 0; i < Math.min(20, Math.max(0, count)); i += 1) list.push(`${name}${marks}${there === undefined ? "" : `:${there}`}${size}`);
+        for (let i = 0; i < Math.min(20, Math.max(0, slots)); i += 1) lines.push(`${name}${marks}${there === undefined ? "" : `:${there}`}${size}`);
       }
-    } else list.push(`${name}${marks}${m.pack ? ":DWP" : where}${size}`);
-    const quirkPlace = m.trooper === undefined ? squadWord : `Trooper ${String(m.trooper)}`;
-    for (const id of m.quirks ?? []) if (written(id, "weapon")) weaponQuirks.push({ id, location: quirkPlace, slot: at, weapon: name });
-    if (m.shots === undefined) continue;
-    const ammo = row ? nameFor(AMMO, row.id) : undefined;
-    if (ammo === undefined) warnings.push(`We know no ammunition for ${m.name}, so its shots are not in the file.`);
-    // A squad support weapon's ammunition carries the mark too.
-    else list.push(`${ammo}${m.squadSupport ? ":SSWM" : ""}${m.pack ? ":DWP" : where}:Shots${String(m.shots)}#`);
-    if (m.munition !== undefined) warnings.push(`The munition chosen for ${m.name} is not written to the file.`);
+    } else lines.push(`${name}${marks}${m.pack ? ":DWP" : where}${size}`);
+    if (m.shots !== undefined) {
+      const ammo = row ? nameFor(AMMO, row.id) : undefined;
+      if (ammo === undefined) warnings.push(`We know no ammunition for ${m.name}, so its shots are not in the file.`);
+      // A squad support weapon's ammunition carries the mark too.
+      else lines.push(`${ammo}${m.squadSupport ? ":SSWM" : ""}${m.pack ? ":DWP" : where}:Shots${String(m.shots)}#`);
+      if (m.munition !== undefined) warnings.push(`The munition chosen for ${m.name} is not written to the file.`);
+    }
+    add(at);
   }
   for (const m of record.mounts) if (m.munition !== undefined && m.shots === undefined) warnings.push(`The munition chosen for ${m.name} is not written to the file.`);
 
@@ -569,7 +611,6 @@ export function toBaBlk(record: BaRecord, catalog: Catalog): { fileName: string;
   const tier = Math.min(3, Math.max(0, level - 2));
   put("armor_tech", (armorBase === "clan" ? [2, 6, 8, 10] : [level <= 1 ? 0 : 1, 5, 7, 9])[tier] ?? 1);
   put(`${squadWord} Equipment`, ...squad);
-  const count = Math.min(6, Math.max(0, Math.floor(record.troopers)));
   for (let i = 1; i <= Math.max(count, ...troopers.keys()); i += 1) put(`Trooper ${String(i)} Equipment`, ...(troopers.get(i) ?? []));
   const motive = own(MOTIVE_ITEMS, record.motive.kind);
   if (motive !== undefined) slotless.unshift(motive);
@@ -589,6 +630,7 @@ export function toBaBlk(record: BaRecord, catalog: Catalog): { fileName: string;
   const text = `${blocks.join("\n\n")}\n`;
   if (unnamed.size > 0) warnings.push(`We have no row for these, so they are written under the words we hold: ${[...unnamed].join(", ")}. Check them in MegaMek.`);
   if (record.year === null) warnings.push(`The unit has no year, so the file says ${String(NO_YEAR)}.`);
+  if (record.swarmAllDirectFire) warnings.push("MegaMek's file cannot say that the Swarm bonus counts every direct-fire weapon, so MegaMek counts only those in the arms.");
   warnings.push(...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? [])));
   const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "unit"}.blk`;
   return { fileName, text, warnings: [...new Set(warnings)] };
