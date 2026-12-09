@@ -22,7 +22,7 @@ beforeAll(async () => {
 });
 const platoon = (id: string, patch: Partial<InfantryRecord> = {}): InfantryRecord => ({ ...newListedInfantry(MR, U.platoons.entries.find((e) => e.id === id)!, "inner-sphere", false), id: "i1", name: { chassis: "Rifles", model: "A" }, ...patch });
 const suit = (id: string, option?: string, patch: Partial<BaRecord> = {}): BaRecord => {
-  const entry = U.suits.entries.find((s) => s.id === id)!;
+  const entry = U.suits!.entries.find((s) => s.id === id)!;
   return { ...newListedBattleArmor(MR, entry, option === undefined ? undefined : entry.options.find((o) => o.id === option)), id: "b1", name: { chassis: entry.name, model: "A" }, ...patch };
 };
 const whats = (lacks: { what: string }[]) => lacks.map((l) => l.what);
@@ -60,7 +60,7 @@ describe("a suit unit copied out of the edition", () => {
   });
   it("is named by a lack for every error the target's own checks raise on it, for every suit and platoon and each target edition", async () => {
     for (const target of [TW, "bcr-tm"]) {
-      for (const entry of U.suits.entries) {
+      for (const entry of U.suits!.entries) {
         for (const option of entry.options) {
           const copy = copyBattleArmorToEdition(suit(entry.id, option.id), target, catalog);
           const errors = checkBa(copy.record, catalog).filter((f) => f.level === "error");
@@ -156,7 +156,7 @@ describe("what the copy of a suit cannot carry is named", () => {
     expect([mk2.record.motive, mk2.record.ground]).toEqual([{ kind: "jump", mp: 3 }, 1]);
     expect(mk2.lacks.find((l) => l.what === "Movement")?.why).toMatch(/standard row/);
     // The Undine's 3 submerged MP is under every class's cap; a faster one would be lowered, and the copy says so.
-    const undine = U.suits.entries.find((s) => s.id === "undine")!;
+    const undine = U.suits!.entries.find((s) => s.id === "undine")!;
     const real = undine.move;
     try {
       undine.move = { ground: 1, submerged: 9, mode: "underwater" };

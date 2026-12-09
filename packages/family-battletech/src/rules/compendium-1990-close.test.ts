@@ -44,7 +44,7 @@ describe("the book's one BattleArmor point", () => {
     expect(suitRowFor("srm-2-clan", "inner-sphere", catalog)).toBe("srm-2-is");
     expect(suitRowFor("srm-2-clan", "clan", catalog)).toBe("srm-2-clan");
     // The book gives both bases the same suit, so the entry carries the Clan row and the reader swaps it by the record's base.
-    const point = listedUnits(rulesetOf(EDITION))?.suits.entries.find((suit) => suit.id === "elemental");
+    const point = listedUnits(rulesetOf(EDITION))?.suits!.entries.find((suit) => suit.id === "elemental");
     expect(point?.options.every((option) => option.weapons.some((weapon) => "row" in weapon && weapon.row === "srm-2-clan"))).toBe(true);
   });
 });

@@ -46,8 +46,7 @@ export const MANUAL_1987_UNITS: EditionUnits = {
     damagePage: 93,
     rangePage: 37,
   },
-  // The book lists no battle armor of any kind, so there is no suit to offer; the family is not one it builds.
-  suits: { entries: [], attack: [], missiles: [], tablesPage: 93, lastPage: 93 },
+  // The book lists no battle armor of any kind: no `suits` block, and the family is not one it builds.
   antiMech: {
     // The Anti-'Mech Attack Table (p. 47): 28-22 men give 4, 21-16 give 7, 15-10 give 10, 9-5 give 12, and 4 or fewer cannot attack.
     leg: {

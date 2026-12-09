@@ -17,7 +17,7 @@ import { costRulesOf } from "./cost";
 const EDITION = "compendium-1990";
 const units = () => listedUnits(rulesetOf(EDITION))!;
 const platoon = (id: string) => units().platoons.entries.find((e) => e.id === id)!;
-const suit = (id: string) => units().suits.entries.find((e) => e.id === id)!;
+const suit = (id: string) => units().suits!.entries.find((e) => e.id === id)!;
 const prices = () => costRulesOf(EDITION)!.cost.units!;
 
 let catalog: Catalog;
@@ -67,7 +67,7 @@ describe("the fifteen platoon rows (p. 44)", () => {
 
   it("takes the cargo space the infantry carriers rule gives each type (p. 44)", () => {
     expect(units().platoons.cargoTons).toEqual({ foot: 3, motorized: 6, jump: 4 });
-    expect(units().suits.cargoTons).toBe(1);
+    expect(units().suits!.cargoTons).toBe(1);
   });
 });
 
@@ -102,10 +102,10 @@ describe("the damage by the men left and the base to-hit numbers (pp. 144, 45)",
 
 describe("the BattleArmor point (pp. 44-46)", () => {
   it("is one point of five, each suit with 11 armor and one anti-'Mech weapon, all alike, given to both tech bases", () => {
-    expect(units().suits.entries.map((s) => [s.id, s.techBase, s.troopers, s.armor])).toEqual([["elemental", "clan", 5, 11]]);
+    expect(units().suits!.entries.map((s) => [s.id, s.techBase, s.troopers, s.armor])).toEqual([["elemental", "clan", 5, 11]]);
     // p. 46 gives the Inner Sphere the same suit with one hit marked at the start and one to five soldiers, so the point is both bases'.
-    expect(units().suits.entries[0]?.techBases).toEqual(["inner-sphere", "clan"]);
-    expect(units().suits.tablesPage).toBe(46);
+    expect(units().suits!.entries[0]?.techBases).toEqual(["inner-sphere", "clan"]);
+    expect(units().suits!.tablesPage).toBe(46);
     // Every trooper carries the SRM-2 in two-shot salvos, and the point's one anti-'Mech weapon is the same for all five (p. 44).
     expect(suit("elemental").options.map((o) => o.id)).toEqual(["small-laser", "flamer", "machine-gun"]);
     expect(suit("elemental").options.every((o) => o.weapons.some((w) => "row" in w && w.row === "srm-2-clan" && w.shots === 2))).toBe(true);
@@ -127,8 +127,8 @@ describe("the BattleArmor point (pp. 44-46)", () => {
   });
 
   it("prints the attack and missile tables of pp. 45-46, cell for cell", () => {
-    expect(units().suits.missiles).toEqual([[1, 1, 2, 2, 3], [1, 2, 2, 3, 3], [1, 2, 3, 3, 4], [1, 2, 3, 4, 6], [1, 2, 4, 4, 6], [1, 3, 4, 5, 6], [2, 3, 4, 5, 6], [2, 3, 5, 6, 8], [2, 3, 5, 7, 8], [2, 4, 6, 8, 10], [2, 4, 6, 8, 10]]);
-    expect(units().suits.attack).toEqual([[1, 1, 1, 1, 1], [1, 1, 1, 2, 2], [1, 1, 2, 2, 2], [1, 1, 2, 2, 3], [1, 1, 2, 2, 3], [1, 2, 2, 3, 3], [1, 2, 2, 3, 4], [1, 2, 3, 3, 4], [1, 2, 3, 4, 4], [1, 2, 3, 4, 5], [1, 2, 3, 4, 5]]);
+    expect(units().suits!.missiles).toEqual([[1, 1, 2, 2, 3], [1, 2, 2, 3, 3], [1, 2, 3, 3, 4], [1, 2, 3, 4, 6], [1, 2, 4, 4, 6], [1, 3, 4, 5, 6], [2, 3, 4, 5, 6], [2, 3, 5, 6, 8], [2, 3, 5, 7, 8], [2, 4, 6, 8, 10], [2, 4, 6, 8, 10]]);
+    expect(units().suits!.attack).toEqual([[1, 1, 1, 1, 1], [1, 1, 1, 2, 2], [1, 1, 2, 2, 2], [1, 1, 2, 2, 3], [1, 1, 2, 2, 3], [1, 2, 2, 3, 3], [1, 2, 2, 3, 4], [1, 2, 3, 3, 4], [1, 2, 3, 4, 4], [1, 2, 3, 4, 5], [1, 2, 3, 4, 5]]);
   });
 
   it("prints the leg and swarm tables of pp. 47-48, with the -4 both take against a prone or immobile 'Mech", () => {
@@ -150,7 +150,7 @@ describe("the prices (p. 130, audit s. 6)", () => {
   });
 
   it("prices the BattleArmor point at 3,500,000 and anti-'Mech training at five times", () => {
-    expect(prices().suits.elemental).toBe(3_500_000);
+    expect(prices().suits!.elemental).toBe(3_500_000);
     expect(prices().antiMechTimes).toBe(5);
     const plain = newListedInfantry(EDITION, platoon("foot-rifle"), "inner-sphere", false);
     const cost = listedInfantryCost(plain, units(), costRulesOf(EDITION)!.cost);

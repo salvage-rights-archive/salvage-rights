@@ -151,7 +151,8 @@ export interface EditionUnits {
     /** The tons of cargo space a transport must give a platoon of each motive type (The BattleTech Compendium, p. 44). Absent: the book prints no figure. */
     cargoTons?: Record<PlatoonMotive, number>;
   };
-  suits: {
+  /** The battle armor the book lists; absent where it lists none (The BattleTech Manual, 1987). */
+  suits?: {
     entries: readonly SuitEntry[];
     /** Troopers hitting: 2D6 rows 2 to 12 by active troopers 1 to 5 (p. 63). */
     attack: readonly (readonly number[])[];
@@ -453,7 +454,7 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
 /** The fixed entries of an edition as keys of its parts list: each suit (`suit:<id>`) on the first page of its entry, and each fixed platoon (`platoon:<id>`) on the page of the Infantry Units Table. Level Three platoons are listed by the second book. */
 export function unitListing(units: EditionUnits): [key: string, page: number][] {
   return [
-    ...units.suits.entries.map((suit): [string, number] => {
+    ...(units.suits?.entries ?? []).map((suit): [string, number] => {
       const page = suit.pages[0];
       if (page === undefined) throw new Error(`suit ${suit.id} has no page`);
       return [`suit:${suit.id}`, page];

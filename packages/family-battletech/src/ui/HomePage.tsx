@@ -518,11 +518,13 @@ export default function HomePage() {
   const infantryChosen = infantryEntries.find((e) => e.id === infantryType)?.id ?? infantryEntries[0]?.id;
   // Under an edition whose book lists fixed suits, the form asks for a suit of the chosen tech base and no weight class (hide, do not mark).
   // A suit the book gives to both bases (The BattleTech Compendium's point, p. 46) is offered under either.
-  const baSuits = listed && familyOffered(edition, "battlearmor") && techBase !== "mixed" ? listed.suits.entries.filter((s) => suitBases(s).includes(baSubject.techBase)) : [];
+  const baSuits = listed && familyOffered(edition, "battlearmor") && techBase !== "mixed" ? (listed.suits?.entries ?? []).filter((s) => suitBases(s).includes(baSubject.techBase)) : [];
   const baSuitChosen = baSuits.find((s) => s.id === baSuit) ?? baSuits[0];
   const baClasses = !listed && familyOffered(edition, "battlearmor") && suitOffered(level) && techBase !== "mixed" ? weightClassChoices(baSubject) : [];
   // The pages of the suit's tables: one page where the book prints them on one (The BattleTech Compendium, p. 46), a range where it spreads them.
-  const suitsAt = listed === undefined ? "" : listed.suits.tablesPage === listed.suits.lastPage ? `p. ${String(listed.suits.tablesPage)}` : `pp. ${String(listed.suits.tablesPage)}-${String(listed.suits.lastPage)}`;
+  // A book that lists platoons and no suit has no such pages (The BattleTech Manual, 1987), so nothing is said of them.
+  const suitTables = listed?.suits;
+  const suitsAt = suitTables === undefined ? "" : suitTables.tablesPage === suitTables.lastPage ? `p. ${String(suitTables.tablesPage)}` : `pp. ${String(suitTables.tablesPage)}-${String(suitTables.lastPage)}`;
   const baOptions = baClasses.length === 0 && baSuits.length === 0 ? [] : listed ? [{ id: "battlearmor", label: "Battle armor", note: `Battle armor: one of the book's named suits, opened in the battle armor editor. ${ruleset.rules?.name ?? "The book"}, ${suitsAt}.` }] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
   const baPicked = baOptions.find((option) => option.id === baPick);
   const baClassId = baClasses.find((row) => row.id === baClass)?.id ?? baClasses[0]?.id ?? WEIGHT_CLASSES[1]?.id ?? "light";
