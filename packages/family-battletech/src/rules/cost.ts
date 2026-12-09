@@ -590,7 +590,19 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     const firstId = group[0]?.equipmentId;
     const l3 = pricing?.cost.levelThree;
     const fromBook = firstId !== undefined && firstId !== null && l3 !== undefined && (listedLevel("equipment", firstId, ruleset)?.level ?? "standard") !== "standard" ? { book: l3.book, page: l3.pages.jump ?? l3.pricePage } : undefined;
-    if (row && tonsKnown) add(edition ? structural : equipment, `Jump jets (${kind}, ${group.length})`, jumpJetCost(row.perJetSquared, group.length, tons), `${row.perJetSquared} x ${group.length}^2 x ${tons}`, JUMP_JET_COST, fromBook);
+    // The BattleTech Manual squares the product of the tonnage and the jets (p. 84: "(Tons x number of Jet)² x 200"); the later books square the
+    // count alone. Its own chart says so, so its own figure stands.
+    const squareOfProduct = pricing?.cost.jumpJets === "product-squared";
+    if (row && tonsKnown) {
+      add(
+        edition ? structural : equipment,
+        `Jump jets (${kind}, ${group.length})`,
+        squareOfProduct ? row.perJetSquared * (tons * group.length) ** 2 : jumpJetCost(row.perJetSquared, group.length, tons),
+        squareOfProduct ? `${row.perJetSquared} x (${tons} x ${group.length})^2` : `${row.perJetSquared} x ${group.length}^2 x ${tons}`,
+        JUMP_JET_COST,
+        fromBook,
+      );
+    }
   }
 
   // Land-Air 'Mech conversion equipment, added before the final multiplier
