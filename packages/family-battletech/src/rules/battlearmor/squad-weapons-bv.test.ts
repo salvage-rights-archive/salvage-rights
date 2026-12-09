@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { loadCatalog } from "../catalog";
 import { priceOf } from "../cost";
 import { battleValue, unitCost } from "./bv";
-import { newBaRecord } from "./record";
+import { newBaRecord, withDefaults } from "./record";
 import type { BaMount, BaRecord } from "./record";
 
 const catalog = await loadCatalog();
@@ -25,7 +25,7 @@ describe("the squad support weapon's Battle Value", () => {
   it("divides a launcher's ammunition and the Swarm bonus too", () => {
     const swarming = (mounts: BaMount[]): BaRecord => ({ ...suit(mounts, 5), weightClass: "medium", manipulators: { la: "battle-claw", ra: "battle-claw" } });
     const bare = bv(swarming([])).offensive;
-    for (const weapon of [item("ba-srm-2-is", { shots: 4 }), item("ba-small-laser-is")]) {
+    for (const weapon of [item("ba-srm-2-is", { shots: 4 }), item("ba-small-laser-is", { location: "ra" })]) {
       const every = bv(swarming([weapon])).offensive - bare;
       expect(bv(swarming([{ ...weapon, squadSupport: true }])).offensive - bare).toBeCloseTo(every / 5, 6);
     }
@@ -33,6 +33,26 @@ describe("the squad support weapon's Battle Value", () => {
 
   it("is the whole weapon's in a squad of one", () => {
     expect(bv(suit([item("ba-small-laser-is", { squadSupport: true })], 1)).total).toBe(bv(suit([item("ba-small-laser-is")], 1)).total);
+  });
+});
+
+describe("the Swarm bonus", () => {
+  const claws = (mounts: BaMount[], over: Partial<BaRecord> = {}): BaRecord => ({ ...suit(mounts), weightClass: "medium", manipulators: { la: "battle-claw", ra: "battle-claw" }, ...over });
+  const added = (location: string, over: Partial<BaRecord> = {}) => bv(claws([item("ba-small-laser-is", { location })], over)).offensive - bv(claws([], over)).offensive;
+
+  it("counts the weapons in the arms (Total Warfare p. 223)", () => {
+    expect(added("body")).toBeGreaterThan(0);
+    expect(added("ra")).toBeCloseTo(2 * added("body"), 6);
+    expect(added("la")).toBeCloseTo(added("ra"), 6);
+  });
+
+  it("counts every direct-fire weapon where the design says so (BV v4.1 p. 310)", () => {
+    expect(added("body", { swarmAllDirectFire: true })).toBeCloseTo(added("ra"), 6);
+  });
+
+  it("keeps the choice when the record is read", () => {
+    expect(withDefaults(claws([], { swarmAllDirectFire: true }))?.swarmAllDirectFire).toBe(true);
+    expect(withDefaults(claws([]))).not.toHaveProperty("swarmAllDirectFire");
   });
 });
 
