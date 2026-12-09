@@ -319,7 +319,8 @@ describe("Classic BattleTech home", () => {
     const select = await screen.findByLabelText<HTMLSelectElement>("Edition");
     await user.selectOptions(select, "fourth-edition");
     await user.click(await screen.findByRole("button", { name: "Add COM-2D Commando" }, { timeout: 5000 }));
-    expect((await screen.findByRole("status")).textContent).toBe("Added Commando to your 'Mechs.");
+    const status = await screen.findByRole("status");
+    await waitFor(() => expect(status.textContent).toBe("Added Commando to your 'Mechs."));
     const mine = screen.getByRole("region", { name: "Your 'Mechs" });
     const row = (await within(mine).findByText("Commando COM-2D")).closest("li");
     expect(row?.textContent).toMatch(/25 tons/);

@@ -46,6 +46,9 @@
     "vite": "^8.3.8",
     "vitest": "^5.1.1"
   },
+  "overrides": {
+    "playwright-core": "1.64.1"
+  },
   "volta": {
     "node": "26.13.1"
   },
