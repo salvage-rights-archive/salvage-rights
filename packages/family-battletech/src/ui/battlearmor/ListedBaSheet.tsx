@@ -122,13 +122,15 @@ export default function ListedBaSheet({ record, catalog }: { record: BaRecord; c
   const hitAt = swarmAt + (swarm ? tableHeight(units.antiMech.swarm.suit.length, 30) + 20 : 0);
   const tableY = hitAt + (swarm ? tableHeight(units.antiMech.swarmHits.length, 30) + 20 : 0);
   const [legPage = 0, swarmPage = 0] = pages.antiMech;
+  // The suits' pages: one page where the book prints them on one (The BattleTech Compendium, p. 46), a range where it spreads them.
+  const suitsAt = pages.suitsFrom === pages.suitsTo ? `p. ${String(pages.suitsFrom)}` : `pp. ${String(pages.suitsFrom)} to ${String(pages.suitsTo)}`;
 
   return (
     <svg className="bt-sheet" viewBox={`0 0 ${String(W)} ${String(H)}`} preserveAspectRatio="xMidYMid meet" role="img" aria-label={label} xmlns="http://www.w3.org/2000/svg" fontFamily="Arial, Helvetica, sans-serif">
       <rect width={W} height={H} fill="#fff" />
       <text className="bt-sheet__head" x={40} y={30 + nameSize * 0.8} fontSize={nameSize} fill={INK} {...squeeze(name, nameSize, 1100)}>{name}</text>
       <text x={42} y={170} fontSize={34} fontWeight={700} fill={INK}>Battle armor record form</text>
-      <text x={42} y={206} fontSize={22} fill={INK}>{`${ruleset.rules?.name ?? ""}: the suits are on pp. ${String(pages.suitsFrom)} to ${String(pages.suitsTo)}, the tables on p. ${String(units.suits.tablesPage)}, the leg and swarm attacks on pp. ${String(legPage)} and ${String(swarmPage)}.`}</text>
+      <text x={42} y={206} fontSize={22} fill={INK}>{`${ruleset.rules?.name ?? ""}: the suits are on ${suitsAt}, the tables on p. ${String(units.suits.tablesPage)}, the leg and swarm attacks on pp. ${String(legPage)} and ${String(swarmPage)}.`}</text>
 
       <rect x={30} y={250} width={1130} height={1840} rx={14} fill="none" stroke={INK} strokeWidth={4} />
       <text x={left} y={300} fontSize={30} fill={INK}>{`Type: ${suit.name} (${record.techBase === "clan" ? "Clan Point" : "Inner Sphere squad"})`}</text>

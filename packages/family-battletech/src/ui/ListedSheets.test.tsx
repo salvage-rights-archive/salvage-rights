@@ -6,6 +6,7 @@ import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { MASTER_RULES_REVISED_UNITS as U } from "../data/master-rules-units";
+import { listedUnits, rulesetOf } from "../data/rulesets";
 import { loadCatalog } from "../rules/catalog";
 import { newListedBattleArmor, newListedInfantry } from "../rules/listed-units";
 import { newBaRecord } from "../rules/battlearmor/record";
@@ -211,6 +212,15 @@ describe("the sheet pages", () => {
       expect(container.querySelector("[data-box]") !== null).toBe(listed);
       unmount();
     }
+  });
+  it("prints the Compendium's one suit page as one page, not a range of one", () => {
+    const C = "compendium-1990";
+    const entry = listedUnits(rulesetOf(C))!.suits.entries[0]!;
+    const record = { ...newListedBattleArmor(C, entry, entry.options[0], "inner-sphere"), id: "c1", name: { chassis: "BattleArmor", model: "" } };
+    const { container } = render(<ListedBaSheet record={record} catalog={catalog} />);
+    const header = textOf(container, "text").find((text) => text?.includes("the suits are on"));
+    expect(header).toContain("the suits are on p. 46,");
+    expect(header).not.toContain("46 to 46");
   });
   it("show the suit sheet under the edition, and the construction sheet under a current one", async () => {
     await (await openBaStorage()).save(suitUnit("elemental", "flamer"));
