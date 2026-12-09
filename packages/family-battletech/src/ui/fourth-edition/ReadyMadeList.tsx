@@ -6,14 +6,10 @@
 import type { ReadyMadeDesign } from "../../data/master-rules";
 import type { Ruleset } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
-import { readyMadeOf as fourthEditionReadyMadeOf } from "../../rules/fourth-edition-ready-made";
-import type { MechRecord } from "../../rules/mech";
-import type { OmniChassis } from "../../rules/omni";
-import { readyMadeOf as rulesOfWarfareReadyMadeOf } from "../../rules/rules-of-warfare-ready-made";
-import { readyMadeOf as thirdEditionReadyMadeOf } from "../../rules/third-edition-ready-made";
-import type { VehicleRecord } from "../../rules/vehicle/vehicle";
+import { readyMadeBuilder } from "../../rules/ready-made";
+import type { ReadyMadeUnit } from "../../rules/ready-made";
 
-export type ReadyMadeUnit = MechRecord | VehicleRecord | OmniChassis;
+export type { ReadyMadeUnit };
 
 /** The sources the list groups by: the sheet's printed year where the book prints one, else the book itself. */
 const groupsOf = (designs: readonly ReadyMadeDesign[]): { key: string; label: string; designs: readonly ReadyMadeDesign[] }[] => {
@@ -38,10 +34,12 @@ export default function ReadyMadeList({ ruleset, catalog, onAdd }: { ruleset: Ru
   const edition = ruleset.edition ?? "";
   const box = BOXES[edition];
   const byBook = box === undefined;
+  // The edition's own builder (rules/ready-made.ts): an edition with a list and no builder shows no list, rather than another edition's.
+  const build = readyMadeBuilder(edition);
+  if (build === undefined || designs.length === 0) return null;
   // Each record is built from the design its row shows, found by id, so a row can never take another sheet's figures.
   const take = (id: string) => {
-    const made = edition === "third-edition" ? thirdEditionReadyMadeOf(id, catalog) : byBook ? rulesOfWarfareReadyMadeOf(id, catalog) : fourthEditionReadyMadeOf(id, catalog);
-    onAdd({ ...made, id: crypto.randomUUID() });
+    onAdd({ ...build(id, catalog), id: crypto.randomUUID() });
   };
   const where = (design: ReadyMadeDesign) => (box === undefined ? `p. ${String(design.sheet)}` : box.sheet(design.sheet));
   return (

@@ -414,7 +414,6 @@ export const RULES_OF_WARFARE: EditionDiff = {
         { id: "medium", name: "Medium", armor: 50, tons: 20, bombs: 10 },
         { id: "heavy", name: "Heavy", armor: 75, tons: 30, bombs: 15 },
       ],
-      forward: true,
       ammoTons: 1,
       noParts: [
         { what: "heat sinks", stems: ["heat-sink"] },

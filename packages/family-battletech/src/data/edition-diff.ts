@@ -327,6 +327,8 @@ export function repeatsBase<T extends object>(base: T, patch: DeepPartial<T>): s
 /** A ruleset declared against another: `base` is the ruleset of the edition `diff.base` names. Lists, rules, the ladder and the words of each level are derived from it; the base edition, the page map and the
  * rest of the ruleset are carried. A level the new ladder lacks has no label or text; a text citing another book than the one of the base is an error. */
 export function deriveRuleset(base: Ruleset, diff: EditionDiff): Ruleset {
+  // The diff names its base, and data/editions.ts and data/rulesets.ts each pass one in: a base the diff does not name is refused here.
+  if (base.edition !== diff.base) throw new Error(`${diff.edition} is declared against ${diff.base}, not ${base.edition ?? "an edition with no id"}`);
   if (base.rules === undefined) throw new Error(`${diff.base}: the base has no rules to derive from`);
   const baseBook = base.rules.book;
   const levels = diff.ruleset?.levels === undefined ? [...base.levels] : [...diff.ruleset.levels];

@@ -28,7 +28,7 @@ export default function SimplifiedFighterSheet({
   const row = fighterClassOf(record);
   if (row === undefined) return null;
   const tons = fighterTons(record, catalog);
-  const name = [record.chassis, record.model].filter((part) => part !== "").join(" ");
+  const name = [record.name.chassis, record.name.model].filter((part) => part !== "").join(" ");
   return (
     <section className="sf-sheet" aria-label={`${name} simplified fighter`}>
       <header className="sf-sheet__head">
