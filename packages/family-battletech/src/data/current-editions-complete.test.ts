@@ -21,7 +21,7 @@ describe("the newer Classic editions are complete", () => {
   it("offers every newer edition first, from the one list the home page select reads, then each older edition that is ready", () => {
     expect(offeredEditions().slice(0, NEWER.length).map((e) => e.id)).toEqual([...NEWER]);
     expect(offeredEditions().slice(0, NEWER.length).map((e) => e.name)).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules, Revised"]);
-    expect(offeredEditions().map((e) => e.id)).toEqual([...NEWER, "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition"]);
+    expect(offeredEditions().map((e) => e.id)).toEqual([...NEWER, "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition", "compendium-1990", "manual-1987"]);
     expect([...EDITIONS, ...LEGACY_EDITIONS].every((e) => e.game === "classic")).toBe(true);
   });
   it("gives each a play book and a construction book, the two current editions sharing TechManual", () => {

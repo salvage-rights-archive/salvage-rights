@@ -10,6 +10,8 @@ import { CURRENT_EDITION_PRINTS, apocryphalWalk, kindOf } from "./apocryphal";
 import type { Apocryphal, WalkStep } from "./apocryphal";
 import { ALL_EDITIONS, BOOKS, DEFAULT_EDITION, EDITIONS, ERAS, LEGACY_EDITIONS, SUB_ERAS, registerPlayPageMapper } from "./editions";
 import type { Edition, EraRow } from "./editions";
+import { COMPENDIUM_1990 as COMPENDIUM_1990_DIFF } from "./compendium-1990";
+import { MANUAL_1987 as MANUAL_1987_DIFF } from "./manual-1987";
 import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
 import { RULES_OF_WARFARE as RULES_OF_WARFARE_DIFF } from "./rules-of-warfare";
@@ -169,6 +171,10 @@ export const FOURTH_EDITION: Ruleset = deriveRuleset(MASTER_RULES_1998, FOURTH_E
 export const RULES_OF_WARFARE: Ruleset = deriveRuleset(MASTER_RULES_1998, RULES_OF_WARFARE_DIFF);
 /** BattleTech, Third Edition (1992): the Rules of Warfare's next older neighbour, declared as its differences (plan third-edition). */
 export const THIRD_EDITION: Ruleset = deriveRuleset(RULES_OF_WARFARE, THIRD_EDITION_DIFF);
+/** The BattleTech Compendium (FASA 1640, 1990): the Third Edition's next older neighbour (plan compendium-1990). */
+export const COMPENDIUM_1990: Ruleset = deriveRuleset(THIRD_EDITION, COMPENDIUM_1990_DIFF);
+/** The BattleTech Manual (FASA 1626, 1987): the Compendium's next older neighbour (plan manual-1987). */
+export const MANUAL_1987: Ruleset = deriveRuleset(COMPENDIUM_1990, MANUAL_1987_DIFF);
 
 export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOTHIC };
 /** The editions that answer for themselves, not as their game does. */
@@ -178,6 +184,8 @@ const EDITION_RULESETS: Record<string, Ruleset> = {
   "fourth-edition": FOURTH_EDITION,
   "rules-of-warfare": RULES_OF_WARFARE,
   "third-edition": THIRD_EDITION,
+  "compendium-1990": COMPENDIUM_1990,
+  "manual-1987": MANUAL_1987,
 };
 
 /** The edition and each base it is declared against, newest first: `[id]` for an edition with no base, `[]` for none. */
@@ -470,7 +478,9 @@ const APOCRYPHAL_STEPS: readonly WalkStep[] = [
       const page = ruleset.rules?.typePages[unit.id];
       if (unit.ready && page !== undefined && ruleset.rules !== undefined) listed.set(`unitType:${unit.id}`, { level: ruleset.levels[0] ?? "standard", book: ruleset.rules.book, page });
     }
-    return [{ edition: edition.id, printed: playBookDate(edition.id, edition.books), listed }];
+    // A book with no Land-Air 'Mech rules (its `lam` check is off) does not take the body of an older book's LAM: the configuration check names the book.
+    const off = new Set(ruleset.rules?.checksOff ?? []);
+    return [{ edition: edition.id, printed: playBookDate(edition.id, edition.books), listed, ...(off.has("lam") ? { lacks: (key: string) => key === "configuration:lam" } : {}) }];
   }),
 ];
 /** The walk as data, so a test can run it for any edition. */

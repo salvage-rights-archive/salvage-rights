@@ -338,13 +338,14 @@ const equipmentCheck: VehicleCheck = {
   id: "equipment",
   run({ record, catalog }) {
     const out: Finding[] = [];
+    const edition = bookOf(record);
     const places = mountLocations(record);
     const slots = slotTally(record, catalog);
-    if (slots.used > slots.available) {
+    // The book may set no limit on the items a vehicle carries (The BattleTech Compendium, audit s. 4.2): the slot count is then our editor's alone.
+    if (edition?.rules.itemLimit !== false && slots.used > slots.available) {
       const why = slots.lost.map((l) => `${plural(l.slots, "slot")} to the ${l.label}`).join(" and ");
       out.push(finding("equipment", "error", `The items use ${plural(slots.used, "slot")}, but the vehicle has ${slots.available} (${baseSlots(record)} for its weight${why === "" ? "" : `, less ${why}`}).`, { where: { field: "mounts" }, cite: threeArmor(record) ?? tm(98) }));
     }
-    const edition = bookOf(record);
     for (const m of record.mounts) {
       const row = rowOf(m, record, catalog);
       const name = m.name || "an unnamed item";
@@ -529,8 +530,22 @@ const minimumAmmoCheck: VehicleCheck = {
   },
 };
 
+/** The Vehicle Table's own line beside a type, where the edition prints one (The BattleTech Manual pp. 80-81): the ground the type may not
+ * enter, as a note. An edition whose table prints no such line says nothing. */
+const tableLimitsCheck: VehicleCheck = {
+  id: "table-limits",
+  run({ record }) {
+    const edition = bookOf(record);
+    const page = edition?.book.vehicle?.checkPages["table-limits"];
+    const ground = edition?.book.vehicle?.terrain?.[record.motive];
+    if (edition === undefined || page === undefined || ground === undefined) return [];
+    const label = motiveRowOf(record)?.label ?? record.motive;
+    return [finding("table-limits", "note", `${label} vehicles may not enter ${ground}.`, { where: { field: "motive" }, cite: { book: edition.book.book, page } })];
+  },
+};
+
 const quirkCheck: VehicleCheck = { id: "quirks", run: ({ record, catalog }) => quirkFindings(vehicleQuirkSubject(record, catalog)) };
-export const VEHICLE_CHECKS: VehicleCheck[] = [typeCheck, flatbedCheck, weightCheck, engineCheck, armorCheck, heatCheck, equipmentCheck, turretCheck, timeCheck, prototypeCheck, officialCheck, quirkCheck];
+export const VEHICLE_CHECKS: VehicleCheck[] = [typeCheck, flatbedCheck, weightCheck, engineCheck, armorCheck, heatCheck, equipmentCheck, turretCheck, timeCheck, prototypeCheck, officialCheck, quirkCheck, tableLimitsCheck];
 /** The checks of an edition's own vehicle rules, run after the table above and each returning nothing where the edition has none. */
 const levelThreeCheck: VehicleCheck = { id: "level-three", run: ({ record, catalog }) => levelThreeFindings(record, catalog) };
 export const EDITION_VEHICLE_CHECKS: VehicleCheck[] = [omniCheck, artemisCheck, minimumAmmoCheck, levelThreeCheck];
