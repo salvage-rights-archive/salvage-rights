@@ -42,6 +42,8 @@ const VEHICLE_PAGES = {
   heat: 81,
   turret: 81,
   "minimum-ammo": 79,
+  // The table's own lines beside the types: the ground each may not enter, and a hovercraft's least engine (pp. 80-81).
+  "table-limits": 80,
 } as const;
 
 /** The book's page for each finding (design 2.4): the construction procedure pp. 78-80. */
@@ -147,6 +149,15 @@ export const MANUAL_1987: EditionDiff = {
       mechOnly: [{ what: "jump jets", stems: ["jump-jet"], page: 79 }],
       // The single heat sink is the Heat sinks field's count, never an item (p. 80).
       heatSinkField: { stems: ["heat-sink"], page: 80 },
+      // The Table's lines beside each type (pp. 80-81), in its own words: the VTOL's row prints none.
+      terrain: {
+        tracked: "heavy woods or water hexes",
+        wheeled: "rough terrain, light or heavy woods, or water hexes",
+        hover: "light or heavy woods",
+        hydrofoil: "anything but water hexes of depth 1 or deeper",
+        naval: "anything but water hexes of depth 1 or deeper",
+        submarine: "anything but water hexes of depth 1 or deeper",
+      },
       checkPages: VEHICLE_PAGES,
       // The book dates nothing, names no rules level and has no OmniVehicle rules.
       checksOff: ["time", "omni"],
