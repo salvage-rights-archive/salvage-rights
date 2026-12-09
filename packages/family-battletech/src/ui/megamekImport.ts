@@ -12,6 +12,8 @@ import { loadCatalog } from "../rules/catalog";
 import type { Catalog } from "../rules/catalog";
 import { fitToEdition } from "../rules/copy-edition";
 import { fromInfantryBlk, isInfantryBlk } from "../rules/infantry/blk";
+import { matchListedPlatoon, matchListedSuit } from "../rules/listed-match";
+import type { ListedMatch } from "../rules/listed-match";
 import { readBlocks } from "../rules/megamek/blocks";
 import { fromProtoBlk, isProtoBlk } from "../rules/protomech/blk";
 import { fromSvBlk, isSvBlk } from "../rules/support-vehicle/blk";
@@ -27,7 +29,7 @@ import { STORAGE_WRITE_FAILED } from "./storage";
 import { svEditorHref } from "./support-vehicle/routes";
 import { openSvStorage } from "./support-vehicle/storage";
 
-export type BlkOpened = { ok: true; href: string; notes: string[] } | { ok: false; message: string };
+export type BlkOpened = { ok: true; href: string; notes: string[]; listedOffer?: ListedMatch<unknown> } | { ok: false; message: string };
 
 type Read<R> = (text: string, catalog: Catalog, editionId: string, now: string, newId: () => string) => { ok: true; record: R; notes: string[] } | { ok: false; message: string };
 type Opener = (text: string, edition: string) => Promise<BlkOpened>;
@@ -46,18 +48,21 @@ async function saved(write: () => Promise<void>, href: string, notes: string[]):
 
 /**
  * A family that saves one record at a time. The file lands in the chosen edition where that edition builds the family, else in the default one, and the note says so.
- * `listed`: an edition whose book lists fixed entries of the family holds no file's design either.
+ * `listed`: an edition whose book lists fixed entries of the family holds no file's design either; where the design matches one of those entries, the entry is offered too.
  */
-function plain<R extends { id: string; editionId: string; year?: number | null }>(family: { read: Read<R>; unitType: string; what: string; listed?: true; open: () => Promise<{ save(record: R): Promise<void> }>; href: (id: string) => string }): Opener {
+function plain<R extends { id: string; editionId: string; year?: number | null }>(family: { read: Read<R>; unitType: string; what: string; listed?: (record: R, editionId: string, catalog: Catalog) => ListedMatch<R> | undefined; open: () => Promise<{ save(record: R): Promise<void> }>; href: (id: string) => string }): Opener {
   return async (text, edition) => {
     const offered = familyOffered(edition, family.unitType);
-    const fixed = offered && family.listed === true && listedUnits(rulesetOf(edition)) !== undefined;
+    const fixed = offered && family.listed !== undefined && listedUnits(rulesetOf(edition)) !== undefined;
     const editionId = offered && !fixed ? edition : DEFAULT_EDITION;
-    const result = family.read(text, await loadCatalog(), editionId, new Date().toISOString(), newId);
+    const catalog = await loadCatalog();
+    const result = family.read(text, catalog, editionId, new Date().toISOString(), newId);
     if (!result.ok) return result;
     const record = fitToEdition(result.record);
+    const listedOffer = fixed ? family.listed?.(record, edition, catalog) : undefined;
     const placed = editionId === edition ? [] : [`${editionName(edition)} does not build ${family.what}${fixed ? " from a file" : ""}, so this one is imported under ${editionName(editionId)}.`];
-    return saved(async () => (await family.open()).save(record), family.href(record.id), [...placed, ...result.notes]);
+    const opened = await saved(async () => (await family.open()).save(record), family.href(record.id), [...placed, ...result.notes]);
+    return opened.ok && listedOffer ? { ...opened, listedOffer } : opened;
   };
 }
 
@@ -85,8 +90,8 @@ const ROUTES: [is: (text: string) => boolean, open: Opener][] = [
   [isSvBlk, plain({ read: fromSvBlk, unitType: "support-vehicle", what: "Support Vehicles", open: openSvStorage, href: svEditorHref })],
   [isAeroBlk, aero],
   [isProtoBlk, plain({ read: fromProtoBlk, unitType: "protomech", what: "ProtoMechs", open: openProtoStorage, href: protoEditorHref })],
-  [isBaBlk, plain({ read: fromBaBlk, unitType: "battlearmor", what: "battle armor", listed: true, open: openBaStorage, href: baEditorHref })],
-  [isInfantryBlk, plain({ read: fromInfantryBlk, unitType: "infantry", what: "conventional infantry", listed: true, open: openInfantryStorage, href: infantryEditorHref })],
+  [isBaBlk, plain({ read: fromBaBlk, unitType: "battlearmor", what: "battle armor", listed: matchListedSuit, open: openBaStorage, href: baEditorHref })],
+  [isInfantryBlk, plain({ read: fromInfantryBlk, unitType: "infantry", what: "conventional infantry", listed: matchListedPlatoon, open: openInfantryStorage, href: infantryEditorHref })],
 ];
 
 /** The unit types of MegaMek's files that the app does not build, with what to call them. */

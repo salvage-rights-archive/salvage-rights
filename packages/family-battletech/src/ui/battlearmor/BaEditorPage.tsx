@@ -13,6 +13,7 @@ import type { BaRecord } from "../../rules/battlearmor/record";
 import CopyAction, { CopyNotes } from "../editor/CopyAction";
 import { copyBattleArmorToEdition } from "../../rules/listed-copy";
 import LeaveConfirm from "../editor/LeaveConfirm";
+import ListedOffer from "../editor/ListedOffer";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
 import { STORAGE_READ_FAILED, downloadText } from "../storage";
 import "../aero/aero.scss";
@@ -164,6 +165,7 @@ function Editor({ initial, catalog, storage }: { initial: BaRecord; catalog: Cat
         )}
         {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
         <CopyNotes headingRef={headingRef} />
+        <ListedOffer save={(r: BaRecord) => storage.save(r)} hrefOf={editorHref} />
         <CapabilitiesNote record={record} catalog={catalog} />
       </div>
 

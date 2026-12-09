@@ -17,6 +17,7 @@ import SneakSystemsField from "./SneakSystemsField";
 import CopyAction, { CopyNotes } from "../editor/CopyAction";
 import { copyInfantryToEdition } from "../../rules/listed-copy";
 import LeaveConfirm from "../editor/LeaveConfirm";
+import ListedOffer from "../editor/ListedOffer";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
 import LevelSelect from "../editor/LevelSelect";
 import { STORAGE_READ_FAILED, downloadText } from "../storage";
@@ -181,6 +182,7 @@ function Editor({ initial, catalog, storage }: { initial: InfantryRecord; catalo
       </div>
       {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
       <CopyNotes headingRef={headingRef} />
+      <ListedOffer save={(r: InfantryRecord) => storage.save(r)} hrefOf={editorHref} />
 
       <div className="bt-editor__side">
         <section className="bt-panel bt-findings" aria-labelledby="inf-rules-heading">
