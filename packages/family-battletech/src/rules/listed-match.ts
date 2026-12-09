@@ -1,7 +1,10 @@
 // Which suit or platoon type of an edition that lists them (data/master-rules-units.ts) a constructed unit is: the unit read from a MegaMek file, which only
 // an edition that builds can hold as it stands. A suit is matched by its name and tech base; a platoon, which the books name by no more than that, by its
-// movement and weapon. The match is an offer made beside the import: it says what agrees and what the listed unit does not have. Nothing here saves anything.
-import type { PlatoonEntry, SuitEntry, SuitOption, SuitWeapon } from "../data/master-rules-units";
+// movement and weapon (combat engineers by being engineers). The match is an offer made beside the import: it says what agrees and what the listed unit does not have. Nothing here saves anything.
+import { specializationOf } from "../data/infantry-tables";
+import { listedArmOf } from "../data/listed-weapons";
+import type { ListedArm } from "../data/listed-weapons";
+import type { SuitEntry, SuitOption, SuitWeapon } from "../data/master-rules-units";
 import { listedUnits, rulesetOf } from "../data/rulesets";
 import type { BaRecord } from "./battlearmor/record";
 import type { Catalog } from "./catalog";
@@ -43,19 +46,13 @@ const PRINTED_STEMS: [words: RegExp, stem: string][] = [
   [/^bomb rack/i, "bomb-rack"],
 ];
 
-type PlatoonArm = PlatoonEntry["weapon"];
+const ARM_WORDS: Record<ListedArm, string> = { rifle: "rifle", "machine-gun": "machine gun", flamer: "flamer", laser: "laser", srm: "SRM", lrm: "LRM" };
 
-/** The platoon type an infantry weapon makes, by its row; undefined for a weapon the books have no platoon for (submachine guns, Gauss rifles, blades). */
-const ARMS: [id: RegExp, arm: PlatoonArm][] = [
-  [/^inf-(auto-rifle|rifle)-/, "rifle"],
-  [/^inf-machine-gun-/, "machine-gun"],
-  [/^inf-flamer-/, "flamer"],
-  [/^inf-((pulse-)?laser-rifle|support-(pulse-)?laser)-/, "laser"],
-  [/^inf-srm-/, "srm"],
-  [/^inf-lrm-/, "lrm"],
-];
-const armOf = (id: string | null): PlatoonArm | undefined => (id === null ? undefined : ARMS.find(([pattern]) => pattern.test(id))?.[1]);
-const ARM_WORDS: Record<PlatoonArm, string> = { rifle: "rifle", "machine-gun": "machine gun", flamer: "flamer", laser: "laser", srm: "SRM", lrm: "LRM" };
+/** The listed type a weapon's row is itself, not merely the nearest to. */
+const ownArm = (id: string | null): ListedArm | undefined => {
+  const sorted = listedArmOf(id);
+  return sorted?.own === true ? sorted.arm : undefined;
+};
 
 const stemOf = (id: string): string => id.replace(/-(is|clan)$/, "");
 
@@ -63,7 +60,7 @@ const stemOf = (id: string): string => id.replace(/-(is|clan)$/, "");
 function mountsFor(weapon: SuitWeapon, mounts: BaRecord["mounts"]): BaRecord["mounts"] {
   const count = weapon.count ?? 1;
   // The scout's weapons are infantry weapons, which a file carries in an anti-personnel mount.
-  if ("infantry" in weapon) return mounts.filter((m) => m.apm === true && armOf(m.equipmentId) === weapon.infantry).slice(0, count);
+  if ("infantry" in weapon) return mounts.filter((m) => m.apm === true && ownArm(m.equipmentId) === weapon.infantry).slice(0, count);
   const stem = "row" in weapon ? stemOf(weapon.row) : PRINTED_STEMS.find(([words]) => words.test(weapon.name))?.[1];
   return stem === undefined ? [] : mounts.filter((m) => m.apm !== true && m.equipmentId !== null && stemOf(m.equipmentId) === `ba-${stem}`).slice(0, count);
 }
@@ -115,19 +112,36 @@ export function matchListedSuit(record: BaRecord, editionId: string, catalog: Ca
   return { name: suit.name, record: listed, matched, differs };
 }
 
-/** The listed platoon type an infantry record is, under `editionId`: its movement, and the weapon its squads are built around (the secondary where it has one). Undefined where the edition builds infantry or lists no such platoon. */
+/** The listed platoon type an infantry record is, under `editionId`. Combat engineers are the edition's engineer platoon where it prints one. Any other platoon goes
+ * by its movement and the weapon its squads are built around (the secondary where it has one), a weapon the books do not list counting as the nearest type
+ * (data/listed-weapons.ts). Undefined where the edition builds infantry or lists no such platoon. */
 export function matchListedPlatoon(record: InfantryRecord, editionId: string, catalog: Catalog): ListedMatch<InfantryRecord> | undefined {
   const ruleset = rulesetOf(editionId);
   const units = listedUnits(ruleset);
+  if (!units) return undefined;
+  const offered = platoonEntriesOf(units).filter((e) => ruleset.parts?.has(`platoon:${e.id}`) === true);
   const hasSecondary = record.secondary.perSquad > 0;
   const weaponId = hasSecondary ? record.secondary.weapon : record.primary;
-  const arm = armOf(weaponId);
-  if (!units || arm === undefined || weaponId === null) return undefined;
-  const entry = platoonEntriesOf(units).find((e) => e.motive === record.motive && e.weapon === arm && e.engineers !== true && ruleset.parts?.has(`platoon:${e.id}`) === true);
+  const sorted = listedArmOf(weaponId);
+  const engineers = record.specializations.includes("combat-engineers") ? offered.find((e) => e.engineers === true) : undefined;
+  const entry = engineers ?? offered.find((e) => e.engineers !== true && e.motive === record.motive && e.weapon === sorted?.arm);
   if (!entry) return undefined;
   const named = (id: string) => catalog.byId(id)?.name ?? id;
-  const matched = [`Movement: ${entry.motive}.`, `Weapon: ${named(weaponId)}, as the book's ${ARM_WORDS[arm]} platoon.`];
+  const matched: string[] = [];
   const differs: string[] = [];
+
+  if (engineers) {
+    // The engineer platoon is standard motorized rifle infantry with its own abilities (Maximum Tech, Revised p. 41), whatever the file's platoon rides or carries.
+    matched.push("Combat engineers.");
+    if (record.motive === engineers.motive) matched.push(`Movement: ${engineers.motive}.`);
+    else differs.push(`Movement: the file's platoon is ${record.motive}; the book's combat engineers are ${engineers.motive}.`);
+    if (weaponId !== null && sorted?.own === true && sorted.arm === engineers.weapon) matched.push(`Weapon: ${named(weaponId)}, a rifle.`);
+    else differs.push(`Weapon: ${weaponId === null ? "the file names none we know" : `the file's ${named(weaponId)}`}; the book's combat engineers fight as rifle infantry.`);
+  } else if (weaponId !== null && sorted) {
+    matched.push(`Movement: ${entry.motive}.`);
+    if (sorted.own) matched.push(`Weapon: ${named(weaponId)}, as the book's ${ARM_WORDS[sorted.arm]} platoon.`);
+    else differs.push(`Weapon: the book lists no ${named(weaponId)} platoon. It is counted as the nearest listed type, the ${ARM_WORDS[sorted.arm]} platoon.`);
+  }
 
   const filed = record.squads * record.perSquad;
   const listedTroopers = entry.troopers[record.techBase];
@@ -135,9 +149,10 @@ export function matchListedPlatoon(record: InfantryRecord, editionId: string, ca
   else differs.push(`Troopers: the file has ${String(filed)}; the book's platoon has ${String(listedTroopers)}.`);
   if (record.antiMech) matched.push("Anti-'Mech training.");
 
-  if (hasSecondary && record.primary !== null && armOf(record.primary) !== arm) differs.push(`The primary weapon, ${named(record.primary)}: the book's platoon has one weapon.`);
+  if (hasSecondary && record.primary !== null && record.primary !== weaponId) differs.push(`The primary weapon, ${named(record.primary)}: the book's platoon has one weapon.`);
   if (record.armor !== null) differs.push("The armor kit.");
-  if (record.specializations.length > 0) differs.push("Specialties.");
+  const others = record.specializations.filter((id) => engineers === undefined || id !== "combat-engineers");
+  if (others.length > 0) differs.push(engineers ? `Other specialties: ${others.map((id) => specializationOf(id)?.name ?? id).join(", ")}.` : "Specialties.");
   if (record.fieldGun.weapon !== null || record.fieldArtillery !== null) differs.push("Field guns and artillery.");
   if (record.tagTroops > 0 || record.paramedics > 0) differs.push("TAG troopers and paramedics.");
 
