@@ -84,6 +84,13 @@ describe("matchListedPlatoon", () => {
     ]);
   });
 
+  it("offers the platoons of the Compendium and the Manual, and no Clan platoon under the Manual, which has no Clans", () => {
+    for (const editionId of ["compendium-1990", "manual-1987"]) {
+      expect(matchListedPlatoon(platoon(), editionId, catalog)?.record).toMatchObject({ editionId, year: null, listed: { entry: "foot-rifle" } });
+    }
+    expect(matchListedPlatoon(platoon({ techBase: "clan" }), "manual-1987", catalog)).toBeUndefined();
+  });
+
   it("reaches an LRM platoon at the level that lists it", () => {
     const found = matchListedPlatoon(platoon({ secondary: { weapon: "inf-lrm-launcher-corean-farshot-is", perSquad: 2 } }), REVISED, catalog);
     expect(found?.record.listed?.entry).toBe("foot-lrm");

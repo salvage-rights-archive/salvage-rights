@@ -115,7 +115,7 @@ describe("the 1998 cites", () => {
     const units = listedUnits(rulesetOf(MASTER_RULES_1998));
     if (units === undefined) throw new Error("the 1998 edition lists no entries");
     const foot = units.platoons.entries.find((entry) => entry.id === "foot-rifle");
-    const elemental = units.suits.entries.find((entry) => entry.id === "elemental");
+    const elemental = units.suits!.entries.find((entry) => entry.id === "elemental");
     if (foot === undefined || elemental === undefined) throw new Error("the book has no foot rifle platoon or Elemental");
     for (const [name, record] of [
       ["a foot rifle platoon", newListedInfantry(MASTER_RULES_1998, foot, "inner-sphere", false)],

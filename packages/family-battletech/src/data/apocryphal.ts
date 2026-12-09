@@ -67,6 +67,9 @@ export interface WalkStep {
   listed: ReadonlyMap<string, ListedBy>;
   /** For an edition without lists (the current ones): whether it prints a key an older edition lists. */
   prints?: (key: string) => boolean;
+  /** A key an older edition lists and this book has no rules to build (the Land-Air 'Mech where its `lam` check is off): the walk leaves it out,
+   * and the configuration check names the book it is missing from. */
+  lacks?: (key: string) => boolean;
 }
 
 /** What a key stands for: a bare id is equipment; `option:` and `unit-option:` an option; `suit:` and `platoon:` a fixed unit entry; `weight:` a BattleMech weight; `unitType:` a unit type; any other `kind:key` a part. */
@@ -90,7 +93,7 @@ export function apocryphalWalk(walk: readonly WalkStep[], editionId: string, pri
   const out = new Map<string, Apocryphal>();
   for (const older of steps.slice(at + 1)) {
     for (const [key, by] of older.listed) {
-      if (out.has(key) || mine.listed.has(key) || mine.prints?.(key) === true) continue;
+      if (out.has(key) || mine.listed.has(key) || mine.prints?.(key) === true || mine.lacks?.(key) === true) continue;
       const date = printed(by.book);
       if (date === undefined) throw new Error(`${key}: ${by.book} has no printed date, so the walk cannot place it against ${mine.edition}`);
       if (date >= mine.printed) continue;
