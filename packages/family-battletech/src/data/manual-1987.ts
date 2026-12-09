@@ -7,7 +7,7 @@ import type { EditionDiff } from "./edition-diff";
 
 const BOOK = "The BattleTech Manual: The Rules of Warfare";
 
-/** Rows of the Weapons Table, p. 87 (audit s. 7): the fourteen weapons and the three artillery pieces. */
+/** Rows of the Weapons Table, p. 87 (audit s. 7): the seventeen weapons and the three artillery pieces. */
 const ROWS = [
   "small-laser-is", "medium-laser-is", "large-laser-is", "ppc-is", "flamer-is",
   "ac-2-is", "ac-5-is", "ac-10-is", "ac-20-is", "machine-gun-is",
@@ -35,6 +35,8 @@ const CHECK_PAGES = {
   "heat-sinks": 79,
   jump: 79,
   "placement-jump": 79,
+  // The torso, head and legs fire to the rear (pp. 18-19); the book prints no rear-mount rule and no split rule (audit s. 4).
+  "placement-rear": 18,
   "minimum-ammo": 79,
   ammunition: 79,
   armor: 79,
@@ -90,10 +92,19 @@ export const MANUAL_1987: EditionDiff = {
     tonnage: { min: 10, max: 100, step: 5, page: 78 },
     // The construction procedure starts on p. 78, and the BattleMech is the one family the book builds until its vehicles and infantry.
     typePages: { mech: 78 },
+    // The upper arm, lower arm and hand actuators each come off on their own (p. 80). The upper and lower arm are needed to punch, a play
+    // rule this tool does not model.
+    armActuatorsFree: true,
+    // No weapon may split between two locations, and no mount goes to the rear as a mount: the book prints neither rule, and its arcs give
+    // the head, torso and legs a rearward shot (pp. 18-19).
+    splitOnly: [],
+    // The checks the book has no rules for: no level, era, shields, superheavy or primitive 'Mech, quadvee, patchwork, FrankenMech, OmniMech,
+    // Artemis, myomer choice, stealth, AES, UMU, Clan CASE or pairing. The LAM's own rules come with task 5, so its check waits.
+    checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "omni", "artemis", "myomer", "stealth", "aes", "umu", "clan-case", "pairing"],
     // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun (p. 79).
     minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 79 },
-    // The Engine Table prints a manufacturer beside every rating (p. 88), the same makers as the Compendium's table, so the base's
-    // column is carried as it is (it holds no page).
+    // The Engine Table's manufacturers (p. 88) are the Compendium's own column, carried from the base: `engineMakers` is a rating-to-maker
+    // record with no page to cite, so this book leaves it as it is (task 1's test pins the 79 makers and p. 88).
     // The book prints its own cost charts (pp. 84-86); until task 6 builds them, the edition is priced by the Compendium's tables, which
     // the audit finds equal on every shared row.
     costBorrowed: { edition: "compendium-1990", note: "The BattleTech Manual prints its own cost charts (pp. 84-86); priced by The BattleTech Compendium's tables until task 6." },
@@ -101,8 +112,8 @@ export const MANUAL_1987: EditionDiff = {
     checkPages: CHECK_PAGES,
   },
   // The base's material this book does not have: its Clan and advanced parts, its OmniMech, its vehicles, its fixed infantry and battle
-  // armor, its LAM rules, its heat scale, its special rounds, its rear mounts and split rule, its own cost tables and its check pages.
-  // Each slice adds back what it reads.
+  // armor, its LAM rules, its heat scale, its special rounds, its rear mounts and split rule, its own cost tables, and the page of every
+  // check and unit type, which this book prints on its own pages (set in `rules`). Each slice adds back what it reads.
   drop: [
     "munitionFills",
     "artemis",

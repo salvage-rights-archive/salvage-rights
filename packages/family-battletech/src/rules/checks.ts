@@ -176,16 +176,17 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
   } else if (total < record.tons) {
     const unused = tons(tidy(record.tons - total));
     // The book says a 'Mech's weight may not fall short of its tonnage, so the unused tons are an error there, a warning elsewhere. A book that
-    // sets no least weight for the parts (the Fourth Edition, p. 40) makes it a note and claims no rule.
-    const message =
-      rules === undefined || rules.underweight.level === "note"
-        ? `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${unused} is unused.`
-        : `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${unused} is unused, and ${rules.name} does not let a 'Mech weigh less than its tonnage.`;
-    out.push(
-      rules === undefined
-        ? finding("weight", "warning", message, { where, cite: tm(PAGE.weight) })
-        : finding("weight", rules.underweight.level, message, { where, cite: { book: rules.book, page: rules.underweight.page } }),
-    );
+    // sets no least weight for the parts (the Fourth Edition, p. 40) makes it a note and claims no rule; a book that prints no under-weight rule
+    // at all (The BattleTech Manual p. 78) has nothing to say about the unused tons.
+    const underweight = rules?.underweight;
+    if (rules !== undefined && underweight === undefined) return out;
+    const base = `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${unused} is unused`;
+    if (underweight === undefined || rules === undefined) {
+      out.push(finding("weight", "warning", `${base}.`, { where, cite: tm(PAGE.weight) }));
+    } else {
+      const message = underweight.level === "note" ? `${base}.` : `${base}, and ${rules.name} does not let a 'Mech weigh less than its tonnage.`;
+      out.push(finding("weight", underweight.level, message, { where, cite: { book: rules.book, page: underweight.page } }));
+    }
   }
   return out;
 }

@@ -277,6 +277,9 @@ export interface EditionRules {
   splitOnly?: string[];
   /** A rear mount may sit in an arm too, beside the torso, head and leg (The BattleTech Compendium p. 23); absent: the arm keeps its own arc. */
   rearArms?: true;
+  /** An arm's lower arm and hand actuators each come off on their own, the hand staying without its lower arm (The BattleTech Manual p. 80,
+   * where the upper and lower arm are needed to punch); absent: a hand cannot stay without the lower arm (TechManual p. 54). */
+  armActuatorsFree?: true;
   /** Its own cost tables: their pages, and the prices that differ from the current ones (data/cost-master-rules.ts; Master Rules, Revised pp. 149-151, The BattleTech Compendium pp. 128-131). */
   cost: EditionCost;
   /** The edition whose cost tables price this one's units, where its own book prints none: the Fourth Edition prints one price on each of its box's

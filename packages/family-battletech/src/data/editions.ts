@@ -133,6 +133,9 @@ const MASTER_RULES_1998_EDITION = deriveEdition(MASTER_RULES_REVISED_EDITION, MA
 const RULES_OF_WARFARE_EDITION: Edition = { ...deriveEdition(MASTER_RULES_1998_EDITION, RULES_OF_WARFARE_DIFF), name: "Rules of Warfare (1995)" };
 // BattleTech, Third Edition (1992): the 1995 book's next older neighbour, one book for play and construction (plan third-edition).
 const THIRD_EDITION_EDITION: Edition = deriveEdition(RULES_OF_WARFARE_EDITION, THIRD_EDITION_DIFF);
+// The BattleTech Compendium (FASA 1640, 1990): the Third Edition's next older neighbour, one book for play and construction (plan
+// compendium-1990).
+const COMPENDIUM_1990_EDITION: Edition = deriveEdition(THIRD_EDITION_EDITION, COMPENDIUM_1990_DIFF);
 export const LEGACY_EDITIONS: Edition[] = [
   MASTER_RULES_REVISED_EDITION,
   MASTER_RULES_1998_EDITION,
@@ -142,10 +145,10 @@ export const LEGACY_EDITIONS: Edition[] = [
   THIRD_EDITION_EDITION,
   // The BattleTech Compendium (FASA 1640, 1990): the Third Edition's next older neighbour, one book for play and construction (plan
   // compendium-1990).
-  deriveEdition(THIRD_EDITION_EDITION, COMPENDIUM_1990_DIFF),
+  COMPENDIUM_1990_EDITION,
   // The BattleTech Manual: The Rules of Warfare (FASA 1626, 1987): the Compendium's next older neighbour, one book for play and
   // construction (plan manual-1987).
-  deriveEdition(deriveEdition(THIRD_EDITION_EDITION, COMPENDIUM_1990_DIFF), MANUAL_1987_DIFF),
+  deriveEdition(COMPENDIUM_1990_EDITION, MANUAL_1987_DIFF),
 ];
 /** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready, the newest rules first and then
  * down by the publication of their books (the `BOOKS` dates, so the picker's order follows the books and not the order of the list here).
