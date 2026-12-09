@@ -277,8 +277,6 @@ export interface EditionFighterRules {
   page: number;
   /** Light, Medium and Heavy: the fuselage's armor points, the tons of weapons and equipment each may mount, and its bombs. */
   classes: readonly { id: "light" | "medium" | "heavy"; name: string; armor: number; tons: number; bombs: number }[];
-  /** Every weapon fires forward and takes no location (p. 70). */
-  forward: true;
   /** The tons of ammunition every weapon that uses any must carry (p. 70). */
   ammoTons: number;
   /** Items the system does not assign, by catalog id stem: its heat sinks, control components "and other such items" (p. 70). */

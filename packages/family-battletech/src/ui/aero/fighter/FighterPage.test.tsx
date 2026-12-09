@@ -8,7 +8,9 @@ import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { AERO_FIGHTER, AERO_HOME } from "../routes";
+import { newSimplifiedFighter } from "../../../rules/simplified-fighter";
 import FighterPage from "./FighterPage";
+import { toFighterFile } from "./storage";
 
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();
@@ -83,6 +85,20 @@ describe("the simplified fighter's builder", () => {
     await waitFor(() => { expect(status.textContent).toBe("Saved."); });
     const list = await screen.findByRole("region", { name: "Saved fighters" });
     expect(within(list).getByRole("link", { name: /Sabre/ })).toBeTruthy();
+  });
+
+  it("imports a fighter file, as Export makes it, and offers each saved fighter for export", async () => {
+    const user = userEvent.setup();
+    open();
+    const record = newSimplifiedFighter({ id: "f9", chassis: "Lucifer", model: "LCF-R15", classId: "heavy" }, "rules-of-warfare");
+    const file = new File([JSON.stringify(toFighterFile(record))], "lucifer.fighter.json", { type: "application/json" });
+    await user.upload(await screen.findByLabelText("Import a file"), file);
+    const list = await screen.findByRole("region", { name: "Saved fighters" });
+    expect(await within(list).findByRole("link", { name: "Lucifer LCF-R15" })).toBeTruthy();
+    expect(within(list).getByRole("button", { name: "Export Lucifer LCF-R15" })).toBeTruthy();
+    // A file of another unit type is refused, with the reason.
+    await user.upload(screen.getByLabelText("Import a file"), new File([JSON.stringify({ ...toFighterFile(record), kind: "aero-unit" })], "x.json", { type: "application/json" }));
+    expect((await screen.findByRole("alert")).textContent).toBe("This file does not hold a fighter.");
   });
 
   it("asks before leaving with unsaved changes, and an untouched or a saved fighter leaves without a question", async () => {

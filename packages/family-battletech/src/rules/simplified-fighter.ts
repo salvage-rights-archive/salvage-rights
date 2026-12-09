@@ -32,8 +32,8 @@ export interface FighterMount {
 export interface SimplifiedFighterRecord {
   id: string;
   unitType: "fighter";
-  chassis: string;
-  model: string;
+  /** As every other unit is named, so the shared store and file (ui/unitStorage.ts) take a fighter as they take the rest. */
+  name: { chassis: string; model: string };
   classId: FighterClassId;
   editionId?: string;
   rulesLevel?: RulesLevel;
@@ -73,8 +73,7 @@ export function newSimplifiedFighter(
   return {
     id: fields.id,
     unitType: "fighter",
-    chassis: fields.chassis,
-    model: fields.model ?? "",
+    name: { chassis: fields.chassis, model: fields.model ?? "" },
     classId: fields.classId,
     editionId,
     mounts: (fields.mounts ?? []).map((mount, index) => ({
@@ -156,8 +155,8 @@ export function fighterWithDefaults(value: unknown, fallbackId: string): Simplif
   const record = { ...row } as unknown as SimplifiedFighterRecord;
   record.id = typeof row.id === "string" && row.id !== "" ? row.id : fallbackId;
   record.unitType = "fighter";
-  record.chassis = typeof row.chassis === "string" ? row.chassis : "";
-  record.model = typeof row.model === "string" ? row.model : "";
+  const name = typeof row.name === "object" && row.name !== null ? (row.name as Record<string, unknown>) : {};
+  record.name = { chassis: typeof name.chassis === "string" ? name.chassis : "", model: typeof name.model === "string" ? name.model : "" };
   record.classId = classId;
   record.mounts = (Array.isArray(row.mounts) ? row.mounts : []).filter(isMount).map((mount) => ({
     ...mount,
@@ -202,6 +201,13 @@ export function checkSimplifiedFighter(record: SimplifiedFighterRecord, catalog:
     });
   }
 
+  // The tons of each kind of ammunition aboard, handed out a weapon at a time in list order: `rules.ammoTons` to each weapon that uses some.
+  const ammoLeft = new Map<string, number>();
+  for (const mount of record.mounts) {
+    const row = catalogRow(catalog, record.editionId, mount.equipmentId);
+    if (row?.kind === "ammunition") ammoLeft.set(row.id, (ammoLeft.get(row.id) ?? 0) + (typeof row.tons === "number" ? row.tons : 1));
+  }
+
   for (const mount of record.mounts) {
     const item = catalogRow(catalog, record.editionId, mount.equipmentId);
     if (item === undefined || !rowOffered(item, record.editionId, record.rulesLevel)) {
@@ -226,7 +232,9 @@ export function checkSimplifiedFighter(record: SimplifiedFighterRecord, catalog:
       continue;
     }
     const ammo = fighterAmmoTon(mount.equipmentId, catalog);
-    if (ammo !== undefined && !record.mounts.some((other) => other.equipmentId === ammo)) {
+    const left = ammo === undefined ? 0 : (ammoLeft.get(ammo) ?? 0);
+    if (ammo !== undefined && left >= rules.ammoTons) ammoLeft.set(ammo, left - rules.ammoTons);
+    else if (ammo !== undefined) {
       out.push({
         check: "simplified-fighter-ammo",
         level: "error",
