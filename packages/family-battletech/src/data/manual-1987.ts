@@ -4,6 +4,7 @@
 // is a printed page read against the page images (edition-manual-1987-audit.md sections 4, 7, 9 and 11).
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
+import { MANUAL_1987_COST } from "./cost-manual-1987";
 import { MANUAL_1987_UNITS } from "./manual-1987-units";
 
 const BOOK = "The BattleTech Manual: The Rules of Warfare";
@@ -96,6 +97,8 @@ export const MANUAL_1987: EditionDiff = {
       // The LAM: the 10 percent of p. 78 beside the BattleMech steps, priced on p. 84.
       "lam.page": 78,
       "lam.costPage": 84,
+      // The cost charts are this book's own pages (pp. 84-86), not numbers to map from the base's.
+      "cost": "own",
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
     },
   },
@@ -106,6 +109,8 @@ export const MANUAL_1987: EditionDiff = {
     plus: [
       ...rowsAt(87, [...ROWS, ...AMMO]),
       ...rowsAt(45, ["vehicle-flamer-is", "ammo-vehicle-flamer-is"]),
+      // The inferno round: its rule is with the special weapons (p. 45) and the price list prices a ton at 13,500 (p. 86).
+      ...rowsAt(45, ["ammo-inferno-is"]),
       ...rowsAt(79, ["heat-sink-is", "jump-jet-is"]),
     ],
   },
@@ -183,9 +188,10 @@ export const MANUAL_1987: EditionDiff = {
     },
     // The Engine Table's manufacturers (p. 88) are the Compendium's own column, carried from the base: `engineMakers` is a rating-to-maker
     // record with no page to cite, so this book leaves it as it is (task 1's test pins the 79 makers and p. 88).
-    // The book prints its own cost charts (pp. 84-86); until task 6 builds them, the edition is priced by the Compendium's tables, which
-    // the audit finds equal on every shared row.
-    costBorrowed: { edition: "compendium-1990", note: "The BattleTech Manual prints its own cost charts (pp. 84-86); priced by The BattleTech Compendium's tables until task 6." },
+    // The book's own cost charts (pp. 84-86): its 'Mech chart, its vehicle chart, its infantry prices and the Weapons Price List with its
+    // reloads. Every figure equals the later books' where the two share a line, except the jump jets, which this chart squares as a product, so
+    // the edition carries its pages and its one differing line and no borrow of another book.
+    cost: MANUAL_1987_COST,
     // The page of each finding, on this book's own pages (design 2.4).
     checkPages: CHECK_PAGES,
   },

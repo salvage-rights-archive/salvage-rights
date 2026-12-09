@@ -16,6 +16,9 @@ export type AmmoPrice = { perTon: number } | { times: number };
 export interface EditionCost {
   /** The page of each unit type's Costs Table. The 'Mech's holds the structural lines, the jump jets, the OmniMech conversion cost and the final multiplier. */
   tables: { mech: number; vehicle: number; protomech?: number; infantry: number };
+  /** How the book's chart prices jump jets, where it prints it another way: `product-squared` is 200 x (tonnage x number of jets)², The BattleTech
+   * Manual's p. 84 read on the page image (the later books square the count alone: 200 x jets² x tonnage). Absent: that later form. */
+  jumpJets?: "product-squared";
   /** The page of the Weapon and Equipment Prices table: every price below, and every price the lookup falls through to. */
   pricePage: number;
   /** Equipment prices by catalog id, or by id without its tech base ending (`-is`, `-clan`). Only what differs from, or is absent in, the current prices (data/cost.ts). */
