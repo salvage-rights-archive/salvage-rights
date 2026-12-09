@@ -4,7 +4,7 @@
 import { BATTLE_ARMOR_BV, TARGET_MODIFIER } from "../../data/bv";
 import { BA_BOOSTERS, COST_FIGURES, GROUND_MP_COST, armorTypeOf, isMotive, manipulatorOf, weightClassOf } from "../../data/battlearmor";
 import type { Catalog, EquipmentRow } from "../catalog";
-import { priceOf } from "../cost";
+import { costRulesOf, priceOf } from "../cost";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { listedSuitBv1, listedSuitCost } from "../listed-units";
 import { skillMultiplier, speedFactor } from "../bv";
@@ -136,8 +136,10 @@ export function unitCost(record: BaRecord, catalog: Catalog): BaCost {
   // An edition whose book lists fixed suits prices the suit from its table (p. 150).
   const ruleset = rulesetOf(record.editionId);
   const units = listedUnits(ruleset);
-  if (units && ruleset.rules) {
-    const listed = listedSuitCost(record, units, ruleset.rules.cost);
+  // What prices it: the edition's own tables, or the book it borrows them from (the Compendium's are the 1998 Master Rules' until task 6).
+  const pricing = costRulesOf(record.editionId)?.cost;
+  if (units && pricing !== undefined) {
+    const listed = listedSuitCost(record, units, pricing);
     return { lines: listed.lines.map((l) => ({ label: l.what, cost: l.amount })), perSuit: 0, total: listed.total ?? 0, unpriced: listed.total === undefined ? ["the suit"] : [], cite: listed.cite, ...(listed.optionCite === undefined ? {} : { optionCite: listed.optionCite }) };
   }
   const cls = weightClassOf(record.weightClass);

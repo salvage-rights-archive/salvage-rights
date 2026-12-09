@@ -151,6 +151,13 @@ describe("the Compendium's Vehicle Table and steps (pp. 123-125)", () => {
     expect(cost.unpriced).toEqual([]);
   });
 
+  it("cites its own page for a weapon out of place, and loses no finding's cite", () => {
+    const misplaced = build({ motive: "tracked", tons: 20, cruise: 3, engine: { type: "ice" }, heatSinks: { count: 0 } }, [mountOf("m", "medium-laser-is", "body")]);
+    const out = findings(misplaced).filter((finding) => finding.check === "equipment");
+    expect(out.map((finding) => finding.message)).toContain("medium-laser-is is a weapon in the body, which has no firing arc; put it in a side, the rear, the front or the turret.");
+    for (const finding of out) expect(finding.cite, finding.message).toEqual({ book: BOOK, page: 124 });
+  });
+
   it("offers the vehicle family, refuses an OmniVehicle, and cites its own pages (pp. 123-125)", () => {
     expect(offeredEditions().find((edition) => edition.id === EDITION)?.unitTypes.map((row) => [row.id, row.ready])).toContainEqual(["vehicle", true]);
     expect(rulesetOf(EDITION).rules?.typePages.vehicle).toBe(123);

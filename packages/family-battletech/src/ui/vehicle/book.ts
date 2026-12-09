@@ -3,6 +3,7 @@
 // screens keep the words and pages they had (TechManual's).
 import { bookName } from "../../data/editions";
 import { rulesetOf } from "../../data/rulesets";
+import { costRulesOf } from "../../rules/cost";
 
 export interface VehicleBook {
   /** The book as findings cite it, and as a sentence names it: "BattleTech Master Rules, Revised Edition (FanPro)". */
@@ -25,7 +26,8 @@ export function vehicleBookOf(editionId: string): VehicleBook | undefined {
     name: bookName(rules.book),
     typePage: vehicle.checkPages["type"] ?? vehicle.omni?.page ?? rules.constructionPage,
     ...(vehicle.omni === undefined ? {} : { omniPage: vehicle.omni.page, omniCostFactor: vehicle.omni.costFactor }),
-    costPage: rules.cost.tables.vehicle,
+    // The cost table's page: the edition's own, or the book it borrows its cost tables from (the Compendium's are the 1998 Master Rules' until task 6).
+    costPage: costRulesOf(editionId)?.cost.tables.vehicle ?? vehicle.checkPages["type"] ?? rules.constructionPage,
   };
 }
 
