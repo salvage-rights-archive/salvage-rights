@@ -41,7 +41,7 @@ const platoon = (id: string): InfantryRecord => {
 };
 
 const suitOf = (id: string, option?: string): BaRecord => {
-  const entry = units().suits.entries.find((e) => e.id === id);
+  const entry = units().suits!.entries.find((e) => e.id === id);
   if (entry === undefined) throw new Error(`the 1998 book lists no ${id} suit`);
   return newListedBattleArmor(EDITION, entry, option === undefined ? undefined : entry.options.find((o) => o.id === option));
 };
@@ -105,7 +105,7 @@ describe("the platoons the 1998 book prints (p. 137, p. 142)", () => {
 
 describe("the eleven suits the 1998 book prints (pp. 62-66)", () => {
   it("lists the book's own suits and none of the nine a later book adds", () => {
-    expect(units().suits.entries.map((e) => e.id)).toEqual([
+    expect(units().suits!.entries.map((e) => e.id)).toEqual([
       "elemental",
       "gnome",
       "salamander",
@@ -121,11 +121,11 @@ describe("the eleven suits the 1998 book prints (pp. 62-66)", () => {
     // The Sylph, Undine, Cavalier, Fa Shih, Fenrir, Gray Death Standard, Infiltrator Mk. II, Raiden and Purifier are the Revised book's: their entries,
     // their prices and their Battle Value rows are not in the 1998 book, so it holds none of them (audit-gaps Q13).
     for (const id of ["sylph", "undine", "cavalier", "fa-shih", "fenrir", "gray-death-standard", "infiltrator-mk-ii", "raiden", "purifier"]) {
-      expect(units().suits.entries.some((e) => e.id === id), id).toBe(false);
+      expect(units().suits!.entries.some((e) => e.id === id), id).toBe(false);
       expect(rulesetOf(EDITION).parts?.has(`suit:${id}`), id).toBe(false);
     }
     expect(rulesetOf(EDITION).rules?.cost.units?.suits).toBeDefined();
-    expect(Object.keys(rulesetOf(EDITION).rules?.cost.units?.suits ?? {}).sort()).toEqual(units().suits.entries.map((e) => e.id).sort());
+    expect(Object.keys(rulesetOf(EDITION).rules?.cost.units?.suits ?? {}).sort()).toEqual(units().suits!.entries.map((e) => e.id).sort());
   });
 
   const printed: [string, string | undefined, number, number][] = [
@@ -177,16 +177,16 @@ describe("the eleven suits the 1998 book prints (pp. 62-66)", () => {
       ["sloth", [66]],
     ];
     for (const [id, entryPages] of pages) {
-      const entry = units().suits.entries.find((e) => e.id === id);
+      const entry = units().suits!.entries.find((e) => e.id === id);
       expect(entry?.pages, id).toEqual(entryPages);
       expect(rulesetOf(EDITION).parts?.get(`suit:${id}`), id).toEqual({ level: "standard", book: BOOK, page: entryPages[0] });
     }
     // The battle armor tables are the book's p. 61 and the last suit's entry is on p. 66.
-    expect([units().suits.tablesPage, units().suits.lastPage]).toEqual([61, 66]);
+    expect([units().suits!.tablesPage, units().suits!.lastPage]).toEqual([61, 66]);
   });
 
   it("names the Raiden and the Gray Death Legion's standard suit as the standard suit's examples (p. 63)", () => {
-    const standard = units().suits.entries.find((e) => e.id === "standard-is");
+    const standard = units().suits!.entries.find((e) => e.id === "standard-is");
     expect(standard?.notes.map((note) => [note.text, note.page])).toEqual([
       ["One anti-'Mech weapon a trooper and no heavy SRM launcher. The Draconis Combine's Raiden and the Gray Death Legion's standard-issue power armor are named as examples.", 63],
     ]);
@@ -195,7 +195,7 @@ describe("the eleven suits the 1998 book prints (pp. 62-66)", () => {
   it("records the Infiltrator as the book prints it, with no four-shot limit", () => {
     // The 1998 entry gives the suit 2 MP, stealth at +3 and +6, and no limit on its grenade launcher; the note about a four-shot limit is the Revised
     // book's Rules Changes (p. 161), which the 1998 book does not have, so the entry carries it neither as a note nor as a page.
-    const infiltrator = units().suits.entries.find((e) => e.id === "infiltrator-stealth");
+    const infiltrator = units().suits!.entries.find((e) => e.id === "infiltrator-stealth");
     expect(infiltrator?.pages).toEqual([66]);
     expect(infiltrator?.notes.some((note) => note.text.includes("four shots"))).toBe(false);
     expect(infiltrator?.notes.every((note) => note.page === 66)).toBe(true);
@@ -241,8 +241,8 @@ describe("infantry and battle armor as a unit of the edition", () => {
     const overlays = DIFF.unitOverlays ?? {};
     expect(Object.keys(overlays).sort()).toEqual(["achileus", "infiltrator-stealth", "kanazuchi", "standard-is"]);
     for (const [id, patch] of Object.entries(overlays)) {
-      const base = MASTER_RULES_REVISED_UNITS.suits.entries.find((e) => e.id === id);
-      const derived = units().suits.entries.find((e) => e.id === id);
+      const base = MASTER_RULES_REVISED_UNITS.suits!.entries.find((e) => e.id === id);
+      const derived = units().suits!.entries.find((e) => e.id === id);
       expect(Object.keys(patch).length, id).toBeGreaterThan(0);
       for (const key of Object.keys(patch)) expect(derived?.[key as keyof typeof derived], `${id}.${key}`).not.toEqual(base?.[key as keyof typeof base]);
     }

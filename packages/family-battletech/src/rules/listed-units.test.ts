@@ -16,7 +16,7 @@ import { MASTER_RULES_REVISED_COST } from "../data/cost-master-rules";
 
 const EDITION = "master-rules-revised";
 const platoon = (id: string) => U.platoons.entries.find((e) => e.id === id)!;
-const suit = (id: string) => U.suits.entries.find((e) => e.id === id)!;
+const suit = (id: string) => U.suits!.entries.find((e) => e.id === id)!;
 
 describe("the damage a platoon deals (p. 62)", () => {
   it("is read from the column of its weapon: the page's own examples", () => {

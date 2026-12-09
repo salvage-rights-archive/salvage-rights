@@ -20,7 +20,7 @@ import { openInfantryStorage } from "./infantry/storage";
 
 const MR = "master-rules-revised";
 const entry = (id: string) => [...U.platoons.entries, ...U.levelThree!.platoons].find((p) => p.id === id)!;
-const suit = (id: string) => U.suits.entries.find((s) => s.id === id)!;
+const suit = (id: string) => U.suits!.entries.find((s) => s.id === id)!;
 
 beforeEach(() => {
   globalThis.indexedDB = new IDBFactory();

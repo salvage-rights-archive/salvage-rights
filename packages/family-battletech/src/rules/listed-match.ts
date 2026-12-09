@@ -71,7 +71,7 @@ const carries = (option: SuitOption, record: BaRecord): boolean => option.weapon
 export function matchListedSuit(record: BaRecord, editionId: string, catalog: Catalog): ListedMatch<BaRecord> | undefined {
   const ruleset = rulesetOf(editionId);
   const wanted = plain(record.name.chassis);
-  const suit: SuitEntry | undefined = listedUnits(ruleset)?.suits.entries.find(
+  const suit: SuitEntry | undefined = listedUnits(ruleset)?.suits?.entries.find(
     (s) => s.techBase === record.techBase && ruleset.parts?.has(`suit:${s.id}`) === true && [s.name, ...(FILE_NAMES[s.id] ?? [])].some((name) => plain(name) === wanted),
   );
   if (!suit) return undefined;
@@ -118,8 +118,9 @@ export function matchListedSuit(record: BaRecord, editionId: string, catalog: Ca
 export function matchListedPlatoon(record: InfantryRecord, editionId: string, catalog: Catalog): ListedMatch<InfantryRecord> | undefined {
   const ruleset = rulesetOf(editionId);
   const units = listedUnits(ruleset);
-  if (!units) return undefined;
-  const offered = platoonEntriesOf(units).filter((e) => ruleset.parts?.has(`platoon:${e.id}`) === true);
+  if (!units || !ruleset.techBases.some((base) => base === record.techBase)) return undefined;
+  // The book's own types always, as the editor offers them (The BattleTech Manual keys none of them as a part); a Level Three type only where a list of the edition holds it.
+  const offered = platoonEntriesOf(units).filter((e) => units.platoons.entries.includes(e) || ruleset.parts?.has(`platoon:${e.id}`) === true);
   const hasSecondary = record.secondary.perSquad > 0;
   const weaponId = hasSecondary ? record.secondary.weapon : record.primary;
   const sorted = listedArmOf(weaponId);

@@ -1600,6 +1600,27 @@ const TM_P = (page: number): Cite => ({ book: "TechManual", page });
  * (pp. 117-118), standard and endo steel structure (p. 116), standard, ferro-fibrous and stealth armor (p. 119), single and double heat
  * sinks (p. 118), MASC and triple-strength myomer (pp. 122-123), and the biped and four-legged bodies (pp. 82, 115). Read against the pages. */
 export const PARTS_IN_EDITION: Record<string, readonly (readonly [part: string, page: number])[]> = {
+  // The BattleTech Compendium (1990): the standard and XL engines (pp. 111, 122), gyro and cockpit (p. 111), standard and endo steel structure
+  // (pp. 112, 119), standard and ferro-fibrous armor (p. 119), single and double heat sinks (pp. 112, 119), standard, MASC and triple-strength
+  // myomer (pp. 120, 122), and the biped and four-legged bodies (pp. 111, 56) with the one Land-Air 'Mech (p. 105). It has no Light or compact engine,
+  // no stealth armor, no bimodal LAM (a later book's body) and no ProtoMech.
+  "compendium-1990": [
+    ["engine:standard", 111], ["engine:xl", 122], ["engine:xl-clan", 122],
+    ["gyro:standard", 111], ["cockpit:standard", 111],
+    ["structure:standard", 112], ["structure:endo-steel", 112], ["structure:endo-steel-clan", 112],
+    ["armor:standard", 119], ["armor:ferro-fibrous", 119], ["armor:ferro-fibrous-clan", 119],
+    ["heatSink:single", 112], ["heatSink:double", 119], ["heatSink:double-clan", 119],
+    ["myomer:standard", 111], ["myomer:masc", 120], ["myomer:masc-clan", 120], ["myomer:tsm", 122],
+    ["configuration:biped", 111], ["configuration:quad", 56], ["configuration:lam", 105],
+  ],
+  // The BattleTech Manual (1987): the standard fusion engine, gyro and cockpit (p. 78), standard structure and armor, the single heat sink
+  // (p. 79), the standard myomer and the biped body (p. 78), with the one Land-Air 'Mech (p. 78). It has no XL or Light engine, no endo
+  // steel, no ferro-fibrous, no double sink, no MASC or TSM and no quad.
+  "manual-1987": [
+    ["engine:standard", 78], ["gyro:standard", 78], ["cockpit:standard", 78],
+    ["structure:standard", 79], ["armor:standard", 79], ["heatSink:single", 79],
+    ["myomer:standard", 78], ["configuration:biped", 78], ["configuration:lam", 78],
+  ],
   // BattleTech, Third Edition (1992): the standard engine (its table, p. 44), gyro, cockpit, structure, armor, single heat sink, myomer and
   // the biped body (pp. 42-43). It has no XL or Light engine, no endo steel, no ferro-fibrous, no double sinks and no quad.
   "third-edition": [
