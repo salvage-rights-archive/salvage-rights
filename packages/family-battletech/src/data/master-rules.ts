@@ -60,6 +60,8 @@ export interface EditionVehicleRules {
     /** Whether an OmniVehicle costs more than another. The Vehicle Costs Table prints no factor (p. 150). */
     costFactor: boolean;
   };
+  /** The ground each motive type may not enter, in the table's own words, by motive id (The BattleTech Manual pp. 80-81): a note on every vehicle of a type the table limits. Absent: the table prints no such line. */
+  terrain?: Record<string, string>;
   /** The book's own page for the rule a vehicle finding rests on, by the finding's `rule` where it has one and else its check id (as `EditionRules.checkPages`). A finding with no entry keeps no cite. */
   checkPages: Record<string, number>;
   /** Vehicle check ids that do not apply: the book has no years, eras or rules levels to ask for. */
