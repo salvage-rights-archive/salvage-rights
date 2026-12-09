@@ -1,0 +1,123 @@
+// The BattleTech Manual: The Rules of Warfare (FASA 1626, 1987), declared as the differences from The BattleTech Compendium (plan
+// manual-1987, task 1). The book compiles BattleTech, CityTech and AeroTech for the Inner Sphere alone: 'Mechs of 10 to 100 tons, the
+// seven vehicles, infantry and the LAM, with no Clan, no advanced equipment and no Battle Value. Nothing here quotes the book; every page
+// is a printed page read against the page images (edition-manual-1987-audit.md sections 4, 7, 9 and 11).
+import { PARTS_IN_EDITION } from "./chassis";
+import type { EditionDiff } from "./edition-diff";
+
+const BOOK = "The BattleTech Manual: The Rules of Warfare";
+
+/** Rows of the Weapons Table, p. 87 (audit s. 7): the fourteen weapons and the three artillery pieces. */
+const ROWS = [
+  "small-laser-is", "medium-laser-is", "large-laser-is", "ppc-is", "flamer-is",
+  "ac-2-is", "ac-5-is", "ac-10-is", "ac-20-is", "machine-gun-is",
+  "lrm-5-is", "lrm-10-is", "lrm-15-is", "lrm-20-is", "srm-2-is", "srm-4-is", "srm-6-is",
+  "long-tom-artillery-is", "sniper-artillery-is", "thumper-artillery-is",
+] as const;
+/** The bins the table gives each weapon with an Ammo Per Ton figure (p. 87). */
+const AMMO = [
+  "ammo-ac-2-is", "ammo-ac-5-is", "ammo-ac-10-is", "ammo-ac-20-is",
+  "ammo-machine-gun-is", "ammo-machine-gun-half-is",
+  "ammo-lrm-5-is", "ammo-lrm-10-is", "ammo-lrm-15-is", "ammo-lrm-20-is",
+  "ammo-srm-2-is", "ammo-srm-4-is", "ammo-srm-6-is",
+  "ammo-long-tom-artillery-is", "ammo-sniper-artillery-is", "ammo-thumper-artillery-is",
+] as const;
+
+const rowsAt = (page: number, ids: readonly string[]): (readonly [string, number])[] => ids.map((id) => [id, page] as const);
+
+/** The book's page for each finding (design 2.4): the construction procedure pp. 78-80. */
+const CHECK_PAGES = {
+  weight: 78,
+  engine: 78,
+  "engine-rating": 78,
+  "unit-type": 78,
+  configuration: 78,
+  "heat-sinks": 79,
+  jump: 79,
+  "placement-jump": 79,
+  "minimum-ammo": 79,
+  ammunition: 79,
+  armor: 79,
+  slots: 79,
+} as const;
+
+export const MANUAL_1987: EditionDiff = {
+  edition: "manual-1987",
+  base: "compendium-1990",
+  name: BOOK,
+  book: BOOK,
+  printing: "FASA 1626, 1987",
+  // No Battle Value, Combat Value or other balance figure of any kind (audit s. 9): no label and no stand-in.
+  noBattleValue: true,
+  // The book shares no page numbering with the Compendium, so nothing is mapped page for page: every page is given by path.
+  pages: {
+    map: {},
+    byPath: {
+      constructionPage: 78,
+      "typePages.mech": 78,
+      "tonnage.page": 78,
+      "minimumAmmo.page": 79,
+      ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
+    },
+  },
+  // The Weapons Table of p. 87 and its bins, the vehicle flamer of p. 45 (printed at 5 tons, a probable slip for .5), and the two
+  // construction items the design text gives outside the table: the single heat sink and the jump jet (p. 79).
+  equipment: {
+    only: [],
+    plus: [
+      ...rowsAt(87, [...ROWS, ...AMMO]),
+      ...rowsAt(45, ["vehicle-flamer-is", "ammo-vehicle-flamer-is"]),
+      ...rowsAt(79, ["heat-sink-is", "jump-jet-is"]),
+    ],
+  },
+  // The construction chapter prints the standard fusion engine, gyro, cockpit, standard structure and armor, the single heat sink, the
+  // standard myomer, the biped body and the LAM body (pp. 78-79). It has no XL or Light engine, no endo steel, no ferro-fibrous, no
+  // double sink, no MASC or TSM and no quad.
+  parts: {
+    only: [],
+    plus: [...(PARTS_IN_EDITION["manual-1987"] ?? [])],
+  },
+  // The book builds the BattleMech and the LAM; the vehicles and infantry join with their own tasks (plan tasks 3-4).
+  unitTypes: { only: ["mech"] },
+  // Inner Sphere only: the Clans came later than this book (audit s. 11).
+  techBases: ["inner-sphere"],
+  // The book prints no level word at all, so the ladder's first rung is the app's own name rather than a borrowed level.
+  ruleset: { levels: ["standard", "licensed-noncanon", "fan-made", "unlimited"], levelLabels: { standard: "Standard" } },
+  rules: {
+    // Nothing is tested for a level: the book marks none (audit s. 11).
+    levels: false,
+    // 10 to 100 tons in 5-ton steps (p. 78). The book prints no under-weight rule at all, so unused tonnage is legal.
+    tonnage: { min: 10, max: 100, step: 5, page: 78 },
+    // The construction procedure starts on p. 78, and the BattleMech is the one family the book builds until its vehicles and infantry.
+    typePages: { mech: 78 },
+    // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun (p. 79).
+    minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 79 },
+    // The Engine Table prints a manufacturer beside every rating (p. 88), the same makers as the Compendium's table, so the base's
+    // column is carried as it is (it holds no page).
+    // The book prints its own cost charts (pp. 84-86); until task 6 builds them, the edition is priced by the Compendium's tables, which
+    // the audit finds equal on every shared row.
+    costBorrowed: { edition: "compendium-1990", note: "The BattleTech Manual prints its own cost charts (pp. 84-86); priced by The BattleTech Compendium's tables until task 6." },
+    // The page of each finding, on this book's own pages (design 2.4).
+    checkPages: CHECK_PAGES,
+  },
+  // The base's material this book does not have: its Clan and advanced parts, its OmniMech, its vehicles, its fixed infantry and battle
+  // armor, its LAM rules, its heat scale, its special rounds, its rear mounts and split rule, its own cost tables and its check pages.
+  // Each slice adds back what it reads.
+  drop: [
+    "munitionFills",
+    "artemis",
+    "rearArms",
+    "splitOnly",
+    "unlistedWhy",
+    "onePerUnit",
+    "vehicle",
+    "units",
+    "omni",
+    "lam",
+    "heat",
+    "cost",
+    "checkPages",
+    "typePages",
+    "underweight",
+  ],
+};
