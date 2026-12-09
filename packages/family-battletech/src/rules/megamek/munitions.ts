@@ -18,7 +18,9 @@ const FAMILIES: { feed: string; stem: string; word: RegExp; not?: RegExp; mode?:
   { feed: "mml", stem: "mml", word: /mml/i, mode: true },
   { feed: "lrm", stem: "lrm", word: /lrm/i, not: /enhanced|improved|mml|torpedo/i },
   { feed: "srm", stem: "srm", word: /srm/i, not: /mml|streak|torpedo/i },
-  { feed: "atm", stem: "atm", word: /atm/i, not: /iatm/i },
+  // The iATM fires the ATM's ER and HE rounds (IO:AE p. 59): "Clan Ammo iATM-6 ER" is an ER round loaded as the iATM's ammunition.
+  { feed: "atm", stem: "improved-atm", word: /iatm|improved\s*atm/i },
+  { feed: "atm", stem: "atm", word: /atm/i, not: /iatm|improved\s*atm/i },
   { feed: "mortar", stem: "mech-mortar", word: /mortar/i },
 ];
 

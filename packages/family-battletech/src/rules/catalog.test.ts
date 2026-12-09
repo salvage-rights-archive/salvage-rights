@@ -398,6 +398,13 @@ describe("missile munitions from TO:AUE pp. 226-229 and IO:AE p. 213", () => {
     const none = bipedRecord({ techBase: "clan", mounts: [mount("s", "ammo-swarm-clan", "CT", 0)] });
     expect([...ammoSlotLabels(none, real).values()]).toEqual(["Ammo (Swarm LRM)"]);
   });
+
+  it("an iATM fires ER and HE ATM rounds (IO:AE p. 59), so their bins take the iATM's shots", async () => {
+    const real = await loadCatalog();
+    const clan = bipedRecord({ techBase: "clan", mounts: [mount("l", "improved-atm-6-clan", "RT", 0), mount("e", "ammo-er-atm-clan", "LT", 0), mount("h", "ammo-he-atm-clan", "CT", 0)] });
+    expect([...ammoSlotLabels(clan, real).values()]).toEqual(["Ammo (Improved ATM 6 ER) 10", "Ammo (Improved ATM 6 HE) 10"]);
+    expect(ammoLines(clan, real).map((l) => [l.name, l.shots])).toEqual([["ER ATM Ammo", 10], ["HE ATM Ammo", 10]]);
+  });
 });
 
 describe("Tactical Operations: Advanced Units and Equipment unit-type columns (printed pp. 217, 219, 221, 223)", () => {

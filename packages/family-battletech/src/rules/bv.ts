@@ -55,6 +55,7 @@ import { clanStructure } from "./case";
 import { physicalDamage, talonsAddedDamage } from "./formulas";
 import { arcLocation, armorTypeAt, armorTypesUsed, industrialRulesOf, mountParts, patchworkActive, superheavyOf, totalHeatSinks, walkMP } from "./mech";
 import type { LocationCode, MechRecord, Mount } from "./mech";
+import { launcherFamily } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorPoints, equipmentItems, heatSinkCapacity, jumpMP as jumpJets, mascOf, movementPenalty, own, roundHalfUp, stemOf, structureTotal, tidy, tsmOf } from "./walk";
 import type { Item } from "./walk";
@@ -203,7 +204,9 @@ export function ammoBvEntryOf(id: string): { id: string; ammoBv?: number; option
 export function launcherAmmo(row: EquipmentRow, items: { row: EquipmentRow }[]): Entry | string {
   const found = new Map<string, Entry>();
   for (const { row: launcher } of items) {
-    const family = /^(lrm|srm|mml|atm)-\d+-(is|clan)$/.exec(launcher.id)?.[1] as "lrm" | "srm" | "mml" | "atm" | undefined;
+    // An iATM fires the ATM's ER and HE rounds (IO:AE p. 59); they count as its own ammunition (p. 190).
+    const feed = launcherFamily(launcher.id)?.feed;
+    const family = feed === "ac" ? undefined : feed;
     const entry = WEAPONS.get(launcher.id);
     if (family && row.feeds?.includes(family) && entry?.ammoBv !== undefined) found.set(entry.id, entry);
   }
