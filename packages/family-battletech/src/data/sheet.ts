@@ -35,6 +35,20 @@ export const HEAT_EFFECTS: { cite: { book: string; page: number }; checked: "pag
 /** The heat scale runs from 0 to this level, with an Overflow box above it. */
 export const HEAT_SCALE_TOP = 30;
 
+/** A book's heat scale as its sheet prints it. */
+export interface SheetHeat {
+  /** The book the scale is read from, and its printed page. */
+  cite: { book: string; page: number };
+  /** The highest level the scale has a box for. */
+  top: number;
+  /** Whether the sheet draws an Overflow box above the top level: the Fourth Edition's scale stops at 30 (r.p32), so its does not. */
+  overflow: boolean;
+  rows: { level: number; effect: string }[];
+}
+
+/** The heat scale the current editions' sheets print: the Core Rulebook's, with an Overflow box above the top level. */
+export const SHEET_HEAT: SheetHeat = { cite: HEAT_EFFECTS.cite, top: HEAT_SCALE_TOP, overflow: true, rows: HEAT_EFFECTS.rows };
+
 /** How the sheet names a heat sink type and how much heat one sink takes away. Types not here print as they are named. */
 export const SHEET_HEAT_SINKS: Record<string, { label: string; perSink: number }> = {
   single: { label: "Single", perSink: 1 },
@@ -69,6 +83,91 @@ export const SHEET_COLUMNS: Record<string, LocationCode[][]> = {
   quad: [["FLL", "LT", "RLL"], ["HD", "CT"], ["FRL", "RT", "RRL"]],
   // A tripod has too much for three columns of a page, so its three legs stand together in a fourth.
   tripod: [["LA", "LT"], ["HD", "CT"], ["RA", "RT"], ["LL", "CL", "RL"]],
+};
+
+/** The manufacturer each engine rating is listed under on the Fourth Edition's Fusion Engine Table (r.p41), which prints a manufacturer column the
+ * Master Rules tables do not (audit 3.2; owner ruling 27, 2026-12-03). The ratings are the 79 of `ENGINE_WEIGHTS`, 10 to 400 by fives, as the page
+ * prints them (its single "Vox" at 280 kept as it stands). */
+export const ENGINE_MAKERS: Record<number, string> = {
+  10: "Omni",
+  15: "GM",
+  20: "Pitban",
+  25: "Omni",
+  30: "Nissan",
+  35: "VOX",
+  40: "GM",
+  45: "GM",
+  50: "DAV",
+  55: "VOX",
+  60: "Leenex",
+  65: "Nissan",
+  70: "Omni",
+  75: "GM",
+  80: "VOX",
+  85: "DAV",
+  90: "DAV",
+  95: "Nissan",
+  100: "Hermes",
+  105: "DAV",
+  110: "GM",
+  115: "GM",
+  120: "GM",
+  125: "Vlar",
+  130: "Magna",
+  135: "Hermes",
+  140: "Leenex",
+  145: "Omni",
+  150: "GM",
+  155: "GM",
+  160: "LTV",
+  165: "VOX",
+  170: "DAV",
+  175: "Omni",
+  180: "GM",
+  185: "GM",
+  190: "DAV",
+  195: "Nissan",
+  200: "Nissan",
+  205: "Vlar",
+  210: "GM",
+  215: "Core Tek",
+  220: "DAV",
+  225: "VOX",
+  230: "Leenex",
+  235: "GM",
+  240: "Pitban",
+  245: "Magna",
+  250: "Magna",
+  255: "Strand",
+  260: "Magna",
+  265: "Vlar",
+  270: "GM",
+  275: "Core Tek",
+  280: "Vox",
+  285: "Pitban",
+  290: "Omni",
+  295: "GM",
+  300: "Vlar",
+  305: "GM",
+  310: "Magna",
+  315: "GM",
+  320: "Pitban",
+  325: "VOX",
+  330: "VOX",
+  335: "Leenex",
+  340: "VOX",
+  345: "Vlar",
+  350: "Magna",
+  355: "LTV",
+  360: "Hermes",
+  365: "Hermes",
+  370: "Magna",
+  375: "GM",
+  380: "GM",
+  385: "LTV",
+  390: "Magna",
+  395: "Hermes",
+  400: "LTV",
 };
 
 /** What an empty critical slot prints. */

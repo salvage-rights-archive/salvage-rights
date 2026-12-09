@@ -267,14 +267,17 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
     items.push(asListed({ what: "option", name: "Patchwork armor", level: byList ? listedPartLevel("option", "patchwork", ruleset) : levelIn(PATCHWORK_ARMOR.rulesLevel, phase), ...(phase === "prototype" ? { prototype: `Production ${String(PATCHWORK_ARMOR.availability[0]?.from ?? "")}` } : {}), cite: citeOfList("part", "option:patchwork", ruleset) ?? PATCHWORK_ARMOR.cite, where: { field: "patchwork" }, ...(byList && !partListed("option", "patchwork", ruleset) ? { unlisted: true as const } : {}) }, listed(undefined, ruleset) && partListed("option", "patchwork", ruleset), ruleset));
     for (const type of armorTypesUsed(record)) if (type !== chassis.armorType) part("armor", ARMOR, type, "patchwork", "armor");
   }
-  // A weight an older book allowed and this one dropped (plan 1998, task 6): a level item at Licensed non-canon, from that book's list.
-  const apoWeight = type.id === "mech" ? apocryphalIn(record.editionId).get(`weight:${String(record.tons)}`) : undefined;
-  if (apoWeight !== undefined) items.push({ what: "option", name: `${String(record.tons)}-ton BattleMech`, level: "licensed-noncanon", cite: { book: apoWeight.listed.book, page: apoWeight.listed.page }, where: { field: "tons" } });
-  // The Level Three construction options of Maximum Tech (pp. 62-65), each the level of the book that lists it.
+  // The Level Three construction options of Maximum Tech (pp. 62-65), each the level of the book that lists it. Its very light 'Mechs (p. 64) are the
+  // 10 and 15 tons the Fourth Edition builds too, so the weight is read here before the walk's Licensed non-canon offer below.
   const options = levelThreeRules(ruleset)?.options;
+  const veryLight = type.id === "mech" && options?.veryLight.tons.includes(record.tons) === true;
+  // A weight an older book allowed and this one dropped (plan 1998, task 6): a level item at Licensed non-canon, from that book's list. Where this book's
+  // own Level Three lists the same weight as a very light 'Mech, that lower offer is the one the player reaches, and the walk's adds no second finding.
+  const apoWeight = type.id === "mech" && !veryLight ? apocryphalIn(record.editionId).get(`weight:${String(record.tons)}`) : undefined;
+  if (apoWeight !== undefined) items.push({ what: "option", name: `${String(record.tons)}-ton BattleMech`, level: "licensed-noncanon", cite: { book: apoWeight.listed.book, page: apoWeight.listed.page }, where: { field: "tons" } });
   if (options !== undefined) {
     const used: [key: string, name: string, field: string][] = [];
-    if (type.id === "mech" && options.veryLight.tons.includes(record.tons)) used.push(["very-light", "Very light 'Mech", "tons"]);
+    if (veryLight) used.push(["very-light", "Very light 'Mech", "tons"]);
     if (record.levelThree?.utility === true) used.push(["utility", "Utility 'Mech", "levelThree"]);
     if (record.levelThree?.armless === true) used.push(["armless", "Armless 'Mech", "levelThree"]);
     if (record.levelThree?.limits === true) used.push(["limits", "Critical space limits", "levelThree"]);

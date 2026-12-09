@@ -24,7 +24,7 @@ import { VEHICLE_EDITOR, VEHICLE_SHEET, vehicleEditorHref, vehicleSheetHref } fr
 import { fromVehicleFile, openVehicleStorage } from "./storage";
 import type { VehicleEntry, VehicleStorage } from "./storage";
 import { VehicleOfficialBadge } from "./VehicleOfficial";
-import { bvHint, bvLabel, editionName } from "../../data/editions";
+import { bvHint, bvWord, editionName } from "../../data/editions";
 import { vehicleBookOf } from "./book";
 import { COPY_FAILED, makeVehicleCopy } from "./edit";
 import type { MadeCopy } from "./edit";
@@ -290,7 +290,7 @@ export default function VehicleShelf() {
                       detail={(id) => {
                         const resolved = vehicleOmni.resolve(chassis, id);
                         if (!resolved) return null;
-                        return <span className="bt-row__credit">{catalog ? `${bvLabel(resolved.editionId, "vehicle")} ${vehicleBattleValue(resolved, catalog).total.toLocaleString("en-US")}, ${vehicleCost(resolved, catalog).total.toLocaleString("en-US")} C-bills` : "Working out the figures."}</span>;
+                        return <span className="bt-row__credit">{catalog ? `${bvWord(resolved.editionId, "vehicle")} ${vehicleBattleValue(resolved, catalog).total.toLocaleString("en-US")}, ${vehicleCost(resolved, catalog).total.toLocaleString("en-US")} C-bills` : "Working out the figures."}</span>;
                       }}
                     />
                   )}
@@ -306,7 +306,7 @@ export default function VehicleShelf() {
                 <strong>{name}</strong>
                 {record ? (
                   <>
-                    <span className="bt-row__credit">{`${motiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, ${bvLabel(record.editionId, "vehicle")} ${vehicleBattleValue(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
+                    <span className="bt-row__credit">{`${motiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, ${bvWord(record.editionId, "vehicle")} ${vehicleBattleValue(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
                     <span className="bt-row__credit">
                       <VehicleOfficialBadge record={record} />
                     </span>
