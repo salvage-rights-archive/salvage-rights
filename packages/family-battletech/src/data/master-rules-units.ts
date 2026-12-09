@@ -146,6 +146,8 @@ export interface EditionUnits {
     rangePage?: number;
     /** The troopers a Clan platoon starts with, where the book prints a Clan column (p. 61: 25): the sheet marks where it starts. Absent where the book prints one column of men (the Rules of Warfare, p. 66). */
     clanStart?: number;
+    /** The tons of cargo space a transport must give a platoon of each motive type (The BattleTech Compendium, p. 44). Absent: the book prints no figure. */
+    cargoTons?: Record<PlatoonMotive, number>;
   };
   suits: {
     entries: readonly SuitEntry[];
@@ -157,6 +159,8 @@ export interface EditionUnits {
     tablesPage: number;
     /** The last page that has a suit's entry (p. 71). */
     lastPage: number;
+    /** The tons of cargo space a transport must give a battle armor unit (The BattleTech Compendium, p. 44). Absent: the book prints no figure. */
+    cargoTons?: number;
   };
   antiMech: {
     /** Base to-hit by the troopers left, from the most troopers that give it; null is no attack. The book prints no modifier for a prone or immobile 'Mech on a leg attack (p. 72), so none is stored. */

@@ -5,6 +5,8 @@
 // page images (edition-compendium-1990-audit.md sections 3, 5, 7 and 9).
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
+import { COMPENDIUM_1990_UNITS } from "./compendium-1990-units";
+import { unitListing } from "./master-rules-units";
 
 const BOOK = "The BattleTech Compendium";
 
@@ -98,6 +100,7 @@ const VEHICLE_PAGES = {
   weight: 123,
   equipment: 124,
   "equipment-ammo": 112,
+  "equipment-place": 124,
   engine: 123,
   "engine-table": 114,
   armor: 124,
@@ -140,6 +143,8 @@ export const COMPENDIUM_1990: EditionDiff = {
       "vehicle.mechOnly.4.page": 120,
       "vehicle.mechOnly.5.page": 122,
       ...Object.fromEntries(Object.entries(VEHICLE_PAGES).map(([key, page]) => [`vehicle.checkPages.${key}`, page])),
+      // The fixed units' pages are this book's own (pp. 44-48, 144-145), not carried over from the base's, which has no units at all.
+      units: "own",
       "tonnage.page": 111,
       "underweight.page": 111,
       "minimumAmmo.page": 112,
@@ -172,12 +177,19 @@ export const COMPENDIUM_1990: EditionDiff = {
   // triple-strength myomer (pp. 120, 122), and the biped and four-legged bodies (pp. 111, 56). It has no Light or compact engine.
   parts: {
     only: [],
-    plus: [...(PARTS_IN_EDITION["compendium-1990"] ?? [])],
+    // Its fixed units are parts of its list too (unitListing): the fifteen platoon types of p. 44 and its one BattleArmor point.
+    plus: [...(PARTS_IN_EDITION["compendium-1990"] ?? []), ...unitListing(COMPENDIUM_1990_UNITS)],
   },
-  // The book builds the BattleMech, the Clan OmniMech and the seven vehicles (pp. 111, 122-125); infantry, battle armor and the LAM join them with
-  // their own tasks (plan tasks 4-5).
-  unitTypes: { only: ["mech"] },
-  newUnitTypes: [{ id: "omnimech", name: "OmniMech" }, { id: "vehicle", name: "Vehicle" }],
+  // The book builds the BattleMech, the Clan OmniMech and the seven vehicles (pp. 111, 122-125), and lists infantry and battle armor as fixed
+  // entries (pp. 44-46); the LAM joins with its own task (plan task 5).
+  unitTypes: { only: ["mech", "infantry", "battlearmor"] },
+  // The base book builds the BattleMech alone, so every family this one adds is named as new to it.
+  newUnitTypes: [
+    { id: "omnimech", name: "OmniMech" },
+    { id: "vehicle", name: "Vehicle" },
+    { id: "infantry", name: "Infantry" },
+    { id: "battlearmor", name: "Battle armor" },
+  ],
   // Two technology bases and no third: Inner Sphere and Clan (pp. 111, 123, 125, 126).
   techBases: ["inner-sphere", "clan"],
   // The book prints no level word at all, so the ladder's first rung is the app's own name rather than a borrowed level.
@@ -240,6 +252,9 @@ export const COMPENDIUM_1990: EditionDiff = {
     checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "stealth", "aes", "umu", "clan-case", "pairing"],
     // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun (pp. 112-113).
     minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 112 },
+    // Infantry and battle armor are the book's fixed entries, not built (pp. 44-48): fifteen platoon types, its one BattleArmor point, the damage
+    // and to-hit tables of pp. 45 and 144, the anti-'Mech tables of pp. 47-48 and the cargo space of p. 44.
+    units: COMPENDIUM_1990_UNITS,
     // The sheet's heat scale runs 0 to 30 with no box above it (p. 140); its thresholds equal every edition's, so the effects are the
     // base's rows and only the cite is this book's.
     heat: { cite: { book: BOOK, page: 140 } },
