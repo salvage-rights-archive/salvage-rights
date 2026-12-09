@@ -423,10 +423,12 @@ export function setConfiguration(draft: MechRecord, configuration: string): void
 /** Conversion equipment of a Land-Air 'Mech, a percentage of its tonnage rounded up to a whole ton (IO:AE p.108) or to the next half ton where
  * the book rounds that way (The BattleTech Compendium p.105); null for any other configuration. */
 export function conversionTons(record: MechRecord): number | null {
-  const percent = own(LAM.conversionPercent, record.configuration) ?? configurationOf(record.configuration)?.conversionPercent;
-  if (percent === undefined || !(record.tons > 0)) return null;
-  const exact = (record.tons * percent) / 100;
-  return rulesetOf(record.editionId).rules?.lam?.rounding === "half-ton" ? ceilHalf(exact) : Math.ceil(Math.round(exact * 1e6) / 1e6);
+  const body = own(LAM.conversionPercent, record.configuration) ?? configurationOf(record.configuration)?.conversionPercent;
+  if (body === undefined || !(record.tons > 0)) return null;
+  // A book that prints its own conversion share gives that figure, in its own rounding (The BattleTech Compendium p. 105; IO:AE p. 108).
+  const lam = rulesetOf(record.editionId).rules?.lam;
+  const exact = (record.tons * (lam?.conversionPercent ?? body)) / 100;
+  return lam?.rounding === "half-ton" ? ceilHalf(exact) : Math.ceil(Math.round(exact * 1e6) / 1e6);
 }
 
 /** Rounds up to the next half ton, ignoring float noise. */
@@ -880,9 +882,9 @@ export function newRecord(options: NewMechOptions, editionId: string, id: string
   }
   // A Land-Air 'Mech needs at least LAM.minJumpMP jump jets (IO:AE p.108); they wait unplaced like the heat sinks. A book that prints no minimum
   // starts the design with none (The BattleTech Compendium p.105).
-  const lamJets = rulesetOf(record.editionId).rules?.lam?.plain === true ? 0 : LAM.minJumpMP;
-  if (own(LAM.conversionPercent, record.configuration) !== undefined && lamJets > 0) {
-    for (let n = 1; n <= lamJets; n += 1) {
+  if (own(LAM.conversionPercent, record.configuration) !== undefined) {
+    const jets = rulesetOf(record.editionId).rules?.lam?.plain === true ? 0 : LAM.minJumpMP;
+    for (let n = 1; n <= jets; n += 1) {
       record.mounts.push({ id: `jump-jet-${n}`, equipmentId: options.techBase === "clan" ? "jump-jet-clan" : "jump-jet-is", name: "Jump Jet", techBase: options.techBase === "clan" ? "clan" : "inner-sphere", location: null, slot: null });
     }
   }
