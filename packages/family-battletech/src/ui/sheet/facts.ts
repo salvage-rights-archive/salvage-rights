@@ -18,7 +18,7 @@ import { jumpPackMP } from "../../rules/bv1";
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import { armorTypeAt, layout as buildLayout, locationName, mechTypeOf, patchworkActive, structurePoints, totalHeatSinks, walkMP, weights } from "../../rules/mech";
 import { configurationLevel } from "../../rules/omni";
-import { equipmentItems, heatSinkCapacity, mascOf, movementPenalty, penalisedMovement, tsmOf } from "../../rules/walk";
+import { equipmentItems, heatSinkCapacity, mascOf, movementPenalty, penalisedMovement, tidy, tsmOf } from "../../rules/walk";
 import type { Layout, LocationCode, MechRecord } from "../../rules/mech";
 import { quirkedHeat } from "../../rules/quirks";
 import { HEAT_KEY, sheetQuirks } from "./quirks";
@@ -73,7 +73,10 @@ export interface SheetFacts {
   tons: string;
   /** True for a FrankenMech: the sheet says so beside the rules level. */
   frankenmech: boolean;
-  techBase: string;
+  /** Absent where the book's sheet prints no technology base box (The BattleTech Compendium, p. 140). */
+  techBase?: string;
+  /** The unused tons the book's sheet prints under "Pod Space" for an OmniMech (The BattleTech Compendium, p. 140). */
+  podSpace?: string;
   edition: string;
   /** The rules level, or none where the edition's book marks no levels: the sheet prints no level line then. */
   level: string | undefined;
@@ -227,6 +230,9 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   const beside = computed === undefined ? undefined : bv1Beside(record, catalog);
   // An OmniMech configuration prints the level of its contents, never below Standard; the base prints its pod space where a Battle Value would go.
   const total = isBase ? weights(record, catalog.factsOf).total : null;
+  // The sheet's Pod Space line: the tons an OmniMech base leaves for its pods, where the book prints one (p. 140).
+  const unused = isBase && total !== null ? record.tons - total : undefined;
+  const podSpace = unused === undefined || ruleset.rules?.sheetPodSpace !== true ? undefined : `${String(tidy(unused))} tons`;
   return {
     game: ruleset.game,
     gothic: gothic ? { handler: record.tons >= HANDLER.minMechTons, searchlight: hasSearchlight(record), dazzle: options.dazzle === true } : undefined,
@@ -239,7 +245,8 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     movementNote: [...(moved === null || record.configuration !== "quadvee" ? [] : [quadveeVehicleMode(record, moved.walk, moved.run)]), ...penalty.short].join("; ") || undefined,
     tons: String(record.tons),
     frankenmech: record.frankenmech !== undefined,
-    techBase: Object.hasOwn(TECH_BASE_NAMES, record.techBase) ? (TECH_BASE_NAMES[record.techBase] ?? record.techBase) : record.techBase,
+    ...(ruleset.rules?.sheetTechBase === false ? {} : { techBase: Object.hasOwn(TECH_BASE_NAMES, record.techBase) ? (TECH_BASE_NAMES[record.techBase] ?? record.techBase) : record.techBase }),
+    ...(podSpace === undefined ? {} : { podSpace }),
     edition: editionLine(record.editionId, ruleset),
     ...(figureLabel === undefined ? {} : { bvLabel: figureLabel }),
     level: asksLevels(ruleset) ? levelRow(record.omni ? configurationLevel(record, catalog) : ratedLevel(levelOfRecord(record, catalog), runChecks(record, catalog)), ruleset).label : undefined,

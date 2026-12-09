@@ -51,6 +51,11 @@ const ABSENT_PARTS = [
   "engine:light", "engine:xl", "engine:xl-clan", "structure:endo-steel", "armor:ferro-fibrous",
   "heatSink:double", "myomer:masc", "myomer:tsm", "configuration:quad", "protomech:standard",
 ];
+/** The ones The BattleTech Compendium (1990) prints, which this later box lacks: offered here at Licensed non-canon from its page (owner ruling, 2026-12-02). */
+const FROM_COMPENDIUM: Record<string, number> = {
+  "engine:xl": 122, "engine:xl-clan": 122, "structure:endo-steel": 112, "armor:ferro-fibrous": 119,
+  "heatSink:double": 119, "myomer:masc": 120, "myomer:tsm": 122, "configuration:quad": 56,
+};
 
 const edition = (): Edition => {
   const found = LEGACY_EDITIONS.find((row) => row.id === EDITION);
@@ -107,10 +112,13 @@ describe("the Third Edition edition", () => {
     for (const key of rulesetOf("rules-of-warfare").parts?.keys() ?? []) expect([key, myParts.has(key)], key).toEqual([key, parts.has(key)]);
   });
 
-  it("offers the eight chassis parts its construction chapter prints, and nothing later", () => {
+  it("offers the eight chassis parts its construction chapter prints, and what The BattleTech Compendium prints of the rest at Licensed non-canon", () => {
     expect(PARTS).toHaveLength(8);
     for (const [key, page] of PARTS) expect([key, part(key)], key).toEqual([key, { level: "standard", book: BOOK, page }]);
-    for (const key of ABSENT_PARTS) expect([key, part(key)], key).toEqual([key, undefined]);
+    for (const key of ABSENT_PARTS) {
+      const page = FROM_COMPENDIUM[key];
+      expect([key, part(key)], key).toEqual([key, page === undefined ? undefined : { level: "licensed-noncanon", book: "The BattleTech Compendium", page }]);
+    }
   });
 
   it("carries the Fusion Engine Table's 79 manufacturers, at the standard weights", () => {

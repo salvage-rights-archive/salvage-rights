@@ -56,9 +56,10 @@ export function locationName(code: string): string {
 
 export type TechBase = "inner-sphere" | "clan";
 
-/** Torso, head and leg mounts may be set to fire to the rear; an arm weapon takes the arc of its arm (TechManual p.57). */
-export function canFireRear(location: LocationCode | null): boolean {
-  return location !== null && location !== "LA" && location !== "RA";
+/** Torso, head and leg mounts may be set to fire to the rear; an arm weapon takes the arc of its arm (TechManual p.57), unless the
+ * edition's book lets an arm fire rearward (The BattleTech Compendium p. 23). */
+export function canFireRear(location: LocationCode | null, rules?: EditionRules): boolean {
+  return location !== null && (rules?.rearArms === true || (location !== "LA" && location !== "RA"));
 }
 
 export interface Mount {
@@ -161,8 +162,10 @@ export function arcLocation(mount: Mount): LocationCode | null {
   return split && (mount.location === "LA" || mount.location === "RA") && split.location !== "LA" && split.location !== "RA" ? split.location : mount.location;
 }
 
-/** Whether a mount may be set to fire to the rear: every location it lies in must allow it (`canFireRear`), so a weapon split into an arm may not. */
-export const mountCanFireRear = (mount: Mount): boolean => canFireRear(mount.location) && canFireRear(splitOf(mount)?.location ?? mount.location);
+/** Whether a mount may be set to fire to the rear: every location it lies in must allow it (`canFireRear`, with the edition's rules where
+ * an arm may fire rearward), so a weapon split into an arm may not where the arm alone may not. */
+export const mountCanFireRear = (mount: Mount, rules?: EditionRules): boolean =>
+  canFireRear(mount.location, rules) && canFireRear(splitOf(mount)?.location ?? mount.location, rules);
 
 /** What a resolved OmniMech configuration remembers of its chassis, so cost, Battle Value, the checks and the sheet read it as any 'Mech. */
 export interface OmniLink extends OmniLinkCore {
@@ -450,10 +453,15 @@ export function setConfiguration(draft: MechRecord, configuration: string): void
   if (armsOf(draft) !== draft.arms) delete draft.arms;
 }
 
-/** Conversion equipment of a Land-Air 'Mech, a percentage of its tonnage rounded up to a whole ton (IO:AE p.108); null for any other configuration. */
+/** Conversion equipment of a Land-Air 'Mech, a percentage of its tonnage rounded up to a whole ton (IO:AE p.108) or to the next half ton where
+ * the book rounds that way (The BattleTech Compendium p.105); null for any other configuration. */
 export function conversionTons(record: MechRecord): number | null {
-  const percent = own(LAM.conversionPercent, record.configuration) ?? configurationOf(record.configuration)?.conversionPercent;
-  return percent === undefined || !(record.tons > 0) ? null : Math.ceil(Math.round(record.tons * percent * 1e4) / 1e6);
+  const body = own(LAM.conversionPercent, record.configuration) ?? configurationOf(record.configuration)?.conversionPercent;
+  if (body === undefined || !(record.tons > 0)) return null;
+  // A book that prints its own conversion share gives that figure, in its own rounding (The BattleTech Compendium p. 105; IO:AE p. 108).
+  const lam = rulesetOf(record.editionId).rules?.lam;
+  const exact = (record.tons * (lam?.conversionPercent ?? body)) / 100;
+  return lam?.rounding === "half-ton" ? ceilHalf(exact) : Math.ceil(Math.round(exact * 1e6) / 1e6);
 }
 
 /** Rounds up to the next half ton, ignoring float noise. */
@@ -558,8 +566,9 @@ function fixedLabels(record: MechRecord, config: NonNullable<ReturnType<typeof c
   }
   if (gyro) for (let i = 0; i < gyro.slots; i++) set("CT", above + i, gyro.label);
 
-  // A Land-Air 'Mech's landing gear and avionics: one cell in each listed location, the first free one (IO:AE p.108).
-  if (own(LAM.conversionPercent, record.configuration) !== undefined) {
+  // A Land-Air 'Mech's landing gear and avionics: one cell in each listed location, the first free one (IO:AE p.108). A book that adds nothing but
+  // its own lines to the BattleMech rules has no such parts (The BattleTech Compendium p.105).
+  if (own(LAM.conversionPercent, record.configuration) !== undefined && rulesetOf(record.editionId).rules?.lam?.plain !== true) {
     for (const part of LAM.parts) {
       for (const loc of part.locations) {
         const free = labels[loc]?.indexOf("") ?? -1;
@@ -578,11 +587,13 @@ function fixedLabels(record: MechRecord, config: NonNullable<ReturnType<typeof c
     }
   }
 
-  // An arm without its lower arm actuator has no hand either; the freed cells are ordinary empty slots.
+  // An arm without its lower arm actuator has no hand either, unless the book lets each actuator go on its own (The BattleTech Manual p. 80);
+  // the freed cells are ordinary empty slots.
+  const armsFree = rulesetOf(record.editionId).rules?.armActuatorsFree === true;
   for (const arm of ["LA", "RA"] as const) {
     const has = armsOf(record)?.[arm];
     if (!has) continue;
-    const lacking = [has.lowerArm ? "" : ARM_LABELS.lowerArm, has.lowerArm && has.hand ? "" : ARM_LABELS.hand];
+    const lacking = [has.lowerArm ? "" : ARM_LABELS.lowerArm, (armsFree ? has.hand : has.lowerArm && has.hand) ? "" : ARM_LABELS.hand];
     labels[arm]?.forEach((label, i) => {
       if (lacking.includes(label)) set(arm, i, "");
     });
@@ -912,9 +923,11 @@ export function newRecord(options: NewMechOptions, editionId: string, id: string
   if (record.configuration === "quadvee") {
     for (let n = 1; n <= 4; n += 1) record.mounts.push({ id: `tracks-${n}`, equipmentId: "tracks-clan", name: "Tracks", techBase: "clan", location: null, slot: null });
   }
-  // A Land-Air 'Mech needs at least LAM.minJumpMP jump jets (IO:AE p.108); they wait unplaced like the heat sinks.
+  // A Land-Air 'Mech needs at least LAM.minJumpMP jump jets (IO:AE p.108); they wait unplaced like the heat sinks. A book that prints no minimum
+  // starts the design with none (The BattleTech Compendium p.105).
   if (own(LAM.conversionPercent, record.configuration) !== undefined) {
-    for (let n = 1; n <= LAM.minJumpMP; n += 1) {
+    const jets = rulesetOf(record.editionId).rules?.lam?.plain === true ? 0 : LAM.minJumpMP;
+    for (let n = 1; n <= jets; n += 1) {
       record.mounts.push({ id: `jump-jet-${n}`, equipmentId: options.techBase === "clan" ? "jump-jet-clan" : "jump-jet-is", name: "Jump Jet", techBase: options.techBase === "clan" ? "clan" : "inner-sphere", location: null, slot: null });
     }
   }
