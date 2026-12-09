@@ -12,7 +12,7 @@ import type { Catalog } from "./catalog";
 import type { LocationCode, MechRecord, Mount } from "./mech";
 import { THIRD_EDITION_READY_MADE, THIRD_EDITION_SHEET, readyMadeId } from "../data/third-edition-ready-made";
 import type { ReadyMadeSpec } from "../data/third-edition-ready-made";
-import { markOfficial } from "./official";
+import { mountIds, readyMadeMech } from "./ready-made-mech";
 
 export const READY_MADE_EDITION = "third-edition";
 
@@ -70,15 +70,13 @@ const slotsOf = (equipmentId: string, catalog: Catalog): number => {
 function mountsOf(spec: ReadyMadeSpec, catalog: Catalog): Mount[] {
   const slots = new Slots(spec.arms);
   const mounts: Mount[] = [];
-  const made = new Map<string, number>();
+  const idOf = mountIds();
   /** The next free run of a location as a mount, under the catalog's name. */
   const put = (equipmentId: string, location: LocationCode, rear = false): void => {
     const row = catalog.rowFor(equipmentId, READY_MADE_EDITION) ?? catalog.byId(equipmentId);
     const slot = slots.take(location, slotsOf(equipmentId, catalog));
     if (slot === undefined) throw new Error(`${spec.model}: ${location} has no room for ${equipmentId}`);
-    const n = (made.get(equipmentId) ?? 0) + 1;
-    made.set(equipmentId, n);
-    mounts.push({ id: `${equipmentId}-${String(n)}`, equipmentId, name: row?.name ?? equipmentId, techBase: "inner-sphere", location, slot, ...(rear ? { rear: true as const } : {}) });
+    mounts.push({ id: idOf(equipmentId), equipmentId, name: row?.name ?? equipmentId, techBase: "inner-sphere", location, slot, ...(rear ? { rear: true as const } : {}) });
   };
   for (const [id, location, count = 1, rear] of spec.mounts) {
     for (let i = 0; i < count; i++) put(id, location as LocationCode, rear === true);
@@ -105,51 +103,24 @@ function mountsOf(spec: ReadyMadeSpec, catalog: Catalog): Mount[] {
   return mounts;
 }
 
-/** One design's arms, as the audit reads them: a plain record where the sheet leaves every actuator in. */
-const armsOf = (spec: ReadyMadeSpec): MechRecord["arms"] => (spec.arms === undefined ? undefined : structuredClone(spec.arms));
-
-/** The armor the sheet's dots give, location by location. */
-function armorOf(spec: ReadyMadeSpec): MechRecord["armor"] {
-  const armor: MechRecord["armor"] = {};
-  for (const [location, points] of Object.entries(spec.armor)) {
-    if (points === undefined) continue;
-    const plate = typeof points === "number" ? { front: points } : { front: points.front, ...(points.rear === undefined ? {} : { rear: points.rear }) };
-    armor[location as LocationCode] = plate;
-  }
-  return armor;
-}
-
-function mechRecord(spec: ReadyMadeSpec, catalog: Catalog): MechRecord {
-  const record: MechRecord = {
-    schema: 1,
+/** One record from one sheet's figures (rules/ready-made-mech.ts): the engine is its tons times its walking speed, the price and the sheet in `source`. */
+const mechRecord = (spec: ReadyMadeSpec, catalog: Catalog): MechRecord =>
+  readyMadeMech({
     id: readyMadeId(spec),
     editionId: READY_MADE_EDITION,
-    name: { chassis: spec.chassis, model: spec.model },
+    chassis: spec.chassis,
+    model: spec.model,
     techBase: "inner-sphere",
-    // The sheet's year is its "Technology Base", a field to sort by and not a date the availability check reads (ruling 29): the record is
-    // dated by nothing, and the edition's list names the year by the sheet the record cites.
-    year: null,
-    rulesLevel: "standard",
     tons: spec.tons,
-    configuration: "biped",
-    chassis: {
-      engine: { type: "standard", rating: spec.tons * spec.walk },
-      gyro: "standard",
-      cockpit: "standard",
-      structure: "standard",
-      armorType: "standard",
-      myomer: "standard",
-      heatSinks: { type: "single", count: spec.heatSinks },
-    },
-    armor: armorOf(spec),
-    ...(spec.arms === undefined ? {} : { arms: armsOf(spec) }),
+    engine: { type: "standard", rating: spec.tons * spec.walk },
+    heatSinks: { type: "single", count: spec.heatSinks },
+    armor: spec.armor,
+    arms: spec.arms,
     mounts: mountsOf(spec, catalog),
-    notes: {},
-    source: { kind: "book", cite: { book: THIRD_EDITION_SHEET, page: spec.sheet }, values: { cost: spec.cost } },
-  };
-  markOfficial(record, THIRD_EDITION_SHEET, spec.sheet);
-  return record;
-}
+    cite: { book: THIRD_EDITION_SHEET, page: spec.sheet },
+    cost: spec.cost,
+    official: { book: THIRD_EDITION_SHEET, page: spec.sheet },
+  });
 
 /** The box's fourteen designs, in the booklet's order. */
 export function thirdEditionReadyMechs(catalog: Catalog): MechRecord[] {
