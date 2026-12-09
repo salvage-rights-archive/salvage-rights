@@ -265,6 +265,9 @@ export const SHOTS_PER_SLOT = 4;
 /** Squad (Inner Sphere) and Point (Clan) sizes the book recommends (printed p. 172) and the most a unit holds (the record sheet's six rows). */
 export const SQUAD = { max: 6, recommended: { "inner-sphere": 4, clan: 5 }, cite: { book: TM, page: 172 } as Cite };
 
+/** The squad support weapon (TechManual p. 270, errata v2.2): the share of the weapon and its ammunition every suit carries, by tech base, and what the mount adds to the weapon's price (p. 298). */
+export const SQUAD_SUPPORT = { percent: { "inner-sphere": 50, clan: 40 }, cost: 5_000, cite: { book: TM, page: 270 } as Cite };
+
 /** Battle armor units are named by tech base: a Clan Point, an Inner Sphere squad. */
 export const unitWord = (techBase: string): string => (techBase === "clan" ? "Point" : "Squad");
 
