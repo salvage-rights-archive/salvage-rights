@@ -58,6 +58,7 @@ export const SECOND_EDITION: EditionDiff = {
       "typePages.mech": 37,
       "tonnage.page": 37,
       "minimumAmmo.page": 39,
+      "structure.page": 38,
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
     },
   },
@@ -94,13 +95,21 @@ export const SECOND_EDITION: EditionDiff = {
     // print "Nissan": the book's own spelling stands for its own edition.
     engineMakers: { 195: "Nisson", 200: "Nisson" },
     // At least a ton of ammunition for each missile launcher or ballistic weapon, and the machine gun's ton holds 200 shots (p. 39). The book
-    // says per weapon, not per class; the tool's field is per class, which this edition's own test records (plan task 2).
-    minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 39 },
+    // asks it of each weapon, so two launchers need two tons, and it prints no half-ton machine-gun lot.
+    minimumAmmo: { tons: 1, machineGunTons: 1, perWeapon: true, page: 39 },
+    // The Internal Structure Table of p. 38 prints 15 boxes for a 60 ton 'Mech's legs and 14 for a 65 tonner, where the shared table (and the
+    // worked example of p. 38) say the reverse. The printed table is the construction rule the chapter gives.
+    structure: { page: 38, rows: { 60: { leg: 15 }, 65: { leg: 14 } } },
+    // The engine holds all ten of its free heat sinks (p. 39): the book prints no rating / 25 rule, so none of them waits for a slot.
+    sinksInEngine: 10,
+    // The heat scale is the same as the later books' (audit s. 1.8), cited to this book's heat rules (pp. 26-28), whose text adds the fire modifiers
+    // that its sheet prints with a minus sign (a slip the sheet makes). The sheet's own wording is read with the sheet (plan task 5).
+    heat: { cite: { book: BOOK, page: 27 } },
     // The page of each finding, on this book's own pages (design 2.4).
     checkPages: CHECK_PAGES,
   },
-  // The Manual's material this book does not have: its Land-Air 'Mech, its cost charts, its heat scale (the 1985 sheet's comes with task 5), its
-  // fixed infantry and battle armor, its vehicles, its free actuators (the 1985 sheet prints the hand and lower arm and no rule takes them off,
-  // audit s. 1.3), and the page of the vehicle type, which this book has none of.
-  drop: ["lam", "cost", "heat", "units", "vehicle", "armActuatorsFree", "typePages.vehicle"],
+  // The Manual's material this book does not have: its Land-Air 'Mech, its cost charts, its fixed infantry and battle armor, its vehicles, its free
+  // actuators (the 1985 sheet prints the hand and lower arm and no rule takes them off, audit s. 1.3), and the page of the vehicle type, which this
+  // book has none of.
+  drop: ["lam", "cost", "units", "vehicle", "armActuatorsFree", "typePages.vehicle"],
 };

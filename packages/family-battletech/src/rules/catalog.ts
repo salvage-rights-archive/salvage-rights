@@ -274,7 +274,10 @@ function seenIn(row: EquipmentRow, editionId: string, overlays: Overlays, change
   const apo = apocryphalIn(editionId).get(row.id);
   // An edition declared against another reads the overrides and the table of unit changes of its base where it has none of its own.
   const chain = lineage(apo?.from ?? editionId);
-  const overrideAt = row.editions === undefined ? undefined : chain.find((id) => Object.hasOwn(row.editions ?? {}, id));
+  // The edition's own row wins over its base's: an older book that prints a different figure from the one its next-newer neighbour prints says so
+  // by name (the Second Edition's LRM 15 at 3 slots, its book's table, against the 1987 Manual's 2).
+  const overrideAt =
+    row.editions === undefined ? undefined : Object.hasOwn(row.editions, editionId) ? editionId : chain.find((id) => Object.hasOwn(row.editions ?? {}, id));
   const override = overrideAt === undefined ? undefined : row.editions?.[overrideAt];
   const overlay = overlays[rulesetOf(editionId).game];
   const ours = overlay && Object.hasOwn(overlay, row.id) ? overlay[row.id] : undefined;
