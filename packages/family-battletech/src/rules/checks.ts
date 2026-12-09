@@ -841,7 +841,7 @@ function lamCheck({ record, catalog }: CheckInput): Finding[] {
   const add = (message: string, where?: Finding["where"]) => out.push(finding("lam", "error", message, { where, cite }));
   // A book whose LAM adds only its own lines to the BattleMech construction rules: the weight cap, and none of IO:AE's restrictions.
   if (lam?.plain === true) {
-    if (isPositive(record.tons) && record.tons > lam.maxTons) add(`A Land-Air 'Mech weighs at most ${tons(lam.maxTons)}; this one is ${tons(record.tons)}.`, { field: "tons" });
+    if (lam.maxTons !== undefined && isPositive(record.tons) && record.tons > lam.maxTons) add(`A Land-Air 'Mech weighs at most ${tons(lam.maxTons)}; this one is ${tons(record.tons)}.`, { field: "tons" });
     return out;
   }
   if (record.techBase !== "inner-sphere" && !(record.techBase === "clan" && isStarLeagueTech("inner-sphere", configurationOf(record.configuration)?.availability))) add(`A Land-Air 'Mech uses Inner Sphere technology only; this one is ${techBaseName(record.techBase)}.`, { field: "techBase" });

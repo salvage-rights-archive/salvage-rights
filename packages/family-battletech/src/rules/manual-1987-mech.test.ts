@@ -131,7 +131,9 @@ describe("a 'Mech under The BattleTech Manual", () => {
   });
 
   it("switches off every check for a part or rule the book does not print (design 2.2)", () => {
-    // The same list as the Third Edition, the other 'Mech-only book of this era. The LAM check comes on with its own rules (task 5).
-    expect(rules()?.checksOff).toEqual(rulesetOf("third-edition").rules?.checksOff);
+    // The same list as the Third Edition, the other 'Mech-only book of this era, less the LAM: this book prints LAM rules of its own (p. 78),
+    // so that check runs (task 5).
+    const three = rulesetOf("third-edition").rules?.checksOff ?? [];
+    expect(rules()?.checksOff).toEqual(three.filter((id) => id !== "lam"));
   });
 });
