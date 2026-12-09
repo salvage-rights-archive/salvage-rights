@@ -141,8 +141,8 @@ const narcCount = (record: InfantryRecord): number => Math.max(0, Math.floor(rec
 export function listedInfantryCost(record: InfantryRecord, units: EditionUnits, cost: EditionCost, catalog?: Catalog): ListedCost {
   const prices = cost.units;
   const level3 = cost.levelThree;
-  // The book that prints the price: the edition's own, or the one it borrows its cost tables from (the Compendium's are the 1998 Master Rules'
-  // until its own tables are built), as the 'Mech and vehicle costs read theirs.
+  // The book that prints the price: the edition's own, or the one whose cost tables it borrows (the Third Edition's are the 1998 Master Rules'),
+  // as the 'Mech and vehicle costs read theirs.
   const book = costRulesOf(record.editionId)?.book ?? rulesetOf(record.editionId).rules?.book ?? "";
   const entry = record.listed === undefined ? undefined : platoonEntriesOf(units).find((e) => e.id === record.listed?.entry);
   const isLevelThree = entry !== undefined && !units.platoons.entries.includes(entry);

@@ -225,6 +225,10 @@ export interface EditionRules {
   /** The book's own heat scale, where it prints one (Fourth Edition, r.p32): the sheet prints its rows and stops where the book does, with no Overflow box.
    * Absent: the current editions' (`SHEET_HEAT`, data/sheet.ts). */
   heat?: SheetHeat;
+  /** false: the book's sheet prints no technology base box (The BattleTech Compendium's sheet, p. 140). Absent: it prints one. */
+  sheetTechBase?: false;
+  /** true: the book's sheet prints a Pod Space line (The BattleTech Compendium's sheet, p. 140). Absent: it prints none. */
+  sheetPodSpace?: true;
   /** The manufacturer the book's engine table prints beside each rating (Fourth Edition, Fusion Engine Table, r.p41), by rating; a table with no
    * manufacturer column has none (owner ruling 27, 2026-12-03). */
   engineMakers?: Record<number, string>;
@@ -273,7 +277,7 @@ export interface EditionRules {
   splitOnly?: string[];
   /** A rear mount may sit in an arm too, beside the torso, head and leg (The BattleTech Compendium p. 23); absent: the arm keeps its own arc. */
   rearArms?: true;
-  /** Its cost tables (pp. 149-151): their pages, and the prices that differ from the current ones (data/cost-master-rules.ts). */
+  /** Its own cost tables: their pages, and the prices that differ from the current ones (data/cost-master-rules.ts; Master Rules, Revised pp. 149-151, The BattleTech Compendium pp. 128-131). */
   cost: EditionCost;
   /** The edition whose cost tables price this one's units, where its own book prints none: the Fourth Edition prints one price on each of its box's
    * record sheets and no table at all, so it borrows the 1998 Master Rules' (FASA 1707), cites them, and says so on the panel (owner ruling 21).

@@ -164,11 +164,11 @@ export const RULES_OF_WARFARE_COST: EditionCost = {
 
 /**
  * The BattleTech Compendium (FASA 1640, Corrected Second Printing 1990): its cost tables are its own (printed pp. 128-131) and every formula and
- * every price equals the 1998 book's where the item exists (audit s. 6), so this object carries its pages and the figures only it prints. Read on the
- * page images: the BattleMech table p. 128 (cockpit, life support, sensors, musculature and TSM, structure and endo steel, the actuators, the engine
- * formula, gyro, jump jets, heat sinks, armor, the LAM's conversion at .75 and the OmniMech's at .25, the final multiplier), the vehicle table and its
- * multipliers and the infantry table p. 130, the installation table p. 130 and the fighter table p. 131, and the Weapon and Equipment Prices p. 129.
- * It borrows nothing: no second book prices its units.
+ * every price equals the 1998 book's where the item exists (audit s. 6), so this object carries its own pages, the ammunition its list prices and the
+ * fixed unit prices, and stores no other row. Read on the page images: the BattleMech table p. 128 (cockpit, life support, sensors, musculature and TSM,
+ * structure and endo steel, the actuators, the engine formula, gyro, jump jets, heat sinks, armor, the LAM's conversion at .75 and the OmniMech's at
+ * .25, the final multiplier), the vehicle table and its multipliers and the infantry table p. 130, the installation table p. 130 and the fighter table
+ * p. 131 (neither of which this tool builds), and the Weapon and Equipment Prices p. 129. It borrows nothing: no second book prices its units.
  */
 export const COMPENDIUM_1990_COST: EditionCost = {
   tables: { mech: 128, vehicle: 130, infantry: 130 },
@@ -195,6 +195,7 @@ export const COMPENDIUM_1990_COST: EditionCost = {
     "ammo-arrow-iv": { perTon: 10_000 }, "ammo-arrow-iv-homing": { perTon: 15_000 },
     "ammo-long-tom-artillery": { perTon: 10_000 }, "ammo-sniper-artillery": { perTon: 6_000 }, "ammo-thumper-artillery": { perTon: 4_500 },
     // The list's "times normal" lines: Swarm and Thunder LRM rounds twice, Artemis-capable and Narc-capable rounds twice, and the inferno SRM round at 13,500 a ton.
+    // Its tables carry no bin for those special rounds, so no record of this edition buys them; their prices are kept because the list prints them.
     "ammo-swarm": { times: 2 }, "ammo-thunder": { times: 2 }, "ammo-artemis-capable": { times: 2 }, "ammo-narc-capable": { times: 2 },
     "ammo-inferno": { perTon: 13_500 },
   },
