@@ -17,12 +17,20 @@ import { newAeroRecord } from "../rules/aero";
 import type { AeroType } from "../data/aero";
 import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
+import { toMtf } from "../rules/megamek/mtf-write";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
-import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition } from "../rules/copy-edition";
+import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition, importEdition, importLacks, lackNotes, omniImportLacks } from "../rules/copy-edition";
+import { DEFAULT_LEVEL } from "../rules/levels";
+import { fromBlk } from "../rules/vehicle/blk";
+import { vehicleChassisImportLacks, vehicleImportLacks } from "../rules/vehicle/copy";
+import { importVehicleOmniSingle } from "../rules/vehicle/mordel";
+import { importOmniSingle } from "../rules/mordel";
 import type { Lack } from "../rules/copy-edition";
 import { newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
 import { duplicateChassis } from "../rules/omni-core";
 import { ConfigurationRows } from "./editor/ConfigurationRows";
+import { downloadForMegaMekLab } from "./editor/megamekDownload";
+import { openBlkFile } from "./megamekImport";
 import { battleValueOf, figureText } from "../rules/battle-value";
 import { unitCost } from "../rules/cost";
 import type { Catalog } from "../rules/catalog";
@@ -79,16 +87,34 @@ const TONNAGES = Object.keys(INTERNAL_STRUCTURE.rows).map(Number);
 const MAX_RATING = Math.max(...Object.keys(ENGINE_WEIGHTS.rows).map(Number));
 
 const nameOf = (record: MechRecord) => `${record.name.chassis} ${record.name.model}`.trim();
+/** An import's status with what the edition lacks of the designs after it, when it lacks anything. */
+const withLacks = (said: string, lacks: readonly string[]): string => (lacks.length === 0 ? said : `${said} ${lacks.join(" ")}`);
 const plural = (n: number, word: string) => `${String(n)} ${word}${n === 1 ? "" : "s"}`;
 
 /** The configurations of one saved chassis, each with its Battle Value and cost, Primary first. */
-function Configurations({ chassis, catalog }: { chassis: OmniChassis; catalog: Catalog | undefined }) {
+function Configurations({ chassis, catalog, onDownload }: { chassis: OmniChassis; catalog: Catalog | undefined; onDownload: (record: MechRecord) => void }) {
   const records = new Map(resolveAll(chassis).map((record) => [record.omni?.configurationId ?? "", record]));
   return (
     <ConfigurationRows
       chassis={chassis}
       editorRoute="/battletech/classic/editor"
       sheetRoute="/battletech/classic/sheet"
+      actions={(id, name) => {
+        const record = records.get(id);
+        if (!record) return null;
+        return (
+          <button
+            type="button"
+            className="bt-button bt-button--secondary"
+            aria-label={`Download for MegaMekLab (.mtf): ${name}`}
+            onClick={() => {
+              onDownload(record);
+            }}
+          >
+            Download for MegaMekLab (.mtf)
+          </button>
+        );
+      }}
       detail={(id) => {
         const record = records.get(id);
         if (!record) return null;
@@ -284,6 +310,13 @@ export default function HomePage() {
     if (saved && (await reload(storage))) say("Copy saved.");
   };
 
+  /** The 'Mech (or one configuration of an OmniMech) as a MegaMekLab file, as its editor makes it. */
+  const downloadMtf = async (record: MechRecord) => {
+    const done = await downloadForMegaMekLab((at) => toMtf(withLevel(record, at), at));
+    setStatus(done.status);
+    setProblem(done.problem);
+  };
+
   const duplicateOmni = async (chassis: OmniChassis) => {
     if (!storage) return;
     const saved = await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni(duplicateChassis(chassis)));
@@ -454,7 +487,7 @@ export default function HomePage() {
   // The Support Vehicle motive types the rules level offers (hidden below, never marked).
   // A Clan unit needs the Clan tech base to exist in the year (IO:AE p. 17); the book prints no motive type dates, so year and tech base cut the list only that far.
   const svTimeOk = techBase !== "clan" || clanInTime({ editionId: edition, year: yearTyped, era: eraChosen?.id });
-  const svOptions = SV_MOTIVES.filter((m) => familyOffered(edition, "support-vehicle") && svTimeOk && levelAtLeast(level ?? "standard", m.level)).map((m) => ({ id: m.id, label: `Support vehicle: ${m.label}`, note: `${m.label}: a Support Vehicle of up to ${String(m.maxTons)} tons, built under TechManual and opened in the Support Vehicle editor.`, row: m }));
+  const svOptions = SV_MOTIVES.filter((m) => familyOffered(edition, "support-vehicle") && svTimeOk && levelAtLeast(level ?? "standard", m.level)).map((m) => ({ id: m.id, label: `Support vehicle: ${m.label}`, note: `${m.label}: a Support Vehicle of up to ${String(m.maxTons)} tons, built under ${m.id === "rail" ? "Tactical Operations: Advanced Units and Equipment" : "TechManual"} and opened in the Support Vehicle editor.`, row: m }));
   const svPicked = svOptions.find((option) => option.id === svType);
   const svTonnage = svTons ?? svStartTons(svPicked?.id ?? "");
   const buildSv = async () => {
@@ -595,6 +628,8 @@ export default function HomePage() {
         const library = fromLibraryFile(parsed);
         if (!library.ok) message = library.message;
         else {
+          // What each design's edition lacks of it, named by design, as a single import says it (plan 1998, task 13).
+          const lacking: string[] = [];
           const done = await attempt(STORAGE_WRITE_FAILED, async () => {
             const catalog = await loadCatalog();
             const used = new Set((await storage.list()).map((e) => e.id));
@@ -603,28 +638,44 @@ export default function HomePage() {
               used.add(next);
               return next;
             };
-            for (const record of library.mechs) await storage.save(fitToEdition({ ...withLevel(record, catalog), id: idFor(record.id) }));
-            for (const chassis of library.omnis) await storage.saveOmni(fitToEdition({ ...chassis, id: idFor(chassis.id) }));
+            for (const record of library.mechs) {
+              const fitted = fitToEdition({ ...withLevel(record, catalog), id: idFor(record.id) });
+              await storage.save(fitted);
+              const notes = lackNotes(fitted.editionId, importLacks(fitted, catalog));
+              if (notes.length > 0) lacking.push(`${nameOf(fitted) || "Unnamed 'Mech"}: ${notes.join(" ")}`);
+            }
+            for (const chassis of library.omnis) {
+              const fitted = fitToEdition({ ...chassis, id: idFor(chassis.id) });
+              await storage.saveOmni(fitted);
+              const notes = lackNotes(fitted.editionId, omniImportLacks(fitted, catalog));
+              if (notes.length > 0) lacking.push(`${fitted.name.chassis.trim() || "Unnamed OmniMech"}: ${notes.join(" ")}`);
+            }
           });
-          if (done && (await reload(storage))) say(`${plural(library.mechs.length + library.omnis.length, "design")} imported.`);
+          if (done && (await reload(storage))) say(withLacks(`${plural(library.mechs.length + library.omnis.length, "design")} imported.`, lacking));
         }
       } else if (!message) {
         const result = kindOf === "omni" ? fromOmniFile(parsed) : fromMechFile(parsed);
         if (!result.ok) {
           message = result.message;
         } else if ("chassis" in result) {
+          let lacking: string[] = [];
           const done = await attempt(STORAGE_WRITE_FAILED, async () => {
             const taken = (await storage.list()).some((e) => e.id === result.chassis.id);
-            await storage.saveOmni(fitToEdition(taken ? { ...result.chassis, id: crypto.randomUUID() } : result.chassis));
+            const chassis = fitToEdition(taken ? { ...result.chassis, id: crypto.randomUUID() } : result.chassis);
+            await storage.saveOmni(chassis);
+            lacking = lackNotes(chassis.editionId, omniImportLacks(chassis, await loadCatalog()));
           });
-          if (done && (await reload(storage))) say("OmniMech imported.");
+          if (done && (await reload(storage))) say(withLacks("OmniMech imported.", lacking));
         } else {
+          let lacking: string[] = [];
           const done = await attempt(STORAGE_WRITE_FAILED, async () => {
             const taken = (await storage.list()).some((e) => e.id === result.record.id);
-            const record = fitToEdition(withLevel(result.record, await loadCatalog()));
+            const catalog = await loadCatalog();
+            const record = fitToEdition(withLevel(result.record, catalog));
             await storage.save(taken ? { ...record, id: crypto.randomUUID() } : record);
+            lacking = lackNotes(record.editionId, importLacks(record, catalog));
           });
-          if (done && (await reload(storage))) say("'Mech imported.");
+          if (done && (await reload(storage))) say(withLacks("'Mech imported.", lacking));
         }
       }
     }
@@ -646,13 +697,67 @@ export default function HomePage() {
       try {
         const text = await chosen.text();
         const kind = fileKind(text, chosen.name);
-        if (kind !== "mtf") {
-          message = wrongFileMessage(kind, "mtf");
-          setOfferAs(kind === "blk" || kind === "as-conversion");
-        } else {
-          const result = fromMtf(text, await loadCatalog(), edition, new Date().toISOString(), () => crypto.randomUUID());
+        const opened = kind === "blk" ? openBlkFile(text, edition) : undefined;
+        if (opened) {
+          // Every .blk family but the combat vehicle (./megamekImport.ts): saved in its own store and opened in its editor with the import notes.
+          const result = await opened;
+          if (result.ok) void navigate(result.href, { state: { notes: result.notes } });
+          else message = result.message;
+        } else if (kind === "blk") {
+          // A vehicle file: saved in the vehicle store (the vehicle editor opens saved vehicles only) and opened there with the import notes.
+          // An OmniVehicle's file is one configuration, so it comes in as a chassis rebuilt from the items the file marks as pods.
+          const catalog = await loadCatalog();
+          const place = importEdition(edition, "vehicle");
+          const newId = () => crypto.randomUUID();
+          const result = fromBlk(text, catalog, place.editionId, new Date().toISOString(), newId);
           if (!result.ok) message = result.message;
-          else void navigate("/battletech/classic/editor", { state: { draft: fitToEdition(result.record), notes: result.notes } });
+          else {
+            const vehicles = await openVehicleStorage();
+            const levelNote = (rulesLevel: RulesLevel | undefined, editionId: string) =>
+              asksLevels(rulesetOf(editionId)) ? [`Rules level set to ${levelRow(rulesLevel ?? DEFAULT_LEVEL, rulesetOf(editionId)).label}, the lowest level that accepts everything this design uses.`] : [];
+            const placed = place.note ? [place.note] : [];
+            const saved = async (write: () => Promise<void>) =>
+              write().then(
+                () => true,
+                () => {
+                  message = STORAGE_WRITE_FAILED;
+                  return false;
+                },
+              );
+            if (result.fixedIds !== undefined) {
+              const omni = importVehicleOmniSingle(result.record, catalog, newId, "A vehicle file holds one configuration.", result.fixedIds);
+              const chassis = fitToEdition(omni.chassis);
+              if (await saved(() => vehicles.saveChassis(chassis)))
+                void navigate(vehicleEditorHref(chassis.id), { state: { notes: [...placed, ...levelNote(chassis.rulesLevel, chassis.editionId), ...lackNotes(chassis.editionId, vehicleChassisImportLacks(chassis, catalog)), ...omni.notes, ...result.notes] } });
+            } else {
+              const record = fitToEdition(result.record);
+              if (await saved(() => vehicles.save(record)))
+                void navigate(vehicleEditorHref(record.id), { state: { notes: [...placed, ...levelNote(record.rulesLevel, record.editionId), ...lackNotes(record.editionId, vehicleImportLacks(record, catalog)), ...result.notes] } });
+            }
+          }
+        } else if (kind !== "mtf") {
+          message = wrongFileMessage(kind, "mtf");
+          setOfferAs(kind === "as-conversion");
+        } else {
+          const catalog = await loadCatalog();
+          const result = fromMtf(text, catalog, edition, new Date().toISOString(), () => crypto.randomUUID());
+          if (!result.ok) message = result.message;
+          else if (result.fixedIds !== undefined) {
+            // An OmniMech file that marks its pods comes in as a chassis: the base and the file's configuration, saved and opened in the editor.
+            // The store is opened here if the page has not opened it yet, so a file chosen at once is not read as a plain 'Mech.
+            const omni = importOmniSingle(result.record, catalog, () => crypto.randomUUID(), "A unit file holds one configuration.", result.fixedIds);
+            const chassis = fitToEdition(omni.chassis);
+            try {
+              await (storage ?? (await openFamilyStorage())).saveOmni(chassis);
+              void navigate(`/battletech/classic/editor?id=${encodeURIComponent(chassis.id)}`, { state: { notes: [...lackNotes(chassis.editionId, omniImportLacks(chassis, catalog)), ...omni.notes, ...result.notes] } });
+            } catch {
+              message = STORAGE_WRITE_FAILED;
+            }
+          } else {
+            // The draft opens with what the edition it is read into lacks of it, as the Mordel import page says it (plan 1998, task 13).
+            const draft = fitToEdition(result.record);
+            void navigate("/battletech/classic/editor", { state: { draft, notes: [...lackNotes(draft.editionId, importLacks(draft, catalog)), ...result.notes] } });
+          }
         }
       } catch {
         message = "We could not read that file.";
@@ -795,7 +900,7 @@ export default function HomePage() {
                       </button>
                     </span>
                     <div id={`omni-configs-${entry.id}`} className="bt-row__configs" hidden={!open.has(entry.id)}>
-                      {open.has(entry.id) && <Configurations chassis={chassis} catalog={catalog} />}
+                      {open.has(entry.id) && <Configurations chassis={chassis} catalog={catalog} onDownload={(record) => { void downloadMtf(record); }} />}
                     </div>
                   </li>
                 );
@@ -880,6 +985,16 @@ export default function HomePage() {
                       }}
                     >
                       Export
+                    </button>
+                    <button
+                      type="button"
+                      className="bt-button bt-button--secondary"
+                      aria-label={`Download for MegaMekLab (.mtf): ${name}`}
+                      onClick={() => {
+                        void downloadMtf(record);
+                      }}
+                    >
+                      Download for MegaMekLab (.mtf)
                     </button>
                     <button
                       type="button"
@@ -1271,7 +1386,7 @@ export default function HomePage() {
           </Link>
         </p>
         <div className="bt-field">
-          <label htmlFor="bt-mordel-file">Import a file from Mordel</label>
+          <label htmlFor="bt-mordel-file">Import a MegaMekLab or Mordel file</label>
           <input
             id="bt-mordel-file"
             type="file"
@@ -1282,7 +1397,7 @@ export default function HomePage() {
             }}
           />
           <p id="bt-mordel-file-hint" className="bt-hint">
-            The 'Mech file (.mtf) from a mordel.net unit page. It opens in the editor for you to review and is saved only when you save it. No key is needed.
+            A MegaMekLab file, or one from a mordel.net unit page: the 'Mech file (.mtf), or the .blk file of a combat vehicle, Support Vehicle, aerospace unit, ProtoMech, battle armor or infantry platoon. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once); every other unit is saved and opens in its own editor. Handheld weapons, gun emplacements and buildings are not built. No key is needed.
           </p>
         </div>
         <div className="bt-field">

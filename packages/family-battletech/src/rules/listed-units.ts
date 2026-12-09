@@ -372,6 +372,9 @@ export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset,
   return out;
 }
 
+/** The rifle cannons, which the current rules let a platoon tow (TO:AUE p. 122) and Maximum Tech p. 38 does not. Gauss rifles are not among them. */
+const RIFLE_CANNON_ID = /^(light|medium|heavy)-rifle-/;
+
 type AddFinding = (level: ListedFinding["level"], check: string, message: string, page: number, field?: string, from?: string) => void;
 
 /** The field guns of a platoon (Maximum Tech p. 38): an autocannon or Gauss rifle, one type, and the crew the guns need (a trooper for each ton of a gun) from the troopers the platoon has. */
@@ -383,7 +386,7 @@ function fieldGunFindings(record: InfantryRecord, entry: PlatoonEntry, catalog: 
   }
   const row = catalog?.rowFor(gun.weapon, record.editionId);
   if (row === undefined) return;
-  if (row.kind !== "weapon" || !FIELD_GUN_ID.test(row.id)) add("error", "listed-option", `${row.name} cannot be towed as a field gun: only an autocannon or a Gauss rifle can.`, page, "listed", from);
+  if (row.kind !== "weapon" || !FIELD_GUN_ID.test(row.id) || RIFLE_CANNON_ID.test(row.id)) add("error", "listed-option", `${row.name} cannot be towed as a field gun: only an autocannon or a Gauss rifle can.`, page, "listed", from);
   const crew = (typeof row.tons === "number" ? row.tons : 0) * gun.count;
   const troopers = entry.troopers[record.techBase];
   if (crew > troopers) add("error", "listed-option", `${String(gun.count)} ${row.name} need ${String(crew)} troopers to crew them, and the platoon has ${String(troopers)}.`, page, "listed", from);

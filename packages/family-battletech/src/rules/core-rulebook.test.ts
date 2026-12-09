@@ -36,7 +36,7 @@ describe("heavy plasma rifle (Core Rulebook printed pp. 189, 248)", () => {
   });
 });
 
-describe("plasma rifle Battle Values (Core Rulebook Errata v0.2, 3 November 2026, Battle Value Update, printed p. 1)", () => {
+describe("plasma rifle Battle Values (Core Rulebook Errata v0.2, Battle Value Update, printed p. 1, replacing v0.1)", () => {
   const offense = (name: string, ammo: string) => {
     const record = load([entry(1, name, "RA", 3), entry(2, ammo, "LT", 1)]);
     const bv = battleValue(record, catalog);
@@ -61,8 +61,8 @@ describe("Arrow IV ammunition (Core Rulebook printed p. 190; Tactical Operations
 });
 
 describe("where the Core Rulebook differs from an older book", () => {
-  it("prints the Beagle probe in one slot, where the TechManual has two", () => {
-    expect(catalog.rowFor("beagle-active-probe-is", "bcr-tm")?.slots).toBe(1);
+  it("takes the Beagle probe at two slots under the Core Rulebook too: its table prints 1 (p. 250), the errata thread reports 2 (owner ruling 2026-12-07)", () => {
+    expect(catalog.rowFor("beagle-active-probe-is", "bcr-tm")?.slots).toBe(2);
     expect(catalog.rowFor("beagle-active-probe-is", "total-warfare")?.slots).toBe(2);
   });
 

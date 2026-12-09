@@ -10,6 +10,7 @@ export function ConfigurationRows<Ch extends AnyChassis>({
   editorRoute,
   sheetRoute,
   detail,
+  actions,
 }: {
   chassis: Ch;
   /** The editor's route; a configuration opens at `?id=<chassis>&c=<configuration>`. */
@@ -18,6 +19,8 @@ export function ConfigurationRows<Ch extends AnyChassis>({
   sheetRoute: string;
   /** What to say under a configuration's name: its marks and figures. */
   detail: (configurationId: string) => ReactNode;
+  /** More buttons for a configuration, after its links; `name` is what the links call it. */
+  actions?: (configurationId: string, name: string) => ReactNode;
 }) {
   const link = (route: string, id: string) => `${route}?id=${encodeURIComponent(chassis.id)}&c=${encodeURIComponent(id)}`;
   return (
@@ -38,6 +41,7 @@ export function ConfigurationRows<Ch extends AnyChassis>({
               <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${chassis.name.chassis} ${title}`} to={link(sheetRoute, configuration.id)}>
                 Record sheet
               </Link>
+              {actions?.(configuration.id, `${chassis.name.chassis} ${title}`)}
             </span>
           </li>
         );

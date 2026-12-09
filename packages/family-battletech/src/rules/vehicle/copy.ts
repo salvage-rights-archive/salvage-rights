@@ -4,6 +4,7 @@
 // armor lists, `vehicleAllowed`), so the dialog can tell the player what the check will say before the copy is made.
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
+import { DEFAULT_EDITION } from "../../data/editions";
 import { asksLevels, lendsStarLeague, levelReread, onlyEditionsAllow, rowOffered, rulesetOf } from "../../data/rulesets";
 import { motiveOf } from "../../data/vehicle";
 import type { Catalog } from "../catalog";
@@ -11,7 +12,7 @@ import { mountableOn } from "../catalog";
 import { copyName, datingLacks, fitToEdition, targetName, unclaim, yearLack } from "../copy-edition";
 import type { Lack } from "../copy-edition";
 import { levelAtLeast } from "../levels";
-import { BASE, copyChassisToEdition } from "../omni-core";
+import { BASE, chassisImportLacks, copyChassisToEdition } from "../omni-core";
 import { own } from "../walk";
 import { armorPossible, enginePossible, equipmentOffered, partInBook } from "./availability";
 import { vehicleAllowed, vehicleOmni } from "./omni";
@@ -26,6 +27,17 @@ export interface VehicleCopy {
 export interface VehicleChassisCopy {
   chassis: VehicleChassis;
   lacks: Lack[];
+}
+
+/** What the edition an imported OmniVehicle chassis lands in lacks of it, as `vehicleLacks` says it for a plain vehicle import: the base and each configuration read as a current-rules design
+ * (Total Warfare's lists, dates and levels) against the chassis's edition, each lack once. */
+export function vehicleChassisImportLacks(chassis: VehicleChassis, catalog: Catalog): Lack[] {
+  return chassisImportLacks(vehicleOmni, chassis, catalog, DEFAULT_EDITION);
+}
+
+/** What the edition an imported plain vehicle lands in lacks of it: the vehicle read as a current-rules design against that edition. */
+export function vehicleImportLacks(record: VehicleRecord, catalog: Catalog): Lack[] {
+  return record.editionId === DEFAULT_EDITION ? [] : vehicleLacks({ ...record, editionId: DEFAULT_EDITION }, record.editionId, catalog);
 }
 
 /** What `record` (a plain vehicle, or a configuration or base resolved from a chassis) carries that `targetEditionId` does not have: its motive type, tech base, Omni build, engine, armor and items. */
@@ -82,6 +94,9 @@ export function vehicleLacks(record: VehicleRecord, targetEditionId: string, cat
 }
 
 /** The lowest level of the target's ladder that takes everything the vehicle carries: its motive type, engine, armor and items. The last level where none does. */
+export function vehicleLowestLevel(record: VehicleRecord, catalog: Catalog): RulesLevel {
+  return lowestLevelFor(record, catalog);
+}
 function lowestLevelFor(record: VehicleRecord, catalog: Catalog): RulesLevel {
   const ladder = rulesetOf(record.editionId).levels;
   const motive = motiveOf(record.motive);

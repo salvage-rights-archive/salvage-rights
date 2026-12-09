@@ -2,10 +2,11 @@
 // multiplier on those three, then the heat sinks, turret, pintle and power amplifiers, the equipment prices the 'Mech cost uses (data/cost.ts), fire control as a
 // share of the weapons, and the Final Unit Cost Formulas Table (p. 285). An item with no printed price is left out and listed in `unpriced`. Rounded up to a
 // hundredth of a C-bill, as errata v8.0 says of p. 274 (the book's worked examples round up to the whole C-bill, as its earlier printing did).
-import { SV_COST, SV_PAGES, svEngineOf, svModOf, svMotiveOf } from "../../data/support-vehicle";
+import { RAIL_PAGES, SV_COST, SV_PAGES, svEngineOf, svModOf, svMotiveOf } from "../../data/support-vehicle";
 import type { BookPage } from "../../data/vehicle";
 import { perTonCost, priceOf, roundUpCents } from "../cost";
 import type { Catalog } from "../catalog";
+import { quirksOffered, reputationFactor } from "../quirks";
 import { tidy } from "../walk";
 import { amplifierTons, armorTons, assignedArmor, engineTons, itemFacts, needsGunner, pintleTons, structureTons, turretTons } from "./sv";
 import type { SupportVehicleRecord } from "./sv";
@@ -29,7 +30,10 @@ const money = (x: number): string => String(Math.round(x * 1000) / 1000).replace
 export function svCost(record: SupportVehicleRecord, catalog: Catalog): SvCost {
   const lines: SvCostLine[] = [];
   const unpriced: SvCost["unpriced"] = [];
-  const cite = SV_COST.cite;
+  // A rail unit's costs are TO:AUE's Advanced Support Vehicle Costs (p. 229): the same structure, its own vehicle type, engine and pickup figures. That table
+  // prints no Tech Rating multiplier; TechManual's (p. 280) is kept for it, as for every Support Vehicle (a question for the owner).
+  const rail = record.motive === "rail";
+  const cite = rail ? RAIL_PAGES.cost : SV_COST.cite;
   const add = (label: string, cost: number, how: string, at: BookPage = cite) => lines.push({ label, cost, how, cite: at });
   const mods = record.structure.mods.reduce((product, id) => product * (svModOf(id)?.costMultiplier ?? 1), 1);
   const chassis = structureTons(record);
@@ -106,7 +110,10 @@ export function svCost(record: SupportVehicleRecord, catalog: Catalog): SvCost {
   const divisor = svMotiveOf(record.motive)?.costDivisor ?? 100;
   const multiplier = (omni ? SV_COST.omniFactor : 1) * (1 + record.tons / divisor);
   const subtotal = lines.reduce((sum, l) => sum + l.cost, 0);
-  const total = roundUpCents(subtotal * multiplier);
-  lines.push({ label: "Final cost multiplier", cost: 0, how: `${omni ? "1.25 x " : ""}(1 + ${String(record.tons)} / ${money(divisor)})`, cite: SV_PAGES.finalCost });
+  // Good Reputation: 10% more C-bills a level, not on Clan machines (Campaign Operations p. 226), as on a Combat Vehicle.
+  const reputation = quirksOffered(record.editionId) ? reputationFactor(record.quirks, record.techBase === "clan") : 1;
+  const total = roundUpCents(subtotal * multiplier * reputation);
+  lines.push({ label: "Final cost multiplier", cost: 0, how: `${omni ? "1.25 x " : ""}(1 + ${String(record.tons)} / ${money(divisor)})`, cite: rail ? RAIL_PAGES.cost : SV_PAGES.finalCost });
+  if (reputation !== 1) add("Good Reputation", 0, `x ${String(reputation)}`, { book: "Campaign Operations", page: 226 });
   return { total, lines, multiplier, unpriced };
 }

@@ -15,7 +15,7 @@ import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive } from "./
 import type { MechRecord } from "./mech";
 import { mechOmni, resolveAll, resolveBase } from "./omni";
 import type { OmniChassis } from "./omni";
-import { copyChassisToEdition as copyChassisCore } from "./omni-core";
+import { chassisImportLacks, copyChassisToEdition as copyChassisCore } from "./omni-core";
 import { own } from "./walk";
 
 // The three pieces every family's copy shares live in rules/edition-fit.ts; they are exported from here too, for the callers that always took them from this module.
@@ -217,10 +217,26 @@ export function importLacks(record: MechRecord, catalog: Catalog): Lack[] {
   return lacksOf({ ...record, editionId: DEFAULT_EDITION }, record.editionId, catalog);
 }
 
+/** The same for an imported OmniMech chassis: its base and every configuration, each lack once. */
+export function omniImportLacks(chassis: OmniChassis, catalog: Catalog): Lack[] {
+  return chassisImportLacks(mechOmni, chassis, catalog, DEFAULT_EDITION);
+}
+
 /** The edition a unit of one family ("protomech", "industrialmech", "omnimech"...) is imported or made under: the stored edition, or, where that edition does not build the family, the
  * default edition, with a plain note that says so. */
 export function importEdition(editionId: string, family: string): { editionId: string; note?: string } {
   if (familyOffered(editionId, family)) return { editionId };
-  const label = EDITIONS.find((e) => e.id === DEFAULT_EDITION)?.unitTypes.find((u) => u.id === family)?.name ?? family;
-  return { editionId: DEFAULT_EDITION, note: `${editionName(editionId)} does not build ${label}s, so this one is imported under ${editionName(DEFAULT_EDITION)}.` };
+  const label = own(FAMILY_PLURALS, family) ?? `${EDITIONS.find((e) => e.id === DEFAULT_EDITION)?.unitTypes.find((u) => u.id === family)?.name ?? family}s`;
+  return { editionId: DEFAULT_EDITION, note: `${editionName(editionId)} does not build ${label}, so this one is imported under ${editionName(DEFAULT_EDITION)}.` };
 }
+
+/** A family as a sentence names it, where its id or its form label would read wrong ("support-vehicles", "Vehicles" mid-sentence). */
+const FAMILY_PLURALS: Record<string, string> = {
+  vehicle: "combat vehicles",
+  "support-vehicle": "Support Vehicles",
+  lam: "Land-Air 'Mechs",
+  quadvee: "QuadVees",
+  protomech: "ProtoMechs",
+  industrialmech: "IndustrialMechs",
+  omnimech: "OmniMechs",
+};

@@ -190,6 +190,11 @@ export const partLevel = (table: keyof typeof INTRODUCTORY_PARTS, key: string, r
   return INTRODUCTORY_PARTS[table].includes(key) ? "introductory" : DEFAULT_LEVEL;
 };
 
+/** The page a part's level note points to. A part rated other than Standard is rated where its own rules are printed, not on the page of the plain parts' table: the row's
+ * `levelCite`, else its rules page, else its own page. A Standard part keeps the table's page. */
+export const partLevelCite = (row: PartFacts | undefined, table: { book: string; page: number }): { book: string; page: number } =>
+  row?.rulesLevel === undefined || row.rulesLevel === DEFAULT_LEVEL ? table : (row.levelCite ?? row.rulesCite ?? row.cite ?? table);
+
 /** Everything the record uses that has a level, one entry per part and one per distinct equipment row. */
 export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   const items: LevelItem[] = [];
@@ -249,7 +254,7 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
   };
   const part = (what: LevelItem["what"], table: { cite: { book: string; page: number }; types: Record<string, PartFacts & { name: string }> }, key: string, field: string, kind: keyof typeof INTRODUCTORY_PARTS) => {
     const row = own(table.types, key) ? table.types[key] : undefined;
-    if (row) items.push(partItem(what, row, partLevel(kind, key, row, ruleset), by(kind, key) ?? table.cite, field, ruleset.rules?.levels === "by-list" && !partListed(kind, key, ruleset)));
+    if (row) items.push(partItem(what, row, partLevel(kind, key, row, ruleset), by(kind, key) ?? partLevelCite(row, table.cite), field, ruleset.rules?.levels === "by-list" && !partListed(kind, key, ruleset)));
   };
   part("engine", ENGINE_TYPES, chassis.engine.type, "chassis.engine", "engine");
   part("gyro", GYROS, chassis.gyro, "chassis.gyro", "gyro");

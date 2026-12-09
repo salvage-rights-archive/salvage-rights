@@ -37,7 +37,7 @@ test("year and era: a year in the new-unit form hides types that did not exist, 
   await expect(form.getByLabel("Era")).toHaveValue("late-succession-war-renaissance"); // back to Inner Sphere, 3025 takes the main era again
   await form.getByRole("button", { name: "Start building" }).click();
   await expectPage(page.getByLabel("Year")).toHaveValue("3025");
-  await expect(page.getByLabel("Era")).toHaveValue("late-succession-war-renaissance");
+  await expect(page.getByLabel("Era", { exact: true })).toHaveValue("late-succession-war-renaissance");
 
   const picker = async () => {
     await page.getByRole("button", { name: "Add equipment" }).click();
@@ -48,7 +48,7 @@ test("year and era: a year in the new-unit form hides types that did not exist, 
   };
   const before = await picker();
   await page.getByLabel("Year").fill(""); // a chosen era fills the year with the middle of its range
-  await page.getByLabel("Era").selectOption("age-of-war");
+  await page.getByLabel("Era", { exact: true }).selectOption("age-of-war");
   expect(await picker()).not.toBe(before);
 });
 

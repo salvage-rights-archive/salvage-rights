@@ -455,6 +455,35 @@ describe("The equipment picker", () => {
     expect(cell?.textContent).toMatch(/^5/);
     expect(document.activeElement?.getAttribute("aria-label")).toBe("Replace Light Machine Gun");
   });
+
+  it("leaves a replaced weapon's quirks behind", async () => {
+    const record = await saved(mordelBiped());
+    const storage = await openFamilyStorage();
+    await storage.save({ ...record, mounts: record.mounts.map((m) => (m.location === "LA" && m.name === "Medium Laser" ? { ...m, quirks: ["imp_cooling"] } : m)) });
+    const user = userEvent.setup();
+    await open("imported-1");
+    const worn = () => within(screen.getByRole("region", { name: "Quirks" })).queryAllByText(/^Improved Cooling Jacket \(/, { selector: "span" });
+    await screen.findByRole("region", { name: "Quirks" });
+    expect(worn()).toHaveLength(1);
+    await openActions(user, "Left Arm");
+    await user.click(within(slotList("Left Arm")).getByRole("button", { name: "Replace Medium Laser" }));
+    const dialog = screen.getByRole("dialog", { name: "Replace Medium Laser" });
+    await user.type(within(dialog).getByLabelText("Search by name"), "IS Auto Cannon/5");
+    await user.click(within(dialog).getByRole("button", { name: /^Autocannon\/5 / }));
+    expect(worn()).toHaveLength(0);
+  });
+
+  it("finds an item by the name another tool writes for it, and says whose name each other name is", async () => {
+    await saved(mordelBiped());
+    const user = userEvent.setup();
+    await open("imported-1");
+    await openActions(user, "Left Arm");
+    await user.click(within(slotList("Left Arm")).getByRole("button", { name: "Replace Medium Laser" }));
+    const dialog = screen.getByRole("dialog", { name: "Replace Medium Laser" });
+    await user.type(within(dialog).getByLabelText("Search by name"), "IS Auto Cannon/5");
+    const ac = within(dialog).getByRole("button", { name: /^Autocannon\/5 / });
+    expect(ac.textContent).toContain("MegaMek and MegaMekLab: IS Auto Cannon/5");
+  });
 });
 
 describe("The armor panel", () => {

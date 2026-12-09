@@ -12,7 +12,7 @@ import { DEFAULT_LEVEL, techBaseChoices } from "../../rules/levels";
 import { chosenMunition, munitionShort, reloadCost } from "../../rules/munitions";
 import { barChoices, engineChoices, modChoices, motiveChoices } from "../../rules/support-vehicle/availability";
 import {
-  amplifierTons, armorCell, armorLocations, armorSlots, armorTons, assignedArmor, baseSlots, canHaveTurret, crewTally, energyHeat, engineMinimumNote, engineRating, engineTons, flankMP, fuelPercent, fuelPoints, fuelPointKg, fuelTonsForRange, isAir, isSmall, itemFacts, maxArmorPoints, maxTonsOf, minRatingOf,
+  amplifierTons, countsHalves, mountQty, armorCell, armorLocations, armorSlots, armorTons, assignedArmor, baseSlots, canHaveTurret, crewTally, energyHeat, engineMinimumNote, engineRating, engineTons, flankMP, fuelPercent, fuelPoints, fuelPointKg, fuelTonsForRange, isAir, isSmall, itemFacts, maxArmorPoints, maxTonsOf, minRatingOf,
   mountLocations, needsFuel, pointsPerTon, rangeKm, sizeOf, slotTally, structuralIntegrity, structurePoints, structureTons, svLocationName, weightRowOf,
 } from "../../rules/support-vehicle/sv";
 import type { SupportVehicleRecord } from "../../rules/support-vehicle/sv";
@@ -68,7 +68,7 @@ export function IdentityPanel({ record, onEdit }: PartProps) {
           label="Type"
           value={record.motive}
           options={motiveChoices(record).map(([value, label]) => ({ value, label }))}
-          hint={row ? `Support Vehicle, ${row.label}, up to ${String(max ?? row.maxTons)} tons. ${bookName(SV_PAGES.motives.book)}, p. ${String(SV_PAGES.motives.page)}.` : undefined}
+          hint={row ? `Support Vehicle, ${row.label}, up to ${String(max ?? row.maxTons)} tons. ${bookName((row.cite ?? SV_PAGES.motives).book)}, p. ${String((row.cite ?? SV_PAGES.motives).page)}.` : undefined}
           className="bt-level"
           onChange={(v) => {
             onEdit((d) => {
@@ -183,7 +183,7 @@ export function EnginePanel({ record, onEdit }: PartProps) {
     <section className="bt-panel" aria-labelledby="sv-engine">
       <h2 id="sv-engine">Engine and fuel</h2>
       <div className="bt-grid">
-        <NumberField id="field-cruise" label={air ? "Safe Thrust" : "Cruising MP"} value={record.cruise} min={air && record.motive === "airship" ? 0.25 : 1} hint={record.motive === "airship" ? "At most 2, in steps of a quarter." : undefined} onValid={(v) => { onEdit((d) => void (d.cruise = v ?? d.cruise), "cruise"); }} />
+        <NumberField id="field-cruise" label={air ? "Safe Thrust" : "Cruising MP"} value={record.cruise} min={air && record.motive === "airship" ? 0.25 : record.motive === "rail" && record.structure.mods.includes("trailer") ? 0 : 1} hint={record.motive === "airship" ? "At most 2, in steps of a quarter." : record.motive === "rail" ? "A rail engine is sized on (Cruising MP - 2) squared; a MagLev trailer at a movement factor of 4." : undefined} onValid={(v) => { onEdit((d) => void (d.cruise = v ?? d.cruise), "cruise"); }} />
         <SelectField
           id="field-engine"
           label="Engine"
@@ -224,7 +224,7 @@ export function ArmorPanel({ record, onEdit, selected, onSelect }: PartProps & {
   const assigned = assignedArmor(record);
   const extra = Object.entries(record.armor.points).filter(([loc, n]) => !here.includes(loc) && n !== 0).map(([loc]) => loc);
   const max = maxArmorPoints(record);
-  const cell = armorCell(record.armor.bar, record.armor.rating);
+  const cell = armorCell(record.armor.bar, record.armor.rating, record.motive);
   const weight = armorTons(record);
   const slots = armorSlots(record);
   return (
@@ -359,7 +359,7 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
                     options={[...places, ...strays].map((code) => ({ value: code, label: svLocationName(code, record) }))}
                     onChange={(v) => { onEdit((d) => void (d.mounts.find((x) => x.id === m.id)!.location = v)); }}
                   />
-                  <NumberField id={`${mountDomId(m.id)}-qty`} label={`How many ${m.name || "items"}`} value={m.qty ?? 1} min={1} onValid={(v) => { onEdit((d) => { const at = d.mounts.find((x) => x.id === m.id); if (at) { if (v === null || v === 1) delete at.qty; else at.qty = Math.floor(v); } }, `qty-${m.id}`); }} />
+                  <NumberField id={`${mountDomId(m.id)}-qty`} label={`How many ${m.name || "items"}`} value={m.qty ?? 1} min={countsHalves(m.equipmentId) ? 0.5 : 1} onValid={(v) => { onEdit((d) => { const at = d.mounts.find((x) => x.id === m.id); if (at) { if (v === null || v === 1) delete at.qty; else at.qty = mountQty(at.equipmentId, v); } }, `qty-${m.id}`); }} />
                   {choices.length > 0 && (
                     <SelectField
                       id={`${mountDomId(m.id)}-munition`}

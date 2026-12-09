@@ -86,8 +86,8 @@ export const AMMUNITION: EquipmentGroup[] = [
       { id: "ammo-streak-srm-6-is", name: "Streak SRM 6 Ammo", aliases: ["Streak-6 Ammo"], shotsPerTon: 15, availability: [{ from: 3058 }], prototypeYear: 3055, units: ["mech", "industrialmech", "vehicle"] },
       // Anti-missile and Narc ammunition (Inner Sphere); the Narc rows use the launcher lines of the p. 291-292 table, which match the p. 296 ammunition lines
       { id: "ammo-ams-is", name: "Anti-Missile System Ammo", aliases: ["AMS Ammo"], shotsPerTon: 12, availability: [{ from: 2617, to: 2796 }, { from: 3040 }], prototypeYear: 2613, units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-narc-missile-beacon-is", name: "Narc Missile Beacon Ammo", aliases: ["Narc Ammo"], shotsPerTon: 6, availability: [{ from: 2587, to: 2795 }, { from: 3035 }], prototypeYear: 2580, units: ["mech", "industrialmech", "vehicle"] },
-      { id: "ammo-improved-narc-launcher-is", name: "Improved Narc Launcher Ammo", aliases: ["iNarc Ammo"], shotsPerTon: 4, availability: [{ from: 3062 }], prototypeYear: 3054, units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-narc-missile-beacon-is", name: "Narc Missile Beacon Ammo", aliases: ["Narc Ammo", "Narc Pods"], shotsPerTon: 6, availability: [{ from: 2587, to: 2795 }, { from: 3035 }], prototypeYear: 2580, units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-improved-narc-launcher-is", name: "Improved Narc Launcher Ammo", aliases: ["iNarc Ammo", "iNarc Pods"], shotsPerTon: 4, availability: [{ from: 3062 }], prototypeYear: 3054, units: ["mech", "industrialmech", "vehicle"] },
       // Special munitions (Inner Sphere)
       { id: "ammo-artemis-capable-is", feeds: ["lrm", "srm", "mml"], name: "Artemis-Capable Missile Ammo", availability: [{ from: 2598, to: 2855 }, { from: 3035 }], units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-narc-capable-is", feeds: ["lrm", "srm", "mml"], name: "Narc-Capable Missile Ammo", availability: [{ from: 2597, to: 2795 }, { from: 3035 }], units: ["mech", "industrialmech", "vehicle"] },
@@ -173,7 +173,7 @@ export const AMMUNITION: EquipmentGroup[] = [
       { id: "ammo-srm-6-clan", name: "SRM 6 Ammo", shotsPerTon: 15, availability: [{ from: 2824 }], prototypeYear: 2820, units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-streak-srm-2-clan", name: "Streak SRM 2 Ammo", aliases: ["Streak-2 Ammo"], shotsPerTon: 50, availability: [{ from: 2822 }], prototypeYear: 2819, units: ["mech", "industrialmech", "vehicle"] },
       // Anti-missile and Narc ammunition (Clan); the Narc rows use the launcher lines of the p. 291-292 table, which match the p. 296 ammunition lines
-      { id: "ammo-narc-missile-beacon-clan", name: "Narc Missile Beacon Ammo", aliases: ["Narc Ammo"], shotsPerTon: 6, availability: [{ from: 2828 }], prototypeYear: 2820, units: ["mech", "industrialmech", "vehicle"] },
+      { id: "ammo-narc-missile-beacon-clan", name: "Narc Missile Beacon Ammo", aliases: ["Narc Ammo", "Narc Pods"], shotsPerTon: 6, availability: [{ from: 2828 }], prototypeYear: 2820, units: ["mech", "industrialmech", "vehicle"] },
       // Special munitions (Clan)
       { id: "ammo-artemis-capable-clan", feeds: ["lrm", "srm", "mml"], name: "Artemis-Capable Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
       { id: "ammo-narc-capable-clan", feeds: ["lrm", "srm", "mml"], name: "Narc-Capable Missile Ammo", availability: [{ from: 2824 }], units: ["mech", "industrialmech", "vehicle"] },
@@ -518,6 +518,9 @@ export const AMMUNITION: EquipmentGroup[] = [
     defaults: { kind: "ammunition", techBase: "clan", cite: { book: TO, page: 227 }, playCite: { book: TO, page: 226 }, checked: "page", tons: 1, slots: 1, rulesLevel: "advanced", units: ["mech", "industrialmech", "vehicle"] },
     items: [
       { id: "ammo-anti-radiation-srm-clan", feeds: ["srm", "mml"], name: "Anti-Radiation SRM Ammo", availability: [{ from: 3057 }], rulesLevel: "experimental" },
+      // Artemis V-capable rounds (rules p. 95: standard LRM and SRM launchers, and their torpedo forms): Clan, F/X-X-F, prototype 3061 and no production year printed, weight
+      // and shots x1, price x5. Also on Maximum Tech's Level Three list (p. 75), which the Master Rules, Revised offers it from.
+      { id: "ammo-artemis-v-capable-clan", feeds: ["lrm", "srm"], name: "Artemis V-Capable Missile Ammo", aliases: ["Artemis V Capable Ammo"], availability: [{ from: 3061 }], rulesLevel: "experimental", playCite: { book: TO, page: 95 } },
       { id: "ammo-anti-radiation-lrm-clan", feeds: ["lrm", "mml"], name: "Anti-Radiation LRM Ammo", availability: [{ from: 3057 }], rulesLevel: "experimental" },
       { id: "ammo-follow-the-leader-lrm-clan", feeds: ["lrm", "mml"], shotsFactor: 0.5, name: "Follow-the-Leader LRM Ammo", availability: [{ from: 2755 }], rulesLevel: "experimental" },
       { id: "ammo-heat-seeking-srm-clan", feeds: ["srm", "mml"], shotsFactor: 0.5, name: "Heat-Seeking SRM Ammo", availability: [{ from: 2370 }] },
@@ -666,6 +669,82 @@ export const AMMUNITION: EquipmentGroup[] = [
     items: [
       { id: "ammo-long-tom-artillery-is", name: "Long Tom Artillery Ammo", techBase: "inner-sphere" },
       { id: "ammo-long-tom-artillery-clan", name: "Long Tom Artillery Ammo", techBase: "clan" },
+    ],
+  },
+  // Capital, sub-capital and screen ammunition (read against the page images). A bin's tons are what the unit carries; `tonsPerShot` is what one shot weighs: the Ammo
+  // column of TO:AUE pp. 220 and 222 ("5/2" is five shots to two tons) and the "t/Msl" column of TechManual p. 342. Dates and level are the weapon's. The reload prices are
+  // CAPITAL_AMMO_PRICE (data/cost.ts) and the Battle Values the ammunition figures of the weapons' lines (data/bv.ts). The units are the weapon's (`withAmmoUnits`), but for
+  // the AR10 rounds, which have no weapon of their own name: the AR10 fires the three standard missiles only (p. 342).
+  {
+    defaults: { kind: "ammunition", checked: "page", tons: 1, slots: 1, cite: { book: TO, page: 221 }, playCite: { book: TO, page: 220 } },
+    items: [
+      { id: "ammo-nac-10-is", name: "NAC/10 Ammo", techBase: "inner-sphere", tonsPerShot: 0.2, availability: [{ from: 2195 }], rulesLevel: "advanced" },
+      { id: "ammo-nac-20-is", name: "NAC/20 Ammo", techBase: "inner-sphere", tonsPerShot: 0.4, availability: [{ from: 2197 }], rulesLevel: "advanced" },
+      { id: "ammo-nac-25-is", name: "NAC/25 Ammo", techBase: "inner-sphere", tonsPerShot: 0.6, availability: [{ from: 2200 }], rulesLevel: "advanced" },
+      { id: "ammo-nac-30-is", name: "NAC/30 Ammo", techBase: "inner-sphere", tonsPerShot: 0.8, availability: [{ from: 2200 }], rulesLevel: "advanced" },
+      { id: "ammo-nac-35-is", name: "NAC/35 Ammo", techBase: "inner-sphere", tonsPerShot: 1, availability: [{ from: 2201 }], rulesLevel: "advanced" },
+      { id: "ammo-nac-40-is", name: "NAC/40 Ammo", techBase: "inner-sphere", tonsPerShot: 1.2, availability: [{ from: 2202 }], rulesLevel: "advanced" },
+      { id: "ammo-light-n-gauss-is", name: "Light N-Gauss Ammo", techBase: "inner-sphere", tonsPerShot: 0.2, availability: [{ from: 2448 }], prototypeYear: 2440, rulesLevel: "advanced" },
+      { id: "ammo-medium-n-gauss-is", name: "Medium N-Gauss Ammo", techBase: "inner-sphere", tonsPerShot: 0.4, availability: [{ from: 2448 }], prototypeYear: 2440, rulesLevel: "advanced" },
+      { id: "ammo-heavy-n-gauss-is", name: "Heavy N-Gauss Ammo", techBase: "inner-sphere", tonsPerShot: 0.5, availability: [{ from: 2449 }], prototypeYear: 2440, rulesLevel: "advanced" },
+      { id: "ammo-nac-10-clan", name: "NAC/10 Ammo", techBase: "clan", tonsPerShot: 0.2, availability: [{ from: 2195 }], rulesLevel: "advanced" },
+      { id: "ammo-nac-20-clan", name: "NAC/20 Ammo", techBase: "clan", tonsPerShot: 0.4, availability: [{ from: 2197 }], rulesLevel: "advanced" },
+      { id: "ammo-nac-25-clan", name: "NAC/25 Ammo", techBase: "clan", tonsPerShot: 0.6, availability: [{ from: 2200 }], rulesLevel: "advanced" },
+      { id: "ammo-nac-30-clan", name: "NAC/30 Ammo", techBase: "clan", tonsPerShot: 0.8, availability: [{ from: 2200 }], rulesLevel: "advanced" },
+      { id: "ammo-nac-35-clan", name: "NAC/35 Ammo", techBase: "clan", tonsPerShot: 1, availability: [{ from: 2201 }], rulesLevel: "advanced" },
+      { id: "ammo-nac-40-clan", name: "NAC/40 Ammo", techBase: "clan", tonsPerShot: 1.2, availability: [{ from: 2202 }], rulesLevel: "advanced" },
+      { id: "ammo-light-n-gauss-clan", name: "Light N-Gauss Ammo", techBase: "clan", tonsPerShot: 0.2, availability: [{ from: 2448 }], rulesLevel: "advanced" },
+      { id: "ammo-medium-n-gauss-clan", name: "Medium N-Gauss Ammo", techBase: "clan", tonsPerShot: 0.4, availability: [{ from: 2448 }], rulesLevel: "advanced" },
+      { id: "ammo-heavy-n-gauss-clan", name: "Heavy N-Gauss Ammo", techBase: "clan", tonsPerShot: 0.5, availability: [{ from: 2449 }], rulesLevel: "advanced" },
+      { id: "ammo-light-mass-driver-is", name: "Light Mass Driver Ammo", techBase: "inner-sphere", tonsPerShot: 30, availability: [{ from: 2715 }], rulesLevel: "experimental" },
+      { id: "ammo-medium-mass-driver-is", name: "Medium Mass Driver Ammo", techBase: "inner-sphere", tonsPerShot: 60, availability: [{ from: 2715 }], rulesLevel: "experimental" },
+      { id: "ammo-heavy-mass-driver-is", name: "Heavy Mass Driver Ammo", techBase: "inner-sphere", tonsPerShot: 90, availability: [{ from: 2715 }], rulesLevel: "experimental" },
+    ],
+  },
+  {
+    defaults: { kind: "ammunition", checked: "page", tons: 1, slots: 1, cite: { book: TO, page: 223 }, playCite: { book: TO, page: 222 } },
+    items: [
+      { id: "ammo-light-scc-is", name: "Light SCC Ammo", techBase: "inner-sphere", tonsPerShot: 0.5, availability: [{ from: 3073 }], prototypeYear: 3070, rulesLevel: "advanced" },
+      { id: "ammo-medium-scc-is", name: "Medium SCC Ammo", techBase: "inner-sphere", tonsPerShot: 1, availability: [{ from: 3073 }], prototypeYear: 3070, rulesLevel: "advanced" },
+      { id: "ammo-heavy-scc-is", name: "Heavy SCC Ammo", techBase: "inner-sphere", tonsPerShot: 2, availability: [{ from: 3073 }], prototypeYear: 3070, rulesLevel: "advanced" },
+      { id: "ammo-piranha-is", name: "Piranha Ammo", techBase: "inner-sphere", tonsPerShot: 10, availability: [{ from: 3072 }], prototypeYear: 3066, rulesLevel: "advanced" },
+      { id: "ammo-stingray-is", name: "Stingray Ammo", techBase: "inner-sphere", tonsPerShot: 12, availability: [{ from: 3072 }], prototypeYear: 3066, rulesLevel: "advanced" },
+      { id: "ammo-swordfish-is", name: "Swordfish Ammo", techBase: "inner-sphere", tonsPerShot: 15, availability: [{ from: 3072 }], prototypeYear: 3066, rulesLevel: "advanced" },
+      { id: "ammo-manta-ray-is", name: "Manta Ray Ammo", techBase: "inner-sphere", tonsPerShot: 18, availability: [{ from: 3072 }], prototypeYear: 3066, rulesLevel: "advanced" },
+      { id: "ammo-light-scc-clan", name: "Light SCC Ammo", techBase: "clan", tonsPerShot: 0.5, availability: [{ from: 3091 }], rulesLevel: "advanced" },
+      { id: "ammo-medium-scc-clan", name: "Medium SCC Ammo", techBase: "clan", tonsPerShot: 1, availability: [{ from: 3091 }], rulesLevel: "advanced" },
+      { id: "ammo-heavy-scc-clan", name: "Heavy SCC Ammo", techBase: "clan", tonsPerShot: 2, availability: [{ from: 3091 }], rulesLevel: "advanced" },
+      { id: "ammo-piranha-clan", name: "Piranha Ammo", techBase: "clan", tonsPerShot: 10, availability: [{ from: 3073 }], rulesLevel: "advanced" },
+      { id: "ammo-stingray-clan", name: "Stingray Ammo", techBase: "clan", tonsPerShot: 12, availability: [{ from: 3073 }], rulesLevel: "advanced" },
+      { id: "ammo-swordfish-clan", name: "Swordfish Ammo", techBase: "clan", tonsPerShot: 15, availability: [{ from: 3073 }], rulesLevel: "advanced" },
+      { id: "ammo-manta-ray-clan", name: "Manta Ray Ammo", techBase: "clan", tonsPerShot: 18, availability: [{ from: 3073 }], rulesLevel: "advanced" },
+    ],
+  },
+  {
+    defaults: { kind: "ammunition", checked: "page", tons: 1, slots: 1, cite: { book: "TechManual", page: 342 } },
+    items: [
+      { id: "ammo-killer-whale-is", name: "Killer Whale Ammo", techBase: "inner-sphere", tonsPerShot: 50, availability: [{ from: 2305, to: 2855 }, { from: 3051 }], prototypeYear: 2200 },
+      { id: "ammo-white-shark-is", name: "White Shark Ammo", techBase: "inner-sphere", tonsPerShot: 40, availability: [{ from: 2305, to: 2854 }, { from: 3051 }], prototypeYear: 2200 },
+      { id: "ammo-barracuda-is", name: "Barracuda Ammo", techBase: "inner-sphere", tonsPerShot: 30, availability: [{ from: 2305, to: 2855 }, { from: 3051 }], prototypeYear: 2200 },
+      { id: "ammo-kraken-t-is", name: "Kraken-T Ammo", techBase: "inner-sphere", tonsPerShot: 100, availability: [{ from: 3057 }], prototypeYear: 3053 },
+      { id: "ammo-killer-whale-t-is", name: "Killer Whale-T Ammo", techBase: "inner-sphere", tonsPerShot: 50, availability: [{ from: 3056 }], prototypeYear: 3053 },
+      { id: "ammo-white-shark-t-is", name: "White Shark-T Ammo", techBase: "inner-sphere", tonsPerShot: 40, availability: [{ from: 3056 }], prototypeYear: 3053 },
+      { id: "ammo-barracuda-t-is", name: "Barracuda-T Ammo", techBase: "inner-sphere", tonsPerShot: 30, availability: [{ from: 3056 }], prototypeYear: 3053 },
+      { id: "ammo-screen-launcher-is", name: "Screen Launcher Ammo", aliases: ["Screen Ammo"], techBase: "inner-sphere", tonsPerShot: 10, availability: [{ from: 3055 }], prototypeYear: 3053 },
+      { id: "ammo-ar-10-killer-whale-is", name: "AR10 Killer Whale Ammo", techBase: "inner-sphere", tonsPerShot: 50, availability: [{ from: 2550, to: 2850 }, { from: 3051 }], prototypeYear: 2540, units: ["dropship"] },
+      { id: "ammo-ar-10-white-shark-is", name: "AR10 White Shark Ammo", techBase: "inner-sphere", tonsPerShot: 40, availability: [{ from: 2550, to: 2850 }, { from: 3051 }], prototypeYear: 2540, units: ["dropship"] },
+      { id: "ammo-ar-10-barracuda-is", name: "AR10 Barracuda Ammo", techBase: "inner-sphere", tonsPerShot: 30, availability: [{ from: 2550, to: 2850 }, { from: 3051 }], prototypeYear: 2540, units: ["dropship"] },
+    ],
+  },
+  {
+    defaults: { kind: "ammunition", checked: "page", tons: 1, slots: 1, cite: { book: "TechManual", page: 343 } },
+    items: [
+      { id: "ammo-killer-whale-clan", name: "Killer Whale Ammo", techBase: "clan", tonsPerShot: 50, availability: [{ from: 2305 }], yearsInferred: true },
+      { id: "ammo-white-shark-clan", name: "White Shark Ammo", techBase: "clan", tonsPerShot: 40, availability: [{ from: 2305 }], yearsInferred: true },
+      { id: "ammo-barracuda-clan", name: "Barracuda Ammo", techBase: "clan", tonsPerShot: 30, availability: [{ from: 2305 }], yearsInferred: true },
+      { id: "ammo-ar-10-killer-whale-clan", name: "AR10 Killer Whale Ammo", techBase: "clan", tonsPerShot: 50, availability: [{ from: 2550 }], yearsInferred: true, units: ["dropship"] },
+      { id: "ammo-ar-10-white-shark-clan", name: "AR10 White Shark Ammo", techBase: "clan", tonsPerShot: 40, availability: [{ from: 2550 }], yearsInferred: true, units: ["dropship"] },
+      { id: "ammo-ar-10-barracuda-clan", name: "AR10 Barracuda Ammo", techBase: "clan", tonsPerShot: 30, availability: [{ from: 2550 }], yearsInferred: true, units: ["dropship"] },
     ],
   },
 ];

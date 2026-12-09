@@ -5,16 +5,17 @@
 // equal to TechManual's, so the figures are the same. What changes is what is priced: a part or item the book does not list is unpriced and never taken at a TechManual figure, the ammunition carried is
 // bought at the price list's price a ton (the list's weapon prices are "unloaded", and Maximum Tech, Revised prints costs that include the rounds), and there is no OmniVehicle factor, which p. 150
 // does not print.
+import { quirksOffered, reputationFactor } from "../quirks";
 import { ARMOR_COST, ENGINE_COST } from "../../data/cost";
 import { rowOffered, rulesetOf } from "../../data/rulesets";
-import { COST_FORMULA_CITE, VEHICLE_COST } from "../../data/vehicle";
+import { COST_FORMULA_CITE, VEHICLE_CHASSIS_COST, VEHICLE_COST } from "../../data/vehicle";
 import type { BookPage } from "../../data/vehicle";
 import { ammoBinPrice, costRulesOf, perTonCost, priceOf, roundUpCents } from "../cost";
 import type { Catalog } from "../catalog";
 import { partInBook } from "./availability";
-import { amplifierTons, armorTonsByType, extraTurretTons, patchworkActive, sponsonTons, engineRating, freeHeatSinks, isFusion, itemFacts, liftTons, motiveRowOf, rowOf, structureTons, controlTons, turretTons } from "./vehicle";
+import { amplifierTons, armorTonsByType, extraTurretTons, patchworkActive, sponsonTons, engineRating, freeHeatSinks, itemFacts, vehicleEngineOf, liftTons, motiveRowOf, rowOf, structureTons, controlTons, turretTons } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
-import { own } from "../walk";
+import { own, stemOf } from "../walk";
 
 export interface VehicleCostLine {
   label: string;
@@ -57,12 +58,14 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
   // The engines of Maximum Tech, Revised's Combined Engines Table (p. 58) are priced from the one engine cost table.
   const level3 = edition?.rules.levelThree;
   const level3Engine = level3 !== undefined && own(level3.engines, record.engine.type) !== undefined && partInBook("engines", record.engine.type, record);
-  const perRating = own(VEHICLE_COST.engine, record.engine.type) ? VEHICLE_COST.engine[record.engine.type] : level3Engine ? own(ENGINE_COST.rows, record.engine.type)?.perRating : undefined;
+  // The advanced engines of TO:AUE (pp. 119-120) are priced from the one engine cost table too (p. 219).
+  const advanced = vehicleEngineOf(record.engine.type)?.cite !== undefined;
+  const perRating = own(VEHICLE_COST.engine, record.engine.type) ? VEHICLE_COST.engine[record.engine.type] : level3Engine || advanced ? own(ENGINE_COST.rows, record.engine.type)?.perRating : undefined;
   if (edition && !edition.rules.engines.includes(record.engine.type) && !level3Engine) unpriced.push({ name: "the engine", why: `${edition.book.book} does not list it` });
   else if (rating === null || perRating === undefined) unpriced.push({ name: "the engine", why: perRating === undefined ? "the cost table has no such engine" : "its rating is not known" });
   else add("Engine", (perRating * rating * record.tons) / VEHICLE_COST.engineDivisor, `${money(perRating)} x ${String(rating)} x ${String(record.tons)} / ${String(VEHICLE_COST.engineDivisor)}`);
   // Heat sinks: a fusion engine's first ten are free; with any other engine every sink is paid for.
-  const paid = Math.max(0, record.heatSinks.count - (isFusion(record.engine.type) ? freeHeatSinks(record) : 0));
+  const paid = Math.max(0, record.heatSinks.count - freeHeatSinks(record));
   if (paid > 0) add("Heat sinks", VEHICLE_COST.heatSinkEach * paid, `${money(VEHICLE_COST.heatSinkEach)} x ${String(paid)}`);
   // The advanced armor types are priced per ton as the 'Mech table prices them (TO:AUE p. 217, IO:AE p. 215).
   // Patchwork armor is priced by location: each type's tons at that type's price (Maximum Tech p. 75; the weight is worked per location, `armorTonsByType`).
@@ -117,15 +120,26 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
     else if ("perTon" in found.price) add(row.name, perTonCost(found.price.perTon, facts.tons ?? 0), `${money(found.price.perTon)} x ${String(Math.ceil(facts.tons ?? 0))} t`, at);
     else if ("perWeight" in found.price) add(row.name, found.price.perWeight * (facts.tons ?? 0) + (found.price.base ?? 0), `${money(found.price.perWeight)} x ${String(facts.tons ?? 0)} t`, at);
     else if ("perUnitTon" in found.price) add(row.name, found.price.perUnitTon * record.tons, `${money(found.price.perUnitTon)} x ${String(record.tons)}`, at);
-    else if ("perUnitTonSquared" in found.price) add(row.name, found.price.perUnitTonSquared * record.tons * record.tons, `${money(found.price.perUnitTonSquared)} x ${String(record.tons)} x ${String(record.tons)}`, at);
+    else if ("perUnitTonAmountSquared" in found.price) {
+      const n = m.amount ?? row.amount?.min ?? 0;
+      add(row.name, found.price.perUnitTonAmountSquared * record.tons * n * n, `${money(found.price.perUnitTonAmountSquared)} x ${String(record.tons)} x ${String(n)} x ${String(n)}`, at);
+    } else if ("perUnitTonSquared" in found.price) add(row.name, found.price.perUnitTonSquared * record.tons * record.tons, `${money(found.price.perUnitTonSquared)} x ${String(record.tons)} x ${String(record.tons)}`, at);
     else if ("perRating" in found.price) add(row.name, found.price.perRating * (engineRating(record) ?? 0), `${money(found.price.perRating)} x ${String(engineRating(record) ?? 0)}`, at);
     else if ("perAmount" in found.price) add(row.name, found.price.perAmount * (m.amount ?? row.amount?.min ?? 0), `${money(found.price.perAmount)} x ${String(m.amount ?? row.amount?.min ?? 0)}`, at);
     else unpriced.push({ name: row.name, why: "its price depends on the 'Mech's engine" });
   }
   // p. 150 prints no OmniVehicle factor, so under the book a vehicle marked Omni costs as any other (the edition's `omni.costFactor`).
+  // A book with no OmniVehicle rules (the Rules of Warfare) has no Omni factor.
   const omni = edition ? edition.rules.omni?.costFactor === true && (options.omni ?? record.omni !== undefined) : (options.omni ?? record.omni !== undefined);
-  const multiplier = (omni ? VEHICLE_COST.omniFactor : 1) * (1 + record.tons / (motive?.costDivisor ?? 100));
-  const total = roundUpCents(lines.reduce((sum, l) => sum + l.cost, 0) * multiplier);
-  lines.push({ label: "Final cost multiplier", cost: 0, how: `${omni ? "1.25 x " : ""}(1 + ${String(record.tons)} / ${String(motive?.costDivisor ?? 100)})`, cite: edition ? cite : COST_FORMULA_CITE });
+  // A chassis modification that multiplies the final cost (the flotation hull, TO:AUE p. 219), once however many mounts name it.
+  const chassisStems = new Set(record.mounts.map((m) => stemOf(m.equipmentId ?? "")).filter((s) => own(VEHICLE_CHASSIS_COST.factor, s)));
+  const chassis = [...chassisStems].reduce((f, s) => f * (VEHICLE_CHASSIS_COST.factor[s] ?? 1), 1);
+  const multiplier = (omni ? VEHICLE_COST.omniFactor : 1) * (1 + record.tons / (motive?.costDivisor ?? 100)) * chassis;
+  // Good Reputation: 10% more C-bills a level, not on Clan machines (BattleMech Manual p. 84; Campaign Operations p. 226). Known
+  // differences from MegaMek, kept: it charges 25% at level 2 where the book gives 20%, and it prices the quirk on 'Mechs only.
+  const reputation = quirksOffered(record.editionId) ? reputationFactor(record.quirks, record.techBase === "clan") : 1;
+  const total = roundUpCents(lines.reduce((sum, l) => sum + l.cost, 0) * multiplier * reputation);
+  lines.push({ label: "Final cost multiplier", cost: 0, how: `${omni ? "1.25 x " : ""}(1 + ${String(record.tons)} / ${String(motive?.costDivisor ?? 100)})${chassis === 1 ? "" : ` x ${String(chassis)} (${[...chassisStems].join(", ")})`}`, cite: edition ? cite : COST_FORMULA_CITE });
+  if (reputation !== 1) add("Good Reputation", 0, `x ${String(reputation)}`, { book: "Campaign Operations", page: 226 });
   return { total, lines, multiplier, unpriced };
 }

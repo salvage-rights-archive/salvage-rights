@@ -1,21 +1,27 @@
 // The Support Vehicle editor: one saved Support Vehicle, edited in place, with the rules check beside it. Laid out as the 'Mech editor is: the record's history
 // (for Undo and Redo) lives here, everything else is derived from the current record, and each panel gets what it shows and an `onEdit(change)` callback.
-import { useEffect, useMemo, useState } from "react";
-import { Link, useSearchParams } from "react-router";
+import { useEffect, useId, useMemo, useState } from "react";
+import { Link, useLocation, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import type { Finding } from "../../rules/checks";
+import { conversionAlert } from "../../rules/megamek/export-notes";
+import { pruneCustomQuirks } from "../../rules/quirks";
+import { toSvBlk } from "../../rules/support-vehicle/blk";
 import { checkSv } from "../../rules/support-vehicle/checks";
 import { svBv } from "../../rules/support-vehicle/bv";
 import { svCost } from "../../rules/support-vehicle/cost";
 import { svTally } from "../../rules/support-vehicle/sv";
 import type { SupportVehicleRecord } from "../../rules/support-vehicle/sv";
+import { importNotes, notesTitleOf } from "../editor/copyNotes";
 import FindingsPanel from "../editor/FindingsPanel";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
-import { STORAGE_READ_FAILED } from "../storage";
+import { STORAGE_READ_FAILED, downloadText } from "../storage";
 import SvBoundary from "./SvBoundary";
 import SvOfficialPanel, { SvOfficialBadge } from "./SvOfficial";
+import SvQuirks from "./SvQuirks";
+import type { SvOnEdit } from "./edit";
 import { ArmorPanel, ChassisPanel, CrewPanel, EnginePanel, EquipmentPanel, HeatPanel, IdentityPanel, locationFieldId, mountDomId } from "./SvParts";
 import { SV_HOME, svSheetHref } from "./routes";
 import { downloadSv, openSvStorage } from "./storage";
@@ -100,13 +106,30 @@ export function targetFor(where: Finding["where"], record: SupportVehicleRecord)
   if (field === "armor.points") return "field-armor-bar";
   if (field.startsWith("armor.points.")) return locationFieldId(field.slice("armor.points.".length));
   if (field === "mounts") return "sv-equipment";
+  if (field === "quirks") return "field-quirks";
   return undefined;
 }
 
 function Editor({ initial, catalog, storage }: { initial: SupportVehicleRecord; catalog: Catalog; storage: SvStorage }) {
-  const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
+  const { record, dirty, canUndo, canRedo, edit: editRecord, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
+  // After any edit, a custom quirk's definition that nothing names any more goes with it.
+  const edit: SvOnEdit = (change, field) => {
+    editRecord((draft) => {
+      change(draft);
+      const kept = pruneCustomQuirks(draft);
+      if (kept === draft) return;
+      if (kept.customQuirks) draft.customQuirks = kept.customQuirks;
+      else delete draft.customQuirks;
+    }, field);
+  };
   const [weightOpen, setWeightOpen] = useState(false);
   const [selected, setSelected] = useState<string>();
+  const [alert, setAlert] = useState("");
+  // What the page that opened this editor said (an import's notes), shown under the unit.
+  const routedState = useLocation().state;
+  const notes = importNotes(routedState);
+  const notesTitle = notesTitleOf(routedState);
+  const notesId = useId();
 
   const findings = useMemo(() => checkSv(record, catalog), [record, catalog]);
   const tally = useMemo(() => svTally(record, catalog), [record, catalog]);
@@ -152,6 +175,19 @@ function Editor({ initial, catalog, storage }: { initial: SupportVehicleRecord; 
           >
             Export
           </button>
+          {/* The vehicle on screen as a MegaMekLab file. */}
+          <button
+            type="button"
+            className="bt-button bt-button--secondary"
+            onClick={() => {
+              const file = toSvBlk(record, catalog);
+              downloadText(file.fileName, file.text);
+              setStatus("Download for MegaMekLab started.");
+              setAlert(conversionAlert(file.warnings));
+            }}
+          >
+            Download for MegaMekLab (.blk)
+          </button>
           <button type="button" className="bt-weight__toggle" aria-expanded={weightOpen} aria-controls="sv-weight-lines" onClick={() => { setWeightOpen(!weightOpen); }}>
             {weightText}
           </button>
@@ -162,7 +198,7 @@ function Editor({ initial, catalog, storage }: { initial: SupportVehicleRecord; 
         <DraftOffer draft={draft} />
         <div role="status">{justSaved && !dirty ? "Saved." : status}</div>
         <div role="alert" className="bt-problem">
-          {problem}
+          {problem || alert}
         </div>
       </div>
 
@@ -175,6 +211,16 @@ function Editor({ initial, catalog, storage }: { initial: SupportVehicleRecord; 
           </ul>
         )}
         {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+        {notes.length > 0 && (
+          <details className="bt-notes" aria-labelledby={notesId}>
+            <summary id={notesId}>{notesTitle}</summary>
+            <ul>
+              {notes.map((note, index) => (
+                <li key={index}>{note}</li>
+              ))}
+            </ul>
+          </details>
+        )}
       </div>
 
       <div className="bt-editor__side">
@@ -196,6 +242,7 @@ function Editor({ initial, catalog, storage }: { initial: SupportVehicleRecord; 
           <CrewPanel record={record} catalog={catalog} onEdit={edit} />
           <HeatPanel record={record} catalog={catalog} onEdit={edit} />
           <SvOfficialPanel key={record.id} record={record} onEdit={edit} />
+          <SvQuirks record={record} catalog={catalog} onEdit={edit} />
         </div>
         <ArmorPanel
           record={record}

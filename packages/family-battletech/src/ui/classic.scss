@@ -1190,6 +1190,13 @@ a.bt-button {
   &__detail {
     color: var(--sr-ink-muted);
   }
+
+  // Other names, whole line under the facts: what the record sheets and other tools call the item.
+  &__names {
+    flex-basis: 100%;
+    color: var(--sr-ink-muted);
+    font-size: 0.9em;
+  }
 }
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -1241,6 +1248,51 @@ a.bt-button {
 // shell.scss) takes away its header, navigation, footer and page padding.
 // A named page for the record sheet pages (Classic, AeroTech and Gothic), so the margin stays theirs and no other game's print rule
 // changes it.
+// The page of quirk effects that "Quirks in play" adds after a sheet: paper, as the sheet is.
+.bt-quirkpage {
+  margin-top: 1rem;
+  padding: 1.5rem;
+  background: #fff;
+  color: #000;
+  border: 1px solid #000;
+
+  h2,
+  h3,
+  p {
+    color: #000;
+  }
+
+  h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.25rem;
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  p {
+    margin: 0.15rem 0;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin-bottom: 0.6rem;
+    break-inside: avoid;
+  }
+
+  &__source {
+    font-size: 0.8rem;
+    font-style: italic;
+  }
+}
+
 @page bt-sheet {
   margin: 0.35in;
 }
@@ -1253,6 +1305,13 @@ a.bt-button {
   .bt-sheetpage__bar,
   .bt-sheet-text {
     display: none;
+  }
+
+  .bt-quirkpage {
+    break-before: page;
+    border: 0;
+    margin: 0;
+    padding: 0;
   }
 
   .bt-sheet {
@@ -1444,5 +1503,75 @@ a.bt-button {
 
   figcaption {
     margin-top: var(--sr-space-1);
+  }
+}
+
+// Design quirks: chosen ones with their Remove button beside them, the lists to choose from, and one row a weapon.
+.bt-quirks__chosen,
+.bt-quirks__weapons {
+  margin: var(--sr-space-2) 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: var(--sr-space-2) 0;
+    border-top: var(--sr-border) solid var(--sr-line);
+  }
+
+  select {
+    min-height: 44px;
+    max-width: 100%;
+    display: block;
+  }
+}
+
+.bt-quirks__chosen li,
+.bt-quirks__carried {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sr-space-2);
+}
+
+// A weapon's quirks are rows one under another: their buttons must not touch.
+.bt-quirks__weapons li > .bt-quirks__carried + .bt-quirks__carried {
+  margin-top: var(--sr-space-2);
+}
+
+.bt-quirks__search,
+.bt-quirks__detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sr-space-1);
+
+  input {
+    min-height: 44px;
+  }
+}
+
+.bt-quirks__list {
+  margin: var(--sr-space-2) 0 0;
+  max-height: 20rem;
+  overflow-y: auto;
+  border: var(--sr-border) solid var(--sr-field-line);
+  border-radius: var(--sr-radius);
+
+  .bt-check input {
+    flex: none;
+  }
+}
+
+.bt-quirks__create {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sr-space-1);
+  margin: var(--sr-space-2) 0 0;
+  border: var(--sr-border) solid var(--sr-field-line);
+  border-radius: var(--sr-radius);
+
+  input,
+  select,
+  textarea {
+    min-height: 44px;
   }
 }

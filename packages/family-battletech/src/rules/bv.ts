@@ -26,6 +26,7 @@ import {
   LAM_BV,
   LASER_INSULATOR_IDS,
   LAUNCHER_MUNITIONS,
+  MUNITION_BV_MODIFIER,
   MACHINE_GUN_ARRAY_IDS,
   PHYSICAL_BV,
   RADICAL_HEAT_SINK,
@@ -46,6 +47,7 @@ import {
   WEAPON_BV,
 } from "../data/bv";
 import { BV1_LEVEL_THREE } from "../data/bv1";
+import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../data/control-systems";
 import { oneShotId } from "../data/equipment/one-shot";
 import { apocryphalIn } from "../data/rulesets";
 import type { BvGroup, BvOptions } from "../data/bv";
@@ -134,7 +136,8 @@ export interface BvResult {
     /** Battle Value 1 only: the heat adjustment's X and Y and their sum, present when maximum potential heat exceeds the heat sink capacity. */
     heatAdjusted?: { x: number; y: number; rating: number };
   };
-  modifiers: { smallCockpit: boolean; torsoCockpit: boolean; tsm: boolean; industrialTsm: boolean; noFireControl: boolean };
+  /** `controlSystem`: the robotic or drone control system's multiplier on the whole BV (IO:AE p. 190), where the unit carries one. */
+  modifiers: { smallCockpit: boolean; torsoCockpit: boolean; tsm: boolean; industrialTsm: boolean; noFireControl: boolean; controlSystem?: number };
   unvalued: Unvalued[];
   /** Items of the record that an older edition lists and this one dropped, each valued by a derived rule (plan 1998, reading 2). */
   derivedItems?: string[];
@@ -245,6 +248,23 @@ function factoredAmmo(row: EquipmentRow, items: { row: EquipmentRow }[]): Entry 
   if (launchers.length === 0) return "a munition with no launcher on the unit that fires it, so its BV is not known";
   if (new Set(launchers.map((e) => e.ammoBv)).size > 1) return "a munition that fits launchers whose ammunition is worth different amounts, so which it is for is not known";
   return launchers[0] as Entry;
+}
+
+/** The Alternative Munitions Table's modifier for a bin (MUNITION_BV_MODIFIER, TO:AUE p. 198): from the munition row the bin is, or from the munition word a Mordel file tags a standard
+ * bin with ("[Tandem Charge]"). 0 for any other bin, and for a munition the edition's own book prints with no surcharge (the Core Rulebook's, errata v0.2 p. 1). */
+export function munitionModifier(row: Pick<EquipmentRow, "id">, mountName: string, editionId: string): number {
+  const exempt = own(MUNITION_BV_MODIFIER.noSurcharge, editionId) ?? [];
+  const stem = stemOf(row.id);
+  const byRow = own(MUNITION_BV_MODIFIER.rows, stem);
+  if (byRow !== undefined) return exempt.includes(stem) ? 0 : byRow.modifier;
+  const tag = /\[([^\]]+)\]\s*$/.exec(mountName)?.[1]?.toLowerCase().replace(/[^a-z]/g, "");
+  if (tag === undefined) return 0;
+  for (const [key, rule] of Object.entries(MUNITION_BV_MODIFIER.rows)) {
+    // A tag on more than one row (the SRM and LRM kinds) carries the same modifier on each; the mortar's armor-piercing shell is the one tag limited to its ammunition.
+    if (rule.tag !== tag || (rule.launcher !== undefined && !row.id.includes(rule.launcher))) continue;
+    return exempt.includes(key) ? 0 : rule.modifier;
+  }
+  return 0;
 }
 
 /** The ammunition BV of a munition the Battle Value tables give by a rule (Dead-Fire by launcher size, the factored munitions), for the other unit kinds: the entry carrying that figure, a reason
@@ -437,9 +457,10 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
 
   // Explosive ammunition and Gauss weapons: points per critical slot, by where the slot is.
   // A Clan 'Mech with an XXL engine loses points for explosive slots as an Inner Sphere XL does, and so does an Inner Sphere XXL (TO:AUE p. 193).
-  const xxl = chassis.engine.type === "xxl" || chassis.engine.type === "xxl-clan";
+  // A large engine counts as its kind (TO:AUE p. 120: large engines play as their smaller equivalents).
+  const xxl = ["xxl", "xxl-clan", "large-xxl", "large-xxl-clan"].includes(chassis.engine.type);
   const clanMech = !xxl && clanStructure(record); // automatic CASE comes with a Clan internal structure, not a Clan engine (TM p.210); an explicit Clan CASE elsewhere protects only its own location
-  const xlInnerSphere = chassis.engine.type === "xl" || xxl;
+  const xlInnerSphere = chassis.engine.type === "xl" || chassis.engine.type === "large-xl" || xxl;
   const caseAt = (loc: LocationCode | null): number | undefined => {
     const found = items.filter((i) => i.mount.location === loc && own(CASE_ROWS, i.row.id) !== undefined);
     return found.length === 0 ? undefined : Math.max(...found.map((i) => CASE_ROWS[i.row.id] ?? 0));
@@ -681,8 +702,8 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       continue;
     }
     if (entry.options.defensiveAmmo) continue;
-    // BV per ton, taken in proportion for a bin of other than a ton (the book prints the full-ton rule for 'Mechs only).
-    const points = (entry.ammoBv ?? 0) * binTons(tons);
+    // BV per ton, taken in proportion for a bin of other than a ton (the book prints the full-ton rule for 'Mechs only), with the Alternative Munitions Table's extra (TO:AUE p. 198).
+    const points = (entry.ammoBv ?? 0) * binTons(tons) * (1 + munitionModifier(row, mount.name, record.editionId));
     ammoBv.set(entry.id, (ammoBv.get(entry.id) ?? 0) + points);
     if (apo !== undefined) {
       const launcher = catalog.byId(entry.id)?.name ?? entry.id;
@@ -721,7 +742,8 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       derived.push({ name: row.name, points: 0, working: "no significant effect on Battle Value (Maximum Tech, Revised p. 90)", cites: [{ book: BV1_LEVEL_THREE.book, page: BV1_LEVEL_THREE.pages.general }] });
       derivedItems.push(row.name);
       continue;
-    } else if (!entry && !LAM_BV.fuelSlotIds.includes(row.id) && own(CASE_ROWS, row.id) === undefined) unlisted({ mount, row }, "the books print no Battle Value for it");
+    } else if (own(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(row.id)) !== undefined) continue; // no value of its own: it multiplies the total, below
+    else if (!entry && !LAM_BV.fuelSlotIds.includes(row.id) && own(CASE_ROWS, row.id) === undefined) unlisted({ mount, row }, "the books print no Battle Value for it");
   }
 
   // Industrial TSM counts the tonnage 1.15 times (v4.1, Calculate Weapon Battle Rating, step 8); it is not TSM for movement or physical damage.
@@ -743,7 +765,9 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   if (chassis.cockpit === "vrpp") note(undefined, "Virtual Reality Piloting Pod", "whether the torso-mounted cockpit's armor and final factors apply to it is not stated (IO:AE p. 190)");
   const kits = items.reduce((product, i) => product * (own(BV_RULE_ITEMS.finalMultiplier.multipliers, i.row.id) ?? 1), 1);
   // A drone operating system: the final BV is multiplied by 0.95 and no cockpit modifier applies (TO:AUE p. 193).
-  const sum = (defensiveRating + offensiveRating) * (drone ? BV_RULE_ITEMS.drone.finalFactor : (smallCockpit ? BV_METHOD.smallCockpit : 1) * (torsoCockpit ? TORSO_COCKPIT_BV.finalFactor : 1) * (interfaceCockpit ? INTERFACE_COCKPIT_BV.finalFactor : 1)) * kits;
+  // A robotic or drone control system multiplies the whole BV (IO:AE p. 190); one drives a unit, so the lowest of those it carries.
+  const controlSystem = items.reduce((least, i) => Math.min(least, own(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(i.row.id)) ?? 1), 1);
+  const sum = (defensiveRating + offensiveRating) * (drone ? BV_RULE_ITEMS.drone.finalFactor : (smallCockpit ? BV_METHOD.smallCockpit : 1) * (torsoCockpit ? TORSO_COCKPIT_BV.finalFactor : 1) * (interfaceCockpit ? INTERFACE_COCKPIT_BV.finalFactor : 1)) * kits * controlSystem;
   const baseBv = roundHalfUp(sum);
   // Pilot interfaces take steps off the skills for the lookup (once per unit), never below 0.
   const steps = [SKILL_MODIFIERS.cockpits[chassis.cockpit], ...[...new Set(items.map((i) => i.row.id))].map((id) => SKILL_MODIFIERS.items[id])].filter((x) => x !== undefined);
@@ -781,7 +805,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       speedFactor: speed,
       rating: tidy(offensiveRating),
     },
-    modifiers: { smallCockpit, torsoCockpit, tsm, industrialTsm, noFireControl },
+    modifiers: { smallCockpit, torsoCockpit, tsm, industrialTsm, noFireControl, ...(controlSystem === 1 ? {} : { controlSystem }) },
     unvalued,
     ...(derivedItems.length === 0 ? {} : { derivedItems, derived }),
     zeroByRule,

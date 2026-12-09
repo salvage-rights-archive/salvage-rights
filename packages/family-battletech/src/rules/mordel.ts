@@ -13,7 +13,7 @@ import type { Item } from "./walk";
 import { levelAtLeast, lowestLevelFor } from "./levels";
 import { canonSheetActuators } from "./canon-actuators";
 import type { MtfActuators } from "./mtf";
-import { ARM_FULL, armorSpread, armsOf, configurationOf, layout, locationName, mountParts, partMountBase, slotsTaken, splitOf } from "./mech";
+import { ARM_FULL, armorSpread, armsOf, configurationOf, layout, locationName, mountParts, partMountBase, slotsTaken, splitOf, spreadOf } from "./mech";
 import type { LocationCode, MechRecord, Mount, TechBase } from "./mech";
 import { canon, designKey } from "./official";
 import { defaultFixedMounts, resolveBase, resolveConfiguration, splitRecord } from "./omni";
@@ -79,6 +79,15 @@ const ENGINE_WORDS: Record<string, Words> = {
   primitiveinternalcombustion: { is: "ice" },
   primitivefuelcell: { is: "fuel-cell" },
   primitivefission: { is: "fission" },
+  // The large engines (ratings above 400): MegaMek writes "Large XXL (Clan) Engine".
+  large: { is: "large" },
+  largefusion: { is: "large" },
+  largelight: { is: "large-light" },
+  largelightfusion: { is: "large-light" },
+  largexl: { is: "large-xl", clan: "large-xl-clan" },
+  largexxl: { is: "large-xxl", clan: "large-xxl-clan" },
+  largeice: { is: "large-ice" },
+  largeinternalcombustion: { is: "large-ice" },
 };
 const GYRO_WORDS: Record<string, Words> = {
   standard: { is: "standard" },
@@ -123,16 +132,20 @@ const STRUCTURE_WORDS: Record<string, Words> = {
   industrial: { is: "industrial" },
   primitive: { is: "standard" }, // a primitive 'Mech's structure is the standard kind (IO:AE p.117)
   primitiveindustrial: { is: "industrial" },
+  endosteelprototype: { is: "prototype-endo-steel" }, // MegaMek's name for the Age of War kind (IO:AE p.66)
+  prototypeendosteel: { is: "prototype-endo-steel" },
 };
 const ARMOR_WORDS: Record<string, Words> = {
   standard: { is: "standard" },
   stealth: { is: "stealth" },
+  vehicularstealth: { is: "vehicular-stealth" },
   lightferrofibrous: { is: "light-ferro-fibrous" },
   ferrofibrous: { is: "ferro-fibrous", clan: "ferro-fibrous-clan" },
   heavyferrofibrous: { is: "heavy-ferro-fibrous" },
   hardened: { is: "hardened" },
   ferrolamellor: { is: "ferro-lamellor" },
   laserreflective: { is: "laser-reflective", clan: "laser-reflective-clan" },
+  reflective: { is: "laser-reflective", clan: "laser-reflective-clan" }, // MegaMek's name for it
   reactive: { is: "reactive", clan: "reactive-clan" },
   antipenetrativeablation: { is: "anti-penetrative-ablation" },
   ballisticreinforced: { is: "ballistic-reinforced" },
@@ -143,6 +156,8 @@ const ARMOR_WORDS: Record<string, Words> = {
   primitivecommercial: { is: "commercial" },
   industrial: { is: "industrial" },
   heavyindustrial: { is: "standard" }, // the IndustrialMech chapter's name for standard armor (TechManual p.72)
+  ferrofibrousprototype: { is: "prototype-ferro-fibrous" }, // MegaMek's name for the Age of War kind (IO:AE p.66)
+  prototypeferrofibrous: { is: "prototype-ferro-fibrous" },
 };
 const MYOMER_WORDS: Record<string, Words> = {
   standard: { is: "standard" },
@@ -215,6 +230,46 @@ const FLUID_TAGS: [RegExp, string][] = [
   [/coolant/i, "Coolant Ammo (Flamer/Fluid Gun/Sprayer)"],
   [/paint|obscurant/i, "Paint/Obscurant Ammo (Fluid Gun/Sprayer)"],
 ];
+
+/** Catalog row for a name Mordel gives an item: exactly, else "<weapon> (Ammo <shots>)" as the bin of that weapon with that many shots. A
+ * trailing "[LRM]" or "[SRM]" (a multiple-missile launcher's bin) names the ammunition; any other tag ("[Water]") is dropped. Shared by the
+ * 'Mech and the vehicle importers. `shots` is the bin's shot count where the name is a bin. */
+export function findMordelRow(name: string, tech: TechBase, catalog: Catalog): { row?: EquipmentRow; why?: string; shots?: number } {
+  const direct = catalog.match(name, tech);
+  if (direct) return { row: direct };
+  const bin = /^(.*\S)\s*\(Ammo\s+(\d+)\)(?:\s*\[([^\]]+)\])?$/i.exec(name);
+  if (!bin) {
+    // Mordel files some items under their kind first ("Compartment, Infantry"); the table names them the other way round ("Infantry Compartment").
+    const comma = /^([^,]+),\s*([^,]+)$/.exec(name.trim());
+    const turned = comma ? catalog.match(`${comma[2] ?? ""} ${comma[1] ?? ""}`, tech) : undefined;
+    return turned ? { row: turned } : {};
+  }
+  const shots = Number(bin[2]);
+  // A multiple-missile launcher's tag may carry the munition after a slash ("[SRM / Artemis IV]"): the part before it names the bin.
+  const tag = bin[3]?.split("/")[0]?.trim();
+  const stems = [bin[3] ? `${bin[1]} ${bin[3]}` : undefined, tag && tag !== bin[3] ? `${bin[1]} ${tag}` : undefined, bin[1]].filter((x): x is string => x !== undefined);
+  // A flamer, fluid gun or sprayer bin tagged with its fluid is that fluid's row (every fluid but Water is explosive, so the tag matters to the Battle Value).
+  const fluid = bin[3] && /flamer|fluid gun|sprayer/i.test(bin[1] ?? "") ? FLUID_TAGS.find(([pattern]) => pattern.test(bin[3] ?? ""))?.[1] : undefined;
+  const fluidRow = fluid ? catalog.match(fluid, tech) : undefined;
+  if (fluidRow) return { row: fluidRow, shots };
+  // The tagged stem first: "LB 20-X AC (Ammo 5) [Cluster]" is the cluster bin, not the standard one (the live Barghest BGS-1T, bm 823).
+  for (const stem of stems) {
+    const bins = [catalog.match(`${stem} Ammo`, tech), catalog.match(`${stem} Ammo (Half Ton)`, tech)].filter((r): r is EquipmentRow => r !== undefined);
+    if (bins.length === 0) continue;
+    const only = bins.length === 1 ? bins[0] : undefined;
+    const row = only && only.shots === undefined ? only : bins.find((r) => r.shots === shots);
+    return row ? { row, shots } : { why: `${name} is an ammunition bin of a size this tool does not recognise (${shots} shots), so it is not matched.`, shots };
+  }
+  return { shots };
+}
+
+/** A part word as Mordel spells it ("XL", "Ferro-Fibrous", "Internal Combustion") to our id: the Clan id where the part's `technology`, or the
+ * unit's own base, says Clan. Undefined for a word the table does not know. Shared by the 'Mech and the vehicle importers. */
+export function mordelPartId(kind: "engine" | "armor" | "structure", word: string, clan: boolean): string | undefined {
+  const words = own(kind === "engine" ? ENGINE_WORDS : kind === "structure" ? STRUCTURE_WORDS : ARMOR_WORDS, word.toLowerCase().replace(/[^a-z0-9]/g, ""));
+  if (!words) return undefined;
+  return clan && words.clan !== undefined ? words.clan : words.is;
+}
 
 /** `requested` is the unit type asked for (bm or im), used when the response does not say its own. */
 export function fromMordel(response: unknown, catalog: Catalog, editionId: string, now: string, newId: () => string, requested = "bm", mtf?: MtfActuators): MordelImport {
@@ -381,31 +436,7 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
   const armorType = own(ARMOR.types, chassis.armorType);
   if (armorType) partMounts("armor", armorType.name, armorType.slots, partMountBase(armorType, techBase));
 
-  /** Catalog row for a name: exactly, else "<weapon> (Ammo <shots>)" as the bin of that weapon with that many shots. A trailing
-   * "[LRM]" or "[SRM]" (a multiple-missile launcher's bin) names the ammunition; any other tag ("[Water]") is dropped. */
-  const find = (name: string, tech: TechBase): { row?: EquipmentRow; why?: string } => {
-    const direct = catalog.match(name, tech);
-    if (direct) return { row: direct };
-    const bin = /^(.*\S)\s*\(Ammo\s+(\d+)\)(?:\s*\[([^\]]+)\])?$/i.exec(name);
-    if (!bin) return {};
-    const shots = Number(bin[2]);
-    // A multiple-missile launcher's tag may carry the munition after a slash ("[SRM / Artemis IV]"): the part before it names the bin.
-    const tag = bin[3]?.split("/")[0]?.trim();
-    const stems = [bin[3] ? `${bin[1]} ${bin[3]}` : undefined, tag && tag !== bin[3] ? `${bin[1]} ${tag}` : undefined, bin[1]].filter((x): x is string => x !== undefined);
-    // A flamer, fluid gun or sprayer bin tagged with its fluid is that fluid's row (every fluid but Water is explosive, so the tag matters to the Battle Value).
-    const fluid = bin[3] && /flamer|fluid gun|sprayer/i.test(bin[1] ?? "") ? FLUID_TAGS.find(([pattern]) => pattern.test(bin[3] ?? ""))?.[1] : undefined;
-    const fluidRow = fluid ? catalog.match(fluid, tech) : undefined;
-    if (fluidRow) return { row: fluidRow };
-    // The tagged stem first: "LB 20-X AC (Ammo 5) [Cluster]" is the cluster bin, not the standard one (the live Barghest BGS-1T, bm 823).
-    for (const stem of stems) {
-      const bins = [catalog.match(`${stem} Ammo`, tech), catalog.match(`${stem} Ammo (Half Ton)`, tech)].filter((r): r is EquipmentRow => r !== undefined);
-      if (bins.length === 0) continue;
-      const only = bins.length === 1 ? bins[0] : undefined;
-      const row = only && only.shots === undefined ? only : bins.find((r) => r.shots === shots);
-      return row ? { row } : { why: `${name} is an ammunition bin of a size this tool does not recognise (${shots} shots), so it is not matched.` };
-    }
-    return {};
-  };
+  const find = (name: string, tech: TechBase) => findMordelRow(name, tech, catalog);
 
   // Mordel lists an industrial cockpit's Advanced Fire Control as an item with no location and no slots; here it is the cockpit's variant.
   let advancedFireControl = false;
@@ -414,6 +445,8 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
   const idToMount = new Map<number, string>();
   /** The slots Mordel gave each mount's entry, so a second entry for the same item (a split weapon) can be joined to it. */
   const partSlots = new Map<string, number>();
+  /** The note a split item's parts gave against the table's count, by mount, to take back if a third part makes it whole. */
+  const splitNotes = new Map<string, string>();
   const links: { mountId: string; target: number }[] = [];
   const turretFaced: string[] = [];
   const list = unit["equipment"];
@@ -455,7 +488,28 @@ function convert(response: unknown, catalog: Catalog, editionId: string, now: st
       if (joined.equipmentId === null) joined.slots = before + theirSlots;
       const row = joined.equipmentId === null ? undefined : catalog.byId(joined.equipmentId);
       if (row && typeof row.slots === "number" && row.slots !== before + theirSlots) {
-        note(`${name} is split ${before} and ${theirSlots} slots between the ${locationName(main)} and the ${locationName(other)}, where the equipment table says it takes ${row.slots}.`);
+        const text = `${name} is split ${before} and ${theirSlots} slots between the ${locationName(main)} and the ${locationName(other)}, where the equipment table says it takes ${row.slots}.`;
+        note(text);
+        splitNotes.set(joined.id, text);
+      }
+      return;
+    }
+    // A third run of the same item in a third location (MegaMek lays its largest items, a Thumper artillery piece, over three): a part past the split.
+    const thirdPlace = joined?.split !== undefined && loc !== undefined && loc !== joined.location && loc !== joined.split.location && !(joined.spread ?? []).some((p) => p.location === loc);
+    if (joined && thirdPlace && loc && joinedRow?.perMech === undefined && joined.name === name && theirSlots !== undefined && theirSlots > 0) {
+      const before = partSlots.get(joined.id) ?? 1;
+      joined.spread = [...(joined.spread ?? []), { location: loc, slot: 0, slots: theirSlots }];
+      partSlots.set(joined.id, before + theirSlots);
+      if (joined.equipmentId === null) joined.slots = before + theirSlots;
+      // The two-part note no longer holds; the whole item is weighed against the table again.
+      const said = splitNotes.get(joined.id);
+      if (said !== undefined) notes.splice(notes.indexOf(said), 1);
+      splitNotes.delete(joined.id);
+      const row = joined.equipmentId === null ? undefined : catalog.byId(joined.equipmentId);
+      if (row && typeof row.slots === "number" && row.slots !== before + theirSlots) {
+        const text = `${name} is laid over ${2 + (joined.spread?.length ?? 0)} locations in ${before + theirSlots} slots, where the equipment table says it takes ${row.slots}.`;
+        note(text);
+        splitNotes.set(joined.id, text);
       }
       return;
     }
@@ -782,9 +836,11 @@ function placeMounts(record: MechRecord, catalog: Catalog, note: (text: string) 
       claimed.push({ cells, first, count: part.count });
     }
     const split = splitOf(mount);
-    if (claimed.length === (split && split.slots < taken ? 2 : 1)) {
+    if (claimed.length === mountParts(mount, taken).length) {
       mount.slot = claimed[0]?.first ?? null;
       if (split && claimed[1]) mount.split = { ...split, slot: claimed[1].first };
+      const more = spreadOf(mount);
+      if (more.length > 0) mount.spread = more.map((p, k) => ({ ...p, slot: claimed[k + 2]?.first ?? p.slot }));
       if (pack && mount.slot !== null) shared.push({ location: mount.location, key: pack.key, slot: mount.slot, held: 1, capacity: pack.capacity });
     } else {
       for (const { cells, first, count } of claimed) cells.fill(true, first, first + count);
@@ -852,6 +908,7 @@ export function changedSinceImport(record: MechRecord): Set<string> {
     differ(`patchwork.${loc}`, record.patchwork?.[loc as LocationCode], was.patchwork?.[loc as LocationCode]);
   }
   for (const arm of ["LA", "RA"] as const) differ(`arms.${arm}`, armsOf(record)?.[arm] ?? ARM_FULL, armsOf(was)?.[arm] ?? ARM_FULL);
+  differ("quirks", record.quirks ?? [], was.quirks ?? []);
   const now = new Map(record.mounts.map((m) => [m.id, m]));
   for (const m of was.mounts) {
     const here = now.get(m.id);

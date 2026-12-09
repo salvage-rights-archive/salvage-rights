@@ -1,5 +1,6 @@
 // What the family keeps on the device: the Mordel key, the chosen edition and the saved 'Mechs. One store, three kinds
 // of key. Nothing here logs, and a stored 'Mech that cannot be read is reported, never thrown or dropped.
+import { isCustomQuirk, isCustomQuirks, isUnitQuirks, isWeaponQuirks } from "../rules/quirk-shape";
 import { openStore } from "@salvage-rights/shared";
 import type { Store } from "@salvage-rights/shared";
 import { DEFAULT_EDITION, currentEditionId, offeredEditions } from "../data/editions";
@@ -138,7 +139,8 @@ function isBody(v: Record<string, unknown>): boolean {
     isObject(notes) &&
     Object.values(notes).every((n) => n === undefined || isString(n)) &&
     isArms(v.arms) &&
-    isPatchwork(v.patchwork)
+    isPatchwork(v.patchwork) &&
+    isUnitQuirks(v.quirks)
   );
 }
 
@@ -247,6 +249,7 @@ export function isOmniChassis(value: unknown): value is OmniChassis {
     (value.imageUrl === undefined || isString(value.imageUrl)) &&
     isPicture(value.picture) &&
     isOfficial(value.official) &&
+    isUnitQuirks(value.quirks) &&
     (value.source === undefined || isSource(value.source))
   );
 }
@@ -254,7 +257,25 @@ export function isOmniChassis(value: unknown): value is OmniChassis {
 /** A record saved under an edition id an earlier version used is read as the edition that id means now. */
 export function migrated<T extends { editionId: string }>(record: T): T {
   const editionId = currentEditionId(record.editionId);
-  return editionId === record.editionId ? record : { ...record, editionId };
+  const read = readableQuirks(record);
+  return editionId === read.editionId ? read : { ...read, editionId };
+}
+
+/** A weapon's quirks that are not a list of codes are left off it: the weapon and the unit are still read. */
+function readableQuirks<T>(unit: T): T {
+  const { customQuirks, mounts, base, configurations } = unit as { customQuirks?: unknown; mounts?: { quirks?: unknown }[]; base?: { mounts?: { quirks?: unknown }[] }; configurations?: { mounts?: { quirks?: unknown }[] }[] };
+  const lists = [mounts, base?.mounts, ...(configurations ?? []).map((c) => c.mounts)];
+  if (isCustomQuirks(customQuirks) && lists.every((list) => (list ?? []).every((m) => isWeaponQuirks(m.quirks)))) return unit;
+  const copy = structuredClone(unit);
+  if (!isCustomQuirks(customQuirks)) {
+    const kept = Array.isArray(customQuirks) ? customQuirks.filter(isCustomQuirk) : [];
+    const target = copy as { customQuirks?: unknown };
+    if (kept.length > 0) target.customQuirks = kept;
+    else delete target.customQuirks;
+  }
+  const into = copy as typeof unit & { mounts?: { quirks?: unknown }[]; base?: { mounts?: { quirks?: unknown }[] }; configurations?: { mounts?: { quirks?: unknown }[] }[] };
+  for (const list of [into.mounts, into.base?.mounts, ...(into.configurations ?? []).map((c) => c.mounts)]) for (const m of list ?? []) if (!isWeaponQuirks(m.quirks)) delete m.quirks;
+  return copy;
 }
 
 export function toOmniFile(chassis: OmniChassis): OmniFile {
@@ -337,7 +358,12 @@ export function downloadLibrary(entries: readonly SavedEntry[]): void {
 
 /** Hands any value to the browser as a JSON file. */
 export function downloadJson(filename: string, value: unknown): void {
-  const url = URL.createObjectURL(new Blob([JSON.stringify(value, null, 2)], { type: "application/json" }));
+  downloadText(filename, JSON.stringify(value, null, 2), "application/json");
+}
+
+/** Starts the download of a text file (a MegaMekLab .mtf or .blk, a JSON file). */
+export function downloadText(filename: string, text: string, type = "text/plain"): void {
+  const url = URL.createObjectURL(new Blob([text], { type }));
   const link = document.createElement("a");
   link.href = url;
   link.download = filename;

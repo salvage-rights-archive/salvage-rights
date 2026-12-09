@@ -41,6 +41,25 @@ export interface MotiveRow {
 
 const bands = (factors: number[], step: number): [number, number][] => factors.map((factor, i) => [(i + 1) * step, factor]);
 
+/** Super-heavy combat vehicles (TO:AUE p. 190, Super-Heavy Combat Vehicle Table; Advanced): a motive type may be built heavier than its TechManual limit, up to `maxTons`,
+ * with the suspension factor the table prints for that weight ("or fraction thereof" for the bands). The structure weighs a fifth of the vehicle (a tenth for a naval
+ * one), up to the half ton; each location still has a tenth of the tons in structure, up. Every one but a VTOL has six facings (front, front-left, front-right,
+ * rear-left, rear-right, rear) and its turrets. Hydrofoils may not be super-heavy. */
+export const SUPER_HEAVY = {
+  cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 190 },
+  level: "advanced" as RulesLevel,
+  structureShare: 0.2,
+  motives: {
+    hover: { maxTons: 100, suspension: (t: number) => 235 + 45 * Math.ceil((t - 50) / 25) },
+    naval: { maxTons: 555, suspension: (t: number) => Math.ceil(t / 10 / 5) * 5 },
+    submarine: { maxTons: 555, suspension: (t: number) => Math.ceil(t / 10 / 5) * 5 },
+    tracked: { maxTons: 200, suspension: () => 0 },
+    wheeled: { maxTons: 160, suspension: () => 40 },
+    vtol: { maxTons: 60, suspension: (t: number) => 140 + 45 * Math.ceil((t - 30) / 20) },
+    wige: { maxTons: 160, suspension: (t: number) => 140 + 35 * Math.ceil((t - 80) / 30) },
+  } as Partial<Record<MotiveId, { maxTons: number; suspension: (tons: number) => number }>>,
+};
+
 export const MOTIVES: MotiveRow[] = [
   { id: "tracked", label: "Tracked", maxTons: 100, sheet: "ground", suspension: [[100, 0]], costDivisor: 100, bvModifier: 0.9, level: "standard" },
   { id: "wheeled", label: "Wheeled", maxTons: 80, sheet: "ground", suspension: [[80, 20]], costDivisor: 200, bvModifier: 0.8, level: "standard" },
@@ -80,19 +99,67 @@ export const VEHICLE_RULES = {
   turret: { share: 0.1, cite: { book: TM, page: 107 } },
   /** An ICE engine's power amplifiers weigh a tenth of the energy weapons' weight, up to the half ton, and take no slot (p. 107). */
   amplifiers: { share: 0.1, cite: { book: TM, page: 107 } },
+  /** Weapons that need neither heat sinks nor power amplifiers on a vehicle, though they fire as energy weapons: the vehicle flamer (p. 218) and the chemical lasers, which a unit
+   * not on the heat scale treats as ballistic (TO:AUE p. 131). Item stems. */
+  sinkFree: {
+    stems: ["vehicle-flamer", "chemical-laser-small", "chemical-laser-medium", "chemical-laser-large"] as readonly string[],
+    cites: { "vehicle-flamer": { book: TM, page: 218 }, "chemical-laser": { book: TO, page: 131 } },
+  },
   /** Ammunition: a bin is at least a ton, a half ton for machine guns, nail and rivet guns (p. 107). */
   ammo: { minTons: 1, smallMinTons: 0.5, cite: { book: TM, page: 107 } },
 } as const;
 
-/** The engines a Combat Vehicle may use (p. 101): ICE and fusion. A key is an `ENGINE_TYPES` id (data/chassis.ts). `slots` is the slots lost (a negative number is slots gained). */
-export const VEHICLE_ENGINES: { id: string; slots: number; shielded: boolean; techBase: "inner-sphere" | "clan" | "both" }[] = [
-  { id: "ice", slots: 0, shielded: false, techBase: "both" },
-  { id: "standard", slots: 0, shielded: true, techBase: "both" },
-  { id: "xl", slots: 2, shielded: true, techBase: "inner-sphere" },
-  { id: "xl-clan", slots: 1, shielded: true, techBase: "clan" },
-  { id: "light", slots: 1, shielded: true, techBase: "inner-sphere" },
-  { id: "compact", slots: -1, shielded: true, techBase: "inner-sphere" },
+/** A Combat Vehicle's engine row. `slots` is the slots lost (a negative number is slots gained); `shielded`: the weight takes half again for shielding; `freeSinks`: the weight-free heat sinks;
+ * `amplifiers`: energy weapons need power amplifiers; `large`: rated above 400, up to `LARGE_VEHICLE_ENGINE.maxRating`; `cite`: where the row is printed, if not TechManual p. 101. */
+export interface VehicleEngineRow {
+  id: string;
+  slots: number;
+  shielded: boolean;
+  freeSinks: number;
+  amplifiers: boolean;
+  techBase: "inner-sphere" | "clan" | "both";
+  large?: true;
+  cite?: BookPage;
+}
+const tm101 = (id: string, slots: number, techBase: VehicleEngineRow["techBase"], fusion = true): VehicleEngineRow => ({ id, slots, shielded: fusion, freeSinks: fusion ? 10 : 0, amplifiers: !fusion, techBase });
+/** The Advanced Engine Master Table (TO:AUE printed p. 120, read against the page image), vehicle slots and free sinks; shielding and power amplifiers from the text of pp. 118 and 120:
+ * every fusion kind (large and XXL) and the fission engine are shielded (half again) and need no amplifiers; the fuel cell is not shielded and needs them, as an ICE does. */
+const to120 = (id: string, slots: number, freeSinks: number, techBase: VehicleEngineRow["techBase"], kind: "fusion" | "fission" | "unshielded", large = false): VehicleEngineRow => ({
+  id,
+  slots,
+  shielded: kind !== "unshielded",
+  freeSinks,
+  amplifiers: kind === "unshielded",
+  techBase,
+  ...(large ? { large: true as const } : {}),
+  cite: { book: TO, page: 120 },
+});
+/** The engines a Combat Vehicle may use: ICE and fusion (TechManual p. 101), and the advanced engines of TO:AUE (p. 120). A key is an `ENGINE_TYPES` id (data/chassis.ts). */
+export const VEHICLE_ENGINES: VehicleEngineRow[] = [
+  tm101("ice", 0, "both", false),
+  tm101("standard", 0, "both"),
+  tm101("xl", 2, "inner-sphere"),
+  tm101("xl-clan", 1, "clan"),
+  tm101("light", 1, "inner-sphere"),
+  tm101("compact", -1, "inner-sphere"),
+  to120("fission", 0, 5, "inner-sphere", "fission"),
+  to120("fuel-cell", 0, 1, "both", "unshielded"),
+  to120("xxl", 4, 10, "inner-sphere", "fusion"),
+  to120("xxl-clan", 2, 10, "clan", "fusion"),
+  to120("large-ice", 1, 0, "both", "unshielded", true),
+  to120("large", 1, 10, "both", "fusion", true),
+  to120("large-light", 2, 10, "inner-sphere", "fusion", true),
+  to120("large-xl", 3, 10, "inner-sphere", "fusion", true),
+  to120("large-xl-clan", 2, 10, "clan", "fusion", true),
+  to120("large-xxl", 5, 10, "inner-sphere", "fusion", true),
+  to120("large-xxl-clan", 3, 10, "clan", "fusion", true),
 ];
+/** A large engine is rated above 400 and up to 500 (TO:AUE p. 120, the Large Engine Weight Table); MegaMek writes it as its smaller kind with the rating over 400. Each kind's large twin. */
+export const LARGE_VEHICLE_ENGINE = {
+  maxRating: 500,
+  cite: { book: TO, page: 120 },
+  twins: { ice: "large-ice", standard: "large", light: "large-light", xl: "large-xl", "xl-clan": "large-xl-clan", xxl: "large-xxl", "xxl-clan": "large-xxl-clan" } as Record<string, string>,
+} as const;
 export const ENGINE_SLOTS_CITE: BookPage = { book: TM, page: 101 };
 
 /** The armor a Combat Vehicle may wear: the slots lost (the multiplier on 16 points a ton is the armor row's). Keys are `ARMOR.types` ids (data/chassis.ts).
@@ -125,6 +192,7 @@ export const VEHICLE_COST = {
   liftPerTon: 20_000,
   rotorPerTon: 40_000,
   engineDivisor: 75,
+  // The advanced engines are priced from the one engine cost table (data/cost.ts ENGINE_COST: TO:AUE p. 219), with the same formula.
   engine: { standard: 5_000, light: 15_000, xl: 20_000, "xl-clan": 20_000, compact: 10_000, ice: 1_250 } as Record<string, number>,
   heatSinkEach: 2_000,
   armorPerTon: { standard: 10_000, "ferro-fibrous": 20_000, "ferro-fibrous-clan": 20_000, "light-ferro-fibrous": 15_000, "heavy-ferro-fibrous": 25_000 } as Record<string, number>,
@@ -155,6 +223,12 @@ export const OMNI_VEHICLE_FIGURES = {
 export const VEHICLE_BV2_NO_BV = { cite: { book: BV, page: 308 }, stems: ["cargo-standard"] };
 
 /** BV (v4.1 replacement pages, "Calculating Vehicle BV"). */
+/** Combat vehicle chassis modifications that change the whole vehicle (TO:AUE): the flotation hull multiplies its final cost by 1.25 (Construction Data, printed
+ * p. 219, "1.25xTC"); the flotation hull and limited amphibious add 0.1 to the unit type modifier and fully amphibious 0.2 (BV tables, printed p. 193). Keyed by
+ * catalog id stem. */
+export const VEHICLE_CHASSIS_COST = { cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 219 }, factor: { "flotation-hull": 1.25 } as Record<string, number> };
+export const VEHICLE_CHASSIS_BV = { cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 193 }, add: { "flotation-hull": 0.1, "limited-amphibious": 0.1, "fully-amphibious": 0.2 } as Record<string, number> };
+
 export const VEHICLE_BV = {
   cite: { book: BV, page: 302 },
   armorFactor: 2.5,

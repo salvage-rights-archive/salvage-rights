@@ -3,7 +3,10 @@
 // does not understand: an unknown weight class, armor type, manipulator or item is counted as nothing and reported in `unknown`, so the rules
 // check can say so. Weights are kilograms.
 import {
+  APDS_MAGAZINE,
   BA_BOOSTERS,
+  MODULAR_ADAPTOR,
+  manipulatorKg,
   MOTIVE,
   isMotive,
   SHOTS_PER_SLOT,
@@ -32,6 +35,15 @@ export const isMyomerBooster = (row: EquipmentRow | undefined): boolean => row?.
 export const isTubeArtillery = (row: EquipmentRow | undefined): boolean => row?.id.startsWith("ba-tube-artillery") === true;
 /** A missile launcher or Narc, which a detachable weapon pack may not carry (TO:AUE p. 99). */
 export const isMissileWeapon = (row: EquipmentRow | undefined): boolean => row !== undefined && /^ba-(lrm|srm|mrm|advanced-srm|rocket-launcher)-|narc/.test(row.id);
+export const isApMount = (row: EquipmentRow | undefined): boolean => row?.id.startsWith("ba-ap-mount") === true;
+export const isMissionEquipment = (row: EquipmentRow | undefined): boolean => row?.id.startsWith("ba-mission-equipment") === true;
+export const isApds = (row: EquipmentRow | undefined): boolean => row?.id.startsWith("ba-apds") === true;
+/** An infantry weapon carried as an anti-personnel weapon, in a mount or a glove. */
+export const isApWeapon = (mount: Pick<BaMount, "apm">, row: EquipmentRow | undefined): boolean => mount.apm === true && row?.infantry !== undefined;
+/** An anti-personnel mount takes only the infantry weapons of the Standard type (TechManual pp. 170, 262). */
+export const fitsApMount = (row: EquipmentRow): boolean => row.infantry?.mode === "Standard";
+/** An armored glove takes any infantry weapon that is not a melee one and needs a crew of fewer than two (TechManual p. 271). */
+export const fitsArmoredGlove = (row: EquipmentRow): boolean => row.infantry !== undefined && row.infantry.mode !== "Melee" && Number.parseInt(row.infantry.crew, 10) < 2;
 /** The Ground MP a myomer booster gives a suit of the weight class (0 for a class the book does not name). */
 export const myomerBonus = (weightClass: string): number => (Object.hasOwn(BA_BOOSTERS.myomerGroundBonus, weightClass) ? (BA_BOOSTERS.myomerGroundBonus[weightClass] ?? 0) : 0);
 
@@ -54,6 +66,11 @@ export interface MountFigures {
 export function figuresOf(mount: BaMount, catalog: Catalog, editionId: string, weightClass?: string): MountFigures | undefined {
   const row = mount.equipmentId === null ? undefined : catalog.rowFor(mount.equipmentId, editionId);
   if (!row || typeof row.tons !== "number" || typeof row.slots !== "number") return undefined;
+  // An anti-personnel weapon and its ammunition never count toward the suit's weight (TechManual p. 271); the mount is what takes the slot.
+  if (isApWeapon(mount, row)) return { row, itemKg: 0, ammoKg: 0, slots: 0, baseSlots: 0 };
+  if (isMissionEquipment(row)) return { row, itemKg: Math.max(0, mount.size ?? 0), ammoKg: 0, slots: row.slots, baseSlots: row.slots };
+  // The point defense system's extra magazines weigh but take no slot.
+  if (isApds(row)) return { row, itemKg: kgOfTons(row.tons), ammoKg: Math.ceil(shotsOf(mount) / APDS_MAGAZINE.shots) * APDS_MAGAZINE.kg, slots: row.slots, baseSlots: row.slots };
   // A "shot" of ammunition is what the book weighs per shot: for a missile launcher one missile, for the tube artillery one two-round clip (TO:AUE p. 96).
   const shots = carriesShots(row) ? shotsOf(mount) : 0;
   const cls = isMechanicalBooster(row) && weightClass !== undefined ? weightClassOf(weightClass) : undefined;
@@ -128,6 +145,9 @@ export function capabilitiesOf(record: BaRecord, mounts: { row: EquipmentRow }[]
   return { swarm: antiMech && !umu, leg: antiMech, mechanized };
 }
 
+/** The tech base of the suit's armor: its own where a mixed suit wears the other's, which then follows that base's construction rules (TO:AUE p. 189). */
+export const armorBaseOf = (record: Pick<BaRecord, "techBase" | "armor">): BaRecord["techBase"] => record.armor.techBase ?? record.techBase;
+
 /** Works out the whole suit. Never throws. */
 export function build(record: BaRecord, catalog: Catalog): BaBuild {
   const cls = weightClassOf(record.weightClass);
@@ -156,7 +176,8 @@ export function build(record: BaRecord, catalog: Catalog): BaBuild {
   const { la, ra } = manipulatorsOf(record);
   for (const [side, id, row] of [["left", record.manipulators.la, la], ["right", record.manipulators.ra, ra]] as const) {
     if (!row) unknown.push(`manipulator "${id}"`);
-    else add(`${row.label}, ${side} arm`, row.kg);
+    else add(`${row.label}, ${side} arm`, manipulatorKg(row, record.manipulators[side === "left" ? "laSize" : "raSize"]));
+    if (record.manipulators[side === "left" ? "laAdaptor" : "raAdaptor"]) add(`${MODULAR_ADAPTOR.label}, ${side} arm`, MODULAR_ADAPTOR.kg);
   }
 
   const armor = armorTypeOf(record.armor.type);
@@ -164,7 +185,7 @@ export function build(record: BaRecord, catalog: Catalog): BaBuild {
   if (!armor) unknown.push(`armor type "${record.armor.type}"`);
   else {
     // A type the tech base does not build weighs nothing here; the armor check reports it once.
-    const kgPerPoint = armor.kg[record.techBase];
+    const kgPerPoint = armor.kg[armorBaseOf(record)];
     if (kgPerPoint !== undefined) add(`${armor.label} armor, ${String(points)} points`, points * kgPerPoint);
   }
 
@@ -203,12 +224,22 @@ export function build(record: BaRecord, catalog: Catalog): BaBuild {
     const use = slots[mount.location as BaLocation];
     const base = figures.baseSlots;
     const ammo = figures.slots - base;
-    if (use) {
+    // An item broken up among locations takes in each what is placed there.
+    if (mount.spread) {
+      for (const loc of here) {
+        const there = slots[loc];
+        if (there) there.items += Math.max(0, mount.spread[loc] ?? 0);
+      }
+    } else if (use) {
       use.items += base;
       use.ammo += ammo;
     }
     // A mine dispenser counts as an anti-'Mech weapon in its location: its standard weapon-mounting rules apply (TO:AUE p. 136, TM p. 170; book panel).
-    if ((figures.row.kind === "weapon" || figures.row.id.startsWith("ba-mine-dispenser")) && use) weapons[mount.location as BaLocation] = (weapons[mount.location as BaLocation] ?? 0) + 1;
+    if ((figures.row.kind === "weapon" || figures.row.id.startsWith("ba-mine-dispenser")) && !isApWeapon(mount, figures.row) && use) weapons[mount.location as BaLocation] = (weapons[mount.location as BaLocation] ?? 0) + 1;
+  }
+  for (const [loc, adaptor] of [["la", record.manipulators.laAdaptor], ["ra", record.manipulators.raAdaptor]] as const) {
+    const use = slots[loc];
+    if (adaptor && use) use.items += MODULAR_ADAPTOR.slots;
   }
   for (const loc of here) {
     const use = slots[loc];
