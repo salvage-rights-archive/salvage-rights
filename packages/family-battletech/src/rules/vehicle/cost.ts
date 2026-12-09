@@ -9,7 +9,7 @@ import { ARMOR_COST, ENGINE_COST } from "../../data/cost";
 import { rowOffered, rulesetOf } from "../../data/rulesets";
 import { COST_FORMULA_CITE, VEHICLE_COST } from "../../data/vehicle";
 import type { BookPage } from "../../data/vehicle";
-import { ammoBinPrice, perTonCost, priceOf, roundUpCents } from "../cost";
+import { ammoBinPrice, costRulesOf, perTonCost, priceOf, roundUpCents } from "../cost";
 import type { Catalog } from "../catalog";
 import { partInBook } from "./availability";
 import { amplifierTons, armorTonsByType, extraTurretTons, patchworkActive, sponsonTons, engineRating, freeHeatSinks, isFusion, itemFacts, liftTons, motiveRowOf, rowOf, structureTons, controlTons, turretTons } from "./vehicle";
@@ -38,7 +38,10 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
   // Under an edition with its own cost tables the book's page is the cite, and the book's lists decide what is priced (all of it from p. 150, the equipment from p. 151).
   const book = rulesetOf(record.editionId).rules;
   const edition = book?.vehicle === undefined ? undefined : { book, rules: book.vehicle };
-  const cite: BookPage = edition ? { book: edition.book.book, page: edition.book.cost.tables.vehicle } : VEHICLE_COST.cite;
+  // What prices the lines: the edition's own cost tables, or those of the book it borrows them from (the Compendium's are its pp. 128-131, task 6,
+  // until then the 1998 Master Rules'): every figure and cite is that book's, as the 'Mech cost reads its borrowed tables.
+  const pricing = edition === undefined ? undefined : costRulesOf(record.editionId);
+  const cite: BookPage = pricing === undefined ? VEHICLE_COST.cite : { book: pricing.book, page: pricing.cost.tables.vehicle };
   const add = (label: string, cost: number, how: string, at: BookPage = cite) => lines.push({ label, cost, how, cite: at });
   const motive = motiveRowOf(record);
   const structure = structureTons(record);
