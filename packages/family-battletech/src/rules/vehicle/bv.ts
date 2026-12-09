@@ -2,7 +2,7 @@
 // Type Modifiers, Defensive Factors and Speed Factor tables (printed pp. 315-316) and the item values in data/bv.ts, which the 'Mech method
 // shares. Nothing here throws: an item the book prints no BV for is left out of the total and listed in `unvalued`, and `complete` says so.
 import { VEHICULAR_STEALTH } from "../../data/chassis";
-import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, LAUNCHER_MUNITIONS, TARGET_MODIFIER, TARGETING_COMPUTER_IDS } from "../../data/bv";
+import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, LAUNCHER_MUNITIONS, TARGET_MODIFIER, TARGETING_COMPUTER_IDS, UNFIXED, UNLISTED_IS_ZERO } from "../../data/bv";
 import { AIRBORNE_MOTIVES, VEHICLE_BV, VEHICLE_BV2_NO_BV, VEHICLE_CHASSIS_BV, motiveOf } from "../../data/vehicle";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../../data/control-systems";
@@ -138,7 +138,8 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
     const bv = bvWithMunition(chosen, entry?.bv);
     if (entry !== undefined) grenades += grenadeExtraBv(chosen, entry.bv);
     if (bv === undefined) {
-      unvalued.push(row.name);
+      // Equipment from TechManual or TO:AUE in none of the BV tables counts 0 (TO:AUE p. 192), unless a reason of its own says its value is missing.
+      if (own(UNFIXED, row.id) !== undefined || chosen !== undefined || !UNLISTED_IS_ZERO.books.includes(row.cite.book)) unvalued.push(row.name);
       continue;
     }
     if (entry?.options.defensive) defensiveEquipment += bv;
