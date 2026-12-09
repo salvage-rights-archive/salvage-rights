@@ -308,21 +308,22 @@ describe("the shelves", () => {
 describe("under The BattleTech Compendium", () => {
   const C = "compendium-1990";
   const cu = () => listedUnits(rulesetOf(C))!;
-  const borrowed = () => costRulesOf(C)!;
-  const cite = () => `${borrowed().book}, p. ${String(borrowed().cost.units!.page)}`;
+  const priced = () => costRulesOf(C)!;
+  const cite = () => `${priced().book}, p. ${String(priced().cost.units!.page)}`;
 
-  it("opens a platoon under the book, priced by the tables it borrows until its own are built", async () => {
+  it("opens a platoon under the book, priced by its own infantry table (p. 130)", async () => {
     const foot = { ...newListedInfantry(C, cu().platoons.entries[0]!, "inner-sphere", true), id: "ci1", name: { chassis: "Foot", model: "Rifles" } };
     await saveInfantry(foot);
     openInfantry("ci1");
     await byId("field-listed");
-    expect(cite()).not.toContain("Compendium");
+    expect(cite()).toBe("The BattleTech Compendium, p. 130");
     expect(figures("Platoon figures")).toEqual([
       "Foot platoon, rifles",
       "28 troopers (Inner Sphere platoon, p. 44)",
       "Movement 1 Ground (p. 44)",
       "Damage 7 at full strength (p. 144)",
-      `Cost 3,000,000 C-bills (${cite()})`,
+      // The panel already names the edition, so its own book's cite is the page alone.
+      "Cost 3,000,000 C-bills (p. 130)",
     ]);
   });
 
@@ -342,14 +343,14 @@ describe("under The BattleTech Compendium", () => {
     });
   });
 
-  it("opens its one BattleArmor point, with no Battle Value and its price in the borrowed tables", async () => {
+  it("opens its one BattleArmor point, with no Battle Value and its price in the book's own table (p. 130)", async () => {
     const entry = cu().suits.entries[0]!;
     const point = { ...newListedBattleArmor(C, entry, entry.options[0], "inner-sphere"), id: "cb1", name: { chassis: "BattleArmor", model: "Point" } };
     await saveBa(point);
     openBa("cb1");
     await byId("field-listed");
     const lines = figures("Suit figures");
-    expect(lines).toContain(`Cost 3,500,000 C-bills (${cite()})`);
+    expect(lines).toContain("Cost 3,500,000 C-bills (p. 130)");
     expect(lines.some((line) => line?.includes("BV1"))).toBe(false);
     // The troopers scale no figure under a book that prints no Battle Value, so the hint cites no Battle Value page.
     expect(document.getElementById("field-troopers-hint")?.textContent).toBe("Up to 5.");

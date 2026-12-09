@@ -49,7 +49,7 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
   const bases = ruleset.techBases.filter((b) => b !== "mixed");
   if (!units || !pages) return null;
   const clanTroopers = units.platoons.entries[0]?.troopers.clan ?? 0;
-  // The price of the anti-'Mech training: the edition's own price table, or the book it borrows it from (the Compendium's are the 1998 Master Rules').
+  // The price of the anti-'Mech training: the edition's own price table, or that of the book whose tables it borrows (the Third Edition's are the 1998 Master Rules').
   const antiMechTimes = costRulesOf(record.editionId)?.cost.units?.antiMechTimes ?? 0;
   // Hide, do not mark: the types the unit's level offers (Maximum Tech's from Level Three); a type the record already holds is kept as saved.
   const groups = ["foot", "motorized", "jump"].map((motive) => ({

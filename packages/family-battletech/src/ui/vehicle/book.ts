@@ -26,7 +26,7 @@ export function vehicleBookOf(editionId: string): VehicleBook | undefined {
     name: bookName(rules.book),
     typePage: vehicle.checkPages["type"] ?? vehicle.omni?.page ?? rules.constructionPage,
     ...(vehicle.omni === undefined ? {} : { omniPage: vehicle.omni.page, omniCostFactor: vehicle.omni.costFactor }),
-    // The cost table's page: the edition's own, or the book it borrows its cost tables from (the Compendium's are the 1998 Master Rules' until task 6).
+    // The cost table's page: the edition's own, or that of the book whose cost tables it borrows (the Third Edition's are the 1998 Master Rules').
     costPage: costRulesOf(editionId)?.cost.tables.vehicle ?? vehicle.checkPages["type"] ?? rules.constructionPage,
   };
 }
