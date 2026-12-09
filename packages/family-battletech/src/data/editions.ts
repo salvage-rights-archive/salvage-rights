@@ -3,6 +3,7 @@
 import { MECH_TYPES } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 import { COMPENDIUM_1990 as COMPENDIUM_1990_DIFF } from "./compendium-1990";
+import { MANUAL_1987 as MANUAL_1987_DIFF } from "./manual-1987";
 import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
 import { RULES_OF_WARFARE as RULES_OF_WARFARE_DIFF } from "./rules-of-warfare";
@@ -142,6 +143,9 @@ export const LEGACY_EDITIONS: Edition[] = [
   // The BattleTech Compendium (FASA 1640, 1990): the Third Edition's next older neighbour, one book for play and construction (plan
   // compendium-1990).
   deriveEdition(THIRD_EDITION_EDITION, COMPENDIUM_1990_DIFF),
+  // The BattleTech Manual: The Rules of Warfare (FASA 1626, 1987): the Compendium's next older neighbour, one book for play and
+  // construction (plan manual-1987).
+  deriveEdition(deriveEdition(THIRD_EDITION_EDITION, COMPENDIUM_1990_DIFF), MANUAL_1987_DIFF),
 ];
 /** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready, the newest rules first and then
  * down by the publication of their books (the `BOOKS` dates, so the picker's order follows the books and not the order of the list here).
@@ -312,6 +316,8 @@ export const BOOKS: Record<string, BookDates> = {
   "BattleTech (Third Edition)": { printing: "FASA 1604, 1992", printed: "1992-01", approx: true },
   // The Compendium prints its copyright year (1990) and "Corrected Second Printing" (p. 3), with no month.
   "The BattleTech Compendium": { printing: "FASA 1640, Corrected Second Printing", printed: "1990-01", approx: true },
+  // The Manual prints its copyright year (1987) and no month.
+  "The BattleTech Manual: The Rules of Warfare": { printing: "FASA 1626", printed: "1987-01", approx: true },
   // The Compendium's third printing is dated September 1995 on its credits page; CityTech, Second Edition prints only its year, so its date
   // is the library copy's (1994-01) and the Compendium is the newer of the two books.
   "BattleTech Compendium: The Rules of Warfare": { printing: "FASA 1691, third printing September 1995", printed: "1995-09" },
@@ -360,6 +366,7 @@ const PUBLISHERS: Record<string, string> = {
   "BattleTech Master Rules": "FASA",
   "BattleTech (Third Edition)": "FASA",
   "The BattleTech Compendium": "FASA",
+  "The BattleTech Manual: The Rules of Warfare": "FASA",
   AeroTech: "FASA",
   BattleSpace: "FASA",
   "AeroTech 2": "FASA",
