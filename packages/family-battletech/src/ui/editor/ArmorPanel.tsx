@@ -2,11 +2,12 @@
 // structure at a smaller scale. Choosing a location anywhere selects it for the whole page.
 import { useState } from "react";
 import { ARMOR } from "../../data/chassis";
+import { REAR_ARMOR_OWN_MAXIMUM, ruleCite } from "../../data/alternative-rules";
 import { listedLevel, rulesetOf } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
 import { partChoices } from "../../rules/availability";
 import { patchworkOffered } from "../../rules/levels";
-import { allocateArmor, armorPointsForTons, armorTypeAt, bodyOf, locationName, maxArmor, patchworkActive, patchworkSlotsFor } from "../../rules/mech";
+import { allocateArmor, armorCapacity, armorPointsForTons, armorTypeAt, bodyOf, locationName, maxArmor, patchworkActive, patchworkSlotsFor, rearArmorOwnMaximum } from "../../rules/mech";
 import type { Layout, LocationCode, MechRecord } from "../../rules/mech";
 import { dollBox } from "../doll/box";
 import MechDoll from "../doll/mech-doll";
@@ -87,7 +88,10 @@ export default function ArmorPanel({
 
   const tons = tonsTyped ?? armorTons ?? 0;
   const buyable = armorPointsForTons(record, tons);
-  const totalMax = Object.values(max).reduce((sum, n) => sum + n, 0);
+  const ownRear = rearArmorOwnMaximum(record);
+  const totalMax = armorCapacity(record);
+  const ownRearBy = ruleCite(REAR_ARMOR_OWN_MAXIMUM, rulesetOf(record.editionId));
+  const ownRearCite = ownRearBy === undefined ? "" : `${rulesetOf(record.editionId).rules?.rearArmorOwnMaximum === undefined ? "alternative rule, " : ""}${ownRearBy.book}, p. ${String(ownRearBy.page)}`;
 
   const chooseOnDoll = (doll: string) => {
     const location = recordCodeOf(doll);
@@ -114,7 +118,7 @@ export default function ArmorPanel({
           frame={{ centerX: -box.left, top: -box.top, scale }}
           suffix={use}
           selected={selected?.toLowerCase()}
-          // The limit covers front and rear together, so both plates of a torso are marked.
+          // The limit covers front and rear together (or each of them, where the rear has its own maximum), so both plates of a torso are marked.
           inError={use === "armor" ? [...errorLocations].flatMap((code) => [code.toLowerCase(), `${code.toLowerCase()}r`]) : []}
           onSelect={chooseOnDoll}
         />
@@ -153,7 +157,7 @@ export default function ArmorPanel({
           onFocus={() => {
             onSelect(location);
           }}
-          after={!rear && limit !== undefined ? <span className="bt-hint">{`/ ${limit}`}</span> : undefined}
+          after={(!rear || ownRear) && limit !== undefined ? <span className="bt-hint">{`/ ${limit}`}</span> : undefined}
         />
       </div>
     );
@@ -204,6 +208,11 @@ export default function ArmorPanel({
         <p className="bt-hint">
           Allocate spreads the points of the tons above over the locations: each in proportion to its maximum, the head near 9, the torsos about 3 front to 1 rear. This spread is our own helper, not a book rule. Every figure can be edited afterwards.
         </p>
+        {ownRear && (
+          <p className="bt-hint" id="armor-rear-own">
+            {`Each torso's rear armor has its own maximum here, the same as its front (${ownRearCite}); points beyond the usual spread go to the torso fronts and then the rears.`}
+          </p>
+        )}
       </div>
       {patchworkOffered(record) && (
         <details className="bt-patchwork" open={patchwork || undefined}>
