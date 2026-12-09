@@ -5,6 +5,7 @@
 // page images (edition-compendium-1990-audit.md sections 3, 5, 7 and 9).
 import { PARTS_IN_EDITION } from "./chassis";
 import { COMPENDIUM_1990_COST } from "./cost-master-rules";
+import type { SheetHeat } from "./sheet";
 import type { EditionDiff } from "./edition-diff";
 import type { EditionLamMode } from "./master-rules";
 import { COMPENDIUM_1990_UNITS } from "./compendium-1990-units";
@@ -94,6 +95,33 @@ const CHECK_PAGES = {
   // The Land-Air 'Mech (p. 105) and its conversion equipment's cost (p. 128).
   lam: 105,
 } as const;
+
+/** The heat scale its record sheet prints (p. 140) and its text explains (p. 35, read on the page images): boxes 00 to 30 with no Overflow box
+ * above the top, each level that has an effect in the sheet's own wording. The thresholds equal every edition's table (audit s. 8). */
+const HEAT: SheetHeat = {
+  cite: { book: BOOK, page: 140 },
+  top: 30,
+  overflow: false,
+  rows: [
+    { level: 30, effect: "Shutdown" },
+    { level: 28, effect: "Ammo Explosion, avoid on 8+" },
+    { level: 26, effect: "Shutdown, avoid on 10+" },
+    { level: 25, effect: "-5 Movement Points" },
+    { level: 24, effect: "+4 Modifier to Fire" },
+    { level: 23, effect: "Ammo Explosion, avoid on 6+" },
+    { level: 22, effect: "Shutdown, avoid on 8+" },
+    { level: 20, effect: "-4 Movement Points" },
+    { level: 19, effect: "Ammo Explosion, avoid on 4+" },
+    { level: 18, effect: "Shutdown, avoid on 6+" },
+    { level: 17, effect: "+3 Modifier to Fire" },
+    { level: 15, effect: "-3 Movement Points" },
+    { level: 14, effect: "Shutdown, avoid on 4+" },
+    { level: 13, effect: "+2 Modifier to fire" },
+    { level: 10, effect: "-2 Movement Points" },
+    { level: 8, effect: "+1 Modifier to Fire" },
+    { level: 5, effect: "-1 Movement Points" },
+  ],
+};
 
 /** The book's page for each vehicle finding (audit s. 4.2, pp. 123-125): the Vehicle Table is p. 124 and the ten steps run pp. 123-125. The audit
  * prints no separate page for each step, so each finding cites the step's page within that range; the Fusion Engines Table is p. 114 and the
@@ -322,9 +350,11 @@ export const COMPENDIUM_1990: EditionDiff = {
     // Infantry and battle armor are the book's fixed entries, not built (pp. 44-48): fifteen platoon types, its one BattleArmor point (given to both
     // technology bases, p. 46), the damage and to-hit tables of pp. 45 and 144, the anti-'Mech tables of pp. 47-48 and the cargo space of p. 44.
     units: COMPENDIUM_1990_UNITS,
-    // The sheet's heat scale runs 0 to 30 with no box above it (p. 140); its thresholds equal every edition's, so the effects are the
-    // base's rows and only the cite is this book's.
-    heat: { cite: { book: BOOK, page: 140 } },
+    // The sheet's heat scale runs 00 to 30 with no box above it (p. 140), in its own wording.
+    heat: HEAT,
+    // The sheet prints no technology base box and no year (audit s. 8), and it does print a Pod Space line, which the book's OmniMechs fill.
+    sheetTechBase: false,
+    sheetPodSpace: true,
     // The Fusion Engines Table prints a manufacturer beside every rating (p. 114), a column like the Third Edition's, with the same makers
     // (audit s. 3), so the base's table is carried.
     // The book's own cost tables (pp. 128-131): its BattleMech table, its vehicle and infantry tables and its price list, borrowing no other book's.

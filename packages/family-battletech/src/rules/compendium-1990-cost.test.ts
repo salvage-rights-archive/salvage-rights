@@ -6,14 +6,13 @@
 // Figures from `edition-compendium-1990-audit.md` sections 6 and 7; plan `compendium-1990-plan.md`, task 6.
 import { beforeAll, describe, expect, it } from "vitest";
 import { ALL_EDITIONS, bvHint, bvLabel, bvSpelled } from "../data/editions";
-import { rowOffered, rulesetOf } from "../data/rulesets";
+import { listedUnits, rowOffered, rulesetOf } from "../data/rulesets";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
 import { ammoPriceOf, priceOf, unitCost } from "./cost";
 import { bipedRecord, lamRecord, mount } from "./fixtures";
 import { listedInfantryCost, listedSuitCost, newListedBattleArmor, newListedInfantry } from "./listed-units";
 import type { MechRecord } from "./mech";
-import { listedUnits } from "../data/rulesets";
 import { vehicleCost } from "./vehicle/cost";
 import { newVehicleRecord } from "./vehicle/vehicle";
 import type { VehicleRecord } from "./vehicle/vehicle";

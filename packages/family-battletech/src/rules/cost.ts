@@ -2,7 +2,7 @@
 // and the catalog: nothing here throws on a record it does not understand. A part or item the cost tables do not print a
 // price for is left out of the total and listed in `unpriced`; a price the book does not print for a tech base but which we
 // took from the Inner Sphere entry is listed in `notes`. The figures are in data/cost.ts. Under an edition with its own cost tables
-// (Master Rules, Revised, printed pp. 149-151) the edition's list and parts gate every price, its page cites replace TechManual's,
+// (Master Rules, Revised pp. 149-151; The BattleTech Compendium pp. 128-131) the edition's list and parts gate every price, its page cites replace TechManual's,
 // and the OmniMech's quarter is its own "OmniMech conversion" line on p. 149 where the current books multiply the whole sum by 1.25.
 import { ENGINE_TYPES, LAM } from "../data/chassis";
 import type { Cite, Checked } from "../data/chassis";
