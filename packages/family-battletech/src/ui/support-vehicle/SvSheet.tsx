@@ -2,7 +2,7 @@
 // diagram (the ground, naval or VTOL doll, or the fighter's areas for an airship or fixed-wing unit), the weapons and equipment inventory, the ammunition and the
 // notes. Our own drawing, with no logos or art; the blocks follow the publisher's sheets for these units as a form. The type never goes under 20 units. Pure: it
 // reads nothing but its props. The sheet is paper: white, with black ink.
-import { bookName, bvLabel } from "../../data/editions";
+import { bookName, bvWord } from "../../data/editions";
 import { svEngineOf, svModOf, svMotiveOf } from "../../data/support-vehicle";
 import type { Catalog } from "../../rules/catalog";
 import { chosenMunition, nameWithMunition } from "../../rules/munitions";
@@ -158,7 +158,7 @@ export default function SvSheet({ record, catalog, textHeading, quirksInPlay = f
     ["Crew", `${String(crew.crew)} (minimum ${String(crew.minimum)})`],
     ["Heat sinks", String(sinks)],
     ["Weight used", `${String(tally.total)} of ${String(record.tons)} tons`],
-    [bvLabel(record.editionId, "support-vehicle"), bv.total.toLocaleString("en-US")],
+    [bvWord(record.editionId, "support-vehicle"), bv.total.toLocaleString("en-US")],
     ["Cost", `${cost.total.toLocaleString("en-US")} C-bills`],
   ];
   const rows = inventoryRows(record, catalog, quirksInPlay);

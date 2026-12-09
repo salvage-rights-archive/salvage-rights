@@ -15,7 +15,7 @@ import Frame from "../sheet/Frame";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import { INK, squeeze } from "../sheet/text";
 import BaSheetTroopers from "./BaSheetTroopers";
-import { bvLabel } from "../../data/editions";
+import { bvWord } from "../../data/editions";
 
 export const SHEET_WIDTH = 1700;
 export const SHEET_HEIGHT = 2200;
@@ -89,7 +89,7 @@ export default function BaSheet({ record, catalog }: { record: BaRecord; catalog
         Battle armor record sheet
       </text>
       <text x={42} y={204} fontSize={22} fill={INK}>
-        {`${cls?.label ?? record.weightClass} ${record.body}, ${record.techBase === "clan" ? "Clan" : "Inner Sphere"}, ${String(record.troopers)} troopers. ${bvLabel(record.editionId, "battlearmor")} ${String(bv.total)}.`}
+        {`${cls?.label ?? record.weightClass} ${record.body}, ${record.techBase === "clan" ? "Clan" : "Inner Sphere"}, ${String(record.troopers)} troopers. ${bvWord(record.editionId, "battlearmor")} ${String(bv.total)}.`}
       </text>
       <text className="bt-sheet__head" x={1670} y={170} fontSize={24} textAnchor="end" letterSpacing={3} fill={INK}>
         SALVAGE RIGHTS

@@ -3,6 +3,8 @@
 // below. One SVG of 1700 by 2200 units (Letter proportions); the type never goes under 20 units, 6.6 pt at Letter width.
 // Pure: it reads nothing but its props, so it can be tested and reused. The sheet is paper: white, with black ink.
 import type { Catalog } from "../../rules/catalog";
+import { SHEET_HEAT } from "../../data/sheet";
+import { rulesetOf } from "../../data/rulesets";
 import { officialLabel, officialState, standardCompliance, verifiedLine } from "../../rules/official";
 import { mechTypeOf } from "../../rules/mech";
 import type { MechRecord } from "../../rules/mech";
@@ -45,6 +47,8 @@ export const TRADEMARK_LINE =
 export default function RecordSheet({ record, catalog, checkedOn, dazzle = false, quirksInPlay = false, pilot, textHeading }: { record: MechRecord; catalog: Catalog; checkedOn?: string; dazzle?: boolean; quirksInPlay?: boolean; pilot?: SheetPilot; textHeading?: string }) {
   const facts = sheetFacts(record, catalog, { dazzle, quirksInPlay });
   const subtitle = facts.quirks ? 148 : 170;
+  // The heat scale the record's edition prints: the Fourth Edition's stops at 30 with no Overflow box (r.p32).
+  const heat = rulesetOf(record.editionId).rules?.heat ?? SHEET_HEAT;
   const name = facts.title;
   const nameSize = Math.min(84, Math.floor(1020 / (Math.max(name.length, 1) * 0.62)));
   const official = officialLabel(officialState(record));
@@ -97,8 +101,8 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
         <ArmorDiagram rect={RECTS.armor} record={record} catalog={catalog} points={facts.points} />
         <CriticalTable rect={RECTS.critical} record={record} layout={facts.layout} labels={facts.ammoSlots} fixed={facts.fixedMounts} />
         <StructureDiagram rect={RECTS.structure} record={record} catalog={catalog} points={facts.points} />
-        <HeatScale rect={RECTS.scale} />
-        <HeatData rect={RECTS.heat} facts={facts} />
+        <HeatScale rect={RECTS.scale} heat={heat} />
+        <HeatData rect={RECTS.heat} facts={facts} heat={heat} />
 
         {verified !== undefined && (
           <text x={SHEET_WIDTH / 2} y={2152} fontSize={20} fontWeight={700} textAnchor="middle" fill={INK} data-verified="" {...squeeze(verified, 20, 1640, true)}>

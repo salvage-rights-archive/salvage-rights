@@ -13,7 +13,7 @@ import { svEditorHref, svSheetHref } from "./routes";
 import { openSvStorage } from "./storage";
 import type { SvEntry, SvStorage } from "./storage";
 import { SvOfficialBadge } from "./SvOfficial";
-import { bvHint, bvLabel } from "../../data/editions";
+import { bvHint, bvWord } from "../../data/editions";
 
 export default function SvShelf() {
   const [storage, setStorage] = useState<SvStorage>();
@@ -86,7 +86,7 @@ export default function SvShelf() {
                 <strong>{name}</strong>
                 {record ? (
                   <>
-                    <span className="bt-row__credit">{`${svMotiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, ${bvLabel(record.editionId, "support-vehicle")} ${svBv(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
+                    <span className="bt-row__credit">{`${svMotiveRowOf(record)?.label ?? record.motive}, ${String(record.tons)} tons${catalog ? `, ${bvWord(record.editionId, "support-vehicle")} ${svBv(record, catalog).total.toLocaleString("en-US")}` : ""}`}</span>
                     <span className="bt-row__credit">
                       <SvOfficialBadge record={record} />
                     </span>

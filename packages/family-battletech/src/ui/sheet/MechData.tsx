@@ -118,7 +118,15 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
   const ammoTop = y + rect.h - 84 - ammo.length * 26;
   return (
     <Frame rect={rect} title="'MECH DATA">
-      {pair("Type:", facts.title, x + 24, y + 74, 28, 480)}
+      {/* The type keeps its line's room shorter where the engine maker takes the far end of it (Fourth Edition r.p41): the longest maker and rating,
+          "Engine: Core Tek 400", is 260 units at this size, so 320 leaves the two apart. */}
+      {pair("Type:", facts.title, x + 24, y + 74, 28, facts.engine === undefined ? 480 : 320)}
+      {facts.engine !== undefined && (
+        <text x={x + rect.w - 24} y={y + 74} fontSize={24} textAnchor="end" fill={INK} data-engine="" {...squeeze(`Engine: ${facts.engine}`, 24, 200)}>
+          <tspan fontWeight={700}>Engine: </tspan>
+          {facts.engine}
+        </text>
+      )}
       <text x={x + 24} y={y + 122} fontSize={24} fontWeight={700} fill={INK}>
         Movement Points:
       </text>
@@ -159,12 +167,15 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
         </text>
       ))}
       <line x1={x + 12} x2={x + rect.w - 12} y1={y + rect.h - 66} y2={y + rect.h - 66} stroke={INK} strokeWidth={2} />
-      <text x={x + 24} y={y + rect.h - 22} fontSize={32} fill={INK}>
-        <tspan fontWeight={700}>{`${facts.bvLabel}:`}</tspan>
-        {` ${facts.battleValue} `}
-        {facts.battleValueDerived !== undefined && <tspan fontSize={MIN_SIZE}>{`(derived: ${facts.battleValueDerived}) `}</tspan>}
-        <tspan fontSize={MIN_SIZE}>{`(${facts.battleValueFrom})`}</tspan>
-      </text>
+      {/* A book that prints no Battle Value (the Fourth Edition) leaves the line out: no label, no figure, no stand-in. */}
+      {facts.bvLabel !== undefined && facts.battleValue !== undefined && (
+        <text x={x + 24} y={y + rect.h - 22} fontSize={32} fill={INK}>
+          <tspan fontWeight={700}>{`${facts.bvLabel}:`}</tspan>
+          {` ${facts.battleValue} `}
+          {facts.battleValueDerived !== undefined && <tspan fontSize={MIN_SIZE}>{`(derived: ${facts.battleValueDerived}) `}</tspan>}
+          <tspan fontSize={MIN_SIZE}>{`(${facts.battleValueFrom ?? ""})`}</tspan>
+        </text>
+      )}
       {facts.battleValueBeside !== undefined && (
         <text x={x + rect.w - 24} y={y + rect.h - 40} fontSize={MIN_SIZE} textAnchor="end" fill={INK} data-testid="sheet-bv-beside">
           {facts.battleValueBeside}

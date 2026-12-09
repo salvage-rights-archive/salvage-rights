@@ -4,7 +4,7 @@
 // page's history; every change here goes back to it through `onChassis`.
 import { useDeferredValue, useId, useMemo, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
-import { bvLabel, bvSpelled } from "../../data/editions";
+import { bvSpelled, bvWord } from "../../data/editions";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import { locationName } from "../../rules/mech";
 import type { LocationCode, MechRecord } from "../../rules/mech";
@@ -334,7 +334,7 @@ const atLeast = (incomplete: boolean, x: number) => `${incomplete ? "at least " 
 
 /** The 'Mech's rows: Battle Value, cost, pod tons, heat, jump and (where the edition asks levels) the rules level. */
 export const MECH_COMPARE: readonly CompareColumn<MechRecord, OmniChassis>[] = [
-  { label: (e) => bvLabel(e, "omnimech"), value: (record, catalog) => { const bv = battleValueOf(record, catalog); return atLeast(bv.unvalued.length > 0, bv.total); } },
+  { label: (e) => bvWord(e, "omnimech"), value: (record, catalog) => { const bv = battleValueOf(record, catalog); return atLeast(bv.unvalued.length > 0, bv.total); } },
   { label: "Cost (C-bills)", short: "cost", value: (record, catalog) => { const cost = unitCost(record, catalog); return atLeast(cost.unpriced.length > 0, cost.total); } },
   {
     label: "Pod tons used",
@@ -362,7 +362,7 @@ export const MECH_COMPARE: readonly CompareColumn<MechRecord, OmniChassis>[] = [
 ];
 
 /** The line under the 'Mech table: which pilot the Battle Value is for, and the Omni factor in the cost. */
-export const mechCompareNote = (editionId: string): string => `${bvSpelled(editionId, "omnimech")} is for a Gunnery 4, Piloting 5 pilot. Cost includes the Omni factor of 1.25.`;
+export const mechCompareNote = (editionId: string): string => `${bvSpelled(editionId, "omnimech") ?? "Battle Value"} is for a Gunnery 4, Piloting 5 pilot. Cost includes the Omni factor of 1.25.`;
 
 /** Every configuration side by side: the family's rows, a column for each configuration. */
 export function CompareView<R extends { id: string; editionId: string }, Ch extends AnyChassis, L>({

@@ -75,6 +75,7 @@ import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadL
 import type { FamilyStorage, SavedEntry } from "./storage";
 import emptyBay from "../artwork/empty-bay.jpg";
 import GamePicture from "./GamePicture";
+import ReadyMadeList from "./fourth-edition/ReadyMadeList";
 
 const CATALOG_FAILED = "We could not load the equipment list, so the copy cannot be made. Try again.";
 const MAX_IMPORT_BYTES = 1024 * 1024;
@@ -116,7 +117,11 @@ function Configurations({ chassis, catalog, onDownload }: { chassis: OmniChassis
       detail={(id) => {
         const record = records.get(id);
         if (!record) return null;
-        const figures = catalog ? `${bvLabel(record.editionId, mechTypeOf(record).id)} ${figureText(battleValueOf(record, catalog))}, ${unitCost(record, catalog).total.toLocaleString("en-US")} C-bills` : "Working out the figures.";
+        // An edition that prints no Battle Value (the Fourth Edition) shows the cost alone: no label and no figure.
+        const label = bvLabel(record.editionId, mechTypeOf(record).id);
+        const figures = catalog
+          ? [label === undefined ? undefined : `${label} ${figureText(battleValueOf(record, catalog))}`, `${unitCost(record, catalog).total.toLocaleString("en-US")} C-bills`].filter((part): part is string => part !== undefined).join(", ")
+          : "Working out the figures.";
         return (
           <>
             <span className="bt-row__credit">
@@ -243,6 +248,18 @@ export default function HomePage() {
 
   const reload = (s: FamilyStorage) => attempt(STORAGE_READ_FAILED, async () => void setEntries(classicOnly(await s.list())));
 
+  // The box's ready-made 'Mechs become records only with the catalog: it loads when the form is set to that edition.
+  useEffect(() => {
+    if (rulesetOf(edition).rules?.readyMade === undefined || catalog !== undefined) return;
+    void loadCatalog().then(setCatalog, () => setProblem("We could not load the equipment list, so the box's 'Mechs cannot be listed. Try again."));
+  }, [edition, catalog]);
+
+  /** Takes one of the box's ready-made 'Mechs into the player's 'Mechs: a design of this edition, under an id of its own. */
+  const addReadyMade = async (record: MechRecord) => {
+    if (!storage) return;
+    if ((await attempt(STORAGE_WRITE_FAILED, () => storage.save(record))) && (await reload(storage))) say(`Added ${record.name.chassis} to your 'Mechs.`);
+  };
+
   const current = ALL_EDITIONS.find((e) => e.id === edition);
   // One book that serves both roles (Master Rules, Revised) is named once, as the book for play and construction.
   const bookText = (book: { title: string; printing: string; errata?: string }) => `${bookName(book.title)}, ${book.printing}${book.errata ? `, errata ${book.errata}` : ""}.`;
@@ -252,6 +269,8 @@ export default function HomePage() {
     playBook && buildBook && bookText(playBook) === bookText(buildBook)
       ? `Play and construction: ${bookText(playBook)}`
       : [playBook && `Play: ${bookText(playBook)}`, buildBook && `Construction: ${bookText(buildBook)}`].filter(Boolean).join(" ");
+  // The hint under the saved list names each label the units show; a list of an edition that prints none (the Fourth Edition) has no hint.
+  const savedHint = bvHint(entries.map((entry) => entry.record?.editionId ?? entry.chassis?.editionId), "mech");
 
   const chooseEdition = async (id: string) => {
     chosenEdition.current = id;
@@ -790,7 +809,7 @@ export default function HomePage() {
         <h2 id="bt-saved" ref={headingRef} tabIndex={-1}>
           Your 'Mechs
         </h2>
-        {entries.length > 0 && <p className="bt-hint">{bvHint(entries.map((entry) => entry.record?.editionId ?? entry.chassis?.editionId), "mech")}</p>}
+        {entries.length > 0 && savedHint !== "" && <p className="bt-hint">{savedHint}</p>}
         {storage && entries.length === 0 ? (
           <div className="bt-empty">
             {/* Decorative: the line below says what the empty bay means. Terms: ../artwork/NOTICE.md. */}
@@ -1038,6 +1057,8 @@ export default function HomePage() {
 
       <section className="bt-section" aria-labelledby="bt-add">
         <h2 id="bt-add">Add a 'Mech</h2>
+        {/* The box prints twenty-four sheets of its own: they are offered under that edition alone. */}
+        {ruleset.rules?.readyMade !== undefined && catalog !== undefined && <ReadyMadeList ruleset={ruleset} catalog={catalog} onAdd={(record) => void addReadyMade(record)} />}
         <form
           className="bt-new"
           aria-labelledby="bt-new-heading"

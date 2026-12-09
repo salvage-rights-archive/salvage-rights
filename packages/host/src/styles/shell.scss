@@ -137,6 +137,19 @@ h1:focus {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+
+  // A button takes the page's own ink and font. Left to the platform it paints its own face, and WebKit on this machine paints a
+  // silver one with white text in the dark theme (1.81:1, its axe scan of the Fourth Edition's ready-made list). A link, which this
+  // class also fits, keeps its link colour.
+  &:where(button) {
+    appearance: none;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+  }
 }
 
 .sr-credits {

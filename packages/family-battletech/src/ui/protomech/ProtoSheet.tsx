@@ -16,7 +16,7 @@ import Frame from "../sheet/Frame";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import { INK, squeeze } from "../sheet/text";
 import ProtoDiagram from "./ProtoDiagram";
-import { bvLabel } from "../../data/editions";
+import { bvLabel, bvWord } from "../../data/editions";
 import { rulesetOf } from "../../data/rulesets";
 import { editionLine } from "../sheet/facts";
 import { protoBookOf } from "../../rules/protomech/edition";
@@ -88,7 +88,7 @@ function Block({ record, catalog, index, y, edition }: { record: ProtoRecord; ca
     [facts.runLabel, facts.run],
     [facts.jumpLabel, facts.jump],
     ["Heat sinks", facts.heatSinks],
-    [bvLabel(record.editionId, "protomech"), facts.bv],
+    [bvWord(record.editionId, "protomech"), facts.bv],
   ];
   const inventoryX = x + 1000;
   return (
@@ -166,7 +166,7 @@ export default function ProtoSheet({ records, catalog }: { records: ProtoRecord[
             <div key={`${record.id}-${String(i)}`}>
               <h3>{`${String(i + 1)}. ${facts.title}`}</h3>
               <dl>
-                {[["Tonnage", facts.tons], [facts.walkLabel, facts.walk], [facts.runLabel, facts.run], [facts.jumpLabel, facts.jump], ["Heat sinks", facts.heatSinks], [bvLabel(record.editionId, "protomech"), facts.bv], ["Cost", `${facts.cost} C-bills`], ...(protoBookOf(record.editionId) === undefined ? [] : [["Rules edition", editionLine(record.editionId, rulesetOf(record.editionId))]]), ...(facts.options === "" ? [] : [["Options", facts.options]]), ["Armor", facts.locations.map((l) => `${l.name} ${String(l.armor)}`).join(", ")], ["Internal structure", facts.locations.map((l) => `${l.name} ${String(l.structure ?? 0)}`).join(", ")], ["Marked", facts.official.badge]].map(([term, value]) => (
+                {[["Tonnage", facts.tons], [facts.walkLabel, facts.walk], [facts.runLabel, facts.run], [facts.jumpLabel, facts.jump], ["Heat sinks", facts.heatSinks], [bvWord(record.editionId, "protomech"), facts.bv], ["Cost", `${facts.cost} C-bills`], ...(protoBookOf(record.editionId) === undefined ? [] : [["Rules edition", editionLine(record.editionId, rulesetOf(record.editionId))]]), ...(facts.options === "" ? [] : [["Options", facts.options]]), ["Armor", facts.locations.map((l) => `${l.name} ${String(l.armor)}`).join(", ")], ["Internal structure", facts.locations.map((l) => `${l.name} ${String(l.structure ?? 0)}`).join(", ")], ["Marked", facts.official.badge]].map(([term, value]) => (
                   <div key={term}>
                     <dt>{term}</dt>
                     <dd>{value}</dd>
