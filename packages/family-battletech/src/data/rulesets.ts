@@ -474,7 +474,9 @@ const APOCRYPHAL_STEPS: readonly WalkStep[] = [
       const page = ruleset.rules?.typePages[unit.id];
       if (unit.ready && page !== undefined && ruleset.rules !== undefined) listed.set(`unitType:${unit.id}`, { level: ruleset.levels[0] ?? "standard", book: ruleset.rules.book, page });
     }
-    return [{ edition: edition.id, printed: playBookDate(edition.id, edition.books), listed }];
+    // A book with no Land-Air 'Mech rules (its `lam` check is off) does not take the body of an older book's LAM: the configuration check names the book.
+    const off = new Set(ruleset.rules?.checksOff ?? []);
+    return [{ edition: edition.id, printed: playBookDate(edition.id, edition.books), listed, ...(off.has("lam") ? { lacks: (key: string) => key === "configuration:lam" } : {}) }];
   }),
 ];
 /** The walk as data, so a test can run it for any edition. */
