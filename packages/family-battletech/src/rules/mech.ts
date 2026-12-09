@@ -587,11 +587,13 @@ function fixedLabels(record: MechRecord, config: NonNullable<ReturnType<typeof c
     }
   }
 
-  // An arm without its lower arm actuator has no hand either; the freed cells are ordinary empty slots.
+  // An arm without its lower arm actuator has no hand either, unless the book lets each actuator go on its own (The BattleTech Manual p. 80);
+  // the freed cells are ordinary empty slots.
+  const armsFree = rulesetOf(record.editionId).rules?.armActuatorsFree === true;
   for (const arm of ["LA", "RA"] as const) {
     const has = armsOf(record)?.[arm];
     if (!has) continue;
-    const lacking = [has.lowerArm ? "" : ARM_LABELS.lowerArm, has.lowerArm && has.hand ? "" : ARM_LABELS.hand];
+    const lacking = [has.lowerArm ? "" : ARM_LABELS.lowerArm, (armsFree ? has.hand : has.lowerArm && has.hand) ? "" : ARM_LABELS.hand];
     labels[arm]?.forEach((label, i) => {
       if (lacking.includes(label)) set(arm, i, "");
     });
