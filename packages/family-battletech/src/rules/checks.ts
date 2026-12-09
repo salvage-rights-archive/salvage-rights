@@ -35,7 +35,7 @@ import type { EditionRules } from "../data/master-rules";
 import { ALL_EDITIONS, editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { ammoFamily, heatSinkTypeOf, launcherFamily, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
-import { heatSinkMixAllowed, levelAtLeast, levelIn, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase } from "./levels";
+import { heatSinkMixAllowed, levelAtLeast, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase, prototypeNote } from "./levels";
 import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDates, superheavyPhase } from "./time";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
@@ -643,9 +643,8 @@ function availabilityCheck({ record, catalog }: CheckInput): Finding[] {
     const phase = inProduction ? "production" : equipmentPhase(row, record, catalog);
     if (phase === "prototype") {
       // A prototype is Experimental-level equipment until its production year (IO:AE printed p.27); the level check reports a unit built lower.
-      const when = record.year !== null ? String(record.year) : `the ${eraOfRecord(record)?.name ?? "chosen"} era`;
-      const needs = levelRow(levelIn("standard", phase, row.prototypeLevel), ruleset).label;
-      out.push(finding("availability", "note", `${mount.name} is a prototype in ${when} (${datesText(row.prototypeYear, row.availability[0]?.from).toLowerCase()}); it needs ${needs} rules.`, { where, cite: IO_UTA }));
+      const said = prototypeNote(mount.name, record, datesText(row.prototypeYear, row.availability[0]?.from), row.prototypeLevel);
+      out.push(finding("availability", "note", said.message, { where, cite: said.cite }));
     }
     if (record.year === null && window !== null && phase === null) {
       const era = eraOfRecord(record);
@@ -942,8 +941,8 @@ function partsCheck({ record, catalog }: CheckInput): Finding[] {
     if (spans !== undefined && phase === null) {
       out.push(finding("parts", "error", `${part.name} ${what} is not available in ${when}; ${spansText(spans, part, record.techBase)}.`, { where, cite: part.availabilityCite ?? cite }));
     } else if (phase === "prototype") {
-      const needs = levelRow(levelIn("standard", phase, part.prototypeLevel), rulesetOf(record.editionId)).label;
-      out.push(finding("parts", "note", `${part.name} ${what} is a prototype in ${when} (${datesText(partPrototype(part, record.techBase), spans?.[0]?.from).toLowerCase()}); it needs ${needs} rules.`, { where, cite: IO_UTA }));
+      const said = prototypeNote(`${part.name} ${what}`, record, datesText(partPrototype(part, record.techBase), spans?.[0]?.from), part.prototypeLevel);
+      out.push(finding("parts", "note", said.message, { where, cite: said.cite }));
     }
     if (part.industrial && industrialRulesOf(record) === undefined && primitiveRulesOf(record) === undefined) {
       out.push(finding("parts", "error", `${part.name} ${what} is printed for IndustrialMechs; a ${mechTypeOf(record).label} may not use it.`, { where, cite }));

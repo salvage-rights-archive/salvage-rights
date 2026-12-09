@@ -98,7 +98,7 @@ describe("the book panel rulings", () => {
 
   it("notes, and does not refuse, a wing on a unit with UMUs", () => {
     const record = proto({ partialWing: true, jump: 2, jumpType: "umu" });
-    const found = checkProto(record, catalog).filter((f) => f.where?.field === "partialWing");
+    const found = checkProto(record, catalog).filter((f) => f.where?.field === "partialWing" && !f.message.includes("is a prototype in")); // the wing is also a prototype that year
     expect(found.map((f) => f.level)).toEqual(["note"]);
   });
 

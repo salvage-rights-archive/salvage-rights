@@ -17,7 +17,7 @@ import type { AeroRecord } from "./aero";
 import { baseFits, ownSpans, partAvailable, partPhase, pastEraCap } from "./availability";
 import type { Catalog } from "./catalog";
 import { VESSEL_CHECKS } from "./aero-vessel-checks";
-import { DEFAULT_LEVEL, LEVEL_ORDER, equipmentLevel, levelAtLeast, levelIn, levelRow, mixedPhase, partLevel, partLevelCite, patchworkPhase } from "./levels";
+import { DEFAULT_LEVEL, LEVEL_ORDER, equipmentLevel, levelAtLeast, levelIn, levelRow, mixedPhase, partLevel, partLevelCite, patchworkPhase, prototypeNote } from "./levels";
 import { canon, officialLabel } from "./official";
 import type { OfficialState } from "./official";
 import { yearEraFindings } from "./checks";
@@ -516,9 +516,15 @@ export function aeroLowestLevel(record: AeroRecord, catalog: Catalog): RulesLeve
 const levelCheck: AeroCheck = {
   id: "level",
   run({ record, catalog }) {
+    const items = aeroLevelItems(record, catalog);
+    const notes: AeroFinding[] = items.flatMap((item) => {
+      if (item.prototype === undefined) return [];
+      const said = prototypeNote(item.name, record, item.prototype, item.level);
+      return [{ check: "level", level: "note" as const, message: said.message, where: item.where, ...withCite(bookPage(said.cite)) }];
+    });
     const own = record.rulesLevel;
-    if (own === undefined || !LEVEL_ORDER.includes(own)) return [];
-    return aeroLevelItems(record, catalog)
+    if (own === undefined || !LEVEL_ORDER.includes(own)) return notes;
+    return [...notes, ...items
       .filter((item) => !levelAtLeast(own, item.level))
       .map((item) => ({
         check: "level",
@@ -526,7 +532,7 @@ const levelCheck: AeroCheck = {
         message: `${item.name} needs ${levelRow(item.level).label} rules${item.prototype === undefined ? "" : ` in its prototype years (${item.prototype})`}; the unit is set to ${levelRow(own).label}.`,
         where: item.where,
         ...withCite(item.cite),
-      }));
+      }))];
   },
 };
 

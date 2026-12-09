@@ -7,7 +7,7 @@ import type { Catalog } from "../catalog";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { isStarLeagueTech } from "../../data/chassis";
 import { checkListed } from "../listed-units";
-import { LEVEL_ORDER, equipmentLevel, levelAtLeast, levelIn, levelRow } from "../levels";
+import { LEVEL_ORDER, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote } from "../levels";
 import { canon, officialLabel } from "../official";
 import type { OfficialState } from "../official";
 import { yearEraFindings } from "../checks";
@@ -233,7 +233,7 @@ const datesCheck: Check = (record, catalog) => {
     const proto = techBase === "clan" ? (row.clanPrototypeYear ?? row.prototypeYear) : row.prototypeYear;
     if (!baseFits(row, techBase)) out.push({ check: "dates", level: "error", message: `${what} is ${row.techBase === "clan" ? "Clan" : "Inner Sphere"} technology only.`, ...(where ? { where } : {}), cite: page(row.datesCite) });
     else if (phase === null && record.year !== null) out.push({ check: "dates", level: "warning", message: `${what} is not available in ${num(record.year)}. ${datesText(proto, printed)}.`, ...(where ? { where } : {}), cite: page(row.datesCite) });
-    else if (phase === "prototype") out.push({ check: "dates", level: "note", message: `${what} is a prototype in ${String(record.year)}, an Experimental-level item. ${datesText(proto, printed)}.`, ...(where ? { where } : {}), cite: page(row.datesCite) });
+    else if (phase === "prototype") out.push({ check: "dates", level: "note", message: prototypeNote(what, record, datesText(proto, printed)).message, ...(where ? { where } : {}), cite: page(row.datesCite) });
   };
   const cls = weightClassOf(record.weightClass);
   if (cls) say(`${cls.label} battle armor`, cls, { field: "weightClass" });
@@ -251,7 +251,7 @@ const datesCheck: Check = (record, catalog) => {
     if (!row) continue;
     const phase = itemPhase(row, record, catalog);
     if (phase === null && record.year !== null) out.push({ check: "dates", level: "warning", message: `${row.name} is not available in ${num(record.year)}.`, where: { mountId: mount.id }, cite: page(row.cite) });
-    else if (phase === "prototype") out.push({ check: "dates", level: "note", message: `${row.name} is a prototype in ${String(record.year)}, an Experimental-level item.`, where: { mountId: mount.id }, cite: page(row.cite) });
+    else if (phase === "prototype") out.push({ check: "dates", level: "note", message: prototypeNote(row.name, record, datesText(row.prototypeYear, row.availability[0]?.from), row.prototypeLevel).message, where: { mountId: mount.id }, cite: page(row.cite) });
   }
   return out;
 };

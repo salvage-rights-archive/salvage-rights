@@ -1,12 +1,15 @@
 // The rules check for Support Vehicles: what is illegal or does not add up, each finding with the printed page it rests on. Findings are advice, never refusals:
 // nothing is removed from a record and nothing throws on one this version does not understand. They share the 'Mech check's `Finding` shape, so the same panel
 // shows them. Messages are our own words and state the numbers.
-import { RAIL_PAGES, RAIL_PAGE_FOR, SV_PAGES, SV_ROTOR_MAX, SV_WEIGHT_RULES, ULTRA_LIGHT_BAR, svEngineOf, svModOf } from "../../data/support-vehicle";
+import { RAIL_PAGES, RAIL_PAGE_FOR, SV_ARMOR_DATES, SV_PAGES, SV_ROTOR_MAX, SV_WEIGHT_RULES, ULTRA_LIGHT_BAR, svEngineOf, svModOf } from "../../data/support-vehicle";
 import type { SvMod } from "../../data/support-vehicle";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { mountableOn } from "../catalog";
 import { asEquipment, chosenMunition, choicesFor } from "../munitions";
-import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow } from "../levels";
+import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote } from "../levels";
+import type { RulesLevel } from "../../data/chassis";
+import { subjectOf } from "../vehicle/availability";
+import { datesText, phaseIn, windowOf } from "../time";
 import { equipmentPhase, eraNeedsPick } from "../availability";
 import type { Finding } from "../checks";
 import { canon, officialLabel } from "../official";
@@ -244,6 +247,25 @@ function unavailableReason(row: EquipmentRow, record: SupportVehicleRecord, cata
   return !levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, needs) ? `needs ${levelRow(needs).label} rules` : "is not available to this unit's tech base, year or era";
 }
 
+/** The armor and items the unit's time catches in their prototype years. */
+const prototypeCheck: SvCheck = {
+  id: "prototype",
+  run({ record, catalog }) {
+    const out: Finding[] = [];
+    const say = (name: string, dates: string, prototypeLevel: RulesLevel | undefined, where: Finding["where"]) => {
+      const said = prototypeNote(name, record, dates, prototypeLevel);
+      out.push(finding("prototype", "note", said.message, { where, cite: said.cite }));
+    };
+    const bar = SV_ARMOR_DATES[record.armor.bar];
+    if (bar && assignedArmor(record) > 0 && phaseIn([{ from: bar.production }], bar.prototype, windowOf(record)) === "prototype") say(`BAR ${String(record.armor.bar)} armor`, datesText(bar.prototype, bar.production), undefined, { field: "armor.bar" });
+    for (const m of record.mounts) {
+      const row = rowOf(m, record, catalog);
+      if (row && equipmentPhase(row, subjectOf(record), catalog) === "prototype") say(row.name, datesText(row.prototypeYear, row.availability[0]?.from), row.prototypeLevel, { mountId: m.id });
+    }
+    return out;
+  },
+};
+
 const equipmentCheck: SvCheck = {
   id: "equipment",
   run({ record, catalog }) {
@@ -371,7 +393,7 @@ const officialCheck: SvCheck = {
 export const speedText = (record: Pick<SupportVehicleRecord, "cruise" | "motive">): string => (isAir(record) ? `Safe Thrust ${num(record.cruise)}, Maximum Thrust ${num(flankMP(record))}` : `${num(record.cruise)} cruising, ${num(flankMP(record))} flank`);
 
 const quirkCheck: SvCheck = { id: "quirks", run: ({ record, catalog }) => svQuirkFindings(record, catalog) };
-export const SV_CHECKS: SvCheck[] = [typeCheck, chassisCheck, flatCarCheck, weightCheck, engineCheck, fuelCheck, armorCheck, heatCheck, equipmentCheck, crewCheck, timeCheck, officialCheck, quirkCheck];
+export const SV_CHECKS: SvCheck[] = [typeCheck, chassisCheck, flatCarCheck, weightCheck, engineCheck, fuelCheck, armorCheck, heatCheck, equipmentCheck, crewCheck, timeCheck, prototypeCheck, officialCheck, quirkCheck];
 
 /** Every finding for the unit. Never throws: a check that fails on a record it does not understand gives a note. */
 export function checkSv(record: SupportVehicleRecord, catalog: Catalog): Finding[] {

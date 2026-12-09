@@ -4,7 +4,8 @@
 // Standard rules in production, Experimental in their prototype years (IO:AE printed p. 27), and not part of Introductory (Inner Sphere, 3025 technology).
 import { PROTO_CODES, PROTO_COCKPITS, PROTO_DATES, PROTO_LIMITS, PROTO_LOCATION_NAMES, PROTO_PART_PAGES, PROTO_PLACEMENT, PROTO_PARTS, PROTO_REAR_LOCATIONS, PROTO_STRUCTURE, PROTO_WEIGHT, PROTO_WING } from "../../data/protomech";
 import type { ProtoCite, ProtoDates } from "../../data/protomech";
-import { LEVEL_ORDER, levelAtLeast, levelIn, levelRow } from "../levels";
+import { LEVEL_ORDER, levelAtLeast, levelIn, levelRow, prototypeNote } from "../levels";
+import { datesText } from "../time";
 import type { RulesLevel } from "../../data/chassis";
 import type { Catalog } from "../catalog";
 import { own, tidy } from "../walk";
@@ -232,6 +233,10 @@ const mountsCheck: Check = (record, catalog, out) => {
         where,
       });
     }
+    if (book === undefined && itemPhase(row, record, catalog) === "prototype") {
+      const said = prototypeNote(name, record, datesText(row.prototypeYear, row.availability[0]?.from), row.prototypeLevel);
+      out.push({ check: "item", level: "note", message: said.message, where, cite: page(said.cite) });
+    }
     const only = mount.equipmentId === null ? undefined : own(PROTO_PLACEMENT.only, mount.equipmentId);
     if (only && !only.includes(mount.location)) out.push({ check: "location", level: "error", message: `${name} goes in ${only.map(nameOf).join(" or ")}, not in ${nameOf(mount.location)}.`, where, cite: page(own(PROTO_PLACEMENT.cites, mount.equipmentId ?? "") ?? PROTO_PLACEMENT.cite) });
     if (!Object.hasOwn(PROTO_LIMITS.rows, mount.location)) out.push({ check: "location", level: "error", message: `${name} is in "${mount.location}", which is not a ProtoMech location.`, where, cite: limitCite });
@@ -318,6 +323,7 @@ const partsCheck: Check = (record, _catalog, out) => {
     const { dates } = part;
     const phase = dates ? datesPhase(record, dates) : "production";
     const needed = levelIn(part.level, phase);
+    if (phase === "prototype" && dates) out.push({ check: "part", level: "note", message: prototypeNote(part.label, record, datesText(dates.prototype, dates.production)).message, where: { field: part.field }, cite: page(dates.cite) });
     if (record.year !== null && phase === null && dates) {
       out.push({
         check: "part",

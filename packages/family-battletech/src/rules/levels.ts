@@ -8,7 +8,7 @@ import type { Ruleset } from "../data/rulesets";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive, superheavyOf } from "./mech";
 import type { LocationCode, MechRecord } from "./mech";
-import { clanInTime, datesText, erasOfYear, partPrototype, partSpans, phaseIn, rowPhase, superheavyDates, superheavyPhase, windowOf } from "./time";
+import { clanInTime, datesText, eraOfRecord, erasOfYear, partPrototype, partSpans, phaseIn, rowPhase, superheavyDates, superheavyPhase, windowOf } from "./time";
 import { marked } from "./time";
 import type { Outside, Phase, When } from "./time";
 
@@ -157,6 +157,14 @@ export function equipmentLevel(row: EquipmentRow): RulesLevel {
  * items "must be considered Experimental-level items"), unless the books print the item at a lower level for those years (`prototypeLevel`). */
 export function levelIn(level: RulesLevel, phase: Phase | null, prototypeLevel?: RulesLevel): RulesLevel {
   return phase === "prototype" ? (prototypeLevel ?? "experimental") : level;
+}
+
+/** What every unit family's rules check says of an item the design's time catches in its prototype years (owner ruling of 2026-12-09; IO:AE printed p.27):
+ * the item, the year (or era), its printed dates (`datesText`) and the level that makes the design. */
+export function prototypeNote(name: string, when: When, dates: string, prototypeLevel?: RulesLevel): { message: string; cite: { book: string; page: number } } {
+  const time = when.year !== null ? String(when.year) : `the ${eraOfRecord(when)?.name ?? "chosen"} era`;
+  const needs = levelRow(levelIn(DEFAULT_LEVEL, "prototype", prototypeLevel), rulesetOf(when.editionId)).label;
+  return { message: `${name} is a prototype in ${time} (${dates.toLowerCase()}); it needs ${needs} rules.`, cite: { book: "Interstellar Operations: Alternate Eras", page: 27 } };
 }
 
 /** One thing a 'Mech uses that asks something of the rules level. */
