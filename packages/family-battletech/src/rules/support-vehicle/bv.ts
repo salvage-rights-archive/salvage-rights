@@ -10,7 +10,8 @@ import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, munitionAmmoEntry, retro
 import type { PilotSkills } from "../bv";
 import type { Catalog } from "../catalog";
 import { bvWithMunition, chosenMunition } from "../munitions";
-import { stemOf, tidy, roundHalfUp } from "../walk";
+import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../../data/control-systems";
+import { own, stemOf, tidy, roundHalfUp } from "../walk";
 import { armorLocations, assignedArmor, hasNoEngine, isAir, itemFacts, playCruise, playFlank, rowOf, structuralIntegrity, structurePoints } from "./sv";
 import type { SupportVehicleRecord } from "./sv";
 
@@ -173,6 +174,9 @@ export function svBv(record: SupportVehicleRecord, catalog: Catalog, pilot: Pilo
     { label: "Offensive Battle Rating", value: tidy(offensive) },
   );
   const multiplier = skillMultiplier(pilot);
-  const total = roundHalfUp((defensive + offensive) * multiplier);
+  // A robotic or drone control system has no value of its own and multiplies the whole BV (IO:AE p. 190); one drives a unit, so the lowest of those it carries.
+  const controlSystem = record.mounts.reduce((least, m) => Math.min(least, (m.equipmentId === null ? undefined : own(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(m.equipmentId))) ?? 1), 1);
+  if (controlSystem !== 1) lines.push({ label: "Control system", value: controlSystem, note: "robotic or drone control system: the whole Battle Value (IO:AE p. 190)" });
+  const total = roundHalfUp((defensive + offensive) * controlSystem * multiplier);
   return { total, defensive: tidy(defensive), offensive: tidy(offensive), skillMultiplier: multiplier, lines, unvalued, complete: unvalued.length === 0 };
 }

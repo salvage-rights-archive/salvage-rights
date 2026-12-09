@@ -446,6 +446,15 @@ describe("Dark Age, signature and enhancement rules (TO:AUE pp. 192-194, IO:AE p
     expect(battleValue(biped([m("risc-heat-sink-override-kit-is", "CT")]), catalog).baseBv).toBe(480);
   });
 
+  it("a smart robotic control system has no value of its own and multiplies the whole BV by 0.85 (IO:AE p. 190)", () => {
+    const bv = battleValue(biped([m("smart-robotic-control-system-is", "CT")]), catalog);
+    expect(plain.baseBv).toBe(475);
+    expect(bv.baseBv).toBe(404);
+    expect(bv.complete).toBe(true);
+    expect(bv.modifiers.controlSystem).toBe(0.85);
+    expect(plain.modifiers.controlSystem).toBeUndefined();
+  });
+
   it("an Actuator Enhancement System makes the weapons in its arm worth a quarter more and adds a tenth of the tonnage for each limb", () => {
     const bv = battleValue(biped([m("er-ppc-is", "RA"), m("er-ppc-is", "LA"), m("aes-arm-is", "RA"), m("aes-leg-is", "LL")]), catalog);
     expect(bv.offensive.weapons.map((w) => w.modifiedBv).sort((a, b) => a - b)).toEqual([229, 286.25]);
