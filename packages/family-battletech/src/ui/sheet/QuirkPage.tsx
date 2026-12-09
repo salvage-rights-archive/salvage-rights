@@ -87,4 +87,4 @@ export function QuirksInPlayBox({ on, onChange }: { on: boolean; onChange: (on: 
   );
 }
 
-export const printHint = (quirkPage: boolean): string => `Prints on ${quirkPage ? "two pages, Letter or A4: the sheet, then its quirks" : "one page, Letter or A4"}. In the print dialog, turn off headers and footers.`;
+export const printHint = (quirkPage: boolean): string => `Prints on ${quirkPage ? "two or more pages, Letter or A4: the sheet, then its quirks" : "one page, Letter or A4"}. In the print dialog, turn off headers and footers.`;

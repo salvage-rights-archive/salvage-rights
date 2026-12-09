@@ -35,10 +35,12 @@ export function equipmentOffered(row: EquipmentRow, record: SupportVehicleRecord
   return equipmentAvailable({ ...row, units: ["mech"] }, subjectOf(record), catalog, everything);
 }
 
-/** An engine type the motive type may take (p. 127): a fixed-wing unit takes an electric one only with the propeller modification. */
+/** An engine type the motive type may take (p. 127; rail units TO:AUE p. 62, every type): a fixed-wing unit takes an electric one only with the propeller modification. */
 export function enginePossible(id: string, record: Pick<SupportVehicleRecord, "motive" | "structure">): boolean {
   const engine = SV_ENGINES.find((e) => e.id === id);
   if (engine === undefined) return false;
+  // The External and MagLev engines are for rail units only (TO:AUE p. 62).
+  if (engine.motives !== undefined && !(engine.motives as string[]).includes(record.motive)) return false;
   const barred = (ENGINE_BARRED as Record<string, string[]>)[record.motive] ?? [];
   if (barred.includes(id)) return false;
   return !(record.motive === "fixed-wing" && engine.electric && !record.structure.mods.includes("prop"));

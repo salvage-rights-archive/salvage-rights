@@ -3,9 +3,13 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { weightClassOf } from "../../data/battlearmor";
+import { listedUnits, rulesetOf } from "../../data/rulesets";
+import { toBaBlk } from "../../rules/battlearmor/blk";
+import type { BaRecord } from "../../rules/battlearmor/record";
 import { suitEntryOf } from "../../rules/listed-units";
 import { officialLabel } from "../../rules/official";
 import { officialState } from "../../rules/battlearmor/checks";
+import { downloadForMegaMekLab } from "../editor/megamekDownload";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import { editorHref, sheetHref } from "./routes";
 import { openBaStorage } from "./storage";
@@ -16,6 +20,7 @@ export function SavedBattleArmor() {
   const [entries, setEntries] = useState<BaEntry[]>([]);
   const [confirming, setConfirming] = useState<{ id: string; name: string }>();
   const [problem, setProblem] = useState("");
+  const [status, setStatus] = useState("");
 
   useEffect(() => {
     let live = true;
@@ -47,10 +52,18 @@ export function SavedBattleArmor() {
     }
   };
 
+  /** The squad as a MegaMekLab file, as its editor makes it. */
+  const downloadFile = async (record: BaRecord) => {
+    const done = await downloadForMegaMekLab((at) => toBaBlk(record, at));
+    setStatus(done.status);
+    setProblem(done.problem);
+  };
+
   if (entries.length === 0 && problem === "") return null;
   return (
     <section className="bt-section" aria-labelledby="bt-saved-ba">
       <h2 id="bt-saved-ba">Your battle armor</h2>
+      <div role="status">{status}</div>
       {problem !== "" && <p role="alert" className="bt-problem">{problem}</p>}
       <ul className="bt-list">
         {entries.map((entry) => {
@@ -84,6 +97,12 @@ export function SavedBattleArmor() {
                 <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${name}`} to={sheetHref(record.id)}>
                   Record sheet
                 </Link>
+                {/* A rulebook's listed suit is not a construction, so it has no file to give. */}
+                {listedUnits(rulesetOf(record.editionId)) === undefined && (
+                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Download for MegaMekLab (.blk): ${name}`} onClick={() => { void downloadFile(record); }}>
+                    Download for MegaMekLab (.blk)
+                  </button>
+                )}
                 <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={() => { setConfirming({ id: record.id, name }); }}>
                   Delete
                 </button>

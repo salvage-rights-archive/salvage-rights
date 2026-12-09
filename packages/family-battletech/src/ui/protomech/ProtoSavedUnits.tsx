@@ -9,11 +9,13 @@ import { copyState, copyTargets } from "../../rules/copy-edition";
 import type { Lack } from "../../rules/copy-edition";
 import { copyProtoToEdition } from "../../rules/protomech/copy";
 import { protoBattleValueFor } from "../../rules/protomech/battle-value";
+import { toProtoBlk } from "../../rules/protomech/blk";
 import { optionSummary } from "../../rules/protomech/options";
 import { protoTitle } from "../../rules/protomech/record";
 import type { ProtoRecord } from "../../rules/protomech/record";
 import CopyEdition from "../editor/CopyEdition";
 import { COPY_FAILED } from "../editor/copyNotes";
+import { downloadForMegaMekLab } from "../editor/megamekDownload";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import { protoBookUi } from "./book";
 import { OfficialBadge } from "./ProtoPanels";
@@ -62,6 +64,12 @@ export default function ProtoSavedUnits() {
     } catch {
       setMessage(STORAGE_WRITE_FAILED);
     }
+  };
+  /** The ProtoMech as a MegaMekLab file, as its editor makes it. */
+  const downloadFile = async (record: ProtoRecord) => {
+    const done = await downloadForMegaMekLab((at) => toProtoBlk(record, at));
+    setMessage(done.status);
+    setProblem(done.problem);
   };
   /** Opens the copy dialog for a saved ProtoMech: the catalog is needed to say what the other edition lacks. */
   const askCopy = async (name: string, record: ProtoRecord) => {
@@ -118,6 +126,7 @@ export default function ProtoSavedUnits() {
                 {record && <Link className="bt-button" aria-label={`Open ${name}`} to={editorHref(entry.id)}>Open</Link>}
                 {record && <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${name}`} to={sheetHref([entry.id])}>Record sheet</Link>}
                 {record && <button type="button" className="bt-button bt-button--secondary" aria-label={`Export ${name}`} onClick={() => { downloadProto(record); setMessage("Export started."); }}>Export</button>}
+                {record && <button type="button" className="bt-button bt-button--secondary" aria-label={`Download for MegaMekLab (.blk): ${name}`} onClick={() => { void downloadFile(record); }}>Download for MegaMekLab (.blk)</button>}
                 {record && copyTargets(record.editionId, "protomech").length > 0 && (
                   <button type="button" className="bt-button bt-button--secondary" aria-label={`Copy to another edition: ${name}`} onClick={() => { void askCopy(name, record); }}>
                     Copy to another edition

@@ -116,7 +116,8 @@ describe("telling the files apart", () => {
     expect(fileKind(STRIDER)).toBe("mtf");
     expect(fileKind(CRAWLER)).toBe("as-conversion");
     expect(fileKind("hello")).toBe("unknown");
-    expect(wrongFileMessage("blk", "mtf")).toMatch(/opens it in the vehicle editor/);
+    expect(wrongFileMessage("blk", "mtf")).toMatch(/^This is a unit file \(\.blk\).*opens it in its editor/);
+    expect(wrongFileMessage("blk", "as-conversion")).toMatch(/^This is a unit file \(\.blk\), which holds no Alpha Strike values/);
     expect(wrongFileMessage("mtf", "as-conversion")).toMatch(/Classic BattleTech home/);
     expect(wrongFileMessage("pdf", "mtf")).toMatch(/cannot read PDFs/);
   });

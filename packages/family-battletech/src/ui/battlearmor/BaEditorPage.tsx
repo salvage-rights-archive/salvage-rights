@@ -5,6 +5,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
+import { toBaBlk } from "../../rules/battlearmor/blk";
+import { conversionAlert } from "../../rules/megamek/export-notes";
 import { checkBa } from "../../rules/battlearmor/checks";
 import { build } from "../../rules/battlearmor/construct";
 import type { BaRecord } from "../../rules/battlearmor/record";
@@ -12,7 +14,7 @@ import CopyAction, { CopyNotes } from "../editor/CopyAction";
 import { copyBattleArmorToEdition } from "../../rules/listed-copy";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
-import { STORAGE_READ_FAILED } from "../storage";
+import { STORAGE_READ_FAILED, downloadText } from "../storage";
 import "../aero/aero.scss";
 import "./ba.scss";
 import BaBoundary from "./BaBoundary";
@@ -88,6 +90,7 @@ function Loader({ id }: { id: string }) {
 function Editor({ initial, catalog, storage }: { initial: BaRecord; catalog: Catalog; storage: BaStorage }) {
   const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
   const [weightOpen, setWeightOpen] = useState(false);
+  const [alert, setAlert] = useState("");
   const headingRef = useRef<HTMLHeadingElement>(null);
 
   const findings = useMemo(() => checkBa(record, catalog), [record, catalog]);
@@ -125,6 +128,19 @@ function Editor({ initial, catalog, storage }: { initial: BaRecord; catalog: Cat
           <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadBa(record); setStatus("Export started."); }}>
             Export
           </button>
+          {/* The unit on screen as a MegaMekLab file. */}
+          <button
+            type="button"
+            className="bt-button bt-button--secondary"
+            onClick={() => {
+              const file = toBaBlk(record, catalog);
+              downloadText(file.fileName, file.text);
+              setStatus("Download for MegaMekLab started.");
+              setAlert(conversionAlert(file.warnings));
+            }}
+          >
+            Download for MegaMekLab (.blk)
+          </button>
           <CopyAction name={title || "this battle armor"} record={record} family="battlearmor" dirty={dirty} make={(target) => copyBattleArmorToEdition(record, target, catalog)} save={(r) => storage.save(r)} hrefOf={editorHref} setStatus={setStatus} />
           <button type="button" className="bt-weight__toggle" aria-expanded={weightOpen} aria-controls="ba-weight-lines" onClick={() => { setWeightOpen(!weightOpen); }}>
             {weightText}
@@ -135,7 +151,7 @@ function Editor({ initial, catalog, storage }: { initial: BaRecord; catalog: Cat
       <div className="bt-editor__status">
         <DraftOffer draft={draft} />
         <div role="status">{justSaved && !dirty ? "Saved." : status}</div>
-        <div role="alert" className="bt-problem">{problem}</div>
+        <div role="alert" className="bt-problem">{problem || alert}</div>
       </div>
 
       <div className="bt-editor__info">

@@ -3,7 +3,8 @@ import { useId, useState } from "react";
 import type { CustomQuirk } from "../../data/quirks";
 import { isCustomQuirk } from "../../rules/quirk-shape";
 
-export default function CustomQuirkForm({ onCreate }: { onCreate: (quirk: CustomQuirk) => void }) {
+/** `onCreate` answers false where the quirk was not kept; what was typed then stays. */
+export default function CustomQuirkForm({ onCreate }: { onCreate: (quirk: CustomQuirk) => Promise<boolean> }) {
   const id = useId();
   const [name, setName] = useState("");
   const [kind, setKind] = useState<CustomQuirk["kind"]>("positive");
@@ -37,10 +38,12 @@ export default function CustomQuirkForm({ onCreate }: { onCreate: (quirk: Custom
         className="bt-button"
         disabled={!ready}
         onClick={() => {
-          onCreate({ ...draft, id: `custom_${crypto.randomUUID()}` });
-          setName("");
-          setPoints("");
-          setEffect("");
+          void onCreate({ ...draft, id: `custom_${crypto.randomUUID()}` }).then((kept) => {
+            if (!kept) return;
+            setName("");
+            setPoints("");
+            setEffect("");
+          });
         }}
       >
         Create quirk

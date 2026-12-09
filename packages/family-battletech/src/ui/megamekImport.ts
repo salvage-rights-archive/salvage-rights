@@ -1,0 +1,101 @@
+// A MegaMekLab .blk file picked on the Classic home, routed by its unit type: read, saved in its family's store (those editors open saved units only) and handed back as the
+// editor to open with the import notes. Combat vehicles are not here: the home page reads them itself, and also gets every file this module does not take, so the reader there
+// says what cannot be opened.
+import { DEFAULT_AERO_EDITION, aeroEditionName } from "../data/aero";
+import { DEFAULT_EDITION, editionName } from "../data/editions";
+import { familyOffered, listedUnits, rulesetOf } from "../data/rulesets";
+import { aeroOmniChassis, fromAeroBlk, isAeroBlk } from "../rules/aero-blk";
+import { fighterAllowed } from "../rules/aero-omni";
+import type { AeroRecord } from "../rules/aero";
+import { fromBaBlk, isBaBlk } from "../rules/battlearmor/blk";
+import { loadCatalog } from "../rules/catalog";
+import type { Catalog } from "../rules/catalog";
+import { fitToEdition } from "../rules/copy-edition";
+import { fromInfantryBlk, isInfantryBlk } from "../rules/infantry/blk";
+import { readBlocks } from "../rules/megamek/blocks";
+import { fromProtoBlk, isProtoBlk } from "../rules/protomech/blk";
+import { fromSvBlk, isSvBlk } from "../rules/support-vehicle/blk";
+import { editorHref as aeroEditorHref } from "./aero/routes";
+import { openAeroStorage } from "./aero/storage";
+import { editorHref as baEditorHref } from "./battlearmor/routes";
+import { openBaStorage } from "./battlearmor/storage";
+import { editorHref as infantryEditorHref } from "./infantry/routes";
+import { openInfantryStorage } from "./infantry/storage";
+import { editorHref as protoEditorHref } from "./protomech/routes";
+import { openProtoStorage } from "./protomech/storage";
+import { STORAGE_WRITE_FAILED } from "./storage";
+import { svEditorHref } from "./support-vehicle/routes";
+import { openSvStorage } from "./support-vehicle/storage";
+
+export type BlkOpened = { ok: true; href: string; notes: string[] } | { ok: false; message: string };
+
+type Read<R> = (text: string, catalog: Catalog, editionId: string, now: string, newId: () => string) => { ok: true; record: R; notes: string[] } | { ok: false; message: string };
+type Opener = (text: string, edition: string) => Promise<BlkOpened>;
+
+const newId = () => crypto.randomUUID();
+
+/** Runs a save; a store that cannot be opened or written gives the app's own words for it. */
+async function saved(write: () => Promise<void>, href: string, notes: string[]): Promise<BlkOpened> {
+  try {
+    await write();
+  } catch {
+    return { ok: false, message: STORAGE_WRITE_FAILED };
+  }
+  return { ok: true, href, notes };
+}
+
+/**
+ * A family that saves one record at a time. The file lands in the chosen edition where that edition builds the family, else in the default one, and the note says so.
+ * `listed`: an edition whose book lists fixed entries of the family holds no file's design either.
+ */
+function plain<R extends { id: string; editionId: string; year?: number | null }>(family: { read: Read<R>; unitType: string; what: string; listed?: true; open: () => Promise<{ save(record: R): Promise<void> }>; href: (id: string) => string }): Opener {
+  return async (text, edition) => {
+    const offered = familyOffered(edition, family.unitType);
+    const fixed = offered && family.listed === true && listedUnits(rulesetOf(edition)) !== undefined;
+    const editionId = offered && !fixed ? edition : DEFAULT_EDITION;
+    const result = family.read(text, await loadCatalog(), editionId, new Date().toISOString(), newId);
+    if (!result.ok) return result;
+    const record = fitToEdition(result.record);
+    const placed = editionId === edition ? [] : [`${editionName(edition)} does not build ${family.what}${fixed ? " from a file" : ""}, so this one is imported under ${editionName(editionId)}.`];
+    return saved(async () => (await family.open()).save(record), family.href(record.id), [...placed, ...result.notes]);
+  };
+}
+
+const CHASSIS_NOTE = "An OmniFighter is saved as a chassis, which does not keep the file's design quirks and file-only details. Keep the file if you need them.";
+
+/** Whether the record holds what a chassis has no place for: design quirks, or file-only details beyond the Omni mark and the pod heat sinks (which the chassis does hold). */
+const losesOnChassis = (record: AeroRecord): boolean => (record.quirks?.length ?? 0) > 0 || Object.keys(record.megamek ?? {}).some((key) => key !== "omni" && key !== "podHeatSinks");
+
+/** Aerospace is built under the AeroTech editions, so a file lands in the current rules there, as a new unit made on this page does. An OmniFighter's file is saved as a chassis. */
+const aero: Opener = async (text, edition) => {
+  const catalog = await loadCatalog();
+  const result = fromAeroBlk(text, catalog, DEFAULT_AERO_EDITION, new Date().toISOString(), newId);
+  if (!result.ok) return result;
+  const record = fitToEdition(result.record);
+  const placed = familyOffered(edition, "aero") ? [] : [`${editionName(edition)} does not build aerospace units, so this one is imported under ${aeroEditionName(record.editionId)}.`];
+  const notes = [...placed, ...result.notes];
+  if (result.fixedIds !== undefined && fighterAllowed(record).ok) {
+    const chassis = fitToEdition(aeroOmniChassis(record, result.fixedIds, catalog, newId));
+    return saved(async () => (await openAeroStorage()).saveChassis(chassis), aeroEditorHref(chassis.id), losesOnChassis(record) ? [...notes, CHASSIS_NOTE] : notes);
+  }
+  return saved(async () => (await openAeroStorage()).save(record), aeroEditorHref(record.id), notes);
+};
+
+const ROUTES: [is: (text: string) => boolean, open: Opener][] = [
+  [isSvBlk, plain({ read: fromSvBlk, unitType: "support-vehicle", what: "Support Vehicles", open: openSvStorage, href: svEditorHref })],
+  [isAeroBlk, aero],
+  [isProtoBlk, plain({ read: fromProtoBlk, unitType: "protomech", what: "ProtoMechs", open: openProtoStorage, href: protoEditorHref })],
+  [isBaBlk, plain({ read: fromBaBlk, unitType: "battlearmor", what: "battle armor", listed: true, open: openBaStorage, href: baEditorHref })],
+  [isInfantryBlk, plain({ read: fromInfantryBlk, unitType: "infantry", what: "conventional infantry", listed: true, open: openInfantryStorage, href: infantryEditorHref })],
+];
+
+/** The unit types of MegaMek's files that the app does not build, with what to call them. */
+const NOT_BUILT: Record<string, string> = { handheldweapon: "handheld weapons", gunemplacement: "gun emplacements", buildingentity: "buildings" };
+
+/** Opens a .blk file of any family but combat vehicles; undefined for a file this module does not take. */
+export function openBlkFile(text: string, edition: string): Promise<BlkOpened> | undefined {
+  const unitType = readBlocks(text).get("unittype")?.[0] ?? "";
+  const notBuilt = Object.hasOwn(NOT_BUILT, unitType.toLowerCase()) ? NOT_BUILT[unitType.toLowerCase()] : undefined;
+  if (notBuilt !== undefined) return Promise.resolve({ ok: false, message: `This file holds a ${unitType} unit. We do not build ${notBuilt}.` });
+  return ROUTES.find(([is]) => is(text))?.[1](text, edition);
+}

@@ -140,11 +140,16 @@ describe("design quirks on the vehicle sheet", () => {
   });
 
   // The frames' tabs start 213 units down.
-  it("keeps two quirk lines clear of the frame tabs", () => {
+  it("keeps two quirk lines apart and clear of the frame tabs, raising the subtitle to make the room", () => {
     const record = quirked();
     record.quirks = ["easy_maintain", "easy_pilot", "imp_com", "stable", "imp_sensors", "cramped_cockpit", "bad_rep_is", "difficult_maintain", "poor_life_support", "prototype"].map((id) => ({ id }));
     const { container } = render(<VehicleSheet record={record} catalog={catalog} />);
-    expect([...container.querySelectorAll("svg [data-quirks] text")].map((t) => t.getAttribute("y"))).toEqual(["192", "209"]);
+    expect([...container.querySelectorAll("svg [data-quirks] text")].map((t) => t.getAttribute("y"))).toEqual(["187", "209"]);
+    const subtitle = () => screen.getByText(/^Combat vehicle record sheet \(/).getAttribute("y");
+    expect(subtitle()).toBe("164");
+    cleanup();
+    render(<VehicleSheet record={hephaestusPrime()} catalog={catalog} />);
+    expect(subtitle()).toBe("170");
   });
 
   it("offers quirks in play on the page only for a unit that has quirks, off at first and remembered", async () => {
@@ -161,7 +166,7 @@ describe("design quirks on the vehicle sheet", () => {
     expect(first.container.textContent).toContain("Prints on one page");
     fireEvent.click(box);
     expect(first.container.querySelector(".bt-quirkpage")).toBeTruthy();
-    expect(first.container.textContent).toContain("Prints on two pages");
+    expect(first.container.textContent).toContain("Prints on two or more pages");
     expect(localStorage.getItem("bt-quirks-in-play")).toBe("on");
     cleanup();
     open();

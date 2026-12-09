@@ -2,6 +2,7 @@
 // 2026-12-06 against the 4,295 files of mm-data); each location's lines are the record's own slot layout, with the fixed parts, the
 // structure and armor slots and the items named as MegaMek names them. A resolved OmniMech configuration marks its pods "(OMNIPOD)".
 // What reads it back is `fromMtf` (rules/mordel-files.ts); the corpus test checks that a file read, written and read again is the same.
+import { quirkOf } from "../quirks";
 import { quirkWarnings, unitQuirkWords, weaponQuirkWords, written } from "./quirks";
 import type { Catalog } from "../catalog";
 import { ARMOR as ARMOR_TYPES, STRUCTURE_TYPES } from "../../data/chassis";
@@ -119,8 +120,13 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   put("rules level", MEGAMEK_LEVELS[record.rulesLevel ?? "standard"] ?? 2);
   lines.push("");
   for (const q of record.quirks ?? []) if (written(q.id, "unit")) put("quirk", unitQuirkWords(q));
+  // A weapon quirk names the weapon's slot, so a weapon with none cannot carry its quirks into the file.
+  const unplaced: string[] = [];
   for (const m of record.mounts) {
-    if (m.location === null || m.slot === null) continue;
+    if (m.location === null || m.slot === null) {
+      for (const id of m.quirks ?? []) if (written(id, "weapon")) unplaced.push(`${quirkOf(id, "weapon", record.customQuirks)?.name ?? id} on ${m.name} is not in the file: the weapon is not placed.`);
+      continue;
+    }
     const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
     // A split weapon is named by one of its parts, as MegaMek does: the torso of an arm and torso, the side torso of the two torsos.
     const split = splitOf(m);
@@ -246,5 +252,5 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   }
   const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "unit"}.mtf`;
   const text = `${lines.join("\n").replace(/\n{3,}/g, "\n\n")}\n`;
-  return { fileName, text, warnings: [...commonWarnings(record.year, record.mounts, catalog, text), ...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks)] };
+  return { fileName, text, warnings: [...commonWarnings(record.year, record.mounts, catalog, text), ...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks), ...new Set(unplaced)] };
 }

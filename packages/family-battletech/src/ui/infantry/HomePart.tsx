@@ -3,11 +3,13 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { motiveOf } from "../../data/infantry-tables";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
+import { toInfantryBlk } from "../../rules/infantry/blk";
 import { newInfantryRecord } from "../../rules/infantry/platoon";
 import { newListedInfantry, platoonEntriesOf, platoonEntryOf, platoonName, startingTroopers } from "../../rules/listed-units";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
 import { setYear } from "../../rules/availability";
 import type { RulesLevel } from "../../data/chassis";
+import { downloadForMegaMekLab } from "../editor/megamekDownload";
 import { editorHref, sheetHref } from "./routes";
 import { openInfantryStorage } from "./storage";
 import type { InfantryEntry } from "./storage";
@@ -48,6 +50,7 @@ const titleOf = (record: InfantryRecord): string => `${record.name.chassis} ${re
 /** The saved platoons, with the same Open and Record sheet buttons the 'Mechs have. Nothing is shown when there are none. */
 export function InfantrySaved() {
   const [entries, setEntries] = useState<InfantryEntry[]>([]);
+  const [said, setSaid] = useState({ status: "", problem: "" });
   useEffect(() => {
     let live = true;
     void openInfantryStorage()
@@ -60,10 +63,16 @@ export function InfantrySaved() {
       live = false;
     };
   }, []);
+  /** The platoon as a MegaMekLab file, as its editor makes it. */
+  const downloadFile = async (record: InfantryRecord) => {
+    setSaid(await downloadForMegaMekLab((at) => toInfantryBlk(record, at)));
+  };
   if (entries.length === 0) return null;
   return (
     <>
       <h3 id="bt-saved-infantry">Your infantry platoons</h3>
+      <div role="status">{said.status}</div>
+      {said.problem !== "" && <p role="alert" className="bt-problem">{said.problem}</p>}
       <ul className="bt-list" aria-labelledby="bt-saved-infantry">
         {entries.map((entry) => {
           const record = entry.record;
@@ -81,6 +90,12 @@ export function InfantrySaved() {
                 <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${title}`} to={sheetHref(record.id)}>
                   Record sheet
                 </Link>
+                {/* A rulebook's listed platoon is not a construction, so it has no file to give. */}
+                {listedUnits(rulesetOf(record.editionId)) === undefined && (
+                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Download for MegaMekLab (.blk): ${title}`} onClick={() => { void downloadFile(record); }}>
+                    Download for MegaMekLab (.blk)
+                  </button>
+                )}
               </span>
             </li>
           );

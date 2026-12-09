@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, beforeAll, describe, expect, it, vi } from "vitest";
 import { loadCatalog } from "../../rules/catalog";
@@ -7,7 +9,23 @@ import { BASE, applyEditToDoc } from "../../rules/omni-core";
 import QuirksPanel from "./QuirksPanel";
 import type { QuirksPanelProps } from "./QuirksPanel";
 
-afterEach(cleanup);
+// A device store that takes nothing while `broken` is on.
+const device = vi.hoisted(() => ({ broken: false }));
+vi.mock("../quirkStorage", async (importOriginal) => {
+  const real = await importOriginal<typeof import("../quirkStorage")>();
+  return {
+    openQuirkStorage: async () => {
+      const storage = await real.openQuirkStorage();
+      const fail = () => Promise.reject(new Error("no room"));
+      return device.broken ? { list: () => storage.list(), save: fail, remove: fail } : storage;
+    },
+  };
+});
+
+afterEach(() => {
+  device.broken = false;
+  cleanup();
+});
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -129,6 +147,31 @@ describe("Custom quirks in the panel", () => {
     await waitFor(() => {
       expect(within(panel()).queryByLabelText("Rattles (Custom, 1 point)")).toBeNull();
     });
+  });
+});
+
+describe("A device store that fails", () => {
+  it("says the new quirk was not saved, and keeps what was typed", async () => {
+    device.broken = true;
+    show();
+    const form = within(panel()).getByRole("group", { name: "Create a quirk" });
+    fireEvent.change(within(form).getByLabelText("Name"), { target: { value: "Squeaks" } });
+    fireEvent.change(within(form).getByLabelText("Effect"), { target: { value: "Loudly." } });
+    expect(within(panel()).queryByRole("alert")).toBeNull();
+    fireEvent.click(within(form).getByRole("button", { name: "Create quirk" }));
+    expect((await within(panel()).findByRole("alert")).textContent).toBe("This device could not save the quirk.");
+    expect(within(form).getByLabelText<HTMLInputElement>("Name").value).toBe("Squeaks");
+  });
+});
+
+describe("Two quirks on one weapon", () => {
+  it("have a gap between their Remove buttons", () => {
+    const scss = readFileSync(join(import.meta.dirname, "../classic.scss"), "utf8");
+    expect(scss).toMatch(/\.bt-quirks__weapons li > \.bt-quirks__carried \+ \.bt-quirks__carried \{\s*margin-top: var\(--sr-space-2\);/);
+    show({ weapons: [{ id: "a", label: "PPC (Left Arm)", quirks: ["accurate", "imp_cooling"] }] });
+    const rows = within(panel()).getAllByRole("button", { name: /from PPC \(Left Arm\)$/ }).map((b) => b.parentElement);
+    expect(rows[0]?.nextElementSibling).toBe(rows[1]);
+    for (const row of rows) expect(row?.className).toBe("bt-quirks__carried");
   });
 });
 

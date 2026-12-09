@@ -19,6 +19,8 @@ import type { VehicleMordelImport } from "../vehicle/mordel";
 import { vehicleOmni } from "../vehicle/omni";
 import type { VehicleRecord } from "../vehicle/vehicle";
 import type { Catalog } from "../catalog";
+import { fromSvBlk, isSvBlk, toSvBlk } from "../support-vehicle/blk";
+import type { SupportVehicleRecord } from "../support-vehicle/sv";
 
 const root = process.env["MM_DATA"];
 
@@ -70,6 +72,16 @@ function asHeld(made: VehicleMordelImport & { ok: true }, catalog: Catalog): Veh
   const config = chassis.configurations[0];
   return (config && vehicleOmni.resolve(chassis, config.id)) ?? made.record;
 }
+
+/** What a Support Vehicle's round trip must keep: everything but the ids. */
+const svShape = (r: SupportVehicleRecord) => ({
+  name: `${r.name.chassis} | ${r.name.model}`,
+  basics: `${r.motive} ${String(r.tons)} ${String(r.cruise)} ${r.techBase} ${String(r.year)} ${String(r.rulesLevel)} ${r.structure.rating} ${r.structure.mods.join("+")}`,
+  parts: `${JSON.stringify(r.engine)} fuel ${String(r.fuelTons)} ${String(r.listedFuelPoints)} turret ${String(r.turret)} ${r.fireControl} sinks ${String(r.heatSinks.count)} ${JSON.stringify(r.omniBase ?? null)}`,
+  armor: `${String(r.armor.bar)} ${r.armor.rating} ${JSON.stringify(Object.entries(r.armor.points).sort())}`,
+  quirks: JSON.stringify([r.quirks ?? [], r.mounts.flatMap((m) => (m.quirks ?? []).map((q) => `${q}@${m.location}:${m.equipmentId ?? m.name}`)).sort()]),
+  mounts: r.mounts.map((m) => JSON.stringify(Object.entries(m).filter(([key]) => key !== "id" && key !== "quirks").sort())).sort().join(" "),
+});
 
 /** A vehicle file's item names, marks and sizes taken off, in lower case. */
 const blkNames = (text: string): string[] =>
@@ -327,5 +339,78 @@ describe.runIf(root !== undefined)("the MegaMek unit files", () => {
       ...top(notes).slice(0, 80),
     ];
     if (report) writeFileSync(`${report}.blk.txt`, lines.join("\n"));
+  }, 600_000);
+
+  it("Support Vehicle files (.blk)", async () => {
+    const catalog = await loadCatalog();
+    const files = ["vehicles", "convfighter"].flatMap((dir) => filesUnder(join(root ?? "", "data", "mekfiles", dir), ".blk")).filter((file) => isSvBlk(readFileSync(file, "utf8")));
+    const read = (text: string) => fromSvBlk(text, catalog, "total-warfare", "2026-12-08T00:00:00.000Z", () => "id");
+    const texts = files.map((file) => readFileSync(file, "utf8"));
+    const known = new Set([...Object.keys(MEGAMEK_ALIASES).map((k) => k.slice(k.indexOf("|") + 1).toLowerCase()), ...Object.values(MEGAMEK_INTERNAL).map((n) => n.toLowerCase()), ...texts.flatMap(blkNames)]);
+    let ok = 0;
+    let same = 0;
+    let mounts = 0;
+    let missed = 0;
+    let writtenLines = 0;
+    const [failed, unmatched, strangers, diffs, notes, warnings] = [0, 1, 2, 3, 4, 5].map(() => new Map<string, number>()) as [Map<string, number>, Map<string, number>, Map<string, number>, Map<string, number>, Map<string, number>, Map<string, number>];
+    const examples = new Map<string, string[]>();
+    const count = (m: Map<string, number>, k: string) => m.set(k, (m.get(k) ?? 0) + 1);
+    const quirks = quirkTally();
+    for (const [at, file] of files.entries()) {
+      const made = read(texts[at] ?? "");
+      if (!made.ok) {
+        count(failed, made.message);
+        continue;
+      }
+      ok += 1;
+      for (const n of made.notes) count(notes, n.replace(/\d+(\.\d+)?/g, "N"));
+      for (const m of made.record.mounts) {
+        mounts += 1;
+        if (m.equipmentId === null) {
+          missed += 1;
+          count(unmatched, m.name);
+        }
+      }
+      const out = toSvBlk(made.record, catalog);
+      for (const w of out.warnings) count(warnings, w.replace(/\d+(\.\d+)?/g, "N"));
+      for (const n of blkNames(out.text)) {
+        writtenLines += 1;
+        if (!known.has(n)) count(strangers, n);
+      }
+      if (report && process.env["MM_DUMP"] && file.endsWith(process.env["MM_DUMP"])) writeFileSync(`${report}.dump.sv.blk`, out.text);
+      quirks.add(file, blkQuirks(texts[at] ?? ""), blkQuirks(out.text), made.notes);
+      const back = read(out.text);
+      if (!back.ok) {
+        count(diffs, `rewrite failed: ${back.message}`);
+        continue;
+      }
+      const a = svShape(made.record);
+      const b = svShape(back.record);
+      const differs = (Object.keys(a) as (keyof typeof a)[]).filter((k) => a[k] !== b[k]);
+      if (differs.length === 0) same += 1;
+      for (const k of differs) {
+        count(diffs, k);
+        if ((examples.get(k)?.length ?? 0) < Number(process.env["MM_EXAMPLES"] ?? 12)) examples.set(k, [...(examples.get(k) ?? []), `${file.split(/[\\/]/).pop() ?? ""}: ${a[k]}  ->  ${b[k]}`]);
+      }
+    }
+    const top = (m: Map<string, number>) => [...m].sort((a, b) => b[1] - a[1]).map(([k, v]) => `  ${String(v)}  ${k}`);
+    const lines = [
+      `support vehicles: ${String(ok)} of ${String(files.length)} read; ${String(missed)} of ${String(mounts)} mounts unmatched`,
+      `names written that MegaMek does not know: ${String([...strangers.values()].reduce((a, b) => a + b, 0))} of ${String(writtenLines)} lines (${String(strangers.size)} names)`,
+      ...top(strangers).slice(0, 40),
+      ...quirks.lines(),
+      `round trip: ${String(same)} of ${String(ok)} the same after writing and reading back; fields that differ:`,
+      ...top(diffs),
+      ...[...examples].flatMap(([k, v]) => [`  e.g. ${k}:`, ...v.map((x) => `    ${x}`)]),
+      "failures:",
+      ...top(failed),
+      `unmatched names (${String(unmatched.size)}):`,
+      ...top(unmatched),
+      "notes, by kind:",
+      ...top(notes).slice(0, 60),
+      "warnings on writing, by kind:",
+      ...top(warnings).slice(0, 60),
+    ];
+    if (report) writeFileSync(`${report}.sv.txt`, lines.join("\n"));
   }, 600_000);
 });

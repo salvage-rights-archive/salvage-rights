@@ -6,6 +6,7 @@
 import { ARMOR, VEHICULAR_STEALTH } from "../../data/chassis";
 import { LARGE_VEHICLE_ENGINE } from "../../data/vehicle";
 import type { Catalog, EquipmentRow } from "../catalog";
+import { CARGO_BAYS, decimal, readBlocks } from "../megamek/blocks";
 import { machineGunArrayName, megamekName, megamekRow, spellings } from "../megamek/names";
 import { loadedAsOf, munitionName, standardAmmoOf } from "../megamek/munitions";
 import { MEGAMEK_LEVELS, NO_YEAR, commonWarnings } from "../megamek/export-notes";
@@ -25,13 +26,6 @@ const ENGINE_CODES: Record<string, string> = { "0": "Fusion", "1": "Internal Com
 /** MegaMek's armor codes (its EquipmentType T_ARMOR_ numbers; 1 and 6 checked against the API: Ferro-Fibrous, Heavy Ferro-Fibrous), as Mordel's
  * words. 22 is the vehicles' stealth armor (TO:AUE p. 92), not the 'Mech kind (8). 43 to 51 are a support vehicle's armor by its barrier rating,
  * which a combat vehicle does not wear: left unknown, so the note says so. */
-/** MegaMek's cargo bay transporters: our row, and the cargo a ton of bay holds (TechManual p. 239). */
-const CARGO_BAYS: Record<string, { row: string; factor: number }> = {
-  cargobay: { row: "Cargo, Standard", factor: 1 },
-  liquidcargobay: { row: "Cargo, Liquid", factor: 0.91 },
-  insulatedcargobay: { row: "Cargo, Insulated", factor: 0.87 },
-};
-
 const ARMOR_CODES: Record<string, string> = {
   "0": "Standard",
   "1": "Ferro-Fibrous",
@@ -74,31 +68,6 @@ const SECTIONS: [string, string][] = [
   ["rotor equipment", "RO"],
   ["body equipment", "BD"],
 ];
-
-/** Every <Tag> block, by its tag in lower case, as its lines (trimmed, the empty ones dropped). */
-function readBlocks(text: string): Map<string, string[]> {
-  const blocks = new Map<string, string[]>();
-  let open: string | undefined;
-  let lines: string[] = [];
-  for (const raw of text.split(/\r?\n/)) {
-    const line = raw.trim();
-    if (line.startsWith("#") && open === undefined) continue;
-    const close = /^<\/(.+)>$/.exec(line);
-    if (close && open !== undefined && close[1]?.toLowerCase() === open) {
-      blocks.set(open, lines);
-      open = undefined;
-      continue;
-    }
-    const start = /^<([^/>][^>]*)>$/.exec(line);
-    if (start && open === undefined) {
-      open = (start[1] ?? "").toLowerCase();
-      lines = [];
-      continue;
-    }
-    if (open !== undefined && line !== "") lines.push(line);
-  }
-  return blocks;
-}
 
 /** MegaMek's location abbreviations as its <weaponQuirks> lines use them (a vehicle with two turrets names them front and rear; a
  * VTOL's turret is its chin turret), each with its equipment block and our location. */
@@ -155,7 +124,7 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
   const one = (tag: string) => blocks.get(tag)?.[0];
   const unitType = one("unittype") ?? "";
   if (!/^(tank|vtol|largesupporttank|supporttank|supportvtol)$/i.test(unitType)) {
-    return { ok: false, message: unitType ? `This file holds a ${unitType} unit, and only a combat vehicle can be opened here.` : "That file names no unit type, so it is not a Mordel vehicle file we can read." };
+    return { ok: false, message: unitType ? `This file holds a ${unitType} unit. We cannot open that kind of file.` : "That file names no unit type, so it is not a Mordel vehicle file we can read." };
   }
   if (/support/i.test(unitType)) return { ok: false, message: "This file holds a support vehicle. Support vehicles are built on their own page and cannot be read from a file yet." };
   const notes: string[] = [];
@@ -237,6 +206,11 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
     const standard = row.kind === "ammunition" ? standardAmmoOf(itemName, row, catalog) : undefined;
     const steps = size !== undefined && Number.isFinite(size) && size > 0 && row.amount ? { stacks: { count: size / row.amount.step } } : {};
     equipment.push({ name: row.name, row_id: row.id, location, technology, ...fixed, ...marks, ...steps, ...(standard ? { loaded_as: standard.id } : {}), ...extra });
+    // MegaMek's one MASH line gives the theaters; ours are the core unit, which has one, and the added theaters (TechManual p. 228).
+    if (row.id.startsWith("mash-core-unit-") && size !== undefined && Number.isInteger(size) && size > 1) {
+      const theater = catalog.byId(row.id.replace("mash-core-unit-", "mash-added-theater-"));
+      if (theater) for (let i = 1; i < size; i += 1) equipment.push({ name: theater.name, row_id: theater.id, location, technology, ...fixed, ...marks, ...extra });
+    }
   };
   for (const [tag, code] of SECTIONS) for (const line of blocks.get(tag) ?? []) add(line, code);
   // MegaMek writes a line for each vehicular jump jet; the book makes them one item of so many jets, in one slot (TO:AUE p. 160). Pods and fixed jets stay apart.
@@ -326,8 +300,11 @@ function convertBlk(text: string, catalog: Catalog, editionId: string, now: stri
     const there = record.mounts.filter((m) => place !== undefined && (own(sides_, m.location) ?? m.location) === place[2] && ((row !== undefined && m.equipmentId === row.id) || m.name.toLowerCase() === wanted));
     const before = lineName(lines[q.slot] ?? "") === wanted ? lines.slice(0, q.slot).filter((line) => lineName(line) === wanted).length : 0;
     const mount = lines.some((line) => lineName(line) === wanted) ? (there[before] ?? there[0]) : undefined;
-    if (mount) mount.quirks = [...(mount.quirks ?? []), q.id];
-    else notes.push(noSuchWeaponNote(q));
+    if (!mount) notes.push(noSuchWeaponNote(q));
+    else {
+      mount.quirks = [...(mount.quirks ?? []), q.id];
+      if (lineName(lines[q.slot] ?? "") !== wanted) notes.push(`A weapon quirk (${q.id}) names ${q.weapon} in ${q.location} slot ${String(q.slot)}, but that slot does not hold it; it went to the first ${q.weapon} in ${q.location}. Check it.`);
+    }
   }
   record.notes["source"] = "Imported from a mordel.net vehicle file (.blk).";
   // The API's own wording about its answer does not fit a file: the heat sinks were set just above, and the file's bins are tons, not shots.
@@ -382,8 +359,6 @@ const SUPER_HEAVY_BLOCKS: [string, string][] = [
   ["Rear Left Equipment", "bl"],
   ["Rear Equipment", "b"],
 ];
-
-const decimal = (n: number) => (Number.isInteger(n) ? n.toFixed(1) : String(Math.round(n * 1000) / 1000));
 
 /** The turret blocks: a VTOL's turret block is its chin turret; a dual turret's rear turret (our second) comes before its front one. */
 function turretBlocks(vtol: boolean, turret: boolean, dual: boolean, chin: boolean): [string, string][] {
@@ -466,8 +441,10 @@ export function toBlk(record: VehicleRecord, catalog: Catalog): { fileName: stri
   const sponsons = sponsonSides(superHeavy);
   const abbrs = quirkPlaces(vtol, dual);
   const weaponQuirks: WeaponQuirkLine[] = [];
+  let theaters = record.mounts.filter((m) => m.equipmentId?.startsWith("mash-added-theater-")).length;
+  if (theaters > 0 && !record.mounts.some((m) => m.equipmentId?.startsWith("mash-core-unit-"))) warnings.push("MegaMek has no added MASH theater without a core unit, so these theaters are not written.");
   for (const m of record.mounts) {
-    if (carried.has(m)) continue;
+    if (carried.has(m) || m.equipmentId?.startsWith("mash-added-theater-")) continue;
     const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
     const stem = stemOf(m.equipmentId ?? "");
     // The dual and chin turrets are said by the blocks themselves; MegaMek has no item for them.
@@ -493,6 +470,9 @@ export function toBlk(record: VehicleRecord, catalog: Catalog): { fileName: stri
       if (half && left >= 0.5) list?.push(`${megamekName(half)}${marks}`);
     } else if (stem === "vehicular-jump-jets") {
       for (let i = 0; i < (m.amount ?? 1); i += 1) list?.push(`${megamekName(row)}${marks}`);
+    } else if (stem === "mash-core-unit") {
+      list?.push(`${megamekName(row)}${marks}:SIZE:${decimal(1 + theaters)}`);
+      theaters = 0;
     } else if (stem === "environmental-sealing") {
       // MegaMek's vehicle item is the chassis modification; its "Environmental Sealing" is another item.
       list?.push(`Environmental Sealed Chassis${marks}`);

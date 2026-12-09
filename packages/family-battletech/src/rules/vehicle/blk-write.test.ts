@@ -226,9 +226,33 @@ describe("design quirks in a .blk file", () => {
     expect(made.notes).toContain("A weapon quirk (accurate) names PPC in RR slot 0, where the file has no such weapon; it is left out.");
   });
 
+  it("says so where a weapon quirk's slot does not hold the weapon it names, and gives it to the first one there", () => {
+    const base = written(tank({ mounts: [mount("medium-laser-is", "t"), mount("ac-5-is", "t")] }));
+    const lines = block(base, "Turret Equipment") ?? [];
+    const laser = lines[0] ?? "";
+    const made = read(`${base}\n<weaponQuirks>\naccurate:TU:1:${laser}\ninaccurate:TU:7:${laser}\n</weaponQuirks>\n`);
+    expect(made.record.mounts.find((m) => m.equipmentId === "medium-laser-is")?.quirks).toEqual(["accurate", "inaccurate"]);
+    for (const slot of ["1", "7"]) {
+      const id = slot === "1" ? "accurate" : "inaccurate";
+      expect(made.notes).toContain(`A weapon quirk (${id}) names ${laser} in TU slot ${slot}, but that slot does not hold it; it went to the first ${laser} in TU. Check it.`);
+    }
+  });
+
+  it("says nothing of the slot where it holds the weapon", () => {
+    expect(read(written(quirked())).notes.filter((note) => note.includes("weapon quirk"))).toEqual([]);
+  });
+
   it("writes nothing for a quirk MegaMek has no code for, and warns", () => {
     const { text, warnings } = toBlk(tank({ quirks: [{ id: "slow_traverse" }] }), catalog);
     expect(text).not.toContain("slow_traverse");
     expect(warnings).toContain("Slow Traverse has no MegaMek code, so it is not in the file.");
+  });
+});
+
+describe("a hand-held searchlight", () => {
+  it("is not the mounted one, and goes back into the file as it was", () => {
+    const record = tank({ mounts: [mount("searchlight-handheld-is", "f"), mount("searchlight-is", "b")] });
+    expect(block(written(record), "Front Equipment")).toEqual(["HHSearchlight"]);
+    expect(again(record).mounts.map((m) => `${String(m.equipmentId)}@${m.location}`).sort()).toEqual(["searchlight-handheld-is@f", "searchlight-is@b"]);
   });
 });

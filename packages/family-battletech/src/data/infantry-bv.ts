@@ -1,5 +1,6 @@
 // Conventional Infantry Weapons BV Table (TechManual Infantry Tables v4.1, replacement pages 4-8, read against the page images), keyed by catalog id without its tech-base suffix. Figures only.
 export const INFANTRY_WEAPON_BV: Record<string, number> = {
+  "inf-rifle-striker-carbine": 0.29, // Handbook: House Liao p.147
   "inf-bow-compound": 0.01,
   "inf-bow-daikyu": 0.01,
   "inf-bow-longbow": 0.01,

@@ -54,7 +54,7 @@ describe("found in the review of the quirk work", () => {
 
   // The owner's ruling: a targeting system is equipment, whatever unit carries it. A design trait stays the design's.
   it("lets any kind of unit take a magazine targeting system, and only a 'Mech a design trait", () => {
-    for (const row of APOCRYPHAL) expect(row.units, row.id).toEqual(row.apocryphal?.equipment ? ["mech", "industrialmech", "vehicle"] : ["mech"]);
+    for (const row of APOCRYPHAL) expect(row.units, row.id).toEqual(row.apocryphal?.equipment ? ["mech", "industrialmech", "vehicle", "fixed-wing", "airship"] : ["mech"]);
     const tank = hephaestusPrime();
     tank.rulesLevel = "licensed-noncanon";
     tank.quirks = [{ id: "apo_tts_sloane_220" }];

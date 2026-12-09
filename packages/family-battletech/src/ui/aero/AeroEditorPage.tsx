@@ -2,11 +2,14 @@
 // (for Undo and Redo), derives everything else from the current record, and hands each panel what it shows and an `onEdit(change)`
 // callback. The unit is built under one edition and the panels show only what that edition builds; the check beside it speaks for that
 // edition and can also speak for another ("Check under") without touching the unit.
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router";
 import { aeroEditionName } from "../../data/aero";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
+import { toAeroBlk } from "../../rules/aero-blk";
+import { conversionAlert } from "../../rules/megamek/export-notes";
+import { CopyNotes } from "../editor/CopyAction";
 import { fighterKind, fighterTally, locationsOf, vessel, vesselGroup } from "../../rules/aero";
 import type { AeroRecord } from "../../rules/aero";
 import { checkAero } from "../../rules/aero-checks";
@@ -20,7 +23,7 @@ import type { OnChassis } from "../editor/OmniBar";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
 import AeroBoundary from "./AeroBoundary";
 import AeroOfficialPanel, { AeroOfficialBadge } from "./AeroOfficial";
-import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
+import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadText } from "../storage";
 import { CraftPanel, WeaponsPanel, arcDomId, mountDomId } from "./AeroArcs";
 import AeroFindings from "./AeroFindings";
 import AeroBvPanel from "./AeroBvPanel";
@@ -126,6 +129,7 @@ export function targetFor(where: AeroFinding["where"], record: AeroRecord): stri
 function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?: string; catalog: Catalog; storage: AeroStorage }) {
   const { record: doc, saved, dirty, canUndo, canRedo, apply, reset, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory<Doc>(initial, (d) => (isOmni(d) ? storage.saveChassis(d) : storage.save(d)));
   const [weightOpen, setWeightOpen] = useState(false);
+  const headingRef = useRef<HTMLHeadingElement>(null);
   /** An OmniFighter chassis shows one of its configurations, or the base, as a record; this is which. */
   const [selected, setSelected] = useState<string>(() => (isOmni(initial) ? (startAt === BASE || initial.configurations.some((c) => c.id === startAt) ? (startAt ?? BASE) : (primaryOf(initial)?.id ?? BASE)) : ""));
   const [comparing, setComparing] = useState(false);
@@ -208,7 +212,7 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
           <Link className="bt-back" to={AERO_HOME}>
             <span aria-hidden="true">&larr; </span>Your AeroTech units
           </Link>
-          <h1 tabIndex={-1}>{title || "Unnamed unit"}</h1>
+          <h1 ref={headingRef} tabIndex={-1}>{title || "Unnamed unit"}</h1>
           <p className="bt-hint">Built under: {aeroEditionName(record.editionId)}</p>
           <p>
             <AeroOfficialBadge record={record} />
@@ -245,6 +249,19 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
             }}
           >
             Export
+          </button>
+          {/* The unit on screen as a MegaMekLab file; an OmniFighter configuration marks its pods. */}
+          <button
+            type="button"
+            className="bt-button bt-button--secondary"
+            onClick={() => {
+              const file = toAeroBlk(record, catalog);
+              downloadText(file.fileName, file.text);
+              setStatus("Download for MegaMekLab started.");
+              setAlert(conversionAlert(file.warnings));
+            }}
+          >
+            Download for MegaMekLab (.blk)
           </button>
           {offered && (
             <button type="button" className="bt-button bt-button--secondary" onClick={() => { void makeOmni(); }}>
@@ -283,6 +300,7 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
       <div className="bt-editor__info">
         {weightOpen && tally && <WeightLines lines={tally.lines} />}
         {dirty && <p className="bt-hint">You have changes that are not saved.</p>}
+        <CopyNotes headingRef={headingRef} />
       </div>
 
       {chassis && (
