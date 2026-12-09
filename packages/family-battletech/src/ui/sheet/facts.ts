@@ -10,7 +10,8 @@ import { bv1Beside } from "../../rules/bv-both";
 import { BV_METHOD } from "../../data/bv";
 import { unitCost } from "../../rules/cost";
 import { changedSinceImport } from "../../rules/mordel";
-import { levelOfRecord, levelRow } from "../../rules/levels";
+import { levelOfRecord, levelRow, ratedLevel } from "../../rules/levels";
+import { runChecks } from "../../rules/checks";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import type { GameId } from "../../data/rulesets";
 import { jumpPackMP } from "../../rules/bv1";
@@ -241,7 +242,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     techBase: Object.hasOwn(TECH_BASE_NAMES, record.techBase) ? (TECH_BASE_NAMES[record.techBase] ?? record.techBase) : record.techBase,
     edition: editionLine(record.editionId, ruleset),
     ...(figureLabel === undefined ? {} : { bvLabel: figureLabel }),
-    level: asksLevels(ruleset) ? levelRow(record.omni ? configurationLevel(record, catalog) : levelOfRecord(record, catalog), ruleset).label : undefined,
+    level: asksLevels(ruleset) ? levelRow(record.omni ? configurationLevel(record, catalog) : ratedLevel(levelOfRecord(record, catalog), runChecks(record, catalog)), ruleset).label : undefined,
     year: printedYear === undefined ? undefined : String(printedYear),
     ...(engine === undefined ? {} : { engine }),
     inventory: gothic && options.dazzle === true ? withDazzle(lines) : lines,

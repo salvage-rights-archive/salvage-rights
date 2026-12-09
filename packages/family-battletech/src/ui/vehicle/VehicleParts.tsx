@@ -6,7 +6,8 @@ import { useState } from "react";
 import { MOTIVE_CITE, SUPER_HEAVY } from "../../data/vehicle";
 import { bookName } from "../../data/editions";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
-import { DEFAULT_LEVEL, techBaseChoices } from "../../rules/levels";
+import { DEFAULT_LEVEL, levelAtLeast, techBaseChoices } from "../../rules/levels";
+import { FLATBED_CITE, NO_ENGINE, canBeFlatbed, setFlatbed } from "../../rules/vehicle/vehicle";
 import { omniLinkOf } from "../../rules/omni-core";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import { turretFiguresOf } from "../../rules/vehicle/omni";
@@ -199,6 +200,12 @@ export function IdentityPanel({ record, onEdit, fixed = false }: PartProps) {
           </label>
         )}
         {link?.isBase === true && record.turret && record.motive !== "vtol" && <TurretCapacityField record={record} onEdit={onEdit} />}
+        {!onChassis && canBeFlatbed(record) && (record.flatbed === true || levelAtLeast(level, "advanced")) && (
+          <label className="bt-check bt-grid__wide" htmlFor="field-flatbed">
+            <input id="field-flatbed" type="checkbox" checked={record.flatbed === true} onChange={(event) => { onEdit((d) => { setFlatbed(d, event.target.checked); }); }} />
+            {`Flatbed (a trailer with no engine, cargo carried outside; no armor or environmental sealing). ${bookName(FLATBED_CITE.book)}, p. ${String(FLATBED_CITE.page)}.`}
+          </label>
+        )}
       </div>
     </section>
   );
@@ -214,12 +221,12 @@ export function EnginePanel({ record, onEdit, fixed = false }: PartProps) {
     <section className="bt-panel" aria-labelledby="vehicle-engine">
       <h2 id="vehicle-engine">Engine</h2>
       <div className="bt-grid">
-        <NumberField id="field-cruise" label="Cruising MP" value={record.cruise} min={1} disabled={fixed} onValid={(v) => { onEdit((d) => void (d.cruise = v ?? d.cruise), "cruise"); }} />
+        <NumberField id="field-cruise" label="Cruising MP" value={record.cruise} min={record.engine.type === NO_ENGINE ? 0 : 1} disabled={fixed} onValid={(v) => { onEdit((d) => void (d.cruise = v ?? d.cruise), "cruise"); }} />
         <SelectField
           id="field-engine"
           label="Engine"
           value={record.engine.type}
-          options={engineChoices(record).map(([value, label]) => ({ value, label }))}
+          options={[...engineChoices(record).map(([value, label]) => ({ value, label })), ...(record.engine.type === NO_ENGINE ? [{ value: NO_ENGINE, label: "None (a trailer)" }] : [])]}
           disabled={fixed}
           onChange={(v) => {
             onEdit((d) => {

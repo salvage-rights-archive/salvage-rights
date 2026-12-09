@@ -698,7 +698,7 @@ export default function HomePage() {
         if (opened) {
           // Every .blk family but the combat vehicle (./megamekImport.ts): saved in its own store and opened in its editor with the import notes.
           const result = await opened;
-          if (result.ok) void navigate(result.href, { state: { notes: result.notes } });
+          if (result.ok) void navigate(result.href, { state: { notes: result.notes, listedOffer: result.listedOffer } });
           else message = result.message;
         } else if (kind === "blk") {
           // A vehicle file: saved in the vehicle store (the vehicle editor opens saved vehicles only) and opened there with the import notes.

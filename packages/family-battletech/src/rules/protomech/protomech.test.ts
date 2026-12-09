@@ -80,7 +80,9 @@ describe("the rules check", () => {
     const early = { ...delphyne(), year: 3050 };
     expect(has(early, "year")).toBe(true);
     const prototype = { ...delphyne(), year: 3057 };
-    expect(has(prototype, "level")).toBe(true);
+    // Set lower, the unit is raised for the items it mounts in their prototype years, in place of the level error.
+    expect(checkProto(prototype, catalog).some((f) => f.raisedTo === "experimental")).toBe(true);
+    expect(has(prototype, "level")).toBe(false);
     expect(has({ ...prototype, rulesLevel: "experimental" as const }, "level")).toBe(false);
   });
 

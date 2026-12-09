@@ -190,7 +190,12 @@ const crewCheck: AeroCheck = {
   },
 };
 
-/** Bay doors: more than the edition allows, and bays with fewer doors than it asks. */
+/** Bays of a small craft or DropShip whose need for a door the books do not settle: TechManual p. 196 asks one of a transport bay "for any unit type other
+ * than infantry", and its Bay Door entry (p. 209) of bays that carry units other than infantry or battle armor. Neither clearly covers cargo. */
+const DOOR_UNSETTLED = (kind: string): boolean => kind.startsWith("cargo") || kind.startsWith("battle-armor");
+
+/** Bay doors: more than the edition allows, and bays with fewer doors than it asks. A capital ship's one door for any transport bay is printed as a must
+ * (Strategic Operations: Advanced Aerospace Rules p. 143), so it stays an error. */
 const doorCheck: AeroCheck = {
   id: "doors",
   run({ record, catalog }) {
@@ -200,7 +205,10 @@ const doorCheck: AeroCheck = {
     const page = pageFor(record, CRAFT_FIGURES.doors, CAPITAL_FIGURES.doors);
     const { counted, limit, withoutDoor } = v.doors;
     if (limit !== undefined && counted > limit) out.push({ check: "doors", level: "error", message: `${plural(counted, "door")} are counted against the most ${aeroEditionName(record.editionId)} allows, ${num(limit)}.`, where: { field: "bays" }, ...withCite(page) });
-    if (withoutDoor.length > 0) out.push({ check: "doors", level: "error", message: `${withoutDoor.join(", ")} ${withoutDoor.length === 1 ? "needs" : "need"} a door.`, where: { field: "bays" }, ...withCite(page) });
+    const unsettled = craftKind(record) === undefined ? [] : withoutDoor.filter(DOOR_UNSETTLED);
+    const required = withoutDoor.filter((kind) => !unsettled.includes(kind));
+    if (required.length > 0) out.push({ check: "doors", level: "error", message: `${required.join(", ")} ${required.length === 1 ? "needs" : "need"} a door.`, where: { field: "bays" }, ...withCite(page) });
+    if (unsettled.length > 0) out.push({ check: "doors", level: "warning", message: `${unsettled.join(", ")} ${unsettled.length === 1 ? "has" : "have"} no door. The book asks one of bays that carry units; whether this needs one is not settled.`, where: { field: "bays" }, ...withCite(page) });
     return out;
   },
 };
@@ -252,7 +260,8 @@ const systemsCheck: AeroCheck = {
       const cite = withCite(page(line.kind));
       const at = (message: string, level: "error" | "warning" = "error"): AeroFinding => ({ check: "systems", level, message, where: { field: "systems" }, ...cite });
       if (dates !== undefined && record.year !== null && record.year < dates.prototype) {
-        out.push(at(`${label} is not built before ${String(dates.prototype)}${figure?.beforeNote === undefined ? "" : `; ${figure.beforeNote}`}.`));
+        // A hardpoint before the K-F boom only warns: TO:AUE p. 116 dates the item from 2304, and IO:AE p. 113 builds the earlier collar the same way.
+        out.push(at(`${label} is not built before ${String(dates.prototype)}${figure?.beforeNote === undefined ? "" : `; ${figure.beforeNote}`}.`, line.kind === "docking-hardpoint" ? "warning" : "error"));
       }
       // The Inner Sphere lost some of this technology for a time; the book gives no such gap for the Clans.
       if (figure?.lost !== undefined && record.year !== null && record.techBase === "inner-sphere" && record.year >= figure.lost.from && record.year < figure.lost.back) {

@@ -12,7 +12,7 @@ import { svBv } from "../../rules/support-vehicle/bv";
 import { svOfficialState } from "../../rules/support-vehicle/checks";
 import { svCost } from "../../rules/support-vehicle/cost";
 import {
-  armorLocations, armorTons, assignedArmor, crewTally, engineTons, flankMP, fuelPoints, isAir, itemFacts, playCruise, playFlank, rangeKm, rowOf, sizeOf, structuralIntegrity, structurePoints, structureTons, svLocationName, svTally,
+  armorLocations, armorTons, assignedArmor, crewTally, engineTons, flankMP, flatCarWord, fuelPoints, hasMaglevCoupler, isAir, isFlatCar, itemFacts, playCruise, playFlank, rangeKm, rowOf, sizeOf, structuralIntegrity, structurePoints, structureTons, svLocationName, svTally,
 } from "../../rules/support-vehicle/sv";
 import type { SupportVehicleRecord } from "../../rules/support-vehicle/sv";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
@@ -144,7 +144,7 @@ export default function SvSheet({ record, catalog, textHeading, quirksInPlay = f
   const sheetKind = motive === undefined ? "ground" : motive.hasLargeSheet && sizeOf(record) === "large" ? "large-ground" : motive.sheet;
   const si = structuralIntegrity(record);
   const data: [string, string][] = [
-    ["Type", `${motive?.label ?? record.motive}, ${sizeOf(record)}${record.turret ? ", with a turret" : ""}`],
+    ["Type", `${motive?.label ?? record.motive}, ${sizeOf(record)}${record.turret ? ", with a turret" : ""}${isFlatCar(record) ? `, ${hasMaglevCoupler(record) ? "MagLev " : ""}${flatCarWord(record)}` : ""}`],
     ["Tonnage", `${String(record.tons)} tons`],
     ["Tech base", TECH[record.techBase]],
     ["Year", record.year === null ? "not set" : String(record.year)],
