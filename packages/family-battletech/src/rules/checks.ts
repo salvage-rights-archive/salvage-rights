@@ -34,7 +34,7 @@ import { apocryphalAt, buildsUnitType, fanMadeOpen, lendsStarLeague, levelThreeF
 import type { EditionRules } from "../data/master-rules";
 import { ALL_EDITIONS, editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
-import { ammoFamily, heatSinkTypeOf, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
+import { ammoFamily, heatSinkTypeOf, launcherFamily, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
 import { heatSinkMixAllowed, levelAtLeast, levelIn, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase } from "./levels";
 import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDates, superheavyPhase } from "./time";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -1233,7 +1233,7 @@ export function ammoShortfalls(rules: EditionRules, weapons: AmmoWeapon[], bins:
   for (const w of weapons) {
     const key = w.row.kind !== "ammunition" ? ammoOfWeapon(catalog, w.row.id) : undefined;
     if (key !== undefined && !kinds.has(key)) {
-      kinds.set(key, { first: w, name: w.row.name, weapon: stemOf(w.row.id), machineGun: /machine-gun$/.test(stemOf(w.row.id)), missiles: /^(lrm|srm|mml|atm)-/.exec(w.row.id)?.[1], carried: 0 });
+      kinds.set(key, { first: w, name: w.row.name, weapon: stemOf(w.row.id), machineGun: /machine-gun$/.test(stemOf(w.row.id)), missiles: /^(lrm|srm|mml|atm)-/.exec(w.row.id)?.[1] ?? (launcherFamily(w.row.id)?.feed === "atm" ? "atm" : undefined), carried: 0 });
     }
   }
   // Each bin goes to the kind whose own ammunition it is; any other special munition waits to be shared out.
