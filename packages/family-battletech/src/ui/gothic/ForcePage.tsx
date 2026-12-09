@@ -21,7 +21,7 @@ import { AbominationSheets } from "./AbominationSheet";
 import { bundleForce, downloadForces, fromForceFile, importConflicts, openGothicStorage, planForceImport } from "./storage";
 import type { ForceBundle, ForceEntry, GothicStorage, TakenIds } from "./storage";
 import { useGothicTheme } from "./theme";
-import { bvLabel, bvSpelled } from "../../data/editions";
+import { bvSpelled, bvWord } from "../../data/editions";
 
 const FORCES = `${GOTHIC_BASE}/force`;
 const mechName = (record: MechRecord) => `${record.name.chassis} ${record.name.model}`.trim();
@@ -476,7 +476,7 @@ function ForceBuilder({ initial, roster, storage, catalog }: { initial: GothicFo
     unit: (unitId) => { const u = unitOf(unitId); return u ? unitTitle(u) : undefined; },
   });
   const missing = [
-    ...force.mechs.filter((m) => !recordOf(m.recordId)).map(() => `A 'Mech in this force is no longer saved on this device, so its sheet and ${bvLabel("gothic", "mech")} are left out.`),
+    ...force.mechs.filter((m) => !recordOf(m.recordId)).map(() => `A 'Mech in this force is no longer saved on this device, so its sheet and ${bvWord("gothic", "mech")} are left out.`),
     ...force.units.filter((u) => !unitOf(u.unitId)).map(() => "An Abomination unit in this force is no longer saved on this device, so its sheet is left out."),
   ];
 

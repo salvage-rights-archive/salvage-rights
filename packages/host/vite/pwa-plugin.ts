@@ -89,6 +89,13 @@ const URLS = ${JSON.stringify(urls)};
 const OCR_PREFIX = ${JSON.stringify(OCR_CACHE_PREFIX)};
 const OCR_FOLDER = BASE + ${JSON.stringify(OCR_FOLDER)};
 
+// A page that navigates away cancels its own loads, and the browser then rejects the fetch this handler answers. Firefox reports the
+// rejection as the worker's own error ("A ServiceWorker intercepted the request and encountered an unexpected error", its run of the
+// Fourth Edition spec). A network error says what the rejection said, without turning a cancelled image into a worker failure.
+function networkError() {
+  return Response.error();
+}
+
 // The card reader's files: from the reader's own cache when the player has kept it, else from the network (never stored here).
 async function fromReaderCache(request) {
   for (const name of await caches.keys()) {
@@ -125,16 +132,19 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin || !url.pathname.startsWith(BASE)) return;
   if (url.pathname.startsWith(OCR_FOLDER)) {
-    event.respondWith(fromReaderCache(request));
+    event.respondWith(fromReaderCache(request).catch(networkError));
     return;
   }
   event.respondWith(
-    caches.open(CACHE).then(async (cache) => {
-      const exact = await cache.match(url.pathname === BASE ? SHELL : url.pathname);
-      if (exact) return exact;
-      if (request.mode === "navigate") return (await cache.match(SHELL)) || fetch(request);
-      return fetch(request);
-    }),
+    caches
+      .open(CACHE)
+      .then(async (cache) => {
+        const exact = await cache.match(url.pathname === BASE ? SHELL : url.pathname);
+        if (exact) return exact;
+        if (request.mode === "navigate") return (await cache.match(SHELL)) || fetch(request);
+        return fetch(request);
+      })
+      .catch(networkError),
   );
 });
 `;

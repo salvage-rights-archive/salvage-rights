@@ -6,7 +6,7 @@
 import { ARMOR, COCKPITS, ENGINE_TYPES, GYROS, HEAT_SINKS, MYOMER, STRUCTURE_TYPES, SUPERHEAVY } from "../data/chassis";
 import { DEFAULT_EDITION, EDITIONS, offeredEditions, editionName } from "../data/editions";
 import type { Edition } from "../data/editions";
-import { apocryphalIn, asksLevels, buildsUnitType, familyOffered, lendsStarLeague, levelReread, namesEras, onlyEditionsAllow, partListed, rowOffered, rulesetOf, techBaseOffered } from "../data/rulesets";
+import { apocryphalAt, asksLevels, buildsUnitType, familyOffered, lendsStarLeague, levelReread, namesEras, onLadder, onlyEditionsAllow, partListed, rowOffered, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import { copyName, fitToEdition, unclaim } from "./edition-fit";
@@ -77,12 +77,23 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
   }
   // The weight: the target's book may stop short of this one's heaviest 'Mechs (the superheavy band has no place in a book with its own rules).
   const limits = type.tonnage;
-  const weighsIn = (rules: Ruleset["rules"], editionId: string) =>
-    (record.tons >= limits.min && record.tons <= limits.max && record.tons % limits.step === 0) ||
-    apocryphalIn(editionId).has(`weight:${String(record.tons)}`) ||
-    (type.superheavy === true && rules === undefined && record.tons >= SUPERHEAVY.minTons && record.tons <= SUPERHEAVY.maxTons && record.tons % SUPERHEAVY.step === 0);
+  // The weights a book builds: its own range where it prints one (the Fourth Edition's 10 to 100 tons, p. 40), else the 'Mech type's.
+  const rangeOf = (rules: Ruleset["rules"]) => rules?.tonnage ?? limits;
+  // A weight an older book printed counts only where the record's own level reaches the offer (Licensed non-canon): below it the copy reports the
+  // weight the book does not build, and the player raises the level to keep it (design 8).
+  const weighsIn = (rules: Ruleset["rules"], editionId: string, level: MechRecord["rulesLevel"]) => {
+    const range = rangeOf(rules);
+    return (
+      (record.tons >= range.min && record.tons <= range.max && record.tons % range.step === 0) ||
+      apocryphalAt(`weight:${String(record.tons)}`, editionId, level) !== undefined ||
+      (type.superheavy === true && rules === undefined && record.tons >= SUPERHEAVY.minTons && record.tons <= SUPERHEAVY.maxTons && record.tons % SUPERHEAVY.step === 0)
+    );
+  };
   // Only a weight the source allows is listed: a weight neither allows is the source's own finding, not a difference between the books.
-  if (weighsIn(rulesetOf(record.editionId).rules, record.editionId) && !weighsIn(target.rules, targetEditionId)) add(`${record.tons} tons`, `${name} builds ${type.label}s of ${limits.min} to ${limits.max} tons.`);
+  if (weighsIn(rulesetOf(record.editionId).rules, record.editionId, record.rulesLevel) && !weighsIn(target.rules, targetEditionId, record.rulesLevel)) {
+    const range = rangeOf(target.rules);
+    add(`${record.tons} tons`, `${name} builds ${type.label}s of ${range.min} to ${range.max} tons.`);
+  }
   // The body and the options.
   const body = configurationOf(record.configuration);
   if (body && !partListed("configuration", record.configuration, target)) add(`${body.name} body`);
@@ -137,7 +148,13 @@ export function copyToEdition(record: MechRecord, targetEditionId: string, catal
   unclaim(copy);
   fitToEdition(copy);
   // An edition that asks for levels gets the lowest that takes everything the copy carries (the source's own where the source asked for levels too).
-  if (asksLevels(rulesetOf(targetEditionId)) && (levelReread(rulesetOf(record.editionId), rulesetOf(targetEditionId)) || copy.rulesLevel === undefined)) copy.rulesLevel = lowestLevelFor(copy, catalog);
+  // A source whose book marks no levels keeps the level its player chose, read on the target's ladder: the box's Level One is the 1998 book's Level Two,
+  // and its Licensed non-canon switch is the same switch there, so a 10- or 15-ton 'Mech stays at Level One and is told what that edition builds (design 8).
+  const source = rulesetOf(record.editionId);
+  const target = rulesetOf(targetEditionId);
+  if (asksLevels(target) && (levelReread(source, target) || copy.rulesLevel === undefined)) {
+    copy.rulesLevel = asksLevels(source) ? lowestLevelFor(copy, catalog) : onLadder(copy.rulesLevel ?? source.levels[0] ?? "standard", target);
+  }
   return { record: copy, lacks: [...lacksOf(record, targetEditionId, catalog), ...yearLack(copy, targetEditionId)] };
 }
 

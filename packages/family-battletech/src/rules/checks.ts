@@ -131,8 +131,9 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
   const where = { field: "tons" };
   const type = mechTypeOf(record);
-  const limits = type.tonnage;
   const rules = rulesetOf(record.editionId).rules;
+  // The edition's book may print a range of its own (the Fourth Edition's 10 to 100 tons, p. 40); otherwise the 'Mech type's range holds.
+  const limits = rules?.tonnage ?? type.tonnage;
   // Maximum Tech's very light 'Mechs (p. 64): 10 and 15 tons, a Level Three option of a BattleMech.
   // The level check says a very light 'Mech needs Level Three (one finding, not two), so the weight check accepts the tonnage at any level.
   const veryLight = type.id === "mech" && levelThreeRules(rulesetOf(record.editionId))?.options.veryLight.tons.includes(record.tons) === true;
@@ -147,7 +148,7 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
     out.push(
       finding("weight", "error", `${/^[AEIOU]/i.test(type.label) ? "An" : "A"} ${type.label} weighs ${limits.min} to ${limits.max} tons in steps of ${limits.step}${more}; ${num(record.tons)} is not allowed.`, {
         where,
-        cite: rules ? { book: rules.book, page: rules.checkPages["weight"] ?? rules.constructionPage } : record.tons > limits.max && type.superheavy === true ? SUPERHEAVY.cite : limits.cite,
+        cite: rules ? { book: rules.book, page: rules.checkPages?.["weight"] ?? rules.constructionPage } : record.tons > limits.max && type.superheavy === true ? SUPERHEAVY.cite : type.tonnage.cite,
       }),
     );
   }
@@ -174,11 +175,16 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
     out.push(finding("omni-pod-space", "note", `Pod space: ${tons(tidy(record.tons - total))}; open slots: ${open.length > 0 ? open.join(", ") : "none"}.`, { where, cite: tm(20) }));
   } else if (total < record.tons) {
     const unused = tons(tidy(record.tons - total));
-    // The book says a 'Mech's weight may not fall short of its tonnage, so the unused tons are an error there, a warning elsewhere.
+    // The book says a 'Mech's weight may not fall short of its tonnage, so the unused tons are an error there, a warning elsewhere. A book that
+    // sets no least weight for the parts (the Fourth Edition, p. 40) makes it a note and claims no rule.
+    const message =
+      rules === undefined || rules.underweight.level === "note"
+        ? `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${unused} is unused.`
+        : `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${unused} is unused, and ${rules.name} does not let a 'Mech weigh less than its tonnage.`;
     out.push(
-      rules
-        ? finding("weight", rules.underweight.level, `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${unused} is unused, and ${rules.name} does not let a 'Mech weigh less than its tonnage.`, { where, cite: { book: rules.book, page: rules.underweight.page } })
-        : finding("weight", "warning", `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${unused} is unused.`, { where, cite: tm(PAGE.weight) }),
+      rules === undefined
+        ? finding("weight", "warning", message, { where, cite: tm(PAGE.weight) })
+        : finding("weight", rules.underweight.level, message, { where, cite: { book: rules.book, page: rules.underweight.page } }),
     );
   }
   return out;

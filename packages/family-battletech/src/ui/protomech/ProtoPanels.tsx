@@ -23,7 +23,7 @@ import { OfficialMark, OfficialMarkPanel } from "../editor/Marks";
 import ProtoDiagram from "./ProtoDiagram";
 import { locationDomId, mountDomId, mountFor, pickerLabel, setChassis } from "./edit";
 import type { ProtoOnEdit } from "./edit";
-import { bvLabel, bvSpelled } from "../../data/editions";
+import { bvSpelled, bvWord } from "../../data/editions";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import { figureNotes } from "../vehicle/book";
 import { pageOf, protoBookUi } from "./book";
@@ -326,12 +326,12 @@ export function RatingPanel({ record, catalog }: { record: ProtoRecord; catalog:
   const cost = useMemo(() => protoCost(record, catalog), [record, catalog]);
   const weight = useMemo(() => tally(record, catalog), [record, catalog]);
   const book = protoBookUi(record.editionId);
-  const label = bvLabel(record.editionId, "protomech");
+  const label = bvWord(record.editionId, "protomech");
   return (
     <section className="bt-panel bt-calc" aria-labelledby="pm-rating">
-      <h2 id="pm-rating">{`Weight, ${bvSpelled(record.editionId, "protomech")} and cost`}</h2>
+      <h2 id="pm-rating">{`Weight, ${bvSpelled(record.editionId, "protomech") ?? "Battle Value"} and cost`}</h2>
       <p>
-        <strong data-testid="pm-bv">{`${bvLabel(record.editionId, "protomech")} ${String(bv.total)}`}</strong>
+        <strong data-testid="pm-bv">{`${label} ${String(bv.total)}`}</strong>
         {" for a Gunnery 4 pilot. "}
         <strong data-testid="pm-cost">{`Cost ${money(cost.total)}`}</strong>
       </p>

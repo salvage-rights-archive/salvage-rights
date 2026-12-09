@@ -3,7 +3,7 @@
 // each weapon that runs out, and a strip for each trooper (the suit's armor points and the trooper's own point, the last box the trooper); the Battle Armor Attack and Missiles tables with the row 12 the
 // printed form leaves out, the leg, swarm and swarm hit location tables for a suit that makes those attacks, and the suit's notes with their pages. Every field is its own text and every long text is wrapped
 // into lines inside its column. Every page is read from the entry data. Pure: it reads nothing but its props. Paper: white, black ink.
-import { bvLabel } from "../../data/editions";
+import { bvWord } from "../../data/editions";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { asksLevels, listedUnits, rulesetOf } from "../../data/rulesets";
 import { DEFAULT_LEVEL, levelRow } from "../../rules/levels";
@@ -41,7 +41,7 @@ export function listedBaFacts(record: BaRecord, catalog: Catalog): string[] {
     `${suit.name}, ${suit.techBase === "clan" ? "Clan" : "Inner Sphere"} technology, ${String(record.troopers)} of ${String(suit.troopers)} troopers`,
     `Movement ${suitMoveText(suit)}; armor ${String(suit.armor)} points and the trooper's own; Gunnery ${String(record.skills.gunnery)}`,
     lines.length === 0 ? "No weapon set is chosen." : `Weapons: ${lines.map((l) => `${l.count > 1 ? `${String(l.count)} x ` : ""}${l.name} (damage ${l.damage}${l.range === "" ? "" : `, range ${l.range}`})`).join("; ")}`,
-    `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (${costAt})`}; ${bvLabel(record.editionId, "battlearmor")} ${bv.unvalued.length > 0 ? "not printed" : `${String(bv.total)} (${bvAt})`}`,
+    `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (${costAt})`}; ${bvWord(record.editionId, "battlearmor")} ${bv.unvalued.length > 0 ? "not printed" : `${String(bv.total)} (${bvAt})`}`,
     ...(bv.notes ?? []),
     ...(asksLevels(ruleset) && three !== undefined ? [`Rules level: ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label}.${held.length === 0 ? "" : ` Special equipment: ${held.map((o) => o.name).join(", ")}.`}`] : []),
     ...suit.notes.map((n) => `${n.text} (p. ${String(n.page)})`),
@@ -88,7 +88,7 @@ export default function ListedBaSheet({ record, catalog }: { record: BaRecord; c
   const rowH = 78;
   const cost = unitCost(record, catalog);
   const bv = battleValue(record, catalog);
-  const bvName = bvLabel(record.editionId, "battlearmor");
+  const bvName = bvWord(record.editionId, "battlearmor");
   const nameSize = Math.min(84, Math.floor(1020 / (Math.max(name.length, 1) * 0.62)));
 
   // Weapon rows: each takes as many lines as its longest column needs.

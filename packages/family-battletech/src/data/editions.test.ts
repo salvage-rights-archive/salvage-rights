@@ -14,7 +14,11 @@ describe("bvLabel", () => {
       ["master-rules-1998", ["mech", "omnimech", "vehicle", "infantry", "battlearmor"]],
     ]);
     for (const edition of ALL_EDITIONS) {
-      for (const unit of edition.unitTypes) expect(bvLabel(edition.id, unit.id), `${edition.id} ${unit.id}`).toBe(edition.battleValue?.includes(unit.id) ? "BV1" : "BV2");
+      // A book that prints no Battle Value of any kind (the Fourth Edition) answers nothing, for every unit type it lists.
+      for (const unit of edition.unitTypes) {
+        const expected = edition.noBattleValue === true ? undefined : edition.battleValue?.includes(unit.id) ? "BV1" : "BV2";
+        expect(bvLabel(edition.id, unit.id), `${edition.id} ${unit.id}`).toBe(expected);
+      }
     }
     expect(bvLabel("master-rules-revised", "mech")).toBe("BV1");
     expect(bvLabel("master-rules-revised", "omnimech")).toBe("BV1");
@@ -69,10 +73,12 @@ describe("the Master Rules, Revised edition", () => {
   });
   it("is offered once a unit type is ready, which is the BattleMech, the OmniMech, the combat vehicle, the ProtoMech, infantry and battle armor and nothing else, after the current editions", () => {
     expect(EDITIONS.map((e) => e.id)).toEqual(["total-warfare", "bcr-tm"]);
-    expect(offeredEditions().map((e) => e.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised", "master-rules-1998"]);
+    expect(offeredEditions().map((e) => e.id)).toEqual(["total-warfare", "bcr-tm", "master-rules-revised", "master-rules-1998", "fourth-edition"]);
     expect(LEGACY_EDITIONS.map((e) => [e.id, e.unitTypes.filter((u) => u.ready).map((u) => u.id)])).toEqual([
       ["master-rules-revised", ["mech", "omnimech", "vehicle", "protomech", "infantry", "battlearmor"]],
       ["master-rules-1998", ["mech", "omnimech", "vehicle", "infantry", "battlearmor"]],
+      // The Fourth Edition builds the BattleMech alone, and that one is built (tasks 6 and 7): its sheet, its play pages and its copy.
+      ["fourth-edition", ["mech"]],
     ]);
     // The older editions follow the newer by their books' dates, newest first, not by the order of the list.
     const dates = offeredEditions().slice(2).map((e) => BOOKS[e.books[0]?.title ?? ""]?.printed ?? "");

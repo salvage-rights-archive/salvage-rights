@@ -77,7 +77,7 @@ describe("Classic BattleTech home", () => {
     expect(await screen.findByText("No 'Mechs saved yet.")).toBeTruthy();
     expect(screen.getByRole("link", { name: "Import from Mordel" }).getAttribute("href")).toBe("/battletech/classic/import");
     expect(await rawEdition()).toBeUndefined();
-    expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)"]);
+    expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)", "BattleTech (Fourth Edition)"]);
     await user.selectOptions(select, "bcr-tm");
     expect(screen.getByText(/^Play: BattleTech Core Rulebook \(Catalyst Game Labs\), 2026, first printing, errata v0\.1 \(10 August 2026\)\. Construction: TechManual/)).toBeTruthy();
     await waitFor(async () => {
@@ -94,12 +94,14 @@ describe("Classic BattleTech home", () => {
       ["bcr-tm", "Core Rulebook (BCR) / TechManual"],
       ["master-rules-revised", "Master Rules, Revised"],
       ["master-rules-1998", "Master Rules (1998)"],
+      ["fourth-edition", "BattleTech (Fourth Edition)"],
     ]);
     const books: [string, RegExp][] = [
       ["total-warfare", /^Play: Total Warfare/],
       ["bcr-tm", /^Play: BattleTech Core Rulebook/],
       ["master-rules-revised", /^Play and construction: BattleTech Master Rules, Revised Edition/],
       ["master-rules-1998", /^Play and construction: BattleTech Master Rules \(FASA\)/],
+      ["fourth-edition", /^Play and construction: BattleTech \(Fourth Edition\), FASA 1604, 1996\./],
     ];
     for (const [id, line] of books) {
       await user.selectOptions(select, id);
@@ -296,6 +298,34 @@ describe("Classic BattleTech home", () => {
     renderHome();
     expect(await screen.findByText("Test Walker TW-1")).toBeTruthy();
     expect(screen.getAllByText("BV2 is Battle Value 2, the TechManual system.")).toHaveLength(1);
+  });
+
+  it("lists a Fourth Edition 'Mech with no Battle Value figure and no label hint, since that book prints none", async () => {
+    await (await openFamilyStorage()).save(saved("a", "4E-1", { editionId: "fourth-edition" }));
+    renderHome();
+    const row = (await screen.findByText("Test Walker 4E-1")).closest("li");
+    if (!row) throw new Error("no row");
+    expect(row.textContent).toMatch(/50 tons/);
+    expect(row.textContent).not.toMatch(/BV\d|Battle Value/);
+    expect(screen.queryByText(/is Battle Value \d/)).toBeNull();
+  });
+
+  it("takes one of the box's ready-made 'Mechs into Your 'Mechs as a design of this edition, under an id of its own", async () => {
+    const user = userEvent.setup();
+    renderHome();
+    const select = await screen.findByLabelText<HTMLSelectElement>("Edition");
+    await user.selectOptions(select, "fourth-edition");
+    await user.click(await screen.findByRole("button", { name: "Add COM-2D Commando" }, { timeout: 5000 }));
+    expect((await screen.findByRole("status")).textContent).toBe("Added Commando to your 'Mechs.");
+    const mine = screen.getByRole("region", { name: "Your 'Mechs" });
+    const row = (await within(mine).findByText("Commando COM-2D")).closest("li");
+    expect(row?.textContent).toMatch(/25 tons/);
+    expect(row?.textContent).toMatch(/OFFICIAL/);
+    expect(row?.textContent).toMatch(/Built under BattleTech \(Fourth Edition\)/);
+    const [entry] = await (await openFamilyStorage()).list();
+    expect(entry?.record).toMatchObject({ editionId: "fourth-edition", name: { chassis: "Commando", model: "COM-2D" }, tons: 25 });
+    // The design is offered under the id its sheet gives it: the record keeps an id of its own, so the list can be taken twice and each copy edited apart.
+    expect(entry?.record?.id).not.toBe("fourth-edition-box-com-2d");
   });
 
   it("says \"at least\" in a configuration's list line whose Battle Value leaves an item out, and not in one that is whole", async () => {
@@ -634,7 +664,7 @@ describe("Classic BattleTech home: copy to another edition", () => {
     const dialog = await screen.findByRole("dialog", { name: "Copy Test Walker TW-1 to another edition" });
     const select = within(dialog).getByLabelText<HTMLSelectElement>("Copy to");
     expect(document.activeElement).toBe(select);
-    expect([...select.options].map((o) => o.text)).toEqual(["Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)"]);
+    expect([...select.options].map((o) => o.text)).toEqual(["Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)", "BattleTech (Fourth Edition)"]);
     expect(within(dialog).getByText("Core Rulebook (BCR) / TechManual has everything this unit uses. The rules check may still find rules that book sets differently.")).toBeTruthy();
     await user.selectOptions(select, "master-rules-revised");
     const lacks = within(dialog).getByRole("list", { name: "What Master Rules, Revised does not have" });

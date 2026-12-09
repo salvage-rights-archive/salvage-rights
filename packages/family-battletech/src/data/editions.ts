@@ -2,6 +2,7 @@
 // construction rules and equipment tables come from. Plain data; nothing here runs.
 import { MECH_TYPES } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
+import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
 import type { GameId } from "./rulesets";
 
@@ -20,6 +21,9 @@ export interface Edition {
   /** Set once the edition's own Battle Value system is built: the ids of the unit types whose figure it works out, which is called "BV1". Any other unit type under the edition,
    * and every unit type under an edition without it, shows the TechManual's figure, "BV2". */
   battleValue?: readonly string[];
+  /** Set where the book prints no Battle Value of any kind (BattleTech, Fourth Edition, 1996, which balances a battle by agreed tonnage): the edition answers no label
+   * at all, and no screen prints a figure or a stand-in for one under it. */
+  noBattleValue?: true;
 }
 
 /** An edition declared as another with differences (data/edition-diff.ts): the base's books become this book, the unit types it
@@ -27,8 +31,11 @@ export interface Edition {
  * book, as Master Rules is. */
 export function deriveEdition(base: Edition, diff: EditionDiff): Edition {
   const dropped = new Set(diff.unitTypes?.minus ?? []);
+  const kept = diff.unitTypes?.only === undefined ? undefined : new Set(diff.unitTypes.only);
   const notReady = new Set(diff.notReady ?? []);
-  const unitTypes = base.unitTypes.filter((unit) => !dropped.has(unit.id)).map((unit) => ({ ...unit, ready: !notReady.has(unit.id) }));
+  const unitTypes = base.unitTypes
+    .filter((unit) => !dropped.has(unit.id) && (kept === undefined || kept.has(unit.id)))
+    .map((unit) => ({ ...unit, ready: !notReady.has(unit.id) }));
   const ready = new Set(unitTypes.filter((unit) => unit.ready).map((unit) => unit.id));
   return {
     id: diff.edition,
@@ -38,8 +45,10 @@ export function deriveEdition(base: Edition, diff: EditionDiff): Edition {
     books: (["play", "construction"] as const).map((role) => ({ role, title: diff.book, printing: diff.printing, ...(diff.errata === undefined ? {} : { errata: diff.errata }) })),
     unitTypes,
     ownUnitTypes: true,
-    // A Battle Value system is built one unit type at a time: an edition names the types whose figure it works out and no others.
-    ...(base.battleValue === undefined || ready.size === 0 ? {} : { battleValue: base.battleValue.filter((id) => ready.has(id)) }),
+    // A Battle Value system is built one unit type at a time: an edition names the types whose figure it works out and no others. A book that prints no figure
+    // at all (the Fourth Edition) has no system, whatever its base's.
+    ...(diff.noBattleValue === true || base.battleValue === undefined || ready.size === 0 ? {} : { battleValue: base.battleValue.filter((id) => ready.has(id)) }),
+    ...(diff.noBattleValue === true ? { noBattleValue: true as const } : {}),
   };
 }
 
@@ -107,7 +116,8 @@ const MASTER_RULES_REVISED_EDITION: Edition = {
   ],
   ownUnitTypes: true,
 };
-export const LEGACY_EDITIONS: Edition[] = [MASTER_RULES_REVISED_EDITION, deriveEdition(MASTER_RULES_REVISED_EDITION, MASTER_RULES_1998_DIFF)];
+const MASTER_RULES_1998_EDITION = deriveEdition(MASTER_RULES_REVISED_EDITION, MASTER_RULES_1998_DIFF);
+export const LEGACY_EDITIONS: Edition[] = [MASTER_RULES_REVISED_EDITION, MASTER_RULES_1998_EDITION, deriveEdition(MASTER_RULES_1998_EDITION, FOURTH_EDITION_DIFF)];
 /** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready, the older ones by the publication of their book,
  * newest first (the `BOOKS` dates, so the picker's order follows the books and not the order of the list here). */
 export const offeredEditions = (): Edition[] => {
@@ -135,23 +145,31 @@ export function editionName(id: string): string {
 
 /** What a unit's Battle Value is called: "BV1" for a unit type the edition's own system is built for (`Edition.battleValue`), "BV2" (the TechManual system) for every
  * other unit type and under any other edition, including an id the tool does not know. A caller that names no unit type gets "BV1" only when every unit type the
- * edition lists is built. */
-export function bvLabel(editionId: string | undefined, unitType?: string): "BV1" | "BV2" {
+ * edition lists is built. Nothing at all where the book prints no Battle Value (`Edition.noBattleValue`, the Fourth Edition): no label, and no fallback to BV2, since
+ * a figure under that edition would be a stand-in for one it does not print. */
+export function bvLabel(editionId: string | undefined, unitType?: string): "BV1" | "BV2" | undefined {
   const edition = ALL_EDITIONS.find((e) => e.id === editionId);
+  if (edition?.noBattleValue === true) return undefined;
   const built = edition?.battleValue;
   if (!edition || !built) return "BV2";
   return (unitType === undefined ? edition.unitTypes.every((u) => built.includes(u.id)) : built.includes(unitType)) ? "BV1" : "BV2";
 }
 
-/** The label spelled out, for the first use on a page: `BV2 (Battle Value 2)`. */
-export function bvSpelled(editionId: string | undefined, unitType?: string): string {
+/** The label spelled out, for the first use on a page: `BV2 (Battle Value 2)`; nothing where the book prints no Battle Value. */
+export function bvSpelled(editionId: string | undefined, unitType?: string): string | undefined {
   const label = bvLabel(editionId, unitType);
-  return `${label} (Battle Value ${label.slice(2)})`;
+  return label === undefined ? undefined : `${label} (Battle Value ${label.slice(2)})`;
 }
 
-/** One hint line for a list of saved units of one type that show the bare label: each label the units use, said once in plain words. */
+/** What a screen that always prints a figure calls it, for the unit families a book without Battle Value never builds: the label, or the words "Battle Value". */
+export function bvWord(editionId: string | undefined, unitType?: string): string {
+  return bvLabel(editionId, unitType) ?? "Battle Value";
+}
+
+/** One hint line for a list of saved units of one type that show the bare label: each label the units use, said once in plain words. An edition that prints
+ * no label contributes nothing; a list of only such units has no hint at all. */
 export function bvHint(editionIds: readonly (string | undefined)[], unitType?: string): string {
-  const labels = [...new Set(editionIds.map((id) => bvLabel(id, unitType)))].sort();
+  const labels = [...new Set(editionIds.map((id) => bvLabel(id, unitType)).filter((label): label is "BV1" | "BV2" => label !== undefined))].sort();
   return labels.map((label) => `${label} is Battle Value ${label.slice(2)}, ${label === "BV2" ? "the TechManual system" : "the system of this edition's own book"}.`).join(" ");
 }
 
@@ -163,10 +181,15 @@ export function bvHint(editionIds: readonly (string | undefined)[], unitType?: s
  * reader to it is on p. 30), its physical weapons are the hatchet and the sword (p. 41), and its damage transfer is the
  * "Transferring Damage" rule (p. 35). */
 export const PLAY_RULES: { id: string; what: string; pages: Record<string, string>; differs?: string }[] = [
-  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252", "master-rules-revised": "121-123" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
-  { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102", "master-rules-revised": "47" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
-  { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103", "master-rules-revised": "47-48" } },
-  { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68", "master-rules-revised": "33" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
+  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252", "master-rules-revised": "121-123", "fourth-edition": "45" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
+  { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102", "master-rules-revised": "47", "fourth-edition": "12 and 32" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
+  { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103", "master-rules-revised": "47-48", "fourth-edition": "32-33" } },
+  { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68", "master-rules-revised": "33", "fourth-edition": "22" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
+  // The Fourth Edition's own play tables: no other edition's book is read for these, so each is given by its own book's page and prints under no other edition.
+  { id: "consciousness", what: "consciousness rolls", pages: { "fourth-edition": "10" } },
+  { id: "hit-location", what: "hit location", pages: { "fourth-edition": "23" } },
+  { id: "missile-hits", what: "missile hits", pages: { "fourth-edition": "21" } },
+  { id: "piloting", what: "piloting skill rolls", pages: { "fourth-edition": "14" } },
   { id: "masc", what: "MASC", pages: { "total-warfare": "137", "bcr-tm": "204", "master-rules-revised": "145" }, differs: "speed equal (twice Walking MP); failure follows Escalating Failure (Core Rulebook p. 180), not Total Warfare's leg criticals" },
   { id: "tsm", what: "triple-strength myomer", pages: { "total-warfare": "143", "bcr-tm": "205", "master-rules-revised": "148" } },
   { id: "stealth-armor", what: "stealth armor", pages: { "total-warfare": "142", "bcr-tm": "202", "master-rules-revised": "147" } },
@@ -253,6 +276,8 @@ export const BOOKS: Record<string, BookDates> = {
   "BattleTech Master Rules, Revised Edition": { printing: "FanPro 35000", printed: "2004-01", approx: true, errata: "1 October 2004", errataDated: "2004-10-01" },
   // The 1998 book prints Copyright 1998 and no month; FASA's errata for its printings is dated 1 October 2000 (plan Q16).
   "BattleTech Master Rules": { printing: "FASA 1707", printed: "1998-01", approx: true, errata: "FASA printings, 1 October 2000", errataDated: "2000-10-01" },
+  // The Fourth Edition prints FASA 1604 and its copyright year 1996, with no month.
+  "BattleTech (Fourth Edition)": { printing: "FASA 1604, 1996", printed: "1996-01", approx: true },
   // A scenario book: it prints only its copyright year (2020), so the month is a placeholder. Cited for the Ram Plate alone.
   "Operational Turning Points: Hanseatic Crusade": { printing: "CGL 35TP025", printed: "2020-01", approx: true },
   // The role-playing books and the house handbook, cited for infantry weapons, the infantry TAG and the SLDF armor kit. The month is a placeholder.

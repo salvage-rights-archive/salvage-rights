@@ -7,6 +7,7 @@ import type { EditionCost } from "./cost-master-rules";
 import { MASTER_RULES_REVISED_UNITS } from "./master-rules-units";
 import type { EditionUnits } from "./master-rules-units";
 import type { RulesLevel } from "./chassis";
+import type { SheetHeat } from "./sheet";
 
 /** How the book builds a combat vehicle where it differs from TechManual (pp. 126-129, and the Equipment chapter's "Vehicles" paragraphs). The vehicle code reads this through
  * `rulesetOf(record.editionId).rules?.vehicle`; a ruleset with none keeps the current code. Each "our reading" is stated where the figure is used (rules/vehicle/vehicle.ts). */
@@ -183,6 +184,14 @@ export interface EditionRules {
   constructionPage: number;
   /** The weights a BattleMech may have, where the edition prints a range of its own (Fourth Edition and Rules of Warfare). Absent: the BattleMech range of the construction rules (`MECH_TYPES`). */
   tonnage?: { min: number; max: number; step: number; page: number };
+  /** The book's own heat scale, where it prints one (Fourth Edition, r.p32): the sheet prints its rows and stops where the book does, with no Overflow box.
+   * Absent: the current editions' (`SHEET_HEAT`, data/sheet.ts). */
+  heat?: SheetHeat;
+  /** The manufacturer the book's engine table prints beside each rating (Fourth Edition, Fusion Engine Table, r.p41), by rating; a table with no
+   * manufacturer column has none (owner ruling 27, 2026-12-03). */
+  engineMakers?: Record<number, string>;
+  /** The book's only way of balancing forces, where it has no Battle Value (Fourth Edition p. 38: an agreed tonnage limit): what a screen says in place of a figure, and the page. Absent: the book has a balance figure. */
+  balance?: { kind: "tonnage"; page: number };
   /** false: the book marks no levels and nothing asks for one (a thing it lists is allowed, whatever level the record carries). "by-list": a record has a level, and the level of a thing is the one the
    * book that lists it gives (`Ruleset.equipment` and `Ruleset.parts`): the Master Rules book is Level Two (p. 6) and Maximum Tech, Revised is Level Three (its p. 6). */
   levels: false | "by-list";
@@ -190,8 +199,9 @@ export interface EditionRules {
   starLeagueLending: false;
   /** Armor points come from tons by rounding to the nearest point (p. 119), not down. */
   armorRounding: "nearest";
-  /** A 'Mech's weight "may not fall short" of its tonnage: unused tonnage is an error (the page that says so). */
-  underweight: { level: "error"; page: number };
+  /** Unused tonnage: an error where the book says a 'Mech's weight "may not fall short" of its tonnage (the page that says so), a note where it
+   * sets no least weight for the parts and says only that the total may not exceed the tonnage (Fourth Edition p. 40). */
+  underweight: { level: "error" | "note"; page: number };
   /** The least ammunition a weapon that uses some must carry: a ton, half a ton for a machine gun (p. 120). */
   minimumAmmo: { tons: number; machineGunTons: number; page: number };
   /** Special munitions that name no launcher family (`feeds` does that for the missile rounds): the weapons each may stand in for, by catalog id stem, and the page. The check counts
@@ -217,6 +227,10 @@ export interface EditionRules {
   checksOff: string[];
   /** Its cost tables (pp. 149-151): their pages, and the prices that differ from the current ones (data/cost-master-rules.ts). */
   cost: EditionCost;
+  /** The edition whose cost tables price this one's units, where its own book prints none: the Fourth Edition prints one price on each of its box's
+   * record sheets and no table at all, so it borrows the 1998 Master Rules' (FASA 1707), cites them, and says so on the panel (owner ruling 21).
+   * `note` is the sentence the panel prints. Absent: the edition's own tables, or none. */
+  costBorrowed?: { edition: string; note: string };
   /** What its second book, Maximum Tech, adds at Level Three. Absent: nothing. */
   levelThree?: EditionLevelThree;
   /** How it builds a combat vehicle. Absent: the vehicle rules as they are. */
@@ -227,6 +241,27 @@ export interface EditionRules {
   units?: EditionUnits;
   /** What the book says of Omni units: the page of its rules, and whether it asks for a Primary and at least one Alternate (TechManual p. 20 does; this book does not). Absent: TechManual's. */
   omni?: { page: number; alternateRequired: boolean };
+  /** The ready-made designs the edition's own box prints on record sheets, as figures a screen sorts and shows: the Fourth Edition's
+twenty-four 'Mechs (plan fourth-edition, task 3). Absent: the edition's box prints none. */
+  readyMade?: readonly ReadyMadeDesign[];
+}
+
+/** A design the edition's box prints on a record sheet, recorded as figures only: nothing of the sheet's text or art.
+ * The printed year is the sheet's "Technology Base". It sorts the list and is never a date the availability check reads (owner ruling 29);
+ * the printed price is the C-bill total under the sheet's critical hit table (owner ruling 28). */
+export interface ReadyMadeDesign {
+  /** The record id the design is offered under (data/fourth-edition-ready-made.ts `readyMadeId`). */
+  id: string;
+  /** As the sheet titles it, model and chassis. */
+  name: string;
+  /** The name variants the summary cards and scenarios print, where they differ. */
+  aliases?: readonly string[];
+  /** The page of the box's sheets PDF (the sheets print no number). */
+  sheet: number;
+  year: number;
+  cost: number;
+  /** What the sheet prints where the app holds the table's figure instead, in our words. */
+  slips?: readonly string[];
 }
 
 export const MASTER_RULES_REVISED_RULES: EditionRules = {

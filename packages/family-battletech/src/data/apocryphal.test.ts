@@ -89,8 +89,8 @@ const FROM_REVISED: Record<string, [string, number]> = {
 };
 
 describe("what each edition lacks that an older one had", () => {
-  it("Master Rules, Revised gains nothing: no older edition is built (Task 9 adds the errata note)", () => {
-    expect(apocryphalIn("master-rules-revised").size).toBe(0);
+  it("Master Rules, Revised gains the Fourth Edition's two weights and nothing else (Task 9 adds the errata note)", () => {
+    expect([...apocryphalIn("master-rules-revised").keys()]).toEqual(["weight:10", "weight:15"]);
   });
   it("Total Warfare gains what Master Rules, Revised and Maximum Tech list and no current book prints", () => {
     const got = apocryphalIn("total-warfare");
@@ -109,7 +109,7 @@ describe("what each edition lacks that an older one had", () => {
   });
   it("is reached at Licensed non-canon or above", () => {
     expect([undefined, "standard", "experimental", "licensed-noncanon", "fan-made", "unlimited"].map((level) => apocryphalAt("weight:10", "total-warfare", level as never)?.key)).toEqual([undefined, undefined, undefined, "weight:10", "weight:10", "weight:10"]);
-    expect(apocryphalAt("weight:10", "master-rules-revised", "unlimited")).toBeUndefined();
+    expect(apocryphalAt("weight:10", "master-rules-revised", "unlimited")?.key).toBe("weight:10");
     expect(apocryphalAt("er-large-laser-is", "total-warfare", "unlimited")).toBeUndefined();
   });
   it("a BattleMech weighs 20 to 100 tons by the book, and Level Three adds 10 and 15", () => {

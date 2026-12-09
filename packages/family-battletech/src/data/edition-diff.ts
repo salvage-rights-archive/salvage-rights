@@ -41,8 +41,12 @@ export interface EditionDiff {
   levelThree?: CompanionDiff;
   /** Unit types declared but not built yet (ready: false); the field goes once it is empty. */
   notReady?: readonly string[];
-  /** The ruleset's own fields that differ (its ladder). */
-  ruleset?: { levels?: readonly RulesLevel[] };
+  /** Set where the book prints no Battle Value of any kind (BattleTech, Fourth Edition, 1996): the edition answers no label and shows no figure, whatever its base's system. */
+  noBattleValue?: true;
+  /** The ruleset's own fields that differ (its ladder, and what an edition calls a level). */
+  ruleset?: { levels?: readonly RulesLevel[]; levelLabels?: Partial<Record<RulesLevel, string>> };
+  /** The tech bases the book builds, where it builds fewer than its base's: the Fourth Edition's 3025 technology is Inner Sphere alone (r.p4). */
+  techBases?: readonly Ruleset["techBases"][number][];
   rules?: DeepPartial<EditionRules>;
   /** The fixed infantry and battle armor entries this edition prints on another page than the map gives them, by entry id, each holding only what differs.
    * Merged after the pages are mapped, so an entry's pages here are the pages of this edition's book. */
@@ -245,8 +249,8 @@ function applyUnitOverlays(root: Plain, overlays: Readonly<Record<string, Partia
   }
 }
 
-/** The edition's rules from the base's: `diff.drop` taken out, every page field mapped (a number under a key `page`, `*Page`, `pages`, `*Pages` or `tables`, and the `{ book, page }` of the base book), `byPath` applied
- * ("absent" removes the key or the array item), then `diff.rules` deep-merged (arrays replace), and the second book carried where the diff declares one. `book` and `name` come from the diff. Throws on a page with
+/** The edition's rules from the base's: `diff.drop` taken out, `diff.rules` deep-merged (arrays replace), every page field mapped (a number under a key `page`, `*Page`, `pages`, `*Pages` or `tables`, and the
+ * `{ book, page }` of the base book), `byPath` applied ("absent" removes the key or the array item), and the second book carried where the diff declares one. `book` and `name` come from the diff. Throws on a page with
  * no map entry, a `byPath` or `drop` that resolves to nothing, and a remaining subtree of another book (Maximum Tech's `levelThree` without a `levelThree` companion declaration). */
 export function deriveRules(base: EditionRules, diff: EditionDiff): EditionRules {
   const root = clone(base) as unknown as Plain;
@@ -257,6 +261,10 @@ export function deriveRules(base: EditionRules, diff: EditionDiff): EditionRules
   }
   const settled = new Map<object, Set<string>>();
   const removals: { parent: unknown[]; index: number }[] = [];
+  // The patch is merged before `byPath` is applied, so a path may name a subtree the patch adds (a rule field the base has not, such as the
+  // Fourth Edition's tonnage). The patch's own page numbers are base pages too (a reason or a cite it writes in the base book's pages), so it
+  // is merged before the walk maps every page key.
+  if (diff.rules !== undefined) merge(root, diff.rules as Plain);
   for (const [path, page] of Object.entries(diff.pages?.byPath ?? {})) {
     const { parent, key } = locate(root, path, "byPath");
     if (page === "absent") {
@@ -270,9 +278,6 @@ export function deriveRules(base: EditionRules, diff: EditionDiff): EditionRules
   }
   // Highest index first, so an earlier removal does not move a later one.
   for (const { parent, index } of removals.sort((a, b) => b.index - a.index)) parent.splice(index, 1);
-  // The patch's own page numbers are base pages too (a reason or a cite it writes in the base book's pages), so merge it before
-  // the walk maps every page key.
-  if (diff.rules !== undefined) merge(root, diff.rules as Plain);
   applyCompanion(root, base, diff, settled);
   walkValue(root, "", { diff, baseBook: base.book, settled });
   dropUnitEntries(root, diff.parts?.minus ?? []);
@@ -332,7 +337,10 @@ export function deriveRuleset(base: Ruleset, diff: EditionDiff): Ruleset {
     const cite = text === undefined ? undefined : mapCite(text.cite, `levelText.${level}`);
     if (text !== undefined && cite !== undefined) levelText[level] = { description: text.description, cite };
   }
-  const levelLabels = Object.fromEntries(Object.entries(base.levelLabels ?? {}).filter(([level]) => levels.includes(level as RulesLevel)));
+  const levelLabels: NonNullable<Ruleset["levelLabels"]> = {
+    ...Object.fromEntries(Object.entries(base.levelLabels ?? {}).filter(([level]) => levels.includes(level as RulesLevel))),
+    ...diff.ruleset?.levelLabels,
+  };
   const listCite = base.listCite === undefined || base.listCite.book !== baseBook ? undefined : mapCite(base.listCite, "listCite");
   const equipment = deriveList(base.equipment ?? new Map(), diff.equipment, diff, baseBook, "standard");
   const parts = deriveList(base.parts ?? new Map(), diff.parts, diff, baseBook, "standard");
@@ -354,6 +362,7 @@ export function deriveRuleset(base: Ruleset, diff: EditionDiff): Ruleset {
     levels,
     levelLabels,
     levelText,
+    ...(diff.techBases === undefined ? {} : { techBases: [...diff.techBases] }),
     listCite,
     equipment,
     parts,

@@ -2,7 +2,7 @@
 // a ProtoMech book of its own, its Battle Value under its own label, and offers the copy to another edition.
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router";
-import { bvHint, bvLabel, editionName } from "../../data/editions";
+import { bvHint, bvWord, editionName } from "../../data/editions";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { copyState, copyTargets } from "../../rules/copy-edition";
@@ -117,7 +117,7 @@ export default function ProtoSavedUnits() {
               <span className="bt-row__text">
                 <strong>{name}</strong>
                 {record ? ` ProtoMech, ${String(record.tons)} tons${optionSummary(record).map((o) => `, ${o}`).join("")}` : ""}
-                {record && catalog && <span className="bt-row__credit">{`${bvLabel(record.editionId, "protomech")} ${protoBattleValueFor(record, catalog).total.toLocaleString("en-US")}`}</span>}
+                {record && catalog && <span className="bt-row__credit">{`${bvWord(record.editionId, "protomech")} ${protoBattleValueFor(record, catalog).total.toLocaleString("en-US")}`}</span>}
                 {record && protoBookUi(record.editionId) !== undefined && <span className="bt-row__credit">Built under {editionName(record.editionId)}</span>}
                 {record && <span className="bt-row__credit"><OfficialBadge record={record} /></span>}
                 {!record && <span className="bt-row__credit">{entry.unreadable}</span>}
