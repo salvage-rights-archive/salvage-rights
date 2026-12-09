@@ -12,6 +12,7 @@ import { ALL_EDITIONS, BOOKS, DEFAULT_EDITION, EDITIONS, ERAS, LEGACY_EDITIONS, 
 import type { Edition, EraRow } from "./editions";
 import { COMPENDIUM_1990 as COMPENDIUM_1990_DIFF } from "./compendium-1990";
 import { MANUAL_1987 as MANUAL_1987_DIFF } from "./manual-1987";
+import { SECOND_EDITION as SECOND_EDITION_DIFF } from "./second-edition";
 import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
 import { RULES_OF_WARFARE as RULES_OF_WARFARE_DIFF } from "./rules-of-warfare";
@@ -175,6 +176,9 @@ export const THIRD_EDITION: Ruleset = deriveRuleset(RULES_OF_WARFARE, THIRD_EDIT
 export const COMPENDIUM_1990: Ruleset = deriveRuleset(THIRD_EDITION, COMPENDIUM_1990_DIFF);
 /** The BattleTech Manual (FASA 1626, 1987): the Compendium's next older neighbour (plan manual-1987). */
 export const MANUAL_1987: Ruleset = deriveRuleset(COMPENDIUM_1990, MANUAL_1987_DIFF);
+/** BattleTech, Second Edition (FASA 1604, 1985): the Manual's next older neighbour, with CityTech (FASA 1608, 1986) as its second book (plan
+ * second-edition). */
+export const SECOND_EDITION: Ruleset = deriveRuleset(MANUAL_1987, SECOND_EDITION_DIFF);
 
 export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOTHIC };
 /** The editions that answer for themselves, not as their game does. */
@@ -186,6 +190,7 @@ const EDITION_RULESETS: Record<string, Ruleset> = {
   "third-edition": THIRD_EDITION,
   "compendium-1990": COMPENDIUM_1990,
   "manual-1987": MANUAL_1987,
+  "second-edition": SECOND_EDITION,
 };
 
 /** The edition and each base it is declared against, newest first: `[id]` for an edition with no base, `[]` for none. */
