@@ -4,6 +4,7 @@
 // is a printed page read against the page images (edition-manual-1987-audit.md sections 4, 7, 9 and 11).
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
+import { MANUAL_1987_UNITS } from "./manual-1987-units";
 
 const BOOK = "The BattleTech Manual: The Rules of Warfare";
 
@@ -83,6 +84,15 @@ export const MANUAL_1987: EditionDiff = {
       "vehicle.heatSinkField.page": 80,
       "vehicle.mechOnly.0.page": 79,
       ...Object.fromEntries(Object.entries(VEHICLE_PAGES).map(([key, page]) => [`vehicle.checkPages.${key}`, page])),
+      // The fixed infantry of pp. 36-37 and its pages on the record form (p. 93) and the anti-'Mech table (p. 47).
+      "units.platoons.unitsPage": 36,
+      "units.platoons.tablesPage": 93,
+      "units.platoons.damagePage": 93,
+      "units.platoons.rangePage": 37,
+      "units.suits.tablesPage": 93,
+      "units.suits.lastPage": 93,
+      // The anti-'Mech tables are this book's own pages, and its list of them is a page list, not a number to map.
+      "units.antiMech": "own",
       "tonnage.page": 78,
       "minimumAmmo.page": 79,
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
@@ -105,8 +115,9 @@ export const MANUAL_1987: EditionDiff = {
     only: [],
     plus: [...(PARTS_IN_EDITION["manual-1987"] ?? [])],
   },
-  // The book builds the BattleMech, the seven vehicles and (task 4) the infantry; the LAM is a 'Mech body (task 5).
-  unitTypes: { only: ["mech", "vehicle"] },
+  // The book builds the BattleMech and the seven vehicles, and lists fifteen infantry platoons as its own entries; the LAM is a 'Mech body
+  // (task 5). It lists no battle armor.
+  unitTypes: { only: ["mech", "vehicle", "infantry"] },
   // Inner Sphere only: the Clans came later than this book (audit s. 11).
   techBases: ["inner-sphere"],
   // The book prints no level word at all, so the ladder's first rung is the app's own name rather than a borrowed level.
@@ -124,6 +135,9 @@ export const MANUAL_1987: EditionDiff = {
     // No weapon may split between two locations, and no mount goes to the rear as a mount: the book prints neither rule, and its arcs give
     // the head, torso and legs a rearward shot (pp. 18-19).
     splitOnly: [],
+    // The fifteen platoon types of the Infantry Units Table (p. 36), its to-hit numbers by range (p. 37), the damage by the men left on the
+    // record form (p. 93) and the Anti-'Mech Attack Table (p. 47). The book lists no battle armor.
+    units: MANUAL_1987_UNITS,
     // The checks the book has no rules for: no level, era, shields, superheavy or primitive 'Mech, quadvee, patchwork, FrankenMech, OmniMech,
     // Artemis, myomer choice, stealth, AES, UMU, Clan CASE or pairing. The LAM's own rules come with task 5, so its check waits.
     checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "omni", "artemis", "myomer", "stealth", "aes", "umu", "clan-case", "pairing"],

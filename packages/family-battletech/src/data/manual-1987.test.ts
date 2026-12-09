@@ -70,8 +70,8 @@ describe("The BattleTech Manual (1987)", () => {
     expect(offeredEditions().map((row) => row.id)).toContain(EDITION);
     expect(edition().ownUnitTypes).toBe(true);
     expect(edition().noBattleValue).toBe(true);
-    // The book builds the BattleMech, the LAM and the seven vehicles; infantry joins with its own task (plan tasks 4-5).
-    expect(edition().unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true], ["vehicle", true]]);
+    // The book builds the BattleMech, the LAM and the seven vehicles, and lists its fifteen infantry platoons (plan tasks 4-5).
+    expect(edition().unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true], ["vehicle", true], ["infantry", true]]);
   });
 
   it("dates its book, and the Compendium is the newer of the two", () => {
