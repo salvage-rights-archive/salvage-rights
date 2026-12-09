@@ -26,6 +26,7 @@ import {
   SUPERHEAVY,
 } from "../data/chassis";
 import type { ArmorType, ConfigurationRow, IndustrialRules, MechType, MechTypeRow, PrimitiveRules, RulesLevel, StructureRow, SuperheavyRules } from "../data/chassis";
+import { REAR_ARMOR_OWN_MAXIMUM, ruleInForce } from "../data/alternative-rules";
 import type { EditionRules } from "../data/master-rules";
 import { stemOf } from "./munitions";
 import { levelThreeFor, rulesetOf } from "../data/rulesets";
@@ -229,6 +230,9 @@ export interface MechRecord {
   /** The construction options Maximum Tech, Revised offers at Level Three (data/master-rules.ts `levelThree.options`): a utility 'Mech (p. 64), an armless 'Mech (p. 62), the critical space limits (p. 63), armored components of the
    * engine and the cockpit (p. 62). Absent: none. Only an edition that lists them reads it; a very light or low-tech 'Mech is known by its tonnage and its engine. */
   levelThree?: { utility?: boolean; armless?: boolean; limits?: boolean; fractional?: boolean; armored?: { engine?: boolean; cockpit?: boolean } };
+  /** The alternative rules the player switched on for this design (data/alternative-rules.ts), by id: a rule an earlier book printed and the edition's own does not, used at Licensed non-canon.
+   * An id this version does not know is kept. Absent: none, and the design is built by the edition's rules alone. */
+  alternativeRules?: string[];
   mounts: Mount[];
   /** Design quirks of the whole unit (data/quirks.ts). A code this version does not know is kept. Absent: none. */
   quirks?: UnitQuirk[];
@@ -777,7 +781,22 @@ export function structurePoints(record: MechRecord): Partial<Record<LocationCode
   return points;
 }
 
-/** The most armor each location may carry: 9 on the head, twice the structure points elsewhere (front plus rear). */
+/** Whether the rear of a torso has a maximum of its own, the same as its front, with no limit on the two together: the edition's book prints that (`EditionRules.rearArmorOwnMaximum`), or
+ * the record uses it as an alternative rule at a level that reaches it (data/alternative-rules.ts). False for every design that sets nothing: front and rear share one maximum. */
+export const rearArmorOwnMaximum = (record: Pick<MechRecord, "editionId" | "alternativeRules" | "rulesLevel">): boolean => ruleInForce(REAR_ARMOR_OWN_MAXIMUM, rulesetOf(record.editionId), record);
+
+/** The locations whose armor has a front and a rear. */
+const TORSOS: readonly LocationCode[] = ["CT", "LT", "RT"];
+
+/** The most armor the whole 'Mech may carry: every location's maximum, and a torso's a second time where its rear has a maximum of its own. */
+export function armorCapacity(record: MechRecord): number {
+  const max = maxArmor(record);
+  const own = rearArmorOwnMaximum(record);
+  return (Object.entries(max) as [LocationCode, number][]).reduce((sum, [loc, n]) => sum + n + (own && TORSOS.includes(loc) ? n : 0), 0);
+}
+
+/** The most armor each location may carry: 9 on the head, twice the structure points elsewhere. A torso's figure covers its front and rear together, or each of the two where the rear has a
+ * maximum of its own (`rearArmorOwnMaximum`). */
 export function maxArmor(record: MechRecord): Partial<Record<LocationCode, number>> {
   const max: Partial<Record<LocationCode, number>> = {};
   for (const [loc, points] of Object.entries(structurePoints(record)) as [LocationCode, number][]) {
@@ -832,6 +851,17 @@ export function allocateArmor(record: MechRecord, points: number): MechRecord["a
       armor[loc] = { front: n - rear, rear };
     } else {
       armor[loc] = { front: n };
+    }
+  }
+  // Where a torso's rear has a maximum of its own, points beyond the shared spread fill each torso's front and then its rear, the center torso first.
+  let extra = rearArmorOwnMaximum(record) ? Math.max(0, Math.min(Math.floor(Number.isFinite(points) ? points : 0), armorCapacity(record)) - total) : 0;
+  for (const side of ["front", "rear"] as const) {
+    for (const loc of TORSOS) {
+      const entry = armor[loc];
+      if (extra <= 0 || entry === undefined || !codes.includes(loc)) continue;
+      const add = Math.max(0, Math.min(extra, cap(loc) - (entry[side] ?? 0)));
+      armor[loc] = { ...entry, [side]: (entry[side] ?? 0) + add };
+      extra -= add;
     }
   }
   return armor;

@@ -14,6 +14,7 @@ import { levelOfRecord, levelRow, ratedLevel } from "../../rules/levels";
 import { runChecks } from "../../rules/checks";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import type { GameId } from "../../data/rulesets";
+import { alternativeRulesUsed } from "../../data/alternative-rules";
 import { jumpPackMP } from "../../rules/bv1";
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import { armorTypeAt, layout as buildLayout, locationName, mechTypeOf, patchworkActive, structurePoints, totalHeatSinks, walkMP, weights } from "../../rules/mech";
@@ -101,6 +102,8 @@ export interface SheetFacts {
   engineHeatNote?: string;
   /** Under an edition with Level Three rules, when one changes the figure: why the book's unit tables print another (Level Two's), and the short form for the sheet's own line. */
   battleValueNote?: { full: string; short: string };
+  /** The alternative rules the design uses (data/alternative-rules.ts), one line each with the earlier book and page and the level it is used at; `short` is the line under the armor diagram. Absent: none. */
+  alternativeRules?: { full: string; short: string }[];
   heatSinks: HeatSinkFacts;
   layout: Layout;
   /** What each ammunition slot of the critical table prints, by mount id. */
@@ -225,6 +228,11 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
           };
         })();
   const beside = computed === undefined ? undefined : bv1Beside(record, catalog);
+  // An alternative rule the design switched on is printed with the earlier book it comes from and the level it stands at there (owner ruling 2026-12-02: apocryphal is Licensed non-canon).
+  const alternative = alternativeRulesUsed(ruleset, record).map((rule) => ({
+    full: `${rule.label} (${rule.book}, p. ${String(rule.page)}; ${levelRow(rule.level, ruleset).label})`,
+    short: `Alternative rule: ${rule.short} (${levelRow(rule.level, ruleset).label})`,
+  }));
   // An OmniMech configuration prints the level of its contents, never below Standard; the base prints its pod space where a Battle Value would go.
   const total = isBase ? weights(record, catalog.factsOf).total : null;
   return {
@@ -258,6 +266,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     ...(computed?.derivedItems === undefined || computed.derivedItems.length === 0 ? {} : { battleValueDerived: computed.derivedItems.join(", ") }),
     ...(computed?.levelThreeNote === undefined || computed.levelTwoTotal === undefined ? {} : { battleValueNote: { full: computed.levelThreeNote, short: `At Level Two ${computed.levelTwoTotal.toLocaleString("en-US")}` } }),
     ...(engineHeat === undefined ? {} : { engineHeatNote: engineHeat }),
+    ...(alternative.length === 0 ? {} : { alternativeRules: alternative }),
     heatSinks: {
       line: `${label} Heat Sinks: ${counts} (${dissipation})`,
       summary: `${label}, ${counts} (${dissipation})`,

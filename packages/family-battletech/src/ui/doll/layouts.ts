@@ -1,6 +1,6 @@
 // Salvage Rights paper doll engine. GPL-3.0-or-later.
 import type { ShieldPoints } from "../../rules/shields";
-import { locationName, maxArmor, structurePoints, type LocationCode, type MechRecord } from "../../rules/mech";
+import { locationName, maxArmor, rearArmorOwnMaximum, structurePoints, type LocationCode, type MechRecord } from "../../rules/mech";
 import { placePoint, type IPlacement } from "./geometry";
 import { PART_PIVOTS, PARTS, type PartId } from "./parts";
 import { mapPath, type IDecor } from "./parts-kit";
@@ -481,7 +481,7 @@ export const recordCodeOf = (loc: string): LocationCode | undefined => recordLoc
 export const dollUnitFromRecord = (record: MechRecord, shields: IDollShields = {}): IDollUnit | undefined => {
     const layoutId = Object.hasOwn(LAYOUT_OF_CONFIGURATION, record.configuration) ? LAYOUT_OF_CONFIGURATION[record.configuration] : undefined;
     if (!layoutId) return undefined;
-    const max = maxArmor(record), structure = structurePoints(record);
+    const max = maxArmor(record), structure = structurePoints(record), ownRear = rearArmorOwnMaximum(record);
     return {
         layoutId,
         variant: { armless: record.levelThree?.armless === true, superheavy: record.tons > 100, ...(record.configuration === "quadvee" ? { pods: record.mounts.some((m) => m.equipmentId === "wheels-clan") ? ("wheels" as const) : ("tracks" as const) } : {}), ...(Object.hasOwn(LAM_VARIANT, record.configuration) ? { lam: LAM_VARIANT[record.configuration] } : {}),
@@ -493,8 +493,9 @@ export const dollUnitFromRecord = (record: MechRecord, shields: IDollShields = {
             // The doll draws at most what a location can carry; the rules check reports any excess.
             const limit = max[at.code] ?? 0, entry = record.armor[at.code];
             const front = Math.max(0, Math.min(entry?.front ?? 0, limit));
-            // A torso's maximum covers front and rear together: the rear gets what the front leaves.
-            return at.rear ? Math.max(0, Math.min(entry?.rear ?? 0, limit - front)) : front;
+            // A torso's maximum covers front and rear together: the rear gets what the front leaves. Where the rear has a maximum of its own (the edition's book, or the
+            // alternative rule), it draws up to the location's figure whatever the front holds.
+            return at.rear ? Math.max(0, Math.min(entry?.rear ?? 0, ownRear ? limit : limit - front)) : front;
         },
         structure: (loc) => {
             const at = recordLocation(loc);

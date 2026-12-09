@@ -32,6 +32,7 @@ import type { Cite, PartFacts, RulesLevel, Span } from "../data/chassis";
 import { configurationInTime, equipmentPhase, eraOfRecord, erasOfYear, pastEraCap, partPhase, partSpans, typeInTime, windowOf } from "./availability";
 import { apocryphalAt, buildsUnitType, fanMadeOpen, lendsStarLeague, levelThreeFor, levelThreeRules, listed, listedBooks, listedPage, listsOpen, onlyEditionsAllow, partListed, readLevel, rowListed, rowOffered, RULESETS, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { EditionRules } from "../data/master-rules";
+import { REAR_ARMOR_OWN_MAXIMUM, alternativeRule, alternativeRulesUsed, ruleCite } from "../data/alternative-rules";
 import { ALL_EDITIONS, editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { ammoFamily, heatSinkTypeOf, launcherFamily, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
@@ -39,7 +40,7 @@ import { heatSinkMixAllowed, levelAtLeast, levelItems, levelOfRecord, levelRow, 
 import type { PrototypeMark } from "./levels";
 import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDates, superheavyPhase } from "./time";
 import type { Catalog, EquipmentRow } from "./catalog";
-import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
+import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, rearArmorOwnMaximum, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
 import { locationName, type Layout, type LocationCode, type MechRecord, type Mount } from "./mech";
 import { mechOmni } from "./omni";
 import { mountedShields, missingActuators, shieldStats } from "./shields";
@@ -281,6 +282,9 @@ function slotsCheck({ record, layout }: CheckInput): Finding[] {
 function armorCheck({ record, layout, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
   const max = maxArmor(record);
+  const ruleset = rulesetOf(record.editionId);
+  const ownRear = rearArmorOwnMaximum(record);
+  const ownRule = alternativeRule(REAR_ARMOR_OWN_MAXIMUM);
   const known = Object.keys(max).length > 0;
   if (!known) {
     out.push(
@@ -309,11 +313,21 @@ function armorCheck({ record, layout, catalog }: CheckInput): Finding[] {
       }
       continue;
     }
+    if (ownRear && a.rear !== undefined) {
+      // The rear has a maximum of its own (the edition's book, or the alternative rule): each face is held to the location's figure, and the two are not added.
+      const source = ownRule !== undefined && ruleset.rules?.rearArmorOwnMaximum === undefined ? ` (alternative rule, ${ownRule.book}, p. ${String(ownRule.page)})` : "";
+      for (const [side, v] of sides) {
+        if (v > limit) out.push(finding("armor", "error", `${locationName(loc)} ${side} armor is ${v}; the most the ${side} can carry is ${limit}${source}.`, { where, cite: ruleCite(REAR_ARMOR_OWN_MAXIMUM, ruleset), rule: "armor-rear" }));
+      }
+      continue;
+    }
     const total = a.front + (a.rear ?? 0);
     if (total > limit) {
+      // The record switched the alternative rule on below the level that reaches it: the shared maximum holds, and the finding says what the rule needs.
+      const waiting = a.rear !== undefined && ownRule !== undefined && alternativeRulesUsed(ruleset, record).includes(ownRule) ? ` The alternative rule that gives the rear its own maximum needs ${levelWords(levelRow(ownRule.level, ruleset).label)} or higher.` : "";
       const split = a.rear === undefined ? "" : ` (${a.front} front, ${a.rear} rear)`;
       out.push(
-        finding("armor", "error", `${locationName(loc)} armor is ${total}${split}; the most it can carry is ${limit}.`, {
+        finding("armor", "error", `${locationName(loc)} armor is ${total}${split}; the most it can carry is ${limit}.${waiting}`, {
           where,
           cite: loc === "HD" ? HEAD_MAX_ARMOR.cite : tm(54),
         }),

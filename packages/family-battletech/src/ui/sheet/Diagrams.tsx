@@ -10,7 +10,7 @@ import Frame from "./Frame";
 import type { Rect } from "./Frame";
 import { DASH } from "./facts";
 import type { LocationPoints } from "./facts";
-import { INK } from "./text";
+import { INK, wrap } from "./text";
 
 /** The type size the doll's labels are drawn at on the sheet: the smallest the sheet prints. */
 const LABEL = 20;
@@ -72,11 +72,13 @@ function Doll({ rect, record, catalog, use, title, suffix, legend = [] }: { rect
   );
 }
 
-export function ArmorDiagram({ rect, record, catalog, points }: { rect: Rect; record: MechRecord; catalog: Catalog; points: LocationPoints[] }) {
+/** `notes` are lines printed under the armor diagram with the armor types: the alternative rules the design uses (facts.alternativeRules), each wrapped to the box. */
+export function ArmorDiagram({ rect, record, catalog, points, notes = [] }: { rect: Rect; record: MechRecord; catalog: Catalog; points: LocationPoints[]; notes?: string[] }) {
+  const noteLines = notes.flatMap((note) => wrap(note, LABEL, rect.w - 4 * INSET));
   return dollUnitFromRecord(record) ? (
-    <Doll rect={rect} record={record} catalog={catalog} use="armor" title="ARMOR DIAGRAM" suffix="sheet-armor" legend={armorTypeLines(points)} />
+    <Doll rect={rect} record={record} catalog={catalog} use="armor" title="ARMOR DIAGRAM" suffix="sheet-armor" legend={[...armorTypeLines(points), ...noteLines]} />
   ) : (
-    <TextBox rect={rect} title="ARMOR DIAGRAM" lines={points.map(armorText)} center />
+    <TextBox rect={rect} title="ARMOR DIAGRAM" lines={[...points.map(armorText), ...noteLines]} center />
   );
 }
 
