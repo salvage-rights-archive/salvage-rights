@@ -125,6 +125,14 @@ describe("review fixes", () => {
     expect(at("bl")).toBe(at("b"));
     expect(at("bl")).toBeLessThan(at("fl"));
   });
+  it("a smart robotic control system multiplies the whole Battle Value by 0.85 (IO:AE p. 190)", () => {
+    const fields = { motive: "tracked" as const, tons: 40, cruise: 4, fireControl: "advanced" as const };
+    const plain = svBv(build(fields, [["f", "ac-5-is"]]), catalog);
+    const robot = svBv(build(fields, [["f", "ac-5-is"], ["body", "smart-robotic-control-system-is"]]), catalog);
+    expect(robot.total).toBe(Math.round((plain.defensive + plain.offensive) * 0.85));
+    expect(robot.lines.find((l) => l.label === "Control system")?.value).toBe(0.85);
+    expect(robot.unvalued).toEqual(plain.unvalued);
+  });
 });
 
 describe("storage", () => {

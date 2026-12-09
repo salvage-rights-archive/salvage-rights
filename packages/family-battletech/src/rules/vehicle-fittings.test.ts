@@ -135,7 +135,8 @@ describe("cargo and battle armor bays in files", () => {
   });
 
   it("reads them on a combat vehicle too", () => {
-    const made = fromBlk(TANK_BLK.replace("Frobnicator 9000\n", "") + "\n<transporters>\nrefrigeratedcargobay:0.87:1:1::-1:0\nlivestockcargobay:0.83:1:2::-1:0\n</transporters>\n", catalog, "total-warfare", "2026-12-08T00:00:00.000Z", () => "id");
+    // Into the file's one transporters block: a second block of the same tag is not read (MegaMek reads the first).
+    const made = fromBlk(TANK_BLK.replace("Frobnicator 9000\n", "").replace("<transporters>\n", "<transporters>\nrefrigeratedcargobay:0.87:1:1::-1:0\nlivestockcargobay:0.83:1:2::-1:0\n"), catalog, "total-warfare", "2026-12-08T00:00:00.000Z", () => "id");
     if (!made.ok) throw new Error(made.message);
     expect(made.record.mounts.filter((m) => m.equipmentId?.startsWith("cargo-")).map((m) => [m.equipmentId, m.amount])).toEqual([["cargo-refrigerated-is", 1], ["cargo-livestock-is", 1]]);
   });

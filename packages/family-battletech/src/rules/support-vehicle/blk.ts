@@ -304,11 +304,17 @@ function convert(text: string, catalog: Catalog, editionId: string, now: string,
       if (!named) notes.push(`A weapon quirk (${q.id}) names ${q.weapon} in ${q.location} slot ${String(q.slot)}, but that slot does not hold it; it went to the first ${q.weapon} in ${q.location}. Check it.`);
     }
   }
-  const unknown = [...new Set(record.mounts.filter((m) => m.equipmentId === null && m.transporter === undefined).map((m) => m.name))];
+  // A pintle line with no (PT) weapon beside it is an empty pintle mount: 5 percent of nothing (TechManual p. 137), kept so it goes back into the file.
+  for (const m of record.mounts.filter(isEmptyPintle)) notes.push(`The file has an empty pintle mount in the ${PLACE_WORDS[m.location] ?? m.location}; it weighs nothing and is kept and written back.`);
+  const unknown = [...new Set(record.mounts.filter((m) => m.equipmentId === null && m.transporter === undefined && !isEmptyPintle(m)).map((m) => m.name))];
   if (unknown.length > 0) notes.push(`Not in our equipment table: ${unknown.join(", ")}.`);
   void now;
   return { ok: true, record, notes };
 }
+
+/** A pintle mount the file lists with no weapon on it: MegaMek's own name, which we keep as a line. */
+const isEmptyPintle = (m: SvMount): boolean => m.equipmentId === null && m.transporter === undefined && /^pintleturret$/i.test(m.name);
+const PLACE_WORDS: Record<string, string> = { f: "front", r: "right side", l: "left side", b: "rear", t: "turret", body: "body" };
 
 /** The <transporters> lines as mounts in the body: seats and quarters by their count, bays by their tons or cubicles. A line we have no item for is
  * kept whole, so that it goes back into the file. */
@@ -337,7 +343,12 @@ function readTransporters(lines: string[], record: SupportVehicleRecord, catalog
     // A seat line gives how many seats. Some files give a fraction there (their weight): that is not a count, so the line is kept as it is.
     if (seat && Number.isInteger(size) && add(seat[0], { qty: size })) continue;
     const quarters = QUARTERS.find(([, k]) => k === keyword);
-    if (quarters && Number.isInteger(doors) && doors > 0 && add(quarters[0], { qty: doors, ...(keyword === "crewquarters" ? { fileKeyword: keyword } : {}) })) continue;
+    // Quarters: the line gives their tons, then how many. Some files give 0 for how many; MegaMek counts those by the tons, and so do we where the
+    // tons are whole quarters.
+    const quartersTons = quarters ? catalog.byId(`${quarters[0]}-${techWord(tech)}`)?.tons : undefined;
+    const byTons = typeof quartersTons === "number" && quartersTons > 0 ? size / quartersTons : NaN;
+    const quartersCount = Number.isInteger(doors) && doors > 0 ? doors : doors === 0 && Math.abs(byTons - Math.round(byTons)) < 1e-6 ? Math.round(byTons) : 0;
+    if (quarters && quartersCount > 0 && add(quarters[0], { qty: quartersCount, ...(keyword === "crewquarters" ? { fileKeyword: keyword } : {}) })) continue;
     if (keyword === "troopspace" && add("compartment-infantry", { amount: size })) continue;
     const cargo = own(CARGO_BAYS, keyword) ? CARGO_BAYS[keyword] : undefined;
     if (cargo) {
@@ -565,7 +576,7 @@ export function toSvBlk(record: SupportVehicleRecord, catalog: Catalog): { fileN
   if (record.extraCrew > 0) warnings.push("The file holds no extra crew, so they are not in it.");
   const heat = energyHeat(record, catalog);
   if (!air && record.heatSinks.count !== heat) warnings.push(`The file holds no count of heat sinks: MegaMek gives the unit the ${String(heat)} its energy weapons need.`);
-  warnings.push(...commonWarnings(record.year, record.mounts.filter((m) => !carried.has(m) && !joined.has(m)), catalog, text));
+  warnings.push(...commonWarnings(record.year, record.mounts.filter((m) => !carried.has(m) && !joined.has(m) && !isEmptyPintle(m)), catalog, text));
   warnings.push(...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks));
   const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "unit"}.blk`;
   return { fileName, text, warnings: [...new Set(warnings)] };
