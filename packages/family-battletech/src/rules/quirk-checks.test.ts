@@ -61,7 +61,7 @@ describe("quirk findings", () => {
     expect(warnings(mech(["barrel_fists_la"]))).toContain("Barrel Fist (left arm) needs an arm with a lower arm actuator and no hand.");
     expect(warnings(mech(["barrel_fists_la"], { arms: { LA: { lowerArm: true, hand: false } } }))).toEqual([]);
     expect(warnings(mech(["battle_fists_la"], { arms: { LA: { lowerArm: true, hand: false } } }))).toContain("Battlefists (left hand) needs a hand actuator in that arm.");
-    expect(warnings(mech(["gas_hog"]))).toContain("Gas Hog cannot be taken by a fusion or fission powered ground unit.");
+    expect(warnings(mech(["gas_hog"]))).toContain("Gas Hog cannot be taken by a fusion or fission powered ground or naval unit.");
     expect(warnings(mech(["low_arms"]))).toContain("Low-Mounted Arms needs a weapon in an arm.");
     expect(warnings(mech(["overhead_arms"]))).toContain("Overhead Arms needs a direct-fire weapon in an arm.");
     expect(warnings(mech(["em_inter_whole"], { mounts: [weapon("a", "medium-laser-is", "RA")] }))).toContain("EM Interference of the whole unit needs more than one energy weapon.");
