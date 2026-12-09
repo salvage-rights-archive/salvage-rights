@@ -11,8 +11,9 @@ import type { EditionRules } from "../../data/master-rules";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { mountableOn } from "../catalog";
 import { asEquipment, chosenMunition, choicesFor } from "../munitions";
-import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow } from "../levels";
-import { baseFits, equipmentPhase, eraNeedsPick } from "../availability";
+import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote } from "../levels";
+import type { PartFacts, RulesLevel } from "../../data/chassis";
+import { baseFits, equipmentPhase, eraNeedsPick, partPhase, vehiclePart } from "../availability";
 import type { Finding } from "../checks";
 import { ammoShortfalls, artemisByClass, citeToEdition } from "../checks";
 import type { AmmoBin, AmmoWeapon } from "../checks";
@@ -20,9 +21,9 @@ import { omniLinkOf } from "../omni-core";
 import { canon } from "../official";
 import type { OfficialState } from "../official";
 import { officialLabel } from "../official";
-import { phaseIn, windowOf } from "../time";
+import { datesText, partPrototype, partSpans, phaseIn, windowOf } from "../time";
 import { own, stemOf, tidy } from "../walk";
-import { enginePossible, engineKnown, equipmentOffered, armorPossible, partInBook } from "./availability";
+import { enginePossible, engineKnown, equipmentOffered, armorPossible, partInBook, subjectOf } from "./availability";
 import { levelThreeFindings } from "./level-three";
 import { omniFindings, omniWeights } from "./omni";
 import {
@@ -285,6 +286,33 @@ function unavailableReason(row: EquipmentRow, record: VehicleRecord, catalog: Ca
   return !levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, needs) ? `needs ${levelRow(needs, rulesetOf(record.editionId)).label} rules` : "is not available to this unit's tech base, year or era";
 }
 
+/** The engine, armor and items the vehicle's time catches in their prototype years. */
+const prototypeCheck: VehicleCheck = {
+  id: "prototype",
+  run({ record, catalog }) {
+    const out: Finding[] = [];
+    const subject = subjectOf(record);
+    const say = (name: string, dates: string, prototypeLevel: RulesLevel | undefined, where: Finding["where"]) => {
+      const said = prototypeNote(name, record, dates, prototypeLevel);
+      out.push(finding("prototype", "note", said.message, { where, cite: said.cite }));
+    };
+    const part = (table: Record<string, PartFacts & { name: string }>, key: string, what: string, field: string) => {
+      const row = own(table, key) ? table[key] : undefined;
+      if (row === undefined) return;
+      const read = vehiclePart(row);
+      if (partPhase(read, subject) === "prototype") say(`${read.name} ${what}`, datesText(partPrototype(read, record.techBase), partSpans(read, record.techBase)?.[0]?.from), read.prototypeLevel, { field });
+    };
+    // An internal combustion engine has no dates (TechManual p. 101).
+    if (!unpowered(record) && record.engine.type !== "ice") part(ENGINE_TYPES.types, record.engine.type, "engine", "engine");
+    if (assignedArmor(record) > 0) for (const type of armorTypesWorn(record)) part(ARMOR.types, type, "armor", "armor.type");
+    for (const m of record.mounts) {
+      const row = rowOf(m, record, catalog);
+      if (row && equipmentPhase(row, subject, catalog) === "prototype") say(row.name, datesText(row.prototypeYear, row.availability[0]?.from), row.prototypeLevel, { mountId: m.id });
+    }
+    return out;
+  },
+};
+
 const equipmentCheck: VehicleCheck = {
   id: "equipment",
   run({ record, catalog }) {
@@ -481,7 +509,7 @@ const minimumAmmoCheck: VehicleCheck = {
 };
 
 const quirkCheck: VehicleCheck = { id: "quirks", run: ({ record, catalog }) => quirkFindings(vehicleQuirkSubject(record, catalog)) };
-export const VEHICLE_CHECKS: VehicleCheck[] = [typeCheck, weightCheck, engineCheck, armorCheck, heatCheck, equipmentCheck, turretCheck, timeCheck, officialCheck, quirkCheck];
+export const VEHICLE_CHECKS: VehicleCheck[] = [typeCheck, weightCheck, engineCheck, armorCheck, heatCheck, equipmentCheck, turretCheck, timeCheck, prototypeCheck, officialCheck, quirkCheck];
 /** The checks of an edition's own vehicle rules, run after the table above and each returning nothing where the edition has none. */
 const levelThreeCheck: VehicleCheck = { id: "level-three", run: ({ record, catalog }) => levelThreeFindings(record, catalog) };
 export const EDITION_VEHICLE_CHECKS: VehicleCheck[] = [omniCheck, artemisCheck, minimumAmmoCheck, levelThreeCheck];

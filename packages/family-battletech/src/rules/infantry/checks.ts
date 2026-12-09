@@ -1,9 +1,10 @@
 // The conventional infantry rules check: advice, never a refusal. Each finding names the printed page its rule rests on.
 import { CREATURE_SIZES, FIELD_ARTILLERY_ID, FIELD_GUN_ID, FIELD_GUN_RULES, SECONDARY_SLOT_TROOPS, WEAPON_RULES, XCT, armorKitOf, specializationOf, xctOf } from "../../data/infantry-tables";
-import type { Catalog } from "../catalog";
+import type { Catalog, EquipmentRow } from "../catalog";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { checkListed } from "../listed-units";
-import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelRow } from "../levels";
+import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote } from "../levels";
+import { datesText, phaseIn, windowOf } from "../time";
 import { yearEraFindings } from "../checks";
 import { infantryBv, infantryCost, platoonOf } from "./platoon";
 import type { InfantryRecord } from "./platoon";
@@ -73,12 +74,22 @@ export function checkInfantry(record: InfantryRecord, catalog: Catalog): Infantr
     if (record.motive === "microlite") add("error", "microlite-support", "Microlite VTOL platoons carry no Support Weapons.", at(TO, 136), "secondary");
     if (record.motive === "microcopter" && record.secondary.perSquad > 1) add("error", "microcopter-support", "Micro-copter VTOL platoons carry at most 1 Support Weapon a squad.", at(TO, 136), "secondary");
   } else if (record.secondary.weapon !== null) add("warning", "secondary-unknown", "The secondary weapon is not in our table.", undefined, "secondary");
+  // A weapon in its prototype years is not missing from the year: it is there, as an Experimental-level item.
+  const dated = (row: EquipmentRow, field: string) => {
+    const phase = record.year === null || catalog.available(row, record.editionId, record.year) ? "production" : phaseIn(row.availability, row.prototypeYear, windowOf(record));
+    const needs = levelIn(equipmentLevel(row), phase, row.prototypeLevel);
+    if (phase === null) add("warning", "weapon-year", `${row.name} is not available in ${String(record.year)}.`, at(row.cite.book, row.cite.page), field);
+    if (phase === "prototype") {
+      const said = prototypeNote(row.name, record, datesText(row.prototypeYear, row.availability[0]?.from), row.prototypeLevel);
+      add("note", "prototype", said.message, at(said.cite.book, said.cite.page), field);
+    }
+    if (!levelAtLeast(level, needs)) add("warning", "weapon-level", `${row.name} needs ${levelRow(needs).label} rules or higher.`, at(row.cite.book, row.cite.page), field);
+  };
   for (const row of [primary, secondary]) {
     if (!row) continue;
     const wanted = record.techBase === "clan" ? "clan" : "inner-sphere";
     if (row.techBase !== wanted) add("error", "weapon-tech", `${row.name} is ${row.techBase === "clan" ? "Clan" : "Inner Sphere"} equipment on a ${wanted === "clan" ? "Clan" : "Inner Sphere"} platoon.`, at(TM, 147), row === primary ? "primary" : "secondary");
-    if (record.year !== null && !catalog.available(row, record.editionId, record.year)) add("warning", "weapon-year", `${row.name} is not available in ${String(record.year)}.`, at(row.cite.book, row.cite.page), row === primary ? "primary" : "secondary");
-    if (!levelAtLeast(level, equipmentLevel(row))) add("warning", "weapon-level", `${row.name} needs ${levelRow(equipmentLevel(row)).label} rules or higher.`, at(row.cite.book, row.cite.page));
+    dated(row, row === primary ? "primary" : "secondary");
     if (/particle-cannon-support/.test(row.id) && record.motive !== "motorized" && record.motive !== "tracked") add("error", "particle-cannon", "The Support Particle Cannon may only be used by motorized and tracked mechanized platoons.", at(TM, 352));
   }
   if (p.capped) add("note", "primary-cap", `A primary weapon delivers at most ${String(WEAPON_RULES.primaryDamageCap)} damage a trooper; ${primary?.name ?? "the weapon"} is held to it and the platoon gains Heavy Burst.`, at(TM, 150));
@@ -152,8 +163,7 @@ export function checkInfantry(record: InfantryRecord, catalog: Catalog): Infantr
     for (const [row, field] of [[gunRow, "fieldGun"], [artRow, "fieldArtillery"]] as const) {
       if (!row) continue;
       if (row.techBase !== (record.techBase === "clan" ? "clan" : "inner-sphere")) add("error", "weapon-tech", `${row.name} is ${row.techBase === "clan" ? "Clan" : "Inner Sphere"} equipment on a ${record.techBase === "clan" ? "Clan" : "Inner Sphere"} platoon.`, at(TM, 147), field);
-      if (record.year !== null && !catalog.available(row, record.editionId, record.year)) add("warning", "weapon-year", `${row.name} is not available in ${String(record.year)}.`, at(row.cite.book, row.cite.page), field);
-      if (!levelAtLeast(level, equipmentLevel(row))) add("warning", "weapon-level", `${row.name} needs ${levelRow(equipmentLevel(row)).label} rules or higher.`, at(row.cite.book, row.cite.page), field);
+      dated(row, field);
     }
   }
   if (record.skills.gunnery > 8 || record.skills.antiMech > 8) add("warning", "skill", "Skill ratings run from 0 to 8.", at("TechManual Battle Value v4.1", 314), "skills");
