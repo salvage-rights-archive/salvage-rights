@@ -25,6 +25,25 @@ const AMMO = [
 
 const rowsAt = (page: number, ids: readonly string[]): (readonly [string, number])[] => ids.map((id) => [id, page] as const);
 
+/** The book's own page for each vehicle finding (design 2.4): the Vehicle Table and the steps that build a vehicle, pp. 80-81. */
+const VEHICLE_PAGES = {
+  type: 80,
+  // A VTOL carries no turret (p. 81).
+  "type-vtol-turret": 81,
+  weight: 80,
+  equipment: 81,
+  // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun: the 'Mech's own rule (p. 79).
+  "equipment-ammo": 79,
+  "equipment-place": 81,
+  engine: 80,
+  // The Engine Table of p. 88 serves the vehicles too.
+  "engine-table": 88,
+  armor: 81,
+  heat: 81,
+  turret: 81,
+  "minimum-ammo": 79,
+} as const;
+
 /** The book's page for each finding (design 2.4): the construction procedure pp. 78-80. */
 const CHECK_PAGES = {
   weight: 78,
@@ -57,6 +76,11 @@ export const MANUAL_1987: EditionDiff = {
     byPath: {
       constructionPage: 78,
       "typePages.mech": 78,
+      "typePages.vehicle": 80,
+      "vehicle.ammoLot.page": 79,
+      "vehicle.heatSinkField.page": 80,
+      "vehicle.mechOnly.0.page": 79,
+      ...Object.fromEntries(Object.entries(VEHICLE_PAGES).map(([key, page]) => [`vehicle.checkPages.${key}`, page])),
       "tonnage.page": 78,
       "minimumAmmo.page": 79,
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
@@ -79,8 +103,8 @@ export const MANUAL_1987: EditionDiff = {
     only: [],
     plus: [...(PARTS_IN_EDITION["manual-1987"] ?? [])],
   },
-  // The book builds the BattleMech and the LAM; the vehicles and infantry join with their own tasks (plan tasks 3-4).
-  unitTypes: { only: ["mech"] },
+  // The book builds the BattleMech, the seven vehicles and (task 4) the infantry; the LAM is a 'Mech body (task 5).
+  unitTypes: { only: ["mech", "vehicle"] },
   // Inner Sphere only: the Clans came later than this book (audit s. 11).
   techBases: ["inner-sphere"],
   // The book prints no level word at all, so the ladder's first rung is the app's own name rather than a borrowed level.
@@ -90,8 +114,8 @@ export const MANUAL_1987: EditionDiff = {
     levels: false,
     // 10 to 100 tons in 5-ton steps (p. 78). The book prints no under-weight rule at all, so unused tonnage is legal.
     tonnage: { min: 10, max: 100, step: 5, page: 78 },
-    // The construction procedure starts on p. 78, and the BattleMech is the one family the book builds until its vehicles and infantry.
-    typePages: { mech: 78 },
+    // The construction procedure starts on p. 78, and the Vehicle Table on p. 80.
+    typePages: { mech: 78, vehicle: 80 },
     // The upper arm, lower arm and hand actuators each come off on their own (p. 80). The upper and lower arm are needed to punch, a play
     // rule this tool does not model.
     armActuatorsFree: true,
@@ -103,6 +127,30 @@ export const MANUAL_1987: EditionDiff = {
     checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "omni", "artemis", "myomer", "stealth", "aes", "umu", "clan-case", "pairing"],
     // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun (p. 79).
     minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 79 },
+    // The seven vehicles of the Vehicle Table (pp. 80-81) and its steps: ICE or fusion and no XL or Light engine, standard armor alone, the
+    // vehicle flamer counted ballistic, the turret a tenth of its weapons, a VTOL no turret, sixteen points of armor a ton, and no
+    // item limit or total armor cap (audit s. 6).
+    vehicle: {
+      motives: ["tracked", "wheeled", "hover", "hydrofoil", "naval", "submarine", "vtol"],
+      engines: ["ice", "standard"],
+      armor: ["standard"],
+      engineShare: {},
+      // Power amplifiers round up to a whole ton, one for each 10 tons of energy weapons (p. 81).
+      amplifierStep: 1,
+      armorCap: false,
+      itemLimit: false,
+      ballistic: ["vehicle-flamer"],
+      turretCounts: "weapons",
+      ammoItems: "per-class",
+      ammoLot: { tons: 1, machineGunTons: 0.5, page: 79 },
+      // The one item the book gives a BattleMech alone that its vehicle chapter does not: the jump jet (p. 79).
+      mechOnly: [{ what: "jump jets", stems: ["jump-jet"], page: 79 }],
+      // The single heat sink is the Heat sinks field's count, never an item (p. 80).
+      heatSinkField: { stems: ["heat-sink"], page: 80 },
+      checkPages: VEHICLE_PAGES,
+      // The book dates nothing, names no rules level and has no OmniVehicle rules.
+      checksOff: ["time", "omni"],
+    },
     // The Engine Table's manufacturers (p. 88) are the Compendium's own column, carried from the base: `engineMakers` is a rating-to-maker
     // record with no page to cite, so this book leaves it as it is (task 1's test pins the 79 makers and p. 88).
     // The book prints its own cost charts (pp. 84-86); until task 6 builds them, the edition is priced by the Compendium's tables, which
