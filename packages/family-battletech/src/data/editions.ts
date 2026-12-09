@@ -16,7 +16,9 @@ export interface Edition {
   /** The game the edition belongs to (data/rulesets.ts): it decides what a record built under it is offered. */
   game: GameId;
   name: string;
-  books: { role: "play" | "construction"; title: string; printing: string; errata?: string }[];
+  /** The books the edition follows: which one the play rules come from, which one the construction rules come from, and the second book its vehicles
+   * and infantry come from (CityTech, 1986). */
+  books: { role: "play" | "construction" | "companion"; title: string; printing: string; errata?: string }[];
   /** The edition this one is declared against (data/edition-diff.ts), when it has one: its play pages are mapped through that edition. */
   base?: string;
   unitTypes: { id: string; name: string; ready: boolean }[];
@@ -53,7 +55,10 @@ export function deriveEdition(base: Edition, diff: EditionDiff): Edition {
     game: base.game,
     base: diff.base,
     name: diff.name,
-    books: (["play", "construction"] as const).map((role) => ({ role, title: diff.book, printing: diff.printing, ...(diff.errata === undefined ? {} : { errata: diff.errata }) })),
+    books:
+      diff.books === undefined
+        ? (["play", "construction"] as const).map((role) => ({ role, title: diff.book, printing: diff.printing, ...(diff.errata === undefined ? {} : { errata: diff.errata }) }))
+        : diff.books.map((row) => ({ ...row })),
     unitTypes,
     ownUnitTypes: true,
     // A Battle Value system is built one unit type at a time: an edition names the types whose figure it works out and no others. A book that prints no figure
@@ -330,6 +335,8 @@ export const BOOKS: Record<string, BookDates> = {
   "The BattleTech Manual: The Rules of Warfare": { printing: "FASA 1626", printed: "1987-01", approx: true },
   // The 1985 cover prints only "BattleTech" and no printing number; the app's title names the box so a citation cannot be read as the current rules.
   "BattleTech (Second Edition)": { printing: "FASA 1604", printed: "1985-01", approx: true },
+  // CityTech's cover prints its product number, "1608", and its copyright year 1986; no printing number is printed.
+  CityTech: { printing: "FASA 1608", printed: "1986-01", approx: true },
   // The Compendium's third printing is dated September 1995 on its credits page; CityTech, Second Edition prints only its year, so its date
   // is the library copy's (1994-01) and the Compendium is the newer of the two books.
   "BattleTech Compendium: The Rules of Warfare": { printing: "FASA 1691, third printing September 1995", printed: "1995-09" },
@@ -380,6 +387,7 @@ const PUBLISHERS: Record<string, string> = {
   "The BattleTech Compendium": "FASA",
   "The BattleTech Manual: The Rules of Warfare": "FASA",
   "BattleTech (Second Edition)": "FASA",
+  CityTech: "FASA",
   AeroTech: "FASA",
   BattleSpace: "FASA",
   "AeroTech 2": "FASA",

@@ -64,6 +64,9 @@ export interface EditionVehicleRules {
   terrain?: Record<string, string>;
   /** The book's own page for the rule a vehicle finding rests on, by the finding's `rule` where it has one and else its check id (as `EditionRules.checkPages`). A finding with no entry keeps no cite. */
   checkPages: Record<string, number>;
+  /** The book these pages are printed in, where it is not the edition's play book: CityTech (FASA 1608, 1986), the Second Edition's second book.
+   * Absent: the edition's own book cites them. */
+  citeBook?: string;
   /** Vehicle check ids that do not apply: the book has no years, eras or rules levels to ask for. */
   checksOff: string[];
   /** What its second book, Maximum Tech, adds at Level Three. Absent: nothing. */

@@ -6,6 +6,8 @@ import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 
 const BOOK = "BattleTech (Second Edition)";
+/** CityTech (FASA 1608, 1986), the edition's second book: its vehicles and infantry are printed there (plan tasks 3-4). */
+const CITYTECH = "CityTech";
 /** The pull-out Weapons Table (audit s. 1.5) is an unnumbered sheet, so it is cited by its PDF index, as every sheet is. */
 const SHEET = 27;
 
@@ -23,6 +25,26 @@ const AMMO = [
 ] as const;
 
 const rowsAt = (page: number, ids: readonly string[]): (readonly [string, number])[] => ids.map((id) => [id, page] as const);
+
+/** CityTech's page for each vehicle finding (audit s. 2.3): its Vehicle Table and the steps that build a vehicle, pp. 30-33. */
+const VEHICLE_PAGES = {
+  type: 30,
+  weight: 30,
+  "engine-rating": 31,
+  engine: 31,
+  // The Engine Table of p. 31 serves the vehicles, fusion and internal combustion in its two columns.
+  "engine-table": 31,
+  armor: 32,
+  heat: 32,
+  turret: 32,
+  // A ton of ammunition for each launcher or ballistic weapon, the machine gun's ton holding 200 shots (p. 32).
+  "minimum-ammo": 32,
+  "equipment-ammo": 32,
+  equipment: 32,
+  "equipment-place": 32,
+  // The table's own lines beside the three types: the ground each may not enter (p. 30).
+  "table-limits": 30,
+} as const;
 
 /** The book's page for each finding of the design chapter (audit s. 1.3): steps 1 to 11 on pp. 37 to 40. */
 const CHECK_PAGES = {
@@ -48,6 +70,12 @@ export const SECOND_EDITION: EditionDiff = {
   name: BOOK,
   book: BOOK,
   printing: "FASA 1604, 1985",
+  // The 1985 box for play and construction, and CityTech as the edition's second book: its vehicle and infantry pages are printed there.
+  books: [
+    { role: "play", title: BOOK, printing: "FASA 1604, 1985" },
+    { role: "construction", title: BOOK, printing: "FASA 1604, 1985" },
+    { role: "companion", title: CITYTECH, printing: "FASA 1608, 1986" },
+  ],
   // No Battle Value, Combat Value or other balance figure of any kind (audit s. 1.7): no label and no stand-in.
   noBattleValue: true,
   // The book shares no page numbering with the Manual, so nothing is mapped page for page: every page is given by path.
@@ -59,14 +87,26 @@ export const SECOND_EDITION: EditionDiff = {
       "tonnage.page": 37,
       "minimumAmmo.page": 39,
       "structure.page": 38,
+      "typePages.vehicle": 30,
+      "vehicle.ammoLot.page": 32,
+      "vehicle.heatSinkField.page": 32,
+      "vehicle.mechOnly.0.page": 30,
+      // CityTech builds no VTOL, so its table has no turret line for one.
+      "vehicle.checkPages.type-vtol-turret": "absent",
+      ...Object.fromEntries(Object.entries(VEHICLE_PAGES).map(([key, page]) => [`vehicle.checkPages.${key}`, page])),
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
     },
   },
-  // The pull-out Weapons Table and its bins, and the two construction items the design text gives outside it: the single heat sink and the
-  // jump jet (p. 39). The machine gun's row prints "5" with no decimal point at 600 dpi (audit s. 4); the catalog keeps .5, as CityTech prints.
+  // The pull-out Weapons Table and its bins, the two construction items the design text gives outside it - the single heat sink and the
+  // jump jet (p. 39) - and CityTech's Weapons Table rows this book adds: the three larger autocannon and their bins (p. 34). The machine gun's
+  // weight prints "5" with no decimal point at 600 dpi (audit s. 4); the catalog keeps .5, as CityTech prints it.
   equipment: {
     only: [],
-    plus: [...rowsAt(SHEET, [...ROWS, ...AMMO]), ...rowsAt(39, ["heat-sink-is", "jump-jet-is"])],
+    plus: [
+      ...rowsAt(SHEET, [...ROWS, ...AMMO]),
+      ...rowsAt(39, ["heat-sink-is", "jump-jet-is"]),
+      ...(["ac-2-is", "ac-10-is", "ac-20-is", "ammo-ac-2-is", "ammo-ac-10-is", "ammo-ac-20-is"] as const).map((id) => [id, 34, CITYTECH] as const),
+    ],
   },
   // The design chapter prints the standard fusion engine and gyro (pp. 37-38), the cockpit (p. 38), standard structure (p. 38), the single heat
   // sink (p. 39), standard armor (p. 40) and the biped body (p. 37). No XL or Light engine, no endo steel, no ferro-fibrous, no double sink, no
@@ -75,8 +115,8 @@ export const SECOND_EDITION: EditionDiff = {
     only: [],
     plus: [...(PARTS_IN_EDITION["second-edition"] ?? [])],
   },
-  // The 1985 book builds the BattleMech alone; CityTech's vehicles and infantry join with their own tasks (plan tasks 3-4).
-  unitTypes: { only: ["mech"] },
+  // The 1985 book builds the BattleMech, and CityTech its vehicles; its infantry join with their own task (plan task 4).
+  unitTypes: { only: ["mech", "vehicle"] },
   // Inner Sphere only: the Clans came later than this book (audit s. 1.9).
   techBases: ["inner-sphere"],
   // The book prints no level word at all, so the ladder's first rung is the app's own name rather than a borrowed level.
@@ -105,11 +145,26 @@ export const SECOND_EDITION: EditionDiff = {
     // The heat scale is the same as the later books' (audit s. 1.8), cited to this book's heat rules (pp. 26-28), whose text adds the fire modifiers
     // that its sheet prints with a minus sign (a slip the sheet makes). The sheet's own wording is read with the sheet (plan task 5).
     heat: { cite: { book: BOOK, page: 27 } },
+    // CityTech's Vehicle Table and steps (pp. 30-33): three types, internal combustion or the standard fusion engine, standard armor alone, a power
+    // amplifier a ton for each 10 tons of energy weapons, a turret a tenth of its weapons, and the single heat sink a field rather than an item. Its
+    // pages, and the book its findings cite, are CityTech's.
+    vehicle: {
+      motives: ["tracked", "wheeled", "hover"],
+      citeBook: CITYTECH,
+      checkPages: VEHICLE_PAGES,
+      // A ton of ammunition for each launcher or ballistic weapon; the machine gun's ton holds 200 shots (p. 32).
+      ammoLot: { tons: 1, machineGunTons: 1, page: 32 },
+      // The table's own lines beside the three types, in its own words (p. 30).
+      terrain: { tracked: "heavy woods or water hexes", wheeled: "rough terrain, light woods, heavy woods or water hexes", hover: "light or heavy woods" },
+      heatSinkField: { stems: ["heat-sink"], page: 32 },
+      // Its vehicle chapter gives no jump jets: they are the BattleMech's (p. 30).
+      mechOnly: [{ what: "jump jets", stems: ["jump-jet"], page: 30 }],
+    },
     // The page of each finding, on this book's own pages (design 2.4).
     checkPages: CHECK_PAGES,
   },
-  // The Manual's material this book does not have: its Land-Air 'Mech, its cost charts, its fixed infantry and battle armor, its vehicles, its free
-  // actuators (the 1985 sheet prints the hand and lower arm and no rule takes them off, audit s. 1.3), and the page of the vehicle type, which this
-  // book has none of.
-  drop: ["lam", "cost", "units", "vehicle", "armActuatorsFree", "typePages.vehicle"],
+  // The Manual's material this book does not have: its Land-Air 'Mech, its cost charts, its fixed infantry and battle armor, its free actuators (the
+  // 1985 sheet prints the hand and lower arm and no rule takes them off, audit s. 1.3), and the pages of its vehicles and unit types, which CityTech
+  // prints on its own pages.
+  drop: ["lam", "cost", "units", "armActuatorsFree"],
 };
