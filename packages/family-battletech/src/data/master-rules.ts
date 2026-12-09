@@ -183,6 +183,23 @@ export interface EditionLevelThree {
   apocryphal?: readonly string[];
 }
 
+/** How a book builds its Land-Air 'Mech, where it prints construction rules of its own (The BattleTech Compendium p. 105). Absent: Interstellar
+ * Operations: Alternate Eras' rules (data/chassis `LAM`: 10 or 15 percent of the tonnage rounded to a whole ton, three jump jets, Inner Sphere only). */
+export interface EditionLam {
+  /** The construction page. */
+  page: number;
+  /** The page that prices the conversion equipment (p. 128). */
+  costPage: number;
+  maxTons: number;
+  conversionPercent: number;
+  /** Conversion equipment rounds up to the next half ton (p. 105); IO:AE rounds up to a whole ton. */
+  rounding: "half-ton";
+  /** The conversion equipment's share of the weapons and structural cost, added before the tonnage multiplier (75 percent, p. 128). */
+  costFactor: number;
+  /** The book adds these lines alone to the BattleMech construction rules (p. 105): no engine, gyro, slot, actuator or equipment restriction of its own. */
+  plain: true;
+}
+
 export interface EditionRules {
   /** The book as findings cite it. */
   book: string;
@@ -255,6 +272,8 @@ export interface EditionRules {
   vehicle?: EditionVehicleRules;
   /** How it builds a ProtoMech. Absent: the ProtoMech rules as they are. */
   protomech?: EditionProtoRules;
+  /** How it builds a Land-Air 'Mech. Absent: Interstellar Operations: Alternate Eras' rules. */
+  lam?: EditionLam;
   /** The fixed infantry and battle armor entries the book offers in place of construction (data/master-rules-units.ts). Absent: those families are built. */
   units?: EditionUnits;
   /** What the book says of Omni units: the page of its rules, and whether it asks for a Primary and at least one Alternate (TechManual p. 20 does; this book does not). Absent: TechManual's. */

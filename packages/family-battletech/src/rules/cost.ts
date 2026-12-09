@@ -4,7 +4,7 @@
 // took from the Inner Sphere entry is listed in `notes`. The figures are in data/cost.ts. Under an edition with its own cost tables
 // (Master Rules, Revised, printed pp. 149-151) the edition's list and parts gate every price, its page cites replace TechManual's,
 // and the OmniMech's quarter is its own "OmniMech conversion" line on p. 149 where the current books multiply the whole sum by 1.25.
-import { ENGINE_TYPES } from "../data/chassis";
+import { ENGINE_TYPES, LAM } from "../data/chassis";
 import type { Cite, Checked } from "../data/chassis";
 import type { BookPage } from "../data/vehicle";
 import {
@@ -295,7 +295,13 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   const config = configurationOf(record.configuration);
   const configListed = !unlisted("configuration", record.configuration);
   const configCost = own(CONFIGURATION_COST, record.configuration);
-  const special = configListed ? configCost : undefined;
+  // The book's own conversion share and page where it prints them (The BattleTech Compendium p. 128); IO:AE's table otherwise.
+  const lam = own(LAM.conversionPercent, record.configuration) === undefined ? undefined : rulesetOf(record.editionId).rules?.lam;
+  const special: { structureFactor?: number; conversion?: number; cite: Cite; checked: Checked } | undefined = !configListed
+    ? undefined
+    : lam === undefined
+      ? configCost
+      : { conversion: lam.costFactor, cite: { book: (rulesetOf(record.editionId).rules?.book ?? LAM.cite.book) as Cite["book"], page: lam.costPage }, checked: "page" };
   const { items, unknown } = equipmentItems(record, catalog);
 
   // Cockpit, life support, sensors, musculature
