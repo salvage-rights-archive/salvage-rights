@@ -5,6 +5,7 @@ import { INTRODUCTORY_PARTS, ARMOR, FRANKENMECH, COCKPITS, ENGINE_TYPES, GYROS, 
 import type { PartFacts, RulesLevel, RulesLevelRow, Span } from "../data/chassis";
 import { CLASSIC, apocryphalIn, buildsUnitType, fanMadeOpen, inGame, levelThreeRules, listed, listedLevel, listsOpen, partListed, partOffered, rowListed, rulesetOf, techBaseOffered } from "../data/rulesets";
 import type { Ruleset } from "../data/rulesets";
+import { alternativeRulesUsed } from "../data/alternative-rules";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive, superheavyOf } from "./mech";
 import type { LocationCode, MechRecord } from "./mech";
@@ -298,6 +299,8 @@ export function levelItems(record: MechRecord, catalog: Catalog): LevelItem[] {
     items.push(asListed({ what: "option", name: "Patchwork armor", level: byList ? listedPartLevel("option", "patchwork", ruleset) : levelIn(PATCHWORK_ARMOR.rulesLevel, phase), ...(phase === "prototype" ? { prototype: `Production ${String(PATCHWORK_ARMOR.availability[0]?.from ?? "")}` } : {}), cite: citeOfList("part", "option:patchwork", ruleset) ?? PATCHWORK_ARMOR.cite, where: { field: "patchwork" }, ...(byList && !partListed("option", "patchwork", ruleset) ? { unlisted: true as const } : {}) }, listed(undefined, ruleset) && partListed("option", "patchwork", ruleset), ruleset));
     for (const type of armorTypesUsed(record)) if (type !== chassis.armorType) part("armor", ARMOR, type, "patchwork", "armor");
   }
+  // An alternative rule the record switched on (data/alternative-rules.ts): a rule of an earlier book, at Licensed non-canon, cited to that book.
+  for (const rule of alternativeRulesUsed(ruleset, record)) items.push({ what: "option", name: `Alternative rule: ${rule.short}`, level: rule.level, cite: { book: rule.book, page: rule.page }, where: { field: "alternativeRules" } });
   // The Level Three construction options of Maximum Tech (pp. 62-65), each the level of the book that lists it. Its very light 'Mechs (p. 64) are the
   // 10 and 15 tons the Fourth Edition builds too, so the weight is read here before the walk's Licensed non-canon offer below.
   const options = levelThreeRules(ruleset)?.options;
