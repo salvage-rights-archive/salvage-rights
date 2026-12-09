@@ -11,7 +11,7 @@ import type { EditionRules } from "../../data/master-rules";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { mountableOn } from "../catalog";
 import { asEquipment, chosenMunition, choicesFor } from "../munitions";
-import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote } from "../levels";
+import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote, raiseForPrototypes } from "../levels";
 import type { PartFacts, RulesLevel } from "../../data/chassis";
 import { baseFits, equipmentPhase, eraNeedsPick, partPhase, vehiclePart } from "../availability";
 import type { Finding } from "../checks";
@@ -315,7 +315,7 @@ const prototypeCheck: VehicleCheck = {
     const subject = subjectOf(record);
     const say = (name: string, dates: string, prototypeLevel: RulesLevel | undefined, where: Finding["where"]) => {
       const said = prototypeNote(name, record, dates, prototypeLevel);
-      out.push(finding("prototype", "note", said.message, { where, cite: said.cite }));
+      out.push(finding("prototype", "note", said.message, { where, cite: said.cite, prototype: said.prototype }));
     };
     const part = (table: Record<string, PartFacts & { name: string }>, key: string, what: string, field: string) => {
       const row = own(table, key) ? table[key] : undefined;
@@ -538,6 +538,10 @@ export const EDITION_VEHICLE_CHECKS: VehicleCheck[] = [omniCheck, artemisCheck, 
 /** Every finding for the unit. Never throws: a check that fails on a record it does not understand gives a note. Under an edition with its own book, the checks the book has no rules for are left out (it names no
  * year, era or rules level) and each finding is cited to the book's page for its rule. */
 export function checkVehicle(record: VehicleRecord, catalog: Catalog): Finding[] {
+  return raiseForPrototypes(record, record.rulesLevel ?? DEFAULT_LEVEL, (rated) => checksOf(rated, catalog));
+}
+
+function checksOf(record: VehicleRecord, catalog: Catalog): Finding[] {
   const edition = bookOf(record);
   const off = edition?.rules.checksOff ?? [];
   const found = [...VEHICLE_CHECKS, ...EDITION_VEHICLE_CHECKS]

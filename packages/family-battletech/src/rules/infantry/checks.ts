@@ -3,13 +3,17 @@ import { CREATURE_SIZES, FIELD_ARTILLERY_ID, FIELD_GUN_ID, FIELD_GUN_RULES, SECO
 import type { Catalog, EquipmentRow } from "../catalog";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { checkListed } from "../listed-units";
-import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote } from "../levels";
+import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote, raiseForPrototypes } from "../levels";
+import type { PrototypeMark } from "../levels";
+import type { RulesLevel } from "../../data/chassis";
 import { datesText, phaseIn, windowOf } from "../time";
 import { yearEraFindings } from "../checks";
 import { infantryBv, infantryCost, platoonOf } from "./platoon";
 import type { InfantryRecord } from "./platoon";
 
 export interface InfantryFinding {
+  prototype?: PrototypeMark;
+  raisedTo?: RulesLevel;
   level: "error" | "warning" | "note";
   check: string;
   message: string;
@@ -25,6 +29,10 @@ export function checkInfantry(record: InfantryRecord, catalog: Catalog): Infantr
   // An edition whose book lists fixed platoon types checks the choice of type and nothing of the construction.
   const ruleset = rulesetOf(record.editionId);
   if (listedUnits(ruleset)) return checkListed(record, ruleset, catalog);
+  return raiseForPrototypes(record, record.rulesLevel ?? DEFAULT_LEVEL, (rated) => checksOf(rated, catalog));
+}
+
+function checksOf(record: InfantryRecord, catalog: Catalog): InfantryFinding[] {
   const found: InfantryFinding[] = [];
   const add = (level: InfantryFinding["level"], check: string, message: string, cite?: string, field?: string) => found.push({ level, check, message, cite, where: field ? { field } : undefined });
   const p = platoonOf(record, catalog);
@@ -81,7 +89,7 @@ export function checkInfantry(record: InfantryRecord, catalog: Catalog): Infantr
     if (phase === null) add("warning", "weapon-year", `${row.name} is not available in ${String(record.year)}.`, at(row.cite.book, row.cite.page), field);
     if (phase === "prototype") {
       const said = prototypeNote(row.name, record, datesText(row.prototypeYear, row.availability[0]?.from), row.prototypeLevel);
-      add("note", "prototype", said.message, at(said.cite.book, said.cite.page), field);
+      found.push({ level: "note", check: "prototype", message: said.message, prototype: said.prototype, cite: at(said.cite.book, said.cite.page), where: { field } });
     }
     if (!levelAtLeast(level, needs)) add("warning", "weapon-level", `${row.name} needs ${levelRow(needs).label} rules or higher.`, at(row.cite.book, row.cite.page), field);
   };

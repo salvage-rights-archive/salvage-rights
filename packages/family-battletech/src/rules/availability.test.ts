@@ -244,10 +244,8 @@ describe("prototype and production dates", () => {
   it("says in the rules check what level a prototype needs, and the lowest level that fits counts it", () => {
     const mech = (rulesLevel: MechRecord["rulesLevel"]) => ({ ...record({ year: 2615, rulesLevel }), mounts: [mount("l1", "er-large-laser-is", "RA", null)] });
     const messages = (rulesLevel: MechRecord["rulesLevel"]) => runChecks(mech(rulesLevel), catalog).filter((f) => f.check === "level" || f.check === "availability").map((f) => `${f.level}: ${f.message}`);
-    expect(messages("standard")).toEqual([
-      expect.stringContaining("note: l1 is a prototype in 2615 (prototype 2610, production 2620); it needs Experimental rules."),
-      expect.stringContaining("error: ER Large Laser (equipment) is a prototype in this unit's time (prototype 2610, production 2620), and prototypes are Experimental level; this unit is built at Standard level. It needs Experimental or higher."),
-    ]);
+    // Set lower, the design is raised and told so, in place of the level error (owner ruling).
+    expect(messages("standard")).toEqual([expect.stringContaining("note: l1 is a prototype in 2615 (prototype 2610, production 2620), so the design is raised from Standard to Experimental rules.")]);
     expect(messages("experimental")).toEqual([expect.stringContaining("note: l1 is a prototype in 2615")]);
     expect(lowestLevelFor(mech(undefined), catalog)).toBe("experimental");
   });
