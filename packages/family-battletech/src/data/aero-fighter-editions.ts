@@ -1,6 +1,7 @@
 // The books that build fighters under a system of their own rather than AeroTech's, shown in the AeroTech home's Editions section and built on the
 // fighter page: the Rules of Warfare's one-page system (pp. 70-75, plan rules-of-warfare task 9). The card reads its classes and page from the
 // edition's own `fighter` rules (data/rules-of-warfare.ts), so the book's table is printed once.
+import { LEGACY_EDITIONS } from "./editions";
 import { rulesetOf } from "./rulesets";
 
 export interface AeroFighterEdition {
@@ -16,21 +17,12 @@ export interface AeroFighterEdition {
   classes: readonly { id: "light" | "medium" | "heavy"; name: string; armor: number; tons: number; bombs: number }[];
 }
 
-const CARDS = [{ id: "rules-of-warfare", name: "Rules of Warfare (1995)" }] as const;
-
-export const AERO_FIGHTER_EDITIONS: readonly AeroFighterEdition[] = CARDS.flatMap((card) => {
-  const ruleset = rulesetOf(card.id);
+/** One card for each edition whose own rules print a fighter system (`rules.fighter`), named as the edition picker names it. */
+export const AERO_FIGHTER_EDITIONS: readonly AeroFighterEdition[] = LEGACY_EDITIONS.flatMap((edition) => {
+  const ruleset = rulesetOf(edition.id);
   const fighter = ruleset.rules?.fighter;
   if (fighter === undefined) return [];
   // The book the findings cite, never the game's name.
   const book = ruleset.rules?.book ?? ruleset.name;
-  return [
-    {
-      id: card.id,
-      name: card.name,
-      book,
-      page: fighter.page,
-      classes: fighter.classes,
-    },
-  ];
+  return [{ id: edition.id, name: edition.name, book, page: fighter.page, classes: fighter.classes }];
 });

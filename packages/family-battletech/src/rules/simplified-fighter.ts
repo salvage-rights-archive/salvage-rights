@@ -8,6 +8,7 @@ import type { RulesLevel } from "../data/chassis";
 import { buildsUnitType, rowOffered, rulesetOf } from "../data/rulesets";
 import { mountableOn } from "./catalog";
 import type { Catalog, EquipmentRow } from "./catalog";
+import type { Finding } from "./checks";
 
 /** The three weight classes the book prints, as its own words: it names no other. */
 export type FighterClassId = "light" | "medium" | "heavy";
@@ -42,13 +43,8 @@ export interface SimplifiedFighterRecord {
   bombs: number;
 }
 
-export interface SimplifiedFighterFinding {
-  check: string;
-  level: "error" | "warning" | "note";
-  message: string;
-  where?: { mountId?: string };
-  cite?: { book: string; page: number };
-}
+/** A finding of the system's check, in the shape every rules check reports (rules/checks.ts): it names a mount where it has one, never a location. */
+export type SimplifiedFighterFinding = Omit<Finding, "where" | "rule"> & { where?: { mountId?: string } };
 
 /** What the edition's book says of the system, or nothing where it has none (data/master-rules.ts `EditionRules.fighter`). */
 const fighterRules = (editionId: string | undefined) => rulesetOf(editionId).rules?.fighter;
