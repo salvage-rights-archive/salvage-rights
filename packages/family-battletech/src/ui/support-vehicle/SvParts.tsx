@@ -12,7 +12,7 @@ import { DEFAULT_LEVEL, techBaseChoices } from "../../rules/levels";
 import { chosenMunition, munitionShort, reloadCost } from "../../rules/munitions";
 import { barChoices, engineChoices, modChoices, motiveChoices } from "../../rules/support-vehicle/availability";
 import {
-  amplifierTons, countsHalves, mountQty, armorCell, armorLocations, armorSlots, armorTons, assignedArmor, baseSlots, canHaveTurret, crewTally, energyHeat, engineMinimumNote, engineRating, engineTons, flankMP, fuelPercent, fuelPoints, fuelPointKg, fuelTonsForRange, isAir, isSmall, itemFacts, maxArmorPoints, maxTonsOf, minRatingOf,
+  amplifierTons, canBeFlatCar, countsHalves, mountQty, armorCell, armorLocations, armorSlots, armorTons, assignedArmor, baseSlots, canHaveTurret, crewTally, energyHeat, engineMinimumNote, engineRating, engineTons, flankMP, fuelPercent, fuelPoints, fuelPointKg, fuelTonsForRange, isAir, isSmall, itemFacts, maxArmorPoints, maxTonsOf, minRatingOf,
   mountLocations, needsFuel, pointsPerTon, rangeKm, sizeOf, slotTally, structuralIntegrity, structurePoints, structureTons, svLocationName, weightRowOf,
 } from "../../rules/support-vehicle/sv";
 import type { SupportVehicleRecord } from "../../rules/support-vehicle/sv";
@@ -128,10 +128,16 @@ export function ChassisPanel({ record, onEdit }: PartProps) {
             Turret (one, in its own location)
           </label>
         )}
-        {record.motive === "rail" && (record.engine.type === "none" || record.flatCar === true) && (
+        {canBeFlatCar(record) && (record.engine.type === "none" || record.flatCar === true) && (
           <label className="bt-check bt-grid__wide" htmlFor="field-flatCar">
-            <input id="field-flatCar" type="checkbox" checked={record.flatCar === true} onChange={(event) => { onEdit((d) => { if (event.target.checked) d.flatCar = true; else delete d.flatCar; }); }} />
-            {`Flat car (cargo carried outside; no armor or environmental sealing). ${bookName(RAIL_PAGES.flatCar.book)}, p. ${String(RAIL_PAGES.flatCar.page)}.`}
+            <input id="field-flatCar" type="checkbox" checked={record.flatCar === true} onChange={(event) => { onEdit((d) => { if (event.target.checked) d.flatCar = true; else { delete d.flatCar; delete d.maglevCoupler; } }); }} />
+            {`${record.motive === "rail" ? "Flat car" : "Flatbed"} (cargo carried outside; no armor or environmental sealing). ${bookName(RAIL_PAGES.flatCar.book)}, p. ${String(RAIL_PAGES.flatCar.page)}.`}
+          </label>
+        )}
+        {record.motive === "rail" && record.engine.type === "none" && (record.flatCar === true || record.maglevCoupler === true) && (
+          <label className="bt-check bt-grid__wide" htmlFor="field-maglevCoupler">
+            <input id="field-maglevCoupler" type="checkbox" checked={record.maglevCoupler === true} onChange={(event) => { onEdit((d) => { if (event.target.checked) d.maglevCoupler = true; else delete d.maglevCoupler; }); }} />
+            MagLev flat car (draws power from the hauling engine through a coupler at the hitch; no weight or cost)
           </label>
         )}
       </div>
