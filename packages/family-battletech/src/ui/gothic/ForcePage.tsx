@@ -15,6 +15,9 @@ import { withLevel } from "../../rules/levels";
 import type { MechRecord } from "../../rules/mech";
 import { LeaveGuard } from "../editor/LeaveConfirm";
 import GamePicture from "../GamePicture";
+import { mechSheetQuirks } from "../sheet/facts";
+import { QuirksInPlayBox } from "../sheet/QuirkPage";
+import { useQuirksInPlay } from "../sheet/quirks";
 import RecordSheet from "../sheet/RecordSheet";
 import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, fileGame, openFamilyStorage, wrongGameMessage } from "../storage";
 import { AbominationSheets } from "./AbominationSheet";
@@ -403,6 +406,7 @@ function ForceBuilder({ initial, roster, storage, catalog }: { initial: GothicFo
   const [problem, setProblem] = useState("");
   const [mechPick, setMechPick] = useState("");
   const [unitPick, setUnitPick] = useState("");
+  const [inPlay, setInPlay] = useQuirksInPlay();
   const barRef = useRef<HTMLHeadingElement>(null);
   const savedUnits = useRef(initial.units.map((u) => u.id));
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -489,6 +493,8 @@ function ForceBuilder({ initial, roster, storage, catalog }: { initial: GothicFo
       const mech = force.mechs.find((m) => m.id === entry.handlerOf);
       if (mech?.handler) handlers[entry.id] = mechLabel(mech);
     }
+    // The switch the single sheet has: offered when a 'Mech in the force has a design quirk, and it adds each such 'Mech's page of quirk effects.
+    const quirked = force.mechs.some((m) => { const record = recordOf(m.recordId); return record !== undefined && mechSheetQuirks(record, catalog) !== undefined; });
     return (
       <div className="sr-page bt-sheetpage">
         <LeaveGuard dirty={dirty} />
@@ -502,7 +508,8 @@ function ForceBuilder({ initial, roster, storage, catalog }: { initial: GothicFo
               Print
             </button>
           </div>
-          <p className="bt-hint">{`${String(force.mechs.length)} ${force.mechs.length === 1 ? "'Mech sheet" : "'Mech sheets"}, then the Abomination sheets, five units to a page. In the print dialog, turn off headers and footers.`}</p>
+          <p className="bt-hint">{`${String(force.mechs.length)} ${force.mechs.length === 1 ? "'Mech sheet" : "'Mech sheets"}, then the Abomination sheets, five units to a page.${quirked && inPlay ? " Each 'Mech with design quirks adds a page of their effects after its sheet." : ""} In the print dialog, turn off headers and footers.`}</p>
+          {quirked && <QuirksInPlayBox on={inPlay} onChange={setInPlay} />}
         </div>
         {force.mechs.map((m, index) => {
           const record = recordOf(m.recordId);
@@ -513,6 +520,7 @@ function ForceBuilder({ initial, roster, storage, catalog }: { initial: GothicFo
               <RecordSheet
                 record={{ ...record, id: m.id }}
                 catalog={catalog}
+                quirksInPlay={quirked && inPlay}
                 textHeading={`The record sheet as text, ${String(index + 1)} of ${String(force.mechs.length)}`}
                 pilot={{ name: m.pilot, gunnery: m.gunnery, piloting: m.piloting, frayed: m.frayed, handler: m.handler, ...(carries ? { carries } : {}) }}
               />

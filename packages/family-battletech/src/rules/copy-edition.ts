@@ -218,6 +218,17 @@ export function omniImportLacks(chassis: OmniChassis, catalog: Catalog): Lack[] 
  * default edition, with a plain note that says so. */
 export function importEdition(editionId: string, family: string): { editionId: string; note?: string } {
   if (familyOffered(editionId, family)) return { editionId };
-  const label = EDITIONS.find((e) => e.id === DEFAULT_EDITION)?.unitTypes.find((u) => u.id === family)?.name ?? family;
-  return { editionId: DEFAULT_EDITION, note: `${editionName(editionId)} does not build ${label}s, so this one is imported under ${editionName(DEFAULT_EDITION)}.` };
+  const label = own(FAMILY_PLURALS, family) ?? `${EDITIONS.find((e) => e.id === DEFAULT_EDITION)?.unitTypes.find((u) => u.id === family)?.name ?? family}s`;
+  return { editionId: DEFAULT_EDITION, note: `${editionName(editionId)} does not build ${label}, so this one is imported under ${editionName(DEFAULT_EDITION)}.` };
 }
+
+/** A family as a sentence names it, where its id or its form label would read wrong ("support-vehicles", "Vehicles" mid-sentence). */
+const FAMILY_PLURALS: Record<string, string> = {
+  vehicle: "combat vehicles",
+  "support-vehicle": "Support Vehicles",
+  lam: "Land-Air 'Mechs",
+  quadvee: "QuadVees",
+  protomech: "ProtoMechs",
+  industrialmech: "IndustrialMechs",
+  omnimech: "OmniMechs",
+};
