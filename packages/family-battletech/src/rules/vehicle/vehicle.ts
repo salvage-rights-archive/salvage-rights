@@ -74,6 +74,8 @@ export interface VehicleRecord {
   /** The definitions of the custom quirks this unit uses. Absent: none. */
   customQuirks?: CustomQuirk[];
   official?: OfficialMark;
+  /** A wheeled or tracked flatbed: an unpowered trailer that carries its cargo outside (TO:AUE p. 63). Absent: not one. */
+  flatbed?: boolean;
   omni?: unknown;
   /** What Maximum Tech, Revised (Level Three) adds to the vehicle, under the edition that has it (data/master-rules.ts `EditionVehicleLevelThree`): the turret options and the VTOL's rotor arrangement. The special additions are mounts. */
   levelThree?: VehicleLevelThree;
@@ -216,7 +218,7 @@ function mountOf(v: Record<string, unknown>, index: number): VehicleMount {
   return mount;
 }
 
-const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "cruise", "engine", "turret", "turretTons", "turret2Tons", "armor", "heatSinks", "mounts", "official", "omni", "levelThree", "notes", "picture", "quirks", "customQuirks"] as const;
+const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "cruise", "engine", "turret", "turretTons", "turret2Tons", "armor", "heatSinks", "mounts", "official", "omni", "levelThree", "notes", "picture", "quirks", "customQuirks", "flatbed"] as const;
 
 /** The Level Three choices of a stored record: only the shapes this version writes; anything else is dropped. */
 function levelThreeOfRecord(value: unknown): VehicleLevelThree | undefined {
@@ -282,6 +284,7 @@ export function withDefaults(value: unknown, fallbackId = ""): VehicleRecord | u
   if (isString(v.era)) record.era = v.era;
   if (isString(v.rulesLevel)) record.rulesLevel = v.rulesLevel as RulesLevel; // one this version does not know is kept, and read as Standard
   if (v.omni !== undefined) record.omni = v.omni;
+  if (v.flatbed === true) record.flatbed = true;
   const levelThree = levelThreeOfRecord(v.levelThree);
   if (levelThree !== undefined) record.levelThree = levelThree;
   if (isNumber(v.turretTons)) record.turretTons = v.turretTons;
@@ -409,6 +412,29 @@ export const isTrailer = (record: Partial<Pick<VehicleRecord, "cruise" | "motive
 /** A trailer built with no engine: no engine, control systems or crew (TechManual p. 99). */
 export const unpowered = (record: Partial<Pick<VehicleRecord, "cruise" | "motive" | "mounts" | "engine">>): boolean => record.engine?.type === NO_ENGINE && isTrailer(record);
 export const TRAILER_CITE = { book: "TechManual", page: 99 } as const;
+/** Flatbeds: the rail flat car rule, which the book lets wheeled and tracked Combat Vehicles use with all its restrictions. */
+export const FLATBED_CITE = { book: "Tactical Operations: Advanced Units and Equipment", page: 63 } as const;
+/** The vehicles that may be flatbeds: wheeled and tracked ones, under an edition built on the current rules. */
+export const canBeFlatbed = (record: Pick<VehicleRecord, "motive" | "editionId">): boolean => (record.motive === "wheeled" || record.motive === "tracked") && vehicleRulesOf(record) === undefined;
+export const isFlatbed = (record: Pick<VehicleRecord, "motive" | "editionId" | "flatbed">): boolean => record.flatbed === true && canBeFlatbed(record);
+/** Makes the vehicle a flatbed (an unpowered trailer: no engine, no Cruising MP, a hitch), or a powered vehicle again. Changes `record`. */
+export function setFlatbed(record: VehicleRecord, on: boolean): void {
+  if (on) {
+    record.flatbed = true;
+    record.heatSinks.count = Math.max(0, record.heatSinks.count - freeHeatSinks(record));
+    record.engine.type = NO_ENGINE;
+    record.cruise = 0;
+    if (!record.mounts.some((m) => m.equipmentId?.startsWith("trailer-hitch-"))) record.mounts.push({ id: crypto.randomUUID(), equipmentId: `trailer-hitch-${record.techBase === "clan" ? "clan" : "is"}`, name: "Trailer Hitch", location: "b" });
+    return;
+  }
+  delete record.flatbed;
+  if (record.engine.type !== NO_ENGINE) return;
+  record.engine.type = "standard";
+  record.cruise = motiveOf(record.motive)?.minCruise ?? 3;
+  record.heatSinks.count += freeHeatSinks(record);
+}
+/** The weight a flatbed leaves unused, which comes off the weight of the cargo or units it carries, to nothing at least (TO:AUE p. 63). */
+export const flatbedSpareTons = (record: VehicleRecord, catalog: Catalog): number => Math.max(0, tidy(record.tons - vehicleTally(record, catalog).total));
 /** The engine type of a trailer with no engine (MegaMek's engine code 8). */
 export const NO_ENGINE = "none";
 

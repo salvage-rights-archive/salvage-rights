@@ -16,7 +16,7 @@ import { vehicleOfficialState } from "../../rules/vehicle/checks";
 import { vehicleCost } from "../../rules/vehicle/cost";
 import { omniLinkOf } from "../../rules/omni-core";
 import { spaceOfBase } from "../../rules/vehicle/omni";
-import { armorLocations, armorTonsByType, crewOf, engineRating, itemFacts, levelThreeOf, patchworkActive, motiveRowOf, playMovement, rowOf, structurePoints, turretOptions, vehicleLocationName, vehicleTally } from "../../rules/vehicle/vehicle";
+import { armorLocations, armorTonsByType, crewOf, engineRating, isFlatbed, itemFacts, levelThreeOf, patchworkActive, motiveRowOf, playMovement, rowOf, structurePoints, turretOptions, vehicleLocationName, vehicleTally } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { own } from "../../rules/walk";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
@@ -154,7 +154,7 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
   // A vehicle carrying an older edition's item prints that edition's BV1 beside the BV2 (plan 1998, task 5).
   const beside = space === undefined ? bv1BesideVehicle(record, catalog) : undefined;
   const data: [string, string][] = [
-    ["Type", `${motive?.label ?? record.motive}${record.turret ? ", with a turret" : ""}${levelThreeTypeText(record)}`],
+    ["Type", `${motive?.label ?? record.motive}${record.turret ? ", with a turret" : ""}${levelThreeTypeText(record)}${isFlatbed(record) ? ", flatbed" : ""}`],
     ["Tonnage", `${String(record.tons)} tons`],
     ["Tech base", TECH[record.techBase]],
     namesEras(ruleset) ? ["Year", record.year === null ? "not set" : String(record.year)] : ["Rules edition", editionLine(record.editionId, ruleset)],

@@ -47,6 +47,22 @@ describe("flat cars in the Support Vehicle pages", () => {
     });
   });
 
+  it("marks a flat car MagLev, drawing its power through the hitch", async () => {
+    await open(SV_EDITOR, car({ flatCar: true }));
+    const user = userEvent.setup();
+    await user.click(screen.getByRole("checkbox", { name: /^MagLev flat car/ }));
+    await user.click(screen.getByRole("button", { name: "Save" }));
+    await waitFor(async () => {
+      expect((await saved())?.maglevCoupler).toBe(true);
+    });
+  });
+
+  it("offers a wheeled trailer with no engine a flatbed", async () => {
+    await open(SV_EDITOR, car({ motive: "wheeled", tons: 50 }));
+    expect(screen.getByRole("checkbox", { name: /^Flatbed/ })).toBeTruthy();
+    expect(screen.queryByRole("checkbox", { name: /^MagLev flat car/ })).toBeNull();
+  });
+
   it("offers no flat car to a car with an engine", async () => {
     await open(SV_EDITOR, car({ cruise: 4, engine: { type: "ice", rating: "D" } }));
     expect(screen.queryByRole("checkbox", { name: /^Flat car/ })).toBeNull();

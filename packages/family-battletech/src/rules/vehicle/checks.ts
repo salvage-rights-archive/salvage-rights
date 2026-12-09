@@ -28,7 +28,7 @@ import { levelThreeFindings } from "./level-three";
 import { omniFindings, omniWeights } from "./omni";
 import {
   SMALL_BIN, ammoIdOf, amplifierTons, armorLimit, armorLocations, armorPointsFor, armorTypesWorn, assignedArmor, patchworkActive, baseRating, baseSlots, engineRating, engineSlots, engineWeight, energyHeat, flankMP, freeHeatSinks, isFusion, itemFacts, motiveRowOf, topRating,
-  levelThreeOf, mountLocations, rowOf, slotTally, suspensionFactor, vehicleLocationName, vehicleTally, isTrailer, unpowered, NO_ENGINE, TRAILER_CITE,
+  levelThreeOf, mountLocations, rowOf, slotTally, suspensionFactor, vehicleLocationName, vehicleTally, isTrailer, unpowered, NO_ENGINE, TRAILER_CITE, FLATBED_CITE, flatbedSpareTons, isFlatbed,
 } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 
@@ -130,7 +130,7 @@ const weightCheck: VehicleCheck = {
     if (tally.total > record.tons && pods !== undefined) out.push(finding("weight", "error", `The pods weigh ${tons(pods.podTons)}, which is ${tons(tally.total - record.tons)} over the pod space of ${tons(pods.space)}.`, { where: { field: "tons" }, cite: tm(95), rule: "omni-overweight" }));
     else if (tally.total > record.tons) out.push(finding("weight", "error", `The parts weigh ${tons(tally.total)}, which is ${tons(tally.total - record.tons)} over the vehicle's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: tm(97) }));
     // The base of an OmniVehicle is not a finished unit: what its fixed parts leave is pod space, which the Omni check says, not waste.
-    else if (tally.total < record.tons && omniLinkOf(record.omni)?.isBase !== true) {
+    else if (tally.total < record.tons && omniLinkOf(record.omni)?.isBase !== true && !isFlatbed(record)) {
       const edition = bookOf(record);
       // Master Rules, Revised p. 127: "may not exceed or fall short" of the tonnage, as for a 'Mech; cargo space (p. 135) is how a vehicle puts tonnage to use.
       // A book that says only that the total may not exceed the tonnage (the Rules of Warfare, p. 107 step 2) leaves the shortfall a note, as for a 'Mech
@@ -140,6 +140,27 @@ const weightCheck: VehicleCheck = {
       } else if (edition !== undefined) out.push(finding("weight", "error", `${tons(record.tons - tally.total)} are not used: the book has the weights add up to the vehicle's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: tm(107) }));
       else out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: they may be cargo space, or are wasted.`, { where: { field: "tons" }, cite: tm(107) }));
     }
+    return out;
+  },
+};
+
+// A flatbed (TO:AUE p. 63): no engine, no armor, no environmental sealing, its cargo carried outside, its unused weight off the load.
+const flatbedCheck: VehicleCheck = {
+  id: "flatbed",
+  run({ record, catalog }) {
+    if (record.flatbed !== true) return [];
+    const at = { where: { field: "flatbed" }, cite: FLATBED_CITE };
+    if (!isFlatbed(record)) return [finding("flatbed", "note", "Only a wheeled or tracked vehicle under the current rules is built as a flatbed, so the setting is kept but counts for nothing.", at)];
+    const out: Finding[] = [];
+    const error = (message: string) => out.push(finding("flatbed", "error", message, at));
+    if (!unpowered(record)) error("A flatbed is a trailer with no engine.");
+    if (record.armor.tons > 0 || assignedArmor(record) > 0) error("A flatbed may not be armored.");
+    if (record.mounts.some((m) => m.equipmentId?.startsWith("environmental-sealing"))) error("A flatbed may not have environmental sealing.");
+    if (!levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, "advanced")) out.push(finding("flatbed", "warning", "A flatbed needs Advanced rules.", { ...at, where: { field: "rulesLevel" } }));
+    const others = record.mounts.filter((m) => !/^(cargo-|trailer-hitch|environmental-sealing)/.test(m.equipmentId ?? "")).map((m) => m.name || "an unnamed item");
+    if (record.turret) others.push("a turret");
+    if (others.length > 0) out.push(finding("flatbed", "warning", `A flatbed is a vehicle without engines or other components; besides cargo space and the hitch this one carries ${[...new Set(others)].join(", ")}.`, at));
+    out.push(finding("flatbed", "note", `A flatbed carries its cargo outside, with no bay doors needed. Its ${num(flatbedSpareTons(record, catalog))} unused tons come off the weight of the cargo or units it carries, down to nothing.`, at));
     return out;
   },
 };
@@ -509,7 +530,7 @@ const minimumAmmoCheck: VehicleCheck = {
 };
 
 const quirkCheck: VehicleCheck = { id: "quirks", run: ({ record, catalog }) => quirkFindings(vehicleQuirkSubject(record, catalog)) };
-export const VEHICLE_CHECKS: VehicleCheck[] = [typeCheck, weightCheck, engineCheck, armorCheck, heatCheck, equipmentCheck, turretCheck, timeCheck, prototypeCheck, officialCheck, quirkCheck];
+export const VEHICLE_CHECKS: VehicleCheck[] = [typeCheck, flatbedCheck, weightCheck, engineCheck, armorCheck, heatCheck, equipmentCheck, turretCheck, timeCheck, prototypeCheck, officialCheck, quirkCheck];
 /** The checks of an edition's own vehicle rules, run after the table above and each returning nothing where the edition has none. */
 const levelThreeCheck: VehicleCheck = { id: "level-three", run: ({ record, catalog }) => levelThreeFindings(record, catalog) };
 export const EDITION_VEHICLE_CHECKS: VehicleCheck[] = [omniCheck, artemisCheck, minimumAmmoCheck, levelThreeCheck];

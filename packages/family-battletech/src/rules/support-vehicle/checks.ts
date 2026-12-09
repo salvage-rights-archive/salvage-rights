@@ -20,7 +20,7 @@ import { svQuirkFindings } from "./quirks";
 import { fittingProblems } from "../vehicle-fittings";
 import {
   AMMO_MIN_TONS, AMMO_SMALL_MIN_TONS, SMALL_BIN, ammoIdOf, amplifierTons, armoredOnlyBar, armorCell, armorLocations, armorSlots, armorTons, assignedArmor, baseSlots, canHaveTurret, crewTally, energyHeat, engineMinimumNote, engineMultiplier, engineTons,
-  flankMP, flatCarSpareTons, fuelPercent, fuelPoints, isAir, isFlatCar, isMaglevTrailer, isSmall, itemFacts, largeOnly, maxArmorPoints, maxTonsOf, minRatingOf, mountLocations, needsFuel, rangeKm, rowOf, seatsAboard, sizeOf, slotTally, svSlotsOf,
+  flankMP, flatCarSpareTons, flatCarWord, fuelPercent, fuelPoints, hasMaglevCoupler, isAir, isFlatCar, isMaglevTrailer, isSmall, itemFacts, largeOnly, maxArmorPoints, maxTonsOf, minRatingOf, mountLocations, needsFuel, rangeKm, rowOf, seatsAboard, sizeOf, slotTally, svSlotsOf,
   structureTons, svLocationName, svMotiveRowOf, svTally, weightRowOf,
 } from "./sv";
 import type { SupportVehicleRecord } from "./sv";
@@ -101,24 +101,28 @@ const weightCheck: SvCheck = {
   },
 };
 
-// A flat car (TO:AUE p. 63): no engine, no armor, no environmental sealing, its cargo carried outside (no bay doors, p. 72), its unused weight off the load.
+// A flat car, or a wheeled or tracked flatbed (TO:AUE p. 63): no engine, no armor, no environmental sealing, its cargo carried outside (no bay doors,
+// p. 72), its unused weight off the load. On MagLev rails it takes the hauling engine's power through a coupler at the hitch (owner's ruling).
 const flatCarCheck: SvCheck = {
   id: "flat-car",
   run({ record, catalog }) {
-    if (record.flatCar !== true) return [];
-    const at = { where: { field: "flatCar" }, cite: RAIL_PAGES.flatCar };
-    if (!isFlatCar(record)) return [finding("flat-car", "note", "Only a rail car is built as a flat car here, so the flat car setting is kept but counts for nothing.", at)];
     const out: Finding[] = [];
+    if (hasMaglevCoupler(record) && record.flatCar !== true) out.push(finding("flat-car", "error", "A MagLev trailer must be built as a powered railcar; only a flat car draws its power through a coupler at the hitch.", { where: { field: "flatCar" }, cite: RAIL_PAGES.engine }));
+    if (record.flatCar !== true) return out;
+    const at = { where: { field: "flatCar" }, cite: RAIL_PAGES.flatCar };
+    if (!isFlatCar(record)) return [finding("flat-car", "note", "Only a rail, wheeled or tracked unit is built as a flat car or flatbed, so the setting is kept but counts for nothing.", at)];
+    const word = flatCarWord(record);
     const error = (message: string) => out.push(finding("flat-car", "error", message, at));
-    // A MagLev trailer is always powered (p. 62), so the two rules leave no MagLev flat car.
-    if (record.engine.type === "maglev") error("A flat car is a rail car with no engine, and a MagLev trailer must be built as a powered railcar, so it cannot be a flat car.");
-    else if (record.engine.type !== "none") error("A flat car is a rail car with no engine.");
-    if (assignedArmor(record) > 0 || record.structure.mods.includes("armored")) error("A flat car may not be armored.");
-    if (record.structure.mods.includes("environmental-sealing")) error("A flat car may not have environmental sealing.");
-    const others = record.mounts.filter((m) => !m.equipmentId?.startsWith("cargo-")).map((m) => m.name || "an unnamed item");
+    if (record.engine.type === "maglev") error("A flat car has no engine. A MagLev flat car takes its power from the hauling engine through a coupler at the hitch: choose no engine and mark it MagLev.");
+    else if (record.engine.type !== "none") error(`A ${word} has no engine.`);
+    if (assignedArmor(record) > 0 || record.structure.mods.includes("armored")) error(`A ${word} may not be armored.`);
+    if (record.structure.mods.includes("environmental-sealing")) error(`A ${word} may not have environmental sealing.`);
+    // Rail units are Advanced already (the type check says so); a road flatbed is this book's rule too.
+    if (record.motive !== "rail" && !levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, "advanced")) out.push(finding("flat-car", "warning", "A flatbed needs Advanced rules.", { ...at, where: { field: "rulesLevel" } }));
+    const others = record.mounts.filter((m) => !/^(cargo-|trailer-hitch)/.test(m.equipmentId ?? "")).map((m) => m.name || "an unnamed item");
     if (record.turret) others.push("a turret");
-    if (others.length > 0) out.push(finding("flat-car", "warning", `A flat car is a car without engines or other components; besides cargo space this one carries ${[...new Set(others)].join(", ")}.`, at));
-    out.push(finding("flat-car", "note", `A flat car carries its cargo outside, with no bay doors needed. Its ${num(flatCarSpareTons(record, catalog))} unused tons come off the weight of the cargo or units it carries, down to nothing.`, at));
+    if (others.length > 0) out.push(finding("flat-car", "warning", `A ${word} is a ${word === "flat car" ? "car" : "vehicle"} without engines or other components; besides cargo space this one carries ${[...new Set(others)].join(", ")}.`, at));
+    out.push(finding("flat-car", "note", `A ${word} carries its cargo outside, with no bay doors needed. Its ${num(flatCarSpareTons(record, catalog))} unused tons come off the weight of the cargo or units it carries, down to nothing.`, at));
     return out;
   },
 };

@@ -5,7 +5,8 @@ import { loadCatalog } from "../catalog";
 import { modChoices } from "./availability";
 import { fromSvBlk, toSvBlk } from "./blk";
 import { checkSv } from "./checks";
-import { flatCarSpareTons, isFlatCar, newSvRecord, withDefaults } from "./sv";
+import { svCost } from "./cost";
+import { flatCarSpareTons, isFlatCar, newSvRecord, svTally, withDefaults } from "./sv";
 import type { SupportVehicleRecord } from "./sv";
 
 const catalog = await loadCatalog();
@@ -37,8 +38,27 @@ describe("flat cars", () => {
     expect(flatCarSpareTons(car({ tons: 100, mounts: [{ id: "c", equipmentId: "cargo-standard-is", name: "Cargo", location: "body", amount: 90 }] }), catalog)).toBe(0);
   });
   it("may not have an engine, a MagLev one included", () => {
-    expect(messages(car({ cruise: 4, engine: { type: "ice", rating: "D" } }), "error")).toContain("A flat car is a rail car with no engine.");
-    expect(messages(car({ engine: { type: "maglev", rating: "D" } }), "error")).toContain("A flat car is a rail car with no engine, and a MagLev trailer must be built as a powered railcar, so it cannot be a flat car.");
+    expect(messages(car({ cruise: 4, engine: { type: "ice", rating: "D" } }), "error")).toContain("A flat car has no engine.");
+    expect(messages(car({ engine: { type: "maglev", rating: "D" } }), "error")).toContain("A flat car has no engine. A MagLev flat car takes its power from the hauling engine through a coupler at the hitch: choose no engine and mark it MagLev.");
+  });
+  it("on MagLev rails draws its power through a coupler at the hitch, which weighs and costs nothing", () => {
+    const maglev = car({ maglevCoupler: true });
+    expect(messages(maglev, "error")).toEqual([]);
+    expect(messages(maglev, "warning")).toEqual([]);
+    expect(svTally(maglev, catalog).total).toBe(svTally(car(), catalog).total);
+    expect(svCost(maglev, catalog).total).toBe(svCost(car(), catalog).total);
+    expect(withDefaults(JSON.parse(JSON.stringify(maglev)))?.maglevCoupler).toBe(true);
+  });
+  it("only a flat car goes unpowered on MagLev rails", () => {
+    expect(messages(car({ flatCar: undefined, maglevCoupler: true }), "error")).toContain("A MagLev trailer must be built as a powered railcar; only a flat car draws its power through a coupler at the hitch.");
+  });
+  it("on MagLev rails is written as a MagLev file and read back as on MagLev rails", () => {
+    const out = toSvBlk(car({ maglevCoupler: true }), catalog);
+    expect(out.text).toContain("<motion_type>\nMagLev\n</motion_type>");
+    expect(out.text).toContain("<engine_type>\n8\n</engine_type>");
+    const read = fromSvBlk(out.text, catalog, "total-warfare", "2026-12-09T00:00:00.000Z", () => "x");
+    expect(read.ok && read.record.maglevCoupler).toBe(true);
+    expect(read.ok && read.notes).toContain("The file has a MagLev trailer with no engine. If it is a flat car, mark it as one.");
   });
   it("may not be armored or environmentally sealed", () => {
     const armored = "A flat car may not be armored.";
@@ -50,10 +70,23 @@ describe("flat cars", () => {
     const record = car({ mounts: [{ id: "q", equipmentId: "quarters-second-class-is", name: "Quarters", location: "body", qty: 1 }] });
     expect(messages(record, "warning")).toContain("A flat car is a car without engines or other components; besides cargo space this one carries Quarters.");
   });
-  it("counts for nothing off the rails", () => {
-    const truck: SupportVehicleRecord = { ...car(), motive: "wheeled", tons: 20 };
-    expect(isFlatCar(truck)).toBe(false);
-    expect(messages(truck, "note")).toContain("Only a rail car is built as a flat car here, so the flat car setting is kept but counts for nothing.");
+  it("makes a flatbed of a wheeled or tracked trailer, with the same restrictions", () => {
+    for (const motive of ["wheeled", "tracked"] as const) {
+      const bed = car({ motive, tons: 50 , mounts: [{ id: "c", equipmentId: "cargo-standard-is", name: "Cargo", location: "body", amount: 20 }] });
+      expect(isFlatCar(bed)).toBe(true);
+      expect(messages(bed, "error")).toEqual([]);
+      expect(found(bed, "note").find((f) => f.check === "flat-car")?.message).toMatch(/^A flatbed carries its cargo outside/);
+      expect(messages({ ...bed, armor: { bar: 5, rating: "D", points: { f: 4 } } }, "error")).toContain("A flatbed may not be armored.");
+      expect(messages({ ...bed, cruise: 4, engine: { type: "ice", rating: "D" } }, "error")).toContain("A flatbed has no engine.");
+      expect(modChoices(bed).map((m) => m.id)).not.toContain("environmental-sealing");
+      expect(messages({ ...bed, rulesLevel: "standard" }, "warning")).toContain("A flatbed needs Advanced rules.");
+      expect(toSvBlk(bed, catalog).warnings).toContain("A MegaMek file has no way to say a unit is a flatbed, so it is written as an ordinary trailer.");
+    }
+  });
+  it("counts for nothing on other motive types", () => {
+    const boat = car({ motive: "hover", tons: 20 });
+    expect(isFlatCar(boat)).toBe(false);
+    expect(messages(boat, "note")).toContain("Only a rail, wheeled or tracked unit is built as a flat car or flatbed, so the setting is kept but counts for nothing.");
   });
   it("is not offered the armored or sealed chassis", () => {
     const ids = modChoices(car()).map((m) => m.id);
