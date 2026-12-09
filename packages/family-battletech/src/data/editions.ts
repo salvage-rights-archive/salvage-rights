@@ -205,7 +205,8 @@ export function bvHint(editionIds: readonly (string | undefined)[], unitType?: s
  * the same unless a row's own `editions` override says otherwise. Master Rules, Revised has figures of its own (its own catalog
  * rows) and a page for every rule here: its target movement bands are in the Attack Modifiers Table (p. 33; the text that sends the
  * reader to it is on p. 30), its physical weapons are the hatchet and the sword (p. 41), and its damage transfer is the
- * "Transferring Damage" rule (p. 35). */
+ * "Transferring Damage" rule (p. 35). The BattleTech Compendium's pages are its own, read on the page images: its heat scale is the sheet's
+ * p. 140 and the text's p. 35, and its damage transfer is a diagram on the sheet with no page of its own, so that row leaves it off. */
 export const PLAY_RULES: { id: string; what: string; pages: Record<string, string>; differs?: string }[] = [
   { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252", "master-rules-revised": "121-123", "fourth-edition": "45", "third-edition": "44", "rules-of-warfare": "104-106", "compendium-1990": "115-116" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
   { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102", "master-rules-revised": "47", "fourth-edition": "12 and 32", "third-edition": "20", "rules-of-warfare": "53", "compendium-1990": "35" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
@@ -221,8 +222,8 @@ export const PLAY_RULES: { id: string; what: string; pages: Record<string, strin
   { id: "stealth-armor", what: "stealth armor", pages: { "total-warfare": "142", "bcr-tm": "202", "master-rules-revised": "147" } },
   { id: "physical-weapons", what: "physical weapons", pages: { "total-warfare": "146", "bcr-tm": "81", "master-rules-revised": "41", "third-edition": "30", "rules-of-warfare": "117", "compendium-1990": "30-34" } },
   { id: "damage-transfer", what: "damage transfer", pages: { "total-warfare": "123", "bcr-tm": "89", "master-rules-revised": "35", "rules-of-warfare": "41" } },
-  // The Rules of Warfare prints average skills and a Random MechWarrior Skills Table of its own (pp. 15-17), and the Third Edition the optional
-  // table of its p. 24: no other book here has the row.
+  // The Rules of Warfare prints average skills and a Random MechWarrior Skills Table of its own (pp. 15-17), the Third Edition the optional
+  // table of its p. 24, and The BattleTech Compendium the average skills and improvement of its p. 11: no other book here has the row.
   { id: "skills", what: "MechWarrior skills", pages: { "third-edition": "24", "rules-of-warfare": "15-17", "compendium-1990": "11" } },
 ];
 
