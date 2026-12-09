@@ -77,7 +77,7 @@ describe("a squad's share (p. 93)", () => {
 });
 
 describe("a submersible suit (p. 93)", () => {
-  const suit = U.suits.entries.find((s) => s.id === "standard-is")!;
+  const suit = U.suits!.entries.find((s) => s.id === "standard-is")!;
   const unit = (troopers: number, options: string[] = []): BaRecord => ({ ...newListedBattleArmor(MR, suit, suit.options[0]), rulesLevel: "experimental", troopers, listed: { entry: suit.id, option: suit.options[0]!.id, ...(options.length > 0 ? { options } : {}) } });
   it("adds 1 to the suit's figure, after it is scaled to the troopers present (our reading of p. 93, which prints it with the infantry rows)", () => {
     // The standard suit with a small laser is 177 for 4 troopers: 177 + 1 = 178; for 3 troopers 177 x 3 / 4 = 132.75, + 1 = 133.75, 134.

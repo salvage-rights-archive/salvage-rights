@@ -45,7 +45,7 @@ export function platoonEntryOf(record: InfantryRecord): PlatoonEntry | undefined
 /** The suit a record names and the weapon option it chose (undefined when it has chosen none). */
 export function suitEntryOf(record: BaRecord): { suit: SuitEntry; option: SuitOption | undefined } | undefined {
   const units = unitsOf(record);
-  const suit = record.listed === undefined ? undefined : units?.suits.entries.find((e) => e.id === record.listed?.entry);
+  const suit = record.listed === undefined ? undefined : units?.suits?.entries.find((e) => e.id === record.listed?.entry);
   if (!suit) return undefined;
   return { suit, option: record.listed?.option === undefined ? undefined : suit.options.find((o) => o.id === record.listed?.option) };
 }
@@ -203,7 +203,7 @@ function fieldGunCost(record: InfantryRecord, catalog: Catalog | undefined): num
 export function listedSuitCost(record: BaRecord, units: EditionUnits, cost: EditionCost): ListedCost {
   const prices = cost.units;
   const book = costRulesOf(record.editionId)?.book ?? rulesetOf(record.editionId).rules?.book ?? "";
-  const suit = record.listed === undefined ? undefined : units.suits.entries.find((e) => e.id === record.listed?.entry);
+  const suit = record.listed === undefined ? undefined : units.suits?.entries.find((e) => e.id === record.listed?.entry);
   const options = carriedOf(record, units, "suit");
   const cite = { book, page: prices?.page ?? 150 };
   const optionCite = options.length > 0 ? { book: cost.levelThree?.book ?? book, page: cost.levelThree?.units?.optionsPage ?? 89 } : undefined;
@@ -271,7 +271,7 @@ export function listedInfantryBv1(record: InfantryRecord, units: EditionUnits): 
 
 /** A suit unit's Battle Value 1: the printed figure for its suit and weapon set, scaled in proportion to the troopers present (p. 156), times the skill multiplier, rounded once (p. 152). */
 export function listedSuitBv1(record: BaRecord, units: EditionUnits): ListedBv {
-  const suit = record.listed === undefined ? undefined : units.suits.entries.find((e) => e.id === record.listed?.entry);
+  const suit = record.listed === undefined ? undefined : units.suits?.entries.find((e) => e.id === record.listed?.entry);
   const skill = skillOf(record.skills.gunnery);
   const empty = { bv: undefined, base: undefined, troopers: record.troopers, standard: suit?.troopers ?? 0, skill, cites: bvCites(record.editionId), notes: [] as string[] };
   if (suit === undefined) return empty;
@@ -341,21 +341,23 @@ export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset,
     if (entry.engineers === true && (options.length > 0 || (record.fieldGun.weapon !== null && record.fieldGun.count > 0))) add("error", "listed-option", "Combat engineers carry no special equipment: no ECM or camo suits, Narc launchers, TAG or field guns.", three.engineersPage, "listed", three.book);
     return out;
   }
-  const suit = record.listed === undefined ? undefined : units.suits.entries.find((e) => e.id === record.listed?.entry);
+  const suit = record.listed === undefined ? undefined : units.suits?.entries.find((e) => e.id === record.listed?.entry);
+  // A book that lists no suit has no page for one: the platoon table's page stands in, and the family is not offered there.
+  const suitPage = units.suits?.tablesPage ?? units.platoons.tablesPage;
   if (record.listed === undefined) {
-    add("error", "listed-entry", "Choose a battle armor suit: the book lists the named suits and builds no others.", units.suits.tablesPage, "listed");
+    add("error", "listed-entry", "Choose a battle armor suit: the book lists the named suits and builds no others.", suitPage, "listed");
     return out;
   }
   if (suit === undefined) {
-    add("error", "listed-entry", "The book lists no suit by that name; choose one of its suits.", units.suits.tablesPage, "listed");
+    add("error", "listed-entry", "The book lists no suit by that name; choose one of its suits.", suitPage, "listed");
     return out;
   }
-  const page = suit.pages[0] ?? units.suits.tablesPage;
+  const page = suit.pages[0] ?? suitPage;
   if (!suitBases(suit).includes(record.techBase)) add("error", "listed-tech-base", `The ${suit.name} is a ${suit.techBase === "clan" ? "Clan" : "Inner Sphere"} suit; set the tech base to match.`, page, "techBase");
   if (record.troopers < 1 || record.troopers > suit.troopers) add("error", "listed-troopers", `A ${suit.name} ${record.techBase === "clan" ? "Point" : "squad"} has ${String(suit.troopers)} troopers; this unit has ${String(record.troopers)}. Use 1 to ${String(suit.troopers)}.`, page, "troopers");
   for (const id of options) {
     const o = three?.options.find((candidate) => candidate.id === id);
-    if (o === undefined) add("error", "listed-option", `The edition's books list no special equipment called "${id}".`, units.suits.tablesPage, "listed");
+    if (o === undefined) add("error", "listed-option", `The edition's books list no special equipment called "${id}".`, suitPage, "listed");
     else {
       reaches(`unit-option:${o.id}`, o.name, "listed");
       if (!o.for.includes("suit")) add("error", "listed-option", `${o.name} is not for battle armor.`, o.page, "listed", three?.book);
@@ -403,7 +405,7 @@ export function listedPages(ruleset: Ruleset): { cost: number; bv: number; bvSca
   const at = (basePage: number) => book.page(basePage) ?? basePage;
   // The price's page: the edition's own cost table, or the book it borrows its tables from (the Compendium's are the 1998 Master Rules').
   const pricing = costRulesOf(ruleset.edition);
-  return { cost: pricing?.cost.units?.page ?? 0, bv: at(BV1_UNITS.page), bvScale: at(BV1_UNITS.scalePage), suitsFrom: units.suits.tablesPage, suitsTo: units.suits.lastPage, antiMech: units.antiMech.pages };
+  return { cost: pricing?.cost.units?.page ?? 0, bv: at(BV1_UNITS.page), bvScale: at(BV1_UNITS.scalePage), suitsFrom: units.suits?.tablesPage ?? 0, suitsTo: units.suits?.lastPage ?? 0, antiMech: units.antiMech.pages };
 }
 
 const WEAPON_WORDS: Record<PlatoonWeapon | "lrm", string> = { rifle: "rifles", "machine-gun": "machine guns", flamer: "flamers", laser: "portable lasers", srm: "SRMs", lrm: "LRMs" };

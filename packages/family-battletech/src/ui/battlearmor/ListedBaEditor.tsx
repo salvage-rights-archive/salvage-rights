@@ -44,13 +44,14 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
   const listedBv = useMemo(() => (listedUnits(rulesetOf(record.editionId)) === undefined ? undefined : listedSuitBv1(record, listedUnits(rulesetOf(record.editionId))!)), [record]);
   const title = `${record.name.chassis} ${record.name.model}`.trim();
   const bases = ruleset.techBases.filter((b) => b !== "mixed");
-  if (!units || !pages) return null;
+  // The family is offered only where the book lists suits (The BattleTech Manual lists none), so this screen never opens without them.
+  if (!units || !pages || units.suits === undefined) return null;
   // A suit the book gives to both bases (The BattleTech Compendium's point, p. 46) counts for each.
-  const sizeOf = (base: "inner-sphere" | "clan") => units.suits.entries.find((s) => suitBases(s).includes(base))?.troopers ?? 0;
+  const sizeOf = (base: "inner-sphere" | "clan") => units.suits!.entries.find((s) => suitBases(s).includes(base))?.troopers ?? 0;
   const clanSize = sizeOf("clan");
   const squadSize = sizeOf("inner-sphere");
   // Hide, do not mark: the suits of the unit's tech base are offered (a Clan unit is offered only Clan suits), and a suit the record already holds stays.
-  const suitsOf = (base: "inner-sphere" | "clan") => units.suits.entries.filter((s) => suitBases(s).includes(base) || s.id === record.listed?.entry);
+  const suitsOf = (base: "inner-sphere" | "clan") => units.suits!.entries.filter((s) => suitBases(s).includes(base) || s.id === record.listed?.entry);
   const groups = [{ label: record.techBase === "clan" ? "Clan suits" : "Inner Sphere suits", options: suitsOf(record.techBase).map((s) => ({ value: s.id, label: s.name })) }];
   // Where the book prints no Battle Value of any kind the line is left out, and no words stand in for one (Rules of Warfare, design s.5).
   const label = bvLabel(record.editionId, "battlearmor");
@@ -100,7 +101,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
               <ul className="bt-list bt-readout">
                 <li>{`${suit.name}: ${String(record.troopers)} of ${String(suit.troopers)} troopers`}</li>
                 <li>{`Movement ${suitMoveText(suit)}${suit.quad === true ? ", four-legged" : ""}`}</li>
-                <li>{`Armor ${String(suit.armor)} points, plus 1 for the trooper (${page(units.suits.tablesPage)})`}</li>
+                <li>{`Armor ${String(suit.armor)} points, plus 1 for the trooper (${page(units.suits!.tablesPage)})`}</li>
                 {lines.map((line) => (
                   <li key={`${line.name}-${String(line.count)}`}>{`${line.count > 1 ? `${String(line.count)} x ` : ""}${line.name}: damage ${line.damage}${line.range === "" ? "" : `, range ${line.range}`}${line.page === undefined ? "" : ` (${page(line.page)})`}`}</li>
                 ))}
@@ -135,12 +136,12 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
               <ListedEntryField
                 id="field-listed"
                 label="Suit"
-                hint={`The book lists the named suits and builds no others (${page(units.suits.tablesPage)}).`}
+                hint={`The book lists the named suits and builds no others (${page(units.suits!.tablesPage)}).`}
                 value={record.listed?.entry ?? ""}
                 groups={groups}
                 onChange={(value) => {
                   edit((d) => {
-                    const chosen = units.suits.entries.find((s) => s.id === value);
+                    const chosen = units.suits!.entries.find((s) => s.id === value);
                     d.listed = { entry: value, ...(chosen?.options.length === 1 ? { option: chosen.options[0]?.id } : {}), ...(d.listed?.options === undefined ? {} : { options: d.listed.options }) };
                     // The unit starts the suit at its full Point or squad, whether that is more or fewer than before.
                     if (chosen) d.troopers = chosen.troopers;

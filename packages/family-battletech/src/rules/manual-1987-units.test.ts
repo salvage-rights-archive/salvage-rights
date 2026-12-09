@@ -64,7 +64,8 @@ describe("the Manual's infantry (p. 36)", () => {
   });
 
   it("lists no battle armor, and offers the infantry family its platoons fix", () => {
-    expect(units()?.suits.entries).toEqual([]);
+    // The book lists no battle armor at all: no suit block, where the later books carry one.
+    expect(units()?.suits).toBeUndefined();
     const edition = LEGACY_EDITIONS.find((row) => row.id === EDITION);
     expect(edition?.unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true], ["vehicle", true], ["infantry", true]]);
     expect(edition?.unitTypes.some((row) => row.id === "battlearmor")).toBe(false);

@@ -29,7 +29,7 @@ import { openInfantryStorage } from "./infantry/storage";
 
 const MR = "master-rules-revised";
 const TW = "total-warfare";
-const suit = (id: string) => U.suits.entries.find((s) => s.id === id)!;
+const suit = (id: string) => U.suits!.entries.find((s) => s.id === id)!;
 const platoon = (id: string) => U.platoons.entries.find((p) => p.id === id)!;
 
 beforeEach(() => {
@@ -74,7 +74,7 @@ describe("the new-unit form under the edition", () => {
     await user.selectOptions(within(form).getByLabelText("Type"), "Battle armor");
     expect(within(form).queryByLabelText("Weight class")).toBeNull();
     expect(within(form).queryByLabelText("Body")).toBeNull();
-    expect(optionTexts(within(form).getByLabelText("Suit"))).toEqual(U.suits.entries.filter((s) => s.techBase === "inner-sphere").map((s) => s.name));
+    expect(optionTexts(within(form).getByLabelText("Suit"))).toEqual(U.suits!.entries.filter((s) => s.techBase === "inner-sphere").map((s) => s.name));
     await user.selectOptions(within(form).getByLabelText("Tech base"), "clan");
     expect(optionTexts(within(form).getByLabelText("Suit"))).toEqual(["Elemental", "Gnome", "Salamander", "Sylph", "Undine"]);
   });
@@ -280,7 +280,7 @@ describe("the Rules of Warfare, which prints no Battle Value of any kind", () =>
     const ROW = "rules-of-warfare";
     const units = listedUnits(rulesetOf(ROW))!;
     const platoonRecord = { ...newListedInfantry(ROW, units.platoons.entries[0]!, "inner-sphere", false), id: "i1", name: { chassis: "Foot", model: "" } };
-    const suitRecord = { ...newListedBattleArmor(ROW, units.suits.entries.find((s) => s.id === "elemental")!, undefined), id: "b1", name: { chassis: "Elemental", model: "" } };
+    const suitRecord = { ...newListedBattleArmor(ROW, units.suits!.entries.find((s) => s.id === "elemental")!, undefined), id: "b1", name: { chassis: "Elemental", model: "" } };
     expect(listedInfantryFacts(platoonRecord, await loadCatalog()).join(" ")).not.toMatch(/Battle Value|\bBV\b/);
     expect(listedBaFacts(suitRecord, await loadCatalog()).join(" ")).not.toMatch(/Battle Value|\bBV\b/);
     await saveInfantry(platoonRecord);
@@ -332,7 +332,7 @@ describe("under The BattleTech Compendium", () => {
     const form = await pickEdition(user, C);
     await user.type(within(form).getByLabelText("Name"), "Squad");
     await user.selectOptions(within(form).getByLabelText("Type"), "Battle armor");
-    expect(optionTexts(within(form).getByLabelText("Suit"))).toEqual([cu().suits.entries[0]!.name]);
+    expect(optionTexts(within(form).getByLabelText("Suit"))).toEqual([cu().suits!.entries[0]!.name]);
     // The suit's tables are on one page (p. 46); the note does not print a range of one page.
     expect(form.textContent).toContain("The BattleTech Compendium, p. 46");
     expect(form.textContent).not.toContain("pp. 46-46");
@@ -344,7 +344,7 @@ describe("under The BattleTech Compendium", () => {
   });
 
   it("opens its one BattleArmor point, with no Battle Value and its price in the book's own table (p. 130)", async () => {
-    const entry = cu().suits.entries[0]!;
+    const entry = cu().suits!.entries[0]!;
     const point = { ...newListedBattleArmor(C, entry, entry.options[0], "inner-sphere"), id: "cb1", name: { chassis: "BattleArmor", model: "Point" } };
     await saveBa(point);
     openBa("cb1");

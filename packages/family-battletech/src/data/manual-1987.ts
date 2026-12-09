@@ -89,8 +89,6 @@ export const MANUAL_1987: EditionDiff = {
       "units.platoons.tablesPage": 93,
       "units.platoons.damagePage": 93,
       "units.platoons.rangePage": 37,
-      "units.suits.tablesPage": 93,
-      "units.suits.lastPage": 93,
       // The anti-'Mech tables are this book's own pages, and its list of them is a page list, not a number to map.
       "units.antiMech": "own",
       "tonnage.page": 78,
