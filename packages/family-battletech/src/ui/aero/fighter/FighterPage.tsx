@@ -18,17 +18,18 @@ import {
 } from "../../../rules/simplified-fighter";
 import type { FighterMount, SimplifiedFighterRecord } from "../../../rules/simplified-fighter";
 import { LeaveGuard } from "../../editor/LeaveConfirm";
-import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../../storage";
+import type { ChangeEvent } from "react";
+import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../../storage";
 import { AERO_HOME, fighterHref } from "../routes";
 import SimplifiedFighterSheet from "../sheet/SimplifiedFighterSheet";
-import { openFighterStorage } from "./storage";
+import { downloadFighter, fromFighterFile, openFighterStorage } from "./storage";
 import type { FighterEntry, FighterStorage } from "./storage";
 import "../aero.scss";
 
 /** How many items the picker lists at once, until a search narrows them. */
 const SHOWN = 40;
 
-const nameOf = (record: SimplifiedFighterRecord): string => [record.chassis, record.model].filter((part) => part !== "").join(" ").trim() || "Unnamed fighter";
+const nameOf = (record: SimplifiedFighterRecord): string => [record.name.chassis, record.name.model].filter((part) => part !== "").join(" ").trim() || "Unnamed fighter";
 
 export default function FighterPage() {
   const [params] = useSearchParams();
@@ -122,10 +123,12 @@ export default function FighterPage() {
     if (storage === undefined || draft === undefined) return;
     try {
       await storage.save(draft);
+      // The list is read again before "Saved." is said, so the message never runs ahead of the list it speaks of.
+      const list = await storage.list();
       setOpened(JSON.stringify(draft));
+      setEntries(list);
       setProblem("");
       setStatus("Saved.");
-      setEntries(await storage.list());
     } catch {
       setStatus("");
       setProblem(STORAGE_WRITE_FAILED);
@@ -136,13 +139,49 @@ export default function FighterPage() {
     if (storage === undefined) return;
     try {
       await storage.remove(entry.id);
+      const list = await storage.list();
+      setEntries(list);
       setProblem("");
       setStatus("Deleted.");
-      setEntries(await storage.list());
     } catch {
       setStatus("");
       setProblem(STORAGE_WRITE_FAILED);
     }
+  };
+
+  /** One fighter file, as Export makes it, saved as a new fighter where its id is taken already. */
+  const upload = async (event: ChangeEvent<HTMLInputElement>) => {
+    const input = event.target;
+    const chosen = input.files?.[0];
+    if (chosen === undefined || storage === undefined) return;
+    setStatus("");
+    let message = "";
+    let parsed: unknown;
+    if (chosen.size > MAX_LIBRARY_BYTES) message = "That file is too large to be a fighter file.";
+    else {
+      try {
+        parsed = JSON.parse(await chosen.text());
+      } catch {
+        message = "That file is not a fighter file.";
+      }
+    }
+    if (message === "") {
+      const result = fromFighterFile(parsed);
+      if (!result.ok) message = result.message;
+      else {
+        try {
+          const used = new Set(entries.map((entry) => entry.id));
+          await storage.save(used.has(result.record.id) ? { ...result.record, id: crypto.randomUUID() } : result.record);
+          setEntries(await storage.list());
+          setProblem("");
+          setStatus("Fighter imported.");
+        } catch {
+          message = STORAGE_WRITE_FAILED;
+        }
+      }
+    }
+    if (message !== "") setProblem(message);
+    input.value = "";
   };
 
   if (edition === undefined) {
@@ -195,11 +234,11 @@ export default function FighterPage() {
         <div className="bt-grid">
           <div className="bt-field">
             <label htmlFor="fighter-name">Name</label>
-            <input id="fighter-name" value={draft.chassis} onChange={(event) => { edit({ chassis: event.target.value }); }} />
+            <input id="fighter-name" value={draft.name.chassis} onChange={(event) => { const chassis = event.target.value; edit({ name: { ...draft.name, chassis } }); }} />
           </div>
           <div className="bt-field">
             <label htmlFor="fighter-model">Model</label>
-            <input id="fighter-model" value={draft.model} onChange={(event) => { edit({ model: event.target.value }); }} />
+            <input id="fighter-model" value={draft.name.model} onChange={(event) => { const model = event.target.value; edit({ name: { ...draft.name, model } }); }} />
           </div>
           <div className="bt-field">
             <label htmlFor="fighter-class">Class</label>
@@ -333,6 +372,17 @@ export default function FighterPage() {
                       <span className="bt-row__credit">{`${fighterClassOf(entry.record)?.name ?? ""} fighter`}</span>
                     </span>
                     <span className="bt-row__actions">
+                      <button
+                        type="button"
+                        className="bt-button bt-button--secondary"
+                        aria-label={`Export ${nameOf(entry.record)}`}
+                        onClick={() => {
+                          if (entry.record !== undefined) downloadFighter(entry.record);
+                          setStatus("Export started.");
+                        }}
+                      >
+                        Export
+                      </button>
                       <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${nameOf(entry.record)}`} onClick={() => { void forget(entry); }}>
                         Delete
                       </button>
@@ -343,6 +393,22 @@ export default function FighterPage() {
             ))}
           </ul>
         )}
+        <div className="bt-field">
+          <label htmlFor="fighter-file">Import a file</label>
+          <input
+            id="fighter-file"
+            type="file"
+            accept="application/json,.json"
+            aria-describedby="fighter-file-hint"
+            disabled={storage === undefined}
+            onChange={(event) => {
+              void upload(event);
+            }}
+          />
+          <p id="fighter-file-hint" className="bt-hint">
+            One fighter file, as Export makes it. A fighter whose id you already have is added as a new one.
+          </p>
+        </div>
       </section>
     </div>
   );
