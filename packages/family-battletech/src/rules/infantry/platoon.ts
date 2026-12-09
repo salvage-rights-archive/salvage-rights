@@ -401,7 +401,7 @@ export function infantryCost(record: InfantryRecord, catalog: Catalog): Infantry
   // An edition whose book lists fixed platoon types prices the type from its table (p. 150), whatever the construction fields say.
   const ruleset = rulesetOf(record.editionId);
   const units = listedUnits(ruleset);
-  // What prices it: the edition's own tables, or the book it borrows them from (the Compendium's are the 1998 Master Rules' until task 6).
+  // What prices it: the edition's own tables, or the book whose tables it borrows (the Third Edition's are the 1998 Master Rules').
   const pricing = costRulesOf(record.editionId)?.cost;
   if (units && pricing !== undefined) {
     const listed = listedInfantryCost(record, units, pricing, catalog);

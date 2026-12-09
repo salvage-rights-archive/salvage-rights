@@ -80,6 +80,14 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
   if (type.id === "omnimech" && record.techBase === "inner-sphere" && omniBases !== undefined && !omniBases.includes("inner-sphere")) {
     add("Inner Sphere OmniMech", `Only a Clan 'Mech can be built as an OmniMech (${name}, p. ${String(target.rules?.omni?.techBasePage ?? target.rules?.omni?.page ?? 0)}).`);
   }
+  // A rear mount in an arm needs a book that allows one (The BattleTech Compendium p. 23); every other book here keeps the arm's own arc.
+  if (target.rules?.rearArms !== true) {
+    for (const mount of record.mounts) {
+      if (mount.rear !== true || (mount.location !== "LA" && mount.location !== "RA")) continue;
+      const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
+      add(row?.name ?? mount.name, `An arm may not fire to the rear in ${name}.`);
+    }
+  }
   // A book that prints no Battle Value of any kind does not carry one: a Combat Value line on its sheet with no method (the Rules of Warfare), or
   // nothing at all where it balances nothing (the Fourth and Third Editions, design s.8).
   if (bvLabel(targetEditionId, type.id) === undefined && bvLabel(record.editionId, type.id) !== undefined) {
