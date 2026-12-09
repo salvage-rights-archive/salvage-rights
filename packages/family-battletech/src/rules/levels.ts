@@ -8,7 +8,7 @@ import type { Ruleset } from "../data/rulesets";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { armorTypesUsed, configurationOf, mechTypeOf, patchworkActive, superheavyOf } from "./mech";
 import type { LocationCode, MechRecord } from "./mech";
-import { clanInTime, datesText, erasOfYear, partPrototype, partSpans, phaseIn, rowPhase, superheavyDates, superheavyPhase, windowOf } from "./time";
+import { clanInTime, datesText, eraOfRecord, erasOfYear, partPrototype, partSpans, phaseIn, rowPhase, superheavyDates, superheavyPhase, windowOf } from "./time";
 import { marked } from "./time";
 import type { Outside, Phase, When } from "./time";
 
@@ -158,6 +158,37 @@ export function equipmentLevel(row: EquipmentRow): RulesLevel {
 export function levelIn(level: RulesLevel, phase: Phase | null, prototypeLevel?: RulesLevel): RulesLevel {
   return phase === "prototype" ? (prototypeLevel ?? "experimental") : level;
 }
+
+/** What every unit family's rules check says of an item the design's time catches in its prototype years (owner ruling of 2026-12-09; IO:AE printed p.27):
+ * the item, the year (or era), its printed dates (`datesText`) and the level that makes the design. */
+export function prototypeNote(name: string, when: When, dates: string, prototypeLevel?: RulesLevel): { message: string; cite: { book: string; page: number }; prototype: PrototypeMark } {
+  const time = when.year !== null ? String(when.year) : `the ${eraOfRecord(when)?.name ?? "chosen"} era`;
+  const level = levelIn(DEFAULT_LEVEL, "prototype", prototypeLevel);
+  const what = `${name} is a prototype in ${time} (${dates.toLowerCase()})`;
+  return { message: `${what}; it needs ${levelRow(level, rulesetOf(when.editionId)).label} rules.`, cite: { book: "Interstellar Operations: Alternate Eras", page: 27 }, prototype: { level, what } };
+}
+
+/** What a finding about an item in its prototype years carries: the level the item needs, and the sentence up to what follows from it. */
+export interface PrototypeMark {
+  level: RulesLevel;
+  what: string;
+}
+
+/** A design set below what its prototype items need is raised to it (owner ruling of 2026-12-09): the checks are run at that level, so none of them
+ * complains of the level, and each prototype note says the design was raised (`raisedTo`). `set` is the level the design is set to; none asks for none.
+ * The stored record is not changed. */
+export function raiseForPrototypes<R extends { editionId: string; rulesLevel?: RulesLevel }, F extends { message: string; prototype?: PrototypeMark; raisedTo?: RulesLevel }>(record: R, set: RulesLevel | undefined, run: (record: R) => F[]): F[] {
+  const found = run(record);
+  if (set === undefined) return found;
+  const ruleset = rulesetOf(record.editionId);
+  const need = found.reduce<RulesLevel>((high, f) => (f.prototype && !levelAtLeast(high, f.prototype.level) ? f.prototype.level : high), set);
+  if (need === set || !ruleset.levels.includes(need)) return found;
+  const raised = `, so the design is raised from ${levelRow(set, ruleset).label} to ${levelRow(need, ruleset).label} rules.`;
+  return run({ ...record, rulesLevel: need }).map((f) => (f.prototype ? { ...f, message: `${f.prototype.what}${raised}`, raisedTo: need } : f));
+}
+
+/** The level a design is rated at: the one it is set to, or the one its findings say it was raised to. */
+export const ratedLevel = (set: RulesLevel, findings: { raisedTo?: RulesLevel }[]): RulesLevel => findings.find((f) => f.raisedTo !== undefined)?.raisedTo ?? set;
 
 /** One thing a 'Mech uses that asks something of the rules level. */
 export interface LevelItem {

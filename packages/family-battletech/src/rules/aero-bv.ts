@@ -612,7 +612,7 @@ export function aeroCost(record: AeroRecord, catalog: Catalog): AeroCost | null 
       unpriced.push({ id: row.id, name, why: "AeroTech 2 takes this from the BattleTech Master Rules (1998) price table, which we have not read yet" });
       continue;
     }
-    const tons = aeroItemTons(row.id, record, catalog) ?? 0;
+    const tons = aeroItemTons(row.id, record, catalog, mount.amount) ?? 0;
     let price = weaponPriceOf(row, record.editionId, tons);
     if (price !== undefined && ARTEMIS.test(mount.equipmentId)) {
       const artemis = catalog.byId(`artemis-iv-${row.techBase === "clan" ? "clan" : "is"}`);

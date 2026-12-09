@@ -89,7 +89,9 @@ describe("battle armor rules check", () => {
     const early = { ...newBaRecord({ weightClass: "medium", techBase: "clan", year: 2830 }) };
     expect(checkBa(early, catalog).some((f) => f.check === "dates" && f.message.includes("not available"))).toBe(true);
     const experimental = { ...newBaRecord({ weightClass: "light", year: 3051 }), armor: { type: "stealth-prototype", points: 2 } };
-    expect(found(experimental, "level")).toHaveLength(1);
+    // Its prototype armor raises the suit to Experimental, and says so in place of the level error.
+    expect(found(experimental, "level")).toHaveLength(0);
+    expect(checkBa(experimental, catalog).some((f) => f.raisedTo === "experimental")).toBe(true);
   });
 
   it("holds the OFFICIAL mark only while the design is the marked one", () => {

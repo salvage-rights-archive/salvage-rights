@@ -67,7 +67,7 @@ describe("Electric Discharge armor", () => {
 describe("standard ProtoMech armor", () => {
   it("keeps its dates: an error in 3050, and Experimental rules in its prototype years", () => {
     const parts = (r: ProtoRecord) => errors(r, "part").filter((f) => f.where?.field === "armor").length;
-    expect([parts(proto({ year: 3050 })), parts(proto({ year: 3057, rulesLevel: "standard" })), parts(proto({ year: 3057 }))]).toEqual([1, 1, 0]);
+    expect([parts(proto({ year: 3050 })), parts(proto({ year: 3057, rulesLevel: "standard" })), parts(proto({ year: 3057 }))]).toEqual([1, 0, 0]); // set to Standard in 3057, the unit is raised instead
     expect(protoLowestLevel(proto({ year: 3057 }), catalog)).toBe("experimental");
   });
 });
@@ -98,7 +98,7 @@ describe("the book panel rulings", () => {
 
   it("notes, and does not refuse, a wing on a unit with UMUs", () => {
     const record = proto({ partialWing: true, jump: 2, jumpType: "umu" });
-    const found = checkProto(record, catalog).filter((f) => f.where?.field === "partialWing");
+    const found = checkProto(record, catalog).filter((f) => f.where?.field === "partialWing" && !f.message.includes("is a prototype in")); // the wing is also a prototype that year
     expect(found.map((f) => f.level)).toEqual(["note"]);
   });
 

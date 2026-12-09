@@ -591,14 +591,16 @@ export const WEAPONS: EquipmentGroup[] = [
   },
   {
     // Capital missile launchers (TechManual: Inner Sphere Heavy Weapons and Equipment Table printed pp. 342, weight and space; Clan printed p. 343;
-    // costs and dates the Heavy Weapons table, printed p. 292; read against the page image). Only a DropShip mounts them (the table's DS column is
-    // 1; the screen launcher also goes on a small craft, its SC column is 1), one slot each. The Clan table lists the Killer Whale, White Shark,
+    // costs and dates the Heavy Weapons table, printed p. 292; read against the page image). TechManual's table has a column for the DropShip alone
+    // of the large craft (DS 1; the screen launcher also goes on a small craft, its SC column is 1), one slot each. JumpShips, WarShips and stations
+    // (`ship`) take them too: Strategic Operations: Advanced Aerospace Rules p. 142 gives advanced aerospace units the Capital Missile bay class
+    // (owner, 2026-12-09). The Clan table lists the Killer Whale, White Shark,
     // Barracuda and AR-10 only; its dates print a dash, so the Clan rows take the Inner Sphere year and are marked inferred. The "-T" launchers and the
     // screen launcher are Inner Sphere only. Heat, damage and range class are the table's Aero column (capital damage as printed: "40" is the
     // standard-scale figure), under `by.dropship`; the AR-10 prints a dagger there (it takes the figures of the missile it fires) and has none. Dates:
     // introduction, extinction and reintroduction as printed, so the Killer Whale is 2305 to 2855 and again from 3051 (the Clan rows are open from the Inner Sphere introduction: the table prints the Clan extinction and reintroduction as a dash and NA). Capital missile ammunition (the
     // "t/Msl" column) is not added.
-    defaults: { kind: "weapon", cite: { book: "TechManual", page: 342 }, checked: "page", slots: 1, units: ["dropship"] },
+    defaults: { kind: "weapon", cite: { book: "TechManual", page: 342 }, checked: "page", slots: 1, units: ["dropship", "ship"] },
     items: [
       { id: "killer-whale-is", bayClass: "Capital Missile", tonsPerShot: 50, name: "Killer Whale", techBase: "inner-sphere", tons: 150, availability: [{ from: 2305, to: 2855 }, { from: 3051 }], prototypeYear: 2200, by: { dropship: { heat: 20, damage: "40", rangeClass: "Extreme" } } },
       { id: "white-shark-is", bayClass: "Capital Missile", tonsPerShot: 40, name: "White Shark", techBase: "inner-sphere", tons: 120, availability: [{ from: 2305, to: 2854 }, { from: 3051 }], prototypeYear: 2200, by: { dropship: { heat: 15, damage: "30", rangeClass: "Extreme" } } },
@@ -608,7 +610,7 @@ export const WEAPONS: EquipmentGroup[] = [
       { id: "killer-whale-t-is", bayClass: "Capital Missile", tonsPerShot: 50, name: "Killer Whale-T", techBase: "inner-sphere", tons: 160, availability: [{ from: 3056 }], prototypeYear: 3053, by: { dropship: { heat: 20, damage: "40", rangeClass: "Extreme" } } },
       { id: "white-shark-t-is", bayClass: "Capital Missile", tonsPerShot: 40, name: "White Shark-T", techBase: "inner-sphere", tons: 140, availability: [{ from: 3056 }], prototypeYear: 3053, by: { dropship: { heat: 15, damage: "30", rangeClass: "Extreme" } } },
       { id: "barracuda-t-is", bayClass: "Capital Missile", tonsPerShot: 30, name: "Barracuda-T", techBase: "inner-sphere", tons: 100, availability: [{ from: 3056 }], prototypeYear: 3053, by: { dropship: { heat: 10, damage: "20", rangeClass: "Extreme" } } },
-      { id: "screen-launcher-is", bayClass: "Capital Missile", tonsPerShot: 10, name: "Screen Launcher", techBase: "inner-sphere", tons: 40, availability: [{ from: 3055 }], prototypeYear: 3053, units: ["smallcraft", "dropship"], by: { dropship: { heat: 10, rangeClass: "Short" } }, cite: { book: "TechManual", page: 342 } },
+      { id: "screen-launcher-is", bayClass: "Capital Missile", tonsPerShot: 10, name: "Screen Launcher", techBase: "inner-sphere", tons: 40, availability: [{ from: 3055 }], prototypeYear: 3053, units: ["smallcraft", "dropship", "ship"], by: { dropship: { heat: 10, rangeClass: "Short" } }, cite: { book: "TechManual", page: 342 } },
       { id: "killer-whale-clan", bayClass: "Capital Missile", tonsPerShot: 50, name: "Killer Whale", techBase: "clan", tons: 150, availability: [{ from: 2305 }], yearsInferred: true, cite: { book: "TechManual", page: 343 }, by: { dropship: { heat: 20, damage: "40", rangeClass: "Extreme" } } },
       { id: "white-shark-clan", bayClass: "Capital Missile", tonsPerShot: 40, name: "White Shark", techBase: "clan", tons: 120, availability: [{ from: 2305 }], yearsInferred: true, cite: { book: "TechManual", page: 343 }, by: { dropship: { heat: 15, damage: "30", rangeClass: "Extreme" } } },
       { id: "barracuda-clan", bayClass: "Capital Missile", tonsPerShot: 30, name: "Barracuda", techBase: "clan", tons: 90, availability: [{ from: 2305 }], yearsInferred: true, cite: { book: "TechManual", page: 343 }, by: { dropship: { heat: 10, damage: "20", rangeClass: "Extreme" } } },

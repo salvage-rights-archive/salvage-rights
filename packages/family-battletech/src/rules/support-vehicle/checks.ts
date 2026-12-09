@@ -1,12 +1,15 @@
 // The rules check for Support Vehicles: what is illegal or does not add up, each finding with the printed page it rests on. Findings are advice, never refusals:
 // nothing is removed from a record and nothing throws on one this version does not understand. They share the 'Mech check's `Finding` shape, so the same panel
 // shows them. Messages are our own words and state the numbers.
-import { RAIL_PAGES, RAIL_PAGE_FOR, SV_PAGES, SV_ROTOR_MAX, SV_WEIGHT_RULES, ULTRA_LIGHT_BAR, svEngineOf, svModOf } from "../../data/support-vehicle";
+import { RAIL_PAGES, RAIL_PAGE_FOR, SV_ARMOR_DATES, SV_PAGES, SV_ROTOR_MAX, SV_WEIGHT_RULES, ULTRA_LIGHT_BAR, svEngineOf, svModOf } from "../../data/support-vehicle";
 import type { SvMod } from "../../data/support-vehicle";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { mountableOn } from "../catalog";
 import { asEquipment, chosenMunition, choicesFor } from "../munitions";
-import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow } from "../levels";
+import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote, raiseForPrototypes } from "../levels";
+import type { RulesLevel } from "../../data/chassis";
+import { subjectOf } from "../vehicle/availability";
+import { datesText, phaseIn, windowOf } from "../time";
 import { equipmentPhase, eraNeedsPick } from "../availability";
 import type { Finding } from "../checks";
 import { canon, officialLabel } from "../official";
@@ -17,7 +20,7 @@ import { svQuirkFindings } from "./quirks";
 import { fittingProblems } from "../vehicle-fittings";
 import {
   AMMO_MIN_TONS, AMMO_SMALL_MIN_TONS, SMALL_BIN, ammoIdOf, amplifierTons, armoredOnlyBar, armorCell, armorLocations, armorSlots, armorTons, assignedArmor, baseSlots, canHaveTurret, crewTally, energyHeat, engineMinimumNote, engineMultiplier, engineTons,
-  flankMP, fuelPercent, fuelPoints, isAir, isMaglevTrailer, isSmall, itemFacts, largeOnly, maxArmorPoints, maxTonsOf, minRatingOf, mountLocations, needsFuel, rangeKm, rowOf, seatsAboard, sizeOf, slotTally, svSlotsOf,
+  flankMP, flatCarSpareTons, flatCarWord, fuelPercent, fuelPoints, hasMaglevCoupler, isAir, isFlatCar, isMaglevTrailer, isSmall, itemFacts, largeOnly, maxArmorPoints, maxTonsOf, minRatingOf, mountLocations, needsFuel, rangeKm, rowOf, seatsAboard, sizeOf, slotTally, svSlotsOf,
   structureTons, svLocationName, svMotiveRowOf, svTally, weightRowOf,
 } from "./sv";
 import type { SupportVehicleRecord } from "./sv";
@@ -93,7 +96,33 @@ const weightCheck: SvCheck = {
     const out: Finding[] = [];
     if (tally.unknown.length > 0) out.push(finding("weight", "warning", `We could not weigh ${tally.unknown.join(", ")}, so the total leaves them out.`, { where: { field: "mounts" } }));
     if (tally.total > record.tons) out.push(finding("weight", "error", `The parts weigh ${tons(tally.total)}, which is ${tons(tally.total - record.tons)} over the unit's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: SV_PAGES.weights }));
-    else if (tally.total < record.tons) out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: they may be cargo space where the unit has a slot to spare, or are wasted.`, { where: { field: "tons" }, cite: SV_PAGES.weights }));
+    else if (tally.total < record.tons && !isFlatCar(record)) out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: they may be cargo space where the unit has a slot to spare, or are wasted.`, { where: { field: "tons" }, cite: SV_PAGES.weights }));
+    return out;
+  },
+};
+
+// A flat car, or a wheeled or tracked flatbed (TO:AUE p. 63): no engine, no armor, no environmental sealing, its cargo carried outside (no bay doors,
+// p. 72), its unused weight off the load. On MagLev rails it takes the hauling engine's power through a coupler at the hitch (owner's ruling).
+const flatCarCheck: SvCheck = {
+  id: "flat-car",
+  run({ record, catalog }) {
+    const out: Finding[] = [];
+    if (hasMaglevCoupler(record) && record.flatCar !== true) out.push(finding("flat-car", "error", "A MagLev trailer must be built as a powered railcar; only a flat car draws its power through a coupler at the hitch.", { where: { field: "flatCar" }, cite: RAIL_PAGES.engine }));
+    if (record.flatCar !== true) return out;
+    const at = { where: { field: "flatCar" }, cite: RAIL_PAGES.flatCar };
+    if (!isFlatCar(record)) return [finding("flat-car", "note", "Only a rail, wheeled or tracked unit is built as a flat car or flatbed, so the setting is kept but counts for nothing.", at)];
+    const word = flatCarWord(record);
+    const error = (message: string) => out.push(finding("flat-car", "error", message, at));
+    if (record.engine.type === "maglev") error("A flat car has no engine. A MagLev flat car takes its power from the hauling engine through a coupler at the hitch: choose no engine and mark it MagLev.");
+    else if (record.engine.type !== "none") error(`A ${word} has no engine.`);
+    if (assignedArmor(record) > 0 || record.structure.mods.includes("armored")) error(`A ${word} may not be armored.`);
+    if (record.structure.mods.includes("environmental-sealing")) error(`A ${word} may not have environmental sealing.`);
+    // Rail units are Advanced already (the type check says so); a road flatbed is this book's rule too.
+    if (record.motive !== "rail" && !levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, "advanced")) out.push(finding("flat-car", "warning", "A flatbed needs Advanced rules.", { ...at, where: { field: "rulesLevel" } }));
+    const others = record.mounts.filter((m) => !/^(cargo-|trailer-hitch)/.test(m.equipmentId ?? "")).map((m) => m.name || "an unnamed item");
+    if (record.turret) others.push("a turret");
+    if (others.length > 0) out.push(finding("flat-car", "warning", `A ${word} is a ${word === "flat car" ? "car" : "vehicle"} without engines or other components; besides cargo space this one carries ${[...new Set(others)].join(", ")}.`, at));
+    out.push(finding("flat-car", "note", `A ${word} carries its cargo outside, with no bay doors needed. Its ${num(flatCarSpareTons(record, catalog))} unused tons come off the weight of the cargo or units it carries, down to nothing.`, at));
     return out;
   },
 };
@@ -222,6 +251,25 @@ function unavailableReason(row: EquipmentRow, record: SupportVehicleRecord, cata
   return !levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, needs) ? `needs ${levelRow(needs).label} rules` : "is not available to this unit's tech base, year or era";
 }
 
+/** The armor and items the unit's time catches in their prototype years. */
+const prototypeCheck: SvCheck = {
+  id: "prototype",
+  run({ record, catalog }) {
+    const out: Finding[] = [];
+    const say = (name: string, dates: string, prototypeLevel: RulesLevel | undefined, where: Finding["where"]) => {
+      const said = prototypeNote(name, record, dates, prototypeLevel);
+      out.push(finding("prototype", "note", said.message, { where, cite: said.cite, prototype: said.prototype }));
+    };
+    const bar = SV_ARMOR_DATES[record.armor.bar];
+    if (bar && assignedArmor(record) > 0 && phaseIn([{ from: bar.production }], bar.prototype, windowOf(record)) === "prototype") say(`BAR ${String(record.armor.bar)} armor`, datesText(bar.prototype, bar.production), undefined, { field: "armor.bar" });
+    for (const m of record.mounts) {
+      const row = rowOf(m, record, catalog);
+      if (row && equipmentPhase(row, subjectOf(record), catalog) === "prototype") say(row.name, datesText(row.prototypeYear, row.availability[0]?.from), row.prototypeLevel, { mountId: m.id });
+    }
+    return out;
+  },
+};
+
 const equipmentCheck: SvCheck = {
   id: "equipment",
   run({ record, catalog }) {
@@ -349,10 +397,14 @@ const officialCheck: SvCheck = {
 export const speedText = (record: Pick<SupportVehicleRecord, "cruise" | "motive">): string => (isAir(record) ? `Safe Thrust ${num(record.cruise)}, Maximum Thrust ${num(flankMP(record))}` : `${num(record.cruise)} cruising, ${num(flankMP(record))} flank`);
 
 const quirkCheck: SvCheck = { id: "quirks", run: ({ record, catalog }) => svQuirkFindings(record, catalog) };
-export const SV_CHECKS: SvCheck[] = [typeCheck, chassisCheck, weightCheck, engineCheck, fuelCheck, armorCheck, heatCheck, equipmentCheck, crewCheck, timeCheck, officialCheck, quirkCheck];
+export const SV_CHECKS: SvCheck[] = [typeCheck, chassisCheck, flatCarCheck, weightCheck, engineCheck, fuelCheck, armorCheck, heatCheck, equipmentCheck, crewCheck, timeCheck, prototypeCheck, officialCheck, quirkCheck];
 
 /** Every finding for the unit. Never throws: a check that fails on a record it does not understand gives a note. */
 export function checkSv(record: SupportVehicleRecord, catalog: Catalog): Finding[] {
+  return raiseForPrototypes(record, record.rulesLevel ?? DEFAULT_LEVEL, (rated) => checksOf(rated, catalog));
+}
+
+function checksOf(record: SupportVehicleRecord, catalog: Catalog): Finding[] {
   // A rail unit's rules are Tactical Operations' (pp. 55-69): its findings cite those pages in place of TechManual's.
   const railCite = (f: Finding): Finding => (record.motive === "rail" && f.cite !== undefined && RAIL_PAGE_FOR.has(f.cite) ? { ...f, cite: RAIL_PAGE_FOR.get(f.cite) } : f);
   return SV_CHECKS.flatMap((check) => {

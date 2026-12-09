@@ -11,8 +11,9 @@ import type { EditionRules } from "../../data/master-rules";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { mountableOn } from "../catalog";
 import { asEquipment, chosenMunition, choicesFor } from "../munitions";
-import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow } from "../levels";
-import { baseFits, equipmentPhase, eraNeedsPick } from "../availability";
+import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote, raiseForPrototypes } from "../levels";
+import type { PartFacts, RulesLevel } from "../../data/chassis";
+import { baseFits, equipmentPhase, eraNeedsPick, partPhase, vehiclePart } from "../availability";
 import type { Finding } from "../checks";
 import { ammoShortfalls, artemisByClass, citeToEdition } from "../checks";
 import type { AmmoBin, AmmoWeapon } from "../checks";
@@ -20,14 +21,14 @@ import { omniLinkOf } from "../omni-core";
 import { canon } from "../official";
 import type { OfficialState } from "../official";
 import { officialLabel } from "../official";
-import { phaseIn, windowOf } from "../time";
+import { datesText, partPrototype, partSpans, phaseIn, windowOf } from "../time";
 import { own, stemOf, tidy } from "../walk";
-import { enginePossible, engineKnown, equipmentOffered, armorPossible, partInBook } from "./availability";
+import { enginePossible, engineKnown, equipmentOffered, armorPossible, partInBook, subjectOf } from "./availability";
 import { levelThreeFindings } from "./level-three";
 import { omniFindings, omniWeights } from "./omni";
 import {
   SMALL_BIN, ammoIdOf, amplifierTons, armorLimit, armorLocations, armorPointsFor, armorTypesWorn, assignedArmor, patchworkActive, baseRating, baseSlots, engineRating, engineSlots, engineWeight, energyHeat, flankMP, freeHeatSinks, isFusion, itemFacts, motiveRowOf, topRating,
-  levelThreeOf, mountLocations, rowOf, slotTally, suspensionFactor, vehicleLocationName, vehicleTally, isTrailer, unpowered, NO_ENGINE, TRAILER_CITE,
+  levelThreeOf, mountLocations, rowOf, slotTally, suspensionFactor, vehicleLocationName, vehicleTally, isTrailer, unpowered, NO_ENGINE, TRAILER_CITE, FLATBED_CITE, flatbedSpareTons, isFlatbed,
 } from "./vehicle";
 import type { VehicleRecord } from "./vehicle";
 
@@ -129,7 +130,7 @@ const weightCheck: VehicleCheck = {
     if (tally.total > record.tons && pods !== undefined) out.push(finding("weight", "error", `The pods weigh ${tons(pods.podTons)}, which is ${tons(tally.total - record.tons)} over the pod space of ${tons(pods.space)}.`, { where: { field: "tons" }, cite: tm(95), rule: "omni-overweight" }));
     else if (tally.total > record.tons) out.push(finding("weight", "error", `The parts weigh ${tons(tally.total)}, which is ${tons(tally.total - record.tons)} over the vehicle's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: tm(97) }));
     // The base of an OmniVehicle is not a finished unit: what its fixed parts leave is pod space, which the Omni check says, not waste.
-    else if (tally.total < record.tons && omniLinkOf(record.omni)?.isBase !== true) {
+    else if (tally.total < record.tons && omniLinkOf(record.omni)?.isBase !== true && !isFlatbed(record)) {
       const edition = bookOf(record);
       // Master Rules, Revised p. 127: "may not exceed or fall short" of the tonnage, as for a 'Mech; cargo space (p. 135) is how a vehicle puts tonnage to use.
       // A book that says only that the total may not exceed the tonnage (the Rules of Warfare, p. 107 step 2) leaves the shortfall a note, as for a 'Mech
@@ -139,6 +140,27 @@ const weightCheck: VehicleCheck = {
       } else if (edition !== undefined) out.push(finding("weight", "error", `${tons(record.tons - tally.total)} are not used: the book has the weights add up to the vehicle's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: tm(107) }));
       else out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: they may be cargo space, or are wasted.`, { where: { field: "tons" }, cite: tm(107) }));
     }
+    return out;
+  },
+};
+
+// A flatbed (TO:AUE p. 63): no engine, no armor, no environmental sealing, its cargo carried outside, its unused weight off the load.
+const flatbedCheck: VehicleCheck = {
+  id: "flatbed",
+  run({ record, catalog }) {
+    if (record.flatbed !== true) return [];
+    const at = { where: { field: "flatbed" }, cite: FLATBED_CITE };
+    if (!isFlatbed(record)) return [finding("flatbed", "note", "Only a wheeled or tracked vehicle under the current rules is built as a flatbed, so the setting is kept but counts for nothing.", at)];
+    const out: Finding[] = [];
+    const error = (message: string) => out.push(finding("flatbed", "error", message, at));
+    if (!unpowered(record)) error("A flatbed is a trailer with no engine.");
+    if (record.armor.tons > 0 || assignedArmor(record) > 0) error("A flatbed may not be armored.");
+    if (record.mounts.some((m) => m.equipmentId?.startsWith("environmental-sealing"))) error("A flatbed may not have environmental sealing.");
+    if (!levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, "advanced")) out.push(finding("flatbed", "warning", "A flatbed needs Advanced rules.", { ...at, where: { field: "rulesLevel" } }));
+    const others = record.mounts.filter((m) => !/^(cargo-|trailer-hitch|environmental-sealing)/.test(m.equipmentId ?? "")).map((m) => m.name || "an unnamed item");
+    if (record.turret) others.push("a turret");
+    if (others.length > 0) out.push(finding("flatbed", "warning", `A flatbed is a vehicle without engines or other components; besides cargo space and the hitch this one carries ${[...new Set(others)].join(", ")}.`, at));
+    out.push(finding("flatbed", "note", `A flatbed carries its cargo outside, with no bay doors needed. Its ${num(flatbedSpareTons(record, catalog))} unused tons come off the weight of the cargo or units it carries, down to nothing.`, at));
     return out;
   },
 };
@@ -284,6 +306,33 @@ function unavailableReason(row: EquipmentRow, record: VehicleRecord, catalog: Ca
   const needs = levelIn(level, phase, row.prototypeLevel);
   return !levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, needs) ? `needs ${levelRow(needs, rulesetOf(record.editionId)).label} rules` : "is not available to this unit's tech base, year or era";
 }
+
+/** The engine, armor and items the vehicle's time catches in their prototype years. */
+const prototypeCheck: VehicleCheck = {
+  id: "prototype",
+  run({ record, catalog }) {
+    const out: Finding[] = [];
+    const subject = subjectOf(record);
+    const say = (name: string, dates: string, prototypeLevel: RulesLevel | undefined, where: Finding["where"]) => {
+      const said = prototypeNote(name, record, dates, prototypeLevel);
+      out.push(finding("prototype", "note", said.message, { where, cite: said.cite, prototype: said.prototype }));
+    };
+    const part = (table: Record<string, PartFacts & { name: string }>, key: string, what: string, field: string) => {
+      const row = own(table, key) ? table[key] : undefined;
+      if (row === undefined) return;
+      const read = vehiclePart(row);
+      if (partPhase(read, subject) === "prototype") say(`${read.name} ${what}`, datesText(partPrototype(read, record.techBase), partSpans(read, record.techBase)?.[0]?.from), read.prototypeLevel, { field });
+    };
+    // An internal combustion engine has no dates (TechManual p. 101).
+    if (!unpowered(record) && record.engine.type !== "ice") part(ENGINE_TYPES.types, record.engine.type, "engine", "engine");
+    if (assignedArmor(record) > 0) for (const type of armorTypesWorn(record)) part(ARMOR.types, type, "armor", "armor.type");
+    for (const m of record.mounts) {
+      const row = rowOf(m, record, catalog);
+      if (row && equipmentPhase(row, subject, catalog) === "prototype") say(row.name, datesText(row.prototypeYear, row.availability[0]?.from), row.prototypeLevel, { mountId: m.id });
+    }
+    return out;
+  },
+};
 
 const equipmentCheck: VehicleCheck = {
   id: "equipment",
@@ -481,7 +530,7 @@ const minimumAmmoCheck: VehicleCheck = {
 };
 
 const quirkCheck: VehicleCheck = { id: "quirks", run: ({ record, catalog }) => quirkFindings(vehicleQuirkSubject(record, catalog)) };
-export const VEHICLE_CHECKS: VehicleCheck[] = [typeCheck, weightCheck, engineCheck, armorCheck, heatCheck, equipmentCheck, turretCheck, timeCheck, officialCheck, quirkCheck];
+export const VEHICLE_CHECKS: VehicleCheck[] = [typeCheck, flatbedCheck, weightCheck, engineCheck, armorCheck, heatCheck, equipmentCheck, turretCheck, timeCheck, prototypeCheck, officialCheck, quirkCheck];
 /** The checks of an edition's own vehicle rules, run after the table above and each returning nothing where the edition has none. */
 const levelThreeCheck: VehicleCheck = { id: "level-three", run: ({ record, catalog }) => levelThreeFindings(record, catalog) };
 export const EDITION_VEHICLE_CHECKS: VehicleCheck[] = [omniCheck, artemisCheck, minimumAmmoCheck, levelThreeCheck];
@@ -489,6 +538,10 @@ export const EDITION_VEHICLE_CHECKS: VehicleCheck[] = [omniCheck, artemisCheck, 
 /** Every finding for the unit. Never throws: a check that fails on a record it does not understand gives a note. Under an edition with its own book, the checks the book has no rules for are left out (it names no
  * year, era or rules level) and each finding is cited to the book's page for its rule. */
 export function checkVehicle(record: VehicleRecord, catalog: Catalog): Finding[] {
+  return raiseForPrototypes(record, record.rulesLevel ?? DEFAULT_LEVEL, (rated) => checksOf(rated, catalog));
+}
+
+function checksOf(record: VehicleRecord, catalog: Catalog): Finding[] {
   const edition = bookOf(record);
   const off = edition?.rules.checksOff ?? [];
   const found = [...VEHICLE_CHECKS, ...EDITION_VEHICLE_CHECKS]
