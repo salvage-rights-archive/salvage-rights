@@ -40,7 +40,8 @@ const ABSENT = [
   "arrow-iv-is", "tag-is", "artemis-iv-is", "beagle-active-probe-is", "case-is", "c3-computer-master-is",
   "double-heat-sink-is", "guardian-ecm-suite-is", "masc-is", "tsm-is", "hatchet-is", "sword-is",
   "er-large-laser-clan", "lrm-5-clan", "targeting-computer-clan",
-  "ammo-inferno-is", "ammo-swarm-is", "ammo-thunder-is", "ammo-arrow-iv-homing-is",
+  // The inferno round is not absent: its rules are p. 45's and its price p. 86's, so the edition lists it (task 6).
+  "ammo-swarm-is", "ammo-thunder-is", "ammo-arrow-iv-homing-is",
 ];
 /** The nine chassis parts the construction chapter prints (audit s. 4). */
 const PARTS: readonly (readonly [string, number])[] = [
