@@ -87,8 +87,8 @@ describe("the Master Rules, Revised edition", () => {
       // The BattleTech Compendium builds the BattleMech, the Clan OmniMech and the seven vehicles, and lists infantry and battle armor as its book
       // fixes them; the LAM joins with its own task (plan compendium-1990).
       ["compendium-1990", ["mech", "omnimech", "vehicle", "infantry", "battlearmor"]],
-      // The BattleTech Manual builds the BattleMech and the LAM; the vehicles and infantry join with their own tasks (plan manual-1987).
-      ["manual-1987", ["mech"]],
+      // The BattleTech Manual builds the BattleMech, the LAM and the seven vehicles; infantry joins with its own task (plan manual-1987).
+      ["manual-1987", ["mech", "vehicle"]],
     ]);
     // The picker runs newest first down to oldest by its books' dates, the newest errata of a book counting as its date.
     const dates = offeredEditions().map((e) => latestDate(e.books[0]?.title ?? "") ?? "");
