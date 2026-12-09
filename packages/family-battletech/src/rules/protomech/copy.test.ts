@@ -25,7 +25,7 @@ const whats = (lacks: { what: string }[]) => lacks.map((l) => l.what);
 describe("where a ProtoMech may be copied", () => {
   it("is every other offered edition that builds ProtoMechs, both ways", () => {
     expect(copyTargets(TW, "protomech").map((e) => e.id)).toEqual(["bcr-tm", MR]);
-    expect(copyTargets(MR, "protomech").map((e) => e.id)).toEqual([TW, "bcr-tm"]);
+    expect(copyTargets(MR, "protomech").map((e) => e.id)).toEqual(["bcr-tm", TW]);
   });
 });
 

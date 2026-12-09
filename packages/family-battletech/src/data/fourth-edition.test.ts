@@ -98,8 +98,9 @@ describe("the Fourth Edition", () => {
     ] as const) {
       expect([key, listedLevel("part", key, ruleset())], key).toEqual([key, { level: "standard", book: BOOK, page }]);
     }
+    // The book's own list, not what an older edition lends the box at Licensed non-canon (the Compendium's parts, 4th design s.7).
     for (const key of ["engine:xl", "engine:light", "structure:endo-steel", "armor:ferro-fibrous", "heatSink:double", "configuration:quad"]) {
-      expect([key, listedLevel("part", key, ruleset())], key).toEqual([key, undefined]);
+      expect([key, ruleset().parts?.has(key)], key).toEqual([key, false]);
     }
   });
 });

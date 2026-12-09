@@ -3,7 +3,7 @@
 import { useMemo, useRef } from "react";
 import { Link } from "react-router";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
-import { bvWord } from "../../data/editions";
+import { bvLabel } from "../../data/editions";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { battleValue, unitCost } from "../../rules/battlearmor/bv";
 import { checkBa } from "../../rules/battlearmor/checks";
@@ -50,7 +50,8 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
   // Hide, do not mark: the suits of the unit's tech base are offered (a Clan unit is offered only Clan suits), and a suit the record already holds stays.
   const suitsOf = (base: string) => units.suits.entries.filter((s) => s.techBase === base || s.id === record.listed?.entry);
   const groups = [{ label: record.techBase === "clan" ? "Clan suits" : "Inner Sphere suits", options: suitsOf(record.techBase).map((s) => ({ value: s.id, label: s.name })) }];
-  const label = bvWord(record.editionId, "battlearmor");
+  // Where the book prints no Battle Value of any kind the line is left out, and no words stand in for one (Rules of Warfare, design s.5).
+  const label = bvLabel(record.editionId, "battlearmor");
   const bvCite = listedBv?.cites.some((c) => c.book === units.levelThree?.book) === true ? `${units.levelThree?.book ?? ""}, ${page(BV1_LEVEL_THREE.units.page)}` : page(pages.bv);
   const costCite = cost.cite === undefined ? page(pages.cost) : costCiteText(cost.cite, cost.optionCite, ruleset.rules?.book);
   // The special equipment of Level Three a suit may have (submersible, Maximum Tech p. 42) from the level that lists it; what the record already holds stays.
@@ -102,7 +103,7 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
                   <li key={`${line.name}-${String(line.count)}`}>{`${line.count > 1 ? `${String(line.count)} x ` : ""}${line.name}: damage ${line.damage}${line.range === "" ? "" : `, range ${line.range}`}${line.page === undefined ? "" : ` (${page(line.page)})`}`}</li>
                 ))}
                 <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${costCite})`}</li>
-                <li>{bv.unvalued.length > 0 ? `${label}: the book prints none.` : `${label} ${String(bv.total)} (${bvCite})`}</li>
+                {label !== undefined && <li>{bv.unvalued.length > 0 ? `${label}: the book prints none.` : `${label} ${String(bv.total)} (${bvCite})`}</li>}
                 {suit.notes.map((note) => (
                   <li key={note.text} className="bt-readout__note">{`${note.text} (${page(note.page)})`}</li>
                 ))}

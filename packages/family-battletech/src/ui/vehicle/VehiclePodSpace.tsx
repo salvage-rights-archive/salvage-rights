@@ -60,7 +60,7 @@ export const VEHICLE_COMPARE: readonly CompareColumn<VehicleRecord, VehicleChass
 /** The line under the vehicle table: whose Battle Value it is, and the Omni factor in the cost (where the edition's book prints none, that is said instead). */
 export const vehicleCompareNote = (editionId: string): string => {
   const book = vehicleBookOf(editionId);
-  return `${bvSpelled(editionId, "vehicle") ?? "Battle Value"} is for a Gunnery 4, Piloting 5 crew. ${book === undefined || book.omniCostFactor ? "Cost includes the Omni factor of 1.25." : `Cost has no Omni factor: the book prints none (p. ${String(book.costPage)}).`}`;
+  return `${bvSpelled(editionId, "vehicle") ?? "Battle Value"} is for a Gunnery 4, Piloting 5 crew. ${book === undefined || book.omniCostFactor !== false ? "Cost includes the Omni factor of 1.25." : `Cost has no Omni factor: the book prints none (p. ${String(book.costPage)}).`}`;
 };
 
 /** What a configuration's pods use of the pod space the base leaves; nothing on the base itself (the figures panel says its pod space). */

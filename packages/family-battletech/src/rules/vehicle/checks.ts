@@ -130,8 +130,13 @@ const weightCheck: VehicleCheck = {
     else if (tally.total > record.tons) out.push(finding("weight", "error", `The parts weigh ${tons(tally.total)}, which is ${tons(tally.total - record.tons)} over the vehicle's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: tm(97) }));
     // The base of an OmniVehicle is not a finished unit: what its fixed parts leave is pod space, which the Omni check says, not waste.
     else if (tally.total < record.tons && omniLinkOf(record.omni)?.isBase !== true) {
+      const edition = bookOf(record);
       // Master Rules, Revised p. 127: "may not exceed or fall short" of the tonnage, as for a 'Mech; cargo space (p. 135) is how a vehicle puts tonnage to use.
-      if (bookOf(record)) out.push(finding("weight", "error", `${tons(record.tons - tally.total)} are not used: the book has the weights add up to the vehicle's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: tm(107) }));
+      // A book that says only that the total may not exceed the tonnage (the Rules of Warfare, p. 107 step 2) leaves the shortfall a note, as for a 'Mech
+      // (owner rulings 30 and 32): its own Condor adds to 49.7 tons.
+      if (edition !== undefined && edition.book.underweight.level === "note") {
+        out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: the book has the weights not exceed the vehicle's ${tons(record.tons)}, and prints no rule against falling short.`, { where: { field: "tons" }, cite: { book: edition.book.book, page: edition.rules.checkPages.weight ?? 107 }, rule: "weight" }));
+      } else if (edition !== undefined) out.push(finding("weight", "error", `${tons(record.tons - tally.total)} are not used: the book has the weights add up to the vehicle's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: tm(107) }));
       else out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: they may be cargo space, or are wasted.`, { where: { field: "tons" }, cite: tm(107) }));
     }
     return out;

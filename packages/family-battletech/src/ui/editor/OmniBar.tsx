@@ -4,7 +4,7 @@
 // page's history; every change here goes back to it through `onChassis`.
 import { useDeferredValue, useId, useMemo, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
-import { bvSpelled, bvWord } from "../../data/editions";
+import { bvLabel, bvSpelled, bvWord } from "../../data/editions";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import { locationName } from "../../rules/mech";
 import type { LocationCode, MechRecord } from "../../rules/mech";
@@ -334,7 +334,8 @@ const atLeast = (incomplete: boolean, x: number) => `${incomplete ? "at least " 
 
 /** The 'Mech's rows: Battle Value, cost, pod tons, heat, jump and (where the edition asks levels) the rules level. */
 export const MECH_COMPARE: readonly CompareColumn<MechRecord, OmniChassis>[] = [
-  { label: (e) => bvWord(e, "omnimech"), value: (record, catalog) => { const bv = battleValueOf(record, catalog); return atLeast(bv.unvalued.length > 0, bv.total); } },
+  // A book that prints no Battle Value has no column for one (the Rules of Warfare): hide it rather than print a stand-in.
+  { label: (e) => bvWord(e, "omnimech"), shown: (e) => bvLabel(e, "omnimech") !== undefined, value: (record, catalog) => { const bv = battleValueOf(record, catalog); return atLeast(bv.unvalued.length > 0, bv.total); } },
   { label: "Cost (C-bills)", short: "cost", value: (record, catalog) => { const cost = unitCost(record, catalog); return atLeast(cost.unpriced.length > 0, cost.total); } },
   {
     label: "Pod tons used",

@@ -6,6 +6,7 @@ import type { ChangeEvent } from "react";
 import { Link, useNavigate } from "react-router";
 import { AERO_EDITION_ART, aiLabel } from "../../artwork/games";
 import { AERO_EDITIONS, DEFAULT_AERO_EDITION, aeroEditionName } from "../../data/aero";
+import { AERO_FIGHTER_EDITIONS } from "../../data/aero-fighter-editions";
 import { ERAS, SUB_ERAS, bookName } from "../../data/editions";
 import { eraChoice, eraList, useEraRoom } from "../eraChoice";
 import { eraCaptionText } from "../eraCaption";
@@ -29,7 +30,7 @@ import { draftMissing, newDraft, recordFromDraft, settle, techBaseOptionsFor, ty
 import type { AeroDraft } from "./edit";
 import { NumberField, SelectField, TextField } from "./fields";
 import { sheetProfileFor } from "../../data/aero-sheet";
-import { AERO_EDITOR, AERO_SHEET, editorHref, sheetHref } from "./routes";
+import { AERO_EDITOR, AERO_FIGHTER, AERO_SHEET, editorHref, sheetHref } from "./routes";
 import { downloadAero, fromAeroFile, openAeroStorage } from "./storage";
 import type { AeroEntry, AeroStorage } from "./storage";
 import "./aero.scss";
@@ -242,6 +243,18 @@ export default function AeroHomePage() {
               </li>
             );
           })}
+          {/* The books that build fighters under a system of their own: the Rules of Warfare's one-page system, beside the AeroTech editions. */}
+          {AERO_FIGHTER_EDITIONS.map((edition) => (
+            <li key={edition.id}>
+              <h3>{edition.name}</h3>
+              <p className="bt-hint">{`${edition.book}, p. ${String(edition.page)}`}</p>
+              <p>{`Builds: Fighter (simplified) — ${edition.classes.map((klass) => `${klass.name} ${String(klass.armor)}`).join(" / ")} armor.`}</p>
+              <p className="bt-hint">A fighter is a class and a list of the rows its tables print: no engine, thrust, structure or heat (p. 70).</p>
+              <Link className="bt-button bt-button--secondary" to={AERO_FIGHTER}>
+                Build a simplified fighter
+              </Link>
+            </li>
+          ))}
         </ul>
       </section>
 

@@ -12,6 +12,8 @@ import { ALL_EDITIONS, BOOKS, DEFAULT_EDITION, EDITIONS, ERAS, LEGACY_EDITIONS, 
 import type { Edition, EraRow } from "./editions";
 import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
+import { RULES_OF_WARFARE as RULES_OF_WARFARE_DIFF } from "./rules-of-warfare";
+import { THIRD_EDITION as THIRD_EDITION_DIFF } from "./third-edition";
 import { MASTER_RULES_REVISED_LIST, MASTER_RULES_REVISED_ONLY_ROWS, MASTER_RULES_REVISED_VEHICLE_LIST } from "./equipment/master-rules";
 import { MAXIMUM_TECH_REVISED_LIST, MAXIMUM_TECH_REVISED_ON_CATALOG_WEIGHTS, MAXIMUM_TECH_REVISED_ROWS } from "./equipment/maximum-tech";
 import { MASTER_RULES_REVISED_RULES } from "./master-rules";
@@ -164,10 +166,19 @@ export const MASTER_RULES_REVISED: Ruleset = {
  * offered while none of its unit types is ready (Task 10 builds the 'Mech and the OmniMech). */
 export const MASTER_RULES_1998: Ruleset = deriveRuleset(MASTER_RULES_REVISED, MASTER_RULES_1998_DIFF);
 export const FOURTH_EDITION: Ruleset = deriveRuleset(MASTER_RULES_1998, FOURTH_EDITION_DIFF);
+export const RULES_OF_WARFARE: Ruleset = deriveRuleset(MASTER_RULES_1998, RULES_OF_WARFARE_DIFF);
+/** BattleTech, Third Edition (1992): the Rules of Warfare's next older neighbour, declared as its differences (plan third-edition). */
+export const THIRD_EDITION: Ruleset = deriveRuleset(RULES_OF_WARFARE, THIRD_EDITION_DIFF);
 
 export const RULESETS: Record<GameId, Ruleset> = { classic: CLASSIC, gothic: GOTHIC };
 /** The editions that answer for themselves, not as their game does. */
-const EDITION_RULESETS: Record<string, Ruleset> = { "master-rules-revised": MASTER_RULES_REVISED, "master-rules-1998": MASTER_RULES_1998, "fourth-edition": FOURTH_EDITION };
+const EDITION_RULESETS: Record<string, Ruleset> = {
+  "master-rules-revised": MASTER_RULES_REVISED,
+  "master-rules-1998": MASTER_RULES_1998,
+  "fourth-edition": FOURTH_EDITION,
+  "rules-of-warfare": RULES_OF_WARFARE,
+  "third-edition": THIRD_EDITION,
+};
 
 /** The edition and each base it is declared against, newest first: `[id]` for an edition with no base, `[]` for none. */
 export function lineage(editionId: string | undefined): string[] {
@@ -418,7 +429,9 @@ const currentBooksPrint = (key: string): boolean => {
       return tons >= 20 && tons <= 100 && tons % 5 === 0;
     }
     case "unitType":
-      return true;
+      // The families the current editions' tool builds. A key naming any other family is one the current books dropped, so the walk offers it
+      // at Licensed non-canon with the older book's page (owner ruling 12): the Rules of Warfare's one-page fighter is one such.
+      return CURRENT_FAMILIES.includes(key.slice("unitType:".length));
     case "part": {
       const [kind = "", name = ""] = key.split(":");
       if (kind === "configuration" || kind === "protomech" || kind === "techBase") return true;
@@ -429,6 +442,12 @@ const currentBooksPrint = (key: string): boolean => {
       return false; // options, suits and platoons: only what CURRENT_EDITION_PRINTS names
   }
 };
+
+/** Every unit family the tool builds under the current editions (rules/unit-families.test.ts): a book that lists a family outside these prints no such
+ * type, and the walk marks it apocryphal for the current editions. */
+const CURRENT_FAMILIES: readonly string[] = [
+  "mech", "omnimech", "industrialmech", "primitive-mech", "vehicle", "support-vehicle", "aero", "small-craft", "protomech", "battlearmor", "infantry",
+];
 
 const printedOf = (book: string): string | undefined => (Object.hasOwn(BOOKS, book) ? BOOKS[book]?.printed : undefined);
 const playBookDate = (editionId: string, books: readonly { role: string; title: string }[]): string => {
@@ -456,23 +475,34 @@ const APOCRYPHAL_STEPS: readonly WalkStep[] = [
 ];
 /** The walk as data, so a test can run it for any edition. */
 export const APOCRYPHAL_WALK: readonly WalkStep[] = APOCRYPHAL_STEPS;
-/** What the Fourth Edition's book builds and the 1998 book and Revised do not at their own first level: its 10- and 15-ton 'Mechs (r.p40). Their
- * Level Three lists the same two weights as Maximum Tech's very light 'Mechs (p. 64), so the walk never marks them apocryphal; each is offered at
- * Licensed non-canon with the 4th's page instead (owner ruling 12). */
-function withFourthEditionWeights(ruleset: Ruleset, walked: ReadonlyMap<string, Apocryphal>): ReadonlyMap<string, Apocryphal> {
+/** The weights an older book builds at its first level and this edition does not build at its own: the Fourth Edition's 10- and 15-ton 'Mechs
+ * (r.p40) under the 1998 book and Revised, whose Level Three lists the same two weights as Maximum Tech's very light 'Mechs (p. 64), so the walk
+ * never marks them apocryphal. Each is offered at Licensed non-canon from the newest older book that builds it, with that book's page (owner
+ * ruling 12). An edition that builds every such weight at its first level gains nothing. */
+function withOlderWeights(editionId: string, ruleset: Ruleset, walked: ReadonlyMap<string, Apocryphal>): ReadonlyMap<string, Apocryphal> {
   const out = new Map(walked);
-  const four = FOURTH_EDITION.rules;
-  const range = four?.tonnage;
-  const own = ruleset.rules?.tonnage ?? MECH_TYPES.find((row) => row.id === "mech")?.tonnage;
-  if (four === undefined || range === undefined || own === undefined) return out;
-  for (let tons = range.min; tons < own.min; tons += range.step) {
-    const key = `weight:${String(tons)}`;
-    out.set(key, { key, kind: "weight", from: "fourth-edition", listed: { level: "licensed-noncanon", book: four.book, page: range.page } });
+  const firstLevel = (one: Ruleset): RulesLevel => one.levels[0] ?? "standard";
+  const own = mechWeights(ruleset);
+  const date = (id: string): string => {
+    const edition = LEGACY_EDITIONS.find((row) => row.id === id);
+    return edition === undefined ? "" : playBookDate(id, edition.books);
+  };
+  // The older books with a weight range of their own, newest first, so the first that builds a weight is the one it comes from.
+  const older = Object.entries(EDITION_RULESETS)
+    .filter(([id, other]) => id !== editionId && other.rules?.tonnage !== undefined && date(id) < date(editionId))
+    .sort(([a], [b]) => date(b).localeCompare(date(a)));
+  const taken = new Set<string>();
+  for (const [id, other] of older) {
+    for (const [key, by] of mechWeights(other)) {
+      if (taken.has(key) || by.level !== firstLevel(other) || own.get(key)?.level === firstLevel(ruleset)) continue;
+      // The book that builds the weight is its source, whatever the walk found for the key (a Level Three list's very light 'Mech).
+      taken.add(key);
+      out.set(key, { key, kind: "weight", from: id, listed: { level: "licensed-noncanon", book: by.book, page: by.page } });
+    }
   }
   return out;
 }
 
 CLASSIC.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, DEFAULT_EDITION, printedOf);
-MASTER_RULES_REVISED.apocrypha = withFourthEditionWeights(MASTER_RULES_REVISED, apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-revised", printedOf));
-MASTER_RULES_1998.apocrypha = withFourthEditionWeights(MASTER_RULES_1998, apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-1998", printedOf));
-FOURTH_EDITION.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "fourth-edition", printedOf);
+// Every older edition takes its walk and the older books' weights, so one declared later (its diff in EDITION_RULESETS) needs no line of its own here.
+for (const [editionId, ruleset] of Object.entries(EDITION_RULESETS)) ruleset.apocrypha = withOlderWeights(editionId, ruleset, apocryphalWalk(APOCRYPHAL_STEPS, editionId, printedOf));
