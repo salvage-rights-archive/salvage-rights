@@ -24,7 +24,7 @@ export interface BaMount {
   munition?: string;
   /** The weapon is carried in a detachable weapon pack (TO:AUE p. 99): weighed at three quarters, taking one slot, and 18,000 more. */
   pack?: true;
-  /** A squad support weapon: one trooper's, shared by the squad (kept from a MegaMek file). */
+  /** A squad support weapon: one trooper fires it and every suit carries a share of it (TechManual p. 270). */
   squadSupport?: true;
   /** An anti-personnel weapon (an infantry weapon's row) in an anti-personnel mount or an armored glove: it weighs nothing and takes no slot (TechManual p. 271). */
   apm?: true;

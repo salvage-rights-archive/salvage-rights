@@ -10,6 +10,8 @@ import {
   MOTIVE,
   isMotive,
   SHOTS_PER_SLOT,
+  SQUAD,
+  SQUAD_SUPPORT,
   WEAPON_LIMITS,
   armorTypeOf,
   manipulatorOf,
@@ -81,6 +83,30 @@ export function figuresOf(mount: BaMount, catalog: Catalog, editionId: string, w
   return { row, itemKg: whole, ammoKg, slots: row.slots + (shots > 0 ? ammoSlots(shots) : 0), baseSlots: row.slots };
 }
 
+// ---- Who carries what ---------------------------------------------------------------------------------------------------------
+// An item with a `trooper` is that suit's alone. A squad support weapon is one trooper's too, but every suit gives up weight and slots for it
+// (TechManual p. 270), so for construction it is on every suit, whatever `trooper` says.
+
+/** The troopers the squad is worked out with: one to six. */
+export const troopersOf = (record: Pick<BaRecord, "troopers">): number => Math.min(SQUAD.max, Math.max(1, Math.round(record.troopers)));
+const isOwn = (mount: BaMount): boolean => mount.trooper !== undefined && !mount.squadSupport;
+/** True where the suits do not all carry the same. */
+export const hasOwnLoads = (record: Pick<BaRecord, "mounts">): boolean => record.mounts.some(isOwn);
+/** An item of a trooper the squad does not have: no suit carries it. */
+export const isStray = (record: Pick<BaRecord, "troopers">, mount: BaMount): boolean => isOwn(mount) && !(Number.isInteger(mount.trooper) && (mount.trooper ?? 0) >= 1 && (mount.trooper ?? 0) <= troopersOf(record));
+const asShared = (mount: BaMount): BaMount => {
+  const shared = { ...mount };
+  delete shared.trooper;
+  return shared;
+};
+/** The record as one trooper's suit (from 1): what every suit carries and what is that trooper's own. */
+export const suitOf = (record: BaRecord, trooper: number): BaRecord => ({ ...record, mounts: record.mounts.filter((m) => !isOwn(m) || m.trooper === trooper).map(asShared) });
+/** The record with only what every suit carries. */
+export const sharedOf = (record: BaRecord): BaRecord => ({ ...record, mounts: record.mounts.filter((m) => !isOwn(m)).map(asShared) });
+
+/** What each suit carries of a squad support weapon and its ammunition: half for an Inner Sphere suit, two fifths for a Clan one, up to the next kilogram. */
+export const squadShareKg = (wholeKg: number, techBase: BaRecord["techBase"]): number => Math.ceil(tidy((wholeKg * SQUAD_SUPPORT.percent[techBase]) / 100));
+
 export interface SlotUse {
   capacity: number;
   /** Slots taken by armor, by items and by missile ammunition. */
@@ -121,6 +147,8 @@ export interface BaBuild {
   armorSlotsPlaced: number;
   /** Names of parts the tables do not have, for the rules check. */
   unknown: string[];
+  /** Each suit's weight, where the suits do not all carry the same. `totalKg` and `lines` are then the heaviest suit's. */
+  suits?: { trooper: number; totalKg: number }[];
 }
 
 const manipulatorsOf = (record: BaRecord): { la: ManipulatorRow | undefined; ra: ManipulatorRow | undefined } => ({ la: manipulatorOf(record.manipulators.la), ra: manipulatorOf(record.manipulators.ra) });
@@ -148,8 +176,34 @@ export function capabilitiesOf(record: BaRecord, mounts: { row: EquipmentRow }[]
 /** The tech base of the suit's armor: its own where a mixed suit wears the other's, which then follows that base's construction rules (TO:AUE p. 189). */
 export const armorBaseOf = (record: Pick<BaRecord, "techBase" | "armor">): BaRecord["techBase"] => record.armor.techBase ?? record.techBase;
 
-/** Works out the whole suit. Never throws. */
+/** Works out the whole suit. Where troopers carry different things, each suit is worked out on its own: the weight is the heaviest suit's, each
+ * location shows the fullest suit's, and the movement is what every suit has. Never throws. */
 export function build(record: BaRecord, catalog: Catalog): BaBuild {
+  if (!hasOwnLoads(record)) return buildSuit(record, catalog);
+  const suits = Array.from({ length: troopersOf(record) }, (_, i) => ({ trooper: i + 1, build: buildSuit(suitOf(record, i + 1), catalog) }));
+  const all = suits.map((s) => s.build);
+  const heaviest = all.reduce((most, b) => (b.totalKg > most.totalKg ? b : most));
+  const shared = buildSuit(sharedOf(record), catalog);
+  const slots: BaBuild["slots"] = {};
+  const weapons: BaBuild["weapons"] = {};
+  for (const loc of locationsOf(record.body)) {
+    slots[loc] = all.map((b) => b.slots[loc]).reduce((most, use) => ((use?.used ?? 0) > (most?.used ?? 0) ? use : most));
+    const count = Math.max(...all.map((b) => b.weapons[loc] ?? 0));
+    if (count > 0) weapons[loc] = count;
+  }
+  return {
+    ...heaviest,
+    slots,
+    weapons,
+    moves: shared.moves,
+    capabilities: shared.capabilities,
+    unknown: [...new Set(all.flatMap((b) => b.unknown))],
+    suits: suits.map((s) => ({ trooper: s.trooper, totalKg: s.build.totalKg })),
+  };
+}
+
+/** One suit that carries every mount of the record. */
+export function buildSuit(record: BaRecord, catalog: Catalog): BaBuild {
   const cls = weightClassOf(record.weightClass);
   const lines: WeightLine[] = [];
   const unknown: string[] = [];
@@ -197,8 +251,13 @@ export function build(record: BaRecord, catalog: Catalog): BaBuild {
       continue;
     }
     used.push({ mount, figures });
-    add(figures.row.name.replace(/ \(Battle Armor\)$/, ""), figures.itemKg);
-    if (figures.ammoKg > 0) add(`${figures.row.name.replace(/ \(Battle Armor\)$/, "")} ammunition (${String(shotsOf(mount))} shots)`, figures.ammoKg);
+    const name = figures.row.name.replace(/ \(Battle Armor\)$/, "");
+    if (mount.squadSupport) {
+      add(`${name}, squad support share`, squadShareKg(figures.itemKg + figures.ammoKg, record.techBase));
+      continue;
+    }
+    add(name, figures.itemKg);
+    if (figures.ammoKg > 0) add(`${name} ammunition (${String(shotsOf(mount))} shots)`, figures.ammoKg);
   }
 
   const totalKg = tidy(lines.reduce((sum, line) => sum + line.kg, 0));
@@ -235,7 +294,8 @@ export function build(record: BaRecord, catalog: Catalog): BaBuild {
       use.ammo += ammo;
     }
     // A mine dispenser counts as an anti-'Mech weapon in its location: its standard weapon-mounting rules apply (TO:AUE p. 136, TM p. 170; book panel).
-    if ((figures.row.kind === "weapon" || figures.row.id.startsWith("ba-mine-dispenser")) && !isApWeapon(mount, figures.row) && use) weapons[mount.location as BaLocation] = (weapons[mount.location as BaLocation] ?? 0) + 1;
+    // A squad support mount counts as one on every suit, whatever it holds (TechManual p. 270, errata v2.2).
+    if ((mount.squadSupport || ((figures.row.kind === "weapon" || figures.row.id.startsWith("ba-mine-dispenser")) && !isApWeapon(mount, figures.row))) && use) weapons[mount.location as BaLocation] = (weapons[mount.location as BaLocation] ?? 0) + 1;
   }
   for (const [loc, adaptor] of [["la", record.manipulators.laAdaptor], ["ra", record.manipulators.raAdaptor]] as const) {
     const use = slots[loc];

@@ -415,7 +415,7 @@ function convert(text: string, catalog: Catalog, editionId: string, newId: () =>
   for (const { line, trooper } of ammo) {
     const stems = entries(AMMO, line.name).map((e) => e.stem);
     const fed = weapons.filter((m) => m.equipmentId !== null && stems.includes(stemOf(m.equipmentId)) && m.trooper === trooper);
-    const score = (m: BaMount) => (Boolean(m.pack) === line.pack ? 4 : 0) + (line.location !== "" && m.location === line.location ? 2 : 0) + (m.shots === undefined ? 1 : 0);
+    const score = (m: BaMount) => (Boolean(m.squadSupport) === line.squadSupport ? 8 : 0) + (Boolean(m.pack) === line.pack ? 4 : 0) + (line.location !== "" && m.location === line.location ? 2 : 0) + (m.shots === undefined ? 1 : 0);
     const mount = [...fed].sort((a, b) => score(b) - score(a))[0];
     if (!mount) {
       unfed.push({ ...mountOf(line, undefined, trooper), ...(line.shots === undefined ? {} : { shots: line.shots }) });
@@ -453,8 +453,6 @@ function convert(text: string, catalog: Catalog, editionId: string, newId: () =>
   }
   if (unitQuirks.length > 0 || record.mounts.some((m) => m.quirks)) notes.push("The file's design quirks are kept and written back, but the battle armor pages do not show them yet.");
 
-  if (record.mounts.some((m) => m.squadSupport)) notes.push("The suit has a squad support weapon, which one trooper carries. It is kept and written back, but it is weighed here as every suit's.");
-  if (record.mounts.some((m) => m.trooper !== undefined)) notes.push("Some items are one trooper's only. They are kept as such and written back, but each is weighed here as every suit's.");
   const unknown = [...new Set(record.mounts.filter((m) => m.equipmentId === null).map((m) => m.name))];
   if (unknown.length > 0) notes.push(`Not in our equipment table: ${unknown.join(", ")}.`);
   record.notes = { source: "Imported from a MegaMek battle armor file (.blk)." };
@@ -532,7 +530,8 @@ export function toBaBlk(record: BaRecord, catalog: Catalog): { fileName: string;
     if (m.shots === undefined) continue;
     const ammo = row ? nameFor(AMMO, row.id) : undefined;
     if (ammo === undefined) warnings.push(`We know no ammunition for ${m.name}, so its shots are not in the file.`);
-    else list.push(`${ammo}${m.pack ? ":DWP" : where}:Shots${String(m.shots)}#`);
+    // A squad support weapon's ammunition carries the mark too.
+    else list.push(`${ammo}${m.squadSupport ? ":SSWM" : ""}${m.pack ? ":DWP" : where}:Shots${String(m.shots)}#`);
     if (m.munition !== undefined) warnings.push(`The munition chosen for ${m.name} is not written to the file.`);
   }
   for (const m of record.mounts) if (m.munition !== undefined && m.shots === undefined) warnings.push(`The munition chosen for ${m.name} is not written to the file.`);

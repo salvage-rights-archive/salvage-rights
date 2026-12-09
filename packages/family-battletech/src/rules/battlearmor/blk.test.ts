@@ -193,8 +193,16 @@ describe("battle armor .blk files", () => {
     expect(read(file({ "Squad Equipment": ["CLBAMyomerBooster:Body"] })).record.mounts[0]?.spread).toBeUndefined();
   });
 
-  it("says that a squad support weapon is weighed as every suit's", () => {
-    expect(read(file({ "Squad Equipment": ["CLBAFlamer:SSWM:RA"] })).notes.join(" ")).toContain("squad support weapon");
+  it("has nothing to warn of for a squad support weapon or one trooper's item", () => {
+    expect(read(file({ "Squad Equipment": ["CLBAFlamer:SSWM:RA"], "Trooper 1 Equipment": ["IS BA ECM:Body"] })).notes).toEqual([]);
+  });
+
+  it("marks a squad support weapon's ammunition as MegaMek does", () => {
+    const lines = ["CLBASRM4:SSWM:Body", "BA-SRM4 Ammo:SSWM:Body:Shots4#"];
+    const { record } = read(file({ type: ["Clan Level 2"], "Point Equipment": lines }));
+    expect(record.mounts).toMatchObject([{ equipmentId: "ba-srm-4-clan", squadSupport: true, shots: 4 }]);
+    expect(toBaBlk(record, catalog).text).toContain(lines.join("\n"));
+    expect(roundTrip(record)).toEqual(bare(record));
   });
 
   it("writes a suit built here", () => {

@@ -3,7 +3,7 @@
 import { ARMOR_TYPES, BA_BOOSTERS, MANIPULATORS, MODULAR_ADAPTOR, MOTIVE, SQUAD, WEIGHT_CLASSES, armorTypeOf, isMotive, manipulatorOf, weightClassOf } from "../../data/battlearmor";
 import type { Cite, Dated } from "../../data/battlearmor";
 import type { RulesLevel } from "../../data/chassis";
-import type { Catalog } from "../catalog";
+import type { Catalog, EquipmentRow } from "../catalog";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { isStarLeagueTech } from "../../data/chassis";
 import { checkListed } from "../listed-units";
@@ -16,7 +16,7 @@ import { datesText } from "../time";
 import { tidy } from "../walk";
 import { baseFits, itemOffered, itemPhase, phaseOf, suitOffered } from "./availability";
 import { asEquipment, chosenMunition, choicesFor } from "../munitions";
-import { armorBaseOf, build, carriesShots, fitsApMount, fitsArmoredGlove, isApMount, isApWeapon, isMissionEquipment, isBooster, isMissileWeapon, isMechanicalBooster, isMyomerBooster, isTubeArtillery, isWing, locationName, locationsOf, myomerBonus, shotsOf, weaponLimit } from "./construct";
+import { armorBaseOf, build, carriesShots, fitsApMount, fitsArmoredGlove, hasOwnLoads, isApMount, isApWeapon, isClamps, isMissionEquipment, isBooster, isMissileWeapon, isMechanicalBooster, isMyomerBooster, isStray, isTubeArtillery, isWing, locationName, locationsOf, myomerBonus, shotsOf, suitOf, troopersOf, weaponLimit } from "./construct";
 import type { BaRecord } from "./record";
 
 export interface BaFinding {
@@ -150,7 +150,7 @@ const slotCheck: Check = (record, catalog) => {
   }
   // Anti-personnel mounts (TechManual p. 170): two in an arm or the humanoid body, four in a quad's; an arm with an anti-'Mech weapon has room for one.
   for (const loc of locationsOf(record.body)) {
-    const mounts = record.mounts.filter((m) => m.location === loc && m.trooper === undefined && isApMount(m.equipmentId === null ? undefined : catalog.byId(m.equipmentId))).length;
+    const mounts = record.mounts.filter((m) => m.location === loc && isApMount(m.equipmentId === null ? undefined : catalog.byId(m.equipmentId))).length;
     const limit = loc === "body" ? (record.body === "quad" ? 4 : 2) : (b.weapons[loc] ?? 0) > 0 ? 1 : 2;
     if (mounts > limit) out.push({ check: "slots", level: "error", message: `${locationName(loc)} has ${num(mounts)} anti-personnel weapon mounts; it may have ${num(limit)}.`, cite: TM(170) });
   }
@@ -192,14 +192,14 @@ const equipmentCheck: Check = (record, catalog) => {
   const tube = record.mounts.find((m) => isTubeArtillery(rowOf(m)) && m.location !== "body");
   if (tube) out.push({ check: "equipment", level: "error", message: "Tube artillery can only be mounted in the Body.", where: { mountId: tube.id }, cite: toAue(96) });
   if (camo.length > 0 && record.armor.type === "mimetic") out.push({ check: "equipment", level: "error", message: "A suit may mount only one camo system, and mimetic armor is one.", where: { mountId: camo[0]?.id }, cite: TM(253) });
-  const cargo = record.mounts.filter((m) => isMissionEquipment(rowOf(m)) && m.trooper === undefined);
+  const cargo = record.mounts.filter((m) => isMissionEquipment(rowOf(m)));
   if (cargo.length > 1) out.push({ check: "equipment", level: "error", message: "A suit may mount only one mission equipment item.", where: { mountId: cargo[1]?.id }, cite: TM(262) });
   // Anti-personnel weapons need a mount each; armored gloves hold one more (TechManual pp. 171, 271).
   const personal = record.mounts.flatMap((m) => {
     const row = rowOf(m);
-    return row && isApWeapon(m, row) && m.trooper === undefined && !m.squadSupport ? [{ m, row }] : [];
+    return row && isApWeapon(m, row) && !m.squadSupport ? [{ m, row }] : [];
   });
-  const apMounts = record.mounts.filter((m) => isApMount(rowOf(m)) && m.trooper === undefined).length;
+  const apMounts = record.mounts.filter((m) => isApMount(rowOf(m))).length;
   const glove = record.body === "humanoid" && [record.manipulators.la, record.manipulators.ra].includes("armored-glove") ? 1 : 0;
   if (personal.length > apMounts + glove) out.push({ check: "equipment", level: "error", message: `${num(personal.length)} anti-personnel weapons need an anti-personnel mount each (an armored glove holds one); the suit has room for ${num(apMounts + glove)}.`, where: { mountId: personal[personal.length - 1]?.m.id }, cite: TM(271) });
   const gloveOnly = personal.filter((p) => !fitsApMount(p.row));
@@ -225,6 +225,43 @@ const equipmentCheck: Check = (record, catalog) => {
     }
   }
   return out;
+};
+
+/** The items a squad support mount may not hold (TechManual p. 171 as the errata v2.2 replaces it: the camo system, extended life support, HarJel, jump
+ * booster, magnetic clamps, mission equipment, modular and turret mounts, space operations adaptation and another squad support weapon; those with a row here). */
+const barredFromSquadMount = (row: EquipmentRow): boolean => /^ba-(camo-system|extended-life-support|space-operations-adaptation)-/.test(row.id) || isBooster(row) || isClamps(row) || isMissionEquipment(row);
+
+/** Who carries what: the squad support weapon's own rules (TechManual p. 270) and items of a trooper the squad does not have. */
+const squadCheck: Check = (record, catalog) => {
+  const out: BaFinding[] = [];
+  for (const m of record.mounts.filter((x) => isStray(record, x))) {
+    out.push({ check: "squad", level: "error", message: `${m.name || "An item"} is carried by trooper ${num(m.trooper ?? 0)}, and the ${record.techBase === "clan" ? "Point" : "squad"} has ${num(troopersOf(record))}. Give it to another trooper or remove it.`, where: { mountId: m.id } });
+  }
+  const support = record.mounts.filter((m) => m.squadSupport);
+  if (support.length > 0 && record.body === "quad") out.push({ check: "squad", level: "error", message: "A quad suit may not mount a squad support weapon.", where: { mountId: support[0]?.id }, cite: TM(270) });
+  if (support.length > 1) out.push({ check: "squad", level: "error", message: `A suit may have one squad support weapon mount; this one has ${num(support.length)} items in it.`, where: { mountId: support[1]?.id }, cite: TM(270) });
+  for (const m of support) {
+    const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
+    if (row && barredFromSquadMount(row)) out.push({ check: "squad", level: "error", message: `A squad support mount may not hold the ${row.name.replace(/ \(Battle Armor\)$/, "")}.`, where: { mountId: m.id }, cite: TM(171) });
+  }
+  if (hasOwnLoads(record)) out.push({ check: "squad", level: "note", message: "Total Warfare play wants every trooper in a squad alike, except for a squad support weapon. Items one trooper carries are for games that allow them.", cite: TM(172) });
+  return out;
+};
+
+/** A check of what one suit carries, run on each suit where they differ; a finding not every suit gives names the troopers who do. */
+const perSuit = (check: Check): Check => (record, catalog) => {
+  if (!hasOwnLoads(record)) return check(record, catalog);
+  const count = troopersOf(record);
+  const found = new Map<string, { finding: BaFinding; troopers: number[] }>();
+  for (let trooper = 1; trooper <= count; trooper += 1) {
+    for (const finding of check(suitOf(record, trooper), catalog)) {
+      const key = JSON.stringify([finding.message, finding.where]);
+      const seen = found.get(key);
+      if (!seen) found.set(key, { finding, troopers: [trooper] });
+      else if (!seen.troopers.includes(trooper)) seen.troopers.push(trooper);
+    }
+  }
+  return [...found.values()].map(({ finding, troopers }) => (troopers.length === count ? finding : { ...finding, message: `${troopers.length === 1 ? "Trooper" : "Troopers"} ${troopers.join(", ")}: ${finding.message}` }));
 };
 
 /** The dates of what the suit uses, against its year: a part the books date later is advice, with its printed years. */
@@ -308,8 +345,8 @@ const officialCheck: Check = (record) => {
 };
 
 export const BA_CHECKS: { id: string; run: Check }[] = [
-  { id: "type", run: typeCheck }, { id: "year", run: yearCheck }, { id: "weight", run: weightCheck }, { id: "motive", run: motiveCheck }, { id: "manipulators", run: manipulatorCheck }, { id: "armor", run: armorCheck },
-  { id: "slots", run: slotCheck }, { id: "equipment", run: equipmentCheck }, { id: "dates", run: datesCheck }, { id: "level", run: levelCheck }, { id: "official", run: officialCheck },
+  { id: "type", run: typeCheck }, { id: "year", run: yearCheck }, { id: "weight", run: perSuit(weightCheck) }, { id: "motive", run: perSuit(motiveCheck) }, { id: "manipulators", run: manipulatorCheck }, { id: "armor", run: armorCheck },
+  { id: "slots", run: perSuit(slotCheck) }, { id: "squad", run: squadCheck }, { id: "equipment", run: perSuit(equipmentCheck) }, { id: "dates", run: datesCheck }, { id: "level", run: levelCheck }, { id: "official", run: officialCheck },
 ];
 
 /** Every finding for the suit. Never throws: a check that fails on a record it does not understand gives a note. */
