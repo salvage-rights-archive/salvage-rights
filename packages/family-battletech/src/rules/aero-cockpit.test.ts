@@ -1,4 +1,4 @@
-// The Small Aerospace Cockpit (Tactical Operations: AUE pp. 112-113, 198, 219; dates IO:AE p. 33). The units are made up.
+// The Small Aerospace Cockpit (Tactical Operations: AUE pp. 112-113, 198, 219; dates IO:AE p. 33, which gives the Clans one from 3080). The units are made up.
 import { beforeAll, describe, expect, it } from "vitest";
 import { controlTons, fighterPartsNotOffered, fighterTally, newAeroRecord, withDefaults } from "./aero";
 import type { AeroRecord } from "./aero";
@@ -53,10 +53,12 @@ describe("the small aerospace cockpit", () => {
     expect(cut.notes.join(" ")).toMatch(/small cockpit/i);
   });
 
-  it("is Inner Sphere, from 3065 as a prototype and 3070 in production, Advanced", () => {
+  it("is, for the Inner Sphere, from 3065 as a prototype and 3070 in production, Advanced", () => {
     expect(messages(small())).toEqual([]);
     expect(messages(small({ year: 3050 })).map((f) => f.check)).toContain("dates");
-    expect(messages(small({ techBase: "clan" })).length).toBeGreaterThan(0);
+    // A Clan unit has it from 3080, with no prototype years before.
+    expect(messages(small({ techBase: "clan", year: 3080 }))).toEqual([]);
+    expect(messages(small({ techBase: "clan", year: 3075 })).map((f) => f.check)).toContain("dates");
     const level = (year: number) => aeroLevelItems(small({ year }), catalog).find((i) => i.name === "Small cockpit")?.level;
     expect(level(3075)).toBe("advanced");
     expect(level(3067)).toBe("experimental");
@@ -67,7 +69,8 @@ describe("the small aerospace cockpit", () => {
     expect(fighterCockpitOffered(fighter({ rulesLevel: "advanced" }))).toBe(true);
     expect(fighterCockpitOffered(fighter({ rulesLevel: "standard" }))).toBe(false);
     expect(fighterCockpitOffered(fighter({ rulesLevel: "advanced", year: 3050 }))).toBe(false);
-    expect(fighterCockpitOffered(fighter({ rulesLevel: "advanced", techBase: "clan" }))).toBe(false);
+    expect(fighterCockpitOffered(fighter({ rulesLevel: "advanced", techBase: "clan", year: 3075 }))).toBe(false);
+    expect(fighterCockpitOffered(fighter({ rulesLevel: "advanced", techBase: "clan", year: 3080 }))).toBe(true);
     expect(fighterCockpitOffered(fighter({ rulesLevel: "advanced", editionId: "aerotech2r" }))).toBe(false);
     expect(fighterCockpitOffered(small({ rulesLevel: "standard", year: 3050 }))).toBe(true);
   });

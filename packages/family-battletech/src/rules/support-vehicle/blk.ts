@@ -14,7 +14,7 @@ import { noSuchWeaponNote, quirkWarnings, unitQuirkOf, unitQuirkWords, weaponQui
 import type { WeaponQuirkLine } from "../megamek/quirks";
 import { defaultMunitionId } from "../munitions";
 import { own, tidy } from "../walk";
-import { armorLocations, canHaveTurret, ceilLot, energyHeat, fuelPointKg, fuelPoints, needsFuel, onLargeSheet } from "./sv";
+import { armorLocations, canHaveTurret, ceilLot, energyHeat, flatCarWord, fuelPointKg, fuelPoints, hasMaglevCoupler, isFlatCar, needsFuel, onLargeSheet } from "./sv";
 import type { SupportVehicleRecord, SvMount } from "./sv";
 
 export type SvImport = { ok: true; record: SupportVehicleRecord; notes: string[] } | { ok: false; message: string };
@@ -135,7 +135,8 @@ function convert(text: string, catalog: Catalog, editionId: string, now: string,
   const engineCode = number("engine_type") ?? 0;
   const engineType = Object.entries(ENGINE_NUMBERS).find(([, code]) => code === engineCode)?.[0] ?? `engine code ${String(engineCode)}`;
   const fuelType = one("fueltype") ?? "";
-  if (motion === "maglev" && engineType !== "maglev") notes.push("The file says the unit runs on MagLev rails, but its engine is not a MagLev engine; it is read as a rail unit with that engine.");
+  if (motion === "maglev" && engineType === "none") notes.push("The file has a MagLev trailer with no engine. If it is a flat car, mark it as one.");
+  else if (motion === "maglev" && engineType !== "maglev") notes.push("The file says the unit runs on MagLev rails, but its engine is not a MagLev engine; it is read as a rail unit with that engine.");
 
   const armorCode = number("armor_type") ?? 0;
   const bar = number("barrating") ?? (armorCode > BAR_CODE_BASE ? armorCode - BAR_CODE_BASE : 0);
@@ -262,6 +263,7 @@ function convert(text: string, catalog: Catalog, editionId: string, now: string,
     },
     fuelTons: air ? 0 : (number("fuel") ?? 0),
     turret,
+    ...(motion === "maglev" && engineType === "none" ? { maglevCoupler: true } : {}),
     armor: { bar, rating: letter("armor_tech_rating", structureRating), points, ...(fileArmor === undefined ? {} : { fileType: fileArmor }) },
     ...(mixed && unitTech === "clan" ? { mixedChassis: "clan" as const } : {}),
     fireControl,
@@ -432,7 +434,7 @@ export function toSvBlk(record: SupportVehicleRecord, catalog: Catalog): { fileN
   const motion =
     record.motive === "naval" && mods.includes("submersible") ? "Submarine"
     : record.motive === "naval" && mods.includes("hydrofoil") ? "Hydrofoil"
-    : record.motive === "rail" && record.engine.type === "maglev" ? "MagLev"
+    : (record.motive === "rail" && record.engine.type === "maglev") || hasMaglevCoupler(record) ? "MagLev"
     : (own(MOTION_WORDS, record.motive) ?? record.motive);
   put("motion_type", motion);
   if (record.motive === "airship") warnings.push("We have no airship file of MegaMek's to compare with, so check that MegaMek opens this one.");
@@ -573,6 +575,7 @@ export function toSvBlk(record: SupportVehicleRecord, catalog: Catalog): { fileN
   if (weaponQuirks.length > 0) put("weaponQuirks", ...weaponQuirks.map(weaponQuirkWords));
 
   const text = `${blocks.join("\n\n")}\n`;
+  if (isFlatCar(record)) warnings.push(`A MegaMek file has no way to say a unit is a ${flatCarWord(record)}, so it is written as an ordinary ${record.motive === "rail" ? "rail " : ""}trailer.`);
   if (record.extraCrew > 0) warnings.push("The file holds no extra crew, so they are not in it.");
   const heat = energyHeat(record, catalog);
   if (!air && record.heatSinks.count !== heat) warnings.push(`The file holds no count of heat sinks: MegaMek gives the unit the ${String(heat)} its energy weapons need.`);

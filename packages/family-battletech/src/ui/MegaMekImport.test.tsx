@@ -158,6 +158,27 @@ describe("Importing a MegaMekLab .blk file on the Classic home", () => {
     expect(entry?.record).toMatchObject({ editionId: "total-warfare" });
   });
 
+  it("offers the listed platoon type a file matches, and adds it beside the import when asked", async () => {
+    await underEdition("master-rules-revised");
+    await choose(toInfantryBlk({ ...newInfantryRecord({ name: "Test Rifles", model: "I-1", year: 3050 }), primary: "inf-auto-rifle-is" }, catalog).text);
+    expect(await screen.findByRole("heading", { name: "Master Rules, Revised lists this: Foot platoon, rifles" })).toBeTruthy();
+    expect(screen.getByText("Weapon: Auto-Rifle, as the book's rifle platoon.")).toBeTruthy();
+    const storage = await openInfantryStorage();
+    expect(await storage.list()).toHaveLength(1);
+    await userEvent.setup().click(screen.getByRole("button", { name: "Add it under Master Rules, Revised" }));
+    expect(await screen.findByText("Listed unit notes")).toBeTruthy();
+    const records = (await storage.list()).map((entry) => entry.record);
+    expect(records).toHaveLength(2);
+    expect(records.find((r) => r?.editionId === "master-rules-revised")).toMatchObject({ listed: { entry: "foot-rifle" } });
+    expect(records.find((r) => r?.editionId === "total-warfare")).toBeTruthy();
+  });
+
+  it("offers a listed suit the same way", async () => {
+    await underEdition("master-rules-revised");
+    await choose(toBaBlk(newBaRecord({ chassis: "Elemental Battle Armor", model: "T", techBase: "clan", weightClass: "medium", year: 3060 }, "total-warfare"), catalog).text);
+    expect(await screen.findByRole("heading", { name: "Master Rules, Revised lists this: Elemental" })).toBeTruthy();
+  });
+
   it("names every kind of file in the field's help, and what is not built", async () => {
     renderClassic();
     const field = await screen.findByLabelText("Import a MegaMekLab or Mordel file");

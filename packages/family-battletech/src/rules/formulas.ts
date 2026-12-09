@@ -155,7 +155,7 @@ export const FORMULAS: Record<string, Formula> = {
   // The smart robotic control system (IO:AE pp. 134-135): nothing on a unit under 10 tons; else a share of its tonnage by unit type (5 percent for 'Mechs,
   // vehicles, fighters and small craft), up to the half ton.
   // The other control systems read the same tables (data/control-systems.ts), by the unit type where the record has one.
-  ...Object.fromEntries(Object.keys(CONTROL_SYSTEM_WEIGHTS).map((name): [string, Formula] => [name, (_row, record) => controlSystemTons(name, record.tons, (record as { unitType?: string }).unitType) ?? 0])),
+  ...Object.fromEntries(Object.keys(CONTROL_SYSTEM_WEIGHTS).map((name): [string, Formula] => [name, (_row, record, _catalog, mount) => controlSystemTons(name, record.tons, (record as { unitType?: string }).unitType, mount?.amount) ?? 0])),
   // AES slots (TO:AUE p. 90): one per weight class of the 'Mech.
   "aes-slots": (_row, record) => weightClass(record.tons),
 };
