@@ -525,7 +525,7 @@ export default function HomePage() {
   // A book that lists platoons and no suit has no such pages (The BattleTech Manual, 1987), so nothing is said of them.
   const suitTables = listed?.suits;
   const suitsAt = suitTables === undefined ? "" : suitTables.tablesPage === suitTables.lastPage ? `p. ${String(suitTables.tablesPage)}` : `pp. ${String(suitTables.tablesPage)}-${String(suitTables.lastPage)}`;
-  const baOptions = baClasses.length === 0 && baSuits.length === 0 ? [] : listed ? [{ id: "battlearmor", label: "Battle armor", note: `Battle armor: one of the book's named suits, opened in the battle armor editor. ${ruleset.rules?.name ?? "The book"}, ${suitsAt}.` }] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
+  const baOptions = baClasses.length === 0 && baSuits.length === 0 ? [] : listed ? [{ id: "battlearmor", label: "Battle armor", note: `Battle armor: one of the book's named suits, opened in the battle armor editor. ${ruleset.rules?.name ?? "The book"}${suitsAt === "" ? "" : `, ${suitsAt}`}.` }] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
   const baPicked = baOptions.find((option) => option.id === baPick);
   const baClassId = baClasses.find((row) => row.id === baClass)?.id ?? baClasses[0]?.id ?? WEIGHT_CLASSES[1]?.id ?? "light";
 

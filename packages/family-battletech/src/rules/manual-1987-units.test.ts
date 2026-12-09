@@ -2,6 +2,7 @@
 // the men left (p. 93), the anti-'Mech table (p. 47) and the prices of p. 86. Plan `manual-1987-plan.md`, task 4.
 import { describe, expect, it } from "vitest";
 import { LEGACY_EDITIONS, offeredEditions } from "../data/editions";
+import { unitListing } from "../data/master-rules-units";
 import { rulesetOf } from "../data/rulesets";
 import { costRulesOf } from "./cost";
 import { listedInfantryCost, newListedInfantry } from "./listed-units";
@@ -70,5 +71,13 @@ describe("the Manual's infantry (p. 36)", () => {
     expect(edition?.unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true], ["vehicle", true], ["infantry", true]]);
     expect(edition?.unitTypes.some((row) => row.id === "battlearmor")).toBe(false);
     expect(offeredEditions().map((row) => row.id)).toContain(EDITION);
+  });
+
+  it("puts no suit in its parts list, where a book with battle armor gives each one", () => {
+    // The parts list is built from `units`: with no suit block it holds the fifteen platoons alone, and no `suit:` key.
+    const keys = unitListing(units()!).map(([key]) => key);
+    expect(keys).toHaveLength(15);
+    expect(keys.filter((key) => key.startsWith("suit:"))).toEqual([]);
+    expect(keys.every((key) => key.startsWith("platoon:"))).toBe(true);
   });
 });
