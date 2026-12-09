@@ -85,7 +85,7 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
     for (const mount of record.mounts) {
       if (mount.rear !== true || (mount.location !== "LA" && mount.location !== "RA")) continue;
       const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
-      add(row?.name ?? mount.name, `An arm may not fire to the rear in ${name}.`);
+      add("Rear mount", `${row?.name ?? mount.name} may not fire to the rear in ${name}.`);
     }
   }
   // A book that prints no Battle Value of any kind does not carry one: a Combat Value line on its sheet with no method (the Rules of Warfare), or

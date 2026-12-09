@@ -76,10 +76,10 @@ describe("a 'Mech copied out of the Compendium", () => {
     const source = biped(EDITION);
     source.mounts = [{ ...mount("rear", "medium-laser-is", "LA", 0), rear: true as const }];
     const out = copyToEdition(source, THIRD, catalog);
-    expect(out.lacks.map((lack) => lack.what)).toContain("Medium Laser");
-    expect(out.lacks.find((lack) => lack.what === "Medium Laser")?.why).toContain("rear");
+    expect(out.lacks.map((lack) => lack.what)).toContain("Rear mount");
+    expect(out.lacks.find((lack) => lack.what === "Rear mount")?.why).toMatch(/^Medium Laser may not fire to the rear in .+\.$/);
     // The Compendium's own record is fine, so only the target's bar is named.
-    expect(copyToEdition(source, EDITION, catalog).lacks.map((lack) => lack.what)).not.toContain("Medium Laser");
+    expect(copyToEdition(source, EDITION, catalog).lacks.map((lack) => lack.what)).not.toContain("Rear mount");
   });
 
   it("drops a typed Combat Value the book does not print, and prices the record itself by its own tables", () => {

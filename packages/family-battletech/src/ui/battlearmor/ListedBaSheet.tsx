@@ -30,7 +30,7 @@ export function listedBaFacts(record: BaRecord, catalog: Catalog): string[] {
   const pages = listedPages(rulesetOf(record.editionId));
   const cost = unitCost(record, catalog);
   const bv = battleValue(record, catalog);
-  const lines = suitWeaponLines(suit, option, catalog, record.editionId, record.troopers);
+  const lines = suitWeaponLines(suit, option, catalog, record.editionId, record.troopers, record.techBase);
   const ruleset = rulesetOf(record.editionId);
   const three = listedUnits(ruleset)?.levelThree;
   const held = three === undefined ? [] : three.options.filter((o) => record.listed?.options?.includes(o.id) === true && o.for.includes("suit"));
@@ -83,7 +83,7 @@ export default function ListedBaSheet({ record, catalog }: { record: BaRecord; c
     );
   }
   const { suit, option } = found;
-  const lines = suitWeaponLines(suit, option, catalog, record.editionId, record.troopers);
+  const lines = suitWeaponLines(suit, option, catalog, record.editionId, record.troopers, record.techBase);
   const troopers = Math.max(1, Math.min(5, record.troopers));
   const boxes = suit.armor + 1;
   const left = 40;

@@ -177,7 +177,8 @@ describe("the ammunition (p. 129)", () => {
   });
 
   it("leaves the vehicle flamer's rounds unpriced: the tables print 20 shots and the price list has no row for them", () => {
-    expect(costRules().unpriced).toEqual(["ammo-vehicle-flamer-is", "ammo-vehicle-flamer-clan"]);
+    // The Clan Arrow IV's FASCAM round is the third: p. 117 prints it and the list prices no FASCAM round.
+    expect(costRules().unpriced).toEqual(["ammo-vehicle-flamer-is", "ammo-vehicle-flamer-clan", "ammo-thunder-fascam-artillery-clan"]);
     for (const id of ["ammo-vehicle-flamer-is", "ammo-vehicle-flamer-clan"]) {
       expect([id, rowOffered({ id }, EDITION), ammoPriceOf(row(id), EDITION)], id).toEqual([id, true, undefined]);
     }
