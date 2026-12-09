@@ -116,7 +116,7 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
   const up = facts.level === undefined && !facts.frankenmech ? 26 : 0;
   // The book's sheet prints a Pod Space line above its AMMO fields (The BattleTech Compendium, p. 140).
   const lines = [...(facts.podSpace === undefined ? [] : [`Pod Space: ${facts.podSpace}`]), ...(facts.ammo === undefined ? [] : wrap(`Ammo: ${facts.ammo}`, 22, 590))];
-  const ammoTop = y + rect.h - 84 - lines.length * 26;
+  const linesTop = y + rect.h - 84 - lines.length * 26;
   return (
     <Frame rect={rect} title="'MECH DATA">
       {/* The type keeps its line's room shorter where the engine maker takes the far end of it (Fourth Edition r.p41): the longest maker and rating,
@@ -156,9 +156,9 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
       <text x={x + rect.w - 24} y={y + 322 - up} fontSize={MIN_SIZE} textAnchor="end" fill={INK}>
         (hexes)
       </text>
-      <Inventory x={x} top={y + 372 - up} bottom={ammoTop - 22} lines={facts.inventory} />
+      <Inventory x={x} top={y + 372 - up} bottom={linesTop - 22} lines={facts.inventory} />
       {lines.map((line, index) => (
-        <text key={index} x={x + 24} y={ammoTop + index * 26} fontSize={22} fill={INK}>
+        <text key={index} x={x + 24} y={linesTop + index * 26} fontSize={22} fill={INK}>
           {line}
         </text>
       ))}
