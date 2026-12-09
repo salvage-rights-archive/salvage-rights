@@ -9,7 +9,7 @@ import { mountableOn } from "../catalog";
 import { DEFAULT_LEVEL, levelAtLeast } from "../levels";
 import { phaseIn, windowOf } from "../time";
 import { subjectOf } from "../vehicle/availability";
-import { isSmall, largeOnly, sizeOf, svSlotsOf } from "./sv";
+import { isFlatCar, isSmall, largeOnly, sizeOf, svSlotsOf } from "./sv";
 import type { SupportVehicleRecord } from "./sv";
 
 const level = (record: Pick<SupportVehicleRecord, "rulesLevel">) => record.rulesLevel ?? DEFAULT_LEVEL;
@@ -53,9 +53,11 @@ export function modFits(mod: SvMod, record: Pick<SupportVehicleRecord, "motive" 
   if (mod.motives !== undefined && !(mod.motives as string[]).includes(record.motive)) return false;
   return !(mod.small === true && !isSmall(record));
 }
+/** What a flat car may not have (TO:AUE p. 63). */
+const NOT_ON_FLAT_CAR = ["armored", "environmental-sealing"];
 /** The modifications the record may have: those that fit its motive type and size and do not clash with one it holds, and the ones it holds. */
 export function modChoices(record: SupportVehicleRecord): SvMod[] {
-  return SV_MODS.filter((m) => record.structure.mods.includes(m.id) || (modFits(m, record) && !record.structure.mods.some((held) => m.excludes?.includes(held as never) === true || SV_MODS.find((x) => x.id === held)?.excludes?.includes(m.id) === true)));
+  return SV_MODS.filter((m) => record.structure.mods.includes(m.id) || (modFits(m, record) && !(isFlatCar(record) && NOT_ON_FLAT_CAR.includes(m.id)) && !record.structure.mods.some((held) => m.excludes?.includes(held as never) === true || SV_MODS.find((x) => x.id === held)?.excludes?.includes(m.id) === true)));
 }
 
 /** The BAR levels the record's rules level, tech base and year offer, and its own (IO:AE printed p. 29: BAR 7 to 10 appear 2300 to 2470). */

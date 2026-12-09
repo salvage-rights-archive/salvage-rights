@@ -47,6 +47,7 @@ export const RAIL_PAGES = {
   engine: { book: AUE, page: 62 },
   fuel: { book: AUE, page: 64 },
   crew: { book: AUE, page: 66 },
+  flatCar: { book: AUE, page: 63 },
   armorRules: { book: AUE, page: 68 },
   armor: { book: AUE, page: 69 },
   cost: { book: AUE, page: 229 },
