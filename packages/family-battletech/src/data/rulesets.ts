@@ -494,4 +494,5 @@ function withFourthEditionWeights(ruleset: Ruleset, walked: ReadonlyMap<string, 
 CLASSIC.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, DEFAULT_EDITION, printedOf);
 MASTER_RULES_REVISED.apocrypha = withFourthEditionWeights(MASTER_RULES_REVISED, apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-revised", printedOf));
 MASTER_RULES_1998.apocrypha = withFourthEditionWeights(MASTER_RULES_1998, apocryphalWalk(APOCRYPHAL_STEPS, "master-rules-1998", printedOf));
-FOURTH_EDITION.apocrypha = apocryphalWalk(APOCRYPHAL_STEPS, "fourth-edition", printedOf);
+// Every other older edition takes its walk as it is, so one declared later (its diff in EDITION_RULESETS) has it with no line of its own here.
+for (const [editionId, ruleset] of Object.entries(EDITION_RULESETS)) ruleset.apocrypha ??= apocryphalWalk(APOCRYPHAL_STEPS, editionId, printedOf);
