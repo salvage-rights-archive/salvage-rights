@@ -12,7 +12,7 @@ import { asksLevels, rulesetOf } from "../../data/rulesets";
 import { turretFiguresOf } from "../../rules/vehicle/omni";
 import {
   amplifierTons, armorLimit, armorTonsOf, armorTypeAt, patchworkActive, armorLocations, armorPointsFor, armorTonsFor, assignedArmor, baseRating, crewOf, playMovement, energyHeat, engineRating, engineSlots, engineWeight, freeHeatSinks, isFusion, itemFacts, motiveRowOf, mountLocations, slotTally, structurePoints, structureTons, suspensionFactor,
-  vehicleLocationName,
+  vehicleLocationName, vehicleRulesOf,
 } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { armorChoices, engineChoices, motiveChoices } from "../../rules/vehicle/availability";
@@ -334,6 +334,8 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
   const places = mountLocations(record);
   const strays = strayLocations(record, places);
   const slots = slotTally(record, catalog);
+  // A book that sets no item limit (The BattleTech Compendium, audit s. 4.2): the count is our editor's layout, not the book's rule, so it is not read out.
+  const noItemLimit = vehicleRulesOf(record)?.itemLimit === false;
   const choose = (row: EquipmentRow) => {
     const target = picking;
     setPicking(undefined);
@@ -350,7 +352,7 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
   return (
     <section className="bt-panel bt-editor__wide" aria-labelledby="vehicle-equipment">
       <h2 id="vehicle-equipment">Weapons and equipment</h2>
-      <p className="bt-hint">{`${String(slots.used)} of ${String(slots.available)} item slots used. Every item takes one slot unless the table says otherwise${vehicleBookOf(record.editionId) === undefined ? "; ammunition goes in a bin of any weight." : ". All the ammunition for one kind of weapon counts as one item, however many bins or tons. Ammunition is sold by the ton, machine gun ammunition by the half ton."}`}</p>
+      <p className="bt-hint">{noItemLimit ? "This book sets no limit on the number of items a vehicle carries, so our editor gives each item one slot. All the ammunition for one kind of weapon counts as one item, however many bins or tons. Ammunition is sold by the ton, machine gun ammunition by the half ton." : `${String(slots.used)} of ${String(slots.available)} item slots used. Every item takes one slot unless the table says otherwise${vehicleBookOf(record.editionId) === undefined ? "; ammunition goes in a bin of any weight." : ". All the ammunition for one kind of weapon counts as one item, however many bins or tons. Ammunition is sold by the ton, machine gun ammunition by the half ton."}`}</p>
       {record.mounts.length === 0 ? <p>No equipment yet.</p> : (
         <ul className="bt-list bt-mounts" aria-label="Weapons and equipment">
           {record.mounts.map((m) => {

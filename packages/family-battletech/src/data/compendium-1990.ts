@@ -89,6 +89,24 @@ const CHECK_PAGES = {
   "omni-pod-space": 122,
 } as const;
 
+/** The book's page for each vehicle finding (audit s. 4.2, pp. 123-125): the Vehicle Table is p. 124 and the ten steps run pp. 123-125. The audit
+ * prints no separate page for each step, so each finding cites the step's page within that range; the Fusion Engines Table is p. 114 and the
+ * ammunition rule the book carries to vehicles is the 'Mech's, p. 112. */
+const VEHICLE_PAGES = {
+  type: 124,
+  "type-vtol-turret": 124,
+  weight: 123,
+  equipment: 124,
+  "equipment-ammo": 112,
+  engine: 123,
+  "engine-table": 114,
+  armor: 124,
+  heat: 124,
+  turret: 124,
+  "minimum-ammo": 112,
+  artemis: 118,
+} as const;
+
 export const COMPENDIUM_1990: EditionDiff = {
   edition: "compendium-1990",
   base: "third-edition",
@@ -105,12 +123,23 @@ export const COMPENDIUM_1990: EditionDiff = {
       constructionPage: 111,
       "typePages.mech": 111,
       "typePages.omnimech": 122,
+      "typePages.vehicle": 123,
       // The OmniMech chapter (pp. 122-123), and the technology-base step that ties it to Clan technology (p. 111).
       "omni.page": 122,
       "omni.techBasePage": 111,
       "artemis.page": 118,
       "unlistedWhy.targeting-computer.page": 121,
       "unlistedWhy.a-pods.page": 117,
+      // The vehicle rules (pp. 123-125): its ammunition and heat sink rules, the items a vehicle may not carry, and each check's own page.
+      "vehicle.ammoLot.page": 112,
+      "vehicle.heatSinkField.page": 123,
+      "vehicle.mechOnly.0.page": 112,
+      "vehicle.mechOnly.1.page": 117,
+      "vehicle.mechOnly.2.page": 119,
+      "vehicle.mechOnly.3.page": 31,
+      "vehicle.mechOnly.4.page": 120,
+      "vehicle.mechOnly.5.page": 122,
+      ...Object.fromEntries(Object.entries(VEHICLE_PAGES).map(([key, page]) => [`vehicle.checkPages.${key}`, page])),
       "tonnage.page": 111,
       "underweight.page": 111,
       "minimumAmmo.page": 112,
@@ -145,10 +174,10 @@ export const COMPENDIUM_1990: EditionDiff = {
     only: [],
     plus: [...(PARTS_IN_EDITION["compendium-1990"] ?? [])],
   },
-  // The book builds the BattleMech and the Clan OmniMech (pp. 111, 122-123); vehicles, infantry and battle armor, and the LAM join them with
-  // their own tasks (plan tasks 3-5).
+  // The book builds the BattleMech, the Clan OmniMech and the seven vehicles (pp. 111, 122-125); infantry, battle armor and the LAM join them with
+  // their own tasks (plan tasks 4-5).
   unitTypes: { only: ["mech"] },
-  newUnitTypes: [{ id: "omnimech", name: "OmniMech" }],
+  newUnitTypes: [{ id: "omnimech", name: "OmniMech" }, { id: "vehicle", name: "Vehicle" }],
   // Two technology bases and no third: Inner Sphere and Clan (pp. 111, 123, 125, 126).
   techBases: ["inner-sphere", "clan"],
   // The book prints no level word at all, so the ladder's first rung is the app's own name rather than a borrowed level.
@@ -160,8 +189,8 @@ export const COMPENDIUM_1990: EditionDiff = {
     // tonnage is a note (p. 111).
     tonnage: { min: 10, max: 100, step: 5, page: 111 },
     underweight: { level: "note", page: 111 },
-    // The OmniMech body and pods (pp. 122-123), and the Clan-only choice at the technology-base step (p. 111).
-    typePages: { omnimech: 122 },
+    // The OmniMech body and pods (pp. 122-123), and the Clan-only choice at the technology-base step (p. 111); the vehicle steps start p. 123.
+    typePages: { omnimech: 122, vehicle: 123 },
     omni: { page: 122, alternateRequired: false, techBases: ["clan"], techBasePage: 111 },
     // Artemis IV is all or none for each class of launcher; the book's own page prints no head-serves-center-torso exception (p. 118).
     artemis: { perClass: true, headServesCenterTorso: false, page: 118 },
@@ -174,6 +203,37 @@ export const COMPENDIUM_1990: EditionDiff = {
     unlistedWhy: {
       "targeting-computer": { why: "Clan technology only", page: 121 },
       "a-pods": { why: "Clan technology only", page: 117 },
+    },
+    // The Vehicle Table and its ten steps (pp. 123-125), whose figures equal the yardstick's: seven motive types (no WiGE), ICE and fusion with the
+    // standard and both XL engines and no Light one, standard and ferro-fibrous armor, the vehicle flamer counted ballistic, a turret a tenth of its
+    // weapons, ammunition by the ton (p. 112), and no item limit and no total armor cap (audit s. 4.2). The book has no OmniVehicle rules.
+    vehicle: {
+      motives: ["tracked", "wheeled", "hover", "hydrofoil", "naval", "submarine", "vtol"],
+      engines: ["ice", "standard", "xl", "xl-clan"],
+      armor: ["standard", "ferro-fibrous", "ferro-fibrous-clan"],
+      engineShare: { xl: 0.5, "xl-clan": 0.5 },
+      // Power amplifiers round up to a whole ton, one for each 10 tons of energy weapons (p. 124).
+      amplifierStep: 1,
+      armorCap: false,
+      itemLimit: false,
+      ballistic: ["vehicle-flamer"],
+      turretCounts: "weapons",
+      ammoItems: "per-class",
+      ammoLot: { tons: 1, machineGunTons: 0.5, page: 112 },
+      // The items the book gives a BattleMech alone: jump jets (p. 112), A-pods (p. 117), double sinks (p. 119), the hatchet (p. 31), MASC (p. 120)
+      // and triple-strength myomer (p. 122). It prints no sword.
+      mechOnly: [
+        { what: "jump jets", stems: ["jump-jet"], page: 112 },
+        { what: "A-pods", stems: ["a-pods"], page: 117 },
+        { what: "double heat sinks", stems: ["double-heat-sink"], page: 119 },
+        { what: "the hatchet", stems: ["hatchet"], page: 31 },
+        { what: "MASC", stems: ["masc"], page: 120 },
+        { what: "triple-strength myomer", stems: ["tsm"], page: 122 },
+      ],
+      heatSinkField: { stems: ["heat-sink"], page: 123 },
+      checkPages: VEHICLE_PAGES,
+      // The book dates nothing and names no rules level for a vehicle, and has no OmniVehicle rules.
+      checksOff: ["time", "omni"],
     },
     // The checks the book has no rules for: no level, no era, no stealth or patchwork, no superheavy or primitive 'Mech, no quadvee or
     // FrankenMech, no AES, UMU or shields, no automatic Clan CASE (its CASE is an item, pp. 118-119), no pairing, and the LAM until task 5.

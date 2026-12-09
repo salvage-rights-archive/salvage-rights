@@ -122,8 +122,9 @@ describe("The BattleTech Compendium (1990)", () => {
     expect(offeredEditions().map((row) => row.id)).toContain(EDITION);
     expect(edition().ownUnitTypes).toBe(true);
     expect(edition().noBattleValue).toBe(true);
-    // The book builds the BattleMech and the Clan OmniMech now; the other families join with their own tasks (plan tasks 3-5).
-    expect(edition().unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true], ["omnimech", true]]);
+    // The book builds the BattleMech, the Clan OmniMech and the seven vehicles now; infantry, battle armor and the LAM join with their own tasks
+    // (plan tasks 4-5).
+    expect(edition().unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true], ["omnimech", true], ["vehicle", true]]);
   });
 
   it("dates its book, and the Third Edition is the newer of the two", () => {

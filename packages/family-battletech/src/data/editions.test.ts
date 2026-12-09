@@ -84,8 +84,9 @@ describe("the Master Rules, Revised edition", () => {
       ["rules-of-warfare", ["mech", "omnimech", "vehicle", "infantry", "battlearmor", "fighter"]],
       // The Third Edition builds the BattleMech alone (plan third-edition).
       ["third-edition", ["mech"]],
-      // The BattleTech Compendium builds the BattleMech and the Clan OmniMech so far; its other families join with their own tasks (plan compendium-1990).
-      ["compendium-1990", ["mech", "omnimech"]],
+      // The BattleTech Compendium builds the BattleMech, the Clan OmniMech and the seven vehicles so far; the infantry and battle armor join with
+      // their own tasks (plan compendium-1990).
+      ["compendium-1990", ["mech", "omnimech", "vehicle"]],
     ]);
     // The picker runs newest first down to oldest by its books' dates, the newest errata of a book counting as its date.
     const dates = offeredEditions().map((e) => latestDate(e.books[0]?.title ?? "") ?? "");
