@@ -197,6 +197,15 @@ describe("battle armor .blk files", () => {
     expect(read(file({ "Squad Equipment": ["CLBAFlamer:SSWM:RA"], "Trooper 1 Equipment": ["IS BA ECM:Body"] })).notes).toEqual([]);
   });
 
+  it("writes one trooper's item back to that trooper's list only, where the others have none", () => {
+    const { record } = read(file({ "Squad Equipment": ["CLBAFlamer:SSWM:RA"], "Trooper 1 Equipment": ["IS BA ECM:Body"] }));
+    const { text } = toBaBlk(record, catalog);
+    expect(text).toContain("<Squad Equipment>\nCLBAFlamer:SSWM:RA\n</Squad Equipment>");
+    expect(text).toContain("<Trooper 1 Equipment>\nIS BA ECM:Body\n</Trooper 1 Equipment>");
+    expect(text).toContain("<Trooper 2 Equipment>\n</Trooper 2 Equipment>");
+    expect(roundTrip(record)).toEqual(bare(record));
+  });
+
   it("marks a squad support weapon's ammunition as MegaMek does", () => {
     const lines = ["CLBASRM4:SSWM:Body", "BA-SRM4 Ammo:SSWM:Body:Shots4#"];
     const { record } = read(file({ type: ["Clan Level 2"], "Point Equipment": lines }));
