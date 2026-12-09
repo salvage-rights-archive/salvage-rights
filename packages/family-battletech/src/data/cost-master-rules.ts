@@ -16,6 +16,9 @@ export type AmmoPrice = { perTon: number } | { times: number };
 export interface EditionCost {
   /** The page of each unit type's Costs Table. The 'Mech's holds the structural lines, the jump jets, the OmniMech conversion cost and the final multiplier. */
   tables: { mech: number; vehicle: number; protomech?: number; infantry: number };
+  /** How the book's chart prices jump jets, where it prints it another way: `product-squared` is 200 x (tonnage x number of jets)², The BattleTech
+   * Manual's p. 84 read on the page image (the later books square the count alone: 200 x jets² x tonnage). Absent: that later form. */
+  jumpJets?: "product-squared";
   /** The page of the Weapon and Equipment Prices table: every price below, and every price the lookup falls through to. */
   pricePage: number;
   /** Equipment prices by catalog id, or by id without its tech base ending (`-is`, `-clan`). Only what differs from, or is absent in, the current prices (data/cost.ts). */
@@ -160,6 +163,52 @@ export const RULES_OF_WARFARE_COST: EditionCost = {
   unpriced: ["ammo-vehicle-flamer-is", "ammo-vehicle-flamer-clan", "ammo-thunder-fascam-artillery-clan", "cargo-standard-is", "cargo-standard-clan"],
   prices: {},
   ammo: {},
+};
+
+/**
+ * The BattleTech Compendium (FASA 1640, Corrected Second Printing 1990): its cost tables are its own (printed pp. 128-131) and every formula and
+ * every price equals the 1998 book's where the item exists (audit s. 6), so this object carries its own pages, the ammunition its list prices and the
+ * fixed unit prices, and stores no other row. Read on the page images: the BattleMech table p. 128 (cockpit, life support, sensors, musculature and TSM,
+ * structure and endo steel, the actuators, the engine formula, gyro, jump jets, heat sinks, armor, the LAM's conversion at .75 and the OmniMech's at
+ * .25, the final multiplier), the vehicle table and its multipliers and the infantry table p. 130, the installation table p. 130 and the fighter table
+ * p. 131 (neither of which this tool builds), and the Weapon and Equipment Prices p. 129. It borrows nothing: no second book prices its units.
+ */
+export const COMPENDIUM_1990_COST: EditionCost = {
+  tables: { mech: 128, vehicle: 130, infantry: 130 },
+  pricePage: 129,
+  // Every price the list prints equals the 1998 book's, so no row is stored and each lookup takes the current figure with this book's page. The one
+  // probe line prices both technology bases' probe, as it does in the 1998 book (our reading: the list prints one "Beagle Active Probe" line, 200,000,
+  // and the Clan table's Active Probe is that item).
+  prices: {},
+  ammo: {
+    // The Ammo Cost column of p. 129, a ton's price (the machine gun's ton and its half-ton bin, the AMS's ton and the LB-X clusters).
+    "ammo-ams": { perTon: 2_000 },
+    "ammo-ac-2": { perTon: 1_000 }, "ammo-ac-5": { perTon: 4_500 }, "ammo-ac-10": { perTon: 6_000 }, "ammo-ac-20": { perTon: 10_000 },
+    "ammo-gauss-rifle": { perTon: 20_000 },
+    "ammo-lb-2-x": { perTon: 2_000 }, "ammo-lb-2-x-cluster": { perTon: 3_300 },
+    "ammo-lb-5-x": { perTon: 9_000 }, "ammo-lb-5-x-cluster": { perTon: 15_000 },
+    "ammo-lb-10-x": { perTon: 12_000 }, "ammo-lb-10-x-cluster": { perTon: 20_000 },
+    "ammo-lb-20-x": { perTon: 20_000 }, "ammo-lb-20-x-cluster": { perTon: 34_000 },
+    "ammo-machine-gun": { perTon: 1_000 },
+    "ammo-ultra-ac-2": { perTon: 1_000 }, "ammo-ultra-ac-5": { perTon: 9_000 }, "ammo-ultra-ac-10": { perTon: 12_000 }, "ammo-ultra-ac-20": { perTon: 20_000 },
+    "ammo-lrm-5": { perTon: 30_000 }, "ammo-lrm-10": { perTon: 30_000 }, "ammo-lrm-15": { perTon: 30_000 }, "ammo-lrm-20": { perTon: 30_000 },
+    "ammo-srm-2": { perTon: 27_000 }, "ammo-srm-4": { perTon: 27_000 }, "ammo-srm-6": { perTon: 27_000 },
+    "ammo-streak-srm-2": { perTon: 54_000 }, "ammo-streak-srm-4": { perTon: 54_000 }, "ammo-streak-srm-6": { perTon: 54_000 },
+    "ammo-narc-missile-beacon": { perTon: 6_000 },
+    "ammo-arrow-iv": { perTon: 10_000 }, "ammo-arrow-iv-homing": { perTon: 15_000 },
+    "ammo-long-tom-artillery": { perTon: 10_000 }, "ammo-sniper-artillery": { perTon: 6_000 }, "ammo-thumper-artillery": { perTon: 4_500 },
+    // The list's "times normal" lines: Swarm and Thunder LRM rounds twice, Artemis-capable and Narc-capable rounds twice, and the inferno SRM round at 13,500 a ton.
+    // Its tables carry no bin for those special rounds, so no record of this edition buys them; their prices are kept because the list prints them.
+    "ammo-swarm": { times: 2 }, "ammo-thunder": { times: 2 }, "ammo-artemis-capable": { times: 2 }, "ammo-narc-capable": { times: 2 },
+    "ammo-inferno": { perTon: 13_500 },
+  },
+  // The rounds the book lists and prints no price for: the vehicle flamer's (the tables give it 20 shots a ton, and the price list has no ammunition row
+  // for it) and the Clan Arrow IV's FASCAM round (p. 117; the list prices no FASCAM round).
+  unpriced: ["ammo-vehicle-flamer-is", "ammo-vehicle-flamer-clan", "ammo-thunder-fascam-artillery-clan"],
+  // The infantry table (p. 130): the twelve platoon rows equal the 1998 book's (inherited), one BattleArmor row at 3,500,000 that the book gives both technology
+  // bases (pp. 44-46), and anti-'Mech training at five times. The row prices the book's point, which is the unit the edition fixes, so a unit of fewer soldiers
+  // scales from it. The installation (p. 130) and fighter (p. 131) tables are not carried: the tool has no installation unit type, and AeroTech is a game of its own.
+  units: { page: 130, platoons: MASTER_RULES_REVISED_UNIT_COST.platoons, suits: { elemental: 3_500_000 }, antiMechTimes: 5 },
 };
 
 /** What the edition prices a ton of ammunition at, by catalog id without its tech base ending (a half-ton bin under its ton's key): its own table first, then the current munition

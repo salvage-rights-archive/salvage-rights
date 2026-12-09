@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE, MECH_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { MechType, RulesLevel } from "../data/chassis";
 import { apocryphalIn, asksLevels, baseOf, familyOffered, listedUnits, namesEras, rulesetOf } from "../data/rulesets";
-import { newListedBattleArmor, platoonEntriesOffered, platoonName } from "../rules/listed-units";
+import { newListedBattleArmor, platoonEntriesOffered, platoonName, suitBases } from "../rules/listed-units";
 import { ALL_EDITIONS, DEFAULT_EDITION, bookName, offeredEditions, bvHint, bvLabel, editionName } from "../data/editions";
 import { configurationAvailable, configurationChoices, eraOutside, erasForTechBase, erasOfYear, setEra, setYear, typeAvailable } from "../rules/availability";
 import type { When } from "../rules/availability";
@@ -517,17 +517,22 @@ export default function HomePage() {
   const infantryEntries = listed ? platoonEntriesOffered(listed, ruleset, level) : [];
   const infantryChosen = infantryEntries.find((e) => e.id === infantryType)?.id ?? infantryEntries[0]?.id;
   // Under an edition whose book lists fixed suits, the form asks for a suit of the chosen tech base and no weight class (hide, do not mark).
-  const baSuits = listed && familyOffered(edition, "battlearmor") && techBase !== "mixed" ? listed.suits.entries.filter((s) => s.techBase === baSubject.techBase) : [];
+  // A suit the book gives to both bases (The BattleTech Compendium's point, p. 46) is offered under either.
+  const baSuits = listed && familyOffered(edition, "battlearmor") && techBase !== "mixed" ? (listed.suits?.entries ?? []).filter((s) => suitBases(s).includes(baSubject.techBase)) : [];
   const baSuitChosen = baSuits.find((s) => s.id === baSuit) ?? baSuits[0];
   const baClasses = !listed && familyOffered(edition, "battlearmor") && suitOffered(level) && techBase !== "mixed" ? weightClassChoices(baSubject) : [];
-  const baOptions = baClasses.length === 0 && baSuits.length === 0 ? [] : listed ? [{ id: "battlearmor", label: "Battle armor", note: `Battle armor: one of the book's named suits, opened in the battle armor editor. ${ruleset.rules?.name ?? "The book"}, pp. ${String(listed.suits.tablesPage)}-${String(listed.suits.lastPage)}.` }] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
+  // The pages of the suit's tables: one page where the book prints them on one (The BattleTech Compendium, p. 46), a range where it spreads them.
+  // A book that lists platoons and no suit has no such pages (The BattleTech Manual, 1987), so nothing is said of them.
+  const suitTables = listed?.suits;
+  const suitsAt = suitTables === undefined ? "" : suitTables.tablesPage === suitTables.lastPage ? `p. ${String(suitTables.tablesPage)}` : `pp. ${String(suitTables.tablesPage)}-${String(suitTables.lastPage)}`;
+  const baOptions = baClasses.length === 0 && baSuits.length === 0 ? [] : listed ? [{ id: "battlearmor", label: "Battle armor", note: `Battle armor: one of the book's named suits, opened in the battle armor editor. ${ruleset.rules?.name ?? "The book"}${suitsAt === "" ? "" : `, ${suitsAt}`}.` }] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
   const baPicked = baOptions.find((option) => option.id === baPick);
   const baClassId = baClasses.find((row) => row.id === baClass)?.id ?? baClasses[0]?.id ?? WEIGHT_CLASSES[1]?.id ?? "light";
 
   const buildBa = async () => {
     if (!storage || !baPicked || !draft.chassis.trim() || missing !== "") return;
     if (listed && baSuitChosen) {
-      const suited = { ...newListedBattleArmor(edition, baSuitChosen, undefined), name: { chassis: draft.chassis.trim(), model: draft.model.trim() } };
+      const suited = { ...newListedBattleArmor(edition, baSuitChosen, undefined, baSubject.techBase), name: { chassis: draft.chassis.trim(), model: draft.model.trim() } };
       const listedStorage = await openBaStorage().catch(() => undefined);
       if (!listedStorage || !(await attempt(STORAGE_WRITE_FAILED, () => listedStorage.save(suited)))) return;
       setBaListed((n) => n + 1);
