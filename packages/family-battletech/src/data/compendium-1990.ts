@@ -89,6 +89,8 @@ const CHECK_PAGES = {
   "omni-arm-actuators": 123,
   "omni-overweight": 122,
   "omni-pod-space": 122,
+  // The Land-Air 'Mech (p. 105) and its conversion equipment's cost (p. 128).
+  lam: 105,
 } as const;
 
 /** The book's page for each vehicle finding (audit s. 4.2, pp. 123-125): the Vehicle Table is p. 124 and the ten steps run pp. 123-125. The audit
@@ -145,6 +147,9 @@ export const COMPENDIUM_1990: EditionDiff = {
       ...Object.fromEntries(Object.entries(VEHICLE_PAGES).map(([key, page]) => [`vehicle.checkPages.${key}`, page])),
       // The fixed units' pages are this book's own (pp. 44-48, 144-145), not carried over from the base's, which has no units at all.
       units: "own",
+      // The Land-Air 'Mech's own page (p. 105) and the page that prices its conversion equipment (p. 128).
+      "lam.page": 105,
+      "lam.costPage": 128,
       "tonnage.page": 111,
       "underweight.page": 111,
       "minimumAmmo.page": 112,
@@ -180,8 +185,8 @@ export const COMPENDIUM_1990: EditionDiff = {
     // Its fixed units are parts of its list too (unitListing): the fifteen platoon types of p. 44 and its one BattleArmor point.
     plus: [...(PARTS_IN_EDITION["compendium-1990"] ?? []), ...unitListing(COMPENDIUM_1990_UNITS)],
   },
-  // The book builds the BattleMech, the Clan OmniMech and the seven vehicles (pp. 111, 122-125), and lists infantry and battle armor as fixed
-  // entries (pp. 44-46); the LAM joins with its own task (plan task 5).
+  // The book builds the BattleMech, the Clan OmniMech, the Land-Air 'Mech and the seven vehicles (pp. 105, 111, 122-125), and lists infantry
+  // and battle armor as fixed entries (pp. 44-46).
   unitTypes: { only: ["mech", "infantry", "battlearmor"] },
   // The base book builds the BattleMech alone, so every family this one adds is named as new to it.
   newUnitTypes: [
@@ -204,6 +209,10 @@ export const COMPENDIUM_1990: EditionDiff = {
     // The OmniMech body and pods (pp. 122-123), and the Clan-only choice at the technology-base step (p. 111); the vehicle steps start p. 123.
     typePages: { omnimech: 122, vehicle: 123 },
     omni: { page: 122, alternateRequired: false, techBases: ["clan"], techBasePage: 111 },
+    // The Land-Air 'Mech (p. 105): 10 percent of the tonnage rounded up to the half ton, at most 55 tons, no OmniMech, and nothing else added to
+    // the BattleMech rules (no jump-jet minimum, no equipment or slot list); the conversion costs 75 percent of the weapons and structure (p. 128).
+    // Its three modes (pp. 104-105) are play text the tool does not model; only the conversion equipment and the cost are built.
+    lam: { page: 105, costPage: 128, maxTons: 55, conversionPercent: 10, rounding: "half-ton", costFactor: 0.75, plain: true },
     // Artemis IV is all or none for each class of launcher; the book's own page prints no head-serves-center-torso exception (p. 118).
     artemis: { perClass: true, headServesCenterTorso: false, page: 118 },
     // An arm may fire to the rear (p. 23), where the standard rule keeps the arm's own arc.
@@ -249,7 +258,7 @@ export const COMPENDIUM_1990: EditionDiff = {
     },
     // The checks the book has no rules for: no level, no era, no stealth or patchwork, no superheavy or primitive 'Mech, no quadvee or
     // FrankenMech, no AES, UMU or shields, no automatic Clan CASE (its CASE is an item, pp. 118-119), no pairing, and the LAM until task 5.
-    checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "stealth", "aes", "umu", "clan-case", "pairing"],
+    checksOff: ["era", "level", "shields", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "stealth", "aes", "umu", "clan-case", "pairing"],
     // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun (pp. 112-113).
     minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 112 },
     // Infantry and battle armor are the book's fixed entries, not built (pp. 44-48): fifteen platoon types, its one BattleArmor point (given to both

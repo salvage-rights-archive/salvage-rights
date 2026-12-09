@@ -188,8 +188,10 @@ describe("a 'Mech under The BattleTech Compendium", () => {
 
   it("switches off only the checks the book has no rules for (design 2.2)", () => {
     expect(rulesetOf(EDITION).rules?.checksOff).toEqual([
-      "era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "stealth", "aes", "umu", "clan-case", "pairing",
+      "era", "level", "shields", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "stealth", "aes", "umu", "clan-case", "pairing",
     ]);
+    // Its Land-Air 'Mech has rules of its own (p. 105), so the check is on and reads this book's figures.
+    expect(rulesetOf(EDITION).rules?.checkPages?.lam).toBe(105);
   });
 
   it("cites the advanced rules to this book's own pages (pp. 111-123)", () => {

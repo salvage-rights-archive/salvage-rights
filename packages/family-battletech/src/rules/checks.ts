@@ -820,13 +820,21 @@ function configurationCheck({ record }: CheckInput): Finding[] {
   return out;
 }
 
-/** The Land-Air 'Mech construction changes (Interstellar Operations: Alternate Eras, p.108). Conversion equipment weight
- * and the landing gear and avionics slots are in weights() and layout(), so a clash on those cells is a slots finding. */
+/** The Land-Air 'Mech construction changes (Interstellar Operations: Alternate Eras, p.108), or the book's own where it prints them (The BattleTech
+ * Compendium, p.105). Conversion equipment weight and the landing gear and avionics slots are in weights() and layout(), so a clash on those cells
+ * is a slots finding. */
 function lamCheck({ record, catalog }: CheckInput): Finding[] {
   if (!own(LAM.conversionPercent, record.configuration)) return [];
   const out: Finding[] = [];
-  const cite = LAM.cite;
+  const rules = rulesetOf(record.editionId).rules;
+  const lam = rules?.lam;
+  const cite = lam === undefined ? LAM.cite : { book: rules?.book ?? LAM.cite.book, page: lam.page };
   const add = (message: string, where?: Finding["where"]) => out.push(finding("lam", "error", message, { where, cite }));
+  // A book whose LAM adds only its own lines to the BattleMech construction rules: the weight cap, and none of IO:AE's restrictions.
+  if (lam?.plain === true) {
+    if (isPositive(record.tons) && record.tons > lam.maxTons) add(`A Land-Air 'Mech weighs at most ${tons(lam.maxTons)}; this one is ${tons(record.tons)}.`, { field: "tons" });
+    return out;
+  }
   if (record.techBase !== "inner-sphere" && !(record.techBase === "clan" && isStarLeagueTech("inner-sphere", configurationOf(record.configuration)?.availability))) add(`A Land-Air 'Mech uses Inner Sphere technology only; this one is ${techBaseName(record.techBase)}.`, { field: "techBase" });
   if (isPositive(record.tons) && record.tons > LAM.maxTons) add(`A Land-Air 'Mech weighs at most ${tons(LAM.maxTons)}; this one is ${tons(record.tons)}.`, { field: "tons" });
   const { engine, gyro, structure, armorType } = record.chassis;

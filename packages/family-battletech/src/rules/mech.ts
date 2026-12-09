@@ -420,10 +420,13 @@ export function setConfiguration(draft: MechRecord, configuration: string): void
   if (armsOf(draft) !== draft.arms) delete draft.arms;
 }
 
-/** Conversion equipment of a Land-Air 'Mech, a percentage of its tonnage rounded up to a whole ton (IO:AE p.108); null for any other configuration. */
+/** Conversion equipment of a Land-Air 'Mech, a percentage of its tonnage rounded up to a whole ton (IO:AE p.108) or to the next half ton where
+ * the book rounds that way (The BattleTech Compendium p.105); null for any other configuration. */
 export function conversionTons(record: MechRecord): number | null {
   const percent = own(LAM.conversionPercent, record.configuration) ?? configurationOf(record.configuration)?.conversionPercent;
-  return percent === undefined || !(record.tons > 0) ? null : Math.ceil(Math.round(record.tons * percent * 1e4) / 1e6);
+  if (percent === undefined || !(record.tons > 0)) return null;
+  const exact = (record.tons * percent) / 100;
+  return rulesetOf(record.editionId).rules?.lam?.rounding === "half-ton" ? ceilHalf(exact) : Math.ceil(Math.round(exact * 1e6) / 1e6);
 }
 
 /** Rounds up to the next half ton, ignoring float noise. */
@@ -528,8 +531,9 @@ function fixedLabels(record: MechRecord, config: NonNullable<ReturnType<typeof c
   }
   if (gyro) for (let i = 0; i < gyro.slots; i++) set("CT", above + i, gyro.label);
 
-  // A Land-Air 'Mech's landing gear and avionics: one cell in each listed location, the first free one (IO:AE p.108).
-  if (own(LAM.conversionPercent, record.configuration) !== undefined) {
+  // A Land-Air 'Mech's landing gear and avionics: one cell in each listed location, the first free one (IO:AE p.108). A book that adds nothing but
+  // its own lines to the BattleMech rules has no such parts (The BattleTech Compendium p.105).
+  if (own(LAM.conversionPercent, record.configuration) !== undefined && rulesetOf(record.editionId).rules?.lam?.plain !== true) {
     for (const part of LAM.parts) {
       for (const loc of part.locations) {
         const free = labels[loc]?.indexOf("") ?? -1;
@@ -874,9 +878,11 @@ export function newRecord(options: NewMechOptions, editionId: string, id: string
   if (record.configuration === "quadvee") {
     for (let n = 1; n <= 4; n += 1) record.mounts.push({ id: `tracks-${n}`, equipmentId: "tracks-clan", name: "Tracks", techBase: "clan", location: null, slot: null });
   }
-  // A Land-Air 'Mech needs at least LAM.minJumpMP jump jets (IO:AE p.108); they wait unplaced like the heat sinks.
-  if (own(LAM.conversionPercent, record.configuration) !== undefined) {
-    for (let n = 1; n <= LAM.minJumpMP; n += 1) {
+  // A Land-Air 'Mech needs at least LAM.minJumpMP jump jets (IO:AE p.108); they wait unplaced like the heat sinks. A book that prints no minimum
+  // starts the design with none (The BattleTech Compendium p.105).
+  const lamJets = rulesetOf(record.editionId).rules?.lam?.plain === true ? 0 : LAM.minJumpMP;
+  if (own(LAM.conversionPercent, record.configuration) !== undefined && lamJets > 0) {
+    for (let n = 1; n <= lamJets; n += 1) {
       record.mounts.push({ id: `jump-jet-${n}`, equipmentId: options.techBase === "clan" ? "jump-jet-clan" : "jump-jet-is", name: "Jump Jet", techBase: options.techBase === "clan" ? "clan" : "inner-sphere", location: null, slot: null });
     }
   }
