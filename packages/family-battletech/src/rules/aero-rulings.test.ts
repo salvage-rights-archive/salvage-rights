@@ -95,3 +95,13 @@ describe("checks a printed rule does not settle are warnings", () => {
     expect(checkAero(small, catalog).filter((f) => f.check === "systems" && f.message.includes("collar")).map((f) => f.level)).toEqual(["error"]);
   });
 });
+
+describe("fighter ammunition in the fuselage", () => {
+  const inFuselage = (equipmentId: string) =>
+    checkAero(unit("aerospace-fighter", 50, { mounts: [{ id: "m", equipmentId, name: equipmentId, arc: "FU" }] }), catalog).filter((f) => f.check === "arcs").map((f) => f.level);
+
+  it("is where TechManual (p. 195) puts it, so nothing warns; a weapon there still does", () => {
+    expect(inFuselage("ammo-ac-5-is")).toEqual([]);
+    expect(inFuselage("medium-laser-is")).toEqual(["warning"]);
+  });
+});

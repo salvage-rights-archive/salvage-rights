@@ -17,7 +17,8 @@ import type { AeroRecord } from "./aero";
 import { baseFits, ownSpans, partAvailable, partPhase, pastEraCap } from "./availability";
 import type { Catalog } from "./catalog";
 import { VESSEL_CHECKS } from "./aero-vessel-checks";
-import { DEFAULT_LEVEL, LEVEL_ORDER, equipmentLevel, levelAtLeast, levelIn, levelRow, mixedPhase, partLevel, partLevelCite, patchworkPhase, prototypeNote } from "./levels";
+import { DEFAULT_LEVEL, LEVEL_ORDER, equipmentLevel, levelAtLeast, levelIn, levelRow, mixedPhase, partLevel, partLevelCite, patchworkPhase, prototypeNote, raiseForPrototypes } from "./levels";
+import type { PrototypeMark } from "./levels";
 import { canon, officialLabel } from "./official";
 import type { OfficialState } from "./official";
 import { yearEraFindings } from "./checks";
@@ -26,6 +27,8 @@ import type { Phase } from "./time";
 import { own, tidy } from "./walk";
 
 export interface AeroFinding {
+  prototype?: PrototypeMark;
+  raisedTo?: RulesLevel;
   /** The id of the check that gave it (`AERO_CHECKS`). */
   check: string;
   level: "error" | "warning" | "note";
@@ -236,6 +239,8 @@ const arcsCheck: AeroCheck = {
     const locations = locationsOf(record);
     const aftOk = locations.wingsFireAft;
     for (const mount of record.mounts) {
+      // Ammunition for every fighter weapon is in the fuselage (TechManual p. 195).
+      if (record.editionId === DEFAULT_AERO_EDITION && mount.arc === "FU" && mount.equipmentId !== null && catalog.byId(mount.equipmentId)?.kind === "ammunition") continue;
       if (locations.arcs.length > 0 && !locations.arcs.includes(mount.arc)) out.push({ check: "arcs", level: "warning", message: `${mount.name || "An item"} is in the ${aeroLocationName(mount.arc)} arc, which ${edition} does not give this unit.`, where: { mountId: mount.id, arc: mount.arc }, ...withCite(typeRow(record)?.cite) });
       else if (mount.aft === true && !(aftOk && (mount.arc === "LW" || mount.arc === "RW"))) out.push({ check: "arcs", level: "warning", message: `${mount.name || "An item"} is set to fire aft from the ${aeroLocationName(mount.arc)}, which ${edition} does not allow.`, where: { mountId: mount.id, arc: mount.arc }, ...withCite(typeRow(record)?.cite) });
     }
@@ -520,7 +525,7 @@ const levelCheck: AeroCheck = {
     const notes: AeroFinding[] = items.flatMap((item) => {
       if (item.prototype === undefined) return [];
       const said = prototypeNote(item.name, record, item.prototype, item.level);
-      return [{ check: "level", level: "note" as const, message: said.message, where: item.where, ...withCite(bookPage(said.cite)) }];
+      return [{ check: "level", level: "note" as const, message: said.message, where: item.where, prototype: said.prototype, ...withCite(bookPage(said.cite)) }];
     });
     const own = record.rulesLevel;
     if (own === undefined || !LEVEL_ORDER.includes(own)) return notes;
@@ -579,6 +584,10 @@ export const AERO_CHECKS: AeroCheck[] = [typeCheck, weightCheck, engineCheck, lo
 
 /** Every finding for the unit under its own edition. Never throws: a check that fails on a record it does not understand gives a note. */
 export function checkAero(record: AeroRecord, catalog: Catalog): AeroFinding[] {
+  return raiseForPrototypes(record, record.rulesLevel, (rated) => checksOf(rated, catalog));
+}
+
+function checksOf(record: AeroRecord, catalog: Catalog): AeroFinding[] {
   return AERO_CHECKS.flatMap((check) => {
     try {
       return check.run({ record, catalog });

@@ -35,7 +35,8 @@ import type { EditionRules } from "../data/master-rules";
 import { ALL_EDITIONS, editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { ammoFamily, heatSinkTypeOf, launcherFamily, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
-import { heatSinkMixAllowed, levelAtLeast, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase, prototypeNote } from "./levels";
+import { heatSinkMixAllowed, levelAtLeast, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase, prototypeNote, raiseForPrototypes } from "./levels";
+import type { PrototypeMark } from "./levels";
 import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDates, superheavyPhase } from "./time";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { ARM_FULL, armorSpread, armorTypeAt, armorTypesUsed, armsOf, canSplitBetween, configurationOf, donorTons, engineRatingOf, engineTons, freeHeatSinks, industrialRulesOf, layout as buildLayout, maxArmor, maySplitRow, mechTypeOf, mountCanFireRear, patchworkActive, patchworkSlotsFor, primitiveRulesOf, requiredCockpit, slotsFor, slotsTaken, splitOf, spreadOf, structurePoints, superheavyOf, walkMP, weights } from "./mech";
@@ -50,6 +51,9 @@ export interface Finding {
   message: string;
   where?: { location?: LocationCode; mountId?: string; field?: string };
   cite?: { book: string; page: number };
+  /** Set on a note about an item in its prototype years, and the level the design was raised to for it (`raiseForPrototypes`). */
+  prototype?: PrototypeMark;
+  raisedTo?: RulesLevel;
   /** Which rule of its check the finding rests on, where an edition's book has the rules on different pages (`EditionRules.checkPages`). Read by `runChecks` and not passed on. */
   rule?: string;
 }
@@ -644,7 +648,7 @@ function availabilityCheck({ record, catalog }: CheckInput): Finding[] {
     if (phase === "prototype") {
       // A prototype is Experimental-level equipment until its production year (IO:AE printed p.27); the level check reports a unit built lower.
       const said = prototypeNote(mount.name, record, datesText(row.prototypeYear, row.availability[0]?.from), row.prototypeLevel);
-      out.push(finding("availability", "note", said.message, { where, cite: said.cite }));
+      out.push(finding("availability", "note", said.message, { where, cite: said.cite, prototype: said.prototype }));
     }
     if (record.year === null && window !== null && phase === null) {
       const era = eraOfRecord(record);
@@ -942,7 +946,7 @@ function partsCheck({ record, catalog }: CheckInput): Finding[] {
       out.push(finding("parts", "error", `${part.name} ${what} is not available in ${when}; ${spansText(spans, part, record.techBase)}.`, { where, cite: part.availabilityCite ?? cite }));
     } else if (phase === "prototype") {
       const said = prototypeNote(`${part.name} ${what}`, record, datesText(partPrototype(part, record.techBase), spans?.[0]?.from), part.prototypeLevel);
-      out.push(finding("parts", "note", said.message, { where, cite: said.cite }));
+      out.push(finding("parts", "note", said.message, { where, cite: said.cite, prototype: said.prototype }));
     }
     if (part.industrial && industrialRulesOf(record) === undefined && primitiveRulesOf(record) === undefined) {
       out.push(finding("parts", "error", `${part.name} ${what} is printed for IndustrialMechs; a ${mechTypeOf(record).label} may not use it.`, { where, cite }));
@@ -1912,6 +1916,10 @@ const NO_LAYOUT: Layout = { supported: false, locations: [], slots: {}, unplaced
  * with a fixed message, so one bad check cannot blank the panel. The layout is computed once; if it cannot be, the
  * layout-reading checks see an unsupported layout and the failure is reported under `unsupported`. */
 export function runChecks(record: MechRecord, catalog: Catalog): Finding[] {
+  return raiseForPrototypes(record, record.rulesLevel, (rated) => checksOf(rated, catalog));
+}
+
+function checksOf(record: MechRecord, catalog: Catalog): Finding[] {
   let layout = NO_LAYOUT;
   let layoutFailed = false;
   try {

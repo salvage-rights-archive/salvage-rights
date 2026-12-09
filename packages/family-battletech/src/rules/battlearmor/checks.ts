@@ -7,7 +7,8 @@ import type { Catalog } from "../catalog";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
 import { isStarLeagueTech } from "../../data/chassis";
 import { checkListed } from "../listed-units";
-import { LEVEL_ORDER, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote } from "../levels";
+import { LEVEL_ORDER, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote, raiseForPrototypes } from "../levels";
+import type { PrototypeMark } from "../levels";
 import { canon, officialLabel } from "../official";
 import type { OfficialState } from "../official";
 import { yearEraFindings } from "../checks";
@@ -19,6 +20,8 @@ import { armorBaseOf, build, carriesShots, fitsApMount, fitsArmoredGlove, isApMo
 import type { BaRecord } from "./record";
 
 export interface BaFinding {
+  prototype?: PrototypeMark;
+  raisedTo?: RulesLevel;
   check: string;
   level: "error" | "warning" | "note";
   message: string;
@@ -233,7 +236,7 @@ const datesCheck: Check = (record, catalog) => {
     const proto = techBase === "clan" ? (row.clanPrototypeYear ?? row.prototypeYear) : row.prototypeYear;
     if (!baseFits(row, techBase)) out.push({ check: "dates", level: "error", message: `${what} is ${row.techBase === "clan" ? "Clan" : "Inner Sphere"} technology only.`, ...(where ? { where } : {}), cite: page(row.datesCite) });
     else if (phase === null && record.year !== null) out.push({ check: "dates", level: "warning", message: `${what} is not available in ${num(record.year)}. ${datesText(proto, printed)}.`, ...(where ? { where } : {}), cite: page(row.datesCite) });
-    else if (phase === "prototype") out.push({ check: "dates", level: "note", message: prototypeNote(what, record, datesText(proto, printed)).message, ...(where ? { where } : {}), cite: page(row.datesCite) });
+    else if (phase === "prototype") out.push({ check: "dates", level: "note", message: prototypeNote(what, record, datesText(proto, printed)).message, prototype: prototypeNote(what, record, datesText(proto, printed)).prototype, ...(where ? { where } : {}), cite: page(row.datesCite) });
   };
   const cls = weightClassOf(record.weightClass);
   if (cls) say(`${cls.label} battle armor`, cls, { field: "weightClass" });
@@ -251,7 +254,10 @@ const datesCheck: Check = (record, catalog) => {
     if (!row) continue;
     const phase = itemPhase(row, record, catalog);
     if (phase === null && record.year !== null) out.push({ check: "dates", level: "warning", message: `${row.name} is not available in ${num(record.year)}.`, where: { mountId: mount.id }, cite: page(row.cite) });
-    else if (phase === "prototype") out.push({ check: "dates", level: "note", message: prototypeNote(row.name, record, datesText(row.prototypeYear, row.availability[0]?.from), row.prototypeLevel).message, where: { mountId: mount.id }, cite: page(row.cite) });
+    else if (phase === "prototype") {
+      const said = prototypeNote(row.name, record, datesText(row.prototypeYear, row.availability[0]?.from), row.prototypeLevel);
+      out.push({ check: "dates", level: "note", message: said.message, prototype: said.prototype, where: { mountId: mount.id }, cite: page(row.cite) });
+    }
   }
   return out;
 };
@@ -311,7 +317,11 @@ export function checkBa(record: BaRecord, catalog: Catalog): BaFinding[] {
   // An edition whose book lists fixed suits checks the choice of suit, tech base, troopers and weapon set, and nothing of the construction.
   const ruleset = rulesetOf(record.editionId);
   if (listedUnits(ruleset)) return checkListed(record, ruleset, catalog);
-  return BA_CHECKS.flatMap((check) => {
+  return raiseForPrototypes(record, record.rulesLevel ?? "standard", (rated) => checksOf(rated, catalog));
+}
+
+function checksOf(record: BaRecord, catalog: Catalog): BaFinding[] {
+  return BA_CHECKS.flatMap((check): BaFinding[] => {
     try {
       return check.run(record, catalog);
     } catch {

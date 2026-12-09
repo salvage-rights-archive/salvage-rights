@@ -6,7 +6,7 @@ import type { SvMod } from "../../data/support-vehicle";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { mountableOn } from "../catalog";
 import { asEquipment, chosenMunition, choicesFor } from "../munitions";
-import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote } from "../levels";
+import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelIn, levelRow, prototypeNote, raiseForPrototypes } from "../levels";
 import type { RulesLevel } from "../../data/chassis";
 import { subjectOf } from "../vehicle/availability";
 import { datesText, phaseIn, windowOf } from "../time";
@@ -258,7 +258,7 @@ const prototypeCheck: SvCheck = {
     const out: Finding[] = [];
     const say = (name: string, dates: string, prototypeLevel: RulesLevel | undefined, where: Finding["where"]) => {
       const said = prototypeNote(name, record, dates, prototypeLevel);
-      out.push(finding("prototype", "note", said.message, { where, cite: said.cite }));
+      out.push(finding("prototype", "note", said.message, { where, cite: said.cite, prototype: said.prototype }));
     };
     const bar = SV_ARMOR_DATES[record.armor.bar];
     if (bar && assignedArmor(record) > 0 && phaseIn([{ from: bar.production }], bar.prototype, windowOf(record)) === "prototype") say(`BAR ${String(record.armor.bar)} armor`, datesText(bar.prototype, bar.production), undefined, { field: "armor.bar" });
@@ -401,6 +401,10 @@ export const SV_CHECKS: SvCheck[] = [typeCheck, chassisCheck, flatCarCheck, weig
 
 /** Every finding for the unit. Never throws: a check that fails on a record it does not understand gives a note. */
 export function checkSv(record: SupportVehicleRecord, catalog: Catalog): Finding[] {
+  return raiseForPrototypes(record, record.rulesLevel ?? DEFAULT_LEVEL, (rated) => checksOf(rated, catalog));
+}
+
+function checksOf(record: SupportVehicleRecord, catalog: Catalog): Finding[] {
   // A rail unit's rules are Tactical Operations' (pp. 55-69): its findings cite those pages in place of TechManual's.
   const railCite = (f: Finding): Finding => (record.motive === "rail" && f.cite !== undefined && RAIL_PAGE_FOR.has(f.cite) ? { ...f, cite: RAIL_PAGE_FOR.get(f.cite) } : f);
   return SV_CHECKS.flatMap((check) => {
