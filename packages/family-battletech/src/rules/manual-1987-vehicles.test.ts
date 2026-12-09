@@ -93,6 +93,25 @@ describe("the Manual's Vehicle Table (pp. 80-81)", () => {
     ]).toEqual([5, 10, 30, 3]);
   });
 
+  it("prints where each type may go, as a note on the unit (pp. 80-81)", () => {
+    // Tracked: no heavy woods or water; wheeled: no rough, light or heavy woods or water; hover: no light or heavy woods; the water
+    // craft: depth 1 or deeper water only; the VTOL's row prints none.
+    const said = (motive: MotiveId) => findings(build({ motive, tons: 20, cruise: 3 })).filter((finding) => finding.check === "table-limits" && finding.level === "note");
+    expect(said("tracked").map((finding) => finding.cite)).toEqual([{ book: BOOK, page: 80 }]);
+    expect(said("tracked")[0]?.message).toContain("heavy woods or water");
+    expect(said("wheeled")[0]?.message).toContain("rough terrain");
+    expect(said("hover")[0]?.message).toContain("light or heavy woods");
+    expect(said("submarine")[0]?.message).toContain("depth 1 or deeper");
+    expect(said("vtol")).toEqual([]);
+  });
+
+  it("weighs a hovercraft's engine at a fifth of the craft, the table's least (p. 80)", () => {
+    // A 15 engine would weigh a couple of tons; the craft weighs it at the 10 tons its 20 percent asks for, and a larger engine at its own weight.
+    const weight = (cruise: number) => engineWeight(build({ motive: "hover", tons: 50, cruise, engine: { type: "standard" } }));
+    expect(weight(5)).toBe(10);
+    expect(weight(12)).toBeGreaterThan(10);
+  });
+
   it("offers internal combustion and the standard fusion engine, standard armor alone, and no OmniVehicle (pp. 80-81)", () => {
     expect(rules()?.engines).toEqual(["ice", "standard"]);
     expect(rules()?.armor).toEqual(["standard"]);
