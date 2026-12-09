@@ -24,6 +24,14 @@ describe("the simplified fighter's builder", () => {
     expect(fighterWithDefaults("not a fighter", "key-id")).toBeUndefined();
   });
 
+  it("names a fighter as every other unit is named, so the shared store and file work for it", () => {
+    const record = newSimplifiedFighter({ id: "f1", chassis: "Sabre", model: "SB-27", classId: "medium" }, EDITION);
+    expect(record.name).toEqual({ chassis: "Sabre", model: "SB-27" });
+    expect("chassis" in record).toBe(false);
+    // A name with a part missing reads back with that part empty.
+    expect(fighterWithDefaults({ ...structuredClone(record), name: { chassis: "Sabre" } }, "key-id")?.name).toEqual({ chassis: "Sabre", model: "" });
+  });
+
   it("offers the weapons and equipment the book's tables list, and nothing the system does not assign", () => {
     const ids = fighterItemsOffered(catalog, EDITION).map((row) => row.id);
     expect(ids).toContain("ppc-is");
