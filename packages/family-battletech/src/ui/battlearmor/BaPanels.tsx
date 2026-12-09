@@ -3,8 +3,9 @@
 import { Fragment, useState } from "react";
 import { APDS_MAGAZINE, MODULAR_ADAPTOR, MOTIVE, SQUAD, armorTypeOf, manipulatorOf, unitWord, weightClassOf } from "../../data/battlearmor";
 import { apWeaponChoices, armorChoices, equipmentChoices, manipulatorChoices, motiveChoices, weightClassChoices } from "../../rules/battlearmor/availability";
-import { LOCATION_NAMES, armorBaseOf, build, carriesShots, figuresOf, isApWeapon, isApds, isMissionEquipment, isMissileWeapon, locationName, locationsOf, shotsOf } from "../../rules/battlearmor/construct";
-import type { BaRecord } from "../../rules/battlearmor/record";
+import { LOCATION_NAMES, armorBaseOf, build, carriesShots, figuresOf, isApWeapon, isApds, isMissionEquipment, isMissileWeapon, isStray, locationName, locationsOf, shotsOf, squadShareKg, troopersOf as trooperCount } from "../../rules/battlearmor/construct";
+import type { MountFigures } from "../../rules/battlearmor/construct";
+import type { BaMount, BaRecord } from "../../rules/battlearmor/record";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { DEFAULT_LEVEL, levelRow, techBaseChoices } from "../../rules/levels";
 import { tidy } from "../../rules/walk";
@@ -193,6 +194,28 @@ function label(row: EquipmentRow): string {
   return `${shortName(row.name)} (${kg === undefined ? "" : `${num(kg)} kg, `}${String(row.slots)} ${row.slots === 1 ? "slot" : "slots"})`;
 }
 
+const SQUAD_WEAPON = "squad";
+/** The "Carried by" choice a mount holds: a trooper's number, the squad support mount, or empty for every trooper. */
+const carriedBy = (mount: BaMount): string => (mount.squadSupport ? SQUAD_WEAPON : mount.trooper === undefined ? "" : String(mount.trooper));
+/** The choices for one item. A quad may not have a squad support weapon (TechManual p. 270), nor is an anti-personnel weapon one; a choice the item already holds stays listed. */
+function carriers(record: BaRecord, mount: BaMount): { value: string; label: string }[] {
+  const squad = Array.from({ length: trooperCount(record) }, (_, i) => ({ value: String(i + 1), label: `Trooper ${String(i + 1)}` }));
+  const gone = isStray(record, mount) ? [{ value: String(mount.trooper), label: `Trooper ${String(mount.trooper)}, not in the squad` }] : [];
+  const support = mount.squadSupport || (record.body !== "quad" && !mount.apm) ? [{ value: SQUAD_WEAPON, label: "Squad support weapon" }] : [];
+  return [{ value: "", label: "Every trooper" }, ...squad, ...gone, ...support];
+}
+function setCarrier(mount: BaMount, value: string): void {
+  delete mount.trooper;
+  delete mount.squadSupport;
+  if (value === SQUAD_WEAPON) mount.squadSupport = true;
+  else if (value !== "") mount.trooper = Number(value);
+}
+/** An item's weight as the row says it: a squad support weapon's is the share each suit carries, of the whole. */
+function weighs(mount: BaMount, figures: MountFigures, record: BaRecord): string {
+  const whole = figures.itemKg + figures.ammoKg;
+  return mount.squadSupport ? `${num(squadShareKg(whole, record.techBase))} kg of ${num(whole)} kg per suit` : `${num(whole)} kg`;
+}
+
 export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalog: Catalog }) {
   const offered = equipmentChoices(catalog, record);
   const [pick, setPick] = useState("");
@@ -261,6 +284,7 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
           </>
         )}
       </div>
+      {b.suits && <p className="bt-hint">{`The suits do not weigh the same. ${b.suits.map((s) => `Trooper ${String(s.trooper)}: ${num(s.totalKg)} kg`).join(", ")}. Each location below shows the fullest suit's slots.`}</p>}
       {here.map((loc) => {
         const use = b.slots[loc];
         // An anti-personnel weapon may have no place of its own (a file may give none); it is listed with the Body.
@@ -281,10 +305,17 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
                     <li key={mount.id} id={mountDomId(mount.id)} tabIndex={-1} className="bt-row">
                       <span className="bt-row__text">
                         {shortName(figures?.row.name ?? mount.name)}
-                        <span className="bt-row__credit">{figures ? (isApWeapon(mount, figures.row) ? "Anti-personnel weapon: no weight or slots" : `${num(figures.itemKg + figures.ammoKg)} kg, ${num(figures.slots)} slots`) : "Not in our table"}</span>
+                        <span className="bt-row__credit">{figures ? (isApWeapon(mount, figures.row) ? "Anti-personnel weapon: no weight or slots" : `${weighs(mount, figures, record)}, ${num(figures.slots)} slots`) : "Not in our table"}</span>
                         {chosen !== undefined && <span className="bt-row__credit">{`${munitionShort(chosen)}${reload === undefined ? "" : `: two shots cost ${reload.toLocaleString("en-US")} C-bills to replace, not counted in the unit's cost`}.`}</span>}
                       </span>
                       <span className="bt-row__actions">
+                        <SelectField
+                          id={`ba-carried-${mount.id}`}
+                          label="Carried by"
+                          value={carriedBy(mount)}
+                          options={carriers(record, mount)}
+                          onChange={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) setCarrier(m, v); }); }}
+                        />
                         {figures?.row.kind === "weapon" && !mount.apm && !isMissileWeapon(figures.row) && (["medium", "heavy", "assault"].includes(record.weightClass) || mount.pack === true) && (
                           <label className="bt-check" htmlFor={`ba-pack-${mount.id}`}>
                             <input id={`ba-pack-${mount.id}`} type="checkbox" checked={mount.pack === true} onChange={(e) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) { if (e.target.checked) m.pack = true; else delete m.pack; } }); }} />
