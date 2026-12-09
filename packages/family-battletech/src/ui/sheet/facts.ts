@@ -17,7 +17,7 @@ import { jumpPackMP } from "../../rules/bv1";
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import { armorTypeAt, layout as buildLayout, locationName, mechTypeOf, patchworkActive, structurePoints, totalHeatSinks, walkMP, weights } from "../../rules/mech";
 import { configurationLevel } from "../../rules/omni";
-import { equipmentItems, heatSinkCapacity, mascOf, movementPenalty, penalisedMovement, tsmOf } from "../../rules/walk";
+import { equipmentItems, heatSinkCapacity, mascOf, movementPenalty, penalisedMovement, tidy, tsmOf } from "../../rules/walk";
 import type { Layout, LocationCode, MechRecord } from "../../rules/mech";
 import { quirkedHeat } from "../../rules/quirks";
 import { HEAT_KEY, sheetQuirks } from "./quirks";
@@ -231,7 +231,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   const total = isBase ? weights(record, catalog.factsOf).total : null;
   // The sheet's Pod Space line: the tons an OmniMech base leaves for its pods, where the book prints one (p. 140).
   const unused = isBase && total !== null ? record.tons - total : undefined;
-  const podSpace = unused === undefined || ruleset.rules?.sheetPodSpace !== true ? undefined : `${String(Math.round(unused * 1000) / 1000)} tons`;
+  const podSpace = unused === undefined || ruleset.rules?.sheetPodSpace !== true ? undefined : `${String(tidy(unused))} tons`;
   return {
     game: ruleset.game,
     gothic: gothic ? { handler: record.tons >= HANDLER.minMechTons, searchlight: hasSearchlight(record), dazzle: options.dazzle === true } : undefined,

@@ -79,7 +79,6 @@ describe("the Compendium's sheet", () => {
     const rear = facts.points.filter((point) => point.rear !== undefined).map((point) => point.code);
     expect(facts.points.map((point) => point.code)).toEqual(["HD", "CT", "LT", "RT", "LA", "RA", "LL", "RL"]);
     expect(rear).toEqual(["CT", "LT", "RT"]);
-    expect(facts.points.length + rear.length).toBe(11);
     const { container } = render(createElement(RecordSheet, { record: walker(), catalog }));
     expect(container.textContent).toContain("front, 3 rear");
   });

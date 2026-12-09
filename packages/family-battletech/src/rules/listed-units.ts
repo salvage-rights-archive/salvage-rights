@@ -448,8 +448,18 @@ const bandsOf = (range: readonly number[]): string => {
   return `${band(1, short)} / ${band(short + 1, medium)} / ${band(medium + 1, long)}${min > 0 ? ` (minimum ${String(min)})` : ""}`;
 };
 
+/** A suit's weapon row in the unit's own technology base, where the catalog prints both: The BattleTech Compendium gives both bases the same suit
+ * (p. 46), so its entry carries the Clan SRM 2 and an Inner Sphere squad reads the Inner Sphere row. */
+export function suitRowFor(id: string, techBase: "inner-sphere" | "clan" | "mixed" | undefined, catalog: Catalog): string {
+  if (techBase !== "inner-sphere" && techBase !== "clan") return id;
+  const other = techBase === "clan" ? "-is" : "-clan";
+  if (!id.endsWith(other)) return id;
+  const swapped = `${id.slice(0, -other.length)}${techBase === "clan" ? "-clan" : "-is"}`;
+  return catalog.byId(swapped) === undefined ? id : swapped;
+}
+
 /** The weapon lines of a suit's weapon set: a catalog row under the edition prints its own figures, a weapon of the entry its own. Nothing until a set is chosen. */
-export function suitWeaponLines(suit: SuitEntry, option: SuitOption | undefined, catalog: Catalog, editionId: string, troopers: number = suit.troopers): SuitWeaponLine[] {
+export function suitWeaponLines(suit: SuitEntry, option: SuitOption | undefined, catalog: Catalog, editionId: string, troopers: number = suit.troopers, techBase?: "inner-sphere" | "clan" | "mixed"): SuitWeaponLine[] {
   const set = option ?? (suit.options.length === 1 ? suit.options[0] : undefined);
   if (set === undefined) return [];
   const units = listedUnits(rulesetOf(editionId));
@@ -458,7 +468,7 @@ export function suitWeaponLines(suit: SuitEntry, option: SuitOption | undefined,
     // The boxes a weapon that runs out gets: its shots for each of the weapons, and for each trooper where every trooper has them.
     const boxes = (weapon.shots ?? 0) * count * (weapon.perTrooper === true ? troopers : 1);
     if ("row" in weapon) {
-      const row = catalog.rowFor(weapon.row, editionId);
+      const row = catalog.rowFor(suitRowFor(weapon.row, techBase, catalog), editionId);
       if (!row) return [];
       return [{ count, name: row.name, damage: row.damage ?? "", range: row.range ? bandsOf(row.range) : "", page: undefined, boxes }];
     }

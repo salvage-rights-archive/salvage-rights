@@ -238,6 +238,7 @@ export const COMPENDIUM_1990: EditionDiff = {
       "tonnage.page": 111,
       "underweight.page": 111,
       "minimumAmmo.page": 112,
+      "munitionFills.0.page": 117,
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
     },
   },
@@ -271,8 +272,8 @@ export const COMPENDIUM_1990: EditionDiff = {
     plus: [...(PARTS_IN_EDITION["compendium-1990"] ?? []), ...unitListing(COMPENDIUM_1990_UNITS)],
   },
   // The book builds the BattleMech, the Clan OmniMech, the Land-Air 'Mech and the seven vehicles (pp. 105, 111, 122-125), and lists infantry
-  // and battle armor as fixed entries (pp. 44-46).
-  unitTypes: { only: ["mech", "infantry", "battlearmor"] },
+  // and battle armor as fixed entries (pp. 44-46). The base builds the BattleMech alone, so `only` keeps it and every other family is new.
+  unitTypes: { only: ["mech"] },
   // The base book builds the BattleMech alone, so every family this one adds is named as new to it.
   newUnitTypes: [
     { id: "omnimech", name: "OmniMech" },
@@ -291,6 +292,8 @@ export const COMPENDIUM_1990: EditionDiff = {
     // tonnage is a note (p. 111).
     tonnage: { min: 10, max: 100, step: 5, page: 111 },
     underweight: { level: "note", page: 111 },
+    // The Clan Arrow IV's FASCAM round fills an Arrow IV bin (p. 117); the book prints no other special round's fill.
+    munitionFills: [{ ammo: ["ammo-thunder-fascam-artillery"], fills: ["arrow-iv"], page: 117 }],
     // The OmniMech body and pods (pp. 122-123), and the Clan-only choice at the technology-base step (p. 111); the vehicle steps start p. 123.
     typePages: { omnimech: 122, vehicle: 123 },
     omni: { page: 122, alternateRequired: false, techBases: ["clan"], techBasePage: 111 },
