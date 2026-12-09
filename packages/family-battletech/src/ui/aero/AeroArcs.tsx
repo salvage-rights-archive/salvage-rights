@@ -2,6 +2,7 @@
 // count against the edition's limit; items are added through the grouped picker. An arc the edition does not give the unit, holding items
 // the unit already has, stays listed so the items can be moved (the rules check reports them).
 import { useEffect, useRef, useState } from "react";
+import { TACTICAL_COMPUTER_IDS } from "../../data/control-systems";
 import { CAPITAL_FIGURES, CRAFT_FIGURES, capitalSystemFigure, FIGHTER_FIGURES, craftBaysFor, figureOf } from "../../data/aero";
 import { aeroLocationName, capitalKind, capitalSystems, capitalSystemsFor, craftAmmoShortfalls, craftKind, craftQuarters, fighterArcs, fighterKind, locationsOf, vessel, vesselGroup } from "../../rules/aero";
 import type { AeroMount, AeroRecord } from "../../rules/aero";
@@ -46,7 +47,8 @@ function MountRow({ record, mount, arcs, onEdit, fixed = false }: { record: Aero
       </li>
     );
   }
-  const ammunition = mount.amount !== undefined || (mount.equipmentId ?? "").startsWith("ammo-");
+  const drones = TACTICAL_COMPUTER_IDS.includes(mount.equipmentId ?? "");
+  const ammunition = !drones && (mount.amount !== undefined || (mount.equipmentId ?? "").startsWith("ammo-"));
   const craft = vesselGroup(record) !== undefined && (figureOf(CRAFT_FIGURES.bayLimit, record.editionId) !== undefined || figureOf(CAPITAL_FIGURES.bayLimit, record.editionId) !== undefined);
   const wing = mount.arc === "LW" || mount.arc === "RW";
   const edit = (change: (m: AeroMount) => void, field?: string) => {
@@ -84,6 +86,17 @@ function MountRow({ record, mount, arcs, onEdit, fixed = false }: { record: Aero
             min={0}
             onValid={(v) => {
               edit((m) => void (m.amount = v ?? 1), `${mount.id}-amount`);
+            }}
+          />
+        )}
+        {drones && (
+          <NumberField
+            id={`mount-${mount.id}-amount`}
+            label={`${label}: drones directed`}
+            value={mount.amount ?? 0}
+            min={0}
+            onValid={(v) => {
+              edit((m) => void (m.amount = v ?? 0), `${mount.id}-amount`);
             }}
           />
         )}

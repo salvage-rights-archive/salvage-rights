@@ -561,17 +561,17 @@ function mountFacts(mount: AeroMount, record: AeroRecord, catalog?: Catalog): Mo
   const row = mount.equipmentId === null ? undefined : catalog?.byId(mount.equipmentId);
   if (!catalog || !row || mount.equipmentId === null) return undefined;
   if (row.kind === "ammunition") return { tons: mount.amount ?? 1, ammunition: true, energy: false };
-  const tons = aeroItemTons(row.id, record, catalog);
+  const tons = aeroItemTons(row.id, record, catalog, mount.amount);
   return tons === undefined ? undefined : { tons, ammunition: false, energy: row.heavyEnergy === true || (row.kind === "weapon" && groupOf(row).id === "energy") };
 }
 
 /** The tons of an item that is not ammunition on this unit: the edition's weapon table, else the catalog row's figure, and for a control system the share of
  * the unit's tonnage its table gives the unit type. Undefined where no figure is known. */
-export function aeroItemTons(id: string, record: Pick<AeroRecord, "editionId" | "unitType" | "tons">, catalog: Catalog): number | undefined {
+export function aeroItemTons(id: string, record: Pick<AeroRecord, "editionId" | "unitType" | "tons">, catalog: Catalog, drones?: number): number | undefined {
   const figure = (aeroWeaponFigures(catalog, id, record.editionId) ?? aeroCatalogFigures(catalog, id))?.tons;
   if (figure !== undefined) return figure;
   const formula = catalog.byId(id)?.tons;
-  return typeof formula === "string" ? controlSystemTons(formula, record.tons, record.unitType) : undefined;
+  return typeof formula === "string" ? controlSystemTons(formula, record.tons, record.unitType, drones) : undefined;
 }
 
 export interface FighterTally {

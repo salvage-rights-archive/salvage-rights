@@ -80,6 +80,8 @@ const ADDED_SINCE = new Set([
   "ammo-nac-10-is", "ammo-nac-10-clan", "ammo-nac-20-is", "ammo-nac-20-clan", "ammo-nac-25-is", "ammo-nac-25-clan", "ammo-nac-30-is", "ammo-nac-30-clan", "ammo-nac-35-is", "ammo-nac-35-clan", "ammo-nac-40-is", "ammo-nac-40-clan", "ammo-light-n-gauss-is", "ammo-light-n-gauss-clan", "ammo-medium-n-gauss-is", "ammo-medium-n-gauss-clan", "ammo-heavy-n-gauss-is", "ammo-heavy-n-gauss-clan", "ammo-light-scc-is", "ammo-light-scc-clan", "ammo-medium-scc-is", "ammo-medium-scc-clan", "ammo-heavy-scc-is", "ammo-heavy-scc-clan", "ammo-piranha-is", "ammo-piranha-clan", "ammo-stingray-is", "ammo-stingray-clan", "ammo-swordfish-is", "ammo-swordfish-clan", "ammo-manta-ray-is", "ammo-manta-ray-clan", "ammo-killer-whale-is", "ammo-killer-whale-clan", "ammo-white-shark-is", "ammo-white-shark-clan", "ammo-barracuda-is", "ammo-barracuda-clan", "ammo-ar-10-killer-whale-is", "ammo-ar-10-killer-whale-clan", "ammo-ar-10-white-shark-is", "ammo-ar-10-white-shark-clan", "ammo-ar-10-barracuda-is", "ammo-ar-10-barracuda-clan", "ammo-light-mass-driver-is", "ammo-medium-mass-driver-is", "ammo-heavy-mass-driver-is", "ammo-kraken-t-is", "ammo-killer-whale-t-is", "ammo-white-shark-t-is", "ammo-barracuda-t-is", "ammo-screen-launcher-is",
   // Robotic and drone control systems (IO:AE pp. 134-142), held by rules/aero-control-systems.test.ts.
   "improved-smart-robotic-control-system-is", "improved-smart-robotic-control-system-clan", "improved-shielded-aerospace-srcs-is", "improved-shielded-aerospace-srcs-clan", "sds-drone-control-system-is", "improved-sds-drone-control-system-is", "caspar-ii-control-system-is", "improved-caspar-ii-control-system-is", "sds-self-destruct-system-is",
+  // The tactical computers (IO:AE pp. 139-141), held by rules/aero-rulings.test.ts.
+  "autonomous-tactical-analysis-computer-is", "direct-tactical-analysis-control-system-is",
 ]);
 function rowLines(edition: string): string[] {
   const lines: string[] = [];
@@ -182,10 +184,11 @@ function samples(edition: string, level: "standard" | undefined): Record<string,
 }
 
 // Per edition: [count, checksum] of the part lines, the row lines, and the sample lines (every unit's findings, cost and Battle Value).
+// Current editions' row checksums retaken on 2026-12-09 (checked: the only change is `ship` added to the capital missile launchers' unit types).
 type Golden = Record<string, { parts: [number, string]; rows: [number, string]; units: [number, string] }>;
 const GOLDEN: Golden = {
-  "total-warfare": { parts: [82, "3ae01a5d6df1b95a"], rows: [1606, "b830c4ecc1c9ae5a"], units: [73, "c731d92fc77fa095"] },
-  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1606, "fcabb5688dbf85bc"], units: [73, "c731d92fc77fa095"] },
+  "total-warfare": { parts: [82, "3ae01a5d6df1b95a"], rows: [1606, "e69e3ebff8fa01a6"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1606, "9c16ba2e8a6b4801"], units: [73, "c731d92fc77fa095"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.

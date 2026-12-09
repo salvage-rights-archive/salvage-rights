@@ -667,6 +667,8 @@ export const EQUIPMENT_COST: PriceGroup[] = [
       "caspar-ii-control-system": { base: 50_000, perWeight: 20_000 },
       "improved-caspar-ii-control-system": { base: 50_000, perWeight: 20_000 },
       "sds-self-destruct-system": 1_000_000,
+      "autonomous-tactical-analysis-computer": { perWeight: 100_000 },
+      "direct-tactical-analysis-control-system": { perWeight: 50_000 },
     },
   },
   {
