@@ -121,6 +121,9 @@ describe("the BattleArmor point (pp. 44-46)", () => {
     expect([inner.techBase, inner.troopers, inner.listed?.entry]).toEqual(["inner-sphere", 5, "elemental"]);
     expect(checkBa(inner, catalog).filter((f) => f.level === "error")).toEqual([]);
     expect(listedSuitCost(inner, units(), costRulesOf(EDITION)!.cost).total).toBe(3_500_000);
+    // The words follow the unit's base, not the entry's default: an Inner Sphere unit is a squad of five, never a Clan Point.
+    expect(checkBa({ ...inner, troopers: 6 }, catalog).find((f) => f.check === "listed-troopers")?.message).toBe("A BattleArmor squad has 5 troopers; this unit has 6. Use 1 to 5.");
+    expect(checkBa({ ...inner, troopers: 6, techBase: "clan" }, catalog).find((f) => f.check === "listed-troopers")?.message).toBe("A BattleArmor Point has 5 troopers; this unit has 6. Use 1 to 5.");
   });
 
   it("prints the attack and missile tables of pp. 45-46, cell for cell", () => {
