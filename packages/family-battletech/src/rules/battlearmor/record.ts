@@ -24,7 +24,7 @@ export interface BaMount {
   munition?: string;
   /** The weapon is carried in a detachable weapon pack (TO:AUE p. 99): weighed at three quarters, taking one slot, and 18,000 more. */
   pack?: true;
-  /** A squad support weapon: one trooper's, shared by the squad (kept from a MegaMek file). */
+  /** A squad support weapon: one trooper fires it and every suit carries a share of it (TechManual p. 270). */
   squadSupport?: true;
   /** An anti-personnel weapon (an infantry weapon's row) in an anti-personnel mount or an armored glove: it weighs nothing and takes no slot (TechManual p. 271). */
   apm?: true;
@@ -81,6 +81,8 @@ export interface BaRecord {
   clanExoWithoutHarJel?: true;
   /** Design quirks, kept from a MegaMek file. */
   quirks?: UnitQuirk[];
+  /** Battle Value: the Swarm bonus counts every direct-fire weapon (BV v4.1 p. 310), not only those in the arms (Total Warfare p. 223). */
+  swarmAllDirectFire?: true;
 }
 
 export interface NewBaFields {
@@ -171,7 +173,7 @@ function officialOf(v: unknown): OfficialMark | undefined {
   return mark;
 }
 
-const RECORD_KEYS = ["schema", "id", "editionId", "name", "unitType", "techBase", "year", "era", "rulesLevel", "weightClass", "body", "troopers", "ground", "motive", "manipulators", "armor", "mounts", "skills", "official", "notes", "listed", "picture", "mixed", "turret", "exoskeleton", "clanExoWithoutHarJel", "quirks"] as const;
+const RECORD_KEYS = ["schema", "id", "editionId", "name", "unitType", "techBase", "year", "era", "rulesLevel", "weightClass", "body", "troopers", "ground", "motive", "manipulators", "armor", "mounts", "skills", "official", "notes", "listed", "picture", "mixed", "turret", "exoskeleton", "clanExoWithoutHarJel", "quirks", "swarmAllDirectFire"] as const;
 
 /**
  * Reads a record from storage, a file or an import. Every field this version knows is filled with its default where it is missing or not of
@@ -214,6 +216,7 @@ export function withDefaults(value: unknown, fallbackId = ""): BaRecord | undefi
   if (v.mixed === true) record.mixed = true;
   if (isObject(v.turret) && isString(v.turret.kind)) record.turret = { kind: v.turret.kind, slots: num(v.turret.slots, 0) };
   if (v.exoskeleton === true) record.exoskeleton = true;
+  if (v.swarmAllDirectFire === true) record.swarmAllDirectFire = true;
   if (v.clanExoWithoutHarJel === true) record.clanExoWithoutHarJel = true;
   if (Array.isArray(v.quirks)) record.quirks = v.quirks.filter((q): q is UnitQuirk => isObject(q) && isString(q.id));
   if (RULES_LEVELS.some((l) => l.id === v.rulesLevel)) record.rulesLevel = v.rulesLevel as RulesLevel;

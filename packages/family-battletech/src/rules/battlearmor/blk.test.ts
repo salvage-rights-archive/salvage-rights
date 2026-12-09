@@ -171,6 +171,48 @@ describe("battle armor .blk files", () => {
     expect(roundTrip(record)).toEqual(bare(record));
   });
 
+  // MegaMek's own files list these in each trooper's list, and it reads them differently from the squad's.
+  it("writes mine dispensers, Compact Narcs and Tasers into every trooper's list", () => {
+    const each = ["ISBAMineDispenser:Body", "CLBACompactNarc:LA", "BA-Compact Narc Ammo:LA:Shots2#", "ISDetachableWeaponPack:RA", "ISBATaser:DWP"];
+    const { record } = read(file({ "Squad Equipment": ["CLBAFlamer:RA"], "Trooper 1 Equipment": each, "Trooper 2 Equipment": each, "Trooper 3 Equipment": each, "Trooper 4 Equipment": each }));
+    expect(record.mounts.map((m) => m.trooper)).toEqual([undefined, undefined, undefined, undefined]);
+    const { text } = toBaBlk(record, catalog);
+    expect(text).toContain("<Squad Equipment>\nCLBAFlamer:RA\n</Squad Equipment>");
+    for (const n of [1, 2, 3, 4]) expect(text).toContain(`<Trooper ${String(n)} Equipment>\n${each.join("\n")}\n</Trooper ${String(n)} Equipment>`);
+    expect(roundTrip(record)).toEqual(bare(record));
+  });
+
+  it("reads them back as every suit's where the troopers' lists differ in something else", () => {
+    const narc = ["CLBACompactNarc:LA", "BA-Compact Narc Ammo:LA:Shots2#"];
+    const { record } = read(file({ "Trooper 1 Equipment": [...narc, "IS BA ECM:Body"], "Trooper 2 Equipment": narc, "Trooper 3 Equipment": narc, "Trooper 4 Equipment": narc }));
+    expect(record.mounts.map((m) => [m.equipmentId, m.shots, m.trooper])).toEqual([
+      ["ba-compact-narc-clan", 2, undefined],
+      ["ba-ecm-suite-is", undefined, 1],
+    ]);
+    expect(roundTrip(record)).toEqual(bare(record));
+  });
+
+  it("leaves one with some troopers only as theirs, and a squad support Taser in the squad's list", () => {
+    const some = read(file({ "Trooper 1 Equipment": ["ISBAMineDispenser:Body"], "Trooper 3 Equipment": ["ISBAMineDispenser:Body"] })).record;
+    expect(some.mounts.map((m) => m.trooper)).toEqual([1, 3]);
+    expect(roundTrip(some)).toEqual(bare(some));
+    const squad = read(file({ "Squad Equipment": ["ISBATaser:SSWM:RA"] })).record;
+    expect(toBaBlk(squad, catalog).text).toContain("<Squad Equipment>\nISBATaser:SSWM:RA\n</Squad Equipment>");
+  });
+
+  it("keeps a weapon quirk on one written into the troopers' lists", () => {
+    const each = ["CLBACompactNarc:LA"];
+    const { record } = read(file({ "Trooper 1 Equipment": each, "Trooper 2 Equipment": each, "Trooper 3 Equipment": each, "Trooper 4 Equipment": each, weaponQuirks: ["accurate:Trooper 1:0:CLBACompactNarc"] }));
+    expect(record.mounts.map((m) => m.quirks)).toEqual([["accurate"]]);
+    expect(roundTrip(record)).toEqual(bare(record));
+  });
+
+  it("warns that the file cannot say the Swarm bonus counts every direct-fire weapon, only when it does", () => {
+    const record = newBaRecord({ chassis: "Fresh", weightClass: "light", year: 3070 }, "tw");
+    expect(toBaBlk(record, catalog).warnings.join(" ")).not.toContain("Swarm");
+    expect(toBaBlk({ ...record, swarmAllDirectFire: true }, catalog).warnings.join(" ")).toContain("Swarm");
+  });
+
   it("gives a weapon quirk to its slot only when the line there names that weapon", () => {
     const items = { "Squad Equipment": ["ISBASmallLaser:RA", "CLBAMG:LA", "ISBASmallLaser:LA"] };
     const right = read(file({ ...items, weaponQuirks: ["accurate:Squad:2:ISBASmallLaser"] }));
@@ -193,8 +235,25 @@ describe("battle armor .blk files", () => {
     expect(read(file({ "Squad Equipment": ["CLBAMyomerBooster:Body"] })).record.mounts[0]?.spread).toBeUndefined();
   });
 
-  it("says that a squad support weapon is weighed as every suit's", () => {
-    expect(read(file({ "Squad Equipment": ["CLBAFlamer:SSWM:RA"] })).notes.join(" ")).toContain("squad support weapon");
+  it("has nothing to warn of for a squad support weapon or one trooper's item", () => {
+    expect(read(file({ "Squad Equipment": ["CLBAFlamer:SSWM:RA"], "Trooper 1 Equipment": ["IS BA ECM:Body"] })).notes).toEqual([]);
+  });
+
+  it("writes one trooper's item back to that trooper's list only, where the others have none", () => {
+    const { record } = read(file({ "Squad Equipment": ["CLBAFlamer:SSWM:RA"], "Trooper 1 Equipment": ["IS BA ECM:Body"] }));
+    const { text } = toBaBlk(record, catalog);
+    expect(text).toContain("<Squad Equipment>\nCLBAFlamer:SSWM:RA\n</Squad Equipment>");
+    expect(text).toContain("<Trooper 1 Equipment>\nIS BA ECM:Body\n</Trooper 1 Equipment>");
+    expect(text).toContain("<Trooper 2 Equipment>\n</Trooper 2 Equipment>");
+    expect(roundTrip(record)).toEqual(bare(record));
+  });
+
+  it("marks a squad support weapon's ammunition as MegaMek does", () => {
+    const lines = ["CLBASRM4:SSWM:Body", "BA-SRM4 Ammo:SSWM:Body:Shots4#"];
+    const { record } = read(file({ type: ["Clan Level 2"], "Point Equipment": lines }));
+    expect(record.mounts).toMatchObject([{ equipmentId: "ba-srm-4-clan", squadSupport: true, shots: 4 }]);
+    expect(toBaBlk(record, catalog).text).toContain(lines.join("\n"));
+    expect(roundTrip(record)).toEqual(bare(record));
   });
 
   it("writes a suit built here", () => {
