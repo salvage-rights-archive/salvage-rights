@@ -129,7 +129,7 @@ export function copyBattleArmorToEdition(record: BaRecord, targetEditionId: stri
   const found = suitEntryOf(record);
   const targetUnits = listedUnits(rulesetOf(targetEditionId));
   const targetListed = targetUnits !== undefined;
-  const targetSuit = found === undefined ? undefined : targetUnits?.suits.entries.find((each) => each.id === found.suit.id);
+  const targetSuit = found === undefined ? undefined : targetUnits?.suits?.entries.find((each) => each.id === found.suit.id);
   delete copy.listed;
   if (found !== undefined && targetSuit !== undefined) {
     // The target's book prints the same suit: the copy names it and the weapon set it chose where the target prints that set too.

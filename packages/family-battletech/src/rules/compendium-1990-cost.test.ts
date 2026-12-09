@@ -229,7 +229,7 @@ describe("the vehicle and infantry tables (p. 130)", () => {
   it("prices infantry and battle armor from the same page: 600,000 a rifle platoon and 3,500,000 a point", () => {
     const units = listedUnits(rulesetOf(EDITION))!;
     const platoon = units.platoons.entries.find((entry) => entry.id === "foot-rifle");
-    const suit = units.suits.entries.find((entry) => entry.id === "elemental");
+    const suit = units.suits!.entries.find((entry) => entry.id === "elemental");
     if (!platoon || !suit) throw new Error("the entry is missing");
     const foot = listedInfantryCost(newListedInfantry(EDITION, platoon, "inner-sphere", false), units, costRules());
     expect([foot.total, foot.cite]).toEqual([600_000, { book: BOOK, page: 130 }]);

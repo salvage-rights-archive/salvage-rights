@@ -73,7 +73,7 @@ export default function ListedBaSheet({ record, catalog }: { record: BaRecord; c
   const name = `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed battle armor";
   const facts = listedBaFacts(record, catalog);
   const label = `Record sheet of ${name}. ${facts.join(". ")}`;
-  if (!units || !pages || !found) {
+  if (!units || !pages || !found || units.suits === undefined) {
     return (
       <svg className="bt-sheet" viewBox={`0 0 ${String(W)} ${String(H)}`} role="img" aria-label={label} xmlns="http://www.w3.org/2000/svg" fontFamily="Arial, Helvetica, sans-serif">
         <rect width={W} height={H} fill="#fff" />
@@ -130,7 +130,7 @@ export default function ListedBaSheet({ record, catalog }: { record: BaRecord; c
       <rect width={W} height={H} fill="#fff" />
       <text className="bt-sheet__head" x={40} y={30 + nameSize * 0.8} fontSize={nameSize} fill={INK} {...squeeze(name, nameSize, 1100)}>{name}</text>
       <text x={42} y={170} fontSize={34} fontWeight={700} fill={INK}>Battle armor record form</text>
-      <text x={42} y={206} fontSize={22} fill={INK}>{`${ruleset.rules?.name ?? ""}: the suits are on ${suitsAt}, the tables on p. ${String(units.suits.tablesPage)}, the leg and swarm attacks on pp. ${String(legPage)} and ${String(swarmPage)}.`}</text>
+      <text x={42} y={206} fontSize={22} fill={INK}>{`${ruleset.rules?.name ?? ""}: the suits are on ${suitsAt}, the tables on p. ${String(units.suits!.tablesPage)}, the leg and swarm attacks on pp. ${String(legPage)} and ${String(swarmPage)}.`}</text>
 
       <rect x={30} y={250} width={1130} height={1840} rx={14} fill="none" stroke={INK} strokeWidth={4} />
       <text x={left} y={300} fontSize={30} fill={INK}>{`Type: ${suit.name} (${record.techBase === "clan" ? "Clan Point" : "Inner Sphere squad"})`}</text>
@@ -189,8 +189,8 @@ export default function ListedBaSheet({ record, catalog }: { record: BaRecord; c
       <text x={left} y={2040} fontSize={28} fill={INK}>{cost.unpriced.length > 0 ? "Cost not printed" : `Cost ${money(cost.total)} C-bills (p. ${String(pages.cost)})`}</text>
       {bvShown !== undefined && <text x={left + 620} y={2040} fontSize={28} fill={INK}>{bv.unvalued.length > 0 ? `${bvShown} not printed` : `${bvShown} ${String(bv.total)} (p. ${String(pages.bv)})`}</text>}
 
-      <SheetTable x={1190} y={250} w={480} title={`Battle armor attack (p. ${String(units.suits.tablesPage)})`} head={["2D6", "1", "2", "3", "4", "5"]} rows={units.suits.attack.map((row, i) => [String(i + 2), ...row.map(String)])} rowH={30} font={22} />
-      <SheetTable x={1190} y={670} w={480} title={`Missiles hit (p. ${String(units.suits.tablesPage)})`} head={["2D6", "2", "4", "6", "8", "10"]} rows={units.suits.missiles.map((row, i) => [String(i + 2), ...row.map(String)])} rowH={30} font={22} />
+      <SheetTable x={1190} y={250} w={480} title={`Battle armor attack (p. ${String(units.suits!.tablesPage)})`} head={["2D6", "1", "2", "3", "4", "5"]} rows={units.suits!.attack.map((row, i) => [String(i + 2), ...row.map(String)])} rowH={30} font={22} />
+      <SheetTable x={1190} y={670} w={480} title={`Missiles hit (p. ${String(units.suits!.tablesPage)})`} head={["2D6", "2", "4", "6", "8", "10"]} rows={units.suits!.missiles.map((row, i) => [String(i + 2), ...row.map(String)])} rowH={30} font={22} />
       {leg && <SheetTable x={1190} y={legAt} w={480} title={`Leg attacks (p. ${String(legPage)})`} head={["Active", "To-hit"]} rows={bandRows(units.antiMech.leg.suit, 5)} rowH={30} font={22} />}
       {swarm && <SheetTable x={1190} y={swarmAt} w={480} title={`Swarm attacks (p. ${String(legPage)})`} head={["Active", "To-hit"]} rows={bandRows(units.antiMech.swarm.suit, 5)} rowH={30} font={22} />}
       {swarm && <SheetTable x={1190} y={hitAt} w={480} title={`Swarm hit location (p. ${String(swarmPage)})`} head={["2D6", "Location"]} rows={units.antiMech.swarmHits.map((loc, i) => [String(i + 2), loc])} rowH={30} font={22} />}
