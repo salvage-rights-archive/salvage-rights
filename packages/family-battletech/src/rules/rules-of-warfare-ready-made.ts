@@ -14,6 +14,7 @@ import { markOfficial } from "./official";
 import { markVehicleOfficial } from "./vehicle/checks";
 import { newVehicleRecord } from "./vehicle/vehicle";
 import type { VehicleRecord } from "./vehicle/vehicle";
+import type { ReadyMadeUnit } from "./ready-made";
 
 export const READY_MADE_EDITION = "rules-of-warfare";
 /** The configurations a ready-made OmniMech starts with: one Prime. */
@@ -143,7 +144,6 @@ function vehicleRecord(spec: ReadyMadeSpec, catalog: Catalog): VehicleRecord {
 /** The turret's weight the sheet prints (the Vedette's printed 0.8 is the slip its notes record). */
 const turretTonsOf = (spec: ReadyMadeSpec): number => spec.turretTons ?? Math.max(0.5, Math.round(spec.tons * 0.05 * 2) / 2);
 
-export type ReadyMadeUnit = MechRecord | VehicleRecord | OmniChassis;
 
 /** One design of the edition's list as the unit it is, found by the id the list offers (never by a place in the list). */
 export function readyMadeOf(designId: string, catalog: Catalog): ReadyMadeUnit {
