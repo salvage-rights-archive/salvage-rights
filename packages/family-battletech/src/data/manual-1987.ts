@@ -99,6 +99,8 @@ export const MANUAL_1987: EditionDiff = {
       "lam.costPage": 84,
       // The cost charts are this book's own pages (pp. 84-86), not numbers to map from the base's.
       "cost": "own",
+      // The heat scale is the one its own record sheet prints (p. 90), with the effects of pp. 29-30.
+      "heat": "own",
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
     },
   },
@@ -108,9 +110,8 @@ export const MANUAL_1987: EditionDiff = {
     only: [],
     plus: [
       ...rowsAt(87, [...ROWS, ...AMMO]),
-      ...rowsAt(45, ["vehicle-flamer-is", "ammo-vehicle-flamer-is"]),
-      // The inferno round: its rule is with the special weapons (p. 45) and the price list prices a ton at 13,500 (p. 86).
-      ...rowsAt(45, ["ammo-inferno-is"]),
+      // The vehicle flamer and the inferno round: their rules are with the special weapons (p. 45) and the price list prices both (p. 86).
+      ...rowsAt(45, ["vehicle-flamer-is", "ammo-vehicle-flamer-is", "ammo-inferno-is"]),
       ...rowsAt(79, ["heat-sink-is", "jump-jet-is"]),
     ],
   },
@@ -188,6 +189,32 @@ export const MANUAL_1987: EditionDiff = {
     },
     // The Engine Table's manufacturers (p. 88) are the Compendium's own column, carried from the base: `engineMakers` is a rating-to-maker
     // record with no page to cite, so this book leaves it as it is (task 1's test pins the 79 makers and p. 88).
+    // The heat scale of its own record sheet (p. 90, read on the page image): boxes 00 to 30 with no Overflow box, each level that has an effect
+    // in the sheet's own words. The thresholds equal every edition's table (audit s. 10); the wording is this sheet's.
+    heat: {
+      cite: { book: BOOK, page: 90 },
+      top: 30,
+      overflow: false,
+      rows: [
+        { level: 30, effect: "Shutdown" },
+        { level: 28, effect: "Ammo Explosion, avoid on 8+" },
+        { level: 26, effect: "Shutdown, avoid on 10+" },
+        { level: 25, effect: "-5 Movement Points" },
+        { level: 24, effect: "+4 Modifier to Fire" },
+        { level: 23, effect: "Ammo Explosion, avoid on 6+" },
+        { level: 22, effect: "Shutdown, avoid on 8+" },
+        { level: 20, effect: "-4 Movement Points" },
+        { level: 19, effect: "Ammo Explosion, avoid on 4+" },
+        { level: 18, effect: "Shutdown, avoid on 6+" },
+        { level: 17, effect: "+3 Modifier to Fire" },
+        { level: 15, effect: "-3 Movement Points" },
+        { level: 14, effect: "Shutdown, avoid on 4+" },
+        { level: 13, effect: "+2 Modifier to fire" },
+        { level: 10, effect: "-2 Movement Points" },
+        { level: 8, effect: "+1 Modifier to Fire" },
+        { level: 5, effect: "-1 Movement Points" },
+      ],
+    },
     // The book's own cost charts (pp. 84-86): its 'Mech chart, its vehicle chart, its infantry prices and the Weapons Price List with its
     // reloads. Every figure equals the later books' where the two share a line, except the jump jets, which this chart squares as a product, so
     // the edition carries its pages and its one differing line and no borrow of another book.
