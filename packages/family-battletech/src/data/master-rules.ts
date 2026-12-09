@@ -183,6 +183,17 @@ export interface EditionLevelThree {
   apocryphal?: readonly string[];
 }
 
+/** One mode of a book's Land-Air 'Mech, with the figures the book prints for it. Play text: the tool builds the conversion equipment and its
+ * cost, not a mode switch, so no rule reads these. */
+export interface EditionLamMode {
+  /** The mode's name ("AirMech"), or the change between two of them ("Conversion"). */
+  mode: string;
+  /** Each figure as the book gives it, in our own words: what it is, then the figure. */
+  figures: readonly (readonly [what: string, figure: string])[];
+  /** The printed page the mode's figures are on. */
+  page: number;
+}
+
 /** How a book builds its Land-Air 'Mech, where it prints construction rules of its own (The BattleTech Compendium p. 105). Absent: Interstellar
  * Operations: Alternate Eras' rules (data/chassis `LAM`: 10 or 15 percent of the tonnage rounded to a whole ton, three jump jets, Inner Sphere only). */
 export interface EditionLam {
@@ -198,6 +209,8 @@ export interface EditionLam {
   costFactor: number;
   /** The book adds these lines alone to the BattleMech construction rules (p. 105): no engine, gyro, slot, actuator or equipment restriction of its own. */
   plain: true;
+  /** The modes the book's play rules give it (pp. 104-105), read on the page images and kept as this book's play text. Absent: no mode figures. */
+  modes?: readonly EditionLamMode[];
 }
 
 export interface EditionRules {

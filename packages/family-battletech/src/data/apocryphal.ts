@@ -68,8 +68,8 @@ export interface WalkStep {
   listed: ReadonlyMap<string, ListedBy>;
   /** For an edition without lists (the current ones): whether it prints a key an older edition lists. */
   prints?: (key: string) => boolean;
-  /** A key the edition's book lists in an older edition but has no rules to build (the Land-Air 'Mech where its `lam` check is off): the walk leaves it
-   * to the configuration check, which names the book it is missing from. */
+  /** A key an older edition lists and this book has no rules to build (the Land-Air 'Mech where its `lam` check is off): the walk leaves it out,
+   * and the configuration check names the book it is missing from. */
   lacks?: (key: string) => boolean;
 }
 

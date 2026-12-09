@@ -297,11 +297,11 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   const configCost = own(CONFIGURATION_COST, record.configuration);
   // The book's own conversion share and page where it prints them (The BattleTech Compendium p. 128); IO:AE's table otherwise.
   const lam = own(LAM.conversionPercent, record.configuration) === undefined ? undefined : rulesetOf(record.editionId).rules?.lam;
-  const special: { structureFactor?: number; conversion?: number; cite: Cite; checked: Checked } | undefined = !configListed
+  const special: { structureFactor?: number; conversion?: number; cite: BookPage; checked: Checked } | undefined = !configListed
     ? undefined
     : lam === undefined
       ? configCost
-      : { conversion: lam.costFactor, cite: { book: (rulesetOf(record.editionId).rules?.book ?? LAM.cite.book) as Cite["book"], page: lam.costPage }, checked: "page" };
+      : { conversion: lam.costFactor, cite: { book: rulesetOf(record.editionId).rules?.book ?? LAM.cite.book, page: lam.costPage }, checked: "page" };
   const { items, unknown } = equipmentItems(record, catalog);
 
   // Cockpit, life support, sensors, musculature

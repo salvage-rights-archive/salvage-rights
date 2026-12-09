@@ -36,7 +36,23 @@ const lamFindings = (record: MechRecord) => findings(record).filter((f) => f.che
 
 describe("a Land-Air 'Mech under The BattleTech Compendium", () => {
   it("prints its own construction and cost pages, 55 tons, 10 percent and a half-ton rounding", () => {
-    expect(rulesetOf(EDITION).rules?.lam).toEqual({ page: 105, costPage: 128, maxTons: 55, conversionPercent: 10, rounding: "half-ton", costFactor: 0.75, plain: true });
+    expect(rulesetOf(EDITION).rules?.lam).toMatchObject({ page: 105, costPage: 128, maxTons: 55, conversionPercent: 10, rounding: "half-ton", costFactor: 0.75, plain: true });
+  });
+
+  it("keeps its three modes and their figures as play text, on pp. 104-105", () => {
+    // Read on the page images of the Corrected Second Printing: the modes and their figures, in our own words, with the page each is on.
+    const modes = rulesetOf(EDITION).rules?.lam?.modes ?? [];
+    expect(modes.map((row) => [row.mode, row.page])).toEqual([["BattleMech", 104], ["AirMech", 104], ["Fighter", 105], ["Conversion", 104]]);
+    const figures = (mode: string) => new Map(modes.find((row) => row.mode === mode)?.figures ?? []);
+    expect(figures("BattleMech").get("movement and combat")).toBe("as an ordinary BattleMech's");
+    expect(figures("AirMech").get("walking")).toContain("one-third");
+    expect(figures("AirMech").get("jumping")).toContain("three times");
+    expect(figures("AirMech").get("launching and landing")).toContain("2 MP");
+    expect(figures("AirMech").get("flight")).toContain("6 hexes");
+    expect(figures("Fighter").get("fuel")).toBe("30 points at the start");
+    expect(figures("Fighter").get("structural integrity")).toContain("minus 1");
+    expect(figures("Fighter").get("bombs")).toBe("none");
+    expect(figures("Conversion").get("combat")).toContain("+3");
   });
 
   it("offers the body, and not the bimodal LAM the book does not print", () => {
@@ -88,7 +104,7 @@ describe("a Land-Air 'Mech under The BattleTech Compendium", () => {
 
   it("is offered by the book, and not handed to a later book that has no LAM rules", () => {
     expect(partOffered("configuration", "lam", EDITION, "standard")).toBe(true);
-    expect(["master-rules-revised", "master-rules-1998", "third-edition", "rules-of-warfare"].map((id) => apocryphalIn(id).has("configuration:lam"))).toEqual([false, false, false, false]);
+    expect(["master-rules-revised", "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition"].map((id) => apocryphalIn(id).has("configuration:lam"))).toEqual([false, false, false, false, false]);
   });
 
   it("cannot be an OmniMech (p. 105)", () => {
