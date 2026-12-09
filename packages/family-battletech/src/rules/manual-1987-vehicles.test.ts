@@ -126,7 +126,7 @@ describe("the Manual's Vehicle Table (pp. 80-81)", () => {
 
   it("offers the vehicle beside the BattleMech, both ready", () => {
     const edition = LEGACY_EDITIONS.find((row) => row.id === EDITION);
-    expect(edition?.unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true], ["vehicle", true]]);
+    expect(edition?.unitTypes.map((row) => [row.id, row.ready])).toEqual([["mech", true], ["vehicle", true], ["infantry", true]]);
     expect(offeredEditions().map((row) => row.id)).toContain(EDITION);
   });
 });
