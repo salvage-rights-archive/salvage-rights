@@ -101,8 +101,10 @@ describe("the damage by the men left and the base to-hit numbers (pp. 144, 45)",
 });
 
 describe("the BattleArmor point (pp. 44-46)", () => {
-  it("is one Clan point of five, each suit with 11 armor and one anti-'Mech weapon, all alike", () => {
+  it("is one point of five, each suit with 11 armor and one anti-'Mech weapon, all alike, given to both tech bases", () => {
     expect(units().suits.entries.map((s) => [s.id, s.techBase, s.troopers, s.armor])).toEqual([["elemental", "clan", 5, 11]]);
+    // p. 46 gives the Inner Sphere the same suit with one hit marked at the start and one to five soldiers, so the point is both bases'.
+    expect(units().suits.entries[0]?.techBases).toEqual(["inner-sphere", "clan"]);
     expect(units().suits.tablesPage).toBe(46);
     // Every trooper carries the SRM-2 in two-shot salvos, and the point's one anti-'Mech weapon is the same for all five (p. 44).
     expect(suit("elemental").options.map((o) => o.id)).toEqual(["small-laser", "flamer", "machine-gun"]);
@@ -111,6 +113,14 @@ describe("the BattleArmor point (pp. 44-46)", () => {
     // The Inner Sphere rule of p. 46: one hit on each suit's armor at the start, and a unit of one to five soldiers.
     expect(suit("elemental").notes.some((note) => /one hit/.test(note.text) && note.page === 46)).toBe(true);
     expect(suit("elemental").notes.some((note) => /one to five/.test(note.text) && note.page === 46)).toBe(true);
+  });
+
+  it("makes an Inner Sphere point of the same suit, checked clean and priced at the book's 3,500,000", () => {
+    const entry = suit("elemental");
+    const inner = newListedBattleArmor(EDITION, entry, entry.options[0], "inner-sphere");
+    expect([inner.techBase, inner.troopers, inner.listed?.entry]).toEqual(["inner-sphere", 5, "elemental"]);
+    expect(checkBa(inner, catalog).filter((f) => f.level === "error")).toEqual([]);
+    expect(listedSuitCost(inner, units(), costRulesOf(EDITION)!.cost).total).toBe(3_500_000);
   });
 
   it("prints the attack and missile tables of pp. 45-46, cell for cell", () => {

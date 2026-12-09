@@ -93,6 +93,8 @@ export interface SuitEntry {
   id: string;
   name: string;
   techBase: "inner-sphere" | "clan";
+  /** The bases the book gives the unit, where one unit is both bases' (The BattleTech Compendium's point, p. 46): the player picks the base, and the entry's `techBase` is the default. Absent: `techBase` alone. */
+  techBases?: readonly ("inner-sphere" | "clan")[];
   /** 5 for a Clan Point, 4 for an Inner Sphere squad (pp. 61, 150). */
   troopers: number;
   /** Absent: the standard row of the Infantry Units Table (p. 61), 3 Jump and 1 Ground. */

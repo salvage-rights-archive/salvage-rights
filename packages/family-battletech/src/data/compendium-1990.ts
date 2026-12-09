@@ -252,8 +252,8 @@ export const COMPENDIUM_1990: EditionDiff = {
     checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "stealth", "aes", "umu", "clan-case", "pairing"],
     // A ton of ammunition for each launcher or ballistic class, half a ton for a machine gun (pp. 112-113).
     minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 112 },
-    // Infantry and battle armor are the book's fixed entries, not built (pp. 44-48): fifteen platoon types, its one BattleArmor point, the damage
-    // and to-hit tables of pp. 45 and 144, the anti-'Mech tables of pp. 47-48 and the cargo space of p. 44.
+    // Infantry and battle armor are the book's fixed entries, not built (pp. 44-48): fifteen platoon types, its one BattleArmor point (given to both
+    // technology bases, p. 46), the damage and to-hit tables of pp. 45 and 144, the anti-'Mech tables of pp. 47-48 and the cargo space of p. 44.
     units: COMPENDIUM_1990_UNITS,
     // The sheet's heat scale runs 0 to 30 with no box above it (p. 140); its thresholds equal every edition's, so the effects are the
     // base's rows and only the cite is this book's.

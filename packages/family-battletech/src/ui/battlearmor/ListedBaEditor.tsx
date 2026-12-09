@@ -45,10 +45,12 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
   const title = `${record.name.chassis} ${record.name.model}`.trim();
   const bases = ruleset.techBases.filter((b) => b !== "mixed");
   if (!units || !pages) return null;
-  const clanSize = units.suits.entries.find((s) => s.techBase === "clan")?.troopers ?? 0;
-  const squadSize = units.suits.entries.find((s) => s.techBase === "inner-sphere")?.troopers ?? 0;
+  // A suit the book gives to both bases (The BattleTech Compendium's point, p. 46) counts for each.
+  const sizeOf = (base: "inner-sphere" | "clan") => units.suits.entries.find((s) => (s.techBases ?? [s.techBase]).includes(base))?.troopers ?? 0;
+  const clanSize = sizeOf("clan");
+  const squadSize = sizeOf("inner-sphere");
   // Hide, do not mark: the suits of the unit's tech base are offered (a Clan unit is offered only Clan suits), and a suit the record already holds stays.
-  const suitsOf = (base: string) => units.suits.entries.filter((s) => s.techBase === base || s.id === record.listed?.entry);
+  const suitsOf = (base: string) => units.suits.entries.filter((s) => (s.techBases ?? [s.techBase]).includes(base as "inner-sphere" | "clan") || s.id === record.listed?.entry);
   const groups = [{ label: record.techBase === "clan" ? "Clan suits" : "Inner Sphere suits", options: suitsOf(record.techBase).map((s) => ({ value: s.id, label: s.name })) }];
   // Where the book prints no Battle Value of any kind the line is left out, and no words stand in for one (Rules of Warfare, design s.5).
   const label = bvLabel(record.editionId, "battlearmor");
@@ -154,7 +156,8 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
                   onChange={(v) => { edit((d) => { if (d.listed) d.listed = { entry: d.listed.entry, ...(v === "" ? {} : { option: v }), ...(d.listed.options === undefined ? {} : { options: d.listed.options }) }; }); }}
                 />
               )}
-              <NumberField id="field-troopers" label="Troopers" value={record.troopers} min={1} hint={suit === undefined ? undefined : `Up to ${String(suit.troopers)}; the figures scale to the troopers present (${page(pages.bvScale)}).`} onValid={(v) => { edit((d) => void (d.troopers = Math.floor(v ?? d.troopers)), "troopers"); }} />
+              {/* The scaling is the Battle Value's (p. 156 in the book that prints one); a book with no Battle Value cites none. */}
+              <NumberField id="field-troopers" label="Troopers" value={record.troopers} min={1} hint={suit === undefined ? undefined : label === undefined ? `Up to ${String(suit.troopers)}.` : `Up to ${String(suit.troopers)}; the figures scale to the troopers present (${page(pages.bvScale)}).`} onValid={(v) => { edit((d) => void (d.troopers = Math.floor(v ?? d.troopers)), "troopers"); }} />
               <NumberField id="field-gunnery" label="Gunnery skill" value={record.skills.gunnery} min={GUNNERY.min} max={GUNNERY.max} onValid={(v) => { edit((d) => void (d.skills.gunnery = Math.floor(v ?? d.skills.gunnery)), "gunnery"); }} />
             </div>
           </section>

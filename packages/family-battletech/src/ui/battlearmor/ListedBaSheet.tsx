@@ -40,7 +40,7 @@ export function listedBaFacts(record: BaRecord, catalog: Catalog): string[] {
   // This book prints no Battle Value of any kind, so the line is left out and no stand-in stands in for one (design s.5).
   const bvName = bvLabel(record.editionId, "battlearmor");
   return [
-    `${suit.name}, ${suit.techBase === "clan" ? "Clan" : "Inner Sphere"} technology, ${String(record.troopers)} of ${String(suit.troopers)} troopers`,
+    `${suit.name}, ${record.techBase === "clan" ? "Clan" : "Inner Sphere"} technology, ${String(record.troopers)} of ${String(suit.troopers)} troopers`,
     `Movement ${suitMoveText(suit)}; armor ${String(suit.armor)} points and the trooper's own; Gunnery ${String(record.skills.gunnery)}`,
     lines.length === 0 ? "No weapon set is chosen." : `Weapons: ${lines.map((l) => `${l.count > 1 ? `${String(l.count)} x ` : ""}${l.name} (damage ${l.damage}${l.range === "" ? "" : `, range ${l.range}`})`).join("; ")}`,
     `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (${costAt})`}${bvName === undefined ? "" : `; ${bvName} ${bv.unvalued.length > 0 ? "not printed" : `${String(bv.total)} (${bvAt})`}`}`,
@@ -131,7 +131,7 @@ export default function ListedBaSheet({ record, catalog }: { record: BaRecord; c
       <text x={42} y={206} fontSize={22} fill={INK}>{`${ruleset.rules?.name ?? ""}: the suits are on pp. ${String(pages.suitsFrom)} to ${String(pages.suitsTo)}, the tables on p. ${String(units.suits.tablesPage)}, the leg and swarm attacks on pp. ${String(legPage)} and ${String(swarmPage)}.`}</text>
 
       <rect x={30} y={250} width={1130} height={1840} rx={14} fill="none" stroke={INK} strokeWidth={4} />
-      <text x={left} y={300} fontSize={30} fill={INK}>{`Type: ${suit.name} (${suit.techBase === "clan" ? "Clan Point" : "Inner Sphere squad"})`}</text>
+      <text x={left} y={300} fontSize={30} fill={INK}>{`Type: ${suit.name} (${record.techBase === "clan" ? "Clan Point" : "Inner Sphere squad"})`}</text>
       <text x={left} y={346} fontSize={28} fill={INK}>{`Gunnery skill: ${String(record.skills.gunnery)}`}</text>
       <text x={left + 330} y={346} fontSize={28} fill={INK}>{`Troopers: ${String(record.troopers)} of ${String(suit.troopers)}`}</text>
       <text x={left} y={392} fontSize={28} fill={INK} {...squeeze(`Movement: ${suitMoveText(suit)}${suit.quad === true ? ", four-legged" : ""}`, 28, 1080)}>{`Movement: ${suitMoveText(suit)}${suit.quad === true ? ", four-legged" : ""}`}</text>

@@ -21,6 +21,9 @@ import { roundHalfUp } from "./walk";
 /** The entries of the record's edition, or undefined where it builds these families. */
 const unitsOf = (record: { editionId: string }): EditionUnits | undefined => listedUnits(rulesetOf(record.editionId));
 
+/** The technology bases a book's suit is given to: the entry's own list, or its one base (The BattleTech Compendium gives its point to both, p. 46). */
+export const suitBases = (suit: SuitEntry): readonly ("inner-sphere" | "clan")[] => suit.techBases ?? [suit.techBase];
+
 /** Every platoon type the edition lists: the Master Rules book's fifteen, then Maximum Tech's Level Three types (the LRM platoons and the combat engineers). */
 export const platoonEntriesOf = (units: EditionUnits): readonly PlatoonEntry[] => [...units.platoons.entries, ...(units.levelThree?.platoons ?? [])];
 
@@ -75,10 +78,10 @@ export function newListedInfantry(editionId: string, entry: PlatoonEntry, techBa
   return { ...record, squads, perSquad: Math.ceil(entry.troopers[techBase] / squads), antiMech, listed: { entry: entry.id } };
 }
 
-/** A new suit unit of a book suit, with the troopers of the suit's full Point or squad. A suit with one weapon set has it chosen; any other waits for the player's choice. */
-export function newListedBattleArmor(editionId: string, suit: SuitEntry, option: SuitOption | undefined): BaRecord {
+/** A new suit unit of a book suit, with the troopers of the suit's full Point or squad. A suit with one weapon set has it chosen; any other waits for the player's choice. `techBase` is the player's where the book gives the suit to both bases (The BattleTech Compendium's point, p. 46). */
+export function newListedBattleArmor(editionId: string, suit: SuitEntry, option: SuitOption | undefined, techBase: "inner-sphere" | "clan" = suit.techBase): BaRecord {
   const chosen = option ?? (suit.options.length === 1 ? suit.options[0] : undefined);
-  return { ...newBaRecord({ weightClass: "light", techBase: suit.techBase, troopers: suit.troopers, chassis: suit.name }, editionId), listed: { entry: suit.id, ...(chosen === undefined ? {} : { option: chosen.id }) } };
+  return { ...newBaRecord({ weightClass: "light", techBase, troopers: suit.troopers, chassis: suit.name }, editionId), listed: { entry: suit.id, ...(chosen === undefined ? {} : { option: chosen.id }) } };
 }
 
 // ---- cost, Battle Value 1 and the check ----
@@ -348,7 +351,7 @@ export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset,
     return out;
   }
   const page = suit.pages[0] ?? units.suits.tablesPage;
-  if (record.techBase !== suit.techBase) add("error", "listed-tech-base", `The ${suit.name} is a ${suit.techBase === "clan" ? "Clan" : "Inner Sphere"} suit; set the tech base to match.`, page, "techBase");
+  if (!suitBases(suit).includes(record.techBase)) add("error", "listed-tech-base", `The ${suit.name} is a ${suit.techBase === "clan" ? "Clan" : "Inner Sphere"} suit; set the tech base to match.`, page, "techBase");
   if (record.troopers < 1 || record.troopers > suit.troopers) add("error", "listed-troopers", `A ${suit.name} ${suit.techBase === "clan" ? "Point" : "squad"} has ${String(suit.troopers)} troopers; this unit has ${String(record.troopers)}. Use 1 to ${String(suit.troopers)}.`, page, "troopers");
   for (const id of options) {
     const o = three?.options.find((candidate) => candidate.id === id);

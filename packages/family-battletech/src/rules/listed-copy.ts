@@ -4,7 +4,7 @@
 import { WEIGHT_CLASSES } from "../data/battlearmor";
 import type { RulesLevel } from "../data/chassis";
 import type { WeightClassRow } from "../data/battlearmor";
-import type { PlatoonEntry, SuitEntry } from "../data/master-rules-units";
+import type { PlatoonEntry } from "../data/master-rules-units";
 import { listedUnits, rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import { checkBa } from "./battlearmor/checks";
@@ -15,7 +15,7 @@ import { copyName, datingLacks, fitToEdition, unclaim, yearLack } from "./copy-e
 import type { Lack } from "./copy-edition";
 import type { InfantryRecord } from "./infantry/platoon";
 import { newInfantryRecord } from "./infantry/platoon";
-import { platoonEntryOf, startingTroopers, suitEntryOf, suitWeaponLines } from "./listed-units";
+import { platoonEntryOf, startingTroopers, suitBases, suitEntryOf, suitWeaponLines } from "./listed-units";
 
 /** What a copy out of the edition cannot carry of the special equipment of Maximum Tech (Level Three): the current rules build infantry from their own kits, so each piece the record holds is a lack. */
 function equipmentLacks(options: readonly string[] | undefined, editionId: string, family: "platoon" | "suit"): Lack[] {
@@ -117,9 +117,9 @@ const classesFrom = (armor: number): WeightClassRow[] => {
 /** The stealth armor of an entry in our words, for the lack that says the copy has none. */
 const stealthWords = (stealth: readonly [number | null, number, number]): string => `${stealth[0] === null ? "" : `${String(stealth[0])} at short range, `}${String(stealth[1])} at medium range and ${String(stealth[2])} at long range`;
 
-/** The catalog's battle armor row for one of a suit's weapons, by name within the suit's tech base; undefined when the catalog has none. */
-function weaponRow(suit: SuitEntry, catalog: Catalog, editionId: string, name: string) {
-  return catalog.match(`${name} (Battle Armor)`, suit.techBase, editionId);
+/** The catalog's battle armor row for one of a suit's weapons, by name within the record's tech base; undefined when the catalog has none. */
+function weaponRow(catalog: Catalog, editionId: string, name: string, techBase: "inner-sphere" | "clan") {
+  return catalog.match(`${name} (Battle Armor)`, techBase, editionId);
 }
 
 /** A copy of the suit unit under another edition, with a new id and "(copy)" after its model. */
@@ -144,8 +144,10 @@ export function copyBattleArmorToEdition(record: BaRecord, targetEditionId: stri
   } else if (found !== undefined && !targetListed) {
     const { suit, option } = found;
     const move = suit.move === undefined ? { jump: 3, ground: 1 } : suit.move;
+    // The base the copy is built in: the record's, where the book gives the suit to it (The BattleTech Compendium's point, p. 46); else the suit's.
+    const techBase = suitBases(suit).includes(record.techBase) ? record.techBase : suit.techBase;
     // Every construction field is set from a fresh record, so nothing of an earlier build in the current rules is left; the identity, the skills, the troopers present and the notes stay.
-    resetFrom(copy, newBaRecord({ weightClass: "light", techBase: suit.techBase, body: suit.quad === true ? "quad" : "humanoid", troopers: record.troopers }, targetEditionId), BA_BUILD);
+    resetFrom(copy, newBaRecord({ weightClass: "light", techBase, body: suit.quad === true ? "quad" : "humanoid", troopers: record.troopers }, targetEditionId), BA_BUILD);
     copy.armor = { type: "standard", points: suit.armor };
     copy.ground = move.ground ?? (copy.body === "quad" ? 2 : 1);
     if (move.mode === "vtol") lacks.push({ what: "VTOL movement", why: "The book prints no MP for it, so none is set." });
@@ -158,7 +160,7 @@ export function copyBattleArmorToEdition(record: BaRecord, targetEditionId: stri
     else {
       let placed = 0;
       for (const line of suitWeaponLines(suit, chosen, catalog, record.editionId)) {
-        const row = weaponRow(suit, catalog, targetEditionId, line.name);
+        const row = weaponRow(catalog, targetEditionId, line.name, techBase);
         if (!row) {
           lacks.push({ what: line.name, why: "No current battle armor row stands for it, so it is left off." });
           continue;
