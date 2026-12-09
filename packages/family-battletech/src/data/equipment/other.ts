@@ -1573,10 +1573,12 @@ export const OTHER: EquipmentGroup[] = [
     };
   }),
   // The infantry TAG (A Time of War p. 275: 20 kg, 40,000, the man-portable light TAG; TO:AUE p. 153: ranges 3/6/9; dates IO:AE p. 51-52). MegaMek's Support
-  // Vehicle files mount it. No book prints it a line of the infantry weapons table (no base range, damage or Battle Value), so it is not an infantry weapon
-  // row: a platoon's TAG troops are a count of their own. Extinct 2770, back 3051; the Clan row takes the first year, marked inferred.
+  // Vehicle files mount it. It fits Support Vehicles (as a light weapon, TM p. 136) and conventional infantry (TAG troops, TO:AUE p. 153). No book prints it a
+  // line of the infantry weapons table (no base range, damage or Battle Value), so it is not an infantry weapon row: a platoon's TAG troops are a count of
+  // their own, and battle armor cannot hold it (an anti-personnel mount or armored glove takes only infantry-table weapons, TM pp. 170, 262, 271). No 'Mech
+  // mounts it. Extinct 2770, back 3051; the Clan row takes the first year, marked inferred.
   {
-    defaults: { kind: "other", cite: { book: "A Time of War", page: 275 }, playCite: { book: TO, page: 153 }, checked: "page", tons: 0.02, slots: 1, range: [0, 3, 6, 9], units: ["vehicle"] },
+    defaults: { kind: "other", cite: { book: "A Time of War", page: 275 }, playCite: { book: TO, page: 153 }, checked: "page", tons: 0.02, slots: 1, range: [0, 3, 6, 9], units: ["vehicle", "infantry"] },
     items: [
       { id: "inf-tag-is", name: "TAG (Infantry)", techBase: "inner-sphere", availability: [{ from: 2610, to: 2770 }, { from: 3051 }], prototypeYear: 2598 },
       { id: "inf-tag-clan", name: "TAG (Infantry)", techBase: "clan", availability: [{ from: 2610 }], yearsInferred: true },
