@@ -15,7 +15,7 @@ import type { WeaponQuirkLine } from "../megamek/quirks";
 import type { TechBase } from "../mech";
 import { fromMordelVehicle } from "./mordel";
 import type { VehicleMordelImport } from "./mordel";
-import { TURRET_ITEMS, armorLocations, energyHeat, freeHeatSinks, turretOptions } from "./vehicle";
+import { TURRET_ITEMS, armorLocations, energyHeat, freeHeatSinks, isFlatbed, turretOptions } from "./vehicle";
 import type { VehicleMount, VehicleRecord } from "./vehicle";
 import { own, stemOf } from "../walk";
 
@@ -502,6 +502,7 @@ export function toBlk(record: VehicleRecord, catalog: Catalog): { fileName: stri
   const text = `${blocks.join("\n\n")}\n`;
   // Items said by the blocks themselves (the dual and chin turrets, and what went to the transporters) are not lines to name.
   const named = record.mounts.filter((m) => !carried.has(m) && stemOf(m.equipmentId ?? "") !== TURRET_ITEMS.second && stemOf(m.equipmentId ?? "") !== TURRET_ITEMS.chin);
+  if (isFlatbed(record)) warnings.push("A MegaMek file has no way to say a unit is a flatbed, so it is written as an ordinary trailer.");
   warnings.push(...commonWarnings(record.year, named, catalog, text));
   warnings.push(...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks));
   return { fileName, text, warnings };

@@ -72,8 +72,11 @@ export interface SupportVehicleRecord {
   /** Tons of fuel: a range for most, Fuel Points for an air unit; derived from this. */
   fuelTons: number;
   turret: boolean;
-  /** A rail car designated a flat car, its cargo carried outside (TO:AUE p. 63). Absent: not one (a car with no engine is then a box car). */
+  /** A rail car designated a flat car, or a wheeled or tracked flatbed: its cargo is carried outside (TO:AUE p. 63). Absent: not one. */
   flatCar?: boolean;
+  /** A flat car on MagLev rails: no engine of its own, it takes the hauling engine's power through a coupler at the hitch, which meets the rule that a
+   * MagLev trailer is powered (p. 62). The owner's ruling (2026-12-09); the books print no weight or cost for the coupler, so it has none. */
+  maglevCoupler?: boolean;
   /** The armor: its BAR and Tech Rating, and the points in each location. The weight follows from the points. `fileType` is MegaMek's armor code from
    * a file whose armor has no BAR (0 is standard military armor), kept to be written back. */
   armor: { bar: number; rating: TechRating | (string & {}); points: Record<string, number>; fileType?: number };
@@ -247,7 +250,7 @@ function mountOf(v: Record<string, unknown>, index: number): SvMount {
   return mount;
 }
 
-const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "structure", "cruise", "engine", "fuelTons", "turret", "armor", "fireControl", "extraCrew", "heatSinks", "mounts", "official", "notes", "picture", "quirks", "customQuirks", "omniBase", "listedFuelPoints", "mixedChassis", "flatCar"] as const;
+const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "structure", "cruise", "engine", "fuelTons", "turret", "armor", "fireControl", "extraCrew", "heatSinks", "mounts", "official", "notes", "picture", "quirks", "customQuirks", "omniBase", "listedFuelPoints", "mixedChassis", "flatCar", "maglevCoupler"] as const;
 
 function officialOf(v: unknown): OfficialMark | undefined {
   if (!isObject(v) || (v.status !== "official" && v.status !== "not-official")) return undefined;
@@ -304,6 +307,7 @@ export function withDefaults(value: unknown, fallbackId = ""): SupportVehicleRec
   if (isNumber(v.listedFuelPoints)) record.listedFuelPoints = v.listedFuelPoints;
   if (v.mixedChassis === "clan") record.mixedChassis = "clan";
   if (v.flatCar === true) record.flatCar = true;
+  if (v.maglevCoupler === true) record.maglevCoupler = true;
   return record;
 }
 
@@ -740,8 +744,14 @@ export function svTally(record: SupportVehicleRecord, catalog: Catalog): SvTally
 
 // ---- Flat cars ---------------------------------------------------------------------------------------------------------------------
 
-/** A flat car in force: the setting counts on a rail unit only (TO:AUE p. 63). */
-export const isFlatCar = (record: Pick<SupportVehicleRecord, "motive" | "flatCar">): boolean => record.motive === "rail" && record.flatCar === true;
+/** The motive types the rule builds: a rail flat car, and a wheeled or tracked flatbed (TO:AUE p. 63). */
+export const canBeFlatCar = (record: Pick<SupportVehicleRecord, "motive">): boolean => ["rail", "wheeled", "tracked"].includes(record.motive);
+/** A flat car or flatbed in force: the setting counts on those motive types only. */
+export const isFlatCar = (record: Pick<SupportVehicleRecord, "motive" | "flatCar">): boolean => canBeFlatCar(record) && record.flatCar === true;
+/** What the book calls it: a flat car on rails, a flatbed on the road. */
+export const flatCarWord = (record: Pick<SupportVehicleRecord, "motive">): string => (record.motive === "rail" ? "flat car" : "flatbed");
+/** A rail unit with no engine that runs on MagLev rails. */
+export const hasMaglevCoupler = (record: Pick<SupportVehicleRecord, "motive" | "engine" | "maglevCoupler">): boolean => record.motive === "rail" && record.engine.type === "none" && record.maglevCoupler === true;
 /** The weight a flat car leaves unused, which comes off the weight of the cargo or units it carries, to nothing at least (TO:AUE p. 63). */
 export const flatCarSpareTons = (record: SupportVehicleRecord, catalog: Catalog): number => Math.max(0, tidy(record.tons - svTally(record, catalog).total));
 
