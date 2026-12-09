@@ -20,7 +20,7 @@ beforeAll(async () => {
   catalog = await loadCatalog();
 });
 const suit = (id: string, option?: string): BaRecord => {
-  const entry = U.suits.entries.find((s) => s.id === id)!;
+  const entry = U.suits!.entries.find((s) => s.id === id)!;
   return { ...newListedBattleArmor(MR, entry, option === undefined ? undefined : entry.options.find((o) => o.id === option)), id: "b1", name: { chassis: entry.name, model: "A" } };
 };
 const errors = (record: BaRecord) => checkBa(record, catalog).filter((f) => f.level === "error" && f.check !== "year");
@@ -86,7 +86,7 @@ describe("the suits Technical Readout: 3058 Upgrade prints for the current rules
     expect(copy.lacks.some((lack) => /grenade launcher/.test(lack.what))).toBe(true);
     expect({ ours: battleValue(copy.record, catalog).total, printed: 95 }).toEqual({ ours: 91, printed: 95 });
     // The Special Ops loadout is no option of the edition's entry (it prints one auto grenade launcher), so its printed 98 is not built.
-    expect(U.suits.entries.find((s) => s.id === "infiltrator-stealth")?.options.map((o) => o.id)).toEqual(["standard"]);
+    expect(U.suits!.entries.find((s) => s.id === "infiltrator-stealth")?.options.map((o) => o.id)).toEqual(["standard"]);
   });
 
   it("builds the Sloth in the heavy class, its two small lasers and pop-up mine at the readout's Battle Value", () => {

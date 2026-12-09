@@ -70,7 +70,7 @@ describe("the platoon sheet at Level Three", () => {
 });
 
 describe("the suit sheet at Level Three", () => {
-  const suit = U.suits.entries.find((s) => s.id === "standard-is")!;
+  const suit = U.suits!.entries.find((s) => s.id === "standard-is")!;
   const unit = (options: string[]): BaRecord => ({ ...newListedBattleArmor(MR, suit, suit.options[0]), id: "b1", name: { chassis: "Squad", model: "" }, rulesLevel: "experimental", listed: { entry: suit.id, option: suit.options[0]!.id, ...(options.length > 0 ? { options } : {}) } });
   it("says a submersible squad's level, equipment and the pages of its price and Battle Value", () => {
     const facts = listedBaFacts(unit(["submersible"]), catalog).join(" | ");

@@ -6,6 +6,7 @@ import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { MASTER_RULES_REVISED_UNITS as U } from "../data/master-rules-units";
+import { listedUnits, rulesetOf } from "../data/rulesets";
 import { loadCatalog } from "../rules/catalog";
 import { newListedBattleArmor, newListedInfantry } from "../rules/listed-units";
 import { newBaRecord } from "../rules/battlearmor/record";
@@ -24,7 +25,7 @@ import { openInfantryStorage } from "./infantry/storage";
 const MR = "master-rules-revised";
 const TW = "total-warfare";
 const catalog = await loadCatalog();
-const suit = (id: string) => U.suits.entries.find((s) => s.id === id)!;
+const suit = (id: string) => U.suits!.entries.find((s) => s.id === id)!;
 const platoon = (id: string) => U.platoons.entries.find((p) => p.id === id)!;
 const platoonUnit = (id: string, patch: Partial<InfantryRecord> = {}): InfantryRecord => ({ ...newListedInfantry(MR, platoon(id), "inner-sphere", false), id: "i1", name: { chassis: "Sheet", model: "" }, ...patch });
 const suitUnit = (id: string, option?: string, patch: Partial<BaRecord> = {}): BaRecord => ({ ...newListedBattleArmor(MR, suit(id), option === undefined ? undefined : suit(id).options.find((o) => o.id === option)), id: "b1", name: { chassis: suit(id).name, model: "" }, ...patch });
@@ -149,7 +150,7 @@ describe("the battle armor sheet", () => {
   });
   it("wraps every long line inside the sheet: nothing of any suit block, damage column or notes runs past its panel", () => {
     // A line width is estimated as the sheet own helper does, 0.55 of the type size a character; the unit block ends at x 1160, the tables start at 1190 and the sheet ends at 1700.
-    for (const entry of U.suits.entries) {
+    for (const entry of U.suits!.entries) {
       for (const option of entry.options) {
         const { container } = render(<ListedBaSheet record={suitUnit(entry.id, option.id)} catalog={catalog} />);
         const over = [...container.querySelectorAll("text")]
@@ -211,6 +212,15 @@ describe("the sheet pages", () => {
       expect(container.querySelector("[data-box]") !== null).toBe(listed);
       unmount();
     }
+  });
+  it("prints the Compendium's one suit page as one page, not a range of one", () => {
+    const C = "compendium-1990";
+    const entry = listedUnits(rulesetOf(C))!.suits!.entries[0]!;
+    const record = { ...newListedBattleArmor(C, entry, entry.options[0], "inner-sphere"), id: "c1", name: { chassis: "BattleArmor", model: "" } };
+    const { container } = render(<ListedBaSheet record={record} catalog={catalog} />);
+    const header = textOf(container, "text").find((text) => text?.includes("the suits are on"));
+    expect(header).toContain("the suits are on p. 46,");
+    expect(header).not.toContain("46 to 46");
   });
   it("show the suit sheet under the edition, and the construction sheet under a current one", async () => {
     await (await openBaStorage()).save(suitUnit("elemental", "flamer"));

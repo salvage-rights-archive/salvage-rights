@@ -13,7 +13,7 @@ beforeAll(async () => {
   catalog = await loadCatalog();
 });
 const platoon = (id: string) => U.platoons.entries.find((e) => e.id === id)!;
-const suit = (id: string) => U.suits.entries.find((e) => e.id === id)!;
+const suit = (id: string) => U.suits!.entries.find((e) => e.id === id)!;
 
 describe("the fifteen platoon types (p. 61)", () => {
   it("are three motives by five weapons, with the printed MP and troopers", () => {
@@ -38,17 +38,17 @@ describe("the fifteen platoon types (p. 61)", () => {
 
 describe("the twenty suits (pp. 61-71)", () => {
   it("are five Clan and fifteen Inner Sphere lines, a Point of five or a squad of four", () => {
-    const clan = U.suits.entries.filter((s) => s.techBase === "clan");
+    const clan = U.suits!.entries.filter((s) => s.techBase === "clan");
     expect(clan.map((s) => s.id)).toEqual(["elemental", "gnome", "salamander", "sylph", "undine"]);
-    expect(U.suits.entries).toHaveLength(20);
+    expect(U.suits!.entries).toHaveLength(20);
     expect(clan.every((s) => s.troopers === 5)).toBe(true);
-    expect(U.suits.entries.filter((s) => s.techBase === "inner-sphere").every((s) => s.troopers === 4)).toBe(true);
+    expect(U.suits!.entries.filter((s) => s.techBase === "inner-sphere").every((s) => s.troopers === 4)).toBe(true);
   });
   it("carry the printed armor, motion and flags", () => {
     expect([suit("elemental").armor, suit("kanazuchi").armor, suit("sylph").armor]).toEqual([10, 15, 5]);
     expect([suit("fenrir").quad, suit("sloth").quad, suit("kage").quad]).toEqual([true, true, undefined]);
     expect([suit("kage").move, suit("fenrir").move, suit("kanazuchi").move]).toEqual([{ jump: 4 }, { ground: 4 }, { ground: 1 }]);
-    expect(U.suits.entries.filter((s) => !s.antiMech).map((s) => s.id)).toEqual(["gnome", "undine", "fenrir", "infiltrator-stealth", "kanazuchi", "sloth"]);
+    expect(U.suits!.entries.filter((s) => !s.antiMech).map((s) => s.id)).toEqual(["gnome", "undine", "fenrir", "infiltrator-stealth", "kanazuchi", "sloth"]);
     // The book gives the Sylph's VTOL motion no MP (p. 65), so none is made up; the Infiltrator Mk. II takes the standard row (our reading, tested below).
     expect(suit("sylph").move).toEqual({ ground: 1, mode: "vtol" });
   });
@@ -57,7 +57,7 @@ describe("the twenty suits (pp. 61-71)", () => {
     expect(suit("kanazuchi").options).toHaveLength(1);
   });
   it("name only catalog rows that the edition lists", () => {
-    for (const s of U.suits.entries) for (const o of s.options) for (const w of o.weapons) if ("row" in w) expect([s.id, w.row, catalog.byId(w.row) !== undefined && rowListed(w.row, rulesetOf(EDITION))]).toEqual([s.id, w.row, true]);
+    for (const s of U.suits!.entries) for (const o of s.options) for (const w of o.weapons) if ("row" in w) expect([s.id, w.row, catalog.byId(w.row) !== undefined && rowListed(w.row, rulesetOf(EDITION))]).toEqual([s.id, w.row, true]);
   });
   it("name weapons that the book's tables print the figures of (damage and range of the catalog row under the edition)", () => {
     const row = (id: string) => catalog.rowFor(id, EDITION)!;
@@ -105,7 +105,7 @@ describe("the suits' notes and weapons, with the page each rule is on", () => {
     expect(shots("kage", "flamer")[0]).toEqual(["flamer-is", undefined, 1]);
   });
   it("mark the options that carry a TAG, and no others (Fa Shih, Kage and Purifier)", () => {
-    const tagged = U.suits.entries.flatMap((s) => s.options.filter((o) => o.tag === true).map((o) => `${s.id}:${o.id}`));
+    const tagged = U.suits!.entries.flatMap((s) => s.options.filter((o) => o.tag === true).map((o) => `${s.id}:${o.id}`));
     expect(tagged).toEqual(["fa-shih:tag", "kage:tag", "purifier:tag"]);
   });
   it("read the Gray Death Light Scout's weapons from the unarmored infantry table (p. 62) and print no damage of their own", () => {
@@ -115,17 +115,17 @@ describe("the suits' notes and weapons, with the page each rule is on", () => {
   });
   it("let the Undine make a leg attack in deep water, where it makes no other anti-'Mech attack (p. 66)", () => {
     expect([suit("undine").antiMech, suit("undine").legInWater]).toEqual([false, true]);
-    expect(U.suits.entries.filter((s) => s.legInWater === true).map((s) => s.id)).toEqual(["undine"]);
+    expect(U.suits!.entries.filter((s) => s.legInWater === true).map((s) => s.id)).toEqual(["undine"]);
   });
 });
 
 describe("the tables", () => {
   it("print the attack, missile, leg and swarm tables with the rows the sheet leaves out", () => {
-    expect(U.suits.attack).toHaveLength(11);
-    expect(U.suits.attack[5]![2]).toBe(2); // row 7, three troopers
-    expect(U.suits.attack[5]![4]).toBe(3); // row 7, five troopers: 3
-    expect(U.suits.attack[10]).toEqual([1, 2, 3, 4, 5]);
-    expect(U.suits.missiles[9]![4]).toBe(10);
+    expect(U.suits!.attack).toHaveLength(11);
+    expect(U.suits!.attack[5]![2]).toBe(2); // row 7, three troopers
+    expect(U.suits!.attack[5]![4]).toBe(3); // row 7, five troopers: 3
+    expect(U.suits!.attack[10]).toEqual([1, 2, 3, 4, 5]);
+    expect(U.suits!.missiles[9]![4]).toBe(10);
     expect(U.antiMech.leg.platoon[0]).toEqual([22, 4]);
     expect(U.antiMech.leg.platoon.at(-1)).toEqual([1, null]);
     expect(U.antiMech.leg.suit[0]).toEqual([4, 4]);
@@ -143,9 +143,9 @@ describe("the prices (p. 150)", () => {
     expect(cost.page).toBe(150);
     expect([cost.platoons["foot:rifle"], cost.platoons["foot:mg-flamer"], cost.platoons["motorized:laser"], cost.platoons["jump:srm"]]).toEqual([600_000, 800_000, 1_920_000, 2_800_000]);
     expect(cost.antiMechTimes).toBe(5);
-    expect([cost.suits.elemental, cost.suits.gnome, cost.suits.salamander, cost.suits.sylph, cost.suits.purifier, cost.suits["gray-death-light-scout"]]).toEqual([3_500_000, 5_250_000, 3_325_000, 3_325_000, 2_400_000, 1_650_000]);
-    expect([cost.suits.cavalier, cost.suits.raiden, cost.suits["gray-death-standard"]]).toEqual([2_400_000, 2_400_000, 2_400_000]);
-    expect(Object.keys(cost.suits).sort()).toEqual(U.suits.entries.map((s) => s.id).sort());
+    expect([cost.suits!.elemental, cost.suits!.gnome, cost.suits!.salamander, cost.suits!.sylph, cost.suits!.purifier, cost.suits["gray-death-light-scout"]]).toEqual([3_500_000, 5_250_000, 3_325_000, 3_325_000, 2_400_000, 1_650_000]);
+    expect([cost.suits!.cavalier, cost.suits!.raiden, cost.suits["gray-death-standard"]]).toEqual([2_400_000, 2_400_000, 2_400_000]);
+    expect(Object.keys(cost.suits).sort()).toEqual(U.suits!.entries.map((s) => s.id).sort());
     expect(Object.keys(cost.platoons)).toHaveLength(12);
   });
 });
@@ -164,7 +164,7 @@ describe("the Battle Values (p. 155)", () => {
   it("give a suit its one printed figure, and the Gray Death Light Scout one figure for options that share it", () => {
     expect(BV1_UNITS.suits["elemental:small-laser"]).toEqual({ bv: 279 });
     expect(BV1_UNITS.suits["elemental:flamer"]).toEqual({ bv: 245 });
-    expect(BV1_UNITS.suits.gnome).toEqual({ bv: 360 });
+    expect(BV1_UNITS.suits!.gnome).toEqual({ bv: 360 });
     expect(BV1_UNITS.suits["standard-is:srm"]).toEqual({ bv: 132 });
     expect(BV1_UNITS.suits["fenrir:small-lasers"]).toEqual({ bv: 148 });
     expect(BV1_UNITS.suits["kage:tag"]).toEqual({ bv: 63 });
@@ -178,7 +178,7 @@ describe("the Battle Values (p. 155)", () => {
     const keys = new Set(Object.keys(BV1_UNITS.suits));
     const used = new Set<string>();
     const unvalued = new Set(["cavalier", "raiden", "gray-death-standard"]);
-    for (const s of U.suits.entries) {
+    for (const s of U.suits!.entries) {
       if (unvalued.has(s.id)) continue;
       for (const o of s.options) {
         const key = s.options.length === 1 ? s.id : `${s.id}:${o.bv ?? o.id}`;

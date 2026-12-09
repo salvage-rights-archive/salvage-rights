@@ -36,7 +36,7 @@ function plain(editionId: string, patch: Partial<MechRecord> = {}): MechRecord {
 
 /** A suit of an edition's own list, with the weapon set the book prints first. */
 function suitIn(editionId: string, id: string): BaRecord {
-  const entry = listedUnits(rulesetOf(editionId))?.suits.entries.find((each) => each.id === id) as SuitEntry;
+  const entry = listedUnits(rulesetOf(editionId))?.suits!.entries.find((each) => each.id === id) as SuitEntry;
   return { ...newListedBattleArmor(editionId, entry, entry.options[0]), id: "b1", name: { chassis: entry.name, model: "A" } };
 }
 
