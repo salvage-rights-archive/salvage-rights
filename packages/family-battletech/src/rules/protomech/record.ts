@@ -6,6 +6,7 @@ import { RULES_LEVELS } from "../../data/chassis";
 import type { RulesLevel } from "../../data/chassis";
 import { DEFAULT_EDITION } from "../../data/editions";
 import { PROTO_CODES, PROTO_WEIGHT } from "../../data/protomech";
+import type { UnitQuirk } from "../../data/quirks";
 import type { OfficialMark } from "../mech";
 
 /** One weapon or item on the unit. `location` is a ProtoMech location code; a code we do not know is kept (the rules check reports it). */
@@ -23,6 +24,8 @@ export interface ProtoMount {
   shots?: number;
   /** Of `shots`, how many are armor-piercing rounds (a ProtoMech autocannon only): each weighs twice a standard round (TW p. 140, TO:AUE p. 98). */
   apShots?: number;
+  /** Weapon quirks (data/quirks.ts ids), kept from a MegaMek file. */
+  quirks?: string[];
 }
 
 export interface ProtoRecord {
@@ -62,6 +65,8 @@ export interface ProtoRecord {
   official?: OfficialMark;
   notes: Record<string, string>;
   picture?: { dataUrl: string };
+  /** Design quirks, kept from a MegaMek file. */
+  quirks?: UnitQuirk[];
   /** Set when the unit came from mordel.net: which unit, when, and the values Mordel gave for it (to compare with ours). */
   source?: { kind: "mordel"; unitType: string; id: number; designer: string; fetchedAt: string; values: { battleValue?: number; cost?: number; rulesLevel?: string; era?: string } };
 }
@@ -114,7 +119,7 @@ const str = (v: unknown, fallback: string) => (isString(v) ? v : fallback);
 const num = (v: unknown, fallback: number) => (isNumber(v) ? v : fallback);
 const unknownKeys = (v: Record<string, unknown>, known: readonly string[]): Record<string, unknown> => Object.fromEntries(Object.entries(v).filter(([k]) => !known.includes(k)));
 
-const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "rear", "tubes", "shots", "apShots"] as const;
+const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "rear", "tubes", "shots", "apShots", "quirks"] as const;
 function mountOf(v: Record<string, unknown>, index: number): ProtoMount {
   const mount: ProtoMount = {
     ...unknownKeys(v, MOUNT_KEYS),
@@ -127,6 +132,7 @@ function mountOf(v: Record<string, unknown>, index: number): ProtoMount {
   if (isNumber(v.tubes)) mount.tubes = v.tubes;
   if (isNumber(v.shots)) mount.shots = v.shots;
   if (isNumber(v.apShots)) mount.apShots = v.apShots;
+  if (Array.isArray(v.quirks)) mount.quirks = v.quirks.filter(isString);
   return mount;
 }
 
@@ -139,7 +145,7 @@ function officialOf(v: unknown): OfficialMark | undefined {
   return mark;
 }
 
-const RECORD_KEYS = ["schema", "id", "editionId", "name", "unitType", "techBase", "year", "era", "rulesLevel", "tons", "configuration", "walk", "jump", "booster", "mainGun", "cockpit", "armorType", "jumpType", "partialWing", "heatSinks", "armor", "mounts", "official", "notes", "picture", "source"] as const;
+const RECORD_KEYS = ["schema", "id", "editionId", "name", "unitType", "techBase", "year", "era", "rulesLevel", "tons", "configuration", "walk", "jump", "booster", "mainGun", "cockpit", "armorType", "jumpType", "partialWing", "heatSinks", "armor", "mounts", "official", "notes", "picture", "quirks", "source"] as const;
 
 /**
  * Reads a record from storage, a file or an import. Every field this version knows is filled with its default where it is missing or not
@@ -176,6 +182,7 @@ export function withDefaults(value: unknown, fallbackId = ""): ProtoRecord | und
   if (isString(v.configuration) && v.configuration !== "biped") record.configuration = v.configuration;
   if (isObject(v.source) && v.source.kind === "mordel") record.source = v.source as unknown as NonNullable<ProtoRecord["source"]>;
   if (v.partialWing === true) record.partialWing = true;
+  if (Array.isArray(v.quirks)) record.quirks = v.quirks.filter((q): q is UnitQuirk => isObject(q) && isString(q.id));
   if (isString(v.era)) record.era = v.era;
   if (RULES_LEVELS.some((l) => l.id === v.rulesLevel)) record.rulesLevel = v.rulesLevel as RulesLevel;
   const official = officialOf(v.official);

@@ -16,6 +16,29 @@ import { roundHalfUp, tidy } from "../walk";
 
 export type InfantryTechBase = "inner-sphere" | "clan";
 
+/** What a MegaMek infantry file (.blk, ./blk.ts) says that the fields of the record do not hold, kept so that it goes back into the file.
+ * Nothing but the file converter reads it, and each part is written only while the field it belongs to is as it was read. */
+export interface InfantryFileData {
+  /** The <type> words of a mixed-tech unit, or of one whose rules level the import raised. */
+  type?: string;
+  /** The <motion_type> words where the motive and creature do not say them (a creature we do not have). */
+  motion?: string;
+  /** A weapon's name in the file where it is not the one we would write: a form of it, or a weapon we have no row for. */
+  weapons?: { primary?: string; secondary?: string };
+  /** The armor flags beside kit `kit`, where they are not the kit's usual ones; `line` is a kit we have no row for. */
+  armor?: { kit: string | null; line?: string; flags: Record<string, string> };
+  /** Troopers Equipment lines that are neither the kit nor the anti-'Mech gear (engineers' tools). */
+  equipment?: string[];
+  /** The Field Guns Equipment lines, with the field gun and artillery fields they were read as. */
+  guns?: { gun: string | null; count: number; artillery: string | null; lines: string[] };
+  /** Which of MegaMek's six kinds of combat engineer (its specialization bits 1 to 32). */
+  engineerBits?: number;
+  /** Specialization bits the record has no value for: paramedics with no number, XCT with no environment. */
+  bits?: number;
+  /** Whole blocks the record has no fields for (augmentations and the like), by tag. */
+  blocks?: Record<string, string[]>;
+}
+
 export interface InfantryRecord {
   schema: 1;
   id: string;
@@ -56,6 +79,7 @@ export interface InfantryRecord {
   /** Under an edition whose book lists fixed platoon types (data/master-rules-units.ts): the type this platoon is, by `PlatoonEntry.id`. Nothing under that edition reads the construction fields above. */
   /** `options` are the special equipment of Level Three (`UnitOption.id`, Maximum Tech pp. 38-42) and `narc` the Narc launchers carried (p. 40). */
   listed?: { entry: string; options?: string[]; narc?: number };
+  megamek?: InfantryFileData;
 }
 
 const isObject = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
@@ -425,7 +449,8 @@ export function infantryCost(record: InfantryRecord, catalog: Catalog): Infantry
   }
   for (const s of p.specializations) total *= s.costFactor;
   if (p.xct) total *= XCT.costFactor;
-  if (p.armor) notes.push("The armor kit's price is added for each trooper before the specialty factors; the books do not say so in words (owner question).");
+  if (p.armor?.costUnprinted) notes.push("No book prints a price for the armor kit, so the platoon's cost leaves it out.");
+  else if (p.armor) notes.push("The armor kit's price is added for each trooper before the specialty factors; the books do not say so in words (owner question).");
   if (p.specializations.some((s) => s.id === "scuba-mechanized")) notes.push("Mechanized SCUBA has no cost factor in the book, so it is priced at the base.");
   if (p.tagTroopers > 0) notes.push("TAG troops have no cost factor in the book, so they are priced at the base.");
   // Field guns and field artillery cost what the weapon does (TO:AUE p. 225): its price and a ton of its ammunition, added after the platoon's cost; the page gives no multiplier.

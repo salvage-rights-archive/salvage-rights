@@ -373,6 +373,19 @@ describe("design quirks in a .mtf file", () => {
     expect(toMtf(record, catalog).text).toMatch(/^weaponquirk:accurate:RT:3:/m);
   });
 
+  it("warns about the quirks of a weapon that is not placed, which the file cannot name", () => {
+    const record = read(file([])).record;
+    const mount = record.mounts.find((m) => m.equipmentId === "medium-laser-is");
+    if (!mount) throw new Error("no laser");
+    mount.quirks = ["accurate"];
+    mount.slot = null;
+    const { text, warnings } = toMtf(record, catalog);
+    expect(text).not.toContain("weaponquirk:");
+    expect(warnings).toContain(`Accurate Weapon on ${mount.name} is not in the file: the weapon is not placed.`);
+    mount.location = null;
+    expect(toMtf(record, catalog).warnings).toContain(`Accurate Weapon on ${mount.name} is not in the file: the weapon is not placed.`);
+  });
+
   it("writes no line for a quirk MegaMek has no code for, and warns", () => {
     const record = read(file([])).record;
     record.quirks = [{ id: "slow_traverse" }];

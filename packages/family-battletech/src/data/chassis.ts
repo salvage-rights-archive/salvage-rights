@@ -16,7 +16,7 @@ import type { UnitId } from "./units";
 const WITH_GOTHIC: GameId[] = ["classic", "gothic"];
 
 export interface Cite {
-  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised";
+  book: "TechManual" | "Interstellar Operations: Alternate Eras" | "Tactical Operations: Advanced Units and Equipment" | "Campaign Operations" | "BattleTech Core Rulebook" | "Maximum Tech, Revised" | "A Time of War" | "A Time of War Companion" | "Handbook: House Liao";
   page: number;
 }
 export type Checked = "page" | "text";

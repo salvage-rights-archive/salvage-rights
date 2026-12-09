@@ -2,6 +2,7 @@
 // never refusals: nothing is removed from a record and nothing throws on one this version does not understand. They share the 'Mech check's
 // `Finding` shape, so the same panel shows them. Messages are our own words and state the numbers.
 import { quirkFindings, vehicleQuirkSubject } from "../quirk-checks";
+import { fittingProblems } from "../vehicle-fittings";
 import { ARMOR, ENGINE_TYPES, MODULAR_ARMOR, VEHICULAR_STEALTH } from "../../data/chassis";
 import { crowdedModular, hasStealthEcm, modularItems, modularPoints } from "../advanced-armor";
 import { LARGE_VEHICLE_ENGINE, SUPER_HEAVY, VEHICLE_ARMOR, VEHICLE_CLASS_DATES, VEHICLE_ENGINES, VEHICLE_RULES, ENGINE_SLOTS_CITE, ARMOR_CITE, MOTIVE_CITE, SUSPENSION_CITE } from "../../data/vehicle";
@@ -107,6 +108,8 @@ const typeCheck: VehicleCheck = {
     for (const stem of ["dual-turret", "sponson-turret", "vtol-chin-turret"]) {
       if (!edition && named(stem).length > 1) out.push(finding("equipment", "error", `${named(stem)[0]?.name || stem} is mounted more than once; a vehicle has one.`, { where: { field: "mounts" }, cite: toa(stem === "dual-turret" ? 159 : 160) }));
     }
+    // The small fittings (TechManual pp. 217, 245, 247), as for a Support Vehicle.
+    if (!edition) for (const p of fittingProblems({ support: false, motive: record.motive, tons: record.tons, mounts: record.mounts })) out.push(finding("equipment", "error", p.message, { where: { field: "mounts" }, cite: p.cite }));
     const pods = named("combat-vehicle-escape-pod");
     if (!edition && pods.length > 1) out.push(finding("equipment", "error", "A vehicle may carry one escape pod.", { where: { field: "mounts" }, cite: toa(120) }));
     if (!edition && pods.some((m) => m.location !== "b")) out.push(finding("equipment", "error", "The escape pod goes in the rear.", { where: { field: "mounts" }, cite: toa(120) }));

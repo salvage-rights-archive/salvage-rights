@@ -135,7 +135,7 @@ export function checkInfantry(record: InfantryRecord, catalog: Catalog): Infantr
     if (record.fieldGun.weapon !== null) {
       if (!gunRow) add("warning", "field-unknown", "The field gun is not in our table.", at(FP.book, FP.page), "fieldGun");
       else {
-        if (!FIELD_GUN_ID.test(gunRow.id)) add("error", "field-gun-type", `${gunRow.name} cannot be a field gun: only autocannons and Gauss weapons (not Heavy or Hyper-Assault) can.`, at(FP.book, 122), "fieldGun");
+        if (!FIELD_GUN_ID.test(gunRow.id)) add("error", "field-gun-type", `${gunRow.name} cannot be a field gun: only autocannons, rifle cannons and Gauss weapons (not Heavy or Hyper-Assault) can.`, at(FP.book, 122), "fieldGun");
         if (p.fieldGuns < 1) add("warning", "field-count", "A field gun is chosen but the platoon has none.", at(FP.book, FP.page), "fieldGun");
         if (p.fieldGuns * p.gunCrew + p.artilleryCrew > p.troopers) add("error", "field-crew", `Each ${gunRow.name} needs ${String(p.gunCrew)} troopers to operate${p.artilleryCrew > 0 ? `, and the artillery piece ${String(p.artilleryCrew)} more` : ""}; ${String(p.troopers)} troopers crew ${String(Math.max(0, Math.floor((p.troopers - p.artilleryCrew) / p.gunCrew)))}.`, at(FP.book, FP.page), "fieldGun");
         if (record.antiMech) add("warning", "field-anti-mech", "A platoon with field guns cannot make anti-'Mech attacks, so the kit does nothing.", at(FP.book, FP.page), "antiMech");

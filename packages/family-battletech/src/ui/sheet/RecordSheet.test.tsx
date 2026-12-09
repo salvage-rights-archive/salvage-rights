@@ -469,13 +469,13 @@ describe("Design quirks on the record sheet", () => {
   it("keeps the quirk lines clear of the data frame's tab, raising the subtitle to make the room", async () => {
     const subtitle = (svg: SVGSVGElement) => [...svg.querySelectorAll("text")].find((t) => t.textContent === "BattleMech record sheet")?.getAttribute("y");
     const one = (await drawn(await quirked())).svg;
-    expect(subtitle(one)).toBe("150");
+    expect(subtitle(one)).toBe("148");
     expect([...one.querySelectorAll("[data-quirks] text")].map((t) => t.getAttribute("y"))).toEqual(["189"]);
     cleanup();
     const many = editRecord(await quirked(), (d) => {
       d.quirks = ["easy_maintain", "easy_pilot", "imp_com", "stable", "imp_sensors"].map((id) => ({ id }));
     });
-    expect([...(await drawn(many)).svg.querySelectorAll("[data-quirks] text")].map((t) => t.getAttribute("y"))).toEqual(["173", "189"]);
+    expect([...(await drawn(many)).svg.querySelectorAll("[data-quirks] text")].map((t) => t.getAttribute("y"))).toEqual(["167", "189"]);
     cleanup();
     expect(subtitle((await drawn(await recordOf(mordelBiped()))).svg)).toBe("170");
   });

@@ -3,8 +3,11 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
+import { toSvBlk } from "../../rules/support-vehicle/blk";
 import { svBv } from "../../rules/support-vehicle/bv";
 import { svMotiveRowOf } from "../../rules/support-vehicle/sv";
+import type { SupportVehicleRecord } from "../../rules/support-vehicle/sv";
+import { downloadForMegaMekLab } from "../editor/megamekDownload";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
 import { svEditorHref, svSheetHref } from "./routes";
 import { openSvStorage } from "./storage";
@@ -55,6 +58,13 @@ export default function SvShelf() {
     }
   };
 
+  /** The vehicle as a MegaMekLab file, as its editor makes it. */
+  const downloadFile = async (record: SupportVehicleRecord) => {
+    const done = await downloadForMegaMekLab((at) => toSvBlk(record, at));
+    setStatus(done.status);
+    setProblem(done.problem);
+  };
+
   if (entries.length === 0 && problem === "") return null;
   return (
     <section className="bt-section" aria-labelledby="bt-support-vehicles">
@@ -94,6 +104,16 @@ export default function SvShelf() {
                     <Link className="bt-button bt-button--secondary" aria-label={`Record sheet for ${name}`} to={svSheetHref(entry.id)}>
                       Record sheet
                     </Link>
+                    <button
+                      type="button"
+                      className="bt-button bt-button--secondary"
+                      aria-label={`Download for MegaMekLab (.blk): ${name}`}
+                      onClick={() => {
+                        void downloadFile(record);
+                      }}
+                    >
+                      Download for MegaMekLab (.blk)
+                    </button>
                   </>
                 )}
                 <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={() => { setConfirming({ id: entry.id, name }); }}>

@@ -194,6 +194,8 @@ export function offeredEquipment(record: AeroRecord, catalog: Catalog, everythin
     if (base.kind === "weapon" && mountableOn(base, unit) && aeroWeaponOffered(edition, base.id)) {
       const ammo = ammoRowOf(catalog, base.id);
       if (ammo && narrow(base)) ammoOf.add(ammo.id);
+      // The AR10 fires the three standard capital missiles, each with a round of its own name.
+      if (/^ar-10-launcher-/.test(base.id) && narrow(base)) for (const missile of ["killer-whale", "white-shark", "barracuda"]) ammoOf.add(`ammo-ar-10-${missile}-${base.techBase === "clan" ? "clan" : "is"}`);
       if (narrow(base)) out.push(seen(base));
     } else if (base.kind === "other" && current && mountableOn(base, unit) && narrow(base)) out.push(seen(base));
   }
@@ -220,9 +222,9 @@ export function freshMountId(record: AeroRecord): string {
   for (let n = record.mounts.length + 1; ; n += 1) if (!record.mounts.some((m) => m.id === `mount-${String(n)}`)) return `mount-${String(n)}`;
 }
 
-/** The mount for an item put in an arc: ammunition starts at one ton. */
+/** The mount for an item put in an arc: ammunition starts at one ton, or at one shot where a shot weighs more. */
 export function mountFor(record: AeroRecord, row: EquipmentRow, arc: string): AeroMount {
-  return { id: freshMountId(record), equipmentId: row.id, name: row.name, arc, ...(row.kind === "ammunition" ? { amount: 1 } : {}) };
+  return { id: freshMountId(record), equipmentId: row.id, name: row.name, arc, ...(row.kind === "ammunition" ? { amount: Math.max(1, row.tonsPerShot ?? 1) } : {}) };
 }
 
 /** The arcs a unit's mounts sit in that its edition does not give it, in the order first met: they stay visible and can be moved. */

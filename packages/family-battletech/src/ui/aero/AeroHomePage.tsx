@@ -13,12 +13,15 @@ import { eraOutside, erasForTechBase, resolveEra, setEra } from "../../rules/ava
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { copyName } from "../../rules/copy-edition";
+import { toAeroBlk } from "../../rules/aero-blk";
+import type { AeroRecord } from "../../rules/aero";
 import { aeroBattleValue, aeroCost } from "../../rules/aero-bv";
 import { fighterAllowed, fighterOmni } from "../../rules/aero-omni";
 import type { FighterChassis } from "../../rules/aero-omni";
 import { duplicateChassis } from "../../rules/omni-core";
 import { ConfigurationRows } from "../editor/ConfigurationRows";
 import LevelSelect from "../editor/LevelSelect";
+import { downloadForMegaMekLab } from "../editor/megamekDownload";
 import { aeroBvName } from "./AeroBvPanel";
 import GamePicture from "../GamePicture";
 import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
@@ -125,6 +128,13 @@ export default function AeroHomePage() {
     const copy = { ...structuredClone(record), id: crypto.randomUUID(), name: { ...record.name, model: copyName(record.name.model) } };
     if (!(await attempt(STORAGE_WRITE_FAILED, () => storage.save(copy)))) return;
     if (await reload(storage)) say(`Copy of ${nameOf(entry)} saved.`);
+  };
+
+  /** The unit (or one configuration of an OmniFighter) as a MegaMekLab file, as its editor makes it. */
+  const downloadFile = async (record: AeroRecord) => {
+    const done = await downloadForMegaMekLab((at) => toAeroBlk(record, at));
+    setStatus(done.status);
+    setProblem(done.problem);
   };
 
   const ready = typeReady(draft.editionId, draft.unitType);
@@ -320,6 +330,15 @@ export default function AeroHomePage() {
                               chassis={chassis}
                               editorRoute={AERO_EDITOR}
                               sheetRoute={AERO_SHEET}
+                              actions={(id, name) => {
+                                const resolved = fighterOmni.resolve(chassis, id);
+                                if (!resolved) return null;
+                                return (
+                                  <button type="button" className="bt-button bt-button--secondary" aria-label={`Download for MegaMekLab (.blk): ${name}`} onClick={() => { void downloadFile(resolved); }}>
+                                    Download for MegaMekLab (.blk)
+                                  </button>
+                                );
+                              }}
                               detail={(id) => {
                                 const resolved = fighterOmni.resolve(chassis, id);
                                 if (!resolved) return null;
@@ -373,6 +392,9 @@ export default function AeroHomePage() {
                           }}
                         >
                           Export
+                        </button>
+                        <button type="button" className="bt-button bt-button--secondary" aria-label={`Download for MegaMekLab (.blk): ${name}`} onClick={() => { void downloadFile(record); }}>
+                          Download for MegaMekLab (.blk)
                         </button>
                         <button
                           type="button"

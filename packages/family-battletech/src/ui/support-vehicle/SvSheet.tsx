@@ -7,6 +7,7 @@ import { svEngineOf, svModOf, svMotiveOf } from "../../data/support-vehicle";
 import type { Catalog } from "../../rules/catalog";
 import { chosenMunition, nameWithMunition } from "../../rules/munitions";
 import { officialLabel } from "../../rules/official";
+import { quirkedHeat } from "../../rules/quirks";
 import { svBv } from "../../rules/support-vehicle/bv";
 import { svOfficialState } from "../../rules/support-vehicle/checks";
 import { svCost } from "../../rules/support-vehicle/cost";
@@ -17,6 +18,9 @@ import type { SupportVehicleRecord } from "../../rules/support-vehicle/sv";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import Frame from "../sheet/Frame";
 import type { Rect } from "../sheet/Frame";
+import QuirkPage, { QuirkLine } from "../sheet/QuirkPage";
+import { HEAT_KEY, sheetQuirks } from "../sheet/quirks";
+import type { SheetQuirks } from "../sheet/quirks";
 import { INK, squeeze, wrap } from "../sheet/text";
 import SvDiagram from "./SvDiagram";
 
@@ -29,6 +33,8 @@ const RECTS = {
   notes: { x: 30, y: 1895, w: 1640, h: 200 },
 } satisfies Record<string, Rect>;
 const ROWS = 12;
+/** The strip between the subtitle and the frames' tabs. */
+const QUIRK_ROOM = { x: 42, one: 200, two: [192, 209] as [number, number], widths: [1620, 1620] as [number, number] };
 
 /** The ammunition text in at most two lines; where it is cut the last line says the text copy has the rest. */
 function wrapAmmo(ammo: string[]): string[] {
@@ -49,13 +55,16 @@ const dash = (n: number | undefined): string => (n === undefined || n === 0 ? "-
 const AERO_BANDS = ["Short", "Medium", "Long", "Extreme"] as const;
 
 /** The weapons and equipment inventory, like items in a place together; ammunition is listed apart (`ammoLines`). A ground or naval unit shows hex ranges; an air unit the damage at each aerospace range band; a Light or Medium weapon the infantry table's damage rounded and its Base Range times 1, 2 and 3. */
-export function inventoryRows(record: SupportVehicleRecord, catalog: Catalog): InventoryRow[] {
+export function inventoryRows(record: SupportVehicleRecord, catalog: Catalog, quirksInPlay = false): InventoryRow[] {
   const air = isAir(record);
   const rows = new Map<string, InventoryRow & { count: number }>();
   for (const m of record.mounts) {
     const facts = itemFacts(m, record, catalog);
     if (facts.ammo) continue;
-    const key = `${m.equipmentId ?? m.name}|${m.location}|${m.pintle === true ? "pintle" : ""}|${chosenMunition(rowOf(m, record, catalog), m.munition, catalog, record.editionId)?.id ?? ""}`;
+    const printed = air || !(facts.weapon && !facts.infantry) ? "-" : String(facts.heat);
+    // With quirks in play a weapon whose heat a quirk changes is a line of its own.
+    const heat = quirksInPlay ? quirkedHeat(printed, m.quirks) : printed;
+    const key = `${m.equipmentId ?? m.name}|${m.location}|${m.pintle === true ? "pintle" : ""}|${chosenMunition(rowOf(m, record, catalog), m.munition, catalog, record.editionId)?.id ?? ""}|${heat}`;
     const found = rows.get(key);
     if (found) {
       found.count += facts.qty;
@@ -83,7 +92,7 @@ export function inventoryRows(record: SupportVehicleRecord, catalog: Catalog): I
       qty: String(facts.qty),
       name: nameWithMunition(m.name || row?.name || "Item", row, m.munition, catalog, record.editionId) + (m.pintle === true ? " (pintle)" : ""),
       location: svLocationName(m.location, record),
-      heat: air || !(facts.weapon && !facts.infantry) ? "-" : String(facts.heat),
+      heat,
       damage,
       range,
     });
@@ -105,10 +114,17 @@ export function sheetTitle(record: SupportVehicleRecord): string {
   return `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed Support Vehicle";
 }
 
+/** The unit's quirks as its sheet words them, a weapon's with its name and location; a row of identical weapons counts each. */
+export function svSheetQuirks(record: SupportVehicleRecord): SheetQuirks | undefined {
+  const mounts = record.mounts.flatMap((m) => Array.from({ length: Math.max(1, Math.floor(m.qty ?? 1)) }, () => m));
+  return sheetQuirks({ ...record, mounts }, (m) => `${m.name}, ${svLocationName(m.location, record)}`);
+}
+
 const TECH = { "inner-sphere": "Inner Sphere", clan: "Clan", mixed: "Mixed" } as const;
 const BLANKS: Record<string, string> = { ground: "Ground Vehicle", "large-ground": "Large Ground Vehicle", naval: "Naval Vehicle", vtol: "VTOL", airship: "Airship", fighter: "Conventional Fighter" };
 
-export default function SvSheet({ record, catalog, textHeading }: { record: SupportVehicleRecord; catalog: Catalog; textHeading?: string }) {
+/** `quirksInPlay` marks the heat a quirk changes and adds the page of quirk effects. */
+export default function SvSheet({ record, catalog, textHeading, quirksInPlay = false }: { record: SupportVehicleRecord; catalog: Catalog; textHeading?: string; quirksInPlay?: boolean }) {
   const name = sheetTitle(record);
   const nameSize = Math.min(84, Math.floor(1020 / (Math.max(name.length, 1) * 0.62)));
   const motive = svMotiveOf(record.motive);
@@ -145,7 +161,9 @@ export default function SvSheet({ record, catalog, textHeading }: { record: Supp
     [bvLabel(record.editionId, "support-vehicle"), bv.total.toLocaleString("en-US")],
     ["Cost", `${cost.total.toLocaleString("en-US")} C-bills`],
   ];
-  const rows = inventoryRows(record, catalog);
+  const rows = inventoryRows(record, catalog, quirksInPlay);
+  const quirks = svSheetQuirks(record);
+  const adjusted = rows.some((row) => row.heat.endsWith("*"));
   const ammo = ammoLines(record, catalog);
   const locations = armorLocations(record).map((code) => ({ code, name: svLocationName(code, record), armor: record.armor.points[code] ?? 0, structure: structurePoints(record) }));
   const columns = air
@@ -154,7 +172,7 @@ export default function SvSheet({ record, catalog, textHeading }: { record: Supp
         { x: 50, w: 70, label: "Qty" }, { x: 125, w: 560, label: "Type" }, { x: 690, w: 240, label: "Location" }, { x: 935, w: 90, label: "Heat" }, { x: 1030, w: 200, label: "Damage" },
         { x: 1235, w: 90, label: "Min" }, { x: 1330, w: 100, label: "Short" }, { x: 1435, w: 110, label: "Medium" }, { x: 1550, w: 100, label: "Long" },
       ];
-  const noteText = [record.notes["notes"], `Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Built from ${bookName("TechManual")} (Support Vehicle construction); the blank for this unit is the ${BLANKS[sheetKind] ?? "Ground Vehicle"} sheet.`].filter((t): t is string => t !== undefined && t !== "");
+  const noteText = [record.notes["notes"], `Not an official record sheet. Made with Salvage Rights, an unofficial fan project. Built from ${record.motive === "rail" ? `${bookName("TechManual")} and ${bookName("Tactical Operations: Advanced Units and Equipment")} (rail Support Vehicle construction)` : `${bookName("TechManual")} (Support Vehicle construction)`}; the blank for this unit is the ${BLANKS[sheetKind] ?? "Ground Vehicle"} sheet.`].filter((t): t is string => t !== undefined && t !== "");
   const cells = (row: InventoryRow): string[] => (air ? [row.qty, row.name, row.location, ...row.range] : [row.qty, row.name, row.location, row.heat, row.damage, ...row.range]);
   return (
     <>
@@ -172,6 +190,8 @@ export default function SvSheet({ record, catalog, textHeading }: { record: Supp
         <text x={1670} y={142} fontSize={26} fontWeight={700} textAnchor="end" fill={INK} data-official={official.badge === "OFFICIAL"} {...squeeze(mark, 26, 600, true)}>
           {mark}
         </text>
+
+        {quirks && <QuirkLine line={quirks.line} room={QUIRK_ROOM} />}
 
         <Frame rect={RECTS.data} title="SUPPORT VEHICLE DATA">
           {data.map(([label, value], i) => (
@@ -206,6 +226,11 @@ export default function SvSheet({ record, catalog, textHeading }: { record: Supp
             ));
           })}
           {rows.length > ROWS && <text x={50} y={RECTS.inventory.y + 130 + ROWS * 38} fontSize={22} fill={INK}>{`and ${String(rows.length - ROWS)} more lines, listed in the text copy`}</text>}
+          {adjusted && (
+            <text x={1650} y={RECTS.inventory.y + 610} fontSize={22} textAnchor="end" fill={INK}>
+              {HEAT_KEY}
+            </text>
+          )}
           <text x={50} y={RECTS.inventory.y + 640} fontSize={24} fontWeight={700} fill={INK}>
             Ammo:
           </text>
@@ -241,6 +266,12 @@ export default function SvSheet({ record, catalog, textHeading }: { record: Supp
             <dt>Official</dt>
             <dd>{official.detail ? `${official.badge}, ${official.detail}` : official.badge}</dd>
           </div>
+          {quirks && (
+            <div>
+              <dt>Quirks</dt>
+              <dd>{quirks.line}</dd>
+            </div>
+          )}
         </dl>
         <table>
           <caption>Weapons and equipment inventory</caption>
@@ -263,6 +294,7 @@ export default function SvSheet({ record, catalog, textHeading }: { record: Supp
             ))}
           </tbody>
         </table>
+        {adjusted && <p>{HEAT_KEY}</p>}
         <p>{`Ammo: ${ammo.length === 0 ? "none" : ammo.join("; ")}`}</p>
         <h3>Armor and structure points</h3>
         <ul>
@@ -271,6 +303,7 @@ export default function SvSheet({ record, catalog, textHeading }: { record: Supp
           ))}
         </ul>
       </section>
+      {quirksInPlay && quirks && <QuirkPage title={name} quirks={quirks} adjusted={adjusted} />}
     </>
   );
 }

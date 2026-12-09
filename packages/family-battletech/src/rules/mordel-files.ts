@@ -36,8 +36,8 @@ export function wrongFileMessage(kind: FileKind, wanted: "mtf" | "as-conversion"
   switch (kind) {
     case "blk":
       return wanted === "mtf"
-        ? "This is a vehicle file (.blk). Import it with \"Import a file from Mordel\" on the Classic BattleTech home, which opens it in the vehicle editor."
-        : "This is a vehicle file (.blk), which holds no Alpha Strike values. Download the unit's Alpha Strike Conversion text from its mordel.net page and import that here.";
+        ? "This is a unit file (.blk). Import it with \"Import a MegaMekLab or Mordel file\" on the Classic BattleTech home, which opens it in its editor."
+        : "This is a unit file (.blk), which holds no Alpha Strike values. Download the unit's Alpha Strike Conversion text from its mordel.net page and import that here.";
     case "mtf":
       return `This is a 'Mech file (.mtf). Use ${wanted === "mtf" ? here : "the import on the Classic BattleTech home"} for it.`;
     case "as-conversion":

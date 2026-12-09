@@ -2,6 +2,7 @@
 // `slots` (a string); `resolveFormula` evaluates it. Most are one line of the SCALED table: a share of the unit's tonnage
 // (or of its engine's weight, or of a size the player chose), a rounding rule and optional extras, so a new ratio item is
 // a table entry, not a function. The few that read other mounts or a printed band are plain functions. Pure; nothing throws.
+import { CONTROL_SYSTEM_WEIGHTS, controlSystemTons } from "../data/control-systems";
 import { bodyOf, engineRatingOf, engineTons } from "./mech";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { HEAT_SINK_RULES } from "../data/chassis";
@@ -153,7 +154,8 @@ export const FORMULAS: Record<string, Formula> = {
   "drone-carrier-tons": (row, _record, _catalog, mount) => 2 + 0.5 * Math.max(1, mount?.amount ?? row.amount?.min ?? 1),
   // The smart robotic control system (IO:AE pp. 134-135): nothing on a unit under 10 tons; else a share of its tonnage by unit type (5 percent for 'Mechs,
   // vehicles, fighters and small craft), up to the half ton.
-  "srcs-tons": (_row, record) => (record.tons < 10 ? 0 : ceilHalf(record.tons * 0.05)),
+  // The other control systems read the same tables (data/control-systems.ts), by the unit type where the record has one.
+  ...Object.fromEntries(Object.keys(CONTROL_SYSTEM_WEIGHTS).map((name): [string, Formula] => [name, (_row, record) => controlSystemTons(name, record.tons, (record as { unitType?: string }).unitType) ?? 0])),
   // AES slots (TO:AUE p. 90): one per weight class of the 'Mech.
   "aes-slots": (_row, record) => weightClass(record.tons),
 };

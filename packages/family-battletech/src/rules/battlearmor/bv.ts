@@ -2,7 +2,8 @@
 // pp. 315-317 (the shared Speed Factor and Target Modifier tables of data/bv.ts, the unit size modifiers below); cost follows TechManual p. 281 for the
 // structure, pp. 296-297 for equipment (data/cost.ts) and p. 285 for the final formula. Fractions are kept to the end, then rounded half up.
 import { BATTLE_ARMOR_BV, TARGET_MODIFIER } from "../../data/bv";
-import { BA_BOOSTERS, COST_FIGURES, GROUND_MP_COST, armorTypeOf, isMotive, manipulatorOf, weightClassOf } from "../../data/battlearmor";
+import { BA_BOOSTERS, COST_FIGURES, GROUND_MP_COST, MODULAR_ADAPTOR, armorTypeOf, isMotive, manipulatorCost, manipulatorOf, weightClassOf } from "../../data/battlearmor";
+import { INFANTRY_WEAPON_BV } from "../../data/infantry-bv";
 import type { Catalog, EquipmentRow } from "../catalog";
 import { priceOf } from "../cost";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
@@ -10,7 +11,7 @@ import { listedSuitBv1, listedSuitCost } from "../listed-units";
 import { skillMultiplier, speedFactor } from "../bv";
 import { roundHalfUp, tidy } from "../walk";
 import { dispenserBv, chosenMunition, grenadeExtraBv } from "../munitions";
-import { build, carriesShots, figuresOf, isMyomerBooster, isMechanicalBooster, myomerBonus, shotsOf } from "./construct";
+import { build, carriesShots, figuresOf, isApWeapon, isMyomerBooster, isMechanicalBooster, myomerBonus, shotsOf } from "./construct";
 import type { BaRecord } from "./record";
 
 /** The Battle Armor Unit Size Modifier Table (printed p. 316): troopers in the unit, 1 to 6. */
@@ -74,7 +75,7 @@ export function battleValue(record: BaRecord, catalog: Catalog): BaBv {
     const mine = dispenserBv(figures?.row.id.startsWith("ba-mine-dispenser") ? chosenMunition(figures.row, mount.munition, catalog, record.editionId) : undefined);
     return figures ? [{ mount, row: figures.row, entry: mine === undefined ? ENTRIES.get(figures.row.id) : { bv: mine } }] : [];
   });
-  for (const m of mounts) if (m.entry?.defensive) defensive += 1;
+  for (const m of mounts) if (m.entry?.defensive) defensive += m.entry.bv;
   // The mechanical jump booster adds 1 Ground MP, counted in the Defensive and Speed Factors (TO:AUE pp. 98, 192).
   const ground = b.moves.ground + (mounts.some((m) => isMechanicalBooster(m.row)) ? 1 : 0);
   const tmm = Math.max(targetModifier(ground, 0), b.moves.jump > 0 ? targetModifier(b.moves.jump, TARGET_MODIFIER.jumpBonus) : 0, b.moves.vtol > 0 ? targetModifier(b.moves.vtol, 1) : 0, b.moves.umu > 0 ? targetModifier(b.moves.umu, 0) : 0);
@@ -88,6 +89,13 @@ export function battleValue(record: BaRecord, catalog: Catalog): BaBv {
   let missile = 0;
   let other = 0;
   for (const { mount, row, entry } of mounts) {
+    // An anti-personnel weapon takes the infantry weapon's figure and is not an anti-'Mech weapon (TechManual BV v4.1 p. 310).
+    if (isApWeapon(mount, row)) {
+      const figure = INFANTRY_WEAPON_BV[row.id] ?? INFANTRY_WEAPON_BV[row.id.replace(/-(is|clan)$/, "")];
+      if (figure === undefined) unvalued.push(row.name);
+      else other += figure;
+      continue;
+    }
     if (!entry) {
       if (row.kind === "weapon") unvalued.push(row.name);
       continue;
@@ -151,7 +159,12 @@ export function unitCost(record: BaRecord, catalog: Catalog): BaCost {
     const kind = record.motive.kind;
     if (isMotive(kind)) structure += record.motive.mp * (cls.cost[kind] ?? 0);
   }
-  for (const id of [record.manipulators.la, record.manipulators.ra]) structure += manipulatorOf(id)?.cost ?? 0;
+  const { la, ra, laSize, raSize, laAdaptor, raAdaptor } = record.manipulators;
+  for (const [id, size, adaptor] of [[la, laSize, laAdaptor], [ra, raSize, raAdaptor]] as const) {
+    const row = manipulatorOf(id);
+    if (row) structure += manipulatorCost(row, size);
+    if (adaptor) structure += MODULAR_ADAPTOR.cost;
+  }
   structure += Math.max(0, record.armor.points) * (armorTypeOf(record.armor.type)?.costPerPoint ?? 0);
   if (record.techBase === "clan") structure *= COST_FIGURES.clanMultiplier;
   lines.push({ label: "Structure, motive, manipulators and armor", cost: tidy(structure) });

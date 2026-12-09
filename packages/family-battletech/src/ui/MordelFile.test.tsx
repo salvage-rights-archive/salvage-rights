@@ -48,7 +48,7 @@ describe("Importing a Mordel file on the Classic home", () => {
   it("opens a 'Mech file in the editor unsaved, credits the unnamed member, and keeps it only when Save is pressed", async () => {
     const user = userEvent.setup();
     renderClassic();
-    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(STRIDER, "Test_Strider_TS-1.mtf"));
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(STRIDER, "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: "Test Strider TS-1" })).toBeTruthy();
     expect(screen.getByText("This 'Mech is not saved yet. Review it, then press Save.")).toBeTruthy();
     expect(screen.getByText("Designed by a mordel.net member on mordel.net")).toBeTruthy();
@@ -66,7 +66,7 @@ describe("Importing a Mordel file on the Classic home", () => {
     const user = userEvent.setup();
     const omni = STRIDER.replace("Config:Biped", "Config:Biped OmniMek").replace("Left Arm:\nShoulder\nUpper Arm Actuator\nLower Arm Actuator\nMedium Laser", "Left Arm:\nShoulder\nUpper Arm Actuator\nLower Arm Actuator\nMedium Laser (OMNIPOD)");
     renderClassic();
-    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(omni, "Test_Strider_TS-1.mtf"));
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(omni, "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: /Test Strider/ })).toBeTruthy();
     // The chassis is saved as the editor opens; wait for the store, as the test above does.
     await waitFor(async () => {
@@ -90,7 +90,7 @@ describe("Importing a Mordel file on the Classic home", () => {
   it("alerts the player when a 'Mech downloaded for MegaMekLab will not convert cleanly", async () => {
     const user = userEvent.setup();
     renderClassic();
-    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(STRIDER, "Test_Strider_TS-1.mtf"));
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(STRIDER, "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: /Test Strider/ })).toBeTruthy();
     await user.clear(screen.getByLabelText("Year"));
     const create = vi.spyOn(URL, "createObjectURL").mockImplementation(() => "blob:x");
@@ -102,7 +102,7 @@ describe("Importing a Mordel file on the Classic home", () => {
   it("saves a vehicle file in the vehicle store and opens the vehicle editor with the import notes", async () => {
     const user = userEvent.setup();
     renderClassic();
-    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(TANK_BLK, "Test_Roller_TR-2.blk"));
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(TANK_BLK, "Test_Roller_TR-2.blk"));
     const where = await screen.findByTestId("where");
     const saved = await (await openVehicleStorage()).list();
     expect(saved).toHaveLength(1);
@@ -116,7 +116,7 @@ describe("Importing a Mordel file on the Classic home", () => {
     const user = userEvent.setup();
     renderClassic();
     const omni = TANK_BLK.replace("Medium Laser\n", "Medium Laser:OMNI\n").replace("<source>", "<omni>\n1\n</omni>\n\n<source>");
-    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(omni, "Test_Roller_TR-2.blk"));
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(omni, "Test_Roller_TR-2.blk"));
     const where = await screen.findByTestId("where");
     const id = where.textContent.split("id=")[1] ?? "";
     const chassis = await (await openVehicleStorage()).getChassis(id);
@@ -126,8 +126,8 @@ describe("Importing a Mordel file on the Classic home", () => {
   it("refuses a file of a kind it does not build, with a plain message", async () => {
     const user = userEvent.setup();
     renderClassic();
-    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(TANK_BLK.replace("<UnitType>\nTank", "<UnitType>\nSupportTank"), "x.blk"));
-    expect(await screen.findByText(/support vehicle/)).toBeTruthy();
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(TANK_BLK.replace("<UnitType>\nTank", "<UnitType>\nFrobship"), "x.blk"));
+    expect(await screen.findByText(/This file holds a Frobship unit/)).toBeTruthy();
     expect(await (await openVehicleStorage()).list()).toEqual([]);
   });
 });
@@ -172,7 +172,7 @@ describe("Importing a Mordel file under Master Rules (1998)", () => {
       expect(screen.getByLabelText<HTMLSelectElement>("Edition").value).toBe("master-rules-1998");
     });
     // The Strider with its autocannon made a Rotary AC/5, which no list of the 1998 book holds.
-    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(STRIDER.replaceAll("AC/5", "Rotary AC/5"), "Test_Strider_TS-1.mtf"));
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(STRIDER.replaceAll("AC/5", "Rotary AC/5"), "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: "Test Strider TS-1" })).toBeTruthy();
     expect(await screen.findByText("Not in Master Rules (1998): Rotary AC/5.")).toBeTruthy();
   });
@@ -187,7 +187,7 @@ describe("Importing a Mordel file under Master Rules, Revised", () => {
     await waitFor(() => {
       expect(screen.getByLabelText<HTMLSelectElement>("Edition").value).toBe("master-rules-revised");
     });
-    await user.upload(await screen.findByLabelText("Import a file from Mordel"), file(STRIDER, "Test_Strider_TS-1.mtf"));
+    await user.upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), file(STRIDER, "Test_Strider_TS-1.mtf"));
     expect(await screen.findByRole("heading", { level: 1, name: "Test Strider TS-1" })).toBeTruthy();
     expect((screen.getByLabelText("Rules level") as HTMLSelectElement).value).toBe("standard"); // the edition has Level Two and Level Three now
     await user.click(screen.getByRole("button", { name: "Save" }));

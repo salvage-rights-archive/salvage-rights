@@ -11,12 +11,14 @@ import { duplicateChassis } from "../../rules/omni-core";
 import { copyVehicleChassisToEdition, copyVehicleToEdition, vehicleChassisImportLacks, vehicleImportLacks } from "../../rules/vehicle/copy";
 import CopyEdition from "../editor/CopyEdition";
 import { vehicleBattleValue } from "../../rules/vehicle/battle-value";
+import { toBlk } from "../../rules/vehicle/blk";
 import { vehicleCost } from "../../rules/vehicle/cost";
 import { vehicleOmni } from "../../rules/vehicle/omni";
 import type { VehicleChassis } from "../../rules/vehicle/omni";
 import { motiveRowOf } from "../../rules/vehicle/vehicle";
 import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 import { ConfigurationRows } from "../editor/ConfigurationRows";
+import { downloadForMegaMekLab } from "../editor/megamekDownload";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, fileGame, wrongGameMessage } from "../storage";
 import { VEHICLE_EDITOR, VEHICLE_SHEET, vehicleEditorHref, vehicleSheetHref } from "./routes";
 import { fromVehicleFile, openVehicleStorage } from "./storage";
@@ -90,6 +92,13 @@ export default function VehicleShelf() {
     } catch {
       setProblem(STORAGE_WRITE_FAILED);
     }
+  };
+
+  /** The vehicle (or one configuration of an OmniVehicle) as a MegaMekLab file, as its editor makes it. */
+  const downloadFile = async (record: VehicleRecord) => {
+    const done = await downloadForMegaMekLab((at) => toBlk(record, at));
+    setStatus(done.status);
+    setProblem(done.problem);
   };
 
   /** Opens the copy dialog for a saved unit: the catalog is needed to say what the other edition lacks. */
@@ -262,6 +271,22 @@ export default function VehicleShelf() {
                       chassis={chassis}
                       editorRoute={VEHICLE_EDITOR}
                       sheetRoute={VEHICLE_SHEET}
+                      actions={(id, name) => {
+                        const resolved = vehicleOmni.resolve(chassis, id);
+                        if (!resolved) return null;
+                        return (
+                          <button
+                            type="button"
+                            className="bt-button bt-button--secondary"
+                            aria-label={`Download for MegaMekLab (.blk): ${name}`}
+                            onClick={() => {
+                              void downloadFile(resolved);
+                            }}
+                          >
+                            Download for MegaMekLab (.blk)
+                          </button>
+                        );
+                      }}
                       detail={(id) => {
                         const resolved = vehicleOmni.resolve(chassis, id);
                         if (!resolved) return null;
@@ -305,6 +330,16 @@ export default function VehicleShelf() {
                         Copy to another edition
                       </button>
                     )}
+                    <button
+                      type="button"
+                      className="bt-button bt-button--secondary"
+                      aria-label={`Download for MegaMekLab (.blk): ${name}`}
+                      onClick={() => {
+                        void downloadFile(record);
+                      }}
+                    >
+                      Download for MegaMekLab (.blk)
+                    </button>
                   </>
                 )}
                 <button type="button" className="bt-button bt-button--secondary" aria-label={`Delete ${name}`} onClick={() => { setConfirming({ id: entry.id, name }); }}>

@@ -101,6 +101,8 @@ export interface ArmorKit extends Cited {
   /** The year introduced; "PS" (pre-spaceflight) is 1950 and "ES" (early spaceflight) 2200, as everywhere. */
   year: number;
   cost: number;
+  /** True where no book prints a price for the kit: `cost` is then 0 and the kit's name says so. */
+  costUnprinted?: true;
   /** The stealth bonus to the Defensive Factor (TO:AUE p. 191): DEST +0.2. A sneak suit's is the sum of its chosen systems' (STEALTH_MODIFIERS). */
   bvStealth?: number;
   /** A sneak suit: how many different sneak systems it carries (p. 130: each different Sneak armor type counts as one "system"). */
@@ -157,6 +159,9 @@ export const ARMOR_KITS: ArmorKit[] = [
   { id: "kit-taurian", name: "Taurian Concordat or Calderon kit", divisor: 1, techBase: "inner-sphere", rating: "C", availability: "X-X-B", year: 3047, cost: 370, cite: C2, checked: "page" },
   { id: "kit-word-of-blake", name: "Word of Blake kit", divisor: 2, techBase: "inner-sphere", rating: "F", availability: "X-X-D", year: 3055, cost: 4300, cite: C2, checked: "page" },
   { id: "kit-generic", name: "Other Periphery or generic kit", divisor: 1, techBase: "both", rating: "C", availability: "B-B-B", year: ES, cost: 330, cite: C2, checked: "page" },
+  // The SLDF kit (A Time of War Companion p.195: damage divisor 1, rating E, printed as Inner Sphere; IO:AE p.31: both bases, C-E-F-X, in production 2575,
+  // extinct 2800 in the Inner Sphere and about 2950 among the Clans, which this table does not hold). No book prints a price for the kit.
+  { id: "kit-sldf", name: "SLDF kit (price not printed)", divisor: 1, techBase: "both", rating: "E", availability: "C-E-F", year: 2575, cost: 0, costUnprinted: true, cite: { book: "A Time of War Companion", page: 195 }, checked: "page" },
   { id: "sneak-dest", name: "DEST infiltration suit", divisor: 1, stealth: true, bvStealth: 0.2, techBase: "inner-sphere", rating: "D", availability: "X-E-E", year: 2840, cost: 50000, cite: C2, checked: "page" },
   { id: "sneak-1", name: "Sneak suit (one system)", divisor: 1, stealth: true, systems: 1, defaultSystems: ["ir"], techBase: "both", rating: "D", availability: "C-C-C", year: 2450, cost: 7000, cite: C2, checked: "page" },
   { id: "sneak-2", name: "Sneak suit (two systems)", divisor: 1, stealth: true, systems: 2, defaultSystems: ["ir", "ecm"], techBase: "both", rating: "D", availability: "D-D-D", year: 2460, cost: 21000, cite: C2, checked: "page" },
@@ -294,9 +299,9 @@ export const FIELD_GUN_RULES = {
   cite: { book: TO, page: 123 },
   checked: "page" as const,
 };
-/** Catalog ids a field gun may be: vehicular-scale autocannons (light, standard, Ultra, LB-X, rotary, HVAC, ProtoMech) and every Gauss weapon but the Heavy and Hyper-Assault kinds (p. 122), so the light and medium N-Gauss too.
- * Prototype and primitive rows are not offered. The cannon rifles the page also allows have no catalog row yet. */
-export const FIELD_GUN_ID = /^(ac-\d+|light-ac-\d+|ultra-ac-\d+|lb-\d+-x-ac|rotary-ac-\d+|hyper-velocity-ac-\d+|protomech-ac-\d+|improved-ac-\d+|gauss-rifle|light-gauss-rifle|improved-gauss-rifle|ap-gauss-rifle|silver-bullet-gauss|magshot|light-n-gauss|medium-n-gauss)-(is|clan)$/;
+/** Catalog ids a field gun may be: vehicular-scale autocannons (light, standard, Ultra, LB-X, rotary, HVAC, ProtoMech) and every Gauss weapon but the Heavy and Hyper-Assault kinds (p. 122), so the light and medium N-Gauss too, and the cannon rifles (Light, Medium, Heavy).
+ * Prototype and primitive rows are not offered. */
+export const FIELD_GUN_ID = /^(ac-\d+|light-ac-\d+|ultra-ac-\d+|lb-\d+-x-ac|rotary-ac-\d+|hyper-velocity-ac-\d+|protomech-ac-\d+|improved-ac-\d+|gauss-rifle|light-gauss-rifle|improved-gauss-rifle|ap-gauss-rifle|silver-bullet-gauss|magshot|light-n-gauss|medium-n-gauss|light-rifle|medium-rifle|heavy-rifle)-(is|clan)$/;
 /** Catalog ids a field artillery piece may be: Sniper, Thumper and Long Tom artillery, Arrow IV, and the artillery cannons (p. 122; the cannons are the Artillery Cannon of p. 97). */
 export const FIELD_ARTILLERY_ID = /^(arrow-iv|thumper-artillery|sniper-artillery|long-tom-artillery|thumper-cannon|sniper-cannon|long-tom-cannon)-(is|clan)$/;
 

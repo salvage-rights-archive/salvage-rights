@@ -1,0 +1,167 @@
+// The Classic home's file field with the other MegaMekLab files (.blk): ProtoMek, battle armor, infantry and aerospace, each saved in its own store and opened in its editor
+// with the import notes; and the plain refusal of what is not built. The units are made up.
+import "fake-indexeddb/auto";
+import { cleanup, render, screen, waitFor } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { IDBFactory } from "fake-indexeddb";
+import { RouterProvider, createMemoryRouter } from "react-router";
+import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { newAeroRecord } from "../rules/aero";
+import type { AeroRecord } from "../rules/aero";
+import { toAeroBlk } from "../rules/aero-blk";
+import { fighterOmni } from "../rules/aero-omni";
+import { toBaBlk } from "../rules/battlearmor/blk";
+import { newBaRecord } from "../rules/battlearmor/record";
+import { loadCatalog } from "../rules/catalog";
+import { toInfantryBlk } from "../rules/infantry/blk";
+import { newInfantryRecord } from "../rules/infantry/platoon";
+import { toProtoBlk } from "../rules/protomech/blk";
+import { newProtoRecord } from "../rules/protomech/record";
+import AeroEditorPage from "./aero/AeroEditorPage";
+import { AERO_EDITOR } from "./aero/routes";
+import { openAeroStorage } from "./aero/storage";
+import BaEditorPage from "./battlearmor/BaEditorPage";
+import { BA_EDITOR } from "./battlearmor/routes";
+import { openBaStorage } from "./battlearmor/storage";
+import HomePage from "./HomePage";
+import InfantryEditorPage from "./infantry/InfantryEditorPage";
+import { INFANTRY_EDITOR } from "./infantry/routes";
+import { openInfantryStorage } from "./infantry/storage";
+import ProtoEditorPage from "./protomech/ProtoEditorPage";
+import { PROTO_EDITOR } from "./protomech/routes";
+import { openProtoStorage } from "./protomech/storage";
+import { openFamilyStorage } from "./storage";
+import { openVehicleStorage } from "./vehicle/storage";
+
+beforeEach(() => {
+  globalThis.indexedDB = new IDBFactory();
+});
+afterEach(cleanup);
+
+const catalog = await loadCatalog();
+const HOME = "/battletech/classic/home";
+
+const proto = () => toProtoBlk(newProtoRecord({ chassis: "Testling", model: "P-1", tons: 5, walk: 4, year: 3070 }), catalog).text;
+const armor = () => toBaBlk(newBaRecord({ chassis: "Testsuit", model: "B-1", weightClass: "medium", year: 3060 }, "total-warfare"), catalog).text;
+const platoon = () => toInfantryBlk(newInfantryRecord({ name: "Test Rifles", model: "I-1", year: 3050 }), catalog).text;
+const fighter = (): AeroRecord => newAeroRecord({ chassis: "Testhawk", model: "A-1", unitType: "aerospace-fighter", tons: 50, safeThrust: 6, year: 3067 }, "tw-tm-so");
+const plane = () => toAeroBlk(fighter(), catalog).text;
+/** An OmniFighter's file (its Prime), with a design quirk. */
+const omni = () => {
+  const chassis = fighterOmni.split(fighter(), [], () => "prime", catalog);
+  const prime = fighterOmni.resolve(chassis, "prime");
+  if (!prime) throw new Error("no Prime");
+  return toAeroBlk({ ...prime, quirks: [{ id: "combat_computer" }] }, catalog).text;
+};
+const unitOf = (type: string) => `<BlockVersion>\n1\n</BlockVersion>\n\n<UnitType>\n${type}\n</UnitType>\n\n<Name>\nTest Thing\n</Name>\n`;
+
+function renderClassic() {
+  const router = createMemoryRouter(
+    [
+      { path: HOME, element: <HomePage /> },
+      { path: PROTO_EDITOR, element: <ProtoEditorPage /> },
+      { path: BA_EDITOR, element: <BaEditorPage /> },
+      { path: INFANTRY_EDITOR, element: <InfantryEditorPage /> },
+      { path: AERO_EDITOR, element: <AeroEditorPage /> },
+    ],
+    { initialEntries: [HOME] },
+  );
+  render(<RouterProvider router={router} />);
+  return router;
+}
+
+async function choose(text: string) {
+  await userEvent.setup().upload(await screen.findByLabelText("Import a MegaMekLab or Mordel file"), new File([text], "test.blk", { type: "text/plain" }));
+}
+
+async function underEdition(id: string) {
+  await (await openFamilyStorage()).setEdition(id);
+  const router = renderClassic();
+  await waitFor(() => {
+    expect(screen.getByLabelText<HTMLSelectElement>("Edition").value).toBe(id);
+  });
+  return router;
+}
+
+const nothingElse = async () => {
+  expect(await (await openVehicleStorage()).list()).toEqual([]);
+  expect(await (await openFamilyStorage()).list()).toEqual([]);
+};
+
+const FAMILIES = [
+  { family: "ProtoMech", text: proto, open: openProtoStorage, editor: PROTO_EDITOR, title: "Testling P-1", edition: "total-warfare" },
+  { family: "battle armor", text: armor, open: openBaStorage, editor: BA_EDITOR, title: "Testsuit B-1", edition: "total-warfare" },
+  { family: "infantry platoon", text: platoon, open: openInfantryStorage, editor: INFANTRY_EDITOR, title: "Test Rifles I-1", edition: "total-warfare" },
+  { family: "aerospace fighter", text: plane, open: openAeroStorage, editor: AERO_EDITOR, title: "Testhawk A-1", edition: "tw-tm-so" },
+] as const;
+
+describe("Importing a MegaMekLab .blk file on the Classic home", () => {
+  for (const { family, text, open, editor, title, edition } of FAMILIES) {
+    it(`saves a ${family} in its own store and opens its editor with the import notes`, async () => {
+      const router = renderClassic();
+      await choose(`${text()}\n`);
+      expect(await screen.findByRole("heading", { level: 1, name: title })).toBeTruthy();
+      const saved = await (await open()).list();
+      expect(saved).toHaveLength(1);
+      expect(router.state.location.pathname + router.state.location.search).toBe(`${editor}?id=${saved[0]?.id ?? ""}`);
+      expect(saved[0]?.record).toMatchObject({ editionId: edition });
+      expect(Array.isArray((router.state.location.state as { notes?: unknown }).notes)).toBe(true);
+      await nothingElse();
+    });
+  }
+
+  it("shows the reader's notes in the aerospace editor", async () => {
+    renderClassic();
+    await choose(plane().replace("<tonnage>", "<Nose Equipment>\nFrobnicator 9000\n</Nose Equipment>\n\n<tonnage>").replace(/<Nose Equipment>\n<\/Nose Equipment>\n\n/, ""));
+    expect(await screen.findByText("Import notes")).toBeTruthy();
+    expect(screen.getByText("Not in our equipment table: Frobnicator 9000.")).toBeTruthy();
+  });
+
+  it("saves an OmniFighter's file as a chassis and says what a chassis does not keep", async () => {
+    renderClassic();
+    await choose(omni());
+    expect(await screen.findByRole("heading", { level: 1, name: /Testhawk/ })).toBeTruthy();
+    const [entry] = await (await openAeroStorage()).list();
+    expect(entry?.chassis?.configurations).toHaveLength(1);
+    expect(screen.getByText("An OmniFighter is saved as a chassis, which does not keep the file's design quirks and file-only details. Keep the file if you need them.")).toBeTruthy();
+  });
+
+  for (const [type, what] of [["HandheldWeapon", "handheld weapons"], ["GunEmplacement", "gun emplacements"], ["BuildingEntity", "buildings"]] as const) {
+    it(`says plainly that ${what} are not built, and saves nothing`, async () => {
+      renderClassic();
+      await choose(unitOf(type));
+      expect(await screen.findByText(`This file holds a ${type} unit. We do not build ${what}.`)).toBeTruthy();
+      await nothingElse();
+    });
+  }
+
+  it("says plainly that it cannot open a unit type it does not know", async () => {
+    renderClassic();
+    await choose(unitOf("Frobship"));
+    expect(await screen.findByText("This file holds a Frobship unit. We cannot open that kind of file.")).toBeTruthy();
+    await nothingElse();
+  });
+
+  it("imports under the default edition, and says so, where the chosen edition lists its platoons instead of building them", async () => {
+    await underEdition("master-rules-revised");
+    await choose(platoon());
+    expect(await screen.findByText("Master Rules, Revised does not build conventional infantry from a file, so this one is imported under Total Warfare / TechManual.")).toBeTruthy();
+    const [entry] = await (await openInfantryStorage()).list();
+    expect(entry?.record).toMatchObject({ editionId: "total-warfare", year: 3050 });
+  });
+
+  it("does the same for battle armor", async () => {
+    await underEdition("master-rules-revised");
+    await choose(armor());
+    expect(await screen.findByText("Master Rules, Revised does not build battle armor from a file, so this one is imported under Total Warfare / TechManual.")).toBeTruthy();
+    const [entry] = await (await openBaStorage()).list();
+    expect(entry?.record).toMatchObject({ editionId: "total-warfare" });
+  });
+
+  it("names every kind of file in the field's help, and what is not built", async () => {
+    renderClassic();
+    const field = await screen.findByLabelText("Import a MegaMekLab or Mordel file");
+    const help = document.getElementById(field.getAttribute("aria-describedby") ?? "")?.textContent ?? "";
+    for (const words of ["combat vehicle", "Support Vehicle", "aerospace", "ProtoMech", "battle armor", "infantry", "Handheld weapons, gun emplacements and buildings are not built"]) expect(help).toContain(words);
+  });
+});

@@ -47,8 +47,8 @@ describe("the warnings of a download for MegaMekLab", () => {
   });
 
   it("warns of items MegaMek has no name for, ours and ones not in our table, each once", () => {
-    const warnings = blk({ mounts: [mount("ar-10-launcher-is", "AR-10 Launcher"), mount("ar-10-launcher-is", "AR-10 Launcher"), mount(null, "Frobnicator 9000")] });
-    expect(warnings.match(/AR-10 Launcher/g)).toHaveLength(1);
+    const warnings = blk({ mounts: [mount("prototype-rocket-launcher-10-is", "Prototype Rocket Launcher 10"), mount("prototype-rocket-launcher-10-is", "Prototype Rocket Launcher 10"), mount(null, "Frobnicator 9000")] });
+    expect(warnings.match(/Prototype Rocket Launcher 10/g)).toHaveLength(1);
     expect(warnings).toContain("Frobnicator 9000");
   });
 

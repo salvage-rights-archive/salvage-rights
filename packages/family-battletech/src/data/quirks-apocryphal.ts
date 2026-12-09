@@ -40,7 +40,7 @@ const row = (id: string, name: string, kind: QuirkRow["kind"], book: string, pag
 const good = (id: string, name: string, page: number, designs: Design[], effect: string, needs?: QuirkNeed) => row(id, name, "positive", EARLY, page, effect, { designs, ...(needs ? { needs } : {}) });
 const bad = (id: string, name: string, page: number, designs: Design[], effect: string, needs?: QuirkNeed) => row(id, name, "negative", EARLY, page, effect, { designs, ...(needs ? { needs } : {}) });
 // A targeting system is equipment: any kind of unit that carries it has the quirk.
-const system = (id: string, name: string, kind: QuirkRow["kind"], page: number, effect: string, carriedBy?: string): QuirkRow => ({ ...row(`tts_${id}`, `Targeting system: ${name}`, kind, LOST, page, effect, { equipment: true, ...(carriedBy ? { carriedBy } : {}) }), units: ["mech", "industrialmech", "vehicle"] });
+const system = (id: string, name: string, kind: QuirkRow["kind"], page: number, effect: string, carriedBy?: string): QuirkRow => ({ ...row(`tts_${id}`, `Targeting system: ${name}`, kind, LOST, page, effect, { equipment: true, ...(carriedBy ? { carriedBy } : {}) }), units: ["mech", "industrialmech", "vehicle", "fixed-wing", "airship"] });
 
 const ARM_WEAPONS: QuirkNeed = { text: "a weapon in an arm", weapon: "", in: ["LA", "RA"] };
 const JUMP_JETS: QuirkNeed = { text: "jump jets", jump: true };

@@ -1533,6 +1533,11 @@ a.bt-button {
   gap: var(--sr-space-2);
 }
 
+// A weapon's quirks are rows one under another: their buttons must not touch.
+.bt-quirks__weapons li > .bt-quirks__carried + .bt-quirks__carried {
+  margin-top: var(--sr-space-2);
+}
+
 .bt-quirks__search,
 .bt-quirks__detail {
   display: flex;

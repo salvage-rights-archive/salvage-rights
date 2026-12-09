@@ -34,8 +34,8 @@ import { dollCodes } from "./edit";
 
 export const SHEET_WIDTH = 1700;
 export const SHEET_HEIGHT = 2200;
-/** The strip between the subtitle and the frames' tabs. */
-const QUIRK_ROOM = { x: 42, one: 200, two: [192, 209] as [number, number], widths: [1620, 1620] as [number, number] };
+/** The strip between the subtitle and the frames' tabs; a quirked unit's subtitle sits a little higher to make the room. */
+const QUIRK_ROOM = { x: 42, one: 200, two: [187, 209] as [number, number], widths: [1620, 1620] as [number, number] };
 const RECTS = {
   data: { x: 30, y: 235, w: 800, h: 780 },
   armor: { x: 860, y: 235, w: 810, h: 780 },
@@ -205,7 +205,7 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
         <text className="bt-sheet__head" x={40} y={40 + nameSize * 0.8} fontSize={nameSize} fill={INK}>
           {name}
         </text>
-        <text x={42} y={170} fontSize={34} fontWeight={700} fill={INK}>
+        <text x={42} y={quirks ? 164 : 170} fontSize={34} fontWeight={700} fill={INK}>
           {`Combat vehicle record sheet (${motive?.sheet ?? "ground"})`}
         </text>
         <text className="bt-sheet__head" x={1670} y={170} fontSize={24} textAnchor="end" letterSpacing={3} fill={INK}>

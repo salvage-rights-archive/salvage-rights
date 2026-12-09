@@ -17,6 +17,7 @@ import { newAeroRecord } from "../rules/aero";
 import type { AeroType } from "../data/aero";
 import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
+import { toMtf } from "../rules/megamek/mtf-write";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
 import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition, importEdition, importLacks, lackNotes, omniImportLacks } from "../rules/copy-edition";
 import { DEFAULT_LEVEL } from "../rules/levels";
@@ -28,6 +29,8 @@ import type { Lack } from "../rules/copy-edition";
 import { newOmniChassis, resolveAll, resolveBase } from "../rules/omni";
 import { duplicateChassis } from "../rules/omni-core";
 import { ConfigurationRows } from "./editor/ConfigurationRows";
+import { downloadForMegaMekLab } from "./editor/megamekDownload";
+import { openBlkFile } from "./megamekImport";
 import { battleValueOf, figureText } from "../rules/battle-value";
 import { unitCost } from "../rules/cost";
 import type { Catalog } from "../rules/catalog";
@@ -87,13 +90,29 @@ const withLacks = (said: string, lacks: readonly string[]): string => (lacks.len
 const plural = (n: number, word: string) => `${String(n)} ${word}${n === 1 ? "" : "s"}`;
 
 /** The configurations of one saved chassis, each with its Battle Value and cost, Primary first. */
-function Configurations({ chassis, catalog }: { chassis: OmniChassis; catalog: Catalog | undefined }) {
+function Configurations({ chassis, catalog, onDownload }: { chassis: OmniChassis; catalog: Catalog | undefined; onDownload: (record: MechRecord) => void }) {
   const records = new Map(resolveAll(chassis).map((record) => [record.omni?.configurationId ?? "", record]));
   return (
     <ConfigurationRows
       chassis={chassis}
       editorRoute="/battletech/classic/editor"
       sheetRoute="/battletech/classic/sheet"
+      actions={(id, name) => {
+        const record = records.get(id);
+        if (!record) return null;
+        return (
+          <button
+            type="button"
+            className="bt-button bt-button--secondary"
+            aria-label={`Download for MegaMekLab (.mtf): ${name}`}
+            onClick={() => {
+              onDownload(record);
+            }}
+          >
+            Download for MegaMekLab (.mtf)
+          </button>
+        );
+      }}
       detail={(id) => {
         const record = records.get(id);
         if (!record) return null;
@@ -253,6 +272,13 @@ export default function HomePage() {
       }),
     );
     if (saved && (await reload(storage))) say("Copy saved.");
+  };
+
+  /** The 'Mech (or one configuration of an OmniMech) as a MegaMekLab file, as its editor makes it. */
+  const downloadMtf = async (record: MechRecord) => {
+    const done = await downloadForMegaMekLab((at) => toMtf(withLevel(record, at), at));
+    setStatus(done.status);
+    setProblem(done.problem);
   };
 
   const duplicateOmni = async (chassis: OmniChassis) => {
@@ -425,7 +451,7 @@ export default function HomePage() {
   // The Support Vehicle motive types the rules level offers (hidden below, never marked).
   // A Clan unit needs the Clan tech base to exist in the year (IO:AE p. 17); the book prints no motive type dates, so year and tech base cut the list only that far.
   const svTimeOk = techBase !== "clan" || clanInTime({ editionId: edition, year: yearTyped, era: eraChosen?.id });
-  const svOptions = SV_MOTIVES.filter((m) => familyOffered(edition, "support-vehicle") && svTimeOk && levelAtLeast(level ?? "standard", m.level)).map((m) => ({ id: m.id, label: `Support vehicle: ${m.label}`, note: `${m.label}: a Support Vehicle of up to ${String(m.maxTons)} tons, built under TechManual and opened in the Support Vehicle editor.`, row: m }));
+  const svOptions = SV_MOTIVES.filter((m) => familyOffered(edition, "support-vehicle") && svTimeOk && levelAtLeast(level ?? "standard", m.level)).map((m) => ({ id: m.id, label: `Support vehicle: ${m.label}`, note: `${m.label}: a Support Vehicle of up to ${String(m.maxTons)} tons, built under ${m.id === "rail" ? "Tactical Operations: Advanced Units and Equipment" : "TechManual"} and opened in the Support Vehicle editor.`, row: m }));
   const svPicked = svOptions.find((option) => option.id === svType);
   const svTonnage = svTons ?? svStartTons(svPicked?.id ?? "");
   const buildSv = async () => {
@@ -632,7 +658,13 @@ export default function HomePage() {
       try {
         const text = await chosen.text();
         const kind = fileKind(text, chosen.name);
-        if (kind === "blk") {
+        const opened = kind === "blk" ? openBlkFile(text, edition) : undefined;
+        if (opened) {
+          // Every .blk family but the combat vehicle (./megamekImport.ts): saved in its own store and opened in its editor with the import notes.
+          const result = await opened;
+          if (result.ok) void navigate(result.href, { state: { notes: result.notes } });
+          else message = result.message;
+        } else if (kind === "blk") {
           // A vehicle file: saved in the vehicle store (the vehicle editor opens saved vehicles only) and opened there with the import notes.
           // An OmniVehicle's file is one configuration, so it comes in as a chassis rebuilt from the items the file marks as pods.
           const catalog = await loadCatalog();
@@ -829,7 +861,7 @@ export default function HomePage() {
                       </button>
                     </span>
                     <div id={`omni-configs-${entry.id}`} className="bt-row__configs" hidden={!open.has(entry.id)}>
-                      {open.has(entry.id) && <Configurations chassis={chassis} catalog={catalog} />}
+                      {open.has(entry.id) && <Configurations chassis={chassis} catalog={catalog} onDownload={(record) => { void downloadMtf(record); }} />}
                     </div>
                   </li>
                 );
@@ -914,6 +946,16 @@ export default function HomePage() {
                       }}
                     >
                       Export
+                    </button>
+                    <button
+                      type="button"
+                      className="bt-button bt-button--secondary"
+                      aria-label={`Download for MegaMekLab (.mtf): ${name}`}
+                      onClick={() => {
+                        void downloadMtf(record);
+                      }}
+                    >
+                      Download for MegaMekLab (.mtf)
                     </button>
                     <button
                       type="button"
@@ -1303,7 +1345,7 @@ export default function HomePage() {
           </Link>
         </p>
         <div className="bt-field">
-          <label htmlFor="bt-mordel-file">Import a file from Mordel</label>
+          <label htmlFor="bt-mordel-file">Import a MegaMekLab or Mordel file</label>
           <input
             id="bt-mordel-file"
             type="file"
@@ -1314,7 +1356,7 @@ export default function HomePage() {
             }}
           />
           <p id="bt-mordel-file-hint" className="bt-hint">
-            A MegaMekLab file: the 'Mech file (.mtf) or vehicle file (.blk) MegaMekLab saves, or one from a mordel.net unit page. A 'Mech opens in the editor for you to review and is saved only when you save it; a vehicle is saved and opens in the vehicle editor. No key is needed.
+            A MegaMekLab file, or one from a mordel.net unit page: the 'Mech file (.mtf), or the .blk file of a combat vehicle, Support Vehicle, aerospace unit, ProtoMech, battle armor or infantry platoon. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once); every other unit is saved and opens in its own editor. Handheld weapons, gun emplacements and buildings are not built. No key is needed.
           </p>
         </div>
         <div className="bt-field">

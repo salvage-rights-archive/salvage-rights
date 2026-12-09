@@ -77,7 +77,7 @@ describe("fromBlk", () => {
   it("refuses a file that is not a combat vehicle, and throws nothing for a damaged one", () => {
     const mech = read(TANK_BLK.replace("<UnitType>\nTank", "<UnitType>\nMech"));
     expect(mech.ok).toBe(false);
-    if (!mech.ok) expect(mech.message).toMatch(/Mech unit, and only a combat vehicle/);
+    if (!mech.ok) expect(mech.message).toMatch(/Mech unit\. We cannot open that kind of file/);
     const support = read(TANK_BLK.replace("<UnitType>\nTank", "<UnitType>\nSupportTank"));
     expect(support.ok).toBe(false);
     expect(read(STRIDER).ok).toBe(false);
