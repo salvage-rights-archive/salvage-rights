@@ -1,7 +1,8 @@
 // The fixed infantry and battle armor entries of The BattleTech Compendium (FASA 1640, Corrected Second Printing 1990), read against the printed
 // pages: the Infantry chapter and its units table (pp. 44-48), the base to-hit numbers (p. 45), the BattleArmor attacks and damage (pp. 45-46), the
 // anti-'Mech leg and swarm tables (pp. 47-48), the infantry record form (p. 144) and the BattleArmor record form (p. 145). The book builds neither
-// family: a platoon is one of fifteen types and battle armor is one point of five. Figures from `edition-compendium-1990-audit.md` section 4.3;
+// family: a platoon is one of fifteen types and battle armor is one point of five, given to both technology bases (p. 46). Figures from
+// `edition-compendium-1990-audit.md` section 4.3;
 // the damage track and the to-hit numbers are read from the two forms, which print them. Notes are our own words, each with its page.
 import type { EditionUnits, PlatoonEntry, PlatoonWeapon, SuitEntry, SuitOption } from "./master-rules-units";
 
@@ -36,8 +37,11 @@ const withMissiles = (option: SuitOption): SuitOption => ({ ...option, weapons: 
 
 const POINT: SuitEntry = {
   id: "elemental",
-  name: "BattleArmor point",
+  // The book's own word for the row (p. 44); a Clan unit is its Point, an Inner Sphere unit its squad of one to five.
+  name: "BattleArmor",
   techBase: "clan",
+  // p. 46 gives the Inner Sphere the same suit, with one hit marked on each suit at the start and one to five soldiers a unit.
+  techBases: ["inner-sphere", "clan"],
   troopers: 5,
   armor: 11,
   antiMech: true,

@@ -484,17 +484,20 @@ export default function HomePage() {
   const infantryEntries = listed ? platoonEntriesOffered(listed, ruleset, level) : [];
   const infantryChosen = infantryEntries.find((e) => e.id === infantryType)?.id ?? infantryEntries[0]?.id;
   // Under an edition whose book lists fixed suits, the form asks for a suit of the chosen tech base and no weight class (hide, do not mark).
-  const baSuits = listed && familyOffered(edition, "battlearmor") && techBase !== "mixed" ? listed.suits.entries.filter((s) => s.techBase === baSubject.techBase) : [];
+  // A suit the book gives to both bases (The BattleTech Compendium's point, p. 46) is offered under either.
+  const baSuits = listed && familyOffered(edition, "battlearmor") && techBase !== "mixed" ? listed.suits.entries.filter((s) => (s.techBases ?? [s.techBase]).includes(baSubject.techBase)) : [];
   const baSuitChosen = baSuits.find((s) => s.id === baSuit) ?? baSuits[0];
   const baClasses = !listed && familyOffered(edition, "battlearmor") && suitOffered(level) && techBase !== "mixed" ? weightClassChoices(baSubject) : [];
-  const baOptions = baClasses.length === 0 && baSuits.length === 0 ? [] : listed ? [{ id: "battlearmor", label: "Battle armor", note: `Battle armor: one of the book's named suits, opened in the battle armor editor. ${ruleset.rules?.name ?? "The book"}, pp. ${String(listed.suits.tablesPage)}-${String(listed.suits.lastPage)}.` }] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
+  // The pages of the suit's tables: one page where the book prints them on one (The BattleTech Compendium, p. 46), a range where it spreads them.
+  const suitsAt = listed === undefined ? "" : listed.suits.tablesPage === listed.suits.lastPage ? `p. ${String(listed.suits.tablesPage)}` : `pp. ${String(listed.suits.tablesPage)}-${String(listed.suits.lastPage)}`;
+  const baOptions = baClasses.length === 0 && baSuits.length === 0 ? [] : listed ? [{ id: "battlearmor", label: "Battle armor", note: `Battle armor: one of the book's named suits, opened in the battle armor editor. ${ruleset.rules?.name ?? "The book"}, ${suitsAt}.` }] : [{ id: "battlearmor", label: "Battle armor", note: "Battle armor: a squad or Point of suits, built under TechManual and opened in the battle armor editor. TechManual, p. 160." }];
   const baPicked = baOptions.find((option) => option.id === baPick);
   const baClassId = baClasses.find((row) => row.id === baClass)?.id ?? baClasses[0]?.id ?? WEIGHT_CLASSES[1]?.id ?? "light";
 
   const buildBa = async () => {
     if (!storage || !baPicked || !draft.chassis.trim() || missing !== "") return;
     if (listed && baSuitChosen) {
-      const suited = { ...newListedBattleArmor(edition, baSuitChosen, undefined), name: { chassis: draft.chassis.trim(), model: draft.model.trim() } };
+      const suited = { ...newListedBattleArmor(edition, baSuitChosen, undefined, baSubject.techBase), name: { chassis: draft.chassis.trim(), model: draft.model.trim() } };
       const listedStorage = await openBaStorage().catch(() => undefined);
       if (!listedStorage || !(await attempt(STORAGE_WRITE_FAILED, () => listedStorage.save(suited)))) return;
       setBaListed((n) => n + 1);

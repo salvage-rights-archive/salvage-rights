@@ -326,15 +326,33 @@ describe("under The BattleTech Compendium", () => {
     ]);
   });
 
+  it("makes an Inner Sphere point from the new-unit form, as p. 46 gives the Inner Sphere the same suit", async () => {
+    const user = userEvent.setup();
+    const form = await pickEdition(user, C);
+    await user.type(within(form).getByLabelText("Name"), "Squad");
+    await user.selectOptions(within(form).getByLabelText("Type"), "Battle armor");
+    expect(optionTexts(within(form).getByLabelText("Suit"))).toEqual([cu().suits.entries[0]!.name]);
+    // The suit's tables are on one page (p. 46); the note does not print a range of one page.
+    expect(form.textContent).toContain("The BattleTech Compendium, p. 46");
+    expect(form.textContent).not.toContain("pp. 46-46");
+    await user.click(within(form).getByRole("button", { name: "Start building" }));
+    await waitFor(async () => {
+      const [entry] = await (await openBaStorage()).list();
+      expect(entry?.record).toMatchObject({ editionId: C, techBase: "inner-sphere", troopers: 5, listed: { entry: "elemental" } });
+    });
+  });
+
   it("opens its one BattleArmor point, with no Battle Value and its price in the borrowed tables", async () => {
     const entry = cu().suits.entries[0]!;
-    const point = { ...newListedBattleArmor(C, entry, entry.options[0]), id: "cb1", name: { chassis: "BattleArmor", model: "Point" } };
+    const point = { ...newListedBattleArmor(C, entry, entry.options[0], "inner-sphere"), id: "cb1", name: { chassis: "BattleArmor", model: "Point" } };
     await saveBa(point);
     openBa("cb1");
     await byId("field-listed");
     const lines = figures("Suit figures");
     expect(lines).toContain(`Cost 3,500,000 C-bills (${cite()})`);
     expect(lines.some((line) => line?.includes("BV1"))).toBe(false);
+    // The troopers scale no figure under a book that prints no Battle Value, so the hint cites no Battle Value page.
+    expect(document.getElementById("field-troopers-hint")?.textContent).toBe("Up to 5.");
   });
 });
 
