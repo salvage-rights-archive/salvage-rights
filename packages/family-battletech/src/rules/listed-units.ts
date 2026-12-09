@@ -352,7 +352,7 @@ export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset,
   }
   const page = suit.pages[0] ?? units.suits.tablesPage;
   if (!suitBases(suit).includes(record.techBase)) add("error", "listed-tech-base", `The ${suit.name} is a ${suit.techBase === "clan" ? "Clan" : "Inner Sphere"} suit; set the tech base to match.`, page, "techBase");
-  if (record.troopers < 1 || record.troopers > suit.troopers) add("error", "listed-troopers", `A ${suit.name} ${suit.techBase === "clan" ? "Point" : "squad"} has ${String(suit.troopers)} troopers; this unit has ${String(record.troopers)}. Use 1 to ${String(suit.troopers)}.`, page, "troopers");
+  if (record.troopers < 1 || record.troopers > suit.troopers) add("error", "listed-troopers", `A ${suit.name} ${record.techBase === "clan" ? "Point" : "squad"} has ${String(suit.troopers)} troopers; this unit has ${String(record.troopers)}. Use 1 to ${String(suit.troopers)}.`, page, "troopers");
   for (const id of options) {
     const o = three?.options.find((candidate) => candidate.id === id);
     if (o === undefined) add("error", "listed-option", `The edition's books list no special equipment called "${id}".`, units.suits.tablesPage, "listed");

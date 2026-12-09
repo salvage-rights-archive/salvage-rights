@@ -9,7 +9,7 @@ import { battleValue, unitCost } from "../../rules/battlearmor/bv";
 import { checkBa } from "../../rules/battlearmor/checks";
 import type { BaRecord } from "../../rules/battlearmor/record";
 import type { Catalog } from "../../rules/catalog";
-import { costCiteText, GUNNERY, listedPages, listedSuitBv1, optionsOffered, suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
+import { costCiteText, GUNNERY, listedPages, listedSuitBv1, optionsOffered, suitBases, suitEntryOf, suitMoveText, suitWeaponLines } from "../../rules/listed-units";
 import { NumberField, SelectField, TextField } from "../aero/fields";
 import CopyAction, { CopyNotes } from "../editor/CopyAction";
 import LevelSelect from "../editor/LevelSelect";
@@ -46,11 +46,11 @@ export default function ListedBaEditor({ initial, catalog, storage }: { initial:
   const bases = ruleset.techBases.filter((b) => b !== "mixed");
   if (!units || !pages) return null;
   // A suit the book gives to both bases (The BattleTech Compendium's point, p. 46) counts for each.
-  const sizeOf = (base: "inner-sphere" | "clan") => units.suits.entries.find((s) => (s.techBases ?? [s.techBase]).includes(base))?.troopers ?? 0;
+  const sizeOf = (base: "inner-sphere" | "clan") => units.suits.entries.find((s) => suitBases(s).includes(base))?.troopers ?? 0;
   const clanSize = sizeOf("clan");
   const squadSize = sizeOf("inner-sphere");
   // Hide, do not mark: the suits of the unit's tech base are offered (a Clan unit is offered only Clan suits), and a suit the record already holds stays.
-  const suitsOf = (base: string) => units.suits.entries.filter((s) => (s.techBases ?? [s.techBase]).includes(base as "inner-sphere" | "clan") || s.id === record.listed?.entry);
+  const suitsOf = (base: "inner-sphere" | "clan") => units.suits.entries.filter((s) => suitBases(s).includes(base) || s.id === record.listed?.entry);
   const groups = [{ label: record.techBase === "clan" ? "Clan suits" : "Inner Sphere suits", options: suitsOf(record.techBase).map((s) => ({ value: s.id, label: s.name })) }];
   // Where the book prints no Battle Value of any kind the line is left out, and no words stand in for one (Rules of Warfare, design s.5).
   const label = bvLabel(record.editionId, "battlearmor");

@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router";
 import { ENGINE_WEIGHTS, INTERNAL_STRUCTURE, MECH_TYPES, SUPERHEAVY } from "../data/chassis";
 import type { MechType, RulesLevel } from "../data/chassis";
 import { apocryphalIn, asksLevels, baseOf, familyOffered, listedUnits, namesEras, rulesetOf } from "../data/rulesets";
-import { newListedBattleArmor, platoonEntriesOffered, platoonName } from "../rules/listed-units";
+import { newListedBattleArmor, platoonEntriesOffered, platoonName, suitBases } from "../rules/listed-units";
 import { ALL_EDITIONS, DEFAULT_EDITION, bookName, offeredEditions, bvHint, bvLabel, editionName } from "../data/editions";
 import { configurationAvailable, configurationChoices, eraOutside, erasForTechBase, erasOfYear, setEra, setYear, typeAvailable } from "../rules/availability";
 import type { When } from "../rules/availability";
@@ -485,7 +485,7 @@ export default function HomePage() {
   const infantryChosen = infantryEntries.find((e) => e.id === infantryType)?.id ?? infantryEntries[0]?.id;
   // Under an edition whose book lists fixed suits, the form asks for a suit of the chosen tech base and no weight class (hide, do not mark).
   // A suit the book gives to both bases (The BattleTech Compendium's point, p. 46) is offered under either.
-  const baSuits = listed && familyOffered(edition, "battlearmor") && techBase !== "mixed" ? listed.suits.entries.filter((s) => (s.techBases ?? [s.techBase]).includes(baSubject.techBase)) : [];
+  const baSuits = listed && familyOffered(edition, "battlearmor") && techBase !== "mixed" ? listed.suits.entries.filter((s) => suitBases(s).includes(baSubject.techBase)) : [];
   const baSuitChosen = baSuits.find((s) => s.id === baSuit) ?? baSuits[0];
   const baClasses = !listed && familyOffered(edition, "battlearmor") && suitOffered(level) && techBase !== "mixed" ? weightClassChoices(baSubject) : [];
   // The pages of the suit's tables: one page where the book prints them on one (The BattleTech Compendium, p. 46), a range where it spreads them.
