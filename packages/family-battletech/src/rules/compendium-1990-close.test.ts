@@ -26,8 +26,8 @@ const fascam = (): MechRecord => ({
 
 describe("the Clan FASCAM round", () => {
   it("fills an Arrow IV bin, so the minimum-ammo check passes instead of throwing", () => {
-    expect(() => runChecks(fascam(), catalog)).not.toThrow();
-    expect(runChecks(fascam(), catalog).filter((finding) => finding.check === "minimum-ammo")).toEqual([]);
+    const findings = runChecks(fascam(), catalog);
+    expect(findings.filter((finding) => finding.check === "minimum-ammo")).toEqual([]);
   });
 
   it("has no price in the book's list, and the panel says so at p. 129", () => {
