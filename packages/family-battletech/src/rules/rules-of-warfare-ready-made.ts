@@ -11,6 +11,7 @@ import type { ReadyMadeSpec, ReadyPlace } from "../data/rules-of-warfare-ready-m
 import type { OmniChassis } from "./omni";
 import { resolveBase, resolveConfiguration, splitRecord } from "./omni";
 import { markOfficial } from "./official";
+import { mountIds, readyMadeMech } from "./ready-made-mech";
 import { markVehicleOfficial } from "./vehicle/checks";
 import { newVehicleRecord } from "./vehicle/vehicle";
 import type { VehicleRecord } from "./vehicle/vehicle";
@@ -28,19 +29,16 @@ const specOf = (designId: string): ReadyMadeSpec => {
 
 /** A place as a mount: the catalog's name and slots, at the next free slot of its location. A pod's heat sink is a heat sink of the 'Mech:
  * it is counted in the chassis's sink total, so it weighs once there and nothing again as pod equipment. */
-function place(places: readonly ReadyPlace[], spec: ReadyMadeSpec, catalog: Catalog, pods: boolean): Mount[] {
+function place(places: readonly ReadyPlace[], spec: ReadyMadeSpec, catalog: Catalog, pods: boolean, idOf: (equipmentId: string) => string = mountIds()): Mount[] {
   const next = new Map<string, number>();
-  const made = new Map<string, number>();
   const mounts: Mount[] = [];
   for (const [equipmentId, location, count = 1, tons] of places) {
     const row = catalog.rowFor(equipmentId, READY_MADE_EDITION) ?? catalog.byId(equipmentId);
     for (let i = 0; i < count; i++) {
-      const n = (made.get(equipmentId) ?? 0) + 1;
-      made.set(equipmentId, n);
       const slot = next.get(location) ?? 0;
       next.set(location, slot + Math.max(1, Number(row?.slots ?? 1) || 1));
       mounts.push({
-        id: `${equipmentId}-${String(n)}`,
+        id: idOf(equipmentId),
         equipmentId,
         name: row?.name ?? equipmentId,
         techBase: spec.techBase === "clan" ? "clan" : "inner-sphere",
@@ -54,44 +52,27 @@ function place(places: readonly ReadyPlace[], spec: ReadyMadeSpec, catalog: Cata
   return mounts;
 }
 
-const armorOf = (spec: ReadyMadeSpec): MechRecord["armor"] => {
-  const armor: MechRecord["armor"] = {};
-  for (const [location, points] of Object.entries(spec.armor)) {
-    armor[location as keyof MechRecord["armor"]] = typeof points === "number" ? { front: points } : { front: points.front, ...(points.rear === undefined ? {} : { rear: points.rear }) };
-  }
-  return armor;
-};
-
-/** A plain 'Mech (or, with `pods`, the record a ready-made OmniMech is split from). */
+/** A plain 'Mech (or, with `pods`, the record a ready-made OmniMech is split from), made as every edition's is (rules/ready-made-mech.ts). */
 function mechRecord(spec: ReadyMadeSpec, catalog: Catalog): MechRecord {
-  const record: MechRecord = {
-    schema: 1,
+  // One count for the fixed items and the pods, so an item in both never gives two mounts one id.
+  const idOf = mountIds();
+  return readyMadeMech({
     id: spec.id,
     editionId: READY_MADE_EDITION,
-    name: { chassis: spec.chassis, model: spec.model },
+    chassis: spec.chassis,
+    model: spec.model,
     techBase: spec.techBase,
-    // Neither book dates these pages (ruling 29): the year is not a field of the design.
-    year: null,
-    rulesLevel: "standard",
     tons: spec.tons,
-    configuration: "biped",
-    chassis: {
-      engine: { type: spec.engine.type, rating: spec.engine.rating },
-      gyro: "standard",
-      cockpit: "standard",
-      structure: spec.structure,
-      armorType: spec.armorType,
-      myomer: "standard",
-      heatSinks: { type: spec.heatSinks.type, count: spec.heatSinks.count },
-    },
-    armor: armorOf(spec),
-    mounts: [...place(spec.mounts, spec, catalog, false), ...place(spec.pods ?? [], spec, catalog, true)],
-    notes: {},
-    source: { kind: "book", cite: { book: spec.book, page: spec.page }, values: {} },
-  };
-  if (spec.cost !== undefined && record.source !== undefined) record.source.values = { cost: spec.cost };
-  markOfficial(record, spec.book, spec.page);
-  return record;
+    engine: { type: spec.engine.type, rating: spec.engine.rating },
+    structure: spec.structure,
+    armorType: spec.armorType,
+    heatSinks: { type: spec.heatSinks.type, count: spec.heatSinks.count },
+    armor: spec.armor,
+    mounts: [...place(spec.mounts, spec, catalog, false, idOf), ...place(spec.pods ?? [], spec, catalog, true, idOf)],
+    cite: { book: spec.book, page: spec.page },
+    cost: spec.cost,
+    official: { book: spec.book, page: spec.page },
+  });
 }
 
 /** A ready-made OmniMech: its fixed base and one Prime configuration, each marked OFFICIAL as the page prints it. */
