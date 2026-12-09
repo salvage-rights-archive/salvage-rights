@@ -115,6 +115,7 @@ function BvBreakdown({ bv, name }: { bv: BvResult; name: string }) {
           [`Pilot skill, Gunnery ${String(bv.pilot.gunnery)} / Piloting ${String(bv.pilot.piloting)}`, `x ${number(bv.skillMultiplier)}`],
           ...(m.smallCockpit ? [["Small cockpit", "applied"] as [string, string]] : []),
           ...(m.torsoCockpit ? [["Torso-mounted cockpit", "applied"] as [string, string]] : []),
+          ...(m.controlSystem === undefined ? [] : [["Robotic or drone control system", `x ${number(m.controlSystem)}`] as [string, string]]),
           ...(m.tsm && !one ? [["Triple-strength myomer", "applied"] as [string, string]] : []),
         ]}
       />

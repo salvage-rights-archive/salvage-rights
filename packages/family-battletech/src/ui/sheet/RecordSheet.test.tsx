@@ -6,6 +6,7 @@ import { battleValue } from "../../rules/bv";
 import { loadCatalog } from "../../rules/catalog";
 import { bipedRecord, makeClean, mordelBiped, mordelQuad, mordelWith, mount, tripodRecord } from "../../rules/fixtures";
 import { markOfficial } from "../../rules/official";
+import { quirkOf } from "../../rules/quirks";
 import { fromMordel } from "../../rules/mordel";
 import { editRecord } from "../../rules/mech";
 import type { MechRecord } from "../../rules/mech";
@@ -389,5 +390,106 @@ describe("The Gothic record sheet", () => {
     const after = (name: string) => on[on.findIndex((r) => r.includes(name)) + 1]?.slice(0, 3);
     expect(after("Binary Laser (Blazer) Cannon")).toEqual(["Dazzle", "8", "6"]);
     expect(after("Small Laser")).toEqual(["Dazzle", "0", "1"]);
+  });
+});
+describe("Design quirks on the record sheet", () => {
+  const quirked = async () =>
+    editRecord(await recordOf(mordelBiped()), (d) => {
+      d.quirks = [{ id: "easy_maintain" }];
+      const laser = d.mounts.find((m) => m.equipmentId === "medium-laser-is" && m.location === "LA");
+      if (!laser) throw new Error("no laser");
+      laser.quirks = ["imp_cooling"];
+    });
+  const rowsOf = (svg: SVGSVGElement) => [...svg.querySelectorAll("[data-line]")].map((g) => [...g.querySelectorAll("text")].map((t) => t.textContent));
+  const inPlay = async (record: MechRecord) => render(<RecordSheet record={record} catalog={await loadCatalog()} quirksInPlay />).container;
+
+  it("names the quirks under the subtitle, a weapon's with the weapon and its location, and says so in the text copy", async () => {
+    const { lines, container } = await drawn(await quirked());
+    expect(lines).toContain("Quirks: Easy to Maintain; Improved Cooling Jacket (Medium Laser, LA)");
+    const term = [...container.querySelectorAll(".bt-sheet-text dt")].find((dt) => dt.textContent === "Quirks");
+    expect(term?.nextElementSibling?.textContent).toBe("Easy to Maintain; Improved Cooling Jacket (Medium Laser, LA)");
+  });
+
+  it("has no quirk line on a unit without quirks, switch on or off", async () => {
+    const { lines } = await drawn(await recordOf(mordelBiped()));
+    expect(lines.some((line) => line.startsWith("Quirks"))).toBe(false);
+    const container = await inPlay(await recordOf(mordelBiped()));
+    expect(container.querySelector(".bt-quirkpage")).toBeNull();
+  });
+
+  it("leaves the heat alone and adds no page while quirks in play is off", async () => {
+    const { svg, container } = await drawn(await quirked());
+    expect(rowsOf(svg)).toContainEqual(["1", "Medium Laser", "LA", "3", "5", "\u2014", "3", "6", "9"]);
+    expect(container.querySelector(".bt-quirkpage")).toBeNull();
+    expect(container.textContent).not.toContain("adjusted for a quirk");
+  });
+
+  it("shows the adjusted heat with its key, and each effect on a page of its own, while it is on", async () => {
+    const container = await inPlay(await quirked());
+    const svg = container.querySelector<SVGSVGElement>("svg.bt-sheet");
+    if (!svg) throw new Error("no sheet");
+    expect(rowsOf(svg)).toContainEqual(["1", "Medium Laser", "LA", "2*", "5", "\u2014", "3", "6", "9"]);
+    expect(rowsOf(svg)).toContainEqual(["1", "Medium Laser", "RA", "3", "5", "\u2014", "3", "6", "9"]);
+    expect([...svg.querySelectorAll("text")].map((t) => t.textContent)).toContain("* adjusted for a quirk");
+    const page = container.querySelector(".bt-quirkpage");
+    expect(page?.textContent).toContain("Easy to Maintain");
+    expect(page?.textContent).toContain(quirkOf("easy_maintain", "unit", undefined)?.effect);
+    expect(page?.textContent).toContain(quirkOf("imp_cooling", "weapon", undefined)?.effect);
+    expect(page?.textContent).toContain("Medium Laser, LA");
+    expect(page?.textContent).toContain("BattleMech Manual p. ");
+  });
+
+  it("splits like weapons whose heat a quirk makes differ, only while it is on", async () => {
+    const twin = editRecord(await quirked(), (d) => {
+      d.mounts.push({ id: "second", equipmentId: "medium-laser-is", name: "Medium Laser", techBase: "inner-sphere", location: "LA", slot: null });
+    });
+    const { svg } = await drawn(twin);
+    expect(rowsOf(svg)).toContainEqual(["2", "Medium Laser", "LA", "3", "5", "\u2014", "3", "6", "9"]);
+    cleanup();
+    const on = (await inPlay(twin)).querySelector<SVGSVGElement>("svg.bt-sheet");
+    if (!on) throw new Error("no sheet");
+    expect(rowsOf(on)).toContainEqual(["1", "Medium Laser", "LA", "2*", "5", "\u2014", "3", "6", "9"]);
+    expect(rowsOf(on)).toContainEqual(["1", "Medium Laser", "LA", "3", "5", "\u2014", "3", "6", "9"]);
+  });
+
+  it("names a custom quirk by its definition and an apocryphal one by its source", async () => {
+    const record = editRecord(await recordOf(mordelBiped()), (d) => {
+      d.customQuirks = [{ id: "custom_lucky", name: "Lucky Paint", kind: "positive", scope: "unit", effect: "Crews swear by it." }];
+      d.quirks = [{ id: "custom_lucky" }, { id: "apo_tts_sloane_220" }, { id: "from_a_file" }];
+    });
+    const page = (await inPlay(record)).querySelector(".bt-quirkpage");
+    expect(page?.textContent).toContain("Lucky Paint");
+    expect(page?.textContent).toContain("Crews swear by it.");
+    expect(page?.textContent).toContain("Custom");
+    expect(page?.textContent).toMatch(/Apocryphal, .+ p\. \d+/);
+    expect(page?.textContent).toContain("from_a_file");
+  });
+
+  // The 'MECH DATA frame's tab starts 193 units down: type of 20 units must have its baseline at 189 or higher up.
+  it("keeps the quirk lines clear of the data frame's tab, raising the subtitle to make the room", async () => {
+    const subtitle = (svg: SVGSVGElement) => [...svg.querySelectorAll("text")].find((t) => t.textContent === "BattleMech record sheet")?.getAttribute("y");
+    const one = (await drawn(await quirked())).svg;
+    expect(subtitle(one)).toBe("148");
+    expect([...one.querySelectorAll("[data-quirks] text")].map((t) => t.getAttribute("y"))).toEqual(["189"]);
+    cleanup();
+    const many = editRecord(await quirked(), (d) => {
+      d.quirks = ["easy_maintain", "easy_pilot", "imp_com", "stable", "imp_sensors"].map((id) => ({ id }));
+    });
+    expect([...(await drawn(many)).svg.querySelectorAll("[data-quirks] text")].map((t) => t.getAttribute("y"))).toEqual(["167", "189"]);
+    cleanup();
+    expect(subtitle((await drawn(await recordOf(mordelBiped()))).svg)).toBe("170");
+  });
+
+  it("keeps all of twelve quirks on the first page, on two lines squeezed to its width", async () => {
+    const ids = ["easy_maintain", "easy_pilot", "imp_com", "stable", "imp_sensors", "battle_fists_la", "cramped_cockpit", "bad_rep_is", "difficult_maintain", "poor_life_support", "prototype", "rugged_1"];
+    const record = editRecord(await recordOf(mordelBiped()), (d) => {
+      d.quirks = ids.map((id) => ({ id }));
+    });
+    const { svg } = await drawn(record);
+    const block = [...svg.querySelectorAll("[data-quirks] text")];
+    expect(block).toHaveLength(2);
+    const said = block.map((t) => t.textContent).join(" ");
+    for (const id of ids) expect(said).toContain(quirkOf(id, "unit", undefined)?.name ?? id);
+    for (const line of block) expect(line.getAttribute("lengthAdjust")).toBe("spacingAndGlyphs");
   });
 });

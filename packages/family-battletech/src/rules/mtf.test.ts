@@ -5,7 +5,7 @@ import { mordelBiped, mordelWith } from "./fixtures";
 import { battleValue } from "./bv";
 import { unitCost } from "./cost";
 import { fromMordel } from "./mordel";
-import { megamekLink, parseMtfActuators } from "./mtf";
+import { lineMarks, megamekLink, parseMtfActuators } from "./mtf";
 
 // Trimmed copies of Mordel's own .mtf exports (limb sections only), one per case.
 const fixture = (name: string) => readFileSync(`packages/family-battletech/src/rules/mtf-fixtures/${name}`, "utf8");
@@ -92,5 +92,14 @@ describe("the .mtf file in the Mordel import", () => {
     const withLink = mordelWith(mordelBiped(), { files: { megamek: "https://www.mordel.net/api/v1/units/bm/1/files/megamek" } });
     expect(megamekLink(withLink)).toBe("https://www.mordel.net/api/v1/units/bm/1/files/megamek");
     expect(megamekLink(mordelBiped())).toBeUndefined();
+  });
+});
+
+describe("lineMarks", () => {
+  it("takes each mark off a slot line wherever MegaMek puts it", () => {
+    expect(lineMarks("ISERMediumLaser (R) (OMNIPOD)")).toEqual({ name: "ISERMediumLaser", rear: true, turret: false, pod: true, armored: false });
+    expect(lineMarks("Cargo (ARMORED):SIZE:1.5")).toEqual({ name: "Cargo", rear: false, turret: false, pod: false, armored: true, size: 1.5 });
+    expect(lineMarks("IS PPC (T)")).toMatchObject({ name: "IS PPC", turret: true });
+    expect(lineMarks("Heat Sink:SIZE:0")).not.toHaveProperty("size");
   });
 });

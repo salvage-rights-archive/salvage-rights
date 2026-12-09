@@ -1,10 +1,11 @@
 // The rules check for battle armor: findings with the printed page they rest on. Findings are advice, never refusals: nothing is removed from a
 // record and nothing throws on one this version does not understand. Messages are our own words and state the numbers.
-import { ARMOR_TYPES, BA_BOOSTERS, MANIPULATORS, MOTIVE, SQUAD, WEIGHT_CLASSES, armorTypeOf, isMotive, manipulatorOf, weightClassOf } from "../../data/battlearmor";
+import { ARMOR_TYPES, BA_BOOSTERS, MANIPULATORS, MODULAR_ADAPTOR, MOTIVE, SQUAD, WEIGHT_CLASSES, armorTypeOf, isMotive, manipulatorOf, weightClassOf } from "../../data/battlearmor";
 import type { Cite, Dated } from "../../data/battlearmor";
 import type { RulesLevel } from "../../data/chassis";
 import type { Catalog } from "../catalog";
 import { listedUnits, rulesetOf } from "../../data/rulesets";
+import { isStarLeagueTech } from "../../data/chassis";
 import { checkListed } from "../listed-units";
 import { LEVEL_ORDER, equipmentLevel, levelAtLeast, levelIn, levelRow } from "../levels";
 import { canon, officialLabel } from "../official";
@@ -14,7 +15,7 @@ import { datesText } from "../time";
 import { tidy } from "../walk";
 import { baseFits, itemOffered, itemPhase, phaseOf, suitOffered } from "./availability";
 import { asEquipment, chosenMunition, choicesFor } from "../munitions";
-import { build, carriesShots, isBooster, isMissileWeapon, isMechanicalBooster, isMyomerBooster, isTubeArtillery, isWing, locationName, locationsOf, myomerBonus, shotsOf, weaponLimit } from "./construct";
+import { armorBaseOf, build, carriesShots, fitsApMount, fitsArmoredGlove, isApMount, isApWeapon, isMissionEquipment, isBooster, isMissileWeapon, isMechanicalBooster, isMyomerBooster, isTubeArtillery, isWing, locationName, locationsOf, myomerBonus, shotsOf, weaponLimit } from "./construct";
 import type { BaRecord } from "./record";
 
 export interface BaFinding {
@@ -123,7 +124,8 @@ const armorCheck: Check = (record) => {
   const armor = armorTypeOf(record.armor.type);
   if (!armor) return [{ check: "armor", level: "warning", message: `"${record.armor.type}" is not an armor type we know.`, where: { field: "armor" } }];
   if (cls && record.armor.points > cls.maxArmor) out.push({ check: "armor", level: "error", message: `${num(record.armor.points)} armor points is more than the ${num(cls.maxArmor)} a ${cls.label} suit may carry.`, where: { field: "armor" }, cite: TM(169) });
-  if (armor.kg[record.techBase] === undefined) out.push({ check: "armor", level: "error", message: `${armor.label} armor is not built by the ${record.techBase === "clan" ? "Clan" : "Inner Sphere"} tech base.`, where: { field: "armor" }, cite: TM(169) });
+  const base = armorBaseOf(record);
+  if (armor.kg[base] === undefined) out.push({ check: "armor", level: "error", message: `${armor.label} armor is not built by the ${base === "clan" ? "Clan" : "Inner Sphere"} tech base.`, where: { field: "armor" }, cite: TM(169) });
   if (record.armor.slots) {
     const placed = Object.values(record.armor.slots).reduce((a, n) => a + n, 0);
     const need = record.armor.points > 0 ? armor.slots : 0;
@@ -143,7 +145,15 @@ const slotCheck: Check = (record, catalog) => {
     const limit = weaponLimit(record.body, loc);
     if (count > limit) out.push({ check: "slots", level: "error", message: `${locationName(loc)} has ${num(count)} weapons; the limit is ${num(limit)}.`, cite: TM(170) });
   }
+  // Anti-personnel mounts (TechManual p. 170): two in an arm or the humanoid body, four in a quad's; an arm with an anti-'Mech weapon has room for one.
+  for (const loc of locationsOf(record.body)) {
+    const mounts = record.mounts.filter((m) => m.location === loc && m.trooper === undefined && isApMount(m.equipmentId === null ? undefined : catalog.byId(m.equipmentId))).length;
+    const limit = loc === "body" ? (record.body === "quad" ? 4 : 2) : (b.weapons[loc] ?? 0) > 0 ? 1 : 2;
+    if (mounts > limit) out.push({ check: "slots", level: "error", message: `${locationName(loc)} has ${num(mounts)} anti-personnel weapon mounts; it may have ${num(limit)}.`, cite: TM(170) });
+  }
   for (const mount of record.mounts) {
+    // An anti-personnel weapon may be written with no place of its own.
+    if (mount.apm && mount.location === "") continue;
     if (!locationsOf(record.body).includes(mount.location as never)) out.push({ check: "slots", level: "error", message: `${mount.name || "An item"} is in "${mount.location}", which a ${record.body} suit does not have.`, where: { mountId: mount.id } });
   }
   return out;
@@ -179,13 +189,29 @@ const equipmentCheck: Check = (record, catalog) => {
   const tube = record.mounts.find((m) => isTubeArtillery(rowOf(m)) && m.location !== "body");
   if (tube) out.push({ check: "equipment", level: "error", message: "Tube artillery can only be mounted in the Body.", where: { mountId: tube.id }, cite: toAue(96) });
   if (camo.length > 0 && record.armor.type === "mimetic") out.push({ check: "equipment", level: "error", message: "A suit may mount only one camo system, and mimetic armor is one.", where: { mountId: camo[0]?.id }, cite: TM(253) });
+  const cargo = record.mounts.filter((m) => isMissionEquipment(rowOf(m)) && m.trooper === undefined);
+  if (cargo.length > 1) out.push({ check: "equipment", level: "error", message: "A suit may mount only one mission equipment item.", where: { mountId: cargo[1]?.id }, cite: TM(262) });
+  // Anti-personnel weapons need a mount each; armored gloves hold one more (TechManual pp. 171, 271).
+  const personal = record.mounts.flatMap((m) => {
+    const row = rowOf(m);
+    return row && isApWeapon(m, row) && m.trooper === undefined && !m.squadSupport ? [{ m, row }] : [];
+  });
+  const apMounts = record.mounts.filter((m) => isApMount(rowOf(m)) && m.trooper === undefined).length;
+  const glove = record.body === "humanoid" && [record.manipulators.la, record.manipulators.ra].includes("armored-glove") ? 1 : 0;
+  if (personal.length > apMounts + glove) out.push({ check: "equipment", level: "error", message: `${num(personal.length)} anti-personnel weapons need an anti-personnel mount each (an armored glove holds one); the suit has room for ${num(apMounts + glove)}.`, where: { mountId: personal[personal.length - 1]?.m.id }, cite: TM(271) });
+  const gloveOnly = personal.filter((p) => !fitsApMount(p.row));
+  for (const [i, p] of gloveOnly.entries()) {
+    if (i >= glove || !fitsArmoredGlove(p.row)) out.push({ check: "equipment", level: "error", message: `${p.row.name} cannot go in an anti-personnel mount, which takes Standard infantry weapons only${glove ? ", and the armored glove cannot hold it as well" : ""}.`, where: { mountId: p.m.id }, cite: TM(262) });
+  }
   for (const mount of record.mounts) {
     const row = mount.equipmentId === null ? undefined : catalog.rowFor(mount.equipmentId, record.editionId);
     if (!row) {
       out.push({ check: "equipment", level: "warning", message: `${mount.name || "An item"} is not in our table.`, where: { mountId: mount.id } });
       continue;
     }
-    if (row.techBase !== record.techBase && !(record.techBase === "clan" && itemOffered(row, record, catalog))) out.push({ check: "equipment", level: "error", message: `${row.name} is ${row.techBase === "clan" ? "Clan" : "Inner Sphere"} equipment, on a ${record.techBase === "clan" ? "Clan" : "Inner Sphere"} suit.`, where: { mountId: mount.id }, cite: TM(170) });
+    // A mixed suit may carry either base's equipment (TO:AUE p. 189). A Clan suit takes Star League infantry weapons as its own.
+    const lent = record.techBase === "clan" && (isApWeapon(mount, row) ? isStarLeagueTech(row.techBase, row.availability) : itemOffered(row, record, catalog));
+    if (row.techBase !== record.techBase && !record.mixed && !lent) out.push({ check: "equipment", level: "error", message: `${row.name} is ${row.techBase === "clan" ? "Clan" : "Inner Sphere"} equipment, on a ${record.techBase === "clan" ? "Clan" : "Inner Sphere"} suit.`, where: { mountId: mount.id }, cite: TM(170) });
     if (carriesShots(row) && shotsOf(mount) === 0) out.push({ check: "equipment", level: "note", message: `${row.name} carries no ammunition.`, where: { mountId: mount.id }, cite: TM(171) });
     // The mine type chosen for a dispenser: one it does not take reads as the standard mine; one the suit may not have is advice, as any item is.
     const choices = choicesFor(row, catalog, record.editionId);
@@ -201,22 +227,23 @@ const equipmentCheck: Check = (record, catalog) => {
 /** The dates of what the suit uses, against its year: a part the books date later is advice, with its printed years. */
 const datesCheck: Check = (record, catalog) => {
   const out: BaFinding[] = [];
-  const say = (what: string, row: Dated, where?: BaFinding["where"]) => {
-    const phase = phaseOf(row, record);
-    const printed = (record.techBase === "clan" ? (row.clanAvailability ?? row.availability) : row.availability)[0]?.from;
-    const proto = record.techBase === "clan" ? (row.clanPrototypeYear ?? row.prototypeYear) : row.prototypeYear;
-    if (!baseFits(row, record.techBase)) out.push({ check: "dates", level: "error", message: `${what} is ${row.techBase === "clan" ? "Clan" : "Inner Sphere"} technology only.`, ...(where ? { where } : {}), cite: page(row.datesCite) });
+  const say = (what: string, row: Dated, where?: BaFinding["where"], techBase = record.techBase) => {
+    const phase = phaseOf(row, { ...record, techBase });
+    const printed = (techBase === "clan" ? (row.clanAvailability ?? row.availability) : row.availability)[0]?.from;
+    const proto = techBase === "clan" ? (row.clanPrototypeYear ?? row.prototypeYear) : row.prototypeYear;
+    if (!baseFits(row, techBase)) out.push({ check: "dates", level: "error", message: `${what} is ${row.techBase === "clan" ? "Clan" : "Inner Sphere"} technology only.`, ...(where ? { where } : {}), cite: page(row.datesCite) });
     else if (phase === null && record.year !== null) out.push({ check: "dates", level: "warning", message: `${what} is not available in ${num(record.year)}. ${datesText(proto, printed)}.`, ...(where ? { where } : {}), cite: page(row.datesCite) });
     else if (phase === "prototype") out.push({ check: "dates", level: "note", message: `${what} is a prototype in ${String(record.year)}, an Experimental-level item. ${datesText(proto, printed)}.`, ...(where ? { where } : {}), cite: page(row.datesCite) });
   };
   const cls = weightClassOf(record.weightClass);
   if (cls) say(`${cls.label} battle armor`, cls, { field: "weightClass" });
   const armor = ARMOR_TYPES.find((row) => row.id === record.armor.type);
-  if (armor && record.armor.points > 0) say(`${armor.label} armor`, armor, { field: "armor" });
+  if (armor && record.armor.points > 0) say(`${armor.label} armor`, armor, { field: "armor" }, armorBaseOf(record));
   for (const id of new Set([record.manipulators.la, record.manipulators.ra])) {
     const row = MANIPULATORS.find((m) => m.id === id);
     if (row && record.body === "humanoid" && id !== "none") say(row.label, row, { field: "manipulators" });
   }
+  if (record.body === "humanoid" && (record.manipulators.laAdaptor || record.manipulators.raAdaptor)) say(MODULAR_ADAPTOR.label, MODULAR_ADAPTOR, { field: "manipulators" });
   const kind = record.motive.kind;
   if (isMotive(kind)) say(MOTIVE[kind].label, MOTIVE[kind], { field: "motive" });
   for (const mount of record.mounts) {
@@ -236,8 +263,11 @@ const levelCheck: Check = (record, catalog) => {
   const raise = (level: RulesLevel) => {
     if (LEVEL_ORDER.indexOf(level) > LEVEL_ORDER.indexOf(needed)) needed = level;
   };
-  const dated = [weightClassOf(record.weightClass), record.armor.points > 0 ? armorTypeOf(record.armor.type) : undefined];
-  for (const row of dated) if (row) raise(levelIn(row.rulesLevel ?? "standard", phaseOf(row, record)));
+  const dated = [
+    [weightClassOf(record.weightClass), record.techBase],
+    [record.armor.points > 0 ? armorTypeOf(record.armor.type) : undefined, armorBaseOf(record)],
+  ] as const;
+  for (const [row, techBase] of dated) if (row) raise(levelIn(row.rulesLevel ?? "standard", phaseOf(row, { ...record, techBase })));
   for (const mount of record.mounts) {
     const row = mount.equipmentId === null ? undefined : catalog.rowFor(mount.equipmentId, record.editionId);
     if (row) raise(levelIn(equipmentLevel(row), itemPhase(row, record, catalog), row.prototypeLevel));

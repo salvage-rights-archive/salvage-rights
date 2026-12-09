@@ -3,11 +3,17 @@
 // lines); nothing here comes from any other tool. The 'Mech file is turned into the same shape Mordel's API sends and handed to `fromMordel`,
 // so the equipment matching, the notes and the rules level are the API import's, then each item is put in the slot the file gives it.
 // Nothing throws on text it does not understand: the answer is a plain message instead.
+import { noSuchWeaponNote, readQuirkLines } from "./megamek/quirks";
+import { STRUCTURE_TYPES } from "../data/chassis";
 import { ERAS } from "../data/editions";
 import type { Catalog } from "./catalog";
-import { fromMordel } from "./mordel";
-import { armActuators, FIXED_LINES, hasShoulder, parseMtfActuators, plainLine, readMtf, SECTION_NAMES } from "./mtf";
-import { LOCATION_NAMES } from "./mech";
+import { fromMordel, mordelPartId } from "./mordel";
+import { altRear } from "./alt-names";
+import { megamekRow, spellings } from "./megamek/names";
+import { standardAmmoOf } from "./megamek/munitions";
+import { armActuators, FIXED_LINES, hasShoulder, lineMarks, parseMtfActuators, plainLine, readMtf, SECTION_NAMES } from "./mtf";
+import { syncArmorMounts } from "./part-mounts";
+import { LOCATION_NAMES, layout, slotsFor } from "./mech";
 import type { LocationCode, MechRecord, MordelSource } from "./mech";
 import { newAsUnit, parseDamage, parseMove, parseSpecials } from "./as-unit";
 import type { AsCard, AsDamage, AsUnit } from "./as-unit";
@@ -30,8 +36,8 @@ export function wrongFileMessage(kind: FileKind, wanted: "mtf" | "as-conversion"
   switch (kind) {
     case "blk":
       return wanted === "mtf"
-        ? "This is a vehicle file (.blk). Classic BattleTech has no vehicle builder yet, so we cannot open it here. Download the unit's Alpha Strike Conversion text from its mordel.net page and import that on the Alpha Strike home instead."
-        : "This is a vehicle file (.blk), which holds no Alpha Strike values. Download the unit's Alpha Strike Conversion text from its mordel.net page and import that here.";
+        ? "This is a unit file (.blk). Import it with \"Import a MegaMekLab or Mordel file\" on the Classic BattleTech home, which opens it in its editor."
+        : "This is a unit file (.blk), which holds no Alpha Strike values. Download the unit's Alpha Strike Conversion text from its mordel.net page and import that here.";
     case "mtf":
       return `This is a 'Mech file (.mtf). Use ${wanted === "mtf" ? here : "the import on the Classic BattleTech home"} for it.`;
     case "as-conversion":
@@ -51,7 +57,8 @@ export const UNNAMED_MEMBER = "a mordel.net member";
 // The 'Mech file
 // ---------------------------------------------------------------------------------------------------------------------------
 
-export type MtfImport = { ok: true; record: MechRecord; notes: string[] } | { ok: false; message: string };
+/** `fixedIds`: on an OmniMech file that marks its pods, the ids of the mounts that are the base's. */
+export type MtfImport = { ok: true; record: MechRecord; notes: string[]; fixedIds?: string[] } | { ok: false; message: string };
 type Json = Record<string, unknown>;
 
 /** Armor lines name the three rear torso facings. */
@@ -65,15 +72,6 @@ const ARMOR_FRONT: LocationCode[] = ["HD", "CT", "LT", "RT", "LA", "RA", "LL", "
 const tidy = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
 const techWord = (s: string): "Clan" | "Inner Sphere" | undefined => (/\bclan\b|\bcl\b/i.test(s) ? "Clan" : /\binner sphere\b|\bis\b/i.test(s) ? "Inner Sphere" : undefined);
 
-/** Spellings of an item's line to try against the equipment table, with the tech base a prefix (IS, CL or Clan) names. */
-function spellings(line: string): { names: string[]; tech?: "inner-sphere" | "clan" } {
-  const prefixed = /^(IS|CL|Clan)\s*(?=[A-Z0-9(])(.+)$/.exec(line);
-  const tech = prefixed ? ((prefixed[1] ?? "").toLowerCase() === "is" ? ("inner-sphere" as const) : ("clan" as const)) : undefined;
-  const rest = prefixed ? (prefixed[2] ?? line) : line;
-  const spaced = rest.replace(/([a-z0-9])([A-Z])/g, "$1 $2").replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2");
-  return { names: [...new Set([line, rest, spaced])], tech };
-}
-
 interface Item {
   name: string;
   location: LocationCode;
@@ -83,6 +81,14 @@ interface Item {
   rear?: true;
   /** The line is marked armored: the item comes with an armored component. */
   armored?: true;
+  /** The line is marked (OMNIPOD): on an OmniMech, the item is a pod, not the base's. */
+  pod?: true;
+  /** The line is marked (T): the item is mounted in the location's turret. */
+  turret?: true;
+  /** The size the line gives an item sold by size (":SIZE:n"). */
+  size?: number;
+  /** A special munition's bin: the standard ammunition the line's launcher gives it (rules/megamek/munitions.ts). */
+  loadedAs?: string;
   /** The file's line and the slots the equipment table gives the item, when the run in this location is shorter than that. */
   short?: { line: string; size: number };
   /** Shared by the two runs of one split weapon. */
@@ -124,67 +130,178 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
     return { type, technology: tech };
   };
 
+  // Patchwork armor ("armor:Patchwork") and a FrankenMech's hybrid structure ("structure:Hybrid") name each location's type on that
+  // location's line: "LA armor:IS Reactive(Inner Sphere):26" (type, then points), "LA structure:IS Endo Steel:65" (type, then the donor's tons).
+  const perLocation = (suffix: "armor" | "structure") => {
+    const out = new Map<LocationCode, { type: string; technology?: string; value: number }>();
+    for (const [k, v] of file.keys) {
+      const m = new RegExp(`^([a-z]{2,3}) ${suffix}$`).exec(k);
+      const typed = /^(.+):\s*(\d+(?:\.\d+)?)\s*$/.exec(v.trim());
+      const code = (m?.[1] ?? "").toUpperCase();
+      if (!m || !typed || !(ARMOR_FRONT as string[]).includes(code)) continue;
+      const part = pick(typed[1]);
+      if (part) out.set(code as LocationCode, { ...part, value: Number(typed[2]) });
+    }
+    return out;
+  };
+  /** The type most locations use, the center torso's on a tie: the chassis' own type when the file gives one a location. */
+  const mainOf = (types: Map<LocationCode, { type: string; technology?: string }>) => {
+    const count = new Map<string, number>();
+    for (const t of types.values()) count.set(tidy(t.type), (count.get(tidy(t.type)) ?? 0) + 1);
+    const ct = types.get("CT");
+    const best = Math.max(...count.values());
+    return ct && count.get(tidy(ct.type)) === best ? ct : [...types.values()].find((t) => count.get(tidy(t.type)) === best);
+  };
+  const patchworkTypes = /^patchwork$/i.test(key("armor") ?? "") ? perLocation("armor") : new Map<LocationCode, { type: string; technology?: string; value: number }>();
+  const hybridTypes = /^hybrid$/i.test(key("structure") ?? "") ? perLocation("structure") : new Map<LocationCode, { type: string; technology?: string; value: number }>();
+  if (patchworkTypes.size === 0 && /^patchwork$/i.test(key("armor") ?? "")) notes.push("The file says its armor is patchwork but names no location's type, so it is read as standard armor.");
+  if (hybridTypes.size === 0 && /^hybrid$/i.test(key("structure") ?? "")) notes.push("The file says its structure is hybrid but names no location's type, so it is read as standard structure.");
+
   // Where the lines are: every location's lines in order, the items among them, and which lines are the structure's and the armor's slots.
-  const structure = pick(key("structure"));
-  const armorHeader = pick(key("armor"));
-  const structureLine = structure && !/^standard$/i.test(structure.type) ? tidy(structure.type) : undefined;
-  const armorLine = armorHeader && !/^standard$/i.test(armorHeader.type) ? tidy(armorHeader.type) : undefined;
+  const structure = hybridTypes.size > 0 ? mainOf(hybridTypes) : /^hybrid$/i.test(key("structure") ?? "") ? { type: "Standard" } : pick(key("structure"));
+  const armorHeader = patchworkTypes.size > 0 ? mainOf(patchworkTypes) : /^patchwork$/i.test(key("armor") ?? "") ? { type: "Standard" } : pick(key("armor"));
+  const partWords = (types: Iterable<{ type: string }>) => new Set([...types].map((t) => tidy(t.type)).filter((w) => w !== "standard"));
+  const structureLines = hybridTypes.size > 0 ? partWords(hybridTypes.values()) : partWords(structure ? [structure] : []);
+  const armorLines = patchworkTypes.size > 0 ? partWords(patchworkTypes.values()) : partWords(armorHeader ? [armorHeader] : []);
   const items: Item[] = [];
-  const partCells: { part: "structure" | "armor"; location: LocationCode; slot: number }[] = [];
+  const partCells: { part: "structure" | "armor"; location: LocationCode; slot: number; word: string; line: string }[] = [];
   const unmatched = new Set<string>();
-  const find = (line: string) => {
-    const { names, tech } = spellings(line);
+  /** A special munition's bin is loaded as the standard ammunition of the launcher its line names. */
+  const loadedAs = (row: ReturnType<Catalog["byId"]>, line: string): { loadedAs?: string } => {
+    const standard = row ? standardAmmoOf(line, row, catalog) : undefined;
+    return standard ? { loadedAs: standard.id } : {};
+  };
+  const find = (line: string): { row: ReturnType<Catalog["byId"]>; tech: "inner-sphere" | "clan"; name?: string } => {
+    // MegaMek joins two names of one ammunition with "|" ("Gauss Ammo|IS Gauss Ammo"): the first that matches is the item.
+    if (line.includes("|")) {
+      const tries = line.split("|").map((part) => findOne(part.trim()));
+      return tries.find((t) => t.row) ?? tries[0] ?? findOne(line);
+    }
+    return findOne(line);
+  };
+  const findOne = (line: string): { row: ReturnType<Catalog["byId"]>; tech: "inner-sphere" | "clan"; name?: string } => {
+    const { tech } = spellings(line);
     const order: ("inner-sphere" | "clan")[] = tech ? [tech] : mixed ? ["inner-sphere", "clan"] : [defaultTech];
-    for (const t of order) for (const name of names) {
-      const row = catalog.match(name, t);
+    const unitYear = Number(key("era"));
+    // MegaMek's names for the item (the hand-kept table, our spellings, its own equipment list), in the unit's tech base first, then in the
+    // other where the line names none.
+    for (const t of tech ? [tech] : [...order, ...(["inner-sphere", "clan"] as const).filter((x) => !order.includes(x))]) {
+      const row = megamekRow(line, t, catalog, Number.isFinite(unitYear) ? unitYear : null);
       if (row) return { row, tech: t };
     }
-    return { row: undefined, tech: order[0] ?? defaultTech, name: names[1] ?? line };
+    // An item we do not know keeps the file's own words, less a tech prefix, so it is written back as it came (not a respelling of it).
+    return { row: undefined, tech: order[0] ?? defaultTech, name: line.replace(/^(IS|CL|Clan)\s*(?=[A-Z0-9(])/, "") };
   };
   for (const [location, lines] of file.slots) {
     let i = 0;
+    /** Lines an item already took past a fixed part's line (below). */
+    const taken = new Set<number>();
     while (i < lines.length) {
       const line = lines[i] ?? "";
       const lower = plainLine(line).toLowerCase();
-      if (lower === "-empty-" || FIXED_LINES.has(lower)) {
+      if (lower === "-empty-" || FIXED_LINES.has(lower) || taken.has(i)) {
         i += 1;
         continue;
       }
-      if (structureLine && tidy(line) === structureLine) {
-        partCells.push({ part: "structure", location, slot: i });
+      // MegaMek writes the structure's and armor's slots with their tech base first ("IS Endo Steel", "Clan Ferro-Fibrous").
+      const partWord = tidy(plainLine(line).replace(/^(IS|Clan|CL)\s+/i, ""));
+      if (structureLines.has(partWord)) {
+        partCells.push({ part: "structure", location, slot: i, word: partWord, line: plainLine(line) });
         i += 1;
         continue;
       }
-      if (armorLine && tidy(line) === armorLine) {
-        partCells.push({ part: "armor", location, slot: i });
+      if (armorLines.has(partWord)) {
+        partCells.push({ part: "armor", location, slot: i, word: partWord, line: plainLine(line) });
+        i += 1;
+        continue;
+      }
+      // A superheavy's slot that holds two items (two tons of one ammunition, two heat sinks) is one line, "A|B": each is its own item there.
+      if (line.includes("|")) {
+        for (const piece of line.split("|")) {
+          const marks = lineMarks(piece.trim());
+          const found = find(marks.name);
+          if (!found.row) unmatched.add(marks.name);
+          items.push({
+            name: found.row?.name ?? found.name ?? marks.name,
+            location,
+            slot: i,
+            slots: 1,
+            tech: found.tech,
+            ...(marks.rear || altRear("megamek", marks.name)?.includes(location) ? { rear: true as const } : {}),
+            ...(marks.turret ? { turret: true as const } : {}),
+            ...(marks.armored ? { armored: true as const } : {}),
+            ...(marks.pod ? { pod: true as const } : {}),
+            ...(marks.size !== undefined ? { size: marks.size } : {}),
+            ...loadedAs(found.row, marks.name),
+          });
+        }
         i += 1;
         continue;
       }
       let run = 1;
       while (lines[i + run] === line) run += 1;
-      // A rear-firing item's line ends in "(R)"; the rest of the line is its name.
-      const armored = /\(armored\)\s*$/i.test(line);
-      const unarmored = plainLine(line);
-      const rear = /\s*\(R\)$/i.test(unarmored);
-      const found = find(rear ? unarmored.replace(/\s*\(R\)$/i, "") : unarmored);
-      const each = found.row && typeof found.row.slots === "number" && found.row.slots > 0 ? found.row.slots : undefined;
-      const size = each ?? run;
-      const name = found.row?.name ?? found.name ?? line;
-      if (!found.row) unmatched.add(line);
-      for (let taken = 0; taken < run; taken += size) {
-        const length = Math.min(size, run - taken);
-        items.push({ name, location, slot: i + taken, slots: length, tech: found.tech, ...(rear ? { rear: true as const } : {}), ...(armored ? { armored: true as const } : {}), ...(length < size ? { short: { line, size } } : {}) });
+      // What the line says beside the name: rear "(R)", turret "(T)", pod "(OMNIPOD)", armored "(ARMORED)", a size ":SIZE:n".
+      const marks = lineMarks(line);
+      const found = find(marks.name);
+      // An item sold by size takes a slot a ton: eight lines of one-ton cargo are eight bays, not one. A line with no size is a one-ton item.
+      const bySize = found.row?.slots === "ceil-amount" && found.row.amount ? (marks.size ?? 1) : undefined;
+      const slotsEach = bySize !== undefined ? Math.max(1, Math.ceil(bySize)) : typeof found.row?.slots === "number" ? found.row.slots : 0;
+      const each = slotsEach > 0 ? slotsFor({ tons }, slotsEach) : undefined;
+      const name = found.row?.name ?? found.name ?? marks.name;
+      if (!found.row) unmatched.add(marks.name);
+      // An item's slots need not touch: one cut short by a fixed part's line (a torso cockpit's head sensors) goes on past it.
+      // An item whose slots vary (a targeting computer) takes every line of its name that follows past a fixed line.
+      let more = run;
+      let end = i + run;
+      while (each === undefined || more % each !== 0) {
+        let j = end;
+        while (j < lines.length && FIXED_LINES.has(plainLine(lines[j] ?? "").toLowerCase())) j += 1;
+        if (j === end || lines[j] !== line) break;
+        while (lines[j] === line && (each === undefined || more % each !== 0)) {
+          taken.add(j);
+          j += 1;
+          more += 1;
+        }
+        end = j;
+      }
+      const total = more;
+      const size = each ?? total;
+      for (let at = 0; at < total; at += size) {
+        const length = Math.min(size, total - at);
+        items.push({
+          name,
+          location,
+          slot: i + at,
+          slots: length,
+          tech: found.tech,
+          ...(marks.rear || altRear("megamek", marks.name)?.includes(location) ? { rear: true as const } : {}),
+          ...(marks.turret ? { turret: true as const } : {}),
+          ...(marks.armored ? { armored: true as const } : {}),
+          ...(marks.pod ? { pod: true as const } : {}),
+          ...((marks.size ?? bySize) !== undefined ? { size: marks.size ?? bySize } : {}),
+          ...loadedAs(found.row, marks.name),
+          ...(length < size ? { short: { line, size } } : {}),
+        });
       }
       i += run;
     }
   }
   // A split weapon (TechManual p.57) is two short runs of one item in two locations whose slots add up to the item's: they become one
   // mount, weighed once. A short run with no partner is kept at the length the file gives, with a note.
+  // MegaMek lays its largest items over three (a Thumper artillery piece: 7, 1 and 7 slots in the side torsos and the center torso); three
+  // runs that add up are one mount too, which the split check names as outside the book's rule.
   let pairs = 0;
   for (const a of items) {
     if (!a.short || a.pair !== undefined) continue;
-    const b = items.find((x) => x !== a && x.pair === undefined && x.short?.size === a.short?.size && x.name === a.name && x.tech === a.tech && x.location !== a.location && x.slots + a.slots === a.short?.size);
-    if (b) a.pair = b.pair = ++pairs;
+    const size = a.short.size;
+    const mates = items.filter((x) => x !== a && x.pair === undefined && x.short?.size === size && x.name === a.name && x.tech === a.tech && x.location !== a.location);
+    const b = mates.find((x) => x.slots + a.slots === size);
+    if (b) {
+      a.pair = b.pair = ++pairs;
+      continue;
+    }
+    const three = mates.flatMap((x) => mates.filter((y) => y !== x && y.location !== x.location && x.slots + y.slots + a.slots === size).map((y) => [x, y] as const))[0];
+    if (three) a.pair = three[0].pair = three[1].pair = ++pairs;
   }
   for (const item of items) {
     if (item.short && item.pair === undefined) notes.push(`${item.short.line} fills ${item.slots} slots in the ${LOCATION_NAMES[item.location]} where the equipment table says it takes ${item.short.size}; it is kept as ${item.slots}.`);
@@ -207,7 +324,8 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
   const armorEntries = new Map<LocationCode, { front?: number; rear?: number }>();
   for (const [k, v] of file.keys) {
     const m = /^([a-z]{2,3}) armor$/.exec(k);
-    const n = Number(v);
+    // A patchwork location's line gives its type before its points ("IS Reactive(Inner Sphere):26").
+    const n = Number(/^(?:.*:)?\s*(\d+)\s*$/.exec(v.trim())?.[1] ?? Number.NaN);
     if (!m || !Number.isFinite(n)) continue;
     const code = (m[1] ?? "").toUpperCase();
     const rear = Object.hasOwn(ARMOR_CODES, code) ? ARMOR_CODES[code] : undefined;
@@ -217,11 +335,14 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
   }
   const center = file.slots.get("CT") ?? [];
   const gyroLines = center.map(plainLine).filter((l) => /gyro/i.test(l));
-  const gyroNamed = key("gyro") ?? gyroLines.map((l) => l.replace(/gyro/i, "").trim()).find((s) => s !== "");
+  const gyroNamed = key("gyro")?.replace(/\s*gyro$/i, "") ?? gyroLines.map((l) => l.replace(/gyro/i, "").trim()).find((s) => s !== "");
   const gyroByCount: Record<number, string> = { 2: "Compact", 4: "Standard", 6: "XL" };
   const gyro = gyroNamed ?? gyroByCount[gyroLines.length];
   const cockpitLine = key("cockpit") ?? [...(file.slots.get("HD") ?? []), ...center].map(plainLine).find((l) => /cockpit/i.test(l));
-  const cockpit = cockpitLine ? cockpitLine.replace(/cockpit/i, "").trim() || "Standard" : undefined;
+  // MegaMek's "Command Console" cockpit is a standard cockpit with a Cockpit Command Console in the head's free slot (TO:AUE p.219), which it
+  // writes as a second "Cockpit" line: the cockpit is read as standard and the console added as an item where that line is.
+  const commandConsole = /^command console$/i.test(cockpitLine ?? "");
+  const cockpit = commandConsole ? "Standard" : cockpitLine ? cockpitLine.replace(/cockpit/i, "").trim() || "Standard" : undefined;
   const sinks = /^(\d+)\s*(.*)$/.exec(key("heat sinks") ?? "");
   const sinkKind = pick(sinks?.[2]);
   const part = (p: { type: string; technology?: string } | undefined) => (p ? { type: p.type, ...(p.technology ? { technology: p.technology } : {}) } : undefined);
@@ -234,7 +355,13 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
   const fluff: Json = {};
   for (const k of ["overview", "capabilities", "deployment", "variants", "notables"]) if (key(k)) fluff[k] = key(k);
   const designer = DESIGNER_KEYS.map(key).find((v) => v !== undefined) ?? UNNAMED_MEMBER;
-  const industrial = /industrial/i.test(cockpit ?? "");
+  // MegaMek makes an IndustrialMech of industrial structure whatever the cockpit: a standard cockpit there (or none named) is one with advanced
+  // fire control (TechManual p.69).
+  const industrialStructure = /^industrial$/i.test(structure?.type ?? "") && tons <= 100;
+  const industrial = industrialStructure || /industrial/i.test(cockpit ?? "");
+  const cockpitRead = industrialStructure && /^standard$/i.test(cockpit ?? "Standard") ? "Industrial AFC" : cockpit;
+  // A Land-Air 'Mech's kind is on its own line; Mordel spells the two kinds in the configuration (IO:AE p.108).
+  const lamKind = key("lam");
   const response: Json = {
     status: "OK",
     unit: {
@@ -246,59 +373,30 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
       year: Number.isFinite(year) ? year : null,
       tech_base: mixed ? "Mixed" : (unitTech ?? null),
       mixed_tech: mixed,
-      configuration: (key("config") ?? "").replace(/\s*omni\s*mech\s*$/i, "").trim(),
+      // MegaMek writes "Biped OmniMek" now, "Biped Omnimech" before, and "Biped FrankenMek" for a FrankenMech (read below).
+      configuration: lamKind && /^lam\b/i.test(key("config") ?? "") ? `Land-Air (${lamKind})` : (key("config") ?? "").replace(/\s*(?:omni|franken)\s*me(?:c?h|k)\s*$/i, "").trim(),
       rules_level: Number.isInteger(rulesNumber) && rulesNumber >= 1 && rulesNumber <= 4 ? LEVEL_NAMES[rulesNumber - 1] : (key("rules level") ?? null),
       era: era ?? null,
-      engine: { type: engine[2]?.replace(/\s*engine$/i, ""), rating: Number(engine[1]), technology: engineTech ?? null },
+      // A Clan engine is written "XL (Clan) Engine": the tag inside the name is its tech base.
+      engine: { type: engine[2]?.replace(/\s*engine$/i, "").replace(/\s*\(clan\)/i, "").trim(), rating: Number(engine[1]), technology: /\(clan\)/i.test(engine[2] ?? "") ? "Clan" : (engineTech ?? null) },
       gyro: gyro ? { type: gyro } : null,
-      cockpit: cockpit ? { type: cockpit } : null,
+      cockpit: cockpitRead ? { type: cockpitRead } : null,
       structure: part(structure) ?? null,
       armor: part(armorHeader) ?? null,
       myomer: key("myomer") ? { type: key("myomer") } : null,
       heat_sinks: sinks ? { type: sinkKind?.type || "Single", technology: sinkKind?.technology ?? null, count: Number(sinks[1]) } : null,
       locations: [...armorEntries].map(([code, a]) => ({ code, armor: a.front ?? 0, rear_armor: a.rear ?? 0 })),
-      equipment: items.map((item) => ({ name: item.name, location: item.location, technology: item.tech === "clan" ? "Clan" : "Inner Sphere", slots: item.slots, id: item.pair ?? null, facing: item.rear ? "Rear" : "Front", armored: item.armored === true })),
+      equipment: items.map((item) => ({ name: item.name, location: item.location, technology: item.tech === "clan" ? "Clan" : "Inner Sphere", slots: item.slots, id: item.pair ?? null, facing: item.rear ? "Rear" : item.turret ? "Turret" : "Front", armored: item.armored === true })),
       fluff,
     },
   };
   const result = fromMordel(response, catalog, editionId, now, newId, industrial ? "im" : "bm", { arms: {}, legsMissing: {}, armored: parseMtfActuators(text)?.armored ?? [] });
   if (!result.ok) return { ok: false, message: result.message };
   const record = result.record;
+  const chassisBase = mixed ? /\(\s*(clan|is|inner sphere)\s+chassis\s*\)/i.exec(techText)?.[1]?.toLowerCase() : undefined;
+  if (chassisBase) record.chassis.base = chassisBase === "clan" ? "clan" : "inner-sphere";
   let kept = [...result.notes];
-
-  // The file's own slot for each item, structure slot and armor slot; its own arm actuators.
-  const fromFile = new Map<string, { location: LocationCode; slot: number }>();
-  /** A split weapon's two runs, by the id of the one mount the API import made of them (its first entry's). */
-  const splitFromFile = new Map<string, Item[]>();
-  items.forEach((item, at) => {
-    if (item.pair !== undefined) {
-      const first = items.findIndex((x) => x.pair === item.pair);
-      splitFromFile.set(`mount-${first + 1}`, [...(splitFromFile.get(`mount-${first + 1}`) ?? []), item]);
-    } else if (item.slot >= 0) fromFile.set(`mount-${at + 1}`, { location: item.location, slot: item.slot });
-  });
-  const fileFits = (["structure", "armor"] as const).every((p) => partCells.filter((c) => c.part === p).length === record.mounts.filter((m) => m.part === p).length);
-  if (fileFits) {
-    for (const p of ["structure", "armor"] as const) {
-      partCells.filter((c) => c.part === p).forEach((c, at) => fromFile.set(`${p}-${at + 1}`, { location: c.location, slot: c.slot }));
-    }
-    for (const m of record.mounts) {
-      const spot = fromFile.get(m.id);
-      if (spot) {
-        m.location = spot.location;
-        m.slot = spot.slot;
-      }
-      const runs = splitFromFile.get(m.id);
-      const own = runs?.find((r) => r.location === m.location);
-      const other = runs?.find((r) => r !== own);
-      if (m.split && own && other && other.location === m.split.location) {
-        m.slot = own.slot;
-        m.split = { ...m.split, slot: other.slot };
-      }
-    }
-    kept = kept.filter((n) => !/^Mordel does not say where the .* slots are\./.test(n));
-  } else if (partCells.length > 0) {
-    notes.push("The structure and armor slots in the file do not add up to what the chassis needs, so we placed them in the first free slots.");
-  }
+  // The file's own arm actuators, before the layout below is read: a missing hand frees its cell.
   if ((record.configuration === "biped" || record.configuration === "tripod") && hasActuators("LA") && hasActuators("RA")) {
     const arms: NonNullable<MechRecord["arms"]> = {};
     for (const arm of ["LA", "RA"] as const) {
@@ -309,20 +407,205 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
     else delete record.arms;
     kept = kept.filter((n) => !/^Mordel does not say which actuators/.test(n));
   }
-  if (/omni/i.test(key("config") ?? "")) notes.push("This file is an OmniMech. It comes in as a plain 'Mech with all its equipment; use Make Omni in the editor to split it into a base and pods.");
+
+  // Where a file puts a location's fixed parts in other slots than our layout does, its items keep their order and move into our free cells. MegaMek
+  // keeps a torso-mounted cockpit's head sensors in slots 1 and 2, where the book leaves them in their default slots, 2 and 5 (TO:AUE p.112).
+  const head = (file.slots.get("HD") ?? []).map((l) => plainLine(l).toLowerCase());
+  const consoleLine = commandConsole ? head.findIndex((l, at) => l === "cockpit" && head.indexOf("cockpit") !== at) : -1;
+  const ours = layout({ ...record, mounts: [] }, catalog.factsOf);
+  const slotMap = new Map<LocationCode, Map<number, number>>();
+  for (const [loc, lines] of file.slots) {
+    const cells = ours.slots[loc];
+    if (!cells) continue;
+    const fixedHere = new Set([...FIXED_LINES, ...cells.filter((c) => c.kind === "fixed").map((c) => c.label.toLowerCase())]);
+    const fileFree = lines.flatMap((l, at) => (!fixedHere.has(plainLine(l).toLowerCase()) || (loc === "HD" && at === consoleLine) ? [at] : []));
+    const ourFree = cells.flatMap((c, at) => (c.kind === "fixed" ? [] : [at]));
+    if (fileFree.length === ourFree.length && fileFree.every((at, k) => at === ourFree[k])) continue;
+    slotMap.set(loc, new Map(fileFree.flatMap((at, k) => (ourFree[k] === undefined ? [] : [[at, ourFree[k]] as [number, number]]))));
+  }
+  const ourSlot = (loc: LocationCode, slot: number) => slotMap.get(loc)?.get(slot) ?? slot;
+  for (const item of items) if (item.slot >= 0) item.slot = ourSlot(item.location, item.slot);
+  for (const cell of partCells) cell.slot = ourSlot(cell.location, cell.slot);
+
+  // The file's own slot for each item, structure slot and armor slot.
+  const fromFile = new Map<string, { location: LocationCode; slot: number }>();
+  /** A split weapon's two runs, by the id of the one mount the API import made of them (its first entry's). */
+  const splitFromFile = new Map<string, Item[]>();
+  items.forEach((item, at) => {
+    if (item.pair !== undefined) {
+      const first = items.findIndex((x) => x.pair === item.pair);
+      splitFromFile.set(`mount-${first + 1}`, [...(splitFromFile.get(`mount-${first + 1}`) ?? []), item]);
+    } else if (item.slot >= 0) fromFile.set(`mount-${at + 1}`, { location: item.location, slot: item.slot });
+  });
+  // An item sold by size takes the size the line gives (":SIZE:n", tons for cargo and communications equipment, as our rows count it).
+  items.forEach((item, at) => {
+    const mount = item.size === undefined || item.pair !== undefined ? undefined : record.mounts.find((m) => m.id === `mount-${at + 1}`);
+    const row = mount?.equipmentId ? catalog.byId(mount.equipmentId) : undefined;
+    if (mount && row?.amount) mount.amount = item.size;
+  });
+  items.forEach((item, at) => {
+    const mount = item.loadedAs === undefined || item.pair !== undefined ? undefined : record.mounts.find((m) => m.id === `mount-${at + 1}`);
+    if (mount) mount.loadedAs = item.loadedAs;
+  });
+  // The Command Console the cockpit line named, in the head slot of the second "Cockpit" line.
+  if (commandConsole) {
+    const row = megamekRow("Command Console", record.techBase === "clan" ? "clan" : "inner-sphere", catalog);
+    if (row) record.mounts.push({ id: "command-console-1", equipmentId: row.id, name: row.name, techBase: row.techBase === "clan" ? "clan" : "inner-sphere", location: "HD", slot: consoleLine >= 0 ? ourSlot("HD", consoleLine) : null });
+  }
+  // What a header line names and no slot line does: the ejection system and the heat sink override kit take no slot (TO:AUE p.219; IO p.87).
+  for (const [line, location] of [[key("ejection"), "HD"], [key("heat sink kit"), null]] as const) {
+    const row = line ? megamekRow(line, record.techBase === "clan" ? "clan" : "inner-sphere", catalog) : undefined;
+    if (!row || record.mounts.some((m) => m.equipmentId === row.id)) continue;
+    record.mounts.push({ id: `header-${row.id}`, equipmentId: row.id, name: row.name, techBase: row.techBase === "clan" ? "clan" : "inner-sphere", location, slot: null });
+  }
+  // Patchwork armor: each location wears the type its line names; the slots of each type sit in their own location (TO:AUE p.189).
+  const placedParts = new Set<"structure" | "armor">();
+  if (patchworkTypes.size > 0) {
+    const main = record.chassis.armorType;
+    const patch: Partial<Record<LocationCode, string>> = {};
+    for (const [loc, t] of patchworkTypes) {
+      const id = mordelPartId("armor", t.type, t.technology === "Clan");
+      if (id === undefined) notes.push(`The ${LOCATION_NAMES[loc]}'s armor "${t.type}" is not one this tool knows; it is read as the chassis' armor.`);
+      else if (id !== main) patch[loc] = id;
+    }
+    if (Object.keys(patch).length > 0) record.patchwork = patch;
+    record.mounts = record.mounts.filter((m) => m.part !== "armor");
+    syncArmorMounts(record);
+    const cells = partCells.filter((c) => c.part === "armor");
+    for (const m of record.mounts) {
+      if (m.part !== "armor") continue;
+      const at = cells.findIndex((c) => c.location === (m.armorFor ?? m.location));
+      const cell = at >= 0 ? cells.splice(at, 1)[0] : undefined;
+      if (cell) {
+        m.location = cell.location;
+        m.slot = cell.slot;
+      }
+    }
+    placedParts.add("armor");
+  }
+  // A FrankenMech's hybrid structure: each location keeps its donor's structure type and tonnage, and the file's structure slots are its own
+  // (Campaign Operations p.213). The chassis' type is the one most locations have, the center torso's on a tie.
+  if (hybridTypes.size > 0) {
+    const main = record.chassis.structure;
+    const structures: Partial<Record<LocationCode, string>> = {};
+    const donors: Partial<Record<LocationCode, number>> = {};
+    for (const [loc, t] of hybridTypes) {
+      const id = mordelPartId("structure", t.type, t.technology === "Clan");
+      if (id === undefined) notes.push(`The ${LOCATION_NAMES[loc]}'s structure "${t.type}" is not one this tool knows; it is read as the chassis' structure.`);
+      else if (id !== main) structures[loc] = id;
+      if (loc !== "CT" && t.value > 0 && t.value !== record.tons) donors[loc] = t.value;
+    }
+    record.frankenmech = { ...(Object.keys(donors).length > 0 ? { donors } : {}), ...(Object.keys(structures).length > 0 ? { structures } : {}) };
+    record.mounts = record.mounts.filter((m) => m.part !== "structure");
+    partCells
+      .filter((c) => c.part === "structure")
+      .forEach((c, at) => {
+        const clanLine = /^(clan|cl)\b/i.test(c.line);
+        const id = mordelPartId("structure", c.line.replace(/^(IS|Clan|CL)\s+/i, ""), clanLine);
+        const row = id !== undefined && Object.hasOwn(STRUCTURE_TYPES.types, id) ? STRUCTURE_TYPES.types[id] : undefined;
+        record.mounts.push({ id: `structure-${at + 1}`, equipmentId: null, part: "structure", name: row?.name ?? c.line, techBase: clanLine ? "clan" : "inner-sphere", location: c.location, slot: c.slot });
+      });
+    placedParts.add("structure");
+  } else if (/franken\s*me(?:c?h|k)/i.test(key("config") ?? "")) {
+    // A FrankenMech with one structure type: each location's line gives only its donor's tons ("LA structure:70").
+    const donors: Partial<Record<LocationCode, number>> = {};
+    for (const [k, v] of file.keys) {
+      const m = /^([a-z]{2,3}) structure$/.exec(k);
+      const code = (m?.[1] ?? "").toUpperCase() as LocationCode;
+      const value = Number(v.trim());
+      if (m && code !== "CT" && (ARMOR_FRONT as string[]).includes(code) && Number.isFinite(value) && value > 0 && value !== record.tons) donors[code] = value;
+    }
+    record.frankenmech = Object.keys(donors).length > 0 ? { donors } : {};
+  }
+  // The items always take the file's slots; the structure's and the armor's each do where the file has as many as the chassis needs (a
+  // superheavy's endo-composite takes 4 slots by the book, where MegaMek writes 7), else they go to the first free slots, with a note.
+  const partFits = (p: "structure" | "armor") => placedParts.has(p) || partCells.filter((c) => c.part === p).length === record.mounts.filter((m) => m.part === p).length;
+  const fileFits = partFits("structure") && partFits("armor");
+  {
+    for (const p of ["structure", "armor"] as const) {
+      if (placedParts.has(p) || !partFits(p)) continue;
+      partCells.filter((c) => c.part === p).forEach((c, at) => fromFile.set(`${p}-${at + 1}`, { location: c.location, slot: c.slot }));
+    }
+    for (const m of record.mounts) {
+      const spot = fromFile.get(m.id);
+      if (spot) {
+        m.location = spot.location;
+        m.slot = spot.slot;
+      }
+      const runs = splitFromFile.get(m.id);
+      const own = runs?.find((r) => r.location === m.location);
+      const other = runs?.find((r) => r !== own && r.location === m.split?.location);
+      if (m.split && own && other) {
+        m.slot = own.slot;
+        m.split = { ...m.split, slot: other.slot };
+        if (m.spread) m.spread = m.spread.map((p) => ({ ...p, slot: runs?.find((r) => r !== own && r !== other && r.location === p.location)?.slot ?? p.slot }));
+      }
+    }
+    if (fileFits) kept = kept.filter((n) => !/^Mordel does not say where the .* slots are\./.test(n));
+  }
+  // A part whose count is not the file's was placed before the items took the file's slots: each of its slots that an item now holds
+  // moves to the first free one of the file's slots for that part, else the first free slot in its location, else any free slot.
+  for (const p of ["structure", "armor"] as const) {
+    if (placedParts.has(p) || partFits(p)) continue;
+    const own = record.mounts.filter((m) => m.part === p);
+    const others = layout({ ...record, mounts: record.mounts.filter((m) => m.part !== p) }, catalog.factsOf);
+    const taken = new Set<string>();
+    for (const [loc, cells] of Object.entries(others.slots) as [LocationCode, { kind: string }[]][]) cells.forEach((c, at) => c.kind !== "empty" && taken.add(`${loc}:${String(at)}`));
+    const freeAt = (loc: LocationCode | null, slot: number | null) => loc !== null && slot !== null && others.slots[loc]?.[slot] !== undefined && !taken.has(`${loc}:${String(slot)}`);
+    const anyFree = (loc?: LocationCode) =>
+      (Object.entries(others.slots) as [LocationCode, unknown[]][]).filter(([l]) => loc === undefined || l === loc).flatMap(([l, cells]) => cells.flatMap((_, at) => (freeAt(l, at) ? [{ location: l, slot: at }] : [])))[0];
+    for (const m of own) {
+      if (freeAt(m.location, m.slot)) {
+        taken.add(`${String(m.location)}:${String(m.slot)}`);
+        continue;
+      }
+      const spot = partCells.find((c) => c.part === p && freeAt(c.location, c.slot)) ?? anyFree(m.location ?? undefined) ?? anyFree();
+      if (!spot) continue;
+      m.location = spot.location;
+      m.slot = spot.slot;
+      taken.add(`${spot.location}:${String(spot.slot)}`);
+    }
+  }
+  if (!fileFits && partCells.length > 0) {
+    notes.push("The structure and armor slots in the file do not add up to what the chassis needs, so we placed them in the first free slots.");
+  }
+  // An OmniMech file marks its pods (OMNIPOD); everything else, the structure and armor slots included, is the base's.
+  const omni = /omni/i.test(key("config") ?? "");
+  const pods = new Set(items.flatMap((item, at) => (item.pod ? [`mount-${(item.pair === undefined ? at : items.findIndex((x) => x.pair === item.pair)) + 1}`] : [])));
+  // A file that marks no pod at all gives its whole equipment to the base, as MegaMek reads it: an OmniMech with empty pod space.
+  const fixedIds = omni ? record.mounts.filter((m) => !pods.has(m.id)).map((m) => m.id) : undefined;
+  if (omni && pods.size === 0) notes.push("This OmniMech's file marks none of its items as pods, so all of them are the base's, as MegaMek reads it. Use the editor to move items into pods.");
   if (unmatched.size > 0 && !kept.some((n) => /not in our equipment table/.test(n))) kept.push(`${[...unmatched].join(", ")} ${unmatched.size === 1 ? "is" : "are"} not in our equipment table.`);
+
+  // Design quirks: read from the lines themselves, since `readMtf` keeps one value a key. A weapon's go to the mount whose slots cover
+  // the one the line names, when the file has that weapon there.
+  const quirkLines = readQuirkLines(text);
+  if (quirkLines.unit.length > 0) record.quirks = quirkLines.unit;
+  if (quirkLines.weapon.length > 0) {
+    const placedNow = layout(record, catalog.factsOf);
+    for (const q of quirkLines.weapon) {
+      const loc = q.location.toUpperCase() as LocationCode;
+      const line = plainLine(file.slots.get(loc)?.[q.slot] ?? "").toLowerCase();
+      const cell = placedNow.slots[loc]?.[ourSlot(loc, q.slot)];
+      const mount = cell?.kind === "mount" ? record.mounts.find((m) => m.id === cell.mountId) : undefined;
+      const named = megamekRow(q.weapon, mount?.techBase ?? "inner-sphere", catalog);
+      if (mount && (line === q.weapon.toLowerCase() || (named !== undefined && named.id === mount.equipmentId))) mount.quirks = [...(mount.quirks ?? []), q.id];
+      else notes.push(noSuchWeaponNote(q));
+    }
+  }
 
   const designerNamed = designer !== UNNAMED_MEMBER;
   if (record.source?.kind === "mordel") {
     const source: MordelSource = { ...record.source, unitType: industrial ? "im" : "bm", id: 0, designer, original: { file: "mtf", text } };
     record.source = source;
-    const { name, notes: fluffNotes, tons: t, year: y, techBase, configuration, chassis, armor, arms, mounts } = structuredClone(record);
-    source.baseline = { name, notes: fluffNotes, tons: t, year: y, techBase, configuration, chassis, armor, arms, mounts };
+    const { name, notes: fluffNotes, tons: t, year: y, techBase, configuration, chassis, armor, arms, mounts, quirks } = structuredClone(record);
+    source.baseline = { name, notes: fluffNotes, tons: t, year: y, techBase, configuration, chassis, armor, arms, mounts, ...(quirks ? { quirks } : {}) };
   }
   return {
     ok: true,
     record,
     notes: [...new Set([`We read this from a file downloaded from mordel.net${designerNamed ? "" : ", which does not name its designer"}. It is not saved until you save it.`, ...kept, ...notes])],
+    ...(fixedIds === undefined ? {} : { fixedIds }),
   };
 }
 

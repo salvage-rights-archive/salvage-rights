@@ -3,10 +3,13 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { loadCatalog } from "./catalog";
 import type { Catalog } from "./catalog";
-import { fitToEdition, importLacks, lackNotes } from "./copy-edition";
+import { fitToEdition, importLacks, lackNotes, omniImportLacks } from "./copy-edition";
 import { mordelBiped, mordelWith } from "./fixtures";
 import type { MechRecord } from "./mech";
 import { fromMordel } from "./mordel";
+import { splitRecord } from "./omni";
+import { protoImportLacks } from "./protomech/copy";
+import { newProtoRecord } from "./protomech/record";
 
 const MR98 = "master-rules-1998";
 const MR = "master-rules-revised";
@@ -46,5 +49,25 @@ describe("what an import's edition lacks of the unit", () => {
 
   it("under Total Warfare says nothing, since its lists hold everything the design carries", () => {
     expect(notes(TW)).toEqual([]);
+  });
+});
+
+describe("what an import's edition lacks of an OmniMech chassis and of a ProtoMech", () => {
+  /** The Rotary AC/5 biped as an OmniMech whose every item is podded, under an edition. */
+  const chassisUnder = (editionId: string) => splitRecord(under(editionId), [], () => "config-1");
+
+  it("names the Rotary AC/5 a configuration carries once, under Master Rules (1998)", () => {
+    const said = lackNotes(MR98, omniImportLacks(chassisUnder(MR98), catalog));
+    expect(said.filter((note) => note === "Not in Master Rules (1998): Rotary AC/5.")).toHaveLength(1);
+  });
+
+  it("says nothing of a chassis under Total Warfare", () => {
+    expect(omniImportLacks(chassisUnder(TW), catalog)).toEqual([]);
+  });
+
+  it("names a ProtoMech weight Master Rules, Revised does not build, and nothing under Total Warfare", () => {
+    const proto = (editionId: string) => newProtoRecord({ id: "p", chassis: "Roc", model: "A", editionId, tons: 12, walk: 4, year: editionId === MR ? null : 3070, rulesLevel: "standard" });
+    expect(lackNotes(MR, protoImportLacks(proto(MR), catalog)).some((note) => note.startsWith("Not in Master Rules, Revised: 12 tons"))).toBe(true);
+    expect(protoImportLacks(proto(TW), catalog)).toEqual([]);
   });
 });

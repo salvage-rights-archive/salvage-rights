@@ -4,6 +4,8 @@ import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react"
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router";
 import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
+import { conversionAlert } from "../../rules/megamek/export-notes";
+import { toProtoBlk } from "../../rules/protomech/blk";
 import { tally } from "../../rules/protomech/build";
 import { checkProto } from "../../rules/protomech/checks";
 import type { ProtoFinding } from "../../rules/protomech/checks";
@@ -17,7 +19,7 @@ import CopyEdition from "../editor/CopyEdition";
 import { COPY_FAILED, cameFromCopy, importNotes, notesTitleOf } from "../editor/copyNotes";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { DraftOffer, useRecordHistory } from "../editor/useRecordHistory";
-import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
+import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED, downloadText } from "../storage";
 import UnitBoundary from "../UnitBoundary";
 import { fieldId } from "../aero/fields";
 import { ArmorPanel, ChassisPanel, FindingsPanel, IdentityPanel, OfficialBadge, OfficialPanel, RatingPanel, WeaponsPanel } from "./ProtoPanels";
@@ -96,6 +98,7 @@ function Editor({ initial, catalog, storage }: { initial: ProtoRecord; catalog: 
   const { record, dirty, canUndo, canRedo, edit, undo, redo, save, endGroup, justSaved, status, setStatus, problem, blocker, draft } = useRecordHistory(initial, (r) => storage.save(r));
   const [weightOpen, setWeightOpen] = useState(false);
   const [copying, setCopying] = useState(false);
+  const [alert, setAlert] = useState("");
   const navigate = useNavigate();
   // What the page that opened this editor said: what an import from Mordel could not match, or what a copy to another edition lacks. Shown under the unit, as the 'Mech editor shows an import's.
   const state: unknown = useLocation().state;
@@ -155,6 +158,19 @@ function Editor({ initial, catalog, storage }: { initial: ProtoRecord; catalog: 
           <button type="button" className="bt-button bt-button--secondary" disabled={!canUndo} onClick={undo}>Undo</button>
           <button type="button" className="bt-button bt-button--secondary" disabled={!canRedo} onClick={redo}>Redo</button>
           <button type="button" className="bt-button bt-button--secondary" onClick={() => { downloadProto(record); setStatus("Export started."); }}>Export</button>
+          {/* The unit on screen as a MegaMekLab file. */}
+          <button
+            type="button"
+            className="bt-button bt-button--secondary"
+            onClick={() => {
+              const file = toProtoBlk(record, catalog);
+              downloadText(file.fileName, file.text);
+              setStatus("Download for MegaMekLab started.");
+              setAlert(conversionAlert(file.warnings));
+            }}
+          >
+            Download for MegaMekLab (.blk)
+          </button>
           {/* Copies what is saved, so it waits for Save: the copy opens in its own editor. Offered only where another edition builds ProtoMechs. */}
           {copyTargets(record.editionId, "protomech").length > 0 && (
             <button type="button" className="bt-button bt-button--secondary" disabled={dirty} aria-describedby={dirty ? copyHintId : undefined} onClick={() => { setCopying(true); }}>
@@ -175,7 +191,7 @@ function Editor({ initial, catalog, storage }: { initial: ProtoRecord; catalog: 
       <div className="bt-editor__status">
         <DraftOffer draft={draft} />
         <div role="status">{justSaved && !dirty ? "Saved." : status}</div>
-        <div role="alert" className="bt-problem">{problem}</div>
+        <div role="alert" className="bt-problem">{problem || alert}</div>
       </div>
 
       <div className="bt-editor__info">

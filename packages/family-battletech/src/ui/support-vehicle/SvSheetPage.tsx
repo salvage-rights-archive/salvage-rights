@@ -6,7 +6,9 @@ import type { Catalog } from "../../rules/catalog";
 import type { SupportVehicleRecord } from "../../rules/support-vehicle/sv";
 import { checkSv } from "../../rules/support-vehicle/checks";
 import SvBoundary from "./SvBoundary";
-import SvSheet, { sheetTitle } from "./SvSheet";
+import SvSheet, { sheetTitle, svSheetQuirks } from "./SvSheet";
+import { printHint, QuirksInPlayBox } from "../sheet/QuirkPage";
+import { useQuirksInPlay } from "../sheet/quirks";
 import { SV_HOME, svEditorHref } from "./routes";
 import { openSvStorage } from "./storage";
 import { STORAGE_READ_FAILED } from "../storage";
@@ -75,6 +77,8 @@ function SheetLoader({ id }: { id: string }) {
 
 function Sheet({ record, catalog }: { record: SupportVehicleRecord; catalog: Catalog }) {
   const errors = useMemo(() => checkSv(record, catalog).filter((f) => f.level === "error").length, [record, catalog]);
+  const [inPlay, setInPlay] = useQuirksInPlay();
+  const quirked = svSheetQuirks(record) !== undefined;
   return (
     <div className="sr-page bt-sheetpage">
       <div className="bt-sheetpage__bar">
@@ -96,10 +100,11 @@ function Sheet({ record, catalog }: { record: SupportVehicleRecord; catalog: Cat
             Print
           </button>
         </div>
-        <p className="bt-hint">Prints on one page, Letter or A4. In the print dialog, turn off headers and footers.</p>
+        <p className="bt-hint">{printHint(quirked && inPlay)}</p>
+        {quirked && <QuirksInPlayBox on={inPlay} onChange={setInPlay} />}
         {errors > 0 && <p role="status">{`This Support Vehicle has ${String(errors)} rules ${errors === 1 ? "error" : "errors"}. The sheet shows it as saved.`}</p>}
       </div>
-      <SvSheet record={record} catalog={catalog} />
+      <SvSheet record={record} catalog={catalog} quirksInPlay={quirked && inPlay} />
     </div>
   );
 }

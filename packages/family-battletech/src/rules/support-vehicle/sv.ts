@@ -3,13 +3,15 @@
 // modification, armor rating or location it does not know is kept as it is, and keys this version does not know are kept too, so a record written by a later
 // version survives a round trip through this one.
 import type { RulesLevel } from "../../data/chassis";
+import type { CustomQuirk, UnitQuirk } from "../../data/quirks";
 import { DEFAULT_EDITION } from "../../data/editions";
 import {
-  AIR_FUEL_KG, AIR_FUEL_PROP_FACTOR, ALTERNATE_FUEL_PERCENT, ENGINE_MINIMUMS, SV_AIRSHIP_SI, SV_ARMOR_BASE, SV_ARMOR_KG, SV_ARMOR_MAX, SV_BAR10_SLOTS, SV_CREW, SV_FIRE_CONTROL,
+  AIR_FUEL_KG, AIR_FUEL_PROP_FACTOR, ALTERNATE_FUEL_PERCENT, ENGINE_MINIMUMS, RAIL, RAIL_ARMOR_KG, SV_AIRSHIP_SI, SV_ARMOR_BASE, SV_ARMOR_KG, SV_ARMOR_MAX, SV_BAR10_SLOTS, SV_CREW, SV_FIRE_CONTROL,
   SV_SLOTS, SV_SPEED, SV_STRUCTURE, SV_WEIGHTS, SV_WEIGHT_RULES, TECH_MULTIPLIER, svEngineOf, svModOf, svMotiveOf,
 } from "../../data/support-vehicle";
 import type { SvMotive, SvMotiveId, SvSize, SvWeightRow, TechRating } from "../../data/support-vehicle";
-import { groupOf } from "../catalog";
+import { needsEnergy } from "../catalog";
+import { isCustomQuirk, isUnitQuirks, isWeaponQuirks } from "../quirk-shape";
 import type { Catalog, EquipmentRow } from "../catalog";
 import type { MechRecord, Mount, OfficialMark, TechBase } from "../mech";
 import { own, roundHalfUp, tidy } from "../walk";
@@ -34,6 +36,19 @@ export interface SvMount {
   munition?: string;
   /** A weapon on a pintle mount of a Small unit (it is in a side location, and takes the pintle's weight). */
   pintle?: boolean;
+  /** What a MegaMek file says of a mount and no editor here sets (./blk.ts): a sponson weapon, a pod of an OmniVehicle, a bay's doors, the standard
+   * ammunition a special munition is loaded as, and the line of a transporter we have no item for. */
+  sponson?: boolean;
+  pod?: boolean;
+  doors?: number;
+  loadedAs?: string;
+  /** Design quirks of this weapon, by code (data/quirks.ts). Absent: none. */
+  quirks?: string[];
+  transporter?: string;
+  /** A file's own word for the item where we have one row for two ("crewquarters"), and a liquid or insulated hold that the file lists as equipment
+   * and not as a bay. */
+  fileKeyword?: string;
+  equipmentLine?: boolean;
 }
 
 export interface SupportVehicleRecord {
@@ -53,12 +68,15 @@ export interface SupportVehicleRecord {
   structure: { rating: TechRating | (string & {}); mods: string[] };
   /** Cruising MP, or Safe Thrust for an airship (in quarters) and a fixed-wing unit. */
   cruise: number;
-  engine: { type: string; rating: TechRating | (string & {}); /** An ICE on alcohol or natural gas. */ alternateFuel?: boolean };
+  engine: { type: string; rating: TechRating | (string & {}); /** An ICE on alcohol or natural gas. */ alternateFuel?: boolean; fuelWord?: string };
   /** Tons of fuel: a range for most, Fuel Points for an air unit; derived from this. */
   fuelTons: number;
   turret: boolean;
-  /** The armor: its BAR and Tech Rating, and the points in each location. The weight follows from the points. */
-  armor: { bar: number; rating: TechRating | (string & {}); points: Record<string, number> };
+  /** The armor: its BAR and Tech Rating, and the points in each location. The weight follows from the points. `fileType` is MegaMek's armor code from
+   * a file whose armor has no BAR (0 is standard military armor), kept to be written back. */
+  armor: { bar: number; rating: TechRating | (string & {}); points: Record<string, number>; fileType?: number };
+  /** A mixed-technology unit built on a Clan chassis, as a file says it. Absent: an Inner Sphere chassis. */
+  mixedChassis?: "clan";
   fireControl: "none" | "basic" | "advanced";
   /** Crew beyond the minimum the rules ask for. */
   extraCrew: number;
@@ -67,6 +85,14 @@ export interface SupportVehicleRecord {
   official?: OfficialMark;
   notes: Record<string, string>;
   picture?: { dataUrl: string };
+  /** Design quirks of the whole unit (data/quirks.ts). Absent: none. */
+  quirks?: UnitQuirk[];
+  /** The definitions of the custom quirks this unit uses. Absent: none. */
+  customQuirks?: CustomQuirk[];
+  /** The fixed weights of an OmniVehicle's base, kept from a MegaMek file; no editor here sets them yet. */
+  omniBase?: { fireControlTons?: number; pintleTons?: number };
+  /** The Fuel Points a fixed-wing unit's file gave, written back while the fuel weight is still theirs. */
+  listedFuelPoints?: number;
 }
 
 // ---- Weight, size, rounding --------------------------------------------------------------------------------------------------------
@@ -94,11 +120,17 @@ export function maxTonsOf(record: Pick<SupportVehicleRecord, "motive" | "structu
   return record.motive === "naval" && record.structure.mods.includes("hydrofoil") ? 100 : row.maxTons;
 }
 
+/** A chassis modification's least Structural Tech Rating on this motive type: its own, or the one the motive type's table prints (rail: TO:AUE p. 59). */
+export function modMinRating(id: string, motive: string): TechRating | undefined {
+  const mod = svModOf(id);
+  return mod === undefined ? undefined : (mod.minRatingOn?.[motive as SvMotiveId] ?? mod.minRating);
+}
+
 /** The least Structural Tech Rating: the weight row's, raised by the chassis modifications chosen (p. 122). */
 export function minRatingOf(record: Pick<SupportVehicleRecord, "motive" | "tons" | "structure">): TechRating | undefined {
   const row = weightRowOf(record);
   if (row === undefined) return undefined;
-  const letters = [row.minRating, ...record.structure.mods.flatMap((m) => svModOf(m)?.minRating ?? [])];
+  const letters = [row.minRating, ...record.structure.mods.flatMap((m) => modMinRating(m, record.motive) ?? [])];
   return letters.reduce((a, b) => (a > b ? a : b));
 }
 
@@ -152,7 +184,7 @@ export interface NewSvFields {
   editionId?: string;
 }
 
-const MOTIVE_START_TONS: Record<SvMotiveId, number> = { airship: 20, "fixed-wing": 10, hover: 10, naval: 20, tracked: 20, vtol: 10, wheeled: 10, wige: 10 };
+const MOTIVE_START_TONS: Record<SvMotiveId, number> = { airship: 20, "fixed-wing": 10, hover: 10, naval: 20, rail: 50, tracked: 20, vtol: 10, wheeled: 10, wige: 10 };
 export const startTons = (motive: string): number => own(MOTIVE_START_TONS, motive) ?? 10;
 
 /** A bare unit: the least structural rating the weight allows, an internal combustion engine of that rating, no armor and nothing aboard. The rules check says what it lacks. */
@@ -202,17 +234,18 @@ function part<T>(v: unknown, known: readonly (keyof T & string)[], fill: (o: Rec
   return { ...unknownKeys(o, known), ...fill(o) };
 }
 
-const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "amount", "qty", "munition", "pintle"] as const;
+const MOUNT_KEYS = ["id", "equipmentId", "name", "location", "amount", "qty", "munition", "pintle", "quirks"] as const;
 function mountOf(v: Record<string, unknown>, index: number): SvMount {
   const mount: SvMount = { ...unknownKeys(v, MOUNT_KEYS), id: str(v.id, `mount-${String(index + 1)}`), equipmentId: isString(v.equipmentId) ? v.equipmentId : null, name: str(v.name, ""), location: str(v.location, "body") };
   if (isNumber(v.amount)) mount.amount = v.amount;
   if (isNumber(v.qty)) mount.qty = v.qty;
   if (isString(v.munition)) mount.munition = v.munition;
   if (v.pintle === true) mount.pintle = true;
+  if (isWeaponQuirks(v.quirks) && v.quirks !== undefined) mount.quirks = [...(v.quirks as string[])];
   return mount;
 }
 
-const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "structure", "cruise", "engine", "fuelTons", "turret", "armor", "fireControl", "extraCrew", "heatSinks", "mounts", "official", "notes", "picture"] as const;
+const RECORD_KEYS = ["schema", "id", "editionId", "name", "motive", "techBase", "year", "era", "rulesLevel", "tons", "structure", "cruise", "engine", "fuelTons", "turret", "armor", "fireControl", "extraCrew", "heatSinks", "mounts", "official", "notes", "picture", "quirks", "customQuirks", "omniBase", "listedFuelPoints", "mixedChassis"] as const;
 
 function officialOf(v: unknown): OfficialMark | undefined {
   if (!isObject(v) || (v.status !== "official" && v.status !== "not-official")) return undefined;
@@ -262,13 +295,21 @@ export function withDefaults(value: unknown, fallbackId = ""): SupportVehicleRec
   const official = officialOf(v.official);
   if (official) record.official = official;
   if (isObject(v.picture) && isString(v.picture.dataUrl)) record.picture = { dataUrl: v.picture.dataUrl };
+  if (v.quirks !== undefined && isUnitQuirks(v.quirks)) record.quirks = structuredClone(v.quirks as UnitQuirk[]);
+  const custom = Array.isArray(v.customQuirks) ? v.customQuirks.filter(isCustomQuirk) : [];
+  if (custom.length > 0) record.customQuirks = structuredClone(custom as CustomQuirk[]);
+  if (isObject(v.omniBase)) record.omniBase = Object.fromEntries(Object.entries(v.omniBase).filter(([, n]) => isNumber(n)));
+  if (isNumber(v.listedFuelPoints)) record.listedFuelPoints = v.listedFuelPoints;
+  if (v.mixedChassis === "clan") record.mixedChassis = "clan";
   return record;
 }
 
 // ---- Chassis (Step 1) --------------------------------------------------------------------------------------------------------------
 
 /** Item slots: 5 plus 1 for every 10 tons, down (p. 120). */
-export const baseSlots = (record: Pick<SupportVehicleRecord, "tons">): number => SV_SLOTS.base + Math.floor(tidy(record.tons / SV_SLOTS.perTons));
+export const baseSlots = (record: Pick<SupportVehicleRecord, "tons"> & Partial<Pick<SupportVehicleRecord, "motive">>): number =>
+  // A rail unit over 300 tons: 35 plus 1 for every 100 tons, down (TO:AUE pp. 56-57).
+  record.motive === "rail" && record.tons > RAIL.largeSlots.over ? RAIL.largeSlots.base + Math.floor(tidy(record.tons / RAIL.largeSlots.perTons)) : SV_SLOTS.base + Math.floor(tidy(record.tons / SV_SLOTS.perTons));
 
 /** The chassis weight: Base Chassis Value x the Tech Rating multiplier x every modification's multiplier x the tons, up to the lot (p. 122). null where the weight row or rating is not known. */
 export function structureTons(record: SupportVehicleRecord): number | null {
@@ -285,7 +326,16 @@ export const structurePoints = (record: Pick<SupportVehicleRecord, "tons">): num
 // ---- Engine and controls (Step 2) --------------------------------------------------------------------------------------------------
 
 /** The Movement Factor: 4 plus the square of the Cruising MP (the Safe Thrust of an air unit) (p. 127). */
-export const movementFactor = (record: Pick<SupportVehicleRecord, "cruise">): number => 4 + record.cruise * record.cruise;
+export function movementFactor(record: Pick<SupportVehicleRecord, "cruise"> & Partial<Pick<SupportVehicleRecord, "motive" | "structure" | "engine">>): number {
+  if (record.motive !== "rail") return 4 + record.cruise * record.cruise;
+  // A rail unit: 4 plus the square of (Cruising MP - 2); a MagLev trailer is powered at a factor of 4 (TO:AUE p. 62).
+  if (isMaglevTrailer(record)) return RAIL.maglevTrailerFactor;
+  const over = record.cruise - RAIL.cruiseOffset;
+  return 4 + over * over;
+}
+/** A rail trailer with a MagLev engine, which the book builds as a powered railcar (TO:AUE p. 62). */
+export const isMaglevTrailer = (record: Partial<Pick<SupportVehicleRecord, "motive" | "structure" | "engine">>): boolean =>
+  record.motive === "rail" && record.engine?.type === "maglev" && record.structure?.mods.includes("trailer") === true;
 /** Flank MP: cruising x 1.5, up. For an air unit Maximum Thrust: safe x 1.5, up (an airship's to a quarter) (p. 127). */
 export function flankMP(record: Pick<SupportVehicleRecord, "cruise" | "motive">): number {
   const raw = tidy(record.cruise * SV_SPEED.flank);
@@ -305,11 +355,13 @@ export const playCruise = (record: Pick<SupportVehicleRecord, "cruise" | "motive
 export const hasNoEngine = (record: Pick<SupportVehicleRecord, "engine">): boolean => record.engine.type === "none";
 
 /** The engine's multiplier by its type and Tech Rating; null where the table prints NA or the type is not known. */
-export function engineMultiplier(record: Pick<SupportVehicleRecord, "engine">): number | null {
+export function engineMultiplier(record: Pick<SupportVehicleRecord, "engine"> & Partial<Pick<SupportVehicleRecord, "motive">>): number | null {
   const engine = svEngineOf(record.engine.type);
   const letter = rating(record.engine.rating);
   if (engine === undefined || letter === undefined) return null;
-  return engine.multiplier["ABCDEF".indexOf(letter)] ?? null;
+  // A rail unit reads TO:AUE's table (p. 62) where it prints its own figures.
+  const row = record.motive === "rail" ? (engine.railMultiplier ?? engine.multiplier) : engine.multiplier;
+  return row["ABCDEF".indexOf(letter)] ?? null;
 }
 
 /** Engine weight (p. 126-127): the weight, then the minimum: fission and Tech Rating C fusion 5 tons, other fusion 0.25 tons, a hover unit a fifth of its tons. null where a figure is not known. */
@@ -406,27 +458,30 @@ export function maxArmorPoints(record: Pick<SupportVehicleRecord, "motive" | "to
   return own(SV_ARMOR_MAX, record.motive) === undefined ? null : Math.floor(tidy(SV_ARMOR_BASE + (SV_ARMOR_MAX[record.motive as SvMotiveId] ?? 0) * record.tons));
 }
 /** The armor table's cell for the BAR and Tech Rating: undefined for NA or a pair the table does not hold. */
-export function armorCell(bar: number, letter: string): { kg: number; armoredOnly?: true } | undefined {
-  const row = own(SV_ARMOR_KG as Record<string, ({ kg: number; armoredOnly?: true } | null)[]>, String(bar));
+export function armorCell(bar: number, letter: string, motive?: string): { kg: number; armoredOnly?: true } | undefined {
+  // A rail unit uses the Advanced Support Vehicle Armor Weights (TO:AUE p. 69).
+  const table = motive === "rail" ? RAIL_ARMOR_KG : SV_ARMOR_KG;
+  const row = own(table as Record<string, ({ kg: number; armoredOnly?: true } | null)[]>, String(bar));
   const col = "ABCDEF".indexOf(letter);
   return col < 0 ? undefined : (row?.[col] ?? undefined);
 }
-export const armoredOnlyBar = (record: Pick<SupportVehicleRecord, "armor">): boolean => armorCell(record.armor.bar, record.armor.rating)?.armoredOnly === true;
+export const armoredOnlyBar = (record: Pick<SupportVehicleRecord, "armor"> & Partial<Pick<SupportVehicleRecord, "motive">>): boolean => armorCell(record.armor.bar, record.armor.rating, record.motive)?.armoredOnly === true;
 /** The points assigned to the locations the unit has. */
 export const assignedArmor = (record: Pick<SupportVehicleRecord, "motive" | "tons" | "turret" | "armor">): number => armorLocations(record).reduce((sum, loc) => sum + (record.armor.points[loc] ?? 0), 0);
 /** Armor weight: points x kilograms per point, up to the lot (p. 134); null where the table has no such armor. */
 export function armorTons(record: SupportVehicleRecord): number | null {
-  const cell = armorCell(record.armor.bar, record.armor.rating);
+  const cell = armorCell(record.armor.bar, record.armor.rating, record.motive);
   if (cell === undefined) return null;
   return ceilLot(record, (assignedArmor(record) * cell.kg) / 1000);
 }
 /** The points a weight of this armor gives: 1,000 over the kilograms per point, down, for each ton (p. 134). */
-export function pointsPerTon(record: Pick<SupportVehicleRecord, "armor">): number | null {
-  const cell = armorCell(record.armor.bar, record.armor.rating);
+export function pointsPerTon(record: Pick<SupportVehicleRecord, "armor"> & Partial<Pick<SupportVehicleRecord, "motive">>): number | null {
+  const cell = armorCell(record.armor.bar, record.armor.rating, record.motive);
   return cell === undefined ? null : Math.floor(tidy(1000 / cell.kg));
 }
-/** BAR 10 armor at Tech Rating E or F takes the slots of ferro-fibrous armor (errata v8.0 to p. 134); no other armor takes any. */
-export function armorSlots(record: Pick<SupportVehicleRecord, "armor">): number {
+/** BAR 10 armor at Tech Rating E or F takes the slots of ferro-fibrous armor (errata v8.0 to p. 134); no other armor takes any, and none on a rail unit (TO:AUE p. 68). */
+export function armorSlots(record: Pick<SupportVehicleRecord, "armor"> & Partial<Pick<SupportVehicleRecord, "motive">>): number {
+  if (record.motive === "rail") return 0;
   return record.armor.bar === 10 ? (own(SV_BAR10_SLOTS as Record<string, number>, record.armor.rating) ?? 0) : 0;
 }
 
@@ -441,7 +496,8 @@ const NOT_ON_SV = /^(turret-|extended-fuel-tank-|seating-combat-crew-)/;
 /** The Support Vehicle slot column (pp. 341-345), read from the row's own note; a row with no note has the combat vehicle figure. null for a row Support Vehicles may not carry. */
 export function svSlotsOf(row: EquipmentRow): number | null {
   if (NOT_ON_SV.test(row.id)) return null;
-  if (/^(bay-door-|seating-)/.test(row.id)) return 0;
+  // A hospital is one item of equipment space however many theaters it has (p. 228).
+  if (/^(bay-door-|seating-|mash-added-theater-)/.test(row.id)) return 0;
   const note = row.by?.vehicle?.note ?? "";
   const m = /support vehicle(?: only)?: (\d+)/i.exec(note);
   if (m?.[1] !== undefined) return Number(m[1]);
@@ -480,10 +536,15 @@ function pseudoRecord(record: SupportVehicleRecord, row: EquipmentRow, catalog: 
   return { editionId: record.editionId, tons: record.tons, configuration: "biped", mounts, chassis: { engine: { type: "standard", rating: engineTons(record) ?? 0 } }, id: row.id } as unknown as MechRecord;
 }
 
+/** Battle armor bays, which are counted in squads and half squads (TechManual p. 239). */
+export const countsHalves = (equipmentId: string | null): boolean => equipmentId?.startsWith("bay-battle-armor-") === true;
+/** How many of a mount there are: a whole number, or halves for a battle armor bay. */
+export const mountQty = (equipmentId: string | null, qty = 1): number => (countsHalves(equipmentId) ? Math.max(0.5, Math.floor(qty * 2) / 2) : Math.max(1, Math.floor(qty)));
+
 /** Weight, slots and heat of one mount (one item; `qty` multiplies). A bin of ammunition weighs what the player chose (a ton to start). */
 export function itemFacts(mount: SvMount, record: SupportVehicleRecord, catalog: Catalog): SvItemFacts {
   const row = rowOf(mount, record, catalog);
-  const qty = Math.max(1, Math.floor(mount.qty ?? 1));
+  const qty = mountQty(mount.equipmentId, mount.qty);
   if (row === undefined) return { row, tons: null, slots: 1, qty, heat: 0, energy: false, ammo: false, weapon: false, infantry: false };
   const by = row.by?.vehicle;
   const ammo = row.kind === "ammunition";
@@ -500,7 +561,7 @@ export function itemFacts(mount: SvMount, record: SupportVehicleRecord, catalog:
   else tons = catalog.factsOf(pseudoMount(mount, row), pseudoRecord(record, row, catalog))?.tons ?? null;
   const slots = svSlotsOf(row) ?? 1;
   const weapon = row.kind === "weapon" || infantry;
-  return { row, tons, slots, qty, heat: by?.heat ?? row.heat ?? 0, energy: row.heavyEnergy === true || (row.kind === "weapon" && groupOf(row).id === "energy"), ammo, weapon, infantry };
+  return { row, tons, slots, qty, heat: by?.heat ?? row.heat ?? 0, energy: needsEnergy(row), ammo, weapon, infantry };
 }
 
 /** Items that need no gunner: point defense and the like (p. 133: only items that need a Gunnery roll and reach beyond 1 hex). */

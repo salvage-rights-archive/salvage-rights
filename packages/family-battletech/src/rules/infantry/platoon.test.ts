@@ -136,6 +136,19 @@ describe("the remaining canon infantry options (TO:AUE pp. 106-108, 122-123, 153
     expect(platoonOf({ ...base, squads: 10, perSquad: 10 }, catalog).linesWeight[0]).toBeGreaterThan(27);
   });
 
+  it("names the rifle cannons among the weapons a field gun may be", () => {
+    const r = foot({ primary: null, fieldGun: { weapon: "heavy-gauss-rifle-is", count: 1 } }, { motive: "motorized" });
+    expect(checkInfantry(r, catalog).find((f) => f.check === "field-gun-type")?.message).toContain("only autocannons, rifle cannons and Gauss weapons");
+  });
+
+  it("light, medium and heavy rifle cannons may be field guns (TO:AUE p. 122)", () => {
+    for (const [weapon, crew] of [["light-rifle-is", 3], ["medium-rifle-is", 5], ["heavy-rifle-is", 8]] as const) {
+      const r = foot({ primary: null, fieldGun: { weapon, count: 1 } }, { motive: "motorized" });
+      expect(platoonOf(r, catalog).gunCrew).toBe(crew);
+      expect(checkInfantry({ ...r, rulesLevel: "experimental" }, catalog).map((f) => f.check)).not.toContain("field-gun-type");
+    }
+  });
+
   it("beast-mounted infantry: the creature sets weight, movement and divisor, cost adds 5,000 a ton, and a Large creature may not carry support weapons", () => {
     const horse = foot({ beast: "horse", squads: 3, perSquad: 7 }, { motive: "beast" });
     const p = platoonOf(horse, catalog);
@@ -169,5 +182,13 @@ describe("record and check", () => {
     const checks = checkInfantry(r, catalog).map((f) => f.check);
     expect(checks).toEqual(expect.arrayContaining(["mechanized-melee", "secondary-limit", "armor-level"]));
     expect(checkInfantry({ ...r, rulesLevel: "introductory" }, catalog).map((f) => f.check)).toContain("introductory-infantry");
+  });
+});
+
+describe("a kit with no printed price", () => {
+  it("says the platoon's cost leaves it out, in place of the pricing note", () => {
+    const notes = infantryCost(make({ primary: "inf-auto-rifle-is", armor: "kit-sldf", rulesLevel: "advanced" }), catalog).notes.join(" ");
+    expect(notes).toContain("No book prints a price for the armor kit");
+    expect(notes).not.toContain("The armor kit's price is added");
   });
 });

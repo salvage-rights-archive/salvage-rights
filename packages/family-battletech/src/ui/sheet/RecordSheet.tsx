@@ -12,6 +12,7 @@ import { ArmorDiagram, StructureDiagram } from "./Diagrams";
 import CriticalTable from "./CriticalTable";
 import { HeatData, HeatScale } from "./HeatData";
 import MechData from "./MechData";
+import QuirkPage, { QuirkLine } from "./QuirkPage";
 import SheetText from "./SheetText";
 import UnitPicture from "./UnitPicture";
 import WarriorData from "./WarriorData";
@@ -21,6 +22,9 @@ import { INK, squeeze } from "./text";
 
 export const SHEET_WIDTH = 1700;
 export const SHEET_HEIGHT = 2200;
+
+/** A quirked unit's subtitle sits higher, leaving the strip over the frames' tabs to the quirks; the first of two lines stops short of the credit at the right. */
+const QUIRK_ROOM = { x: 42, one: 189, two: [167, 189] as [number, number], widths: [750, 1040] as [number, number] };
 
 /** A QuadVee's crew is two warriors, so the warrior block is taller and the picture shorter. */
 const QUADVEE_RECTS = { warrior: { x: 700, y: 215, w: 390, h: 470 }, picture: { x: 700, y: 705, w: 390, h: 405 } };
@@ -39,9 +43,10 @@ export const TRADEMARK_LINE =
   "BattleTech, 'Mech, BattleMech, and MechWarrior are registered trademarks and/or trademarks of The Topps Company, Inc. Unofficial, non-commercial fan project, not affiliated with or endorsed by Topps or Catalyst Game Labs.";
 
 /** `checkedOn` is the date the verified line names (year-month-day); it defaults to today on this device. */
-/** `dazzle` (Gothic only) adds the Dazzle Mode lines under each laser. `pilot` (the force page) fills in the Warrior Data; without it they stay blank. */
-export default function RecordSheet({ record, catalog, checkedOn, dazzle = false, pilot, textHeading }: { record: MechRecord; catalog: Catalog; checkedOn?: string; dazzle?: boolean; pilot?: SheetPilot; textHeading?: string }) {
-  const facts = sheetFacts(record, catalog, { dazzle });
+/** `quirksInPlay` marks the heat a quirk changes and adds the page of quirk effects. `dazzle` (Gothic only) adds the Dazzle Mode lines under each laser. `pilot` (the force page) fills in the Warrior Data; without it they stay blank. */
+export default function RecordSheet({ record, catalog, checkedOn, dazzle = false, quirksInPlay = false, pilot, textHeading }: { record: MechRecord; catalog: Catalog; checkedOn?: string; dazzle?: boolean; quirksInPlay?: boolean; pilot?: SheetPilot; textHeading?: string }) {
+  const facts = sheetFacts(record, catalog, { dazzle, quirksInPlay });
+  const subtitle = facts.quirks ? 148 : 170;
   // The heat scale the record's edition prints: the Fourth Edition's stops at 30 with no Overflow box (r.p32).
   const heat = rulesetOf(record.editionId).rules?.heat ?? SHEET_HEAT;
   const name = facts.title;
@@ -72,11 +77,11 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
         <text className="bt-sheet__head" x={40} y={40 + nameSize * 0.8} fontSize={nameSize} fill={INK}>
           {name}
         </text>
-        <text x={42} y={170} fontSize={34} fontWeight={700} fill={INK}>
+        <text x={42} y={subtitle} fontSize={34} fontWeight={700} fill={INK}>
           {`${mechTypeOf(record).label}${record.omni?.isBase ? " base chassis" : ""} record sheet`}
         </text>
         {facts.game === "gothic" && (
-          <text className="bt-sheet__head" x={560} y={170} fontSize={34} fontWeight={700} letterSpacing={4} fill={INK}>
+          <text className="bt-sheet__head" x={560} y={subtitle} fontSize={34} fontWeight={700} letterSpacing={4} fill={INK}>
             GOTHIC
           </text>
         )}
@@ -87,6 +92,8 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
         <text x={1090} y={142} fontSize={26} fontWeight={700} textAnchor="end" fill={INK} data-official={official.badge === "OFFICIAL"} {...squeeze(mark, 26, 380, true)}>
           {mark}
         </text>
+
+        {facts.quirks && <QuirkLine line={facts.quirks.line} room={QUIRK_ROOM} />}
 
         <MechData rect={RECTS.mech} facts={facts} />
         <WarriorData rect={quadvee ? QUADVEE_RECTS.warrior : RECTS.warrior} {...(quadvee ? { gunner: true } : {})} {...(facts.gothic ? { gothic: facts.gothic } : {})} {...(pilot ? { pilot } : {})} />
@@ -110,6 +117,7 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
         </text>
       </svg>
       <SheetText facts={facts} record={record} marks={marks} {...(textHeading ? { heading: textHeading } : {})} />
+      {quirksInPlay && facts.quirks && <QuirkPage title={name} quirks={facts.quirks} adjusted={facts.heatKey !== undefined} />}
     </>
   );
 }

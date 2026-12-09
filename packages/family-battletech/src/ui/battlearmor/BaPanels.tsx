@@ -1,9 +1,9 @@
 // The editor's panels: identity, motive and manipulators, armor, and the equipment in each location. Each lists only what the suit's rules level,
 // year, era and tech base allow (hide, do not mark): a part the suit already holds stays listed, and the rules check reports it.
-import { useState } from "react";
-import { MOTIVE, SQUAD, armorTypeOf, unitWord, weightClassOf } from "../../data/battlearmor";
-import { armorChoices, equipmentChoices, manipulatorChoices, motiveChoices, weightClassChoices } from "../../rules/battlearmor/availability";
-import { LOCATION_NAMES, build, carriesShots, figuresOf, isMissileWeapon, locationName, locationsOf, shotsOf } from "../../rules/battlearmor/construct";
+import { Fragment, useState } from "react";
+import { APDS_MAGAZINE, MODULAR_ADAPTOR, MOTIVE, SQUAD, armorTypeOf, manipulatorOf, unitWord, weightClassOf } from "../../data/battlearmor";
+import { apWeaponChoices, armorChoices, equipmentChoices, manipulatorChoices, motiveChoices, weightClassChoices } from "../../rules/battlearmor/availability";
+import { LOCATION_NAMES, armorBaseOf, build, carriesShots, figuresOf, isApWeapon, isApds, isMissionEquipment, isMissileWeapon, locationName, locationsOf, shotsOf } from "../../rules/battlearmor/construct";
 import type { BaRecord } from "../../rules/battlearmor/record";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { DEFAULT_LEVEL, levelRow, techBaseChoices } from "../../rules/levels";
@@ -83,7 +83,7 @@ export function MotivePanel({ record, onEdit }: PartProps) {
   const cls = weightClassOf(record.weightClass);
   const quad = record.body === "quad";
   const kinds = motiveChoices(record, record.motive.kind).map((kind) => ({ value: kind as string, label: MOTIVE[kind].label }));
-  const manips = manipulatorChoices(record, [record.manipulators.la, record.manipulators.ra]).map((row) => ({ value: row.id, label: row.label + (row.kg ? ` (${num(row.kg)} kg)` : "") }));
+  const manips = manipulatorChoices(record, [record.manipulators.la, record.manipulators.ra]).map((row) => ({ value: row.id, label: row.label + (row.kg ? ` (${num(row.kg)} kg${row.perHalfTon ? " for each half ton of capacity" : ""})` : "") }));
   const max = cls ? (quad ? cls.ground.max.quad : cls.ground.max.humanoid) : undefined;
   const free = cls ? (quad ? cls.ground.free.quad : cls.ground.free.humanoid) : undefined;
   const optionsFor = (current: string) => (manips.some((m) => m.value === current) ? manips : [...manips, { value: current, label: current }]);
@@ -113,6 +113,22 @@ export function MotivePanel({ record, onEdit }: PartProps) {
             )}
             <SelectField id="field-manip-la" label="Left arm manipulator" value={record.manipulators.la} options={optionsFor(record.manipulators.la)} onChange={(v) => { onEdit((d) => void (d.manipulators.la = v)); }} />
             <SelectField id="field-manip-ra" label="Right arm manipulator" value={record.manipulators.ra} options={optionsFor(record.manipulators.ra)} onChange={(v) => { onEdit((d) => void (d.manipulators.ra = v)); }} />
+            {(["la", "ra"] as const).map((side) => {
+              const arm = side === "la" ? "Left arm" : "Right arm";
+              const size = record.manipulators[`${side}Size`] ?? 0.5;
+              const sizes = [...new Set([0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, size])].sort((a, b) => a - b);
+              return (
+                <Fragment key={side}>
+                  {manipulatorOf(record.manipulators[side])?.perHalfTon && (
+                    <SelectField id={`field-manip-size-${side}`} label={`${arm} lifting capacity`} value={String(size)} options={sizes.map((t) => ({ value: String(t), label: `${num(t)} tons` }))} onChange={(v) => { onEdit((d) => void (d.manipulators[`${side}Size`] = Number(v))); }} />
+                  )}
+                  <label className="bt-check" htmlFor={`field-adaptor-${side}`}>
+                    <input id={`field-adaptor-${side}`} type="checkbox" checked={record.manipulators[`${side}Adaptor`] === true} onChange={(e) => { const on = e.target.checked; onEdit((d) => { if (on) d.manipulators[`${side}Adaptor`] = true; else delete d.manipulators[`${side}Adaptor`]; }); }} />
+                    {`${arm} ${MODULAR_ADAPTOR.label.toLowerCase()}`}
+                  </label>
+                </Fragment>
+              );
+            })}
           </>
         )}
       </div>
@@ -138,7 +154,7 @@ export function ArmorPanel({ record, onEdit }: PartProps) {
           label="Armor type"
           value={record.armor.type}
           options={types}
-          hint={armor ? `${num(armor.kg[record.techBase] ?? 0)} kg a point, ${num(armor.slots)} slots. ${armor.cite.book}, p. ${String(armor.cite.page)}.` : undefined}
+          hint={armor ? `${num(armor.kg[armorBaseOf(record)] ?? 0)} kg a point, ${num(armor.slots)} slots. ${armor.cite.book}, p. ${String(armor.cite.page)}.` : undefined}
           onChange={(v) => { onEdit((d) => { d.armor.type = v; delete d.armor.slots; }); }}
         />
         <NumberField
@@ -181,6 +197,9 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
   const offered = equipmentChoices(catalog, record);
   const [pick, setPick] = useState("");
   const [where, setWhere] = useState<string>("body");
+  const [apPick, setApPick] = useState("");
+  const personal = apWeaponChoices(catalog, record).sort((a, c) => a.name.localeCompare(c.name));
+  const apChosen = personal.find((row) => row.id === apPick) ?? personal[0];
   const here = locationsOf(record.body);
   const b = build(record, catalog);
   const options = [...offered].sort((a, c) => a.name.localeCompare(c.name));
@@ -220,10 +239,32 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
         >
           Add
         </button>
+        {personal.length > 0 && (
+          <>
+            <div className="bt-field">
+              <label htmlFor="ba-add-ap">Anti-personnel weapon</label>
+              <select id="ba-add-ap" value={apChosen?.id ?? ""} onChange={(e) => { setApPick(e.target.value); }}>
+                {personal.map((row) => (
+                  <option key={row.id} value={row.id}>{row.name}</option>
+                ))}
+              </select>
+            </div>
+            <button
+              type="button"
+              className="bt-button"
+              onClick={() => {
+                if (apChosen) onEdit((d) => { d.mounts.push({ id: crypto.randomUUID(), equipmentId: apChosen.id, name: apChosen.name, location: place(where), apm: true }); });
+              }}
+            >
+              Add anti-personnel weapon
+            </button>
+          </>
+        )}
       </div>
       {here.map((loc) => {
         const use = b.slots[loc];
-        const items = record.mounts.filter((m) => m.location === loc);
+        // An anti-personnel weapon may have no place of its own (a file may give none); it is listed with the Body.
+        const items = record.mounts.filter((m) => m.location === loc || (loc === "body" && m.apm === true && m.location === ""));
         return (
           <div key={loc}>
             <h3>{`${LOCATION_NAMES[loc]}: ${num(use?.used ?? 0)} of ${num(use?.capacity ?? 0)} slots`}</h3>
@@ -240,11 +281,11 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
                     <li key={mount.id} id={mountDomId(mount.id)} tabIndex={-1} className="bt-row">
                       <span className="bt-row__text">
                         {shortName(figures?.row.name ?? mount.name)}
-                        <span className="bt-row__credit">{figures ? `${num(figures.itemKg + figures.ammoKg)} kg, ${num(figures.slots)} slots` : "Not in our table"}</span>
+                        <span className="bt-row__credit">{figures ? (isApWeapon(mount, figures.row) ? "Anti-personnel weapon: no weight or slots" : `${num(figures.itemKg + figures.ammoKg)} kg, ${num(figures.slots)} slots`) : "Not in our table"}</span>
                         {chosen !== undefined && <span className="bt-row__credit">{`${munitionShort(chosen)}${reload === undefined ? "" : `: two shots cost ${reload.toLocaleString("en-US")} C-bills to replace, not counted in the unit's cost`}.`}</span>}
                       </span>
                       <span className="bt-row__actions">
-                        {figures?.row.kind === "weapon" && !isMissileWeapon(figures.row) && (["medium", "heavy", "assault"].includes(record.weightClass) || mount.pack === true) && (
+                        {figures?.row.kind === "weapon" && !mount.apm && !isMissileWeapon(figures.row) && (["medium", "heavy", "assault"].includes(record.weightClass) || mount.pack === true) && (
                           <label className="bt-check" htmlFor={`ba-pack-${mount.id}`}>
                             <input id={`ba-pack-${mount.id}`} type="checkbox" checked={mount.pack === true} onChange={(e) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) { if (e.target.checked) m.pack = true; else delete m.pack; } }); }} />
                             {`${shortName(figures.row.name)} in a detachable weapon pack`}
@@ -262,12 +303,18 @@ export function EquipmentPanel({ record, catalog, onEdit }: PartProps & { catalo
                         {figures && carriesShots(figures.row) && (
                           <NumberField id={`ba-shots-${mount.id}`} label="Shots" value={shotsOf(mount)} min={0} onValid={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) m.shots = v ?? 0; }, `shots-${mount.id}`); }} />
                         )}
+                        {isMissionEquipment(figures?.row) && (
+                          <NumberField id={`ba-size-${mount.id}`} label="Cargo (kg)" value={mount.size ?? 0} min={0} onValid={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) m.size = v ?? 0; }, `size-${mount.id}`); }} />
+                        )}
+                        {isApds(figures?.row) && (
+                          <NumberField id={`ba-shots-${mount.id}`} label="Extra shots" hint={`${String(APDS_MAGAZINE.shots)} shots weigh ${String(APDS_MAGAZINE.kg)} kg.`} value={shotsOf(mount)} min={0} onValid={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) m.shots = v ?? 0; }, `shots-${mount.id}`); }} />
+                        )}
                         {here.length > 1 && (
                           <SelectField
                             id={`ba-move-${mount.id}`}
                             label="Location"
                             value={mount.location}
-                            options={here.map((l) => ({ value: l, label: locationName(l) }))}
+                            options={[...(mount.location === "" ? [{ value: "", label: "Not placed" }] : []), ...here.map((l) => ({ value: l as string, label: locationName(l) }))]}
                             onChange={(v) => { onEdit((d) => { const m = d.mounts.find((x) => x.id === mount.id); if (m) m.location = v; }); }}
                           />
                         )}

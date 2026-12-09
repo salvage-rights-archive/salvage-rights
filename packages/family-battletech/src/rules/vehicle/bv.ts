@@ -2,11 +2,12 @@
 // Type Modifiers, Defensive Factors and Speed Factor tables (printed pp. 315-316) and the item values in data/bv.ts, which the 'Mech method
 // shares. Nothing here throws: an item the book prints no BV for is left out of the total and listed in `unvalued`, and `complete` says so.
 import { VEHICULAR_STEALTH } from "../../data/chassis";
-import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, LAUNCHER_MUNITIONS, TARGET_MODIFIER, TARGETING_COMPUTER_IDS } from "../../data/bv";
-import { AIRBORNE_MOTIVES, VEHICLE_BV, VEHICLE_BV2_NO_BV, motiveOf } from "../../data/vehicle";
+import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, LAUNCHER_MUNITIONS, TARGET_MODIFIER, TARGETING_COMPUTER_IDS, UNFIXED, UNLISTED_IS_ZERO } from "../../data/bv";
+import { AIRBORNE_MOTIVES, VEHICLE_BV, VEHICLE_BV2_NO_BV, VEHICLE_CHASSIS_BV, motiveOf } from "../../data/vehicle";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
+import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../../data/control-systems";
 import { apocryphalIn } from "../../data/rulesets";
-import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, launcherAmmo, munitionAmmoEntry, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
+import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, launcherAmmo, munitionAmmoEntry, munitionModifier, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
 import type { DerivedBv } from "../bv";
 import { bvWithMunition, chosenMunition, grenadeExtraBv } from "../munitions";
 import type { PilotSkills } from "../bv";
@@ -110,7 +111,7 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
         if (entry === undefined) unvalued.push(row.name);
         continue;
       }
-      const value = entry.ammoBv * (facts.tons ?? 0);
+      const value = entry.ammoBv * (facts.tons ?? 0) * (1 + munitionModifier(row, m.name, record.editionId)); // with the Alternative Munitions Table's extra (TO:AUE p. 198)
       if (entry.options.defensiveAmmo) defensiveAmmo += value;
       else ammoBins.push({ weapon: entry.id, bv: value });
       if (apo !== undefined) {
@@ -120,6 +121,7 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
       continue;
     }
     if (isModularArmor(row.id)) continue; // its points are in the armor total; it has no Battle Value of its own
+    if (own(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(row.id)) !== undefined) continue; // no value of its own: it multiplies the total, below
     // Cargo space has no Battle Value either: the book's Hephaestus example (BV v4.1 p. 308, `VEHICLE_BV2_NO_BV`) counts none for the 4 tons its base keeps.
     if (VEHICLE_BV2_NO_BV.stems.includes(stemOf(row.id))) continue;
     if (ARTEMIS_IDS[row.id] !== undefined) {
@@ -136,7 +138,8 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
     const bv = bvWithMunition(chosen, entry?.bv);
     if (entry !== undefined) grenades += grenadeExtraBv(chosen, entry.bv);
     if (bv === undefined) {
-      unvalued.push(row.name);
+      // Equipment from TechManual or TO:AUE in none of the BV tables counts 0 (TO:AUE p. 192), unless a reason of its own says its value is missing.
+      if (own(UNFIXED, row.id) !== undefined || chosen !== undefined || !UNLISTED_IS_ZERO.books.includes(row.cite.book)) unvalued.push(row.name);
       continue;
     }
     if (entry?.options.defensive) defensiveEquipment += bv;
@@ -163,10 +166,12 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
     derived.push({ name: apoTargeting.name, points: 0, working: `${apoTargeting.name}: x${factor} on its direct-fire weapons (Maximum Tech, Revised p. 91)`, cites: [{ book: apoEntry?.listed.book ?? apoTargeting.cite?.book ?? "", page: apoEntry?.listed.page ?? apoTargeting.cite?.page ?? 0 }, { book: BV1_LEVEL_THREE.book, page: BV1_LEVEL_THREE.pages.mech }] });
     derivedItems.push(apoTargeting.name);
   }
-  // Rear-firing weapons count half; where the forward-arc ones are worth less, they are halved instead. The turret is in no arc.
+  // Rear-firing weapons count half; where the forward-arc ones are worth less, they are halved instead. A turret (the second and the chin turret as well) is in no
+  // arc; a sponson's weapons are side-mounted ones (TO:AUE p. 160).
+  const turreted = (w: { location: string }) => w.location === "t" || w.location === "t2" || w.location === "ch";
   const rear = weapons.filter((w) => w.location === "b").reduce((s, w) => s + w.bv, 0);
-  const forward = weapons.filter((w) => w.location !== "b" && w.location !== "t").reduce((s, w) => s + w.bv, 0);
-  const halved = forward < rear ? (w: { location: string }) => w.location !== "b" && w.location !== "t" : (w: { location: string }) => w.location === "b";
+  const forward = weapons.filter((w) => w.location !== "b" && !turreted(w)).reduce((s, w) => s + w.bv, 0);
+  const halved = forward < rear ? (w: { location: string }) => w.location !== "b" && !turreted(w) : (w: { location: string }) => w.location === "b";
   let weaponBv = 0;
   const unmodifiedByModel = new Map<string, number>();
   for (const w of weapons) {
@@ -186,7 +191,9 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
   // The armor type modifier (TM p. 315; TO:AUE p. 192 extends it to every unit but infantry); a type the tables do not list counts 1.
   const armorModifier = own(ARMOR_BV_MODIFIER.values, record.armor.type) ?? own(ADVANCED_BV_MODIFIERS.armor, record.armor.type)?.value ?? 1;
   const defensiveBase = armor * VEHICLE_BV.armorFactor * armorModifier + structure * VEHICLE_BV.structureFactor + defensiveEquipment + defensiveAmmoCounted;
-  const typeModifier = motive?.bvModifier ?? 1;
+  // The chassis modifications add to the unit type modifier (TO:AUE p. 193), each once.
+  const chassisAdd = [...new Set(record.mounts.map((m) => stemOf(m.equipmentId ?? "")))].reduce((sum, s) => sum + (own(VEHICLE_CHASSIS_BV.add, s) ? (VEHICLE_CHASSIS_BV.add[s] ?? 0) : 0), 0);
+  const typeModifier = tidy((motive?.bvModifier ?? 1) + chassisAdd);
   const factor = defensiveFactor(record);
   const defensive = defensiveBase * typeModifier * factor;
   lines.push(
@@ -209,6 +216,9 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
   const multiplier = skillMultiplier(pilot);
   // Incendiary grenades add half the launcher's BV to the unit's base BV, before the skill multiplier (TO:AUE p. 198: a doubtful reading, the book names one-shot weapons).
   if (grenades > 0) lines.push({ label: "Incendiary grenades", value: tidy(grenades), note: "half each launcher's BV, added to the base BV (a doubtful reading of TO:AUE p. 198)" });
-  const total = roundHalfUp((defensive + offensive + grenades) * multiplier);
+  // A robotic or drone control system multiplies the whole BV (IO:AE p. 190); one drives a unit, so the lowest of those it carries.
+  const controlSystem = record.mounts.reduce((least, m) => Math.min(least, (m.equipmentId === null ? undefined : own(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(m.equipmentId))) ?? 1), 1);
+  if (controlSystem !== 1) lines.push({ label: "Control system", value: controlSystem, note: "robotic or drone control system: the whole Battle Value (IO:AE p. 190)" });
+  const total = roundHalfUp((defensive + offensive + grenades) * controlSystem * multiplier);
   return { total, defensive: tidy(defensive), offensive: tidy(offensive), skillMultiplier: multiplier, lines, unvalued, complete: unvalued.length === 0, ...(derivedItems.length === 0 ? {} : { derived, derivedItems }) };
 }

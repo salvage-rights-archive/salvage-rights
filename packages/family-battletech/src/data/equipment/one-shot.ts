@@ -10,6 +10,10 @@
 // quarter of a ton for a Clan-made one (printed p. 138); the same slots; the launcher's price times 0.8; 3056 (Inner Sphere) and 3058 (Clan);
 // Advanced rules (the tables, printed pp. 220-221, and the entry, p. 139). The entry's unit list has no ProtoMech.
 //
+// Torpedo launchers (SRT, LRT) are not on the one-shot list (p. 342), but MegaMek's unit files carry one (a one-shot SRT-2). Owner ruling, 2026-12-07:
+// allow it, as the standard one-shot only, at the Unlimited rules level (anything goes; the check still says what breaks the rules). No table prints its
+// Battle Value, so it has none.
+//
 // A Thunderbolt launcher may be either kind as well (TO:AUE printed p. 158), but no table prints a one-shot Battle Value for it, so it has no
 // rows here yet. The Battle Values are in data/bv.ts (`ONE_SHOT_BV`).
 
@@ -23,6 +27,8 @@ type Span = EquipmentRow["availability"][number];
 export const ONE_SHOT = {
   /** The launchers the option may be applied to (TechManual printed p. 342). */
   launchers: /^((lrm|mrm|srm|streak-srm)-\d+|narc-missile-beacon|improved-narc-launcher)-(is|clan)$/,
+  /** Launchers the book does not list that get the standard one-shot row anyway, at the Unlimited level (owner ruling, 2026-12-07). */
+  unlisted: /^(srt|lrt)-\d+-(is|clan)$/,
   /** The unit types that may not mount either kind. */
   barredUnits: ["protomech", "abomination"],
   standard: {
@@ -71,7 +77,8 @@ export function oneShotGroups(groups: EquipmentGroup[]): EquipmentGroup[] {
   const improved: EquipmentGroup = { defaults: { kind: "weapon", cite: ONE_SHOT.improved.cite, checked: "page", rulesLevel: "advanced" }, items: [] };
   for (const group of groups) {
     for (const item of group.items) {
-      if (!ONE_SHOT.launchers.test(item.id)) continue;
+      const unlisted = ONE_SHOT.unlisted.test(item.id);
+      if (!ONE_SHOT.launchers.test(item.id) && !unlisted) continue;
       const base = { ...group.defaults, ...item };
       const { tons, techBase, availability } = base;
       if (typeof tons !== "number" || techBase === undefined || availability === undefined) continue;
@@ -98,9 +105,10 @@ export function oneShotGroups(groups: EquipmentGroup[]): EquipmentGroup[] {
         tons: tons + ONE_SHOT.standard.addTons,
         availability: clan ? availability : overlap(availability, ONE_SHOT.standard.innerSphere),
         ...(clan ? { yearsInferred: true } : {}),
-        ...(base.rulesLevel ? { rulesLevel: base.rulesLevel } : {}),
+        ...(unlisted ? { rulesLevel: "unlimited" as const } : base.rulesLevel ? { rulesLevel: base.rulesLevel } : {}),
         oneShot: { of: item.id },
       });
+      if (unlisted) continue;
       improved.items.push({
         ...shared,
         ...named(ONE_SHOT.improved),
