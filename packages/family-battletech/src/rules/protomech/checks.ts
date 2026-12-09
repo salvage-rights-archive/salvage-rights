@@ -4,7 +4,8 @@
 // Standard rules in production, Experimental in their prototype years (IO:AE printed p. 27), and not part of Introductory (Inner Sphere, 3025 technology).
 import { PROTO_CODES, PROTO_COCKPITS, PROTO_DATES, PROTO_LIMITS, PROTO_LOCATION_NAMES, PROTO_PART_PAGES, PROTO_PLACEMENT, PROTO_PARTS, PROTO_REAR_LOCATIONS, PROTO_STRUCTURE, PROTO_WEIGHT, PROTO_WING } from "../../data/protomech";
 import type { ProtoCite, ProtoDates } from "../../data/protomech";
-import { LEVEL_ORDER, levelAtLeast, levelIn, levelRow, prototypeNote } from "../levels";
+import { LEVEL_ORDER, levelAtLeast, levelIn, levelRow, prototypeNote, raiseForPrototypes } from "../levels";
+import type { PrototypeMark } from "../levels";
 import { datesText } from "../time";
 import type { RulesLevel } from "../../data/chassis";
 import type { Catalog } from "../catalog";
@@ -20,6 +21,8 @@ import { artemisByClass } from "../checks";
 import { bookCite, protoBookOf, protoWeights } from "./edition";
 
 export interface ProtoFinding {
+  prototype?: PrototypeMark;
+  raisedTo?: RulesLevel;
   check: string;
   level: "error" | "warning" | "note";
   message: string;
@@ -235,7 +238,7 @@ const mountsCheck: Check = (record, catalog, out) => {
     }
     if (book === undefined && itemPhase(row, record, catalog) === "prototype") {
       const said = prototypeNote(name, record, datesText(row.prototypeYear, row.availability[0]?.from), row.prototypeLevel);
-      out.push({ check: "item", level: "note", message: said.message, where, cite: page(said.cite) });
+      out.push({ check: "item", level: "note", message: said.message, prototype: said.prototype, where, cite: page(said.cite) });
     }
     const only = mount.equipmentId === null ? undefined : own(PROTO_PLACEMENT.only, mount.equipmentId);
     if (only && !only.includes(mount.location)) out.push({ check: "location", level: "error", message: `${name} goes in ${only.map(nameOf).join(" or ")}, not in ${nameOf(mount.location)}.`, where, cite: page(own(PROTO_PLACEMENT.cites, mount.equipmentId ?? "") ?? PROTO_PLACEMENT.cite) });
@@ -323,7 +326,7 @@ const partsCheck: Check = (record, _catalog, out) => {
     const { dates } = part;
     const phase = dates ? datesPhase(record, dates) : "production";
     const needed = levelIn(part.level, phase);
-    if (phase === "prototype" && dates) out.push({ check: "part", level: "note", message: prototypeNote(part.label, record, datesText(dates.prototype, dates.production)).message, where: { field: part.field }, cite: page(dates.cite) });
+    if (phase === "prototype" && dates) out.push({ check: "part", level: "note", message: prototypeNote(part.label, record, datesText(dates.prototype, dates.production)).message, prototype: prototypeNote(part.label, record, datesText(dates.prototype, dates.production)).prototype, where: { field: part.field }, cite: page(dates.cite) });
     if (record.year !== null && phase === null && dates) {
       out.push({
         check: "part",
@@ -369,6 +372,10 @@ export const PROTO_CHECKS: { id: string; run: Check }[] = [
 
 /** Every finding for the unit, errors first. */
 export function checkProto(record: ProtoRecord, catalog: Catalog): ProtoFinding[] {
+  return raiseForPrototypes(record, levelOfRecord(record), (rated) => checksOf(rated, catalog));
+}
+
+function checksOf(record: ProtoRecord, catalog: Catalog): ProtoFinding[] {
   const out: Out = [];
   for (const check of PROTO_CHECKS) {
     try {
