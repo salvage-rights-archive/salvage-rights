@@ -6,7 +6,7 @@ import { armorTypeOf, unitWord, weightClassOf } from "../../data/battlearmor";
 import { build, figuresOf, isApWeapon, locationName, shotsOf, carriesShots } from "../../rules/battlearmor/construct";
 import { officialState } from "../../rules/battlearmor/checks";
 import { battleValue } from "../../rules/battlearmor/bv";
-import type { BaRecord } from "../../rules/battlearmor/record";
+import type { BaMount, BaRecord } from "../../rules/battlearmor/record";
 import type { Catalog } from "../../rules/catalog";
 import { nameWithMunition } from "../../rules/munitions";
 import { officialLabel } from "../../rules/official";
@@ -27,18 +27,34 @@ interface Line {
 }
 const dash = (n: number) => (n === 0 ? "-" : String(n));
 
-/** The weapons the sheet lists, each with its damage and the four range bands, and the other items by name. */
-export function linesOf(record: BaRecord, catalog: Catalog): { weapons: Line[]; items: string[] } {
+interface Lines {
+  weapons: Line[];
+  items: string[];
+}
+
+/** The weapons the sheet lists, each with its damage and the four range bands, and the other items by name: what every suit carries (the squad
+ * support weapon among it, marked), then what is one trooper's, by trooper. */
+export function linesOf(record: BaRecord, catalog: Catalog): Lines & { own: (Lines & { trooper: number })[] } {
+  const isOwn = (m: BaMount) => m.trooper !== undefined && !m.squadSupport;
+  const troopers = [...new Set(record.mounts.filter(isOwn).map((m) => m.trooper ?? 0))].sort((a, b) => a - b);
+  return {
+    ...linesFor(record, record.mounts.filter((m) => !isOwn(m)), catalog),
+    own: troopers.map((trooper) => ({ trooper, ...linesFor(record, record.mounts.filter((m) => isOwn(m) && m.trooper === trooper), catalog) })),
+  };
+}
+
+function linesFor(record: BaRecord, mounts: BaMount[], catalog: Catalog): Lines {
   const weapons: Line[] = [];
   const items: string[] = [];
-  for (const mount of record.mounts) {
+  for (const mount of mounts) {
+    const mark = mount.squadSupport ? " (squad support weapon)" : "";
     const figures = figuresOf(mount, catalog, record.editionId, record.weightClass);
     if (!figures) {
-      items.push(`${mount.name || "Unknown item"} (${locationName(mount.location)})`);
+      items.push(`${mount.name || "Unknown item"}${mark} (${locationName(mount.location)})`);
       continue;
     }
     const { row } = figures;
-    const name = nameWithMunition(row.name.replace(/ \(Battle Armor\)$/, ""), row, mount.munition, catalog, record.editionId);
+    const name = `${nameWithMunition(row.name.replace(/ \(Battle Armor\)$/, ""), row, mount.munition, catalog, record.editionId)}${mark}`;
     const where = locationName(mount.location);
     if (isApWeapon(mount, row)) {
       items.push(`${name} (anti-personnel)${mount.location === "" ? "" : `, ${where}`}`);
@@ -60,7 +76,15 @@ export default function BaSheet({ record, catalog }: { record: BaRecord; catalog
   const b = build(record, catalog);
   const cls = weightClassOf(record.weightClass);
   const armor = armorTypeOf(record.armor.type);
-  const { weapons, items } = linesOf(record, catalog);
+  const { weapons, items, own } = linesOf(record, catalog);
+  // The table's rows: every suit's weapons, then under each trooper's number what is that trooper's alone.
+  const rows: (Line | { heading: string })[] = [
+    ...weapons.slice(0, 8),
+    ...own.flatMap((o) => [{ heading: `Trooper ${String(o.trooper)} only:${o.items.length ? ` ${o.items.join("; ")}` : ""}` }, ...o.weapons]),
+  ];
+  // Eight rows fit at full height; more are set closer.
+  const step = Math.min(38, Math.floor(304 / Math.max(1, rows.length - 1)));
+  const size = Math.min(24, step - 2);
   const bv = battleValue(record, catalog);
   const official = officialLabel(officialState(record));
   const name = `${record.name.chassis} ${record.name.model}`.trim() || "Unnamed battle armor";
@@ -106,14 +130,18 @@ export default function BaSheet({ record, catalog }: { record: BaRecord; catalog
         {["Dmg", "Min", "Sht", "Med", "Lng"].map((h, i) => (
           <text key={h} x={cols[i] ?? 0} y={unitTop + 240} fontSize={24} fontWeight={700} fill={INK}>{h}</text>
         ))}
-        {weapons.slice(0, 8).map((w, i) => (
-          <g key={`${w.label}-${String(i)}`}>
-            <text x={x} y={unitTop + 280 + i * 38} fontSize={24} fill={INK} {...squeeze(w.label, 24, 480)}>{w.label}</text>
-            {[w.damage, ...w.range].map((v, c) => (
-              <text key={c} x={cols[c] ?? 0} y={unitTop + 280 + i * 38} fontSize={24} fill={INK}>{v}</text>
-            ))}
-          </g>
-        ))}
+        {rows.map((w, i) =>
+          "heading" in w ? (
+            <text key={`${w.heading}-${String(i)}`} x={x} y={unitTop + 280 + i * step} fontSize={size} fontWeight={700} fill={INK} {...squeeze(w.heading, size, 1040, true)}>{w.heading}</text>
+          ) : (
+            <g key={`${w.label}-${String(i)}`}>
+              <text x={x} y={unitTop + 280 + i * step} fontSize={size} fill={INK} {...squeeze(w.label, size, 480)}>{w.label}</text>
+              {[w.damage, ...w.range].map((v, c) => (
+                <text key={c} x={cols[c] ?? 0} y={unitTop + 280 + i * step} fontSize={size} fill={INK}>{v}</text>
+              ))}
+            </g>
+          ),
+        )}
         <text x={x} y={unitTop + 600} fontSize={24} fill={INK} {...squeeze(items.length === 0 ? "Other equipment: none" : `Other equipment: ${items.join("; ")}`, 24, 1040)}>
           {items.length === 0 ? "Other equipment: none" : `Other equipment: ${items.join("; ")}`}
         </text>
@@ -128,7 +156,7 @@ export default function BaSheet({ record, catalog }: { record: BaRecord; catalog
           {`Armor: ${armor?.label ?? record.armor.type}${mods.length ? `. ${mods.join(". ")}` : ""}`}
         </text>
         <text x={x} y={troopersTop + troopersH + 96} fontSize={24} fill={INK}>
-          {`Weight ${String(tidy(b.totalKg))} kg of ${String(cls?.maxKg ?? 0)}. Each suit has ${String(record.armor.points)} armor points and the trooper.`}
+          {`${b.suits ? "Heaviest suit" : "Weight"} ${String(tidy(b.totalKg))} kg of ${String(cls?.maxKg ?? 0)}. Each suit has ${String(record.armor.points)} armor points and the trooper.`}
         </text>
       </Frame>
 
