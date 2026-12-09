@@ -98,6 +98,23 @@ describe("reading a Support Vehicle file", () => {
     expect(notes.join(" ")).not.toContain("refrigeratedcargobay");
   });
 
+  it("counts quarters by their tons where the file's count is 0, as MegaMek does; a weight that is not whole quarters is kept as it is", () => {
+    const { record, notes } = recordOf(HAULER.replace("standardseats:4.0:0:-1::-1:0", "1stclassquarters:30.0:0:-1::-1:0:omni\ncrewquarters:21.0:0:-1::-1:0\nsteeragequarters:7.0:0:-1::-1:0"));
+    expect(mounts(record).slice(5, 8)).toEqual(["quarters-first-class-is@body n3 pod", "quarters-second-class-is@body n3", "?steeragequarters@body x7"]);
+    expect(notes.join(" ")).toContain("steeragequarters");
+    expect(recordOf(toSvBlk(record, catalog).text).record).toEqual(record);
+  });
+
+  it("keeps an empty pintle mount, which weighs nothing, and writes it back with no warning", () => {
+    const { record, notes } = recordOf(HAULER.replace("<Front Equipment>\n</Front Equipment>", "<Front Equipment>\nPintleTurret\n</Front Equipment>"));
+    expect(mounts(record)).toContain("?PintleTurret@f");
+    expect(notes.join(" ")).toContain("an empty pintle mount in the front");
+    expect(notes.join(" ")).not.toMatch(/Not in our equipment table:[^.]*PintleTurret(?=[,.])/);
+    const out = toSvBlk(record, catalog);
+    expect(out.text).toContain("<Front Equipment>\nPintleTurret\n</Front Equipment>");
+    expect(out.warnings.join(" ")).not.toMatch(/PintleTurret(?=[,.])/);
+  });
+
   it("keeps a small cargo bay's own weight, and does not take a fraction for a count of seats", () => {
     const { record, notes } = recordOf(HAULER.replace("standardseats:4.0:0:-1::-1:0", "standardseats:0.45:0:-1::-1:0").replace("cargobay:3.5:", "cargobay:0.04:"));
     expect(mounts(record).slice(5)).toEqual(["?standardseats@body x0.45", "cargo-standard-is@body x0.04", "compartment-infantry-is@body x2"]);

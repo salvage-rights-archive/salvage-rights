@@ -5,6 +5,7 @@ import { VEHICULAR_STEALTH } from "../../data/chassis";
 import { ADVANCED_BV_MODIFIERS, ARMOR_BV_MODIFIER, ARTEMIS_IDS, BV_METHOD, LAUNCHER_MUNITIONS, TARGET_MODIFIER, TARGETING_COMPUTER_IDS } from "../../data/bv";
 import { AIRBORNE_MOTIVES, VEHICLE_BV, VEHICLE_BV2_NO_BV, VEHICLE_CHASSIS_BV, motiveOf } from "../../data/vehicle";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
+import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../../data/control-systems";
 import { apocryphalIn } from "../../data/rulesets";
 import { ammoBvEntryOf, bvEntryOf, defensiveMunitionBv, launcherAmmo, munitionAmmoEntry, munitionModifier, retroStreakCap, skillMultiplier, speedFactor } from "../bv";
 import type { DerivedBv } from "../bv";
@@ -120,6 +121,7 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
       continue;
     }
     if (isModularArmor(row.id)) continue; // its points are in the armor total; it has no Battle Value of its own
+    if (own(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(row.id)) !== undefined) continue; // no value of its own: it multiplies the total, below
     // Cargo space has no Battle Value either: the book's Hephaestus example (BV v4.1 p. 308, `VEHICLE_BV2_NO_BV`) counts none for the 4 tons its base keeps.
     if (VEHICLE_BV2_NO_BV.stems.includes(stemOf(row.id))) continue;
     if (ARTEMIS_IDS[row.id] !== undefined) {
@@ -213,6 +215,9 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
   const multiplier = skillMultiplier(pilot);
   // Incendiary grenades add half the launcher's BV to the unit's base BV, before the skill multiplier (TO:AUE p. 198: a doubtful reading, the book names one-shot weapons).
   if (grenades > 0) lines.push({ label: "Incendiary grenades", value: tidy(grenades), note: "half each launcher's BV, added to the base BV (a doubtful reading of TO:AUE p. 198)" });
-  const total = roundHalfUp((defensive + offensive + grenades) * multiplier);
+  // A robotic or drone control system multiplies the whole BV (IO:AE p. 190); one drives a unit, so the lowest of those it carries.
+  const controlSystem = record.mounts.reduce((least, m) => Math.min(least, (m.equipmentId === null ? undefined : own(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(m.equipmentId))) ?? 1), 1);
+  if (controlSystem !== 1) lines.push({ label: "Control system", value: controlSystem, note: "robotic or drone control system: the whole Battle Value (IO:AE p. 190)" });
+  const total = roundHalfUp((defensive + offensive + grenades) * controlSystem * multiplier);
   return { total, defensive: tidy(defensive), offensive: tidy(offensive), skillMultiplier: multiplier, lines, unvalued, complete: unvalued.length === 0, ...(derivedItems.length === 0 ? {} : { derived, derivedItems }) };
 }

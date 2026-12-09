@@ -1,7 +1,7 @@
 // What the .blk readers and writers share (the combat vehicle's, ../vehicle/blk.ts, and the Support Vehicle's, ../support-vehicle/blk.ts): MegaMek's
 // block format, one <Tag> ... </Tag> block per fact, and its cargo bay transporters.
 
-/** Every <Tag> block, by its tag in lower case, as its lines (trimmed, the empty ones dropped). */
+/** Every <Tag> block, by its tag in lower case, as its lines (trimmed, the empty ones dropped). A tag written twice keeps its first block, as MegaMek's reader does. */
 export function readBlocks(text: string): Map<string, string[]> {
   const blocks = new Map<string, string[]>();
   let open: string | undefined;
@@ -11,7 +11,7 @@ export function readBlocks(text: string): Map<string, string[]> {
     if (line.startsWith("#") && open === undefined) continue;
     const close = /^<\/(.+)>$/.exec(line);
     if (close && open !== undefined && close[1]?.toLowerCase() === open) {
-      blocks.set(open, lines);
+      if (!blocks.has(open)) blocks.set(open, lines);
       open = undefined;
       continue;
     }

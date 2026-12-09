@@ -47,6 +47,7 @@ import {
   WEAPON_BV,
 } from "../data/bv";
 import { BV1_LEVEL_THREE } from "../data/bv1";
+import { CONTROL_SYSTEM_BV_MULTIPLIERS } from "../data/control-systems";
 import { oneShotId } from "../data/equipment/one-shot";
 import { apocryphalIn } from "../data/rulesets";
 import type { BvGroup, BvOptions } from "../data/bv";
@@ -135,7 +136,8 @@ export interface BvResult {
     /** Battle Value 1 only: the heat adjustment's X and Y and their sum, present when maximum potential heat exceeds the heat sink capacity. */
     heatAdjusted?: { x: number; y: number; rating: number };
   };
-  modifiers: { smallCockpit: boolean; torsoCockpit: boolean; tsm: boolean; industrialTsm: boolean; noFireControl: boolean };
+  /** `controlSystem`: the robotic or drone control system's multiplier on the whole BV (IO:AE p. 190), where the unit carries one. */
+  modifiers: { smallCockpit: boolean; torsoCockpit: boolean; tsm: boolean; industrialTsm: boolean; noFireControl: boolean; controlSystem?: number };
   unvalued: Unvalued[];
   /** Items of the record that an older edition lists and this one dropped, each valued by a derived rule (plan 1998, reading 2). */
   derivedItems?: string[];
@@ -740,7 +742,8 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       derived.push({ name: row.name, points: 0, working: "no significant effect on Battle Value (Maximum Tech, Revised p. 90)", cites: [{ book: BV1_LEVEL_THREE.book, page: BV1_LEVEL_THREE.pages.general }] });
       derivedItems.push(row.name);
       continue;
-    } else if (!entry && !LAM_BV.fuelSlotIds.includes(row.id) && own(CASE_ROWS, row.id) === undefined) unlisted({ mount, row }, "the books print no Battle Value for it");
+    } else if (own(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(row.id)) !== undefined) continue; // no value of its own: it multiplies the total, below
+    else if (!entry && !LAM_BV.fuelSlotIds.includes(row.id) && own(CASE_ROWS, row.id) === undefined) unlisted({ mount, row }, "the books print no Battle Value for it");
   }
 
   // Industrial TSM counts the tonnage 1.15 times (v4.1, Calculate Weapon Battle Rating, step 8); it is not TSM for movement or physical damage.
@@ -762,7 +765,9 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   if (chassis.cockpit === "vrpp") note(undefined, "Virtual Reality Piloting Pod", "whether the torso-mounted cockpit's armor and final factors apply to it is not stated (IO:AE p. 190)");
   const kits = items.reduce((product, i) => product * (own(BV_RULE_ITEMS.finalMultiplier.multipliers, i.row.id) ?? 1), 1);
   // A drone operating system: the final BV is multiplied by 0.95 and no cockpit modifier applies (TO:AUE p. 193).
-  const sum = (defensiveRating + offensiveRating) * (drone ? BV_RULE_ITEMS.drone.finalFactor : (smallCockpit ? BV_METHOD.smallCockpit : 1) * (torsoCockpit ? TORSO_COCKPIT_BV.finalFactor : 1) * (interfaceCockpit ? INTERFACE_COCKPIT_BV.finalFactor : 1)) * kits;
+  // A robotic or drone control system multiplies the whole BV (IO:AE p. 190); one drives a unit, so the lowest of those it carries.
+  const controlSystem = items.reduce((least, i) => Math.min(least, own(CONTROL_SYSTEM_BV_MULTIPLIERS, stemOf(i.row.id)) ?? 1), 1);
+  const sum = (defensiveRating + offensiveRating) * (drone ? BV_RULE_ITEMS.drone.finalFactor : (smallCockpit ? BV_METHOD.smallCockpit : 1) * (torsoCockpit ? TORSO_COCKPIT_BV.finalFactor : 1) * (interfaceCockpit ? INTERFACE_COCKPIT_BV.finalFactor : 1)) * kits * controlSystem;
   const baseBv = roundHalfUp(sum);
   // Pilot interfaces take steps off the skills for the lookup (once per unit), never below 0.
   const steps = [SKILL_MODIFIERS.cockpits[chassis.cockpit], ...[...new Set(items.map((i) => i.row.id))].map((id) => SKILL_MODIFIERS.items[id])].filter((x) => x !== undefined);
@@ -800,7 +805,7 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
       speedFactor: speed,
       rating: tidy(offensiveRating),
     },
-    modifiers: { smallCockpit, torsoCockpit, tsm, industrialTsm, noFireControl },
+    modifiers: { smallCockpit, torsoCockpit, tsm, industrialTsm, noFireControl, ...(controlSystem === 1 ? {} : { controlSystem }) },
     unvalued,
     ...(derivedItems.length === 0 ? {} : { derivedItems, derived }),
     zeroByRule,
