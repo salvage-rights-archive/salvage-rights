@@ -7,6 +7,7 @@ import type { EditionCost } from "./cost-master-rules";
 import { MASTER_RULES_REVISED_UNITS } from "./master-rules-units";
 import type { EditionUnits } from "./master-rules-units";
 import type { RulesLevel } from "./chassis";
+import type { TechBase } from "../rules/mech";
 import type { SheetHeat } from "./sheet";
 
 /** How the book builds a combat vehicle where it differs from TechManual (pp. 126-129, and the Equipment chapter's "Vehicles" paragraphs). The vehicle code reads this through
@@ -34,6 +35,9 @@ export interface EditionVehicleRules {
   ammoLot: { tons: number; machineGunTons: number; page: number };
   /** All the ammunition for one class of weapon counts as one item, however many bins or tons (p. 126). */
   ammoItems: "per-class";
+  /** Set where the book gives a vehicle's Artemis IV an item of its own: the Rules of Warfare, whose pages print no "not a separate item"
+   * sentence (owner ruling 33). Absent: the 1998 book's reading, that it is not a separate item (p. 126), which the catalog's `by.vehicle` carries. */
+  artemisAsItem?: true;
   /** Catalog id stems (no `-is` or `-clan`) the book gives a BattleMech alone, with the page that says so: a vehicle may not mount them (the Equipment chapter says its items are for BattleMechs
    * and vehicles "except where otherwise indicated", p. 130). */
   mechOnly: { what: string; stems: string[]; page: number }[];
@@ -41,8 +45,9 @@ export interface EditionVehicleRules {
   heatSinkField: { stems: string[]; page: number };
   /** Heavy Gauss rifle (p. 138): a conventional vehicle takes it in the front or the rear alone, and only a fusion engine may power it. */
   heavyGauss?: { stems: string[]; places: string[]; page: number };
-  /** OmniVehicles. The book applies the OmniMech pod rules to them (p. 129) and lets any of its seven types be one (p. 127). */
-  omni: {
+  /** OmniVehicles. The book applies the OmniMech pod rules to them (p. 129) and lets any of its seven types be one (p. 127). Absent: the book
+   * has no OmniVehicle rules, and a vehicle is built as a standard one (the Rules of Warfare, audit A s.1). */
+  omni?: {
     /** The page of the Omni rules: pods, and a turret designed for a maximum tonnage whose weight is fixed (p. 129). */
     page: number;
     /** What a turret of a fixed weight holds, as a multiple of that weight: the book's example is a 2-ton turret with up to 20 tons of equipment in it (p. 129). */
@@ -190,8 +195,10 @@ export interface EditionRules {
   /** The manufacturer the book's engine table prints beside each rating (Fourth Edition, Fusion Engine Table, r.p41), by rating; a table with no
    * manufacturer column has none (owner ruling 27, 2026-12-03). */
   engineMakers?: Record<number, string>;
-  /** The book's only way of balancing forces, where it has no Battle Value (Fourth Edition p. 38: an agreed tonnage limit): what a screen says in place of a figure, and the page. Absent: the book has a balance figure. */
-  balance?: { kind: "tonnage"; page: number };
+  /** The book's only way of balancing forces, where it has no Battle Value: an agreed tonnage limit (Fourth Edition p. 38) or a Combat Value
+   * printed on its record sheets with no method (Rules of Warfare p. 102). What a screen says in place of a figure, and the page. Absent: the
+   * book has a balance figure of its own. */
+  balance?: { kind: "tonnage" | "combat-value"; page: number };
   /** false: the book marks no levels and nothing asks for one (a thing it lists is allowed, whatever level the record carries). "by-list": a record has a level, and the level of a thing is the one the
    * book that lists it gives (`Ruleset.equipment` and `Ruleset.parts`): the Master Rules book is Level Two (p. 6) and Maximum Tech, Revised is Level Three (its p. 6). */
   levels: false | "by-list";
@@ -225,6 +232,12 @@ export interface EditionRules {
   checkPages: Record<string, number>;
   /** Check ids that do not apply: what they check is not in the book. */
   checksOff: string[];
+  /** Items the book lets split between two locations beside the catalog rows that say `splittable`, by catalog id stem: the Rules of Warfare
+   * p. 102 names the Long Tom among the artillery that may split, where the 1998 book's list (p. 120) does not. */
+  splitExtra?: string[];
+  /** The only items the book lets split between two locations, by catalog id stem, where it allows fewer than the catalog marks
+   * (BattleTech, Third Edition p. 43: the AC/20 alone). Absent: every row the catalog marks `splittable`, plus `splitExtra`. */
+  splitOnly?: string[];
   /** Its cost tables (pp. 149-151): their pages, and the prices that differ from the current ones (data/cost-master-rules.ts). */
   cost: EditionCost;
   /** The edition whose cost tables price this one's units, where its own book prints none: the Fourth Edition prints one price on each of its box's
@@ -240,10 +253,34 @@ export interface EditionRules {
   /** The fixed infantry and battle armor entries the book offers in place of construction (data/master-rules-units.ts). Absent: those families are built. */
   units?: EditionUnits;
   /** What the book says of Omni units: the page of its rules, and whether it asks for a Primary and at least one Alternate (TechManual p. 20 does; this book does not). Absent: TechManual's. */
-  omni?: { page: number; alternateRequired: boolean };
-  /** The ready-made designs the edition's own box prints on record sheets, as figures a screen sorts and shows: the Fourth Edition's
-twenty-four 'Mechs (plan fourth-edition, task 3). Absent: the edition's box prints none. */
+  omni?: {
+    page: number;
+    alternateRequired: boolean;
+    /** The tech bases the book builds Omnis for, where it builds them for fewer than all: the Rules of Warfare ties the Omni choice to Clan
+     * technology (p. 99), and `techBasePage` is that page. Absent: any base, as the current books and 1998 have it. */
+    techBases?: TechBase[];
+    techBasePage?: number;
+  };
+  /** How the book builds its simplified fighter, where it prints such a system (Rules of Warfare p. 70): three weight classes, every weapon
+   * forward, a ton of ammunition a weapon, and no heat sinks or control components. Absent: the edition has no such system. */
+  fighter?: EditionFighterRules;
+  /** The ready-made designs the edition's own book prints, as figures a screen sorts and shows: the Fourth Edition's twenty-four 'Mechs
+   * (plan fourth-edition, task 3), the Third Edition's fourteen (plan third-edition, task 5) and the Rules of Warfare's nineteen. Absent:
+   * the edition prints none. */
   readyMade?: readonly ReadyMadeDesign[];
+}
+
+/** A one-page fighter system, as the Rules of Warfare prints it (p. 70): a weight class fixes the armor, the item tons and the bombs, and
+ * nothing else is assigned. Read on the page images (rules-of-warfare-audit-A.md s.9). */
+export interface EditionFighterRules {
+  /** The page the classes and their figures are printed on. */
+  page: number;
+  /** Light, Medium and Heavy: the fuselage's armor points, the tons of weapons and equipment each may mount, and its bombs. */
+  classes: readonly { id: "light" | "medium" | "heavy"; name: string; armor: number; tons: number; bombs: number }[];
+  /** The tons of ammunition every weapon that uses any must carry (p. 70). */
+  ammoTons: number;
+  /** Items the system does not assign, by catalog id stem: its heat sinks, control components "and other such items" (p. 70). */
+  noParts: readonly { what: string; stems: readonly string[] }[];
 }
 
 /** A design the edition's box prints on a record sheet, recorded as figures only: nothing of the sheet's text or art.
@@ -256,10 +293,19 @@ export interface ReadyMadeDesign {
   name: string;
   /** The name variants the summary cards and scenarios print, where they differ. */
   aliases?: readonly string[];
-  /** The page of the box's sheets PDF (the sheets print no number). */
+  /** The page of the design (the box's sheets PDF, which prints no number, or the design's printed page). */
   sheet: number;
-  year: number;
-  cost: number;
+  /** The year the design prints beside its technology base: a field to sort by, never a date the availability check reads (ruling 29).
+   * Absent where the book prints no year (the Rules of Warfare's pages). */
+  year?: number;
+  /** The C-bill total the design's sheet prints. Absent: the book prints no price. */
+  cost?: number;
+  /** What the design is (default the Fourth Edition's 'Mechs). */
+  family?: "mech" | "omni" | "vehicle";
+  /** The book the design is printed in (default the Fourth Edition's box). */
+  book?: string;
+  /** The other printing of the same design, where a second book prints it too. */
+  also?: { book: string; sheet: number };
   /** What the sheet prints where the app holds the table's figure instead, in our words. */
   slips?: readonly string[];
 }
@@ -291,7 +337,7 @@ export const MASTER_RULES_REVISED_RULES: EditionRules = {
     { what: "TAG", stems: ["tag", "light-tag"], page: 147 },
     { what: "targeting computer", stems: ["targeting-computer"], page: 148 },
   ],
-  typePages: { mech: 115, omnimech: 129 },
+  typePages: { mech: 115, omnimech: 129, vehicle: 127 },
   omni: { page: 129, alternateRequired: false },
   checkPages: {
     // The total weight "may not exceed or fall short" of the tonnage (p. 116); an OmniMech's pods may not weigh more than its pod space (p. 129).

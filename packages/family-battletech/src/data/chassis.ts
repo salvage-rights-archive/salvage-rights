@@ -1600,6 +1600,25 @@ const TM_P = (page: number): Cite => ({ book: "TechManual", page });
  * (pp. 117-118), standard and endo steel structure (p. 116), standard, ferro-fibrous and stealth armor (p. 119), single and double heat
  * sinks (p. 118), MASC and triple-strength myomer (pp. 122-123), and the biped and four-legged bodies (pp. 82, 115). Read against the pages. */
 export const PARTS_IN_EDITION: Record<string, readonly (readonly [part: string, page: number])[]> = {
+  // BattleTech, Third Edition (1992): the standard engine (its table, p. 44), gyro, cockpit, structure, armor, single heat sink, myomer and
+  // the biped body (pp. 42-43). It has no XL or Light engine, no endo steel, no ferro-fibrous, no double sinks and no quad.
+  "third-edition": [
+    ["engine:standard", 44], ["gyro:standard", 42], ["cockpit:standard", 42],
+    ["structure:standard", 42], ["armor:standard", 43], ["heatSink:single", 43],
+    ["myomer:standard", 42], ["configuration:biped", 42],
+  ],
+  // BattleTech Compendium: The Rules of Warfare: standard, XL and Clan XL engines (pp. 103, 122), gyro and cockpit (p. 100), standard and
+  // endo steel structure (pp. 100-101), standard and ferro-fibrous armor (pp. 101, 116), single and double heat sinks (pp. 101, 117), MASC and
+  // triple-strength myomer (pp. 119, 121), and the biped and four-legged bodies (pp. 99, 87). It has no Light engine, stealth armor or ProtoMech.
+  "rules-of-warfare": [
+    ["engine:standard", 103], ["engine:xl", 122], ["engine:xl-clan", 122],
+    ["gyro:standard", 100], ["cockpit:standard", 100],
+    ["structure:standard", 100], ["structure:endo-steel", 101], ["structure:endo-steel-clan", 101],
+    ["armor:standard", 101], ["armor:ferro-fibrous", 116], ["armor:ferro-fibrous-clan", 116],
+    ["heatSink:single", 101], ["heatSink:double", 117], ["heatSink:double-clan", 117],
+    ["myomer:standard", 100], ["myomer:masc", 119], ["myomer:masc-clan", 119], ["myomer:tsm", 121],
+    ["configuration:biped", 99], ["configuration:quad", 87],
+  ],
   "master-rules-revised": [
     ["engine:standard", 117], ["engine:light", 118], ["engine:xl", 118], ["engine:xl-clan", 118],
     ["gyro:standard", 118],

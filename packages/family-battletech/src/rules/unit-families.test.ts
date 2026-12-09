@@ -43,8 +43,8 @@ describe("which families an edition builds", () => {
       expect(copyTargets("bcr-tm", family).map((e) => e.id), family).toEqual([TW]);
     }
     // Battle armor is a unit type of Master Rules, Revised too (its book lists the suits), so it may be copied there.
-    expect(copyTargets(TW, "battlearmor").map((e) => e.id)).toEqual(["bcr-tm", MR, "master-rules-1998"]);
-    expect(copyTargets("bcr-tm", "battlearmor").map((e) => e.id)).toEqual([TW, MR, "master-rules-1998"]);
+    expect(copyTargets(TW, "battlearmor").map((e) => e.id)).toEqual(["bcr-tm", MR, "master-rules-1998", "rules-of-warfare"]);
+    expect(copyTargets("bcr-tm", "battlearmor").map((e) => e.id)).toEqual([TW, MR, "master-rules-1998", "rules-of-warfare"]);
   });
   it("has no second list on the ruleset", () => {
     expect(Object.keys(rulesetOf(MR))).not.toContain("unitTypes");
@@ -60,10 +60,12 @@ describe("one flag moves every reader", () => {
     if (omni) omni.ready = true;
   });
   it("the new-unit form and the copy list follow a family's flag", () => {
-    expect([familyOffered(MR, "infantry"), copyTargets(TW, "infantry").map((e) => e.id)]).toEqual([true, ["bcr-tm", MR, "master-rules-1998"]]);
+    expect([familyOffered(MR, "infantry"), copyTargets(TW, "infantry").map((e) => e.id)]).toEqual([true, ["bcr-tm", MR, "master-rules-1998", "rules-of-warfare"]]);
+    expect(copyTargets("rules-of-warfare", "infantry").map((e) => e.id)).toContain(MR);
     infantry!.ready = false;
     // Master Rules (1998) declares its own readiness when it is derived from this edition's (diff.notReady), so the flip made here is Master Rules, Revised's alone.
-    expect([familyOffered(MR, "infantry"), copyTargets(TW, "infantry").map((e) => e.id)]).toEqual([false, ["bcr-tm", "master-rules-1998"]]);
+    // Master Rules (1998) and the Rules of Warfare declare their own readiness, so the flip made here is Master Rules, Revised's alone.
+    expect([familyOffered(MR, "infantry"), copyTargets(TW, "infantry").map((e) => e.id)]).toEqual([false, ["bcr-tm", "master-rules-1998", "rules-of-warfare"]]);
   });
   it("the unit-type check, the type choice and the copy's list of what is missing follow an OmniMech's flag", () => {
     const record = bipedRecord({ editionId: MR, unitType: "omnimech", techBase: "inner-sphere", year: null, rulesLevel: "standard" });
@@ -79,12 +81,12 @@ describe("where a unit may be copied", () => {
   it("offers only the editions that build the unit's family", () => {
     const ids = (from: string, family: string) => copyTargets(from, family).map((e) => e.id);
     // Master Rules (1998) builds the 'Mech and the OmniMech too (plan 1998, task 10), the vehicle too (task 11) and infantry and battle armor too (task 12).
-    expect(ids(TW, "mech")).toEqual(["bcr-tm", MR, "master-rules-1998", "fourth-edition"]);
-    expect(ids(TW, "omnimech")).toEqual(["bcr-tm", MR, "master-rules-1998"]);
-    expect(ids(MR, "mech")).toEqual([TW, "bcr-tm", "master-rules-1998", "fourth-edition"]);
-    expect(ids("master-rules-1998", "mech")).toEqual([TW, "bcr-tm", MR, "fourth-edition"]);
-    expect(ids(TW, "vehicle")).toEqual(["bcr-tm", MR, "master-rules-1998"]);
-    expect(ids(MR, "vehicle")).toEqual([TW, "bcr-tm", "master-rules-1998"]);
+    expect(ids(TW, "mech")).toEqual(["bcr-tm", MR, "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition"]);
+    expect(ids(TW, "omnimech")).toEqual(["bcr-tm", MR, "master-rules-1998", "rules-of-warfare"]);
+    expect(ids(MR, "mech")).toEqual(["bcr-tm", TW, "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition"]);
+    expect(ids("master-rules-1998", "mech")).toEqual(["bcr-tm", TW, MR, "fourth-edition", "rules-of-warfare", "third-edition"]);
+    expect(ids(TW, "vehicle")).toEqual(["bcr-tm", MR, "master-rules-1998", "rules-of-warfare"]);
+    expect(ids(MR, "vehicle")).toEqual(["bcr-tm", TW, "master-rules-1998", "rules-of-warfare"]);
   });
 });
 

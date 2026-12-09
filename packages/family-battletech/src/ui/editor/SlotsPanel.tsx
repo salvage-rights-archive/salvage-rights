@@ -4,7 +4,8 @@
 import { Fragment, useEffect, useRef, useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
-import { bodyOf, canSplitBetween, locationName, mountCanFireRear, slotsTaken, splitOf } from "../../rules/mech";
+import { bodyOf, canSplitBetween, locationName, maySplitRow, mountCanFireRear, slotsTaken, splitOf } from "../../rules/mech";
+import { rulesetOf } from "../../data/rulesets";
 import type { Layout, LocationCode, MechRecord, Mount, SlotCell } from "../../rules/mech";
 import { Changed, NumberField, mountDomId } from "../EditorPage";
 import { hostRule } from "../../rules/checks";
@@ -147,7 +148,8 @@ export default function SlotsPanel({
    * Choosing a location puts there what does not fit from the weapon's first slot to the end of its own location, at least one slot. */
   const splitControls = (mount: Mount) => {
     const split = splitOf(mount);
-    if (!mount.location || (!split && catalog.byId(mount.equipmentId ?? "")?.splittable !== true)) return null;
+    const row = catalog.byId(mount.equipmentId ?? "");
+    if (!mount.location || (!split && !(row !== undefined && maySplitRow(row, rulesetOf(record.editionId).rules)))) return null;
     const own = mount.location;
     const taken = slotsTaken(mount, record, catalog.factsOf);
     const adjacent = layout.locations.filter((loc) => canSplitBetween(own, loc));

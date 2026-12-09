@@ -124,7 +124,7 @@ describe("the cites under the 1998 book", () => {
 
   it("cites the Omni rules p. 120, as the book prints them with the construction chapter's second page", () => {
     const rules = rulesetOf(MR98).rules;
-    expect(rules?.vehicle?.omni.page).toBe(120);
+    expect(rules?.vehicle?.omni?.page).toBe(120);
     expect(rules?.vehicle?.checkPages["omni-turret-capacity"]).toBe(120);
     expect(rules?.vehicle?.checkPages["omni-overweight"]).toBe(120);
   });

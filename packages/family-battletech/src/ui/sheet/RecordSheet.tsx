@@ -99,7 +99,7 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
         <WarriorData rect={quadvee ? QUADVEE_RECTS.warrior : RECTS.warrior} {...(quadvee ? { gunner: true } : {})} {...(facts.gothic ? { gothic: facts.gothic } : {})} {...(pilot ? { pilot } : {})} />
         <UnitPicture rect={quadvee ? QUADVEE_RECTS.picture : RECTS.picture} record={record} label={`${name}, unit picture`} />
         <ArmorDiagram rect={RECTS.armor} record={record} catalog={catalog} points={facts.points} />
-        <CriticalTable rect={RECTS.critical} record={record} layout={facts.layout} labels={facts.ammoSlots} fixed={facts.fixedMounts} />
+        <CriticalTable rect={RECTS.critical} record={record} layout={facts.layout} labels={facts.ammoSlots} fixed={facts.fixedMounts} {...(facts.combat === undefined ? {} : { combat: facts.combat })} />
         <StructureDiagram rect={RECTS.structure} record={record} catalog={catalog} points={facts.points} />
         <HeatScale rect={RECTS.scale} heat={heat} />
         <HeatData rect={RECTS.heat} facts={facts} heat={heat} />

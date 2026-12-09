@@ -53,6 +53,7 @@ import { openProtoStorage } from "./protomech/storage";
 import { MOTIVES } from "../data/vehicle";
 import { newVehicleChassis, vehicleAllowed } from "../rules/vehicle/omni";
 import { newVehicleRecord } from "../rules/vehicle/vehicle";
+import type { VehicleRecord } from "../rules/vehicle/vehicle";
 import { startTons as vehicleStartTons } from "./vehicle/edit";
 import { vehicleEditorHref } from "./vehicle/routes";
 import { openVehicleStorage } from "./vehicle/storage";
@@ -181,6 +182,8 @@ export default function HomePage() {
   const [infantryType, setInfantryType] = useState<string>();
   /** Bumped when a battle armor unit is saved or deleted, so the list of them reads again. */
   const [baListed, setBaListed] = useState(0);
+  /** Bumped when a ready-made vehicle is added, so the vehicle shelf (which lists once on mount) lists again. */
+  const [vehiclesListed, setVehiclesListed] = useState(0);
   /** The year typed in the build form, as text; empty or not a year means no year, and nothing is hidden by time. */
   const [yearText, setYearText] = useState("");
   /** The era the player picked (it filled the year); empty leaves the era to the year and the tech base. */
@@ -254,10 +257,24 @@ export default function HomePage() {
     void loadCatalog().then(setCatalog, () => setProblem("We could not load the equipment list, so the box's 'Mechs cannot be listed. Try again."));
   }, [edition, catalog]);
 
-  /** Takes one of the box's ready-made 'Mechs into the player's 'Mechs: a design of this edition, under an id of its own. */
-  const addReadyMade = async (record: MechRecord) => {
+  /** Takes one of the edition's ready-made units into the player's units: a design of this edition, under an id of its own. */
+  const addReadyMade = async (made: MechRecord | VehicleRecord | OmniChassis) => {
+    if ("body" in made) {
+      if (!storage) return;
+      if ((await attempt(STORAGE_WRITE_FAILED, () => storage.saveOmni(made))) && (await reload(storage))) say(`Added ${made.name.chassis} to your OmniMechs.`);
+      return;
+    }
+    if ("motive" in made) {
+      const vehicles = await openVehicleStorage().catch(() => undefined);
+      if (!vehicles) return;
+      if (await attempt(STORAGE_WRITE_FAILED, () => vehicles.save(made))) {
+        setVehiclesListed((n) => n + 1);
+        say(`Added ${made.name.chassis} to your vehicles.`);
+      }
+      return;
+    }
     if (!storage) return;
-    if ((await attempt(STORAGE_WRITE_FAILED, () => storage.save(record))) && (await reload(storage))) say(`Added ${record.name.chassis} to your 'Mechs.`);
+    if ((await attempt(STORAGE_WRITE_FAILED, () => storage.save(made))) && (await reload(storage))) say(`Added ${made.name.chassis} to your 'Mechs.`);
   };
 
   const current = ALL_EDITIONS.find((e) => e.id === edition);
@@ -1051,7 +1068,7 @@ export default function HomePage() {
       </section>
 
       <ProtoSavedUnits />
-      <VehicleShelf />
+      <VehicleShelf key={`vehicles-${vehiclesListed}`} />
       <SvShelf />
       <SavedBattleArmor key={baListed} />
 

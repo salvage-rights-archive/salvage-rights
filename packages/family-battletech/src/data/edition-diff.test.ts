@@ -1,8 +1,21 @@
 // An edition declared as the differences from another (plan 1998, task 1), run on fixture diffs over the real Master Rules, Revised data.
 import { describe, expect, it } from "vitest";
-import { deriveList, deriveRules, mapPage, repeatsBase } from "./edition-diff";
+import { deriveList, deriveRules, deriveRuleset, mapPage, repeatsBase } from "./edition-diff";
 import type { EditionDiff, PageMap } from "./edition-diff";
+import { LEGACY_EDITIONS, deriveEdition } from "./editions";
 import { MASTER_RULES_REVISED } from "./rulesets";
+import { THIRD_EDITION } from "./third-edition";
+
+describe("a diff derived from the wrong base", () => {
+  it("is refused, for the ruleset and for the edition, so the two registries cannot disagree on an edition's base", () => {
+    // The Third Edition is declared against the Rules of Warfare; Master Rules, Revised is not its base.
+    const wrong = "third-edition is declared against rules-of-warfare, not master-rules-revised";
+    expect(() => deriveRuleset(MASTER_RULES_REVISED, THIRD_EDITION)).toThrow(wrong);
+    const revised = LEGACY_EDITIONS.find((edition) => edition.id === "master-rules-revised");
+    expect(revised?.id).toBe("master-rules-revised");
+    if (revised !== undefined) expect(() => deriveEdition(revised, THIRD_EDITION)).toThrow(wrong);
+  });
+});
 import { MASTER_RULES_REVISED_RULES } from "./master-rules";
 import type { EditionRules } from "./master-rules";
 

@@ -7,6 +7,10 @@ import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, RouterProvider, createMemoryRouter, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { MASTER_RULES_REVISED_UNITS as U } from "../data/master-rules-units";
+import { listedUnits, rulesetOf } from "../data/rulesets";
+import { loadCatalog } from "../rules/catalog";
+import { listedInfantryFacts } from "./infantry/ListedInfantrySheet";
+import { listedBaFacts } from "./battlearmor/ListedBaSheet";
 import { newListedBattleArmor, newListedInfantry } from "../rules/listed-units";
 import { newBaRecord } from "../rules/battlearmor/record";
 import type { BaRecord } from "../rules/battlearmor/record";
@@ -270,6 +274,26 @@ describe("the battle armor editor under the edition", () => {
   });
 });
 
+describe("the Rules of Warfare, which prints no Battle Value of any kind", () => {
+  it("shows none on its platoon or its suit, in the figures or the editor", async () => {
+    const ROW = "rules-of-warfare";
+    const units = listedUnits(rulesetOf(ROW))!;
+    const platoonRecord = { ...newListedInfantry(ROW, units.platoons.entries[0]!, "inner-sphere", false), id: "i1", name: { chassis: "Foot", model: "" } };
+    const suitRecord = { ...newListedBattleArmor(ROW, units.suits.entries.find((s) => s.id === "elemental")!, undefined), id: "b1", name: { chassis: "Elemental", model: "" } };
+    expect(listedInfantryFacts(platoonRecord, await loadCatalog()).join(" ")).not.toMatch(/Battle Value|\bBV\b/);
+    expect(listedBaFacts(suitRecord, await loadCatalog()).join(" ")).not.toMatch(/Battle Value|\bBV\b/);
+    await saveInfantry(platoonRecord);
+    openInfantry("i1");
+    await byId("field-listed");
+    expect(document.body.textContent).not.toMatch(/Battle Value|\bBV\b/);
+    cleanup();
+    await saveBa(suitRecord);
+    openBa("b1");
+    await byId("field-listed");
+    expect(document.body.textContent).not.toMatch(/Battle Value|\bBV\b/);
+  });
+});
+
 describe("the shelves", () => {
   it("name the book's type or suit and its troopers", async () => {
     await saveInfantry(platoonUnit("jump-srm", { techBase: "clan" }));
@@ -290,7 +314,7 @@ describe("copy to another edition", () => {
     await saveInfantry(platoonUnit("jump-laser", { techBase: "clan" }));
     openInfantry("i1");
     const dialog = await openCopy(user);
-    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules (1998)"]);
+    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules (1998)", "Rules of Warfare (1995)"]);
     expect(within(dialog).getByText(/^Portable laser/)).toBeTruthy();
     expect(within(dialog).getByText(/25 troopers/)).toBeTruthy();
     // This copy leaves things off, so the dialog does not promise to keep every part and item.
@@ -302,6 +326,8 @@ describe("copy to another edition", () => {
     await saveInfantry(platoonUnit("foot-rifle"));
     openInfantry("i1");
     const dialog = await openCopy(user);
+    // The picker runs newest first, so the copy is aimed at Total Warfare by name.
+    await user.selectOptions(within(dialog).getByLabelText("Copy to"), TW);
     await user.click(within(dialog).getByRole("button", { name: "Make the copy" }));
     await waitFor(async () => {
       const list = await (await openInfantryStorage()).list();

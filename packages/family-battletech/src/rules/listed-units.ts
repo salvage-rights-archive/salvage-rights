@@ -204,8 +204,10 @@ export function listedSuitCost(record: BaRecord, units: EditionUnits, cost: Edit
   const optionCite = options.length > 0 ? { book: cost.levelThree?.book ?? book, page: cost.levelThree?.units?.optionsPage ?? 89 } : undefined;
   const price = suit === undefined ? undefined : prices?.suits[suit.id];
   if (suit === undefined || price === undefined) return { total: undefined, lines: [], cite, ...(optionCite === undefined ? {} : { optionCite }), unpriced: [] };
-  const scaled = roundHalfUp((price / suit.troopers) * record.troopers);
-  const lines = [{ what: record.troopers === suit.troopers ? `${money(price)} C-bills for the unit` : `${money(price)} C-bills for ${String(suit.troopers)} troopers, scaled to ${String(record.troopers)}`, amount: scaled }];
+  // A book that prices the unit rather than the trooper (the Rules of Warfare, p. 69 with p. 123, ruling 34) charges the same figure for one soldier or five.
+  const perUnit = prices?.suitPricePerUnit === true;
+  const scaled = perUnit ? price : roundHalfUp((price / suit.troopers) * record.troopers);
+  const lines = [{ what: perUnit ? `${money(price)} C-bills for the unit, however many troopers` : record.troopers === suit.troopers ? `${money(price)} C-bills for the unit` : `${money(price)} C-bills for ${String(suit.troopers)} troopers, scaled to ${String(record.troopers)}`, amount: scaled }];
   let total = scaled;
   for (const o of options) {
     if (typeof o.cost === "object" && "times" in o.cost) {

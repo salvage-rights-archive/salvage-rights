@@ -52,7 +52,7 @@ const said = (record: VehicleRecord, check: string, level?: Finding["level"]) =>
 describe("the edition's Omni rules are data on its vehicle rules (p. 129)", () => {
   it("name the page, the turret's tenfold capacity, and no cost factor", () => {
     expect(rulesetOf(MR).rules?.vehicle?.omni).toEqual({ page: 129, turretCapacity: 10, turretCountsAmmo: false, costFactor: false });
-    expect(MASTER_RULES_REVISED_RULES.vehicle?.omni.page).toBe(129);
+    expect(MASTER_RULES_REVISED_RULES.vehicle?.omni?.page).toBe(129);
   });
   it("offer an OmniVehicle of each of the seven types the book builds, and of no other", () => {
     for (const motive of ["tracked", "wheeled", "hover", "hydrofoil", "naval", "submarine", "vtol"]) expect(vehicleAllowed({ motive, editionId: MR }).ok, motive).toBe(true);

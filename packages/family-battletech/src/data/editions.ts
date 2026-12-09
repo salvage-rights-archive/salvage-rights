@@ -4,6 +4,8 @@ import { MECH_TYPES } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
+import { RULES_OF_WARFARE as RULES_OF_WARFARE_DIFF } from "./rules-of-warfare";
+import { THIRD_EDITION as THIRD_EDITION_DIFF } from "./third-edition";
 import type { GameId } from "./rulesets";
 
 export interface Edition {
@@ -30,12 +32,18 @@ export interface Edition {
  * names are dropped, and the types it builds stay not ready until the rules are. One book is both the play and the construction
  * book, as Master Rules is. */
 export function deriveEdition(base: Edition, diff: EditionDiff): Edition {
+  // The same guard as `deriveRuleset`'s: the edition and its ruleset are derived in two places, and both must take the base the diff names.
+  if (base.id !== diff.base) throw new Error(`${diff.edition} is declared against ${diff.base}, not ${base.id}`);
   const dropped = new Set(diff.unitTypes?.minus ?? []);
   const kept = diff.unitTypes?.only === undefined ? undefined : new Set(diff.unitTypes.only);
   const notReady = new Set(diff.notReady ?? []);
-  const unitTypes = base.unitTypes
-    .filter((unit) => !dropped.has(unit.id) && (kept === undefined || kept.has(unit.id)))
-    .map((unit) => ({ ...unit, ready: !notReady.has(unit.id) }));
+  const unitTypes = [
+    ...base.unitTypes
+      .filter((unit) => !dropped.has(unit.id) && (kept === undefined || kept.has(unit.id)))
+      .map((unit) => ({ ...unit, ready: !notReady.has(unit.id) })),
+    // A family the base has none of, which this book builds: the Rules of Warfare's own fighter system (p. 70).
+    ...(diff.newUnitTypes ?? []).map(({ id, name }) => ({ id, name, ready: !notReady.has(id) })),
+  ];
   const ready = new Set(unitTypes.filter((unit) => unit.ready).map((unit) => unit.id));
   return {
     id: diff.edition,
@@ -79,7 +87,7 @@ export const EDITIONS: Edition[] = [
     id: "bcr-tm",
     game: "classic",
     name: "Core Rulebook (BCR) / TechManual",
-    books: [{ role: "play", title: "BattleTech Core Rulebook", printing: "2026, first printing", errata: "v0.1 (10 August 2026)" }, TECHMANUAL],
+    books: [{ role: "play", title: "BattleTech Core Rulebook", printing: "2026, first printing", errata: "v0.2 (3 November 2026)" }, TECHMANUAL],
     unitTypes: UNIT_TYPES,
   },
 ];
@@ -117,12 +125,24 @@ const MASTER_RULES_REVISED_EDITION: Edition = {
   ownUnitTypes: true,
 };
 const MASTER_RULES_1998_EDITION = deriveEdition(MASTER_RULES_REVISED_EDITION, MASTER_RULES_1998_DIFF);
-export const LEGACY_EDITIONS: Edition[] = [MASTER_RULES_REVISED_EDITION, MASTER_RULES_1998_EDITION, deriveEdition(MASTER_RULES_1998_EDITION, FOURTH_EDITION_DIFF)];
-/** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready, the older ones by the publication of their book,
- * newest first (the `BOOKS` dates, so the picker's order follows the books and not the order of the list here). */
+// Newest first: the 1998 book, the Fourth Edition (1996) and the Compendium (1995). The Rules of Warfare builds the BattleMech alone so far, so its
+// other unit types wait for their slices (plan rules-of-warfare).
+// The picker names the Compendium by its short title (owner ruling 37); a finding still cites the book's full title.
+const RULES_OF_WARFARE_EDITION: Edition = { ...deriveEdition(MASTER_RULES_1998_EDITION, RULES_OF_WARFARE_DIFF), name: "Rules of Warfare (1995)" };
+export const LEGACY_EDITIONS: Edition[] = [
+  MASTER_RULES_REVISED_EDITION,
+  MASTER_RULES_1998_EDITION,
+  deriveEdition(MASTER_RULES_1998_EDITION, FOURTH_EDITION_DIFF),
+  RULES_OF_WARFARE_EDITION,
+  // BattleTech, Third Edition (1992): the Compendium's next older neighbour, one book for play and construction (plan third-edition).
+  deriveEdition(RULES_OF_WARFARE_EDITION, THIRD_EDITION_DIFF),
+];
+/** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready, the newest rules first and then
+ * down by the publication of their books (the `BOOKS` dates, so the picker's order follows the books and not the order of the list here).
+ * The Core Rulebook is the newer play book, so it comes before Total Warfare. */
 export const offeredEditions = (): Edition[] => {
   const date = (edition: Edition) => latestDate(edition.books[0]?.title ?? "") ?? "";
-  return [...EDITIONS, ...LEGACY_EDITIONS.filter((e) => e.unitTypes.some((u) => u.ready)).sort((a, b) => date(b).localeCompare(date(a)))];
+  return [...EDITIONS, ...LEGACY_EDITIONS.filter((e) => e.unitTypes.some((u) => u.ready))].sort((a, b) => date(b).localeCompare(date(a)));
 };
 /** Every edition of every game, for lookups by id. */
 export const ALL_EDITIONS: Edition[] = [...EDITIONS, ...LEGACY_EDITIONS, ...GOTHIC_EDITIONS];
@@ -181,20 +201,23 @@ export function bvHint(editionIds: readonly (string | undefined)[], unitType?: s
  * reader to it is on p. 30), its physical weapons are the hatchet and the sword (p. 41), and its damage transfer is the
  * "Transferring Damage" rule (p. 35). */
 export const PLAY_RULES: { id: string; what: string; pages: Record<string, string>; differs?: string }[] = [
-  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252", "master-rules-revised": "121-123", "fourth-edition": "45" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
-  { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102", "master-rules-revised": "47", "fourth-edition": "12 and 32" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
-  { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103", "master-rules-revised": "47-48", "fourth-edition": "32-33" } },
-  { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68", "master-rules-revised": "33", "fourth-edition": "22" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
-  // The Fourth Edition's own play tables: no other edition's book is read for these, so each is given by its own book's page and prints under no other edition.
-  { id: "consciousness", what: "consciousness rolls", pages: { "fourth-edition": "10" } },
+  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252", "master-rules-revised": "121-123", "fourth-edition": "45", "third-edition": "44", "rules-of-warfare": "104-106" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
+  { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102", "master-rules-revised": "47", "fourth-edition": "12 and 32", "third-edition": "20", "rules-of-warfare": "53" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
+  { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103", "master-rules-revised": "47-48", "fourth-edition": "32-33", "third-edition": "20-22", "rules-of-warfare": "53-55" } },
+  { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68", "master-rules-revised": "33", "fourth-edition": "22", "third-edition": "16", "rules-of-warfare": "37" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
+  // A play table read on each edition's own book: each edition is given its own book's page and prints under no other edition (the Fourth Edition's, the Third Edition's and the Rules of Warfare's consciousness rolls).
+  { id: "consciousness", what: "consciousness rolls", pages: { "fourth-edition": "10", "third-edition": "23", "rules-of-warfare": "17" } },
   { id: "hit-location", what: "hit location", pages: { "fourth-edition": "23" } },
   { id: "missile-hits", what: "missile hits", pages: { "fourth-edition": "21" } },
   { id: "piloting", what: "piloting skill rolls", pages: { "fourth-edition": "14" } },
-  { id: "masc", what: "MASC", pages: { "total-warfare": "137", "bcr-tm": "204", "master-rules-revised": "145" }, differs: "speed equal (twice Walking MP); failure follows Escalating Failure (Core Rulebook p. 180), not Total Warfare's leg criticals" },
-  { id: "tsm", what: "triple-strength myomer", pages: { "total-warfare": "143", "bcr-tm": "205", "master-rules-revised": "148" } },
+  { id: "masc", what: "MASC", pages: { "total-warfare": "137", "bcr-tm": "204", "master-rules-revised": "145", "rules-of-warfare": "119" }, differs: "speed equal (twice Walking MP); failure follows Escalating Failure (Core Rulebook p. 180), not Total Warfare's leg criticals" },
+  { id: "tsm", what: "triple-strength myomer", pages: { "total-warfare": "143", "bcr-tm": "205", "master-rules-revised": "148", "rules-of-warfare": "121-122" } },
   { id: "stealth-armor", what: "stealth armor", pages: { "total-warfare": "142", "bcr-tm": "202", "master-rules-revised": "147" } },
-  { id: "physical-weapons", what: "physical weapons", pages: { "total-warfare": "146", "bcr-tm": "81", "master-rules-revised": "41" } },
-  { id: "damage-transfer", what: "damage transfer", pages: { "total-warfare": "123", "bcr-tm": "89", "master-rules-revised": "35" } },
+  { id: "physical-weapons", what: "physical weapons", pages: { "total-warfare": "146", "bcr-tm": "81", "master-rules-revised": "41", "third-edition": "30", "rules-of-warfare": "117" } },
+  { id: "damage-transfer", what: "damage transfer", pages: { "total-warfare": "123", "bcr-tm": "89", "master-rules-revised": "35", "rules-of-warfare": "41" } },
+  // The Rules of Warfare prints average skills and a Random MechWarrior Skills Table of its own (pp. 15-17), and the Third Edition the optional
+  // table of its p. 24: no other book here has the row.
+  { id: "skills", what: "MechWarrior skills", pages: { "third-edition": "24", "rules-of-warfare": "15-17" } },
 ];
 
 /** Maps a page of the edition's base book to this edition's book, by the page map of the lineage. Set by data/rulesets.ts once
@@ -260,7 +283,7 @@ export const BOOKS: Record<string, BookDates> = {
   "Technical Readout: 3058 Upgrade": { printing: "CGL corrected second printing", printed: "2011-01", approx: true },
   // The credits page (printed p. 4) reads "Version 1.0 (May 2005), based on the 1st printing (2005) published by FanPro LLC". It is not in PUBLISHERS: a row there would change existing cite strings.
   "Maximum Tech, Revised": { printing: "FanPro 35013, PDF version 1.0", printed: "2005-05" },
-  "BattleTech Core Rulebook": { printing: "first printing", printed: "2026-05", approx: true, errata: "v0.1", errataDated: "2026-08-10" },
+  "BattleTech Core Rulebook": { printing: "first printing", printed: "2026-05", approx: true, errata: "v0.2", errataDated: "2026-11-03" },
   "Campaign Operations": { printing: "corrected fourth printing", printed: "2023-01", approx: true, errata: "v5.0", errataDated: "2024-08-22" },
   "Quick-Strike: Introductory 'Mech Cards": { printing: "2012 cards", printed: "2012-01", approx: true },
   "BattleTech Quick-Start Rules": { printing: "2021 rules", printed: "2021-01", approx: true },
@@ -278,6 +301,12 @@ export const BOOKS: Record<string, BookDates> = {
   "BattleTech Master Rules": { printing: "FASA 1707", printed: "1998-01", approx: true, errata: "FASA printings, 1 October 2000", errataDated: "2000-10-01" },
   // The Fourth Edition prints FASA 1604 and its copyright year 1996, with no month.
   "BattleTech (Fourth Edition)": { printing: "FASA 1604, 1996", printed: "1996-01", approx: true },
+  // The Third Edition prints only its copyright year (1992) on its title page; the month is a placeholder.
+  "BattleTech (Third Edition)": { printing: "FASA 1604, 1992", printed: "1992-01", approx: true },
+  // The Compendium's third printing is dated September 1995 on its credits page; CityTech, Second Edition prints only its year, so its date
+  // is the library copy's (1994-01) and the Compendium is the newer of the two books.
+  "BattleTech Compendium: The Rules of Warfare": { printing: "FASA 1691, third printing September 1995", printed: "1995-09" },
+  "CityTech, Second Edition": { printing: "FASA 1608, corrected second printing", printed: "1994-01", approx: true },
   // A scenario book: it prints only its copyright year (2020), so the month is a placeholder. Cited for the Ram Plate alone.
   "Operational Turning Points: Hanseatic Crusade": { printing: "CGL 35TP025", printed: "2020-01", approx: true },
   // The role-playing books and the house handbook, cited for infantry weapons, the infantry TAG and the SLDF armor kit. The month is a placeholder.
@@ -320,6 +349,7 @@ const PUBLISHERS: Record<string, string> = {
   "Alpha Strike Companion": "Catalyst Game Labs",
   "BattleTech Master Rules, Revised Edition": "FanPro",
   "BattleTech Master Rules": "FASA",
+  "BattleTech (Third Edition)": "FASA",
   AeroTech: "FASA",
   BattleSpace: "FASA",
   "AeroTech 2": "FASA",

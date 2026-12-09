@@ -126,7 +126,8 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
     else unpriced.push({ name: row.name, why: "its price depends on the 'Mech's engine" });
   }
   // p. 150 prints no OmniVehicle factor, so under the book a vehicle marked Omni costs as any other (the edition's `omni.costFactor`).
-  const omni = edition ? edition.rules.omni.costFactor && (options.omni ?? record.omni !== undefined) : (options.omni ?? record.omni !== undefined);
+  // A book with no OmniVehicle rules (the Rules of Warfare) has no Omni factor.
+  const omni = edition ? edition.rules.omni?.costFactor === true && (options.omni ?? record.omni !== undefined) : (options.omni ?? record.omni !== undefined);
   // A chassis modification that multiplies the final cost (the flotation hull, TO:AUE p. 219), once however many mounts name it.
   const chassisStems = new Set(record.mounts.map((m) => stemOf(m.equipmentId ?? "")).filter((s) => own(VEHICLE_CHASSIS_COST.factor, s)));
   const chassis = [...chassisStems].reduce((f, s) => f * (VEHICLE_CHASSIS_COST.factor[s] ?? 1), 1);

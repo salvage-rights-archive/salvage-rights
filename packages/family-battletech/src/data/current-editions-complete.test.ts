@@ -11,7 +11,7 @@ import { bipedRecord } from "../rules/fixtures";
 import { EDITIONS, LEGACY_EDITIONS, offeredEditions } from "./editions";
 import { buildsUnitType, rulesetOf } from "./rulesets";
 
-const NEWER = ["total-warfare", "bcr-tm", "master-rules-revised"] as const;
+const NEWER = ["bcr-tm", "total-warfare", "master-rules-revised"] as const;
 let catalog: Catalog;
 beforeAll(async () => {
   catalog = await loadCatalog();
@@ -20,8 +20,8 @@ beforeAll(async () => {
 describe("the newer Classic editions are complete", () => {
   it("offers every newer edition first, from the one list the home page select reads, then each older edition that is ready", () => {
     expect(offeredEditions().slice(0, NEWER.length).map((e) => e.id)).toEqual([...NEWER]);
-    expect(offeredEditions().slice(0, NEWER.length).map((e) => e.name)).toEqual(["Total Warfare / TechManual", "Core Rulebook (BCR) / TechManual", "Master Rules, Revised"]);
-    expect(offeredEditions().map((e) => e.id)).toEqual([...NEWER, "master-rules-1998", "fourth-edition"]);
+    expect(offeredEditions().slice(0, NEWER.length).map((e) => e.name)).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules, Revised"]);
+    expect(offeredEditions().map((e) => e.id)).toEqual([...NEWER, "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition"]);
     expect([...EDITIONS, ...LEGACY_EDITIONS].every((e) => e.game === "classic")).toBe(true);
   });
   it("gives each a play book and a construction book, the two current editions sharing TechManual", () => {

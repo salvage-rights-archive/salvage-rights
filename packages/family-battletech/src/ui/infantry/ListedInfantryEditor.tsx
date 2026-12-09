@@ -3,7 +3,7 @@
 // the book has none of them. The page holds the record's history, as the construction editor does, and every figure is the entry's.
 import { useMemo, useRef } from "react";
 import { Link } from "react-router";
-import { bvWord } from "../../data/editions";
+import { bvLabel } from "../../data/editions";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { FIELD_GUN_ID } from "../../data/infantry-tables";
 import { listedLevel, listedUnits, rulesetOf } from "../../data/rulesets";
@@ -69,7 +69,8 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
     return by === undefined ? page(units.platoons.unitsPage) : by.book === ruleset.rules?.book ? page(by.page) : `${by.book}, ${page(by.page)}`;
   };
   const troopers = entry === undefined ? undefined : startingTroopers(entry, record.techBase);
-  const label = bvWord(record.editionId, "infantry");
+  // Where the book prints no Battle Value of any kind the line is left out, and no words stand in for one (Rules of Warfare, design s.5).
+  const label = bvLabel(record.editionId, "infantry");
   const bvLevelThree = listedBv?.cites.some((c) => c.book === three?.book) === true;
   const bvCite = bvLevelThree ? `${three?.book ?? ""}, ${page(BV1_LEVEL_THREE.units.page)}` : page(pages.bv);
   const costCite = cost.cite === undefined ? page(pages.cost) : costCiteText(cost.cite, cost.optionCite, ruleset.rules?.book);
@@ -112,12 +113,12 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
               <li>{platoonName(entry)}</li>
               <li>{`${String(troopers)} troopers (${record.techBase === "clan" ? "Clan" : "Inner Sphere"} platoon, ${here(`platoon:${entry.id}`)})`}</li>
               <li>{`Movement ${platoonMoveText(entry)} (${here(`platoon:${entry.id}`)})`}</li>
-              <li>{`Damage ${String(platoonDamage(units, entry, troopers ?? 0))} at full strength (${page(units.platoons.tablesPage)})`}</li>
+              <li>{`Damage ${String(platoonDamage(units, entry, troopers ?? 0))} at full strength (${page(units.platoons.damagePage ?? units.platoons.tablesPage)})`}</li>
               {entry.weapon === "lrm" && three !== undefined && (
                 <li>{`Range modifiers by hex, 0 to ${String(three.lrmRange.length - 1)}: ${three.lrmRange.map((n) => (n > 0 ? `+${String(n)}` : String(n))).join(", ")} (${here(`platoon:${entry.id}`)})`}</li>
               )}
               <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${costCite})`}</li>
-              <li>{bv.bv === undefined ? `${label}: the book prints none.` : `${label} ${String(bv.bv)} (${bvCite})`}</li>
+              {label !== undefined && <li>{bv.bv === undefined ? `${label}: the book prints none.` : `${label} ${String(bv.bv)} (${bvCite})`}</li>}
               {bv.bv !== undefined && listedBv?.additions !== undefined && <li className="bt-readout__note">{`Includes ${listedBv.additions.map((a) => `${a.label} +${String(a.points)}`).join(", ")}`}</li>}
               {bv.bv !== undefined && listedBv?.perSquad !== undefined && (
                 <li>{`A squad: ${String(listedBv.perSquad.bv)} (the platoon's figure over its ${String(listedBv.perSquad.squads)} squads, up; ${three?.book ?? ""}, ${page(BV1_LEVEL_THREE.units.page)})`}</li>

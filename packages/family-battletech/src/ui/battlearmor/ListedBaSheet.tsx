@@ -3,7 +3,7 @@
 // each weapon that runs out, and a strip for each trooper (the suit's armor points and the trooper's own point, the last box the trooper); the Battle Armor Attack and Missiles tables with the row 12 the
 // printed form leaves out, the leg, swarm and swarm hit location tables for a suit that makes those attacks, and the suit's notes with their pages. Every field is its own text and every long text is wrapped
 // into lines inside its column. Every page is read from the entry data. Pure: it reads nothing but its props. Paper: white, black ink.
-import { bvWord } from "../../data/editions";
+import { bvLabel } from "../../data/editions";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { asksLevels, listedUnits, rulesetOf } from "../../data/rulesets";
 import { DEFAULT_LEVEL, levelRow } from "../../rules/levels";
@@ -37,11 +37,13 @@ export function listedBaFacts(record: BaRecord, catalog: Catalog): string[] {
   const costAt = cost.cite === undefined ? `p. ${String(pages?.cost ?? 0)}` : costCiteText(cost.cite, cost.optionCite, ruleset.rules?.book);
   const listedBv = listedUnits(ruleset) === undefined ? undefined : listedSuitBv1(record, listedUnits(ruleset)!);
   const bvAt = listedBv?.cites.some((c) => c.book === three?.book) === true ? `${three?.book ?? ""}, p. ${String(BV1_LEVEL_THREE.units.page)}` : `p. ${String(pages?.bv ?? 0)}`;
+  // This book prints no Battle Value of any kind, so the line is left out and no stand-in stands in for one (design s.5).
+  const bvName = bvLabel(record.editionId, "battlearmor");
   return [
     `${suit.name}, ${suit.techBase === "clan" ? "Clan" : "Inner Sphere"} technology, ${String(record.troopers)} of ${String(suit.troopers)} troopers`,
     `Movement ${suitMoveText(suit)}; armor ${String(suit.armor)} points and the trooper's own; Gunnery ${String(record.skills.gunnery)}`,
     lines.length === 0 ? "No weapon set is chosen." : `Weapons: ${lines.map((l) => `${l.count > 1 ? `${String(l.count)} x ` : ""}${l.name} (damage ${l.damage}${l.range === "" ? "" : `, range ${l.range}`})`).join("; ")}`,
-    `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (${costAt})`}; ${bvWord(record.editionId, "battlearmor")} ${bv.unvalued.length > 0 ? "not printed" : `${String(bv.total)} (${bvAt})`}`,
+    `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (${costAt})`}${bvName === undefined ? "" : `; ${bvName} ${bv.unvalued.length > 0 ? "not printed" : `${String(bv.total)} (${bvAt})`}`}`,
     ...(bv.notes ?? []),
     ...(asksLevels(ruleset) && three !== undefined ? [`Rules level: ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label}.${held.length === 0 ? "" : ` Special equipment: ${held.map((o) => o.name).join(", ")}.`}`] : []),
     ...suit.notes.map((n) => `${n.text} (p. ${String(n.page)})`),
@@ -88,7 +90,7 @@ export default function ListedBaSheet({ record, catalog }: { record: BaRecord; c
   const rowH = 78;
   const cost = unitCost(record, catalog);
   const bv = battleValue(record, catalog);
-  const bvName = bvWord(record.editionId, "battlearmor");
+  const bvShown = bvLabel(record.editionId, "battlearmor");
   const nameSize = Math.min(84, Math.floor(1020 / (Math.max(name.length, 1) * 0.62)));
 
   // Weapon rows: each takes as many lines as its longest column needs.
@@ -183,7 +185,7 @@ export default function ListedBaSheet({ record, catalog }: { record: BaRecord; c
       ))}
       {playerNote !== "" && <WrappedText x={left} y={notes.end + 20} size={24} max={1090} lineHeight={30} text={playerNote} />}
       <text x={left} y={2040} fontSize={28} fill={INK}>{cost.unpriced.length > 0 ? "Cost not printed" : `Cost ${money(cost.total)} C-bills (p. ${String(pages.cost)})`}</text>
-      <text x={left + 620} y={2040} fontSize={28} fill={INK}>{bv.unvalued.length > 0 ? `${bvName} not printed` : `${bvName} ${String(bv.total)} (p. ${String(pages.bv)})`}</text>
+      {bvShown !== undefined && <text x={left + 620} y={2040} fontSize={28} fill={INK}>{bv.unvalued.length > 0 ? `${bvShown} not printed` : `${bvShown} ${String(bv.total)} (p. ${String(pages.bv)})`}</text>}
 
       <SheetTable x={1190} y={250} w={480} title={`Battle armor attack (p. ${String(units.suits.tablesPage)})`} head={["2D6", "1", "2", "3", "4", "5"]} rows={units.suits.attack.map((row, i) => [String(i + 2), ...row.map(String)])} rowH={30} font={22} />
       <SheetTable x={1190} y={670} w={480} title={`Missiles hit (p. ${String(units.suits.tablesPage)})`} head={["2D6", "2", "4", "6", "8", "10"]} rows={units.suits.missiles.map((row, i) => [String(i + 2), ...row.map(String)])} rowH={30} font={22} />
@@ -191,7 +193,7 @@ export default function ListedBaSheet({ record, catalog }: { record: BaRecord; c
       {swarm && <SheetTable x={1190} y={swarmAt} w={480} title={`Swarm attacks (p. ${String(legPage)})`} head={["Active", "To-hit"]} rows={bandRows(units.antiMech.swarm.suit, 5)} rowH={30} font={22} />}
       {swarm && <SheetTable x={1190} y={hitAt} w={480} title={`Swarm hit location (p. ${String(swarmPage)})`} head={["2D6", "Location"]} rows={units.antiMech.swarmHits.map((loc, i) => [String(i + 2), loc])} rowH={30} font={22} />}
       {leg && <text x={1190} y={tableY + 14} fontSize={20} fill={INK}>Active: the troopers still fighting.</text>}
-      {swarm && <text x={1190} y={tableY + 40} fontSize={20} fill={INK}>{`Swarm: ${String(units.antiMech.swarm.proneOrImmobile)} against a prone or immobile 'Mech.`}</text>}
+      {swarm && units.antiMech.swarm.proneOrImmobile !== undefined && <text x={1190} y={tableY + 40} fontSize={20} fill={INK}>{`Swarm: ${String(units.antiMech.swarm.proneOrImmobile)} against a prone or immobile 'Mech.`}</text>}
       {suit.legInWater === true && !swarm && <WrappedText x={1190} y={tableY + 40} size={20} max={480} lineHeight={26} text="Leg attacks only against a target in deep water." />}
 
       <text x={40} y={H - 40} fontSize={18} fill={INK} {...squeeze(TRADEMARK_LINE, 18, 1620)}>{TRADEMARK_LINE}</text>

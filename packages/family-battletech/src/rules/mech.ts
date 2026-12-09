@@ -26,6 +26,8 @@ import {
   SUPERHEAVY,
 } from "../data/chassis";
 import type { ArmorType, ConfigurationRow, IndustrialRules, MechType, MechTypeRow, PrimitiveRules, RulesLevel, StructureRow, SuperheavyRules } from "../data/chassis";
+import type { EditionRules } from "../data/master-rules";
+import { stemOf } from "./munitions";
 import { levelThreeFor, rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import type { OmniLinkCore } from "./omni-core";
@@ -145,6 +147,13 @@ const SPLIT_PAIRS: readonly (readonly [LocationCode, LocationCode])[] = [
 ];
 export const canSplitBetween = (a: LocationCode | null, b: LocationCode | null): boolean => SPLIT_PAIRS.some(([x, y]) => (a === x && b === y) || (a === y && b === x));
 
+/** Whether the edition lets a row's item be split between two locations: the catalog's mark, the edition's extra stems, or, where the
+ * book names the only items that may (the Third Edition's AC/20, p. 43), that list alone. */
+export const maySplitRow = (row: { id: string; splittable?: boolean }, rules: EditionRules | undefined): boolean =>
+  rules?.splitOnly === undefined
+    ? row.splittable === true || (rules?.splitExtra ?? []).includes(stemOf(row.id))
+    : rules.splitOnly.includes(stemOf(row.id));
+
 /** The location whose firing arc a mount uses: its own, except that a weapon split between an arm and its side torso takes the torso's,
  * the more restrictive of the two (TechManual p.57). */
 export function arcLocation(mount: Mount): LocationCode | null {
@@ -188,6 +197,9 @@ export interface MechRecord {
   gothic?: { searchlight?: boolean };
   /** Whether the player marked this design as published by the game's publisher (rules/official.ts). Absent reads as not official. */
   official?: OfficialMark;
+  /** The figure the player types on a sheet that prints a Combat Value in place of a Battle Value (the Rules of Warfare: its p. 102 sends the
+   * player to the sheet, and the book prints no method). Only the edition whose `balance` is the Combat Value line reads it; it is never worked out. */
+  combatValue?: number;
   tons: number;
   configuration: string; // "biped" | "quad" | "tripod" | the source's own word
   chassis: {

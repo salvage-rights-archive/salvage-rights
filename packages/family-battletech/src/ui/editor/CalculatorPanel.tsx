@@ -170,7 +170,7 @@ export function useScrolls() {
   return { box, scrolls };
 }
 
-export default function CalculatorPanel({ record, catalog }: { record: MechRecord; catalog: Catalog }) {
+export default function CalculatorPanel({ record, catalog, onCombatValue }: { record: MechRecord; catalog: Catalog; onCombatValue?: (value: number | undefined) => void }) {
   const [pilot, setPilot] = useState(DEFAULT_PILOT);
   const [omniChoice, setOmni] = useState(false);
   // A configuration of an OmniMech chassis is an Omni by what it is; the box is for trying the 1.25 on any other 'Mech.
@@ -218,7 +218,7 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
     };
   }, [summary]);
 
-  const ids = { gunnery: useId(), piloting: useId(), omni: useId(), omniHint: useId() };
+  const ids = { gunnery: useId(), piloting: useId(), omni: useId(), omniHint: useId(), combatValue: useId() };
   return (
     <section ref={box} className="bt-panel bt-calc" aria-labelledby="bt-calc-heading" tabIndex={scrolls ? 0 : undefined}>
       <h2 id="bt-calc-heading">{name === undefined ? "Cost" : ruleset.cost ? `${spelled ?? name} and cost` : `${spelled ?? name}`}</h2>
@@ -249,11 +249,32 @@ export default function CalculatorPanel({ record, catalog }: { record: MechRecor
       </div>
       )}
 
+      {/* A book whose sheet carries a Combat Value and no Battle Value takes the figure the player types; nothing is worked out for it. */}
+      {balance?.kind === "combat-value" && onCombatValue !== undefined && (
+        <div className="bt-field">
+          <label htmlFor={ids.combatValue}>Combat Value</label>
+          <input
+            id={ids.combatValue}
+            type="number"
+            min={0}
+            step={1}
+            value={record.combatValue ?? ""}
+            onChange={(event) => {
+              const typed = event.target.value.trim();
+              const figure = Number(typed);
+              onCombatValue(typed === "" || !Number.isFinite(figure) ? undefined : Math.max(0, Math.floor(figure)));
+            }}
+          />
+        </div>
+      )}
+
       {name === undefined && (
         <p className="bt-hint" data-testid="balance-note">
           {balance === undefined || own === undefined
             ? "The book prints no Battle Value."
-            : `The book prints no Battle Value: it balances forces by agreed tonnage only (${bookName(own.book)}, p. ${String(balance.page)}), and the sides may not match exactly.`}
+            : balance.kind === "combat-value"
+              ? `The book prints no Battle Value: its record sheet has a Combat Value line, and the book prints no method for it (${bookName(own.book)}, p. ${String(balance.page)}).`
+              : `The book prints no Battle Value: it balances forces by agreed tonnage only (${bookName(own.book)}, p. ${String(balance.page)}), and the sides may not match exactly.`}
         </p>
       )}
 

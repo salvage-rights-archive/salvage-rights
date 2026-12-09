@@ -10,6 +10,8 @@ import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import type { MechRecord } from "../../rules/mech";
 import ReadyMadeList from "./ReadyMadeList";
+import type { ReadyMadeUnit } from "./ReadyMadeList";
+import type { VehicleRecord } from "../../rules/vehicle/vehicle";
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -21,7 +23,7 @@ const edition = (): Ruleset => rulesetOf("fourth-edition");
 describe("the box's ready-made 'Mechs", () => {
   it("lists the twenty-four, each OFFICIAL, grouped under the year its sheet prints", () => {
     const view = render(<ReadyMadeList ruleset={edition()} catalog={catalog} onAdd={() => undefined} />);
-    const years = [...new Set(designs().map((design) => design.year))].sort((a, b) => a - b);
+    const years = [...new Set(designs().map((design) => design.year).filter((year): year is number => year !== undefined))].sort((a, b) => a - b);
     expect(within(view.container).getAllByRole("heading", { level: 4 }).map((heading) => Number(heading.textContent))).toEqual(years);
     const rows = within(view.container).getAllByRole("listitem");
     expect(rows).toHaveLength(24);
@@ -47,13 +49,13 @@ describe("the box's ready-made 'Mechs", () => {
 
   it("takes one into the player's 'Mechs as a design of this edition, under an id of its own", async () => {
     const user = userEvent.setup();
-    const add = vi.fn<(record: MechRecord) => void>();
+    const add = vi.fn<(made: ReadyMadeUnit) => void>();
     const view = render(<ReadyMadeList ruleset={edition()} catalog={catalog} onAdd={add} />);
     const [addButton] = within(view.container).getAllByRole("button", { name: "Add COM-2D Commando" });
     if (addButton === undefined) throw new Error("the Commando has no Add button");
     await user.click(addButton);
     expect(add).toHaveBeenCalledTimes(1);
-    const record = add.mock.calls[0]?.[0];
+    const record = add.mock.calls[0]?.[0] as MechRecord | undefined;
     expect([record?.editionId, record?.name.model, record?.name.chassis, record?.tons]).toEqual(["fourth-edition", "COM-2D", "Commando", 25]);
     expect(record?.official?.status).toBe("official");
     // The mark names the box and the sheet, as the source note does (ruling 15).
@@ -63,14 +65,70 @@ describe("the box's ready-made 'Mechs", () => {
 
   it("builds a record from the row it is taken by, not from a place in the list", async () => {
     const user = userEvent.setup();
-    const add = vi.fn<(record: MechRecord) => void>();
+    const add = vi.fn<(made: ReadyMadeUnit) => void>();
     const view = render(<ReadyMadeList ruleset={edition()} catalog={catalog} onAdd={add} />);
     const button = within(view.container).getByRole("button", { name: "Add AS7-D Atlas" });
     await user.click(button);
-    const record = add.mock.calls[0]?.[0];
+    const record = add.mock.calls[0]?.[0] as MechRecord | undefined;
     // The Atlas is the box's last sheet (S29): its own tonnage and mark, whatever place its row holds.
     expect([record?.name.chassis, record?.name.model, record?.tons, record?.official?.book]).toEqual(["Atlas", "AS7-D", 100, "FASA 1604 box, sheet S 29"]);
     // The box's year is the design's, not the record's date: the sheet reads it from the list by the sheet the record cites (ruling 29).
     expect(record?.year).toBeNull();
+  });
+});
+
+describe("the Third Edition box's ready-made 'Mechs", () => {
+  const row = () => rulesetOf("third-edition");
+  const designs = () => row().rules?.readyMade ?? [];
+
+  it("lists the fourteen sheets, each OFFICIAL and named with the sheet it is printed on", () => {
+    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={() => undefined} />);
+    const rows = within(view.container).getAllByRole("listitem");
+    expect(rows).toHaveLength(14);
+    for (const item of rows) expect(item.textContent, item.textContent ?? "").toContain("OFFICIAL");
+    // The sheets print no page number: the row names its place in the booklet, and the years are the sheets' Technology Base (ruling 29).
+    expect(rows.some((item) => item.textContent?.includes("LCT-1V Locust, sheet 1"))).toBe(true);
+    const years = [...new Set(designs().map((design) => design.year).filter((year): year is number => year !== undefined))].sort((a, b) => a - b);
+    expect(within(view.container).getAllByRole("heading", { level: 4 }).map((heading) => Number(heading.textContent))).toEqual(years);
+  });
+
+  it("takes one as a design of this edition, marked OFFICIAL on the sheet that prints it", async () => {
+    const user = userEvent.setup();
+    const add = vi.fn<(made: ReadyMadeUnit) => void>();
+    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={add} />);
+    await user.click(within(view.container).getByRole("button", { name: "Add LCT-1V Locust" }));
+    const made = add.mock.calls[0]?.[0] as MechRecord | undefined;
+    expect([made?.editionId, made?.name.model, made?.tons, made?.official?.book, made?.official?.page]).toEqual([
+      "third-edition",
+      "LCT-1V",
+      20,
+      "BattleTech, Third Edition, record sheet",
+      1,
+    ]);
+    // The printed year is the sheet's, not the design's date (ruling 29).
+    expect(made?.year).toBeNull();
+    expect(designs().map((design) => design.id)).not.toContain(made?.id);
+  });
+});
+
+describe("the Rules of Warfare's ready-made units", () => {
+  const row = () => rulesetOf("rules-of-warfare");
+  it("lists the nineteen designs of its two books under each book's name", () => {
+    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={() => undefined} />);
+    expect(within(view.container).getAllByRole("listitem")).toHaveLength(19);
+    expect(within(view.container).getAllByRole("heading", { level: 4 }).map((heading) => heading.textContent)).toEqual([
+      "CityTech, Second Edition",
+      "BattleTech Compendium: The Rules of Warfare",
+    ]);
+    expect(within(view.container).getAllByRole("heading", { level: 4 })[0]?.nextElementSibling?.textContent).toContain("JVN-10P Javelin");
+  });
+
+  it("takes a vehicle as a vehicle of this edition, marked OFFICIAL in the page that prints it", async () => {
+    const user = userEvent.setup();
+    const add = vi.fn<(made: ReadyMadeUnit) => void>();
+    const view = render(<ReadyMadeList ruleset={row()} catalog={catalog} onAdd={add} />);
+    await user.click(within(view.container).getByRole("button", { name: "Add Vedette" }));
+    const made = add.mock.calls[0]?.[0] as VehicleRecord | undefined;
+    expect([made?.editionId, made?.motive, made?.tons, made?.official?.book, made?.official?.page]).toEqual(["rules-of-warfare", "tracked", 50, "CityTech, Second Edition", 85]);
   });
 });
