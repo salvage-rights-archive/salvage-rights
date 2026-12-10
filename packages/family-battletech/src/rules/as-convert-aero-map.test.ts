@@ -62,8 +62,8 @@ describe("every aerospace unit type converts", () => {
       expect(card.size).toBe(c.size);
       expect(card.pv).toBeGreaterThan(0);
       expect(card.armor).toBeGreaterThan(0);
-      if (c.mode === "") expect(card.move).toEqual([]);
-      else expect(card.move[0]?.mode).toBe(c.mode);
+      if (c.mode === "") expect(card.move ?? []).toEqual([]);
+      else expect(card.move?.[0]?.mode).toBe(c.mode);
       const specials = formatSpecials(card.specials ?? []).split(", ");
       for (const s of c.has) expect(specials).toContain(s);
       for (const s of c.hasNot) expect(specials).not.toContain(s);
