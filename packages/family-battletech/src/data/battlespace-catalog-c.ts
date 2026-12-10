@@ -331,7 +331,7 @@ export const BS_CATALOG_C: readonly BsDesign[] = [
     weapons: [
       w("Nose", "SRM", 24, 7, 7, N, 6),
       w("Nose", "Point", 6, 3, N, N, 6),
-      w("Nose", "Laser", 60, 5, 5, 5, 55),
+      w("Nose", "Laser", 60, 5, 5, 5, 5),
       w("RW", "Pulse", 30, 3, 3, 3, 3),
       w("RW", "Point", N, 2, N, N, N),
       w("RW", "Laser", 25, 4, 4, N, 5),
@@ -345,7 +345,7 @@ export const BS_CATALOG_C: readonly BsDesign[] = [
       w("LW (Aft)", "AC", 8, 5, 5, 3, 4),
       w("LW (Aft)", "Laser", 9, 2, N, N, 3),
       w("Aft", "AC", 28, 6, 6, N, 2),
-      w("Aft", "Laser", 60, 5, 5, 5, 55),
+      w("Aft", "Laser", 60, 5, 5, 5, 5),
     ],
     cargoTons: 724,
     cargoBays: [
@@ -361,7 +361,8 @@ export const BS_CATALOG_C: readonly BsDesign[] = [
         "Nose SRM —6; Nose Point —6; Nose Laser 55; RW Pulse —3; RW Point —; RW Laser —5; RW AC —2; LW Pulse —3; LW Point —; LW Laser —5; LW AC —2; RW (Aft) AC —4; RW (Aft) Laser —3; LW (Aft) AC —4; LW (Aft) Laser —3; Aft AC —2; Aft Laser 55",
     },
     slips: [
-      "The Extreme column prints a dash run into a digit (\"—6\", \"—3\", \"—5\", \"—2\", \"—4\") on most rows and \"55\" on the two 60-heat lasers; the data keeps the digit (6, 3, 5, 2, 4) and 55 as the Extreme figure, and the exact strings are in extras. Checked at 600 dpi: the dash is dark print of the same weight as the other dashes (not bleed-through), sits just left of the digit, and the blank cells print a double-length dash; so the leading mark is printed, its meaning is unexplained (an extra sub-cell or a typesetting slip), and the \"55\" rows may really read a leading 5 then an Extreme of 5.",
+      'The Extreme column prints a dash run into a digit ("—6", "—3", "—5", "—2", "—4") on most rows and "55" on the two 60-heat lasers; the data keeps the digit (6, 3, 5, 2, 4), and the exact strings are in extras. Checked at 600 dpi: the dash is dark print of the same weight as the other dashes (not bleed-through), sits just left of the digit, and the blank cells print a double-length dash; so the leading mark is printed and its meaning is unexplained (an extra sub-cell or a typesetting slip). The Spanish edition (Battlespace-Ocr.pdf, printed p. 51) prints the same Extreme digits without the leading mark.',
+      "The two 60-heat lasers print 55 in the Extreme column. Settled as 5: the Rulebook's own Carrier example (p. 67-68) builds each as five Clan ER Large Lasers, and the Master Weapons Table (p. 70) gives that laser 12 heat and Fire Factor 1 out to Extreme range, so the bay is 60 heat and 5 at every range, Extreme included; a 55 would need eleven times the weapons. The Spanish edition prints 5 for the Nose laser. It prints a dash for the Aft laser's Extreme, against the English 55 and the table's 5; the data follows the table and the English digit, and the Spanish dash is noted here.",
     ],
   },
   {
