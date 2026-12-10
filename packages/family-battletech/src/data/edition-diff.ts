@@ -170,6 +170,8 @@ function walkValue(value: unknown, path: string, walk: Walk): unknown {
     return out;
   }
   if (!isPlain(value)) return value;
+  // A block borrowed from an older book (the Land-Air 'Mech): its pages are that book's own, so the walk leaves it.
+  if (typeof value.borrowedFrom === "string") return value;
   if (typeof value.book === "string" && value.book !== walk.baseBook) {
     if (isCite(value)) return value;
     throw new Error(`${path}: a subtree of ${value.book}, not of ${walk.baseBook}; drop it or give it a map of its own`);

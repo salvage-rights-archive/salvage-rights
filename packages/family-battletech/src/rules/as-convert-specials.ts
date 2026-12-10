@@ -32,10 +32,11 @@ import {
   STEALTH_IDS,
   TURRET_IDS,
 } from "../data/as-convert-specials";
+import { ASC_PAGES } from "../data/as-convert";
 import type { AscCite } from "../data/as-convert";
 import { convertMovementHeat, finalAbilityDamage, heatModifiedDamage } from "./as-convert";
 import type { Finding, HeatRange, HeatState, MechConversion, RangeSet, Step, Working, WeaponLine } from "./as-convert";
-import { formatDamage, formatSpecial } from "./as-unit";
+import { formatDamage, formatSpecial, parseSpecials } from "./as-unit";
 import type { AsDamage, AsSpecial } from "./as-unit";
 import type { Catalog } from "./catalog";
 import type { MechRecord } from "./mech";
@@ -119,6 +120,9 @@ export function convertSpecials(record: MechRecord, catalog: Catalog, conversion
   if (jump) add(make(jump.code, [String(jump.value)]), "a jump Move whose TMM differs from the ground TMM", JUMP_CITE);
   const sub = conversion.earned.submersible;
   if (sub) add(make(sub.code, [String(sub.value)]), "an underwater Move whose TMM is higher than the ground TMM", JUMP_CITE);
+  const lam = conversion.earned.lam;
+  if (lam?.code === "LAM") add(parseSpecials(`LAM(${String(lam.ground)}"g/${String(lam.thrust)}a)`)[0]!, "a Land-Air 'Mech: 2 inches for each AirMech Cruising MP, and the Safe Thrust", ASC_PAGES.lam);
+  if (lam?.code === "BIM") add(parseSpecials(`BIM(${String(lam.thrust)}a)`)[0]!, "a bimodal Land-Air 'Mech: the Safe Thrust", ASC_PAGES.bim);
   if (conversion.earned.ovl) add(make("OVL"), "the Long-range heat check", OVL_CITE);
 
   // Mobile headquarters: the points of the listed items, rounded down.

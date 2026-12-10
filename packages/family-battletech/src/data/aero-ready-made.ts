@@ -5,8 +5,8 @@
 // our own words on the record's notes. A design whose printed figures disagree with each other keeps them, and `slips` says so in our words.
 //
 // Left out on purpose (the list says so on the owner's decisions): the BattleTech Manual (1987) prints three DropShip sheets that another branch builds as
-// fixed units; its fighter chapter and the Compendium's (1990) print rules, no design; BattleSpace's own catalog is a different system (weapon classes
-// by arc, no weapon table the app holds). AeroTech 2: Record Sheets (FanPro 10973) prints about three hundred filled sheets: its designs are taken tranche by tranche, by the
+// fixed units; its fighter chapter and the Compendium's (1990) print rules, no design; BattleSpace's catalog is held on its own section (data/battlespace-catalog.ts: weapon classes
+// by arc), not here. AeroTech 2: Record Sheets (FanPro 10973) prints about three hundred filled sheets: its designs are taken tranche by tranche, by the
 // book each was first printed in, in data/aero-record-sheets.ts (the plan is .superpowers/at2-record-sheets-plan.md in the main working copy).
 import { AT2RS_BOOK, TRO3025_SHEETS } from "./aero-record-sheets";
 import type { SheetFigures } from "./aero-record-sheets";

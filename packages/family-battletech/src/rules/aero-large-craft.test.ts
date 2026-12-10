@@ -8,6 +8,7 @@ import { capitalSystems, capitalTally, collarTotal, craftTally, kfDrive, newAero
 import type { AeroRecord } from "./aero";
 import { aeroCost } from "./aero-bv";
 import { loadCatalog } from "./catalog";
+import { mjolnir } from "./aero-mjolnir-fixture";
 
 const catalog = await loadCatalog();
 
@@ -38,30 +39,26 @@ describe("docking collar price (owner ruling, 2026-11-27)", () => {
 });
 
 describe("large craft cost", () => {
-  it("AeroTech 2: Revised Edition, the Mjolnir (pp. 79-80): every item and the ER large lasers agree with the book; the rest of its weapons load is not priced here", () => {
-    const base = ship("aerotech2-revised", { unitType: "warship", tons: 1_350_000, safe: 4 });
-    const free = vessel({ ...base, si: 140, fuelTons: 2376 }, catalog)?.heat?.free ?? 0;
-    const record: AeroRecord = {
-      ...base,
-      si: 140,
-      fuelTons: 2376,
-      crew: 382,
-      quarters: { steerage: 112 },
-      armor: { type: "ferro-carbide", tons: 3500, points: {} },
-      heatSinks: { type: "double", count: 1319 - free },
-      systems: { "docking-hardpoint": 4, "grav-deck-medium": 1 },
-      bays: [{ kind: "fighter", capacity: 36, doors: 0 }],
-      // The book's ER large lasers (four in each of the eight arcs, 200,000 each), ten lifeboats and 35 escape pods. Its other weapons (LRM-20 and SRM-6 with Artemis, NAC/30, /35 and /40, naval PPCs, Heavy N-Gauss
-      // and AR10 launchers with their ammunition, 709,264,000 of the printed 715,664,000) are not in this record: the book prices their ammunition from rounds, which the catalog holds as tons.
-      mounts: mountsOf([...["NO", "FL", "FR", "AL", "AR", "AF", "LB", "RB"].flatMap((arc) => times(4, [arc, "er-large-laser-is"] as Mount)), ...times(10, ["NO", "lifeboat-aerospace-is"] as Mount), ...times(35, ["NO", "escape-pod-aerospace-is"] as Mount)]),
-    };
+  it("AeroTech 2: Revised Edition, the Mjolnir (pp. 79-80): every item, weapon and round of ammunition agrees with the book's subtotal of 3,692,054,200", () => {
+    const record = mjolnir(catalog, "aerotech2-revised", "cost");
     const cost = aeroCost(record, catalog);
     const kf = ["K-F drive coil", "K-F initiator", "K-F controller", "K-F tankage", "Jump sail", "K-F charging system", "K-F drive core (compact core)"].map((label) => line(record, label));
     expect(kf).toEqual([360_000_000, 45_000_000, 50_000_000, 1_300_000, 4_900_000, 1_300_000, 1_850_000_000]);
     expect(cost?.unpriced).toEqual([]);
-    // Everything printed but those weapons is 3,692,054,200 - 709,264,000 = 2,982,790,200.
-    expect(cost?.subtotal).toBe(3_692_054_200 - 709_264_000);
-    expect([cost?.multiplier, cost?.multiplierFor, cost?.total]).toEqual([2, "WarShip", 5_966_000_000]);
+    expect(cost?.subtotal).toBe(3_692_054_200);
+    // The book prints 7,384,108,400; its own rule (p. 77) rounds a large craft to the nearest 1,000,000.
+    expect([cost?.multiplier, cost?.multiplierFor, cost?.total]).toEqual([2, "WarShip", 7_384_000_000]);
+  });
+
+  it("AeroTech 2: Revised Edition prices each arc of the Mjolnir's weapons as the book's list does (p. 80; the printed lines are for both sides)", () => {
+    const record = mjolnir(catalog, "aerotech2-revised", "cost");
+    const weapons = (arcs: string[]) => {
+      const only = { ...record, mounts: record.mounts.filter((m) => arcs.includes(m.arc) && !/lifeboat|escape-pod/.test(m.equipmentId ?? "")) };
+      const priced = aeroCost(only, catalog);
+      const bare = aeroCost({ ...only, mounts: [] }, catalog);
+      return (priced?.subtotal ?? 0) - (bare?.subtotal ?? 0) - (priced?.lines.find((l) => l.label === "Gunnery control")?.cost ?? 0) + (bare?.lines.find((l) => l.label === "Gunnery control")?.cost ?? 0);
+    };
+    expect([weapons(["NO"]), weapons(["FL", "FR"]), weapons(["LB", "RB"]), weapons(["AL", "AR"]), weapons(["AF"])]).toEqual([187_592_000, 85_588_000, 208_760_000, 85_588_000, 148_136_000]);
   });
 
   it("TechManual, the Nekohono'o (pp. 277-278): structure 12,491,600 and the other equipment 338,000, with the current collar of 100,000, times 28", () => {
@@ -147,9 +144,22 @@ describe("large craft cost", () => {
     expect(craftTally(dropship({ "docking-hardpoint": 1 }), catalog).lines.some((l) => l.label === "Ship systems")).toBe(false);
   });
 
-  it("AeroTech 2: Revised Edition prices no infantry bay, so one is listed as unpriced, while the current rules count it free", () => {
+  it("a cargo bay is not printed in either AeroTech 2 table (pp. 52, 78), so it is listed rather than counted free; the current rules count it free", () => {
+    const bays = [{ kind: "cargo", capacity: 100, doors: 0 }];
+    for (const edition of ["aerotech2", "aerotech2-revised"]) {
+      const found = aeroCost(ship(edition, { unitType: "dropship", tons: 3000, safe: 5 }, { bays }), catalog)?.unpriced;
+      expect(found?.[0]?.why, edition).toMatch(/^not printed/);
+    }
+    expect(aeroCost(ship("tw-tm-so", { unitType: "dropship", tons: 3000, safe: 5 }, { bays }), catalog)?.unpriced).toEqual([]);
+  });
+
+  it("both AeroTech 2 books (pp. 52, 78) price BattleMech, fighter, small craft and vehicle cubicles only, so an infantry bay is listed as not printed, while the current rules count it free", () => {
     const bays = [{ kind: "infantry-foot", capacity: 4, doors: 0 }];
-    expect(aeroCost(ship("aerotech2-revised", { unitType: "dropship", tons: 3000, safe: 5 }, { bays }), catalog)?.unpriced.map((u) => u.name)).toEqual(["Infantry bay, foot"]);
+    for (const edition of ["aerotech2", "aerotech2-revised"]) {
+      const found = aeroCost(ship(edition, { unitType: "dropship", tons: 3000, safe: 5 }, { bays }), catalog)?.unpriced;
+      expect(found?.map((u) => u.name), edition).toEqual(["Infantry bay, foot"]);
+      expect(found?.[0]?.why, edition).toMatch(/^not printed/);
+    }
     expect(aeroCost(ship("tw-tm-so", { unitType: "dropship", tons: 3000, safe: 5 }, { bays }), catalog)?.unpriced).toEqual([]);
   });
 

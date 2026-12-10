@@ -558,6 +558,17 @@ describe("The size and link of a mount", () => {
     await user.selectOptions(await screen.findByLabelText("a2 is linked to"), "l2");
     await waitFor(() => { expect(bare()).toBeNull(); });
   });
+
+  it("picks a Land-Air Mech bomb bay's ordnance and shows what a critical hit to it does (IO:AE p. 105)", async () => {
+    const record = bipedRecord({ id: "lam-1", techBase: "inner-sphere", tons: 50, configuration: "lam", mounts: [mount("bay1", "lam-bomb-bay-is", "LT", 4)] });
+    await (await openFamilyStorage()).save({ ...record, chassis: { ...record.chassis, engine: { type: "standard", rating: 250 } } });
+    await open("lam-1");
+    await screen.findByRole("heading", { name: "Critical slots" });
+    const user = userEvent.setup();
+    await openActions(user, "Left Torso", "bay1");
+    await user.selectOptions(await screen.findByLabelText("Ordnance in bay1"), "anti-ship-missile");
+    await waitFor(() => { expect(document.querySelector("[data-lam-panel] [data-lam-bays]")?.textContent).toContain("Anti-Ship MissileExplodes for 30 points of damage"); });
+  });
 });
 
 describe("The 'Mech editor under Master Rules, Revised", () => {
