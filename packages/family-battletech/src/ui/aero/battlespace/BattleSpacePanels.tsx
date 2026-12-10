@@ -4,9 +4,33 @@
 // give a ship of that mass and thrust: information only, since the Sourcebook's ships were not built by them.
 import { useState } from "react";
 import type { AeroRecord } from "../../../rules/aero";
-import { BS_KIND_NAME, bsArcTotals, bsArmorFacings, bsTotalHeat } from "../../../rules/battlespace-section";
-import type { BsBay, BsDamage, BsSection } from "../../../rules/battlespace-section";
-import { bsDropShip, bsLarge, bsMaxThrust } from "../../../rules/battlespace-construction";
+import {
+  BS_KIND_NAME,
+  bsArcTotals,
+  bsArmorFacings,
+  bsTotalHeat,
+} from "../../../rules/battlespace-section";
+import type {
+  BsBay,
+  BsDamage,
+  BsKind,
+  BsSection,
+} from "../../../rules/battlespace-section";
+import {
+  bsAddPart,
+  bsPartRows,
+  bsRefreshBay,
+  bsWeaponsForBay,
+} from "../../../rules/battlespace-bays";
+import { bsBayWeapons } from "../../../data/battlespace-weapons";
+import type { BsWeapon } from "../../../data/battlespace-weapons";
+import {
+  bsDropShip,
+  bsLarge,
+  bsMaxThrust,
+} from "../../../rules/battlespace-construction";
+import { bsCostDefaults, bsCostSheet } from "../../../rules/battlespace-cost";
+import { BS_COST_REMARKS, BS_LABOR } from "../../../data/battlespace-cost";
 import type { AeroOnEdit } from "../edit";
 import { NumberField, SelectField, TextField, fieldId } from "../fields";
 
@@ -151,7 +175,171 @@ function ArmorPart({ record, onEdit }: { record: AeroRecord; onEdit: AeroOnEdit 
 
 const DAMAGE_COLUMNS = [["s", "Short"], ["m", "Medium"], ["l", "Long"], ["e", "Extreme"]] as const;
 
-function WeaponsPart({ record, onEdit }: { record: AeroRecord; onEdit: AeroOnEdit }) {
+const GROUP_NAME: Record<BsWeapon["group"], string> = {
+  is: "Inner Sphere",
+  clan: "Clan",
+  naval: "naval",
+};
+const weaponOption = (row: BsWeapon) => ({
+  value: row.id,
+  label: `${row.name} (${GROUP_NAME[row.group]}, p. ${String(row.page)})`,
+});
+const fmtFigure = (v: number | null): string => (v === null ? "-" : String(v));
+
+/** A bay built from single weapons of the Master Weapons Table: its parts are edited, its class, heat and four Fire Factors are worked out from the table. */
+function BuiltLine({
+  line,
+  index,
+  kind,
+  edit,
+  remove,
+}: {
+  line: BsBay;
+  index: number;
+  kind: BsKind;
+  edit: (index: number, change: (line: BsBay) => void, field: string) => void;
+  remove: () => void;
+}) {
+  const n = String(index + 1);
+  const parts = line.parts ?? [];
+  const capitalAllowed = kind === "warship" || kind === "station";
+  const capital = bsPartRows(parts).rows[0]?.weapon.capital;
+  const choices =
+    parts.length === 0
+      ? bsBayWeapons().filter((row) => capitalAllowed || !row.capital)
+      : bsWeaponsForBay(parts, capital === true);
+  const change = (field: string, apply: (l: BsBay) => void) => {
+    edit(
+      index,
+      (l) => {
+        apply(l);
+        bsRefreshBay(l, kind === "fighter" || kind === "small-craft");
+      },
+      field,
+    );
+  };
+  return (
+    <>
+      <div className="bt-grid">
+        <TextField
+          id={fieldId(`bs-line-${String(index)}-arc`)}
+          label="Arc"
+          name={`Line ${n} arc`}
+          value={line.arc}
+          onChange={(v) => {
+            edit(index, (l) => void (l.arc = v), "arc");
+          }}
+        />
+      </div>
+      <p className="bt-hint" aria-live="polite">
+        {`Bay of ${line.weaponClass === "" ? "no class yet" : line.weaponClass}, built from the Master Weapons Table (Rulebook pp. 69-71): heat ${fmtFigure(line.heat)}; Short ${fmtFigure(line.s)}, Medium ${fmtFigure(line.m)}, Long ${fmtFigure(line.l)}, Extreme ${fmtFigure(line.e)}.`}
+      </p>
+      <ul className="bt-list">
+        {parts.map((part, p) => (
+          <li key={p}>
+            <div className="bt-grid">
+              <SelectField
+                id={fieldId(`bs-line-${String(index)}-weapon-${String(p)}`)}
+                label={`Line ${n} weapon ${String(p + 1)}`}
+                value={part.weapon}
+                options={choices.map(weaponOption)}
+                onChange={(v) => {
+                  change(`weapon-${String(p)}`, (l) => {
+                    const target = l.parts?.[p];
+                    if (target !== undefined) target.weapon = v;
+                  });
+                }}
+              />
+              <NumberField
+                id={fieldId(`bs-line-${String(index)}-count-${String(p)}`)}
+                label="How many"
+                name={`Line ${n} weapon ${String(p + 1)} count`}
+                value={part.count}
+                min={1}
+                onValid={(v) => {
+                  if (v !== null)
+                    change(`count-${String(p)}`, (l) => {
+                      const target = l.parts?.[p];
+                      if (target !== undefined) target.count = v;
+                    });
+                }}
+              />
+              <label className="bt-check">
+                <input
+                  type="checkbox"
+                  checked={part.fewShots === true}
+                  onChange={(event) => {
+                    const on = event.target.checked;
+                    change(`few-${String(p)}`, (l) => {
+                      const target = l.parts?.[p];
+                      if (target === undefined) return;
+                      if (on) target.fewShots = true;
+                      else delete target.fewShots;
+                    });
+                  }}
+                />
+                {`Line ${n} weapon ${String(p + 1)} fires fewer than 10 shots a round (adds 75 percent)`}
+              </label>
+            </div>
+            <button
+              type="button"
+              className="bt-button bt-button--secondary"
+              aria-label={`Remove weapon ${String(p + 1)} from line ${n}`}
+              onClick={() => {
+                change(
+                  `remove-${String(p)}`,
+                  (l) => void l.parts?.splice(p, 1),
+                );
+              }}
+            >
+              Remove weapon
+            </button>
+          </li>
+        ))}
+      </ul>
+      <SelectField
+        id={fieldId(`bs-line-${String(index)}-add`)}
+        label={`Add a weapon to line ${n}`}
+        value=""
+        options={[
+          { value: "", label: "Choose a weapon..." },
+          ...choices.map(weaponOption),
+        ]}
+        onChange={(v) => {
+          if (v !== "")
+            change("add", (l) => void (l.parts = bsAddPart(l.parts ?? [], v)));
+        }}
+      />
+      <p>
+        <button
+          type="button"
+          className="bt-button bt-button--secondary"
+          onClick={() => {
+            edit(index, (l) => void delete l.parts, "parts");
+          }}
+        >
+          {`Edit line ${n} figures by hand`}
+        </button>{" "}
+        <button
+          type="button"
+          className="bt-button bt-button--secondary"
+          aria-label={`Remove line ${n}, ${line.arc} ${line.weaponClass}`}
+          onClick={remove}
+        >
+          Remove
+        </button>
+      </p>
+    </>
+  );
+}
+
+function WeaponsPart({
+  record,
+  onEdit,
+}: {
+  record: AeroRecord;
+  onEdit: AeroOnEdit;
+}) {
   const bs = bsOf(record);
   const mounts = bs.kind === "fighter" || bs.kind === "small-craft";
   const edit = (index: number, change: (line: BsBay) => void, field: string) => {
@@ -171,21 +359,101 @@ function WeaponsPart({ record, onEdit }: { record: AeroRecord; onEdit: AeroOnEdi
       {bs.weapons.length === 0 && <p>No weapons.</p>}
       <ul className="bt-list bs-lines">
         {bs.weapons.map((line, index) => (
-          <li key={index} id={bsLineId(index)} tabIndex={-1} aria-label={`Line ${String(index + 1)}: ${line.arc} ${line.weaponClass}`}>
-            <div className="bt-grid">
-              <TextField id={fieldId(`bs-line-${String(index)}-arc`)} label="Arc" name={`Line ${String(index + 1)} arc`} value={line.arc} onChange={(v) => { edit(index, (l) => void (l.arc = v), "arc"); }} />
-              <TextField id={fieldId(`bs-line-${String(index)}-class`)} label="Class" name={`Line ${String(index + 1)} class`} value={line.weaponClass} onChange={(v) => { edit(index, (l) => void (l.weaponClass = v), "class"); }} />
-              <NumberField id={fieldId(`bs-line-${String(index)}-heat`)} label="Heat" name={`Line ${String(index + 1)} heat`} value={line.heat} allowEmpty min={0} onValid={(v) => { edit(index, (l) => void (l.heat = v), "heat"); }} />
-              {DAMAGE_COLUMNS.map(([key, label]) => (
-                <NumberField key={key} id={fieldId(`bs-line-${String(index)}-${key}`)} label={label} name={`Line ${String(index + 1)} ${label}`} value={line[key]} allowEmpty min={0} onValid={(v: BsDamage) => { edit(index, (l) => void (l[key] = v), key); }} />
-              ))}
-              {mounts && (
-                <NumberField id={fieldId(`bs-line-${String(index)}-mounts`)} label="Mounts" name={`Line ${String(index + 1)} mounts`} value={line.mounts ?? null} allowEmpty min={0} onValid={(v) => { edit(index, (l) => { if (v === null) delete l.mounts; else l.mounts = v; }, "mounts"); }} />
-              )}
-            </div>
-            <button type="button" className="bt-button bt-button--secondary" aria-label={`Remove line ${String(index + 1)}, ${line.arc} ${line.weaponClass}`} onClick={() => { onEdit((d) => void d.bs?.weapons.splice(index, 1)); }}>
-              Remove
-            </button>
+          <li
+            key={index}
+            id={bsLineId(index)}
+            tabIndex={-1}
+            aria-label={`Line ${String(index + 1)}: ${line.arc} ${line.weaponClass}`}
+          >
+            {line.parts !== undefined ? (
+              <BuiltLine
+                line={line}
+                index={index}
+                kind={bs.kind}
+                edit={edit}
+                remove={() => {
+                  onEdit((d) => void d.bs?.weapons.splice(index, 1));
+                }}
+              />
+            ) : (
+              <>
+                <div className="bt-grid">
+                  <TextField
+                    id={fieldId(`bs-line-${String(index)}-arc`)}
+                    label="Arc"
+                    name={`Line ${String(index + 1)} arc`}
+                    value={line.arc}
+                    onChange={(v) => {
+                      edit(index, (l) => void (l.arc = v), "arc");
+                    }}
+                  />
+                  <TextField
+                    id={fieldId(`bs-line-${String(index)}-class`)}
+                    label="Class"
+                    name={`Line ${String(index + 1)} class`}
+                    value={line.weaponClass}
+                    onChange={(v) => {
+                      edit(index, (l) => void (l.weaponClass = v), "class");
+                    }}
+                  />
+                  <NumberField
+                    id={fieldId(`bs-line-${String(index)}-heat`)}
+                    label="Heat"
+                    name={`Line ${String(index + 1)} heat`}
+                    value={line.heat}
+                    allowEmpty
+                    min={0}
+                    onValid={(v) => {
+                      edit(index, (l) => void (l.heat = v), "heat");
+                    }}
+                  />
+                  {DAMAGE_COLUMNS.map(([key, label]) => (
+                    <NumberField
+                      key={key}
+                      id={fieldId(`bs-line-${String(index)}-${key}`)}
+                      label={label}
+                      name={`Line ${String(index + 1)} ${label}`}
+                      value={line[key]}
+                      allowEmpty
+                      min={0}
+                      onValid={(v: BsDamage) => {
+                        edit(index, (l) => void (l[key] = v), key);
+                      }}
+                    />
+                  ))}
+                  {mounts && (
+                    <NumberField
+                      id={fieldId(`bs-line-${String(index)}-mounts`)}
+                      label="Mounts"
+                      name={`Line ${String(index + 1)} mounts`}
+                      value={line.mounts ?? null}
+                      allowEmpty
+                      min={0}
+                      onValid={(v) => {
+                        edit(
+                          index,
+                          (l) => {
+                            if (v === null) delete l.mounts;
+                            else l.mounts = v;
+                          },
+                          "mounts",
+                        );
+                      }}
+                    />
+                  )}
+                </div>
+                <button
+                  type="button"
+                  className="bt-button bt-button--secondary"
+                  aria-label={`Remove line ${String(index + 1)}, ${line.arc} ${line.weaponClass}`}
+                  onClick={() => {
+                    onEdit((d) => void d.bs?.weapons.splice(index, 1));
+                  }}
+                >
+                  Remove
+                </button>
+              </>
+            )}
           </li>
         ))}
       </ul>
@@ -199,6 +467,36 @@ function WeaponsPart({ record, onEdit }: { record: AeroRecord; onEdit: AeroOnEdi
         >
           Add a weapons line
         </button>
+        {!mounts && (
+          <>
+            {" "}
+            <button
+              type="button"
+              className="bt-button"
+              onClick={() => {
+                onEdit(
+                  (d) =>
+                    void set(
+                      d,
+                      (s) =>
+                        void s.weapons.push({
+                          arc: s.weapons.at(-1)?.arc ?? "",
+                          weaponClass: "",
+                          heat: 0,
+                          s: null,
+                          m: null,
+                          l: null,
+                          e: null,
+                          parts: [],
+                        }),
+                    ),
+                );
+              }}
+            >
+              Add a bay built from weapons
+            </button>
+          </>
+        )}
       </p>
       {totals.length > 0 && (
         <table className="bs-totals">
@@ -339,6 +637,126 @@ function ConstructionPart({ record, onEdit }: { record: AeroRecord; onEdit: Aero
   );
 }
 
+const money = (n: number): string =>
+  `${Math.round(n).toLocaleString("en-US")} C-bills`;
+
+/** The cost steps of the Rulebook (pp. 76-78) as a worksheet: each component's quantity, priced from the Construction Cost Table, then the Labor Cost Table's addition. */
+function CostPart({
+  record,
+  onEdit,
+}: {
+  record: AeroRecord;
+  onEdit: AeroOnEdit;
+}) {
+  const [open, setOpen] = useState(false);
+  const sheet = bsCostSheet(record);
+  if (sheet === undefined) return null;
+  const set = record.bs?.costQuantities ?? {};
+  const labor = BS_LABOR[sheet.laborKind];
+  const setQuantity = (id: string, value: number | null) => {
+    onEdit((d) => {
+      d.bs ??= { kind: "dropship", weapons: [] };
+      const next = { ...d.bs.costQuantities };
+      if (value === null) delete next[id];
+      else next[id] = value;
+      if (Object.keys(next).length === 0) delete d.bs.costQuantities;
+      else d.bs.costQuantities = next;
+    }, `bs-cost-${id}`);
+  };
+  const flag = (id: "compact-core" | "lithium-fusion", label: string) => (
+    <label className="bt-check">
+      <input
+        type="checkbox"
+        checked={(set[id] ?? bsCostDefaults(record)[id] ?? 0) > 0}
+        onChange={(event) => {
+          setQuantity(id, event.target.checked ? 1 : 0);
+        }}
+      />
+      {label}
+    </label>
+  );
+  return (
+    <section className="bt-panel" aria-labelledby="bs-cost">
+      <h2 id="bs-cost">Cost by the construction rules</h2>
+      <p className="bt-hint">
+        {`The Rulebook's cost steps (pp. 76-78): each component from the Construction Cost Table (p. 77), then the Labor Cost Table's addition for a ${labor.label} ("${labor.printed}"). A worksheet for comparison: the Sourcebook prints each ship's cost and did not build them by these steps. How the labor rows and the K-F drive multiples are read is our reading.`}
+      </p>
+      <p className="bt-hint">{`Fuel is not in the price (500 to 3,000 C-bills a ton); a ready-made craft costs about ${String(BS_COST_REMARKS.readyMadePercentMore)} percent more than building one (the English scan cuts that figure; the Spanish edition prints 150).`}</p>
+      <button
+        type="button"
+        className="bt-button bt-button--secondary"
+        aria-expanded={open}
+        aria-controls="bs-cost-rows"
+        onClick={() => {
+          setOpen(!open);
+        }}
+      >
+        {open ? "Hide the worksheet" : "Show the worksheet"}
+      </button>
+      {open && (
+        <div id="bs-cost-rows">
+          <div className="bt-grid">
+            {sheet.lines.map((line) => (
+              <NumberField
+                key={line.id}
+                id={fieldId(`bs-cost-${line.id}`)}
+                label={`${line.name} (${line.unit})`}
+                value={line.quantity}
+                min={0}
+                allowEmpty
+                hint={`${money(line.price)} each; ${money(line.total)}${line.derived ? "; from the record" : "; set here"}`}
+                onValid={(v) => {
+                  setQuantity(line.id, v);
+                }}
+              />
+            ))}
+          </div>
+          {(record.bs?.kind === "jumpship" ||
+            record.bs?.kind === "warship") && (
+            <p>
+              {flag(
+                "compact-core",
+                "Compact core (the K-F drive components cost 100 times as much)",
+              )}{" "}
+              {flag("lithium-fusion", "Lithium-fusion battery")}
+            </p>
+          )}
+          <dl className="bs-figures">
+            <div>
+              <dt>Weapons built from the table</dt>
+              <dd>{money(sheet.weaponsCost)}</dd>
+            </div>
+            {sheet.unpricedBays > 0 && (
+              <div>
+                <dt>Weapon bays from the Sourcebook</dt>
+                <dd>{`${String(sheet.unpricedBays)} bays, not priced (classes with figures, not weapons)`}</dd>
+              </div>
+            )}
+            {sheet.kfExtra > 0 && (
+              <div>
+                <dt>K-F drive multiples</dt>
+                <dd>{money(sheet.kfExtra)}</dd>
+              </div>
+            )}
+            <div>
+              <dt>Components</dt>
+              <dd>{money(sheet.components)}</dd>
+            </div>
+            <div>
+              <dt>Labor</dt>
+              <dd>{money(sheet.labor)}</dd>
+            </div>
+            <div>
+              <dt>Total</dt>
+              <dd>{money(sheet.total)}</dd>
+            </div>
+          </dl>
+        </div>
+      )}
+    </section>
+  );
+}
+
 /** The whole editor body of a BattleSpace craft. */
 export default function BattleSpacePanels({ record, onEdit }: { record: AeroRecord; onEdit: AeroOnEdit }) {
   return (
@@ -351,6 +769,7 @@ export default function BattleSpacePanels({ record, onEdit }: { record: AeroReco
       </div>
       <WeaponsPart record={record} onEdit={onEdit} />
       <ConstructionPart record={record} onEdit={onEdit} />
+      <CostPart record={record} onEdit={onEdit} />
     </>
   );
 }

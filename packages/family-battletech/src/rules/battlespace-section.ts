@@ -4,14 +4,23 @@
 // carries the book's other figures (fuel in thrust points, tons a burn-day, cargo bays, crew, marine points, sail and drive integrity). The section
 // is those figures as printed, plus the few the record's own fields already hold (mass, Safe Thrust, fuel tons, crew), which stay there so the AeroTech
 // parts that read them (the sheet's header, the weight line, copy) keep working. Plain data, no class; a section written by a later version keeps its keys.
-import type { BsBay, BsCargoBay, BsDamage, BsDesign, BsKind } from "../data/battlespace-types";
+import type {
+  BsBay,
+  BsBayPart,
+  BsCargoBay,
+  BsDamage,
+  BsDesign,
+  BsKind,
+} from "../data/battlespace-types";
 
-export type { BsBay, BsCargoBay, BsDamage, BsKind };
+export type { BsBay, BsBayPart, BsCargoBay, BsDamage, BsKind };
 
 /** The book's figures for one craft, as the record carries them. */
 export interface BsSection extends Omit<BsDesign, "page" | "name" | "mass" | "fuelTons" | "safeThrust" | "crew" | "slips" | "notes"> {
   /** The weapons table is `weapons`; a station's is read "in each of N arcs" (`weaponsEachArc`). */
   weapons: BsBay[];
+  /** The cost worksheet's quantities the player set, by row id (rules/battlespace-cost.ts); a quantity not set is the one the record gives. "compact-core" and "lithium-fusion" are 0 or 1. */
+  costQuantities?: Record<string, number>;
 }
 
 export const BS_KINDS: readonly BsKind[] = ["fighter", "small-craft", "dropship", "jumpship", "warship", "station"];
@@ -57,6 +66,23 @@ function bayOf(v: Record<string, unknown>): BsBay {
   else delete bay.mounts;
   if (v.ftr === true) bay.ftr = true;
   else delete bay.ftr;
+  if (Array.isArray(v.parts)) {
+    bay.parts = v.parts
+      .filter(isObject)
+      .filter(
+        (part) =>
+          isString(part.weapon) && isNumber(part.count) && part.count > 0,
+      )
+      .map((part): BsBayPart =>
+        part.fewShots === true
+          ? {
+              weapon: String(part.weapon),
+              count: Number(part.count),
+              fewShots: true,
+            }
+          : { weapon: String(part.weapon), count: Number(part.count) },
+      );
+  } else delete bay.parts;
   return bay;
 }
 const baysOf = (v: unknown): BsBay[] => (Array.isArray(v) ? v.filter(isObject).map(bayOf) : []);

@@ -197,12 +197,28 @@ describe("copy into and out of BattleSpace", () => {
     source.mounts = [{ id: "m1", equipmentId: "medium-laser-is", name: "Medium Laser", arc: "NO" }];
     source.armor.points = { NO: 40, LS: 30, RS: 30, AF: 20 };
     const lacks = aeroLacks(source, "battlespace", catalog);
-    expect(lacks.map((l) => l.what)).toEqual(expect.arrayContaining(["The weapons and equipment", "The armor points"]));
-    expect(lacks.find((l) => l.what === "The weapons and equipment")?.why).toContain("Medium Laser, Fore");
+    expect(lacks.map((l) => l.what)).toEqual(
+      expect.arrayContaining(["The single weapons", "The armor points"]),
+    );
+    expect(lacks.find((l) => l.what === "The single weapons")?.why).toContain(
+      "builds 1 bay",
+    );
     const copy = copyAeroToEdition(source, "battlespace", catalog).record;
     expect(copy.mounts).toEqual([]);
-    expect(copy.bs).toMatchObject({ kind: "dropship", maxThrust: 5, type: "Military Spheroid", introduced: 3010 });
-    expect([copy.tons, copy.thrust.safe, copy.fuelTons]).toEqual([3000, 3, 100]);
+    expect(copy.bs).toMatchObject({
+      kind: "dropship",
+      maxThrust: 5,
+      type: "Military Spheroid",
+      introduced: 3010,
+    });
+    expect(
+      copy.bs?.weapons.map(
+        (w) => `${w.arc} ${w.weaponClass} ${String(w.heat)}`,
+      ),
+    ).toEqual(["Nose Laser 3"]);
+    expect([copy.tons, copy.thrust.safe, copy.fuelTons]).toEqual([
+      3000, 3, 100,
+    ]);
     expect(aeroEditionName("battlespace")).toContain("BattleSpace");
   });
 });

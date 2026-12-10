@@ -24,6 +24,20 @@ export interface BsBay {
   mounts?: number;
   /** WarShip tables: the FTR column's "Y" (the line can engage fighters). */
   ftr?: true;
+  /**
+   * A bay built from single weapons of the Master Weapons Table (data/battlespace-weapons.ts): then `heat` and the four damage figures are worked out from
+   * these parts (rules/battlespace-bays.ts) and the line is written back with them. A printed line has no parts.
+   */
+  parts?: BsBayPart[];
+}
+
+/** One kind of weapon in a built bay: the table row's id and how many stand in the bay. */
+export interface BsBayPart {
+  /** The id of a row of the Master Weapons Table (`BS_WEAPONS`). */
+  weapon: string;
+  count: number;
+  /** The weapon fires fewer than 10 shots a round, so it adds only 75 percent of its Fire Factor (Rulebook p. 68). The player says so; the app does not decide which weapons do. */
+  fewShots?: true;
 }
 
 /** One cargo bay line: what it carries and its doors, as the page prints them (a bay printed "NA" is kept with `text: "NA"`). */
