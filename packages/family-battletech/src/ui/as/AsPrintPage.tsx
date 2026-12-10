@@ -9,7 +9,7 @@ import { fitSpecials, forceCards, printCard, printRoster, sheetsOf } from "../..
 import type { PrintCard, PrintRoster } from "../../rules/as-print";
 import { STORAGE_READ_FAILED } from "../storage";
 import { TRADEMARK_LINE } from "../sheet/RecordSheet";
-import AsArcsTable from "./AsArcsTable";
+import AsCardBack from "./AsCardBack";
 import AsCardFace from "./AsCardFace";
 import { forceHref } from "./AsForces";
 import { openAsStorage } from "./storage";
@@ -147,6 +147,7 @@ export default function AsPrintPage() {
     );
   }
   const sheets = withCards ? sheetsOf(loaded.cards) : [];
+  const backs = withCards ? sheetsOf(loaded.cards.filter((c) => c.arcs.length > 0)) : [];
   const moreCards = loaded.cards.filter((c) => c.specialsFit.more).length;
   const showRoster = loaded.single ? moreCards > 0 : withRoster;
   return (
@@ -191,11 +192,16 @@ export default function AsPrintPage() {
           <Foot />
         </section>
       ))}
-      {loaded.cards.some((c) => c.arcs.length > 0) && (
-        <section className="as-sheet" aria-label="Firing arcs of the large aerospace cards">
-          {loaded.cards.map((card, n) => (card.arcs.length > 0 ? <AsArcsTable key={n} arcs={card.arcs} title={`${card.title}: firing arcs (back of the card)`} /> : null))}
+      {backs.map((sheet, i) => (
+        <section key={`back-${String(i)}`} className="as-sheet" aria-label={`Backs of the large aerospace cards, sheet ${String(i + 1)} of ${String(backs.length)}`}>
+          <div className="as-sheet__cards">
+            {sheet.map((card, n) => (
+              <AsCardBack key={n} card={card} />
+            ))}
+          </div>
+          <p className="as-sheet__foot">{"Backs of the cards with firing arcs: print on the back of the fronts, or cut out and sleeve with them."}</p>
         </section>
-      )}
+      ))}
       {loaded.roster && showRoster && <Roster roster={loaded.roster} />}
     </div>
   );
