@@ -40,6 +40,18 @@ describe("the ready-made designs' builders", () => {
     }
   });
 
+  it("builds every design an edition prints outside its own list, too, as a unit of that edition", () => {
+    const withOthers = LEGACY_EDITIONS.filter((edition) => (rulesetOf(edition.id).rules?.otherDesigns ?? []).length > 0);
+    expect(withOthers.map((edition) => edition.id)).toEqual(["battledroids"]);
+    for (const edition of withOthers) {
+      const build = readyMadeBuilder(edition.id);
+      expect(build, edition.id).toBeDefined();
+      for (const design of rulesetOf(edition.id).rules?.otherDesigns ?? []) {
+        expect([edition.id, design.id, build?.(design.id, catalog).editionId]).toEqual([edition.id, design.id, edition.id]);
+      }
+    }
+  });
+
   it("names no builder for an edition without a list", () => {
     expect(readyMadeBuilder("master-rules-1998")).toBeUndefined();
     expect(readyMadeBuilder(undefined)).toBeUndefined();

@@ -5,7 +5,7 @@
 // no quad rules and no quad sheet, so it has no record here.
 import { BATTLEDROIDS_OTHER_DESIGNS } from "../data/battledroids-units";
 import type { BattledroidOtherSpec } from "../data/battledroids-units";
-import { placementMounts, READY_MADE_EDITION } from "./battledroids-ready-made";
+import { placementMounts, READY_MADE_EDITION, readyMadeOf } from "./battledroids-ready-made";
 import type { Catalog } from "./catalog";
 import type { MechRecord } from "./mech";
 import { unmarkOfficial } from "./official";
@@ -42,4 +42,9 @@ export function otherMechOf(designId: string, catalog: Catalog): MechRecord {
   const spec = BATTLEDROIDS_OTHER_DESIGNS.find((one) => one.id === designId);
   if (spec === undefined) throw new Error(`${designId}: not one of the Battledroids printed outside the book's listings`);
   return mechRecord(spec, catalog);
+}
+
+/** Any design the edition offers, by id: one of the book's ten listings or one printed outside it (rules/ready-made.ts). */
+export function battledroidDesignOf(designId: string, catalog: Catalog): MechRecord {
+  return BATTLEDROIDS_OTHER_DESIGNS.some((one) => one.id === designId) ? otherMechOf(designId, catalog) : readyMadeOf(designId, catalog);
 }

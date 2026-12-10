@@ -340,6 +340,10 @@ export interface EditionRules {
    * (plan fourth-edition, task 3), the Third Edition's fourteen (plan third-edition, task 5) and the Rules of Warfare's nineteen. Absent:
    * the edition prints none. */
   readyMade?: readonly ReadyMadeDesign[];
+  /** The designs the edition prints outside its own book's ready-made list, as figures a screen sorts and shows apart from that list: the
+   * Battledroids' Merlin worked example (in the book), the SPI-5R Spider of Game News #3 and the six biped sheets on the 1984 TCI kit-box backs.
+   * `official: false` where the publisher did not print the design in one of its own books. Absent: the edition prints none outside its list. */
+  otherDesigns?: readonly ReadyMadeDesign[];
   /** The fixed units the edition's book prints with no construction rules and no record sheet, as figures a screen sorts and shows: Battledroids'
    * three tanks, two jeeps and one squad (pp. 22-23). Absent: the book prints none. */
   fixedUnits?: readonly FixedUnit[];
@@ -418,6 +422,9 @@ export interface ReadyMadeDesign {
   also?: { book: string; sheet: number };
   /** What the sheet prints where the app holds the table's figure instead, in our words. */
   slips?: readonly string[];
+  /** false: the design is not marked OFFICIAL, because the publisher did not print it in one of its own books (a magazine page, a kit-box back).
+   * Absent: OFFICIAL as printed. */
+  official?: boolean;
 }
 
 export const MASTER_RULES_REVISED_RULES: EditionRules = {
