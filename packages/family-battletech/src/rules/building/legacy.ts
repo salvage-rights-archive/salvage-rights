@@ -362,7 +362,7 @@ export function checkLegacyBuilding(record: BuildingRecord, catalog: Catalog): B
     // CityTech asks the player to decide the rounds and prints no least: a weapon that fires ammunition and has none is advised.
     const rules = rulesetOf(record.editionId).rules;
     if (rules !== undefined) {
-      for (const short of ammoShortfalls({ ...rules, minimumAmmo: { tons: 0.001, machineGunTons: 0.001, perWeapon: false, page: 39 } }, weapons, bins, catalog)) {
+      for (const short of ammoShortfalls({ ...rules, minimumAmmo: { tons: 0.001, machineGunTons: 0.001, page: 39 } }, weapons, bins, catalog)) {
         out.push(finding("ammo", "warning", `${weapons.find((w) => w.mountId === short.mountId)?.row.name ?? "A weapon"} fires ammunition and the building has none: decide how many rounds.`, book.emplacementCite, { mountId: short.mountId }));
       }
     }

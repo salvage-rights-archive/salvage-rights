@@ -26,6 +26,8 @@ import { emplacementTypes, setArmorTons } from "./edit";
 import type { BuildingOnEdit } from "./edit";
 import { EquipmentPanel, OpeningsPanel, StructurePanel } from "./BuildingPanels";
 import { feedOf, matesOf } from "../../rules/building/complex";
+import { isLegacyBuildingEdition } from "../../rules/building/legacy";
+import LegacyBuildingEditor from "./legacy/LegacyBuildingEditor";
 import { BUILDING_HOME, buildingEditorHref, buildingSheetHref } from "./routes";
 import { downloadBuilding, openBuildingStorage } from "./storage";
 import type { BuildingStorage } from "./storage";
@@ -72,6 +74,7 @@ function Loader({ id }: { id: string }) {
     };
   }, [id]);
 
+  if (loaded.state === "ready" && isLegacyBuildingEdition(loaded.record.editionId)) return <LegacyBuildingEditor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} />;
   if (loaded.state === "ready") return <Editor key={loaded.record.id} initial={loaded.record} catalog={loaded.catalog} storage={loaded.storage} others={loaded.others} />;
   // No heading while loading: the frame names the page after the first heading it finds, which should be the unit's.
   if (loaded.state === "loading") return <div className="sr-page" role="status">Loading.</div>;
