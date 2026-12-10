@@ -43,7 +43,7 @@ describe("the AeroTech printed designs, as the list shows them", () => {
     const revised = render(<AeroReadyMadeList editionId="aerotech2-revised" catalog={catalog} onAdd={() => undefined} />);
     expect(within(revised.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "WarShips"]);
     cleanup();
-    for (const edition of ["tw-tm-so", "manual-1987", "compendium-1990", "battlespace"]) {
+    for (const edition of ["tw-tm-so", "manual-1987", "compendium-1990"]) {
       const none = render(<AeroReadyMadeList editionId={edition} catalog={catalog} onAdd={() => undefined} />);
       expect(none.container.textContent, edition).toBe("");
       cleanup();
