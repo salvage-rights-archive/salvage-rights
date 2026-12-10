@@ -40,6 +40,7 @@ import LevelSelect from "./editor/LevelSelect";
 import TypeSelect from "./editor/TypeSelect";
 import ArmorPanel from "./editor/ArmorPanel";
 import AlternativeRulesPanel from "./editor/AlternativeRulesPanel";
+import TierPanel from "./editor/TierPanel";
 import LevelThreePanel from "./editor/LevelThreePanel";
 import CopyEdition from "./editor/CopyEdition";
 import { importNotes, notesTitleOf } from "./editor/copyNotes";
@@ -1224,6 +1225,8 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
           onEdit={edit}
           readOnly={fixedHere}
         />
+
+        <TierPanel record={record} onEdit={edit} readOnly={fixedHere} />
 
         <AlternativeRulesPanel record={record} onEdit={edit} readOnly={fixedHere} />
 
