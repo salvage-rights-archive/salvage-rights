@@ -259,6 +259,18 @@ export const IO_AE_LAM_TABLES: EditionLamTable[] = [
   },
 ];
 
+/** The fighter firing arc of a weapon at a sheet location ("LT", "LT(R)"), by the LAM Fighter Firing Arcs Table (IO:AE p. 106). A split weapon or an unknown place gives "". */
+export function fighterArc(location: string): string {
+  const rear = location.endsWith("(R)");
+  const code = rear ? location.slice(0, -3) : location;
+  const row = IO_AE_LAM_TABLES.find((t) => t.title === "LAM Fighter Firing Arcs Table")?.rows;
+  const name: Record<string, string> = { HD: "Head", CT: "Center Torso", LT: "Left Torso", RT: "Right Torso", LA: "Left Arm", RA: "Right Arm", LL: "Left Leg", RL: "Right Leg" };
+  const place = name[code];
+  if (place === undefined || row === undefined) return "";
+  const wanted = rear && ["CT", "LT", "RT"].includes(code) ? `${place} (Rear)` : place;
+  return row.find((r) => r[0] === wanted)?.[1] ?? "";
+}
+
 /** The bomb types a bay may carry, with what each does when the bay takes a critical hit (p. 105). `explodes` is the points of damage, absent where the bomb does something else. */
 export const LAM_ORDNANCE: { id: string; name: string; explodes?: number; fuelPoints?: number; heat?: number }[] = [
   { id: "air-to-air-arrow", name: "Air-to-Air Arrow", explodes: 20 },

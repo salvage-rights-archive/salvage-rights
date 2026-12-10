@@ -60,6 +60,22 @@ describe("the warrior block of a Land-Air 'Mech: a second skill set (IO:AE p. 10
   });
 });
 
+describe("the LAM weapon table's Aero column (our reading: the fighter firing arc, IO:AE p. 106)", () => {
+  const withLaser = (record: MechRecord): MechRecord => ({ ...record, mounts: [...record.mounts, mount("l1", "medium-laser-is", "LA", 0), mount("l2", "medium-laser-is", "CT", 5)] });
+  it("heads the column and gives each weapon's arc under the current rules, and says it is our reading", () => {
+    const sheet = drawn(withLaser(lam(undefined)));
+    const text = [...sheet.querySelectorAll("svg.bt-sheet text")].map((t) => t.textContent);
+    expect(text).toContain("Aero");
+    expect(text).toContain("Left Wing");
+    expect(text).toContain("Nose");
+    expect(sheet.querySelector("[data-lam-not-printed]")?.textContent).toContain("Our reading");
+  });
+  it("is absent under the Manual", () => {
+    const text = [...drawn(withLaser(lam("manual-1987"))).querySelectorAll("svg.bt-sheet text")].map((t) => t.textContent);
+    expect(text).not.toContain("Aero");
+  });
+});
+
 describe("the LAM record sheet's extra hit boxes (IO:AE)", () => {
   const boxes = (record: MechRecord) => [...drawn(record).querySelectorAll("svg.bt-sheet [data-hits]")].map((g) => `${g.getAttribute("data-hits") ?? ""}:${String(g.querySelectorAll("circle").length)}`);
   it("adds Avionics 3, Landing Gear 1, Engine Hits 3 and Structural Integrity under the current rules", () => {

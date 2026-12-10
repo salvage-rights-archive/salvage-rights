@@ -118,11 +118,6 @@ export function LamModesBody({ modes, editionName, level = 3 }: { modes: LamMode
               </div>
             ))}
           </dl>
-          <ul>
-            {modes.alphaNotPrinted.map((line) => (
-              <li key={line}>{`Not printed: ${line}`}</li>
-            ))}
-          </ul>
         </section>
       )}
       {modes.notPrinted.length > 0 && (
