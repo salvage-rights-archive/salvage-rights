@@ -8,7 +8,7 @@ import { MASTER_RULES_REVISED_UNITS } from "./master-rules-units";
 import type { EditionUnits } from "./master-rules-units";
 import type { RulesLevel, StructureRow } from "./chassis";
 import type { TechBase } from "../rules/mech";
-import type { SheetHeat } from "./sheet";
+import type { SheetHeat, SheetOwn } from "./sheet";
 
 /** How the book builds a combat vehicle where it differs from TechManual (pp. 126-129, and the Equipment chapter's "Vehicles" paragraphs). The vehicle code reads this through
  * `rulesetOf(record.editionId).rules?.vehicle`; a ruleset with none keeps the current code. Each "our reading" is stated where the figure is used (rules/vehicle/vehicle.ts). */
@@ -232,6 +232,8 @@ export interface EditionRules {
   /** The book's own heat scale, where it prints one (Fourth Edition, r.p32): the sheet prints its rows and stops where the book does, with no Overflow box.
    * Absent: the current editions' (`SHEET_HEAT`, data/sheet.ts). */
   heat?: SheetHeat;
+  /** The book's own sheet layout where it differs from the later sheets' (Battledroids): its warrior block, heat sink grid and critical chart marks. Absent: the later sheets'. */
+  sheetOwn?: SheetOwn;
   /** false: the book's sheet prints no technology base box (The BattleTech Compendium's sheet, p. 140). Absent: it prints one. */
   sheetTechBase?: false;
   /** true: the book's sheet prints a Pod Space line (The BattleTech Compendium's sheet, p. 140). Absent: it prints none. */

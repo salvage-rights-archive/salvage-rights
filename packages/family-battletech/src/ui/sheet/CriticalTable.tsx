@@ -1,6 +1,7 @@
 // The critical table: each location's slots numbered 1 to 6 as on the published sheets, the hit boxes under the center torso
 // and the damage transfer diagram. Slot labels are the editor's own, from `layout`.
 import { criticalBoxes, EMPTY_SLOT, SHEET_COLUMNS } from "../../data/sheet";
+import type { SheetOwn } from "../../data/sheet";
 import { bodyOf, locationName } from "../../rules/mech";
 import type { LocationCode, Layout, MechRecord } from "../../rules/mech";
 import { dollUnitFromRecord } from "../doll/layouts";
@@ -18,7 +19,7 @@ const COLUMN_GAP = 6;
 export const FIXED_SHADE = "#d9d9d9";
 
 /** One location: its name, then its slots in groups of six, a 12-slot location marked 1-3 and 4-6 at the left. */
-function Location({ code, layout, labels, fixed, x, y, width }: { code: LocationCode; layout: Layout; labels: ReadonlyMap<string, string>; fixed: ReadonlySet<string>; x: number; y: number; width: number }) {
+function Location({ code, layout, labels, fixed, x, y, width, marks }: { code: LocationCode; layout: Layout; labels: ReadonlyMap<string, string>; fixed: ReadonlySet<string>; x: number; y: number; width: number; marks?: readonly string[] }) {
   const cells = layout.slots[code] ?? [];
   const groups = Math.max(1, Math.ceil(cells.length / 6));
   const label = width - 84;
@@ -32,8 +33,8 @@ function Location({ code, layout, labels, fixed, x, y, width }: { code: Location
         return (
           <g key={group}>
             {groups > 1 && (
-              <text x={x + 24} y={top + 3 * PITCH + 4} fontSize={28} fontWeight={700} textAnchor="middle" fill={INK}>
-                {`${String(group * 3 + 1)}-${String(group * 3 + 3)}`}
+              <text x={x + 24} y={top + 3 * PITCH + 4} fontSize={28} fontWeight={700} textAnchor="middle" fill={INK} {...(marks ? { "data-group-mark": "" } : {})}>
+                {marks?.[group] ?? `${String(group * 3 + 1)}-${String(group * 3 + 3)}`}
               </text>
             )}
             {cells.slice(group * 6, group * 6 + 6).map((cell, index) => {
@@ -70,7 +71,7 @@ function Location({ code, layout, labels, fixed, x, y, width }: { code: Location
 /** The height a location takes: its name and its groups of six slots. */
 const heightOf = (code: LocationCode, layout: Layout) => 40 + Math.max(1, Math.ceil((layout.slots[code]?.length ?? 0) / 6)) * (6 * PITCH + 12) + 6;
 
-export default function CriticalTable({ rect, record, layout, labels, fixed, combat }: { rect: Rect; record: MechRecord; layout: Layout; labels: ReadonlyMap<string, string>; fixed: ReadonlySet<string>; combat?: SheetFacts["combat"] }) {
+export default function CriticalTable({ rect, record, layout, labels, fixed, combat, own }: { rect: Rect; own?: SheetOwn; record: MechRecord; layout: Layout; labels: ReadonlyMap<string, string>; fixed: ReadonlySet<string>; combat?: SheetFacts["combat"] }) {
   const body = bodyOf(record.configuration);
   const columns = Object.hasOwn(SHEET_COLUMNS, body) ? SHEET_COLUMNS[body] : undefined;
   if (!layout.supported || !columns) {
@@ -93,7 +94,7 @@ export default function CriticalTable({ rect, record, layout, labels, fixed, com
       .map((code) => {
         const at = y;
         y += heightOf(code, layout) + 8;
-        return <Location key={code} code={code} layout={layout} labels={labels} fixed={fixed} x={columnX(index)} y={at} width={width} />;
+        return <Location key={code} code={code} layout={layout} labels={labels} fixed={fixed} x={columnX(index)} y={at} width={width} {...(own ? { marks: own.groupMarks } : {})} />;
       });
   };
   // The middle column: head and center torso, then the hit boxes and the damage transfer diagram.
@@ -101,7 +102,7 @@ export default function CriticalTable({ rect, record, layout, labels, fixed, com
   const middleEnd = middle.reduce((y, code) => y + (layout.slots[code] ? heightOf(code, layout) + 8 : 0), top);
   const hitsTop = middleEnd + 6;
   const unit = dollUnitFromRecord(record);
-  const hitBoxes = criticalBoxes(record.chassis.gyro);
+  const hitBoxes = own?.hitBoxes ?? criticalBoxes(record.chassis.gyro);
   // A book whose sheet carries a Combat Value and a Cost line puts them under the hit boxes (the Rules of Warfare, audit C s.7).
   const linesTop = hitsTop + hitBoxes.length * 34 + 4;
   const diagramTop = linesTop + (combat === undefined ? 10 : 76);
