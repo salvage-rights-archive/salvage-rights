@@ -1,5 +1,6 @@
 // The sheet's content as text, for a screen reader: the 'Mech data as a list of terms, the inventory as a table, and the
 // armor and structure points of each location as a list. Visually hidden, and not printed.
+import { fighterArc } from "../../data/lam-tables";
 import { EMPTY_SLOT } from "../../data/sheet";
 import { mapsheetsText } from "../../rules/catalog";
 import { bracketed } from "./facts";
@@ -58,7 +59,7 @@ export default function SheetText({ facts, record, marks = [], heading = "The re
         <caption>Weapons and equipment inventory</caption>
         <thead>
           <tr>
-            {["Qty", "Type", "Loc", "Ht", "Dmg", "Min", "Sht", "Med", "Lng"].map((heading) => (
+            {["Qty", "Type", "Loc", "Ht", "Dmg", "Min", "Sht", "Med", "Lng", ...(facts.lamSheet === undefined ? [] : ["Aero"])].map((heading) => (
               <th key={heading} scope="col">
                 {heading}
               </th>
@@ -83,6 +84,7 @@ export default function SheetText({ facts, record, marks = [], heading = "The re
               ) : (
                 <td colSpan={4}>{mapsheetsText(line.mapsheets)}</td>
               )}
+              {facts.lamSheet !== undefined && <td>{line.sub ? "" : fighterArc(line.location)}</td>}
             </tr>
           ))}
         </tbody>
