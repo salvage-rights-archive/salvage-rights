@@ -1,6 +1,8 @@
 // What the building editor decides before a record is touched: the edit callback type, the equipment on offer and small edits to a record. Pure functions; every book
 // figure comes from data/building.ts and rules/building.
 import { BUILDING_CLASSES, BUILDING_CLASS_RULES, structuralOptionOf } from "../../data/building";
+import { MOBILE_CLASSES, MOBILE_MIN_HEXES, MOBILE_TYPES, mobileClassOf, mobileMotiveOf, mobileTypeRow } from "../../data/mobile-structure";
+import type { MobileMotiveId, MobilePowerId } from "../../data/mobile-structure";
 import type { BuildingClassId, BuildingTypeId } from "../../data/building";
 import { equipmentAvailable } from "../../rules/availability";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
@@ -8,7 +10,8 @@ import { DEFAULT_LEVEL } from "../../rules/levels";
 import type { MechRecord } from "../../rules/mech";
 import type { BuildingMount, BuildingRecord } from "../../rules/building/building";
 import { armorPointsFor, generatorTonsFor, printedForBuildings, rulesOf } from "../../rules/building/construct";
-import { sameHex } from "../../rules/building/layout";
+import { neighbour, sameHex } from "../../rules/building/layout";
+import { isQuarter } from "../../rules/building/mobile";
 import { EMPLACEMENT_HEX, emplacementBand, maxArmorTons, rowOfType, shapeFor, typesOfClass } from "../../rules/building/make";
 
 /** An edit to a record, and the callback the page hands each panel: edits with the same `field` in a row (one visit to a field) are one Undo step. */
@@ -52,12 +55,16 @@ export function offeredEquipment(record: BuildingRecord, catalog: Catalog, every
 }
 
 /** The classifications the editor offers. */
-export const classificationChoices = (): { id: BuildingClassId; label: string }[] => BUILDING_CLASSES.map((c) => ({ id: c.id, label: c.label }));
+export const classificationChoices = (mobile = false): { id: BuildingClassId; label: string }[] => (mobile ? MOBILE_TYPES.map((c) => ({ id: c.id, label: c.label })) : BUILDING_CLASSES.map((c) => ({ id: c.id, label: c.label })));
+
+/** The size and CF row of the record's classification and type: the Mobile Structure Types Table for a mobile structure (TO:AUE p. 76), else TO:AR p. 113. */
+export const typeRowOf = (s: NonNullable<BuildingRecord["structure"]>): { cf: readonly [number, number]; maxHexes?: number; maxLevels?: number } | undefined =>
+  s.mobile !== undefined ? mobileTypeRow(s.classification, s.type) : s.classification ? rowOfType(s.classification, s.type) : undefined;
 
 /** The types a classification offers, with their CF bands, for a select. */
-export const typeChoices = (classification: BuildingClassId): { id: BuildingTypeId; label: string; cf: readonly [number, number] }[] =>
-  typesOfClass(classification).flatMap((id) => {
-    const row = rowOfType(classification, id);
+export const typeChoices = (classification: BuildingClassId, mobile = false): { id: BuildingTypeId; label: string; cf: readonly [number, number] }[] =>
+  (mobile ? (Object.keys(mobileClassOf(classification)?.types ?? {}) as BuildingTypeId[]) : typesOfClass(classification)).flatMap((id) => {
+    const row = mobile ? mobileTypeRow(classification, id) : rowOfType(classification, id);
     return row ? [{ id, label: id[0]?.toUpperCase() + id.slice(1), cf: row.cf }] : [];
   });
 
@@ -67,13 +74,18 @@ export const cfBandOf = (classification: BuildingClassId, type: BuildingTypeId |
 /** The CF band of the building's classification and type. */
 export const cfBand = (record: BuildingRecord): readonly [number, number] => {
   const s = record.structure;
-  return (s?.classification ? rowOfType(s.classification, s.type)?.cf : undefined) ?? emplacementBand(s?.type ?? "light");
+  return (s ? typeRowOf(s)?.cf : undefined) ?? emplacementBand(s?.type ?? "light");
 };
 
 /** Keeps armor in whole tons under the CF (a Castles Brian's under twice its capital CF), and none where the classification takes none. */
 function clampArmor(draft: BuildingRecord): void {
   const s = draft.structure;
   if (!s) return;
+  // A mobile structure keeps its points, whatever they are, up to its CF and only on a Fortress (TO:AUE p. 82).
+  if (s.mobile !== undefined) {
+    s.armor = s.classification === "fortress" ? Math.max(0, Math.min(s.cf, Math.round(s.armor))) : 0;
+    return;
+  }
   const most = maxArmorTons(draft);
   const tons = Math.min(most, Math.ceil(s.armor / armorPointsFor(draft, 1)));
   s.armor = armorPointsFor(draft, tons);
@@ -83,6 +95,14 @@ function clampArmor(draft: BuildingRecord): void {
 function tidyStructure(draft: BuildingRecord): void {
   const s = draft.structure;
   if (!s) return;
+  if (s.mobile !== undefined) {
+    delete s.options;
+    delete s.subsurface;
+    delete s.surface;
+    delete s.doors;
+    delete s.elevators;
+    return;
+  }
   const open = (s.options ?? []).filter((id) => {
     const o = structuralOptionOf(id);
     return o !== undefined && (s.classification === null || o.classes.includes(s.classification)) && (o.types === undefined || s.type === null || o.types.includes(s.type));
@@ -100,11 +120,14 @@ function tidyStructure(draft: BuildingRecord): void {
 export function setClassification(draft: BuildingRecord, classification: BuildingClassId): void {
   const s = draft.structure;
   if (!s) return;
+  if (s.mobile !== undefined && !MOBILE_CLASSES.includes(classification)) return;
   s.classification = classification;
-  const types = typesOfClass(classification);
+  const types = s.mobile !== undefined ? (Object.keys(mobileClassOf(classification)?.types ?? {}) as BuildingTypeId[]) : typesOfClass(classification);
   s.type = types.length === 0 ? null : s.type !== null && types.includes(s.type) ? s.type : (types[0] ?? null);
   fit(draft);
-  if (BUILDING_CLASS_RULES[classification].unit === "hexside" || classification === "bridge") s.hexes = shapeFor(classification, s.hexes.length);
+  if (s.mobile === undefined && (BUILDING_CLASS_RULES[classification].unit === "hexside" || classification === "bridge")) s.hexes = shapeFor(classification, s.hexes.length);
+  // A Fortress cannot fly (TO:AUE p. 76).
+  if (s.mobile !== undefined && !(mobileClassOf(classification)?.motives ?? []).includes(s.mobile.motive)) setMotive(draft, "ground");
   tidyStructure(draft);
   clampArmor(draft);
 }
@@ -113,11 +136,11 @@ export function setClassification(draft: BuildingRecord, classification: Buildin
 function fit(draft: BuildingRecord): void {
   const s = draft.structure;
   if (!s || s.classification === null) return;
-  const row = rowOfType(s.classification, s.type);
+  const row = typeRowOf(s);
   if (!row) return;
   s.cf = Math.min(row.cf[1], Math.max(row.cf[0], s.cf));
   if (row.maxLevels !== undefined) s.levels = Math.min(row.maxLevels, s.levels);
-  if (s.classification === "gun-emplacement") s.levels = 1;
+  if (s.classification === "gun-emplacement" && s.mobile === undefined) s.levels = 1;
   s.levels = Math.max(1, s.levels);
   if (row.maxHexes !== undefined && s.hexes.length > row.maxHexes) relocate(draft, s.hexes.slice(0, row.maxHexes));
 }
@@ -131,6 +154,8 @@ function relocate(draft: BuildingRecord, hexes: string[]): void {
   for (const m of draft.mounts) if (m.location !== "guns" && !hexes.some((h) => sameHex(h, m.location))) m.location = first;
   if (s.doors) s.doors = s.doors.filter((d) => hexes.some((h) => sameHex(h, d.hex)));
   if (s.elevators) s.elevators = s.elevators.filter((e) => hexes.some((h) => sameHex(h, e.hex)));
+  if (s.mobile?.linkages) s.mobile.linkages = s.mobile.linkages.filter((l) => hexes.some((h) => sameHex(h, l)));
+  if (s.mobile?.fuelHexes) s.mobile.fuelHexes = s.mobile.fuelHexes.filter((l) => hexes.some((h) => sameHex(h, l)));
 }
 
 /** Makes the building a type: the CF is held to the type's band and the armor to what the CF allows. */
@@ -173,10 +198,10 @@ export function toggleHex(draft: BuildingRecord, hex: string): void {
   if (!s) return;
   const at = s.hexes.findIndex((h) => sameHex(h, hex));
   if (at >= 0) {
-    if (s.hexes.length > 1) relocate(draft, s.hexes.filter((_, i) => i !== at));
+    if (s.hexes.length > (s.mobile === undefined ? 1 : MOBILE_MIN_HEXES)) relocate(draft, s.hexes.filter((_, i) => i !== at));
     return;
   }
-  const row = s.classification ? rowOfType(s.classification, s.type) : undefined;
+  const row = typeRowOf(s);
   if (row?.maxHexes !== undefined && s.hexes.length >= row.maxHexes) return;
   s.hexes = [...s.hexes, hex];
 }
@@ -239,3 +264,96 @@ export const emplacementTypes = (): { id: BuildingTypeId; label: string; cf: rea
 
 /** Whether an item may sit in a turret: a weapon or equipment item, not ammunition, heat sinks, a generator or filler. */
 export const turretable = (m: BuildingMount): boolean => m.generator === undefined && m.special === undefined && m.equipmentId !== null && !/^ammo-/.test(m.equipmentId) && !/heat-sink/.test(m.equipmentId);
+
+// ---- Scope C: mobile structures (TO:AUE pp. 75-86) ------------------------------------------------------------------------------------------------------------
+
+/** Makes a building a mobile structure: a Building, Hangar or Fortress (the classification kept where it is one), at least two hexes, ground motive and fusion power at 1 MP to start. What
+ * only a static building has (generator, doors, elevators, options, complex) is dropped. */
+export function makeMobile(draft: BuildingRecord): void {
+  const s = draft.structure;
+  if (!s || s.mobile !== undefined) return;
+  s.mobile = { motive: "ground", power: "fusion", mp: 1 };
+  s.classification = s.classification !== null && MOBILE_CLASSES.includes(s.classification) ? s.classification : "standard";
+  const types = Object.keys(mobileClassOf(s.classification)?.types ?? {}) as BuildingTypeId[];
+  s.type = s.type !== null && types.includes(s.type) ? s.type : (types[0] ?? null);
+  draft.mounts = draft.mounts.filter((m) => m.generator === undefined);
+  delete draft.complex;
+  delete s.military;
+  delete s.fuelHours;
+  if (s.hexes.length < MOBILE_MIN_HEXES) {
+    const first = s.hexes[0] ?? EMPLACEMENT_HEX;
+    s.hexes = [first, neighbour(first, 2) ?? first];
+  }
+  fit(draft);
+  tidyStructure(draft);
+  clampArmor(draft);
+}
+
+/** Takes the mobile section off: the record is a static building again, with no equipment changed. */
+export function makeStatic(draft: BuildingRecord): void {
+  const s = draft.structure;
+  if (!s) return;
+  delete s.mobile;
+  fit(draft);
+  clampArmor(draft);
+}
+
+/** Sets the motive system; the MP is held to what it allows (TO:AUE p. 78). */
+export function setMotive(draft: BuildingRecord, motive: MobileMotiveId): void {
+  const m = draft.structure?.mobile;
+  if (!m) return;
+  m.motive = motive;
+  const most = mobileMotiveOf(motive)?.maxMp ?? m.mp;
+  m.mp = Math.min(m.mp, most);
+  if (motive === "submersible") delete m.sealed;
+}
+export function setPower(draft: BuildingRecord, power: MobilePowerId): void {
+  const m = draft.structure?.mobile;
+  if (m) m.power = power;
+}
+/** Sets the maximum MP in quarter points, between a quarter and what the motive system allows. */
+export function setMp(draft: BuildingRecord, mp: number): void {
+  const m = draft.structure?.mobile;
+  if (!m) return;
+  const most = mobileMotiveOf(m.motive)?.maxMp ?? mp;
+  const quarter = isQuarter(mp) ? mp : Math.round(mp * 4) / 4;
+  m.mp = Math.min(most, Math.max(0.25, quarter));
+}
+/** Sets the operating range in kilometres (none for 0 or less). */
+export function setRange(draft: BuildingRecord, km: number): void {
+  const m = draft.structure?.mobile;
+  if (!m) return;
+  if (km > 0) m.rangeKm = Math.round(km);
+  else delete m.rangeKm;
+}
+export function setSealed(draft: BuildingRecord, on: boolean): void {
+  const m = draft.structure?.mobile;
+  if (!m) return;
+  if (on) m.sealed = true;
+  else delete m.sealed;
+}
+/** Puts a modular structure linkage in a hex or takes it out (TO:AUE p. 81). */
+export function toggleLinkage(draft: BuildingRecord, hex: string): void {
+  const m = draft.structure?.mobile;
+  if (!m) return;
+  const has = (m.linkages ?? []).some((h) => sameHex(h, hex));
+  const next = has ? (m.linkages ?? []).filter((h) => !sameHex(h, hex)) : [...(m.linkages ?? []), hex];
+  if (next.length > 0) m.linkages = next;
+  else delete m.linkages;
+}
+/** Keeps the fuel in a hex or spreads it back over all of them (TO:AUE p. 80). */
+export function toggleFuelHex(draft: BuildingRecord, hex: string): void {
+  const m = draft.structure?.mobile;
+  if (!m) return;
+  const has = (m.fuelHexes ?? []).some((h) => sameHex(h, hex));
+  const next = has ? (m.fuelHexes ?? []).filter((h) => !sameHex(h, hex)) : [...(m.fuelHexes ?? []), hex];
+  if (next.length > 0) m.fuelHexes = next;
+  else delete m.fuelHexes;
+}
+/** Armor in points, whole points up to the CF, on a Fortress (TO:AUE p. 82). */
+export function setArmorPoints(draft: BuildingRecord, points: number): void {
+  const s = draft.structure;
+  if (!s) return;
+  s.armor = points;
+  clampArmor(draft);
+}

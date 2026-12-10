@@ -288,6 +288,11 @@ export function toBuildingBlk(record: BuildingRecord, catalog: Catalog): { fileN
   // MegaMek's building files hold four classes (standard, hangar, fortress, gun emplacement). A tent, fence, wall, bridge or Castles Brian written under one of those codes would be read as
   // another kind of building, so no file is written for them (the owner's ruling of 2026-12-08, question 6: our own sheets only, warned on export).
   const own = record.structure;
+  // MegaMek has no mobile structure unit type (checked 2026-12-10: its building files hold buildings, hangars, fortresses and gun emplacements, none of which can move), so none is written.
+  if (own?.mobile !== undefined) {
+    const refused = "MegaMek has no mobile structures: its building files are for buildings that stand still, and it would read this one as a fortress, hangar or building without its motive system, MP or power system. No file is written. Use Export to keep this mobile structure in our own file, and its record sheet to print it.";
+    return { fileName: "", text: "", warnings: [refused], refused };
+  }
   if (record.kind === "building" && own?.classification && own.megamekCodes === undefined && classCodeOf(own.classification) === undefined) {
     const found = buildingClassOf(own.classification)?.label ?? own.classification;
     const label = own.classification === "castle-brian" ? found : found.toLowerCase();
