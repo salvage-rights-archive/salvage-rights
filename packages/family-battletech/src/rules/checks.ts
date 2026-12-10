@@ -1364,6 +1364,16 @@ function onePerUnitCheck({ record }: CheckInput): Finding[] {
   return out;
 }
 
+/**
+ * A unit mounts one Supercharger (Tactical Operations: Advanced Units and Equipment, errata v7.0, p. 156, Construction Rules). The older books name no such
+ * limit, so an edition with rules of its own (`Ruleset.rules`) keeps its own reading and only the current editions are held to it.
+ */
+function superchargerCheck({ record }: CheckInput): Finding[] {
+  if (rulesetOf(record.editionId).rules) return [];
+  const found = record.mounts.filter((m) => stemOf(m.equipmentId ?? "") === "supercharger");
+  return found.slice(1).map((extra) => finding("supercharger", "error", `${extra.name} is one Supercharger too many; a unit may mount only one.`, { where: { mountId: extra.id }, cite: { book: "Tactical Operations: Advanced Units and Equipment", page: 156 } }));
+}
+
 /** MASC and Triple-Strength Myomer may not share a BattleMech (TechManual p.52, p.232). Either may be named by the chassis or mounted. */
 function myomerCheck({ record, catalog }: CheckInput): Finding[] {
   const items = equipmentItems(record, catalog).items;
@@ -1839,6 +1849,7 @@ export const CHECKS: Check[] = [
   { id: "pairing", editions: "all", run: pairingCheck },
   { id: "artemis", editions: "all", run: artemisCheck },
   { id: "myomer", editions: "all", run: myomerCheck },
+  { id: "supercharger", editions: "all", run: superchargerCheck },
   { id: "stealth", editions: "all", run: stealthCheck },
   { id: "patchwork", editions: "all", run: patchworkCheck },
   { id: "aes", editions: "all", run: aesCheck },
