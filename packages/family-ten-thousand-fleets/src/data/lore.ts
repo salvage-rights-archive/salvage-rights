@@ -113,7 +113,7 @@ export const LORE: readonly LoreEntry[] = [
     title: "Shamballa",
     category: "world",
     summary:
-      "The Singularity's seat: asteroid 2679 WLX, 178 km long and 147 km mean diameter, about 17 per cent ice, in the Carmine system some 300 light years from Terra. Hydroponic caverns, six fusion reactors, a casino-and-corporate city over a slum warren, and no law above Autenrieth-Fujita's board.",
+      "The Singularity's seat: asteroid 2679 WLX, 178 km long and 147 km mean diameter, about 17 per cent ice by volume, in the Carmine system some 300 light years from Terra. Hydroponic caverns, six fusion reactors, a casino-and-corporate city over a slum warren, and no law above Autenrieth-Fujita's board.",
     inPlay:
       "A raid or a parley: the one place in the setting where the Singularity's own ground can be walked.",
     chapters: [19, 42, 59, 146],
@@ -297,7 +297,7 @@ export const LORE: readonly LoreEntry[] = [
     title: "The Luna naval yards",
     category: "world",
     summary:
-      "The fleet's yard and academy at Luna: three space elevators, three carrier berths and twelve smaller ones, nationalized by the first emperor Maximilian Ascania Solaris, with domes and the fleet academy at the south pole and a catapult range at Shackleton Crater.",
+      "The fleet's yard and academy at Luna: three space elevators, three carrier berths and twelve smaller berths, nationalized by the first emperor Maximilian Ascania Solaris. Domes and the academy stand at the south pole, with Astra Labs' catapult range at Shackleton Crater.",
     inPlay:
       "A yard is a scenario map: berths, elevators, a catapult and a prototype that must not be lost.",
     chapters: [145],
@@ -308,10 +308,10 @@ export const LORE: readonly LoreEntry[] = [
     title: "Astra Labs",
     category: "institution",
     summary:
-      "The thruster house on Luna: fourth-generation metallic-hydrogen vectoring thrusters, a test pilot, and a cockpit programme with LeShaii crystal anchors and a grav-generator built with Imbrium Gravitics that offsets three g, with four promised.",
+      "The thruster house on Luna: fourth-generation metallic-hydrogen vectoring thrusters, a facility and a test pilot, and a cockpit programme with LeShaii crystal anchors and a grav-generator built with Imbrium Gravitics that offsets three g, with four promised.",
     inPlay:
       "The patron who supplies the next machine: a test range, a prototype, and a schedule the war does not respect.",
-    chapters: [140, 142, 144, 145],
+    chapters: [108, 127, 140, 142, 144, 145],
     canonical: true,
   },
   {
@@ -341,7 +341,7 @@ export const LORE: readonly LoreEntry[] = [
     title: "Beck Bioscience",
     category: "institution",
     summary:
-      "The Beck family's genetics house on Mars, at Elysium City. It sells genetics, not machines, and spent what it had on Delvan's lace, AI exemption and Ithax; his tournament invitation came from Senator Rebane's last favour.",
+      "The Beck family's genetics house on Mars, at Elysium City. It sells genetics, not machines; the family spent what it had on Delvan's lace, AI exemption and Ithax, and his tournament invitation came from Senator Rebane's last favour.",
     inPlay:
       "A patron with money but no army: a contract worth taking, and a family that expects a return on it.",
     chapters: [147],
@@ -352,10 +352,10 @@ export const LORE: readonly LoreEntry[] = [
     title: "The Shamballa tournament",
     category: "custom",
     summary:
-      "Autenrieth-Fujita's tournament on Shamballa: sixty-four spots, one invitation to every ducal house, nine arenas each a different environment, a purse over thirty million credits, a DF-4 Erinyes for the winner and fourth-generation parts for second and third.",
+      "Autenrieth-Fujita's tournament on Shamballa: sixty-four spots, one invitation to every ducal house, nine arenas each a different environment, and a purse over thirty million credits. The winner takes a DF-4 Erinyes; second and third take a fourth-generation mech system and retrofit expertise.",
     inPlay:
       "The next arc's frame: an invitation is a seat at the table, a house's choice of champion is a political act, and the arenas are the scenario list.",
-    chapters: [136, 141, 144, 147],
+    chapters: [136, 140, 141, 144, 147],
     canonical: true,
   },
   {
