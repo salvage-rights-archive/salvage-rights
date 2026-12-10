@@ -4,6 +4,7 @@
 import { describe, expect, it } from "vitest";
 import { LEGACY_EDITIONS } from "../data/editions";
 import { rulesetOf } from "../data/rulesets";
+import { checkListed, newListedInfantry } from "./listed-units";
 
 const EDITION = "second-edition";
 const units = () => rulesetOf(EDITION).rules?.units;
@@ -59,6 +60,14 @@ describe("CityTech's infantry (p. 36)", () => {
     // No anti-'Mech table is printed: its tables are empty and cite no page.
     expect(units()?.antiMech.leg.platoon).toEqual([]);
     expect(units()?.antiMech.pages).toEqual([]);
+  });
+
+  it("sends the player to CityTech's page, not the 1985 book's", () => {
+    // Its platoon pages are CityTech's (pp. 24, 35 and 36), so a cite that named only the page would send a reader to the 1985 book.
+    const ruleset = rulesetOf(EDITION);
+    const units = ruleset.rules!.units!;
+    const bare = { ...newListedInfantry(EDITION, units.platoons.entries[0]!, "inner-sphere", false), listed: undefined };
+    expect(checkListed(bare, ruleset).map((finding) => finding.cite)).toEqual(["CityTech, p. 36"]);
   });
 
   it("offers the infantry beside the BattleMech and the vehicle, all ready", () => {
