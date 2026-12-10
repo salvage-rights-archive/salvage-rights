@@ -25,6 +25,17 @@ describe("the design quirk table", () => {
     expect(quirkRow("low_profile", "unit")?.points.mech).toBe(3);
   });
 
+  it("prices Static Ammo Feed at 1 point and words Weak Legs as the errata does (BattleMech Manual errata v7.01, p. 89)", () => {
+    expect(quirkRow("static_feed", "weapon")?.points.mech).toBe(1);
+    expect(quirkRow("weak_legs", "unit")?.effect).toContain("only the leg it hits");
+  });
+
+  it("words Overhead Arms as the errata does: terrain effect only, and only with line of sight (BattleMech Manual errata v7.01, p. 85)", () => {
+    const effect = quirkRow("overhead_arms", "unit")?.effect ?? "";
+    expect(effect).toContain("line of sight");
+    expect(effect).toContain("for the effect of terrain");
+  });
+
   it("keeps the two scopes of a shared code apart", () => {
     expect(quirkRow("fast_reload", "unit")?.scope).toBe("unit");
     expect(quirkRow("fast_reload", "weapon")?.scope).toBe("weapon");
