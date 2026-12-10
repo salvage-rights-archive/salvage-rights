@@ -5,6 +5,8 @@ import { fighterAllowed } from "./aero-omni";
 import { engineRating, fighterArmorPoints, fighterTally, newAeroRecord, vstolTons } from "./aero";
 import type { AeroRecord } from "./aero";
 import { aeroBattleValue, aeroCost } from "./aero-bv";
+import { aeroCopyTargets, copyAeroToEdition } from "./aero-copy";
+import { AT1_HEAT, sheetProfileFor } from "../data/aero-sheet";
 import { checkAero } from "./aero-checks";
 import { loadCatalog } from "./catalog";
 
@@ -106,5 +108,40 @@ describe("Manual 1987 and Compendium 1990 fighters: checks and Omni", () => {
     expect(fighterAllowed({ unitType: "aerospace-fighter", editionId: COMPENDIUM, techBase: "clan" }).ok).toBe(true);
     expect(fighterAllowed({ unitType: "aerospace-fighter", editionId: COMPENDIUM, techBase: "inner-sphere" }).ok).toBe(false);
     expect(fighterAllowed({ unitType: "aerospace-fighter", editionId: MANUAL, techBase: "clan" }).ok).toBe(false);
+  });
+});
+
+describe("Manual 1987 and Compendium 1990 fighters: sheets and copies", () => {
+  it("each book has one fighter sheet that serves both kinds, with its own Hits Taken track and the AeroTech heat rows", () => {
+    for (const [edition, track, cite] of [[MANUAL, ["3", "5", "7", "10", "11", "Dead"], /Manual.*94/], [COMPENDIUM, ["3", "5", "7", "11", "Dead"], /Compendium.*146/]] as const) {
+      const aero = sheetProfileFor(edition, "aerospace-fighter");
+      expect(aero?.hitsTrack).toEqual(track);
+      expect(sheetProfileFor(edition, "conventional-fighter")).toBe(aero);
+      expect(aero?.heat?.cite).toMatch(cite);
+      expect(aero?.heat?.rows).toEqual(AT1_HEAT.rows);
+      expect(aero?.notice).toMatch(cite);
+    }
+    expect(sheetProfileFor(MANUAL, "dropship")).toBeUndefined();
+  });
+
+  it("a copy out of the current rules names the weapon, tech base and Omni the Manual lacks, and keeps the parts", () => {
+    const source = fighter("tw-tm-so", { techBase: "clan", omni: {}, rulesLevel: "standard", mounts: mountsOf([["NO", "gauss-rifle-is"]]) });
+    const { record, lacks } = copyAeroToEdition(source, MANUAL, catalog);
+    const what = lacks.map((l) => l.what);
+    expect(what).toContain("Gauss Rifle");
+    expect(what).toContain("Clan technology");
+    expect(what).toContain("The OmniFighter chassis");
+    expect(record.editionId).toBe(MANUAL);
+    expect(record.id).not.toBe(source.id);
+    expect(record.omni).toBeUndefined();
+    expect(record.rulesLevel).toBeUndefined();
+    expect(record.mounts).toHaveLength(1);
+    expect(aeroCopyTargets(MANUAL, "aerospace-fighter").map((e) => e.id)).toContain(COMPENDIUM);
+    expect(aeroCopyTargets(MANUAL, "aerospace-fighter").map((e) => e.id)).not.toContain(MANUAL);
+  });
+
+  it("a copy between the two books lacks only what differs", () => {
+    const { lacks } = copyAeroToEdition(fighter(COMPENDIUM, { engine: { type: "xl" } }), MANUAL, catalog);
+    expect(lacks.map((l) => l.what)).toEqual(["The xl engine"]);
   });
 });

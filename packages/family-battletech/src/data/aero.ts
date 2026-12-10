@@ -1238,3 +1238,9 @@ export function capitalSystemFigure(kind: string, editionId: string): CapitalSys
   const row = CAPITAL_SYSTEMS.find((r) => r.kind === kind);
   return row && figureOf(row.figures, editionId);
 }
+
+/** The tech bases an edition's fighter rules build with: AeroTech and the 1987 Manual list the Inner Sphere only, the 1990 Compendium adds the Clans (Compendium p. 126), the later books also mix them. */
+export function aeroTechBases(editionId: string): string[] {
+  if (editionId === FIGHTER_EDITIONS.at1 || editionId === FIGHTER_EDITIONS.m87) return ["inner-sphere"];
+  return editionId === FIGHTER_EDITIONS.c90 ? ["inner-sphere", "clan"] : ["inner-sphere", "clan", "mixed"];
+}

@@ -244,11 +244,11 @@ export function copyChassisToEdition(chassis: OmniChassis, targetEditionId: stri
 }
 
 /** What a copy or an import says of what the edition lacks, in its own words: "Not in <edition>: <what>." with the reason beside it where there is one. */
-export const lackNotes = (targetEditionId: string, lacks: readonly Lack[]): string[] => lacks.map((lack) => `Not in ${editionName(targetEditionId)}: ${lack.what}.${lack.why === undefined ? "" : ` ${lack.why}`}`);
+export const lackNotes = (targetEditionId: string, lacks: readonly Lack[], nameOf: (id: string) => string = editionName): string[] => lacks.map((lack) => `Not in ${nameOf(targetEditionId)}: ${lack.what}.${lack.why === undefined ? "" : ` ${lack.why}`}`);
 
 /** What the new editor is told when it opens a copy, in the shape the import page uses for its notes: that it is a copy, from which edition, and each thing the target lacks or the copy leaves off. */
-export function copyState(sourceEditionId: string, targetEditionId: string, lacks: Lack[]): { notes: string[]; notesTitle: string; copied: true } {
-  const notes = [`Copied from ${editionName(sourceEditionId)}.`, ...lackNotes(targetEditionId, lacks)];
+export function copyState(sourceEditionId: string, targetEditionId: string, lacks: Lack[], nameOf: (id: string) => string = editionName): { notes: string[]; notesTitle: string; copied: true } {
+  const notes = [`Copied from ${nameOf(sourceEditionId)}.`, ...lackNotes(targetEditionId, lacks, nameOf)];
   return { notes, notesTitle: "Copy notes", copied: true };
 }
 
