@@ -4,11 +4,129 @@
 // worksheet (rules/battlespace-construction.ts) is shown beside a design as information, not as a check.
 import type { AeroFinding } from "./aero-checks";
 import type { AeroRecord } from "./aero";
+import {
+  BS_BAY_MAX_WEAPONS,
+  BS_CAPITAL_BAY_MAX_FIRE_FACTOR,
+  bsBayCapitalFireFactor,
+  bsBayFigures,
+  bsBayWeaponCount,
+  bsPartRows,
+} from "./battlespace-bays";
 import { BS_KIND_NAME, bsArmorFacings } from "./battlespace-section";
-import { BS_MASS_LIMITS, BS_RULEBOOK, bsMaxThrust } from "./battlespace-construction";
+import type { BsSection } from "./battlespace-section";
+import {
+  BS_MASS_LIMITS,
+  BS_RULEBOOK,
+  bsMaxThrust,
+} from "./battlespace-construction";
 
 const num = (n: number): string => String(Math.round(n * 1000) / 1000);
 const BOOK = BS_RULEBOOK;
+
+/**
+ * The bays built from single weapons (Master Weapons Table, pp. 69-71) held to the bay rules of pp. 68 and 74: a known weapon of one class, at most eight weapons in
+ * a standard bay and 70 Fire Factors in a capital one, one kind of missile in a capital missile bay, one bay of a class in an arc, and figures that still agree with
+ * the table. A printed line (no parts) is never held to these: the Sourcebook's ships were not built by the Rulebook's steps.
+ */
+function checkBuiltBays(bs: BsSection): AeroFinding[] {
+  const out: AeroFinding[] = [];
+  const seen = new Map<string, number>();
+  bs.weapons.forEach((line, index) => {
+    if (line.parts === undefined) return;
+    const where = { field: `weapons.${String(index)}`, arc: line.arc };
+    const label = `${line.arc} ${line.weaponClass}`.trim();
+    const { rows, unknown } = bsPartRows(line.parts);
+    for (const id of unknown)
+      out.push({
+        check: "bs-bay",
+        level: "error",
+        message: `${label}: "${id}" is not a weapon of the Master Weapons Table.`,
+        where,
+        cite: `${BOOK}, pp. 69-71`,
+      });
+    const classes = new Set(rows.map(({ weapon }) => weapon.bayClass));
+    // The capital missile classes are one per missile (Whale, Shark, Bcuda), so this also says a capital missile bay holds one kind of missile.
+    if (classes.size > 1)
+      out.push({
+        check: "bs-bay",
+        level: "error",
+        message: `${label}: a bay holds one class of weapon; this one mixes ${[...classes].map(String).join(" and ")}.`,
+        where,
+        cite: `${BOOK}, p. 68`,
+      });
+    if (
+      rows.some(
+        ({ weapon }) => weapon.bayClass === null || weapon.fireFactor === null,
+      )
+    )
+      out.push({
+        check: "bs-bay",
+        level: "error",
+        message: `${label}: a weapon here has no Fire Factor in the table and cannot stand in a bay.`,
+        where,
+        cite: `${BOOK}, pp. 69-71`,
+      });
+    const capital = rows.some(({ weapon }) => weapon.capital);
+    if (capital && rows.some(({ weapon }) => !weapon.capital))
+      out.push({
+        check: "bs-bay",
+        level: "error",
+        message: `${label}: capital weapons and standard weapons do not share a bay.`,
+        where,
+        cite: `${BOOK}, p. 78`,
+      });
+    if (capital) {
+      const factor = bsBayCapitalFireFactor(line.parts);
+      if (factor > BS_CAPITAL_BAY_MAX_FIRE_FACTOR)
+        out.push({
+          check: "bs-bay",
+          level: "warning",
+          message: `${label}: a capital bay holds at most ${String(BS_CAPITAL_BAY_MAX_FIRE_FACTOR)} Fire Factors; this one has ${num(factor)}.`,
+          where,
+          cite: `${BOOK}, p. 78`,
+        });
+    } else if (
+      bsBayWeaponCount(line.parts) > BS_BAY_MAX_WEAPONS &&
+      bs.kind !== "fighter" &&
+      bs.kind !== "small-craft"
+    ) {
+      out.push({
+        check: "bs-bay",
+        level: "warning",
+        message: `${label}: a bay holds at most ${String(BS_BAY_MAX_WEAPONS)} weapons; this one has ${String(bsBayWeaponCount(line.parts))}.`,
+        where,
+        cite: `${BOOK}, p. 68`,
+      });
+    }
+    const figures = bsBayFigures(line.parts);
+    if (
+      figures.heat !== (line.heat ?? 0) ||
+      figures.s !== line.s ||
+      figures.m !== line.m ||
+      figures.l !== line.l ||
+      figures.e !== line.e
+    ) {
+      out.push({
+        check: "bs-bay",
+        level: "note",
+        message: `${label}: the figures on this line differ from what its weapons give in the table (heat ${String(figures.heat)}, ${[figures.s, figures.m, figures.l, figures.e].map((d) => String(d ?? "-")).join("/")}).`,
+        where,
+        cite: `${BOOK}, pp. 69-71`,
+      });
+    }
+    const key = `${line.arc}|${line.weaponClass}`;
+    if ((seen.get(key) ?? 0) >= 1)
+      out.push({
+        check: "bs-bay",
+        level: "warning",
+        message: `${label}: an arc has one bay of each class of weapon.`,
+        where,
+        cite: `${BOOK}, p. 68`,
+      });
+    seen.set(key, (seen.get(key) ?? 0) + 1);
+  });
+  return out;
+}
 
 /** The findings of a BattleSpace record; none for a record without the section. */
 export function checkBattleSpace(record: AeroRecord): AeroFinding[] {
@@ -65,6 +183,8 @@ export function checkBattleSpace(record: AeroRecord): AeroFinding[] {
     }
     if ((bs.kind === "fighter" || bs.kind === "small-craft") && (line.mounts === undefined || line.mounts < 1)) out.push({ check: "bs-weapons", level: "note", message: `${line.arc} ${line.weaponClass}: no mount count is set.`, where });
   });
+
+  out.push(...checkBuiltBays(bs));
 
   // Heat sinks against the heat of the whole table: the sheet shows the figures; a ship whose weapons make more heat than it has sinks is told so.
   const heat = bs.weapons.reduce((sum, line) => sum + (line.heat ?? 0), 0);
