@@ -20,7 +20,7 @@ test("start from a box 'Mech, reach its sheet and come back to a Gothic list tha
 
   // The Classic home shows its edition picker and none of the Gothic 'Mechs.
   await page.goto(`${DEV}/battletech/classic/home`);
-  await expect(page.getByLabel("Edition")).toBeVisible();
+  await expect(page.getByLabel("Edition", { exact: true })).toBeVisible();
   await expect(page.getByText("No 'Mechs saved yet.")).toBeVisible();
 });
 
