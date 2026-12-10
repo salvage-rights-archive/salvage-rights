@@ -1,6 +1,7 @@
 // The Land-Air 'Mech as each book prints it: the Compendium's (pp. 104-105, 128) and the Manual's play text (pp. 74-75), read on the page images and kept in our
 // own words. The Compendium's block is also the one every later book without Land-Air 'Mech rules borrows (apocryphal there, owner ruling 2026-12-10).
 import type { EditionLam, EditionLamMode, LamMovement } from "./master-rules";
+import { COMPENDIUM_LAM_NOT_PRINTED, COMPENDIUM_LAM_TABLES } from "./lam-tables";
 
 export const COMPENDIUM_BOOK = "The BattleTech Compendium";
 
@@ -119,6 +120,8 @@ export const COMPENDIUM_LAM: EditionLam = {
   plain: true,
   modes: COMPENDIUM_LAM_MODES,
   movement: COMPENDIUM_LAM_MOVEMENT,
+  tables: COMPENDIUM_LAM_TABLES,
+  notPrinted: COMPENDIUM_LAM_NOT_PRINTED,
 };
 
 /** What a later book without Land-Air 'Mech rules uses: the Compendium's, marked as borrowed so the derivation leaves its pages alone. */

@@ -200,6 +200,15 @@ export interface EditionLamMode {
   page: number;
 }
 
+/** A table a book prints for the Land-Air 'Mech: its title, the page, a head row and the rows, cells as the book gives them, and the notes under it. */
+export interface EditionLamTable {
+  title: string;
+  page: number;
+  head: readonly string[];
+  rows: readonly (readonly string[])[];
+  notes?: readonly string[];
+}
+
 /** How a book builds its Land-Air 'Mech, where it prints construction rules of its own (The BattleTech Compendium p. 105). Absent: Interstellar
  * Operations: Alternate Eras' rules (data/chassis `LAM`: 10 or 15 percent of the tonnage rounded to a whole ton, three jump jets, Inner Sphere only). */
 export interface EditionLam {
@@ -224,6 +233,10 @@ export interface EditionLam {
   /** The book these rules are borrowed from, where the edition prints none of its own: a later book has no Land-Air 'Mech rules, so the nearest older book that has them
    * is used and the 'Mech is apocryphal there (owner ruling 2026-12-10). The pages in a borrowed block are that book's own; the derivation leaves them as they are. */
   borrowedFrom?: string;
+  /** The tables the book prints for the Land-Air 'Mech (conversion limits, critical hits, hit locations, bombs, skills). */
+  tables?: readonly EditionLamTable[];
+  /** What the book does not print, said on the page rather than left out. */
+  notPrinted?: readonly string[];
 }
 
 /** How a book works out the two other modes from the BattleMech's movement. */

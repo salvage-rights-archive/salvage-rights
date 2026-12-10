@@ -105,10 +105,10 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
         {facts.quirks && <QuirkLine line={facts.quirks.line} room={QUIRK_ROOM} />}
 
         <MechData rect={RECTS.mech} facts={facts} />
-        <WarriorData rect={quadvee ? QUADVEE_RECTS.warrior : RECTS.warrior} {...(own ? { own } : {})} {...(quadvee ? { gunner: true } : {})} {...(facts.gothic ? { gothic: facts.gothic } : {})} {...(pilot ? { pilot } : {})} />
+        <WarriorData rect={quadvee ? QUADVEE_RECTS.warrior : RECTS.warrior} {...(facts.lamSheet ? { lam: true } : {})} {...(own ? { own } : {})} {...(quadvee ? { gunner: true } : {})} {...(facts.gothic ? { gothic: facts.gothic } : {})} {...(pilot ? { pilot } : {})} />
         <UnitPicture rect={quadvee ? QUADVEE_RECTS.picture : RECTS.picture} record={record} label={`${name}, unit picture`} />
         <ArmorDiagram rect={RECTS.armor} record={record} catalog={catalog} points={facts.points} {...(facts.alternativeRules === undefined ? {} : { notes: facts.alternativeRules.map((rule) => rule.short) })} />
-        <CriticalTable rect={RECTS.critical} {...(own ? { own } : {})} record={record} layout={facts.layout} labels={facts.ammoSlots} fixed={facts.fixedMounts} {...(facts.combat === undefined ? {} : { combat: facts.combat })} />
+        <CriticalTable rect={RECTS.critical} {...(facts.lamSheet ? { lam: facts.lamSheet } : {})} {...(own ? { own } : {})} record={record} layout={facts.layout} labels={facts.ammoSlots} fixed={facts.fixedMounts} {...(facts.combat === undefined ? {} : { combat: facts.combat })} />
         <StructureDiagram rect={RECTS.structure} record={record} catalog={catalog} points={facts.points} />
         <HeatScale rect={RECTS.scale} heat={heat} />
         <HeatData rect={RECTS.heat} facts={facts} heat={heat} {...(own ? { own } : {})} />
