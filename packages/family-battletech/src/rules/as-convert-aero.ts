@@ -39,7 +39,7 @@ import {
 import type { AsWeaponRow, AscCite, DamageValue } from "../data/as-convert";
 import { CURRENT_EDITIONS } from "../data/editions";
 import { ALSO_EARNS, ARTILLERY_CODES, CASE_RULE, DAMAGE_SPECIALS, ENGINE_SPECIALS, EQUIPMENT_SPECIALS, EXPLOSIVE } from "../data/as-convert-specials";
-import { DEFAULT_AERO_EDITION, craftBayFigure, figureOf, CAPITAL_FIGURES } from "../data/aero";
+import { DEFAULT_AERO_EDITION, aeroFiguresEdition, craftBayFigure, figureOf, CAPITAL_FIGURES } from "../data/aero";
 import { TARGETING_COMPUTER_IDS } from "../data/bv";
 import { finalAbilityDamage, finalDamage, heatModifiedDamage } from "./as-convert";
 import type { Finding, HeatRange, HeatState, PartialAsUnit, RangeSet, Working } from "./as-convert";
@@ -236,7 +236,9 @@ function collectWeapons(record: AeroRecord, catalog: Catalog): Collected {
   const ammoMounts = record.mounts.filter((m) => isAmmo(m, catalog));
   const shotsOf = (m: AeroMount): number | undefined => {
     if (m.shots !== undefined) return m.shots;
-    const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
+    const own = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
+    // A special munition's row (Artemis-capable and the like) holds no shot count: a ton of it holds the rounds of the standard ammunition it is loaded as.
+    const row = own?.shotsPerTon === undefined && own?.shots === undefined && m.loadedAs !== undefined ? (catalog.byId(m.loadedAs) ?? own) : own;
     if (row?.shotsPerTon === undefined) return row?.shots;
     return row.shotsPerTon * (m.amount ?? (typeof row.tons === "number" ? row.tons : 1));
   };
@@ -425,7 +427,9 @@ const modifiedAt = (sub: number, range: Range, state: HeatState): number => heat
 const wrap = (finding: Finding): Finding => finding;
 
 /** Converts an aero record to an Alpha Strike card, with the working and findings. A record of an older edition is refused with a finding that says to copy it to the current edition first. */
-export function convertAero(record: AeroRecord, catalog: Catalog): AeroConversion {
+export function convertAero(given: AeroRecord, catalog: Catalog): AeroConversion {
+  // Both current editions build with the TechManual, so a record under either reads the tw-tm-so construction figures (structure, heat sinks, bays).
+  const record: AeroRecord = given.editionId === aeroFiguresEdition(given.editionId) ? given : { ...given, editionId: aeroFiguresEdition(given.editionId) };
   const working: Working[] = [];
   const findings: Finding[] = [];
   const unit: PartialAsUnit = {
@@ -540,7 +544,7 @@ export function convertAero(record: AeroRecord, catalog: Catalog): AeroConversio
     const arcs = code === "AF" ? AERO_ARMOR.threshold.arcsFighter : AERO_ARMOR.threshold.arcsOther;
     card.threshold = Math.ceil(tidy(armor / AERO_ARMOR.threshold.over / arcs));
     working.push({ step: "armor", rule: `Threshold: Armor over 3, over ${String(arcs)} firing arc${arcs === 1 ? "" : "s"}, rounded up`, detail: `${String(armor)} / 3 / ${String(arcs)} = ${fmt(armor / 3 / arcs)} gives ${String(card.threshold)}`, cite: AERO_ARMOR.threshold.cite });
-    if (code !== "AF") findings.push({ code: "threshold-rule", part: "Threshold", message: "The printed rule (over 3, then over 4 arcs, rounded up) is what we used. The book's own Agamemnon example divides by 1, and the published card sets give a figure close to Armor over 12 instead; the owner should choose which to follow.", cite: AERO_ARMOR.threshold.cite });
+    if (code !== "AF") findings.push({ code: "threshold-rule", part: "Threshold", message: "The printed rule (over 3, then over 4 arcs, rounded up however small the fraction, p. 9) is what we used. The book's own Agamemnon example divides by 1. MegaMek rounds up on the first decimal only, so 2.08 gives 2 where we give 3; the published card sets often agree with it, and sometimes with neither.", cite: AERO_ARMOR.threshold.cite });
   }
 
   // Weapons.
@@ -708,7 +712,9 @@ function largeDamage(record: AeroRecord, code: AeroCode, collected: Collected, d
   let state: HeatState = { output: 0, longOutput: 0, dissipation: 0, reduces: false, ovl: false };
   if (dissipation === null) findings.push({ code: "no-heat-sinks", part: "heat sinks", message: "The record's heat sinks cannot be worked out, so the damage is not heat-modified.", cite: HEAT_PAGES.dissipation });
   else {
-    state = { output, longOutput, dissipation, reduces: output - HEAT_RULES.margin > dissipation, ovl: false };
+    // Only 'Mechs and aerospace fighters take the Long-range (OVL) check; any other unit heat-modifies its Long value as it does Short and Medium
+    // (Converting Heat errata v1.3, "Heat-Modified Damage"). `ovl: true` asks the shared heat function for exactly that; it earns no OVL ability.
+    state = { output, longOutput, dissipation, reduces: output - HEAT_RULES.margin > dissipation, ovl: true };
     working.push({ step: "heat", rule: "heat output: every weapon in every arc (the unit fires in several arcs), plus anti-missile systems and stealth", detail: fmt(output), cite: HEAT_PAGES.output });
     working.push({ step: "heat", rule: "heat dissipation: the heat sinks", detail: fmt(dissipation), cite: HEAT_PAGES.dissipation });
     working.push({
@@ -717,7 +723,7 @@ function largeDamage(record: AeroRecord, code: AeroCode, collected: Collected, d
       detail: state.reduces ? `each subtotal x ${fmt(dissipation)} / ${fmt(output - HEAT_RULES.margin)}` : `${fmt(dissipation)} >= ${fmt(output)} - ${String(HEAT_RULES.margin)}`,
       cite: HEAT_PAGES.modified,
     });
-    if (state.reduces && lines.some((l) => l.damage.extreme > 0)) findings.push({ code: "extreme-heat", part: "Extreme range damage", message: "The Converting Heat errata gives no rule for heat-modifying the Extreme bracket; we treated it as Long (not heat-modified, since a large craft has no OVL).", cite: HEAT_PAGES.longCheck });
+    if (state.reduces && lines.some((l) => l.damage.extreme > 0)) findings.push({ code: "extreme-heat", part: "Extreme range damage", message: "The Converting Heat errata gives no rule for heat-modifying the Extreme bracket; we treated it as Long, which a large craft heat-modifies like Short and Medium.", cite: HEAT_PAGES.longCheck });
     result.heat = { output, longOutput, dissipation, reduces: state.reduces, ov: 0, ovl: false };
   }
   card.ov = 0;
