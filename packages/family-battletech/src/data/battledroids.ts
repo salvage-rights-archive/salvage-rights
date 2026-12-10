@@ -3,7 +3,7 @@
 // chapter gives (pp. 24-25), and nothing else. No price, no Battle Value, no levels and no dates. Nothing here quotes the book; every page is a printed
 // page read against the page image (edition-battledroids-1984-audit.md sections 3, 5, 6 and 9).
 import { BATTLEDROIDS_TIERS } from "./battledroids-tiers";
-import { BATTLEDROIDS_FIXED_UNITS, BATTLEDROIDS_KIT_BACKS, BATTLEDROIDS_OTHER_DESIGNS_LIST, BATTLEDROIDS_READY_MADE_LIST } from "./battledroids-units";
+import { BATTLEDROIDS_FIXED_UNITS, BATTLEDROIDS_KIT_BACKS, BATTLEDROIDS_KIT_BOOKLETS, BATTLEDROIDS_OTHER_DESIGNS_LIST, BATTLEDROIDS_READY_MADE_LIST } from "./battledroids-units";
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 
@@ -194,7 +194,18 @@ export const BATTLEDROIDS: EditionDiff = {
     // Its three tiers (Basic pp. 1-6, Advanced pp. 7-13, Expert pp. 14-25) and the Basic Game Statistics table of p. 6.
     tiers: BATTLEDROIDS_TIERS,
     // The three special rules of the Crabgunner box back for four-legged walkers, and nothing else: it prints no construction rule for the body.
-    quad: { cite: { book: BATTLEDROIDS_KIT_BACKS, page: 1 }, armsAsLegs: true, noJump: true, noPunch: true, fallingBonus: -3 },
+    quad: {
+      cite: { book: BATTLEDROIDS_KIT_BACKS, page: 1 }, armsAsLegs: true, noJump: true, noPunch: true, fallingBonus: -3,
+      // The Set 1 booklet's Scorpion sheet words the rules more fully (and takes the -3 on the Piloting Skill Roll Table where the box back says the Falling and Standing Table).
+      booklet: {
+        cite: { book: BATTLEDROIDS_KIT_BOOKLETS, page: 1 },
+        lines: [
+          "It may not make Death From Above attacks or use clubs.",
+          "The booklet gives the -3 on the Piloting Skill Roll Table; the Crabgunner box back gives it on the Falling and Standing Table. Both are printed.",
+          "With one leg blown off it may not run. With two legs lost it loses the -3 modifier to skill rolls. With three legs lost it may no longer move.",
+        ],
+      },
+    },
   },
   // The Second Edition's material this book does not have: CityTech's vehicle construction and its platoons. Its price, its Land-Air 'Mech and its
   // free actuators are already gone from the Second Edition (the 1984 sheet prints the hand and lower arm and no rule takes them off, audit s. 3).

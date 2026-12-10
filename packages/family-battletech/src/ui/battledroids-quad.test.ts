@@ -39,7 +39,10 @@ const messages = (record: MechRecord, check: string) => runChecks(record, catalo
 describe("the quad rules the kit back prints", () => {
   it("are three, cited to the kit back and not to the book", () => {
     const quad = rulesetOf(EDITION).rules?.quad;
-    expect(quad).toEqual({ cite: { book: BATTLEDROIDS_KIT_BACKS, page: 1 }, armsAsLegs: true, noJump: true, noPunch: true, fallingBonus: -3 });
+    const { booklet, ...backs } = quad ?? { cite: undefined };
+    expect(backs).toEqual({ cite: { book: BATTLEDROIDS_KIT_BACKS, page: 1 }, armsAsLegs: true, noJump: true, noPunch: true, fallingBonus: -3 });
+    // The Set 1 booklet prints them again, more fully (no Death From Above or clubs, leg loss).
+    expect(booklet?.cite).toEqual({ book: "TCI kit set booklets", page: 1 });
   });
 
   it("let the edition build a four-legged body, listed under the kit back and not the book", () => {
@@ -136,11 +139,12 @@ describe("the four-legged droid's sheet", () => {
   it("prints the three special rules, in our words, under the kit back's name, and none on a biped", () => {
     const facts = sheetFacts(battledroidDesignOf(GOLIATH, catalog), catalog);
     expect(facts.specialRules?.title).toBe(`Four-legged walkers (${BATTLEDROIDS_KIT_BACKS}, p. 1)`);
-    expect(facts.specialRules?.lines).toEqual([
+    expect(facts.specialRules?.lines.slice(0, 3)).toEqual([
       "Arm hits and arm critical hits count as leg hits and leg critical hits.",
       "It may not jump or punch.",
       "It takes a bonus of -3 on the Falling and Standing Table.",
     ]);
+    expect(facts.specialRules?.lines.slice(3).join(" ")).toContain("Death From Above");
     const biped: MechRecord = { ...bipedRecord({ editionId: EDITION, techBase: "inner-sphere", year: null, rulesLevel: "standard" }) };
     expect(sheetFacts(biped, catalog).specialRules).toBeUndefined();
     const text = render(createElement(RecordSheet, { record: battledroidDesignOf(GOLIATH, catalog), catalog })).container.textContent ?? "";
