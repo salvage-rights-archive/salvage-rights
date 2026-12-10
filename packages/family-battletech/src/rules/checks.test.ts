@@ -347,6 +347,15 @@ describe("arm, tool and pairing checks", () => {
   const real = createCatalog(expand([...OTHER, ...WEAPONS]));
   const arms = (check: string, edit: Edit) => runChecks(editRecord(bipedRecord(), edit), real).filter((f) => f.check === check);
 
+  it("a retractable blade asks for the arm's lower arm actuator but not the hand, and sits in an arm only (TechManual errata v8.0, p. 237)", () => {
+    expect(arms("arms", (d) => (withMounts(["r", "retractable-blade-is", "LA"])(d), (d.arms = { LA: noHand })))).toEqual([]);
+    expect(arms("arms", withMounts(["r", "retractable-blade-is", "RA"], ["r2", "retractable-blade-is", "RA"]))).toEqual([]);
+    expectFinding(arms("arms", (d) => (withMounts(["r", "retractable-blade-is", "LA"])(d), (d.arms = { LA: { lowerArm: false, hand: false } }))), { level: "warning", text: "lower arm actuator is removed", where: { location: "LA", mountId: "r" }, page: 237 });
+    expectFinding(arms("arms", withMounts(["r", "retractable-blade-is", "CT"])), { level: "error", text: "only be mounted in a 'Mech's arms", where: { mountId: "r" }, page: 237 });
+    // The older books print no such paragraph.
+    expect(arms("arms", (d) => (withMounts(["r", "retractable-blade-is", "CT"])(d), (d.editionId = "master-rules-revised")))).toEqual([]);
+  });
+
   it("a hatchet needs the hand actuator, and an arm holds only one", () => {
     expectFinding(arms("arms", (d) => (withMounts(["h", "hatchet-is", "LA"])(d), (d.arms = { LA: noHand }))), { level: "error", text: "needs the full set of arm actuators", where: { location: "LA", mountId: "h" }, page: 220 });
     expect(arms("arms", withMounts(["h", "hatchet-is", "LA"]))).toEqual([]);

@@ -503,7 +503,10 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     if (row.kind === "jump-jet") {
       // Primitive prototype jets cost "TT x 200 x (Jump)^2" (IO:AE p. 211), which is the standard jets' price, so they are priced with them.
       const kind = row.id.startsWith("improved-") ? "improved" : stemOf(row.id) === "jump-jet" || stemOf(row.id) === "primitive-prototype-jump-jet" ? "standard" : stemOf(row.id) === "prototype-improved-jump-jet" ? "prototype improved" : undefined;
-      if (kind === undefined) skip(mount.name, "no jump jet price for this kind in the cost tables", row.id);
+      // The prototype improved jump jet's one printed price is the note in IO errata v1.21 (p. 3), "2500 x (number of jets squared)^2 x Unit Tonnage"; the page image reads the same as the
+      // extract (squared twice), so it cannot be taken as one formula. Left unpriced, not guessed.
+      if (kind === "prototype improved") skip(mount.name, "the one price printed for it (Interstellar Operations errata v1.21) squares the number of jets twice and cannot be read as a formula", row.id);
+      else if (kind === undefined) skip(mount.name, "no jump jet price for this kind in the cost tables", row.id);
       else jets.set(kind, [...(jets.get(kind) ?? []), mount]);
       continue;
     }

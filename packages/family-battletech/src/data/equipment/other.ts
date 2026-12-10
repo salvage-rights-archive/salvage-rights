@@ -680,8 +680,8 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       { id: "bulldozer-is", name: "Bulldozer", aliases: [], tons: 2, slots: 1, availability: [{ from: 1950 }], units: ["vehicle"] },
       { id: "field-kitchen-is", name: "Field Kitchen", aliases: [], tons: 3, slots: 1, availability: [{ from: 1950 }], units: ["vehicle"] },
-      { id: "mash-core-unit-is", name: "MASH (Core Unit)", aliases: ["MASH"], tons: 3.5, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
-      { id: "mash-added-theater-is", name: "MASH (Added Theater)", aliases: [], tons: 1, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
+      { id: "mash-core-unit-is", name: "MASH (Core Unit)", aliases: ["MASH"], tons: 3.5, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"], by: { smallcraft: { slots: 1 }, dropship: { slots: 1 } } },
+      { id: "mash-added-theater-is", name: "MASH (Added Theater)", aliases: [], tons: 1, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"], by: { smallcraft: { slots: 0 }, dropship: { slots: 0 } } },
       { id: "quarters-steerage-is", name: "Quarters (Steerage)", aliases: ["Steerage"], tons: 5, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
       { id: "quarters-second-class-is", name: "Quarters (Crew/2nd Class)", aliases: ["Crew/2nd Class"], tons: 7, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
       { id: "quarters-first-class-is", name: "Quarters (Officer/1st Class)", aliases: ["Officer/1st Class"], tons: 10, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
@@ -700,8 +700,8 @@ export const OTHER: EquipmentGroup[] = [
     items: [
       { id: "bulldozer-clan", name: "Bulldozer", aliases: [], tons: 2, slots: 1, availability: [{ from: 1950 }], units: ["vehicle"] },
       { id: "field-kitchen-clan", name: "Field Kitchen", aliases: [], tons: 3, slots: 1, availability: [{ from: 1950 }], units: ["vehicle"] },
-      { id: "mash-core-unit-clan", name: "MASH (Core Unit)", aliases: ["MASH"], tons: 3.5, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
-      { id: "mash-added-theater-clan", name: "MASH (Added Theater)", aliases: [], tons: 1, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
+      { id: "mash-core-unit-clan", name: "MASH (Core Unit)", aliases: ["MASH"], tons: 3.5, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"], by: { smallcraft: { slots: 1 }, dropship: { slots: 1 } } },
+      { id: "mash-added-theater-clan", name: "MASH (Added Theater)", aliases: [], tons: 1, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"], by: { smallcraft: { slots: 0 }, dropship: { slots: 0 } } },
       { id: "quarters-steerage-clan", name: "Quarters (Steerage)", aliases: ["Steerage"], tons: 5, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
       { id: "quarters-second-class-clan", name: "Quarters (Crew/2nd Class)", aliases: ["Crew/2nd Class"], tons: 7, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },
       { id: "quarters-first-class-clan", name: "Quarters (Officer/1st Class)", aliases: ["Officer/1st Class"], tons: 10, slots: 1, availability: [{ from: 1950 }], units: ["vehicle", "smallcraft", "dropship"] },

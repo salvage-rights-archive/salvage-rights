@@ -479,3 +479,15 @@ describe("newer: the book whose printing or errata is latest wins a disagreement
     expect(newer(b, a)).toBe(expected);
   });
 });
+
+describe("per-unit-type slots of the MASH (TechManual errata v8.0, equipment table, Space for SC and DS)", () => {
+  it.each(["is", "clan"])("a %s core unit takes 1 space on a small craft or a DropShip and the added theatre takes none", async (side) => {
+    const real = await loadCatalog();
+    for (const unit of ["smallcraft", "dropship"] as const) {
+      expect(real.byId(`mash-core-unit-${side}`)?.by?.[unit]?.slots).toBe(1);
+      expect(real.byId(`mash-added-theater-${side}`)?.by?.[unit]?.slots).toBe(0);
+    }
+    // A combat vehicle keeps the row's own figure, one space each.
+    expect(real.byId(`mash-added-theater-${side}`)?.slots).toBe(1);
+  });
+});
