@@ -20,29 +20,40 @@ export default function AsArcsTable({ arcs, title }: { arcs: PrintArc[]; title: 
         </tr>
       </thead>
       <tbody>
-        {arcs.flatMap((arc) =>
-          arc.rows.length === 0
-            ? [
-                <tr key={arc.name}>
-                  <th scope="row">{arc.name}</th>
-                  <td colSpan={5}>no weapons</td>
-                </tr>,
-              ]
-            : arc.rows.map((row, i) => (
-                <tr key={`${arc.name}-${row.cls}`}>
-                  {i === 0 && (
-                    <th scope="row" rowSpan={arc.rows.length}>
-                      {arc.name}
-                    </th>
-                  )}
-                  <td>{row.cls}</td>
-                  <td>{row.s}</td>
-                  <td>{row.m}</td>
-                  <td>{row.l}</td>
-                  <td>{row.e}</td>
-                </tr>
-              )),
-        )}
+        {arcs.flatMap((arc) => {
+          const extra = arc.specials !== "";
+          const span = arc.rows.length + (extra ? 1 : 0);
+          if (span === 0)
+            return [
+              <tr key={arc.name}>
+                <th scope="row">{arc.name}</th>
+                <td colSpan={5}>no weapons</td>
+              </tr>,
+            ];
+          const rows = arc.rows.map((row, i) => (
+            <tr key={`${arc.name}-${row.cls}`}>
+              {i === 0 && (
+                <th scope="row" rowSpan={span}>
+                  {arc.name}
+                </th>
+              )}
+              <td>{row.cls}</td>
+              <td>{row.s}</td>
+              <td>{row.m}</td>
+              <td>{row.l}</td>
+              <td>{row.e}</td>
+            </tr>
+          ));
+          if (extra)
+            rows.push(
+              <tr key={`${arc.name}-spe`}>
+                {arc.rows.length === 0 && <th scope="row">{arc.name}</th>}
+                <td>SPE</td>
+                <td colSpan={4}>{arc.specials}</td>
+              </tr>,
+            );
+          return rows;
+        })}
       </tbody>
     </table>
   );

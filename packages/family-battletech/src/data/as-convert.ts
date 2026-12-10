@@ -702,7 +702,7 @@ export const WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string }[] 
  * Melee ability, whose list is on p. 127; the rest are abilities of their own (Narc, TSEMP, anti-missile systems, p. 117 and following). */
 export const WEAPONS_NOT_ADDED: { ids: string[]; why: "artillery" | "melee" | "ability"; ability: string; cite: AscCite }[] = [
   {
-    ids: ["arrow-iv-is", "arrow-iv-clan", "prototype-arrow-iv-is", "thumper-artillery-is", "thumper-artillery-clan", "sniper-artillery-is", "sniper-artillery-clan", "thumper-cannon-is", "thumper-cannon-clan", "sniper-cannon-is", "sniper-cannon-clan", "long-tom-cannon-is", "long-tom-cannon-clan"],
+    ids: ["arrow-iv-is", "arrow-iv-clan", "prototype-arrow-iv-is", "thumper-artillery-is", "thumper-artillery-clan", "sniper-artillery-is", "sniper-artillery-clan", "long-tom-artillery-is", "long-tom-artillery-clan", "thumper-cannon-is", "thumper-cannon-clan", "sniper-cannon-is", "sniper-cannon-clan", "long-tom-cannon-is", "long-tom-cannon-clan"],
     why: "artillery",
     ability: "the artillery abilities (ART)",
     cite: WEAPON_PAGES.artillery,

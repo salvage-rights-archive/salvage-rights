@@ -414,7 +414,8 @@
   }
 }
 
-.as-cardface {
+.as-cardface,
+.as-cardback {
   display: block;
   width: 100%;
   max-width: 3.5in;
@@ -468,7 +469,8 @@
     }
   }
 
-  .as-cardface {
+  .as-cardface,
+  .as-cardback {
     width: 3.5in;
     max-width: none;
     height: 2.5in;
