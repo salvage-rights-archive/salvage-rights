@@ -14,6 +14,7 @@ import {
   PV_MOVEMENT_MODIFIER,
   PV_OFFENSE_SPECIALS,
   PV_OVERHEAT,
+  PV_ARTILLERY,
   PV_PAGES,
   PV_RHS,
   PV_ROUND_HALF,
@@ -22,6 +23,7 @@ import {
   PV_SUBTOTAL,
   PV_TYPE_MODIFIERS,
 } from "../data/as-pv";
+import { AERO_ARTILLERY } from "../data/as-convert-aero";
 import type { AscCite } from "../data/as-convert";
 import type { AsCard, AsDamage, AsSpecial } from "./as-unit";
 import { roundHalfUp, tidy } from "./walk";
@@ -103,10 +105,24 @@ export function pointValue(card: AsCard): PointValue {
   const move = moves(card);
   const [s, m, l] = [counted(card.damage.s), counted(card.damage.m), counted(card.damage.l)];
 
+  // Artillery (ARTX-#, errata v1.6 pp. 17-18): the factor of each weapon needs its damage and blast radius, which the card does not hold; they
+  // come from the artillery table by the ability's code. A weapon not in that table (the cannons) leaves the value unset, never a guess.
   const artillery = specials.filter((x) => /^ART/.test(x.code));
-  if (artillery.length > 0) {
-    findings.push({ code: "pv-artillery", message: "The book's factor for an artillery weapon needs its blast radius, which the card does not hold; we leave the Point Value unset.", cite: PV_PAGES.offenseTable });
-    return out(null, null, null, null);
+  const artilleryParts: { sp: AsSpecial; count: number; each: number; detail: string }[] = [];
+  for (const sp of artillery) {
+    const family = sp.code.slice(3);
+    const figures = Object.hasOwn(AERO_ARTILLERY, family) ? AERO_ARTILLERY[family] : undefined;
+    if (figures === undefined) {
+      findings.push({ code: "pv-artillery", message: `The book's factor for ${sp.raw} needs the weapon's damage and blast radius, and the artillery table we follow has no row for it; we leave the Point Value unset.`, cite: PV_PAGES.offenseTable });
+      return out(null, null, null, null);
+    }
+    const inner = tidy(figures.damage * PV_ARTILLERY.perInner);
+    const outer = figures.outer === undefined ? 0 : tidy(figures.outer * PV_ARTILLERY.perOuter);
+    const steps = figures.outer === undefined ? 0 : Math.floor(Math.max(0, figures.radius - PV_ARTILLERY.freeRadius) / 2);
+    const radius = tidy(steps * PV_ARTILLERY.perTwoInchesOver);
+    const each = tidy(inner + outer + radius);
+    const detail = figures.outer === undefined ? `${fmt(figures.damage)} x ${fmt(PV_ARTILLERY.perInner)} = ${fmt(each)}` : `${fmt(figures.damage)}/${fmt(figures.outer)}, radius ${fmt(figures.radius)}": ${fmt(figures.damage)} x ${fmt(PV_ARTILLERY.perInner)} + ${fmt(figures.outer)} x ${fmt(PV_ARTILLERY.perOuter)} + ${fmt(steps)} x ${fmt(PV_ARTILLERY.perTwoInchesOver)} = ${fmt(each)}`;
+    artilleryParts.push({ sp, count: ratingOf(sp), each, detail });
   }
   
 
@@ -140,6 +156,12 @@ export function pointValue(card: AsCard): PointValue {
     value = tidy(value);
     specialFactor = tidy(specialFactor + value);
     specialParts.push(`${sp.code} ${fmt(value)}`);
+  }
+  for (const a of artilleryParts) {
+    const value = tidy(a.count * a.each);
+    specialFactor = tidy(specialFactor + value);
+    specialParts.push(`${a.sp.code} ${fmt(value)}`);
+    working.push({ rule: `Artillery factor: ${a.sp.raw}`, detail: `${fmt(a.count)} weapon${a.count === 1 ? "" : "s"} x (${a.detail}) = ${fmt(value)}`, cite: PV_PAGES.offenseTable });
   }
   if (specialParts.length > 0) working.push({ rule: "Offensive special ability factors", detail: `${specialParts.join(", ")} = ${fmt(specialFactor)}`, cite: PV_PAGES.offenseTable });
 

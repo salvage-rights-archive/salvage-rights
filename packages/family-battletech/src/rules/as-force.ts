@@ -447,11 +447,13 @@ export function groupFindings(group: AsGroup, count: number): string[] {
 
 // ---- Pilot and command abilities (ASCE pp. 92-94, 102-109, steps 6 and 7 on p. 112) --------------------------------------------
 
-/** Whether a unit is of an ability's kind: a type code, or `vtol`, `airborne` (the aerospace types and VTOLs) or `ground` (not airborne). */
+/** Whether a unit is of an ability's kind: a type code, or `vtol`, `airborne` (the aerospace types and VTOLs), `ground` (not airborne) or `non-aero` (not an aerospace type; VTOLs count). */
 export function unitIsKind(unit: AsUnit, kind: string): boolean {
   const { type, move } = unit.card;
   const vtol = (type === "CV" || type === "SV") && move.some((m) => m.mode === "v");
-  const airborne = vtol || AS_UNIT_TYPES.some((t) => t.code === type && t.aerospace);
+  const aero = AS_UNIT_TYPES.some((t) => t.code === type && t.aerospace);
+  const airborne = vtol || aero;
+  if (kind === "non-aero") return !aero;
   if (kind === "vtol") return vtol;
   if (kind === "airborne") return airborne;
   if (kind === "ground") return !airborne;

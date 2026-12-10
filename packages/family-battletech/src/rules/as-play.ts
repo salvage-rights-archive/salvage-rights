@@ -288,7 +288,8 @@ function critRolls(card: AsCard, damaged: boolean, structureHit: boolean, forced
 /** Armor, then structure (ASCE p. 49); roll criticals and, for a vehicle, motive damage when `follow` is set. */
 function applyDamage(w: Work, points: number, follow: boolean, forced = false): void {
   const { s, card } = w;
-  if (s.destroyed || (points <= 0 && !forced)) return;
+  // A hit that deals no damage forces no critical: the natural 12 needs at least one point of damage (ASCE errata v7.02, p. 45).
+  if (s.destroyed || points <= 0) return;
   let left = points;
   const toArmor = Math.min(s.armor, left);
   s.armor -= toArmor;

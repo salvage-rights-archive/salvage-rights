@@ -226,7 +226,10 @@ export const AS_ATTACK_FLAGS = {
   "target-dropship": { label: "Target airborne DropShip", value: -2, cite: asceCite(44) },
   "target-vtol": { label: "Target airborne VTOL or WiGE", value: 1, cite: asceCite(44) },
   "target-large": { label: "Target is large", value: -1, cite: asceCite(44) },
-  "target-hull-down": { label: "Target hull-down", value: 1, cite: asceCite(44) },
+  // Hull down (p. 38, errata v7.02): the target's TMM counts as +0 and the modifier is +1, unless the attack comes from the target's rear
+  // direction (p. 48), which the second flag records.
+  "target-hull-down": { label: "Target hull-down", value: 1, cite: asceCite("38, 44") },
+  "from-rear": { label: "Attack from the target's rear (cancels the hull-down modifier)", value: 0, cite: asceCite("38, 48") },
 } as const satisfies Record<string, AttackRow>;
 export type AsAttackFlag = keyof typeof AS_ATTACK_FLAGS;
 

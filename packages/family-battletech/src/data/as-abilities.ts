@@ -5,7 +5,7 @@
 
 /**
  * The unit kinds an SPA may be given to, as type codes (p. 28) or one of: `vtol` (a vehicle with the v movement mode), `airborne` (the
- * aerospace types and VTOLs), `ground` (anything that is not airborne).
+ * aerospace types and VTOLs), `ground` (anything that is not airborne), `non-aero` (anything but the aerospace types; VTOLs count).
  */
 export type AsAbilityKind = string;
 
@@ -63,7 +63,8 @@ export const AS_SPAS: AsSpa[] = [
   spa("oblique-attacker", "Oblique Attacker", 1, 98),
   spa("range-master", "Range Master", 2, 98),
   spa("ride-the-wash", "Ride the Wash", 4, 98, { kinds: ["airborne"] }),
-  spa("sandblaster", "Sandblaster", 2, 99),
+  // Unit Type "Any non-aero": Campaign Operations errata v5.0, p. 79 (the ASCE table, p. 99, still prints "Any").
+  spa("sandblaster", "Sandblaster", 2, 99, { kinds: ["non-aero"] }),
   spa("shaky-stick", "Shaky Stick", 2, 99, { kinds: ["airborne"] }),
   spa("sharpshooter", "Sharpshooter", 4, 99),
   spa("slugger", "Slugger", 1, 99, { kinds: MECHS }),

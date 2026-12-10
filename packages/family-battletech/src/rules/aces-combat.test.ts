@@ -22,6 +22,7 @@ import {
   minimalDelivers,
   finishGame,
   nextTurn,
+  physicalHit,
   previewEnd,
   recordAttack,
   setEndRoll,
@@ -32,7 +33,7 @@ import {
   weaponDamage,
   whoAttacksNext,
 } from "./aces-combat";
-import { newAsUnit } from "./as-unit";
+import { newAsUnit, parseSpecials } from "./as-unit";
 import type { AsCard } from "./as-unit";
 
 // Every unit and card here is invented for the tests.
@@ -171,6 +172,19 @@ describe("Aces Combat and End Phases", () => {
     const next = nextTurn(game);
     expect([next.turn, next.phase, next.sides.player.units[0]?.play.moved]).toEqual([2, "initiative", null]);
     expect(initiativeSummary(setRoll(setRoll(next, "player", 7), "automated", 7)).automated.parts.map((p) => p.value)).toEqual([-2]);
+  });
+
+  it("Death from Above gets +1 with JMPS at 2+ and -1 with JMPW at 2+, not at 1 (ASCE errata v7.02, p. 46)", () => {
+    const dfa = (specials: string) => {
+      const game = newGame({}, [unit("M1", "Brawler", 20, {}, { size: 1, specials: parseSpecials(specials) })]);
+      const attacker = { ...game.sides.player.units[0]!, play: { ...game.sides.player.units[0]!.play, moved: { mode: "jump" as const, tmm: 2 } } };
+      return physicalHit(attacker, game.sides.automated.units[0]!, "dfa").toTarget;
+    };
+    expect(dfa("")).toBe(3); // Size 1 + 1 + half TMM 2
+    expect(dfa("JMPS2")).toBe(4);
+    expect(dfa("JMPS1")).toBe(3);
+    expect(dfa("JMPW2")).toBe(2);
+    expect(dfa("JMPW1")).toBe(3);
   });
 
   it("damage entered by hand is staged for the End Phase, and a unit that left the table is out of play, not a target and counts toward a side being gone (Aces pp. 16, 20, 32)", () => {

@@ -123,7 +123,7 @@ export default function AsTableUnit({ index, unit, member, table, change }: Prop
             </label>
           </div>
           <p className="bt-row__actions">
-            <button type="button" className="bt-button bt-button--secondary" disabled={draft < 1 && !critCheck} onClick={stageDraft}>
+            <button type="button" className="bt-button bt-button--secondary" disabled={draft < 1} onClick={stageDraft}>
               Stage the hit
             </button>
             <button type="button" className="bt-button bt-button--secondary" disabled={staged.length === 0} onClick={() => { change(unstageHit(table, index)); }}>

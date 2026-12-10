@@ -26,6 +26,14 @@ describe("table state", () => {
     expect(applyEndPhase(stage(s, { damage: 9 }), c, { roll: rolls() }).state.destroyed).toBe(true);
   });
 
+  it("a critical check needs at least one point of damage (natural 12, ASCE errata v7.02, p. 45)", () => {
+    const c = card();
+    const none = applyEndPhase(stage(newPlayState(c), { damage: 0, critCheck: true }), c, { roll: rolls(6) }).state;
+    expect([none.armor, none.structure, none.crits.weapon]).toEqual([newPlayState(c).armor, newPlayState(c).structure, 0]);
+    const one = applyEndPhase(stage(newPlayState(c), { damage: 1, critCheck: true }), c, { roll: rolls(6) }).state;
+    expect([one.armor, one.crits.weapon]).toEqual([newPlayState(c).armor - 1, 1]);
+  });
+
   it("heat slows the unit, a fourth level shuts it down, and the next End Phase restarts it cold", () => {
     const c = card({ move: [{ inches: 8, mode: "" }, { inches: 6, mode: "j" }] });
     const warm = withState(c, { heat: 2 });

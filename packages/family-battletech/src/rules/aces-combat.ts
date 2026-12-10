@@ -234,7 +234,10 @@ export function attackTn(attacker: GameUnit, target: GameUnit, kind: "weapon" | 
 /** What a hit by a physical attack deals, and what a Charge or Death from Above costs the attacker (ASCE p. 46). */
 export function physicalHit(attacker: GameUnit, target: GameUnit, kind: AsPhysicalType): { toTarget: number; toAttackerOnHit: number; toAttackerOnMiss: number } {
   const short = damageAt(toTable(attacker), 0);
-  const p = physicalDamage({ type: kind, size: attacker.card.size, tmm: attacker.play.moved?.tmm ?? 0, targetSize: target.card.size, shortDamage: short < 1 ? 1 : short });
+  // ASCE errata v7.02, p. 46: DFA damage +1 with JMPS at 2+, -1 with JMPW at 2+.
+  const strong = specialValue(attacker.card, "JMPS") >= 2;
+  const weak = specialValue(attacker.card, "JMPW") >= 2;
+  const p = physicalDamage({ type: kind, size: attacker.card.size, tmm: attacker.play.moved?.tmm ?? 0, targetSize: target.card.size, shortDamage: short < 1 ? 1 : short, ...(strong !== weak ? { jumpJets: strong ? ("strong" as const) : ("weak" as const) } : {}) });
   return { toTarget: p.toTarget, toAttackerOnHit: p.toAttackerOnHit, toAttackerOnMiss: p.toAttackerOnMiss };
 }
 

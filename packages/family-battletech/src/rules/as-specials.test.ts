@@ -105,3 +105,13 @@ describe("special abilities table", () => {
     ]);
   });
 });
+
+describe("glosses follow ASCE errata v7.02", () => {
+  it("Large no longer claims a 2-inch area (p. 86), the jump jets reach Death from Above (p. 78), and the armors are lost at 0 Armor (p. 88)", () => {
+    expect(AS_GLOSSES.LG).not.toContain("2-inch");
+    expect(AS_GLOSSES.LG).toContain("p. 64");
+    expect(AS_GLOSSES.JMPS).toContain("Death from Above");
+    expect(AS_GLOSSES.JMPW).toContain("Death from Above");
+    for (const code of ["BRA", "IRA", "RCA", "RFA"]) expect(AS_GLOSSES[code]).toContain("Armor reaches 0");
+  });
+});

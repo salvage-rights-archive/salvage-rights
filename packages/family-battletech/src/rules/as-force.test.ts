@@ -318,6 +318,16 @@ describe("pilot and command abilities", () => {
     expect(memberSpas({ unitId: "a0", skill: 2, spas: [{ id: "zweihander" }] }, foot).problems[0]).toContain("not for this unit type");
   });
 
+  it("keeps Sandblaster to non-aero units (Campaign Operations errata v5.0, p. 79)", () => {
+    const mech = roster(1)[0]!;
+    const as = (type: string, move: (typeof mech)["card"]["move"]) => ({ ...mech, card: { ...mech.card, type, move } });
+    const sandblaster = findSpa("sandblaster")!;
+    expect(unitAllowsSpa(mech, sandblaster)).toBe(true);
+    expect(unitAllowsSpa(as("CV", [{ inches: 8, mode: "v" }]), sandblaster)).toBe(true); // a VTOL is not aero
+    expect(unitAllowsSpa(as("AF", [{ inches: 6, mode: "a" }]), sandblaster)).toBe(false);
+    expect(unitAllowsSpa(as("DS", [{ inches: 2, mode: "a" }]), sandblaster)).toBe(false);
+  });
+
   it("lets one unit per 12 hold SPAs, and one officer per 6 units with a single commander", () => {
     const units = roster(24);
     const spas = [{ id: "sniper" }];
