@@ -12,7 +12,7 @@ import type { Catalog } from "./catalog";
 import { copyName, fitToEdition, unclaim } from "./edition-fit";
 import { lowestLevelFor, levelAtLeast, levelRow } from "./levels";
 import { ALTERNATIVE_RULES, REAR_ARMOR_OWN_MAXIMUM, alternativeRulesOf } from "../data/alternative-rules";
-import { armorTypesUsed, configurationOf, maxArmor, mechTypeOf, patchworkActive } from "./mech";
+import { armorTypesUsed, configurationOf, maxArmor, maySplitRow, mechTypeOf, patchworkActive, splitOf } from "./mech";
 import type { MechRecord } from "./mech";
 import { mechOmni, resolveAll, resolveBase } from "./omni";
 import type { OmniChassis } from "./omni";
@@ -80,6 +80,22 @@ export function lacksOf(record: MechRecord, targetEditionId: string, catalog: Ca
   const omniBases = target.rules?.omni?.techBases;
   if (type.id === "omnimech" && record.techBase === "inner-sphere" && omniBases !== undefined && !omniBases.includes("inner-sphere")) {
     add("Inner Sphere OmniMech", `Only a Clan 'Mech can be built as an OmniMech (${name}, p. ${String(target.rules?.omni?.techBasePage ?? target.rules?.omni?.page ?? 0)}).`);
+  }
+  // A rear mount in an arm needs a book that allows one (The BattleTech Compendium p. 23); every other book here keeps the arm's own arc.
+  if (target.rules?.rearArms !== true) {
+    for (const mount of record.mounts) {
+      if (mount.rear !== true || (mount.location !== "LA" && mount.location !== "RA")) continue;
+      const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
+      add("Rear mount", `${row?.name ?? mount.name} may not fire to the rear in ${name}.`);
+    }
+  }
+  // A mount split between two locations needs a book that allows the split of that item (The BattleTech Compendium p. 23 names six); a book that
+  // prints no split rule keeps each mount in one location (The BattleTech Manual), and the copy says which mount it cannot keep split.
+  for (const mount of record.mounts) {
+    if (splitOf(mount) === undefined) continue;
+    const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
+    if (row !== undefined && maySplitRow(row, target.rules)) continue;
+    add("Split mount", `${row?.name ?? mount.name} may not split its fire between two locations in ${name}.`);
   }
   // A book that prints no Battle Value of any kind does not carry one: a Combat Value line on its sheet with no method (the Rules of Warfare), or
   // nothing at all where it balances nothing (the Fourth and Third Editions, design s.8).

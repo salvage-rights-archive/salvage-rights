@@ -93,6 +93,8 @@ export interface SuitEntry {
   id: string;
   name: string;
   techBase: "inner-sphere" | "clan";
+  /** The bases the book gives the unit, where one unit is both bases' (The BattleTech Compendium's point, p. 46): the player picks the base, and the entry's `techBase` is the default. Absent: `techBase` alone. */
+  techBases?: readonly ("inner-sphere" | "clan")[];
   /** 5 for a Clan Point, 4 for an Inner Sphere squad (pp. 61, 150). */
   troopers: number;
   /** Absent: the standard row of the Infantry Units Table (p. 61), 3 Jump and 1 Ground. */
@@ -146,8 +148,11 @@ export interface EditionUnits {
     rangePage?: number;
     /** The troopers a Clan platoon starts with, where the book prints a Clan column (p. 61: 25): the sheet marks where it starts. Absent where the book prints one column of men (the Rules of Warfare, p. 66). */
     clanStart?: number;
+    /** The tons of cargo space a transport must give a platoon of each motive type (The BattleTech Compendium, p. 44). Absent: the book prints no figure. */
+    cargoTons?: Record<PlatoonMotive, number>;
   };
-  suits: {
+  /** The battle armor the book lists; absent where it lists none (The BattleTech Manual, 1987). */
+  suits?: {
     entries: readonly SuitEntry[];
     /** Troopers hitting: 2D6 rows 2 to 12 by active troopers 1 to 5 (p. 63). */
     attack: readonly (readonly number[])[];
@@ -157,6 +162,8 @@ export interface EditionUnits {
     tablesPage: number;
     /** The last page that has a suit's entry (p. 71). */
     lastPage: number;
+    /** The tons of cargo space a transport must give a battle armor unit (The BattleTech Compendium, p. 44). Absent: the book prints no figure. */
+    cargoTons?: number;
   };
   antiMech: {
     /** Base to-hit by the troopers left, from the most troopers that give it; null is no attack. The book prints no modifier for a prone or immobile 'Mech on a leg attack (p. 72), so none is stored. */
@@ -447,7 +454,7 @@ export const MASTER_RULES_REVISED_UNITS: EditionUnits = {
 /** The fixed entries of an edition as keys of its parts list: each suit (`suit:<id>`) on the first page of its entry, and each fixed platoon (`platoon:<id>`) on the page of the Infantry Units Table. Level Three platoons are listed by the second book. */
 export function unitListing(units: EditionUnits): [key: string, page: number][] {
   return [
-    ...units.suits.entries.map((suit): [string, number] => {
+    ...(units.suits?.entries ?? []).map((suit): [string, number] => {
       const page = suit.pages[0];
       if (page === undefined) throw new Error(`suit ${suit.id} has no page`);
       return [`suit:${suit.id}`, page];

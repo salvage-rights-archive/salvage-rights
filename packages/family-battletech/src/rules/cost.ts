@@ -2,10 +2,11 @@
 // and the catalog: nothing here throws on a record it does not understand. A part or item the cost tables do not print a
 // price for is left out of the total and listed in `unpriced`; a price the book does not print for a tech base but which we
 // took from the Inner Sphere entry is listed in `notes`. The figures are in data/cost.ts. Under an edition with its own cost tables
-// (Master Rules, Revised, printed pp. 149-151) the edition's list and parts gate every price, its page cites replace TechManual's,
-// and the OmniMech's quarter is its own "OmniMech conversion" line on p. 149 where the current books multiply the whole sum by 1.25.
+// (Master Rules, Revised pp. 149-151; The BattleTech Compendium pp. 128-131) the edition's list and parts gate every price, its page cites replace TechManual's,
+// and the OmniMech's quarter is its own "OmniMech conversion" line (Master Rules, Revised p. 149; The BattleTech Compendium p. 128) where the
+// current books multiply the whole sum by 1.25.
 import { quirksOffered, reputationFactor } from "./quirks";
-import { ENGINE_TYPES } from "../data/chassis";
+import { ENGINE_TYPES, LAM } from "../data/chassis";
 import type { Cite, Checked } from "../data/chassis";
 import type { BookPage } from "../data/vehicle";
 import {
@@ -298,7 +299,13 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   const config = configurationOf(record.configuration);
   const configListed = !unlisted("configuration", record.configuration);
   const configCost = own(CONFIGURATION_COST, record.configuration);
-  const special = configListed ? configCost : undefined;
+  // The book's own conversion share and page where it prints them (The BattleTech Compendium p. 128); IO:AE's table otherwise.
+  const lam = own(LAM.conversionPercent, record.configuration) === undefined ? undefined : rulesetOf(record.editionId).rules?.lam;
+  const special: { structureFactor?: number; conversion?: number; cite: BookPage; checked: Checked } | undefined = !configListed
+    ? undefined
+    : lam === undefined
+      ? configCost
+      : { conversion: lam.costFactor, cite: { book: rulesetOf(record.editionId).rules?.book ?? LAM.cite.book, page: lam.costPage }, checked: "page" };
   const { items, unknown } = equipmentItems(record, catalog);
 
   // Cockpit, life support, sensors, musculature
@@ -585,7 +592,19 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     const firstId = group[0]?.equipmentId;
     const l3 = pricing?.cost.levelThree;
     const fromBook = firstId !== undefined && firstId !== null && l3 !== undefined && (listedLevel("equipment", firstId, ruleset)?.level ?? "standard") !== "standard" ? { book: l3.book, page: l3.pages.jump ?? l3.pricePage } : undefined;
-    if (row && tonsKnown) add(edition ? structural : equipment, `Jump jets (${kind}, ${group.length})`, jumpJetCost(row.perJetSquared, group.length, tons), `${row.perJetSquared} x ${group.length}^2 x ${tons}`, JUMP_JET_COST, fromBook);
+    // The BattleTech Manual squares the product of the tonnage and the jets (p. 84: "(Tons x number of Jet)² x 200"); the later books square the
+    // count alone. Its own chart says so, so its own figure stands.
+    const squareOfProduct = pricing?.cost.jumpJets === "product-squared";
+    if (row && tonsKnown) {
+      add(
+        edition ? structural : equipment,
+        `Jump jets (${kind}, ${group.length})`,
+        squareOfProduct ? row.perJetSquared * (tons * group.length) ** 2 : jumpJetCost(row.perJetSquared, group.length, tons),
+        squareOfProduct ? `${row.perJetSquared} x (${tons} x ${group.length})^2` : `${row.perJetSquared} x ${group.length}^2 x ${tons}`,
+        JUMP_JET_COST,
+        fromBook,
+      );
+    }
   }
 
   // Land-Air 'Mech conversion equipment, added before the final multiplier

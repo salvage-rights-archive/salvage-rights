@@ -8,6 +8,7 @@ import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { FIELD_GUN_ID } from "../../data/infantry-tables";
 import { listedLevel, listedUnits, rulesetOf } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
+import { costRulesOf } from "../../rules/cost";
 import { checkInfantry } from "../../rules/infantry/checks";
 import { infantryBv, infantryCost } from "../../rules/infantry/platoon";
 import type { InfantryRecord } from "../../rules/infantry/platoon";
@@ -48,7 +49,8 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
   const bases = ruleset.techBases.filter((b) => b !== "mixed");
   if (!units || !pages) return null;
   const clanTroopers = units.platoons.entries[0]?.troopers.clan ?? 0;
-  const antiMechTimes = ruleset.rules?.cost.units?.antiMechTimes ?? 0;
+  // The price of the anti-'Mech training: the edition's own price table, or that of the book whose tables it borrows (the Third Edition's are the 1998 Master Rules').
+  const antiMechTimes = costRulesOf(record.editionId)?.cost.units?.antiMechTimes ?? 0;
   // Hide, do not mark: the types the unit's level offers (Maximum Tech's from Level Three); a type the record already holds is kept as saved.
   const groups = ["foot", "motorized", "jump"].map((motive) => ({
     label: MOTIVE_TITLES[motive] ?? motive,

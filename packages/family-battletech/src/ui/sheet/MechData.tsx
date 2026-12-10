@@ -114,8 +114,9 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
   );
   // An edition that marks no rules level has no line for it, and what is below moves up into its place.
   const up = facts.level === undefined && !facts.frankenmech ? 26 : 0;
-  const ammo = facts.ammo ? wrap(`Ammo: ${facts.ammo}`, 22, 590) : [];
-  const ammoTop = y + rect.h - 84 - ammo.length * 26;
+  // The book's sheet prints a Pod Space line above its AMMO fields (The BattleTech Compendium, p. 140).
+  const lines = [...(facts.podSpace === undefined ? [] : [`Pod Space: ${facts.podSpace}`]), ...(facts.ammo === undefined ? [] : wrap(`Ammo: ${facts.ammo}`, 22, 590))];
+  const linesTop = y + rect.h - 84 - lines.length * 26;
   return (
     <Frame rect={rect} title="'MECH DATA">
       {/* The type keeps its line's room shorter where the engine maker takes the far end of it (Fourth Edition r.p41): the longest maker and rating,
@@ -139,7 +140,7 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
       {pair("Running:", bracketed(facts.run, facts.runBest), x + 40, y + 188, 25, 200)}
       {pair("Jumping:", facts.jump, x + 40, y + 220, 25, 200)}
       {pair("Tonnage:", facts.tons, x + 330, y + 156, 25, 160)}
-      {pair("Tech Base:", facts.techBase, x + 330, y + 188, 25, 160)}
+      {facts.techBase !== undefined && pair("Tech Base:", facts.techBase, x + 330, y + 188, 25, 160)}
       {facts.year !== undefined && pair("Year:", facts.year, x + 330, y + 220, 25, 160)}
       {pair("Rules edition:", facts.edition, x + 24, y + 254, 24, 400)}
       {facts.level !== undefined && pair("Rules level:", facts.level, x + 24, y + 280, 24, facts.frankenmech ? 290 : 400)}
@@ -155,14 +156,14 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
       <text x={x + rect.w - 24} y={y + 322 - up} fontSize={MIN_SIZE} textAnchor="end" fill={INK}>
         (hexes)
       </text>
-      <Inventory x={x} top={y + 372 - up} bottom={ammoTop - 22 - (facts.heatKey === undefined ? 0 : 24)} lines={facts.inventory} />
+      <Inventory x={x} top={y + 372 - up} bottom={linesTop - 22 - (facts.heatKey === undefined ? 0 : 24)} lines={facts.inventory} />
       {facts.heatKey !== undefined && (
-        <text x={x + 24} y={ammoTop - 28} fontSize={MIN_SIZE} fontStyle="italic" fill={INK}>
+        <text x={x + 24} y={linesTop - 28} fontSize={MIN_SIZE} fontStyle="italic" fill={INK}>
           {facts.heatKey}
         </text>
       )}
-      {ammo.map((line, index) => (
-        <text key={index} x={x + 24} y={ammoTop + index * 26} fontSize={22} fill={INK}>
+      {lines.map((line, index) => (
+        <text key={index} x={x + 24} y={linesTop + index * 26} fontSize={22} fill={INK}>
           {line}
         </text>
       ))}
