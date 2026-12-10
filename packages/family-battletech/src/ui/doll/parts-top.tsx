@@ -16,13 +16,15 @@ import {
 
 export type TopPartId =
     | "hull-head" | "hull-center-2" | "hull-center-3" | "hull-center-4" | "hull-flank-2" | "hull-flank-3" | "hull-flank-4"
-    | "hull-aft-center" | "hull-aft-side" | "top-leg" | "star-turret" | "star-ring" | "star-face" | "top-arm";
+    | "hull-aft-center" | "hull-aft-side" | "top-leg" | "star-turret" | "star-ring" | "star-face" | "top-arm"
+    | "hull-aft-center-2" | "hull-aft-center-3" | "hull-aft-center-4" | "hull-aft-flank-2" | "hull-aft-flank-3" | "hull-aft-flank-4";
 
 /** Each is drawn around its own origin, which a layout moves to where it goes. */
 export const TOP_PIVOTS: Record<TopPartId, BubblePoint> = {
     "hull-head": [0, 0], "hull-center-2": [0, 0], "hull-center-3": [0, 0], "hull-center-4": [0, 0],
     "hull-flank-2": [0, 0], "hull-flank-3": [0, 0], "hull-flank-4": [0, 0],
     "hull-aft-center": [0, 0], "hull-aft-side": [0, 0], "top-leg": [0, 0], "star-turret": [0, 0], "star-ring": [0, 0], "star-face": [0, 0], "top-arm": [0, 0],
+    "hull-aft-center-2": [0, 0], "hull-aft-center-3": [0, 0], "hull-aft-center-4": [0, 0], "hull-aft-flank-2": [0, 0], "hull-aft-flank-3": [0, 0], "hull-aft-flank-4": [0, 0],
 };
 
 /** The top of the hull's first row of plates, down the sheet. */
@@ -68,8 +70,10 @@ const hullHead: IPart = {
 const rowTop = (i: number): number => i * ROW;
 const rowBottom = (i: number): number => (i + 1) * ROW - GAP;
 
-const spine = (rows: number): IPart => {
+/** `aft` draws the spine as the stern of a hull whose rear armor is as large as its front (see the aft hull below): the same plates over a vent. */
+const spine = (rows: number, aft = false): IPart => {
     const plates = Array.from({ length: rows }, (_, i): Shape => slab(-56, rowTop(i), 56, rowBottom(i), 14));
+    const end = rowBottom(rows - 1);
     return {
         plates,
         label: [0, rowTop(0) + 60],
@@ -79,6 +83,8 @@ const spine = (rows: number): IPart => {
                     <React.Fragment key={i}>{joint(polygonPath([[-46, rowBottom(i) - 4], [46, rowBottom(i) - 4], [46, rowTop(i + 1) + 4], [-46, rowTop(i + 1) + 4]]), [`M -46,${rowBottom(i) + GAP / 2} L 46,${rowBottom(i) + GAP / 2}`], pen, ids)}</React.Fragment>
                 ))}
                 {plates.map((plate, i) => <React.Fragment key={i}>{slabbed(plate, pen)}</React.Fragment>)}
+                {aft ? inner(`M -40,${end + 12} L 40,${end + 12} L 30,${end + 26} L -30,${end + 26} Z`, pen) : null}
+                {aft ? seams([[-24, -20], [-8, -7], [8, 7], [24, 20]].map(([from, to]) => `M ${from},${end + 13} L ${to},${end + 25}`), pen) : null}
             </>
         ),
     };
@@ -86,24 +92,32 @@ const spine = (rows: number): IPart => {
 
 // ---- Flank (left): a plate for each row of legs along the spine, with a rail along the outer edge.
 
-const flank = (rows: number): IPart => {
+/** `aft` draws the flank as the stern's: the same plates, with heat-exchanger fins along the outer edge in place of the rail. */
+const flank = (rows: number, aft = false): IPart => {
     const plates = Array.from({ length: rows }, (_, i): Shape => slab(-158, rowTop(i), -84, rowBottom(i), 14));
+    const fins = Array.from({ length: rows }, (_, i) => [28, 60, 92].map((down) => {
+        const y = rowTop(i) + down;
+        return `M -160,${y} L -186,${y - 2} L -186,${y + 6} L -160,${y + 8} Z`;
+    }).join(" ")).join(" ");
     return {
         plates,
         label: [-121, rowTop(0) + 60],
         draw: (pen, ids) => (
             <>
+                {aft ? outline(fins, pen) : null}
                 {Array.from({ length: rows - 1 }, (_, i) => (
                     <React.Fragment key={i}>{joint(polygonPath([[-150, rowBottom(i) - 4], [-92, rowBottom(i) - 4], [-92, rowTop(i + 1) + 4], [-150, rowTop(i + 1) + 4]]), [], pen, ids)}</React.Fragment>
                 ))}
                 {plates.map((plate, i) => <React.Fragment key={i}>{slabbed(plate, pen)}</React.Fragment>)}
-                {seams([`M -172,${rowTop(0) + 10} L -172,${rowBottom(rows - 1) - 10}`], pen)}
+                {aft ? null : seams([`M -172,${rowTop(0) + 10} L -172,${rowBottom(rows - 1) - 10}`], pen)}
             </>
         ),
     };
 };
 
-// ---- Aft hull: the stern seen from behind, the rear armor plates, each with its vents.
+// ---- Aft hull: the stern seen from behind, the rear armor plates, each with its vents. A hull whose rear armor has a maximum of its own, the
+// same as the front's (rules/mech.ts `rearArmorOwnMaximum`), has for its stern the spine and the flanks again on their own plates (`spine` and
+// `flank` above, with `aft`), so that a rear as full as the front is the same circles.
 
 const AFT_CENTER_PLATE = slab(-72, 0, 72, 120, 18);
 const AFT_SIDE_PLATE = slab(-60, 0, 60, 100, 16);
@@ -248,6 +262,8 @@ export const TOP_PARTS: Record<TopPartId, IPart> = {
     "hull-flank-2": flank(2), "hull-flank-3": flank(3), "hull-flank-4": flank(4),
     "hull-aft-center": aftCenter,
     "hull-aft-side": aftSide,
+    "hull-aft-center-2": spine(2, true), "hull-aft-center-3": spine(3, true), "hull-aft-center-4": spine(4, true),
+    "hull-aft-flank-2": flank(2, true), "hull-aft-flank-3": flank(3, true), "hull-aft-flank-4": flank(4, true),
     "top-leg": topLeg,
     "star-turret": starTurret,
     "star-ring": starRing,
