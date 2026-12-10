@@ -123,6 +123,9 @@ export function convertMovement(record: MechRecord, catalog: Catalog): Step<Move
   const findings: Finding[] = [];
   const fail = (finding: Finding): Step<MovementResult> => ({ value: null, working, findings: [...findings, finding] });
 
+  if ((record.configuration === "lam" || record.configuration === "bimodal-lam") && lamModes(record, catalog)?.twoSkills === false) {
+    return fail({ code: "edition", part: "edition", message: "The Alpha Strike conversion reads the current construction rules' figures. This Land-Air 'Mech is built under an older edition: copy it to the current edition first, check its parts, then convert it.", cite: ASC_PAGES.lam });
+  }
   const walk = walkMP(record);
   if (walk === null) return fail({ code: "walk-mp", part: "engine", message: "The engine rating does not divide into whole Walking MP for this weight.", cite: ASC_PAGES.move });
 
