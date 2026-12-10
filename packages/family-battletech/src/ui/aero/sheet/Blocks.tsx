@@ -253,7 +253,7 @@ export function HeatScale({ rect, profile }: { rect: Rect; profile: SheetProfile
         Overflow
       </text>
       <rect x={x + 130} y={y + 44} width={60} height={32} fill="#fff" stroke={INK} strokeWidth={2} />
-      <g data-heat-source={profile.flagged ? "flagged" : "own"}>
+      <g data-heat-source={profile.flagged && profile.heat === undefined ? "flagged" : "own"}>
         {Array.from({ length: AERO_HEAT_TOP + 1 }, (_, index) => {
           const level = AERO_HEAT_TOP - index;
           const top = y + 96 + index * pitch;
