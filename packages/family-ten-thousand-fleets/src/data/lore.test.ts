@@ -29,6 +29,14 @@ describe("the codex", () => {
     expect(loreById("shamballa")?.summary).toContain("Singularity");
     expect(loreById("naxir-swarm")?.summary).toContain("Four systems");
     expect(loreById("sabran-solaris")?.summary).toContain("Altair Janus Solaris");
+    expect(loreById("luna-yards")?.summary).toContain("three space elevators");
+    expect(loreById("star-kite")?.summary).toContain("graphene muscles");
+    expect(loreById("jendai")?.summary).toContain("2301");
+    expect(loreById("ithax")?.summary).toContain("forty-five tons");
+    expect(loreById("ithax")?.chapters).toContain(147);
+    expect(loreById("beck-bioscience")?.summary).toContain("Elysium City");
+    expect(loreById("erinyes-tournament")?.summary).toContain("sixty-four");
+    expect(loreById("erinyes-tournament")?.chapters).toContain(147);
   });
 
   it("filters by category without dropping the rest", () => {

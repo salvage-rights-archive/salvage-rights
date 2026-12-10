@@ -113,10 +113,10 @@ export const LORE: readonly LoreEntry[] = [
     title: "Shamballa",
     category: "world",
     summary:
-      "The Singularity's seat: asteroid 2679 WLX, with its own compound and docking bays. The corporate polity governs from here.",
+      "The Singularity's seat: asteroid 2679 WLX, 178 km long and 147 km mean diameter, about 17 per cent ice, in the Carmine system some 300 light years from Terra. Hydroponic caverns, six fusion reactors, a casino-and-corporate city over a slum warren, and no law above Autenrieth-Fujita's board.",
     inPlay:
       "A raid or a parley: the one place in the setting where the Singularity's own ground can be walked.",
-    chapters: [19, 42, 59],
+    chapters: [19, 42, 59, 146],
     canonical: true,
   },
   {
@@ -204,8 +204,8 @@ export const LORE: readonly LoreEntry[] = [
     title: "Aegis",
     category: "technology",
     summary:
-      "The Imperial Guard's AI: a machine intelligence that fights beside the emperor's own.",
-    chapters: [135],
+      "The Imperial Guard's AI: a machine intelligence that fights beside the emperor's own, and by ch. 146 rides in Special Agent Jessica Morrow's mind.",
+    chapters: [135, 146],
     canonical: true,
   },
   {
@@ -249,14 +249,25 @@ export const LORE: readonly LoreEntry[] = [
     canonical: true,
   },
   {
+    id: "jendai",
+    title: "The Jendai",
+    category: "polity",
+    summary:
+      "The Imperium's fifth member species, met in 2301 when a Jendai ship came through the gate the first Morena settlers found. They taught humans to build gates and signed the treaty the Imperium rests on; they were jailors, and they burned K2-155d and dozens of worlds from orbit.",
+    inPlay:
+      "The setting's deepest secret: a treaty with an old, tired species that once killed worlds, and one prisoner it failed to kill.",
+    chapters: [112, 148],
+    canonical: true,
+  },
+  {
     id: "naxir-swarm",
     title: "The Na'xir Swarm",
     category: "polity",
     summary:
-      "The invading hive fleets. Four systems were assaulted in the first wave, Tau Ceti among them, and every LeShaii world that had just joined the Imperium. Their hive ships are compared to Torean ark-ships in scale and purpose.",
+      "The invading hive fleets. Four systems were assaulted in the first wave, Tau Ceti among them, and every LeShaii world that had just joined the Imperium. Their hive ships are compared to Torean ark-ships in scale and purpose; ch. 148 makes them a servitor race of the enemy the Jendai imprisoned, seeking the Jendai home world to open the prison.",
     inPlay:
       "The military clock behind the election: refugees, convoy duty, and a front that moves while the Senate argues.",
-    chapters: [18, 54, 139],
+    chapters: [18, 54, 139, 148],
     canonical: true,
   },
   {
@@ -279,6 +290,72 @@ export const LORE: readonly LoreEntry[] = [
     inPlay:
       "Where a campaign ends up when it has the emperor's attention: a court scene, a hearing, or the defence of the yard.",
     chapters: [18, 25, 64, 135, 140],
+    canonical: true,
+  },
+  {
+    id: "luna-yards",
+    title: "The Luna naval yards",
+    category: "world",
+    summary:
+      "The fleet's yard and academy at Luna: three space elevators, three carrier berths and twelve smaller ones, nationalized by the first emperor Maximilian Ascania Solaris, with domes and the fleet academy at the south pole and a catapult range at Shackleton Crater.",
+    inPlay:
+      "A yard is a scenario map: berths, elevators, a catapult and a prototype that must not be lost.",
+    chapters: [145],
+    canonical: true,
+  },
+  {
+    id: "astra-labs",
+    title: "Astra Labs",
+    category: "institution",
+    summary:
+      "The thruster house on Luna: fourth-generation metallic-hydrogen vectoring thrusters, a test pilot, and a cockpit programme with LeShaii crystal anchors and a grav-generator built with Imbrium Gravitics that offsets three g, with four promised.",
+    inPlay:
+      "The patron who supplies the next machine: a test range, a prototype, and a schedule the war does not respect.",
+    chapters: [140, 142, 144, 145],
+    canonical: true,
+  },
+  {
+    id: "star-kite",
+    title: "Project Star Kite",
+    category: "technology",
+    summary:
+      "Astra Labs' prototype: longer wings, metallic-hydrogen thrusters, graphene muscles and thrust-vectoring nozzles, a chest escape pod, and no armour or weapons. Built for hive-ship interception and air support.",
+    inPlay:
+      "A machine defined by what it lacks: fast, fragile, and a prize either side would spend a squadron to take intact.",
+    chapters: [145],
+    canonical: true,
+  },
+  {
+    id: "ithax",
+    title: "The Ithax",
+    category: "technology",
+    summary:
+      "Delvan Beck's private machine: forty-five tons, thrust-vectoring nozzles at the legs, hips and rear torso, and armour for a few solid hits. Built for speed and agility rather than the line, and carrying a black-market AFX 127 mm rifle.",
+    inPlay:
+      "The private machine a rich family buys instead of a service model: fast, lightly armed, and the player's own anyway.",
+    chapters: [147],
+    canonical: true,
+  },
+  {
+    id: "beck-bioscience",
+    title: "Beck Bioscience",
+    category: "institution",
+    summary:
+      "The Beck family's genetics house on Mars, at Elysium City. It sells genetics, not machines, and spent what it had on Delvan's lace, AI exemption and Ithax; his tournament invitation came from Senator Rebane's last favour.",
+    inPlay:
+      "A patron with money but no army: a contract worth taking, and a family that expects a return on it.",
+    chapters: [147],
+    canonical: true,
+  },
+  {
+    id: "erinyes-tournament",
+    title: "The Shamballa tournament",
+    category: "custom",
+    summary:
+      "Autenrieth-Fujita's tournament on Shamballa: sixty-four spots, one invitation to every ducal house, nine arenas each a different environment, a purse over thirty million credits, a DF-4 Erinyes for the winner and fourth-generation parts for second and third.",
+    inPlay:
+      "The next arc's frame: an invitation is a seat at the table, a house's choice of champion is a political act, and the arenas are the scenario list.",
+    chapters: [136, 141, 144, 147],
     canonical: true,
   },
   {
