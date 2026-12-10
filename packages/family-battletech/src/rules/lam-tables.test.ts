@@ -121,3 +121,17 @@ describe("an edition after the Compendium that prints none (apocryphal, borrowed
     expect(modes?.tables.map((t) => t.title)).toEqual(["Restrictions While Converting", "Critical Hit Conversion Restrictions", "Damage Locations (fighter mode)"]);
   });
 });
+
+describe("the Alpha Strike and BattleForce LAM rules", () => {
+  it("under the current rules lists the printed rules with their pages and says the Move values are not printed", () => {
+    const modes = lamModes(lam(undefined), catalog);
+    expect(modes?.alpha.map((r) => r.title)).toEqual(["The special", "Mode switches and movement", "Attacks in AirMech mode", "Target movement modifiers", "Arcs, control rolls, damage", "Bimodal LAMs", "Unit transport"]);
+    expect(modes?.alpha.find((r) => r.title === "Attacks in AirMech mode")).toMatchObject({ cite: "ASCE p. 177", game: "Alpha Strike", text: expect.stringContaining("+2") });
+    expect(modes?.alpha.find((r) => r.title === "The special")?.cite).toContain("IO:BF p. 144");
+    expect(modes?.alphaNotPrinted.join(" ")).toContain("Move numbers");
+  });
+  it("older books carry none", () => {
+    expect(lamModes(lam("manual-1987"), catalog)?.alpha).toEqual([]);
+    expect(lamModes(lam("fourth-edition"), catalog)?.alpha).toEqual([]);
+  });
+});

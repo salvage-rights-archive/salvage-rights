@@ -20,6 +20,8 @@ test("build a Land-Air 'Mech under the Manual: the modes panel and the second sh
   await expect(page.getByRole("img", { name: "Wasp record sheet" })).toBeVisible();
   const second = page.getByRole("region", { name: "Wasp: Land-Air 'Mech modes" });
   await expect(second.locator('[data-lam-mode="Fighter"]')).toContainText("Bombsnone");
+  await expect(second.locator('[data-lam-not-printed]')).toContainText("Bomb bays and bomb ordnance");
+  await expect(second.locator('[data-lam-table="Critical Hit Conversion Limitation Table"]')).toContainText("No conversions allowed");
 });
 
 test("build a Land-Air 'Mech under the current rules: AirMech Cruise and Flank, Safe and Maximum Thrust, 80 fuel points", async ({ page }) => {
@@ -40,4 +42,9 @@ test("build a Land-Air 'Mech under the current rules: AirMech Cruise and Flank, 
   const second = page.getByRole("region", { name: "Hawk: Land-Air 'Mech modes" });
   await expect(second.locator('[data-lam-mode="Fighter"]')).toContainText("Safe Thrust");
   await expect(second.locator('[data-lam-mode="Fighter"]')).toContainText("Maximum Thrust");
+  await expect(second.locator('[data-lam-table="LAM Critical Hit Table"]')).toContainText("Pilot Killed");
+  await expect(second.locator('[data-lam-table="LAM Fighter Hit Location Table"]')).toContainText("Center Torso");
+  await expect(second.locator('[data-lam-alpha]')).toContainText("ASCE p. 177");
+  await expect(page.locator('svg [data-hits="Avionics"]')).toHaveCount(1);
+  await expect(page.locator('svg [data-skills="aerospace"]')).toHaveCount(1);
 });
