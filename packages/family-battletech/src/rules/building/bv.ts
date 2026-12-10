@@ -11,7 +11,7 @@ import { ammoBvEntryOf, bvEntryOf, speedFactor } from "../bv";
 import type { Catalog } from "../catalog";
 import { roundHalfUp, tidy } from "../walk";
 import type { BuildingRecord } from "./building";
-import { allFacts } from "./construct";
+import { allFacts, standardCf } from "./construct";
 
 export interface BuildingBvLine {
   label: string;
@@ -91,7 +91,7 @@ export function buildingBv(record: BuildingRecord, catalog: Catalog): BuildingBv
   defensiveEquipment += Math.min(defensiveAmmo, defensiveEquipment);
 
   const armor = (s?.armor ?? 0) * hexes;
-  const cf = (s?.cf ?? 0) * hexes;
+  const cf = standardCf(record) * hexes;
   const defensive = (armor * BUILDING_BV.armorFactor + cf * BUILDING_BV.cfFactor + defensiveEquipment) * BUILDING_BV.defensiveShare;
   lines.push({ label: "Armor", value: armor * BUILDING_BV.armorFactor, note: `${String(armor)} points x ${String(BUILDING_BV.armorFactor)}` });
   lines.push({ label: "Construction Factor", value: cf * BUILDING_BV.cfFactor, note: `${String(cf)} x ${String(BUILDING_BV.cfFactor)}` });

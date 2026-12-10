@@ -52,3 +52,20 @@ export function pillbox(): BuildingRecord {
     notes: {},
   };
 }
+
+/** A building of any classification, built by hand for the tests: `levels` and the hexes are as given; every mount sits where it says. */
+export function building(init: { classification: NonNullable<BuildingRecord["structure"]>["classification"]; type: NonNullable<BuildingRecord["structure"]>["type"]; cf: number; levels?: number; hexes?: string[]; armor?: number; options?: string[]; techBase?: BuildingRecord["techBase"]; mounts?: BuildingMount[]; extra?: Partial<NonNullable<BuildingRecord["structure"]>> }): BuildingRecord {
+  return {
+    schema: 1,
+    id: "test-building",
+    editionId: "total-warfare",
+    kind: "building",
+    name: { chassis: "Test Building", model: "" },
+    techBase: init.techBase ?? "inner-sphere",
+    year: 3050,
+    rulesLevel: "standard",
+    structure: { classification: init.classification, type: init.type, levels: init.levels ?? 1, cf: init.cf, armor: init.armor ?? 0, hexes: init.hexes ?? [HEX], ...(init.options ? { options: init.options } : {}), ...(init.extra ?? {}) },
+    mounts: init.mounts ?? [],
+    notes: {},
+  };
+}
