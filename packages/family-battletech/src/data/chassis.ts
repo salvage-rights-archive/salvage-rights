@@ -8,6 +8,7 @@
 // the functions in rules/mech.ts must cope with that.
 
 import type { LocationCode } from "../rules/mech";
+import type { EditionLamMode, LamMovement } from "./master-rules";
 import type { GameId } from "./rulesets";
 import type { UnitId } from "./units";
 
@@ -1092,6 +1093,14 @@ export const LAM: Sourced & {
   /** Catalog ids the Prohibited Technologies list bars: construction equipment that interferes with conversion (backhoe,
    * combine, bridge-laying) and a weapon that needs a Piloting skill roll (the heavy Gauss rifle, the book's example). */
   barred: { ids: string[]; why: string }[];
+  /** How the other two modes are worked out from the BattleMech's movement (printed p.102), and the fuel the fighter mode burns. */
+  movement: LamMovement;
+  /** Extra fuel: whole tons of 1 slot each, 80 fuel points a ton, beyond the free ton in the engine (p.108). */
+  fuelTank: { tons: number; slots: number; points: number; ids: string[] };
+  /** Internal bomb bays (p.108): at most `max`, each `tons` and 1 critical slot in a left or right torso, with no effect on the 'Mech's movement. */
+  bombBays: { max: number; tons: number; slots: number; locations: LocationCode[]; ids: string[] };
+  /** The mode figures the book prints, as play text (pp.100-107). */
+  modes: EditionLamMode[];
 } = {
   cite: { book: IO_AE, page: 108 },
   checked: "page",
@@ -1108,6 +1117,67 @@ export const LAM: Sourced & {
   barred: [
     { ids: ["backhoe-is", "combine-is"], why: "it interferes with conversion" },
     { ids: ["heavy-gauss-rifle-is"], why: "it needs a Piloting skill roll to use" },
+  ],
+  // Printed p.102: AirMech Walking is the BattleMech Walking MP times 0.33 rounded up, Running 1.5 times that, Cruise 3 times the Jumping MP, Flank 1.5 times
+  // Cruise rounded up; a fighter's Safe Thrust is the Jumping MP and its Maximum Thrust 1.5 times that, rounded up. Fuel is the free ton's 80 points (p.108);
+  // structural integrity is the center torso's internal structure points; bombs are carried in internal bays only (pp.105, 108).
+  movement: {
+    page: 102,
+    airMechWalk: 0.33,
+    airMechRun: "from-walk",
+    cruisePerJump: 3,
+    flankFactor: 1.5,
+    fighter: { thrust: "jump", maxThrust: "times-1.5", fuel: 80, fuelPerTon: 80, structuralIntegrity: "center-torso", bombs: "bays" },
+  },
+  fuelTank: { tons: 1, slots: 1, points: 80, ids: ["lam-fuel-is", "lam-fuel-tanks-is"] },
+  bombBays: { max: 20, tons: 1, slots: 1, locations: ["LT", "RT"], ids: ["lam-bomb-bay-is"] },
+  modes: [
+    {
+      mode: "BattleMech",
+      figures: [
+        ["movement and combat", "as an ordinary BattleMech; in space it burns fuel from its fighter allotment, a point for each Thrust point, not jump jet reaction mass"],
+        ["pilot skills", "two sets: BattleMech Gunnery and Piloting, and aerospace Gunnery and Piloting; an AirMech spending AirMech MP rolls aerospace Piloting and BattleMech Gunnery (p. 100)"],
+      ],
+      page: 102,
+    },
+    {
+      mode: "AirMech",
+      figures: [
+        ["Walking MP", "the BattleMech Walking MP times 0.33, rounded up"],
+        ["Running MP", "the AirMech Walking MP times 1.5, rounded up"],
+        ["AirMech Cruise MP", "the BattleMech Jumping MP times 3"],
+        ["AirMech Flank MP", "the Cruise MP times 1.5, rounded up"],
+        ["heat", "AirMech MP spent divided by 3, rounded normally; Walking and Running heat as a BattleMech's (p. 107)"],
+        ["take-off", "5 AirMech MP; at least 5 hexes a turn to stay aloft unless hovering (5 MP)"],
+        ["climbing", "1 more MP for each level gained, up to 25 above the ground"],
+        ["crash", "a Control Roll when it misses a physical attack, is hit by a push, charge or Death From Above, takes 20 or more points in a turn aloft, or lands with a damaged gyro or leg actuator (p. 108)"],
+      ],
+      page: 102,
+    },
+    {
+      mode: "Fighter",
+      figures: [
+        ["Safe Thrust", "the Jumping MP"],
+        ["Maximum Thrust", "1.5 times the Safe Thrust, rounded up"],
+        ["structural integrity", "the number of internal structure points in the center torso"],
+        ["fuel", "80 points from the free ton in the engine, 80 more for each extra ton"],
+        ["bombs", "internal bays only, each holding one single-slot item of the LAM Bomb Bay Ordnance Table (printed p. 105)"],
+        ["weapons", "arcs by the LAM Fighter Firing Arcs Table, hits by the LAM Fighter Hit Location Table (p. 106)"],
+        ["control", "free facing turns as an aerospace fighter; VSTOL for special maneuvers, landing and lift-off"],
+      ],
+      page: 102,
+    },
+    {
+      mode: "Conversion",
+      figures: [
+        ["time", "announced at the start of movement and complete at the end of it; half the normal MP that turn, rounded down"],
+        ["attacks", "+3 to hit while converting, with the skills of the mode it is leaving"],
+        ["standard LAMs", "BattleMech or fighter to AirMech, or AirMech to either, in one turn; BattleMech and fighter not directly (on the space or high-altitude map, any mode in one turn)"],
+        ["bimodal LAMs", "BattleMech and fighter only; no AirMech"],
+        ["critical hits", "a gyro hit stops every conversion (the first on a heavy-duty gyro adds +1 to Piloting only); a hip, upper leg or lower leg actuator stops conversion to or from fighter; a shoulder, upper arm or lower arm actuator stops conversion to or from BattleMech"],
+      ],
+      page: 101,
+    },
   ],
 };
 // ---------------------------------------------------------------------------------------------------------------
