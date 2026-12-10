@@ -154,6 +154,148 @@ export const BATTLEDROIDS_READY_MADE: readonly BattledroidSpec[] = [
   },
 ];
 
+/** The magazine that prints the SPI-5R Spider (May 1985, p. 13): not a FASA book, so its design is not marked OFFICIAL. */
+export const BATTLEDROIDS_MAGAZINE = "Game News #3";
+
+/** The backs of the 1984 TCI Battledroids kit boxes, where six biped stat sheets are printed; a box back has one side, cited as page 1. */
+export const BATTLEDROIDS_KIT_BACKS = "TCI Battledroids kit backs";
+
+/** A design of this edition printed outside the book's ten listings: the Merlin worked example, the magazine's Spider, and the box backs' six
+ * bipeds. It keeps the listing layout plus the source it was read from; the Merlin alone is OFFICIAL, in the book. */
+export interface BattledroidOtherSpec extends BattledroidSpec {
+  /** The stable record id (data/battledroids-units.ts `otherDesignId`). */
+  id: string;
+  /** The book, magazine or kit box the figures are printed in, and its page (a box back's one side is 1). */
+  book: string;
+  /** Whether the game's publisher printed the design in a named book: only the Merlin, in Battledroids. */
+  official: boolean;
+}
+
+/** An other design's record id: stable, distinct from the book's `battledroids-listing-*` ids. */
+export const otherDesignId = (slug: string): string => `battledroids-other-${slug}`;
+
+/** Every design the edition prints outside pp. 16-17, in source order. Figures read on the page image; see `slips` for each contradiction. */
+export const BATTLEDROIDS_OTHER_DESIGNS: readonly BattledroidOtherSpec[] = [
+  {
+    // The book's worked example, finished on p. 25: PPC and LRM 5 in the right torso, a medium laser in each arm, flamer and machine gun in the left.
+    id: otherDesignId("merlin"), book: BATTLEDROIDS_SHEETS, page: 25, official: true,
+    chassis: "Merlin", model: "Merlin", tons: 60, walk: 4, jump: 4, heatSinks: 18,
+    engine: { maker: "Pitban", rating: 240, tons: 11.5 },
+    armor: {
+      factor: 192, tons: 12,
+      boxes: { HD: { front: 9 }, CT: { front: 26, rear: 13 }, LT: { front: 19, rear: 9 }, RT: { front: 19, rear: 9 }, LA: { front: 20 }, RA: { front: 20 }, LL: { front: 24 }, RL: { front: 24 } },
+    },
+    mounts: [["ppc-is", "RT"], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"], ["lrm-5-is", "RT"], ["flamer-is", "LT"], ["machine-gun-is", "LT"],
+      ["ammo-lrm-5-is", "RT"], ["ammo-machine-gun-is", "LT"]],
+    slips: [
+      "The page's armor split puts 28 on each arm and 0 on the head: 28 is more than the 20 its 10 boxes allow, and the sheet's own diagram leaves the head's 9 open. The record uses 20 and 9, which with the page's other figures give the 192 points and 12 tons it allots (audit s. 3.6).",
+      "The page gives the machine gun 1 ton for 100 shots; the Weapons Table gives 200 shots a ton (audit s. 3.6). The record keeps the ton.",
+    ],
+  },
+  {
+    // Game News #3 p. 13: four medium lasers, one in the head, one in the center torso and one in each arm; six jump jets.
+    id: otherDesignId("spider"), book: BATTLEDROIDS_MAGAZINE, page: 13, official: false,
+    chassis: "Spider", model: "SPI-5R", tons: 30, walk: 6, jump: 8, heatSinks: 13,
+    engine: { maker: "GM", rating: 180, tons: 7 },
+    armor: {
+      factor: 64, tons: 4,
+      boxes: { HD: { front: 6 }, CT: { front: 10, rear: 4 }, LT: { front: 6, rear: 2 }, RT: { front: 6, rear: 2 }, LA: { front: 7 }, RA: { front: 7 }, LL: { front: 7 }, RL: { front: 7 } },
+    },
+    mounts: [["medium-laser-is", "HD"], ["medium-laser-is", "CT"], ["medium-laser-is", "RA"], ["medium-laser-is", "LA"]],
+  },
+  {
+    // TCI Dougram box back: PPC and LRM 10 in the right arm, two tons of LRM rounds in the right torso; six jump jets.
+    id: otherDesignId("griffin-grf-2n"), book: BATTLEDROIDS_KIT_BACKS, page: 1, official: false,
+    chassis: "Griffin", model: "GRF-2N", tons: 55, walk: 5, jump: 6, heatSinks: 13,
+    engine: { maker: "CoreTek", rating: 275, tons: 15.5 },
+    armor: {
+      factor: 144, tons: 9,
+      boxes: { HD: { front: 7 }, CT: { front: 20, rear: 6 }, LT: { front: 20, rear: 6 }, RT: { front: 20, rear: 6 }, LA: { front: 13 }, RA: { front: 13 }, LL: { front: 16 }, RL: { front: 16 } },
+    },
+    mounts: [["ppc-is", "RA"], ["lrm-10-is", "RA"], ["ammo-lrm-10-is", "RT", 2]],
+    slips: [
+      "The sheet prints 55 tons, but its own figures add to 56: with 13 heat sinks (3 tons beyond the engine's 10) its parts come to one ton more than its tonnage.",
+      "Its armor boxes add to 143 against the factor of 144 it prints.",
+    ],
+  },
+  {
+    // TCI Dougram box back: autocannon and its rounds in the left torso, an LRM 10 and two tons of rounds in the right, a medium laser in the right
+    // arm, a machine gun and its rounds in the head and left torso.
+    id: otherDesignId("shadow-hawk-shd-3h"), book: BATTLEDROIDS_KIT_BACKS, page: 1, official: false,
+    chassis: "Shadow Hawk", model: "SHD-3H", tons: 55, walk: 5, jump: 3, heatSinks: 12,
+    engine: { maker: "CoreTek", rating: 275, tons: 15.5 },
+    armor: {
+      factor: 152, tons: 9.5,
+      boxes: { HD: { front: 9 }, CT: { front: 23, rear: 8 }, LT: { front: 18, rear: 6 }, RT: { front: 18, rear: 6 }, LA: { front: 16 }, RA: { front: 16 }, LL: { front: 16 }, RL: { front: 16 } },
+    },
+    mounts: [["ac-5-is", "LT"], ["ammo-ac-5-is", "LT"], ["lrm-10-is", "RT"], ["ammo-lrm-10-is", "RT", 2], ["medium-laser-is", "RA"],
+      ["machine-gun-is", "HD"], ["ammo-machine-gun-is", "LT"]],
+    slips: ["The sheet prints 55 tons, but its own figures add to 58.5: its weapons and their rounds come to 3.5 tons more than the tonnage allows."],
+  },
+  {
+    // TCI Dougram box back: LRM 15 and two tons of rounds in the side torsos, a large laser in the right arm, two medium lasers in the left torso,
+    // an SRM 2 and its rounds in the right torso, two rear machine guns and their rounds there.
+    id: otherDesignId("thunderbolt-thn-8t"), book: BATTLEDROIDS_KIT_BACKS, page: 1, official: false,
+    chassis: "Thunderbolt", model: "THN-8T", tons: 65, walk: 4, jump: 0, heatSinks: 15,
+    engine: { maker: "Magna", rating: 260, tons: 13.5 },
+    armor: {
+      factor: 208, tons: 13,
+      boxes: { HD: { front: 9 }, CT: { front: 30, rear: 11 }, LT: { front: 24, rear: 6 }, RT: { front: 24, rear: 6 }, LA: { front: 20 }, RA: { front: 20 }, LL: { front: 29 }, RL: { front: 29 } },
+    },
+    mounts: [["lrm-15-is", "LT"], ["ammo-lrm-15-is", "RT", 2], ["large-laser-is", "RA"], ["medium-laser-is", "LT", 2], ["srm-2-is", "RT"],
+      ["ammo-srm-2-is", "RT"], ["machine-gun-is", "RT", 2, true], ["ammo-machine-gun-is", "RT"]],
+    slips: [
+      "The sheet prints 65 tons, but its own figures add to 64: its parts come to one ton less than the tonnage it prints.",
+      "Its 29 armor boxes on each leg are one more than twice the 14 structure boxes of a 65-ton leg allow.",
+    ],
+  },
+  {
+    // TCI Dougram box back: a PPC in the right arm, three SRM 2 racks and their rounds in the left torso, two medium lasers in each side torso,
+    // a rear medium laser in each, two machine guns and their rounds in the left arm.
+    id: otherDesignId("battlemaster-btl-5r"), book: BATTLEDROIDS_KIT_BACKS, page: 1, official: false,
+    chassis: "Battlemaster", model: "BTL-5R", tons: 85, walk: 4, jump: 0, heatSinks: 18,
+    engine: { maker: "VOX", rating: 340, tons: 27 },
+    armor: {
+      factor: 232, tons: 14.5,
+      boxes: { HD: { front: 9 }, CT: { front: 40, rear: 11 }, LT: { front: 28, rear: 8 }, RT: { front: 28, rear: 8 }, LA: { front: 24 }, RA: { front: 24 }, LL: { front: 26 }, RL: { front: 26 } },
+    },
+    mounts: [["ppc-is", "RA"], ["srm-2-is", "LT", 3], ["ammo-srm-2-is", "LT"], ["medium-laser-is", "LT", 2], ["medium-laser-is", "RT", 2],
+      ["machine-gun-is", "LA", 2], ["ammo-machine-gun-is", "LA"], ["medium-laser-is", "LT", 1, true], ["medium-laser-is", "RT", 1, true]],
+    slips: ["The sheet prints 85 tons, but its own figures add to 84: its parts come to one ton less than the tonnage it prints."],
+  },
+  {
+    // TCI Blockhead box back, first sheet: three SRM 2 racks and their rounds in the left torso, an autocannon and its rounds in the right arm and
+    // torso, a medium laser in the head; five jump jets.
+    id: otherDesignId("wolverine-wlv-3nb"), book: BATTLEDROIDS_KIT_BACKS, page: 1, official: false,
+    chassis: "Wolverine", model: "WLV-3Nb", tons: 55, walk: 5, jump: 5, heatSinks: 12,
+    engine: { maker: "CoreTek", rating: 275, tons: 15.5 },
+    armor: {
+      factor: 168, tons: 10.5,
+      boxes: { HD: { front: 8 }, CT: { front: 24, rear: 8 }, LT: { front: 20, rear: 6 }, RT: { front: 20, rear: 6 }, LA: { front: 16 }, RA: { front: 16 }, LL: { front: 16 }, RL: { front: 16 } },
+    },
+    mounts: [["srm-2-is", "LT", 3], ["ammo-srm-2-is", "LT"], ["ac-5-is", "RA"], ["ammo-ac-5-is", "RT"], ["medium-laser-is", "HD"]],
+    slips: [
+      "Its armor boxes add to 156 against the factor of 168 it prints.",
+      "The sheet prints 55 tons, but its own figures add to 55.5: its parts come to half a ton more than its tonnage.",
+    ],
+  },
+  {
+    // TCI Blockhead box back, second sheet: the same weapons and movement as the 3Nb, with more armor on the legs.
+    id: otherDesignId("wolverine-wlv-3nc"), book: BATTLEDROIDS_KIT_BACKS, page: 1, official: false,
+    chassis: "Wolverine", model: "WLV-3Nc", tons: 55, walk: 5, jump: 5, heatSinks: 12,
+    engine: { maker: "CoreTek", rating: 275, tons: 15.5 },
+    armor: {
+      factor: 188, tons: 12,
+      boxes: { HD: { front: 8 }, CT: { front: 24, rear: 8 }, LT: { front: 20, rear: 6 }, RT: { front: 20, rear: 6 }, LA: { front: 16 }, RA: { front: 16 }, LL: { front: 18 }, RL: { front: 18 } },
+    },
+    mounts: [["srm-2-is", "LT", 3], ["ammo-srm-2-is", "LT"], ["ac-5-is", "RA"], ["ammo-ac-5-is", "RT"], ["medium-laser-is", "HD"]],
+    slips: [
+      "Its armor boxes add to 160 against the factor of 188 it prints.",
+      "The sheet prints 55 tons, but its own figures add to 55.5: its parts come to half a ton more than its tonnage.",
+    ],
+  },
+];
+
 /** The ten listings as a screen sorts and prints them: id, name, page and any slip (figures only). */
 export const BATTLEDROIDS_READY_MADE_LIST: readonly ReadyMadeDesign[] = BATTLEDROIDS_READY_MADE.map((spec) => ({
   id: readyMadeId(spec),

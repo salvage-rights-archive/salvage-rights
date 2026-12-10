@@ -1,0 +1,175 @@
+// Battledroids designs printed outside the book's ten listings: the Merlin, the book's own worked example (pp. 23-25); the SPI-5R Spider of
+// Game News #3 (May 1985, p. 13); and the six biped sheets on the backs of the 1984 TCI Battledroids kit boxes (Griffin GRF-2N, Shadow Hawk
+// SHD-3H, Thunderbolt THN-8T, Battlemaster BTL-5R and the Wolverine WLV-3Nb and WLV-3Nc). Every figure is read on the page image: the box backs
+// are photographs, the Spider's page is rendered from the magazine, and the Merlin's figures are the book's pp. 23-25. The Goliath GOL-1H is a
+// four-legged droid and this book has no quad rules or quad sheet, so it stays out (the note on the list says so). Slips are in our words.
+import { beforeAll, describe, expect, it } from "vitest";
+import { BATTLEDROIDS_MAGAZINE, BATTLEDROIDS_OTHER_DESIGNS, BATTLEDROIDS_SHEETS, otherDesignId } from "../data/battledroids-units";
+import { rulesetOf } from "../data/rulesets";
+import { battledroidsOtherMechs, otherMechOf } from "./battledroids-extra";
+import type { Catalog } from "./catalog";
+import { loadCatalog } from "./catalog";
+import { runChecks } from "./checks";
+import type { MechRecord } from "./mech";
+import { weights } from "./mech";
+import { officialState } from "./official";
+
+const EDITION = "battledroids";
+
+const mechOf = (mechs: MechRecord[], model: string): MechRecord => {
+  const mech = mechs.find((one) => one.name.model === model);
+  if (mech === undefined) throw new Error(`${model} is not one of the other designs`);
+  return mech;
+};
+
+let catalog: Catalog;
+let mechs: MechRecord[];
+beforeAll(async () => {
+  catalog = await loadCatalog();
+  mechs = battledroidsOtherMechs(catalog);
+});
+
+describe("the Battledroids printed outside the book's ten listings", () => {
+  it("offers the Merlin, the Spider and the six box-back bipeds, each with its source, and leaves the book's ten listings alone", () => {
+    expect(BATTLEDROIDS_OTHER_DESIGNS.map((design) => [design.id, design.model, design.book, design.page])).toEqual([
+      [otherDesignId("merlin"), "Merlin", BATTLEDROIDS_SHEETS, 25],
+      [otherDesignId("spider"), "SPI-5R", BATTLEDROIDS_MAGAZINE, 13],
+      [otherDesignId("griffin-grf-2n"), "GRF-2N", "TCI Battledroids kit backs", 1],
+      [otherDesignId("shadow-hawk-shd-3h"), "SHD-3H", "TCI Battledroids kit backs", 1],
+      [otherDesignId("thunderbolt-thn-8t"), "THN-8T", "TCI Battledroids kit backs", 1],
+      [otherDesignId("battlemaster-btl-5r"), "BTL-5R", "TCI Battledroids kit backs", 1],
+      [otherDesignId("wolverine-wlv-3nb"), "WLV-3Nb", "TCI Battledroids kit backs", 1],
+      [otherDesignId("wolverine-wlv-3nc"), "WLV-3Nc", "TCI Battledroids kit backs", 1],
+    ]);
+    // The book's own ready-made list stays the ten of pp. 16-17, and no other edition offers these.
+    expect(rulesetOf(EDITION).rules?.readyMade).toHaveLength(10);
+    expect(rulesetOf(EDITION).rules?.readyMade?.some((design) => design.name.includes("Merlin"))).toBe(false);
+    for (const other of ["second-edition", "fourth-edition"]) expect(rulesetOf(other).rules?.readyMade?.some((design) => design.name.includes("Merlin")), other).not.toBe(true);
+    expect(BATTLEDROIDS_MAGAZINE).toBe("Game News #3");
+  });
+
+  it("builds each at its printed tonnage, engine, movement, jump jets and heat sinks", () => {
+    const figures = BATTLEDROIDS_OTHER_DESIGNS.map((design) => {
+      const mech = mechOf(mechs, design.model);
+      const jets = mech.mounts.filter((mount) => mount.equipmentId === "jump-jet-is").length;
+      const line = weights(mech, catalog.factsOf).lines;
+      return [design.model, mech.tons, mech.chassis.engine.rating, Math.round(mech.chassis.engine.rating / mech.tons), jets, mech.chassis.heatSinks?.count,
+        line.find((row) => row.label === "Engine")?.tons];
+    });
+    expect(figures).toEqual([
+      ["Merlin", 60, 240, 4, 4, 18, 11.5],
+      ["SPI-5R", 30, 180, 6, 8, 13, 7],
+      ["GRF-2N", 55, 275, 5, 6, 13, 15.5],
+      ["SHD-3H", 55, 275, 5, 3, 12, 15.5],
+      ["THN-8T", 65, 260, 4, 0, 15, 13.5],
+      ["BTL-5R", 85, 340, 4, 0, 18, 27],
+      ["WLV-3Nb", 55, 275, 5, 5, 12, 15.5],
+      ["WLV-3Nc", 55, 275, 5, 5, 12, 15.5],
+    ]);
+  });
+
+  it("keeps each sheet's armor box by box, and says where the boxes and the printed factor disagree", () => {
+    const armor: Record<string, [number, number, MechRecord["armor"]]> = Object.fromEntries(BATTLEDROIDS_OTHER_DESIGNS.map((design) => {
+      const mech = mechOf(mechs, design.model);
+      const points = Object.values(mech.armor).reduce((sum, plate) => sum + (plate?.front ?? 0) + (plate?.rear ?? 0), 0);
+      return [design.model, [points, design.armor.factor, mech.armor]];
+    }));
+    const row = (model: string): [number, number, MechRecord["armor"]] => {
+      const found = armor[model];
+      if (found === undefined) throw new Error(`${model} has no armor row`);
+      return found;
+    };
+    // The Merlin's own chart leaves the head's 9 open and puts 28 on each arm, over the 20 its 10 boxes allow: the record uses 20, which with the
+    // head's 9 gives the 192 points the book allots (see the slip).
+    expect(row("Merlin").slice(0, 2)).toEqual([192, 192]);
+    expect(row("SPI-5R").slice(0, 2)).toEqual([64, 64]);
+    expect(row("GRF-2N").slice(0, 2)).toEqual([143, 144]);
+    expect(row("SHD-3H").slice(0, 2)).toEqual([152, 152]);
+    expect(row("THN-8T").slice(0, 2)).toEqual([208, 208]);
+    expect(row("BTL-5R").slice(0, 2)).toEqual([232, 232]);
+    expect(row("WLV-3Nb").slice(0, 2)).toEqual([156, 168]);
+    expect(row("WLV-3Nc").slice(0, 2)).toEqual([160, 188]);
+    expect(row("Merlin")[2]).toEqual({
+      HD: { front: 9 }, CT: { front: 26, rear: 13 }, LT: { front: 19, rear: 9 }, RT: { front: 19, rear: 9 },
+      LA: { front: 20 }, RA: { front: 20 }, LL: { front: 24 }, RL: { front: 24 },
+    });
+    expect(row("WLV-3Nc")[2]).toEqual({
+      HD: { front: 8 }, CT: { front: 24, rear: 8 }, LT: { front: 20, rear: 6 }, RT: { front: 20, rear: 6 },
+      LA: { front: 16 }, RA: { front: 16 }, LL: { front: 18 }, RL: { front: 18 },
+    });
+  });
+
+  it("carries each sheet's weapons in its locations, rear mounts included", () => {
+    const carried = Object.fromEntries(BATTLEDROIDS_OTHER_DESIGNS.map((design) => [
+      design.model,
+      mechOf(mechs, design.model).mounts
+        .filter((mount) => mount.equipmentId !== "heat-sink-is" && mount.equipmentId !== "jump-jet-is")
+        .map((mount) => `${mount.equipmentId ?? ""}@${mount.location ?? ""}${mount.rear === true ? "-rear" : ""}`)
+        .sort(),
+    ]));
+    expect(carried.Merlin).toEqual(["ammo-lrm-5-is@RT", "ammo-machine-gun-is@LT", "flamer-is@LT", "lrm-5-is@RT", "machine-gun-is@LT",
+      "medium-laser-is@LA", "medium-laser-is@RA", "ppc-is@RT"].sort());
+    expect(carried["SPI-5R"]).toEqual(["medium-laser-is@CT", "medium-laser-is@HD", "medium-laser-is@LA", "medium-laser-is@RA"].sort());
+    expect(carried["GRF-2N"]).toEqual(["ammo-lrm-10-is@RT", "ammo-lrm-10-is@RT", "lrm-10-is@RA", "ppc-is@RA"].sort());
+    expect(carried["SHD-3H"]).toEqual(["ac-5-is@LT", "ammo-ac-5-is@LT", "ammo-lrm-10-is@RT", "ammo-lrm-10-is@RT", "ammo-machine-gun-is@LT",
+      "lrm-10-is@RT", "machine-gun-is@HD", "medium-laser-is@RA"].sort());
+    expect(carried["THN-8T"]).toEqual(["ammo-lrm-15-is@RT", "ammo-lrm-15-is@RT", "ammo-machine-gun-is@RT", "ammo-srm-2-is@RT", "large-laser-is@RA",
+      "lrm-15-is@LT", "machine-gun-is@RT-rear", "machine-gun-is@RT-rear", "medium-laser-is@LT", "medium-laser-is@LT", "srm-2-is@RT"].sort());
+    expect(carried["BTL-5R"]).toEqual(["ammo-machine-gun-is@LA", "ammo-srm-2-is@LT", "machine-gun-is@LA", "machine-gun-is@LA", "medium-laser-is@LT",
+      "medium-laser-is@LT", "medium-laser-is@LT-rear", "medium-laser-is@RT", "medium-laser-is@RT", "medium-laser-is@RT-rear", "ppc-is@RA",
+      "srm-2-is@LT", "srm-2-is@LT", "srm-2-is@LT"].sort());
+    expect(carried["WLV-3Nb"]).toEqual(["ac-5-is@RA", "ammo-ac-5-is@RT", "ammo-srm-2-is@LT", "medium-laser-is@HD", "srm-2-is@LT", "srm-2-is@LT", "srm-2-is@LT"].sort());
+    expect(carried["WLV-3Nc"]).toEqual(carried["WLV-3Nb"]);
+  });
+
+  it("adds up to the printed tonnage, or says where the page's own figures do not", () => {
+    const totals = Object.fromEntries(BATTLEDROIDS_OTHER_DESIGNS.map((design) => [design.model, weights(mechOf(mechs, design.model), catalog.factsOf).total]));
+    expect(totals).toEqual({
+      // The two whose own figures add to their tonnage.
+      Merlin: 60, "SPI-5R": 30,
+      // The box backs' own figures: the Griffin is 56 against 55, the Shadow Hawk 58.5 against 55, the Thunderbolt 64 against 65, the
+      // Battlemaster 84.5 against 85, and both Wolverines 55.5 against 55 (their armor boxes total less than the factor they print).
+      "GRF-2N": 56, "SHD-3H": 58.5, "THN-8T": 64, "BTL-5R": 84, "WLV-3Nb": 55.5, "WLV-3Nc": 55.5,
+    });
+    const slip = (model: string) => (BATTLEDROIDS_OTHER_DESIGNS.find((design) => design.model === model)?.slips ?? []).join(" ");
+    expect(slip("Merlin")).toContain("28");
+    expect(slip("Merlin")).toContain("20");
+    expect(slip("Merlin")).toContain("192");
+    expect(slip("GRF-2N")).toContain("56");
+    expect(slip("GRF-2N")).toContain("55");
+    expect(slip("SHD-3H")).toContain("58.5");
+    expect(slip("THN-8T")).toContain("64");
+    expect(slip("THN-8T")).toContain("65");
+    expect(slip("BTL-5R")).toContain("84");
+    expect(slip("BTL-5R")).toContain("85");
+    expect(slip("WLV-3Nb")).toContain("156");
+    expect(slip("WLV-3Nb")).toContain("168");
+    expect(slip("WLV-3Nc")).toContain("160");
+    expect(slip("WLV-3Nc")).toContain("188");
+    // The Spider's page adds up, so it has no slip.
+    expect(BATTLEDROIDS_OTHER_DESIGNS.find((design) => design.model === "SPI-5R")?.slips).toBeUndefined();
+  });
+
+  it("marks the Merlin OFFICIAL in the book, the others not official, and gives none a price or a year", () => {
+    const merlin = mechOf(mechs, "Merlin");
+    expect(officialState(merlin)).toEqual({ official: true, book: BATTLEDROIDS_SHEETS, page: 25 });
+    expect(merlin.source?.kind === "book" ? merlin.source.cite : undefined).toEqual({ book: BATTLEDROIDS_SHEETS, page: 25 });
+    for (const design of BATTLEDROIDS_OTHER_DESIGNS.filter((one) => one.model !== "Merlin")) {
+      const mech = mechOf(mechs, design.model);
+      expect([design.model, officialState(mech)], design.model).toEqual([design.model, { official: false }]);
+      expect([design.model, mech.source?.kind === "book" ? mech.source.cite : undefined], design.model).toEqual([design.model, { book: design.book, page: design.page }]);
+    }
+    for (const design of BATTLEDROIDS_OTHER_DESIGNS) {
+      const mech = mechOf(mechs, design.model);
+      expect([design.model, mech.year, mech.source?.kind === "book" ? mech.source.values : undefined], design.model).toEqual([design.model, null, {}]);
+    }
+    // The Merlin and the Spider follow the edition's rules; only the book's example and the magazine's page do.
+    expect(mechOf(mechs, "SPI-5R").editionId).toBe(EDITION);
+    expect(runChecks(mechOf(mechs, "Merlin"), catalog).filter((finding) => finding.level === "error")).toEqual([]);
+  });
+
+  it("builds one design by the id its row names, and refuses an id that is not one of them", () => {
+    expect(otherMechOf(otherDesignId("spider"), catalog).name.chassis).toBe("Spider");
+    expect(() => otherMechOf("battledroids-listing-stg-3r", catalog)).toThrow();
+  });
+});

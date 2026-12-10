@@ -7,7 +7,7 @@
 // counts takes a cell, the ten free ones too, because this book's engine holds none (pp. 24-25). A design whose own figures do not add to its
 // tonnage keeps the printed figures and says so on the list (data/battledroids-units.ts `slips`).
 import { BATTLEDROIDS_READY_MADE, BATTLEDROIDS_SHEETS, readyMadeId } from "../data/battledroids-units";
-import type { BattledroidSpec } from "../data/battledroids-units";
+import type { BattledroidSpec, ReadyPlace } from "../data/battledroids-units";
 import { rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import type { LocationCode, MechRecord, Mount } from "./mech";
@@ -56,8 +56,18 @@ const slotsOf = (equipmentId: string, catalog: Catalog): number => {
   return Math.max(1, Number(row?.slots ?? 1) || 1);
 };
 
+/** The figures a placement needs, from a listing or another printed sheet: its weapons, jets, sinks and the engine's tonnage. */
+export interface PlacementSpec {
+  model: string;
+  tons: number;
+  walk: number;
+  jump: number;
+  heatSinks: number;
+  mounts: readonly ReadyPlace[];
+}
+
 /** Every mount of a design: the listing's weapons and rounds, then its jump jets, then the heat sinks the engine does not hold. */
-function mountsOf(spec: BattledroidSpec, catalog: Catalog): Mount[] {
+export function placementMounts(spec: PlacementSpec, catalog: Catalog): Mount[] {
   const slots = new Slots();
   const mounts: Mount[] = [];
   const idOf = mountIds();
@@ -107,7 +117,7 @@ const mechRecord = (spec: BattledroidSpec, catalog: Catalog): MechRecord =>
     engine: { type: "standard", rating: spec.tons * spec.walk },
     heatSinks: { type: "single", count: spec.heatSinks },
     armor: spec.armor.boxes,
-    mounts: mountsOf(spec, catalog),
+    mounts: placementMounts(spec, catalog),
     cite: { book: BATTLEDROIDS_SHEETS, page: spec.page },
     official: { book: BATTLEDROIDS_SHEETS, page: spec.page },
   });
