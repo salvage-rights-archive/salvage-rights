@@ -123,6 +123,8 @@ const typeCheck: VehicleCheck = {
     }
     // The small fittings (TechManual pp. 217, 245, 247), as for a Support Vehicle.
     if (!edition) for (const p of fittingProblems({ support: false, motive: record.motive, tons: record.tons, mounts: record.mounts })) out.push(finding("equipment", "error", p.message, { where: { field: "mounts" }, cite: p.cite }));
+    // A unit mounts one Supercharger (TO:AUE errata v7.0, p. 156).
+    if (!edition && named("supercharger").length > 1) out.push(finding("equipment", "error", "A vehicle may mount only one Supercharger.", { where: { field: "mounts" }, cite: toa(156) }));
     const pods = named("combat-vehicle-escape-pod");
     if (!edition && pods.length > 1) out.push(finding("equipment", "error", "A vehicle may carry one escape pod.", { where: { field: "mounts" }, cite: toa(120) }));
     if (!edition && pods.some((m) => m.location !== "b")) out.push(finding("equipment", "error", "The escape pod goes in the rear.", { where: { field: "mounts" }, cite: toa(120) }));
