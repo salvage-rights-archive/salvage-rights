@@ -1,0 +1,95 @@
+import "fake-indexeddb/auto";
+import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { IDBFactory } from "fake-indexeddb";
+import { RouterProvider, createMemoryRouter } from "react-router";
+import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
+import { loadCatalog } from "../../rules/catalog";
+import type { Catalog } from "../../rules/catalog";
+import type { AeroRecord } from "../../rules/aero";
+import AeroHomePage from "./AeroHomePage";
+import AeroReadyMadeList from "./AeroReadyMadeList";
+import { AERO_HOME } from "./routes";
+import { openAeroStorage } from "./storage";
+
+let catalog: Catalog;
+beforeAll(async () => {
+  catalog = await loadCatalog();
+});
+beforeEach(() => {
+  globalThis.indexedDB = new IDBFactory();
+});
+afterEach(cleanup);
+
+describe("the AeroTech printed designs, as the list shows them", () => {
+  it("lists AeroTech (1986)'s ten under Fighters and DropShips, each OFFICIAL with its page, the slips said in words", () => {
+    const view = render(<AeroReadyMadeList editionId="aerotech-1986" catalog={catalog} onAdd={() => undefined} />);
+    expect(within(view.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "DropShips"]);
+    const rows = within(view.container).getAllByRole("listitem");
+    expect(rows).toHaveLength(10);
+    for (const row of rows) expect(row.textContent, row.textContent ?? "").toContain("OFFICIAL");
+    const sabre = rows.find((row) => row.textContent?.startsWith("Sabre"));
+    expect(sabre?.textContent).toContain("p. 34");
+    expect(sabre?.textContent).toMatch(/Kept as printed: .*250/);
+    expect(rows.find((row) => row.textContent?.startsWith("Overlord"))?.textContent).not.toContain("Kept as printed");
+    const names = within(view.container).getAllByRole("button", { name: /^Add / }).map((button) => button.textContent);
+    expect(new Set(names).size).toBe(10);
+  });
+
+  it("offers each edition its own designs and the editions with none no list", () => {
+    const at2 = render(<AeroReadyMadeList editionId="aerotech2" catalog={catalog} onAdd={() => undefined} />);
+    expect(within(at2.container).getAllByRole("listitem").map((row) => row.textContent)).toEqual([expect.stringContaining("EST-R3 Eisensturm, p. 49, OFFICIAL")]);
+    cleanup();
+    const revised = render(<AeroReadyMadeList editionId="aerotech2-revised" catalog={catalog} onAdd={() => undefined} />);
+    expect(within(revised.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "WarShips"]);
+    cleanup();
+    for (const edition of ["tw-tm-so", "manual-1987", "compendium-1990", "battlespace"]) {
+      const none = render(<AeroReadyMadeList editionId={edition} catalog={catalog} onAdd={() => undefined} />);
+      expect(none.container.textContent, edition).toBe("");
+      cleanup();
+    }
+  });
+
+  it("takes one into the player's units as a design of this edition under an id of its own, OFFICIAL as printed", async () => {
+    const user = userEvent.setup();
+    const add = vi.fn<(made: AeroRecord) => void>();
+    render(<AeroReadyMadeList editionId="aerotech-1986" catalog={catalog} onAdd={add} />);
+    await user.click(screen.getByRole("button", { name: "Add Thunderbird" }));
+    await user.click(screen.getByRole("button", { name: "Add Thunderbird" }));
+    expect(add).toHaveBeenCalledTimes(2);
+    const [first, second] = add.mock.calls.map((call) => call[0]);
+    expect([first?.editionId, first?.name.chassis, first?.tons, first?.official?.status, first?.official?.page]).toEqual(["aerotech-1986", "Thunderbird", 100, "official", 34]);
+    expect(first?.id).not.toBe(second?.id);
+    expect(first?.id).not.toContain("printed");
+  });
+});
+
+describe("the AeroTech home", () => {
+  it("offers an edition's printed designs once that edition is chosen, saves one and opens its sheet", async () => {
+    const user = userEvent.setup();
+    const router = createMemoryRouter([{ path: AERO_HOME, element: <AeroHomePage /> }, { path: "*", element: <h1>elsewhere</h1> }], { initialEntries: [AERO_HOME] });
+    render(<RouterProvider router={router} />);
+    await screen.findByRole("heading", { level: 1, name: "BattleTech: AeroTech" });
+    expect(screen.queryByRole("heading", { name: "The book’s ready-made units" })).toBeNull();
+    await user.click(screen.getByRole("button", { name: "Build a unit under AeroTech (1986)" }));
+    const list = (await screen.findByRole("heading", { name: "The book’s ready-made units" })).closest("div");
+    expect(list).not.toBeNull();
+    await user.click(within(list as HTMLElement).getByRole("button", { name: "Add Eagle" }));
+    expect(await screen.findByText("Added Eagle to your AeroTech units.")).toBeTruthy();
+    const saved = await (await openAeroStorage()).list();
+    expect(saved.map((entry) => [entry.record?.name.chassis, entry.record?.editionId])).toEqual([["Eagle", "aerotech-1986"]]);
+    const group = await screen.findByRole("group", { name: "AeroTech (1986)" });
+    expect(within(group).getByRole("link", { name: "Record sheet of Eagle" })).toBeTruthy();
+    expect(within(group).getByRole("link", { name: "Open Eagle" })).toBeTruthy();
+    // A DropShip of this edition opens in the editor and has no sheet, as the edition prints none.
+    await user.click(within(list as HTMLElement).getByRole("button", { name: "Add Union" }));
+    await waitFor(() => { expect(within(group).getByRole("link", { name: "Open Union" })).toBeTruthy(); });
+    expect(within(group).queryByRole("link", { name: "Record sheet of Union" })).toBeNull();
+    // Another edition lists its own designs, and the current rules none.
+    await user.click(screen.getByRole("button", { name: "Build a unit under AeroTech 2 Revised (2004)" }));
+    expect(await screen.findByRole("button", { name: "Add Mjolnir" })).toBeTruthy();
+    expect(screen.queryByRole("button", { name: "Add Eagle" })).toBeNull();
+    await user.click(screen.getByRole("button", { name: "Build a unit under Total Warfare / TechManual / Strategic Operations" }));
+    await waitFor(() => { expect(screen.queryByRole("button", { name: "Add Mjolnir" })).toBeNull(); });
+  });
+});
