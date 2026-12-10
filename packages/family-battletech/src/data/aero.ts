@@ -250,6 +250,17 @@ export const AERO_EDITIONS: AeroEdition[] = [
     ],
     types: [
       {
+        type: "aerospace-fighter",
+        label: "Aerospace fighter",
+        weight: band(20, 100, undefined),
+        sheet: "battlespace",
+        armor: [],
+        arcs: WING_ARCS,
+        note: "catalog only: the book prints no fighter construction, only each fighter's figures (and the AeroTech conversion, p. 78); one Armor Value, and weapon classes in the nose, wing and aft arcs",
+        cite: cite(BS, "36, 78-79"),
+        checked: "page",
+      },
+      {
         type: "dropship",
         label: "DropShip",
         weight: band(100, 100000, undefined),
