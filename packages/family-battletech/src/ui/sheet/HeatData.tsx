@@ -17,11 +17,11 @@ export const MAX_SINKS_DRAWN = 100;
 function SinkGrid({ x, y, w, grid, count }: { x: number; y: number; w: number; grid: { columns: number; rows: number }; count: number }) {
   const boxes = Math.max(grid.columns * grid.rows, Math.min(count, MAX_SINKS_DRAWN));
   const columns = Math.ceil(boxes / grid.rows);
-  const pitch = Math.min(26, (w - 48) / columns);
+  const pitch = Math.min(24, (w - 48) / columns);
   return (
     <g data-sink-grid="">
       {Array.from({ length: boxes }, (_, index) => (
-        <rect key={index} data-sink-box="" x={x + 24 + (index % columns) * pitch} y={y + Math.floor(index / columns) * 26} width={pitch - 3} height={23} fill="#fff" stroke={INK} strokeWidth={2} />
+        <rect key={index} data-sink-box="" x={x + 24 + (index % columns) * pitch} y={y + Math.floor(index / columns) * 22} width={pitch - 3} height={19} fill="#fff" stroke={INK} strokeWidth={2} />
       ))}
     </g>
   );
