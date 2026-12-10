@@ -7,6 +7,7 @@ import { rulesetOf } from "../../data/rulesets";
 import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelRow, techBaseChoices } from "../../rules/levels";
 import { DEFAULT_AERO_EDITION, FIGHTER_FIGURES, aeroTechBases, aeroTypesFor, figureOf } from "../../data/aero";
 import type { AeroType, AeroTypeRow } from "../../data/aero";
+import { sheetProfileFor } from "../../data/aero-sheet";
 import { aeroWeaponOffered, ammoRowOf } from "../../data/aero-weapons";
 import type { UnitId } from "../../data/units";
 import { fighterKind, locationsOf, newAeroRecord, vesselGroup } from "../../rules/aero";
@@ -16,6 +17,7 @@ import type { Fit, Outside } from "../../rules/availability";
 import { mountableOn } from "../../rules/catalog";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { phaseIn, windowOf } from "../../rules/time";
+import { BATTLESPACE, bsKindOfUnitType } from "../../rules/battlespace-section";
 
 /**
  * Whether the app builds this unit type under the edition: the fighters, small craft, DropShips, JumpShips, WarShips and space stations
@@ -23,9 +25,14 @@ import { phaseIn, windowOf } from "../../rules/time";
  * new-unit list; a saved record of one still opens.
  */
 export function typeReady(editionId: string, unitType: string): boolean {
+  // BattleSpace builds its DropShips, JumpShips, WarShips and stations on a section of their own (rules/battlespace-section.ts); its fighters are catalog designs only.
+  if (editionId === BATTLESPACE) return unitType !== "aerospace-fighter" && bsKindOfUnitType(unitType) !== undefined;
   if (fighterKind({ unitType }) !== undefined) return figureOf(FIGHTER_FIGURES.maxThrustFactor, editionId) !== undefined;
   return vesselGroup({ unitType, editionId }) !== undefined;
 }
+
+/** Whether the unit prints on a record sheet: the AeroTech sheets of its edition and type, or a BattleSpace craft's own. */
+export const hasRecordSheet = (editionId: string, unitType: string): boolean => sheetProfileFor(editionId, unitType) !== undefined || (editionId === BATTLESPACE && bsKindOfUnitType(unitType) !== undefined);
 
 export const typeRow = (editionId: string, unitType: string): AeroTypeRow | undefined => aeroTypesFor(editionId).find((row) => row.type === unitType);
 
