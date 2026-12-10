@@ -75,7 +75,7 @@ describe("the editor", () => {
     at(BUILDING_EDITOR, <BuildingEditorPage />, `${BUILDING_EDITOR}?id=m2`);
     const user = userEvent.setup();
     await user.selectOptions(await screen.findByLabelText("Add an item"), "machine-gun-is");
-    await user.click(screen.getByRole("button", { name: "Add", exact: true }));
+    await user.click(screen.getByRole("button", { name: /^Add$/ }));
     const arc = await screen.findByLabelText("Machine Gun arc");
     await user.selectOptions(arc, "north");
     expect((arc as HTMLSelectElement).value).toBe("north");

@@ -107,10 +107,10 @@ export function placedMounts(spec: PlacedMounts): Mount[] {
 
 /** A sheet's mounts at the slots it prints them in: [catalog id, first slot, count (default 1), rear] by location (the Fourth Edition's sheets). */
 export type PrintedPlace = readonly [id: string, first: number, count?: number, rear?: true];
-export function explicitMounts(placed: Readonly<Partial<Record<Mount["location"], readonly PrintedPlace[]>>>, catalog: Catalog): Mount[] {
+export function explicitMounts(placed: Readonly<Partial<Record<NonNullable<Mount["location"]>, readonly PrintedPlace[]>>>, catalog: Catalog): Mount[] {
   const idOf = mountIds();
   const mounts: Mount[] = [];
-  for (const [location, places] of Object.entries(placed) as [Mount["location"], readonly PrintedPlace[]][]) {
+  for (const [location, places] of Object.entries(placed) as [NonNullable<Mount["location"]>, readonly PrintedPlace[]][]) {
     for (const [id, first, count = 1, rear] of places) {
       for (let i = 0; i < count; i++) {
         mounts.push({ id: idOf(id), equipmentId: id, name: catalog.byId(id)?.name ?? id, techBase: "inner-sphere", location, slot: first + i, ...(rear ? { rear: true as const } : {}) });
