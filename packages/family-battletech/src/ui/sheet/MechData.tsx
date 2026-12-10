@@ -74,15 +74,15 @@ function Inventory({ x, top, bottom, lines, lam = false }: { x: number; top: num
   return (
     <g>
       {[...HEADINGS, ...(lam ? ([["aero", "Aero"]] as [string, string][]) : [])].map(([key, text]) => (
-        <text key={key} x={x + cols[key].at} y={top - 28} fontSize={20} fontWeight={700} textAnchor={cols[key].anchor} fill={INK}>
+        <text key={key} x={x + cols[key]!.at} y={top - 28} fontSize={20} fontWeight={700} textAnchor={cols[key]!.anchor} fill={INK}>
           {text}
         </text>
       ))}
       <line x1={x + 12} x2={x + 628} y1={top - 20} y2={top - 20} stroke={INK} strokeWidth={2} />
       {shown.map((line, index) => {
         const cell = (key: string, text: string) => {
-          const column = cols[key];
-          const fit = "width" in column ? squeeze(text, step.size, column.width) : {};
+          const column = cols[key]!;
+          const fit = column.width !== undefined ? squeeze(text, step.size, column.width) : {};
           return (
             <text key={key} x={x + column.at} y={baseline(index)} fontSize={step.size} textAnchor={column.anchor} fill={text === "—" ? FAINT : INK} {...fit}>
               {text}
