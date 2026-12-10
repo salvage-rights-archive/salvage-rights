@@ -4,6 +4,7 @@ import { MECH_TYPES } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 import { COMPENDIUM_1990 as COMPENDIUM_1990_DIFF } from "./compendium-1990";
 import { MANUAL_1987 as MANUAL_1987_DIFF } from "./manual-1987";
+import { BATTLEDROIDS as BATTLEDROIDS_DIFF } from "./battledroids";
 import { SECOND_EDITION as SECOND_EDITION_DIFF } from "./second-edition";
 import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
@@ -145,6 +146,10 @@ const COMPENDIUM_1990_EDITION: Edition = deriveEdition(THIRD_EDITION_EDITION, CO
 // The BattleTech Manual: The Rules of Warfare (FASA 1626, 1987): the Compendium's next older neighbour, one book for play and construction
 // (plan manual-1987).
 const MANUAL_1987_EDITION: Edition = deriveEdition(COMPENDIUM_1990_EDITION, MANUAL_1987_DIFF);
+// BattleTech, Second Edition (FASA 1604, 1985), with CityTech (FASA 1608, 1986) as its second book (plan second-edition).
+const SECOND_EDITION_EDITION: Edition = deriveEdition(MANUAL_1987_EDITION, SECOND_EDITION_DIFF);
+// Battledroids (FASA 1604, 1984): the Second Edition's next older neighbour, one book for play and construction (plan battledroids).
+const BATTLEDROIDS_EDITION: Edition = deriveEdition(SECOND_EDITION_EDITION, BATTLEDROIDS_DIFF);
 export const LEGACY_EDITIONS: Edition[] = [
   MASTER_RULES_REVISED_EDITION,
   MASTER_RULES_1998_EDITION,
@@ -160,7 +165,9 @@ export const LEGACY_EDITIONS: Edition[] = [
   MANUAL_1987_EDITION,
   // BattleTech, Second Edition (FASA 1604, 1985): the Manual's next older neighbour, with CityTech (FASA 1608, 1986) as its second book (plan
   // second-edition).
-  deriveEdition(MANUAL_1987_EDITION, SECOND_EDITION_DIFF),
+  SECOND_EDITION_EDITION,
+  // Battledroids (FASA 1604, 1984): the Second Edition's next older neighbour, one book for play and construction (plan battledroids).
+  BATTLEDROIDS_EDITION,
 ];
 /** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready, the newest rules first and then
  * down by the publication of their books (the `BOOKS` dates, so the picker's order follows the books and not the order of the list here).
@@ -338,6 +345,8 @@ export const BOOKS: Record<string, BookDates> = {
   "The BattleTech Manual: The Rules of Warfare": { printing: "FASA 1626", printed: "1987-01", approx: true },
   // The 1985 cover prints only "BattleTech" and no printing number; the app's title names the box so a citation cannot be read as the current rules.
   "BattleTech (Second Edition)": { printing: "FASA 1604", printed: "1985-01", approx: true },
+  // The 1984 box prints its product number and its copyright year, and no printing number.
+  Battledroids: { printing: "FASA 1604", printed: "1984-01", approx: true },
   // CityTech's cover prints its product number, "1608", and its copyright year 1986; no printing number is printed.
   CityTech: { printing: "FASA 1608", printed: "1986-01", approx: true },
   // The Compendium's third printing is dated September 1995 on its credits page; CityTech, Second Edition prints only its year, so its date
@@ -389,6 +398,7 @@ const PUBLISHERS: Record<string, string> = {
   "BattleTech (Third Edition)": "FASA",
   "The BattleTech Compendium": "FASA",
   "The BattleTech Manual: The Rules of Warfare": "FASA",
+  Battledroids: "FASA",
   "BattleTech (Second Edition)": "FASA",
   CityTech: "FASA",
   AeroTech: "FASA",
