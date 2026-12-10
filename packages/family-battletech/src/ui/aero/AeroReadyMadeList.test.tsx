@@ -38,7 +38,12 @@ describe("the AeroTech printed designs, as the list shows them", () => {
 
   it("offers each edition its own designs and the editions with none no list", () => {
     const at2 = render(<AeroReadyMadeList editionId="aerotech2" catalog={catalog} onAdd={() => undefined} />);
-    expect(within(at2.container).getAllByRole("listitem").map((row) => row.textContent)).toEqual([expect.stringContaining("EST-R3 Eisensturm, p. 49, OFFICIAL")]);
+    // The book's own worked fighter, then the Record Sheets' designs under headings that name the readout they came from.
+    const rows = within(at2.container).getAllByRole("listitem").map((row) => row.textContent);
+    expect(rows).toHaveLength(44);
+    expect(rows[0]).toContain("EST-R3 Eisensturm, p. 49, OFFICIAL");
+    expect(rows.find((row) => row?.startsWith("SYD Z1 Seydlitz"))).toContain("p. 18, OFFICIAL");
+    expect(within(at2.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "Record Sheets, from TRO 3025: Conventional fighters", "Record Sheets, from TRO 3025: Fighters", "Record Sheets, from TRO 3025: DropShips"]);
     cleanup();
     const revised = render(<AeroReadyMadeList editionId="aerotech2-revised" catalog={catalog} onAdd={() => undefined} />);
     expect(within(revised.container).getAllByRole("heading", { level: 4 }).map((h) => h.textContent)).toEqual(["Fighters", "WarShips"]);
