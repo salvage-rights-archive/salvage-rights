@@ -25,6 +25,8 @@ export function withDefaults(value: unknown, fallbackId = ""): BuildingRecord | 
         armor: isNumber(s.armor) ? s.armor : 0,
         hexes: Array.isArray(s.hexes) ? s.hexes.filter((h): h is string => typeof h === "string") : [],
         ...(Array.isArray(s.options) ? { options: s.options.filter((o): o is string => typeof o === "string") } : {}),
+        ...(Array.isArray(s.doors) ? { doors: s.doors.filter(isObject).map((d, i) => ({ id: str(d.id, `door-${String(i + 1)}`), hex: str(d.hex, ""), side: isNumber(d.side) ? d.side : 0, height: isNumber(d.height) ? d.height : 1 })) } : {}),
+        ...(Array.isArray(s.elevators) ? { elevators: s.elevators.filter(isObject).map((e, i) => ({ id: str(e.id, `elevator-${String(i + 1)}`), hex: str(e.hex, ""), capacity: isNumber(e.capacity) ? e.capacity : 0, from: isNumber(e.from) ? e.from : 0, to: isNumber(e.to) ? e.to : 0 })) } : {}),
       } as BuildingRecord["structure"])
     : undefined;
   return {
