@@ -6,6 +6,7 @@
 // sums. Part three (the end of this file) adds the heat steps: heat output, dissipation, heat-modified damage, the final whole-number
 // damage values, the Overheat Value and the Long-range check for the OVL ability, and `convertMech`, which runs all three parts.
 // Specials, role and Point Value are later pieces.
+import { LAM_ALPHA_FINDING } from "../data/lam-alpha";
 import { ARMOR, ENGINE_TYPES, HEAT_SINKS, STRUCTURE_TYPES } from "../data/chassis";
 import {
   AES_ARM_IDS,
@@ -121,7 +122,7 @@ export function convertMovement(record: MechRecord, catalog: Catalog): Step<Move
   const fail = (finding: Finding): Step<MovementResult> => ({ value: null, working, findings: [...findings, finding] });
 
   if (NO_ALPHA_MOVE.includes(record.configuration)) {
-    return fail({ code: "lam-movement", part: "Land-Air 'Mech", message: "The book gives no Move for a Land-Air 'Mech's AirMech and fighter modes in these pages.", cite: ASC_PAGES.move });
+    return fail({ code: "lam-movement", part: "Land-Air 'Mech", message: LAM_ALPHA_FINDING, cite: ASC_PAGES.move });
   }
   const walk = walkMP(record);
   if (walk === null) return fail({ code: "walk-mp", part: "engine", message: "The engine rating does not divide into whole Walking MP for this weight.", cite: ASC_PAGES.move });
@@ -676,7 +677,7 @@ export function convertMovementHeat(record: MechRecord, catalog: Catalog): Step<
   const fail = (finding: Finding): Step<number> => stuck(finding, working);
   const type = convertType(record).value;
   if (type === null) return fail({ code: "unit-type", part: mechTypeOf(record).id, message: "The book has no Alpha Strike type for this kind of 'Mech, so its movement heat is not known.", cite: HEAT_PAGES.output });
-  if (NO_ALPHA_MOVE.includes(record.configuration)) return fail({ code: "lam-movement", part: "Land-Air 'Mech", message: "The book gives no Move for a Land-Air 'Mech's AirMech and fighter modes, so its movement heat is not known.", cite: HEAT_PAGES.output });
+  if (NO_ALPHA_MOVE.includes(record.configuration)) return fail({ code: "lam-movement", part: "Land-Air 'Mech", message: `${LAM_ALPHA_FINDING} Its movement heat is therefore not known either.`, cite: HEAT_PAGES.output });
   const { items } = equipmentItems(record, catalog);
   const unconverted = items.filter((i) => MOVE_EQUIPMENT.unconverted.includes(stemOf(i.row.id)));
   if (unconverted.length > 0) {

@@ -1253,7 +1253,8 @@ a.bt-button {
 // A named page for the record sheet pages (Classic, AeroTech and Gothic), so the margin stays theirs and no other game's print rule
 // changes it.
 // The page of quirk effects that "Quirks in play" adds after a sheet: paper, as the sheet is.
-.bt-quirkpage {
+.bt-quirkpage,
+.bt-lampage {
   margin-top: 1rem;
   padding: 1.5rem;
   background: #fff;
@@ -1262,7 +1263,12 @@ a.bt-button {
 
   h2,
   h3,
-  p {
+  h4,
+  p,
+  th,
+  td,
+  dt,
+  dd {
     color: #000;
   }
 
@@ -1311,7 +1317,8 @@ a.bt-button {
     display: none;
   }
 
-  .bt-quirkpage {
+  .bt-quirkpage,
+  .bt-lampage {
     break-before: page;
     border: 0;
     margin: 0;

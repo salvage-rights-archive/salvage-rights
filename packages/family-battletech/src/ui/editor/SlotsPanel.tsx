@@ -5,6 +5,8 @@ import { Fragment, useEffect, useRef, useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
 import type { Catalog, EquipmentRow } from "../../rules/catalog";
 import { bodyOf, canSplitBetween, locationName, maySplitRow, mountCanFireRear, slotsTaken, splitOf } from "../../rules/mech";
+import { LAM } from "../../data/chassis";
+import { LAM_ORDNANCE } from "../../data/lam-tables";
 import { rulesetOf } from "../../data/rulesets";
 import type { Layout, LocationCode, MechRecord, Mount, SlotCell } from "../../rules/mech";
 import { Changed, NumberField, mountDomId } from "../EditorPage";
@@ -239,7 +241,8 @@ export default function SlotsPanel({
     const row = catalog.byId(mount.equipmentId ?? "");
     const size = row?.amount;
     const rule = hostRule(row);
-    if (!size && !rule) return null;
+    const bay = LAM.bombBays.ids.includes(mount.equipmentId ?? "");
+    if (!size && !rule && !bay) return null;
     const hosts = rule ? record.mounts.filter((m) => m.id !== mount.id && rule.host.test(m.equipmentId ?? "")) : [];
     return (
       <>
@@ -259,6 +262,31 @@ export default function SlotsPanel({
               }, `amount-${mount.id}`);
             }}
           />
+        )}
+        {bay && (
+          <span className="bt-field bt-slot__field">
+            <label htmlFor={`ordnance-${mount.id}`}>{`Ordnance in ${mount.name}`}</label>
+            <select
+              id={`ordnance-${mount.id}`}
+              value={mount.ordnance ?? ""}
+              onChange={(event) => {
+                const to = event.target.value;
+                onEdit((draft) => {
+                  const target = draft.mounts.find((m) => m.id === mount.id);
+                  if (!target) return;
+                  if (to === "") delete target.ordnance;
+                  else target.ordnance = to;
+                });
+              }}
+            >
+              <option value="">Empty</option>
+              {LAM_ORDNANCE.map((bomb) => (
+                <option key={bomb.id} value={bomb.id}>
+                  {bomb.name}
+                </option>
+              ))}
+            </select>
+          </span>
         )}
         {rule && (
           <span className="bt-field bt-slot__field">
