@@ -299,7 +299,7 @@ export interface PriceOverlayGroup {
 }
 /** What the AeroTech 2 Revised table has never taken from the Master Rules price list: the Long Tom and its ammunition, the Inferno SRM round, and the Narc and iNarc pods other than the
  * beacon's and the launcher's own rounds. The page prints a price for each (p. 151); the owner has yet to rule whether the aero cost takes them. The "times normal" rounds are no price a ton. */
-const AT2R_LEAVES_OUT = [
+export const AT2R_LEAVES_OUT = [
   "long-tom-artillery", "ammo-long-tom-artillery", "ammo-inferno", "ammo-narc-explosive",
   "ammo-improved-narc-ecm", "ammo-improved-narc-explosive", "ammo-improved-narc-haywire", "ammo-improved-narc-nemesis",
 ];
@@ -315,6 +315,41 @@ export const AERO_PRICE_OVERLAYS: PriceOverlayGroup[] = [
     weapons: Object.fromEntries(Object.entries(MR.prices).filter(([key, price]) => typeof price === "number" && !AT2R_LEAVES_OUT.includes(key))) as Record<string, number>,
     // The Arrow IV round's price is the current munition price, which the book's list prints equal, so the edition's table does not repeat it.
     ammoPerTon: perTons([...Object.entries(MR.ammo), ["ammo-arrow-iv", editionAmmoPrice(MR, "ammo-arrow-iv")]]),
+  },
+];
+
+/**
+ * What the capital ammunition costs in the AeroTech 2 books: C-bills a ton for the capital cannons and N-Gauss rifles, C-bills each for the capital missiles (the table's footnote: per
+ * missile, not per ton). Keyed by catalog ammunition id without its tech base ending. AeroTech 2 p. 54, AeroTech 2: Revised Edition p. 82 (the same figures). The AR10 launcher's own row
+ * prints no ammunition price; Revised's worked Mjolnir (p. 80) buys its Killer Whale, White Shark and Barracuda rounds at the plain missiles' prices, so only Revised has those rows.
+ */
+export interface CapitalAmmoPrices {
+  perTon: Record<string, number>;
+  perMissile: Record<string, number>;
+}
+const CAPITAL_AMMO_PER_TON = {
+  "ammo-nac-10": 30_000, "ammo-nac-20": 60_000, "ammo-nac-25": 75_000, "ammo-nac-30": 90_000, "ammo-nac-35": 105_000, "ammo-nac-40": 120_000,
+  "ammo-light-n-gauss": 45_000, "ammo-medium-n-gauss": 75_000, "ammo-heavy-n-gauss": 90_000,
+};
+const CAPITAL_AMMO_PER_MISSILE = {
+  "ammo-killer-whale": 20_000, "ammo-white-shark": 14_000, "ammo-barracuda": 8_000, "ammo-kraken-t": 55_000,
+  "ammo-killer-whale-t": 17_000, "ammo-white-shark-t": 12_000, "ammo-barracuda-t": 7_000, "ammo-screen-launcher": 10_000,
+};
+export const AERO_CAPITAL_AMMO_PRICES: FigureGroup<CapitalAmmoPrices> = [
+  {
+    editions: [AT2],
+    value: { perTon: CAPITAL_AMMO_PER_TON, perMissile: CAPITAL_AMMO_PER_MISSILE },
+    cite: { [AT2]: "AeroTech 2 p. 54" },
+    checked: "page",
+  },
+  {
+    editions: [AT2R],
+    value: {
+      perTon: CAPITAL_AMMO_PER_TON,
+      perMissile: { ...CAPITAL_AMMO_PER_MISSILE, "ammo-ar-10-killer-whale": 20_000, "ammo-ar-10-white-shark": 14_000, "ammo-ar-10-barracuda": 8_000 },
+    },
+    cite: { [AT2R]: "AeroTech 2: Revised Edition pp. 80, 82" },
+    checked: "page",
   },
 ];
 
