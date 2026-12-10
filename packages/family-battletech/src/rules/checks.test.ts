@@ -58,7 +58,7 @@ describe("the shared fixtures", () => {
     ["tripod", tripodRecord()],
   ])("the %s is legal: no error findings, and the checks run in order", (_name, record) => {
     expect(errors(runChecks(record, catalog))).toEqual([]);
-    expect(CHECKS.map((c) => c.id)).toEqual(["weight", "slots", "armor", "engine", "heat-sinks", "jump", "placement", "availability", "level", "configuration", "unit-type", "unmatched", "parts", "era", "shields", "lam", "superheavy", "primitive", "quadvee", "quad-rules", "unsupported", "omni", "frankenmech", "arms", "pairing", "artemis", "myomer", "stealth", "patchwork", "aes", "umu", "clan-case", "split", "quirks"]);
+    expect(CHECKS.map((c) => c.id)).toEqual(["weight", "slots", "armor", "engine", "heat-sinks", "jump", "placement", "availability", "level", "configuration", "unit-type", "unmatched", "parts", "era", "shields", "lam", "superheavy", "primitive", "quadvee", "quad-rules", "unsupported", "omni", "frankenmech", "arms", "pairing", "artemis", "myomer", "supercharger", "stealth", "patchwork", "aes", "umu", "clan-case", "split", "quirks"]);
   });
 
   it("starts a new tripod with a level error at Standard, citing the page that makes it Advanced, and none at Advanced", () => {
@@ -393,6 +393,17 @@ describe("myomer, stealth and Artemis rules", () => {
     expect(catalog.factsOf(added[0] as Mount, masc)).toMatchObject({ tons: 3, slots: 3 });
     expect(forCheck(masc, "placement")).toEqual([]);
     expect(editRecord(masc, (d) => void setMyomer(d, "standard", catalog)).mounts.some((m) => m.equipmentId === "masc-is")).toBe(false);
+  });
+
+  it("a second Supercharger is an error in the current editions (TO:AUE errata v7.0, p. 156), one is not", () => {
+    const one = editRecord(bipedRecord(), (d) => void d.mounts.push(mount("sc1", "supercharger-is", "CT", 8)));
+    expect(forCheck(one, "supercharger")).toEqual([]);
+    const two = editRecord(one, (d) => void d.mounts.push(mount("sc2", "supercharger-is", "LT", 8)));
+    const found = forCheck(two, "supercharger");
+    expect(found).toHaveLength(1);
+    expect(found[0]).toMatchObject({ level: "error", where: { mountId: "sc2" }, cite: { page: 156 } });
+    expect(forCheck(editRecord(two, (d) => void (d.editionId = "bcr-tm")), "supercharger")).toHaveLength(1);
+    expect(forCheck(editRecord(two, (d) => void (d.editionId = "master-rules-revised")), "supercharger")).toEqual([]);
   });
 
   it("MASC together with Triple-Strength Myomer is an error, from the mounts or the chassis", () => {
