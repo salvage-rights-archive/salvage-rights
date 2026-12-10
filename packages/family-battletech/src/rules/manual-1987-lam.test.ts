@@ -35,7 +35,8 @@ describe("a Land-Air 'Mech under The BattleTech Manual", () => {
   it("prints its own construction and cost pages, 10 percent and a half-ton rounding, with no tonnage cap", () => {
     // p. 78 gives the 10 percent beside the BattleMech steps; p. 84 prices the conversion. The book sets no cap on a LAM's tonnage, so the
     // 'Mech range of p. 78 (10 to 100 tons) is the only limit.
-    expect(rulesetOf(EDITION).rules?.lam).toEqual({ page: 78, costPage: 84, conversionPercent: 10, rounding: "half-ton", costFactor: 0.75, plain: true });
+    expect(rulesetOf(EDITION).rules?.lam).toMatchObject({ page: 78, costPage: 84, conversionPercent: 10, rounding: "half-ton", costFactor: 0.75, plain: true, movement: { page: 74 } });
+    expect(rulesetOf(EDITION).rules?.lam?.modes?.map((m) => m.page)).toEqual([74, 74, 75, 74]);
   });
 
   it("offers the body, and not the bimodal LAM the book does not print", () => {

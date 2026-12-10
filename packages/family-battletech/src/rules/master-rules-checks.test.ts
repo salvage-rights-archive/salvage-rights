@@ -454,7 +454,8 @@ describe("a body or part the Master Rules book does not list, at Level Two", () 
     for (const configuration of ["tripod", "lam"] as const) {
       const record = under(EDITION, { configuration, rulesLevel: "standard" });
       const said = findings(record).filter((f) => f.level === "error" && f.where?.field === "configuration");
-      expect(said.map((f) => f.check), configuration).toEqual(["configuration"]);
+      // A Land-Air Mech is the Compendium's, apocryphal here: Licensed non-canon, so a Level Two unit also needs a higher level (the app's own words).
+      expect(said.map((f) => f.check), configuration).toEqual(configuration === "lam" ? ["level", "configuration"] : ["configuration"]);
     }
   });
 });

@@ -134,7 +134,7 @@ export const FOURTH_EDITION: EditionDiff = {
     costBorrowed: { edition: "master-rules-1998", note: "BattleTech (Fourth Edition) prints no cost table; priced by the Master Rules (FASA 1707) tables." },
     // What the book has no rules for: the checks of the parts and rules it lacks would only find nothing. `level` is here because the book marks no item with one
     // (design 2.2); `omni`, `myomer`, `stealth`, `aes`, `umu`, `clan-case` and `pairing` test parts the book does not list (design 2.2's list).
-    checksOff: ["era", "level", "shields", "lam", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "omni", "artemis", "myomer", "stealth", "aes", "umu", "clan-case", "pairing"],
+    checksOff: ["era", "level", "shields", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "omni", "artemis", "myomer", "stealth", "aes", "umu", "clan-case", "pairing"],
     // The page of each finding, on the book's own pages (design 2.3): a check whose rule the book prints cites it; one it does not leaves the cite off.
     checkPages: CHECK_PAGES,
     // The box's twenty-four record sheets (S2-S14, S19-S29), figures only, each with its printed Technology Base year and price
