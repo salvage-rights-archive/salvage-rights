@@ -40,8 +40,9 @@ export interface LegacyConstruction {
   /** The most levels that may be basement. */
   basement: number;
   hexes: readonly [number, number];
-  /** The weight a building supports: its CF in tons (the Manual's reading, taken as printed) or its CF in tons for each hex (the Compendium's). */
-  capacity: "cf" | "cf-per-hex";
+  /** The weight a building supports is its CF in tons for each hex, as the Compendium states it (p. 126). The Manual prints "CF tons" (p. 83);
+   * the owner reads it per hex too (2026-12-10), since taken alone it would make every larger building impossible. Set where that is our reading. */
+  capacityOurReading?: string;
   /** The walls weigh CF over three, rounded up; for the Compendium it is CF times the hexes over three. */
   wallsPerHex: boolean;
   /** Armor on a turret: points a ton of normal armor, and the lot sizes it is bought in. */
@@ -52,8 +53,9 @@ export interface LegacyConstruction {
   techBases: readonly ("inner-sphere" | "clan")[];
   /** A turret weighs a tenth of the weapons in it, and a power amplifier a tenth of the energy weapons' tons, each rounded up to a whole ton (the Compendium) or kept as it comes (the Manual). */
   roundUp: boolean;
-  /** The Manual's armor cost line reads "(CF + Turret armor)"; the Compendium's takes the armor tons. */
-  armorCostByCf: boolean;
+  /** Armor is priced on its tonnage (walls plus turret armor). The Manual's line reads "(CF + Turret armor)"; the owner prices it on the
+   * tonnage as the Compendium does (2026-12-10). Set where that is our reading. */
+  armorCostOurReading?: string;
   /** Pages of each step, for a finding to cite. */
   pages: { classify: LegacyCite; levels: LegacyCite; hexes: LegacyCite; capacity: LegacyCite; structure: LegacyCite; armor: LegacyCite; weapons: LegacyCite; power: LegacyCite; sheet: LegacyCite; cost: LegacyCite; ammo: LegacyCite; heat: LegacyCite; turret: LegacyCite };
 }
@@ -120,12 +122,12 @@ export const LEGACY_BUILDING_BOOKS: Readonly<Record<LegacyBuildingEditionId, Leg
       levels: [1, 4],
       basement: 1,
       hexes: [1, 3],
-      capacity: "cf",
+      capacityOurReading: "The Manual prints the capacity as \"CF tons\"; it is read per hex, as the Compendium states it, or no building of more than one hex could be built.",
       wallsPerHex: false,
       turretArmorPerTon: 16,
       techBases: ["inner-sphere"],
       roundUp: false,
-      armorCostByCf: true,
+      armorCostOurReading: "The Manual's armor line reads \"Total Armor Tonnage (CF + Turret armor)\"; it is priced on the armor's tonnage (walls plus turret armor), as the Compendium prices it.",
       pages: {
         classify: cite(MANUAL, 83),
         levels: cite(MANUAL, 83),
@@ -159,14 +161,12 @@ export const LEGACY_BUILDING_BOOKS: Readonly<Record<LegacyBuildingEditionId, Leg
       levels: [1, 4],
       basement: 2,
       hexes: [1, 3],
-      capacity: "cf-per-hex",
       wallsPerHex: true,
       turretArmorPerTon: 16,
       // Multiply the normal points by 1.12 (Inner Sphere) or 1.2 (Clan), rounding to the nearest and .5 down (p. 119).
       ferro: { inner: 1.12, clan: 1.2 },
       techBases: ["inner-sphere", "clan"],
       roundUp: true,
-      armorCostByCf: false,
       pages: {
         classify: cite(COMPENDIUM, 125),
         levels: cite(COMPENDIUM, 125),

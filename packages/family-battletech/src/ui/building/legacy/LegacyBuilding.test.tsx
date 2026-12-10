@@ -60,7 +60,8 @@ describe("the editor", () => {
     at(BUILDING_EDITOR, <BuildingEditorPage />, `${BUILDING_EDITOR}?id=m1`);
     expect(await screen.findByRole("heading", { level: 1, name: /Test Nest A/ })).toBeTruthy();
     expect(screen.getByRole("heading", { name: "Rules check" })).toBeTruthy();
-    expect(document.body.textContent).toMatch(/of 40 tons/);
+    expect(document.body.textContent).toMatch(/of 80 tons/);
+    expect(document.body.textContent).toMatch(/read per hex/);
     expect(document.body.textContent).toMatch(/C-bills/);
     expect(document.body.textContent).toMatch(/No Battle Value/);
     const user = userEvent.setup();
