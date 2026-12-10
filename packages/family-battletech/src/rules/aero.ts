@@ -10,7 +10,7 @@ import type { RulesLevel } from "../data/chassis";
 import { CURRENT_EDITIONS } from "../data/editions";
 import { SMALL_AEROSPACE_COCKPIT, AERO_LOCATION_NAMES, DEFAULT_AERO_EDITION, FIGHTER_ARMOR_TYPES, FIGHTER_FIGURES, aeroFigures, aeroTypesFor, fighterArmorPointsPerTon, fighterArmorTypes, fighterPatchworkPointsPerTon, fighterPatchworkTypes, figureOf, kindFigureOf } from "../data/aero";
 import type { AeroShape, AeroType, FighterKind } from "../data/aero";
-import { CRAFT_FIGURES, craftArmorPointsPerTon, craftBayFigure } from "../data/aero";
+import { BAY_PERSONNEL, CRAFT_FIGURES, craftArmorPointsPerTon, craftBayFigure } from "../data/aero";
 import type { CraftKind, CraftRound, CraftUse } from "../data/aero";
 import { CAPITAL_ARMOR_TYPES, CAPITAL_FIGURES, CAPITAL_KINDS, CAPITAL_SYSTEMS, capitalArmorPointsPerTon, capitalFigureOf, capitalSystemFigure } from "../data/aero";
 import type { CapitalKind, CapitalRound } from "../data/aero";
@@ -996,7 +996,23 @@ function crewOf(record: AeroRecord, catalog: Catalog | undefined, rule: { base: 
   return { base, standardWeapons, capitalWeapons, gunners: count, minimum: base + count };
 }
 
-const QUARTERS_ROWS: Record<string, string> = { steerage: "quarters-steerage-is", "second-class": "quarters-second-class-is", "first-class": "quarters-first-class-is" };
+/** The people the bays need (the Bay Personnel Table of AeroTech 2: Revised Edition p. 68): each cubicle's unit personnel and technicians. Zero where the edition prints no table. */
+export function craftBayPersonnel(record: AeroRecord): { people: number; techs: number; total: number } {
+  const table = figureOf(BAY_PERSONNEL, record.editionId);
+  let people = 0;
+  let techs = 0;
+  for (const bay of record.bays ?? []) {
+    const row = table !== undefined && Object.hasOwn(table, bay.kind) ? table[bay.kind] : undefined;
+    if (row === undefined) continue;
+    people += bay.capacity * row.people;
+    techs += bay.capacity * row.techs;
+  }
+  return { people, techs, total: people + techs };
+}
+
+/** The quarters of the crew itself, kept apart from the passengers' (the cost counts the crew once, by its own figure): crew quarters weigh what second class do, officers' what first class do (AeroTech 2: Revised Edition p. 65). */
+export const CREW_QUARTERS: Record<string, string> = { "crew": "second-class", "officers": "first-class" };
+const QUARTERS_ROWS: Record<string, string> = { steerage: "quarters-steerage-is", "second-class": "quarters-second-class-is", "first-class": "quarters-first-class-is", crew: "quarters-second-class-is", officers: "quarters-first-class-is" };
 /** Quarters mass: each person in `quarters` (keys steerage, second-class, first-class) weighs what the catalog row for that class does (5, 7 and 10 tons, the same in all three editions). A key we do not know is returned in `unknown`. */
 export function craftQuarters(record: AeroRecord, catalog?: Catalog): { tons: number; unknown: string[] } {
   const unknown: string[] = [];

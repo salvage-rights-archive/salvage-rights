@@ -1,7 +1,7 @@
 // Writing an AeroRecord as MegaMek's aerospace unit file (.blk): the inverse of rules/aero-blk-read.ts. What of the unit the file cannot hold is said
 // in the warnings. A record that came from a file (`megamek` set) says again only what its file said; one made here is given MegaMek's usual tags.
 import { SMALL_AEROSPACE_COCKPIT } from "../data/aero";
-import { locationsOf, vessel } from "./aero";
+import { CREW_QUARTERS, locationsOf, vessel } from "./aero";
 import type { AeroBay, AeroMegaMek, AeroMount, AeroRecord } from "./aero";
 import {
   CARGO, CLAN_TECH_LEVELS, COUNT_TAGS, ENGINES, GRAV_DECKS, INFANTRY, OTHER_BAYS, QUARTERS, REPAIR, UNIT_BAYS, UNIT_TYPES, armorCodeOf, armorOrder,
@@ -306,7 +306,8 @@ function transporterLines(record: AeroRecord, catalog: Catalog, mm: AeroMegaMek,
 }
 
 function quarterLines(record: AeroRecord, catalog: Catalog, mm: AeroMegaMek, warnings: string[]): string[] {
-  const quarters = record.quarters ?? {};
+  const quarters: Record<string, number> = {};
+  for (const [key, people] of Object.entries(record.quarters ?? {})) quarters[CREW_QUARTERS[key] ?? key] = tidy((quarters[CREW_QUARTERS[key] ?? key] ?? 0) + people);
   const stored = mm.quarterLines ?? [];
   const keys = [...new Set(QUARTERS.map(([, key]) => key))];
   for (const key of Object.keys(quarters)) if (!keys.includes(key)) warnings.push(`MegaMek has no quarters for "${key}", so they are not in the file.`);

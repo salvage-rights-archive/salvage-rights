@@ -6,7 +6,10 @@
 //
 // Left out on purpose (the list says so on the owner's decisions): the BattleTech Manual (1987) prints three DropShip sheets that another branch builds as
 // fixed units; its fighter chapter and the Compendium's (1990) print rules, no design; BattleSpace's catalog is held on its own section (data/battlespace-catalog.ts: weapon classes
-// by arc), not here; and AeroTech 2: Record Sheets (FanPro 10973) prints about three hundred filled sheets, a book of its own.
+// by arc), not here. AeroTech 2: Record Sheets (FanPro 10973) prints about three hundred filled sheets: its designs are taken tranche by tranche, by the
+// book each was first printed in, in data/aero-record-sheets.ts (the plan is .superpowers/at2-record-sheets-plan.md in the main working copy).
+import { AT2RS_BOOK, TRO3025_SHEETS } from "./aero-record-sheets";
+import type { SheetFigures } from "./aero-record-sheets";
 import type { ReadyMadeDesign } from "./master-rules";
 
 export const AT1_BOOK = "AeroTech";
@@ -26,7 +29,7 @@ export interface AeroReadyMadeSpec {
   pages?: string;
   chassis: string;
   model: string;
-  unitType: "aerospace-fighter" | "dropship" | "warship";
+  unitType: "aerospace-fighter" | "conventional-fighter" | "dropship" | "warship";
   shape?: "aerodyne" | "spheroid";
   use?: "civilian" | "military";
   /** The year the book gives, where it gives one. */
@@ -46,6 +49,10 @@ export interface AeroReadyMadeSpec {
   crew?: number;
   bays?: readonly { kind: string; capacity: number; doors: number }[];
   quarters?: Readonly<Record<string, number>>;
+  /** The book a design of a record-sheet book was first printed in, where the list groups by it (AeroTech 2: Record Sheets: "TRO 3025"). */
+  source?: string;
+  /** What the sheet prints beside the design (Max Thrust, structural integrity, fuel points, weapon heat, heat sinks, Battle Value, cost), kept to hold the record to. */
+  figures?: SheetFigures;
   /** What the record has no field for, in our words. */
   notes?: Readonly<Record<string, string>>;
   /** What the page prints where the app's figure comes out another way, in our words. */
@@ -209,17 +216,20 @@ export const AERO_READY_MADE: readonly AeroReadyMadeSpec[] = [
       "The record carries no crew, quarters, fighter bays, life boats, escape pods or ammunition bins (the page prints counts and rounds, the catalog tons), so its weight tally leaves 46,390 tons over where the page prints 15,400.5 tons of cargo.",
     ],
   },
+  // ---- AeroTech 2: Record Sheets, by the book each design was first printed in --------------------------------------------------------
+  ...TRO3025_SHEETS,
 ];
 
-/** A design's record id: stable, so a copy taken from the list can say which design it started from. */
-export const aeroReadyMadeId = (spec: Pick<AeroReadyMadeSpec, "edition" | "chassis" | "model">): string =>
-  `${spec.edition}-printed-${`${spec.chassis} ${spec.model}`.trim().toLowerCase().replaceAll(/[^a-z0-9]+/g, "-")}`;
+/** A design's record id: stable, so a copy taken from the list can say which design it started from. The Record Sheets' designs say so ("sheet"), since a design may also be a book's own worked one. */
+export const aeroReadyMadeId = (spec: Pick<AeroReadyMadeSpec, "edition" | "chassis" | "model" | "book">): string =>
+  `${spec.edition}-${spec.book === AT2RS_BOOK ? "sheet" : "printed"}-${`${spec.chassis} ${spec.model}`.trim().toLowerCase().replaceAll(/[^a-z0-9]+/g, "-").replaceAll(/^-|-$/g, "")}`;
 
 /** The name the book gives a design: its model then its chassis, as the list shows it. */
 export const aeroReadyMadeName = (spec: Pick<AeroReadyMadeSpec, "chassis" | "model">): string => `${spec.model} ${spec.chassis}`.trim();
 
 /** The heading a design is listed under. */
-const SECTIONS: Record<AeroReadyMadeSpec["unitType"], string> = { "aerospace-fighter": "Fighters", dropship: "DropShips", warship: "WarShips" };
+const SECTIONS: Record<AeroReadyMadeSpec["unitType"], string> = { "aerospace-fighter": "Fighters", "conventional-fighter": "Conventional fighters", dropship: "DropShips", warship: "WarShips" };
+const sectionOf = (spec: AeroReadyMadeSpec): string => (spec.source === undefined ? SECTIONS[spec.unitType] : `Record Sheets, from ${spec.source}: ${SECTIONS[spec.unitType]}`);
 
 /** An edition's list as the rows a screen shows (the shared ready-made list's rows). */
 export function aeroReadyMadeDesigns(editionId: string): readonly ReadyMadeDesign[] {
@@ -228,7 +238,7 @@ export function aeroReadyMadeDesigns(editionId: string): readonly ReadyMadeDesig
     name: aeroReadyMadeName(spec),
     sheet: spec.page,
     book: spec.book,
-    section: SECTIONS[spec.unitType],
+    section: sectionOf(spec),
     ...(spec.slips === undefined ? {} : { slips: spec.slips }),
   }));
 }

@@ -45,6 +45,20 @@ test("two AeroTech editions list their printed designs; one fighter of each is t
   await revised.getByRole("link", { name: "Record sheet of Eisensturm EST-R3" }).click();
   await expectPage(page.getByRole("heading", { level: 1, name: "Eisensturm EST-R3 record sheet" })).toBeVisible();
 
+  // AeroTech 2 lists its own Eisensturm and, under a heading that names the readout, the Record Sheets' designs taken so far (the Boomerang, 38 fighters and 4 DropShips).
+  await page.goto(HOME);
+  await expect(page.getByLabel("Import a file")).toBeEnabled();
+  await form.getByLabel("Edition").selectOption("aerotech2");
+  await expect(ready.getByRole("listitem")).toHaveCount(44);
+  await expect(ready.getByRole("region", { name: "Record Sheets, from TRO 3025: Fighters" }).getByRole("listitem")).toHaveCount(38);
+  await expect(ready.getByRole("listitem").filter({ hasText: "SYD Z1 Seydlitz, p. 18, OFFICIAL" })).toBeVisible();
+  await expect(ready.getByRole("listitem").filter({ hasText: "TR-11 Transit" })).toContainText("Kept as printed");
+  await ready.getByRole("button", { name: "Add SYD Z1 Seydlitz" }).click();
+  await expect(page.getByRole("status")).toHaveText("Added Seydlitz SYD Z1 to your AeroTech units.");
+  const second = page.getByRole("group", { name: "AeroTech 2", exact: true });
+  await second.getByRole("link", { name: "Record sheet of Seydlitz SYD Z1" }).click();
+  await expectPage(page.getByRole("heading", { level: 1, name: "Seydlitz SYD Z1 record sheet" })).toBeVisible();
+
   // The current rules list none.
   await page.goto(HOME);
   await expect(page.getByLabel("Import a file")).toBeEnabled();
