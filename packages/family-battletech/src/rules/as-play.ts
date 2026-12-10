@@ -3,6 +3,7 @@
 // needs a die gives us the roll (`roll` below), so the app can roll for the player or take what the player typed.
 import { AS_AMMO_SAFE, AS_CRIT_TABLES, AS_CRIT_TABLE_OF, AS_HEAT, AS_MOTIVE_MODIFIER, AS_MOTIVE_ROWS, AS_UNIT_TYPES } from "../data/alpha-strike";
 import type { CritKind, PlayVariant } from "../data/alpha-strike";
+import { formatSpecial } from "./as-unit";
 import type { AsCard, AsDamage, AsMove } from "./as-unit";
 
 export type { CritKind, PlayVariant };
@@ -28,6 +29,9 @@ export interface PlayState {
   /** Critical hits that stack by count. Move impairments are in `moveHits`, in the order they came. */
   crits: { engine: number; fireControl: number; weapon: number };
   moveHits: MoveHit[];
+  /** Where a vehicle's first engine hit came among the others, so its halving is applied in the order received (ASCE errata v7.02, p. 51
+   * "Multiple Modifiers"): how many Weapon Hits and how many move hits had landed before it. Absent: it comes after all of them. */
+  engineAfter?: { weapon: number; move: number };
   /** A stunned crew: no move or attack next turn, and an immobile target meanwhile. */
   stunned: boolean;
   /** What the unit did in this turn's Movement Phase. `tmm` is the number a shooter reads off it. */
@@ -85,11 +89,14 @@ function oneLess(d: AsDamage): AsDamage {
 
 const halved = (d: AsDamage): AsDamage => (d === null ? null : { value: d.minimal ? 0 : Math.floor(d.value / 2) });
 
-/** The damage values now: Weapon Hits first, then a vehicle's engine hit halves them (ASCE p. 50). */
+/** The damage values now: the Weapon Hits and a vehicle's engine hit (which halves them), in the order they were received (ASCE p. 50; errata v7.02, p. 51). */
 export function currentDamage(state: PlayState, card: AsCard): AsCard["damage"] {
   let d = { ...card.damage };
-  for (let i = 0; i < state.crits.weapon; i += 1) d = { s: oneLess(d.s), m: oneLess(d.m), l: oneLess(d.l), ...(d.e !== undefined ? { e: oneLess(d.e) } : {}) };
-  if (isVehicle(card) && state.crits.engine >= 1) d = { s: halved(d.s), m: halved(d.m), l: halved(d.l), ...(d.e !== undefined ? { e: halved(d.e) } : {}) };
+  const engineAt = isVehicle(card) && state.crits.engine >= 1 ? Math.min(state.engineAfter?.weapon ?? state.crits.weapon, state.crits.weapon) : -1;
+  for (let i = 0; i <= state.crits.weapon; i += 1) {
+    if (i === engineAt) d = { s: halved(d.s), m: halved(d.m), l: halved(d.l), ...(d.e !== undefined ? { e: halved(d.e) } : {}) };
+    if (i < state.crits.weapon) d = { s: oneLess(d.s), m: oneLess(d.m), l: oneLess(d.l), ...(d.e !== undefined ? { e: oneLess(d.e) } : {}) };
+  }
   return d;
 }
 
@@ -100,6 +107,35 @@ export function currentIf(state: PlayState, card: AsCard): AsDamage {
   let d: AsDamage = raw.trim().endsWith("*") ? { value: 0, minimal: true } : { value: Number.parseInt(raw, 10) || 0 };
   for (let i = 0; i < state.crits.weapon; i += 1) d = oneLess(d);
   return d;
+}
+
+/** The specials whose figures are damage values and so lose 1 to a Weapon Hit (ASCE errata v7.02, p. 50: AC, FLK, HT, IF, LRM, SRM, TOR, TUR).
+ * ARTX is on the book's list but its number on a card is a count of weapons, not a damage value, so it is left alone. */
+const WEAPON_HIT_SPECIALS = ["AC", "FLK", "HT", "IF", "LRM", "SRM", "TOR", "TUR"];
+
+/** One damage figure of a special as typed ("2", "0*", "-"), after one Weapon Hit: 1 becomes 0*, 0* becomes 0, the rest lose 1. */
+function oneLessText(v: string): string {
+  const t = v.trim();
+  if (t === "0*") return "0";
+  const n = Number(t);
+  if (!Number.isInteger(n) || n <= 0 || t === "") return t;
+  return n === 1 ? "0*" : String(n - 1);
+}
+
+/** The card's specials with each Weapon Hit taken off the damage values of the specials that have them (ASCE errata v7.02, p. 50). A TUR's
+ * own inner specials lose the same. Everything else is returned as it is. */
+export function currentSpecials(state: PlayState, card: AsCard): AsCard["specials"] {
+  const hits = state.crits.weapon;
+  if (hits === 0) return card.specials;
+  const reduce = (s: AsCard["specials"][number]): AsCard["specials"][number] => {
+    if (!WEAPON_HIT_SPECIALS.includes(s.code)) return s;
+    let values = s.values;
+    for (let i = 0; i < hits; i += 1) values = values.map(oneLessText);
+    const inner = s.inner?.map(reduce);
+    const next = { ...s, values, ...(inner ? { inner } : {}) };
+    return { ...next, raw: formatSpecial(next) };
+  };
+  return card.specials.map(reduce);
 }
 
 /** The target number added to every weapon attack by Fire Control Hits: +2 each, not on physical attacks (ASCE p. 50). */
@@ -129,8 +165,11 @@ function afterHits(value: number, hits: MoveHit[], variant: PlayVariant, unit: "
 
 /** A value after critical hits only: the order received, then a vehicle's first engine hit halves it (ASCE pp. 50-51). */
 function afterCrits(value: number, state: PlayState, card: AsCard, variant: PlayVariant, unit: "move" | "tmm"): number {
-  const v = afterHits(value, state.moveHits, variant, unit);
-  return isVehicle(card) && state.crits.engine >= 1 ? Math.floor(v / 2) : v;
+  if (!(isVehicle(card) && state.crits.engine >= 1)) return afterHits(value, state.moveHits, variant, unit);
+  // The engine hit halves the value at the point it was received among the move hits (errata v7.02, p. 51).
+  const at = Math.min(state.engineAfter?.move ?? state.moveHits.length, state.moveHits.length);
+  const before = afterHits(value, state.moveHits.slice(0, at), variant, unit);
+  return afterHits(Math.floor(before / 2), state.moveHits.slice(at), variant, unit);
 }
 
 /** Each movement mode of the card as it is now. Heat is temporary, so it is taken off last, and not from a jump (ASCE pp. 51-52). */
@@ -242,6 +281,7 @@ function critEffect(w: Work, kind: CritKind): void {
       return;
     case "engine":
       s.crits.engine += 1;
+      if (s.crits.engine === 1) s.engineAfter = { weapon: s.crits.weapon, move: s.moveHits.length };
       if (s.crits.engine >= 2) s.destroyed = true;
       note(w, "engine", s.destroyed ? "A second engine hit: the unit is destroyed." : "An engine hit.", "p. 50");
       return;

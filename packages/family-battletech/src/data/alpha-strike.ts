@@ -198,6 +198,8 @@ export const AS_TARGET_MOVE = {
   jumped: { label: "Target jumped", value: 1, cite: asceCite(44) },
   jumpSpecial: { label: "Target jump jets", cite: asceCite(44) },
   immobile: { label: "Target immobile", value: -4, cite: `${asceCite("42-43")}; ${acesCite(6)}` },
+  /** "Dropped by Airborne Unit +3" of the Target Movement Modifiers (Tables 7th printing p. 200, the p. 44 table, ASCE errata v7.02). */
+  dropped: { label: "Target dropped by an airborne unit", value: 3, cite: asceCite(44) },
 } as const;
 
 /** Stealth on a target (p. 44 note 11), by range: Short, Medium, Long. Battle armor takes one more at Short. The extreme value is not printed. */
@@ -214,6 +216,10 @@ export const AS_ATTACK_FLAGS = {
   indirect: { label: "Indirect fire", value: 1, cite: `${asceCite("41, 44")}; ${acesCite(3)}` },
   "also-spotting": { label: "Spotter also attacks", value: 1, cite: `${asceCite(44)}; ${acesCite(3)}` },
   "tag-spotter": { label: "Spotter has TAG in range", value: -1, cite: asceCite(44) },
+  // Note 4 of the p. 44 table (Tables 7th printing p. 200): a remote sensor as the spotter adds 3 more to an indirect attack.
+  "spotter-remote-sensor": { label: "Spotter is a remote sensor", value: 3, cite: asceCite(44) },
+  // Note 12: artillery attacks other than Artillery Cannons count as Long range (+4) from 0" to 42" (the range part is raised to Long).
+  "artillery-attack": { label: "Artillery attack, not a cannon (at least Long range)", value: 0, cite: asceCite(44) },
   secondary: { label: "Second target", value: 1, cite: `${asceCite(174)}; ${asceCite(44)}` },
   rear: { label: "Using REAR", value: 1, cite: asceCite(44) },
   "im-no-afc": { label: "IndustrialMech without AFC", value: 1, cite: asceCite(44) },
@@ -234,7 +240,7 @@ export const AS_ATTACK_FLAGS = {
 export type AsAttackFlag = keyof typeof AS_ATTACK_FLAGS;
 
 /** Flags a physical attack never takes: the shield applies to weapon attacks only (p. 44 note 6), the rest are weapon or spotting terms. */
-export const AS_WEAPON_ONLY_FLAGS: readonly AsAttackFlag[] = ["shield", "area-effect", "indirect", "also-spotting", "tag-spotter", "secondary", "airborne-artillery", "rear"];
+export const AS_WEAPON_ONLY_FLAGS: readonly AsAttackFlag[] = ["shield", "area-effect", "indirect", "also-spotting", "tag-spotter", "secondary", "airborne-artillery", "rear", "spotter-remote-sensor", "artillery-attack"];
 
 /** Target types that add a modifier by being that type (p. 44). */
 export const AS_TARGET_TYPE_ROWS: Record<string, AttackRow> = {

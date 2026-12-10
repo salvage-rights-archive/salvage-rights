@@ -26,6 +26,7 @@ const TARGET_MOVES: [TargetMove, string][] = [
   ["standstill", "Stood still"],
   ["jump", "Jumped"],
   ["immobile", "Immobile"],
+  ["dropped", "Dropped by an airborne unit"],
 ];
 const FLAGS = Object.keys(AS_ATTACK_FLAGS) as AsAttackFlag[];
 /** Terms that belong to optional rules (Multiple Attack Rolls, ASCE p. 174): left out below the level that offers them. */
