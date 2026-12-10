@@ -236,6 +236,8 @@ export interface EditionRules {
   sheetOwn?: SheetOwn;
   /** The tiers the book grades its game in, where it has them (Battledroids: Basic, Advanced, Expert). A record keeps the tier it is built at. Absent: the book has none. */
   tiers?: PlayTiers;
+  /** The rules a four-legged walker has under a book that prints some without printing its construction (the kit box backs of Battledroids). Absent: none are printed. */
+  quad?: QuadRules;
   /** false: the book's sheet prints no technology base box (The BattleTech Compendium's sheet, p. 140). Absent: it prints one. */
   sheetTechBase?: false;
   /** true: the book's sheet prints a Pod Space line (The BattleTech Compendium's sheet, p. 140). Absent: it prints none. */
@@ -378,6 +380,19 @@ export interface FixedWeapon {
 
 /** A unit the edition's book prints ready to play, with no construction rules and no record sheet: its figures only (Battledroids' tanks, jeeps
  * and squad). The app builds no record from one; the list says what the book gives it. */
+/** The special rules printed for four-legged walkers, and the source they are printed in (a box back, page 1, where the edition's own book has none). */
+export interface QuadRules {
+  cite: { book: string; page: number };
+  /** Hits and critical hits on an arm count as leg hits and leg criticals. */
+  armsAsLegs: true;
+  /** The walker may not jump. */
+  noJump: true;
+  /** The walker may not punch. */
+  noPunch: true;
+  /** The modifier it takes on the Falling and Standing Table. */
+  fallingBonus: number;
+}
+
 /** A book's play tiers: each with the pages it prints on, what it adds (our words), and whether every section of it is optional. */
 export interface PlayTiers {
   rows: { id: string; label: string; pages: string; adds: string; optional?: boolean }[];

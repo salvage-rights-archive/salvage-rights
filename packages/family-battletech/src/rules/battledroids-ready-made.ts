@@ -19,15 +19,20 @@ export const READY_MADE_EDITION = "battledroids";
  * from its fourth slot (no listing takes an actuator off), a side torso's full twelve and the centre torso's last two beside the engine and the gyro. */
 function freeSlots(location: LocationCode): number[] {
   if (location === "HD") return [3];
-  if (location === "LL" || location === "RL") return [4, 5];
+  // A four-legged droid's legs are the same: the four fixed cells and the last two open.
+  if (location === "LL" || location === "RL" || location === "FLL" || location === "FRL" || location === "RLL" || location === "RRL") return [4, 5];
   if (location === "LA" || location === "RA") return Array.from({ length: 8 }, (_, i) => 4 + i);
   if (location === "CT") return [10, 11];
   return Array.from({ length: 12 }, (_, i) => i);
 }
 
+/** The locations of six cells: the head and every leg; the torsos and arms have twelve. */
+const SIX_CELLS: ReadonlySet<LocationCode> = new Set<LocationCode>(["HD", "LL", "RL", "FLL", "FRL", "RLL", "RRL"]);
+
 /** The free cells of a design, taken as its listing names its items: the first free run of a location, never a fixed actuator's cell. */
 class Slots {
   private readonly free = new Map<LocationCode, number[]>();
+  private readonly beyond = new Map<LocationCode, number>();
   private cells(location: LocationCode): number[] {
     const free = this.free.get(location);
     if (free !== undefined) return free;
@@ -39,6 +44,12 @@ class Slots {
   find(location: LocationCode, slots: number): number | undefined {
     const free = this.cells(location);
     return free.find((start) => Array.from({ length: slots }, (_, i) => start + i).every((slot) => free.includes(slot)));
+  }
+  /** Where an item goes that the location has no room for: past the last cell, as a design that overfills its location keeps it (the layout reports the overflow). */
+  overflow(location: LocationCode, slots: number): number {
+    const start = this.beyond.get(location) ?? (SIX_CELLS.has(location) ? 6 : 12);
+    this.beyond.set(location, start + slots);
+    return start;
   }
   /** The same, taking the cells: the first slot of the run. */
   take(location: LocationCode, slots: number): number | undefined {
@@ -64,6 +75,8 @@ export interface PlacementSpec {
   jump: number;
   heatSinks: number;
   mounts: readonly ReadyPlace[];
+  /** A four-legged droid: legs in the places of the arms and legs, and an item a location has no room for kept past its last cell, where the slip says so. */
+  quad?: boolean;
 }
 
 /** Every mount of a design: the listing's weapons and rounds, then its jump jets, then the heat sinks the engine does not hold. */
@@ -74,7 +87,8 @@ export function placementMounts(spec: PlacementSpec, catalog: Catalog): Mount[] 
   /** The next free run of a location as a mount, under the catalog's name. */
   const put = (equipmentId: string, location: LocationCode, rear = false): void => {
     const row = catalog.rowFor(equipmentId, READY_MADE_EDITION) ?? catalog.byId(equipmentId);
-    const slot = slots.take(location, slotsOf(equipmentId, catalog));
+    const need = slotsOf(equipmentId, catalog);
+    const slot = slots.take(location, need) ?? (spec.quad === true ? slots.overflow(location, need) : undefined);
     if (slot === undefined) throw new Error(`${spec.model}: ${location} has no room for ${equipmentId}`);
     mounts.push({ id: idOf(equipmentId), equipmentId, name: row?.name ?? equipmentId, techBase: "inner-sphere", location, slot, ...(rear ? { rear: true as const } : {}) });
   };
@@ -95,7 +109,7 @@ export function placementMounts(spec: PlacementSpec, catalog: Catalog): Mount[] 
   const engineHolds = rulesetOf(READY_MADE_EDITION).rules?.sinksInEngine ?? Math.floor((spec.tons * spec.walk) / 25);
   const held = Math.min(spec.heatSinks, engineHolds);
   let placed = 0;
-  for (const location of ["LL", "RL", "LT", "RT", "LA", "RA", "CT", "HD"] as LocationCode[]) {
+  for (const location of (spec.quad === true ? ["RLL", "RRL", "FLL", "FRL", "LT", "RT", "CT", "HD"] : ["LL", "RL", "LT", "RT", "LA", "RA", "CT", "HD"]) as LocationCode[]) {
     while (placed < spec.heatSinks - held && slots.find(location, slotsOf("heat-sink-is", catalog)) !== undefined) {
       put("heat-sink-is", location);
       placed += 1;

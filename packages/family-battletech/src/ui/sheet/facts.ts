@@ -110,6 +110,8 @@ export interface SheetFacts {
   alternativeRules?: { full: string; short: string }[];
   /** Under an edition whose book grades its game in tiers: the tier the design is built at, with its pages, and for a Basic droid the book table lists, its figures. Absent: no tiers. */
   tier?: string;
+  /** Under an edition that prints special rules for a four-legged walker, on a quad: the source's name and the rules in our words. Absent: none. */
+  specialRules?: { title: string; lines: string[] };
   heatSinks: HeatSinkFacts;
   layout: Layout;
   /** What each ammunition slot of the critical table prints, by mount id. */
@@ -239,6 +241,15 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     full: `${rule.label} (${rule.book}, p. ${String(rule.page)}; ${levelRow(rule.level, ruleset).label})`,
     short: `Alternative rule: ${rule.short} (${levelRow(rule.level, ruleset).label})`,
   }));
+  const quadRules = ruleset.rules?.quad;
+  const specialRules = quadRules === undefined || record.configuration !== "quad" ? undefined : {
+    title: `Four-legged walkers (${quadRules.cite.book}, p. ${String(quadRules.cite.page)})`,
+    lines: [
+      "Arm hits and arm critical hits count as leg hits and leg critical hits.",
+      "It may not jump or punch.",
+      `It takes a bonus of ${String(quadRules.fallingBonus)} on the Falling and Standing Table.`,
+    ],
+  };
   const tiers = ruleset.rules?.tiers;
   const tierRow = tiers?.rows.find((row) => row.id === tierOf(record, tiers));
   const basic = tierRow?.id === "basic" ? basicStatisticsOf(record.name.chassis) : undefined;
@@ -283,6 +294,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     ...(engineHeat === undefined ? {} : { engineHeatNote: engineHeat }),
     ...(alternative.length === 0 ? {} : { alternativeRules: alternative }),
     ...(tier === undefined ? {} : { tier }),
+    ...(specialRules === undefined ? {} : { specialRules }),
     heatSinks: {
       line: `${label} Heat Sinks: ${counts} (${dissipation})`,
       summary: `${label}, ${counts} (${dissipation})`,

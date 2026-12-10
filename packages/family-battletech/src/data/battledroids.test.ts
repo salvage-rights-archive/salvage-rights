@@ -43,10 +43,10 @@ describe("Battledroids, the edition", () => {
     expect(rulesetOf(EDITION).equipment?.get("heat-sink-is")?.page).toBe(24);
   });
 
-  it("prints the eight parts of its design chapter, and no other", () => {
+  it("prints the eight parts of its design chapter, and the four-legged body of the kit box back, and no other", () => {
     const parts = [...(rulesetOf(EDITION).parts ?? new Map()).keys()].sort();
     expect(parts).toEqual([
-      "armor:standard", "cockpit:standard", "configuration:biped", "engine:standard",
+      "armor:standard", "cockpit:standard", "configuration:biped", "configuration:quad", "engine:standard",
       "gyro:standard", "heatSink:single", "myomer:standard", "structure:standard",
     ]);
   });
@@ -70,9 +70,9 @@ describe("Battledroids, the edition", () => {
     expect(rules?.minimumAmmo.page).toBe(25);
     // The book builds no vehicle, so it has no page for one either.
     expect(rules?.typePages.vehicle).toBeUndefined();
-    // Its parts are the design chapter's own pages: the engine on p. 23, the rest on pp. 24-25.
+    // Its parts are the design chapter's own pages: the engine on p. 23, the rest on pp. 24-25; the quad is the kit box back's one side.
     expect(Object.fromEntries([...(rulesetOf(EDITION).parts ?? new Map())].map(([id, by]) => [id, by.page]))).toEqual({
-      "armor:standard": 24, "cockpit:standard": 24, "configuration:biped": 23, "engine:standard": 23,
+      "armor:standard": 24, "cockpit:standard": 24, "configuration:biped": 23, "configuration:quad": 1, "engine:standard": 23,
       "gyro:standard": 24, "heatSink:single": 24, "myomer:standard": 24, "structure:standard": 24,
     });
     expect(rules?.heat?.cite).toEqual({ book: BOOK, page: 12 });

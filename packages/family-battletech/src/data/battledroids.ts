@@ -3,7 +3,7 @@
 // chapter gives (pp. 24-25), and nothing else. No price, no Battle Value, no levels and no dates. Nothing here quotes the book; every page is a printed
 // page read against the page image (edition-battledroids-1984-audit.md sections 3, 5, 6 and 9).
 import { BATTLEDROIDS_TIERS } from "./battledroids-tiers";
-import { BATTLEDROIDS_FIXED_UNITS, BATTLEDROIDS_OTHER_DESIGNS_LIST, BATTLEDROIDS_READY_MADE_LIST } from "./battledroids-units";
+import { BATTLEDROIDS_FIXED_UNITS, BATTLEDROIDS_KIT_BACKS, BATTLEDROIDS_OTHER_DESIGNS_LIST, BATTLEDROIDS_READY_MADE_LIST } from "./battledroids-units";
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 
@@ -91,6 +91,8 @@ export const BATTLEDROIDS: EditionDiff = {
       fixedUnits: "own",
       // The tiers carry the book's own pages (pp. 1-6, 7-13, 14-25) and the statistics table's p. 6.
       tiers: "own",
+      // The quad rules are the kit box back's, on its one side.
+      quad: "own",
       "tonnage.page": 23,
       "minimumAmmo.page": 25,
       "structure.page": 24,
@@ -108,11 +110,12 @@ export const BATTLEDROIDS: EditionDiff = {
     plus: [...rowsAt(TABLE, [...ROWS, ...AMMO]), ...rowsAt(24, ["heat-sink-is", "jump-jet-is"])],
   },
   // The design chapter prints the standard fusion engine and gyro (pp. 23-24), the cockpit, standard structure and single heat sink (p. 24), standard
-  // armor (p. 24) and the biped body (p. 23). No XL or Light engine, no endo steel, no ferro-fibrous, no double sink, no MASC or TSM, no quad and no
+  // armor (p. 24) and the biped body (p. 23). No XL or Light engine, no endo steel, no ferro-fibrous, no double sink, no MASC or TSM, and no
   // Land-Air 'Mech.
   parts: {
     only: [],
-    plus: [...(PARTS_IN_EDITION["battledroids"] ?? [])],
+    // The four-legged body is the one part the book does not print: the Crabgunner kit box back prints a four-legged droid and its special rules (page 1).
+    plus: [...(PARTS_IN_EDITION["battledroids"] ?? []), ["configuration:quad", 1, BATTLEDROIDS_KIT_BACKS]],
   },
   // The book builds the Battledroid alone: its tanks, jeeps and infantry squad are fixed units with no construction rules (audit s. 2).
   unitTypes: { only: ["mech"] },
@@ -190,6 +193,8 @@ export const BATTLEDROIDS: EditionDiff = {
     fixedUnits: BATTLEDROIDS_FIXED_UNITS,
     // Its three tiers (Basic pp. 1-6, Advanced pp. 7-13, Expert pp. 14-25) and the Basic Game Statistics table of p. 6.
     tiers: BATTLEDROIDS_TIERS,
+    // The three special rules of the Crabgunner box back for four-legged walkers, and nothing else: it prints no construction rule for the body.
+    quad: { cite: { book: BATTLEDROIDS_KIT_BACKS, page: 1 }, armsAsLegs: true, noJump: true, noPunch: true, fallingBonus: -3 },
   },
   // The Second Edition's material this book does not have: CityTech's vehicle construction and its platoons. Its price, its Land-Air 'Mech and its
   // free actuators are already gone from the Second Edition (the 1984 sheet prints the hand and lower arm and no rule takes them off, audit s. 3).
