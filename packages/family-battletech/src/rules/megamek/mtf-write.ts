@@ -7,7 +7,9 @@ import { quirkWarnings, unitQuirkWords, weaponQuirkWords, written } from "./quir
 import type { Catalog } from "../catalog";
 import { ARMOR as ARMOR_TYPES, STRUCTURE_TYPES } from "../../data/chassis";
 import { clanStructure } from "../case";
-import { LOCATION_NAMES, arcLocation, armorTypeAt, donorTons, industrialRulesOf, layout, patchworkActive, splitOf, walkMP } from "../mech";
+import { LOCATION_NAMES, arcLocation, armorTypeAt, donorTons, industrialRulesOf, layout, maxArmor, patchworkActive, rearArmorOwnMaximum, splitOf, walkMP } from "../mech";
+import { REAR_ARMOR_OWN_MAXIMUM, alternativeRulesUsed } from "../../data/alternative-rules";
+import { rulesetOf } from "../../data/rulesets";
 import type { LocationCode, MechRecord, Mount } from "../mech";
 import { altNameFacing } from "../alt-names";
 import { MEGAMEK_LEVELS, NO_YEAR, commonWarnings } from "./export-notes";
@@ -252,5 +254,17 @@ export function toMtf(record: MechRecord, catalog: Catalog): { fileName: string;
   }
   const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "unit"}.mtf`;
   const text = `${lines.join("\n").replace(/\n{3,}/g, "\n\n")}\n`;
-  return { fileName, text, warnings: [...commonWarnings(record.year, record.mounts, catalog, text), ...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks), ...new Set(unplaced)] };
+  return { fileName, text, warnings: [...commonWarnings(record.year, record.mounts, catalog, text), ...quirkWarnings(record.quirks ?? [], record.mounts.flatMap((m) => m.quirks ?? []), record.customQuirks), ...new Set(unplaced), ...rearArmorWarnings(record)] };
+}
+
+/** What the file cannot carry of the rear torso armor rule (data/alternative-rules.ts): a .mtf has no key for an alternative rule, and MegaMek holds a torso's front and rear to one maximum between
+ * them. A design that uses the alternative rule is told the file drops it; a design whose torso passes the shared maximum, by that rule or by its edition's book, is told which. */
+function rearArmorWarnings(record: MechRecord): string[] {
+  const ruleset = rulesetOf(record.editionId);
+  const used = alternativeRulesUsed(ruleset, record).filter((rule) => rule.id === REAR_ARMOR_OWN_MAXIMUM);
+  const max = maxArmor(record);
+  const over = rearArmorOwnMaximum(record) ? (["CT", "LT", "RT"] as const).filter((loc) => (record.armor[loc]?.front ?? 0) + (record.armor[loc]?.rear ?? 0) > (max[loc] ?? Infinity)) : [];
+  const out = used.map((rule) => `Alternative rule not written: ${rule.label} (${rule.book}, p. ${String(rule.page)}). The file has no place for it.`);
+  if (over.length > 0) out.push(`MegaMek gives a torso's front and rear armor one maximum between them and will report this unit's armor as over it: ${over.map((loc) => LOCATION_NAMES[loc]).join(", ")}.`);
+  return out;
 }
