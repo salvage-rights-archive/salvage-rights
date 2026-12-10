@@ -14,6 +14,8 @@ export default function SheetText({ facts, record, marks = [], heading = "The re
     ["Walking", bracketed(facts.walk, facts.walkBest)],
     ["Running", bracketed(facts.run, facts.runBest)],
     ["Jumping", facts.jump],
+    ...(facts.lamMovement?.airMech === undefined ? [] : [["AirMech movement", facts.lamMovement.airMech] as [string, string]]),
+    ...(facts.lamMovement === undefined ? [] : [["Fighter movement", facts.lamMovement.fighter] as [string, string]]),
     ...(facts.movementNote === undefined ? [] : [["Movement taken off", facts.movementNote] as [string, string]]),
     ["Tonnage", facts.tons],
     ...(facts.techBase === undefined ? [] : [["Tech base", facts.techBase] as [string, string]]),
