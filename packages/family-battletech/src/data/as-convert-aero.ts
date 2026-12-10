@@ -319,17 +319,28 @@ export const AERO_PV_LARGE = { capShare: { aerodyne: 0.25, spheroid: 0.2 }, divi
 
 /**
  * The artillery weapons (not the cannons) an aerospace unit can carry, by the code the ART ability takes (data/as-convert-specials.ts ARTILLERY_CODES): the heat
- * (the p. 111 table) and the damage the errata v1.6 table gives (p. 111, "Update the Damage for all artillery weapons"). The errata prints one figure for the Arrow IV,
- * Thumper and Sniper and two (impact point, mid-radius) for the Long Tom; no page says which of two an aerospace unit uses, so a weapon with two has `damage: null`
- * and no Point Value factor is worked out for it.
+ * (the p. 111 table) and the damage the errata v1.6 table gives (p. 111, "Update the Damage for all artillery weapons"). Where the errata prints two figures (the
+ * Long Tom 3/1, the larger cruise missiles), `damage` is the first (inner) and `outer` the second; `radius` is the Area of Effect in inches from the Revised Artillery
+ * Range and Damage Table (p. 28), which the Point Value's slash rule reads (AERO_ARTILLERY_SLASH).
  */
-export const AERO_ARTILLERY: Record<string, { heat: number; damage: number | null; cite: AscCite; checked: "page" }> = {
-  AIS: { heat: 10, damage: 2, cite: asc(111, "v1.6"), checked: "page" },
-  AC: { heat: 10, damage: 2, cite: asc(111, "v1.6"), checked: "page" },
-  T: { heat: 6, damage: 1, cite: asc(111, "v1.6"), checked: "page" },
-  S: { heat: 10, damage: 2, cite: asc(111, "v1.6"), checked: "page" },
-  LT: { heat: 20, damage: null, cite: asc(111, "v1.6"), checked: "page" },
+export const AERO_ARTILLERY: Record<string, { heat: number; damage: number; outer?: number; radius: number; cite: AscCite; checked: "page" }> = {
+  AIS: { heat: 10, damage: 2, radius: 2, cite: asc(111, "v1.6"), checked: "page" },
+  AC: { heat: 10, damage: 2, radius: 2, cite: asc(111, "v1.6"), checked: "page" },
+  T: { heat: 6, damage: 1, radius: 2, cite: asc(111, "v1.6"), checked: "page" },
+  S: { heat: 10, damage: 2, radius: 2, cite: asc(111, "v1.6"), checked: "page" },
+  LT: { heat: 20, damage: 3, outer: 1, radius: 6, cite: asc(111, "v1.6"), checked: "page" },
+  CM5: { heat: 50, damage: 5, radius: 2, cite: asc(111, "v1.6"), checked: "page" },
+  CM7: { heat: 70, damage: 7, outer: 2, radius: 6, cite: asc(111, "v1.6"), checked: "page" },
+  CM9: { heat: 90, damage: 9, outer: 4, radius: 6, cite: asc(111, "v1.6"), checked: "page" },
+  CM12: { heat: 120, damage: 12, outer: 5, radius: 6, cite: asc(111, "v1.6"), checked: "page" },
 };
+/**
+ * Artillery with a slashed damage value (p. 143's "Damage x 4**"): the ** footnote, printed under the ground table on p. 139, adds 2 points for each point of the
+ * second (outer) damage and 2 points for every full 2 inches of blast radius past 2 inches, on top of the first damage times 4. Errata v1.6 replaces that footnote
+ * for the ground table only (times 6, plus 3 and 3, with the ground factor raised to times 6); the aerospace table keeps times 4, so we keep the footnote's own
+ * times-4 figures for it. Our reading: see the `pv-artillery-slash` finding.
+ */
+export const AERO_ARTILLERY_SLASH = { perOuter: 2, perTwoInchesOver: 2, freeRadius: 2, cite: asc(139) };
 export const AERO_ARTILLERY_CITES = {
   /** Artillery weapons are a special ability and add no damage, except an artillery cannon on an aerospace unit (p. 101). */
   rule: asc(101),

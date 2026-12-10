@@ -60,6 +60,13 @@ export interface AeroEdition {
 /** The edition a record without one is read under: the current rules, the AeroTech default. */
 export const DEFAULT_AERO_EDITION = "tw-tm-so";
 
+/**
+ * The current-rules edition ids (data/editions.ts CURRENT_EDITIONS) build aerospace units with the TechManual and Strategic Operations,
+ * as `tw-tm-so` does, so their construction figures are the `tw-tm-so` rows. Any other id reads its own rows.
+ */
+export const AERO_FIGURES_EDITION_OF: Readonly<Record<string, string>> = { "total-warfare": DEFAULT_AERO_EDITION, "bcr-tm": DEFAULT_AERO_EDITION };
+export const aeroFiguresEdition = (editionId: string): string => (Object.hasOwn(AERO_FIGURES_EDITION_OF, editionId) ? AERO_FIGURES_EDITION_OF[editionId]! : editionId);
+
 export const AERO_LOCATION_NAMES: Record<string, string> = {
   CP: "Cockpit",
   NO: "Nose",
