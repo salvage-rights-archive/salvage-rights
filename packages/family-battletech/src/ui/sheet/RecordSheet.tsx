@@ -6,6 +6,7 @@ import type { Catalog } from "../../rules/catalog";
 import { SHEET_HEAT } from "../../data/sheet";
 import { rulesetOf } from "../../data/rulesets";
 import { officialLabel, officialState, standardCompliance, verifiedLine } from "../../rules/official";
+import { printCorrectionsOf } from "../../rules/fourth-edition-ready-made";
 import { mechTypeOf } from "../../rules/mech";
 import type { MechRecord } from "../../rules/mech";
 import { ArmorDiagram, StructureDiagram } from "./Diagrams";
@@ -64,6 +65,7 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
   const marks: [string, string][] = [
     ...(pilot ? [["Pilot", `${pilot.name.trim() || "unnamed"}, Gunnery ${String(pilot.gunnery)}, Piloting ${String(pilot.piloting)}${pilot.frayed ? ", Frayed" : ""}${pilot.handler ? `, Handler aboard${pilot.carries ? ` for ${pilot.carries}` : ""}` : ""}`] as [string, string]] : []),
     ...(gothic ? [] : [["Official", official.detail ? `${official.badge}, ${official.detail}` : official.badge] as [string, string]]),
+    ...printCorrectionsOf(record).map((line) => ["Print", line] as [string, string]),
     ...(verified === undefined ? [] : [["Verified", verified] as [string, string]]),
   ];
   return (
