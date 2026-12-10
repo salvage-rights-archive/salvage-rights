@@ -12,8 +12,11 @@ import type { ReadyMadeUnit } from "../../rules/ready-made";
 
 export type { ReadyMadeUnit };
 
-/** The sources the list groups by: the sheet's printed year where the book prints one, else the book itself. */
+/** The sources the list groups by: the heading a design names (`section`), else the sheet's printed year where the book prints one, else the book itself. */
 const groupsOf = (designs: readonly ReadyMadeDesign[]): { key: string; label: string; designs: readonly ReadyMadeDesign[] }[] => {
+  if (designs.some((design) => design.section !== undefined)) {
+    return [...new Set(designs.map((design) => design.section ?? ""))].map((section) => ({ key: `section-${section.replaceAll(/[^A-Za-z0-9]+/g, "-")}`, label: section, designs: designs.filter((design) => (design.section ?? "") === section) }));
+  }
   if (designs.some((design) => design.year !== undefined)) {
     return [...new Set(designs.map((design) => design.year))]
       .filter((year): year is number => year !== undefined)
@@ -29,19 +32,37 @@ const BOXES: Readonly<Record<string, { word: string; sheet: (sheet: number) => s
   "third-edition": { word: "fourteen", sheet: (sheet) => `sheet ${String(sheet)}` },
 };
 
+/** What a list shows and how it builds a row's unit: an edition's printed designs, the ones it prints outside that list, and its own builder. */
+export interface ReadyMadeSource<T> {
+  edition: string;
+  designs: readonly ReadyMadeDesign[];
+  otherDesigns?: readonly ReadyMadeDesign[];
+  build: (designId: string, catalog: Catalog) => T;
+}
+
+/** The source of a Classic edition's list: its ruleset's designs and its own builder (rules/ready-made.ts), or undefined where it has none (an edition with a list and no builder shows no list, rather than another edition's). */
+const sourceOf = (ruleset: Ruleset): ReadyMadeSource<ReadyMadeUnit> | undefined => {
+  const build = readyMadeBuilder(ruleset.edition ?? "");
+  return build === undefined ? undefined : { edition: ruleset.edition ?? "", designs: ruleset.rules?.readyMade ?? [], otherDesigns: ruleset.rules?.otherDesigns ?? [], build };
+};
+
+/** A Classic edition's list (the Fourth and Third Edition boxes, the Rules of Warfare, the Second Edition, Battledroids). */
 export default function ReadyMadeList({ ruleset, catalog, onAdd }: { ruleset: Ruleset; catalog: Catalog; onAdd: (made: ReadyMadeUnit) => void }) {
-  const designs = ruleset.rules?.readyMade ?? [];
-  const allOthers = ruleset.rules?.otherDesigns ?? [];
+  const source = sourceOf(ruleset);
+  return source === undefined ? null : <ReadyMadeRows source={source} catalog={catalog} onAdd={onAdd} />;
+}
+
+/** The list itself, for any family: each row is OFFICIAL as printed with its page, with the slips it keeps said in words, and takes one design into the player's units. */
+export function ReadyMadeRows<T extends { id: string }>({ source, catalog, onAdd }: { source: ReadyMadeSource<T>; catalog: Catalog; onAdd: (made: T) => void }) {
+  const { designs, build, edition } = source;
+  const allOthers = source.otherDesigns ?? [];
   // A reconstruction is our own build from a kit's labels: it is listed apart, never as printed.
   const others = allOthers.filter((design) => design.reconstruction === undefined);
   const reconstructions = allOthers.filter((design) => design.reconstruction !== undefined);
   const groups = groupsOf(designs);
-  const edition = ruleset.edition ?? "";
   const box = BOXES[edition];
   const byBook = box === undefined;
-  // The edition's own builder (rules/ready-made.ts): an edition with a list and no builder shows no list, rather than another edition's.
-  const build = readyMadeBuilder(edition);
-  if (build === undefined || (designs.length === 0 && allOthers.length === 0)) return null;
+  if (designs.length === 0 && allOthers.length === 0) return null;
   // Each record is built from the design its row shows, found by id, so a row can never take another sheet's figures.
   const take = (id: string) => {
     onAdd({ ...build(id, catalog), id: crypto.randomUUID() });
@@ -67,6 +88,7 @@ export default function ReadyMadeList({ ruleset, catalog, onAdd }: { ruleset: Ru
                 <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
                   Add {design.name}
                 </button>
+                {design.slips !== undefined && design.slips.length > 0 && <p className="bt-hint">{`Kept as printed: ${design.slips.join(" ")}`}</p>}
               </li>
             ))}
           </ul>
