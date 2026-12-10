@@ -191,6 +191,6 @@ describe("Importing a MegaMekLab .blk file on the Classic home", () => {
     renderClassic();
     const field = await screen.findByLabelText("Import a MegaMekLab or Mordel file");
     const help = document.getElementById(field.getAttribute("aria-describedby") ?? "")?.textContent ?? "";
-    for (const words of ["combat vehicle", "Support Vehicle", "aerospace", "ProtoMech", "battle armor", "infantry", "Handheld weapons and the other kinds of building are not built"]) expect(help).toContain(words);
+    for (const words of ["combat vehicle", "Support Vehicle", "aerospace", "ProtoMech", "battle armor", "infantry", "Handheld weapons are not built"]) expect(help).toContain(words);
   });
 });

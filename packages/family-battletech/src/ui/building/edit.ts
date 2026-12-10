@@ -61,6 +61,9 @@ export const typeChoices = (classification: BuildingClassId): { id: BuildingType
     return row ? [{ id, label: id[0]?.toUpperCase() + id.slice(1), cf: row.cf }] : [];
   });
 
+/** The CF band of a classification and type (1 to 1 where there is none). */
+export const cfBandOf = (classification: BuildingClassId, type: BuildingTypeId | null): readonly [number, number] => rowOfType(classification, type)?.cf ?? [1, 1];
+
 /** The CF band of the building's classification and type. */
 export const cfBand = (record: BuildingRecord): readonly [number, number] => {
   const s = record.structure;

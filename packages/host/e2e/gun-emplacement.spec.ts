@@ -13,11 +13,11 @@ test("build a gun emplacement, save it, open its record sheet, print it and expo
   });
   await page.goto(HOME);
   await expectPage(page.getByRole("heading", { name: "Gun emplacements and buildings" })).toBeVisible();
-  const form = page.getByRole("form", { name: "New gun emplacement" });
-  await form.getByLabel("Gun emplacement name").fill("Scan Battery");
-  await form.getByLabel("Gun emplacement model").fill("A");
-  await form.getByLabel("Gun emplacement type").selectOption("heavy");
-  await form.getByRole("button", { name: "Create gun emplacement" }).click();
+  const form = page.getByRole("form", { name: "New building" });
+  await form.getByLabel("Building name").fill("Scan Battery");
+  await form.getByLabel("Building model").fill("A");
+  await form.getByLabel("Building type").selectOption("heavy");
+  await form.getByRole("button", { name: "Create building" }).click();
   await expectPage(page.getByRole("heading", { level: 1, name: /Scan Battery/ })).toBeVisible();
 
   // Structure: a CF, four tons of Inner Sphere armor under it, and a laser from the picker.

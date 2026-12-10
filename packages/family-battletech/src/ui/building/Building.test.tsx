@@ -6,7 +6,7 @@ import { IDBFactory } from "fake-indexeddb";
 import { RouterProvider, createMemoryRouter } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { fromBuildingBlk } from "../../rules/building/blk";
-import { kenyon, pillbox } from "../../rules/building/fixtures";
+import { building, kenyon, pillbox } from "../../rules/building/fixtures";
 import { loadCatalog } from "../../rules/catalog";
 import BuildingEditorPage from "./BuildingEditorPage";
 import BuildingSheetPage from "./BuildingSheetPage";
@@ -85,5 +85,39 @@ describe("the record sheet", () => {
     at(BUILDING_SHEET, <BuildingSheetPage />, `${BUILDING_SHEET}?id=kenyon`);
     expect(await screen.findByRole("heading", { level: 1, name: /record sheet/ })).toBeTruthy();
     expect(screen.getByRole("img", { name: /record sheet/ })).toBeTruthy();
+  });
+});
+
+describe("buildings of other classifications", () => {
+  it("refuses a MegaMek download of a fence, with the reason, and writes no file", async () => {
+    const fence = building({ classification: "fence", type: null, cf: 10, hexes: ["0.0,0.0,0.0", "1.0,0.0,-1.0"] });
+    fence.id = "fence";
+    await (await openBuildingStorage()).save(fence);
+    const made = vi.spyOn(URL, "createObjectURL");
+    at(BUILDING_EDITOR, <BuildingEditorPage />, `${BUILDING_EDITOR}?id=fence`);
+    await userEvent.setup().click(await screen.findByRole("button", { name: "Download for MegaMekLab (.blk)" }));
+    expect((await screen.findByRole("alert")).textContent).toMatch(/MegaMek/);
+    expect(made).not.toHaveBeenCalled();
+  });
+
+  it("draws one page for a multi-hex fortress and its hex map", async () => {
+    const fort = building({ classification: "fortress", type: "heavy", cf: 100, levels: 2, hexes: ["0.0,0.0,0.0", "1.0,0.0,-1.0", "0.0,1.0,-1.0"] });
+    fort.id = "fort";
+    await (await openBuildingStorage()).save(fort);
+    at(BUILDING_SHEET, <BuildingSheetPage />, `${BUILDING_SHEET}?id=fort`);
+    expect(await screen.findByRole("img", { name: /record sheet/ })).toBeTruthy();
+    expect(document.querySelectorAll("svg.bt-sheet polygon")).toHaveLength(3);
+  });
+
+  it("starts a new building of another classification from the shelf", async () => {
+    at("/home", <BuildingShelf />, "/home");
+    const user = userEvent.setup();
+    await user.type(await screen.findByLabelText("Building name"), "East Wall");
+    await user.selectOptions(screen.getByLabelText("Building classification"), "wall");
+    await user.click(screen.getByRole("button", { name: "Create building" }));
+    await waitFor(async () => {
+      const list = await (await openBuildingStorage()).list();
+      expect(list.map((e) => e.record?.structure?.classification)).toEqual(["wall"]);
+    });
   });
 });
