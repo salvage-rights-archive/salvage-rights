@@ -127,7 +127,7 @@ describe("the ten ready-made Battledroids (pp. 16-17)", () => {
     expect(BATTLEDROIDS_SHEETS).toBe("Battledroids");
     // No other edition offers them, and the book's list is not the Second Edition's or a later book's.
     expect(rulesetOf(EDITION).rules?.readyMade).toHaveLength(10);
-    for (const other of ["second-edition", "master-rules-1998", "battledroids"]) if (other !== EDITION) expect(rulesetOf(other).rules?.readyMade, other).toBeUndefined();
+    for (const other of ["manual-1987", "master-rules-1998", "battledroids"]) if (other !== EDITION) expect(rulesetOf(other).rules?.readyMade, other).toBeUndefined();
   });
 
   it("builds each as the listing prints it: tonnage, engine, movement, jump jets and heat sinks", () => {
