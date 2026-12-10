@@ -35,6 +35,8 @@ export default function SheetText({ facts, record, marks = [], heading = "The re
     ...(facts.battleValueBeside === undefined ? [] : [["Battle Value, older edition", facts.battleValueBeside] as [string, string]]),
     ...(facts.battleValueNote === undefined ? [] : [["Battle Value note", facts.battleValueNote.full] as [string, string]]),
     ...(facts.quirks === undefined ? [] : [["Quirks", facts.quirks.line] as [string, string]]),
+    ...(facts.specialRules === undefined ? [] : [[facts.specialRules.title, facts.specialRules.lines.join(" ")] as [string, string]]),
+    ...(facts.tier === undefined ? [] : [["Play tier", facts.tier] as [string, string]]),
     ...(facts.alternativeRules === undefined ? [] : [["Alternative rules", facts.alternativeRules.map((rule) => rule.full).join("; ")] as [string, string]]),
     ...marks,
   ];

@@ -187,8 +187,10 @@ describe("the Rules of Warfare edition", () => {
         expect([editionId, tons, apocryphalAt(`weight:${String(tons)}`, editionId, "licensed-noncanon")?.listed.level]).toEqual([editionId, tons, "licensed-noncanon"]);
       }
     }
+    // The 5-ton 'Mech is Battledroids' alone (p. 23), so every later book reaches it through that book's list, at Licensed non-canon.
     for (const editionId of ["master-rules-1998", "master-rules-revised", "total-warfare", "bcr-tm"]) {
-      expect([editionId, apocryphalAt("weight:5", editionId, "licensed-noncanon")]).toEqual([editionId, undefined]);
+      expect([editionId, apocryphalAt("weight:5", editionId, "licensed-noncanon")?.from]).toEqual([editionId, "battledroids"]);
+      expect([editionId, apocryphalAt("weight:5", editionId, "licensed-noncanon")?.listed]).toEqual([editionId, { level: "licensed-noncanon", book: "Battledroids", page: 23 }]);
     }
     // Nothing of this book becomes apocryphal anywhere it is only missing: it prints a part of what the 1998 book prints, and no item of its own.
     // The one thing it has that the 1998 book drops is its own fighter system, a unit type (p. 70, task 9).

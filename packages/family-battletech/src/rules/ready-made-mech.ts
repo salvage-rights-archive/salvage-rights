@@ -137,6 +137,8 @@ export interface ReadyMech {
   heatSinks: MechRecord["chassis"]["heatSinks"];
   armor: Readonly<Partial<Record<keyof MechRecord["armor"], PrintedPlate | undefined>>>;
   arms?: MechRecord["arms"];
+  /** The body: a biped unless the sheet is a four-legged one (Battledroids' kit box back). */
+  configuration?: string;
   mounts: Mount[];
   /** The page the design is printed on, and the price that page prints. */
   cite: { book: string; page: number };
@@ -177,7 +179,7 @@ export function readyMadeMech(spec: ReadyMech): MechRecord {
     year: null,
     rulesLevel: "standard",
     tons: spec.tons,
-    configuration: "biped",
+    configuration: spec.configuration ?? "biped",
     chassis: {
       engine: { ...spec.engine },
       gyro: "standard",

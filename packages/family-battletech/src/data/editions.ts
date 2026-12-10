@@ -4,6 +4,7 @@ import { MECH_TYPES } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 import { COMPENDIUM_1990 as COMPENDIUM_1990_DIFF } from "./compendium-1990";
 import { MANUAL_1987 as MANUAL_1987_DIFF } from "./manual-1987";
+import { BATTLEDROIDS as BATTLEDROIDS_DIFF } from "./battledroids";
 import { SECOND_EDITION as SECOND_EDITION_DIFF } from "./second-edition";
 import { FOURTH_EDITION as FOURTH_EDITION_DIFF } from "./fourth-edition";
 import { MASTER_RULES_1998 as MASTER_RULES_1998_DIFF } from "./master-rules-1998";
@@ -145,6 +146,10 @@ const COMPENDIUM_1990_EDITION: Edition = deriveEdition(THIRD_EDITION_EDITION, CO
 // The BattleTech Manual: The Rules of Warfare (FASA 1626, 1987): the Compendium's next older neighbour, one book for play and construction
 // (plan manual-1987).
 const MANUAL_1987_EDITION: Edition = deriveEdition(COMPENDIUM_1990_EDITION, MANUAL_1987_DIFF);
+// BattleTech, Second Edition (FASA 1604, 1985), with CityTech (FASA 1608, 1986) as its second book (plan second-edition).
+const SECOND_EDITION_EDITION: Edition = deriveEdition(MANUAL_1987_EDITION, SECOND_EDITION_DIFF);
+// Battledroids (FASA 1604, 1984): the Second Edition's next older neighbour, one book for play and construction (plan battledroids).
+const BATTLEDROIDS_EDITION: Edition = deriveEdition(SECOND_EDITION_EDITION, BATTLEDROIDS_DIFF);
 export const LEGACY_EDITIONS: Edition[] = [
   MASTER_RULES_REVISED_EDITION,
   MASTER_RULES_1998_EDITION,
@@ -160,7 +165,9 @@ export const LEGACY_EDITIONS: Edition[] = [
   MANUAL_1987_EDITION,
   // BattleTech, Second Edition (FASA 1604, 1985): the Manual's next older neighbour, with CityTech (FASA 1608, 1986) as its second book (plan
   // second-edition).
-  deriveEdition(MANUAL_1987_EDITION, SECOND_EDITION_DIFF),
+  SECOND_EDITION_EDITION,
+  // Battledroids (FASA 1604, 1984): the Second Edition's next older neighbour, one book for play and construction (plan battledroids).
+  BATTLEDROIDS_EDITION,
 ];
 /** The Classic editions a player can pick: the current ones, and each older one that has a unit type ready, the newest rules first and then
  * down by the publication of their books (the `BOOKS` dates, so the picker's order follows the books and not the order of the list here).
@@ -227,26 +234,26 @@ export function bvHint(editionIds: readonly (string | undefined)[], unitType?: s
  * "Transferring Damage" rule (p. 35). The BattleTech Compendium's pages are its own, read on the page images: its heat scale is the sheet's
  * p. 140 and the text's p. 35, and its damage transfer is a diagram on the sheet with no page of its own, so that row leaves it off. */
 export const PLAY_RULES: { id: string; what: string; pages: Record<string, string>; differs?: string }[] = [
-  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252", "master-rules-revised": "121-123", "fourth-edition": "45", "third-edition": "44", "rules-of-warfare": "104-106", "compendium-1990": "115-116", "manual-1987": "87", "second-edition": "27" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
-  { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102", "master-rules-revised": "47", "fourth-edition": "12 and 32", "third-edition": "20", "rules-of-warfare": "53", "compendium-1990": "35", "manual-1987": "29", "second-edition": "9" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
-  { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103", "master-rules-revised": "47-48", "fourth-edition": "32-33", "third-edition": "20-22", "rules-of-warfare": "53-55", "compendium-1990": "35 and 140", "manual-1987": "29 and 90", "second-edition": "9 and 27" } },
-  { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68", "master-rules-revised": "33", "fourth-edition": "22", "third-edition": "16", "rules-of-warfare": "37", "compendium-1990": "25", "second-edition": "12" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
+  { id: "weapons", what: "weapon figures", pages: { "total-warfare": "303-304", "bcr-tm": "248-252", "master-rules-revised": "121-123", "fourth-edition": "45", "third-edition": "44", "rules-of-warfare": "104-106", "compendium-1990": "115-116", "manual-1987": "87", "second-edition": "27", battledroids: "20" }, differs: "heat, damage, range and ammunition per ton are equal; the Type column differs on 29 rows (their bcr-tm overrides)" },
+  { id: "movement-heat", what: "movement heat", pages: { "total-warfare": "159", "bcr-tm": "102", "master-rules-revised": "47", "fourth-edition": "12 and 32", "third-edition": "20", "rules-of-warfare": "53", "compendium-1990": "35", "manual-1987": "29", "second-edition": "9", battledroids: "12" }, differs: "no heat for attempting to stand in the Core Rulebook (+1 per attempt in Total Warfare); the tool does not model it" },
+  { id: "heat-effects", what: "heat effects", pages: { "total-warfare": "159-160", "bcr-tm": "103", "master-rules-revised": "47-48", "fourth-edition": "32-33", "third-edition": "20-22", "rules-of-warfare": "53-55", "compendium-1990": "35 and 140", "manual-1987": "29 and 90", "second-edition": "9 and 27", battledroids: "12-13" } },
+  { id: "target-movement", what: "target movement modifier", pages: { "total-warfare": "117", "bcr-tm": "68", "master-rules-revised": "33", "fourth-edition": "22", "third-edition": "16", "rules-of-warfare": "37", "compendium-1990": "25", "second-edition": "12", battledroids: "5 and 9" }, differs: "bands equal; the Core Rulebook also puts a combat-dropped unit in the 7-9 hex band" },
   // A play table read on each edition's own book: each edition is given its own book's page and prints under no other edition (the Fourth Edition's, the Third Edition's and the Rules of Warfare's consciousness rolls).
   // The base to-hit numbers by range: the 1985 book's attack table of p. 12, which carries the target movement modifier beside them, and its text of
   // p. 20. No other edition here is given this row: their figures are read on their own attack tables.
-  { id: "base-to-hit", what: "base to-hit", pages: { "second-edition": "12 and 20" } },
-  { id: "consciousness", what: "consciousness rolls", pages: { "fourth-edition": "10", "third-edition": "23", "rules-of-warfare": "17", "compendium-1990": "12", "manual-1987": "10", "second-edition": "25" } },
-  { id: "hit-location", what: "hit location", pages: { "fourth-edition": "23", "compendium-1990": "27", "manual-1987": "22", "second-edition": "13" } },
-  { id: "missile-hits", what: "missile hits", pages: { "fourth-edition": "21", "manual-1987": "21", "second-edition": "21" } },
-  { id: "piloting", what: "piloting skill rolls", pages: { "fourth-edition": "14", "compendium-1990": "18", "manual-1987": "15", "second-edition": "7, 17 and 30" } },
+  { id: "base-to-hit", what: "base to-hit", pages: { "second-edition": "12 and 20", battledroids: "5 and 9" } },
+  { id: "consciousness", what: "consciousness rolls", pages: { "fourth-edition": "10", "third-edition": "23", "rules-of-warfare": "17", "compendium-1990": "12", "manual-1987": "10", "second-edition": "25", battledroids: "19" } },
+  { id: "hit-location", what: "hit location", pages: { "fourth-edition": "23", "compendium-1990": "27", "manual-1987": "22", "second-edition": "13", battledroids: "11" } },
+  { id: "missile-hits", what: "missile hits", pages: { "fourth-edition": "21", "manual-1987": "21", "second-edition": "21", battledroids: "10" } },
+  { id: "piloting", what: "piloting skill rolls", pages: { "fourth-edition": "14", "compendium-1990": "18", "manual-1987": "15", "second-edition": "7, 17 and 30", battledroids: "14-15" } },
   { id: "masc", what: "MASC", pages: { "total-warfare": "137", "bcr-tm": "204", "master-rules-revised": "145", "rules-of-warfare": "119", "compendium-1990": "120" }, differs: "speed equal (twice Walking MP); failure follows Escalating Failure (Core Rulebook p. 180), not Total Warfare's leg criticals" },
   { id: "tsm", what: "triple-strength myomer", pages: { "total-warfare": "143", "bcr-tm": "205", "master-rules-revised": "148", "rules-of-warfare": "121-122", "compendium-1990": "122" } },
   { id: "stealth-armor", what: "stealth armor", pages: { "total-warfare": "142", "bcr-tm": "202", "master-rules-revised": "147" } },
-  { id: "physical-weapons", what: "physical weapons", pages: { "total-warfare": "146", "bcr-tm": "81", "master-rules-revised": "41", "third-edition": "30", "rules-of-warfare": "117", "compendium-1990": "30-34", "manual-1987": "25-28", "second-edition": "30-34" } },
+  { id: "physical-weapons", what: "physical weapons", pages: { "total-warfare": "146", "bcr-tm": "81", "master-rules-revised": "41", "third-edition": "30", "rules-of-warfare": "117", "compendium-1990": "30-34", "manual-1987": "25-28", "second-edition": "30-34", battledroids: "11-12" } },
   { id: "damage-transfer", what: "damage transfer", pages: { "total-warfare": "123", "bcr-tm": "89", "master-rules-revised": "35", "rules-of-warfare": "41" } },
   // The Rules of Warfare prints average skills and a Random MechWarrior Skills Table of its own (pp. 15-17), the Third Edition the optional
   // table of its p. 24, and The BattleTech Compendium the average skills and improvement of its p. 11: no other book here has the row.
-  { id: "skills", what: "MechWarrior skills", pages: { "third-edition": "24", "rules-of-warfare": "15-17", "compendium-1990": "11", "manual-1987": "10", "second-edition": "3" } },
+  { id: "skills", what: "MechWarrior skills", pages: { "third-edition": "24", "rules-of-warfare": "15-17", "compendium-1990": "11", "manual-1987": "10", "second-edition": "3", battledroids: "22" } },
 ];
 
 /** Maps a page of the edition's base book to this edition's book, by the page map of the lineage. Set by data/rulesets.ts once
@@ -338,6 +345,10 @@ export const BOOKS: Record<string, BookDates> = {
   "The BattleTech Manual: The Rules of Warfare": { printing: "FASA 1626", printed: "1987-01", approx: true },
   // The 1985 cover prints only "BattleTech" and no printing number; the app's title names the box so a citation cannot be read as the current rules.
   "BattleTech (Second Edition)": { printing: "FASA 1604", printed: "1985-01", approx: true },
+  // The 1984 box prints its product number and its copyright year, and no printing number.
+  Battledroids: { printing: "FASA 1604", printed: "1984-01", approx: true },
+  // The backs of the 1984 TCI kit boxes print a one-sided FASA copyright (1984) and no printing number; their four-legged droid and its three rules are cited as page 1.
+  "TCI Battledroids kit backs": { printing: "1984 box backs", printed: "1984-01", approx: true },
   // CityTech's cover prints its product number, "1608", and its copyright year 1986; no printing number is printed.
   CityTech: { printing: "FASA 1608", printed: "1986-01", approx: true },
   // The Compendium's third printing is dated September 1995 on its credits page; CityTech, Second Edition prints only its year, so its date
@@ -389,6 +400,7 @@ const PUBLISHERS: Record<string, string> = {
   "BattleTech (Third Edition)": "FASA",
   "The BattleTech Compendium": "FASA",
   "The BattleTech Manual: The Rules of Warfare": "FASA",
+  Battledroids: "FASA",
   "BattleTech (Second Edition)": "FASA",
   CityTech: "FASA",
   AeroTech: "FASA",

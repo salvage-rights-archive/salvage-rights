@@ -49,6 +49,8 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
   const subtitle = facts.quirks ? 148 : 170;
   // The heat scale the record's edition prints: the Fourth Edition's stops at 30 with no Overflow box (r.p32).
   const heat = rulesetOf(record.editionId).rules?.heat ?? SHEET_HEAT;
+  // A book with a sheet of its own (Battledroids) names and lays out the warrior block, the heat sink boxes and the critical chart its way.
+  const own = rulesetOf(record.editionId).rules?.sheetOwn;
   const name = facts.title;
   const nameSize = Math.min(84, Math.floor(1020 / (Math.max(name.length, 1) * 0.62)));
   const official = officialLabel(officialState(record));
@@ -93,16 +95,22 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
           {mark}
         </text>
 
+        {facts.tier !== undefined && (
+          <text x={817} y={159} fontSize={22} textAnchor="end" fill={INK} data-tier="" {...squeeze(facts.tier, 22, 290)}>
+            {facts.tier}
+          </text>
+        )}
+
         {facts.quirks && <QuirkLine line={facts.quirks.line} room={QUIRK_ROOM} />}
 
         <MechData rect={RECTS.mech} facts={facts} />
-        <WarriorData rect={quadvee ? QUADVEE_RECTS.warrior : RECTS.warrior} {...(quadvee ? { gunner: true } : {})} {...(facts.gothic ? { gothic: facts.gothic } : {})} {...(pilot ? { pilot } : {})} />
+        <WarriorData rect={quadvee ? QUADVEE_RECTS.warrior : RECTS.warrior} {...(own ? { own } : {})} {...(quadvee ? { gunner: true } : {})} {...(facts.gothic ? { gothic: facts.gothic } : {})} {...(pilot ? { pilot } : {})} />
         <UnitPicture rect={quadvee ? QUADVEE_RECTS.picture : RECTS.picture} record={record} label={`${name}, unit picture`} />
         <ArmorDiagram rect={RECTS.armor} record={record} catalog={catalog} points={facts.points} {...(facts.alternativeRules === undefined ? {} : { notes: facts.alternativeRules.map((rule) => rule.short) })} />
-        <CriticalTable rect={RECTS.critical} record={record} layout={facts.layout} labels={facts.ammoSlots} fixed={facts.fixedMounts} {...(facts.combat === undefined ? {} : { combat: facts.combat })} />
+        <CriticalTable rect={RECTS.critical} {...(own ? { own } : {})} record={record} layout={facts.layout} labels={facts.ammoSlots} fixed={facts.fixedMounts} {...(facts.combat === undefined ? {} : { combat: facts.combat })} />
         <StructureDiagram rect={RECTS.structure} record={record} catalog={catalog} points={facts.points} />
         <HeatScale rect={RECTS.scale} heat={heat} />
-        <HeatData rect={RECTS.heat} facts={facts} heat={heat} />
+        <HeatData rect={RECTS.heat} facts={facts} heat={heat} {...(own ? { own } : {})} />
 
         {verified !== undefined && (
           <text x={SHEET_WIDTH / 2} y={2152} fontSize={20} fontWeight={700} textAnchor="middle" fill={INK} data-verified="" {...squeeze(verified, 20, 1640, true)}>

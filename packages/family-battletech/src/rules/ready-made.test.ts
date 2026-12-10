@@ -14,7 +14,7 @@ beforeAll(async () => {
 describe("the ready-made designs' builders", () => {
   it("build every design of every edition's list, each as a unit of that edition", () => {
     const withLists = LEGACY_EDITIONS.filter((edition) => (rulesetOf(edition.id).rules?.readyMade ?? []).length > 0);
-    expect(withLists.map((edition) => edition.id).sort()).toEqual(["fourth-edition", "rules-of-warfare", "second-edition", "third-edition"]);
+    expect(withLists.map((edition) => edition.id).sort()).toEqual(["battledroids", "fourth-edition", "rules-of-warfare", "second-edition", "third-edition"]);
     for (const edition of withLists) {
       const build = readyMadeBuilder(edition.id);
       expect(build, edition.id).toBeDefined();
@@ -36,6 +36,18 @@ describe("the ready-made designs' builders", () => {
           const ids = mounts.map((mount) => mount.id);
           expect([design.id, ids.length]).toEqual([design.id, new Set(ids).size]);
         }
+      }
+    }
+  });
+
+  it("builds every design an edition prints outside its own list, too, as a unit of that edition", () => {
+    const withOthers = LEGACY_EDITIONS.filter((edition) => (rulesetOf(edition.id).rules?.otherDesigns ?? []).length > 0);
+    expect(withOthers.map((edition) => edition.id)).toEqual(["battledroids"]);
+    for (const edition of withOthers) {
+      const build = readyMadeBuilder(edition.id);
+      expect(build, edition.id).toBeDefined();
+      for (const design of rulesetOf(edition.id).rules?.otherDesigns ?? []) {
+        expect([edition.id, design.id, build?.(design.id, catalog).editionId]).toEqual([edition.id, design.id, edition.id]);
       }
     }
   });

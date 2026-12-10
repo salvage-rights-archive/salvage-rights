@@ -484,7 +484,9 @@ function jumpCheck({ record, catalog }: CheckInput): Finding[] {
     );
   }
   const walk = walkMP(record);
-  if (walk !== null) {
+  // The book may print no cap on the jets at all (Battledroids p. 24: the Griffin walks 5 and jumps 6).
+  const capped = rulesetOf(record.editionId).rules?.jumpJet?.cap !== "none";
+  if (walk !== null && capped) {
     const run = Math.ceil(walk * 1.5);
     const over = standard[walk];
     if (over) out.push(finding("jump", "error", `${standard.length} standard jump jets are mounted; walking speed ${walk} allows at most ${walk}.`, { where: { mountId: over.id }, cite }));
@@ -1783,6 +1785,20 @@ function quadveeCheck({ record, catalog }: CheckInput): Finding[] {
   return out;
 }
 
+/**
+ * The special rules printed for four-legged walkers where a book prints them (Battledroids: the Crabgunner kit box back, `EditionRules.quad`): such a walker
+ * may do no jumping, so it may mount no jump jet. The rest of the rules (arm hits count as leg hits, no punching, the Falling and Standing bonus) are play
+ * rules the sheet prints and no construction check reads. Nothing else is checked: the back prints no construction rule for the body.
+ */
+function quadRulesCheck({ record, catalog }: CheckInput): Finding[] {
+  const quad = rulesetOf(record.editionId).rules?.quad;
+  if (quad === undefined || record.configuration !== "quad") return [];
+  const cite = quad.cite;
+  return record.mounts
+    .filter((m) => rowOf(catalog, record, m)?.kind === "jump-jet")
+    .map((m) => finding("quad-rules", "error", `${m.name}: a four-legged walker may do no jumping, so it may mount no jump jet.`, { where: { mountId: m.id }, cite }));
+}
+
 export const CHECKS: Check[] = [
   { id: "weight", editions: "all", run: weightCheck },
   { id: "slots", editions: "all", run: slotsCheck },
@@ -1803,6 +1819,7 @@ export const CHECKS: Check[] = [
   { id: "superheavy", editions: "all", run: superheavyCheck },
   { id: "primitive", editions: "all", run: primitiveCheck },
   { id: "quadvee", editions: "all", run: quadveeCheck },
+  { id: "quad-rules", editions: "all", run: quadRulesCheck },
   { id: "unsupported", editions: "all", run: unsupportedCheck },
   { id: "omni", editions: "all", run: omniCheck },
   { id: "frankenmech", editions: "all", run: frankenCheck },
