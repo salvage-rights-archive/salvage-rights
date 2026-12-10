@@ -310,6 +310,7 @@ function Calc({ record, catalog }: { record: BuildingRecord; catalog: Catalog })
         <strong>{`${number(tally.total)} of ${number(tally.capacity)} tons`}</strong>
         {` used; ${number(tally.left)} left.`}
       </p>
+      {tally.capacityOurReading === undefined ? null : <p className="bt-hint">{tally.capacityOurReading}</p>}
       <Disclosure label="Where the weight goes">
         <Rows rows={tally.lines.map((l): [string, string] => [l.label, `${number(l.tons)} t`])} />
         {tally.lines.filter((l) => l.ourReading !== undefined).map((l) => <p key={l.label} className="bt-hint">{l.ourReading}</p>)}

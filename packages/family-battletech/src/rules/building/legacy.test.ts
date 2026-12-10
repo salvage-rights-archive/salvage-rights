@@ -96,27 +96,39 @@ describe("the Manual's construction (pp. 83-84, cost p. 86)", () => {
     expect([t.plant?.rating, t.plant?.tons, t.energyTons, t.heat]).toEqual([10, 0.5, 10, 16]);
     // Sixteen sinks, ten of them the plant's, leave six to weigh.
     expect(t.total).toBe(8 + 14 + 2 + 10 + 1 + 0.5 + 0.25 + 6);
-    expect(t.capacity).toBe(40);
+    // The owner reads the Manual's "CF tons" per hex, as the Compendium states it (2026-12-10): 2 hexes x CF 40.
+    expect(t.capacity).toBe(80);
+    expect(t.capacityOurReading).toMatch(/per hex/);
   });
 
-  it("is over its CF by the book's own figures, and says so", () => {
+  it("fits its 41.75 tons within the 80 its two hexes carry", () => {
     const found = checkLegacyBuilding(laserNest(), catalog);
-    expect(found.find((f) => f.check === "weight")?.message).toMatch(/41.75 tons against the 40/);
+    expect(found.find((f) => f.check === "weight")).toBeUndefined();
+  });
+
+  it("is over its capacity on one hex, and says so with the page", () => {
+    const r = laserNest();
+    if (r.structure) r.structure.hexes = r.structure.hexes.slice(0, 1);
+    // One hex: structure 4, walls 14, turret armor 2, lasers 10, turret 1, plant 0.75, and 20 sinks over the free ten = 51.75 against 40.
+    setDesign(r, { engine: "fusion", sinks: 30, turretArmorTons: 2 });
+    const found = checkLegacyBuilding(r, catalog);
+    expect(found.find((f) => f.check === "weight")?.message).toMatch(/against the 40/);
     expect(found.find((f) => f.check === "weight")?.cite).toBe("The BattleTech Manual p. 83");
   });
 
-  it("prices the chart's lines, the power plant at the building's CF and the armor as the line is printed", () => {
+  it("prices the chart's lines, the power plant at the building's CF and the armor on its tonnage (owner's reading)", () => {
     const cost = legacyCost(laserNest(), catalog)!;
     const by = Object.fromEntries(cost.lines.map((l) => [l.label, l.cost]));
     expect(by["Internal structure"]).toBe(80_000);
     expect(by["Power plant"]).toBeCloseTo((5_000 * 10 * 40) / 75, 6);
     expect(by["Heat sinks"]).toBe(12_000);
-    expect(by["Armor"]).toBe(10_000 * (40 + 2));
+    // Walls 14 t + turret armor 2 t.
+    expect(by["Armor"]).toBe(10_000 * (14 + 2));
     expect(by["Turret"]).toBe(5_000);
     expect(by["Large Laser"]).toBe(100_000);
-    const sum = 80_000 + (5_000 * 10 * 40) / 75 + 12_000 + 420_000 + 5_000 + 200_000;
+    const sum = 80_000 + (5_000 * 10 * 40) / 75 + 12_000 + 160_000 + 5_000 + 200_000;
     expect(cost.total).toBeCloseTo(sum * (1 + 40 / 150), 1);
-    expect(cost.notes[0]).toMatch(/CF \+ Turret armor/);
+    expect(cost.notes.join(" ")).toMatch(/CF \+ Turret armor/);
     expect(cost.lines[0]?.cite).toEqual({ book: "The BattleTech Manual", page: 86 });
   });
 
