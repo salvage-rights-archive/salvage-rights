@@ -31,7 +31,6 @@ import { draftMissing, hasRecordSheet, newDraft, recordFromDraft, settle, techBa
 import type { AeroDraft } from "./edit";
 import AeroReadyMadeList from "./AeroReadyMadeList";
 import { NumberField, SelectField, TextField } from "./fields";
-import { sheetProfileFor } from "../../data/aero-sheet";
 import { AERO_EDITOR, AERO_FIGHTER, AERO_SHEET, DROPSHIP_EDITION, editorHref, sheetHref } from "./routes";
 import ReadyMadeDropShips from "./ReadyMadeDropShips";
 import { downloadAero, fromAeroFile, openAeroStorage } from "./storage";
