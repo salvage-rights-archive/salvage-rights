@@ -85,11 +85,26 @@ describe("the BattleSpace pages", () => {
     render(<RouterProvider router={router} />);
     expect(await screen.findByRole("heading", { level: 1, name: "Fury record sheet" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Print" })).toBeTruthy();
-    const sheet = screen.getByRole("article", { name: "BattleSpace record sheet of Fury" });
-    expect(within(sheet).getAllByRole("row")).toHaveLength(1 + 8 + 11);
-    expect(within(sheet).getByRole("group", { name: "Left Side armor, 12 boxes" })).toBeTruthy();
-    expect(within(sheet).getByRole("group", { name: "Fore armor, 13 boxes" })).toBeTruthy();
-    expect(within(sheet).getByRole("group", { name: "Heat sinks, 78" })).toBeTruthy();
+    const sheet = screen.getByRole("article", {
+      name: "BattleSpace record sheet of Fury",
+    });
+    expect(
+      within(
+        within(sheet).getByRole("region", { name: "Weapon data" }),
+      ).getAllByRole("row"),
+    ).toHaveLength(1 + 8);
+    expect(
+      within(sheet).getByRole("table", { name: /critical damage/i }),
+    ).toBeTruthy();
+    expect(
+      within(sheet).getByRole("group", { name: "Left Side armor, 12 boxes" }),
+    ).toBeTruthy();
+    expect(
+      within(sheet).getByRole("group", { name: "Fore armor, 13 boxes" }),
+    ).toBeTruthy();
+    expect(
+      within(sheet).getByRole("group", { name: "Heat sinks, 78" }),
+    ).toBeTruthy();
   });
 
   it("edits a weapons line and a facing, reads the check, and adds and removes a line", async () => {
