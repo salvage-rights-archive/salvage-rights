@@ -32,6 +32,7 @@ import {
 } from "../data/as-convert";
 import type { AsWeaponRow, AscCite, DamageValue } from "../data/as-convert";
 import { ALSO_EARNS, DAMAGE_SPECIALS, ENGINE_SPECIALS, EQUIPMENT_SPECIALS, EXPLOSIVE } from "../data/as-convert-specials";
+import { CURRENT_EDITIONS } from "../data/editions";
 import { DEFAULT_AERO_EDITION, craftBayFigure, figureOf, CAPITAL_FIGURES } from "../data/aero";
 import { TARGETING_COMPUTER_IDS } from "../data/bv";
 import { finalAbilityDamage, finalDamage, heatModifiedDamage } from "./as-convert";
@@ -395,7 +396,7 @@ export function convertAero(record: AeroRecord, catalog: Catalog): AeroConversio
   const result: AeroConversion = { unit, working, findings, lines: [], heat: null, specials: null, role: null, point: null, complete: false };
   const card = unit.card;
 
-  if (record.editionId !== DEFAULT_AERO_EDITION) {
+  if (record.editionId !== DEFAULT_AERO_EDITION && !CURRENT_EDITIONS.includes(record.editionId)) {
     findings.push({ code: "edition", part: "edition", message: "The Alpha Strike conversion reads the current construction rules' figures. This record is built under an older edition: copy it to the current edition first, check its parts, then convert it.", cite: AERO_PAGES.types });
     return result;
   }
