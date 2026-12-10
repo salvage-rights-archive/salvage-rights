@@ -43,9 +43,9 @@ const arcsOf = (r: AeroRecord): Record<string, string[]> => {
 const count = (items: string[] | undefined, id: string): number => (items ?? []).filter((one) => one === id).length;
 
 describe("which editions list printed designs", () => {
-  it("AeroTech 1986 lists ten, AeroTech 2 one and AeroTech 2 Revised two; no other aero edition lists any", () => {
+  it("AeroTech 1986 lists ten, AeroTech 2 forty-four (its Eisensturm and the Record Sheets designs so far), AeroTech 2 Revised two; no other aero edition lists any", () => {
     const counts = Object.fromEntries(AERO_EDITIONS.map((edition) => [edition.id, aeroReadyMadeList(edition.id).length]));
-    expect(counts).toEqual({ "aerotech-1986": 10, "manual-1987": 0, "compendium-1990": 0, battlespace: 0, aerotech2: 1, "aerotech2-revised": 2, "tw-tm-so": 0 });
+    expect(counts).toEqual({ "aerotech-1986": 10, "manual-1987": 0, "compendium-1990": 0, battlespace: 0, aerotech2: 44, "aerotech2-revised": 2, "tw-tm-so": 0 });
     expect(AERO_READY_MADE_EDITIONS).toEqual(["aerotech-1986", "aerotech2", "aerotech2-revised"]);
     expect(aeroReadyMadeBuilder("tw-tm-so")).toBeUndefined();
     expect(aeroReadyMadeBuilder("aerotech2")).toBeDefined();
@@ -53,7 +53,7 @@ describe("which editions list printed designs", () => {
 
   it("leaves the Manual's DropShips to the other branch and each edition's own designs to itself", () => {
     expect(aeroReadyMadeList("manual-1987")).toEqual([]);
-    const names = AERO_READY_MADE.map((spec) => `${spec.edition}:${spec.chassis}`);
+    const names = AERO_READY_MADE.map((spec) => `${spec.edition}:${spec.chassis}:${spec.model}`);
     expect(new Set(names).size).toBe(names.length);
     expect(AERO_READY_MADE.every((spec) => AERO_EDITIONS.some((edition) => edition.id === spec.edition))).toBe(true);
   });
