@@ -152,6 +152,15 @@ describe("a Land-Air 'Mech converts as a BattleMech and earns the LAM or BIM spe
     expect(body.card.move).toEqual([{ inches: 10, mode: "j" }]);
     expect(body.lamSpecial).toEqual({ code: "LAM", ground: 30, thrust: 5 });
   });
+  it("an older edition's LAM is refused with a finding to copy it to the current edition first", () => {
+    for (const editionId of ["manual-1987", "compendium-1990", "fourth-edition"]) {
+      const body = convertBody({ ...lam("lam"), editionId }, catalog);
+      const finding = body.findings.find((f) => f.code === "edition");
+      expect(finding?.message).toContain("copy it to the current edition first");
+      expect(body.card.move).toBeUndefined();
+      expect(body.lamSpecial).toBeUndefined();
+    }
+  });
   it("a bimodal LAM earns BIM with its Safe Thrust only (the Shadow Hawk, Safe Thrust 4, BIM(4a))", () => {
     expect(convertBody(mech(55, 4, jets(4), {}, { configuration: "bimodal-lam" }), catalog).lamSpecial).toEqual({ code: "BIM", thrust: 4 });
   });
