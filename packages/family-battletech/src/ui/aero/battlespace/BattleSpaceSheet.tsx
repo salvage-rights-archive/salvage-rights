@@ -1,10 +1,11 @@
 // The BattleSpace record sheet: one printed page of a craft. The book (Rulebook p. 6) names a sheet's parts: the Armor Data (boxes to cross out for each
 // facing; a fighter has one set), the Weapon Data table (each bay's class, arc, damage at each range and its heat), the Unit Data (Safe and Maximum
 // Thrust, with room for the thrust in use, the velocity and the fuel left) and, for a DropShip or larger, the Critical Damage Data. The layout here is our
-// own arrangement of those parts, not a copy of the book's sheet; the critical damage template is not laid out (the app does not hold its boxes).
+// own arrangement of those parts, not a copy of the book sheet; a DropShip gets the critical damage box the book prints on p. 21 (BattleSpaceTemplate.tsx), the other classes none.
 // The sheet is paper: white, with black ink.
 import type { AeroRecord } from "../../../rules/aero";
 import { BS_KIND_NAME } from "../../../rules/battlespace-section";
+import BattleSpaceTemplate from "./BattleSpaceTemplate";
 import type { BsDamage, BsSection } from "../../../rules/battlespace-section";
 
 const dash = (v: BsDamage | undefined): string => (v === null || v === undefined ? "-" : String(v));
@@ -184,6 +185,22 @@ export default function BattleSpaceSheet({ record }: { record: AeroRecord }) {
               <li key={bay.number}>{`Bay ${String(bay.number)}: ${bay.text}${bay.doors === undefined ? "" : `, ${String(bay.doors)} ${bay.doors === 1 ? "door" : "doors"}`}`}</li>
             ))}
           </ul>
+        </section>
+      )}
+
+      {ship && (
+        <section
+          aria-labelledby="bs-sheet-critical"
+          className="bs-sheet__block"
+        >
+          <h3 id="bs-sheet-critical">Critical damage data</h3>
+          {bs.kind === "dropship" ? (
+            <BattleSpaceTemplate />
+          ) : (
+            <p>
+              {`The Rulebook gives each class of ship its own critical damage template on its record sheet (p. 6). Only the DropShip's box is printed where our copy of the book shows one (p. 21); the ${BS_KIND_NAME[bs.kind].toLowerCase()} box is not, so none is drawn here.`}
+            </p>
+          )}
         </section>
       )}
 
