@@ -357,6 +357,33 @@ describe("under The BattleTech Compendium", () => {
   });
 });
 
+describe("the Second Edition's platoons", () => {
+  it("names CityTech where its platoon figures are printed there, not the 1985 book", async () => {
+    const units = listedUnits(rulesetOf("second-edition"))!;
+    const record = { ...newListedInfantry("second-edition", units.platoons.entries[0]!, "inner-sphere", false), id: "i1", name: { chassis: "Foot rifles", model: "" } };
+    await saveInfantry(record);
+    openInfantry("i1");
+    await waitFor(() => expect(figures("Platoon figures").some((text) => text?.includes("CityTech, p. 36"))).toBe(true));
+    // No figure sends the player to page 36 of the 1985 book: every cite of it names CityTech.
+    expect(figures("Platoon figures").filter((text) => text?.includes("p. 36"))).toEqual([
+      "28 troopers (Inner Sphere platoon, CityTech, p. 36)",
+      "Movement 1 Ground (CityTech, p. 36)",
+      "Cost/tonnage 7: the book's balance figure (CityTech, p. 36)",
+    ]);
+  });
+
+  it("balances the platoon by its cost/tonnage, because the book prints no price at all", async () => {
+    const units = listedUnits(rulesetOf("second-edition"))!;
+    const record = { ...newListedInfantry("second-edition", units.platoons.entries[0]!, "inner-sphere", false), id: "i1", name: { chassis: "Foot rifles", model: "" } };
+    await saveInfantry(record);
+    openInfantry("i1");
+    await waitFor(() => expect(figures("Platoon figures").some((text) => text?.includes("Cost/tonnage 7"))).toBe(true));
+    const lines = figures("Platoon figures");
+    expect(lines).toContain("Cost/tonnage 7: the book's balance figure (CityTech, p. 36)");
+    expect(lines.some((text) => text?.includes("C-bills"))).toBe(false);
+  });
+});
+
 describe("copy to another edition", () => {
   const openCopy = async (user: ReturnType<typeof userEvent.setup>) => {
     await user.click(await screen.findByRole("button", { name: "Copy to another edition" }));
@@ -367,7 +394,7 @@ describe("copy to another edition", () => {
     await saveInfantry(platoonUnit("jump-laser", { techBase: "clan" }));
     openInfantry("i1");
     const dialog = await openCopy(user);
-    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules (1998)", "Rules of Warfare (1995)", "The BattleTech Compendium", "The BattleTech Manual: The Rules of Warfare"]);
+    expect(optionTexts(within(dialog).getByLabelText("Copy to"))).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules (1998)", "Rules of Warfare (1995)", "The BattleTech Compendium", "The BattleTech Manual: The Rules of Warfare", "BattleTech (Second Edition)"]);
     expect(within(dialog).getByText(/^Portable laser/)).toBeTruthy();
     expect(within(dialog).getByText(/25 troopers/)).toBeTruthy();
     // This copy leaves things off, so the dialog does not promise to keep every part and item.

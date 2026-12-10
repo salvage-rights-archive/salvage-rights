@@ -21,6 +21,9 @@ export interface PlatoonEntry {
   mp: { ground: number; jump?: number };
   /** The troopers a platoon of the type starts with, by tech base (p. 61): the Clan platoon is 25 in every row. */
   troopers: { "inner-sphere": number; clan: number };
+  /** The book's relative cost, which it names as the unit's theoretical tonnage when balancing a scenario (CityTech's Infantry Units Table, p. 36,
+   * the only balance figure either of the Second Edition's books prints). Absent: the book prints a price instead (The BattleTech Manual's p. 86). */
+  costTonnage?: number;
   /** The squads a platoon of the type is divided into, by tech base (Maximum Tech p. 93 divides a platoon's Battle Value by them; p. 40 gives a Narc launcher to each squad, up to four for foot and motorized platoons and three for a jump platoon). The Master
    * Rules book's table prints the troopers and no squads (p. 61): 28 in four squads of 7 and 21 in three of 7 are the book's, and a Clan platoon of 25 as 5 squads of 5 is our reading. */
   squads: { "inner-sphere": number; clan: number };
@@ -132,6 +135,8 @@ export interface SuitEntry {
 export interface EditionUnits {
   /** What its second book adds at Level Three. Absent: nothing. */
   levelThree?: EditionUnitsLevelThree;
+  /** The book that prints these platoons, where it is not the edition's play book (CityTech, 1986): their tables and cites name it. */
+  citeBook?: string;
   platoons: {
     entries: readonly PlatoonEntry[];
     /** The Infantry Units Table. */

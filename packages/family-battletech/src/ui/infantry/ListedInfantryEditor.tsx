@@ -65,10 +65,12 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
   const gunOn = held.includes("field-gun");
   const gunRows = gunOn ? catalog.offered(record.editionId, { techBase: record.techBase, year: record.year, level: record.rulesLevel }).filter((r) => FIELD_GUN_ID.test(r.id)) : [];
   const gunCurrent = record.fieldGun.weapon === null || gunRows.some((r) => r.id === record.fieldGun.weapon) ? undefined : catalog.byId(record.fieldGun.weapon);
+  // A page printed in another book than the edition's own (CityTech's platoon pages) names that book; the edition's own is cited by page alone.
+  const cited = (n: number): string => (units.citeBook === undefined ? page(n) : `${units.citeBook}, ${page(n)}`);
   const here = (id: string): string => {
     const by = listedLevel("part", id, ruleset);
     // A platoon of the edition's own book is cited by page alone, as the other figures are; a Level Three platoon names its book.
-    return by === undefined ? page(units.platoons.unitsPage) : by.book === ruleset.rules?.book ? page(by.page) : `${by.book}, ${page(by.page)}`;
+    return by === undefined ? cited(units.platoons.unitsPage) : by.book === ruleset.rules?.book ? page(by.page) : `${by.book}, ${page(by.page)}`;
   };
   const troopers = entry === undefined ? undefined : startingTroopers(entry, record.techBase);
   // Where the book prints no Battle Value of any kind the line is left out, and no words stand in for one (Rules of Warfare, design s.5).
@@ -115,11 +117,12 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
               <li>{platoonName(entry)}</li>
               <li>{`${String(troopers)} troopers (${record.techBase === "clan" ? "Clan" : "Inner Sphere"} platoon, ${here(`platoon:${entry.id}`)})`}</li>
               <li>{`Movement ${platoonMoveText(entry)} (${here(`platoon:${entry.id}`)})`}</li>
-              <li>{`Damage ${String(platoonDamage(units, entry, troopers ?? 0))} at full strength (${page(units.platoons.damagePage ?? units.platoons.tablesPage)})`}</li>
+              <li>{`Damage ${String(platoonDamage(units, entry, troopers ?? 0))} at full strength (${cited(units.platoons.damagePage ?? units.platoons.tablesPage)})`}</li>
               {entry.weapon === "lrm" && three !== undefined && (
                 <li>{`Range modifiers by hex, 0 to ${String(three.lrmRange.length - 1)}: ${three.lrmRange.map((n) => (n > 0 ? `+${String(n)}` : String(n))).join(", ")} (${here(`platoon:${entry.id}`)})`}</li>
               )}
-              <li>{cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${costCite})`}</li>
+              {/* The book's own balance figure, where it prints no price: the platoon is compared by its cost/tonnage. */}
+              <li>{entry.costTonnage !== undefined ? `Cost/tonnage ${String(entry.costTonnage)}: the book's balance figure (${cited(units.platoons.unitsPage)})` : cost.unpriced.length > 0 ? "Cost: the book prints none." : `Cost ${money(cost.total)} C-bills (${costCite})`}</li>
               {label !== undefined && <li>{bv.bv === undefined ? `${label}: the book prints none.` : `${label} ${String(bv.bv)} (${bvCite})`}</li>}
               {bv.bv !== undefined && listedBv?.additions !== undefined && <li className="bt-readout__note">{`Includes ${listedBv.additions.map((a) => `${a.label} +${String(a.points)}`).join(", ")}`}</li>}
               {bv.bv !== undefined && listedBv?.perSquad !== undefined && (
@@ -150,7 +153,7 @@ export default function ListedInfantryEditor({ initial, catalog, storage }: { in
               <ListedEntryField
                 id="field-listed"
                 label="Platoon type"
-                hint={`The book offers ${COUNT_WORDS[platoonEntriesOffered(units, ruleset, record.rulesLevel).length] ?? String(platoonEntriesOffered(units, ruleset, record.rulesLevel).length)}: a motive and one weapon (${page(units.platoons.unitsPage)}).`}
+                hint={`The book offers ${COUNT_WORDS[platoonEntriesOffered(units, ruleset, record.rulesLevel).length] ?? String(platoonEntriesOffered(units, ruleset, record.rulesLevel).length)}: a motive and one weapon (${cited(units.platoons.unitsPage)}).`}
                 value={record.listed?.entry ?? ""}
                 groups={groups}
                 onChange={(value) => {

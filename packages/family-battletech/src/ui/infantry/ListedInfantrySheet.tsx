@@ -59,7 +59,10 @@ export function listedInfantryFacts(record: InfantryRecord, catalog: Catalog): s
     `${String(troopers)} troopers; movement ${platoonMoveText(entry)}`,
     `Damage ${String(platoonDamage(units, entry, troopers))} at full strength; Gunnery ${String(record.skills.gunnery)}; ${record.antiMech ? "trained against 'Mechs" : "not trained against 'Mechs"}`,
     `Range modifiers by hex from 0: ${row.map((m, hex) => `${String(hex)} ${m === null ? "out" : signed(m)}`).join(", ")}`,
-    `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (${costAt})`}${bvName === undefined ? "" : `; ${bvName} ${bv.bv === undefined ? "not printed" : `${String(bv.bv)} (${bvAt})`}`}`,
+        // A book that prints no price balances the platoon by its cost/tonnage, and the sheet prints that figure in its place.
+    entry.costTonnage === undefined
+      ? `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (${costAt})`}${bvName === undefined ? "" : `; ${bvName} ${bv.bv === undefined ? "not printed" : `${String(bv.bv)} (${bvAt})`}`}`
+      : `Cost/tonnage ${String(entry.costTonnage)}: the book's balance figure (${units.citeBook === undefined ? "" : `${units.citeBook}, `}p. ${String(units.platoons.unitsPage)})`,
     ...(bv.notes ?? []),
     // The level the unit is built at and the special equipment of Maximum Tech it carries (pp. 38-42), where the edition has levels.
     ...(asksLevels(ruleset) && three !== undefined ? [`Rules level: ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label}.${held.length === 0 ? "" : ` Special equipment: ${held.map((o) => (o.id === "narc" ? `${o.name} (${String(record.listed?.narc ?? 1)})` : o.id === "field-gun" ? `${o.name} (${String(record.fieldGun.count)})` : o.name)).join(", ")}.`}`] : []),
@@ -100,7 +103,7 @@ export default function ListedInfantrySheet({ record, catalog }: { record: Infan
       <text x={40} y={185} fontSize={28} fill={INK}>{facts[1]}</text>
       <text x={40} y={230} fontSize={28} fill={INK}>{facts[2]}</text>
       <text x={40} y={275} fontSize={28} fill={INK}>{facts[4]}</text>
-      <text x={40} y={320} fontSize={24} fill={INK}>{`${ruleset.rules?.name ?? ""}: the platoon types are on p. ${String(units.platoons.unitsPage)}, the damage table on p. ${String(units.platoons.damagePage ?? units.platoons.tablesPage)}, the to-hit numbers on p. ${String(units.platoons.rangePage ?? units.platoons.tablesPage)}.`}</text>
+      <text x={40} y={320} fontSize={24} fill={INK}>{`${units.citeBook ?? ruleset.rules?.name ?? ""}: the platoon types are on p. ${String(units.platoons.unitsPage)}, the damage table on p. ${String(units.platoons.damagePage ?? units.platoons.tablesPage)}, the to-hit numbers on p. ${String(units.platoons.rangePage ?? units.platoons.tablesPage)}.`}</text>
       {facts.length > 5 && <WrappedText x={40} y={356} size={22} max={1620} lineHeight={26} text={facts.slice(5).join(" ")} />}
 
       <text x={x0} y={stripTop - 62} fontSize={28} fontWeight={700} fill={INK}>Troopers left, and the damage the platoon deals</text>
@@ -139,7 +142,7 @@ export default function ListedInfantrySheet({ record, catalog }: { record: Infan
       ))}
       <text x={x0} y={stripTop + (heavy ? 190 : 160)} fontSize={22} fill={INK}>{`Cross off one box for each trooper lost, from the right. Boxes beyond ${String(start)} are crossed out for this platoon.`}</text>
 
-      <SheetTable x={x0} y={tablesTop} w={700} title={`To-hit modifier by range in hexes (${entry.weapon === "lrm" && units.levelThree !== undefined ? `${units.levelThree.book}, p. ${String(listedLevel("part", `platoon:${entry.id}`, ruleset)?.page ?? 0)}` : `p. ${String(units.platoons.tablesPage)}`})`} head={["Hex", ...rows.map((_, hex) => String(hex))]} rows={[["Mod", ...rows.map(signed)]]} />
+      <SheetTable x={x0} y={tablesTop} w={700} title={`To-hit modifier by range in hexes (${entry.weapon === "lrm" && units.levelThree !== undefined ? `${units.levelThree.book}, p. ${String(listedLevel("part", `platoon:${entry.id}`, ruleset)?.page ?? 0)}` : `${units.citeBook === undefined ? "" : `${units.citeBook}, `}p. ${String(units.platoons.tablesPage)}`})`} head={["Hex", ...rows.map((_, hex) => String(hex))]} rows={[["Mod", ...rows.map(signed)]]} />
       <text x={x0} y={tablesTop + 160} fontSize={22} fill={INK}>A dash is out of range.</text>
 
       <SheetTable x={x0} y={tablesTop + 220} w={500} title={`Leg attacks (p. ${String(legPage)})`} head={["Troopers", "Base to-hit"]} rows={bandRows(units.antiMech.leg.platoon, 28)} />

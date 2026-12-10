@@ -302,6 +302,8 @@ export function listedSuitBv1(record: BaRecord, units: EditionUnits): ListedBv {
 export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset, catalog?: Catalog): ListedFinding[] {
   const units = listedUnits(ruleset);
   const book = ruleset.rules?.book ?? "";
+  // The book that prints the platoon pages: the edition's second book where it prints them (CityTech), else the edition's own.
+  const platoonFrom = units?.citeBook ?? book;
   const out: ListedFinding[] = [];
   if (!units) return out;
   const add = (level: ListedFinding["level"], check: string, message: string, page: number, field?: string, from = book) => out.push({ level, check, message, cite: atPage(from, page), ...(field === undefined ? {} : { where: { field } }) });
@@ -319,14 +321,14 @@ export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset,
   if ("kind" in record) {
     // A platoon.
     const entry = record.listed === undefined ? undefined : platoonEntriesOf(units).find((e) => e.id === record.listed?.entry);
-    if (record.listed === undefined) add("error", "listed-entry", "Choose a platoon type: the book offers fifteen, each a motive and one weapon.", units.platoons.unitsPage, "listed");
-    else if (entry === undefined) add("error", "listed-entry", "The book lists no platoon type by that name; choose one of its fifteen.", units.platoons.unitsPage, "listed");
+    if (record.listed === undefined) add("error", "listed-entry", "Choose a platoon type: the book offers fifteen, each a motive and one weapon.", units.platoons.unitsPage, "listed", platoonFrom);
+    else if (entry === undefined) add("error", "listed-entry", "The book lists no platoon type by that name; choose one of its fifteen.", units.platoons.unitsPage, "listed", platoonFrom);
     if (entry === undefined || three === undefined) return out;
     if (!units.platoons.entries.includes(entry)) reaches(`platoon:${entry.id}`, platoonName(entry), "listed");
     for (const id of options) {
       const o = three.options.find((candidate) => candidate.id === id);
       if (o === undefined) {
-        add("error", "listed-option", `The edition's books list no special equipment called "${id}".`, units.platoons.unitsPage, "listed");
+        add("error", "listed-option", `The edition's books list no special equipment called "${id}".`, units.platoons.unitsPage, "listed", platoonFrom);
         continue;
       }
       reaches(`unit-option:${o.id}`, o.name, "listed");
