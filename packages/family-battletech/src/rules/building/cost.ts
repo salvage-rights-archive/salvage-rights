@@ -9,6 +9,8 @@ import { perTonCost, priceOf, roundUpCents } from "../cost";
 import type { Catalog } from "../catalog";
 import { tidy } from "../walk";
 import type { BuildingRecord } from "./building";
+import { mobileMotiveOf, mobilePowerOf } from "../../data/mobile-structure";
+import { mobileSystems } from "./mobile";
 import { allFacts, amplifierTons, armorTons, elevatorTons, pintleTons, standardCf, turretTons } from "./construct";
 import { sameHex } from "./layout";
 
@@ -39,7 +41,10 @@ export function buildingCost(record: BuildingRecord, catalog: Catalog): Building
   const cite = BUILDING_COST.cite;
   const add = (label: string, cost: number, how: string, at: BuildingCite = cite) => lines.push({ label, cost, how, cite: at });
   const hexes = Math.max(1, s?.hexes.length ?? 1);
-  const ids = [...(s?.options ?? [])];
+  const mobile = s?.mobile;
+  // A mobile structure has none of the static building options; environmental sealing is the one structural modification it can have (TO:AUE p. 81). A submersible has it already, and
+  // pays no multiplier for it: the page prints none for a structure that has it by its motive system (our reading).
+  const ids = mobile === undefined ? [...(s?.options ?? [])] : mobile.sealed === true && mobile.motive !== "submersible" ? ["sealed"] : [];
   const classId = s?.classification ?? undefined;
   // Castles Brian are sealed automatically (p. 139), so they pay for it: our reading.
   if (classId !== undefined && classId !== null && AUTO_SEALED.includes(classId) && !ids.includes("sealed")) ids.push("sealed");
@@ -63,6 +68,18 @@ export function buildingCost(record: BuildingRecord, catalog: Catalog): Building
       else add("Structure", perLevel * mods * cfStandard * s.levels * hexes, `${money(perLevel)} x ${String(tidy(mods))} x CF ${String(cfStandard)} x ${levelWord}${per}`);
     }
   } else unpriced.push({ name: "the structure", why: "the record has none" });
+  if (mobile !== undefined) {
+    const sys = mobileSystems(record);
+    const motive = mobileMotiveOf(mobile.motive);
+    const power = mobilePowerOf(mobile.power);
+    if (motive === undefined || sys === undefined || power === undefined) unpriced.push({ name: "the motive and power systems", why: "the record names a system the cost table does not know" });
+    else {
+      add("Motive system", motive.costPerCfMp * cfStandard * mobile.mp * hexes, `${money(motive.costPerCfMp)} x CF ${String(cfStandard)} x ${String(mobile.mp)} MP x ${String(hexes)} hexes`);
+      add(`${power.label} power system`, power.costPerTon * sys.powerTons, `${money(power.costPerTon)} x ${String(sys.powerTons)} t, fuel not included`);
+      if (sys.fuelTons > 0) add("Fuel", BUILDING_COST_B.fuelStoragePerTon * sys.fuelTons, `${money(BUILDING_COST_B.fuelStoragePerTon)} x ${String(sys.fuelTons)} t of fuel (our reading: the page's one fuel row, applied to the power system's fuel)`);
+    }
+    if (sys !== undefined && sys.linkageHexes.length > 0) unpriced.push({ name: "the modular structure linkage", why: "the page prints no price for it" });
+  }
   const armor = armorTons(record) * hexes;
   if (armor > 0) {
     const per = BUILDING_COST.armorPerTon[record.techBase === "clan" ? "clan" : "inner-sphere"];
