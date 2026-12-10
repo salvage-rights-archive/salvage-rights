@@ -11,6 +11,8 @@ import type { AeroRecord } from "../rules/aero";
 import { toAeroBlk } from "../rules/aero-blk";
 import { fighterOmni } from "../rules/aero-omni";
 import { toBaBlk } from "../rules/battlearmor/blk";
+import { toBuildingBlk } from "../rules/building/blk";
+import { newEmplacement } from "../rules/building/make";
 import { newBaRecord } from "../rules/battlearmor/record";
 import { loadCatalog } from "../rules/catalog";
 import { toInfantryBlk } from "../rules/infantry/blk";
@@ -21,6 +23,9 @@ import AeroEditorPage from "./aero/AeroEditorPage";
 import { AERO_EDITOR } from "./aero/routes";
 import { openAeroStorage } from "./aero/storage";
 import BaEditorPage from "./battlearmor/BaEditorPage";
+import BuildingEditorPage from "./building/BuildingEditorPage";
+import { BUILDING_EDITOR } from "./building/routes";
+import { openBuildingStorage } from "./building/storage";
 import { BA_EDITOR } from "./battlearmor/routes";
 import { openBaStorage } from "./battlearmor/storage";
 import HomePage from "./HomePage";
@@ -53,6 +58,7 @@ const omni = () => {
   if (!prime) throw new Error("no Prime");
   return toAeroBlk({ ...prime, quirks: [{ id: "combat_computer" }] }, catalog).text;
 };
+const bunker = () => toBuildingBlk(newEmplacement({ id: "x", editionId: "total-warfare", chassis: "Test", model: "Bunker", techBase: "clan", type: "medium", cf: 30, year: 3060 }), catalog).text;
 const unitOf = (type: string) => `<BlockVersion>\n1\n</BlockVersion>\n\n<UnitType>\n${type}\n</UnitType>\n\n<Name>\nTest Thing\n</Name>\n`;
 
 function renderClassic() {
@@ -63,6 +69,7 @@ function renderClassic() {
       { path: BA_EDITOR, element: <BaEditorPage /> },
       { path: INFANTRY_EDITOR, element: <InfantryEditorPage /> },
       { path: AERO_EDITOR, element: <AeroEditorPage /> },
+      { path: BUILDING_EDITOR, element: <BuildingEditorPage /> },
     ],
     { initialEntries: [HOME] },
   );
@@ -92,6 +99,7 @@ const FAMILIES = [
   { family: "ProtoMech", text: proto, open: openProtoStorage, editor: PROTO_EDITOR, title: "Testling P-1", edition: "total-warfare" },
   { family: "battle armor", text: armor, open: openBaStorage, editor: BA_EDITOR, title: "Testsuit B-1", edition: "total-warfare" },
   { family: "infantry platoon", text: platoon, open: openInfantryStorage, editor: INFANTRY_EDITOR, title: "Test Rifles I-1", edition: "total-warfare" },
+  { family: "gun emplacement", text: bunker, open: openBuildingStorage, editor: BUILDING_EDITOR, title: "Test Bunker", edition: "total-warfare" },
   { family: "aerospace fighter", text: plane, open: openAeroStorage, editor: AERO_EDITOR, title: "Testhawk A-1", edition: "tw-tm-so" },
 ] as const;
 
@@ -126,7 +134,7 @@ describe("Importing a MegaMekLab .blk file on the Classic home", () => {
     expect(screen.getByText("An OmniFighter is saved as a chassis, which does not keep the file's design quirks and file-only details. Keep the file if you need them.")).toBeTruthy();
   });
 
-  for (const [type, what] of [["HandheldWeapon", "handheld weapons"], ["GunEmplacement", "gun emplacements"], ["BuildingEntity", "buildings"]] as const) {
+  for (const [type, what] of [["HandheldWeapon", "handheld weapons"]] as const) {
     it(`says plainly that ${what} are not built, and saves nothing`, async () => {
       renderClassic();
       await choose(unitOf(type));
@@ -183,6 +191,6 @@ describe("Importing a MegaMekLab .blk file on the Classic home", () => {
     renderClassic();
     const field = await screen.findByLabelText("Import a MegaMekLab or Mordel file");
     const help = document.getElementById(field.getAttribute("aria-describedby") ?? "")?.textContent ?? "";
-    for (const words of ["combat vehicle", "Support Vehicle", "aerospace", "ProtoMech", "battle armor", "infantry", "Handheld weapons, gun emplacements and buildings are not built"]) expect(help).toContain(words);
+    for (const words of ["combat vehicle", "Support Vehicle", "aerospace", "ProtoMech", "battle armor", "infantry", "Handheld weapons are not built"]) expect(help).toContain(words);
   });
 });

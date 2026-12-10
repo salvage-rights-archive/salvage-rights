@@ -16,6 +16,8 @@ const classicRoutes: FamilyRoute[] = [
   { path: "vehicle-sheet", label: "Vehicle record sheet", section: "workshop", load: () => import("./ui/vehicle/VehicleSheetPage") },
   { path: "support-vehicle-editor", label: "Support vehicle editor", section: "workshop", load: () => import("./ui/support-vehicle/SvEditorPage") },
   { path: "support-vehicle-sheet", label: "Support vehicle record sheet", section: "workshop", load: () => import("./ui/support-vehicle/SvSheetPage") },
+  { path: "building-editor", label: "Gun emplacement editor", section: "workshop", load: () => import("./ui/building/BuildingEditorPage") },
+  { path: "building-sheet", label: "Gun emplacement record sheet", section: "workshop", load: () => import("./ui/building/BuildingSheetPage") },
   { path: "battlearmor-editor", label: "Battle armor editor", section: "workshop", load: () => import("./ui/battlearmor/BaEditorPage") },
   { path: "battlearmor-sheet", label: "Battle armor record sheet", section: "workshop", load: () => import("./ui/battlearmor/BaSheetPage") },
 ];

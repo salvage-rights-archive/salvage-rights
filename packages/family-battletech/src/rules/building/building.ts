@@ -5,6 +5,7 @@
 // A record keeps everything its file said, so that a file read and written comes back the same.
 import type { BuildingClassId, BuildingTypeId } from "../../data/building";
 import type { RulesLevel } from "../../data/chassis";
+import type { MobileSpec } from "../../data/mobile-structure";
 import type { UnitQuirk } from "../../data/quirks";
 import type { TechBase } from "../mech";
 import type { WeaponQuirkLine } from "../megamek/quirks";
@@ -29,6 +30,12 @@ export interface BuildingMount {
   pod?: boolean;
   /** A sized item's size (":SIZE:" in the file): a generator's tons, a cargo's tons. */
   size?: number;
+  /** A power generator (an id of POWER_GENERATORS in data/building.ts): it has no catalog row and weighs `size`. */
+  generator?: string;
+  /** Unspecified equipment (TO:AR p. 129): filler of `size` tons with no game effect; it has no catalog row. */
+  special?: "unspecified";
+  /** A weapon slaved to an automated fire control (TO:AR p. 131): no gunner, fixed Gunnery 5. Heavy, non-artillery weapons only. */
+  automated?: boolean;
   /** The standard ammunition row a special munition's bin stands for. */
   loadedAs?: string;
   /** The file's own name for the item, kept only where the name we would write for the row reads back as another row or munition (an
@@ -36,6 +43,23 @@ export interface BuildingMount {
   spelling?: string;
   /** Flags of the line we do not read (":DWP", ":Shots5#"), written back as they came. */
   flags?: string[];
+}
+
+/** A large door on a hexside of a hex (TO:AR p. 136): `height` in levels, 1 up to the building's height. A wall or fence door takes a whole hexside of its length. */
+export interface BuildingDoor {
+  id: string;
+  hex: string;
+  /** 0 to 5, the hexside (0 north, going clockwise). */
+  side: number;
+  height: number;
+}
+/** An industrial elevator in one hex (TO:AR p. 136): carries up to `capacity` tons between levels `from` and `to` (0 the ground level). */
+export interface BuildingElevator {
+  id: string;
+  hex: string;
+  capacity: number;
+  from: number;
+  to: number;
 }
 
 export interface BuildingStructure {
@@ -53,6 +77,21 @@ export interface BuildingStructure {
   hexes: string[];
   /** A crew the file sets; absent, MegaMek works it out. */
   crew?: number;
+  /** Large doors and industrial elevators: ours only (MegaMek files cannot hold them). */
+  doors?: BuildingDoor[];
+  elevators?: BuildingElevator[];
+  /** A bridge's surface: road, rail or MagLev (the p. 208 rows). */
+  surface?: string;
+  /** Where a subsurface building lies: underground or underwater, and the levels between the surface and its highest level (TO:AR p. 138). */
+  subsurface?: { environment: "underground" | "underwater"; depth: number };
+  /** Whether the building is military (officers in its crew, p. 130); absent, its classification decides. */
+  military?: boolean;
+  /** Hours of weapon use a day that its generator's fuel counts (TO:AR p. 133), 0 to 24. */
+  fuelHours?: number;
+  /** Structural options chosen (STRUCTURAL_OPTIONS ids in data/building.ts). MegaMek's files cannot hold them. */
+  options?: string[];
+  /** Present on a mobile structure (TO:AUE pp. 75-86): its motive system, power system, MP and range. Ours only: MegaMek has no mobile structure files. */
+  mobile?: MobileSpec;
   /** MegaMek's codes where our words do not hold them. */
   megamekCodes?: { classCode: number; typeCode: number };
 }
@@ -76,6 +115,8 @@ export interface BuildingRecord {
   uuid?: string;
   /** An emplacement's turret: MegaMek gives it one unless the file says otherwise. */
   turret?: boolean;
+  /** The complex the building belongs to: buildings of one complex share a tech base and may share a power generator (TO:AR pp. 126-127, 131-132). */
+  complex?: string;
   /** A building's structure; absent on an emplacement. */
   structure?: BuildingStructure;
   mounts: BuildingMount[];
