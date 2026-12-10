@@ -5,7 +5,7 @@
 //
 // MegaMek reads a tag the first time it appears and ignores its case. Its building files hold <height> twice (the fluff's and the building's), so
 // the reader here also takes the first.
-import { MEGAMEK_BUILDING_CLASSES, MEGAMEK_BUILDING_TYPES, MEGAMEK_WALL_TYPE, buildingClassOf } from "../../data/building";
+import { MEGAMEK_BUILDING_CLASSES, MEGAMEK_BUILDING_TYPES, MEGAMEK_WALL_TYPE, buildingClassOf, powerGeneratorByMegamek, powerGeneratorOf, structuralOptionOf } from "../../data/building";
 import type { BuildingClassId, BuildingTypeId } from "../../data/building";
 import type { RulesLevel } from "../../data/chassis";
 import type { Catalog, EquipmentRow } from "../catalog";
@@ -156,6 +156,12 @@ function convert(text: string, catalog: Catalog, editionId: string, newId: () =>
         const line = parseLine(raw);
         const where = levelBlock ? { location: levelBlock[2] ?? "", level: Number(levelBlock[1]) } : { location: "guns" };
         const marks = { ...(line.turret ? { turret: true } : {}), ...(line.pintle ? { pintle: true } : {}), ...(line.facing ? { facing: line.facing } : {}), ...(line.rear ? { rear: true } : {}), ...(line.pod ? { pod: true } : {}), ...(line.size === undefined ? {} : { size: line.size }), ...(line.flags.length > 0 ? { flags: line.flags } : {}) };
+        const generator = powerGeneratorByMegamek(line.name);
+        if (generator) {
+          mounts.push({ id: "", equipmentId: null, name: line.name, ...where, ...marks, generator: generator.id });
+          spelledAs.push(line.name);
+          continue;
+        }
         const row = look(line.name);
         const loadedAs = row?.kind === "ammunition" ? standardAmmoOf(line.name, row, catalog)?.id : undefined;
         mounts.push({ id: "", equipmentId: row?.id ?? null, name: row?.name ?? line.name, ...where, ...marks, ...(loadedAs === undefined || loadedAs === row?.id ? {} : { loadedAs }) });
@@ -238,7 +244,7 @@ function convert(text: string, catalog: Catalog, editionId: string, newId: () =>
     const againAs = again?.kind === "ammunition" ? standardAmmoOf(ours, again, catalog)?.id : undefined;
     if (again?.id !== m.equipmentId || (againAs === again?.id ? undefined : againAs) !== m.loadedAs) m.spelling = spelledAs[i] ?? m.name;
   });
-  const unknown = [...new Set(record.mounts.filter((m) => m.equipmentId === null).map((m) => m.name))];
+  const unknown = [...new Set(record.mounts.filter((m) => m.equipmentId === null && m.generator === undefined).map((m) => m.name))];
   if (unknown.length > 0) notes.push(`Not in our equipment table: ${unknown.join(", ")}.`);
   return { ok: true, record, notes };
 }
@@ -265,7 +271,8 @@ function writtenName(m: BuildingMount, row: EquipmentRow, record: BuildingRecord
 /** A mount as MegaMek's equipment line. */
 function lineOf(m: BuildingMount, record: BuildingRecord, catalog: Catalog): string {
   const row = m.equipmentId === null ? undefined : catalog.byId(m.equipmentId);
-  const name = m.spelling ?? (row ? writtenName(m, row, record, catalog) : m.name);
+  const generator = powerGeneratorOf(m.generator);
+  const name = m.spelling ?? (generator ? (generator.megamek === undefined ? m.name : `${generator.megamek} PowerGenerator`) : row ? writtenName(m, row, record, catalog) : m.name);
   const facing = m.facing ? ` (${m.facing})` : "";
   const marks = `${m.rear ? "(R) " : ""}${name}${facing}${m.turret ? "(ST)" : ""}${m.pintle ? "(PT)" : ""}`;
   const flags = [...(m.pod ? ["OMNI"] : []), ...(m.flags ?? []), ...(m.size === undefined ? [] : ["SIZE", decimal(m.size)])];
@@ -336,6 +343,11 @@ export function toBuildingBlk(record: BuildingRecord, catalog: Catalog): { fileN
   // An item with no row came from a MegaMek file under MegaMek's own name, so only the rows are checked.
   warnings.push(...commonWarnings(record.year, record.mounts.filter((m) => m.equipmentId !== null), catalog, text));
   warnings.push(...quirkWarnings(record.quirks ?? [], [], undefined));
+  for (const m of record.mounts) {
+    const generator = powerGeneratorOf(m.generator);
+    if (generator && generator.megamek === undefined) warnings.push(`MegaMek has no ${generator.label.toLowerCase()} power generator, so it is written under our name and MegaMek will not know it.`);
+  }
+  for (const id of s?.options ?? []) warnings.push(`MegaMek's files cannot hold ${structuralOptionOf(id)?.label.toLowerCase() ?? id}, so the file leaves it out.`);
   const fileName = `${[record.name.chassis, record.name.model].filter(Boolean).join(" ").replace(/[\\/:*?"<>|]/g, "_") || "building"}.blk`;
   return { fileName, text, warnings: [...new Set(warnings)] };
 }

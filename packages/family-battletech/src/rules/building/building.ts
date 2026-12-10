@@ -29,6 +29,8 @@ export interface BuildingMount {
   pod?: boolean;
   /** A sized item's size (":SIZE:" in the file): a generator's tons, a cargo's tons. */
   size?: number;
+  /** A power generator (an id of POWER_GENERATORS in data/building.ts): it has no catalog row and weighs `size`. */
+  generator?: string;
   /** The standard ammunition row a special munition's bin stands for. */
   loadedAs?: string;
   /** The file's own name for the item, kept only where the name we would write for the row reads back as another row or munition (an
@@ -53,6 +55,8 @@ export interface BuildingStructure {
   hexes: string[];
   /** A crew the file sets; absent, MegaMek works it out. */
   crew?: number;
+  /** Structural options chosen (STRUCTURAL_OPTIONS ids in data/building.ts). MegaMek's files cannot hold them. */
+  options?: string[];
   /** MegaMek's codes where our words do not hold them. */
   megamekCodes?: { classCode: number; typeCode: number };
 }

@@ -117,7 +117,7 @@ describe("reading an advanced building", () => {
       "?FUSION PowerGenerator@0.0,0.0,0.0/0 size 16",
       "lrm-5-clan@0.0,0.0,0.0/1 turret F",
     ]);
-    expect(notes.join(" ")).toMatch(/FUSION PowerGenerator/);
+    expect(notes.join(" ")).not.toMatch(/PowerGenerator/);
   });
 
   it("keeps fluff, weapon quirks and blocks it does not read", () => {
