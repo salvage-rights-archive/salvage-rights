@@ -60,6 +60,10 @@ const listed = (key: string) => listedLevel("equipment", key, ruleset());
 const part = (key: string) => listedLevel("part", key, ruleset());
 
 describe("BattleTech, Second Edition (1985)", () => {
+  it("lets a torso's rear armor reach twice its structure, as its front can, with no limit on the two together (p. 40)", () => {
+    expect(ruleset().rules?.rearArmorOwnMaximum).toEqual({ page: 40 });
+  });
+
   it("is offered, names its one 1985 book in both roles, and answers no Battle Value", () => {
     expect(edition().name).toBe(BOOK);
     expect(edition().books.map((row) => [row.role, row.title, row.printing])).toEqual([
