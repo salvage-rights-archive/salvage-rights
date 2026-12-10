@@ -39,6 +39,12 @@ describe("older editions", () => {
     expect(r.findings.map((f) => f.code)).toEqual(["edition"]);
     expect(r.findings[0]?.message).toMatch(/copy it to the current edition/);
   });
+  it("a record under either current edition is not refused", () => {
+    for (const editionId of ["tw-tm-so", "total-warfare", "bcr-tm"]) {
+      const base = { ...newAeroRecord({ id: "c", unitType: "aerospace-fighter", tons: 50, safeThrust: 5 }, "tw-tm-so"), editionId };
+      expect(convertAero(base, catalog).findings.map((f) => f.code)).not.toContain("edition");
+    }
+  });
 });
 
 describe("unit type and size class (pp. 91-92)", () => {

@@ -152,6 +152,13 @@ describe("a Land-Air 'Mech converts as a BattleMech and earns the LAM or BIM spe
     expect(body.card.move).toEqual([{ inches: 10, mode: "j" }]);
     expect(body.lamSpecial).toEqual({ code: "LAM", ground: 30, thrust: 5 });
   });
+  it("a LAM under either current edition (Total Warfare or the Core Rulebook, both with the TechManual) converts", () => {
+    for (const editionId of ["total-warfare", "bcr-tm"]) {
+      const body = convertBody({ ...lam("lam"), editionId }, catalog);
+      expect(body.findings.map((f) => f.code)).not.toContain("edition");
+      expect(body.lamSpecial).toEqual({ code: "LAM", ground: 30, thrust: 5 });
+    }
+  });
   it("an older edition's LAM is refused with a finding to copy it to the current edition first", () => {
     for (const editionId of ["manual-1987", "compendium-1990", "fourth-edition"]) {
       const body = convertBody({ ...lam("lam"), editionId }, catalog);
