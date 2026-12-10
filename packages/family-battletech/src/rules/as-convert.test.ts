@@ -257,12 +257,13 @@ describe("weapon damage by range (ASC pp. 99-110, errata v1.6)", () => {
     expect(damage(mech(60, 4, [{ ...item("medium-laser-is"), equipmentId: null, name: "Mystery Cannon" }])).findings[0]?.code).toBe("unknown-mount");
   });
 
-  it("rear-firing weapons are used only when they deliver more at every range", () => {
+  it("rear-firing weapons never replace the forward ones (ASC errata v1.6, p. 100, deletes the swap)", () => {
     const rear = (id: string) => ({ ...item(id, "CT"), rear: true as const });
     expect(sums(mech(50, 4, [item("medium-laser-is", "LA"), rear("small-laser-is")]))?.slice(0, 3)).toEqual([0.5, 0.5, 0]);
-    expect(sums(mech(50, 4, [item("small-laser-is", "LA"), rear("ppc-is")]))?.slice(0, 3)).toEqual([0.75, 1, 1]);
+    // the rear PPC out-damages the forward small laser at every range, and still is not used
+    expect(sums(mech(50, 4, [item("small-laser-is", "LA"), rear("ppc-is")]))?.slice(0, 3)).toEqual([0.3, 0, 0]);
     const mixed = damage(mech(50, 4, [item("large-laser-is", "LA"), rear("ppc-is")]));
-    expect(mixed.findings.map((f) => f.code)).toEqual(["rear-arc"]);
+    expect(mixed.findings.map((f) => f.code)).toEqual([]);
   });
 
   it("the table has the errata's values and every weapon id we map has a row", () => {
