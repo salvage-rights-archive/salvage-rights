@@ -314,3 +314,34 @@ export const AERO_PV_ARMOR = { fighterBase: 1.3, fighterPerThreshold: 0.1, fight
 /** The Defense Factor's Type and Feature Modifiers for an aerospace unit (errata v1.6 p. 140, 142): has Thrust +2, an airborne DropShip -2 (the errata's own example), a Large unit -1, stealth armor +1. */
 export const AERO_PV_DEFENSE_MODIFIERS = { thrust: 2, dropship: -2, large: -1, stealth: 1 };
 export const AERO_PV_LARGE = { capShare: { aerodyne: 0.25, spheroid: 0.2 }, divisor: { warship: 4, spheroidCraft: 4, jumpship: 3, station: 3, satellite: 3 }, thresholdSizeDivisor: 2 };
+
+// ---- Artillery on an aerospace unit (pp. 101, 111, 120, 143, errata v1.6) -----------------------------------------------------------------
+
+/**
+ * The artillery weapons (not the cannons) an aerospace unit can carry, by the code the ART ability takes (data/as-convert-specials.ts ARTILLERY_CODES): the heat
+ * (the p. 111 table) and the damage the errata v1.6 table gives (p. 111, "Update the Damage for all artillery weapons"). The errata prints one figure for the Arrow IV,
+ * Thumper and Sniper and two (impact point, mid-radius) for the Long Tom; no page says which of two an aerospace unit uses, so a weapon with two has `damage: null`
+ * and no Point Value factor is worked out for it.
+ */
+export const AERO_ARTILLERY: Record<string, { heat: number; damage: number | null; cite: AscCite; checked: "page" }> = {
+  AIS: { heat: 10, damage: 2, cite: asc(111, "v1.6"), checked: "page" },
+  AC: { heat: 10, damage: 2, cite: asc(111, "v1.6"), checked: "page" },
+  T: { heat: 6, damage: 1, cite: asc(111, "v1.6"), checked: "page" },
+  S: { heat: 10, damage: 2, cite: asc(111, "v1.6"), checked: "page" },
+  LT: { heat: 20, damage: null, cite: asc(111, "v1.6"), checked: "page" },
+};
+export const AERO_ARTILLERY_CITES = {
+  /** Artillery weapons are a special ability and add no damage, except an artillery cannon on an aerospace unit (p. 101). */
+  rule: asc(101),
+  /** The ART ability (p. 120). */
+  ability: asc(120),
+  /** The errata: artillery cannons give an aerospace unit no ART ability and count as standard damage (p. 143). */
+  cannons: asc(143, "v1.6"),
+};
+
+// ---- Explosive components and CASE (pp. 122-123, errata v1.6) ------------------------------------------------------------------------
+
+/** Capital and sub-capital weapon rows that use ammunition (a naval autocannon or Gauss, a mass driver, a sub-capital cannon; every capital missile too): a name test on the p. 114 row. */
+export const CAPITAL_AMMO_NAME = /Autocannon|Gauss|Mass Driver|Cannon/;
+export const AERO_EXPLOSIVE_CITE = asc(123, "v1.6");
+export const AERO_CASE_CITE = asc(122, "v1.6");

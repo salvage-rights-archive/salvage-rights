@@ -2,7 +2,7 @@
 // Aerospace Units" (p. 142, with the errata v1.6 replacement of its defensive steps) for aerospace and conventional fighters, and "...Large
 // Aerospace Craft" (p. 144, errata v1.6 for its Movement Factor) for Small Craft, DropShips, JumpShips, WarShips and space stations. The
 // figures are in data/as-convert-aero.ts. Ground units are rules/as-pv.ts; nothing here reads a record.
-import { AERO_PV_ARMOR, AERO_PV_BLANKET, AERO_PV_DEFENSE, AERO_PV_DEFENSE_MODIFIERS, AERO_PV_FORCE, AERO_PV_LARGE, AERO_PV_MOVEMENT, AERO_PV_OFFENSE, AERO_PV_PAGES } from "../data/as-convert-aero";
+import { AERO_ARTILLERY, AERO_PV_ARMOR, AERO_PV_BLANKET, AERO_PV_DEFENSE, AERO_PV_DEFENSE_MODIFIERS, AERO_PV_FORCE, AERO_PV_LARGE, AERO_PV_MOVEMENT, AERO_PV_OFFENSE, AERO_PV_PAGES } from "../data/as-convert-aero";
 import type { AscCite } from "../data/as-convert";
 import type { PointValue, PvFinding, PvLine } from "./as-pv";
 import type { AsArc, AsCard, AsDamage, AsSpecial } from "./as-unit";
@@ -99,7 +99,19 @@ function smallAero(card: AsCard, thrust: number, working: PvLine[], findings: Pv
     special += v;
     working.push({ rule: "offensive special: BT", detail: `Size ${fmt(card.size)} x (Move ${fmt(thrust)} x ${fmt(AERO_PV_OFFENSE.btMoveFactor)}) = ${fmt(v)}`, cite: AERO_PV_PAGES.offenseTable });
   }
-  if (card.specials.some((x) => x.code.startsWith("ART"))) findings.push({ code: "pv-artillery", message: "An artillery weapon adds its damage times 4 to the offense; the card does not hold the artillery weapon's damage, so we did not add it.", cite: AERO_PV_PAGES.offenseTable });
+  // Artillery: the damage of each artillery weapon times 4 (p. 143). The damage is the errata table's single figure; a weapon the table gives two figures is not guessed.
+  for (const art of card.specials.filter((x) => x.code.startsWith("ART"))) {
+    const family = art.code.slice(3);
+    const count = Number(art.values[0] ?? 1) || 1;
+    const figures = Object.hasOwn(AERO_ARTILLERY, family) ? AERO_ARTILLERY[family] : undefined;
+    if (figures === undefined) findings.push({ code: "pv-artillery-unknown", message: `The artillery ability ${art.raw} has no row in the artillery table we follow, so its Point Value factor is left out.`, cite: AERO_PV_PAGES.offenseTable });
+    else if (figures.damage === null) findings.push({ code: "pv-artillery-two-figures", message: `The errata artillery table gives the weapon behind ${art.raw} two damage figures (impact point and mid-radius) and no page says which an aerospace unit uses, so its factor (damage times 4) is left out of the Point Value.`, cite: figures.cite });
+    else {
+      const v = count * figures.damage * AERO_PV_OFFENSE.artxPerDamage;
+      special += v;
+      working.push({ rule: `offensive special: ${art.raw}`, detail: `${fmt(count)} weapon${count === 1 ? "" : "s"} x damage ${fmt(figures.damage)} x ${fmt(AERO_PV_OFFENSE.artxPerDamage)} = ${fmt(v)}`, cite: figures.cite });
+    }
+  }
   let blanket = AERO_PV_BLANKET.base;
   for (const [code, plus] of Object.entries(AERO_PV_BLANKET.plus)) if (find(card.specials, code)) blanket += plus;
   for (const code of AERO_PV_BLANKET.minus.codes) if (find(card.specials, code)) blanket -= AERO_PV_BLANKET.minus.each;
@@ -171,6 +183,7 @@ function largeAero(card: AsCard, thrust: number, working: PvLine[], findings: Pv
     offense = tidy(sub / divisor);
     working.push({ rule: `spheroid attack sub-total: standard and missile in every arc plus a fifth of the capital and sub-capital, divided by ${fmt(divisor)}`, detail: `(${fmt(std)} + ${fmt(cap)} x 0.2) / ${fmt(divisor)} = ${fmt(offense)}`, cite });
   }
+  if (card.specials.some((x) => x.code.startsWith("ART"))) findings.push({ code: "pv-artillery-large", message: "The artillery factor (damage times 4) is in the offensive special table for aerospace units, but the large-craft steps (p. 144) have no offensive special step, so an artillery weapon adds nothing to a large craft's Point Value.", cite });
   const move = movementFactor(thrust);
   working.push({ rule: "movement factor", detail: `${move.detail} = ${fmt(move.value)}`, cite: move.cite });
   const specials = defensiveSpecials(card, working);
