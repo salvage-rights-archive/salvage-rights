@@ -253,7 +253,7 @@ export const LORE: readonly LoreEntry[] = [
     title: "The Jendai",
     category: "polity",
     summary:
-      "The Imperium's fifth member species, met in 2301 when a Jendai ship came through the gate the first Morena settlers found. They taught humans to build gates and signed the treaty the Imperium rests on; they were jailors, and they burned K2-155d and dozens of worlds from orbit.",
+      "The Imperium's fifth member species, met in 2301 when a Jendai ship came through the gate the first Morena settlers found. They taught humans to build gates and signed the treaty the Imperium rests on; they were jailors, and they burned K2-155d and dozens of worlds from orbit; Guild Representative Chasach has since apologised to the three who faced the escaped prisoner on Vidako.",
     inPlay:
       "The setting's deepest secret: a treaty with an old, tired species that once killed worlds, and one prisoner it failed to kill.",
     chapters: [112, 148],
