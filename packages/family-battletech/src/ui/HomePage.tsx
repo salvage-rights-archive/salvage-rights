@@ -417,13 +417,16 @@ export default function HomePage() {
   const typed = { ...subject, unitType };
   const configurations = configurationChoices(typed, "");
   const configuration = configurationAvailable(draft.configuration, typed) ? draft.configuration : ((configurations[0]?.[0] ?? "biped") as NewMechOptions["configuration"]);
-  const limits = mechTypeOf({ unitType }).tonnage;
+  // The edition's own weight range, where its book prints one (Battledroids' 5 to 100 tons, p. 23), else the 'Mech type's.
+  const limits = ruleset.rules?.tonnage ?? mechTypeOf({ unitType }).tonnage;
   // Superheavy weights are offered where the type may be one, at Advanced rules (Experimental in its prototype years), in the Inner Sphere and in the body's years (hide, do not mark).
   const heavyPhase = superheavyPhase({ year: yearTyped, era: eraChosen?.id, editionId: edition, unitType, configuration, tons: SUPERHEAVY.minTons });
   const heavyOffered = mechTypeOf({ unitType }).superheavy === true && techBase === "inner-sphere" && heavyPhase !== null && levelAtLeast(level ?? "standard", levelIn(SUPERHEAVY.rulesLevel, heavyPhase));
   // A weight an older book allowed (Maximum Tech p. 64, plan 1998 task 6) is offered to a BattleMech that reaches Licensed non-canon.
   const apoWeights = unitType === "mech" && levelAtLeast(level ?? "standard", "licensed-noncanon") ? [...apocryphalIn(edition).keys()].filter((key) => key.startsWith("weight:")).map((key) => Number(key.slice("weight:".length))).filter((t) => Number.isFinite(t) && t > 0) : [];
-  const tonnages = [...new Set([...TONNAGES.filter((t) => t >= limits.min && t <= limits.max), ...apoWeights, ...(heavyOffered && configuration !== "lam" && configuration !== "bimodal-lam" ? Object.keys(SUPERHEAVY.structure.rows).map(Number) : [])])].sort((a, b) => a - b);
+  // The structure table's rows, plus the rows an edition's own book prints beyond it (Battledroids' 5-ton row, p. 24).
+  const editionWeights = Object.keys(ruleset.rules?.structure?.rows ?? {}).map(Number);
+  const tonnages = [...new Set([...TONNAGES.filter((t) => t >= limits.min && t <= limits.max), ...editionWeights, ...apoWeights, ...(heavyOffered && configuration !== "lam" && configuration !== "bimodal-lam" ? Object.keys(SUPERHEAVY.structure.rows).map(Number) : [])])].sort((a, b) => a - b);
   const tons = tonnages.includes(draft.tons) ? draft.tons : (tonnages.find((t) => t >= draft.tons) ?? tonnages.at(-1) ?? draft.tons);
 
   // The walking speeds the largest engine in the table allows at this tonnage.

@@ -484,7 +484,9 @@ function jumpCheck({ record, catalog }: CheckInput): Finding[] {
     );
   }
   const walk = walkMP(record);
-  if (walk !== null) {
+  // The book may print no cap on the jets at all (Battledroids p. 24: the Griffin walks 5 and jumps 6).
+  const capped = rulesetOf(record.editionId).rules?.jumpJet?.cap !== "none";
+  if (walk !== null && capped) {
     const run = Math.ceil(walk * 1.5);
     const over = standard[walk];
     if (over) out.push(finding("jump", "error", `${standard.length} standard jump jets are mounted; walking speed ${walk} allows at most ${walk}.`, { where: { mountId: over.id }, cite }));
