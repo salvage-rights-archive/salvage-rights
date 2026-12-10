@@ -454,6 +454,8 @@ export function unitIsKind(unit: AsUnit, kind: string): boolean {
   const aero = AS_UNIT_TYPES.some((t) => t.code === type && t.aerospace);
   const airborne = vtol || aero;
   if (kind === "non-aero") return !aero;
+  // Ground vehicles: combat and support vehicles that do not use the VTOL or WiGE movement types (ASCE errata v7.02, p. 20 of the sheet, Cross-Country).
+  if (kind === "ground-vehicle") return (type === "CV" || type === "SV") && !move.some((m) => m.mode === "v" || m.mode === "g");
   if (kind === "vtol") return vtol;
   if (kind === "airborne") return airborne;
   if (kind === "ground") return !airborne;

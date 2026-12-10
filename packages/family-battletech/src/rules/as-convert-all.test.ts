@@ -24,6 +24,12 @@ function mech(tons: number, walk: number, mounts: Mount[] = [], chassis: Partial
 const specialsOf = (record: MechRecord) => formatSpecials(convertClassicMech(record, catalog).unit.card.specials ?? []);
 
 describe("special abilities from equipment (ASC pp. 116-133, errata v1.6)", () => {
+  it("a 'Mech over 100 tons keeps LG and says why the errata's removed asterisk does not apply", () => {
+    const result = convertClassicMech(mech(105, 3), catalog);
+    expect(result.findings.some((f) => f.code === "superheavy-lg")).toBe(true);
+    expect(convertClassicMech(mech(100, 3), catalog).findings.some((f) => f.code === "superheavy-lg")).toBe(false);
+  });
+
   it.each([
     ["an ECM suite, a TAG and a probe", mech(50, 4, [item("guardian-ecm-suite-is"), item("tag-is"), item("beagle-active-probe-is")]), "ECM"],
     ["hardened armor", mech(50, 4, [], { armorType: "hardened" }), "CR"],

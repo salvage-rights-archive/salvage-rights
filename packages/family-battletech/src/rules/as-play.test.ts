@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { newAsUnit, parseSpecials, unitFindings } from "./as-unit";
 import type { AsCard } from "./as-unit";
-import { applyCrit, applyEndPhase, crippled, critKind, currentDamage, currentMove, currentTmm, fireControlModifier, isImmobile, motiveResult, newPlayState, stage, withdraws } from "./as-play";
+import { applyCrit, applyEndPhase, crippled, critKind, currentDamage, currentMove, currentSpecials, currentTmm, fireControlModifier, isImmobile, motiveResult, newPlayState, stage, withdraws } from "./as-play";
 import type { PlayState } from "./as-play";
 
 // Invented cards only.
@@ -24,6 +24,27 @@ describe("table state", () => {
     expect([s.armor, s.structure, s.staged.length, s.crits.weapon]).toEqual([0, 3, 0, 1]);
     expect(currentDamage(s, c)).toEqual({ s: { value: 2 }, m: { value: 2 }, l: { value: 0, minimal: true } });
     expect(applyEndPhase(stage(s, { damage: 9 }), c, { roll: rolls() }).state.destroyed).toBe(true);
+  });
+
+  it("a vehicle's engine hit halves in the order received among Weapon Hits and MP hits (ASCE errata v7.02, p. 51)", () => {
+    const v = card({ type: "CV", move: [{ inches: 5, mode: "h" }], damage: { s: { value: 3 }, m: { value: 3 }, l: { value: 1 } } });
+    const hit = (kinds: ("weapon" | "engine" | "mp")[]) => kinds.reduce((s, k) => applyCrit(s, v, k).state, newPlayState(v));
+    // damage 3: weapon then engine 3 -> 2 -> 1; engine then weapon 3 -> 1 -> 0*
+    expect(currentDamage(hit(["weapon", "engine"]), v).s).toEqual({ value: 1 });
+    expect(currentDamage(hit(["engine", "weapon"]), v).s).toEqual({ value: 0, minimal: true });
+    // Move 5: MP then engine 5 -> 2 -> 1; engine then MP 5 -> 2 -> 0
+    expect(currentMove(hit(["mp", "engine"]), v)[0]?.inches).toBe(1);
+    expect(currentMove(hit(["engine", "mp"]), v)[0]?.inches).toBe(0);
+  });
+
+  it("a Weapon Hit lowers the damage figures of the specials too, 1 to 0* and 0* to 0 (ASCE errata v7.02, p. 50)", () => {
+    const c = card({ specials: parseSpecials("LRM1/1/0*, IF2, FLK1/1/-, CASE") });
+    const none = newPlayState(c);
+    expect(currentSpecials(none, c)).toBe(c.specials);
+    const one = applyCrit(none, c, "weapon").state;
+    expect(currentSpecials(one, c).map((s) => s.raw)).toEqual(["LRM0*/0*/0", "IF1", "FLK0*/0*/-", "CASE"]);
+    const two = applyCrit(one, c, "weapon").state;
+    expect(currentSpecials(two, c).map((s) => s.raw)).toEqual(["LRM0/0/0", "IF0*", "FLK0/0/-", "CASE"]);
   });
 
   it("a critical check needs at least one point of damage (natural 12, ASCE errata v7.02, p. 45)", () => {

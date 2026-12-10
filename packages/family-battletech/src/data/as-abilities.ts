@@ -34,7 +34,8 @@ export const AS_SPAS: AsSpa[] = [
   spa("blood-stalker", "Blood Stalker", 2, 93),
   spa("cluster-hitter", "Cluster Hitter", 2, 93),
   spa("combat-intuition", "Combat Intuition", 3, 93),
-  spa("cross-country", "Cross-Country", 2, 93, { kinds: ["CV", "SV"] }),
+  // "Ground vehicles" (ASCE errata v7.02, Cross-Country p. 93): VTOL and WiGE vehicles are air vehicles and do not qualify.
+  spa("cross-country", "Cross-Country", 2, 93, { kinds: ["ground-vehicle"] }),
   spa("demoralizer", "Demoralizer", 3, 93),
   spa("dodge", "Dodge", 2, 95, { kinds: MECHS_PROTO }),
   spa("dust-off", "Dust-Off", 2, 95, { kinds: FLYERS }),
