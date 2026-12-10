@@ -142,7 +142,7 @@ export default function AeroHomePage() {
   const missing = draftMissing(draft);
   const canBuild = storage !== undefined && draft.chassis.trim() !== "" && draft.tons > 0 && ready && missing === "";
   // Omni is offered where the family says an OmniFighter may be built: an aerospace fighter, in an edition whose book has them (hidden elsewhere, never marked).
-  const omniOffered = fighterAllowed({ unitType: draft.unitType, editionId: draft.editionId }).ok;
+  const omniOffered = fighterAllowed({ unitType: draft.unitType, editionId: draft.editionId, techBase: draft.techBase }).ok;
   const build = async () => {
     if (!storage || !canBuild) return;
     const made = recordFromDraft(draft);

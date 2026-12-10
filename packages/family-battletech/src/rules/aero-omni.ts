@@ -191,9 +191,11 @@ const stepCite = (editionId: string, topic: OmniFighterTopic): string | undefine
  * Whether a fighter may be built Omni here: only an aerospace fighter (conventional fighters, Small Craft and DropShips may not, TechManual pp. 181, 183) and only in an edition whose book builds
  * OmniFighters (`FIGHTER_FIGURES.omni`: AeroTech 2, its Revised Edition and the current rules). The form, Make Omni and the check read this.
  */
-export function fighterAllowed(record: Pick<AeroRecord, "unitType" | "editionId">): Allowed {
+export function fighterAllowed(record: Pick<AeroRecord, "unitType" | "editionId"> & { techBase?: string }): Allowed {
   const omni = omniFighterOf(record.editionId);
   if (omni === undefined) return { ok: false, why: `${aeroEditionName(record.editionId)} has no rules for OmniFighters.` };
+  // The Compendium builds OmniFighters for the Clans only (p. 126); a tech base not yet chosen is let through.
+  if (omni.techBases !== undefined && record.techBase !== undefined && !omni.techBases.includes(record.techBase)) return { ok: false, why: `${aeroEditionName(record.editionId)} builds OmniFighters for the Clans only.`, cite: { book: omni.book, page: omni.page } };
   if (fighterKind(record) !== "aerospace") return { ok: false, why: "Only an aerospace fighter can be built as an OmniFighter; conventional fighters, Small Craft and DropShips cannot.", cite: { book: omni.book, page: omni.page } };
   return { ok: true };
 }
