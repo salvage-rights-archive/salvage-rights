@@ -234,6 +234,8 @@ export interface EditionRules {
   heat?: SheetHeat;
   /** The book's own sheet layout where it differs from the later sheets' (Battledroids): its warrior block, heat sink grid and critical chart marks. Absent: the later sheets'. */
   sheetOwn?: SheetOwn;
+  /** The tiers the book grades its game in, where it has them (Battledroids: Basic, Advanced, Expert). A record keeps the tier it is built at. Absent: the book has none. */
+  tiers?: PlayTiers;
   /** false: the book's sheet prints no technology base box (The BattleTech Compendium's sheet, p. 140). Absent: it prints one. */
   sheetTechBase?: false;
   /** true: the book's sheet prints a Pod Space line (The BattleTech Compendium's sheet, p. 140). Absent: it prints none. */
@@ -376,6 +378,13 @@ export interface FixedWeapon {
 
 /** A unit the edition's book prints ready to play, with no construction rules and no record sheet: its figures only (Battledroids' tanks, jeeps
  * and squad). The app builds no record from one; the list says what the book gives it. */
+/** A book's play tiers: each with the pages it prints on, what it adds (our words), and whether every section of it is optional. */
+export interface PlayTiers {
+  rows: { id: string; label: string; pages: string; adds: string; optional?: boolean }[];
+  /** The Basic tier's statistics table, and its printed page. */
+  statistics: { page: number };
+}
+
 export interface FixedUnit {
   id: string;
   /** As the book names it. */

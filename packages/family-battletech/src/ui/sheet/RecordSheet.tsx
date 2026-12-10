@@ -95,6 +95,12 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
           {mark}
         </text>
 
+        {facts.tier !== undefined && (
+          <text x={1090} y={198} fontSize={22} textAnchor="end" fill={INK} data-tier="" {...squeeze(facts.tier, 22, 560)}>
+            {facts.tier}
+          </text>
+        )}
+
         {facts.quirks && <QuirkLine line={facts.quirks.line} room={QUIRK_ROOM} />}
 
         <MechData rect={RECTS.mech} facts={facts} />

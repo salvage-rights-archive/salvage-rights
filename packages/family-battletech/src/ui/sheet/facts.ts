@@ -15,6 +15,7 @@ import { runChecks } from "../../rules/checks";
 import { asksLevels, rulesetOf } from "../../data/rulesets";
 import type { GameId } from "../../data/rulesets";
 import { alternativeRulesUsed } from "../../data/alternative-rules";
+import { basicStatisticsOf, tierOf } from "../../data/battledroids-tiers";
 import { jumpPackMP } from "../../rules/bv1";
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
 import { armorTypeAt, layout as buildLayout, locationName, mechTypeOf, patchworkActive, structurePoints, totalHeatSinks, walkMP, weights } from "../../rules/mech";
@@ -107,6 +108,8 @@ export interface SheetFacts {
   battleValueNote?: { full: string; short: string };
   /** The alternative rules the design uses (data/alternative-rules.ts), one line each with the earlier book and page and the level it is used at; `short` is the line under the armor diagram. Absent: none. */
   alternativeRules?: { full: string; short: string }[];
+  /** Under an edition whose book grades its game in tiers: the tier the design is built at, with its pages, and for a Basic droid the book table lists, its figures. Absent: no tiers. */
+  tier?: string;
   heatSinks: HeatSinkFacts;
   layout: Layout;
   /** What each ammunition slot of the critical table prints, by mount id. */
@@ -236,6 +239,11 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     full: `${rule.label} (${rule.book}, p. ${String(rule.page)}; ${levelRow(rule.level, ruleset).label})`,
     short: `Alternative rule: ${rule.short} (${levelRow(rule.level, ruleset).label})`,
   }));
+  const tiers = ruleset.rules?.tiers;
+  const tierRow = tiers?.rows.find((row) => row.id === tierOf(record, tiers));
+  const basic = tierRow?.id === "basic" ? basicStatisticsOf(record.name.chassis) : undefined;
+  const tier = tiers === undefined || tierRow === undefined ? undefined
+    : `Tier: ${tierRow.label} (${tierRow.pages})${basic === undefined ? "" : `. Basic Game Statistics, p. ${String(tiers.statistics.page)}: move ${String(basic.move)}, jump ${String(basic.jump ?? 0)}, armor ${String(basic.armor)}, damage ${String(basic.contact)} contact, ${String(basic.short)} short, ${String(basic.medium)} medium, ${basic.long === null ? "none" : String(basic.long)} long`}`;
   // An OmniMech configuration prints the level of its contents, never below Standard; the base prints its pod space where a Battle Value would go.
   const total = isBase ? weights(record, catalog.factsOf).total : null;
   // The sheet's Pod Space line: the tons an OmniMech base leaves for its pods, where the book prints one (p. 140).
@@ -274,6 +282,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     ...(computed?.levelThreeNote === undefined || computed.levelTwoTotal === undefined ? {} : { battleValueNote: { full: computed.levelThreeNote, short: `At Level Two ${computed.levelTwoTotal.toLocaleString("en-US")}` } }),
     ...(engineHeat === undefined ? {} : { engineHeatNote: engineHeat }),
     ...(alternative.length === 0 ? {} : { alternativeRules: alternative }),
+    ...(tier === undefined ? {} : { tier }),
     heatSinks: {
       line: `${label} Heat Sinks: ${counts} (${dissipation})`,
       summary: `${label}, ${counts} (${dissipation})`,
