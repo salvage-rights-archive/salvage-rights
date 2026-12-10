@@ -110,6 +110,36 @@ export function hexDisc(radius: number): string[] {
   return out.map(formatHex);
 }
 
+/** The hex at `centre` and every hex within `radius` of it, the centre first. */
+export function discAround(centre: string, radius: number): string[] {
+  const c = parseHex(centre);
+  if (c === undefined) return [centre];
+  return hexDisc(radius).map((h) => {
+    const a = parseHex(h);
+    return a === undefined ? h : formatHex({ q: c.q + a.q, r: c.r + a.r });
+  });
+}
+
+/** `count` hexes in a straight line from `start` going out through `side`, the start first; undefined where a step leaves the map. */
+export function lineFrom(start: string, side: number, count: number): string[] | undefined {
+  const out = [start];
+  for (let i = 1; i < count; i += 1) {
+    const next = neighbour(out[i - 1] ?? start, side);
+    if (next === undefined) return undefined;
+    out.push(next);
+  }
+  return out;
+}
+
+/** Whether the hexes are consecutive in one straight line (in any order). */
+export function inLine(hexes: readonly string[]): boolean {
+  if (hexes.length < 2) return true;
+  return hexes.some((start) => [0, 1, 2, 3, 4, 5].some((side) => {
+    const line = lineFrom(start, side, hexes.length);
+    return line !== undefined && line.every((h) => hexes.some((x) => sameHex(x, h)));
+  }));
+}
+
 /** The hexes of a compact shape of `count` hexes around the origin (a new building's default). */
 export const compactShape = (count: number): string[] => hexDisc(Math.max(1, Math.ceil(Math.sqrt(Math.max(1, count))))).slice(0, Math.max(1, count));
 

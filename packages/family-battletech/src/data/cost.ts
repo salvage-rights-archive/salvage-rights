@@ -318,6 +318,13 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     },
   },
   {
+    // TO:AUE p.219 (Heavy Weapons and Equipment Construction Data): flight deck 1,000,000 an item, helipad 200,000 an item, landing deck 500,000 for each hex it covers (the table's
+    // "500,000xHX"; the row weighs 500 tons a hex, so 1,000 a ton on the weight the building reads)
+    cite: { book: TO, page: 219 },
+    checked: "page",
+    prices: { "flight-deck": 1_000_000, helipad: 200_000, "landing-deck": { perWeight: 1_000 } },
+  },
+  {
     // TO:AUE p.223: the turrets cost a rate for each ton of the turret itself (xIT; the sponson pair is for both sponsons); the sub-capital cannons, lasers and missiles
     // (the ammunition price beside the cannons and missiles is not kept); the VTOL jet booster is 10,000 an engine rating point; the satellite imagers and the VTOL mast
     // mount; a reusable drop chute costs twice the chute it is made from (1,000, 3,000 and 5,000)
