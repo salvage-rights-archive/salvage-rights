@@ -6,7 +6,7 @@
 // bought at the price list's price a ton (the list's weapon prices are "unloaded", and Maximum Tech, Revised prints costs that include the rounds), and there is no OmniVehicle factor, which p. 150
 // does not print.
 import { quirksOffered, reputationFactor } from "../quirks";
-import { ARMOR_COST, ENGINE_COST } from "../../data/cost";
+import { ARMOR_COST, ENGINE_COST, NON_FUSION_ENGINES } from "../../data/cost";
 import { rowOffered, rulesetOf } from "../../data/rulesets";
 import { COST_FORMULA_CITE, VEHICLE_CHASSIS_COST, VEHICLE_COST } from "../../data/vehicle";
 import type { BookPage } from "../../data/vehicle";
@@ -68,8 +68,8 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
   if (edition && !edition.rules.engines.includes(record.engine.type) && !level3Engine) unpriced.push({ name: "the engine", why: `${edition.book.book} does not list it` });
   else if (rating === null || perRating === undefined) unpriced.push({ name: "the engine", why: perRating === undefined ? "the cost table has no such engine" : "its rating is not known" });
   else add("Engine", (perRating * rating * record.tons) / VEHICLE_COST.engineDivisor, `${money(perRating)} x ${String(rating)} x ${String(record.tons)} / ${String(VEHICLE_COST.engineDivisor)}`);
-  // Heat sinks: a fusion engine's first ten are free; with any other engine every sink is paid for.
-  const paid = Math.max(0, record.heatSinks.count - freeHeatSinks(record));
+  // Heat sinks: the cost table frees a fusion engine's first ten (TechManual p. 279: "with fusion engine ... over 10"); with any other engine, the fission and fuel cell engines that give sinks no weight included, every sink is paid for.
+  const paid = Math.max(0, record.heatSinks.count - (NON_FUSION_ENGINES.includes(record.engine.type) ? 0 : freeHeatSinks(record)));
   if (paid > 0) add("Heat sinks", VEHICLE_COST.heatSinkEach * paid, `${money(VEHICLE_COST.heatSinkEach)} x ${String(paid)}`);
   // The advanced armor types are priced per ton as the 'Mech table prices them (TO:AUE p. 217, IO:AE p. 215).
   // Patchwork armor is priced by location: each type's tons at that type's price (Maximum Tech p. 75; the weight is worked per location, `armorTonsByType`).
