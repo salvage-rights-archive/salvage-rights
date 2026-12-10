@@ -130,7 +130,8 @@ const RESTRICTIONS: Record<string, Test> = {
   nimble_jumper: [(s) => s.facts.tons > 55 || (s.facts.jump ?? 0) === 0 || (s.facts.jump ?? 0) < (s.facts.walk ?? 0), "Nimble Jumper is for light and medium 'Mechs with at least as much Jumping MP as Walking MP."],
   compact_mech: [(s, has) => s.facts.tons > 55 || !has("low_profile"), "Compact 'Mech needs Narrow/Low Profile and no more than 55 tons."],
   oversized: [(s) => s.facts.tons < 60, "Oversized is for units of 60 tons or more."],
-  cramped_cockpit: [(s) => /small/.test(s.facts.cockpit ?? ""), "Cramped Cockpit cannot be taken with a small cockpit."],
+  // An interface cockpit may not take Cramped Cockpit (IO:AE p. 110, errata v3.01; the same sentence no longer names the Rumble Seat).
+  cramped_cockpit: [(s) => /small|interface/.test(s.facts.cockpit ?? ""), "Cramped Cockpit cannot be taken with a small cockpit or an interface cockpit."],
   rumble_seat: [(s) => s.facts.tons < 40, "Rumble Seat is not for light units."],
   directional_torso_mount_360: [(s) => s.facts.quad !== true, "The 360-degree Directional Torso Mount is for quad 'Mechs only."],
   barrel_fists_la: barrel("LA", "Barrel Fist (left arm)"),

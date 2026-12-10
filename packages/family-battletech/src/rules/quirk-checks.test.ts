@@ -56,7 +56,11 @@ describe("quirk findings", () => {
     expect(warnings(mech(["compact_mech"], { tons: 40 }))).toContain("Compact 'Mech needs Narrow/Low Profile and no more than 55 tons.");
     expect(warnings(mech(["compact_mech", "low_profile"], { tons: 40 }))).toEqual([]);
     expect(warnings(mech(["oversized"], { tons: 55 }))).toContain("Oversized is for units of 60 tons or more.");
-    expect(warnings(mech(["cramped_cockpit"], { chassis: { ...bipedRecord().chassis, cockpit: "small" } }))).toContain("Cramped Cockpit cannot be taken with a small cockpit.");
+    expect(warnings(mech(["cramped_cockpit"], { chassis: { ...bipedRecord().chassis, cockpit: "small" } }))).toContain("Cramped Cockpit cannot be taken with a small cockpit or an interface cockpit.");
+    // IO:AE errata v3.01 (p. 110): an interface cockpit bars Cramped Cockpit, and the Rumble Seat is no longer named.
+    const interfaceMech = (id: string) => mech([id], { chassis: { ...bipedRecord().chassis, cockpit: "interface" } });
+    expect(warnings(interfaceMech("cramped_cockpit"))).toContain("Cramped Cockpit cannot be taken with a small cockpit or an interface cockpit.");
+    expect(warnings(interfaceMech("rumble_seat"))).not.toContain("Cramped Cockpit cannot be taken with a small cockpit or an interface cockpit.");
     expect(warnings(mech(["directional_torso_mount_360"]))).toContain("The 360-degree Directional Torso Mount is for quad 'Mechs only.");
     expect(warnings(mech(["barrel_fists_la"]))).toContain("Barrel Fist (left arm) needs an arm with a lower arm actuator and no hand.");
     expect(warnings(mech(["barrel_fists_la"], { arms: { LA: { lowerArm: true, hand: false } } }))).toEqual([]);
