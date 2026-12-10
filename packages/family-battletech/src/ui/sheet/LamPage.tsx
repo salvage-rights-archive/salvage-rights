@@ -1,0 +1,153 @@
+// A Land-Air 'Mech's three modes (rules/lam-modes.ts): the figures each mode works out to, and the book's own play text for them. It is the second sheet of the
+// record (a printed page of its own) and, as `LamModesBody`, the editor's panel. A borrowed rule says so: the 'Mech is apocryphal where the book prints none.
+import { lamModes } from "../../rules/lam-modes";
+import type { LamModes } from "../../rules/lam-modes";
+import type { Catalog } from "../../rules/catalog";
+import type { MechRecord } from "../../rules/mech";
+
+/** Where the figures come from: the book, or the older book an edition without Land-Air 'Mech rules borrows from. */
+export function lamSource(modes: LamModes, editionName: string): string {
+  if (modes.borrowed) return `${editionName} prints no Land-Air 'Mech rules, so this 'Mech is apocryphal here and uses the rules of ${modes.book}.`;
+  return `The rules of ${modes.book}.`;
+}
+
+export function LamModesBody({ modes, editionName, level = 3 }: { modes: LamModes; editionName: string; level?: 2 | 3 }) {
+  const Heading = level === 2 ? "h3" : "h4";
+  return (
+    <>
+      <p className="bt-hint" data-lam-source="">
+        {lamSource(modes, editionName)}
+      </p>
+      {modes.blocks.map((block) => (
+        <section key={block.mode} aria-label={`${block.mode} mode`} data-lam-mode={block.mode}>
+          <Heading>{`${block.mode} mode (p. ${String(block.page)})`}</Heading>
+          <table className="bt-table">
+            <tbody>
+              {block.figures.map((figure) => (
+                <tr key={figure.label}>
+                  <th scope="row">{figure.label}</th>
+                  <td>{figure.value}</td>
+                  <td>{figure.how ?? ""}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      ))}
+      <Heading>{`What the book prints for the modes`}</Heading>
+      {modes.text.map((mode) => (
+        <section key={mode.mode} aria-label={`${mode.mode}, the book's text`}>
+          <Heading>{`${mode.mode} (p. ${String(mode.page)})`}</Heading>
+          <dl className="bt-calc__rows">
+            {mode.figures.map(([what, figure]) => (
+              <div key={what}>
+                <dt>{what}</dt>
+                <dd>{figure}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      ))}
+      {modes.bays.length > 0 && (
+        <section aria-label="Bomb bays" data-lam-bays="">
+          <Heading>{"Bomb bays (p. 105)"}</Heading>
+          <table className="bt-table">
+            <thead>
+              <tr>
+                <th scope="col">Bay</th>
+                <th scope="col">Carries</th>
+                <th scope="col">A critical hit to it</th>
+              </tr>
+            </thead>
+            <tbody>
+              {modes.bays.map((bay, i) => (
+                <tr key={bay.mountId}>
+                  <th scope="row">{`Bay ${String(i + 1)}`}</th>
+                  <td>{bay.ordnance}</td>
+                  <td>{bay.effect}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      )}
+      {modes.tables.map((table) => (
+        <section key={table.title} aria-label={table.title} data-lam-table={table.title}>
+          <Heading>{`${table.title} (p. ${String(table.page)})`}</Heading>
+          <table className="bt-table">
+            <thead>
+              <tr>
+                {table.head.map((cell) => (
+                  <th key={cell} scope="col">
+                    {cell}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {table.rows.map((row) => (
+                <tr key={row.join("|")}>
+                  {row.map((cell, i) =>
+                    i === 0 ? (
+                      <th key={i} scope="row">
+                        {cell}
+                      </th>
+                    ) : (
+                      <td key={i}>{cell}</td>
+                    ),
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {(table.notes ?? []).map((note) => (
+            <p key={note} className="bt-hint">
+              {note}
+            </p>
+          ))}
+        </section>
+      ))}
+      {modes.alpha.length > 0 && (
+        <section aria-label="Alpha Strike and BattleForce" data-lam-alpha="">
+          <Heading>{"Alpha Strike and BattleForce"}</Heading>
+          <dl className="bt-calc__rows">
+            {modes.alpha.map((rule) => (
+              <div key={rule.title}>
+                <dt>{`${rule.title} (${rule.cite})`}</dt>
+                <dd>{rule.text}</dd>
+              </div>
+            ))}
+          </dl>
+          <ul>
+            {modes.alphaNotPrinted.map((line) => (
+              <li key={line}>{`Not printed: ${line}`}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {modes.notPrinted.length > 0 && (
+        <section aria-label="Not printed" data-lam-not-printed="">
+          <Heading>{"Not printed in this book"}</Heading>
+          <ul>
+            {modes.notPrinted.map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </>
+  );
+}
+
+/** The record sheet's second page, for a Land-Air 'Mech alone. */
+export default function LamPage({ record, catalog, title, editionName }: { record: MechRecord; catalog: Catalog; title: string; editionName: string }) {
+  const modes = lamModes(record, catalog);
+  if (modes === undefined) return null;
+  return (
+    <section className="bt-lampage" aria-label={`${title}: Land-Air 'Mech modes`}>
+      <h2>{`${title}: Land-Air 'Mech modes`}</h2>
+      <LamModesBody modes={modes} editionName={editionName} level={2} />
+      <p className="bt-quirkpage__source">Not an official record sheet. Made with Salvage Rights, an unofficial fan project.</p>
+    </section>
+  );
+}

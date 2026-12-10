@@ -314,7 +314,7 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
     ? undefined
     : lam === undefined
       ? configCost
-      : { conversion: lam.costFactor, cite: { book: rulesetOf(record.editionId).rules?.book ?? LAM.cite.book, page: lam.costPage }, checked: "page" };
+      : { conversion: lam.costFactor, cite: { book: lam.borrowedFrom ?? rulesetOf(record.editionId).rules?.book ?? LAM.cite.book, page: lam.costPage }, checked: "page" };
   const { items, unknown } = equipmentItems(record, catalog);
 
   // Cockpit, life support, sensors, musculature
