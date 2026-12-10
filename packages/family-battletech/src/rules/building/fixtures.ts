@@ -1,5 +1,6 @@
 // Made-up gun emplacements for the tests, built by hand (no file of anyone's is copied).
 import type { BuildingMount, BuildingRecord } from "./building";
+import { compactShape } from "./layout";
 
 export const HEX = "0.0,0.0,0.0";
 
@@ -67,5 +68,36 @@ export function building(init: { classification: NonNullable<BuildingRecord["str
     structure: { classification: init.classification, type: init.type, levels: init.levels ?? 1, cf: init.cf, armor: init.armor ?? 0, hexes: init.hexes ?? [HEX], ...(init.options ? { options: init.options } : {}), ...(init.extra ?? {}) },
     mounts: init.mounts ?? [],
     notes: {},
+  };
+}
+
+/** A mobile structure, built by hand for the tests: a compact shape of `hexes` hexes (nearest the centre first), the motive and power systems as given. */
+export function mobileStructure(init: {
+  classification: "standard" | "hangar" | "fortress";
+  type: NonNullable<BuildingRecord["structure"]>["type"];
+  cf: number;
+  levels: number;
+  hexes: number;
+  motive: "ground" | "air" | "naval" | "submersible";
+  power: "steam" | "ice" | "fuel-cell" | "fission" | "fusion";
+  mp: number;
+  armor?: number;
+  techBase?: BuildingRecord["techBase"];
+  mounts?: BuildingMount[];
+  mobile?: Partial<NonNullable<NonNullable<BuildingRecord["structure"]>["mobile"]>>;
+}): BuildingRecord {
+  return {
+    ...building({ classification: init.classification, type: init.type, cf: init.cf, levels: init.levels, hexes: compactShape(init.hexes), armor: init.armor ?? 0, techBase: init.techBase ?? "inner-sphere", mounts: init.mounts ?? [] }),
+    id: "test-mobile",
+    name: { chassis: "Test Mobile Structure", model: "" },
+    structure: {
+      classification: init.classification,
+      type: init.type,
+      levels: init.levels,
+      cf: init.cf,
+      armor: init.armor ?? 0,
+      hexes: compactShape(init.hexes),
+      mobile: { motive: init.motive, power: init.power, mp: init.mp, ...(init.mobile ?? {}) },
+    },
   };
 }
