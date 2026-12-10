@@ -3,6 +3,7 @@
 // (or of its engine's weight, or of a size the player chose), a rounding rule and optional extras, so a new ratio item is
 // a table entry, not a function. The few that read other mounts or a printed band are plain functions. Pure; nothing throws.
 import { CONTROL_SYSTEM_WEIGHTS, controlSystemTons } from "../data/control-systems";
+import { rulesetOf } from "../data/rulesets";
 import { bodyOf, engineRatingOf, engineTons } from "./mech";
 import type { Catalog, EquipmentRow } from "./catalog";
 import { HEAT_SINK_RULES } from "../data/chassis";
@@ -46,7 +47,8 @@ function directFireTons(record: MechRecord, catalog: Catalog): number {
   return total;
 }
 
-const jumpJet: Formula = (_row, record) => (record.tons <= 55 ? 0.5 : record.tons <= 85 ? 1 : 2);
+/** The weight of a jump jet: the Jump Jets Table's bands (TechManual p. 51), or the one figure an edition prints at every tonnage (Battledroids, p. 24). */
+const jumpJet: Formula = (_row, record) => rulesetOf(record.editionId).rules?.jumpJet?.tonsPerMp ?? (record.tons <= 55 ? 0.5 : record.tons <= 85 ? 1 : 2);
 
 const SCALED: Record<string, Scaled> = {
   // MASC (TechManual p. 52): 5 percent of the tonnage (Inner Sphere) or 4 percent (Clan), rounded normally; slots the same.

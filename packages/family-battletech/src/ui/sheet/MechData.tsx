@@ -115,7 +115,7 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
   // An edition that marks no rules level has no line for it, and what is below moves up into its place.
   const up = facts.level === undefined && !facts.frankenmech ? 26 : 0;
   // The book's sheet prints a Pod Space line above its AMMO fields (The BattleTech Compendium, p. 140).
-  const lines = [...(facts.podSpace === undefined ? [] : [`Pod Space: ${facts.podSpace}`]), ...(facts.ammo === undefined ? [] : wrap(`Ammo: ${facts.ammo}`, 22, 590))];
+  const lines = [...(facts.specialRules === undefined ? [] : [`${facts.specialRules.title}:`, ...facts.specialRules.lines.flatMap((line) => wrap(line, 22, 590))]), ...(facts.podSpace === undefined ? [] : [`Pod Space: ${facts.podSpace}`]), ...(facts.ammo === undefined ? [] : wrap(`Ammo: ${facts.ammo}`, 22, 590))];
   const linesTop = y + rect.h - 84 - lines.length * 26;
   return (
     <Frame rect={rect} title="'MECH DATA">

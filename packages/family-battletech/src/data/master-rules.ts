@@ -8,7 +8,7 @@ import { MASTER_RULES_REVISED_UNITS } from "./master-rules-units";
 import type { EditionUnits } from "./master-rules-units";
 import type { RulesLevel, StructureRow } from "./chassis";
 import type { TechBase } from "../rules/mech";
-import type { SheetHeat } from "./sheet";
+import type { SheetHeat, SheetOwn } from "./sheet";
 
 /** How the book builds a combat vehicle where it differs from TechManual (pp. 126-129, and the Equipment chapter's "Vehicles" paragraphs). The vehicle code reads this through
  * `rulesetOf(record.editionId).rules?.vehicle`; a ruleset with none keeps the current code. Each "our reading" is stated where the figure is used (rules/vehicle/vehicle.ts). */
@@ -232,6 +232,12 @@ export interface EditionRules {
   /** The book's own heat scale, where it prints one (Fourth Edition, r.p32): the sheet prints its rows and stops where the book does, with no Overflow box.
    * Absent: the current editions' (`SHEET_HEAT`, data/sheet.ts). */
   heat?: SheetHeat;
+  /** The book's own sheet layout where it differs from the later sheets' (Battledroids): its warrior block, heat sink grid and critical chart marks. Absent: the later sheets'. */
+  sheetOwn?: SheetOwn;
+  /** The tiers the book grades its game in, where it has them (Battledroids: Basic, Advanced, Expert). A record keeps the tier it is built at. Absent: the book has none. */
+  tiers?: PlayTiers;
+  /** The rules a four-legged walker has under a book that prints some without printing its construction (the kit box backs of Battledroids). Absent: none are printed. */
+  quad?: QuadRules;
   /** false: the book's sheet prints no technology base box (The BattleTech Compendium's sheet, p. 140). Absent: it prints one. */
   sheetTechBase?: false;
   /** true: the book's sheet prints a Pod Space line (The BattleTech Compendium's sheet, p. 140). Absent: it prints none. */
@@ -259,14 +265,23 @@ export interface EditionRules {
    * sets no least weight for the parts and says only that the total may not exceed the tonnage (Fourth Edition p. 40). */
   underweight: { level: "error" | "note"; page: number };
   /** The least ammunition a weapon that uses some must carry: a ton, half a ton for a machine gun (p. 120). `perWeapon` where the book asks
-   * it of each weapon rather than of each kind of weapon, so two launchers need two tons (BattleTech, Second Edition p. 39). */
-  minimumAmmo: { tons: number; machineGunTons: number; page: number; perWeapon?: true };
+   * it of each weapon rather than of each kind of weapon, so two launchers need two tons (BattleTech, Second Edition p. 39); `false` where a book
+   * derives the least of each weapon from the base and its own book shares one ton among the launchers (Battledroids p. 25). */
+  minimumAmmo: { tons: number; machineGunTons: number; page: number; perWeapon?: boolean };
   /** The rows of the Internal Structure Table this book prints differently from the shared one, with its page (BattleTech, Second Edition
    * prints 15 boxes for a 60 ton 'Mech's legs and 14 for a 65 tonner, its passing table p. 38). Absent: the shared table holds. */
   structure?: { page: number; rows: Record<number, Partial<StructureRow>> };
   /** How many of its free heat sinks the engine holds, where the book prints a count rather than the rating / 25 rule of the later books:
-   * the Second Edition's engine holds all ten (p. 39). Absent: the rating / 25 rule holds. */
+   * the Second Edition's engine holds all ten (p. 39), and Battledroids' engine holds none, so each sink takes a slot (pp. 24-25). Absent: the
+   * rating / 25 rule holds. */
   sinksInEngine?: number;
+  /** The jump jet's weight for each Jumping MP where the book gives one figure at every tonnage rather than the Jump Jets Table's bands, and where
+   * it caps the jets at the walking speed: Battledroids prints half a ton a jet for every tonnage, with no cap (p. 24). `cap: "none"` leaves the
+   * check's walking-speed limit out. Absent: the bands (TechManual p. 51) and the walking-speed cap. */
+  jumpJet?: { tonsPerMp: number; page: number; cap?: "none" };
+  /** The weight of an engine rating the book prints differently from the shared Engine Table, by rating: Battledroids prints 6.5 tons for its 170
+   * engine where the table prints 6 (p. 23). Absent: the shared table holds. */
+  engineWeight?: Record<number, number>;
   /** Special munitions that name no launcher family (`feeds` does that for the missile rounds): the weapons each may stand in for, by catalog id stem, and the page. The check counts
    * a weapon's own standard bins first, then shares these out, a ton to one kind of weapon at most. */
   munitionFills: { ammo: string[]; fills: string[]; page: number }[];
@@ -331,6 +346,13 @@ export interface EditionRules {
    * (plan fourth-edition, task 3), the Third Edition's fourteen (plan third-edition, task 5) and the Rules of Warfare's nineteen. Absent:
    * the edition prints none. */
   readyMade?: readonly ReadyMadeDesign[];
+  /** The designs the edition prints outside its own book's ready-made list, as figures a screen sorts and shows apart from that list: the
+   * Battledroids' Merlin worked example (in the book), the SPI-5R Spider of Game News #3 and the six biped sheets on the 1984 TCI kit-box backs.
+   * `official: false` where the publisher did not print the design in one of its own books. Absent: the edition prints none outside its list. */
+  otherDesigns?: readonly ReadyMadeDesign[];
+  /** The fixed units the edition's book prints with no construction rules and no record sheet, as figures a screen sorts and shows: Battledroids'
+   * three tanks, two jeeps and one squad (pp. 22-23). Absent: the book prints none. */
+  fixedUnits?: readonly FixedUnit[];
 }
 
 /** A one-page fighter system, as the Rules of Warfare prints it (p. 70): a weight class fixes the armor, the item tons and the bombs, and
@@ -344,6 +366,61 @@ export interface EditionFighterRules {
   ammoTons: number;
   /** Items the system does not assign, by catalog id stem: its heat sinks, control components "and other such items" (p. 70). */
   noParts: readonly { what: string; stems: readonly string[] }[];
+}
+
+/** A weapon a fixed unit carries: the name the book gives it, the shots it has, how many of it, and the arc it fires in. */
+export interface FixedWeapon {
+  name: string;
+  shots: number;
+  /** The number of this weapon the unit carries (the Scorpion's three launchers). Absent: one. */
+  count?: number;
+  /** "front": the three hexes before it and its own hex; "turret": a turret that fires in any direction; "any": any direction. */
+  arc?: "front" | "turret" | "any";
+}
+
+/** A unit the edition's book prints ready to play, with no construction rules and no record sheet: its figures only (Battledroids' tanks, jeeps
+ * and squad). The app builds no record from one; the list says what the book gives it. */
+/** The special rules printed for four-legged walkers, and the source they are printed in (a box back, page 1, where the edition's own book has none). */
+export interface QuadRules {
+  cite: { book: string; page: number };
+  /** Hits and critical hits on an arm count as leg hits and leg criticals. */
+  armsAsLegs: true;
+  /** The walker may not jump. */
+  noJump: true;
+  /** The walker may not punch. */
+  noPunch: true;
+  /** The modifier it takes on the Falling and Standing Table. */
+  fallingBonus: number;
+}
+
+/** A book's play tiers: each with the pages it prints on, what it adds (our words), and whether every section of it is optional. */
+export interface PlayTiers {
+  rows: { id: string; label: string; pages: string; adds: string; optional?: boolean }[];
+  /** The Basic tier's statistics table, and its printed page. */
+  statistics: { page: number };
+}
+
+export interface FixedUnit {
+  id: string;
+  /** As the book names it. */
+  name: string;
+  kind: "tank" | "jeep" | "infantry";
+  /** The page that prints it. */
+  page: number;
+  /** Movement points: the turn it does not fire and the turn it does, where the book gives two figures, else one figure. */
+  mp: { move: number; fire: number } | number;
+  /** Armor points by facing, where the book prints them. */
+  armor?: { front: number; side: number; rear: number; turret?: number };
+  /** A turret that fires in any direction. */
+  turret?: true;
+  /** The men in it, for infantry. */
+  troopers?: number;
+  /** The damage that destroys it, where the book prints a figure instead of armor (a jeep, an infantry unit). */
+  destroyedBy?: number;
+  /** What it may carry: one list of weapons, or one list for each choice the book gives (the squad's launcher or gun). */
+  loadouts: readonly (readonly FixedWeapon[])[];
+  /** What the book says of it that no figure holds, in our words, with the page. */
+  notes?: readonly { text: string; page: number }[];
 }
 
 /** A design the edition's box prints on a record sheet, recorded as figures only: nothing of the sheet's text or art.
@@ -371,6 +448,9 @@ export interface ReadyMadeDesign {
   also?: { book: string; sheet: number };
   /** What the sheet prints where the app holds the table's figure instead, in our words. */
   slips?: readonly string[];
+  /** false: the design is not marked OFFICIAL, because the publisher did not print it in one of its own books (a magazine page, a kit-box back).
+   * Absent: OFFICIAL as printed. */
+  official?: boolean;
 }
 
 export const MASTER_RULES_REVISED_RULES: EditionRules = {

@@ -2,7 +2,8 @@
 // grouped under the year each sheet prints (ruling 29), the Third Edition box's fourteen, grouped the same way, and the Rules of Warfare's
 // 'Mechs, OmniMechs and vehicles of its Technical Readout and CityTech, grouped under the book that prints them. Each row is OFFICIAL as
 // printed (owner ruling 15) and taken into the player's units as a design of this edition. The list is the edition's own
-// (`rules.readyMade`), so no other edition offers it.
+// (`rules.readyMade`), so no other edition offers it. A design the edition prints outside that list (`rules.otherDesigns`: Battledroids'
+// Merlin, the Game News Spider and the TCI box backs) follows in a section of its own, and only one the publisher printed in a book is OFFICIAL.
 import type { ReadyMadeDesign } from "../../data/master-rules";
 import type { Ruleset } from "../../data/rulesets";
 import type { Catalog } from "../../rules/catalog";
@@ -30,13 +31,14 @@ const BOXES: Readonly<Record<string, { word: string; sheet: (sheet: number) => s
 
 export default function ReadyMadeList({ ruleset, catalog, onAdd }: { ruleset: Ruleset; catalog: Catalog; onAdd: (made: ReadyMadeUnit) => void }) {
   const designs = ruleset.rules?.readyMade ?? [];
+  const others = ruleset.rules?.otherDesigns ?? [];
   const groups = groupsOf(designs);
   const edition = ruleset.edition ?? "";
   const box = BOXES[edition];
   const byBook = box === undefined;
   // The edition's own builder (rules/ready-made.ts): an edition with a list and no builder shows no list, rather than another edition's.
   const build = readyMadeBuilder(edition);
-  if (build === undefined || designs.length === 0) return null;
+  if (build === undefined || (designs.length === 0 && others.length === 0)) return null;
   // Each record is built from the design its row shows, found by id, so a row can never take another sheet's figures.
   const take = (id: string) => {
     onAdd({ ...build(id, catalog), id: crypto.randomUUID() });
@@ -67,6 +69,28 @@ export default function ReadyMadeList({ ruleset, catalog, onAdd }: { ruleset: Ru
           </ul>
         </section>
       ))}
+      {others.length > 0 && (
+        <section key="other-designs" aria-labelledby="bt-ready-other-designs">
+          <h4 id="bt-ready-other-designs">More designs for this edition</h4>
+          <p className="bt-hint">
+            Designs the edition prints outside its own list: the book\u2019s worked example, a magazine page and the backs of its kit boxes. A design the
+            publisher printed in one of its own books is OFFICIAL as printed; the others are not.
+          </p>
+          <ul className="bt-list">
+            {others.map((design) => (
+              <li key={design.id}>
+                <span className="bt-row__text">
+                  <strong>{design.name}</strong>, {design.book ?? ""}, p. {String(design.sheet)}
+                  {design.official === false ? "" : ", OFFICIAL"}
+                </span>
+                <button type="button" className="sr-action" onClick={() => { take(design.id); }}>
+                  Add {design.name}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </div>
   );
 }
