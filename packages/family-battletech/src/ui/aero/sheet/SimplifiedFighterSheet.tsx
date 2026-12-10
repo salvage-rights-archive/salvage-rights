@@ -30,9 +30,9 @@ export default function SimplifiedFighterSheet({
   const tons = fighterTons(record, catalog);
   const name = [record.name.chassis, record.name.model].filter((part) => part !== "").join(" ");
   return (
-    <section className="sf-sheet" aria-label={`${name} simplified fighter`}>
+    <section className="sf-sheet" aria-label={`${name || "Unnamed"} simplified fighter`}>
       <header className="sf-sheet__head">
-        <h3 className="sf-sheet__name">{name}</h3>
+        <h3 className="sf-sheet__name">{name || "Unnamed fighter"}</h3>
         <p className="sf-sheet__class">
           {row.name} fighter · fuselage armor {row.armor} · up to {row.tons} tons of weapons and equipment · {row.bombs} bombs
         </p>
