@@ -422,7 +422,9 @@ function FiguresPanel({ record, catalog, chassis }: { record: VehicleRecord; cat
       <h2 id="vehicle-figures">{chassis ? "Pod space and cost" : `${bvSpelled(record.editionId, "vehicle") ?? "Battle Value"} and cost`}</h2>
       <p>
         {space !== undefined ? <strong>{vehiclePodSpaceText(space)}</strong> : <strong>{`${bvWord(record.editionId, "vehicle")} ${(bv?.total ?? 0).toLocaleString("en-US")}`}</strong>}
-        {`${space !== undefined ? ". Cost of the base " : ", "}${cost.total.toLocaleString("en-US")} C-bills`}
+        {cost.none === true
+          ? ". The book prints no price."
+          : `${space !== undefined ? ". Cost of the base " : ", "}${cost.total.toLocaleString("en-US")} C-bills`}
       </p>
       {beside !== undefined && <p className="bt-hint" data-testid="vehicle-bv1-beside">{`BV1 ${beside.atLeast ? "at least " : ""}${beside.total.toLocaleString("en-US")} (${beside.book})`}</p>}
       {(bv?.derivedItems ?? []).length > 0 && <p className="bt-hint" data-testid="vehicle-bv-derived">{`Valued as: ${(bv?.derivedItems ?? []).join(", ")}.`}</p>}
