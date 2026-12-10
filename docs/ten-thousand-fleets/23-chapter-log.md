@@ -8282,7 +8282,7 @@ interstitial.
 
 **New questions, unnumbered.** Whether the Star Kite is the Kestrel's replacement or a separate programme; what the fourth-generation cockpit's production schedule is; and whether the 4 g rating is the grav-generator's or the pilot's limit — the chapter states the former.
 
-**Not added.** The capture is body-only: no author's note, cast list, advertisement, reading-progress prompt or interstitial. Comments were requested but the endpoint refused them (HTTP 403) on every attempt; the chapter's comment thread is not in this record.
+**Not added.** The capture is body-only: no author's note, cast list, advertisement, reading-progress prompt or interstitial. **Comments.** Captured the same day: 27 comments, all reader discussion, no author reply.
 ## Chapter 146 — Chickoree Nightjar
 
 **The clearance.** Imperial Palace, Auctoritas Station, 28 October 2848. **Lieutenant Commander Silas**, the Guard's head of medical services, examines **Jessica Morrow** with **Janet Astruc** and **Isla Emonstone**: the cerebral edema from the infirmary collapse is much reduced, she is cleared for duty, and she is not cleared to interface with a mech until the scans are clean — perhaps a week, perhaps two. **Aegis** rides in her mind and wants to crack the tablet; Jessica keeps the AI to emergencies.
@@ -8299,10 +8299,10 @@ interstitial.
 | --- | --- | --- |
 | **Jessica's clearance** | Edema reduced; duty yes, cockpit no; one to two weeks | `22-` |
 | **Silas and the board** | Guard medical head; Astruc and Emonstone on the case | `22-` |
-| **Aegis** | In Jessica's mind; cracking programs kept for emergencies | `19-`, `22-` |
-| **The Celestial plan** | Seifert, Kana, Clarke, Yarborough, Marlowe, Nightjar | `11-`, `22-` |
+| **Aegis** | In Jessica's mind; cracking programs kept for emergencies | `22-` |
+| **The Celestial plan** | Seifert, Kana, Clarke, Yarborough, Marlowe, Nightjar | `22-` |
 | **Shamballa** | Size, ice, Carmine system, 300 ly, gate, reactors, slums, no law | `11-` |
-| **The three-corp alliance** | Marriage, Rydin ore, zero-g line debut | `09-`, `11-` |
+| **The three-corp alliance** | Marriage, Rydin ore, zero-g line debut | `11-` |
 | **Nightjar and the Tarnhelm** | Captain named; carrier group, cruiser and two destroyers | `12-`, `22-` |
 | **Marlowe's assessment** | Cassie the best natural pilot she has seen; Arc wing-lead material | `22-` |
 
@@ -8312,7 +8312,7 @@ interstitial.
 
 **New questions, unnumbered.** Which cruiser and destroyers Nightjar finds; which cadets Marlowe sends; and whether the emperor approves the plan at all.
 
-**Not added.** The capture is body-only. Comments were requested and refused (HTTP 403); the thread is not in this record.
+**Not added.** The capture is body-only. **Comments.** Captured the same day: 13 comments, all reader discussion, no author reply.
 ## Chapter 147 — Seeds
 
 **Five roads to Shamballa.** The chapter is five scenes, each a house or crew taking up the tournament's invitation.
@@ -8347,7 +8347,7 @@ interstitial.
 
 **New questions, unnumbered.** Whether Esteban Montalban attends; whether Safiya Al-Jahalin enters; and whether the Shamballa date is a printing error for 2848 (the chapter's other four scenes are 2848 and the story's clock has passed it).
 
-**Not added.** The capture is body-only. Comments were requested and refused (HTTP 403); the thread is not in this record.
+**Not added.** The capture is body-only. **Comments.** Captured the same day: 17 comments, all reader discussion, no author reply.
 ## Chapter 148 — Revelations
 
 **The bay.** Imperial Palace mech bay, Auctoritas Station, 12 November 2848. Cassie argues her father into reading Arc in. **Lady Ren** has been rebuilt: every armour panel replaced, a more forward stance on digitigrade legs that reach 32 km/h without thrusters, and a new cockpit and escape pod from Astra Labs, with the grav-generator used sparingly until higher-capacity batteries arrive. **Asura** — Arc's Kestrel — has been rebuilt past recognition on Culverin-derived legs and hips, three spare leg sets in storage under Natalie's supervision, a right arm and articulated hand opposite the left heavy laser, and cadet-uniform grey paint. The emperor also states the mech culture's purpose: a steam valve for the ducal houses after the **Aristan II** scuffle in his father's reign, and a revived chivalry cheaper than warships.
@@ -8363,10 +8363,10 @@ interstitial.
 | **Lady Ren's refit** | Digitigrade legs, 32 km/h, Astra Labs cockpit and pod, battery-limited grav-generator | `11-`, `12-` |
 | **Asura** | Culverin legs and hips, spare sets, right hand and left heavy laser | `11-`, `12-` |
 | **Mech culture** | A ducal steam valve after Aristan II; cheaper than warships | `11-` |
-| **The read-in** | Top Secret; Wik; C'rise and Arc | `19-`, `22-` |
+| **The read-in** | Top Secret; Wik; C'rise and Arc | `22-` |
 | **The Jendai** | Fifth member species; 2301 contact at Morena; gates and treaty | `11-`, `22-` |
-| **The prison** | Jendai jailors; K2-155d and dozens of worlds; the escaped entity | `06-`, `11-` |
-| **The Na'xir** | Servitor race seeking the Jendai home world to open the prison | `06-`, `11-` |
+| **The prison** | Jendai jailors; K2-155d and dozens of worlds; the escaped entity | `11-` |
+| **The Na'xir** | Servitor race seeking the Jendai home world to open the prison | `11-` |
 
 **Matched already, and left alone.** `06-` had the entity and the Na'xir as threats; the prison motive is new. `11-` had Morena's yards and gates from ch. 145 and the four member peoples; the Jendai make five and the gate origin is new. `19-` had Wik and the intelligence service; the clearance ceremony is new. `22-` already had Altair, An'cet, Nakagami, Wik, Chasach, Cassie and Arc; the sweep adds the read-in and Chasach's chapter.
 
@@ -8374,4 +8374,4 @@ interstitial.
 
 **New questions, unnumbered.** Where the Jendai home world is; what the prison holds beyond the entity; and whether the Na'xir know the Imperium has the Jendai's treaty.
 
-**Not added.** The capture is body-only. Comments were requested and refused (HTTP 403); the thread is not in this record.
+**Not added.** The capture is body-only. **Comments.** Captured the same day: 11 comments, all reader discussion, no author reply.

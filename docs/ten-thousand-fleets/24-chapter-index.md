@@ -155,7 +155,7 @@ went.**; this index reads both, so every chapter shows the documents its entry n
 | 143 | Franken-Mech | 06-threats.md, 07-equipment.md, 11-setting-reference.md, 17-atlas.md, 19-ai-in-the-story.md, 22-cast.md |
 | 144 | Calico Pierce | 01-game-design.md, 08-rpg.md, 09-manufacturers.md, 11-setting-reference.md, 15-videogame-plan.md, 17-atlas.md, 19-ai-in-the-story.md, 22-cast.md |
 | 145 | Astra Labs | 09-manufacturers.md, 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
-| 146 | Chickoree Nightjar | 09-manufacturers.md, 11-setting-reference.md, 12-units-and-formations.md, 19-ai-in-the-story.md, 22-cast.md |
+| 146 | Chickoree Nightjar | 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
 | 147 | Seeds | 09-manufacturers.md, 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
 | 148 | Revelations | 11-setting-reference.md, 12-units-and-formations.md, 22-cast.md |
 
