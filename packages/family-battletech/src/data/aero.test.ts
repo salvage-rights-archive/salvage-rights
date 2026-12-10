@@ -42,7 +42,7 @@ describe("the AeroTech editions", () => {
       expect([rows.find((r) => r.type === "warship")?.arcs.includes("LB"), rows.find((r) => r.type === "jumpship")?.arcs.includes("LB")]).toEqual([true, false]); // conflict 49
     }
     expect(aeroTypesFor("no-such-edition")).toEqual([]);
-    expect(AERO_EDITIONS).toHaveLength(5);
+    expect(AERO_EDITIONS).toHaveLength(7);
   });
 });
 

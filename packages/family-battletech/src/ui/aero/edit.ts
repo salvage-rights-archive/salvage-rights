@@ -33,7 +33,7 @@ export const typeRow = (editionId: string, unitType: string): AeroTypeRow | unde
  * Mixed from its prototype years and at its level, none across the Succession Wars). Older editions have no level, so only the year and era limit them, and AeroTech (1986)
  * lists Inner Sphere weapons only (its p. 15 table). The base the record already has stays on offer. */
 export function techBaseOptionsFor(record: Pick<AeroRecord, "editionId" | "rulesLevel" | "year" | "era" | "techBase">, keepCurrent = true): [string, string][] {
-  const listed = record.editionId === AERO_WEAPON_EDITIONS.at1 ? ["inner-sphere"] : ["inner-sphere", "clan", "mixed"];
+  const listed = record.editionId === AERO_WEAPON_EDITIONS.at1 || record.editionId === "manual-1987" ? ["inner-sphere"] : record.editionId === "compendium-1990" ? ["inner-sphere", "clan"] : ["inner-sphere", "clan", "mixed"];
   const level = record.editionId === DEFAULT_AERO_EDITION ? record.rulesLevel : "fan-made";
   return techBaseChoices(level, keepCurrent ? record.techBase : "", record).filter(([id]) => (keepCurrent && id === record.techBase) || listed.includes(id));
 }
