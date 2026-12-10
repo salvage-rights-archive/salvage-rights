@@ -8252,8 +8252,10 @@ rather than a navy one. #27 is carried; #4 and #33 are carried; #12 is unchanged
 adaptation actually buys him, since the chapter gives no new sheet; and whether Arc and Cassie accept the Shamballa
 invitation at all.
 
-**Not added.** The capture is body-only: no author's note, cast list, advertisement, reading-progress prompt or
-interstitial.
+**Not added.** The capture is body-only: no author's note, cast list, advertisement, reading-progress prompt or interstitial.
+
+**Comments.** Captured on 2026-12-10: 20 comments, all reader discussion, no author reply.
+
 ## Chapter 145 — Astra Labs
 
 **The yard.** Luna, 28 October 2848. Arc and Cassie take the shuttle *ISS Tongtian* down from Auctoritas to the Luna naval yards: three space elevators, three carrier berths and twelve smaller berths, nationalized by the first emperor **Maximilian Ascania Solaris**. The chapter places the Imperium's first yards and gates at **Morena**, 15.8 light years from Terra. Three carriers are named: ***ISS Vitellius*** (Rear Admiral Masarik), still damaged from Tau Ceti and under tow; ***ISS Arcadius***, three to four years from completion; and ***ISS Valerius***, laid down. A carrier carries a spinal rail gun and dorsal and ventral catapults.
