@@ -47,6 +47,7 @@ import { INFANTRY_CHOICE, InfantrySaved, startInfantry } from "./infantry/HomePa
 import { newProtoRecord } from "../rules/protomech/record";
 import { PROTO_WEIGHT } from "../data/protomech";
 import ProtoSavedUnits from "./protomech/ProtoSavedUnits";
+import TonnageLimit from "./TonnageLimit";
 import { protoNewOptions } from "./protomech/newOptions";
 import { editorHref as protoEditorHref } from "./protomech/routes";
 import { openProtoStorage } from "./protomech/storage";
@@ -839,6 +840,7 @@ export default function HomePage() {
           Your 'Mechs
         </h2>
         {entries.length > 0 && savedHint !== "" && <p className="bt-hint">{savedHint}</p>}
+        <TonnageLimit units={entries.flatMap((entry) => (entry.record ? [{ editionId: entry.record.editionId, tons: entry.record.tons }] : []))} />
         {storage && entries.length === 0 ? (
           <div className="bt-empty">
             {/* Decorative: the line below says what the empty bay means. Terms: ../artwork/NOTICE.md. */}
