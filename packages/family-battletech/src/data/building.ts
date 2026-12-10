@@ -81,3 +81,112 @@ export const MEGAMEK_BUILDING_CLASSES: Readonly<Record<number, BuildingClassId>>
 /** MegaMek's building type codes (its `building_type` block; MegaMek's BuildingType). Code 5 is MegaMek's wall, which it gives no strength. */
 export const MEGAMEK_BUILDING_TYPES: Readonly<Record<number, BuildingTypeId>> = { 1: "light", 2: "medium", 3: "heavy", 4: "hardened" };
 export const MEGAMEK_WALL_TYPE = 5;
+
+// ---- Construction figures for the gun emplacement (scope A). Each carries the printed page it is read from; the wording is ours. ---------------------------------
+
+export const TO_AR = "Tactical Operations: Advanced Rules";
+export const TO_AUE = "Tactical Operations: Advanced Units & Equipment";
+export interface BuildingCite {
+  book: string;
+  page: number;
+}
+const ar = (page: number): BuildingCite => ({ book: TO_AR, page });
+
+/** A power generator of TO:AR's Power Generators Table (p. 132). `megamek` is the name MegaMek's files give it, where it has one. `costPerTon` is the p. 208 Engine/Generator Costs table. */
+export interface PowerGeneratorRow {
+  id: string;
+  label: string;
+  /** The generator's weight is the base generator weight (hexes times levels, plus a tenth of the heavy energy weapons' tons) times this, rounded up. */
+  weightMultiplier: number;
+  /** Tons of fuel a day per five hexes powered; absent where the table prints NA. */
+  dailyFuel?: number;
+  costPerTon: number;
+  megamek?: string;
+  /** The table keeps other rooftop equipment (turrets) off the building. */
+  noRooftop?: true;
+  /** An external source: power comes from outside, so the building draws it indirectly. */
+  indirect?: true;
+}
+export const POWER_GENERATORS: readonly PowerGeneratorRow[] = [
+  { id: "steam", label: "Steam", weightMultiplier: 3, dailyFuel: 1.5, costPerTon: 4000 },
+  { id: "solar", label: "Solar", weightMultiplier: 3, costPerTon: 8000, noRooftop: true },
+  { id: "fission", label: "Fission", weightMultiplier: 1.5, costPerTon: 15000 },
+  { id: "fusion", label: "Fusion", weightMultiplier: 1, costPerTon: 10000, megamek: "FUSION" },
+  { id: "ice-petrol", label: "Internal combustion (petrol, natural gas)", weightMultiplier: 1.5, dailyFuel: 1, costPerTon: 5000 },
+  { id: "ice-coal", label: "Internal combustion (coal, wood)", weightMultiplier: 2, dailyFuel: 2, costPerTon: 5000 },
+  { id: "fuel-cell", label: "Fuel cell", weightMultiplier: 1, dailyFuel: 1.2, costPerTon: 7000 },
+  { id: "external-pcmt", label: "External (PCMT)", weightMultiplier: 0.5, costPerTon: 5000, noRooftop: true, indirect: true },
+  { id: "external", label: "External (other)", weightMultiplier: 0.5, costPerTon: 5000, megamek: "EXTERNAL", indirect: true },
+];
+export const POWER_GENERATOR_CITE = ar(132);
+export const powerGeneratorOf = (id: string | undefined): PowerGeneratorRow | undefined => POWER_GENERATORS.find((g) => g.id === id);
+/** The generator a MegaMek line names ("FUSION PowerGenerator"): the word before " PowerGenerator", ignoring case. */
+export const powerGeneratorByMegamek = (name: string): PowerGeneratorRow | undefined => {
+  const head = /^(.+?)\s+PowerGenerator$/i.exec(name.trim())?.[1]?.toUpperCase();
+  return head === undefined ? undefined : POWER_GENERATORS.find((g) => g.megamek === head);
+};
+/** Whether a generator feeds weapons directly (fusion and fission): no power amplifiers and, by our reading of TO:AUE p. 83, no heat sinks. */
+export const generatesOwnPower = (id: string | undefined): boolean => id === "fusion" || id === "fission";
+
+/** A structural option: its cost multiplier (the p. 208 Structure Cost Multipliers), its effect on weight capacity (p. 134), and where it is open. */
+export interface StructuralOptionRow {
+  id: "sealed" | "heavy-metal";
+  label: string;
+  costMultiplier: number;
+  cite: BuildingCite;
+  /** Capacity multiplier, rounded down (the heavy-metal superstructure). */
+  capacityFactor?: number;
+  /** The classifications open to it, and where `types` is given only those building types. */
+  classes: readonly BuildingClassId[];
+  types?: readonly BuildingTypeId[];
+}
+export const STRUCTURAL_OPTIONS: readonly StructuralOptionRow[] = [
+  { id: "sealed", label: "Environmental sealing", costMultiplier: 1.5, cite: ar(134), classes: ["hangar", "standard", "fortress", "gun-emplacement", "castle-brian"] },
+  { id: "heavy-metal", label: "Heavy-metal superstructure", costMultiplier: 1.25, capacityFactor: 0.75, cite: ar(134), classes: ["hangar", "standard", "wall", "bridge", "gun-emplacement", "fortress", "castle-brian"], types: ["heavy", "hardened"] },
+];
+export const structuralOptionOf = (id: string): StructuralOptionRow | undefined => STRUCTURAL_OPTIONS.find((o) => o.id === id);
+
+/** The Building and Mobile Structure Costs page (TO:AR p. 208). Structure is per level per hex, times the Structure Cost Multiplier and the hex's CF. */
+export const BUILDING_COST = {
+  cite: ar(208),
+  structurePerLevel: { tent: 1000, hangar: 8000, standard: 10000, "gun-emplacement": 20000, fortress: 20000, "castle-brian": 1000000, wall: 5000 } as Readonly<Record<string, number>>,
+  armorPerTon: { "inner-sphere": 10000, clan: 15000 } as const,
+  /** The base cost is multiplied by 1 plus CF over this. */
+  cfDivisor: 100,
+};
+
+/** Advanced Building Minimum Crew Table (TO:AR p. 130). */
+export const BUILDING_CREW = {
+  cite: ar(130),
+  perMediumWeapon: 1,
+  /** A Heavy weapon: its tons over this, rounded up. */
+  heavyTonsPerGunner: 5,
+  perCapitalWeapon: 7,
+  perTonCommunications: 1,
+  perFieldKitchen: 3,
+  perMash: 5,
+  /** Officers: one when fewer than `officerFrom` other crew, else a tenth of them rounded up; none in a non-military building. */
+  officerFrom: 10,
+  officerEvery: 10,
+};
+
+/** Weight rules for what a gun emplacement carries (TO:AR pp. 129-130; TO:AUE p. 83). */
+export const BUILDING_WEIGHT = {
+  /** A weapon of this many tons or more is Heavy (TO:AR p. 129). */
+  heavyFromTons: 0.25,
+  /** A gun emplacement's Heavy weapons together weigh at most CF over this, rounded down (p. 129). */
+  emplacementWeaponDivisor: 3,
+  /** Power amplifiers: this share of the Heavy energy weapons' tons, rounded up to the tenth of a ton (p. 129). */
+  amplifierShare: 0.1,
+  /** A turret mechanism: this share of what it holds, rounded up to the half ton (TO:AUE p. 83). */
+  turretShare: 0.1,
+};
+
+/** The Battle Value of a mobile structure (TO:AUE p. 191), which the owner chose to use for a building at speed 0. The book prints no rule for a static one. */
+export const BUILDING_BV = {
+  cite: { book: TO_AUE, page: 191 },
+  armorFactor: 2.5,
+  cfFactor: 1.5,
+  defensiveShare: 0.5,
+  perHex: 50,
+};
