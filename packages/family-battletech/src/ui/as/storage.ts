@@ -62,6 +62,18 @@ function isSpecial(v: unknown): v is AsSpecial {
   return isObject(v) && isString(v.code) && Array.isArray(v.values) && v.values.every(isString) && isString(v.raw) && optional(v.inner, (i) => Array.isArray(i) && i.every(isSpecial));
 }
 
+/** A large aerospace unit's arcs: a name, damage by weapon class (std, cap, scap, msl) and the arc's own specials. */
+function isArc(v: unknown): boolean {
+  if (!isObject(v) || !isString(v.name) || !isObject(v.classes)) return false;
+  const classes = v.classes;
+  const known = ["std", "cap", "scap", "msl"];
+  return (
+    Object.keys(classes).every((k) => known.includes(k)) &&
+    Object.values(classes).every((c) => isObject(c) && isDamage(c.s) && isDamage(c.m) && isDamage(c.l) && isDamage(c.e)) &&
+    optional(v.specials, (s) => Array.isArray(s) && s.every(isSpecial))
+  );
+}
+
 function isCard(v: unknown): boolean {
   if (!isObject(v)) return false;
   const { damage } = v;
@@ -83,6 +95,7 @@ function isCard(v: unknown): boolean {
     isNumber(v.armor) &&
     isNumber(v.structure) &&
     optional(v.threshold, isNumber) &&
+    optional(v.arcs, (a) => Array.isArray(a) && a.every(isArc)) &&
     Array.isArray(v.specials) &&
     v.specials.every(isSpecial)
   );

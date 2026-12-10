@@ -99,8 +99,8 @@ describe("armor (ASC pp. 95-97)", () => {
     [104, "ferro-fibrous", 3],
     [100, "hardened", 7], // doubled to 200, then 6.67
     [100, "ferro-lamellor", 4], // 120, then 4
-    [101, "laser-reflective", 3], // 75.75 rounds up to 76, then 2.53
-    [100, "reactive-clan", 3], // 75, then 2.5 rounds up
+    [110, "laser-reflective", 4], // errata v1.6 (p. 97) removed the 0.75 multiplier: 110 / 30 = 3.67 (the old rule gave 83, then 2.77)
+    [100, "reactive-clan", 3], // errata v1.6 (p. 97): unchanged, 100 / 30 = 3.33 (the old rule gave 75, then 2.5 rounded up)
     [100, "commercial", 2], // halved to 50 first, then 1.67
     [100, "industrial", 3], // Barrier Armor Rating 10: nothing changes
   ] as [number, string, number][])("%i points of %s armor is %i", (points, armorType, expected) => {
