@@ -52,6 +52,7 @@ import { inferredWeight } from "./editor/gothicNotes";
 import FindingsPanel from "./editor/FindingsPanel";
 import { CompliancePanel, OfficialBadge, OfficialPanel } from "./editor/Marks";
 import { standardCompliance } from "../rules/official";
+import { printCorrectionsOf } from "../rules/fourth-edition-ready-made";
 import SlotsPanel from "./editor/SlotsPanel";
 import { mordelPicture, readPicture } from "./picture";
 import RecordBoundary from "./RecordBoundary";
@@ -786,6 +787,11 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
               <OfficialBadge record={record} />
             </p>
           )}
+          {printCorrectionsOf(record).map((line) => (
+            <p key={line} className="bt-hint" data-testid="print-correction">
+              {line}
+            </p>
+          ))}
         </div>
         <div className="bt-actions">
           <button type="button" className="bt-button" disabled={!dirty} onClick={() => void save()}>
