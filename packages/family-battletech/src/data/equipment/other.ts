@@ -384,6 +384,23 @@ export const OTHER: EquipmentGroup[] = [
     ],
   },
   {
+    // Flight deck, helipad and landing deck (TO:AUE printed p. 219 construction data, p. 218 play table; entries pp. 124-125 and p. 131; construction rules pp. 124 and 130; read against the
+    // page images of the corrected fourth printing). Printed for both tech bases at B/A-A-A (landing deck B/C-C-C); dates "PS" and "ES" are written as 1950 and 2200 and marked inferred
+    // (weapons.ts). Weight and price: flight deck 1,500 tons and 1,000,000 C-bills over three consecutive hexes in a line (p. 124); helipad 500 tons and 200,000, one hex; landing deck 500 tons
+    // and 500,000 for each hex it covers (the table's "500xHX": a centre and its neighbours at least, 7 hexes, and at most radius 3, p. 130), so `perHex`. The table's Mobile Structure space
+    // is 1 (landing deck 1xHX). They are offered to buildings: TO:AR p. 131 lets a building use what is available to mobile structures, and its worked example puts a helipad in a fortress.
+    // The large naval support vehicle use is not modelled.
+    defaults: { kind: "other", cite: { book: TO, page: 219 }, playCite: { book: TO, page: 218 }, checked: "page", rulesLevel: "advanced", slots: 1, yearsInferred: true, units: ["building"] },
+    items: [
+      { id: "flight-deck-is", name: "Flight Deck", techBase: "inner-sphere", tons: 1500, availability: [{ from: 1950 }] },
+      { id: "flight-deck-clan", name: "Flight Deck", techBase: "clan", tons: 1500, availability: [{ from: 1950 }] },
+      { id: "helipad-is", name: "Helipad", techBase: "inner-sphere", tons: 500, availability: [{ from: 1950 }] },
+      { id: "helipad-clan", name: "Helipad", techBase: "clan", tons: 500, availability: [{ from: 1950 }] },
+      { id: "landing-deck-is", name: "Landing Deck", techBase: "inner-sphere", tons: 500, perHex: true, availability: [{ from: 2200 }] },
+      { id: "landing-deck-clan", name: "Landing Deck", techBase: "clan", tons: 500, perHex: true, availability: [{ from: 2200 }] },
+    ],
+  },
+  {
     // Large-craft systems of the Additional Alternate Era table (IO:AE printed p. 211 construction data, p. 210 play table for the Age of War rows; pp. 212-213
     // and 214-215 for the rest; entries pp. 113-114, 142-144, read against the page images). Every cost is the table's per item. Dates: the table's Latest
     // Intro Date (the entries agree for the bay, 2120 extinct 2500, and the post-boom collar, 2470). A "P" date is prototype-only, with the entry's extinction.

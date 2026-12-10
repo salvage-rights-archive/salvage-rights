@@ -84,6 +84,8 @@ export interface EquipmentRow {
    * `locations` names exactly that many, one in each. `perMechQuad` is the count on a quad where it differs (talons: a slot pair on each of four legs). */
   perMech?: number;
   perMechQuad?: number;
+  /** True where `tons` (and the price) is for each hex the item covers, not for the whole item: a landing deck (TO:AUE p. 219, "500xHX"). Buildings only. */
+  perHex?: true;
   /** The fixed-count mounts are parts of one item: its weight (a number or a formula) is the whole item's, shared equally between the
    * mounts, and it is priced once. Absent: each mount is a whole item (an actuator enhancement on each leg). */
   splitWeight?: true;
