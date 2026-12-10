@@ -144,6 +144,15 @@ describe("large craft cost", () => {
     expect(craftTally(dropship({ "docking-hardpoint": 1 }), catalog).lines.some((l) => l.label === "Ship systems")).toBe(false);
   });
 
+  it("a cargo bay is not printed in either AeroTech 2 table (pp. 52, 78), so it is listed rather than counted free; the current rules count it free", () => {
+    const bays = [{ kind: "cargo", capacity: 100, doors: 0 }];
+    for (const edition of ["aerotech2", "aerotech2-revised"]) {
+      const found = aeroCost(ship(edition, { unitType: "dropship", tons: 3000, safe: 5 }, { bays }), catalog)?.unpriced;
+      expect(found?.[0]?.why, edition).toMatch(/^not printed/);
+    }
+    expect(aeroCost(ship("tw-tm-so", { unitType: "dropship", tons: 3000, safe: 5 }, { bays }), catalog)?.unpriced).toEqual([]);
+  });
+
   it("both AeroTech 2 books (pp. 52, 78) price BattleMech, fighter, small craft and vehicle cubicles only, so an infantry bay is listed as not printed, while the current rules count it free", () => {
     const bays = [{ kind: "infantry-foot", capacity: 4, doors: 0 }];
     for (const edition of ["aerotech2", "aerotech2-revised"]) {
