@@ -107,6 +107,24 @@ export function LamModesBody({ modes, editionName, level = 3 }: { modes: LamMode
           ))}
         </section>
       ))}
+      {modes.alpha.length > 0 && (
+        <section aria-label="Alpha Strike and BattleForce" data-lam-alpha="">
+          <Heading>{"Alpha Strike and BattleForce"}</Heading>
+          <dl className="bt-calc__rows">
+            {modes.alpha.map((rule) => (
+              <div key={rule.title}>
+                <dt>{`${rule.title} (${rule.cite})`}</dt>
+                <dd>{rule.text}</dd>
+              </div>
+            ))}
+          </dl>
+          <ul>
+            {modes.alphaNotPrinted.map((line) => (
+              <li key={line}>{`Not printed: ${line}`}</li>
+            ))}
+          </ul>
+        </section>
+      )}
       {modes.notPrinted.length > 0 && (
         <section aria-label="Not printed" data-lam-not-printed="">
           <Heading>{"Not printed in this book"}</Heading>
