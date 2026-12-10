@@ -93,6 +93,8 @@ const cite = (book: string, pages: string): string => `${book}, ${/[-,]/.test(pa
 // Location sets. AeroTech's fighter has six armor areas and four equipment areas; later fighters and aerodyne craft have four
 // facings and arcs; a spheroid craft has side facings and six arcs; large craft have six facings and the arcs below.
 const AT1_ARMOR = ["CP", "NO", "LW", "RW", "FU", "EN"];
+/** AeroTech (1986) p. 30-31: a sphere's DropShip sheet names its nose, right and left sides, fuselage and engine. */
+const AT1_DROPSHIP_SIDE_ARMOR = ["NO", "LS", "RS", "FU", "EN"];
 const WING_ARMOR = ["NO", "LW", "RW", "AF"];
 const SIDE_ARMOR = ["NO", "LS", "RS", "AF"];
 const WING_ARCS = ["NO", "LW", "RW", "AF"];
@@ -195,6 +197,23 @@ export const AERO_EDITIONS: AeroEdition[] = [
     ],
     types: [
       { type: "aerospace-fighter", label: "Aerospace fighter", weight: band(10, 100, 5), sheet: "fighter", armor: AT1_ARMOR, arcs: WING_ARCS, cite: cite(AT1, "32-33"), checked: "page" },
+      // The book prints the statistics of three DropShips and no way to build one: the row says where their armor and arcs sit (a winged hull's wings, a sphere's sides), and
+      // nothing builds one (`typeReady` needs the construction figures no AeroTech (1986) page prints).
+      {
+        type: "dropship",
+        label: "DropShip",
+        weight: band(undefined, undefined, undefined),
+        sheet: "dropship",
+        armor: AT1_DROPSHIP_SIDE_ARMOR,
+        arcs: SIX_ARCS,
+        shapes: {
+          aerodyne: { weight: band(undefined, undefined, undefined), sheet: "dropship", armor: AT1_ARMOR.filter((loc) => loc !== "CP"), arcs: WING_ARCS },
+          spheroid: { weight: band(undefined, undefined, undefined), sheet: "dropship", armor: AT1_DROPSHIP_SIDE_ARMOR, arcs: SIX_ARCS },
+        },
+        note: "statistics only: the book prints three DropShips and no construction rules for them",
+        cite: cite(AT1, "29-31"),
+        checked: "page",
+      },
     ],
   },
   {
