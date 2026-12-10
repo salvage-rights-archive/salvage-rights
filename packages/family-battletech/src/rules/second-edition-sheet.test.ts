@@ -54,8 +54,9 @@ describe("the Second Edition's play pages", () => {
     expect(cites).toContain("weapon figures p. 27");
     expect(cites).toContain("movement heat p. 9");
     expect(cites).toContain("heat effects p. 9 and 27");
-    // The base to-hit numbers of pp. 12 and 20 are read on the attack table of p. 12, beside the target movement modifier.
-    expect(cites).toContain("target movement modifier p. 12 and 20");
+    // The attack table of p. 12 carries the target movement modifier, and the base to-hit numbers with their text on p. 20.
+    expect(cites).toContain("target movement modifier p. 12");
+    expect(cites).toContain("base to-hit p. 12 and 20");
     expect(cites).toContain("physical weapons p. 30-34");
     expect(cites).toContain("hit location p. 13");
     expect(cites).toContain("missile hits p. 21");
