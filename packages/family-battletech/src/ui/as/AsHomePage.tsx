@@ -12,6 +12,7 @@ import AsMordelImport from "./AsMordelImport";
 import AsMulImport from "./AsMulImport";
 import AsMordelFile from "./AsMordelFile";
 import AsConvert from "./AsConvert";
+import AsConvertAero from "./AsConvertAero";
 import AsPlayFilter from "./AsPlayFilter";
 import GamePicture from "../GamePicture";
 import { ACES_HEADING, ACES_HOME } from "../aces/routes";
@@ -269,6 +270,7 @@ export default function AsHomePage() {
       <AsMulImport />
       <AsMordelFile />
       <AsConvert />
+      <AsConvertAero />
     </div>
   );
 }

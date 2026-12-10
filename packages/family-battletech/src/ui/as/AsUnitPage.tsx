@@ -14,6 +14,8 @@ import { usePlaySettings } from "./playSettings";
 import LeaveConfirm from "../editor/LeaveConfirm";
 import { readPicture } from "../picture";
 import { STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
+import { printArcs } from "../../rules/as-print";
+import AsArcsTable from "./AsArcsTable";
 import { GlossSwitch, SpecialLinks } from "./AsSpecials";
 import { downloadUnit, isAsUnit, openAsStorage } from "./storage";
 import type { AsStorage } from "./storage";
@@ -183,8 +185,14 @@ function Preview({ unit }: { unit: AsUnit }) {
       <dl className="as-card__grid">
         <div className="as-card__cell"><dt>TP</dt><dd>{type ? `${card.type}` : card.type}</dd></div>
         <div className="as-card__cell"><dt>SZ</dt><dd>{card.size}</dd></div>
-        <div className="as-card__cell"><dt>TMM</dt><dd>{card.tmm ?? "-"}</dd></div>
-        <div className="as-card__cell"><dt>MV</dt><dd>{formatMove(card.move) || "-"}</dd></div>
+        {card.thrust === undefined ? (
+          <>
+            <div className="as-card__cell"><dt>TMM</dt><dd>{card.tmm ?? "-"}</dd></div>
+            <div className="as-card__cell"><dt>MV</dt><dd>{formatMove(card.move) || "-"}</dd></div>
+          </>
+        ) : (
+          <div className="as-card__cell"><dt>THR</dt><dd>{`${String(card.thrust)}${card.move[0]?.mode ?? ""}`}</dd></div>
+        )}
         <div className="as-card__cell"><dt>ROLE</dt><dd>{card.role ?? "-"}</dd></div>
         <div className="as-card__cell"><dt>SKILL</dt><dd>{unit.skill}</dd></div>
       </dl>
@@ -192,10 +200,13 @@ function Preview({ unit }: { unit: AsUnit }) {
         {range("S (+0)", card.damage.s)}
         {range("M (+2)", card.damage.m)}
         {range("L (+4)", card.damage.l)}
+        {card.thrust !== undefined && range("E (+6)", card.damage.e ?? null)}
         <div className="as-card__cell"><dt>OV</dt><dd>{card.ov}</dd></div>
         <div className="as-card__cell"><dt>A</dt><dd>{card.armor}</dd></div>
         <div className="as-card__cell"><dt>S</dt><dd>{card.structure}</dd></div>
+        {card.threshold !== undefined && <div className="as-card__cell"><dt>TH</dt><dd>{card.threshold}</dd></div>}
       </dl>
+      <AsArcsTable arcs={printArcs(card)} title="Firing arcs" />
       <div className="as-card__special">
         <strong>SPECIAL:</strong>
         <SpecialLinks specials={card.specials} />
