@@ -15,6 +15,7 @@ export default function CopyEdition({
   family,
   lacksFor,
   leavesOff,
+  targets: offered,
   onCopy,
   onClose,
 }: {
@@ -28,10 +29,12 @@ export default function CopyEdition({
   lacksFor: (targetEditionId: string) => Lack[];
   /** True for a family whose copy cannot keep everything (it fills in or leaves off what the target holds differently): the dialog then says it carries what it can. */
   leavesOff?: boolean;
+  /** The editions to offer where the family keeps its own list (the AeroTech editions are not in the ruleset registry); by default the registry list. */
+  targets?: { id: string; name: string }[];
   onCopy: (targetEditionId: string) => void;
   onClose: () => void;
 }) {
-  const targets = copyTargets(editionId, family);
+  const targets = offered ?? copyTargets(editionId, family);
   const [target, setTarget] = useState(targets[0]?.id ?? "");
   const lacks = useMemo(() => (target === "" ? [] : lacksFor(target)), [lacksFor, target]);
   const box = useRef<HTMLDivElement>(null);
@@ -48,7 +51,7 @@ export default function CopyEdition({
       else document.querySelector<HTMLElement>("h1")?.focus();
     };
   }, []);
-  const edition = target === "" ? "" : editionName(target);
+  const edition = target === "" ? "" : (targets.find((e) => e.id === target)?.name ?? editionName(target));
   return (
     <div className="bt-picker-backdrop">
       <div

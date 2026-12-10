@@ -8,7 +8,7 @@ import type { FighterFacts } from "./facts";
 
 export default function SheetText({ facts, record, profile }: { facts: FighterFacts; record: AeroRecord; profile: SheetProfile }) {
   const id = `aero-sheet-text-${record.id}`;
-  const heat = profile.flagged ? FLAGGED_HEAT : AT1_HEAT;
+  const heat = profile.heat ?? (profile.flagged ? FLAGGED_HEAT : AT1_HEAT);
   const terms: [string, string][] = [
     ["Type", `${facts.typeLabel}, ${profile.title.toLowerCase()}`],
     ["Rules edition", facts.edition],

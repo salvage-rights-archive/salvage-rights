@@ -512,3 +512,8 @@ test("an OmniFighter editor, base, comparison and sheet have no axe violations i
     await scan(page, theme, "the OmniFighter base sheet");
   }
 });
+
+test("the simplified fighter page, with and without an edition in the address, has no axe violations in either theme", async ({ page }) => {
+  test.setTimeout(120_000);
+  await expectNoViolations(page, DEV, ["/battletech/aerotech/fighter", "/battletech/aerotech/fighter?edition=rules-of-warfare"]);
+});

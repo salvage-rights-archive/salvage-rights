@@ -1,0 +1,61 @@
+// "Copy to another edition" for an AeroTech unit, as the fighter editor offers it: the fighter is carried to the target edition's rules with its parts kept, and the copy says what
+// the target does not have, so the rules check names it afterwards. Nothing is dropped silently: an engine, armor or heat sink type the target does not list stays on the copy (and its
+// check says so); what cannot stay (the Omni structure, the year or level a book does not use) is said here. A copy is never a new design: the OFFICIAL mark does not follow it.
+import { AERO_EDITIONS, DEFAULT_AERO_EDITION, aeroTechBases, FIGHTER_FIGURES, SMALL_AEROSPACE_COCKPIT, aeroEditionName, aeroTypesFor, fighterArmorTypes, figureOf, kindFigureOf } from "../data/aero";
+import { AERO_WEAPON_EDITIONS, aeroWeaponOffered } from "../data/aero-weapons";
+import { fighterKind } from "./aero";
+import type { AeroRecord } from "./aero";
+import { fighterAllowed } from "./aero-omni";
+import type { Catalog } from "./catalog";
+import type { Lack } from "./copy-edition";
+import { copyName, unclaim } from "./edition-fit";
+
+/** The editions an AeroTech unit may be copied to: every edition of the AeroTech home but its own that builds the unit's type. */
+export const aeroCopyTargets = (editionId: string, unitType: string): { id: string; name: string }[] =>
+  AERO_EDITIONS.filter((e) => e.id !== editionId && aeroTypesFor(e.id).some((t) => t.type === unitType)).map((e) => ({ id: e.id, name: e.name }));
+
+export interface AeroCopy {
+  record: AeroRecord;
+  lacks: Lack[];
+}
+
+/** What the target edition does not have of a fighter or craft: its weapons, parts and unit-level choices. */
+export function aeroLacks(record: AeroRecord, target: string, catalog: Catalog): Lack[] {
+  const lacks: Lack[] = [];
+  const name = aeroEditionName(target);
+  if (!aeroTypesFor(target).some((t) => t.type === record.unitType)) lacks.push({ what: `A ${record.unitType.replace(/-/g, " ")}`, why: `${name} does not build this type of unit.` });
+  const kind = fighterKind(record);
+  if (kind !== undefined) {
+    if (!kindFigureOf(FIGHTER_FIGURES.engineTypes, kind, target)?.includes(record.engine.type)) lacks.push({ what: `The ${record.engine.type} engine`, why: "the copy keeps it, and the rules check names it." });
+    if (!fighterArmorTypes(target).some((t) => t.id === record.armor.type)) lacks.push({ what: `${record.armor.type} armor`, why: "the copy keeps it, and the rules check names it." });
+    if (!kindFigureOf(FIGHTER_FIGURES.heatSinkTypes, kind, target)?.includes(record.heatSinks.type)) lacks.push({ what: `${record.heatSinks.type} heat sinks`, why: "the copy keeps them, and the rules check names them." });
+    if (record.cockpit === SMALL_AEROSPACE_COCKPIT.id && !SMALL_AEROSPACE_COCKPIT.editions.includes(target)) lacks.push({ what: "The small cockpit" });
+    if (record.vstol === true && figureOf(FIGHTER_FIGURES.vstol, target) === undefined) lacks.push({ what: "VSTOL equipment", why: "the copy leaves it off." });
+  }
+  if ((Object.values(AERO_WEAPON_EDITIONS) as string[]).includes(target)) {
+    const names = new Set<string>();
+    for (const mount of record.mounts) {
+      const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
+      if (row?.kind === "weapon" && !aeroWeaponOffered(target, row.id)) names.add(row.name);
+    }
+    for (const weapon of names) lacks.push({ what: weapon, why: `${name} does not list it; the copy keeps it, and the rules check names it.` });
+  }
+  if (!aeroTechBases(target).includes(record.techBase)) {
+    lacks.push({ what: `${record.techBase === "clan" ? "Clan" : record.techBase === "mixed" ? "Mixed" : "Inner Sphere"} technology`, why: `${name} does not build with it; the copy keeps it, and the rules check names it.` });
+  }
+  if (record.omni !== undefined) lacks.push({ what: "The OmniFighter chassis", why: `the copy is an ordinary fighter with this configuration's parts${fighterAllowed({ unitType: record.unitType, editionId: target, techBase: record.techBase }).ok ? "; use Make Omni to build a chassis again" : ""}.` });
+  if (record.official !== undefined) lacks.push({ what: "The OFFICIAL mark", why: "a copy is not the official design." });
+  return lacks;
+}
+
+/** The copy of a saved unit under another edition (the plain unit, or the configuration an editor shows): a new id and name, the OFFICIAL mark and the Omni link off, the rules level where the target has one. */
+export function copyAeroToEdition(record: AeroRecord, target: string, catalog: Catalog): AeroCopy {
+  const lacks = aeroLacks(record, target, catalog);
+  const copy: AeroRecord = { ...structuredClone(record), id: crypto.randomUUID(), editionId: target, name: { ...record.name, model: copyName(record.name.model) } };
+  delete copy.omni;
+  unclaim(copy);
+  // Rules levels belong to the current edition only (AeroRecord.rulesLevel): the other editions have none.
+  if (target === DEFAULT_AERO_EDITION) copy.rulesLevel = copy.rulesLevel ?? "standard";
+  else delete copy.rulesLevel;
+  return { record: copy, lacks };
+}

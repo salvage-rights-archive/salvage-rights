@@ -136,6 +136,10 @@ export interface SheetProfile {
   groundTables?: boolean;
   /** The page of the rule that sets the threshold. */
   thresholdCite?: string;
+  /** The heat scale this sheet prints where it is not the layout's own (the 1987 Manual and 1990 Compendium sheets print the AeroTech rows, on their own pages). */
+  heat?: { cite: string; checked: "page"; rows: HeatRow[] };
+  /** The Hits Taken track's Consciousness numbers where the sheet's own differ from `PILOT_TRACK` (the Compendium's has five boxes). */
+  hitsTrack?: string[];
   /** A small craft sheet carries the heat scale; a DropShip or capital ship has none (the zero-heat rule) and lists the heat of each arc instead. */
   heatScale?: boolean;
   /** A vessel's Crew Data block: the pilot's own track (small craft) or the crew's Hits Taken and Modifier (large craft), with the word the form ends the Modifier row on. */
@@ -154,7 +158,48 @@ const THRESHOLD_CITE = "AeroTech 2, p. 19; Total Warfare, p. 239";
 // AeroTech 2 Revised prints the rule itself, rounding included, on p. 28 (read on the page image).
 const AT2R_THRESHOLD_CITE = "AeroTech 2: Revised Edition, p. 28";
 
+// The 1987 Manual and the 1990 Compendium each print the AeroTech fighter sheet as a blank marked for personal copying (the Manual after its
+// fighter rules, the Compendium on p. 146); both carry the AeroTech heat rows, read on the page images.
+const MANUAL_HEAT = { ...AT1_HEAT, cite: "The BattleTech Manual, p. 94 (the sheets are unnumbered)" };
+const COMPENDIUM_HEAT = { ...AT1_HEAT, cite: "The BattleTech Compendium, p. 146" };
+
 export const SHEET_PROFILES: SheetProfile[] = [
+  {
+    id: "manual-1987-fighter",
+    editionId: FIGHTER_EDITIONS.m87,
+    kind: "aerospace",
+    layout: "at1",
+    flagged: true,
+    title: "Aerospace fighter record sheet",
+    armor: ["CP", "NO", "LW", "RW", "FU", "EN"],
+    thresholds: false,
+    critical: [],
+    velocity: "down",
+    velocityColumns: ["Turn", "Start", "Thrust", "End", "Fuel"],
+    stores: { kind: "line" },
+    follows: "the AeroSpace Fighter Record Sheet, The BattleTech Manual, p. 94 (unnumbered; one sheet serves aerospace and conventional fighters)",
+    notice: "The BattleTech Manual, p. 94 (its foot line gives permission to photocopy for personal use)",
+    heat: MANUAL_HEAT,
+    hitsTrack: ["3", "5", "7", "10", "11", "Dead"],
+  },
+  {
+    id: "compendium-1990-fighter",
+    editionId: FIGHTER_EDITIONS.c90,
+    kind: "aerospace",
+    layout: "at1",
+    flagged: true,
+    title: "Aerospace fighter record sheet",
+    armor: ["CP", "NO", "LW", "RW", "FU", "EN"],
+    thresholds: false,
+    critical: [],
+    velocity: "down",
+    velocityColumns: ["Turn", "Start", "Thrust", "End", "Fuel"],
+    stores: { kind: "line" },
+    follows: "the AeroSpace Fighter Record Sheet, The BattleTech Compendium, p. 146 (one sheet serves aerospace and conventional fighters)",
+    notice: "The BattleTech Compendium, p. 146 (its foot line gives permission to photocopy for personal use)",
+    heat: COMPENDIUM_HEAT,
+    hitsTrack: ["3", "5", "7", "11", "Dead"],
+  },
   {
     id: "at1-fighter",
     editionId: FIGHTER_EDITIONS.at1,
@@ -375,6 +420,8 @@ export function sheetProfileFor(editionId: string, unitType: string): SheetProfi
   if (kind === undefined) return undefined;
   const here = [...SHEET_PROFILES, ...VESSEL_SHEET_PROFILES].filter((p) => p.editionId === editionId);
   const exact = here.find((p) => p.kind === kind);
+  // The 1987 Manual and 1990 Compendium print one fighter sheet, so it serves a conventional fighter too.
+  if (exact === undefined && fighter === "conventional" && (editionId === FIGHTER_EDITIONS.m87 || editionId === FIGHTER_EDITIONS.c90)) return here.find((p) => p.kind === "aerospace");
   if (exact || editionId !== FIGHTER_EDITIONS.at2) return exact;
   const stand = fighter !== undefined ? "aerospace" : kind === "small-craft" ? "dropship" : "warship";
   const found = here.find((p) => p.kind === stand);
