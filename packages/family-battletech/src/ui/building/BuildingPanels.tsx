@@ -158,8 +158,9 @@ export function EquipmentPanel({ record, catalog, onEdit }: { record: BuildingRe
   const s = record.structure;
   const hexes = s?.hexes ?? [];
   const levels = s?.levels ?? 1;
-  const at = { ...(hexes[hex] === undefined ? {} : { hex: hexes[hex] }), level: Math.min(level, levels - 1) };
-  const place = (m: { location: string; level?: number }) => (old || m.location === "guns" ? "" : `Hex ${String(Math.max(0, hexes.findIndex((h) => h === m.location)) + 1)}, level ${String((m.level ?? 0) + 1)}`);
+  const [radius, setRadius] = useState(1);
+  const at = { ...(hexes[hex] === undefined ? {} : { hex: hexes[hex] }), level: Math.min(level, levels - 1), radius };
+  const place = (m: { location: string; level?: number; span?: string[] }) => (old || m.location === "guns" ? "" : `Hex ${String(Math.max(0, hexes.findIndex((h) => h === m.location)) + 1)}, level ${String((m.level ?? 0) + 1)}${m.span !== undefined && m.span.length > 0 ? `, ${String(m.span.length + 1)} hexes` : ""}`);
   return (
     <section className="bt-panel" aria-labelledby="bld-equipment">
       <h2 id="bld-equipment">{old ? "Weapons" : "Weapons and equipment"}</h2>
@@ -173,6 +174,7 @@ export function EquipmentPanel({ record, catalog, onEdit }: { record: BuildingRe
         </select>
         {!old && hexes.length > 1 && <SelectField id="bld-add-hex" label="In hex" value={String(hex)} options={hexes.map((_, i) => ({ value: String(i), label: String(i + 1) }))} onChange={(v) => { setHex(Number(v)); }} />}
         {!old && levels > 1 && <SelectField id="bld-add-level" label="On level" value={String(Math.min(level, levels - 1))} options={Array.from({ length: levels }, (_, i) => ({ value: String(i), label: String(i + 1) }))} onChange={(v) => { setLevel(Number(v)); }} />}
+        {!old && pick.startsWith("landing-deck-") && <SelectField id="bld-add-radius" label="Landing deck radius" value={String(radius)} options={[1, 2, 3].map((r) => ({ value: String(r), label: `${String(r)} (${String(1 + 3 * r * (r + 1))} hexes)` }))} onChange={(v) => { setRadius(Number(v)); }} hint="The deck covers the chosen hex and every hex around it out to this radius (TO:AUE p. 130)." />}
         <button
           type="button"
           className="bt-button"

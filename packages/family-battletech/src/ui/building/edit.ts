@@ -10,6 +10,7 @@ import { DEFAULT_LEVEL } from "../../rules/levels";
 import type { MechRecord } from "../../rules/mech";
 import type { BuildingMount, BuildingRecord } from "../../rules/building/building";
 import { armorPointsFor, generatorTonsFor, printedForBuildings, rulesOf } from "../../rules/building/construct";
+import { deckKindOf, suggestedSpan } from "../../rules/building/decks";
 import { neighbour, sameHex } from "../../rules/building/layout";
 import { isQuarter } from "../../rules/building/mobile";
 import { EMPLACEMENT_HEX, emplacementBand, maxArmorTons, rowOfType, shapeFor, typesOfClass } from "../../rules/building/make";
@@ -24,10 +25,12 @@ export function freshMountId(record: Pick<BuildingRecord, "mounts">): string {
 }
 
 /** The mount for an item put in a hex of the building on a level (the first hex, the ground floor, unless told); an older emplacement's goes in its "guns" list. */
-export function mountFor(record: Pick<BuildingRecord, "mounts" | "kind" | "structure">, row: EquipmentRow, at?: { hex?: string; level?: number }): BuildingMount {
+export function mountFor(record: Pick<BuildingRecord, "mounts" | "kind" | "structure">, row: EquipmentRow, at?: { hex?: string; level?: number; radius?: number }): BuildingMount {
   const old = record.kind === "emplacement";
   const hex = at?.hex ?? record.structure?.hexes[0] ?? EMPLACEMENT_HEX;
-  return { id: freshMountId(record), equipmentId: row.id, name: row.name, location: old ? "guns" : hex, ...(old ? {} : { level: at?.level ?? 0 }), ...(typeof row.tons === "string" ? { size: 1 } : {}) };
+  // A flight deck or landing deck covers several hexes (TO:AUE pp. 124, 130): offer the line or disc that fits from the hex chosen; the rules check says where it does not.
+  const span = old ? [] : suggestedSpan(deckKindOf(row.id), hex, record.structure?.hexes ?? [], at?.radius);
+  return { id: freshMountId(record), equipmentId: row.id, name: row.name, location: old ? "guns" : hex, ...(old ? {} : { level: at?.level ?? 0 }), ...(span.length > 0 ? { span } : {}), ...(typeof row.tons === "string" ? { size: 1 } : {}) };
 }
 
 /** Unspecified equipment (TO:AR p. 129): filler of the given tons in a hex, on a level. */
