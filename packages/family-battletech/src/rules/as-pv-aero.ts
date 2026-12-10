@@ -1,7 +1,7 @@
 // The Point Value of a converted aerospace card, from the card alone: Alpha Strike Companion "Determining the Point Value of Alpha Strike
 // Aerospace Units" (p. 142, with the errata v1.6 replacement of its defensive steps) for aerospace and conventional fighters, and "...Large
-// Aerospace Craft" (p. 144, errata v1.6 for its Movement Factor) for Small Craft, DropShips, JumpShips, WarShips and space stations. The
-// figures are in data/as-convert-aero.ts. Ground units are rules/as-pv.ts; nothing here reads a record.
+// Aerospace Craft" (p. 144, errata v1.6 for its Movement Factor) for Small Craft, DropShips, JumpShips, WarShips and space stations, with
+// the errata's p. 142 Defensive Interaction Rating for DropShips and Small Craft (its own example is a DropShip). The figures are in data/as-convert-aero.ts. Ground units are rules/as-pv.ts; nothing here reads a record.
 import { AERO_ARTILLERY, AERO_ARTILLERY_SLASH, AERO_PV_ARMOR, AERO_PV_BLANKET, AERO_PV_DEFENSE, AERO_PV_DEFENSE_MODIFIERS, AERO_PV_FORCE, AERO_PV_LARGE, AERO_PV_MOVEMENT, AERO_PV_OFFENSE, AERO_PV_PAGES } from "../data/as-convert-aero";
 import type { AscCite } from "../data/as-convert";
 import type { PointValue, PvFinding, PvLine } from "./as-pv";
@@ -63,6 +63,40 @@ function defensiveSpecials(card: AsCard, working: PvLine[]): number {
   return total;
 }
 const asc143: AscCite = AERO_PV_PAGES.offenseTable;
+
+/**
+ * The errata v1.6 Defensive Interaction Rating (replacing the Armor, Structure and Threshold paragraphs of p. 142): Armor x (1.3 + 0.1 x Threshold), at most 1.9,
+ * halved by BAR; plus Structure; times the Defense Factor (1 + the Type and Feature Modifiers over 10, a sum under 1 counting as 0); rounded up to the half point.
+ * The modifiers are +2 for an airborne aerospace unit, -2 for a DropShip (the errata's own example: a DropShip's factor is 1.0), -1 for a Large unit, +1 for stealth.
+ */
+function errataDir(card: AsCard, working: PvLine[]): number {
+  const cite = AERO_PV_PAGES.errataDefense;
+  const threshold = card.threshold ?? 0;
+  const bar = find(card.specials, "BAR") !== undefined;
+  const multiplier = Math.min(AERO_PV_ARMOR.fighterMax, tidy(AERO_PV_ARMOR.fighterBase + AERO_PV_ARMOR.fighterPerThreshold * threshold));
+  const armorFactor = tidy(card.armor * multiplier * (bar ? 0.5 : 1));
+  working.push({ rule: "armor factor: Armor x (1.3 + 0.1 x Threshold), at most 1.9; halved by BAR", detail: `${fmt(card.armor)} x ${fmt(multiplier)}${bar ? " / 2" : ""} = ${fmt(armorFactor)}`, cite });
+  working.push({ rule: "structure factor", detail: fmt(card.structure), cite });
+  const parts: string[] = [`+${fmt(AERO_PV_DEFENSE_MODIFIERS.thrust)} aerospace`];
+  let modifiers = AERO_PV_DEFENSE_MODIFIERS.thrust;
+  if (card.type === "DS" || card.type === "DA") {
+    modifiers += AERO_PV_DEFENSE_MODIFIERS.dropship;
+    parts.push(`${fmt(AERO_PV_DEFENSE_MODIFIERS.dropship)} DropShip`);
+  }
+  if (card.specials.some((x) => LARGE_CODES.includes(x.code))) {
+    modifiers += AERO_PV_DEFENSE_MODIFIERS.large;
+    parts.push(`${fmt(AERO_PV_DEFENSE_MODIFIERS.large)} Large`);
+  }
+  if (find(card.specials, "STL")) {
+    modifiers += AERO_PV_DEFENSE_MODIFIERS.stealth;
+    parts.push(`+${fmt(AERO_PV_DEFENSE_MODIFIERS.stealth)} stealth`);
+  }
+  const factor = tidy(1 + (modifiers < 1 ? 0 : modifiers) / 10);
+  working.push({ rule: "defense factor: 1 + the Type and Feature Modifiers / 10, a sum under 1 counting as 0", detail: `${parts.join(" ")} = ${fmt(modifiers)}: ${fmt(factor)}`, cite });
+  const dir = upToHalf((armorFactor + card.structure) * factor);
+  working.push({ rule: "defensive interaction rating: (armor + structure factors) x defense factor, rounded up to the half point", detail: `(${fmt(armorFactor)} + ${fmt(card.structure)}) x ${fmt(factor)} = ${fmt(dir)}`, cite });
+  return dir;
+}
 
 const FORCE_CITE = AERO_PV_PAGES.offenseTable;
 
@@ -141,18 +175,7 @@ function smallAero(card: AsCard, thrust: number, working: PvLine[], findings: Pv
   const move = movementFactor(thrust);
   working.push({ rule: "movement factor", detail: `${move.detail} = ${fmt(move.value)}`, cite: move.cite });
   const specials = defensiveSpecials(card, working);
-  const threshold = card.threshold ?? 0;
-  const bar = find(card.specials, "BAR") !== undefined;
-  const multiplier = Math.min(AERO_PV_ARMOR.fighterMax, AERO_PV_ARMOR.fighterBase + AERO_PV_ARMOR.fighterPerThreshold * threshold);
-  const armorFactor = tidy(card.armor * multiplier * (bar ? 0.5 : 1));
-  working.push({ rule: "armor factor: Armor x (1.3 + 0.1 x Threshold), at most 1.9; halved by BAR", detail: `${fmt(card.armor)} x ${fmt(multiplier)}${bar ? " / 2" : ""} = ${fmt(armorFactor)}`, cite: AERO_PV_PAGES.errataDefense });
-  working.push({ rule: "structure factor", detail: fmt(card.structure), cite: AERO_PV_PAGES.errataDefense });
-  let modifiers = AERO_PV_DEFENSE_MODIFIERS.thrust;
-  if (find(card.specials, "STL")) modifiers += AERO_PV_DEFENSE_MODIFIERS.stealth;
-  if (card.specials.some((x) => LARGE_CODES.includes(x.code))) modifiers += AERO_PV_DEFENSE_MODIFIERS.large;
-  const factor = tidy(1 + Math.max(0, modifiers) / 10);
-  const dir = upToHalf((armorFactor + card.structure) * factor);
-  working.push({ rule: "defensive interaction rating: (armor + structure factors) x defense factor, rounded up to the half point", detail: `(${fmt(armorFactor)} + ${fmt(card.structure)}) x ${fmt(factor)} = ${fmt(dir)}`, cite: AERO_PV_PAGES.errataDefense });
+  const dir = errataDir(card, working);
   const defense = tidy(move.value + specials + dir);
 
   // Step 3: force bonuses and rounding.
@@ -205,18 +228,31 @@ function largeAero(card: AsCard, thrust: number, working: PvLine[], findings: Pv
   const move = movementFactor(thrust);
   working.push({ rule: "movement factor", detail: `${move.detail} = ${fmt(move.value)}`, cite: move.cite });
   const specials = defensiveSpecials(card, working);
-  const bar = find(card.specials, "BAR") !== undefined;
-  const armorFactor = tidy(card.armor * AERO_PV_ARMOR.large * (bar ? 0.5 : 1));
-  working.push({ rule: "armor factor: Armor x 1.5, halved by BAR", detail: `${fmt(card.armor)} x 1.5${bar ? " / 2" : ""} = ${fmt(armorFactor)}`, cite });
-  working.push({ rule: "structure factor", detail: fmt(card.structure), cite });
-  const thresholdFactor = tidy((card.threshold ?? 0) * (card.size / AERO_PV_LARGE.thresholdSizeDivisor));
-  working.push({ rule: "threshold factor: Threshold x half the Size", detail: `${fmt(card.threshold ?? 0)} x ${fmt(card.size / 2)} = ${fmt(thresholdFactor)}`, cite });
-  const defense = tidy(move.value + specials + armorFactor + card.structure + thresholdFactor);
+  // DropShips and Small Craft take the errata v1.6 Defensive Interaction Rating (p. 142 replacement), whose own example is a DropShip (Defense Factor 1.0); it
+  // replaces the printed armor, structure and Threshold factors. JumpShips, WarShips and space stations keep the printed p. 144 steps.
+  const errata = card.type === "DS" || card.type === "DA" || card.type === "SC";
+  let defense: number;
+  if (errata) {
+    const dir = errataDir(card, working);
+    defense = tidy(move.value + specials + dir);
+  } else {
+    const bar = find(card.specials, "BAR") !== undefined;
+    const armorFactor = tidy(card.armor * AERO_PV_ARMOR.large * (bar ? 0.5 : 1));
+    working.push({ rule: "armor factor: Armor x 1.5, halved by BAR", detail: `${fmt(card.armor)} x 1.5${bar ? " / 2" : ""} = ${fmt(armorFactor)}`, cite });
+    working.push({ rule: "structure factor", detail: fmt(card.structure), cite });
+    const thresholdFactor = tidy((card.threshold ?? 0) * (card.size / AERO_PV_LARGE.thresholdSizeDivisor));
+    working.push({ rule: "threshold factor: Threshold x half the Size", detail: `${fmt(card.threshold ?? 0)} x ${fmt(card.size / 2)} = ${fmt(thresholdFactor)}`, cite });
+    defense = tidy(move.value + specials + armorFactor + card.structure + thresholdFactor);
+  }
   const subtotal = tidy(offense + defense);
   const value = Math.max(1, roundHalfUp(subtotal));
   working.push({ rule: "Point Value: offense + defense, rounded normally, at least 1", detail: `${fmt(offense)} + ${fmt(defense)} = ${fmt(subtotal)} gives ${fmt(value)}`, cite });
-  findings.push({ code: "pv-large-errata", message: "The errata v1.6 rewrites the small aerospace defense (a defense factor with a DropShip modifier) but names only the Movement Factor for large craft; we used the printed large-craft steps.", cite: AERO_PV_PAGES.errataThrust });
-  findings.push({ code: "pv-threshold-example", message: "The Threshold Factor uses the card's Threshold (p. 95: Armor over 3, over 4 arcs). The p. 144 text calls it a third of the Armor and its DropShip example uses 11 for 32 Armor; we read that as carried over from the fighter text, as MegaMek does.", cite });
-  findings.push({ code: "pv-published", message: "The published card sets (CAT35AS001, CAT35AS002, printed 2020-2021, before errata v1.6) print Point Values that neither the printed steps nor MegaMek reproduce (66 on the Leopard 3056 card, 68 by the book, 75 by MegaMek). We follow the book. MegaMek adds 4 to the Movement Factor, counts Point Defense in every arc, and, on a forum ruling, applies the offensive abilities, blanket multipliers and force bonuses to large craft.", cite: AERO_PV_PAGES.errataThrust });
+  if (errata) {
+    findings.push({ code: "pv-large-errata", message: "The errata v1.6 Defensive Interaction Rating (p. 142 replacement) is applied to DropShips and Small Craft, following the errata's own DropShip example (+2 aerospace, -2 DropShip, Defense Factor 1.0), in place of the printed p. 144 armor, structure and Threshold factors. The DropShip modifier is not in the p. 140 table; it is taken from that example.", cite: AERO_PV_PAGES.errataDefense });
+  } else {
+    findings.push({ code: "pv-large-errata", message: "The errata v1.6 rewrites the aerospace defense (p. 142) and gives a DropShip example, but names only the Movement Factor for the large-craft steps (p. 144); JumpShips, WarShips and space stations keep the printed armor, structure and Threshold factors.", cite: AERO_PV_PAGES.errataThrust });
+    findings.push({ code: "pv-threshold-example", message: "The Threshold Factor uses the card's Threshold (p. 95: Armor over 3, over 4 arcs). The p. 144 text calls it a third of the Armor and its DropShip example uses 11 for 32 Armor; we read that as carried over from the fighter text, as MegaMek does.", cite });
+  }
+  findings.push({ code: "pv-published", message: "The published card sets (CAT35AS001, CAT35AS002, printed 2020-2021, before errata v1.6) print Point Values that neither the printed steps nor MegaMek reproduce; on DropShips and Small Craft the errata's Defensive Interaction Rating, worked from a card's own figures, often does (66 on the Leopard 3056 card). We follow the book and its latest errata, so a different Threshold or arc on our card still moves the value. MegaMek adds 4 to the Movement Factor, counts Point Defense in every arc, and, on a forum ruling, applies the offensive abilities, blanket multipliers and force bonuses to large craft.", cite: AERO_PV_PAGES.errataThrust });
   return { value, offense, defense, subtotal, working, findings };
 }

@@ -309,7 +309,7 @@ export const AERO_PV_DEFENSE = { PNT: 1, RCA: 1, STL: 2 };
 export const AERO_PV_FORCE: Record<string, number> = { AECM: 3, BH: 2, C3RS: 2, ECM: 2, LECM: 0.5, PRB: 1, LPRB: 1, RCN: 2 };
 /** The Movement Factor and its errata (p. 142, 144, v1.6). */
 export const AERO_PV_MOVEMENT = { perThrust: 0.25, mid: { from: 7, to: 9, add: 0.5 }, high: { from: 10, add: 2 }, printedHighAdd: 1 };
-/** The errata's armor multiplier for fighters and small aerospace units (p. 142): 1.3 plus a tenth of the Threshold, at most 1.9; large units use 1.5 (p. 144). */
+/** The errata's armor multiplier (p. 142): 1.3 plus a tenth of the Threshold, at most 1.9, for fighters, Small Craft and DropShips; JumpShips, WarShips and stations use the printed 1.5 (p. 144). */
 export const AERO_PV_ARMOR = { fighterBase: 1.3, fighterPerThreshold: 0.1, fighterMax: 1.9, large: 1.5 };
 /** The Defense Factor's Type and Feature Modifiers for an aerospace unit (errata v1.6 p. 140, 142): has Thrust +2, an airborne DropShip -2 (the errata's own example), a Large unit -1, stealth armor +1. */
 export const AERO_PV_DEFENSE_MODIFIERS = { thrust: 2, dropship: -2, large: -1, stealth: 1 };
