@@ -83,6 +83,11 @@ describe("Classic BattleTech home", () => {
     await waitFor(async () => {
       expect(await rawEdition()).toBe("bcr-tm");
     });
+    // An edition whose vehicles and infantry come from a second book names it after the first (the Second Edition's CityTech).
+    await user.selectOptions(select, "second-edition");
+    expect(
+      screen.getByText(/^Play and construction: BattleTech \(Second Edition\) \(FASA\), FASA 1604, 1985\. Second book: CityTech \(FASA\), FASA 1608, 1986\.$/),
+    ).toBeTruthy();
   });
 
   it("offers every Classic edition a player can pick in the Edition select, and each pick is selected and shows its books", async () => {

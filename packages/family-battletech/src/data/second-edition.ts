@@ -4,6 +4,7 @@
 // here quotes the book; every page is a printed page read against the page images (edition-2nd-1985-citytech-1986-audit.md sections 1.1 to 1.9).
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
+import { SECOND_EDITION_UNITS } from "./second-edition-units";
 
 const BOOK = "BattleTech (Second Edition)";
 /** CityTech (FASA 1608, 1986), the edition's second book: its vehicles and infantry are printed there (plan tasks 3-4). */
@@ -93,6 +94,11 @@ export const SECOND_EDITION: EditionDiff = {
       "vehicle.mechOnly.0.page": 30,
       // CityTech builds no VTOL, so its table has no turret line for one.
       "vehicle.checkPages.type-vtol-turret": "absent",
+      // CityTech's fifteen platoons (p. 36), their to-hit numbers (p. 35) and the damage by the men left on its Infantry Record Form (PDF index 24).
+      "units.platoons.unitsPage": 36,
+      "units.platoons.tablesPage": 24,
+      "units.platoons.damagePage": 24,
+      "units.platoons.rangePage": 35,
       ...Object.fromEntries(Object.entries(VEHICLE_PAGES).map(([key, page]) => [`vehicle.checkPages.${key}`, page])),
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
     },
@@ -115,8 +121,8 @@ export const SECOND_EDITION: EditionDiff = {
     only: [],
     plus: [...(PARTS_IN_EDITION["second-edition"] ?? [])],
   },
-  // The 1985 book builds the BattleMech, and CityTech its vehicles; its infantry join with their own task (plan task 4).
-  unitTypes: { only: ["mech", "vehicle"] },
+  // The 1985 book builds the BattleMech, and CityTech builds its vehicles and lists its fifteen infantry platoons. It has no battle armor.
+  unitTypes: { only: ["mech", "vehicle", "infantry"] },
   // Inner Sphere only: the Clans came later than this book (audit s. 1.9).
   techBases: ["inner-sphere"],
   // The book prints no level word at all, so the ladder's first rung is the app's own name rather than a borrowed level.
@@ -160,11 +166,13 @@ export const SECOND_EDITION: EditionDiff = {
       // Its vehicle chapter gives no jump jets: they are the BattleMech's (p. 30).
       mechOnly: [{ what: "jump jets", stems: ["jump-jet"], page: 30 }],
     },
+    // CityTech's fifteen fixed platoons, their cost/tonnage (p. 36), their to-hit numbers by range (p. 35) and the damage by the men left on its
+    // Infantry Record Form (PDF index 24). The book lists no battle armor. Its pages and cites are CityTech's.
+    units: SECOND_EDITION_UNITS,
     // The page of each finding, on this book's own pages (design 2.4).
     checkPages: CHECK_PAGES,
   },
-  // The Manual's material this book does not have: its Land-Air 'Mech, its cost charts, its fixed infantry and battle armor, its free actuators (the
-  // 1985 sheet prints the hand and lower arm and no rule takes them off, audit s. 1.3), and the pages of its vehicles and unit types, which CityTech
-  // prints on its own pages.
-  drop: ["lam", "cost", "units", "armActuatorsFree"],
+  // The Manual's material this book does not have: its Land-Air 'Mech, its cost charts, its anti-'Mech attack table (CityTech prints none) and its
+  // free actuators (the 1985 sheet prints the hand and lower arm and no rule takes them off, audit s. 1.3).
+  drop: ["lam", "cost", "units.antiMech", "armActuatorsFree"],
 };

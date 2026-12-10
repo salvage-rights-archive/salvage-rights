@@ -282,10 +282,13 @@ export default function HomePage() {
   const bookText = (book: { title: string; printing: string; errata?: string }) => `${bookName(book.title)}, ${book.printing}${book.errata ? `, errata ${book.errata}` : ""}.`;
   const playBook = current?.books.find((b) => b.role === "play");
   const buildBook = current?.books.find((b) => b.role === "construction");
-  const bookLine =
+  const mainBooks =
     playBook && buildBook && bookText(playBook) === bookText(buildBook)
       ? `Play and construction: ${bookText(playBook)}`
       : [playBook && `Play: ${bookText(playBook)}`, buildBook && `Construction: ${bookText(buildBook)}`].filter(Boolean).join(" ");
+  // An edition whose vehicles and infantry come from a second book (the Second Edition's CityTech) names it beside the first.
+  const companion = current?.books.find((b) => b.role === "companion");
+  const bookLine = [mainBooks, companion && `Second book: ${bookText(companion)}`].filter(Boolean).join(" ");
   // The hint under the saved list names each label the units show; a list of an edition that prints none (the Fourth Edition) has no hint.
   const savedHint = bvHint(entries.map((entry) => entry.record?.editionId ?? entry.chassis?.editionId), "mech");
 
