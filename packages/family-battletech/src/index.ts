@@ -74,6 +74,7 @@ const aeroRoutes: FamilyRoute[] = [
   { path: "editor", label: "AeroTech unit editor", section: "workshop", load: () => import("./ui/aero/AeroEditorPage") },
   { path: "sheet", label: "AeroTech record sheet", section: "workshop", load: () => import("./ui/aero/AeroSheetPage") },
   { path: "fighter", label: "Simplified fighter builder", section: "workshop", load: () => import("./ui/aero/fighter/FighterPage") },
+  { path: "dropship", label: "DropShip record sheet", section: "workshop", load: () => import("./ui/aero/DropShipSheetPage") },
 ];
 
 const manifest: FamilyManifest = {
