@@ -11,13 +11,14 @@ import type { MechRecord } from "../../rules/mech";
 import { ArmorDiagram, StructureDiagram } from "./Diagrams";
 import CriticalTable from "./CriticalTable";
 import { HeatData, HeatScale } from "./HeatData";
+import LamPage from "./LamPage";
 import MechData from "./MechData";
 import QuirkPage, { QuirkLine } from "./QuirkPage";
 import SheetText from "./SheetText";
 import UnitPicture from "./UnitPicture";
 import WarriorData from "./WarriorData";
 import type { SheetPilot } from "./WarriorData";
-import { sheetFacts } from "./facts";
+import { editionLine, sheetFacts } from "./facts";
 import { INK, squeeze } from "./text";
 
 export const SHEET_WIDTH = 1700;
@@ -125,6 +126,7 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
         </text>
       </svg>
       <SheetText facts={facts} record={record} marks={marks} {...(textHeading ? { heading: textHeading } : {})} />
+      <LamPage record={record} catalog={catalog} title={name} editionName={editionLine(record.editionId, rulesetOf(record.editionId))} />
       {quirksInPlay && facts.quirks && <QuirkPage title={name} quirks={facts.quirks} adjusted={facts.heatKey !== undefined} />}
     </>
   );

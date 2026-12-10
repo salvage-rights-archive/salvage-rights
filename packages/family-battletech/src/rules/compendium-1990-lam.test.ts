@@ -102,9 +102,9 @@ describe("a Land-Air 'Mech under The BattleTech Compendium", () => {
     expect(io?.cite).toEqual({ book: "Interstellar Operations: Alternate Eras", page: 181 });
   });
 
-  it("is offered by the book, and not handed to a later book that has no LAM rules", () => {
+  it("is offered by the book, and handed to a later book with no LAM rules as apocryphal, with this book's rules (owner ruling 2026-12-10)", () => {
     expect(partOffered("configuration", "lam", EDITION, "standard")).toBe(true);
-    expect(["master-rules-revised", "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition"].map((id) => apocryphalIn(id).has("configuration:lam"))).toEqual([false, false, false, false, false]);
+    expect(["master-rules-revised", "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition"].map((id) => apocryphalIn(id).has("configuration:lam"))).toEqual([true, true, true, true, true]);
   });
 
   it("cannot be an OmniMech (p. 105)", () => {

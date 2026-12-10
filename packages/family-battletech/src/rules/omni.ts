@@ -344,7 +344,7 @@ export function mechAllowed(record: Pick<MechRecord, "unitType" | "configuration
   if (!bodies || bodies.bodies.includes(record.configuration)) return { ok: true };
   const body = configurationOf(record.configuration);
   const name = body ? `${/^[AEIOU]/i.test(body.name) ? "An" : "A"} ${body.name}` : `A ${record.configuration} 'Mech`;
-  const lamCite = rules?.lam === undefined ? LAM.cite : { book: rules.book, page: rules.lam.page };
+  const lamCite = rules?.lam === undefined ? LAM.cite : { book: rules.lam.borrowedFrom ?? rules.book, page: rules.lam.page };
   return { ok: false, why: `${name} cannot be built as an OmniMech`, cite: Object.hasOwn(LAM.conversionPercent, record.configuration) ? lamCite : bodies.bodyCite };
 }
 

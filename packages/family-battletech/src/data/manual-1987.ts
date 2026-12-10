@@ -2,6 +2,7 @@
 // manual-1987, task 1). The book compiles BattleTech, CityTech and AeroTech for the Inner Sphere alone: 'Mechs of 10 to 100 tons, the
 // seven vehicles, infantry and the LAM, with no Clan, no advanced equipment and no Battle Value. Nothing here quotes the book; every page
 // is a printed page read against the page images (edition-manual-1987-audit.md sections 4, 7, 9 and 11).
+import { MANUAL_LAM_MODES, MANUAL_LAM_MOVEMENT } from "./lam-books";
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 import { MANUAL_1987_COST } from "./cost-manual-1987";
@@ -98,6 +99,11 @@ export const MANUAL_1987: EditionDiff = {
       // The LAM: the 10 percent of p. 78 beside the BattleMech steps, priced on p. 84.
       "lam.page": 78,
       "lam.costPage": 84,
+      "lam.modes.0.page": 74,
+      "lam.modes.1.page": 74,
+      "lam.modes.2.page": 75,
+      "lam.modes.3.page": 74,
+      "lam.movement.page": 74,
       // The cost charts are this book's own pages (pp. 84-86), not numbers to map from the base's.
       "cost": "own",
       // The heat scale is the one its own record sheet prints (p. 90), with the effects of pp. 29-30.
@@ -150,8 +156,8 @@ export const MANUAL_1987: EditionDiff = {
     units: MANUAL_1987_UNITS,
     // The Land-Air 'Mech: 10 percent of the tonnage in conversion equipment (p. 78), which the chart of p. 84 prices at 75 percent of the weapons
     // and structure. The book prints no tonnage cap of its own, no minimum jump jets and no restriction of its own on engines, gyros, slots or the
-    // actuators: its LAM adds that one line to the BattleMech rules. The modes of pp. 74-75 are play text the tool does not model.
-    lam: { page: 78, costPage: 84, conversionPercent: 10, rounding: "half-ton", costFactor: 0.75, plain: true },
+    // actuators: its LAM adds that one line to the BattleMech rules. Its three modes (pp. 74-75) are kept as play text, and the AirMech and fighter figures are worked out from the BattleMech's.
+    lam: { page: 78, costPage: 84, conversionPercent: 10, rounding: "half-ton", costFactor: 0.75, plain: true, modes: MANUAL_LAM_MODES, movement: MANUAL_LAM_MOVEMENT },
     // The checks the book has no rules for: no level, era, shields, superheavy or primitive 'Mech, quadvee, patchwork, FrankenMech, OmniMech,
     // Artemis, myomer choice, stealth, AES, UMU, Clan CASE or pairing.
     checksOff: ["era", "level", "shields", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "omni", "artemis", "myomer", "stealth", "aes", "umu", "clan-case", "pairing"],

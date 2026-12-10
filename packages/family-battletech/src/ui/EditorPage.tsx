@@ -48,6 +48,7 @@ import LeaveConfirm from "./editor/LeaveConfirm";
 import { copyChassisToEdition, copyState, copyToEdition } from "../rules/copy-edition";
 import type { Lack } from "../rules/copy-edition";
 import CalculatorPanel from "./editor/CalculatorPanel";
+import LamModesPanel from "./editor/LamModesPanel";
 import { inferredWeight } from "./editor/gothicNotes";
 import FindingsPanel from "./editor/FindingsPanel";
 import { CompliancePanel, OfficialBadge, OfficialPanel } from "./editor/Marks";
@@ -923,6 +924,7 @@ function Editor({ initial, unsaved, startAt, catalog, storage }: { initial: Doc;
         {/* The Gothic books name no Official mark and no tournament check, so Gothic records show neither (hide, do not mark). */}
         {/* An edition whose book marks no levels has no Standard to verify against and no year to date the items by: the tournament check is of the current editions. */}
         {!gothic && asksLevels(ruleset) && namesEras(ruleset) && <CompliancePanel compliance={compliance} targetOf={targetOf} onChoose={focusTarget} />}
+        <LamModesPanel record={record} catalog={catalog} />
         <CalculatorPanel record={record} catalog={catalog} onCombatValue={(value) => { edit((d) => { if (value === undefined) delete d.combatValue; else d.combatValue = value; }, "combat-value"); }} />
       </div>
 

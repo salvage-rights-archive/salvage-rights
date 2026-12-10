@@ -196,7 +196,7 @@ const GOLDEN: Golden = {
   // Parts retaken again the same day (lines diffed): the large engines and the laser heat sinks gained the page that prints their level, and nothing else moved.
   // jump jets (p. 160), the rows a combat vehicle may now mount with their one item slot (none for the Artemis IV; TechManual pp. 98, 342-343, TO:AUE p. 217, IO:AE p. 215), and the ammunition rows that take
   // their weapon's units (`withAmmoUnits`). Every sample unit's line is as it was. Later the same day the Core Rulebook rows again: the Beagle probe at 2 slots (owner ruling, as Mordel).
-  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "04902b34696b69e0"], units: [88, "e91849d9325a4347"] },
+  "master-rules-revised": { parts: [20, "fee1b1239c4e278a"], rows: [276, "04902b34696b69e0"], units: [89, "9f52134be9eba5e2"] },
 };
 
 describe("the part overlays, row figures and sample units of the current editions and of Master Rules, Revised at Level Two", () => {
