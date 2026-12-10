@@ -365,18 +365,37 @@ describe("Point Value, large craft (p. 144)", () => {
     },
   });
 
-  it("the book's Threshold Factor: Size 3, Armor 32, Threshold 11 gives 16.5", () => {
-    const pv = aeroPointValue(card({ type: "DS", size: 3, thrust: 4, armor: 32, threshold: 11, structure: 10, arcs: [arc("Nose", [2, 2, 2])] }));
+  it("the book's Threshold Factor for a WarShip: Size 3, Armor 32, Threshold 11 gives 16.5", () => {
+    const pv = aeroPointValue(card({ type: "WS", size: 3, thrust: 4, armor: 32, threshold: 11, structure: 10, arcs: [arc("Nose", [2, 2, 2])] }));
     expect(pv.working.find((w) => w.rule.startsWith("threshold factor"))?.detail).toBe("11 x 1.5 = 16.5");
+    expect(pv.findings.some((f) => f.code === "pv-threshold-example")).toBe(true);
   });
 
   it("an aerodyne adds the Nose and Wing arcs unmodified, plus a quarter of the capital damage; the aft arc and Extreme do not count", () => {
     const pv = aeroPointValue(card({ type: "DA", size: 2, thrust: 4, armor: 20, threshold: 2, structure: 10, arcs: [arc("Nose", [2, 2, 1], [4, 4, 0]), arc("Left Wing", [1, 1, 1]), arc("Right Wing", [1, 1, 1]), arc("Aft", [9, 9, 9])] }));
     // Standard 5 + 3 + 3 = 11; capital 8 x 0.25 = 2; offense 13.
     expect(pv.offense).toBe(13);
-    // Defense: movement 1; armor 30; structure 10; threshold 2 x 1 = 2.
-    expect(pv.defense).toBe(1 + 30 + 10 + 2);
-    expect(pv.value).toBe(56);
+    // Defense (errata v1.6): movement 1; DIR (20 x 1.5 + 10) x 1.0 = 40.
+    expect(pv.defense).toBe(1 + 40);
+    expect(pv.value).toBe(54);
+  });
+
+  it("DropShips take the errata v1.6 DIR: +2 aerospace and -2 DropShip give a Defense Factor of 1.0, and no Threshold Factor", () => {
+    // Armor 17, Threshold 1: 17 x 1.4 = 23.8; + Structure 4 = 27.8, rounded up to the half point 28; movement 1.
+    const pv = aeroPointValue(card({ type: "DA", size: 1, thrust: 4, armor: 17, threshold: 1, structure: 4, arcs: [arc("Nose", [5, 6, 4]), arc("Left Wing", [3, 4, 4]), arc("Right Wing", [3, 4, 4])] }));
+    expect(pv.working.find((w) => w.rule.startsWith("defense factor"))?.detail).toBe("+2 aerospace -2 DropShip = 0: 1");
+    expect(pv.working.some((w) => w.rule.startsWith("threshold factor"))).toBe(false);
+    expect(pv.defense).toBe(29);
+    expect(pv.value).toBe(37 + 29);
+    expect(pv.findings.find((f) => f.code === "pv-large-errata")?.message).toMatch(/applied to DropShips and Small Craft/);
+  });
+
+  it("Small Craft take the errata v1.6 DIR without the DropShip modifier; the armor multiplier stops at 1.9", () => {
+    // Threshold 7: 1.3 + 0.7 = 2.0, capped at 1.9; armor 10 x 1.9 = 19; + 5 = 24; +2 aerospace -1 Large = 1, factor 1.1: 26.4, up to 26.5.
+    const pv = aeroPointValue(card({ type: "SC", size: 1, thrust: 6, armor: 10, threshold: 7, structure: 5, specials: [{ code: "LG", values: [], raw: "LG" }], arcs: [arc("Nose", [1, 1, 1])] }));
+    expect(pv.working.find((w) => w.rule.startsWith("armor factor"))?.detail).toBe("10 x 1.9 = 19");
+    expect(pv.working.find((w) => w.rule.startsWith("defense factor"))?.detail).toBe("+2 aerospace -1 Large = 1: 1.1");
+    expect(pv.working.find((w) => w.rule.startsWith("defensive interaction rating"))?.detail).toBe("(19 + 5) x 1.1 = 26.5");
   });
 
   it("a spheroid counts every arc and divides by 4 (a DropShip) or 3 (a JumpShip), with a fifth of the capital damage", () => {
