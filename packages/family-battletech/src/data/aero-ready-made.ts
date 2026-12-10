@@ -5,8 +5,8 @@
 // our own words on the record's notes. A design whose printed figures disagree with each other keeps them, and `slips` says so in our words.
 //
 // Left out on purpose (the list says so on the owner's decisions): the BattleTech Manual (1987) prints three DropShip sheets that another branch builds as
-// fixed units; its fighter chapter and the Compendium's (1990) print rules, no design; BattleSpace's own catalog is a different system (weapon classes
-// by arc, no weapon table the app holds); and AeroTech 2: Record Sheets (FanPro 10973) prints about three hundred filled sheets, a book of its own.
+// fixed units; its fighter chapter and the Compendium's (1990) print rules, no design; BattleSpace's catalog is held on its own section (data/battlespace-catalog.ts: weapon classes
+// by arc), not here; and AeroTech 2: Record Sheets (FanPro 10973) prints about three hundred filled sheets, a book of its own.
 import type { ReadyMadeDesign } from "./master-rules";
 
 export const AT1_BOOK = "AeroTech";
