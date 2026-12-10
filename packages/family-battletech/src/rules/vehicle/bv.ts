@@ -167,7 +167,7 @@ export function vehicleBv(record: VehicleRecord, catalog: Catalog, pilot: PilotS
     derivedItems.push(apoTargeting.name);
   }
   // Rear-firing weapons count half; where the forward-arc ones are worth less, they are halved instead. A turret (the second and the chin turret as well) is in no
-  // arc; a sponson's weapons are side-mounted ones (TO:AUE p. 160).
+  // arc and its weapons count whole (TechManual Battle Value v4.1, Turret-Mounted Weapons; v4.0 had them face forward); a sponson's weapons are side-mounted ones (TO:AUE p. 160).
   const turreted = (w: { location: string }) => w.location === "t" || w.location === "t2" || w.location === "ch";
   const rear = weapons.filter((w) => w.location === "b").reduce((s, w) => s + w.bv, 0);
   const forward = weapons.filter((w) => w.location !== "b" && !turreted(w)).reduce((s, w) => s + w.bv, 0);

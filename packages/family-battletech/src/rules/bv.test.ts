@@ -82,6 +82,28 @@ describe("worked examples from the book (TechManual Battle Value v4.1, pp. 304-3
   });
 });
 
+describe("the DemolitionMech of the v4.1 worked example (TechManual Battle Value v4.1, p. 305)", () => {
+  // WI-DM: 35 tons, walks 3 (runs 5), a fuel cell engine, industrial structure and 85 points of industrial armor, one single heat sink,
+  // a rock cutter, a wrecking ball and a small laser, an industrial cockpit without Advanced Fire Control.
+  const demolition = bipedRecord({
+    unitType: "industrialmech",
+    tons: 35,
+    chassis: { engine: { type: "fuel-cell", rating: 105 }, gyro: "standard", cockpit: "industrial", structure: "industrial", armorType: "industrial", myomer: "standard", heatSinks: { type: "single", count: 1 } },
+    armor: spread(9, 20, 12, 12, 8, 8, 8, 8),
+    mounts: [m("rock-cutter-is", "RA"), m("wrecking-ball-is", "LA"), m("small-laser-is", "RT")],
+  });
+
+  it("is 380: defensive 328.2 (structure 0.5, fuel cell 1.0), weapon rating 58, offensive 52.2 after the IndustrialMech's 0.9", () => {
+    const bv = battleValue(demolition, catalog);
+    expect(bv.defensive.subtotal).toBe(273.5);
+    expect(bv.defensive.rating).toBe(328.2);
+    expect(bv.offensive.heatEfficiency).toBe(5);
+    expect(bv.offensive.weaponRating).toBe(58);
+    expect(bv.offensive.speedFactor).toBe(1);
+    expect(bv.baseBv).toBe(380);
+  });
+});
+
 describe("Land-Air 'Mech and tripod (Interstellar Operations: Alternate Eras pp. 186, 188)", () => {
   // The Phoenix Hawk LAM's defensive side: 128 armor, 83 structure, 50 tons, jump 5 (AirMech flank 23), one fuel slot.
   const lam = bipedRecord({
@@ -521,6 +543,11 @@ describe("items an IndustrialMech check against mordel.net turned up", () => {
     expect(rows.slice(0, 2).map((r) => (r ? priceOf(r)?.price : undefined))).toEqual([40_000, 64_000]);
     const bv = battleValue(biped([m("srm-6-os-is", "RA"), m("srm-6-ios-clan", "LA")]), catalog);
     expect([bv.offensive.weapons.map((w) => w.unmodifiedBv), bv.offensive.totalWeaponHeat, bv.unvalued]).toEqual([[12, 12], 2, []]);
+  });
+
+  it("counts each slot of a prototype improved jump jet as explosive equipment, 1 point (IO errata v1.21, the notes to the added IJJ-P entry)", () => {
+    expect(battleValue(biped(many(3, "prototype-improved-jump-jet-is")), catalog).defensive.explosiveAmmo).toBe(3);
+    expect(battleValue(biped(many(1, "jump-jet-is")), catalog).defensive.explosiveAmmo).toBe(0);
   });
 
   it("counts 2 heat a hex, at least 6, for prototype improved jump jets, and the longer jump of the jets and a Mechanical Jump Booster (IO:AE p.97; TO:AUE p.192)", () => {
