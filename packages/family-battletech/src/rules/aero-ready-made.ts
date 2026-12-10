@@ -7,13 +7,15 @@ import type { ReadyMadeDesign } from "../data/master-rules";
 import { newAeroRecord } from "./aero";
 import type { AeroRecord } from "./aero";
 import { markAeroOfficial } from "./aero-checks";
+import { bsReadyMadeList, bsReadyMadeOf } from "./battlespace-ready-made";
+import { BATTLESPACE } from "./battlespace-section";
 import type { Catalog } from "./catalog";
 
 /** The editions that print designs, in the order the books came. */
 export const AERO_READY_MADE_EDITIONS: readonly string[] = [...new Set(AERO_READY_MADE.map((spec) => spec.edition))];
 
 /** The rows of an edition's list: empty where the edition's own books print no design the app holds. */
-export const aeroReadyMadeList = (editionId: string): readonly ReadyMadeDesign[] => aeroReadyMadeDesigns(editionId);
+export const aeroReadyMadeList = (editionId: string): readonly ReadyMadeDesign[] => (editionId === BATTLESPACE ? bsReadyMadeList : aeroReadyMadeDesigns(editionId));
 
 function recordOf(spec: AeroReadyMadeSpec, catalog: Catalog): AeroRecord {
   const record = newAeroRecord(
@@ -58,4 +60,4 @@ export function aeroReadyMadeOf(designId: string, catalog: Catalog): AeroRecord 
 
 /** The builder of an AeroTech edition's list, or undefined for an edition whose books print none the app holds. */
 export const aeroReadyMadeBuilder = (editionId: string | undefined): ((designId: string, catalog: Catalog) => AeroRecord) | undefined =>
-  editionId !== undefined && AERO_READY_MADE_EDITIONS.includes(editionId) ? aeroReadyMadeOf : undefined;
+  editionId === BATTLESPACE ? (designId) => bsReadyMadeOf(designId) : editionId !== undefined && AERO_READY_MADE_EDITIONS.includes(editionId) ? aeroReadyMadeOf : undefined;

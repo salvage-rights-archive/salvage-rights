@@ -1,0 +1,75 @@
+// The rules check of a BattleSpace craft (`AeroRecord.bs`): what the 1993 Rulebook says a craft must be, held to the figures the record has. Findings are
+// advice, never refusals, and every message states its numbers in our words. The Sourcebook's own catalog was not built by the Rulebook's steps, so
+// a design taken from it is held only to what any craft must be (Maximum Thrust, the mass limits, a figure for every facing the book prints); the construction
+// worksheet (rules/battlespace-construction.ts) is shown beside a design as information, not as a check.
+import type { AeroFinding } from "./aero-checks";
+import type { AeroRecord } from "./aero";
+import { BS_KIND_NAME, bsArmorFacings } from "./battlespace-section";
+import { BS_MASS_LIMITS, BS_RULEBOOK, bsMaxThrust } from "./battlespace-construction";
+
+const num = (n: number): string => String(Math.round(n * 1000) / 1000);
+const BOOK = BS_RULEBOOK;
+
+/** The findings of a BattleSpace record; none for a record without the section. */
+export function checkBattleSpace(record: AeroRecord): AeroFinding[] {
+  const bs = record.bs;
+  if (bs === undefined) return [];
+  const out: AeroFinding[] = [];
+  const name = BS_KIND_NAME[bs.kind];
+
+  // Mass: the Rulebook's limits for the craft it builds (p. 64 DropShips, p. 72 JumpShips and WarShips).
+  if (!(record.tons > 0)) out.push({ check: "bs-mass", level: "error", message: `The ${name.toLowerCase()} has no mass.`, where: { field: "tons" } });
+  else if (bs.kind === "dropship") {
+    const limits = BS_MASS_LIMITS[record.shape === "spheroid" ? "spheroid" : "aerodyne"];
+    if (record.tons < limits.min || record.tons > limits.max) {
+      out.push({ check: "bs-mass", level: "warning", message: `A ${record.shape === "spheroid" ? "spheroid" : "aerodyne"} DropShip masses ${num(limits.min)} to ${num(limits.max)} tons; this one is ${num(record.tons)}.`, where: { field: "tons" }, cite: `${BOOK}, p. 64` });
+    }
+  } else if (bs.kind === "jumpship" || bs.kind === "warship") {
+    const max = BS_MASS_LIMITS[bs.kind].max;
+    if (record.tons > max) out.push({ check: "bs-mass", level: "warning", message: `A ${name} masses at most ${num(max)} tons; this one is ${num(record.tons)}.`, where: { field: "tons" }, cite: `${BOOK}, p. 72` });
+  }
+
+  // Thrust: a large craft's Maximum Thrust is Safe Thrust times 1.5, rounded up (pp. 64, 73). A fighter's is its AeroTech Overthrust (p. 78), which the books round their own way.
+  const large = bs.kind === "dropship" || bs.kind === "jumpship" || bs.kind === "warship";
+  if (large && bs.maxThrust !== undefined && record.thrust.safe > 0 && bs.maxThrust !== bsMaxThrust(record.thrust.safe)) {
+    out.push({
+      check: "bs-thrust",
+      level: "warning",
+      message: `Safe Thrust ${num(record.thrust.safe)} gives a Maximum Thrust of ${num(bsMaxThrust(record.thrust.safe))} (one and a half times, rounded up), not ${num(bs.maxThrust)}.`,
+      where: { field: "thrust" },
+      cite: `${BOOK}, p. 64`,
+    });
+  }
+  if (bs.maxThrust !== undefined && bs.maxThrust < record.thrust.safe) {
+    out.push({ check: "bs-thrust", level: "error", message: `Maximum Thrust ${num(bs.maxThrust)} is below Safe Thrust ${num(record.thrust.safe)}.`, where: { field: "thrust" }, cite: `${BOOK}, p. 64` });
+  }
+
+  // Armor: a fighter has one Armor Value, a DropShip, JumpShip or WarShip one per facing, a station one for each of six sides.
+  if (bs.kind === "fighter" || bs.kind === "small-craft") {
+    if (bs.armorValue === undefined) out.push({ check: "bs-armor", level: "note", message: "No Armor Value is set.", where: { field: "armor.points" } });
+  } else if (bs.kind === "station") {
+    if (bs.armorEachSide === undefined && bs.armor === undefined) out.push({ check: "bs-armor", level: "note", message: "No armor is set for the station's six sides.", where: { field: "armor.points" } });
+  } else {
+    const facings = bs.armor === undefined ? [] : Object.keys(bs.armor);
+    for (const facing of bsArmorFacings(bs.kind)) {
+      if (!facings.includes(facing) && !(facing === "Fore" && facings.includes("Nose"))) out.push({ check: "bs-armor", level: "note", message: `No armor value is set for the ${facing} facing.`, where: { field: `armor.points.${facing}` } });
+    }
+  }
+
+  // Weapons: every line names its arc and its class; a damage or heat figure is never negative; a fighter's line has mounts.
+  bs.weapons.forEach((line, index) => {
+    const where = { field: `weapons.${String(index)}`, arc: line.arc };
+    if (line.arc.trim() === "" || line.weaponClass.trim() === "") out.push({ check: "bs-weapons", level: "note", message: `Weapons line ${String(index + 1)} has no ${line.arc.trim() === "" ? "arc" : "class"}.`, where });
+    for (const [label, value] of [["heat", line.heat], ["Short", line.s], ["Medium", line.m], ["Long", line.l], ["Extreme", line.e]] as const) {
+      if (value !== null && value < 0) out.push({ check: "bs-weapons", level: "error", message: `${line.arc} ${line.weaponClass}: ${label} is below zero.`, where });
+    }
+    if ((bs.kind === "fighter" || bs.kind === "small-craft") && (line.mounts === undefined || line.mounts < 1)) out.push({ check: "bs-weapons", level: "note", message: `${line.arc} ${line.weaponClass}: no mount count is set.`, where });
+  });
+
+  // Heat sinks against the heat of the whole table: the sheet shows the figures; a ship whose weapons make more heat than it has sinks is told so.
+  const heat = bs.weapons.reduce((sum, line) => sum + (line.heat ?? 0), 0);
+  if (bs.heatSinks !== undefined && bs.weapons.length > 0 && heat > bs.heatSinks) {
+    out.push({ check: "bs-heat", level: "note", message: `Firing every weapon at once makes ${num(heat)} heat against ${num(bs.heatSinks)} heat sinks.`, where: { field: "heatSinks" } });
+  }
+  return out;
+}
