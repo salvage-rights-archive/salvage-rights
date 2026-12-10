@@ -38,7 +38,7 @@ function Guard({ measure, x, y, size, max, anchor = "start", weight = 400, bold 
   );
 }
 
-function Fit({ text, x, y, size, max, anchor = "start", weight = 400 }: { text: string; x: number; y: number; size: number; max: number; anchor?: "start" | "end" | "middle"; weight?: number }) {
+export function Fit({ text, x, y, size, max, anchor = "start", weight = 400 }: { text: string; x: number; y: number; size: number; max: number; anchor?: "start" | "end" | "middle"; weight?: number }) {
   return (
     <Guard measure={text} x={x} y={y} size={size} max={max} anchor={anchor} weight={weight}>
       {text}
