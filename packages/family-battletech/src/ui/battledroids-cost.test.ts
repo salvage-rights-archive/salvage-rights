@@ -6,12 +6,12 @@ import { createElement } from "react";
 import { afterEach, beforeAll, describe, expect, it } from "vitest";
 import { LEGACY_EDITIONS } from "../data/editions";
 import { rulesetOf } from "../data/rulesets";
-import CalculatorPanel from "../ui/editor/CalculatorPanel";
-import { loadCatalog } from "./catalog";
-import type { Catalog } from "./catalog";
-import { costRulesOf, unitCost } from "./cost";
-import { bipedRecord, mount, quadRecord } from "./fixtures";
-import type { MechRecord } from "./mech";
+import CalculatorPanel from "./editor/CalculatorPanel";
+import { loadCatalog } from "../rules/catalog";
+import type { Catalog } from "../rules/catalog";
+import { costRulesOf, unitCost } from "../rules/cost";
+import { bipedRecord, mount, quadRecord } from "../rules/fixtures";
+import type { MechRecord } from "../rules/mech";
 
 const EDITION = "battledroids";
 let catalog: Catalog;
