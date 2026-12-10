@@ -183,13 +183,14 @@ function samples(edition: string, level: "standard" | undefined): Record<string,
   return out;
 }
 
+// Rows retaken again on 2026-12-10 for the errata audit (BA Advanced SRM OS weights, BA cutting torch date, BA Clan improved sensors range).
 // Rows retaken on 2026-12-10: only the flight deck, helipad and landing deck rows (six, TO:AUE p. 219) were added.
 // Per edition: [count, checksum] of the part lines, the row lines, and the sample lines (every unit's findings, cost and Battle Value).
 // Current editions' row checksums retaken on 2026-12-09 (checked: the only change is `ship` added to the capital missile launchers' unit types).
 type Golden = Record<string, { parts: [number, string]; rows: [number, string]; units: [number, string] }>;
 const GOLDEN: Golden = {
-  "total-warfare": { parts: [82, "3ae01a5d6df1b95a"], rows: [1612, "6cf67828ec50729c"], units: [73, "c731d92fc77fa095"] },
-  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1612, "63d2f879eafceaaf"], units: [73, "c731d92fc77fa095"] },
+  "total-warfare": { parts: [82, "3ae01a5d6df1b95a"], rows: [1612, "7ce2882cbc57de37"], units: [73, "c731d92fc77fa095"] },
+  "bcr-tm": { parts: [82, "3ae01a5d6df1b95a"], rows: [1612, "256e1206f9dff435"], units: [73, "c731d92fc77fa095"] },
   // The sample units were run at 3cab3b2 and at a516340 (a temporary worktree of that commit, the same test file). The current editions were equal. Master Rules, Revised differed by two lines: a "level" error
   // on the tripod and on the Land-Air 'Mech, cited to IO:AE in Advanced's words, that the Level Three slice let through (review 9, T8: a book named only for a weight joined the books the edition plays, and
   // the level check, now on for the edition, asked the body for TechManual's level and not the list's). The fix removes both: every checksum here is a516340's exactly.
