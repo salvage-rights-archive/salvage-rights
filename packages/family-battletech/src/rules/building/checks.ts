@@ -47,6 +47,7 @@ import {
   standardCf,
   weaponLimit,
 } from "./construct";
+import { complexFindings, complexFuel, feedOf } from "./complex";
 import { connected, outerSides, sameHex, uniqueHexes } from "./layout";
 
 export interface BuildingFinding {
@@ -62,7 +63,7 @@ const AR = (p: number | string): string => `${TO_AR}, p. ${String(p)}`;
 const AUE = (p: number | string): string => `${TO_AUE}, p. ${String(p)}`;
 const num = (n: number): string => String(tidy(n));
 
-type Check = (record: BuildingRecord, catalog: Catalog) => BuildingFinding[];
+type Check = (record: BuildingRecord, catalog: Catalog, mates: readonly BuildingRecord[]) => BuildingFinding[];
 
 /** "hex 2" for the second hex of the building; the hex as written where it is not one of them. */
 const hexName = (record: BuildingRecord, hex: string): string => {
@@ -234,7 +235,7 @@ const equipmentCheck: Check = (record, catalog) => {
   return out;
 };
 
-const powerCheck: Check = (record, catalog) => {
+const powerCheck: Check = (record, catalog, mates) => {
   if (record.kind !== "building" || !record.structure) return [];
   const rules = rulesOf(record);
   const out: BuildingFinding[] = [];
@@ -242,9 +243,9 @@ const powerCheck: Check = (record, catalog) => {
   for (const m of record.mounts) {
     const generator = powerGeneratorOf(m.generator);
     if (!generator) continue;
-    const book = generatorTonsFor(record, catalog, generator.id);
-    if (m.size === undefined) out.push({ check: "power", level: "warning", message: `The ${generator.label.toLowerCase()} generator has no weight; the book gives ${num(book)} tons for this building alone.`, where: { mountId: m.id }, cite: AR(132) });
-    else if (m.size !== book) out.push({ check: "power", level: "warning", message: `The ${generator.label.toLowerCase()} generator weighs ${num(m.size)} tons; the book's formula gives ${num(book)} for this building alone (hexes times levels plus a tenth of the Heavy energy weapons' tons, times ${num(generator.weightMultiplier)}, rounded up). A generator that feeds a complex is worked out over its buildings.`, where: { mountId: m.id }, cite: AR(132) });
+    const book = generatorTonsFor(record, catalog, generator.id, feedOf(mates, catalog));
+    if (m.size === undefined) out.push({ check: "power", level: "warning", message: `The ${generator.label.toLowerCase()} generator has no weight; the book gives ${num(book)} tons${mates.length > 0 ? " for this complex" : " for this building alone"}.`, where: { mountId: m.id }, cite: AR(132) });
+    else if (m.size !== book) out.push({ check: "power", level: "warning", message: `The ${generator.label.toLowerCase()} generator weighs ${num(m.size)} tons; the book's formula gives ${num(book)} for ${mates.length > 0 ? `the ${String(mates.length + 1)} buildings of its complex` : "this building alone"} (hexes times levels plus a tenth of the Heavy energy weapons' tons, times ${num(generator.weightMultiplier)}, rounded up).${mates.length === 0 ? " A generator that feeds several buildings is worked out over all of them: name their complex." : ""}`, where: { mountId: m.id }, cite: AR(132) });
     if (generator.noRooftop === true && record.mounts.some((x) => x.turret === true)) out.push({ check: "power", level: "error", message: `A ${generator.label.toLowerCase()} generator keeps other rooftop equipment off the building; this one has a turret.`, where: { mountId: m.id }, cite: AR(132) });
     if (rules?.capacity === "none") out.push({ check: "power", level: "error", message: "This classification carries no equipment, so no generator.", where: { mountId: m.id }, cite: AR(127) });
   }
@@ -254,10 +255,10 @@ const powerCheck: Check = (record, catalog) => {
   const heat = heatBalance(record, catalog);
   if (heat.needed > heat.dissipated) out.push({ check: "heat", level: "warning", message: `Without a fusion or fission generator the energy weapons fired together make ${num(heat.needed)} heat and the heat sinks dissipate ${num(heat.dissipated)}. (A mobile structure with other power must carry enough sinks, ${AUE(83)}; we read the same for a building.)`, where: { field: "heat" }, cite: AR(130) });
   if (!hasGenerator && rules?.capacity !== "none") out.push({ check: "power", level: "note", message: "No power generator: the building draws power from the local grid (the book's default), so it is built as drawing power indirectly.", cite: AR(131) });
-  const fuel = ownFuel(record, catalog);
+  const fuel = mates.length > 0 ? complexFuel(record, mates, catalog) : ownFuel(record, catalog);
   if (fuel !== undefined) {
     const stored = liquidCapacity(record, catalog);
-    out.push({ check: "fuel", level: "note", message: `This generator burns ${num(fuel.daily)} tons a day (a month is ${num(fuel.month)}), counting this building alone and ${String(fuel.hours)} hours of weapon use a day; a month's fuel wants ${num(Math.ceil(fuel.month / BUILDING_FUEL.liquidPerTon))} tons of liquid storage bay at ${String(BUILDING_FUEL.liquidPerTon)} ton of fuel to the ton, in this building or another.${stored > 0 ? ` This building holds ${num(stored)} tons of fuel.` : ""}`, cite: AR(133) });
+    out.push({ check: "fuel", level: "note", message: `This generator burns ${num(fuel.daily)} tons a day (a month is ${num(fuel.month)}), counting ${mates.length > 0 ? "the whole complex" : "this building alone"} and ${String(fuel.hours)} hours of weapon use a day; a month's fuel wants ${num(Math.ceil(fuel.month / BUILDING_FUEL.liquidPerTon))} tons of liquid storage bay at ${String(BUILDING_FUEL.liquidPerTon)} ton of fuel to the ton, in this building or another.${stored > 0 ? ` This building holds ${num(stored)} tons of fuel.` : ""}`, cite: AR(133) });
   }
   return out;
 };
@@ -300,7 +301,7 @@ const optionsCheck: Check = (record) => {
 const doorsCheck: Check = (record) => {
   const s = record.structure;
   if (!s || record.kind !== "building") return [];
-  const doors = s.doors ?? [];
+  const doors = Array.isArray(s.doors) ? s.doors : [];
   if (doors.length === 0) return [];
   const rules = rulesOf(record);
   const out: BuildingFinding[] = [];
@@ -347,6 +348,6 @@ const elevatorsCheck: Check = (record, catalog) => {
 };
 
 /** Every finding for a gun emplacement or building. */
-export function checkBuilding(record: BuildingRecord, catalog: Catalog): BuildingFinding[] {
-  return [structureCheck, armorCheck, weightCheck, weaponsCheck, rooftopCheck, equipmentCheck, powerCheck, optionsCheck, doorsCheck, elevatorsCheck].flatMap((check) => check(record, catalog));
+export function checkBuilding(record: BuildingRecord, catalog: Catalog, mates: readonly BuildingRecord[] = []): BuildingFinding[] {
+  return [structureCheck, armorCheck, weightCheck, weaponsCheck, rooftopCheck, equipmentCheck, powerCheck, optionsCheck, doorsCheck, elevatorsCheck].flatMap((check) => check(record, catalog, mates)).concat(complexFindings(record, mates));
 }

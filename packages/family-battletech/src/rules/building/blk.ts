@@ -16,6 +16,7 @@ import { loadedAsOf, munitionName, standardAmmoOf } from "../megamek/munitions";
 import { megamekName, megamekRow, spellings } from "../megamek/names";
 import { quirkWarnings, unitQuirkOf, unitQuirkWords, weaponQuirkOf, weaponQuirkWords, written } from "../megamek/quirks";
 import type { BuildingFacing, BuildingMount, BuildingRecord, BuildingStructure, KeptBlock } from "./building";
+import { toOrigin } from "./layout";
 
 export type BuildingImport = { ok: true; record: BuildingRecord; notes: string[] } | { ok: false; message: string };
 
@@ -282,8 +283,17 @@ function lineOf(m: BuildingMount, record: BuildingRecord, catalog: Catalog): str
 }
 
 /** A gun emplacement or building record as the text of a MegaMek .blk file, the name for it, and what of the unit the file does not hold. */
-export function toBuildingBlk(record: BuildingRecord, catalog: Catalog): { fileName: string; text: string; warnings: string[] } {
+export function toBuildingBlk(record: BuildingRecord, catalog: Catalog): { fileName: string; text: string; warnings: string[]; refused?: string } {
   const warnings: string[] = [];
+  // MegaMek's building files hold four classes (standard, hangar, fortress, gun emplacement). A tent, fence, wall, bridge or Castles Brian written under one of those codes would be read as
+  // another kind of building, so no file is written for them (the owner's ruling of 2026-12-08, question 6: our own sheets only, warned on export).
+  const own = record.structure;
+  if (record.kind === "building" && own?.classification && own.megamekCodes === undefined && classCodeOf(own.classification) === undefined) {
+    const found = buildingClassOf(own.classification)?.label ?? own.classification;
+    const label = own.classification === "castle-brian" ? found : found.toLowerCase();
+    const refused = `MegaMek has no ${label} building: its files hold standard buildings, hangars, fortresses and gun emplacements. No file is written, because MegaMek would read it as another kind of building. Use Export to keep this ${label} in our own file, and its record sheet to print it.`;
+    return { fileName: "", text: "", warnings: [refused], refused };
+  }
   const blocks: string[] = ["#Written by Salvage Rights"];
   const put = (tag: string, ...lines: (string | number)[]) => blocks.push([`<${tag}>`, ...lines.map(String), `</${tag}>`].join("\n"));
   const building = record.kind === "building";
@@ -304,15 +314,23 @@ export function toBuildingBlk(record: BuildingRecord, catalog: Catalog): { fileN
     put("armor", s?.armor ?? 0);
     // Every level of every hex, empty ones too, then any place the mounts name that the hexes do not.
     const places: [number, string][] = [];
+    // MegaMek's own files have the first hex at the origin; a building drawn elsewhere on our picker is moved there, its items with it.
+    const shift = toOrigin(s?.hexes ?? []);
     const add = (lvl: number, hex: string) => {
       if (!places.some(([l, h]) => l === lvl && h === hex)) places.push([lvl, hex]);
     };
-    for (const hex of s?.hexes ?? []) for (let lvl = 0; lvl < (s?.levels ?? 0); lvl += 1) add(lvl, hex);
-    for (const m of record.mounts) {
+    const written = record.mounts.filter((m) => m.special !== "unspecified");
+    for (const hex of s?.hexes ?? []) for (let lvl = 0; lvl < (s?.levels ?? 0); lvl += 1) add(lvl, shift(hex));
+    for (const m of written) {
       if (m.level === undefined) warnings.push(`${m.name} has no building level, so it is written on the ground floor.`);
-      add(m.level ?? 0, m.location);
+      add(m.level ?? 0, shift(m.location));
     }
-    for (const [lvl, hex] of places) put(`Level ${String(lvl)} ${hex} Equipment`, ...record.mounts.filter((m) => (m.level ?? 0) === lvl && m.location === hex).map((m) => lineOf(m, record, catalog)));
+    for (const [lvl, hex] of places) put(`Level ${String(lvl)} ${hex} Equipment`, ...written.filter((m) => (m.level ?? 0) === lvl && shift(m.location) === hex).map((m) => lineOf(m, record, catalog)));
+    if (written.length !== record.mounts.length) warnings.push("MegaMek has no unspecified equipment, so the file leaves it out.");
+    if (record.mounts.some((m) => m.automated === true)) warnings.push("MegaMek's files cannot mark a weapon as automated, so the file leaves that out.");
+    if ((s?.doors ?? []).length > 0) warnings.push("MegaMek's files cannot hold large doors, so the file leaves them out.");
+    if ((s?.elevators ?? []).length > 0) warnings.push("MegaMek's files cannot hold industrial elevators, so the file leaves them out.");
+    if (s?.subsurface !== undefined) warnings.push("MegaMek's files cannot say a building is subsurface, so the file leaves it out.");
   } else {
     put("GUNS Equipment", ...record.mounts.map((m) => lineOf(m, record, catalog)));
   }
@@ -331,7 +349,7 @@ export function toBuildingBlk(record: BuildingRecord, catalog: Catalog): { fileN
     put("height", s?.levels ?? 0);
     put("cf", s?.cf ?? 0);
     if (s?.crew !== undefined) put("crew", s.crew);
-    put("coords", ...(s?.hexes ?? []));
+    put("coords", ...(s?.hexes ?? []).map(toOrigin(s?.hexes ?? [])));
   } else {
     put("turret", record.turret === false ? 0 : 1);
   }
