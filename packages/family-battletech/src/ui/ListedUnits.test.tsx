@@ -368,7 +368,19 @@ describe("the Second Edition's platoons", () => {
     expect(figures("Platoon figures").filter((text) => text?.includes("p. 36"))).toEqual([
       "28 troopers (Inner Sphere platoon, CityTech, p. 36)",
       "Movement 1 Ground (CityTech, p. 36)",
+      "Cost/tonnage 7: the book's balance figure (CityTech, p. 36)",
     ]);
+  });
+
+  it("balances the platoon by its cost/tonnage, because the book prints no price at all", async () => {
+    const units = listedUnits(rulesetOf("second-edition"))!;
+    const record = { ...newListedInfantry("second-edition", units.platoons.entries[0]!, "inner-sphere", false), id: "i1", name: { chassis: "Foot rifles", model: "" } };
+    await saveInfantry(record);
+    openInfantry("i1");
+    await waitFor(() => expect(figures("Platoon figures").some((text) => text?.includes("Cost/tonnage 7"))).toBe(true));
+    const lines = figures("Platoon figures");
+    expect(lines).toContain("Cost/tonnage 7: the book's balance figure (CityTech, p. 36)");
+    expect(lines.some((text) => text?.includes("C-bills"))).toBe(false);
   });
 });
 

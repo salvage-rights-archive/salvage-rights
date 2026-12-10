@@ -59,7 +59,10 @@ export function listedInfantryFacts(record: InfantryRecord, catalog: Catalog): s
     `${String(troopers)} troopers; movement ${platoonMoveText(entry)}`,
     `Damage ${String(platoonDamage(units, entry, troopers))} at full strength; Gunnery ${String(record.skills.gunnery)}; ${record.antiMech ? "trained against 'Mechs" : "not trained against 'Mechs"}`,
     `Range modifiers by hex from 0: ${row.map((m, hex) => `${String(hex)} ${m === null ? "out" : signed(m)}`).join(", ")}`,
-    `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (${costAt})`}${bvName === undefined ? "" : `; ${bvName} ${bv.bv === undefined ? "not printed" : `${String(bv.bv)} (${bvAt})`}`}`,
+        // A book that prints no price balances the platoon by its cost/tonnage, and the sheet prints that figure in its place.
+    entry.costTonnage === undefined
+      ? `Cost ${cost.unpriced.length > 0 ? "not printed" : `${money(cost.total)} C-bills (${costAt})`}${bvName === undefined ? "" : `; ${bvName} ${bv.bv === undefined ? "not printed" : `${String(bv.bv)} (${bvAt})`}`}`
+      : `Cost/tonnage ${String(entry.costTonnage)}: the book's balance figure (${units.citeBook === undefined ? "" : `${units.citeBook}, `}p. ${String(units.platoons.unitsPage)})`,
     ...(bv.notes ?? []),
     // The level the unit is built at and the special equipment of Maximum Tech it carries (pp. 38-42), where the edition has levels.
     ...(asksLevels(ruleset) && three !== undefined ? [`Rules level: ${levelRow(record.rulesLevel ?? DEFAULT_LEVEL, ruleset).label}.${held.length === 0 ? "" : ` Special equipment: ${held.map((o) => (o.id === "narc" ? `${o.name} (${String(record.listed?.narc ?? 1)})` : o.id === "field-gun" ? `${o.name} (${String(record.fieldGun.count)})` : o.name)).join(", ")}.`}`] : []),
