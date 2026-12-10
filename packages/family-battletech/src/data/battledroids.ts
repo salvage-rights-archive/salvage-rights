@@ -2,6 +2,7 @@
 // for play and construction: Battledroids of 5 to 100 tons, the 14 rows of its Weapons Table (p. 20), the single heat sink and the jump jet its design
 // chapter gives (pp. 24-25), and nothing else. No price, no Battle Value, no levels and no dates. Nothing here quotes the book; every page is a printed
 // page read against the page image (edition-battledroids-1984-audit.md sections 3, 5, 6 and 9).
+import { BATTLEDROIDS_FIXED_UNITS, BATTLEDROIDS_READY_MADE_LIST } from "./battledroids-units";
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 
@@ -81,6 +82,10 @@ export const BATTLEDROIDS: EditionDiff = {
       "typePages.mech": 23,
       // The book builds no vehicle: its tanks, jeeps and infantry are fixed units (audit s. 2).
       "typePages.vehicle": "absent",
+      // The ten listings of pp. 16-17 and the fixed units of pp. 22-23 carry the book's own pages, which the map does not hold: the walk leaves
+      // both lists as they are.
+      readyMade: "own",
+      fixedUnits: "own",
       "tonnage.page": 23,
       "minimumAmmo.page": 25,
       "structure.page": 24,
@@ -136,6 +141,10 @@ export const BATTLEDROIDS: EditionDiff = {
     heat: { cite: { book: BOOK, page: 12 } },
     // The page of each finding, on this book's own pages.
     checkPages: CHECK_PAGES,
+    // The ten Battledroids its Expert chapter lists (pp. 16-17), figure for figure, each with the slip its own figures leave.
+    readyMade: BATTLEDROIDS_READY_MADE_LIST,
+    // The three tanks, two jeeps and one 9-man squad it prints with no construction rules (pp. 22-23).
+    fixedUnits: BATTLEDROIDS_FIXED_UNITS,
   },
   // The Second Edition's material this book does not have: CityTech's vehicle construction and its platoons. Its price, its Land-Air 'Mech and its
   // free actuators are already gone from the Second Edition (the 1984 sheet prints the hand and lower arm and no rule takes them off, audit s. 3).

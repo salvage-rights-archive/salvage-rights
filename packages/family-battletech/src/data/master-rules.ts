@@ -340,6 +340,9 @@ export interface EditionRules {
    * (plan fourth-edition, task 3), the Third Edition's fourteen (plan third-edition, task 5) and the Rules of Warfare's nineteen. Absent:
    * the edition prints none. */
   readyMade?: readonly ReadyMadeDesign[];
+  /** The fixed units the edition's book prints with no construction rules and no record sheet, as figures a screen sorts and shows: Battledroids'
+   * three tanks, two jeeps and one squad (pp. 22-23). Absent: the book prints none. */
+  fixedUnits?: readonly FixedUnit[];
 }
 
 /** A one-page fighter system, as the Rules of Warfare prints it (p. 70): a weight class fixes the armor, the item tons and the bombs, and
@@ -353,6 +356,41 @@ export interface EditionFighterRules {
   ammoTons: number;
   /** Items the system does not assign, by catalog id stem: its heat sinks, control components "and other such items" (p. 70). */
   noParts: readonly { what: string; stems: readonly string[] }[];
+}
+
+/** A weapon a fixed unit carries: the name the book gives it, the shots it has, how many of it, and the arc it fires in. */
+export interface FixedWeapon {
+  name: string;
+  shots: number;
+  /** The number of this weapon the unit carries (the Scorpion's three launchers). Absent: one. */
+  count?: number;
+  /** "front": the three hexes before it and its own hex; "turret": a turret that fires in any direction; "any": any direction. */
+  arc?: "front" | "turret" | "any";
+}
+
+/** A unit the edition's book prints ready to play, with no construction rules and no record sheet: its figures only (Battledroids' tanks, jeeps
+ * and squad). The app builds no record from one; the list says what the book gives it. */
+export interface FixedUnit {
+  id: string;
+  /** As the book names it. */
+  name: string;
+  kind: "tank" | "jeep" | "infantry";
+  /** The page that prints it. */
+  page: number;
+  /** Movement points: the turn it does not fire and the turn it does, where the book gives two figures, else one figure. */
+  mp: { move: number; fire: number } | number;
+  /** Armor points by facing, where the book prints them. */
+  armor?: { front: number; side: number; rear: number; turret?: number };
+  /** A turret that fires in any direction. */
+  turret?: true;
+  /** The men in it, for infantry. */
+  troopers?: number;
+  /** The damage that destroys it, where the book prints a figure instead of armor (a jeep, an infantry unit). */
+  destroyedBy?: number;
+  /** What it may carry: one list of weapons, or one list for each choice the book gives (the squad's launcher or gun). */
+  loadouts: readonly (readonly FixedWeapon[])[];
+  /** What the book says of it that no figure holds, in our words, with the page. */
+  notes?: readonly { text: string; page: number }[];
 }
 
 /** A design the edition's box prints on a record sheet, recorded as figures only: nothing of the sheet's text or art.
