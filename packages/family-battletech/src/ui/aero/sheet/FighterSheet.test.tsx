@@ -123,6 +123,8 @@ describe("The fighter record sheets", () => {
     });
     // A conventional fighter of the current rules has no heat at all, so its sheet has neither table.
     expect(sources).toEqual([
+      ["manual-1987-fighter", false, true],
+      ["compendium-1990-fighter", false, true],
       ["at1-fighter", false, true],
       ["at2-fighter", true, false],
       ["at2r-aerospace", true, false],
