@@ -50,10 +50,16 @@ export const FRONT_PIVOTS = {
     "torso-center-legless": [0, 206],
     "torso-center-trunk": [0, 206],
     "torso-side-wide": [-84, 204],
+    "torso-center-back": [0, 206],
+    "torso-center-trunk-back": [0, 206],
+    "torso-center-legless-back": [0, 206],
+    "torso-side-back": [-84, 204],
+    "torso-side-wide-back": [-84, 204],
 } satisfies Record<FrontPartId, BubblePoint>;
 
 export type FrontPartId = "head" | "torso-center" | "torso-side" | "torso-center-rear" | "torso-side-rear" | "arm" | "leg" | "leg-center"
-    | "quad-leg-front" | "quad-leg-rear" | "mono-leg" | "torso-center-legless" | "torso-center-trunk" | "torso-side-wide";
+    | "quad-leg-front" | "quad-leg-rear" | "mono-leg" | "torso-center-legless" | "torso-center-trunk" | "torso-side-wide"
+    | "torso-center-back" | "torso-center-trunk-back" | "torso-center-legless-back" | "torso-side-back" | "torso-side-wide-back";
 
 
 // ---- Head: a hexagonal helm with a crest, a V-notched visor, a chin guard and a whip antenna at the left temple.
@@ -80,15 +86,17 @@ export const head = aroundPivot(FRONT_PIVOTS.head, {
 
 const CHEST_PLATE: Shape = [[-78, 228], [78, 228], [86, 242], [80, 320], [60, 404], [36, 436], [-36, 436], [-60, 404], [-80, 320], [-86, 242]];
 const PELVIS_PLATE: Shape = [[-60, 500], [60, 500], [66, 512], [66, 536], [34, 580], [-34, 580], [-66, 536], [-66, 512]];
+const CENTER_SHELL = "M -62,206 L 62,206 L 96,222 C 100,276 92,340 78,390 L 58,446 L 58,478 L 74,494 L 76,540 L 30,604 L -30,604 L -76,540 L -74,494 L -58,478 L -58,446 L -78,390 C -92,340 -100,276 -96,222 Z";
+const WAIST: [string, string[]] = ["M -56,446 L 56,446 L 58,482 L -58,482 Z", ["M -57,458 L 57,458", "M -57.5,470 L 57.5,470"]];
 
 export const torsoCenter = aroundPivot(FRONT_PIVOTS["torso-center"], {
     plates: [CHEST_PLATE, PELVIS_PLATE],
     label: [0, 330],
     draw: (pen, ids) => (
         <>
-            {outline("M -62,206 L 62,206 L 96,222 C 100,276 92,340 78,390 L 58,446 L 58,478 L 74,494 L 76,540 L 30,604 L -30,604 L -76,540 L -74,494 L -58,478 L -58,446 L -78,390 C -92,340 -100,276 -96,222 Z", pen)}
+            {outline(CENTER_SHELL, pen)}
             {seam("M -58,208 C -44,226 44,226 58,208", pen)}
-            {joint("M -56,446 L 56,446 L 58,482 L -58,482 Z", ["M -57,458 L 57,458", "M -57.5,470 L 57.5,470"], pen, ids)}
+            {joint(...WAIST, pen, ids)}
             {accent("M -30,586 L 30,586 L 22,600 L -22,600 Z", "M -26,593 L 26,593", pen, ids)}
             {plateFace(CHEST_PLATE, pen)}
             {plateFace(PELVIS_PLATE, pen)}
@@ -103,16 +111,18 @@ export const torsoCenter = aroundPivot(FRONT_PIVOTS["torso-center"], {
 // label is printed, and the waist ring, ending where the legs begin. Its points are packed into the chest plate.
 
 const TRUNK_PLATE: Shape = [[-78, 228], [78, 228], [86, 242], [80, 300], [68, 350], [-68, 350], [-80, 300], [-86, 242]];
+const TRUNK_SHELL = "M -62,206 L 62,206 L 96,222 C 100,276 92,340 78,390 L 60,440 L 58,488 L -58,488 L -60,440 L -78,390 C -92,340 -100,276 -96,222 Z";
+const TRUNK_WAIST: [string, string[]] = ["M -58,456 L 58,456 L 58,488 L -58,488 Z", ["M -58,467 L 58,467", "M -58,478 L 58,478"]];
 
 export const torsoCenterTrunk = aroundPivot(FRONT_PIVOTS["torso-center-trunk"], {
     plates: [TRUNK_PLATE],
     label: [0, 300],
     draw: (pen, ids) => (
         <>
-            {outline("M -62,206 L 62,206 L 96,222 C 100,276 92,340 78,390 L 60,440 L 58,488 L -58,488 L -60,440 L -78,390 C -92,340 -100,276 -96,222 Z", pen)}
+            {outline(TRUNK_SHELL, pen)}
             {seam("M -58,208 C -44,226 44,226 58,208", pen)}
             {seam("M -72,358 L 72,358", pen)}
-            {joint("M -58,456 L 58,456 L 58,488 L -58,488 Z", ["M -58,467 L 58,467", "M -58,478 L 58,478"], pen, ids)}
+            {joint(...TRUNK_WAIST, pen, ids)}
             {plateFace(TRUNK_PLATE, pen)}
             {rivets(TRUNK_PLATE, pen)}
         </>
@@ -123,13 +133,14 @@ export const torsoCenterTrunk = aroundPivot(FRONT_PIVOTS["torso-center-trunk"], 
 // above the hip.
 
 const SIDE_PLATE: Shape = [[-104, 212], [-150, 196], [-196, 196], [-202, 250], [-202, 380], [-190, 428], [-162, 452], [-104, 456], [-96, 420]];
+const SIDE_SHELL = "M -84,198 L -152,178 C -180,172 -206,178 -222,192 L -230,268 C -232,330 -222,392 -204,440 L -170,470 L -96,476 L -70,446 Z";
 
 export const torsoSide = aroundPivot(FRONT_PIVOTS["torso-side"], {
     plates: [SIDE_PLATE],
     label: [-150, 330],
     draw: (pen) => (
         <>
-            {outline("M -84,198 L -152,178 C -180,172 -206,178 -222,192 L -230,268 C -232,330 -222,392 -204,440 L -170,470 L -96,476 L -70,446 Z", pen)}
+            {outline(SIDE_SHELL, pen)}
             {seam("M -220,326 C -220,368 -214,402 -202,428", pen)}
             {plateFace(SIDE_PLATE, pen)}
             {rivets(SIDE_PLATE, pen)}
@@ -140,13 +151,14 @@ export const torsoSide = aroundPivot(FRONT_PIVOTS["torso-side"], {
 // ---- Side torso for a quad: the same shell with a shelf out over the front leg's hip, so that the leg hangs from the torso.
 
 const SHELF_PLATE: Shape = [[-208, 438], [-286, 452], [-292, 470], [-208, 474]];
+const SIDE_WIDE_SHELL = "M -84,198 L -152,178 C -180,172 -206,178 -222,192 L -230,268 C -232,330 -226,392 -218,424 L -290,440 C -302,446 -304,466 -296,482 L -96,482 L -70,446 Z";
 
 export const torsoSideWide = aroundPivot(FRONT_PIVOTS["torso-side-wide"], {
     plates: [SIDE_PLATE, SHELF_PLATE],
     label: [-150, 330],
     draw: (pen) => (
         <>
-            {outline("M -84,198 L -152,178 C -180,172 -206,178 -222,192 L -230,268 C -232,330 -226,392 -218,424 L -290,440 C -302,446 -304,466 -296,482 L -96,482 L -70,446 Z", pen)}
+            {outline(SIDE_WIDE_SHELL, pen)}
             {seam("M -220,326 C -220,368 -216,400 -210,424", pen)}
             {plateFace(SIDE_PLATE, pen)}
             {plateFace(SHELF_PLATE, pen)}
@@ -395,14 +407,80 @@ const monoLeg = quadLeg(QUAD_LEGS.mono, {
 // ---- A legless 'Mech's center torso: the center torso with a thruster skirt hung under it, a flared bell with a ribbed
 // ring and three nozzles. The skirt has no armor of its own.
 
-const torsoCenterLegless = behindIn(FRONT_PIVOTS["torso-center-legless"], torsoCenter, (pen, ids) => (
+const thrusterSkirt = (pen: IPenStyle, ids: IPenIds): JSX.Element => (
     <>
         {outline("M -44,590 L 44,590 L 98,684 L 90,706 L -90,706 L -98,684 Z", pen)}
         {joint("M -84,646 L 84,646 L 94,672 L -94,672 Z", ["M -88,654 L 88,654", "M -91,663 L 91,663"], pen, ids)}
         {outline("M -80,706 L -34,706 L -44,744 L -70,744 Z M -24,706 L 24,706 L 20,750 L -20,750 Z M 34,706 L 80,706 L 70,744 L 44,744 Z", pen)}
         {seams(["M -56,712 L -56,740", "M 0,712 L 0,744", "M 56,712 L 56,740"], pen)}
     </>
-));
+);
+
+const torsoCenterLegless = behindIn(FRONT_PIVOTS["torso-center-legless"], torsoCenter, thrusterSkirt);
+
+// ---- Backs: each torso seen from behind, at the front's own size and on the front's own plates, for a design whose rear armor has a maximum of
+// its own, the same as the front's (rules/mech.ts `rearArmorOwnMaximum`). The books with that rule draw the back of the torso as large as the
+// front (The BattleTech Manual, 1987, 'Mech record sheet, p. 7, read for the arrangement and nothing else). The shell is the front's own. A back
+// has no collar seam: two vent slots stand in the yoke, each side shell carries heat-exchanger fins along its outer edge, and the center a finned
+// heat exchanger, at the foot of the pelvis or across the bare lower shell of a body that has none. Our own drawing, nothing traced.
+
+/** Heat-exchanger fins standing out of a left side shell's outer edge, below the shoulder (the torso's name stands beside the shoulder), drawn
+ * before the shell so that it covers their roots. */
+const SIDE_FINS = [262, 290, 318, 346, 374].map((y) => `M -214,${y} L -246,${y - 2} L -246,${y + 8} L -214,${y + 10} Z`).join(" ");
+const YOKE_VENTS = ["M -44,217 L -14,217", "M 14,217 L 44,217"];
+
+const sideBack = (pivot: BubblePoint, shell: string, plates: Shape[]): IPart => aroundPivot(pivot, {
+    plates,
+    label: [-150, 330],
+    draw: (pen) => (
+        <>
+            {outline(SIDE_FINS, pen)}
+            {outline(shell, pen)}
+            {plates.map((plate, i) => <React.Fragment key={`face${i}`}>{plateFace(plate, pen)}</React.Fragment>)}
+            {plates.map((plate, i) => <React.Fragment key={`rivets${i}`}>{rivets(plate, pen)}</React.Fragment>)}
+        </>
+    ),
+});
+
+export const torsoSideBack = sideBack(FRONT_PIVOTS["torso-side-back"], SIDE_SHELL, [SIDE_PLATE]);
+const torsoSideWideBack = sideBack(FRONT_PIVOTS["torso-side-wide-back"], SIDE_WIDE_SHELL, [SIDE_PLATE, SHELF_PLATE]);
+
+export const torsoCenterBack = aroundPivot(FRONT_PIVOTS["torso-center-back"], {
+    plates: [CHEST_PLATE, PELVIS_PLATE],
+    label: [0, 330],
+    draw: (pen, ids) => (
+        <>
+            {outline(CENTER_SHELL, pen)}
+            {seams(YOKE_VENTS, pen)}
+            {joint(...WAIST, pen, ids)}
+            {inner("M -30,586 L 30,586 L 22,600 L -22,600 Z", pen)}
+            {seams(["M -18,587 L -14,599", "M -6,587 L -5,599", "M 6,587 L 5,599", "M 18,587 L 14,599"], pen)}
+            {plateFace(CHEST_PLATE, pen)}
+            {plateFace(PELVIS_PLATE, pen)}
+            {rivets(CHEST_PLATE, pen)}
+            {rivets(PELVIS_PLATE, pen)}
+        </>
+    ),
+});
+
+export const torsoCenterTrunkBack = aroundPivot(FRONT_PIVOTS["torso-center-trunk-back"], {
+    plates: [TRUNK_PLATE],
+    label: [0, 300],
+    draw: (pen, ids) => (
+        <>
+            {outline(TRUNK_SHELL, pen)}
+            {seams(YOKE_VENTS, pen)}
+            {seam("M -72,358 L 72,358", pen)}
+            {inner("M -54,376 L 54,376 L 44,438 L -44,438 Z", pen)}
+            {seams([-36, -24, -12, 0, 12, 24, 36].map((x) => `M ${x},382 L ${round(x * 0.82)},432`), pen)}
+            {joint(...TRUNK_WAIST, pen, ids)}
+            {plateFace(TRUNK_PLATE, pen)}
+            {rivets(TRUNK_PLATE, pen)}
+        </>
+    ),
+});
+
+const torsoCenterLeglessBack = behindIn(FRONT_PIVOTS["torso-center-legless-back"], torsoCenterBack, thrusterSkirt);
 
 export const FRONT_PARTS: Record<FrontPartId, IPart> = {
     "head": head,
@@ -419,4 +497,9 @@ export const FRONT_PARTS: Record<FrontPartId, IPart> = {
     "torso-center-legless": torsoCenterLegless,
     "torso-center-trunk": torsoCenterTrunk,
     "torso-side-wide": torsoSideWide,
+    "torso-center-back": torsoCenterBack,
+    "torso-center-trunk-back": torsoCenterTrunkBack,
+    "torso-center-legless-back": torsoCenterLeglessBack,
+    "torso-side-back": torsoSideBack,
+    "torso-side-wide-back": torsoSideWideBack,
 };
