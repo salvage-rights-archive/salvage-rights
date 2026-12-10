@@ -189,7 +189,7 @@ describe("unitCost", () => {
     // The items the book prints no price for: combat-crew seating is in no cost table (TM pp.292-293); the Ram Plate is a scenario rule with no price (Operational Turning Points: Hanseatic Crusade p.30). Tracks and environmental sealing are priced by rule (TM p.278).
     // The battle armor items priced by the suit (a jump jet of its class, twice a drop chute) have no figure of their own either; the battle armor cost module prices them.
     // The chain drape: PseudoTech Expansion Pack: UrbanFest (p. 16) prints no price.
-    expect(unitCost(record, catalog).unpriced.map((u) => u.id).sort()).toEqual(["advanced-fire-control-clan", "advanced-fire-control-is", "armored-chassis-clan", "armored-chassis-is", "ba-drop-chute-reusable-clan", "ba-drop-chute-reusable-is", "ba-mechanical-jump-booster-is", "chain-drape-is", "light-plasma-rifle-is", "off-road-chassis-clan", "off-road-chassis-is", "ram-plate-clan", "seating-combat-crew-clan", "seating-combat-crew-is", "trailer-hitch-clan", "trailer-hitch-is"]);
+    expect(unitCost(record, catalog).unpriced.map((u) => u.id).sort()).toEqual(["advanced-fire-control-clan", "advanced-fire-control-is", "armored-chassis-clan", "armored-chassis-is", "ba-drop-chute-reusable-clan", "ba-drop-chute-reusable-is", "ba-mechanical-jump-booster-is", "chain-drape-is", "light-plasma-rifle-is", "off-road-chassis-clan", "off-road-chassis-is", "prototype-improved-jump-jet-is", "ram-plate-clan", "seating-combat-crew-clan", "seating-combat-crew-is", "trailer-hitch-clan", "trailer-hitch-is"]);
   });
 
   it("prices items the later books print: an XXL engine, spikes at 50 x tonnage, a retractable blade, an Enhanced LRM (TO:AUE pp.217-221, TM p.293)", () => {

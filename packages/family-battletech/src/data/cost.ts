@@ -176,8 +176,8 @@ export const JUMP_JET_COST: Sourced & { rows: Record<string, { perJetSquared: nu
   cite: { book: TM, page: 278 },
   checked: "page",
   // UMUs cost as jump jets do, 200 x tonnage x (number of UMUs)^2 (TO:AUE p.223, footnote to the Construction Data table).
-  // A prototype improved jump jet is built as a standard jump jet (IO:AE p.97) and no cost table prints a price of its own, so it takes the standard jet's.
-  rows: { standard: { perJetSquared: 200 }, improved: { perJetSquared: 500 }, "prototype improved": { perJetSquared: 200 }, umu: { perJetSquared: 200 } },
+  // A prototype improved jump jet has no row: its only printed price (IO errata v1.21, the note to the added IJJ-P entry) is a garbled formula, so it is reported unpriced (rules/cost.ts).
+  rows: { standard: { perJetSquared: 200 }, improved: { perJetSquared: 500 }, umu: { perJetSquared: 200 } },
 };
 /** Mechanical jump boosters: 150 x the unit tons x the Jumping MP squared, for the set (TO:AUE printed p.223, the note to the Heavy Weapons and Equipment Construction Data table, whose cost column for the row points to it). */
 export const JUMP_BOOSTER_COST: Sourced & { perTonMpSquared: number } = { cite: { book: TO, page: 223 }, checked: "page", perTonMpSquared: 150 };
