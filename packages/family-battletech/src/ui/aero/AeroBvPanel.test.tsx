@@ -11,7 +11,7 @@ const catalog = await loadCatalog();
 
 const fighter = (editionId: string) => ({
   ...newAeroRecord({ id: "f", unitType: "aerospace-fighter", tons: 50, safeThrust: 6, year: 3050 }, editionId),
-  mounts: [{ id: "m1", equipmentId: "medium-laser-is", name: "Medium Laser", arc: "NO" }],
+  mounts: [{ id: "m1", equipmentId: "atm-6-clan", name: "ATM 6", arc: "NO" }],
 });
 
 describe("the AeroTech Battle Value and cost panel", () => {

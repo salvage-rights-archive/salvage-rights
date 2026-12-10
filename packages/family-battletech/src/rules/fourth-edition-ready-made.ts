@@ -34,6 +34,16 @@ export function fourthEditionReadyMechs(catalog: Catalog): MechRecord[] {
   return FOURTH_EDITION_READY_MADE.map((spec) => readyMadeMechOf(spec, catalog));
 }
 
+/**
+ * What a box design's sheet prints that the app could not hold, as notes for the unit's editor and sheet. No errata covers these slips, so the
+ * unit carries the figure the rules need and says what was printed. A record of another edition, or a copy with a new id, has none.
+ */
+export function printCorrectionsOf(record: Pick<MechRecord, "id" | "editionId">): string[] {
+  if (record.editionId !== "fourth-edition") return [];
+  const spec = FOURTH_EDITION_READY_MADE.find((one) => readyMadeId(one) === record.id);
+  return (spec?.slips ?? []).map((slip) => `Corrected from the original print: ${slip}`);
+}
+
 /** One design of the edition's list as a record, found by the id the list offers (never by a place in the list). */
 export function readyMadeOf(designId: string, catalog: Catalog): MechRecord {
   const spec = FOURTH_EDITION_READY_MADE.find((one) => readyMadeId(one) === designId);
