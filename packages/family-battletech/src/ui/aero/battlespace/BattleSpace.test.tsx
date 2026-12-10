@@ -7,8 +7,10 @@ import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vite
 import { BS_CATALOG, bsDesignId } from "../../../data/battlespace-catalog";
 import { loadCatalog } from "../../../rules/catalog";
 import type { Catalog } from "../../../rules/catalog";
+import { newAeroRecord } from "../../../rules/aero";
 import type { AeroRecord } from "../../../rules/aero";
 import { bsRecordOf } from "../../../rules/battlespace-ready-made";
+import { typeReady } from "../edit";
 import AeroEditorPage from "../AeroEditorPage";
 import AeroHomePage from "../AeroHomePage";
 import AeroReadyMadeList from "../AeroReadyMadeList";
@@ -136,5 +138,42 @@ describe("the BattleSpace pages", () => {
     expect(screen.getByRole("table", { name: /Each arc taken together/ })).toBeTruthy();
     await user.click(screen.getByRole("button", { name: "Show the figures" }));
     expect(screen.getByText("Engine").nextSibling?.textContent).toBe("481 tons");
+  });
+});
+
+describe("a new BattleSpace fighter in the editor", () => {
+  it("is offered as a new unit: the aerospace fighter, and not the conventional fighter, which BattleSpace does not print", () => {
+    expect(typeReady("battlespace", "aerospace-fighter")).toBe(true);
+    expect(typeReady("battlespace", "conventional-fighter")).toBe(false);
+  });
+
+  it("keeps Maximum Thrust and fuel points with Safe Thrust and fuel, sets the Armor Value from AeroTech points, and builds a bay from a weapon with its mounts", async () => {
+    const user = userEvent.setup();
+    const record = newAeroRecord({ id: "ftr", chassis: "Test Sabre", unitType: "aerospace-fighter", tons: 25, safeThrust: 11, year: 2519 }, "battlespace");
+    await (await openAeroStorage()).save(record);
+    const router = createMemoryRouter([{ path: AERO_EDITOR, element: <AeroEditorPage /> }, { path: AERO_HOME, element: <h1>home</h1> }], { initialEntries: [`${AERO_EDITOR}?id=ftr`] });
+    render(<RouterProvider router={router} />);
+    expect(await screen.findByRole("heading", { level: 1, name: "Test Sabre" })).toBeTruthy();
+    expect((screen.getByRole("textbox", { name: "Maximum Thrust" }) as HTMLInputElement).value).toBe("17");
+    const safe = screen.getByRole("textbox", { name: "Safe Thrust" });
+    await user.clear(safe);
+    await user.type(safe, "6");
+    expect((screen.getByRole("textbox", { name: "Maximum Thrust" }) as HTMLInputElement).value).toBe("9");
+    const fuel = screen.getByRole("textbox", { name: "Fuel (tons)" });
+    await user.clear(fuel);
+    await user.type(fuel, "4");
+    expect((screen.getByRole("textbox", { name: "Fuel (thrust points)" }) as HTMLInputElement).value).toBe("60");
+    await user.type(screen.getByRole("textbox", { name: "AeroTech armor points (all but the cockpit)" }), "80");
+    await user.click(screen.getByRole("button", { name: "Set the Armor Value from these points" }));
+    expect((screen.getByRole("textbox", { name: "Armor Value" }) as HTMLInputElement).value).toBe("2");
+    await user.click(screen.getByRole("button", { name: "Add a bay built from weapons" }));
+    await user.selectOptions(screen.getByLabelText("Add a weapon to line 1"), "is-medium-laser");
+    expect(screen.getByText(/built from the Master Weapons Table.*heat 3; Short 1/)).toBeTruthy();
+    expect(screen.getByText(/The Rulebook prints no cost for a fighter/)).toBeTruthy();
+    await user.click(screen.getByRole("button", { name: "Save" }));
+    await waitFor(async () => {
+      const saved = (await (await openAeroStorage()).get("ftr"))?.record;
+      expect([saved?.bs?.weapons[0]?.heat, saved?.bs?.weapons[0]?.mounts, saved?.bs?.armorValue, saved?.bs?.maxThrust, saved?.bs?.fuelPoints]).toEqual([3, 1, 2, 9, 60]);
+    });
   });
 });

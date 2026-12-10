@@ -19,6 +19,7 @@ import type { EquipmentRow } from "./catalog";
 import { groupOf } from "./catalog";
 import type { Catalog } from "./catalog";
 import { bvEntryOf } from "./bv";
+import { bsFighterMaxThrust } from "./battlespace-fighter";
 import { BATTLESPACE, bsKindOfUnitType, bsSectionOf, emptyBs } from "./battlespace-section";
 import type { BsSection } from "./battlespace-section";
 import { engineTons } from "./mech";
@@ -236,8 +237,11 @@ export function newAeroRecord(fields: NewAeroFields, editionId: string): AeroRec
   if (fields.rulesLevel !== undefined && editionId === DEFAULT_AERO_EDITION) record.rulesLevel = fields.rulesLevel;
   const bsKind = editionId === BATTLESPACE ? bsKindOfUnitType(fields.unitType) : undefined;
   // A BattleSpace craft keeps its figures on its own section: the AeroTech armor locations are not its facings.
-  if (bsKind !== undefined) record.bs = emptyBs(bsKind);
-  else for (const loc of locationsOf(record).armor) record.armor.points[loc] = 0;
+  if (bsKind !== undefined) {
+    record.bs = emptyBs(bsKind);
+    // A BattleSpace fighter starts with the Maximum Thrust its Safe Thrust gives (Rulebook p. 78, our reading of the 1.5); the editor keeps the two together until the player sets one.
+    if (bsKind === "fighter" && record.thrust.safe > 0) record.bs.maxThrust = bsFighterMaxThrust(record.thrust.safe);
+  } else for (const loc of locationsOf(record).armor) record.armor.points[loc] = 0;
   return record;
 }
 

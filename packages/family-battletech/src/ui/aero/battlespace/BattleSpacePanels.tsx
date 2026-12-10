@@ -30,6 +30,7 @@ import {
   bsMaxThrust,
 } from "../../../rules/battlespace-construction";
 import { bsCostDefaults, bsCostSheet } from "../../../rules/battlespace-cost";
+import { BS_FIGHTER_FUEL_POINTS_PER_TON, bsArmorValueOfPoints, bsFighterFuelPoints, bsFighterMaxThrust, bsFighterWeaponsCost } from "../../../rules/battlespace-fighter";
 import { BS_COST_REMARKS, BS_LABOR } from "../../../data/battlespace-cost";
 import type { AeroOnEdit } from "../edit";
 import { NumberField, SelectField, TextField, fieldId } from "../fields";
@@ -118,12 +119,12 @@ function MovementPart({ record, onEdit }: { record: AeroRecord; onEdit: AeroOnEd
       <div className="bt-grid">
         {bs.kind !== "station" && (
           <>
-            <NumberField id={fieldId("thrust")} label="Safe Thrust" value={record.thrust.safe} min={0} onValid={(v) => { if (v !== null) onEdit((d) => void (d.thrust.safe = v), "thrust"); }} />
-            <Figure record={record} onEdit={onEdit} id="bs-max-thrust" label="Maximum Thrust" read={(s) => s.maxThrust} write={(s, v) => { if (v === undefined) delete s.maxThrust; else s.maxThrust = v; }} hint={large && record.thrust.safe > 0 ? `One and a half times Safe Thrust, rounded up, is ${String(bsMaxThrust(record.thrust.safe))}.` : undefined} />
+            <NumberField id={fieldId("thrust")} label="Safe Thrust" value={record.thrust.safe} min={0} onValid={(v) => { if (v !== null) onEdit((d) => { const before = d.thrust.safe; d.thrust.safe = v; const s = d.bs; if (s?.kind === "fighter" && (s.maxThrust === undefined || s.maxThrust === bsFighterMaxThrust(before))) s.maxThrust = bsFighterMaxThrust(v); }, "thrust"); }} />
+            <Figure record={record} onEdit={onEdit} id="bs-max-thrust" label="Maximum Thrust" read={(s) => s.maxThrust} write={(s, v) => { if (v === undefined) delete s.maxThrust; else s.maxThrust = v; }} hint={large && record.thrust.safe > 0 ? `One and a half times Safe Thrust, rounded up, is ${String(bsMaxThrust(record.thrust.safe))}.` : bs.kind === "fighter" && record.thrust.safe > 0 ? `The AeroTech Overthrust becomes the Maximum Thrust (p. 78): Safe Thrust times 1.5, rounded up, is ${String(bsFighterMaxThrust(record.thrust.safe))} (the 1.5 is our reading; the Rulebook does not repeat it). A figure the Sourcebook prints that differs, such as the Sparrowhawk’s Safe 1 and Maximum 15 (p. 37), is a printed slip, not a rule.` : undefined} />
           </>
         )}
-        <NumberField id={fieldId("fuelTons")} label="Fuel (tons)" value={record.fuelTons} min={0} onValid={(v) => { if (v !== null) onEdit((d) => void (d.fuelTons = v), "fuelTons"); }} />
-        <Figure record={record} onEdit={onEdit} id="bs-fuel-points" label="Fuel (thrust points)" read={(s) => s.fuelPoints} write={(s, v) => { if (v === undefined) delete s.fuelPoints; else s.fuelPoints = v; }} />
+        <NumberField id={fieldId("fuelTons")} label="Fuel (tons)" value={record.fuelTons} min={0} onValid={(v) => { if (v !== null) onEdit((d) => { const before = d.fuelTons; d.fuelTons = v; const s = d.bs; if (s?.kind === "fighter" && (s.fuelPoints === undefined || s.fuelPoints === bsFighterFuelPoints(before))) s.fuelPoints = bsFighterFuelPoints(v); }, "fuelTons"); }} />
+        <Figure record={record} onEdit={onEdit} id="bs-fuel-points" label="Fuel (thrust points)" read={(s) => s.fuelPoints} write={(s, v) => { if (v === undefined) delete s.fuelPoints; else s.fuelPoints = v; }} hint={bs.kind === "fighter" ? `The Thrust Points a ton gives stay as in AeroTech (p. 78); the Sourcebook prints ${String(BS_FIGHTER_FUEL_POINTS_PER_TON)} a ton for every fighter (our reading).` : undefined} />
         {bs.kind !== "fighter" && <Figure record={record} onEdit={onEdit} id="bs-burn" label="Tons per burn-day" read={(s) => s.tonsPerBurnDay} write={(s, v) => { if (v === undefined) delete s.tonsPerBurnDay; else s.tonsPerBurnDay = v; }} />}
         {bs.kind === "jumpship" && (
           <TextField id={fieldId("bs-station-keeping")} label="Station-keeping thrust" value={bs.stationKeeping ?? ""} hint="As printed, e.g. 0.1G (0.2 Thrust)." onChange={(v) => { onEdit((d) => { set(d, (s) => { if (v === "") delete s.stationKeeping; else s.stationKeeping = v; }); }, "bs-station-keeping"); }} />
@@ -150,7 +151,8 @@ function ArmorPart({ record, onEdit }: { record: AeroRecord; onEdit: AeroOnEdit 
     <section className="bt-panel" aria-labelledby="bs-armor">
       <h2 id="bs-armor">Armor and heat sinks</h2>
       <div className="bt-grid">
-        {(bs.kind === "fighter" || bs.kind === "small-craft") && <Figure record={record} onEdit={onEdit} id="bs-armor-value" label="Armor Value" read={(s) => s.armorValue} write={(s, v) => { if (v === undefined) delete s.armorValue; else s.armorValue = v; }} />}
+        {(bs.kind === "fighter" || bs.kind === "small-craft") && <Figure record={record} onEdit={onEdit} id="bs-armor-value" label="Armor Value" read={(s) => s.armorValue} write={(s, v) => { if (v === undefined) delete s.armorValue; else s.armorValue = v; }} hint={bs.kind === "fighter" ? "One value for the whole fighter (Rulebook p. 79)." : undefined} />}
+        {bs.kind === "fighter" && <ArmorFromPoints onEdit={onEdit} />}
         {bs.kind === "station" && <Figure record={record} onEdit={onEdit} id="bs-armor-each" label="Armor (each of six sides)" read={(s) => s.armorEachSide} write={(s, v) => { if (v === undefined) delete s.armorEachSide; else s.armorEachSide = v; }} />}
         {shown.map((facing) => (
           <Figure
@@ -168,6 +170,37 @@ function ArmorPart({ record, onEdit }: { record: AeroRecord; onEdit: AeroOnEdit 
           />
         ))}
         <Figure record={record} onEdit={onEdit} id="bs-heat-sinks" label="Heat sinks" read={(s) => s.heatSinks} write={(s, v) => { if (v === undefined) delete s.heatSinks; else s.heatSinks = v; }} hint={bsTotalHeat(bs.weapons) > 0 ? `Every weapon fired together makes ${String(bsTotalHeat(bs.weapons))} heat.` : undefined} />
+      </div>
+    </section>
+  );
+}
+
+/** The AeroTech armor points of a fighter (all but the cockpit’s) turned into the one Armor Value the book gives it (p. 79). */
+function ArmorFromPoints({ onEdit }: { onEdit: AeroOnEdit }) {
+  const [points, setPoints] = useState<number | null>(null);
+  return (
+    <div className="bt-field">
+      <NumberField id={fieldId("bs-armor-points")} label="AeroTech armor points (all but the cockpit)" value={points} allowEmpty min={0} hint="The points of every location but the cockpit, divided by 4 and then by ten, to the nearest whole number (Rulebook p. 79)." onValid={setPoints} />
+      <button type="button" className="bt-button bt-button--secondary" disabled={points === null || points <= 0} onClick={() => { if (points !== null) onEdit((d) => { set(d, (bs) => { bs.armorValue = bsArmorValueOfPoints(points); }); }, "bs-armor-value"); }}>
+        Set the Armor Value from these points
+      </button>
+    </div>
+  );
+}
+
+/** A fighter’s cost: the Rulebook prints none for a fighter, only each weapon’s price in the Master Weapons Table, so the figure is the player’s own. */
+function FighterCostPart({ record, onEdit }: { record: AeroRecord; onEdit: AeroOnEdit }) {
+  const bs = bsOf(record);
+  if (bs.kind !== "fighter") return null;
+  const weapons = bsFighterWeaponsCost(bs);
+  return (
+    <section className="bt-panel" aria-labelledby="bs-fighter-cost">
+      <h2 id="bs-fighter-cost">Cost</h2>
+      <p>
+        {`The Rulebook prints no cost for a fighter: its Construction Cost Table (p. 77) prices a ship’s components. The weapons built from the Master Weapons Table (pp. 69-71) cost ${weapons.cost.toLocaleString("en-US")} C-bills${weapons.unpricedLines > 0 ? ` (${String(weapons.unpricedLines)} printed class line${weapons.unpricedLines === 1 ? "" : "s"} cannot be priced)` : ""}; the rest of the price is yours to set.`}
+      </p>
+      <div className="bt-grid">
+        <Figure record={record} onEdit={onEdit} id="bs-cost" label="Cost (C-bills)" read={(s) => s.cost} write={(s, v) => { if (v === undefined) delete s.cost; else s.cost = v; }} hint="Empty where nothing is printed." />
       </div>
     </section>
   );
@@ -467,7 +500,7 @@ function WeaponsPart({
         >
           Add a weapons line
         </button>
-        {!mounts && (
+        {(
           <>
             {" "}
             <button
@@ -488,6 +521,7 @@ function WeaponsPart({
                           l: null,
                           e: null,
                           parts: [],
+                          ...(mounts ? { mounts: 0 } : {}),
                         }),
                     ),
                 );
@@ -770,6 +804,7 @@ export default function BattleSpacePanels({ record, onEdit }: { record: AeroReco
       <WeaponsPart record={record} onEdit={onEdit} />
       <ConstructionPart record={record} onEdit={onEdit} />
       <CostPart record={record} onEdit={onEdit} />
+      <FighterCostPart record={record} onEdit={onEdit} />
     </>
   );
 }

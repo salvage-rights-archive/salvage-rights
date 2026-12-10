@@ -22,7 +22,7 @@ import {
 } from "../data/battlespace-weapons";
 import type { Lack } from "./copy-edition";
 import type { AeroMount, AeroRecord } from "./aero";
-import { locationsOf, maxThrust } from "./aero";
+import { fighterHeat, fuelPoints, locationsOf, maxThrust } from "./aero";
 import type { Catalog } from "./catalog";
 import { bsBuiltBay } from "./battlespace-bays";
 import { bsMaxThrust } from "./battlespace-construction";
@@ -245,6 +245,13 @@ export function bsFromAero(record: AeroRecord, catalog?: Catalog): BsSection {
     const value = bsFighterArmorValue(record);
     if (value !== undefined) section.armorValue = value;
   }
+  // The miscellaneous statistics "do not change from AeroTech to BattleSpace" (p. 79) and the fuel's Thrust Points a ton stay (p. 78): a fighter's heat sinks (the sinks, not the heat a double sink takes away) and fuel points are carried.
+  if (kind === "fighter") {
+    const heat = fighterHeat(record);
+    if (heat.total > 0) section.heatSinks = heat.total;
+    const points = fuelPoints(record);
+    if (points !== null && points > 0) section.fuelPoints = points;
+  }
   return section;
 }
 
@@ -289,6 +296,20 @@ export function bsLacksIn(record: AeroRecord, catalog?: Catalog): Lack[] {
         why: `the Armor Conversion Table (p. 79) adds 25 percent of "structure" or 33 percent of side armor to each facing and divides by ten; the book does not say what its "structure" is and the current edition's ships hold no side armor, so no armor value is converted. Set each value on the copy.`,
       });
     }
+  }
+  if (kind === "fighter") {
+    const parts = [
+      `the ${record.engine.type} engine`,
+      "the structural integrity",
+      record.cockpit !== undefined ? "the small cockpit" : "the cockpit",
+      `the ${record.armor.type} armor type`,
+      record.vstol === true ? "the VSTOL equipment" : "",
+      record.heatSinks.type === "double" ? "the double heat sinks' second point of cooling (the sinks are counted once)" : `the ${record.heatSinks.type} heat sink type`,
+    ].filter((x) => x !== "");
+    lacks.push({
+      what: "The AeroTech fighter's parts",
+      why: `${parts.join(", ")}: BattleSpace's fighter prints only its mass, thrust, fuel, Armor Value, heat sinks and weapon classes (pp. 36-41). The copy carries the Safe Thrust, the Maximum Thrust (the AeroTech Overthrust, p. 78), the fuel and its Thrust Points, and the heat sinks as a count (p. 79).`,
+    });
   }
   if (record.omni !== undefined)
     lacks.push({
@@ -429,14 +450,15 @@ export function bsOutOf(
     bs.cargoBays !== undefined && bs.cargoBays.length > 0
       ? "cargo bay lines"
       : "",
-    bs.heatSinks !== undefined ? `${String(bs.heatSinks)} heat sinks` : "",
+    bs.heatSinks !== undefined && bs.kind !== "fighter" ? `${String(bs.heatSinks)} heat sinks` : "",
     bs.passengers !== undefined ||
     bs.troops !== undefined ||
     bs.marinePoints !== undefined
       ? "passengers, troops and marine points"
       : "",
     bs.cost !== undefined ? "the printed cost" : "",
-    bs.tonsPerBurnDay !== undefined || bs.fuelPoints !== undefined
+    bs.tonsPerBurnDay !== undefined ||
+    (bs.fuelPoints !== undefined && bs.kind !== "fighter")
       ? "fuel points and the burn-day figure"
       : "",
   ].filter((x) => x !== "");
@@ -447,6 +469,16 @@ export function bsOutOf(
     });
   if (bsTotalHeat(bs.weapons) > 0 && bs.heatSinks === undefined)
     lacks.push({ what: "The weapon heat", why: "it stays with the classes." });
+  if (bs.kind === "fighter") {
+    lacks.push({
+      what: "The Maximum Thrust",
+      why: `BattleSpace's Maximum Thrust${bs.maxThrust === undefined ? "" : ` (${String(bs.maxThrust)})`} is the AeroTech Overthrust (p. 78), which the target edition works out from the Safe Thrust. The mass, Safe Thrust and fuel tons are kept; the heat sinks are kept as a count (the target's free sinks come off it).`,
+    });
+    lacks.push({
+      what: "The fighter's engine, structure and cockpit",
+      why: "BattleSpace prints none of them; the copy has the target edition's standard engine and cockpit, and the structural integrity the rules derive.",
+    });
+  }
   return { mounts, lacks };
 }
 
