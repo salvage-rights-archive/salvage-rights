@@ -1,7 +1,8 @@
 // The Battledroids printed outside the book's ten listings (data/battledroids-units.ts `BATTLEDROIDS_OTHER_DESIGNS`): the book's own Merlin worked
 // example, the SPI-5R Spider of Game News #3 and six biped sheets on the backs of the 1984 TCI Battledroids kit boxes. They are records of the
 // edition, placed by the same rule as the listings (rules/battledroids-ready-made.ts), and only the Merlin is OFFICIAL, because only the book prints
-// it. No price and no year: none of these pages prints one. The Goliath GOL-1H on the Crabgunner box back is the one four-legged droid: the book has no
+// it. Also the TCI booklets' Locust LCT-1V, Griffin GRF-1N, Scorpion SCP-1N and Shadow Hawk SHD-2H (printed), and two reconstructions from the kits' labels (the
+// Thunderbolt TDR-5S, the Battlemaster BLR-1G: `spec.reconstruction`, never printed, never OFFICIAL). No price and no year: none of these pages prints one. The Goliath GOL-1H on the Crabgunner box back is the one four-legged droid: the book has no
 // quad rules and no quad sheet, so its body and its three special rules are the box back's (`EditionRules.quad`, the `quad-rules` check) and it is
 // built on the quad body with its armor on the four legs.
 import { BATTLEDROIDS_OTHER_DESIGNS } from "../data/battledroids-units";
@@ -31,6 +32,10 @@ const mechRecord = (spec: BattledroidOtherSpec, catalog: Catalog): MechRecord =>
     official: { book: spec.book, page: spec.page },
   });
   if (!spec.official) unmarkOfficial(record);
+  // A reconstruction says so on the record itself, so the note travels with a copy of it.
+  if (spec.reconstruction !== undefined) {
+    record.notes = { ...record.notes, overview: `Our reconstruction: not printed. ${spec.reconstruction.sources.map((one) => `${one.figure} (${one.from})`).join("; ")}.` };
+  }
   return record;
 };
 

@@ -391,6 +391,8 @@ export interface QuadRules {
   noPunch: true;
   /** The modifier it takes on the Falling and Standing Table. */
   fallingBonus: number;
+  /** A second printing of the rules, fuller than the first (the Set 1 booklet's, against the Crabgunner box back's): what it adds, and where its wording differs. */
+  booklet?: { cite: { book: string; page: number }; lines: readonly string[] };
 }
 
 /** A book's play tiers: each with the pages it prints on, what it adds (our words), and whether every section of it is optional. */
@@ -423,6 +425,13 @@ export interface FixedUnit {
   notes?: readonly { text: string; page: number }[];
 }
 
+/** Where one figure of a reconstructed design came from: the kit's label, a later book, or our own choice to fit the rules. */
+export interface ReconstructionNote {
+  figure: string;
+  from: "kit label" | "later book" | "our choice";
+  detail: string;
+}
+
 /** A design the edition's box prints on a record sheet, recorded as figures only: nothing of the sheet's text or art.
  * The printed year is the sheet's "Technology Base". It sorts the list and is never a date the availability check reads (owner ruling 29);
  * the printed price is the C-bill total under the sheet's critical hit table (owner ruling 28). */
@@ -451,6 +460,8 @@ export interface ReadyMadeDesign {
   /** false: the design is not marked OFFICIAL, because the publisher did not print it in one of its own books (a magazine page, a kit-box back).
    * Absent: OFFICIAL as printed. */
   official?: boolean;
+  /** Present only on a design the edition never printed: our reconstruction from a kit's labels, with each figure's source and what the edition lacks. Never OFFICIAL. */
+  reconstruction?: { sources: readonly ReconstructionNote[]; dropped: readonly string[] };
 }
 
 export const MASTER_RULES_REVISED_RULES: EditionRules = {

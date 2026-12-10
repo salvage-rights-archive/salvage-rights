@@ -248,6 +248,7 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
       "Arm hits and arm critical hits count as leg hits and leg critical hits.",
       "It may not jump or punch.",
       `It takes a bonus of ${String(quadRules.fallingBonus)} on the Falling and Standing Table.`,
+      ...(quadRules.booklet === undefined ? [] : [`More in ${quadRules.booklet.cite.book}, p. ${String(quadRules.booklet.cite.page)}:`, ...quadRules.booklet.lines]),
     ],
   };
   const tiers = ruleset.rules?.tiers;
