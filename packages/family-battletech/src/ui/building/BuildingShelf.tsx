@@ -97,7 +97,7 @@ export default function BuildingShelf() {
     <section className="bt-section" aria-labelledby="bt-buildings">
       <h2 id="bt-buildings">Gun emplacements and buildings</h2>
       <p className="bt-hint">Gun emplacements built under Tactical Operations: Advanced Rules. The other building classes are not built here yet.</p>
-      <div role="status">{status}</div>
+      {entries.length > 0 && <div role="status">{status}</div>}
       {problem !== "" && <p role="alert" className="bt-problem">{problem}</p>}
       <form
         className="bt-form"
