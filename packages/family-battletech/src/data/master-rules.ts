@@ -453,6 +453,8 @@ export interface ReadyMadeDesign {
   family?: "mech" | "omni" | "vehicle";
   /** The book the design is printed in (default the Fourth Edition's box). */
   book?: string;
+  /** A heading the list groups the design under where it is neither the year nor the book (the AeroTech lists: Fighters, DropShips, WarShips). */
+  section?: string;
   /** The other printing of the same design, where a second book prints it too. */
   also?: { book: string; sheet: number };
   /** What the sheet prints where the app holds the table's figure instead, in our words. */
