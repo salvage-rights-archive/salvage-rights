@@ -130,6 +130,11 @@ test("an OmniVehicle editor, base, comparison and sheet have no axe violations i
   }
 });
 
+test("the Manual DropShip sheets have no axe violations in either theme", async ({ page }) => {
+  test.setTimeout(120_000);
+  await expectNoViolations(page, DEV, ["/battletech/aerotech/dropship?id=leopard", "/battletech/aerotech/dropship?id=union", "/battletech/aerotech/dropship?id=overlord"]);
+});
+
 test("the 404 page has no axe violations in either theme", async ({ page }) => {
   // An unknown path is answered with the app's own "Nothing here" page (status 404 from the static host; the fixture expects that one console line).
   test.setTimeout(60_000);

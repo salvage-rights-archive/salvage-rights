@@ -7,6 +7,7 @@ import { MANUAL_LAM_NOT_PRINTED, MANUAL_LAM_TABLES } from "./lam-tables";
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 import { MANUAL_1987_COST } from "./cost-manual-1987";
+import { MANUAL_1987_DROPSHIPS } from "./manual-1987-dropships";
 import { MANUAL_1987_UNITS } from "./manual-1987-units";
 
 const BOOK = "The BattleTech Manual: The Rules of Warfare";
@@ -94,6 +95,8 @@ export const MANUAL_1987: EditionDiff = {
       "units.platoons.rangePage": 37,
       // The anti-'Mech tables are this book's own pages, and its list of them is a page list, not a number to map.
       "units.antiMech": "own",
+      // The DropShip sheets' pages are this book's own PDF pages (95-97), not numbers to map from the Compendium's.
+      fixedDropShips: "own",
       "tonnage.page": 78,
       "rearArmorOwnMaximum.page": 80,
       "minimumAmmo.page": 79,
@@ -158,6 +161,8 @@ export const MANUAL_1987: EditionDiff = {
     // The fifteen platoon types of the Infantry Units Table (p. 36), its to-hit numbers by range (p. 37), the damage by the men left on the
     // record form (p. 93) and the Anti-'Mech Attack Table (p. 47). The book lists no battle armor.
     units: MANUAL_1987_UNITS,
+    // The three DropShip record sheets of its AeroTech chapter (PDF pages 95-97): the book has no DropShip construction, so they are fixed units.
+    fixedDropShips: MANUAL_1987_DROPSHIPS,
     // The Land-Air 'Mech: 10 percent of the tonnage in conversion equipment (p. 78), which the chart of p. 84 prices at 75 percent of the weapons
     // and structure. The book prints no tonnage cap of its own, no minimum jump jets and no restriction of its own on engines, gyros, slots or the
     // actuators: its LAM adds that one line to the BattleMech rules. Its three modes (pp. 74-75) are kept as play text, and the AirMech and fighter figures are worked out from the BattleMech's.

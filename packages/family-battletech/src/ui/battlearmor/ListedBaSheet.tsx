@@ -3,6 +3,7 @@
 // each weapon that runs out, and a strip for each trooper (the suit's armor points and the trooper's own point, the last box the trooper); the Battle Armor Attack and Missiles tables with the row 12 the
 // printed form leaves out, the leg, swarm and swarm hit location tables for a suit that makes those attacks, and the suit's notes with their pages. Every field is its own text and every long text is wrapped
 // into lines inside its column. Every page is read from the entry data. Pure: it reads nothing but its props. Paper: white, black ink.
+import { bookFormsOf } from "../../data/book-forms";
 import { bvLabel } from "../../data/editions";
 import { BV1_LEVEL_THREE } from "../../data/bv1";
 import { asksLevels, listedUnits, rulesetOf } from "../../data/rulesets";
@@ -16,6 +17,7 @@ import { TRADEMARK_LINE } from "../sheet/RecordSheet";
 import SheetTable, { tableHeight } from "../sheet/SheetTable";
 import { INK, squeeze } from "../sheet/text";
 import WrappedText, { wrappedLines } from "../sheet/WrappedText";
+import BookBaForm from "./BookBaForm";
 
 const W = 1700;
 const H = 2200;
@@ -80,6 +82,17 @@ export default function ListedBaSheet({ record, catalog }: { record: BaRecord; c
         <text x={40} y={90} fontSize={64} fill={INK}>{name}</text>
         <text x={40} y={150} fontSize={30} fill={INK}>{facts[0]}</text>
       </svg>
+    );
+  }
+  // The Compendium prints BattleArmor Record Sheets of its own (PDF page 145): that edition draws them, from the same suit data and facts. The Manual prints none and lists no suit.
+  const forms = bookFormsOf(record.editionId);
+  if (forms?.battleArmor !== undefined) {
+    return (
+      <BookBaForm
+        form={forms.battleArmor} title={name} facts={facts} troopers={record.troopers} missiles={units.suits.missiles} direct={units.suits.attack} notes={record.notes.unit ?? ""}
+        source={`${forms.book}: the sheets are on PDF page ${String(forms.battleArmor.page)}, the rules on pp. ${String(pages.suitsFrom)} to ${String(pages.antiMech.at(-1) ?? pages.suitsTo)}.`}
+        aria={label}
+      />
     );
   }
   const { suit, option } = found;

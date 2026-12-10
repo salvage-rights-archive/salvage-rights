@@ -9,5 +9,9 @@ export const AERO_FIGHTER = `${AERO_BASE}/fighter`;
 const at = (route: string, id: string, configuration?: string): string => `${route}?id=${encodeURIComponent(id)}${configuration === undefined ? "" : `&c=${encodeURIComponent(configuration)}`}`;
 export const editorHref = (id: string, configuration?: string): string => at(AERO_EDITOR, id, configuration);
 export const sheetHref = (id: string, configuration?: string): string => at(AERO_SHEET, id, configuration);
+/** The ready-made DropShips: the edition whose book prints them (The BattleTech Manual, 1987), the sheet page and its address. */
+export const DROPSHIP_EDITION = "manual-1987";
+export const AERO_DROPSHIP = `${AERO_BASE}/dropship`;
+export const dropShipHref = (id: string): string => `${AERO_DROPSHIP}?id=${encodeURIComponent(id)}`;
 /** The fighter page, of a saved fighter where one is named. */
 export const fighterHref = (id?: string): string => (id === undefined ? AERO_FIGHTER : `${AERO_FIGHTER}?id=${encodeURIComponent(id)}`);
