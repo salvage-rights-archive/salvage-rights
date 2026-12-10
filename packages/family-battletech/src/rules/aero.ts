@@ -1536,14 +1536,23 @@ export function vessel(record: AeroRecord, catalog?: Catalog): Vessel | null {
  * Empty under the older editions, whose Artemis is part of the weapon.
  */
 export function artemisLinked(record: AeroRecord, catalog: Catalog): Set<string> {
+  return fireControlLinked(record, catalog, /^artemis-iv-(is|clan)$/, /^(lrm|srm|mml)-\d+-(is|clan)$/);
+}
+
+/**
+ * The launchers one kind of fire-control system raises, by the rule `artemisLinked` states: each such mount raises one launcher of its own arc (a wing that fires aft is its own
+ * arc), the most valuable first. `items` matches the fire-control mounts, `hosts` the launchers they can serve, and `taken` holds launchers another system already serves.
+ * Empty under the older editions.
+ */
+export function fireControlLinked(record: AeroRecord, catalog: Catalog, items: RegExp, hosts: RegExp, taken: ReadonlySet<string> = new Set()): Set<string> {
   const linked = new Set<string>();
   if (record.editionId !== DEFAULT_AERO_EDITION) return linked;
   const arcKey = (m: AeroMount) => `${m.arc}${m.aft === true ? "*" : ""}`;
   const counts = new Map<string, number>();
-  for (const m of record.mounts) if (/^artemis-iv-(is|clan)$/.test(m.equipmentId ?? "")) counts.set(arcKey(m), (counts.get(arcKey(m)) ?? 0) + 1);
+  for (const m of record.mounts) if (items.test(m.equipmentId ?? "")) counts.set(arcKey(m), (counts.get(arcKey(m)) ?? 0) + 1);
   for (const [arc, n] of counts) {
     record.mounts
-      .filter((m) => arcKey(m) === arc && /^(lrm|srm|mml)-\d+-(is|clan)$/.test(m.equipmentId ?? "") && catalog.byId(m.equipmentId ?? "") !== undefined)
+      .filter((m) => arcKey(m) === arc && !taken.has(m.id) && hosts.test(m.equipmentId ?? "") && catalog.byId(m.equipmentId ?? "") !== undefined)
       .sort((a, b) => (bvEntryOf(b.equipmentId ?? "")?.bv ?? 0) - (bvEntryOf(a.equipmentId ?? "")?.bv ?? 0) || Number(/\d+/.exec(b.equipmentId ?? "")?.[0]) - Number(/\d+/.exec(a.equipmentId ?? "")?.[0]))
       .slice(0, n)
       .forEach((m) => linked.add(m.id));
