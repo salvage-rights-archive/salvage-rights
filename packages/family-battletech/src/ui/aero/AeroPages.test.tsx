@@ -99,7 +99,8 @@ describe("AeroTech pages", () => {
     const user = userEvent.setup();
     await save(fighter("old", "aerotech-1986", { techBase: "inner-sphere" }));
     openEditor("old");
-    await screen.findByRole("heading", { level: 1, name: "Sabre SB-27" });
+    // The editor loads the saved unit from storage: under a full check run that took longer than the 1 s default (2026-12-09).
+    await screen.findByRole("heading", { level: 1, name: "Sabre SB-27" }, { timeout: 5000 });
     expect(optionsOf("Type")).toEqual(["Aerospace fighter"]);
     expect(optionsOf("Engine type")).toEqual(["Standard Fusion"]);
     expect(optionsOf("Heat sink type")).toEqual(["Single"]);
