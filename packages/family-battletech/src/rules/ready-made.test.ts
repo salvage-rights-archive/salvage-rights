@@ -14,7 +14,7 @@ beforeAll(async () => {
 describe("the ready-made designs' builders", () => {
   it("build every design of every edition's list, each as a unit of that edition", () => {
     const withLists = LEGACY_EDITIONS.filter((edition) => (rulesetOf(edition.id).rules?.readyMade ?? []).length > 0);
-    expect(withLists.map((edition) => edition.id).sort()).toEqual(["fourth-edition", "rules-of-warfare", "third-edition"]);
+    expect(withLists.map((edition) => edition.id).sort()).toEqual(["battledroids", "fourth-edition", "rules-of-warfare", "third-edition"]);
     for (const edition of withLists) {
       const build = readyMadeBuilder(edition.id);
       expect(build, edition.id).toBeDefined();
