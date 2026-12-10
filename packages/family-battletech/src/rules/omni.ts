@@ -85,6 +85,7 @@ function build(chassis: OmniChassis, configuration: OmniConfiguration | undefine
   if (chassis.era !== undefined) record.era = chassis.era;
   if (chassis.quirks) record.quirks = structuredClone(chassis.quirks);
   if (chassis.customQuirks) record.customQuirks = structuredClone(chassis.customQuirks);
+  if (chassis.alternativeRules) record.alternativeRules = [...chassis.alternativeRules];
   const arms = armsOf({ configuration: chassis.body, arms: configuration?.arms });
   if (arms) record.arms = structuredClone(arms);
   if (overlay.imageUrl !== undefined) record.imageUrl = overlay.imageUrl;

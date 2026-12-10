@@ -11,7 +11,8 @@ import { sheetFacts } from "./sheet/facts";
 import { loadCatalog } from "../rules/catalog";
 import type { Catalog } from "../rules/catalog";
 import { runChecks } from "../rules/checks";
-import { copyToEdition } from "../rules/copy-edition";
+import { copyChassisToEdition, copyToEdition } from "../rules/copy-edition";
+import { applyBaseEdit, resolveAll, resolveBase, splitRecord } from "../rules/omni";
 import { unitCost } from "../rules/cost";
 import { bipedRecord } from "../rules/fixtures";
 import { levelItems, lowestLevelFor } from "../rules/levels";
@@ -44,7 +45,7 @@ describe("the rule as data", () => {
     expect(ALTERNATIVE_RULES.map((r) => r.id)).toEqual([REAR_ARMOR_OWN_MAXIMUM]);
     expect(ALTERNATIVE_RULES[0]).toMatchObject({ level: "licensed-noncanon", book: "The BattleTech Manual: The Rules of Warfare", page: 80, units: ["mech"] });
   });
-  it.each(["total-warfare", "bcr-tm", "master-rules-revised", "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition"])("is offered under %s, whose book does not print it", (edition) => {
+  it.each(["total-warfare", "bcr-tm", "master-rules-revised", "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition", "compendium-1990"])("is offered under %s, whose book does not print it", (edition) => {
     expect(alternativeRulesOf(rulesetOf(edition)).map((r) => r.id)).toEqual([REAR_ARMOR_OWN_MAXIMUM]);
     expect(rulesetOf(edition).rules?.rearArmorOwnMaximum).toBeUndefined();
   });
@@ -173,6 +174,60 @@ describe("the alternative rule switched on", () => {
     const record = mech({ alternativeRules: ["a-later-rule", REAR_ARMOR_OWN_MAXIMUM] });
     expect(alternativeRulesUsed(rulesetOf(record.editionId), record).map((r) => r.id)).toEqual([REAR_ARMOR_OWN_MAXIMUM]);
     expect(structuredClone(record).alternativeRules).toEqual(["a-later-rule", REAR_ARMOR_OWN_MAXIMUM]);
+  });
+});
+
+describe("The BattleTech Manual (1987), whose book prints the rule on p. 80", () => {
+  const manual = (patch: Partial<MechRecord> = {}): MechRecord => mech({ editionId: "manual-1987", year: null, rulesLevel: "standard", ...patch });
+  it("builds by it, cites its page and offers no choice", () => {
+    expect(rulesetOf("manual-1987").rules?.rearArmorOwnMaximum).toEqual({ page: 80 });
+    expect(alternativeRulesOf(rulesetOf("manual-1987"))).toEqual([]);
+    expect(rearArmorOwnMaximum(manual())).toBe(true);
+    expect(armorFindings(manual({ armor: heavyRear }))).toEqual([]);
+    const over = armorFindings(manual({ armor: { ...heavyRear, LT: { front: 24, rear: 25 } } }));
+    expect(over[0]?.cite).toEqual({ book: "The BattleTech Manual: The Rules of Warfare", page: 80 });
+  });
+  it("does not give it to the 1990 Compendium, which offers the alternative rule as later editions do", () => {
+    expect(rulesetOf("compendium-1990").rules?.rearArmorOwnMaximum).toBeUndefined();
+    expect(rearArmorOwnMaximum(mech({ editionId: "compendium-1990", year: null, rulesLevel: "standard" }))).toBe(false);
+    expect(armorFindings(mech({ editionId: "compendium-1990", year: null, alternativeRules: ON, armor: heavyRear }))).toEqual([]);
+    expect(copyToEdition(manual({ armor: heavyRear }), "compendium-1990", catalog).record.alternativeRules).toEqual(ON);
+  });
+});
+
+describe("an OmniMech", () => {
+  let next = 0;
+  const chassisOf = (patch: Partial<MechRecord> = {}) => splitRecord(mech({ unitType: "omnimech", armor: heavyRear, ...patch }), [], () => `omni-${String(++next)}`);
+  it("keeps the rule on its chassis, and the base and every configuration are built by it", () => {
+    const chassis = chassisOf({ alternativeRules: ON });
+    expect(chassis.alternativeRules).toEqual(ON);
+    const resolved = [resolveBase(chassis), ...resolveAll(chassis)];
+    expect(resolved).toHaveLength(2);
+    for (const record of resolved) {
+      expect(record.alternativeRules).toEqual(ON);
+      expect(armorFindings(record)).toEqual([]);
+      expect(sheetFacts(record, catalog).alternativeRules).toHaveLength(1);
+      expect(toMtf(record, catalog).warnings.filter((w) => /Alternative rule not written|one maximum/.test(w))).toHaveLength(2);
+    }
+    expect(chassisOf().alternativeRules).toBeUndefined();
+    expect(resolveBase(chassisOf()).alternativeRules).toBeUndefined();
+  });
+  it("is switched on and off by an edit of the base", () => {
+    const off = chassisOf();
+    const on = applyBaseEdit(off, { ...resolveBase(off), alternativeRules: ON });
+    expect(on.alternativeRules).toEqual(ON);
+    const again = resolveBase(on);
+    delete again.alternativeRules;
+    expect(applyBaseEdit(on, again).alternativeRules).toBeUndefined();
+  });
+  it("takes the rule with a copy that leans on it, says so once, and drops it where the book prints it", () => {
+    const { chassis: copy, lacks } = copyChassisToEdition({ ...chassisOf(), editionId: PRINTS }, "total-warfare", catalog);
+    expect(copy.alternativeRules).toEqual(ON);
+    expect(copy.rulesLevel).toBe("licensed-noncanon");
+    expect(lacks.filter((l) => l.what === "Rear torso armor up to the front's maximum")).toHaveLength(1);
+    expect(copyChassisToEdition({ ...chassisOf({ armor: bipedRecord().armor }), editionId: PRINTS }, "total-warfare", catalog).chassis.alternativeRules).toBeUndefined();
+    expect(copyChassisToEdition(chassisOf({ alternativeRules: ON }), PRINTS, catalog).chassis.alternativeRules).toBeUndefined();
+    expect(copyChassisToEdition(chassisOf({ alternativeRules: ON }), "bcr-tm", catalog).chassis.alternativeRules).toEqual(ON);
   });
 });
 
