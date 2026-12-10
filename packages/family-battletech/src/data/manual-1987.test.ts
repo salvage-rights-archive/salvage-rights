@@ -50,7 +50,7 @@ const PARTS: readonly (readonly [string, number])[] = [
   ["myomer:standard", 78], ["configuration:biped", 78], ["configuration:lam", 78],
 ];
 /** Parts later books print and this one does not (audit s. 4). */
-const ABSENT_PARTS = ["engine:xl", "engine:light", "structure:endo-steel", "armor:ferro-fibrous", "heatSink:double", "myomer:masc", "myomer:tsm", "configuration:quad"];
+const ABSENT_PARTS = ["engine:xl", "engine:light", "structure:endo-steel", "armor:ferro-fibrous", "heatSink:double", "myomer:masc", "myomer:tsm"];
 
 const edition = (): Edition => {
   const found = LEGACY_EDITIONS.find((row) => row.id === EDITION);
@@ -101,6 +101,9 @@ describe("The BattleTech Manual (1987)", () => {
     expect(PARTS).toHaveLength(9);
     for (const [key, page] of PARTS) expect([key, part(key)], key).toEqual([key, { level: "standard", book: BOOK, page }]);
     for (const key of ABSENT_PARTS) expect([key, part(key)], key).toEqual([key, undefined]);
+    // The four-legged body is printed by neither book. It reaches this edition only as the 1984 kit box back's body, which a later book drops (owner ruling
+    // 2026-12-02: what a later edition drops is apocryphal there), so it is Licensed non-canon and cited to the kit back's one side.
+    expect(part("configuration:quad")).toEqual({ level: "licensed-noncanon", book: "TCI Battledroids kit backs", page: 1 });
   });
 
   it("carries the Engine Table's 79 manufacturers, at the standard weights", () => {
