@@ -139,8 +139,44 @@ export const BATTLEDROIDS: EditionDiff = {
     // A ton of ammunition for each kind of missile launcher or ballistic weapon, not each launcher (p. 25: the Crusader's two SRM 6 racks share
     // one ton), and the machine gun's ton holds 200 shots.
     minimumAmmo: { tons: 1, machineGunTons: 1, perWeapon: false, page: 25 },
-    // The heat scale of pp. 12-13, whose thresholds equal the later books' (audit s. 7.5).
-    heat: { cite: { book: BOOK, page: 12 } },
+    // The heat scale of pp. 12-13 as every sheet of the book prints it: boxes 0 to 30 with no Overflow box, in the sheet's own words ("Move", "Fire")
+    // with the rule's signs, since the sheet leaves the sign off the number. The thresholds equal the later books' (audit s. 7.5).
+    heat: {
+      cite: { book: BOOK, page: 12 },
+      top: 30,
+      overflow: false,
+      rows: [
+        { level: 30, effect: "Shutdown" },
+        { level: 28, effect: "Ammo explosion, avoid on 8+" },
+        { level: 26, effect: "Shutdown, avoid on 10+" },
+        { level: 25, effect: "-5 Move" },
+        { level: 24, effect: "+4 Fire" },
+        { level: 23, effect: "Ammo explosion, avoid on 6+" },
+        { level: 22, effect: "Shutdown, avoid on 8+" },
+        { level: 20, effect: "-4 Move" },
+        { level: 19, effect: "Ammo explosion, avoid on 4+" },
+        { level: 18, effect: "Shutdown, avoid on 6+" },
+        { level: 17, effect: "+3 Fire" },
+        { level: 15, effect: "-3 Move" },
+        { level: 14, effect: "Shutdown, avoid on 4+" },
+        { level: 13, effect: "+2 Fire" },
+        { level: 10, effect: "-2 Move" },
+        { level: 8, effect: "+1 Fire" },
+        { level: 5, effect: "-1 Move" },
+      ],
+    },
+    // The sheet of the box (audit s. 8): a grid of 30 heat sink boxes, ten to a row; the DroidWarrior block with a Pilot Skill and a Gunnery Skill and
+    // hits 3, 5, 7, 10, 11, Dead; a critical chart whose two groups of six are marked 1 and 2; and three hit boxes (engine 3, gyro 2, sensors 2).
+    sheetOwn: {
+      heatSinkGrid: { columns: 10, rows: 3 },
+      warrior: { title: "DROIDWARRIOR", pilot: "Pilot Skill:", gunnery: "Gunnery Skill:", hits: "DroidWarrior Hits" },
+      groupMarks: ["1", "2"],
+      hitBoxes: [
+        { label: "Engine Hits", boxes: 3 },
+        { label: "Gyro Hits", boxes: 2 },
+        { label: "Sensor Hits", boxes: 2 },
+      ],
+    },
     // The page of each finding, on this book's own pages.
     checkPages: CHECK_PAGES,
     // The ten Battledroids its Expert chapter lists (pp. 16-17), figure for figure, each with the slip its own figures leave.

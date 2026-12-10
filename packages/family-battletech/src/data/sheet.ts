@@ -63,6 +63,19 @@ export const SHEET_HEAT_SINKS: Record<string, { label: string; perSink: number }
 /** The Hits Taken track: the Consciousness number needed after each hit, the last being death. */
 export const CONSCIOUSNESS = ["3", "5", "7", "10", "11", "Dead"];
 
+/** A book's own record sheet where it differs from the later sheets in more than its heat scale (Battledroids, FASA 1604, 1984; audit s. 8): how it
+ * names and lays out the warrior block, the heat sink boxes and the critical chart. Every field is what the sheet draws, in our words. */
+export interface SheetOwn {
+  /** The heat sink boxes the sheet draws, a fixed grid whatever the droid holds (a design with more sinks than the grid has boxes gets more columns). */
+  heatSinkGrid: { columns: number; rows: number };
+  /** The warrior block: its title, the two skill lines and the line over the hit boxes. */
+  warrior: { title: string; pilot: string; gunnery: string; hits: string };
+  /** The marks over a location's groups of six slots: the first die of a critical roll picks the group (1 to 3 the first, 4 to 6 the second). */
+  groupMarks: [string, string];
+  /** The hit boxes under the center torso. */
+  hitBoxes: { label: string; boxes: number }[];
+}
+
 /** The critical hit boxes under the center torso: what each hit counts. */
 export const CRITICAL_BOXES: { label: string; boxes: number }[] = [
   { label: "Engine Hits", boxes: 3 },

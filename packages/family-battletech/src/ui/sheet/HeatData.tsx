@@ -1,5 +1,5 @@
 // The heat data block (heat sinks, and the effects of each heat level) and the heat scale down the sheet's right edge.
-import type { SheetHeat } from "../../data/sheet";
+import type { SheetHeat, SheetOwn } from "../../data/sheet";
 import Frame from "./Frame";
 import type { Rect } from "./Frame";
 import type { SheetFacts } from "./facts";
@@ -12,13 +12,30 @@ const COLUMN = 10;
 /** Most heat sink circles drawn, however many the record says (a slip of the keys must not hang the page); the printed line keeps the true count. */
 export const MAX_SINKS_DRAWN = 100;
 
-export function HeatData({ rect, facts, heat }: { rect: Rect; facts: SheetFacts; heat: SheetHeat }) {
+/** The grid of heat sink boxes a book's sheet prints (Battledroids: 30 boxes, ten to a row, three rows) whatever the droid holds; a design with more sinks than the
+ * grid has boxes gets further columns. It stands under the sink line, over the heat table. */
+function SinkGrid({ x, y, w, grid, count }: { x: number; y: number; w: number; grid: { columns: number; rows: number }; count: number }) {
+  const boxes = Math.max(grid.columns * grid.rows, Math.min(count, MAX_SINKS_DRAWN));
+  const columns = Math.ceil(boxes / grid.rows);
+  const pitch = Math.min(26, (w - 48) / columns);
+  return (
+    <g data-sink-grid="">
+      {Array.from({ length: boxes }, (_, index) => (
+        <rect key={index} data-sink-box="" x={x + 24 + (index % columns) * pitch} y={y + Math.floor(index / columns) * 26} width={pitch - 3} height={23} fill="#fff" stroke={INK} strokeWidth={2} />
+      ))}
+    </g>
+  );
+}
+
+/** `own`: a book's own sheet (Battledroids), whose heat sinks are a grid of boxes over the heat table rather than circles beside it. */
+export function HeatData({ rect, facts, heat, own }: { rect: Rect; facts: SheetFacts; heat: SheetHeat; own?: SheetOwn }) {
   const { x, y } = rect;
   const sinks = facts.heatSinks;
   const drawn = Math.min(sinks.count, MAX_SINKS_DRAWN);
   const columns = Math.max(1, Math.ceil(drawn / COLUMN));
   const pitch = Math.min(28, (rect.w - 340 - 24) / columns);
-  const tableTop = y + 130;
+  const tableTop = y + (own === undefined ? 130 : 196);
+  const step = own === undefined ? ROW : 20;
   return (
     <Frame rect={rect} title="HEAT DATA">
       <text x={x + 24} y={y + 78} fontSize={25} fontWeight={700} fill={INK} {...squeeze(sinks.line, 25, rect.w - 48, true)}>
@@ -32,24 +49,25 @@ export function HeatData({ rect, facts, heat }: { rect: Rect; facts: SheetFacts;
       </text>
       {heat.rows.map((row, index) => (
         <g key={row.level} data-heat={row.level}>
-          <text x={x + 100} y={tableTop + ROW * index + 12} fontSize={21} textAnchor="end" fill={INK}>
+          <text x={x + 100} y={tableTop + step * index + 12} fontSize={21} textAnchor="end" fill={INK}>
             {row.level}
           </text>
-          <text x={x + 150} y={tableTop + ROW * index + 12} fontSize={21} fill={INK} {...squeeze(row.effect, 21, 190)}>
+          <text x={x + 150} y={tableTop + step * index + 12} fontSize={21} fill={INK} {...squeeze(row.effect, 21, 190)}>
             {row.effect}
           </text>
         </g>
       ))}
       {/* What the asterisk on the heading stands for: the scale down the sheet's edge stars each level the table lists. */}
-      <text x={x + 24} y={tableTop + ROW * heat.rows.length + 22} fontSize={18} fill={INK} {...squeeze(HEAT_NOTE, 18, rect.w - 48)}>
+      <text x={x + 24} y={tableTop + step * heat.rows.length + 22} fontSize={18} fill={INK} {...squeeze(HEAT_NOTE, 18, rect.w - 48)}>
         {HEAT_NOTE}
       </text>
       {facts.engineHeatNote !== undefined && (
-        <text x={x + 24} y={tableTop + ROW * heat.rows.length + 44} fontSize={16} fill={INK} {...squeeze(facts.engineHeatNote, 16, rect.w - 48)}>
+        <text x={x + 24} y={tableTop + step * heat.rows.length + 44} fontSize={16} fill={INK} {...squeeze(facts.engineHeatNote, 16, rect.w - 48)}>
           {facts.engineHeatNote}
         </text>
       )}
-      {Array.from({ length: drawn }, (_, index) => (
+      {own !== undefined && <SinkGrid x={x} y={y + 98} w={rect.w} grid={own.heatSinkGrid} count={sinks.count} />}
+      {own === undefined && Array.from({ length: drawn }, (_, index) => (
         <circle
           key={index}
           cx={x + rect.w - 24 - pitch / 2 - Math.floor(index / COLUMN) * pitch}
