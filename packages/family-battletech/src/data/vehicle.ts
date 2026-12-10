@@ -105,6 +105,9 @@ export const VEHICLE_RULES = {
     stems: ["vehicle-flamer", "chemical-laser-small", "chemical-laser-medium", "chemical-laser-large"] as readonly string[],
     cites: { "vehicle-flamer": { book: TM, page: 218 }, "chemical-laser": { book: TO, page: 131 } },
   },
+  /** Equipment that is no weapon but makes heat, which a unit that does not track heat must have the heat sink capacity to dissipate: the Nova CEWS, +2 heat while active
+   * (IO:AE p. 61 and errata v1.21 to Interstellar Operations p. 66). Item stems. */
+  heatCarriers: { stems: ["nova-cews"] as readonly string[], cite: { book: IO, page: 61 } },
   /** Ammunition: a bin is at least a ton, a half ton for machine guns, nail and rivet guns (p. 107). */
   ammo: { minTons: 1, smallMinTons: 0.5, cite: { book: TM, page: 107 } },
 } as const;
