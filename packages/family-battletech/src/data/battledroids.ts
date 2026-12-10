@@ -1,7 +1,7 @@
-// Battledroids, A Game of Armored Combat (FASA 1604, 1984), declared as the differences from BattleTech, Second Edition (plan battledroids, task 1).
-// One book for play and construction: Battledroids of 5 to 100 tons, the 13 rows of its Weapons Table (p. 20), the single heat sink and the jump jet
-// its design chapter gives (p. 24), and nothing else. No price, no Battle Value, no levels and no dates. Nothing here quotes the book; every page is a
-// printed page read against the page image (edition-battledroids-1984-audit.md sections 3, 5, 6 and 9).
+// Battledroids, A Game of Armored Combat (FASA 1604, 1984), declared as the differences from BattleTech, Second Edition (plan battledroids). One book
+// for play and construction: Battledroids of 5 to 100 tons, the 14 rows of its Weapons Table (p. 20), the single heat sink and the jump jet its design
+// chapter gives (pp. 24-25), and nothing else. No price, no Battle Value, no levels and no dates. Nothing here quotes the book; every page is a printed
+// page read against the page image (edition-battledroids-1984-audit.md sections 3, 5, 6 and 9).
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
 
@@ -9,7 +9,7 @@ const BOOK = "Battledroids";
 /** The Weapons Table (printed p. 20) is PDF index 29; the design chapter is pp. 23-25 (indices 32-34). */
 const TABLE = 20;
 
-/** The 13 rows of the table. Its one "Auto Cannon" row prints the AC/5's figures. */
+/** The 14 rows of the table. Its one "Auto Cannon" row prints the AC/5's figures. */
 const ROWS = [
   "small-laser-is", "medium-laser-is", "large-laser-is", "ppc-is", "flamer-is",
   "ac-5-is", "machine-gun-is",
@@ -24,7 +24,9 @@ const AMMO = [
 
 const rowsAt = (page: number, ids: readonly string[]): (readonly [string, number])[] => ids.map((id) => [id, page] as const);
 
-/** The book's page for each finding of the design chapter (audit s. 3): steps 1 to 11 on pp. 23 to 25. */
+/** The book's page for each finding of the design chapter (audit s. 3): step 1 and its Engine Table on p. 23, steps 3 to 7 on p. 24 (the cockpit and
+ * gyro, the Internal Structure Table, the jump jets, the extra heat sinks and the armor), steps 8 to 10 on p. 25 (the weapons and their ammunition,
+ * the Critical Hit Charts with a slot for every heat sink, and the armor's allocation). */
 const CHECK_PAGES = {
   weight: 23,
   engine: 23,
@@ -35,11 +37,26 @@ const CHECK_PAGES = {
   jump: 24,
   "placement-jump": 24,
   "placement-rear": 24,
-  "minimum-ammo": 24,
-  ammunition: 24,
+  "minimum-ammo": 25,
+  ammunition: 25,
   armor: 25,
-  slots: 24,
+  slots: 25,
 } as const;
+
+/** The Engine Table's maker for each of its 79 ratings, as p. 23 prints them (read on the page image and the extract alike). Its 13 names are Omni,
+ * GM, Pitban, Nissan, VOX, DAV, Leenex, Hermes, Vlar, Magna, LTV, CoreTek and Strand, and it spells 195 "Nisson" where every later book prints
+ * "Nissan" (audit s. 3.3). The shared table prints Hermes at 135 and the 1985 book's own table differs again, so the book's column is kept whole. */
+const ENGINE_MAKERS: Record<number, string> = {
+  10: "Omni", 15: "GM", 20: "Pitban", 25: "Omni", 30: "Nissan", 35: "VOX", 40: "GM", 45: "GM", 50: "DAV", 55: "VOX",
+  60: "Leenex", 65: "Nissan", 70: "Omni", 75: "GM", 80: "VOX", 85: "DAV", 90: "DAV", 95: "Nissan", 100: "Hermes",
+  105: "DAV", 110: "GM", 115: "GM", 120: "GM", 125: "Nissan", 130: "Vlar", 135: "Magna", 140: "Hermes", 145: "Leenex",
+  150: "Omni", 155: "Nissan", 160: "LTV", 165: "VOX", 170: "DAV", 175: "Omni", 180: "GM", 185: "GM", 190: "DAV",
+  195: "Nisson", 200: "Nissan", 205: "Vlar", 210: "GM", 215: "CoreTek", 220: "DAV", 225: "VOX", 230: "Leenex",
+  235: "GM", 240: "Pitban", 245: "Magna", 250: "Magna", 255: "Strand", 260: "Magna", 265: "Vlar", 270: "GM",
+  275: "CoreTek", 280: "VOX", 285: "Pitban", 290: "Omni", 295: "GM", 300: "Vlar", 305: "GM", 310: "Magna", 315: "GM",
+  320: "Pitban", 325: "VOX", 330: "VOX", 335: "Leenex", 340: "VOX", 345: "Vlar", 350: "Magna", 355: "LTV",
+  360: "Hermes", 365: "Hermes", 370: "Magna", 375: "GM", 380: "GM", 385: "LTV", 390: "Magna", 395: "Hermes", 400: "LTV",
+};
 
 export const BATTLEDROIDS: EditionDiff = {
   edition: "battledroids",
@@ -62,23 +79,27 @@ export const BATTLEDROIDS: EditionDiff = {
     byPath: {
       constructionPage: 23,
       "typePages.mech": 23,
+      // The book builds no vehicle: its tanks, jeeps and infantry are fixed units (audit s. 2).
+      "typePages.vehicle": "absent",
       "tonnage.page": 23,
-      "minimumAmmo.page": 24,
+      "minimumAmmo.page": 25,
       "structure.page": 24,
+      // The jump jet's own page: the patch's 24 is a base page, and the map turns it into 23 without this.
+      "jumpJet.page": 24,
       "rearArmorOwnMaximum.page": 25,
       "heat.cite.page": 12,
       ...Object.fromEntries(Object.entries(CHECK_PAGES).map(([key, page]) => [`checkPages.${key}`, page])),
     },
   },
-  // Its Weapons Table's 13 rows and 9 bins, and the two construction items its design chapter gives outside the table: the single heat sink and the
-  // jump jet (p. 24). The book lists nothing else: no AC/2, 10 or 20, no vehicle flamer, no double sink, no ER or pulse, no Clan row.
+  // Its Weapons Table's 14 rows and 9 bins, and the two construction items its design chapter gives outside the table: the single heat sink and the
+  // jump jet (pp. 24-25). The book lists nothing else: no AC/2, 10 or 20, no vehicle flamer, no double sink, no ER or pulse, no Clan row.
   equipment: {
     only: [],
     plus: [...rowsAt(TABLE, [...ROWS, ...AMMO]), ...rowsAt(24, ["heat-sink-is", "jump-jet-is"])],
   },
-  // The design chapter prints the standard fusion engine and gyro (p. 23), the cockpit and standard structure (p. 24), the single heat sink (p. 24),
-  // standard armor (p. 25) and the biped body (p. 23). No XL or Light engine, no endo steel, no ferro-fibrous, no double sink, no MASC or TSM, no quad
-  // and no Land-Air 'Mech.
+  // The design chapter prints the standard fusion engine and gyro (pp. 23-24), the cockpit, standard structure and single heat sink (p. 24), standard
+  // armor (p. 24) and the biped body (p. 23). No XL or Light engine, no endo steel, no ferro-fibrous, no double sink, no MASC or TSM, no quad and no
+  // Land-Air 'Mech.
   parts: {
     only: [],
     plus: [...(PARTS_IN_EDITION["battledroids"] ?? [])],
@@ -94,13 +115,23 @@ export const BATTLEDROIDS: EditionDiff = {
     levels: false,
     // 5 to 100 tons in 5-ton steps (p. 23). The book prints no under-weight rule, so unused tonnage is legal.
     tonnage: { min: 5, max: 100, step: 5, page: 23 },
-    // No weapon may split between two locations: the book prints no split rule and asks for that many blank spaces in one location (p. 24).
+    // No weapon may split between two locations: the book prints no split rule and asks for that many blank spaces in one location (p. 25).
     splitOnly: [],
     // The checks the book has no rules for: no level, era, shields, superheavy or primitive 'Mech, quadvee, patchwork, FrankenMech, OmniMech,
     // Artemis, myomer choice, stealth, AES, UMU, Clan CASE or pairing.
     checksOff: ["era", "level", "shields", "superheavy", "primitive", "quadvee", "patchwork", "frankenmech", "omni", "artemis", "myomer", "stealth", "aes", "umu", "clan-case", "pairing"],
-    // At least a ton of ammunition for each missile launcher or ballistic weapon (p. 24), and the machine gun's ton holds 200 shots.
-    minimumAmmo: { tons: 1, machineGunTons: 0.5, page: 24 },
+    // Its Engine Table's maker for every rating, and its 170 engine at 6.5 tons where the shared table prints 6 (p. 23).
+    engineMakers: ENGINE_MAKERS,
+    engineWeight: { 170: 6.5 },
+    // Jump jets weigh half a ton for each Jumping MP at every tonnage, and the book puts no cap on them: the Griffin walks 5 and jumps 6 (p. 24).
+    jumpJet: { tonsPerMp: 0.5, cap: "none", page: 24 },
+    // The Internal Structure Table prints a 5-ton row the shared table has not, and its 60 and 65 ton legs as the Second Edition's table does (p. 24).
+    structure: { page: 24, rows: { 5: { ct: 3, side: 2, arm: 1, leg: 1 }, 60: { leg: 15 }, 65: { leg: 14 } } },
+    // Every heat sink takes a critical slot, the ten free ones too: the engine holds none (pp. 24-25).
+    sinksInEngine: 0,
+    // A ton of ammunition for each kind of missile launcher or ballistic weapon, not each launcher (p. 25: the Crusader's two SRM 6 racks share
+    // one ton), and the machine gun's ton holds 200 shots.
+    minimumAmmo: { tons: 1, machineGunTons: 1, perWeapon: false, page: 25 },
     // The heat scale of pp. 12-13, whose thresholds equal the later books' (audit s. 7.5).
     heat: { cite: { book: BOOK, page: 12 } },
     // The page of each finding, on this book's own pages.

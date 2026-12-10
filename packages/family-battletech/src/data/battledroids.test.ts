@@ -1,6 +1,6 @@
 // Battledroids, A Game of Armored Combat (FASA 1604, 1984), declared as the Second Edition's next older neighbour (plan battledroids, task 1). One
-// book for play and construction; 5 to 100 tons; the 13 rows of its Weapons Table (p. 20) and the single heat sink and jump jet of its design chapter
-// (p. 24); eight parts; the Battledroid alone; Inner Sphere alone; no levels, no dates, no price and no Battle Value. Figures from
+// book for play and construction; 5 to 100 tons; the 14 rows of its Weapons Table (p. 20) and the single heat sink and jump jet of its design chapter
+// (pp. 24-25); eight parts; the Battledroid alone; Inner Sphere alone; no levels, no dates, no price and no Battle Value. Figures from
 // `edition-battledroids-1984-audit.md` sections 3, 5, 6 and 9.
 import { describe, expect, it } from "vitest";
 import { LEGACY_EDITIONS, offeredEditions } from "./editions";
@@ -25,7 +25,7 @@ describe("Battledroids, the edition", () => {
     expect(rulesetOf(EDITION).rules?.tonnage).toEqual({ min: 5, max: 100, step: 5, page: 23 });
   });
 
-  it("lists its 13 weapon rows, their 9 bins, the heat sink and the jump jet, and nothing else", () => {
+  it("lists its 14 weapon rows, their 9 bins, the heat sink and the jump jet, and nothing else", () => {
     const listed = [...(rulesetOf(EDITION).equipment ?? new Map()).keys()].sort();
     expect(listed).toEqual(
       [
@@ -67,7 +67,14 @@ describe("Battledroids, the edition", () => {
     expect(rules?.constructionPage).toBe(23);
     expect(rules?.checkPages.weight).toBe(23);
     expect(rules?.checkPages.armor).toBe(25);
-    expect(rules?.minimumAmmo.page).toBe(24);
+    expect(rules?.minimumAmmo.page).toBe(25);
+    // The book builds no vehicle, so it has no page for one either.
+    expect(rules?.typePages.vehicle).toBeUndefined();
+    // Its parts are the design chapter's own pages: the engine on p. 23, the rest on pp. 24-25.
+    expect(Object.fromEntries([...(rulesetOf(EDITION).parts ?? new Map())].map(([id, by]) => [id, by.page]))).toEqual({
+      "armor:standard": 24, "cockpit:standard": 24, "configuration:biped": 23, "engine:standard": 23,
+      "gyro:standard": 24, "heatSink:single": 24, "myomer:standard": 24, "structure:standard": 24,
+    });
     expect(rules?.heat?.cite).toEqual({ book: BOOK, page: 12 });
     expect(offeredEditions().map((row) => row.id)).toContain(EDITION);
   });

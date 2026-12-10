@@ -1629,12 +1629,12 @@ export const PARTS_IN_EDITION: Record<string, readonly (readonly [part: string, 
     ["structure:standard", 38], ["armor:standard", 40], ["heatSink:single", 39],
     ["myomer:standard", 38], ["configuration:biped", 37],
   ],
-  // Battledroids (FASA 1604, 1984): the standard fusion engine and gyro (p. 23), the cockpit and standard structure (p. 24), the single heat sink
-  // (p. 24), standard armor (p. 25) and the biped body (p. 23). It has no XL or Light engine, no endo steel, no ferro-fibrous, no double sink, no
-  // MASC or TSM, no quad and no Land-Air 'Mech.
+  // Battledroids (FASA 1604, 1984): the standard fusion engine (p. 23), the cockpit and gyro, the standard structure, the single heat sink and the
+  // armor (p. 24, where the armor's 16 points a ton are given) and the biped body (p. 23). It has no XL or Light engine, no endo steel, no
+  // ferro-fibrous, no double sink, no MASC or TSM, no quad and no Land-Air 'Mech.
   "battledroids": [
-    ["engine:standard", 23], ["gyro:standard", 23], ["cockpit:standard", 24],
-    ["structure:standard", 24], ["armor:standard", 25], ["heatSink:single", 24],
+    ["engine:standard", 23], ["gyro:standard", 24], ["cockpit:standard", 24],
+    ["structure:standard", 24], ["armor:standard", 24], ["heatSink:single", 24],
     ["myomer:standard", 24], ["configuration:biped", 23],
   ],
   // BattleTech, Third Edition (1992): the standard engine (its table, p. 44), gyro, cockpit, structure, armor, single heat sink, myomer and
