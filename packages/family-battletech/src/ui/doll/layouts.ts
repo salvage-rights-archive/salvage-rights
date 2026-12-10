@@ -1,6 +1,6 @@
 // Salvage Rights paper doll engine. GPL-3.0-or-later.
 import type { ShieldPoints } from "../../rules/shields";
-import { locationName, maxArmor, structurePoints, type LocationCode, type MechRecord } from "../../rules/mech";
+import { locationName, maxArmor, rearArmorOwnMaximum, structurePoints, type LocationCode, type MechRecord } from "../../rules/mech";
 import { placePoint, type IPlacement } from "./geometry";
 import { PART_PIVOTS, PARTS, type PartId } from "./parts";
 import { mapPath, type IDecor } from "./parts-kit";
@@ -12,7 +12,8 @@ import type { BubblePoint } from "./shape-bubbles";
  * Body-type layouts: which part draws each location and where, its label, and where its damage goes when the location
  * is destroyed. Layout units are the Armor Diagram box's: x from its center line, y from its top; the front view sits
  * within y 60-940 and the rear torsos within y 965-1165. The Internal Structure box and the damage transfer diagram
- * draw the same layout smaller (STRUCTURE_SCALE, TRANSFER_SCALE).
+ * draw the same layout smaller (STRUCTURE_SCALE, TRANSFER_SCALE). A design whose rear armor has a maximum of its own has
+ * rear torsos as large as the front ones, from y 965 down (the `fullRear` variant, variants.ts).
  */
 
 export type DollUse = "armor" | "structure" | "transfer";
@@ -42,6 +43,9 @@ export interface IDollLocation {
     marks?: "diamond";
     /** The short label's lines, where they are not the location's code over its count. */
     shortLabel?: string[];
+    /** The location whose plates these are, moved (a rear torso as large as its front torso): the points fill as that location's do and are
+     * moved with the plates, so the same count is the same circles in both. */
+    fillsLike?: string;
 }
 
 export interface IDollLayout {
@@ -93,6 +97,9 @@ export interface IDollVariant {
     /** A shield carried on the left arm, the right arm or both, on any layout with arms: a shield location beside the arm
      * (of four arms, beside the outer one on that side). */
     shields?: { left?: boolean; right?: boolean };
+    /** The rear torsos drawn as large as the front ones, each on its front torso's own plates, on every layout that has rear torsos: for a design
+     * whose rear armor has a maximum of its own, the same as the front's (rules/mech.ts `rearArmorOwnMaximum`). */
+    fullRear?: boolean;
 }
 
 /** What the doll needs from a unit: counts per location (already capped by the rules) and the damage marked. */
@@ -481,11 +488,13 @@ export const recordCodeOf = (loc: string): LocationCode | undefined => recordLoc
 export const dollUnitFromRecord = (record: MechRecord, shields: IDollShields = {}): IDollUnit | undefined => {
     const layoutId = Object.hasOwn(LAYOUT_OF_CONFIGURATION, record.configuration) ? LAYOUT_OF_CONFIGURATION[record.configuration] : undefined;
     if (!layoutId) return undefined;
-    const max = maxArmor(record), structure = structurePoints(record);
+    const max = maxArmor(record), structure = structurePoints(record), ownRear = rearArmorOwnMaximum(record);
     return {
         layoutId,
         variant: { armless: record.levelThree?.armless === true, superheavy: record.tons > 100, ...(record.configuration === "quadvee" ? { pods: record.mounts.some((m) => m.equipmentId === "wheels-clan") ? ("wheels" as const) : ("tracks" as const) } : {}), ...(Object.hasOwn(LAM_VARIANT, record.configuration) ? { lam: LAM_VARIANT[record.configuration] } : {}),
             ...(shields.left || shields.right ? { shields: { left: Boolean(shields.left), right: Boolean(shields.right) } } : {}),
+            // A rear that may be as full as the front is drawn as large as the front; every other design keeps the small rear torsos.
+            ...(ownRear ? { fullRear: true } : {}),
         },
         armor: (loc) => {
             const at = recordLocation(loc);
@@ -493,8 +502,9 @@ export const dollUnitFromRecord = (record: MechRecord, shields: IDollShields = {
             // The doll draws at most what a location can carry; the rules check reports any excess.
             const limit = max[at.code] ?? 0, entry = record.armor[at.code];
             const front = Math.max(0, Math.min(entry?.front ?? 0, limit));
-            // A torso's maximum covers front and rear together: the rear gets what the front leaves.
-            return at.rear ? Math.max(0, Math.min(entry?.rear ?? 0, limit - front)) : front;
+            // A torso's maximum covers front and rear together: the rear gets what the front leaves. Where the rear has a maximum of its own (the edition's book, or the
+            // alternative rule), it draws up to the location's figure whatever the front holds.
+            return at.rear ? Math.max(0, Math.min(entry?.rear ?? 0, ownRear ? limit : limit - front)) : front;
         },
         structure: (loc) => {
             const at = recordLocation(loc);

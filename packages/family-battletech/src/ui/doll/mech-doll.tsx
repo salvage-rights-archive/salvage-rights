@@ -112,6 +112,18 @@ export const fillPlates = (plates: Shape[], count: number, maxPitch: number): { 
     return { points, pitch };
 };
 
+/**
+ * A location's bubbles on the sheet. One that fills like another (`fillsLike`: a rear torso on its front torso's own plates) is filled on that
+ * location's plates and its bubbles moved by the distance between the two, so the same count is the same circles in both, in the same order.
+ */
+export const filledLike = (location: IDollLocation, locations: IDollLocation[], frame: IDollFrame, count: number, maxPitch: number): { points: BubblePoint[]; pitch: number } => {
+    const like = location.fillsLike === undefined ? undefined : locations.find((each) => each.loc === location.fillsLike);
+    if (!like) return fillPlates(placedPlates(location, frame), count, maxPitch);
+    const { points, pitch } = fillPlates(placedPlates(like, frame), count, maxPitch);
+    const dx = (location.at.x - like.at.x) * frame.scale, dy = (location.at.y - like.at.y) * frame.scale;
+    return { points: points.map(([x, y]): BubblePoint => [x + dx, y + dy]), pitch };
+};
+
 /** Lighter or heavier line for the smaller uses, so every figure reads the same weight on the sheet. */
 export const penFor = (use: DollUse, pen: IPenStyle): IPenStyle => {
     if (use === "transfer") {
@@ -174,7 +186,7 @@ export default function MechDoll(props: IMechDollProps): JSX.Element {
 
     const bubblesOf = (location: IDollLocation): JSX.Element[] => {
         const count = use === "armor" ? unit.armor(location.loc) : unit.structure(location.loc);
-        const { points, pitch } = fillPlates(placedPlates(location, frame), count, use === "armor" ? ARMOR_PITCH : STRUCTURE_PITCH);
+        const { points, pitch } = filledLike(location, locations, frame, count, use === "armor" ? ARMOR_PITCH : STRUCTURE_PITCH);
         if (location.marks === "diamond") {
             // A diamond as wide as the circle it stands in for, so that it stays inside its plate like one.
             const { radius, strokeWidth } = drawnBubble(pitch / 2);

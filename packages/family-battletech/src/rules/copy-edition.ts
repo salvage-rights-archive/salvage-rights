@@ -11,7 +11,8 @@ import type { Ruleset } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import { copyName, fitToEdition, unclaim } from "./edition-fit";
 import { lowestLevelFor, levelAtLeast, levelRow } from "./levels";
-import { armorTypesUsed, configurationOf, maySplitRow, mechTypeOf, patchworkActive, splitOf } from "./mech";
+import { ALTERNATIVE_RULES, REAR_ARMOR_OWN_MAXIMUM, alternativeRulesOf } from "../data/alternative-rules";
+import { armorTypesUsed, configurationOf, maxArmor, maySplitRow, mechTypeOf, patchworkActive, splitOf } from "./mech";
 import type { MechRecord } from "./mech";
 import { mechOmni, resolveAll, resolveBase } from "./omni";
 import type { OmniChassis } from "./omni";
@@ -173,6 +174,35 @@ export function yearLack(unit: { year: number | null; rulesLevel?: MechRecord["r
   return [{ what: "A year", why: `${targetName(targetEditionId)} dates its equipment, and this unit has no year; choose one in the editor.` }];
 }
 
+/** Whether a record built under a book that prints a rule uses what the rule allows: for the rear torso armor rule, a torso whose front and rear together pass the location's maximum. */
+function leansOn(ruleId: string, record: MechRecord): boolean {
+  if (ruleId !== REAR_ARMOR_OWN_MAXIMUM) return false;
+  const max = maxArmor(record);
+  return (["CT", "LT", "RT"] as const).some((loc) => (record.armor[loc]?.front ?? 0) + (record.armor[loc]?.rear ?? 0) > (max[loc] ?? Infinity));
+}
+
+/**
+ * Sets the copy's alternative rules for the target edition and answers what to tell the player. A rule the source's book prints and the target's does not goes with the copy as an
+ * alternative rule where a unit leans on it (rear torso armor past the shared maximum), and the copy says so; a rule the target's book prints needs no switch there, so the copy drops it.
+ * `units` is the record copied, or a chassis's base and configurations.
+ */
+function carryAlternativeRules(copy: { alternativeRules?: string[] }, sourceEditionId: string, targetEditionId: string, units: readonly MechRecord[]): Lack[] {
+  const source = rulesetOf(sourceEditionId);
+  const target = rulesetOf(targetEditionId);
+  const out: Lack[] = [];
+  for (const rule of ALTERNATIVE_RULES) {
+    const had = copy.alternativeRules?.includes(rule.id) === true;
+    if (rule.printed(target.rules) !== undefined) {
+      if (had) copy.alternativeRules = copy.alternativeRules?.filter((id) => id !== rule.id);
+    } else if (!had && rule.printed(source.rules) !== undefined && alternativeRulesOf(target).includes(rule) && units.some((unit) => leansOn(rule.id, unit))) {
+      copy.alternativeRules = [...(copy.alternativeRules ?? []), rule.id];
+      out.push({ what: rule.label, why: `${targetName(targetEditionId)} does not print this rule; the copy keeps it as an alternative rule (${rule.book}, p. ${String(rule.page)}), which needs ${levelRow(rule.level, target).label} level or higher.` });
+    }
+  }
+  if (copy.alternativeRules?.length === 0) delete copy.alternativeRules;
+  return out;
+}
+
 /** A copy of the record under another edition, with a new id and "(copy)" after its model; no part or item is removed. `lacks` names everything the target does not have or the copy leaves off. */
 export function copyToEdition(record: MechRecord, targetEditionId: string, catalog: Catalog): EditionCopy {
   const copy: MechRecord = { ...structuredClone(record), id: crypto.randomUUID(), editionId: targetEditionId, name: { ...record.name, model: copyName(record.name.model) } };
@@ -183,11 +213,12 @@ export function copyToEdition(record: MechRecord, targetEditionId: string, catal
   // and its Licensed non-canon switch is the same switch there, so a 10- or 15-ton 'Mech stays at Level One and is told what that edition builds (design 8).
   const source = rulesetOf(record.editionId);
   const target = rulesetOf(targetEditionId);
+  const dropped: Lack[] = [];
+  dropped.push(...carryAlternativeRules(copy, record.editionId, targetEditionId, [record]));
   if (asksLevels(target) && (levelReread(source, target) || copy.rulesLevel === undefined)) {
     copy.rulesLevel = asksLevels(source) ? lowestLevelFor(copy, catalog) : onLadder(copy.rulesLevel ?? source.levels[0] ?? "standard", target);
   }
   // The typed Combat Value is the source book's own line: the copy leaves it off and says so (design s.5 and s.8).
-  const dropped: Lack[] = [];
   if (record.combatValue !== undefined && target.rules?.balance?.kind !== "combat-value") {
     delete copy.combatValue;
     dropped.push({ what: "Combat Value", why: `The copy leaves it off; ${targetName(targetEditionId)} prints none.` });
@@ -199,6 +230,7 @@ export function copyToEdition(record: MechRecord, targetEditionId: string, catal
 export function copyChassisToEdition(chassis: OmniChassis, targetEditionId: string, catalog: Catalog): ChassisCopy {
   const { chassis: copy, lacks } = copyChassisCore(mechOmni, chassis, targetEditionId, catalog);
   const target = rulesetOf(targetEditionId);
+  lacks.unshift(...carryAlternativeRules(copy, chassis.editionId, targetEditionId, [resolveBase(chassis), ...resolveAll(chassis)]));
   if (asksLevels(target)) {
     const reread = levelReread(rulesetOf(chassis.editionId), target);
     if (reread || copy.rulesLevel === undefined) {
