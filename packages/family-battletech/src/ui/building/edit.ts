@@ -160,7 +160,10 @@ export function setLevels(draft: BuildingRecord, levels: number): void {
   s.levels = Math.max(1, Math.round(levels));
   fit(draft);
   for (const m of draft.mounts) if (m.level !== undefined && m.level >= s.levels) m.level = s.levels - 1;
-  if (s.elevators) for (const e of s.elevators) e.to = Math.min(e.to, s.levels - 1), (e.from = Math.min(e.from, e.to));
+  if (s.elevators) for (const e of s.elevators) {
+    e.to = Math.min(e.to, s.levels - 1);
+    e.from = Math.min(e.from, e.to);
+  }
   if (s.doors) for (const d of s.doors) d.height = Math.min(d.height, s.levels);
 }
 
