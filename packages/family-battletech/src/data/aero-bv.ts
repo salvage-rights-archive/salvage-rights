@@ -20,6 +20,8 @@ import type { AmmoPrice } from "./cost-master-rules";
 const AT2 = "aerotech2";
 const AT2R = "aerotech2-revised";
 const CURRENT = "tw-tm-so";
+const MANUAL = "manual-1987";
+const COMPENDIUM = "compendium-1990";
 
 /** The two ways the books work an aerospace unit's Battle Value. */
 export type AeroBvStyle = "at2" | "techmanual";
@@ -188,6 +190,12 @@ export interface AeroCostFigures {
   final: { fighterDivisor: number; smallCraftDivisor: number; spheroid: number; aerodyne: number; omni: number };
   /** Costs of vessels other than fighters and small craft rounded to the nearest million (the AeroTech 2 books). */
   roundLargeToMillion: boolean;
+  /** Lines of the fighter cost the edition's chart does not print (the Manual and the Compendium print no attitude thrusters, landing gear or fuel). */
+  omitted?: readonly ("attitude" | "landing-gear" | "fuel")[];
+  /** Single heat sinks are charged only above the ten the engine gives free (the Manual and the Compendium: "each over 10"); double sinks every one. Absent: every sink is charged. */
+  sinksOverFree?: true;
+  /** An Omni aerospace fighter adds this share of all its other structural costs, weapons and equipment left out (the Compendium p. 131). */
+  omniCapability?: number;
 }
 
 const SHARED: Omit<AeroCostFigures, "armorPerTon" | "engineControl" | "casePerAmmoClass" | "buysAmmunition" | "roundLargeToMillion" | "vstolPerTon" | "amplifierPerTon" | "dockingCollar"> = {
@@ -215,7 +223,36 @@ const SHARED: Omit<AeroCostFigures, "armorPerTon" | "engineControl" | "casePerAm
 /** Capital ship armor a ton (AeroTech 2 pp. 51-52, AeroTech 2: Revised Edition pp. 77-78, Strategic Operations: Advanced Aerospace Rules p. 146: the same three figures in all). */
 const CAPITAL_ARMOR_PRICE = { "improved-ferro-aluminum": 50_000, "ferro-carbide": 75_000, "lamellor-ferro-carbide": 100_000 };
 
+/**
+ * The Manual (p. 85) and the Compendium (p. 131) print one chart each for an aerospace fighter and one for a conventional aircraft: the same
+ * cockpit, life support, sensors, structural, engine, sink and armor figures, with the final multiplier of one plus the tons over 200. They print no
+ * attitude thrusters, landing gear or fuel, no ammunition (the price list's reloads are a separate purchase) and no vessel. The vessel-only fields
+ * below are the shared ones, never read: neither book builds a craft, and the cost answers null for one.
+ */
+const LEGACY_FIGHTER = {
+  ...SHARED,
+  omitted: ["attitude", "landing-gear", "fuel"] as const,
+  sinksOverFree: true as const,
+  buysAmmunition: false,
+  roundLargeToMillion: false,
+  dockingCollar: 0,
+  final: { ...SHARED.final, omni: 1 },
+};
+
 export const AERO_COST: FigureGroup<AeroCostFigures> = [
+  {
+    editions: [MANUAL],
+    value: { ...LEGACY_FIGHTER, armorPerTon: { standard: 10_000 } },
+    cite: { [MANUAL]: "The BattleTech Manual: The Rules of Warfare, p. 85" },
+    checked: "page",
+  },
+  {
+    // The Compendium also prices Ferro-Aluminum armor at 20,000 a ton and double sinks at 6,000 each, 10 that come with the engine included.
+    editions: [COMPENDIUM],
+    value: { ...LEGACY_FIGHTER, armorPerTon: { standard: 10_000, "ferro-aluminum": 20_000, "ferro-aluminum-clan": 20_000 }, omniCapability: 0.75 },
+    cite: { [COMPENDIUM]: "The BattleTech Compendium, p. 131" },
+    checked: "page",
+  },
   {
     editions: [AT2, AT2R],
     value: {

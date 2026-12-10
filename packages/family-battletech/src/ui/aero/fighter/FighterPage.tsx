@@ -34,7 +34,9 @@ const nameOf = (record: SimplifiedFighterRecord): string => [record.name.chassis
 export default function FighterPage() {
   const [params] = useSearchParams();
   const id = params.get("id") ?? "";
-  const edition = AERO_FIGHTER_EDITIONS[0];
+  // A new fighter starts in the edition named in the address (?edition=), else the first book that builds one; a saved fighter keeps the edition it was built under.
+  const wanted = params.get("edition");
+  const start = AERO_FIGHTER_EDITIONS.find((row) => row.id === wanted) ?? AERO_FIGHTER_EDITIONS[0];
   const [storage, setStorage] = useState<FighterStorage>();
   const [entries, setEntries] = useState<FighterEntry[]>([]);
   const [catalog, setCatalog] = useState<Catalog>();
@@ -47,9 +49,10 @@ export default function FighterPage() {
   const [status, setStatus] = useState("");
   const [problem, setProblem] = useState("");
   const [loading, setLoading] = useState(true);
+  const edition = AERO_FIGHTER_EDITIONS.find((row) => row.id === draft?.editionId) ?? start;
 
   useEffect(() => {
-    if (edition === undefined) return;
+    if (start === undefined) return;
     let live = true;
     void (async () => {
       try {
@@ -58,7 +61,7 @@ export default function FighterPage() {
         setStorage(store);
         setCatalog(loaded);
         setEntries(await store.list());
-        let record = newSimplifiedFighter({ id: crypto.randomUUID(), chassis: "", classId: "light" }, edition.id);
+        let record = newSimplifiedFighter({ id: crypto.randomUUID(), chassis: "", classId: "light" }, start.id);
         if (id !== "") {
           const entry = await store.get(id);
           if (!live) return;
@@ -78,7 +81,7 @@ export default function FighterPage() {
     return () => {
       live = false;
     };
-  }, [edition, id]);
+  }, [start, id]);
 
   /** Unsaved work: the draft has changed since it was opened or last saved. */
   const dirty = draft !== undefined && JSON.stringify(draft) !== opened;

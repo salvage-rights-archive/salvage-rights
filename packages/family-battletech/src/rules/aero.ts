@@ -139,6 +139,8 @@ export interface AeroRecord {
   heatSinks: { type: string; count: number };
   /** A fighter's cockpit where it is not the standard one: "small" (SMALL_AEROSPACE_COCKPIT). Absent for the standard cockpit. */
   cockpit?: string;
+  /** A conventional fighter built with vertical or short takeoff equipment (the Manual p. 82 and the Compendium p. 127 are the only books that weigh it). */
+  vstol?: true;
   mounts: AeroMount[];
   bays?: AeroBay[];
   quarters?: Record<string, number>;
@@ -291,7 +293,7 @@ function officialOf(v: unknown): OfficialMark | undefined {
 
 const RECORD_KEYS = [
   "schema", "id", "editionId", "name", "unitType", "shape", "use", "techBase", "year", "era", "rulesLevel", "tons", "thrust", "engine", "si", "fuelTons",
-  "armor", "heatSinks", "cockpit", "mounts", "bays", "quarters", "systems", "crew", "towing", "fighterUnit", "omni", "official", "notes", "picture",
+  "armor", "heatSinks", "cockpit", "vstol", "mounts", "bays", "quarters", "systems", "crew", "towing", "fighterUnit", "omni", "official", "notes", "picture",
 ] as const;
 
 /**
@@ -332,6 +334,7 @@ export function withDefaults(value: unknown, fallbackId = ""): AeroRecord | unde
   if (isNumber(v.crew)) record.crew = v.crew;
   if (v.towing === true) record.towing = true;
   if (isString(v.cockpit)) record.cockpit = v.cockpit;
+  if (v.vstol === true) record.vstol = true;
   if (isObject(v.fighterUnit)) {
     const fighters = Array.isArray(v.fighterUnit.fighters) ? v.fighterUnit.fighters.filter(isString) : [];
     record.fighterUnit = { ...unknownKeys(v.fighterUnit, ["fighters"]), fighters };
@@ -406,12 +409,21 @@ export function controlTons(record: AeroRecord): number | null {
   return figure === undefined ? null : smallCockpit(record) ? SMALL_AEROSPACE_COCKPIT.tons : kind === "aerospace" ? figure : ceilHalf(record.tons * figure);
 }
 
+/** The weight of vertical or short takeoff equipment on a conventional fighter built with it: a share of its tonnage, rounded up to a half ton; 0 where the edition prints none. */
+export function vstolTons(record: AeroRecord): number {
+  const share = fighterKind(record) === "conventional" && record.vstol === true ? figureOf(FIGHTER_FIGURES.vstol, record.editionId) : undefined;
+  return share === undefined ? 0 : ceilHalf(record.tons * share);
+}
+
 /** Whole armor points a weight of armor gives the fighter, by the edition's rounding. null for an armor type or edition the tables lack. */
 export function fighterArmorPoints(armorType: string, tons: number, editionId: string): number | null {
   const perTon = fighterArmorPointsPerTon(armorType, editionId);
   if (perTon === undefined) return null;
   const points = tidy(tons * perTon);
-  return figureOf(FIGHTER_FIGURES.armorRounding, editionId) === "nearest" ? roundHalfUp(points) : Math.floor(points);
+  const rounding = figureOf(FIGHTER_FIGURES.armorRounding, editionId);
+  // The Compendium (p. 119) rounds to the nearest whole number and ".5 down".
+  if (rounding === "nearest-half-down") return Math.ceil(points - 0.5);
+  return rounding === "nearest" ? roundHalfUp(points) : Math.floor(points);
 }
 
 /** The most armor the edition lets the fighter carry, in points and in tons; undefined where its book prints no limit (AeroTech, and aerospace fighters in AeroTech 2 and Revised). */
@@ -474,7 +486,8 @@ export function fighterArmor(record: AeroRecord): FighterArmor {
     return { bought: set, free: 0, available: set, allocated: set, over: 0 };
   }
   const bought = fighterArmorPoints(record.armor.type, record.armor.tons, record.editionId);
-  const free = figureOf(FIGHTER_FIGURES.cockpitArmor, record.editionId) ?? 0;
+  // The cockpit's free points belong to an aerospace fighter's own cockpit; a conventional fighter has none (the Manual p. 82, the Compendium p. 127).
+  const free = fighterKind(record) === "conventional" ? 0 : (figureOf(FIGHTER_FIGURES.cockpitArmor, record.editionId) ?? 0);
   const allocated = Object.values(record.armor.points).reduce((sum, n) => sum + n, 0);
   const available = bought === null ? null : bought + free;
   return { bought, free, available, allocated, over: available === null ? null : allocated - available };
@@ -528,7 +541,9 @@ export interface FighterArc {
 /** Each arc's items against its limit, and the weapon tons in it. Weapons of unknown weight count as items and add no tons. Empty where the edition prints no limit. */
 export function fighterArcs(record: AeroRecord, catalog?: Catalog): FighterArc[] {
   const arms = figureOf(FIGHTER_FIGURES.arms, record.editionId);
-  const lost = FIGHTER_ARMOR_TYPES.find((t) => t.id === record.armor.type)?.lostSlots ?? [];
+  const armorType = FIGHTER_ARMOR_TYPES.find((t) => t.id === record.armor.type);
+  const lost = armorType?.lostSlots ?? [];
+  const slotsLost = armorType?.slotCost?.[record.editionId] ?? 1;
   const patchwork = fighterPatchworkActive(record);
   if (!arms || fighterKind(record) === undefined) return [];
   return locationsOf(record).arcs.map((arc) => {
@@ -536,7 +551,8 @@ export function fighterArcs(record: AeroRecord, catalog?: Catalog): FighterArc[]
     // The limit is on weapons: ammunition counts only where the edition says (AeroTech), and what the edition names as taking no slot (CASE) never does.
     const counted = inArc.filter((m) => (arms.countsAmmo === true || !isAmmoMount(m, catalog)) && !(arms.noSlot ?? []).includes(stemOf(m.equipmentId ?? "")));
     const weaponTons = tidy(inArc.filter((m) => !isAmmoMount(m, catalog)).reduce((sum, m) => sum + (mountFacts(m, record, catalog)?.tons ?? 0), 0));
-    return { arc, items: counted.length, limit: arms.items - (patchwork ? patchworkSlotsAt(record, arc) : lost.includes(arc) ? 1 : 0), weaponTons, ...(arc === "AF" && arms.aftTons !== undefined ? { tonsLimit: arms.aftTons } : {}) };
+    const armLimit = arc === "AF" && arms.aftItems !== undefined ? arms.aftItems : arms.items;
+    return { arc, items: counted.length, limit: armLimit - (patchwork ? patchworkSlotsAt(record, arc) : lost.includes(arc) ? slotsLost : 0), weaponTons, ...(arc === "AF" && arms.aftTons !== undefined ? { tonsLimit: arms.aftTons } : {}) };
   });
 }
 
@@ -606,6 +622,7 @@ export function fighterTally(record: AeroRecord, catalog?: Catalog): FighterTall
     { label: "Engine", tons: engine ?? 0 },
     { label: "Fuel", tons: record.fuelTons },
     { label: "Cockpit and controls", tons: controlTons(record) ?? 0 },
+    ...(vstolTons(record) > 0 ? [{ label: "VSTOL equipment", tons: vstolTons(record) }] : []),
     { label: "Armor", tons: fighterArmorTons(record) },
     { label: "Heat sinks", tons: record.heatSinks.count },
     { label: "Weapons and equipment", tons: weapons },

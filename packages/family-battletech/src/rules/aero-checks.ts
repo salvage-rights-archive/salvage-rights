@@ -11,7 +11,7 @@ import type { RulesLevel } from "../data/chassis";
 import { CAPITAL_FIGURES, CAPITAL_SYSTEMS, CRAFT_FIGURES, DEFAULT_AERO_EDITION, capitalSystemFigure, FIGHTER_ARMOR_TYPES, FIGHTER_FIGURES, SMALL_AEROSPACE_COCKPIT, fighterPatchworkTypes, aeroEditionName, aeroTypesFor, figureOf, kindFigureOf, omniFighterCite } from "../data/aero";
 import type { AeroArmorType, AeroTypeRow, FigureGroup, FighterKind, FighterPatchworkType, OmniFighterTopic } from "../data/aero";
 import { fighterLinkOf, omniFindings, omniWeights } from "./aero-omni";
-import { AERO_WEAPON_EDITIONS, aeroWeaponOffered } from "../data/aero-weapons";
+import { AERO_WEAPON_EDITIONS, aeroWeaponOffered, ammoRowOf } from "../data/aero-weapons";
 import { armorTypeAt, capitalKind, fighterArcs, fighterArmor, fighterArmorLimit, fighterArmorTons, fighterPatchworkActive, energyWeaponHeat, fighterHeat, fighterKind, fighterPartsNotOffered, fighterTally, engineRating, fuelPoints, locationsOf, smallCockpit, subCompact, vessel, wingsMatch, aeroLocationName } from "./aero";
 import type { AeroRecord } from "./aero";
 import { baseFits, ownSpans, partAvailable, partPhase, pastEraCap } from "./availability";
@@ -200,6 +200,33 @@ const armorCheck: AeroCheck = {
   },
 };
 
+/**
+ * The least ammunition (the Manual p. 82, the Compendium p. 127): a ton for each class of missile launcher or ballistic weapon the fighter carries,
+ * half a ton for machine guns. A weapon with no ammunition bin (a one-shot weapon, an energy weapon) needs none. The later books print no such minimum.
+ */
+const ammoCheck: AeroCheck = {
+  id: "ammo",
+  run({ record, catalog }) {
+    const figure = fighterKind(record) === undefined ? undefined : figureOf(FIGHTER_FIGURES.minAmmo, record.editionId);
+    if (figure === undefined) return [];
+    const have = new Map<string, number>();
+    for (const mount of record.mounts) if (mount.equipmentId !== null && catalog.byId(mount.equipmentId)?.kind === "ammunition") have.set(mount.equipmentId, (have.get(mount.equipmentId) ?? 0) + (mount.amount ?? 1));
+    const needs = new Map<string, string>();
+    for (const mount of record.mounts) {
+      const row = mount.equipmentId === null ? undefined : catalog.byId(mount.equipmentId);
+      const ammo = row?.kind === "weapon" ? ammoRowOf(catalog, row.id) : undefined;
+      if (row !== undefined && ammo !== undefined && !needs.has(ammo.id)) needs.set(ammo.id, row.name);
+    }
+    const out: AeroFinding[] = [];
+    for (const [ammoId, weapon] of needs) {
+      const least = /machine-gun/.test(ammoId) ? figure.machineGunTons : figure.tons;
+      const carried = tidy(have.get(ammoId) ?? 0);
+      if (carried < least) out.push({ check: "ammo", level: "error", message: `${weapon} needs at least ${tonsText(least)} of ammunition; the fighter carries ${tonsText(carried)}.`, where: { field: "mounts" }, ...withCite(pageOf(FIGHTER_FIGURES.minAmmo, record.editionId)) });
+    }
+    return out;
+  },
+};
+
 /** Heat: sinks the engine gives free are counted in; this reports only what the edition's figures show. */
 const heatCheck: AeroCheck = {
   id: "heat",
@@ -252,7 +279,7 @@ const arcsCheck: AeroCheck = {
 // only Inner Sphere items (printed p. 194, read against the page image); p. 183 (Choose Technology Base) gives the same for the whole unit. The
 // BattleMech chapter's p. 57 is not the fighter's rule. The fighter chapter states it itself, so nothing defers to a general rule.
 const AT2_EDITION = "aerotech2";
-const TECH_BASE_PAGES: Record<string, string> = { [DEFAULT_AERO_EDITION]: "TechManual, p. 194", [AT2_EDITION]: "AeroTech 2, p. 46" };
+const TECH_BASE_PAGES: Record<string, string> = { [DEFAULT_AERO_EDITION]: "TechManual, p. 194", [AT2_EDITION]: "AeroTech 2, p. 46", "compendium-1990": "Compendium, p. 126" };
 const hasTable = (editionId: string): boolean => (Object.values(AERO_WEAPON_EDITIONS) as string[]).includes(editionId);
 
 /** Equipment the edition does not list, items not in our table, and (current edition) equipment of the other tech base. */
@@ -580,7 +607,7 @@ const officialCheck: AeroCheck = {
 const omniCheck: AeroCheck = { id: "omni", run: ({ record, catalog }) => omniFindings(record, catalog) };
 
 /** One table of checks. The small craft, DropShip and capital ship pieces add their checks here. */
-export const AERO_CHECKS: AeroCheck[] = [typeCheck, weightCheck, engineCheck, lotsCheck, fuelCheck, armorCheck, patchworkCheck, heatCheck, arcsCheck, equipmentCheck, yearCheck, datesCheck, levelCheck, officialCheck, omniCheck, ...VESSEL_CHECKS];
+export const AERO_CHECKS: AeroCheck[] = [typeCheck, weightCheck, engineCheck, lotsCheck, fuelCheck, armorCheck, patchworkCheck, ammoCheck, heatCheck, arcsCheck, equipmentCheck, yearCheck, datesCheck, levelCheck, officialCheck, omniCheck, ...VESSEL_CHECKS];
 
 /** Every finding for the unit under its own edition. Never throws: a check that fails on a record it does not understand gives a note. */
 export function checkAero(record: AeroRecord, catalog: Catalog): AeroFinding[] {

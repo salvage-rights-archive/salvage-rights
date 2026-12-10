@@ -9,7 +9,8 @@ import { loadCatalog } from "../../rules/catalog";
 import type { Catalog } from "../../rules/catalog";
 import { toAeroBlk } from "../../rules/aero-blk";
 import { conversionAlert } from "../../rules/megamek/export-notes";
-import { CopyNotes } from "../editor/CopyAction";
+import CopyAction, { CopyNotes } from "../editor/CopyAction";
+import { aeroCopyTargets, copyAeroToEdition } from "../../rules/aero-copy";
 import { fighterKind, fighterTally, locationsOf, vessel, vesselGroup } from "../../rules/aero";
 import type { AeroRecord } from "../../rules/aero";
 import { checkAero } from "../../rules/aero-checks";
@@ -31,7 +32,7 @@ import { BaseFigures, FIGHTER_COMPARE, FighterPodSpace, fighterCompareNote } fro
 import { ArmorPanel, EnginePanel, HeatPanel, IdentityPanel, WeightLines } from "./AeroParts";
 import { fieldId } from "./fields";
 import { sheetProfileFor } from "../../data/aero-sheet";
-import { AERO_HOME, sheetHref } from "./routes";
+import { AERO_HOME, editorHref, sheetHref } from "./routes";
 import type { AeroOnEdit } from "./edit";
 import { downloadAero, openAeroStorage } from "./storage";
 import type { AeroStorage } from "./storage";
@@ -250,6 +251,19 @@ function Editor({ initial, startAt, catalog, storage }: { initial: Doc; startAt?
           >
             Export
           </button>
+          {/* Copy to another AeroTech edition: the unit on screen (an OmniFighter's configuration is carried as an ordinary fighter), with what the target lacks named. */}
+          <CopyAction
+            name={title || "this unit"}
+            record={record}
+            family={record.unitType}
+            dirty={dirty}
+            targets={aeroCopyTargets(record.editionId, record.unitType)}
+            nameOf={aeroEditionName}
+            make={(target) => copyAeroToEdition(record, target, catalog)}
+            save={(r) => storage.save(r)}
+            hrefOf={(id) => editorHref(id)}
+            setStatus={setStatus}
+          />
           {/* The unit on screen as a MegaMekLab file; an OmniFighter configuration marks its pods. */}
           <button
             type="button"

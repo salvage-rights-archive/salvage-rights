@@ -46,6 +46,8 @@ export default function CopyAction<R extends Copyable>({
   save,
   hrefOf,
   setStatus,
+  targets,
+  nameOf,
 }: {
   name: string;
   record: R;
@@ -56,12 +58,16 @@ export default function CopyAction<R extends Copyable>({
   save: (record: R) => Promise<unknown>;
   hrefOf: (id: string) => string;
   setStatus: (text: string) => void;
+  /** The editions to offer where the family keeps its own list (AeroTech); the registry list by default. */
+  targets?: { id: string; name: string }[];
+  /** The name of an edition where the registry does not know it. */
+  nameOf?: (id: string) => string;
 }) {
   const navigate = useNavigate();
   const [copying, setCopying] = useState(false);
   const hintId = useId();
   const opener = useRef<HTMLButtonElement>(null);
-  if (copyTargets(record.editionId, family).length === 0) return null;
+  if ((targets ?? copyTargets(record.editionId, family)).length === 0) return null;
   const copyTo = async (target: string) => {
     setCopying(false);
     // The copy is made outside the save try: a copy that cannot be made is not a save that failed.
@@ -78,7 +84,7 @@ export default function CopyAction<R extends Copyable>({
       setStatus(STORAGE_WRITE_FAILED);
       return;
     }
-    void navigate(hrefOf(made.record.id), { state: copyState(record.editionId, target, made.lacks) });
+    void navigate(hrefOf(made.record.id), { state: copyState(record.editionId, target, made.lacks, nameOf) });
   };
   return (
     <>
@@ -97,6 +103,7 @@ export default function CopyAction<R extends Copyable>({
           family={family}
           lacksFor={(target) => make(target).lacks}
           leavesOff
+          targets={targets}
           onCopy={(target) => {
             void copyTo(target);
           }}

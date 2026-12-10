@@ -235,7 +235,8 @@ export function EnginePanel({ record, onEdit, fixed = false }: PartProps) {
   const fighter = fighterKind(record);
   const ship = vessel(record);
   if (fighter === undefined && ship === null) return null;
-  const at1 = edition === AT1;
+  const at1 = edition === AT1 || edition === "manual-1987" || edition === "compendium-1990";
+  const vstolOffered = fighter === "conventional" && figureOf(FIGHTER_FIGURES.vstol, edition) !== undefined;
   const capital = ship?.group === "capital";
   const warship = record.unitType === "warship";
   // A JumpShip or station has a station-keeping drive with no thrust to choose; a WarShip chooses a maneuvering drive or, where the edition allows, a station-keeping one.
@@ -346,6 +347,22 @@ export function EnginePanel({ record, onEdit, fixed = false }: PartProps) {
             onEdit((d) => void (d.fuelTons = v ?? 0), "fuelTons");
           }}
         />
+        {vstolOffered && (
+          <label className="bt-check">
+            <input
+              type="checkbox"
+              checked={record.vstol === true}
+              disabled={fixed}
+              onChange={(event) => {
+                onEdit((d) => {
+                  if (event.target.checked) d.vstol = true;
+                  else delete d.vstol;
+                });
+              }}
+            />
+            VSTOL equipment
+          </label>
+        )}
         {towable && (
           <label className="bt-check">
             <input

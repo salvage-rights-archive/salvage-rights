@@ -5,9 +5,9 @@ import type { RulesLevel } from "../../data/chassis";
 import type { EraRow } from "../../data/editions";
 import { rulesetOf } from "../../data/rulesets";
 import { DEFAULT_LEVEL, equipmentLevel, levelAtLeast, levelRow, techBaseChoices } from "../../rules/levels";
-import { DEFAULT_AERO_EDITION, FIGHTER_FIGURES, aeroTypesFor, figureOf } from "../../data/aero";
+import { DEFAULT_AERO_EDITION, FIGHTER_FIGURES, aeroTechBases, aeroTypesFor, figureOf } from "../../data/aero";
 import type { AeroType, AeroTypeRow } from "../../data/aero";
-import { AERO_WEAPON_EDITIONS, aeroWeaponOffered, ammoRowOf } from "../../data/aero-weapons";
+import { aeroWeaponOffered, ammoRowOf } from "../../data/aero-weapons";
 import type { UnitId } from "../../data/units";
 import { fighterKind, locationsOf, newAeroRecord, vesselGroup } from "../../rules/aero";
 import type { AeroMount, AeroRecord } from "../../rules/aero";
@@ -33,7 +33,7 @@ export const typeRow = (editionId: string, unitType: string): AeroTypeRow | unde
  * Mixed from its prototype years and at its level, none across the Succession Wars). Older editions have no level, so only the year and era limit them, and AeroTech (1986)
  * lists Inner Sphere weapons only (its p. 15 table). The base the record already has stays on offer. */
 export function techBaseOptionsFor(record: Pick<AeroRecord, "editionId" | "rulesLevel" | "year" | "era" | "techBase">, keepCurrent = true): [string, string][] {
-  const listed = record.editionId === AERO_WEAPON_EDITIONS.at1 ? ["inner-sphere"] : ["inner-sphere", "clan", "mixed"];
+  const listed = aeroTechBases(record.editionId);
   const level = record.editionId === DEFAULT_AERO_EDITION ? record.rulesLevel : "fan-made";
   return techBaseChoices(level, keepCurrent ? record.techBase : "", record).filter(([id]) => (keepCurrent && id === record.techBase) || listed.includes(id));
 }
