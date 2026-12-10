@@ -52,6 +52,14 @@ this page is wrong.
 | 18 October 2848 | The docks at Auctoritas Station; the Xiao estate | 135, 136 |
 | 18–19 October 2848 | The throne room, the invitations, the Guard bay, the debriefing | 140–143 |
 | 27 October 2848 | The retroviruses; the fever breaks at 03:42 | 144 |
+| 28 October 2848 | Luna: the naval yards, the south-pole academy, and Astra Labs' Star Kite | 145 |
+| 28 October 2848 | Auctoritas: Jessica's clearance, and the Celestial security plan for Shamballa | 146 |
+| 29 October 2848 | Mars, Elysium City: Delvan Beck's invitation, and the Ithax | 147 |
+| 5 November 2848 | Hadiqa: Mirha and Malik Al-Jahalin take the ducal invitation | 147 |
+| 7 November 2848 | Zurah V: Ishaan Katari sends Indira | 147 |
+| 9 November 2848 | Senja system: the Black Queen's Revenge is summoned; Ranarsalr: Rydin finds Aiden Olsen | 147 |
+| 11 November 2848 | Shamballa: Ogden visits the Erinyes pilots (the chapter prints 2847) | 147 |
+| 12 November 2848 | Auctoritas: Arc and C'rise are read in; the Jendai and the prison | 148 |
 
 ## Where the dates are thin
 

@@ -126,9 +126,11 @@ than a stated establishment, and it is recorded rather than reconciled.
 | Ship | Type and notes | Ch. |
 | --- | --- | --- |
 | *Galba* | Carrier, Home Fleet | 134 |
-| *Tarnhelm* | **Imperial Guard carrier**, rarely used and rarely out of the system; Seifert would send it with the princess imperial, a full complement of guard mechs, marines and escort ships forming a full-strength carrier group. | 141 |
+| *Tarnhelm* | **Imperial Guard carrier**, rarely used and rarely out of the system; Seifert would send it with the princess imperial, a full complement of guard mechs, marines and escort ships forming a full-strength carrier group. Ch. 146 gives her captain, **Chickoree Nightjar**, and the escort he judges necessary for Shamballa: a cruiser and two destroyers, with academy cadets filling out the mech complement. | 141, 146 |
 | *Carinus* | The hull Rear Admiral Cree Void Skimmer "is bringing to Bian" in the ch. 50 briefing; whether she is the group's carrier or another ship of it is not stated | 50 |
-| *Vitellius* | The hull Rear Admiral Masarik takes to Tau Ceti (ch. 50). Ch. 53 has her engaged with a Na'xir fleet "on the outskirts of the Tau Ceti system, in the star's extensive debris disk", with "substantial damage" and the full extent not yet known | 50, 53 |
+| *Vitellius* | The hull Rear Admiral Masarik takes to Tau Ceti (ch. 50). Ch. 53 has her engaged with a Na'xir fleet "on the outskirts of the Tau Ceti system, in the star's extensive debris disk", with "substantial damage" and the full extent not yet known. Ch. 145 has her still damaged and under tow | 50, 53, 145 |
+| *Arcadius* | Carrier at the Luna yards in ch. 145, three to four years from completion | 145 |
+| *Valerius* | Carrier laid down at the Luna yards in ch. 145; the chapter gives no completion date | 145 |
 | *Orestilla* | A **Livian-class destroyer**, lost in the same Tau Ceti engagement — the first hull the sweep has of that class, and the first imperial ship confirmed destroyed in the Na'xir war. Official crew complement **362**; if she went with all hands, the reporter says, that is "the single greatest loss of imperial life during a combat engagement since the Singularity War" | 53 |
 | *Numerian* | Orion Rigel Sabran-Solaris's ship, a lieutenant junior grade aboard; one of the groups sent to reinforce the Singularity border (chs. 21, 50) | 21, 50 |
 | *Basiliscus* | Lysholm's ship as a lieutenant commander about five years before ch. 51, when it was called in to rescue a **Church of the Progenitors** xeno-archeology team at **HD 189733 b** — a gas giant whose atmosphere "rains molten glass", where the team had found a floating derelict station in the upper atmosphere. "Everything went to shit", the affair is classified, and Lysholm was released from service afterwards | 51 |
@@ -150,6 +152,10 @@ than a stated establishment, and it is recorded rather than reconciled.
 | *Trjegul* | Ship carrying Rydin's party to Shamballa | 59 |
 | *Black Queen's Revenge* | Ogden's destroyer, ex-SS *Astraeus*, 180 m, 15,000 t | 19 |
 | *Revenant Wolf* | Marlowe's 'Mech, and her nickname | 77–135 |
+| **Ithax** | Delvan Beck's private machine in ch. 147: forty-five tons, thrust-vectoring nozzles at the legs, hips and rear torso, enough armour for a few solid hits, and a black-market **AFX 127 mm rifle**. Built for speed and agility, not the line | 147 |
+| **Lady Ren (refit)** | Cassie's Sabran Janissary after the Luna visit (ch. 148): digitigrade legs at 32 km/h without thrusters, all armour replaced, an Astra Labs cockpit and escape pod, and a battery-limited grav-generator | 148 |
+| **Asura** | Arc's Kestrel after the rebuild (ch. 148): Culverin-derived legs and hips, three spare leg sets in storage, right arm and hand opposite the left heavy laser, cadet-grey armour | 148 |
+| **Star Kite** | Astra Labs' prototype, shown at Shackleton Crater in ch. 145: longer wings, metallic-hydrogen thrusters, graphene muscles and thrust-vectoring nozzles, a chest escape pod, no armour or weapons. Built for hive-ship interception and air support; not a line machine and not in service | 145 |
 
 ## 6. The academy grounds
 
