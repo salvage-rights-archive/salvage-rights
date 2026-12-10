@@ -1,8 +1,124 @@
 // What every edition's ready-made 'Mech has in common: an ordinary biped of standard gyro, cockpit and myomer, undated and at Standard level, its
 // printed price (where the book prints one) kept in `source`, and marked OFFICIAL as printed (owner rulings 15 and 29). Each edition's builder
 // (rules/*-ready-made.ts) places the mounts and reads its own sheet's figures; the record itself is made here, once.
-import type { MechRecord, Mount } from "./mech";
+import type { Catalog } from "./catalog";
+import type { LocationCode, MechRecord, Mount } from "./mech";
 import { markOfficial } from "./official";
+
+// ---- Placing a sheet's items --------------------------------------------------------------------------------------------------------------
+// Shared by every edition whose sheet prints a weapon's location and no first slot (the Third Edition's box, the Second Edition's book): the
+// slots are the app's own, each item taking the first free run of its location. (The Fourth Edition's sheets print their slots: `explicitMounts`.)
+
+/** [catalog id, location, how many (default 1), rear (default false)]. Each item takes the next free slots of its location. */
+export type PlacedItem = readonly [id: string, location: string, count?: number, rear?: true];
+
+/** The free slots of one location on a standard biped's sheet: the head's one open cell, a leg's last two, an arm's eight from its fourth slot
+ * (from its third with no hand, its second with neither), a side torso's full twelve and the centre torso's last two beside the engine and gyro. */
+function freeSlots(location: LocationCode, arms: MechRecord["arms"]): number[] {
+  const side = location === "LA" || location === "RA" ? arms?.[location] : undefined;
+  if (location === "HD") return [3];
+  if (location === "LL" || location === "RL") return [4, 5];
+  if (location === "LA" || location === "RA") {
+    const lowerArm = side?.lowerArm ?? true;
+    const hand = side?.hand ?? true;
+    const first = hand ? 4 : lowerArm ? 3 : 2;
+    return Array.from({ length: 12 - first }, (_, i) => first + i);
+  }
+  if (location === "CT") return [10, 11];
+  return Array.from({ length: 12 }, (_, i) => i);
+}
+
+/** The free slots of a design, taken as its sheet lists its items: the first free run of a location, never a fixed actuator's cell. */
+class Slots {
+  private readonly free = new Map<LocationCode, number[]>();
+  constructor(private readonly arms: MechRecord["arms"]) {}
+  private cells(location: LocationCode): number[] {
+    const free = this.free.get(location);
+    if (free !== undefined) return free;
+    const made = freeSlots(location, this.arms);
+    this.free.set(location, made);
+    return made;
+  }
+  /** The first free run of `slots` cells in a location, or undefined where the location has no room. */
+  find(location: LocationCode, slots: number): number | undefined {
+    const free = this.cells(location);
+    return free.find((start) => Array.from({ length: slots }, (_, i) => start + i).every((slot) => free.includes(slot)));
+  }
+  /** The same, taking the cells: the first slot of the run. */
+  take(location: LocationCode, slots: number): number | undefined {
+    const start = this.find(location, slots);
+    if (start === undefined) return undefined;
+    const run = Array.from({ length: slots }, (_, i) => start + i);
+    this.free.set(location, this.cells(location).filter((slot) => !run.includes(slot)));
+    return start;
+  }
+}
+
+export interface PlacedMounts {
+  model: string;
+  editionId: string;
+  catalog: Catalog;
+  items: readonly PlacedItem[];
+  arms?: MechRecord["arms"];
+  /** Jump jets the sheet does not place: two to a leg, then the side torsos (Third Edition p. 43). */
+  jump: number;
+  /** Every heat sink the sheet counts, the engine's free ones included. */
+  heatSinks: number;
+  /** The engine's rating: a sink for each 25 of it sits in the engine. */
+  engine: number;
+}
+
+/** Every mount of a design: the sheet's weapons and rounds, then its unplaced jump jets, then the heat sinks the engine does not hold. */
+export function placedMounts(spec: PlacedMounts): Mount[] {
+  const { catalog, editionId } = spec;
+  const slots = new Slots(spec.arms);
+  const mounts: Mount[] = [];
+  const idOf = mountIds();
+  const rowOf = (equipmentId: string) => catalog.rowFor(equipmentId, editionId) ?? catalog.byId(equipmentId);
+  const slotsOf = (equipmentId: string): number => Math.max(1, Number(rowOf(equipmentId)?.slots ?? 1) || 1);
+  const put = (equipmentId: string, location: LocationCode, rear = false): void => {
+    const slot = slots.take(location, slotsOf(equipmentId));
+    if (slot === undefined) throw new Error(`${spec.model}: ${location} has no room for ${equipmentId}`);
+    mounts.push({ id: idOf(equipmentId), equipmentId, name: rowOf(equipmentId)?.name ?? equipmentId, techBase: "inner-sphere", location, slot, ...(rear ? { rear: true as const } : {}) });
+  };
+  for (const [id, location, count = 1, rear] of spec.items) {
+    for (let i = 0; i < count; i++) put(id, location as LocationCode, rear === true);
+  }
+  let jets = 0;
+  for (const location of ["LL", "RL", "LT", "RT"] as LocationCode[]) {
+    while (jets < spec.jump && slots.find(location, slotsOf("jump-jet-is")) !== undefined) {
+      put("jump-jet-is", location);
+      jets += 1;
+    }
+  }
+  if (jets < spec.jump) throw new Error(`${spec.model}: no room for its ${String(spec.jump)} jump jets`);
+  // The sinks the engine does not hold, the sheets placing none: the legs, the side torsos, the arms, the centre torso and the head.
+  const held = Math.min(spec.heatSinks, Math.floor(spec.engine / 25));
+  let placed = 0;
+  for (const location of ["LL", "RL", "LT", "RT", "LA", "RA", "CT", "HD"] as LocationCode[]) {
+    while (placed < spec.heatSinks - held && slots.find(location, slotsOf("heat-sink-is")) !== undefined) {
+      put("heat-sink-is", location);
+      placed += 1;
+    }
+  }
+  if (placed < spec.heatSinks - held) throw new Error(`${spec.model}: no room for its ${String(spec.heatSinks - held)} placed heat sinks`);
+  return mounts;
+}
+
+/** A sheet's mounts at the slots it prints them in: [catalog id, first slot, count (default 1), rear] by location (the Fourth Edition's sheets). */
+export type PrintedPlace = readonly [id: string, first: number, count?: number, rear?: true];
+export function explicitMounts(placed: Readonly<Partial<Record<Mount["location"], readonly PrintedPlace[]>>>, catalog: Catalog): Mount[] {
+  const idOf = mountIds();
+  const mounts: Mount[] = [];
+  for (const [location, places] of Object.entries(placed) as [Mount["location"], readonly PrintedPlace[]][]) {
+    for (const [id, first, count = 1, rear] of places) {
+      for (let i = 0; i < count; i++) {
+        mounts.push({ id: idOf(id), equipmentId: id, name: catalog.byId(id)?.name ?? id, techBase: "inner-sphere", location, slot: first + i, ...(rear ? { rear: true as const } : {}) });
+      }
+    }
+  }
+  return mounts;
+}
 
 /** One location's armor as a sheet prints it: a front figure alone, or front and rear. */
 export type PrintedPlate = number | { front: number; rear?: number };

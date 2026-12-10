@@ -3,25 +3,11 @@
 // kept in `source` and its printed year left to the design list (ruling 29). Nothing of the sheet's text, art or wording is kept, and
 // the catalog supplies each mount's name. A design the app cannot hold as printed keeps the table's figure; the slip is recorded on the
 // design (data/fourth-edition-ready-made.ts `slips`). The record itself is made by rules/ready-made-mech.ts, as every edition's is.
-import type { MechRecord, Mount } from "./mech";
+import type { MechRecord } from "./mech";
 import type { Catalog } from "./catalog";
 import { FOURTH_EDITION_READY_MADE, FOURTH_EDITION_SHEETS, readyMadeId, sheetNote } from "../data/fourth-edition-ready-made";
-import type { Place, ReadyMadeSpec } from "../data/fourth-edition-ready-made";
-import { mountIds, readyMadeMech } from "./ready-made-mech";
-
-/** The sheet's mounts at the slots it prints them in. */
-function mountsOf(spec: ReadyMadeSpec, catalog: Catalog): Mount[] {
-  const idOf = mountIds();
-  const mounts: Mount[] = [];
-  for (const [location, places] of Object.entries(spec.mounts) as [Mount["location"], readonly Place[]][]) {
-    for (const [id, first, count = 1, rear] of places) {
-      for (let i = 0; i < count; i++) {
-        mounts.push({ id: idOf(id), equipmentId: id, name: catalog.byId(id)?.name ?? id, techBase: "inner-sphere", location, slot: first + i, ...(rear ? { rear: true as const } : {}) });
-      }
-    }
-  }
-  return mounts;
-}
+import type { ReadyMadeSpec } from "../data/fourth-edition-ready-made";
+import { explicitMounts, readyMadeMech } from "./ready-made-mech";
 
 /** One record from one sheet's figures: a standard biped of the edition, its printed price in `source`, OFFICIAL with the sheet named. */
 const readyMadeMechOf = (spec: ReadyMadeSpec, catalog: Catalog): MechRecord =>
@@ -36,7 +22,7 @@ const readyMadeMechOf = (spec: ReadyMadeSpec, catalog: Catalog): MechRecord =>
     heatSinks: { type: "single", count: spec.heatSinks },
     armor: spec.armor,
     arms: spec.arms,
-    mounts: mountsOf(spec, catalog),
+    mounts: explicitMounts(spec.mounts, catalog),
     cite: { book: FOURTH_EDITION_SHEETS, page: spec.sheet },
     cost: spec.cost,
     // The sheets print no page number, so the mark names the box and sheet in place of a book and page.
