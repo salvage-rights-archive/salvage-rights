@@ -75,6 +75,8 @@ export interface SheetFacts {
   movementNote: string | undefined;
   /** A Land-Air Mech: the AirMech and fighter movement lines (absent for another Mech). */
   lamMovement?: { airMech?: string; fighter: string };
+  /** A Land-Air Mech under the current rules: the second skill set and the sheet's extra boxes, with the structural integrity points to draw. */
+  lamSheet?: { structuralIntegrity: number };
   tons: string;
   /** True for a FrankenMech: the sheet says so beside the rules level. */
   frankenmech: boolean;
@@ -320,9 +322,10 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
   };
 }
 
-function lamMovementFact(record: MechRecord, catalog: Catalog): { lamMovement?: { airMech?: string; fighter: string } } {
+function lamMovementFact(record: MechRecord, catalog: Catalog): { lamMovement?: { airMech?: string; fighter: string }; lamSheet?: { structuralIntegrity: number } } {
   const modes = lamModes(record, catalog);
-  return modes === undefined ? {} : { lamMovement: lamMovementLines(modes) };
+  if (modes === undefined) return {};
+  return { lamMovement: lamMovementLines(modes), ...(modes.twoSkills ? { lamSheet: { structuralIntegrity: modes.fighter.structuralIntegrity } } : {}) };
 }
 
 /** A QuadVee's vehicle mode movement (IO:AE printed p.127): tracks turn Walking and Running MP into Cruising and Flank, wheels add 1 Cruising MP and take Flank as normal. */

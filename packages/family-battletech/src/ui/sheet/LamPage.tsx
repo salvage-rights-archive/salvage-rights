@@ -48,6 +48,75 @@ export function LamModesBody({ modes, editionName, level = 3 }: { modes: LamMode
           </dl>
         </section>
       ))}
+      {modes.bays.length > 0 && (
+        <section aria-label="Bomb bays" data-lam-bays="">
+          <Heading>{"Bomb bays (p. 105)"}</Heading>
+          <table className="bt-table">
+            <thead>
+              <tr>
+                <th scope="col">Bay</th>
+                <th scope="col">Carries</th>
+                <th scope="col">A critical hit to it</th>
+              </tr>
+            </thead>
+            <tbody>
+              {modes.bays.map((bay, i) => (
+                <tr key={bay.mountId}>
+                  <th scope="row">{`Bay ${String(i + 1)}`}</th>
+                  <td>{bay.ordnance}</td>
+                  <td>{bay.effect}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      )}
+      {modes.tables.map((table) => (
+        <section key={table.title} aria-label={table.title} data-lam-table={table.title}>
+          <Heading>{`${table.title} (p. ${String(table.page)})`}</Heading>
+          <table className="bt-table">
+            <thead>
+              <tr>
+                {table.head.map((cell) => (
+                  <th key={cell} scope="col">
+                    {cell}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {table.rows.map((row) => (
+                <tr key={row.join("|")}>
+                  {row.map((cell, i) =>
+                    i === 0 ? (
+                      <th key={i} scope="row">
+                        {cell}
+                      </th>
+                    ) : (
+                      <td key={i}>{cell}</td>
+                    ),
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {(table.notes ?? []).map((note) => (
+            <p key={note} className="bt-hint">
+              {note}
+            </p>
+          ))}
+        </section>
+      ))}
+      {modes.notPrinted.length > 0 && (
+        <section aria-label="Not printed" data-lam-not-printed="">
+          <Heading>{"Not printed in this book"}</Heading>
+          <ul>
+            {modes.notPrinted.map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ul>
+        </section>
+      )}
     </>
   );
 }

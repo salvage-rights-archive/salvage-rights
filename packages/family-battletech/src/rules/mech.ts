@@ -81,6 +81,8 @@ export interface Mount {
   armors?: string;
   /** The size the player chose for an item sold by size (a jump pack's tons, a mechanical jump booster's Jumping MP): see `EquipmentRow.amount`. */
   amount?: number;
+  /** A Land-Air Mech bomb bay's load (a LAM_ORDNANCE id, data/lam-tables.ts): what the bay carries, and so what a critical hit to it does (IO:AE p. 105). Absent: empty. */
+  ordnance?: string;
   /** A special munition's bin (a row with `feeds`): the standard ammunition row it is loaded as, whose shots a ton it carries (Total Warfare
    * p. 140), where a file names the launcher ("IS Ammo LRM-15 Artemis-capable" is loaded as LRM 15 ammunition). Absent: the unit's launchers say. */
   loadedAs?: string;

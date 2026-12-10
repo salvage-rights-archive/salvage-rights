@@ -2,7 +2,8 @@
 // The BattleTech Compendium (pp. 104-105), or Interstellar Operations: Alternate Eras (pp. 100-109). A later book with no Land-Air 'Mech rules of its own
 // borrows the Compendium's, and the 'Mech is apocryphal there (owner ruling 2026-12-10). Nothing here moves a unit: it only says what each mode is.
 import { LAM } from "../data/chassis";
-import type { EditionLamMode, LamMovement } from "../data/master-rules";
+import { LAM_ORDNANCE } from "../data/lam-tables";
+import type { EditionLamMode, EditionLamTable, LamMovement } from "../data/master-rules";
 import { apocryphalIn, rulesetOf } from "../data/rulesets";
 import type { Catalog } from "./catalog";
 import { structurePoints, walkMP } from "./mech";
@@ -38,6 +39,26 @@ export interface LamModes {
   blocks: LamModeBlock[];
   /** What the book prints for the modes, as play text. */
   text: readonly EditionLamMode[];
+  /** The tables the book prints (conversion limits, critical hits, hit locations, bombs, skills). */
+  tables: readonly EditionLamTable[];
+  /** What the book does not print, in words, so the page can say so. */
+  notPrinted: readonly string[];
+  /** Whether the pilot has two skill sets, one for BattleMech and one for aerospace (only the current book prints them, p. 100). */
+  twoSkills: boolean;
+  /** Each bomb bay, what it carries and what a critical hit does to it (IO:AE p. 105). Empty where the book has no bays. */
+  bays: { mountId: string; name: string; ordnance: string; effect: string }[];
+}
+
+const PILOT = " (2 points to the pilot as well)";
+/** What a critical hit does to a bay carrying `ordnanceId` (IO:AE p. 105): an empty bay is destroyed alone; an unlisted bomb counts as 10 points. */
+export function bayEffect(ordnanceId: string | undefined): { ordnance: string; effect: string } {
+  if (ordnanceId === undefined) return { ordnance: "Empty", effect: "A critical hit destroys the bay and does nothing more" };
+  const bomb = LAM_ORDNANCE.find((o) => o.id === ordnanceId);
+  if (bomb === undefined) return { ordnance: ordnanceId, effect: `Not on the ordnance table, so it explodes for 10 points of damage, as an internal ammunition explosion${PILOT}` };
+  if (bomb.explodes !== undefined) return { ordnance: bomb.name, effect: `Explodes for ${String(bomb.explodes)} points of damage, as an internal ammunition explosion${PILOT}` };
+  if (bomb.fuelPoints !== undefined) return { ordnance: bomb.name, effect: "Explodes on a 2D6 roll of 10 or more, for 1 point of damage per point of fuel remaining" };
+  if (bomb.heat !== undefined) return { ordnance: bomb.name, effect: `The LAM adds ${String(bomb.heat)} heat points in the current turn` };
+  return { ordnance: bomb.name, effect: `Destroys the ${bomb.name}` };
 }
 
 /** The movement lines a Land-Air Mech sheet prints: the AirMech figures (absent for a bimodal LAM) and the fighter's, each as "Label value, ..." from the mode's own block. */
@@ -81,8 +102,11 @@ export function lamModes(record: MechRecord, catalog: Catalog): LamModes | undef
   const maxThrust = fighterRules.maxThrust === "run" ? run : up(safeThrust * 1.5);
   const idsOf = (ids: readonly string[]) => items.filter((i) => ids.includes(i.row.id)).length;
   const extraTons = fighterRules.fuelPerTon === undefined ? 0 : idsOf(LAM.fuelTank.ids);
-  const fuel = fighterRules.fuel + extraTons * (fighterRules.fuelPerTon ?? 0);
-  const bombBays = fighterRules.bombs === "bays" ? idsOf(LAM.bombBays.ids) : 0;
+  const bayMounts = fighterRules.bombs === "bays" ? items.filter((i) => LAM.bombBays.ids.includes(i.row.id)) : [];
+  const bombBays = bayMounts.length;
+  const fuelBays = bayMounts.filter((i) => i.mount.ordnance === "fuel").length;
+  const bays = bayMounts.map((i) => ({ mountId: i.mount.id, name: i.row.name, ...bayEffect(i.mount.ordnance) }));
+  const fuel = fighterRules.fuel + extraTons * (fighterRules.fuelPerTon ?? 0) + fuelBays * (LAM_ORDNANCE.find((o) => o.id === "fuel")?.fuelPoints ?? 0);
   const structuralIntegrity = fighterRules.structuralIntegrity === "center-torso" ? (structurePoints(record).CT ?? 0) : Math.max(record.tons / 10 - 1, safeThrust);
 
   const blocks: LamModeBlock[] = [
@@ -120,5 +144,9 @@ export function lamModes(record: MechRecord, catalog: Catalog): LamModes | undef
     fighter: { safeThrust, maxThrust, fuel, structuralIntegrity, bombs: fighterRules.bombs, bombBays, bombBayMax: LAM.bombBays.max },
     blocks,
     text,
+    tables: own?.tables ?? LAM.tables,
+    notPrinted: own?.notPrinted ?? [],
+    twoSkills: own === undefined,
+    bays,
   };
 }
