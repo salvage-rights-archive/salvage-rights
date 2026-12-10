@@ -10,7 +10,7 @@ import type { RulesLevel } from "../data/chassis";
 import type { DamageColumn, EditionUnits, PlatoonEntry, PlatoonMotive, PlatoonPriceRow, PlatoonWeapon, SuitEntry, SuitOption, UnitOption } from "../data/master-rules-units";
 import { FIELD_GUN_ID } from "../data/infantry-tables";
 import type { Catalog } from "./catalog";
-import { ammoPriceOf, priceOf } from "./cost";
+import { ammoPriceOf, costRulesOf, priceOf } from "./cost";
 import { newBaRecord } from "./battlearmor/record";
 import type { BaRecord } from "./battlearmor/record";
 import { skillMultiplier1 } from "./bv1";
@@ -20,6 +20,9 @@ import { roundHalfUp } from "./walk";
 
 /** The entries of the record's edition, or undefined where it builds these families. */
 const unitsOf = (record: { editionId: string }): EditionUnits | undefined => listedUnits(rulesetOf(record.editionId));
+
+/** The technology bases a book's suit is given to: the entry's own list, or its one base (The BattleTech Compendium gives its point to both, p. 46). */
+export const suitBases = (suit: SuitEntry): readonly ("inner-sphere" | "clan")[] => suit.techBases ?? [suit.techBase];
 
 /** Every platoon type the edition lists: the Master Rules book's fifteen, then Maximum Tech's Level Three types (the LRM platoons and the combat engineers). */
 export const platoonEntriesOf = (units: EditionUnits): readonly PlatoonEntry[] => [...units.platoons.entries, ...(units.levelThree?.platoons ?? [])];
@@ -42,7 +45,7 @@ export function platoonEntryOf(record: InfantryRecord): PlatoonEntry | undefined
 /** The suit a record names and the weapon option it chose (undefined when it has chosen none). */
 export function suitEntryOf(record: BaRecord): { suit: SuitEntry; option: SuitOption | undefined } | undefined {
   const units = unitsOf(record);
-  const suit = record.listed === undefined ? undefined : units?.suits.entries.find((e) => e.id === record.listed?.entry);
+  const suit = record.listed === undefined ? undefined : units?.suits?.entries.find((e) => e.id === record.listed?.entry);
   if (!suit) return undefined;
   return { suit, option: record.listed?.option === undefined ? undefined : suit.options.find((o) => o.id === record.listed?.option) };
 }
@@ -75,10 +78,10 @@ export function newListedInfantry(editionId: string, entry: PlatoonEntry, techBa
   return { ...record, squads, perSquad: Math.ceil(entry.troopers[techBase] / squads), antiMech, listed: { entry: entry.id } };
 }
 
-/** A new suit unit of a book suit, with the troopers of the suit's full Point or squad. A suit with one weapon set has it chosen; any other waits for the player's choice. */
-export function newListedBattleArmor(editionId: string, suit: SuitEntry, option: SuitOption | undefined): BaRecord {
+/** A new suit unit of a book suit, with the troopers of the suit's full Point or squad. A suit with one weapon set has it chosen; any other waits for the player's choice. `techBase` is the player's where the book gives the suit to both bases (The BattleTech Compendium's point, p. 46). */
+export function newListedBattleArmor(editionId: string, suit: SuitEntry, option: SuitOption | undefined, techBase: "inner-sphere" | "clan" = suit.techBase): BaRecord {
   const chosen = option ?? (suit.options.length === 1 ? suit.options[0] : undefined);
-  return { ...newBaRecord({ weightClass: "light", techBase: suit.techBase, troopers: suit.troopers, chassis: suit.name }, editionId), listed: { entry: suit.id, ...(chosen === undefined ? {} : { option: chosen.id }) } };
+  return { ...newBaRecord({ weightClass: "light", techBase, troopers: suit.troopers, chassis: suit.name }, editionId), listed: { entry: suit.id, ...(chosen === undefined ? {} : { option: chosen.id }) } };
 }
 
 // ---- cost, Battle Value 1 and the check ----
@@ -138,7 +141,9 @@ const narcCount = (record: InfantryRecord): number => Math.max(0, Math.floor(rec
 export function listedInfantryCost(record: InfantryRecord, units: EditionUnits, cost: EditionCost, catalog?: Catalog): ListedCost {
   const prices = cost.units;
   const level3 = cost.levelThree;
-  const book = rulesetOf(record.editionId).rules?.book ?? "";
+  // The book that prints the price: the edition's own, or the one whose cost tables it borrows (the Third Edition's are the 1998 Master Rules'),
+  // as the 'Mech and vehicle costs read theirs.
+  const book = costRulesOf(record.editionId)?.book ?? rulesetOf(record.editionId).rules?.book ?? "";
   const entry = record.listed === undefined ? undefined : platoonEntriesOf(units).find((e) => e.id === record.listed?.entry);
   const isLevelThree = entry !== undefined && !units.platoons.entries.includes(entry);
   const price = entry === undefined ? undefined : isLevelThree ? level3?.units?.platoons[entry.id] : prices?.platoons[`${entry.motive}:${priceRowOf(entry.weapon)}`];
@@ -197,8 +202,8 @@ function fieldGunCost(record: InfantryRecord, catalog: Catalog | undefined): num
  * submersible unit (Maximum Tech p. 42: "can be applied to battle armor"). */
 export function listedSuitCost(record: BaRecord, units: EditionUnits, cost: EditionCost): ListedCost {
   const prices = cost.units;
-  const book = rulesetOf(record.editionId).rules?.book ?? "";
-  const suit = record.listed === undefined ? undefined : units.suits.entries.find((e) => e.id === record.listed?.entry);
+  const book = costRulesOf(record.editionId)?.book ?? rulesetOf(record.editionId).rules?.book ?? "";
+  const suit = record.listed === undefined ? undefined : units.suits?.entries.find((e) => e.id === record.listed?.entry);
   const options = carriedOf(record, units, "suit");
   const cite = { book, page: prices?.page ?? 150 };
   const optionCite = options.length > 0 ? { book: cost.levelThree?.book ?? book, page: cost.levelThree?.units?.optionsPage ?? 89 } : undefined;
@@ -266,7 +271,7 @@ export function listedInfantryBv1(record: InfantryRecord, units: EditionUnits): 
 
 /** A suit unit's Battle Value 1: the printed figure for its suit and weapon set, scaled in proportion to the troopers present (p. 156), times the skill multiplier, rounded once (p. 152). */
 export function listedSuitBv1(record: BaRecord, units: EditionUnits): ListedBv {
-  const suit = record.listed === undefined ? undefined : units.suits.entries.find((e) => e.id === record.listed?.entry);
+  const suit = record.listed === undefined ? undefined : units.suits?.entries.find((e) => e.id === record.listed?.entry);
   const skill = skillOf(record.skills.gunnery);
   const empty = { bv: undefined, base: undefined, troopers: record.troopers, standard: suit?.troopers ?? 0, skill, cites: bvCites(record.editionId), notes: [] as string[] };
   if (suit === undefined) return empty;
@@ -336,21 +341,23 @@ export function checkListed(record: InfantryRecord | BaRecord, ruleset: Ruleset,
     if (entry.engineers === true && (options.length > 0 || (record.fieldGun.weapon !== null && record.fieldGun.count > 0))) add("error", "listed-option", "Combat engineers carry no special equipment: no ECM or camo suits, Narc launchers, TAG or field guns.", three.engineersPage, "listed", three.book);
     return out;
   }
-  const suit = record.listed === undefined ? undefined : units.suits.entries.find((e) => e.id === record.listed?.entry);
+  const suit = record.listed === undefined ? undefined : units.suits?.entries.find((e) => e.id === record.listed?.entry);
+  // A book that lists no suit has no page for one: the platoon table's page stands in, and the family is not offered there.
+  const suitPage = units.suits?.tablesPage ?? units.platoons.tablesPage;
   if (record.listed === undefined) {
-    add("error", "listed-entry", "Choose a battle armor suit: the book lists the named suits and builds no others.", units.suits.tablesPage, "listed");
+    add("error", "listed-entry", "Choose a battle armor suit: the book lists the named suits and builds no others.", suitPage, "listed");
     return out;
   }
   if (suit === undefined) {
-    add("error", "listed-entry", "The book lists no suit by that name; choose one of its suits.", units.suits.tablesPage, "listed");
+    add("error", "listed-entry", "The book lists no suit by that name; choose one of its suits.", suitPage, "listed");
     return out;
   }
-  const page = suit.pages[0] ?? units.suits.tablesPage;
-  if (record.techBase !== suit.techBase) add("error", "listed-tech-base", `The ${suit.name} is a ${suit.techBase === "clan" ? "Clan" : "Inner Sphere"} suit; set the tech base to match.`, page, "techBase");
-  if (record.troopers < 1 || record.troopers > suit.troopers) add("error", "listed-troopers", `A ${suit.name} ${suit.techBase === "clan" ? "Point" : "squad"} has ${String(suit.troopers)} troopers; this unit has ${String(record.troopers)}. Use 1 to ${String(suit.troopers)}.`, page, "troopers");
+  const page = suit.pages[0] ?? suitPage;
+  if (!suitBases(suit).includes(record.techBase)) add("error", "listed-tech-base", `The ${suit.name} is a ${suit.techBase === "clan" ? "Clan" : "Inner Sphere"} suit; set the tech base to match.`, page, "techBase");
+  if (record.troopers < 1 || record.troopers > suit.troopers) add("error", "listed-troopers", `A ${suit.name} ${record.techBase === "clan" ? "Point" : "squad"} has ${String(suit.troopers)} troopers; this unit has ${String(record.troopers)}. Use 1 to ${String(suit.troopers)}.`, page, "troopers");
   for (const id of options) {
     const o = three?.options.find((candidate) => candidate.id === id);
-    if (o === undefined) add("error", "listed-option", `The edition's books list no special equipment called "${id}".`, units.suits.tablesPage, "listed");
+    if (o === undefined) add("error", "listed-option", `The edition's books list no special equipment called "${id}".`, suitPage, "listed");
     else {
       reaches(`unit-option:${o.id}`, o.name, "listed");
       if (!o.for.includes("suit")) add("error", "listed-option", `${o.name} is not for battle armor.`, o.page, "listed", three?.book);
@@ -396,7 +403,9 @@ export function listedPages(ruleset: Ruleset): { cost: number; bv: number; bvSca
   // The Battle Value pages as the edition's own book prints them, as `bvCites` reads them: the 1998 book's Infantry Battle Values is p. 142.
   const book = bv1Book(ruleset.edition);
   const at = (basePage: number) => book.page(basePage) ?? basePage;
-  return { cost: ruleset.rules?.cost.units?.page ?? 0, bv: at(BV1_UNITS.page), bvScale: at(BV1_UNITS.scalePage), suitsFrom: units.suits.tablesPage, suitsTo: units.suits.lastPage, antiMech: units.antiMech.pages };
+  // The price's page: the edition's own cost table, or the book it borrows its tables from (the Compendium's are the 1998 Master Rules').
+  const pricing = costRulesOf(ruleset.edition);
+  return { cost: pricing?.cost.units?.page ?? 0, bv: at(BV1_UNITS.page), bvScale: at(BV1_UNITS.scalePage), suitsFrom: units.suits?.tablesPage ?? 0, suitsTo: units.suits?.lastPage ?? 0, antiMech: units.antiMech.pages };
 }
 
 const WEAPON_WORDS: Record<PlatoonWeapon | "lrm", string> = { rifle: "rifles", "machine-gun": "machine guns", flamer: "flamers", laser: "portable lasers", srm: "SRMs", lrm: "LRMs" };
@@ -441,8 +450,18 @@ const bandsOf = (range: readonly number[]): string => {
   return `${band(1, short)} / ${band(short + 1, medium)} / ${band(medium + 1, long)}${min > 0 ? ` (minimum ${String(min)})` : ""}`;
 };
 
+/** A suit's weapon row in the unit's own technology base, where the catalog prints both: The BattleTech Compendium gives both bases the same suit
+ * (p. 46), so its entry carries the Clan SRM 2 and an Inner Sphere squad reads the Inner Sphere row. */
+export function suitRowFor(id: string, techBase: "inner-sphere" | "clan" | "mixed" | undefined, catalog: Catalog): string {
+  if (techBase !== "inner-sphere" && techBase !== "clan") return id;
+  const other = techBase === "clan" ? "-is" : "-clan";
+  if (!id.endsWith(other)) return id;
+  const swapped = `${id.slice(0, -other.length)}${techBase === "clan" ? "-clan" : "-is"}`;
+  return catalog.byId(swapped) === undefined ? id : swapped;
+}
+
 /** The weapon lines of a suit's weapon set: a catalog row under the edition prints its own figures, a weapon of the entry its own. Nothing until a set is chosen. */
-export function suitWeaponLines(suit: SuitEntry, option: SuitOption | undefined, catalog: Catalog, editionId: string, troopers: number = suit.troopers): SuitWeaponLine[] {
+export function suitWeaponLines(suit: SuitEntry, option: SuitOption | undefined, catalog: Catalog, editionId: string, troopers: number = suit.troopers, techBase?: "inner-sphere" | "clan" | "mixed"): SuitWeaponLine[] {
   const set = option ?? (suit.options.length === 1 ? suit.options[0] : undefined);
   if (set === undefined) return [];
   const units = listedUnits(rulesetOf(editionId));
@@ -451,7 +470,7 @@ export function suitWeaponLines(suit: SuitEntry, option: SuitOption | undefined,
     // The boxes a weapon that runs out gets: its shots for each of the weapons, and for each trooper where every trooper has them.
     const boxes = (weapon.shots ?? 0) * count * (weapon.perTrooper === true ? troopers : 1);
     if ("row" in weapon) {
-      const row = catalog.rowFor(weapon.row, editionId);
+      const row = catalog.rowFor(suitRowFor(weapon.row, techBase, catalog), editionId);
       if (!row) return [];
       return [{ count, name: row.name, damage: row.damage ?? "", range: row.range ? bandsOf(row.range) : "", page: undefined, boxes }];
     }

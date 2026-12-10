@@ -103,7 +103,7 @@ describe("the 1998 edition as Revised with differences", () => {
   it("does not build ProtoMechs and is offered once its 'Mech rules are ready", () => {
     expect(buildsUnitType(EDITION, "protomech")).toBe(false);
     expect(buildsUnitType(EDITION, "mech")).toBe(true);
-    expect(offeredEditions().map((edition) => edition.id)).toEqual(["bcr-tm", "total-warfare", "master-rules-revised", "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition"]);
+    expect(offeredEditions().map((edition) => edition.id)).toEqual(["bcr-tm", "total-warfare", "master-rules-revised", "master-rules-1998", "fourth-edition", "rules-of-warfare", "third-edition", "compendium-1990", "manual-1987"]);
   });
 
   it("leaves the older walks as they were, but for the Fourth Edition's two weights and the Rules of Warfare's fighter", () => {

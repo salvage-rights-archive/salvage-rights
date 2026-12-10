@@ -43,6 +43,9 @@ export interface EditionVehicleRules {
   mechOnly: { what: string; stems: string[]; page: number }[];
   /** The single heat sink is no item of a vehicle: its sinks are the Heat sinks field's count (p. 128; p. 138 bars only the double heat sink from a vehicle). Catalog id stems. */
   heatSinkField: { stems: string[]; page: number };
+  /** The book sets no limit on the items a vehicle may carry and no item slots (The BattleTech Compendium pp. 123-125, audit s. 4.2); absent: the item
+   * slots of the standard rules. The slot count the app lays out is then its editor's alone and no check compares against it. */
+  itemLimit?: false;
   /** Heavy Gauss rifle (p. 138): a conventional vehicle takes it in the front or the rear alone, and only a fusion engine may power it. */
   heavyGauss?: { stems: string[]; places: string[]; page: number };
   /** OmniVehicles. The book applies the OmniMech pod rules to them (p. 129) and lets any of its seven types be one (p. 127). Absent: the book
@@ -57,6 +60,8 @@ export interface EditionVehicleRules {
     /** Whether an OmniVehicle costs more than another. The Vehicle Costs Table prints no factor (p. 150). */
     costFactor: boolean;
   };
+  /** The ground each motive type may not enter, in the table's own words, by motive id (The BattleTech Manual pp. 80-81): a note on every vehicle of a type the table limits. Absent: the table prints no such line. */
+  terrain?: Record<string, string>;
   /** The book's own page for the rule a vehicle finding rests on, by the finding's `rule` where it has one and else its check id (as `EditionRules.checkPages`). A finding with no entry keeps no cite. */
   checkPages: Record<string, number>;
   /** Vehicle check ids that do not apply: the book has no years, eras or rules levels to ask for. */
@@ -180,6 +185,38 @@ export interface EditionLevelThree {
   apocryphal?: readonly string[];
 }
 
+/** One mode of a book's Land-Air 'Mech, with the figures the book prints for it. Play text: the tool builds the conversion equipment and its
+ * cost, not a mode switch, so no rule reads these. */
+export interface EditionLamMode {
+  /** The mode's name ("AirMech"), or the change between two of them ("Conversion"). */
+  mode: string;
+  /** Each figure as the book gives it, in our own words: what it is, then the figure. */
+  figures: readonly (readonly [what: string, figure: string])[];
+  /** The printed page the mode's figures are on. */
+  page: number;
+}
+
+/** How a book builds its Land-Air 'Mech, where it prints construction rules of its own (The BattleTech Compendium p. 105). Absent: Interstellar
+ * Operations: Alternate Eras' rules (data/chassis `LAM`: 10 or 15 percent of the tonnage rounded to a whole ton, three jump jets, Inner Sphere only). */
+export interface EditionLam {
+  /** The construction page. */
+  page: number;
+  /** The page that prices the conversion equipment (p. 128). */
+  costPage: number;
+  /** The most it may weigh, where the book sets a cap of its own (The BattleTech Compendium, 55 tons). Absent: the BattleMech range holds it
+   * (The BattleTech Manual p. 78 prints no cap, audit s. 5). */
+  maxTons?: number;
+  conversionPercent: number;
+  /** Conversion equipment rounds up to the next half ton (p. 105); IO:AE rounds up to a whole ton. */
+  rounding: "half-ton";
+  /** The conversion equipment's share of the weapons and structural cost, added before the tonnage multiplier (75 percent, p. 128). */
+  costFactor: number;
+  /** The book adds these lines alone to the BattleMech construction rules (p. 105): no engine, gyro, slot, actuator or equipment restriction of its own. */
+  plain: true;
+  /** The modes the book's play rules give it (pp. 104-105), read on the page images and kept as this book's play text. Absent: no mode figures. */
+  modes?: readonly EditionLamMode[];
+}
+
 export interface EditionRules {
   /** The book as findings cite it. */
   book: string;
@@ -192,6 +229,10 @@ export interface EditionRules {
   /** The book's own heat scale, where it prints one (Fourth Edition, r.p32): the sheet prints its rows and stops where the book does, with no Overflow box.
    * Absent: the current editions' (`SHEET_HEAT`, data/sheet.ts). */
   heat?: SheetHeat;
+  /** false: the book's sheet prints no technology base box (The BattleTech Compendium's sheet, p. 140). Absent: it prints one. */
+  sheetTechBase?: false;
+  /** true: the book's sheet prints a Pod Space line (The BattleTech Compendium's sheet, p. 140). Absent: it prints none. */
+  sheetPodSpace?: true;
   /** The manufacturer the book's engine table prints beside each rating (Fourth Edition, Fusion Engine Table, r.p41), by rating; a table with no
    * manufacturer column has none (owner ruling 27, 2026-12-03). */
   engineMakers?: Record<number, string>;
@@ -219,8 +260,8 @@ export interface EditionRules {
   /** Special munitions that name no launcher family (`feeds` does that for the missile rounds): the weapons each may stand in for, by catalog id stem, and the page. The check counts
    * a weapon's own standard bins first, then shares these out, a ton to one kind of weapon at most. */
   munitionFills: { ammo: string[]; fills: string[]; page: number }[];
-  /** Artemis IV links launchers by class, and a head Artemis may serve a center torso launcher (p. 131). */
-  artemis: { perClass: true; headServesCenterTorso: true; page: number };
+  /** Artemis IV links launchers by class, and where the book allows it a head Artemis may serve a center torso launcher (p. 131). */
+  artemis: { perClass: true; headServesCenterTorso: boolean; page: number };
   /** A hatchet or sword needs the hand actuator only, and the page each is on (pp. 138, 147). */
   bladeNeeds: "hand";
   bladePages: Record<string, number>;
@@ -243,7 +284,12 @@ export interface EditionRules {
   /** The only items the book lets split between two locations, by catalog id stem, where it allows fewer than the catalog marks
    * (BattleTech, Third Edition p. 43: the AC/20 alone). Absent: every row the catalog marks `splittable`, plus `splitExtra`. */
   splitOnly?: string[];
-  /** Its cost tables (pp. 149-151): their pages, and the prices that differ from the current ones (data/cost-master-rules.ts). */
+  /** A rear mount may sit in an arm too, beside the torso, head and leg (The BattleTech Compendium p. 23); absent: the arm keeps its own arc. */
+  rearArms?: true;
+  /** An arm's lower arm and hand actuators each come off on their own, the hand staying without its lower arm (The BattleTech Manual p. 80,
+   * where the upper and lower arm are needed to punch); absent: a hand cannot stay without the lower arm (TechManual p. 54). */
+  armActuatorsFree?: true;
+  /** Its own cost tables: their pages, and the prices that differ from the current ones (data/cost-master-rules.ts; Master Rules, Revised pp. 149-151, The BattleTech Compendium pp. 128-131). */
   cost: EditionCost;
   /** The edition whose cost tables price this one's units, where its own book prints none: the Fourth Edition prints one price on each of its box's
    * record sheets and no table at all, so it borrows the 1998 Master Rules' (FASA 1707), cites them, and says so on the panel (owner ruling 21).
@@ -255,6 +301,8 @@ export interface EditionRules {
   vehicle?: EditionVehicleRules;
   /** How it builds a ProtoMech. Absent: the ProtoMech rules as they are. */
   protomech?: EditionProtoRules;
+  /** How it builds a Land-Air 'Mech. Absent: Interstellar Operations: Alternate Eras' rules. */
+  lam?: EditionLam;
   /** The fixed infantry and battle armor entries the book offers in place of construction (data/master-rules-units.ts). Absent: those families are built. */
   units?: EditionUnits;
   /** What the book says of Omni units: the page of its rules, and whether it asks for a Primary and at least one Alternate (TechManual p. 20 does; this book does not). Absent: TechManual's. */

@@ -85,10 +85,10 @@ describe("the twenty suits: armor, movement, flags, stealth, price and Battle Va
     ["sloth", "inner-sphere", 5, { ground: 3 }, true, false, undefined, 1_800_000],
   ];
   it("are these twenty, Clan first", () => {
-    expect(U.suits.entries.map((s) => s.id)).toEqual(SUITS.map(([id]) => id));
+    expect(U.suits!.entries.map((s) => s.id)).toEqual(SUITS.map(([id]) => id));
   });
   it("have the printed tech base, troopers, armor, movement, shape, attack flag and stealth", () => {
-    expect(U.suits.entries.map((s) => [s.id, s.techBase, s.troopers, s.armor, s.move, s.quad === true, s.antiMech, s.stealth])).toEqual(
+    expect(U.suits!.entries.map((s) => [s.id, s.techBase, s.troopers, s.armor, s.move, s.quad === true, s.antiMech, s.stealth])).toEqual(
       SUITS.map(([id, base, armor, move, quad, anti, stealth]) => [id, base, base === "clan" ? 5 : 4, armor, move, quad, anti, stealth]),
     );
   });
@@ -116,7 +116,7 @@ describe("the twenty suits: armor, movement, flags, stealth, price and Battle Va
 
 describe("the battle armor and anti-'Mech tables (pp. 63, 72, 73)", () => {
   it("print the Battle Armor Attack Table, 2D6 rows 2 to 12 by 1 to 5 troopers active", () => {
-    expect(U.suits.attack).toEqual([
+    expect(U.suits!.attack).toEqual([
       [1, 1, 1, 1, 1], // 2
       [1, 1, 1, 2, 2], // 3
       [1, 1, 2, 2, 2], // 4
@@ -131,7 +131,7 @@ describe("the battle armor and anti-'Mech tables (pp. 63, 72, 73)", () => {
     ]);
   });
   it("print the Battle Armor Missiles Table, 2D6 rows 2 to 12 by 2, 4, 6, 8 and 10 missiles fired", () => {
-    expect(U.suits.missiles).toEqual([
+    expect(U.suits!.missiles).toEqual([
       [1, 1, 2, 2, 3], // 2
       [1, 2, 2, 3, 3], // 3
       [1, 2, 3, 3, 4], // 4

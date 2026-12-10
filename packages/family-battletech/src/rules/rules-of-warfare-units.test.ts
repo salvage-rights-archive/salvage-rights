@@ -19,7 +19,7 @@ const EDITION = "rules-of-warfare";
 const units = () => listedUnits(rulesetOf(EDITION))!;
 const rules = () => rulesetOf(EDITION).rules!;
 const platoon = (id: string) => units().platoons.entries.find((e) => e.id === id)!;
-const suit = (id: string) => units().suits.entries.find((e) => e.id === id)!;
+const suit = (id: string) => units().suits!.entries.find((e) => e.id === id)!;
 
 let catalog: Catalog;
 beforeAll(async () => {
@@ -90,8 +90,8 @@ describe("the damage by the men left and the to-hit numbers (pp. 67, 158)", () =
 
 describe("the two battle armor units (pp. 66, 69)", () => {
   it("gives the Clan Point and the Inner Sphere unit their armor, one anti-'Mech weapon and no heavy SRMs", () => {
-    expect(units().suits.entries.map((s) => [s.id, s.techBase, s.troopers, s.armor])).toEqual([["elemental", "clan", 5, 10], ["standard-is", "inner-sphere", 5, 9]]);
-    expect(units().suits.tablesPage).toBe(69);
+    expect(units().suits!.entries.map((s) => [s.id, s.techBase, s.troopers, s.armor])).toEqual([["elemental", "clan", 5, 10], ["standard-is", "inner-sphere", 5, 9]]);
+    expect(units().suits!.tablesPage).toBe(69);
     // Every Elemental carries the SRM-2 in two-shot salvos; the Inner Sphere unit's weapons are one anti-'Mech weapon a trooper, with the SRM of the 1998 book as our reading.
     expect(suit("elemental").options.every((o) => o.weapons.some((w) => "row" in w && w.row === "srm-2-clan" && w.shots === 2))).toBe(true);
     expect(suit("standard-is").options.map((o) => o.id)).toEqual(["small-laser", "flamer", "machine-gun", "srm"]);
@@ -101,8 +101,8 @@ describe("the two battle armor units (pp. 66, 69)", () => {
   });
 
   it("prints the attack and missile tables of p. 69, cell for cell", () => {
-    expect(units().suits.attack).toEqual([[1, 1, 1, 1, 1], [1, 1, 1, 2, 2], [1, 1, 2, 2, 2], [1, 1, 2, 2, 3], [1, 1, 2, 2, 3], [1, 2, 2, 3, 3], [1, 2, 2, 3, 4], [1, 2, 3, 3, 4], [1, 2, 3, 4, 4], [1, 2, 3, 4, 5], [1, 2, 3, 4, 5]]);
-    expect(units().suits.missiles).toEqual([[1, 1, 2, 2, 3], [1, 2, 2, 3, 3], [1, 2, 3, 3, 4], [1, 2, 3, 4, 6], [1, 2, 4, 4, 6], [1, 3, 4, 5, 6], [2, 3, 4, 5, 6], [2, 3, 5, 6, 8], [2, 3, 5, 7, 8], [2, 4, 6, 8, 10], [2, 4, 6, 8, 10]]);
+    expect(units().suits!.attack).toEqual([[1, 1, 1, 1, 1], [1, 1, 1, 2, 2], [1, 1, 2, 2, 2], [1, 1, 2, 2, 3], [1, 1, 2, 2, 3], [1, 2, 2, 3, 3], [1, 2, 2, 3, 4], [1, 2, 3, 3, 4], [1, 2, 3, 4, 4], [1, 2, 3, 4, 5], [1, 2, 3, 4, 5]]);
+    expect(units().suits!.missiles).toEqual([[1, 1, 2, 2, 3], [1, 2, 2, 3, 3], [1, 2, 3, 3, 4], [1, 2, 3, 4, 6], [1, 2, 4, 4, 6], [1, 3, 4, 5, 6], [2, 3, 4, 5, 6], [2, 3, 5, 6, 8], [2, 3, 5, 7, 8], [2, 4, 6, 8, 10], [2, 4, 6, 8, 10]]);
   });
 
   it("prints the leg and swarm tables of the two record forms, and stores no prone or immobile figure", () => {

@@ -118,7 +118,7 @@ describe("special equipment (pp. 38-42): cost", () => {
     expect(cost(platoon("motorized-rifle", { fieldGun: { weapon: "ac-5-is", count: 2 } }, { options: ["field-gun"] }))).toBe(960_000 + 259_000);
   });
   it("prices submersible battle armor at twice the suit's price (p. 42)", () => {
-    const kage = { ...newListedBattleArmor(MR, U.suits.entries.find((s) => s.id === "standard-is")!, U.suits.entries.find((s) => s.id === "standard-is")!.options[0]), rulesLevel: "experimental" as const };
+    const kage = { ...newListedBattleArmor(MR, U.suits!.entries.find((s) => s.id === "standard-is")!, U.suits!.entries.find((s) => s.id === "standard-is")!.options[0]), rulesLevel: "experimental" as const };
     const plain = listedSuitCost(kage, U, MASTER_RULES_REVISED_COST).total;
     const wet = listedSuitCost({ ...kage, listed: { ...kage.listed!, options: ["submersible"] } }, U, MASTER_RULES_REVISED_COST).total;
     expect([plain, wet]).toEqual([2_400_000, 4_800_000]);
@@ -171,7 +171,7 @@ describe("special equipment: who may have it (pp. 38-42)", () => {
     expect(low[0]?.cite).toBe(`${MAXIMUM}, p. 38`);
   });
   it("lets battle armor be submersible and nothing else, from Level Three", () => {
-    const suit = U.suits.entries.find((s) => s.id === "standard-is")!;
+    const suit = U.suits!.entries.find((s) => s.id === "standard-is")!;
     const ba = (opts: string[], level: BaRecord["rulesLevel"] = "experimental"): BaRecord => ({ ...newListedBattleArmor(MR, suit, suit.options[0]), rulesLevel: level, listed: { entry: suit.id, option: suit.options[0]!.id, options: opts } });
     const bad = (record: BaRecord) => checkBa(record, catalog).filter((f) => f.level === "error");
     expect(bad(ba(["submersible"]))).toEqual([]);
@@ -190,7 +190,7 @@ describe("copying out of the edition names what Level Three added", () => {
     expect(equipped.record.listed).toBeUndefined();
     const lrm = copyInfantryToEdition(platoon("foot-lrm"), "total-warfare");
     expect(lrm.lacks.map((l) => l.what)).toContain("LRM");
-    const suit = U.suits.entries.find((s) => s.id === "standard-is")!;
+    const suit = U.suits!.entries.find((s) => s.id === "standard-is")!;
     const wet = copyBattleArmorToEdition({ ...newListedBattleArmor(MR, suit, suit.options[0]), listed: { entry: suit.id, option: suit.options[0]!.id, options: ["submersible"] } }, "total-warfare", catalog);
     expect(wet.lacks.map((l) => l.what)).toContain("Submersible");
   });
@@ -200,7 +200,7 @@ describe("the records keep what they carry", () => {
   it("round-trips an infantry platoon's options and Narc launchers, and a suit's options", () => {
     const record = platoon("foot-laser", {}, { options: ["tag", "narc"], narc: 2 });
     expect(infantryWithDefaults(JSON.parse(JSON.stringify(record)), "x")?.listed).toEqual({ entry: "foot-laser", options: ["tag", "narc"], narc: 2 });
-    const suit = U.suits.entries.find((s) => s.id === "standard-is")!;
+    const suit = U.suits!.entries.find((s) => s.id === "standard-is")!;
     const ba = { ...newBaRecord({ weightClass: "light" }, MR), listed: { entry: suit.id, option: "flamer", options: ["submersible"] } };
     expect(baWithDefaults(JSON.parse(JSON.stringify(ba)), "x")?.listed).toEqual({ entry: suit.id, option: "flamer", options: ["submersible"] });
     // A plain record keeps the shape it had.
@@ -208,7 +208,7 @@ describe("the records keep what they carry", () => {
   });
   it("reads a Level Three entry by the same readers", () => {
     expect(platoonEntryOf(platoon("jump-lrm"))?.id).toBe("jump-lrm");
-    expect(suitEntryOf(newListedBattleArmor(MR, U.suits.entries[0]!, undefined))?.suit.id).toBe("elemental");
+    expect(suitEntryOf(newListedBattleArmor(MR, U.suits!.entries[0]!, undefined))?.suit.id).toBe("elemental");
   });
   it("changes nothing for a current edition: a record there with the same fields is read as it was", () => {
     const record = { ...newInfantryRecord({ editionId: "total-warfare" }), listed: { entry: "foot-lrm", options: ["ecm"] } } as InfantryRecord;
@@ -230,7 +230,7 @@ describe("the pages a platoon's or suit's price comes from (T41 of review 9)", (
   });
   it("keeps a Master Rules platoon's price on that book's page and puts the equipment on Maximum Tech's", () => {
     expect(cite(platoon("foot-rifle", {}, { options: ["ecm"] }))).toEqual([{ book: expect.stringContaining("Master Rules"), page: 150 }, { book: MAXIMUM, page: 89 }]);
-    const suit = U.suits.entries.find((s) => s.id === "standard-is")!;
+    const suit = U.suits!.entries.find((s) => s.id === "standard-is")!;
     const squad = { ...newListedBattleArmor(MR, suit, suit.options[0]), rulesLevel: "experimental" as const, listed: { entry: suit.id, option: suit.options[0]!.id, options: ["submersible"] } };
     const found = listedSuitCost(squad, U, MASTER_RULES_REVISED_COST);
     expect([found.cite.page, found.optionCite]).toEqual([150, { book: MAXIMUM, page: 89 }]);

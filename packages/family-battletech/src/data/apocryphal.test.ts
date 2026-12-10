@@ -21,7 +21,7 @@ describe("what the current books print of the Master Rules, Revised edition-only
   });
 
   it("names every suit and platoon of the Revised units", () => {
-    const suits = MASTER_RULES_REVISED_UNITS.suits.entries.map((entry) => `suit:${entry.id}`);
+    const suits = MASTER_RULES_REVISED_UNITS.suits!.entries.map((entry) => `suit:${entry.id}`);
     const platoons = [...MASTER_RULES_REVISED_UNITS.platoons.entries, ...(MASTER_RULES_REVISED_UNITS.levelThree?.platoons ?? [])].map((entry) => `platoon:${entry.id}`);
     expect([...suits, ...platoons].filter((key) => !CURRENT_EDITION_PRINTS.has(key))).toEqual([]);
     expect([...CURRENT_EDITION_PRINTS.keys()].filter((key) => /^(suit|platoon):/.test(key) && ![...suits, ...platoons].includes(key))).toEqual([]);
