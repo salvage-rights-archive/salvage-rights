@@ -1,7 +1,8 @@
 // Battle Value of a gun emplacement or building. NOT PRINTED for a static building: no book gives one. By the owner's ruling (2026-12-09, as MegaMek does) this is the
-// mobile structure procedure of Tactical Operations: Advanced Units & Equipment p. 191 at speed 0, and the result is marked so. Nothing here throws: an item the tables
-// print no value for is left out and listed in `unvalued`, and `complete` says so.
-//   Defensive = (armor points x 2.5 + CF x 1.5 + BV of defensive equipment) x 0.5
+// mobile structure procedure of Tactical Operations: Advanced Units & Equipment p. 191 at speed 0, with the p. 193 "Fixed Structure 0.25" unit type modifier in place
+// of the mobile 0.5 (owner, same day), and the result is marked so. Nothing here throws: an item the tables print no value for is left out and listed in `unvalued`,
+// and `complete` says so.
+//   Defensive = (armor points x 2.5 + CF x 1.5 + BV of defensive equipment) x 0.25
 //   Offensive = (weapon BV + ammunition BV, each weapon's capped at its own + 50 a hex) x Speed Factor of 0 MP (TechManual p. 316)
 import { ARTEMIS_IDS, TARGETING_COMPUTER_IDS } from "../../data/bv";
 import { BUILDING_BV } from "../../data/building";
@@ -95,6 +96,7 @@ export function buildingBv(record: BuildingRecord, catalog: Catalog): BuildingBv
   lines.push({ label: "Armor", value: armor * BUILDING_BV.armorFactor, note: `${String(armor)} points x ${String(BUILDING_BV.armorFactor)}` });
   lines.push({ label: "Construction Factor", value: cf * BUILDING_BV.cfFactor, note: `${String(cf)} x ${String(BUILDING_BV.cfFactor)}` });
   if (defensiveEquipment > 0) lines.push({ label: "Defensive equipment", value: defensiveEquipment });
+  lines.push({ label: "Fixed Structure modifier", value: BUILDING_BV.defensiveShare, note: "TO:AUE p. 193, our reading for a building" });
   const factor = speedFactor(0);
   const offensive = (weaponBv + ammoBv + BUILDING_BV.perHex * hexes) * factor;
   lines.push({ label: "Weapons", value: tidy(weaponBv) });

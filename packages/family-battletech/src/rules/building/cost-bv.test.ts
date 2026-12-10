@@ -41,11 +41,11 @@ describe("cost", () => {
 });
 
 describe("Battle Value", () => {
-  it("works the p. 191 steps at 0 MP: defensive 30, offensive (46 + 50) x 0.44", () => {
+  it("works the p. 191 steps at 0 MP with the p. 193 Fixed Structure modifier: defensive (37.5 + 22.5) x 0.25, offensive (46 + 50) x 0.44", () => {
     const bv = buildingBv(pillbox(), catalog);
-    expect(bv.defensive).toBe(30);
+    expect(bv.defensive).toBe(15);
     expect(bv.offensive).toBe(42.24);
-    expect(bv.total).toBe(72);
+    expect(bv.total).toBe(57);
     expect(bv.complete).toBe(true);
     expect(bv.notPrinted).toBe(true);
   });
