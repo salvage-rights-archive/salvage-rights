@@ -2,6 +2,8 @@
 // The BattleTech Compendium (pp. 104-105), or Interstellar Operations: Alternate Eras (pp. 100-109). A later book with no Land-Air 'Mech rules of its own
 // borrows the Compendium's, and the 'Mech is apocryphal there (owner ruling 2026-12-10). Nothing here moves a unit: it only says what each mode is.
 import { LAM } from "../data/chassis";
+import { LAM_ALPHA_NOT_PRINTED, LAM_ALPHA_RULES } from "../data/lam-alpha";
+import type { LamAlphaRule } from "../data/lam-alpha";
 import { LAM_ORDNANCE } from "../data/lam-tables";
 import type { EditionLamMode, EditionLamTable, LamMovement } from "../data/master-rules";
 import { apocryphalIn, rulesetOf } from "../data/rulesets";
@@ -47,6 +49,9 @@ export interface LamModes {
   twoSkills: boolean;
   /** Each bomb bay, what it carries and what a critical hit does to it (IO:AE p. 105). Empty where the book has no bays. */
   bays: { mountId: string; name: string; ordnance: string; effect: string }[];
+  /** The Alpha Strike and BattleForce rules for LAMs (current books only), and what they leave unprinted. */
+  alpha: readonly LamAlphaRule[];
+  alphaNotPrinted: readonly string[];
 }
 
 const PILOT = " (2 points to the pilot as well)";
@@ -148,5 +153,7 @@ export function lamModes(record: MechRecord, catalog: Catalog): LamModes | undef
     notPrinted: own?.notPrinted ?? [],
     twoSkills: own === undefined,
     bays,
+    alpha: own === undefined ? LAM_ALPHA_RULES : [],
+    alphaNotPrinted: own === undefined ? LAM_ALPHA_NOT_PRINTED : [],
   };
 }

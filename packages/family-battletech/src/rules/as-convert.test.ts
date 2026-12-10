@@ -141,6 +141,15 @@ describe("structure (ASC pp. 97-99)", () => {
   });
 });
 
+describe("a Land-Air 'Mech's Move is not printed, and the finding says where the special is", () => {
+  it("names the books' pages for the LAM special", () => {
+    const finding = convertBody(mech(50, 4, [], {}, { configuration: "lam" }), catalog).findings.find((f) => f.code === "lam-movement");
+    expect(finding?.message).toContain("IO:BF p. 144");
+    expect(finding?.message).toContain("ASCE pp. 177-178");
+    expect(finding?.message).toContain("IO:AE pp. 198-199");
+  });
+});
+
 describe("a part the book has no value for is a finding, not a guess", () => {
   const codes = (r: MechRecord) => convertBody(r, catalog).findings.map((f) => f.code);
   it.each([
