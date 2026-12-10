@@ -483,7 +483,7 @@ export const AERO_BAY_PRICES: FigureGroup<BayPrices> = [
     value: {
       cubicle: { mech: 20_000, fighter: 20_000, "small-craft": 20_000, "vehicle-light": 10_000, "vehicle-heavy": 10_000, "vehicle-superheavy": 10_000 },
       door: 1_000,
-      free: ["cargo"],
+      free: [],
     },
     cite: { [AT2]: "AeroTech 2 pp. 51-52", [AT2R]: "AeroTech 2: Revised Edition pp. 77-78" },
     checked: "page",
