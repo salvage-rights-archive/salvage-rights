@@ -9,6 +9,7 @@ import {
   BUILDING_CAPACITY,
   BUILDING_CLASS_RULES,
   BUILDING_CREW,
+  BUILDING_DECKS,
   BUILDING_ELEVATOR,
   BUILDING_FUEL,
   BUILDING_WEAPON_LIMITS,
@@ -26,6 +27,7 @@ import type { Catalog, EquipmentRow } from "../catalog";
 import { SMALL_BIN } from "../vehicle-shared";
 import { tidy } from "../walk";
 import type { BuildingMount, BuildingRecord } from "./building";
+import { coveredHexes, deckKindOf } from "./decks";
 import { adjacentIn, sameHex } from "./layout";
 import { mobileCapacity, mobileRules, mobileSystems } from "./mobile";
 
@@ -58,6 +60,8 @@ export interface ItemFacts {
   /** A liquid cargo bay: the building's fuel or chemical storage (TO:AR p. 134). */
   liquid: boolean;
   needsGunner: boolean;
+  /** Each hex a multi-hex item (a flight deck, a landing deck) covers and the tons that fall on it; absent for an item in one hex (TO:AUE p. 84). */
+  covers?: { hex: string; tons: number }[];
 }
 
 const ceilTo = (x: number, step: number): number => Math.ceil(tidy(x / step)) * step;
@@ -93,10 +97,16 @@ export function itemFacts(m: BuildingMount, record: Pick<BuildingRecord, "editio
   const gunnery = weapon && !NO_GUNNER.test(row.id) && (reach === undefined || reach[3] > 1 || reach[2] > 1);
   // A capital weapon is one of the capital bay classes (capital, sub-capital), or a row priced by the shot (the aerospace tables); only ships carry those.
   const capital = weapon && (row.tonsPerShot !== undefined || /capital/i.test(row.bayClass ?? ""));
+  // A multi-hex item (TO:AUE p. 84): a landing deck weighs its table figure for each hex it covers; any other shares its weight evenly over them, a fraction of a ton rounded up to the half ton.
+  const hexesCovered = coveredHexes(m);
+  const share = tons === null ? undefined : row.perHex === true ? tons : ceilTo(tons / hexesCovered.length, BUILDING_DECKS.shareStep);
+  const covers = hexesCovered.length > 1 && share !== undefined && !ammo ? hexesCovered.map((hex) => ({ hex, tons: share })) : undefined;
+  const total = covers === undefined ? tons : tidy(covers.length * (share ?? 0));
   return {
     mount: m,
     row,
-    tons,
+    tons: total,
+    ...(covers === undefined ? {} : { covers }),
     weapon,
     ammo,
     energy: weapon && (row.heavyEnergy === true || groupOf(row).id === "energy") && row.infantry === undefined,
@@ -347,6 +357,10 @@ export function hexLoads(record: BuildingRecord, catalog: Catalog): HexLoad[] {
   for (const h of hexes) row(h);
   for (const f of allFacts(record, catalog)) {
     if (f.generator || f.tons === null) continue;
+    if (f.covers !== undefined) {
+      for (const c of f.covers) row(c.hex, !hexes.some((h) => sameHex(h, c.hex))).equipment += c.tons;
+      continue;
+    }
     const r = row(f.mount.location, !hexes.some((h) => sameHex(h, f.mount.location)));
     if (f.ammo) r.ammunition += f.tons;
     else r.equipment += f.tons;
@@ -482,6 +496,11 @@ export function crewTally(record: BuildingRecord, catalog: Catalog): CrewTally {
   for (const f of allFacts(record, catalog)) {
     const id = f.row?.id ?? "";
     if (mobile !== undefined && /^mobile-field-base-/.test(id)) nonGunners += MOBILE_CREW.perMobileFieldBase;
+    // The table's deck rows (TO:AR p. 130): a flight deck 20 an item, a helipad 5 an item, a landing deck 3 for each hex it covers.
+    const deck = deckKindOf(id);
+    if (deck === "flight-deck") nonGunners += BUILDING_CREW.perFlightDeck;
+    else if (deck === "helipad") nonGunners += BUILDING_CREW.perHelipad;
+    else if (deck === "landing-deck") nonGunners += BUILDING_CREW.perLandingDeckHex * (f.covers?.length ?? 1);
     if (/^communications-equipment-/.test(id)) nonGunners += BUILDING_CREW.perTonCommunications * Math.ceil(f.tons ?? 0);
     else if (/^field-kitchen-/.test(id)) nonGunners += BUILDING_CREW.perFieldKitchen;
     else if (/^mash-/.test(id)) nonGunners += BUILDING_CREW.perMash;
