@@ -27,11 +27,10 @@ import { aeroReadyMadeBuilder, aeroReadyMadeList } from "../../rules/aero-ready-
 import { aeroBvName } from "./AeroBvPanel";
 import GamePicture from "../GamePicture";
 import { MAX_LIBRARY_BYTES, STORAGE_READ_FAILED, STORAGE_WRITE_FAILED } from "../storage";
-import { draftMissing, newDraft, recordFromDraft, settle, techBaseOptionsFor, typeReady, typesAt, weightHint, yearErasOf } from "./edit";
+import { draftMissing, hasRecordSheet, newDraft, recordFromDraft, settle, techBaseOptionsFor, typeReady, typesAt, weightHint, yearErasOf } from "./edit";
 import type { AeroDraft } from "./edit";
 import AeroReadyMadeList from "./AeroReadyMadeList";
 import { NumberField, SelectField, TextField } from "./fields";
-import { sheetProfileFor } from "../../data/aero-sheet";
 import { AERO_EDITOR, AERO_FIGHTER, AERO_SHEET, editorHref, sheetHref } from "./routes";
 import { downloadAero, fromAeroFile, openAeroStorage } from "./storage";
 import type { AeroEntry, AeroStorage } from "./storage";
@@ -320,7 +319,7 @@ export default function AeroHomePage() {
                           <Link className="bt-button" aria-label={`Open ${chassisName}`} to={editorHref(entry.id)}>
                             Open
                           </Link>
-                          {sheetProfileFor(chassis.editionId, chassis.base.unitType) && (
+                          {hasRecordSheet(chassis.editionId, chassis.base.unitType) && (
                             <Link className="bt-button bt-button--secondary" aria-label={`Record sheet of ${chassisName}`} to={sheetHref(entry.id)}>
                               Sheet
                             </Link>
@@ -394,7 +393,7 @@ export default function AeroHomePage() {
                         <Link className="bt-button" aria-label={`Open ${name}`} to={editorHref(record.id)}>
                           Open
                         </Link>
-                        {sheetProfileFor(record.editionId, record.unitType) && (
+                        {hasRecordSheet(record.editionId, record.unitType) && (
                           <Link className="bt-button bt-button--secondary" aria-label={`Record sheet of ${name}`} to={sheetHref(record.id)}>
                             Sheet
                           </Link>
