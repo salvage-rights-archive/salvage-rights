@@ -65,6 +65,7 @@ import type { SvMotiveId } from "../rules/support-vehicle/sv";
 import { svEditorHref } from "./support-vehicle/routes";
 import { openSvStorage } from "./support-vehicle/storage";
 import SvShelf from "./support-vehicle/SvShelf";
+import BuildingShelf from "./building/BuildingShelf";
 import { WEIGHT_CLASSES } from "../data/battlearmor";
 import { newBaRecord } from "../rules/battlearmor/record";
 import { suitOffered, weightClassChoices } from "../rules/battlearmor/availability";
@@ -1078,6 +1079,7 @@ export default function HomePage() {
       <ProtoSavedUnits />
       <VehicleShelf key={`vehicles-${vehiclesListed}`} />
       <SvShelf />
+      <BuildingShelf />
       <SavedBattleArmor key={baListed} />
 
       <section className="bt-section" aria-labelledby="bt-add">
@@ -1402,7 +1404,7 @@ export default function HomePage() {
             }}
           />
           <p id="bt-mordel-file-hint" className="bt-hint">
-            A MegaMekLab file, or one from a mordel.net unit page: the 'Mech file (.mtf), or the .blk file of a combat vehicle, Support Vehicle, aerospace unit, ProtoMech, battle armor or infantry platoon. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once); every other unit is saved and opens in its own editor. Handheld weapons, gun emplacements and buildings are not built. No key is needed.
+            A MegaMekLab file, or one from a mordel.net unit page: the 'Mech file (.mtf), or the .blk file of a combat vehicle, Support Vehicle, aerospace unit, ProtoMech, battle armor, infantry platoon or gun emplacement. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once); every other unit is saved and opens in its own editor. Handheld weapons and the other kinds of building are not built. No key is needed.
           </p>
         </div>
         <div className="bt-field">
