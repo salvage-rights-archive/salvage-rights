@@ -784,7 +784,8 @@ export const OTHER: EquipmentGroup[] = [
       { id: "ba-pop-up-mine-is", name: "Pop-Up Mine (Battle Armor)", tons: 0.2, slots: 1, availability: [{ from: 3050 }], kind: "weapon", damage: "4", range: [0, 0, 0, 0], cite: { book: "TechManual", page: 347 } },
       { id: "ba-active-probe-is", name: "Active Probe (Battle Armor)", tons: 0.25, slots: 2, availability: [{ from: 3050 }], kind: "other", range: [0, 0, 0, 4], cite: { book: "TechManual", page: 347 } },
       { id: "ba-camo-system-is", name: "Camo System (Battle Armor)", tons: 0.2, slots: 2, availability: [{ from: 2800 }], prototypeYear: 2790, kind: "other", cite: { book: "TechManual", page: 347 } },
-      { id: "ba-cutting-torch-is", name: "Cutting Torch (Battle Armor)", tons: 0.005, slots: 1, availability: [{ from: 1950 }], kind: "other", cite: { book: "TechManual", page: 347 } },
+      // Cutting torch introduced in early spaceflight (2200): TechManual errata v8.0, errata p. 27 (entry p. 254); the printing said pre-spaceflight.
+      { id: "ba-cutting-torch-is", name: "Cutting Torch (Battle Armor)", tons: 0.005, slots: 1, availability: [{ from: 2200 }], kind: "other", cite: { book: "TechManual", page: 347 } },
       { id: "ba-ecm-suite-is", name: "ECM Suite (Battle Armor)", tons: 0.1, slots: 1, availability: [{ from: 2720, to: 2788 }, { from: 3057 }], prototypeYear: 2718, kind: "other", range: [0, 0, 0, 0], cite: { book: "TechManual", page: 347 } },
       { id: "ba-extended-life-support-is", name: "Extended Life Support (Battle Armor)", tons: 0.025, slots: 1, availability: [{ from: 2715 }], prototypeYear: 2712, kind: "other", cite: { book: "TechManual", page: 347 } },
       { id: "ba-fuel-tank-is", name: "Fuel Tank (Battle Armor)", tons: 0.05, slots: 1, availability: [{ from: 2744, to: 2781 }, { from: 3051 }], prototypeYear: 2740, kind: "other", cite: { book: "TechManual", page: 347 } },
@@ -847,7 +848,7 @@ export const OTHER: EquipmentGroup[] = [
       { id: "ba-compact-narc-clan", name: "Compact Narc (Battle Armor)", tons: 0.15, slots: 1, availability: [{ from: 2875 }], prototypeYear: 2870, kind: "weapon", ammoKgPerShot: 10, damage: "0", range: [0, 2, 4, 5] },
       { id: "ba-bomb-rack-clan", name: "Bomb Rack (Battle Armor)", tons: 0.1, slots: 2, availability: [{ from: 3060 }], prototypeYear: 3055, kind: "weapon", damage: "2", range: [0, 0, 0, 0] },
       { id: "ba-active-probe-clan", name: "Active Probe (Battle Armor)", tons: 0.15, slots: 2, availability: [{ from: 2900 }], prototypeYear: 2898, kind: "other", range: [0, 0, 0, 5] },
-      { id: "ba-cutting-torch-clan", name: "Cutting Torch (Battle Armor)", tons: 0.005, slots: 1, availability: [{ from: 1950 }], kind: "other", yearsInferred: true },
+      { id: "ba-cutting-torch-clan", name: "Cutting Torch (Battle Armor)", tons: 0.005, slots: 1, availability: [{ from: 2200 }], kind: "other", yearsInferred: true },
       { id: "ba-ecm-suite-clan", name: "ECM Suite (Battle Armor)", tons: 0.075, slots: 1, availability: [{ from: 2720, to: 2788 }, { from: 3057 }], kind: "other", range: [0, 0, 0, 0], yearsInferred: true },
       { id: "ba-extended-life-support-clan", name: "Extended Life Support (Battle Armor)", tons: 0.025, slots: 1, availability: [{ from: 2715 }], kind: "other", yearsInferred: true },
       { id: "ba-fuel-tank-clan", name: "Fuel Tank (Battle Armor)", tons: 0.05, slots: 1, availability: [{ from: 2744, to: 2781 }, { from: 3051 }], kind: "other", yearsInferred: true },
@@ -948,6 +949,7 @@ export const OTHER: EquipmentGroup[] = [
     // Battle armor one-shot launchers: the bracketed weight and slot figures of the two battle armor equipment tables (TechManual printed pp. 347-348),
     // read against the page images; the dates and combat figures are the launcher's, and the price half of it (p. 297, "One-Shot"). Only the sizes that
     // are in use are rows; the tables also print bracketed figures for the other LRM and SRM sizes and for the MRMs.
+    // The Advanced SRM 2 and 4 weights are TechManual errata v8.0 (errata p. 39, Clan Battle Armor Equipment Table, p. 348): the bracketed (one-shot) figures are 60 and 100 kg.
     defaults: { kind: "weapon", checked: "page", units: ["battlearmor"] },
     items: [
       { id: "ba-srm-1-os-is", techBase: "inner-sphere", name: "SRM 1 (OS) (Battle Armor)", tons: 0.05, slots: 2, availability: [{ from: 3050 }], kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-1-is" }, cite: { book: "TechManual", page: 347 } },
@@ -963,8 +965,8 @@ export const OTHER: EquipmentGroup[] = [
       { id: "ba-srm-5-os-clan", techBase: "clan", name: "SRM 5 (OS) (Battle Armor)", tons: 0.1, slots: 3, availability: [{ from: 2868 }], prototypeYear: 2865, kind: "weapon", damage: "2/Msl", range: [0, 3, 6, 9], oneShot: { of: "ba-srm-5-clan" }, cite: { book: "TechManual", page: 348 } },
       { id: "ba-lrm-2-os-clan", techBase: "clan", name: "LRM 2 (OS) (Battle Armor)", tons: 0.05, slots: 2, availability: [{ from: 3060 }], prototypeYear: 3058, kind: "weapon", damage: "1/Msl", range: [0, 7, 14, 21], oneShot: { of: "ba-lrm-2-clan" }, cite: { book: "TechManual", page: 348 } },
       { id: "ba-lrm-5-os-clan", techBase: "clan", name: "LRM 5 (OS) (Battle Armor)", tons: 0.125, slots: 4, availability: [{ from: 3060 }], prototypeYear: 3058, kind: "weapon", damage: "1/Msl", range: [0, 7, 14, 21], oneShot: { of: "ba-lrm-5-clan" }, cite: { book: "TechManual", page: 348 } },
-      { id: "ba-advanced-srm-2-os-clan", techBase: "clan", name: "Advanced SRM 2 (OS) (Battle Armor)", tons: 0.07, slots: 3, availability: [{ from: 3056 }], prototypeYear: 3052, kind: "weapon", damage: "2/Msl", range: [0, 4, 8, 12], oneShot: { of: "ba-advanced-srm-2-clan" }, cite: { book: "TechManual", page: 348 } },
-      { id: "ba-advanced-srm-4-os-clan", techBase: "clan", name: "Advanced SRM 4 (OS) (Battle Armor)", tons: 0.135, slots: 4, availability: [{ from: 3056 }], prototypeYear: 3052, kind: "weapon", damage: "2/Msl", range: [0, 4, 8, 12], oneShot: { of: "ba-advanced-srm-4-clan" }, cite: { book: "TechManual", page: 348 } },
+      { id: "ba-advanced-srm-2-os-clan", techBase: "clan", name: "Advanced SRM 2 (OS) (Battle Armor)", tons: 0.06, slots: 3, availability: [{ from: 3056 }], prototypeYear: 3052, kind: "weapon", damage: "2/Msl", range: [0, 4, 8, 12], oneShot: { of: "ba-advanced-srm-2-clan" }, cite: { book: "TechManual", page: 348 } },
+      { id: "ba-advanced-srm-4-os-clan", techBase: "clan", name: "Advanced SRM 4 (OS) (Battle Armor)", tons: 0.1, slots: 4, availability: [{ from: 3056 }], prototypeYear: 3052, kind: "weapon", damage: "2/Msl", range: [0, 4, 8, 12], oneShot: { of: "ba-advanced-srm-4-clan" }, cite: { book: "TechManual", page: 348 } },
     ],
   },
   {
