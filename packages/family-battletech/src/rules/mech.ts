@@ -236,6 +236,8 @@ export interface MechRecord {
   /** The alternative rules the player switched on for this design (data/alternative-rules.ts), by id: a rule an earlier book printed and the edition's own does not, used at Licensed non-canon.
    * An id this version does not know is kept. Absent: none, and the design is built by the edition's rules alone. */
   alternativeRules?: string[];
+  /** The play tier the design is built at, under an edition whose book grades its game (Battledroids: basic, advanced, expert; data/battledroids-tiers.ts). Absent: Expert, the tier of the design rules. */
+  tier?: string;
   mounts: Mount[];
   /** Design quirks of the whole unit (data/quirks.ts). A code this version does not know is kept. Absent: none. */
   quirks?: UnitQuirk[];

@@ -2,6 +2,7 @@
 // for play and construction: Battledroids of 5 to 100 tons, the 14 rows of its Weapons Table (p. 20), the single heat sink and the jump jet its design
 // chapter gives (pp. 24-25), and nothing else. No price, no Battle Value, no levels and no dates. Nothing here quotes the book; every page is a printed
 // page read against the page image (edition-battledroids-1984-audit.md sections 3, 5, 6 and 9).
+import { BATTLEDROIDS_TIERS } from "./battledroids-tiers";
 import { BATTLEDROIDS_FIXED_UNITS, BATTLEDROIDS_OTHER_DESIGNS_LIST, BATTLEDROIDS_READY_MADE_LIST } from "./battledroids-units";
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
@@ -88,6 +89,8 @@ export const BATTLEDROIDS: EditionDiff = {
       // The designs printed outside that list carry their own books and pages too (the Merlin in this book, the Spider in Game News, the kit backs).
       otherDesigns: "own",
       fixedUnits: "own",
+      // The tiers carry the book's own pages (pp. 1-6, 7-13, 14-25) and the statistics table's p. 6.
+      tiers: "own",
       "tonnage.page": 23,
       "minimumAmmo.page": 25,
       "structure.page": 24,
@@ -185,6 +188,8 @@ export const BATTLEDROIDS: EditionDiff = {
     otherDesigns: BATTLEDROIDS_OTHER_DESIGNS_LIST,
     // The three tanks, two jeeps and one 9-man squad it prints with no construction rules (pp. 22-23).
     fixedUnits: BATTLEDROIDS_FIXED_UNITS,
+    // Its three tiers (Basic pp. 1-6, Advanced pp. 7-13, Expert pp. 14-25) and the Basic Game Statistics table of p. 6.
+    tiers: BATTLEDROIDS_TIERS,
   },
   // The Second Edition's material this book does not have: CityTech's vehicle construction and its platoons. Its price, its Land-Air 'Mech and its
   // free actuators are already gone from the Second Edition (the 1984 sheet prints the hand and lower arm and no rule takes them off, audit s. 3).

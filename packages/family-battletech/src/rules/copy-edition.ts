@@ -215,6 +215,8 @@ export function copyToEdition(record: MechRecord, targetEditionId: string, catal
   const target = rulesetOf(targetEditionId);
   const dropped: Lack[] = [];
   dropped.push(...carryAlternativeRules(copy, record.editionId, targetEditionId, [record]));
+  // A tier is the book of Battledroids and no other: a copy to an edition that grades no game leaves it behind.
+  if (target.rules?.tiers === undefined) delete copy.tier;
   if (asksLevels(target) && (levelReread(source, target) || copy.rulesLevel === undefined)) {
     copy.rulesLevel = asksLevels(source) ? lowestLevelFor(copy, catalog) : onLadder(copy.rulesLevel ?? source.levels[0] ?? "standard", target);
   }
