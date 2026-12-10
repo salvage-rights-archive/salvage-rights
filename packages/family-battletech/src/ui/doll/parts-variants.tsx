@@ -2,7 +2,7 @@
 import React from "react";
 import type { BubblePoint, Shape } from "./shape-bubbles";
 import { aroundPivot, joint, outline, pivotMark, plateFace, rivets, round, seam, seams, slab, withBehind, type IDecor, type IPart } from "./parts-kit";
-import { HEAD_PLATE, PAULDRON_PLATE, head, torsoCenter, torsoCenterTrunk, torsoSide } from "./parts-front";
+import { HEAD_PLATE, PAULDRON_PLATE, head, torsoCenter, torsoCenterBack, torsoCenterTrunk, torsoCenterTrunkBack, torsoSide, torsoSideBack } from "./parts-front";
 import { INK, PAPER } from "./pen";
 
 /*
@@ -11,7 +11,8 @@ import { INK, PAPER } from "./pen";
  * the left; a layout mirrors it. Our own drawing, nothing traced.
  */
 
-export type VariantPartId = "head-canopy" | "head-super" | "torso-center-super" | "torso-center-trunk-super" | "torso-side-super" | "arm-cap" | "shield" | "shield-absorb";
+export type VariantPartId = "head-canopy" | "head-super" | "torso-center-super" | "torso-center-trunk-super" | "torso-side-super" | "arm-cap" | "shield" | "shield-absorb"
+    | "torso-center-back-super" | "torso-center-trunk-back-super" | "torso-side-back-super";
 
 export const VARIANT_PIVOTS = {
     "head-canopy": [0, 214],
@@ -19,6 +20,9 @@ export const VARIANT_PIVOTS = {
     "torso-center-super": [0, 206],
     "torso-center-trunk-super": [0, 206],
     "torso-side-super": [-84, 204],
+    "torso-center-back-super": [0, 206],
+    "torso-center-trunk-back-super": [0, 206],
+    "torso-side-back-super": [-84, 204],
     "arm-cap": [-266, 230],
     "shield": [0, 0],
     "shield-absorb": [0, 0],
@@ -36,6 +40,10 @@ const headSuper = puffed(head, 1.1);
 const torsoCenterSuper = puffed(torsoCenter, 1.05);
 const torsoCenterTrunkSuper = puffed(torsoCenterTrunk, 1.05);
 const torsoSideSuper = puffed(torsoSide, 1.05);
+// Their backs, for a superheavy whose rear armor has a maximum of its own (parts-front.tsx, Backs).
+const torsoCenterBackSuper = puffed(torsoCenterBack, 1.05);
+const torsoCenterTrunkBackSuper = puffed(torsoCenterTrunkBack, 1.05);
+const torsoSideBackSuper = puffed(torsoSideBack, 1.05);
 
 // ---- Land-Air canopy head: the helm under a glazed dome with frames.
 
@@ -110,6 +118,9 @@ export const VARIANT_PARTS: Record<VariantPartId, IPart> = {
     "torso-center-super": torsoCenterSuper,
     "torso-center-trunk-super": torsoCenterTrunkSuper,
     "torso-side-super": torsoSideSuper,
+    "torso-center-back-super": torsoCenterBackSuper,
+    "torso-center-trunk-back-super": torsoCenterTrunkBackSuper,
+    "torso-side-back-super": torsoSideBackSuper,
     "arm-cap": armCap,
 };
 
