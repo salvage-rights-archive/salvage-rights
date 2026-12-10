@@ -95,6 +95,8 @@ export interface ChassisCore<B, C extends ConfigurationCore<unknown>> {
   quirks?: UnitQuirk[];
   /** The definitions of the custom quirks the base or any configuration uses. */
   customQuirks?: CustomQuirk[];
+  /** The alternative rules switched on for the whole unit (data/alternative-rules.ts): the base and every configuration are built by them. */
+  alternativeRules?: string[];
 }
 export type AnyChassis = ChassisCore<unknown, ConfigurationCore<unknown>>;
 
@@ -367,8 +369,9 @@ export interface IdentitySource {
   official?: MechRecord["official"] | undefined;
   quirks?: UnitQuirk[] | undefined;
   customQuirks?: CustomQuirk[] | undefined;
+  alternativeRules?: string[] | undefined;
 }
-type Identity = Pick<AnyChassis, "id" | "editionId" | "name" | "techBase" | "year" | "tons" | "notes"> & Partial<Pick<AnyChassis, "era" | "rulesLevel" | "picture" | "quirks" | "customQuirks">>;
+type Identity = Pick<AnyChassis, "id" | "editionId" | "name" | "techBase" | "year" | "tons" | "notes"> & Partial<Pick<AnyChassis, "era" | "rulesLevel" | "picture" | "quirks" | "customQuirks" | "alternativeRules">>;
 
 /** The identity of a chassis made from a record: id, edition, chassis name, tech base, year, tonnage and notes, and the era, level and picture where the record has them. (The OFFICIAL mark stays with the record.) */
 export function identityOf(record: IdentitySource): Identity {
@@ -385,6 +388,7 @@ export function identityOf(record: IdentitySource): Identity {
     ...(record.picture ? { picture: structuredClone(record.picture) } : {}),
     ...(record.quirks ? { quirks: structuredClone(record.quirks) } : {}),
     ...(record.customQuirks ? { customQuirks: structuredClone(record.customQuirks) } : {}),
+    ...(record.alternativeRules ? { alternativeRules: [...record.alternativeRules] } : {}),
   };
 }
 
@@ -407,6 +411,8 @@ export function writeIdentity(next: AnyChassis, edited: IdentitySource): void {
   else delete next.quirks;
   if (edited.customQuirks) next.customQuirks = structuredClone(edited.customQuirks);
   else delete next.customQuirks;
+  if (edited.alternativeRules) next.alternativeRules = [...edited.alternativeRules];
+  else delete next.alternativeRules;
 }
 
 /**
@@ -437,7 +443,7 @@ const isString = (v: unknown): v is string => typeof v === "string";
 const isNumber = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
 const unknownKeys = (v: Record<string, unknown>, known: readonly string[]): Record<string, unknown> => Object.fromEntries(Object.entries(v).filter(([k]) => !known.includes(k)));
 
-const CHASSIS_KEYS = ["schema", "id", "editionId", "name", "techBase", "year", "era", "rulesLevel", "tons", "base", "configurations", "primaryId", "notes", "imageUrl", "picture", "source", "official", "quirks", "customQuirks"] as const;
+const CHASSIS_KEYS = ["schema", "id", "editionId", "name", "techBase", "year", "era", "rulesLevel", "tons", "base", "configurations", "primaryId", "notes", "imageUrl", "picture", "source", "official", "quirks", "customQuirks", "alternativeRules"] as const;
 const CONFIGURATION_KEYS = ["id", "code", "name", "year", "rulesLevel", "mounts", "notes", "imageUrl", "picture", "source", "official"] as const;
 
 /** The record a family reads out of a plain object: the fields the shared reading takes from it. */
@@ -510,6 +516,7 @@ export function readChassis<B extends { mounts: unknown[] }, C extends Configura
   if (top.official) chassis.official = top.official;
   if (v.quirks !== undefined && isUnitQuirks(v.quirks)) chassis.quirks = structuredClone(v.quirks as UnitQuirk[]);
   if (v.customQuirks !== undefined && isCustomQuirks(v.customQuirks)) chassis.customQuirks = structuredClone(v.customQuirks as CustomQuirk[]);
+  if (Array.isArray(v.alternativeRules) && v.alternativeRules.length > 0) chassis.alternativeRules = v.alternativeRules.filter(isString);
   return chassis;
 }
 

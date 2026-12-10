@@ -13,10 +13,12 @@ const mech = (patch: Partial<MechRecord> = {}): MechRecord => bipedRecord({ edit
 const LABEL = /Rear torso armor up to the front's maximum \(Licensed non-canon; The BattleTech Manual: The Rules of Warfare, p\. 80\)/;
 
 describe("the choices", () => {
-  it("are the rules the edition's book does not print, for a 'Mech that is not an OmniMech", () => {
+  it("are the rules the edition's book does not print, for a 'Mech or an OmniMech", () => {
     expect(alternativeRuleChoices(mech()).map((r) => r.id)).toEqual([REAR_ARMOR_OWN_MAXIMUM]);
     expect(alternativeRuleChoices(mech({ editionId: "third-edition" })).map((r) => r.id)).toEqual([REAR_ARMOR_OWN_MAXIMUM]);
-    expect(alternativeRuleChoices(mech({ unitType: "omnimech" }))).toEqual([]);
+    expect(alternativeRuleChoices(mech({ unitType: "omnimech" })).map((r) => r.id)).toEqual([REAR_ARMOR_OWN_MAXIMUM]);
+    expect(alternativeRuleChoices(mech({ editionId: "compendium-1990" })).map((r) => r.id)).toEqual([REAR_ARMOR_OWN_MAXIMUM]);
+    expect(alternativeRuleChoices(mech({ editionId: "manual-1987" }))).toEqual([]);
     expect(alternativeRuleChoices(mech({ editionId: "gothic" }))).toEqual([]);
   });
   it("are none under an edition whose book prints the rule: the section is not shown", () => {
@@ -57,9 +59,14 @@ describe("the panel", () => {
     (onEdit.mock.calls[1]?.[0] as (d: MechRecord) => void)(e);
     expect(e.alternativeRules).toBeUndefined();
   });
-  it("shows the rule below Licensed non-canon but does not let it be switched on, and says which level it needs", () => {
-    render(<AlternativeRulesPanel record={mech({ rulesLevel: "standard" })} onEdit={vi.fn()} />);
-    expect((screen.getByLabelText(LABEL) as HTMLInputElement).disabled).toBe(true);
+  it.each(["introductory", "standard", "experimental", undefined] as const)("is not shown at %s, below Licensed non-canon", (rulesLevel) => {
+    expect(alternativeRuleChoices(mech({ rulesLevel }))).toEqual([]);
+    const { container } = render(<AlternativeRulesPanel record={mech({ rulesLevel })} onEdit={vi.fn()} />);
+    expect(container.innerHTML).toBe("");
+  });
+  it("shows a rule that is on below that level, and says which level it needs", () => {
+    render(<AlternativeRulesPanel record={mech({ rulesLevel: "standard", alternativeRules: [REAR_ARMOR_OWN_MAXIMUM] })} onEdit={vi.fn()} />);
+    expect((screen.getByLabelText(LABEL) as HTMLInputElement).checked).toBe(true);
     expect(screen.getByText(/Set the rules level to Licensed non-canon or higher to use it\.$/)).toBeTruthy();
   });
   it("lets a rule that is on be cleared at any level, and nothing be changed on a fixed record", () => {
