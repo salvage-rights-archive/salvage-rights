@@ -131,10 +131,11 @@ export const ARMOR_RULES: ArmorRule[] = [
   same("primitive", ASC_PAGES.armorSpecial),
   { armorType: "hardened", multiplier: 2, round: "none", cite: ASC_PAGES.armorSpecial, checked: "page" },
   { armorType: "ferro-lamellor", multiplier: 1.2, round: "up", cite: ASC_PAGES.armorSpecial, checked: "page" },
-  { armorType: "laser-reflective", multiplier: 0.75, round: "up", cite: ASC_PAGES.armorSpecialMore, checked: "page" },
-  { armorType: "laser-reflective-clan", multiplier: 0.75, round: "up", cite: ASC_PAGES.armorSpecialMore, checked: "page" },
-  { armorType: "reactive", multiplier: 0.75, round: "up", cite: ASC_PAGES.armorSpecialMore, checked: "page" },
-  { armorType: "reactive-clan", multiplier: 0.75, round: "up", cite: ASC_PAGES.armorSpecialMore, checked: "page" },
+  // Errata v1.6 (p. 97) replaced the reflective and reactive paragraphs: no 0.75 multiplier any more, only the RFA and RCA specials.
+  same("laser-reflective", ASC_PAGES.armorSpecialMore),
+  same("laser-reflective-clan", ASC_PAGES.armorSpecialMore),
+  same("reactive", ASC_PAGES.armorSpecialMore),
+  same("reactive-clan", ASC_PAGES.armorSpecialMore),
   { armorType: "commercial", multiplier: 0.5, round: "normal", cite: ASC_PAGES.armorSpecial, checked: "page" },
 ];
 
