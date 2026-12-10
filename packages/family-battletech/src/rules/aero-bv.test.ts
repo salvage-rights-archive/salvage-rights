@@ -6,6 +6,7 @@ import { craftHeat, newAeroRecord, vessel } from "./aero";
 import type { AeroRecord } from "./aero";
 import { aeroBattleValue, aeroCost } from "./aero-bv";
 import { loadCatalog } from "./catalog";
+import { mjolnir } from "./aero-mjolnir-fixture";
 
 const catalog = await loadCatalog();
 
@@ -144,5 +145,38 @@ describe("the AeroTech 2 Revised price overlay (Master Rules, Revised p. 151)", 
       expect([key, book]).toEqual([key, { perTon: price }]);
     }
     for (const [key, price] of Object.entries(group?.weapons ?? {})) expect([key, (MASTER_RULES_REVISED_COST.prices as Record<string, unknown>)[key]]).toEqual([key, price]);
+  });
+});
+
+describe("the Mjolnir under AeroTech 2: Revised Edition, whole (pp. 83-84)", () => {
+  it("comes to the Base Weapon Battle Rating 387,048, Modified 178,444.6664, Offensive 157,031.3064 and total 179,781 of the book", () => {
+    const bv = aeroBattleValue(mjolnir(catalog, "aerotech2-revised", "bv"), catalog);
+    expect(bv?.unvalued).toEqual([]);
+    expect(bv?.defensive.rating).toBe(62156);
+    expect(bv?.offensive.lines.find((l) => l.label === "Base weapon rating")?.value).toBe(387_048);
+    expect(bv?.offensive.weaponRating).toBeCloseTo(178_444.6664, 3);
+    expect(bv?.offensive.rating).toBeCloseTo(157_031.3064, 3);
+    expect(bv?.total).toBe(179_781);
+  });
+});
+
+describe("AeroTech 2 (FASA) takes its standard weapons from the Master Rules of 1998 (AeroTech 2 pp. 51-54; Master Rules 1998 pp. 138, 143-144)", () => {
+  const ship = (mounts: Mount[]) => ({ ...newAeroRecord({ id: "s", unitType: "dropship", tons: 3000, safeThrust: 5, year: 3067, use: "military" }, "aerotech2"), mounts: mountsOf(mounts) });
+  it("values an Inner Sphere and a Clan weapon at the 1998 table figures, and says plainly what that table does not print", () => {
+    const names = (mounts: Mount[]) => aeroBattleValue(ship(mounts), catalog)?.unvalued.map((u) => u.name);
+    expect([names([["NO", "er-large-laser-is"]]), names([["NO", "heavy-large-laser-clan"]]), names([["NO", "ultra-ac-20-clan"]])]).toEqual([[], [], []]);
+    expect(aeroBattleValue(ship([["NO", "er-large-laser-is"], ["NO", "ultra-ac-20-clan"]]), catalog)?.offensive.weapons.map((w) => w.bv)).toEqual([163, 337]);
+    expect(aeroBattleValue(ship([["NO", "atm-6-clan"]]), catalog)?.unvalued[0]?.why).toContain("Master Rules (1998)");
+  });
+  it("prices a weapon and its ammunition from the 1998 list, and leaves the unprinted ATM unpriced", () => {
+    const cost = aeroCost(ship([["NO", "er-large-laser-is"], ["NO", "lrm-20-is"], ["NO", "ammo-lrm-20-is", 2], ["NO", "atm-6-clan"]]), catalog);
+    const of = (name: string) => cost?.lines.find((l) => l.label === name)?.cost;
+    expect([of("ER Large Laser"), of("LRM 20"), of("LRM 20 Ammo")]).toEqual([200_000, 250_000, 60_000]);
+    expect(cost?.unpriced.map((u) => u.id)).toEqual(["atm-6-clan"]);
+  });
+  it("prices capital ammunition from p. 54: cannon rounds a ton, missiles each", () => {
+    const cost = aeroCost(ship([["NO", "nac-30-is"], ["NO", "ammo-nac-30-is", 2], ["NO", "killer-whale-is"], ["NO", "ammo-killer-whale-is", 100]]), catalog);
+    expect(cost?.lines.filter((l) => /Ammo/.test(l.label)).map((l) => l.cost)).toEqual([180_000, 40_000]);
+    expect(cost?.unpriced).toEqual([]);
   });
 });
