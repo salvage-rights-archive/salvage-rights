@@ -24,6 +24,8 @@ export const ASC_PAGES = {
   move: asc(92),
   moveRound: asc(93, "v1.6"),
   jump: asc(93),
+  lam: asc(125),
+  bim: asc(120),
   mascSupercharger: asc(94),
   penalties: asc(94),
   tmm: asc(95, "v1.6"),
