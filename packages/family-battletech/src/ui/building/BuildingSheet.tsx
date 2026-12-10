@@ -90,8 +90,8 @@ export default function BuildingSheet({ record, catalog }: { record: BuildingRec
         <text x={60} y={416} fontSize={28} fill={INK}>{`Motive type: Static      MP: NA      Size: ${String(s?.hexes.length ?? 1)} hex, ${String(s?.levels ?? 1)} level`}</text>
         <text x={60} y={464} fontSize={28} fill={INK}>{`CF: ${String(cf)}      Armor: ${String(armorPoints)} points (${String(armorTons(record))} tons at ${String(armorRate(record))} a ton)${options ? `      Options: ${options}` : ""}`}</text>
         <text x={60} y={512} fontSize={28} fill={INK}>{`Weight used: ${String(tally.total)} of ${String(tally.capacity)} tons      Minimum crew: ${String(crew.minimum)}`}</text>
-        <text x={60} y={560} fontSize={24} fill={INK} {...squeeze(`Battle Value ${String(bv.total)} (not printed for a building: the mobile structure method at 0 MP, TO:AUE p. 191)      Cost ${cost.total.toLocaleString("en-US")} C-bills${cost.unpriced.length > 0 ? " (without some items)" : ""}`, 24, 1560)}>
-          {`Battle Value ${String(bv.total)} (not printed for a building: the mobile structure method at 0 MP, TO:AUE p. 191)      Cost ${cost.total.toLocaleString("en-US")} C-bills${cost.unpriced.length > 0 ? " (without some items)" : ""}`}
+        <text x={60} y={560} fontSize={24} fill={INK} {...squeeze(`Battle Value ${String(bv.total)} (not printed for a building: the mobile structure method at 0 MP, TO:AUE p. 191, Fixed Structure 0.25, p. 193)      Cost ${cost.total.toLocaleString("en-US")} C-bills${cost.unpriced.length > 0 ? " (without some items)" : ""}`, 24, 1560)}>
+          {`Battle Value ${String(bv.total)} (not printed for a building: the mobile structure method at 0 MP, TO:AUE p. 191, Fixed Structure 0.25, p. 193)      Cost ${cost.total.toLocaleString("en-US")} C-bills${cost.unpriced.length > 0 ? " (without some items)" : ""}`}
         </text>
       </Frame>
 

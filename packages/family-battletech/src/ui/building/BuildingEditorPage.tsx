@@ -358,7 +358,7 @@ function Calc({ record, catalog }: { record: BuildingRecord; catalog: Catalog })
       </p>
       <Disclosure label="How the Battle Value is worked out">
         <Rows rows={bv.lines.map((l): [string, string] => [l.label, number(l.value)])} />
-        <p className="bt-hint">The books print no Battle Value for a static building. This is the mobile structure method (Tactical Operations: Advanced Units &amp; Equipment, p. 191) at 0 movement, as MegaMek uses.</p>
+        <p className="bt-hint">The books print no Battle Value for a static building. This is the mobile structure method (Tactical Operations: Advanced Units &amp; Equipment, p. 191) at 0 movement, with the Fixed Structure modifier of 0.25 (p. 193) in place of the mobile 0.5. MegaMek uses 0.5, so its value is higher.</p>
         {bv.unvalued.length > 0 && <p className="bt-hint">{`Counted as nothing, with no Battle Value in the tables: ${bv.unvalued.join(", ")}.`}</p>}
       </Disclosure>
       <p>
