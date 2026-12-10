@@ -96,7 +96,7 @@ export default function RecordSheet({ record, catalog, checkedOn, dazzle = false
         </text>
 
         {facts.tier !== undefined && (
-          <text x={1090} y={198} fontSize={22} textAnchor="end" fill={INK} data-tier="" {...squeeze(facts.tier, 22, 560)}>
+          <text x={817} y={159} fontSize={22} textAnchor="end" fill={INK} data-tier="" {...squeeze(facts.tier, 22, 290)}>
             {facts.tier}
           </text>
         )}
