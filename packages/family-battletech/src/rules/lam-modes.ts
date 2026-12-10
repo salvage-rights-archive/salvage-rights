@@ -40,14 +40,14 @@ export interface LamModes {
   text: readonly EditionLamMode[];
 }
 
-/** The sheet's one-line note under Movement Points: the AirMech (Walking/Running/Cruise/Flank) and fighter (Safe/Maximum Thrust) figures a Land-Air 'Mech adds to its BattleMech ones; none for another 'Mech. */
-export function lamModeNote(record: MechRecord, catalog: Catalog): string[] {
-  const modes = lamModes(record, catalog);
-  if (modes === undefined) return [];
-  const air = modes.airMech;
-  const thrust = `Fighter ${String(modes.fighter.safeThrust)}/${String(modes.fighter.maxThrust)}`;
-  if (air === undefined) return [thrust];
-  return [`AirMech ${String(air.walk)}/${String(air.run)}/${String(air.cruise)}${air.flank === undefined ? "" : `/${String(air.flank)}`}`, thrust];
+/** The movement lines a Land-Air Mech sheet prints: the AirMech figures (absent for a bimodal LAM) and the fighter's, each as "Label value, ..." from the mode's own block. */
+export function lamMovementLines(modes: LamModes): { airMech?: string; fighter: string } {
+  const line = (mode: "AirMech" | "Fighter", count: number): string =>
+    (modes.blocks.find((b) => b.mode === mode)?.figures ?? [])
+      .slice(0, count)
+      .map((f) => `${f.label} ${f.value}`)
+      .join(", ");
+  return { ...(modes.airMech === undefined ? {} : { airMech: line("AirMech", 4) }), fighter: line("Fighter", 2) };
 }
 
 /** A product rounded up, with float noise taken off first (6 x 0.33 is 1.98, 3 x 0.33 is 0.99). */

@@ -22,7 +22,7 @@ import { armorTypeAt, layout as buildLayout, locationName, mechTypeOf, patchwork
 import { configurationLevel } from "../../rules/omni";
 import { equipmentItems, heatSinkCapacity, mascOf, movementPenalty, penalisedMovement, tidy, tsmOf } from "../../rules/walk";
 import type { Layout, LocationCode, MechRecord } from "../../rules/mech";
-import { lamModeNote } from "../../rules/lam-modes";
+import { lamModes, lamMovementLines } from "../../rules/lam-modes";
 import { quirkedHeat } from "../../rules/quirks";
 import { HEAT_KEY, sheetQuirks } from "./quirks";
 import type { SheetQuirks } from "./quirks";
@@ -73,6 +73,8 @@ export interface SheetFacts {
   runBest: string | undefined;
   /** What armor or a shield takes off the movement above, in a few words; absent when nothing does. */
   movementNote: string | undefined;
+  /** A Land-Air Mech: the AirMech and fighter movement lines (absent for another Mech). */
+  lamMovement?: { airMech?: string; fighter: string };
   tons: string;
   /** True for a FrankenMech: the sheet says so beside the rules level. */
   frankenmech: boolean;
@@ -271,7 +273,8 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     walkBest: moved !== null && walkMost > moved.walk ? String(walkMost) : undefined,
     runBest: moved !== null && runMost > moved.run ? String(runMost) : undefined,
     jump: `${penalty.noJump ? "0" : taken(jumpJets, jumpJets > 0 ? penalty.jump : 0)}${jumpPackMP(record, catalog) > 0 ? ` (${String(jumpPackMP(record, catalog))} with the jump pack)` : ""}`,
-    movementNote: [...(moved === null || record.configuration !== "quadvee" ? [] : [quadveeVehicleMode(record, moved.walk, moved.run)]), ...lamModeNote(record, catalog), ...penalty.short].join("; ") || undefined,
+    movementNote: [...(moved === null || record.configuration !== "quadvee" ? [] : [quadveeVehicleMode(record, moved.walk, moved.run)]), ...penalty.short].join("; ") || undefined,
+    ...lamMovementFact(record, catalog),
     tons: String(record.tons),
     frankenmech: record.frankenmech !== undefined,
     ...(ruleset.rules?.sheetTechBase === false ? {} : { techBase: Object.hasOwn(TECH_BASE_NAMES, record.techBase) ? (TECH_BASE_NAMES[record.techBase] ?? record.techBase) : record.techBase }),
@@ -315,6 +318,11 @@ export function sheetFacts(record: MechRecord, catalog: Catalog, options: { dazz
     })),
     designer: record.source?.kind === "mordel" ? record.source.designer || "an unnamed designer" : undefined,
   };
+}
+
+function lamMovementFact(record: MechRecord, catalog: Catalog): { lamMovement?: { airMech?: string; fighter: string } } {
+  const modes = lamModes(record, catalog);
+  return modes === undefined ? {} : { lamMovement: lamMovementLines(modes) };
 }
 
 /** A QuadVee's vehicle mode movement (IO:AE printed p.127): tracks turn Walking and Running MP into Cruising and Flank, wheels add 1 Cruising MP and take Flank as normal. */

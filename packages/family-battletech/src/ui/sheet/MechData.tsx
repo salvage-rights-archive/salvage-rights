@@ -136,6 +136,18 @@ export default function MechData({ rect, facts }: { rect: Rect; facts: SheetFact
           {facts.movementNote}
         </text>
       )}
+      {facts.lamMovement !== undefined && (
+        <g data-lam-movement="">
+          {facts.lamMovement.airMech !== undefined && (
+            <text x={x + 262} y={y + 108} fontSize={MIN_SIZE} fill={INK} {...squeeze(`AirMech ${facts.lamMovement.airMech}`, MIN_SIZE, 366)}>
+              {`AirMech ${facts.lamMovement.airMech}`}
+            </text>
+          )}
+          <text x={x + 262} y={y + 130} fontSize={MIN_SIZE} fill={INK} {...squeeze(`Fighter ${facts.lamMovement.fighter}`, MIN_SIZE, 366)}>
+            {`Fighter ${facts.lamMovement.fighter}`}
+          </text>
+        </g>
+      )}
       {pair("Walking:", bracketed(facts.walk, facts.walkBest), x + 40, y + 156, 25, 200)}
       {pair("Running:", bracketed(facts.run, facts.runBest), x + 40, y + 188, 25, 200)}
       {pair("Jumping:", facts.jump, x + 40, y + 220, 25, 200)}
