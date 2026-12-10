@@ -5,6 +5,7 @@
 // A record keeps everything its file said, so that a file read and written comes back the same.
 import type { BuildingClassId, BuildingTypeId } from "../../data/building";
 import type { RulesLevel } from "../../data/chassis";
+import type { MobileSpec } from "../../data/mobile-structure";
 import type { UnitQuirk } from "../../data/quirks";
 import type { TechBase } from "../mech";
 import type { WeaponQuirkLine } from "../megamek/quirks";
@@ -89,6 +90,8 @@ export interface BuildingStructure {
   fuelHours?: number;
   /** Structural options chosen (STRUCTURAL_OPTIONS ids in data/building.ts). MegaMek's files cannot hold them. */
   options?: string[];
+  /** Present on a mobile structure (TO:AUE pp. 75-86): its motive system, power system, MP and range. Ours only: MegaMek has no mobile structure files. */
+  mobile?: MobileSpec;
   /** MegaMek's codes where our words do not hold them. */
   megamekCodes?: { classCode: number; typeCode: number };
 }

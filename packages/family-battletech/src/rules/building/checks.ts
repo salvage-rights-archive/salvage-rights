@@ -17,6 +17,7 @@ import {
   structuralOptionOf,
 } from "../../data/building";
 import type { BuildingCite } from "../../data/building";
+import { MOBILE_MIN_HEXES, MOBILE_RULES, mobileClassOf, mobileMotiveOf, mobilePowerOf, mobileTypeRow } from "../../data/mobile-structure";
 import type { Catalog } from "../catalog";
 import { equipmentAvailable } from "../availability";
 import { DEFAULT_LEVEL } from "../levels";
@@ -31,6 +32,7 @@ import {
   buildingTally,
   capacity,
   capitalArmor,
+  crewTally,
   elevatorTons,
   energyTons,
   generatorTonsFor,
@@ -49,6 +51,7 @@ import {
 } from "./construct";
 import { complexFindings, complexFuel, feedOf } from "./complex";
 import { connected, outerSides, sameHex, uniqueHexes } from "./layout";
+import { isQuarter, mobileSystems } from "./mobile";
 
 export interface BuildingFinding {
   check: string;
@@ -139,7 +142,7 @@ const weightCheck: Check = (record, catalog) => {
       if (load.stray === true) out.push({ check: "weight", level: "error", message: `Items are placed in ${hexName(record, load.hex)}, which the building does not cover.`, where: { field: "hexes" }, cite: AR(127) });
       else if (load.left < 0) {
         const what = hexCount(record) === 1 ? "Everything weighs" : `${hexName(record, load.hex)[0]?.toUpperCase() ?? ""}${hexName(record, load.hex).slice(1)} carries`;
-        out.push({ check: "weight", level: "error", message: `${what} ${num(load.total)} tons; ${hexCount(record) === 1 ? "the hex holds" : "a hex holds"} ${num(load.capacity)} (${BUILDING_CLASS_RULES[s.classification ?? "standard"].capacity === "hangar" ? "an open frame's triple of CF times levels, up to 600 tons for every four levels" : "its CF times its levels"}${options(record).includes("heavy-metal") ? ", less a quarter for the heavy-metal frame" : ""}).`, where: { field: "weight" }, cite: AR(127) });
+        out.push({ check: "weight", level: "error", message: `${what} ${num(load.total)} tons; ${hexCount(record) === 1 ? "the hex holds" : "a hex holds"} ${num(load.capacity)} (${BUILDING_CLASS_RULES[s.classification ?? "standard"].capacity === "hangar" ? `an open frame's triple of CF times levels, up to ${s.mobile === undefined ? "600" : String(MOBILE_RULES.hangarMaxPerFourLevels)} tons for every four levels` : "its CF times its levels"}${options(record).includes("heavy-metal") ? ", less a quarter for the heavy-metal frame" : ""}${s.mobile === undefined ? "" : ", less its share of the power, motive and fuel systems"}).`, where: { field: "weight" }, cite: s.mobile === undefined ? AR(127) : AUE(77) });
       }
     }
   }
@@ -174,8 +177,8 @@ const weaponsCheck: Check = (record, catalog) => {
     } else if (f.capital) {
       if (!rules.capital) out.push({ check: "weapons", level: "error", message: `${name} is a capital weapon; only fortresses and Castles Brian may carry those.`, where: { mountId: f.mount.id }, cite: AR(129) });
       else if (!f.capitalMissile && !hasOwnPower(record)) out.push({ check: "weapons", level: "error", message: `${name} is not a capital missile launcher; without a fission or fusion generator a building may carry only those among capital weapons.`, where: { mountId: f.mount.id }, cite: AUE(83) });
-    } else if (f.weapon && f.heavy && !rules.heavy) out.push({ check: "weapons", level: "error", message: `${name} is a Heavy weapon; only gun emplacements, fortresses and Castles Brian may carry those.`, where: { mountId: f.mount.id }, cite: AR(129) });
-    else if (f.weapon && !f.heavy && f.tons !== null) out.push({ check: "weapons", level: "warning", message: `${name} weighs under ${num(BUILDING_WEIGHT.heavyFromTons)} ton, so it is not a Heavy weapon.`, where: { mountId: f.mount.id }, cite: AR(129) });
+    } else if (f.weapon && f.heavy && !rules.heavy) out.push({ check: "weapons", level: "error", message: s.mobile === undefined ? `${name} is a Heavy weapon; only gun emplacements, fortresses and Castles Brian may carry those.` : `${name} is a Heavy weapon (half a ton or more); only a Fortress-type mobile structure may carry those.`, where: { mountId: f.mount.id }, cite: s.mobile === undefined ? AR(129) : AUE(82) });
+    else if (f.weapon && !f.heavy && f.tons !== null) out.push({ check: "weapons", level: "warning", message: `${name} weighs under ${num(s.mobile === undefined ? BUILDING_WEIGHT.heavyFromTons : MOBILE_RULES.heavyFromTons)} ton, so it is not a Heavy weapon.`, where: { mountId: f.mount.id }, cite: s.mobile === undefined ? AR(129) : AUE(82) });
     if (f.mount.pintle === true && !f.light) out.push({ check: "weapons", level: "error", message: `${name} is on a pintle; pintles take Light and Medium weapons only.`, where: { mountId: f.mount.id }, cite: AUE(83) });
     if (f.mount.automated === true) {
       if (!f.heavy || f.row?.bayClass === "Artillery" || /artillery|arrow|long-tom|sniper|thumper/.test(f.row?.id ?? "")) out.push({ check: "weapons", level: "error", message: `${name} cannot be automated: only Heavy, non-artillery weapons may use an automated control system.`, where: { mountId: f.mount.id }, cite: AR(131) });
@@ -185,7 +188,7 @@ const weaponsCheck: Check = (record, catalog) => {
   for (const [key, count] of cells) {
     if (count > LIGHT_MEDIUM_PER_HEX_LEVEL) {
       const [hex = "", level = "0"] = key.split("|");
-      out.push({ check: "weapons", level: "error", message: `${hexName(record, hex)}, level ${String(Number(level) + 1)} has ${String(count)} Light and Medium weapons; the most is ${String(LIGHT_MEDIUM_PER_HEX_LEVEL)} to a hex on each level.`, where: { field: "weapons" }, cite: AR(129) });
+      out.push({ check: "weapons", level: "error", message: `${hexName(record, hex)}, level ${String(Number(level) + 1)} has ${String(count)} Light and Medium weapons; the most is ${String(LIGHT_MEDIUM_PER_HEX_LEVEL)} to a hex on each level.`, where: { field: "weapons" }, cite: s.mobile === undefined ? AR(129) : AUE(82) });
     }
   }
   // Capital weapons: one non-missile weapon a hex, and no turret or pintle in the hex (TO:AUE p. 83).
@@ -347,7 +350,77 @@ const elevatorsCheck: Check = (record, catalog) => {
   return out;
 };
 
+/** The checks of a mobile structure that are its own (Tactical Operations: Advanced Units & Equipment pp. 75-86): its type, size, CF, motive and power systems, MP, armor, linkages,
+ * crew, amplifiers and heat. The weight, weapon, roof and equipment checks are shared with the buildings and read the mobile rules through `rulesOf`. */
+const mobileCheck: Check = (record, catalog) => {
+  const s = record.structure;
+  const m = s?.mobile;
+  if (!s || !m) return [];
+  const out: BuildingFinding[] = [];
+  const cls = mobileClassOf(s.classification);
+  if (!cls) {
+    out.push({ check: "structure", level: "error", message: "A mobile structure is a Building, a Hangar or a Fortress; this classification is none of those.", where: { field: "classification" }, cite: AUE(75) });
+    return out;
+  }
+  const row = mobileTypeRow(s.classification, s.type);
+  if (row === undefined) out.push({ check: "structure", level: "error", message: `A mobile ${cls.label.toLowerCase()} is ${Object.keys(cls.types).join(", ")}; ${s.type === null ? "none is set" : `"${s.type}" is not one of them`}.`, where: { field: "type" }, cite: AUE(76) });
+  else {
+    if (s.cf < row.cf[0] || s.cf > row.cf[1]) out.push({ check: "structure", level: "error", message: `A ${s.type ?? ""} mobile ${cls.label.toLowerCase()} has a CF of ${String(row.cf[0])} to ${String(row.cf[1])}; this one has ${num(s.cf)}.`, where: { field: "cf" }, cite: AUE(76) });
+    if (s.hexes.length > row.maxHexes) out.push({ check: "structure", level: "error", message: `It covers ${String(s.hexes.length)} hexes; the most for this type is ${String(row.maxHexes)}.`, where: { field: "hexes" }, cite: AUE(76) });
+    if (s.levels > row.maxLevels) out.push({ check: "structure", level: "error", message: `It is ${String(s.levels)} levels tall; the most for this type is ${String(row.maxLevels)}.`, where: { field: "levels" }, cite: AUE(76) });
+  }
+  if (s.levels < 1 || !Number.isInteger(s.levels)) out.push({ check: "structure", level: "error", message: "A mobile structure is at least one level tall, in whole levels.", where: { field: "levels" }, cite: AUE(77) });
+  if (s.hexes.length < MOBILE_MIN_HEXES) out.push({ check: "structure", level: "error", message: `A mobile structure is at least ${String(MOBILE_MIN_HEXES)} hexes; this one covers ${String(s.hexes.length)}.`, where: { field: "hexes" }, cite: AUE(77) });
+  if (uniqueHexes(s.hexes).length !== s.hexes.length) out.push({ check: "structure", level: "error", message: "A hex is listed twice.", where: { field: "hexes" } });
+  if (!connected(s.hexes)) out.push({ check: "structure", level: "error", message: "The hexes are not one continuous group; a mobile structure's shape is a single connected group of hexes.", where: { field: "hexes" }, cite: AUE(77) });
+  if (record.techBase === "mixed") out.push({ check: "structure", level: "note", message: "A mixed-technology mobile structure is worked out at the Inner Sphere's figures; the book gives Inner Sphere and Clan columns only.", cite: AUE(76) });
+
+  const motive = mobileMotiveOf(m.motive);
+  const power = mobilePowerOf(m.power);
+  if (!motive) out.push({ check: "mobile", level: "error", message: `"${m.motive}" is not a motive system of the book (ground, air, naval surface or submersible).`, where: { field: "motive" }, cite: AUE(78) });
+  else {
+    if (!cls.motives.includes(m.motive)) out.push({ check: "mobile", level: "error", message: `A ${cls.label.toLowerCase()}-type mobile structure may not have a ${motive.label.toLowerCase()} motive system${cls.id === "fortress" ? " (a Fortress cannot fly)" : ""}.`, where: { field: "motive" }, cite: AUE(76) });
+    if (!(m.mp > 0)) out.push({ check: "mobile", level: "error", message: "A mobile structure needs a maximum MP above zero.", where: { field: "mp" }, cite: AUE(78) });
+    else {
+      if (!isQuarter(m.mp)) out.push({ check: "mobile", level: "error", message: `MP is bought in quarter points; ${num(m.mp)} is not.`, where: { field: "mp" }, cite: AUE(78) });
+      if (m.mp > motive.maxMp) out.push({ check: "mobile", level: "error", message: `A ${motive.label.toLowerCase()} mobile structure moves at most ${String(motive.maxMp)} MP; this one is set to ${num(m.mp)}.`, where: { field: "mp" }, cite: AUE(78) });
+    }
+    if (m.motive === "ground") out.push({ check: "mobile", level: "note", message: `A ground structure stands ${String(MOBILE_RULES.groundBonusLevels)} levels above its height for line of sight; those levels count for nothing in the weights, capacity or size limit, and no equipment goes in them.`, cite: AUE(78) });
+    if (m.motive === "submersible") out.push({ check: "mobile", level: "note", message: "A submersible has environmental sealing built in; none is added to its weight.", cite: AUE(81) });
+  }
+  if (!power) out.push({ check: "mobile", level: "error", message: `"${m.power}" is not a power system of the book.`, where: { field: "power" }, cite: AUE(78) });
+  else if (power.fuelPer100Km !== undefined && !(m.rangeKm !== undefined && m.rangeKm > 0)) out.push({ check: "mobile", level: "warning", message: `A ${power.label.toLowerCase()} power system burns fuel, and no operating range is set, so no fuel is carried.`, where: { field: "range" }, cite: AUE(79) });
+  else if (power.fuelPer100Km === undefined && m.rangeKm !== undefined && m.rangeKm > 0) out.push({ check: "mobile", level: "note", message: `${power.label} power needs no fuel: the range is unlimited, and none is carried.`, cite: AUE(80) });
+
+  if (s.armor > 0) {
+    if (cls.id !== "fortress") out.push({ check: "armor", level: "error", message: "Only Fortress-type mobile structures may be armored.", where: { field: "armor" }, cite: AUE(82) });
+    else if (s.armor > s.cf) out.push({ check: "armor", level: "error", message: `A hex carries at most its CF in armor points (${num(s.cf)}); this one has ${num(s.armor)}.`, where: { field: "armor" }, cite: AUE(82) });
+    else out.push({ check: "armor", level: "note", message: `${num(s.armor)} armor points on every hex weigh ${String(armorTons(record))} ton${armorTons(record) === 1 ? "" : "s"} a hex: every ${String(armorRate(record))} points or part of that is a ton, so the points need not fill a whole ton.`, cite: AUE(82) });
+  }
+
+  const sys = mobileSystems(record);
+  for (const h of m.linkages ?? []) {
+    if (!s.hexes.some((x) => sameHex(x, h))) out.push({ check: "mobile", level: "error", message: `A modular linkage is in a hex the structure does not cover (${h}).`, where: { field: "linkages" }, cite: AUE(81) });
+    else if (outerSides(h, s.hexes).length === 0) out.push({ check: "mobile", level: "error", message: `A modular linkage goes in an outermost hex; ${hexName(record, h)} is surrounded by the structure.`, where: { field: "linkages" }, cite: AUE(81) });
+  }
+  if (sys && sys.linkageHexes.length > 0) out.push({ check: "mobile", level: "note", message: `${String(sys.linkageHexes.length)} modular linkage${sys.linkageHexes.length === 1 ? "" : "s"} of ${String(sys.linkageTons)} tons each (half the CF, rounded up), 4 more crew each. A modular structure links only with another of the same motive type and MP.`, cite: AUE(81) });
+
+  if (record.mounts.some((x) => x.generator !== undefined)) out.push({ check: "power", level: "error", message: "A mobile structure's power is its power system; a building's separate generator does not apply to it.", where: { field: "power" }, cite: AUE(78) });
+  if ((s.doors ?? []).length > 0 || (s.elevators ?? []).length > 0 || (s.options ?? []).length > 0) out.push({ check: "structure", level: "warning", message: "Large doors, elevators and structural options are rules for buildings (TO:AR); a mobile structure has bay doors and environmental sealing instead, and these are ignored.", cite: AUE(81) });
+
+  if (sys) out.push({ check: "mobile", level: "note", message: `Power system ${String(sys.powerTons)} tons and motive system ${String(sys.motiveTons)} tons, spread over ${String(sys.hexes)} hexes (${num(sys.powerPerHex)} and ${num(sys.motivePerHex)} tons a hex, rounded up to the half ton)${sys.fuelTons > 0 ? `; fuel ${String(sys.fuelTons)} tons` : ""}.`, cite: AUE(79) });
+  const crew = crewTally(record, catalog);
+  out.push({ check: "crew", level: "note", message: `Minimum crew ${String(crew.minimum)}: ${String(crew.nonGunners)} operating and support crew, ${String(crew.gunners)} gunners and ${String(crew.officers)} officers. Quarters for them come free with the design; bay personnel are not counted.`, cite: AUE(80) });
+
+  const amps = amplifierTons(record, catalog);
+  if (amps > 0) out.push({ check: "power", level: "note", message: `Without fission or fusion power the Heavy energy weapons (${num(energyTons(record, catalog))} tons) need ${num(amps)} tons of power amplifiers, worked out hex by hex and rounded up to the half ton; they are counted in the weight.`, cite: AUE(83) });
+  const heat = heatBalance(record, catalog);
+  if (heat.needed > heat.dissipated) out.push({ check: "heat", level: "warning", message: `A mobile structure has no free heat sinks, and without a fission or fusion power system it needs enough for the energy weapons fired together: ${num(heat.needed)} heat to cover, ${num(heat.dissipated)} dissipated.`, where: { field: "heat" }, cite: AUE(83) });
+  return out;
+};
+
 /** Every finding for a gun emplacement or building. */
 export function checkBuilding(record: BuildingRecord, catalog: Catalog, mates: readonly BuildingRecord[] = []): BuildingFinding[] {
+  if (record.structure?.mobile !== undefined) return [mobileCheck, weightCheck, weaponsCheck, rooftopCheck, equipmentCheck].flatMap((check) => check(record, catalog, mates));
   return [structureCheck, armorCheck, weightCheck, weaponsCheck, rooftopCheck, equipmentCheck, powerCheck, optionsCheck, doorsCheck, elevatorsCheck].flatMap((check) => check(record, catalog, mates)).concat(complexFindings(record, mates));
 }

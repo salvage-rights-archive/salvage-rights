@@ -12,6 +12,8 @@ import type { Catalog } from "../catalog";
 import { roundHalfUp, tidy } from "../walk";
 import type { BuildingRecord } from "./building";
 import { allFacts, standardCf } from "./construct";
+import { mobileSpeedFactor } from "./mobile";
+import { MOBILE_BV } from "../../data/mobile-structure";
 
 export interface BuildingBvLine {
   label: string;
@@ -25,8 +27,8 @@ export interface BuildingBv {
   lines: BuildingBvLine[];
   unvalued: string[];
   complete: boolean;
-  /** Always true: the book prints this procedure for mobile structures only. */
-  notPrinted: true;
+  /** True for a static building (the book prints this procedure for mobile structures only); false for a mobile structure, for which it is the printed procedure. */
+  notPrinted: boolean;
 }
 
 export function buildingBv(record: BuildingRecord, catalog: Catalog): BuildingBv {
@@ -92,16 +94,19 @@ export function buildingBv(record: BuildingRecord, catalog: Catalog): BuildingBv
 
   const armor = (s?.armor ?? 0) * hexes;
   const cf = standardCf(record) * hexes;
-  const defensive = (armor * BUILDING_BV.armorFactor + cf * BUILDING_BV.cfFactor + defensiveEquipment) * BUILDING_BV.defensiveShare;
+  // A mobile structure is what p. 191 is printed for: its own 0.5 and the Speed Factor of its maximum MP. A static building keeps the owner's reading (Fixed Structure 0.25 at 0 MP).
+  const mobile = s?.mobile;
+  const share = mobile === undefined ? BUILDING_BV.defensiveShare : MOBILE_BV.defensiveShare;
+  const defensive = (armor * BUILDING_BV.armorFactor + cf * BUILDING_BV.cfFactor + defensiveEquipment) * share;
   lines.push({ label: "Armor", value: armor * BUILDING_BV.armorFactor, note: `${String(armor)} points x ${String(BUILDING_BV.armorFactor)}` });
   lines.push({ label: "Construction Factor", value: cf * BUILDING_BV.cfFactor, note: `${String(cf)} x ${String(BUILDING_BV.cfFactor)}` });
   if (defensiveEquipment > 0) lines.push({ label: "Defensive equipment", value: defensiveEquipment });
-  lines.push({ label: "Fixed Structure modifier", value: BUILDING_BV.defensiveShare, note: "TO:AUE p. 193, our reading for a building" });
-  const factor = speedFactor(0);
+  lines.push(mobile === undefined ? { label: "Fixed Structure modifier", value: share, note: "TO:AUE p. 193, our reading for a building" } : { label: "Defensive share", value: share, note: "TO:AUE p. 191: the sum times 0.5; the Mobile Structure row of p. 193 is the same 0.5, counted once" });
+  const factor = mobile === undefined ? speedFactor(0) : mobileSpeedFactor(mobile.mp);
   const offensive = (weaponBv + ammoBv + BUILDING_BV.perHex * hexes) * factor;
   lines.push({ label: "Weapons", value: tidy(weaponBv) });
   if (ammoBv > 0) lines.push({ label: "Ammunition", value: tidy(ammoBv), note: "each weapon's ammunition up to the weapon's own BV" });
   lines.push({ label: "Hexes", value: BUILDING_BV.perHex * hexes, note: `${String(hexes)} x ${String(BUILDING_BV.perHex)}` });
-  lines.push({ label: "Speed Factor", value: factor, note: "0 MP (TechManual p. 316)" });
-  return { total: roundHalfUp(defensive + offensive), defensive: tidy(defensive), offensive: tidy(offensive), lines, unvalued: [...new Set(unvalued)], complete: unvalued.length === 0, notPrinted: true };
+  lines.push({ label: "Speed Factor", value: factor, note: mobile === undefined ? "0 MP (TechManual p. 316)" : `${String(mobile.mp)} MP, the maximum (TechManual p. 316${Number.isInteger(mobile.mp) ? "" : "; a quarter point uses the formula behind the table: our reading"})` });
+  return { total: roundHalfUp(defensive + offensive), defensive: tidy(defensive), offensive: tidy(offensive), lines, unvalued: [...new Set(unvalued)], complete: unvalued.length === 0, notPrinted: mobile === undefined };
 }
