@@ -328,6 +328,17 @@ describe("pilot and command abilities", () => {
     expect(unitAllowsSpa(as("DS", [{ inches: 2, mode: "a" }]), sandblaster)).toBe(false);
   });
 
+  it("keeps Cross-Country to ground vehicles: not 'Mechs, VTOLs or WiGEs (ASCE errata v7.02, Cross-Country)", () => {
+    const mech = roster(1)[0]!;
+    const as = (type: string, mode: string) => ({ ...mech, card: { ...mech.card, type, move: [{ inches: 8, mode }] } });
+    const crossCountry = findSpa("cross-country")!;
+    expect(unitAllowsSpa(as("CV", "t"), crossCountry)).toBe(true);
+    expect(unitAllowsSpa(as("SV", "w"), crossCountry)).toBe(true);
+    expect(unitAllowsSpa(as("CV", "v"), crossCountry)).toBe(false);
+    expect(unitAllowsSpa(as("CV", "g"), crossCountry)).toBe(false);
+    expect(unitAllowsSpa(mech, crossCountry)).toBe(false);
+  });
+
   it("lets one unit per 12 hold SPAs, and one officer per 6 units with a single commander", () => {
     const units = roster(24);
     const spas = [{ id: "sniper" }];

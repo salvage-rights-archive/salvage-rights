@@ -2,13 +2,13 @@
 import { useState } from "react";
 import { AS_CRIT_EFFECTS, AS_CRIT_TABLES, AS_CRIT_TABLE_OF } from "../../data/alpha-strike";
 import type { CritKind } from "../../data/alpha-strike";
-import { applyCrit, crippled, currentDamage, currentOv, currentMove, currentTmm, escape, recordMove, tracksHeat } from "../../rules/as-play";
+import { applyCrit, crippled, currentDamage, currentOv, currentSpecials, currentMove, currentTmm, escape, recordMove, tracksHeat } from "../../rules/as-play";
 import type { MotiveResult, MoveMode } from "../../rules/as-play";
 import { skillAdjustedPv } from "../../rules/as-force";
 import type { AsMember } from "../../rules/as-force";
 import { applyMotive, attackModifier, crippleChecks, critRow, motiveRow, setPlay, setUnit, stageHit, unstageHit } from "../../rules/as-table";
 import type { TableState } from "../../rules/as-table";
-import { formatDamage, formatMove, unitTitle } from "../../rules/as-unit";
+import { formatDamage, formatMove, formatSpecials, unitTitle } from "../../rules/as-unit";
 import type { AsUnit } from "../../rules/as-unit";
 import { Bubbles, Stepper } from "./AsTableParts";
 
@@ -77,6 +77,7 @@ export default function AsTableUnit({ index, unit, member, table, change }: Prop
     ["Move", formatMove(currentMove(play, card)) || "-"],
     ["TMM", tmm === null ? "-" : String(tmm)],
     ["Damage S/M/L", `${formatDamage(dmg.s)}/${formatDamage(dmg.m)}/${formatDamage(dmg.l)}`],
+    ...(play.crits.weapon > 0 && card.specials.length > 0 ? [["Abilities after Weapon Hits (p. 50)", formatSpecials(currentSpecials(play, card))] as [string, string]] : []),
     ...(play.shutdown || out ? [] : [["To-hit added, weapon attacks (pp. 50, 52)", `+${String(attackModifier(play, card))}`] as [string, string]]),
     ...(play.moved ? [["Target TMM this turn", String(play.moved.tmm)] as [string, string]] : []),
     ...(motiveHits.length > 0 ? [["Motive damage", motiveHits.join(", ")] as [string, string]] : []),

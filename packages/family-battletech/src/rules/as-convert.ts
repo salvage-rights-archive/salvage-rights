@@ -211,7 +211,7 @@ export function convertMovement(record: MechRecord, catalog: Catalog): Step<Move
       result.submersibleSpecial = { code: "SUBS", value: delta };
       working.push({ step: "tmm", rule: "underwater TMM against the ground TMM", detail: `+${String(tmmOf(umu))} against +${String(tmm)}: SUBS${String(delta)}`, cite: ASC_PAGES.tmm });
     } else if (delta < 0) {
-      findings.push({ code: "weak-submersible", part: "underwater movement", message: "The errata's rule for a weaker underwater TMM names the jump mode by mistake, so we do not pick the special.", cite: ASC_PAGES.tmm });
+      findings.push({ code: "weak-submersible", part: "underwater movement", message: "The errata's rule for a weaker underwater TMM (v1.6, sheet p. 8, page image read) names the jump mode and says \"higher\", copied from the Jump Jets paragraph; the intent is not settled by the printed text, so we do not pick the special.", cite: ASC_PAGES.tmm });
     }
   }
   return { value: result, working, findings };

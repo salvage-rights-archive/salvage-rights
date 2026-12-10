@@ -23,7 +23,7 @@ import {
 } from "../data/alpha-strike";
 
 export type AttackerMove = "standstill" | "immobile" | "ground" | "jump" | "sprint";
-export type TargetMove = "standstill" | "ground" | "jump" | "immobile";
+export type TargetMove = "standstill" | "ground" | "jump" | "immobile" | "dropped";
 export type RangeId = "S" | "M" | "L" | "E";
 
 export interface AttackPart {
@@ -110,6 +110,7 @@ export function targetNumber(input: AttackInput): AttackResult {
   // Target speed: an immobile target (or an emplacement) is -4, a standstill target 0, otherwise its TMM, one more when it jumped.
   const targetMove = input.targetType === "BD" ? "immobile" : input.targetMove;
   if (targetMove === "immobile") parts.push(part("target-move", AS_TARGET_MOVE.immobile, AS_TARGET_MOVE.immobile.value));
+  else if (targetMove === "dropped") parts.push(part("target-move", AS_TARGET_MOVE.dropped, AS_TARGET_MOVE.dropped.value));
   else if (targetMove === "standstill" || flags.has("target-hull-down")) parts.push(part("target-move", AS_TARGET_MOVE.tmm, 0)); // a hull-down unit has +0 TMM (p. 38, errata v7.02)
   else {
     parts.push(part("target-move", AS_TARGET_MOVE.tmm, input.targetTmm));
@@ -121,6 +122,8 @@ export function targetNumber(input: AttackInput): AttackResult {
 
   if (physical === undefined) {
     range = rangeBracket(flags.has("underwater") ? input.distance * 2 : input.distance, input.extreme);
+    // Artillery attacks (not cannons) are at Long range from 0" to 42" (p. 44 note 12).
+    if ((range === "S" || range === "M") && flags.has("artillery-attack")) range = "L";
     if (range === null) return { total: 0, parts: [], range: null, blocked: { id: "out-of-range", cite: AS_RANGE_CITE } };
     const bracket = AS_RANGE_BRACKETS.find((b) => b.id === range);
     parts.push({ id: "range", label: bracket?.label ?? "Range", value: bracket?.value ?? 0, cite: AS_RANGE_CITE });
