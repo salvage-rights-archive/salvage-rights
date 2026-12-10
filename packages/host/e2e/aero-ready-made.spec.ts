@@ -1,0 +1,56 @@
+// The AeroTech editions' printed designs in the browser: the list on the AeroTech home under each edition that has one (AeroTech 1986's ten, AeroTech 2
+// Revised's two), a design taken into Your AeroTech units as OFFICIAL with its page, and its record sheet opened; the home scanned with axe at 320 px.
+import AxeBuilder from "@axe-core/playwright";
+import { DEV, expect, expectPage, test } from "./fixtures";
+
+const HOME = `${DEV}/battletech/aerotech/home`;
+
+test("two AeroTech editions list their printed designs; one fighter of each is taken and its record sheet opened; the home is scanned at 320 px", async ({ page }) => {
+  test.setTimeout(240_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  await page.goto(HOME);
+  await expect(page.getByLabel("Import a file")).toBeEnabled();
+  await expect(page.locator(".bt-ready")).toHaveCount(0);
+
+  const form = page.getByRole("form", { name: "Build a new unit" });
+  await form.getByLabel("Edition").selectOption("aerotech-1986");
+  const ready = page.locator(".bt-ready");
+  await expectPage(ready.getByRole("heading", { level: 3, name: /ready-made units/ })).toBeVisible();
+  // Ten designs under two headings, each OFFICIAL with its page; the Sabre says what it keeps as printed.
+  await expect(ready.getByRole("listitem")).toHaveCount(10);
+  await expect(ready.getByRole("listitem").filter({ hasNotText: "OFFICIAL" })).toHaveCount(0);
+  await expect(ready.getByRole("region", { name: "Fighters" }).getByRole("listitem")).toHaveCount(7);
+  await expect(ready.getByRole("region", { name: "DropShips" }).getByRole("listitem")).toHaveCount(3);
+  await expect(ready.getByRole("listitem").filter({ hasText: "Sabre, p. 34, OFFICIAL" })).toContainText("Kept as printed");
+  const axe = await new AxeBuilder({ page }).analyze();
+  expect(axe.violations).toEqual([]);
+
+  await ready.getByRole("button", { name: "Add Eagle" }).click();
+  await expect(page.getByRole("status")).toHaveText("Added Eagle to your AeroTech units.");
+  const old = page.getByRole("group", { name: "AeroTech (1986)" });
+  await expect(old.getByRole("link", { name: "Open Eagle" })).toBeVisible();
+  await old.getByRole("link", { name: "Record sheet of Eagle" }).click();
+  await expectPage(page.getByRole("heading", { level: 1, name: "Eagle record sheet" })).toBeVisible();
+  await expect(page.getByRole("img", { name: /Eagle .*record sheet/ })).toBeVisible();
+
+  // The Revised edition lists its Eisensturm and Mjolnir, not the older book's designs.
+  await page.goto(HOME);
+  await expect(page.getByLabel("Import a file")).toBeEnabled();
+  await form.getByLabel("Edition").selectOption("aerotech2-revised");
+  await expect(ready.getByRole("listitem")).toHaveCount(2);
+  await expect(ready.getByRole("button", { name: "Add Eagle" })).toHaveCount(0);
+  await ready.getByRole("button", { name: "Add EST-R3 Eisensturm" }).click();
+  await expect(page.getByRole("status")).toHaveText("Added Eisensturm EST-R3 to your AeroTech units.");
+  const revised = page.getByRole("group", { name: "AeroTech 2 Revised (2004)" });
+  await revised.getByRole("link", { name: "Record sheet of Eisensturm EST-R3" }).click();
+  await expectPage(page.getByRole("heading", { level: 1, name: "Eisensturm EST-R3 record sheet" })).toBeVisible();
+
+  // The current rules list none.
+  await page.goto(HOME);
+  await expect(page.getByLabel("Import a file")).toBeEnabled();
+  await expect(form.getByLabel("Edition")).toHaveValue("tw-tm-so");
+  await expect(page.locator(".bt-ready")).toHaveCount(0);
+
+  const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+  expect(widths.scroll).toBe(widths.client);
+});
