@@ -93,6 +93,7 @@ export const MANUAL_1987: EditionDiff = {
       // The anti-'Mech tables are this book's own pages, and its list of them is a page list, not a number to map.
       "units.antiMech": "own",
       "tonnage.page": 78,
+      "rearArmorOwnMaximum.page": 80,
       "minimumAmmo.page": 79,
       // The LAM: the 10 percent of p. 78 beside the BattleMech steps, priced on p. 84.
       "lam.page": 78,
@@ -134,6 +135,8 @@ export const MANUAL_1987: EditionDiff = {
     levels: false,
     // 10 to 100 tons in 5-ton steps (p. 78). The book prints no under-weight rule at all, so unused tonnage is legal.
     tonnage: { min: 10, max: 100, step: 5, page: 78 },
+    // Front and rear armor are allocated apart, each location at most twice its structure, with no limit on a torso's two faces together (p. 80).
+    rearArmorOwnMaximum: { page: 0 },
     // The construction procedure starts on p. 78, and the Vehicle Table on p. 80.
     typePages: { mech: 78, vehicle: 80 },
     // The upper arm, lower arm and hand actuators each come off on their own (p. 80). The upper and lower arm are needed to punch, a play
