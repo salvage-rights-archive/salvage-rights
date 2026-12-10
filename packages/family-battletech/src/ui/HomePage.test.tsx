@@ -77,12 +77,17 @@ describe("Classic BattleTech home", () => {
     expect(await screen.findByText("No 'Mechs saved yet.")).toBeTruthy();
     expect(screen.getByRole("link", { name: "Import from Mordel" }).getAttribute("href")).toBe("/battletech/classic/import");
     expect(await rawEdition()).toBeUndefined();
-          expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules, Revised", "Master Rules (1998)", "BattleTech (Fourth Edition)", "Rules of Warfare (1995)", "BattleTech (Third Edition)", "The BattleTech Compendium", "The BattleTech Manual: The Rules of Warfare"]);
+          expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual(["Core Rulebook (BCR) / TechManual", "Total Warfare / TechManual", "Master Rules, Revised",         "Master Rules (1998)", "BattleTech (Fourth Edition)", "Rules of Warfare (1995)", "BattleTech (Third Edition)", "The BattleTech Compendium", "The BattleTech Manual: The Rules of Warfare", "BattleTech (Second Edition)"]);
     await user.selectOptions(select, "bcr-tm");
     expect(screen.getByText(/^Play: BattleTech Core Rulebook \(Catalyst Game Labs\), 2026, first printing, errata v0\.2 \(3 November 2026\)\. Construction: TechManual/)).toBeTruthy();
     await waitFor(async () => {
       expect(await rawEdition()).toBe("bcr-tm");
     });
+    // An edition whose vehicles and infantry come from a second book names it after the first (the Second Edition's CityTech).
+    await user.selectOptions(select, "second-edition");
+    expect(
+      screen.getByText(/^Play and construction: BattleTech \(Second Edition\) \(FASA\), FASA 1604, 1985\. Second book: CityTech \(FASA\), FASA 1608, 1986\.$/),
+    ).toBeTruthy();
   });
 
   it("offers every Classic edition a player can pick in the Edition select, and each pick is selected and shows its books", async () => {
@@ -99,6 +104,7 @@ describe("Classic BattleTech home", () => {
       ["third-edition", "BattleTech (Third Edition)"],
       ["compendium-1990", "The BattleTech Compendium"],
       ["manual-1987", "The BattleTech Manual: The Rules of Warfare"],
+      ["second-edition", "BattleTech (Second Edition)"],
     ]);
     const books: [string, RegExp][] = [
       ["total-warfare", /^Play: Total Warfare/],
@@ -670,7 +676,7 @@ describe("Classic BattleTech home: copy to another edition", () => {
     const dialog = await screen.findByRole("dialog", { name: "Copy Test Walker TW-1 to another edition" });
     const select = within(dialog).getByLabelText<HTMLSelectElement>("Copy to");
     expect(document.activeElement).toBe(select);
-    expect([...select.options].map((o) => o.text)).toEqual(["Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)", "BattleTech (Fourth Edition)", "Rules of Warfare (1995)", "BattleTech (Third Edition)", "The BattleTech Compendium", "The BattleTech Manual: The Rules of Warfare"]);
+    expect([...select.options].map((o) => o.text)).toEqual(["Core Rulebook (BCR) / TechManual", "Master Rules, Revised", "Master Rules (1998)", "BattleTech (Fourth Edition)", "Rules of Warfare (1995)", "BattleTech (Third Edition)", "The BattleTech Compendium", "The BattleTech Manual: The Rules of Warfare", "BattleTech (Second Edition)"]);
     expect(within(dialog).getByText("Core Rulebook (BCR) / TechManual has everything this unit uses. The rules check may still find rules that book sets differently.")).toBeTruthy();
     await user.selectOptions(select, "master-rules-revised");
     const lacks = within(dialog).getByRole("list", { name: "What Master Rules, Revised does not have" });

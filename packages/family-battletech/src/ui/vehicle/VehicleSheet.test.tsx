@@ -8,6 +8,7 @@ import { BASE } from "../../rules/omni-core";
 import { quirkOf } from "../../rules/quirks";
 import { hephaestusChassis, hephaestusPrime } from "../../rules/vehicle/fixtures";
 import { newVehicleChassis, vehicleOmni } from "../../rules/vehicle/omni";
+import { newVehicleRecord } from "../../rules/vehicle/vehicle";
 import VehicleSheet from "./VehicleSheet";
 import VehicleSheetPage from "./VehicleSheetPage";
 import { VEHICLE_SHEET } from "./routes";
@@ -29,6 +30,18 @@ const text = (label: string): string | undefined => {
   const term = screen.queryByText(label, { selector: "dt" });
   return term?.nextElementSibling?.textContent ?? undefined;
 };
+
+describe("the sheet of a Second Edition vehicle", () => {
+  it("prints no price, because neither of its books has a price list", () => {
+    const record = newVehicleRecord({ editionId: "second-edition", motive: "tracked", tons: 60, cruise: 3, year: null, rulesLevel: "standard" });
+    render(<VehicleSheet record={record} catalog={catalog} />);
+    expect(text("Cost")).toBe("not printed");
+    expect(screen.queryByText(/C-bills/)).toBeNull();
+    // The book prints no Battle Value either: the sheet has no row for one.
+    expect(screen.queryByText(/Battle Value/)).toBeNull();
+    expect(screen.queryByText(/^BV\d/)).toBeNull();
+  });
+});
 
 describe("the sheet of an OmniVehicle configuration (TechManual p. 109)", () => {
   it("is titled with the chassis and the configuration: Hephaestus Prime", () => {

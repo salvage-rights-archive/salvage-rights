@@ -45,7 +45,10 @@ const bookOf = (record: Pick<VehicleRecord, "editionId">): { book: EditionRules;
   return book?.vehicle === undefined ? undefined : { book, rules: book.vehicle };
 };
 /** Where the edition's book says a unit is built from its own list, each base keeping to its own equipment (the page a "not in the book" finding cites). */
-const constructionCite = (book: EditionRules): { book: string; page: number } => ({ book: book.book, page: book.constructionPage });
+const constructionCite = (book: EditionRules): { book: string; page: number } => ({ book: vehicleBook(book), page: book.constructionPage });
+/** The book a vehicle finding cites: the edition's second book where its vehicle pages are printed there (CityTech, the Second Edition's, 1986), else
+ * the edition's own play book. */
+const vehicleBook = (book: EditionRules): string => book.vehicle?.citeBook ?? book.book;
 const sideName = (techBase: string): string => (techBase === "clan" ? "Clan" : "Inner Sphere");
 
 export interface VehicleCheck {
@@ -67,8 +70,17 @@ const typeCheck: VehicleCheck = {
     const edition = bookOf(record);
     // A vehicle is Inner Sphere or Clan (p. 127); the book's construction rules mix neither base with the other (p. 115).
     if (edition && !rulesetOf(record.editionId).techBases.includes(record.techBase)) out.push(finding("type", "error", `${edition.book.name} has no rules for a ${record.techBase === "mixed" ? "mixed technology" : quoted(record.techBase)} vehicle; build it as Inner Sphere or Clan.`, { where: { field: "techBase" }, cite: constructionCite(edition.book) }));
-    // The book's Vehicle Table has seven types and no WiGE (p. 127).
-    if (edition && !edition.rules.motives.includes(row.id)) out.push(finding("type", "error", `${edition.book.name} builds no ${row.label} vehicle: its Vehicle Table has the tracked, wheeled, hover, hydrofoil, displacement hull, submarine and VTOL types.`, { where: { field: "motive" }, cite: MOTIVE_CITE }));
+    // The book's Vehicle Table has its own types and no WiGE (p. 127, and CityTech's three, p. 30): the finding names the types its table prints.
+    if (edition && !edition.rules.motives.includes(row.id)) {
+      const types = edition.rules.motives.map((id) => motiveRowOf({ motive: id })?.label ?? id);
+      const list = types.length <= 1 ? (types[0] ?? "") : `${types.slice(0, -1).join(", ")} and ${types[types.length - 1] ?? ""}`;
+      out.push(
+        finding("type", "error", `${edition.book.name} builds no ${row.label} vehicle: its Vehicle Table has the ${list} ${types.length === 1 ? "type" : "types"}.`, {
+          where: { field: "motive" },
+          cite: { book: vehicleBook(edition.book), page: edition.rules.checkPages.type ?? edition.book.constructionPage },
+        }),
+      );
+    }
     if (!Number.isInteger(record.tons) || record.tons < 1) out.push(finding("type", "error", `A vehicle weighs a whole number of tons from 1; this one is ${num(record.tons)}.`, { where: { field: "tons" }, cite: tm(98) }));
     else if (record.tons > row.maxTons) {
       // Heavier than the motive type's limit: a super-heavy vehicle, where the current rules allow one (TO:AUE p. 190, Advanced); else over the limit.
@@ -136,7 +148,7 @@ const weightCheck: VehicleCheck = {
       // A book that says only that the total may not exceed the tonnage (the Rules of Warfare, p. 107 step 2) leaves the shortfall a note, as for a 'Mech
       // (owner rulings 30 and 32): its own Condor adds to 49.7 tons.
       if (edition !== undefined && edition.book.underweight.level === "note") {
-        out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: the book has the weights not exceed the vehicle's ${tons(record.tons)}, and prints no rule against falling short.`, { where: { field: "tons" }, cite: { book: edition.book.book, page: edition.rules.checkPages.weight ?? 107 }, rule: "weight" }));
+        out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: the book has the weights not exceed the vehicle's ${tons(record.tons)}, and prints no rule against falling short.`, { where: { field: "tons" }, cite: { book: vehicleBook(edition.book), page: edition.rules.checkPages.weight ?? 107 }, rule: "weight" }));
       } else if (edition !== undefined) out.push(finding("weight", "error", `${tons(record.tons - tally.total)} are not used: the book has the weights add up to the vehicle's ${tons(record.tons)}.`, { where: { field: "tons" }, cite: tm(107) }));
       else out.push(finding("weight", "note", `${tons(record.tons - tally.total)} are not used: they may be cargo space, or are wasted.`, { where: { field: "tons" }, cite: tm(107) }));
     }
@@ -356,18 +368,18 @@ const equipmentCheck: VehicleCheck = {
         if (edition) {
           // An edition with a book of its own builds from that book's list alone, each base keeping to its own equipment; the book keeps some of its items from vehicles (p. 130 and the entries).
           if (!rowOffered(row, record.editionId, record.rulesLevel)) out.push(finding("equipment", "error", `${name} is not in ${edition.book.name}, so a vehicle built under that book may not use it.`, { where: at, cite: constructionCite(edition.book) }));
-          else if (edition.rules.heatSinkField.stems.includes(stemOf(row.id))) out.push(finding("equipment", "error", `${row.name} is counted in the Heat sinks field, not mounted as an item.`, { where: at, cite: { book: edition.book.book, page: edition.rules.heatSinkField.page } }));
+          else if (edition.rules.heatSinkField.stems.includes(stemOf(row.id))) out.push(finding("equipment", "error", `${row.name} is counted in the Heat sinks field, not mounted as an item.`, { where: at, cite: { book: vehicleBook(edition.book), page: edition.rules.heatSinkField.page } }));
           else if (!mountableOn(row, "vehicle")) {
             const barred = edition.rules.mechOnly.find((entry) => entry.stems.includes(stemOf(row.id)));
-            out.push(finding("equipment", "error", `${row.name} is for BattleMechs only in ${edition.book.name}; a vehicle may not mount it.`, { where: at, ...(barred === undefined ? {} : { cite: { book: edition.book.book, page: barred.page } }) }));
+            out.push(finding("equipment", "error", `${row.name} is for BattleMechs only in ${edition.book.name}; a vehicle may not mount it.`, { where: at, ...(barred === undefined ? {} : { cite: { book: vehicleBook(edition.book), page: barred.page } }) }));
           } else if (!baseFits(row.techBase, record.techBase, row.availability, record.editionId)) {
             out.push(finding("equipment", "error", `${name} is ${sideName(row.techBase)} equipment, which ${record.techBase === "clan" ? "a" : "an"} ${sideName(record.techBase)} vehicle may not use.`, { where: at, cite: constructionCite(edition.book) }));
           }
           // The heavy Gauss rifle (p. 138): a conventional vehicle takes it in the front or the rear, and only a fusion engine powers it.
           const gauss = edition.rules.heavyGauss;
           if (gauss !== undefined && gauss.stems.includes(stemOf(row.id))) {
-            if (m.location !== "body" && !gauss.places.includes(m.location)) out.push(finding("equipment", "error", "The heavy Gauss rifle goes in the front or the rear of a vehicle, not a side or the turret.", { where: at, cite: { book: edition.book.book, page: gauss.page } }));
-            if (!isFusion(record.engine.type)) out.push(finding("equipment", "error", "A heavy Gauss rifle needs a fusion engine; this vehicle's is not one.", { where: at, cite: { book: edition.book.book, page: gauss.page } }));
+            if (m.location !== "body" && !gauss.places.includes(m.location)) out.push(finding("equipment", "error", "The heavy Gauss rifle goes in the front or the rear of a vehicle, not a side or the turret.", { where: at, cite: { book: vehicleBook(edition.book), page: gauss.page } }));
+            if (!isFusion(record.engine.type)) out.push(finding("equipment", "error", "A heavy Gauss rifle needs a fusion engine; this vehicle's is not one.", { where: at, cite: { book: vehicleBook(edition.book), page: gauss.page } }));
           }
         } else if (!mountableOn(row, "vehicle")) out.push(finding("equipment", "error", `${row.name} is not printed for vehicles.`, { where: at, cite: row.cite }));
         else if (!equipmentOffered(row, record, catalog)) out.push(finding("equipment", "warning", `${row.name} ${unavailableReason(row, record, catalog)}.`, { where: at, cite: row.cite }));
@@ -416,7 +428,7 @@ const equipmentCheck: VehicleCheck = {
     if (edition && book) {
       for (const limit of book.onePerUnit) {
         const found = record.mounts.filter((m) => limit.stems.includes(stemOf(m.equipmentId ?? "")));
-        for (const extra of found.slice(1)) out.push(finding("equipment", "error", `${extra.name} is one ${limit.what} too many; ${book.name} allows one to a unit.`, { where: { mountId: extra.id }, cite: { book: book.book, page: limit.page } }));
+        for (const extra of found.slice(1)) out.push(finding("equipment", "error", `${extra.name} is one ${limit.what} too many; ${book.name} allows one to a unit.`, { where: { mountId: extra.id }, cite: { book: vehicleBook(book), page: limit.page } }));
       }
     }
     return out;
@@ -507,7 +519,7 @@ const artemisCheck: VehicleCheck = {
     }
     if (armed.size === 0) return [];
     const items = launchers.map((l) => ({ id: l.id, name: l.name || rowOf(l, record, catalog)?.name || "an unnamed launcher", equipmentId: l.equipmentId, place: ` in the ${vehicleLocationName(l.location)}` }));
-    return artemisByClass(edition.book, items, armed).map(({ launcher, message }) => finding("artemis", "error", message, { where: { mountId: launcher.id }, cite: { book: edition.book.book, page: edition.book.artemis.page } }));
+    return artemisByClass(edition.book, items, armed).map(({ launcher, message }) => finding("artemis", "error", message, { where: { mountId: launcher.id }, cite: { book: vehicleBook(edition.book), page: edition.book.artemis.page } }));
   },
 };
 
@@ -526,7 +538,7 @@ const minimumAmmoCheck: VehicleCheck = {
       if (facts.ammo) bins.push({ row: facts.row, tons: facts.tons ?? VEHICLE_RULES.ammo.minTons });
       else weapons.push({ mountId: m.id, row: facts.row, place: ` in the ${vehicleLocationName(m.location)}` });
     }
-    return ammoShortfalls(edition.book, weapons, bins, catalog).map(({ mountId, message }) => finding("minimum-ammo", "error", message, { where: { mountId }, cite: { book: edition.book.book, page: edition.book.minimumAmmo.page } }));
+    return ammoShortfalls(edition.book, weapons, bins, catalog).map(({ mountId, message }) => finding("minimum-ammo", "error", message, { where: { mountId }, cite: { book: vehicleBook(edition.book), page: edition.book.minimumAmmo.page } }));
   },
 };
 
@@ -540,7 +552,7 @@ const tableLimitsCheck: VehicleCheck = {
     const ground = edition?.book.vehicle?.terrain?.[record.motive];
     if (edition === undefined || page === undefined || ground === undefined) return [];
     const label = motiveRowOf(record)?.label ?? record.motive;
-    return [finding("table-limits", "note", `${label} vehicles may not enter ${ground}.`, { where: { field: "motive" }, cite: { book: edition.book.book, page } })];
+    return [finding("table-limits", "note", `${label} vehicles may not enter ${ground}.`, { where: { field: "motive" }, cite: { book: vehicleBook(edition.book), page } })];
   },
 };
 
@@ -569,6 +581,6 @@ function checksOf(record: VehicleRecord, catalog: Catalog): Finding[] {
       }
     });
   // A rule of a later book (Tactical Operations, Interstellar Operations) is not on any page of this one: its cite is left off rather than given a page it is not on.
-  const marked = edition === undefined ? found : found.map((f) => (f.cite !== undefined && f.cite.book !== "TechManual" && f.cite.book !== edition.book.book ? { ...f, rule: "later-book" } : f));
+  const marked = edition === undefined ? found : found.map((f) => (f.cite !== undefined && f.cite.book !== "TechManual" && f.cite.book !== vehicleBook(edition.book) ? { ...f, rule: "later-book" } : f));
   return citeToEdition(marked, record.editionId, "vehicle");
 }

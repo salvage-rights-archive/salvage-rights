@@ -12,8 +12,9 @@ export interface ListDiff {
   minus?: readonly string[];
   /** Instead of `minus`, for an edition that keeps a small part of the base's list: only these keys are kept. Never with `minus`. */
   only?: readonly string[];
-  /** Keys this edition lists and the base does not, each with its printed page. */
-  plus?: readonly (readonly [key: string, page: number])[];
+  /** Keys this edition lists and the base does not, each with its printed page, and the book's title where that page is printed in another book than
+   * the edition's own (CityTech's Weapons Table, its three autocannon, p. 34). */
+  plus?: readonly (readonly [key: string, page: number, book?: string])[];
 }
 
 export interface PageMap {
@@ -33,6 +34,9 @@ export interface EditionDiff {
   book: string;
   printing: string;
   errata?: string;
+  /** The edition's books, where it has more than the one play and construction book (BattleTech, Second Edition with CityTech, 1986). Absent: one book
+   * for play and construction, as Master Rules is. */
+  books?: readonly { role: "play" | "construction" | "companion"; title: string; printing: string; errata?: string }[];
   pages?: PageMap;
   equipment?: ListDiff;
   parts?: ListDiff;
@@ -106,7 +110,7 @@ export function deriveList(base: ReadonlyMap<string, ListedBy>, list: ListDiff |
     if (page === undefined) throw new Error(`${key}: base page ${String(by.page)} has no page in the map of ${diff.book}`);
     out.set(key, { level: by.level, book: diff.book, page });
   }
-  for (const [key, page] of list?.plus ?? []) out.set(key, { level: ordinary, book: diff.book, page });
+  for (const [key, page, book] of list?.plus ?? []) out.set(key, { level: ordinary, book: book ?? diff.book, page });
   return out;
 }
 
@@ -369,19 +373,22 @@ export function deriveRuleset(base: Ruleset, diff: EditionDiff): Ruleset {
     carry(equipment, base.equipment ?? new Map(), companion.equipment);
     carry(parts, base.parts ?? new Map(), companion.parts);
   }
+  const rules = deriveRules(base.rules, diff);
   return {
     ...base,
     edition: diff.edition,
     base: diff.base,
     pageMap: diff.pages,
     levels,
+    // A book that prints no price and borrows none (BattleTech, Second Edition) shows no cost at all, as it shows no Battle Value.
+    cost: rules.cost !== undefined || rules.costBorrowed !== undefined,
     levelLabels,
     levelText,
     ...(diff.techBases === undefined ? {} : { techBases: [...diff.techBases] }),
     listCite,
     equipment,
     parts,
-    rules: deriveRules(base.rules, diff),
+    rules,
     // What the older book leaves out of the BV1 note A (data/bv1.ts `bv1Book`); a later derivation still reads the newest declaration's list.
     bv1: diff.bv1 === undefined ? base.bv1 : { ...base.bv1, ...diff.bv1 },
   };

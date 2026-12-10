@@ -52,6 +52,22 @@ describe("An older edition's item in the panel", () => {
 
 const sheetNumber = (text: string) => Number(/\d[\d,]*/.exec(text)?.[0].replaceAll(",", "") ?? NaN);
 
+describe("A book that prints no price", () => {
+  it("says so, and shows no total and no borrowed figure", async () => {
+    const record = fixtureBiped({
+      editionId: "second-edition",
+      techBase: "inner-sphere",
+      year: null,
+      rulesLevel: "standard",
+      mounts: [mount("ml", "medium-laser-is", "RA", 0)],
+    });
+    render(<CalculatorPanel record={record} catalog={await loadCatalog()} />);
+    expect(screen.getByTestId("balance-note").textContent).toBe("The book prints no Battle Value and no price.");
+    expect(screen.queryByTestId("cost-total")).toBeNull();
+    expect(screen.queryByTestId("cost-borrowed")).toBeNull();
+  });
+});
+
 describe("The Battle Value and cost panel", () => {
   it("shows the engines' Battle Value and cost with separators, and cites the book", async () => {
     const record = await bipedRecord();

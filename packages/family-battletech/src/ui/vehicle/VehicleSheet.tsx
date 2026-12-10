@@ -2,7 +2,7 @@
 // structure diagrams, the weapons and equipment inventory, the ammunition and the notes. Our own drawing, with no logos or art; the arrangement of blocks
 // follows the publisher's. The type never goes under 20 units. Pure: it reads nothing but its props. The sheet is paper: white, with black ink.
 import { ARMOR, ENGINE_TYPES } from "../../data/chassis";
-import { bookName, bvWord } from "../../data/editions";
+import { bookName, bvLabel, bvWord } from "../../data/editions";
 import { asksLevels, atLevelThree, listedLevel, namesEras, rulesetOf } from "../../data/rulesets";
 import { DEFAULT_LEVEL, levelRow } from "../../rules/levels";
 import { mapsheetsText } from "../../rules/catalog";
@@ -150,7 +150,13 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
   // The base is not a unit and has no Battle Value: where it would go the sheet says what the base leaves for pods, the body and the turret apart (TechManual p. 109).
   const space = onBase ? spaceOfBase(record, catalog) : undefined;
   const derived = (bv.derivedItems ?? []).join(", ");
-  const bvRow: [string, string] = space === undefined ? [bvWord(record.editionId, "vehicle"), `${bv.total.toLocaleString("en-US")}${derived === "" ? "" : ` (derived: ${derived})`}`] : ["Pod space", `${String(space.tons)} tons${space.turretTons === undefined ? "" : ` (turret ${String(space.turretTons)} tons)`}, ${String(space.items)} items`];
+  // A book that prints no Battle Value of any kind (BattleTech, Second Edition) has no row for one: no label, no figure and no stand-in.
+  const bvRow: [string, string] | undefined =
+    space !== undefined
+      ? ["Pod space", `${String(space.tons)} tons${space.turretTons === undefined ? "" : ` (turret ${String(space.turretTons)} tons)`}, ${String(space.items)} items`]
+      : bvLabel(record.editionId, "vehicle") === undefined
+        ? undefined
+        : [bvWord(record.editionId, "vehicle"), `${bv.total.toLocaleString("en-US")}${derived === "" ? "" : ` (derived: ${derived})`}`];
   // A vehicle carrying an older edition's item prints that edition's BV1 beside the BV2 (plan 1998, task 5).
   const beside = space === undefined ? bv1BesideVehicle(record, catalog) : undefined;
   const data: [string, string][] = [
@@ -168,9 +174,9 @@ export default function VehicleSheet({ record, catalog, textHeading, quirksInPla
     ["Heat sinks", String(sinks)],
     ["Crew", String(crewOf(record))],
     ["Weight used", `${String(tally.total)} of ${String(record.tons)} tons`],
-    bvRow,
+    ...(bvRow === undefined ? [] : [bvRow]),
     ...(beside === undefined ? [] : [["BV1", `${beside.atLeast ? "at least " : ""}${beside.total.toLocaleString("en-US")} (${beside.book})`] as [string, string]]),
-    ["Cost", `${cost.total.toLocaleString("en-US")} C-bills`],
+    ["Cost", cost.none === true ? "not printed" : `${cost.total.toLocaleString("en-US")} C-bills`],
   ];
   // The data frame holds fourteen rows at 50 units; one more (the edition's level) takes them closer.
   const rowGap = data.length > 14 ? 46 : 50;

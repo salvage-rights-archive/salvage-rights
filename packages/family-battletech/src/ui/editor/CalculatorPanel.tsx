@@ -272,7 +272,10 @@ export default function CalculatorPanel({ record, catalog, onCombatValue }: { re
       {name === undefined && (
         <p className="bt-hint" data-testid="balance-note">
           {balance === undefined || own === undefined
-            ? "The book prints no Battle Value."
+            ? // A book with neither a Battle Value nor a price list (BattleTech, Second Edition) says both here, once.
+              ruleset.cost
+              ? "The book prints no Battle Value."
+              : "The book prints no Battle Value and no price."
             : balance.kind === "combat-value"
               ? `The book prints no Battle Value: its record sheet has a Combat Value line, and the book prints no method for it (${bookName(own.book)}, p. ${String(balance.page)}).`
               : `The book prints no Battle Value: it balances forces by agreed tonnage only (${bookName(own.book)}, p. ${String(balance.page)}), and the sides may not match exactly.`}

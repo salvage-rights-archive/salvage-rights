@@ -24,8 +24,8 @@ const whats = (lacks: { what: string }[]) => lacks.map((l) => l.what);
 
 describe("where a vehicle may be copied", () => {
   it("is every other offered edition that builds vehicles, both ways", () => {
-    expect(copyTargets(TW, "vehicle").map((e) => e.id)).toEqual(["bcr-tm", MR, "master-rules-1998", "rules-of-warfare", "compendium-1990", "manual-1987"]);
-    expect(copyTargets(MR, "vehicle").map((e) => e.id)).toEqual(["bcr-tm", TW, "master-rules-1998", "rules-of-warfare", "compendium-1990", "manual-1987"]);
+    expect(copyTargets(TW, "vehicle").map((e) => e.id)).toEqual(["bcr-tm", MR, "master-rules-1998", "rules-of-warfare", "compendium-1990", "manual-1987", "second-edition"]);
+    expect(copyTargets(MR, "vehicle").map((e) => e.id)).toEqual(["bcr-tm", TW, "master-rules-1998", "rules-of-warfare", "compendium-1990", "manual-1987", "second-edition"]);
   });
 });
 

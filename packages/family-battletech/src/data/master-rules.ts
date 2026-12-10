@@ -6,7 +6,7 @@ import { MASTER_RULES_REVISED_COST } from "./cost-master-rules";
 import type { EditionCost } from "./cost-master-rules";
 import { MASTER_RULES_REVISED_UNITS } from "./master-rules-units";
 import type { EditionUnits } from "./master-rules-units";
-import type { RulesLevel } from "./chassis";
+import type { RulesLevel, StructureRow } from "./chassis";
 import type { TechBase } from "../rules/mech";
 import type { SheetHeat } from "./sheet";
 
@@ -64,6 +64,9 @@ export interface EditionVehicleRules {
   terrain?: Record<string, string>;
   /** The book's own page for the rule a vehicle finding rests on, by the finding's `rule` where it has one and else its check id (as `EditionRules.checkPages`). A finding with no entry keeps no cite. */
   checkPages: Record<string, number>;
+  /** The book these pages are printed in, where it is not the edition's play book: CityTech (FASA 1608, 1986), the Second Edition's second book.
+   * Absent: the edition's own book cites them. */
+  citeBook?: string;
   /** Vehicle check ids that do not apply: the book has no years, eras or rules levels to ask for. */
   checksOff: string[];
   /** What its second book, Maximum Tech, adds at Level Three. Absent: nothing. */
@@ -250,8 +253,15 @@ export interface EditionRules {
   /** Unused tonnage: an error where the book says a 'Mech's weight "may not fall short" of its tonnage (the page that says so), a note where it
    * sets no least weight for the parts and says only that the total may not exceed the tonnage (Fourth Edition p. 40). */
   underweight: { level: "error" | "note"; page: number };
-  /** The least ammunition a weapon that uses some must carry: a ton, half a ton for a machine gun (p. 120). */
-  minimumAmmo: { tons: number; machineGunTons: number; page: number };
+  /** The least ammunition a weapon that uses some must carry: a ton, half a ton for a machine gun (p. 120). `perWeapon` where the book asks
+   * it of each weapon rather than of each kind of weapon, so two launchers need two tons (BattleTech, Second Edition p. 39). */
+  minimumAmmo: { tons: number; machineGunTons: number; page: number; perWeapon?: true };
+  /** The rows of the Internal Structure Table this book prints differently from the shared one, with its page (BattleTech, Second Edition
+   * prints 15 boxes for a 60 ton 'Mech's legs and 14 for a 65 tonner, its passing table p. 38). Absent: the shared table holds. */
+  structure?: { page: number; rows: Record<number, Partial<StructureRow>> };
+  /** How many of its free heat sinks the engine holds, where the book prints a count rather than the rating / 25 rule of the later books:
+   * the Second Edition's engine holds all ten (p. 39). Absent: the rating / 25 rule holds. */
+  sinksInEngine?: number;
   /** Special munitions that name no launcher family (`feeds` does that for the missile rounds): the weapons each may stand in for, by catalog id stem, and the page. The check counts
    * a weapon's own standard bins first, then shares these out, a ton to one kind of weapon at most. */
   munitionFills: { ammo: string[]; fills: string[]; page: number }[];

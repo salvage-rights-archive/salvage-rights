@@ -29,6 +29,8 @@ export interface VehicleCost {
   /** The Omni factor (1.25 or 1) times (1 + tons / the motive type's divisor). */
   multiplier: number;
   unpriced: { name: string; why: string }[];
+  /** true: the edition's books print no price at all and borrow none (BattleTech, Second Edition), so nothing is worked out and no later\n   * book's table stands in. Every other field is then empty. */
+  none?: true;
 }
 
 const money = (x: number): string => String(Math.round(x * 1000) / 1000).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
@@ -42,6 +44,8 @@ export function vehicleCost(record: VehicleRecord, catalog: Catalog, options: { 
   // What prices the lines: the edition's own cost tables, or those of the book it borrows them from (the Third Edition's are the 1998 Master Rules'):
   // every figure and cite is that book's, as the 'Mech cost reads its borrowed tables.
   const pricing = edition === undefined ? undefined : costRulesOf(record.editionId);
+  // A book that prints no price and borrows none (CityTech's edition) prices nothing: no line is taken from a later book's cost table.
+  if (edition !== undefined && pricing === undefined) return { total: 0, lines: [], multiplier: 1, unpriced: [], none: true };
   const cite: BookPage = pricing === undefined ? VEHICLE_COST.cite : { book: pricing.book, page: pricing.cost.tables.vehicle };
   const add = (label: string, cost: number, how: string, at: BookPage = cite) => lines.push({ label, cost, how, cite: at });
   const motive = motiveRowOf(record);

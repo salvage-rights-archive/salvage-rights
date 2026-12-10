@@ -82,6 +82,9 @@ export interface UnitCost {
   /** The price the book's own sheet prints for this design, where the record carries one, and how far `total` is from it: positive when the sheet's
    * figure is the lower (owner ruling 28). Absent: the record has no printed price. */
   printed?: { cost: number; gap: number };
+  /** true: the edition's book prints no price at all and borrows none (BattleTech, Second Edition), so nothing is worked out and no later book's
+   * figure stands in. Every other field is then empty. */
+  none?: true;
 }
 export interface CostOptions {
   /** True multiplies the cost by 1.25 (printed p.285); under Master Rules, Revised it adds the quarter as the "OmniMech conversion" line before the final multiplier (printed p.149). Absent, the record says: a resolved OmniMech configuration (or the base) has it, any other 'Mech does not. */
@@ -125,7 +128,9 @@ export function costRulesOf(editionId: string | undefined): EditionRules | undef
   const rules = rulesetOf(editionId).rules;
   if (!rules) return undefined;
   const borrowed = rules.costBorrowed;
-  return borrowed === undefined ? rules : (rulesetOf(borrowed.edition).rules ?? rules);
+  if (borrowed !== undefined) return rulesetOf(borrowed.edition).rules ?? rules;
+  // An edition whose book prints no price at all (BattleTech, Second Edition) has no cost tables to read.
+  return rules.cost === undefined ? undefined : rules;
 }
 
 /** What an edition with cost tables prices a row at, or nothing: the row must be one it offers, and not one its book prints no price for. The edition's
@@ -269,6 +274,10 @@ export function unitCost(record: MechRecord, catalog: Catalog, options: CostOpti
   // FASA 1707): every figure and every cite is that book's, and the panel prints the borrowing (owner ruling 21).
   const pricing = costRulesOf(record.editionId);
   const borrowed = edition?.costBorrowed;
+  // Neither the edition's book nor any book it borrows prints a price: there is nothing to read, and no line is guessed from a later book.
+  if (edition !== undefined && pricing === undefined && borrowed === undefined) {
+    return { total: 0, lines: [], structural: 0, equipment: 0, conversion: 0, multiplier: 1, unpriced: [], notes: [], none: true };
+  }
   // An item the edition dropped is priced by the older book's tables (plan 1998, task 5): its sensor package takes that book's Sensors row.
   const apoSource = [...apocryphalIn(record.editionId).values()].find((entry) => record.mounts.some((mount) => mount.equipmentId === entry.key));
   const costEdition = pricing ?? (apoSource === undefined ? undefined : costRulesOf(apoSource.from));
