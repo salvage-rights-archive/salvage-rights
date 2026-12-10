@@ -49,7 +49,9 @@ const FROM_RULES = [
 
 describe("special abilities table", () => {
   it("covers every code the conversion can produce, and every artillery type", () => {
-    const missing = [...new Set([...FROM_TABLES, ...FROM_RULES])].filter((code) => !findSpecial(code));
+    // Screen Launchers (SCR#) is a large-craft ability of the Companion (p. 130) that ASCE does not print, so the ASCE table has no row for it.
+    const companionOnly = ["SCR"];
+    const missing = [...new Set([...FROM_TABLES, ...FROM_RULES])].filter((code) => !findSpecial(code) && !companionOnly.includes(code));
     expect(missing).toEqual([]);
     for (const code of Object.values(ARTILLERY_CODES)) expect(findSpecial(`ART${code}`)?.code).toBe("ARTX");
   });
