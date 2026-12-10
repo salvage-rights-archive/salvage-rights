@@ -86,6 +86,8 @@ export const SECOND_EDITION: EditionDiff = {
       constructionPage: 37,
       "typePages.mech": 37,
       "tonnage.page": 37,
+      // Front and rear armor are allocated apart, each at most twice the location's structure, with no limit on a torso's two faces together.
+      "rearArmorOwnMaximum.page": 40,
       "minimumAmmo.page": 39,
       "structure.page": 38,
       "typePages.vehicle": 30,
