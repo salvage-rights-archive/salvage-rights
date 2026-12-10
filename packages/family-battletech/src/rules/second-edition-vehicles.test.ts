@@ -12,6 +12,7 @@ import { runChecks } from "./checks";
 import { bipedRecord } from "./fixtures";
 import { checkVehicle } from "./vehicle/checks";
 import { armorPointsFor, baseRating, controlTons, structurePoints, suspensionFactor, turretTons } from "./vehicle/vehicle";
+import { vehicleCost } from "./vehicle/cost";
 import type { VehicleMount, VehicleRecord } from "./vehicle/vehicle";
 import { newVehicleRecord } from "./vehicle/vehicle";
 
@@ -32,6 +33,15 @@ function build(fields: { motive: MotiveId; tons: number; cruise: number } & Part
   return { ...base, ...fields, mounts };
 }
 const findings = (record: VehicleRecord) => checkVehicle(record, catalog);
+
+describe("CityTech's vehicles and the missing price", () => {
+  it("have no price at all: no later book's cost table prices them", () => {
+    const cost = vehicleCost(build({ motive: "tracked", tons: 60, cruise: 3 }), catalog);
+    expect(cost.none).toBe(true);
+    expect(cost.lines).toEqual([]);
+    expect(cost.unpriced).toEqual([]);
+  });
+});
 
 describe("CityTech, the Second Edition's second book", () => {
   it("is named beside the 1985 book, and its vehicles cite it, not the 1985 book", () => {
