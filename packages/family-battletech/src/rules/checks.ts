@@ -406,8 +406,15 @@ function heatSinkCheck({ record, catalog }: CheckInput): Finding[] {
   const sinks = record.mounts.filter((m) => m.heldIn === undefined && rowOf(catalog, record, m)?.kind === "heat-sink");
   const rating = engineRatingOf(record);
   if (isPositive(rating)) {
-    // An OmniMech's engine holds only the base's sinks critical-free: every sink a configuration adds takes slots (TechManual p.54).
-    const held = (own(HEAT_SINKS.types, type) ? HEAT_SINKS.types[type]?.notInEngine : undefined) ? 0 : Math.min(record.omni ? record.omni.baseHeatSinks : count, count, Math.floor(rating / HEAT_SINK_RULES.ratingPerHeldSink));
+    // An OmniMech's engine holds only the base's sinks critical-free: every sink a configuration adds takes slots (TechManual p.54). A book that
+    // prints a count in place of the rating / 25 rule holds that many of them (the Second Edition's engine holds all ten, p. 39).
+    const engineHolds = rulesetOf(record.editionId).rules?.sinksInEngine;
+    const held =
+      (own(HEAT_SINKS.types, type) ? HEAT_SINKS.types[type]?.notInEngine : undefined) === true
+        ? 0
+        : engineHolds === undefined
+          ? Math.min(record.omni ? record.omni.baseHeatSinks : count, count, Math.floor(rating / HEAT_SINK_RULES.ratingPerHeldSink))
+          : Math.min(record.omni ? record.omni.baseHeatSinks : count, count, engineHolds);
     const placed = sinks.reduce((n, m) => n + sinksOf(m), 0);
     if (placed + held !== count + extraCount) {
       const podSinks = record.omni ? sinks.filter((m) => m.pod).length : 0;
@@ -1240,14 +1247,21 @@ export interface AmmoBin {
  * possible are covered; the kinds left short are reported, each with the first mount of its kind. A one-shot launcher prints no shots a ton and is never asked. The 'Mech check and the vehicle check both read this.
  */
 export function ammoShortfalls(rules: EditionRules, weapons: AmmoWeapon[], bins: AmmoBin[], catalog: Catalog): { mountId: string; message: string }[] {
-  type Kind = { first: AmmoWeapon; name: string; weapon: string; machineGun: boolean; missiles: string | undefined; carried: number };
+  type Kind = { first: AmmoWeapon; name: string; weapon: string; machineGun: boolean; missiles: string | undefined; carried: number; count: number };
   const kinds = new Map<string, Kind>();
   for (const w of weapons) {
     const key = w.row.kind !== "ammunition" ? ammoOfWeapon(catalog, w.row.id) : undefined;
     if (key !== undefined && !kinds.has(key)) {
-      kinds.set(key, { first: w, name: w.row.name, weapon: stemOf(w.row.id), machineGun: /machine-gun$/.test(stemOf(w.row.id)), missiles: /^(lrm|srm|mml|atm)-/.exec(w.row.id)?.[1] ?? (launcherFamily(w.row.id)?.feed === "atm" ? "atm" : undefined), carried: 0 });
+      kinds.set(key, { first: w, name: w.row.name, weapon: stemOf(w.row.id), machineGun: /machine-gun$/.test(stemOf(w.row.id)), missiles: /^(lrm|srm|mml|atm)-/.exec(w.row.id)?.[1] ?? (launcherFamily(w.row.id)?.feed === "atm" ? "atm" : undefined), carried: 0, count: 1 });
     }
   }
+  // How many weapons of each kind the unit mounts, for a book that asks the least of each weapon.
+  const countOf = new Map<string, number>();
+  for (const w of weapons) {
+    const key = w.row.kind !== "ammunition" ? ammoOfWeapon(catalog, w.row.id) : undefined;
+    if (key !== undefined) countOf.set(key, (countOf.get(key) ?? 0) + 1);
+  }
+  for (const [key, kind] of kinds) kind.count = countOf.get(key) ?? 1;
   // Each bin goes to the kind whose own ammunition it is; any other special munition waits to be shared out.
   const spare: AmmoBin[] = [];
   for (const bin of bins) {
@@ -1255,7 +1269,9 @@ export function ammoShortfalls(rules: EditionRules, weapons: AmmoWeapon[], bins:
     if (own) own.carried += bin.tons;
     else spare.push(bin);
   }
-  const least = (kind: Kind) => (kind.machineGun ? rules.minimumAmmo.machineGunTons : rules.minimumAmmo.tons);
+  // A book that asks the least of each weapon needs it as many times as it mounts the weapon (the Second Edition, p. 39); the later books ask it of
+  // each kind of weapon, so two launchers of a class need one ton between them.
+  const least = (kind: Kind) => (kind.machineGun ? rules.minimumAmmo.machineGunTons : rules.minimumAmmo.tons) * (rules.minimumAmmo.perWeapon === true ? kind.count : 1);
   const fits = (bin: EquipmentRow, kind: Kind) =>
     (kind.missiles !== undefined && (bin.feeds as readonly string[] | undefined)?.includes(kind.missiles) === true) ||
     (rules.munitionFills ?? []).some((fill) => fill.ammo.includes(stemOf(bin.id)) && fill.fills.includes(kind.weapon));

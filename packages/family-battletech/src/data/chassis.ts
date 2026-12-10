@@ -1621,6 +1621,14 @@ export const PARTS_IN_EDITION: Record<string, readonly (readonly [part: string, 
     ["structure:standard", 79], ["armor:standard", 79], ["heatSink:single", 79],
     ["myomer:standard", 78], ["configuration:biped", 78], ["configuration:lam", 78],
   ],
+  // BattleTech, Second Edition (1985): the standard fusion engine and its gyro (the Engine Table, p. 37, and the control components, p. 38), the
+  // cockpit and standard structure (p. 38), the single heat sink (p. 39), standard armor (p. 40) and the biped body (p. 37). It has no XL or Light
+  // engine, no endo steel, no ferro-fibrous, no double sink, no MASC or TSM, no quad and no Land-Air 'Mech.
+  "second-edition": [
+    ["engine:standard", 37], ["gyro:standard", 38], ["cockpit:standard", 38],
+    ["structure:standard", 38], ["armor:standard", 40], ["heatSink:single", 39],
+    ["myomer:standard", 38], ["configuration:biped", 37],
+  ],
   // BattleTech, Third Edition (1992): the standard engine (its table, p. 44), gyro, cockpit, structure, armor, single heat sink, myomer and
   // the biped body (pp. 42-43). It has no XL or Light engine, no endo steel, no ferro-fibrous, no double sinks and no quad.
   "third-edition": [
