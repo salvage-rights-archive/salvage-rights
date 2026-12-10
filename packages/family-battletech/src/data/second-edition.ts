@@ -4,6 +4,7 @@
 // here quotes the book; every page is a printed page read against the page images (edition-2nd-1985-citytech-1986-audit.md sections 1.1 to 1.9).
 import { PARTS_IN_EDITION } from "./chassis";
 import type { EditionDiff } from "./edition-diff";
+import { SECOND_EDITION_READY_MADE_LIST } from "./second-edition-ready-made";
 import { SECOND_EDITION_UNITS } from "./second-edition-units";
 
 const BOOK = "BattleTech (Second Edition)";
@@ -97,6 +98,8 @@ export const SECOND_EDITION: EditionDiff = {
       // CityTech builds no VTOL, so its table has no turret line for one.
       "vehicle.checkPages.type-vtol-turret": "absent",
       // CityTech's fifteen platoons (p. 36), their to-hit numbers (p. 35) and the damage by the men left on its Infantry Record Form (PDF index 24).
+      // The ready-made list carries its own page for each design, the 1985 book or CityTech: the walk leaves it as it is.
+      readyMade: "own",
       "units.platoons.unitsPage": 36,
       "units.platoons.tablesPage": 24,
       "units.platoons.damagePage": 24,
@@ -195,6 +198,8 @@ export const SECOND_EDITION: EditionDiff = {
     // CityTech's fifteen fixed platoons, their cost/tonnage (p. 36), their to-hit numbers by range (p. 35) and the damage by the men left on its
     // Infantry Record Form (PDF index 24). The book lists no battle armor. Its pages and cites are CityTech's.
     units: SECOND_EDITION_UNITS,
+    // The 1985 book sample Mechs and CityTech Mechs and vehicles, figures only (data/second-edition-ready-made.ts).
+    readyMade: SECOND_EDITION_READY_MADE_LIST,
     // The page of each finding, on this book's own pages (design 2.4).
     checkPages: CHECK_PAGES,
   },

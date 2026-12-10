@@ -6,6 +6,7 @@ import { readyMadeOf as fourthEditionReadyMadeOf } from "./fourth-edition-ready-
 import type { MechRecord } from "./mech";
 import type { OmniChassis } from "./omni";
 import { readyMadeOf as rulesOfWarfareReadyMadeOf } from "./rules-of-warfare-ready-made";
+import { readyMadeOf as secondEditionReadyMadeOf } from "./second-edition-ready-made";
 import { readyMadeOf as thirdEditionReadyMadeOf } from "./third-edition-ready-made";
 import type { VehicleRecord } from "./vehicle/vehicle";
 
@@ -14,6 +15,7 @@ export type ReadyMadeUnit = MechRecord | VehicleRecord | OmniChassis;
 const BUILDERS: Readonly<Record<string, (designId: string, catalog: Catalog) => ReadyMadeUnit>> = {
   "fourth-edition": fourthEditionReadyMadeOf,
   "rules-of-warfare": rulesOfWarfareReadyMadeOf,
+  "second-edition": secondEditionReadyMadeOf,
   "third-edition": thirdEditionReadyMadeOf,
 };
 

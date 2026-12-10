@@ -19,7 +19,7 @@ const groupsOf = (designs: readonly ReadyMadeDesign[]): { key: string; label: st
       .sort((a, b) => a - b)
       .map((year) => ({ key: `year-${String(year)}`, label: String(year), designs: designs.filter((design) => design.year === year) }));
   }
-  return [...new Set(designs.map((design) => design.book ?? ""))].map((book) => ({ key: `book-${book}`, label: book, designs: designs.filter((design) => (design.book ?? "") === book) }));
+  return [...new Set(designs.map((design) => design.book ?? ""))].map((book) => ({ key: `book-${book.replaceAll(/[^A-Za-z0-9]+/g, "-")}`, label: book, designs: designs.filter((design) => (design.book ?? "") === book) }));
 };
 
 /** The sheets of the boxes that print a year beside their Technology Base: the Fourth Edition's and the Third Edition's, neither numbering its sheets. */
