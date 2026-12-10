@@ -154,8 +154,14 @@ function relocate(draft: BuildingRecord, hexes: string[]): void {
   for (const m of draft.mounts) if (m.location !== "guns" && !hexes.some((h) => sameHex(h, m.location))) m.location = first;
   if (s.doors) s.doors = s.doors.filter((d) => hexes.some((h) => sameHex(h, d.hex)));
   if (s.elevators) s.elevators = s.elevators.filter((e) => hexes.some((h) => sameHex(h, e.hex)));
-  if (s.mobile?.linkages) s.mobile.linkages = s.mobile.linkages.filter((l) => hexes.some((h) => sameHex(h, l)));
-  if (s.mobile?.fuelHexes) s.mobile.fuelHexes = s.mobile.fuelHexes.filter((l) => hexes.some((h) => sameHex(h, l)));
+  if (s.mobile?.linkages) {
+    s.mobile.linkages = s.mobile.linkages.filter((l) => hexes.some((h) => sameHex(h, l)));
+    if (s.mobile.linkages.length === 0) delete s.mobile.linkages;
+  }
+  if (s.mobile?.fuelHexes) {
+    s.mobile.fuelHexes = s.mobile.fuelHexes.filter((l) => hexes.some((h) => sameHex(h, l)));
+    if (s.mobile.fuelHexes.length === 0) delete s.mobile.fuelHexes;
+  }
 }
 
 /** Makes the building a type: the CF is held to the type's band and the armor to what the CF allows. */
